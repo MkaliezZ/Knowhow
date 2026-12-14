@@ -156,3 +156,7 @@
 ## 五四学制语文三年级上册第八单元与书后附表
 
 带问题默读人物故事，查原文细节和词语用法，写清一件难忘的事，再按课次使用识字表、写字表和词语表。29项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-upper-final-unit-and-reference-tables.md)
+
+## 五四学制语文三年级下册第一单元 亲近动物植物
+
+读诗想象春景，区分所见与联想，练习听清推荐理由并把植物观察写清楚。24项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-spring-observations.md)

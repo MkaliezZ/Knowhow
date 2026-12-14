@@ -98005,6 +98005,21 @@
             "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.q1",
             "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.pep-a-book-section-transfer"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 椭圆",
+          "chapter": "2.2 椭圆 · 标准方程 · 第48页 · 用绳长和两固定点的间距判断轨迹",
+          "location": "印刷第 48 页（国家平台第 55 图）。两个不同的焦点之间的距离要小于动点到两焦点的距离之和，才能得到非退化椭圆。若恰好相等，动点只能在两焦点间的线段上。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/55.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.shs-sel1-ellipse-p48-basic",
+            "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.shs-sel1-ellipse-p48-transfer"
+          ]
         }
       ]
     },
@@ -98059,6 +98074,21 @@
           "diagnostic_questions": [
             "math.conic-derive-the-horizontal-ellipse-equation-by-eliminating-one-focal-distance-and-checking-its-sign.pep-s1-gloss-25-basic",
             "math.conic-derive-the-horizontal-ellipse-equation-by-eliminating-one-focal-distance-and-checking-its-sign.pep-s1-gloss-25-transfer"
+          ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 椭圆",
+          "chapter": "2.2 椭圆 · 标准方程 · 第49页 · 由两个焦点的位置和定距和写出标准式",
+          "location": "印刷第 49 页（国家平台第 56 图）。以两焦点中点为原点，长半轴为距离和的一半，半焦距为焦距的一半。短半轴的平方等于长半轴平方减半焦距平方，长轴与焦点连线同向。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/56.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.conic-derive-the-horizontal-ellipse-equation-by-eliminating-one-focal-distance-and-checking-its-sign.shs-sel1-ellipse-p49-basic",
+            "math.conic-derive-the-horizontal-ellipse-equation-by-eliminating-one-focal-distance-and-checking-its-sign.shs-sel1-ellipse-p49-transfer"
           ]
         }
       ]
@@ -98219,6 +98249,21 @@
           "diagnostic_questions": [
             "math.conic-compare-ellipse-eccentricities-using-scale-invariant-axis-ratios-rather-than-size.q1",
             "math.conic-compare-ellipse-eccentricities-using-scale-invariant-axis-ratios-rather-than-size.q3"
+          ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 椭圆",
+          "chapter": "2.2 椭圆 · 性质与应用 · 第52页 · 用离心率比较椭圆的扁圆程度",
+          "location": "印刷第 52 页（国家平台第 59 图）。将焦距与长轴长相比，可在不同尺度下比较两个椭圆。离心率越接近零，形状越接近圆。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/59.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.conic-compare-ellipse-eccentricities-using-scale-invariant-axis-ratios-rather-than-size.shs-sel1-ellipse-p52-basic",
+            "math.conic-compare-ellipse-eccentricities-using-scale-invariant-axis-ratios-rather-than-size.shs-sel1-ellipse-p52-transfer"
           ]
         }
       ]
@@ -147780,6 +147825,156 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances",
+      "title": "用两个焦点和一个已知点的距离和恢复椭圆",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 椭圆",
+      "section": "2.2 椭圆 · 标准方程",
+      "goal": "能用两个焦点和一个已知点的距离和恢复椭圆，并用题中条件说明理由。",
+      "explanation": "先分别求已知点到两个焦点的距离，将和减半得到长半轴。检查它是否大于半焦距，再求短半轴并判断长轴方向。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 椭圆",
+          "chapter": "2.2 椭圆 · 标准方程 · 第50页 · 用两个焦点和一个已知点的距离和恢复椭圆",
+          "location": "印刷第 50 页（国家平台第 57 图）。先分别求已知点到两个焦点的距离，将和减半得到长半轴。检查它是否大于半焦距，再求短半轴并判断长轴方向。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/57.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances.shs-sel1-ellipse-p50-basic",
+            "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances.shs-sel1-ellipse-p50-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex",
+      "title": "用短轴顶点到两焦点等距的性质核对标注",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 椭圆",
+      "section": "2.2 椭圆 · 性质与应用",
+      "goal": "能用短轴顶点到两焦点等距的性质核对标注，并用题中条件说明理由。",
+      "explanation": "短轴顶点在焦点连线的垂直平分线上。它到两个焦点的距离相等，其和是长轴长，所以每一段距离都等于长半轴长。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 椭圆",
+          "chapter": "2.2 椭圆 · 性质与应用 · 第51页 · 用短轴顶点到两焦点等距的性质核对标注",
+          "location": "印刷第 51 页（国家平台第 58 图）。短轴顶点在焦点连线的垂直平分线上。它到两个焦点的距离相等，其和是长轴长，所以每一段距离都等于长半轴长。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/58.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex.shs-sel1-ellipse-p51-basic",
+            "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex.shs-sel1-ellipse-p51-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius",
+      "title": "把距表面高度换成距中心距离再求轨道半轴",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 椭圆",
+      "section": "2.2 椭圆 · 性质与应用",
+      "goal": "能把距表面高度换成距中心距离再求轨道半轴，并用题中条件说明理由。",
+      "explanation": "在以球心为焦点的椭圆轨道模型中，先给近、远两处的表面高度分别加上球体半径。两段中心距离的半和是长半轴，半差是半焦距。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 椭圆",
+          "chapter": "2.2 椭圆 · 性质与应用 · 第53页 · 把距表面高度换成距中心距离再求轨道半轴",
+          "location": "印刷第 53 页（国家平台第 60 图）。在以球心为焦点的椭圆轨道模型中，先给近、远两处的表面高度分别加上球体半径。两段中心距离的半和是长半轴，半差是半焦距。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/60.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius.shs-sel1-ellipse-p53-basic",
+            "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius.shs-sel1-ellipse-p53-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry",
+      "title": "用短轴顶点的切线和对称性核对焦点光路",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 椭圆",
+      "section": "2.2 椭圆 · 性质与应用",
+      "goal": "能用短轴顶点的切线和对称性核对焦点光路，并用题中条件说明理由。",
+      "explanation": "短轴顶点处的切线平行于长轴，短轴所在直线就是该处法线。两个焦点关于它对称，从一焦点射向该顶点的光经反射后指向另一焦点。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 椭圆",
+          "chapter": "2.2 椭圆 · 性质与应用 · 第54页 · 用短轴顶点的切线和对称性核对焦点光路",
+          "location": "印刷第 54 页（国家平台第 61 图）。短轴顶点处的切线平行于长轴，短轴所在直线就是该处法线。两个焦点关于它对称，从一焦点射向该顶点的光经反射后指向另一焦点。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/61.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry.shs-sel1-ellipse-p54-basic",
+            "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry.shs-sel1-ellipse-p54-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing",
+      "title": "用焦距和两焦半径之和求直角焦点三角形面积",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 椭圆",
+      "section": "习题 2.2",
+      "goal": "能用焦距和两焦半径之和求直角焦点三角形面积，并用题中条件说明理由。",
+      "explanation": "若两条焦半径互相垂直，焦距就是直角三角形的斜边。焦半径之和的平方减去焦距平方，得到两条直角边乘积的两倍，也就是三角形面积的四倍。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 椭圆",
+          "chapter": "习题 2.2 · 第55页 · 用焦距和两焦半径之和求直角焦点三角形面积",
+          "location": "印刷第 55 页（国家平台第 62 图）。若两条焦半径互相垂直，焦距就是直角三角形的斜边。焦半径之和的平方减去焦距平方，得到两条直角边乘积的两倍，也就是三角形面积的四倍。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/62.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing.shs-sel1-ellipse-p55-basic",
+            "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing.shs-sel1-ellipse-p55-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -186962,6 +187157,48 @@
       "unlocks": "math.analytic-decide-an-arrival-region-by-comparing-times-on-both-sides-of-a-distance-ratio-circle",
       "strength": "helpful",
       "reason": "先核对各自沿直线运动且等时段路程相同。两人同时出发时，才能直接按题设的恒定速度和两段直线距离比较到达时间。"
+    },
+    {
+      "prerequisite": "math.analytic-compute-planar-distance-from-point-differences-and-reject-incompatible-length-units",
+      "unlocks": "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances",
+      "strength": "helpful",
+      "reason": "由两点的坐标差求长度，对两个焦点分别计算。两段长度之和才给出长轴长，不能把两段距离的平方相加来代替。"
+    },
+    {
+      "prerequisite": "math.conic-read-the-ellipse-bounding-box-and-four-vertices-from-nonnegative-normalized-squares",
+      "unlocks": "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex",
+      "strength": "helpful",
+      "reason": "由椭圆与两坐标轴的交点找出短轴顶点，才能用它在两焦点垂直平分线上的性质确定两段距离相等。"
+    },
+    {
+      "prerequisite": "math.conic-use-elliptic-focal-coordinate-extremes-to-find-nearest-and-farthest-orbit-positions",
+      "unlocks": "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius",
+      "strength": "helpful",
+      "reason": "以轨道的一个焦点为起点，近、远距离分别为长半轴与半焦距的差、和。将观测值换到这个起点后，可以反求两个参数。"
+    },
+    {
+      "prerequisite": "physics.normalize-a-center-distance-label-before-comparing-orbit-figures",
+      "unlocks": "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius",
+      "strength": "helpful",
+      "reason": "整理卫星观测表时要区分距表面的高度和距中心的距离，并统一长度单位。只有后者才能用作卫星到轨道焦点的距离。"
+    },
+    {
+      "prerequisite": "math.conic-test-both-axes-aligned-and-oblique-lines-for-real-intersections-with-an-ellipse",
+      "unlocks": "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry",
+      "strength": "helpful",
+      "reason": "先将过顶点的水平线或竖直线代入椭圆方程，检验它是否只有一个交点。确定切线后，再借助法线判断反射方向。"
+    },
+    {
+      "prerequisite": "physics.validate-same-trial-reflection-angle-pairs-with-a-declared-tolerance",
+      "unlocks": "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry",
+      "strength": "helpful",
+      "reason": "在切点画出垂直于切线的法线，把两段光线和法线所成的角配对比较，就能检验哪条射线朝另一焦点前进。"
+    },
+    {
+      "prerequisite": "math.cosine-law-oblique-triangle",
+      "unlocks": "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing",
+      "strength": "helpful",
+      "reason": "若两焦半径夹角为直角，余弦定理中的余弦项为零。两条焦半径的平方和就等于焦距的平方，可用来反求乘积。"
     }
   ],
   "questions": [
@@ -535724,6 +535961,236 @@
       ],
       "correct": 2,
       "feedback": "甲先到等价于 AP＜2BP，平方整理得 (x−8)²＋y²＞16。A 点在圆外，也符合甲先到的判断。"
+    },
+    {
+      "id": "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.shs-sel1-ellipse-p48-basic",
+      "topic": "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary",
+      "transfer": false,
+      "hint": "保持不变的是两段绳长的和。",
+      "type": "number",
+      "prompt": "两枚图钉相距8厘米，一根两端固定在图钉上的绳子拉紧后，两段总长为14厘米。笔尖到第一枚图钉的距离为5厘米，到第二枚的距离是多少厘米？",
+      "value": 9,
+      "unit": "厘米",
+      "tolerance": 1e-06,
+      "feedback": "两段长相加为14厘米，所以另一段长14−5＝9厘米。两段还满足三角形三边关系。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.shs-sel1-ellipse-p48-transfer",
+      "topic": "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary",
+      "transfer": true,
+      "hint": "想一想绕道经过 P 时，哪种情况没有多走路。",
+      "type": "choice",
+      "prompt": "两点 A、B 相距10厘米。把条件改成 PA＋PB＝10厘米，并允许 P 与端点重合。动点 P 的全部位置组成什么图形？",
+      "options": [
+        "整条直线 AB",
+        "以 AB 为直径的圆",
+        "线段 AB",
+        "只有线段 AB 的中点"
+      ],
+      "correct": 2,
+      "feedback": "三角形两边之和等于第三边时，P 在 A、B 之间或与端点重合。线段之外会使距离和增大。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.conic-derive-the-horizontal-ellipse-equation-by-eliminating-one-focal-distance-and-checking-its-sign.shs-sel1-ellipse-p49-basic",
+      "topic": "math.conic-derive-the-horizontal-ellipse-equation-by-eliminating-one-focal-distance-and-checking-its-sign",
+      "transfer": false,
+      "hint": "先把距离和换成长半轴。",
+      "type": "number",
+      "prompt": "两焦点为（−5，0）和（5，0），距离和恒为26。标准式中 y² 项的分母是多少？",
+      "value": 144,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "长半轴为13，半焦距为5，短半轴平方为13²−5²＝144。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.conic-derive-the-horizontal-ellipse-equation-by-eliminating-one-focal-distance-and-checking-its-sign.shs-sel1-ellipse-p49-transfer",
+      "topic": "math.conic-derive-the-horizontal-ellipse-equation-by-eliminating-one-focal-distance-and-checking-its-sign",
+      "transfer": true,
+      "hint": "在焦点所在的轴上找长轴。",
+      "type": "choice",
+      "prompt": "若两焦点改为（0，−5）和（0，5），距离和仍是26，哪个方程正确？",
+      "options": [
+        "x²/144＋y²/169＝1",
+        "x²/169＋y²/144＝1",
+        "x²/25＋y²/169＝1",
+        "x²/144＋y²/25＝1"
+      ],
+      "correct": 0,
+      "feedback": "焦点在纵轴，较大的分母169应当在 y² 下。半焦距平方25不是短半轴平方。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances.shs-sel1-ellipse-p50-basic",
+      "topic": "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances",
+      "transfer": false,
+      "hint": "该点到左右焦点的距离相等。",
+      "type": "number",
+      "prompt": "椭圆焦点为（−4，0）和（4，0），经过（0，3）。长半轴长是多少？",
+      "value": 5,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "两段距离都是√(4²＋3²)＝5，长半轴长为(5＋5)÷2＝5。"
+    },
+    {
+      "id": "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances.shs-sel1-ellipse-p50-transfer",
+      "topic": "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances",
+      "transfer": true,
+      "hint": "把已知点代入后，还要用两个分母之差复核半焦距。",
+      "type": "choice",
+      "prompt": "椭圆焦点为（0，−3）和（0，3），经过（8，3）。哪一式能同时通过点和焦点的检验？",
+      "options": [
+        "x²/81＋y²/72＝1",
+        "x²/64＋y²/73＝1",
+        "x²/72＋y²/72＝1",
+        "x²/72＋y²/81＝1"
+      ],
+      "correct": 3,
+      "feedback": "点到两焦点的距离为10和8，长半轴为9且在纵轴上，短半轴平方为81−9＝72，只有 x²/72＋y²/81＝1 同时符合这两个条件。"
+    },
+    {
+      "id": "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex.shs-sel1-ellipse-p51-basic",
+      "topic": "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex",
+      "transfer": false,
+      "hint": "上顶点到左右焦点一样远，利用距离和。",
+      "type": "number",
+      "prompt": "椭圆 x²/100＋y²/64＝1 的上顶点到右焦点的距离是多少？",
+      "value": 10,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "长轴长为20，上顶点到任一焦点的距离都是10。"
+    },
+    {
+      "id": "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex.shs-sel1-ellipse-p51-transfer",
+      "topic": "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex",
+      "transfer": true,
+      "hint": "既要满足总长，又要满足对称关系。",
+      "type": "choice",
+      "prompt": "长轴竖直的椭圆，长轴长26，焦距10。下列哪组数据可能表示右侧短轴顶点到上、下焦点的距离？",
+      "options": [
+        "8和18",
+        "13和13",
+        "12和12",
+        "5和5"
+      ],
+      "correct": 1,
+      "feedback": "两段距离相等且和为26，只能各为13。8和18虽然和为26，却不满足等距。"
+    },
+    {
+      "id": "math.conic-compare-ellipse-eccentricities-using-scale-invariant-axis-ratios-rather-than-size.shs-sel1-ellipse-p52-basic",
+      "topic": "math.conic-compare-ellipse-eccentricities-using-scale-invariant-axis-ratios-rather-than-size",
+      "transfer": false,
+      "hint": "先用长、短半轴计算半焦距，再除以长半轴。",
+      "type": "number",
+      "prompt": "椭圆的长轴长为20，短轴长为16，离心率是多少？",
+      "value": 0.6,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "半焦距为√(10²−8²)＝6，离心率为6÷10＝0.6。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.conic-compare-ellipse-eccentricities-using-scale-invariant-axis-ratios-rather-than-size.shs-sel1-ellipse-p52-transfer",
+      "topic": "math.conic-compare-ellipse-eccentricities-using-scale-invariant-axis-ratios-rather-than-size",
+      "transfer": true,
+      "hint": "比较无单位的比值，不能只比较图上的长度。",
+      "type": "choice",
+      "prompt": "甲图中椭圆长半轴为5，半焦距为3。乙图中椭圆长半轴为20，半焦距为8。只比较形状，哪项正确？",
+      "options": [
+        "甲更接近圆，因为半焦距小",
+        "乙更扁，因为长半轴大",
+        "两者一样扁，因为都能放大",
+        "乙更接近圆，因为它的离心率较小"
+      ],
+      "correct": 3,
+      "feedback": "甲的离心率为0.6，乙为0.4。乙的比值更小，形状更接近圆。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius.shs-sel1-ellipse-p53-basic",
+      "topic": "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius",
+      "transfer": false,
+      "hint": "轨道的一个焦点是行星中心，先换算两段焦点距离。",
+      "type": "number",
+      "prompt": "把一颗行星看作半径6000千米的球，卫星最低和最高的表面高度分别为500千米和1500千米。轨道长半轴是多少千米？",
+      "value": 7000,
+      "unit": "千米",
+      "tolerance": 1e-06,
+      "feedback": "中心距离分别为6500和7500千米，其平均值为7000千米。"
+    },
+    {
+      "id": "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius.shs-sel1-ellipse-p53-transfer",
+      "topic": "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius",
+      "transfer": true,
+      "hint": "将行星半径记作 R，比较两个中心距离的和与差。",
+      "type": "choice",
+      "prompt": "一份轨道记录只给出最低和最高的表面高度，分别为400千米和1600千米。行星半径未知，仍能求出哪一项？",
+      "options": [
+        "长半轴为1000千米",
+        "短半轴为600千米",
+        "半焦距为600千米",
+        "离心率为0.6"
+      ],
+      "correct": 2,
+      "feedback": "相减时相同的 R 消去，半焦距为(1600−400)÷2＝600千米。长半轴为 R＋1000 千米，其他量还需要半径。"
+    },
+    {
+      "id": "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry.shs-sel1-ellipse-p54-basic",
+      "topic": "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry",
+      "transfer": false,
+      "hint": "令 y 等于上端点纵坐标，检查交点数。",
+      "type": "choice",
+      "prompt": "椭圆 x²/25＋y²/9＝1 上端点为（0，3）。该点处的切线是哪一条？",
+      "options": [
+        "y＝3",
+        "x＝0",
+        "x＝5",
+        "y＝−3"
+      ],
+      "correct": 0,
+      "feedback": "代入 y＝3 后只有 x＝0 一个解。竖直线 x＝0 经过上下两个顶点，是该处法线。"
+    },
+    {
+      "id": "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry.shs-sel1-ellipse-p54-transfer",
+      "topic": "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry",
+      "transfer": true,
+      "hint": "水平切线对应竖直法线，比较反射前后两个方向分量。",
+      "type": "choice",
+      "prompt": "椭圆 x²/25＋y²/9＝1 的内壁作理想镜面。一束光从（−4，0）射向上端点（0，3）。反射光的前进方向可用哪个向量表示？",
+      "options": [
+        "（−4，−3）",
+        "（4，−3）",
+        "（4，3）",
+        "（0，−3）"
+      ],
+      "correct": 1,
+      "feedback": "入射方向为（4，3），在水平切线处反射后竖直分量变号，得到（4，−3），正好指向右焦点（4，0）。"
+    },
+    {
+      "id": "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing.shs-sel1-ellipse-p55-basic",
+      "topic": "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing",
+      "transfer": false,
+      "hint": "令直角边为 u、v。把 (u＋v)² 与 u²＋v² 相减。",
+      "type": "number",
+      "prompt": "椭圆上一点 P 到两焦点的连线互相垂直。若两焦半径之和为10，焦距为8，求两焦点与 P 所成三角形的面积。",
+      "value": 9,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "两者之差为100−64＝36，等于2uv。所求面积为 uv÷2＝9。"
+    },
+    {
+      "id": "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing.shs-sel1-ellipse-p55-transfer",
+      "topic": "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing",
+      "transfer": true,
+      "hint": "由面积还原两直角边乘积，再从和的平方中减去两倍乘积。",
+      "type": "number",
+      "prompt": "一个直角焦点三角形的直角顶点在椭圆上，两焦点为斜边端点。长轴长为14，三角形面积为24，求焦距。",
+      "value": 10,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "两焦半径乘积为48，焦距平方为14²−2×48＝100，因此焦距为10。"
     }
   ]
 }
