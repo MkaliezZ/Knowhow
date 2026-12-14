@@ -72,3 +72,7 @@
 ## 五四学制语文五年级下册第三单元 人物言行与内心
 
 从诗境、人物神态、说话语气和叙述顺序找情感线索，再选择贴合一个时刻的描写细节，写清人物的具体表现。19项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-five-lower-character-actions-and-feelings.md)
+
+## 五四学制语文五年级下册第四单元 观察人物与典型事例
+
+从人物外貌、说话语气和旁观者反应找描写依据，比较哪件事能支持人物特点，再根据同伴阅读反馈修改。18项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-five-lower-portraits-and-representative-scenes.md)
