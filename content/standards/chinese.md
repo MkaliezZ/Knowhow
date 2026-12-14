@@ -48,3 +48,7 @@
 ## 五四学制语文五年级上册第一单元 借事物读写情意
 
 第一单元借桂花、花生和珍珠鸟读出文章的情意与道理，在口语交际、习作和语文园地尝试写清共同约定、个人经历和事物特点。15项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-objects-and-feelings.md)
+
+## 五四学制语文五年级上册第二单元 快速阅读与具体事例
+
+第二单元练习首读、连词成句、抓关键词和带着问题默读。用人物的言行及具体事例写清概括和评价。21项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-reading-strategies.md)

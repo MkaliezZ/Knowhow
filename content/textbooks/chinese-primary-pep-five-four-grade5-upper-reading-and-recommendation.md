@@ -1,4 +1,4 @@
-# 统编五·四学制《语文》五年级下册第八单元 读书方法与荐读表达
+# 统编五·四学制《语文》五年级上册第八单元 读书方法与荐读表达
 
 人民教育出版社《语文》五年级上册，五·四学制，2022年课程标准修订教材，ISBN 978-7-107-41487-9。印刷第101–114页对应国家平台第106–119图。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2055f40-fa27-4c9d-adf4-3586e26f418e&catalogType=tchMaterial&subCatalog=dzjc)
 

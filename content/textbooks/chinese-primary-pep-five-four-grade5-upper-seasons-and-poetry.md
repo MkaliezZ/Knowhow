@@ -1,4 +1,4 @@
-# 统编五·四学制《语文》五年级下册第七单元 四时景物与语言品味
+# 统编五·四学制《语文》五年级上册第七单元 四时景物与语言品味
 
 人民教育出版社《语文》五年级上册，五·四学制，2022年课程标准修订教材，ISBN 978-7-107-41487-9。印刷第91–100页对应国家平台第96–105图。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2055f40-fa27-4c9d-adf4-3586e26f418e&catalogType=tchMaterial&subCatalog=dzjc)
 

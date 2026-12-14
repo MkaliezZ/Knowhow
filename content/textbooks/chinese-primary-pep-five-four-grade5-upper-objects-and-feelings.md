@@ -1,4 +1,4 @@
-# 统编五·四学制《语文》五年级下册第一单元 借事物读写情意
+# 统编五·四学制《语文》五年级上册第一单元 借事物读写情意
 
 人民教育出版社《语文》五年级上册，五·四学制，2022年课程标准修订教材，ISBN 978-7-107-41487-9。印刷第1–12页对应国家平台第6–17图。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2055f40-fa27-4c9d-adf4-3586e26f418e&catalogType=tchMaterial&subCatalog=dzjc)
 

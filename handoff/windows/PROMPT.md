@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 10,731 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 10,805 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、道德与法治增加 88 个选练入口。英语补齐第二单元和其他单元的导入活动，检查学习目标与成果是否对应。数学从潮位记录找周期，区分正切的图像断点与函数极值。语文练习提取关键信息，结合具体语句核对理解。道德与法治从公共场所的具体情境讨论规则与互助。新增 74 个知识点、176 道诊断题和 108 条图谱关系，其中 31 条跨学科。 [沪教八下英语第二单元与单元导入](../../content/textbooks/english-junior-shanghai-grade8-lower-body-language.md) · [沪教数学必修第二册三角函数](../../content/textbooks/math-senior-shanghai-required-two-cosine-transformations-tangent.md) · [五四语文五上第二单元](../../content/textbooks/chinese-primary-pep-five-four-grade5-upper-reading-strategies.md) · [五四道德与法治三上第四单元](../../content/textbooks/civics-primary-pep-five-four-grade3-upper-public-life.md)
 
 数学跨科选练新增 16 条跨学科先修关系。能直接连接其他学科的数学知识点从 1,059 增至 1,075，数学在库点共 2,869 个。两个复数的模相同，它们一定相等吗？先找一对到原点等距的不同点，再用这组反例检查结论。 [数学跨科练习](../../content/standards/math.md#用跨科证据核对数学条件和分量)
 
