@@ -140,6 +140,10 @@
 | [EPA 生命周期评价第 17 页](https://people.cs.uchicago.edu/~ftchong/290N-W10/EPAonLCA2006.pdf#page=25) | 本页解释扩展比较边界：一套系统同时提供两种产出时，可把另一套补足到同等服务，或以有依据的实际替代估计避免的负担。正文举了热量抵消部分供暖需要的例子。 |
 | [EPA 环境监测指南第 98 页](https://www.epa.gov/sites/default/files/2015-09/documents/oswer-vapor-intrusion-technical-guide-final.pdf#page=120) | 本页说明室外背景与室内读数宜按可比方法和相应时段对照，也应留意室外来源、室内活动及设备情况。题中的数值是课堂示例，不能单凭同步变化分配各来源的贡献。 |
 
+## 鲁科版选择性必修3有机化学反应类型
+
+第二章第1节有8组原页选练，用已给结构、部分电荷、计数和分类表核对记录。 [按原页选练](../textbooks/chemistry-senior-luke-selective-three-organic-change-evidence.md)
+
 ## 十二年级拓展：相同电极两侧的浓度和电势差
 
 OpenStax《Chemistry 2e》第17.4节例17.8先保持两侧电极相同，给出浓度不同时的电势，再给出达到平衡后的对照。这组题用于读取现成的模型数据。[原书第17.4节](https://openstax.org/books/chemistry-2e/pages/17-4-potential-free-energy-and-equilibrium)

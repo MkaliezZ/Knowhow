@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 11,856 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 11,906 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、化学增加 73 个选练入口。英语从职业介绍中核对分工，读春节安排并交流节日习俗。数学根据巡检车的起点、速度和行驶时间，判断实际走过的是直线的哪一段。语文围绕传统节日选取资料，整理能说明段落中心的细节。化学对照两幅编号结构图，检查哪些键发生变化，哪些信息还不足以支持分类。新增 50 个知识点、120 道诊断题和 79 条图谱关系，其中 29 条跨学科。 [接力版英语五上职业与春节](../../content/textbooks/english-primary-jieli-grade5-upper-units-6-7.md) · [沪教版数学选择性必修第一册曲线与方程](../../content/textbooks/math-senior-shanghai-selective-one-loci.md) · [五四学制语文三下传统节日与文化](../../content/textbooks/chinese-primary-pep-54-three-lower-traditions-and-focused-paragraphs.md) · [鲁科版化学选择性必修第三册结构变化](../../content/textbooks/chemistry-senior-luke-selective-three-organic-change-evidence.md)
 
 历史跨科选练新增 8 条跨学科先修关系。能直接连接其他学科的历史知识点从 730 增至 738，历史在库点共 1,366 个。某次评选今年比去年多了两类，作品总数也多了。原来的类别是否同样增加？先在两张表里圈出共同类别，再比较它们的件数。 [历史跨科练习](../../content/standards/history.md#用不同学科的方法核对史料)
 

@@ -71407,6 +71407,21 @@
             "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal.pep-a1-index-258-12-basic",
             "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal.pep-a1-index-258-12-transfer"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 求轨迹的方程 · 第75页 · 用反例检查消元后所得条件是否充分",
+          "location": "印刷第 75 页（国家平台第 82 图）。将原来的几何条件转成等式后，找一个满足等式的点代回原条件，检查消元中是否丢了限制。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/82.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal.shs-sel1-loci-p75-basic",
+            "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal.shs-sel1-loci-p75-transfer"
+          ]
         }
       ]
     },
@@ -80146,6 +80161,21 @@
           "diagnostic_questions": [
             "math.trig-recover-from-tangent-and-quadrant.shs-two-trig-p13-basic",
             "math.trig-recover-from-tangent-and-quadrant.shs-two-trig-p13-transfer"
+          ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 极坐标 · 第85页 · 由坐标符号和正切比确定极角所在象限",
+          "location": "印刷第 85 页（国家平台第 92 图）。反求极角时，正切值相同的方向可能相反。横坐标为零时直接看纵轴方向。本组取 ρ＞0，0≤θ＜2π。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/92.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.trig-recover-from-tangent-and-quadrant.shs-sel1-loci-p85-basic",
+            "math.trig-recover-from-tangent-and-quadrant.shs-sel1-loci-p85-transfer"
           ]
         }
       ]
@@ -98534,6 +98564,21 @@
           "diagnostic_questions": [
             "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.q1",
             "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.q3"
+          ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 参数方程 · 第79页 · 用弦两端点坐标推导中点直线并核对端点",
+          "location": "印刷第 79 页（国家平台第 86 图）。平行弦中点满足的直线方程还要配上范围。若弦须有两个不同端点，就不能把退化情形算进来。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/86.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.shs-sel1-loci-p79-basic",
+            "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.shs-sel1-loci-p79-transfer"
           ]
         }
       ]
@@ -148395,6 +148440,366 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.curve-test-both-inclusions-for-the-equation-of-a-locus",
+      "title": "从点和解两个方向核对曲线方程",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "2.5 曲线与方程 · 求轨迹的方程",
+      "goal": "能从点和解两个方向核对曲线方程，并用题中条件说明理由。",
+      "explanation": "曲线上的点都满足方程，还要检验方程的每个解是否都对应曲线上的点。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 求轨迹的方程 · 第74页 · 从点和解两个方向核对曲线方程",
+          "location": "印刷第 74 页（国家平台第 81 图）。曲线上的点都满足方程，还要检验方程的每个解是否都对应曲线上的点。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/81.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-test-both-inclusions-for-the-equation-of-a-locus.shs-sel1-loci-p74-basic",
+            "math.curve-test-both-inclusions-for-the-equation-of-a-locus.shs-sel1-loci-p74-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint",
+      "title": "由中点坐标反求动端点再代回原曲线",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "2.5 曲线与方程 · 求轨迹的方程",
+      "goal": "能由中点坐标反求动端点再代回原曲线，并用题中条件说明理由。",
+      "explanation": "把动端点写成两倍中点减去定点。反向检查恢复出的端点是否还在原曲线上。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 求轨迹的方程 · 第76页 · 由中点坐标反求动端点再代回原曲线",
+          "location": "印刷第 76 页（国家平台第 83 图）。把动端点写成两倍中点减去定点。反向检查恢复出的端点是否还在原曲线上。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/83.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint.shs-sel1-loci-p76-basic",
+            "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint.shs-sel1-loci-p76-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate",
+      "title": "在横坐标重复时找齐参数值并逐一核对纵坐标",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "2.5 曲线与方程 · 参数方程",
+      "goal": "能在横坐标重复时找齐参数值并逐一核对纵坐标，并用题中条件说明理由。",
+      "explanation": "一个参数决定一对坐标。分别能取到横坐标和纵坐标，不能保证能同时取到这一对。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 参数方程 · 第77页 · 在横坐标重复时找齐参数值并逐一核对纵坐标",
+          "location": "印刷第 77 页（国家平台第 84 图）。一个参数决定一对坐标。分别能取到横坐标和纵坐标，不能保证能同时取到这一对。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/84.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate.shs-sel1-loci-p77-basic",
+            "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate.shs-sel1-loci-p77-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle",
+      "title": "从参数区间确定圆上实际走过的弧",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "2.5 曲线与方程 · 参数方程",
+      "goal": "能从参数区间确定圆上实际走过的弧，并用题中条件说明理由。",
+      "explanation": "消去角参数时，平方关系给出所在圆。原来的角区间决定只取圆的哪一部分。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 参数方程 · 第78页 · 从参数区间确定圆上实际走过的弧",
+          "location": "印刷第 78 页（国家平台第 85 图）。消去角参数时，平方关系给出所在圆。原来的角区间决定只取圆的哪一部分。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/85.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle.shs-sel1-loci-p78-basic",
+            "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle.shs-sel1-loci-p78-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-build-a-parametric-line-from-two-signed-component-speeds",
+      "title": "用两个方向的速度和时间区间写出运动轨迹",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "2.5 曲线与方程 · 参数方程",
+      "goal": "能用两个方向的速度和时间区间写出运动轨迹，并用题中条件说明理由。",
+      "explanation": "各方向分别用起点坐标加上相应速度分量与时间的乘积。若时间有截止值，轨迹也会有终点。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 参数方程 · 第80页 · 用两个方向的速度和时间区间写出运动轨迹",
+          "location": "印刷第 80 页（国家平台第 87 图）。各方向分别用起点坐标加上相应速度分量与时间的乘积。若时间有截止值，轨迹也会有终点。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/87.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-build-a-parametric-line-from-two-signed-component-speeds.shs-sel1-loci-p80-basic",
+            "math.curve-build-a-parametric-line-from-two-signed-component-speeds.shs-sel1-loci-p80-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance",
+      "title": "按极轴方向和转角标出给定距离的点",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "2.5 曲线与方程 · 极坐标",
+      "goal": "能按极轴方向和转角标出给定距离的点，并用题中条件说明理由。",
+      "explanation": "先看极轴指向哪里，再按约定的正方向量角。本组以逆时针为正、极径非负。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 极坐标 · 第81页 · 按极轴方向和转角标出给定距离的点",
+          "location": "印刷第 81 页（国家平台第 88 图）。先看极轴指向哪里，再按约定的正方向量角。本组以逆时针为正、极径非负。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/88.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance.shs-sel1-loci-p81-basic",
+            "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance.shs-sel1-loci-p81-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine",
+      "title": "由极径与余弦的关系确定过极点的圆",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "2.5 曲线与方程 · 极坐标",
+      "goal": "能由极径与余弦的关系确定过极点的圆，并用题中条件说明理由。",
+      "explanation": "在极径非负的约定下，方程 ρ＝k cosθ 的直角坐标式可由两边同乘 ρ 得出。别忘记回查极点。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 极坐标 · 第82页 · 由极径与余弦的关系确定过极点的圆",
+          "location": "印刷第 82 页（国家平台第 89 图）。在极径非负的约定下，方程 ρ＝k cosθ 的直角坐标式可由两边同乘 ρ 得出。别忘记回查极点。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/89.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine.shs-sel1-loci-p82-basic",
+            "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine.shs-sel1-loci-p82-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral",
+      "title": "按极角的增量求等速螺线相邻两圈的径向间距",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "2.5 曲线与方程 · 极坐标",
+      "goal": "能按极角的增量求等速螺线相邻两圈的径向间距，并用题中条件说明理由。",
+      "explanation": "射线转过一整圈回到原方向，动点的极径仍在增长。把前后极角相差的弧度数代入极径公式。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 极坐标 · 第83页 · 按极角的增量求等速螺线相邻两圈的径向间距",
+          "location": "印刷第 83 页（国家平台第 90 图）。射线转过一整圈回到原方向，动点的极径仍在增长。把前后极角相差的弧度数代入极径公式。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/90.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral.shs-sel1-loci-p83-basic",
+            "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral.shs-sel1-loci-p83-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-project-a-polar-radius-onto-signed-cartesian-axes",
+      "title": "将极径投影成带正负号的直角坐标",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "2.5 曲线与方程 · 极坐标",
+      "goal": "能将极径投影成带正负号的直角坐标，并用题中条件说明理由。",
+      "explanation": "从横轴正向逆时针量角，横坐标为 ρcosθ，纵坐标为 ρsinθ。投影的方向决定正负。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 极坐标 · 第84页 · 将极径投影成带正负号的直角坐标",
+          "location": "印刷第 84 页（国家平台第 91 图）。从横轴正向逆时针量角，横坐标为 ρcosθ，纵坐标为 ρsinθ。投影的方向决定正负。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/91.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-project-a-polar-radius-onto-signed-cartesian-axes.shs-sel1-loci-p84-basic",
+            "math.curve-project-a-polar-radius-onto-signed-cartesian-axes.shs-sel1-loci-p84-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor",
+      "title": "在极坐标化简时单独检查被约去的极径零值",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "2.5 曲线与方程 · 极坐标",
+      "goal": "能在极坐标化简时单独检查被约去的极径零值，并用题中条件说明理由。",
+      "explanation": "极径为零代表原点。方程两边有极径因子时，要先检查零值，再判断约分后原点是否仍然能取到。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "2.5 曲线与方程 · 极坐标 · 第86页 · 在极坐标化简时单独检查被约去的极径零值",
+          "location": "印刷第 86 页（国家平台第 93 图）。极径为零代表原点。方程两边有极径因子时，要先检查零值，再判断约分后原点是否仍然能取到。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/93.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor.shs-sel1-loci-p86-basic",
+            "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor.shs-sel1-loci-p86-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix",
+      "title": "以焦点为极点把焦准距离比写成极坐标关系",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "习题 2.5",
+      "goal": "能以焦点为极点把焦准距离比写成极坐标关系，并用题中条件说明理由。",
+      "explanation": "准线 x＝d 位于极点右侧。对 x＜d 的点，到准线的距离为 d−ρcosθ，再按给定的比值列式。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "习题 2.5 · 第87页 · 以焦点为极点把焦准距离比写成极坐标关系",
+          "location": "印刷第 87 页（国家平台第 94 图）。准线 x＝d 位于极点右侧。对 x＜d 的点，到准线的距离为 d−ρcosθ，再按给定的比值列式。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/94.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix.shs-sel1-loci-p87-basic",
+            "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix.shs-sel1-loci-p87-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius",
+      "title": "联立极坐标方程后用角度范围筛选公共点",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 曲线与方程",
+      "section": "习题 2.5",
+      "goal": "能联立极坐标方程后用角度范围筛选公共点，并用题中条件说明理由。",
+      "explanation": "把公共点的极径代入另一式，解出的余弦值必须落在闭区间内。还要核对同一余弦值对应几个方向。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 曲线与方程",
+          "chapter": "习题 2.5 · 第88页 · 联立极坐标方程后用角度范围筛选公共点",
+          "location": "印刷第 88 页（国家平台第 95 图）。把公共点的极径代入另一式，解出的余弦值必须落在闭区间内。还要核对同一余弦值对应几个方向。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/95.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius.shs-sel1-loci-p88-basic",
+            "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius.shs-sel1-loci-p88-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -187691,6 +188096,90 @@
       "unlocks": "math.conic-classify-sections-of-a-double-cone-by-axis-plane-angle",
       "strength": "helpful",
       "reason": "先确定圆锥的轴与截平面所成的角。若给出的是轴与截平面法线的夹角，须先取余角，再与半顶角比较。"
+    },
+    {
+      "prerequisite": "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal",
+      "unlocks": "math.curve-test-both-inclusions-for-the-equation-of-a-locus",
+      "strength": "helpful",
+      "reason": "检验必要条件时要寻找满足方程却落在图形外的点。找到一个就能说明方程还缺限制。"
+    },
+    {
+      "prerequisite": "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line",
+      "unlocks": "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint",
+      "strength": "helpful",
+      "reason": "点和镜像点的中点已知时可以反求另一端。把同一算法用于动线段，能把原曲线上的坐标都改写成中点坐标。"
+    },
+    {
+      "prerequisite": "math.analytic-solve-two-general-line-equations-for-their-common-point-and-verify-both-constraints",
+      "unlocks": "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate",
+      "strength": "helpful",
+      "reason": "联立得到参数值以后要把每一个候选都代回两式。若横坐标含平方，两个不同的参数可能给出同一个横坐标。"
+    },
+    {
+      "prerequisite": "math.trig-pythagorean-trig-sign",
+      "unlocks": "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle",
+      "strength": "helpful",
+      "reason": "用正弦余弦的平方和得到圆之后，仍需依据参数的角度范围判断投影符号，才能确定实际扫过的那段圆弧。"
+    },
+    {
+      "prerequisite": "math.analytic-compute-planar-distance-from-point-differences-and-reject-incompatible-length-units",
+      "unlocks": "math.curve-build-a-parametric-line-from-two-signed-component-speeds",
+      "strength": "helpful",
+      "reason": "分清两轴的正向并统一长度单位，再由两坐标的变化量求出位移及终点。"
+    },
+    {
+      "prerequisite": "physics.identify-uniform-straight-line-motion-by-equal-distance-in-equal-time-and-constant-direction",
+      "unlocks": "math.curve-build-a-parametric-line-from-two-signed-component-speeds",
+      "strength": "helpful",
+      "reason": "核对观测车每秒的记录。两个方向的位移分量各自保持不变，合成的位移就始终同向且等长，这时可以用同一个时间参数写出匀速直线运动的位置。"
+    },
+    {
+      "prerequisite": "math.trig-coterminal-class",
+      "unlocks": "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance",
+      "strength": "helpful",
+      "reason": "同一方向的角可相差整圈。先选定极轴和转角正向，再配上距离，才确定了地图上的位置。"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance",
+      "strength": "helpful",
+      "reason": "先按指向标确认纸面上的北和东，再从题目指定的极轴量角。地图转过以后，纸面向右未必指向正东。"
+    },
+    {
+      "prerequisite": "math.analytic-circle-center-radius",
+      "unlocks": "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine",
+      "strength": "helpful",
+      "reason": "把极径平方换成两坐标的平方和，配方后读出圆心与半径，就能确认圆经过极点。"
+    },
+    {
+      "prerequisite": "math.radian-arc-angle",
+      "unlocks": "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral",
+      "strength": "helpful",
+      "reason": "一周的角度增量是2π弧度。将这个增量代入极径随角度变化的公式，就得到相邻两圈的径向间距。"
+    },
+    {
+      "prerequisite": "math.trig-normalize-terminal-point",
+      "unlocks": "math.curve-project-a-polar-radius-onto-signed-cartesian-axes",
+      "strength": "helpful",
+      "reason": "把单位圆上的横纵坐标分别乘以极径，得到同一方向上的实际投影。"
+    },
+    {
+      "prerequisite": "math.use-the-zero-sum-of-nonnegative-radicals-and-squares",
+      "unlocks": "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor",
+      "strength": "helpful",
+      "reason": "横纵坐标的平方和只有在两坐标同时为零时才为零。约去极径可能漏掉这个点，要用原方程和化简后的方程分别检查。"
+    },
+    {
+      "prerequisite": "math.conic-classify-a-focus-directrix-locus-by-its-positive-distance-ratio-and-handle-the-unit-boundary",
+      "unlocks": "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix",
+      "strength": "helpful",
+      "reason": "先把焦点距离与准线距离的比值写清楚，再以焦点为极点，用极径和横向投影替换两个距离。"
+    },
+    {
+      "prerequisite": "math.analytic-solve-two-general-line-equations-for-their-common-point-and-verify-both-constraints",
+      "unlocks": "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius",
+      "strength": "helpful",
+      "reason": "联立得到代数根后要代回两个原式。把余弦作为未知量时，还要检查根是否在负一和一之间。"
     }
   ],
   "questions": [
@@ -537211,6 +537700,472 @@
       ],
       "correct": 1,
       "feedback": "25°小于半顶角40°，截出双曲线。65°大于40°且小于90°，截出非圆的椭圆。"
+    },
+    {
+      "id": "math.curve-test-both-inclusions-for-the-equation-of-a-locus.shs-sel1-loci-p74-basic",
+      "topic": "math.curve-test-both-inclusions-for-the-equation-of-a-locus",
+      "transfer": false,
+      "hint": "找满足方程但不在上半圆的点。",
+      "type": "choice",
+      "prompt": "想用 x²＋y²＝9 表示半径为3、圆心在原点的上半圆弧（含端点）。哪个解能直接说明它多收了点？",
+      "options": [
+        "（3，0）",
+        "（0，−3）",
+        "（0，3）",
+        "（−3，0）"
+      ],
+      "correct": 1,
+      "feedback": "（0，−3）代入等式成立，却位于横轴下方。需补上 y≥0。"
+    },
+    {
+      "id": "math.curve-test-both-inclusions-for-the-equation-of-a-locus.shs-sel1-loci-p74-transfer",
+      "topic": "math.curve-test-both-inclusions-for-the-equation-of-a-locus",
+      "transfer": true,
+      "hint": "怎样只排除一对坐标？",
+      "type": "choice",
+      "prompt": "已知曲线 C 上的每一点都满足 F＝0，且 F＝0 的解中只有（1，2）不在 C 上。下列哪种改动能准确表示 C？",
+      "options": [
+        "排除所有 x＝1 的点",
+        "只保留 y＞2",
+        "补充（x−1）²＋（y−2）²＞0",
+        "要求 x≠1 且 y≠2"
+      ],
+      "correct": 2,
+      "feedback": "两个平方的和只有在两项同时为零时才为零。严格大于零恰好排除多收的那个点，其他解都保留。"
+    },
+    {
+      "id": "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal.shs-sel1-loci-p75-basic",
+      "topic": "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal",
+      "transfer": false,
+      "hint": "算术平方根能是负数吗？",
+      "type": "choice",
+      "prompt": "动点满足 y＝√x。由此推出 x＝y²，哪个点能说明只保留这个等式还不够？",
+      "options": [
+        "（4，−2）",
+        "（4，2）",
+        "（0，0）",
+        "（1，1）"
+      ],
+      "correct": 0,
+      "feedback": "（4，−2）满足4＝（−2）²，却不满足−2＝√4，还要限制 y≥0。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal.shs-sel1-loci-p75-transfer",
+      "topic": "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal",
+      "transfer": true,
+      "hint": "要保留起点，同时排除反方向的点。",
+      "type": "choice",
+      "prompt": "动点在从原点出发、经过（1，2）的射线上，允许取端点。下列哪组条件能完整表示轨迹？",
+      "options": [
+        "仅 y＝2x",
+        "y＝2x 且 x＞0",
+        "仅 y≥0",
+        "y＝2x 且 x≥0"
+      ],
+      "correct": 3,
+      "feedback": "一次方程给出整条直线，非负横坐标保留指定方向并包括原点。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint.shs-sel1-loci-p76-basic",
+      "topic": "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint",
+      "transfer": false,
+      "hint": "分别对横坐标、纵坐标用两倍中点减定点。",
+      "type": "choice",
+      "prompt": "定点 A（2，4），M（3，1）是 AB 的中点。B 的坐标是什么？",
+      "options": [
+        "（1，−3）",
+        "（4，−2）",
+        "（5，5）",
+        "（4，6）"
+      ],
+      "correct": 1,
+      "feedback": "B＝（6−2，2−4）＝（4，−2）。再取一次中点，正好回到 M。"
+    },
+    {
+      "id": "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint.shs-sel1-loci-p76-transfer",
+      "topic": "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint",
+      "transfer": true,
+      "hint": "令中点为（x，y），把 B（2x−6，2y）代回。",
+      "type": "choice",
+      "prompt": "定点 A（6，0），B 在圆 x²＋y²＝16 上运动。中点 M 的轨迹是哪条曲线？",
+      "options": [
+        "圆心（6，0）、半径2的圆",
+        "圆心（3，0）、半径4的圆",
+        "圆心（3，0）、半径2的圆",
+        "圆心（0，0）、半径8的圆"
+      ],
+      "correct": 2,
+      "feedback": "化简得（x−3）²＋y²＝4。任取这个圆上的点，按同一公式还原 B，都会落在原圆上。"
+    },
+    {
+      "id": "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate.shs-sel1-loci-p77-basic",
+      "topic": "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate",
+      "transfer": false,
+      "hint": "先把 t² 单独留在等号一边。",
+      "type": "choice",
+      "prompt": "设 x＝t²＋1，y＝3t−1，t 为实数。横坐标为5时，纵坐标可以取哪一组值？",
+      "options": [
+        "2和5",
+        "−5和5",
+        "只有5",
+        "−7和5"
+      ],
+      "correct": 3,
+      "feedback": "t²＝4 的两个根是2和−2，代回纵坐标式得5和−7。"
+    },
+    {
+      "id": "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate.shs-sel1-loci-p77-transfer",
+      "topic": "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate",
+      "transfer": true,
+      "hint": "由平方反求参数后检查原区间。",
+      "type": "choice",
+      "prompt": "点 M 满足 x＝（t−1）²，y＝2t，0≤t≤4。取 x＝4 时，所有可能的 y 值是什么？",
+      "options": [
+        "−2和6",
+        "仅6",
+        "仅−2",
+        "0和4"
+      ],
+      "correct": 1,
+      "feedback": "得到 t＝3 或 t＝−1，负值越界。只保留 t＝3，代入得到 y＝6。"
+    },
+    {
+      "id": "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle.shs-sel1-loci-p78-basic",
+      "topic": "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle",
+      "transfer": false,
+      "hint": "想一想这段角度内正弦的符号。",
+      "type": "choice",
+      "prompt": "x＝3cos t，y＝3sin t，0≤t≤π。轨迹是哪一部分？",
+      "options": [
+        "右半圆",
+        "下半圆",
+        "上半圆含两个端点",
+        "整圆"
+      ],
+      "correct": 2,
+      "feedback": "两式平方相加得半径为3的圆，正弦非负。参数从0到π扫过整个上半圆并含两端。"
+    },
+    {
+      "id": "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle.shs-sel1-loci-p78-transfer",
+      "topic": "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle",
+      "transfer": true,
+      "hint": "看两端哪个角能取到。",
+      "type": "choice",
+      "prompt": "x＝2cos t，y＝2sin t，π＜t≤3π/2。以下哪一点能够到达？",
+      "options": [
+        "（0，−2）",
+        "（−2，0）",
+        "（0，2）",
+        "（2，0）"
+      ],
+      "correct": 0,
+      "feedback": "3π/2 包含在区间里，对应（0，−2）。π 被排除，所以（−2，0）不取。"
+    },
+    {
+      "id": "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.shs-sel1-loci-p79-basic",
+      "topic": "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product",
+      "transfer": false,
+      "hint": "两个端点的纵坐标相同，横坐标互为相反数。",
+      "type": "number",
+      "prompt": "椭圆 x²/9＋y²/4＝1 的一条水平弦有两个不同端点。弦中点的横坐标是多少？",
+      "value": 0,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "把同一个纵坐标代入椭圆方程，两横坐标之和为零，中点横坐标也为零。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.shs-sel1-loci-p79-transfer",
+      "topic": "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product",
+      "transfer": true,
+      "hint": "先看弦关于哪条轴对称，再检查 x＝4 时是否还有两个端点。",
+      "type": "choice",
+      "prompt": "椭圆 x²/16＋y²/9＝1 上所有竖直弦均要求两端不同。中点轨迹是什么？",
+      "options": [
+        "整条横轴",
+        "横轴上 −4≤x≤4 的线段",
+        "纵轴上 −3＜y＜3 的部分",
+        "横轴上 −4＜x＜4 的部分"
+      ],
+      "correct": 3,
+      "feedback": "两纵坐标相反，中点落在横轴上。横坐标等于正负4时只剩一个交点，须排除两端。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.curve-build-a-parametric-line-from-two-signed-component-speeds.shs-sel1-loci-p80-basic",
+      "topic": "math.curve-build-a-parametric-line-from-two-signed-component-speeds",
+      "transfer": false,
+      "hint": "起点坐标也要加进去。",
+      "type": "choice",
+      "prompt": "观测车从（2，−1）米出发，向东每秒3米、向北每秒2米，东和北分别为两坐标轴正向。第4秒末的位置是哪里？",
+      "options": [
+        "（12，8）",
+        "（14，7）",
+        "（14，9）",
+        "（8，5）"
+      ],
+      "correct": 1,
+      "feedback": "两方向位移为12米和8米，分别加到2和−1上，得到（14，7）。"
+    },
+    {
+      "id": "math.curve-build-a-parametric-line-from-two-signed-component-speeds.shs-sel1-loci-p80-transfer",
+      "topic": "math.curve-build-a-parametric-line-from-two-signed-component-speeds",
+      "transfer": true,
+      "hint": "用两个时刻分别算出横坐标的端点。",
+      "type": "choice",
+      "prompt": "巡检车位置满足 x＝8−2t，y＝1＋t，坐标以米计，0≤t≤3，t 以秒计。消去 t 后应保留什么轨迹？",
+      "options": [
+        "整条直线 x＋2y＝10",
+        "直线 x＋2y＝10 上 x≥8 的部分",
+        "直线 x＋2y＝10 上 2≤x≤8 的部分",
+        "直线 x−2y＝6 上 2≤x≤8 的部分"
+      ],
+      "correct": 2,
+      "feedback": "相加消去 t 得 x＋2y＝10。横坐标从8连续减到2，保留两端之间的线段。"
+    },
+    {
+      "id": "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance.shs-sel1-loci-p81-basic",
+      "topic": "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance",
+      "transfer": false,
+      "hint": "从正东逆时针转四分之一圈。",
+      "type": "choice",
+      "prompt": "地图上北下南，以营地为极点、正东为极轴。标记（3，π/2）表示哪个位置？极径单位为千米。",
+      "options": [
+        "营地以北3千米",
+        "营地以南3千米",
+        "营地以东3千米",
+        "营地以西3千米"
+      ],
+      "correct": 0,
+      "feedback": "正东向逆时针转90°后指向正北，极径3给出距离。"
+    },
+    {
+      "id": "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance.shs-sel1-loci-p81-transfer",
+      "topic": "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance",
+      "transfer": true,
+      "hint": "纸面向右是北，正东在纸面向下的方向。",
+      "type": "choice",
+      "prompt": "一张转过的地图上，指向标显示正北朝纸面右方。以正东为极轴，极角为3π/4、极径为正的点，在极点的纸面哪个方向？",
+      "options": [
+        "右下",
+        "左下",
+        "右上",
+        "左上"
+      ],
+      "correct": 2,
+      "feedback": "由向下逆时针转135°，先转向右再转45°，落在纸面右上方，即实际的西北方。"
+    },
+    {
+      "id": "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine.shs-sel1-loci-p82-basic",
+      "topic": "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine",
+      "transfer": false,
+      "hint": "先写 x²＋y²＝8x，再配方。",
+      "type": "choice",
+      "prompt": "以极点为原点、极轴为横轴正向。ρ＝8cosθ 的圆心和半径是什么？",
+      "options": [
+        "圆心（8，0），半径8",
+        "圆心（0，4），半径4",
+        "圆心（4，0），半径4",
+        "圆心（4，0），半径8"
+      ],
+      "correct": 2,
+      "feedback": "化成（x−4）²＋y²＝16。极角为π/2时极径为零，极点也在圆上。"
+    },
+    {
+      "id": "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine.shs-sel1-loci-p82-transfer",
+      "topic": "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine",
+      "transfer": true,
+      "hint": "圆心在纵轴上，先把圆的方程展开。",
+      "type": "choice",
+      "prompt": "圆以（0，0）和（0，10）为直径的两端点。按同样的坐标约定，哪个极坐标方程能表示它？",
+      "options": [
+        "ρ＝5sinθ",
+        "ρ＝10sinθ",
+        "ρ＝5cosθ",
+        "ρ＝10cosθ"
+      ],
+      "correct": 1,
+      "feedback": "圆心（0，5），半径5。展开得 x²＋y²＝10y。除极点外可约去 ρ，极点也能取到，故为 ρ＝10sinθ。"
+    },
+    {
+      "id": "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral.shs-sel1-loci-p83-basic",
+      "topic": "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral",
+      "transfer": false,
+      "hint": "回到同一方向要转过2π。",
+      "type": "choice",
+      "prompt": "螺线 ρ＝3θ，θ≥0，角用弧度表示。沿同一方向连续两次经过该射线时，极径相差多少？",
+      "options": [
+        "3",
+        "3π",
+        "2π",
+        "6π"
+      ],
+      "correct": 3,
+      "feedback": "极角每增加2π，极径增加3×2π＝6π。"
+    },
+    {
+      "id": "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral.shs-sel1-loci-p83-transfer",
+      "topic": "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral",
+      "transfer": true,
+      "hint": "两次极径相减，起始值2会抵消。",
+      "type": "number",
+      "prompt": "一条螺线满足 ρ＝2＋kθ，θ≥0，k＞0。沿同一射线相邻两圈相距8π。k 是多少？",
+      "value": 4,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "相邻两圈的极角差为2π，故2πk＝8π，解得 k＝4。"
+    },
+    {
+      "id": "math.curve-project-a-polar-radius-onto-signed-cartesian-axes.shs-sel1-loci-p84-basic",
+      "topic": "math.curve-project-a-polar-radius-onto-signed-cartesian-axes",
+      "transfer": false,
+      "hint": "余弦在第二象限为负。",
+      "type": "number",
+      "prompt": "极坐标（6，2π/3）对应的横坐标是多少？",
+      "value": -3,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "cos（2π/3）＝−1/2，横坐标为6×（−1/2）＝−3。"
+    },
+    {
+      "id": "math.curve-project-a-polar-radius-onto-signed-cartesian-axes.shs-sel1-loci-p84-transfer",
+      "topic": "math.curve-project-a-polar-radius-onto-signed-cartesian-axes",
+      "transfer": true,
+      "hint": "角在第三象限，参考角为π/6。",
+      "type": "choice",
+      "prompt": "极径为4，极角为7π/6。直角坐标是哪一组？",
+      "options": [
+        "（−2，−2√3）",
+        "（−2√3，−2）",
+        "（2√3，−2）",
+        "（−2√3，2）"
+      ],
+      "correct": 1,
+      "feedback": "横向投影为−4×√3/2，纵向投影为−4×1/2，两坐标都为负。"
+    },
+    {
+      "id": "math.trig-recover-from-tangent-and-quadrant.shs-sel1-loci-p85-basic",
+      "topic": "math.trig-recover-from-tangent-and-quadrant",
+      "transfer": false,
+      "hint": "正切为−1，再看横坐标的符号。",
+      "type": "choice",
+      "prompt": "点（−3，3）的极角是多少？",
+      "options": [
+        "π/4",
+        "5π/4",
+        "3π/4",
+        "7π/4"
+      ],
+      "correct": 2,
+      "feedback": "点在第二象限，参考角为π/4，所以极角为3π/4。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.trig-recover-from-tangent-and-quadrant.shs-sel1-loci-p85-transfer",
+      "topic": "math.trig-recover-from-tangent-and-quadrant",
+      "transfer": true,
+      "hint": "不能把零作分母，直接判断点所在的半轴。",
+      "type": "choice",
+      "prompt": "求点（0，−6）的极坐标。",
+      "options": [
+        "（6，π/2）",
+        "（0，3π/2）",
+        "（6，π）",
+        "（6，3π/2）"
+      ],
+      "correct": 3,
+      "feedback": "点在纵轴负半轴，距原点6，极角为3π/2。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor.shs-sel1-loci-p86-basic",
+      "topic": "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor",
+      "transfer": false,
+      "hint": "移到一边提取公因式。",
+      "type": "choice",
+      "prompt": "将 ρ²＝5ρ 化简为 ρ＝5，少了哪部分解？这里 ρ≥0。",
+      "options": [
+        "只有极点",
+        "整条极轴",
+        "半径为5的圆",
+        "没有少解"
+      ],
+      "correct": 0,
+      "feedback": "ρ（ρ−5）＝0 给出极点和半径为5的圆。直接约去 ρ 会漏掉极点。"
+    },
+    {
+      "id": "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor.shs-sel1-loci-p86-transfer",
+      "topic": "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor",
+      "transfer": true,
+      "hint": "把极角取为π/2再看后式。",
+      "type": "choice",
+      "prompt": "当 ρ≥0 且极角可取任意实数时，ρ²＝6ρcosθ 与 ρ＝6cosθ 表示的点集是否相同？",
+      "options": [
+        "不同，后式没有极点",
+        "相同，后式仍可取到极点",
+        "不同，前式只有极点",
+        "相同，两式都没有极点"
+      ],
+      "correct": 1,
+      "feedback": "非零极径下两式等价。令 θ＝π/2，后式仍能表示极点。两式的坐标对集合有差别，但表示的点集相同。"
+    },
+    {
+      "id": "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix.shs-sel1-loci-p87-basic",
+      "topic": "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix",
+      "transfer": false,
+      "hint": "把极径写成到准线距离的一半。",
+      "type": "choice",
+      "prompt": "焦点在极点，准线为 x＝6。点在准线左侧，到焦点与到准线的距离之比为1/2。哪个方程正确？",
+      "options": [
+        "ρ＝6/（1＋cosθ）",
+        "ρ＝3/（1−0.5cosθ）",
+        "ρ＝6/（1＋0.5cosθ）",
+        "ρ＝3/（1＋0.5cosθ）"
+      ],
+      "correct": 3,
+      "feedback": "由 ρ＝（6−ρcosθ）/2 得 ρ（1＋0.5cosθ）＝3。准线在右方，移项后分母含加号。"
+    },
+    {
+      "id": "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix.shs-sel1-loci-p87-transfer",
+      "topic": "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix",
+      "transfer": true,
+      "hint": "将 cosθ＝1/2 代入等距式。",
+      "type": "number",
+      "prompt": "以极点为焦点，准线为 x＝8。点在准线左侧，到焦点和到准线的距离相等。若 θ＝π/3，求极径的三倍。",
+      "value": 16,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "ρ＝8−ρ/2，整理得3ρ＝16。对应的横坐标为8/3，确在准线左侧。"
+    },
+    {
+      "id": "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius.shs-sel1-loci-p88-basic",
+      "topic": "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius",
+      "transfer": false,
+      "hint": "先求公共点处的余弦值。",
+      "type": "number",
+      "prompt": "ρ＝4 与 ρcosθ＝2 有几个公共点？约定 ρ≥0，0≤θ＜2π。",
+      "value": 2,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "cosθ＝1/2，对应π/3和5π/3两个方向，极径为4，所以得到两个不同的点。"
+    },
+    {
+      "id": "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius.shs-sel1-loci-p88-transfer",
+      "topic": "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius",
+      "transfer": true,
+      "hint": "令 u＝cosθ，检查方程（2＋u）u＝3 的根。",
+      "type": "choice",
+      "prompt": "曲线 ρ＝2＋cosθ 与直线 ρcosθ＝3 的公共点到极点有多远？约定 ρ≥0。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "没有公共点"
+      ],
+      "correct": 2,
+      "feedback": "由（u−1）（u＋3）＝0，舍去小于−1的根。u＝1 时 ρ＝3，代回两式均成立。"
     }
   ]
 }
