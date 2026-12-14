@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,846 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,889 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、化学、道德与法治增加 60 个选练入口。英语按图片和语境选择合适的日常表达。数学用翻折检验镜像，用中垂线与角平分线找等距位置。化学从图示和符号中辨别离子。道德与法治用校园事例练习沟通与合作。新增 43 个知识点、120 道诊断题和 64 条图谱关系，其中 20 条跨学科。 [小学英语原页练习](../../content/textbooks/english-primary-pep-starting-line-grade2-lower.md) · [北师大数学七下图形的轴对称](../../content/textbooks/math-junior-bnu-seven-lower-symmetry.md) · [高中化学原页选练](../../content/textbooks/chemistry-senior-sujiao-reaction-principles.md) · [小学道德与法治校园生活](../../content/textbooks/civics-pep-three-upper-campus-community.md)
 
 数学、语文、生物、地理增加 42 个选练入口。数学用全等三角形把池塘两端的距离移到岸边测量。语文从课文中找出支持阅读判断的依据。生物根据图表的记录范围检查结论。地理查阅四份原站存档，对照记录和原文。新增 16 个知识点、84 道诊断题和 36 条图谱关系，其中 14 条跨学科。补齐已登记的 3 处册次题组缺口。 [北师大数学七下三角形](../../content/textbooks/math-junior-bnu-seven-lower-triangles.md) · [统编语文原页选练](../../content/textbooks/chinese-junior-pep-grade8-lower.md) · [生物资料判读](../../content/textbooks/biology-follow-up-food-records-and-grassland-abstract.md) · [地理原始材料选练](../../content/textbooks/geography-original-sources-and-method-evidence.md)
 
