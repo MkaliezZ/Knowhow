@@ -176585,6 +176585,102 @@
       "unlocks": "math.recover-the-period-of-a-repeated-polyline-from-equivalent-vertices",
       "strength": "helpful",
       "reason": "将周期的整图平移条件用于有折点的图像，检查顶点与相邻斜率能否共同重合。"
+    },
+    {
+      "prerequisite": "chinese.summarize-a-main-claim-with-its-qualification",
+      "unlocks": "math.complex-verify-complex-multiplication-rules-and-zero-product-factors",
+      "strength": "helpful",
+      "reason": "把陈述中不能删掉的条件单列出来，在复数等式两侧消去同一个因子前，说明这个因子为什么非零。"
+    },
+    {
+      "prerequisite": "physics.find-the-resultant-displacement-from-two-perpendicular-legs",
+      "unlocks": "math.complex-find-a-multiplicative-reciprocal-and-check-it-gives-one",
+      "strength": "helpful",
+      "reason": "把垂直位移分量的平方和看作长度平方，辨认复数乘法逆元分母为何只有在两分量同时为零时才消失。"
+    },
+    {
+      "prerequisite": "chinese.preserve-conditional-direction-in-a-complex-sentence",
+      "unlocks": "math.shift-a-variable-to-build-positive-terms-before-applying-am-gm",
+      "strength": "helpful",
+      "reason": "先写出平移后两个量为正的条件，再判断能否同时满足等号条件，区分得到下界与实际取得最小值。"
+    },
+    {
+      "prerequisite": "physics.choose-a-pressure-control-when-both-force-and-area-change",
+      "unlocks": "math.bound-the-sum-of-a-positive-ratio-and-its-reciprocal-and-check-scaled-equality",
+      "strength": "helpful",
+      "reason": "在固定作用力下把面积比与压强比写成互为倒数的正量，再比较两项和在什么条件下最小。"
+    },
+    {
+      "prerequisite": "it.senior-decode-binary-fields-with-a-shared-format",
+      "unlocks": "math.complex-equate-real-and-imaginary-parts-to-compare-complex-numbers",
+      "strength": "helpful",
+      "reason": "还原一条记录时按字段一一核对，把同样的方法用于两个复数相等时分别列实部和虚部方程。"
+    },
+    {
+      "prerequisite": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+      "unlocks": "math.complex-check-when-real-number-order-does-not-extend-to-complex-numbers",
+      "strength": "helpful",
+      "reason": "检验“模相同则复数相同”时给出两个模相同而分量不同的例子，说明反例破坏了哪一步推断。"
+    },
+    {
+      "prerequisite": "physics.interpret-force-diagram-point-direction-magnitude",
+      "unlocks": "math.complex-interpret-multiplication-by-a-fixed-complex-number-as-rotation-and-scaling",
+      "strength": "helpful",
+      "reason": "先把有向线段的长度和方向分开记录，再分别用复数乘数的模和辐角描述伸缩与旋转。"
+    },
+    {
+      "prerequisite": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "unlocks": "math.complex-read-real-and-imaginary-coefficients-in-standard-form",
+      "strength": "helpful",
+      "reason": "先约定坐标轴正向再读取带符号的位移分量，把复平面上沿虚轴负方向的分量记为负的虚部。"
+    },
+    {
+      "prerequisite": "it.senior-translate-and-check-a-bounded-algorithm",
+      "unlocks": "math.solve-an-exponential-equation-by-substituting-a-strictly-positive-new-variable",
+      "strength": "helpful",
+      "reason": "把换元后的各个候选值送入正值判断分支，确认只有符合指数幂值域的结果能继续还原自变量。"
+    },
+    {
+      "prerequisite": "geography.shade-hypsometric-bands-by-legend-instead-of-assigning-one-height-to-a-color",
+      "unlocks": "math.derive-feasible-center-distance-ranges-for-two-moving-circles",
+      "strength": "helpful",
+      "reason": "按图例边界检查临界海拔归入哪一档，把相同的端点检验用在刚好接触是否合格的几何范围中。"
+    },
+    {
+      "prerequisite": "geography.distinguish-straight-map-distance-and-a-canal-route",
+      "unlocks": "math.substitute-equal-tangent-segments-to-simplify-a-composite-perimeter",
+      "strength": "helpful",
+      "reason": "先在图上标明沿线里程与两点直线距离，重写折线路径长度时逐段核对实际走过的边，排除重复计数。"
+    },
+    {
+      "prerequisite": "geography.china-three-elevation-steps-profile-and-river-direction",
+      "unlocks": "math.space-draw-an-oblique-sketch-with-the-45-degree-half-depth-rule",
+      "strength": "helpful",
+      "reason": "把地形剖面上的水平距离与海拔刻度分开读取，在斜二测图中分别追踪各轴的方向与长度变化。"
+    },
+    {
+      "prerequisite": "geography.read-karez-flow-direction-from-the-underground-channel-profile",
+      "unlocks": "math.space-choose-visible-and-hidden-edges-for-an-oblique-solid-sketch",
+      "strength": "helpful",
+      "reason": "从剖面图辨认地下结构及遮挡它的地面，再按观察方向判断几何体上哪些棱被遮住。"
+    },
+    {
+      "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+      "unlocks": "math.compare-aligned-front-and-side-heights-in-a-single-row-block-layout",
+      "strength": "helpful",
+      "reason": "先交代观察方向和参照物，再说明同一排积木在正面投影和端面投影中分别留下哪些高度。"
+    },
+    {
+      "prerequisite": "chinese.screen-candidates-by-required-conditions-without-treating-a-pass-as-proof",
+      "unlocks": "math.apply-a-fixed-product-model-to-physical-bounds-on-both-quantities",
+      "strength": "helpful",
+      "reason": "把两个必须同时满足的要求列成筛选表，用它检查反比例函数上的点是否同时落在输入和输出的许可范围。"
+    },
+    {
+      "prerequisite": "physics.scalars-speed",
+      "unlocks": "math.fit-an-inverse-model-by-averaging-measured-products-and-checking-residuals",
+      "strength": "helpful",
+      "reason": "把路程固定时的速度与时间相乘，比较多次记录得到的路程是否一致，再核对其余记录偏离估计值的程度。"
     }
   ],
   "questions": [
