@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 26,431 个知识点和发展目标，以及 139,038 道诊断题。39,424 条关系包含 32,158 条学科内关系和 7,266 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 10,358 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,400 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,330 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 26,488 个知识点和发展目标，以及 139,176 道诊断题。39,511 条关系包含 32,219 条学科内关系和 7,292 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 10,415 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,429 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,330 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、物理、地理增加 69 个选练入口。英语结合分镜、旁白和对白练习复述故事，按顺序说明动画制作步骤。数学用分贝差还原声强比，根据计算尺上的等距刻度判断倍率。物理用天体观测记录比较中心距离和运行周期。地理结合区域图和统计资料，解释自然条件与经济活动的联系。新增 57 个知识点、138 道诊断题和 87 条图谱关系，其中 26 条跨学科。 [沪教八下英语漫画与动画](content/textbooks/english-junior-shanghai-grade8-lower-comics.md) · [沪教数学必修第一册幂、指数与对数](content/textbooks/math-senior-shanghai-required-one-powers-logarithms.md) · [鲁科高中物理必修第二册万有引力定律及航天](content/textbooks/physics-senior-luke-required-second-gravity-evidence.md) · [粤教粤人版地理八下区域资源与经济](content/textbooks/geography-junior-guangdong-eight-lower-regional-resources.md)
 
 数学、地理、道德与法治增加 71 个选练入口。数学从平方相等的两种可能练到分式不等式，求最值时还要检查取等条件。地理依据地图和统计资料判断不同区域如何协作。道德与法治从班级生活出发，练习提出建议和参与共同决定。新增 48 个知识点、142 道诊断题和 74 条图谱关系，其中 26 条跨学科。 [沪教数学必修第一册等式与不等式](content/textbooks/math-senior-shanghai-required-one-equalities-inequalities.md) · [商务星球版地理八下区域协调发展](content/textbooks/geography-junior-star-map-eight-lower-regional-coordination.md) · [五四学制道德与法治四上班集体](content/textbooks/civics-primary-pep-five-four-grade4-upper-class-community.md)
 
