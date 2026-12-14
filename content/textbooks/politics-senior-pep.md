@@ -187,3 +187,20 @@
 第48页按同品同质的记录，分别算每小时产量和每件劳动时间。统一单位后两者互为倒数；总产量更多，不一定每劳动小时的产量也更多。数学中的倒数检验帮助核对两个数值和单位。题目不据生产率替个人计算工资或作经济建议。[第48页原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/53.jpg)
 
 本次新增2个知识点、4道教材专属选择题和2个原课名入口，实际独立活动为2项。《必修2 经济与社会》已登记23→25、同册已配11→13，原12个未配保持；道德与法治原5处缺口也维持。课堂讨论须保留学生自己的时间线、计算与解释，选择题不替代调查或实践验收。
+
+## 必修3社区公共事务与法治记录原页选练
+
+统编《政治与法治》新增十组原页选练。高一入口练习区分社区意见、执行记录和公开资料，并用法律援助故事与自编卷宗评估参与机会。题目中的案例、数字和文档均为课堂材料。
+
+| 印刷页／国家平台图号 | 教材栏目 | 选练目标 |
+| --- | --- | --- |
+| [67／72](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/507cf8b4-327e-41ad-9f6d-babb59f5eef1.t/zh-CN/1772437699287/transcode/image/72.jpg) | 第六课 我国的基本政治制度 · 基层群众自治制度 | 区分居民建议、拟订条款和已确认规则 |
+| [68／73](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/507cf8b4-327e-41ad-9f6d-babb59f5eef1.t/zh-CN/1772437699287/transcode/image/73.jpg) | 第六课 我国的基本政治制度 · 基层群众自治制度 | 用同口径试行记录检验公共服务调整 |
+| [69／74](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/507cf8b4-327e-41ad-9f6d-babb59f5eef1.t/zh-CN/1772437699287/transcode/image/74.jpg) | 第六课 我国的基本政治制度 · 基层群众自治制度 | 从公开凭据区分情况公告与群众评议 |
+| [71／76](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/507cf8b4-327e-41ad-9f6d-babb59f5eef1.t/zh-CN/1772437699287/transcode/image/76.jpg) | 第二单元综合探究 · 在党的领导下实现人民当家作主 | 先把社区公共议题改写成可核查的问题 |
+| [72／77](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/507cf8b4-327e-41ad-9f6d-babb59f5eef1.t/zh-CN/1772437699287/transcode/image/77.jpg) | 第二单元综合探究 · 在党的领导下实现人民当家作主 | 用日期、对象和取证方式交叉核对公共记录 |
+| [93／98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/507cf8b4-327e-41ad-9f6d-babb59f5eef1.t/zh-CN/1772437699287/transcode/image/98.jpg) | 第八课 法治中国建设 · 法治社会 | 用利益相关方表核对社区草案的意见来源 |
+| [95／100](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/507cf8b4-327e-41ad-9f6d-babb59f5eef1.t/zh-CN/1772437699287/transcode/image/100.jpg) | 第八课 法治中国建设 · 法治社会 | 用服务过程辨认法律援助如何支持参加程序 |
+| [96／101](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/507cf8b4-327e-41ad-9f6d-babb59f5eef1.t/zh-CN/1772437699287/transcode/image/101.jpg) | 第八课 法治中国建设 · 法治社会 | 分开查专业帮助的获得记录和协商结果 |
+| [99／104](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/507cf8b4-327e-41ad-9f6d-babb59f5eef1.t/zh-CN/1772437699287/transcode/image/104.jpg) | 第九课 全面推进依法治国的基本要求 · 科学立法 | 按日期和文件状态核对意见进入哪一步 |
+| [106／111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/507cf8b4-327e-41ad-9f6d-babb59f5eef1.t/zh-CN/1772437699287/transcode/image/111.jpg) | 第九课 全面推进依法治国的基本要求 · 公正司法 | 读公开流程与结论记录，判断各自的证明范围 |

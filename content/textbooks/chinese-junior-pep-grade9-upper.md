@@ -149,3 +149,26 @@
 | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/59.jpg) | 用两句相照应的文字支持对“忧”的解释 | 思考题要求结合具体语句分析写景、抒情与议论，末段列出在朝与在野两种位置中的忧思。 |
 | [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/144.jpg) | 从所在位置辨别两个“之”的作用 | 正文在同页分别写“小大之狱”和“故克之”，页下注又释“狱”为诉讼案件，可据语序和上下文区分连接与代称。 |
 | [第 154 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/161.jpg) | 补出判断关系并保留被说明的人 | 本页综合实践把判断句、被动句和倒装句并列，在判断句一栏用陈胜与籍贯举例，要求整理结构相同的句子。 |
+
+## 第四单元 · 小说细读、人物志与小小说
+
+新增 14 组教材原页选练，每组含一道基础题和一道迁移题。本版册在公库底稿有 50 个登记知识点、50 个同版配对；本次新增后分别为 64 和 64。
+
+每页练习结合原书阅读或写作任务。题组涵盖人物观察、叙述判断、场景节奏、归档小说人物和按前提改写。小小说成稿及修改过程可用课堂作品取证。
+
+| 印刷页 | 教材栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/79.jpg) | 《故乡》· 观察者的比喻 | 把人物外形比喻归回叙述者的观察 |
+| [第 75 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/82.jpg) | 《故乡》· 物品细节与注释 | 用注释解释人物选择物品的生活根据 |
+| [第 79 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/86.jpg) | 《我的叔叔于勒》· 评价与比较前提 | 比较不同处境下对同类行为的评价 |
+| [第 80 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/87.jpg) | 《我的叔叔于勒》· 推测的标记 | 概述人物动机时保留叙述者的推测语气 |
+| [第 83 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/90.jpg) | 《我的叔叔于勒》· 支付细节 | 按动作对象分清支付行为和旁人评价 |
+| [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/93.jpg) | 《孤独之旅》· 旁批预测 | 把小说旁批的预期写成后文可核对的问题 |
+| [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/94.jpg) | 《孤独之旅》· 环境和拟人 | 由动物拟人读人物处境的映照 |
+| [第 91 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/98.jpg) | 《孤独之旅》· 场景节奏 | 用从急促动作到慢速观察的变化辨认叙事节奏 |
+| [第 96 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/103.jpg) | 《蒲柳人家》· 条件与和解 | 核对两方商议结果中不同时间的约定 |
+| [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/106.jpg) | 《蒲柳人家》· 座次与视角 | 从高低座次以及人物视线读出情境感受 |
+| [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/107.jpg) | 《蒲柳人家》· 评价转变 | 找出新事实怎样改变人物对一次安排的评价 |
+| [第 103 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/110.jpg) | 阅读综合实践 · 人物志 | 按同一字段整理小说人物志中的出处、事件和评价 |
+| [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/111.jpg) | 阅读综合实践 · 条件改写 | 在小说假设改写中换一个前提并维持其余情境 |
+| [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a8b13ab7-7eef-4dc7-a3c7-8009ba65ce11.t/zh-CN/1787023080892/transcode/image/113.jpg) | 写作 · 小小说 | 用相隔一段时间的两次细小动作让主题可回读 |

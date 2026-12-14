@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,738 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 717 个在库点待配，其中艺术有 234 个，科学有 100 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,764 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 717 个在库点待配，其中艺术有 234 个，科学有 100 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+语文、道德与法治、思想政治、生物增加 41 个选练入口。九上语文从小说原页比较人物、叙述和写作线索。五四学制四下道德与法治增加课堂情境选练。高中思想政治结合教材原页辨认材料能支持的结论。生物按原文练习区分审核与反馈、限定调查结论和解释比例变化。新增 34 个知识点、82 道诊断题和 49 条图谱关系，其中 13 条跨学科。补齐已登记的 2 处册次题组缺口。 [语文九上小说阅读](../../content/textbooks/chinese-junior-pep-grade9-upper.md) · [四下道德与法治](../../content/textbooks/civics-primary-five-four-grade4-lower-classroom-activities.md) · [高中思想政治原页选练](../../content/textbooks/politics-senior-pep.md) · [生物公开资料判读](../../content/textbooks/biology-school-reports-and-records.md)
 
 英语、数学、地理、化学增加 35 个选练入口。八上英语从交流场景辨认说话目的和回应方式。数学从统计资料、调查问题和透视图示练习核对结论。地理结合水资源公报、空气质量记录和地图原文判断证据。化学从流程箭头和进出口记录区分单程与全流程转化率。网页按原文小节核验，单独统计。新增 13 个知识点、70 道诊断题和 24 条图谱关系，其中 7 条跨学科。 [人教英语八上交流表达](../../content/textbooks/english-junior-pep-grade8-upper.md) · [数学专题原文](../../content/textbooks/math-senior-historical-and-extension.md) · [地理专题原文](../../content/textbooks/geography-registered-original-web-sections.md) · [化学流程与转化率](../../content/textbooks/chemistry-measurement-and-reactant-source-practice.md)
 

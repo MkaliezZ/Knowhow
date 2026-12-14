@@ -28162,6 +28162,21 @@
             "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.q1",
             "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.ethics-review-transfer"
           ]
+        },
+        {
+          "name": "世界卫生组织公众教育原始问答",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "Emergencies: Risk communication · public information and trust · 把意见收集与事前审核分开",
+          "location": "机构网页原节。问答将公众与专业人员之间的信息和意见交换列为沟通的一部分。",
+          "reference": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication#accordion-region-1",
+          "band": "高中",
+          "reader": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication",
+          "diagnostic_questions": [
+            "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.public-records-r228-feedback-basic",
+            "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.public-records-r228-feedback-transfer"
+          ]
         }
       ]
     },
@@ -28219,6 +28234,21 @@
           "diagnostic_questions": [
             "biology.biotech-responsible-science-communication-audience-and-uncertainty.evidence-update-basic",
             "biology.biotech-responsible-science-communication-audience-and-uncertainty.evidence-update-transfer"
+          ]
+        },
+        {
+          "name": "世界卫生组织公众教育原始问答",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "unit": "机构配套案例",
+          "chapter": "Emergencies: Risk communication · public information and trust · 用证据的适用范围改写标题",
+          "location": "机构网页原节。问答讨论如实说明已知事实和不确定之处与建立信任的联系。",
+          "reference": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication#accordion-region-3",
+          "band": "高中",
+          "reader": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication",
+          "diagnostic_questions": [
+            "biology.biotech-responsible-science-communication-audience-and-uncertainty.public-records-r228-limits-basic",
+            "biology.biotech-responsible-science-communication-audience-and-uncertainty.public-records-r228-limits-transfer"
           ]
         }
       ]
@@ -28893,6 +28923,21 @@
           "diagnostic_questions": [
             "biology.elective-immunization-record-eligible-denominator.pep-bio8u-crossread-p48-basic",
             "biology.elective-immunization-record-eligible-denominator.pep-bio8u-crossread-p48-transfer"
+          ]
+        },
+        {
+          "name": "世界卫生组织（高中选修专题资料）",
+          "volume": "免疫覆盖率的行政统计方法",
+          "grade": 12,
+          "unit": "传染病与防控",
+          "chapter": "目标人群分母和接种登记分子 · 查出分母更新造成的比例变化",
+          "location": "机构网页原节。原文说明行政统计所用的目标人群剂次和估计的目标人群总数。",
+          "reference": "https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/administrative-method#PageContent_C076_Col01",
+          "band": "高中",
+          "reader": "https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/administrative-method",
+          "diagnostic_questions": [
+            "biology.elective-immunization-record-eligible-denominator.public-records-r228-eligible-basic",
+            "biology.elective-immunization-record-eligible-denominator.public-records-r228-eligible-transfer"
           ]
         }
       ]
@@ -44140,6 +44185,18 @@
       "unlocks": "biology.separate-habitat-types-and-ecosystem-service-records-when-comparing-forest-scenes",
       "strength": "helpful",
       "reason": "将同空间范围的土地覆盖对照法转入照片与径流资料，分开记录林地外观与可比较的水文服务。"
+    },
+    {
+      "prerequisite": "math.trend-point-pattern-describes-association-not-cause",
+      "unlocks": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
+      "strength": "helpful",
+      "reason": "辨析统计图所能支持的结论后，把证据的适用范围写进面向读者的说明。"
+    },
+    {
+      "prerequisite": "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+      "unlocks": "biology.elective-immunization-record-eligible-denominator",
+      "strength": "helpful",
+      "reason": "先对齐统计对象与基准量，再分辨比例变化来自登记数还是目标人数的修订。"
     }
   ],
   "questions": [
@@ -92389,6 +92446,108 @@
       "correct": 3,
       "hint": "把原来的题目分类和新图要回答的现象分开。",
       "feedback": "过程图应让读者查到具体观测时间地点和箭头含义，才能判断结论范围。"
+    },
+    {
+      "id": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.public-records-r228-feedback-basic",
+      "type": "choice",
+      "topic": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles",
+      "prompt": "校园科技展同时安排两件事。甲在开展调查前核对匿名方案，乙听取来访者的疑问并带回给解说员。哪一种分工描述最准确？",
+      "options": [
+        "甲在做事前审核，乙在收集反馈",
+        "甲乙都只在作批准决定",
+        "只能由乙决定调查能否开展",
+        "甲乙都没有接触任何信息"
+      ],
+      "correct": 0,
+      "hint": "看两人分别在核对方案还是交换意见。",
+      "feedback": "甲是在开展前检查方案，乙把公众疑问带回给解说员。收集疑问不等于对调查方案作出审核决定。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.public-records-r228-feedback-transfer",
+      "type": "choice",
+      "topic": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles",
+      "prompt": "开放日留言中，许多人表示看不懂图例。团队如何记录这条意见，才便于以后核实它有没有得到回应？",
+      "options": [
+        "在审核表上补记“全部通过”",
+        "把所有问题都列成赞成票",
+        "保存问题原意、图例修订前后版本和回访意见",
+        "只保留当天参观总人数"
+      ],
+      "correct": 2,
+      "hint": "要能串起问题、处理和反馈三个环节。",
+      "feedback": "原问题说明障碍在哪里，改前改后版本说明团队做了什么，回访意见帮助判断解释是否清楚。参观人数没有提供这些证据。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "biology.biotech-responsible-science-communication-audience-and-uncertainty.public-records-r228-limits-basic",
+      "type": "choice",
+      "topic": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
+      "prompt": "一则校园调查只收回一个班的问卷。哪个标题能让读者一眼看出证据的边界？",
+      "options": [
+        "全市学生都选择了同一项",
+        "本次回收的一个班问卷中，过半选择甲项",
+        "所有未回复者都不同意",
+        "这次结果说明今后各届都会如此"
+      ],
+      "correct": 1,
+      "hint": "哪句话标出实际回收的范围？",
+      "feedback": "明确回答来自哪个班的已回收问卷，便于读者区分已观察的选择与未纳入调查的人群。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "biology.biotech-responsible-science-communication-audience-and-uncertainty.public-records-r228-limits-transfer",
+      "type": "choice",
+      "topic": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
+      "prompt": "编辑收到两份报道，一份有署名且注明依据同一轮调查，另一份摘自前一份。怎样避免误导读者？",
+      "options": [
+        "把转载说成第二次独立调查",
+        "去掉署名和调查范围",
+        "用两份报道证明其他班结果相同",
+        "标明共同来源，保留样本范围，另列尚无法判断的问题"
+      ],
+      "correct": 3,
+      "hint": "追溯两份报道背后各有几次独立取样。",
+      "feedback": "两次刊发来自同一轮调查。列出共同来源能避免重复计算，保留样本范围和仍未知的问题，便于读者核对。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "biology.elective-immunization-record-eligible-denominator.public-records-r228-eligible-basic",
+      "type": "choice",
+      "topic": "biology.elective-immunization-record-eligible-denominator",
+      "prompt": "虚构统计卡只跟踪同一年度的一项指定剂次。目标人群估计有 500 人，其中登记该剂次 400 人次，每人只计一次。另有 30 人次不在本组。该组登记覆盖率是多少？",
+      "options": [
+        "86%",
+        "75%",
+        "80%",
+        "92%"
+      ],
+      "correct": 2,
+      "hint": "先把不属于目标人群的记录移出分子。",
+      "feedback": "分子是本组对应剂次的 400 人次，分母是该组估计人数 500。400÷500＝80%。另组的 30 人次不应计入。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "biology.elective-immunization-record-eligible-denominator.public-records-r228-eligible-transfer",
+      "type": "choice",
+      "topic": "biology.elective-immunization-record-eligible-denominator",
+      "prompt": "两版虚构年报的同一组登记数都是 360。旧版估计目标人群为 400 人，新版修订为 450 人。只根据这些数，怎样解释 90% 变成 80%？",
+      "options": [
+        "登记数下降了 10%",
+        "目标人数的估计上调，登记数没变",
+        "新增了 50 条登记",
+        "两份结果应当都等于 85%"
+      ],
+      "correct": 1,
+      "hint": "把两个百分数都写成分数，比较变化的是哪一项。",
+      "feedback": "360÷400＝90%，360÷450＝80%。差异为 10 个百分点，能由分母修订解释。两版登记绝对数相同。",
+      "textbook_only": true,
+      "transfer": true
     }
   ]
 }
