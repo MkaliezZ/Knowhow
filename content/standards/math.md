@@ -260,6 +260,8 @@
 
 ## 沪教版五四学制四年级上册《运算律》
 
+沪教版数学四上第 40–51 页有 12 组原页练习，从按级读数到判断近似值的范围。 [数级和近似数](../textbooks/math-primary-shanghai-four-upper-large-numbers.md)
+
 沪教版数学四上第 25–39 页有 15 组原页练习，从合并分步算式到比较工作效率。 [综合算式和工作效率](../textbooks/math-primary-shanghai-four-upper-operations.md)
 
 沪教版数学四上新增 12 组原页练习，先用逆运算找回未知数，再查出分配律漏乘了几份。 [运算关系与验算](../textbooks/math-primary-shanghai-four-upper-inverse.md)

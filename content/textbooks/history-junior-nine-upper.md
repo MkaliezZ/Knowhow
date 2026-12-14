@@ -1,6 +1,6 @@
 # 统编九年级上册历史逐页选练
 
-本册登记的 128 个知识点均可从教材原页进入基础题与迁移题。逐课表和补充选练可分别按纸书页定位。学习页依次选择历史、初中、九年级、统编版、九年级上册，再按课或具体页选择。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial)
+本册登记的 142 个知识点均可从教材原页进入基础题与迁移题。逐课表和补充选练可分别按纸书页定位。学习页依次选择历史、初中、九年级、统编版、九年级上册，再按课或具体页选择。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial)
 
 第 34 页从罗马帝国分裂讲到西罗马灭亡，第 47 页从东罗马继续存在讲起，两处题组分别检验。第 109 页的工业产量和第 112 页的童工劳动条件也使用不同的题组。第 4 页教材提供化石材料，碳十四测年方法属于题中给出的拓展情境。
 
@@ -101,6 +101,27 @@
 | [第 66 页](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=71) | 用湖区城市和农田遗迹解释阿兹特克的地方适应 | 可在本页核对阿兹特克、特诺奇蒂特兰、浮动园地。 |
 | [第 67 页](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=72) | 从印加道路图中分清现代底图和历史路线 | 根据图例和底图年代说明哪些线表示古道，哪些线只用于确定今天的位置。 |
 | [第 67 页](https://jks-ai.bdfz.net/pdf/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c#page=72) | 用安第斯道路、梯田和结绳资料认识印加治理 | 用印加道路和邮驿图辨认交通网络，再判断某一件货物的实际路线还缺什么证据。 |
+
+## 中古世界的城市与交流史料选练
+
+第7—12课与第四单元导入新增 14 组原页活动。练习包括读分期图、核对身份与判决、从邀请信区分拟议和实际到达，以及辨认译本和地图图像能支持的判断。题目另给的档案和摹图均为课堂模拟，纸面可以独立作答。
+
+| 印刷页 | 教材栏目 | 练习任务 |
+| --- | --- | --- |
+| [第 39 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/44.jpg) | 第7课 法兰克王国和西欧封建制度 · 地图 | 分读查理曼帝国图中的早期面积和稍后的分割线 |
+| [第 43 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/48.jpg) | 第8课 西欧的城市和大学 · 西蒙案导入 | 分别标注西蒙的身份主张、陪审认定和个案效力 |
+| [第 44 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/49.jpg) | 第8课 西欧的城市和大学 · 读地图 | 从主要城市点位图读分布，不用等大圆点排人口 |
+| [第 45 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/50.jpg) | 第8课 西欧的城市和大学 · 大学的兴起 | 用相同管理问题对比博洛尼亚学生团体与巴黎教师团体 |
+| [第 46 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/51.jpg) | 第8课 西欧的城市和大学 · 材料研读 | 从亨利三世邀请信区分许诺条件与师生实际到达 |
+| [第 47 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/52.jpg) | 第9课 拜占庭帝国 · 相关史事 | 区分当时的罗马自称与后世使用的拜占庭名称 |
+| [第 50 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/55.jpg) | 第9课 拜占庭帝国 · 拜占庭文化 | 对照普罗柯比两部著作，按问题选择材料并保留局限 |
+| [第 53 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/58.jpg) | 第四单元 中古时期的亚洲、非洲和美洲 · 单元年表 | 在跨区域历史年表上区分约略同世纪与可证的先后 |
+| [第 56 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/61.jpg) | 第10课 封建时代的日本 · 材料研读 | 先定位惠日等人的建议，再寻找实际采用的后续证据 |
+| [第 60 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/65.jpg) | 第11课 阿拉伯帝国 · 巴格达示意图 | 按图例分出巴格达初建圆城和后来城市范围 |
+| [第 61 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/66.jpg) | 第11课 阿拉伯帝国 · 拉丁文《医典》书影 | 用译本书影区别一种译文的存在与作品写成日期 |
+| [第 62 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/67.jpg) | 第11课 阿拉伯帝国 · 商业活动示意图 | 沿图例区分跨地区商路和同一时期的政治疆界 |
+| [第 63 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/68.jpg) | 第12课 中古时期的非洲和美洲 · 导入图像 | 把曼萨·穆萨手持金块的构图用作地图表现史证据 |
+| [第 65 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/70.jpg) | 第12课 中古时期的非洲和美洲 · 古代美洲文明示意图 | 先按图例检查文明分布标签的年代再作同时性判断 |
 
 ## 第13课 西欧经济社会发展与文艺复兴运动
 
