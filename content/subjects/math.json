@@ -10636,6 +10636,21 @@
             "math.mixed-operations-priority-and-parentheses.four-lower-104-basic",
             "math.mixed-operations-priority-and-parentheses.four-lower-104-transfer"
           ]
+        },
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第25页 · 先找互不依赖的两步计算",
+          "location": "印刷第 25 页（国家平台第 32 图）。没有括号时先算乘除。加减号两边若各有一组独立的乘除，可以分别算出两个结果再合并。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/32.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.mixed-operations-priority-and-parentheses.sh4u-operations-p25-basic",
+            "math.mixed-operations-priority-and-parentheses.sh4u-operations-p25-transfer"
+          ]
         }
       ]
     },
@@ -126634,6 +126649,21 @@
             "math.compare-average-daily-output-from-unequal-observation-days.sujiao4u-p7-basic",
             "math.compare-average-daily-output-from-unequal-observation-days.sujiao4u-p7-transfer"
           ]
+        },
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第34页 · 统一到每小时再比较两人的工作快慢",
+          "location": "印刷第 34 页（国家平台第 41 图）。总数与工作时间都不同时，分别用完成的数量除以所用时间，统一到每小时后才好比较。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/41.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.compare-average-daily-output-from-unequal-observation-days.sh4u-operations-p34-basic",
+            "math.compare-average-daily-output-from-unequal-observation-days.sh4u-operations-p34-transfer"
+          ]
         }
       ]
     },
@@ -131757,6 +131787,396 @@
           "diagnostic_questions": [
             "math.quantify-an-omitted-distributive-copy.sh4u-inverse-p20-basic",
             "math.quantify-an-omitted-distributive-copy.sh4u-inverse-p20-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.separate-independent-brackets-from-shared-operands",
+      "title": "辨认两处小括号能否分别计算",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题",
+      "goal": "左右两处括号各自取用不同的数时，分别算好两处，再按中间的运算符号连接。",
+      "explanation": "左右两处括号各自取用不同的数时，分别算好两处，再按中间的运算符号连接。保留尚未用到的项。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第26页 · 辨认两处小括号能否分别计算",
+          "location": "印刷第 26 页（国家平台第 33 图）。左右两处括号各自取用不同的数时，分别算好两处，再按中间的运算符号连接。保留尚未用到的项。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/33.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.separate-independent-brackets-from-shared-operands.sh4u-operations-p26-basic",
+            "math.separate-independent-brackets-from-shared-operands.sh4u-operations-p26-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.keep-the-outer-operation-in-nested-brackets",
+      "title": "拆去一层括号时保留外层运算",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题",
+      "goal": "能拆去一层括号时保留外层运算，并用原始条件核对结果。",
+      "explanation": "小括号在中括号里面时，先把小括号换成它的计算结果，外面的中括号和运算符号照写。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第27页 · 拆去一层括号时保留外层运算",
+          "location": "印刷第 27 页（国家平台第 34 图）。小括号在中括号里面时，先把小括号换成它的计算结果，外面的中括号和运算符号照写。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/34.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.keep-the-outer-operation-in-nested-brackets.sh4u-operations-p27-basic",
+            "math.keep-the-outer-operation-in-nested-brackets.sh4u-operations-p27-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.replace-an-intermediate-result-with-its-producing-expression",
+      "title": "把中间数换回得到它的算式",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题",
+      "goal": "能把中间数换回得到它的算式，并用原始条件核对结果。",
+      "explanation": "从最后一步往前找，一个结果若来自前一步，就把这个位置换回产生它的式子，其他数的位置不动。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第28页 · 把中间数换回得到它的算式",
+          "location": "印刷第 28 页（国家平台第 35 图）。从最后一步往前找，一个结果若来自前一步，就把这个位置换回产生它的式子，其他数的位置不动。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/35.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.replace-an-intermediate-result-with-its-producing-expression.sh4u-operations-p28-basic",
+            "math.replace-an-intermediate-result-with-its-producing-expression.sh4u-operations-p28-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.use-every-number-once-without-brackets",
+      "title": "同时核对数字使用次数和运算顺序",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题",
+      "goal": "按规定的四个数列式时，先核对每个数是否恰好出现一次，再按运算顺序验算结果。",
+      "explanation": "按规定的四个数列式时，先核对每个数是否恰好出现一次，再按运算顺序验算结果。两项条件要同时成立。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第29页 · 同时核对数字使用次数和运算顺序",
+          "location": "印刷第 29 页（国家平台第 36 图）。按规定的四个数列式时，先核对每个数是否恰好出现一次，再按运算顺序验算结果。两项条件要同时成立。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/36.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.use-every-number-once-without-brackets.sh4u-operations-p29-basic",
+            "math.use-every-number-once-without-brackets.sh4u-operations-p29-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.protect-the-whole-divisor-when-merging-steps",
+      "title": "合并算式时保留整个除数",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题",
+      "goal": "能合并算式时保留整个除数，并用原始条件核对结果。",
+      "explanation": "除数若由前一步的除法求出，替换时要把那一步用括号括起来，否则会按连除从左往右计算。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第30页 · 合并算式时保留整个除数",
+          "location": "印刷第 30 页（国家平台第 37 图）。除数若由前一步的除法求出，替换时要把那一步用括号括起来，否则会按连除从左往右计算。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/37.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.protect-the-whole-divisor-when-merging-steps.sh4u-operations-p30-basic",
+            "math.protect-the-whole-divisor-when-merging-steps.sh4u-operations-p30-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.reverse-a-two-stage-machine-in-reverse-order",
+      "title": "按相反的次序倒推两步运算",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题",
+      "goal": "从最后的结果往回走，先撤销最后一步，再撤销前一步。",
+      "explanation": "从最后的结果往回走，先撤销最后一步，再撤销前一步。每次都要用原来那一步的逆运算。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第31页 · 按相反的次序倒推两步运算",
+          "location": "印刷第 31 页（国家平台第 38 图）。从最后的结果往回走，先撤销最后一步，再撤销前一步。每次都要用原来那一步的逆运算。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/38.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.reverse-a-two-stage-machine-in-reverse-order.sh4u-operations-p31-basic",
+            "math.reverse-a-two-stage-machine-in-reverse-order.sh4u-operations-p31-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.check-a-verbal-operation-against-the-final-step",
+      "title": "用题意中最后一步核对综合算式",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题 · 小练习（3）",
+      "goal": "能用题意中最后一步核对综合算式，并用原始条件核对结果。",
+      "explanation": "先说出最后求的是和、差、积还是商，再检查综合算式中最后算的部分是否与题意一致。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 小练习（3） · 第32页 · 用题意中最后一步核对综合算式",
+          "location": "印刷第 32 页（国家平台第 39 图）。先说出最后求的是和、差、积还是商，再检查综合算式中最后算的部分是否与题意一致。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/39.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.check-a-verbal-operation-against-the-final-step.sh4u-operations-p32-basic",
+            "math.check-a-verbal-operation-against-the-final-step.sh4u-operations-p32-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.reconstruct-a-starting-balance-from-later-deposits-and-spending",
+      "title": "从收支表的期末余额倒推期初存款",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题 · 小练习（3）",
+      "goal": "能从收支表的期末余额倒推期初存款，并用原始条件核对结果。",
+      "explanation": "按日期从后向前看，遇到支出就加回，遇到存入就扣去，直到回到要找的那一天。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 小练习（3） · 第33页 · 从收支表的期末余额倒推期初存款",
+          "location": "印刷第 33 页（国家平台第 40 图）。按日期从后向前看，遇到支出就加回，遇到存入就扣去，直到回到要找的那一天。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/40.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.reconstruct-a-starting-balance-from-later-deposits-and-spending.sh4u-operations-p33-basic",
+            "math.reconstruct-a-starting-balance-from-later-deposits-and-spending.sh4u-operations-p33-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.match-the-time-unit-to-a-work-rate-before-multiplying",
+      "title": "把工作时间换成与效率相同的单位",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题",
+      "goal": "表格里的工作效率可能按月、按天或按小时记录。",
+      "explanation": "表格里的工作效率可能按月、按天或按小时记录。先把工作时间改写成对应的单位，再乘每个单位时间完成的数量。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第35页 · 把工作时间换成与效率相同的单位",
+          "location": "印刷第 35 页（国家平台第 42 图）。表格里的工作效率可能按月、按天或按小时记录。先把工作时间改写成对应的单位，再乘每个单位时间完成的数量。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/42.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.match-the-time-unit-to-a-work-rate-before-multiplying.sh4u-operations-p35-basic",
+            "math.match-the-time-unit-to-a-work-rate-before-multiplying.sh4u-operations-p35-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time",
+      "title": "固定工作时间，先求一辆车的运量再求总量",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题",
+      "goal": "同样型号的车在相同时间里按相同进度工作。",
+      "explanation": "同样型号的车在相同时间里按相同进度工作。先用总量除以车辆数，再用每辆车的运量乘新的车辆数。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第36页 · 固定工作时间，先求一辆车的运量再求总量",
+          "location": "印刷第 36 页（国家平台第 43 图）。同样型号的车在相同时间里按相同进度工作。先用总量除以车辆数，再用每辆车的运量乘新的车辆数。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/43.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time.sh4u-operations-p36-basic",
+            "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time.sh4u-operations-p36-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle",
+      "title": "从目标总量反求要用几辆车",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题",
+      "goal": "先用原总量除以原来的份数，得到一份的大小。",
+      "explanation": "先用原总量除以原来的份数，得到一份的大小。要找新份数，就看目标总量里有多少个这样的一份。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 第37页 · 从目标总量反求要用几辆车",
+          "location": "印刷第 37 页（国家平台第 44 图）。先用原总量除以原来的份数，得到一份的大小。要找新份数，就看目标总量里有多少个这样的一份。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/44.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle.sh4u-operations-p37-basic",
+            "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle.sh4u-operations-p37-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.hold-total-work-fixed-when-the-completion-time-changes",
+      "title": "工期变动时用原计划还原任务总量",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题 · 小练习（4）",
+      "goal": "任务没有增减时，计划和实际完成的总量相同。",
+      "explanation": "任务没有增减时，计划和实际完成的总量相同。先求总量，再除以实际天数求每天完成的数量。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 小练习（4） · 第38页 · 工期变动时用原计划还原任务总量",
+          "location": "印刷第 38 页（国家平台第 45 图）。任务没有增减时，计划和实际完成的总量相同。先求总量，再除以实际天数求每天完成的数量。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/45.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.hold-total-work-fixed-when-the-completion-time-changes.sh4u-operations-p38-basic",
+            "math.hold-total-work-fixed-when-the-completion-time-changes.sh4u-operations-p38-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.separate-completed-work-before-finding-the-second-stage-rate",
+      "title": "扣去前段完成量再求后段工作效率",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2022",
+      "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+      "section": "整数的四则运算与应用题 · 小练习（4）",
+      "goal": "能扣去前段完成量再求后段工作效率，并用原始条件核对结果。",
+      "explanation": "中途改变进度时，先从任务总量中扣去前段已完成的部分，再把剩余任务按后段实际时间均分。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "整数的四则运算与应用题 · 综合算式和工作效率",
+          "chapter": "整数的四则运算与应用题 · 小练习（4） · 第39页 · 扣去前段完成量再求后段工作效率",
+          "location": "印刷第 39 页（国家平台第 46 图）。中途改变进度时，先从任务总量中扣去前段已完成的部分，再把剩余任务按后段实际时间均分。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c153557-85de-492e-37b1-e2298d37cd1e.t/zh-CN/1786675955436/transcode/image/46.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c153557-85de-492e-37b1-e2298d37cd1e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.separate-completed-work-before-finding-the-second-stage-rate.sh4u-operations-p39-basic",
+            "math.separate-completed-work-before-finding-the-second-stage-rate.sh4u-operations-p39-transfer"
           ]
         }
       ]
@@ -167750,6 +168170,108 @@
       "unlocks": "history.preserve-library-count-dates-units-and-approximation",
       "strength": "helpful",
       "reason": "区分取近似值与精确计数，再核对馆藏资料中的“余”和“超过”对数字含义的限制。"
+    },
+    {
+      "prerequisite": "math.mixed-operations-priority-and-parentheses",
+      "unlocks": "math.separate-independent-brackets-from-shared-operands",
+      "strength": "helpful",
+      "reason": "先把括号看成一个整体，再判断两处括号是否分别给出除号两侧的数。"
+    },
+    {
+      "prerequisite": "math.mixed-operations-priority-and-parentheses",
+      "unlocks": "math.keep-the-outer-operation-in-nested-brackets",
+      "strength": "helpful",
+      "reason": "先找出优先计算的小括号，再检查写下一行时中括号是否仍保留。"
+    },
+    {
+      "prerequisite": "math.mixed-operations-priority-and-parentheses",
+      "unlocks": "math.replace-an-intermediate-result-with-its-producing-expression",
+      "strength": "helpful",
+      "reason": "按混合运算的顺序试算合成后的式子，检查能否依次还原原先的中间结果。"
+    },
+    {
+      "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+      "unlocks": "math.replace-an-intermediate-result-with-its-producing-expression",
+      "strength": "helpful",
+      "reason": "按步骤记录每一步的结果，在合并算式时找出哪一步要接着用这个结果。"
+    },
+    {
+      "prerequisite": "math.mixed-operations-priority-and-parentheses",
+      "unlocks": "math.use-every-number-once-without-brackets",
+      "strength": "helpful",
+      "reason": "先按正确顺序验算表达式的结果，再与数字卡的使用限制逐项比对。"
+    },
+    {
+      "prerequisite": "math.division-sharing-vs-grouping",
+      "unlocks": "math.protect-the-whole-divisor-when-merging-steps",
+      "strength": "helpful",
+      "reason": "先指出除法中的每份数或份数，再把给出除数的一整步计算作为一组代入。"
+    },
+    {
+      "prerequisite": "math.division-multiplication-fact-family",
+      "unlocks": "math.reverse-a-two-stage-machine-in-reverse-order",
+      "strength": "helpful",
+      "reason": "从积找回一个乘数，才能撤销最后一次乘法并继续往前找原数。"
+    },
+    {
+      "prerequisite": "math.two-step-intermediate-quantity",
+      "unlocks": "math.check-a-verbal-operation-against-the-final-step",
+      "strength": "helpful",
+      "reason": "说出先求哪个中间量，再核对题目最后问什么，避免把加数当成要平分的和。"
+    },
+    {
+      "prerequisite": "chinese.read-and-follow-a-kept-order-in-a-spoken-task",
+      "unlocks": "math.check-a-verbal-operation-against-the-final-step",
+      "strength": "helpful",
+      "reason": "听完整段要求再说最后一步，区分先合起来再平分和只把第二个数平分。"
+    },
+    {
+      "prerequisite": "math.check-subtraction-using-inverse-addition",
+      "unlocks": "math.reconstruct-a-starting-balance-from-later-deposits-and-spending",
+      "strength": "helpful",
+      "reason": "先用相加还原支出前的余额，再倒着核对整张收支表。"
+    },
+    {
+      "prerequisite": "math.time-units-minute-second-event-size",
+      "unlocks": "math.match-the-time-unit-to-a-work-rate-before-multiplying",
+      "strength": "helpful",
+      "reason": "先对齐时间单位，再把每小时的工作量乘实际工作小时数。"
+    },
+    {
+      "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+      "unlocks": "math.match-the-time-unit-to-a-work-rate-before-multiplying",
+      "strength": "helpful",
+      "reason": "先把工作量对应的对象和时间单位说完整，才能分清每小时完成量和每天完成量。"
+    },
+    {
+      "prerequisite": "math.division-sharing-vs-grouping",
+      "unlocks": "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time",
+      "strength": "helpful",
+      "reason": "先把一天的总运量平均分到每辆车上，求出每一份，再按新的车辆数求总运量。"
+    },
+    {
+      "prerequisite": "english.number-label-or-quantity-in-context",
+      "unlocks": "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time",
+      "strength": "helpful",
+      "reason": "先分清车号与参与运输的车辆数，再用实际车辆数去除总运量。"
+    },
+    {
+      "prerequisite": "math.price-quantity-total-cost-role",
+      "unlocks": "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle",
+      "strength": "helpful",
+      "reason": "从总价和数量求出每份的价钱，再把这个方法用于从总运量找每车的运量。"
+    },
+    {
+      "prerequisite": "math.mean-reconstruct-total-and-missing-entry",
+      "unlocks": "math.hold-total-work-fixed-when-the-completion-time-changes",
+      "strength": "helpful",
+      "reason": "先由每天的计划量和天数还原工作总量，再按改变后的天数平均分。"
+    },
+    {
+      "prerequisite": "math.two-step-intermediate-quantity",
+      "unlocks": "math.separate-completed-work-before-finding-the-second-stage-rate",
+      "strength": "helpful",
+      "reason": "先找到后一阶段实际要完成的数量，再用后段时间求工作效率。"
     }
   ],
   "questions": [
@@ -495608,6 +496130,490 @@
       ],
       "correct": 1,
       "feedback": "8 盒特别色只算了 1 盒，还要补 7 盒，7×4＝28 支。"
+    },
+    {
+      "id": "math.mixed-operations-priority-and-parentheses.sh4u-operations-p25-basic",
+      "topic": "math.mixed-operations-priority-and-parentheses",
+      "transfer": false,
+      "hint": "找到加号两边各自的第一步。",
+      "type": "choice",
+      "prompt": "56÷7＋6×9，算完两边的乘除后，下一行应写什么？",
+      "options": [
+        "8＋9",
+        "8＋54",
+        "56÷13×9",
+        "14×9"
+      ],
+      "correct": 1,
+      "feedback": "左边的商是8，右边的积是54，两部分用加号连接。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.mixed-operations-priority-and-parentheses.sh4u-operations-p25-transfer",
+      "topic": "math.mixed-operations-priority-and-parentheses",
+      "transfer": true,
+      "hint": "分别求原有总数和每人取走的数量。",
+      "type": "choice",
+      "prompt": "工坊装了8袋扣子，每袋12颗，从中取走36颗，平均分给4人。原有总数比每人分到的数量多多少颗？",
+      "options": [
+        "15",
+        "60",
+        "87",
+        "24"
+      ],
+      "correct": 2,
+      "feedback": "原有8×12＝96颗，每人取走36÷4＝9颗，相差87颗。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.separate-independent-brackets-from-shared-operands.sh4u-operations-p26-basic",
+      "topic": "math.separate-independent-brackets-from-shared-operands",
+      "transfer": false,
+      "hint": "先找除号两侧的完整部分。",
+      "type": "choice",
+      "prompt": "（42＋18）÷（15－9）算完两处小括号后变成什么？",
+      "options": [
+        "60÷6",
+        "60÷15－9",
+        "42＋18÷6",
+        "60÷24"
+      ],
+      "correct": 0,
+      "feedback": "被除数是42＋18，除数是15－9，所以写成60÷6。"
+    },
+    {
+      "id": "math.separate-independent-brackets-from-shared-operands.sh4u-operations-p26-transfer",
+      "topic": "math.separate-independent-brackets-from-shared-operands",
+      "transfer": true,
+      "hint": "两个筐各自完成变化后再比较。",
+      "type": "choice",
+      "prompt": "甲筐有65个橙子，取出17个。乙筐有25个，再放入7个。现在甲筐比乙筐多几个？",
+      "options": [
+        "8",
+        "30",
+        "23",
+        "16"
+      ],
+      "correct": 3,
+      "feedback": "甲筐还剩48个，乙筐现有32个，48－32＝16。"
+    },
+    {
+      "id": "math.keep-the-outer-operation-in-nested-brackets.sh4u-operations-p27-basic",
+      "topic": "math.keep-the-outer-operation-in-nested-brackets",
+      "transfer": false,
+      "hint": "先把7＋5换成一个数。",
+      "type": "choice",
+      "prompt": "96÷[20－（7＋5）]只算完小括号后应写成哪一行？",
+      "options": [
+        "96÷20－12",
+        "96÷[20－7＋5]",
+        "96÷[20－12]",
+        "96÷[20＋12]"
+      ],
+      "correct": 2,
+      "feedback": "7＋5＝12，除数仍是整个中括号里的差。"
+    },
+    {
+      "id": "math.keep-the-outer-operation-in-nested-brackets.sh4u-operations-p27-transfer",
+      "topic": "math.keep-the-outer-operation-in-nested-brackets",
+      "transfer": true,
+      "hint": "用18减去两次交回的总米数。",
+      "type": "choice",
+      "prompt": "试做时，一组领18米彩绳，交回未使用的4米和2米。照这一组的实际用量，另有120米可以分给几组？",
+      "options": [
+        "10",
+        "6",
+        "8",
+        "20"
+      ],
+      "correct": 0,
+      "feedback": "每组实用18－（4＋2）＝12米，120÷12＝10。"
+    },
+    {
+      "id": "math.replace-an-intermediate-result-with-its-producing-expression.sh4u-operations-p28-basic",
+      "topic": "math.replace-an-intermediate-result-with-its-producing-expression",
+      "transfer": false,
+      "hint": "找出42在第二步的位置。",
+      "type": "choice",
+      "prompt": "先算7×6＝42，再算18＋42＝60，最后算60－9＝51。合成的算式是哪一个？",
+      "options": [
+        "18×6＋7－9",
+        "18＋7×（6－9）",
+        "18＋42×6－9",
+        "18＋7×6－9"
+      ],
+      "correct": 3,
+      "feedback": "把42换成7×6，再把60换成18＋7×6，最后保留减9。"
+    },
+    {
+      "id": "math.replace-an-intermediate-result-with-its-producing-expression.sh4u-operations-p28-transfer",
+      "topic": "math.replace-an-intermediate-result-with-its-producing-expression",
+      "transfer": true,
+      "hint": "只有盒装的笔要按盒数计算。",
+      "type": "choice",
+      "prompt": "小店收到5盒各16支的笔，另有23支散装，送走38支。把全部过程合成一个算式，正确的是哪一个？",
+      "options": [
+        "5×（16＋23）－38",
+        "5×16＋23－38",
+        "5×16－23＋38",
+        "（5＋16）×23－38"
+      ],
+      "correct": 1,
+      "feedback": "整盒有5×16支，加上散装的23支，最后减去38支。"
+    },
+    {
+      "id": "math.use-every-number-once-without-brackets.sh4u-operations-p29-basic",
+      "topic": "math.use-every-number-once-without-brackets",
+      "transfer": false,
+      "hint": "既要查结果，也要查有没有把同一个数用两次。",
+      "type": "choice",
+      "prompt": "用2、3、4、6各一次，不加括号算出24。哪个式子符合要求？",
+      "options": [
+        "6×3＋4＋2",
+        "6×4＋2－2",
+        "6×4＋3－2",
+        "6×3＋4－2"
+      ],
+      "correct": 0,
+      "feedback": "6×3＋4＋2＝24，每个给定数恰好用了一次。"
+    },
+    {
+      "id": "math.use-every-number-once-without-brackets.sh4u-operations-p29-transfer",
+      "topic": "math.use-every-number-once-without-brackets",
+      "transfer": true,
+      "hint": "先看乘法能得到15还是24。",
+      "type": "choice",
+      "prompt": "用1、3、5、8各一次，不加括号。哪道算式能算出24？",
+      "options": [
+        "8×3＋5－1",
+        "5×3＋8－1",
+        "5×3＋8＋1",
+        "8×3＋1－1"
+      ],
+      "correct": 2,
+      "feedback": "5×3＝15，再加8和1得24。最后一项重复了1并漏用了5。"
+    },
+    {
+      "id": "math.protect-the-whole-divisor-when-merging-steps.sh4u-operations-p30-basic",
+      "topic": "math.protect-the-whole-divisor-when-merging-steps",
+      "transfer": false,
+      "hint": "把第二步除号右边的6整个替换。",
+      "type": "choice",
+      "prompt": "先算36÷6＝6，再算72÷6＝12。合成后哪个式子保留了第二步的除数来源？",
+      "options": [
+        "72÷36×6",
+        "72÷（36÷6）",
+        "72＋36÷6",
+        "72×36÷6"
+      ],
+      "correct": 1,
+      "feedback": "第二步的除数是第一步的商，应写72÷（36÷6）。"
+    },
+    {
+      "id": "math.protect-the-whole-divisor-when-merging-steps.sh4u-operations-p30-transfer",
+      "topic": "math.protect-the-whole-divisor-when-merging-steps",
+      "transfer": true,
+      "hint": "先求一行排几张，空位最后再加。",
+      "type": "choice",
+      "prompt": "48张贴画平均排成6行。另一套有96张，每行也排相同的张数，还要另留2行空位。共需预备几行？",
+      "options": [
+        "4",
+        "10",
+        "16",
+        "14"
+      ],
+      "correct": 3,
+      "feedback": "每行48÷6＝8张。96÷8＋2＝14行。"
+    },
+    {
+      "id": "math.reverse-a-two-stage-machine-in-reverse-order.sh4u-operations-p31-basic",
+      "topic": "math.reverse-a-two-stage-machine-in-reverse-order",
+      "transfer": false,
+      "hint": "最后做的是乘4。",
+      "type": "choice",
+      "prompt": "一个数先加7，再乘4，得到68。原数是多少？",
+      "options": [
+        "15",
+        "10",
+        "24",
+        "61"
+      ],
+      "correct": 1,
+      "feedback": "先算68÷4＝17，再算17－7＝10。"
+    },
+    {
+      "id": "math.reverse-a-two-stage-machine-in-reverse-order.sh4u-operations-p31-transfer",
+      "topic": "math.reverse-a-two-stage-machine-in-reverse-order",
+      "transfer": true,
+      "hint": "先把最后减掉的14补回去。",
+      "type": "choice",
+      "prompt": "星星卡上的数先乘6，再减14，最后显示58。哪道算式能求出卡上的数？",
+      "options": [
+        "58×6＋14",
+        "（58－14）÷6",
+        "58×6－14",
+        "（58＋14）÷6"
+      ],
+      "correct": 3,
+      "feedback": "补回14得到72，再除以6得到12。12×6－14＝58。"
+    },
+    {
+      "id": "math.check-a-verbal-operation-against-the-final-step.sh4u-operations-p32-basic",
+      "topic": "math.check-a-verbal-operation-against-the-final-step",
+      "transfer": false,
+      "hint": "最后是求和还是平均分？",
+      "type": "choice",
+      "prompt": "“把36与12的和平均分成6份。”正确的列式是什么？",
+      "options": [
+        "36＋12÷6",
+        "36÷（12＋6）",
+        "（36＋12）÷6",
+        "36＋12×6"
+      ],
+      "correct": 2,
+      "feedback": "要把和当作被除数，最后一步除以6。"
+    },
+    {
+      "id": "math.check-a-verbal-operation-against-the-final-step.sh4u-operations-p32-transfer",
+      "topic": "math.check-a-verbal-operation-against-the-final-step",
+      "transfer": true,
+      "hint": "把要扩大到2倍的那一整部分圈起来。",
+      "type": "choice",
+      "prompt": "“从90里减去7个8的和，再把差扩大到原来的2倍。”哪道算式符合这句话？",
+      "options": [
+        "（90－7×8）×2",
+        "90－7×8×2",
+        "（90－7）×8×2",
+        "90×2－7×8"
+      ],
+      "correct": 0,
+      "feedback": "先算7×8，再从90中减去这个积，所得的差整体乘2。"
+    },
+    {
+      "id": "math.reconstruct-a-starting-balance-from-later-deposits-and-spending.sh4u-operations-p33-basic",
+      "topic": "math.reconstruct-a-starting-balance-from-later-deposits-and-spending",
+      "transfer": false,
+      "hint": "回到周五取钱之前，余额会增加还是减少？",
+      "type": "choice",
+      "prompt": "储蓄盒里原有一些钱，周二存进36元，周五取出20元，周末还有95元。原有多少元？",
+      "options": [
+        "111元",
+        "151元",
+        "39元",
+        "79元"
+      ],
+      "correct": 3,
+      "feedback": "95＋20－36＝79元，顺着算79＋36－20＝95。"
+    },
+    {
+      "id": "math.reconstruct-a-starting-balance-from-later-deposits-and-spending.sh4u-operations-p33-transfer",
+      "topic": "math.reconstruct-a-starting-balance-from-later-deposits-and-spending",
+      "transfer": true,
+      "hint": "从最近的一次支出向前倒推。",
+      "type": "choice",
+      "prompt": "班费表上周初一栏空着，后来依次支出45元、收入80元、支出15元，结余120元。怎样求周初余额？",
+      "options": [
+        "120－15＋80－45",
+        "120＋15－80＋45",
+        "120－15－80＋45",
+        "120＋15＋80－45"
+      ],
+      "correct": 1,
+      "feedback": "依次撤销支出15元、收入80元和支出45元，得到100元。"
+    },
+    {
+      "id": "math.compare-average-daily-output-from-unequal-observation-days.sh4u-operations-p34-basic",
+      "topic": "math.compare-average-daily-output-from-unequal-observation-days",
+      "transfer": false,
+      "hint": "先算27÷3和32÷4。",
+      "type": "choice",
+      "prompt": "小林3小时做27张书签，小苏4小时做32张。平均每小时谁做得更多？",
+      "options": [
+        "小林，多1张",
+        "小苏，多5张",
+        "小苏，多1张",
+        "一样多"
+      ],
+      "correct": 0,
+      "feedback": "两人平均每小时分别做9张和8张，小林多1张。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.compare-average-daily-output-from-unequal-observation-days.sh4u-operations-p34-transfer",
+      "topic": "math.compare-average-daily-output-from-unequal-observation-days",
+      "transfer": true,
+      "hint": "两组都换成一天的整理数量。",
+      "type": "choice",
+      "prompt": "甲组5天整理125本书，乙组3天整理81本。按各自平均每天的数量计算，哪项正确？",
+      "options": [
+        "甲组每天多44本",
+        "甲组每天多2本",
+        "乙组每天多2本",
+        "乙组每天多6本"
+      ],
+      "correct": 2,
+      "feedback": "125÷5＝25，81÷3＝27，乙组平均每天多2本。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.match-the-time-unit-to-a-work-rate-before-multiplying.sh4u-operations-p35-basic",
+      "topic": "math.match-the-time-unit-to-a-work-rate-before-multiplying",
+      "transfer": false,
+      "hint": "一个季度包含几个计量工作效率的时间单位？",
+      "type": "choice",
+      "prompt": "工坊每月做120个纸袋，一个季度是3个月。保持这个速度，一个季度做多少个？",
+      "options": [
+        "40个",
+        "360个",
+        "120个",
+        "480个"
+      ],
+      "correct": 1,
+      "feedback": "按月计，3个月完成120×3＝360个。"
+    },
+    {
+      "id": "math.match-the-time-unit-to-a-work-rate-before-multiplying.sh4u-operations-p35-transfer",
+      "topic": "math.match-the-time-unit-to-a-work-rate-before-multiplying",
+      "transfer": true,
+      "hint": "先把3天换成机器实际工作的小时数。",
+      "type": "choice",
+      "prompt": "一台机器每小时印85张卡片，每天工作4小时，连续工作3天。共印几张？",
+      "options": [
+        "255张",
+        "340张",
+        "595张",
+        "1020张"
+      ],
+      "correct": 3,
+      "feedback": "实际工作4×3＝12小时，85×12＝1020张。"
+    },
+    {
+      "id": "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time.sh4u-operations-p36-basic",
+      "topic": "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time",
+      "transfer": false,
+      "hint": "96箱是4辆车合起来的。",
+      "type": "choice",
+      "prompt": "同样的4辆车一天共运96箱。按每辆车一天运同样多计算，7辆车一天共运多少箱？",
+      "options": [
+        "672箱",
+        "192箱",
+        "168箱",
+        "28箱"
+      ],
+      "correct": 2,
+      "feedback": "每辆车一天运24箱，7辆车一天运24×7＝168箱。"
+    },
+    {
+      "id": "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time.sh4u-operations-p36-transfer",
+      "topic": "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time",
+      "transfer": true,
+      "hint": "两次时间相同，先求一台机器2小时的印量。",
+      "type": "choice",
+      "prompt": "印刷室里3台同型机器2小时共印540页。进度不变，5台这样的机器2小时共印多少页？",
+      "options": [
+        "900页",
+        "450页",
+        "1800页",
+        "108页"
+      ],
+      "correct": 0,
+      "feedback": "一台机器2小时印540÷3＝180页，5台共印900页。"
+    },
+    {
+      "id": "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle.sh4u-operations-p37-basic",
+      "topic": "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle",
+      "transfer": false,
+      "hint": "先求一辆车一趟运多少箱。",
+      "type": "choice",
+      "prompt": "5辆同型车一趟共运150箱。每辆车都按相同载量装，运240箱一趟需要几辆？",
+      "options": [
+        "6辆",
+        "7辆",
+        "9辆",
+        "8辆"
+      ],
+      "correct": 3,
+      "feedback": "每辆车一趟运150÷5＝30箱，240÷30＝8辆。"
+    },
+    {
+      "id": "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle.sh4u-operations-p37-transfer",
+      "topic": "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle",
+      "transfer": true,
+      "hint": "第二次要求的是套数。",
+      "type": "choice",
+      "prompt": "小组用96元买了8套卡纸。价格不变，180元能买几套？",
+      "options": [
+        "12套",
+        "15套",
+        "16套",
+        "18套"
+      ],
+      "correct": 1,
+      "feedback": "每套96÷8＝12元，180元含15个12元。"
+    },
+    {
+      "id": "math.hold-total-work-fixed-when-the-completion-time-changes.sh4u-operations-p38-basic",
+      "topic": "math.hold-total-work-fixed-when-the-completion-time-changes",
+      "transfer": false,
+      "hint": "先用原计划的两个量求整批数量。",
+      "type": "choice",
+      "prompt": "原计划每天装订35本，12天装完。现在用10天装完同一批，平均每天装订多少本？",
+      "options": [
+        "42本",
+        "35本",
+        "37本",
+        "70本"
+      ],
+      "correct": 0,
+      "feedback": "计划总量35×12＝420本，实际平均每天420÷10＝42本。"
+    },
+    {
+      "id": "math.hold-total-work-fixed-when-the-completion-time-changes.sh4u-operations-p38-transfer",
+      "topic": "math.hold-total-work-fixed-when-the-completion-time-changes",
+      "transfer": true,
+      "hint": "先求实际用时，再与15天比较。",
+      "type": "choice",
+      "prompt": "同一批相册，原定每天整理24册，15天完成。实际每天整理30册，提前了几天？",
+      "options": [
+        "12天",
+        "6天",
+        "3天",
+        "5天"
+      ],
+      "correct": 2,
+      "feedback": "总量24×15＝360册，实际用12天，提前15－12＝3天。"
+    },
+    {
+      "id": "math.separate-completed-work-before-finding-the-second-stage-rate.sh4u-operations-p39-basic",
+      "topic": "math.separate-completed-work-before-finding-the-second-stage-rate",
+      "transfer": false,
+      "hint": "后2天只需分担剩余的数量。",
+      "type": "choice",
+      "prompt": "一批600张海报，前3天每天印80张，接着2天印完剩下的。后2天平均每天印多少张？",
+      "options": [
+        "120张",
+        "180张",
+        "240张",
+        "300张"
+      ],
+      "correct": 1,
+      "feedback": "前3天印了240张，剩360张，360÷2＝180张。"
+    },
+    {
+      "id": "math.separate-completed-work-before-finding-the-second-stage-rate.sh4u-operations-p39-transfer",
+      "topic": "math.separate-completed-work-before-finding-the-second-stage-rate",
+      "transfer": true,
+      "hint": "先求计划每天的份数，最后比较两种每天的进度。",
+      "type": "choice",
+      "prompt": "840份材料计划7天匀速整理完。前4天如期完成，余下任务只用2天完成。后2天平均每天比计划多整理多少份？",
+      "options": [
+        "180份",
+        "120份",
+        "30份",
+        "60份"
+      ],
+      "correct": 3,
+      "feedback": "计划每天120份。还剩360份，后段每天180份，比计划每天多60份。"
     }
   ]
 }

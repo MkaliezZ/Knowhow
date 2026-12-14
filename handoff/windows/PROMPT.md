@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,978 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 10,034 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、生物增加 60 个选练入口。英语结合交流场景选择合适的表达。数学从分步计算合成一个算式，再比较工作时间不同的两组人谁做得快。语文区分段落问题和全文问题，回到原文找答案。生物对照栖息地资料和食物网解释物种间的关系。新增 56 个知识点、120 道诊断题和 74 条图谱关系，其中 20 条跨学科。 [北师大英语八下语言与沟通](../../content/textbooks/english-junior-bnu-grade8-lower.md) · [沪教数学四上综合算式和工作效率](../../content/textbooks/math-primary-shanghai-four-upper-operations.md) · [统编五四语文四上阅读提问](../../content/textbooks/chinese-primary-pep-five-four-grade4-upper.md) · [冀少生物八下生态系统](../../content/textbooks/biology-junior-hebei-eight-lower-ecosystem.md)
 
 数学跨科选练新增 24 条跨学科先修关系。能直接连接其他学科的数学知识点从 959 增至 983，数学在库点共 2,701 个。两幅振动图上每格的时长不同，怎样比较两个音的频率？先对齐时间，再数完整周期。读分层设色地形图时，可以把图例区间画在数轴上，判断恰好落在分界处的高度该涂哪种颜色。 [数学跨科练习](../../content/standards/math.md#用数学读懂乐音和海拔分级)
 
