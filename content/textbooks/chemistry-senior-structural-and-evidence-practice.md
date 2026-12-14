@@ -1,6 +1,6 @@
 # 高中化学结构与证据选练
 
-七项练习来自两册高中教材及五份拓展资料。按化学课程中的版本和册名找到原课，做基础题与迁移题后可以回看原页。
+下表七项练习来自两册高中教材及五份拓展资料。按化学课程中的版本和册名找到原课，做基础题与迁移题后可以回看原页。
 
 | 教材或资料 | 选练内容 | 原页依据 |
 | --- | --- | --- |
@@ -31,3 +31,26 @@ ChemCatChem 综述第8页分别说明活性、选择性和稳定性。选练按�
 ## 拉曼图像的空间边界与成分证据
 
 牛津仪器的壁画技术注释把局部拉曼图与对应的谱线并列，说明图上最小可分辨区域受仪器限制。选练先查两个微区能否分开，再查是否有针对相同区域、能区分该组分的独立证据。 [PDF 文件第 6 页（原件无印刷页码）](https://raman.oxinst.com/assets/uploads/raman/materials/WITec-AppNote-Topographic-Confocal-Raman-Microscopy-Archaeology.small.pdf#page=6)
+
+## 苏教版选必2分子间作用与空间结构选练
+
+在学习页选择化学、高中、高二、苏教版（2017课标）和《选择性必修2 物质结构与性质》。本册现有 15 组原页题对。下面 14 组使用纸面结构图、投影图和模拟物性表。
+
+页码按原目录定位。分子间作用力单元和分子空间结构单元分别从原目录第 77、94 页起，对应国家平台第 84、101 图。
+
+| 原目录页／国家平台图号 | 教材栏目 | 选练目标 |
+| --- | --- | --- |
+| [77／84](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/84.jpg) | 专题3 第四单元 分子间作用力 分子晶体 | 用前后结构表辨认发生变化的是分子间排列 |
+| [78／85](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/85.jpg) | 专题3 第四单元 分子间作用力 分子晶体 | 先换算能量单位再比较分子间作用和键的量级 |
+| [79／86](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/86.jpg) | 专题3 第四单元 分子间作用力 分子晶体 | 用同条件沸点的局部反序标出需要追加的结构证据 |
+| [80／87](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/87.jpg) | 专题3 第四单元 分子间作用力 分子晶体 | 在氢键示意图里按端点识别并排除重描 |
+| [81／88](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/88.jpg) | 专题3 第四单元 分子间作用力 分子晶体 | 沿虚线图区分封在分子内部的联系和跨分子网络 |
+| [83／90](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/90.jpg) | 专题3 第四单元 分子间作用力 分子晶体 | 用另一视向核查晶体投影中看不到的层序 |
+| [84／91](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/91.jpg) | 专题3 第四单元 分子间作用力 分子晶体 | 比较两个模型时分别读分子自身大小和分子之间的距离 |
+| [85／92](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/92.jpg) | 专题3 第四单元 分子间作用力 分子晶体 | 先确认观察方向再区分层内间距和层间间隔 |
+| [87／94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/94.jpg) | 专题3 第四单元 分子间作用力 分子晶体 | 按列比较物性表，区分熔点、沸点与溶解度 |
+| [94／101](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/101.jpg) | 专题4 第一单元 分子的空间结构 | 在平面画法中核对标明出入纸面的空间信息 |
+| [96／103](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/103.jpg) | 专题4 第一单元 分子的空间结构 | 先锁定共用中心再用角标分类直线和平面模型 |
+| [98／105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/105.jpg) | 专题4 第一单元 分子的空间结构 | 给键角表选同一参照，再比较各行偏离程度 |
+| [101／108](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/108.jpg) | 专题4 第一单元 分子的空间结构 | 给单键偶极和整个分子的电荷重心分别填栏 |
+| [102／109](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/39329b7d-3de1-411a-884b-c9668c01108c.t/zh-CN/1772437766370/transcode/image/109.jpg) | 专题4 第一单元 分子的空间结构 | 按箭头分量扣去互相抵消的一对，再算整体 |

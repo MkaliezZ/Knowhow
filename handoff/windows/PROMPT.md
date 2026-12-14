@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,931 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,978 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、化学、地理增加 54 个选练入口。英语从课文和插图中找出表达依据。数学用逆运算找回未知数，再检查分配律漏算了几份。化学用结构图解释微粒间的关系。地理结合地图辨认区域特征。新增 47 个知识点、108 道诊断题和 64 条图谱关系，其中 17 条跨学科。 [小学英语原页选练](../../content/textbooks/english-primary-yilin-grade3-lower.md) · [沪教数学四上运算关系与验算](../../content/textbooks/math-primary-shanghai-four-upper-inverse.md) · [高中化学物质结构与性质](../../content/textbooks/chemistry-senior-structural-and-evidence-practice.md) · [初中地理区域读图](../../content/textbooks/geography-junior-cmap-wang-seven-lower-resources.md)
 
 数学、物理、生物、历史增加 60 个选练入口。数学对照表格和图象，区分离家距离与累计路程。物理从音调和响度的区别入手，结合振幅和接收距离解释听到的差异。生物对照连续观察记录，区分一时反应与持续生长。历史对照合同和收成记录，判断各自能说明哪些变化。新增 42 个知识点、120 道诊断题和 67 条图谱关系，其中 21 条跨学科。 [北师大数学七下变量之间的关系](../../content/textbooks/math-junior-bnu-seven-lower-variables.md) · [人教物理八上声现象](../../content/textbooks/physics-junior-pep-eight-upper.md) · [北师大生物七上生命现象与观察记录](../../content/textbooks/biology-junior-bnu-seven-upper-life-evidence.md) · [历史八下改革开放史料判读](../../content/textbooks/history-junior-eight-lower.md)
 
