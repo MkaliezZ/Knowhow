@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_food_choices_parabolas_observation_notes_and_spectra",
+  "latest_verified_batch": "connect_history_to_reading_statistics_geography_and_civics",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -140021,6 +140021,121 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_history_to_reading_statistics_geography_and_civics": {
+    "baseline_commit": "287206a677aefcc460ff223295686de700efe3b3",
+    "previous": {
+      "topics": 27929,
+      "diagnostic_questions": 143153,
+      "links": 41844,
+      "cross_subject_links": 8129
+    },
+    "current": {
+      "topics": 27929,
+      "diagnostic_questions": 143153,
+      "links": 41852,
+      "cross_subject_links": 8137
+    },
+    "activities": 0,
+    "scope": "结合语文、数学、地理和道德与法治，按问题选史料，核对统计范围和执行记录。",
+    "priority_nine": {
+      "topics": 11856,
+      "paired": 11856,
+      "diagnostic_questions": 107852
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1806,
+      "diagnostic_questions": 8233
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1010,
+    "strict_book_gaps_after": 1010,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 101,
+      "other_eight": 909
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 8,
+    "cross_subject_links": 8,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "civics.read-a-child-protection-target-separately-from-progress-evidence",
+        "unlocks": "history.distinguish-a-constitutional-milestone-from-implementation-and-evaluation-of-an-economic-model",
+        "strength": "helpful",
+        "reason": "读规划时先把工作目标与进展记录分开。转到历史材料，颁布文件的日期能标出制度建立的节点，执行到哪一步、产生什么效果，还得另找相应时期的记录。"
+      },
+      {
+        "prerequisite": "math.compare-estimates-from-consistent-units-and-windows",
+        "unlocks": "history.compare-cultural-award-tallies-after-aligning-their-changing-category-lists",
+        "strength": "helpful",
+        "reason": "比较两份统计先看各自数了什么。两届评选的类别变化后，从新表中扣除新增类别，再按共同类别比较件数，才知道原有项目有没有增加。"
+      },
+      {
+        "prerequisite": "geography.compare-equal-coverage-monitoring-to-local-stories-in-ecological-cooperation",
+        "unlocks": "history.separate-industrial-project-evidence-from-household-agricultural-outcome-records",
+        "strength": "helpful",
+        "reason": "判断一片区域的变化，需要同一地区连续可比的记录。水电站照片能说明当地建设情况，判断同期农业产量的长期走势还要另找连续的农业统计。"
+      },
+      {
+        "prerequisite": "chinese.distinguish-planned-tested-and-in-use-technology-in-reporting",
+        "unlocks": "history.separate-a-technology-education-argument-from-evidence-that-an-industry-adopted-it",
+        "strength": "helpful",
+        "reason": "技术报道里要分开计划、测试和投入使用。写科技史时，首次发布的日期和企业投产的日期也要分别核对，不能用前者推断整个行业的变化。"
+      },
+      {
+        "prerequisite": "chinese.information-table-summary",
+        "unlocks": "history.separate-titles-volumes-and-physical-books-when-comparing-compiled-collections",
+        "strength": "helpful",
+        "reason": "读表先把数量和表头中的单位一起读出来。整理藏书记录时也要将种、卷、册分别抄入对应栏，书种较多的书架未必摆着更多册书。"
+      },
+      {
+        "prerequisite": "chinese.align-multiple-source-claims-before-drawing-a-conclusion",
+        "unlocks": "history.check-a-supply-base-and-market-arrival-with-separate-evidence-in-reform-history",
+        "strength": "helpful",
+        "reason": "对照观测材料先圈出地点、日期和计量对象。核查副食品供应时也要分开生产基地的数量和某个市场每月收到的货量，再看哪组记录能说明到货变化。"
+      },
+      {
+        "prerequisite": "chinese.match-each-question-in-a-two-part-reading-prompt-to-its-own-evidence",
+        "unlocks": "history.distinguish-inspection-records-from-local-direct-administration-in-han-sources",
+        "strength": "helpful",
+        "reason": "按问题分栏整理证据时，先把每段材料放进它能回答的那一栏。读巡察档案，把向上报告情况的人和在当地下达政令的人分列，避免混淆职责。"
+      },
+      {
+        "prerequisite": "chinese.assign-field-notes-interviews-and-records-to-different-claims",
+        "unlocks": "history.meiji-study-mission-education-and-industrial-policy",
+        "strength": "helpful",
+        "reason": "给建筑写介绍，问修缮年份就查带日期的记录，问工艺就看施工资料。核对明治时期的考察内容，先查出访记录。要判断办学是否改变工厂用人，还需比对毕业年份与入厂名单。"
+      }
+    ],
+    "history_graph_coverage": {
+      "history_topics": 1366,
+      "history_cross_before": 730,
+      "history_cross_after": 738
+    },
+    "verification": {
+      "release_sha256": "6b407d878e1f5dfd8277cc5dec6bed5d43f202848d1df19153f22981f252b33f",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 8,
+      "cross_subject_browser_checks": 8,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 8,
+        "proof_sha256": "d1e0dd2aeaace8519281e866db7887506655d71962aa18c745a81270fc797d82"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {

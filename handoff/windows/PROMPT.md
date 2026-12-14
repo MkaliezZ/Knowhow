@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 11,856 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+历史跨科选练新增 8 条跨学科先修关系。能直接连接其他学科的历史知识点从 730 增至 738，历史在库点共 1,366 个。某次评选今年比去年多了两类，作品总数也多了。原来的类别是否同样增加？先在两张表里圈出共同类别，再比较它们的件数。 [历史跨科练习](../../content/standards/history.md#用不同学科的方法核对史料)
+
 英语、数学、语文、化学增加 60 个选练入口。英语核对周活动记录，按餐次读菜单并回应邀请。数学从灯口量到焦点，核对光源位置和反射角读数。语文借关键语句概括段意，分清观察记录里的事实和推测。化学对照模型和简式，用谱带与积分比筛选候选结构。新增 44 个知识点、106 道诊断题和 71 条图谱关系，其中 27 条跨学科。 [接力版英语五上复习与食物选择](../../content/textbooks/english-primary-jieli-grade5-upper-revision-1-unit-5.md) · [沪教版数学选择性必修第一册抛物线](../../content/textbooks/math-senior-shanghai-selective-one-parabola.md) · [五四学制语文三下关键语句与观察记录](../../content/textbooks/chinese-primary-pep-54-three-lower-key-sentences-and-observations.md) · [鲁科版化学选择性必修第三册模型与图谱](../../content/textbooks/chemistry-senior-luke-selective-three-model-spectrum-and-review-evidence.md)
 
 英语、数学、语文、化学增加 54 个选练入口。英语读作息调查表，用不同的钟面说明同一时刻。数学先校正两台钟的时差，再用信号到达的先后判断双曲线的分支。语文对照寓言中人物的言行，练习用具体理由劝告同伴。化学结合结构图和键长数据，说明不同模型能解释的现象。新增 37 个知识点、98 道诊断题和 54 条图谱关系，其中 17 条跨学科。 [接力版英语五上作息安排](../../content/textbooks/english-primary-jieli-grade5-upper-unit-4.md) · [沪教版数学选择性必修第一册双曲线](../../content/textbooks/math-senior-shanghai-selective-one-hyperbola.md) · [五四学制语文三下寓言与劝告](../../content/textbooks/chinese-primary-pep-54-three-lower-fables-and-picture-writing.md) · [鲁科版化学选择性必修第三册烃](../../content/textbooks/chemistry-senior-luke-selective-three-hydrocarbon-model-and-data.md)
