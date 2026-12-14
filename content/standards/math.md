@@ -258,6 +258,10 @@
 
 沪教版数学选择性必修第一册第 132–139 页有 16 组原页练习。 [两端都算时中间有几个间隔](../textbooks/math-senior-shanghai-selective-one-arithmetic-progressions.md)
 
+## 沪教版高中数学选择性必修第一册等比数列
+
+沪教版数学选择性必修第一册第 140–150 页有 22 组原页练习。 [球第三次落地前走过几段路](../textbooks/math-senior-shanghai-selective-one-geometric-progressions.md)
+
 ## 集合与常用逻辑用语逐项选练
 
 在人教 A 版高一数学「必修 第一册」选择下表中的栏目，再按知识点进入一组基础、迁移两题。41 项活动使用 82 道不同的题。依据来自五个编号小节、两项「阅读与思考」及相应习题。教材给出定义、例子或证明方法，练习中的集合、数据和条件见题面。
