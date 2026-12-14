@@ -130342,6 +130342,21 @@
             "english.explain-a-simile-by-its-shared-property.pep-s3-p065-basic",
             "english.explain-a-simile-by-its-shared-property.pep-s3-p065-transfer"
           ]
+        },
+        {
+          "name": "沪教版初中英语（2022课标修订）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Unit 8 The power of love",
+          "chapter": "Unit 8 The power of love · Cross-curricular connection · Rhetorical devices · 印刷第128页 · 借上下文解释英语明喻比较双方的共同特征",
+          "location": "印刷第128页（国家平台第135图）。第128页区别明喻、隐喻和夸张，并说明明喻用像或如同的比较结构。此组选同一已登记技能并给两道新题。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b1a19b7a-5a7f-4d0e-9f9d-b5e59dafc979.t/zh-CN/1787281694997/transcode/image/135.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b1a19b7a-5a7f-4d0e-9f9d-b5e59dafc979&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.explain-a-simile-by-its-shared-property.shanghai-nine-upper-the-power-of-love-r268-p128-basic",
+            "english.explain-a-simile-by-its-shared-property.shanghai-nine-upper-the-power-of-love-r268-p128-transfer"
+          ]
         }
       ]
     },
@@ -226231,6 +226246,40 @@
       "correct": 2,
       "hint": "Follow the term that answers each question.",
       "feedback": "说话边界查引号；突出受事查被动句。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.explain-a-simile-by-its-shared-property.shanghai-nine-upper-the-power-of-love-r268-p128-basic",
+      "topic": "english.explain-a-simile-by-its-shared-property",
+      "type": "choice",
+      "prompt": "“The little bulbs shone like dots of sunlight in the dark room.” Which property of the two things is emphasised by the simile?",
+      "options": [
+        "Their shared brightness against the dark.",
+        "The bulbs were actually cut out of the sun.",
+        "Both had the same weight.",
+        "Both could speak to the people in the room."
+      ],
+      "correct": 0,
+      "hint": "Ask which property the words and the surrounding setting draw attention to.",
+      "feedback": "shone和dark指向在暗处显亮，不是来源、重量或说话能力。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.explain-a-simile-by-its-shared-property.shanghai-nine-upper-the-power-of-love-r268-p128-transfer",
+      "topic": "english.explain-a-simile-by-its-shared-property",
+      "type": "choice",
+      "prompt": "“The librarian’s notes arrived like steady drops of rain, one by one across the afternoon.” Which reading interprets that simile using its context?",
+      "options": [
+        "The notes became wet as soon as they arrived.",
+        "The notes caused a storm before the library opened.",
+        "The author said that paper and rain are the same material.",
+        "The notes came repeatedly and steadily over a period, like the drops."
+      ],
+      "correct": 3,
+      "hint": "The phrase “one by one across the afternoon” points to the pattern of arrival.",
+      "feedback": "原句写一下午接续到来，比较的是规律和持续性，非湿度或材质。",
       "transfer": true,
       "textbook_only": true
     }

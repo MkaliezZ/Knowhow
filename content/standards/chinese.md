@@ -84,3 +84,7 @@
 ## 五四学制语文三年级上册第一单元 校园生活与新鲜表达
 
 从校园画面、诗歌想象和古代课堂提问中选证据，再练习讲清一件经历和写出同学容易猜到的人物特点。15项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-upper-school-and-imagination.md)
+
+## 五四学制语文三年级上册第二单元 秋景、词语与日记
+
+从古诗、路上所见和秋天的声色中找可以核对的细节，用词语的上下文理解意思，再把亲身见闻和感受记进日记。21项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-upper-autumn-and-diary.md)
