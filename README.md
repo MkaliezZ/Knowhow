@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 27,052 个知识点和发展目标，以及 140,714 道诊断题。40,433 条关系包含 32,820 条学科内关系和 7,613 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 10,979 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,776 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,362 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 27,120 个知识点和发展目标，以及 140,886 道诊断题。40,529 条关系包含 32,891 条学科内关系和 7,638 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 11,047 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,804 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,362 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、地理增加 86 个选练入口。英语从家人的讲述中梳理家庭传统，核对活动和意义。数学用平面交线定位公共点，判断两条空间直线是否相交。语文从古典名著选段中找出人物言行，讨论课本剧并写读后感。地理从地球仪读经纬度，用经纬网描述位置。新增 68 个知识点、172 道诊断题和 96 条图谱关系，其中 25 条跨学科。 [沪教九上英语第三单元 Family traditions](content/textbooks/english-junior-shanghai-grade9-upper-family-traditions.md) · [沪教数学必修第三册空间直线与平面](content/textbooks/math-senior-shanghai-required-three-planes-and-lines.md) · [五四语文五下第二单元](content/textbooks/chinese-primary-pep-54-five-lower-classics-and-reading-response.md) · [湘教地理七上第二章](content/textbooks/geography-junior-hunan-seven-upper-earth-and-coordinates.md)
 
 道德与法治跨科选练新增 13 条跨学科先修关系。能直接连接其他学科的道德与法治知识点从 283 增至 296，道德与法治在库点共 546 个。观察一处公共设施时，先写下看见的情况，再提出使用建议。读合作成果图时，先分清统计对象，再比较各项数字。 [道德与法治跨科练习](content/standards/civics.md#从观察记录到公共生活建议)
 

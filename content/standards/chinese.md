@@ -64,3 +64,7 @@
 ## 五四学制语文五年级下册第一单元 童年往事与成长细节
 
 古诗读出时空与声响，回忆性课文用动作、景物、视角和对比理解情意，再把阅读中的细节组织方法用到一次采访和一篇成长习作。20项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-five-lower-childhood-and-memory.md)
+
+## 五四学制语文五年级下册第二单元 古典名著阅读与读后感
+
+用语境和注释读古白话，沿叙述时间、人物言行和章回找证据，把原文根据带进小组课本剧讨论和个人读后感。26项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-five-lower-classics-and-reading-response.md)
