@@ -21725,6 +21725,21 @@
             "physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit.q1",
             "physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit.q3"
           ]
+        },
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第6节 · 科学测量：金属丝的电阻率 · 第102页 · 用截面积、长度和电阻记录反推材料参量",
+          "location": "印刷第 102 页（国家平台第 107 图）。本页要求由数据算电阻率，并分清长度和横截面积参与的计算。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/107.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit.r279-p102-basic",
+            "physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit.r279-p102-transfer"
+          ]
         }
       ]
     },
@@ -21891,6 +21906,21 @@
           "diagnostic_questions": [
             "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.q1",
             "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.q3"
+          ]
+        },
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第5节 · 科学测量：长度的测量及测量工具的选用 · 第96页 · 用固定、可动刻度和已记零偏差核对读数",
+          "location": "印刷第 96 页（国家平台第 101 图）。原页分别呈现整毫米和露出半毫米的读数，提示归档时核对估读尾位和零点。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/101.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.r279-p96-basic",
+            "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.r279-p96-transfer"
           ]
         }
       ]
@@ -50296,6 +50326,306 @@
           ]
         }
       ]
+    },
+    {
+      "id": "physics.derive-the-vernier-reading-step-from-two-scale-spacings",
+      "title": "用主尺格距与游标格距的差解释游标分度值",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+      "section": "第5节 · 科学测量：长度的测量及测量工具的选用",
+      "goal": "用主尺格距与游标格距的差解释游标分度值。",
+      "explanation": "原页用主尺等格与游标等格的长度差解释最小可分的差值。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第5节 · 科学测量：长度的测量及测量工具的选用 · 第93页 · 用主尺格距与游标格距的差解释游标分度值",
+          "location": "印刷第 93 页（国家平台第 98 图）。原页用主尺等格与游标等格的长度差解释最小可分的差值。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/98.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.derive-the-vernier-reading-step-from-two-scale-spacings.r279-p93-basic",
+            "physics.derive-the-vernier-reading-step-from-two-scale-spacings.r279-p93-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale",
+      "title": "按游标零线和最接近的对齐线复核整毫米与细分量",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+      "section": "第5节 · 科学测量：长度的测量及测量工具的选用",
+      "goal": "按游标零线和最接近的对齐线复核整毫米与细分量。",
+      "explanation": "原页将整毫米定位和游标对齐编号分开，并说明找不到完全对齐时选最接近的一线。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第5节 · 科学测量：长度的测量及测量工具的选用 · 第94页 · 按游标零线和最接近的对齐线复核整毫米与细分量",
+          "location": "印刷第 94 页（国家平台第 99 图）。原页将整毫米定位和游标对齐编号分开，并说明找不到完全对齐时选最接近的一线。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/99.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale.r279-p94-basic",
+            "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale.r279-p94-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts",
+      "title": "按每周移动量和周向等分数解释螺旋细分刻度",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+      "section": "第5节 · 科学测量：长度的测量及测量工具的选用",
+      "goal": "按每周移动量和周向等分数解释螺旋细分刻度。",
+      "explanation": "原页用每周轴向位移和圆周等分数解释固定、可动两层刻度。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第5节 · 科学测量：长度的测量及测量工具的选用 · 第95页 · 按每周移动量和周向等分数解释螺旋细分刻度",
+          "location": "印刷第 95 页（国家平台第 100 图）。原页用每周轴向位移和圆周等分数解释固定、可动两层刻度。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/100.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts.r279-p95-basic",
+            "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts.r279-p95-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.apply-precision-and-range-as-requirements-before-comparing-tool-efficiency",
+      "title": "先筛读数范围与分度值，再在合格量具中比较记录效率",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+      "section": "第5节 · 科学测量：长度的测量及测量工具的选用",
+      "goal": "先筛读数范围与分度值，再在合格量具中比较记录效率。",
+      "explanation": "原页把适用量程、精度和经济性并列，给出数据记录与平均值的总结任务。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第5节 · 科学测量：长度的测量及测量工具的选用 · 第97页 · 先筛读数范围与分度值，再在合格量具中比较记录效率",
+          "location": "印刷第 97 页（国家平台第 102 图）。原页把适用量程、精度和经济性并列，给出数据记录与平均值的总结任务。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/102.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.apply-precision-and-range-as-requirements-before-comparing-tool-efficiency.r279-p97-basic",
+            "physics.apply-precision-and-range-as-requirements-before-comparing-tool-efficiency.r279-p97-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.infer-an-individual-width-from-a-counted-total-and-check-which-span-was-recorded",
+      "title": "从等宽数量和所跨端点反推单件尺寸",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+      "section": "第5节 · 科学测量：长度的测量及测量工具的选用",
+      "goal": "从等宽数量和所跨端点反推单件尺寸。",
+      "explanation": "原页用多份等宽的合计跨度取单份宽度。题用纸面方格和虚构档案，不进行缠绕。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第5节 · 科学测量：长度的测量及测量工具的选用 · 第98页 · 从等宽数量和所跨端点反推单件尺寸",
+          "location": "印刷第 98 页（国家平台第 103 图）。原页用多份等宽的合计跨度取单份宽度。题用纸面方格和虚构档案，不进行缠绕。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/103.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.infer-an-individual-width-from-a-counted-total-and-check-which-span-was-recorded.r279-p98-basic",
+            "physics.infer-an-individual-width-from-a-counted-total-and-check-which-span-was-recorded.r279-p98-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.identify-which-reporting-convention-matches-the-last-place-and-recorded-grid",
+      "title": "结合报告约定和末位判断长度读数是否合适",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+      "section": "第5节 · 科学测量：长度的测量及测量工具的选用",
+      "goal": "结合报告约定和末位判断长度读数是否合适。",
+      "explanation": "节末给出不同量具的长度记录，要求由报告形式和分度读出可能的工具。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第5节 · 科学测量：长度的测量及测量工具的选用 · 第99页 · 结合报告约定和末位判断长度读数是否合适",
+          "location": "印刷第 99 页（国家平台第 104 图）。节末给出不同量具的长度记录，要求由报告形式和分度读出可能的工具。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/104.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.identify-which-reporting-convention-matches-the-last-place-and-recorded-grid.r279-p99-basic",
+            "physics.identify-which-reporting-convention-matches-the-last-place-and-recorded-grid.r279-p99-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.check-whether-the-current-field-covers-the-same-object-as-the-voltage-field",
+      "title": "按字段对象核对电压与电流之比",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+      "section": "第6节 · 科学测量：金属丝的电阻率",
+      "goal": "按字段对象核对电压与电流之比。",
+      "explanation": "本页用不同范围的量说明分子或分母可能没有对应同一个研究对象，选练只用给定表格。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第6节 · 科学测量：金属丝的电阻率 · 第100页 · 按字段对象核对电压与电流之比",
+          "location": "印刷第 100 页（国家平台第 105 图）。本页用不同范围的量说明分子或分母可能没有对应同一个研究对象，选练只用给定表格。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/105.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.check-whether-the-current-field-covers-the-same-object-as-the-voltage-field.r279-p100-basic",
+            "physics.check-whether-the-current-field-covers-the-same-object-as-the-voltage-field.r279-p100-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.separate-high-and-low-ratio-bias-by-the-field-that-was-counted-extra",
+      "title": "从比值中多计的一项解释两个模型为何分别偏高和偏低",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+      "section": "第6节 · 科学测量：金属丝的电阻率",
+      "goal": "从比值中多计的一项解释两个模型为何分别偏高和偏低。",
+      "explanation": "原页比较两种模型中多计电流与多计电压对比值的影响，纸面题仅用抽象正数关系。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第6节 · 科学测量：金属丝的电阻率 · 第101页 · 从比值中多计的一项解释两个模型为何分别偏高和偏低",
+          "location": "印刷第 101 页（国家平台第 106 图）。原页比较两种模型中多计电流与多计电压对比值的影响，纸面题仅用抽象正数关系。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/106.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.separate-high-and-low-ratio-bias-by-the-field-that-was-counted-extra.r279-p101-basic",
+            "physics.separate-high-and-low-ratio-bias-by-the-field-that-was-counted-extra.r279-p101-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record",
+      "title": "逐行核查电压电流比，再判断定值模型适用的记录区间",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+      "section": "第6节 · 科学测量：金属丝的电阻率",
+      "goal": "逐行核查电压电流比，再判断定值模型适用的记录区间。",
+      "explanation": "节练习给出多行电压、电流记录。题用新编记录检查每行商与结论适用范围。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第6节 · 科学测量：金属丝的电阻率 · 第103页 · 逐行核查电压电流比，再判断定值模型适用的记录区间",
+          "location": "印刷第 103 页（国家平台第 108 图）。节练习给出多行电压、电流记录。题用新编记录检查每行商与结论适用范围。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/108.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record.r279-p103-basic",
+            "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record.r279-p103-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.carry-the-axis-aware-fit-slope-and-converted-area-into-a-resistivity-estimate",
+      "title": "用电压对电流拟合斜率及统一单位的几何数据估算电阻率",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+      "section": "第6节 · 科学测量：金属丝的电阻率",
+      "goal": "用电压对电流拟合斜率及统一单位的几何数据估算电阻率。",
+      "explanation": "原页第3题后半要求由 U-I 图像估电阻并用样件尺寸数据估电阻率，题面另给原创图读数。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章第五、六节 · 长度刻度与电阻率数据选练",
+          "chapter": "第6节 · 科学测量：金属丝的电阻率 · 第104页 · 用电压对电流拟合斜率及统一单位的几何数据估算电阻率",
+          "location": "印刷第 104 页（国家平台第 109 图）。原页第3题后半要求由 U-I 图像估电阻并用样件尺寸数据估电阻率，题面另给原创图读数。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/109.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.carry-the-axis-aware-fit-slope-and-converted-area-into-a-resistivity-estimate.r279-p104-basic",
+            "physics.carry-the-axis-aware-fit-slope-and-converted-area-into-a-resistivity-estimate.r279-p104-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -60839,6 +61169,90 @@
       "prerequisite": "math.proportion-equal-ratios-find-missing-term",
       "unlocks": "physics.select-a-labelled-reading-range-without-extending-the-calibration",
       "reason": "用对应的分格位置与满格值写相同比例，在两张不同标定的纸面刻度上分别求读数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.derive-the-vernier-reading-step-from-two-scale-spacings",
+      "unlocks": "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale",
+      "reason": "先由两格距的差理解一个游标分度，再按最接近的对齐线数出整数个细分。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts",
+      "unlocks": "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions",
+      "reason": "从一周的轴向位移分出每格位移后，能把测微读数的可动格数换成与固定刻度相同的单位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
+      "unlocks": "physics.apply-precision-and-range-as-requirements-before-comparing-tool-efficiency",
+      "reason": "先按量程与分度值排除不合格量具，再比较余下量具的记录效率。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
+      "unlocks": "physics.infer-an-individual-width-from-a-counted-total-and-check-which-span-was-recorded",
+      "reason": "遇到单件尺寸难以分辨时，借合格的长段读数与等宽份数来估计单份尺寸。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.retain-one-estimated-digit-when-reporting-and-converting-ruler-readings",
+      "unlocks": "physics.identify-which-reporting-convention-matches-the-last-place-and-recorded-grid",
+      "reason": "先把直尺记录的估读末位和换算保存下来，再对照不同仪器的报告约定检查哪些数位有依据。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale",
+      "unlocks": "physics.identify-which-reporting-convention-matches-the-last-place-and-recorded-grid",
+      "reason": "依照游标型号算出细分读数，才能确定本次记录能够支持的小数位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.check-whether-the-current-field-covers-the-same-object-as-the-voltage-field",
+      "unlocks": "physics.separate-high-and-low-ratio-bias-by-the-field-that-was-counted-extra",
+      "reason": "先分清样件量与汇总量，再分别判断多算分子或分母对比值的有向影响。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.check-whether-the-current-field-covers-the-same-object-as-the-voltage-field",
+      "unlocks": "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record",
+      "reason": "先把同一对象的电压和电流配对，再逐行判断哪些已给记录支持定值近似。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record",
+      "unlocks": "physics.carry-the-axis-aware-fit-slope-and-converted-area-into-a-resistivity-estimate",
+      "reason": "先核数据行的配对及定值适用范围，再把拟合斜率解释成该区间的电阻。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit",
+      "unlocks": "physics.carry-the-axis-aware-fit-slope-and-converted-area-into-a-resistivity-estimate",
+      "reason": "先用电阻、面积和长度建立电阻率的单位，再用坐标轴有标注的斜率替代电阻栏。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.convert-equal-sectors-of-a-full-turn-into-degrees",
+      "unlocks": "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts",
+      "reason": "数学把一周分成相等的角份；螺旋标尺在同一分数下把一周角份对应到一周轴向移动量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.integer-quotient-as-a-fraction-share",
+      "unlocks": "physics.infer-an-individual-width-from-a-counted-total-and-check-which-span-was-recorded",
+      "reason": "把合计量除以相同份数得到单份，转用到纸条的跨度时还要先数清两端之间的完整等宽份数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.aggregate-iot-readings-with-comparable-units-and-groups",
+      "unlocks": "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record",
+      "reason": "按对象、状态和单位对齐原始字段的做法可以带到样件资料表，检查哪些电压和电流可以逐行作商。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-affine-line-steepness-by-the-absolute-value-of-k",
+      "unlocks": "physics.carry-the-axis-aware-fit-slope-and-converted-area-into-a-resistivity-estimate",
+      "reason": "数学斜率以纵量差除横量差，物理要先确认 U 和 I 的轴向及单位，再把对应斜率或倒数解释为电阻。",
       "strength": "helpful"
     }
   ],
@@ -126840,6 +127254,456 @@
       ],
       "hint": "判断本次是否确有两条有效的有限正电阻支路。",
       "feedback": "严格小于的结论来自第二条有效支路为电导作出正贡献。",
+      "correct": 3
+    },
+    {
+      "id": "physics.derive-the-vernier-reading-step-from-two-scale-spacings.r279-p93-basic",
+      "topic": "physics.derive-the-vernier-reading-step-from-two-scale-spacings",
+      "transfer": false,
+      "type": "number",
+      "prompt": "原理模型的主尺每格 1 mm；游标的 8 mm 全段均分成 10 格。给定两格距的差为本模型每次改变量，求该差。",
+      "value": 0.2,
+      "unit": "mm",
+      "tolerance": 1e-05,
+      "hint": "先求游标一格，再与主尺一格相减。",
+      "feedback": "8÷10＝0.8 mm，差是 1－0.8＝0.2 mm。"
+    },
+    {
+      "id": "physics.derive-the-vernier-reading-step-from-two-scale-spacings.r279-p93-transfer",
+      "topic": "physics.derive-the-vernier-reading-step-from-two-scale-spacings",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "模拟器甲用主尺每格 1 mm、游标每格 0.96 mm；乙的两个格距为 2 mm 与 1.94 mm。两者都用格距差表示相邻可分读数。哪一项比较正确？",
+      "options": [
+        "甲的读数步长 0.04 mm，乙是 0.06 mm，甲能分得更细。",
+        "甲的步长 0.96 mm，乙是 1.94 mm，因为只看游标格距。",
+        "乙的设定主尺每格 2 mm，所以它总会读得更细。",
+        "两把标尺的步长必相同，因为都用了两排线。"
+      ],
+      "hint": "分别计算两个模型的格距差。",
+      "feedback": "相邻对准位置的变化量由两格距之差决定。",
+      "correct": 0
+    },
+    {
+      "id": "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale.r279-p94-basic",
+      "topic": "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "图注记录游标零线在主尺 21 与 22 mm 之间，模型步长为 0.05 mm。候选对齐的第6、7、8线与最近主尺线的差分别为 0.04、0.01、0.06 mm。该页应录入哪一项？",
+      "options": [
+        "22.35 mm，取右侧整毫米。",
+        "21.30 mm，因为第6线排在最前。",
+        "21.35 mm，取第7线和零线左侧的整毫米。",
+        "21.40 mm，因为第8线序号最大。"
+      ],
+      "hint": "先找线间差最小的那一行，再加到整毫米上。",
+      "feedback": "左侧为 21 mm，最接近的是第7线，因此 21＋7×0.05＝21.35 mm。",
+      "correct": 2
+    },
+    {
+      "id": "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale.r279-p94-transfer",
+      "topic": "physics.test-a-candidate-vernier-reading-against-the-closest-alignment-and-main-scale",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "录入程序在主尺第27 mm线恰与游标零线重合时，选了“游标第20线也相合”，用 27＋20×0.05 得出 28 mm。审核员应怎样改？",
+      "options": [
+        "改为 28.00 mm，闭合位置总加 1 mm。",
+        "改为 27.00 mm。零线恰在整刻度，无须再加完整一轮。",
+        "改为 26.00 mm，有两条对齐线要先减 1 mm。",
+        "沿用 28 mm，只把结果末尾添两位零。"
+      ],
+      "hint": "零线已经定位到了哪个主尺数？",
+      "feedback": "末线的重合可以与零线同时出现，不能把同一段 1 mm 重复计入。",
+      "correct": 1
+    },
+    {
+      "id": "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts.r279-p95-basic",
+      "topic": "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts",
+      "transfer": false,
+      "type": "number",
+      "prompt": "纸面比例模型每周轴向移动 0.40 mm，环上每周等分为 80 格。每格对应多少轴向位移？",
+      "value": 0.005,
+      "unit": "mm",
+      "tolerance": 1e-05,
+      "hint": "一格对应完整一周的八十分之一。",
+      "feedback": "0.40÷80＝0.005 mm。"
+    },
+    {
+      "id": "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts.r279-p95-transfer",
+      "topic": "physics.compute-a-screw-scale-step-from-pitch-per-turn-and-number-of-equal-parts",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两种虚拟刻度甲、乙都写着“每格 0.01 mm”。甲每周位移为 0.50 mm 且每周 50 格。乙每周位移为 0.75 mm。乙应标为每周多少格？",
+      "options": [
+        "50 格，因为两者每格相同所以总格数相同。",
+        "100 格，周向刻度必须整百。",
+        "75 格，整周位移除以一格的位移。",
+        "0.0075 格，把每周位移与一格位移相乘。"
+      ],
+      "hint": "分度值相同时，每周位移会改变什么？",
+      "feedback": "0.75÷0.01＝75。周距不同，等分数可以不同。",
+      "correct": 2
+    },
+    {
+      "id": "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.r279-p96-basic",
+      "topic": "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions",
+      "transfer": false,
+      "type": "number",
+      "prompt": "某张校准图的固定刻度到 9.5 mm，可动刻度读 16.0 格，每格 0.01 mm。图签另记该状态的零偏差 −0.004 mm。修正后的长度是多少？",
+      "value": 9.664,
+      "unit": "mm",
+      "tolerance": 1e-05,
+      "hint": "先合成两部分，再减去有符号的零偏差。",
+      "feedback": "显示 9.660 mm；减去 −0.004 mm，结果为 9.664 mm。",
+      "textbook_only": true
+    },
+    {
+      "id": "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions.r279-p96-transfer",
+      "topic": "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两份同量具的纸面校验分别写“零偏差 +0.006 mm，显示 6.701 mm”和“零偏差 −0.002 mm，显示 6.695 mm”。修正结果怎样？",
+      "options": [
+        "第一份更大，因为 6.701 大于 6.695。",
+        "两份都减去 0.006，第一份仍更大。",
+        "直接把两个偏差取绝对值分别加回，第二份略大。",
+        "第一份 6.695 mm，第二份 6.697 mm，第二份略大。"
+      ],
+      "hint": "每份显示值要减自己的有符号零偏差。",
+      "feedback": "6.701−0.006＝6.695，6.695−(−0.002)＝6.697。",
+      "correct": 3,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.apply-precision-and-range-as-requirements-before-comparing-tool-efficiency.r279-p97-basic",
+      "topic": "physics.apply-precision-and-range-as-requirements-before-comparing-tool-efficiency",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "模型库要登记约 74 mm 的纸框厚边，要求范围覆盖该值，分度值至多 0.1 mm，合格时选用时最短。甲为 0–100 mm、0.1 mm、30 s；乙为 0–120 mm、0.02 mm、45 s；丙为 0–50 mm、0.01 mm、20 s；丁为 0–200 mm、1 mm、10 s。选谁？",
+      "options": [
+        "乙。",
+        "甲。",
+        "丙。",
+        "丁。"
+      ],
+      "hint": "先排除范围或分度不符的选项，再比时间。",
+      "feedback": "甲和乙都满足前两个条件，甲的记录时间更短。",
+      "correct": 1
+    },
+    {
+      "id": "physics.apply-precision-and-range-as-requirements-before-comparing-tool-efficiency.r279-p97-transfer",
+      "topic": "physics.apply-precision-and-range-as-requirements-before-comparing-tool-efficiency",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "需记录约 20 mm 的样件，分度须至多 0.03 mm。甲为 0–100 mm、0.1 mm、30 s，乙为 0–120 mm、0.02 mm、45 s，丙为 0–50 mm、0.01 mm、20 s，丁为 0–200 mm、1 mm、10 s。合格用时最短者是哪台？",
+      "options": [
+        "丙。",
+        "甲。",
+        "乙。",
+        "丁。"
+      ],
+      "hint": "新的尺寸和分度要求会改变哪些选项能进入时间比较？",
+      "feedback": "乙与丙都合格。丙用时 20 s，短于乙的 45 s。",
+      "correct": 0
+    },
+    {
+      "id": "physics.infer-an-individual-width-from-a-counted-total-and-check-which-span-was-recorded.r279-p98-basic",
+      "topic": "physics.infer-an-individual-width-from-a-counted-total-and-check-which-span-was-recorded",
+      "transfer": false,
+      "type": "number",
+      "prompt": "档案示意画有 12 个全宽相同且无间隙的纸条格，左外边示数 3.2 mm，右外边示数 9.8 mm。单格宽度为多少？",
+      "value": 0.55,
+      "unit": "mm",
+      "tolerance": 1e-05,
+      "hint": "先求两个外边读数之间的全段长度，再除以完整格数。",
+      "feedback": "两个读数相差 6.6 mm；6.6÷12＝0.55 mm。"
+    },
+    {
+      "id": "physics.infer-an-individual-width-from-a-counted-total-and-check-which-span-was-recorded.r279-p98-transfer",
+      "topic": "physics.infer-an-individual-width-from-a-counted-total-and-check-which-span-was-recorded",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两个等宽排布的图签都画出 9 张纸片。档案甲列的是两端外边距离，档案乙列的是首片中心到末片中心的距离。要由档案乙算单片宽度，应选哪种处理？",
+      "options": [
+        "用乙给的长度除以 9，因为任何首末记法都按片数除。",
+        "用乙给的长度除以 8，两个中心之间有 8 个等间隔。",
+        "用乙给的长度除以 10，加上两端外边的一部分。",
+        "直接把乙的长度当单片宽度。"
+      ],
+      "hint": "在纸上想象相邻两个中心之间的间隔，数首片到末片有多少段。",
+      "feedback": "从第1中心走到第9中心只跨 8 段，相邻中心距等于一片宽。",
+      "correct": 1
+    },
+    {
+      "id": "physics.identify-which-reporting-convention-matches-the-last-place-and-recorded-grid.r279-p99-basic",
+      "topic": "physics.identify-which-reporting-convention-matches-the-last-place-and-recorded-grid",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "甲类记录按 0.1 mm 网格报数，乙类每 0.01 mm 一格且纸面规定再估到 0.001 mm。哪组模板示例符合各自约定？",
+      "options": [
+        "甲写 28.407 mm；乙写 28.4 mm。",
+        "甲、乙都只写 28 mm。",
+        "甲写 28.40 mm；乙写 28.40 mm。",
+        "甲写 28.4 mm；乙写 28.407 mm。"
+      ],
+      "hint": "分别看模板最后一位代表什么单位。",
+      "feedback": "甲的末位取到十分位，乙在百分位之后还有估读的千分位。",
+      "correct": 3
+    },
+    {
+      "id": "physics.identify-which-reporting-convention-matches-the-last-place-and-recorded-grid.r279-p99-transfer",
+      "topic": "physics.identify-which-reporting-convention-matches-the-last-place-and-recorded-grid",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "教材活动的纸面约定是保留到 0.001 mm。某旧档只有“4.7 mm”，没有更细的原始示数。统一单位时怎样处理才不会假定原档的精度？",
+      "options": [
+        "写 4.700 mm，声明三个小数位均来自原档。",
+        "写 4.701 mm，为满足版式补一个末位。",
+        "保留 4.7 mm 并注明原档未记录到千分位。",
+        "写 4 mm，并把差异说成换算。"
+      ],
+      "hint": "区分四舍五入、补写零，以及原记录实际给出的数位。",
+      "feedback": "4.700 与 4.7 数值相等，额外零却会在给定约定下暗示原档有更细的记录。",
+      "correct": 2
+    },
+    {
+      "id": "physics.check-whether-the-current-field-covers-the-same-object-as-the-voltage-field.r279-p100-basic",
+      "topic": "physics.check-whether-the-current-field-covers-the-same-object-as-the-voltage-field",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "一页已给记录将材料片两端电压 0.54 V、通过材料片的电流 0.018 A、全模型汇总电流 0.020 A 分列。若要算材料片的比值 U/I，应选择哪两栏？",
+      "options": [
+        "材料片电压和材料片电流，结果 30 Ω。",
+        "材料片电压和全模型电流，结果 27 Ω。",
+        "两栏电流之比，结果 0.9 Ω。",
+        "直接把电压移入电阻栏，结果 0.54 Ω。"
+      ],
+      "hint": "应当让分子、分母指向同一对象。",
+      "feedback": "0.54÷0.018＝30 Ω。汇总电流的对象范围更大。",
+      "correct": 0
+    },
+    {
+      "id": "physics.check-whether-the-current-field-covers-the-same-object-as-the-voltage-field.r279-p100-transfer",
+      "topic": "physics.check-whether-the-current-field-covers-the-same-object-as-the-voltage-field",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "旧档只给样件电压和汇总电流。题设说明该电压为正，汇总电流大于样件电流且两者均为正。旧档的 U/I 与样件比值怎样？",
+      "options": [
+        "旧档比值偏大；增加分母一定增加商。",
+        "两个比值一定相同；它们的分子一样。",
+        "旧档偏小，所以凭差值的符号就能得出样件比值。",
+        "旧档比值偏小；若缺样件电流的数值，不能由这两个字段算它的准确比值。"
+      ],
+      "hint": "固定正数分子，分母变大时商怎样变？",
+      "feedback": "样件电流比旧档分母小，则真实比值更大。只有大小关系无法反推确切值。",
+      "correct": 3
+    },
+    {
+      "id": "physics.separate-high-and-low-ratio-bias-by-the-field-that-was-counted-extra.r279-p101-basic",
+      "topic": "physics.separate-high-and-low-ratio-bias-by-the-field-that-was-counted-extra",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "表甲的分子仍对应样件，分母多计一项正量；表乙的分母仍对应样件，分子多计一项正量。两表和样件比值相比是什么关系？",
+      "options": [
+        "甲乙都偏低。",
+        "甲偏低、乙偏高。",
+        "甲偏高、乙偏低。",
+        "甲乙都相等，因为各只有一项变化。"
+      ],
+      "hint": "各表只变了一个量，判断它在分子还是分母。",
+      "feedback": "对正数比值，加大分母使比值减小，加大分子使比值增大。",
+      "correct": 1
+    },
+    {
+      "id": "physics.separate-high-and-low-ratio-bias-by-the-field-that-was-counted-extra.r279-p101-transfer",
+      "topic": "physics.separate-high-and-low-ratio-bias-by-the-field-that-was-counted-extra",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "审校员把归档偏差写成两个数：甲表 −6%，乙表 +2%。同事说它们“一正一负，任一张表就代表没有偏差”。应如何改判？",
+      "options": [
+        "两表各有有向偏差，分别保留其方向和大小。",
+        "同事正确；偏差一正一负说明每张表都为零。",
+        "将两表的偏差都改作 +4%。",
+        "把偏差方向全部删去，数值来源就一致了。"
+      ],
+      "hint": "追问每张表自身与参照值的关系。",
+      "feedback": "两个模型的偏差会影响各自结果；符号相反并不能取消任一模型的偏差。",
+      "correct": 0
+    },
+    {
+      "id": "physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit.r279-p102-basic",
+      "topic": "physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit",
+      "transfer": false,
+      "type": "number",
+      "prompt": "给定档案中某模型的比值 R＝8 Ω，横截面积 S＝0.60 mm²，长度 L＝0.80 m。以 10⁻⁶ Ω·m 为单位填材料计算值 ρ＝RS/L。",
+      "value": 6,
+      "unit": "10⁻⁶ Ω·m",
+      "tolerance": 1e-05,
+      "hint": "1 mm²＝10⁻⁶ m²，然后用 R 乘 S 再除以 L。",
+      "feedback": "8×0.60×10⁻⁶÷0.80＝6×10⁻⁶ Ω·m。",
+      "textbook_only": true
+    },
+    {
+      "id": "physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit.r279-p102-transfer",
+      "topic": "physics.use-resistivity-to-compare-wire-resistance-while-keeping-temperature-and-geometry-explicit",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两个理想样件标签说明材料和温度相同。乙的长度为甲的 3 倍，截面积是甲的 2 倍。某档案称乙的电阻恰为甲的 6 倍。怎样审校？",
+      "options": [
+        "6 倍合理，长度与面积都应乘到分子。",
+        "按 R＝ρL/S 预期 1.5 倍；应核对档案的范围和单位。",
+        "乙应为甲的三分之二，因为长度应放在分母。",
+        "只要同种材料，两者电阻一定相同。"
+      ],
+      "hint": "哪个几何量在公式分母？",
+      "feedback": "乙与甲的材料参数相同，所以比值等于 3÷2。",
+      "correct": 1,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record.r279-p103-basic",
+      "topic": "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "四行纸面记录的 (U/V，I/A) 依次是 (0.4，0.10)、(0.8，0.20)、(1.2，0.30)、(1.6，0.32)。哪句报告符合这些记录？",
+      "options": [
+        "四行都精确符合 4 Ω。",
+        "四行的比值变化方向都一样，无法算出哪行需要核查。",
+        "只有第1行能计算，其他行的两个字段都为空。",
+        "前3行的比值均为 4 Ω，第4行是 5 Ω，应单独核查它。"
+      ],
+      "hint": "对每一行只用它自己的两个读数作商。",
+      "feedback": "前三行各为 4 Ω，第4行 1.6÷0.32＝5 Ω。",
+      "correct": 3
+    },
+    {
+      "id": "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record.r279-p103-transfer",
+      "topic": "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "三个样件的每一条记录旁只写了 U 或 I 之一。汇总员把甲行的 U 配上乙行的 I，结果碰巧和旧报告一致。新报告应怎样表述？",
+      "options": [
+        "已有定值结论，因为任何行跨配得到相同数都能证明。",
+        "只报告最大电压行并称其已完整复现。",
+        "当前只能说拼出的数值相等；须找回同一样件同一状态的配对记录。",
+        "将全部电流当作甲行的值。"
+      ],
+      "hint": "这里缺的是一个数，还是两数之间的配对关系？",
+      "feedback": "样件和状态有明确的对应才允许用该行的电压和电流得到样件电阻。",
+      "correct": 2
+    },
+    {
+      "id": "physics.carry-the-axis-aware-fit-slope-and-converted-area-into-a-resistivity-estimate.r279-p104-basic",
+      "topic": "physics.carry-the-axis-aware-fit-slope-and-converted-area-into-a-resistivity-estimate",
+      "transfer": false,
+      "type": "number",
+      "prompt": "拟合图纵轴 U、横轴 I。由图上所标两点求出电阻；其横截面积 0.25 mm²、给定长度 0.50 m。以 10⁻⁶ Ω·m 为单位，估计 ρ。",
+      "value": 2,
+      "unit": "10⁻⁶ Ω·m",
+      "tolerance": 1e-05,
+      "hint": "斜率用纵量差除横量差，面积先从 mm² 换成 m²。",
+      "feedback": "(1.20−0.40)÷(0.30−0.10)＝4 Ω，4×0.25×10⁻⁶÷0.50＝2×10⁻⁶ Ω·m。",
+      "figure": {
+        "width": 368,
+        "height": 150,
+        "caption": "原创拟合图，图中两点是题给的拟合值",
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              30,
+              124
+            ],
+            "to": [
+              344,
+              124
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              30,
+              124
+            ],
+            "to": [
+              30,
+              19
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              30,
+              124
+            ],
+            "to": [
+              330,
+              24
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              120,
+              94
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              300,
+              34
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              10,
+              13
+            ],
+            "text": "U / V"
+          },
+          {
+            "type": "label",
+            "at": [
+              287,
+              126
+            ],
+            "text": "I / A"
+          },
+          {
+            "type": "label",
+            "at": [
+              75,
+              108
+            ],
+            "text": "0.10 A，0.40 V"
+          },
+          {
+            "type": "label",
+            "at": [
+              194,
+              12
+            ],
+            "text": "0.30 A，1.20 V"
+          }
+        ]
+      }
+    },
+    {
+      "id": "physics.carry-the-axis-aware-fit-slope-and-converted-area-into-a-resistivity-estimate.r279-p104-transfer",
+      "topic": "physics.carry-the-axis-aware-fit-slope-and-converted-area-into-a-resistivity-estimate",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一份材料记录用 I 为纵轴、U 为横轴，得到斜率 0.25 A/V。报告另给截面积 S 和长度 L，要求由 ρ＝RS/L 算材料参量。应怎样使用拟合结果？",
+      "options": [
+        "先把斜率 0.25 当作 Ω，再乘面积。",
+        "用斜率与面积相除后就已得到 ρ。",
+        "既然轴互换，材料电阻也减少为原来的四分之一。",
+        "先用斜率的倒数 4 Ω 作为电阻，再乘面积、除长度。"
+      ],
+      "hint": "横纵互换时斜率的单位跟着怎样变化？",
+      "feedback": "新斜率单位 A/V，表示电阻的倒数。轴的改动不改变样件实际参数。",
       "correct": 3
     }
   ]

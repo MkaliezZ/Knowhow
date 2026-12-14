@@ -148,3 +148,7 @@
 ## 五四学制语文三年级上册第六单元 关键语句与写景段落
 
 找每段的关键语句，再比较海滨、森林和城市夜景用了哪些细节，试着围绕同一个特点说一段或写一段，并回读具体字句。22项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-upper-landscape-paragraphs.md)
+
+## 五四学制语文三年级上册第七单元 探索自然与记录想法
+
+读自然景象里的声音、光色和相对位置，积累可以回查的语句，说明一件小事和自己的想法。26项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-upper-nature-and-proposals.md)
