@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 11,775 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+物理跨科选练新增 12 条跨学科先修关系。能直接连接其他学科的物理知识点从 594 增至 606，物理在库点共 1,016 个。刻度图中，主尺每格 1 毫米，游标每格 0.96 毫米。两排刻线从同一点开始，走过一格后会相差多少？先把 1 写成 1.00，再把小数点对齐。 [物理跨科练习](../../content/standards/physics.md#用数学核对物理读数)
+
 英语、数学、语文、化学增加 68 个选练入口。英语读课表和周末活动调查，区分学科偏好与活动频率。数学从卫星高度推算椭圆轨道的长半轴，用切线和法线核对焦点光路。语文循着诗句辨认游览路线，再为春游讨论整理建议。化学对照结构图与材料数据，判断成键方式和分子构型。新增 46 个知识点、118 道诊断题和 76 条图谱关系，其中 30 条跨学科。 [接力版英语五上学科与周末活动](../../content/textbooks/english-primary-jieli-grade5-upper-units-2-3.md) · [沪教版数学选择性必修第一册椭圆](../../content/textbooks/math-senior-shanghai-selective-one-ellipse.md) · [五四学制语文三下春日观察](../../content/textbooks/chinese-primary-pep-54-three-lower-spring-observations.md) · [鲁科版化学选择性必修第三册有机化合物的结构与性质](../../content/textbooks/chemistry-senior-luke-selective-three-bonding-isomerism-and-property-evidence.md)
 
 英语、数学、物理、地理增加 54 个选练入口。英语从问答中判断同伴喜欢什么水果，区分明确回答和未提供的信息。数学从图纸上的弧推算拱高，再用距离比确定两人同时到达的地点。物理根据图线判断电源参数，对照量程和刻度核对读数。地理结合区域资料认识发展差异，比较不同的交通运输方式。新增 40 个知识点、108 道诊断题和 66 条图谱关系，其中 25 条跨学科。 [接力版英语五上 Enjoy Fruits](../../content/textbooks/english-primary-jieli-grade5-upper-unit-1.md) · [沪教版数学选择性必修第一册圆的方程](../../content/textbooks/math-senior-shanghai-selective-one-circles.md) · [鲁科版物理必修第三册电源与电表读数](../../content/textbooks/physics-senior-luke-required-third-source-fit-and-meter-readings.md) · [湘教版地理七上第六章及章首回顾](../../content/textbooks/geography-junior-hunan-seven-upper-development-and-transport.md)

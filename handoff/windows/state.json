@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_timetables_ellipses_spring_reading_and_molecular_structure",
+  "latest_verified_batch": "connect_physics_to_math_measurement_and_wave_evidence",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -138768,6 +138768,145 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_physics_to_math_measurement_and_wave_evidence": {
+    "baseline_commit": "d5cd1a46be8887575b1aa847a46e5de791e5de75",
+    "previous": {
+      "topics": 27848,
+      "diagnostic_questions": 142949,
+      "links": 41707,
+      "cross_subject_links": 8073
+    },
+    "current": {
+      "topics": 27848,
+      "diagnostic_questions": 142949,
+      "links": 41719,
+      "cross_subject_links": 8085
+    },
+    "activities": 0,
+    "scope": "用数学检查物理读数、波动图和接触力的取值范围。",
+    "priority_nine": {
+      "topics": 11775,
+      "paired": 11775,
+      "diagnostic_questions": 107648
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1806,
+      "diagnostic_questions": 8233
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1010,
+    "strict_book_gaps_after": 1010,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 101,
+      "other_eight": 909
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 12,
+    "cross_subject_links": 12,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "math.preserve-rational-expression-value-by-common-nonzero-scaling",
+        "unlocks": "physics.compare-mechanical-wave-diffraction-cases-after-normalizing-gap-to-wavelength",
+        "strength": "helpful",
+        "reason": "把缝宽和波长写成同一单位下的分式。两者同乘一个正数，商不变，所以只把插图等比放大，不会改变用这个比值作出的衍射判断。"
+      },
+      {
+        "prerequisite": "math.decimal-place-alignment",
+        "unlocks": "physics.derive-the-vernier-reading-step-from-two-scale-spacings",
+        "strength": "helpful",
+        "reason": "把两种格距换成毫米，按小数点对齐再相减。例如从 1.00 中减去 0.96，余下的 0.04 毫米才是这组刻线每格错开的长度。"
+      },
+      {
+        "prerequisite": "math.segment-ray-line",
+        "unlocks": "physics.distinguish-a-physical-focus-from-a-backward-extension-focus-in-a-lens-diagram",
+        "strength": "helpful",
+        "reason": "从光线离开透镜的点出发，沿箭头追踪射线。发散光线的反向延长线即使相交，交点也不在实际出射的两条射线上。"
+      },
+      {
+        "prerequisite": "math.classify-nonpositive-and-nonnegative-numbers-including-zero",
+        "unlocks": "physics.reject-a-negative-one-sided-contact-reading-in-an-inward-force-ledger",
+        "strength": "helpful",
+        "reason": "把只能推的接触项写成大于或等于零。负数不满足约束，零仍在允许范围内，表示接触力恰好为零的边界。"
+      },
+      {
+        "prerequisite": "math.compute-the-distance-between-two-rational-coordinates-as-an-absolute-difference",
+        "unlocks": "physics.sum-a-particles-path-through-an-extremum-separately-from-its-signed-displacement",
+        "strength": "helpful",
+        "reason": "先把相邻两次位置的坐标相减，取绝对值后逐段相加求路程。再用终点坐标减起点坐标求位移，保留方向的正负号。"
+      },
+      {
+        "prerequisite": "math.recenter-local-coordinates-while-preserving-displacements",
+        "unlocks": "physics.order-the-potential-labels-along-a-directed-electric-field-line",
+        "strength": "helpful",
+        "reason": "在数轴上移动原点，所有坐标都会减去同一个数。给电势另选零点也作同样的减法，两点间的电势差和高低次序都不变。"
+      },
+      {
+        "prerequisite": "math.absolute-value-distance-origin-and-two-possible-points",
+        "unlocks": "physics.treat-a-single-blurred-spot-as-ambiguous-on-a-focal-position-diagram",
+        "strength": "helpful",
+        "reason": "到原点距离相同的两个点可以分处原点两侧。把焦点看成参照点，沿光轴在最小光斑前后各查一处，检验单凭光斑大小能否判定位置。"
+      },
+      {
+        "prerequisite": "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+        "unlocks": "physics.interpret-source-emf-as-converted-energy-per-unit-charge",
+        "strength": "helpful",
+        "reason": "两批电荷的总能量不能直接说明每库仑获得的能量。像比较不同面积的单位产量一样，先把各自转化的能量除以相应电荷量，再比较电动势。"
+      },
+      {
+        "prerequisite": "math.vector-calculate-constant-force-work-with-a-dot-product",
+        "unlocks": "physics.keep-initial-and-final-kinetic-energies-in-order-when-checking-work-sign",
+        "strength": "helpful",
+        "reason": "先用各力与位移的数量积核对恒力做功的正负，再将同一段的功相加。若净功为负，末动能应小于初动能。"
+      },
+      {
+        "prerequisite": "math.converse-swap-hypothesis-conclusion-test-counterexample",
+        "unlocks": "physics.distinguish-simultaneous-switching-from-connection-topology",
+        "strength": "helpful",
+        "reason": "串联的两个灯可以同时亮灭。把这句话的条件和结论对调，再找一个由总开关共同控制的并联图，就能检验反过来的判断是否成立。"
+      },
+      {
+        "prerequisite": "math.direct-proportion-invariant-quotient",
+        "unlocks": "physics.use-wavelength-and-speed-records-to-recognize-normal-mechanical-wave-refraction",
+        "strength": "helpful",
+        "reason": "同一振源下，波速与波长的比值等于频率。即使传播方向不变，也可用两列读数的比值检查波速和波长是否按同一倍率改变。"
+      },
+      {
+        "prerequisite": "math.classify-a-parameter-system-when-elimination-leaves-a-zero-coefficient",
+        "unlocks": "physics.identify-which-mass-radius-combination-a-surface-reading-can-constrain",
+        "strength": "helpful",
+        "reason": "若两条方程给出同一约束，消元时会出现恒等式。把半径的平方看作一个未知量，表面引力指标只给出它与质量之间的一条比例关系，还需一条独立信息才能分别求值。"
+      }
+    ],
+    "physics_graph_coverage": {
+      "physics_topics": 1016,
+      "physics_cross_before": 594,
+      "physics_cross_after": 606
+    },
+    "verification": {
+      "release_sha256": "97252b6e243aca35de0aa51b157de2ad72f37741e6c223094698416de3d36e4e",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 12,
+      "cross_subject_browser_checks": 12,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 12,
+        "proof_sha256": "15a5f9a709890732b5794e15f658145bdfc1905b8439851ad8a00e4a70d34812"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
