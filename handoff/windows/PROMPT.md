@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 10,310 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 10,358 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+数学、地理、道德与法治增加 71 个选练入口。数学从平方相等的两种可能练到分式不等式，求最值时还要检查取等条件。地理依据地图和统计资料判断不同区域如何协作。道德与法治从班级生活出发，练习提出建议和参与共同决定。新增 48 个知识点、142 道诊断题和 74 条图谱关系，其中 26 条跨学科。 [沪教数学必修第一册等式与不等式](../../content/textbooks/math-senior-shanghai-required-one-equalities-inequalities.md) · [商务星球版地理八下区域协调发展](../../content/textbooks/geography-junior-star-map-eight-lower-regional-coordination.md) · [五四学制道德与法治四上班集体](../../content/textbooks/civics-primary-pep-five-four-grade4-upper-class-community.md)
 
 数学、化学、历史增加 56 个选练入口。数学用区间端点核对条件的范围，写反证法的第一步时保留前提、否定结论。化学对照光谱与电子排布资料，区分观测记录和解释模型。历史对照分期图例和实物记录，判断材料能说明什么。新增 45 个知识点、112 道诊断题和 68 条图谱关系，其中 23 条跨学科。 [沪教数学必修第一册集合与逻辑](../../content/textbooks/math-senior-shanghai-required-one-sets-logic.md) · [鲁科版化学选择性必修二原子结构与元素性质](../../content/textbooks/chemistry-senior-luke-selective-two-atomic-evidence.md) · [统编九上历史文明的产生和古代亚非文明](../../content/textbooks/history-junior-nine-upper.md)
 

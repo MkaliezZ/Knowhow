@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 26,383 个知识点和发展目标，以及 138,896 道诊断题。39,350 条关系包含 32,110 条学科内关系和 7,240 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 10,310 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,373 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,330 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 26,431 个知识点和发展目标，以及 139,038 道诊断题。39,424 条关系包含 32,158 条学科内关系和 7,266 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 10,358 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,400 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,330 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+数学、地理、道德与法治增加 71 个选练入口。数学从平方相等的两种可能练到分式不等式，求最值时还要检查取等条件。地理依据地图和统计资料判断不同区域如何协作。道德与法治从班级生活出发，练习提出建议和参与共同决定。新增 48 个知识点、142 道诊断题和 74 条图谱关系，其中 26 条跨学科。 [沪教数学必修第一册等式与不等式](content/textbooks/math-senior-shanghai-required-one-equalities-inequalities.md) · [商务星球版地理八下区域协调发展](content/textbooks/geography-junior-star-map-eight-lower-regional-coordination.md) · [五四学制道德与法治四上班集体](content/textbooks/civics-primary-pep-five-four-grade4-upper-class-community.md)
 
 数学、化学、历史增加 56 个选练入口。数学用区间端点核对条件的范围，写反证法的第一步时保留前提、否定结论。化学对照光谱与电子排布资料，区分观测记录和解释模型。历史对照分期图例和实物记录，判断材料能说明什么。新增 45 个知识点、112 道诊断题和 68 条图谱关系，其中 23 条跨学科。 [沪教数学必修第一册集合与逻辑](content/textbooks/math-senior-shanghai-required-one-sets-logic.md) · [鲁科版化学选择性必修二原子结构与元素性质](content/textbooks/chemistry-senior-luke-selective-two-atomic-evidence.md) · [统编九上历史文明的产生和古代亚非文明](content/textbooks/history-junior-nine-upper.md)
 
