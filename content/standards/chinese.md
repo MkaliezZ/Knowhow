@@ -56,3 +56,7 @@
 ## 五四学制语文五年级上册第三单元 民间故事的读、讲与改编
 
 第三单元练习从人物行动解读愿望、以角色口吻复述、用连环画呈现关键情节，并用前后因果支持新编结局。21项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-folktales.md)
+
+## 五四学制语文五年级上册第四、第五单元 资料阅读与说明写作
+
+第四单元结合背景、原诗及篇章材料理解表达，练习列家乡想象提纲。第五单元核对说明文中的对象、数字、说明方法和因果，再组织写作。24项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-home-and-explanation.md)
