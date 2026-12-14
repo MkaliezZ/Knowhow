@@ -82728,6 +82728,21 @@
             "math.vector-zero-vector-and-angle-preconditions.shs-two-vec-coord-p134-basic",
             "math.vector-zero-vector-and-angle-preconditions.shs-two-vec-coord-p134-transfer"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 · 空间向量复习与拓展",
+          "chapter": "第3章 内容提要 · 坐标运算 · 第125页 · 先查两个空间向量的模能否作分母",
+          "location": "印刷第 125 页（国家平台第 132 图）。夹角公式需要两个非零向量。若其中一个为零，数量积仍有值，但不能据此读出夹角。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/132.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.vector-zero-vector-and-angle-preconditions.shs-sel1-space-review-p125-basic",
+            "math.vector-zero-vector-and-angle-preconditions.shs-sel1-space-review-p125-transfer"
+          ]
         }
       ]
     },
@@ -94997,6 +95012,21 @@
             "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.shs-sel1-space-coordinates-p112-basic",
             "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.shs-sel1-space-coordinates-p112-transfer"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 · 空间向量复习与拓展",
+          "chapter": "第3章 内容提要 · 坐标运算 · 第125页 · 用同一个倍数核验空间方向",
+          "location": "印刷第 125 页（国家平台第 132 图）。两个非零向量平行时，一个向量等于另一个向量的实数倍。含零分量时也要核对这一项。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/132.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.shs-sel1-space-review-p125-basic",
+            "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.shs-sel1-space-review-p125-transfer"
+          ]
         }
       ]
     },
@@ -95941,6 +95971,21 @@
           "diagnostic_questions": [
             "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle.shs-sel1-space-coordinates-p120-basic",
             "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle.shs-sel1-space-coordinates-p120-transfer"
+          ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 · 空间向量复习与拓展",
+          "chapter": "第3章 内容提要 · 几何应用 · 第126页 · 用法向分量求直线与平面所成角",
+          "location": "印刷第 126 页（国家平台第 133 图）。线面角的正弦等于方向向量在单位法向上的投影绝对值除以方向向量的模。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/133.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle.shs-sel1-space-review-p126-basic",
+            "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle.shs-sel1-space-review-p126-transfer"
           ]
         }
       ]
@@ -149610,6 +149655,216 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation",
+      "title": "解释更换面内参考点为何不影响点面距离",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第3章 · 空间向量复习与拓展",
+      "section": "第3章 内容提要 · 几何应用",
+      "goal": "能解释更换面内参考点为何不影响点面距离，并说明所用的条件。",
+      "explanation": "距离公式允许选平面上的任意一点。换点后，连接向量之差平行于该平面或为零，与法向量点乘为零。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 · 空间向量复习与拓展",
+          "chapter": "第3章 内容提要 · 几何应用 · 第126页 · 解释更换面内参考点为何不影响点面距离",
+          "location": "印刷第 126 页（国家平台第 133 图）。距离公式允许选平面上的任意一点。换点后，连接向量之差平行于该平面或为零，与法向量点乘为零。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/133.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation.shs-sel1-space-review-p126-basic",
+            "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation.shs-sel1-space-review-p126-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis",
+      "title": "区分投影轴反向时标量投影和投影向量的变化",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第3章 · 空间向量复习与拓展",
+      "section": "第3章 复习题 A 组",
+      "goal": "能区分投影轴反向时标量投影和投影向量的变化，并说明所用的条件。",
+      "explanation": "复习题要求沿三角形各边求投影向量。参照单位向量反向时，有向投影数变号，乘回的单位向量也变号。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 · 空间向量复习与拓展",
+          "chapter": "第3章 复习题 A 组 · 第127页 · 区分投影轴反向时标量投影和投影向量的变化",
+          "location": "印刷第 127 页（国家平台第 134 图）。复习题要求沿三角形各边求投影向量。参照单位向量反向时，有向投影数变号，乘回的单位向量也变号。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/134.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis.shs-sel1-space-review-p127-basic",
+            "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis.shs-sel1-space-review-p127-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem",
+      "title": "用正四棱锥底心到边中点的距离求侧面倾角",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第3章 · 空间向量复习与拓展",
+      "section": "第3章 复习题 A 组",
+      "goal": "能用正四棱锥底心到边中点的距离求侧面倾角，并说明所用的条件。",
+      "explanation": "正四棱锥的体积确定高。过顶点、底心和一条底边中点作截面，侧面与底面的二面角就在边中点处。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 · 空间向量复习与拓展",
+          "chapter": "第3章 复习题 A 组 · 第127页 · 用正四棱锥底心到边中点的距离求侧面倾角",
+          "location": "印刷第 127 页（国家平台第 134 图）。正四棱锥的体积确定高。过顶点、底心和一条底边中点作截面，侧面与底面的二面角就在边中点处。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/134.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem.shs-sel1-space-review-p127-basic",
+            "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem.shs-sel1-space-review-p127-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products",
+      "title": "用异面面对角线的垂直条件反求箱高",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第3章 · 空间向量复习与拓展",
+      "section": "第3章 复习题 B 组",
+      "goal": "能用异面面对角线的垂直条件反求箱高，并说明所用的条件。",
+      "explanation": "长方体两条面对角线的方向垂直时，点积为零。把公共水平方向的乘积与竖直方向的乘积相抵，求得的棱长需为正。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 · 空间向量复习与拓展",
+          "chapter": "第3章 复习题 B 组 · 第128页 · 用异面面对角线的垂直条件反求箱高",
+          "location": "印刷第 128 页（国家平台第 135 图）。长方体两条面对角线的方向垂直时，点积为零。把公共水平方向的乘积与竖直方向的乘积相抵，求得的棱长需为正。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/135.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products.shs-sel1-space-review-p128-basic",
+            "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products.shs-sel1-space-review-p128-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps",
+      "title": "在平行六面体的两条平行棱上统一分点方向后求位移系数",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第3章 · 空间向量复习与拓展",
+      "section": "第3章 复习题 B 组",
+      "goal": "能在平行六面体的两条平行棱上统一分点方向后求位移系数，并说明所用的条件。",
+      "explanation": "沿同一侧棱方向，把两个分点的位置分别写成底面起点加一段侧棱位移。终点系数减起点系数才是连接向量的侧棱系数。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 · 空间向量复习与拓展",
+          "chapter": "第3章 复习题 B 组 · 第128页 · 在平行六面体的两条平行棱上统一分点方向后求位移系数",
+          "location": "印刷第 128 页（国家平台第 135 图）。沿同一侧棱方向，把两个分点的位置分别写成底面起点加一段侧棱位移。终点系数减起点系数才是连接向量的侧棱系数。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/135.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps.shs-sel1-space-review-p128-basic",
+            "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps.shs-sel1-space-review-p128-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment",
+      "title": "用初始项与变化项检验动点全过程的垂直关系",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第3章 · 空间向量复习与拓展",
+      "section": "第3章 拓展与思考",
+      "goal": "能用初始项与变化项检验动点全过程的垂直关系，并说明所用的条件。",
+      "explanation": "点在一条线段上移动时，指向它的向量可写成初始向量加参数乘固定方向。与另一个固定方向做点积后，要同时检查常数项和一次项。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 · 空间向量复习与拓展",
+          "chapter": "第3章 拓展与思考 · 第129页 · 用初始项与变化项检验动点全过程的垂直关系",
+          "location": "印刷第 129 页（国家平台第 136 图）。点在一条线段上移动时，指向它的向量可写成初始向量加参数乘固定方向。与另一个固定方向做点积后，要同时检查常数项和一次项。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/136.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment.shs-sel1-space-review-p129-basic",
+            "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment.shs-sel1-space-review-p129-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles",
+      "title": "由动点处两条射线的点积确定钝角参数区间",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第3章 · 空间向量复习与拓展",
+      "section": "第3章 拓展与思考",
+      "goal": "能由动点处两条射线的点积确定钝角参数区间，并说明所用的条件。",
+      "explanation": "判断动点处的角，先让两条射线从动点出发。点积为负后，还要核对点在线段上并排除反向共线造成的平角。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第3章 · 空间向量复习与拓展",
+          "chapter": "第3章 拓展与思考 · 第129页 · 由动点处两条射线的点积确定钝角参数区间",
+          "location": "印刷第 129 页（国家平台第 136 图）。判断动点处的角，先让两条射线从动点出发。点积为负后，还要核对点在线段上并排除反向共线造成的平角。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/136.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles.shs-sel1-space-review-p129-basic",
+            "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles.shs-sel1-space-review-p129-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -189194,6 +189449,78 @@
       "unlocks": "math.conic-distinguish-hyperbola-vertices-from-conjugate-axis-endpoints",
       "strength": "helpful",
       "reason": "先用横坐标为零时的纵坐标检查物理图线是否过原点。再把双曲线的两个坐标轮流置零，检验图上标出的轴端点是否在曲线上。"
+    },
+    {
+      "prerequisite": "math.svec-turn-a-signed-plane-equation-residual-into-perpendicular-distance-by-normalizing",
+      "unlocks": "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation",
+      "strength": "helpful",
+      "reason": "把点面距离写成法向投影的绝对值，就能逐项比较更换面内参考点前后的结果。"
+    },
+    {
+      "prerequisite": "physics.cancel-perpendicular-components-when-two-force-records-share-the-displacement-projection",
+      "unlocks": "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation",
+      "strength": "helpful",
+      "reason": "做功比较时，垂直于位移的力分量不改变结果。比较两次测距时，平行于平面的位移也不改变法向投影。"
+    },
+    {
+      "prerequisite": "math.svec-separate-a-spatial-vector-into-an-axial-projection-and-a-perpendicular-remainder",
+      "unlocks": "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis",
+      "strength": "helpful",
+      "reason": "把空间向量分解成沿轴的投影与垂直于轴的余量，再将轴的单位向量反向，核对这两部分是否改变。"
+    },
+    {
+      "prerequisite": "physics.calculate-signed-work-from-a-constant-force-component-along-displacement",
+      "unlocks": "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis",
+      "strength": "helpful",
+      "reason": "用力沿位移方向的分量判断功的正负时，先得选正方向。投影轴换向也要重新判断分量的符号。"
+    },
+    {
+      "prerequisite": "math.space-compute-pyramid-volume-with-one-third-of-a-matching-prism",
+      "unlocks": "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem",
+      "strength": "helpful",
+      "reason": "先从棱锥体积求出高，才能在垂直于底边的截面里用高和底面边心距求侧面倾角。"
+    },
+    {
+      "prerequisite": "geography.contour-slope",
+      "unlocks": "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem",
+      "strength": "helpful",
+      "reason": "在同一高差下要按水平距离比较坡度。锥面向底边下倾时，也要沿垂直底边的方向量水平距离。"
+    },
+    {
+      "prerequisite": "math.dot-product-orthogonality",
+      "unlocks": "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products",
+      "strength": "helpful",
+      "reason": "把两条异面直线的垂直条件写成方向向量的点积为零，才能利用箱体尺寸解出正的高度。"
+    },
+    {
+      "prerequisite": "math.svec-construct-a-spatial-diagonal-with-the-parallelepiped-sum-rule",
+      "unlocks": "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps",
+      "strength": "helpful",
+      "reason": "把跨过斜盒的位移拆到三组棱上，再把沿同一侧棱方向的两段按正负合并。"
+    },
+    {
+      "prerequisite": "chemistry.reconstruct-a-periodic-crystal-lattice-by-translating-a-unit-cell-with-its-basis",
+      "unlocks": "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps",
+      "strength": "helpful",
+      "reason": "平移重复单元时要固定三条基准边的方向。把斜盒两棱上的分点放入相同基准，才能比较它们沿同一方向的分量。"
+    },
+    {
+      "prerequisite": "math.svec-represent-a-spatial-line-by-an-anchor-and-a-nonzero-direction",
+      "unlocks": "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment",
+      "strength": "helpful",
+      "reason": "用起点和变化方向表示整条轨迹，才能将逐点测量改成对两个固定向量的检验。"
+    },
+    {
+      "prerequisite": "physics.state-which-component-is-held-fixed-before-generalizing-a-resultant-change",
+      "unlocks": "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment",
+      "strength": "helpful",
+      "reason": "分析合量时先区分固定部分和变化部分。研究空间动点时，同样要检查变化部分会不会改变原有的垂直关系。"
+    },
+    {
+      "prerequisite": "math.quadratic-sign-intervals",
+      "unlocks": "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles",
+      "strength": "helpful",
+      "reason": "把动点处两条射线的点积写成参数的二次式，再找出严格小于零的区间，并与动点范围取交。"
     }
   ],
   "questions": [
@@ -540260,6 +540587,317 @@
       "unit": "厘米",
       "tolerance": 1e-06,
       "feedback": "中点有向距离为（－3＋7）÷2＝2 厘米，实际距离也是 2 厘米。先去掉符号会误算为 5 厘米。"
+    },
+    {
+      "id": "math.vector-zero-vector-and-angle-preconditions.shs-sel1-space-review-p125-basic",
+      "topic": "math.vector-zero-vector-and-angle-preconditions",
+      "transfer": false,
+      "hint": "把两个模分别算出来。",
+      "type": "choice",
+      "prompt": "u＝(2,－1,3)，v＝(0,0,0)。下列哪句话成立？",
+      "options": [
+        "夹角为直角",
+        "夹角为零",
+        "数量积为零，夹角没有定义",
+        "数量积也没有定义"
+      ],
+      "correct": 2,
+      "feedback": "v 的模为零，不能用两模之积去除数量积。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.vector-zero-vector-and-angle-preconditions.shs-sel1-space-review-p125-transfer",
+      "topic": "math.vector-zero-vector-and-angle-preconditions",
+      "transfer": true,
+      "hint": "先算第一段的位移。",
+      "type": "choice",
+      "prompt": "扫描仪用相邻两帧的位置差表示运动方向。连续三帧的位置为 (1,2,0)、(1,2,0)、(3,2,1)，能否给出这两段位移的夹角？",
+      "options": [
+        "不能，第一段没有方向",
+        "可以，转了90°",
+        "可以，方向相同",
+        "可以，转了180°"
+      ],
+      "correct": 0,
+      "feedback": "两帧位置重合，第一段位移为零。没有两条确定的方向可供比较。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.shs-sel1-space-review-p125-basic",
+      "topic": "math.svec-test-three-dimensional-direction-proportionality-including-zero-components",
+      "transfer": false,
+      "hint": "用第二个坐标先定倍数。",
+      "type": "number",
+      "prompt": "向量 (0,－3,2) 与 (0,12,k) 平行，求 k。",
+      "value": -8,
+      "tolerance": 0,
+      "unit": "",
+      "feedback": "12 除以－3 得－4，第三个分量也乘－4，得到－8。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.shs-sel1-space-review-p125-transfer",
+      "topic": "math.svec-test-three-dimensional-direction-proportionality-including-zero-components",
+      "transfer": true,
+      "hint": "任何实数乘零得到多少？",
+      "type": "choice",
+      "prompt": "两段轨迹的位移是 (6,0,－2) 和 (－9,1,3)。只比较首尾两个分量就说它们平行，漏查了什么？",
+      "options": [
+        "倍数必须为整数",
+        "第二个分量应当仍为零",
+        "负倍数一定不平行"
+      ],
+      "correct": 1,
+      "feedback": "首尾两项都给出－1.5 倍，但中间的零不可能变成 1。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation.shs-sel1-space-review-p126-basic",
+      "topic": "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation",
+      "transfer": false,
+      "hint": "把 PB 向量减去 PA 向量。",
+      "type": "choice",
+      "prompt": "计算 P 到平面 π 的距离，先后选面内两点 A、B。为什么 PA 与 PB 两个向量在同一单位法向上的投影相同？",
+      "options": [
+        "PA 和 PB 总是等长",
+        "P 必为 AB 中点",
+        "两个向量都平行于法向",
+        "两向量之差与法向的数量积为零"
+      ],
+      "correct": 3,
+      "feedback": "差为 AB 向量，它没有沿平面法向的分量。"
+    },
+    {
+      "id": "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation.shs-sel1-space-review-p126-transfer",
+      "topic": "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation",
+      "transfer": true,
+      "hint": "比较两个参考点与法向量的点积，再除以法向量的模。",
+      "type": "number",
+      "prompt": "测量面 2x－y＋2z＝6。两组测量分别取面内的 (3,0,0) 和 (0,0,3) 作基准，求原点到这个面的距离。",
+      "value": 2,
+      "tolerance": 0,
+      "unit": "",
+      "feedback": "两次点积都是 6，法向量的模是 3。距离都是 2。"
+    },
+    {
+      "id": "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle.shs-sel1-space-review-p126-basic",
+      "topic": "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle",
+      "transfer": false,
+      "hint": "法向分量取绝对值。",
+      "type": "choice",
+      "prompt": "方向向量为 (3,0,－4)，平面法向量为 (0,0,1)。线面角的正弦是多少？",
+      "options": [
+        "－4/5",
+        "4/5",
+        "3/5",
+        "4/3"
+      ],
+      "correct": 1,
+      "feedback": "法向分量为－4，方向向量的模为 5，所求为 4/5。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle.shs-sel1-space-review-p126-transfer",
+      "topic": "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle",
+      "transfer": true,
+      "hint": "直线换向不改变它与地面的夹角。",
+      "type": "choice",
+      "prompt": "一根杆与地面的法线成 28°，把杆的两个端点名称互换。此时杆与地面的夹角是多少？",
+      "options": [
+        "28°",
+        "152°",
+        "62°",
+        "118°"
+      ],
+      "correct": 2,
+      "feedback": "线面角与直线和法线所成锐角互余，得 62°。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis.shs-sel1-space-review-p127-basic",
+      "topic": "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis",
+      "transfer": false,
+      "hint": "先算与 (－1,0,0) 的点积，再乘回这个单位向量。",
+      "type": "choice",
+      "prompt": "a＝(3,－1,4)，把投影轴从正 x 方向改为负 x 方向。新的有向投影数与投影向量分别是什么？",
+      "options": [
+        "－3 与 (3,0,0)",
+        "3 与 (－3,0,0)",
+        "－3 与 (－3,0,0)",
+        "3 与 (3,0,0)"
+      ],
+      "correct": 0,
+      "feedback": "新投影数是－3，乘以 (－1,0,0) 后仍得到 (3,0,0)。"
+    },
+    {
+      "id": "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis.shs-sel1-space-review-p127-transfer",
+      "topic": "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis",
+      "transfer": true,
+      "hint": "检查相乘的两个因子各变了几次号。",
+      "type": "choice",
+      "prompt": "同一支撑杆的轴线两端分别标为 M、N。测员把单位方向从 MN 换成 NM，记录的向量不变，原投影数是－5。怎样更新记录？",
+      "options": [
+        "投影数不变，投影箭头反向",
+        "投影数改为 5，投影箭头不变",
+        "投影数和箭头都不变"
+      ],
+      "correct": 1,
+      "feedback": "两个因子各变一次号，所以作为空间向量的投影保持不变。"
+    },
+    {
+      "id": "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem.shs-sel1-space-review-p127-basic",
+      "topic": "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem",
+      "transfer": false,
+      "hint": "从底心走到边中点有多远？",
+      "type": "choice",
+      "prompt": "正四棱锥底边长 8，高 3。求侧面与底面所成锐二面角的正切。",
+      "options": [
+        "3/8",
+        "3/(4√2)",
+        "4/3",
+        "3/4"
+      ],
+      "correct": 3,
+      "feedback": "截面中的水平直角边长 4，竖直直角边长 3，所以正切为 3/4。"
+    },
+    {
+      "id": "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem.shs-sel1-space-review-p127-transfer",
+      "topic": "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem",
+      "transfer": true,
+      "hint": "先由体积反求高，再取垂直于底边的截面。",
+      "type": "choice",
+      "prompt": "一座正四棱锥模型底边长 6、体积 72。小组用底心到底面顶点的距离作邻边来求侧面倾角。正确的正切值是多少？",
+      "options": [
+        "2",
+        "√2",
+        "1/2",
+        "4"
+      ],
+      "correct": 0,
+      "feedback": "高为 3×72÷36＝6，底心到边中点的距离为 3。若取底面顶点，求到的会是侧棱的倾角。"
+    },
+    {
+      "id": "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products.shs-sel1-space-review-p128-basic",
+      "topic": "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products",
+      "transfer": false,
+      "hint": "点积的最后一项是负的平方。",
+      "type": "number",
+      "prompt": "箱体两条面对角线的方向向量分别为 (0,6,－h) 和 (0,6,h)。若两方向垂直，正数 h 是多少？",
+      "value": 6,
+      "tolerance": 0,
+      "unit": "",
+      "feedback": "36－h²＝0。箱高取正值 6。"
+    },
+    {
+      "id": "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products.shs-sel1-space-review-p128-transfer",
+      "topic": "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products",
+      "transfer": true,
+      "hint": "比较 4² 和新箱高的平方。",
+      "type": "choice",
+      "prompt": "另一个箱体两根面内斜条的方向为 (4,0,h) 和 (4,0,－h)。若箱高从 4 增至 5，其余尺寸不变，两个给定向量的夹角怎样变化？",
+      "options": [
+        "仍是直角",
+        "变为锐角",
+        "变为钝角",
+        "变为平角"
+      ],
+      "correct": 2,
+      "feedback": "数量积由 0 变成－9，两个向量不共线，所以给定的有向箭头夹角是钝角。"
+    },
+    {
+      "id": "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps.shs-sel1-space-review-p128-basic",
+      "topic": "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps",
+      "transfer": false,
+      "hint": "把 E 到 B 的回程也记上。",
+      "type": "choice",
+      "prompt": "平行六面体中，从 B 到 B₁ 和从 D 到 D₁ 的向量都等于 w。E 从 B 沿棱走了全长的 1/4，F 从 D 走了 2/3。向量 EF＝向量 BD＋kw，k 是多少？",
+      "options": [
+        "11/12",
+        "5/12",
+        "－5/12",
+        "2/3"
+      ],
+      "correct": 1,
+      "feedback": "从 E 退回 B，再经 D 到 F。侧棱系数为－1/4＋2/3＝5/12。"
+    },
+    {
+      "id": "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps.shs-sel1-space-review-p128-transfer",
+      "topic": "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps",
+      "transfer": true,
+      "hint": "先把 F 的位置换成从底端量，再检查向量起点。",
+      "type": "choice",
+      "prompt": "同样的两条平行棱，均从底面指向顶面。E 从底端量到 1/3，F 从顶端向下量了 1/4。向量 FE 的侧棱系数是多少？",
+      "options": [
+        "1/12",
+        "－1/12",
+        "5/12",
+        "－5/12"
+      ],
+      "correct": 3,
+      "feedback": "F 距底端为全长的 3/4。FE 从 F 指向 E，系数为 1/3－3/4＝－5/12。"
+    },
+    {
+      "id": "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment.shs-sel1-space-review-p129-basic",
+      "topic": "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment",
+      "transfer": false,
+      "hint": "把 AP 写成 (1,0,1)＋t(0,1,－1)。",
+      "type": "choice",
+      "prompt": "对 0≤t≤1，向量 AP＝(1,t,1－t)。哪个非零方向对每个 t 都与 AP 垂直？",
+      "options": [
+        "(1,1,1)",
+        "(1,0,－1)",
+        "(－1,1,1)",
+        "(0,1,－1)"
+      ],
+      "correct": 2,
+      "feedback": "(－1,1,1) 与初始项和变化方向的点积都是 0，因而对所有 t 都成立。"
+    },
+    {
+      "id": "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment.shs-sel1-space-review-p129-transfer",
+      "topic": "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment",
+      "transfer": true,
+      "hint": "从 U 走到 V 的途中，AP 是两端向量的加权和。",
+      "type": "choice",
+      "prompt": "指针尖端 P 沿直线段从 U 到 V，支点 A 不在该直线上。已知 AU、AV 都垂直于固定非零方向 d。关于 AP 能推出什么？",
+      "options": [
+        "整段上都垂直于 d",
+        "只有中点处一定垂直",
+        "必须先知道 AU 和 AV 等长"
+      ],
+      "correct": 0,
+      "feedback": "AP＝(1－t)AU＋tAV，两个端点向量与 d 的点积均为零，线性组合也保持为零。"
+    },
+    {
+      "id": "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles.shs-sel1-space-review-p129-basic",
+      "topic": "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles",
+      "transfer": false,
+      "hint": "两个向量的第三分量都是－t。",
+      "type": "choice",
+      "prompt": "A＝(－2,0,0)，C＝(2,0,0)，P＝(0,1,t)。判断角 APC 时，向量 PA 与 PC 的数量积是哪一个？",
+      "options": [
+        "t²＋5",
+        "t²－3",
+        "3－t²",
+        "t²－5"
+      ],
+      "correct": 1,
+      "feedback": "两向量分别为 (－2,－1,－t) 和 (2,－1,－t)。相乘求和为－4＋1＋t²。"
+    },
+    {
+      "id": "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles.shs-sel1-space-review-p129-transfer",
+      "topic": "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles",
+      "transfer": true,
+      "hint": "先找点积的两个零点，再检查端点是什么角。",
+      "type": "choice",
+      "prompt": "某线段上 0≤t≤1，A、P、C 始终不共线。PA 与 PC 两向量的点积为 (4t－1)(2t－1)。角 APC 为钝角的时段是哪个？",
+      "options": [
+        "0≤t＜1/4",
+        "1/4≤t≤1/2",
+        "1/2＜t≤1",
+        "1/4＜t＜1/2"
+      ],
+      "correct": 3,
+      "feedback": "只有在两个零点之间乘积为负。两个零点处都是直角，不能包括。"
     }
   ]
 }
