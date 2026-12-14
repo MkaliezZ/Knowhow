@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 11,521 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 11,556 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、历史、道德与法治增加 60 个选练入口。英语根据导览者的位置辨认房间，结合对话确认人物在哪里、正在做什么。数学用分段计价比较方案，展开表面求路径长度，再用原始数据复核建模报告。历史对照时间线和地图，区分文件中的主张与史料能支持的判断。道德与法治通过校园情境练习认识自己、关心同学和表达需要。新增 35 个知识点、120 道诊断题和 50 条图谱关系，其中 15 条跨学科。 [接力版英语四下第八单元](../../content/textbooks/english-primary-jieli-grade4-lower-unit-8.md) · [沪教数学必修第四册建模活动与附录](../../content/textbooks/math-senior-shanghai-required-four-projects-and-reports.md) · [五四制世界历史第二册第十四至十六课](../../content/textbooks/history-junior-pep-54-world-second-wwii-and-cold-war.md) · [五四制道德与法治四上少年在成长](../../content/textbooks/civics-primary-pep-five-four-grade4-upper-growing.md)
 
 英语、数学、化学、地理增加 51 个选练入口。英语从点餐对话里确认口味和数量，读表核对一日三餐。数学在同一比例下比较两条弧的间距，用雨中行模型分析耗时与累计接水量。化学核对晶体图示，区分资料表中键长与键能的单位。地理读天气预报和气温、降水资料，辨别天气现象与气候特征。新增 37 个知识点、102 道诊断题和 52 条图谱关系，其中 14 条跨学科。 [接力版英语四下第七单元](../../content/textbooks/english-primary-jieli-grade4-lower-unit-7.md) · [沪教数学必修第四册数学建模第三、四个案例](../../content/textbooks/math-senior-shanghai-required-four-arc-and-rain-models.md) · [鲁科化学选择性必修二第三章自我评价与附录](../../content/textbooks/chemistry-senior-luke-selective-two-review-and-reference-tables.md) · [湘教地理七上世界的气候](../../content/textbooks/geography-junior-hunan-seven-upper-world-climate-readings.md)
 
