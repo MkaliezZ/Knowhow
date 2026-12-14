@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_numbers_geometry_plants_and_settlement_maps",
+  "latest_verified_batch": "connect_civics_to_attendance_time_and_classroom_records",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -133718,6 +133718,187 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_civics_to_attendance_time_and_classroom_records": {
+    "baseline_commit": "b8ee82780088186ff511585f77997ff03fa68cb2",
+    "previous": {
+      "topics": 27498,
+      "diagnostic_questions": 142019,
+      "links": 41177,
+      "cross_subject_links": 7894
+    },
+    "current": {
+      "topics": 27498,
+      "diagnostic_questions": 142019,
+      "links": 41196,
+      "cross_subject_links": 7913
+    },
+    "activities": 0,
+    "scope": "从五门学科的练习出发，计算在校时长、整理校园调查并核对同伴的需要。",
+    "priority_nine": {
+      "topics": 11425,
+      "paired": 11425,
+      "diagnostic_questions": 106718
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1806,
+      "diagnostic_questions": 8233
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1010,
+    "strict_book_gaps_after": 1010,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 101,
+      "other_eight": 909
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 19,
+    "cross_subject_links": 19,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "math.equal-groups-multiplication",
+        "unlocks": "civics.calculate-attendance-time-using-the-recorded-day-count-and-keep-activities-distinct",
+        "strength": "helpful",
+        "reason": "先把在校时长相同的日子分成一组，用每一天的时长乘这组天数，再加上其余各日的在校时长。算某项活动的时间时只取这一项的记录。"
+      },
+      {
+        "prerequisite": "math.percent-successive-changes-update-base",
+        "unlocks": "civics.distinguish-a-positive-growth-slowdown-from-a-fall-in-total-output",
+        "strength": "helpful",
+        "reason": "连续两年的增长率分别以上一年为基数。把每一年增加的量加回原量，就能检验增速放慢时总量是否仍在上升。"
+      },
+      {
+        "prerequisite": "science.small-seasonal-leaf-fall-absence",
+        "unlocks": "civics.differentiate-purposeful-repeated-observation-from-simply-spending-a-long-time",
+        "strength": "helpful",
+        "reason": "在同一根树枝上连续记录叶片的变化，前后记录才有可比性。用这种办法检查观察笔记，能看出记录者一直在关注什么。"
+      },
+      {
+        "prerequisite": "chinese.observed-detail-in-one-sentence",
+        "unlocks": "civics.describe-quiet-help-from-the-record-without-assigning-a-motive",
+        "strength": "helpful",
+        "reason": "先写清亲眼看到谁在什么地方做了什么，用这些动作说明同伴得到的帮助，把没有证据的动机猜测留在记录之外。"
+      },
+      {
+        "prerequisite": "chinese.ask-for-a-specific-explanation-and-recap-what-to-try",
+        "unlocks": "civics.state-what-has-been-tried-and-the-exact-sticking-point-when-asking-for-help",
+        "strength": "helpful",
+        "reason": "向同伴请教时先说试过的办法，再指出卡住的那一步。听完把下一步复述一遍，双方就能核对需要的是哪种帮助。"
+      },
+      {
+        "prerequisite": "chinese.name-a-school-supply-by-its-use-in-a-short-introduction",
+        "unlocks": "civics.link-an-observed-device-use-to-a-specific-benefit-and-its-limits",
+        "strength": "helpful",
+        "reason": "介绍学习用品时把名称和具体用途放在一起，才能从实际用法说清它帮自己完成了哪件事。"
+      },
+      {
+        "prerequisite": "chinese.whole-book-introduce-one-part",
+        "unlocks": "civics.give-a-book-sharing-reason-linked-to-a-peers-interest-without-pressuring-them",
+        "strength": "helpful",
+        "reason": "先说清书里一个具体片段，再联系同伴感兴趣的事情，给出他能从书里核对的推荐理由。"
+      },
+      {
+        "prerequisite": "chinese.locate-a-place-from-a-written-profile-and-one-map-clue",
+        "unlocks": "civics.introduce-a-campus-corner-with-location-and-shared-use",
+        "strength": "helpful",
+        "reason": "用地标和方位把位置交代清楚，再补上同学在那里做的事，听者就能找到这个校园角落并了解它的用途。"
+      },
+      {
+        "prerequisite": "chinese.design-record-columns-for-a-shared-inquiry-question",
+        "unlocks": "civics.keep-campus-observations-and-each-groups-views-in-separate-columns",
+        "strength": "helpful",
+        "reason": "先想好调查要回答的问题，再设置记录栏。将观察到的事实与两类意见分栏，读者才能分清哪些是现场记录，哪些是看法。"
+      },
+      {
+        "prerequisite": "chinese.give-advice-with-a-specific-alternative-and-considerate-tone",
+        "unlocks": "civics.respond-to-a-peer-request-with-the-same-rule-and-a-fair-alternative",
+        "strength": "helpful",
+        "reason": "从照顾对方感受的劝告中选一种说法，解释为什么还要遵守共同规则，再为熟人提供一个不破例的办法。"
+      },
+      {
+        "prerequisite": "chinese.use-an-open-request-and-check-the-other-person-s-reply",
+        "unlocks": "civics.link-a-helpful-act-to-the-persons-stated-need-or-response",
+        "strength": "helpful",
+        "reason": "把求助者说出的具体请求和听者的答复放在一起，逐项核对答复实际接住了哪一项需要。"
+      },
+      {
+        "prerequisite": "chinese.punctuation-quotation",
+        "unlocks": "civics.use-a-teacher-s-own-stated-reason-when-describing-a-meaningful-moment",
+        "strength": "helpful",
+        "reason": "先根据提示语和引号找出是谁在说话，再读老师自己的话，从中找出让老师感到欣慰的具体原因。"
+      },
+      {
+        "prerequisite": "chinese.introduce-a-historical-person-from-one-sourced-detail",
+        "unlocks": "civics.separate-verifiable-school-history-records-from-a-remembered-motto",
+        "strength": "helpful",
+        "reason": "介绍人物时为细节找到可回查的资料。给校史卡上的事件也标明出处，另写自己对校训的理解。"
+      },
+      {
+        "prerequisite": "chinese.link-an-invention-timeline-to-a-problem-of-each-material",
+        "unlocks": "civics.compare-old-and-new-products-on-the-same-everyday-task",
+        "strength": "helpful",
+        "reason": "把改进前后的做法放在同一条时间线上，先找准两种物品都要完成的任务，再说出新产品省去了哪一步。"
+      },
+      {
+        "prerequisite": "chinese.field-question-from-observed-difference",
+        "unlocks": "civics.turn-a-big-curiosity-into-a-question-that-one-classroom-record-can-answer",
+        "strength": "helpful",
+        "reason": "从两次观察的差别出发，把宽泛的好奇写成一个小问题，检查现有的课堂记录能否给出答案。"
+      },
+      {
+        "prerequisite": "chinese.turn-an-unexpected-reversal-into-a-repeatable-observation-question",
+        "unlocks": "civics.show-what-a-new-observation-changed-in-an-old-explanation",
+        "strength": "helpful",
+        "reason": "遇到一次和平常印象不同的记录，先写下要回看的问题，再对照原先的想法说明哪一句需要修改。"
+      },
+      {
+        "prerequisite": "it.check-permission-before-collecting-and-reusing-records",
+        "unlocks": "civics.check-whether-a-registration-field-is-needed",
+        "strength": "helpful",
+        "reason": "按获准的用途检查哪些数据能收集、能再使用，把这项检查用到活动报名表的每一栏，找出超出活动需要的信息。"
+      },
+      {
+        "prerequisite": "it.use-a-device-activity-log-to-adjust-a-study-plan",
+        "unlocks": "civics.reduce-an-overlarge-habit-target-using-the-log-of-what-was-possible",
+        "strength": "helpful",
+        "reason": "对照连续几天的使用记录和原定安排，找出反复没完成的那一步，再把目标缩小到下一次能检查的行动。"
+      },
+      {
+        "prerequisite": "english.yilin3-mark-not-asked-separately-from-no-in-animal-preference-survey",
+        "unlocks": "civics.check-another-skill-before-judging-a-classmates-ability",
+        "strength": "helpful",
+        "reason": "英语调查里，没问过的项目要和明确的否定答复分开。同伴第一次查资料需要帮助，也只说明这一次遇到困难，还要另找材料了解他的其他本领。"
+      }
+    ],
+    "civics_graph_coverage": {
+      "civics_topics": 546,
+      "civics_cross_before": 302,
+      "civics_cross_after": 321
+    },
+    "verification": {
+      "release_sha256": "1ab0756ce627933246b6f59af728dee140c19a0a1e0b98ff2fd79f058e1227e1",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 19,
+      "cross_subject_browser_checks": 19,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 19,
+        "proof_sha256": "d3af6400f07cfb1298b9779cc7477974ad4a6811cfe29b7d56c298f73ef0a5ff"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
