@@ -32,3 +32,7 @@
 ## 高中选择性必修上册第三单元 小说细读与表达
 
 用人物的言行细节、叙述者的把握程度、图文的各自证据和写作留白，练习外国小说细读与简洁改写。15项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-senior-pep-selective-upper-fiction-close-reading.md)
+
+## 五四学制语文五年级下册第六单元 景物描写与资料介绍
+
+第六单元对读水城、牧场的景物片段和金字塔说明材料，再练习根据听众反馈调整讲解及为遗产介绍补证。14项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-five-lower-world-scenes-and-exposition.md)
