@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 26,162 个知识点和发展目标，以及 138,370 道诊断题。39,013 条关系包含 31,889 条学科内关系和 7,124 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 10,089 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,242 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,315 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 26,220 个知识点和发展目标，以及 138,498 道诊断题。39,095 条关系包含 31,945 条学科内关系和 7,150 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 10,147 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,273 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,315 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、化学、地理增加 64 个选练入口。英语结合丝路图文和文化项目材料核对细节，练习用英语澄清信息。数学跟踪每次剪掉余下一半后的纸带，比较占原长的份额。化学从记录表中辨认材料的性质和用途。地理对照多幅地图解释聚落和交通分布。新增 58 个知识点、128 道诊断题和 82 条图谱关系，其中 26 条跨学科。 [科普版英语八下中国文化](content/textbooks/english-junior-kepu-grade8-lower.md) · [沪教数学四上分数的初步认识](content/textbooks/math-primary-shanghai-four-upper-fractions.md) · [科粤化学九下材料与性质](content/textbooks/chemistry-junior-keyue-nine-lower-material-evidence.md) · [湘教地理八下区域自然与人文特征](content/textbooks/geography-junior-hunan-eight-lower-northeast.md)
 
 数学、物理、道德与法治、历史增加 58 个选练入口。数学对比先合计和先取近似值两种方法，解释统计结果为什么可能不同。物理借助光路图核对折射方向和透镜成像。道德与法治用校园记录核对承诺和实际行动。历史按图例区分不同年代的范围和分界线，再查阅城市与交流史料。新增 55 个知识点、116 道诊断题和 71 条图谱关系，其中 19 条跨学科。 [沪教数学四上数级和近似数](content/textbooks/math-primary-shanghai-four-upper-large-numbers.md) · [苏科物理八上光的折射与透镜](content/textbooks/physics-junior-jiangsu-eight-upper-refraction.md) · [五四学制道德与法治六上完善自我](content/textbooks/civics-junior-pep-five-four-grade6-upper-self-development.md) · [统编世界历史九上中古城市与交流](content/textbooks/history-junior-nine-upper.md)
 

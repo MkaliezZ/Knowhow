@@ -128,3 +128,7 @@ OpenStax《Chemistry 2e》第17.4节例17.8先保持两侧电极相同，给出�
 - 本页开头的自查题接续例17.8，给出平衡时两侧锌离子浓度同为0.30 mol/L、电势差0.000 V。本组只取上半页的模型结论。 [原书第 915 页](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/962/2/Chemistry2e-OP_TkF9Jl3.pdf#page=925)
 
 [九下第十单元酸碱盐原页选练](../textbooks/chemistry-junior-pep-nine-lower.md#第十单元酸碱盐原页选练)
+
+## 科粤版九下金属物性与合成材料
+
+第六单元 6.1 和第九单元 9.2 有 15 组原页选练，可读物性表、材料图例、材料台账和尺度数据。 [原页索引与活动](../textbooks/chemistry-junior-keyue-nine-lower-material-evidence.md)
