@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_colour_stories_conics_review_imagination_and_hydroxyl_groups",
+  "latest_verified_batch": "connect_chinese_reading_to_drama_observation_and_interviews",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -141382,6 +141382,121 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_chinese_reading_to_drama_observation_and_interviews": {
+    "baseline_commit": "25dc02a1ceff0ea26ac8abf3c98ef7463cfce932",
+    "previous": {
+      "topics": 28028,
+      "diagnostic_questions": 143381,
+      "links": 42010,
+      "cross_subject_links": 8196
+    },
+    "current": {
+      "topics": 28028,
+      "diagnostic_questions": 143381,
+      "links": 42018,
+      "cross_subject_links": 8204
+    },
+    "activities": 0,
+    "scope": "用艺术、科学和道德与法治中的分角色表演、观察记录和访谈方法，梳理语文课文的叙述层次、时间和人物理由。",
+    "priority_nine": {
+      "topics": 11955,
+      "paired": 11955,
+      "diagnostic_questions": 108080
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1806,
+      "diagnostic_questions": 8233
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1010,
+    "strict_book_gaps_after": 1010,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 101,
+      "other_eight": 909
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 8,
+    "cross_subject_links": 8,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "civics.distinguish-a-new-habit-from-a-single-correction",
+        "unlocks": "chinese.point-to-a-sequence-of-learning-decisions-to-explain-a-personal-quality-in-a-biography",
+        "strength": "helpful",
+        "reason": "看一个人有没有坚持，要把几次行动按时间排好。用同样的方法读人物传记，找出遇到困难后他接着做了什么，再说明为什么称得上“争气”。"
+      },
+      {
+        "prerequisite": "civics.ask-which-new-record-can-distinguish-two-accounts-of-the-same-observation",
+        "unlocks": "chinese.revise-a-readers-interpretation-after-a-late-line-reveals-a-hidden-identity",
+        "strength": "helpful",
+        "reason": "把两种可能的解释写下来，找能分清它们的证据。故事里人物最后叫出了谁的名字？拿这句话回头检查“他一直没认出来”的猜测。"
+      },
+      {
+        "prerequisite": "arts.choose-role-prop-and-entrance-for-a-small-scene",
+        "unlocks": "chinese.separate-the-narrator-s-present-voice-from-the-fairy-tale-they-heard",
+        "strength": "helpful",
+        "reason": "把讲述的场景和回忆里的场景分开排演，给正在说话的人一张角色牌。每次换人接过角色牌，就核对这句话是王葆现在说的，还是奶奶当年讲的。"
+      },
+      {
+        "prerequisite": "arts.shape-paper-or-clay-for-a-three-dimensional-form",
+        "unlocks": "chinese.separate-the-shared-action-component-from-each-paired-verb-in-a-word-list",
+        "strength": "helpful",
+        "reason": "让同一种软泥分别变圆、变扁、变长，观察每次手怎样用力。再读带提手旁的动词，说清它们都与手有关，具体动作却有什么不同。"
+      },
+      {
+        "prerequisite": "civics.listen-before-stating-a-different-preference",
+        "unlocks": "chinese.tell-what-an-opening-story-character-knows-before-other-voices-name-a-problem",
+        "strength": "helpful",
+        "reason": "听伙伴说话时，先复述对方的想法，再说自己的感受。读小狗的故事也分两栏记，看看哪句话是它起初的想法，哪一句是别人后来的提醒。"
+      },
+      {
+        "prerequisite": "civics.use-a-teacher-s-own-stated-reason-when-describing-a-meaningful-moment",
+        "unlocks": "chinese.trace-a-fable-reply-by-linking-a-character-value-to-the-reason-it-gives",
+        "strength": "helpful",
+        "reason": "读访谈先找说话人亲口给出的理由。把这个办法用到河流和池子的对话里，给河流看重的事配上它自己的理由，检查有没有借用对方的话。"
+      },
+      {
+        "prerequisite": "science.plant-life-sequence-dated-record",
+        "unlocks": "chinese.follow-a-nature-sketchs-shift-from-present-activity-to-a-later-observation",
+        "strength": "helpful",
+        "reason": "给观察图标出记录日期，留出没有观察的日子。再读写景文字，沿时间词区分当天看到的动作、次日所见和随后发生的事。"
+      },
+      {
+        "prerequisite": "arts.compare-dance-and-drama-gestures-before-imitation",
+        "unlocks": "chinese.place-a-short-movement-or-tone-cue-next-to-the-right-characters-quote",
+        "strength": "helpful",
+        "reason": "看一段表演，指出哪个动作使你觉得角色在犹豫或兴奋。给对话补提示语时，选择能让读者看出当时心情的动作。"
+      }
+    ],
+    "chinese_graph_coverage": {
+      "chinese_topics": 1371,
+      "chinese_cross_before": 773,
+      "chinese_cross_after": 781
+    },
+    "verification": {
+      "release_sha256": "05eb2053aefe597b7262f6526c60dd9e82fe9b0b4f1868dc09e7e9b344dd86f9",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 8,
+      "cross_subject_browser_checks": 8,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 8,
+        "proof_sha256": "7ecab75dd4a4408ad6086b1239c9a31e5a70b41f5793eabb463b8c747c1d73b5"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
