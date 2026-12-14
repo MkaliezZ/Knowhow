@@ -22249,6 +22249,21 @@
             "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing.q1",
             "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing.q3"
           ]
+        },
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+          "chapter": "第4章第3节 · 科学测量：用多用电表测量电学量 · 第123页 · 核查归档欧姆读数的倍率和参考状态",
+          "location": "印刷第 123 页（国家平台第 128 图）。原页说明两种零点含义并区分不同量程。题只读已完成的模拟记录，按倍率归档。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/128.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing.r282-p123-basic",
+            "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing.r282-p123-transfer"
+          ]
         }
       ]
     },
@@ -22491,6 +22506,21 @@
             "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.research-b3-133-basic",
             "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.research-b3-133-transfer"
           ]
+        },
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+          "chapter": "第4章第2节 · 科学测量：电源的电动势和内阻 · 第117页 · 在有单位的端电压图中读取截距并解释拟合范围",
+          "location": "印刷第 117 页（国家平台第 122 图）。原页说明纵截距和斜率的物理意义，选练用原创直线读取截距并辨别外推。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/122.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.r282-p117-basic",
+            "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.r282-p117-transfer"
+          ]
         }
       ]
     },
@@ -22542,6 +22572,21 @@
           "diagnostic_questions": [
             "physics.check-cell-emf-and-resistance-estimates-for-drift-and-unpaired-readings.q1",
             "physics.check-cell-emf-and-resistance-estimates-for-drift-and-unpaired-readings.q3"
+          ]
+        },
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+          "chapter": "第4章第2节 · 科学测量：电源的电动势和内阻 · 第116页 · 为两组电源数据核对配对状态和可辨参数",
+          "location": "印刷第 116 页（国家平台第 121 图）。原页把同一源模型的两组 U、I 数据代入方程求参数，练习读既有记录。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/121.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.check-cell-emf-and-resistance-estimates-for-drift-and-unpaired-readings.r282-p116-basic",
+            "physics.check-cell-emf-and-resistance-estimates-for-drift-and-unpaired-readings.r282-p116-transfer"
           ]
         }
       ]
@@ -50911,6 +50956,216 @@
           ]
         }
       ]
+    },
+    {
+      "id": "physics.compare-source-models-by-intercept-and-slope-even-when-one-terminal-reading-matches",
+      "title": "当两条曲线在一个状态相交时仍分开比较截距和斜率",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+      "section": "第4章第2节 · 科学测量：电源的电动势和内阻",
+      "goal": "当两条曲线在一个状态相交时仍分开比较截距和斜率。",
+      "explanation": "节练习并列两条端电压图线，要求分别比较电动势与内阻。原创题关注交点造成的局部相等。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+          "chapter": "第4章第2节 · 科学测量：电源的电动势和内阻 · 第118页 · 当两条曲线在一个状态相交时仍分开比较截距和斜率",
+          "location": "印刷第 118 页（国家平台第 123 图）。节练习并列两条端电压图线，要求分别比较电动势与内阻。原创题关注交点造成的局部相等。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/123.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.compare-source-models-by-intercept-and-slope-even-when-one-terminal-reading-matches.r282-p118-basic",
+            "physics.compare-source-models-by-intercept-and-slope-even-when-one-terminal-reading-matches.r282-p118-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.interpret-resistance-versus-reciprocal-current-by-matching-slope-and-negative-intercept",
+      "title": "在电阻对电流倒数图中重新辨认斜率和截距",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+      "section": "第4章第2节 · 科学测量：电源的电动势和内阻",
+      "goal": "在电阻对电流倒数图中重新辨认斜率和截距。",
+      "explanation": "节练习给出外部量对电流倒数的直线图。题只用纸面等式换坐标后读参数。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+          "chapter": "第4章第2节 · 科学测量：电源的电动势和内阻 · 第119页 · 在电阻对电流倒数图中重新辨认斜率和截距",
+          "location": "印刷第 119 页（国家平台第 124 图）。节练习给出外部量对电流倒数的直线图。题只用纸面等式换坐标后读参数。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/124.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.interpret-resistance-versus-reciprocal-current-by-matching-slope-and-negative-intercept.r282-p119-basic",
+            "physics.interpret-resistance-versus-reciprocal-current-by-matching-slope-and-negative-intercept.r282-p119-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.explain-unequal-resistance-label-steps-with-a-reciprocal-pointer-response",
+      "title": "按反比偏移模型解释相邻指针格代表的电阻跨度不同",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+      "section": "第4章第3节 · 科学测量：用多用电表测量电学量",
+      "goal": "按反比偏移模型解释相邻指针格代表的电阻跨度不同。",
+      "explanation": "原页用固定模型常量连接指示量和电阻标签，原创题只核对纸面换算表。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+          "chapter": "第4章第3节 · 科学测量：用多用电表测量电学量 · 第120页 · 按反比偏移模型解释相邻指针格代表的电阻跨度不同",
+          "location": "印刷第 120 页（国家平台第 125 图）。原页用固定模型常量连接指示量和电阻标签，原创题只核对纸面换算表。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/125.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.explain-unequal-resistance-label-steps-with-a-reciprocal-pointer-response.r282-p120-basic",
+            "physics.explain-unequal-resistance-label-steps-with-a-reciprocal-pointer-response.r282-p120-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion",
+      "title": "先选有量程和单位标签的线性刻度再换算指针读数",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+      "section": "第4章第3节 · 科学测量：用多用电表测量电学量",
+      "goal": "先选有量程和单位标签的线性刻度再换算指针读数。",
+      "explanation": "本页在同一表盘的不同数字排上按量程读取直流电压、电流，原创题只核对已给图签。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+          "chapter": "第4章第3节 · 科学测量：用多用电表测量电学量 · 第121页 · 先选有量程和单位标签的线性刻度再换算指针读数",
+          "location": "印刷第 121 页（国家平台第 126 图）。本页在同一表盘的不同数字排上按量程读取直流电压、电流，原创题只核对已给图签。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/126.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion.r282-p121-basic",
+            "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion.r282-p121-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.separate-digital-display-resolution-from-an-independently-reported-uncertainty",
+      "title": "把数字表末位分辨能力和档案给出的不确定度分开",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+      "section": "第4章第3节 · 科学测量：用多用电表测量电学量",
+      "goal": "把数字表末位分辨能力和档案给出的不确定度分开。",
+      "explanation": "原页介绍直接显示的数字读数。题中给出两份纸面规格来区分显示末位和独立误差范围。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+          "chapter": "第4章第3节 · 科学测量：用多用电表测量电学量 · 第122页 · 把数字表末位分辨能力和档案给出的不确定度分开",
+          "location": "印刷第 122 页（国家平台第 127 图）。原页介绍直接显示的数字读数。题中给出两份纸面规格来区分显示末位和独立误差范围。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/127.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.separate-digital-display-resolution-from-an-independently-reported-uncertainty.r282-p122-basic",
+            "physics.separate-digital-display-resolution-from-an-independently-reported-uncertainty.r282-p122-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit",
+      "title": "用题给标称量统一单位并核对相对误差",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+      "section": "第4章第3节 · 科学测量：用多用电表测量电学量",
+      "goal": "用题给标称量统一单位并核对相对误差。",
+      "explanation": "原页明确用标称值与观察读数算相对误差，原创例子只用已录电阻值。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+          "chapter": "第4章第3节 · 科学测量：用多用电表测量电学量 · 第124页 · 用题给标称量统一单位并核对相对误差",
+          "location": "印刷第 124 页（国家平台第 129 图）。原页明确用标称值与观察读数算相对误差，原创例子只用已录电阻值。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/129.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit.r282-p124-basic",
+            "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit.r282-p124-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics.check-opposite-ordering-on-aligned-linear-and-reverse-resistance-scales",
+      "title": "比较同位置的线性列和反向电阻列如何排序",
+      "subject": "物理",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-standards",
+      "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+      "section": "第4章第3节 · 科学测量：用多用电表测量电学量",
+      "goal": "比较同位置的线性列和反向电阻列如何排序。",
+      "explanation": "节练习比较线性及非均匀反向刻度，并要求按归档档位对同一指针读数。原创表给三个固定位置。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版（2017课标）",
+          "volume": "必修 第三册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第4章第二、三节 · 电源拟合与电表数据选练",
+          "chapter": "第4章第3节 · 科学测量：用多用电表测量电学量 · 第125页 · 比较同位置的线性列和反向电阻列如何排序",
+          "location": "印刷第 125 页（国家平台第 130 图）。节练习比较线性及非均匀反向刻度，并要求按归档档位对同一指针读数。原创表给三个固定位置。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bae7ac26-099a-40bd-a28f-df55e0a79d88.t/zh-CN/1688378246731/transcode/image/130.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bae7ac26-099a-40bd-a28f-df55e0a79d88&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.check-opposite-ordering-on-aligned-linear-and-reverse-resistance-scales.r282-p125-basic",
+            "physics.check-opposite-ordering-on-aligned-linear-and-reverse-resistance-scales.r282-p125-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -61610,6 +61865,84 @@
       "prerequisite": "math.track-order-of-reciprocals-within-one-sign-range",
       "unlocks": "physics.predict-opposite-trends-in-current-and-terminal-voltage-as-a-positive-external-resistance-varies",
       "reason": "先用正数倒数的顺序判断电流减小，再核算内部降落与端量，解释同一变化中两量方向不同。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data",
+      "unlocks": "physics.compare-source-models-by-intercept-and-slope-even-when-one-terminal-reading-matches",
+      "reason": "分别读出一条模型的截距和斜率，才能对两线的交点作局部相等比较并保留各自的参数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data",
+      "unlocks": "physics.interpret-resistance-versus-reciprocal-current-by-matching-slope-and-negative-intercept",
+      "reason": "先在端电压对电流图中识别轴与参数对应，再更换横纵量核对电阻对倒数直线的参数和单位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing",
+      "unlocks": "physics.explain-unequal-resistance-label-steps-with-a-reciprocal-pointer-response",
+      "reason": "先读懂反向欧姆标签，再计算相邻相同指针跨度对应的阻值差并检验是否均匀。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.read-an-ammeter-using-its-selected-range-and-stable-deflection",
+      "unlocks": "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion",
+      "reason": "能按指定电流标尺读数后，再从同一线性刻度带的不同图签分出电流、电压量程和单位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion",
+      "unlocks": "physics.separate-digital-display-resolution-from-an-independently-reported-uncertainty",
+      "reason": "由线性刻度读懂显示间隔后，可以更准确地区分数字末位与独立注明的允许偏差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing",
+      "unlocks": "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit",
+      "reason": "先保留倍率和参考状态以得到可复核的阻值，再把同单位的实际读数与标称量比较误差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.explain-unequal-resistance-label-steps-with-a-reciprocal-pointer-response",
+      "unlocks": "physics.check-opposite-ordering-on-aligned-linear-and-reverse-resistance-scales",
+      "reason": "先用纸面模型说明欧姆列为何反向且非等距，再和同位置的线性列归档结果对读。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion",
+      "unlocks": "physics.check-opposite-ordering-on-aligned-linear-and-reverse-resistance-scales",
+      "reason": "先按图签明确线性列对应的量与范围，再把同一指针位置的两种排序分别记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-two-functions-at-matching-inputs",
+      "unlocks": "physics.compare-source-models-by-intercept-and-slope-even-when-one-terminal-reading-matches",
+      "reason": "数学在同一横坐标比较两个函数值的做法，可用来读同一电流处的两条拟合线，再判断交点左右的趋势。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.calculate-both-axis-intercepts-of-an-affine-graph",
+      "unlocks": "physics.interpret-resistance-versus-reciprocal-current-by-matching-slope-and-negative-intercept",
+      "reason": "先判断在纵截点是什么横坐标为零，再给电阻对电流倒数的图线截距标单位和符号。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.plot-positive-reciprocal-by-tabulation",
+      "unlocks": "physics.explain-unequal-resistance-label-steps-with-a-reciprocal-pointer-response",
+      "reason": "按正数倒数函数取等间隔输入并比较输出间隔，再检查欧姆标签为什么随指针格数不均匀地变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "it.map-a-measured-range-to-output-levels",
+      "unlocks": "physics.separate-digital-display-resolution-from-an-independently-reported-uncertainty",
+      "reason": "信息科技把连续量分到多个可显示档级，转到数字表时先按间隔识别输出档级，再把它与另列的允许偏差分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-instrument-tuning-errors-under-a-given-relative-tolerance",
+      "unlocks": "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit",
+      "reason": "由统一参照量计算相对差再比较容许比例的做法，可迁移到给定阻值档案核对标称值和误差。",
       "strength": "helpful"
     }
   ],
@@ -128478,6 +128811,402 @@
       "hint": "每一个嵌套换算都单独检查输入所处的区间。",
       "feedback": "末段覆盖中间结果无法证明首段在 9 格处仍适用，必须保留不确定性。",
       "correct": 2
+    },
+    {
+      "id": "physics.check-cell-emf-and-resistance-estimates-for-drift-and-unpaired-readings.r282-p116-basic",
+      "topic": "physics.check-cell-emf-and-resistance-estimates-for-drift-and-unpaired-readings",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "一份值表给出三张卡。甲是模型 A 第1状态的一对 U、I。乙是模型 A 第2状态的一对 U、I，注明参数设定没变。丙用模型 B 的 U 和模型 A 的 I 拼在一行。要在纸上检验模型 A 的同一组参数，选哪两张？",
+      "options": [
+        "用甲与乙，两张各自完整且同属模型 A。",
+        "用乙与丙，因为它们在档案夹中相邻。",
+        "用甲与丙，只要都有电压记录就行。",
+        "三张混成一张，任意补齐没有标签的栏目。"
+      ],
+      "hint": "按模型标签再按状态标签核对每一对。",
+      "feedback": "联立方程要求参数相同，每行的两个量也应来自同一个状态。",
+      "correct": 0,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.check-cell-emf-and-resistance-estimates-for-drift-and-unpaired-readings.r282-p116-transfer",
+      "topic": "physics.check-cell-emf-and-resistance-estimates-for-drift-and-unpaired-readings",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两条给定记录的电流都等于 0.3 A，端电压也都等于 1.6 V。模型写作 U＝E−Ir。能从这两条重复记录分别确定 E 和 r 吗？",
+      "options": [
+        "可以，没有差异说明 r＝0 Ω。",
+        "可以，E 一定是 0.3 V，r 一定是 1.6 Ω。",
+        "电流相同就能通过相除同时求出两个未知数。",
+        "两行给同一个方程，只能确定 E−0.3r＝1.6。"
+      ],
+      "hint": "比较代入后两条约束是否仍然不同。",
+      "feedback": "重复记录可以核对一致性，但这两条等式只提供一个独立约束。",
+      "correct": 3,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.r282-p117-basic",
+      "topic": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data",
+      "transfer": false,
+      "type": "number",
+      "prompt": "图中纸面拟合用 I 为横轴、U 为纵轴，外推线标到了纵轴。读出模型的电动势。",
+      "value": 2.3,
+      "unit": "V",
+      "tolerance": 1e-05,
+      "hint": "选横坐标为零时标出的纵量。",
+      "feedback": "纵轴截点标在 2.3 V。横坐标为零处 U＝E。",
+      "figure": {
+        "width": 368,
+        "height": 154,
+        "caption": "原创直线延长至纵轴，另有两处标点位于题给拟合区间",
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              42,
+              117
+            ],
+            "to": [
+              338,
+              117
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              42,
+              117
+            ],
+            "to": [
+              42,
+              15
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              42,
+              38
+            ],
+            "to": [
+              292,
+              90
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              10,
+              14
+            ],
+            "text": "U/V"
+          },
+          {
+            "type": "label",
+            "at": [
+              311,
+              130
+            ],
+            "text": "I/A"
+          },
+          {
+            "type": "label",
+            "at": [
+              47,
+              25
+            ],
+            "text": "2.3（截距）"
+          },
+          {
+            "type": "label",
+            "at": [
+              140,
+              61
+            ],
+            "text": "题给区间"
+          },
+          {
+            "type": "dot",
+            "at": [
+              142,
+              59
+            ]
+          },
+          {
+            "type": "dot",
+            "at": [
+              242,
+              80
+            ]
+          }
+        ]
+      },
+      "textbook_only": true
+    },
+    {
+      "id": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data.r282-p117-transfer",
+      "topic": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一份线性拟合只使用 I＝0.10–0.40 A 的模拟记录，但计算得到纵截距 2.3 V。档案应把这个值写成什么？",
+      "options": [
+        "由给定区间拟合外推得到的模型参数。",
+        "电流为零的实测值，因为写在纵轴上。",
+        "任意一行观测都直接等于 2.3 V。",
+        "横轴最大值对应的测量结果。"
+      ],
+      "hint": "区分参与拟合的观测范围和直线延伸到的点。",
+      "feedback": "I＝0 不在给定记录内。根据模型算出的截距可以归档为外推估计。",
+      "correct": 0,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.compare-source-models-by-intercept-and-slope-even-when-one-terminal-reading-matches.r282-p118-basic",
+      "topic": "physics.compare-source-models-by-intercept-and-slope-even-when-one-terminal-reading-matches",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "图线甲为 U＝2.8−2I，乙为 U＝2.2−0.5I，单位分别为 V 和 A。当 I＝0.4 A 时两线同为 2.0 V。怎样比较模型参数？",
+      "options": [
+        "两模型参数完全相同，因为有一个共同点。",
+        "甲截距更大但斜率绝对值更小。",
+        "甲截距更大且斜率绝对值更大。",
+        "乙截距和斜率绝对值都更大。"
+      ],
+      "hint": "把同输入时的交点与直线参数分开读。",
+      "feedback": "甲截距 2.8 大于 2.2，甲斜率绝对值 2 大于 0.5。有一个共同状态不限制两参数相等。",
+      "correct": 2
+    },
+    {
+      "id": "physics.compare-source-models-by-intercept-and-slope-even-when-one-terminal-reading-matches.r282-p118-transfer",
+      "topic": "physics.compare-source-models-by-intercept-and-slope-even-when-one-terminal-reading-matches",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两个模型的端电压图在 I＝0.30 A 时交于 1.8 V。给定甲的斜率比乙的斜率更负。在已核区间内，当 I 增到 0.35 A 时，谁的端电压较低？",
+      "options": [
+        "乙，因为乙斜率的绝对值较小。",
+        "甲，因为从同一个交点向右，甲下降更快。",
+        "仍相同，因为已经有一个交点。",
+        "必须知道更大电流处的实测交点才能辨认。"
+      ],
+      "hint": "从相同起点向右移动相同的电流量，各线下降多少？",
+      "feedback": "在同样的横坐标增量上，斜率更负的直线下降更多。",
+      "correct": 1
+    },
+    {
+      "id": "physics.interpret-resistance-versus-reciprocal-current-by-matching-slope-and-negative-intercept.r282-p119-basic",
+      "topic": "physics.interpret-resistance-versus-reciprocal-current-by-matching-slope-and-negative-intercept",
+      "transfer": false,
+      "type": "number",
+      "prompt": "纸面图的纵轴为 R（Ω），横轴为 1/I（A⁻¹）。模型规定 R＝E×(1/I)−r。直线过 (5，8.5) 与 (10，18.5)，求 r。",
+      "value": 1.5,
+      "unit": "Ω",
+      "tolerance": 1e-05,
+      "hint": "先用两给定点求斜率，再代回求纵截距。",
+      "feedback": "斜率为 2 V，代入第一点得纵截距 8.5−2×5＝−1.5 Ω。模型中的 r 是 1.5 Ω。"
+    },
+    {
+      "id": "physics.interpret-resistance-versus-reciprocal-current-by-matching-slope-and-negative-intercept.r282-p119-transfer",
+      "topic": "physics.interpret-resistance-versus-reciprocal-current-by-matching-slope-and-negative-intercept",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "另一份纸面图改为 R 作横轴、1/I 作纵轴，拟合纵截距 1.2 A⁻¹，斜率 0.5 V⁻¹。怎样用公式 R＝E/I−r 解释新的斜率？",
+      "options": [
+        "新斜率仍直接等于 E，所以 E＝0.5 V。",
+        "新斜率直接等于 r，所以 r＝0.5 Ω。",
+        "新斜率对应 1/E，所以 E＝2 V。",
+        "纵截距的 1.2 可直接当电动势。"
+      ],
+      "hint": "将式子整理为 1/I＝R/E＋r/E，再比较横纵坐标单位。",
+      "feedback": "此时系数为 1/E，和原图的斜率含义互换。斜率数值 0.5 V⁻¹ 对应 E＝2 V。",
+      "correct": 2
+    },
+    {
+      "id": "physics.explain-unequal-resistance-label-steps-with-a-reciprocal-pointer-response.r282-p120-basic",
+      "topic": "physics.explain-unequal-resistance-label-steps-with-a-reciprocal-pointer-response",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "某虚拟指针的格数 g 与标注电阻 R 满足 R＝24/g−2，单位为 Ω，g>0。三个相邻示意格 g＝2、3、4。两个相邻跨度怎样？",
+      "options": [
+        "依次差 4 Ω、2 Ω，电阻标注随格数增大而下降。",
+        "依次差 2 Ω、4 Ω，电阻标注随格数增大而上升。",
+        "每一格都差 1 Ω，因为 g 每次增 1。",
+        "电阻标注不变，因为参数 24、2 没变。"
+      ],
+      "hint": "分别代入三个格数，再作相邻差。",
+      "feedback": "三处依次标为 10、6、4 Ω。均匀的指针格在电阻标签上对应不均匀的跨度。",
+      "correct": 0
+    },
+    {
+      "id": "physics.explain-unequal-resistance-label-steps-with-a-reciprocal-pointer-response.r282-p120-transfer",
+      "topic": "physics.explain-unequal-resistance-label-steps-with-a-reciprocal-pointer-response",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "同一映射 R＝24/g−2 下，甲把 g＝2、3、4 记成 R＝10、6、4。乙坚持要按端点 10 和 4 把中间格均分为 7。应选哪一档案？",
+      "options": [
+        "乙。任何等距格都必须对应等距电阻数字。",
+        "两个均可，只要两个端点相同。",
+        "两份都不符，因为 R 应随 g 增大。",
+        "甲。题给映射规定 g＝3 时 R＝6 Ω。"
+      ],
+      "hint": "看题给公式类型，再检验中间位置。",
+      "feedback": "24/g 不是一次关系，中间示意格的电阻标注由公式决定。",
+      "correct": 3
+    },
+    {
+      "id": "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion.r282-p121-basic",
+      "topic": "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion",
+      "transfer": false,
+      "type": "number",
+      "prompt": "题给线性刻度带共有 20 个等间隔，档案标出本次范围为 0–250 mA。指针在从零数起第 13 个间隔末端。读数是多少？",
+      "value": 162.5,
+      "unit": "mA",
+      "tolerance": 1e-05,
+      "hint": "先把满量程除以总间隔数，再乘已跨过的格数。",
+      "feedback": "每一格是 12.5 mA，第 13 格末端为 162.5 mA。"
+    },
+    {
+      "id": "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion.r282-p121-transfer",
+      "topic": "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "同一条刻度带的一个位置可在两种图签下分别写作 0.9 V 和 18 mA。现在只有没有图签的照片。能在报告中确认哪一个读数？",
+      "options": [
+        "可确认指针位置，两个物理量读数都需要图签才能定。",
+        "确认 18 mA，因为它的数字较大。",
+        "确认 0.9 V，因为电压读数永远优先。",
+        "将照片同时记为两项不同测量的结果。"
+      ],
+      "hint": "同一几何位置并不单独确定量纲和比例。",
+      "feedback": "量程、读数类别和单位取决于这个状态的资料标记。",
+      "correct": 0
+    },
+    {
+      "id": "physics.separate-digital-display-resolution-from-an-independently-reported-uncertainty.r282-p122-basic",
+      "topic": "physics.separate-digital-display-resolution-from-an-independently-reported-uncertainty",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "虚构显示卡甲写 1.603 V，分辨间隔 0.001 V，允许偏差 ±0.03 V。卡乙写 1.60 V，分辨间隔 0.01 V，允许偏差 ±0.01 V。哪项解释符合两张卡？",
+      "options": [
+        "甲允许偏差更小，因为多显示一位就保证更小的偏差。",
+        "两者允许偏差一样，显示数值都接近 1.6。",
+        "甲末位更细，乙给出的允许偏差更小。",
+        "乙末位更细，允许偏差更大。"
+      ],
+      "hint": "比较显示间隔和给出的允许偏差，两列指标各自排序。",
+      "feedback": "甲显示能区分较小的数字间隔，但允许偏差列明确显示乙的范围更小。",
+      "correct": 2
+    },
+    {
+      "id": "physics.separate-digital-display-resolution-from-an-independently-reported-uncertainty.r282-p122-transfer",
+      "topic": "physics.separate-digital-display-resolution-from-an-independently-reported-uncertainty",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "归档截屏只留下数字 “0.000”，单位和说明书中的允许偏差都遗失了。能如实登记哪项？",
+      "options": [
+        "可登记真实值精确为零。",
+        "可登记屏幕出现的三个小数位和零图样，单位及误差范围留待核实。",
+        "可登记误差严格小于 0.0001 V，单位默认为 V。",
+        "可认定它对应和模拟指针相同的某一刻度。"
+      ],
+      "hint": "把能直接看到的内容与规格说明分别记录。",
+      "feedback": "数字显示能证明本次画面写了什么。缺失的单位和误差规格无法从数字个数恢复。",
+      "correct": 1
+    },
+    {
+      "id": "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing.r282-p123-basic",
+      "topic": "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "档案显示同一个几何位置。甲行记录“电压示意轴末端”，乙行记录“电阻 0 标签”。这些记录可以同时成立吗？",
+      "options": [
+        "不可以。有一个 0，另一条刻度的同位置也必须是 0。",
+        "不可以，电阻 0 同时出现在指针轴的每个位置。",
+        "可以，因为电压和电阻使用相同单位。",
+        "可以。同一指针位置可在两条刻度上承载不同的读数意义。"
+      ],
+      "hint": "按各自的刻度标签和参考状态分别解释。",
+      "feedback": "电压与欧姆刻度的起点和标注约定不同，二者可以共用同一几何位置。",
+      "correct": 3,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing.r282-p123-transfer",
+      "topic": "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一份纸面记录的欧姆刻度为 7.0、倍率 ×100，归档表要求引用相同的参考状态。该行状态栏写“倍率标签齐全，参考状态未知”。怎样录入最严谨？",
+      "options": [
+        "直接记为已充分复核的 700 Ω。",
+        "没有参考状态就可以把 7.0 当 7.0 Ω。",
+        "保留按倍率换算的 700 Ω 及其参考状态待核标记。",
+        "删除倍率标签，再写 700 Ω 已获独立验证。"
+      ],
+      "hint": "数值换算与校验标记是两项信息。",
+      "feedback": "档案可复现 7.0×100 的计算。参考状态另待查，因此不能把换算结果当作完全复核。",
+      "correct": 2,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit.r282-p124-basic",
+      "topic": "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit",
+      "transfer": false,
+      "type": "number",
+      "prompt": "纸面档案的标称值为 80 Ω，观察值为 76 Ω。约定相对误差是“读数与标称值差的绝对值除以标称值”。用百分数填写结果。",
+      "value": 5,
+      "unit": "%",
+      "tolerance": 1e-05,
+      "hint": "相差 4 Ω。根据题给判据，用 80 Ω 作分母。",
+      "feedback": "4÷80＝0.05，写成 5%。"
+    },
+    {
+      "id": "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit.r282-p124-transfer",
+      "topic": "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "归档表的标称值是 0.320 kΩ，读数是 330 Ω。报表只接收相对误差不超过 4% 的记录，分母用标称值。怎样审核？",
+      "options": [
+        "直接比较 0.320 与 330，误差大于 100%。",
+        "两数差 10，所以应填 10%。",
+        "只比较末尾零的数量即可确认是否符合标准。",
+        "统一为 320 Ω 与 330 Ω，相对误差约 3.1%，符合报表条件。"
+      ],
+      "hint": "先把单位统一，再用读数差除以参照值。",
+      "feedback": "差为 10 Ω，10÷320≈3.125%。纸面阈值为 4%，故该记录通过。",
+      "correct": 3
+    },
+    {
+      "id": "physics.check-opposite-ordering-on-aligned-linear-and-reverse-resistance-scales.r282-p125-basic",
+      "topic": "physics.check-opposite-ordering-on-aligned-linear-and-reverse-resistance-scales",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "虚构共轴表的左、中、右位置对应线性刻度 0、5、10。相同三处对应反向电阻刻度 ∞、12、0。由中移到右的两条照片对比可写什么？",
+      "options": [
+        "两条刻度标签从中到右都增加。",
+        "线性标签从 5 增至 10，电阻标签从 12 降至 0。",
+        "线性标签下降，两条电阻标签相同。",
+        "由两处照片即可认定任何不同物理量都方向相反。"
+      ],
+      "hint": "逐条沿标记的轴阅读，暂不要把两轴上的数字混用。",
+      "feedback": "同一几何位置对应不同轴上的标签。两个已列位置的变化方向相反。",
+      "correct": 1
+    },
+    {
+      "id": "physics.check-opposite-ordering-on-aligned-linear-and-reverse-resistance-scales.r282-p125-transfer",
+      "topic": "physics.check-opposite-ordering-on-aligned-linear-and-reverse-resistance-scales",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "某纸面档案标注为反向非均匀欧姆尺，两张刻度截图分别是左、中位置。复核员说“既然它们沿轴相隔一半，内插值只要把左、右两端电阻相加除以二”。应怎样复核？",
+      "options": [
+        "使用该位置标明的欧姆刻度读数，线性等分不能代替反向非均匀标签。",
+        "此法总精确，因为拍摄比例相同。",
+        "把左边的 ∞ 当 0，即可求有限值的均值。",
+        "把线性电流轴的读数直接抄到电阻栏。"
+      ],
+      "hint": "题给标签里有非均匀的关系和一个极端符号。",
+      "feedback": "刻度间隔等长不意味着所表示的阻值按线性变化。用电阻轴的标签才与记录类别相符。",
+      "correct": 0
     }
   ]
 }
