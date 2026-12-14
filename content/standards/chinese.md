@@ -44,3 +44,7 @@
 ## 五四学制语文五年级上册第八单元 读书方法与荐读表达
 
 第八单元围绕文言注释、读书回忆、比较阅读、荐读习作和语文园地练习提炼要点、记录出处与向同学讲清荐读理由。18项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-reading-and-recommendation.md)
+
+## 五四学制语文五年级上册第一单元 借事物读写情意
+
+第一单元借桂花、花生和珍珠鸟读出文章的情意与道理，在口语交际、习作和语文园地尝试写清共同约定、个人经历和事物特点。15项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-objects-and-feelings.md)
