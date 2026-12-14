@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 10,475 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 10,535 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、物理、历史增加 91 个选练入口。英语从保护动物的资料中核对年份、变化与叙述视角。数学从函数图像检验单调性，按二分法缩小零点区间，反查输出时核对定义域。物理用题面给定的运动记录比较功率和机械能的变化。历史结合地图和文书，核对制度变化的时间与适用对象。新增 60 个知识点、182 道诊断题和 92 条图谱关系，其中 26 条跨学科。 [沪教八下英语保护濒危动物](../../content/textbooks/english-junior-shanghai-grade8-lower-wildlife.md) · [沪教数学必修第一册函数的概念、性质及应用](../../content/textbooks/math-senior-shanghai-required-one-function-concepts-applications.md) · [鲁科高中物理必修第二册功和机械能](../../content/textbooks/physics-senior-luke-required-second-energy-evidence.md) · [五四学制世界历史第二册第一单元](../../content/textbooks/history-junior-pep-54-world-second-reforms-and-evidence.md)
 
 英语、数学、语文、物理增加 77 个选练入口。英语读作品说明与保护记录，用被动语态说明事件发生的时间。数学从图像和端点反推底数，在增长模型中数清实际经过的期数。语文对照景物描写与资料，练习为听众组织讲解。物理从带时间标记的轨迹图辨认周期和速度方向。新增 60 个知识点、154 道诊断题和 93 条图谱关系，其中 30 条跨学科。 [沪教八下英语艺术与遗产](../../content/textbooks/english-junior-shanghai-grade8-lower-arts-heritage.md) · [沪教数学必修第一册幂函数、指数函数与对数函数](../../content/textbooks/math-senior-shanghai-required-one-power-exponential-log-functions.md) · [五四学制语文五下异域风情与讲解](../../content/textbooks/chinese-primary-pep-54-five-lower-world-scenes-and-exposition.md) · [鲁科高中物理必修第二册圆周运动](../../content/textbooks/physics-senior-luke-required-second-circular-evidence.md)
 
