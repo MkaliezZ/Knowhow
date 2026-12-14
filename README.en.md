@@ -6,11 +6,11 @@ Knowhow is a curriculum knowledge base for Jenny, covering preschool through upp
 
 ## Current coverage
 
-The catalog has 26,299 knowledge points and developmental goals, 138,692 diagnostic questions, and 39,204 links across 23 domains. Of those links, 7,179 connect different subjects. The nine priority subjects have 101 registered topic and volume placements still awaiting paired questions.
+The catalog has 26,299 knowledge points and developmental goals, 138,692 diagnostic questions, and 39,223 links across 23 domains. Of those links, 7,198 connect different subjects. The nine priority subjects have 101 registered topic and volume placements still awaiting paired questions.
 
-The latest update adds 53 textbook and original-source practice entries in English, mathematics, and biology. It includes 40 new knowledge points, 106 new diagnostic questions, and 57 graph links, including 17 across subjects. Web sections are verified separately and do not count as printed textbook pages.
+The latest update adds 19 cross-subject prerequisites in biology. Direct cross-subject links now reach 430 of 770 biology topics. [Reading ecological evidence across subjects](content/standards/biology.md#从多学科证据读懂生态关系)
 
-All 10,226 cataloged points in the nine priority subjects have a link within their subject, and 5,304 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
+All 10,226 cataloged points in the nine priority subjects have a link within their subject, and 5,325 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
 
 ## Run locally
 
