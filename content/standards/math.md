@@ -266,6 +266,10 @@
 
 沪教版数学四上从印刷第 15–24 页和第 52–57 页中选取 13 页，练习简便计算、读方位盘和核对古今计量标准。 [简便计算、方位与度量衡](../textbooks/math-primary-shanghai-four-upper-directions-measures.md)
 
+## 沪教版五四学制四年级上册《线与角》
+
+沪教版数学四上第 78–102 页有 25 组原页练习，从射线命名、圆心判断到尺规作图和路线比较。 [线与角](../textbooks/math-primary-shanghai-four-upper-lines-angles.md)
+
 ## 沪教版五四学制四年级上册《运算律》
 
 沪教版数学四上第 40–51 页有 12 组原页练习，从按级读数到判断近似值的范围。 [数级和近似数](../textbooks/math-primary-shanghai-four-upper-large-numbers.md)

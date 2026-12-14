@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 26,259 个知识点和发展目标，以及 138,586 道诊断题。39,147 条关系包含 31,985 条学科内关系和 7,162 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 10,186 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,286 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,315 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 26,299 个知识点和发展目标，以及 138,692 道诊断题。39,204 条关系包含 32,025 条学科内关系和 7,179 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 10,226 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,304 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,315 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、生物增加 53 个选练入口。英语从旅行材料中找出金额和使用条件，核对预算。数学从量角器起边的零刻度读角，用圆规复制线段并比较路线长度。生物从人与自然的案例中提取证据，判断保护措施与环境变化的关系。新增 40 个知识点、106 道诊断题和 57 条图谱关系，其中 17 条跨学科。 [科普版英语八年级下册货币与旅行预算阅读](content/textbooks/english-junior-kepu-grade8-lower.md) · [沪教数学四上线与角](content/textbooks/math-primary-shanghai-four-upper-lines-angles.md) · [冀少版生物学八年级下册人与自然和谐共生](content/textbooks/biology-junior-hebei-eight-lower-people-and-nature.md)
 
 数学、语文、物理增加 44 个选练入口。数学用旋转后的方位盘读风向，按资料给出的计量标准比较同样尺数的长度。语文从外国小说节选中找出细节，用原文依据完成短评。物理对照波形图和时刻记录，区分起振先后与波的传播。新增 39 个知识点、88 道诊断题和 52 条图谱关系，其中 12 条跨学科。 [沪教数学四上简便计算、方位与度量衡](content/textbooks/math-primary-shanghai-four-upper-directions-measures.md) · [统编高中语文选择性必修上册外国小说](content/textbooks/chinese-senior-pep-selective-upper-fiction-close-reading.md) · [教科物理选择性必修一机械波](content/textbooks/physics-senior-edu-science-select-first-wave-evidence.md)
 

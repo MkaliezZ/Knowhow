@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 10,186 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 10,226 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、生物增加 53 个选练入口。英语从旅行材料中找出金额和使用条件，核对预算。数学从量角器起边的零刻度读角，用圆规复制线段并比较路线长度。生物从人与自然的案例中提取证据，判断保护措施与环境变化的关系。新增 40 个知识点、106 道诊断题和 57 条图谱关系，其中 17 条跨学科。 [科普版英语八年级下册货币与旅行预算阅读](../../content/textbooks/english-junior-kepu-grade8-lower.md) · [沪教数学四上线与角](../../content/textbooks/math-primary-shanghai-four-upper-lines-angles.md) · [冀少版生物学八年级下册人与自然和谐共生](../../content/textbooks/biology-junior-hebei-eight-lower-people-and-nature.md)
 
 数学、语文、物理增加 44 个选练入口。数学用旋转后的方位盘读风向，按资料给出的计量标准比较同样尺数的长度。语文从外国小说节选中找出细节，用原文依据完成短评。物理对照波形图和时刻记录，区分起振先后与波的传播。新增 39 个知识点、88 道诊断题和 52 条图谱关系，其中 12 条跨学科。 [沪教数学四上简便计算、方位与度量衡](../../content/textbooks/math-primary-shanghai-four-upper-directions-measures.md) · [统编高中语文选择性必修上册外国小说](../../content/textbooks/chinese-senior-pep-selective-upper-fiction-close-reading.md) · [教科物理选择性必修一机械波](../../content/textbooks/physics-senior-edu-science-select-first-wave-evidence.md)
 
