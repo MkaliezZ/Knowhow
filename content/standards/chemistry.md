@@ -42,6 +42,8 @@
 
 九年级与普通高中现有 581 个知识点、2,062 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
 
+鲁科版高中化学选必2第2章第三、四节新增 17 组原页选练，覆盖离子极化、配位模型、导电与导热的证据、分子间作用及氢键结构。第 62 页原题继续可选。 [按原页选练](../textbooks/chemistry-senior-luke-selective-two-particle-interactions-evidence.md)
+
 ## 九年级
 
 人教版九年级上册的 105 个在库点均已配齐本册原页题组，涉及绪论及七个单元。 [九上化学逐页选练](../textbooks/chemistry-junior-pep-nine-upper.md)

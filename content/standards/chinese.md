@@ -80,3 +80,7 @@
 ## 五四学制语文五年级下册第五单元 推想人物思路与写清故事变化
 
 把人物当时知道的条件、作出的选择与故事后续变化对齐，用相同情形检查断言，借具体改稿让故事写得更清楚。14项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-five-lower-story-reasoning-and-revision.md)
+
+## 五四学制语文三年级上册第一单元 校园生活与新鲜表达
+
+从校园画面、诗歌想象和古代课堂提问中选证据，再练习讲清一件经历和写出同学容易猜到的人物特点。15项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-upper-school-and-imagination.md)
