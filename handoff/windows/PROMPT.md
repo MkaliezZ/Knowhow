@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 12,553 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 12,612 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+地理、历史、生物、道德与法治增加 85 个选练入口。地理根据图表和调查记录比较资源利用与保护措施。历史把人物和事件放回时间线，对照史料解释社会变化。生物对照图中的形态特征，说明分类的依据。道德与法治用调查记录、地图和照片介绍家园。四下第 2–135 页每个教学页均有选练。新增 59 个知识点、170 道诊断题和 104 条图谱关系，其中 45 条跨学科。 [人教版高中地理选择性必修3第二章资源利用与保护](../../content/textbooks/geography-senior-pep-resource-security-chapter-two.md) · [统编高中历史中外历史纲要上册第六至八单元选页](../../content/textbooks/history-senior-pep-china-survey-upper-pages-109-157.md) · [苏科版生物七下哺乳动物、动物类群复习与常见真菌读图](../../content/textbooks/biology-suke-seven-lower-mammals-and-safe-fungi.md) · [五四学制道德与法治四下第五、六单元](../../content/textbooks/civics-primary-five-four-four-lower-environment-and-homeland.md)
 
 化学、历史、生物、道德与法治增加 137 个选练入口。化学从记录和图表中比较溶液的组成。历史比较不同年代的记载，指出史料能回答的问题。生物根据图中可见的形态特征判断类群。道德与法治核对广告说法，根据用途和预算调整购物单。新增 74 个知识点、274 道诊断题和 121 条图谱关系，其中 47 条跨学科。 [科粤版化学九下第七单元溶液](../../content/textbooks/chemistry-junior-keyue-nine-lower-solutions-chapter.md) · [统编高中历史中外历史纲要上册辽宋夏金元至晚清史料选读](../../content/textbooks/history-senior-pep-china-survey-upper-pages-54-108.md) · [苏科版生物七下藻类、植物与动物类群选页](../../content/textbooks/biology-suke-seven-lower-algae-plants-and-animal-groups.md) · [五四学制道德与法治四下第三、四单元](../../content/textbooks/civics-primary-five-four-four-lower-media-and-spending.md)
 
