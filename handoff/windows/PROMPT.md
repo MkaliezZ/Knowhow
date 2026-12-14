@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 12,218 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 12,259 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、物理增加 74 个选练入口。英语结合第十课和复习材料核对问答中的人物与活动。数学数清新直线上的交点，列递推式计算新增区域。语文用部首和语境辨认生字，再按时间整理节日活动。物理选好参照物描述运动，读刻度尺时检查起点和分度值。新增 41 个知识点、148 道诊断题和 75 条图谱关系，其中 32 条跨学科。 [接力版英语五下第十课与第二次复习](../../content/textbooks/english-primary-jieli-grade5-lower-2018-lesson-10-revision-2.md) · [沪教版数学选择性必修第一册数列的性质与递推](../../content/textbooks/math-senior-shanghai-selective-one-sequence-properties-and-recursion.md) · [五四学制语文二下第三单元](../../content/textbooks/chinese-primary-pep-54-two-lower-literacy.md) · [北师大版物理八上机械运动与长度](../../content/textbooks/physics-bnu-guo-eight-upper-motion-and-length.md)
 
 英语、数学、语文、物理增加 84 个选练入口。英语读周末日记和旅行记录，核对过去做过的事。数学按落地次数分清首次下落和反弹往返，再用等比数列求总路程。语文从人物的具体行动读出帮助，也用一件小事介绍自己的朋友。物理根据现象发生前后的状态辨认物态变化，比较影响蒸发快慢的条件。新增 47 个知识点、168 道诊断题和 81 条图谱关系，其中 31 条跨学科。 [接力版英语五下第八、九课](../../content/textbooks/english-primary-jieli-grade5-lower-2018-lessons-8-9.md) · [沪教版数学选择性必修第一册等比数列](../../content/textbooks/math-senior-shanghai-selective-one-geometric-progressions.md) · [五四学制语文二下第二单元](../../content/textbooks/chinese-primary-pep-54-two-lower-community.md) · [北师大版物理八上物态变化与水](../../content/textbooks/physics-bnu-guo-eight-upper-phase-changes-and-water.md)
 
