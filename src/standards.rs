@@ -1020,6 +1020,7 @@ struct ChineseTextbook {
 
 #[derive(Deserialize)]
 struct ChinesePageActivity {
+    unit_theme: Option<String>,
     learning_contents: Vec<String>,
     parent_section: String,
     section: String,
@@ -1276,6 +1277,13 @@ fn check_chinese_page_activities(
             anyhow::bail!("教材页内活动 {label} 应只对应一个知识点");
         };
         let page = activity.printed_page;
+        let practice_unit = match activity.unit_theme.as_deref() {
+            Some(theme) if !theme.is_empty() && theme.trim() == theme => {
+                format!("{} {theme}", activity.unit)
+            }
+            Some(_) => anyhow::bail!("教材页内活动 {label} 的单元主题无效"),
+            None => activity.unit.clone(),
+        };
         ensure!(
             book.lessons
                 .iter()
@@ -1301,7 +1309,7 @@ fn check_chinese_page_activities(
                 })
                 && entry.reference.as_deref() == Some(activity.reference.as_str())
                 && entry.reader.as_deref() == Some(book.reader.as_str())
-                && entry.unit.as_deref() == Some(activity.unit.as_str())
+                && entry.unit.as_deref() == Some(practice_unit.as_str())
                 && entry.band.as_deref() == Some(scope.band)
                 && (entry
                     .grade
@@ -8706,6 +8714,7 @@ mod tests {
         );
         for (field, invalid) in [
             ("parent_section", serde_json::json!("另一课")),
+            ("unit_theme", serde_json::json!("错误主题")),
             ("printed_page", serde_json::json!(1)),
             ("learning_contents", serde_json::json!(["另一项学习内容"])),
         ] {

@@ -192,3 +192,28 @@
 | 阅读综合实践 · 比较民俗的具体写法 | [25／32](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/32.jpg) | 用关键词和可回查细节写民俗卡。 |
 | 写作 · 考虑目的和对象：建议与分享 | [26／33](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/33.jpg) | 随写作目的改变正文入口。 |
 | 写作 · 考虑目的和对象：建议与分享 | [28／35](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/35.jpg) | 用相关材料回应读者可能的疑问。 |
+
+## 第五单元游记的取景、材料和表达
+
+新增 16 组教材原页选练，每组含一道基础题和一道迁移题。本册原有 69 个登记知识点，其中 69 个已有同版练习。新增后可按 85 个知识点选练。
+
+选练沿着四篇游记、阅读综合实践和写作展开。重点核对观察位置、引文适用范围、描写与感受的联系，并学习删简游踪和选用地方资料。
+
+| 印刷页 | 教材栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 109 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/116.jpg) | 单元导语 | 从景物名里筛出作者确实到过的地点 |
+| [第 110 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/117.jpg) | 《壶口瀑布》 | 从雨季见闻中区分听来的提醒、亲见和预想 |
+| [第 112 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/119.jpg) | 《壶口瀑布》 | 用古地志补历史位置时限定精度和结论 |
+| [第 113 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/120.jpg) | 《壶口瀑布》思考·探究·积累 | 给游记里的思考补回能支撑它的写景事实 |
+| [第 114 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/121.jpg) | 《在长江源头各拉丹冬》 | 从正文和脚注给主峰、营地各用自己的海拔 |
+| [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/122.jpg) | 《在长江源头各拉丹冬》 | 从同一景框里的人与冰谷读出相对尺度 |
+| [第 116 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/123.jpg) | 《在长江源头各拉丹冬》 | 给广角变形照片写准确图注，保留场景与比例的区别 |
+| [第 118 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/125.jpg) | 《在长江源头各拉丹冬》思考·探究·积累 | 在游记改写中保留长时段联想的语气界限 |
+| [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/126.jpg) | 《登勃朗峰》旁批 | 用前景遮挡变化解释游人眼里山顶逐渐升起 |
+| [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/129.jpg) | 《登勃朗峰》阅读提示 | 从游记的假设结尾识别偶然结果和叙述者评价 |
+| [第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/131.jpg) | 《一滴水经过丽江》 | 给同一游览地点分栏登记旧用途和当下所见 |
+| [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/132.jpg) | 《一滴水经过丽江》 | 给游记结尾找出前文愿望以及实现它的关键一段 |
+| [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/133.jpg) | 语言运用 · 句式不要杂糅 | 先选要陈述的人或物，再改写糅在一起的两套句式 |
+| [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/134.jpg) | 阅读综合实践 | 对读同一景观的游记和视频，分开指出各能验证什么 |
+| [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/136.jpg) | 写作 · 学写游记 | 删去流水账细节时，保留读者复原路线所需的转折 |
+| [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8f907d12-14b5-44ba-b042-0ffbc46e085b.t/zh-CN/1772437481149/transcode/image/137.jpg) | 写作 · 学写游记 | 让游记插入的地方资料回应现场提出的疑问 |

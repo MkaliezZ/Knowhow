@@ -21181,6 +21181,21 @@
             "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r230-china-basic",
             "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r230-china-transfer"
           ]
+        },
+        {
+          "name": "日本外务省（外交文件）",
+          "volume": "2025年5月3日日方抗议",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Protest regarding the Intrusion of a China Coast Guard Vessel’s helicopter",
+          "chapter": "2025年5月3日日方发稿正文 · 原始网页 · 分开外交新闻稿中的事件叙述与交涉行动",
+          "location": "官方网页固定存档 · 2025年5月3日日方发稿正文。区分日本外务省在5月3日发出的新闻稿、稿中记载的抗议以及其他机构的独立说法。",
+          "reference": "https://www.mofa.go.jp/press/release/pressite_000001_01228.html#maincontents",
+          "reader": "https://web.archive.org/web/20251101104317id_/https://www.mofa.go.jp/press/release/pressite_000001_01228.html#maincontents",
+          "diagnostic_questions": [
+            "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r234-mofa-basic",
+            "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r234-mofa-transfer"
+          ]
         }
       ]
     },
@@ -21944,6 +21959,21 @@
           "diagnostic_questions": [
             "geography.migratory-insect-crop-damage-area-and-verification.fao-desert-locust-bulletin-501-p6-r175-basic",
             "geography.migratory-insect-crop-damage-area-and-verification.fao-desert-locust-bulletin-501-p6-r175-transfer"
+          ]
+        },
+        {
+          "name": "联合国粮食及农业组织（专题原始资料）",
+          "volume": "Locust Watch",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "What harm do locusts do? · 原始网页 · 区分虫群观察、食用作物和饲草损失",
+          "location": "官方网页固定存档 · What harm do locusts do?。原问答区分可供牲畜采食的植被和供人食用的作物。练习分别记录现场可见受食、复核阶段和实际产量。",
+          "reference": "https://www.fao.org/locusts/faqs/en/#c729281",
+          "reader": "https://web.archive.org/web/20250913142957id_/https://www.fao.org/locusts/faqs/en/#c729281",
+          "diagnostic_questions": [
+            "geography.migratory-insect-crop-damage-area-and-verification.r234-fao-basic",
+            "geography.migratory-insect-crop-damage-area-and-verification.r234-fao-transfer"
           ]
         }
       ]
@@ -23208,6 +23238,21 @@
           "diagnostic_questions": [
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r147-usgs-nj-salem-basic",
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.q3"
+          ]
+        },
+        {
+          "name": "美国地质调查局（选修配套原始资料）",
+          "volume": "新泽西水科学中心水质连续监测",
+          "grade": 12,
+          "band": "高中",
+          "unit": "环境保护专题资料",
+          "chapter": "Diurnal variations · Overview · 原始网页 · 用夜间记录检验上午读数漏掉的低值",
+          "location": "官方网页固定存档 · Diurnal variations · Overview。结合94站逐小时监测和研究限定条件，分别读取质量浓度、饱和百分数与当天最低读数。",
+          "reference": "https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+          "reader": "https://web.archive.org/web/20260207191210/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+          "diagnostic_questions": [
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-basic",
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-transfer"
           ]
         }
       ]
@@ -30828,6 +30873,21 @@
           "diagnostic_questions": [
             "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.q1",
             "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.q3"
+          ]
+        },
+        {
+          "name": "美国国家航空航天局（专题原始资料）",
+          "volume": "What Is Remote Sensing? · Earthdata",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "Passive and Active Instruments · 原始网页 · 跟踪照明来源并标出云遮挡的空白",
+          "location": "官方网页固定存档 · Passive and Active Instruments。用能量从何处来而不是成像载体分主动和被动，并分清光学影像遮挡和地表现象不存在。",
+          "reference": "https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing",
+          "reader": "https://web.archive.org/web/20251213090523/https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing",
+          "diagnostic_questions": [
+            "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-basic",
+            "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-transfer"
           ]
         }
       ]
@@ -53520,6 +53580,30 @@
       "unlocks": "geography.geomorphic-form-measurement-width-height-repeat-and-error",
       "strength": "helpful",
       "reason": "先按横纵轴读地势剖面的高差与位置，再核验局部横断上不同段长、坡角和绘图刻度对形状判断的影响。"
+    },
+    {
+      "prerequisite": "politics.distinguish-independent-diplomatic-judgment-from-a-bilateral-agreement",
+      "unlocks": "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope",
+      "strength": "helpful",
+      "reason": "先在思想政治区分单方外交表态与双边协议，再判读日方有日期和署名的新闻稿能证实本方作出的表态。"
+    },
+    {
+      "prerequisite": "it.senior-audit-the-denominator-and-coverage-of-a-data-report",
+      "unlocks": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits",
+      "strength": "helpful",
+      "reason": "先在数据报告留下有效记录和漏记的口径，再读云遮挡影像时标出不可判读区，并复核补充影像的覆盖。"
+    },
+    {
+      "prerequisite": "biology.ecology-population-time-series-replicates-and-sampling-aperture",
+      "unlocks": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "strength": "helpful",
+      "reason": "先用同一观察时窗比较生物时间序列，再把地理水质巡访与同站昼夜资料对齐，用被漏掉的小时低值检核全天说法。"
+    },
+    {
+      "prerequisite": "geography.grain-cropland-sown-area-multiple-cropping-and-yield",
+      "unlocks": "geography.migratory-insect-crop-damage-area-and-verification",
+      "strength": "helpful",
+      "reason": "先把播种面积、单位面积产量和总产量分列，再把作物或牧草受食面积与后续产量记录分开读取。"
     }
   ],
   "questions": [
@@ -125736,6 +125820,142 @@
       "correct": 2,
       "hint": "先分清眼睛可以直接看到的形态，与后续提出的成因解释。",
       "feedback": "画面形态是观察线索。成因属于解释，可以结合其他地形或沉积证据检验。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r234-mofa-basic",
+      "topic": "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope",
+      "type": "choice",
+      "prompt": "读日本外务省2025年5月3日的新闻稿正文。纸面表右栏叫“发布机构记录的本方交涉行动”，哪一条应填进右栏？",
+      "options": [
+        "报道中描述的海上事件",
+        "日本外务省称其官员当日下午召见中方外交人员并提出抗议",
+        "文书所用地名在另一份地图上的拼写",
+        "第三方已经发布完整现场核查结果"
+      ],
+      "correct": 1,
+      "hint": "在正文后段找发布机构记载的外交行动，再区别正文前段的事件叙述。",
+      "feedback": "稿中记载的召见和抗议可填入本方交涉行动栏。海上事件是其记述的背景，仍需单列和注明来源。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r234-mofa-transfer",
+      "topic": "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope",
+      "type": "choice",
+      "prompt": "课堂资料卡中，甲机构15日发稿称“发现越界，已提出异议”，乙机构16日就同一区域发表不同说法。你只能依据这两条文书。给跨日时间线加哪一条说明最准确？",
+      "options": [
+        "日期相邻，所以两份稿件应并成双方共同声明",
+        "乙机构较晚发稿，甲稿中的现场说法因此已获独立核实",
+        "分别注明两方发布日期和各自说法。要核查现场仍须找独立记录",
+        "只保留最新稿，把旧稿的发布机构改成最新稿的机构"
+      ],
+      "correct": 2,
+      "hint": "资料卡能确定两家机构先后说了什么。查找实际经过要另看证据。",
+      "feedback": "先保留两条有日期和署名的来源。日期先后本身不足以验证现场，也不能把两份单方新闻稿合并为共同声明。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-basic",
+      "topic": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits",
+      "type": "choice",
+      "prompt": "同一张课堂示意图画了两台仪器。甲只记录地面反射来的阳光，乙先向地面发信号再记录返回部分。按 NASA 原节，以图中能量来源判断哪项正确？",
+      "options": [
+        "甲乙都主动，因为两台仪器都在观测",
+        "甲是被动，乙是主动",
+        "甲是主动，乙是被动",
+        "甲乙都被动，因为两台仪器都接收返回能量"
+      ],
+      "correct": 1,
+      "hint": "看哪一台仪器自己送出用于观测的能量。",
+      "feedback": "甲使用来自太阳的照明，乙自己发出信号。两台都接收能量，区别在观测所用能量的来源。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-transfer",
+      "topic": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits",
+      "type": "choice",
+      "prompt": "课堂给出同一片湖、同一时段的两张匿名图。可见光图的北岸被厚云盖住，微波主动观测图较完整。若任务是判断水面边界有没有北移，怎样写证据最合适？",
+      "options": [
+        "把光学图遮挡的部分填成陆地，再比较水面",
+        "把微波图中找不到水色的地方记为无水",
+        "把两套图未经检查直接平均，所有边界即可视为已证实",
+        "先标明光学图的不可判读区。核对微波产品的空间定位和水面判读条件，再评估北岸边界"
+      ],
+      "correct": 3,
+      "hint": "分开考虑某个波段能否看见，以及该产品能否说明你关心的类别。",
+      "feedback": "遮挡区缺少可见光地表证据。适用的微波产品可补充观测，仍需核对位置和判读条件。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-basic",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "type": "choice",
+      "prompt": "课堂模拟表记录某站同一时刻的水温 18 ℃、溶解氧浓度 8.1 mg/L、溶解氧饱和度 86%。如果要摘录“当时的每升溶解氧毫克数”和“相对于该条件下饱和值的百分数”，该怎样写？",
+      "options": [
+        "浓度 86 mg/L，饱和度 8.1%",
+        "浓度 18 mg/L，饱和度 8.1%",
+        "浓度 8.1 mg/L，饱和度 86%",
+        "浓度 8.1%，饱和度 86 mg/L"
+      ],
+      "correct": 2,
+      "hint": "先对齐列标题和计量单位。",
+      "feedback": "每升毫克数是质量浓度，百分数表示相对于当时饱和值的比例，摄氏度那列给的是水温。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-transfer",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "type": "choice",
+      "prompt": "同一站的课堂模拟小时表摘出凌晨 04:00、上午 10:00、下午 14:00，溶解氧浓度依次为 5.8、7.6、8.4 mg/L。另一份巡访记录只覆上午至下午，凭其中两个读数断言当日从未低于 7.0 mg/L。怎样检核？",
+      "options": [
+        "用04:00的同站同日读数反驳。平均值和全天结论另须完整时序支持",
+        "上午与下午都过线，可把凌晨的数值一并记作达线",
+        "把14:00的数值换成百分比，即可判断全年状况",
+        "因为巡访没有凌晨读数，所以连续记录中的凌晨读数不算证据"
+      ],
+      "correct": 0,
+      "hint": "找一个时间和站点都对得上的反例，读取同一单位。",
+      "feedback": "04:00 的 5.8 mg/L 低于 7.0 mg/L，足以推翻“从未低于”。三条摘录也无法单独给出全天平均或证明成因。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "geography.migratory-insect-crop-damage-area-and-verification.r234-fao-basic",
+      "topic": "geography.migratory-insect-crop-damage-area-and-verification",
+      "type": "choice",
+      "prompt": "按 FAO 原问答分类。某份课堂复核单记了两处已看见叶片受食的地块，甲种食用谷物，乙是牲畜采食的牧草。怎样填损失分栏？",
+      "options": [
+        "甲记牧草，乙记食用作物",
+        "甲记食用作物，乙记牧草，两项都保留",
+        "都记食用作物，因为都有叶片受食",
+        "都记作已核实的谷物减产"
+      ],
+      "correct": 1,
+      "hint": "按两种植被供谁使用分栏，观察到受食与减产也应分开。",
+      "feedback": "甲是人用食用作物，乙是牲畜采食的饲草。叶片受食是损害证据，未直接给出收获量。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "geography.migratory-insect-crop-damage-area-and-verification.r234-fao-transfer",
+      "topic": "geography.migratory-insect-crop-damage-area-and-verification",
+      "type": "choice",
+      "prompt": "课堂图把“虫群出现过”的范围标成 12 km²。同期纸面地块卡另写“已核实受食的食用作物 2 km²、牧草 3 km²，两片地互不重叠”。报告怎样写能让读者回查各个数字？",
+      "options": [
+        "12 km² 全部记为食用作物受损范围",
+        "用12加2再加3，记为17 km²总损害",
+        "在受食地块中只记2 km²，其余全部写成未查",
+        "把12 km²放在出现范围栏，受食地块栏列2和3并合计5 km²，产量变化待收获记录核对"
+      ],
+      "correct": 3,
+      "hint": "先找每一数字的统计对象。同类且不重叠的面积才合计。",
+      "feedback": "虫群出现和植被受食是不同指标。两类已验证受食范围可以合计为5 km²，面积与产量也需分别记录。",
       "textbook_only": true,
       "transfer": true
     }

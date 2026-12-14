@@ -42,6 +42,8 @@
 
 北师大版数学七年级下册第三章有 12 项概率选练，覆盖事件判断、频率估计、等可能计数和章末游戏推理。 [概率初步原页选练](../textbooks/math-junior-bnu-seven-lower-probability.md)
 
+北师大版数学七年级下册第四章有 18 组原页选练，从三角形的边角关系到全等判定与间接测距。 [七下三角形](../textbooks/math-junior-bnu-seven-lower-triangles.md)
+
 四下数学的两个版本名现可选同一套 56 个知识点、64 组原页练习。第 16 页用三个方向的视图还原积木，第 75 页从逐轮小数得分排累计名次，两份无页码附页可分别练对折和平移。 [四下数学逐页选练](../textbooks/math-primary-pep-four-lower-2022-reviewed.md)
 
 人教一上数学原有的 25 个知识点已配齐本册题组，另从其他册次复用 7 个点并补入 10 个新点。七个板块现有 56 组练习。第 82 页只数两位同学中间的人，第 102 页从自己前后的人数求全队人数，第 107 页在加法表里检查和不变时两个加数怎样变。 [一上数学逐页选练](../textbooks/math-primary-pep-one-upper-2022-standard.md)

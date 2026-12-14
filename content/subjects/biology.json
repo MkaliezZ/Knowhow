@@ -14635,6 +14635,21 @@
             "biology.cell-senescence-versus-quiescence-with-follow-up.q1",
             "biology.cell-senescence-versus-quiescence-with-follow-up.q3"
           ]
+        },
+        {
+          "name": "原作者细胞状态论文（摘要资料）",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 10,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "PNAS 原作者摘要（期刊早期上线版） · 把暂时无分裂与长期状态分开",
+          "location": "PNAS 早期上线版印码 1 of 11（PDF文件第1页）。原作者摘要区分不同深度的可逆静止与较持久的衰老状态。采用早期上线版首页的摘要，页脚为1 of 11。题中随访表为自编。",
+          "reference": "https://www.nycu.edu.tw/userfiles/ipuch/files/20260427105008748.pdf#page=1",
+          "reader": "https://www.nycu.edu.tw/userfiles/ipuch/files/20260427105008748.pdf",
+          "diagnostic_questions": [
+            "biology.cell-senescence-versus-quiescence-with-follow-up.r234-cell-follow-up-basic",
+            "biology.cell-senescence-versus-quiescence-with-follow-up.r234-cell-follow-up-transfer"
+          ]
         }
       ]
     },
@@ -23324,6 +23339,21 @@
             "biology.ecology-functional-redundancy-and-compensation-limits.q1",
             "biology.ecology-functional-redundancy-and-compensation-limits.q3"
           ]
+        },
+        {
+          "name": "原作者生态研究摘要（Europe PMC公开索引）",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "Ecology 草地植物功能群研究 · 作者摘要 · 根据多指标比较辨认草地功能补偿",
+          "location": "同一 DOI 作者摘要（Europe PMC 与公开原节逐字核对）。同一 DOI 的作者摘要比较仍有一种优势功能群和两种均缺的记录，说明补偿有条件。草地示例表为虚构数据。",
+          "reference": "https://openalex.org/works/W2363321137",
+          "reader": "https://openalex.org/works/W2363321137",
+          "diagnostic_questions": [
+            "biology.ecology-functional-redundancy-and-compensation-limits.r234-functional-compensation-basic",
+            "biology.ecology-functional-redundancy-and-compensation-limits.r234-functional-compensation-transfer"
+          ]
         }
       ]
     },
@@ -25565,6 +25595,21 @@
             "biology.biotech-product-concentration-total-output-and-scale-reporting.q1",
             "biology.biotech-product-concentration-total-output-and-scale-reporting.maple-solids-transfer"
           ]
+        },
+        {
+          "name": "OpenStax 化学配套读本",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "3.4 Other Units for Solution Concentrations · 把饮料记录的单位量、总量和每小时量分开",
+          "location": "印刷第162页（PDF文件第172页）。OpenStax 纸本对应原节解释质量与体积的比值。两道题用虚构饮料标签和已完成的活动报表换算总量、时段平均量。",
+          "reference": "https://moodle.cooper.edu/pluginfile.php/72435/mod_resource/content/15/Chemistry2e-OpenStax-reduced-size.pdf#page=172",
+          "reader": "https://moodle.cooper.edu/pluginfile.php/72435/mod_resource/content/15/Chemistry2e-OpenStax-reduced-size.pdf",
+          "diagnostic_questions": [
+            "biology.biotech-product-concentration-total-output-and-scale-reporting.r234-label-denominators-basic",
+            "biology.biotech-product-concentration-total-output-and-scale-reporting.r234-label-denominators-transfer"
+          ]
         }
       ]
     },
@@ -27461,6 +27506,21 @@
           "diagnostic_questions": [
             "biology.biotech-food-safety-case-specific-comparator-and-endpoints.r231-apple-record-basic",
             "biology.biotech-food-safety-case-specific-comparator-and-endpoints.r231-apple-record-transfer"
+          ]
+        },
+        {
+          "name": "人教版（高中选修跨册阅读）",
+          "volume": "必修2 遗传与进化",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修阅读 · 现实生活应用",
+          "chapter": "社会热点中的生物学问题 · 分析相关性 · 按比较对象与实际记录限定结论",
+          "location": "印刷第84页（国家平台第93图）。第84页思维训练设置两组和明确的调查变量，要求区分数据显示的关联与进一步推断。题中的食品对照资料为单独编制的纸面迁移情境。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/93.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.biotech-food-safety-case-specific-comparator-and-endpoints.r234-comparison-scope-basic",
+            "biology.biotech-food-safety-case-specific-comparator-and-endpoints.r234-comparison-scope-transfer"
           ]
         }
       ]
@@ -44317,6 +44377,36 @@
       "unlocks": "biology.biotech-food-safety-case-specific-comparator-and-endpoints",
       "strength": "helpful",
       "reason": "由批次标签定位具体产品，再检查公开苹果材料的观察终点能否支撑相应结论。"
+    },
+    {
+      "prerequisite": "biology.food-label-nutrient-per-portion",
+      "unlocks": "biology.biotech-product-concentration-total-output-and-scale-reporting",
+      "strength": "helpful",
+      "reason": "先按标签单位核对每份含量，再把同一单位体积值换到整瓶，比较整段记录的平均量。"
+    },
+    {
+      "prerequisite": "biology.health-risk-population-versus-individual",
+      "unlocks": "biology.biotech-food-safety-case-specific-comparator-and-endpoints",
+      "strength": "helpful",
+      "reason": "从分组比例读清对象和分母，再把食品记录的比较结论限定在实际批次、条件以及所测指标。"
+    },
+    {
+      "prerequisite": "biology.ecology-functional-redundancy-and-compensation-limits",
+      "unlocks": "biology.distinguish-restoration-work-area-from-same-scope-recovery",
+      "strength": "helpful",
+      "reason": "先逐个核对保留功能群是否在各指标上都接近参照，再用相同观测范围与指标检查修复后记录。"
+    },
+    {
+      "prerequisite": "biology.ecology-functional-redundancy-and-compensation-limits",
+      "unlocks": "biology.compare-grazing-output-with-next-season-forage-recovery",
+      "strength": "helpful",
+      "reason": "复核草地不同功能可能有不同程度补偿，再分开看当期产出与下一季植被指标。"
+    },
+    {
+      "prerequisite": "biology.ecology-functional-redundancy-and-compensation-limits",
+      "unlocks": "geography.dryland-restoration-cover-productivity-soil-and-biodiversity",
+      "strength": "helpful",
+      "reason": "先把保留功能群后各项指标的表现分开，再用同一地区的植被、生产力与土壤记录判断恢复范围。"
     }
   ],
   "questions": [
@@ -92870,6 +92960,142 @@
       "correct": 2,
       "hint": "题目同时给了材料来源和陈列记录，有没有给出观察到的变化？",
       "feedback": "相同的材料可以处在不同的接触情景。后续的实际变化须对照对应展厅的记录。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "biology.cell-senescence-versus-quiescence-with-follow-up.r234-cell-follow-up-basic",
+      "topic": "biology.cell-senescence-versus-quiescence-with-follow-up",
+      "type": "choice",
+      "prompt": "记录甲在第一次观察时存活且未分裂，较晚一次可见它恢复分裂。记录乙只检查了一次，存活但未分裂。哪项有证据支持？",
+      "options": [
+        "甲可支持可逆静止，乙需要后续记录",
+        "两组第一次都未分裂，因此都已衰老",
+        "乙没分裂，说明乙已经死亡",
+        "甲后来分裂，第一次一定也在分裂"
+      ],
+      "correct": 0,
+      "hint": "分别比较存活、早期状态和后来是否改变。",
+      "feedback": "甲后来恢复分裂，支持先前处于可逆静止。乙只有一次观察，持续状态仍待判定。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "biology.cell-senescence-versus-quiescence-with-follow-up.r234-cell-follow-up-transfer",
+      "topic": "biology.cell-senescence-versus-quiescence-with-follow-up",
+      "type": "choice",
+      "prompt": "两份虚构随访卡都记录“到第3个观察时点仍未分裂”。甲在三次均确认存活，乙只有开头一次存活记录；两份均没有更晚的记录。应怎样比较？",
+      "options": [
+        "两份都已证明细胞永久失去分裂能力",
+        "乙末次记录已经证明死亡",
+        "甲较能支持观察窗内持续未分裂，乙还欠缺末次存活信息",
+        "甲末次仍存活，已证明它下一次一定会分裂"
+      ],
+      "correct": 2,
+      "hint": "把随访期间的发现与对今后状态的推断分开。",
+      "feedback": "甲较完整地支持“在该观察窗内仍存活且未分裂”。乙需要补末次存活记录，两份都不能回答更长时间后的状态。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "biology.biotech-product-concentration-total-output-and-scale-reporting.r234-label-denominators-basic",
+      "topic": "biology.biotech-product-concentration-total-output-and-scale-reporting",
+      "type": "choice",
+      "prompt": "学校展板录入两桶饮料标签。甲每100毫升含成分 M 4克，甲有200毫升；乙每100毫升含 M 3克，乙有400毫升。哪项正确？",
+      "options": [
+        "甲的 M 总量较大，因为4大于3",
+        "甲的单位体积含量较高，乙的 M 总量较大",
+        "甲乙 M 总量相等",
+        "乙单位体积含量最高，因为400大于200"
+      ],
+      "correct": 1,
+      "hint": "单位体积的含量要与实际有多少个100毫升对应。",
+      "feedback": "甲的总量是8克，乙是12克。甲单位体积含量较高，乙的总量较高。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "biology.biotech-product-concentration-total-output-and-scale-reporting.r234-label-denominators-transfer",
+      "topic": "biology.biotech-product-concentration-total-output-and-scale-reporting",
+      "type": "choice",
+      "prompt": "饮料展板的两份已完成记录用相同单位。上午共记入成分 N 240克，覆盖4小时；下午共记入 N 180克，覆盖2小时。哪行说明正确？",
+      "options": [
+        "上午总量和每小时平均量都高",
+        "下午总量和每小时平均量都高",
+        "两段每小时平均量相等",
+        "上午总量较大，下午每小时平均量较大"
+      ],
+      "correct": 3,
+      "hint": "先看总量，再用总量除以各自记录了多少小时。",
+      "feedback": "上午平均每小时60克，下午90克。按总量和按同一小时比较时，排序不同。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "biology.biotech-food-safety-case-specific-comparator-and-endpoints.r234-comparison-scope-basic",
+      "topic": "biology.biotech-food-safety-case-specific-comparator-and-endpoints",
+      "type": "choice",
+      "prompt": "原页的两组调查按不同对象分别记录同一项现象的比例。读这种表时，哪种报告保留了原有口径及证据范围？",
+      "options": [
+        "把两组分母相加，给其中一组计算比例",
+        "两组比例不同，所以只须写一个确定的原因",
+        "注明每组对象与分母，说明本表比较的是所记录现象的比例",
+        "用未记录的第二个指标替代原来的栏目"
+      ],
+      "correct": 2,
+      "hint": "核对每个比例来自哪组，以及表中实际记录了什么。",
+      "feedback": "只有对应的组别和分母才能说明所记录现象的比较。其他指标或原因需要另外的证据。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "biology.biotech-food-safety-case-specific-comparator-and-endpoints.r234-comparison-scope-transfer",
+      "topic": "biology.biotech-food-safety-case-specific-comparator-and-endpoints",
+      "type": "choice",
+      "prompt": "学校食品资料卡比较同一种苹果的甲乙两批。两批的摆放时间和光线记录一致，表中只统计变色比例。现有记录支持哪句展板说明？",
+      "options": [
+        "本次资料可比较甲乙两批在给定条件下的变色比例",
+        "甲乙两批在所有情况下的成分都相同",
+        "能用变色比例代替对其他性质的观察",
+        "同一张表足以给所有同类苹果写同样结论"
+      ],
+      "correct": 0,
+      "hint": "把苹果批次、观察条件和记录指标分别读出来。",
+      "feedback": "这张表只给出两批苹果在所记录条件下的变色资料。需要其他证据才能比较别的性质。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "biology.ecology-functional-redundancy-and-compensation-limits.r234-functional-compensation-basic",
+      "topic": "biology.ecology-functional-redundancy-and-compensation-limits",
+      "type": "choice",
+      "prompt": "课堂草地卡显示，甲有 A、B 两组，观察数值为100；乙只有 A，数值95；丙两组均缺，数值51。观察指标与时间窗相同。哪个解释最贴合这项数据？",
+      "options": [
+        "仅凭乙还留一种，就可预测任何场地都保持原水平",
+        "在本例的这项指标上，仍有 A 的地块较接近甲地块",
+        "A 和 B 名称不同，所以它们对同一指标不能有重叠贡献",
+        "丙的数值降低足以判断所有其他功能都降低一半"
+      ],
+      "correct": 1,
+      "hint": "比较乙和丙分别离甲有多远，限定为实际给出的指标。",
+      "feedback": "乙与甲差5，丙与甲差49。这与 A 仍有贡献相符，结论限于给定指标和观察条件。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "biology.ecology-functional-redundancy-and-compensation-limits.r234-functional-compensation-transfer",
+      "topic": "biology.ecology-functional-redundancy-and-compensation-limits",
+      "type": "choice",
+      "prompt": "另一份虚构资料记录两项功能，相对完整草地均以100为参照。仍有 A 的地块，覆盖指标是94，枯叶积累指标是55。哪种结论合适？",
+      "options": [
+        "覆盖接近参照，足以把两项功能都标成完全恢复",
+        "把两项取平均即可省略各自表现",
+        "枯叶积累指标偏离参照，说明覆盖一项也一定偏离同样幅度",
+        "只在覆盖指标看到接近参照的表现，另一项需单独判断"
+      ],
+      "correct": 3,
+      "hint": "两个指标分别与自己的参照比较。",
+      "feedback": "覆盖较接近100，枯叶积累差得更多。一个指标的补偿不能代表所有功能。",
       "textbook_only": true,
       "transfer": true
     }
