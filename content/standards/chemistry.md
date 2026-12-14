@@ -77,6 +77,8 @@
 
 高中修订版原书108个PDF文件页，文件页比印刷页大3。已逐项核对 220 个条目，其中 219 项有书面题证。发展中的化学科学系列第4项学业要求关注学生的兴趣和志向，记入自主选题与后续学习观察。 [修订版原书](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf) · [学校发布页](https://www.scmlzx.net/news/202511/497838942620618752.html)
 
+鲁科版选择性必修3第二章第三节配有12组纸面原页选练，覆盖羰基邻接、糖类证据和核苷酸组分示意。 [按原页选练](../textbooks/chemistry-senior-luke-selective-three-carbonyl-sugars-and-model-evidence.md)
+
 | 课标部分 | 条目数 |
 | --- | ---: |
 | 学科核心素养内涵 | 5 |

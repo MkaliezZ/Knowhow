@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 11,955 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 12,000 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、化学增加 69 个选练入口。英语按字母顺序查词，再从常用表达中选择适合对话场景的说法。数学跟着缆车走过三段路，判断哪次转向让路线离开了原来的平面。语文读《肥皂泡》时分别记录形状和光色，再选一处细节写身边的人。化学比较两个糖环结构图，判断翻转画面后哪些相对位置保持不变。新增 45 个知识点、120 道诊断题和 67 条图谱关系，其中 22 条跨学科。 [接力版英语五上词汇与重要表达](../../content/textbooks/english-primary-jieli-grade5-upper-appendices.md) · [沪教版数学选择性必修第一册空间向量](../../content/textbooks/math-senior-shanghai-selective-one-space-vectors.md) · [五四学制语文三下童年与人物描写](../../content/textbooks/chinese-primary-pep-54-three-lower-childhood-and-portraits.md) · [鲁科版化学选择性必修第三册羰基与糖类](../../content/textbooks/chemistry-senior-luke-selective-three-carbonyl-sugars-and-model-evidence.md)
 
 语文跨科选练新增 8 条跨学科先修关系。能直接连接其他学科的语文知识点从 773 增至 781，语文在库点共 1,371 个。王葆在讲自己的经历，奶奶的故事又从哪一句开始？试着分角色排一遍，在讲述人和场景变化的地方作记号。 [语文跨科练习](../../content/standards/chinese.md#从演剧、观察和访谈读懂故事)
 
