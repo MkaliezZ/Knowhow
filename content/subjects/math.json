@@ -97805,6 +97805,21 @@
             "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input.shs-sel1-circle-p42-basic",
             "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input.shs-sel1-circle-p42-transfer"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 圆锥曲线复习",
+          "chapter": "内容提要 · 第89页 · 由两圆方程判断内切、外切与重合",
+          "location": "印刷第 89 页（国家平台第 96 图）。先求圆心距，再和半径的和、差的绝对值比较。圆心相同且半径相等时两圆重合。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/96.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input.shs-sel1-conics-review-p89-basic",
+            "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input.shs-sel1-conics-review-p89-transfer"
+          ]
         }
       ]
     },
@@ -139138,6 +139153,21 @@
             "math.describe-points-equidistant-from-both-axes-with-both-diagonals.shs-one-sets-p22-basic",
             "math.describe-points-equidistant-from-both-axes-with-both-diagonals.shs-one-sets-p22-transfer"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 圆锥曲线复习",
+          "chapter": "复习题 A组 · 第90页 · 检查到两轴等距的轨迹有没有漏掉一支",
+          "location": "印刷第 90 页（国家平台第 97 图）。点到两坐标轴的距离是两个坐标的绝对值。解等距条件时要保留同号和异号的情形。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/97.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.describe-points-equidistant-from-both-axes-with-both-diagonals.shs-sel1-conics-review-p90-basic",
+            "math.describe-points-equidistant-from-both-axes-with-both-diagonals.shs-sel1-conics-review-p90-transfer"
+          ]
         }
       ]
     },
@@ -148797,6 +148827,96 @@
           "diagnostic_questions": [
             "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius.shs-sel1-loci-p88-basic",
             "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius.shs-sel1-loci-p88-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.conic-test-common-foci-by-axis-and-squared-focal-distance",
+      "title": "用焦轴和半焦距的平方判断椭圆与双曲线是否共焦点",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 圆锥曲线复习",
+      "section": "复习题 A组",
+      "goal": "能用焦轴和半焦距的平方判断椭圆与双曲线是否共焦点，并用题中条件说明理由。",
+      "explanation": "中心相同的标准椭圆和双曲线要有同一对焦点，焦轴方向和半焦距都要相同。椭圆用半轴平方差，双曲线用半轴平方和。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 圆锥曲线复习",
+          "chapter": "复习题 A组 · 第91页 · 用焦轴和半焦距的平方判断椭圆与双曲线是否共焦点",
+          "location": "印刷第 91 页（国家平台第 98 图）。中心相同的标准椭圆和双曲线要有同一对焦点，焦轴方向和半焦距都要相同。椭圆用半轴平方差，双曲线用半轴平方和。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/98.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.conic-test-common-foci-by-axis-and-squared-focal-distance.shs-sel1-conics-review-p91-basic",
+            "math.conic-test-common-foci-by-axis-and-squared-focal-distance.shs-sel1-conics-review-p91-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.clip-the-time-inside-a-moving-disk-to-the-observation-period",
+      "title": "把移动圆盘覆盖定点的时段限制在观测窗口内",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 圆锥曲线复习",
+      "section": "复习题 B组",
+      "goal": "能把移动圆盘覆盖定点的时段限制在观测窗口内，并用题中条件说明理由。",
+      "explanation": "将圆心的位置代入距离不等式，求出定点在圆盘内或边界上的时段，再与实际观测时段取交集。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 圆锥曲线复习",
+          "chapter": "复习题 B组 · 第92页 · 把移动圆盘覆盖定点的时段限制在观测窗口内",
+          "location": "印刷第 92 页（国家平台第 99 图）。将圆心的位置代入距离不等式，求出定点在圆盘内或边界上的时段，再与实际观测时段取交集。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/99.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.clip-the-time-inside-a-moving-disk-to-the-observation-period.shs-sel1-conics-review-p92-basic",
+            "math.clip-the-time-inside-a-moving-disk-to-the-observation-period.shs-sel1-conics-review-p92-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof",
+      "title": "用距离比核对曲线译名并区分命题记录与证明",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第2章 · 圆锥曲线复习",
+      "section": "课后阅读 · 圆锥曲线简史",
+      "goal": "能用距离比核对曲线译名并区分命题记录与证明，并用题中条件说明理由。",
+      "explanation": "术语改变时，可用相同的几何定义比对曲线。文献记载了命题，仍需检查是否给出了证明，才能判断这份材料能支持什么结论。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第2章 · 圆锥曲线复习",
+          "chapter": "课后阅读 · 圆锥曲线简史 · 第93页 · 用距离比核对曲线译名并区分命题记录与证明",
+          "location": "印刷第 93 页（国家平台第 100 图）。术语改变时，可用相同的几何定义比对曲线。文献记载了命题，仍需检查是否给出了证明，才能判断这份材料能支持什么结论。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/100.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof.shs-sel1-conics-review-p93-basic",
+            "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof.shs-sel1-conics-review-p93-transfer"
           ]
         }
       ]
@@ -188180,6 +188300,36 @@
       "unlocks": "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius",
       "strength": "helpful",
       "reason": "联立得到代数根后要代回两个原式。把余弦作为未知量时，还要检查根是否在负一和一之间。"
+    },
+    {
+      "prerequisite": "math.conic-derive-the-hyperbola-standard-equation-from-a-signed-focal-difference-and-explain-its-positive-denominator",
+      "unlocks": "math.conic-test-common-foci-by-axis-and-squared-focal-distance",
+      "strength": "helpful",
+      "reason": "双曲线的半焦距平方等于两项分母之和。再和椭圆的半轴平方差比较，并标出焦轴，才能判断两者有没有相同的焦点。"
+    },
+    {
+      "prerequisite": "math.analytic-substitute-a-line-parameter-into-a-circle-and-match-distinct-roots-to-geometric-points",
+      "unlocks": "math.clip-the-time-inside-a-moving-disk-to-the-observation-period",
+      "strength": "helpful",
+      "reason": "先解直线轨迹与圆周的交点，找到进出边界的两个时刻，再把圆内的时间区间与实际观测时段取交集。"
+    },
+    {
+      "prerequisite": "physics.identify-uniform-straight-line-motion-by-equal-distance-in-equal-time-and-constant-direction",
+      "unlocks": "math.clip-the-time-inside-a-moving-disk-to-the-observation-period",
+      "strength": "helpful",
+      "reason": "固定方向上每秒的位移相同，圆心坐标才可以写成时间的一次式。用它求出两个边界时刻后，还要对照计时起点和终点。"
+    },
+    {
+      "prerequisite": "math.conic-classify-a-focus-directrix-locus-by-its-positive-distance-ratio-and-handle-the-unit-boundary",
+      "unlocks": "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof",
+      "strength": "helpful",
+      "reason": "旧文献里的曲线名称可能不同。先用定点和定直线的距离比核对曲线类型，才能比较两段话是否在讨论同一命题。"
+    },
+    {
+      "prerequisite": "history.medieval-scientific-texts-field-observation-and-official-compilation",
+      "unlocks": "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof",
+      "strength": "helpful",
+      "reason": "读科技史时先标出材料中记录的结论和用于验证的步骤。用这个方法核对曲线史料，才能区分命题的记载与推导过程。"
     }
   ],
   "questions": [
@@ -538166,6 +538316,166 @@
       ],
       "correct": 2,
       "feedback": "由（u−1）（u＋3）＝0，舍去小于−1的根。u＝1 时 ρ＝3，代回两式均成立。"
+    },
+    {
+      "id": "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input.shs-sel1-conics-review-p89-basic",
+      "topic": "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input",
+      "transfer": false,
+      "hint": "较小的圆心离原点有多远？",
+      "type": "choice",
+      "prompt": "圆 x²＋y²＝25 与圆 (x−3)²＋y²＝4 有怎样的位置关系？",
+      "options": [
+        "外切",
+        "内切",
+        "相交于两点",
+        "内含且无公共点"
+      ],
+      "correct": 1,
+      "feedback": "圆心距为3，恰好等于5−2，两圆在（5，0）内切。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input.shs-sel1-conics-review-p89-transfer",
+      "topic": "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input",
+      "transfer": true,
+      "hint": "将乙圆的两个一次项分别配方。",
+      "type": "choice",
+      "prompt": "甲圆为 (x−2)²＋(y＋1)²＝4。乙圆写成 x²＋y²−4x＋2y＋1＝0。两圆有几个公共点？",
+      "options": [
+        "0个",
+        "1个",
+        "2个",
+        "无穷多个"
+      ],
+      "correct": 3,
+      "feedback": "移项配方后乙圆也是 (x−2)²＋(y＋1)²＝4。圆心和半径都相同，每个圆周点都是公共点。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.describe-points-equidistant-from-both-axes-with-both-diagonals.shs-sel1-conics-review-p90-basic",
+      "topic": "math.describe-points-equidistant-from-both-axes-with-both-diagonals",
+      "transfer": false,
+      "hint": "两个距离相等时，坐标必须同号吗？",
+      "type": "choice",
+      "prompt": "小彤用 y＝x 表示到两坐标轴等距的所有点。哪个点能说明她漏了解？",
+      "options": [
+        "（2，2）",
+        "（0，0）",
+        "（−3，3）",
+        "（−3，2）"
+      ],
+      "correct": 2,
+      "feedback": "（−3，3）到两轴的距离都是3，却不满足 y＝x。漏掉的是 y＝−x 上除原点外的点。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.describe-points-equidistant-from-both-axes-with-both-diagonals.shs-sel1-conics-review-p90-transfer",
+      "topic": "math.describe-points-equidistant-from-both-axes-with-both-diagonals",
+      "transfer": true,
+      "hint": "先从给定横坐标求点到纵轴的距离。",
+      "type": "choice",
+      "prompt": "在直线 x＝−4 上找所有到两轴等距的点，再把这些点按纵坐标从小到大排列。完整的纵坐标列表是哪一项？",
+      "options": [
+        "−4，4",
+        "−4",
+        "4",
+        "0，4"
+      ],
+      "correct": 0,
+      "feedback": "到纵轴的距离为4，所以纵坐标的绝对值为4，两个纵坐标分别为−4和4。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.conic-test-common-foci-by-axis-and-squared-focal-distance.shs-sel1-conics-review-p91-basic",
+      "topic": "math.conic-test-common-foci-by-axis-and-squared-focal-distance",
+      "transfer": false,
+      "hint": "分别写出两条曲线的半焦距平方。",
+      "type": "number",
+      "prompt": "椭圆 x²/25＋y²/9＝1 与双曲线 x²/7−y²/m＝1 的焦点完全相同。求正数 m。",
+      "value": 9,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "两条曲线都以横轴为焦轴。由25−9＝7＋m 得 m＝9。"
+    },
+    {
+      "id": "math.conic-test-common-foci-by-axis-and-squared-focal-distance.shs-sel1-conics-review-p91-transfer",
+      "topic": "math.conic-test-common-foci-by-axis-and-squared-focal-distance",
+      "transfer": true,
+      "hint": "椭圆看较大的分母，双曲线看正平方项。",
+      "type": "choice",
+      "prompt": "椭圆 x²/5＋y²/18＝1 和双曲线 x²/9−y²/4＝1 的半焦距平方都是13。它们的焦点是否相同？",
+      "options": [
+        "相同，因为半焦距相等",
+        "相同，因为中心相同",
+        "不同，因为双曲线没有焦点",
+        "不同，因为焦轴互相垂直"
+      ],
+      "correct": 3,
+      "feedback": "椭圆焦点在纵轴，双曲线焦点在横轴。它们离原点一样远，却不在同一条轴上。"
+    },
+    {
+      "id": "math.clip-the-time-inside-a-moving-disk-to-the-observation-period.shs-sel1-conics-review-p92-basic",
+      "topic": "math.clip-the-time-inside-a-moving-disk-to-the-observation-period",
+      "transfer": false,
+      "hint": "把圆心到原点的距离平方与25比较。",
+      "type": "choice",
+      "prompt": "动画中的圆形光斑半径为5，圆心在第 t 秒的位置为（2t−10，3），t≥0。光斑何时覆盖原点？边界也算覆盖。",
+      "options": [
+        "第0至第5秒",
+        "第3至第7秒",
+        "第4至第6秒",
+        "仅第5秒"
+      ],
+      "correct": 1,
+      "feedback": "由 (2t−10)²＋9≤25 得 −4≤2t−10≤4，所以3≤t≤7。两端时刻原点都在边界上。"
+    },
+    {
+      "id": "math.clip-the-time-inside-a-moving-disk-to-the-observation-period.shs-sel1-conics-review-p92-transfer",
+      "topic": "math.clip-the-time-inside-a-moving-disk-to-the-observation-period",
+      "transfer": true,
+      "hint": "先求完整覆盖时段，再对照剪辑起止时间。",
+      "type": "choice",
+      "prompt": "一段录像只保留第4秒至第8秒。画面中半径为13的光斑圆心为（3t−18，5），t 按原录像的秒数计。保留片段内原点被覆盖了多长时间？",
+      "options": [
+        "2秒",
+        "6秒",
+        "4秒",
+        "8秒"
+      ],
+      "correct": 2,
+      "feedback": "由 (3t−18)²≤144 得2≤t≤10。剪辑保留的整个时段都在其中，时长为8−4＝4秒。"
+    },
+    {
+      "id": "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof.shs-sel1-conics-review-p93-basic",
+      "topic": "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof",
+      "transfer": false,
+      "hint": "先判断哪个距离比正好等于1。",
+      "type": "choice",
+      "prompt": "旧讲义用甲、乙代称两种曲线。点到定点与到定直线的距离之比分别恒为1和3/2，定点不在直线上。按现代名称，甲和乙依次是什么？",
+      "options": [
+        "抛物线、双曲线",
+        "椭圆、双曲线",
+        "双曲线、抛物线",
+        "抛物线、椭圆"
+      ],
+      "correct": 0,
+      "feedback": "甲的距离比为1，对应抛物线。乙的距离比大于1，对应双曲线。可以用定义核对名称。"
+    },
+    {
+      "id": "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof.shs-sel1-conics-review-p93-transfer",
+      "topic": "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof",
+      "transfer": true,
+      "hint": "把几何分类与展签实际保留的内容分开核查。",
+      "type": "choice",
+      "prompt": "展签甲只记“到定点的距离是到定直线距离的一半”，定点不在该线上。展签乙给出同一条件并附有完整推导。仅据两份展签可以确认什么？",
+      "options": [
+        "甲的作者最早证明了这一命题",
+        "两份展签都给出了证明",
+        "两份展签一定出自同一人",
+        "两者描述的都是椭圆，只有乙展示了推导"
+      ],
+      "correct": 3,
+      "feedback": "距离比为1/2，两者都指椭圆。甲只记条件，乙展示了推导。现有文字不足以判定谁最早证明。"
     }
   ]
 }

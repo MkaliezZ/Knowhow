@@ -172,3 +172,7 @@
 ## 五四学制语文三年级下册第四单元 传统文化与围绕一个意思写
 
 从节日古诗、造纸史、桥和画的原页选细节，练习用一个主要意思组织段落和节日展示。26项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-traditions-and-focused-paragraphs.md)
+
+## 五四学制语文三年级下册第五单元 让想象成为故事
+
+读出故事里特别的变化，再按原有设定续写，试着换视角、安排结尾和根据同伴意见改稿。22项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-imagination-and-story-writing.md)

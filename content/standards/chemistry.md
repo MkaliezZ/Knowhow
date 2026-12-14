@@ -191,3 +191,7 @@ OpenStax《Chemistry 2e》第17.4节例17.8先保持两侧电极相同，给出�
 ## 鲁科版选择性必修3有机化学基础
 
 第一章第1节有10组原页选练，涵盖科学史记录、分类标准、键线式、同系物与母链编号。 [按原页选练](../textbooks/chemistry-senior-luke-selective-three-intro-and-structural-reading.md)
+
+## 鲁科版选择性必修3醇和酚
+
+第二章第2节有10组原页选练，用羟基邻接、位号和同条件物性记录复核分类和证据范围。 [按原页选练](../textbooks/chemistry-senior-luke-selective-three-hydroxyl-classification-and-property-records.md)
