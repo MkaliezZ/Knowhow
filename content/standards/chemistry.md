@@ -1,5 +1,7 @@
 # 化学课程标准、教材和诊断题
 
+鲁科版高中化学选必2第1章新设17组原页选练，覆盖分立谱线、能级与电子排布、周期表分区及性质数据。 [按原页选练](../textbooks/chemistry-senior-luke-selective-two-atomic-evidence.md)
+
 高一化学第三章新增 10 组原页题，练习按物性表判物态、根据材料报告识别证据范围、比较强度和延展性及分清层状材料。 [金属材料原页题](../textbooks/chemistry-senior-pep-required-first.md#金属材料的性质与证据选练)
 
 高二选择性必修 1 新增第一章的 10 组纸面练习，覆盖焓变图、计量基准、误差范围和盖斯路径。 [化学反应的热效应图表选练](../textbooks/chemistry-senior-pep-reaction-principles.md#化学反应的热效应图表选练)

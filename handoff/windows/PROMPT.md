@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 10,265 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 10,310 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+数学、化学、历史增加 56 个选练入口。数学用区间端点核对条件的范围，写反证法的第一步时保留前提、否定结论。化学对照光谱与电子排布资料，区分观测记录和解释模型。历史对照分期图例和实物记录，判断材料能说明什么。新增 45 个知识点、112 道诊断题和 68 条图谱关系，其中 23 条跨学科。 [沪教数学必修第一册集合与逻辑](../../content/textbooks/math-senior-shanghai-required-one-sets-logic.md) · [鲁科版化学选择性必修二原子结构与元素性质](../../content/textbooks/chemistry-senior-luke-selective-two-atomic-evidence.md) · [统编九上历史文明的产生和古代亚非文明](../../content/textbooks/history-junior-nine-upper.md)
 
 英语、数学、语文增加 46 个选练入口。英语结合第七单元的学习情境，读懂具体困难和相应的学习建议。数学检验同色珠子的保证数量，逐行核对两类包装的可行搭配。语文从人物细节还原事情的经过，写信时交代清楚希望收信人回应的问题。新增 39 个知识点、92 道诊断题和 59 条图谱关系，其中 19 条跨学科。 [科普版英语八年级下册学习方法](../../content/textbooks/english-junior-kepu-grade8-lower.md) · [沪教数学四上数学广场与复习](../../content/textbooks/math-primary-shanghai-four-upper-square-review.md) · [统编五四语文五上第六单元](../../content/textbooks/chinese-primary-pep-five-four-grade5-upper-family-communication.md)
 

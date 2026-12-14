@@ -1,8 +1,30 @@
 # 统编九年级上册历史逐页选练
 
-本册登记的 142 个知识点均可从教材原页进入基础题与迁移题。逐课表和补充选练可分别按纸书页定位。学习页依次选择历史、初中、九年级、统编版、九年级上册，再按课或具体页选择。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial)
+本册登记的 157 个知识点均可从教材原页进入基础题与迁移题。逐课表和补充选练可分别按纸书页定位。学习页依次选择历史、初中、九年级、统编版、九年级上册，再按课或具体页选择。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c&contentType=assets_document&subCatalog=tchMaterial)
 
 第 34 页从罗马帝国分裂讲到西罗马灭亡，第 47 页从东罗马继续存在讲起，两处题组分别检验。第 109 页的工业产量和第 112 页的童工劳动条件也使用不同的题组。第 4 页教材提供化石材料，碳十四测年方法属于题中给出的拓展情境。
+
+## 第一单元 文明的产生和古代亚非文明补充选练
+
+单元导入与第 1—4 课新增 15 组原页练习。题目围绕不同精度的时间标注、地图图例、遗存和文书的证据范围展开。新增测年练习定位在印刷第 8 页的考古知识拓展；题面给出用于比较的模拟记录。
+
+| 印刷页 | 教材栏目 | 练习任务 |
+| --- | --- | --- |
+| [第 2 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/7.jpg) | 单元导入 · 年代线 | 在早期文明时间线上保留约数和区分两类纪年 |
+| [第 3 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/8.jpg) | 单元导入 · 亚非文明与时序 | 并列多个文明的时间线时，不用先后直接证明传播 |
+| [第 4 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/9.jpg) | 第1课 从原始社会到奴隶社会 · 露西化石 | 区分化石发现日期、标本年代与骨骼支持的结论 |
+| [第 5 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/10.jpg) | 第1课 从原始社会到奴隶社会 · 农业和畜牧业起源图 | 区分早期农业图的区域底色、物种图标和未展示信息 |
+| [第 6 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/11.jpg) | 第1课 从原始社会到奴隶社会 · 相关史事 | 用可比的成组墓葬记录分析随葬差异 |
+| [第 8 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/13.jpg) | 第1课 从原始社会到奴隶社会 · 考古测年 | 用重叠与分离的有机遗存日期范围判断先后 |
+| [第 9 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/14.jpg) | 第2课 古代两河流域 · 乌尔的社会等级图 | 辨认统治者图像反映的秩序和城市实际缴纳证据 |
+| [第 10 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/15.jpg) | 第2课 古代两河流域 · 古代两河流域文明示意图 | 用图例核对古城位置并限制关于城市密度和往来的推论 |
+| [第 11 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/16.jpg) | 第2课 古代两河流域 · 《汉谟拉比法典》石柱 | 分别使用法典条文和经济记录研究规范与实际发生频率 |
+| [第 12 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/17.jpg) | 第2课 古代两河流域 · 天文知识泥板 | 用连续观察核查古代历表的调整是否对准季节 |
+| [第 14 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/19.jpg) | 第3课 古代埃及 · 古代埃及示意图 | 用古埃及地图两个疆界图层判断地区何时被画入 |
+| [第 15 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/20.jpg) | 第3课 古代埃及 · 金字塔与法老的统治 | 给古埃及展签分别标明陵墓修建年代和称号的时代 |
+| [第 17 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/22.jpg) | 第3课 古代埃及 · 知识拓展：亚历山大城 | 分开核对古代城市的贸易与知识中心功能 |
+| [第 18 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/23.jpg) | 第4课 古代印度 · 印度河流域文明示意图 | 把印度河遗址、古文明区与今天的定位地点分别读图 |
+| [第 21 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61a4f9ac-8bc0-437b-bbc2-f2f86d0ae65c.t/zh-CN/1787023049106/transcode/image/26.jpg) | 第4课 古代印度 · 犍陀罗艺术 | 分别取证艺术风格融合和传播路线 |
 
 ## 第1课 从原始社会到奴隶社会
 
