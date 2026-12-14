@@ -30,6 +30,8 @@
 
 化学必修第二册的 89 个已登记知识点均有本册原页题组。第 74 页比较天然橡胶与合成橡胶。第 115 页的豆制品项目引出成分核算，练习另给湿质量、蛋白质质量分数和投入量。第 127 页可按室温溶解性表的行列及图例查证结论。 [本册逐页选练](../textbooks/chemistry-senior-pep-required-second.md)
 
+鲁科版高中化学选择性必修2章末与附录有8组原页选练，覆盖晶体概念图、近邻计数、键长及键能表和术语核对。 [按原页选练](../textbooks/chemistry-senior-luke-selective-two-review-and-reference-tables.md)
+
 《有机化学基础》的 77 个在库知识点已配齐本册原页题组。第 141 页沿高分子主链的来源辨别再生纤维与合成纤维。第 147 页按每克干料计算吸水量，并检查凝胶吸水后为何仍保持整体。 [逐页选练](../textbooks/chemistry-senior-pep-organic-chemistry.md)
 
 必修第一册化学的 82 个在库知识点已配齐本册原页题组。第 80 页将合金牌号的成分要求逐项与样品检测区间比较。第 127 页由本册图例区分“难”与“—”，再判断现有资料能否确认沉淀组成。 [必修第一册化学逐页选练](../textbooks/chemistry-senior-pep-required-first.md)

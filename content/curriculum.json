@@ -3138,6 +3138,21 @@
             "geography.weather-climate.q1",
             "geography.weather-climate.q2"
           ]
+        },
+        {
+          "name": "湘教版（2022年课标修订）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第五章 世界的气候",
+          "chapter": "章首 · 世界的气候 · 第81页 · 用章首一次云景说明天气现象和气候证据的范围",
+          "location": "印刷第 81 页（国家平台第 89 图）。原图未印页码。前一图显示印刷第80页，下一图显示第82页，目录列第一节自第82页起。这是无页码的第五章章首。第五章章首并列风霜雨雪和更长期的气候变化，题图只标云南丽江的一次云景。要讨论多年特征，需要多时段资料。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d12dd595-2e94-4f79-a0f3-443bef0285fc.t/zh-CN/1787023050172/transcode/image/89.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d12dd595-2e94-4f79-a0f3-443bef0285fc&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "geography.weather-climate.r277-p81-basic",
+            "geography.weather-climate.r277-p81-transfer"
+          ]
         }
       ]
     },
@@ -7312,6 +7327,40 @@
       "hint": "先用材料上限排除无法完成的方案，再比较其余未选方案。",
       "feedback": "模型超过上限，插画展已经选定。未选的两种可行方案里，导览图的评价高于宣传卡。",
       "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "geography.weather-climate.r277-p81-basic",
+      "topic": "geography.weather-climate",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "第五章章首用云南丽江一幅云景引出世界气候。哪份图注的结论与证据范围相称？",
+      "options": [
+        "这一幅足以决定当地全年降水量",
+        "这能展示拍照时当地的云景，多年特征还要比较其他记录",
+        "一次云层表明当地每一天同样阴沉",
+        "云形足以说明全世界当日都下雨"
+      ],
+      "correct": 1,
+      "hint": "照片上有确定地点，却没有一连串日期。",
+      "feedback": "这能展示拍照时当地的云景，多年特征还要比较其他记录。照片上有确定地点，却没有一连串日期。",
+      "textbook_only": true
+    },
+    {
+      "id": "geography.weather-climate.r277-p81-transfer",
+      "topic": "geography.weather-climate",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "虚构校刊有一张冬季午后天空的照片，想讨论本地冬季通常的云量。哪项补充资料合适？",
+      "options": [
+        "同一天这张照片的四次放大图",
+        "四个地区在不同时段的封面图片",
+        "当地多个冬季按同一口径留下的云量记录",
+        "另一地区一张夏日天空照片"
+      ],
+      "correct": 2,
+      "hint": "要在同一地点、相近季节积累能相互比较的多次记录。",
+      "feedback": "当地多个冬季按同一口径留下的云量记录。要在同一地点、相近季节积累能相互比较的多次记录。",
       "textbook_only": true
     }
   ]
