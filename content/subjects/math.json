@@ -96447,6 +96447,21 @@
             "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.q1",
             "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.q3"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 两条直线的位置关系",
+          "chapter": "1.3 两条直线的位置关系 · 第17页 · 对齐一般式系数后判定两直线的位置关系",
+          "location": "印刷第 17 页（国家平台第 24 图）。同时检查一次项和常数项。若一次项系数能同步化为相同的数，再看常数项能否一同对齐。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/24.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.shs-sel1-position-p17-basic",
+            "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.shs-sel1-position-p17-transfer"
+          ]
         }
       ]
     },
@@ -96486,6 +96501,21 @@
           "diagnostic_questions": [
             "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.q1",
             "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.q3"
+          ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 两条直线的位置关系",
+          "chapter": "1.3 两条直线的位置关系 · 第20页 · 用原直线法向量确定过指定点的垂线",
+          "location": "印刷第 20 页（国家平台第 27 图）。所求直线既要通过给定点，又要与原直线垂直。可把原直线的法向量作为所求直线的方向向量。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/27.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.shs-sel1-position-p20-basic",
+            "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.shs-sel1-position-p20-transfer"
           ]
         }
       ]
@@ -96606,6 +96636,21 @@
           "diagnostic_questions": [
             "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.q1",
             "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.q3"
+          ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 两条直线的位置关系",
+          "chapter": "1.3 两条直线的位置关系 · 第18页 · 单独检查消元系数为零时的公共点个数",
+          "location": "印刷第 18 页（国家平台第 25 图）。含参数的方程组消元后，先区分系数是否为零。若为零，继续分辨等式恒成立或不成立。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/25.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.shs-sel1-position-p18-basic",
+            "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.shs-sel1-position-p18-transfer"
           ]
         }
       ]
@@ -147015,6 +147060,186 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.interpret-the-number-of-common-points-for-two-position-lines",
+      "title": "根据公共点个数判断两条位置图线描述的相遇情况",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 两条直线的位置关系",
+      "section": "1.3 两条直线的位置关系",
+      "goal": "能根据公共点个数判断两条位置图线描述的相遇情况，并用题中条件说明理由。",
+      "explanation": "同一平面中两条直线的公共点数可以是零、一个或无穷多个。应用到位置图时，还要确认交点在记录的时间范围内。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 两条直线的位置关系",
+          "chapter": "1.3 两条直线的位置关系 · 第16页 · 根据公共点个数判断两条位置图线描述的相遇情况",
+          "location": "印刷第 16 页（国家平台第 23 图）。同一平面中两条直线的公共点数可以是零、一个或无穷多个。应用到位置图时，还要确认交点在记录的时间范围内。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/23.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.interpret-the-number-of-common-points-for-two-position-lines.shs-sel1-position-p16-basic",
+            "math.interpret-the-number-of-common-points-for-two-position-lines.shs-sel1-position-p16-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal",
+      "title": "用两个法向量的数量积求垂直条件中的未知系数",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 两条直线的位置关系",
+      "section": "1.3 两条直线的位置关系",
+      "goal": "能用两个法向量的数量积求垂直条件中的未知系数，并用题中条件说明理由。",
+      "explanation": "两条直线垂直时，它们的法向量也相互垂直。求系数后，还要确认两个向量都非零。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 两条直线的位置关系",
+          "chapter": "1.3 两条直线的位置关系 · 第19页 · 用两个法向量的数量积求垂直条件中的未知系数",
+          "location": "印刷第 19 页（国家平台第 26 图）。两条直线垂直时，它们的法向量也相互垂直。求系数后，还要确认两个向量都非零。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/26.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal.shs-sel1-position-p19-basic",
+            "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal.shs-sel1-position-p19-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines",
+      "title": "取两个平面法向量数量积的绝对值求直线夹角余弦",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 两条直线的位置关系",
+      "section": "1.3 两条直线的位置关系",
+      "goal": "能取两个平面法向量数量积的绝对值求直线夹角余弦，并用题中条件说明理由。",
+      "explanation": "选取相反的法向量会改变数量积的符号。求两条直线较小的夹角时，对数量积取绝对值，再除以两个法向量长度的乘积。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 两条直线的位置关系",
+          "chapter": "1.3 两条直线的位置关系 · 第21页 · 取两个平面法向量数量积的绝对值求直线夹角余弦",
+          "location": "印刷第 21 页（国家平台第 28 图）。选取相反的法向量会改变数量积的符号。求两条直线较小的夹角时，对数量积取绝对值，再除以两个法向量长度的乘积。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/28.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines.shs-sel1-position-p21-basic",
+            "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines.shs-sel1-position-p21-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical",
+      "title": "找全过定点且与已知直线成指定夹角的两条直线",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 两条直线的位置关系",
+      "section": "1.3 两条直线的位置关系",
+      "goal": "能找全过定点且与已知直线成指定夹角的两条直线，并用题中条件说明理由。",
+      "explanation": "满足夹角条件的直线可以分布在已知方向的两侧。单独用斜率表示时，必须检查有没有竖直的解。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 两条直线的位置关系",
+          "chapter": "1.3 两条直线的位置关系 · 第22页 · 找全过定点且与已知直线成指定夹角的两条直线",
+          "location": "印刷第 22 页（国家平台第 29 图）。满足夹角条件的直线可以分布在已知方向的两侧。单独用斜率表示时，必须检查有没有竖直的解。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/29.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical.shs-sel1-position-p22-basic",
+            "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical.shs-sel1-position-p22-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.test-concurrence-by-substituting-an-intersection-into-a-third-line",
+      "title": "由两线交点确定第三条直线经过同一点的条件",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 两条直线的位置关系",
+      "section": "1.3 两条直线的位置关系",
+      "goal": "能由两线交点确定第三条直线经过同一点的条件，并用题中条件说明理由。",
+      "explanation": "先确认前两条直线有唯一交点，解出交点坐标，再代入第三个方程。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 两条直线的位置关系",
+          "chapter": "1.3 两条直线的位置关系 · 第23页 · 由两线交点确定第三条直线经过同一点的条件",
+          "location": "印刷第 23 页（国家平台第 30 图）。先确认前两条直线有唯一交点，解出交点坐标，再代入第三个方程。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/30.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.test-concurrence-by-substituting-an-intersection-into-a-third-line.shs-sel1-position-p23-basic",
+            "math.test-concurrence-by-substituting-an-intersection-into-a-third-line.shs-sel1-position-p23-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path",
+      "title": "将平面镜光路展开为直线并求反射点",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 两条直线的位置关系",
+      "section": "1.3 两条直线的位置关系",
+      "goal": "能将平面镜光路展开为直线并求反射点，并用题中条件说明理由。",
+      "explanation": "把光源关于镜面所在直线作对称，连接虚像与目标点。与镜面的交点是候选反射点，再检查它是否在实际镜段上。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 两条直线的位置关系",
+          "chapter": "1.3 两条直线的位置关系 · 第24页 · 将平面镜光路展开为直线并求反射点",
+          "location": "印刷第 24 页（国家平台第 31 图）。把光源关于镜面所在直线作对称，连接虚像与目标点。与镜面的交点是候选反射点，再检查它是否在实际镜段上。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/31.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path.shs-sel1-position-p24-basic",
+            "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path.shs-sel1-position-p24-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -186029,6 +186254,60 @@
       "unlocks": "math.convert-a-planar-direction-vector-to-a-normal-for-a-line-through-a-point",
       "strength": "helpful",
       "reason": "入射图中的法线垂直于界面。用界面的方向向量构造垂直方向，再以入射点定位界面，就能检验所列方程的位置和方向。"
+    },
+    {
+      "prerequisite": "math.system-common-solution-verify-every-row",
+      "unlocks": "math.interpret-the-number-of-common-points-for-two-position-lines",
+      "strength": "helpful",
+      "reason": "把两个式子里的时间和位置配成同一对数，逐式代入检验，再判断共同解有几个、是否落在规定时段内。"
+    },
+    {
+      "prerequisite": "physics.position-graph-slope",
+      "unlocks": "math.interpret-the-number-of-common-points-for-two-position-lines",
+      "strength": "helpful",
+      "reason": "读位置图时把横坐标看成时间，纵坐标看成位置。只有在共同记录时段内出现交点，才能说明同一直线上的两个物体在该时刻相遇。"
+    },
+    {
+      "prerequisite": "math.dot-product-orthogonality",
+      "unlocks": "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal",
+      "strength": "helpful",
+      "reason": "两个非零向量垂直时数量积为零。用两条直线的系数作法向量，解出满足垂直条件的参数后还需排除零向量。"
+    },
+    {
+      "prerequisite": "math.vector-recover-vector-angle-from-normalized-dot-product",
+      "unlocks": "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines",
+      "strength": "helpful",
+      "reason": "先用数量积和模长计算向量夹角的余弦。法向量反向时，直线位置不变，取余弦的绝对值即可得到直线的较小夹角余弦。"
+    },
+    {
+      "prerequisite": "math.analytic-read-inclination-as-a-half-turn-and-connect-it-to-the-sign-of-slope",
+      "unlocks": "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical",
+      "strength": "helpful",
+      "reason": "用半周内的方向表示直线，在给定方向两侧分别转过指定角度，并检查有没有斜率不存在的竖直方向。"
+    },
+    {
+      "prerequisite": "math.analytic-solve-two-general-line-equations-for-their-common-point-and-verify-both-constraints",
+      "unlocks": "math.test-concurrence-by-substituting-an-intersection-into-a-third-line",
+      "strength": "helpful",
+      "reason": "求出前两条直线的唯一交点后，在第三个方程中检验同一对坐标，才能保证三条直线确实交于同一点。"
+    },
+    {
+      "prerequisite": "physics.plot-paired-velocity-and-time-readings-without-confusing-the-graph-with-the-route",
+      "unlocks": "math.test-concurrence-by-substituting-an-intersection-into-a-third-line",
+      "strength": "helpful",
+      "reason": "在运动图上，交点的两个坐标代表同一时刻及该时刻的物理量。核对三条位置图线时，既要对齐时刻，也要核对各自的位置。"
+    },
+    {
+      "prerequisite": "math.analytic-derive-a-two-point-equation-by-cross-multiplying-direction-proportionality",
+      "unlocks": "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path",
+      "strength": "helpful",
+      "reason": "用对称点和目标点的坐标确定直线，求它与镜面所在直线的交点，再看交点是否落在实际镜段内。"
+    },
+    {
+      "prerequisite": "physics.validate-same-trial-reflection-angle-pairs-with-a-declared-tolerance",
+      "unlocks": "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path",
+      "strength": "helpful",
+      "reason": "先核对入射角和反射角相等，再把入射段关于镜面作对称。对称后的入射段与反射段能连成直线，便可用坐标确定反射点。"
     }
   ],
   "questions": [
@@ -533873,6 +534152,280 @@
       ],
       "correct": 1,
       "feedback": "（1，−3）与（3，1）垂直。把已知点代入 x−3y，得1＋6＝7。"
+    },
+    {
+      "id": "math.interpret-the-number-of-common-points-for-two-position-lines.shs-sel1-position-p16-basic",
+      "topic": "math.interpret-the-number-of-common-points-for-two-position-lines",
+      "transfer": false,
+      "hint": "两个不同点能确定几条直线？",
+      "type": "choice",
+      "prompt": "两条直线都经过（0，2）和（3，5）。它们一共有多少个公共点？",
+      "options": [
+        "没有",
+        "只有一个",
+        "恰好两个",
+        "无穷多个"
+      ],
+      "correct": 3,
+      "feedback": "两个不同点确定唯一的直线。这两条直线重合，每个点都是公共点。"
+    },
+    {
+      "id": "math.interpret-the-number-of-common-points-for-two-position-lines.shs-sel1-position-p16-transfer",
+      "topic": "math.interpret-the-number-of-common-points-for-two-position-lines",
+      "transfer": true,
+      "hint": "先解相等条件，再看时间范围。",
+      "type": "choice",
+      "prompt": "两个物体在同一直线上运动，在0至4秒内的位置分别为 s＝2t 和 s＝t＋6，单位是米。关于这段记录，哪一项正确？",
+      "options": [
+        "第2秒末相遇",
+        "记录内未相遇，延长的图线在第6秒末相交",
+        "第4秒末相遇",
+        "两条位置图线平行"
+      ],
+      "correct": 1,
+      "feedback": "令2t＝t＋6得到 t＝6。交点落在记录之外，不能据此断言实际运动在第6秒相遇。"
+    },
+    {
+      "id": "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.shs-sel1-position-p17-basic",
+      "topic": "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets",
+      "transfer": false,
+      "hint": "将第一个方程两边同时乘2。",
+      "type": "choice",
+      "prompt": "直线 2x−3y＝5 和 4x−6y＝11 的位置关系是什么？",
+      "options": [
+        "平行且不重合",
+        "重合",
+        "垂直",
+        "相交且不垂直"
+      ],
+      "correct": 0,
+      "feedback": "左边都变成4x−6y，右边分别为10和11。没有公共点，两条直线平行。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.shs-sel1-position-p17-transfer",
+      "topic": "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets",
+      "transfer": true,
+      "hint": "把第二式的两边同时除以−3。",
+      "type": "choice",
+      "prompt": "两条线的记录分别为 x＝−2 和 −3x＝6。两式中都没有 y 项，应如何判定？",
+      "options": [
+        "都不能表示直线",
+        "是两条不同的平行线",
+        "是同一条竖直线",
+        "只在横轴上相交"
+      ],
+      "correct": 2,
+      "feedback": "两个方程都化成 x＝−2，纵坐标不受限制，表示同一直线。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.shs-sel1-position-p18-basic",
+      "topic": "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection",
+      "transfer": false,
+      "hint": "消去 y，观察 x 的系数何时为零。",
+      "type": "number",
+      "prompt": "直线 y＝2x＋1 和 y＝mx＋3 平行且不重合时，m 是多少？",
+      "value": 2,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "（2−m）x＝2。取 m＝2 时不可能成立，两线没有公共点。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.shs-sel1-position-p18-transfer",
+      "topic": "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection",
+      "transfer": true,
+      "hint": "把两式相减并提取公因式 x＋1。",
+      "type": "choice",
+      "prompt": "直线 y＝kx＋k 和 y＝3x＋3 的交点情况怎样随 k 改变？",
+      "options": [
+        "任何 k 都只有一个交点",
+        "k＝3 时没有交点，其余只有一个",
+        "k＝3 时重合，其余只交于（−1，0）",
+        "k＝−1 时重合，其余平行"
+      ],
+      "correct": 2,
+      "feedback": "得到（k−3）（x＋1）＝0。若 k＝3，原式相同。否则 x＝−1，代入得 y＝0。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal.shs-sel1-position-p19-basic",
+      "topic": "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal",
+      "transfer": false,
+      "hint": "令（2，3）和（m，−4）的数量积为零。",
+      "type": "number",
+      "prompt": "直线 2x＋3y＝1 和 mx−4y＝7 垂直。求 m。",
+      "value": 6,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "2m−12＝0，解得 m＝6，两个法向量均非零。"
+    },
+    {
+      "id": "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal.shs-sel1-position-p19-transfer",
+      "topic": "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal",
+      "transfer": true,
+      "hint": "把解代回第一个方程。",
+      "type": "choice",
+      "prompt": "要求直线 ax＋2ay＝1 和 x＋y＝0 垂直。有人由 a＋2a＝0 得到 a＝0。应怎样判断？",
+      "options": [
+        "a＝0 符合",
+        "a＝1 符合",
+        "任何非零 a 都符合",
+        "没有符合条件的 a"
+      ],
+      "correct": 3,
+      "feedback": "唯一候选 a＝0 会使方程变成0＝1，无法表示直线，应舍去。"
+    },
+    {
+      "id": "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.shs-sel1-position-p20-basic",
+      "topic": "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction",
+      "transfer": false,
+      "hint": "先找方向向量（2，1），再检查已知点。",
+      "type": "choice",
+      "prompt": "过点（2，3）且与 2x＋y＝5 垂直的直线是哪一条？",
+      "options": [
+        "2x＋y＝7",
+        "x−2y＝−4",
+        "x＋2y＝8",
+        "x−2y＝4"
+      ],
+      "correct": 1,
+      "feedback": "与（2，1）垂直的向量可取（1，−2）。代入（2，3），得到 x−2y＝−4。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.shs-sel1-position-p20-transfer",
+      "topic": "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction",
+      "transfer": true,
+      "hint": "原直线是竖直线。",
+      "type": "choice",
+      "prompt": "经过（4，−3）且垂直于 x＝7 的直线是什么？",
+      "options": [
+        "y＝−3",
+        "x＝4",
+        "y＝7",
+        "x＝−3"
+      ],
+      "correct": 0,
+      "feedback": "它的垂线水平，纵坐标恒为−3。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines.shs-sel1-position-p21-basic",
+      "topic": "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines",
+      "transfer": false,
+      "hint": "可取法向量（1，0）和（3，4）。",
+      "type": "choice",
+      "prompt": "直线 x＝2 与 3x＋4y＝7 的夹角余弦是多少？",
+      "options": [
+        "4/5",
+        "−3/5",
+        "3/5",
+        "0"
+      ],
+      "correct": 2,
+      "feedback": "数量积为3，两向量长度为1和5，所以夹角余弦为3/5。"
+    },
+    {
+      "id": "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines.shs-sel1-position-p21-transfer",
+      "topic": "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines",
+      "transfer": true,
+      "hint": "新法向量反向且长度加倍，直线本身没有改变。",
+      "type": "choice",
+      "prompt": "测绘图上把一条直线的方程两端同时乘以−2，另一条直线不变。原来两法向量数量积为6，模长乘积为10。现在两直线夹角的余弦是多少？",
+      "options": [
+        "−3/5",
+        "3/10",
+        "6/5",
+        "3/5"
+      ],
+      "correct": 3,
+      "feedback": "新的数量积为−12，模长乘积为20，取绝对值后相除仍为3/5。"
+    },
+    {
+      "id": "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical.shs-sel1-position-p22-basic",
+      "topic": "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical",
+      "transfer": false,
+      "hint": "从水平向上、向下各转45°。",
+      "type": "choice",
+      "prompt": "过（0，2）且与横轴成45°夹角的全部直线是哪一组？",
+      "options": [
+        "y＝x＋2 和 y＝−x＋2",
+        "只有 y＝x＋2",
+        "x＝0 和 y＝2",
+        "y＝x−2 和 y＝−x−2"
+      ],
+      "correct": 0,
+      "feedback": "两条直线斜率分别为1和−1，均经过（0，2）。"
+    },
+    {
+      "id": "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical.shs-sel1-position-p22-transfer",
+      "topic": "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical",
+      "transfer": true,
+      "hint": "将45°方向分别转过正负45°。",
+      "type": "choice",
+      "prompt": "过（3，−1）且与 y＝x 成45°夹角的直线有哪些？",
+      "options": [
+        "只有 y＝−1",
+        "只有 x＝3",
+        "y＝−1 和 x＝3",
+        "y＝x−4 和 y＝−x＋2"
+      ],
+      "correct": 2,
+      "feedback": "两个方向分别是水平和竖直。通过已知点的方程为 y＝−1 和 x＝3。"
+    },
+    {
+      "id": "math.test-concurrence-by-substituting-an-intersection-into-a-third-line.shs-sel1-position-p23-basic",
+      "topic": "math.test-concurrence-by-substituting-an-intersection-into-a-third-line",
+      "transfer": false,
+      "hint": "先把前两个方程相加。",
+      "type": "number",
+      "prompt": "三条直线 x＋y＝7、x−y＝1、2x＋y＝b 共点。求 b。",
+      "value": 11,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "相加得到2x＝8，故 x＝4，y＝3。代入第三式得 b＝11。"
+    },
+    {
+      "id": "math.test-concurrence-by-substituting-an-intersection-into-a-third-line.shs-sel1-position-p23-transfer",
+      "topic": "math.test-concurrence-by-substituting-an-intersection-into-a-third-line",
+      "transfer": true,
+      "hint": "先找前两条位置图线的共同时间和位置。",
+      "type": "number",
+      "prompt": "三个物体沿同一直线运动，位置依次为 s＝t＋2、s＝8−t、s＝2t＋c，记录时段都是0至5秒，位置以米计。若它们在记录内同时相遇，第三个物体的初始位置是多少米？",
+      "value": -1,
+      "unit": "米",
+      "tolerance": 1e-06,
+      "feedback": "t＋2＝8−t 给出 t＝3，此时 s＝5。令5＝6＋c 得 c＝−1米，时刻在记录内。"
+    },
+    {
+      "id": "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path.shs-sel1-position-p24-basic",
+      "topic": "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path",
+      "transfer": false,
+      "hint": "连接光源的对称点（2，−3）和目标点。",
+      "type": "number",
+      "prompt": "俯视图中镜面在横轴上，光源在（2，3），目标点在（8，3）。光经镜面反射一次到达目标点，反射点横坐标是多少？",
+      "value": 5,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "两端纵坐标互为相反数，连线中点在横轴上。横坐标为（2＋8）÷2＝5。"
+    },
+    {
+      "id": "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path.shs-sel1-position-p24-transfer",
+      "topic": "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path",
+      "transfer": true,
+      "hint": "把光源映到（0，−2），计算它与目标点连线的横轴截点。",
+      "type": "choice",
+      "prompt": "镜面只覆盖横轴上从 x＝1 到 x＝4 的部分，光源在（0，2），目标点在（9，1）。能否通过该段镜面反射一次到达目标点？",
+      "options": [
+        "能，反射点是（3，0）",
+        "不能，所需反射点是（6，0）",
+        "能，反射点是（4，0）",
+        "不能，因为光源和目标点在镜面同侧"
+      ],
+      "correct": 1,
+      "feedback": "连线方程为 y＝x/3−2。令 y＝0 得 x＝6，超出实际镜段，因此不能完成这次反射。"
     }
   ]
 }

@@ -152,3 +152,7 @@
 ## 五四学制语文三年级上册第七单元 探索自然与记录想法
 
 读自然景象里的声音、光色和相对位置，积累可以回查的语句，说明一件小事和自己的想法。26项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-upper-nature-and-proposals.md)
+
+## 五四学制语文三年级上册第八单元与书后附表
+
+带问题默读人物故事，查原文细节和词语用法，写清一件难忘的事，再按课次使用识字表、写字表和词语表。29项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-upper-final-unit-and-reference-tables.md)
