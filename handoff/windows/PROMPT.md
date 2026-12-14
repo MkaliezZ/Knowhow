@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,764 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 717 个在库点待配，其中艺术有 234 个，科学有 100 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,788 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 711 个在库点待配，其中艺术有 234 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、化学、地理、科学增加 39 个选练入口。高中英语从段落关系和细节读出选课理由。化学借助成分标签和结构模型比较物质。地理补充六组原文判读，网页和作者摘要单列。华东师大版科学七下补齐九处同册原页题组。新增 24 个知识点、78 道诊断题和 44 条图谱关系，其中 15 条跨学科。补齐已登记的 9 处册次题组缺口。 [高中英语校园生活](../../content/textbooks/english-senior-pep-required-first-activities.md) · [高中化学基本营养物质](../../content/textbooks/chemistry-senior-pep-required-second.md) · [地理原始资料与方法](../../content/textbooks/geography-original-sources-and-method-evidence.md) · [华东师大版科学七下](../../content/textbooks/science-ecnu-grade7-lower-original-pages.md)
 
 数学测量与比较新增 23 条跨学科先修关系。能直接连接其他学科的数学知识点从 898 增至 921，数学在库点共 2,695 个。例如，先看懂两条函数曲线的交点，再读化学中的溶解度曲线。学过平移后，可以用不同路线的起点与终点解释物理中的位移。 [数学跨科练习](../../content/standards/math.md#把测量与比较用到八科原页练习)
 

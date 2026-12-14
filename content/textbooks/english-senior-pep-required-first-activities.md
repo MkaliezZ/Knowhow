@@ -76,3 +76,26 @@
 | 按交流目的选择个人资料并把信息归给相应的人 | 读懂人物简介中 never 与 without 合用表示的习惯 | 先把简介归到正确的人，再核对 never 和 without 合用时对这个人实际习惯的说明。 |
 | 区分亲历材料与后人记述 | 读英语人物报道时分清明说、推断和读者经验 | 辨清记述者如何得知所说的事情，有助于区分英文报道原句、读者推断和自身经验。 |
 | 读英语人物报道时分清明说、推断和读者经验 | 在张骞报告中区分见到蜀物、听闻货源和推测路线 | 把材料直接给出的观察与由线索作出的推断分开，可继续分析史料中亲见物品与推测路线的证据差异。 |
+
+## Unit 1 Teenage Life · 新生课文、建议信与活动说明
+
+新增 14 组教材原页选练，每组含一道基础题和一道迁移题。本版册在公库底稿有 60 个登记知识点、60 个同版配对；本次新增后分别为 74 和 74。
+
+练习由主课文的段意、选课决定和挑战应对，延伸到短语扩写、建议信互评、教育数据转述和活动说明。
+
+| 印刷页 | 教材栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 13 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/20.jpg) | Listening and Speaking · 同伴讨论 | 抓住两种偏好之间的冲突并提出中性的英语追问 |
+| [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/21.jpg) | Reading and Thinking · Skim | 用覆盖范围检验英语段落标题能否统摄几个细节 |
+| [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/21.jpg) | The Freshman Challenge · 选课理由 | 区分英语选课叙述里的建议、理由与强制要求 |
+| [第 14 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/21.jpg) | The Freshman Challenge · 应对落选 | 从英语叙事中区分当下改变与原目标的后续计划 |
+| [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/22.jpg) | Reading and Thinking · 阅读提纲 | 填英语阅读提纲时保持困难与应对措施的实际进度 |
+| [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/22.jpg) | Reading and Thinking · 语境词义 | 用选拔语境判断 make the team 指获得席位 |
+| [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/22.jpg) | Reading and Thinking · 态度证据 | 用不同证据同时保留英语叙述中的担心和信心 |
+| [第 16 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/23.jpg) | Discovering Useful Structures · 扩写 | 用英语短语扩写草稿并核对修饰对象没有变化 |
+| [第 17 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/24.jpg) | Listening and Talking · 活动展望 | 把营队安排与参与者自己的愿望分别写进英语介绍 |
+| [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/25.jpg) | Reading for Writing · 建议信行动者 | 在替朋友求助的英语回信中对准收信人与建议行动者 |
+| [第 18 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/25.jpg) | Reading for Writing · 顾问回信 | 区分建议信理解感受与确认来信里的推断 |
+| [第 19 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/26.jpg) | Reading for Writing · 同伴反馈 | 把互评清单中的一项反馈落实为针对性改写 |
+| [第 20 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/27.jpg) | Assessing Your Progress · 数字与论证 | 用英语转述教育材料时保留约数、年份及统计对象 |
+| [第 21 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e62f140-1990-411e-8831-59a69bb53c1d.t/zh-CN/1787023199151/transcode/image/28.jpg) | Project · 海报与口头介绍 | 让英语口头招募说明补足海报没有交代的问题 |

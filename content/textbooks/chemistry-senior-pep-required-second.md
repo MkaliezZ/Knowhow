@@ -1,6 +1,6 @@
 # 人教版高中化学必修第二册原页选练
 
-本册 79 个已登记知识点有 85 处原页题组，分布在 69 个印刷页，使用 163 道不同的基础题和迁移题。
+本册 89 个已登记知识点有 95 处原页题组，分布在 75 个印刷页，使用 183 道不同的基础题和迁移题。
 
 在学习页选择「化学 → 高中 → 10 年级 → 人教版（2017课标） → 必修第二册」，再选择表中的活动。印刷页加 5 即为书影图序。 [国家中小学智慧教育平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07f7d663-a867-4eb6-ad39-03b55dbd4a65&catalogType=tchMaterial&subCatalog=dzjc)
 
@@ -121,3 +121,20 @@
 **为豆制品项目写一张成分核算表。** 课堂数据为甲批投入大豆蛋白质25克，得湿成品190克，蛋白质占10%；乙批投入20克，得湿成品200克，蛋白质占8%。填写两批的投入量、湿质量、蛋白质质量分数、成品蛋白质质量和回收率。 [教材第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/120.jpg)
 
 教师核阅学生作品。交一张注明单位的表。甲批回收19克，回收率76%。乙批回收16克，回收率80%。解释湿成品较重、成品蛋白质较多和回收率较高分别指什么。
+
+## 第七章基本营养物质与成分记录原页选练
+
+本章新增十组纸笔选练，取自第81、83至90页。学生用自编结构卡、虚构食品标签和已有数据，区分物质分类、原料来源、成分含量与证据所能支持的结论。
+
+| 印刷页／国家平台图号 | 教材板块 | 选练目标 |
+| --- | --- | --- |
+| [81／86](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/86.jpg) | 第七章 有机化合物 · 第三节 乙醇与乙酸 · 官能团与分类 | 按结构表辨认官能团中的组合标记 |
+| [83／88](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/88.jpg) | 第七章 有机化合物 · 第四节 基本营养物质 | 区分营养物质总类与本节主讲三类有机物 |
+| [84／89](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/89.jpg) | 第七章 有机化合物 · 第四节 基本营养物质 | 用已给结构标记区分分子式相同的常见糖 |
+| [85／90](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/90.jpg) | 第七章 有机化合物 · 第四节 基本营养物质 | 用共同终产物限定对两种多糖的结论 |
+| [86／91](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/91.jpg) | 第七章 有机化合物 · 第四节 基本营养物质 | 用同温、同水量的记录比较蛋白质溶解表现 |
+| [87／92](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/92.jpg) | 第七章 有机化合物 · 第四节 基本营养物质 | 把观察温度与油脂熔化范围配对 |
+| [88／93](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/93.jpg) | 第七章 有机化合物 · 第四节 基本营养物质 | 从配料来源核对两类外观相近的油脂产品 |
+| [89／94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/94.jpg) | 第七章 有机化合物 · 第四节 基本营养物质 | 用样品编号对齐配料与营养成分证据 |
+| [89／94](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/94.jpg) | 第七章 有机化合物 · 第四节 基本营养物质 | 核查成分表总项和其中项是否被重复计入 |
+| [90／95](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/95.jpg) | 第七章 有机化合物 · 第四节 基本营养物质 | 用配料与成分证据检验添加声明的范围 |
