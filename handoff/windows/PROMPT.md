@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 12,903 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 13,084 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+数学、化学、历史、道德与法治增加 312 个选练入口。数学用方程求环形跑道上第三次相遇的时间，再按比例尺检查运动场设计图。化学对照元素符号和相对原子质量表，核对化学式中各元素的质量比。历史核对议会改革资料中选民人数和占比的变化，判断材料能否支持“选举已普及”。道德与法治从校园和社会生活中的角色出发，说明选择行动时要承担的责任。新增 181 个知识点、624 道诊断题和 333 条图谱关系，其中 152 条跨学科。 [人教版数学七上章首、习题与实践](../../content/textbooks/math-pep-seven-upper-chapter-review.md) · [人教版化学九上逐页选练](../../content/textbooks/chemistry-pep-nine-upper-page-guide.md) · [统编中外历史纲要下册连续阅读](../../content/textbooks/history-pep-global-survey-lower-continuous-reading.md) · [统编道德与法治八上社会生活与责任](../../content/textbooks/civics-junior-pep-grade8-upper-social-life-and-responsibility.md)
 
 英语、数学、语文、物理增加 258 个选练入口。英语把第四至八单元的对话放到复习和实践任务中，核对人物、时间和行动。数学用等腰三角形的中线和铅垂线判断横梁是否水平，再检查悬点选错会带来什么影响。语文联系上下文解释词句，回到原文说明判断依据。物理结合质量和体积判断密度，再根据物体的运动和受力情况检验解释。新增 131 个知识点、516 道诊断题和 240 条图谱关系，其中 109 条跨学科。 [接力版英语六上第四至八单元、复习与实践](../../content/textbooks/english-primary-jieli-grade6-upper-units-4-8.md) · [人教版数学八上章首、习题与实践](../../content/textbooks/math-pep-eight-upper-chapter-review.md) · [五四学制语文七下逐页阅读](../../content/textbooks/chinese-junior-pep-54-seven-lower-continuous-reading.md) · [北师大版物理八下质量和密度、运动和力](../../content/textbooks/physics-bnu-guo-eight-lower-motion-and-force.md)
 

@@ -1832,6 +1832,21 @@
             "chemistry.conservation-count.q1",
             "chemistry.conservation-count.q2"
           ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第五单元 化学反应的定量关系 · 原页研读",
+          "chapter": "复习与提高 · 第124页 · 核对粒子反应图配平后两端各类原子的个数",
+          "location": "印刷第124页（国家平台第131图）。复习题把微观模型与反应表示放在一起。配平要同时保证每种元素的原子数相等。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c419b19-b3a9-4dbf-a8b4-546b7d337528.t/zh-CN/1787023121026/transcode/image/131.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.conservation-count.pep-nine-upper-r309-p124-basic",
+            "chemistry.conservation-count.pep-nine-upper-r309-p124-transfer"
+          ]
         }
       ]
     },
@@ -7642,6 +7657,38 @@
       "correct": 0,
       "hint": "分别写出各自的初始状态。",
       "feedback": "无外力不会让静止物体起动，也不会让运动物体自行停下。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.conservation-count.pep-nine-upper-r309-p124-basic",
+      "topic": "chemistry.conservation-count",
+      "prompt": "反应前有2个甲甲和1个乙乙分子，合计多少个甲原子？",
+      "type": "choice",
+      "options": [
+        "2个",
+        "4个",
+        "6个"
+      ],
+      "correct": 1,
+      "hint": "甲甲中有两个甲。",
+      "feedback": "两组各两个，共四个甲原子。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.conservation-count.pep-nine-upper-r309-p124-transfer",
+      "topic": "chemistry.conservation-count",
+      "prompt": "前后只有甲甲、乙乙和生成物甲乙两类原子的组合。1个甲甲与1个乙乙全部反应能生成几个甲乙？",
+      "type": "choice",
+      "options": [
+        "1个",
+        "4个",
+        "2个"
+      ],
+      "correct": 2,
+      "hint": "逐种对齐原子个数。",
+      "feedback": "甲、乙原子各两个，每个甲乙分子各用一个，得到两个分子。",
       "transfer": true,
       "textbook_only": true
     }
