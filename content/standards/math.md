@@ -142,6 +142,10 @@
 
 沪教版数学必修第二册第 78–96 页有 19 组原页练习。 [余弦、正弦图像变换与正切](../textbooks/math-senior-shanghai-required-two-cosine-transformations-tangent.md)
 
+## 沪教版高中数学必修第二册《平面向量》第 8.1–8.2 节
+
+沪教版数学必修第二册第 97–116 页有 20 组原页练习。 [向量的线性运算与数量积](../textbooks/math-senior-shanghai-required-two-vector-operations.md)
+
 ## 集合与常用逻辑用语逐项选练
 
 在人教 A 版高一数学「必修 第一册」选择下表中的栏目，再按知识点进入一组基础、迁移两题。41 项活动使用 82 道不同的题。依据来自五个编号小节、两项「阅读与思考」及相应习题。教材给出定义、例子或证明方法，练习中的集合、数据和条件见题面。

@@ -52,3 +52,7 @@
 ## 五四学制语文五年级上册第二单元 快速阅读与具体事例
 
 第二单元练习首读、连词成句、抓关键词和带着问题默读。用人物的言行及具体事例写清概括和评价。21项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-reading-strategies.md)
+
+## 五四学制语文五年级上册第三单元 民间故事的读、讲与改编
+
+第三单元练习从人物行动解读愿望、以角色口吻复述、用连环画呈现关键情节，并用前后因果支持新编结局。21项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-folktales.md)
