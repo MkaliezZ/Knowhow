@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 12,125 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 12,171 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、物理、历史增加 86 个选练入口。英语看图指路，用过去和现在的表达比较变化。数学先数清两排座位之间的间隔，再求每排增加的座位数。语文找出描写春天的细节，按故事线索复述。物理从日常观察出发，学习用温度描述冷热。历史比较滚印和印文，讨论如何核对出土实物的数量。新增 46 个知识点、172 道诊断题和 76 条图谱关系，其中 31 条跨学科。 [接力版英语五下第六、七课](../../content/textbooks/english-primary-jieli-grade5-lower-2018-lessons-6-7.md) · [沪教版数学选择性必修第一册等差数列](../../content/textbooks/math-senior-shanghai-selective-one-arithmetic-progressions.md) · [五四学制语文二下第一单元](../../content/textbooks/chinese-primary-pep-54-two-lower-spring.md) · [北师大版物理八上走进物理世界与温度](../../content/textbooks/physics-bnu-guo-eight-upper-introduction-and-temperature.md) · [五四学制世界历史第一册导读与前两课](../../content/textbooks/history-junior-pep-54-world-first-origins.md)
 
 英语、数学、语文、生物增加 56 个选练入口。英语根据校园图询问设施和数量，听清对方的回答后核对信息。数学用起点和移动方向判断一根指针在移动中是否始终保持垂直。语文按课次查识字表、写字表和词语表，核对读音、写法与用法。生物读图表时分清预测和记录，检查结论的适用范围。新增 46 个知识点、112 道诊断题和 77 条图谱关系，其中 31 条跨学科。 [接力版英语五下校园设施与复习](../../content/textbooks/english-primary-jieli-grade5-lower-2018-lesson-5-revision-1.md) · [沪教版数学选择性必修第一册空间向量复习](../../content/textbooks/math-senior-shanghai-selective-one-space-review.md) · [五四学制语文三下册末检索](../../content/textbooks/chinese-primary-pep-54-three-lower-reference-tables.md) · [高中生物课程标准中的证据判读](../../content/textbooks/biology-moe-high-school-evidence-and-assessment.md)
 
