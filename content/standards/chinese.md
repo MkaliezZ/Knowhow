@@ -68,3 +68,7 @@
 ## 五四学制语文五年级下册第二单元 古典名著阅读与读后感
 
 用语境和注释读古白话，沿叙述时间、人物言行和章回找证据，把原文根据带进小组课本剧讨论和个人读后感。26项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-five-lower-classics-and-reading-response.md)
+
+## 五四学制语文五年级下册第三单元 人物言行与内心
+
+从诗境、人物神态、说话语气和叙述顺序找情感线索，再选择贴合一个时刻的描写细节，写清人物的具体表现。19项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-five-lower-character-actions-and-feelings.md)

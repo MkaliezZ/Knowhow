@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 11,047 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 11,100 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、地理增加 68 个选练入口。英语区分不同发言者的困扰，练习求助和回信。数学用正投影找线面角，结合水平垂距与高度求空间距离。语文结合人物的神态和话语理解内心，换个视角记叙经历。地理读图辨认海陆分布和地形，用岩层证据解释海陆变迁。新增 53 个知识点、136 道诊断题和 75 条图谱关系，其中 21 条跨学科。 [沪教九上英语第四单元 A better me](../../content/textbooks/english-junior-shanghai-grade9-upper-a-better-me.md) · [沪教数学必修第三册线面关系](../../content/textbooks/math-senior-shanghai-required-three-line-plane-relations.md) · [五四语文五下第三单元](../../content/textbooks/chinese-primary-pep-54-five-lower-character-actions-and-feelings.md) · [湘教地理七上第三章](../../content/textbooks/geography-junior-hunan-seven-upper-surface-and-relief.md)
 
 英语、数学、语文、地理增加 86 个选练入口。英语从家人的讲述中梳理家庭传统，核对活动和意义。数学用平面交线定位公共点，判断两条空间直线是否相交。语文从古典名著选段中找出人物言行，讨论课本剧并写读后感。地理从地球仪读经纬度，用经纬网描述位置。新增 68 个知识点、172 道诊断题和 96 条图谱关系，其中 25 条跨学科。 [沪教九上英语第三单元 Family traditions](../../content/textbooks/english-junior-shanghai-grade9-upper-family-traditions.md) · [沪教数学必修第三册空间直线与平面](../../content/textbooks/math-senior-shanghai-required-three-planes-and-lines.md) · [五四语文五下第二单元](../../content/textbooks/chinese-primary-pep-54-five-lower-classics-and-reading-response.md) · [湘教地理七上第二章](../../content/textbooks/geography-junior-hunan-seven-upper-earth-and-coordinates.md)
 
