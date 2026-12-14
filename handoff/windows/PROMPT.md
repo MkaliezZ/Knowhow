@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 9,830 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 104 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+数学原页练习新增 22 条跨学科先修关系。能直接连接其他学科的数学知识点从 925 增至 947，数学在库点共 2,695 个。水费降低了，用水量一定减少了吗？学生可以先分清各档用量和单价，再核对账单。面对多份参保记录，还可以按编号去重，核算实际参保人数。 [数学跨科练习](../../content/standards/math.md#用数学核对账单与统计数据)
+
 英语、数学、科学、艺术增加 52 个选练入口。英语结合教材原页辨认语境和细节。数学从角的位置关系区分平行的判定与性质。科学结合教材图示和观察记录作出判断。艺术通过舞蹈图示与场记分析舞台表现。新增 14 个知识点、104 道诊断题和 34 条图谱关系，其中 15 条跨学科。补齐已登记的 20 处册次题组缺口。 [英语课文选练](../../content/textbooks/english-junior-pep-grade8-lower.md) · [北师大数学七下相交线与平行线](../../content/textbooks/math-junior-bnu-seven-lower-intersections.md) · [小学科学读图](../../content/textbooks/science-pep-hubei-grade3-lower-observation-records.md) · [高中艺术舞蹈创编与表演](../../content/textbooks/arts-senior-pep-electives.md)
 
 数学、物理、生物、历史增加 52 个选练入口。数学从连乘、面积和单位核对幂与整式的运算。物理通过图表判读比较力学记录。生物练习区分观测单位和资料适用范围。历史结合明清社会与文化材料核对时间和证据。新增 28 个知识点、104 道诊断题和 47 条图谱关系，其中 14 条跨学科。补齐已登记的 3 处册次题组缺口。 [北师大数学七下整式的乘除](../../content/textbooks/math-junior-bnu-seven-lower-polynomial-operations.md) · [人教物理八下力学](../../content/textbooks/physics-junior-pep-eight-lower.md) · [生物原始资料判读](../../content/textbooks/biology-public-original-data-and-food-records.md) · [七下历史明清社会与文化](../../content/textbooks/history-junior.md)

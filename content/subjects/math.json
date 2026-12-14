@@ -166250,6 +166250,138 @@
       "unlocks": "math.space-identify-point-to-plane-distance-as-the-shortest-perpendicular-segment",
       "strength": "helpful",
       "reason": "先区分平面内过给定点的垂线和斜线，再检查空间中的垂线是否垂直于整个目标平面。"
+    },
+    {
+      "prerequisite": "math.compute-a-triangular-tent-cover-from-sloping-width-and-selected-faces",
+      "unlocks": "physics.convert-a-known-material-mass-into-area-at-a-specified-layer-thickness",
+      "strength": "helpful",
+      "reason": "先把需要覆盖的面拆开求实际总面积，再用材料的质量、密度与厚度核对可铺面积是否足够。"
+    },
+    {
+      "prerequisite": "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line",
+      "unlocks": "physics.lever-perpendicular-arm",
+      "strength": "helpful",
+      "reason": "用平行线之间不变的垂直距离理解三角形的高，再从支点向力的作用线作垂线辨认力臂。"
+    },
+    {
+      "prerequisite": "math.quadrants-axes-and-origin-by-coordinate-signs",
+      "unlocks": "physics.use-an-origin-line-and-axis-units-to-interpret-an-iu-plot",
+      "strength": "helpful",
+      "reason": "先从横纵坐标辨认零点与两条坐标轴，再检查伏安图上哪一个量随另一个量变化。"
+    },
+    {
+      "prerequisite": "math.use-a-half-or-full-turn-as-a-complement-to-a-directional-rotation",
+      "unlocks": "english.apply-clockwise-cardinal-order-with-a-labelled-start",
+      "strength": "helpful",
+      "reason": "先用四分之一周确定顺时针转向，再依照英文图上标出的北方判断其余三个方向。"
+    },
+    {
+      "prerequisite": "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed",
+      "unlocks": "biology.recover-an-unknown-trophic-step-from-two-stage-energy-ratios",
+      "strength": "helpful",
+      "reason": "把连续变化的比例写成相乘的因子，再用总保留比例除以已知一级的比例，反推另一级。"
+    },
+    {
+      "prerequisite": "math.count-equilateral-loops-in-a-spatial-equal-rod-frame-with-shared-edges",
+      "unlocks": "chemistry.count-silicate-oxygen-sharing-before-inferring-a-network-composition",
+      "strength": "helpful",
+      "reason": "先用共用构件只算一次的办法清点骨架，再把硅氧四面体间共享的氧按实际归属分摊。"
+    },
+    {
+      "prerequisite": "math.geometry-direct-proof-chain-check-known-and-conclusion",
+      "unlocks": "civics.turn-an-observed-school-problem-into-a-supported-prevention-plan",
+      "strength": "helpful",
+      "reason": "把推理写成已知事实、依据和结论，再判断一项班级改进措施针对什么原因、用什么记录查验。"
+    },
+    {
+      "prerequisite": "math.choose-estimation-nearby-tens-vs-exact-count-for-a-small-set",
+      "unlocks": "chinese.choose-medium-for-observation-evidence",
+      "strength": "helpful",
+      "reason": "先确定观察任务需要大致描述还是逐项核对，再选择能保留所需细节的呈现方式。"
+    },
+    {
+      "prerequisite": "math.recover-tiered-unit-prices-from-two-bills-above-one-cutoff",
+      "unlocks": "geography.compare-water-use-before-and-after-a-plan-on-the-same-billing-basis",
+      "strength": "helpful",
+      "reason": "先把分段用量和各档单价写清，再核查家庭账单的费用变化能否说明实际用水量下降。"
+    },
+    {
+      "prerequisite": "math.area-unit-scale-choose-square-measure",
+      "unlocks": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "strength": "helpful",
+      "reason": "先分清长度单位和面积单位，再逐边换算校园图上的长宽，求出实际绿地面积。"
+    },
+    {
+      "prerequisite": "math.apply-a-given-tax-rate-to-the-specified-assessment-base",
+      "unlocks": "history.tang-two-tax-system-780-and-assessment-shifts",
+      "strength": "helpful",
+      "reason": "先从规则中找出按什么量计税，再据史料区分两税法的计税依据与征收时间。"
+    },
+    {
+      "prerequisite": "math.derive-unit-sales-from-a-price-reduction-before-computing-sales-revenue",
+      "unlocks": "history.kosygin-enterprise-sales-profit-and-quality-indicators",
+      "strength": "helpful",
+      "reason": "先用单价和销量算出销售收入，再对照成本记录检验收入增加时利润是否同步增加。"
+    },
+    {
+      "prerequisite": "math.stat-use-a-fixed-random-digit-rule-to-sample-ids-without-bias",
+      "unlocks": "history.tell-distinct-person-coverage-from-crediting-people-in-several-insurance-columns",
+      "strength": "helpful",
+      "reason": "先核对抽样编号能否重复使用，再检查多份参保记录如何按人去重，判断汇总数能否表示不同参保人数。"
+    },
+    {
+      "prerequisite": "math.proposition-truth-value-distinguish-definition-and-theorem",
+      "unlocks": "chinese.explain-open-ended-evidence",
+      "strength": "helpful",
+      "reason": "从一句话中分出定义和需要证明的判断，再用具体文字说明为什么能得出阅读结论。"
+    },
+    {
+      "prerequisite": "math.multiplication-fact-from-neighboring-group",
+      "unlocks": "english.count-each-group-versus-total-in-scene-description",
+      "strength": "helpful",
+      "reason": "先分清每组有几个和一共有几组，再核对英文场景图中各组数量与总数的表达。"
+    },
+    {
+      "prerequisite": "math.fraction-same-denominator-add-subtract-units",
+      "unlocks": "english.read-world-surface-share-and-keep-the-denominator",
+      "strength": "helpful",
+      "reason": "先确认几个分数是否指同一整体，再从英文海陆说明中找出两种占比对应的总面积。"
+    },
+    {
+      "prerequisite": "math.formula-assign-values-and-check-units",
+      "unlocks": "english.report-a-lifestyle-sample-with-its-measure-and-denominator",
+      "strength": "helpful",
+      "reason": "把式子中的数量和单位对应好，再检查英文习惯调查中的次数按天还是按周统计。"
+    },
+    {
+      "prerequisite": "math.fraction-operation-estimate-by-size",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "用整体乘一个小于一的比例估计部分量，再检查按质量分数算出的溶质质量是否合理。"
+    },
+    {
+      "prerequisite": "math.estimate-decimal-sum-or-difference-with-one-sided-tenths-bounds",
+      "unlocks": "chemistry.read-reaction-energy-diagrams-by-separating-net-change-and-activation-barriers",
+      "strength": "helpful",
+      "reason": "先估计两个数的差在哪个范围，再从同一基准读出能量图中起点到终点的净变化。"
+    },
+    {
+      "prerequisite": "math.comparison-symbol-smaller-side",
+      "unlocks": "civics.separate-participant-counts-from-cooperation-document-counts",
+      "strength": "helpful",
+      "reason": "先读清等号或不等号两边比较的是什么，再判断合作材料中的参与方数和文件份数能否直接比多少。"
+    },
+    {
+      "prerequisite": "math.find-unordered-pairs-of-book-prices-that-match-an-exact-total",
+      "unlocks": "civics.line-up-the-same-field-and-unit-in-product-label-comparisons",
+      "strength": "helpful",
+      "reason": "购物前先把每种包装里的件数换成同一单位，再列出在预算内能够买到的组合。"
+    },
+    {
+      "prerequisite": "math.check-a-truncated-decimal-quotient-by-rebuilding-the-original-total-and-reading-the-remainder-unit",
+      "unlocks": "biology.compare-total-and-daily-crop-water-use-across-growth-stages",
+      "strength": "helpful",
+      "reason": "把日均数乘回天数检验取近似值造成的偏差，再看小麦各生长期的日均需水量是否可比。"
     }
   ],
   "questions": [
