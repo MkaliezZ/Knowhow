@@ -195,3 +195,7 @@
 ## 五四学制语文三年级下册第六单元 多彩童年与人物特点
 
 用前后句和生活经验读懂多彩童年里的难句，按人物言行看出特点，写出有具体事例的人物。26项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-childhood-and-portraits.md)
+
+## 五四学制语文三年级下册第七单元 发现自然与整合信息
+
+按颜色、形状和时间读写自然景象，再核资料表及其所能回答的问题，写清事物的特点。23项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-natural-world-and-information.md)

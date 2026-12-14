@@ -99,6 +99,8 @@
 
 ## 教材版次与拓展材料
 
+鲁科版选择性必修3第二章第四节配有12组纸面原页选练，覆盖羧酸命名、物性数据、局部连接和蛋白质结构图。 [按原页选练](../textbooks/chemistry-senior-luke-selective-three-carboxyl-and-peptide-structure-evidence.md)
+
 现行人教版五册学生用书分别使用实际正文及国家平台书目。选择性必修2的印刷页加3可定位PDF，其余四册加5。
 
 - 普通高中教科书·化学必修 第一册。[国家平台书目](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5cd19072-e40d-4a73-8580-7b7ada5d4005&catalogType=tchMaterial&subCatalog=tchMaterial)
