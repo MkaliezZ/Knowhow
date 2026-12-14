@@ -36,3 +36,7 @@
 ## 五四学制语文五年级下册第六单元 景物描写与资料介绍
 
 第六单元对读水城、牧场的景物片段和金字塔说明材料，再练习根据听众反馈调整讲解及为遗产介绍补证。14项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-five-lower-world-scenes-and-exposition.md)
+
+## 五四学制语文五年级上册第七单元 四时景物与语言品味
+
+第七单元用古诗、雪景和白鹭片段练习看景、批注与品味词语，再用观察笔记支持季节习作。14项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-seasons-and-poetry.md)
