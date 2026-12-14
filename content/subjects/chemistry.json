@@ -40723,6 +40723,126 @@
       "unlocks": "chemistry.carry-the-defined-radius-measurement-model-with-the-reported-value",
       "reason": "数学里由三次方唯一反查实数，在同一等效球模型中可用立方根把体积倍数换为半径倍数。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.fix-one-coordinate-and-intersect-two-grid-position-conditions",
+      "unlocks": "chemistry.locate-the-period-and-block-of-an-element-from-its-differentiating-subshell",
+      "strength": "helpful",
+      "reason": "先把行号和列号分开定位，再读周期表。周期看所在横行，分区还要核对题给的填充亚层，不能把亚层前的数字直接当作周期数。"
+    },
+    {
+      "prerequisite": "chinese.identify-a-local-exception-that-limits-a-general-explanation",
+      "unlocks": "chemistry.construct-neutral-ground-state-electron-configurations-for-elements-through-z36-from-a-filling-model",
+      "strength": "helpful",
+      "reason": "先在说明中分开一般规则和例外，再核对电子排布。遇到教材单列的例外，要按该原子的基态记录复核各亚层的电子数和总电子数。"
+    },
+    {
+      "prerequisite": "math.draw-trend-line-through-overall-pattern-not-every-dot",
+      "unlocks": "chemistry.explain-local-ionization-energy-exceptions-with-subshell-energy-and-electron-pairing",
+      "strength": "helpful",
+      "reason": "从散点分布读出总体走向后，单独圈出偏离的相邻点。解释第一电离能的局部回落时，再查两种原子的亚层和电子成对情况。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-material-to-claim-connection-and-check-exceptions",
+      "unlocks": "chemistry.distinguish-reversible-softening-and-physical-aging-from-irreversible-polymer-chain-degradation",
+      "strength": "helpful",
+      "reason": "先列出同一现象的不同解释，再看恢复后的性能和分子量记录能排除哪一种。只看到试样变软，还无法判定分子链已经断裂。"
+    },
+    {
+      "prerequisite": "physics.reason-about-elastic-potential-energy-only-from-recoverable-deformation",
+      "unlocks": "chemistry.use-controlled-stretch-and-release-data-to-relate-rubber-elastic-recovery-to-crosslinking",
+      "strength": "helpful",
+      "reason": "用卸力后能否恢复来辨认弹性形变，再把橡胶长度的恢复和链段取向记录对照，区分宏观回弹与微观解释。"
+    },
+    {
+      "prerequisite": "geography.separate-monitoring-status-from-a-measured-environmental-value",
+      "unlocks": "chemistry.read-room-temperature-solubility-key-before-inferring-a-solid-product",
+      "strength": "helpful",
+      "reason": "地图图例把停产与未超标分开。读溶解性表也先查表注，横线和难溶各有定义，不能合并为同一类。"
+    },
+    {
+      "prerequisite": "geography.read-perennial-and-intermittent-water-symbols-without-inferring-todays-flow",
+      "unlocks": "chemistry.read-the-special-dash-in-a-solubility-table-within-its-stated-conditions",
+      "strength": "helpful",
+      "reason": "读河流图时按图例区分常年和时令水体，换读溶解性表也要查清每个符号的含义，再读行列交叉处的记号。每一格都按本表的注释解释，避免把横线读成难溶。"
+    },
+    {
+      "prerequisite": "math.signed-subtraction-add-opposite-of-subtrahend",
+      "unlocks": "chemistry.infer-one-missing-positive-bond-energy-from-a-signed-enthalpy-model",
+      "strength": "helpful",
+      "reason": "先把减去释放的能量写成加上相反数，保留净变化的正负号，再从总账中反求未知的断键能量。"
+    },
+    {
+      "prerequisite": "math.converse-swap-hypothesis-conclusion-test-counterexample",
+      "unlocks": "chemistry.avoid-reversing-a-many-to-one-chemistry-map-from-a-shared-product",
+      "strength": "helpful",
+      "reason": "先交换条件和结论，找一条反例。若两条路径都能到达同一产物，看到产物就不能唯一倒推出发物。"
+    },
+    {
+      "prerequisite": "math.multiple-bar-chart-legend-group-compare",
+      "unlocks": "chemistry.track-unaffected-particle-cards-separately-from-changed-cards",
+      "strength": "helpful",
+      "reason": "像在双列图中对齐同一类别那样，按粒子标签对齐变化前后的两栏。逐项比数量，避免把总数相等当成各类都没变。"
+    },
+    {
+      "prerequisite": "physics.infer-where-immersion-ends-from-a-buoyancy-rise-and-plateau",
+      "unlocks": "chemistry.infer-a-thermal-equilibrium-trend-from-verified-two-temperature-plateaus",
+      "strength": "helpful",
+      "reason": "先用连续读数区分上升段与平台。比较两种温度下的平衡组成时，要取题目已确认达到平衡的记录，不能拿早期快慢代替最终差别。"
+    },
+    {
+      "prerequisite": "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+      "unlocks": "chemistry.reconcile-a-molar-enthalpy-record-with-its-named-product-basis",
+      "strength": "helpful",
+      "reason": "把总量折算成同一单位量再比较。核对两份焓变记录时，先统一产物的物质的量，并保留变化的正负号。"
+    },
+    {
+      "prerequisite": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+      "unlocks": "chemistry.qualify-an-iron-oxide-identification-by-limits-of-colour-and-magnetism",
+      "strength": "helpful",
+      "reason": "先找能推翻唯一判断的反例。若两种参照片颜色相近，需结合磁性记录，并把结论限定在题给候选范围内。"
+    },
+    {
+      "prerequisite": "math.two-sided-inequality-match-bounds-and-endpoint-inclusion",
+      "unlocks": "chemistry.read-a-below-reporting-limit-mark-as-a-range-in-a-metal-report",
+      "strength": "helpful",
+      "reason": "先把“低于”译成严格小于，再用质量分数非负的条件写出取值范围。低于定量下限只给出了上界，无法据此填成零。"
+    },
+    {
+      "prerequisite": "physics.compare-valid-hydrometer-reading-intervals-with-a-stated-acceptance-band",
+      "unlocks": "chemistry.compare-a-temperature-interval-with-a-tabulated-melting-point",
+      "strength": "helpful",
+      "reason": "先将读数区间的两个端点与界限分别比较。若温度范围跨过熔点，单凭这份记录无法断定温度已经超过熔点。"
+    },
+    {
+      "prerequisite": "math.estimate-from-trend-line-and-mark-prediction-range",
+      "unlocks": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate",
+      "strength": "helpful",
+      "reason": "读趋势线时要标明估计值与实测点的区别。换读溶解度曲线时，也要分清表中列出的数据和在刻度之间估读的数值。"
+    },
+    {
+      "prerequisite": "math.list-two-type-combinations-with-a-fixed-total-and-one-change-per-row",
+      "unlocks": "chemistry.find-the-intersection-of-two-qualitative-colour-records",
+      "strength": "helpful",
+      "reason": "先列出满足第一条限制的候选，再用第二条逐个筛。读两张颜色对照卡时，保留同时符合两张卡的所有对象。"
+    },
+    {
+      "prerequisite": "english.alphabet-match-upper-and-lower",
+      "unlocks": "chemistry.parse-element-symbols-at-capital-letters",
+      "strength": "helpful",
+      "reason": "先辨认英文字母的大小写，再用元素符号的书写规则划界。大写字母开启一个符号，随后的对应小写字母要和它连读。"
+    },
+    {
+      "prerequisite": "history.song-yuan-artwork-detail-limit-whole-roll-inferences",
+      "unlocks": "chemistry.reconcile-total-charge-only-for-a-complete-particle-panel",
+      "strength": "helpful",
+      "reason": "从局部图推断整体前要核对图示范围。计算净电荷时，先确认画出的粒子是否代表全部，再把正负电荷按数量相加。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "chemistry.separate-the-observed-phenomenon-column-from-the-equation-column",
+      "strength": "helpful",
+      "reason": "把表格转述成结论时，逐栏区分观察记录和推断。方程式旁的符号表达预期，画面被挡时仍须保留观察上的不确定性。"
     }
   ],
   "questions": [
