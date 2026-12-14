@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_english_inverse_operations_chemistry_and_regional_geography",
+  "latest_verified_batch": "connect_math_to_cycles_graphs_and_source_comparisons",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -114292,6 +114292,217 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_math_to_cycles_graphs_and_source_comparisons": {
+    "baseline_commit": "a358c14edefc2cb9c1b9ac91a86735b816a23122",
+    "previous": {
+      "topics": 26051,
+      "diagnostic_questions": 138134,
+      "links": 38844,
+      "cross_subject_links": 7061
+    },
+    "current": {
+      "topics": 26051,
+      "diagnostic_questions": 138134,
+      "links": 38868,
+      "cross_subject_links": 7085
+    },
+    "activities": 0,
+    "scope": "用数学核对乐音周期、海拔分级和跨时期统计范围。",
+    "priority_nine": {
+      "topics": 9978,
+      "paired": 9978,
+      "diagnostic_questions": 102833
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1806,
+      "diagnostic_questions": 8233
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1010,
+    "strict_book_gaps_after": 1010,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 101,
+      "other_eight": 909
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 24,
+    "cross_subject_links": 24,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "math.common-multiple",
+        "unlocks": "physics.recover-a-musical-frequency-ratio-from-equal-duration-cycle-counts",
+        "strength": "helpful",
+        "reason": "当两种乐音的周期都用同一单位的整数表示时，可取最小公倍数作共同时间窗，再由各自的完整周期数求频率比。"
+      },
+      {
+        "prerequisite": "math.intersecting-lines-angle-chain-anchor-relations",
+        "unlocks": "physics.reverse-a-refracted-ray-and-test-direction-with-the-new-incidence-medium",
+        "strength": "helpful",
+        "reason": "在法线和界面相交处，先把光线与界面的夹角换为与法线的夹角，再看光路倒转后哪两个角互换了角色。"
+      },
+      {
+        "prerequisite": "math.decimal-divisor-scale-both-terms-equally",
+        "unlocks": "physics.measure-resistance-from-paired-meter-readings-and-check-repeatability",
+        "strength": "helpful",
+        "reason": "用同一倍率把电流和电压的读数同时放大，让小数除法便于计算，仍用原来的电压与电流之比核对电阻。"
+      },
+      {
+        "prerequisite": "math.system-common-total-equate-overlapping-groups",
+        "unlocks": "physics.predict-relative-separation-after-both-objects-enter-the-same-free-fall-model",
+        "strength": "helpful",
+        "reason": "把两物在同一段时间里增加的速度分别写出，作差时消去相同的增量，再判断相对速度是否改变。"
+      },
+      {
+        "prerequisite": "math.solve-an-equality-of-two-squares-by-keeping-both-sign-relations",
+        "unlocks": "physics.choose-a-time-free-kinematic-relation-and-resolve-velocity-sign-with-context",
+        "strength": "helpful",
+        "reason": "从速度平方反推末速度时先列出正负两个可能值，再根据题中的运动方向确定符号。"
+      },
+      {
+        "prerequisite": "math.single-two-variable-equation-free-choice-and-partner",
+        "unlocks": "physics.balance-energy-input-output-and-storage-over-a-chosen-interval",
+        "strength": "helpful",
+        "reason": "把给定的输入能量分成输出和储能变化两项，固定其中一项，求出另一项应有的数值再查账。"
+      },
+      {
+        "prerequisite": "math.construct-a-frequency-polygon-from-class-midpoints-and-outer-zero-classes",
+        "unlocks": "physics.compare-same-gas-speed-distributions-at-different-temperatures-without-assuming-every-particle-speeds-up",
+        "strength": "helpful",
+        "reason": "从相邻速率区间的中点连成频率折线，比较升温前后整条分布的变化，避免只凭峰的位置判断所有分子。"
+      },
+      {
+        "prerequisite": "math.find-segment-orthographic-length-from-height-difference",
+        "unlocks": "physics.predict-a-helical-path-by-combining-parallel-drift-and-perpendicular-circular-motion",
+        "strength": "helpful",
+        "reason": "把相隔一个周期的两个位置投影到螺旋轴上，两投影点的间距就是这一周期沿轴前进的距离。"
+      },
+      {
+        "prerequisite": "math.meal-plan-check-multiple-given-constraints",
+        "unlocks": "chemistry.select-an-alloy-by-comparing-measured-properties-with-service-limits",
+        "strength": "helpful",
+        "reason": "把每项要求分别写成界限，逐行检查导电值和抗弯次数，留下两项都合格的材料。"
+      },
+      {
+        "prerequisite": "math.linear-transfer-between-groups-preserve-total",
+        "unlocks": "chemistry.recover-a-participating-mass-from-a-complete-reaction-ledger",
+        "strength": "helpful",
+        "reason": "将总量固定时一边减少、另一边等量增加的关系用到质量账本上，从初始量扣掉剩余量再核对实际参加的质量。"
+      },
+      {
+        "prerequisite": "math.distinguish-surface-area-coverage-from-the-count-of-complete-tiles-that-fit",
+        "unlocks": "physics.estimate-standing-pressure-from-a-footprint-area-and-bounded-count",
+        "strength": "helpful",
+        "reason": "先分开计数完全覆盖和只覆盖一部分的方格，再据此估计接触面积的上下限和压强范围。"
+      },
+      {
+        "prerequisite": "math.calculator-pattern-test-more-than-examples",
+        "unlocks": "civics.limit-a-public-chart-claim-to-its-population-and-period",
+        "strength": "helpful",
+        "reason": "用新算例检查原来的猜想，再看特定年份和人群的统计是否足以支持对所有年份和人群的判断。"
+      },
+      {
+        "prerequisite": "math.check-the-reasonableness-of-a-large-integer-difference-with-nearby-landmarks",
+        "unlocks": "history.rebuild-consistent-local-boundaries-for-historical-counts",
+        "strength": "helpful",
+        "reason": "两期都按原来的辖界重算时，先把新增地区的户数从后一期扣掉，再用整百数估算核对差的量级。"
+      },
+      {
+        "prerequisite": "math.distinguish-group-midpoint-approximation-from-sampling-uncertainty",
+        "unlocks": "chinese.align-multiple-source-claims-before-drawing-a-conclusion",
+        "strength": "helpful",
+        "reason": "先分清由样本估计总体所需的依据，再看全国阅读报告能否直接说明本校某个年级的情况。"
+      },
+      {
+        "prerequisite": "math.match-opposite-observer-views-by-reversing-left-and-right",
+        "unlocks": "chinese.shift-viewpoint-with-travel-transition",
+        "strength": "helpful",
+        "reason": "想象走到景物对面后左右顺序怎样变化，再在游记中交代观察者换到了哪里。"
+      },
+      {
+        "prerequisite": "math.round-a-decimal-cost-after-aggregation-when-the-charge-rule-counts-the-basket-as-one",
+        "unlocks": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+        "strength": "helpful",
+        "reason": "把水果称重计价时单价和质量的配对方法用到英文账单中，先区分每千克和每瓶，再逐项求价并合计。"
+      },
+      {
+        "prerequisite": "math.inequality-halfline-number-line-open-or-closed-endpoint",
+        "unlocks": "geography.shade-hypsometric-bands-by-legend-instead-of-assigning-one-height-to-a-color",
+        "strength": "helpful",
+        "reason": "将海拔分级的两端标成含或不含该值的端点，再给恰好落在分界线上的高度选择图例颜色。"
+      },
+      {
+        "prerequisite": "math.raise-rational-expressions-to-an-integer-power-with-domain",
+        "unlocks": "biology.compare-simpson-diversity-under-proportional-count-rescaling",
+        "strength": "helpful",
+        "reason": "先把每个物种的个体数写成占总数的分数，平方时让分子和分母都乘方，再求和核对多样性指数。"
+      },
+      {
+        "prerequisite": "math.compare-variance-across-unequal-counts-by-normalizing-squared-deviations",
+        "unlocks": "biology.variation-distribution-and-environment-comparison",
+        "strength": "helpful",
+        "reason": "两组叶片的样本量不等时，先按各自记录数计算方差来比较离散程度，再对照分布图查看两组重叠的区间。"
+      },
+      {
+        "prerequisite": "math.distinguish-counting-inputs-from-continuous-inputs",
+        "unlocks": "biology.ecology-count-observation-effort-and-detection-probability",
+        "strength": "helpful",
+        "reason": "相机台数只能按整数计，工作时长却可含半天。先分清两列的单位和取值，再比较相同观察投入下的记录次数。"
+      },
+      {
+        "prerequisite": "math.explain-why-the-gap-stays-fixed-when-equal-amounts-are-added-or-removed",
+        "unlocks": "chemistry.compare-solubility-changes-over-the-same-temperature-interval",
+        "strength": "helpful",
+        "reason": "对同一种固体，把两个温度下的读数同时减去起始读数，增量保持不变。给两种固体各自归零后，就能比较谁增加得更多。"
+      },
+      {
+        "prerequisite": "math.find-a-right-acute-or-obtuse-angle-by-overlaying-a-reference-corner",
+        "unlocks": "physics.refraction-air-water",
+        "strength": "helpful",
+        "reason": "先找出与界面成直角的法线，再以法线为共同起边比较两侧光线的夹角。"
+      },
+      {
+        "prerequisite": "math.triangle-third-side-open-interval-and-whole-lengths",
+        "unlocks": "physics.bound-and-solve-a-resultant-from-vector-angle-and-component-information",
+        "strength": "helpful",
+        "reason": "把两个分力排成首尾相连的两边，先求非共线时合力的范围，再单独检查同向和反向的边界。"
+      },
+      {
+        "prerequisite": "math.choose-decimal-rounded-precision-with-place-value-evidence",
+        "unlocks": "history.preserve-library-count-dates-units-and-approximation",
+        "strength": "helpful",
+        "reason": "区分取近似值与精确计数，再核对馆藏资料中的“余”和“超过”对数字含义的限制。"
+      }
+    ],
+    "math_graph_coverage": {
+      "math_topics": 2701,
+      "math_cross_before": 959,
+      "math_cross_after": 983
+    },
+    "verification": {
+      "release_sha256": "a819271bdae0c46b4d52e61eb44ab6c5fc4a72053ebf60a81b8145c937fde0f4",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 24,
+      "cross_subject_browser_checks": 24,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 24,
+        "proof_sha256": "69c4f03b015ab9cb1bd6c2f22a354ede39cb0609ca1d531008c83a5fbe8687ed"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
