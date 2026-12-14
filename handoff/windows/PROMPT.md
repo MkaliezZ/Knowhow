@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 11,289 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 11,320 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、物理增加 61 个选练入口。英语结合附录复习语法，查找不规则动词形式和音标。数学按比分列出比赛可能的结局，算出不同赛制下的胜率。语文根据童话中的线索预测故事走向，读到新消息后修正判断。物理从给定记录比较电荷量与电压的比值，判断电容的变化。新增 31 个知识点、105 道诊断题和 47 条图谱关系，其中 16 条跨学科。 [沪教九上英语学习技能与语法附录](../../content/textbooks/english-junior-shanghai-grade9-upper-appendices-skills-grammar.md) · [沪教数学必修第三册事件独立性](../../content/textbooks/math-senior-shanghai-required-three-independence.md) · [五四语文三上第三单元](../../content/textbooks/chinese-primary-pep-54-three-upper-prediction-and-continuation.md) · [鲁科物理必修第三册电容](../../content/textbooks/physics-senior-luke-required-third-energy-and-capacitance-records.md)
 
 语文跨科选练新增 37 条跨学科先修关系。能直接连接其他学科的语文知识点从 699 增至 736，语文在库点共 1,208 个。从老师的举动推测用意时，要把看到的动作和自己的解释分开。用同样的方法读球赛片段，看看观众的神情写在哪里，哪些原因带着“也许”。 [语文跨科练习](../../content/standards/chinese.md#从看见的细节到有根据的推测)
 
