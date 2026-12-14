@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 10,635 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 10,680 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、道德与法治增加 67 个选练入口。英语围绕想象主题阅读材料，核对细节并组织表达。数学从方位和测线求两地距离，用三角形的高解释为什么可能有两解。语文从阅读经历中提取具体理由，向同学推荐一本书。道德与法治比较技术变化，用观察记录检验自己的解释。新增 45 个知识点、134 道诊断题和 73 条图谱关系，其中 22 条跨学科。 [沪教八下英语第八单元](../../content/textbooks/english-junior-shanghai-grade8-lower-imagine-that.md) · [沪教数学必修第二册解三角形与全章复习](../../content/textbooks/math-senior-shanghai-required-two-triangle-solving-review.md) · [五四语文五上第八单元](../../content/textbooks/chinese-primary-pep-five-four-grade5-upper-reading-and-recommendation.md) · [五四道德与法治三上第二单元](../../content/textbooks/civics-primary-pep-five-four-grade3-upper-science-literacy.md)
 
 英语、数学、语文、道德与法治增加 66 个选练入口。英语从科普材料中区分任务目标、过程和结果。数学用单位圆核对三角恒等式，检查半角符号与代换遗漏的角。语文从古诗和写景文章中辨认季节线索，选取细节描述自己喜爱的季节。道德与法治从日常学习经历中练习提问、求助和安排时间。新增 55 个知识点、132 道诊断题和 83 条图谱关系，其中 24 条跨学科。 [沪教八下英语太空探索](../../content/textbooks/english-junior-shanghai-grade8-lower-space-exploration.md) · [沪教数学必修第二册常用三角公式](../../content/textbooks/math-senior-shanghai-required-two-trig-identities.md) · [五四语文五上第七单元](../../content/textbooks/chinese-primary-pep-five-four-grade5-upper-seasons-and-poetry.md) · [五四道德与法治三上第一单元](../../content/textbooks/civics-primary-pep-five-four-grade3-upper-learning-owner.md)
 

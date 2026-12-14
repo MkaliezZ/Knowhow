@@ -40,3 +40,7 @@
 ## 五四学制语文五年级上册第七单元 四时景物与语言品味
 
 第七单元用古诗、雪景和白鹭片段练习看景、批注与品味词语，再用观察笔记支持季节习作。14项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-seasons-and-poetry.md)
+
+## 五四学制语文五年级上册第八单元 读书方法与荐读表达
+
+第八单元围绕文言注释、读书回忆、比较阅读、荐读习作和语文园地练习提炼要点、记录出处与向同学讲清荐读理由。18项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-five-four-grade5-upper-reading-and-recommendation.md)
