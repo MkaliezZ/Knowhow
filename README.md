@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 28,420 个知识点和发展目标，以及 144,671 道诊断题。42,706 条关系包含 34,218 条学科内关系和 8,488 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 12,347 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 6,715 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,370 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 28,477 个知识点和发展目标，以及 144,921 道诊断题。42,808 条关系包含 34,275 条学科内关系和 8,533 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 12,404 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 6,759 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,370 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、物理增加 125 个选练入口。英语按句意选择词汇表 II 中的单词或短语。数学按海拔差换算每百米温差，比较两个频率的差与比。语文从诗句和观察记录中找出景物变化的线索。物理沿光路判断反射和折射，解释平面镜成像。新增 57 个知识点、250 道诊断题和 102 条图谱关系，其中 45 条跨学科。 [接力版英语五下词汇表 II](content/textbooks/english-primary-jieli-grade5-lower-2018-vocabulary-list-ii-coverage.md) · [人教版数学八下章首、复习与实践](content/textbooks/math-pep-eight-lower-chapter-review.md) · [五四学制语文二下第六单元](content/textbooks/chinese-primary-pep-54-two-lower-nature.md) · [北师大版物理八上光现象](content/textbooks/physics-bnu-guo-eight-upper-light.md)
 
 英语、数学、语文、物理增加 84 个选练入口。英语根据具体句子分辨词义，核对词表中的单词和短语。数学核对直线交点是否落在两段道路上，按实际时距比较数列的变化。语文结合寓言中的前因后果，找出人物建议成立的条件。物理从振动、传播和回声解释听到的声音，再比较隔音效果。新增 39 个知识点、168 道诊断题和 70 条图谱关系，其中 29 条跨学科。 [接力版英语五下词汇表辨义与应用](content/textbooks/english-primary-jieli-grade5-lower-2018-vocabulary-list-i-coverage.md) · [沪教版数学选择性必修第一册章首探究](content/textbooks/math-senior-shanghai-selective-one-chapter-openings.md) · [五四学制语文二下第五单元](content/textbooks/chinese-primary-pep-54-two-lower-fables.md) · [北师大版物理八上声现象](content/textbooks/physics-bnu-guo-eight-upper-sound.md)
 
