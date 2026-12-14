@@ -262,6 +262,10 @@
 
 沪教版数学四上第 58–77 页有 20 组原页练习，从对折纸片到用分数和倍数描述同一组数据。 [分数的初步认识](../textbooks/math-primary-shanghai-four-upper-fractions.md)
 
+## 沪教版五四学制四年级上册《简便计算、方位与度量衡》
+
+沪教版数学四上从印刷第 15–24 页和第 52–57 页中选取 13 页，练习简便计算、读方位盘和核对古今计量标准。 [简便计算、方位与度量衡](../textbooks/math-primary-shanghai-four-upper-directions-measures.md)
+
 ## 沪教版五四学制四年级上册《运算律》
 
 沪教版数学四上第 40–51 页有 12 组原页练习，从按级读数到判断近似值的范围。 [数级和近似数](../textbooks/math-primary-shanghai-four-upper-large-numbers.md)

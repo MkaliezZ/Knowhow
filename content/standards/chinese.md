@@ -24,3 +24,7 @@
 ## 统编语文五四学制小学四年级上册
 
 五四学制四年级上册第二单元设有提问、证据核对和表达的原页选练。 [原页索引与活动](../textbooks/chinese-primary-pep-five-four-grade4-upper.md)
+
+## 高中选择性必修上册第三单元 小说细读与表达
+
+用人物的言行细节、叙述者的把握程度、图文的各自证据和写作留白，练习外国小说细读与简洁改写。15项课堂活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-senior-pep-selective-upper-fiction-close-reading.md)
