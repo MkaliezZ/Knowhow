@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 27,281 个知识点和发展目标，以及 141,320 道诊断题。40,764 条关系包含 33,058 条学科内关系和 7,706 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 11,208 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,877 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,362 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 27,281 个知识点和发展目标，以及 141,320 道诊断题。40,790 条关系包含 33,058 条学科内关系和 7,732 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 11,208 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 5,906 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,362 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+历史跨科选练新增 26 条跨学科先修关系。能直接连接其他学科的历史知识点从 698 增至 724，历史在库点共 1,362 个。读阿尔及利亚独立年表时，先辨认两次表决各自要决定的事。读秦币示意图时，先沿箭头找出统一后的形制，再查各地何时实际换用。 [历史跨科练习](content/standards/history.md#用年表和图例核对史料)
 
 英语、数学、语文、化学增加 69 个选练入口。英语从食品主题的阅读材料中查找步骤和记录，结合图表核实信息。数学由圆柱展开图比较容量，用相似截面求锥体和台体的度量。语文根据故事中的条件和结果，梳理人物的判断过程。化学从模型和图表中辨认共价键，比较分子的空间结构。新增 51 个知识点、138 道诊断题和 77 条图谱关系，其中 25 条跨学科。 [沪教九上英语第六单元](content/textbooks/english-junior-shanghai-grade9-upper-food-and-health.md) · [沪教数学必修第三册柱体和锥体](content/textbooks/math-senior-shanghai-required-three-prisms-cones.md) · [五四语文五下第五单元](content/textbooks/chinese-primary-pep-54-five-lower-story-reasoning-and-revision.md) · [鲁科化学选择性必修第二册共价键](content/textbooks/chemistry-senior-luke-selective-two-bonding-and-shape-evidence.md)
 

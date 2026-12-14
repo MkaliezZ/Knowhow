@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 11,208 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+历史跨科选练新增 26 条跨学科先修关系。能直接连接其他学科的历史知识点从 698 增至 724，历史在库点共 1,362 个。读阿尔及利亚独立年表时，先辨认两次表决各自要决定的事。读秦币示意图时，先沿箭头找出统一后的形制，再查各地何时实际换用。 [历史跨科练习](../../content/standards/history.md#用年表和图例核对史料)
+
 英语、数学、语文、化学增加 69 个选练入口。英语从食品主题的阅读材料中查找步骤和记录，结合图表核实信息。数学由圆柱展开图比较容量，用相似截面求锥体和台体的度量。语文根据故事中的条件和结果，梳理人物的判断过程。化学从模型和图表中辨认共价键，比较分子的空间结构。新增 51 个知识点、138 道诊断题和 77 条图谱关系，其中 25 条跨学科。 [沪教九上英语第六单元](../../content/textbooks/english-junior-shanghai-grade9-upper-food-and-health.md) · [沪教数学必修第三册柱体和锥体](../../content/textbooks/math-senior-shanghai-required-three-prisms-cones.md) · [五四语文五下第五单元](../../content/textbooks/chinese-primary-pep-54-five-lower-story-reasoning-and-revision.md) · [鲁科化学选择性必修第二册共价键](../../content/textbooks/chemistry-senior-luke-selective-two-bonding-and-shape-evidence.md)
 
 英语、数学、语文、物理增加 80 个选练入口。英语从访谈和调查中提取爱好信息，练习写影评。数学用垂直于棱的截面量二面角，用公垂线段确定异面直线间的距离。语文结合人物外貌、话语和具体事例写出人物特点。物理根据纸面图示判断电场方向，比较距离改变前后的静电力。新增 57 个知识点、160 道诊断题和 83 条图谱关系，其中 22 条跨学科。 [沪教九上英语第五单元 My time, my joy](../../content/textbooks/english-junior-shanghai-grade9-upper-my-time-my-joy.md) · [沪教数学必修第三册二面角与空间距离](../../content/textbooks/math-senior-shanghai-required-three-planes-skew-distance.md) · [五四语文五下第四单元](../../content/textbooks/chinese-primary-pep-54-five-lower-portraits-and-representative-scenes.md) · [鲁科物理必修第三册第一章](../../content/textbooks/physics-senior-luke-required-third-electrostatics.md)

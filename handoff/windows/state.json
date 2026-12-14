@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_food_reading_prisms_cones_narrative_reasoning_and_bonding",
+  "latest_verified_batch": "connect_history_to_timelines_maps_and_records",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -129528,6 +129528,229 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_history_to_timelines_maps_and_records": {
+    "baseline_commit": "2b0656d5da5a006164b53a40be5e4a13dac90dca",
+    "previous": {
+      "topics": 27281,
+      "diagnostic_questions": 141320,
+      "links": 40764,
+      "cross_subject_links": 7706
+    },
+    "current": {
+      "topics": 27281,
+      "diagnostic_questions": 141320,
+      "links": 40790,
+      "cross_subject_links": 7732
+    },
+    "activities": 0,
+    "scope": "从六门学科迁移时间线、图例和记录核对方法，区分史料能证明的事实与仍需核查的解释。",
+    "priority_nine": {
+      "topics": 11208,
+      "paired": 11208,
+      "diagnostic_questions": 106019
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1806,
+      "diagnostic_questions": 8233
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1010,
+    "strict_book_gaps_after": 1010,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 101,
+      "other_eight": 909
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 26,
+    "cross_subject_links": 26,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "chinese.align-multiple-source-claims-before-drawing-a-conclusion",
+        "unlocks": "history.african-resistance-egypt-sudan-and-local-political-outcomes",
+        "strength": "helpful",
+        "reason": "把两地材料按时期和参与者分别对齐，再比较动员方式与控制变化，避免把一地的结局套给另一地。"
+      },
+      {
+        "prerequisite": "english.historic-timeline-distinguish-event-column-from-change",
+        "unlocks": "history.algeria-evian-ceasefire-referenda-and-transfer",
+        "strength": "helpful",
+        "reason": "沿用时间轴中分写事件与后续变化的办法，给协议、两次表决和独立分别标日期，并说明每次表决解决什么问题。"
+      },
+      {
+        "prerequisite": "civics.verify-administrative-power-list-and-case-action-records",
+        "unlocks": "history.provisional-constitution-countersignature-and-executive-checks",
+        "strength": "helpful",
+        "reason": "把行政行为的规则依据与实际办理分栏，先读副署和议决条款，再找具体文书查程序有没有执行。"
+      },
+      {
+        "prerequisite": "chinese.mark-a-historical-work-s-reconstruction-separately-from-a-record",
+        "unlocks": "history.beiyang-constitutional-interruptions-and-competing-legitimacy",
+        "strength": "helpful",
+        "reason": "先标出谁亲历、谁转述，再对照通电和公报的发布者，区分各方的共和主张与实际任职记录。"
+      },
+      {
+        "prerequisite": "chinese.build-a-verified-timeline-from-original-and-recollected-materials",
+        "unlocks": "history.reform-era-theory-congress-texts-and-historical-questions",
+        "strength": "helpful",
+        "reason": "把有日期的原件和后来的回顾分列，核实某一理论最初回应的问题，再查它在后续文件中的定位。"
+      },
+      {
+        "prerequisite": "chinese.check-that-a-quotation-supports-the-claim-it-is-used-for",
+        "unlocks": "history.new-era-stage-judgment-social-needs-and-evidence",
+        "strength": "helpful",
+        "reason": "回到报告原文逐条圈出判断对象，分别给阶段、主要矛盾和基本国情配上能支持该判断的引文。"
+      },
+      {
+        "prerequisite": "english.pep-wildlife-read-a-proposal-without-claiming-observed-effect",
+        "unlocks": "history.new-era-guiding-theory-and-twentieth-congress-stages",
+        "strength": "helpful",
+        "reason": "按已经观察到的结果与预计变化分栏，辨明报告中哪些句子设定发展目标，哪些成效还需另查数据。"
+      },
+      {
+        "prerequisite": "geography.match-product-symbols-to-the-area-that-was-actually-mapped",
+        "unlocks": "history.berlin-conference-claims-rules-and-effective-control",
+        "strength": "helpful",
+        "reason": "先按图例判断着色或标记的范围，再查势力范围图上每块区域表示谁的声称，实际管辖另用地方记录检验。"
+      },
+      {
+        "prerequisite": "chinese.order-a-news-story-by-importance-and-use-chronology-for-evidence",
+        "unlocks": "history.ethiopia-adwa-battle-treaty-and-diplomatic-recognition",
+        "strength": "helpful",
+        "reason": "把消息按重要性排列的内容还原成事件顺序，再用日期区分战事结果、和约签署与各方外交承认。"
+      },
+      {
+        "prerequisite": "geography.china-market-connections-export-and-import-fairs",
+        "unlocks": "history.qing-export-armorial-porcelain-orders-and-production",
+        "strength": "helpful",
+        "reason": "分别沿订单与货物流向追踪顾客和作坊，把图样传入、瓷器制作及运往销售地标在相应地点。"
+      },
+      {
+        "prerequisite": "science.distinguish-a-rebuilt-historical-instrument-from-its-original",
+        "unlocks": "history.corroborate-jarmo-dwelling-remains-with-later-housing-narratives",
+        "strength": "helpful",
+        "reason": "先分开旧记载与实物检验，再判断遗址房屋能证明哪些结构，后世叙述对早期居住状况能说明多少。"
+      },
+      {
+        "prerequisite": "science.direction-arrow-source-to-destination",
+        "unlocks": "history.read-qin-currency-standardization-diagram",
+        "strength": "helpful",
+        "reason": "读清示意图上箭头的起点和终点，指出归并后的钱币形制，再查地方流通记录判定实际换用时间。"
+      },
+      {
+        "prerequisite": "math.currency-denominations-equivalent-exchange",
+        "unlocks": "history.compare-renminbi-face-value-across-note-series",
+        "strength": "helpful",
+        "reason": "先统一币值单位核对票面金额，再以发行标志和版别说明区分面额相同的两张纸币。"
+      },
+      {
+        "prerequisite": "civics.separate-the-date-of-a-constitution-from-the-date-a-commemoration-was-established",
+        "unlocks": "history.trace-franc-minting-to-national-currency-standard",
+        "strength": "helpful",
+        "reason": "把年表中同一名称下的不同事件拆开，分别登记币名出现、首次铸造与全国通用标准确立的日期。"
+      },
+      {
+        "prerequisite": "math.compare-a-live-data-summary-with-a-fixed-snapshot-cutoff",
+        "unlocks": "history.separate-aiib-membership-snapshot-from-project-evidence",
+        "strength": "helpful",
+        "reason": "把成员数和统计截止日写在一起，比较不同名单时先核时点，评价项目效果再查实施前后的具体记录。"
+      },
+      {
+        "prerequisite": "chinese.compare-the-coverage-window-of-two-news-headlines",
+        "unlocks": "history.trace-income-tax-enactment-to-recorded-collection",
+        "strength": "helpful",
+        "reason": "按报道日期分清公布时间和所报道的事件时间，再用条例和征收记录核对公布、施行、实征三个时点。"
+      },
+      {
+        "prerequisite": "chinese.match-caption-table-and-scope",
+        "unlocks": "history.use-multiple-mawangdui-find-types-without-treating-one-tomb-as-a-household-sample",
+        "strength": "helpful",
+        "reason": "把墓葬出土物的图注与分类记录逐一对齐，分别指出服饰、绘画和文献可以支持哪一项判断。"
+      },
+      {
+        "prerequisite": "english.pep-wildlife-infer-poster-reader-from-language-and-request",
+        "unlocks": "history.ashoka-kandahar-greek-aramaic-edict-and-local-public",
+        "strength": "helpful",
+        "reason": "从称呼和行动要求推测文字面向谁，再查双语铭文的语种、用词和出土地能否共同支持读者判断。"
+      },
+      {
+        "prerequisite": "math.read-count-table-intersection",
+        "unlocks": "history.separate-looms-workshops-and-workers-before-comparing-craft-scale",
+        "strength": "helpful",
+        "reason": "先按行名确定地点或时期，再看列名数的是织机、作坊还是工人，按同一单位比较规模。"
+      },
+      {
+        "prerequisite": "math.stat-interpret-repeated-identifiers-in-a-valid-with-replacement-sample",
+        "unlocks": "history.deduplicate-community-facility-addresses-across-service-categories",
+        "strength": "helpful",
+        "reason": "把同一对象多次出现与不同对象分开，按地址核设施数，再按服务名称核种类数。"
+      },
+      {
+        "prerequisite": "chinese.keep-a-proposed-explanation-separate-from-reported-facts",
+        "unlocks": "history.distinguish-discovered-remains-from-a-proposed-archaeological-function",
+        "strength": "helpful",
+        "reason": "将已观察到的遗迹特征和提出的用途解释写成两句，给后一项补上还需要核验的证据。"
+      },
+      {
+        "prerequisite": "math.align-different-unit-time-series-by-year-and-compare-only-within-series-changes",
+        "unlocks": "history.africa-year-1960-independence-and-decolonization-sequences",
+        "strength": "helpful",
+        "reason": "把各地区的独立记录按年份对齐，核清每年新增数和历年累计数，判断集中增长发生在哪一年。"
+      },
+      {
+        "prerequisite": "geography.locate-a-candidate-by-reading-heat-and-wetness-layers-before-the-climate-map",
+        "unlocks": "history.late-qing-leased-zones-influence-zones-and-property-right-labels",
+        "strength": "helpful",
+        "reason": "把分期地图分层对读，分清图上标出的租借地与势力范围，再用条约核对实际授予的权利。"
+      },
+      {
+        "prerequisite": "chinese.select-evidence-by-its-relevance-coverage-and-attribution",
+        "unlocks": "history.un-1514-decolonization-principles-and-territorial-implementation",
+        "strength": "helpful",
+        "reason": "给每项主张核对论据的覆盖范围，用联大文件说明原则，用当地记录检验原则落实到了哪一步。"
+      },
+      {
+        "prerequisite": "chinese.causal-claim-alternative-explanation",
+        "unlocks": "history.sequence-hankou-harbor-market-and-specialized-trade-streets",
+        "strength": "helpful",
+        "reason": "先排出开港、交通和街市形成的先后，再检验其他条件能否解释变化，避免只凭时间先后认定原因。"
+      },
+      {
+        "prerequisite": "math.sample-representativeness",
+        "unlocks": "history.tang-foreign-market-ceramics-motif-and-distribution",
+        "strength": "helpful",
+        "reason": "先考虑样本由哪条航线、哪次装船留下，再判断一批瓷器的纹样能在多大范围内代表海外需求。"
+      }
+    ],
+    "history_graph_coverage": {
+      "history_topics": 1362,
+      "history_cross_before": 698,
+      "history_cross_after": 724
+    },
+    "verification": {
+      "release_sha256": "8780b46252f2560658a2bbab6259dae40f3388815ff3bc90e23d8619032b3475",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 26,
+      "cross_subject_browser_checks": 26,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 26,
+        "proof_sha256": "2e244485a1d0657c98667b24856c485904c749cc4c0459312c489a8d45ccc9f1"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
