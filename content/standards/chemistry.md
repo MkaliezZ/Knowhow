@@ -116,6 +116,10 @@
 | 11 | 112 | 451 | 428 | 23 |
 | 12 | 108 | 429 | 393 | 36 |
 
+## 鲁科版选择性必修3烃的结构与物性
+
+第一章第3节有9组原页选练，涵盖同条件物性、环位编号、稠合模型、等键长证据与组成判据。 [按原页选练](../textbooks/chemistry-senior-luke-selective-three-hydrocarbon-model-and-data.md)
+
 ## 历史选修《化学与生活》
 
 第四章的七个活动使用教材的排放数据、垃圾清运量与成分图、包装材料标记和回收讨论，训练学生按相同范围比指标、按实际产物读账。 [按原页选练](../textbooks/chemistry-senior-pep-chemistry-and-life.md)

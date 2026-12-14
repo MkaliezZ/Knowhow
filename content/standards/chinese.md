@@ -160,3 +160,7 @@
 ## 五四学制语文三年级下册第一单元 亲近动物植物
 
 读诗想象春景，区分所见与联想，练习听清推荐理由并把植物观察写清楚。24项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-spring-observations.md)
+
+## 五四学制语文三年级下册第二单元 寓言与看图写话
+
+按选择和结果读寓言，体会说话人的语气，练习劝告、看图写话和写通知。23项活动各配一道基础题和一道迁移题。 [按原页选练](../textbooks/chinese-primary-pep-54-three-lower-fables-and-picture-writing.md)
