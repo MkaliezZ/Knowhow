@@ -96793,6 +96793,21 @@
             "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual.q1",
             "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual.q3"
           ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 点到直线的距离与复习",
+          "chapter": "1.4 点到直线的距离 · 第25页 · 用法向量的长度归一化点到直线的距离",
+          "location": "印刷第 25 页（国家平台第 32 图）。将点的坐标代入直线的一般式，再把所得数的绝对值除以法向量的长度。改变方程的整体倍数不改变距离。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/32.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual.shs-sel1-distance-p25-basic",
+            "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual.shs-sel1-distance-p25-transfer"
+          ]
         }
       ]
     },
@@ -96912,6 +96927,21 @@
           "diagnostic_questions": [
             "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines.q1",
             "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines.pep-a-review-3-2a-transfer"
+          ]
+        },
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 点到直线的距离与复习",
+          "chapter": "1.4 点到直线的距离 · 第26页 · 统一一般式的法向系数再求平行线间距",
+          "location": "印刷第 26 页（国家平台第 33 图）。两个一般式的一次项系数统一后，常数项差的绝对值除以法向量的模，得到两直线之间的距离。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/33.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines.shs-sel1-distance-p26-basic",
+            "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines.shs-sel1-distance-p26-transfer"
           ]
         }
       ]
@@ -147240,6 +147270,186 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance",
+      "title": "由点到直线的距离反求坐标并保留两侧解",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 点到直线的距离与复习",
+      "section": "1.4 点到直线的距离",
+      "goal": "能由点到直线的距离反求坐标并保留两侧解，并用题中条件说明理由。",
+      "explanation": "由距离条件得到绝对值方程时，直线两侧都可能存在合适的点。先列出两个方向的解，再用题设限制筛选。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 点到直线的距离与复习",
+          "chapter": "1.4 点到直线的距离 · 第27页 · 由点到直线的距离反求坐标并保留两侧解",
+          "location": "印刷第 27 页（国家平台第 34 图）。由距离条件得到绝对值方程时，直线两侧都可能存在合适的点。先列出两个方向的解，再用题设限制筛选。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/34.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance.shs-sel1-distance-p27-basic",
+            "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance.shs-sel1-distance-p27-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes",
+      "title": "把坐标关系写成带有坐标轴含义的运动记录",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 点到直线的距离与复习",
+      "section": "课后阅读 · 解析几何的诞生",
+      "goal": "能把坐标关系写成带有坐标轴含义的运动记录，并用题中条件说明理由。",
+      "explanation": "用有序数对描述一个点，再把平面上的几何关系写成方程。用于运动记录时，先说明两轴各自表示哪一个量。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 点到直线的距离与复习",
+          "chapter": "课后阅读 · 解析几何的诞生 · 第28页 · 把坐标关系写成带有坐标轴含义的运动记录",
+          "location": "印刷第 28 页（国家平台第 35 图）。用有序数对描述一个点，再把平面上的几何关系写成方程。用于运动记录时，先说明两轴各自表示哪一个量。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/35.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes.shs-sel1-distance-p28-basic",
+            "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes.shs-sel1-distance-p28-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation",
+      "title": "把几何条件与代数关系相互检验",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 点到直线的距离与复习",
+      "section": "课后阅读 · 解析几何的诞生",
+      "goal": "能把几何条件与代数关系相互检验，并用题中条件说明理由。",
+      "explanation": "把图形写成方程时，既要检查图形上的点是否满足方程，也要检查满足方程的点是否都在该图形上。代入一个点只能检验这个例子。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 点到直线的距离与复习",
+          "chapter": "课后阅读 · 解析几何的诞生 · 第29页 · 把几何条件与代数关系相互检验",
+          "location": "印刷第 29 页（国家平台第 36 图）。把图形写成方程时，既要检查图形上的点是否满足方程，也要检查满足方程的点是否都在该图形上。代入一个点只能检验这个例子。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/36.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation.shs-sel1-distance-p29-basic",
+            "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation.shs-sel1-distance-p29-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.select-a-line-equation-form-that-survives-the-given-data",
+      "title": "根据给定数据检查直线方程形式是否适用",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 点到直线的距离与复习",
+      "section": "内容提要",
+      "goal": "能根据给定数据检查直线方程形式是否适用，并用题中条件说明理由。",
+      "explanation": "点斜式需要斜率存在，截距式需要两个非零截距。一般式的一次项系数不能同时为零。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 点到直线的距离与复习",
+          "chapter": "内容提要 · 第30页 · 根据给定数据检查直线方程形式是否适用",
+          "location": "印刷第 30 页（国家平台第 37 图）。点斜式需要斜率存在，截距式需要两个非零截距。一般式的一次项系数不能同时为零。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/37.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.select-a-line-equation-form-that-survives-the-given-data.shs-sel1-distance-p30-basic",
+            "math.select-a-line-equation-form-that-survives-the-given-data.shs-sel1-distance-p30-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes",
+      "title": "从等腰直角三角形面积找全两轴上的有向截距",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 点到直线的距离与复习",
+      "section": "第1章复习题",
+      "goal": "能从等腰直角三角形面积找全两轴上的有向截距，并用题中条件说明理由。",
+      "explanation": "两轴上的截距可以有不同符号。直角边长由绝对值给出，利用面积确定长度后还须按象限讨论符号。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 点到直线的距离与复习",
+          "chapter": "第1章复习题 · 第31页 · 从等腰直角三角形面积找全两轴上的有向截距",
+          "location": "印刷第 31 页（国家平台第 38 图）。两轴上的截距可以有不同符号。直角边长由绝对值给出，利用面积确定长度后还须按象限讨论符号。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/38.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes.shs-sel1-distance-p31-basic",
+            "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes.shs-sel1-distance-p31-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring",
+      "title": "计算点到线段的距离前先检查垂足是否在线段上",
+      "subject": "数学",
+      "grade": 11,
+      "band": "高中",
+      "source": "moe-senior-math-2025",
+      "unit": "第1章 · 点到直线的距离与复习",
+      "section": "第1章复习题",
+      "goal": "能计算点到线段的距离前先检查垂足是否在线段上，并用题中条件说明理由。",
+      "explanation": "点到直线的垂足若在线段上，最短距离是垂线段长。若垂足落在延长线上，需要比较到两个端点的距离。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版",
+          "volume": "选择性必修 第一册",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第1章 · 点到直线的距离与复习",
+          "chapter": "第1章复习题 · 第32页 · 计算点到线段的距离前先检查垂足是否在线段上",
+          "location": "印刷第 32 页（国家平台第 39 图）。点到直线的垂足若在线段上，最短距离是垂线段长。若垂足落在延长线上，需要比较到两个端点的距离。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c142386a-85de-4c44-bb42-29a70b50056e.t/zh-CN/1772437743704/transcode/image/39.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c142386a-85de-4c44-bb42-29a70b50056e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring.shs-sel1-distance-p32-basic",
+            "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring.shs-sel1-distance-p32-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -186308,6 +186518,54 @@
       "unlocks": "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path",
       "strength": "helpful",
       "reason": "先核对入射角和反射角相等，再把入射段关于镜面作对称。对称后的入射段与反射段能连成直线，便可用坐标确定反射点。"
+    },
+    {
+      "prerequisite": "math.absolute-value-distance-origin-and-two-possible-points",
+      "unlocks": "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance",
+      "strength": "helpful",
+      "reason": "在数轴上，到同一点距离相同的两个位置通常分列两侧。用绝对值给出的点线距离反求坐标时，也要列出正负两个可能值。"
+    },
+    {
+      "prerequisite": "math.read-pair-solutions-of-a-two-variable-equation-as-points-on-a-line",
+      "unlocks": "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes",
+      "strength": "helpful",
+      "reason": "把有序数对看作方程的解，就能用代入法检验图上的点，再对照坐标轴解释时间和距离。"
+    },
+    {
+      "prerequisite": "physics.plot-paired-velocity-and-time-readings-without-confusing-the-graph-with-the-route",
+      "unlocks": "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes",
+      "strength": "helpful",
+      "reason": "读运动记录时先确认横轴是时间、纵轴记录什么量，再把一个时刻及对应的量写成有序数对，避免把图线误当成运动路线。"
+    },
+    {
+      "prerequisite": "math.converse-swap-hypothesis-conclusion-test-counterexample",
+      "unlocks": "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation",
+      "strength": "helpful",
+      "reason": "把图形条件和方程条件互换，分两个方向检验。只要找到符合方程却在图形外的点，就能说明取值限制不完整。"
+    },
+    {
+      "prerequisite": "math.analytic-recognize-when-position-and-direction-data-determine-exactly-one-planar-line",
+      "unlocks": "math.select-a-line-equation-form-that-survives-the-given-data",
+      "strength": "helpful",
+      "reason": "先确定给出的点与方向或截距是否够用，再检查选用的方程有没有排除某些方向。"
+    },
+    {
+      "prerequisite": "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings",
+      "unlocks": "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes",
+      "strength": "helpful",
+      "reason": "用两轴上带符号的截距确定直线时，先由面积求出直角边长，再根据象限分别确定截距的符号。"
+    },
+    {
+      "prerequisite": "math.derive-line-circle-position-from-perpendicular-distance-and-radius",
+      "unlocks": "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring",
+      "strength": "helpful",
+      "reason": "直线上的垂足给出最短距离。线段有两个端点，若垂足落在延长线上，要改为比较到端点的距离。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring",
+      "strength": "helpful",
+      "reason": "比例尺把图上的长度换算成实际的直线距离。先检查最近的位置是否在图示路段内，再把求出的图上距离换成米。"
     }
   ],
   "questions": [
@@ -534426,6 +534684,238 @@
       ],
       "correct": 1,
       "feedback": "连线方程为 y＝x/3−2。令 y＝0 得 x＝6，超出实际镜段，因此不能完成这次反射。"
+    },
+    {
+      "id": "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual.shs-sel1-distance-p25-basic",
+      "topic": "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual",
+      "transfer": false,
+      "hint": "计算分子的绝对值和法向量的模。",
+      "type": "number",
+      "prompt": "点（2，1）到直线 3x＋4y−20＝0 的距离是多少？",
+      "value": 2,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "代入得−10，取绝对值得10。法向量的长度为5，故距离为2。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual.shs-sel1-distance-p25-transfer",
+      "topic": "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual",
+      "transfer": true,
+      "hint": "同时检查分子与分母的倍数。",
+      "type": "choice",
+      "prompt": "同一条直线从 3x＋4y−20＝0 改写为 −6x−8y＋40＝0。同一点到它的距离怎样变化？",
+      "options": [
+        "变成原来的两倍",
+        "变成原来的一半",
+        "不变",
+        "变成原距离的相反数"
+      ],
+      "correct": 2,
+      "feedback": "分子的绝对值和分母都变为原来的两倍，比值不变。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines.shs-sel1-distance-p26-basic",
+      "topic": "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines",
+      "transfer": false,
+      "hint": "把第二个方程的两边都除以2。",
+      "type": "number",
+      "prompt": "直线 3x＋4y＝5 和 6x＋8y＝40 的间距是多少？",
+      "value": 3,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "第二个方程化为3x＋4y＝20，常数差为15，除以5得到3。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines.shs-sel1-distance-p26-transfer",
+      "topic": "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines",
+      "transfer": true,
+      "hint": "注意第二条边界的法向量方向相反。",
+      "type": "number",
+      "prompt": "两条平行边界分别为 5x−12y＝13 与 −10x＋24y＝52。它们相距多少个单位？",
+      "value": 3,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "第二式除以−2得5x−12y＝−26。常数差为39，法向量长13，间距为3。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance.shs-sel1-distance-p27-basic",
+      "topic": "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance",
+      "transfer": false,
+      "hint": "横坐标与2相差5。",
+      "type": "choice",
+      "prompt": "点（a，4）到直线 x＝2 的距离为5。a 的全部可能值是哪一组？",
+      "options": [
+        "−3 和7",
+        "只有7",
+        "−7 和3",
+        "只有−3"
+      ],
+      "correct": 0,
+      "feedback": "由 a−2＝5 或 a−2＝−5，得 a＝7 或 a＝−3。"
+    },
+    {
+      "id": "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance.shs-sel1-distance-p27-transfer",
+      "topic": "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance",
+      "transfer": true,
+      "hint": "先求出两侧的解，再选择负数。",
+      "type": "number",
+      "prompt": "在等比例坐标图上，点（a，0）到 3x＋4y−6＝0 的距离为3，且点在纵轴左侧。求 a。",
+      "value": -3,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "绝对值方程为 3a−6＝±15，得到 a＝7 或−3。位于纵轴左侧时取−3。"
+    },
+    {
+      "id": "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes.shs-sel1-distance-p28-basic",
+      "topic": "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes",
+      "transfer": false,
+      "hint": "先看第一个坐标对应哪一轴。",
+      "type": "choice",
+      "prompt": "图的横轴表示时间 t，单位为秒，纵轴表示离起点的距离 d，单位为米。点（3，8）表示什么？",
+      "options": [
+        "8秒走了3米",
+        "第3秒末离起点8米",
+        "每秒走8米",
+        "沿地面向右走3米再向上走8米"
+      ],
+      "correct": 1,
+      "feedback": "横坐标3表示3秒，纵坐标8表示此时离起点8米。仅凭这个点无法判定每秒走多远。"
+    },
+    {
+      "id": "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes.shs-sel1-distance-p28-transfer",
+      "topic": "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes",
+      "transfer": true,
+      "hint": "检查方程和时间范围两个条件。",
+      "type": "choice",
+      "prompt": "在同样的时间与距离坐标系中，0至6秒内的记录满足 d＝2t＋1。哪个点在这段记录上？",
+      "options": [
+        "（2，4）",
+        "（5，10）",
+        "（7，15）",
+        "（4，9）"
+      ],
+      "correct": 3,
+      "feedback": "t＝4时 d＝9，且时间在范围内。（7，15）虽满足等式，却超过记录范围。"
+    },
+    {
+      "id": "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation.shs-sel1-distance-p29-basic",
+      "topic": "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation",
+      "transfer": false,
+      "hint": "两个不同点确定唯一的直线。",
+      "type": "choice",
+      "prompt": "想判断方程 y＝2x 是否恰好表示经过原点和（1，2）的整条直线，哪种理由充分？",
+      "options": [
+        "方程中有两个字母",
+        "代入原点成立",
+        "它表示一条直线，且两个给定的不同点都满足方程",
+        "图上有一个点的纵坐标是2"
+      ],
+      "correct": 2,
+      "feedback": "先确认方程表示直线，再验证两个不同点属于它，便可确定是所求直线。"
+    },
+    {
+      "id": "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation.shs-sel1-distance-p29-transfer",
+      "topic": "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation",
+      "transfer": true,
+      "hint": "找一个满足等式却在线段外的点。",
+      "type": "choice",
+      "prompt": "一位同学把从原点到（2，4）的线段写成 y＝2x。哪个点能直接说明他还需要补充取值限制？",
+      "options": [
+        "（3，6）",
+        "（1，2）",
+        "（2，4）",
+        "（1，3）"
+      ],
+      "correct": 0,
+      "feedback": "（3，6）满足方程，但横坐标大于2。要表示这条线段还需限定0≤x≤2。"
+    },
+    {
+      "id": "math.select-a-line-equation-form-that-survives-the-given-data.shs-sel1-distance-p30-basic",
+      "topic": "math.select-a-line-equation-form-that-survives-the-given-data",
+      "transfer": false,
+      "hint": "直线通过原点意味着纵截距为0。",
+      "type": "choice",
+      "prompt": "直线通过原点且斜率为3。下列哪种写法既正确又不涉及除以零？",
+      "options": [
+        "x/0＋y/0＝1",
+        "y＝3x",
+        "x＝3",
+        "y＝3"
+      ],
+      "correct": 1,
+      "feedback": "斜率为3且纵截距为0，可写成 y＝3x。不能把0作为截距式的分母。"
+    },
+    {
+      "id": "math.select-a-line-equation-form-that-survives-the-given-data.shs-sel1-distance-p30-transfer",
+      "topic": "math.select-a-line-equation-form-that-survives-the-given-data",
+      "transfer": true,
+      "hint": "检查水平和竖直两种方向是否都包含在内。",
+      "type": "choice",
+      "prompt": "要统一记录所有经过（5，−2）的直线，包括竖直线。下列哪一族方程可以做到？",
+      "options": [
+        "y＋2＝k（x−5），k 为实数",
+        "x＝5",
+        "x−5＝k（y＋2），k 为实数",
+        "A（x−5）＋B（y＋2）＝0，A、B 不同时为0"
+      ],
+      "correct": 3,
+      "feedback": "取 B＝0 得竖直线，取 A＝0 得水平线。其余方向也能由非零法向量表示。"
+    },
+    {
+      "id": "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes.shs-sel1-distance-p31-basic",
+      "topic": "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes",
+      "transfer": false,
+      "hint": "设两直角边都为 a，面积是 a 的平方的一半。",
+      "type": "number",
+      "prompt": "直线与两坐标轴围成面积为18平方单位的等腰直角三角形。它的横截距的绝对值是多少？",
+      "value": 6,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "a²＝36，所以边长为6，即横截距的绝对值为6。"
+    },
+    {
+      "id": "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes.shs-sel1-distance-p31-transfer",
+      "topic": "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes",
+      "transfer": true,
+      "hint": "第二象限中横坐标为负，纵坐标为正。",
+      "type": "choice",
+      "prompt": "若横截距和纵截距的绝对值都为5，并且直线要围出位于第二象限的三角形，应选哪条直线？",
+      "options": [
+        "x＋y＝5",
+        "x−y＝5",
+        "−x＋y＝5",
+        "x＋y＝−5"
+      ],
+      "correct": 2,
+      "feedback": "截距应分别为−5和5。代入截距式并化简，得到−x＋y＝5。"
+    },
+    {
+      "id": "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring.shs-sel1-distance-p32-basic",
+      "topic": "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring",
+      "transfer": false,
+      "hint": "先看垂足的横坐标是否在2与8之间。",
+      "type": "number",
+      "prompt": "线段从（2，0）到（8，0）。点（5，4）到这条线段的距离是多少？",
+      "value": 4,
+      "unit": "",
+      "tolerance": 1e-06,
+      "feedback": "垂足（5，0）在线段上，最短距离就是纵坐标差的绝对值4。"
+    },
+    {
+      "id": "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring.shs-sel1-distance-p32-transfer",
+      "topic": "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring",
+      "transfer": true,
+      "hint": "垂足在路段之外，先求到较近端点的图上距离。",
+      "type": "number",
+      "prompt": "在比例尺为1∶10000的等比例地图上，坐标以厘米计。一段直路从（2，0）到（8，0），观测点在（11，4）。观测点到这段路的最短实地直线距离是多少米？",
+      "value": 500,
+      "unit": "米",
+      "tolerance": 1e-06,
+      "feedback": "垂足（11，0）在路段之外。较近端点为（8，0），图上距离为5厘米。图上1厘米代表100米，实地距离为500米。"
     }
   ]
 }

@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 11,646 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 11,689 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、化学、地理增加 53 个选练入口。英语根据家庭关系和日常对话，判断同一组词在不同语境中的意思和用法。数学先判断垂足是否落在线段上，再用比例尺把地图上的最短距离换成实际距离。化学从不同的结构表示中核对原子的连接方式。地理对照气温与降水图和分布地图，寻找判断气候类型的依据。新增 43 个知识点、106 道诊断题和 61 条图谱关系，其中 18 条跨学科。 [接力版英语四下词汇辨析](../../content/textbooks/english-primary-jieli-grade4-lower-lexical-focus.md) · [沪教版数学选择性必修第一册点到直线的距离与复习](../../content/textbooks/math-senior-shanghai-selective-one-line-distance.md) · [鲁科版化学选择性必修第三册认识有机化学](../../content/textbooks/chemistry-senior-luke-selective-three-intro-and-structural-reading.md) · [湘教版地理七上世界主要气候类型](../../content/textbooks/geography-junior-hunan-seven-upper-world-climate-types-and-clouds.md)
 
 英语、数学、语文、物理增加 61 个选练入口。英语在图画词典中区分相近的词，再用单元词表和字母顺序查找表达。数学判断两条直线的位置关系，用交点核对相遇时刻和镜面上的反射点。语文从故事中找出人物的行动和理由，结合书后附表核对字词。物理用给定的功率数据区分额定值和实际值，再读图核对各段的能量分配。新增 48 个知识点、110 道诊断题和 65 条图谱关系，其中 18 条跨学科。 [接力版英语四下图画词典、词汇表和重要表达](../../content/textbooks/english-primary-jieli-grade4-lower-reference.md) · [沪教版数学选择性必修第一册两条直线的位置关系](../../content/textbooks/math-senior-shanghai-selective-one-line-positions.md) · [五四制语文三上第八单元与书后附表](../../content/textbooks/chinese-primary-pep-54-three-upper-final-unit-and-reference-tables.md) · [鲁科版物理必修第三册章末复习与闭合电路](../../content/textbooks/physics-senior-luke-required-third-chapter-review-and-closed-circuit-records.md)
 
