@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 9,788 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 107 个缺口。其余八门普通学科有 711 个在库点待配，其中艺术有 234 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 9,816 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 104 个缺口。其余八门普通学科有 711 个在库点待配，其中艺术有 234 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+数学、物理、生物、历史增加 52 个选练入口。数学从连乘、面积和单位核对幂与整式的运算。物理通过图表判读比较力学记录。生物练习区分观测单位和资料适用范围。历史结合明清社会与文化材料核对时间和证据。新增 28 个知识点、104 道诊断题和 47 条图谱关系，其中 14 条跨学科。补齐已登记的 3 处册次题组缺口。 [北师大数学七下整式的乘除](../../content/textbooks/math-junior-bnu-seven-lower-polynomial-operations.md) · [人教物理八下力学](../../content/textbooks/physics-junior-pep-eight-lower.md) · [生物原始资料判读](../../content/textbooks/biology-public-original-data-and-food-records.md) · [七下历史明清社会与文化](../../content/textbooks/history-junior.md)
 
 英语、化学、地理、科学增加 39 个选练入口。高中英语从段落关系和细节读出选课理由。化学借助成分标签和结构模型比较物质。地理补充六组原文判读，网页和作者摘要单列。华东师大版科学七下补齐九处同册原页题组。新增 24 个知识点、78 道诊断题和 44 条图谱关系，其中 15 条跨学科。补齐已登记的 9 处册次题组缺口。 [高中英语校园生活](../../content/textbooks/english-senior-pep-required-first-activities.md) · [高中化学基本营养物质](../../content/textbooks/chemistry-senior-pep-required-second.md) · [地理原始资料与方法](../../content/textbooks/geography-original-sources-and-method-evidence.md) · [华东师大版科学七下](../../content/textbooks/science-ecnu-grade7-lower-original-pages.md)
 

@@ -494,3 +494,24 @@
 | [第 78 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/83.jpg) | 把玉门关遗址的地点证据和出使图像的叙事分开 | 第78页并列玉门关遗址照片、位置说明和张骞出使西域的敦煌壁画图像，正文另给出发时点。 |
 | [第 85 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/90.jpg) | 把造纸想象图和出土纸张分别标为两类证据 | 第85页的造纸图在图注中明确标为想象图，正文另讨论纸在书写和典籍流传中的作用。 |
 | [第 89 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8fc851b4-28df-4eaa-8e55-08d63dc1fe38.t/zh-CN/1787023048582/transcode/image/94.jpg) | 从汉赋与乐府诗的题材区分文学证据的用途 | 第89页知识拓展介绍汉赋题材和写法，并区分乐府创建的歌辞与搜集整理的民间歌辞。 |
+
+## 七下明清社会经济与科技文化原页选练
+
+统编七年级下册第20至22课新增十四组原页选练。学生从田册、经济图、书影、戏台和节日资料中找出能核对的细节，并用新编材料练习标明日期、统计单位和资料出处。
+
+| 印刷页／国家平台图号 | 教材课次 | 选练目标 |
+| --- | --- | --- |
+| [116／121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/121.jpg) | 第20课 明清时期社会经济的发展 | 用田册四至与相邻地块名称核对位置 |
+| [116／121](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/121.jpg) | 第20课 明清时期社会经济的发展 | 给局部河工图标明画面范围与待核资料 |
+| [117／122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/122.jpg) | 第20课 明清时期社会经济的发展 | 用作物材料区分粮食记录和经济作物记录 |
+| [117／122](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/122.jpg) | 第20课 明清时期社会经济的发展 | 区分织机、作坊与工人三种规模单位 |
+| [118／123](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/123.jpg) | 第20课 明清时期社会经济的发展 | 用城市画判断可见活动与账册缺项 |
+| [119／124](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/124.jpg) | 第20课 明清时期社会经济的发展 | 从经济分布图分辨产区相邻与贸易线路的证据 |
+| [120／125](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/125.jpg) | 第20课 明清时期社会经济的发展 | 先对齐年份与耕地单位，再比较区间增量 |
+| [121／126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/126.jpg) | 第21课 明清时期的科技与文化 | 分开登记游记观察、整理成书和新印本时间 |
+| [121／126](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/126.jpg) | 第21课 明清时期的科技与文化 | 从《农政全书》的类目查到相关史料段落 |
+| [124／129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/129.jpg) | 第21课 明清时期的科技与文化 | 凭图注分开地名改称与地点迁移 |
+| [125／130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/130.jpg) | 第21课 明清时期的科技与文化 | 用书目“又称”线索辨认同一作品的别名 |
+| [126／131](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/131.jpg) | 第21课 明清时期的科技与文化 | 把戏台图片、演出节目与观众记录分栏 |
+| [127／132](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/132.jpg) | 第21课 明清时期的科技与文化 | 辨认卷、册和书种的记录口径 |
+| [129／134](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/134.jpg) | 第22课 活动课 我国传统节日的起源与传承 | 为节日展板逐项写明出处并标出暂缺字段 |

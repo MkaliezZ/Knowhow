@@ -165,3 +165,26 @@
 | [第 72 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/77.jpg) | 练习第3题由两次示数反求浸没物体体积，第4题用已知固体数据判断未知液体密度。 | 用同一浸没物的参比记录反求未知液体密度 |
 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/81.jpg) | 第4题由排开空气的质量和充气后本体质量核算所装货物的质量。 | 用排开空气的质量分账判断模型可载质量 |
 | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/82.jpg) | 跨学科实践提出用密度判读样品是否符合给定要求，图示仪器在容器中的位置。 | 用有效的密度读数区间核对给定允差 |
+
+## 功与简单机械的模型和记录
+
+新增 14 组教材原页选练，每组含一道基础题和一道迁移题。本版册在公库底稿有 97 个登记知识点、97 个同版配对；本次新增后分别为 111 和 111。
+
+练习依据第十一、十二章的图文阅读，核对两段做功、上下库的双向记录、杠杆假设和称量刻度。题中实验记录均为纸面设定。
+
+| 印刷页 | 教材栏目 | 学习任务 |
+| --- | --- | --- |
+| [第 86 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/91.jpg) | 第十一章 第1节 功 | 从起终高度核对改走路线后竖直力所做的功 |
+| [第 90 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/95.jpg) | 第十一章 第2节 功率 | 以同一任务的剩余功核算两段不同功率的交接 |
+| [第 93 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/98.jpg) | 第十一章 第3节 动能和势能 | 读分类限速示意并说明动能比较缺少的条件 |
+| [第 97 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/102.jpg) | 第十一章 第4节 机械能及其转化 | 用同高两次通过的成对记录核验理想守恒 |
+| [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/104.jpg) | 第十一章 第4节 科学世界 | 用上下库的双向记录区分抽水、发电和净储水 |
+| [第 100 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/105.jpg) | 第十一章 第4节 练习与应用 | 从同一侧斜面上的反向记录推断形变储能 |
+| [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/109.jpg) | 第十二章 第1节 杠杆 | 用两帧标记检验硬棒与固定支点假设 |
+| [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/111.jpg) | 第十二章 第1节 杠杆 | 从同侧杠杆图先判转向再比较力臂乘积 |
+| [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/112.jpg) | 第十二章 第1节 杠杆例题 | 从杠杆换算出的总重中扣除同位置承载盒 |
+| [第 111 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/116.jpg) | 第十二章 第2节 跨学科实践 | 比较支点位置记录，判断杆秤旧刻度能否复用 |
+| [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/120.jpg) | 第十二章 第3节 科学世界 | 在同轴轮径记录中分开角转量与边缘路程 |
+| [第 115 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/120.jpg) | 第十二章 第3节 科学世界 | 对准同一个竖直升高量后才从坡长判断理想拉力 |
+| [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/126.jpg) | 第十二章 第4节 练习与应用 | 核对显示为百分之百的记录和原始机械功 |
+| [第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/127.jpg) | 第十二章 复习与提高 | 把空载与满载两阶段的推拉上限合成取值范围 |
