@@ -46,6 +46,10 @@
 
 鲁科版高中化学选必2第2章第三、四节新增 17 组原页选练，覆盖离子极化、配位模型、导电与导热的证据、分子间作用及氢键结构。第 62 页原题继续可选。 [按原页选练](../textbooks/chemistry-senior-luke-selective-two-particle-interactions-evidence.md)
 
+## 科粤版九年级下册第六单元
+
+《金属和金属材料》新增第6页及第9–30页的23组纸面选练。练习材料判据、符号模型、成分与质量读数、锈蚀证据和回收台账。 [按原页选练](../textbooks/chemistry-junior-keyue-nine-lower-metals-chapter.md)
+
 ## 九年级
 
 人教版九年级上册的 105 个在库点均已配齐本册原页题组，涉及绪论及七个单元。 [九上化学逐页选练](../textbooks/chemistry-junior-pep-nine-upper.md)

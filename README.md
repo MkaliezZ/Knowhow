@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 28,477 个知识点和发展目标，以及 144,921 道诊断题。42,808 条关系包含 34,275 条学科内关系和 8,533 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 12,404 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 6,759 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,370 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 28,552 个知识点和发展目标，以及 145,157 道诊断题。42,931 条关系包含 34,350 条学科内关系和 8,581 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 12,479 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 6,811 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,400 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+化学、历史、地理、道德与法治增加 118 个选练入口。化学从图表和材料说明中找出判断依据。历史比较史料出处、年代和图例，区分记录与推断。地理核对自然环境、资源供需和能源数据。道德与法治练习既接纳有根据的提醒，又能说出自己的界限，再按工作记录介绍各个岗位的贡献。新增 75 个知识点、236 道诊断题和 123 条图谱关系，其中 48 条跨学科。 [科粤版化学九下第六单元金属和金属材料](content/textbooks/chemistry-junior-keyue-nine-lower-metals-chapter.md) · [统编高中历史中外历史纲要上册前三单元选页](content/textbooks/history-senior-pep-china-survey-upper-pages-2-53.md) · [人教版高中地理选择性必修3自然环境与资源](content/textbooks/geography-senior-pep-natural-environment-and-resources.md) · [五四学制道德与法治四下前两单元](content/textbooks/civics-primary-five-four-four-lower-respect-and-work.md)
 
 英语、数学、语文、物理增加 125 个选练入口。英语按句意选择词汇表 II 中的单词或短语。数学按海拔差换算每百米温差，比较两个频率的差与比。语文从诗句和观察记录中找出景物变化的线索。物理沿光路判断反射和折射，解释平面镜成像。新增 57 个知识点、250 道诊断题和 102 条图谱关系，其中 45 条跨学科。 [接力版英语五下词汇表 II](content/textbooks/english-primary-jieli-grade5-lower-2018-vocabulary-list-ii-coverage.md) · [人教版数学八下章首、复习与实践](content/textbooks/math-pep-eight-lower-chapter-review.md) · [五四学制语文二下第六单元](content/textbooks/chinese-primary-pep-54-two-lower-nature.md) · [北师大版物理八上光现象](content/textbooks/physics-bnu-guo-eight-upper-light.md)
 
