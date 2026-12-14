@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 11,425 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 11,446 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、化学、生物增加 29 个选练入口。英语结合复习页和第五单元的图文练习，核对对话中的人物和细节。化学对照材料的物态记录和取向示意图，判断模型能解释哪些性质。生物根据植物特征和生境记录，比较保护资料的统计范围。新增 21 个知识点、58 道诊断题和 31 条图谱关系，其中 10 条跨学科。 [接力版英语四下第一次复习与第五单元](../../content/textbooks/english-primary-jieli-grade4-lower-revision-1-unit-5.md) · [鲁科化学选择性必修二聚集状态](../../content/textbooks/chemistry-senior-luke-selective-two-aggregate-evidence.md) · [冀少版生物七上生物资源及其保护](../../content/textbooks/biology-junior-hebei-seven-upper-conservation-evidence.md)
 
 道德与法治跨科选练新增 19 条跨学科先修关系。能直接连接其他学科的道德与法治知识点从 302 增至 321，道德与法治在库点共 546 个。一周里有四天每天在校 6 小时，另一天在校 4 小时。用 4 × 6 + 4 算出这一周共 28 小时。想知道其中有多少时间参加社团活动，还需要查哪份记录？ [道德与法治跨科练习](../../content/standards/civics.md#算清一周在校时间)
 

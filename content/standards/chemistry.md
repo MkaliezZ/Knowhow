@@ -52,6 +52,8 @@
 
 义务教育修订版原书有83个PDF文件页，文件页比印刷页大3。五个主题的内容和学业要求、课程目标、整门学业质量、学生必做实验及可选跨学科实践分别登记。实验在若干主题再次出现时保留交叉位置，同一项只登记一次。 [修订版原书](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506aa3f5dc/1766131370_2595_20436.pdf) · [学校课程目录](https://fxzx.qpedu.cn/jhzx/kcjs/kcbz/511628.htm)
 
+鲁科版高中化学选择性必修2第3章第3节有6组原页选练，用图表核对取向、尺度与聚集结构。 [按原页选练](../textbooks/chemistry-senior-luke-selective-two-aggregate-evidence.md)
+
 | 登记内容 | 项数 |
 | --- | ---: |
 | 内容要求 | 27 |
