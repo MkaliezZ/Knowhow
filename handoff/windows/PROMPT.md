@@ -96,6 +96,8 @@
 
 九门优先学科已登记的 11,289 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 101 个缺口。其余八门普通学科有 699 个在库点待配，其中艺术有 222 个，科学有 94 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
+语文跨科选练新增 37 条跨学科先修关系。能直接连接其他学科的语文知识点从 699 增至 736，语文在库点共 1,208 个。从老师的举动推测用意时，要把看到的动作和自己的解释分开。用同样的方法读球赛片段，看看观众的神情写在哪里，哪些原因带着“也许”。 [语文跨科练习](../../content/standards/chinese.md#从看见的细节到有根据的推测)
+
 英语、数学、语文、物理增加 76 个选练入口。英语从故事细节推断人物的想法，结合上下文辨认明喻。数学按试验规则列出可能结果，比较事件的概率和重复试验中的频率。语文对照秋景描写中的比喻，把观察到的细节写进日记。物理结合电场中的位置变化，判断电势差与电势能变化的关系。新增 39 个知识点、124 道诊断题和 66 条图谱关系，其中 25 条跨学科。 [沪教九上英语第八单元](../../content/textbooks/english-junior-shanghai-grade9-upper-the-power-of-love.md) · [沪教数学必修第三册概率初步](../../content/textbooks/math-senior-shanghai-required-three-classical-probability.md) · [五四语文三上第二单元](../../content/textbooks/chinese-primary-pep-54-three-upper-autumn-and-diary.md) · [鲁科物理必修第三册电势能与电势](../../content/textbooks/physics-senior-luke-required-third-potential-evidence.md)
 
 英语、数学、语文、化学增加 65 个选练入口。英语从动作和上下文辨认人物心情，给书评找出具体依据。数学沿面和顶点核对棱数，画截面求纬线圈半径。语文从校园观察写到想象，用诗句中的声音线索还原场景。化学用电荷和粒子数核对模型，比较分子间作用对性质的影响。新增 42 个知识点、114 道诊断题和 72 条图谱关系，其中 27 条跨学科。 [沪教九上英语第七单元](../../content/textbooks/english-junior-shanghai-grade9-upper-reading-mark-twain.md) · [沪教数学必修第三册多面体与球](../../content/textbooks/math-senior-shanghai-required-three-polyhedra-spheres.md) · [五四语文三上第一单元](../../content/textbooks/chinese-primary-pep-54-three-upper-school-and-imagination.md) · [鲁科版物质结构与性质第二章第三、四节](../../content/textbooks/chemistry-senior-luke-selective-two-particle-interactions-evidence.md)

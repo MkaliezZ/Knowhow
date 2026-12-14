@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_english_literature_probability_autumn_and_electric_potential",
+  "latest_verified_batch": "connect_chinese_to_observation_context_and_inference",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -131027,6 +131027,295 @@
         "successful_jobs": 1,
         "total_edge_jobs_launched_across_attempts": 1
       }
+    }
+  },
+  "connect_chinese_to_observation_context_and_inference": {
+    "baseline_commit": "e5a7013fb1a8584d5b53130a81d36c113349aa3e",
+    "previous": {
+      "topics": 27362,
+      "diagnostic_questions": 141558,
+      "links": 40928,
+      "cross_subject_links": 7784
+    },
+    "current": {
+      "topics": 27362,
+      "diagnostic_questions": 141558,
+      "links": 40965,
+      "cross_subject_links": 7821
+    },
+    "activities": 0,
+    "scope": "从七门学科的原页练习出发，读懂叙述者的推测、人物的回应和词句的语境。",
+    "priority_nine": {
+      "topics": 11289,
+      "paired": 11289,
+      "diagnostic_questions": 106257
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1806,
+      "diagnostic_questions": 8233
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 1010,
+    "strict_book_gaps_after": 1010,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 101,
+      "other_eight": 909
+    },
+    "new_topics": 0,
+    "new_questions": 0,
+    "new_links": 37,
+    "cross_subject_links": 37,
+    "reused_questions": 0,
+    "links": [
+      {
+        "prerequisite": "civics.separate-a-teacher-s-observed-action-from-a-possible-reason",
+        "unlocks": "chinese.keep-a-narrators-tentative-explanation-separate-from-the-audience-reaction-they-see",
+        "strength": "helpful",
+        "reason": "看见观众的神情能确认他们的表现，解释原因时要保留叙述者说的“也许”，就像见到老师的举动还要另查用意。"
+      },
+      {
+        "prerequisite": "english.check-what-a-speakers-gesture-refers-to-in-english",
+        "unlocks": "chinese.read-a-quiet-confession-by-pairing-a-small-gesture-with-excited-words",
+        "strength": "helpful",
+        "reason": "把人物的话放回说话时的动作里，合读容容拉住人的动作和压低声音说出的消息。"
+      },
+      {
+        "prerequisite": "english.yilin3-keep-a-possible-colour-choice-separate-from-a-confirmed-purchase",
+        "unlocks": "chinese.track-an-envelope-based-guess-and-the-story-clues-that-keep-it-open",
+        "strength": "helpful",
+        "reason": "先给已确认和仍有可能的消息分栏，再按信封、树叶和眼神逐次更新来信的猜测。"
+      },
+      {
+        "prerequisite": "english.hometown-paragraph-align-overview-and-details",
+        "unlocks": "chinese.read-a-memoir-scenes-slow-ending-through-quiet-details-rather-than-a-new-event",
+        "strength": "helpful",
+        "reason": "按照描述的地点筛选相互支持的细节，串起阴凉、草帽和安睡，读出园中结尾的感受。"
+      },
+      {
+        "prerequisite": "english.wh-question-purpose",
+        "unlocks": "chinese.write-a-reading-question-that-connects-a-characters-observation-to-their-next-choice",
+        "strength": "helpful",
+        "reason": "先决定自己要问的是条件还是原因，再让问题把人物看见的条件和想出的办法连起来。"
+      },
+      {
+        "prerequisite": "english.pep4-family-read-the-same-english-reply-against-changing-story-panels",
+        "unlocks": "chinese.link-repeated-volition-phrasing-to-the-child-narrators-sense-of-freedom",
+        "strength": "helpful",
+        "reason": "反复的说法要逐次对准当时的画面。找出每次说“愿意”时写到的园中事物，再读孩子的心情。"
+      },
+      {
+        "prerequisite": "english.confirm-a-guessed-object-and-supply-a-correction",
+        "unlocks": "chinese.infer-a-silent-gestures-meaning-by-matching-guesses-and-the-subjects-replies",
+        "strength": "helpful",
+        "reason": "把每个回应和紧挨着的猜测配对，用摇头逐个排除，用点头确认最后的意思。"
+      },
+      {
+        "prerequisite": "english.trace-feeling-change-through-story-turn",
+        "unlocks": "chinese.use-a-late-identity-reveal-to-explain-a-bystanders-change-of-attitude",
+        "strength": "helpful",
+        "reason": "找到让人物改变态度的新消息，再把揭示身份前后的言行分列，解释变化的原因。"
+      },
+      {
+        "prerequisite": "english.pep4-community-find-the-place-referred-to-by-locative-there",
+        "unlocks": "chinese.recognize-a-switch-between-parallel-story-locations-by-the-narrator-s-transition",
+        "strength": "helpful",
+        "reason": "借指示语追踪地点，把故事里的转换提示分别标在人间、天上和重返人间的段落旁。"
+      },
+      {
+        "prerequisite": "english.weekly-log-use-frequency-with-stated-window",
+        "unlocks": "chinese.show-the-importance-of-a-repeated-act-by-comparing-its-interruption-and-return",
+        "strength": "helpful",
+        "reason": "先从频率线索还原送报的惯例，再看这次中断时人物做了什么，据此解释他的牵挂。"
+      },
+      {
+        "prerequisite": "science.small-seasonal-leaf-fall-absence",
+        "unlocks": "chinese.explain-how-returning-to-an-opening-line-shows-a-new-notice-in-the-ending",
+        "strength": "helpful",
+        "reason": "把前后两次观察的对象固定下来，再比较两处秋风秋雨的描写，找出结尾多写的变化。"
+      },
+      {
+        "prerequisite": "civics.compare-a-reply-with-the-original-question-before-closing-a-learning-inquiry",
+        "unlocks": "chinese.update-a-reading-question-log-with-a-next-evidence-step-and-a-verified-answer",
+        "strength": "helpful",
+        "reason": "将答复逐项对回最初的问题，能回答的注明依据，余下的写明下一步去哪里查。"
+      },
+      {
+        "prerequisite": "english.describe-an-action-without-labeling-a-person",
+        "unlocks": "chinese.pair-a-fictional-subjects-self-image-with-the-portrait-details-that-express-it",
+        "strength": "helpful",
+        "reason": "分开可以描述的特点和对人的评价，再把叙述者写出的外貌与人物对自己的看法对照。"
+      },
+      {
+        "prerequisite": "english.describe-a-dream-job-by-action-and-reason",
+        "unlocks": "chinese.explain-a-folktale-characters-wish-with-their-own-account-and-a-specific-fact",
+        "strength": "helpful",
+        "reason": "先分清人物当下的生活和她希望的生活，再回到织女的自述找出愿望产生的缘由。"
+      },
+      {
+        "prerequisite": "science.point-relative-to-reference",
+        "unlocks": "chinese.anchor-the-build-up-of-a-group-scene-in-one-main-figure-and-nearby-roles",
+        "strength": "helpful",
+        "reason": "把守门员作为固定参照，沿前后左右找到场上队员和场边观众，核对图文中的位置。"
+      },
+      {
+        "prerequisite": "arts.keep-a-few-observed-stages-in-an-illustrated-growth-record",
+        "unlocks": "chinese.plan-separate-reading-and-writing-records-for-a-seasonal-scene",
+        "strength": "helpful",
+        "reason": "写景物笔记时按观察顺序保留亲眼所见，做阅读批注时则要另找能支持理解的词句。"
+      },
+      {
+        "prerequisite": "english.travel-journal-event-order-and-personal-response",
+        "unlocks": "chinese.tie-a-public-return-to-the-dated-change-and-an-observers-response",
+        "strength": "helpful",
+        "reason": "先排出发生顺序，再把回归舞台的消息、人物行动和观众反应分别记在对应的时刻。"
+      },
+      {
+        "prerequisite": "english.feelings-speaker-text-clue",
+        "unlocks": "chinese.keep-a-publicly-stated-decision-and-private-feeling-visible-in-the-same-ending",
+        "strength": "helpful",
+        "reason": "由话语和动作推知感受时保留不同线索，合读人物的决定、停顿和枕巾细节，体会两种感情怎样并存。"
+      },
+      {
+        "prerequisite": "arts.read-meter-tempo-and-expression-marks-before-singing",
+        "unlocks": "chinese.stage-a-dialogue-reading-by-tracing-where-a-speakers-tone-becomes-respectful",
+        "strength": "helpful",
+        "reason": "把音乐中按情绪调整快慢和力度的方法用于朗读，在说出真名前后分别标出语气和停顿。"
+      },
+      {
+        "prerequisite": "english.pep4-community-link-them-to-things-mentioned-in-a-reading",
+        "unlocks": "chinese.keep-a-revised-story-object-consistent-between-successive-references",
+        "strength": "helpful",
+        "reason": "顺着代词回指前文的具体物件，逐处替换试读，检查修改后指的是否仍是同一件东西。"
+      },
+      {
+        "prerequisite": "english.pep4-family-keep-drawn-room-and-action-in-the-same-picture-caption",
+        "unlocks": "chinese.locate-a-seemingly-ordinary-object-in-the-scene-before-it-gains-narrative-importance",
+        "strength": "helpful",
+        "reason": "先分别记下房间陈设和人物动作，再把灯与在场人物放在同一开场画面中。"
+      },
+      {
+        "prerequisite": "math.choose-estimation-nearby-tens-vs-exact-count-for-a-small-set",
+        "unlocks": "chinese.preserve-the-scope-of-an-older-age-label-when-using-a-glossary",
+        "strength": "helpful",
+        "reason": "在年龄称谓旁试写能否报出一个确数，遇到约数或范围时保留原有的数量界限。"
+      },
+      {
+        "prerequisite": "science.sky-view-safe-day-evening",
+        "unlocks": "chinese.revise-a-season-description-by-checking-observation-title-and-feeling",
+        "strength": "helpful",
+        "reason": "把不同时间观察到的景象逐条对回记录，修改季节习作时只留下切题又能表现喜爱的细节。"
+      },
+      {
+        "prerequisite": "english.compare-english-festival-customs-by-place",
+        "unlocks": "chinese.name-a-shared-folktale-feature-with-a-supporting-example-from-each-story",
+        "strength": "helpful",
+        "reason": "沿用比较两地习俗时分栏记材料的办法，给两则故事的共同特点各找一处独立例证。"
+      },
+      {
+        "prerequisite": "arts.choose-role-prop-and-entrance-for-a-small-scene",
+        "unlocks": "chinese.plan-a-folktale-storyboard-by-selecting-a-scene-that-represents-a-phase",
+        "strength": "helpful",
+        "reason": "先选能辨认角色和处境的道具与动作，再用一个可演出的场景代表故事的一个阶段。"
+      },
+      {
+        "prerequisite": "english.tell-a-habit-from-an-action-happening-now",
+        "unlocks": "chinese.contrast-a-characters-usual-composure-with-an-exception-driven-by-the-current-event",
+        "strength": "helpful",
+        "reason": "分清平时经常发生的事和眼前的动作，把这一次的不同写出来，让读者看出当下的心情。"
+      },
+      {
+        "prerequisite": "english.thank-apology-response",
+        "unlocks": "chinese.distinguish-the-meaning-of-a-similar-reaction-by-its-specific-trigger",
+        "strength": "helpful",
+        "reason": "先看对方刚说了什么、发生了什么，再解释两个相似回应在不同场合各是什么意思。"
+      },
+      {
+        "prerequisite": "english.describe-a-drawn-character-s-appearance-and-actions-in-english",
+        "unlocks": "chinese.make-several-spectators-distinct-by-pairing-a-visible-marker-with-each-reaction",
+        "strength": "helpful",
+        "reason": "把外形标记和动作分栏记录，用前者辨认观众，再把各自的反应准确配回人物。"
+      },
+      {
+        "prerequisite": "english.picture-caption-matching",
+        "unlocks": "chinese.trace-a-repeated-line-to-changing-evidence-in-a-pasture-text",
+        "strength": "helpful",
+        "reason": "把图注中的动作对回相应对象，再给文中每次出现的评议句找出它所指的具体景象。"
+      },
+      {
+        "prerequisite": "english.choose-bare-or-to-infinitive-after-object",
+        "unlocks": "chinese.distinguish-evaluative-and-causative-roles-in-classical-translation",
+        "strength": "helpful",
+        "reason": "先标明是谁让谁发生变化，再检验文言句子表达的是促成改变，还是主语对对象的看法。"
+      },
+      {
+        "prerequisite": "english.pep8-communicate-read-make-up-as-reconciling-after-a-disagreement",
+        "unlocks": "chinese.infer-three-senses-of-a-classical-verb-from-its-argument",
+        "strength": "helpful",
+        "reason": "用宾语和上下文区别同一动词的不同用法，再按搭配判断文言动词是派遣、发动还是泄露。"
+      },
+      {
+        "prerequisite": "science.low-grade-sketch-test-revise",
+        "unlocks": "chinese.put-an-open-ended-story-problem-and-a-new-choice-in-the-right-order",
+        "strength": "helpful",
+        "reason": "从作品要解决的问题倒推材料的用途，再解释故事里的普通物品为什么能派上新用场。"
+      },
+      {
+        "prerequisite": "history.keep-the-degree-of-certainty-in-a-prehistoric-comparison-table",
+        "unlocks": "chinese.keep-a-possible-later-retelling-inside-its-forecast-frame",
+        "strength": "helpful",
+        "reason": "把材料能确认的事情和设想分开，转述诗中想象的未来回望时也要保留设想的语气。"
+      },
+      {
+        "prerequisite": "history.jinggangshan-local-social-investigation-and-revolutionary-adaptation",
+        "unlocks": "chinese.mao-study-reform-link-learning-deficiencies-to-proposals",
+        "strength": "helpful",
+        "reason": "从历史调查材料里找出问题与调查对象的对应关系，再核对文章提出的调查方案回应了哪种学风问题。"
+      },
+      {
+        "prerequisite": "history.he-zun-inscription-context-and-changing-sense-of-zhongguo",
+        "unlocks": "chinese.test-apparent-modern-word-pairs-against-their-classical-context",
+        "strength": "helpful",
+        "reason": "把词放回原文所处的时代和语境，结合并列短语检验现代常用义能否解释这处古文。"
+      },
+      {
+        "prerequisite": "english.resolve-participant-role-and-ownership-in-an-english-handover",
+        "unlocks": "chinese.identify-classical-pronoun-reference-by-voice-and-syntax",
+        "strength": "helpful",
+        "reason": "先标出谁说话、对谁说，再把候选人名代入句子，用句法位置检查文言代词所指。"
+      },
+      {
+        "prerequisite": "it.senior-choose-tree-or-graph-operations-from-a-relationship-contract",
+        "unlocks": "chinese.label-the-function-of-each-turn-in-a-classical-prose-outline",
+        "strength": "helpful",
+        "reason": "区分上下层和同层之间的联系，再给古文的段落图加注总分、并列或承接关系。"
+      }
+    ],
+    "chinese_graph_coverage": {
+      "chinese_topics": 1208,
+      "chinese_cross_before": 699,
+      "chinese_cross_after": 736
+    },
+    "verification": {
+      "release_sha256": "a4b0c083ca616d934aea573bf4d1300c39aeb86adb38b4e8ae492f1dc1db7bc4",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "graph_endpoint_checks": 37,
+      "cross_subject_browser_checks": 37,
+      "within_subject_graph_browser_checks": 0,
+      "browser_run_totals": {
+        "cases": 0,
+        "graph_routes": 37,
+        "proof_sha256": "51ad190cdc8ef82a9365ba8b865c2e9f0b380cb8d74bde9b8b5de1d9a31f7c98"
+      },
+      "edge_processes_at_independent_exit": 0,
+      "owned_profile_dirs": 0,
+      "linked_components": 1,
+      "isolated_topics": 0
     }
   },
   "next_focus": {
