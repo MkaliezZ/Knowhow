@@ -17683,6 +17683,90 @@
       "unlocks": "english.pep-s3-art-write-a-text-grounded-wh-question-that-matches-a-supplied-answer",
       "strength": "helpful",
       "reason": "从给定文本明确这次需要提取的内容细节，写英语问句时只问一项能由材料核对的信息。"
+    },
+    {
+      "prerequisite": "civics.pair-a-service-task-with-the-specific-person-and-commitment",
+      "unlocks": "english.gerund-predicate-identify-role-or-habit-without-progressive-reading",
+      "strength": "helpful",
+      "reason": "先从任务单中找出谁长期负责哪件事，再看英语句子的主语。主语是工作或职责时，be 后的 -ing 短语可以说明工作内容。"
+    },
+    {
+      "prerequisite": "chinese.pinyin-initial-final-split",
+      "unlocks": "english.hear-ar-words-by-their-shared-vowel-and-r",
+      "strength": "helpful",
+      "reason": "先按韵母把汉字分组，再换一组英语词，只听 start 和 hard 的重读元音。读音以英语范读为准，两种语言共用的是分组方法。"
+    },
+    {
+      "prerequisite": "chinese.choose-a-rhyme-to-read-from-a-collection",
+      "unlocks": "english.hear-ear-and-eer-words-with-the-near-vowel",
+      "strength": "helpful",
+      "reason": "读儿歌时把每行收尾的声音单独念一遍。再听 near 和 cheer，先比结尾是否同韵，再看 ear 和 eer 的不同拼写。"
+    },
+    {
+      "prerequisite": "arts.read-a-rhyme-to-a-rhythm-and-keep-its-words-clear",
+      "unlocks": "english.hear-ew-vowel-in-new-and-few",
+      "strength": "helpful",
+      "reason": "按童谣的拍子把每个词尾读清楚。再把 new 和 few 放在同一拍上轮换，听两个词最后的元音能否对齐。"
+    },
+    {
+      "prerequisite": "chinese.sort-spelling-errors-by-evidence-and-choose-a-check",
+      "unlocks": "english.hear-or-and-al-spellings-in-short-and-walk",
+      "strength": "helpful",
+      "reason": "给错字分清是形近还是音近，换到英语也把两条线索分开。先听 short 与 walk 的重读元音，再圈出 or、al 两种拼法。"
+    },
+    {
+      "prerequisite": "arts.notice-and-imitate-everyday-sound",
+      "unlocks": "english.hear-ou-and-ow-in-words-like-out-and-down",
+      "strength": "helpful",
+      "reason": "模仿声音时只挑一个变化来听。把 out 和 down 中间的元音放慢跟读，听它怎样从一个音滑向另一个音，再比较 ou 和 ow。"
+    },
+    {
+      "prerequisite": "chinese.choose-a-character-by-sense-after-lookup",
+      "unlocks": "english.hear-shared-vowel-in-air-and-chair",
+      "strength": "helpful",
+      "reason": "查字时遇到相同的读音要回到词里核对。给 chair 找同韵词时也把整个词读出来，尤其要核对 ear 在这个词里怎么读。"
+    },
+    {
+      "prerequisite": "chinese.context-polyphonic-reading",
+      "unlocks": "english.hear-the-main-vowels-in-on-and-come",
+      "strength": "helpful",
+      "reason": "从一个字在不同词里的读音可以发现，只看字形还定不了音。把 on 和 come 分别放回短句听，按 o 的实际读音分组。"
+    },
+    {
+      "prerequisite": "arts.listen-for-timbre",
+      "unlocks": "english.hear-the-shared-middle-sound-in-turn-and-shirt",
+      "strength": "helpful",
+      "reason": "比较音色时先把音高干扰排除。听 turn 和 shirt 时也试着用同一音高复述，把注意力放到两个词中间的元音上。"
+    },
+    {
+      "prerequisite": "civics.separate-a-persons-right-from-their-role-in-a-shared-action",
+      "unlocks": "english.modals-distinguish-obligation-prohibition-and-optional-action",
+      "strength": "helpful",
+      "reason": "先读共同活动的要求，分出一定要做、禁止做和允许选择的事项。再对照 must、must not 和 don’t have to，核对能否自行决定。"
+    },
+    {
+      "prerequisite": "chinese.hear-yi-and-bu-in-the-surrounding-phrase",
+      "unlocks": "english.recover-word-boundaries-after-yod-coalescence",
+      "strength": "helpful",
+      "reason": "读“一”和“不”时要留意后面的音节。听英语连读时也先找相邻两词的交界，再把听到的同化音对应回原词。"
+    },
+    {
+      "prerequisite": "chinese.keep-the-lesson-number-and-aligned-pinyin-when-copying-a-recognition-table-entry",
+      "unlocks": "english.sh9-appendix-compare-phonetic-symbols-by-position-using-a-reference-chart",
+      "strength": "helpful",
+      "reason": "抄识字表时让每个字跟正上方的拼音对齐。读英语音标表时先把单词和标音一一配齐，再比较同一位置的音标。"
+    },
+    {
+      "prerequisite": "chinese.classifier-object-fit",
+      "unlocks": "english.sh9-index-carry-a-plural-entry-label-into-a-pair-count-and-agreement",
+      "strength": "helpful",
+      "reason": "先说清量词数的是单件还是一对。再看 scissors 和 a pair of scissors，核对谓语跟工具名还是跟 pair 保持一致。"
+    },
+    {
+      "prerequisite": "chinese.pinyin-medial-three-part",
+      "unlocks": "english.sort-english-past-endings-by-the-last-sound-of-the-stem",
+      "strength": "helpful",
+      "reason": "把拼读的几个音连成一个音节，留意字母的个数和音节数并不相同。读英语过去式时再核对词尾，听哪一类 -ed 会多读一个音节。"
     }
   ],
   "questions": []

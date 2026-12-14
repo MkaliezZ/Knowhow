@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 28,073 个知识点和发展目标，以及 143,501 道诊断题。42,085 条关系包含 33,859 条学科内关系和 8,226 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 12,000 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 6,445 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,366 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 28,073 个知识点和发展目标，以及 143,501 道诊断题。42,099 条关系包含 33,859 条学科内关系和 8,240 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 12,000 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 6,463 个另有直接的跨学科关系。其余八门普通学科另有 699 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,366 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 149 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语跨科选练新增 14 条跨学科先修关系。能直接连接其他学科的英语知识点从 1,372 增至 1,386，英语在库点共 2,055 个。读儿歌时先听句末押韵的声音，再听 near 和 cheer。两个词的结尾发音有什么相同之处？它们的拼写又有什么不同？ [英语跨科练习](content/standards/english.md#从儿歌听韵到英语辨音与用词)
 
 英语、数学、语文、化学增加 69 个选练入口。英语按字母顺序查词，再从常用表达中选择适合对话场景的说法。数学跟着缆车走过三段路，判断哪次转向让路线离开了原来的平面。语文读《肥皂泡》时分别记录形状和光色，再选一处细节写身边的人。化学比较两个糖环结构图，判断翻转画面后哪些相对位置保持不变。新增 45 个知识点、120 道诊断题和 67 条图谱关系，其中 22 条跨学科。 [接力版英语五上词汇与重要表达](content/textbooks/english-primary-jieli-grade5-upper-appendices.md) · [沪教版数学选择性必修第一册空间向量](content/textbooks/math-senior-shanghai-selective-one-space-vectors.md) · [五四学制语文三下童年与人物描写](content/textbooks/chinese-primary-pep-54-three-lower-childhood-and-portraits.md) · [鲁科版化学选择性必修第三册羰基与糖类](content/textbooks/chemistry-senior-luke-selective-three-carbonyl-sugars-and-model-evidence.md)
 
