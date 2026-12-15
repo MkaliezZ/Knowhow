@@ -83323,6 +83323,24 @@
       "unlocks": "english.shorten-a-clause-without-changing-role-time-or-condition",
       "strength": "helpful",
       "reason": "语文缩写时要保留事实与表达目的。缩短英语从句也要回查动作主体、时间和条件是否改变。"
+    },
+    {
+      "prerequisite": "chinese.attribute-an-observers-quoted-report-separately-from-the-narrators-direct-record",
+      "unlocks": "english.track-reported-symptoms-and-responses-in-an-english-account",
+      "reason": "分开转述和当事人的直接记录，可以防止把提问者的猜测当成已发生的事。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.choose-a-question-for-one-paragraph-or-the-whole-story-from-source-notes",
+      "unlocks": "english.cleft-sentence-place-the-focus-on-an-established-fact",
+      "reason": "先确定问题指向人物、时间还是地点，再移动强调焦点，可以保留已知事实中的其余成分。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.ask-a-polite-follow-up-about-the-part-an-answer-leaves-unclear",
+      "unlocks": "english.choose-a-follow-up-that-asks-for-the-missing-kind-of-support",
+      "reason": "根据已得到的答复再追问缺失信息，能让英语采访补到所需的证据。",
+      "strength": "helpful"
     }
   ],
   "questions": [
