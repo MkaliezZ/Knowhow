@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 15,352 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 15,576 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、历史、道德与法治增加 263 个选练入口。英语从校园通知中区分报名地点和活动地点。数学用两次不同的基准价解释为什么先涨一成再降一成回不到原价。历史读沈括的十二气历，辨认两种时间单位。道德与法治用资料卡区分译本出版和纪念邮票发行的时间。新增 224 个知识点、526 道诊断题和 446 条图谱关系，其中 222 条跨学科。 [译林版英语七年级上册](../../content/textbooks/english-junior-yilin-grade7-upper-page-practice.md) · [人教版数学六年级上册](../../content/textbooks/math-pep-six-upper-chapter-review.md) · [统编历史七年级下册](../../content/textbooks/history-pep-seven-lower-page-guide.md) · [统编道德与法治五年级上册](../../content/textbooks/civics-primary-pep-five-upper-continuous-reading.md)
 
 英语、数学、化学、地理增加 250 个选练入口。英语从旅行见闻里找出 sweet 的两层意思。数学把六个小正方形折起来，看看哪些面会重叠。化学借助图例和连线，区分独立分子与晶体结构。地理对照雪期和最大雪深，看看哪里积雪久、哪里积雪厚。新增 206 个知识点、500 道诊断题和 400 条图谱关系，其中 194 条跨学科。 [外研版英语七年级下册](../../content/textbooks/english-junior-fltrp-grade7-lower-page-practice.md) · [人教版数学三年级上册](../../content/textbooks/math-pep-three-upper-chapter-review.md) · [人教版化学选择性必修第二册](../../content/textbooks/chemistry-pep-structure-page-guide.md) · [人教版地理八年级下册](../../content/textbooks/geography-junior-pep-eight-lower-continuous-reading.md)
 
