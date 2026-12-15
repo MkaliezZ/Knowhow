@@ -315884,6 +315884,1812 @@
       "unlocks": "english.conditional-first-outcome",
       "reason": "不放回抽签会改变下一次的可能结果，写英文条件句时要把第一步的结果说清。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1b-missing-digit",
+      "unlocks": "chinese.read-the-shelf-label",
+      "reason": "先从商店货签上分清货架号与商品名，再用售出和剩下的数量还原货签上的数字。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1b-align-digit",
+      "unlocks": "chinese.tidy-after-reading",
+      "reason": "读懂整理指令中该放回多少支笔，才能在竖式里把这一位数放到正确的栏。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.check-two-equal-paper-parts-by-folding-or-rearranging",
+      "unlocks": "civics.agree-on-sharing-while-respecting-the-owners-choice",
+      "reason": "两人先商量好平均分享，再用方格的重合情况检验分法是否符合约定。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep2b-hundred-band",
+      "unlocks": "chinese.retain-the-scope-of-an-approximation-and-a-guess-when-summarizing-an-observation-text",
+      "reason": "转述估计数量时保留“多”字，才能用范围判断还差多少而不编造精确数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.subtraction-borrow-across-empty-tens",
+      "unlocks": "chinese.write-a-book-sorting-label-with-a-checkable-count",
+      "reason": "给图书角分类贴签时，要把总数减去已归类的本数，再用分组数量核对标签。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.count-extra-swapped-facts",
+      "unlocks": "english.pep-three-upper-numeral-forms",
+      "reason": "英文分组卡可以用两种写法表示相同总数，但交换相同的乘数不会产生新算式。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep2b-bridge-ten",
+      "unlocks": "civics.match-a-school-history-date-to-the-event-shown",
+      "reason": "校史图上的事件要对应到准确年份，读规律时尤其要看清跨过整千的相邻刻度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.reverse-two-place-value-copy-errors-in-an-addition-total",
+      "unlocks": "english.colour-sort-pictograph-in-english",
+      "reason": "按颜色分组报告英文数量时，分开核对每组的数位才知道两处错误让总数怎样变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.nine-times-as-ten-minus-groups",
+      "unlocks": "english.count-a-small-collection-with-one-number-per-object",
+      "reason": "听懂 nine 和 ten 代表的数量后，可以按每组比十少一来核对九的乘法口诀。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.abacus-beads-active-rod-value",
+      "unlocks": "civics.living-hometown-tradition",
+      "reason": "家乡老店留下的算盘既是老手艺的实物线索，也能借档位解释同一颗珠子的不同数值。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep2b-dot-table",
+      "unlocks": "english.colour-key-read-map-symbol",
+      "reason": "英文图例中点的颜色对应不同数位，要先译对图例才能把点数还原成整数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut",
+      "unlocks": "civics.negotiate-a-neighborly-use-of-space",
+      "reason": "两组协商共享展板时，要区分两边都要包的分界边与各自使用的外边，才能公平比较用料。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3b-same-side",
+      "unlocks": "civics.introduce-a-campus-corner-with-location-and-shared-use",
+      "reason": "介绍校园一角时，沿边走多远要看周长，能铺多少活动垫要看面积。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.mark-household-task-completion-separately-from-the-plan",
+      "unlocks": "math.pep3a-zero-groups",
+      "reason": "家务记录要分清各天实际完成的数量和以前已经完成的总数，才知道零表示什么。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3a-split-mouth",
+      "unlocks": "english.distinguish-an-english-group-price-from-the-price-for-one",
+      "reason": "听懂单价和合购价后，可以把两位数拆开口算，检查合购是否真的省钱。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3a-carry-tens",
+      "unlocks": "civics.sum-campus-time-only-for-days-shown-on-the-school-calendar",
+      "reason": "按实际到校天数累计时间，先剔除未到校的日期，再把个位积满十的部分进到十位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.recognize-edge-connected-four-square-puzzles-under-turns",
+      "unlocks": "civics.distinguish-land-border-from-across-sea-on-map",
+      "reason": "读地图时要区分共用一段边界与仅角点相碰，判断四连方也要逐块检查是否整边相连。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.distinguish-which-edges-become-boundary-when-a-perimeter-has-a-gate-or-an-unused-wall",
+      "unlocks": "civics.keep-shared-access-usable",
+      "reason": "公共设施的边界要给通行者留出入口，靠墙的一边和入口都不应算进护栏的实际长度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.find-the-two-facing-page-numbers-from-their-odd-sum",
+      "unlocks": "chinese.cover-index-reading-strategy",
+      "reason": "按主题找章节先查目录，再利用相邻页码检查翻开的是不是所需的那一对页。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.choose-a-circle-center-from-three-points-by-testing-two-distances",
+      "unlocks": "english.fj6b-room-p54",
+      "reason": "为校园图填写英文位置时，先根据等距条件找出中心点，才能核对哪处设施在圆心。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-wire",
+      "unlocks": "civics.check-product-labels-against-a-specific-buying-need",
+      "reason": "核对商品标签时要同时看材料总长和各边要求，不能把整根铁丝的长度当成底边。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.classify-a-triangle-after-reconstructing-its-covered-angle",
+      "unlocks": "english.pep4-vegetable-log-group-by-one-stated-shape-feature",
+      "reason": "给图案按形状分栏时，要检查第三个角，不能只凭两个可见的锐角填写英文标签。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.complete-a-whole-with-a-missing-same-denominator-addend",
+      "unlocks": "civics.preserve-ordinary-participants-equal-standing-when-inviting-guests",
+      "reason": "把发言时间分成等长的份，既能算出距离完整一轮还差几份，也能核查每组是否有相同的表达机会。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.decide-which-zero-blocks-are-spoken-in-a-large-integer",
+      "unlocks": "history.separate-titles-volumes-and-physical-books-when-comparing-compiled-collections",
+      "reason": "历史藏书目录里的卷、册、种各有含义，大数按级读对后还要保留原有的计量单位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.distinguish-place-value-radix-from-four-place-group-size",
+      "unlocks": "history.compare-cultivated-area-growth-over-specified-intervals-with-acres-kept-fixed",
+      "reason": "比较两年耕地记录前要把亩和万亩统一，再看相邻数位与相邻数级的进率。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.locate-a-place-from-a-written-profile-and-one-map-clue",
+      "unlocks": "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases",
+      "reason": "以广场左上角的钟楼为地标说明顶点向哪边移动，可以核查图形何时少了一边、何时多出一组平行边。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.optimize-a-digit-card-number-under-a-rounded-target",
+      "unlocks": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+      "reason": "说明文里的“约”保留了取整范围，找出范围中的最大数也不能把它当成原始实测值。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-big-level",
+      "unlocks": "geography.gded7-upper-milestone",
+      "reason": "人口资料的大数要标明时间和统计范围，数位表向左扩展时还要把亿级中的各位写全。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-pa-copy-start",
+      "unlocks": "physics.jiaoke8-upper-ruler",
+      "reason": "把三段长度首尾相接测量时，用终点读数减起点读数，才能排除尺前面空着的部分。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.read-a-ray-name-with-its-endpoint-first",
+      "unlocks": "geography.pep-seven-upper-wind-source",
+      "reason": "标风向时要分清风从哪边来，写射线名称也要先找箭头出发的端点。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-identical-leading-digits-in-different-number-groups",
+      "unlocks": "english.fj6b-count-p4",
+      "reason": "冰雪展的双语说明要把数量和展品名称配对，按数级还原数据能避免把件数说大一万倍。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.try-and-improve-a-play-design",
+      "unlocks": "math.jj4a-poly-limit",
+      "reason": "评价三角支架设计时先查短边相接能否超过长边，再依据不合格的原因提出具体修改。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.verify-complement-pattern-in-calculator-rows",
+      "unlocks": "chinese.five-four-four-upper-reading-total-note",
+      "reason": "清点分册记录时先分清两册小计和表尾总计，再用同一个总数反查每一行的缺项。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.reconstruct-a-fraction-from-a-gap-between-its-terms",
+      "unlocks": "english.pep-four-upper-original-season-poll",
+      "reason": "英语调查句中的参与总人数对应分母，喜欢某一季的人数对应分子，两者之差可以补出缺失人数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep4a-highest",
+      "unlocks": "civics.read-ethnic-distribution-count-with-its-scope",
+      "reason": "分布统计表既要读出数字位数，也要保留统计对象和区域范围，才能给表格配准确说明。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-poly-arc",
+      "unlocks": "english.spatial-preposition-static",
+      "reason": "英语位置说明里的参照点就是量距离的起点，两条线索可以分别转成以不同地点为圆心的弧。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.verify-equal-area-before-naming-one-of-several-pieces",
+      "unlocks": "civics.global-classroom-relief-legend",
+      "reason": "地图设色的含义由图例决定，估计某类区域的面积占比还要检查图块面积是否相等。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.read-tenths-of-a-metre-from-decimetre-intervals",
+      "unlocks": "physics.jiaoke8-upper-metre",
+      "reason": "把长度读数写成米时，用米尺上的分米间隔核对进率，能看出小数点是否放错了位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.draw-angle-set-square-compound-part",
+      "unlocks": "geography.gded7-upper-rotate",
+      "reason": "旋转地图要按指向标认北，再以这个方向为起边拼出指定角，不能把纸面上方一律当北。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-poly-right",
+      "unlocks": "physics.light-reflection-angle",
+      "reason": "反射图中的法线与镜面垂直，可以先用直角三角形的两个锐角互余求入射角，再按反射规律定方向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.justify-an-equilateral-triangle-by-two-equal-radius-arcs",
+      "unlocks": "civics.global-classroom-summit-symbol",
+      "reason": "把会标说明里的“三方等距”变成三段一样长的线，就能核实图案是否真的表达了平等合作。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.derive-quadrilateral-angle-sum-by-accounting-for-partition-angles",
+      "unlocks": "chinese.show-an-observed-process-with-steps-and-a-branch",
+      "reason": "把两种分割方式写成有条件的步骤，能标清哪一种要额外扣掉内部点周围的角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-zero-bridge",
+      "unlocks": "chinese.qualify-surname-report-claims-by-source-date-and-population",
+      "reason": "姓氏小报告既要正确读出跨级的零，也要限定样本范围，不能把地区样本说成全国总数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.read-the-overhang-in-a-two-side-triangle-comparison",
+      "unlocks": "physics.suke8-lower-survey",
+      "reason": "调查桥梁时要分开桥的直线跨度和经过中间点的折线路程，接量可以看出二者相差多少。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-level-column",
+      "unlocks": "geography.gded7-upper-density",
+      "reason": "比较人口总数与人口密度时，既要看数字所在数位，也要看是否带有每平方千米的单位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-ten-trade",
+      "unlocks": "geography.aggregate-hydrologic-region-volumes-before-plotting-north-and-south",
+      "reason": "汇总分区水量时要先把不同的计数单位放在同一列，才能看清连续进位的结果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-two-stage",
+      "unlocks": "english.pep-four-lower-original-utensil-quantity",
+      "reason": "按英语餐具请求分物品时，先辨认一桌所需的件数，再把十位上的余数换成个位继续分。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-leading-digit",
+      "unlocks": "civics.recognize-social-proof-in-ads",
+      "reason": "核对能否买足十套时，单价和预算比其他班的购买经历更能说明问题。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.remove-repeated-lines-through-collinear-points",
+      "unlocks": "physics.light-ray-occlusion",
+      "reason": "在均匀介质中光沿直线传播，多个点若共线，就不能把不同的点对都算成不同的光路直线。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-empty-level",
+      "unlocks": "geography.gded7-upper-social",
+      "reason": "人口地图和自然地形图提供的信息不同，先选对图，再从亿级、万级和个级还原区域总人数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.find-paper-parts",
+      "unlocks": "math.track-a-single-cell-after-repeated-paper-halving",
+      "reason": "同样一张纸做书签与做封面时用量不同，把对折后的格子换成整张纸的分数才能比较。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+      "unlocks": "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut",
+      "reason": "写切分位置时要说明从哪一端量、沿哪一条边量，才能判定分界线是否与原来的侧边平行。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.count-ten-millions-into-hundred-million",
+      "unlocks": "geography.population-dots",
+      "reason": "先把人口点图中的点数按图例还原，再把千万和亿逐级换成万，可以发现图注有没有少写零。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.pep-four-lower-original-next-on-schedule",
+      "unlocks": "math.divisible-larger-lcm",
+      "reason": "两张活动时间表一起读时，先检查较长间隔是不是较短间隔的倍数，就能锁定下一次同时开场。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.decide-terminating-decimals-from-the-reduced-denominator",
+      "unlocks": "geography.keep-container-volume-and-total-goods-trade-denominators-distinct-in-a-transport-case",
+      "reason": "货运占比要先认清总体，再约分检查最简分母，才能判断能否用有限小数准确表示。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling",
+      "unlocks": "chinese.keep-exact-counts-and-approximate-sizes-when-writing-a-guide",
+      "reason": "制作说明必须交代移动的方向、距离和相对位置，才能保证剪下的轮廓和凹口配对。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.regroup-fraction-addends",
+      "unlocks": "english.pep-five-upper-original-chart-revise",
+      "reason": "安排休闲前先保留固定任务，把能凑整的分数合并，可以迅速看出余下时间够不够。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.keep-or-renegotiate-a-promise",
+      "unlocks": "math.recover-fraction-operator",
+      "reason": "约定发生变化时要把改动方向和时长都说清楚，可以从目标结束时间倒推是加时还是减时。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep5a-place-test",
+      "unlocks": "civics.five-four-six-lower-proof-limit",
+      "reason": "查购物凭证时先按单价与数量估算总额，再用精确乘积核对小数点，区分交易信息与质量评价。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.tiling-check-local-angle-completion",
+      "unlocks": "chinese.keep-an-environmental-conclusion-within-the-evidence",
+      "reason": "局部拼接记录只能支持该顶点的结论，转述检验结果时要保留观察范围。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.factor-extremes",
+      "unlocks": "english.pep5b11-ordinal-p44",
+      "reason": "先由最大因数还原一个正整数，再分清同一个数用于表示数量和名次时的两种英文形式。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.pep-four-lower-original-contest-budget",
+      "unlocks": "math.pep5a-below-one",
+      "reason": "先把合唱服的总预算按人数均分，再比较每人所需费用与实际限额，能排除看似便宜却超出预算的方案。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.include-the-diameter-when-the-perimeter-is-the-closed-boundary-of-a-semicircular-piece",
+      "unlocks": "geography.gded7-upper-scale",
+      "reason": "在地面距离图上先看路线是否包括直径，再按图上厘米和实际千米的对应关系换算。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner",
+      "unlocks": "geography.gded7-upper-layers",
+      "reason": "要从地图判断能到达的范围，需要同时看清比例尺和建筑轮廓，只有中心位置的点图不够。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.apply-fairness-and-trust-to-a-shared-decision",
+      "unlocks": "math.spinner-color-likelihood-by-total-angle",
+      "reason": "评议抽签规则是否公正，要看每方实际分到的机会，并把转盘各方向等可能这一前提说清楚。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions",
+      "unlocks": "geography.gded7-upper-zoom",
+      "reason": "地图统一缩放时，各段图距都乘相同倍率，图上长度之比保持不变，地面的实际路程也没有变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.measure-a-taut-loop-around-an-array-of-equal-round-cans",
+      "unlocks": "physics.jiaoke8-upper-range",
+      "reason": "先估算绕一圈需要的长度，才能按量程和能否贴合弧面选择合适的长度工具。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.trace-a-manufactured-good-through-design-production-and-checking",
+      "unlocks": "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows",
+      "reason": "从产品设计到检验，要把能否装下和是否紧贴转化成可检查的内长、内宽要求。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.fivefour4-class-separate-shared-preparation-and-fair-competition",
+      "unlocks": "math.work-out-a-starting-offset-that-equalizes-track-distances-for-a-given-finish",
+      "reason": "同场竞赛中各道半径不同，依据实跑距离调整起点，才能让共用终点的规则公平。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.countable-food-quantity",
+      "unlocks": "math.division-by-fraction-predict-result-relative-to-input",
+      "reason": "问饮料总量和问分成几杯要用不同的英语问法，每杯的容量决定商比原数大还是小。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.find-the-center-of-a-paper-circle-by-two-distinct-diameter-folds",
+      "unlocks": "physics.mirror-virtual-image",
+      "reason": "纸圆对折后圆边重合，对应点关于折痕对称，和物点与平面镜像到镜面等距的关系相同。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.price-versus-count-read-shop-card",
+      "unlocks": "math.pep6b-regroup-product",
+      "reason": "读出英文标签中的单价和整包数量后，用分配律口算，可以检验促销是否符合预算。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.explain-a-custom-by-action-and-context",
+      "unlocks": "math.pep6a-pigeon-classes",
+      "reason": "介绍节日习俗要交代地点、时间和活动，按地点把材料分组能判断至少有几条记录来自同一村。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.keep-the-sign-when-exchanging-rational-addends",
+      "unlocks": "geography.gded7-upper-dailytemp",
+      "reason": "带符号的气温变化量可以换序求和，但读日较差还要回到原来的时间次序找到全天最高和最低气温。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-f-box-fold",
+      "unlocks": "physics.suke8-lower-tank",
+      "reason": "把折盒后的内尺寸换算为容积，再与液体体积比较。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.restore-a-signed-sum-from-a-compact-expression",
+      "unlocks": "geography.population-change-births-deaths-and-net-migration",
+      "reason": "把自然增减和迁移增减分别还原成带符号的加数，解释人口总数的变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.sort-digits-subtract-iterate",
+      "unlocks": "history.decode-rod-numerals-by-alternating-position-and-preserving-a-gap",
+      "reason": "借算筹位值表中的空位理解占位零，重排时保留全部四个位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.predict-sign-after-removing-a-factor-or-inserting-zero",
+      "unlocks": "physics.suke8-lower-sign",
+      "reason": "用电荷正负的乘积符号判读相邻带电体的作用，把单对判据和多项乘积区分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-expand",
+      "unlocks": "english.compare-spending-reasons-and-what-each-plan-delays",
+      "reason": "按英文收支表区分每周支出和余额，把表示扣款的负系数分配给每一项。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.determine-which-inputs-remain-after-terms-cancel-in-a-polynomial",
+      "unlocks": "geography.gded7-upper-daylight",
+      "reason": "用日落时刻减日出时刻求昼长，判断统一平移钟面读数会不会影响结果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-simplify",
+      "unlocks": "physics.separate-combined-drive-from-net-horizontal-force",
+      "reason": "只合并同一直线上带方向的力，分别报告牵引力总量和水平合力。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-powersign",
+      "unlocks": "physics.jiaoke8-upper-pinhole",
+      "reason": "用负因数表示一次小孔成像的上下颠倒，按颠倒次数判断朝向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.subtract-both-copies-of-each-shared-side-from-a-chain-perimeter",
+      "unlocks": "physics.estimate-standing-pressure-from-a-footprint-area-and-bounded-count",
+      "reason": "用鞋底印迹的方格数算接触面积，再从周长中扣除内部公共边。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.unroll-cylinder-shortest-route-with-prescribed-winding",
+      "unlocks": "geography.check-a-fictional-campus-route-against-required-stops-before-comparing-distance",
+      "reason": "先用绕行条件筛掉不合规的地图路线，再比较圆柱展开图上的长度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total",
+      "unlocks": "physics.jiaoke8-upper-normal",
+      "reason": "由镜面和法线的垂直关系求入射角，再核对两条相邻角平分线的夹角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.allocate-an-interrupted-race-by-the-chances-of-winning-the-remaining-rounds",
+      "unlocks": "civics.check-opportunity-and-procedure-for-fairness",
+      "reason": "把事前公开的分奖标准化成可复核的机会表，检验平均分是否符合约定。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-a-signed-number-with-a-positive-multiple-on-either-side-of-one",
+      "unlocks": "english.read-celsius-and-minus-sign-in-an-english-weather-record",
+      "reason": "先读出英语里的零下符号和单位，再辨别数值大小与离零距离。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences",
+      "unlocks": "english.fltrp-seven-lower-distinct-race-tension",
+      "reason": "用弯道长度差解释英文赛报中外道起点靠前的悬念。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.recount-safe-next-rolls-from-a-changing-score-and-bust-threshold",
+      "unlocks": "english.read-an-english-fraction-and-mixed-number",
+      "reason": "先数出不超过上限的点数，再把约分后的概率与英语分数读法对应。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.root-calculator-input-and-round-at-end",
+      "unlocks": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "reason": "核对数字比例尺中的长度单位和开方范围，只对最后的实地距离舍入。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.convert-an-octal-string-by-positional-expansion",
+      "unlocks": "history.distinguish-seasonal-calendar-correction-from-sexagesimal-time-notation",
+      "reason": "把八进位的数位权与历史上的六十进位计时对照，辨认相同数字在不同记法中的量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.interpret-a-negative-result-within-a-model",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-loan-dialogue",
+      "reason": "区分英语账单上的余额差、已有金额和缺额，判断负数适合填在哪一栏。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.merge-shopping-lists-before-pricing",
+      "unlocks": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+      "reason": "先核对英文单价对应单本还是整包，再把两张清单中的同类数量合并。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.recover-swapped-digits-from-a-difference",
+      "unlocks": "english.pep-seven-upper-distinct-page-tag",
+      "reason": "分清英文词表中的中文释义和页码字段，用数位关系改正颠倒的页码。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.pep5b11-date-p42",
+      "unlocks": "math.prove-the-digit-reversal-sum-is-eleven-times-the-sum-of-the-two-digits",
+      "reason": "从英语生日表中辨认两个互为倒序的日号，再用位权说明求和规律的适用条件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.prove-decimal-digit-sum-test-via-place-value",
+      "unlocks": "english.fltrp-seven-upper-distinct-item-count",
+      "reason": "把英语清单中的冠词还原为一件，用数位和判据判断能否分成三等份。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.speed-link",
+      "unlocks": "math.three-digit-weighted-sum-bound",
+      "reason": "在倍数句中找准谁是被比较的量，再用最高位权给倍数设置上限。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.solve-sum-of-three-consecutive-signed-powers",
+      "unlocks": "physics.jiaoke8-upper-lens-variable",
+      "reason": "用带符号的成像倍率同时记录朝向和大小，检查仅凭放大能否认定像正立。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-brackets",
+      "unlocks": "physics.suke9-lower-square",
+      "reason": "用焦耳定律中的电流平方核查括号位置，分清电流方向与热量的关系。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.count-union-with-shared-outcomes",
+      "unlocks": "english.fltrp-eight-lower-distinct-others-set",
+      "reason": "把两个事件的重合编号只保留一次，明确英文the others指向全部剩余对象。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.use-a-partition-of-one-diameter-to-compare-sums-of-circle-circumferences",
+      "unlocks": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+      "reason": "用圆片无滑动滚一周的记录表示周长，检验直径相加是否足以比较总路程。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.separate-still-water-and-current-contributions-for-two-equal-travel-times",
+      "unlocks": "physics.verify-the-middle-reference-label-before-adding-two-relative-velocity-vectors",
+      "reason": "分清船相对水和相对岸的速度，用等时顺逆流记录消去共同水速。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.count-round-robin-games-by-removing-double-counts",
+      "unlocks": "english.pep-seven-upper-distinct-count-place",
+      "reason": "从英文赛讯区分参赛队数和名次，再按每场涉及两队纠正重复计数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.equal-radius-transfer-auxiliary-circle",
+      "unlocks": "physics.jiaoke8-upper-echo",
+      "reason": "先用回声往返时间求半径，再用同圆半径相等补出两段直线距离。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.tile-two-direction-periods-by-combining-integer-shifts",
+      "unlocks": "english.yilin-eight-upper-distinct-craft-process",
+      "reason": "在英文工艺展签中分清材料和纹样效果，再用两个方向的平移量核验重复图案。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-course",
+      "unlocks": "math.bnu-eight-upper-gridtest",
+      "reason": "把定向图上的检查点按顺序连线，先用边长平方判角，再用地图网格估算路线。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-restore",
+      "unlocks": "physics.jiaoke8-upper-stone",
+      "reason": "用石板的长宽厚和密度还原质量表达式，逐项核对提出公因式后的系数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-ladder",
+      "unlocks": "physics.recompute-the-incidence-angle-from-the-local-normal-on-a-turned-interface",
+      "reason": "从倾斜界面处的法线量入射角，用全等把一幅光路图上的角度转到另一幅。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-green",
+      "unlocks": "math.count-triangles-from-two-point-rows-by-excluding-collinear-triples",
+      "reason": "分清校园绿地图上代表树木的点位与树木总数，按两排点位列出三角形。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-cases",
+      "unlocks": "english.she54-eight-upper-distinct-game-revision",
+      "reason": "分清英文方案中的硬性限制与试稿，枚举可用边长后给出修改理由。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-feet",
+      "unlocks": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+      "reason": "从支点到力的作用线找垂足，用共同斜边证明两条力臂等长。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.pair-event-coordinates-before-comparing-proximity-on-a-regional-plate-map",
+      "unlocks": "math.bnu-eight-lower-inverse",
+      "reason": "用已知经纬点校正两个叠图片层的错位，按逆序撤销各次平移。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.latitude-longitude-labels",
+      "unlocks": "math.bnu-eight-upper-signs",
+      "reason": "把经纬度符号换成象限位置，再按实际半球分界核对地理名称。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-reverse",
+      "unlocks": "geography.gded8-upper-model",
+      "reason": "把地形阶梯图中两级的海拔换成相对高度，再检验剖面三边能否组成直角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-cube",
+      "unlocks": "physics.mass-per-volume",
+      "reason": "从质量和单位体积的质量还原正方体体积，再区分开立方和开平方。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.count-intervals-between-knots-on-a-closed-right-triangle-cord",
+      "unlocks": "physics.infer-one-small-length-from-several-identical-parts-without-counting-gaps",
+      "reason": "利用多个等长间隔的总长反求单段长度，闭合处只计一个绳结。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-construct",
+      "unlocks": "physics.compare-apparent-length",
+      "reason": "把两条直角边换成同一长度单位，再把斜边转移到数轴上校正目测。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.check-an-itinerary-against-map-labels-and-opening-conditions",
+      "unlocks": "math.chain-the-direct-and-converse-theorems-across-a-shared-side",
+      "reason": "把地图上的直角证据与开放提示合读，区分几何上能直达和当天允许通行。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.normalize-power-bases-before-using-product-rule",
+      "unlocks": "physics.compose-objective-and-eyepiece-magnification-in-a-microscope",
+      "reason": "把光学图册中两个镜组的倍率统一为同底幂，验证标注的总放大倍数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.reconstruct-an-original-upright-length-from-a-known-break-height",
+      "unlocks": "physics.locate-vertical-with-a-plumb-line-on-an-incline",
+      "reason": "以静止悬线认出竖直方向，先求折下部分的长度，再恢复原来的整段高度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "unlocks": "math.bnu-eight-upper-short",
+      "reason": "由地图上的斜边补齐直角边，把两条边分别按比例尺换成实长再求绿地面积。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.bound-unmarked-elevations-between-adjacent-contour-lines",
+      "unlocks": "math.bnu-eight-lower-bounds",
+      "reason": "用等高线是否计入分区边界的图例，决定海拔区间两端分别画空心点还是实心点。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-diff",
+      "unlocks": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "reason": "先用平方差求实际接触的方框面积，再用垂直压力求压强。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.axis-order-check",
+      "unlocks": "math.bnu-eight-lower-moved-eaves",
+      "reason": "以屋顶作对应点还原建筑图的位置，再按从左到右的顺序纠正介绍词。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.global-classroom-summit-symbol",
+      "unlocks": "math.bnu-eight-lower-rotation",
+      "reason": "先核实会标的重复图案和旋转角，再分开描述看得见的结构与设计者赋予的合作寓意。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.community-map-layout",
+      "unlocks": "math.bnu-eight-lower-combine",
+      "reason": "按照社区图的指向标把地理方向转换成横移和竖移，合并后核对照片图例。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-mosaic",
+      "unlocks": "chinese.news-clear-terms",
+      "reason": "把“公共顶点无缝镶嵌”改写成普通读者能用角度核实的一句话，保留局部与整体的范围差别。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-fractions-mid",
+      "unlocks": "physics.locate-the-center-of-gravity-of-a-uniform-symmetric-body",
+      "reason": "在半对角线上按相同比例取点，结合均匀薄片的中心对称性判断重心。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-perimeter",
+      "unlocks": "physics.choose-a-pressure-control-when-both-force-and-area-change",
+      "reason": "比较同周长底面的面积，再判断相同压力下哪一块底面的压强更大。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.parallel-negatives",
+      "unlocks": "math.separate-invalid-side-triples-from-valid-nonright-and-right-triangles",
+      "reason": "把说明中的双重否定改成两道必要条件，按先围合、后判角的顺序核对长度清单。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "math.bnu-eight-lower-logo",
+      "reason": "对照地图外框、内部标记和指向标，判断纸面半转后哪些内容仍然重合。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.test-both-base-and-leg-roles-for-one-sided-isosceles-perimeter-data",
+      "unlocks": "chinese.sentence-reference-ambiguity",
+      "reason": "给含糊的“这一边”补上明确的部位名称，再比较两种读法得到的三边。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-frame",
+      "unlocks": "physics.suke8-lower-weight",
+      "reason": "用平行四边形对边平行的性质跟踪连杆方向，再独立检查地球重力的指向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.split-an-unknown-third-right-triangle-side-into-leg-and-hypotenuse-cases",
+      "unlocks": "chinese.assign-field-notes-interviews-and-records-to-different-claims",
+      "reason": "给建筑说明配上能辨明斜边的证据，检验两条长度能否唯一确定屋架。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.enumerate-all-right-triangle-material-triples-by-fixing-the-longest-side-first",
+      "unlocks": "physics.choose-a-length-unit-for-the-scale-and-convert-before-comparing",
+      "reason": "把长度记录中的毫米、厘米和米化为同一单位，再按最长边枚举不重复的直角组合。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.factor-a-difference-of-squares-with-two-bracketed-bases",
+      "unlocks": "chemistry.compare-photovoltaic-installations-by-matched-output-period-and-area",
+      "reason": "把两块方形光伏板的边长分别看作整体，用平方差求面积差，再按单位面积比较产出。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-extend",
+      "unlocks": "physics.sk8u-mirror-endpoints",
+      "reason": "把延长线上相等的两段转化为中点条件，再用镜面的垂直平分性质核对像点。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-mix",
+      "unlocks": "physics.bound-an-indirect-mass-estimate-using-a-given-density-interval",
+      "reason": "先核对立方根与平方根各自覆盖的量，再用密度范围给质量估计上下限。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-unique",
+      "unlocks": "physics.eight-lower-compare-ramps-with-a-matched-rise-before-inferring-effort",
+      "reason": "先由斜边和竖直高度补出水平距离，再比较相同升高量下理想斜面的拉力。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.a-claim-with-its-limits",
+      "unlocks": "math.isosceles-side-and-perimeter-case-split-with-feasibility",
+      "reason": "概括设计说明时保留末句的长度限制，先列出两种周长，再筛去不能围合的方案。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.simplify-mixed-power-expression-from-innermost-structure",
+      "unlocks": "physics.jiaoke8-upper-micro",
+      "reason": "区分镜组倍率相乘与同一倍率重复乘方，分层核对光学模型的总倍率。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.globe-reference-circles-and-hemisphere-boundaries",
+      "unlocks": "math.bnu-eight-upper-plot",
+      "reason": "在经纬示意图上找出轴上点，分清零度经线与东西半球的分界。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.disprove-congruence-from-equal-angles-with-two-scales",
+      "unlocks": "physics.jiaoke8-upper-instrument",
+      "reason": "用等比例放大的投影图构造对应角相等而边长不同的反例，再按实像大小辨认成像用途。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.right-triangle-congruence-match-hypotenuse-and-one-leg",
+      "unlocks": "physics.mirror-virtual-image",
+      "reason": "先对照镜面核实两处垂直，再用斜边与直角边证明物点、像点到镜面的距离相等。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-rotate",
+      "unlocks": "math.bnu-eight-lower-trace",
+      "reason": "用三角板同一条有向边的前后朝向确定转角，再让地图指北标随图同步转动。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-pair",
+      "unlocks": "physics.jiaoke8-upper-scale",
+      "reason": "先按温标分度和零点读出带符号的数，再判断这些读数的数值有几个实平方根。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.extend-or-shorten-opposite-diagonal-ends-equally-to-preserve-a-parallelogram",
+      "unlocks": "physics.suke8-lower-arrow",
+      "reason": "用对角线共同中点核对薄片是否保持中心对称，再判断均匀薄片的重力箭头应从哪里画出。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.choose-map-layer-scale-for-task",
+      "unlocks": "math.bnu-eight-lower-invariant",
+      "reason": "核对地图图层的比例尺和对应角，判断两幅轮廓能否只靠平移叠合。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-slide",
+      "unlocks": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "reason": "分别给水平和竖直方向选正向，再按端点坐标作差，能检验固定杆两端的位移是否相同。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.check-a-fictional-campus-route-against-required-stops-before-comparing-distance",
+      "unlocks": "math.bnu-eight-upper-surface",
+      "reason": "地理路线选择须先核对可通行面，再用展开图比较同一对端点间的路程。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-root",
+      "unlocks": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "reason": "由压强和垂直压力还原实际受力面积，再利用边长的非负性确定正方形接触边。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-twin",
+      "unlocks": "physics.locate-vertical-with-a-plumb-line-on-an-incline",
+      "reason": "在共用一段基准线的两个剖面中分别核对垂直关系，才能辨认哪条线是水平地面的法线。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.insert-parentheses-with-signed-groups-before-using-product-formula",
+      "unlocks": "physics.measure-object-and-image-coordinate-differences-from-the-same-lens-origin",
+      "reason": "同一标尺上先用坐标差读物距和像距，代入平方差时再用括号保留整段距离。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-curve",
+      "unlocks": "math.bnu-eight-upper-sign",
+      "reason": "月均温图的纵轴允许负数，读经过立方编码的数值时必须先恢复符号，才能判定曲线上点的位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.factor-monic-quadratic-by-pairing-integer-sum-and-product",
+      "unlocks": "physics.compute-an-air-pressure-separation-force-from-a-projected-opening",
+      "reason": "压强差乘投影面积得到力，反过来可用面积多项式恢复长方形的两边。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.angles-at-intersection-of-two-interior-triangle-bisectors",
+      "unlocks": "physics.jiaoke8-upper-normal",
+      "reason": "反射图中法线平分指向光源与反射去向的两条射线所成的角，算出半角才能正确换算它与镜面的夹角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.prove-the-pythagorean-converse-by-constructing-a-right-triangle-and-sss",
+      "unlocks": "physics.find-the-resultant-displacement-from-two-perpendicular-legs",
+      "reason": "位移的两段只有互相垂直时才能直接套用平方和。构造辅助三角形可从三段距离反证转向情况。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.bnu-eight-upper-narrow",
+      "reason": "把图上根式长度先夹在两个小数之间，再按地图比例换算，能给出实地直线距离的上下界。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.prove-triangle-congruence-from-two-matching-sides-and-a-median-to-one-of-them",
+      "unlocks": "physics.locate-a-plane-mirror-image-experimentally-with-a-matching-object-behind-clear-glass",
+      "reason": "镜面上的点到物点和相应像点等距。用两组这样的距离配合中点，可以补出两个小三角形全等的条件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pythagoras-converse-test",
+      "unlocks": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+      "reason": "力臂必须是支点到作用线的垂直距离，先用勾股逆定理检验垂足位置才能选对长度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-arch",
+      "unlocks": "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference",
+      "reason": "用同平面标尺还原照片中的尺寸，再用半宽和高度检查顶角相对圆弧的余量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.choose-map-layer-scale-for-task",
+      "unlocks": "math.generate-integer-right-triangle-triples-from-a-difference-of-squares-identity",
+      "reason": "先用参数生成直角边与斜边，再按实地直线长度和图幅上限选择比例尺。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities",
+      "unlocks": "geography.distinguish-straight-map-distance-and-a-canal-route",
+      "reason": "先把地图上的沿边里程和直线捷径分清，再用两条对角线和内部交点给运输距离限定范围。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-rotate",
+      "unlocks": "math.bnu-eight-lower-quad",
+      "reason": "先按指向标还原北和东的实际方向，才能把地块两条边的夹角计入四边形内角和。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.follow-a-chosen-latitude-line-before-listing-the-climate-map-colours-it-crosses",
+      "unlocks": "math.bnu-eight-upper-parallel",
+      "reason": "沿同一纬线读气候类型时须固定纬度，只改变经度，这对应坐标平面上的水平线。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-check",
+      "unlocks": "geography.gded8-upper-summit",
+      "reason": "比较高度时要用目标海拔减去起点海拔，再用平方比较判断给定斜段是否达到需要的相对高度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.reproduce-an-angle-by-transferring-an-equal-radius-chord",
+      "unlocks": "physics.light-reflection-angle",
+      "reason": "依据反射定律在法线另一侧复制入射角，等半径截出的弦相等可以检验图上两个角相等。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.choose-the-smallest-integer-multiplier-that-makes-a-radicand-a-square",
+      "unlocks": "physics.check-the-validity-of-a-friction-area-comparison",
+      "reason": "保持压力不变比较压强时，正方形受力面的边长由面积开方，质因数奇偶性决定何时得到整数边长。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-longest",
+      "unlocks": "physics.light-ray-occlusion",
+      "reason": "均匀介质中光沿直线传播，杆顶、杆脚和影尖组成三角形。检验平方等式可判断图中立杆和地面的夹角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-bisect",
+      "unlocks": "physics.jiaoke8-upper-bend",
+      "reason": "读折射图时入射角从法线量起。先由三角形内角和恢复整角，再利用角平分线找到法线两侧的读数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.uncover-the-two-cross-products-in-a-binomial-square",
+      "unlocks": "physics.estimate-deep-water-force-from-patch",
+      "reason": "同深度各小块受相同压强，整板压力要把四块面积都计入。两个相同的长方形正对应完全平方的中间项。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-crossing",
+      "unlocks": "physics.set-a-plane-mirror-orientation-from-the-incident-and-required-outgoing-rays",
+      "reason": "在两个反射点分别用法线平分光路夹角，由顶角的半角推求法线交角，并检验光线与镜面的夹角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.distinguish-exact-perpendicularity-from-measurement-agreement-with-a-tolerance",
+      "unlocks": "physics.compare-resistor-reading-errors-only-after-matching-the-stated-reference-and-unit",
+      "reason": "先算直角模型的标称跨距，再按相对偏差的分母和允许范围判断测量记录是否相符。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-landforms",
+      "unlocks": "math.derive-hypotenuse-leg-congruence-from-pythagoras-and-sss",
+      "reason": "把剖面中的相对高度与山脚海拔分开，能检验两个全等坡面是否一定具有相同的山顶海拔。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-bisector-parallel",
+      "unlocks": "physics.sk8u-reflection-pair",
+      "reason": "用平行线转移角度可检查另一反射点的法线是否也平分两条光线围成的角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.deduce-missing-length-or-angle-from-congruent-parts-and-addition",
+      "unlocks": "physics.mirror-virtual-image",
+      "reason": "镜像三角形全等，物点和像点到镜面的距离相等，可先求参数再合并两段距离。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.atlas-legend",
+      "unlocks": "math.bnu-eight-lower-reverse",
+      "reason": "地图中分清面状用地、线状边界与点状站点，才能只按地块顶点统计剖分结果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-octagon",
+      "unlocks": "geography.gded8-upper-extent",
+      "reason": "按经纬顺序给多边形顶点配对，能从地图外框估读东西和南北的角跨度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-half-angle-lines",
+      "unlocks": "physics.jiaoke8-upper-converge",
+      "reason": "两束光的方向线平行时，在垂直于光束的截面上间距不变。可用内错角平分后的角度先验证平行。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-converse",
+      "unlocks": "physics.jiaoke8-upper-virtual",
+      "reason": "从同一点发出的反射光反向延长线经过虚像，三角形中的等角能反查两个反射点到虚像的距离。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-reed",
+      "unlocks": "physics.check-apparent-depth-by-tracing-refracted-rays-back-to-a-shallower-virtual-position",
+      "reason": "水面折射会造成视深与实际深度不同，列长度守恒式要取实物位置形成的直角三角形。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-reach",
+      "unlocks": "physics.convert-level-number-differences-to-height-before-computing-power",
+      "reason": "从斜长与水平距离求出真实升高量，才能算克服重力做功的平均功率。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.shortest-perpendicular-bridge-between-parallel-banks-by-translation",
+      "reason": "河宽对应固定桥段，平移端点后才可用直线距离算两岸陆路的最短和，再按地图比例换算。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "history.zu-chongzhi-pi-bounds",
+      "unlocks": "math.read-a-lower-bound-for-pi-from-a-truncated-positive-series",
+      "reason": "把科学史中的圆周率上下界与正项和的截断误差比较，能说明两个近似值分别提供什么信息。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sk8u-reference-normal",
+      "unlocks": "math.use-the-semicircle-right-angle-equivalence-in-both-directions",
+      "reason": "直径所对圆周角能确定入射线与反射线的夹角，法线的位置还需满足等角条件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.climate-graph-months",
+      "unlocks": "math.mark-a-relational-event-as-cells-in-an-outcome-table",
+      "reason": "先辨认气候图中的降水柱和单位，再逐行比较两地抽到的月份，避免把温度曲线读数带入差值。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-trial-protocols-before-selecting-the-more-likely-strategy",
+      "unlocks": "chemistry.atomic-number-protons",
+      "reason": "先用质子数判断哪些卡属于同一元素，再比较有放回与无放回两种抽取规则的完整样本空间。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.xiang8-upper-preserve-market",
+      "unlocks": "math.assign-annular-bands-from-radial-inequalities-with-boundary-rules",
+      "reason": "把商品销售半径作为距离上限，划分内外配送带时还须明确共同边界由哪一带负责。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.measure-village-spacing-in-matched-northeast-terrain-windows",
+      "unlocks": "math.update-symmetric-grid-region-odds-after-a-local-count-is-revealed",
+      "reason": "等面积图框能用格数比较村落分布，抽样区域改变时，分母与其中有村的格数必须同步更新。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-ray-line",
+      "unlocks": "math.compose-views-of-stacked-coaxial-solids",
+      "reason": "光沿直线传播时前方不透明部分会挡住后方，决定投影中哪些轮廓可见、哪些重合。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.combine-unordered-draws-only-when-each-pair-has-equal-multiplicity",
+      "unlocks": "chemistry.beijing-nine-upper-proton-identity",
+      "reason": "先用相同质子数、不同中子数辨认同种元素的不同原子，再把两个抽取顺序合并为一对。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-switching-after-informed-reveal",
+      "unlocks": "chemistry.beijing-nine-upper-bj-oxides",
+      "reason": "先按每个分子含的氧原子数锁定唯一目标，再利用主持人必揭示非目标的规则比较换选与保留。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-slice",
+      "unlocks": "math.draw-cone-views-and-locate-the-projected-apex",
+      "reason": "把山体各水平截面的高度与大小对应起来，能从圆锥的正、俯视轮廓判断等高线由外向内怎样变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.global-land-water-area-from-equal-area-samples",
+      "unlocks": "math.design-a-spinner-by-converting-target-proportions-to-total-angles",
+      "reason": "等面积地理样格的海陆频率可以转成均匀转盘的目标机会，分散的同类扇区要合并计角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded8-upper-parks",
+      "unlocks": "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules",
+      "reason": "以园区为抽样单位与以企业为抽样单位产生不同权重，不能把园区个数当成企业份额。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.mass-per-volume",
+      "unlocks": "math.compare-two-cylinder-nets-from-one-rectangular-side-sheet",
+      "reason": "同种均匀材料的质量与体积成正比，比较卷成的圆柱须区分哪条边变成周长，哪条边充当高度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.find-nearest-and-farthest-path-lengths-from-a-point-to-a-circle",
+      "unlocks": "physics.sh2-wheel",
+      "reason": "根据摩天轮最低、最高位置还原圆心和半径，再沿观察点与圆心连线找最近和最远位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pair-mirror-sum-events-using-a-bijection-of-outcome-cells",
+      "unlocks": "chemistry.beijing-nine-upper-nuclear-count",
+      "reason": "核内粒子总数等于质子数与中子数之和，成对翻转两栏能解释两个不同总数为何等可能。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.reverse-a-single-reflection-path-without-moving-the-mirror-or-normal",
+      "unlocks": "math.bisectors-of-neighboring-parallelogram-angles",
+      "reason": "交换光路两端后法线位置不变，利用邻角互补可判断两幅反射图所需法线的夹角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.measure-the-straight-displacement-of-a-point-after-a-quarter-turn",
+      "unlocks": "physics.arc-and-chord",
+      "reason": "圆周运动的起终点直线距离是弦长，计算平均速率必须改用实际走过的弧长。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.community-map-layout",
+      "unlocks": "math.construct-a-rhombus-from-a-side-and-an-included-angle-by-rotation-and-translation",
+      "reason": "用社区图的指向标落实转动方向，再将相邻边平移到另一个端点，能把菱形的第四个站点标回地图。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.compare-earth-shape-witnesses-by-viewpoint-coverage-and-measurable-detail",
+      "unlocks": "math.measure-directional-width-with-two-parallel-support-lines",
+      "reason": "单张轮廓照片只反映部分方向的宽度，判断整体是否近圆与确认严格等宽、等半径需要不同证据。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.predict-connected-liquid-levels-from-equal-pressure-reference",
+      "unlocks": "math.space-prove-plane-plane-parallelism-with-two-intersecting-witness-lines",
+      "reason": "静止连通器中同种液体在相同外界气压下液面等高，可作为检验另一个平面是否水平的参照。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.test-coplanarity-in-a-reflection-experiment-by-folding-one-half-of-the-observation-screen",
+      "unlocks": "math.space-prove-perpendicular-planes-by-containing-a-line-normal-to-the-other-plane",
+      "reason": "平面镜的入射光线、法线和反射光线共面，而法线垂直镜面，这给出了面面垂直的判定条件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-parity-point-reflection",
+      "unlocks": "physics.sh2-factor",
+      "reason": "质量固定时动能取决于速度的平方。比较等大反向的速度，可检查图形对称关系。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.locate-the-center-of-gravity-of-a-uniform-symmetric-body",
+      "unlocks": "math.space-find-the-line-shared-by-a-box-diagonal-planes",
+      "reason": "均匀长方体的两张竖直对称面都经过重心，其交线可用底面对角线的交点定位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-hemisphere",
+      "unlocks": "math.recover-the-largest-origin-symmetric-subdomain-by-intersecting-reflected-domains",
+      "reason": "先规定东西经的符号，再对覆盖的经度区间取关于零的对称部分，可以辨清本初子午线和半球分界线的差别。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-r2-solid-belt",
+      "unlocks": "physics.identify-the-cross-section-normal-to-the-labelled-length-in-a-block-resistance-record",
+      "reason": "沿直棱柱侧面辨认长边和底边，可把物理图中的长度与垂直截面所需尺寸配对。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.xiang8-upper-settlement-density-legend",
+      "unlocks": "math.stats-turn-tier-shares-into-cumulative-percentile-cutoffs",
+      "reason": "人口密度分级图的颜色代表密度档，按地区个数分档时，百分位累计的是地区数而非人口数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.read-the-radial-gap-between-two-traces-from-the-same-centre",
+      "unlocks": "physics.orbital-altitude-conversion",
+      "reason": "轨道半径从星体中心量起，离地高度从表面量起，比较同心轨迹要先统一起点。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.prove-an-implication-by-proving-its-contrapositive",
+      "unlocks": "physics.check-that-both-mobile-carriers-and-persistent-driving-conditions-appear-in-a-current-record",
+      "reason": "持续电流的必要条件可以写成蕴含命题，条件缺失时用逆否命题排除结论。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.beijing9-lower-scrap",
+      "unlocks": "math.split-required-and-optional-members-when-solving-a-union-equation",
+      "reason": "按元素符号整理资源清单时先去掉重复项，才可用并集反推另一份清单哪些元素不可缺少。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded8-upper-sites",
+      "unlocks": "math.space-prove-plane-uniqueness-from-two-intersecting-lines",
+      "reason": "地图上点状遗产标记可能沿同一条线排列，确定三角形范围前要排除三点共线。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.recover-a-parameter-from-the-number-of-distinct-listed-elements",
+      "unlocks": "chemistry.chlorine-count",
+      "reason": "含氯粒子种类与每个粒子含氯原子数是不同指标。按原子数建集合时，相同的数只保留一次。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.space-double-count-face-edge-and-vertex-edge-incidences",
+      "unlocks": "chemistry.suj-network",
+      "reason": "碳笼中一条边对应一对相邻碳的连接。按面数边和按原子数相邻连接时，都应扣除重复登记。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-discriminant-contact",
+      "unlocks": "physics.infer-horizontal-launch-speed-by-fitting-vertical-drop-against-horizontal-distance-squared",
+      "reason": "平抛模型的竖直高度随水平距离的平方变化。解高度方程后还要用运动方向筛去无意义的负距离。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.find-same-month-overlap-between-the-warm-season-and-rainfall-on-an-east-coast-climate-chart",
+      "unlocks": "math.prob-distinguish-equal-probabilities-from-equal-events-by-comparing-their-outcome-sets",
+      "reason": "比较雨热是否同季要核对具体月份的重合程度，抽到多雨月和高温月的概率相同并不保证两组月份相同。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.check-that-meridians-share-the-poles-while-longitude-is-measured-from-a-chosen-reference",
+      "unlocks": "math.space-classify-three-distinct-intersection-lines-of-three-planes",
+      "reason": "经线所在平面都通过地轴。将两个经线平面同赤道平面比较，可检验三个不同交线是否共点。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.distinguish-the-interior-axis-from-surface-curves-sharing-the-same-poles",
+      "unlocks": "math.bnu-r2-solid-plane-count",
+      "reason": "地轴垂直赤道平面，经过两极的经线平面提供了一族垂直平面，可与过一点的唯一平行平面对照。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.build-two-fair-experiments-to-separate-voltage-and-resistance-from-current",
+      "unlocks": "math.prob-distinguish-uncertainty-in-an-outcome-from-a-fixed-feature-of-the-experiment",
+      "reason": "在固定电阻的模型中，电流随电压而变，但电压与电流之比不变，可把随机结果与恒定量分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.latitude-longitude-labels",
+      "unlocks": "math.include-axis-points-when-complementing-opposite-quadrants",
+      "reason": "用东经、西经和南北纬的正负号建立坐标后，仍需单列赤道与本初子午线，二者均不在开象限内。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-r2-solid-slant",
+      "unlocks": "geography.compare-segment-grades-and-route-grade-on-a-switchback-profile",
+      "reason": "在梯形坡面剖图中，先分清水平进深与坡面斜长，才能分别求斜高和按水平距离定义的坡度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.prove-that-being-both-even-and-odd-forces-zero-on-the-entire-domain",
+      "unlocks": "physics.check-which-force-components-cancel-when-mirror-charge-magnitudes-change",
+      "reason": "对称位置的力分量若既等大同向又互为相反数，只有零分量能同时满足两条记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.space-construct-the-plane-angle-of-a-dihedral-angle-using-rays-perpendicular-to-its-edge",
+      "unlocks": "geography.pep-g1-moon-altitude",
+      "reason": "用过观测点的竖直截面读高度角，需要在两个半平面内选取垂直公共棱的方向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.alternative-explanation",
+      "unlocks": "math.space-distinguish-a-geometric-postulate-from-a-derived-theorem",
+      "reason": "把约定、基本事实和推论分层，可以检验一段几何论证是否把结论提前用作理由。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.a-claim-with-its-limits",
+      "unlocks": "math.quantifier-negation-domain",
+      "reason": "保留段末限定的对象和时段，才能在同一范围内否定全称或存在命题。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.contour-slope",
+      "unlocks": "math.space-convert-distances-to-a-dihedral-edge-and-to-the-other-plane",
+      "reason": "坡面与水平面的垂直截面把沿坡距离和真实高差组成直角三角形。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.find-all-components-of-a-real-interval-complement-on-a-number-line",
+      "unlocks": "english.keep-numeric-bounds-and-estimates-in-an-english-report",
+      "reason": "读英文上下限时核对端点是否包含，能准确写出不符合报道条件的区间。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.anchor-two-northeast-relief-profiles-to-map-transects",
+      "unlocks": "math.space-deduce-line-parallel-to-the-intersection-of-its-auxiliary-plane",
+      "reason": "把剖面图上的线还原到地形模型中，可以借同一辅助面确定平行方向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.recover-two-unknowns-by-checking-both-bijections-of-two-element-sets",
+      "unlocks": "biology.assort-tiles",
+      "reason": "去掉配子示意图里重复的标签后，比较集合必须允许两种排列顺序。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-r2-solid-skew-diagonal",
+      "unlocks": "chemistry.check-that-cubic-projection-corners-form-a-tetrahedral-neighbor-set",
+      "reason": "把立方体的面对角线平移到公共起点，可以核对四个邻点等距的空间模型。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.count-feasible-coordinate-matches-only-after-checking-which-direction-labels-were-lost",
+      "unlocks": "math.describe-points-equidistant-from-both-axes-with-both-diagonals",
+      "reason": "地图坐标缺少方向后缀时，应把到两轴的距离写成非负长度，保留所有象限。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.recover-finite-parameter-options-from-a-subset-condition",
+      "unlocks": "english.bnu-required-two-reading-guide-conditions",
+      "reason": "英文条件小标题限定了名单中每个成员的资格，不能只检查其中一个。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.space-transfer-skewness-across-regrouped-endpoint-pairs",
+      "unlocks": "chemistry.discriminate-a-plane-layout-from-a-spatial-molecule-model-using-two-views",
+      "reason": "用第二视图排除四点共面后，重新连接两对端点也不会得到共面直线。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.bay-membership",
+      "unlocks": "math.pass-disjointness-to-a-subset-and-check-the-failed-converse",
+      "reason": "统计区域缩小后不相交的性质可以保留，反过来未必可靠。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.choose-displaced-mass-over-volume-alone",
+      "unlocks": "math.bnu-scale-section-table",
+      "reason": "根据横放容器中被液体占据的截面积求体积，才能用密度换算液体质量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-floor-negative-interval",
+      "unlocks": "geography.longitude-time-zones-and-date-line-crossing",
+      "reason": "用向下取整处理相对零时的负时间，可以准确判断跨日后的日期。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.space-count-skew-perpendicular-edges-by-direction-families",
+      "unlocks": "chemistry.count-effective-crystal-unit-cell-particles-with-vertex-edge-face-and-interior-sharing",
+      "reason": "按晶胞棱的方向逐组计数，可以避免把异面垂直和相交垂直混在一起。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-two-real-powers-by-testing-their-ratio-against-one",
+      "unlocks": "physics.estimate-remaining-undecayed-fraction-after-whole-half-lives-and-explain-randomness",
+      "reason": "连续减半模型中同底幂的商，可以判断两个时刻剩余比例谁大。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-diagonal-endpoint-sums-to-recover-a-missing-vertex",
+      "unlocks": "physics.bound-and-solve-a-resultant-from-vector-angle-and-component-information",
+      "reason": "按平行四边形法则合成共点力时，对角线互相平分可用来检查合力端点。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+      "unlocks": "math.space-use-constant-distance-along-a-line-parallel-to-a-plane",
+      "reason": "在等厚平板模型里，沿平行于表面的直线检查深度，可以判断导体的某个尺寸是否改变。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.axis-core-and-extension",
+      "unlocks": "math.space-prove-line-plane-parallelism-with-an-external-line-and-an-in-plane-witness",
+      "reason": "区分中轴线本身和与它同向的空中直线，可以防止把地图投影重合误作空间重合。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "history.china-modern-ledger-years",
+      "unlocks": "math.separate-a-finite-bounded-list-from-an-infinite-family-with-a-successor",
+      "reason": "历史年表有明确的收录终点，编号规则本身却可以不断产生下一个数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.bound-resultants-two-collinear",
+      "unlocks": "math.rule-out-a-nonzero-member-in-a-finite-additively-closed-real-set",
+      "reason": "反复叠加同向力时得到的倍数，可检验有限的有符号读数集是否对加法封闭。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.construct-a-contour-by-matching-elevations-and-keeping-the-interval",
+      "unlocks": "math.bnu-r2-solid-common-points",
+      "reason": "平直斜坡上的同高点可以帮助恢复斜面与水平面的交线。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+      "unlocks": "math.space-characterize-the-shortest-connector-of-skew-lines",
+      "reason": "作力臂时要用垂距，求两条异面直线的最短距离则要同时检查两端垂直。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.estimate-convex-lens-focal-length-by-finding-the-smallest-sharp-spot-from-a-distant-source",
+      "unlocks": "math.space-derive-parallel-lines-from-a-common-perpendicular-plane",
+      "reason": "用同一平面的法线判定入射光线平行，有助于理解以平行光估计焦距的条件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.check-whether-reacted-mass-ledger-rows-share-one-equation-scale",
+      "unlocks": "math.bnu-exponent-linear-combination",
+      "reason": "核对成比例的质量记录时，用指数运算计算连续缩放产生的总倍率。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.beijing-zones",
+      "unlocks": "math.recognize-subset-relations-from-absorbed-union-or-intersection",
+      "reason": "图层叠加的交集表示同时具有两种标记的地点，能用来检查包含关系。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.build-two-fair-experiments-to-separate-voltage-and-resistance-from-current",
+      "unlocks": "math.bnu-root-test-iff",
+      "reason": "把一组电压和电流代回电阻关系，可以确定对应模型成立的参数条件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-tilting-stability-at-fixed-support-width",
+      "unlocks": "math.bnu-r2-solid-centroid-link",
+      "reason": "把均匀三角形薄片的重心标在中线上，能比较两个共享底边的模型在支撑面不变时的重心高度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.space-reduce-skew-line-distance-to-parallel-plane-separation",
+      "unlocks": "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles",
+      "reason": "比较平行剖面内的线，必须先统一深度基准，再检验垂足是否落在两条线上。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.atlas-legend-readback",
+      "unlocks": "math.prove-set-equality-through-two-independent-inclusions",
+      "reason": "核对两种地图图例是否指向相同地点，需要双向查漏。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.recover-a-real-cubic-input-with-the-signed-cube-root",
+      "unlocks": "physics.calculate-signed-work-from-a-constant-force-component-along-displacement",
+      "reason": "用正负号区分沿位移和逆位移的作用，再从立方记录还原带方向的分量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.atlas-legend",
+      "unlocks": "math.apply-de-morgan-identities-to-membership-of-a-fixed-universe",
+      "reason": "地图按图层排除两类符号时，“两类都没有”对应两个补集的交集。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.choose-a-rebuttal-target-by-reconstructing-the-other-argument",
+      "unlocks": "math.prove-a-logarithm-irrational-by-comparing-prime-factors-of-integer-powers",
+      "reason": "找准论证中应当反驳的环节，可以区分有限小数观察与严格的反证。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-rock-and-fossil",
+      "unlocks": "math.space-classify-distinct-plane-pairs-by-their-common-set",
+      "reason": "区分地层示意中的平行延伸与相交，可以避免从平面图上一条重合投影误判共同边界。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.prob-test-whether-a-proposed-classical-probability-fits-an-integer-count",
+      "unlocks": "biology.distinguish-qualitative-offspring-segregation-from-a-counted-ratio",
+      "reason": "把等可能模型的整数格数与实际观察频率分开，可以判断比例究竟属于哪种资料。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.space-use-euler-characteristic-to-check-convex-polyhedron-counts",
+      "unlocks": "chemistry.count-effective-crystal-unit-cell-particles-with-vertex-edge-face-and-interior-sharing",
+      "reason": "先用欧拉公式核对晶胞几何图的完整性，再按粒子所在的位置折算归属。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.check-that-meridians-share-the-poles-while-longitude-is-measured-from-a-chosen-reference",
+      "unlocks": "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere",
+      "reason": "把经线补成大圆后，可以用共同的两极检查平面几何中的平行直觉。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-r2-solid-opposite-edges",
+      "unlocks": "chemistry.count-nearest-opposite-ions-in-specified-cubic-structures-without-confusing-coordination-and-composition",
+      "reason": "沿晶格示意辨认直接相邻的位置后，再剔除与选定棱平行的棱，可以完整清点异面棱。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount",
+      "unlocks": "math.bnu-log-odd-ratio",
+      "reason": "比较对数刻度时，互为倒数的相对浓度对应符号相反的对数变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.determine-a-parameter-by-cancelling-the-incompatible-parity-part",
+      "unlocks": "physics.compare-kinetic-energies-by-mass-and-speed-squared-in-the-same-frame",
+      "reason": "反转速度方向不改变动能，因而能用奇次项是否消失检查给定拟合式。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.compare-latitude-circle-lengths-by-distance-from-equator-not-by-hemisphere-letter",
+      "unlocks": "math.function-parity-symmetry",
+      "reason": "同纬度绝对值的两条纬线等长，可用来判别纬线周长关于有符号纬度的奇偶性。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.space-prove-skewness-from-a-piercing-point-off-the-other-line",
+      "unlocks": "chemistry.discriminate-a-plane-layout-from-a-spatial-molecule-model-using-two-views",
+      "reason": "补充侧视图给出的穿面位置，可以排除投影相交造成的共面错觉。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.space-maximize-the-lateral-area-of-a-cylinder-inscribed-in-a-sphere",
+      "unlocks": "chemistry.crystal-growth-photo-comparison",
+      "reason": "用相同尺度还原球形外框和柱状模型的尺寸，才能把图上的对角线约束换成实际面积。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+      "unlocks": "math.space-identify-the-direction-of-a-common-perpendicular-from-plane-intersections",
+      "reason": "沿力的作用线作垂面，再取两个垂面的交线方向，可以同时满足两个垂直约束。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.space-use-the-plane-intersection-fact-to-find-a-unique-common-line",
+      "unlocks": "physics.distinguish-a-reflected-water-wave-from-a-transmitted-refracted-wave-at-a-boundary",
+      "reason": "先找出水面与竖直分界面的交线，才能在水波俯视图上画出界面法线。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-r2-solid-slice-lines",
+      "unlocks": "physics.derive-the-underwater-viewing-cone-from-the-limiting-refracted-ray",
+      "reason": "用两层平行截面比较同一视域圆锥的截痕，能在边界角不变时按比例换算半径。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.identify-negative-odd-integer-powers-from-symmetry-and-missing-axis-intercepts",
+      "unlocks": "physics.check-mass-reciprocal-plot-with-product",
+      "reason": "反比例图像的两支提示输入不能为零，但物理量的取值范围还需单独核对。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.reconstruct-the-missing-half-of-a-function-from-its-parity",
+      "unlocks": "physics.arc-top-components",
+      "reason": "以最高点为时间零点，利用对称时刻的竖直速度和高度，可以补出另一侧的图像。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-r2-solid-parallel-connectors",
+      "unlocks": "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference",
+      "reason": "用平行四边形把照片上的已知长度移到同一平面内的另一处，可以建立位移标尺。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-r2-solid-diagonal-midpoint",
+      "unlocks": "chemistry.count-effective-crystal-unit-cell-particles-with-vertex-edge-face-and-interior-sharing",
+      "reason": "辨认晶胞中的面心和棱心后，可借三角形中位线核对连接段方向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.supply-a-comparison-rule-for-an-open-modelling-brief",
+      "unlocks": "geography.choose-a-map-projection-by-which-measure-must-be-preserved",
+      "reason": "比较地图投影方案前要先说明任务目标，才能给数学模型规定共同的评分方法。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "unlocks": "math.determine-parity-of-products-and-sums-from-the-sign-of-reflected-values",
+      "reason": "将电压和电流同时反向，利用两个奇函数的乘积检查电功率符号。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.distinguish-two-branch-ray-records-at-one-boundary-from-two-light-sources",
+      "unlocks": "math.space-place-a-line-plane-meeting-on-the-line-shared-by-two-planes",
+      "reason": "同一入射点既在光路平面上又在界面上，可以据此检验光路图是否把交点画错。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-kinetic-energies-by-mass-and-speed-squared-in-the-same-frame",
+      "unlocks": "math.seq-determine-which-root-sign-is-preserved-by-an-average-quotient-iteration",
+      "reason": "动能给出的是速度平方，选择迭代初值时还要区分有方向的速度与非负速率。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.analytic-convert-a-tangent-length-ratio-into-a-locus-using-squared-distances",
+      "reason": "把地图上的圆心距和半径统一为实地长度后，可以用勾股关系检查两段切线的比值。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.check-whether-a-star-trail-arc-needs-a-chosen-center-and-reference-frame",
+      "unlocks": "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation",
+      "reason": "用圆的代数条件复核星迹弧图，可以区分“具有相同半径”和“已知运动方向”。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.seq-equal-index-sums-give-equal-products-in-a-geometric-progression",
+      "unlocks": "physics.estimate-remaining-undecayed-fraction-after-whole-half-lives-and-explain-randomness",
+      "reason": "每个半衰期末的总体剩余量构成等比数列，可用项号和相同检查两项乘积。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.bound-displacement-with-endpoint-rectangles",
+      "unlocks": "math.choose-a-derivative-table-row-from-the-role-of-the-variable",
+      "reason": "由位移函数求瞬时速度时，先辨明时间是底数还是指数，才能查对求导公式。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.conic-locate-a-revolved-hyperbola-waist-and-distinguish-radius-from-diameter",
+      "unlocks": "chemistry.crystal-growth-photo-comparison",
+      "reason": "用图上标尺恢复实物最窄截面的直径，可以避免把直径或放大图尺寸误当实半轴。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.pep-g1-isobars",
+      "unlocks": "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance",
+      "reason": "等压线间距取垂直距离，同一压强差与距离只能确定梯度大小，未必确定另一条线位于哪侧。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.arc-and-chord",
+      "unlocks": "math.analytic-recover-the-standard-circle-equation-from-two-diameter-endpoints",
+      "reason": "先从直径端点还原圆的半径和方程，才能把沿圆弧的运动路程同直线位移区分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.change-play-words-when-the-number-of-players-changes",
+      "unlocks": "math.counting-order-combination",
+      "reason": "游戏说明中是否分配不同角色，直接决定选人时交换次序算不算新结果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.check-which-force-components-cancel-when-mirror-charge-magnitudes-change",
+      "unlocks": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier",
+      "reason": "把镜像变换代到力向量上，可用特征值的符号检查哪个方向反转。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.check-concurrent-force-equilibrium-by-two-independent-component-sums",
+      "unlocks": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse",
+      "reason": "两个方向分别满足合力为零，才能把平衡条件写成可解的二元矩阵方程。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded8-upper-mode",
+      "unlocks": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column",
+      "reason": "把运输任务中的数量和总费用分成两行，能防止把运价和运量写到同一列的错误位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.along-force",
+      "unlocks": "math.transport-a-specified-linear-combination-through-a-planar-map",
+      "reason": "沿位移方向求功是对力的线性运算，已知两个基力的功就能求组合力的功。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.aggregate-hydrologic-region-volumes-before-plotting-north-and-south",
+      "unlocks": "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match",
+      "reason": "地区与时段的排列一致，才能把分区水量矩阵按对应位置相加或折算。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.choose-when-a-newtonian-model-is-a-sufficient-approximation",
+      "unlocks": "math.elective-distinguish-a-finite-pattern-conjecture-from-a-deductive-argument",
+      "reason": "把物理模型的适用条件和观察范围写明，可以区分经验支持、类比猜想与一般证明。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-emitted-and-received-complete-cycle-counts-over-the-same-window",
+      "unlocks": "math.elective-express-rhythmic-subdivisions-on-a-common-time-grid-and-find-recurring-coincidences",
+      "reason": "先用同一计时窗换算两个周期，再按共同时间格清点同时出现的节拍。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.solve-planar-matrix-equality-by-matching-indexed-entries",
+      "unlocks": "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles",
+      "reason": "按站点和深度统一剖面表的行列后，矩阵相等要求每一个对应记录都能对上。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.apply-longitudinal-scale-to-both-ends-of-a-coordinate-rectangle-without-changing-the-transverse-axis",
+      "unlocks": "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows",
+      "reason": "按方向分别写出缩放矩阵的两行，可以检验平行和垂直方向的坐标是否被混改。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.reconstruct-the-image-of-a-unit-square-from-the-ordered-images-of-its-basis-edges",
+      "unlocks": "geography.choose-a-map-projection-by-which-measure-must-be-preserved",
+      "reason": "读取局部地图变换的两条单位边，可以检查方格变换后面积与角度是否都能保持。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.decide-if-a-whole-line-collapses-from-the-images-of-two-distinct-points",
+      "reason": "光沿直线传播时，平行于光线的点列投到同一位置，可以解释线性投影为什么把直线压缩为一点。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "math.specify-one-plane-rotation-by-center-direction-and-angle",
+      "reason": "读旋转后的地图先追踪指北针，再补出旋转中心、方向与角度，可以区分纸面朝向和实地方位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.combine-radical-products-only-when-both-real-radicands-are-nonnegative",
+      "reason": "沿地图上的两条对角路线换算距离时，先检查根式代表的长度是否有意义，再合并尺度相同的乘积。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "math.elective-read-the-eventually-for-all-terms-quantifier-in-a-sequence-limit",
+      "reason": "用测量偏差理解误差带时，必须把有限次落在带内与从某项起始终落在带内区分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-height",
+      "unlocks": "math.compare-fixed-ladder-positions-by-differencing-vertical-leg-lengths",
+      "reason": "先统一高度起算点，再分别求两个直角模型的竖直边，可以避免把水平位移当成落差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-daily",
+      "unlocks": "math.trig-coterminal-class",
+      "reason": "用地球自转模型把整圈与余角分开，可以区分实际转过的角度和终边所指的方向。",
+      "strength": "helpful"
     }
   ],
   "questions": [

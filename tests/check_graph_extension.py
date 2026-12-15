@@ -81,9 +81,10 @@ def analyze(topics, edges):
         return seen
 
     require(len(walk([next(iter(topics))], adjacent)) == len(topics), "Disconnected graph")
-    missing = core - direct - walk(sources, incoming) - walk(targets, outgoing)
+    missing = core - walk(sources, incoming) - walk(targets, outgoing)
     return dict(topics=len(topics), links=len(edges), cross=cross, core=len(core),
-                direct=len(core & direct), missing=len(missing),
+                direct=len(core & direct), direct_core=len(sources | targets),
+                legacy_missing=len(missing - direct), missing=len(missing),
                 by_subject=dict(Counter(topics[k][0] for k in missing).most_common()))
 
 
@@ -135,6 +136,7 @@ def check(base, head):
     require(audited == additions.keys() and audited, "Missing or extra exercise references")
     before = analyze(topics, edges - additions.keys())
     after = analyze(topics, edges)
+    require(after["missing"] <= before["missing"], "New core path gaps")
     require(before["links"] == 69444 and before["topics"] == 41811, "Expected R369 baseline")
     return dict(base_tree=base, head_tree=head, before=before, after=after,
                 exercises=counts, added=len(additions))
