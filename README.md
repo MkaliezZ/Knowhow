@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 29,157 个知识点和发展目标，以及 147,285 道诊断题。44,029 条关系包含 34,980 条学科内关系和 9,049 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 13,084 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 7,318 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,517 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 29,322 个知识点和发展目标，以及 147,977 道诊断题。44,345 条关系包含 35,145 条学科内关系和 9,200 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 13,249 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 7,481 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,517 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、物理增加 346 个选练入口。英语看名签辨认人物和称呼，选择合适的问候语。数学把日出与日落的变化分别记为带符号的数，判断白昼变长了还是变短了。语文从上下文辨别词句的含义，指出支持判断的原文线索。物理核对表格中的读数和单位，比较用电量与电功率。新增 165 个知识点、692 道诊断题和 316 条图谱关系，其中 151 条跨学科。 [人教版 PEP 英语三上六个单元与复习](content/textbooks/english-primary-pep-grade3-upper-six-units.md) · [人教版数学七下章首、习题与实践](content/textbooks/math-pep-seven-lower-chapter-review.md) · [五四学制语文九上逐页阅读](content/textbooks/chinese-junior-pep-54-nine-upper-continuous-reading.md) · [人教版物理九年级全一册逐页选练](content/textbooks/physics-pep-nine-page-guide.md)
 
 数学、化学、历史、道德与法治增加 312 个选练入口。数学用方程求环形跑道上第三次相遇的时间，再按比例尺检查运动场设计图。化学对照元素符号和相对原子质量表，核对化学式中各元素的质量比。历史核对议会改革资料中选民人数和占比的变化，判断材料能否支持“选举已普及”。道德与法治从校园和社会生活中的角色出发，说明选择行动时要承担的责任。新增 181 个知识点、624 道诊断题和 333 条图谱关系，其中 152 条跨学科。 [人教版数学七上章首、习题与实践](content/textbooks/math-pep-seven-upper-chapter-review.md) · [人教版化学九上逐页选练](content/textbooks/chemistry-pep-nine-upper-page-guide.md) · [统编中外历史纲要下册连续阅读](content/textbooks/history-pep-global-survey-lower-continuous-reading.md) · [统编道德与法治八上社会生活与责任](content/textbooks/civics-junior-pep-grade8-upper-social-life-and-responsibility.md)
 

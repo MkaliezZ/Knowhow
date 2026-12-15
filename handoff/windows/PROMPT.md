@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 13,084 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 13,249 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、物理增加 346 个选练入口。英语看名签辨认人物和称呼，选择合适的问候语。数学把日出与日落的变化分别记为带符号的数，判断白昼变长了还是变短了。语文从上下文辨别词句的含义，指出支持判断的原文线索。物理核对表格中的读数和单位，比较用电量与电功率。新增 165 个知识点、692 道诊断题和 316 条图谱关系，其中 151 条跨学科。 [人教版 PEP 英语三上六个单元与复习](../../content/textbooks/english-primary-pep-grade3-upper-six-units.md) · [人教版数学七下章首、习题与实践](../../content/textbooks/math-pep-seven-lower-chapter-review.md) · [五四学制语文九上逐页阅读](../../content/textbooks/chinese-junior-pep-54-nine-upper-continuous-reading.md) · [人教版物理九年级全一册逐页选练](../../content/textbooks/physics-pep-nine-page-guide.md)
 
 数学、化学、历史、道德与法治增加 312 个选练入口。数学用方程求环形跑道上第三次相遇的时间，再按比例尺检查运动场设计图。化学对照元素符号和相对原子质量表，核对化学式中各元素的质量比。历史核对议会改革资料中选民人数和占比的变化，判断材料能否支持“选举已普及”。道德与法治从校园和社会生活中的角色出发，说明选择行动时要承担的责任。新增 181 个知识点、624 道诊断题和 333 条图谱关系，其中 152 条跨学科。 [人教版数学七上章首、习题与实践](../../content/textbooks/math-pep-seven-upper-chapter-review.md) · [人教版化学九上逐页选练](../../content/textbooks/chemistry-pep-nine-upper-page-guide.md) · [统编中外历史纲要下册连续阅读](../../content/textbooks/history-pep-global-survey-lower-continuous-reading.md) · [统编道德与法治八上社会生活与责任](../../content/textbooks/civics-junior-pep-grade8-upper-social-life-and-responsibility.md)
 
