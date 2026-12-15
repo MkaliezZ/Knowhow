@@ -3629,6 +3629,18 @@ mod tests {
             } else {
                 "统编版道德与法治（按2022年版课标修订）"
             };
+            // Unit introductions precede the first numbered lesson in each unit.
+            // They must never satisfy the coverage requirement for that lesson.
+            let openers: &[usize] = match volume {
+                "二年级上册" => &[1, 17, 33, 49],
+                "二年级下册" => &[1, 15, 31, 45],
+                "三年级下册" => &[1, 13, 31, 49],
+                "四年级上册" => &[1, 21, 41, 61],
+                "五年级上册" => &[1, 23, 39, 57],
+                "六年级上册" => &[1, 17, 35, 51],
+                _ => &[],
+            };
+            let mut introductions = BTreeSet::new();
             let mut covered = BTreeSet::new();
             for topic in graph.topics.values().filter(|t| t.subject == "道德与法治") {
                 for entry in topic.editions.iter().filter(|entry| {
@@ -3643,9 +3655,7 @@ mod tests {
                         .find_map(|label| {
                             let (number, _) = label.strip_prefix('第')?.split_once('课')?;
                             number.parse::<usize>().ok()
-                        })
-                        .unwrap_or_else(|| panic!("{volume} {unit} 缺少编号课名"));
-                    assert!(lessons.contains(&lesson), "{volume} {unit}");
+                        });
                     let reference = entry.reference.as_deref().unwrap();
                     let anchor = if let Some((source, page)) = reference.split_once("#page=") {
                         assert!(source.ends_with(book_id), "{volume} {unit}");
@@ -3669,26 +3679,63 @@ mod tests {
                         .unwrap()
                         .checked_sub(pdf_prefix_pages)
                         .unwrap();
-                    assert!(printed >= starts[lesson - 1]);
-                    assert!(
-                        printed < starts[lesson],
-                        "{volume} {unit} 印刷第 {printed} 页"
-                    );
                     assert_eq!(entry.grade, Some(grade));
                     let location: String = entry.location.split_whitespace().collect();
-                    assert!(
-                        location.contains(&format!("印刷第{printed}页")),
-                        "{volume} {unit} 页码说明与原图不符：{}",
-                        entry.location
-                    );
+                    if let Some(lesson) = lesson {
+                        assert!(lessons.contains(&lesson), "{volume} {unit}");
+                        assert!(printed >= starts[lesson - 1]);
+                        assert!(
+                            printed < starts[lesson],
+                            "{volume} {unit} 印刷第 {printed} 页"
+                        );
+                        assert!(
+                            location.contains(&format!("印刷第{printed}页")),
+                            "{volume} {unit} 页码说明与原图不符：{}",
+                            entry.location
+                        );
+                        covered.insert(lesson);
+                    } else {
+                        let index = openers
+                            .iter()
+                            .position(|&page| page == printed)
+                            .unwrap_or_else(|| panic!("{volume} {unit} 第{printed}页缺少编号课名"));
+                        let heading = ["第一单元", "第二单元", "第三单元", "第四单元"][index];
+                        assert!(unit.starts_with(heading) && starts.contains(&(printed + 1)));
+                        let file = printed + pdf_prefix_pages;
+                        let chapter = entry.chapter.as_deref().unwrap();
+                        assert!(
+                            chapter.starts_with(heading)
+                                || chapter.contains("单元导读")
+                                || chapter.starts_with("单元导语")
+                        );
+                        assert!(
+                            (location.starts_with(&format!(
+                                "目录所列第{printed}页（国家平台第{file}图）"
+                            )) && location.contains("单元扉页"))
+                                || location.starts_with(&format!(
+                                    "单元首页序{printed}（据目录，国家平台第{file}图）"
+                                ))
+                                || location.starts_with(&format!(
+                                    "文件第{file}页（原件无印刷页码，单元导语，页序{printed}）"
+                                ))
+                                || location.starts_with(&format!(
+                                    "第{printed}页（国家平台第{file}图），单元首页"
+                                )),
+                            "{volume} {unit} 扉页与原图不符：{}",
+                            entry.location
+                        );
+                        introductions.insert(printed);
+                    }
                     let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
                         panic!("{volume} {unit} 缺少基础题或迁移题");
                     };
                     assert!(!graph.questions[basic].transfer && graph.questions[transfer].transfer);
                     assert_eq!(graph.questions[basic].topic, topic.id);
                     assert_eq!(graph.questions[transfer].topic, topic.id);
-                    covered.insert(lesson);
                 }
+            }
+            if volume == "四年级上册" || !introductions.is_empty() {
+                assert_eq!(introductions, openers.iter().copied().collect(), "{volume}");
             }
             assert_eq!(covered, lessons.collect(), "{volume}");
         }

@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 30,252 个知识点和发展目标，以及 151,265 道诊断题。46,142 条关系包含 36,075 条学科内关系和 10,067 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 14,179 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 8,430 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,555 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 30,494 个知识点和发展目标，以及 152,079 道诊断题。46,606 条关系包含 36,317 条学科内关系和 10,289 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 14,421 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 8,667 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,582 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、历史、道德与法治增加 407 个选练入口。英语写一段自我介绍，分别用细节说明外貌、能力和偏好。数学比较横放的圆柱形水箱中两种不同水深，解释液面为什么可能一样宽。历史用陶片的年代判断哪些推论有证据，哪些推论还不能成立。道德与法治从一幅班徽图案说起，用班级里的具体行动解释它的含义。新增 242 个知识点、814 道诊断题和 464 条图谱关系，其中 222 条跨学科。 [外研版英语八上原页专练](content/textbooks/english-junior-fltrp-grade8-upper-page-practice.md) · [北师大版高中数学必修第一册按页探究](content/textbooks/math-bnu-high-required-one-chapter-review.md) · [统编版历史七上史料与时间](content/textbooks/history-junior-pep-seven-upper-continuous-reading.md) · [统编版道德与法治四上班级生活与责任](content/textbooks/civics-four-upper-page-guide.md)
 
 英语、数学、地理、生物增加 313 个选练入口。英语读木偶戏介绍，分清表演者做了什么和观众看到了什么。数学用 18 和 24 比较剪绳和接纸条，辨认什么时候找最大公因数，什么时候找最小公倍数。地理把半球位置和临海方向放在一起，描述亚洲的位置。生物学比较藻类的固着器与陆生植物的根，区分外形和功能。新增 207 个知识点、626 道诊断题和 403 条图谱关系，其中 196 条跨学科。 [外研版英语九上原页专练](content/textbooks/english-junior-fltrp-grade9-upper-page-practice.md) · [人教版数学五下分数、图形与数据](content/textbooks/math-pep-five-lower-chapter-review.md) · [人教版地理七下读图与区域探究](content/textbooks/geography-junior-pep-seven-lower-continuous-reading.md) · [苏科版生物学七下按页选练](content/textbooks/biology-suke-seven-lower-page-guide.md)
 
