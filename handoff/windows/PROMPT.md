@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 13,972 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 14,179 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、地理、生物增加 313 个选练入口。英语读木偶戏介绍，分清表演者做了什么和观众看到了什么。数学用 18 和 24 比较剪绳和接纸条，辨认什么时候找最大公因数，什么时候找最小公倍数。地理把半球位置和临海方向放在一起，描述亚洲的位置。生物学比较藻类的固着器与陆生植物的根，区分外形和功能。新增 207 个知识点、626 道诊断题和 403 条图谱关系，其中 196 条跨学科。 [外研版英语九上原页专练](../../content/textbooks/english-junior-fltrp-grade9-upper-page-practice.md) · [人教版数学五下分数、图形与数据](../../content/textbooks/math-pep-five-lower-chapter-review.md) · [人教版地理七下读图与区域探究](../../content/textbooks/geography-junior-pep-seven-lower-continuous-reading.md) · [苏科版生物学七下按页选练](../../content/textbooks/biology-suke-seven-lower-page-guide.md)
 
 英语、数学、语文、化学增加 365 个选练入口。英语从队员的具体行动中找出同伴感谢他的原因。数学用两排书比较“每排有几本”和“另一排有几本”，判断该用加法还是乘法。语文回到原文，用具体细节解释对人物的判断。化学对照图表和已知条件，判断反应中的能量变化。新增 218 个知识点、730 道诊断题和 425 条图谱关系，其中 207 条跨学科。 [外研版英语八下原页专练](../../content/textbooks/english-junior-fltrp-grade8-lower-page-practice.md) · [人教版数学二上按页探究与复习](../../content/textbooks/math-pep-two-upper-chapter-review.md) · [统编版语文七下逐页选练](../../content/textbooks/chinese-junior-pep-seven-lower-continuous-reading.md) · [苏教版化学选择性必修第一册化学反应原理](../../content/textbooks/chemistry-sujiao-principles-page-guide.md)
 

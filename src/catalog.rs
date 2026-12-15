@@ -2558,6 +2558,13 @@ mod tests {
             ),
         ] {
             let mut units = std::collections::BTreeSet::new();
+            let (review_unit, images, expected_pages) = match grade {
+                4 => ("按页探究与复习 · 算式、图形与数据", 7..=116, 56),
+                5 => ("按页探究与复习 · 倍数、体积、分数与统计", 9..=128, 76),
+                6 => ("按页探究与复习 · 负数、柱锥、比例与总复习", 7..=115, 62),
+                _ => unreachable!(),
+            };
+            let mut review_images = std::collections::BTreeSet::new();
             let mut registered_topics = 0;
             for topic in graph.topics.values().filter(|t| t.subject == "数学") {
                 let mut registered = false;
@@ -2572,33 +2579,64 @@ mod tests {
                         if entry.diagnostic_questions.is_empty() {
                             continue;
                         }
-                        let image: u16 = entry
-                            .reference
-                            .as_deref()
-                            .unwrap()
-                            .strip_prefix(image_root)
-                            .unwrap()
-                            .strip_suffix(".jpg")
-                            .unwrap()
-                            .parse()
-                            .unwrap();
-                        let label = match (grade, image) {
-                            (4, 118) => "附页1".to_string(),
-                            (4, 120) => "附页2".to_string(),
-                            _ => format!("印刷第 {} 页", image.checked_sub(5).unwrap()),
-                        };
-                        assert!(entry.location.starts_with(&format!("{label} · ")));
                         assert_eq!(entry.grade, Some(grade));
-                        if grade == 4 {
-                            let (first_image, unit) = fourth_sections
-                                .iter()
-                                .rev()
-                                .find(|(n, _)| *n <= image)
+                        let review = entry.unit.as_deref() == Some(review_unit);
+                        let reference = entry.reference.as_deref().unwrap();
+                        // The review guides use three mirrors of the same dated textbook asset.
+                        let filename = if review {
+                            let path = image_root
+                                .strip_prefix("https://r1-ndr.ykt.cbern.com.cn/")
                                 .unwrap();
-                            if image > 116 {
-                                assert_eq!(image, *first_image, "册末附页图号");
+                            [
+                                "https://r1-ndr.ykt.cbern.com.cn/",
+                                "https://r2-ndr.ykt.cbern.com.cn/",
+                                "https://r3-ndr.ykt.cbern.com.cn/",
+                            ]
+                            .into_iter()
+                            .find_map(|host| reference.strip_prefix(host))
+                            .and_then(|asset| asset.strip_prefix(path))
+                        } else {
+                            reference.strip_prefix(image_root)
+                        }
+                        .expect("教材资源、版本或图片地址不匹配");
+                        let image: u16 = filename.strip_suffix(".jpg").unwrap().parse().unwrap();
+                        if review {
+                            assert!(images.contains(&image));
+                            let page = image - 5;
+                            assert!(entry.location.starts_with(&format!(
+                                "教材第 {page} 页（国家平台第 {image} 图）。"
+                            )));
+                            assert!(
+                                entry
+                                    .chapter
+                                    .as_deref()
+                                    .unwrap()
+                                    .contains(&format!(" · 第{page}页 · "))
+                            );
+                            if name == names[0] {
+                                assert!(
+                                    review_images.insert(image),
+                                    "重复的复习页 {volume} {page}"
+                                );
                             }
-                            assert_eq!(entry.unit.as_deref(), Some(*unit));
+                        } else {
+                            let label = match (grade, image) {
+                                (4, 118) => "附页1".to_string(),
+                                (4, 120) => "附页2".to_string(),
+                                _ => format!("印刷第 {} 页", image.checked_sub(5).unwrap()),
+                            };
+                            assert!(entry.location.starts_with(&format!("{label} · ")));
+                            if grade == 4 {
+                                let (first_image, unit) = fourth_sections
+                                    .iter()
+                                    .rev()
+                                    .find(|(n, _)| *n <= image)
+                                    .unwrap();
+                                if image > 116 {
+                                    assert_eq!(image, *first_image, "册末附页图号");
+                                }
+                                assert_eq!(entry.unit.as_deref(), Some(*unit));
+                            }
                         }
                         assert!(entry.has_page_reference());
                         let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
@@ -2613,7 +2651,15 @@ mod tests {
                         units.insert(entry.unit.as_deref().unwrap());
                         let previous = rows.insert(
                             entry.chapter.as_deref().unwrap(),
-                            (image, &entry.unit, basic, transfer),
+                            (
+                                image,
+                                &entry.unit,
+                                &entry.location,
+                                &entry.reference,
+                                &entry.reader,
+                                basic,
+                                transfer,
+                            ),
                         );
                         assert!(previous.is_none(), "重复的页码选练入口 {}", topic.id);
                     }
@@ -2628,6 +2674,9 @@ mod tests {
                     );
                     registered_topics += 1;
                 }
+            }
+            if grade == 5 || !review_images.is_empty() {
+                assert_eq!(review_images.len(), expected_pages, "{volume} 按页复习缺页");
             }
             assert!(registered_topics >= min_topics);
             for &unit in expected_units {

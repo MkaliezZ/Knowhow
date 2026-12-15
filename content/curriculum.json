@@ -1792,6 +1792,21 @@
             "biology.co2-plants.q1",
             "biology.co2-plants.q2"
           ]
+        },
+        {
+          "name": "苏科版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第12章 植物维持生物圈的稳定 · 原页研读",
+          "chapter": "第2节 植物维持生物圈中的碳氧平衡 · 第133页 · 用黑暗中的气体记录辨认呼吸作用",
+          "location": "印刷第133页（国家平台第140图）。叶片在无光时仍会进行呼吸作用。讨论同一时段内的气体变化，先确认记录是在有光还是无光条件下得到的。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/140.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.co2-plants.suke-seven-lower-r315-p133-basic",
+            "biology.co2-plants.suke-seven-lower-r315-p133-transfer"
+          ]
         }
       ]
     },
@@ -3282,6 +3297,21 @@
           "diagnostic_questions": [
             "biology.transpiration-flux.q1",
             "biology.transpiration-flux.q2"
+          ]
+        },
+        {
+          "name": "苏科版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第12章 植物维持生物圈的稳定 · 原页研读",
+          "chapter": "第3节 植物参与生物圈中的水循环 · 第140页 · 从有叶和无叶的两幅记录寻找水汽来源",
+          "location": "印刷第140页（国家平台第147图）。教材并排呈现带叶与无叶枝条的资料。判断叶片是否影响水汽量，需要找出两图中不同的部分和两者共同的背景来源。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e.t/zh-CN/1772437397230/transcode/image/147.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=19b2c1d4-5c44-4c03-9beb-779bc2dd5f4e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.transpiration-flux.suke-seven-lower-r315-p140-basic",
+            "biology.transpiration-flux.suke-seven-lower-r315-p140-transfer"
           ]
         }
       ]
@@ -7689,6 +7719,70 @@
       "correct": 2,
       "hint": "逐种对齐原子个数。",
       "feedback": "甲、乙原子各两个，每个甲乙分子各用一个，得到两个分子。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.co2-plants.suke-seven-lower-r315-p133-basic",
+      "topic": "biology.co2-plants",
+      "prompt": "在无光时，一片仍然活着的绿叶通常继续进行哪项过程？",
+      "type": "choice",
+      "options": [
+        "呼吸作用",
+        "依赖光能的光合作用",
+        "只能停止一切生命活动"
+      ],
+      "correct": 0,
+      "hint": "活细胞在黑暗中也需要能量。",
+      "feedback": "呼吸作用可以在无光时进行，为生命活动提供能量。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.co2-plants.suke-seven-lower-r315-p133-transfer",
+      "topic": "biology.co2-plants",
+      "prompt": "一份暗处记录说明空气中的二氧化碳有所增加，题设只考虑活叶片的光合作用与呼吸作用。哪项解释合理？",
+      "type": "choice",
+      "options": [
+        "二氧化碳一定来自光本身",
+        "光合作用释放了二氧化碳",
+        "呼吸作用释放二氧化碳"
+      ],
+      "correct": 2,
+      "hint": "先排除需要光的过程。",
+      "feedback": "暗处没有光合作用对二氧化碳的消耗，呼吸释放的二氧化碳可使读数升高。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.transpiration-flux.suke-seven-lower-r315-p140-basic",
+      "topic": "biology.transpiration-flux",
+      "prompt": "两幅图注明其他条件相同，仅枝条是否带叶不同。带叶一组水滴较多，哪项解释得到支持？",
+      "type": "choice",
+      "options": [
+        "叶片的存在一定会阻止水分散失",
+        "叶片参与水分散失",
+        "枝条上只有茎能散失水分"
+      ],
+      "correct": 1,
+      "hint": "查看两组中唯一不同的部位。",
+      "feedback": "带叶组的额外水滴与叶片散失水分相符。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.transpiration-flux.suke-seven-lower-r315-p140-transfer",
+      "topic": "biology.transpiration-flux",
+      "prompt": "若两组记录中无叶组也出现了少量水滴，对带叶组水滴的解释应注意什么？",
+      "type": "choice",
+      "options": [
+        "每一滴都只能来自叶片",
+        "可能有叶片以外的水汽来源",
+        "水滴不是水形成的"
+      ],
+      "correct": 1,
+      "hint": "把共有的背景现象单独考虑。",
+      "feedback": "无叶时也能观察到水滴，不能把带叶组全部水滴都归给叶片。",
       "transfer": true,
       "textbook_only": true
     }
