@@ -43950,6 +43950,66 @@
           ]
         }
       ]
+    },
+    {
+      "id": "civics.shared-square-survey",
+      "title": "用公共秩序调查记录提出可检验的改进建议",
+      "subject": "道德与法治",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第二单元 维护社会秩序 · 原页研读",
+      "section": "第二单元 维护社会秩序 · 单元思考与行动",
+      "goal": "用公共秩序调查记录提出可检验的改进建议",
+      "explanation": "调查广场活动中的秩序问题，既要记清争议发生的时段、地点和受影响的人，也要说明建议怎样回应问题以及如何回访。",
+      "source": "moe-civics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二单元 维护社会秩序 · 原页研读",
+          "chapter": "第二单元 维护社会秩序 · 单元思考与行动 · 第55页 · 用公共秩序调查记录提出可检验的改进建议",
+          "location": "印刷第 55 页 · 整册 PDF 第62页。调查广场活动中的秩序问题，既要记清争议发生的时段、地点和受影响的人，也要说明建议怎样回应问题以及如何回访。",
+          "reference": "https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=62",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29b928-d6da-4131-a69e-4c54941f7651&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "civics.shared-square-survey.pep-eight-upper-r347-p55-basic",
+            "civics.shared-square-survey.pep-eight-upper-r347-p55-transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "civics.volunteer-action-reflection",
+      "title": "在志愿服务复盘中区分履责行动和个人感受",
+      "subject": "道德与法治",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第三单元 勇担社会责任 · 原页研读",
+      "section": "第九课 积极奉献社会 · 奉献社会我践行",
+      "goal": "在志愿服务复盘中区分履责行动和个人感受",
+      "explanation": "对志愿服务的评价要有具体事情作依据。服务对象是否得到帮助、自己是否学会新方法，可以用不同的材料来说明。",
+      "source": "moe-civics-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第三单元 勇担社会责任 · 原页研读",
+          "chapter": "第九课 积极奉献社会 · 奉献社会我践行 · 第82页 · 在志愿服务复盘中区分履责行动和个人感受",
+          "location": "印刷第 82 页 · 整册 PDF 第89页。对志愿服务的评价要有具体事情作依据。服务对象是否得到帮助、自己是否学会新方法，可以用不同的材料来说明。",
+          "reference": "https://jks-ai.bdfz.net/pdf/5a29b928-d6da-4131-a69e-4c54941f7651#page=89",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a29b928-d6da-4131-a69e-4c54941f7651&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "civics.volunteer-action-reflection.pep-eight-upper-r347-p82-basic",
+            "civics.volunteer-action-reflection.pep-eight-upper-r347-p82-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -55730,6 +55790,54 @@
       "unlocks": "civics.safety-reflection",
       "strength": "helpful",
       "reason": "从说不清的地方找出还需要补充的信息。"
+    },
+    {
+      "prerequisite": "civics.separate-interview-source-from-field-observation",
+      "unlocks": "civics.shared-square-survey",
+      "strength": "helpful",
+      "reason": "分开记录现场看到的事情和受访者的解释。"
+    },
+    {
+      "prerequisite": "civics.link-a-volunteer-job-to-a-checkable-benefit-in-a-team-record",
+      "unlocks": "civics.volunteer-action-reflection",
+      "strength": "helpful",
+      "reason": "先从记录中核实志愿者完成的服务任务。"
+    },
+    {
+      "prerequisite": "chinese.write-one-proposal-with-a-checkable-action-and-audience",
+      "unlocks": "civics.shared-square-survey",
+      "strength": "helpful",
+      "reason": "把倡议书里的行动和受众对准调查发现的实际问题。"
+    },
+    {
+      "prerequisite": "english.sh8-help-sort-the-recipients-need-the-helper-action-and-a-reported-feeling",
+      "unlocks": "civics.volunteer-action-reflection",
+      "strength": "helpful",
+      "reason": "将需要、帮助动作和感受分栏，避免用一方感受替代另一方体验。"
+    },
+    {
+      "prerequisite": "chinese.give-advice-with-a-specific-alternative-and-considerate-tone",
+      "unlocks": "civics.distinguish-a-small-mistake-from-harm-that-needs-a-clear-stop",
+      "strength": "helpful",
+      "reason": "劝告时既考虑对方感受，也说清需要停止的具体行为，进而区分可以体谅的疏忽与应当制止的伤害。"
+    },
+    {
+      "prerequisite": "biology.silent-spring-evidence",
+      "unlocks": "civics.environment-public-reporting",
+      "strength": "helpful",
+      "reason": "环境报道能提出值得关注的线索，判断当地情况要另核调查记录，公众反映情况时也要说明证据的限度。"
+    },
+    {
+      "prerequisite": "chinese.fact-opinion-language-evidence",
+      "unlocks": "civics.identify-public-missions-from-evidence",
+      "strength": "helpful",
+      "reason": "阅读公共服务报道时，把可核实的行动与赞美性评价分开，再依据行动和服务对象判断任务类别。"
+    },
+    {
+      "prerequisite": "biology.eco-rule-scope",
+      "unlocks": "civics.national-security-domains-and-law",
+      "strength": "helpful",
+      "reason": "以土地荒漠化防治等生态材料为例，先看保护的对象，再辨认材料谈的是哪个领域和谁的责任。"
     }
   ],
   "questions": [
@@ -102626,6 +102734,66 @@
       "correct": 0,
       "hint": "既看到进步也看到疑问。",
       "feedback": "认得图形和理解含义是两件事，分别记录更符合事实。",
+      "transfer": true
+    },
+    {
+      "id": "civics.shared-square-survey.pep-eight-upper-r347-p55-basic",
+      "topic": "civics.shared-square-survey",
+      "prompt": "学校小组连续三晚观察到两个活动队同时到场，因都想用中心场地而互相等待。哪一建议直接回应了记录中的矛盾？",
+      "type": "choice",
+      "options": [
+        "只给其中一队发放统一服装",
+        "与两队商议轮用时段并在入口公示",
+        "每晚结束后评选表演最整齐的队伍"
+      ],
+      "correct": 1,
+      "hint": "把建议与双方等待的原因对起来。",
+      "feedback": "两队在同一时段需要同一场地，协商轮用并公开安排能让双方提前知道何时可用。",
+      "transfer": false
+    },
+    {
+      "id": "civics.shared-square-survey.pep-eight-upper-r347-p55-transfer",
+      "topic": "civics.shared-square-survey",
+      "prompt": "试行分时安排两周后，有人说公共秩序已经改善。小组想检验这一说法，最值得比较哪组材料？",
+      "type": "choice",
+      "options": [
+        "公示牌上两队名称的字数与字号",
+        "下午来休闲的人数与晚间参加表演的人数",
+        "前后相同星期和时段内因场地冲突发生的等待次数"
+      ],
+      "correct": 2,
+      "hint": "比较范围要一致，也要能反映原来的问题。",
+      "feedback": "同类时段内的冲突等待记录可以反映问题有无缓解，公示形式和不同时间的客流不能直接回答。",
+      "transfer": true
+    },
+    {
+      "id": "civics.volunteer-action-reflection.pep-eight-upper-r347-p82-basic",
+      "topic": "civics.volunteer-action-reflection",
+      "prompt": "志愿者在社区为老人读报，记录里写着今天我讲得很开心。想知道服务有没有回应老人的需要，还应补哪项？",
+      "type": "choice",
+      "options": [
+        "同组同学对朗读者服装的印象",
+        "志愿者结束时合影的张数",
+        "老人原先想了解哪些内容，听后哪些疑问得到解答"
+      ],
+      "correct": 2,
+      "hint": "把服务者的心情和听众的收获分开。",
+      "feedback": "老人的需求与事后反馈能说明这次帮助是否合用，自己的开心不能代替对方的体验。",
+      "transfer": false
+    },
+    {
+      "id": "civics.volunteer-action-reflection.pep-eight-upper-r347-p82-transfer",
+      "topic": "civics.volunteer-action-reflection",
+      "prompt": "小组总结中写参加图书整理让我学会了协作。哪条事例能给这句话提供最具体的依据？",
+      "type": "choice",
+      "options": [
+        "先与伙伴商定分类记号，交接时一起核对错架图书",
+        "活动结束后独自把服务时长抄到手册上",
+        "看到整理好的书架觉得非常自豪"
+      ],
+      "correct": 0,
+      "hint": "寻找两人围绕共同任务相互配合的动作。",
+      "feedback": "共同约定分类方式并核对交接结果，体现了在服务中学习协作的方法。",
       "transfer": true
     }
   ]
