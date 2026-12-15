@@ -274,6 +274,10 @@
 
 沪教版数学选择性必修第一册第 1、2、4 章的章首页有 12 组原页练习。 [图上交叉的两条路一定相通吗](../textbooks/math-senior-shanghai-selective-one-chapter-openings.md)
 
+## 人教版数学八下菱形与坐标
+
+人教版（2022课标）数学八年级下册第 80 页新增一组坐标练习。 [菱形平移后，另两个顶点在哪里](../textbooks/math-pep-eight-lower-axis-rhombus.md)
+
 ## 人教版数学八下章首、复习与实践
 
 人教版（2022课标）数学八年级下册新增 31 组原页练习。 [半径增大一半，塔高也增大一半吗](../textbooks/math-pep-eight-lower-chapter-review.md)

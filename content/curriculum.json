@@ -2192,6 +2192,21 @@
             "civics.private-info.q1",
             "civics.private-info.q2"
           ]
+        },
+        {
+          "name": "统编版道德与法治（按2022年版课标修订）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "第二单元 公民与国家 · 原页研读",
+          "chapter": "第4课 我是中国公民 · 第21页 · 分清课堂上展示证件用途和公开个人资料",
+          "location": "印刷第 21 页 · 国家平台第26图。课堂可以用虚构样张说明证件有什么用。真实姓名、照片和号码等个人资料不需要出现在公开的演示里。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c6ce4c92-b125-48cb-9b5b-4d336f28f242.t/zh-CN/1787022990268/transcode/image/26.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c6ce4c92-b125-48cb-9b5b-4d336f28f242&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "civics.private-info.pep-six-upper-r335-p21-basic",
+            "civics.private-info.pep-six-upper-r335-p21-transfer"
+          ]
         }
       ]
     },
@@ -8159,6 +8174,38 @@
       "correct": 0,
       "hint": "能量形式和物质名称不同。",
       "feedback": "形成有机物时，一部分光能转化为化学能储存起来。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.private-info.pep-six-upper-r335-p21-basic",
+      "topic": "civics.private-info",
+      "prompt": "同学准备展示“证件可以帮助核对身份”，怎样准备道具更合适？",
+      "type": "choice",
+      "options": [
+        "用写着“示例”的虚构卡片",
+        "把家长证件发到公开网页",
+        "投影全班真实证件照片"
+      ],
+      "correct": 0,
+      "hint": "想想说明用途是否一定要用真人资料。",
+      "feedback": "虚构道具足以说明核对身份的作用，也避免展示他人的个人资料。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "civics.private-info.pep-six-upper-r335-p21-transfer",
+      "topic": "civics.private-info",
+      "prompt": "小组做展板，只想说明证件上有哪些栏目。哪种画法能完成任务又少透露个人信息？",
+      "type": "choice",
+      "options": [
+        "照抄邻居证件上的真实号码",
+        "让同学贴出自己的真实证件",
+        "只画栏目名称，个人内容留空"
+      ],
+      "correct": 2,
+      "hint": "区分栏目名称和栏目中填写的内容。",
+      "feedback": "只画栏目就能说明版面结构，展示真实号码和照片并无必要。",
       "transfer": true,
       "textbook_only": true
     }
