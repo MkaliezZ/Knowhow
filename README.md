@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 35,762 个知识点和发展目标，以及 165,297 道诊断题。56,714 条关系包含 41,585 条学科内关系和 15,129 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 19,689 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 13,734 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 35,950 个知识点和发展目标，以及 165,725 道诊断题。57,076 条关系包含 41,773 条学科内关系和 15,303 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 19,877 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 13,918 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、化学增加 214 个选练入口。英语联系画中飞鸟的动作，解释为什么觉得画面生动。数学从村庄到河岸的距离入手，判断怎样量出最短距离。语文从课文细节读出人物在做什么。化学可单独选择卷末无印刷页码的元素周期表，练习查表。新增 188 个知识点、428 道诊断题和 362 条图谱关系，其中 174 条跨学科。 [译林版初中英语九年级上册](content/textbooks/english-junior-yilin-grade9-upper-page-practice.md) · [人教 A 版高中数学选择性必修第一册](content/textbooks/math-pepa-selective-one-chapter-review.md) · [统编语文一年级下册](content/textbooks/chinese-primary-pep-one-lower-continuous-reading.md) · [人教版高中化学必修第一册](content/textbooks/chemistry-pep-required-one-page-guide.md)
 
 英语、语文、物理、历史增加 277 个选练入口。英语用节庆活动的细节核对段落主题句。语文选一个校园角落，写清同学们在做什么。物理观察小球离开弯道后的短轨迹，判断它在离开瞬间的运动方向。历史从钱币的图注里区分钱名、始铸年代和单枚钱币的铸造时间。五四学制第二册增设 132 个入口，沿用核对过的 264 道题，不重复计入新增题数。新增 145 个知识点、290 道诊断题和 347 条图谱关系，其中 202 条跨学科。 [人教版高中英语必修第三册](content/textbooks/english-senior-pep-required-three-page-practice.md) · [统编语文三年级上册](content/textbooks/chinese-primary-pep-three-upper-continuous-reading.md) · [人教版高中物理必修第二册](content/textbooks/physics-pep-required-two-page-guide.md) · [统编五四学制中国历史第二册](content/textbooks/history-junior-pep-54-china-second-page-guide.md)
 
