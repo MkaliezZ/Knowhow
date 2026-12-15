@@ -246,6 +246,21 @@
             "physics.displaced-volume.pep-8l-p53-basic",
             "physics.displaced-volume.q2"
           ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "开启科学探索之旅 · 原页研读",
+          "chapter": "开启科学探索之旅 · 第7页 · 用浸入水中的部分比较物体排开的水量",
+          "location": "印刷第7页（国家平台第14图）。浮力体验活动中，同一物体可以有不同部分进入水里。把浸入部分与排开水的体积对应起来。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/14.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.displaced-volume.pep-eight-upper-r317-p7-basic",
+            "physics.displaced-volume.pep-eight-upper-r317-p7-transfer"
+          ]
         }
       ]
     },
@@ -1926,6 +1941,21 @@
           "diagnostic_questions": [
             "chemistry.filter-solid.q1",
             "chemistry.filter-solid.q2"
+          ]
+        },
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第八章 化学与可持续发展 · 原页研读",
+          "chapter": "第一节 自然资源的开发利用 · 第106页 · 沿固液分离图判断溶解态目标的去向",
+          "location": "印刷第106页（国家平台第111图）。在理想过滤模型中，滤纸截留不溶固体，已溶解的离子跟随液体通过。目标物所在的支路由其当时的状态决定。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07f7d663-a867-4eb6-ad39-03b55dbd4a65.t/zh-CN/1787023189490/transcode/image/111.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07f7d663-a867-4eb6-ad39-03b55dbd4a65&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.filter-solid.pep-required-two-r317-p106-basic",
+            "chemistry.filter-solid.pep-required-two-r317-p106-transfer"
           ]
         }
       ]
@@ -7783,6 +7813,70 @@
       "correct": 1,
       "hint": "把共有的背景现象单独考虑。",
       "feedback": "无叶时也能观察到水滴，不能把带叶组全部水滴都归给叶片。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.displaced-volume.pep-eight-upper-r317-p7-basic",
+      "topic": "physics.displaced-volume",
+      "prompt": "一个实心木块有30立方厘米浸入水中，排开水的体积是多少？",
+      "type": "choice",
+      "options": [
+        "0立方厘米",
+        "30立方厘米",
+        "木块总体积的两倍"
+      ],
+      "correct": 1,
+      "hint": "看水中原来由水占据的空间。",
+      "feedback": "浸入部分占去30立方厘米空间，就排开相同体积的水。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.displaced-volume.pep-eight-upper-r317-p7-transfer",
+      "topic": "physics.displaced-volume",
+      "prompt": "一块外形不变的实心石块已完全浸没，再向下移动一小段，始终不接触容器。排开水的体积怎样变化？",
+      "type": "choice",
+      "options": [
+        "逐渐变为零",
+        "保持不变",
+        "增加到原来的两倍"
+      ],
+      "correct": 1,
+      "hint": "深入水中是否还能增加浸入部分？",
+      "feedback": "已完全浸没，石块浸入水中的体积不再增加。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.filter-solid.pep-required-two-r317-p106-basic",
+      "topic": "chemistry.filter-solid",
+      "prompt": "某海藻资料图写着目标离子全在溶液里，另有不溶固体。忽略夹带和吸附，过滤后目标离子主要在哪一侧？",
+      "type": "choice",
+      "options": [
+        "滤纸纤维内部",
+        "滤渣",
+        "滤液"
+      ],
+      "correct": 2,
+      "hint": "区分已溶物与不溶颗粒。",
+      "feedback": "溶解的离子跟随液体通过滤纸。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.filter-solid.pep-required-two-r317-p106-transfer",
+      "topic": "chemistry.filter-solid",
+      "prompt": "另一张图显示目标元素一部分在不溶颗粒里，另一部分以离子存在于水中。若只统计滤液，会遗漏哪一部分？",
+      "type": "choice",
+      "options": [
+        "水中全部离子",
+        "颗粒中的目标元素",
+        "两部分都不会遗漏"
+      ],
+      "correct": 1,
+      "hint": "按分离前的存在形态逐项追踪。",
+      "feedback": "不溶颗粒被截留，若不统计滤渣就会漏掉其中的目标元素。",
       "transfer": true,
       "textbook_only": true
     }

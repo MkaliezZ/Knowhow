@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 14,421 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 14,640 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、语文、物理、化学增加 323 个选练入口。英语从网络留言中找出具体行动，解释一个人遇到困难后是怎样坚持下来的。语文把论据和论点放在一起，补写一段分析，说明这条证据如何支持作者的判断。物理把海边观察到的现象改写成可以检验的问题，再用同一事件的光、声到达次序比较传播快慢。化学比较两批质量不同的硅样品，解释为什么纯度更高的那批可能含有更多杂质。新增 219 个知识点、646 道诊断题和 431 条图谱关系，其中 212 条跨学科。 [五四学制外研版英语九年级全一册](../../content/textbooks/english-junior-fltrp-wusi-grade9-page-practice.md) · [统编高中语文必修下册](../../content/textbooks/chinese-senior-pep-required-lower-continuous-reading.md) · [人教版物理八上按页选练](../../content/textbooks/physics-pep-eight-upper-page-guide.md) · [人教版高中化学必修第二册](../../content/textbooks/chemistry-pep-senior-required-two-page-guide.md)
 
 英语、数学、历史、道德与法治增加 407 个选练入口。英语写一段自我介绍，分别用细节说明外貌、能力和偏好。数学比较横放的圆柱形水箱中两种不同水深，解释液面为什么可能一样宽。历史用陶片的年代判断哪些推论有证据，哪些推论还不能成立。道德与法治从一幅班徽图案说起，用班级里的具体行动解释它的含义。新增 242 个知识点、814 道诊断题和 464 条图谱关系，其中 222 条跨学科。 [外研版英语八上原页专练](../../content/textbooks/english-junior-fltrp-grade8-upper-page-practice.md) · [北师大版高中数学必修第一册按页探究](../../content/textbooks/math-bnu-high-required-one-chapter-review.md) · [统编版历史七上史料与时间](../../content/textbooks/history-junior-pep-seven-upper-continuous-reading.md) · [统编版道德与法治四上班级生活与责任](../../content/textbooks/civics-four-upper-page-guide.md)
 

@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 30,494 个知识点和发展目标，以及 152,079 道诊断题。46,606 条关系包含 36,317 条学科内关系和 10,289 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 14,421 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 8,667 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,582 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 30,713 个知识点和发展目标，以及 152,725 道诊断题。47,037 条关系包含 36,536 条学科内关系和 10,501 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 14,640 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 8,898 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,582 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、语文、物理、化学增加 323 个选练入口。英语从网络留言中找出具体行动，解释一个人遇到困难后是怎样坚持下来的。语文把论据和论点放在一起，补写一段分析，说明这条证据如何支持作者的判断。物理把海边观察到的现象改写成可以检验的问题，再用同一事件的光、声到达次序比较传播快慢。化学比较两批质量不同的硅样品，解释为什么纯度更高的那批可能含有更多杂质。新增 219 个知识点、646 道诊断题和 431 条图谱关系，其中 212 条跨学科。 [五四学制外研版英语九年级全一册](content/textbooks/english-junior-fltrp-wusi-grade9-page-practice.md) · [统编高中语文必修下册](content/textbooks/chinese-senior-pep-required-lower-continuous-reading.md) · [人教版物理八上按页选练](content/textbooks/physics-pep-eight-upper-page-guide.md) · [人教版高中化学必修第二册](content/textbooks/chemistry-pep-senior-required-two-page-guide.md)
 
 英语、数学、历史、道德与法治增加 407 个选练入口。英语写一段自我介绍，分别用细节说明外貌、能力和偏好。数学比较横放的圆柱形水箱中两种不同水深，解释液面为什么可能一样宽。历史用陶片的年代判断哪些推论有证据，哪些推论还不能成立。道德与法治从一幅班徽图案说起，用班级里的具体行动解释它的含义。新增 242 个知识点、814 道诊断题和 464 条图谱关系，其中 222 条跨学科。 [外研版英语八上原页专练](content/textbooks/english-junior-fltrp-grade8-upper-page-practice.md) · [北师大版高中数学必修第一册按页探究](content/textbooks/math-bnu-high-required-one-chapter-review.md) · [统编版历史七上史料与时间](content/textbooks/history-junior-pep-seven-upper-continuous-reading.md) · [统编版道德与法治四上班级生活与责任](content/textbooks/civics-four-upper-page-guide.md)
 
