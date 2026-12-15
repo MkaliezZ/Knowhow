@@ -4475,6 +4475,83 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog, vocabulary: &Audit) -
     Ok(count)
 }
 
+// Page practice is separate from the lesson and word indexes. Verify each
+// extra pair before counting its placement alongside the original lessons.
+fn check_lujiao_grade9_practice(
+    graph: &Catalog,
+    book: &EnglishTextbook,
+    matches_reference: impl Fn(u16, &str) -> bool,
+) -> Result<usize> {
+    let volume = &ENGLISH_LUJIAO_GRADE9;
+    let expected: &[u16] = &[
+        2, 4, 12, 14, 16, 24, 26, 28, 36, 38, 40, 46, 48, 52, 60, 62, 72, 76, 84, 86, 96, 103, 104,
+        105, 106, 108, 111, 114, 115, 116, 118, 120, 122, 132, 133, 134, 135, 136, 137, 138, 140,
+        141, 142, 144, 148, 149, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163,
+        164, 165, 166, 167, 169, 170, 171, 172, 173, 174, 175, 176, 177,
+    ];
+    let mut seen = BTreeSet::new();
+    for topic in graph.topics.values() {
+        for entry in &topic.editions {
+            if entry.name != book.edition || entry.volume != book.volume {
+                continue;
+            }
+            let Some(unit) = entry
+                .unit
+                .as_deref()
+                .and_then(|s| s.strip_suffix(" · 原页专练"))
+            else {
+                continue;
+            };
+            let page = entry
+                .location
+                .strip_prefix("印刷第")
+                .and_then(|s| s.split_once('页'))
+                .and_then(|(n, _)| n.parse::<u16>().ok())
+                .with_context(|| format!("{}原页专练缺印刷页 {}", volume.label, topic.id))?;
+            let section = unit.trim_end_matches(" · 文字阅读").replace('’', "'");
+            ensure!(
+                seen.insert(page)
+                    && volume
+                        .units
+                        .iter()
+                        .any(|(name, (start, end, _))| *name == section
+                            && (*start..=*end).contains(&page))
+                    && entry.grade == Some(volume.grade)
+                    && entry.band.as_deref() == Some(volume.band)
+                    && entry.grade_range.is_none()
+                    && entry.reader.as_deref() == Some(book.reader.as_str())
+                    && entry
+                        .reference
+                        .as_deref()
+                        .is_some_and(|url| matches_reference(page, url))
+                    && entry
+                        .chapter
+                        .as_deref()
+                        .is_some_and(|s| s.contains(&format!(" · 第{page}页 · "))),
+                "{}第{page}页原页专练的页码或入口不符",
+                volume.label
+            );
+            let stem = format!("{}.lujiao-pep-wusi-nine-whole-distinct-p{page}", topic.id);
+            ensure!(entry.diagnostic_questions.len() == 2, "{stem} 缺题组");
+            for (id, mode) in entry.diagnostic_questions.iter().zip(["basic", "transfer"]) {
+                ensure!(
+                    *id == format!("{stem}-{mode}")
+                        && graph.questions.get(id).is_some_and(|q| {
+                            q.topic == topic.id && !q.preview && q.transfer == (mode == "transfer")
+                        }),
+                    "{stem} 题号或题型不符 {id}"
+                );
+            }
+        }
+    }
+    ensure!(
+        seen.iter().eq(expected),
+        "{}原页专练的覆盖范围不符",
+        volume.label
+    );
+    Ok(seen.len())
+}
+
 pub fn english_lujiao_grade9(graph: &Catalog) -> Result<usize> {
     check_english_textbook(
         graph,
@@ -4845,6 +4922,11 @@ fn check_english_textbook_with_reference(
             .eq(volume.wordlist_pages.iter().copied()),
         "{label}单元词表或 A–Z 的逐页词项数量不符"
     );
+    let practice_count = if volume.asset == LUJIAO_GRADE_9_ASSET {
+        check_lujiao_grade9_practice(graph, book, &matches_reference)?
+    } else {
+        0
+    };
     let placement_count = graph
         .topics
         .values()
@@ -4870,7 +4952,7 @@ fn check_english_textbook_with_reference(
             && names_in_unit_wordlist
                 .keys()
                 .all(|term| !words.contains_key(term))
-            && placement_count == book.lessons.len(),
+            && placement_count == book.lessons.len() + practice_count,
         "{label}词表和 A–Z 的题组或教材入口不匹配"
     );
     Ok(book.lessons.len())

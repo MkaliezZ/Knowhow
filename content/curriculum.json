@@ -643,6 +643,21 @@
             "physics.pressure-contact.q1",
             "physics.pressure-contact.q2"
           ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第九章 压强 · 原页研读",
+          "chapter": "第1节 压强 · 第40页 · 从雪地上的下陷程度分析接触面积",
+          "location": "印刷第 40 页 · 国家平台第45图。雪板和脚直接踩雪的图示说明，比较压力的作用效果时还须看实际接触面积，比较时要控制雪面和压力等条件。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/45.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.pressure-contact.pep-eight-lower-r327-p40-basic",
+            "physics.pressure-contact.pep-eight-lower-r327-p40-transfer"
+          ]
         }
       ]
     },
@@ -7877,6 +7892,38 @@
       "correct": 1,
       "hint": "按分离前的存在形态逐项追踪。",
       "feedback": "不溶颗粒被截留，若不统计滤渣就会漏掉其中的目标元素。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.pressure-contact.pep-eight-lower-r327-p40-basic",
+      "topic": "physics.pressure-contact",
+      "prompt": "同一个人先后站在相同的松雪上，穿宽雪板时不易陷下去。原因是什么？",
+      "type": "choice",
+      "options": [
+        "雪板把人的重力消除了",
+        "接触面积变大，压强减小",
+        "接触面积越大，压强越大"
+      ],
+      "correct": 1,
+      "hint": "把人对雪面的压力近似看作不变。",
+      "feedback": "压力近似相同时，宽雪板增大受力面积，使雪面所受压强减小。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.pressure-contact.pep-eight-lower-r327-p40-transfer",
+      "topic": "physics.pressure-contact",
+      "prompt": "两个同样重的布偶静放在相同的软垫上，甲的平底面积只有乙的一半。哪个判断正确？",
+      "type": "choice",
+      "options": [
+        "两者压强一定相同",
+        "乙对软垫的压强是甲的两倍",
+        "甲对软垫的压强是乙的两倍"
+      ],
+      "correct": 2,
+      "hint": "比较压力与底面积的比值。",
+      "feedback": "压力相同，甲的受力面积减半，所以甲对应的压强加倍。",
       "transfer": true,
       "textbook_only": true
     }
