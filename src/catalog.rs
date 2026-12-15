@@ -4682,7 +4682,7 @@ mod tests {
 
     #[test]
     fn shanghai_grade_nine_lessons_use_the_five_four_volume_and_original_images() {
-        check_shanghai_lesson_images(
+        let (_, practice_pages) = check_shanghai_lesson_images(
             9,
             7,
             "九年级上册",
@@ -4694,6 +4694,7 @@ mod tests {
                 "附录 · Grammar file · 一般将来时的被动语态",
             ],
         );
+        assert_eq!(practice_pages, 60);
     }
 
     #[test]
@@ -5274,7 +5275,7 @@ mod tests {
 
     #[test]
     fn shanghai_grade_six_lower_lessons_use_the_five_four_volume_and_original_images() {
-        let locations = check_shanghai_lesson_images(
+        let (locations, _) = check_shanghai_lesson_images(
             6,
             7,
             "六年级下册",
@@ -5762,7 +5763,7 @@ mod tests {
         volume: &str,
         asset: &str,
         chapters: &[&str],
-    ) -> usize {
+    ) -> (usize, usize) {
         let graph = Catalog::embedded().unwrap();
         let filter = Filter {
             subject: Some("英语".into()),
@@ -5773,20 +5774,53 @@ mod tests {
             ..Filter::default()
         };
         let mut located = BTreeSet::new();
+        let mut practice_pages = BTreeSet::new();
         for topic in graph.search(&filter) {
             for placement in topic
                 .editions
                 .iter()
                 .filter(|p| filter.matches_edition(topic, p))
             {
-                let (page, _) = placement.location.split_once(" 页 · ").unwrap();
-                let printed = page
-                    .strip_prefix("印刷第 ")
-                    .unwrap()
-                    .parse::<u16>()
-                    .unwrap();
-                let image = format!("/{asset}/transcode/image/{}.jpg", printed + page_offset);
-                assert!(placement.reference.as_deref().unwrap().ends_with(&image));
+                let reference = placement.reference.as_deref().unwrap();
+                if let Some(unit) = placement
+                    .unit
+                    .as_deref()
+                    .and_then(|name| name.strip_suffix(" · 原页专练"))
+                {
+                    let (number, source) = placement
+                        .location
+                        .strip_prefix("印刷第")
+                        .and_then(|s| s.split_once("页（"))
+                        .expect("practice must identify a printed page and its source");
+                    let printed = number.parse::<u16>().unwrap();
+                    assert!(printed > 0 && practice_pages.insert(printed));
+                    let leaf = printed.checked_add(page_offset).unwrap();
+                    assert_eq!(placement.grade, Some(grade));
+                    assert_eq!(placement.band.as_deref(), Some("初中"));
+                    let chapter = placement.chapter.as_deref().unwrap();
+                    assert!(chapter.starts_with(&format!("{unit} · 第{printed}页 · ")));
+                    if source.starts_with(&format!("PDF 第{leaf}页）。")) {
+                        let (id, _) = asset.split_once(".t/").unwrap();
+                        assert_eq!(
+                            reference,
+                            format!("https://jks-ai.bdfz.net/pdf/{id}#page={leaf}")
+                        );
+                    } else {
+                        assert!(source.starts_with(&format!("国家平台第{leaf}图）。")));
+                        assert!(
+                            reference.ends_with(&format!("/{asset}/transcode/image/{leaf}.jpg"))
+                        );
+                    }
+                } else {
+                    let (page, _) = placement.location.split_once(" 页 · ").unwrap();
+                    let printed = page
+                        .strip_prefix("印刷第 ")
+                        .unwrap()
+                        .parse::<u16>()
+                        .unwrap();
+                    let image = format!("/{asset}/transcode/image/{}.jpg", printed + page_offset);
+                    assert!(reference.ends_with(&image));
+                }
                 let [basic, transfer] = placement.diagnostic_questions.as_slice() else {
                     panic!("expected two questions at {}", placement.location);
                 };
@@ -5799,7 +5833,7 @@ mod tests {
         for chapter in chapters {
             assert!(located.contains(chapter), "missing entry {chapter}");
         }
-        located.len()
+        (located.len(), practice_pages.len())
     }
 
     #[test]

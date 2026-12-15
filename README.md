@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 32,657 个知识点和发展目标，以及 157,835 道诊断题。50,850 条关系包含 38,480 条学科内关系和 12,370 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 16,584 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 10,854 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,657 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 32,827 个知识点和发展目标，以及 158,353 道诊断题。51,180 条关系包含 38,650 条学科内关系和 12,530 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 16,754 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 11,015 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,657 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、化学、生物增加 259 个选练入口。英语读建筑简介，从三个年份中找出竣工时间。数学从一万张纸的厚度估算一亿张纸能叠多高。化学先分清溶质和溶液的质量，再计算溶质的质量分数。生物区分观察记录中的事实与根据事实作出的推测。新增 170 个知识点、518 道诊断题和 330 条图谱关系，其中 160 条跨学科。 [沪教版英语五四九年级上册](content/textbooks/english-junior-shanghai-wusi-grade9-upper-page-practice.md) · [人教版数学四年级上册](content/textbooks/math-pep-four-upper-chapter-review.md) · [人教版化学九年级下册](content/textbooks/chemistry-pep-nine-lower-page-guide.md) · [冀少版生物学七年级上册](content/textbooks/biology-junior-hebei-seven-upper-continuous-reading.md)
 
 英语、数学、语文、物理增加 237 个选练入口。英语对照展签和简报，区分设备已有的功能和未来的设想。数学模拟两次买卖，计算开摊前要准备几张一元零钱。语文读《十五夜望月》，说说一个“落”字怎样把思念写得可感。物理用测力计的示数差判断浸在水中的物体受到多大的浮力。新增 179 个知识点、474 道诊断题和 337 条图谱关系，其中 158 条跨学科。 [鲁教人教版英语五四九年级全一册](content/textbooks/english-junior-lujiao-pep-wusi-grade9-whole-page-practice.md) · [人教版数学一年级下册](content/textbooks/math-pep-one-lower-chapter-review.md) · [统编语文五四六年级下册](content/textbooks/chinese-junior-pep-54-six-lower-continuous-reading.md) · [人教版物理八年级下册](content/textbooks/physics-pep-eight-lower-page-guide.md)
 

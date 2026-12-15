@@ -3447,6 +3447,21 @@
             "chemistry.concentration-fraction.q1",
             "chemistry.concentration-fraction.q2"
           ]
+        },
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第九单元 溶液 · 原页研读",
+          "chapter": "第九单元复习与提高 · 第54页 · 根据质量分数复核溶液标签中的溶质质量",
+          "location": "印刷第 54 页 · 国家平台第59图。溶液练习给出总质量和溶质质量分数。把质量分数写成小数后与总质量相乘，可核对溶质质量这一栏。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1998204c-f017-4f49-9000-0ba0b93d2a4d.t/zh-CN/1772437569761/transcode/image/59.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.concentration-fraction.pep-nine-lower-r328-p54-basic",
+            "chemistry.concentration-fraction.pep-nine-lower-r328-p54-transfer"
+          ]
         }
       ]
     },
@@ -7924,6 +7939,38 @@
       "correct": 2,
       "hint": "比较压力与底面积的比值。",
       "feedback": "压力相同，甲的受力面积减半，所以甲对应的压强加倍。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.concentration-fraction.pep-nine-lower-r328-p54-basic",
+      "topic": "chemistry.concentration-fraction",
+      "prompt": "标签写明一份 80 g 的盐水中食盐的质量分数为 5%。食盐质量为多少？",
+      "type": "choice",
+      "options": [
+        "5 g",
+        "16 g",
+        "4 g"
+      ],
+      "correct": 2,
+      "hint": "5% 表示每 100 g 溶液中有 5 g 食盐。",
+      "feedback": "80 g 乘 0.05 等于 4 g。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.concentration-fraction.pep-nine-lower-r328-p54-transfer",
+      "topic": "chemistry.concentration-fraction",
+      "prompt": "甲样品 100 g 含糖 6%，乙样品 150 g 含糖 4%，均为质量分数。哪份含糖的质量更多？",
+      "type": "choice",
+      "options": [
+        "乙更多，因为总质量较大",
+        "两份含糖质量相同",
+        "甲更多，因为百分数较高"
+      ],
+      "correct": 1,
+      "hint": "把两份样品中的糖都换算为克。",
+      "feedback": "甲含糖 100×0.06=6 g，乙含糖 150×0.04=6 g。",
       "transfer": true,
       "textbook_only": true
     }

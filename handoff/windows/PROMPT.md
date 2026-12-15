@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 16,584 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 16,754 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、化学、生物增加 259 个选练入口。英语读建筑简介，从三个年份中找出竣工时间。数学从一万张纸的厚度估算一亿张纸能叠多高。化学先分清溶质和溶液的质量，再计算溶质的质量分数。生物区分观察记录中的事实与根据事实作出的推测。新增 170 个知识点、518 道诊断题和 330 条图谱关系，其中 160 条跨学科。 [沪教版英语五四九年级上册](../../content/textbooks/english-junior-shanghai-wusi-grade9-upper-page-practice.md) · [人教版数学四年级上册](../../content/textbooks/math-pep-four-upper-chapter-review.md) · [人教版化学九年级下册](../../content/textbooks/chemistry-pep-nine-lower-page-guide.md) · [冀少版生物学七年级上册](../../content/textbooks/biology-junior-hebei-seven-upper-continuous-reading.md)
 
 英语、数学、语文、物理增加 237 个选练入口。英语对照展签和简报，区分设备已有的功能和未来的设想。数学模拟两次买卖，计算开摊前要准备几张一元零钱。语文读《十五夜望月》，说说一个“落”字怎样把思念写得可感。物理用测力计的示数差判断浸在水中的物体受到多大的浮力。新增 179 个知识点、474 道诊断题和 337 条图谱关系，其中 158 条跨学科。 [鲁教人教版英语五四九年级全一册](../../content/textbooks/english-junior-lujiao-pep-wusi-grade9-whole-page-practice.md) · [人教版数学一年级下册](../../content/textbooks/math-pep-one-lower-chapter-review.md) · [统编语文五四六年级下册](../../content/textbooks/chinese-junior-pep-54-six-lower-continuous-reading.md) · [人教版物理八年级下册](../../content/textbooks/physics-pep-eight-lower-page-guide.md)
 
