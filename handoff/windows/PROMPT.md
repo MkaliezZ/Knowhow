@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 19,243 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 19,544 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、历史增加 425 个选练入口。英语根据机器人获准处理的事情和仍受限制的事情，判断人物态度变了多少。数学比较测量五个三角形和给出一般证明所能支持的结论。语文对照辈分称呼与放学后相处的细节，读出人物关系。历史先查地图图例，再判断现代边界能否代表西汉疆域。五四学制第一册增设 124 个入口，沿用逐页核对过的 248 道题，不重复计入新增题数。新增 301 个知识点、602 道诊断题和 544 条图谱关系，其中 243 条跨学科。 [人教版高中英语选择性必修第四册](../../content/textbooks/english-senior-pep-selective-four-page-practice.md) · [北师大版数学八年级下册](../../content/textbooks/math-bnu-eight-lower-page-guide.md) · [统编语文八年级下册](../../content/textbooks/chinese-junior-pep-eight-lower-continuous-reading.md) · [统编五四学制中国历史第一册](../../content/textbooks/history-junior-pep-54-china-first-page-guide.md)
 
 英语、数学、语文、道德与法治增加 412 个选练入口。英语用不定式说明假期的画像计划。数学先找直角的对边，再用两条直角边求斜边长。语文朗诵时在领起两个画面的字后略停。道德与法治区分送审文件数和实际修改数。新增 400 个知识点、824 道诊断题和 697 条图谱关系，其中 297 条跨学科。 [人教版高中英语选择性必修第三册](../../content/textbooks/english-senior-pep-selective-three-page-practice.md) · [北师大版数学八年级上册](../../content/textbooks/math-bnu-eight-upper-page-guide.md) · [统编语文九年级上册](../../content/textbooks/chinese-junior-pep-nine-upper-continuous-reading.md) · [统编道德与法治八年级下册](../../content/textbooks/civics-pep-eight-lower-page-guide.md)
 

@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 35,316 个知识点和发展目标，以及 164,405 道诊断题。55,823 条关系包含 41,139 条学科内关系和 14,684 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 19,243 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 13,259 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 35,617 个知识点和发展目标，以及 165,007 道诊断题。56,367 条关系包含 41,440 条学科内关系和 14,927 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 19,544 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 13,511 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、历史增加 425 个选练入口。英语根据机器人获准处理的事情和仍受限制的事情，判断人物态度变了多少。数学比较测量五个三角形和给出一般证明所能支持的结论。语文对照辈分称呼与放学后相处的细节，读出人物关系。历史先查地图图例，再判断现代边界能否代表西汉疆域。五四学制第一册增设 124 个入口，沿用逐页核对过的 248 道题，不重复计入新增题数。新增 301 个知识点、602 道诊断题和 544 条图谱关系，其中 243 条跨学科。 [人教版高中英语选择性必修第四册](content/textbooks/english-senior-pep-selective-four-page-practice.md) · [北师大版数学八年级下册](content/textbooks/math-bnu-eight-lower-page-guide.md) · [统编语文八年级下册](content/textbooks/chinese-junior-pep-eight-lower-continuous-reading.md) · [统编五四学制中国历史第一册](content/textbooks/history-junior-pep-54-china-first-page-guide.md)
 
 英语、数学、语文、道德与法治增加 412 个选练入口。英语用不定式说明假期的画像计划。数学先找直角的对边，再用两条直角边求斜边长。语文朗诵时在领起两个画面的字后略停。道德与法治区分送审文件数和实际修改数。新增 400 个知识点、824 道诊断题和 697 条图谱关系，其中 297 条跨学科。 [人教版高中英语选择性必修第三册](content/textbooks/english-senior-pep-selective-three-page-practice.md) · [北师大版数学八年级上册](content/textbooks/math-bnu-eight-upper-page-guide.md) · [统编语文九年级上册](content/textbooks/chinese-junior-pep-nine-upper-continuous-reading.md) · [统编道德与法治八年级下册](content/textbooks/civics-pep-eight-lower-page-guide.md)
 

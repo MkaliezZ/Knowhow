@@ -6,11 +6,11 @@ Knowhow is a curriculum knowledge base for Jenny, covering preschool through upp
 
 ## Current coverage
 
-The catalog has 35,316 knowledge points and developmental goals, 164,405 diagnostic questions, and 55,823 links across 23 domains. Of those links, 14,684 connect different subjects. The nine priority subjects have 100 registered topic and volume placements still awaiting paired questions.
+The catalog has 35,617 knowledge points and developmental goals, 165,007 diagnostic questions, and 56,367 links across 23 domains. Of those links, 14,927 connect different subjects. The nine priority subjects have 100 registered topic and volume placements still awaiting paired questions.
 
-The latest update adds 412 textbook and original-source practice entries in English, mathematics, Chinese, and civics. It includes 400 new knowledge points, 824 new diagnostic questions, and 697 graph links, including 297 across subjects. Web sections are verified separately and do not count as printed textbook pages.
+The latest update adds 425 textbook and original-source practice entries in English, mathematics, Chinese, and history. It includes 301 new knowledge points, 602 new diagnostic questions, and 544 graph links, including 243 across subjects. Web sections are verified separately and do not count as printed textbook pages.
 
-All 19,243 cataloged points in the nine priority subjects have a link within their subject, and 13,259 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
+All 19,544 cataloged points in the nine priority subjects have a link within their subject, and 13,511 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
 
 ## Run locally
 
