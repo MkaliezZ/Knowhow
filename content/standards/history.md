@@ -2,6 +2,8 @@
 
 知识点按推荐年级统计。使用五四学制教材时，可从初中六年级或七年级进入[中国历史第一册逐页练习](../textbooks/history-junior-pep-54-china-first-page-guide.md)。第 2–125 页各有一组基础题和迁移题，与统编七年级上册共用题号。
 
+下学期可从相同的年级和学段进入[中国历史第二册逐页练习](../textbooks/history-junior-pep-54-china-second-page-guide.md)。第 2–133 页各有一组练习，与统编七年级下册共用题号。
+
 高中史学入门新增一项脚注定位选练。学生从一手记载核对二手段落的论断，再把可以回查的出处写在相应句后。 [雷尔第17页选练](../textbooks/history-historical-methods-in-original-texts.md#把一手证据注在相符的论断后)
 
 高中历史补入 6 项机构原典和资料判读，涉及宣言条款的适用范围、印度洋预警协作、史料年代记法及国际会议文件。 [机构资料原页](../textbooks/history-institutional-sources-culture-cooperation-dates.md)
