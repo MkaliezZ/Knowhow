@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 18,243 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 18,426 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、语文、物理、化学增加 216 个选练入口。英语从开学第一天的叙述中找出改变人物想法的线索。语文对照照片和图注，核实演讲者的身份与讲话场合。物理观察纸屑靠近塑料片的过程，区分直接观察和电荷推断。化学用分数坐标和晶胞边长计算同轴方向上的原子间距。新增 183 个知识点、432 道诊断题和 354 条图谱关系，其中 171 条跨学科。 [人教版高中英语必修第一册](../../content/textbooks/english-senior-pep-required-one-page-practice.md) · [统编高中语文选择性必修上册](../../content/textbooks/chinese-senior-pep-selective-upper-continuous-reading.md) · [人教版物理必修第三册](../../content/textbooks/physics-pep-required-three-page-guide.md) · [鲁科版化学选择性必修2 物质结构与性质](../../content/textbooks/chemistry-luke-structure-page-guide.md)
 
 英语、数学、历史、道德与法治增加 125 个选练入口。英语从动物介绍中区分外形、栖息地与本领。数学利用菱形对角线互相平分的性质，求另外两个顶点的坐标。历史给展板选材料，判断《凡尔赛条约》与国际秩序调整的联系。道德与法治练习用虚构示例展示证件的作用，保护个人信息。新增 96 个知识点、250 道诊断题和 182 条图谱关系，其中 86 条跨学科。 [人教版英语七年级下册](../../content/textbooks/english-junior-pep-seven-lower-page-practice.md) · [人教版数学八年级下册](../../content/textbooks/math-pep-eight-lower-axis-rhombus.md) · [统编五四学制世界历史第二册](../../content/textbooks/history-junior-pep-54-world-second-page-guide.md) · [统编道德与法治六年级上册](../../content/textbooks/civics-pep-six-upper-page-guide.md)
 
