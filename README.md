@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 29,663 个知识点和发展目标，以及 149,355 道诊断题。44,994 条关系包含 35,486 条学科内关系和 9,508 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 13,590 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 7,820 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,555 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 29,827 个知识点和发展目标，以及 149,909 道诊断题。45,314 条关系包含 35,650 条学科内关系和 9,664 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 13,754 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 7,994 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,555 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、物理增加 277 个选练入口。英语结合上下文判断 visit 指实地参观还是浏览网站。数学用轴对称把途中必须经过直路的最短路线问题化成两点间的距离问题。语文对照报道中的人物、时间和事件，核实概括是否有原文依据。物理跟踪小球运动时的速度和高度，比较不同位置的动能和势能。新增 164 个知识点、554 道诊断题和 320 条图谱关系，其中 156 条跨学科。 [译林版英语八下原页专练](content/textbooks/english-junior-yilin-grade8-lower-page-practice.md) · [北师大版数学七下章首、复习与实践](content/textbooks/math-bnu-seven-lower-chapter-review.md) · [统编五四学制语文八上逐页选练](content/textbooks/chinese-junior-pep-54-eight-upper-continuous-reading.md) · [鲁科版物理必修第二册按页选练](content/textbooks/physics-luke-two-page-guide.md)
 
 英语、数学、语文、道德与法治增加 314 个选练入口。英语根据对话里的时间线索区分已经发生的事和接下来的打算。数学比较从正方形的角上和边中间各剪去一个相同的小正方形后，周长怎样变化。语文对照《桃花源记》的插图和文字，画出渔人经过的地点。道德与法治从材料中的具体行动判断当事人承担了哪些责任。新增 169 个知识点、628 道诊断题和 326 条图谱关系，其中 157 条跨学科。 [译林版英语八下原页研习](content/textbooks/english-junior-yilin-grade8-lower-eight-units.md) · [苏教版数学四上单元导入、练习与附页](content/textbooks/math-sujiao-four-upper-chapter-review.md) · [统编五四学制语文八下六个单元](content/textbooks/chinese-junior-pep-54-eight-lower-continuous-reading.md) · [统编版道德与法治九下按页选练](content/textbooks/civics-nine-lower-page-guide.md)
 
