@@ -315740,6 +315740,150 @@
       "unlocks": "math.bnu-two-lower-block-exchange",
       "strength": "helpful",
       "reason": "拼板要观察基本形状与大小，区分百板和十条才能选对拼片。"
+    },
+    {
+      "prerequisite": "math.pep1b-swap-cards",
+      "unlocks": "english.number-label-or-quantity-in-context",
+      "reason": "数字卡拼成的编号允许保留开头的零，表示两位数量时则要检查十位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-swap-large",
+      "unlocks": "english.distinguish-an-english-group-price-from-the-price-for-one",
+      "reason": "听出三件商品各自的价格后，可以调换相加的次序凑十，核对合购报价。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-ten-inverse",
+      "unlocks": "english.fltrp-wusi-six-upper-distinct-shopping-list",
+      "reason": "用同一道加法写出两道减法，能根据 have 和 need 选出要补的那一份。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.locate-equal-sums-on-an-addition-table-by-trading-one-between-addends",
+      "unlocks": "english.colour-sort-pictograph-in-english",
+      "reason": "加法表中和不变的两格，可以用来核对物品重新分色后的英文报告。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.qualify-a-quantity-gap-by-using-the-same-reference",
+      "unlocks": "english.comparison-adjective-than",
+      "reason": "以同一个数为参照比较差距，能给英语比较级选出合适的程度词。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.count-a-final-partial-trip-when-every-item-must-be-moved",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-enough-count",
+      "reason": "核对每趟容量后再判断最后一趟是否需要出发，才能解释英文通知中资源够不够。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.mental-add-bridge-through-ten",
+      "unlocks": "english.pep-four-lower-original-utensil-quantity",
+      "reason": "听清餐具种类后，把第二堆拆开先凑十，能快速核对交出的总数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.stop-repeated-equal-packing-when-too-few-items-remain",
+      "unlocks": "english.count-each-group-versus-total-in-scene-description",
+      "reason": "在图中按 each 指定的数量圈组，可判断总数够摆几整组和最后一组还缺多少。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1b-skip-five",
+      "unlocks": "english.fj6b-count-p32",
+      "reason": "每五个词做一次小计，可以借个位的规律查出自评漏数的位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.use-nearby-allowed-sums-to-spot-an-impossible-teen-addition-record",
+      "unlocks": "chinese.a-claim-with-its-limits",
+      "reason": "把末句限制写进摘要，再分别检查两个加数的上限，就能排除不可能的总和。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-nine-near",
+      "unlocks": "english.jieli5b-holiday-update-a-character-inventory-after-each-explicit-gift",
+      "reason": "在英文故事的数量记录中，将加九改成先加十再减一，可检查下一步是否从正确余额开始。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.check-a-game-instruction-by-walking-through-a-legal-sequence-instead-of-looking-only-at-the-final-score",
+      "unlocks": "chinese.change-play-words-when-the-number-of-players-changes",
+      "reason": "用口头说明说清谁先走、怎样轮换，才能逐步找出游戏记录第一次违反约定的位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep2b-digit-five",
+      "unlocks": "english.jieli4-vocab-read-fifty-eighty-ninety-and-one-hundred-on-inventory-cards",
+      "reason": "把听到的英语整十数放回数位表，可以解释同一个数字为什么代表不同的量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.mental-round-ten-compensate-add-subtract",
+      "unlocks": "english.money-choose-save-spend-cost-pay-roles",
+      "reason": "按整十估算再调回实际金额，可以核对英文付款记录中的价格和找零。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.add-adjacent-segments",
+      "unlocks": "geography.gded8-upper-roadlength",
+      "reason": "把折线路段分别拉直再首尾相接，可以估算盘山道路的长度并避免量成直线距离。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep2b-neighbors",
+      "unlocks": "english.jieli4-vocab-read-fifty-eighty-ninety-and-one-hundred-on-inventory-cards",
+      "reason": "用相邻整数跨越整百的规律，能检查英文报数中间的一项。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.enumerate-distinct-decimals-by-fixing-the-decimal-point-and-digit-order",
+      "unlocks": "english.read-a-signed-english-decimal-with-its-measurement-unit",
+      "reason": "按小数点位置列出候选值后，还要逐位听取英文测量记录才能选中唯一读数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-placeholders",
+      "unlocks": "english.write-large-english-measurements-in-thousands-with-placeholders",
+      "reason": "中文按万分级、英文按千分组，先补足空位，再重分组可以避免漏写零。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.translate-spoken-fraction-into-unit-and-count",
+      "unlocks": "english.read-an-english-fraction-and-mixed-number",
+      "reason": "把英语分数里的分母还原为等分份数，才能说明分子数的是哪一种单位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-round-window",
+      "unlocks": "english.keep-numeric-bounds-and-estimates-in-an-english-report",
+      "reason": "反推四舍五入前的范围，可以检验把约数翻译成英文下限是否丢失了可能值。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-equivalent-units",
+      "unlocks": "geography.xiang8-upper-density-unit-cancellation",
+      "reason": "先将人数和面积分别换成相配的万单位，可以在计算人口密度时保留精度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep4a-big-units",
+      "unlocks": "geography.gded7-upper-milestone",
+      "reason": "用亿为单位读相邻节点的差额，可以核对世界人口时间线上数字的尺度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.distinguish-a-missing-minuend-from-a-missing-subtrahend",
+      "unlocks": "english.fltrp-seven-lower-distinct-extra-time",
+      "reason": "理解 more 指追加量后，才能判断逆推原有时长时谁是被减数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.update-possible-results-after-drawing-without-replacement",
+      "unlocks": "english.conditional-first-outcome",
+      "reason": "不放回抽签会改变下一次的可能结果，写英文条件句时要把第一步的结果说清。",
+      "strength": "helpful"
     }
   ],
   "questions": [
