@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 33,119 个知识点和发展目标，以及 159,105 道诊断题。51,744 条关系包含 38,942 条学科内关系和 12,802 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 17,046 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 11,304 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,671 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 33,489 个知识点和发展目标，以及 160,047 道诊断题。52,415 条关系包含 39,312 条学科内关系和 13,103 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 17,416 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 11,617 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,671 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、物理增加 471 个选练入口。英语读一则个人主页，判断旅行照片可以支持哪些结论。数学观察水车边缘的标记，判断两次回到同一高度是否转满一圈。语文从鹊、蝉和蛙的声响想象《西江月·夜行黄沙道中》的夏夜。物理先辨认运动图像纵轴表示位置还是速度，再读单位与正方向。新增 370 个知识点、942 道诊断题和 671 条图谱关系，其中 301 条跨学科。 [外研版高中英语必修第一册](content/textbooks/english-senior-fltrp-required-one-page-practice.md) · [北师大版高中数学必修第二册](content/textbooks/math-bnu-required-two-chapter-review.md) · [统编语文五四六年级上册](content/textbooks/chinese-junior-pep-54-six-upper-continuous-reading.md) · [人教版高中物理必修第一册](content/textbooks/physics-pep-required-one-page-guide.md)
 
 英语、数学、语文、地理增加 231 个选练入口。英语先记录同学看表的动作，再判断哪些推测有依据。数学比较两条直线的残差平方和，判断哪一条更贴近观测数据。语文阅读《朝花夕拾》，辨别回忆中的怀念和批评。地理先核对地点和时段，再用图表解释自然环境的变化。新增 179 个知识点、462 道诊断题和 351 条图谱关系，其中 172 条跨学科。 [人教版高中英语选择性必修第一册](content/textbooks/english-senior-pep-selective-one-page-practice.md) · [人教A版数学选择性必修第三册](content/textbooks/math-pepa-selective-three-chapter-review.md) · [统编语文五四七年级上册](content/textbooks/chinese-junior-pep-54-seven-upper-continuous-reading.md) · [人教版地理选择性必修第一册](content/textbooks/geography-pep-selective-one-page-guide.md)
 

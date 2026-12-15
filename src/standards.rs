@@ -4475,21 +4475,99 @@ pub fn english_shanghai_grade9_lower_2013(graph: &Catalog, vocabulary: &Audit) -
     Ok(count)
 }
 
-// Page practice is separate from the lesson and word indexes. Verify each
-// extra pair before counting its placement alongside the original lessons.
-fn check_lujiao_grade9_practice(
+// Check the separately published practice pages without changing the
+// lesson index or the agreement between the unit and alphabetical word lists.
+fn check_english_page_practice(
     graph: &Catalog,
     book: &EnglishTextbook,
+    volume: &EnglishTextbookVolume,
     matches_reference: impl Fn(u16, &str) -> bool,
 ) -> Result<usize> {
-    let volume = &ENGLISH_LUJIAO_GRADE9;
-    let expected: &[u16] = &[
-        2, 4, 12, 14, 16, 24, 26, 28, 36, 38, 40, 46, 48, 52, 60, 62, 72, 76, 84, 86, 96, 103, 104,
-        105, 106, 108, 111, 114, 115, 116, 118, 120, 122, 132, 133, 134, 135, 136, 137, 138, 140,
-        141, 142, 144, 148, 149, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163,
-        164, 165, 166, 167, 169, 170, 171, 172, 173, 174, 175, 176, 177,
-    ];
-    let mut seen = BTreeSet::new();
+    let (key, sections): (&str, &[(&str, &[u16])]) = match volume.asset {
+        asset if asset == ENGLISH_LUJIAO_GRADE9.asset => (
+            "lujiao-pep-wusi-nine-whole-distinct",
+            &[
+                ("Unit 1 Power of Ideas", &[2, 4, 12]),
+                ("Unit 2 Beyond Earth", &[14, 16, 24]),
+                ("Unit 3 Feel the Rhythm", &[26, 28, 36]),
+                ("Unit 4 More than a Game", &[38, 40, 46, 48]),
+                ("Unit 5 Let’s Celebrate!", &[52, 60]),
+                ("Unit 6 A Look into the Past", &[62, 72]),
+                ("Unit 7 A Taste of Art", &[76, 84]),
+                ("Unit 8 Reduce, Reuse, Recycle", &[86, 96]),
+                ("Unit 9 Travel Around", &[103, 104, 105, 106, 108]),
+                ("Unit 10 Symbols of China", &[111, 114, 115, 116, 118, 120]),
+                ("Unit 11 Open to New Beginnings", &[122, 132]),
+                (
+                    "Reading Plus",
+                    &[133, 134, 135, 136, 137, 138, 140, 141, 142, 144, 148, 149],
+                ),
+                (
+                    "Drama",
+                    &[
+                        151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163,
+                    ],
+                ),
+                (
+                    "Listening Scripts · 文字阅读",
+                    &[
+                        164, 165, 166, 167, 169, 170, 171, 172, 173, 174, 175, 176, 177,
+                    ],
+                ),
+            ],
+        ),
+        asset if asset == FLTRP_SENIOR_REQUIRED1.asset => (
+            "fltrp-required-one-distinct",
+            &[
+                ("Unit 1 A new start", &[2, 3, 5, 9, 11, 12, 13, 14, 15]),
+                (
+                    "Unit 2 Exploring English",
+                    &[19, 21, 23, 25, 26, 27, 29, 31, 32],
+                ),
+                (
+                    "Unit 3 Family matters",
+                    &[34, 35, 36, 37, 41, 43, 44, 45, 47, 48],
+                ),
+                (
+                    "Unit 4 Friends forever",
+                    &[51, 52, 53, 57, 59, 60, 61, 62, 63, 64],
+                ),
+                (
+                    "Unit 5 Into the wild",
+                    &[67, 69, 73, 74, 75, 76, 77, 79, 80],
+                ),
+                (
+                    "Unit 6 At one with nature",
+                    &[83, 85, 87, 89, 91, 92, 93, 94, 95, 96],
+                ),
+                ("Projects", &[98, 100, 101]),
+                ("Appendices", &[103]),
+                ("Communication bank", &[105, 106, 107, 108, 109, 110]),
+                (
+                    "Learning aid",
+                    &[
+                        112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125,
+                    ],
+                ),
+                (
+                    "Junior high school language knowledge overview",
+                    &[143, 144],
+                ),
+            ],
+        ),
+        _ => return Ok(0),
+    };
+    let mut pending = BTreeMap::new();
+    for &(unit, pages) in sections {
+        for &page in pages {
+            ensure!(
+                pending.insert(page, unit).is_none(),
+                "{}重复登记专练第{page}页",
+                volume.label
+            );
+        }
+    }
+    let count = pending.len();
     for topic in graph.topics.values() {
         for entry in &topic.editions {
             if entry.name != book.edition || entry.volume != book.volume {
@@ -4502,20 +4580,21 @@ fn check_lujiao_grade9_practice(
             else {
                 continue;
             };
-            let page = entry
-                .location
-                .strip_prefix("印刷第")
-                .and_then(|s| s.split_once('页'))
-                .and_then(|(n, _)| n.parse::<u16>().ok())
-                .with_context(|| format!("{}原页专练缺印刷页 {}", volume.label, topic.id))?;
-            let section = unit.trim_end_matches(" · 文字阅读").replace('’', "'");
+            let (page, marker) = if unit == "Appendices"
+                && entry.location.starts_with("附录扉页序103（")
+            {
+                (103, " · 扉页序103 · ".to_string())
+            } else {
+                let page = entry
+                    .location
+                    .strip_prefix("印刷第")
+                    .and_then(|s| s.split_once('页'))
+                    .and_then(|(n, _)| n.parse::<u16>().ok())
+                    .with_context(|| format!("{}原页专练缺印刷页 {}", volume.label, topic.id))?;
+                (page, format!(" · 第{page}页 · "))
+            };
             ensure!(
-                seen.insert(page)
-                    && volume
-                        .units
-                        .iter()
-                        .any(|(name, (start, end, _))| *name == section
-                            && (*start..=*end).contains(&page))
+                pending.remove(&page) == Some(unit)
                     && entry.grade == Some(volume.grade)
                     && entry.band.as_deref() == Some(volume.band)
                     && entry.grade_range.is_none()
@@ -4527,11 +4606,11 @@ fn check_lujiao_grade9_practice(
                     && entry
                         .chapter
                         .as_deref()
-                        .is_some_and(|s| s.contains(&format!(" · 第{page}页 · "))),
-                "{}第{page}页原页专练的页码或入口不符",
+                        .is_some_and(|title| title.contains(&marker)),
+                "{}第{page}页原页专练的页码、单元或入口不符",
                 volume.label
             );
-            let stem = format!("{}.lujiao-pep-wusi-nine-whole-distinct-p{page}", topic.id);
+            let stem = format!("{}.{key}-p{page}", topic.id);
             ensure!(entry.diagnostic_questions.len() == 2, "{stem} 缺题组");
             for (id, mode) in entry.diagnostic_questions.iter().zip(["basic", "transfer"]) {
                 ensure!(
@@ -4545,11 +4624,11 @@ fn check_lujiao_grade9_practice(
         }
     }
     ensure!(
-        seen.iter().eq(expected),
-        "{}原页专练的覆盖范围不符",
+        pending.is_empty(),
+        "{}缺少原页专练 {pending:?}",
         volume.label
     );
-    Ok(seen.len())
+    Ok(count)
 }
 
 pub fn english_lujiao_grade9(graph: &Catalog) -> Result<usize> {
@@ -4922,11 +5001,7 @@ fn check_english_textbook_with_reference(
             .eq(volume.wordlist_pages.iter().copied()),
         "{label}单元词表或 A–Z 的逐页词项数量不符"
     );
-    let practice_count = if volume.asset == LUJIAO_GRADE_9_ASSET {
-        check_lujiao_grade9_practice(graph, book, &matches_reference)?
-    } else {
-        0
-    };
+    let practice_count = check_english_page_practice(graph, book, volume, &matches_reference)?;
     let placement_count = graph
         .topics
         .values()

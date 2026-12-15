@@ -3691,6 +3691,21 @@
             "physics.inertia.bnu-guo-eight-lower-r308-p56-basic",
             "physics.inertia.bnu-guo-eight-lower-r308-p56-transfer"
           ]
+        },
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第四章 运动和力的关系 · 原页研读",
+          "chapter": "牛顿第一定律 · 第83页 · 用阻力条件解释滑行物体为何逐渐停止",
+          "location": "印刷第 83 页 · 国家平台第88图。牛顿第一定律描述不受力或合力为零的理想情形。真实运动中还要检查摩擦与空气阻力，不能用最终停止反推出维持速度需要合力。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/88.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=708256b6-6f06-4d14-89c7-4df16dfe3b81&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.inertia.pep-required-one-r331-p83-basic",
+            "physics.inertia.pep-required-one-r331-p83-transfer"
+          ]
         }
       ],
       "explanation": "想象公交车突然刹车，你的身体会向前倾，上半身倾向于保持原来的运动状态。物体所受合力为零时，会保持静止或做匀速直线运动。",
@@ -3747,6 +3762,21 @@
             "physics.force-acceleration.voice-1",
             "physics.force-acceleration.voice-2"
           ]
+        },
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第四章 运动和力的关系 · 原页研读",
+          "chapter": "牛顿第二定律 · 第94页 · 由净力和质量一起判断加速度大小",
+          "location": "印刷第 94 页 · 国家平台第99图。物体的加速度由合力和质量共同决定。合力越大未必加速度越大，还要比较质量的变化。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/99.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=708256b6-6f06-4d14-89c7-4df16dfe3b81&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.force-acceleration.pep-required-one-r331-p94-basic",
+            "physics.force-acceleration.pep-required-one-r331-p94-transfer"
+          ]
         }
       ]
     },
@@ -3792,6 +3822,21 @@
           "diagnostic_questions": [
             "physics.action-reaction.voice-1",
             "physics.action-reaction.voice-2"
+          ]
+        },
+        {
+          "name": "人教版（2017课标）",
+          "volume": "必修第一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第三章 相互作用——力 · 原页研读",
+          "chapter": "牛顿第三定律 · 第70页 · 从施力和受力对象中筛选受力图箭头",
+          "location": "印刷第 70 页 · 国家平台第75图。受力图只画选定物体受到的力。相互作用力虽大小相等、方向相反，却分别属于两个对象。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/708256b6-6f06-4d14-89c7-4df16dfe3b81.t/zh-CN/1787023183495/transcode/image/75.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=708256b6-6f06-4d14-89c7-4df16dfe3b81&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "physics.action-reaction.pep-required-one-r331-p70-basic",
+            "physics.action-reaction.pep-required-one-r331-p70-transfer"
           ]
         }
       ]
@@ -7971,6 +8016,102 @@
       "correct": 1,
       "hint": "把两份样品中的糖都换算为克。",
       "feedback": "甲含糖 100×0.06=6 g，乙含糖 150×0.04=6 g。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.action-reaction.pep-required-one-r331-p70-basic",
+      "topic": "physics.action-reaction",
+      "prompt": "书放在桌面上，为书单独画受力图时，哪支箭头应画入？",
+      "type": "choice",
+      "options": [
+        "书对地球的吸引力",
+        "书对桌面的压力",
+        "桌面对书的支持力"
+      ],
+      "correct": 2,
+      "hint": "看力的接受者是谁。",
+      "feedback": "后两项的受力对象分别为桌面和地球，不能画在书上。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.action-reaction.pep-required-one-r331-p70-transfer",
+      "topic": "physics.action-reaction",
+      "prompt": "一名同学把杯子所受重力和杯子压桌面的力说成相互作用力。与杯子压桌面的力配对的是哪一个？",
+      "type": "choice",
+      "options": [
+        "地面对桌子的支持力",
+        "地球对杯子的重力",
+        "桌面对杯子的支持力"
+      ],
+      "correct": 2,
+      "hint": "同一对相互作用力的施力者与受力者互换。",
+      "feedback": "杯和桌相互挤压，对应的力分别作用在杯和桌上。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.inertia.pep-required-one-r331-p83-basic",
+      "topic": "physics.inertia",
+      "prompt": "冰面上的滑块松手后慢慢停下。沿运动方向分析，什么能解释速度减小？",
+      "type": "choice",
+      "options": [
+        "重力沿冰面水平向后",
+        "仍有与运动方向相反的阻力",
+        "没有推力就等于没有惯性"
+      ],
+      "correct": 1,
+      "hint": "减速意味着运动状态在改变。",
+      "feedback": "滑块仍会受到阻力，情形不满足水平合力为零。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.inertia.pep-required-one-r331-p83-transfer",
+      "topic": "physics.inertia",
+      "prompt": "动画中橡皮块正向右运动，某时刻起所受合力始终为零。后续运动如何？",
+      "type": "choice",
+      "options": [
+        "保持原速度向右匀速直行",
+        "立即在原地停下",
+        "向右逐渐加速"
+      ],
+      "correct": 0,
+      "hint": "合力决定速度是否改变。",
+      "feedback": "合力为零时加速度为零，已有速度保持不变。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.force-acceleration.pep-required-one-r331-p94-basic",
+      "topic": "physics.force-acceleration",
+      "prompt": "甲车受合力6牛，质量2千克。在惯性参考系中，加速度大小为多少？",
+      "type": "choice",
+      "options": [
+        "三分之一米每二次方秒",
+        "3米每二次方秒",
+        "12米每二次方秒"
+      ],
+      "correct": 1,
+      "hint": "用合力除以质量。",
+      "feedback": "6牛除以2千克，得3米每二次方秒。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "physics.force-acceleration.pep-required-one-r331-p94-transfer",
+      "topic": "physics.force-acceleration",
+      "prompt": "乙车受合力8牛、质量4千克，丙车受合力6牛、质量2千克。哪辆加速度更大？",
+      "type": "choice",
+      "options": [
+        "一样大",
+        "丙车",
+        "乙车"
+      ],
+      "correct": 1,
+      "hint": "将每辆车的力与自身质量配对。",
+      "feedback": "乙为2，丙为3，单位都是米每二次方秒，所以丙较大。",
       "transfer": true,
       "textbook_only": true
     }
