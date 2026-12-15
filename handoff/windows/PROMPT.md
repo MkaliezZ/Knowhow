@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 13,249 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 13,421 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+数学、生物、历史、地理增加 375 个选练入口。数学比较照片加边前后的长宽比，判断外框与原图是否相似。生物学根据观察记录判断种群数量和群落组成发生了哪些变化。历史对照不同材料，辨认文化交流的途径和留下的证据。地理结合区域资料，分析资源分布和利用方式对环境的影响。新增 172 个知识点、750 道诊断题和 323 条图谱关系，其中 151 条跨学科。 [北师大版数学九上章首、习题与实践](../../content/textbooks/math-bnu-nine-upper-chapter-review.md) · [北师大版生物学选择性必修第二册生物与环境](../../content/textbooks/biology-bnu-ecology-page-guide.md) · [统编版历史选择性必修第三册文化交流与传播](../../content/textbooks/history-pep-cultural-exchange-continuous-reading.md) · [湘教版地理选择性必修第三册资源、环境与国家安全](../../content/textbooks/geography-senior-hunan-selective3-resources-environment.md)
 
 英语、数学、语文、物理增加 346 个选练入口。英语看名签辨认人物和称呼，选择合适的问候语。数学把日出与日落的变化分别记为带符号的数，判断白昼变长了还是变短了。语文从上下文辨别词句的含义，指出支持判断的原文线索。物理核对表格中的读数和单位，比较用电量与电功率。新增 165 个知识点、692 道诊断题和 316 条图谱关系，其中 151 条跨学科。 [人教版 PEP 英语三上六个单元与复习](../../content/textbooks/english-primary-pep-grade3-upper-six-units.md) · [人教版数学七下章首、习题与实践](../../content/textbooks/math-pep-seven-lower-chapter-review.md) · [五四学制语文九上逐页阅读](../../content/textbooks/chinese-junior-pep-54-nine-upper-continuous-reading.md) · [人教版物理九年级全一册逐页选练](../../content/textbooks/physics-pep-nine-page-guide.md)
 
