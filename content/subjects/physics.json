@@ -127753,6 +127753,318 @@
       "unlocks": "physics.jiaoke8-upper-index",
       "strength": "helpful",
       "reason": "英文对应词与正文页码分别用于辨义和定位。"
+    },
+    {
+      "prerequisite": "physics.classify-a-motion-route-from-intermediate-points-instead-of-just-its-endpoints",
+      "unlocks": "math.bnu-eight-upper-justify",
+      "reason": "检验中间点是否偏离端点连线，可以排除看似笔直的运动路径。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "biology.light-comparison-material",
+      "unlocks": "physics.eight-upper-sound-pick-a-ruler-test-to-isolate-the-vibrating-length",
+      "reason": "从两组记录找出真正改变的条件，能检查钢尺音调比较是否混入别的因素。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.check-a-fictional-campus-route-against-required-stops-before-comparing-distance",
+      "unlocks": "physics.eight-upper-sound-separate-two-parallel-paths-before-discarding-a-medium",
+      "reason": "像查地图上的可用路段一样逐段追踪传声路径，能查出阻断一路后为什么仍能听见。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "biology.bnu-seven-lower-folio-131",
+      "unlocks": "physics.count-supporting-rope-segments-across-the-moving-boundary",
+      "reason": "在肘部杠杆图和滑轮图上先分清固定部分与运动部分，有助于准确圈出需要分析的对象。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.hold-one-sound-event-constant-while-comparing-what-it-strikes",
+      "unlocks": "physics.eight-upper-sound-test-a-vibration-claim-with-start-stop-paired-observations",
+      "reason": "把拟声词对应到具体物体，再用同一物体发声和停声时的振动记录检查判断。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.pick-the-object-that-belongs-to-each-verb-in-an-animal-caption",
+      "unlocks": "physics.distinguish-balance-forces-from-action-reaction-by-object",
+      "reason": "在每个动作后补出接受动作的对象，可区分作用在同一物体上的力和两个物体间的相互作用。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-inverse-test",
+      "unlocks": "physics.infer-a-steady-traction-force-from-mechanical-output-power-and-speed",
+      "reason": "识别不变的乘积，有助于在功率固定时由速度反求同向牵引力。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "biology.bnu-seven-lower-folio-133",
+      "unlocks": "physics.distinguish-rolling-supports-from-separating-the-contact-surfaces",
+      "reason": "关节滑液帮助关节活动的例子，可以用来区分润滑与改滑动为滚动两种减摩思路。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.test-two-force-balance-by-changing-one-condition",
+      "unlocks": "math.bnu-eight-lower-rails",
+      "reason": "用公垂线段量出两力作用线的间距，可以识别方向相反却不在同一直线上的两个力。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.choose-a-cylinder-that-covers-both-readings-and-the-required-graduation",
+      "unlocks": "chemistry.beijing-nine-upper-approximate-volume",
+      "reason": "选量筒时同时核对量程和分度，能解释为什么有的体积记录只支持粗略估计。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.identify-the-water-vapour-route-in-a-diagram-with-distinct-source-and-collected-water",
+      "unlocks": "chemistry.compare-two-desalination-diagrams-by-which-component-reaches-the-product",
+      "reason": "沿淡化图追踪汽化和冷凝的路径，可以判断哪些粒子进入产品水。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.control-a-hand-crank-speed-and-lamp-comparison",
+      "unlocks": "chemistry.beijing9-lower-rust-variable",
+      "reason": "从锈蚀对照表中找共同条件的办法，也能检验发电教具转速和亮度记录是否可比。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-brackets",
+      "unlocks": "physics.reduce-an-identifiable-parallel-block-and-series-element-in-mixed-circuits",
+      "reason": "先把并联部分看成一个整体，再代入串联表达式，可以避免把两条支路都当作干路。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-overlap",
+      "unlocks": "physics.design-and-evaluate-a-low-voltage-dimming-circuit-with-rated-limits",
+      "reason": "在数轴上先找两个允许区间的交集，再用实测亮度筛选符合要求的调光记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.match-caption-table-and-scope",
+      "unlocks": "physics.compare-series-current-positions-within-each-device-set",
+      "reason": "图注和数据表先按配置编号对齐，才能比较串联电路不同位置的电流。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3b-bracket-first",
+      "unlocks": "physics.series-resistance-equivalent",
+      "reason": "把同一电流下的各段电压相加，再用括号表示总电阻，能看清串联公式的来源。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-draw",
+      "unlocks": "physics.infer-rheostat-change-from-the-connected-fixed-end-and-slider",
+      "reason": "以接入长度为横轴画正比例图，可以区分滑片的位置和实际起作用的线长。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.check-a-fictional-campus-route-against-required-stops-before-comparing-distance",
+      "unlocks": "physics.identify-an-ammeters-measured-part-from-its-place-on-the-path",
+      "reason": "用路线图里的必经点检验支路走向，可以判明哪个电流表记录所有支路的合计。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.exposition-structure-relationship",
+      "unlocks": "physics.trace-a-generator-current-through-rings-and-brushes",
+      "reason": "按通路顺序组织说明文字，可以检查发电机模型里哪些接触部件连接了旋转和静止部分。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3a-exchange-total",
+      "unlocks": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs",
+      "reason": "用等量替换检查两端电势差是否改变，可以判断电压表移到等电势点后读数会不会变。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.equal-operation-on-both-sides-one-step",
+      "unlocks": "physics.recover-a-switched-parallel-branch-from-the-change-in-total-current",
+      "reason": "对等式两边减去同一个已知量，可以从干路电流变化求新接入支路的电流。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.exposition-structure-relationship",
+      "unlocks": "physics.yue-required-one-paired-timing",
+      "reason": "说明文可以分两句介绍两个物体受到的力，句子的先后并不能说明力有先后。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.carriage-two-person-action",
+      "unlocks": "physics.trace-an-elastic-contact-force-to-the-deformation-of-the-object-exerting-it",
+      "reason": "把并写的动作分别归给发出动作的物体，可以从形变者追踪弹力的施力者和受力者。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.keep-an-intermediate-change-in-a-retold-causal-explanation",
+      "unlocks": "physics.identify-an-interaction-from-a-change-of-motion-or-shape",
+      "reason": "复述过程时保留碰撞前后的变化，能为辨认发生相互作用的物体提供证据。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-opposite",
+      "unlocks": "physics.yue-required-one-static-wall",
+      "reason": "把可能的滑动方向记为带符号的量，再反转方向，可以判定静摩擦力的方向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.keep-a-proposed-explanation-separate-from-reported-facts",
+      "unlocks": "physics.distinguish-a-kinematic-description-from-a-dynamical-explanation",
+      "reason": "区分事实陈述和原因解释，能把运动描述与对受力的推断分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-routes",
+      "unlocks": "physics.normalize-unequal-circular-arc-sampling-intervals-before-testing-steady-speed",
+      "reason": "将不同时间段走过的弧长换成每秒路程，才能比较各段平均速率。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-direct-test",
+      "unlocks": "physics.use-a-shared-linear-speed-and-an-independent-angular-comparison-to-fill-a-third-value",
+      "reason": "逐列检查哪个量保持不变，再决定两个量是否成正比，可避免混用同轴转动与边缘等速的条件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-plot-order",
+      "unlocks": "physics.use-an-instantaneous-speed-at-the-matching-frame-to-check-radial-acceleration",
+      "reason": "把时刻和读数成对描点，能避免将变速圆周运动某一帧的速度贴到邻近位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.locate-tension-along-a-taut-string-and-check-when-equal-tension-is-valid",
+      "unlocks": "math.read-a-vector-arrow-with-an-explicit-length-scale",
+      "reason": "用同一比例尺读力的箭头，可以分开检查绳的方向和各段张力大小。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-opposite",
+      "unlocks": "physics.yue-required-one-sliding-pair",
+      "reason": "用相反数表达方向时，先确定相对哪个接触面运动，才知道应当反转哪个方向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.retain-one-estimated-digit-when-reporting-and-converting-ruler-readings",
+      "unlocks": "chemistry.preserve-the-estimated-digit-in-a-reported-volume-reading",
+      "reason": "刻度尺记录中的末尾零表示读到了哪一位，同样的判断可用于化学体积记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.recover-the-distance-to-a-rotation-axis-from-the-correct-projection-column",
+      "unlocks": "math.bnu-r2-solid-inclination",
+      "reason": "用投影和垂距分解斜线，可以找出转动物体上一点绕轴运动的半径。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.classify-rational-equations-by-an-unknown-in-an-original-denominator",
+      "unlocks": "physics.yue-required-one-law-table",
+      "reason": "先标出待求量和已知量，能判断同一条动力学公式中分母是否含未知数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.construct-a-branching-tree-with-stage-dependent-options",
+      "unlocks": "physics.match-multimeter-mode-and-port-to-the-intended-low-voltage-measurement",
+      "reason": "用树状图只保留满足上一步条件的分支，可检查模拟表的测量项目、接法与读数是否匹配。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-equal-addition-ratio",
+      "unlocks": "physics.separate-high-and-low-ratio-bias-by-the-field-that-was-counted-extra",
+      "reason": "比较分子和分母的增量，可以解释用电压除以电流时两种额外计入的量造成的相反偏差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-halfway",
+      "unlocks": "physics.identify-a-mechanical-oscillator-and-its-equilibrium-from-an-experiment",
+      "reason": "用两个对称端点的中点寻找候选平衡位置，再用合力是否为零核实。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-restore",
+      "unlocks": "physics.interpolate-platinum-thermometer-calibration-with-lead-resistance-bias",
+      "reason": "从等差校准表恢复线性关系，就能估算额外引线电阻引起的温度偏差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.momentum-system-boundary",
+      "unlocks": "biology.ecology-system-boundary-flux-versus-internal-transfer",
+      "reason": "区分系统边界内的交换与穿过边界的输入输出，能帮助判断动量守恒分析中哪些冲量属于外部作用。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-overlap",
+      "unlocks": "physics.apply-precision-and-range-as-requirements-before-comparing-tool-efficiency",
+      "reason": "先找多个量程共同覆盖的读数区间，再比较分度和记录效率，能排除只能测部分样本的方案。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-thermometer",
+      "unlocks": "physics.match-one-archived-pointer-position-to-a-labelled-linear-range-before-conversion",
+      "reason": "由温标两端和等分数求每格表示的量，可迁移到同一指针下不同线性量程的读数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-r2-vec-extension",
+      "unlocks": "physics.identify-the-source-region-and-the-object-experiencing-electric-force",
+      "reason": "由起点和方向向量定位测点，可以防止把电场的源位置与受力位置混在一起。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.read-a-vector-arrow-with-an-explicit-length-scale",
+      "unlocks": "physics.keep-electric-potential-as-a-scalar-and-electric-field-as-a-directional-record",
+      "reason": "箭头的方向和比例尺表示向量信息，能帮助区分电场方向与只需一个数值的电势。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-four-upper-closest-time",
+      "unlocks": "physics.distinguish-nameplate-parameters-from-a-reported-capacitor-state",
+      "reason": "把导航预计时间与实际耗时分栏求差的方法，可用于核对铭牌参数与当时读数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-line",
+      "unlocks": "physics.check-whether-the-current-field-covers-the-same-object-as-the-voltage-field",
+      "reason": "用同一对象的成对数据计算比值，才能核查电压与电流是否符合正比例关系。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.apply-product-and-quotient-rules-for-nonzero-bases-with-common-negative-exponent",
+      "unlocks": "physics.compare-point-source-field-strength-when-charge-and-distance-both-change",
+      "reason": "把距离之比先平方再与电量比合并，可以检验点电荷场强的变化倍数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.align-multiple-source-claims-before-drawing-a-conclusion",
+      "unlocks": "physics.distinguish-a-source-reference-value-from-a-terminal-reading-in-a-stated-state",
+      "reason": "对齐状态标签与测量时间，可以判断两条电压资料是否在描述同一物理量和同一次测量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.identify-a-reciprocal-plot-from-three-paired-measurements-and-units",
+      "unlocks": "physics.impulse-change-momentum",
+      "reason": "用乘积不变检验反比例关系，可以比较相同动量变化下平均作用力与作用时间。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.vector-interpret-collinearity-through-a-multiple",
+      "unlocks": "physics.recompute-force-and-field-separately-when-a-paper-test-record-changes",
+      "reason": "把场强向量作为非零参照，分别检查距离和电荷倍数，可以区分场改变与受力改变。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-portion-table",
+      "unlocks": "physics.compare-meter-range-extension-with-a-series-multiplier-or-parallel-shunt",
+      "reason": "把表头允许承担的部分量从总量中扣除，可以识别分压和分流分别需要分担什么。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-r2-vec-negative",
+      "unlocks": "physics.predict-lorentz-force-direction-using-charge-sign-and-the-velocity-field-plane",
+      "reason": "用负倍数判断向量反向，可核对在同一速度和磁场下改变电荷符号后的受力方向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.analytic-compute-a-line-slope-from-consistently-ordered-point-differences-and-check-verticality",
+      "unlocks": "physics.infer-inductance-in-henries-from-current-change-rate-and-self-induced-emf",
+      "reason": "计算电流图线的斜率时保持两次相减顺序一致，才能用电流变化率的大小求电感。",
+      "strength": "helpful"
     }
   ],
   "questions": [
