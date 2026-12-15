@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 31,219 个知识点和发展目标，以及 154,215 道诊断题。48,032 条关系包含 37,042 条学科内关系和 10,990 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 15,146 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 9,421 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,602 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 31,425 个知识点和发展目标，以及 154,715 道诊断题。48,432 条关系包含 37,248 条学科内关系和 11,184 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 15,352 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 9,628 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,602 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、化学、地理增加 250 个选练入口。英语从旅行见闻里找出 sweet 的两层意思。数学把六个小正方形折起来，看看哪些面会重叠。化学借助图例和连线，区分独立分子与晶体结构。地理对照雪期和最大雪深，看看哪里积雪久、哪里积雪厚。新增 206 个知识点、500 道诊断题和 400 条图谱关系，其中 194 条跨学科。 [外研版英语七年级下册](content/textbooks/english-junior-fltrp-grade7-lower-page-practice.md) · [人教版数学三年级上册](content/textbooks/math-pep-three-upper-chapter-review.md) · [人教版化学选择性必修第二册](content/textbooks/chemistry-pep-structure-page-guide.md) · [人教版地理八年级下册](content/textbooks/geography-junior-pep-eight-lower-continuous-reading.md)
 
 英语、数学、语文、物理增加 230 个选练入口。英语把上学路线分成几段，找出过湖时用的交通方式。数学摆出排队的位置，看看两人之间到底隔了几人。语文读小松鼠的故事，分清亲眼所见和自己的猜想。物理先选定研究对象和正方向，再判断动量怎样变化。新增 168 个知识点、460 道诊断题和 330 条图谱关系，其中 162 条跨学科。 [五四学制外研版英语七年级下册](content/textbooks/english-junior-fltrp-wusi-grade7-lower-page-practice.md) · [人教版数学一年级上册](content/textbooks/math-pep-one-upper-chapter-review.md) · [统编语文一年级上册](content/textbooks/chinese-primary-pep-one-upper-continuous-reading.md) · [人教版物理选择性必修第一册](content/textbooks/physics-pep-elective-one-page-guide.md)
 
