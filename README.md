@@ -4,9 +4,13 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-## R378 跨科图谱预览
+## R379 跨科图谱预览
 
-[223 道小学数学与语文跨科练习](content/textbooks/cross-subject-practice-r378.md)从一至三年级数学和一至五年级语文出发。九科在库的 25,738 个知识点中，缺少通往另一门主科路径的点从 739 个降到 497 个，其中数学 298 个，语文 199 个。这个统计不包含尚未入库的内容。
+[497 道数学与语文跨科练习](content/textbooks/cross-subject-practice-r379.md)补上了上批列出的路径缺口。已收录的 25,738 个九科知识点都有同科联系，也都能沿同一方向直接或经同科知识点连接到另一门主科。这个结果不代表所有教材已收录，也不保证每个点都直接跨科。
+
+从仓库根目录运行 `python tests/export_graph.py knowhow.zip`，可导出 GraphML、九科路径索引与配套题号。
+
+R378 · [223 道小学数学与语文跨科练习](content/textbooks/cross-subject-practice-r378.md)
 
 R377 · [254 道跨科练习与解答](content/textbooks/cross-subject-practice-r377.md)
 
@@ -16,7 +20,7 @@ R375 · [170 道语文跨科练习及解答](content/textbooks/cross-subject-pra
 
 R374 · [115 道生物跨科练习及解答](content/textbooks/cross-subject-practice-r374.md)
 
-[图谱核验与主线交接](handoff/windows/R378.md)
+[图谱核验与主线交接](handoff/windows/R379.md)
 
 R373 · [105 道英语和化学跨科练习及解答](content/textbooks/cross-subject-practice-r373.md)
 
@@ -28,11 +32,11 @@ R370 · [19 道跨学科练习和参考答案](content/textbooks/cross-subject-p
 
 [英语跨科任务 · 给班级纪念册做编辑](content/textbooks/english-civics-yearbook-r369.md) · [六年级英语补练索引](content/textbooks/english-alternate-practice-r369.md)
 
-按已保存的平台九科目录核对，989 个资源编号中有 315 个能直接匹配到原页题组。同书可能有多个编号，匹配到题组也可能仅覆盖部分章节。九科已登记 25,738 个点均有同科联系，21,536 个点另有直接跨科联系。
+按已保存的平台九科目录核对，989 个资源编号中有 315 个能直接匹配到原页题组。同书可能有多个编号，匹配到题组也可能仅覆盖部分章节。九科已登记 25,738 个点均有同科联系，21,558 个点另有直接跨科联系。
 
 [跨学科迁移练习](content/textbooks/cross-subject-practice-r368.md) · 8 组试教题单列。
 
-本分支汇总 R348 至 R378 的教材与图谱改动。当前有 41,811 个知识点和发展目标、180,147 道诊断题、70,725 条关系，其中 23,091 条跨科。R369 增加英语六下、物理八上、生物七下和五四学制道德与法治六下共 433 个选练入口。
+本分支汇总 R348 至 R379 的教材与图谱改动。当前有 41,811 个知识点和发展目标、180,147 道诊断题、71,222 条关系，其中 23,588 条跨科。R369 增加英语六下、物理八上、生物七下和五四学制道德与法治六下共 433 个选练入口。
 
 [88 份分册导读与验收范围](handoff/windows/R369.md) · [已验收主线 R351](https://github.com/MkaliezZ/Knowhow/tree/33f5f4d78fa70b6a4d3bf493d3000ec04513c00f)
 
