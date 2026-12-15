@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 30,927 个知识点和发展目标，以及 153,389 道诊断题。47,461 条关系包含 36,750 条学科内关系和 10,711 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 14,854 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 9,118 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,582 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 31,051 个知识点和发展目标，以及 153,755 道诊断题。47,702 条关系包含 36,874 条学科内关系和 10,828 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 14,978 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 9,243 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,602 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、生物、历史增加 183 个选练入口。英语从插画说明中辨认作者使用的材料，再说明这些物件在画中扮演什么角色。数学画出四块小方砖，解释边长加倍后铺满同一房间需要多少块大砖。生物学比较保护区的照片记录和个体记录，说明为什么拍到的照片数与动物只数可能不同。历史从学校、城市和日常生活的记录中寻找工业化改变社会的证据。新增 124 个知识点、366 道诊断题和 241 条图谱关系，其中 117 条跨学科。 [五四学制外研版英语八年级上册](content/textbooks/english-junior-fltrp-wusi-grade8-upper-page-practice.md) · [人教版数学六年级下册](content/textbooks/math-pep-six-lower-chapter-review.md) · [人教版高中生物学选择性必修第二册](content/textbooks/biology-pep-ecology-page-guide.md) · [统编历史九年级下册](content/textbooks/history-junior-pep-nine-lower-continuous-reading.md)
 
 英语、数学、地理、道德与法治增加 332 个选练入口。英语根据开学准备图描述人物正在做什么，区分画面信息和个人猜测。数学把船相对水的速度分解成两个方向，求出直达正对岸需要的时间。地理按要回答的问题选地图，分清疆域、人口与民族分布图各自能提供的信息。道德与法治从日常活动出发，说明为什么不同的文化场所能满足不同的需要。新增 214 个知识点、664 道诊断题和 424 条图谱关系，其中 210 条跨学科。 [外研版英语七年级上册](content/textbooks/english-junior-fltrp-grade7-upper-page-practice.md) · [人教A版高中数学必修第二册](content/textbooks/math-pepa-high-required-two-chapter-review.md) · [人教版地理八年级上册](content/textbooks/geography-pep-eight-upper-page-guide.md) · [统编道德与法治三年级下册](content/textbooks/civics-primary-pep-three-lower-continuous-reading.md)
 

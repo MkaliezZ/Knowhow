@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 14,854 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 14,978 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、生物、历史增加 183 个选练入口。英语从插画说明中辨认作者使用的材料，再说明这些物件在画中扮演什么角色。数学画出四块小方砖，解释边长加倍后铺满同一房间需要多少块大砖。生物学比较保护区的照片记录和个体记录，说明为什么拍到的照片数与动物只数可能不同。历史从学校、城市和日常生活的记录中寻找工业化改变社会的证据。新增 124 个知识点、366 道诊断题和 241 条图谱关系，其中 117 条跨学科。 [五四学制外研版英语八年级上册](../../content/textbooks/english-junior-fltrp-wusi-grade8-upper-page-practice.md) · [人教版数学六年级下册](../../content/textbooks/math-pep-six-lower-chapter-review.md) · [人教版高中生物学选择性必修第二册](../../content/textbooks/biology-pep-ecology-page-guide.md) · [统编历史九年级下册](../../content/textbooks/history-junior-pep-nine-lower-continuous-reading.md)
 
 英语、数学、地理、道德与法治增加 332 个选练入口。英语根据开学准备图描述人物正在做什么，区分画面信息和个人猜测。数学把船相对水的速度分解成两个方向，求出直达正对岸需要的时间。地理按要回答的问题选地图，分清疆域、人口与民族分布图各自能提供的信息。道德与法治从日常活动出发，说明为什么不同的文化场所能满足不同的需要。新增 214 个知识点、664 道诊断题和 424 条图谱关系，其中 210 条跨学科。 [外研版英语七年级上册](../../content/textbooks/english-junior-fltrp-grade7-upper-page-practice.md) · [人教A版高中数学必修第二册](../../content/textbooks/math-pepa-high-required-two-chapter-review.md) · [人教版地理八年级上册](../../content/textbooks/geography-pep-eight-upper-page-guide.md) · [统编道德与法治三年级下册](../../content/textbooks/civics-primary-pep-three-lower-continuous-reading.md)
 
