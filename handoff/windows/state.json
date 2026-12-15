@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_school_life_speeches_electrostatics_and_structure",
+  "latest_verified_batch": "extend_hobbies_reading_diffusion_and_polymers",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -209275,8 +209275,1716 @@
       }
     }
   },
+  "extend_hobbies_reading_diffusion_and_polymers": {
+    "baseline_commit": "01867e03186be1b4e3b293d0c859015359fc70f8",
+    "previous": {
+      "topics": 34499,
+      "diagnostic_questions": 162543,
+      "links": 54319,
+      "cross_subject_links": 13997
+    },
+    "current": {
+      "topics": 34694,
+      "diagnostic_questions": 163041,
+      "links": 54701,
+      "cross_subject_links": 14184
+    },
+    "activities": 249,
+    "scope": "鲁教人教版五四学制英语八年级上册、统编高中语文选择性必修中册、人教版物理选择性必修第三册、鲁科版化学选择性必修3 有机化学基础。",
+    "priority_nine": {
+      "topics": 18621,
+      "paired": 18621,
+      "diagnostic_questions": 127668
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1841,
+      "diagnostic_questions": 8305
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 973,
+    "strict_book_gaps_after": 973,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 100,
+      "other_eight": 873
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "a0d8102a398045d17f7f6abdf7cae1bedc7ecb405d1f71262ee85c8d9a96340e",
+          "append": "05b3a1a922ef92428abcfa4848f010d0d6d484a1126226b398d384d2d868af4c",
+          "verified": "a52485d78b8f1027cc0fa30f68fd84631f0358357cd0ea36c74288237865f02e",
+          "activities": 37,
+          "new_questions": 74,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/11.jpg",
+            "printed_page": 2,
+            "file_page": 11,
+            "sha256": "dfdb7fe8de54a3156e4102cbc62d5ed483e2c09c4c09055b1ee60b78fdde2cdc"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/13.jpg",
+            "printed_page": 4,
+            "file_page": 13,
+            "sha256": "cf75f5014c021e562fafef262682199dabd5ba5f5b2a425b44efde68ff8b1462"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/16.jpg",
+            "printed_page": 7,
+            "file_page": 16,
+            "sha256": "6989531e8a2543c6be87cfc0f331fe40adae4148315c4e1b14faab4ae1710e2e"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/23.jpg",
+            "printed_page": 14,
+            "file_page": 23,
+            "sha256": "facfc9d52c50c6fc930f06749c32521b809e2adf350812a42b553f5306a07e0d"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/25.jpg",
+            "printed_page": 16,
+            "file_page": 25,
+            "sha256": "a1a9bb4dbc025c6ace938d995be24a9ab8f6a42dec06c8f1ae7e29d22bdcaa7a"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/26.jpg",
+            "printed_page": 17,
+            "file_page": 26,
+            "sha256": "8402b7ca4ae250d1123894474b99a5a80f97ed4a5c48ec7a6086b730d2419ab5"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/28.jpg",
+            "printed_page": 19,
+            "file_page": 28,
+            "sha256": "8325efda4f40e9c124a78764c475b2080fef5a349df96790ee75ae05ad64421e"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/35.jpg",
+            "printed_page": 26,
+            "file_page": 35,
+            "sha256": "40fb9b1b179048889491e54c050d0ca3f2f6687a0e1267e0a25f2a774d8314b2"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/37.jpg",
+            "printed_page": 28,
+            "file_page": 37,
+            "sha256": "2afb742637e876d7a9e03294634e189f1a578f4fec44e434e7733e6ba78705e6"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/40.jpg",
+            "printed_page": 31,
+            "file_page": 40,
+            "sha256": "71d918496ef75c82b57895e3df2bb88f07e05de2f05656ac497edfe06125ad28"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/47.jpg",
+            "printed_page": 38,
+            "file_page": 47,
+            "sha256": "d067818d0470dc5dc651961be1b342dfc3efd7d7b2346c80ce8113b6587d4cdd"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/49.jpg",
+            "printed_page": 40,
+            "file_page": 49,
+            "sha256": "b3177ac9a0ae994017c7b2c91c9e71656c64aeec0ec4bae4f4b87f50df7b663b"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/52.jpg",
+            "printed_page": 43,
+            "file_page": 52,
+            "sha256": "ba0eed8d8b916781121bf1700b4d3dd0d4ce51137387974211b8fa2c8ce64178"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/59.jpg",
+            "printed_page": 50,
+            "file_page": 59,
+            "sha256": "f57bb6c7d24fb36eb2b7f92c5f487893e4af3e27c8d21869cd3dc0345f84de18"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/61.jpg",
+            "printed_page": 52,
+            "file_page": 61,
+            "sha256": "5b472079c77e07d100fe9364789e7ef8c2fab483ba22081d693c8fab7540e92a"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/64.jpg",
+            "printed_page": 55,
+            "file_page": 64,
+            "sha256": "d57b168b8611dce67a719bd6ccf99b3927fa817efaf354ed876ac3a23a62da6a"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/71.jpg",
+            "printed_page": 62,
+            "file_page": 71,
+            "sha256": "2ca5c7b4e1607a72b281b0f3a1170c3765a5f7ff21ad23947b54e4c4777e9a3d"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/73.jpg",
+            "printed_page": 64,
+            "file_page": 73,
+            "sha256": "3d78c75f30af97944ac5c6c71613a28dfc2f179f41cb19b6965d1eed273a24f1"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/76.jpg",
+            "printed_page": 67,
+            "file_page": 76,
+            "sha256": "dc87ce8bbcc7c7ba06fa384422eb4abf45bfe8972674e2c6c9b1fd57ee91ce2a"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/79.jpg",
+            "printed_page": 70,
+            "file_page": 79,
+            "sha256": "efabb0c341ecbe48f8beaa7a8b7ca5f71a03528bb56aa3daf02e3054eaa9cd1f"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/94.jpg",
+            "printed_page": 85,
+            "file_page": 94,
+            "sha256": "1d08c3155bf12c45b473b6695d0506c45118ab715205cd08b41d77a7dd0e48c2"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/96.jpg",
+            "printed_page": 87,
+            "file_page": 96,
+            "sha256": "ba5bcb67b842b00c2c62fbe1e9ba87754105957bc1ead2bc23a96f98b38ba709"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/98.jpg",
+            "printed_page": 89,
+            "file_page": 98,
+            "sha256": "1405083ac22ddcad9005d051e6c7a786261b3a6995a0a896d72ccd08bbeeb953"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/99.jpg",
+            "printed_page": 90,
+            "file_page": 99,
+            "sha256": "394551e3fc1d7552433c7ea1e2c673d7d8b9111015fa8b8c8ead2d41ddd81a86"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/100.jpg",
+            "printed_page": 91,
+            "file_page": 100,
+            "sha256": "ce2d385892396b4367308d02f05fc531922c397756dbdb318346dbef4f20a416"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/101.jpg",
+            "printed_page": 92,
+            "file_page": 101,
+            "sha256": "c1adab023f563db03cd3b70a7aee5fca8623e7d2b70a0fa706740cdb222074c9"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/103.jpg",
+            "printed_page": 94,
+            "file_page": 103,
+            "sha256": "7c259e7d4a8b0177d62a6b4944932bd19c8cc1514c4927bda5fe47fb5ef2d27e"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/106.jpg",
+            "printed_page": 97,
+            "file_page": 106,
+            "sha256": "dc43673b0b6c83e6624ca0d0de1ba4103eecdd496b0bccea67e195cfe098004f"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/107.jpg",
+            "printed_page": 98,
+            "file_page": 107,
+            "sha256": "44f03ad3e88d4aefc6adfb85fa64902d255cd270e3c868a6fa0fb1ab3b17a076"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/108.jpg",
+            "printed_page": 99,
+            "file_page": 108,
+            "sha256": "359030073120f69b2875abbcd0d01ea1d4012a5a90add93f58f4da127465a5b2"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/109.jpg",
+            "printed_page": 100,
+            "file_page": 109,
+            "sha256": "e80ab5e14327ab13158588b40a346d1eaa4f2f7d1b0ca101d15bc40d425c6555"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/110.jpg",
+            "printed_page": 101,
+            "file_page": 110,
+            "sha256": "fad06c15e6ea0f4cfd7816dec47a88d6f82e6753ef2249e00f14db2d13c9cf3e"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/111.jpg",
+            "printed_page": 102,
+            "file_page": 111,
+            "sha256": "b4f822fa848b00b052ab30d23c5cfe252de70b49c712798fcdb52504b3b43204"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/112.jpg",
+            "printed_page": 103,
+            "file_page": 112,
+            "sha256": "4ab3663983daf52cb0351d5b69ff1dd53db187cd1e8884c9d36853e837d72603"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/113.jpg",
+            "printed_page": 104,
+            "file_page": 113,
+            "sha256": "0c9ca72258384eb30934dc3ea4ed497a010ba9b6ace5bd5aa9a2ba11791bde30"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/115.jpg",
+            "printed_page": 106,
+            "file_page": 115,
+            "sha256": "6187a5619c8d417f3d78a75d860eb8320e391360e3c10df53aaa47722e614a7d"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/68bbb81e-75e7-4fb4-a266-07607fc9a6a6.t/zh-CN/1786586891241/transcode/image/116.jpg",
+            "printed_page": 107,
+            "file_page": 116,
+            "sha256": "bf3771bf4ee44dd4cb35eb9c8f8b980f3356b53892f77fbe0697e319a124ef18"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "鲁教人教版初中英语（五四学制·新教材）",
+            "volume": "八年级上册",
+            "registered_topics": 127,
+            "observation_only": 0,
+            "with_page_reference": 127,
+            "with_page_anchored_practice": 127,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 72,
+        "cross_subject_links": 35
+      },
+      "chinese": {
+        "proof": {
+          "freeze": "0c053a933f653ec57690af91489ff12a2ec1c19cddd6ed3635bd9269a0d3e229",
+          "append": "c1b58937b573e91a8e4539a37991ff0fc9fb7ea8eb3e15f2087502a14c56fcc2",
+          "verified": "940ef6ba9f495ae48620d37a3c94fb0221e0fda38c85b6343ade540dfcc0730a",
+          "activities": 84,
+          "new_questions": 168,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/8.jpg",
+            "printed_page": 3,
+            "file_page": 8,
+            "sha256": "49f73befe6ab72e72323c0456a9db2ac0e9aa1e4c733504d530df8fcd2f02f9f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/9.jpg",
+            "printed_page": 4,
+            "file_page": 9,
+            "sha256": "f0fb49a66012f374c8b7420be2786ba7fba7b3689a89e5d09db36e76a42a4141"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/10.jpg",
+            "printed_page": 5,
+            "file_page": 10,
+            "sha256": "4fe75b06e7c1eee2a96fda34a091e65b150b981d8cc61b6a0cfad7467568f6d8"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/11.jpg",
+            "printed_page": 6,
+            "file_page": 11,
+            "sha256": "6acd9f0af4d285b596f4fdffd02a35135d55869d67ce7f05dd3707b2f34ed46e"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/13.jpg",
+            "printed_page": 8,
+            "file_page": 13,
+            "sha256": "155c5e064815a8a10718602b544088aa07e09f78be6ad5782b7244c02b7a90e3"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/14.jpg",
+            "printed_page": 9,
+            "file_page": 14,
+            "sha256": "7373afae6489c0c7dc2478f192759cdb5098f8ccfb1ed97eb4d70a4e368f28bc"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/15.jpg",
+            "printed_page": 10,
+            "file_page": 15,
+            "sha256": "6f27d65b5a378254308e8f58fe0007d5e65320739a12e32441c71a8f098fa368"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/16.jpg",
+            "printed_page": 11,
+            "file_page": 16,
+            "sha256": "b0239f08159e3f74e7a86222b33f96bc695b0be7d576918e9347094c058185af"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/17.jpg",
+            "printed_page": 12,
+            "file_page": 17,
+            "sha256": "a27cd4697a0b763f178c37f1058750182245fe07f0fc923562225803aff14a58"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/19.jpg",
+            "printed_page": 14,
+            "file_page": 19,
+            "sha256": "6e2781eafe56e970cef684f3a221c5a48bb1f6e2e3fc12c462029c0815455f80"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/21.jpg",
+            "printed_page": 16,
+            "file_page": 21,
+            "sha256": "c5243361a9a1b14834438ff12096efea5d0a6cbc41f190f33ede905a22c156bb"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/22.jpg",
+            "printed_page": 17,
+            "file_page": 22,
+            "sha256": "0327d29631f22140236f23bdd4481541aecfee12de692401e9994cc991339ff1"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/23.jpg",
+            "printed_page": 18,
+            "file_page": 23,
+            "sha256": "8f46a6112b0d6fc87856e142eec4f39f22b08cb0d28da985261deb18870610e5"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/24.jpg",
+            "printed_page": 19,
+            "file_page": 24,
+            "sha256": "7dc79aff11b5465544e7cc7512bb0ca928a86b4b05c60d53f13536e6994d68b7"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/25.jpg",
+            "printed_page": 20,
+            "file_page": 25,
+            "sha256": "cfa5ccc3766eb65be70d1148710661175f9419391bd014ca1f5187925cfde715"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/26.jpg",
+            "printed_page": 21,
+            "file_page": 26,
+            "sha256": "52a8aab92c6d185ac01256edc1baddd31b44db7abaf5e72790c2ef9c91f59af4"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/27.jpg",
+            "printed_page": 22,
+            "file_page": 27,
+            "sha256": "ec7e323151144723adb6090ef486f34a8a2e8a9c6ef22ddb1e2628e0eef1c4b1"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/29.jpg",
+            "printed_page": 24,
+            "file_page": 29,
+            "sha256": "0ea0e57fd27da0bcd8c30481c10bb4cd0ec8f1fc4ca5904f67eadc15b795e4a7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/30.jpg",
+            "printed_page": 25,
+            "file_page": 30,
+            "sha256": "87b87f591d04aadca9042deda595c757be5b9c0d0b96d3233e27e31414188ad5"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/31.jpg",
+            "printed_page": 26,
+            "file_page": 31,
+            "sha256": "d65737de57e20e455b44f223ef8379d8690f2c96245d74f820c3aaefd2751abd"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/33.jpg",
+            "printed_page": 28,
+            "file_page": 33,
+            "sha256": "1b476cd043c20b9450d36459953bdbe30530b42b8a70d533201bb17717d86882"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/35.jpg",
+            "printed_page": 30,
+            "file_page": 35,
+            "sha256": "b316063c1cb53f9a6b8307f9f642e2c0b557e19d5147c56d644164d59d8be269"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/36.jpg",
+            "printed_page": 31,
+            "file_page": 36,
+            "sha256": "2b8cb5201bd943b7c5c1fad6f6ed8d847fce9e17aed170326bdae6b04507de0d"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/37.jpg",
+            "printed_page": 32,
+            "file_page": 37,
+            "sha256": "ff21a0304c6aaf22418eaaae667b7b5dd1373cca44ee8067dd31f7afffa46e7a"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/38.jpg",
+            "printed_page": 33,
+            "file_page": 38,
+            "sha256": "16f6b4b8614e369420e54fddf63bef48c2b12cc0d35acc6f8e5974f21c40a267"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/39.jpg",
+            "printed_page": 34,
+            "file_page": 39,
+            "sha256": "7bdb72b2f27b2ff6bd16477f27b454ed3add37ca5d811a60192f9ab8a08b98f2"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/44.jpg",
+            "printed_page": 39,
+            "file_page": 44,
+            "sha256": "5545def1b5faa10509af94a82109ebd027dc544a1c03c4260822beb5a3fbaaba"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/45.jpg",
+            "printed_page": 40,
+            "file_page": 45,
+            "sha256": "4b583002be064c9e289c472dd7cacaa2a9ad6640b10d06cb4121549af77e3ef6"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/46.jpg",
+            "printed_page": 41,
+            "file_page": 46,
+            "sha256": "438449506db4c2fdb500345e9bf0de6515d7bb47e035cad2dea3aaa8ac1a02fd"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/47.jpg",
+            "printed_page": 42,
+            "file_page": 47,
+            "sha256": "29141b225a940b5559ad707f4dd673b4f8abe17b88c662fb64bef0595ee7ddb9"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/49.jpg",
+            "printed_page": 44,
+            "file_page": 49,
+            "sha256": "ab3113f8660b991fa865973fae4c5636b4e1643804fca5d62b00fe255a982649"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/50.jpg",
+            "printed_page": 45,
+            "file_page": 50,
+            "sha256": "24e8cfdf6a8e3de7a8455ea6d354057a3225c825a775bd10177f023c8b534c8c"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/51.jpg",
+            "printed_page": 46,
+            "file_page": 51,
+            "sha256": "93f2cebffcc41fb8547c9a7ad9f9baee2caf6d6b655c2359c063f55253aa0334"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/52.jpg",
+            "printed_page": 47,
+            "file_page": 52,
+            "sha256": "e64c21f9422803d915ac18a673c453cb3db56a128174fd969d13d9e76e465161"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/53.jpg",
+            "printed_page": 48,
+            "file_page": 53,
+            "sha256": "1ef834a27944f230f4817587fc9ac372ea1663b457060cd440df7979753ce766"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/54.jpg",
+            "printed_page": 49,
+            "file_page": 54,
+            "sha256": "cdfd08286034160a561826af5d2e38c3c429fb3455289a8fc83e10384d67614b"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/55.jpg",
+            "printed_page": 50,
+            "file_page": 55,
+            "sha256": "1e5110e5183c930e44bde0b805141b277177fcda32cc736b3e3fe67c77ea2c25"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/58.jpg",
+            "printed_page": 53,
+            "file_page": 58,
+            "sha256": "2c029a7c5c31d4f8a0465f612916b05f48bf64745b83da661239334225036d6f"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/59.jpg",
+            "printed_page": 54,
+            "file_page": 59,
+            "sha256": "d4c48c65bb520eb4d5b411d70c562ce59571ed01f49aa1459313a96c381f6f66"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/60.jpg",
+            "printed_page": 55,
+            "file_page": 60,
+            "sha256": "aa8a04e66bfda0572a770eee08c76dea3ee47bfbf39ba8a601de606dc0176960"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/61.jpg",
+            "printed_page": 56,
+            "file_page": 61,
+            "sha256": "ad1ad2cb2d6a2282fe9dabc6f893eac5ef59ea7ed09ea6c2d84f8cba5442d373"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/62.jpg",
+            "printed_page": 57,
+            "file_page": 62,
+            "sha256": "56723bd0c3e63e0fb726ee1e8674fe5d258ef5ce14ad7f08f32db0550f03876d"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/63.jpg",
+            "printed_page": 58,
+            "file_page": 63,
+            "sha256": "ea91a00151a71cb7b99a39532491ddf70d2a06af57583b3f4d57df6ba3723dab"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/64.jpg",
+            "printed_page": 59,
+            "file_page": 64,
+            "sha256": "cde4eccdb843b715c8df919e2054fa1cab411ca3be90896a6d82d1c1e3435a3e"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/65.jpg",
+            "printed_page": 60,
+            "file_page": 65,
+            "sha256": "75ea053b45c59972fde38929f339f2e78718f29935ac09985fea537151fa8e34"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/67.jpg",
+            "printed_page": 62,
+            "file_page": 67,
+            "sha256": "61aa8a4a5692b58b2a09fb1dbed4cf81d02496821dbe956e306e145cd4865820"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/68.jpg",
+            "printed_page": 63,
+            "file_page": 68,
+            "sha256": "55fe18bf27d9c439285e8aae9c9cdfcd1152cccb2c9cde94fca38b946cd68830"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/69.jpg",
+            "printed_page": 64,
+            "file_page": 69,
+            "sha256": "d802d60766b04208c0b0e765c2d3562e8adc72939f26b568048c925143fbad2b"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/70.jpg",
+            "printed_page": 65,
+            "file_page": 70,
+            "sha256": "883482ca79dc1018bf3763948de88d73f2473b50d5c32183ead854beda65d798"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/72.jpg",
+            "printed_page": 67,
+            "file_page": 72,
+            "sha256": "100d9eb5afdcba6869737bc2fc19140e720bc656a090dd81f9e724210d3f7805"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/73.jpg",
+            "printed_page": 68,
+            "file_page": 73,
+            "sha256": "a43b99d2f82939b03519191056de0df06d559a4d9cf1fe65a93c2dac47368adc"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/74.jpg",
+            "printed_page": 69,
+            "file_page": 74,
+            "sha256": "1aa1d194e4e9a225690a0b9d44599788ba962b450976c5306d260fca5e24ce14"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/75.jpg",
+            "printed_page": 70,
+            "file_page": 75,
+            "sha256": "9914df6b160136b9c5d091ac5b0fac5aa5218ff45a939d2593c47f918617965d"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/77.jpg",
+            "printed_page": 72,
+            "file_page": 77,
+            "sha256": "863fc0653df2358a4a4107c163730fe6f468137436b47135740b0fdef364a39a"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/78.jpg",
+            "printed_page": 73,
+            "file_page": 78,
+            "sha256": "5da4e4bec8bd8b9bffe65241572355cee282683a1afff67e666c32d5efbb55b8"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/79.jpg",
+            "printed_page": 74,
+            "file_page": 79,
+            "sha256": "45775addc50e443ffa7702d73c8db7138eddd43efc7c82acf60d714deb1c8513"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/80.jpg",
+            "printed_page": 75,
+            "file_page": 80,
+            "sha256": "3c81b043fee4d3cd619fc41caa6231e60aaf219e687ee2bdacffb38f5d20ef07"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/81.jpg",
+            "printed_page": 76,
+            "file_page": 81,
+            "sha256": "16548ca4e028d814adba6ca6b802c1d55372de50cb975226291c7e5b422f9ce0"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/82.jpg",
+            "printed_page": 77,
+            "file_page": 82,
+            "sha256": "b4f0a1b00519ad5e15565193428da38edead448982fb2af025e813f643cb69f0"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/83.jpg",
+            "printed_page": 78,
+            "file_page": 83,
+            "sha256": "ac7d547162ab0b3f0a5a5ec82ca3f1a146f55531e16fbc409708796fd3ab48bc"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/84.jpg",
+            "printed_page": 79,
+            "file_page": 84,
+            "sha256": "97aa7dc380b5879d02f27f2e511f96c2352ef489395106d4999ae347e9c5d6f2"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/88.jpg",
+            "printed_page": 83,
+            "file_page": 88,
+            "sha256": "eaa88859abb4ed6fdf592195b969930e7216b8f693c13ea606663d978a3f8d6f"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/89.jpg",
+            "printed_page": 84,
+            "file_page": 89,
+            "sha256": "bf534c23bd078f8e3c66726ffdc591299fac03e44ed50eba1c13462b70fc1ee7"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/95.jpg",
+            "printed_page": 90,
+            "file_page": 95,
+            "sha256": "dcd0d8ae9e9029fe18d6a27214cb6e3fc68c6c52a051d57ea577d8b9fdc80777"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/96.jpg",
+            "printed_page": 91,
+            "file_page": 96,
+            "sha256": "8c1c3a69bd1c73dd255cc8f898a7f5b5df0025738952879c2d0ddd56a5cd9fd3"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/103.jpg",
+            "printed_page": 98,
+            "file_page": 103,
+            "sha256": "39a99381d1d263a1933ded4b01cbeb77bbb6ca61076d4bd896036890644c8aee"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/108.jpg",
+            "printed_page": 103,
+            "file_page": 108,
+            "sha256": "a7979bf5a594da0b9483d7df53662b79648dfd57f9193a82f8edf068ef680d3a"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/109.jpg",
+            "printed_page": 104,
+            "file_page": 109,
+            "sha256": "8dfd27af634bf9b0cc98bed23d3151399bf62d6fa99dc53b7f24042221a2c061"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/110.jpg",
+            "printed_page": 105,
+            "file_page": 110,
+            "sha256": "f28e4b87a4011d018d04396d438e7b2bc972b53e509f110f571daaee37f11848"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/111.jpg",
+            "printed_page": 106,
+            "file_page": 111,
+            "sha256": "bf5b50bb94a962a97138c666ffcbf64d21b1ec888480c67327b28173a0ca4c51"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/112.jpg",
+            "printed_page": 107,
+            "file_page": 112,
+            "sha256": "2101cf8a883544c096b09d40ec9e5ed19bcef7251cfbeea140ec406c57f0169f"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/113.jpg",
+            "printed_page": 108,
+            "file_page": 113,
+            "sha256": "9293dbaef5d3d466fe70a7a73ea7c4c04af61ee874199dd438eab104669a1545"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/114.jpg",
+            "printed_page": 109,
+            "file_page": 114,
+            "sha256": "1e64943ef9187e8dca0743e7046939d66547b41df604cf2e63d077111ec1ddba"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/115.jpg",
+            "printed_page": 110,
+            "file_page": 115,
+            "sha256": "f7fffd5b5b25f09442d7b726a7f299c49e63351f03d9a896816f5366a0a8162f"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/116.jpg",
+            "printed_page": 111,
+            "file_page": 116,
+            "sha256": "f65868aba1af52bbecebd93fede2bb54129284281df9d6c4bb66b3c0896a1bce"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/117.jpg",
+            "printed_page": 112,
+            "file_page": 117,
+            "sha256": "c4e9b4e59a690cd1f193ba8aa09c5c72ed6c440b00e61f5186263c8a9a34e07f"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/118.jpg",
+            "printed_page": 113,
+            "file_page": 118,
+            "sha256": "9e37dfdc60a1d85eb801c38f4c75161e573ec07d30266de154d6c3ffda3b773f"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/119.jpg",
+            "printed_page": 114,
+            "file_page": 119,
+            "sha256": "415281e388eeb9a35052bb83431124bee409c0634445258ff78800f36fa76cfd"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/120.jpg",
+            "printed_page": 115,
+            "file_page": 120,
+            "sha256": "ff71ab72c1d4b23650208e2d7ac0434adfd091ff900aa8d7c0d3fa1c3a07fade"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/121.jpg",
+            "printed_page": 116,
+            "file_page": 121,
+            "sha256": "f858d9be444f173cf7a2d10b1e2520f90baebc56414352238c6efa4fc4ffc840"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/124.jpg",
+            "printed_page": 119,
+            "file_page": 124,
+            "sha256": "883ea6a14a5738e9e1062dc04c079e6711822ea4651b6a04a4fa5e6c7eeb9f15"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/125.jpg",
+            "printed_page": 120,
+            "file_page": 125,
+            "sha256": "f7bc14331dd6f5471a2672bdd9ad02438314de79646e3a4b6bf905d10e931902"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/126.jpg",
+            "printed_page": 121,
+            "file_page": 126,
+            "sha256": "2a43067850dcd671550b1b26ceeb3d13582fb641b3b00e722ade2ef7d686b6b2"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/da694670-f25b-46a0-9c3f-a31f5a2f131a.t/zh-CN/1787023163753/transcode/image/132.jpg",
+            "printed_page": 127,
+            "file_page": 132,
+            "sha256": "6d8693cdcfa3f02f575ff2ae5ec8366a5ebc9a77c548d066f784e841d975b967"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "语文",
+            "edition": "统编高中语文（2019年审定）",
+            "volume": "选择性必修中册",
+            "registered_topics": 134,
+            "observation_only": 0,
+            "with_page_reference": 134,
+            "with_page_anchored_practice": 134,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 164,
+        "cross_subject_links": 80
+      },
+      "physics": {
+        "proof": {
+          "freeze": "bf3312d7d9c6f126172d4253f522701a9f4078b4c5704f81a554a40c8cac0a25",
+          "append": "854739bb63bb1ed9c8415f770a98538e20f73ad76678ffc705fbeadeed932ceb",
+          "verified": "5344ee9c96248f59f6498128eefb5964715952cad0df5e2ce5e59922d9c7b775",
+          "activities": 53,
+          "new_questions": 106,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/6.jpg",
+            "printed_page": 1,
+            "file_page": 6,
+            "sha256": "75eda482c330686e6544bfe05173d1a409bb374007d9304db32e501e88ab08c9"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/7.jpg",
+            "printed_page": 2,
+            "file_page": 7,
+            "sha256": "85766f3dd3c0037e25019203bec072e09fac704f282d2883aa8f9df08f768280"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/12.jpg",
+            "printed_page": 7,
+            "file_page": 12,
+            "sha256": "860b7eaaaf546916fad0a88c727a68ddc4a944f9c9aaff7a80512aa344f3908e"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/13.jpg",
+            "printed_page": 8,
+            "file_page": 13,
+            "sha256": "96e783ce8a4b6db0509dac89918d9dce0f9890fae20e52215da9550d951c95c5"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/17.jpg",
+            "printed_page": 12,
+            "file_page": 17,
+            "sha256": "0722d87bccc1e83380e54d514457a3fad82e44d902db90fa97e2c3ac4081dcdd"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/22.jpg",
+            "printed_page": 17,
+            "file_page": 22,
+            "sha256": "7e6e99a4c63da8e2d6d776ae9ea3d2269edebde77bd503f2d7321f90c2d516c5"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/23.jpg",
+            "printed_page": 18,
+            "file_page": 23,
+            "sha256": "7ff0dc42ec74f52911f48d09b0ad2d2b5e3247836852fec21c44dae31a9ba27f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/27.jpg",
+            "printed_page": 22,
+            "file_page": 27,
+            "sha256": "3a875c9bec2b5d3bb35ed3a0035f11324631d8616b330ab84beca0d1f922fcc7"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/28.jpg",
+            "printed_page": 23,
+            "file_page": 28,
+            "sha256": "ea3a30e03f0bf05dd648b01749e75a8b1849e7821eb4fce6c5f150cb263bcf1b"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/30.jpg",
+            "printed_page": 25,
+            "file_page": 30,
+            "sha256": "bcf3dc3dae0cced7d1e03c6a89445decb33802a0daa9389d462f9ad93ae236cc"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/32.jpg",
+            "printed_page": 27,
+            "file_page": 32,
+            "sha256": "d2c32294559d2de354141c61e1010a2a91834e4a988570a0eb43e7d5551359e1"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/33.jpg",
+            "printed_page": 28,
+            "file_page": 33,
+            "sha256": "d24ff624033eb9bbdf58875ea604349753c9ee4e9268dc7597e3e151b4ac2ff0"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/35.jpg",
+            "printed_page": 30,
+            "file_page": 35,
+            "sha256": "ef293deb14d613ca03e50ea551d51de371165aefb0bbb47054bdefe56dc7c3b4"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/36.jpg",
+            "printed_page": 31,
+            "file_page": 36,
+            "sha256": "77205b883f9776fd430464590295571cead0f0b7c532f34657de6007507a6693"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/41.jpg",
+            "printed_page": 36,
+            "file_page": 41,
+            "sha256": "18d8d44d1d73230202ba87c710a3d522052f8ce06d4c63eb2a0427dc2ebb79cd"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/44.jpg",
+            "printed_page": 39,
+            "file_page": 44,
+            "sha256": "fa6fc0bf73e8006b7ae7bb499bb5a5bc8cfe04b329c8dea98b1fdddee8abcb25"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/46.jpg",
+            "printed_page": 41,
+            "file_page": 46,
+            "sha256": "e9bdcd6c5a2d0cb81f4d18192fe943ff547d6a6b2d4729c55f8e50ebf48d6a1f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/48.jpg",
+            "printed_page": 43,
+            "file_page": 48,
+            "sha256": "1190ff08a58319e107eb88bded07ca9470253c7d1628669be94d5a2213f07d92"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/49.jpg",
+            "printed_page": 44,
+            "file_page": 49,
+            "sha256": "f4e40597302a570de5ecbc189d2cc95d4bedd09b9bf8ae157cb291da6491136c"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/50.jpg",
+            "printed_page": 45,
+            "file_page": 50,
+            "sha256": "2bbc3c2a52826b8aa8c2f682b3b906453cd595625ed70d747ff25ec6e742a4aa"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/51.jpg",
+            "printed_page": 46,
+            "file_page": 51,
+            "sha256": "d23d84bb39bd1fe1d5b31d573cf054f59d7ad9ee1f85d54729db43bc7eb0a57d"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/53.jpg",
+            "printed_page": 48,
+            "file_page": 53,
+            "sha256": "528159809df832d6cc7f39c1664ef3273320ecbef520ad3201014757a2d2dc66"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/57.jpg",
+            "printed_page": 52,
+            "file_page": 57,
+            "sha256": "8b73eece4ef549a8ba2acbee15b711284a62b026a83409e42041915574df256b"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/58.jpg",
+            "printed_page": 53,
+            "file_page": 58,
+            "sha256": "ff17e7422f95b650bd32cd0a39d46b719e11542bf7e8587e653a097f11eb45e0"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/59.jpg",
+            "printed_page": 54,
+            "file_page": 59,
+            "sha256": "fa7ecb143bf2947f911dc5d023b360e9e2f8beb6115d3cb7ac6e398b37f59dd0"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/60.jpg",
+            "printed_page": 55,
+            "file_page": 60,
+            "sha256": "25e4c81f69f5a835f2beb0c0c5ad69c3b7d29970cc64f10f552fcad55fc6363c"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/61.jpg",
+            "printed_page": 56,
+            "file_page": 61,
+            "sha256": "a332090c0e6da70131bcbf108e65ce724677083d0b498a6d560dbcc490b61777"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/62.jpg",
+            "printed_page": 57,
+            "file_page": 62,
+            "sha256": "f27bf37c0df507b627da2f6dae0514c4da583819fe1d79ca186a13bc89428726"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/66.jpg",
+            "printed_page": 61,
+            "file_page": 66,
+            "sha256": "2380f2a9c6d1cb31c23b99a5818f4f43471148a64720b733b02d655e18172adf"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/70.jpg",
+            "printed_page": 65,
+            "file_page": 70,
+            "sha256": "ee7874e691cc5daaf60ff798b35e26721e1eb3edd50a13acb1a1ecf9bb9ea7b0"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/71.jpg",
+            "printed_page": 66,
+            "file_page": 71,
+            "sha256": "f6637275b8a8c364f6b1f4823c1406e8777ba58e9f7894c83fe426afb525ff15"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/73.jpg",
+            "printed_page": 68,
+            "file_page": 73,
+            "sha256": "0099a3426d76ba529e36d4bf64071152fcc274783865586d61bb6c9b0fe4bbbd"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/75.jpg",
+            "printed_page": 70,
+            "file_page": 75,
+            "sha256": "0f441e66f9b971af2c0f78d4e1734b6ae6229562ce306bd1689abc0d7b90410a"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/91.jpg",
+            "printed_page": 86,
+            "file_page": 91,
+            "sha256": "7297d34547e68c7a4811d672f26e3ae45c8a1be5e3738a6b58890eb10f8894b2"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/95.jpg",
+            "printed_page": 90,
+            "file_page": 95,
+            "sha256": "5f0b69897a62a2c5dfa6a4bc72ca92ae29710d2d2c6f81d57ebd5f9130bbce63"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/99.jpg",
+            "printed_page": 94,
+            "file_page": 99,
+            "sha256": "cdced7da3c1cf7fa315db97ce4610cfa01f144f6dea5a2adb12243a1f3ac7f3e"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/102.jpg",
+            "printed_page": 97,
+            "file_page": 102,
+            "sha256": "d292b664c267a6b848ebc1c04cb7bd1546922ada00f0b5a06ec93e551d136d58"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/103.jpg",
+            "printed_page": 98,
+            "file_page": 103,
+            "sha256": "31d5d81dbb8c53ae16be26384e40fde588d2e1094a1ecef21b110644a5891d95"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/104.jpg",
+            "printed_page": 99,
+            "file_page": 104,
+            "sha256": "8ab555fc215a1c2f9c2b3a0ce517ceaa1c7f59d141d917e961a956ba9ae0f676"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/105.jpg",
+            "printed_page": 100,
+            "file_page": 105,
+            "sha256": "cf4d4ba0c396c03281ad45360dcebdc365261853fc4120591022c98fec75e7bf"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/107.jpg",
+            "printed_page": 102,
+            "file_page": 107,
+            "sha256": "afe2dc251612d8e49fc2830f23822dad30d8e8e412e53dbcf3889e338714ba91"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/108.jpg",
+            "printed_page": 103,
+            "file_page": 108,
+            "sha256": "0fef7bd7020d40577970a837a1078aa9d656a2ebf7a3f0b688ce80553847bd22"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/111.jpg",
+            "printed_page": 106,
+            "file_page": 111,
+            "sha256": "c89767142cc7a720bd38089bac0389320485461c1386ee1d29b694e49c495ae7"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/112.jpg",
+            "printed_page": 107,
+            "file_page": 112,
+            "sha256": "92020d1ae78f3eb3ece5772cf24860a74ca3bab34bae83cc02eec2bb67712316"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/115.jpg",
+            "printed_page": 110,
+            "file_page": 115,
+            "sha256": "c85dc3f94937325467ccf60749c0c65283ae72cd5996695b1fa0be7b1847b207"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/119.jpg",
+            "printed_page": 114,
+            "file_page": 119,
+            "sha256": "881091dc554107de03ff517fb1890e8204a1970cb5e7e3f32a95eceae4090903"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/126.jpg",
+            "printed_page": 121,
+            "file_page": 126,
+            "sha256": "c23c5898dddd830256428aa6b3e819dd7e24b2a3ce12621d4b2a5abe26276e80"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/129.jpg",
+            "printed_page": 124,
+            "file_page": 129,
+            "sha256": "a50d64064dc2365d38895543fa3fe8c524a99e56e5043a2d876fd5caa924a975"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/130.jpg",
+            "printed_page": 125,
+            "file_page": 130,
+            "sha256": "5b9420eed0f2a4ee8d8f63854f10480db03ebc8dfb116e52101fbf7f35294eeb"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/131.jpg",
+            "printed_page": 126,
+            "file_page": 131,
+            "sha256": "5f7d2f35a6e56e6a929be5dfe11045f0f164b5cf65ec9a440e0255e0814bc085"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/136.jpg",
+            "printed_page": 131,
+            "file_page": 136,
+            "sha256": "3999243d78928b58c1166488074424b4f534ebf89bbf50432f62aa200766d924"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/139.jpg",
+            "printed_page": 134,
+            "file_page": 139,
+            "sha256": "9758f3bb02af13b205828b173a3dc3e9f64dd46069fad90e691316d6eb8086a9"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2109c25c-2e52-4da3-8ab3-18cbe632ec11.t/zh-CN/1787023186068/transcode/image/141.jpg",
+            "printed_page": 136,
+            "file_page": 141,
+            "sha256": "70501b6b84118f8c7aee676df20731f4eb1c94efe68d7dd0d866d748d5d75c2a"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "物理",
+            "edition": "人教版（2017课标）",
+            "volume": "选择性必修第三册",
+            "registered_topics": 139,
+            "observation_only": 0,
+            "with_page_reference": 139,
+            "with_page_anchored_practice": 139,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 72,
+        "cross_subject_links": 36
+      },
+      "chemistry": {
+        "proof": {
+          "freeze": "5f1eabdba1dd98e05cc85a5d8315d3c0fad05def0ce480e3d0c01a8a88806002",
+          "append": "670d42058d719fbed12df30fb66b0c5754f77384832b78a9273a9925c93be1ec",
+          "verified": "309a3e0aae5aad52911a9c52ee26994434a0c236be4360ada4820fbe3efb9095",
+          "activities": 75,
+          "new_questions": 150,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/8.jpg",
+            "printed_page": 1,
+            "file_page": 8,
+            "sha256": "24bae1bc5f09d844f272e1d4e548b55d44fe36361cb9d6163842d468c2314be3"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/11.jpg",
+            "printed_page": 4,
+            "file_page": 11,
+            "sha256": "7e898baf3878e659d159aa56aaf664cfbe5f8d590cf5fa82f377b62f53db4ddb"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/34.jpg",
+            "printed_page": 27,
+            "file_page": 34,
+            "sha256": "ee3c37543dad41789025a22ac937861de23c6bcf64603ad388f43de59b031c78"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/36.jpg",
+            "printed_page": 29,
+            "file_page": 36,
+            "sha256": "b7da4768494bb71328c6b42162c52e4dd01e188884485fbb14c55ff071f9b0f0"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/37.jpg",
+            "printed_page": 30,
+            "file_page": 37,
+            "sha256": "27231009c3f39e9280a9018aa3f71298953ff494d6c4242a1eb7b688d69d3fe4"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/38.jpg",
+            "printed_page": 31,
+            "file_page": 38,
+            "sha256": "8e56112a872c73c7afdc1fa27c19a969a098089710a316f88175f37f1b4724b7"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/42.jpg",
+            "printed_page": 35,
+            "file_page": 42,
+            "sha256": "d0a3f6e4ef6c0445dcbfcb18a693637a1133d4c5fdd4d3b98e1d1be4a9fc72af"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/53.jpg",
+            "printed_page": 46,
+            "file_page": 53,
+            "sha256": "4685f50d01f036ec417c1d1bb931ec877c53572300f3e7e02b1aed247f89f535"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/54.jpg",
+            "printed_page": 47,
+            "file_page": 54,
+            "sha256": "a165bcf89656a569d1ed4296043ba7ad5731886484cd37d3868775bd95c700c2"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/62.jpg",
+            "printed_page": 55,
+            "file_page": 62,
+            "sha256": "9dd226f6b1f5cdfea21c8fe6826d879325dc0323a731f5b09ca7058a449a2734"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/63.jpg",
+            "printed_page": 56,
+            "file_page": 63,
+            "sha256": "6f41006cc9ccb6d967114f8c3bb2c8bd22512e421b9916c00ed0c3ccc6ff1319"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/64.jpg",
+            "printed_page": 57,
+            "file_page": 64,
+            "sha256": "06de6f0fe5e77e0438af31fe7e860f6755c9b0d4e63c50cc09294e5a3704e092"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/70.jpg",
+            "printed_page": 63,
+            "file_page": 70,
+            "sha256": "3a4b45f5532cb171e0f6759bd7a1e942dbbbac3273527d59fea53aab1249e310"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/75.jpg",
+            "printed_page": 68,
+            "file_page": 75,
+            "sha256": "17c6a7547f99f4d85d60d6bf9519b507153f559ed20d49d3dad3509aba536dbc"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/77.jpg",
+            "printed_page": 70,
+            "file_page": 77,
+            "sha256": "4c301634da17fc196c2779f5e4408e4f88374eb1f5871c712510a7db76e12021"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/82.jpg",
+            "printed_page": 75,
+            "file_page": 82,
+            "sha256": "3874461e68f32f5eb9e6877c830d6e86acabdd0d6202d870279542266eb7f707"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/84.jpg",
+            "printed_page": 77,
+            "file_page": 84,
+            "sha256": "afec88a4ae0ffbb8259c5f15a2c6651c890e89895e5e6fc015cd01542b6361c7"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/86.jpg",
+            "printed_page": 79,
+            "file_page": 86,
+            "sha256": "cde3de68b84aeb87bf854926f0ffcbe1218eb5ac53106969dee3f8c4e545938a"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/94.jpg",
+            "printed_page": 87,
+            "file_page": 94,
+            "sha256": "fffe5894fc0f14c183b3c2dabfb835fe9a58dbd183fcae5d34990d44c1fea91a"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/102.jpg",
+            "printed_page": 95,
+            "file_page": 102,
+            "sha256": "e8a1939ecd3845dba5afe10f73c3bd0889841fdbfba6e4283310d2549f3913e2"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/103.jpg",
+            "printed_page": 96,
+            "file_page": 103,
+            "sha256": "7ecbe92a7f57f35eefd8c18ab0048953a2dcde7c685fd7710874bc2ea0bb22e1"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/108.jpg",
+            "printed_page": 101,
+            "file_page": 108,
+            "sha256": "8b026e12bf9c4dd48702ba74a901a4a4406c33997703ceacc7bde5050b8128bf"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/110.jpg",
+            "printed_page": 103,
+            "file_page": 110,
+            "sha256": "a9def0c81bd974808afdb33707543a9ad8cb93b948dbea425589778876ba050e"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/118.jpg",
+            "printed_page": 111,
+            "file_page": 118,
+            "sha256": "073db1f7e9b8dd3158b4f4f4a89f217df051558ecc4b72719c48990e07b59340"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/120.jpg",
+            "printed_page": 113,
+            "file_page": 120,
+            "sha256": "b50e661cfa7d382172d9b2dfd5f5d9b771e05c864e295635b424aa70d2f0cb19"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/121.jpg",
+            "printed_page": 114,
+            "file_page": 121,
+            "sha256": "e20bce035732f730858f1b88952f5b5d0a7a06ea4cdb3867f59aece979ee64eb"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/122.jpg",
+            "printed_page": 115,
+            "file_page": 122,
+            "sha256": "5a024ad2030f9dc6f950bc6c433b011b8e2c1871df98674490a603264b59692c"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/123.jpg",
+            "printed_page": 116,
+            "file_page": 123,
+            "sha256": "ce9f67059af87173e97aba6963e7bdde234bdf61f6763dabdb073a1529f92159"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/124.jpg",
+            "printed_page": 117,
+            "file_page": 124,
+            "sha256": "c9c4befdaa402c5c7b49731421bcb1eaf60397298f1a44f94c6ff87f8e4ccad9"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/125.jpg",
+            "printed_page": 118,
+            "file_page": 125,
+            "sha256": "dfe7c4622b02b2ad186a916c14908139b69e4909fcecbe786250d9c68b82ed7f"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/126.jpg",
+            "printed_page": 119,
+            "file_page": 126,
+            "sha256": "4b00bee8ef9cd1d200d533402115c0b33adfa13e157eaa3900011787f3ddb129"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/127.jpg",
+            "printed_page": 120,
+            "file_page": 127,
+            "sha256": "df335d77211e99693051667c8c9c480423b4b1813a4d9fd46f948f31428bf8e8"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/128.jpg",
+            "printed_page": 121,
+            "file_page": 128,
+            "sha256": "d93d3aca349c5342d4ccba26c279904fa19335e65342d332b3a0060b4a97b97e"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/129.jpg",
+            "printed_page": 122,
+            "file_page": 129,
+            "sha256": "c35153b6fb2d7474aced35698e8f87ae3b9a47cb7fab7315ece508dce3523dde"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/130.jpg",
+            "printed_page": 123,
+            "file_page": 130,
+            "sha256": "e610bc7f9eafd2f60279111c90ce9c90170266b8de21e2fff8c663af955b563b"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/131.jpg",
+            "printed_page": 124,
+            "file_page": 131,
+            "sha256": "bd2edd82acb47c8fe74618ccc42b5218db0175bd05d5a841137aede25cc94f56"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/132.jpg",
+            "printed_page": 125,
+            "file_page": 132,
+            "sha256": "bfdc8e034ed8b65135abc2a3db1a3a613c7ab92da48435f378d7ba89c1ca73ae"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/133.jpg",
+            "printed_page": 126,
+            "file_page": 133,
+            "sha256": "24c7bf70f7ace9c8be99b7e5f70c12f55edc352b33a2951ad8e95bb60dbfecaa"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/134.jpg",
+            "printed_page": 127,
+            "file_page": 134,
+            "sha256": "0a08b92774f545ad2d1e051c72498eef31d289236c1cf53657bec3f522ec47e2"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/135.jpg",
+            "printed_page": 128,
+            "file_page": 135,
+            "sha256": "c0e4704f8e3cbab0d1ba1b273e358ef0a1d46183181e0248d99fa815c0b4d3c4"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/136.jpg",
+            "printed_page": 129,
+            "file_page": 136,
+            "sha256": "ca7efe5a5c8d770fe899f11c8267d6bdd32786166ee1a85a00bbc16cc08be7cb"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/137.jpg",
+            "printed_page": 130,
+            "file_page": 137,
+            "sha256": "696d76a5396f62e3ee83f2a0b87b49587d1e8ea1db765f6d59072f803b9a6a12"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/138.jpg",
+            "printed_page": 131,
+            "file_page": 138,
+            "sha256": "6bde5c4e0216bf056a71d34bf9f10a0775adae0fad6aae439b8b875a91f638ad"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/139.jpg",
+            "printed_page": 132,
+            "file_page": 139,
+            "sha256": "fbb3fdde6ee11b2bd726f92288a135e0c0268e9d02856d1d86c51631c8708f0b"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/140.jpg",
+            "printed_page": 133,
+            "file_page": 140,
+            "sha256": "a40e58957b5e6c5a7d2d49ee6e6dd567aeee16e0a8492757eb6fa55157852ea2"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/141.jpg",
+            "printed_page": 134,
+            "file_page": 141,
+            "sha256": "882615cc073ae03d56a3de10107a91402302a2ed1031a4b33e5b77d7aeb85df5"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/142.jpg",
+            "printed_page": 135,
+            "file_page": 142,
+            "sha256": "d4baf41f3698b6a849ccaf1984e7b010fa1fd78e15d2f957fb987fbabe24ded5"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/143.jpg",
+            "printed_page": 136,
+            "file_page": 143,
+            "sha256": "f93552c004cd5bad1aa6923d07167bef885fefcd87c51ecf90d3cd6b54f1f6e5"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/144.jpg",
+            "printed_page": 137,
+            "file_page": 144,
+            "sha256": "380c903dae68a6d4d7dbd5bb42e115523e640961edf9a903f039900c86ceafbb"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/145.jpg",
+            "printed_page": 138,
+            "file_page": 145,
+            "sha256": "d88586ee23d8a98804f70c158963c0da32a4935200349ef4358eb694e6b00b18"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/146.jpg",
+            "printed_page": 139,
+            "file_page": 146,
+            "sha256": "d7fe3eff28aba628f21cda7297d8cfcf19027264d03194e4f08072950d36a552"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/147.jpg",
+            "printed_page": 140,
+            "file_page": 147,
+            "sha256": "0286318854bae7d82e4eedb9de8c1a6183e1ba0e325359b51b8d081b0338fd2c"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/148.jpg",
+            "printed_page": 141,
+            "file_page": 148,
+            "sha256": "8661d54d1c3bf4ab33dfee51021618c19522ec11be95f09da743e5e646a19ac1"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/149.jpg",
+            "printed_page": 142,
+            "file_page": 149,
+            "sha256": "41ae3431cf170cca5b708f553d64d4e8c29c52b6d96e609cf413fb510c1d5e74"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/151.jpg",
+            "printed_page": 144,
+            "file_page": 151,
+            "sha256": "93e24f664c4d5d67dbdee3b84a0c2b54532a679da1222acabbde63c9b94ba566"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/152.jpg",
+            "printed_page": 145,
+            "file_page": 152,
+            "sha256": "d2506a125805855790c99d82170af9dad0956f65f94d1ab15225b71b3905a1f2"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/153.jpg",
+            "printed_page": 146,
+            "file_page": 153,
+            "sha256": "c9546ddcdea73e19acdded0da24e859c10fbbfe5d3cc91ec8e1efceaf44b9377"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/154.jpg",
+            "printed_page": 147,
+            "file_page": 154,
+            "sha256": "3582f00048e8a70e8edddc5f29207d46bbd6cb92513455da38364403b34e8139"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/155.jpg",
+            "printed_page": 148,
+            "file_page": 155,
+            "sha256": "9d300530cf48c233aee0c5ebec833e79ffa4b962696a8e670fd9884a67878bf3"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/156.jpg",
+            "printed_page": 149,
+            "file_page": 156,
+            "sha256": "36f8bfbdb032a782fe2c5f229a18bb4af783d408a6784414018e00bb8572e0f9"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/157.jpg",
+            "printed_page": 150,
+            "file_page": 157,
+            "sha256": "416e40f672af82cff5f2de9bee7f37b09c51100fb5cad2d0d6d13bceed618b9c"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/158.jpg",
+            "printed_page": 151,
+            "file_page": 158,
+            "sha256": "5d44775696b09682df70165be4d6e8f05a9ebce302cd95140b3bacd037840249"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/159.jpg",
+            "printed_page": 152,
+            "file_page": 159,
+            "sha256": "7da8d41f1d32633f26ccfb2364b038b4aefccb292ffaf35ffc2deb57551651c7"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/160.jpg",
+            "printed_page": 153,
+            "file_page": 160,
+            "sha256": "50196f88c6b0b1baa8fd5d9d691d2afc48c4460aac997cf06e6b3eae7c1333f9"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/161.jpg",
+            "printed_page": 154,
+            "file_page": 161,
+            "sha256": "ed16360d6cfa11fade3498fb5b4e4b29a1b247d1f8613ef792f1e5cad649a7b9"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/162.jpg",
+            "printed_page": 155,
+            "file_page": 162,
+            "sha256": "5f4851d686cb539c12fd4e43563d17ed4694ae341b5a493845d5c5996de6322f"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/163.jpg",
+            "printed_page": 156,
+            "file_page": 163,
+            "sha256": "ad1696830dce3ab003394a450332cf4a6dfeeebe92d790ee732ec1f3a508e5df"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/164.jpg",
+            "printed_page": 157,
+            "file_page": 164,
+            "sha256": "32f990a8ce1fabd42e92a124204628d37f7e39954f717bd73fd2bdaa3a940437"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/165.jpg",
+            "printed_page": 158,
+            "file_page": 165,
+            "sha256": "63dcaf5da8bb613bb08c58cdc7afa6a18ebde0553115d3901f3d623275bb1580"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/166.jpg",
+            "printed_page": 159,
+            "file_page": 166,
+            "sha256": "53d2c2342265d0a925d67333c9ee8177711f43001cf021c6d74586adc99d216a"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/167.jpg",
+            "printed_page": 160,
+            "file_page": 167,
+            "sha256": "38e5844091cf753bace571d5fd63ac9ab0779973daed2135b7103eb042b604bd"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/168.jpg",
+            "printed_page": 161,
+            "file_page": 168,
+            "sha256": "2da0aeadf5ba692eed0e802dfd5f0009ba6c847d02af5a1f9382c5be4136acf2"
+          },
+          {
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/169.jpg",
+            "printed_page": 162,
+            "file_page": 169,
+            "sha256": "38231eb1d88f1c081ff5e78817b3d698b26e4054ae319c6ca76051a947f5e684"
+          },
+          {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/170.jpg",
+            "printed_page": 163,
+            "file_page": 170,
+            "sha256": "92878cd54d4c25ba5d0ba7b34f928eea08802f0705dccf95cbbcf652e5c35735"
+          },
+          {
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6049934b-48f5-480c-909e-4f7b36eb3436.t/zh-CN/1688378115626/transcode/image/171.jpg",
+            "printed_page": 164,
+            "file_page": 171,
+            "sha256": "aaac73be3861fdbea7987fd76e39713cc8cb3581f235a47d6bc5092ac064a37f"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "化学",
+            "edition": "鲁科版（2017课标）",
+            "volume": "选择性必修3 有机化学基础",
+            "registered_topics": 138,
+            "observation_only": 0,
+            "with_page_reference": 138,
+            "with_page_anchored_practice": 138,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 74,
+        "cross_subject_links": 36
+      }
+    },
+    "new_topics": 195,
+    "new_questions": 498,
+    "new_links": 382,
+    "cross_subject_links": 187,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 498
+    },
+    "retained_source_scope": "英语、语文、物理、化学的新增练习均记录了教材来源。",
+    "verification": {
+      "release_sha256": "557bafe5b744ed488e61f12d53f747ae46b5445388bce7556008fb74b3510726",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 4534,
+        "interrupted": 249,
+        "edges": 382,
+        "activities": 249,
+        "correct_grades": 996,
+        "incorrect_grades_with_feedback": 498,
+        "completed_corrected_retries": 249,
+        "resumed_after_restart": 249,
+        "browser_graded": 498,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 249,
+        "browser_history_resumed": 249,
+        "separate_platform_and_direct_url": 249,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 418,
+        "grades": 836,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "cb3e652222f40640c67b6c7781244fb669a10f6d441862a5debb9a9c8f53f5ed"
+      },
+      "sqlite_completed": 1672,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 382,
+      "cross_subject_browser_checks": 187,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 195,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 18,426 个知识点，18,426 个已有同页基础和迁移题。按版本和册次计，九科仍有 100 处待配，其余八科另有 664 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 18,621 个知识点，18,621 个已有同页基础和迁移题。按版本和册次计，九科仍有 100 处待配，其余八科另有 664 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",

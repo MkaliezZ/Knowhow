@@ -4571,6 +4571,20 @@ fn check_english_page_practice(
                 ),
             ],
         ),
+        asset if asset == ENGLISH_LUJIAO_GRADE8_UPPER.asset => (
+            "ljpep-eight-upper-distinct",
+            &[
+                ("Unit 1 Time to Relax", &[2, 4, 7]),
+                ("Unit 2 Stay Healthy", &[14, 16, 17, 19]),
+                ("Unit 3 Growing Up", &[26, 28, 31]),
+                ("Unit 4 The Wonders of Nature", &[38, 40, 43]),
+                ("Unit 5 Nature’s Temper", &[50, 52, 55]),
+                ("Unit 6 Crossing Cultures", &[62, 64, 67, 70]),
+                ("Reading Plus", &[85, 87, 89, 90, 91, 92, 94]),
+                ("Listening Scripts", &[97, 98, 99, 100, 101, 102, 103, 104]),
+                ("Grammar", &[106, 107]),
+            ],
+        ),
         _ => return Ok(0),
     };
     let mut pending = BTreeMap::new();

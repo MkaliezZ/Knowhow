@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 34,499 个知识点和发展目标，以及 162,543 道诊断题。54,319 条关系包含 40,322 条学科内关系和 13,997 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 18,426 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 12,550 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 34,694 个知识点和发展目标，以及 163,041 道诊断题。54,701 条关系包含 40,517 条学科内关系和 14,184 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 18,621 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 12,740 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、语文、物理、化学增加 249 个选练入口。英语从周末远足的描述中区分活动、时间和目的。语文回到原文找出支持判断的语句。物理从花香传播区分分子扩散和空气的整体流动。化学根据两种结构单元的个数比核算共聚链组成。新增 195 个知识点、498 道诊断题和 382 条图谱关系，其中 187 条跨学科。 [鲁教人教版五四学制英语八年级上册](content/textbooks/english-junior-ljpep-eight-upper-page-practice.md) · [统编高中语文选择性必修中册](content/textbooks/chinese-senior-pep-selective-middle-continuous-reading.md) · [人教版物理选择性必修第三册](content/textbooks/physics-pep-selective-three-page-guide.md) · [鲁科版化学选择性必修3 有机化学基础](content/textbooks/chemistry-luke-organic-page-guide.md)
 
 英语、语文、物理、化学增加 216 个选练入口。英语从开学第一天的叙述中找出改变人物想法的线索。语文对照照片和图注，核实演讲者的身份与讲话场合。物理观察纸屑靠近塑料片的过程，区分直接观察和电荷推断。化学用分数坐标和晶胞边长计算同轴方向上的原子间距。新增 183 个知识点、432 道诊断题和 354 条图谱关系，其中 171 条跨学科。 [人教版高中英语必修第一册](content/textbooks/english-senior-pep-required-one-page-practice.md) · [统编高中语文选择性必修上册](content/textbooks/chinese-senior-pep-selective-upper-continuous-reading.md) · [人教版物理必修第三册](content/textbooks/physics-pep-required-three-page-guide.md) · [鲁科版化学选择性必修2 物质结构与性质](content/textbooks/chemistry-luke-structure-page-guide.md)
 

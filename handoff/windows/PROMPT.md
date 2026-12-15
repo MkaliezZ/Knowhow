@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 18,426 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 18,621 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、语文、物理、化学增加 249 个选练入口。英语从周末远足的描述中区分活动、时间和目的。语文回到原文找出支持判断的语句。物理从花香传播区分分子扩散和空气的整体流动。化学根据两种结构单元的个数比核算共聚链组成。新增 195 个知识点、498 道诊断题和 382 条图谱关系，其中 187 条跨学科。 [鲁教人教版五四学制英语八年级上册](../../content/textbooks/english-junior-ljpep-eight-upper-page-practice.md) · [统编高中语文选择性必修中册](../../content/textbooks/chinese-senior-pep-selective-middle-continuous-reading.md) · [人教版物理选择性必修第三册](../../content/textbooks/physics-pep-selective-three-page-guide.md) · [鲁科版化学选择性必修3 有机化学基础](../../content/textbooks/chemistry-luke-organic-page-guide.md)
 
 英语、语文、物理、化学增加 216 个选练入口。英语从开学第一天的叙述中找出改变人物想法的线索。语文对照照片和图注，核实演讲者的身份与讲话场合。物理观察纸屑靠近塑料片的过程，区分直接观察和电荷推断。化学用分数坐标和晶胞边长计算同轴方向上的原子间距。新增 183 个知识点、432 道诊断题和 354 条图谱关系，其中 171 条跨学科。 [人教版高中英语必修第一册](../../content/textbooks/english-senior-pep-required-one-page-practice.md) · [统编高中语文选择性必修上册](../../content/textbooks/chinese-senior-pep-selective-upper-continuous-reading.md) · [人教版物理必修第三册](../../content/textbooks/physics-pep-required-three-page-guide.md) · [鲁科版化学选择性必修2 物质结构与性质](../../content/textbooks/chemistry-luke-structure-page-guide.md)
 
