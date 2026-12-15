@@ -1837,6 +1837,21 @@
             "biology.co2-plants.suke-seven-lower-r315-p133-basic",
             "biology.co2-plants.suke-seven-lower-r315-p133-transfer"
           ]
+        },
+        {
+          "name": "人教版",
+          "volume": "必修1 分子与细胞",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第5章 细胞的能量供应和利用 · 原页研读",
+          "chapter": "光合作用与能量转化 · 第102页 · 用物质和能量两条线索读光合作用总图",
+          "location": "印刷第 102 页 · 国家平台第111图。光合作用利用光能形成储存能量的有机物，同时释放氧气。读总图时分开列原料、产物和能量形式。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9d522562-b529-446c-9b5b-084812beee6e.t/zh-CN/1787291655029/transcode/image/111.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9d522562-b529-446c-9b5b-084812beee6e&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.co2-plants.pep-cells-r332-p102-basic",
+            "biology.co2-plants.pep-cells-r332-p102-transfer"
+          ]
         }
       ]
     },
@@ -8112,6 +8127,38 @@
       "correct": 1,
       "hint": "将每辆车的力与自身质量配对。",
       "feedback": "乙为2，丙为3，单位都是米每二次方秒，所以丙较大。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.co2-plants.pep-cells-r332-p102-basic",
+      "topic": "biology.co2-plants",
+      "prompt": "光合作用图中，哪一组应填在物质原料一侧？",
+      "type": "choice",
+      "options": [
+        "二氧化碳和水",
+        "有机物和氧气",
+        "光能和热能"
+      ],
+      "correct": 0,
+      "hint": "先把能量形式排除。",
+      "feedback": "绿色植物光合作用的物质原料是二氧化碳和水。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "biology.co2-plants.pep-cells-r332-p102-transfer",
+      "topic": "biology.co2-plants",
+      "prompt": "说明图末端写着“有机物中储存能量”。这段主要表示哪种转化？",
+      "type": "choice",
+      "options": [
+        "光能转为化学能",
+        "氧气转变为光线",
+        "水转变为温度"
+      ],
+      "correct": 0,
+      "hint": "能量形式和物质名称不同。",
+      "feedback": "形成有机物时，一部分光能转化为化学能储存起来。",
       "transfer": true,
       "textbook_only": true
     }

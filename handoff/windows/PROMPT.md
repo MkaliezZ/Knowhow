@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 17,416 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 17,669 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、生物增加 308 个选练入口。英语结合流量和时长核对节水说法，再写出有依据的建议。数学用剪彩带和装书比较同一个除法算式中的余数该怎样处理。语文读调查资料，说明统计结果适用于哪些读者。生物根据图例和单位读图，区分观察结果与模型解释。新增 253 个知识点、616 道诊断题和 474 条图谱关系，其中 221 条跨学科。 [外研版高中英语必修第二册](../../content/textbooks/english-senior-fltrp-required-two-page-practice.md) · [冀教版数学四年级上册](../../content/textbooks/math-jijiao-four-upper-chapter-review.md) · [统编语文七年级上册](../../content/textbooks/chinese-junior-pep-seven-upper-continuous-reading.md) · [人教版生物必修1 分子与细胞](../../content/textbooks/biology-pep-cells-page-guide.md)
 
 英语、数学、语文、物理增加 471 个选练入口。英语读一则个人主页，判断旅行照片可以支持哪些结论。数学观察水车边缘的标记，判断两次回到同一高度是否转满一圈。语文从鹊、蝉和蛙的声响想象《西江月·夜行黄沙道中》的夏夜。物理先辨认运动图像纵轴表示位置还是速度，再读单位与正方向。新增 370 个知识点、942 道诊断题和 671 条图谱关系，其中 301 条跨学科。 [外研版高中英语必修第一册](../../content/textbooks/english-senior-fltrp-required-one-page-practice.md) · [北师大版高中数学必修第二册](../../content/textbooks/math-bnu-required-two-chapter-review.md) · [统编语文五四六年级上册](../../content/textbooks/chinese-junior-pep-54-six-upper-continuous-reading.md) · [人教版高中物理必修第一册](../../content/textbooks/physics-pep-required-one-page-guide.md)
 

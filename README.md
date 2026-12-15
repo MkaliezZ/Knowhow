@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 33,489 个知识点和发展目标，以及 160,047 道诊断题。52,415 条关系包含 39,312 条学科内关系和 13,103 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 17,416 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 11,617 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,671 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 33,742 个知识点和发展目标，以及 160,663 道诊断题。52,889 条关系包含 39,565 条学科内关系和 13,324 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 17,669 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 11,849 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,671 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、生物增加 308 个选练入口。英语结合流量和时长核对节水说法，再写出有依据的建议。数学用剪彩带和装书比较同一个除法算式中的余数该怎样处理。语文读调查资料，说明统计结果适用于哪些读者。生物根据图例和单位读图，区分观察结果与模型解释。新增 253 个知识点、616 道诊断题和 474 条图谱关系，其中 221 条跨学科。 [外研版高中英语必修第二册](content/textbooks/english-senior-fltrp-required-two-page-practice.md) · [冀教版数学四年级上册](content/textbooks/math-jijiao-four-upper-chapter-review.md) · [统编语文七年级上册](content/textbooks/chinese-junior-pep-seven-upper-continuous-reading.md) · [人教版生物必修1 分子与细胞](content/textbooks/biology-pep-cells-page-guide.md)
 
 英语、数学、语文、物理增加 471 个选练入口。英语读一则个人主页，判断旅行照片可以支持哪些结论。数学观察水车边缘的标记，判断两次回到同一高度是否转满一圈。语文从鹊、蝉和蛙的声响想象《西江月·夜行黄沙道中》的夏夜。物理先辨认运动图像纵轴表示位置还是速度，再读单位与正方向。新增 370 个知识点、942 道诊断题和 671 条图谱关系，其中 301 条跨学科。 [外研版高中英语必修第一册](content/textbooks/english-senior-fltrp-required-one-page-practice.md) · [北师大版高中数学必修第二册](content/textbooks/math-bnu-required-two-chapter-review.md) · [统编语文五四六年级上册](content/textbooks/chinese-junior-pep-54-six-upper-continuous-reading.md) · [人教版高中物理必修第一册](content/textbooks/physics-pep-required-one-page-guide.md)
 

@@ -4555,6 +4555,22 @@ fn check_english_page_practice(
                 ),
             ],
         ),
+        asset if asset == FLTRP_SENIOR_REQUIRED2.asset => (
+            "fltrp-required-two-distinct",
+            &[
+                ("Unit 1 Food for thought", &[3, 4, 9, 11, 12, 15]),
+                ("Unit 2 Let’s celebrate!", &[19, 21, 25, 27, 28, 31]),
+                ("Unit 3 On the move", &[35, 37, 41, 43, 44, 47]),
+                ("Unit 4 Stage and screen", &[51, 53, 55, 59, 60, 63]),
+                ("Unit 5 On the road", &[67, 69, 73, 75, 76, 79]),
+                ("Unit 6 Earth first", &[83, 85, 87, 91, 92, 95]),
+                ("Appendices", &[103]),
+                (
+                    "Learning aid",
+                    &[113, 116, 119, 120, 121, 123, 124, 126, 128, 129, 131],
+                ),
+            ],
+        ),
         _ => return Ok(0),
     };
     let mut pending = BTreeMap::new();
