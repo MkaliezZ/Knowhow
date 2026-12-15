@@ -4,13 +4,17 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-## R368 开发快照
+## R369 开发快照
 
-[八组跨学科练习与参考答案](content/textbooks/cross-subject-practice-r368.md) · 供试教，16 道题单列，未计入题库统计。
+[英语跨科任务 · 给班级纪念册做编辑](content/textbooks/english-civics-yearbook-r369.md) · [六年级英语补练索引](content/textbooks/english-alternate-practice-r369.md)
 
-本分支汇总 R348 至 R368 的教材与图谱改动。当前有 41,406 个知识点和发展目标、179,281 道诊断题、68,634 条关系，其中 21,405 条跨科。最新一批增加英语六下、数学二下、地理七上和化学九上共 488 个选练入口。
+按已保存的平台九科目录核对，989 个资源编号中有 315 个能直接匹配到原页题组。同书可能有多个编号，匹配到题组也可能仅覆盖部分章节。九科已登记 25,738 个点均有同科联系，20,649 个点另有直接跨科联系。
 
-[84 份分册导读与验收范围](handoff/windows/R368.md) · [已验收主线 R348](https://github.com/MkaliezZ/Knowhow/tree/3563a44c1db2c736bfc39475622bba1dd77e7c4b)
+[跨学科迁移练习](content/textbooks/cross-subject-practice-r368.md) · 8 组试教题单列。
+
+本分支汇总 R348 至 R369 的教材与图谱改动。当前有 41,811 个知识点和发展目标、180,147 道诊断题、69,444 条关系，其中 21,810 条跨科。最新一批增加英语六下、物理八上、生物七下和五四学制道德与法治六下共 433 个选练入口。
+
+[88 份分册导读与验收范围](handoff/windows/R369.md) · [已验收主线 R349](https://github.com/MkaliezZ/Knowhow/tree/5ada3bd274bb7a20688aec8cfed4d48400660c11)
 
 ## R347 主线基准与更新记录
 
