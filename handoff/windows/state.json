@@ -2,7 +2,7 @@
   "recorded_on": "2026-12-06",
   "repository": "https://github.com/MkaliezZ/Knowhow",
   "default_branch": "main",
-  "latest_verified_batch": "extend_heritage_farmyards_motion_and_community_surveys",
+  "latest_verified_batch": "extend_music_leaves_visits_and_maps",
   "verified_code_commit": "63dec57a0cc8060066ee1540ba1a76c4c750ab60",
   "verification_platform": "Linux",
   "verification_rust_version": "1.91.1",
@@ -229090,8 +229090,2034 @@
       }
     }
   },
+  "extend_music_leaves_visits_and_maps": {
+    "baseline_commit": "20db76291b4420b35307f646e421d548388b8785",
+    "previous": {
+      "topics": 36821,
+      "diagnostic_questions": 167843,
+      "links": 58753,
+      "cross_subject_links": 16109
+    },
+    "current": {
+      "topics": 37123,
+      "diagnostic_questions": 168447,
+      "links": 59400,
+      "cross_subject_links": 16454
+    },
+    "activities": 302,
+    "scope": "沪教版五四学制英语七年级下册、人教版生物学七年级上册、统编道德与法治九年级上册、粤教粤人版地理八年级下册。",
+    "priority_nine": {
+      "topics": 21050,
+      "paired": 21050,
+      "diagnostic_questions": 133074
+    },
+    "other_eight": {
+      "topics": 2505,
+      "paired": 1841,
+      "diagnostic_questions": 8305
+    },
+    "strict_book_gaps_closed": 0,
+    "strict_book_gaps_before": 973,
+    "strict_book_gaps_after": 973,
+    "closures_by_subject": {},
+    "volume_coverage": {
+      "priority_nine": 100,
+      "other_eight": 873
+    },
+    "sources": {
+      "english": {
+        "proof": {
+          "freeze": "6f7037873a4580745a397110853bb0a93134b187ced8943f513980f2a0f4e717",
+          "append": "69f9cfaaf8885258bdcb4fd98bfb7575ea969314523a6bdcbc84f2452da90dbf",
+          "verified": "ed1cf13542311d65cecf7a01e992babac4864e7302b8fbe3d579fa9eb596f582",
+          "activities": 36,
+          "new_questions": 72,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=9",
+            "printed_page": 2,
+            "file_page": 9,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=16",
+            "printed_page": 9,
+            "file_page": 16,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=17",
+            "printed_page": 10,
+            "file_page": 17,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=18",
+            "printed_page": 11,
+            "file_page": 18,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=25",
+            "printed_page": 18,
+            "file_page": 25,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=30",
+            "printed_page": 23,
+            "file_page": 30,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=32",
+            "printed_page": 25,
+            "file_page": 32,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=33",
+            "printed_page": 26,
+            "file_page": 33,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=36",
+            "printed_page": 29,
+            "file_page": 36,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=38",
+            "printed_page": 31,
+            "file_page": 38,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=41",
+            "printed_page": 34,
+            "file_page": 41,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=48",
+            "printed_page": 41,
+            "file_page": 48,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=49",
+            "printed_page": 42,
+            "file_page": 49,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=50",
+            "printed_page": 43,
+            "file_page": 50,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=52",
+            "printed_page": 45,
+            "file_page": 52,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=54",
+            "printed_page": 47,
+            "file_page": 54,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=57",
+            "printed_page": 50,
+            "file_page": 57,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=64",
+            "printed_page": 57,
+            "file_page": 64,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=65",
+            "printed_page": 58,
+            "file_page": 65,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=66",
+            "printed_page": 59,
+            "file_page": 66,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=68",
+            "printed_page": 61,
+            "file_page": 68,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=70",
+            "printed_page": 63,
+            "file_page": 70,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=73",
+            "printed_page": 66,
+            "file_page": 73,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=78",
+            "printed_page": 71,
+            "file_page": 78,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=80",
+            "printed_page": 73,
+            "file_page": 80,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=81",
+            "printed_page": 74,
+            "file_page": 81,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=82",
+            "printed_page": 75,
+            "file_page": 82,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=84",
+            "printed_page": 77,
+            "file_page": 84,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=86",
+            "printed_page": 79,
+            "file_page": 86,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=89",
+            "printed_page": 82,
+            "file_page": 89,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=96",
+            "printed_page": 89,
+            "file_page": 96,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=97",
+            "printed_page": 90,
+            "file_page": 97,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=98",
+            "printed_page": 91,
+            "file_page": 98,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=102",
+            "printed_page": 95,
+            "file_page": 102,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=110",
+            "printed_page": 103,
+            "file_page": 110,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/5f72a1e5-6754-7c81-9759-b7f310b16263#page=112",
+            "printed_page": 105,
+            "file_page": 112,
+            "sha256": "99ad4e7c7f9e0351b73e619ffbe49855ea4ce23a6cae8650e3f9ac3b7e785703"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "英语",
+            "edition": "沪教版初中英语（五四学制·新教材）",
+            "volume": "七年级下册",
+            "registered_topics": 173,
+            "observation_only": 0,
+            "with_page_reference": 173,
+            "with_page_anchored_practice": 173,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 102,
+        "cross_subject_links": 66
+      },
+      "biology": {
+        "proof": {
+          "freeze": "d22de229acd98118bd7ee90c4c55d1116f8914775a641ba239d0f55437644d9c",
+          "append": "0abc86c14828d21f305667d327acc748b87a88af701d343b2d681676da29030a",
+          "verified": "6e0471bdf023811f29feb58fd8241a27f0d0967238ac3cb5f3d11908b053b636",
+          "activities": 68,
+          "new_questions": 136,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=10",
+            "printed_page": 1,
+            "file_page": 10,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=11",
+            "printed_page": 2,
+            "file_page": 11,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=12",
+            "printed_page": 3,
+            "file_page": 12,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=14",
+            "printed_page": 5,
+            "file_page": 14,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=15",
+            "printed_page": 6,
+            "file_page": 15,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=16",
+            "printed_page": 7,
+            "file_page": 16,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=17",
+            "printed_page": 8,
+            "file_page": 17,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=18",
+            "printed_page": 9,
+            "file_page": 18,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=19",
+            "printed_page": 10,
+            "file_page": 19,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=21",
+            "printed_page": 12,
+            "file_page": 21,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=22",
+            "printed_page": 13,
+            "file_page": 22,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=23",
+            "printed_page": 14,
+            "file_page": 23,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=26",
+            "printed_page": 17,
+            "file_page": 26,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=27",
+            "printed_page": 18,
+            "file_page": 27,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=28",
+            "printed_page": 19,
+            "file_page": 28,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=31",
+            "printed_page": 22,
+            "file_page": 31,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=32",
+            "printed_page": 23,
+            "file_page": 32,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=33",
+            "printed_page": 24,
+            "file_page": 33,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=36",
+            "printed_page": 27,
+            "file_page": 36,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=37",
+            "printed_page": 28,
+            "file_page": 37,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=41",
+            "printed_page": 32,
+            "file_page": 41,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=42",
+            "printed_page": 33,
+            "file_page": 42,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=45",
+            "printed_page": 36,
+            "file_page": 45,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=46",
+            "printed_page": 37,
+            "file_page": 46,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=49",
+            "printed_page": 40,
+            "file_page": 49,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=54",
+            "printed_page": 45,
+            "file_page": 54,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=55",
+            "printed_page": 46,
+            "file_page": 55,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=56",
+            "printed_page": 47,
+            "file_page": 56,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=59",
+            "printed_page": 50,
+            "file_page": 59,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=60",
+            "printed_page": 51,
+            "file_page": 60,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=62",
+            "printed_page": 53,
+            "file_page": 62,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=63",
+            "printed_page": 54,
+            "file_page": 63,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=65",
+            "printed_page": 56,
+            "file_page": 65,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=66",
+            "printed_page": 57,
+            "file_page": 66,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=75",
+            "printed_page": 66,
+            "file_page": 75,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=87",
+            "printed_page": 78,
+            "file_page": 87,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=91",
+            "printed_page": 82,
+            "file_page": 91,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=97",
+            "printed_page": 88,
+            "file_page": 97,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=98",
+            "printed_page": 89,
+            "file_page": 98,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=99",
+            "printed_page": 90,
+            "file_page": 99,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=102",
+            "printed_page": 93,
+            "file_page": 102,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=103",
+            "printed_page": 94,
+            "file_page": 103,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=106",
+            "printed_page": 97,
+            "file_page": 106,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=108",
+            "printed_page": 99,
+            "file_page": 108,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=109",
+            "printed_page": 100,
+            "file_page": 109,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=110",
+            "printed_page": 101,
+            "file_page": 110,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=111",
+            "printed_page": 102,
+            "file_page": 111,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=112",
+            "printed_page": 103,
+            "file_page": 112,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=115",
+            "printed_page": 106,
+            "file_page": 115,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=116",
+            "printed_page": 107,
+            "file_page": 116,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=117",
+            "printed_page": 108,
+            "file_page": 117,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=118",
+            "printed_page": 109,
+            "file_page": 118,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=121",
+            "printed_page": 112,
+            "file_page": 121,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=122",
+            "printed_page": 113,
+            "file_page": 122,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=123",
+            "printed_page": 114,
+            "file_page": 123,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=124",
+            "printed_page": 115,
+            "file_page": 124,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=126",
+            "printed_page": 117,
+            "file_page": 126,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=127",
+            "printed_page": 118,
+            "file_page": 127,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=128",
+            "printed_page": 119,
+            "file_page": 128,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=131",
+            "printed_page": 122,
+            "file_page": 131,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=135",
+            "printed_page": 126,
+            "file_page": 135,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=136",
+            "printed_page": 127,
+            "file_page": 136,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=137",
+            "printed_page": 128,
+            "file_page": 137,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=141",
+            "printed_page": 132,
+            "file_page": 141,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=142",
+            "printed_page": 133,
+            "file_page": 142,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=143",
+            "printed_page": 134,
+            "file_page": 143,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=144",
+            "printed_page": 135,
+            "file_page": 144,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          }
+        ],
+        "unprinted_file_pages": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/405270eb-9f00-4bba-b0f6-da863340625f#page=9",
+            "file_page": 9,
+            "sha256": "3ebfe602eea30c89553c4ecb19d9654f4f794ad40cd8f0450d79bf424ef00c81"
+          }
+        ],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "生物",
+            "edition": "人教版（2022课标）",
+            "volume": "七年级上册",
+            "registered_topics": 161,
+            "observation_only": 0,
+            "with_page_reference": 161,
+            "with_page_anchored_practice": 161,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 135,
+        "cross_subject_links": 67
+      },
+      "civics": {
+        "proof": {
+          "freeze": "f265f28e130e539630fd3ac728b54f74c9c9e922245a6fb5288d5f291d9f2fae",
+          "append": "779e392f27ad4a7115b0caf4053b5ba01e3babf6212bd6ad939944a7f0b75990",
+          "verified": "6a4600c5658a989c3fe7dcc2584c721ffd3eea6f5fe1b20f82d25d200c53e0ea",
+          "activities": 84,
+          "new_questions": 168,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=8",
+            "printed_page": 1,
+            "file_page": 8,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=9",
+            "printed_page": 2,
+            "file_page": 9,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=12",
+            "printed_page": 5,
+            "file_page": 12,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=13",
+            "printed_page": 6,
+            "file_page": 13,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=15",
+            "printed_page": 8,
+            "file_page": 15,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=16",
+            "printed_page": 9,
+            "file_page": 16,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=17",
+            "printed_page": 10,
+            "file_page": 17,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=18",
+            "printed_page": 11,
+            "file_page": 18,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=19",
+            "printed_page": 12,
+            "file_page": 19,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=20",
+            "printed_page": 13,
+            "file_page": 20,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=21",
+            "printed_page": 14,
+            "file_page": 21,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=23",
+            "printed_page": 16,
+            "file_page": 23,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=24",
+            "printed_page": 17,
+            "file_page": 24,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=26",
+            "printed_page": 19,
+            "file_page": 26,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=27",
+            "printed_page": 20,
+            "file_page": 27,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=28",
+            "printed_page": 21,
+            "file_page": 28,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=29",
+            "printed_page": 22,
+            "file_page": 29,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=30",
+            "printed_page": 23,
+            "file_page": 30,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=32",
+            "printed_page": 25,
+            "file_page": 32,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=33",
+            "printed_page": 26,
+            "file_page": 33,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=34",
+            "printed_page": 27,
+            "file_page": 34,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=36",
+            "printed_page": 29,
+            "file_page": 36,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=37",
+            "printed_page": 30,
+            "file_page": 37,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=39",
+            "printed_page": 32,
+            "file_page": 39,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=40",
+            "printed_page": 33,
+            "file_page": 40,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=41",
+            "printed_page": 34,
+            "file_page": 41,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=42",
+            "printed_page": 35,
+            "file_page": 42,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=43",
+            "printed_page": 36,
+            "file_page": 43,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=44",
+            "printed_page": 37,
+            "file_page": 44,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=45",
+            "printed_page": 38,
+            "file_page": 45,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=46",
+            "printed_page": 39,
+            "file_page": 46,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=47",
+            "printed_page": 40,
+            "file_page": 47,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=48",
+            "printed_page": 41,
+            "file_page": 48,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=49",
+            "printed_page": 42,
+            "file_page": 49,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=51",
+            "printed_page": 44,
+            "file_page": 51,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=52",
+            "printed_page": 45,
+            "file_page": 52,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=53",
+            "printed_page": 46,
+            "file_page": 53,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=54",
+            "printed_page": 47,
+            "file_page": 54,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=55",
+            "printed_page": 48,
+            "file_page": 55,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=56",
+            "printed_page": 49,
+            "file_page": 56,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=57",
+            "printed_page": 50,
+            "file_page": 57,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=59",
+            "printed_page": 52,
+            "file_page": 59,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=60",
+            "printed_page": 53,
+            "file_page": 60,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=62",
+            "printed_page": 55,
+            "file_page": 62,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=64",
+            "printed_page": 57,
+            "file_page": 64,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=65",
+            "printed_page": 58,
+            "file_page": 65,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=66",
+            "printed_page": 59,
+            "file_page": 66,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=67",
+            "printed_page": 60,
+            "file_page": 67,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=68",
+            "printed_page": 61,
+            "file_page": 68,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=70",
+            "printed_page": 63,
+            "file_page": 70,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=71",
+            "printed_page": 64,
+            "file_page": 71,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=74",
+            "printed_page": 67,
+            "file_page": 74,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=75",
+            "printed_page": 68,
+            "file_page": 75,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=76",
+            "printed_page": 69,
+            "file_page": 76,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=78",
+            "printed_page": 71,
+            "file_page": 78,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=79",
+            "printed_page": 72,
+            "file_page": 79,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=81",
+            "printed_page": 74,
+            "file_page": 81,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=82",
+            "printed_page": 75,
+            "file_page": 82,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=83",
+            "printed_page": 76,
+            "file_page": 83,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=85",
+            "printed_page": 78,
+            "file_page": 85,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=86",
+            "printed_page": 79,
+            "file_page": 86,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=87",
+            "printed_page": 80,
+            "file_page": 87,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=88",
+            "printed_page": 81,
+            "file_page": 88,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=89",
+            "printed_page": 82,
+            "file_page": 89,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=90",
+            "printed_page": 83,
+            "file_page": 90,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=92",
+            "printed_page": 85,
+            "file_page": 92,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=93",
+            "printed_page": 86,
+            "file_page": 93,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=94",
+            "printed_page": 87,
+            "file_page": 94,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=95",
+            "printed_page": 88,
+            "file_page": 95,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=96",
+            "printed_page": 89,
+            "file_page": 96,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=97",
+            "printed_page": 90,
+            "file_page": 97,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=99",
+            "printed_page": 92,
+            "file_page": 99,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=100",
+            "printed_page": 93,
+            "file_page": 100,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=101",
+            "printed_page": 94,
+            "file_page": 101,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=102",
+            "printed_page": 95,
+            "file_page": 102,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=103",
+            "printed_page": 96,
+            "file_page": 103,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=104",
+            "printed_page": 97,
+            "file_page": 104,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=105",
+            "printed_page": 98,
+            "file_page": 105,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=106",
+            "printed_page": 99,
+            "file_page": 106,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=108",
+            "printed_page": 101,
+            "file_page": 108,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=109",
+            "printed_page": 102,
+            "file_page": 109,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=110",
+            "printed_page": 103,
+            "file_page": 110,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=111",
+            "printed_page": 104,
+            "file_page": 111,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/03d41525-a373-4286-92c3-3f2d7cbe3b79#page=112",
+            "printed_page": 105,
+            "file_page": 112,
+            "sha256": "c7fc5351e9e13b2385b92624e7a12703f93b35e50fac85535a599a1840fe3801"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "道德与法治",
+            "edition": "统编版道德与法治（按2022年版课标修订）",
+            "volume": "九年级上册",
+            "registered_topics": 105,
+            "observation_only": 0,
+            "with_page_reference": 105,
+            "with_page_anchored_practice": 105,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 172,
+        "cross_subject_links": 88
+      },
+      "geography": {
+        "proof": {
+          "freeze": "ce1907b947ce40fe6de4c527a10899fbbeeb5ffb524b3817dd74a9b60b5b63c8",
+          "append": "402a43391c7521722fed762302616fc9a0bf14737d751d0fda1f60a5de090825",
+          "verified": "7586afaed525f961ba19132b17705b799539710a5f915788e476cc0b834172ef",
+          "activities": 114,
+          "new_questions": 228,
+          "reused_questions": 0,
+          "closed_existing_book_gaps": 0
+        },
+        "printed_originals": [
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=6",
+            "printed_page": 1,
+            "file_page": 6,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=7",
+            "printed_page": 2,
+            "file_page": 7,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=8",
+            "printed_page": 3,
+            "file_page": 8,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=9",
+            "printed_page": 4,
+            "file_page": 9,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=10",
+            "printed_page": 5,
+            "file_page": 10,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=11",
+            "printed_page": 6,
+            "file_page": 11,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=12",
+            "printed_page": 7,
+            "file_page": 12,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=13",
+            "printed_page": 8,
+            "file_page": 13,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=14",
+            "printed_page": 9,
+            "file_page": 14,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=15",
+            "printed_page": 10,
+            "file_page": 15,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=16",
+            "printed_page": 11,
+            "file_page": 16,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=17",
+            "printed_page": 12,
+            "file_page": 17,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=18",
+            "printed_page": 13,
+            "file_page": 18,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=19",
+            "printed_page": 14,
+            "file_page": 19,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=20",
+            "printed_page": 15,
+            "file_page": 20,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=21",
+            "printed_page": 16,
+            "file_page": 21,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=22",
+            "printed_page": 17,
+            "file_page": 22,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=23",
+            "printed_page": 18,
+            "file_page": 23,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=24",
+            "printed_page": 19,
+            "file_page": 24,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=25",
+            "printed_page": 20,
+            "file_page": 25,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=26",
+            "printed_page": 21,
+            "file_page": 26,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=27",
+            "printed_page": 22,
+            "file_page": 27,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=28",
+            "printed_page": 23,
+            "file_page": 28,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=29",
+            "printed_page": 24,
+            "file_page": 29,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=30",
+            "printed_page": 25,
+            "file_page": 30,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=31",
+            "printed_page": 26,
+            "file_page": 31,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=32",
+            "printed_page": 27,
+            "file_page": 32,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=33",
+            "printed_page": 28,
+            "file_page": 33,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=34",
+            "printed_page": 29,
+            "file_page": 34,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=35",
+            "printed_page": 30,
+            "file_page": 35,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=36",
+            "printed_page": 31,
+            "file_page": 36,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=37",
+            "printed_page": 32,
+            "file_page": 37,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=38",
+            "printed_page": 33,
+            "file_page": 38,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=39",
+            "printed_page": 34,
+            "file_page": 39,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=40",
+            "printed_page": 35,
+            "file_page": 40,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=41",
+            "printed_page": 36,
+            "file_page": 41,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=42",
+            "printed_page": 37,
+            "file_page": 42,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=43",
+            "printed_page": 38,
+            "file_page": 43,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=44",
+            "printed_page": 39,
+            "file_page": 44,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=45",
+            "printed_page": 40,
+            "file_page": 45,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=46",
+            "printed_page": 41,
+            "file_page": 46,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=47",
+            "printed_page": 42,
+            "file_page": 47,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=48",
+            "printed_page": 43,
+            "file_page": 48,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=49",
+            "printed_page": 44,
+            "file_page": 49,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=50",
+            "printed_page": 45,
+            "file_page": 50,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=51",
+            "printed_page": 46,
+            "file_page": 51,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=52",
+            "printed_page": 47,
+            "file_page": 52,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=53",
+            "printed_page": 48,
+            "file_page": 53,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=54",
+            "printed_page": 49,
+            "file_page": 54,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=55",
+            "printed_page": 50,
+            "file_page": 55,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=56",
+            "printed_page": 51,
+            "file_page": 56,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=57",
+            "printed_page": 52,
+            "file_page": 57,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=58",
+            "printed_page": 53,
+            "file_page": 58,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=59",
+            "printed_page": 54,
+            "file_page": 59,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=60",
+            "printed_page": 55,
+            "file_page": 60,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=61",
+            "printed_page": 56,
+            "file_page": 61,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=62",
+            "printed_page": 57,
+            "file_page": 62,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=63",
+            "printed_page": 58,
+            "file_page": 63,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=64",
+            "printed_page": 59,
+            "file_page": 64,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=66",
+            "printed_page": 61,
+            "file_page": 66,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=68",
+            "printed_page": 63,
+            "file_page": 68,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=69",
+            "printed_page": 64,
+            "file_page": 69,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=71",
+            "printed_page": 66,
+            "file_page": 71,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=72",
+            "printed_page": 67,
+            "file_page": 72,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=73",
+            "printed_page": 68,
+            "file_page": 73,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=74",
+            "printed_page": 69,
+            "file_page": 74,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=80",
+            "printed_page": 75,
+            "file_page": 80,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=82",
+            "printed_page": 77,
+            "file_page": 82,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=86",
+            "printed_page": 81,
+            "file_page": 86,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=88",
+            "printed_page": 83,
+            "file_page": 88,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=89",
+            "printed_page": 84,
+            "file_page": 89,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=92",
+            "printed_page": 87,
+            "file_page": 92,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=95",
+            "printed_page": 90,
+            "file_page": 95,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=96",
+            "printed_page": 91,
+            "file_page": 96,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=97",
+            "printed_page": 92,
+            "file_page": 97,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=98",
+            "printed_page": 93,
+            "file_page": 98,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=99",
+            "printed_page": 94,
+            "file_page": 99,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=100",
+            "printed_page": 95,
+            "file_page": 100,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=101",
+            "printed_page": 96,
+            "file_page": 101,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=102",
+            "printed_page": 97,
+            "file_page": 102,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=103",
+            "printed_page": 98,
+            "file_page": 103,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=104",
+            "printed_page": 99,
+            "file_page": 104,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=105",
+            "printed_page": 100,
+            "file_page": 105,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=106",
+            "printed_page": 101,
+            "file_page": 106,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=107",
+            "printed_page": 102,
+            "file_page": 107,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=108",
+            "printed_page": 103,
+            "file_page": 108,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=109",
+            "printed_page": 104,
+            "file_page": 109,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=110",
+            "printed_page": 105,
+            "file_page": 110,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=111",
+            "printed_page": 106,
+            "file_page": 111,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=112",
+            "printed_page": 107,
+            "file_page": 112,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=113",
+            "printed_page": 108,
+            "file_page": 113,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=114",
+            "printed_page": 109,
+            "file_page": 114,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=115",
+            "printed_page": 110,
+            "file_page": 115,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=116",
+            "printed_page": 111,
+            "file_page": 116,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=117",
+            "printed_page": 112,
+            "file_page": 117,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=118",
+            "printed_page": 113,
+            "file_page": 118,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=119",
+            "printed_page": 114,
+            "file_page": 119,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=120",
+            "printed_page": 115,
+            "file_page": 120,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=121",
+            "printed_page": 116,
+            "file_page": 121,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=122",
+            "printed_page": 117,
+            "file_page": 122,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=123",
+            "printed_page": 118,
+            "file_page": 123,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=124",
+            "printed_page": 119,
+            "file_page": 124,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=125",
+            "printed_page": 120,
+            "file_page": 125,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=126",
+            "printed_page": 121,
+            "file_page": 126,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=127",
+            "printed_page": 122,
+            "file_page": 127,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=128",
+            "printed_page": 123,
+            "file_page": 128,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=129",
+            "printed_page": 124,
+            "file_page": 129,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=130",
+            "printed_page": 125,
+            "file_page": 130,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=131",
+            "printed_page": 126,
+            "file_page": 131,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=132",
+            "printed_page": 127,
+            "file_page": 132,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=133",
+            "printed_page": 128,
+            "file_page": 133,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=134",
+            "printed_page": 129,
+            "file_page": 134,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=135",
+            "printed_page": 130,
+            "file_page": 135,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          },
+          {
+            "url": "https://jks-ai.bdfz.net/pdf/4774870a-5473-4fb3-af3e-97325637f03a#page=136",
+            "printed_page": 131,
+            "file_page": 136,
+            "sha256": "c0220ee9cc079cdc395b20c8f6117839a50a0b58ffa185d7922b56e6445783b8"
+          }
+        ],
+        "unprinted_file_pages": [],
+        "original_folios": [],
+        "original_web_sections": [],
+        "volumes": [
+          {
+            "subject": "地理",
+            "edition": "粤教粤人版（2022年课标修订）",
+            "volume": "八年级下册",
+            "registered_topics": 131,
+            "observation_only": 0,
+            "with_page_reference": 131,
+            "with_page_anchored_practice": 131,
+            "missing_practice_topic_ids": []
+          }
+        ],
+        "new_links": 238,
+        "cross_subject_links": 124
+      }
+    },
+    "new_topics": 302,
+    "new_questions": 604,
+    "new_links": 647,
+    "cross_subject_links": 345,
+    "reused_questions": 0,
+    "question_types": {
+      "choice": 604
+    },
+    "retained_source_scope": "英语、生物、道德与法治、地理的选练入口均记录了教材来源。",
+    "verification": {
+      "release_sha256": "ec2ae4e938316c7e951fea3aa2744835bd337d43b718bd44444ac665f9997ec4",
+      "rust_tests": 193,
+      "clippy": true,
+      "format": true,
+      "coverage_tables": true,
+      "coverage_enforced": true,
+      "students": {
+        "http_requests": 5856,
+        "interrupted": 302,
+        "edges": 647,
+        "activities": 302,
+        "correct_grades": 1208,
+        "incorrect_grades_with_feedback": 604,
+        "completed_corrected_retries": 302,
+        "resumed_after_restart": 302,
+        "browser_graded": 604,
+        "browser_audio_plays": 0,
+        "browser_incorrect": 302,
+        "browser_history_resumed": 302,
+        "separate_platform_and_direct_url": 302,
+        "sole_direct_url": 0
+      },
+      "browser_run_totals": {
+        "cases": 303,
+        "grades": 606,
+        "new_media_playback_events": 0,
+        "reused_media_playback_events": 2,
+        "proof_sha256": "4391f854d682b41049e07645f86ba47dac1fb2bee84d10f0f0274d5c94930eea"
+      },
+      "sqlite_completed": 1212,
+      "windows_job": {
+        "project_edge_processes": 0,
+        "project_edge_profiles": 0,
+        "system_edge_processes_at_check": 0,
+        "windows_job_launches": 1
+      },
+      "edge_processes_at_independent_exit": 0,
+      "graph_endpoint_checks": 647,
+      "cross_subject_browser_checks": 345,
+      "linked_components": 1,
+      "isolated_topics": 0,
+      "within_subject_graph_browser_checks": 302,
+      "qa_attempts": {
+        "successful_jobs": 1,
+        "total_edge_jobs_launched_across_attempts": 1
+      }
+    }
+  },
   "next_focus": {
-    "subject": "优先九科登记 20,748 个知识点，20,748 个已有同页基础和迁移题。按版本和册次计，九科仍有 100 处待配，其余八科另有 664 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
+    "subject": "优先九科登记 21,050 个知识点，21,050 个已有同页基础和迁移题。按版本和册次计，九科仍有 100 处待配，其余八科另有 664 个在库点待配。逐册复核真实教材缺项，按能力继续配题和关联图谱。其余小语种最后补。",
     "remaining_work": "俄语八年级下册第 1–114 页已接入，含第 7 课全册自测及词汇表。人教版九年级上册修订教材印刷第 1–108 页全册已接入，含七课及 180 个书后词头。义教俄语课标课程目标、主题与话题已登记 53 项。义教俄语 2022 年版课标共 1,298 项已接入，含附录 4 印刷第 54–93 页全部 899 个词条。高中俄语必修第一册正文及书后词表印刷第 1–91 页已接入，共 853 个入口。必修第二册第 1–117 页已接入，共 1,661 个入口，含书后字母词表、主题词表和数词表。必修第三册正文及附录印刷第 1–118 页已接入。选择性必修第一册的四课及两类附录已接入印刷第 1–104 页。选择性必修第二册四课和两类册末词表已接入印刷第 1–99 页。选择性必修第三册第 1 课《俄罗斯》第 1–24 页已接入。该册教材标识为 3f36bcf6-c849-4b36-83c3-c2c538a78e80。第 2 课《我们的祖国——中国》印刷第 25–52 页已接入。第 3 课《太空旅行》印刷第 53–73 页已接入。第 74–98 页《自测》及第 99–105 页两份词表已接入，全册共 1,455 个入口。选择性必修第四册第 1–99 页共有 1,153 个入口，三组单元自测和两份书后词表已接入。继续查九年级下册修订本及高中俄语 2025 年日常修订课标全文。国家平台教材标识为 c2c5a5fb-12ea-27bf-cc0d-203da8b438d7，元数据列出 48 张预览。第 5–6 张目录确认六课主题、一课自测和词汇表。公开阅读目录列 123 张，已用同源书影核过第 43–114 页，页序为印刷页加 7。逐条对照课程标准和各版教材目录，补齐未入库的课内内容、已登记册次缺口和相关先修关系。实验、听说与实践活动按实际表现取证。俄语七上第 43–75 页已核对同版书影，全册印刷页均有原页入口。七下第 1–97 页全部对齐同版扫描，第 9–105 张直达 522 个教材入口所对应的印刷页。两册原配音频待复核。",
     "russian_grade8_lower_reader_source": {
       "reader_catalogue": "https://textbook.synaiv.com/book/c2c5a5fb-12ea-27bf-cc0d-203da8b438d7/",
