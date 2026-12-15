@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 32,827 个知识点和发展目标，以及 158,353 道诊断题。51,180 条关系包含 38,650 条学科内关系和 12,530 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 16,754 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 11,015 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,657 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 32,940 个知识点和发展目标，以及 158,643 道诊断题。51,393 条关系包含 38,763 条学科内关系和 12,630 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 16,867 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 11,120 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,671 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、历史、道德与法治增加 145 个选练入口。英语从两位朋友的介绍中分清谁想当飞行员。数学用反比例函数图象上的一点求系数，再算另一点的纵坐标。历史比较希腊城邦兴起与罗马共和国建立的先后。道德与法治看图找出小朋友为实现飞机设计师的梦想做了哪些事。新增 113 个知识点、290 道诊断题和 213 条图谱关系，其中 100 条跨学科。 [外研版英语五四六年级上册](content/textbooks/english-junior-fltrp-wusi-grade6-upper-page-practice.md) · [人教版旧版数学九年级下册](content/textbooks/math-pep-nine-lower-legacy-chapter-review.md) · [统编世界历史九年级上册](content/textbooks/history-pep-nine-upper-page-guide.md) · [统编道德与法治二年级下册](content/textbooks/civics-primary-pep-two-lower-continuous-reading.md)
 
 英语、数学、化学、生物增加 259 个选练入口。英语读建筑简介，从三个年份中找出竣工时间。数学从一万张纸的厚度估算一亿张纸能叠多高。化学先分清溶质和溶液的质量，再计算溶质的质量分数。生物区分观察记录中的事实与根据事实作出的推测。新增 170 个知识点、518 道诊断题和 330 条图谱关系，其中 160 条跨学科。 [沪教版英语五四九年级上册](content/textbooks/english-junior-shanghai-wusi-grade9-upper-page-practice.md) · [人教版数学四年级上册](content/textbooks/math-pep-four-upper-chapter-review.md) · [人教版化学九年级下册](content/textbooks/chemistry-pep-nine-lower-page-guide.md) · [冀少版生物学七年级上册](content/textbooks/biology-junior-hebei-seven-upper-continuous-reading.md)
 
