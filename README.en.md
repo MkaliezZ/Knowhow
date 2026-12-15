@@ -4,11 +4,13 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
-## R374 graph preview
+## R375 graph preview
 
-[115 worked exercises in Chinese](content/textbooks/cross-subject-practice-r374.md) connect the remaining 115 biology topics that lacked a path to another core subject. Across the nine core subjects, 535 topics still lack a direct or indirect path to another core subject in grade order.
+[170 worked exercises in Chinese](content/textbooks/cross-subject-practice-r375.md) connect the remaining 170 Chinese language topics that lacked a path to another core subject. Across the nine core subjects, 296 topics still lack a direct or indirect path to another core subject in grade order.
 
-[Graph verification and release handoff](handoff/windows/R374.md)
+R374 · [115 worked exercises in Chinese](content/textbooks/cross-subject-practice-r374.md)
+
+[Graph verification and release handoff](handoff/windows/R375.md)
 
 R373 · [105 worked exercises in Chinese](content/textbooks/cross-subject-practice-r373.md)
 
@@ -20,13 +22,13 @@ R370 · [19 exercises with answers in Chinese](content/textbooks/cross-subject-p
 
 [Edit a class yearbook](content/textbooks/english-civics-yearbook-r369.md) · [Grade 6 English practice index](content/textbooks/english-alternate-practice-r369.md)
 
-In the saved nine-subject directory, 315 of 989 resource IDs match at least one page-specific practice set. Multiple IDs can refer to one book, and a match may cover only part of a book. All 25,738 registered topics in these subjects have a same-subject link. Of these, 21,014 also have a direct link to another subject.
+In the saved nine-subject directory, 315 of 989 resource IDs match at least one page-specific practice set. Multiple IDs can refer to one book, and a match may cover only part of a book. All 25,738 registered topics in these subjects have a same-subject link. Of these, 21,187 also have a direct link to another subject.
 
 [Eight additional cross-subject exercises](content/textbooks/cross-subject-practice-r368.md)
 
-This branch collects the R348–R374 textbook and graph changes. It contains 41,811 knowledge points and developmental goals, 180,147 diagnostic questions and 69,777 links, including 22,143 across subjects. R369 adds 433 practice entries for English, physics, biology and civic education.
+This branch collects the R348–R375 textbook and graph changes. It contains 41,811 knowledge points and developmental goals, 180,147 diagnostic questions and 69,947 links, including 22,313 across subjects. R369 adds 433 practice entries for English, physics, biology and civic education.
 
-The snapshot has passed offline catalog and graph checks. [Browse 88 guides and validation notes](handoff/windows/R369.md) or [open the verified R349 release](https://github.com/MkaliezZ/Knowhow/tree/5ada3bd274bb7a20688aec8cfed4d48400660c11).
+The snapshot has passed offline catalog and graph checks. [Browse 88 guides and validation notes](handoff/windows/R369.md) or [open the verified R350 release](https://github.com/MkaliezZ/Knowhow/tree/2ad962e3be56c1906f411ef21a24197386286b71).
 
 ## R347 baseline and update history
 
