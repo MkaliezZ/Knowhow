@@ -108740,6 +108740,36 @@
       "unlocks": "geography.gded7-upper-symbols",
       "strength": "helpful",
       "reason": "把图上各个符号和说明栏中的名称逐一配对。"
+    },
+    {
+      "prerequisite": "geography.assign-wet-and-dry-sides-of-a-mountain-from-the-incoming-moist-flow",
+      "unlocks": "biology.match-plant-cover-comparisons-to-long-term-rainfall-rather-than-weather",
+      "reason": "先据湿润气流方向判断山坡，再选多年降水记录检验植被差异是否与长期水分条件相符。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-whole-route",
+      "unlocks": "geography.compare-total-crossing-and-nested-bridge-and-tunnel-lengths",
+      "reason": "在线段图上标明每个分量属于哪一段，读工程资料时就能排除重复计算。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "history.baghdad-market-cargo-provenance-hub-and-carriers-in-trade-map",
+      "unlocks": "geography.pair-resource-endowment-with-demand-to-test-regional-complementarity",
+      "reason": "把产地、集散地和经手人分栏，能检查互补地区之间是否已有货物流通的证据。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.check-which-outdoor-plan-an-english-forecast-changes",
+      "unlocks": "geography.separate-seasonal-tidal-and-weather-viewing-windows",
+      "reason": "英文预报给出的时间段可与潮时和季节条件交叉核对，缩小候选观赏时段。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.hear-which-booking-is-confirmed-and-which-is-on-standby",
+      "unlocks": "geography.identify-tourism-service-functions-and-itinerary-dependencies",
+      "reason": "从英文留言听出哪项服务仍在候补，才能沿行程找出需要备用安排的环节。",
+      "strength": "helpful"
     }
   ],
   "questions": [
