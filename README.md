@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 33,742 个知识点和发展目标，以及 160,663 道诊断题。52,889 条关系包含 39,565 条学科内关系和 13,324 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 17,669 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 11,849 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,671 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 34,020 个知识点和发展目标，以及 161,349 道诊断题。53,406 条关系包含 39,843 条学科内关系和 13,563 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 17,947 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 12,103 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,671 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、化学增加 343 个选练入口。英语练习用 How many 问数量，用 How much 问价格。数学从往返行程图上分清离家距离和累计路程。语文按发稿时间区分已经完成的事项和预计完成的事项。化学从球棍图中辨认原子，比较它们的连接方式。新增 278 个知识点、686 道诊断题和 517 条图谱关系，其中 239 条跨学科。 [人教版 PEP 英语三年级下册](content/textbooks/english-primary-pep-three-lower-page-practice.md) · [人教A版高中数学必修第一册](content/textbooks/math-pepa-required-one-chapter-review.md) · [统编语文八年级上册](content/textbooks/chinese-junior-pep-eight-upper-continuous-reading.md) · [苏教版高中化学选择性必修2 物质结构与性质](content/textbooks/chemistry-sujiao-structure-page-guide.md)
 
 英语、数学、语文、生物增加 308 个选练入口。英语结合流量和时长核对节水说法，再写出有依据的建议。数学用剪彩带和装书比较同一个除法算式中的余数该怎样处理。语文读调查资料，说明统计结果适用于哪些读者。生物根据图例和单位读图，区分观察结果与模型解释。新增 253 个知识点、616 道诊断题和 474 条图谱关系，其中 221 条跨学科。 [外研版高中英语必修第二册](content/textbooks/english-senior-fltrp-required-two-page-practice.md) · [冀教版数学四年级上册](content/textbooks/math-jijiao-four-upper-chapter-review.md) · [统编语文七年级上册](content/textbooks/chinese-junior-pep-seven-upper-continuous-reading.md) · [人教版生物必修1 分子与细胞](content/textbooks/biology-pep-cells-page-guide.md)
 

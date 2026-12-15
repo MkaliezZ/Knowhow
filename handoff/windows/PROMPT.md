@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 17,669 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 17,947 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、化学增加 343 个选练入口。英语练习用 How many 问数量，用 How much 问价格。数学从往返行程图上分清离家距离和累计路程。语文按发稿时间区分已经完成的事项和预计完成的事项。化学从球棍图中辨认原子，比较它们的连接方式。新增 278 个知识点、686 道诊断题和 517 条图谱关系，其中 239 条跨学科。 [人教版 PEP 英语三年级下册](../../content/textbooks/english-primary-pep-three-lower-page-practice.md) · [人教A版高中数学必修第一册](../../content/textbooks/math-pepa-required-one-chapter-review.md) · [统编语文八年级上册](../../content/textbooks/chinese-junior-pep-eight-upper-continuous-reading.md) · [苏教版高中化学选择性必修2 物质结构与性质](../../content/textbooks/chemistry-sujiao-structure-page-guide.md)
 
 英语、数学、语文、生物增加 308 个选练入口。英语结合流量和时长核对节水说法，再写出有依据的建议。数学用剪彩带和装书比较同一个除法算式中的余数该怎样处理。语文读调查资料，说明统计结果适用于哪些读者。生物根据图例和单位读图，区分观察结果与模型解释。新增 253 个知识点、616 道诊断题和 474 条图谱关系，其中 221 条跨学科。 [外研版高中英语必修第二册](../../content/textbooks/english-senior-fltrp-required-two-page-practice.md) · [冀教版数学四年级上册](../../content/textbooks/math-jijiao-four-upper-chapter-review.md) · [统编语文七年级上册](../../content/textbooks/chinese-junior-pep-seven-upper-continuous-reading.md) · [人教版生物必修1 分子与细胞](../../content/textbooks/biology-pep-cells-page-guide.md)
 
