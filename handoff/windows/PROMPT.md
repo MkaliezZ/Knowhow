@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 13,754 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 13,972 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、化学增加 365 个选练入口。英语从队员的具体行动中找出同伴感谢他的原因。数学用两排书比较“每排有几本”和“另一排有几本”，判断该用加法还是乘法。语文回到原文，用具体细节解释对人物的判断。化学对照图表和已知条件，判断反应中的能量变化。新增 218 个知识点、730 道诊断题和 425 条图谱关系，其中 207 条跨学科。 [外研版英语八下原页专练](../../content/textbooks/english-junior-fltrp-grade8-lower-page-practice.md) · [人教版数学二上按页探究与复习](../../content/textbooks/math-pep-two-upper-chapter-review.md) · [统编版语文七下逐页选练](../../content/textbooks/chinese-junior-pep-seven-lower-continuous-reading.md) · [苏教版化学选择性必修第一册化学反应原理](../../content/textbooks/chemistry-sujiao-principles-page-guide.md)
 
 英语、数学、语文、物理增加 277 个选练入口。英语结合上下文判断 visit 指实地参观还是浏览网站。数学用轴对称把途中必须经过直路的最短路线问题化成两点间的距离问题。语文对照报道中的人物、时间和事件，核实概括是否有原文依据。物理跟踪小球运动时的速度和高度，比较不同位置的动能和势能。新增 164 个知识点、554 道诊断题和 320 条图谱关系，其中 156 条跨学科。 [译林版英语八下原页专练](../../content/textbooks/english-junior-yilin-grade8-lower-page-practice.md) · [北师大版数学七下章首、复习与实践](../../content/textbooks/math-bnu-seven-lower-chapter-review.md) · [统编五四学制语文八上逐页选练](../../content/textbooks/chinese-junior-pep-54-eight-upper-continuous-reading.md) · [鲁科版物理必修第二册按页选练](../../content/textbooks/physics-luke-two-page-guide.md)
 
