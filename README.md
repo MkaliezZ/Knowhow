@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 36,143 个知识点和发展目标，以及 166,173 道诊断题。57,443 条关系包含 41,966 条学科内关系和 15,477 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 20,070 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 14,098 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 36,308 个知识点和发展目标，以及 166,561 道诊断题。57,762 条关系包含 42,131 条学科内关系和 15,631 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 20,235 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 14,263 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、语文、化学、道德与法治增加 194 个选练入口。英语读接力赛解说，区分暂时领先和裁判最终确认的赛果。语文读《村居》，把鸟的动作和岸边的春景放在一幅画里。化学分别用变化快慢和最终转化程度表述问题。道德与法治从同伴对话中分清新要求和新机会。新增 165 个知识点、388 道诊断题和 319 条图谱关系，其中 154 条跨学科。 [人教版初中英语九年级上册](content/textbooks/english-junior-pep-nine-upper-page-practice.md) · [统编语文二年级下册](content/textbooks/chinese-primary-pep-two-lower-continuous-reading.md) · [人教版高中化学选择性必修 1《化学反应原理》](content/textbooks/chemistry-pep-principles-page-guide.md) · [统编道德与法治七年级上册](content/textbooks/civics-pep-seven-upper-page-guide.md)
 
 英语、语文、生物、道德与法治增加 224 个选练入口。英语对照留学生访谈记录，区分观看前的猜测与受访者的原话。语文把小蝌蚪两次听到的外形线索合在一起，判断谁是妈妈。生物学对照两组温度的变化幅度，理解稳态。道德与法治从一段成长叙述中辨认两种并存的感受。新增 193 个知识点、448 道诊断题和 367 条图谱关系，其中 174 条跨学科。 [人教版高中英语选择性必修第二册](content/textbooks/english-senior-pep-selective-two-page-practice.md) · [统编语文二年级上册](content/textbooks/chinese-primary-pep-two-upper-continuous-reading.md) · [人教版高中生物学选择性必修 1《稳态与调节》](content/textbooks/biology-pep-regulation-page-guide.md) · [统编道德与法治七年级下册](content/textbooks/civics-pep-seven-lower-page-guide.md)
 
