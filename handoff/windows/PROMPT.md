@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 20,235 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 20,421 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、地理增加 208 个选练入口。英语用两位朋友不同的帮助方式解释同一个交友观点。数学用等间隔的观测值检验相邻两项的比是否恒定。语文读《燕子》，选取最能认出燕子的外形细节。地理观察瀑布照片，判断研究水能利用还要查哪些资料。新增 186 个知识点、416 道诊断题和 360 条图谱关系，其中 174 条跨学科。 [人教版初中英语八年级上册](../../content/textbooks/english-junior-pep-eight-upper-page-practice.md) · [人教 A 版高中数学选择性必修第二册](../../content/textbooks/math-pepa-selective-two-chapter-review.md) · [统编语文三年级下册](../../content/textbooks/chinese-primary-pep-three-lower-continuous-reading.md) · [中图版地理七年级下册（王民主编）](../../content/textbooks/geography-cmap-wang-seven-lower-page-guide.md)
 
 英语、语文、化学、道德与法治增加 194 个选练入口。英语读接力赛解说，区分暂时领先和裁判最终确认的赛果。语文读《村居》，把鸟的动作和岸边的春景放在一幅画里。化学分别用变化快慢和最终转化程度表述问题。道德与法治从同伴对话中分清新要求和新机会。新增 165 个知识点、388 道诊断题和 319 条图谱关系，其中 154 条跨学科。 [人教版初中英语九年级上册](../../content/textbooks/english-junior-pep-nine-upper-page-practice.md) · [统编语文二年级下册](../../content/textbooks/chinese-primary-pep-two-lower-continuous-reading.md) · [人教版高中化学选择性必修 1《化学反应原理》](../../content/textbooks/chemistry-pep-principles-page-guide.md) · [统编道德与法治七年级上册](../../content/textbooks/civics-pep-seven-upper-page-guide.md)
 
