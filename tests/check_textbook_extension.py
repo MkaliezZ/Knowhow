@@ -1,0 +1,86 @@
+"""Check the four R380 book additions against the R379 graph snapshot."""
+import argparse
+from collections import Counter
+import json
+import re
+from urllib.parse import parse_qs, urlsplit
+
+from check_graph_extension import analyze, files, load, require, resolve
+
+BASE = "5a13a76af73c6ebaf1d0b470bd8567a96e8dace4"
+INDEX = "content/textbooks/five-four-r380.json"
+
+
+def check(head):
+    base, head = resolve(BASE), resolve(head)
+    names = files(base)
+    require(files(head) == names, "Subject files changed")
+    manifest = json.loads(load(head, INDEX))
+    require(set(manifest) <= names and len(manifest) == 4, "Book list")
+    topics, edges, ids, seen = {}, set(), set(), set()
+    counts = Counter()
+    for name in sorted(names):
+        old_bytes, new_bytes = load(base, name), load(head, name)
+        new = json.loads(new_bytes)
+        for row in new["topics"]:
+            key = row["id"]
+            require(key not in topics, key)
+            topics[key] = row["subject"], row["grade"]
+        for edge in new["links"]:
+            pair = edge["prerequisite"], edge["unlocks"]
+            require(pair not in edges, pair)
+            edges.add(pair)
+        for question in new["questions"]:
+            require(question["id"] not in ids, question["id"])
+            ids.add(question["id"])
+        if name not in manifest:
+            require(old_bytes == new_bytes, f"Unexpected change {name}")
+            continue
+        old = json.loads(old_bytes)
+        book = manifest[name]
+        additions = new["questions"][len(old["questions"]):]
+        index = {t["id"]: t for t in old["topics"]}
+        pages = book["placements"]
+        require(len(additions) == 2 * len(pages), name)
+        seen_chapters = set()
+        for i, page in enumerate(pages):
+            key, entry = page["topic"], page["entry"]
+            subject, grade = topics[key]
+            require(subject == book["subject"] and grade == entry["grade"], key)
+            require(key not in seen and entry["chapter"] not in seen_chapters, key)
+            seen.add(key)
+            seen_chapters.add(entry["chapter"])
+            require(re.fullmatch("[a-f0-9]{64}", page["sha256"]), key)
+            if i:
+                for field in ("leaf", "printed"):
+                    require(page[field] == pages[i-1][field] + 1, (key, field))
+            reader = urlsplit(entry["reader"])
+            require(reader.hostname == "basic.smartedu.cn" and
+                    parse_qs(reader.query).get("contentId") == [book["book"]], key)
+            pic = urlsplit(entry["reference"])
+            require(re.fullmatch(r"r[123]-ndr\.ykt\.cbern\.com\.cn", pic.hostname or "") and
+                    f"/{book['book']}.t/" in pic.path and
+                    pic.path.endswith(f"/image/{page['leaf']}.jpg"), key)
+            require(re.search(rf"第\s*{page['printed']}\s*页", entry["location"]), key)
+            pair = additions[2*i:2*i+2]
+            require(entry["diagnostic_questions"] == [q["id"] for q in pair], key)
+            for j, q in enumerate(pair):
+                require(q["topic"] == key and q["textbook_only"] is True and
+                        q["transfer"] is bool(j) and q["type"] == "choice" and
+                        len(set(q["options"])) == len(q["options"]) == 4 and
+                        0 <= q["correct"] < 4 and all(q[k].strip() for k in
+                        ("prompt", "feedback", "hint")), q["id"])
+            index[key]["editions"].append(entry)
+            counts[subject] += 1
+        old["questions"].extend(additions)
+        require(old == new, f"Changes outside the registered additions in {name}")
+    require(counts == {"数学": 28, "英语": 21, "地理": 18, "物理": 18}, counts)
+    graph = analyze(topics, edges)
+    require(graph["missing"] == 0 and graph["core"] == 25738, graph)
+    return dict(tree=head, activities=counts, new_questions=len(seen)*2, graph=graph)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--head", default="HEAD")
+    print(json.dumps(check(parser.parse_args().head), ensure_ascii=False, indent=2))

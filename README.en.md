@@ -4,6 +4,14 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R380 textbook practice for the five-four curriculum
+
+[Page index in Chinese](content/textbooks/five-four-r380.md) covers selected pages of four books for grades 1 (mathematics), 3 (English), 8 (physics) and 7 (geography). Each of the 85 new entries has a basic question and a transfer question limited to the selected chapter.
+
+A grade 6 topic can now use junior secondary placement when a five-four edition explicitly supplies both grade and stage. The default remains primary school.
+
+The preview includes 41,811 topics and developmental goals, 180,317 diagnostic questions and 71,222 links. Within the saved core catalog, 319 of 989 resource identifiers match practice in the same subject. This does not establish whole-book coverage. For the nine priority subjects, 100 registered topic and volume combinations still lack page-specific practice. [Verification and integration](handoff/windows/R380.md)
+
 ## R379 graph preview
 
 [497 worked exercises in Chinese](content/textbooks/cross-subject-practice-r379.md) address the remaining mathematics and Chinese gaps. All 25,738 registered core topics have same-subject links and a directed path to or from a different core subject. Paths may include same-subject steps. This does not establish complete textbook coverage.
@@ -38,7 +46,7 @@ In the saved nine-subject directory, 315 of 989 resource IDs match at least one 
 
 This branch collects the R348–R379 textbook and graph changes. It contains 41,811 knowledge points and developmental goals, 180,147 diagnostic questions and 71,222 links, including 23,588 across subjects. R369 adds 433 practice entries for English, physics, biology and civic education.
 
-The snapshot has passed offline catalog and graph checks. [Browse 88 guides and validation notes](handoff/windows/R369.md) or [open the verified R351 release](https://github.com/MkaliezZ/Knowhow/tree/33f5f4d78fa70b6a4d3bf493d3000ec04513c00f).
+The snapshot has passed offline catalog and graph checks. [Browse 88 guides and validation notes](handoff/windows/R369.md) or [open the verified R353 release](https://github.com/MkaliezZ/Knowhow/tree/8a561e404b8938f74c874bfa784697e4d4f8230b).
 
 ## R347 baseline and update history
 

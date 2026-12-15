@@ -62,6 +62,23 @@ pub struct Topic {
 }
 
 impl Topic {
+    fn valid_stage(&self) -> bool {
+        let expected = band_for_grade(self.grade);
+        if expected.is_empty() || (self.grade == 0 && !self.is_observation_only()) {
+            return false;
+        }
+        // Grade six normally belongs to primary school. In a five-four
+        // curriculum the book itself must document the junior placement.
+        self.band == expected
+            || (self.grade == 6
+                && self.band == "初中"
+                && self.editions.iter().any(|edition| {
+                    edition.grade == Some(6)
+                        && edition.band.as_deref() == Some("初中")
+                        && edition.name.contains("五四学制")
+                }))
+    }
+
     pub fn is_observation_only(&self) -> bool {
         !self.observations.is_empty()
     }
@@ -1071,13 +1088,7 @@ impl Catalog {
                 graph.sources.contains_key(&topic.source),
                 "missing source for {id}"
             );
-            let expected_band = band_for_grade(topic.grade);
-            ensure!(
-                !expected_band.is_empty()
-                    && topic.band == expected_band
-                    && (topic.grade != 0 || topic.is_observation_only()),
-                "invalid stage for {id}"
-            );
+            ensure!(topic.valid_stage(), "invalid stage for {id}");
             ensure!(
                 [
                     &topic.title,
@@ -1585,6 +1596,34 @@ fn valid_id(id: &str) -> bool {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn junior_grade_six_requires_an_explicit_five_four_placement() {
+        let graph = Catalog::embedded().unwrap();
+        let mut topic = graph.topics["civics.school-life-junior-influence"].clone();
+        assert!(topic.valid_stage());
+        topic
+            .editions
+            .retain(|e| e.grade == Some(6) && e.band.as_deref() == Some("初中"));
+        let original = topic.editions[0].clone();
+        topic.editions = vec![original.clone()];
+        topic.editions[0].grade = None;
+        assert!(!topic.valid_stage());
+        topic.editions[0] = original.clone();
+        topic.editions[0].band = Some("小学".into());
+        assert!(!topic.valid_stage());
+        topic.editions[0] = original.clone();
+        topic.editions[0].name = "普通版".into();
+        assert!(!topic.valid_stage());
+        topic.editions[0] = original;
+        topic.grade = 5;
+        assert!(!topic.valid_stage());
+        topic.grade = 6;
+        topic.editions.clear();
+        assert!(!topic.valid_stage());
+        topic.band = "小学".into();
+        assert!(topic.valid_stage());
+    }
 
     #[test]
     fn field_lab_activities_keep_their_printed_pages_and_diagnostic_pairs() {
@@ -3681,6 +3720,7 @@ mod tests {
                 _ => &[],
             };
             let mut introductions = BTreeSet::new();
+            let mut selections = BTreeSet::new();
             let mut covered = BTreeSet::new();
             for topic in graph.topics.values().filter(|t| t.subject == "道德与法治") {
                 for entry in topic.editions.iter().filter(|entry| {
@@ -3721,7 +3761,40 @@ mod tests {
                         .unwrap();
                     assert_eq!(entry.grade, Some(grade));
                     let location: String = entry.location.split_whitespace().collect();
-                    if let Some(lesson) = lesson {
+                    if volume == "六年级下册" && unit.ends_with(" · 分册选练") {
+                        // Supplements never count toward the required numbered lessons.
+                        let chapter = entry.chapter.as_deref().unwrap();
+                        let file = printed + pdf_prefix_pages;
+                        assert!(selections.insert(file));
+                        if matches!(file, 87 | 88) {
+                            let map = if file == 87 {
+                                "世界地形图"
+                            } else {
+                                "世界的国家和地区图"
+                            };
+                            assert!(
+                                chapter
+                                    .starts_with(&format!("附图·{map} · 附图（文件第{file}页）"))
+                            );
+                            assert!(location.starts_with(&format!(
+                                "附图（原件无印刷页码，PDF文件第{file}页）。"
+                            )));
+                        } else {
+                            let n = chapter
+                                .strip_prefix('第')
+                                .unwrap()
+                                .split_once('课')
+                                .unwrap()
+                                .0
+                                .parse::<usize>()
+                                .unwrap();
+                            assert!(
+                                lessons.contains(&n)
+                                    && (starts[n - 1]..starts[n]).contains(&printed)
+                            );
+                            assert!(location.starts_with(&format!("印刷第{printed}页")));
+                        }
+                    } else if let Some(lesson) = lesson {
                         assert!(lessons.contains(&lesson), "{volume} {unit}");
                         assert!(printed >= starts[lesson - 1]);
                         assert!(
@@ -3729,7 +3802,12 @@ mod tests {
                             "{volume} {unit} 印刷第 {printed} 页"
                         );
                         assert!(
-                            location.contains(&format!("印刷第{printed}页")),
+                            location.contains(&format!("印刷第{printed}页"))
+                                || (volume == "一年级下册"
+                                    && location.starts_with(&format!(
+                                        "教材第{printed}页（PDF文件第{}页）。",
+                                        printed + pdf_prefix_pages
+                                    ))),
                             "{volume} {unit} 页码说明与原图不符：{}",
                             entry.location
                         );
@@ -3740,9 +3818,16 @@ mod tests {
                             .position(|&page| page == printed)
                             .unwrap_or_else(|| panic!("{volume} {unit} 第{printed}页缺少编号课名"));
                         let heading = ["第一单元", "第二单元", "第三单元", "第四单元"][index];
-                        assert!(unit.starts_with(heading) && starts.contains(&(printed + 1)));
                         let file = printed + pdf_prefix_pages;
                         let chapter = entry.chapter.as_deref().unwrap();
+                        assert!(starts.contains(&(printed + 1)));
+                        assert!(
+                            unit.starts_with(heading)
+                                || (volume == "一年级下册"
+                                    && unit == "看图说一说 · 我的选择与行动"
+                                    && chapter.starts_with(heading)
+                                    && chapter.contains(&format!("单元导页第{printed}页")))
+                        );
                         assert!(
                             chapter.starts_with(heading)
                                 || chapter.contains("单元导读")
@@ -3783,6 +3868,10 @@ mod tests {
             if matches!(volume, "三年级上册" | "四年级上册") || !introductions.is_empty()
             {
                 assert_eq!(introductions, openers.iter().copied().collect(), "{volume}");
+            }
+            if volume == "六年级下册" {
+                assert_eq!(selections.len(), 62);
+                assert!(selections.contains(&87) && selections.contains(&88));
             }
             assert_eq!(covered, lessons.collect(), "{volume}");
         }

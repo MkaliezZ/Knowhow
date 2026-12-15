@@ -4585,6 +4585,89 @@ fn check_english_page_practice(
                 ("Grammar", &[106, 107]),
             ],
         ),
+        asset if asset == FLTRP_SENIOR_REQUIRED3.asset => (
+            "fltrp-required-three-source",
+            &[
+                ("Unit 1 Knowing me, knowing you", &[3, 5, 9, 11, 12, 15]),
+                ("Unit 2 Making a difference", &[19, 21, 25, 27, 28, 31]),
+                ("Unit 3 The world of science", &[35, 37, 40, 43, 44, 47]),
+                ("Unit 4 Amazing art", &[51, 53, 57, 59, 60, 63]),
+                ("Unit 5 What an adventure!", &[67, 69, 73, 75, 76, 79]),
+                ("Unit 6 Disaster and hope", &[83, 85, 89, 91, 92, 95]),
+                (
+                    "Learning aid",
+                    &[115, 118, 120, 122, 124, 126, 127, 129, 130, 132, 133],
+                ),
+            ],
+        ),
+        asset if asset == FLTRP_SENIOR_SELECTIVE1.asset => (
+            "fltrp-selective-one-source",
+            &[
+                ("Unit 1 Laugh out loud!", &[3, 4, 9, 11, 12, 15]),
+                ("Unit 2 Onwards and upwards", &[19, 20, 24, 27, 28, 31]),
+                ("Unit 3 Faster, higher, stronger", &[35, 36, 41, 43, 44, 47]),
+                ("Unit 4 Meeting the muse", &[51, 52, 57, 59, 60, 63]),
+                ("Unit 5 Revealing nature", &[67, 68, 73, 75, 76, 79]),
+                ("Unit 6 Nurturing nature", &[83, 84, 88, 89, 91, 92, 95]),
+                (
+                    "Learning aid",
+                    &[106, 108, 110, 112, 114, 116, 118, 120, 123, 125],
+                ),
+            ],
+        ),
+        asset if asset == FLTRP_SENIOR_SELECTIVE2.asset => (
+            "fltrp-selective-two-source",
+            &[
+                ("Unit 1 Growing up", &[3, 4, 9, 11, 12, 15]),
+                ("Unit 2 Improving yourself", &[19, 20, 25, 27, 28, 31]),
+                ("Unit 3 Times change!", &[35, 36, 41, 43, 44, 47]),
+                ("Unit 4 Breaking boundaries", &[51, 52, 57, 59, 60, 63]),
+                ("Unit 5 A delicate world", &[67, 68, 71, 75, 76, 79]),
+                ("Unit 6 Survival", &[83, 84, 89, 91, 92, 95]),
+                (
+                    "Learning aid",
+                    &[106, 109, 110, 114, 116, 118, 121, 123, 125],
+                ),
+            ],
+        ),
+        asset if asset == FLTRP_SENIOR_SELECTIVE3.asset => (
+            "fltrp-selective-three-source",
+            &[
+                ("Unit 1 Face values", &[3, 4, 8, 11, 12, 15]),
+                ("Unit 2 A life’s work", &[19, 20, 25, 27, 28, 31]),
+                ("Unit 3 War and peace", &[35, 36, 40, 43, 44, 47]),
+                ("Unit 4 A glimpse of the future", &[51, 52, 56, 59, 60, 63]),
+                ("Unit 5 Learning from nature", &[67, 68, 73, 75, 76, 79]),
+                ("Unit 6 Nature in words", &[83, 84, 89, 91, 92, 95]),
+                ("Learning aid", &[109, 112, 116, 119, 124]),
+            ],
+        ),
+        asset if asset == FLTRP_SENIOR_SELECTIVE4.asset => (
+            "fltrp-selective-four-source",
+            &[
+                ("Unit 1 Looking forwards", &[3, 4, 11, 12, 15]),
+                ("Unit 2 Lessons in life", &[19, 20, 24, 27, 28, 31]),
+                ("Unit 3 The world meets China", &[35, 36, 41, 43, 44, 47]),
+                ("Unit 4 Everyday economics", &[51, 52, 57, 59, 60, 63]),
+                ("Unit 5 Into the unknown", &[67, 68, 72, 75, 76, 79]),
+                ("Unit 6 Space and beyond", &[83, 84, 89, 91, 92, 95]),
+                (
+                    "Learning aid",
+                    &[107, 112, 116, 118, 121, 123, 125, 127, 130, 133],
+                ),
+            ],
+        ),
+        asset if asset == SHANGHAI_GRADE9_LOWER_2013.asset => (
+            "she54-nine-lower-distinct",
+            &[
+                ("Unit 1 Great explorations", &[2, 4, 5, 9, 12, 15]),
+                ("Unit 2 Culture shock", &[18, 20, 21, 25, 32]),
+                ("Unit 3 The environment", &[34, 36, 37, 40, 41, 44, 47]),
+                ("Unit 4 Natural disasters", &[50, 52, 53, 56, 64]),
+                ("Unit 5 Sport", &[66, 68, 69, 73, 79]),
+                ("Unit 6 Caring for your health", &[82, 84, 85, 89, 96]),
+            ],
+        ),
         _ => return Ok(0),
     };
     let mut pending = BTreeMap::new();
@@ -4629,10 +4712,16 @@ fn check_english_page_practice(
                     && entry.band.as_deref() == Some(volume.band)
                     && entry.grade_range.is_none()
                     && entry.reader.as_deref() == Some(book.reader.as_str())
-                    && entry
-                        .reference
-                        .as_deref()
-                        .is_some_and(|url| matches_reference(page, url))
+                    && entry.reference.as_deref().is_some_and(|url| {
+                        matches_reference(page, url)
+                            || (volume.asset == SHANGHAI_GRADE9_LOWER_2013.asset
+                                && volume.asset.split_once(".t/").is_some_and(|(id, _)| {
+                                    let file_page = page + volume.image_offset;
+                                    url == format!(
+                                        "https://jks-ai.bdfz.net/pdf/{id}#page={file_page}"
+                                    )
+                                }))
+                    })
                     && entry
                         .chapter
                         .as_deref()
@@ -5032,20 +5121,59 @@ fn check_english_textbook_with_reference(
         "{label}单元词表或 A–Z 的逐页词项数量不符"
     );
     let practice_count = check_english_page_practice(graph, book, volume, &matches_reference)?;
-    let placement_count = graph
+    // Supplementary reading reuses a unit but has its own pair of questions.
+    let expected_readings = match volume.asset {
+        a if a == ENGLISH_PEP_GRADE6_LOWER_2013.asset => 7,
+        a if a == ENGLISH_YILIN_GRADE9_LOWER_2013.asset => 5,
+        a if a == YILIN_PRIMARY_GRADE5_UPPER.asset
+            || a == YILIN_PRIMARY_GRADE5_LOWER.asset
+            || a == YILIN_PRIMARY_GRADE6_UPPER.asset =>
+        {
+            16
+        }
+        a if a == YILIN_PRIMARY_GRADE6_LOWER_2013.asset => 15,
+        _ => 0,
+    };
+    let mut readings = BTreeSet::new();
+    let mut placement_count = 0;
+    for placement in graph
         .topics
         .values()
         .flat_map(|topic| &topic.editions)
-        .filter(|placement| {
-            placement.name == book.edition
-                && placement.volume == book.volume
-                && (!volume.indexed_units_only
-                    || placement
-                        .unit
+        .filter(|p| p.name == book.edition && p.volume == book.volume)
+    {
+        let unit = placement.unit.as_deref().unwrap_or_default();
+        let related = unit.strip_suffix(" · 关联阅读");
+        let paged = unit.split_once(" · 分页阅读第");
+        if let Some(parent) = related.or_else(|| paged.map(|(name, _)| name)) {
+            let page = placement
+                .location
+                .strip_prefix("印刷第")
+                .and_then(|s| s.split_once('页'))
+                .and_then(|(n, _)| n.parse::<u16>().ok())
+                .with_context(|| format!("{label} {unit} 缺印刷页"))?;
+            ensure!(
+                units
+                    .get(parent)
+                    .is_some_and(|&(first, last, _)| (first..=last).contains(&page))
+                    && paged.is_none_or(|(_, suffix)| suffix == format!("{page}页"))
+                    && readings.insert(page)
+                    && placement.diagnostic_questions.len() == 2
+                    && placement.reader.as_deref() == Some(volume.reader)
+                    && placement
+                        .reference
                         .as_deref()
-                        .is_some_and(|unit| units.contains_key(unit)))
-        })
-        .count();
+                        .is_some_and(|url| matches_reference(page, url)),
+                "{label} {unit} 第{page}页阅读与原册不匹配"
+            );
+        } else if !volume.indexed_units_only || units.contains_key(unit) {
+            placement_count += 1;
+        }
+    }
+    ensure!(
+        readings.len() == expected_readings,
+        "{label}关联阅读数量不符"
+    );
     for term in volume.alphabetical_only {
         ensure!(
             alphabetical.remove(term).is_some() && !words.contains_key(term),
@@ -9199,6 +9327,46 @@ mod tests {
                 ("选择性必修", 19),
                 ("选修（提高类）", 4)
             ])
+        );
+    }
+
+    #[test]
+    fn extra_english_readings_require_their_own_pages_and_pairs() {
+        let mut graph = Catalog::embedded().unwrap();
+        english_yilin_primary_grade5_upper(&graph).unwrap();
+        english_fltrp_senior_required3(&graph).unwrap();
+
+        let reading = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|p| {
+                p.reader.as_deref() == Some(YILIN_PRIMARY_GRADE5_UPPER.reader)
+                    && p.unit
+                        .as_deref()
+                        .is_some_and(|s| s.contains(" · 分页阅读第"))
+            })
+            .unwrap();
+        reading.reference = Some(ENGLISH_PEP_GRADE6_LOWER_2013.reader.to_owned());
+        assert!(
+            english_yilin_primary_grade5_upper(&graph)
+                .is_err_and(|e| e.to_string().contains("阅读与原册不匹配"))
+        );
+
+        let practice = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|p| {
+                p.reader.as_deref() == Some(FLTRP_SENIOR_REQUIRED3.reader)
+                    && p.unit
+                        .as_deref()
+                        .is_some_and(|s| s.ends_with(" · 原页专练"))
+            })
+            .unwrap();
+        practice.diagnostic_questions.pop();
+        assert!(
+            english_fltrp_senior_required3(&graph).is_err_and(|e| e.to_string().contains("缺题组"))
         );
     }
 
