@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 22,171 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 22,311 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、物理、生物、道德与法治增加 140 个选练入口。英语用一条景物细节解释想去某地的理由。物理从彩带上不同标记开始起伏的先后判断扰动传向哪一端。生物学把题中的判断与教材图文逐项对照，指出支持判断的证据。道德与法治从钱学森的回忆中找出能说明中学生活影响的细节。新增 140 个知识点、280 道诊断题和 308 条图谱关系，其中 168 条跨学科。 [人教版 PEP 英语六年级上册](../../content/textbooks/english-pep-six-upper-page-practice.md) · [高中物理机械波与家庭电路选段](../../content/textbooks/physics-jiaoke-waves-shanghai-home-guide.md) · [初中生物学三册选段](../../content/textbooks/biology-junior-three-intervals-reading.md) · [小学及五四学制道德与法治四册选段](../../content/textbooks/civics-four-school-life-segments.md)
 
 英语、语文、历史、地理增加 98 个选练入口。英语对读两份朋友介绍，找出共同点并用 both 表达。语文读《北京的春节》，想一想删去摊上的春联和年画，读者还能从哪些细节看出快过年了。历史对照冯子材小传和注释，区分钦州的历史归属和今天的行政区划。地理比较塔拉滩同地同季的植被盖度，区分首尾变化和中途回落。新增 98 个知识点、196 道诊断题和 216 条图谱关系，其中 118 条跨学科。 [人教版 PEP 英语五年级上册](../../content/textbooks/english-pep-five-upper-page-practice.md) · [统编语文六年级下册](../../content/textbooks/chinese-primary-pep-six-lower-2019-continuous-reading.md) · [统编历史八上和选择性必修 1 选段](../../content/textbooks/history-social-records-two-segments.md) · [地理四册区域案例选段](../../content/textbooks/geography-regional-evidence-four-segments.md)
 
