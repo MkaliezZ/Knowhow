@@ -4,6 +4,14 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
+## R367 开发快照
+
+本分支汇总 R348 至 R367 的教材与图谱改动。当前有 40,986 个知识点和发展目标、178,305 道诊断题、67,794 条关系，其中 20,985 条跨科。最新一批增加英语五下、数学二上、物理八下和高中化学选择性必修第二册共 414 个选练入口。
+
+[80 份分册导读与验收范围](handoff/windows/R367.md) · [已验收主线 R347](https://github.com/MkaliezZ/Knowhow/tree/20db76291b4420b35307f646e421d548388b8785)
+
+## R347 主线基准与更新记录
+
 当前收录 23 个领域的 36,821 个知识点和发展目标，以及 167,843 道诊断题。58,753 条关系包含 42,644 条学科内关系和 16,109 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 20,748 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 14,777 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
 
 英语、语文、物理、道德与法治增加 225 个选练入口。英语读文化遗产保护工程年表，核对求助、开工和完工的年份。语文读《乡下人家》，找出鸡鸭各自的活动和地点。物理从导言进入运动学，导言与正文分别核对页码。道德与法治用广场调查记录判断分时使用场地的建议是否有效。新增 168 个知识点、450 道诊断题和 334 条图谱关系，其中 166 条跨学科。 [人教版高中英语必修第二册](content/textbooks/english-pep-senior-required-two-page-practice.md) · [统编语文四年级下册](content/textbooks/chinese-primary-pep-four-lower-continuous-reading.md) · [粤教版高中物理必修第一册](content/textbooks/physics-yue-required-one-page-guide.md) · [统编道德与法治八年级上册](content/textbooks/civics-pep-eight-upper-page-guide.md)

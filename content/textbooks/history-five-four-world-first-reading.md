@@ -1,0 +1,141 @@
+# 看图例，读年表，核对史料
+
+在历史中按学校用书选择八年级或九年级，打开「统编历史（五四学制·2022课标修订教材）」中的「世界历史第一册」。[国家平台整册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2199dc10-e0b3-4f08-aa25-38580e6d0e39&catalogType=tchMaterial&subCatalog=dzjc)。
+
+印刷第 2 至 128 页每页一组基础题和迁移题。前 12 页保留原练习。第 14 至 128 页与统编九上对应页逐页核对后沿用原题，两册复习时会遇到同一道题。文件页比印刷页大 5。
+
+翻到第 44 页。两个城市在图上用一样大的圆点表示，能据此判断人口一样多吗？读图例时，先查符号表示城市位置，还是同时表示人口规模。
+
+读第 124 页时，找出年表中两个地区同一时期发生的事。若要说明两件事有联系，还需要哪些人员、物品或消息往来的记录？
+
+## 选练目录
+
+| 教材页 | 练习 |
+|---|---|
+| [第2页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/7.jpg) | 在早期文明时间线上保留约数和区分两类纪年 |
+| [第3页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/8.jpg) | 并列多个文明的时间线时，不用先后直接证明传播 |
+| [第4页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/9.jpg) | 区分化石发现日期、标本年代与骨骼支持的结论 |
+| [第5页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/10.jpg) | 区分早期农业图的区域底色、物种图标和未展示信息 |
+| [第6页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/11.jpg) | 分开判断陶器的用途和聚落的居住情况 |
+| [第7页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/12.jpg) | 用史前绘画区分画面所见与作者意图的推断 |
+| [第8页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/13.jpg) | 辨认碳十四测年适用对象与遗址年代之间的关系 |
+| [第9页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/14.jpg) | 用两河地图和渠系遗存理解早期城市国家兴起 |
+| [第10页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/15.jpg) | 分清滚印实物与展开印文 |
+| [第11页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/16.jpg) | 分别使用法典条文和经济记录研究规范与实际发生频率 |
+| [第12页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/17.jpg) | 从古代谚语中分辨行为主张和生活实况 |
+| [第13页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2199dc10-e0b3-4f08-aa25-38580e6d0e39.t/zh-CN/1787020571991/transcode/image/18.jpg) | 分辨史诗中英雄的经历和古城遗址记录 |
+| [第14页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=19) | 用铭刻、纸草和历法认识古埃及文化成就 |
+| [第15页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=20) | 给古埃及展签分别标明陵墓修建年代和称号的时代 |
+| [第16页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=21) | 用“抄本”图注记录古代铭文的传递链 |
+| [第17页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=22) | 分开核对古代城市的贸易与知识中心功能 |
+| [第18页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=23) | 从印度河古城遗址认识城市规划及证据限度 |
+| [第19页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=24) | 从印度河古城遗址认识城市规划及证据限度 |
+| [第20页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=25) | 用铭文、抄本和译本识别古代印度文化及传播 |
+| [第21页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=26) | 分别取证艺术风格融合和传播路线 |
+| [第22页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=27) | 在早期文明时间线上保留约数和区分两类纪年 |
+| [第23页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=28) | 比较雅典与斯巴达的治理特点和社会结构 |
+| [第24页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=29) | 用地形、海路和遗址定位古希腊多个城邦 |
+| [第25页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=30) | 沿岸标记和内陆范围 |
+| [第26页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=31) | 用权利资格和议事资料理解雅典民主及其局限 |
+| [第27页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=32) | 用分期地图说明亚历山大帝国与文化交流 |
+| [第28页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=33) | 雕塑表现与竞赛规则证据 |
+| [第29页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=34) | 戏剧题材和公开演出场合 |
+| [第30页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=35) | 建城传说与遗址年代 |
+| [第31页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=36) | 职官名录和实际权限 |
+| [第32页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=37) | 区分凯撒掌权、屋大维统治和罗马帝国开端 |
+| [第33页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=38) | 到访记载与使者身份 |
+| [第34页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=39) | 区分罗马帝国分裂、西罗马灭亡与东部政权延续 |
+| [第35页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=40) | 节庆天数与公共开支证据 |
+| [第36页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=41) | 从同一条时间轴分出法兰克国家和拜占庭法制两条线索 |
+| [第37页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=42) | 用世纪标记辨认西欧城市复兴与大学兴起的先后 |
+| [第38页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=43) | 用克洛维与教会材料理解法兰克王国早期治理 |
+| [第39页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=44) | 分读查理曼帝国图中的早期面积和稍后的分割线 |
+| [第40页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=45) | 用效忠、封授与义务材料理解西欧封君封臣关系 |
+| [第41页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=46) | 用庄园土地、劳役和法庭档案理解乡村生活 |
+| [第42页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=47) | 区分庄园法庭文书所列收费条件与实际判决 |
+| [第43页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=48) | 分别标注西蒙的身份主张、陪审认定和个案效力 |
+| [第44页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=49) | 从主要城市点位图读分布，不用等大圆点排人口 |
+| [第45页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=50) | 从大学章程与课表理解中古欧洲大学兴起 |
+| [第46页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=51) | 用行会与市场档案解释市民行业的形成 |
+| [第47页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=52) | 区分当时的罗马自称与后世使用的拜占庭名称 |
+| [第48页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=53) | 用1204年和1453年材料区分拜占庭不同时期的危机 |
+| [第49页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=54) | 区分查士丁尼法典汇编及其后来的传播 |
+| [第50页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=55) | 用镶嵌画、教堂与手稿辨认拜占庭文化传承 |
+| [第51页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=56) | 区分查士丁尼法典汇编及其后来的传播 |
+| [第52页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=57) | 并列多个文明的时间线时，不用先后直接证明传播 |
+| [第53页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=58) | 在跨区域历史年表上区分约略同世纪与可证的先后 |
+| [第54页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=59) | 用遗物与文献辨认大和政权及早期东亚交往 |
+| [第55页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=60) | 用大化改新的土地、行政与赋役材料认识制度改革 |
+| [第56页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=61) | 先定位惠日等人的建议，再寻找实际采用的后续证据 |
+| [第57页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=62) | 用诗歌与行程资料分别研究唐代中日交往 |
+| [第58页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=63) | 区分伊斯兰教兴起、迁徙和阿拉伯半岛基本统一 |
+| [第59页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=64) | 用分期地图辨认阿拉伯帝国扩张与治理变化 |
+| [第60页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=65) | 从巴格达译本与著作理解阿拉伯文化交流和创新 |
+| [第61页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=66) | 用数字和纸张案例区分起源、传播和本地采用 |
+| [第62页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=67) | 沿图例区分跨地区商路和同一时期的政治疆界 |
+| [第63页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=68) | 把曼萨·穆萨手持金块的构图用作地图表现史证据 |
+| [第64页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=69) | 比较加纳、马里与桑海的时序和城市中心 |
+| [第65页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=70) | 用安第斯道路、梯田和结绳资料认识印加治理 |
+| [第66页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=71) | 用湖区城市和农田遗迹解释阿兹特克的地方适应 |
+| [第67页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=72) | 从印加道路图中分清现代底图和历史路线 |
+| [第68页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=73) | 区分同一时期的生产变化与思想文化变化 |
+| [第69页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=74) | 分别用航路和当地社会记录说明世界联系及其代价 |
+| [第70页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=75) | 用地租合同与销售账目辨认西欧商品化农业 |
+| [第71页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=76) | 用身份与收入来源的变化理解西欧新兴社会群体 |
+| [第72页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=77) | 从具体作品线索理解文艺复兴的人文关怀 |
+| [第73页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=78) | 用意大利与英格兰作品的出处解释文艺复兴的扩展 |
+| [第74页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=79) | 用印本和发行材料理解印刷与阅读范围扩大 |
+| [第75页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=80) | 区分新航路开辟的商业动机、资助与技术条件 |
+| [第76页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=81) | 区分新航路开辟的商业动机、资助与技术条件 |
+| [第77页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=82) | 区分哥伦布向西航行的目的与1492年的实际到达地 |
+| [第78页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=83) | 给跨大西洋传播标方向并区分不同群体所受影响 |
+| [第79页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=84) | 分开记录航行者到达的地区、当时认识和后来的命名 |
+| [第80页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=85) | 按港口、矿场和种植园比较葡萄牙与西班牙的早期殖民 |
+| [第81页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=86) | 用分期地图和海权记录理解英、荷、法的殖民竞争 |
+| [第82页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=87) | 用特许文件辨认殖民公司的商业与治理权力 |
+| [第83页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=88) | 把三角贸易示意中的货物流向与被强迫迁移的人分开标注 |
+| [第84页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=89) | 核对强迫迁移人数和人口损失估计是否重叠 |
+| [第85页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=90) | 读有口径的人口变化资料，比较殖民对不同地区的影响 |
+| [第86页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=91) | 按标注年份辨认历史时间轴上的实际间隔 |
+| [第87页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=92) | 把国家、历史文件和要解释的制度问题逐行对齐 |
+| [第88页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=93) | 从征税与拘禁争议理解英国王权和议会的冲突 |
+| [第89页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=94) | 把财政压力、重开议会与英国内战放入因果链 |
+| [第90页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=95) | 用1649、1653和1660标记英国革命的政体反复 |
+| [第91页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=96) | 从1689年《权利法案》的条款理解君主立宪制初步建立 |
+| [第92页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=97) | 区分英格兰与苏格兰共戴一君和正式合并 |
+| [第93页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=98) | 用税法与集体抵制证据认识北美殖民冲突的起因 |
+| [第94页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=99) | 把莱克星顿冲突与大陆军组建区分为开战和组织阶段 |
+| [第95页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=100) | 区分萨拉托加转折、法美合作、约克镇战事与外交承认 |
+| [第96页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=101) | 用邦联与制宪文献说明美国联邦体制的形成 |
+| [第97页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=102) | 用1787年宪法辨认权力分立、相互制约与参与局限 |
+| [第98页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=103) | 用启蒙著作区分论证主张、传播和政治影响 |
+| [第99页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=104) | 按代表表决争议和民众行动区分1789年法国革命的开端 |
+| [第100页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=105) | 对读《人权宣言》与1791年宪法中的权利原则和政治门槛 |
+| [第101页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=106) | 区分拿破仑的民事法典、执政权和帝国建立 |
+| [第102页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=107) | 把法国对外战争的制度传播、占领和抵抗分开分析 |
+| [第103页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=108) | 从歌曲传播记录区分创作地点与后来得名的缘由 |
+| [第104页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=109) | 用时间轴的动词区分动力应用与机车试车 |
+| [第105页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=110) | 辨认1848年《共产党宣言》的主题和历史地位 |
+| [第106页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=111) | 按工序解释英国棉纺织技术的连续革新 |
+| [第107页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=112) | 区分家庭手工业和机器工厂生产 |
+| [第108页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=113) | 用客货、线路和运费证据解释蒸汽铁路改变区域联系 |
+| [第109页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=114) | 用地域、动力和产业资料解释英国先发与工业化扩散 |
+| [第110页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=115) | 把工业革命史料中的“现在”放回作者写作年代 |
+| [第111页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=116) | 区分早期社会主义构想与工人针对直接处境的抗争 |
+| [第112页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=117) | 用产量、工时、工资与居住证据区分经济增长和生活变化 |
+| [第113页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=118) | 用调查著作、交往与组织文献解释马克思恩格斯的合作 |
+| [第114页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=119) | 用调查著作、交往与组织文献解释马克思恩格斯的合作 |
+| [第115页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=120) | 区分《资本论》第一卷出版与后续各卷整理出版 |
+| [第116页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=121) | 辨认1848年《共产党宣言》的主题和历史地位 |
+| [第117页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=122) | 从跨国援助材料分辨组织成立前已有的联系 |
+| [第118页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=123) | 从成立大会与跨国文件辨认第一国际的组织方式 |
+| [第119页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=124) | 用法令、实施档案和同时代论著分析巴黎公社 |
+| [第120页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=125) | 按3月与5月的证据区分巴黎公社形成、选举和失败 |
+| [第121页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=126) | 用组织决议、工人行动与纪念时间区分八小时工作诉求的传播 |
+| [第122页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=127) | 用翻译、会议和演唱资料展示《国际歌》在中国的传播 |
+| [第123页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=128) | 用可追溯的谱本区分《国际歌》作词、谱曲与传播 |
+| [第124页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=129) | 从同时期的跨地区事件中检验能否建立历史联系 |
+| [第125页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=130) | 从出版背景、术语和读者记录研读《共产党宣言》 |
+| [第126页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=131) | 用分期年表定位古埃及统一、王朝和外来统治 |
+| [第127页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=132) | 用800年和843年材料区分查理加冕与帝国分割 |
+| [第128页](https://jks-ai.bdfz.net/pdf/2199dc10-e0b3-4f08-aa25-38580e6d0e39#page=133) | 分别阅读《独立宣言》的建国主张、政治原则和实际适用 |

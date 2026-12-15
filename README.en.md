@@ -4,7 +4,13 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
-## Current coverage
+## R367 development snapshot
+
+This branch collects the R348–R367 textbook and graph changes. It contains 40,986 knowledge points and developmental goals, 178,305 diagnostic questions and 67,794 links, including 20,985 across subjects. The latest batch adds 414 practice entries for English, mathematics, physics and chemistry.
+
+The snapshot has passed offline catalog and graph checks. [Browse 80 guides and validation notes](handoff/windows/R367.md) or [open the verified R347 baseline](https://github.com/MkaliezZ/Knowhow/tree/20db76291b4420b35307f646e421d548388b8785).
+
+## R347 baseline and update history
 
 The catalog has 36,821 knowledge points and developmental goals, 167,843 diagnostic questions, and 58,753 links across 23 domains. Of those links, 16,109 connect different subjects. The nine priority subjects have 100 registered topic and volume placements still awaiting paired questions.
 

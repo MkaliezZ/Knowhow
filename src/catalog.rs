@@ -1842,8 +1842,8 @@ mod tests {
                 "英语",
                 "人教版 PEP（三年级起点·新教材）",
                 "五年级上册",
-                Images(PEP_FIVE_UPPER_ASSET),
-                85,
+                PdfOrImages(PEP_FIVE_UPPER_ASSET),
+                131,
             ),
             (
                 "语文",
@@ -1919,8 +1919,8 @@ mod tests {
                 "英语",
                 "人教版 PEP（三年级起点·新教材）",
                 "六年级上册",
-                Images("9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155"),
-                70,
+                PdfOrImages("9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155"),
+                131,
             ),
             (
                 "语文",
@@ -1982,8 +1982,8 @@ mod tests {
                 "生物",
                 "人教版（2022课标）",
                 "八年级下册",
-                Images("f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622"),
-                61,
+                PdfOrImages("f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84.t/zh-CN/1772437406622"),
+                113,
             ),
             (
                 "历史",

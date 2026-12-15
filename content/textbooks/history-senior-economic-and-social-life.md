@@ -1,6 +1,6 @@
 # 统编版《经济与社会生活》逐页选练
 
-选择历史、高中、高二和本册后，可按章节或题组名称进入练习。本册现登记 85 个知识点，均已配齐本册同一原页的基础题和迁移题，分布在 59 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=dzjc)
+选择历史、高中、高二和本册后，可按章节或题组名称进入练习。本页列出原有的 85 个知识点，分布在 59 个印刷页。其余 36 页的练习及全册页码对照见[六个单元与活动课补充导读](history-senior-economic-and-social-life-continuous-reading.md)。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 53 页以珠海早期取款机照片为起点，用网点分布和使用记录研究服务普及。第 65 页比较铺管、接户和持续供水的不同证据。第 30 页给出电子计算机发展背景，题中良品数为模拟数据。晶体管样机、商品化和集成电路发展可对读馆方年表。 [计算机历史博物馆半导体年表](https://www.computerhistory.org/siliconengine/timeline/)
 
