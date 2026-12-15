@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 31,892 个知识点和发展目标，以及 155,837 道诊断题。49,356 条关系包含 37,715 条学科内关系和 11,641 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 15,819 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 10,099 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,630 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 32,133 个知识点和发展目标，以及 156,419 道诊断题。49,831 条关系包含 37,956 条学科内关系和 11,875 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 16,060 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 10,344 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,630 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、化学、生物增加 291 个选练入口。英语根据读者对市场开放时间的提问修改英文导览。数学用画圈分组解释买十一张书签为何能拿回十三张。化学先读表头和单位，再判断数据说明的是物质类别还是含量。生物比较同一地点的两张照片，判断能否认出同一株草。新增 241 个知识点、582 道诊断题和 475 条图谱关系，其中 234 条跨学科。 [译林版英语七年级下册](content/textbooks/english-junior-yilin-grade7-lower-page-practice.md) · [人教版数学二年级下册](content/textbooks/math-pep-two-lower-chapter-review.md) · [科粤版化学九年级下册](content/textbooks/chemistry-ky-nine-lower-page-guide.md) · [人教版生物学七年级下册](content/textbooks/biology-junior-pep-seven-lower-continuous-reading.md)
 
 英语、数学、语文、物理增加 298 个选练入口。英语从朋友的具体行动中找出他值得信赖的证据。数学用同样多的果汁比较能装满几瓶和装完需要几瓶。语文读《孔乙己》的结尾，辨别同一句中的推测和断定。物理从扬声器纸盆的振动追溯磁场对通电线圈的作用。新增 243 个知识点、596 道诊断题和 478 条图谱关系，其中 235 条跨学科。 [译林版英语八年级上册](content/textbooks/english-junior-yilin-grade8-upper-page-practice.md) · [人教版数学五年级上册](content/textbooks/math-pep-five-upper-chapter-review.md) · [统编语文九年级下册](content/textbooks/chinese-junior-pep-nine-lower-continuous-reading.md) · [人教版物理选择性必修第二册](content/textbooks/physics-pep-elective-two-page-guide.md)
 
