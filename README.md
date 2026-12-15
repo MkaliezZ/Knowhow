@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 37,123 个知识点和发展目标，以及 168,447 道诊断题。59,400 条关系包含 42,946 条学科内关系和 16,454 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 21,050 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 15,143 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 37,300 个知识点和发展目标，以及 168,997 道诊断题。59,776 条关系包含 43,123 条学科内关系和 16,653 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 21,227 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 15,354 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、语文、物理、生物增加 275 个选练入口。英语从智能家居插图分辨可见物品和待核实的功能。语文读《祖父的园子》，从孩子找谷穗的动作推断他的想法。物理从篮球的连续位置判断运动轨迹。生物学区分个体繁殖和生物多样性保护两类问题。新增 177 个知识点、550 道诊断题和 376 条图谱关系，其中 199 条跨学科。 [沪教版五四学制英语七年级上册](content/textbooks/english-she54-seven-upper-page-practice.md) · [统编语文五年级下册](content/textbooks/chinese-primary-pep-five-lower-continuous-reading.md) · [粤教版高中物理必修第二册](content/textbooks/physics-yue-required-two-page-guide.md) · [人教版生物学八年级下册](content/textbooks/biology-junior-pep-eight-lower-continuous-reading.md)
 
 英语、生物、道德与法治、地理增加 302 个选练入口。英语读音乐节图注，区分器乐独奏和集体合唱。生物学观察叶片排列，区分所见现象和对其意义的解释。道德与法治沿时间线整理延安参观记录。地理读东北地区地形图，辨认周围山脉。新增 302 个知识点、604 道诊断题和 647 条图谱关系，其中 345 条跨学科。 [沪教版五四学制英语七年级下册](content/textbooks/english-she54-seven-lower-page-practice.md) · [人教版生物学七年级上册](content/textbooks/biology-junior-pep-seven-upper-continuous-reading.md) · [统编道德与法治九年级上册](content/textbooks/civics-pep-nine-upper-page-guide.md) · [粤教粤人版地理八年级下册](content/textbooks/geography-guangdong-eight-lower-page-guide.md)
 

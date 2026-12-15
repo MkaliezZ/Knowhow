@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 21,050 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 21,227 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、语文、物理、生物增加 275 个选练入口。英语从智能家居插图分辨可见物品和待核实的功能。语文读《祖父的园子》，从孩子找谷穗的动作推断他的想法。物理从篮球的连续位置判断运动轨迹。生物学区分个体繁殖和生物多样性保护两类问题。新增 177 个知识点、550 道诊断题和 376 条图谱关系，其中 199 条跨学科。 [沪教版五四学制英语七年级上册](../../content/textbooks/english-she54-seven-upper-page-practice.md) · [统编语文五年级下册](../../content/textbooks/chinese-primary-pep-five-lower-continuous-reading.md) · [粤教版高中物理必修第二册](../../content/textbooks/physics-yue-required-two-page-guide.md) · [人教版生物学八年级下册](../../content/textbooks/biology-junior-pep-eight-lower-continuous-reading.md)
 
 英语、生物、道德与法治、地理增加 302 个选练入口。英语读音乐节图注，区分器乐独奏和集体合唱。生物学观察叶片排列，区分所见现象和对其意义的解释。道德与法治沿时间线整理延安参观记录。地理读东北地区地形图，辨认周围山脉。新增 302 个知识点、604 道诊断题和 647 条图谱关系，其中 345 条跨学科。 [沪教版五四学制英语七年级下册](../../content/textbooks/english-she54-seven-lower-page-practice.md) · [人教版生物学七年级上册](../../content/textbooks/biology-junior-pep-seven-upper-continuous-reading.md) · [统编道德与法治九年级上册](../../content/textbooks/civics-pep-nine-upper-page-guide.md) · [粤教粤人版地理八年级下册](../../content/textbooks/geography-guangdong-eight-lower-page-guide.md)
 
