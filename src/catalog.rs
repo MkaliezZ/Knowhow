@@ -2052,8 +2052,8 @@ mod tests {
                 "化学",
                 "人教版（2017课标）",
                 "选择性必修3 有机化学基础",
-                Pdf("c561d8ee-7c06-4cb1-9a4d-e34036f02d53"),
-                77,
+                PdfOrImages("c561d8ee-7c06-4cb1-9a4d-e34036f02d53.t/zh-CN/1787023191014"),
+                142,
             ),
             (
                 "生物",
@@ -3671,8 +3671,9 @@ mod tests {
             // Unit introductions precede the first numbered lesson in each unit.
             // They must never satisfy the coverage requirement for that lesson.
             let openers: &[usize] = match volume {
-                "二年级上册" => &[1, 17, 33, 49],
+                "一年级下册" | "二年级上册" => &[1, 17, 33, 49],
                 "二年级下册" => &[1, 15, 31, 45],
+                "三年级上册" => &[1, 23, 41, 61],
                 "三年级下册" => &[1, 13, 31, 49],
                 "四年级上册" => &[1, 21, 41, 61],
                 "五年级上册" => &[1, 23, 39, 57],
@@ -3751,6 +3752,12 @@ mod tests {
                             (location.starts_with(&format!(
                                 "目录所列第{printed}页（国家平台第{file}图）"
                             )) && location.contains("单元扉页"))
+                                || (volume == "三年级上册" && location.starts_with(&format!(
+                                    "第{printed}页（整册PDF第{file}页，单元首页未见印刷号，按目录和相邻正文定位）"
+                                )))
+                                || (volume == "一年级下册" && location.starts_with(&format!(
+                                    "教材第{printed}页（PDF文件第{file}页）。本页无明印页码，依目录和相邻页面核序。"
+                                )))
                                 || location.starts_with(&format!(
                                     "单元首页序{printed}（据目录，国家平台第{file}图）"
                                 ))
@@ -3773,7 +3780,8 @@ mod tests {
                     assert_eq!(graph.questions[transfer].topic, topic.id);
                 }
             }
-            if volume == "四年级上册" || !introductions.is_empty() {
+            if matches!(volume, "三年级上册" | "四年级上册") || !introductions.is_empty()
+            {
                 assert_eq!(introductions, openers.iter().copied().collect(), "{volume}");
             }
             assert_eq!(covered, lessons.collect(), "{volume}");

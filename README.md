@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 36,494 个知识点和发展目标，以及 166,977 道诊断题。58,122 条关系包含 42,317 条学科内关系和 15,805 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 20,421 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 14,444 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 36,653 个知识点和发展目标，以及 167,393 道诊断题。58,419 条关系包含 42,476 条学科内关系和 15,943 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 20,580 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 14,594 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、语文、化学、道德与法治增加 208 个选练入口。英语读明信片收藏故事，分开说明开始收藏的契机和坚持下去的原因。语文读《观潮》，通过时间词分辨潮头远去和江面平静。化学《有机化学基础》沿用库内高三选课入口，平台文件名标注高二。道德与法治把主动学习的愿望写成今天就能做到的一件事。新增 159 个知识点、416 道诊断题和 297 条图谱关系，其中 138 条跨学科。 [人教版初中英语八年级下册](content/textbooks/english-junior-pep-eight-lower-page-practice.md) · [统编语文四年级上册](content/textbooks/chinese-primary-pep-four-upper-continuous-reading.md) · [人教版高中化学选择性必修 3《有机化学基础》](content/textbooks/chemistry-pep-organic-page-guide.md) · [统编道德与法治三年级上册](content/textbooks/civics-pep-three-upper-page-guide.md)
 
 英语、数学、语文、地理增加 208 个选练入口。英语用两位朋友不同的帮助方式解释同一个交友观点。数学用等间隔的观测值检验相邻两项的比是否恒定。语文读《燕子》，选取最能认出燕子的外形细节。地理观察瀑布照片，判断研究水能利用还要查哪些资料。新增 186 个知识点、416 道诊断题和 360 条图谱关系，其中 174 条跨学科。 [人教版初中英语八年级上册](content/textbooks/english-junior-pep-eight-upper-page-practice.md) · [人教 A 版高中数学选择性必修第二册](content/textbooks/math-pepa-selective-two-chapter-review.md) · [统编语文三年级下册](content/textbooks/chinese-primary-pep-three-lower-continuous-reading.md) · [中图版地理七年级下册（王民主编）](content/textbooks/geography-cmap-wang-seven-lower-page-guide.md)
 
