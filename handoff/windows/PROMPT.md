@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 16,867 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 17,046 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、地理增加 231 个选练入口。英语先记录同学看表的动作，再判断哪些推测有依据。数学比较两条直线的残差平方和，判断哪一条更贴近观测数据。语文阅读《朝花夕拾》，辨别回忆中的怀念和批评。地理先核对地点和时段，再用图表解释自然环境的变化。新增 179 个知识点、462 道诊断题和 351 条图谱关系，其中 172 条跨学科。 [人教版高中英语选择性必修第一册](../../content/textbooks/english-senior-pep-selective-one-page-practice.md) · [人教A版数学选择性必修第三册](../../content/textbooks/math-pepa-selective-three-chapter-review.md) · [统编语文五四七年级上册](../../content/textbooks/chinese-junior-pep-54-seven-upper-continuous-reading.md) · [人教版地理选择性必修第一册](../../content/textbooks/geography-pep-selective-one-page-guide.md)
 
 英语、数学、历史、道德与法治增加 145 个选练入口。英语从两位朋友的介绍中分清谁想当飞行员。数学用反比例函数图象上的一点求系数，再算另一点的纵坐标。历史比较希腊城邦兴起与罗马共和国建立的先后。道德与法治看图找出小朋友为实现飞机设计师的梦想做了哪些事。新增 113 个知识点、290 道诊断题和 213 条图谱关系，其中 100 条跨学科。 [外研版英语五四六年级上册](../../content/textbooks/english-junior-fltrp-wusi-grade6-upper-page-practice.md) · [人教版旧版数学九年级下册](../../content/textbooks/math-pep-nine-lower-legacy-chapter-review.md) · [统编世界历史九年级上册](../../content/textbooks/history-pep-nine-upper-page-guide.md) · [统编道德与法治二年级下册](../../content/textbooks/civics-primary-pep-two-lower-continuous-reading.md)
 
