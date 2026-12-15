@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 16,060 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 16,252 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、地理增加 277 个选练入口。英语从旧灯展签区分出土记录和对主人的推测。数学用接长的纸带找出重复计算的长度。语文区分《孔乙己》中小伙计亲见与推想。地理读人口密度图分清无人区与资料空白。新增 192 个知识点、554 道诊断题和 379 条图谱关系，其中 187 条跨学科。 [外研版英语五四七年级上册](../../content/textbooks/english-junior-fltrp-wusi-grade7-upper-page-practice.md) · [人教版数学三年级下册](../../content/textbooks/math-pep-three-lower-chapter-review.md) · [统编语文五四九年级下册](../../content/textbooks/chinese-junior-pep-54-nine-lower-continuous-reading.md) · [人教版高中地理必修第二册](../../content/textbooks/geography-pep-required-two-page-guide.md)
 
 英语、数学、化学、生物增加 291 个选练入口。英语根据读者对市场开放时间的提问修改英文导览。数学用画圈分组解释买十一张书签为何能拿回十三张。化学先读表头和单位，再判断数据说明的是物质类别还是含量。生物比较同一地点的两张照片，判断能否认出同一株草。新增 241 个知识点、582 道诊断题和 475 条图谱关系，其中 234 条跨学科。 [译林版英语七年级下册](../../content/textbooks/english-junior-yilin-grade7-lower-page-practice.md) · [人教版数学二年级下册](../../content/textbooks/math-pep-two-lower-chapter-review.md) · [科粤版化学九年级下册](../../content/textbooks/chemistry-ky-nine-lower-page-guide.md) · [人教版生物学七年级下册](../../content/textbooks/biology-junior-pep-seven-lower-continuous-reading.md)
 
