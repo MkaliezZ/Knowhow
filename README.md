@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 38,146 个知识点和发展目标，以及 170,971 道诊断题。61,545 条关系包含 43,969 条学科内关系和 17,576 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 22,073 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 16,320 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,738 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 38,244 个知识点和发展目标，以及 171,167 道诊断题。61,761 条关系包含 44,067 条学科内关系和 17,694 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 22,171 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 16,444 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,746 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、语文、历史、地理增加 98 个选练入口。英语对读两份朋友介绍，找出共同点并用 both 表达。语文读《北京的春节》，想一想删去摊上的春联和年画，读者还能从哪些细节看出快过年了。历史对照冯子材小传和注释，区分钦州的历史归属和今天的行政区划。地理比较塔拉滩同地同季的植被盖度，区分首尾变化和中途回落。新增 98 个知识点、196 道诊断题和 216 条图谱关系，其中 118 条跨学科。 [人教版 PEP 英语五年级上册](content/textbooks/english-pep-five-upper-page-practice.md) · [统编语文六年级下册](content/textbooks/chinese-primary-pep-six-lower-2019-continuous-reading.md) · [统编历史八上和选择性必修 1 选段](content/textbooks/history-social-records-two-segments.md) · [地理四册区域案例选段](content/textbooks/geography-regional-evidence-four-segments.md)
 
 英语、语文、物理、地理增加 294 个选练入口。英语看两人合提篮子的照片，用 together 说明合作。语文读《草原》，从衣裳颜色和队伍的动势解释作者为什么想到彩虹。物理观察杯口发声，区分声音的来源和听到的差别。地理从课间休息地点出发，追问树荫和同学选择的关系。新增 263 个知识点、588 道诊断题和 559 条图谱关系，其中 296 条跨学科。 [人教版 PEP 英语四年级上册](content/textbooks/english-pep-four-upper-page-practice.md) · [统编语文六年级上册](content/textbooks/chinese-primary-pep-six-upper-continuous-reading.md) · [苏科版物理八年级上册](content/textbooks/physics-jiangsu-eight-upper-page-guide.md) · [人教版地理七年级上册](content/textbooks/geography-pep-seven-upper-page-guide.md)
 

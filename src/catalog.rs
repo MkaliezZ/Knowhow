@@ -1842,8 +1842,8 @@ mod tests {
                 "英语",
                 "人教版 PEP（三年级起点·新教材）",
                 "五年级上册",
-                Images(PEP_FIVE_UPPER_ASSET),
-                85,
+                PdfOrImages(PEP_FIVE_UPPER_ASSET),
+                131,
             ),
             (
                 "语文",
