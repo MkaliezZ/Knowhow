@@ -28391,6 +28391,21 @@
             "english.obligation-prohibition-and-no-obligation-in-rules.shanghai54-g9-upper-appendix-l2-obligation-basic",
             "english.obligation-prohibition-and-no-obligation-in-rules.shanghai54-g9-upper-appendix-l2-obligation-transfer"
           ]
+        },
+        {
+          "name": "译林版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 4 A good read · 原页研习",
+          "chapter": "Unit 4 A good read · 第56页 · 区分图书馆英文规则中的禁止与无需",
+          "location": "印刷第56页（国家平台第57图）。语法页对照 must not 和 do not have to，并将其用于图书馆场景。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/57.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b33b5100-d1f9-427e-a9d6-03336612895a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.obligation-prohibition-and-no-obligation-in-rules.yilin-eight-lower-p56-basic",
+            "english.obligation-prohibition-and-no-obligation-in-rules.yilin-eight-lower-p56-transfer"
+          ]
         }
       ]
     },
@@ -519973,6 +519988,40 @@
       "correct": 1,
       "hint": "一个地点可有两个译名。同页查找可能同时有不相同的地点。",
       "feedback": "Syracuse 明列中文别名，Madison Square 是另有页码的不同条目。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.obligation-prohibition-and-no-obligation-in-rules.yilin-eight-lower-p56-basic",
+      "topic": "english.obligation-prohibition-and-no-obligation-in-rules",
+      "type": "choice",
+      "prompt": "You don’t have to print the list. 这条说明是什么意思？",
+      "options": [
+        "可以不打印",
+        "禁止打印",
+        "必须立即打印",
+        "只能打印两份"
+      ],
+      "correct": 0,
+      "hint": "看 don’t have to。",
+      "feedback": "该表达免除必须打印的要求，仍可自行选择。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.obligation-prohibition-and-no-obligation-in-rules.yilin-eight-lower-p56-transfer",
+      "topic": "english.obligation-prohibition-and-no-obligation-in-rules",
+      "type": "choice",
+      "prompt": "馆内不准吃东西，但不强制带笔记本。哪组提示合适？",
+      "options": [
+        "You must eat. You mustn’t bring a notebook.",
+        "You may eat. You have to bring a notebook.",
+        "You mustn’t eat. You don’t have to bring a notebook.",
+        "You don’t have to eat. You must bring a notebook."
+      ],
+      "correct": 2,
+      "hint": "两条要求的强度不同。",
+      "feedback": "禁止用 mustn’t，非必需用 don’t have to。",
       "transfer": true,
       "textbook_only": true
     }

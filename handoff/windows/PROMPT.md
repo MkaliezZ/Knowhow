@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 13,421 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 13,590 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、道德与法治增加 314 个选练入口。英语根据对话里的时间线索区分已经发生的事和接下来的打算。数学比较从正方形的角上和边中间各剪去一个相同的小正方形后，周长怎样变化。语文对照《桃花源记》的插图和文字，画出渔人经过的地点。道德与法治从材料中的具体行动判断当事人承担了哪些责任。新增 169 个知识点、628 道诊断题和 326 条图谱关系，其中 157 条跨学科。 [译林版英语八下原页研习](../../content/textbooks/english-junior-yilin-grade8-lower-eight-units.md) · [苏教版数学四上单元导入、练习与附页](../../content/textbooks/math-sujiao-four-upper-chapter-review.md) · [统编五四学制语文八下六个单元](../../content/textbooks/chinese-junior-pep-54-eight-lower-continuous-reading.md) · [统编版道德与法治九下按页选练](../../content/textbooks/civics-nine-lower-page-guide.md)
 
 数学、生物、历史、地理增加 375 个选练入口。数学比较照片加边前后的长宽比，判断外框与原图是否相似。生物学根据观察记录判断种群数量和群落组成发生了哪些变化。历史对照不同材料，辨认文化交流的途径和留下的证据。地理结合区域资料，分析资源分布和利用方式对环境的影响。新增 172 个知识点、750 道诊断题和 323 条图谱关系，其中 151 条跨学科。 [北师大版数学九上章首、习题与实践](../../content/textbooks/math-bnu-nine-upper-chapter-review.md) · [北师大版生物学选择性必修第二册生物与环境](../../content/textbooks/biology-bnu-ecology-page-guide.md) · [统编版历史选择性必修第三册文化交流与传播](../../content/textbooks/history-pep-cultural-exchange-continuous-reading.md) · [湘教版地理选择性必修第三册资源、环境与国家安全](../../content/textbooks/geography-senior-hunan-selective3-resources-environment.md)
 

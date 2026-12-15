@@ -1,0 +1,122 @@
+# 苏教版数学四年级上册 · 同样剪掉一个方块，周长会怎么变
+
+选择数学、小学、四年级、苏教版（2022课标）、四年级上册，找到“单元导入、练习与附页 · 除法、周长面积与大数”。
+
+从两张同样的正方形纸上各剪去一个小方块。一次从角上剪，一次从一条边的中间向里剪。两张纸剩下的面积相等，围一圈的线也一样长吗？先做第 19 页和第 25 页的题，再把两条新边界描出来。
+
+江苏凤凰教育出版社，义务教育教科书。国家平台图号比书中页码大 8。正文 114 页与 5 张操作附页均可选题。 [本册阅读入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=07c75bda-7fff-4c4b-a271-9be638af37de&catalogType=tchMaterial&subCatalog=dzjc) · [版权页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/4.jpg) · [目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/7.jpg)
+
+| 正文页序／国家平台图号 | 教材栏目 | 选练任务 |
+| --- | --- | --- |
+| [1／9](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/9.jpg) | 第一单元导入 | 从读书记录分清求每人本数和求人数 |
+| [2／10](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/10.jpg) | 两、三位数除以整十数 | 把整十数看作几个十来相除 |
+| [3／11](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/11.jpg) | 两、三位数除以整十数 | 在整组之外读出还剩的物品数 |
+| [4／12](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/12.jpg) | 两、三位数除以两位数 | 用想乘法的办法找商 |
+| [5／13](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/13.jpg) | 两、三位数除以两位数 | 根据试商后的余数调整商 |
+| [9／17](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/17.jpg) | 两、三位数除以两位数 | 确定商的最高位 |
+| [10／18](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/18.jpg) | 解决问题 | 先分书架再分层 |
+| [11／19](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/19.jpg) | 解决问题 | 选出能求得同类数量的两个条件 |
+| [12／20](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/20.jpg) | 练习二 | 根据剩余人数补足车辆数 |
+| [13／21](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/21.jpg) | 整理与复习 | 用邻近的整倍数估计商 |
+| [14／22](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/22.jpg) | 练习与应用 | 同时核对乘回的总数和余数大小 |
+| [15／23](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/23.jpg) | 练习与应用 | 由方阵的行列数逐层计算人数 |
+| [16／24](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/24.jpg) | 评价与反思 | 从商和被除数找回缺失的除数 |
+| [17／25](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/25.jpg) | 第二单元导入 | 从铺地和贴边分清面积与周长 |
+| [18／26](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/26.jpg) | 周长和面积的认识 | 用描边和涂色表示同一个面的周长与面积 |
+| [19／27](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/27.jpg) | 周长和面积的认识 | 比较剪去角块和挖去边上方块的影响 |
+| [20／28](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/28.jpg) | 周长的测量 | 用细线贴合曲边再拉直量一圈 |
+| [21／29](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/29.jpg) | 周长的测量 | 把三条边首尾相接搬到直线上 |
+| [22／30](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/30.jpg) | 周长的测量 | 沿边线绕行一周并检查有无遗漏 |
+| [23／31](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/31.jpg) | 长方形的周长 | 从画框一周还原一长一宽 |
+| [24／32](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/32.jpg) | 正方形的周长 | 利用四条边等长在边长和周长间换算 |
+| [25／33](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/33.jpg) | 练习三 | 用消失的一条边和新增的三条边计算凹口周长 |
+| [26／34](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/34.jpg) | 练习三 | 改围形状时保留同一根线的总长 |
+| [27／35](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/35.jpg) | 面积的测量 | 检查纸片能否无缝铺满 |
+| [28／36](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/36.jpg) | 面积的测量 | 在同一块面上比较不同大小的测量单位 |
+| [29／37](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/37.jpg) | 面积的测量 | 用整格与半格求涂色面积 |
+| [30／38](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/38.jpg) | 长方形的面积 | 由每行小方格数和行数推出面积 |
+| [31／39](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/39.jpg) | 正方形的面积 | 用相同的行数和列数计算正方形面积 |
+| [32／40](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/40.jpg) | 练习四 | 在量边与量面时写对单位 |
+| [33／41](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/41.jpg) | 练习四 | 根据显示面的面积与一边求另一边 |
+| [34／42](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/42.jpg) | 常用的面积单位 | 为不同大小的面选择面积单位 |
+| [35／43](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/43.jpg) | 常用的面积单位 | 从十行十列说明面积进率 |
+| [36／44](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/44.jpg) | 常用的面积单位 | 用一平方米的方框估计较大的面 |
+| [37／45](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/45.jpg) | 测量教室地面 | 由地面长宽估算面积并扣除占用部分 |
+| [38／46](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/46.jpg) | 步测与估算 | 先把步数换成米再估算面积 |
+| [39／47](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/47.jpg) | 练习五 | 分别计算同一草坪的围边长度和铺草面积 |
+| [42／50](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/50.jpg) | 周长与面积的变化 | 比较用同样多方片拼成的长方形周长 |
+| [44／52](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/52.jpg) | 第三单元导入 | 在同一路程下比较用时和每小时行程 |
+| [45／53](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/53.jpg) | 乘法和除法的关系 | 用相同加数和份数说明乘法算式 |
+| [46／54](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/54.jpg) | 乘法和除法的关系 | 从乘法等式写出两道除法 |
+| [47／55](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/55.jpg) | 乘法和除法的关系 | 交换已知条件与问题改编应用题 |
+| [48／56](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/56.jpg) | 单价、数量与总价 | 由商品标签计算一类商品的总价 |
+| [49／57](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/57.jpg) | 单价、数量与总价 | 让所用的数量和标价单位一致 |
+| [50／58](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/58.jpg) | 路程、速度与时间 | 把走路记录换成每分钟的路程再比较 |
+| [51／59](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/59.jpg) | 路程、速度与时间 | 根据路程与时间反求速度 |
+| [52／60](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/60.jpg) | 练习六 | 利用同一行的数量关系补齐乘除表 |
+| [53／61](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/61.jpg) | 练习六 | 按每份不变的规则补全对应表 |
+| [54／62](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/62.jpg) | 解决问题 | 先求同款商品的单价再帮助另一人计算 |
+| [55／63](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/63.jpg) | 解决问题 | 分法改变时先还原不变的总量 |
+| [56／64](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/64.jpg) | 练习七 | 由累计记录的差求单位时间完成量 |
+| [57／65](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/65.jpg) | 第四单元导入 | 从班级人数表求合计与缺失人数 |
+| [58／66](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/66.jpg) | 混合运算与数量关系 | 先找倍数对应量再求相差多少 |
+| [59／67](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/67.jpg) | 混合运算与数量关系 | 分清没有括号的算式先算哪一步 |
+| [60／68](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/68.jpg) | 混合运算与数量关系 | 从最后要买的件数倒推算式 |
+| [61／69](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/69.jpg) | 混合运算与数量关系 | 在两处小括号里分别求值 |
+| [62／70](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/70.jpg) | 练习八 | 合并算式时把整个除数括起来 |
+| [63／71](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/71.jpg) | 练习八 | 在分阶段读书计划中处理最后不足一天的页数 |
+| [64／72](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/72.jpg) | 制订旅游计划 | 列旅行费用前补齐人数、次数和单价 |
+| [65／73](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/73.jpg) | 制订旅游计划 | 区分按人购票和按间按晚住宿 |
+| [66／74](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/74.jpg) | 制订旅游计划 | 核对往返路线是否漏计时间和票款 |
+| [67／75](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/75.jpg) | 第五单元导入 | 把统计资料里的万还原为具体数量 |
+| [68／76](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/76.jpg) | 认识万以上的数 | 从九千九百九十九再添一认识一万 |
+| [69／77](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/77.jpg) | 认识万以上的数 | 从个位向左数出万位并计算进到下一万的步数 |
+| [70／78](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/78.jpg) | 认识万以上的数 | 从语境判断万表示确数还是很多 |
+| [71／79](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/79.jpg) | 认识万以上的数 | 用万级的计数单位拆写大数 |
+| [72／80](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/80.jpg) | 认识万以上的数 | 读整级末尾和中间的零 |
+| [73／81](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/81.jpg) | 认识万以上的数 | 把三位分节的记录重新按四位分级 |
+| [74／82](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/82.jpg) | 认识亿以上的数 | 通过连续进位把千万、亿和万联系起来 |
+| [75／83](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/83.jpg) | 认识亿以上的数 | 按亿级、万级和个级写数 |
+| [76／84](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/84.jpg) | 认识亿以上的数 | 用零保留中间没有单位的数位 |
+| [77／85](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/85.jpg) | 十进制计数法 | 说明数字的个数与自然数的个数不同 |
+| [78／86](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/86.jpg) | 十进制计数法 | 分清相邻数位和相邻数级的进率 |
+| [79／87](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/87.jpg) | 练习九 | 根据数位说明同一数字表示多大 |
+| [80／88](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/88.jpg) | 近似数 | 按千位数字将人数四舍五入到万位 |
+| [81／89](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/89.jpg) | 近似数 | 按要求选择万位或亿位右边的判断位 |
+| [82／90](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/90.jpg) | 数字编码 | 分清表示身份的编号和表示多少的数 |
+| [83／91](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/91.jpg) | 数字编码 | 为同一批物品设计不会混淆的号码 |
+| [84／92](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/92.jpg) | 练习十 | 判断以万或亿表示的数有没有经过取近似 |
+| [85／93](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/93.jpg) | 练习十 | 把距离表换成统一单位再比较 |
+| [86／94](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/94.jpg) | 回顾与整理 | 用零表示没有对象和计数起点 |
+| [87／95](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/95.jpg) | 练习与应用 | 找出四舍五入后同为几万的整数范围 |
+| [88／96](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/96.jpg) | 练习与应用 | 根据每棵的估计量推算整片林地 |
+| [94／102](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/102.jpg) | 第六单元导入 | 从多种家电的采购清单建立总价算式 |
+| [95／103](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/103.jpg) | 三位数乘两位数 | 解释竖式中第二个部分积的位置 |
+| [96／104](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/104.jpg) | 三位数乘两位数 | 由一个乘数的变化推断积怎样变化 |
+| [97／105](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/105.jpg) | 练习十一 | 分清乘数中间的零与末尾的零 |
+| [98／106](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/106.jpg) | 用计算器计算 | 先算清购物小计再核对找回的钱 |
+| [99／107](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/107.jpg) | 用计算器计算 | 根据按键说明纠正当前输错的数 |
+| [100／108](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/108.jpg) | 用计算器探索规律 | 计算个位是五的两位数自乘并核对规律 |
+| [101／109](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/109.jpg) | 用计算器探索规律 | 计算十位相同且个位和为十的两个两位数之积 |
+| [102／110](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/110.jpg) | 练习十二 | 根据数的特点选择便于核对的算法 |
+| [103／111](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/111.jpg) | 练习十二 | 根据一组算式的和补出缺项并检查猜想 |
+| [104／112](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/112.jpg) | 生活中的大数 | 用熟悉的整批数量表示大数 |
+| [105／113](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/113.jpg) | 生活中的大数 | 由一叠纸的厚度推算多叠的总厚度 |
+| [106／114](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/114.jpg) | 生活中的大数 | 把计数速度与所用时间换成同一单位 |
+| [107／115](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/115.jpg) | 生活中的大数 | 从每克的粒数估算大量米粒的质量 |
+| [108／116](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/116.jpg) | 期末复习 | 按问题选量边、数格或计算面积 |
+| [109／117](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/117.jpg) | 回顾与整理 | 对照长度单位与面积单位间的进率 |
+| [110／118](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/118.jpg) | 期末复习 | 合并互不重叠的人数记录再取近似数 |
+| [111／119](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/119.jpg) | 期末复习 | 逐层计算括号并保留外面的运算 |
+| [112／120](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/120.jpg) | 期末复习 | 由分拣记录补出时间或件数 |
+| [113／121](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/121.jpg) | 期末复习 | 在长方形种植区内区分按面积摆放和按周长围边 |
+| [114／122](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/122.jpg) | 期末复习 | 根据每天的阅读时间估算累计阅读量 |
+| [115／123](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/123.jpg) | 附页1 | 用同样的方片逐行铺满并复核覆盖数量 |
+| [117／125](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/125.jpg) | 附页2 | 把借书卡的面积和一平方分米的纸样统一到平方厘米 |
+| [119／127](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/127.jpg) | 附页3 | 用补格和扣格计算组合图形面积 |
+| [120／128](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/128.jpg) | 附页4 | 保持周长不变改变长和宽 |
+| [121／129](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/129.jpg) | 附页5 | 在方格纸上列出同面积的长方形并比较围边 |
+
+第 1、17、44、57、67、94 页为六个单元的起始页。第 115、117、119、120、121 页是操作附页。第 116、118 页是附页背面的空白页。平台第 130、131 图为后记和封底。
+
+在附页 5 的方格纸上画两个面积都是 24 平方厘米的不同长方形，沿边数格验证周长。再到第 120 页，试试固定周长改变长和宽。

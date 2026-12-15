@@ -121132,6 +121132,21 @@
             "english.write-a-thank-you-mention-a-specific-action.jijiao7-lower-support-letter-past-basic",
             "english.write-a-thank-you-mention-a-specific-action.jijiao7-lower-support-letter-past-transfer"
           ]
+        },
+        {
+          "name": "译林版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 7 Charities · 原页研习",
+          "chapter": "Unit 7 Charities · 第97页 · 用英文感谢信说清得到的帮助和后来能做的事",
+          "location": "印刷第97页（国家平台第98图）。感谢信把受到的帮助、生活变化和未来心愿写在一起。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/98.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b33b5100-d1f9-427e-a9d6-03336612895a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.write-a-thank-you-mention-a-specific-action.yilin-eight-lower-p97-basic",
+            "english.write-a-thank-you-mention-a-specific-action.yilin-eight-lower-p97-transfer"
+          ]
         }
       ]
     },
@@ -537754,6 +537769,40 @@
       "hint": "先见面，再接水果，最后离开。",
       "feedback": "Hi 是问候，Thanks 表示感谢，Bye 用于离开。",
       "transfer": true
+    },
+    {
+      "id": "english.write-a-thank-you-mention-a-specific-action.yilin-eight-lower-p97-basic",
+      "topic": "english.write-a-thank-you-mention-a-specific-action",
+      "type": "choice",
+      "prompt": "I couldn’t use the catalogue until you showed me how. 哪句感谢最具体？",
+      "options": [
+        "Thank you for showing me how to search.",
+        "Thank you for holding a sports day.",
+        "Thank you for the book you bought.",
+        "Thanks for visiting another school."
+      ],
+      "correct": 0,
+      "hint": "找 you 做过的事。",
+      "feedback": "对方教会了查目录，感谢信应写出这件事。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.write-a-thank-you-mention-a-specific-action.yilin-eight-lower-p97-transfer",
+      "topic": "english.write-a-thank-you-mention-a-specific-action",
+      "type": "choice",
+      "prompt": "导师教我整理笔记，现在我能独立找到重点。哪组句子最贴合？",
+      "options": [
+        "I sorted your notes. Now you can find my notebook.",
+        "I wrote down facts. You will teach me next year.",
+        "You taught me to sort my notes. Now I can find key points.",
+        "You lent me a computer. Now I can type faster."
+      ],
+      "correct": 2,
+      "hint": "先写帮助，再写成效。",
+      "feedback": "taught me 和 Now I can 分别交代已接受的帮助与目前的能力。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

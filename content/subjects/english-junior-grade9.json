@@ -1435,6 +1435,21 @@
             "english.passive-focus-and-agent.pep-required-two-context-basic",
             "english.passive-focus-and-agent.q2"
           ]
+        },
+        {
+          "name": "译林版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 7 Charities · 原页研习",
+          "chapter": "Unit 7 Charities · 第100页 · 给英语被动句补上正确的执行者",
+          "location": "印刷第100页（国家平台第101图）。对话和短文要求填入主动或被动形式，并按需加 by。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/101.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b33b5100-d1f9-427e-a9d6-03336612895a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.passive-focus-and-agent.yilin-eight-lower-p100-basic",
+            "english.passive-focus-and-agent.yilin-eight-lower-p100-transfer"
+          ]
         }
       ]
     },
@@ -48808,6 +48823,21 @@
           "diagnostic_questions": [
             "english.future-passive-keep-scheduled-action-pending.jijiao9-upper-grammar-be-to-passive-basic",
             "english.future-passive-keep-scheduled-action-pending.jijiao9-upper-grammar-be-to-passive-transfer"
+          ]
+        },
+        {
+          "name": "译林版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Grammar check · 原页研习",
+          "chapter": "Grammar check · 第164页 · 用一般将来时被动否定句标记不会执行的安排",
+          "location": "印刷第164页（国家平台第165图）。表格列出 will 和 be going to 的将来被动形式及其否定。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/165.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b33b5100-d1f9-427e-a9d6-03336612895a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.future-passive-keep-scheduled-action-pending.yilin-eight-lower-p164-basic",
+            "english.future-passive-keep-scheduled-action-pending.yilin-eight-lower-p164-transfer"
           ]
         }
       ]
@@ -117816,6 +117846,74 @@
       "correct": 1,
       "hint": "同页可介绍两种修辞，依句子中的对比方式找对应条目。",
       "feedback": "例句用 like 表明类比，查的是 simile。两词所在页一样并不让它们同义。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.passive-focus-and-agent.yilin-eight-lower-p100-basic",
+      "topic": "english.passive-focus-and-agent",
+      "type": "choice",
+      "prompt": "The club printed the cards. 改写为 The cards were printed ___ the club.",
+      "options": [
+        "with",
+        "by",
+        "into",
+        "from"
+      ],
+      "correct": 1,
+      "hint": "补出动作执行者。",
+      "feedback": "by the club 表示制作卡片的社团。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.passive-focus-and-agent.yilin-eight-lower-p100-transfer",
+      "topic": "english.passive-focus-and-agent",
+      "type": "choice",
+      "prompt": "Sara wrote a letter to the team. 选一个不颠倒写信人和收信人的被动句。",
+      "options": [
+        "The team was written by Sara to a letter.",
+        "Sara was written by a letter to the team.",
+        "A letter was written to the team by Sara.",
+        "A letter was written to Sara by the team."
+      ],
+      "correct": 2,
+      "hint": "找 wrote 原来的主语。",
+      "feedback": "by Sara 表明写信人，to the team 指收信人。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.future-passive-keep-scheduled-action-pending.yilin-eight-lower-p164-basic",
+      "topic": "english.future-passive-keep-scheduled-action-pending",
+      "type": "choice",
+      "prompt": "通知说报告明天不会公布。The report ___ tomorrow.",
+      "options": [
+        "will not be publish",
+        "was not published",
+        "will not publish",
+        "will not be published"
+      ],
+      "correct": 3,
+      "hint": "报告是被公布的。",
+      "feedback": "将来被动否定式为 will not be 加过去分词。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.future-passive-keep-scheduled-action-pending.yilin-eight-lower-p164-transfer",
+      "topic": "english.future-passive-keep-scheduled-action-pending",
+      "type": "choice",
+      "prompt": "The doors are not going to be opened tonight. 哪句保留相同的对象、时间和否定？",
+      "options": [
+        "The doors will open tonight.",
+        "The doors won’t be opened tonight.",
+        "The doors won’t be painted tonight.",
+        "The doors weren’t opened last night."
+      ],
+      "correct": 1,
+      "hint": "动作仍是开门。",
+      "feedback": "won’t be opened 和原句都表示今晚不会开门。",
       "transfer": true,
       "textbook_only": true
     }
