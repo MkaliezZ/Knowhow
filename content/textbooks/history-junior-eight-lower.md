@@ -1,6 +1,6 @@
 # 统编版八年级下册历史逐页选练
 
-本册已登记的 142 个知识点配有 152 组去重选练，分布在 107 个印刷页。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
+本册已登记 170 个知识点，配有 193 组去重选练。第 2–148 页各有一组独立的基础题和迁移题，见[全册按页选练](history-pep-eight-lower-page-guide.md)。学习页选择历史、初中、八年级、统编版、八年级下册，再按知识点选择，依次完成基础题和迁移题。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=c91cf483-b7ca-4ab5-a9c8-7e64a90158ac&contentType=assets_document&subCatalog=tchMaterial)
 
 第 91 页的维和记录和第 104 页的护航记录分别配题，编年表时要核对两类任务的机构与出处。第 144、145 页的学史方法，可练习以基期解释指数，以及在同年并列材料时保留实际能确认的日期。
 

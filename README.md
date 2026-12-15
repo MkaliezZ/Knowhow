@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 32,325 个知识点和发展目标，以及 156,973 道诊断题。50,210 条关系包含 38,148 条学科内关系和 12,062 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 16,252 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 10,535 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,630 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 32,478 个知识点和发展目标，以及 157,361 道诊断题。50,513 条关系包含 38,301 条学科内关系和 12,212 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 16,405 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 10,689 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,657 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、历史、道德与法治增加 194 个选练入口。英语用时间提示区分平常的着装与眼下的穿着。数学先从两队的跳远记录中挑出红队成绩，再算出最远与最近相差多少米。历史按年表分列和平共处五项原则与亚非会议的年份。道德与法治从一块糕说起，找出背后有哪些人的劳动。新增 153 个知识点、388 道诊断题和 303 条图谱关系，其中 150 条跨学科。 [外研版英语五四六年级下册](content/textbooks/english-junior-fltrp-wusi-grade6-lower-page-practice.md) · [人教版数学四年级下册](content/textbooks/math-pep-four-lower-chapter-review.md) · [统编历史八年级下册](content/textbooks/history-pep-eight-lower-page-guide.md) · [统编道德与法治二年级上册](content/textbooks/civics-primary-pep-two-upper-continuous-reading.md)
 
 英语、数学、语文、地理增加 277 个选练入口。英语从旧灯展签区分出土记录和对主人的推测。数学用接长的纸带找出重复计算的长度。语文区分《孔乙己》中小伙计亲见与推想。地理读人口密度图分清无人区与资料空白。新增 192 个知识点、554 道诊断题和 379 条图谱关系，其中 187 条跨学科。 [外研版英语五四七年级上册](content/textbooks/english-junior-fltrp-wusi-grade7-upper-page-practice.md) · [人教版数学三年级下册](content/textbooks/math-pep-three-lower-chapter-review.md) · [统编语文五四九年级下册](content/textbooks/chinese-junior-pep-54-nine-lower-continuous-reading.md) · [人教版高中地理必修第二册](content/textbooks/geography-pep-required-two-page-guide.md)
 

@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 16,252 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 16,405 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、历史、道德与法治增加 194 个选练入口。英语用时间提示区分平常的着装与眼下的穿着。数学先从两队的跳远记录中挑出红队成绩，再算出最远与最近相差多少米。历史按年表分列和平共处五项原则与亚非会议的年份。道德与法治从一块糕说起，找出背后有哪些人的劳动。新增 153 个知识点、388 道诊断题和 303 条图谱关系，其中 150 条跨学科。 [外研版英语五四六年级下册](../../content/textbooks/english-junior-fltrp-wusi-grade6-lower-page-practice.md) · [人教版数学四年级下册](../../content/textbooks/math-pep-four-lower-chapter-review.md) · [统编历史八年级下册](../../content/textbooks/history-pep-eight-lower-page-guide.md) · [统编道德与法治二年级上册](../../content/textbooks/civics-primary-pep-two-upper-continuous-reading.md)
 
 英语、数学、语文、地理增加 277 个选练入口。英语从旧灯展签区分出土记录和对主人的推测。数学用接长的纸带找出重复计算的长度。语文区分《孔乙己》中小伙计亲见与推想。地理读人口密度图分清无人区与资料空白。新增 192 个知识点、554 道诊断题和 379 条图谱关系，其中 187 条跨学科。 [外研版英语五四七年级上册](../../content/textbooks/english-junior-fltrp-wusi-grade7-upper-page-practice.md) · [人教版数学三年级下册](../../content/textbooks/math-pep-three-lower-chapter-review.md) · [统编语文五四九年级下册](../../content/textbooks/chinese-junior-pep-54-nine-lower-continuous-reading.md) · [人教版高中地理必修第二册](../../content/textbooks/geography-pep-required-two-page-guide.md)
 
