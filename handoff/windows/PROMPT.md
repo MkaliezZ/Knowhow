@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 19,877 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 20,070 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、语文、生物、道德与法治增加 224 个选练入口。英语对照留学生访谈记录，区分观看前的猜测与受访者的原话。语文把小蝌蚪两次听到的外形线索合在一起，判断谁是妈妈。生物学对照两组温度的变化幅度，理解稳态。道德与法治从一段成长叙述中辨认两种并存的感受。新增 193 个知识点、448 道诊断题和 367 条图谱关系，其中 174 条跨学科。 [人教版高中英语选择性必修第二册](../../content/textbooks/english-senior-pep-selective-two-page-practice.md) · [统编语文二年级上册](../../content/textbooks/chinese-primary-pep-two-upper-continuous-reading.md) · [人教版高中生物学选择性必修 1《稳态与调节》](../../content/textbooks/biology-pep-regulation-page-guide.md) · [统编道德与法治七年级下册](../../content/textbooks/civics-pep-seven-lower-page-guide.md)
 
 英语、数学、语文、化学增加 214 个选练入口。英语联系画中飞鸟的动作，解释为什么觉得画面生动。数学从村庄到河岸的距离入手，判断怎样量出最短距离。语文从课文细节读出人物在做什么。化学可单独选择卷末无印刷页码的元素周期表，练习查表。新增 188 个知识点、428 道诊断题和 362 条图谱关系，其中 174 条跨学科。 [译林版初中英语九年级上册](../../content/textbooks/english-junior-yilin-grade9-upper-page-practice.md) · [人教 A 版高中数学选择性必修第一册](../../content/textbooks/math-pepa-selective-one-chapter-review.md) · [统编语文一年级下册](../../content/textbooks/chinese-primary-pep-one-lower-continuous-reading.md) · [人教版高中化学必修第一册](../../content/textbooks/chemistry-pep-required-one-page-guide.md)
 
