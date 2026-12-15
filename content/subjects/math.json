@@ -317690,6 +317690,474 @@
       "unlocks": "math.trig-coterminal-class",
       "reason": "用地球自转模型把整圈与余角分开，可以区分实际转过的角度和终边所指的方向。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-parts-order",
+      "unlocks": "english.fj6b-count-p66",
+      "reason": "先按英文图签给两组卡片分类计数，左右交换后再报数，就能检查总张数有没有变。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-sort-shapes",
+      "unlocks": "chinese.use-a-physical-similarity-to-invent-a-new-use",
+      "reason": "说清拼图中用到了哪些形状，再查分类表，能排除没有用到的那一类。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-school-gate",
+      "unlocks": "civics.introduce-a-campus-corner-with-location-and-shared-use",
+      "reason": "介绍校园一角要说清地点和谁在做什么，数人时也应按这两项来选。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-seahorse-rows",
+      "unlocks": "english.pep-three-upper-colour-focus",
+      "reason": "把英文颜色词和海底图中的目标对上，再逐行接着数，可以避免把其他颜色的鱼也算入。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1b-match-row",
+      "unlocks": "chinese.make-a-class-library-agreement-checkable-by-a-reader",
+      "reason": "借书约定要说清书的类别和借走几本，按同类记录相减才知道还可借几本。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-ten-map",
+      "unlocks": "chinese.report-an-amount-with-its-unit-range-and-referent",
+      "reason": "介绍同一批小棒时说明数字后面是捆还是根，才能把整捆和散根写到正确的数位上。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-ten-bundle",
+      "unlocks": "chinese.five-four-two-upper-bird-reeds",
+      "reason": "给同一幅图换用“根”和“捆”两个量词，可以看出一捆和十个一怎样对应。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1b-pieces",
+      "unlocks": "chinese.choose-a-greeting-with-a-reader-and-an-occasion",
+      "reason": "贺卡的图案要按收卡人数配齐，祝福语也要与贺卡送给谁相符。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-group-recount",
+      "unlocks": "chinese.stripes-fins-and-eyes",
+      "reason": "用花纹说清要数的是哪群鱼，换方向复数时才不会把别的鱼混进来。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1b-near-ten",
+      "unlocks": "chinese.five-four-grid-r360-distance-shape",
+      "reason": "在数线上算出相隔的格数，再用“距”说明谁离谁更近，能分清“距”和“巨”两个字。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1b-backtrack",
+      "unlocks": "english.pep-starting-line-g1l-place-an-item-by-heard-instruction",
+      "reason": "准确理解位置指令里的左右方向，能用反向移动检查加法有没有回到原数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1a-cube-layers",
+      "unlocks": "english.pep-starting-line-g1l-hear-classroom-place-words",
+      "reason": "图卡中上层和下层的位置词能提示第二层的存在，数实心积木时两层都要算。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep1b-steps",
+      "unlocks": "chinese.let-go-and-chase",
+      "reason": "按故事先后说清每一次拿到和送走的东西，能把中途还剩的数作为下一步的起点。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.choose-contact-faces-that-let-simple-solids-stand-or-stack-stably-in-a-classroom-model",
+      "unlocks": "english.toy-exchange-choose-request-fit-condition",
+      "reason": "读懂玩具交换卡上的摆放要求，再看玩具哪一面接触桌子，才能判断陈列方式是否合适。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-broken-ruler",
+      "unlocks": "physics.jiaoke8-upper-ruler",
+      "reason": "测量物体时先看尺上两端对应的刻度，用相隔的格数判断实际长度，能纠正只读右端的错误。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.count-kinds-that-can-supply-a-matching-pair",
+      "unlocks": "english.pep-four-lower-original-utensil-quantity",
+      "reason": "读清餐具请求中的数量和种类，就知道哪些餐具凑得出相同的两件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.track-an-action-across-repeated-story-lines",
+      "unlocks": "math.count-addends-not-plus-signs",
+      "reason": "故事中每次出现相同的句子就添了一组角色，连接各组的加号比组数少一个。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.read-an-animal-feature-in-a-poem-and-check-the-picture",
+      "unlocks": "math.bnu-two-lower-shaped-loop",
+      "reason": "用“直、弯、圆”等形状词描述同一条线围出的图案，可以区分轮廓变化和线长变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-flat-to-form",
+      "unlocks": "english.yilin-6u-box-speaks",
+      "reason": "读懂纸盒自述中的材料去向，再按折线判断哪些部分成为侧面，可以说明旧纸盒怎样再次使用。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.keep-the-board-reference-when-describing-direction",
+      "unlocks": "math.bnu-two-lower-route-gap",
+      "reason": "以同一处学校为参照读清左右两个位置词，能判断求两家间距离时要相加还是相减。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.five-four-one-lower-song-positions",
+      "unlocks": "math.count-box-edges-by-layers",
+      "reason": "按方位词把任务分给上圈、下圈和连接处三组，既能说清队伍位置，也能避免漏数盒子背后的边。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-lattice-pattern",
+      "unlocks": "civics.rule-board-game",
+      "reason": "格子游戏要先按班级约定辨认合格的图案，平行四边形的两组对边都应符合要求。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-crease-line",
+      "unlocks": "chinese.five-four-grid-r360-bridge-pool",
+      "reason": "把水面看成纸的折边，能看出岸上半个桥洞和水中的倒影怎样接成完整的图案。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.change-play-words-when-the-number-of-players-changes",
+      "unlocks": "math.repeated-subtraction-round-share",
+      "reason": "把游戏人数和每轮发牌办法说明白，才能把一共减掉的张数换成每个人拿到的张数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-two-props",
+      "unlocks": "chinese.five-four-two-upper-fit-the-action",
+      "reason": "“顶”和“举”指向不同的动作和部位，选对动词才能把两类表演道具分别统计。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-frame-change",
+      "unlocks": "english.jieli5b-room-distinguish-changing-a-location-from-changing-the-number",
+      "reason": "把数量和位置的变化分开记录，能解释活动框变斜时哪些数据跟着变，哪些仍然相同。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.organize-personal-items-by-category-and-label",
+      "unlocks": "math.pep2b-sort-method",
+      "reason": "按标签整理复习卡时要始终用同一个标准，不能把问什么和用了哪个运算混在一起。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.keep-a-short-observation-time-and-its-count-together",
+      "unlocks": "math.pep2b-table-sum",
+      "reason": "一分钟活动记录要同时写明时间、任务和数量，选两行合计时还要核对计数单位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-split-outline",
+      "unlocks": "physics.sk8u-hand-shadow",
+      "reason": "用影子的外轮廓核对拼图边界，能说明两块不透光纸片之间严密相接的缝为什么不算外边。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-orient-map",
+      "unlocks": "chinese.follow-a-character-through-specified-locations-on-a-story-map",
+      "reason": "读路线图要把人物走过的地点按顺序连起，同时用方向标检查图纸转动后该往哪里走。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep2b-close-hundred",
+      "unlocks": "geography.gded7-upper-legend",
+      "reason": "先按图例找到真正的车站，再看沿路的位置数，才能用相隔的米数比较离哪一站近。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-joined-birds",
+      "unlocks": "civics.revise-an-idea-using-observations",
+      "reason": "用观察记录检验一个说法时，先按年份和类别选清统计范围，能避免把不同年份的数字凑在一起。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-hidden-side",
+      "unlocks": "civics.keep-campus-observations-and-each-groups-views-in-separate-columns",
+      "reason": "照片中能直接看到的内容与对背面的猜测应分栏写，再用另一视角的照片检查猜测。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.connect-a-chinese-number-word-to-its-use",
+      "unlocks": "math.pep2b-counter-pattern",
+      "reason": "数词表示数量时可按数位变化接着数，表示编号时却不能拿来参加这次加法。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.east-west-character-match",
+      "unlocks": "math.bnu-two-lower-parallel-pair",
+      "reason": "把诗中东、西两个方向放回方位图，顺着方位词找边，就能检查相对的两条边是否平行且等长。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3b-two-measures",
+      "unlocks": "english.pep5b11-reply-p29",
+      "reason": "邀请卡的文字区和装饰边各有用途，读清回复要求后，还需按平面与边线分别选面积和周长。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.a-bouncing-shadow",
+      "unlocks": "math.bnu-three-upper-joined-outline",
+      "reason": "猜手影看外面围出的轮廓，数七巧板拼出的边也要沿外圈走，不能把内部接缝当成轮廓。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-pole-base",
+      "unlocks": "geography.gded7-upper-height",
+      "reason": "旗杆和底座共用地面作起算点时，两处顶端的高度之差才是杆身本身的高度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.infer-a-piece-perimeter-from-the-exterior-of-four-rotated-rectangles",
+      "unlocks": "chinese.select-a-visible-scene-detail-to-support-an-artwork-caption",
+      "reason": "从图案中找出一条长边与一条短边接成外框一边的细节，可以为周长计算写出有证据的说明。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3a-fold-flat",
+      "unlocks": "chinese.antonym-in-context",
+      "reason": "“相邻”和“相对”表示不同的位置关系，纸样围成盒子后，要用实际位置为两个词选择例子。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.rabbit-feature-pair",
+      "unlocks": "math.bnu-three-upper-overlay-angle",
+      "reason": "描述鸟嘴时要把嘴的长短和张开的大小分开，比较张角需要对齐嘴角和一条边。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-crease-join",
+      "unlocks": "physics.mirror-virtual-image",
+      "reason": "折边两侧对应的点与镜面对称的位置相似，落在折边上的缺口和离开折边的孔展开后情况不同。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-outline-delta",
+      "unlocks": "civics.consumer-choice-effects",
+      "reason": "确定围栏需要的实际长度，再扣除能继续用的部分，能把节约材料落实为具体的采购数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-flap-ignore",
+      "unlocks": "civics.locate-package-fields-by-question",
+      "reason": "查包装信息要先分清折后能看到的盒面和藏在里面的粘贴片，才能选对栏目位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-between-cardinals",
+      "unlocks": "geography.gded7-upper-rotate",
+      "reason": "用指向标先认清北和东，再找它们正中间的斜向，能避免把纸面右上角一律叫东北。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3a-fixed-trip",
+      "unlocks": "physics.jiaoke8-upper-race",
+      "reason": "比较出行快慢需先确认路程相同，判断能否按时到达还要把各自用时同可用时间相比较。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-rectangle-record",
+      "unlocks": "civics.check-whether-a-written-game-rule-covers-the-edge-case",
+      "reason": "游戏中的边界怎样计分要先统一，按方格边长算一周就不能把角点再加一次。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.index-a-diary-entry-by-its-own-date-and-event",
+      "unlocks": "math.bnu-three-upper-cross-month-week",
+      "reason": "把跨月活动日记的每一条行动放回具体日期，能检查一周中换月份时有没有漏记一天。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.starting-line-g2l-match-a-replacement-clock-face-to-the-same-time",
+      "unlocks": "math.pep3a-clock-parts",
+      "reason": "更换钟的外壳不会改变指针所指的时刻，核对同一段时间可用分针走过的大格数表示。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3b-overlap-poles",
+      "unlocks": "geography.gded8-upper-tiers",
+      "reason": "统计地区总数时不能再加一次已包含的小区域，接长龙形图时也要把重复算的那一段扣掉。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-tenths-meter",
+      "unlocks": "chinese.eye-level-child",
+      "reason": "把身高和观察窗高度统一成米，再看眼睛所在的高度，能检查故事人物从什么位置看得到窗外。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-same-term",
+      "unlocks": "civics.budget-for-need-before-promotion",
+      "reason": "比较两种购物方案时先放下共同的费用，只看不同的那一项，再用预算检查能否买到需要的东西。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.write-a-book-sorting-label-with-a-checkable-count",
+      "unlocks": "math.verify-a-code-against-field-ranges-and-the-original-item-record",
+      "reason": "给图书角贴标签时既要看代码是否落在规定范围内，也要回到书目逐本核对，防止错放。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-rectangle-grid",
+      "unlocks": "geography.xiang8-upper-outline-grid",
+      "reason": "在方格地图上按次序复核各个转弯点，用相等的对边补齐边界，可以发现走错方向的线段。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.starting-line-g2l-replace-the-old-reply-after-the-paper-clock-is-reset",
+      "unlocks": "math.pep3b-turn-cycle",
+      "reason": "纸钟更新后要读新位置的时刻，按每次跨过的大格数预测下一次，能检验跨过12时有没有误读。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-measure-plan",
+      "unlocks": "geography.gded7-upper-tools",
+      "reason": "选择表示路线和测量路线的工具要看边界形状，沿弯道走一圈与直接连接两端的长度不同。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-net-mix",
+      "unlocks": "english.colour-sort-pictograph-in-english",
+      "reason": "先依面形辨认纸样，再用英文颜色词分组报数，可以检查颜色一样的纸样是否一定折成同类盒子。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-ruler-count",
+      "unlocks": "physics.jiaoke8-upper-range",
+      "reason": "尺上相邻刻线表示的长度决定了能读到哪一级，先数间隔再换成米可以防止把刻线条数当成步数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3b-pivot",
+      "unlocks": "english.pep-six-upper-original-model-action",
+      "reason": "用英文区分自身绕轴转和整体绕别处运行，要先找固定的中心，再看叶尖和中心各走出什么轨迹。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3a-approach",
+      "unlocks": "geography.gded7-upper-course",
+      "reason": "在路线图上把已到的检查点标清，再用全程减掉两端走过的路，能得到两人之间还没走到的路段。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3b-rectangle-perimeter",
+      "unlocks": "chinese.organize-a-landscape-paragraph-around-one-viewing-route",
+      "reason": "写绕场参观的路线要说清每次经过的地点，按地点次序逐段记长，能避免把回到起点的一段遗漏。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.five-four-two-upper-two-room-characters",
+      "unlocks": "math.join-different-unit-fractions-across-a-common-whole-fraction-wall",
+      "reason": "左右结构汉字要在同一格中分配位置，借分数墙上等长的整行，可以检查各部分是否刚好拼满。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.share-a-material-with-a-fair-turn",
+      "unlocks": "math.pep3b-equal-panels",
+      "reason": "分工使用一块共享材料时把每组可用的面积说清楚，再用乘法核对总面积，能检查是否平均分配。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+      "unlocks": "math.bnu-three-upper-pole-scale",
+      "reason": "用参照物说明位置或高度时，交代起点和适用条件，能让别人看懂估计值是怎样得到的。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3a-code-slots",
+      "unlocks": "english.number-words-seat-row-check",
+      "reason": "英文座次表中的行号和座号各占固定的位数，读懂栏目顺序才能保留编号里的零。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-crease-hole",
+      "unlocks": "physics.sk8u-mirror-endpoints",
+      "reason": "折痕像镜线一样垂直平分两个对应孔的连线，用孔到折痕的格数可以预测展开后的间距。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3a-track-km",
+      "unlocks": "geography.gded7-upper-laps",
+      "reason": "把一段较长路线换成跑道上的整圈和余段，可以用身边熟悉的长度表示地图上较长的距离。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.copy-character-proportion-grid",
+      "unlocks": "math.pep3b-unit-square",
+      "reason": "观察汉字部件在格中占多大地方时，把方格等分为十行十列，可以分清每边的格数和整个面的格数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.extend-a-short-ruler-measurement-by-marking-each-contiguous-segment",
+      "unlocks": "physics.jiaoke8-upper-kit",
+      "reason": "量长度要先选标有长度单位的工具，短尺不能一次量完时，还要让前一段终点正好成为下一段起点。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.locate-a-place-from-a-written-profile-and-one-map-clue",
+      "unlocks": "math.bnu-three-upper-clock-corners",
+      "reason": "用钟面方位说明地标的位置，再把从中心指向地标的两条线同直角相比，可以判断较小的夹角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-fold-orient",
+      "unlocks": "chinese.fish-among-reflections",
+      "reason": "倒影要以水面为分界上下翻转，按这个规律补全对折图案，可以检查另一半的尖端朝向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.a-picture-becomes-a-sentence",
+      "unlocks": "math.pep3b-fold-corner",
+      "reason": "描写石头轮廓时抓住最显眼的斜边，可以用外边条数核实“少了一个角”的外形比喻。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3a-angle-def",
+      "unlocks": "physics.jiaoke8-upper-mechanical",
+      "reason": "区分直线路线和弯曲路线之后，还需检查起点是否相同，才能判断两条路线能否表示一个角的两条边。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.keep-an-assigned-student-id-stable-when-grade-level-changes",
+      "unlocks": "civics.private-info",
+      "reason": "为长期学号挑选稳定字段，同时区分校内记录和对外展示，能减少把个人资料写进编号的需要。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3b-operation-direction",
+      "unlocks": "chinese.show-an-observed-process-with-steps-and-a-branch",
+      "reason": "把笔算方法写成两条带条件的步骤说明，能让读者按运算种类选择先看哪一位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-narrow-arms",
+      "unlocks": "biology.bnu-seven-lower-folio-123",
+      "reason": "关节示意图中两段线表示肢段方向，线画得长短不同，也要看两条线张开的角度来比较。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep3a-weight-anchor",
+      "unlocks": "english.fj6b-look-p15",
+      "reason": "箱子占的地方大不一定更重，用已知质量的小包估重，再与秤上的数比较，可以把大小和轻重分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.finish-a-task-with-a-last-check",
+      "unlocks": "math.pep3a-fold-overlap",
+      "reason": "把正方体六个方向逐项列成核对清单，能发现纸样虽有六片却有一面重复、另一面遗漏的问题。",
+      "strength": "helpful"
     }
   ],
   "questions": [
