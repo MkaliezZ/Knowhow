@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 34,694 个知识点和发展目标，以及 163,041 道诊断题。54,701 条关系包含 40,517 条学科内关系和 14,184 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 18,621 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 12,740 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 34,916 个知识点和发展目标，以及 163,581 道诊断题。55,126 条关系包含 40,739 条学科内关系和 14,387 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 18,843 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 12,949 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、语文、物理、生物增加 270 个选练入口。英语从义卖预算中读出每笔钱的用途。语文从茶客停止说笑的细节判断舞台上的注意力转向了谁。物理读电学图表时核对各个量的单位和记录时段。生物结合坡面照片和同等降雨条件下的泥沙量评价水土保持效果。新增 222 个知识点、540 道诊断题和 425 条图谱关系，其中 203 条跨学科。 [沪教版五四学制英语八年级下册](content/textbooks/english-junior-she-eight-lower-page-practice.md) · [统编高中语文选择性必修下册](content/textbooks/chinese-senior-pep-selective-lower-continuous-reading.md) · [鲁科版物理必修第三册](content/textbooks/physics-luke-required-three-page-guide.md) · [人教版生物学八年级上册](content/textbooks/biology-pep-eight-upper-page-guide.md)
 
 英语、语文、物理、化学增加 249 个选练入口。英语从周末远足的描述中区分活动、时间和目的。语文回到原文找出支持判断的语句。物理从花香传播区分分子扩散和空气的整体流动。化学根据两种结构单元的个数比核算共聚链组成。新增 195 个知识点、498 道诊断题和 382 条图谱关系，其中 187 条跨学科。 [鲁教人教版五四学制英语八年级上册](content/textbooks/english-junior-ljpep-eight-upper-page-practice.md) · [统编高中语文选择性必修中册](content/textbooks/chinese-senior-pep-selective-middle-continuous-reading.md) · [人教版物理选择性必修第三册](content/textbooks/physics-pep-selective-three-page-guide.md) · [鲁科版化学选择性必修3 有机化学基础](content/textbooks/chemistry-luke-organic-page-guide.md)
 
