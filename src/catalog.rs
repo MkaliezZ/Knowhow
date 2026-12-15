@@ -3729,7 +3729,12 @@ mod tests {
                             "{volume} {unit} 印刷第 {printed} 页"
                         );
                         assert!(
-                            location.contains(&format!("印刷第{printed}页")),
+                            location.contains(&format!("印刷第{printed}页"))
+                                || (volume == "一年级下册"
+                                    && location.starts_with(&format!(
+                                        "教材第{printed}页（PDF文件第{}页）。",
+                                        printed + pdf_prefix_pages
+                                    ))),
                             "{volume} {unit} 页码说明与原图不符：{}",
                             entry.location
                         );
@@ -3740,9 +3745,16 @@ mod tests {
                             .position(|&page| page == printed)
                             .unwrap_or_else(|| panic!("{volume} {unit} 第{printed}页缺少编号课名"));
                         let heading = ["第一单元", "第二单元", "第三单元", "第四单元"][index];
-                        assert!(unit.starts_with(heading) && starts.contains(&(printed + 1)));
                         let file = printed + pdf_prefix_pages;
                         let chapter = entry.chapter.as_deref().unwrap();
+                        assert!(starts.contains(&(printed + 1)));
+                        assert!(
+                            unit.starts_with(heading)
+                                || (volume == "一年级下册"
+                                    && unit == "看图说一说 · 我的选择与行动"
+                                    && chapter.starts_with(heading)
+                                    && chapter.contains(&format!("单元导页第{printed}页")))
+                        );
                         assert!(
                             chapter.starts_with(heading)
                                 || chapter.contains("单元导读")

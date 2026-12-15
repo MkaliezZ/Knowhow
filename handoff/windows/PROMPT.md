@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 21,595 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 21,810 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、语文、生物、道德与法治增加 215 个选练入口。英语区分多久制订一次计划和用什么方式记录计划。语文读《桂花雨》，解释眼前的花为什么让作者想起儿时的院落。生物学根据图表解释内环境怎样保持相对稳定。道德与法治从分享跳格子的新玩法出发，练习边说边示范第一步。新增 215 个知识点、430 道诊断题和 470 条图谱关系，其中 255 条跨学科。 [沪教版五四学制英语六年级上册](../../content/textbooks/english-she54-six-upper-page-practice.md) · [统编语文五年级上册](../../content/textbooks/chinese-primary-pep-five-upper-continuous-reading.md) · [浙科版生物学选择性必修1《稳态与调节》](../../content/textbooks/biology-zhejiang-regulation-page-guide.md) · [统编道德与法治一年级下册](../../content/textbooks/civics-pep-one-lower-page-guide.md)
 
 英语、数学、历史、化学增加 478 个选练入口。英语从小组人数和一天用水量判断人均用水量。数学从日常物品辨认立体图形。历史从粮食结余追问社会分工的条件。化学用观察到的现象和证据解释物质的变化。新增 368 个知识点、956 道诊断题和 740 条图谱关系，其中 372 条跨学科。 [沪教版五四学制英语八年级上册](../../content/textbooks/english-she54-eight-upper-page-practice.md) · [北师大版数学七年级上册](../../content/textbooks/math-bnu-seven-upper-page-guide.md) · [统编历史选择性必修2《经济与社会生活》](../../content/textbooks/history-senior-economic-and-social-life-continuous-reading.md) · [北京版化学九年级上册](../../content/textbooks/chemistry-beijing-nine-upper-page-guide.md)
 
