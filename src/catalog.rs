@@ -2425,6 +2425,9 @@ mod tests {
             (88, "20以内的进位加法"),
             (103, "复习与关联"),
         ];
+        let mut printed_pages = BTreeSet::new();
+        let mut review_pages = BTreeSet::new();
+        let mut review_questions = BTreeSet::new();
         let mut covered = BTreeSet::new();
         let mut registered = 0;
         for topic in graph.topics.values().filter(|t| t.subject == "数学") {
@@ -2436,33 +2439,58 @@ mod tests {
                 .filter(|e| e.name == "人教版（2022课标）" && e.volume == "一年级上册")
             {
                 let unit = e.unit.as_deref().unwrap();
-                expected_units.insert(unit);
-                if e.diagnostic_questions.is_empty() {
-                    continue;
-                }
-                let (location, _) = e.location.split_once(" · ").unwrap();
-                let page: u16 = location
-                    .strip_prefix("印刷第 ")
-                    .unwrap()
-                    .strip_suffix(" 页")
-                    .unwrap()
-                    .parse()
-                    .unwrap();
-                assert!((1..=110).contains(&page));
-                let expected = sections
-                    .iter()
-                    .rev()
-                    .find(|(start, _)| *start <= page)
-                    .unwrap()
-                    .1;
-                assert_eq!(unit, expected);
+                let review = unit == "按页探究与复习 · 数数、加减法与立体图形";
+                let page: u16 = if review {
+                    let (label, note) = e.location.split_once("）。").expect("复习题缺少平台图号");
+                    let (page, image) = label.split_once(" 页（国家平台第 ").unwrap();
+                    let page: u16 = page.strip_prefix("教材第 ").unwrap().parse().unwrap();
+                    assert!((1..=110).contains(&page));
+                    assert_eq!(image, format!("{} 图", page + 5));
+                    assert!(!note.trim().is_empty());
+                    assert!(
+                        e.chapter
+                            .as_deref()
+                            .unwrap()
+                            .contains(&format!(" · 第{page}页 · "))
+                    );
+                    assert!(review_pages.insert(page), "复习页重复 {page}");
+                    page
+                } else {
+                    expected_units.insert(unit);
+                    if e.diagnostic_questions.is_empty() {
+                        continue;
+                    }
+                    let (location, _) = e.location.split_once(" · ").unwrap();
+                    let page: u16 = location
+                        .strip_prefix("印刷第 ")
+                        .unwrap()
+                        .strip_suffix(" 页")
+                        .unwrap()
+                        .parse()
+                        .unwrap();
+                    assert!((1..=110).contains(&page));
+                    let expected = sections
+                        .iter()
+                        .rev()
+                        .find(|(start, _)| *start <= page)
+                        .unwrap()
+                        .1;
+                    assert_eq!(unit, expected);
+                    printed_pages.insert(page);
+                    covered.insert(unit);
+                    paired_units.insert(unit);
+                    page
+                };
                 assert_eq!(e.grade, Some(1));
                 assert!(e.has_page_reference());
-                let url = format!(
-                    "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.t/zh-CN/1787023025887/transcode/image/{}.jpg",
-                    page + 5
-                );
-                assert_eq!(e.reference.as_deref(), Some(url.as_str()));
+                let mut mirrors = if review { 1..=3 } else { 1..=1 };
+                assert!(mirrors.any(|mirror| {
+                    let url = format!(
+                        "https://r{mirror}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.t/zh-CN/1787023025887/transcode/image/{}.jpg",
+                        page + 5
+                    );
+                    e.reference.as_deref() == Some(url.as_str())
+                }), "原图与页码不符 {} 第{page}页", topic.id);
                 let [basic, transfer] = e.diagnostic_questions.as_slice() else {
                     panic!("本页需要基础和迁移题 {}", topic.id)
                 };
@@ -2471,9 +2499,15 @@ mod tests {
                     assert_eq!(q.topic, topic.id);
                     assert_eq!(q.transfer, kind);
                     assert!(!q.preview);
+                    if review {
+                        let kind = if kind { "transfer" } else { "basic" };
+                        assert_eq!(
+                            id,
+                            &format!("{}.pep-one-upper-chapter-review-p{page}-{kind}", topic.id)
+                        );
+                        assert!(review_questions.insert(id));
+                    }
                 }
-                covered.insert(unit);
-                paired_units.insert(unit);
             }
             if !expected_units.is_empty() {
                 assert_eq!(
@@ -2485,6 +2519,11 @@ mod tests {
             }
         }
         assert!(registered >= 42);
+        assert_eq!(review_pages.len(), 63);
+        assert_eq!(review_questions.len(), 126);
+        assert!(printed_pages.is_disjoint(&review_pages));
+        printed_pages.extend(review_pages);
+        assert_eq!(printed_pages, (1..=110).collect());
         assert_eq!(
             covered,
             sections.into_iter().map(|(_, unit)| unit).collect()

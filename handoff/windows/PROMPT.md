@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 14,978 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 15,146 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、物理增加 230 个选练入口。英语把上学路线分成几段，找出过湖时用的交通方式。数学摆出排队的位置，看看两人之间到底隔了几人。语文读小松鼠的故事，分清亲眼所见和自己的猜想。物理先选定研究对象和正方向，再判断动量怎样变化。新增 168 个知识点、460 道诊断题和 330 条图谱关系，其中 162 条跨学科。 [五四学制外研版英语七年级下册](../../content/textbooks/english-junior-fltrp-wusi-grade7-lower-page-practice.md) · [人教版数学一年级上册](../../content/textbooks/math-pep-one-upper-chapter-review.md) · [统编语文一年级上册](../../content/textbooks/chinese-primary-pep-one-upper-continuous-reading.md) · [人教版物理选择性必修第一册](../../content/textbooks/physics-pep-elective-one-page-guide.md)
 
 英语、数学、生物、历史增加 183 个选练入口。英语从插画说明中辨认作者使用的材料，再说明这些物件在画中扮演什么角色。数学画出四块小方砖，解释边长加倍后铺满同一房间需要多少块大砖。生物学比较保护区的照片记录和个体记录，说明为什么拍到的照片数与动物只数可能不同。历史从学校、城市和日常生活的记录中寻找工业化改变社会的证据。新增 124 个知识点、366 道诊断题和 241 条图谱关系，其中 117 条跨学科。 [五四学制外研版英语八年级上册](../../content/textbooks/english-junior-fltrp-wusi-grade8-upper-page-practice.md) · [人教版数学六年级下册](../../content/textbooks/math-pep-six-lower-chapter-review.md) · [人教版高中生物学选择性必修第二册](../../content/textbooks/biology-pep-ecology-page-guide.md) · [统编历史九年级下册](../../content/textbooks/history-junior-pep-nine-lower-continuous-reading.md)
 

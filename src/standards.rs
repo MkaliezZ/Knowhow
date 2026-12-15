@@ -1279,7 +1279,14 @@ fn check_chinese_page_activities(
         let page = activity.printed_page;
         let practice_unit = match activity.unit_theme.as_deref() {
             Some(theme) if !theme.is_empty() && theme.trim() == theme => {
-                format!("{} {theme}", activity.unit)
+                // The opening spread is titled 我上学了 in the grade-one book.
+                let title = match (scope.resource, activity.unit.as_str(), page, theme) {
+                    ("1c73b348-e8b6-47d6-84b0-6dbacbe28268", "入学教育", 3..=5, "· 逐页听读") => {
+                        "我上学了"
+                    }
+                    (_, unit, _, _) => unit,
+                };
+                format!("{title} {theme}")
             }
             Some(_) => anyhow::bail!("教材页内活动 {label} 的单元主题无效"),
             None => activity.unit.clone(),
