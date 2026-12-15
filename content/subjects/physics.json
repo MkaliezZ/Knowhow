@@ -128065,6 +128065,402 @@
       "unlocks": "physics.infer-inductance-in-henries-from-current-change-rate-and-self-induced-emf",
       "reason": "计算电流图线的斜率时保持两次相减顺序一致，才能用电流变化率的大小求电感。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.reverse-vapor-state",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-109",
+      "reason": "对照三态图中水分子的标记，能把物态改变和生成另一种物质分开，也能核对水的总量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.distinguish-static-and-sliding-friction-at-a-contact",
+      "unlocks": "math.bnu-eight-lower-arrow",
+      "reason": "把两个接触位置当作平移前后的对应点，比较它们移动的方向和距离，能判断接触处是否发生滑动。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sk8u-glass-sound",
+      "unlocks": "chemistry.beijing9-lower-oxide-note",
+      "reason": "把直接看到、听到的现象和对原因的解释分栏，可以避免把声音高低当成发声原因。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-sublime",
+      "unlocks": "chemistry.read-heat-flow-direction-by-fixing-system-and-surroundings",
+      "reason": "先圈定研究对象，再从对象和周围环境两侧读热量方向，能解释没有液态阶段时冰的减少。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sk8u-comb-frequency",
+      "unlocks": "math.bnu-eight-upper-line",
+      "reason": "稳定振动时，次数与时间的比值是频率。检查这个比值既能核对正比例记录，也能比较音调。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.weather-climate",
+      "unlocks": "physics.sk8u-dew-mist",
+      "reason": "辨认露和雾要看小水滴所在的位置，概括天气与气候则要看记录覆盖的时间，两种判断不能混用。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.separate-balanced-motion-from-elastic-deformation",
+      "unlocks": "math.bnu-eight-upper-recount",
+      "reason": "相反数相加可核对合力，长度是否改变则需另算实际长度与原长之差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "history.bianzhong-group-check",
+      "unlocks": "physics.keep-the-bell-fixed-when-comparing-the-pitches-of-two-recorded-notes",
+      "reason": "核对编钟资料时，先看器物编号再数声音记录，才能分清钟的件数、发声位置和所得音高。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.verb-and-object-boundaries",
+      "unlocks": "physics.identify-reciprocal-force-participants-when-pushing-off",
+      "reason": "找出动宾短语里动作指向的对象，再交换施力者和受力者，可以写清一对相互作用力分别落在哪里。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-melting",
+      "unlocks": "math.bnu-eight-upper-vertices",
+      "reason": "坐标图中纵坐标相同的两点可以确定水平段，结合物态记录才能说明这段恒温对应什么变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.fj6b-count-p66",
+      "unlocks": "physics.eight-upper-sound-deduce-the-vibrating-part-of-a-musical-instrument-from-an-observation-card",
+      "reason": "给双语乐器卡归类时，按实际振动的对象分组，比只看演奏者手里拿什么更准确。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sk8u-erhu-report",
+      "unlocks": "chinese.example-table-columns",
+      "reason": "纵向阅读表格中同一栏，能把乐器的共同发声规律和各自振动部件分开介绍。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-families",
+      "unlocks": "math.identify-modes-from-frequency-including-ties-and-categories",
+      "reason": "把乐器按主要振动部位列成频数表，可以检查出现最多的类别是否只有一种。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.inverse-proportion-invariant-product",
+      "unlocks": "physics.jiaoke8-upper-pipes",
+      "reason": "用长度与频率的乘积检验反比例模型，可以定量解释同类排箫管长短和音调的关系。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.select-traction-or-friction-reduction-by-function",
+      "unlocks": "chemistry.beijing9-lower-reason-map",
+      "reason": "从材料的表面特性联系部件承担的任务，可以避免把整个物体的摩擦一概说成越大越好。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.heat-transport-cycle",
+      "unlocks": "chemistry.heat-boundary-exchange",
+      "reason": "同一笔热量在工作物质与外界的账上符号相反，分别核对两端能看出能量向哪里转移。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-vacuum",
+      "unlocks": "math.bnu-eight-upper-if-then",
+      "reason": "把回声测距写成带条件的命题，能看出公式中的声速和时间各自需要什么前提。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sk8u-two-mists",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-114",
+      "reason": "两幅照片中的白雾外观相似只是直接证据，要解释成因还需沿图注追查水汽来源和变冷的位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sk8u-mist-gap",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-58",
+      "reason": "水蒸气和液态小水滴都由水分子构成，物态与可见程度的变化不能当成物质种类改变。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.trace-groove-and-stylus-motion-from-stored-shape-to-playback-sound",
+      "unlocks": "biology.hearing-air-vibration-signal-route",
+      "reason": "把唱片的机械振动接到外耳和中耳的听觉路径上，可分清保存声音的结构与传递声音的结构。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-mountain",
+      "unlocks": "physics.sk8u-ice-carton",
+      "reason": "用分段温差核算温度变化，再与冰的状态配对，能解释为什么有一段温度保持不变却仍在吸热。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.isolate-the-point-of-application-by-matched-door-pushes",
+      "unlocks": "chinese.write-a-comparable-phenology-observation",
+      "reason": "把比较结论中的相同条件写全，能防止把同时改变两个条件的记录误当成作用点的证据。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-pitch",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-150",
+      "reason": "核对记录的可比性时，要逐项排除长度之外的差异，不能只挑音高差最大的两行。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-wind",
+      "unlocks": "geography.pep-g1-wind-terms",
+      "reason": "风向表示空气从哪里来，风速才表示流动快慢，比较湿发变干用时要认准对应栏目。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sk8u-wave-pattern",
+      "unlocks": "math.recover-the-period-of-a-repeated-polyline-from-equivalent-vertices",
+      "reason": "从波形中相邻的同类特征点读取重复时间，再比较一个周期内的形状，可以把音调与音色分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-voices",
+      "unlocks": "chinese.drum-verbs",
+      "reason": "从表演描写的连续动词里找出动作对象，可以把演奏者的动作和真正振动发声的部件分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.distinguish-fixed-and-moving-pulleys-by-which-center-travels",
+      "unlocks": "math.bnu-eight-lower-direction",
+      "reason": "读出轮轴的位移方向和大小，就能分清只在原处转动的滑轮与随物体平移的滑轮。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-cards",
+      "unlocks": "physics.sk8u-reverse-thermal",
+      "reason": "先约定吸热与放热的正负号，再按相反变化配对，可以检查一组热量记录是否自洽。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sk8u-spray-cooling",
+      "unlocks": "math.space-relate-sphere-area-to-volume-by-fine-pyramids",
+      "reason": "等体积的水分成许多小滴后，总表面积的改变可以用球的公式核算，再判断真正吸热的物态变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-droplets",
+      "unlocks": "chinese.connector-false-cause",
+      "reason": "写因果句时要补出水分来源和物态变化，不能只因杯内有水就断言外壁水滴从杯里渗出。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.conditional-first-outcome",
+      "unlocks": "physics.suke9-lower-relay",
+      "reason": "把控制条件写在英语条件从句里，把执行结果写在主句里，可以区分输入信号和受控输出。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-wire-control",
+      "unlocks": "chemistry.beijing9-lower-evidence-sets",
+      "reason": "材料表中的不同列各代表一个条件，先固定材质和横截面积才能比较长度对电阻的影响。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-coil-data",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-113",
+      "reason": "数出两行记录中真正不同的条件，能把匝数改变的影响与其他因素造成的差别分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-handset",
+      "unlocks": "biology.zj-signal-handoff",
+      "reason": "沿信息传递路线逐段标出信号形式，可以看出话筒和听筒承担方向相反的转换。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.use-a-noncombustion-model-to-test-how-gas-motion-drives-an-output",
+      "unlocks": "chemistry.gas-comparison",
+      "reason": "比较气体体积时要保留温度、压强等条件，才能把体积变化和机械输出联系起来。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-represent",
+      "unlocks": "physics.reconcile-a-power-display-and-a-paired-voltage-current-record",
+      "reason": "固定直流电压时功率随电流按一次关系变化，用同一行的坐标和公式可以交叉核对显示值。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-planets",
+      "unlocks": "physics.define-an-observable-performance-test-for-a-heat-engine-model",
+      "reason": "评价模型要先说明模型打算展示什么，再选择能直接核对该目标的证据，避免只凭外观评分。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.timeline-past",
+      "unlocks": "physics.separate-magnetic-write-retention-and-inductive-readout",
+      "reason": "借助时间词标出录制、保留和重放的顺序，可以分开电流变化与磁带上保存的状态。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-truth",
+      "unlocks": "physics.interpret-a-two-state-contact-in-an-indicator-circuit",
+      "reason": "把触点状态和灯的状态写成命题，再检查逆命题是否偷偷省略了电源有电的条件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.trace-diaphragm-and-coil-motion-to-the-electrical-signal-in-a-dynamic-microphone",
+      "unlocks": "chinese.contrast-versus-cause",
+      "reason": "话筒各部件的动作有先后因果，用合适的关联词能把声振动和电信号之间的联系写清楚。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-reflect",
+      "unlocks": "physics.test-dual-condition-control-with-a-complete-state-table",
+      "reason": "区分条件和结论后再交换方向，可以检验某个条件是必需的，还是单独出现就足够。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.recognize-insulation-damage-and-stop-use-before-testing-a-household-device",
+      "unlocks": "chemistry.beijing9-lower-coating",
+      "reason": "读金属表面的隔离层图时要看覆盖是否连续，还要核对图例写的是隔绝潮气还是电绝缘。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-axes",
+      "unlocks": "physics.suke9-lower-cut-lines",
+      "reason": "从坐标差识别水平和竖直线段，再与图示磁场方向比较，可以筛出具有横向运动分量的记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "biology.bnu-seven-lower-folio-103",
+      "unlocks": "physics.suke9-lower-speaker",
+      "reason": "把扬声器的输出接到耳的接收路径上，有助于区分发声端的纸盆和接收端的鼓膜。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-nested",
+      "unlocks": "physics.find-an-unconfounded-existing-row-pair-and-document-the-rejected-one",
+      "reason": "在质量和半径固定的行中，向心力之比等于角速度之比的平方，反过来求角速度之比要开平方。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sh2-focus",
+      "unlocks": "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex",
+      "reason": "利用椭圆短轴顶点到两焦点等距的性质核实焦点标记，再由太阳所在焦点判读行星扫过的面积。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-inverse-test",
+      "unlocks": "physics.group-cart-data-by-which-variable-is-fixed",
+      "reason": "用质量与加速度的乘积核对合力，才能把固定合力下的反比例记录与固定质量下的另一组比较分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-incline",
+      "unlocks": "physics.sh2-vary",
+      "reason": "用向心力与半径的比例系数判断图线走向时，需要先核实质量和角速度在选取的记录中没有变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.yue-required-two-sky-view",
+      "unlocks": "geography.solar-system-model-history-distinct-observations-and-claims",
+      "reason": "把地面观测记录和解释天体运动的模型分开，能看出一次视运动记录对太阳系结构的解释力有多大。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.english-wh-questions-distinguish-subject-from-object",
+      "unlocks": "physics.yue-it-systems-robot-lift",
+      "reason": "在英文动作句中追问施动者和受动对象，可以把负责提供位置反馈的部件与真正对负载做功的部件区分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.yue-it-systems-voice-pitch",
+      "unlocks": "math.estimate-a-period-from-grid-spacing-and-multiple-peak-intervals",
+      "reason": "用连续波峰间的总时长除以完整周期数，再对照设备每秒记录次数，能区分声源频率和采样频率。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.turn-regular-sky-observations-into-a-question",
+      "unlocks": "math.rule-out-a-shorter-sine-period-with-consecutive-maxima",
+      "reason": "把同一地点逐日的昼长画成曲线，利用相邻最高点的间隔提出周期假设，并用中间的低点排除过短周期。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.hujiao-nine-upper-folio-191",
+      "unlocks": "physics.yue-it-systems-standby-plan",
+      "reason": "比较锈蚀记录时需辨认材料、环境等条件差异，比较终端功率时同样要把设备差异与工作状态的影响分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.slope-as-rate",
+      "unlocks": "physics.yue-it-systems-feedback-heat",
+      "reason": "在温度与时间图中，用分段斜率区分停热后仍在升温和开始降温的时段，能读出反馈动作与温度响应的时间差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.weighted-average-frequency",
+      "unlocks": "physics.yue-it-systems-time-average",
+      "reason": "各段功率对应的持续时间就是加权平均中的权重，按总能量除以总时间可以核对自动生成的平均数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sh2-trace",
+      "unlocks": "math.reverse-a-displacement-by-exchanging-its-two-endpoints",
+      "reason": "交换起点和终点会把位移向量变为它的负向量，沿同一条曲线返回时路程却要继续累加。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.yue-required-two-chart-time",
+      "unlocks": "geography.night-sky-chart-time-place-and-facing",
+      "reason": "对照星图要统一地点和方位基准，标清日期与时刻，才有办法把图纸转动同星体相对地平线的变化分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.verify-a-finite-domain-universal-claim-by-covering-every-object",
+      "unlocks": "physics.sh-circuit-choice",
+      "reason": "把两个开关的所有状态列成四行，逐行检查一个开关变化是否影响另一盏灯，可以检验独立工作的全称判断。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.use-different-small-probes-to-check-for-source-field-perturbation",
+      "unlocks": "math.select-a-line-equation-form-that-survives-the-given-data",
+      "reason": "用力与试探电荷量的数据检查过原点的直线模型，能找出不符合相同位置、原电场近似不变假设的记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.identify-a-reciprocal-plot-from-three-paired-measurements-and-units",
+      "unlocks": "physics.compare-electrostatic-torsion-balance-trials-with-charge-and-distance-controls",
+      "reason": "把中心距的平方作横坐标，用它与偏角的乘积检查反比例关系，能分开距离变化和电荷量变化造成的偏角差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.interpret-chemical-system-energy-by-fixing-the-boundary-and-identifying-heat-and-work",
+      "unlocks": "physics.audit-historical-heat-work-evidence-using-a-baseline-and-independent-energy-readings",
+      "reason": "把液体和容器合为研究体系，分别记入外界做功和向环境散热，才能用温升核对内能变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.piecewise-breakpoint-selection",
+      "unlocks": "physics.photoelectric-threshold-frequency",
+      "reason": "先按入射频率所在区间选择判断规则，再在同一频率下比较光强，能区分电子能否逸出和逸出率的变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.energy-map-direction",
+      "unlocks": "physics.combine-failed-perpetual-motion-trials-with-measured-energy-transfers",
+      "reason": "把装置的能量输入、向外转移和自身储能变化逐项填入能量图，能判断停转现象之外是否还有定量证据。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.quantifier-negation-domain",
+      "unlocks": "physics.relay-state-table",
+      "reason": "对全称判断作否定时，只需在同一组工作状态中找到一个反例。模型灯亮灭要按触点状态逐行判断。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "biology.signal-receiver-chain",
+      "unlocks": "physics.robot-feedback-test",
+      "reason": "把信息来源、传递的信号与接收后的反应配对，再检查动作是否随实际结果改变，可以识别反馈。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-cube",
+      "unlocks": "physics.explain-surface-tension-with-surface-energy-and-comparable-droplet-or-film-observations",
+      "reason": "相同形状的液滴体积随半径的三次方改变，用开立方求合并后的半径，再比较表面积就能解释收缩趋势。",
+      "strength": "helpful"
     }
   ],
   "questions": [

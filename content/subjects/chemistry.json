@@ -100745,6 +100745,234 @@
       "unlocks": "chemistry.distinguish-changes-on-an-aromatic-ring-from-changes-on-its-side-chain-using-atom-mapping",
       "reason": "把原子连接图上能逐项核对的变化与只凭分子式提出的猜想分开，才能定位环上或侧链上的变化。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.hujiao-nine-upper-folio-202",
+      "unlocks": "chinese.sensory-revision-constraint",
+      "reason": "叙述者能够写出的感官信息受原始观察条件限制，化学图注也不能凭颜色自行补写气味或味道。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.emblem-and-poster",
+      "unlocks": "chemistry.beijing-nine-upper-sign-purpose",
+      "reason": "按标识希望读者获得的信息来区分禁止、提醒和位置说明，不能仅凭图案的醒目程度分类。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-exchange",
+      "unlocks": "chemistry.read-oxygen-generation-equations-by-identifying-oxygen-sources-and-catalyst-roles",
+      "reason": "把变化前后同种原子的总数看成守恒量，先扣除留在其他粒子中的氧，再核对氧分子一栏。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-mean-outlier",
+      "unlocks": "chemistry.keep-an-unexpected-observation-visible-while-a-data-exclusion-is-reviewed",
+      "reason": "同一组数据添入偏离原均值的记录会改变平均数，变化的大小不能作为删除原值的理由。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.choose-original-and-secondary-citation",
+      "unlocks": "chemistry.trace-a-reported-correction-back-to-the-labelled-source-row-and-recompute-the-summary",
+      "reason": "区分带编号的原始表和转抄汇总表，能准确标明改动依据并让别人复算更正后的结果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.compare-jing-wei-turbidity-at-matching-confluence-times",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-76",
+      "reason": "清浊记录要对齐水源和时间，才可判断两份净水模型资料能否直接比较。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-f-survey-review",
+      "unlocks": "chemistry.distinguish-two-molecular-kinds-in-a-model-with-the-same-two-elements",
+      "reason": "先确定粒子类别的划分规则，再分列类别数与各类出现的次数，可避免把元素种类当成物质种类。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.enumerate-eligible-cut-points-in-sorted-numeric-data",
+      "unlocks": "chemistry.use-hydrogen-as-order-marker",
+      "reason": "把已排好序的记录按给定分界点分组时，须先确认分界标记本身是否属于计数对象。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.check-the-one-changing-condition-before-attributing-a-shadow-length-difference",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-134",
+      "reason": "判断条件与表现的联系时，只有其余记录项一致的资料对才能把差异归到指定栏目。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.beijing-nine-upper-filter-branches",
+      "unlocks": "geography.hunan-s3-water-map",
+      "reason": "地理水质图常将浑浊程度与溶解物指标分列，物质去向图也要分别核对颗粒和溶解物。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-arrows",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-17",
+      "reason": "用物态箭头核对变化前后的物质名称，再辨认有没有新物质，可以区分状态变化和物质身份变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-70",
+      "reason": "按样品行与现象列双向核对总数，可以找出把氧气资料误记到另一种气体名下的错误。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.separate-metal-activity-predictions-from-recorded-verification",
+      "unlocks": "chinese.prediction-proof",
+      "reason": "先从已有顺序形成预测，再查是否有独立记录支持，能区分推理所得和资料已经确认的结果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.explain-why-the-gap-stays-fixed-when-equal-amounts-are-added-or-removed",
+      "unlocks": "chemistry.separate-air-fractionation-from-oxygen-formation",
+      "reason": "把两栏同种分子配成对，每去掉一对，两栏数量差不变，剩余的卡片能提示原有成分和新生成物的区别。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.classify-a-displacement-reaction-by-tracking-elemental-and-compound-roles",
+      "unlocks": "math.bnu-member-rule-statement",
+      "reason": "将参与物按所含元素的种数分为两类，再检查两侧是否同时具备单质和化合物的角色。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.read-chemical-hazard-labels-and-recognize-when-a-school-operation-must-stop",
+      "unlocks": "chinese.summarize-a-main-claim-with-its-qualification",
+      "reason": "转述含有多个条件的规则时，删掉任一必要条件都可能让记录表给出相反判定。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.hujiao-nine-upper-folio-174",
+      "unlocks": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+      "reason": "材料的导电表现要在长度和粗细等条件相同时才可比较，延展性还要另看材料说明。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.audit-a-phase-change-review-map-by-checking-paired-arrows-and-their-heat-labels",
+      "unlocks": "chemistry.separate-distillation",
+      "reason": "读懂液体与蒸气之间的双向物态箭头，再联系挥发性差异，能解释蒸馏概念图为何包含两种物态变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-coast",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-69",
+      "reason": "水质结论要由对应污染物的指标支持，颗粒外观和溶解物指标不可以互相替代。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.choose-a-cylinder-that-covers-both-readings-and-the-required-graduation",
+      "unlocks": "chemistry.select-a-liquid-volume-measurement-by-meniscus-range-and-resolution",
+      "reason": "量筒图必须同时交代量程和每格代表的体积，再按图示液面的规定位置读取刻度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.compare-a-narrative-words-sense-and-emotional-register-in-context",
+      "unlocks": "chemistry.assign-solvent-labels-to-two-miscible-liquids-using-the-specified-water-convention",
+      "reason": "同一词在不同约定下有特定所指，给混合物命名要先读本题为“溶剂”规定了什么含义。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-62",
+      "reason": "把表中的位置、时间和计数一并写进结论，能把分层描述和未经证实的成分推断分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.multiplication-fact-from-neighboring-group",
+      "unlocks": "chemistry.apply-elemental-substance-writing-conventions-to-mixed-cards",
+      "reason": "把每个粒子含的原子个数看作每组数量，增加一个粒子时的增量恰好能核查化学式下标。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.classify-a-snapshot-by-separate-shape-and-volume-observations",
+      "unlocks": "chemistry.distinguish-a-suspension-from-an-emulsion-by-the-dispersed-state",
+      "reason": "先根据形状和体积特征区分分散相的物态，再把记录的位置与乳浊液、悬浊液的类别对应。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.select-a-medium-for-the-evidence-the-audience-must-inspect",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-74",
+      "reason": "围绕听众需要核对的证据选择图示，能判断化学模型是否真的回答展示任务。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-hidden-depth",
+      "unlocks": "chemistry.distinguish-emulsified-droplets-from-dissolved-substances-using-separation-evidence",
+      "reason": "不同组成在简化视图中可能有相同轮廓，需回到能显示内部差异的图层判断分散状态。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-repeated-letter",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-54",
+      "reason": "重复出现的一整组原子要把每组个数乘组数，再加括号外的个数，才能核对含氧物质的组成。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.compare-equal-coverage-monitoring-to-local-stories-in-ecological-cooperation",
+      "unlocks": "chemistry.interpret-school-air-sensor-data-with-colocation-time-and-pollutant-scope",
+      "reason": "同一指标、同一时间窗和可比的仪器基线是核对地区差异的证据，不能把不同时段的读数差全算成地点差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-limit",
+      "unlocks": "chemistry.bracket-the-onset-of-a-visible-change-from-timestamped-observations",
+      "reason": "时间区间左端能否取到，取决于最后一次明确未见现象的记录，右端则由首次已见记录限定。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.use-public-safety-evidence-and-respect-the-scope-of-food-and-medicine-labels",
+      "unlocks": "chinese.trace-claim-source",
+      "reason": "把转述拆成来源与依据两问，才能识别把一种产品的标签内容移到另一类产品上的错误。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-sound-level-readings-with-the-same-distance-settings-and-background",
+      "unlocks": "chemistry.explain-dissolved-gas-loss-with-temperature-and-gas-pressure-matched",
+      "reason": "如同核对声源背景是否相同，解读溶解量资料时也须固定其余条件，才能分别讨论温度或分压。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.write-an-experiment-report-with-conditions-and-a-supported-claim",
+      "unlocks": "chemistry.verify-acid-and-base-properties-with-independent-reference-tests-and-matched-controls",
+      "reason": "把参照条件、实际记录和能支持的结论分栏，可以区分酸碱两类资料各自的共同表现与彼此差异。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.express-a-minimum-reduction-as-an-upper-bound",
+      "unlocks": "chemistry.evaluate-a-model-water-filter-by-paired-inlet-and-outlet-measurements",
+      "reason": "将两项指标的最低降幅分别换算成出口的数值上限，可以判断模型资料支持哪一项改善。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.infer-a-partial-metal-activity-order-from-displacement-of-metal-ions",
+      "unlocks": "math.maintain-implication-direction-through-a-chain-of-conditions",
+      "reason": "把两条方向一致的条件关系连起来，能从已确认的置换关系推出相对活动性，同时保留未直接记录的界限。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.changed-object",
+      "unlocks": "chemistry.atomic-history-testable-claim",
+      "reason": "追踪同一词在不同时期的所指，能把早期命名观念与现代结构证据区分开来。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-microscopic-and-astronomical-scales-after-unit-conversion",
+      "unlocks": "chemistry.crystal-grain-versus-powder-shape",
+      "reason": "把整堆粉末和单个晶粒的尺寸换成同一单位，能辨别外形判断针对的是哪个观察尺度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.crystal-property-research-columns",
+      "unlocks": "chinese.compare-two-claims-by-evidence-and-assumptions",
+      "reason": "分别检查结构证据、性质证据和比较前提，能检验材料用途的论断是否有两类资料共同支撑。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-same-weights",
+      "unlocks": "chemistry.design-a-chemical-experiment-record-with-linked-sample-identities-raw-readings-and-stated-units",
+      "reason": "明确各次记录等权后，保留来源和修改前后的数值，能让另一位读者按同一权重重算平均数。",
+      "strength": "helpful"
     }
   ],
   "questions": [

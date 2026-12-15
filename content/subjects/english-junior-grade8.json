@@ -177192,6 +177192,54 @@
       "unlocks": "english.pep-eight-lower-distinct-dinner-stages",
       "reason": "提取用餐动作的先后约束，可以把英文做客提示中的等待条件放进正确时段。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.forecast-tracks",
+      "unlocks": "english.separate-mobile-hazard-updates-from-historical-disaster-exhibits",
+      "reason": "把历史展签与当前资料中的地点、观测时间和预报时点分开，才能准确转述英语灾害信息的范围。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.attribute-proposals-and-replies-to-the-characters-who-say-them-in-a-scene",
+      "unlocks": "english.fltrp-wusi-eight-upper-distinct-blogger-reply",
+      "reason": "逐一记录每段话的说话人和时间词，可以区分网帖中正在使用的设备与打算购买的设备。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-decimal-height",
+      "unlocks": "english.form-english-comparatives-and-superlatives-from-the-base-word",
+      "reason": "先统一米与厘米再比较三项高度，能给英语比较级和最高级找到正确的参照对象。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.classification-two-level-count-check",
+      "unlocks": "english.she-eight-lower-distinct-costume-description",
+      "reason": "服装按颜色初分后再用纹样和配件筛选，才能让英文图注的所有限定同时成立。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.fltrp-eight-upper-distinct-avoid-gerund",
+      "unlocks": "civics.minimal-data-example",
+      "reason": "依据资料公开的目的判断哪些个人信息没有必要展示，再把这一限制写成avoid后接动名词的英语约定。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-eight-upper-distinct-channel-clue",
+      "unlocks": "chinese.blessing-rumor-layers",
+      "reason": "转述时要交代原话来源及传播形式，英语中口头复述、跨语言翻译和发布是三件不同的事。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.she-eight-lower-distinct-style-clues",
+      "unlocks": "chinese.evaluate-an-editorial-with-evidence-and-stated-values",
+      "reason": "把图片中可核查的服饰特征与评价者的价值判断分开，才能准确标注英文图说和评论。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "civics.give-a-specific-kind-response-to-a-peers-design",
+      "unlocks": "english.yilin-eight-upper-distinct-booklet-review",
+      "reason": "友善评价应点出同伴作品中实际可见的亮点，再写清它如何帮助读者，而非只给笼统赞美。",
+      "strength": "helpful"
     }
   ],
   "questions": [

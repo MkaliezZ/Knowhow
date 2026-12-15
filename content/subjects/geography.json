@@ -108770,6 +108770,48 @@
       "unlocks": "geography.identify-tourism-service-functions-and-itinerary-dependencies",
       "reason": "从英文留言听出哪项服务仍在候补，才能沿行程找出需要备用安排的环节。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.mountain-temperature",
+      "unlocks": "biology.light-comparison-material",
+      "reason": "对照光照条件时要检查其他变量，叠读气温和地形图也要控制纬度差异。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.restored-mine",
+      "unlocks": "biology.ecology-engineering-holistic-tradeoff-and-downstream-shift",
+      "reason": "把矿区和回收厂分开记账可以发现单一指标遗漏的环境变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-heat-response",
+      "unlocks": "physics.specific-heat-comparison",
+      "reason": "等质量样品吸收相等热量时，温升才便于比较。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bearing-from-reference-and-measured-distance",
+      "unlocks": "geography.compare-sunrise-bearing-records-with-a-fixed-site-and-an-explicit-bearing-convention",
+      "reason": "偏角要从共同的基准方向量起，才能比较日出方位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.classify-reserves-by-the-main-protection-object",
+      "unlocks": "biology.ecology-protected-area-corridor-connectivity-benefits-tradeoff",
+      "reason": "先辨明保护对象，才能判断动物迁移资料对保护区评价的作用。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.choose-one-coastal-view",
+      "unlocks": "geography.identify-landscape-form-colour-motion-and-weather-in-observations",
+      "reason": "同一幅海边画面可以从轮廓、颜色、运动和清晰度分别取材。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.check-a-quantified-claim-against-time-indicator-and-scope",
+      "unlocks": "geography.separate-river-section-observations-from-water-sample-indicators",
+      "reason": "数字结论需要保留指标、时段和采样地点。",
+      "strength": "helpful"
     }
   ],
   "questions": [
