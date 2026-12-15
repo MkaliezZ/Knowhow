@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 15,576 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 15,819 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、物理增加 298 个选练入口。英语从朋友的具体行动中找出他值得信赖的证据。数学用同样多的果汁比较能装满几瓶和装完需要几瓶。语文读《孔乙己》的结尾，辨别同一句中的推测和断定。物理从扬声器纸盆的振动追溯磁场对通电线圈的作用。新增 243 个知识点、596 道诊断题和 478 条图谱关系，其中 235 条跨学科。 [译林版英语八年级上册](../../content/textbooks/english-junior-yilin-grade8-upper-page-practice.md) · [人教版数学五年级上册](../../content/textbooks/math-pep-five-upper-chapter-review.md) · [统编语文九年级下册](../../content/textbooks/chinese-junior-pep-nine-lower-continuous-reading.md) · [人教版物理选择性必修第二册](../../content/textbooks/physics-pep-elective-two-page-guide.md)
 
 英语、数学、历史、道德与法治增加 263 个选练入口。英语从校园通知中区分报名地点和活动地点。数学用两次不同的基准价解释为什么先涨一成再降一成回不到原价。历史读沈括的十二气历，辨认两种时间单位。道德与法治用资料卡区分译本出版和纪念邮票发行的时间。新增 224 个知识点、526 道诊断题和 446 条图谱关系，其中 222 条跨学科。 [译林版英语七年级上册](../../content/textbooks/english-junior-yilin-grade7-upper-page-practice.md) · [人教版数学六年级上册](../../content/textbooks/math-pep-six-upper-chapter-review.md) · [统编历史七年级下册](../../content/textbooks/history-pep-seven-lower-page-guide.md) · [统编道德与法治五年级上册](../../content/textbooks/civics-primary-pep-five-upper-continuous-reading.md)
 

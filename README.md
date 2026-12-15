@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 31,649 个知识点和发展目标，以及 155,241 道诊断题。48,878 条关系包含 37,472 条学科内关系和 11,406 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 15,576 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 9,855 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,630 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 31,892 个知识点和发展目标，以及 155,837 道诊断题。49,356 条关系包含 37,715 条学科内关系和 11,641 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 15,819 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 10,099 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,630 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、物理增加 298 个选练入口。英语从朋友的具体行动中找出他值得信赖的证据。数学用同样多的果汁比较能装满几瓶和装完需要几瓶。语文读《孔乙己》的结尾，辨别同一句中的推测和断定。物理从扬声器纸盆的振动追溯磁场对通电线圈的作用。新增 243 个知识点、596 道诊断题和 478 条图谱关系，其中 235 条跨学科。 [译林版英语八年级上册](content/textbooks/english-junior-yilin-grade8-upper-page-practice.md) · [人教版数学五年级上册](content/textbooks/math-pep-five-upper-chapter-review.md) · [统编语文九年级下册](content/textbooks/chinese-junior-pep-nine-lower-continuous-reading.md) · [人教版物理选择性必修第二册](content/textbooks/physics-pep-elective-two-page-guide.md)
 
 英语、数学、历史、道德与法治增加 263 个选练入口。英语从校园通知中区分报名地点和活动地点。数学用两次不同的基准价解释为什么先涨一成再降一成回不到原价。历史读沈括的十二气历，辨认两种时间单位。道德与法治用资料卡区分译本出版和纪念邮票发行的时间。新增 224 个知识点、526 道诊断题和 446 条图谱关系，其中 222 条跨学科。 [译林版英语七年级上册](content/textbooks/english-junior-yilin-grade7-upper-page-practice.md) · [人教版数学六年级上册](content/textbooks/math-pep-six-upper-chapter-review.md) · [统编历史七年级下册](content/textbooks/history-pep-seven-lower-page-guide.md) · [统编道德与法治五年级上册](content/textbooks/civics-primary-pep-five-upper-continuous-reading.md)
 
