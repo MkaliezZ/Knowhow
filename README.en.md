@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · English
 
-## R451 · Practice review and paths across nine subjects
+## R452 · Practice review and paths across nine subjects
 
 The graph archive adds `required-practice.csv` for 4,370 targets with 4,731 required links. Of these targets, 200 involve another subject. Filter by `physics.buoyancy` to review displaced volume and density in either order before practicing Archimedes’ principle. Look up both exercise IDs per row in the R446 bank. The table excludes optional links and targets without recorded prerequisites.
 
@@ -12,7 +12,7 @@ Fourteen new links connect math and physics. For example, test proportionality i
 
 [Nine additional Grade 2 math exercise groups](content/textbooks/math-pep-two-lower-r447.md) give 13 existing questions their first textbook page links. Continue using the R446 practice bank.
 
-In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 9,019 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. Another 5,004 questions await review. Curriculum alignment does not establish a textbook page.
+In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 9,019 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 4,927 questions await review. Curriculum alignment does not establish a textbook page.
 
 [Eight new biology questions](content/standards/biology.md) cover evidence in reports and food safety claims. Three citations now point to PDF page 58 of the EPA guide for the definition of a non-detect.
 
