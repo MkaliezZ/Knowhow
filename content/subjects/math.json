@@ -332278,6 +332278,48 @@
       "unlocks": "math.bound-a-bisection-midpoint-error-and-calculate-enough-halving-steps",
       "strength": "helpful",
       "reason": "由平方比较得到含根区间，再通过区间长度给出近似误差保证。"
+    },
+    {
+      "prerequisite": "math.ruler-zero-mark-versus-plastic-edge",
+      "unlocks": "math.length-transfer-marked-strip",
+      "strength": "helpful",
+      "reason": "把尺子零刻度对齐的做法换到纸带上，先定起点再标终点，移到第二处仍用原来的两个记号。"
+    },
+    {
+      "prerequisite": "chinese.place-body-action-and-nature-characters-in-a-meaning-map",
+      "unlocks": "math.bnu-four-upper-roll-face",
+      "strength": "helpful",
+      "reason": "把前、后、上、下写在观察图旁，每向前滚一次就更新标记面的位置，避免把纸面上方误当成立方体顶面。"
+    },
+    {
+      "prerequisite": "chinese.use-an-illustration-to-tell-a-visible-seasonal-clue",
+      "unlocks": "math.infer-a-solstice-from-comparable-noon-shadow-records",
+      "strength": "helpful",
+      "reason": "把季节描写换成同一地点竖杆的正午影长记录，先找北半球中纬度一年中影子最长的时段，再核对冬至日期。"
+    },
+    {
+      "prerequisite": "math.pep6a-zero-role",
+      "unlocks": "math.sh54-6a-absolute-preimages",
+      "strength": "helpful",
+      "reason": "把零标成方向分界，从零向两边各走给定距离，再根据方向限制筛去不符的候选数。"
+    },
+    {
+      "prerequisite": "math.pep6a-zero-role",
+      "unlocks": "math.sh54-6a-opposite-span",
+      "strength": "helpful",
+      "reason": "先把相反数之间的中点标为零，再把总距离平分，在零的两侧标出符号相反的两个端点。"
+    },
+    {
+      "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+      "unlocks": "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter",
+      "strength": "helpful",
+      "reason": "把一次称量画成平衡、左轻、右轻三个条件分支，逐支写下仍可能偏轻的物件，再检查两盘件数是否相等。"
+    },
+    {
+      "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+      "unlocks": "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch",
+      "strength": "helpful",
+      "reason": "沿每个称量分支分别数到只剩一个候选物时的步骤数，用最长的一支核对承诺的次数是否足够。"
     }
   ],
   "questions": [

@@ -361469,6 +361469,72 @@
       "unlocks": "chinese.counterexample-universal-claim",
       "strength": "helpful",
       "reason": "先核对地点和时间是否一致，再检查反例中的工具是不是由原主张所说的班级借出。"
+    },
+    {
+      "prerequisite": "civics.pep-one-lower-family-tree",
+      "unlocks": "chinese.name-a-family-member-in-an-introduction",
+      "strength": "helpful",
+      "reason": "从图中自己的位置沿连线找到父母的父母，再换成介绍者的口吻说“这是我的……”，检查称呼跟谁有关。"
+    },
+    {
+      "prerequisite": "math.one-to-one-count",
+      "unlocks": "chinese.point-out-a-natural-paragraph-boundary",
+      "strength": "helpful",
+      "reason": "给每个自然段的段首各贴一枚小圆点，换行但没有另起一段时不多贴，最后逐点核对段数。"
+    },
+    {
+      "prerequisite": "chinese.explain-how-to-write-a-surname-aloud",
+      "unlocks": "chinese.homophone-word-selection",
+      "strength": "helpful",
+      "reason": "先像介绍同音姓氏那样给两个候选字分别组词，再把词义放回句子，排除只有读音相同的字。"
+    },
+    {
+      "prerequisite": "chinese.confirm-dictionary-sense-with-context",
+      "unlocks": "chinese.track-one-shared-character-across-the-different-word-groups-in-a-lesson-table",
+      "strength": "helpful",
+      "reason": "给“晃”收集例词时，先查清闪耀与摇动分别对应哪个读音和义项，再分栏记录例词。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-routine-by-saying-when-and-where-to-do-it",
+      "unlocks": "chinese.plan-two-separate-reading-and-response-checks-from-a-classics-unit-opening",
+      "strength": "helpful",
+      "reason": "把“读懂名著”改写成能检查的两项任务，一项能指出原文情节，一项能写出这段情节引发的感受。"
+    },
+    {
+      "prerequisite": "english.toy-story-track-object-and-action",
+      "unlocks": "chinese.distinguish-a-narrators-sound-comparison-from-a-characters-confirmed-discovery",
+      "strength": "helpful",
+      "reason": "像跟随英语故事更新物品位置一样，分两栏写下起初听声时的猜测和后来亲眼所见，保留修正判断的依据。"
+    },
+    {
+      "prerequisite": "english.family-member-reference",
+      "unlocks": "chinese.keep-a-story-object-referent-stable-when-different-characters-report-on-it",
+      "strength": "helpful",
+      "reason": "先把每句回话还给说话人，像核对家庭介绍中“我”指谁那样，逐一核对每个人说的风筝是哪只。"
+    },
+    {
+      "prerequisite": "english.family-member-reference",
+      "unlocks": "chinese.separate-a-background-reading-links-first-person-voice-from-the-main-story",
+      "strength": "helpful",
+      "reason": "给正文和阅读链接分别写一张说话人卡，重新核对两段的第一人称，避免把新作者的经历记到前一人名下。"
+    },
+    {
+      "prerequisite": "chinese.find-an-example-that-shows-why-two-viewpoints-differ",
+      "unlocks": "chinese.trace-changing-visibility-as-a-viewers-distance-cue-in-a-recollection",
+      "strength": "helpful",
+      "reason": "把两次观看的位置标在图上，分别列出远看与近看才清楚的细节，再解释描写为什么变化。"
+    },
+    {
+      "prerequisite": "english.toy-story-track-object-and-action",
+      "unlocks": "chinese.trace-earlier-signals-after-a-late-story-reveal",
+      "strength": "helpful",
+      "reason": "先记下读到前文时的判断，读完后用新线索修正，再回到原句指出哪一处早已暗示结局。"
+    },
+    {
+      "prerequisite": "english.identify-an-unnamed-venue-from-its-distinctive-rules",
+      "unlocks": "chinese.verify-public-wording-against-an-authoritative-context",
+      "strength": "helpful",
+      "reason": "先从告示中的限制条件判断适用场所，再查发布者和原文，判断摘录的公共用语能否移到另一场合。"
     }
   ],
   "questions": [
