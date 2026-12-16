@@ -17422,7 +17422,8 @@
         "math.bound-a-bisection-midpoint-error-and-calculate-enough-halving-steps",
         "math.distinguish-a-small-equation-residual-from-a-certified-input-error",
         "math.maintain-a-sign-changing-bracket-when-updating-a-bisection-step",
-        "math.test-continuity-and-opposite-endpoint-signs-before-claiming-a-root"
+        "math.test-continuity-and-opposite-endpoint-signs-before-claiming-a-root",
+        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback"
       ],
       "questions": [
         "math.maintain-a-sign-changing-bracket-when-updating-a-bisection-step.q1",
@@ -17443,7 +17444,8 @@
         "math.distinguish-a-small-equation-residual-from-a-certified-input-error.q3",
         "math.distinguish-a-small-equation-residual-from-a-certified-input-error.q4",
         "math.maintain-a-sign-changing-bracket-when-updating-a-bisection-step.pep-a-compulsory-first-transfer",
-        "math.maintain-a-sign-changing-bracket-when-updating-a-bisection-step.pep-a-review-1-4b-transfer"
+        "math.maintain-a-sign-changing-bracket-when-updating-a-bisection-step.pep-a-review-1-4b-transfer",
+        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback.q2"
       ]
     },
     {
@@ -19071,7 +19073,8 @@
         "math.seq-derive-the-common-ratio-of-a-regularly-sampled-geometric-subsequence-and-explain-why-parity-matters",
         "math.seq-infer-a-geometric-ratio-from-separated-terms-and-classify-even-and-odd-power-ambiguity",
         "math.seq-insert-real-geometric-means-and-check-the-sign-and-nonzero-conditions",
-        "math.seq-separate-a-valid-geometric-progression-from-a-zero-absorbing-multiplicative-recurrence"
+        "math.seq-separate-a-valid-geometric-progression-from-a-zero-absorbing-multiplicative-recurrence",
+        "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations"
       ],
       "questions": [
         "math.geometric-sequence-ratio.q1",
@@ -19093,7 +19096,9 @@
         "math.seq-derive-the-common-ratio-of-a-regularly-sampled-geometric-subsequence-and-explain-why-parity-matters.q1",
         "math.seq-derive-the-common-ratio-of-a-regularly-sampled-geometric-subsequence-and-explain-why-parity-matters.q2",
         "math.seq-derive-the-common-ratio-of-a-regularly-sampled-geometric-subsequence-and-explain-why-parity-matters.q4",
-        "math.geometric-sequence-ratio.pep-a-review-4-4b-transfer"
+        "math.geometric-sequence-ratio.pep-a-review-4-4b-transfer",
+        "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations.q2",
+        "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations.q4"
       ]
     },
     {
@@ -19253,7 +19258,8 @@
       "topics": [
         "math.derivative-tangent-slope",
         "math.diff-construct-a-tangent-equation-from-the-actual-contact-point-and-its-derivative",
-        "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate"
+        "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate",
+        "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate"
       ],
       "questions": [
         "math.diff-construct-a-tangent-equation-from-the-actual-contact-point-and-its-derivative.q1",
@@ -19266,7 +19272,8 @@
         "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate.q2",
         "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate.q3",
         "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate.q4",
-        "math.diff-construct-a-tangent-equation-from-the-actual-contact-point-and-its-derivative.pep-a-review-4-5a-transfer"
+        "math.diff-construct-a-tangent-equation-from-the-actual-contact-point-and-its-derivative.pep-a-review-4-5a-transfer",
+        "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate.q2"
       ]
     },
     {
@@ -19355,7 +19362,8 @@
         "math.diff-distinguish-strict-increase-through-isolated-horizontal-points-from-a-constant-interval",
         "math.diff-find-a-parameter-range-for-a-cubic-to-be-increasing-by-checking-the-minimum-of-its-derivative",
         "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend",
-        "math.diff-use-factor-multiplicity-to-check-whether-the-derivative-crosses-zero-or-only-touches-zero"
+        "math.diff-use-factor-multiplicity-to-check-whether-the-derivative-crosses-zero-or-only-touches-zero",
+        "math.diff-test-a-plot-based-monotonicity-conjecture-by-resolving-narrow-derivative-sign-changes"
       ],
       "questions": [
         "math.diff-build-a-derivative-sign-table-by-splitting-at-critical-values-and-testing-each-interval.q1",
@@ -19384,7 +19392,9 @@
         "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend.q2",
         "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend.q3",
         "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend.q5",
-        "math.diff-build-a-derivative-sign-table-by-splitting-at-critical-values-and-testing-each-interval.pep-a-review-4-5b-transfer"
+        "math.diff-build-a-derivative-sign-table-by-splitting-at-critical-values-and-testing-each-interval.pep-a-review-4-5b-transfer",
+        "math.diff-test-a-plot-based-monotonicity-conjecture-by-resolving-narrow-derivative-sign-changes.q2",
+        "math.diff-test-a-plot-based-monotonicity-conjecture-by-resolving-narrow-derivative-sign-changes.q4"
       ]
     },
     {
@@ -19395,7 +19405,9 @@
         "math.diff-compare-original-function-values-at-endpoints-and-interior-critical-points-for-closed-interval-extrema",
         "math.diff-count-level-set-solutions-by-matching-levels-to-monotone-branches-with-shared-endpoints",
         "math.diff-distinguish-interior-smooth-extrema-corners-and-holes-when-screening-candidates",
-        "math.diff-test-whether-a-bound-is-attained-when-an-endpoint-of-the-domain-is-open"
+        "math.diff-test-whether-a-bound-is-attained-when-an-endpoint-of-the-domain-is-open",
+        "math.diff-maximize-speed-by-comparing-the-magnitude-of-velocity-at-the-valid-time-candidates",
+        "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross"
       ],
       "questions": [
         "math.diff-compare-original-function-values-at-endpoints-and-interior-critical-points-for-closed-interval-extrema.q1",
@@ -19416,7 +19428,9 @@
         "math.diff-test-whether-a-bound-is-attained-when-an-endpoint-of-the-domain-is-open.q4",
         "math.diff-count-level-set-solutions-by-matching-levels-to-monotone-branches-with-shared-endpoints.q1",
         "math.diff-count-level-set-solutions-by-matching-levels-to-monotone-branches-with-shared-endpoints.q2",
-        "math.diff-compare-original-function-values-at-endpoints-and-interior-critical-points-for-closed-interval-extrema.pep-a-review-4-5c-transfer"
+        "math.diff-compare-original-function-values-at-endpoints-and-interior-critical-points-for-closed-interval-extrema.pep-a-review-4-5c-transfer",
+        "math.diff-maximize-speed-by-comparing-the-magnitude-of-velocity-at-the-valid-time-candidates.q2",
+        "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross.q2"
       ]
     },
     {
@@ -20186,7 +20200,15 @@
         "math.count-define-what-counts-as-one-complete-result-before-choosing-a-counting-rule",
         "math.count-handle-leading-zero-and-digit-reuse-by-counting-positions-in-an-order-that-exposes-restrictions",
         "math.count-multiply-the-choices-for-required-stages-when-each-partial-result-has-the-same-number-of-continuations",
-        "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction"
+        "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction",
+        "math.count-assign-ordered-roles-with-overlapping-eligibility-by-counting-available-choices-for-the-restricted-slot",
+        "math.count-count-a-configuration-by-fixing-its-unique-largest-or-smallest-member",
+        "math.count-count-multi-stage-routes-by-aggregating-partial-counts-at-shared-intermediate-states",
+        "math.count-derive-pascals-recurrence-by-splitting-subsets-on-the-membership-of-one-fixed-element",
+        "math.count-prove-a-diagonal-sum-in-pascals-triangle-by-classifying-a-selection-by-its-largest-label",
+        "math.count-set-up-complement-counting-for-several-simultaneous-failure-conditions-with-a-fixed-universe",
+        "math.count-sum-index-weighted-binomial-coefficients-by-differentiating-or-counting-marked-members",
+        "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity"
       ],
       "questions": [
         "math.count-apply-the-sum-rule-using-categories-that-are-complete-and-pairwise-disjoint.q1",
@@ -20210,7 +20232,20 @@
         "math.count-handle-leading-zero-and-digit-reuse-by-counting-positions-in-an-order-that-exposes-restrictions.q4",
         "math.count-apply-the-sum-rule-using-categories-that-are-complete-and-pairwise-disjoint.q2",
         "math.count-apply-the-sum-rule-using-categories-that-are-complete-and-pairwise-disjoint.q4",
-        "math.count-apply-the-sum-rule-using-categories-that-are-complete-and-pairwise-disjoint.q5"
+        "math.count-apply-the-sum-rule-using-categories-that-are-complete-and-pairwise-disjoint.q5",
+        "math.count-assign-ordered-roles-with-overlapping-eligibility-by-counting-available-choices-for-the-restricted-slot.q2",
+        "math.count-assign-ordered-roles-with-overlapping-eligibility-by-counting-available-choices-for-the-restricted-slot.q4",
+        "math.count-count-a-configuration-by-fixing-its-unique-largest-or-smallest-member.q2",
+        "math.count-count-a-configuration-by-fixing-its-unique-largest-or-smallest-member.q4",
+        "math.count-count-multi-stage-routes-by-aggregating-partial-counts-at-shared-intermediate-states.q2",
+        "math.count-count-multi-stage-routes-by-aggregating-partial-counts-at-shared-intermediate-states.q5",
+        "math.count-derive-pascals-recurrence-by-splitting-subsets-on-the-membership-of-one-fixed-element.q2",
+        "math.count-derive-pascals-recurrence-by-splitting-subsets-on-the-membership-of-one-fixed-element.q4",
+        "math.count-prove-a-diagonal-sum-in-pascals-triangle-by-classifying-a-selection-by-its-largest-label.q4",
+        "math.count-set-up-complement-counting-for-several-simultaneous-failure-conditions-with-a-fixed-universe.q2",
+        "math.count-set-up-complement-counting-for-several-simultaneous-failure-conditions-with-a-fixed-universe.q4",
+        "math.count-sum-index-weighted-binomial-coefficients-by-differentiating-or-counting-marked-members.q4",
+        "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity.q2"
       ]
     },
     {
@@ -20228,7 +20263,12 @@
         "math.count-make-the-numerator-and-denominator-use-the-same-unordered-or-ordered-sample-space",
         "math.count-place-a-required-adjacent-block-by-counting-its-internal-order-and-its-external-position",
         "math.counting-order-combination",
-        "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction"
+        "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction",
+        "math.count-count-each-verbal-plan-once-by-proving-a-bijection-with-a-simpler-encoding",
+        "math.count-count-seat-arrangements-with-rotations-identified-by-fixing-one-distinct-reference-item",
+        "math.count-count-unlabeled-groupings-only-by-dividing-for-groups-that-can-be-interchanged",
+        "math.count-divide-labeled-arrangements-by-a-uniform-multiplicity-for-indistinguishable-items",
+        "math.count-evaluate-empty-and-impossible-arrangements-and-cancel-factorial-ratios-before-multiplying"
       ],
       "questions": [
         "math.count-derive-the-partial-permutation-product-from-decreasing-slot-choices.q1",
@@ -20277,7 +20317,17 @@
         "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction.pep-s3-boundaries-basic",
         "math.count-shapes-by-selecting-two-opposite-boundaries-per-direction.pep-s3-boundaries-transfer",
         "math.count-place-a-required-adjacent-block-by-counting-its-internal-order-and-its-external-position.q2",
-        "math.count-derive-the-partial-permutation-product-from-decreasing-slot-choices.q4"
+        "math.count-derive-the-partial-permutation-product-from-decreasing-slot-choices.q4",
+        "math.count-count-each-verbal-plan-once-by-proving-a-bijection-with-a-simpler-encoding.q2",
+        "math.count-count-each-verbal-plan-once-by-proving-a-bijection-with-a-simpler-encoding.q4",
+        "math.count-count-seat-arrangements-with-rotations-identified-by-fixing-one-distinct-reference-item.q2",
+        "math.count-count-seat-arrangements-with-rotations-identified-by-fixing-one-distinct-reference-item.q4",
+        "math.count-count-unlabeled-groupings-only-by-dividing-for-groups-that-can-be-interchanged.q2",
+        "math.count-count-unlabeled-groupings-only-by-dividing-for-groups-that-can-be-interchanged.q4",
+        "math.count-divide-labeled-arrangements-by-a-uniform-multiplicity-for-indistinguishable-items.q2",
+        "math.count-divide-labeled-arrangements-by-a-uniform-multiplicity-for-indistinguishable-items.q4",
+        "math.count-evaluate-empty-and-impossible-arrangements-and-cancel-factorial-ratios-before-multiplying.q2",
+        "math.count-evaluate-empty-and-impossible-arrangements-and-cancel-factorial-ratios-before-multiplying.q4"
       ]
     },
     {
@@ -20292,7 +20342,10 @@
         "math.count-solve-for-a-target-power-or-constant-term-by-matching-the-integer-exponent-and-the-index-range",
         "math.count-sum-the-coefficients-of-an-expanded-polynomial-by-evaluating-at-one-and-keep-constant-terms",
         "math.count-translate-between-the-term-number-and-binomial-index-with-both-endpoints",
-        "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion"
+        "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion",
+        "math.count-estimate-a-small-binomial-perturbation-and-bound-the-error-from-the-omitted-terms",
+        "math.count-extract-a-coefficient-from-a-product-by-finding-all-exponent-pairs-that-hit-the-target",
+        "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio"
       ],
       "questions": [
         "math.count-prove-the-binomial-theorem-by-choosing-which-factors-supply-the-second-addend.q1",
@@ -20327,7 +20380,12 @@
         "math.count-separate-even-and-odd-power-coefficients-by-combining-values-at-one-and-minus-one.q5",
         "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion.pep-s3-yanghui-root-basic",
         "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion.pep-s3-yanghui-root-transfer",
-        "math.count-translate-between-the-term-number-and-binomial-index-with-both-endpoints.q2"
+        "math.count-translate-between-the-term-number-and-binomial-index-with-both-endpoints.q2",
+        "math.count-estimate-a-small-binomial-perturbation-and-bound-the-error-from-the-omitted-terms.q2",
+        "math.count-estimate-a-small-binomial-perturbation-and-bound-the-error-from-the-omitted-terms.q4",
+        "math.count-extract-a-coefficient-from-a-product-by-finding-all-exponent-pairs-that-hit-the-target.q2",
+        "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio.q2",
+        "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio.q4"
       ]
     },
     {
