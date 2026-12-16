@@ -193060,6 +193060,36 @@
       "unlocks": "english.formal-report-finding-recommendation-and-redundancy",
       "strength": "helpful",
       "reason": "先核对改写是否保留原句的范围和条件，再把工作记录写成摘要，区分已验证结果、拟议措施和待查事项。"
+    },
+    {
+      "prerequisite": "chinese.fact-opinion-language-evidence",
+      "unlocks": "english.editorial-review-audience-judgment-versus-evidence",
+      "strength": "helpful",
+      "reason": "先把可核实的停顿和评论者推测的紧张分开，再检查英文评论是否注明判断来自谁。"
+    },
+    {
+      "prerequisite": "math.explain-quartile-ranks-with-ties-and-small-samples",
+      "unlocks": "english.formal-talk-signposting-separate-claim-example-and-return",
+      "strength": "helpful",
+      "reason": "先核对四分位数的排序位置和并列值，再记英文报告的 upper quartile，避免把它写成最长等待时间。"
+    },
+    {
+      "prerequisite": "geography.contour-slope",
+      "unlocks": "english.formal-talk-signposting-separate-claim-example-and-return",
+      "strength": "helpful",
+      "reason": "先比较同图等高线疏密，再把英文报告中的 steep gradient 对应到东侧山脊的坡度。"
+    },
+    {
+      "prerequisite": "physics.reverse-vapor-state",
+      "unlocks": "english.formal-talk-signposting-separate-claim-example-and-return",
+      "strength": "helpful",
+      "reason": "先确认水和水蒸气间的变化方向，再区分英文报告中托盘蒸发、冷板凝结与降水观测。"
+    },
+    {
+      "prerequisite": "english.paraphrase-retain-claim",
+      "unlocks": "english.formal-talk-signposting-separate-claim-example-and-return",
+      "strength": "helpful",
+      "reason": "把专题报告的例证改写成笔记时保留观测范围，例如不能从两处照片推断泥沙的具体来源。"
     }
   ],
   "questions": [
@@ -213732,14 +213762,14 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-07",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“The talk mentions a cohort of thirty pupils. Attrition lowered the number of follow-up respondents to twenty.” 怎样核对两次记录的比较？",
+      "prompt": "“The talk mentions a cohort of thirty pupils. Attrition lowered the number of follow-up respondents to twenty from the original group.” 怎样核对两次记录的比较？",
       "hint": "对照起始群体和跟踪时流失的人数。",
-      "feedback": "cohort 指一同经历某事的群体，attrition 在此指参与者逐渐流失。",
+      "feedback": "cohort 指一同经历某事的群体，attrition 在此指参与者逐渐流失。 随访少了十人。比较两次比例时应核对分母，不能把未回应算成反对。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The later count proves a new cohort replaced everyone from the original study.",
-        "Attrition refers to adding new pupils, so the follow-up was larger.",
+        "Use thirty as the number of follow-up responses, counting missing replies as negative.",
+        "Compare all thirty initial responses with twenty later ones as thirty complete pairs.",
         "Track the same participant group and record that some did not remain in the follow-up."
       ],
       "correct": 2
@@ -213762,30 +213792,30 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-09",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“The moderator asks the statistician to aggregate visits across rooms and then disaggregate the same total by timeslot.” 哪项同时保留两个方向？",
+      "prompt": "“The moderator asks the statistician to use the time and room recorded for each visit to aggregate visits across rooms and then disaggregate the same total by timeslot.” 哪项同时保留两个方向？",
       "hint": "把合并与拆分的动作分别定位。",
-      "feedback": "aggregate 指汇总，disaggregate 指按类别分解。",
+      "feedback": "aggregate 指汇总，disaggregate 指按类别分解。 每条记录都保留时间，才能按时段重新分组。单凭汇总值无法还原各时段次数。",
       "transfer": false,
       "type": "choice",
       "options": [
         "Combine counts first. Then break the total into categories by time.",
-        "First classify by time, then hide every individual room and report an unrelated number.",
-        "Both instructions say never combine any visits into a total."
+        "Discard the time records after adding the counts and divide the total evenly among time slots.",
+        "Report the room totals separately and use the room names as the requested time categories."
       ],
       "correct": 0
     },
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-10",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“The speaker gives the median waiting time. She uses the upper quartile as another threshold for longer waits.” 哪项能防止把两个统计量都当最大值？",
+      "prompt": "“The speaker gives the median waiting time for a large sample with no tied values. She uses the upper quartile as another threshold for longer waits.” 哪项能防止把两个统计量都当最大值？",
       "hint": "区分居中统计量、四分位切分点和全组最大值。",
-      "feedback": "median 指中位数，quartile 指四分位数。",
+      "feedback": "median 指中位数，quartile 指四分位数。 中位数位于排序中部，上四分位数对应约四分之三的位置。若有大量重复值，严格低于该值的比例可能不同。",
       "transfer": true,
       "type": "choice",
       "options": [
         "Treat the median as a middle measure. The upper quartile marks roughly the point below which three quarters of times fall.",
-        "Median and upper quartile are both names for the maximum wait.",
-        "The median is the mean of all waiting times, so any quartile gives the same value."
+        "Treat the upper quartile as the average wait among the longest quarter of waits.",
+        "Report the median as half the longest wait and the upper quartile as three quarters of that maximum."
       ],
       "correct": 0
     },
@@ -213882,30 +213912,30 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-02",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“The headline says the hall has ‘vanished’, but the article only reports a closure for two afternoons. The editor calls this hyperbole.” 哪项能改正读者印象？",
+      "prompt": "“The headline says the hall has ‘vanished’, but the article only reports a temporary closure on Tuesday and Wednesday afternoons. The editor calls this hyperbole.” 哪项能改正读者印象？",
       "hint": "比较夸张用语和可核实的时间范围。",
-      "feedback": "hyperbole 指夸张手法。",
+      "feedback": "hyperbole 指夸张手法。 暂停开放的时段只有两个下午，写成场馆消失会误导读者。",
       "transfer": true,
       "type": "choice",
       "options": [
         "Keep the strong expression if labelling it as exaggeration, or state the limited closure plainly in a factual headline.",
-        "Hyperbole gives the exact duration of the closure and should replace both dates.",
-        "The hall physically vanished, because the writer was trying to amuse readers."
+        "Keep the headline unchanged because the article corrects the impression later.",
+        "Report a two-day closure, since both Tuesday and Wednesday are listed."
       ],
       "correct": 0
     },
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-03",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“A review is sharply worded. A second writer says it misrepresents the source. The source described a shortage only at one site.” 哪种核验方法准确？",
+      "prompt": "“A review is sharply worded. A second writer says it misrepresents the source. The source described a shortage only at one site, while the review mentions every site.” 哪种核验方法准确？",
       "hint": "看转述有没有改变地点和范围。",
-      "feedback": "misrepresent 指不实地或歪曲地呈现。",
+      "feedback": "misrepresent 指不实地或歪曲地呈现。 逐一比对 one site 和 every site 就能判断转述是否扩大范围，语气尖锐本身不能证明失实。",
       "transfer": false,
       "type": "choice",
       "options": [
         "Compare how each text presents the source and restore its original scope before issuing a review.",
-        "Misrepresent means reprint accurately, so the site limit can be omitted.",
-        "The source verifies the problem at every site because a review uses strong words."
+        "Retain the wider claim after removing the reviewer's strongest adjectives.",
+        "Use the one confirmed shortage to describe conditions at all the other sites."
       ],
       "correct": 0
     },
@@ -214182,15 +214212,15 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-10",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“The review complains that specialist jargon obscures the issue. It suggests a more colloquial version for a community talk.” 哪项把语言改动写具体？",
+      "prompt": "“The review complains that specialist jargon obscures the issue. It suggests a more colloquial version for a community talk for residents unfamiliar with the field.” 哪项把语言改动写具体？",
       "hint": "区分某领域的专业行话和适合日常交流的表达。",
-      "feedback": "jargon 指行话，colloquial 表口语化。",
+      "feedback": "jargon 指行话，colloquial 表口语化。 听众没有专业背景，改写时应解释术语并保留原意。",
       "transfer": true,
       "type": "choice",
       "options": [
         "Replace unexplained specialist language with familiar everyday expressions appropriate to the talk.",
-        "A colloquial version must retain every technical expression without explaining it.",
-        "Jargon refers to type size, so the only change should be making the page larger."
+        "Keep the specialist terms unexplained and shorten the talk by removing examples.",
+        "Read the original technical wording more slowly without adapting the vocabulary."
       ],
       "correct": 0
     },
@@ -214227,15 +214257,15 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-13",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“Two pieces use different diction. One says ‘a minor disruption’ while another says ‘a crippling delay’. The file gives a duration but no cost data.” 该怎样写比较？",
+      "prompt": "“Two pieces use different diction. One says ‘a minor disruption’ while another says ‘a crippling delay’. The file gives a delay of twelve minutes but no cost data.” 该怎样写比较？",
       "hint": "查看选词造成的严重程度差异，再核对能查的事实。",
-      "feedback": "diction 指遣词，crippling 在这里表影响极严重的。",
+      "feedback": "diction 指遣词，crippling 在这里表影响极严重的。 记录可核实延误时长，无法据此估算经济损失。",
       "transfer": false,
       "type": "choice",
       "options": [
         "Compare the writers' word choices and degrees of severity with the duration provided. Costs remain unknown.",
-        "Diction measures an exact price, so both pieces give financial data.",
-        "The two word choices are interchangeable because the file gives no cost."
+        "Treat the twelve-minute delay as proof of a serious financial loss.",
+        "Report that no costs were incurred because the file lists no costs."
       ],
       "correct": 0
     },
@@ -214632,15 +214662,15 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-16",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“A slide labels the Wren a tributary. The speaker shades a watershed, then returns to the original claim about runoff after rain.” 怎样记听讲结构？",
+      "prompt": "“A slide labels the Wren a tributary. The speaker shades a watershed on a map, tracing the land that drains into the Wren, then returns to the original claim about runoff after rain.” 怎样记听讲结构？",
       "hint": "先标流入另一水流的支流和汇水范围，再标回到哪种现象。",
-      "feedback": "tributary 是支流，watershed 在这里指汇水区或流域，runoff 指地表径流。",
+      "feedback": "tributary 是支流，watershed 在这里指汇水区或流域，runoff 指地表径流。 此处阴影覆盖汇水区域。then returns 提示例子结束，发言回到雨后径流。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "A watershed is the exact same line as one tributary, so neither shows a land area.",
+        "Treat the shaded area as the channel alone and end the outline with the tributary example.",
         "The Wren is a stream feeding a larger one. The shaded area drains to a watercourse. The speaker returns to the flow over land after rain.",
-        "Runoff means rain still in a cloud, so the speaker left the subject of surface water behind."
+        "List the Wren as the main river receiving a smaller stream and omit the return to runoff."
       ],
       "correct": 1
     },
@@ -214662,15 +214692,15 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-18",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“One timeline shows evaporation from a tray. A second shows condensation on a cool panel. The speaker notes that neither was a measurement of precipitation.” 哪项保留三项范围？",
+      "prompt": "“One timeline shows evaporation from a tray. A second shows condensation of water vapour on a cool panel. The speaker notes that neither was a measurement of precipitation.” 哪项保留三项范围？",
       "hint": "按过程方向区分三种变化，不互换实验与天气用语。",
-      "feedback": "evaporation 指蒸发，condensation 指凝结，precipitation 在天气记录中指降水。",
+      "feedback": "evaporation 指蒸发，condensation 指凝结，precipitation 在天气记录中指降水。 托盘水变成水蒸气，冷板上的水蒸气变成水滴。两者都没有测量降水量。",
       "transfer": true,
       "type": "choice",
       "options": [
         "One case concerns liquid becoming vapour, another vapour becoming liquid. Neither measures water falling from the atmosphere.",
-        "Precipitation is the same as every example of evaporation, so the timelines report rainfall twice.",
-        "Condensation means a liquid vanished without changing state."
+        "Combine both changes as rainfall observations because both involve water.",
+        "Record the tray as a source of liquid droplets formed from vapour and the panel as the site of evaporation."
       ],
       "correct": 0
     },
@@ -214692,14 +214722,14 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-20",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“A bank survey records erosion at one bend and sediment farther downstream. The speaker uses the photographs as examples rather than measuring a transfer between the places.” 哪项能避免添原因？",
+      "prompt": "“A river bank survey records erosion at one bend and sediment farther downstream. The speaker uses the photographs as examples rather than measuring a transfer between the places.” 哪项能避免添原因？",
       "hint": "分别标对象在上游受损与下游沉积，判断有没有追踪联系。",
-      "feedback": "erosion 指侵蚀，sediment 指沉积物，downstream 指下游。",
+      "feedback": "erosion 指侵蚀，sediment 指沉积物，downstream 指下游。 两处照片能显示侵蚀和沉积现象，不能证明下游泥沙就来自这个河弯。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "All sediment came from the bend because photographs prove where every particle originated.",
-        "Erosion is the age of a photograph, and downstream describes a time rather than a position.",
+        "Identify the bend as the source of the downstream sediment because the sites share a river.",
+        "Use the amount visible downstream as the measured quantity lost at the bend.",
         "Material was worn away at one place and deposited material was observed at another. The photos alone do not trace a link."
       ],
       "correct": 2
@@ -214722,15 +214752,15 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-22",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“The weather account begins with an overcast morning. It gives two examples of drizzle and one sudden gust.” 听记者怎样分别写天空、降水和风？",
+      "prompt": "“The weather account begins with an overcast morning. It gives two examples of drizzle and one sudden gust.” 听讲时怎样分别写天空、降水和风？",
       "hint": "分辨天空状态、轻微降水和短时强风。",
-      "feedback": "overcast 表阴天或云层密布，drizzle 指毛毛雨，gust 指阵风。",
+      "feedback": "overcast 表阴天或云层密布，drizzle 指毛毛雨，gust 指阵风。 云量、降水和风况要分栏记录，阵风不能当成持续风向。",
       "transfer": true,
       "type": "choice",
       "options": [
         "There was a cloud-covered sky, light rain and a brief strong movement of air.",
-        "A gust is a period of light rain that definitely cleared the sky.",
-        "Overcast means a clear sky, and drizzle is high wind without rain."
+        "Record continuous rain throughout the morning and a steady wind based on the gust.",
+        "Count the cloudy morning as a third period of drizzle and omit the wind observation."
       ],
       "correct": 0
     },
@@ -214767,15 +214797,15 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-25",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“The next slide compares the conductivity of two metal strips. One is an alloy, and a later slide describes corrosion on an older sample.” 哪项能准确归类？",
+      "prompt": "“The next slide compares the electrical conductivity of two metal strips. One is an alloy, and a later slide describes corrosion on an older sample.” 哪项能准确归类？",
       "hint": "注意传导性能、材料构成和表面变化分别是什么。",
-      "feedback": "conductivity 指传导性，alloy 是合金，corrosion 指腐蚀。",
+      "feedback": "conductivity 指传导性，alloy 是合金，corrosion 指腐蚀。 导电性是比较指标，合金是材料类别，腐蚀是另一份样品的变化。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Corrosion is a unit of conductivity, proving that the alloy is always more conductive.",
+        "Attribute the difference in conductivity to corrosion on one of the tested strips.",
         "The first slide compares how well the strips conduct. The material label and the gradual surface damage belong to separate descriptive fields.",
-        "An alloy means a strip has already corroded, so both slides measure exactly the same thing."
+        "Rank the alloy below the other strip on conductivity solely from the material label."
       ],
       "correct": 1
     },
@@ -214797,14 +214827,14 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-27",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“A turbine is labelled on a diagram. A different box lists electricity from photovoltaic panels. The talk puts both under renewable energy.” 哪项保留发电方式区别？",
+      "prompt": "“A wind turbine is labelled on a diagram. A different box lists electricity from photovoltaic panels. The talk puts both under renewable energy.” 哪项保留发电方式区别？",
       "hint": "将设备和能量来源分类，避免把类别当同一装置。",
-      "feedback": "turbine 指涡轮机，photovoltaic 表光伏的，renewable 表可更新的。",
+      "feedback": "turbine 指涡轮机，photovoltaic 表光伏的，renewable 表可更新的。 风力驱动和光伏发电都利用可再生能源。只看到涡轮机还不能判断能源来源。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Photovoltaic names the moving blades in every kind of turbine.",
-        "Renewable explains that both diagrams depict the very same equipment in one room.",
+        "Classify both systems as photovoltaic because both are listed as renewable.",
+        "Describe both systems as driving rotating blades, with sunlight replacing wind in the second.",
         "The diagram identifies a rotating device. The solar panels convert light to electricity, and both examples are grouped by their energy sources."
       ],
       "correct": 2
@@ -214872,15 +214902,15 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-32",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“The map labels a tectonic boundary. A second slide shows a seismic record and an independently estimated epicentre.” 哪项区分位置、活动记录和估计？",
+      "prompt": "“The map labels a tectonic plate boundary. A second slide shows a seismic record and an independently estimated epicentre.” 哪项区分位置、活动记录和估计？",
       "hint": "分别记板块边界、地震相关记录和地表位置。",
-      "feedback": "tectonic 指构造的，seismic 表与地震有关，epicentre 指震中。",
+      "feedback": "tectonic 指构造的，seismic 表与地震有关，epicentre 指震中。 板块边界是地图标记，地震记录反映地面运动，震中位置来自估算。",
       "transfer": true,
       "type": "choice",
       "options": [
         "The map marks a boundary between plates. The seismic record concerns ground motion, and the surface location above the event is an estimate.",
-        "The seismic record itself is the tectonic boundary, and it directly prints the exact epicentre without analysis.",
-        "Epicentre describes the time of a sound rather than a place."
+        "Identify the nearest point on the plate boundary as the measured epicentre.",
+        "Label the epicentre as the underground point where the event began and omit the estimate."
       ],
       "correct": 0
     },
@@ -215727,15 +215757,15 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-18",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“A memoir recalls one period of a writer's life. An autobiography by the same author covers a wider span of the life, although some dates appear in both.” 怎样核对同一年代？",
+      "prompt": "“A memoir recalls one period of a writer's life. An autobiography by the same author covers a wider span of the life, although both describe the summer of 1998.” 怎样核对同一年代？",
       "hint": "区分回忆录重点与作者为自己写的较广人生记录。",
-      "feedback": "memoir 指回忆录，autobiography 指自传。",
+      "feedback": "memoir 指回忆录，autobiography 指自传。 同一作者两次回忆同一时期，可以对读细节，但不能算两位独立见证人的证词。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Autobiography means a life story written by someone else, so both works require a second writer.",
+        "Count the two books as independent eyewitnesses because they were published separately.",
         "Use the personal recollections about the period and the broader self-written life account as distinct sources.",
-        "A memoir must cover the entire life, while an autobiography can contain only one date."
+        "Use only the autobiography because a longer time span guarantees greater accuracy."
       ],
       "correct": 1
     },
@@ -215787,14 +215817,14 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-22",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“The school library stocks a periodical with new issues each month. An op-ed in the latest issue argues that the opening hours should change.” 怎么说清来源和立场？",
+      "prompt": "“The school library stocks a periodical with new issues each month. A signed op-ed in the latest issue argues that the opening hours should change.” 怎么说清来源和立场？",
       "hint": "先定位定期刊物，再分辨文章体裁是否表达意见。",
-      "feedback": "periodical 指期刊，op-ed 指观点评论文章。",
+      "feedback": "periodical 指期刊，op-ed 指观点评论文章。 月刊是发表载体，调整开放时段是署名作者的主张。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "A periodical is a one-off announcement, so the opinion cannot be compared with later issues.",
-        "An op-ed reports the formally adopted opening hours in the editor's timetable.",
+        "Describe the new opening hours as library policy because the library stocks the issue.",
+        "Treat the proposal as the periodical's official position because it printed the piece.",
         "A regularly issued publication contains a signed or attributed opinion piece. The proposed change remains the writer's view."
       ],
       "correct": 2
@@ -215817,15 +215847,15 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-24",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“The review uses an anachronism as an example: a modern clock appears in a scene labelled two centuries earlier.” 哪项说明问题范围？",
+      "prompt": "“The review uses an anachronism as an example: a digital clock with an LED display appears in a scene set in 1820.” 哪项说明问题范围？",
       "hint": "比较事物年代和场景设定。",
-      "feedback": "anachronism 指时代错置。",
+      "feedback": "anachronism 指时代错置。 显示屏与场景年代冲突，凭这一处不能断定整部作品的所有年代都错了。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "An anachronism is a room with too many clocks, regardless of the historical period.",
+        "Conclude that every scene in the production is set in the wrong century.",
         "A modern object is shown in a period where it does not belong. The example raises a dating issue about that scene.",
-        "The clock proves the earlier period lasted until the modern date."
+        "Take the clock as evidence that the date on the scene must refer to the filming year."
       ],
       "correct": 1
     },
@@ -216897,14 +216927,14 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-26",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“The review describes sustained effort as perseverance. It calls a student's workaround resourceful because the student found an available tool.” 哪项说明两个评价依据？",
+      "prompt": "“The review describes sustained effort despite repeated setbacks as perseverance. It calls a student's workaround resourceful because the student found an available tool.” 哪项说明两个评价依据？",
       "hint": "区分做事持续和利用可得资源想到办法。",
-      "feedback": "perseverance 指坚持不懈，resourceful 指善于想办法。",
+      "feedback": "perseverance 指坚持不懈，resourceful 指善于想办法。 反复受挫仍继续尝试体现坚持，找到可用工具体现善于变通。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Both describe being given a solution by the teacher before the student made any effort.",
-        "Perseverance guarantees the problem was solved immediately and resourceful means repeating the same plan.",
+        "Use the discovery of one tool as proof of long-term persistence, regardless of effort.",
+        "Treat continued effort as evidence that the student invented a new tool.",
         "One judgement concerns continuing despite difficulty. The other refers to finding a usable solution from available resources."
       ],
       "correct": 2
@@ -216942,15 +216972,15 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-29",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“The reporter identifies one setback and says the team was resilient. Another review praises adaptability after one team changed its plan.” 哪项需要查什么？",
+      "prompt": "“The reporter identifies one setback and says the team was resilient. Another review praises adaptability after a second team changed its plan when the venue closed.” 哪项需要查什么？",
       "hint": "区分遇阻恢复和适应新条件。",
-      "feedback": "resilient 表有恢复力，adaptability 指适应能力。",
+      "feedback": "resilient 表有恢复力，adaptability 指适应能力。 第一项要找受挫后的恢复记录，第二项要对照场地变化和计划调整。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "A resilient team never encounters setbacks, and adaptability means keeping the exact same plan.",
+        "Use the setback itself to prove recovery and the venue closure alone to prove flexibility.",
         "Check recovery after the setback and evidence that the plan could change as circumstances changed.",
-        "Both terms are attendance totals that require only a sign-in sheet."
+        "Look only at the final scores to decide how each team responded to change."
       ],
       "correct": 1
     },
@@ -217317,30 +217347,30 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-37",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“The map shows a plateau above a narrow ravine. The speaker uses their different elevations as an example of why map shading matters.” 怎样写听记？",
+      "prompt": "“The map shows a plateau above a narrow ravine. The speaker uses their different elevations as an example of why elevation shading on this map matters.” 怎样写听记？",
       "hint": "先理解两个地貌，再听它们用来说明图上的哪一条原则。",
-      "feedback": "plateau 指高原或高地平台，ravine 指狭深沟谷，elevation 指海拔或高度。",
+      "feedback": "plateau 指高原或高地平台，ravine 指狭深沟谷，elevation 指海拔或高度。 先记高原和狭谷的高度差，再把例子归回分层设色的用途。",
       "transfer": false,
       "type": "choice",
       "options": [
         "The example compares an elevated flat area and a narrow deep opening. Differences in height explain the shading point.",
-        "Plateau refers to the opening itself, so the map shows two features at the same height by definition.",
-        "Elevation gives the angle of sunlight on the map rather than how high places are."
+        "Use the shading to infer that the plateau and ravine have different vegetation cover.",
+        "Treat the shading as a direct measure of slope rather than the elevation comparison described."
       ],
       "correct": 0
     },
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-38",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“The contour lines are close together on the eastern ridge. The guide compares this steep gradient with a gentler western path.” 怎样分别解释三个标签？",
+      "prompt": "“On a map with a constant contour interval, the contour lines are close together on the eastern ridge. The guide compares this steep gradient with a gentler western path.” 怎样分别解释三个标签？",
       "hint": "找到等高线、较高狭长部位和坡陡程度。",
-      "feedback": "contour 在图上指等高线，ridge 指山脊，gradient 指坡度。",
+      "feedback": "contour 在图上指等高线，ridge 指山脊，gradient 指坡度。 等高距相同时，同一张图上相邻等高线越密，相同水平距离内的高度变化越大。",
       "transfer": true,
       "type": "choice",
       "options": [
         "The lines mark equal heights. The elevated crest has a steep change in height relative to distance on that side.",
-        "The ridge is a single contour number and fixes a uniform slope on both routes.",
-        "Gradient means total trail length with no information about steepness."
+        "Conclude that the eastern ridge is higher than every point on the western path because its lines are closer.",
+        "Infer that each pair of close lines represents a larger vertical interval than a widely spaced pair."
       ],
       "correct": 0
     },
@@ -217362,15 +217392,15 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-40",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“The label ‘aquifer’ appears below the soil. The other slide shows seepage at the foot of a hill and a groundwater level measurement.” 哪项说法适合做术语卡？",
+      "prompt": "“The label ‘aquifer’ appears on a layer of rock below the soil. The other slide shows seepage at the foot of a hill and a groundwater level measurement.” 哪项说法适合做术语卡？",
       "hint": "分开可含水的层、缓慢渗出过程与地下水位。",
-      "feedback": "aquifer 指含水层，seepage 指渗流或渗出，groundwater 指地下水。",
+      "feedback": "aquifer 指含水层，seepage 指渗流或渗出，groundwater 指地下水。 含水层是能储存并传输地下水的地层，渗流是过程，地下水位是测量结果。",
       "transfer": true,
       "type": "choice",
       "options": [
         "An aquifer holds or transmits water underground. The other evidence concerns gradual flow and the water level.",
-        "Seepage is an alternative name for the whole mass of rock and therefore cannot be observed as flow.",
-        "Groundwater means water collected only above the soil."
+        "Label the water level itself as the aquifer and the rock layer as evidence of active seepage.",
+        "Use the hillside seepage to establish that all the water came from the labelled layer."
       ],
       "correct": 0
     },
@@ -217407,14 +217437,14 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-43",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“A slide shows dew on the grass. The lecturer gives the dew point as a temperature, then returns to the evening humidity figures.” 怎样记可见物和测量量？",
+      "prompt": "“A slide shows dew on the grass. The lecturer gives the dew point as the temperature at which the air would reach saturation on cooling at constant pressure without a change in water vapour content, then returns to the evening humidity figures.” 怎样记可见物和测量量？",
       "hint": "区分水滴这个现象和与形成条件有关的温度。",
-      "feedback": "dew 指露水，dew point 指露点。",
+      "feedback": "dew 指露水，dew point 指露点。 露珠可以直接观察，露点是温度，两者不能填在同一测量栏。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The dew point is a count of drops on one blade of grass.",
-        "Dew and humidity always give the same measurement in the same units.",
+        "Enter the dew point as the measured evening air temperature without checking whether the air was saturated.",
+        "Record the dew point as a percentage alongside relative humidity because both describe moisture.",
         "Dew is visible condensation. Dew point is a temperature related to saturation, so it belongs with conditions rather than the droplets observed."
       ],
       "correct": 2
@@ -217497,14 +217527,14 @@
     {
       "id": "english.formal-talk-signposting-separate-claim-example-and-return.advanced-usage-49",
       "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
-      "prompt": "“The photograph shows dark plumage. Its caption describes the beak, while the drawing focuses on a curved talon.” 怎样避免混用三个部位？",
+      "prompt": "“The bird photograph shows dark plumage. Its caption describes the beak, while the drawing focuses on a curved talon.” 怎样避免混用三个部位？",
       "hint": "分别定位羽毛、喙和爪。",
-      "feedback": "plumage 指鸟的羽毛，beak 指喙，talon 指猛禽等的爪。",
+      "feedback": "plumage 指鸟的羽毛，beak 指喙，talon 指猛禽等的爪。 照片、图注和绘图各指一个部位，不能把图注提到的喙当作绘图强调的爪。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The beak is one feather, and all talons on the bird are at its mouth.",
-        "Plumage gives only the foot's depth, so none of the images record feather colour.",
+        "Attribute the beak description to the drawing and the curved claw to the caption.",
+        "Use the dark feathers in the photograph as evidence that the beak and claws are also dark.",
         "The photo shows feathers. The caption addresses the mouth structure, and the drawing addresses a claw."
       ],
       "correct": 2
@@ -217812,14 +217842,14 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-31",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“The reviewer describes one learner as apprehensive before a speech. A recording shows a pause before the first sentence. The learner later calls it deliberate.” 哪项把感受归因写得准确？",
+      "prompt": "“The reviewer describes one learner as apprehensive before a speech. A recording shows a pause before the first sentence. The learner later calls the pause deliberate.” 哪项把感受归因写得准确？",
       "hint": "区分对焦虑的评价、可听见的停顿和本人说明。",
-      "feedback": "apprehensive 表担心或忧虑。",
+      "feedback": "apprehensive 表担心或忧虑。 录音证实停顿，紧张是评论者的解释，刻意停顿是学习者本人的说法。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "A deliberate pause proves the learner had no worries at any time.",
-        "Apprehensive names the length of the pause and makes a recording unnecessary.",
+        "Report the pause as independent confirmation that the learner was anxious.",
+        "Treat the learner's explanation as proof that the reviewer observed no pause.",
         "The review interprets the learner as worried. A pause was observable, and the learner says the pause was planned."
       ],
       "correct": 2
@@ -217827,15 +217857,15 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-32",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“One observer reports dismay at the cancellation. Another calls people's lack of response apathy. No survey asked why they remained silent.” 选稿件摘要。",
+      "prompt": "“One observer reports feeling dismay at the cancellation. Another calls people's lack of response apathy. No survey asked why they remained silent.” 选稿件摘要。",
       "hint": "把明确的感受与对别人沉默动机的判断分开。",
-      "feedback": "dismay 指惊愕、沮丧，apathy 指冷淡或缺乏兴趣。",
+      "feedback": "dismay 指惊愕、沮丧，apathy 指冷淡或缺乏兴趣。 第一位观察者讲的是自身感受，旁人的沉默不能直接证明冷漠。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Silence proves every participant actively wanted the event cancelled.",
+        "Report public indifference as the verified cause of the silence.",
         "Attribute shock or disappointment to the observer. Treat indifference as another interpretation, not an established cause of silence.",
-        "Dismay and apathy are the number of people who returned the survey."
+        "Describe the whole audience as disappointed on the basis of the first observer's response."
       ],
       "correct": 1
     },
@@ -217902,14 +217932,14 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-37",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“A note calls one trainee meticulous for checking dates. It calls another methodical because he repeats the same checks in order.” 哪项保留两个评价重心？",
+      "prompt": "“A note calls one trainee meticulous for checking each date against the original diary. It calls another methodical because he repeats the same checks in order.” 哪项保留两个评价重心？",
       "hint": "找细致程度与有条理的步骤。",
-      "feedback": "meticulous 表一丝不苟，methodical 表有条理。",
+      "feedback": "meticulous 表一丝不苟，methodical 表有条理。 逐日核对突出细致，按固定顺序复查突出有条理。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The two trainees necessarily did every check at the same minute.",
-        "Meticulous tells the date of the method but does not describe anyone's care.",
+        "Treat both descriptions as evidence that the trainees followed the same sequence.",
+        "Credit the first trainee with designing a routine and the second with finding an error.",
         "The first concerns attention to detail. The second concerns a systematic order."
       ],
       "correct": 2
@@ -218172,15 +218202,15 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-39",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“The critic describes the narrator as omniscient. A line instead limits the account to what one child could see. Which observation is relevant?”",
+      "prompt": "“The critic describes the narrator as omniscient. One line reads, ‘From the doorway, Lin could see only the empty bench.’” 怎样检验评论者对叙述视角的判断？",
       "hint": "比较全知的叙述和一个孩子可感知的范围。",
-      "feedback": "omniscient 指全知的。",
+      "feedback": "omniscient 指全知的。 这句话只交代林的视野。还需检查叙述者能否讲出林不知道的事情，不能以单句裁定全篇视角。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Any narrator describing one child's experience is omniscient because knowing any detail proves total knowledge.",
+        "Take the limits of Lin's view in this line as proof that the narrator never knows more than Lin.",
         "Check whether the voice knows facts beyond that one viewpoint. The quoted line alone gives a limited view.",
-        "Omniscient refers to the emotional tone rather than the range of knowledge."
+        "Conclude that the narrator knows every character's thoughts because Lin is named in the third person."
       ],
       "correct": 1
     },
@@ -218202,15 +218232,15 @@
     {
       "id": "english.editorial-review-audience-judgment-versus-evidence.advanced-usage-41",
       "topic": "english.editorial-review-audience-judgment-versus-evidence",
-      "prompt": "“One critic says a visitor chuckled. Another calls the photographed expression a smirk. The photograph has no sound.” 哪项能同时保留？",
+      "prompt": "“One critic says a visitor chuckled. Another calls the photographed expression a smirk. The only record available is a still photograph.” 哪项能同时保留？",
       "hint": "区分可听见的动作和从静态表情读出的态度。",
-      "feedback": "chuckle 指轻声发笑，smirk 指自得或略带嘲意的笑。",
+      "feedback": "chuckle 指轻声发笑，smirk 指自得或略带嘲意的笑。 静态照片不能证实笑声，得意也只是评论者对表情的解读。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "A smirk supplies an audible laugh in every photograph, so the material confirms both critics.",
+        "Use the apparent smile to confirm that the visitor laughed aloud.",
         "A quiet laugh is a claim about sound. The expression reading concerns a possibly smug smile in an image.",
-        "Chuckling is a printed record of motives and proves the visitor felt superior."
+        "Reject the report of a laugh because a still picture contains no sound."
       ],
       "correct": 1
     },
