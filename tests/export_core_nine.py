@@ -6,6 +6,7 @@ root = P(sys.argv[1]) / 'content'
 names = '语文 数学 英语 物理 化学 生物 历史 地理 道德与法治'.split()
 prompts = {}
 qt = {}
+diagnostic_modes = {}
 t = {}
 q = collections.Counter()
 previews = collections.Counter()
@@ -18,6 +19,8 @@ for f in [root / 'curriculum.json', *sorted((root / 'subjects').glob('*.json'))]
     prompts.update({x['id']: x['prompt'] for x in d.get('questions', []) if 'prompt' in x})
     qt.update({x['id']: x['topic'] for x in d.get('questions', [])})
     for question in d.get('questions', []):
+        if not question.get('preview'):
+            diagnostic_modes[question['id']] = question.get('transfer', False)
         counts = previews if question.get('preview') else q
         counts[question['topic']] += 1
     links.extend(d.get('links', []))
@@ -160,7 +163,14 @@ def practice_review(topics):
         for entry in topic['editions']:
             label = entry['name'], entry['volume']
             groups[label].append(entry)
-            if entry.get('diagnostic_questions') and has_page(entry):
+            ids = entry.get('diagnostic_questions', [])
+            if not ids:
+                continue
+            if (not entry.get('chapter') or len(ids) != len(set(ids))
+                    or any(qt.get(i) != key or i not in diagnostic_modes for i in ids)
+                    or {diagnostic_modes[i] for i in ids} != {False, True}):
+                raise ValueError(f'Invalid textbook practice pair for {key} in {label}')
+            if has_page(entry):
                 paired.setdefault(label, entry)
         if not paired:
             raise ValueError(f'No page-linked practice for {key}')

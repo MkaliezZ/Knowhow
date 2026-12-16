@@ -1,5 +1,16 @@
 # 义务教育道德与法治
 
+## 五年级下册公共生活与家庭分工题号核对
+
+本次核对国家平台在列过渡册。第 26 页查看原图，其余三页核对原图识别文字。下表的 SHA-256 对应平台图片。题中情境为原创，坡道和盲道两题各有两页依据。家庭分工两题联读第 13–14 页，下表标出各题侧重的页面。
+
+| 印刷页 | 题号 | 依据与适用范围 | 图片 SHA-256 |
+| --- | --- | --- | --- |
+| [13](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0d10d30-4837-452d-9221-599f230d237e.t/zh-CN/1688979606618/transcode/image/16.jpg) | civics.share-family-work-after-listening.q1 | 活动园从家人的具体困难出发，要求观察和主动询问。配题迁移到晚饭准备与出门前的分工。 | `65e011b4120b2ec0c4f6292e2d982fa999a3ac8bbd0099fa01422ac1f320ce11` |
+| [14](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0d10d30-4837-452d-9221-599f230d237e.t/zh-CN/1688979606618/transcode/image/17.jpg) | civics.share-family-work-after-listening.q2 | 正文和活动园讨论家人意见不一致时如何协商。配题要求结合复诊安排和各自可用时间重新分工。 | `cb763ceed426f0191b768b1c7730ffaad9d2041837cfabd27c6b76ca94af3f6f` |
+| [26](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0d10d30-4837-452d-9221-599f230d237e.t/zh-CN/1688979606618/transcode/image/29.jpg) | civics.keep-shared-access-usable.q1、civics.keep-shared-access-usable.q2 | 活动园以占用通道为例讨论公共设施的使用。两道原创迁移题分别要求恢复坡道通行、兼顾盲道通行与借书服务。 | `c4b96fa604fc6b3cd72ebe7f56537c6579b2a5e5b17e5b21ac86b60442f50926` |
+| [36](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0d10d30-4837-452d-9221-599f230d237e.t/zh-CN/1688979606618/transcode/image/39.jpg) | civics.keep-shared-access-usable.q1、civics.keep-shared-access-usable.q2 | 正文讨论设施保障，活动园涉及对残疾人的关心与帮助。配题将这一原则用于判断坡道和盲道能否实际使用。 | `be349dd1a2cbac0aa4924c0f2620d4546781f8b315b4dd16270cb417f0f7e525` |
+
 统编五四学制三年级上册第一单元新增21组原页选练。孩子可以记录本领怎样学会、向同伴说清卡点，并据实调整学习计划。 [做学习的主人原页选练](../textbooks/civics-primary-pep-five-four-grade3-upper-learning-owner.md)
 
 五四学制四下第 17 课可用教材第 131 页的展览对话练习区分展览记录与史料出处。 [五四学制道法四下原页](../textbooks/civics-primary-five-four-grade4-lower-source-reading.md)
