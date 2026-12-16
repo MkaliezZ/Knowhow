@@ -4,6 +4,14 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R384 Reasoning from partial evidence
+
+[Find 150 pairs by textbook page](content/textbooks/five-four-r384.md) in mathematics (grade 3), English (grade 5), physics (grade 9) and geography (grade 7). Each page offers a basic question and a transfer question.
+
+Can one visible acute angle prove that a triangle is acute? Cover two corners of a set square to find a counterexample. Each of the 20 new math topics connects to a math prerequisite and an application in another subject. [20 worked exercises in Chinese](content/textbooks/cross-subject-practice-r384.md) · [Scope and verification](handoff/windows/R384.md)
+
+This preview includes 41,876 topics and developmental goals, 181,417 diagnostic questions and 71,355 links, including 23,653 across subjects. Practice matches 335 of 989 resource identifiers in the saved core catalog by subject. All four books have partial coverage.
+
 ## R383 Interpreting remainders and practicing across four subjects
 
 [Find 141 pairs by textbook page](content/textbooks/five-four-r383.md) in mathematics (grade 2), English (grade 5), biology (grade 7) and civics (grade 8). Three unnumbered English unit openers are located using the contents and adjacent pages.
@@ -70,7 +78,7 @@ In the saved nine-subject directory, 315 of 989 resource IDs match at least one 
 
 This branch collects the R348–R379 textbook and graph changes. It contains 41,811 knowledge points and developmental goals, 180,147 diagnostic questions and 71,222 links, including 23,588 across subjects. R369 adds 433 practice entries for English, physics, biology and civic education.
 
-The snapshot has passed offline catalog and graph checks. [Browse 88 guides and validation notes](handoff/windows/R369.md) or [open the verified R355 release](https://github.com/MkaliezZ/Knowhow/tree/1e179cdf2597159b1e214df0664f735c3c4de1d6).
+The snapshot has passed offline catalog and graph checks. [Browse 88 guides and validation notes](handoff/windows/R369.md) or [open the verified R356 release](https://github.com/MkaliezZ/Knowhow/tree/be16b09164ec90a771e50133385172d7412fafa0).
 
 ## R347 baseline and update history
 
