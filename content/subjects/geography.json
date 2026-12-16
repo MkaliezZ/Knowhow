@@ -112745,6 +112745,30 @@
       "unlocks": "geography.polaris-direction-and-latitude-with-horizon-correction",
       "strength": "helpful",
       "reason": "测高和观测北极星都要先确定眼点处的水平线。若山脊高出水平线五度，星与山脊的角距需加上这五度，才能用星的地平高度粗估北纬。"
+    },
+    {
+      "prerequisite": "history.pep9-early-civilization-compare-mixed-artistic-features-and-route-evidence",
+      "unlocks": "geography.japan-cultural-landscape-local-adaptation-and-exchange",
+      "strength": "helpful",
+      "reason": "先区分风格相似和传播路线的证据，再检查工匠往来与建造年代能否支持技术交流。"
+    },
+    {
+      "prerequisite": "physics.match-radiation-shield-transmission-to-the-required-spectral-band",
+      "unlocks": "geography.mars-habitat-constraints-and-measurement",
+      "strength": "helpful",
+      "reason": "先核对传感器能响应的波段，再判断可见光记录能否说明材料对紫外线的削弱效果。"
+    },
+    {
+      "prerequisite": "math.count-overlapping-qualifiers-once-in-an-event-union",
+      "unlocks": "geography.wetland-service-beneficiaries-and-floodplain-alternatives",
+      "strength": "helpful",
+      "reason": "根据受益对象和损失时段找出重叠部分，避免把同一笔避免的损失算成两笔收益。"
+    },
+    {
+      "prerequisite": "geography.japan-cultural-landscape-local-adaptation-and-exchange",
+      "unlocks": "geography.introduced-food-crop-route-and-adoption-evidence",
+      "strength": "helpful",
+      "reason": "把验证建筑技术交流时使用的年代与往来记录迁移到作物传播图，分别核对地点、时间和运输联系。"
     }
   ],
   "questions": [
@@ -115673,15 +115697,15 @@
     {
       "id": "geography.introduced-food-crop-route-and-adoption-evidence.q2",
       "topic": "geography.introduced-food-crop-route-and-adoption-evidence",
-      "prompt": "小组把各港口的记载地画了点。想画一条可能的作物传播线路，下一步应加什么？",
+      "prompt": "小组在地图上标出了三个港口，都曾有某种作物的记载。要判断哪两港之间可能存在传播路线，最需要叠加哪组资料？",
       "hint": "只有地点没有时间，箭头的方向缺乏依据。",
-      "feedback": "有日期的运输资料、航线和到达记录能检验连接顺序，地图用于组织这些线索。",
+      "feedback": "年代帮助判断可能的先后关系，同期运输资料帮助判断是否存在传播通道。只有地点不能决定箭头方向。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "各港口记录的年份和能核实的运输线路",
-        "将同色图钉直接用直线全连起来",
-        "只标出现代首都，删掉沿途港口"
+        "各港记录的年代与相应时期的运输线路",
+        "今天三个港口的人口规模和货运排名",
+        "各港纬度和现代城区面积"
       ],
       "correct": 0
     },
@@ -115703,15 +115727,15 @@
     {
       "id": "geography.introduced-food-crop-route-and-adoption-evidence.q4",
       "topic": "geography.introduced-food-crop-route-and-adoption-evidence",
-      "prompt": "两个地区各有一篇相隔一年的作物记载。同学准备把先记录的地方定为唯一传播出发地。怎样改图？",
+      "prompt": "甲港在 1620 年、乙港在 1621 年各有一条某作物的记载，尚未找到两港间运送这种作物的记录。地图上怎样标注最稳妥？",
       "hint": "先见于现有资料和实际最早出现之间还缺什么证据？",
-      "feedback": "把已知记录的时间和地点标清，按运输证据画出已证实的连接，对未知部分保留可能路线。",
+      "feedback": "现存记录的先后不能排除更早的未存记录，也不能排除第三地传入。路线和方向还需同期运输等证据。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "保留唯一箭头，再把后一地的记载年份改过来",
-        "标已核实地点与年代，只对有航运或栽培互证的路段确认箭头",
-        "按两个地区现今人口谁多来确定传播方向"
+        "从甲画实线到乙，并标甲是唯一发源地",
+        "分别标地点和记载年份，暂不画表示已证实传播的实线箭头",
+        "两港各画一条指向对方的实线，表示已经证实双向传播"
       ],
       "correct": 1
     },
@@ -116778,15 +116802,15 @@
     {
       "id": "geography.japan-cultural-landscape-local-adaptation-and-exchange.q1",
       "topic": "geography.japan-cultural-landscape-local-adaptation-and-exchange",
-      "prompt": "某建筑样式与东亚别处的建筑相似。研究人员想验证两地发生过技术交流，应看什么？",
+      "prompt": "日本某地与东亚另一地区的传统建筑屋顶外形相似。要区分技术交流和两地各自适应多雨环境这两种解释，哪组资料更有用？",
       "hint": "相似外观需要用时间和人员线索验证。",
-      "feedback": "建造时间、工匠往来和文字材料可帮助辨别相似是否与传播有关。",
+      "feedback": "相似外形可能有不同原因。环境资料用于检验各自适应的解释，年代和人员往来可提供交流线索。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "仅看照片中哪一座颜色亮",
-        "两地建造年代、工匠或技艺往来的记录",
-        "把相似外形直接记为同一地方建造"
+        "仅用两张同角度的屋顶照片",
+        "两地建造年代、降水条件和工匠往来记录",
+        "仅比较两处建筑今天的游客数量"
       ],
       "correct": 1
     },
@@ -117393,15 +117417,15 @@
     {
       "id": "geography.west-asia-water-balance-agriculture-and-urban-supply.q2",
       "topic": "geography.west-asia-water-balance-agriculture-and-urban-supply",
-      "prompt": "某内陆农区多年取用地下水快于地下水的补给。哪项变化应优先监测？",
+      "prompt": "西亚某内陆灌溉区多年地下水开采量超过补给量。要判断现有灌溉规模能否持续，最应跟踪哪组资料？",
       "hint": "想一想储存水量是否持续减少。",
-      "feedback": "持续取用超过补给，可能导致地下水位下降，需要监测地下水存量和水位。",
+      "feedback": "持续超采可能消耗储量。同季节的多年资料有助于减少季节波动干扰，并与取水和补给差额对照。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "相邻海港集装箱颜色",
-        "地下水位和可利用存量",
-        "旅游路线长度的年变化"
+        "只看丰收年份的作物单价",
+        "同一季节的多年地下水位、可利用储量及取水和补给记录",
+        "只看近一年灌溉设施的购置数量"
       ],
       "correct": 1
     },
@@ -117663,15 +117687,15 @@
     {
       "id": "geography.sub-saharan-africa-export-mix-and-processing-value.q4",
       "topic": "geography.sub-saharan-africa-export-mix-and-processing-value",
-      "prompt": "区域项目希望通过本地加工提高收益，比较方案时怎样避免只看成品单价？",
+      "prompt": "撒哈拉以南非洲某产区计划把原料出口改为本地加工后出口。哪组资料最适合判断本地加工是否可行且能增加净收益？",
       "hint": "收益还受到投入、运输和销售规模影响。",
-      "feedback": "应核对原料转成合格产品的比例、各环节成本及可实现销售量，再判断净收益和岗位变化。",
+      "feedback": "原料与成品的重量可能不同。应按同一批原料核算两种方案的收入和成本，并核对本地加工条件。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "同时查产量、加工和运输成本、销售量及就业",
-        "将成品单价直接用作地区居民人均收入",
-        "按成品比原料的单吨售价高就保证净收益增长"
+        "原料供应、加工技能、实际销量、销售收入及加工运输等成本",
+        "只比较一吨成品和一吨原料的售价",
+        "只比较两种商品在港口仓库中的存放天数"
       ],
       "correct": 0
     },
@@ -117813,15 +117837,15 @@
     {
       "id": "geography.australia-island-biodiversity-and-biosecurity-evidence.q2",
       "topic": "geography.australia-island-biodiversity-and-biosecurity-evidence",
-      "prompt": "一种本地动物只在澳大利亚部分林区记录到。要解释精细分布，应补充哪类资料？",
+      "prompt": "澳大利亚东部的甲、乙两片林区都在同一大陆，只有甲区有某种本地动物的观察记录。要判断差别与栖息环境还是调查投入有关，应补充哪项资料？",
       "hint": "澳大利亚整体隔离能说明大陆尺度，局地分布还需查栖息环境。",
-      "feedback": "植被、水源、气候及动物观测有助于说明它在大陆内部的分布。",
+      "feedback": "大陆隔离有助于解释大尺度差异。比较两个林区还要核对栖息条件和观察机会，未记录到也可能是调查不足。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "各林区栖息条件与同口径观测记录",
-        "同年国内所有机场跑道长度",
-        "只使用澳大利亚海岸线总长度"
+        "两地植被、水源和相同季节、相同观察时长的调查记录",
+        "澳大利亚与其他大陆分离的年代",
+        "两地合并后的年度动物观察总数"
       ],
       "correct": 0
     },
@@ -118353,15 +118377,15 @@
     {
       "id": "geography.rainforest-carbon-plot-sampling-and-area-weighting.q2",
       "topic": "geography.rainforest-carbon-plot-sampling-and-area-weighting",
-      "prompt": "已知一种森林平均每公顷的储碳量及其实际公顷数。哪种运算估算该类森林总储碳？",
+      "prompt": "热带雨林分布图中，某类森林实际面积为 300 公顷，代表性样地估计平均每公顷储碳 120 吨。只估算这一类森林当前的总储碳量，结果是多少？",
       "hint": "单位量乘所覆盖的面积。",
-      "feedback": "在样地具代表性和范围一致时，可将单位面积储碳量乘这一类型的实地面积。",
+      "feedback": "120 吨碳每公顷乘 300 公顷得到 36 000 吨碳。这是某时点的存量，不能当成年吸收量。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "用每公顷储碳估计乘该类森林面积",
-        "把公顷数直接记为碳质量",
-        "用公顷数减单位面积质量"
+        "36 000 吨碳",
+        "120 吨碳",
+        "36 000 吨碳每年"
       ],
       "correct": 0
     },
@@ -118383,15 +118407,15 @@
     {
       "id": "geography.rainforest-carbon-plot-sampling-and-area-weighting.q4",
       "topic": "geography.rainforest-carbon-plot-sampling-and-area-weighting",
-      "prompt": "几年后靠路林区占图面积变大，新样地也更多取在路边。如何比较两期区域碳库？",
+      "prompt": "两期雨林地图中，靠路林区所占面积增加，第二期样地也更多设在路边。怎样判断全区储碳量是否真的改变？",
       "hint": "把真实面积变化与样地抽取变化分开。",
-      "feedback": "统一分类和测量方法，分别估计每一类单位面积存量，依每年各类实际面积外推并说明误差。",
+      "feedback": "样地比例变化和林地面积变化是两件事。各类林地的单位面积估计乘该期对应面积后求和，才能减少样地分布差异造成的偏差。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "统一分类和抽样，再按每期实际面积计算并报告误差",
-        "以样地数量直接代替各类森林的面积",
-        "只选择碳最多的一块样地用于两期计算"
+        "统一分类标准，分区估计单位面积储碳量，按各期实际面积加权汇总并说明抽样误差",
+        "两期都只用路边样地均值乘全区面积",
+        "把所有样地储碳量直接相加，不考虑每期样地数量不同"
       ],
       "correct": 0
     },
@@ -122815,15 +122839,15 @@
     {
       "id": "geography.daqing-resource-city-industry-transition-evidence.q2",
       "topic": "geography.daqing-resource-city-industry-transition-evidence",
-      "prompt": "某年油气开采产量变化小，城市服务业就业增加。可以先作什么判断？",
+      "prompt": "东北地区的大庆市某年油气开采量变化不大，服务业就业人数增加。要判断这座资源型城市的就业结构是否正在转变，还应比较什么？",
       "hint": "产业总量和就业构成可呈现不同变化。",
-      "feedback": "该年的就业结构可能发生变化，可查各行业实际人数与职业分组。",
+      "feedback": "开采量和就业人数的单位不同。判断就业结构是否转变，要在相同统计范围内比较多年就业构成。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "产量变化小就能确定各类就业必不变",
-        "两个指标分别反映开采与就业，需要比较各行业的变化",
-        "将服务业人数作为油气储量"
+        "仅比较这一年油气开采量和服务业就业人数的数值大小",
+        "连续多年各行业就业人数占全市就业总人数的比例",
+        "只查这一年新增服务业企业的注册资本"
       ],
       "correct": 1
     },
@@ -124916,15 +124940,15 @@
     {
       "id": "geography.china-market-connections-export-and-import-fairs.q2",
       "topic": "geography.china-market-connections-export-and-import-fairs",
-      "prompt": "一家公司在进博会上摆出样机并记录咨询人数。还缺哪类证据才能判断后续有实际交货？",
+      "prompt": "境外企业在上海进博会上展示样机。要在货物流向图上标注“这批设备已送达中国买方”，哪项记录最直接？",
       "hint": "展示之后还会经历交易和物流环节。",
-      "feedback": "采购或支付单据和交收物流记录可互证实际交付，咨询说明接洽。",
+      "feedback": "咨询表示兴趣，订单记载交易约定。与这批设备对应的签收记录才直接支持已经送达。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "同类展品登记和潜在客户意向统计",
-        "可核对的订单、报关或交付签收记录",
-        "按咨询人数逐人估计签收的日期"
+        "展台记录的咨询人数和买方所在城市",
+        "能与设备编号、买方及到货日期对应的签收单",
+        "买方签署的订单及合同约定的交货日期"
       ],
       "correct": 1
     },
@@ -125096,15 +125120,15 @@
     {
       "id": "geography.planet-habitability-evidence-and-limits.q2",
       "topic": "geography.planet-habitability-evidence-and-limits",
-      "prompt": "探测器获得一种可能来自液态水的光谱信号。现阶段可以下什么结论？",
+      "prompt": "以地球上生命所需的环境条件为参照，探测器在另一颗行星上获得一种可能与液态水有关的光谱信号，尚未排除其他成因。能下什么结论？",
       "hint": "信号常有候选解释，先考虑可复核性。",
-      "feedback": "可以优先安排独立观测以验证水的解释，生命判断还需更多证据。",
+      "feedback": "信号成因仍未确定。即使确认有水，也要另查温度等条件，不能据此确认存在生命。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "已确认目标行星存在生命",
-        "出现值得复核的水相关线索",
-        "可独立推得全球海洋的面积和深度"
+        "已经确认存在长期稳定的地表海洋",
+        "发现了值得独立复核的水相关线索",
+        "已经证明该行星具有和地球相同的生命环境"
       ],
       "correct": 1
     },
@@ -125126,15 +125150,15 @@
     {
       "id": "geography.planet-habitability-evidence-and-limits.q4",
       "topic": "geography.planet-habitability-evidence-and-limits",
-      "prompt": "在一个模拟行星资料集，指标A可由非生物反应产生，指标B有两组仪器读数且并不一致。最可靠的研究记录是什么？",
+      "prompt": "模拟行星资料中，指标 A 既可由生命活动产生，也可由非生物过程产生。两台仪器对水相关指标 B 的读数不一致。判断环境是否适宜生命存在时，应怎样记录？",
       "hint": "来源不唯一的信号和不一致的测量都需要继续查。",
-      "feedback": "列出非生物机制，查仪器校准和独立证据，再表述现有资料支持的范围。",
+      "feedback": "先核对仪器和观测条件是否可比。一个指标的算术平均值无法排除另一个指标的备选成因。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "把A与B当作两条已确认且彼此独立的生命证据",
-        "保留备选机制，先复核B再结合独立证据",
-        "将读数平均后直接宣布生命已确认"
+        "仅采用支持存在水的那次读数，把 A 记作生命活动的确证",
+        "保留 A 的两种解释，核查 B 的观测条件，再结合独立环境证据",
+        "把两次 B 的读数直接平均，就能消除 A 的成因不确定性"
       ],
       "correct": 1
     },
@@ -125396,15 +125420,15 @@
     {
       "id": "geography.mars-habitat-constraints-and-measurement.q2",
       "topic": "geography.mars-habitat-constraints-and-measurement",
-      "prompt": "基地设想使用当地冰供水。现有影像只显示疑似冰的区域。下一步用什么信息？",
+      "prompt": "以地球上液态水供应为参照评估火星基地选址。遥感影像只提示某地可能有地下冰。要估计当地可供水量，还需要什么？",
       "hint": "发现线索到可开采需查位置、纯度、深度和实际用量。",
-      "feedback": "通过可复核探测核对冰位置和深度，并评估开采、净化与能量需求。",
+      "feedback": "疑似有冰只是一条线索。估计储量要有厚度和含量等资料，从储量到可利用量还受能量条件限制。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "假定全年只在成像当天取水便可覆盖全部用量",
-        "验证冰的埋深、可用量及获取所需能量",
-        "直接以疑似冰覆盖范围代替可饮用水量"
+        "把影像中疑似有冰区域的面积直接当作可用水量",
+        "核实冰的分布、埋深、含量以及获取液态水的能量条件",
+        "用地球同纬度地区的年降水量替代火星观测"
       ],
       "correct": 1
     },
@@ -125426,15 +125450,15 @@
     {
       "id": "geography.mars-habitat-constraints-and-measurement.q4",
       "topic": "geography.mars-habitat-constraints-and-measurement",
-      "prompt": "设计小组隔着一层不同材料观察受光传感器读数，想据此比较火星防辐射性能。如何处理？",
+      "prompt": "比较地球与火星表面环境时，小组用只响应可见光的传感器比较两种遮挡材料，想据此判断材料对太阳紫外线的削弱效果。应怎样处理？",
       "hint": "不同辐射种类、能量的穿透差别大。",
-      "feedback": "把传感器读数限定于所测光段，对真实空间辐射还需查相应辐射数据和材料性能。",
+      "feedback": "不同波段的透过率可能不同。换算单位不能扩大仪器能观测的波段。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "证实不透可见光就可推断阻挡所有高能粒子",
-        "说明测试的光段限制，补各类辐射的实际资料",
-        "把透光最多的材料直接定为辐射防护最优"
+        "可见光读数更低的材料必然更能削弱紫外线",
+        "结论限定在仪器响应的可见光范围，另查相同条件下的紫外线透过率",
+        "将可见光读数改成百分数就能代表紫外线透过率"
       ],
       "correct": 1
     },
@@ -130978,15 +131002,15 @@
     {
       "id": "geography.night-lighting-orbital-reflection-and-effects.q2",
       "topic": "geography.night-lighting-orbital-reflection-and-effects",
-      "prompt": "供某村夜间照明，比较高空反射与地面路灯，哪项应统一？",
+      "prompt": "某村比较高空反射照明设想与地面路灯的夜间能耗。哪种比较能保证两种方案提供相同的照明服务？",
       "hint": "要用同等面积、时长和照度的服务来比较。",
-      "feedback": "以同等照明范围、需要时段和照度比较能耗及维护成本。",
+      "feedback": "照度、覆盖范围和服务时长不同，供给的服务就不同。比较能耗前应先统一这些条件。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "按设备数量相同就可以直接用总成本排名",
-        "仅按安装地点高度比较",
-        "使应达到的覆盖时段、亮度和服务范围一致"
+        "只要求两种方案设备数量相同",
+        "各取最亮的一处比较瞬时功率，不核对覆盖范围",
+        "统一道路覆盖范围、目标照度和达标时段，再比较能耗"
       ],
       "correct": 2
     },
@@ -131008,15 +131032,15 @@
     {
       "id": "geography.night-lighting-orbital-reflection-and-effects.q4",
       "topic": "geography.night-lighting-orbital-reflection-and-effects",
-      "prompt": "方案声称只影响城市道路。怎样验证是否给附近暗环境增加非预期照明？",
+      "prompt": "方案声称夜间照明只影响道路。要检验附近原本较暗的林缘是否也变亮，哪种调查能区分照明影响和自然亮度变化？",
       "hint": "目标外边界和不同时间都应有可复核记录。",
-      "feedback": "设置道路、居民区及敏感暗区的同条件照度和天空亮度对照，记录启停前后。",
+      "feedback": "目标内外和远处对照点用于比较空间差别，开灯前后的同步记录帮助排查自然亮度变化。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "在目标内外多点对照并记录时序",
-        "把计划书标出的亮区直接视为环境实测结果",
-        "只看居民供电账单就可确定暗区光变化"
+        "在道路、林缘及远处对照点同步记录开灯前后照度，核对月相和云量",
+        "只测开灯后道路中心最亮的一点",
+        "分别在满月夜和无月夜测林缘一次，不记录开灯状态"
       ],
       "correct": 0
     },
@@ -137430,15 +137454,15 @@
     {
       "id": "geography.wetland-service-beneficiaries-and-floodplain-alternatives.q4",
       "topic": "geography.wetland-service-beneficiaries-and-floodplain-alternatives",
-      "prompt": "同一个模型给出“避免房屋损失”和“房屋因内涝减少而保住的价值”，二者都仅指同一批房屋的同一项损失。该怎样处理？",
+      "prompt": "湿地恢复方案把“避免房屋损失 80 万元”和“因内涝减轻而保住的房屋价值 80 万元”列为两项收益。两项对应同一年、同一批房屋的同一损失。应如何汇总？",
       "hint": "检查两栏是不是同一条效果的两种说法。",
-      "feedback": "两栏描述同一项损失，应择一纳入总收益，再列不同受益或其他生态功能。",
+      "feedback": "两栏都衡量同一笔避免的损失，重复相加会夸大效益。去重时应保留一笔，并说明重合的对象与时段。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "删去所有可以用货币表示的收益",
-        "保留一个口径并注明重合",
-        "把两个估计相加后再与工程费比较"
+        "合计 160 万元，因为两栏名称不同",
+        "只计 80 万元并标明两栏重合",
+        "两栏抵消，记为零收益"
       ],
       "correct": 1
     },
@@ -137760,15 +137784,15 @@
     {
       "id": "geography.ecological-footprint-consumption-biological-capacity.q2",
       "topic": "geography.ecological-footprint-consumption-biological-capacity",
-      "prompt": "同样 1 公顷土地，肥沃农田与低生产力裸地能否直接按面积等同？",
+      "prompt": "比较两地生态承载力时，甲有 1 公顷高产农田，乙有 1 公顷低生产力裸地。能把二者直接记为相同数量的全球公顷吗？",
       "hint": "全球公顷是为比较生产力而引入的单位。",
-      "feedback": "需按土地类型和生产力采用同口径换算。",
+      "feedback": "公顷表示实际面积，全球公顷还考虑生物生产力。地图比例尺改变图上大小，不改变土地生产力。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "可以，只要属于同一县",
-        "可以，物理面积相同就一律等值",
-        "应按类型和生产力换算后比较"
+        "能，公顷数相同就表示两地生物生产能力相同",
+        "能，只要两地使用同一地图比例尺就可以",
+        "不能，应根据土地类型及相对生产力折算"
       ],
       "correct": 2
     },
@@ -139917,15 +139941,15 @@
     {
       "id": "geography.civil-nuclear-electricity-grid-options-and-life-cycle-tradeoffs.q2",
       "topic": "geography.civil-nuclear-electricity-grid-options-and-life-cycle-tradeoffs",
-      "prompt": "某方案发电时二氧化碳直接排放低。仅依据此项能支持哪个判断？",
+      "prompt": "比较两种供电方案时，表中只列出每千瓦时电在发电环节的直接二氧化碳排放，甲低于乙。哪项结论符合表中数据？",
       "hint": "结论范围与证据范围相符。",
-      "feedback": "可以判断相关运行环节，仍应核查建设、燃料和退役等阶段。",
+      "feedback": "每千瓦时的直接排放只覆盖运行环节。比较全生命周期还要统一核算范围，比较全年总量还需供电量。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "所有长期环境责任已消除",
-        "整个方案生命周期排放可记为零",
-        "能说明运行环节排放低，尚需全链数据"
+        "甲在设备制造和退役环节的排放也更低",
+        "无论两者实际供电量多少，甲的全年排放总量都更低",
+        "甲在发电环节的直接排放较低，全生命周期仍需补充资料"
       ],
       "correct": 2
     },

@@ -101354,6 +101354,24 @@
       "unlocks": "chemistry.hujiao-nine-upper-folio-92",
       "reason": "把所有粒子都直行看作全称判断，只需一个可靠的偏转反例即可说明原模型需要修改。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.scientific-notation-normalized",
+      "unlocks": "chemistry.relate-conjugate-acid-ionization-and-base-hydrolysis-constants-at-one-temperature",
+      "strength": "helpful",
+      "reason": "核对指数相减及系数归一化，把水解常数的计算结果写成规范的科学记数法。"
+    },
+    {
+      "prerequisite": "math.volume-units-cubic-cm-dm-litre-conversion",
+      "unlocks": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume",
+      "strength": "helpful",
+      "reason": "从立方体三个方向的单位换算理解体积换算，避免把纳米到米的长度换算因子只用一次。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-emulsified-droplets-from-dissolved-substances-using-separation-evidence",
+      "unlocks": "chemistry.distinguish-sodium-oxide-and-peroxide-by-oxygen-state-and-recorded-products",
+      "strength": "helpful",
+      "reason": "先区分观察到油滴分散与证明新物质生成，再判断两份溶液都呈碱性能否证明原固体相同。"
     }
   ],
   "questions": [
@@ -105537,17 +105555,17 @@
     {
       "id": "chemistry.distinguish-emulsified-droplets-from-dissolved-substances-using-separation-evidence.q2",
       "topic": "chemistry.distinguish-emulsified-droplets-from-dissolved-substances-using-separation-evidence",
-      "prompt": "两份同量油水用同法摇动，乙加了一种乳化材料。一段时间后甲更早分层，乙还能看到分散小滴。数据主要支持什么？",
+      "prompt": "两份等量油水混合物的记录中，只有乙加入乳化材料，两组起始分散程度相近。相同时间后甲已明显分层，乙仍可见细小油滴。哪项结论有记录支持？",
       "transfer": false,
       "type": "choice",
       "options": [
-        "该材料在所给条件下使分散小滴保持更久",
-        "乙中的油已全部化学转化成另一物质",
-        "两份都成为单一物质，分层只是颜色不同"
+        "在给定条件下，乙的油滴分散状态维持得更久",
+        "乙已经形成均一的油水溶液",
+        "乙中的油已全部转化成另一种物质"
       ],
       "correct": 0,
       "hint": "分层时间与物质身份分别怎么证明？",
-      "feedback": "这里只看到小滴分散的变化，没有证明油的化学组成改变。"
+      "feedback": "仍能看到油滴，说明油以小液滴形式分散。一次观察能比较这段时间内的状态，不能证明永久稳定或发生化学转化。"
     },
     {
       "id": "chemistry.distinguish-emulsified-droplets-from-dissolved-substances-using-separation-evidence.q3",
@@ -105567,17 +105585,17 @@
     {
       "id": "chemistry.distinguish-emulsified-droplets-from-dissolved-substances-using-separation-evidence.q4",
       "topic": "chemistry.distinguish-emulsified-droplets-from-dissolved-substances-using-separation-evidence",
-      "prompt": "餐盘污渍去除记录显示，加清洁剂后油污更容易随水冲走。哪条解释与乳化相符？",
+      "prompt": "餐盘清洗记录显示，加入清洁剂后油污更容易被冲走，冲洗液中还可见分散的细小油滴。哪项解释与乳化相符？",
       "transfer": true,
       "type": "choice",
       "options": [
-        "清水中的所有材料必须是纯净的一相",
-        "油分成细滴随水带走，不能从这一现象断定它被化学分解",
-        "油的每个碳原子都已经变成水"
+        "油污离开餐盘表明油已完全溶于水形成真溶液",
+        "油分散成细滴随水离开餐盘，现有记录不能证明油被化学分解",
+        "只要清洗后餐盘上看不到油，就能确认油分子已经分解"
       ],
       "correct": 1,
       "hint": "冲走和化学变成新物质是两类过程。",
-      "feedback": "乳化改善油污分散和随水移除。这里只能据观察解释分散作用。"
+      "feedback": "观察到的油滴解释了油污如何被带走。若要认定发生化学分解，还要有生成新物质的证据。"
     },
     {
       "id": "chemistry.interpret-dissolution-heating-or-cooling-using-an-unmixed-control.q1",
@@ -108840,17 +108858,17 @@
     {
       "id": "chemistry.distinguish-sodium-oxide-and-peroxide-by-oxygen-state-and-recorded-products.q2",
       "topic": "chemistry.distinguish-sodium-oxide-and-peroxide-by-oxygen-state-and-recorded-products",
-      "prompt": "两份在指定情境中处理后的液相都表现碱性。可凭这一共同现象断言最初固体一定相同吗？",
+      "prompt": "资料卡列出两种候选固体 Na₂O 和 Na₂O₂。记录只说两份样品对应的水溶液都呈碱性。能据此断定原来的两份固体是同一种物质吗？",
       "transfer": false,
       "type": "choice",
       "options": [
-        "可以，只要产物同一颜色就足够",
-        "不可，还要对照组成或有区分力的独立产物",
-        "可以，因为任何碱性液体初始只来自一种固体"
+        "能，呈碱性说明两份原固体中氧元素的化合价相同",
+        "不能，共同现象无法排除另一候选物，还需能区分组成的独立证据",
+        "能，只要两份溶液都含钠离子，原固体就必定相同"
       ],
       "correct": 1,
       "hint": "试验给出的哪项证据具有区分力？",
-      "feedback": "共同碱性只报告所得液相的一种性质，不能锁定起始组成。"
+      "feedback": "两种候选物都含钠，碱性也不是其中一种独有的证据。应核对能区分两者的组成信息，如钠与氧的原子数比。"
     },
     {
       "id": "chemistry.distinguish-sodium-oxide-and-peroxide-by-oxygen-state-and-recorded-products.q3",
@@ -116079,14 +116097,14 @@
     {
       "id": "chemistry.relate-conjugate-acid-ionization-and-base-hydrolysis-constants-at-one-temperature.q2",
       "topic": "chemistry.relate-conjugate-acid-ionization-and-base-hydrolysis-constants-at-one-temperature",
-      "prompt": "同温给定 Kw＝1.0×10⁻¹⁴，HA 的 Ka＝2.0×10⁻⁵。求 A⁻ 水解常数的数值，可填十进制小数或 e 记法（如 2e-3 表示 0.002）。",
+      "prompt": "在同一温度下，水的离子积 Kw＝1.0×10⁻¹⁴，一元弱酸 HA 的 Ka＝2.0×10⁻⁵。求其共轭碱 A⁻ 的水解常数。只填数值，允许使用 e 记法。",
       "transfer": false,
       "type": "number",
       "value": 5e-10,
       "tolerance": 0.0,
       "unit": "",
       "hint": "用 Kw 除以与 A⁻ 配对的 Ka。",
-      "feedback": "10⁻¹⁴÷(2×10⁻⁵)＝5×10⁻¹⁰。"
+      "feedback": "同温共轭酸碱对满足 Ka(HA)×Kb(A⁻)＝Kw。相除得到 0.5×10⁻⁹＝5×10⁻¹⁰，可填 5e-10。"
     },
     {
       "id": "chemistry.relate-conjugate-acid-ionization-and-base-hydrolysis-constants-at-one-temperature.q3",
@@ -116106,17 +116124,17 @@
     {
       "id": "chemistry.relate-conjugate-acid-ionization-and-base-hydrolysis-constants-at-one-temperature.q4",
       "topic": "chemistry.relate-conjugate-acid-ionization-and-base-hydrolysis-constants-at-one-temperature",
-      "prompt": "资料给了甲酸的 Ka，又给了乙酸根的 Kb。同温时能直接以两者乘积求 Kw 吗？",
+      "prompt": "同一温度下，资料给出甲酸 HCOOH 的 Ka 和乙酸根 CH₃COO⁻ 的 Kb。两者相乘是否一定等于该温度下的 Kw？",
       "transfer": true,
       "type": "choice",
       "options": [
-        "能，只要所有数据的温度相同",
-        "能，任何两个酸碱的常数可组合",
-        "不能，须使用化学式配对的共轭酸和碱"
+        "一定，只要温度相同，任一弱酸和任一弱碱的常数都可配对",
+        "一定，因为甲酸和乙酸都只有一个羧基",
+        "不一定，甲酸应和甲酸根 HCOO⁻ 配对"
       ],
       "correct": 2,
       "hint": "相加后能消去相同中间物种吗？",
-      "feedback": "这两种资料的化学式不配对，无法得到水电离的合成式。"
+      "feedback": "甲酸失去一个质子得到甲酸根，乙酸根对应的酸是乙酸。只有按共轭关系配对，两个平衡表达式中的对应项才能约去。"
     },
     {
       "id": "chemistry.write-a-solubility-product-and-convert-it-to-molar-solubility-under-the-stated-assumptions.q1",
@@ -117789,17 +117807,17 @@
     {
       "id": "chemistry.derive-simple-cation-electron-configurations-by-removing-outer-electrons-from-the-neutral-atom.q2",
       "topic": "chemistry.derive-simple-cation-electron-configurations-by-removing-outer-electrons-from-the-neutral-atom",
-      "prompt": "题给 Fe 的中性排布 [Ar]3d⁶4s²，并规定在此模型先失去 4s。Fe²⁺ 排布是什么？",
+      "prompt": "中性 Fe 原子的基态电子排布为 [Ar]3d⁶4s²。按题设先移去 4s 电子，形成 Fe²⁺ 后的电子排布是哪一项？",
       "transfer": false,
       "type": "choice",
       "options": [
         "[Ar]3d⁶",
         "[Ar]3d⁴4s²",
-        "[Ar]3d⁷4s¹"
+        "[Ar]3d⁵4s¹"
       ],
       "correct": 0,
       "hint": "遵循题给从最外部 4s 失去两个。",
-      "feedback": "4s 两电子都移去，3d⁶ 保留。"
+      "feedback": "形成二价阳离子需要少两个电子。三项都要核对电子总数，还要按题设从 4s 先移去两个，3d 仍保留六个。"
     },
     {
       "id": "chemistry.derive-simple-cation-electron-configurations-by-removing-outer-electrons-from-the-neutral-atom.q3",
@@ -118086,17 +118104,17 @@
     {
       "id": "chemistry.compare-radii-in-an-isoelectronic-series-using-nuclear-charge-and-consistent-radius-definitions.q2",
       "topic": "chemistry.compare-radii-in-an-isoelectronic-series-using-nuclear-charge-and-consistent-radius-definitions",
-      "prompt": "给定 O²⁻ 与 F⁻ 都含 10 个电子。若按核电荷解释第一物种通常更大，关键依据是什么？",
+      "prompt": "在相同半径定义和可比配位环境下，O²⁻ 和 F⁻ 都有 10 个电子，核内质子数分别为 8 和 9。怎样用等电子模型解释 O²⁻ 的半径通常较大？",
       "transfer": false,
       "type": "choice",
       "options": [
-        "O²⁻ 只能比 F⁻ 少两个电子",
-        "O²⁻ 的核必比 F⁻ 多一个质子",
-        "O²⁻ 的核电荷较低，对同样数量电子的吸引较弱"
+        "O²⁻ 比 F⁻ 多占据一个电子层",
+        "O²⁻ 比 F⁻ 多一个电子，电子间排斥更强",
+        "电子排布相同，O²⁻ 的核电荷较小，对电子的吸引较弱"
       ],
       "correct": 2,
       "hint": "先以元素原子序数读质子数。",
-      "feedback": "两者等电子，核电荷分别为 8 和 9。"
+      "feedback": "两者都是 10 个电子，所占电子层相同。比较核电荷时，8 个质子的吸引作用较弱，电子云相对较分散。"
     },
     {
       "id": "chemistry.compare-radii-in-an-isoelectronic-series-using-nuclear-charge-and-consistent-radius-definitions.q3",
@@ -118116,17 +118134,17 @@
     {
       "id": "chemistry.compare-radii-in-an-isoelectronic-series-using-nuclear-charge-and-consistent-radius-definitions.q4",
       "topic": "chemistry.compare-radii-in-an-isoelectronic-series-using-nuclear-charge-and-consistent-radius-definitions",
-      "prompt": "某阳离子与目标离子的电子数不同，也有不同层占据。能否直接只按核电荷套等电子群排序？",
+      "prompt": "Na⁺ 有 10 个电子，占据两个电子层；K⁺ 有 18 个电子，占据三个电子层。能否直接套用等电子离子中核电荷越大半径越小的规则？",
       "transfer": true,
       "type": "choice",
       "options": [
-        "能，气相与固相半径值也必须相同",
-        "能，因为任何半径都只由质子数决定",
-        "不能，还应分析电子层和电子排布等因素"
+        "能，两者电荷数相同，因而属于等电子离子",
+        "能，质子数更多就一定能抵消新增电子层的影响",
+        "不能，电子数和占据的电子层都不同"
       ],
       "correct": 2,
       "hint": "等电子推理的前提是什么？",
-      "feedback": "固定电子数和相近排布后才可把核电荷作为主要区别。"
+      "feedback": "离子所带电荷相同不代表核外电子数相同。等电子比较的前提不成立，不能跳过电子层差异。"
     },
     {
       "id": "chemistry.distinguish-sigma-and-pi-bonds-from-head-on-and-sideways-orbital-overlap.q1",
@@ -119366,17 +119384,17 @@
     {
       "id": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume.q2",
       "topic": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume",
-      "prompt": "某报告将长度由 nm 换为 m 时乘 10⁻⁹，转换已算好的 nm³ 数值应乘什么？",
+      "prompt": "用晶胞质量和体积计算密度时，已知一个晶胞的体积为 0.125 nm³。换成 m³ 应怎样表示？",
       "transfer": false,
       "type": "choice",
       "options": [
-        "10⁻¹⁸",
-        "10⁻⁹",
-        "10⁻²⁷"
+        "1.25×10⁻¹⁰ m³",
+        "1.25×10⁻¹⁹ m³",
+        "1.25×10⁻²⁸ m³"
       ],
       "correct": 2,
       "hint": "三个空间方向都要换同一单位。",
-      "feedback": "立方单位的转换因子为 (10⁻⁹)³。"
+      "feedback": "1 nm＝10⁻⁹ m，三个方向的长度都要换算，所以 1 nm³＝10⁻²⁷ m³。0.125×10⁻²⁷＝1.25×10⁻²⁸。"
     },
     {
       "id": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume.q3",
@@ -119396,17 +119414,17 @@
     {
       "id": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume.q4",
       "topic": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume",
-      "prompt": "理想晶胞密度高于实际多孔材料的整块平均密度。这类差异应该怎样验证？",
+      "prompt": "某材料按理想晶胞估算的密度高于多孔样品的整块平均密度。要判断差别是否来自孔隙，首先应核对什么？",
       "transfer": true,
       "type": "choice",
       "options": [
-        "一律改写周期晶胞的粒子种类",
-        "核对平均体积是否含孔隙及样品组成与纯晶体模型是否匹配",
-        "任意按仪器显示位数消掉差值"
+        "将两种密度都保留更多小数位，直接把差值视为晶胞质量误差",
+        "样品组成是否匹配，以及整块体积是否包含孔隙",
+        "只按外形体积推断晶胞内粒子数减少，不查样品组成"
       ],
       "correct": 1,
       "hint": "相同质量的外观体积可因空隙而变吗？",
-      "feedback": "理想晶格计算与含孔隙的整体测量可有不同边界。"
+      "feedback": "同样质量下，计入孔隙会增大体积并降低平均密度。应先确认物质组成和体积定义，再判断理想模型能否直接用于整块材料。"
     },
     {
       "id": "chemistry.distinguish-discrete-molecular-units-from-a-continuous-covalent-crystal-network.q1",
@@ -122472,17 +122490,17 @@
     {
       "id": "chemistry.compare-starch-and-cellulose-by-linkage-orientation-and-aggregate-structure-rather-than-monomer-alone.q4",
       "topic": "chemistry.compare-starch-and-cellulose-by-linkage-orientation-and-aggregate-structure-rather-than-monomer-alone",
-      "prompt": "某纤维材料中两批样品有相同纤维素成分，但纤维排列方向不同。要比较抗拉表现，优先怎样做？",
+      "prompt": "两批纤维素薄片的化学组成相同，纤维排列取向不同。要比较取向对抗拉强度的影响，怎样安排数据对照？",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只要同种成分，拉伸性能应自动等同",
-        "用两个样品的颜色差代替方向信息",
-        "匹配测试方向、支承与样本规格并记录取向"
+        "一组沿纤维拉伸，另一组换用双倍厚度，只比较断裂时的总拉力",
+        "只核对两批的化学式，直接认定抗拉表现相同",
+        "匹配厚度、宽度、含水率和加载条件，记录拉伸方向与纤维方向的夹角"
       ],
       "correct": 2,
       "hint": "整体取向可影响哪种宏观测量？",
-      "feedback": "聚集结构可改变性能，需在同条件记录方向与量值。"
+      "feedback": "组成相同并不能排除排列差异。记录相对取向并控制其他条件，才能比较取向的影响。"
     },
     {
       "id": "chemistry.track-the-amino-and-carboxyl-sites-of-an-amino-acid-across-given-acid-base-environments.q1",
