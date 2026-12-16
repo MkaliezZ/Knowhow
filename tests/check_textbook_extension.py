@@ -1,4 +1,4 @@
-"""Check the R380 and R381 books, topics and their graph links."""
+"""Check the R380 through R382 books, topics and their graph links."""
 import argparse
 from collections import Counter
 import json
@@ -11,11 +11,12 @@ BASE = "5a13a76af73c6ebaf1d0b470bd8567a96e8dace4"
 INDEX = "content/textbooks/five-four-r380.json"
 
 
+R381 = "c0d4c7631bfa706da90b4b1e65c463139a2312e5"
 R380 = "0754b928831c90e66a429d011a412c5f0e4a2a80"
 
 
-def check(head, batch=381):
-    base, head = resolve(R380 if batch == 381 else BASE), resolve(head)
+def check(head, batch=382):
+    base, head = resolve({382: R381, 381: R380, 380: BASE}[batch]), resolve(head)
     new_ids = set()
     added_links = []
     names = files(base)
@@ -44,12 +45,12 @@ def check(head, batch=381):
         old = json.loads(old_bytes)
         book = manifest[name]
         additions = new["questions"][len(old["questions"]):]
-        if batch == 381 and book["subject"] == "数学":
+        if batch in (381, 382) and book["subject"] == "数学":
             extra = new["topics"][len(old["topics"]):]
             added_links = new["links"][len(old["links"]):]
             for t in extra:
-                require(t["id"].startswith("math.sh54-1b-") and
-                        t["subject"] == "数学" and t["grade"] == 1, t["id"])
+                require(t["id"].startswith("math.sh54-1b-" if batch == 381 else "math.sh54-2a-") and
+                        t["subject"] == "数学" and t["grade"] == (1 if batch == 381 else 2), t["id"])
                 new_ids.add(t["id"])
                 old["topics"].append(dict(t, editions=[]))
             old["links"].extend(added_links)
@@ -88,9 +89,10 @@ def check(head, batch=381):
             counts[subject] += 1
         old["questions"].extend(additions)
         require(old == new, f"Changes outside the registered additions in {name}")
-    if batch == 381:
-        require(counts == {"数学": 42, "英语": 29, "生物": 23, "道德与法治": 24}, counts)
-        require(len(new_ids) == 11 and new_ids <= seen and len(added_links) == 25, "Topic count")
+    if batch in (381, 382):
+        expected = {"数学": 42, "英语": 29, "生物": 23, "道德与法治": 24} if batch == 381 else {"数学": 42, "英语": 31, "物理": 35, "地理": 33}
+        require(counts == expected, counts)
+        require(len(new_ids) == (11 if batch == 381 else 17) and new_ids <= seen and len(added_links) == (25 if batch == 381 else 34), "Topic count")
         for edge in added_links:
             require(edge["reason"].strip() and
                     {edge["prerequisite"], edge["unlocks"]} & new_ids, edge)
@@ -101,13 +103,13 @@ def check(head, batch=381):
     else:
         require(counts == {"数学": 28, "英语": 21, "地理": 18, "物理": 18}, counts)
     graph = analyze(topics, edges)
-    require(graph["missing"] == 0 and graph["core"] == 25738 + len(new_ids), graph)
+    require(graph["missing"] == 0 and graph["core"] == (25749 if batch == 382 else 25738) + len(new_ids), graph)
     return dict(tree=head, new_topics=len(new_ids), new_links=len(added_links), activities=counts, new_questions=len(seen)*2, graph=graph)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--head", default="HEAD")
-    parser.add_argument("--batch", type=int, choices=(380, 381), default=381)
+    parser.add_argument("--batch", type=int, choices=(380, 381, 382), default=382)
     args = parser.parse_args()
     print(json.dumps(check(args.head, args.batch), ensure_ascii=False, indent=2))

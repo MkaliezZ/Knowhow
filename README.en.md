@@ -4,6 +4,14 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R382 Shopping budgets and pressure estimates
+
+[Find 141 pairs by printed page](content/textbooks/five-four-r382.md) in mathematics (grade 2), English (grade 5), physics (grade 8) and geography (grade 7). Each page has a basic question and a transfer question. All four books have partial coverage.
+
+The 17 new grade 2 math topics each have one link within math and one to another subject. Students can use successive subtraction to check a shopping list, then decide in civics whether a special offer leaves enough for essentials. [17 worked exercises in Chinese](content/textbooks/cross-subject-practice-r382.md) · [Paths and verification](handoff/windows/R382.md)
+
+This preview includes 41,839 topics and developmental goals, 180,835 diagnostic questions and 71,281 links, including 23,616 across subjects. Practice matches 327 of 989 resource identifiers in the saved core catalog by subject. Identifiers do not measure full-book coverage.
+
 ## R381 reading clocks and practice in four subjects
 
 [Find 118 pairs by printed page](content/textbooks/five-four-r381.md) in mathematics (grade 1), English (grade 4), biology and civics (grade 7). Each pair consists of a basic question and a transfer question. Coverage is partial in all four books.
@@ -54,7 +62,7 @@ In the saved nine-subject directory, 315 of 989 resource IDs match at least one 
 
 This branch collects the R348–R379 textbook and graph changes. It contains 41,811 knowledge points and developmental goals, 180,147 diagnostic questions and 71,222 links, including 23,588 across subjects. R369 adds 433 practice entries for English, physics, biology and civic education.
 
-The snapshot has passed offline catalog and graph checks. [Browse 88 guides and validation notes](handoff/windows/R369.md) or [open the verified R354 release](https://github.com/MkaliezZ/Knowhow/tree/3a0a8cd7c4f8c609987ec2e013984c0ffe8f507f).
+The snapshot has passed offline catalog and graph checks. [Browse 88 guides and validation notes](handoff/windows/R369.md) or [open the verified R355 release](https://github.com/MkaliezZ/Knowhow/tree/1e179cdf2597159b1e214df0664f735c3c4de1d6).
 
 ## R347 baseline and update history
 
