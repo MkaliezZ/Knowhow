@@ -4657,6 +4657,17 @@ fn check_english_page_practice(
                 ),
             ],
         ),
+        asset if asset == SHANGHAI_GRADE9_LOWER_2013.asset => (
+            "she54-nine-lower-distinct",
+            &[
+                ("Unit 1 Great explorations", &[2, 4, 5, 9, 12, 15]),
+                ("Unit 2 Culture shock", &[18, 20, 21, 25, 32]),
+                ("Unit 3 The environment", &[34, 36, 37, 40, 41, 44, 47]),
+                ("Unit 4 Natural disasters", &[50, 52, 53, 56, 64]),
+                ("Unit 5 Sport", &[66, 68, 69, 73, 79]),
+                ("Unit 6 Caring for your health", &[82, 84, 85, 89, 96]),
+            ],
+        ),
         _ => return Ok(0),
     };
     let mut pending = BTreeMap::new();
@@ -4701,10 +4712,16 @@ fn check_english_page_practice(
                     && entry.band.as_deref() == Some(volume.band)
                     && entry.grade_range.is_none()
                     && entry.reader.as_deref() == Some(book.reader.as_str())
-                    && entry
-                        .reference
-                        .as_deref()
-                        .is_some_and(|url| matches_reference(page, url))
+                    && entry.reference.as_deref().is_some_and(|url| {
+                        matches_reference(page, url)
+                            || (volume.asset == SHANGHAI_GRADE9_LOWER_2013.asset
+                                && volume.asset.split_once(".t/").is_some_and(|(id, _)| {
+                                    let file_page = page + volume.image_offset;
+                                    url == format!(
+                                        "https://jks-ai.bdfz.net/pdf/{id}#page={file_page}"
+                                    )
+                                }))
+                    })
                     && entry
                         .chapter
                         .as_deref()
