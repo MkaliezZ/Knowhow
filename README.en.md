@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · English
 
+## R538 · Review index for nine subjects
+
+Pair the R538 graph with the R537 practice archive. Filter the 328 entries in `support-index.csv` by subject and grade, then open the listed file for reading prompts or English observation tasks. Each starting topic and its two destinations have basic and transfer exercises, drawing on 1,522 distinct questions. Check destination grades in `topics.csv` before assigning work. Lookup paths do not establish direct curriculum alignment.
+
 ## R537 · Senior mathematics and civics reading
 
 Use both R537 archives together. Six new original questions cover set notation, number systems and bisection error bounds alongside the original exercises. For 126 civics topics, `civics/reading.csv` pairs teacher prompts and assessment criteria with same-page exercises and routes within and across subjects. Of 25,822 recorded topics, 25,494 have direct curriculum links. The remaining 328 comprise 246 guided readings and 82 preparatory English activities.
