@@ -9475,7 +9475,17 @@
         "math.integer-axis",
         "math.number-line-orientation-origin-unit-scale",
         "math.rational-integers-fractions-and-zero",
-        "math.signed-tolerance-around-target-and-accepted-range"
+        "math.signed-tolerance-around-target-and-accepted-range",
+        "math.distinguish-a-signed-level-from-a-change-in-level",
+        "math.order-negative-decimals-by-aligning-place-values",
+        "math.bnu-seven-upper-levels",
+        "math.bnu-seven-upper-sign",
+        "math.bnu-seven-upper-rate",
+        "math.bnu-seven-upper-records",
+        "math.bnu-seven-upper-boundaryzero",
+        "math.bnu-seven-upper-compare",
+        "math.bnu-seven-upper-sequence",
+        "math.bnu-seven-upper-rings"
       ],
       "questions": [
         "math.signed-tolerance-around-target-and-accepted-range.q1",
@@ -9494,7 +9504,27 @@
         "math.number-line-orientation-origin-unit-scale.q2",
         "math.number-line-orientation-origin-unit-scale.q4",
         "math.rational-integers-fractions-and-zero.q2",
-        "math.rational-integers-fractions-and-zero.q4"
+        "math.rational-integers-fractions-and-zero.q4",
+        "math.distinguish-a-signed-level-from-a-change-in-level.pep-seven-upper-chapter-review-p1-basic",
+        "math.distinguish-a-signed-level-from-a-change-in-level.pep-seven-upper-chapter-review-p1-transfer",
+        "math.order-negative-decimals-by-aligning-place-values.pep-seven-upper-chapter-review-p16-basic",
+        "math.order-negative-decimals-by-aligning-place-values.pep-seven-upper-chapter-review-p16-transfer",
+        "math.bnu-seven-upper-levels.r350-p22-basic",
+        "math.bnu-seven-upper-levels.r350-p22-transfer",
+        "math.bnu-seven-upper-sign.r350-p23-basic",
+        "math.bnu-seven-upper-sign.r350-p23-transfer",
+        "math.bnu-seven-upper-rate.r350-p24-basic",
+        "math.bnu-seven-upper-rate.r350-p24-transfer",
+        "math.bnu-seven-upper-records.r350-p26-basic",
+        "math.bnu-seven-upper-records.r350-p26-transfer",
+        "math.bnu-seven-upper-boundaryzero.r350-p28-basic",
+        "math.bnu-seven-upper-boundaryzero.r350-p28-transfer",
+        "math.bnu-seven-upper-compare.r350-p30-basic",
+        "math.bnu-seven-upper-compare.r350-p30-transfer",
+        "math.bnu-seven-upper-sequence.r350-p32-basic",
+        "math.bnu-seven-upper-sequence.r350-p32-transfer",
+        "math.bnu-seven-upper-rings.r350-p71-basic",
+        "math.bnu-seven-upper-rings.r350-p71-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9506,7 +9536,11 @@
       "outcome": "用关于原点的对称及到原点的距离解释和求出相反数与绝对值。",
       "topics": [
         "math.opposite-number-symmetry-and-nested-sign",
-        "math.absolute-value-distance-origin-and-two-possible-points"
+        "math.absolute-value-distance-origin-and-two-possible-points",
+        "math.compute-the-distance-between-two-rational-coordinates-as-an-absolute-difference",
+        "math.bnu-seven-upper-opposite",
+        "math.bnu-seven-upper-die",
+        "math.bnu-seven-upper-separation"
       ],
       "questions": [
         "math.opposite-number-symmetry-and-nested-sign.q1",
@@ -9514,7 +9548,15 @@
         "math.absolute-value-distance-origin-and-two-possible-points.q1",
         "math.absolute-value-distance-origin-and-two-possible-points.q3",
         "math.opposite-number-symmetry-and-nested-sign.q2",
-        "math.opposite-number-symmetry-and-nested-sign.q4"
+        "math.opposite-number-symmetry-and-nested-sign.q4",
+        "math.compute-the-distance-between-two-rational-coordinates-as-an-absolute-difference.pep-g7u-p33-basic",
+        "math.compute-the-distance-between-two-rational-coordinates-as-an-absolute-difference.pep-g7u-p33-transfer",
+        "math.bnu-seven-upper-opposite.r350-p27-basic",
+        "math.bnu-seven-upper-opposite.r350-p27-transfer",
+        "math.bnu-seven-upper-die.r350-p33-basic",
+        "math.bnu-seven-upper-die.r350-p33-transfer",
+        "math.bnu-seven-upper-separation.r350-p48-basic",
+        "math.bnu-seven-upper-separation.r350-p48-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -9527,7 +9569,16 @@
         "math.positive-integer-power-repeated-factor-vs-count",
         "math.exponent-base-parentheses",
         "math.construct-a-common-multiplicative-step-for-equal-temperament",
-        "math.test-closure-of-stacked-pure-fifths-against-octaves"
+        "math.test-closure-of-stacked-pure-fifths-against-octaves",
+        "math.distinguish-a-square-of-a-sum-from-an-added-square",
+        "math.track-area-after-successive-paper-halvings",
+        "math.repeated-fold-layer-budget",
+        "math.folded-wedge-interior-hole",
+        "math.bnu-seven-upper-powers",
+        "math.bnu-seven-upper-brackets",
+        "math.bnu-seven-upper-powersign",
+        "math.bnu-seven-upper-half",
+        "math.bnu-seven-upper-cord"
       ],
       "questions": [
         "math.positive-integer-power-repeated-factor-vs-count.q1",
@@ -9540,7 +9591,25 @@
         "math.exponent-base-parentheses.q4",
         "math.construct-a-common-multiplicative-step-for-equal-temperament.q2",
         "math.construct-a-common-multiplicative-step-for-equal-temperament.q4",
-        "math.test-closure-of-stacked-pure-fifths-against-octaves.q4"
+        "math.test-closure-of-stacked-pure-fifths-against-octaves.q4",
+        "math.distinguish-a-square-of-a-sum-from-an-added-square.pep-seven-upper-chapter-review-p86-basic",
+        "math.distinguish-a-square-of-a-sum-from-an-added-square.pep-seven-upper-chapter-review-p86-transfer",
+        "math.track-area-after-successive-paper-halvings.pep-seven-lower-chapter-review-p59-basic",
+        "math.track-area-after-successive-paper-halvings.pep-seven-lower-chapter-review-p59-transfer",
+        "math.repeated-fold-layer-budget.bnu-seven-lower-chapter-review-p11-basic",
+        "math.repeated-fold-layer-budget.bnu-seven-lower-chapter-review-p11-transfer",
+        "math.folded-wedge-interior-hole.bnu-seven-lower-chapter-review-p142-basic",
+        "math.folded-wedge-interior-hole.bnu-seven-lower-chapter-review-p142-transfer",
+        "math.bnu-seven-upper-powers.r350-p58-basic",
+        "math.bnu-seven-upper-powers.r350-p58-transfer",
+        "math.bnu-seven-upper-brackets.r350-p59-basic",
+        "math.bnu-seven-upper-brackets.r350-p59-transfer",
+        "math.bnu-seven-upper-powersign.r350-p62-basic",
+        "math.bnu-seven-upper-powersign.r350-p62-transfer",
+        "math.bnu-seven-upper-half.r350-p63-basic",
+        "math.bnu-seven-upper-half.r350-p63-transfer",
+        "math.bnu-seven-upper-cord.r350-p69-basic",
+        "math.bnu-seven-upper-cord.r350-p69-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -9556,7 +9625,34 @@
         "math.signed-product-magnitude-and-negative-factor-parity",
         "math.signed-quotient-inverse-and-zero-divisor-limit",
         "math.signed-subtraction-add-opposite-of-subtrahend",
-        "math.sh54-6a-distinct-reciprocals"
+        "math.sh54-6a-distinct-reciprocals",
+        "math.compare-a-signed-number-with-a-positive-multiple-on-either-side-of-one",
+        "math.keep-the-sign-when-exchanging-rational-addends",
+        "math.pair-complementary-rational-addends-before-summing",
+        "math.restore-a-signed-sum-from-a-compact-expression",
+        "math.extend-a-product-table-past-zero-by-fixed-differences",
+        "math.predict-sign-after-removing-a-factor-or-inserting-zero",
+        "math.locate-zero-before-shortening-a-product-chain",
+        "math.identify-the-exception-in-rational-arithmetic-closure",
+        "math.bnu-seven-upper-match",
+        "math.bnu-seven-upper-walk",
+        "math.bnu-seven-upper-groups",
+        "math.bnu-seven-upper-inverse",
+        "math.bnu-seven-upper-reorder",
+        "math.bnu-seven-upper-ledger",
+        "math.bnu-seven-upper-cards",
+        "math.bnu-seven-upper-tiles",
+        "math.bnu-seven-upper-product",
+        "math.bnu-seven-upper-parity",
+        "math.bnu-seven-upper-split",
+        "math.bnu-seven-upper-divide",
+        "math.bnu-seven-upper-reciprocal",
+        "math.bnu-seven-upper-maps",
+        "math.bnu-seven-upper-table",
+        "math.bnu-seven-upper-priority",
+        "math.bnu-seven-upper-game",
+        "math.bnu-seven-upper-calculator",
+        "math.bnu-seven-upper-estimate"
       ],
       "questions": [
         "math.signed-subtraction-add-opposite-of-subtrahend.q1",
@@ -9585,7 +9681,61 @@
         "math.signed-subtraction-add-opposite-of-subtrahend.q2",
         "math.signed-subtraction-add-opposite-of-subtrahend.q4",
         "math.sh54-6a-distinct-reciprocals.r388-ma-p37-basic",
-        "math.sh54-6a-distinct-reciprocals.r388-ma-p37-transfer"
+        "math.sh54-6a-distinct-reciprocals.r388-ma-p37-transfer",
+        "math.compare-a-signed-number-with-a-positive-multiple-on-either-side-of-one.pep-g7u-p49-basic",
+        "math.compare-a-signed-number-with-a-positive-multiple-on-either-side-of-one.pep-g7u-p49-transfer",
+        "math.keep-the-sign-when-exchanging-rational-addends.pep-seven-upper-chapter-review-p28-basic",
+        "math.keep-the-sign-when-exchanging-rational-addends.pep-seven-upper-chapter-review-p28-transfer",
+        "math.pair-complementary-rational-addends-before-summing.pep-seven-upper-chapter-review-p29-basic",
+        "math.pair-complementary-rational-addends-before-summing.pep-seven-upper-chapter-review-p29-transfer",
+        "math.restore-a-signed-sum-from-a-compact-expression.pep-seven-upper-chapter-review-p34-basic",
+        "math.restore-a-signed-sum-from-a-compact-expression.pep-seven-upper-chapter-review-p34-transfer",
+        "math.extend-a-product-table-past-zero-by-fixed-differences.pep-seven-upper-chapter-review-p38-basic",
+        "math.extend-a-product-table-past-zero-by-fixed-differences.pep-seven-upper-chapter-review-p38-transfer",
+        "math.predict-sign-after-removing-a-factor-or-inserting-zero.pep-seven-upper-chapter-review-p42-basic",
+        "math.predict-sign-after-removing-a-factor-or-inserting-zero.pep-seven-upper-chapter-review-p42-transfer",
+        "math.locate-zero-before-shortening-a-product-chain.pep-seven-upper-chapter-review-p48-basic",
+        "math.locate-zero-before-shortening-a-product-chain.pep-seven-upper-chapter-review-p48-transfer",
+        "math.identify-the-exception-in-rational-arithmetic-closure.pep-seven-upper-chapter-review-p59-basic",
+        "math.identify-the-exception-in-rational-arithmetic-closure.pep-seven-upper-chapter-review-p59-transfer",
+        "math.bnu-seven-upper-match.r350-p35-basic",
+        "math.bnu-seven-upper-match.r350-p35-transfer",
+        "math.bnu-seven-upper-walk.r350-p36-basic",
+        "math.bnu-seven-upper-walk.r350-p36-transfer",
+        "math.bnu-seven-upper-groups.r350-p37-basic",
+        "math.bnu-seven-upper-groups.r350-p37-transfer",
+        "math.bnu-seven-upper-inverse.r350-p39-basic",
+        "math.bnu-seven-upper-inverse.r350-p39-transfer",
+        "math.bnu-seven-upper-reorder.r350-p40-basic",
+        "math.bnu-seven-upper-reorder.r350-p40-transfer",
+        "math.bnu-seven-upper-ledger.r350-p41-basic",
+        "math.bnu-seven-upper-ledger.r350-p41-transfer",
+        "math.bnu-seven-upper-cards.r350-p42-basic",
+        "math.bnu-seven-upper-cards.r350-p42-transfer",
+        "math.bnu-seven-upper-tiles.r350-p45-basic",
+        "math.bnu-seven-upper-tiles.r350-p45-transfer",
+        "math.bnu-seven-upper-product.r350-p50-basic",
+        "math.bnu-seven-upper-product.r350-p50-transfer",
+        "math.bnu-seven-upper-parity.r350-p51-basic",
+        "math.bnu-seven-upper-parity.r350-p51-transfer",
+        "math.bnu-seven-upper-split.r350-p52-basic",
+        "math.bnu-seven-upper-split.r350-p52-transfer",
+        "math.bnu-seven-upper-divide.r350-p53-basic",
+        "math.bnu-seven-upper-divide.r350-p53-transfer",
+        "math.bnu-seven-upper-reciprocal.r350-p54-basic",
+        "math.bnu-seven-upper-reciprocal.r350-p54-transfer",
+        "math.bnu-seven-upper-maps.r350-p55-basic",
+        "math.bnu-seven-upper-maps.r350-p55-transfer",
+        "math.bnu-seven-upper-table.r350-p57-basic",
+        "math.bnu-seven-upper-table.r350-p57-transfer",
+        "math.bnu-seven-upper-priority.r350-p64-basic",
+        "math.bnu-seven-upper-priority.r350-p64-transfer",
+        "math.bnu-seven-upper-game.r350-p65-basic",
+        "math.bnu-seven-upper-game.r350-p65-transfer",
+        "math.bnu-seven-upper-calculator.r350-p66-basic",
+        "math.bnu-seven-upper-calculator.r350-p66-transfer",
+        "math.bnu-seven-upper-estimate.r350-p68-basic",
+        "math.bnu-seven-upper-estimate.r350-p68-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9598,7 +9748,25 @@
       "topics": [
         "math.derive-an-unknown-starting-value-by-working-back-from-a-signed-final-value",
         "math.signed-addition-net",
-        "math.signed-tolerance-around-target-and-accepted-range"
+        "math.signed-tolerance-around-target-and-accepted-range",
+        "math.compare-frost-readings-by-distance-from-zero",
+        "math.interpret-a-negative-result-within-a-model",
+        "math.distinguish-a-sequence-of-changes-from-its-final-value",
+        "math.total-mass-from-signed-deviations-and-a-reference-load",
+        "math.compute-height-gap-when-one-level-is-below-the-datum",
+        "math.compare-daily-ranges-without-mixing-observation-dates",
+        "math.separate-cash-outflow-from-net-balance-in-a-signed-ledger",
+        "math.bnu-seven-upper-inventory",
+        "math.bnu-seven-upper-scores",
+        "math.bnu-seven-upper-cold",
+        "math.bnu-seven-upper-levelgraph",
+        "math.bnu-seven-upper-recover",
+        "math.bnu-seven-upper-depth",
+        "math.bnu-seven-upper-clocks",
+        "math.bnu-seven-upper-ratechange",
+        "math.bnu-seven-upper-reference",
+        "math.bnu-seven-upper-net",
+        "math.bnu-seven-upper-timezone"
       ],
       "questions": [
         "math.derive-an-unknown-starting-value-by-working-back-from-a-signed-final-value.q1",
@@ -9614,7 +9782,43 @@
         "math.signed-addition-net.pep7u-p006-basic",
         "math.signed-addition-net.pep7u-p006-transfer",
         "math.signed-addition-net.q4",
-        "math.signed-addition-net.q7"
+        "math.signed-addition-net.q7",
+        "math.compare-frost-readings-by-distance-from-zero.pep-seven-upper-chapter-review-p14-basic",
+        "math.compare-frost-readings-by-distance-from-zero.pep-seven-upper-chapter-review-p14-transfer",
+        "math.interpret-a-negative-result-within-a-model.pep-seven-upper-chapter-review-p19-basic",
+        "math.interpret-a-negative-result-within-a-model.pep-seven-upper-chapter-review-p19-transfer",
+        "math.distinguish-a-sequence-of-changes-from-its-final-value.pep-seven-upper-chapter-review-p24-basic",
+        "math.distinguish-a-sequence-of-changes-from-its-final-value.pep-seven-upper-chapter-review-p24-transfer",
+        "math.total-mass-from-signed-deviations-and-a-reference-load.pep-seven-upper-chapter-review-p30-basic",
+        "math.total-mass-from-signed-deviations-and-a-reference-load.pep-seven-upper-chapter-review-p30-transfer",
+        "math.compute-height-gap-when-one-level-is-below-the-datum.pep-seven-upper-chapter-review-p35-basic",
+        "math.compute-height-gap-when-one-level-is-below-the-datum.pep-seven-upper-chapter-review-p35-transfer",
+        "math.compare-daily-ranges-without-mixing-observation-dates.pep-seven-upper-chapter-review-p36-basic",
+        "math.compare-daily-ranges-without-mixing-observation-dates.pep-seven-upper-chapter-review-p36-transfer",
+        "math.separate-cash-outflow-from-net-balance-in-a-signed-ledger.pep-seven-upper-chapter-review-p58-basic",
+        "math.separate-cash-outflow-from-net-balance-in-a-signed-ledger.pep-seven-upper-chapter-review-p58-transfer",
+        "math.bnu-seven-upper-inventory.r350-p31-basic",
+        "math.bnu-seven-upper-inventory.r350-p31-transfer",
+        "math.bnu-seven-upper-scores.r350-p34-basic",
+        "math.bnu-seven-upper-scores.r350-p34-transfer",
+        "math.bnu-seven-upper-cold.r350-p38-basic",
+        "math.bnu-seven-upper-cold.r350-p38-transfer",
+        "math.bnu-seven-upper-levelgraph.r350-p43-basic",
+        "math.bnu-seven-upper-levelgraph.r350-p43-transfer",
+        "math.bnu-seven-upper-recover.r350-p44-basic",
+        "math.bnu-seven-upper-recover.r350-p44-transfer",
+        "math.bnu-seven-upper-depth.r350-p46-basic",
+        "math.bnu-seven-upper-depth.r350-p46-transfer",
+        "math.bnu-seven-upper-clocks.r350-p47-basic",
+        "math.bnu-seven-upper-clocks.r350-p47-transfer",
+        "math.bnu-seven-upper-ratechange.r350-p49-basic",
+        "math.bnu-seven-upper-ratechange.r350-p49-transfer",
+        "math.bnu-seven-upper-reference.r350-p70-basic",
+        "math.bnu-seven-upper-reference.r350-p70-transfer",
+        "math.bnu-seven-upper-net.r350-p74-basic",
+        "math.bnu-seven-upper-net.r350-p74-transfer",
+        "math.bnu-seven-upper-timezone.r350-p75-basic",
+        "math.bnu-seven-upper-timezone.r350-p75-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -9630,7 +9834,8 @@
         "math.rational-irrational-operation-invariance-and-counterexample",
         "math.disprove-a-least-positive-real-with-a-smaller-positive-witness",
         "math.use-unbounded-digit-gaps-to-rule-out-a-repeating-decimal-tail",
-        "math.repeating-decimal-align-period-and-subtract-equation"
+        "math.repeating-decimal-align-period-and-subtract-equation",
+        "math.bnu-seven-upper-classes"
       ],
       "questions": [
         "math.irrational-number-membership.q1",
@@ -9655,7 +9860,9 @@
         "math.sqrt-two-irrational-reduced-fraction-parity.q2",
         "math.sqrt-two-irrational-reduced-fraction-parity.q4",
         "math.repeating-decimal-align-period-and-subtract-equation.q2",
-        "math.repeating-decimal-align-period-and-subtract-equation.q4"
+        "math.repeating-decimal-align-period-and-subtract-equation.q4",
+        "math.bnu-seven-upper-classes.r350-p25-basic",
+        "math.bnu-seven-upper-classes.r350-p25-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9667,7 +9874,9 @@
       "outcome": "在数轴上确定实数的位置，按符号、距离或基准比较含根数的大小。",
       "topics": [
         "math.construct-sqrt-two-with-area-and-compass",
-        "math.order-negative-and-positive-radicals-by-sign"
+        "math.order-negative-and-positive-radicals-by-sign",
+        "math.mark-a-wheel-revolution-as-pi-on-a-number-line",
+        "math.bnu-seven-upper-ticks"
       ],
       "questions": [
         "math.construct-sqrt-two-with-area-and-compass.q1",
@@ -9677,7 +9886,11 @@
         "math.construct-sqrt-two-with-area-and-compass.q2",
         "math.construct-sqrt-two-with-area-and-compass.q4",
         "math.order-negative-and-positive-radicals-by-sign.q4",
-        "math.order-negative-and-positive-radicals-by-sign.q2"
+        "math.order-negative-and-positive-radicals-by-sign.q2",
+        "math.mark-a-wheel-revolution-as-pi-on-a-number-line.pep-seven-lower-chapter-review-p53-basic",
+        "math.mark-a-wheel-revolution-as-pi-on-a-number-line.pep-seven-lower-chapter-review-p53-transfer",
+        "math.bnu-seven-upper-ticks.r350-p29-basic",
+        "math.bnu-seven-upper-ticks.r350-p29-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -9718,7 +9931,9 @@
         "math.locate-concentric-boundaries-that-divide-a-disk-into-equal-areas",
         "math.recover-lengths-from-area-when-dimensions-share-a-ratio-factor",
         "math.use-a-nonnegative-square-to-prove-a-bound-and-equality-case",
-        "math.use-the-zero-sum-of-nonnegative-radicals-and-squares"
+        "math.use-the-zero-sum-of-nonnegative-radicals-and-squares",
+        "math.test-a-rectangle-cut-against-a-square-side",
+        "math.restore-shifted-unknown-after-taking-both-roots"
       ],
       "questions": [
         "math.principal-square-root.q1",
@@ -9761,7 +9976,11 @@
         "math.recover-lengths-from-area-when-dimensions-share-a-ratio-factor.q4",
         "math.use-a-nonnegative-square-to-prove-a-bound-and-equality-case.q2",
         "math.use-the-zero-sum-of-nonnegative-radicals-and-squares.q2",
-        "math.use-the-zero-sum-of-nonnegative-radicals-and-squares.q4"
+        "math.use-the-zero-sum-of-nonnegative-radicals-and-squares.q4",
+        "math.test-a-rectangle-cut-against-a-square-side.pep-seven-lower-chapter-review-p45-basic",
+        "math.test-a-rectangle-cut-against-a-square-side.pep-seven-lower-chapter-review-p45-transfer",
+        "math.restore-shifted-unknown-after-taking-both-roots.pep-seven-lower-chapter-review-p47-basic",
+        "math.restore-shifted-unknown-after-taking-both-roots.pep-seven-lower-chapter-review-p47-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9824,7 +10043,9 @@
         "math.root-calculator-input-and-round-at-end",
         "math.scientific-notation-approximation-precision-place",
         "math.round-the-final-value-of-a-radical-expression-after-exact-evaluation",
-        "math.report-certified-decimal-precision-from-an-interval-for-pi"
+        "math.report-certified-decimal-precision-from-an-interval-for-pi",
+        "math.bnu-seven-upper-mountain",
+        "math.bnu-seven-upper-rounding"
       ],
       "questions": [
         "math.root-calculator-input-and-round-at-end.q1",
@@ -9837,7 +10058,11 @@
         "math.round-the-final-value-of-a-radical-expression-after-exact-evaluation.q2",
         "math.round-the-final-value-of-a-radical-expression-after-exact-evaluation.q3",
         "math.round-the-final-value-of-a-radical-expression-after-exact-evaluation.q4",
-        "math.report-certified-decimal-precision-from-an-interval-for-pi.q4"
+        "math.report-certified-decimal-precision-from-an-interval-for-pi.q4",
+        "math.bnu-seven-upper-mountain.r350-p56-basic",
+        "math.bnu-seven-upper-mountain.r350-p56-transfer",
+        "math.bnu-seven-upper-rounding.r350-p67-basic",
+        "math.bnu-seven-upper-rounding.r350-p67-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9970,7 +10195,8 @@
         "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
         "math.form-quotient-from-a-variable-count-or-rate-with-units",
         "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors",
-        "math.verbal-to-algebra-comparison-order-and-grouping"
+        "math.verbal-to-algebra-comparison-order-and-grouping",
+        "math.express-a-wrapping-letter-shift-with-a-piecewise-rule"
       ],
       "questions": [
         "math.verbal-to-algebra-comparison-order-and-grouping.q1",
@@ -9984,7 +10210,9 @@
         "math.interpret-one-literal-product-in-two-models-by-the-meaning-of-its-factors.pep7u-p070-transfer",
         "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities.pep8u-application-p145-basic",
         "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities.pep8u-application-p145-transfer",
-        "math.verbal-to-algebra-comparison-order-and-grouping.q4"
+        "math.verbal-to-algebra-comparison-order-and-grouping.q4",
+        "math.express-a-wrapping-letter-shift-with-a-piecewise-rule.pep-seven-upper-chapter-review-p84-basic",
+        "math.express-a-wrapping-letter-shift-with-a-piecewise-rule.pep-seven-upper-chapter-review-p84-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10014,7 +10242,35 @@
         "math.identify-when-shortest-distance-is-not-least-travel-time",
         "math.derive-a-regular-octagon-by-equating-cut-edges-with-remaining-square-edges",
         "math.derive-diagonal-pixel-density-using-a-fixed-resolution-and-a-length-unit",
-        "math.translate-an-increasing-row-stack-into-a-triangular-total-model"
+        "math.translate-an-increasing-row-stack-into-a-triangular-total-model",
+        "math.count-sticks-in-a-triangle-chain-by-tracking-the-first-piece-and-shared-edges",
+        "math.represent-a-running-total-with-an-initial-visitor-count",
+        "math.count-round-robin-games-by-removing-double-counts",
+        "math.form-a-share-expression-after-setting-aside-a-remainder",
+        "math.assemble-a-floor-area-polynomial-from-nonoverlapping-rooms",
+        "math.recover-swapped-digits-from-a-difference",
+        "math.solve-sum-of-three-consecutive-signed-powers",
+        "math.trim-two-strips-from-square",
+        "math.wall-area-adjust-openings",
+        "math.annulus-by-shrinking-radius",
+        "math.three-digit-weighted-sum-bound",
+        "math.bnu-seven-upper-row",
+        "math.bnu-seven-upper-surround",
+        "math.bnu-seven-upper-panels",
+        "math.bnu-seven-upper-trim",
+        "math.bnu-seven-upper-increase",
+        "math.bnu-seven-upper-double",
+        "math.bnu-seven-upper-pattern",
+        "math.bnu-seven-upper-yard",
+        "math.bnu-seven-upper-calendar",
+        "math.bnu-seven-upper-growth",
+        "math.bnu-seven-upper-thirds",
+        "math.bnu-seven-upper-tables",
+        "math.bnu-seven-upper-steps",
+        "math.bnu-seven-upper-replace",
+        "math.bnu-seven-upper-rules",
+        "math.bnu-seven-upper-bars",
+        "math.bnu-seven-upper-seating"
       ],
       "questions": [
         "math.verbal-to-algebra-comparison-order-and-grouping.q1",
@@ -10052,7 +10308,63 @@
         "math.derive-a-regular-octagon-by-equating-cut-edges-with-remaining-square-edges.q4",
         "math.derive-diagonal-pixel-density-using-a-fixed-resolution-and-a-length-unit.q2",
         "math.derive-diagonal-pixel-density-using-a-fixed-resolution-and-a-length-unit.q4",
-        "math.translate-an-increasing-row-stack-into-a-triangular-total-model.q4"
+        "math.translate-an-increasing-row-stack-into-a-triangular-total-model.q4",
+        "math.count-sticks-in-a-triangle-chain-by-tracking-the-first-piece-and-shared-edges.pep-g7u-p83-basic",
+        "math.count-sticks-in-a-triangle-chain-by-tracking-the-first-piece-and-shared-edges.pep-g7u-p83-transfer",
+        "math.represent-a-running-total-with-an-initial-visitor-count.pep-seven-upper-chapter-review-p76-basic",
+        "math.represent-a-running-total-with-an-initial-visitor-count.pep-seven-upper-chapter-review-p76-transfer",
+        "math.count-round-robin-games-by-removing-double-counts.pep-seven-upper-chapter-review-p77-basic",
+        "math.count-round-robin-games-by-removing-double-counts.pep-seven-upper-chapter-review-p77-transfer",
+        "math.form-a-share-expression-after-setting-aside-a-remainder.pep-seven-upper-chapter-review-p87-basic",
+        "math.form-a-share-expression-after-setting-aside-a-remainder.pep-seven-upper-chapter-review-p87-transfer",
+        "math.assemble-a-floor-area-polynomial-from-nonoverlapping-rooms.pep-seven-upper-chapter-review-p94-basic",
+        "math.assemble-a-floor-area-polynomial-from-nonoverlapping-rooms.pep-seven-upper-chapter-review-p94-transfer",
+        "math.recover-swapped-digits-from-a-difference.pep-seven-upper-chapter-review-p119-basic",
+        "math.recover-swapped-digits-from-a-difference.pep-seven-upper-chapter-review-p119-transfer",
+        "math.solve-sum-of-three-consecutive-signed-powers.pep-seven-upper-chapter-review-p121-basic",
+        "math.solve-sum-of-three-consecutive-signed-powers.pep-seven-upper-chapter-review-p121-transfer",
+        "math.trim-two-strips-from-square.bnu-seven-lower-chapter-review-p13-basic",
+        "math.trim-two-strips-from-square.bnu-seven-lower-chapter-review-p13-transfer",
+        "math.wall-area-adjust-openings.bnu-seven-lower-chapter-review-p17-basic",
+        "math.wall-area-adjust-openings.bnu-seven-lower-chapter-review-p17-transfer",
+        "math.annulus-by-shrinking-radius.bnu-seven-lower-chapter-review-p25-basic",
+        "math.annulus-by-shrinking-radius.bnu-seven-lower-chapter-review-p25-transfer",
+        "math.three-digit-weighted-sum-bound.bnu-seven-lower-chapter-review-p115-basic",
+        "math.three-digit-weighted-sum-bound.bnu-seven-lower-chapter-review-p115-transfer",
+        "math.bnu-seven-upper-row.r350-p77-basic",
+        "math.bnu-seven-upper-row.r350-p77-transfer",
+        "math.bnu-seven-upper-surround.r350-p78-basic",
+        "math.bnu-seven-upper-surround.r350-p78-transfer",
+        "math.bnu-seven-upper-panels.r350-p80-basic",
+        "math.bnu-seven-upper-panels.r350-p80-transfer",
+        "math.bnu-seven-upper-trim.r350-p81-basic",
+        "math.bnu-seven-upper-trim.r350-p81-transfer",
+        "math.bnu-seven-upper-increase.r350-p83-basic",
+        "math.bnu-seven-upper-increase.r350-p83-transfer",
+        "math.bnu-seven-upper-double.r350-p84-basic",
+        "math.bnu-seven-upper-double.r350-p84-transfer",
+        "math.bnu-seven-upper-pattern.r350-p86-basic",
+        "math.bnu-seven-upper-pattern.r350-p86-transfer",
+        "math.bnu-seven-upper-yard.r350-p94-basic",
+        "math.bnu-seven-upper-yard.r350-p94-transfer",
+        "math.bnu-seven-upper-calendar.r350-p96-basic",
+        "math.bnu-seven-upper-calendar.r350-p96-transfer",
+        "math.bnu-seven-upper-growth.r350-p97-basic",
+        "math.bnu-seven-upper-growth.r350-p97-transfer",
+        "math.bnu-seven-upper-thirds.r350-p98-basic",
+        "math.bnu-seven-upper-thirds.r350-p98-transfer",
+        "math.bnu-seven-upper-tables.r350-p99-basic",
+        "math.bnu-seven-upper-tables.r350-p99-transfer",
+        "math.bnu-seven-upper-steps.r350-p101-basic",
+        "math.bnu-seven-upper-steps.r350-p101-transfer",
+        "math.bnu-seven-upper-replace.r350-p102-basic",
+        "math.bnu-seven-upper-replace.r350-p102-transfer",
+        "math.bnu-seven-upper-rules.r350-p104-basic",
+        "math.bnu-seven-upper-rules.r350-p104-transfer",
+        "math.bnu-seven-upper-bars.r350-p107-basic",
+        "math.bnu-seven-upper-bars.r350-p107-transfer",
+        "math.bnu-seven-upper-seating.r350-p108-basic",
+        "math.bnu-seven-upper-seating.r350-p108-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10070,7 +10382,11 @@
         "math.translate-polynomial-into-a-cell-formula",
         "math.build-a-derived-ratio-from-two-measured-columns",
         "math.compute-a-mass-over-squared-length-index-after-unit-conversion",
-        "math.prove-calendar-block-product-difference-from-row-and-column-steps"
+        "math.prove-calendar-block-product-difference-from-row-and-column-steps",
+        "math.compose-two-stage-input-rule",
+        "math.bnu-seven-upper-feed",
+        "math.bnu-seven-upper-columns",
+        "math.bnu-seven-upper-price"
       ],
       "questions": [
         "math.evaluate-algebraic-expression-with-signed-input.q1",
@@ -10091,7 +10407,15 @@
         "math.evaluate-expression-by-substituting-known-group.q4",
         "math.build-a-derived-ratio-from-two-measured-columns.q2",
         "math.compute-a-mass-over-squared-length-index-after-unit-conversion.q2",
-        "math.prove-calendar-block-product-difference-from-row-and-column-steps.q2"
+        "math.prove-calendar-block-product-difference-from-row-and-column-steps.q2",
+        "math.compose-two-stage-input-rule.bnu-seven-lower-chapter-review-p148-basic",
+        "math.compose-two-stage-input-rule.bnu-seven-lower-chapter-review-p148-transfer",
+        "math.bnu-seven-upper-feed.r350-p79-basic",
+        "math.bnu-seven-upper-feed.r350-p79-transfer",
+        "math.bnu-seven-upper-columns.r350-p85-basic",
+        "math.bnu-seven-upper-columns.r350-p85-transfer",
+        "math.bnu-seven-upper-price.r350-p109-basic",
+        "math.bnu-seven-upper-price.r350-p109-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10116,7 +10440,11 @@
         "math.apply-product-and-quotient-rules-for-nonzero-bases-with-common-negative-exponent",
         "math.compare-small-scientific-notation-values-with-normalized-significands",
         "math.convert-metric-scale-to-a-single-scientific-notation-unit",
-        "math.compute-measurement-ratios-or-products-in-scientific-notation"
+        "math.compute-measurement-ratios-or-products-in-scientific-notation",
+        "math.recover-internal-zeros-when-expanding-scientific-notation",
+        "math.bnu-seven-upper-scale",
+        "math.bnu-seven-upper-speed",
+        "math.bnu-seven-upper-planet"
       ],
       "questions": [
         "math.combine-integer-power-rules-with-signed-exponent-arithmetic.q1",
@@ -10178,7 +10506,15 @@
         "math.scientific-notation-normalized.pep7u-feature-p169-transfer",
         "math.apply-product-and-quotient-rules-for-nonzero-bases-with-common-negative-exponent.q2",
         "math.combine-integer-power-rules-with-signed-exponent-arithmetic.q2",
-        "math.raise-rational-expressions-to-an-integer-power-with-domain.q2"
+        "math.raise-rational-expressions-to-an-integer-power-with-domain.q2",
+        "math.recover-internal-zeros-when-expanding-scientific-notation.pep-seven-upper-chapter-review-p57-basic",
+        "math.recover-internal-zeros-when-expanding-scientific-notation.pep-seven-upper-chapter-review-p57-transfer",
+        "math.bnu-seven-upper-scale.r350-p60-basic",
+        "math.bnu-seven-upper-scale.r350-p60-transfer",
+        "math.bnu-seven-upper-speed.r350-p61-basic",
+        "math.bnu-seven-upper-speed.r350-p61-transfer",
+        "math.bnu-seven-upper-planet.r350-p72-basic",
+        "math.bnu-seven-upper-planet.r350-p72-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10208,7 +10544,16 @@
         "math.subtract-polynomials-change-all-subtrahend-signs",
         "math.real-operations-exact-cancellation-before-rounding",
         "math.read-yanghui-triangle-coefficients-for-small-binomial-powers",
-        "math.insert-parentheses-with-signed-groups-before-using-product-formula"
+        "math.insert-parentheses-with-signed-groups-before-using-product-formula",
+        "math.stock-change-by-package-size",
+        "math.merge-shopping-lists-before-pricing",
+        "math.cancel-one-term-to-obtain-a-monomial",
+        "math.bnu-seven-upper-terms",
+        "math.bnu-seven-upper-simplify",
+        "math.bnu-seven-upper-minus",
+        "math.bnu-seven-upper-restore",
+        "math.bnu-seven-upper-inner",
+        "math.bnu-seven-upper-degree"
       ],
       "questions": [
         "math.polynomial-membership-variable-in-denominator-or-power.q1",
@@ -10281,7 +10626,25 @@
         "math.divide-monomials-by-coefficient-and-variable-factors.q4",
         "math.read-yanghui-triangle-coefficients-for-small-binomial-powers.q2",
         "math.read-yanghui-triangle-coefficients-for-small-binomial-powers.q4",
-        "math.insert-parentheses-with-signed-groups-before-using-product-formula.q2"
+        "math.insert-parentheses-with-signed-groups-before-using-product-formula.q2",
+        "math.stock-change-by-package-size.pep-seven-upper-chapter-review-p98-basic",
+        "math.stock-change-by-package-size.pep-seven-upper-chapter-review-p98-transfer",
+        "math.merge-shopping-lists-before-pricing.pep-seven-upper-chapter-review-p102-basic",
+        "math.merge-shopping-lists-before-pricing.pep-seven-upper-chapter-review-p102-transfer",
+        "math.cancel-one-term-to-obtain-a-monomial.pep-seven-upper-chapter-review-p108-basic",
+        "math.cancel-one-term-to-obtain-a-monomial.pep-seven-upper-chapter-review-p108-transfer",
+        "math.bnu-seven-upper-terms.r350-p88-basic",
+        "math.bnu-seven-upper-terms.r350-p88-transfer",
+        "math.bnu-seven-upper-simplify.r350-p89-basic",
+        "math.bnu-seven-upper-simplify.r350-p89-transfer",
+        "math.bnu-seven-upper-minus.r350-p90-basic",
+        "math.bnu-seven-upper-minus.r350-p90-transfer",
+        "math.bnu-seven-upper-restore.r350-p92-basic",
+        "math.bnu-seven-upper-restore.r350-p92-transfer",
+        "math.bnu-seven-upper-inner.r350-p93-basic",
+        "math.bnu-seven-upper-inner.r350-p93-transfer",
+        "math.bnu-seven-upper-degree.r350-p105-basic",
+        "math.bnu-seven-upper-degree.r350-p105-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10304,7 +10667,8 @@
         "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides",
         "math.derive-and-use-square-pattern-for-integers-ending-in-five",
         "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths",
-        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation"
+        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation",
+        "math.square-frame-four-tiles"
       ],
       "questions": [
         "math.quadratic-binomial-square-cross.q1",
@@ -10345,7 +10709,9 @@
         "math.derive-and-use-square-pattern-for-integers-ending-in-five.q4",
         "math.derive-difference-of-squares-by-rearranging-nonoverlapping-areas.q2",
         "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths.q2",
-        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation.q2"
+        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation.q2",
+        "math.square-frame-four-tiles.bnu-seven-lower-chapter-review-p31-basic",
+        "math.square-frame-four-tiles.bnu-seven-lower-chapter-review-p31-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10552,7 +10918,17 @@
         "math.prove-the-digit-reversal-sum-is-eleven-times-the-sum-of-the-two-digits",
         "math.use-factorization-to-prove-integer-divisibility-without-enumeration",
         "math.verify-polynomial-identity-with-coefficient-comparison-and-counterexample",
-        "math.factor-a-shared-measurement-unit-to-compare-two-quantities"
+        "math.factor-a-shared-measurement-unit-to-compare-two-quantities",
+        "math.build-binomial-row-by-neighbors",
+        "math.reconstruct-missing-pascal-entry",
+        "math.sort-digits-subtract-iterate",
+        "math.finite-state-cycle-explained",
+        "math.bnu-seven-upper-magic",
+        "math.bnu-seven-upper-swap",
+        "math.bnu-seven-upper-digit",
+        "math.bnu-seven-upper-induction",
+        "math.bnu-seven-upper-odds",
+        "math.bnu-seven-upper-border"
       ],
       "questions": [
         "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q1",
@@ -10576,7 +10952,27 @@
         "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q2",
         "math.verify-polynomial-identity-with-coefficient-comparison-and-counterexample.q4",
         "math.linear-combination-target-without-solving-all-variables.q4",
-        "math.factor-a-shared-measurement-unit-to-compare-two-quantities.q4"
+        "math.factor-a-shared-measurement-unit-to-compare-two-quantities.q4",
+        "math.build-binomial-row-by-neighbors.bnu-seven-lower-chapter-review-p22-basic",
+        "math.build-binomial-row-by-neighbors.bnu-seven-lower-chapter-review-p22-transfer",
+        "math.reconstruct-missing-pascal-entry.bnu-seven-lower-chapter-review-p23-basic",
+        "math.reconstruct-missing-pascal-entry.bnu-seven-lower-chapter-review-p23-transfer",
+        "math.sort-digits-subtract-iterate.bnu-seven-lower-chapter-review-p170-basic",
+        "math.sort-digits-subtract-iterate.bnu-seven-lower-chapter-review-p170-transfer",
+        "math.finite-state-cycle-explained.bnu-seven-lower-chapter-review-p171-basic",
+        "math.finite-state-cycle-explained.bnu-seven-lower-chapter-review-p171-transfer",
+        "math.bnu-seven-upper-magic.r350-p76-basic",
+        "math.bnu-seven-upper-magic.r350-p76-transfer",
+        "math.bnu-seven-upper-swap.r350-p91-basic",
+        "math.bnu-seven-upper-swap.r350-p91-transfer",
+        "math.bnu-seven-upper-digit.r350-p95-basic",
+        "math.bnu-seven-upper-digit.r350-p95-transfer",
+        "math.bnu-seven-upper-induction.r350-p100-basic",
+        "math.bnu-seven-upper-induction.r350-p100-transfer",
+        "math.bnu-seven-upper-odds.r350-p103-basic",
+        "math.bnu-seven-upper-odds.r350-p103-transfer",
+        "math.bnu-seven-upper-border.r350-p106-basic",
+        "math.bnu-seven-upper-border.r350-p106-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10605,7 +11001,34 @@
         "math.system-internal-transfer-preserve-total-and-update-parts",
         "math.system-ratio-between-parts-versus-fraction-of-total",
         "math.system-shared-unit-rates-from-two-batches",
-        "math.inverse-proportion-invariant-product"
+        "math.inverse-proportion-invariant-product",
+        "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed",
+        "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions",
+        "math.subtract-travel-times-before-and-after-a-speed-increase-on-one-route",
+        "math.recover-a-common-threshold-from-opposite-offsets-and-a-ratio",
+        "math.solve-for-base-year-in-multiple-year-total",
+        "math.solve-total-use-across-two-periods",
+        "math.infer-still-water-speed-from-unequal-travel-times",
+        "math.infer-distance-to-a-landmark-from-timetable",
+        "math.recover-use-from-a-tiered-water-bill",
+        "math.solve-balance-arm-with-fixed-span",
+        "math.count-opposite-direction-meetings-on-a-loop",
+        "math.bnu-seven-upper-surplus",
+        "math.bnu-seven-upper-tickets",
+        "math.bnu-seven-upper-length",
+        "math.bnu-seven-upper-volume",
+        "math.bnu-seven-upper-perimeters",
+        "math.bnu-seven-upper-averagebase",
+        "math.bnu-seven-upper-twoextras",
+        "math.bnu-seven-upper-catch",
+        "math.bnu-seven-upper-circuit",
+        "math.bnu-seven-upper-folded",
+        "math.bnu-seven-upper-water",
+        "math.bnu-seven-upper-work",
+        "math.bnu-seven-upper-tag",
+        "math.bnu-seven-upper-recovercost",
+        "math.bnu-seven-upper-teamwork",
+        "math.bnu-seven-upper-grid"
       ],
       "questions": [
         "math.equation-word-model-choose-unknown-and-translate-equality.q1",
@@ -10662,7 +11085,61 @@
         "math.linear-price-plan-break-even-at-equal-total.q2",
         "math.linear-work-total-with-rate-change-and-time-split.q2",
         "math.inverse-proportion-invariant-product.q3",
-        "math.system-internal-transfer-preserve-total-and-update-parts.q2"
+        "math.system-internal-transfer-preserve-total-and-update-parts.q2",
+        "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed.r132-basic",
+        "math.recover-sales-count-after-a-price-change-while-holding-total-revenue-fixed.r132-transfer",
+        "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions.r142-pep7-p105-basic",
+        "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions.r142-pep7-p105-transfer",
+        "math.subtract-travel-times-before-and-after-a-speed-increase-on-one-route.pep-g7u-p72-basic",
+        "math.subtract-travel-times-before-and-after-a-speed-increase-on-one-route.pep-g7u-p72-transfer",
+        "math.recover-a-common-threshold-from-opposite-offsets-and-a-ratio.pep-g7u-p123-basic",
+        "math.recover-a-common-threshold-from-opposite-offsets-and-a-ratio.pep-g7u-p123-transfer",
+        "math.solve-for-base-year-in-multiple-year-total.pep-seven-upper-chapter-review-p120-basic",
+        "math.solve-for-base-year-in-multiple-year-total.pep-seven-upper-chapter-review-p120-transfer",
+        "math.solve-total-use-across-two-periods.pep-seven-upper-chapter-review-p125-basic",
+        "math.solve-total-use-across-two-periods.pep-seven-upper-chapter-review-p125-transfer",
+        "math.infer-still-water-speed-from-unequal-travel-times.pep-seven-upper-chapter-review-p126-basic",
+        "math.infer-still-water-speed-from-unequal-travel-times.pep-seven-upper-chapter-review-p126-transfer",
+        "math.infer-distance-to-a-landmark-from-timetable.pep-seven-upper-chapter-review-p127-basic",
+        "math.infer-distance-to-a-landmark-from-timetable.pep-seven-upper-chapter-review-p127-transfer",
+        "math.recover-use-from-a-tiered-water-bill.pep-seven-upper-chapter-review-p143-basic",
+        "math.recover-use-from-a-tiered-water-bill.pep-seven-upper-chapter-review-p143-transfer",
+        "math.solve-balance-arm-with-fixed-span.pep-seven-upper-chapter-review-p144-basic",
+        "math.solve-balance-arm-with-fixed-span.pep-seven-upper-chapter-review-p144-transfer",
+        "math.count-opposite-direction-meetings-on-a-loop.pep-seven-upper-chapter-review-p148-basic",
+        "math.count-opposite-direction-meetings-on-a-loop.pep-seven-upper-chapter-review-p148-transfer",
+        "math.bnu-seven-upper-surplus.r350-p135-basic",
+        "math.bnu-seven-upper-surplus.r350-p135-transfer",
+        "math.bnu-seven-upper-tickets.r350-p136-basic",
+        "math.bnu-seven-upper-tickets.r350-p136-transfer",
+        "math.bnu-seven-upper-length.r350-p138-basic",
+        "math.bnu-seven-upper-length.r350-p138-transfer",
+        "math.bnu-seven-upper-volume.r350-p147-basic",
+        "math.bnu-seven-upper-volume.r350-p147-transfer",
+        "math.bnu-seven-upper-perimeters.r350-p148-basic",
+        "math.bnu-seven-upper-perimeters.r350-p148-transfer",
+        "math.bnu-seven-upper-averagebase.r350-p149-basic",
+        "math.bnu-seven-upper-averagebase.r350-p149-transfer",
+        "math.bnu-seven-upper-twoextras.r350-p150-basic",
+        "math.bnu-seven-upper-twoextras.r350-p150-transfer",
+        "math.bnu-seven-upper-catch.r350-p151-basic",
+        "math.bnu-seven-upper-catch.r350-p151-transfer",
+        "math.bnu-seven-upper-circuit.r350-p152-basic",
+        "math.bnu-seven-upper-circuit.r350-p152-transfer",
+        "math.bnu-seven-upper-folded.r350-p153-basic",
+        "math.bnu-seven-upper-folded.r350-p153-transfer",
+        "math.bnu-seven-upper-water.r350-p154-basic",
+        "math.bnu-seven-upper-water.r350-p154-transfer",
+        "math.bnu-seven-upper-work.r350-p155-basic",
+        "math.bnu-seven-upper-work.r350-p155-transfer",
+        "math.bnu-seven-upper-tag.r350-p156-basic",
+        "math.bnu-seven-upper-tag.r350-p156-transfer",
+        "math.bnu-seven-upper-recovercost.r350-p157-basic",
+        "math.bnu-seven-upper-recovercost.r350-p157-transfer",
+        "math.bnu-seven-upper-teamwork.r350-p160-basic",
+        "math.bnu-seven-upper-teamwork.r350-p160-transfer",
+        "math.bnu-seven-upper-grid.r350-p161-basic",
+        "math.bnu-seven-upper-grid.r350-p161-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10685,7 +11162,16 @@
         "math.model-unknown-individual-completion-time-from-shared-work-rates",
         "math.move-unknown-terms-both-sides-and-inspect-cancellation",
         "math.recover-baseline-speed-from-equal-duration-with-distance-and-rate-changes",
-        "math.system-common-total-equate-overlapping-groups"
+        "math.system-common-total-equate-overlapping-groups",
+        "math.bnu-seven-upper-root",
+        "math.bnu-seven-upper-balance",
+        "math.bnu-seven-upper-divideboth",
+        "math.bnu-seven-upper-transpose",
+        "math.bnu-seven-upper-collect",
+        "math.bnu-seven-upper-expand",
+        "math.bnu-seven-upper-clear",
+        "math.bnu-seven-upper-numerator",
+        "math.bnu-seven-upper-zero"
       ],
       "questions": [
         "math.linear-balance.q4",
@@ -10744,7 +11230,25 @@
         "math.clear-constant-denominators-multiply-every-equation-term.q2",
         "math.interpret-cleared-rational-equation-as-identity-or-contradiction-on-domain.q4",
         "math.model-price-and-purchase-quantity-with-budget-and-nonzero-unit-price.q2",
-        "math.model-unknown-individual-completion-time-from-shared-work-rates.q2"
+        "math.model-unknown-individual-completion-time-from-shared-work-rates.q2",
+        "math.bnu-seven-upper-root.r350-p137-basic",
+        "math.bnu-seven-upper-root.r350-p137-transfer",
+        "math.bnu-seven-upper-balance.r350-p139-basic",
+        "math.bnu-seven-upper-balance.r350-p139-transfer",
+        "math.bnu-seven-upper-divideboth.r350-p140-basic",
+        "math.bnu-seven-upper-divideboth.r350-p140-transfer",
+        "math.bnu-seven-upper-transpose.r350-p141-basic",
+        "math.bnu-seven-upper-transpose.r350-p141-transfer",
+        "math.bnu-seven-upper-collect.r350-p142-basic",
+        "math.bnu-seven-upper-collect.r350-p142-transfer",
+        "math.bnu-seven-upper-expand.r350-p143-basic",
+        "math.bnu-seven-upper-expand.r350-p143-transfer",
+        "math.bnu-seven-upper-clear.r350-p144-basic",
+        "math.bnu-seven-upper-clear.r350-p144-transfer",
+        "math.bnu-seven-upper-numerator.r350-p145-basic",
+        "math.bnu-seven-upper-numerator.r350-p145-transfer",
+        "math.bnu-seven-upper-zero.r350-p146-basic",
+        "math.bnu-seven-upper-zero.r350-p146-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10771,7 +11275,13 @@
         "math.system-common-total-equate-overlapping-groups",
         "math.rate-pair-from-opposite-and-same-direction-laps",
         "math.system-mix-by-conserving-component-and-total-mass",
-        "math.recover-tiered-unit-prices-from-two-bills-above-one-cutoff"
+        "math.recover-tiered-unit-prices-from-two-bills-above-one-cutoff",
+        "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count",
+        "math.choose-addition-or-subtraction-from-signed-coefficients",
+        "math.scale-whole-equations-to-eliminate-a-variable",
+        "math.trace-elimination-in-two-rows-of-counting-rods",
+        "math.describe-an-elimination-algorithm-with-a-stop-test",
+        "math.equalize-two-position-usage-by-swapping-roles"
       ],
       "questions": [
         "math.system-elimination.q1",
@@ -10821,7 +11331,19 @@
         "math.system-mix-by-conserving-component-and-total-mass.q2",
         "math.system-mix-by-conserving-component-and-total-mass.q3",
         "math.recover-tiered-unit-prices-from-two-bills-above-one-cutoff.basic",
-        "math.recover-tiered-unit-prices-from-two-bills-above-one-cutoff.transfer"
+        "math.recover-tiered-unit-prices-from-two-bills-above-one-cutoff.transfer",
+        "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count.r132-basic",
+        "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count.r132-transfer",
+        "math.choose-addition-or-subtraction-from-signed-coefficients.pep-seven-lower-chapter-review-p95-basic",
+        "math.choose-addition-or-subtraction-from-signed-coefficients.pep-seven-lower-chapter-review-p95-transfer",
+        "math.scale-whole-equations-to-eliminate-a-variable.pep-seven-lower-chapter-review-p97-basic",
+        "math.scale-whole-equations-to-eliminate-a-variable.pep-seven-lower-chapter-review-p97-transfer",
+        "math.trace-elimination-in-two-rows-of-counting-rods.pep-seven-lower-chapter-review-p112-basic",
+        "math.trace-elimination-in-two-rows-of-counting-rods.pep-seven-lower-chapter-review-p112-transfer",
+        "math.describe-an-elimination-algorithm-with-a-stop-test.pep-seven-lower-chapter-review-p113-basic",
+        "math.describe-an-elimination-algorithm-with-a-stop-test.pep-seven-lower-chapter-review-p113-transfer",
+        "math.equalize-two-position-usage-by-swapping-roles.pep-seven-lower-chapter-review-p116-basic",
+        "math.equalize-two-position-usage-by-swapping-roles.pep-seven-lower-chapter-review-p116-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10834,7 +11356,8 @@
       "topics": [
         "math.three-variable-add-subtract-eliminate-same-variable-twice",
         "math.three-variable-substitution-express-and-reconstruct-triple",
-        "math.three-variable-system-build-three-comparable-constraints"
+        "math.three-variable-system-build-three-comparable-constraints",
+        "math.solve-three-pairwise-totals-by-counting-each-twice"
       ],
       "questions": [
         "math.three-variable-add-subtract-eliminate-same-variable-twice.q1",
@@ -10847,7 +11370,9 @@
         "math.three-variable-substitution-express-and-reconstruct-triple.q2",
         "math.three-variable-substitution-express-and-reconstruct-triple.q4",
         "math.three-variable-add-subtract-eliminate-same-variable-twice.q2",
-        "math.three-variable-add-subtract-eliminate-same-variable-twice.q4"
+        "math.three-variable-add-subtract-eliminate-same-variable-twice.q4",
+        "math.solve-three-pairwise-totals-by-counting-each-twice.pep-seven-lower-chapter-review-p109-basic",
+        "math.solve-three-pairwise-totals-by-counting-each-twice.pep-seven-lower-chapter-review-p109-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10998,7 +11523,10 @@
         "math.compare-two-period-percentage-declines-separately-from-average-absolute-drops",
         "math.derive-a-cuboid-surface-equation-from-a-fixed-height-and-base-ratio",
         "math.derive-a-quadratic-model-for-a-uniform-width-border",
-        "math.translate-an-increasing-row-stack-into-a-triangular-total-model"
+        "math.translate-an-increasing-row-stack-into-a-triangular-total-model",
+        "math.match-a-robot-cycle-to-a-complete-output-count",
+        "math.recover-a-positive-measure-from-a-square-law",
+        "math.bnu-seven-upper-checkroot"
       ],
       "questions": [
         "math.equation-solution-feasibility-units-and-discrete-count.q1",
@@ -11039,7 +11567,13 @@
         "math.recover-rectangle-dimensions-from-fixed-perimeter-and-area.q4",
         "math.derive-a-cuboid-surface-equation-from-a-fixed-height-and-base-ratio.q2",
         "math.derive-a-quadratic-model-for-a-uniform-width-border.q2",
-        "math.translate-an-increasing-row-stack-into-a-triangular-total-model.q2"
+        "math.translate-an-increasing-row-stack-into-a-triangular-total-model.q2",
+        "math.match-a-robot-cycle-to-a-complete-output-count.pep-seven-upper-chapter-review-p68-basic",
+        "math.match-a-robot-cycle-to-a-complete-output-count.pep-seven-upper-chapter-review-p68-transfer",
+        "math.recover-a-positive-measure-from-a-square-law.pep-seven-lower-chapter-review-p39-basic",
+        "math.recover-a-positive-measure-from-a-square-law.pep-seven-lower-chapter-review-p39-transfer",
+        "math.bnu-seven-upper-checkroot.r350-p159-basic",
+        "math.bnu-seven-upper-checkroot.r350-p159-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11055,7 +11589,11 @@
         "math.linear-inequality-sign",
         "math.translate-inequality-verbal-ceilings-floors-and-strictly",
         "math.one-variable-linear-inequality-identify-after-simplification",
-        "math.two-sided-inequality-match-bounds-and-endpoint-inclusion"
+        "math.two-sided-inequality-match-bounds-and-endpoint-inclusion",
+        "math.recount-safe-next-rolls-from-a-changing-score-and-bust-threshold",
+        "math.shrink-a-secret-integer-range-after-each-comparison",
+        "math.compare-two-digit-reversals-by-the-sign-of-a-difference",
+        "math.compare-a-number-with-its-double-by-cases"
       ],
       "questions": [
         "math.model-linear-threshold-with-fixed-part-and-unit-change.q1",
@@ -11081,7 +11619,15 @@
         "math.two-sided-inequality-match-bounds-and-endpoint-inclusion.q1",
         "math.two-sided-inequality-match-bounds-and-endpoint-inclusion.q2",
         "math.two-sided-inequality-match-bounds-and-endpoint-inclusion.q3",
-        "math.two-sided-inequality-match-bounds-and-endpoint-inclusion.q4"
+        "math.two-sided-inequality-match-bounds-and-endpoint-inclusion.q4",
+        "math.recount-safe-next-rolls-from-a-changing-score-and-bust-threshold.bnu-seven-lower-chapter-review-p62-basic",
+        "math.recount-safe-next-rolls-from-a-changing-score-and-bust-threshold.bnu-seven-lower-chapter-review-p62-transfer",
+        "math.shrink-a-secret-integer-range-after-each-comparison.pep-seven-upper-chapter-review-p20-basic",
+        "math.shrink-a-secret-integer-range-after-each-comparison.pep-seven-upper-chapter-review-p20-transfer",
+        "math.compare-two-digit-reversals-by-the-sign-of-a-difference.pep-seven-lower-chapter-review-p130-basic",
+        "math.compare-two-digit-reversals-by-the-sign-of-a-difference.pep-seven-lower-chapter-review-p130-transfer",
+        "math.compare-a-number-with-its-double-by-cases.pep-seven-lower-chapter-review-p144-basic",
+        "math.compare-a-number-with-its-double-by-cases.pep-seven-lower-chapter-review-p144-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11151,7 +11697,11 @@
         "math.inequality-integer-endpoint",
         "math.compare-two-affine-plans-over-usage-ranges",
         "math.solve-tiered-inequality-within-each-rule-range",
-        "math.report-certified-decimal-precision-from-an-interval-for-pi"
+        "math.report-certified-decimal-precision-from-an-interval-for-pi",
+        "math.express-a-minimum-reduction-as-an-upper-bound",
+        "math.maximize-higher-priced-prizes-under-a-budget",
+        "math.determine-the-strict-speed-needed-to-finish-first",
+        "math.find-minimum-green-area-with-changing-denominator"
       ],
       "questions": [
         "math.model-linear-threshold-with-fixed-part-and-unit-change.q1",
@@ -11170,7 +11720,15 @@
         "math.inequality-integer-endpoint.q5",
         "math.solve-tiered-inequality-within-each-rule-range.q4",
         "math.solve-tiered-inequality-within-each-rule-range.q2",
-        "math.report-certified-decimal-precision-from-an-interval-for-pi.q2"
+        "math.report-certified-decimal-precision-from-an-interval-for-pi.q2",
+        "math.express-a-minimum-reduction-as-an-upper-bound.pep-seven-lower-chapter-review-p134-basic",
+        "math.express-a-minimum-reduction-as-an-upper-bound.pep-seven-lower-chapter-review-p134-transfer",
+        "math.maximize-higher-priced-prizes-under-a-budget.pep-seven-lower-chapter-review-p136-basic",
+        "math.maximize-higher-priced-prizes-under-a-budget.pep-seven-lower-chapter-review-p136-transfer",
+        "math.determine-the-strict-speed-needed-to-finish-first.pep-seven-lower-chapter-review-p137-basic",
+        "math.determine-the-strict-speed-needed-to-finish-first.pep-seven-lower-chapter-review-p137-transfer",
+        "math.find-minimum-green-area-with-changing-denominator.pep-seven-lower-chapter-review-p142-basic",
+        "math.find-minimum-green-area-with-changing-denominator.pep-seven-lower-chapter-review-p142-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11186,7 +11744,8 @@
         "math.distinguish-a-function-from-a-written-formula-in-history",
         "math.identify-function-input-output-direction",
         "math.translate-a-calculation-process-into-a-function",
-        "math.trace-a-function-defined-by-rational-and-irrational-inputs"
+        "math.trace-a-function-defined-by-rational-and-irrational-inputs",
+        "math.fixed-radius-cone-increment"
       ],
       "questions": [
         "math.choose-a-constant-within-a-function-scenario.q1",
@@ -11207,7 +11766,9 @@
         "math.trace-a-function-defined-by-rational-and-irrational-inputs.pep-eight-lower-p99-basic",
         "math.trace-a-function-defined-by-rational-and-irrational-inputs.pep-eight-lower-p99-transfer",
         "math.choose-a-constant-within-a-function-scenario.q2",
-        "math.identify-function-input-output-direction.q4"
+        "math.identify-function-input-output-direction.q4",
+        "math.fixed-radius-cone-increment.bnu-seven-lower-chapter-review-p155-basic",
+        "math.fixed-radius-cone-increment.bnu-seven-lower-chapter-review-p155-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11387,7 +11948,8 @@
         "math.compare-whole-window-and-active-time-rates-on-a-cumulative-output-graph",
         "math.calibrate-nonuniform-water-height-marks-against-time",
         "math.separate-fit-of-finite-observations-from-proof-of-a-rule",
-        "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate"
+        "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate",
+        "math.pressure-drop-per-equal-height"
       ],
       "questions": [
         "math.derive-constant-increment-by-differencing-affine-values.q1",
@@ -11417,7 +11979,9 @@
         "math.calibrate-nonuniform-water-height-marks-against-time.q4",
         "math.separate-fit-of-finite-observations-from-proof-of-a-rule.q4",
         "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate.q2",
-        "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate.q4"
+        "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate.q4",
+        "math.pressure-drop-per-equal-height.bnu-seven-lower-chapter-review-p168-basic",
+        "math.pressure-drop-per-equal-height.bnu-seven-lower-chapter-review-p168-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12004,7 +12568,20 @@
         "math.trace-geometric-dimension-by-moving-point-line-face",
         "math.prism-pyramid-distinguish-base-and-side-face-incidence",
         "math.prism-edge-count-by-base-correspondence",
-        "math.count-equilateral-loops-in-a-spatial-equal-rod-frame-with-shared-edges"
+        "math.count-equilateral-loops-in-a-spatial-equal-rod-frame-with-shared-edges",
+        "math.compute-swept-segment-area-from-perpendicular-displacement-not-travel-distance",
+        "math.identify-parallel-edges-from-a-cuboid-corner",
+        "math.bnu-seven-upper-outline",
+        "math.bnu-seven-upper-desk",
+        "math.bnu-seven-upper-upright",
+        "math.bnu-seven-upper-joints",
+        "math.bnu-seven-upper-revolve",
+        "math.bnu-seven-upper-frame",
+        "math.bnu-seven-upper-section",
+        "math.bnu-seven-upper-sphere",
+        "math.bnu-seven-upper-boundary",
+        "math.bnu-seven-upper-lines",
+        "math.bnu-seven-upper-ray"
       ],
       "questions": [
         "math.abstract-point-straight-line-plane-from-measured-object.q1",
@@ -12026,7 +12603,33 @@
         "math.trace-geometric-dimension-by-moving-point-line-face.q6",
         "math.count-equilateral-loops-in-a-spatial-equal-rod-frame-with-shared-edges.pep-eight-upper-p19-basic",
         "math.count-equilateral-loops-in-a-spatial-equal-rod-frame-with-shared-edges.pep-eight-upper-p19-transfer",
-        "math.trace-geometric-dimension-by-moving-point-line-face.q5"
+        "math.trace-geometric-dimension-by-moving-point-line-face.q5",
+        "math.compute-swept-segment-area-from-perpendicular-displacement-not-travel-distance.pep7-upper-geometry-basic",
+        "math.compute-swept-segment-area-from-perpendicular-displacement-not-travel-distance.pep7-upper-geometry-transfer",
+        "math.identify-parallel-edges-from-a-cuboid-corner.pep-seven-lower-chapter-review-p21-basic",
+        "math.identify-parallel-edges-from-a-cuboid-corner.pep-seven-lower-chapter-review-p21-transfer",
+        "math.bnu-seven-upper-outline.r350-p1-basic",
+        "math.bnu-seven-upper-outline.r350-p1-transfer",
+        "math.bnu-seven-upper-desk.r350-p2-basic",
+        "math.bnu-seven-upper-desk.r350-p2-transfer",
+        "math.bnu-seven-upper-upright.r350-p3-basic",
+        "math.bnu-seven-upper-upright.r350-p3-transfer",
+        "math.bnu-seven-upper-joints.r350-p4-basic",
+        "math.bnu-seven-upper-joints.r350-p4-transfer",
+        "math.bnu-seven-upper-revolve.r350-p5-basic",
+        "math.bnu-seven-upper-revolve.r350-p5-transfer",
+        "math.bnu-seven-upper-frame.r350-p6-basic",
+        "math.bnu-seven-upper-frame.r350-p6-transfer",
+        "math.bnu-seven-upper-section.r350-p11-basic",
+        "math.bnu-seven-upper-section.r350-p11-transfer",
+        "math.bnu-seven-upper-sphere.r350-p12-basic",
+        "math.bnu-seven-upper-sphere.r350-p12-transfer",
+        "math.bnu-seven-upper-boundary.r350-p19-basic",
+        "math.bnu-seven-upper-boundary.r350-p19-transfer",
+        "math.bnu-seven-upper-lines.r350-p110-basic",
+        "math.bnu-seven-upper-lines.r350-p110-transfer",
+        "math.bnu-seven-upper-ray.r350-p111-basic",
+        "math.bnu-seven-upper-ray.r350-p111-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12039,7 +12642,13 @@
       "topics": [
         "math.segment-length-addition-difference-requires-point-order",
         "math.construct-segment-sum-difference-with-compass",
-        "math.midpoint-both-between-and-equal-segments"
+        "math.midpoint-both-between-and-equal-segments",
+        "math.trace-two-nested-midpoints-back-to-the-original-length-and-reference",
+        "math.test-visual-length-illusions-by-endpoint-readings",
+        "math.bnu-seven-upper-artwork",
+        "math.bnu-seven-upper-comparelines",
+        "math.bnu-seven-upper-midpoint",
+        "math.bnu-seven-upper-segment"
       ],
       "questions": [
         "math.segment-length-addition-difference-requires-point-order.q1",
@@ -12053,7 +12662,19 @@
         "math.midpoint-both-between-and-equal-segments.q4",
         "math.construct-segment-sum-difference-with-compass.q2",
         "math.construct-segment-sum-difference-with-compass.q4",
-        "math.segment-length-addition-difference-requires-point-order.q2"
+        "math.segment-length-addition-difference-requires-point-order.q2",
+        "math.trace-two-nested-midpoints-back-to-the-original-length-and-reference.pep7-upper-geometry-basic",
+        "math.trace-two-nested-midpoints-back-to-the-original-length-and-reference.pep7-upper-geometry-transfer",
+        "math.test-visual-length-illusions-by-endpoint-readings.pep-seven-lower-chapter-review-p10-basic",
+        "math.test-visual-length-illusions-by-endpoint-readings.pep-seven-lower-chapter-review-p10-transfer",
+        "math.bnu-seven-upper-artwork.r350-p113-basic",
+        "math.bnu-seven-upper-artwork.r350-p113-transfer",
+        "math.bnu-seven-upper-comparelines.r350-p114-basic",
+        "math.bnu-seven-upper-comparelines.r350-p114-transfer",
+        "math.bnu-seven-upper-midpoint.r350-p115-basic",
+        "math.bnu-seven-upper-midpoint.r350-p115-transfer",
+        "math.bnu-seven-upper-segment.r350-p117-basic",
+        "math.bnu-seven-upper-segment.r350-p117-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -12063,13 +12684,22 @@
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（1）点、线、面、角③ · 印刷第63页",
       "outcome": "给出两个不同的点，说明经过它们的直线存在且唯一。",
       "topics": [
-        "math.two-distinct-points-determine-one-line-incidence"
+        "math.two-distinct-points-determine-one-line-incidence",
+        "math.count-distinct-line-crossings-by-checking-parallelism-and-concurrence",
+        "math.bnu-seven-upper-fixed",
+        "math.bnu-seven-upper-name"
       ],
       "questions": [
         "math.two-distinct-points-determine-one-line-incidence.q2",
         "math.two-distinct-points-determine-one-line-incidence.q3",
         "math.two-distinct-points-determine-one-line-incidence.q1",
-        "math.two-distinct-points-determine-one-line-incidence.q4"
+        "math.two-distinct-points-determine-one-line-incidence.q4",
+        "math.count-distinct-line-crossings-by-checking-parallelism-and-concurrence.pep7-upper-geometry-basic",
+        "math.count-distinct-line-crossings-by-checking-parallelism-and-concurrence.pep7-upper-geometry-transfer",
+        "math.bnu-seven-upper-fixed.r350-p112-basic",
+        "math.bnu-seven-upper-fixed.r350-p112-transfer",
+        "math.bnu-seven-upper-name.r350-p116-basic",
+        "math.bnu-seven-upper-name.r350-p116-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -12082,7 +12712,8 @@
         "math.shortest-single-boundary-contact-from-opposite-half-planes",
         "math.grid-route-length-versus-net-displacement",
         "math.compute-or-verify-reflected-route-contact-with-coordinate-data",
-        "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order"
+        "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order",
+        "math.bnu-seven-upper-shortest"
       ],
       "questions": [
         "math.shortest-single-boundary-contact-from-opposite-half-planes.q2",
@@ -12095,7 +12726,9 @@
         "math.shortest-single-boundary-contact-from-opposite-half-planes.q3",
         "math.compute-or-verify-reflected-route-contact-with-coordinate-data.q4",
         "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order.q2",
-        "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order.q4"
+        "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order.q4",
+        "math.bnu-seven-upper-shortest.r350-p118-basic",
+        "math.bnu-seven-upper-shortest.r350-p118-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12133,7 +12766,15 @@
         "math.angle-degrees-minutes-seconds-sixty-conversion",
         "math.angle-name-middle-letter-and-context-for-single-vertex",
         "math.choose-an-angular-instrument-by-measurement-range-and-precision",
-        "math.parallel-auxiliary-line-through-bend-connect-two-turns"
+        "math.parallel-auxiliary-line-through-bend-connect-two-turns",
+        "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands",
+        "math.read-a-sexagesimal-diagonal-approximation-by-place-value-before-comparing-it",
+        "math.bnu-seven-upper-vertex",
+        "math.bnu-seven-upper-minutes",
+        "math.bnu-seven-upper-overlap",
+        "math.bnu-seven-upper-measure",
+        "math.bnu-seven-upper-triangletools",
+        "math.bnu-seven-upper-clock"
       ],
       "questions": [
         "math.angle-name-middle-letter-and-context-for-single-vertex.q1",
@@ -12154,7 +12795,23 @@
         "math.choose-an-angular-instrument-by-measurement-range-and-precision.pep7u-feature-p180-basic",
         "math.choose-an-angular-instrument-by-measurement-range-and-precision.pep7u-feature-p180-transfer",
         "math.angle-degrees-minutes-seconds-sixty-conversion.q4",
-        "math.parallel-auxiliary-line-through-bend-connect-two-turns.q2"
+        "math.parallel-auxiliary-line-through-bend-connect-two-turns.q2",
+        "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-basic",
+        "math.find-the-smaller-angle-between-two-continuously-moving-clock-hands.r101-transfer",
+        "math.read-a-sexagesimal-diagonal-approximation-by-place-value-before-comparing-it.pep7-upper-geometry-basic",
+        "math.read-a-sexagesimal-diagonal-approximation-by-place-value-before-comparing-it.pep7-upper-geometry-transfer",
+        "math.bnu-seven-upper-vertex.r350-p119-basic",
+        "math.bnu-seven-upper-vertex.r350-p119-transfer",
+        "math.bnu-seven-upper-minutes.r350-p120-basic",
+        "math.bnu-seven-upper-minutes.r350-p120-transfer",
+        "math.bnu-seven-upper-overlap.r350-p122-basic",
+        "math.bnu-seven-upper-overlap.r350-p122-transfer",
+        "math.bnu-seven-upper-measure.r350-p123-basic",
+        "math.bnu-seven-upper-measure.r350-p123-transfer",
+        "math.bnu-seven-upper-triangletools.r350-p126-basic",
+        "math.bnu-seven-upper-triangletools.r350-p126-transfer",
+        "math.bnu-seven-upper-clock.r350-p127-basic",
+        "math.bnu-seven-upper-clock.r350-p127-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12166,7 +12823,10 @@
       "outcome": "用无刻度直尺和圆规复制给定角、平分一个角，了解作图依据并保留痕迹。",
       "topics": [
         "math.angle-copy-by-equal-radius-and-endpoint-gap",
-        "math.construct-angle-bisector-equal-arcs-intersection"
+        "math.construct-angle-bisector-equal-arcs-intersection",
+        "math.bnu-seven-upper-copyangle",
+        "math.bnu-seven-upper-doubleangle",
+        "math.bnu-seven-upper-angleminus"
       ],
       "questions": [
         "math.angle-copy-by-equal-radius-and-endpoint-gap.q1",
@@ -12176,7 +12836,13 @@
         "math.angle-copy-by-equal-radius-and-endpoint-gap.q2",
         "math.angle-copy-by-equal-radius-and-endpoint-gap.q4",
         "math.construct-angle-bisector-equal-arcs-intersection.q2",
-        "math.construct-angle-bisector-equal-arcs-intersection.q4"
+        "math.construct-angle-bisector-equal-arcs-intersection.q4",
+        "math.bnu-seven-upper-copyangle.r350-p124-basic",
+        "math.bnu-seven-upper-copyangle.r350-p124-transfer",
+        "math.bnu-seven-upper-doubleangle.r350-p125-basic",
+        "math.bnu-seven-upper-doubleangle.r350-p125-transfer",
+        "math.bnu-seven-upper-angleminus.r350-p134-basic",
+        "math.bnu-seven-upper-angleminus.r350-p134-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -12191,7 +12857,8 @@
         "math.equal-complements-and-supplements-by-shared-total",
         "math.linear-pair-shared-side-opposite-unshared-rays",
         "math.intersecting-lines-angle-chain-anchor-relations",
-        "math.derive-equal-boundary-angles-from-straightened-reflection-route"
+        "math.derive-equal-boundary-angles-from-straightened-reflection-route",
+        "math.recover-parallel-angle-from-neighbor"
       ],
       "questions": [
         "math.vertical-angle-proof.q1",
@@ -12216,7 +12883,9 @@
         "math.vertical-angle-proof.q6",
         "math.intersecting-lines-angle-chain-anchor-relations.q2",
         "math.intersecting-lines-angle-chain-anchor-relations.q4",
-        "math.derive-equal-boundary-angles-from-straightened-reflection-route.q2"
+        "math.derive-equal-boundary-angles-from-straightened-reflection-route.q2",
+        "math.recover-parallel-angle-from-neighbor.bnu-seven-lower-chapter-review-p47-basic",
+        "math.recover-parallel-angle-from-neighbor.bnu-seven-lower-chapter-review-p47-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12247,7 +12916,8 @@
       "outcome": "用尺规构造中垂线，也能经过指定点作已知直线的垂线。",
       "topics": [
         "math.perpendicular-bisector-equal-radius-arcs-and-crossings",
-        "math.construct-perpendicular-through-point-by-intercept-bisector"
+        "math.construct-perpendicular-through-point-by-intercept-bisector",
+        "math.equal-reaches-angle-bisector"
       ],
       "questions": [
         "math.perpendicular-bisector-equal-radius-arcs-and-crossings.q1",
@@ -12259,7 +12929,9 @@
         "math.construct-perpendicular-through-point-by-intercept-bisector.q4",
         "math.perpendicular-bisector-equal-radius-arcs-and-crossings.q5",
         "math.perpendicular-bisector-equal-radius-arcs-and-crossings.q6",
-        "math.perpendicular-bisector-equal-radius-arcs-and-crossings.q2"
+        "math.perpendicular-bisector-equal-radius-arcs-and-crossings.q2",
+        "math.equal-reaches-angle-bisector.bnu-seven-lower-chapter-review-p118-basic",
+        "math.equal-reaches-angle-bisector.bnu-seven-lower-chapter-review-p118-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -12344,11 +13016,17 @@
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（2）相交线与平行线⑨ · 印刷第64页",
       "outcome": "把同位角相等作为判定两条直线平行的基本事实，能正确识别截线和角的位置。",
       "topics": [
-        "math.parallel-criteria-angle-evidence-implies-lines"
+        "math.parallel-criteria-angle-evidence-implies-lines",
+        "math.distinguish-test-and-consequence-for-parallel-lines",
+        "math.distinguish-angle-test-and-consequence"
       ],
       "questions": [
         "math.parallel-criteria-angle-evidence-implies-lines.q1",
-        "math.parallel-criteria-angle-evidence-implies-lines.q3"
+        "math.parallel-criteria-angle-evidence-implies-lines.q3",
+        "math.distinguish-test-and-consequence-for-parallel-lines.pep-seven-lower-chapter-review-p34-basic",
+        "math.distinguish-test-and-consequence-for-parallel-lines.pep-seven-lower-chapter-review-p34-transfer",
+        "math.distinguish-angle-test-and-consequence.bnu-seven-lower-chapter-review-p55-basic",
+        "math.distinguish-angle-test-and-consequence.bnu-seven-lower-chapter-review-p55-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -12380,13 +13058,19 @@
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（2）相交线与平行线⑪（含选学子项） · 印刷第64页",
       "outcome": "理解两直线平行时同位角相等。带星子项为了解这一性质的证明。",
       "topics": [
-        "math.common-perpendicular-implies-parallel-and-transfer"
+        "math.common-perpendicular-implies-parallel-and-transfer",
+        "math.infer-parallelism-before-transferring-an-angle",
+        "math.count-window-grid-cells"
       ],
       "questions": [
         "math.common-perpendicular-implies-parallel-and-transfer.q2",
         "math.common-perpendicular-implies-parallel-and-transfer.q4",
         "math.common-perpendicular-implies-parallel-and-transfer.q1",
-        "math.common-perpendicular-implies-parallel-and-transfer.q3"
+        "math.common-perpendicular-implies-parallel-and-transfer.q3",
+        "math.infer-parallelism-before-transferring-an-angle.pep-seven-lower-chapter-review-p18-basic",
+        "math.infer-parallelism-before-transferring-an-angle.pep-seven-lower-chapter-review-p18-transfer",
+        "math.count-window-grid-cells.bnu-seven-lower-chapter-review-p58-basic",
+        "math.count-window-grid-cells.bnu-seven-lower-chapter-review-p58-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -12397,7 +13081,10 @@
       "outcome": "从平行线的同位角性质推出内错角相等、同旁内角互补。",
       "topics": [
         "math.parallel-properties-line-parallelism-implies-angle-relations",
-        "math.derive-parallel-angle-relations-by-local-pair-substitution"
+        "math.derive-parallel-angle-relations-by-local-pair-substitution",
+        "math.move-an-angle-to-an-interior-point-with-two-parallel-rays",
+        "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+        "math.reverse-bearing-parallel-meridians"
       ],
       "questions": [
         "math.parallel-properties-line-parallelism-implies-angle-relations.q1",
@@ -12405,7 +13092,13 @@
         "math.parallel-properties-line-parallelism-implies-angle-relations.q4",
         "math.derive-parallel-angle-relations-by-local-pair-substitution.q2",
         "math.derive-parallel-angle-relations-by-local-pair-substitution.q3",
-        "math.parallel-properties-line-parallelism-implies-angle-relations.q3"
+        "math.parallel-properties-line-parallelism-implies-angle-relations.q3",
+        "math.move-an-angle-to-an-interior-point-with-two-parallel-rays.pep7l-p37-basic",
+        "math.move-an-angle-to-an-interior-point-with-two-parallel-rays.pep7l-p37-transfer",
+        "math.restore-ray-direction-after-two-reflections-between-parallel-walls.pep7l-p38-basic",
+        "math.restore-ray-direction-after-two-reflections-between-parallel-walls.pep7l-p38-transfer",
+        "math.reverse-bearing-parallel-meridians.bnu-seven-lower-chapter-review-p54-basic",
+        "math.reverse-bearing-parallel-meridians.bnu-seven-lower-chapter-review-p54-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -12593,7 +13286,9 @@
         "math.plan-congruence-proof-from-target-and-check-conditions-vs-results",
         "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side",
         "math.congruence-sufficient-correspondence",
-        "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas"
+        "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas",
+        "math.restore-template-from-intact-corners",
+        "math.compare-two-indirect-span-estimates"
       ],
       "questions": [
         "math.triangle-congruence-check-rigid-superposition-with-size.q1",
@@ -12627,7 +13322,11 @@
         "math.deduce-missing-length-or-angle-from-congruent-parts-and-addition.q4",
         "math.congruence-sufficient-correspondence.q3",
         "math.congruence-sufficient-correspondence.q4",
-        "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas.q2"
+        "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas.q2",
+        "math.restore-template-from-intact-corners.bnu-seven-lower-chapter-review-p108-basic",
+        "math.restore-template-from-intact-corners.bnu-seven-lower-chapter-review-p108-transfer",
+        "math.compare-two-indirect-span-estimates.bnu-seven-lower-chapter-review-p112-basic",
+        "math.compare-two-indirect-span-estimates.bnu-seven-lower-chapter-review-p112-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12709,7 +13408,10 @@
         "math.angle-bisector-both-interior-and-two-equal-angles",
         "math.angle-bisector-equal-perpendicular-distances-to-two-sides",
         "math.angle-interior-equidistant-point-implies-internal-bisector",
-        "math.construct-angle-bisector-equal-arcs-intersection"
+        "math.construct-angle-bisector-equal-arcs-intersection",
+        "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total",
+        "math.compare-midpoint-and-angle-bisector-tests",
+        "math.bnu-seven-upper-bisection"
       ],
       "questions": [
         "math.angle-bisector-both-interior-and-two-equal-angles.q1",
@@ -12725,7 +13427,13 @@
         "math.construct-angle-bisector-equal-arcs-intersection.pep-eight-upper-p49-basic",
         "math.construct-angle-bisector-equal-arcs-intersection.pep-eight-upper-p49-transfer",
         "math.angle-bisector-both-interior-and-two-equal-angles.q2",
-        "math.angle-bisector-both-interior-and-two-equal-angles.q4"
+        "math.angle-bisector-both-interior-and-two-equal-angles.q4",
+        "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total.r101-basic",
+        "math.derive-the-angle-between-adjacent-angle-bisectors-from-their-total.r101-transfer",
+        "math.compare-midpoint-and-angle-bisector-tests.pep-seven-upper-chapter-review-p185-basic",
+        "math.compare-midpoint-and-angle-bisector-tests.pep-seven-upper-chapter-review-p185-transfer",
+        "math.bnu-seven-upper-bisection.r350-p132-basic",
+        "math.bnu-seven-upper-bisection.r350-p132-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -13090,7 +13798,8 @@
         "math.construct-triangle-by-copying-included-angle-or-endpoint-angles",
         "math.construct-right-triangle-from-known-leg-and-hypotenuse",
         "math.construct-isosceles-triangle-from-base-and-positive-height",
-        "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle"
+        "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle",
+        "math.copy-included-side-between-two-rays"
       ],
       "questions": [
         "math.construct-triangle-with-compass-intersect-two-circles-for-three-sides.q1",
@@ -13110,7 +13819,9 @@
         "math.construct-isosceles-triangle-from-base-and-positive-height.q4",
         "math.construct-right-triangle-from-known-leg-and-hypotenuse.q2",
         "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle.q2",
-        "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle.q4"
+        "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle.q4",
+        "math.copy-included-side-between-two-rays.bnu-seven-lower-chapter-review-p101-basic",
+        "math.copy-included-side-between-two-rays.bnu-seven-lower-chapter-review-p101-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -13474,7 +14185,8 @@
         "math.divide-a-circle-into-four-eight-or-sixteen-equal-arcs-by-angle-bisection",
         "math.locate-external-and-internal-circle-contact-along-the-line-of-centers",
         "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector",
-        "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case"
+        "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case",
+        "math.equal-radius-transfer-auxiliary-circle"
       ],
       "questions": [
         "math.distinguish-a-chord-from-its-line-and-test-when-it-is-a-diameter.q1",
@@ -13522,7 +14234,9 @@
         "math.locate-external-and-internal-circle-contact-along-the-line-of-centers.q2",
         "math.locate-external-and-internal-circle-contact-along-the-line-of-centers.q4",
         "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector.q2",
-        "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case.q2"
+        "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case.q2",
+        "math.equal-radius-transfer-auxiliary-circle.bnu-seven-lower-chapter-review-p138-basic",
+        "math.equal-radius-transfer-auxiliary-circle.bnu-seven-lower-chapter-review-p138-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13846,7 +14560,8 @@
         "math.convert-arcminutes-to-model-arc-length-along-a-great-circle",
         "math.preserve-wire-length-while-reshaping-a-square-into-a-sector",
         "math.build-a-reuleaux-triangle-and-derive-its-perimeter-from-three-arcs",
-        "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides"
+        "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides",
+        "math.infer-circumference-from-arc-angle"
       ],
       "questions": [
         "math.derive-the-degree-formula-for-arc-length-from-equal-angle-parts.q1",
@@ -13883,7 +14598,9 @@
         "math.preserve-wire-length-while-reshaping-a-square-into-a-sector.pep-nine-upper-p145-transfer",
         "math.build-a-reuleaux-triangle-and-derive-its-perimeter-from-three-arcs.q2",
         "math.build-a-reuleaux-triangle-and-derive-its-perimeter-from-three-arcs.q4",
-        "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides.q4"
+        "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides.q4",
+        "math.infer-circumference-from-arc-angle.bnu-seven-lower-chapter-review-p52-basic",
+        "math.infer-circumference-from-arc-angle.bnu-seven-lower-chapter-review-p52-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14042,7 +14759,12 @@
         "math.expression-identity-vs-agreement-at-one-value",
         "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths",
         "math.separate-fit-of-finite-observations-from-proof-of-a-rule",
-        "math.measure-directional-width-with-two-parallel-support-lines"
+        "math.measure-directional-width-with-two-parallel-support-lines",
+        "math.separate-a-solid-face-from-its-two-dimensional-view-outline",
+        "math.rule-out-angles-only-copy",
+        "math.test-general-claim-with-special-shape",
+        "math.link-counterexample-to-proof-goal",
+        "math.bnu-seven-upper-disprove"
       ],
       "questions": [
         "math.converse-swap-hypothesis-conclusion-test-counterexample.q2",
@@ -14050,7 +14772,17 @@
         "math.expression-identity-vs-agreement-at-one-value.q4",
         "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths.q4",
         "math.separate-fit-of-finite-observations-from-proof-of-a-rule.q2",
-        "math.measure-directional-width-with-two-parallel-support-lines.q4"
+        "math.measure-directional-width-with-two-parallel-support-lines.q4",
+        "math.separate-a-solid-face-from-its-two-dimensional-view-outline.pep7-upper-geometry-basic",
+        "math.separate-a-solid-face-from-its-two-dimensional-view-outline.pep7-upper-geometry-transfer",
+        "math.rule-out-angles-only-copy.bnu-seven-lower-chapter-review-p98-basic",
+        "math.rule-out-angles-only-copy.bnu-seven-lower-chapter-review-p98-transfer",
+        "math.test-general-claim-with-special-shape.bnu-seven-lower-chapter-review-p113-basic",
+        "math.test-general-claim-with-special-shape.bnu-seven-lower-chapter-review-p113-transfer",
+        "math.link-counterexample-to-proof-goal.bnu-seven-lower-chapter-review-p174-basic",
+        "math.link-counterexample-to-proof-goal.bnu-seven-lower-chapter-review-p174-transfer",
+        "math.bnu-seven-upper-disprove.r350-p73-basic",
+        "math.bnu-seven-upper-disprove.r350-p73-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14083,7 +14815,8 @@
         "math.shortest-single-boundary-contact-from-same-side-by-reflection",
         "math.compare-best-viewing-angles-on-the-two-sides-of-an-oblique-route",
         "math.prove-that-the-circles-reflection-axes-are-exactly-lines-through-the-center",
-        "math.use-the-line-of-centers-as-the-perpendicular-bisector-of-a-common-chord"
+        "math.use-the-line-of-centers-as-the-perpendicular-bisector-of-a-common-chord",
+        "math.reflect-one-destination-shortest-stop"
       ],
       "questions": [
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair.q1",
@@ -14106,7 +14839,9 @@
         "math.compare-best-viewing-angles-on-the-two-sides-of-an-oblique-route.q2",
         "math.prove-that-the-circles-reflection-axes-are-exactly-lines-through-the-center.q4",
         "math.use-the-line-of-centers-as-the-perpendicular-bisector-of-a-common-chord.q2",
-        "math.use-the-line-of-centers-as-the-perpendicular-bisector-of-a-common-chord.q4"
+        "math.use-the-line-of-centers-as-the-perpendicular-bisector-of-a-common-chord.q4",
+        "math.reflect-one-destination-shortest-stop.bnu-seven-lower-chapter-review-p137-basic",
+        "math.reflect-one-destination-shortest-stop.bnu-seven-lower-chapter-review-p137-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14185,14 +14920,17 @@
       "outcome": "在自然物和生活图案中辨认、欣赏轴对称现象。",
       "topics": [
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair",
-        "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit"
+        "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit",
+        "math.distinguish-pattern-scale-from-symmetry"
       ],
       "questions": [
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair.q2",
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair.q3",
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair.q4",
         "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit.q2",
-        "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit.q4"
+        "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit.q4",
+        "math.distinguish-pattern-scale-from-symmetry.bnu-seven-lower-chapter-review-p125-basic",
+        "math.distinguish-pattern-scale-from-symmetry.bnu-seven-lower-chapter-review-p125-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -14214,7 +14952,10 @@
         "math.track-congruence-and-cyclic-vertex-order-under-a-rotation",
         "math.validate-a-rotation-by-equal-radii-and-one-signed-angle",
         "math.reject-inconsistent-rotation-correspondences-even-when-radii-match",
-        "math.use-rotated-triangle-correspondence-to-derive-a-new-angle-or-length"
+        "math.use-rotated-triangle-correspondence-to-derive-a-new-angle-or-length",
+        "math.read-cylinder-radius-from-the-farthest-point-from-a-chosen-rotation-axis",
+        "math.perpendicular-grid-step",
+        "math.quarter-square-overlap-by-rotation"
       ],
       "questions": [
         "math.specify-one-plane-rotation-by-center-direction-and-angle.q1",
@@ -14254,7 +14995,13 @@
         "math.convert-clock-hand-time-to-an-oriented-rotation-angle.q4",
         "math.reject-inconsistent-rotation-correspondences-even-when-radii-match.q2",
         "math.use-rotated-triangle-correspondence-to-derive-a-new-angle-or-length.q2",
-        "math.use-rotated-triangle-correspondence-to-derive-a-new-angle-or-length.q4"
+        "math.use-rotated-triangle-correspondence-to-derive-a-new-angle-or-length.q4",
+        "math.read-cylinder-radius-from-the-farthest-point-from-a-chosen-rotation-axis.pep7-upper-geometry-basic",
+        "math.read-cylinder-radius-from-the-farthest-point-from-a-chosen-rotation-axis.pep7-upper-geometry-transfer",
+        "math.perpendicular-grid-step.bnu-seven-lower-chapter-review-p39-basic",
+        "math.perpendicular-grid-step.bnu-seven-lower-chapter-review-p39-transfer",
+        "math.quarter-square-overlap-by-rotation.bnu-seven-lower-chapter-review-p114-basic",
+        "math.quarter-square-overlap-by-rotation.bnu-seven-lower-chapter-review-p114-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14365,12 +15112,15 @@
       "section": "第四学段 · 图形与几何 · 内容要求 2. 图形的变化（2）图形的旋转④ · 印刷第68页",
       "outcome": "在自然物和生活图案中观察并欣赏中心对称。",
       "topics": [
-        "math.check-half-turn-symmetry-of-a-motif-including-holes-and-oriented-marks"
+        "math.check-half-turn-symmetry-of-a-motif-including-holes-and-oriented-marks",
+        "math.mirror-wedge-turn-count"
       ],
       "questions": [
         "math.check-half-turn-symmetry-of-a-motif-including-holes-and-oriented-marks.q1",
         "math.check-half-turn-symmetry-of-a-motif-including-holes-and-oriented-marks.q3",
-        "math.check-half-turn-symmetry-of-a-motif-including-holes-and-oriented-marks.q4"
+        "math.check-half-turn-symmetry-of-a-motif-including-holes-and-oriented-marks.q4",
+        "math.mirror-wedge-turn-count.bnu-seven-lower-chapter-review-p172-basic",
+        "math.mirror-wedge-turn-count.bnu-seven-lower-chapter-review-p172-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -14382,7 +15132,9 @@
       "topics": [
         "math.detect-pure-translation-by-corresponding-coordinate-differences",
         "math.coordinate-translation-add-signed-components",
-        "math.compose-two-parallel-line-reflections-to-get-translation"
+        "math.compose-two-parallel-line-reflections-to-get-translation",
+        "math.check-every-segment-of-a-grid-route-against-an-obstacle",
+        "math.count-shared-bars-in-a-translated-window-pattern"
       ],
       "questions": [
         "math.detect-pure-translation-by-corresponding-coordinate-differences.q2",
@@ -14393,7 +15145,11 @@
         "math.compose-two-parallel-line-reflections-to-get-translation.q1",
         "math.compose-two-parallel-line-reflections-to-get-translation.q2",
         "math.compose-two-parallel-line-reflections-to-get-translation.q3",
-        "math.compose-two-parallel-line-reflections-to-get-translation.q4"
+        "math.compose-two-parallel-line-reflections-to-get-translation.q4",
+        "math.check-every-segment-of-a-grid-route-against-an-obstacle.pep7l-p79-basic",
+        "math.check-every-segment-of-a-grid-route-against-an-obstacle.pep7l-p79-transfer",
+        "math.count-shared-bars-in-a-translated-window-pattern.pep-seven-lower-chapter-review-p33-basic",
+        "math.count-shared-bars-in-a-translated-window-pattern.pep-seven-lower-chapter-review-p33-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14425,7 +15181,8 @@
         "math.construct-a-rhombus-from-a-side-and-an-included-angle-by-rotation-and-translation",
         "math.count-distinct-motif-copies-by-checking-overlap-after-rotation-and-reflection",
         "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit",
-        "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points"
+        "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points",
+        "math.pair-reflections-to-track-turn"
       ],
       "questions": [
         "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit.q1",
@@ -14451,7 +15208,9 @@
         "math.count-distinct-motif-copies-by-checking-overlap-after-rotation-and-reflection.q2",
         "math.count-distinct-motif-copies-by-checking-overlap-after-rotation-and-reflection.q4",
         "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points.q2",
-        "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points.q4"
+        "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points.q4",
+        "math.pair-reflections-to-track-turn.bnu-seven-lower-chapter-review-p173-basic",
+        "math.pair-reflections-to-track-turn.bnu-seven-lower-chapter-review-p173-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15066,7 +15825,12 @@
         "math.select-the-covered-faces-of-a-solid-from-its-views-and-purpose",
         "math.derive-horizontal-layer-footprints-from-column-heights",
         "math.minimize-equal-peak-cube-stacks-with-shared-witnesses",
-        "math.recover-depth-information-lost-in-one-orthographic-view"
+        "math.recover-depth-information-lost-in-one-orthographic-view",
+        "math.infer-a-right-cylinders-axis-and-length-from-the-view-with-a-circle",
+        "math.bnu-seven-upper-slices",
+        "math.bnu-seven-upper-stacks",
+        "math.bnu-seven-upper-mirror",
+        "math.bnu-seven-upper-enough"
       ],
       "questions": [
         "math.read-the-three-dimension-pairs-in-orthographic-views.q1",
@@ -15141,7 +15905,17 @@
         "math.derive-horizontal-layer-footprints-from-column-heights.q4",
         "math.minimize-equal-peak-cube-stacks-with-shared-witnesses.q2",
         "math.minimize-equal-peak-cube-stacks-with-shared-witnesses.q4",
-        "math.recover-depth-information-lost-in-one-orthographic-view.q4"
+        "math.recover-depth-information-lost-in-one-orthographic-view.q4",
+        "math.infer-a-right-cylinders-axis-and-length-from-the-view-with-a-circle.pep7-upper-geometry-basic",
+        "math.infer-a-right-cylinders-axis-and-length-from-the-view-with-a-circle.pep7-upper-geometry-transfer",
+        "math.bnu-seven-upper-slices.r350-p13-basic",
+        "math.bnu-seven-upper-slices.r350-p13-transfer",
+        "math.bnu-seven-upper-stacks.r350-p14-basic",
+        "math.bnu-seven-upper-stacks.r350-p14-transfer",
+        "math.bnu-seven-upper-mirror.r350-p16-basic",
+        "math.bnu-seven-upper-mirror.r350-p16-transfer",
+        "math.bnu-seven-upper-enough.r350-p20-basic",
+        "math.bnu-seven-upper-enough.r350-p20-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15158,7 +15932,14 @@
         "math.infer-a-cone-net-angle-from-the-base-to-slant-radius-ratio",
         "math.count-exposed-surfaces-for-a-conical-roof-and-cylindrical-wall-model",
         "math.carry-oriented-prism-cap-markings-around-a-net",
-        "math.compare-two-cylinder-nets-from-one-rectangular-side-sheet"
+        "math.compare-two-cylinder-nets-from-one-rectangular-side-sheet",
+        "math.align-printed-edge-marks-from-the-same-corner-when-folding-a-cube-net",
+        "math.bnu-seven-upper-close",
+        "math.bnu-seven-upper-cuts",
+        "math.bnu-seven-upper-wraps",
+        "math.bnu-seven-upper-covers",
+        "math.bnu-seven-upper-hidden",
+        "math.bnu-seven-upper-check"
       ],
       "questions": [
         "math.triangular-prism-net-match-lateral-edges-and-two-ends.q1",
@@ -15186,7 +15967,21 @@
         "math.compare-two-cylinder-nets-from-one-rectangular-side-sheet.q1",
         "math.compare-two-cylinder-nets-from-one-rectangular-side-sheet.q2",
         "math.compare-two-cylinder-nets-from-one-rectangular-side-sheet.q3",
-        "math.compare-two-cylinder-nets-from-one-rectangular-side-sheet.q4"
+        "math.compare-two-cylinder-nets-from-one-rectangular-side-sheet.q4",
+        "math.align-printed-edge-marks-from-the-same-corner-when-folding-a-cube-net.pep7-upper-geometry-basic",
+        "math.align-printed-edge-marks-from-the-same-corner-when-folding-a-cube-net.pep7-upper-geometry-transfer",
+        "math.bnu-seven-upper-close.r350-p8-basic",
+        "math.bnu-seven-upper-close.r350-p8-transfer",
+        "math.bnu-seven-upper-cuts.r350-p9-basic",
+        "math.bnu-seven-upper-cuts.r350-p9-transfer",
+        "math.bnu-seven-upper-wraps.r350-p10-basic",
+        "math.bnu-seven-upper-wraps.r350-p10-transfer",
+        "math.bnu-seven-upper-covers.r350-p15-basic",
+        "math.bnu-seven-upper-covers.r350-p15-transfer",
+        "math.bnu-seven-upper-hidden.r350-p17-basic",
+        "math.bnu-seven-upper-hidden.r350-p17-transfer",
+        "math.bnu-seven-upper-check.r350-p18-basic",
+        "math.bnu-seven-upper-check.r350-p18-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15207,7 +16002,14 @@
         "math.convert-tight-fit-packing-dimensions-to-inner-and-outer-dimensions-with-clearance",
         "math.count-exposed-surfaces-for-a-conical-roof-and-cylindrical-wall-model",
         "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle",
-        "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count"
+        "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count",
+        "math.write-the-material-volume-of-a-hollow-cylinder-from-its-inner-and-outer-radii",
+        "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius",
+        "math.bnu-seven-upper-combine",
+        "math.bnu-seven-upper-equal",
+        "math.bnu-seven-upper-corner",
+        "math.bnu-seven-upper-f-box-fold",
+        "math.bnu-seven-upper-f-box-report"
       ],
       "questions": [
         "math.design-three-paper-model-views-at-one-scale.q1",
@@ -15237,7 +16039,21 @@
         "math.count-exposed-surfaces-for-a-conical-roof-and-cylindrical-wall-model.q4",
         "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle.q2",
         "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count.q2",
-        "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count.q4"
+        "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count.q4",
+        "math.write-the-material-volume-of-a-hollow-cylinder-from-its-inner-and-outer-radii.pep-g7u-p82-basic",
+        "math.write-the-material-volume-of-a-hollow-cylinder-from-its-inner-and-outer-radii.pep-g7u-p82-transfer",
+        "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius.pep7l-p80-basic",
+        "math.reconstruct-part-coordinates-from-dimension-offsets-and-arc-radius.pep7l-p80-transfer",
+        "math.bnu-seven-upper-combine.r350-p7-basic",
+        "math.bnu-seven-upper-combine.r350-p7-transfer",
+        "math.bnu-seven-upper-equal.r350-p21-basic",
+        "math.bnu-seven-upper-equal.r350-p21-transfer",
+        "math.bnu-seven-upper-corner.r350-p82-basic",
+        "math.bnu-seven-upper-corner.r350-p82-transfer",
+        "math.bnu-seven-upper-f-box-fold.r350-p199-basic",
+        "math.bnu-seven-upper-f-box-fold.r350-p199-transfer",
+        "math.bnu-seven-upper-f-box-report.r350-p200-basic",
+        "math.bnu-seven-upper-f-box-report.r350-p200-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15252,7 +16068,9 @@
         "math.ordered-pair-coordinate",
         "math.quadrants-axes-and-origin-by-coordinate-signs",
         "math.fixed-coordinate-describes-parallel-line-locus",
-        "math.coordinate-parameter-from-quadrant-or-axis"
+        "math.coordinate-parameter-from-quadrant-or-axis",
+        "math.locate-a-missing-light-in-a-numbered-formation",
+        "math.choose-the-missing-element-in-a-location-description"
       ],
       "questions": [
         "math.cartesian-axes-origin-directions-scale-setup.q1",
@@ -15274,7 +16092,11 @@
         "math.coordinate-parameter-from-quadrant-or-axis.q1",
         "math.coordinate-parameter-from-quadrant-or-axis.q2",
         "math.coordinate-parameter-from-quadrant-or-axis.q3",
-        "math.coordinate-parameter-from-quadrant-or-axis.q4"
+        "math.coordinate-parameter-from-quadrant-or-axis.q4",
+        "math.locate-a-missing-light-in-a-numbered-formation.pep-seven-lower-chapter-review-p63-basic",
+        "math.locate-a-missing-light-in-a-numbered-formation.pep-seven-lower-chapter-review-p63-transfer",
+        "math.choose-the-missing-element-in-a-location-description.pep-seven-lower-chapter-review-p83-basic",
+        "math.choose-the-missing-element-in-a-location-description.pep-seven-lower-chapter-review-p83-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15292,7 +16114,8 @@
         "math.identify-angle-versus-distance-location-coordinates",
         "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases",
         "math.combine-signed-cardinal-legs-before-computing-a-straight-return-distance",
-        "math.combine-multiple-bearing-legs-by-adding-signed-horizontal-components"
+        "math.combine-multiple-bearing-legs-by-adding-signed-horizontal-components",
+        "math.calibrate-a-coordinate-map-using-a-known-span"
       ],
       "questions": [
         "math.local-map-frame-origin-orientation-and-units.q1",
@@ -15316,7 +16139,9 @@
         "math.coordinate-triangle-axis-base-perpendicular-height.q2",
         "math.combine-signed-cardinal-legs-before-computing-a-straight-return-distance.q4",
         "math.combine-multiple-bearing-legs-by-adding-signed-horizontal-components.q2",
-        "math.combine-multiple-bearing-legs-by-adding-signed-horizontal-components.q4"
+        "math.combine-multiple-bearing-legs-by-adding-signed-horizontal-components.q4",
+        "math.calibrate-a-coordinate-map-using-a-known-span.pep-seven-lower-chapter-review-p74-basic",
+        "math.calibrate-a-coordinate-map-using-a-known-span.pep-seven-lower-chapter-review-p74-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15344,7 +16169,10 @@
       "outcome": "用方位角与距离共同说明平面上两个物体的相对位置。",
       "topics": [
         "math.read-a-bearing-as-an-angle-from-the-specified-cardinal-reference-ray",
-        "math.resolve-a-map-distance-into-east-west-and-north-south-projections-from-a-bearing"
+        "math.resolve-a-map-distance-into-east-west-and-north-south-projections-from-a-bearing",
+        "math.reverse-a-park-bearing-when-the-observation-point-and-target-switch",
+        "math.convert-a-bearing-to-an-angle-from-east",
+        "math.bnu-seven-upper-bearing"
       ],
       "questions": [
         "math.read-a-bearing-as-an-angle-from-the-specified-cardinal-reference-ray.q1",
@@ -15354,7 +16182,13 @@
         "math.read-a-bearing-as-an-angle-from-the-specified-cardinal-reference-ray.q2",
         "math.resolve-a-map-distance-into-east-west-and-north-south-projections-from-a-bearing.q2",
         "math.resolve-a-map-distance-into-east-west-and-north-south-projections-from-a-bearing.q4",
-        "math.read-a-bearing-as-an-angle-from-the-specified-cardinal-reference-ray.q4"
+        "math.read-a-bearing-as-an-angle-from-the-specified-cardinal-reference-ray.q4",
+        "math.reverse-a-park-bearing-when-the-observation-point-and-target-switch.pep7-upper-geometry-basic",
+        "math.reverse-a-park-bearing-when-the-observation-point-and-target-switch.pep7-upper-geometry-transfer",
+        "math.convert-a-bearing-to-an-angle-from-east.pep-seven-upper-chapter-review-p172-basic",
+        "math.convert-a-bearing-to-an-angle-from-east.pep-seven-upper-chapter-review-p172-transfer",
+        "math.bnu-seven-upper-bearing.r350-p121-basic",
+        "math.bnu-seven-upper-bearing.r350-p121-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15379,14 +16213,17 @@
       "outcome": "说明图形沿坐标轴方向平移时，各顶点的同一坐标分量怎样统一改变，并据此求平移后的顶点坐标。",
       "topics": [
         "math.coordinate-translation-add-signed-components",
-        "math.detect-pure-translation-by-corresponding-coordinate-differences"
+        "math.detect-pure-translation-by-corresponding-coordinate-differences",
+        "math.tile-two-direction-periods-by-combining-integer-shifts"
       ],
       "questions": [
         "math.coordinate-translation-add-signed-components.q1",
         "math.coordinate-translation-add-signed-components.q4",
         "math.detect-pure-translation-by-corresponding-coordinate-differences.q2",
         "math.detect-pure-translation-by-corresponding-coordinate-differences.q4",
-        "math.coordinate-translation-add-signed-components.q2"
+        "math.coordinate-translation-add-signed-components.q2",
+        "math.tile-two-direction-periods-by-combining-integer-shifts.pep7l-p31-basic",
+        "math.tile-two-direction-periods-by-combining-integer-shifts.pep7l-p31-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15440,7 +16277,9 @@
         "math.survey-response-interval-options-no-overlap-no-gaps",
         "math.survey-track-response-rates-and-follow-up-undercovered-groups",
         "math.mark-remix-resample-estimate-closed-population-count",
-        "math.survey-proportional-allocation-and-random-selection-within-groups"
+        "math.survey-proportional-allocation-and-random-selection-within-groups",
+        "math.bnu-seven-upper-f-full-count",
+        "math.bnu-seven-upper-f-cost"
       ],
       "questions": [
         "math.choose-census-or-sample-by-cost-risk-and-purpose.q2",
@@ -15463,7 +16302,11 @@
         "math.mark-remix-resample-estimate-closed-population-count.q2",
         "math.mark-remix-resample-estimate-closed-population-count.q4",
         "math.survey-proportional-allocation-and-random-selection-within-groups.q2",
-        "math.survey-proportional-allocation-and-random-selection-within-groups.q4"
+        "math.survey-proportional-allocation-and-random-selection-within-groups.q4",
+        "math.bnu-seven-upper-f-full-count.r350-p168-basic",
+        "math.bnu-seven-upper-f-full-count.r350-p168-transfer",
+        "math.bnu-seven-upper-f-cost.r350-p170-basic",
+        "math.bnu-seven-upper-f-cost.r350-p170-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15483,7 +16326,17 @@
         "math.survey-neutral-question-and-specified-reference-window",
         "math.survey-response-interval-options-no-overlap-no-gaps",
         "math.carbon-footprint-add-only-within-boundary-avoid-double-count",
-        "math.daylight-keep-city-date-and-clock-convention-consistent"
+        "math.daylight-keep-city-date-and-clock-convention-consistent",
+        "math.resolve-a-single-response-count-mismatch-before-using-a-sample-share",
+        "math.design-separate-comparable-measures-for-reading-preference-and-quantity",
+        "math.bnu-seven-upper-f-data-route",
+        "math.bnu-seven-upper-f-table-id",
+        "math.bnu-seven-upper-f-five-day",
+        "math.bnu-seven-upper-f-variable",
+        "math.bnu-seven-upper-f-one-choice",
+        "math.bnu-seven-upper-f-method",
+        "math.bnu-seven-upper-f-question-design",
+        "math.bnu-seven-upper-f-survey-review"
       ],
       "questions": [
         "math.survey-neutral-question-and-specified-reference-window.q1",
@@ -15517,7 +16370,27 @@
         "math.keep-distinct-data-views-when-summary-input-has-blanks-or-duplicates.q4",
         "math.carbon-footprint-add-only-within-boundary-avoid-double-count.q2",
         "math.daylight-keep-city-date-and-clock-convention-consistent.q2",
-        "math.daylight-keep-city-date-and-clock-convention-consistent.q4"
+        "math.daylight-keep-city-date-and-clock-convention-consistent.q4",
+        "math.resolve-a-single-response-count-mismatch-before-using-a-sample-share.r147-pep7-p174-basic",
+        "math.resolve-a-single-response-count-mismatch-before-using-a-sample-share.r147-pep7-p174-transfer",
+        "math.design-separate-comparable-measures-for-reading-preference-and-quantity.r147-pep7-p187-basic",
+        "math.design-separate-comparable-measures-for-reading-preference-and-quantity.r147-pep7-p187-transfer",
+        "math.bnu-seven-upper-f-data-route.r350-p162-basic",
+        "math.bnu-seven-upper-f-data-route.r350-p162-transfer",
+        "math.bnu-seven-upper-f-table-id.r350-p163-basic",
+        "math.bnu-seven-upper-f-table-id.r350-p163-transfer",
+        "math.bnu-seven-upper-f-five-day.r350-p164-basic",
+        "math.bnu-seven-upper-f-five-day.r350-p164-transfer",
+        "math.bnu-seven-upper-f-variable.r350-p166-basic",
+        "math.bnu-seven-upper-f-variable.r350-p166-transfer",
+        "math.bnu-seven-upper-f-one-choice.r350-p167-basic",
+        "math.bnu-seven-upper-f-one-choice.r350-p167-transfer",
+        "math.bnu-seven-upper-f-method.r350-p174-basic",
+        "math.bnu-seven-upper-f-method.r350-p174-transfer",
+        "math.bnu-seven-upper-f-question-design.r350-p175-basic",
+        "math.bnu-seven-upper-f-question-design.r350-p175-transfer",
+        "math.bnu-seven-upper-f-survey-review.r350-p190-basic",
+        "math.bnu-seven-upper-f-survey-review.r350-p190-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15532,7 +16405,15 @@
         "math.audit-bar-chart-visual-proportion-and-display-context",
         "math.survey-multiple-response-percentage-denominator-and-overlap",
         "math.compare-category-rates-using-each-group-denominator",
-        "math.compare-stacked-versus-side-by-side-bars-by-question"
+        "math.compare-stacked-versus-side-by-side-bars-by-question",
+        "math.reconcile-counts-and-percentages-across-two-charts",
+        "math.bnu-seven-upper-slice",
+        "math.bnu-seven-upper-sectors",
+        "math.bnu-seven-upper-f-sector-angle",
+        "math.bnu-seven-upper-f-angle-back",
+        "math.bnu-seven-upper-f-rounding",
+        "math.bnu-seven-upper-f-sector-split",
+        "math.bnu-seven-upper-f-slice-total"
       ],
       "questions": [
         "math.recover-total-and-missing-category-from-linked-charts.q1",
@@ -15554,7 +16435,23 @@
         "math.compare-stacked-versus-side-by-side-bars-by-question.q4",
         "math.compare-category-rates-using-each-group-denominator.pep7l-statistical-evidence-p175-basic",
         "math.audit-bar-chart-visual-proportion-and-display-context.q4",
-        "math.compare-category-rates-using-each-group-denominator.q2"
+        "math.compare-category-rates-using-each-group-denominator.q2",
+        "math.reconcile-counts-and-percentages-across-two-charts.pep-seven-lower-chapter-review-p161-basic",
+        "math.reconcile-counts-and-percentages-across-two-charts.pep-seven-lower-chapter-review-p161-transfer",
+        "math.bnu-seven-upper-slice.r350-p130-basic",
+        "math.bnu-seven-upper-slice.r350-p130-transfer",
+        "math.bnu-seven-upper-sectors.r350-p133-basic",
+        "math.bnu-seven-upper-sectors.r350-p133-transfer",
+        "math.bnu-seven-upper-f-sector-angle.r350-p176-basic",
+        "math.bnu-seven-upper-f-sector-angle.r350-p176-transfer",
+        "math.bnu-seven-upper-f-angle-back.r350-p177-basic",
+        "math.bnu-seven-upper-f-angle-back.r350-p177-transfer",
+        "math.bnu-seven-upper-f-rounding.r350-p178-basic",
+        "math.bnu-seven-upper-f-rounding.r350-p178-transfer",
+        "math.bnu-seven-upper-f-sector-split.r350-p188-basic",
+        "math.bnu-seven-upper-f-sector-split.r350-p188-transfer",
+        "math.bnu-seven-upper-f-slice-total.r350-p194-basic",
+        "math.bnu-seven-upper-f-slice-total.r350-p194-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15576,7 +16473,10 @@
         "math.update-mean-and-check-median-after-a-single-record-correction",
         "math.weighted-average-frequency",
         "math.compare-rankings-under-two-published-weight-schemes",
-        "math.recover-a-missing-component-in-a-weighted-average"
+        "math.recover-a-missing-component-in-a-weighted-average",
+        "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions",
+        "math.find-a-narrowest-observed-value-interval-covering-a-required-count",
+        "math.recover-a-baseline-period-average-from-a-combined-total-and-a-rate-change"
       ],
       "questions": [
         "math.weighted-average-frequency.q1",
@@ -15623,7 +16523,13 @@
         "math.compare-rankings-under-two-published-weight-schemes.q2",
         "math.compare-rankings-under-two-published-weight-schemes.q4",
         "math.recover-a-missing-component-in-a-weighted-average.q2",
-        "math.recover-a-missing-component-in-a-weighted-average.q4"
+        "math.recover-a-missing-component-in-a-weighted-average.q4",
+        "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions.r142-pep7-p157-basic",
+        "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions.r142-pep7-p157-transfer",
+        "math.find-a-narrowest-observed-value-interval-covering-a-required-count.r142-pep7-p165-basic",
+        "math.find-a-narrowest-observed-value-interval-covering-a-required-count.r142-pep7-p165-transfer",
+        "math.recover-a-baseline-period-average-from-a-combined-total-and-a-rate-change.pep-g7u-p124-basic",
+        "math.recover-a-baseline-period-average-from-a-combined-total-and-a-rate-change.pep-g7u-p124-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15694,7 +16600,11 @@
         "math.keep-the-number-of-groups-and-comparison-rules-fixed",
         "math.enumerate-eligible-cut-points-in-sorted-numeric-data",
         "math.decompose-total-squared-deviation-into-within-and-between-groups",
-        "math.optimize-three-adjacent-groups-by-evaluating-pairs-of-cut-points"
+        "math.optimize-three-adjacent-groups-by-evaluating-pairs-of-cut-points",
+        "math.bnu-seven-upper-f-bin-sum",
+        "math.bnu-seven-upper-f-stem-key",
+        "math.bnu-seven-upper-f-stopwatch",
+        "math.bnu-seven-upper-f-age-cut"
       ],
       "questions": [
         "math.calculate-the-within-group-sum-of-squares-using-separate-means.q1",
@@ -15720,7 +16630,15 @@
         "math.select-the-least-within-group-score-instead-of-the-largest-gap.pep-eight-lower-p194-basic",
         "math.select-the-least-within-group-score-instead-of-the-largest-gap.pep-eight-lower-p194-transfer",
         "math.enumerate-eligible-cut-points-in-sorted-numeric-data.q2",
-        "math.select-the-least-within-group-score-instead-of-the-largest-gap.q2"
+        "math.select-the-least-within-group-score-instead-of-the-largest-gap.q2",
+        "math.bnu-seven-upper-f-bin-sum.r350-p180-basic",
+        "math.bnu-seven-upper-f-bin-sum.r350-p180-transfer",
+        "math.bnu-seven-upper-f-stem-key.r350-p187-basic",
+        "math.bnu-seven-upper-f-stem-key.r350-p187-transfer",
+        "math.bnu-seven-upper-f-stopwatch.r350-p189-basic",
+        "math.bnu-seven-upper-f-stopwatch.r350-p189-transfer",
+        "math.bnu-seven-upper-f-age-cut.r350-p197-basic",
+        "math.bnu-seven-upper-f-age-cut.r350-p197-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15742,7 +16660,12 @@
         "math.compare-histogram-shapes-only-after-aligning-bins-and-scale",
         "math.match-a-histogram-and-boxplot-using-supported-distribution-features",
         "math.unequal-bin-width-frequency-is-rectangle-area",
-        "math.find-aggregate-publication-details-that-can-expose-single-records"
+        "math.find-aggregate-publication-details-that-can-expose-single-records",
+        "math.check-sample-size-when-changing-histogram-width",
+        "math.bnu-seven-upper-f-dot-loss",
+        "math.bnu-seven-upper-f-two-charts",
+        "math.bnu-seven-upper-f-boundary",
+        "math.bnu-seven-upper-f-hist-tail"
       ],
       "questions": [
         "math.build-binned-frequency-table-and-reconcile-row-counts.q1",
@@ -15789,7 +16712,17 @@
         "math.unequal-bin-width-frequency-is-rectangle-area.q2",
         "math.unequal-bin-width-frequency-is-rectangle-area.q4",
         "math.find-aggregate-publication-details-that-can-expose-single-records.q2",
-        "math.find-aggregate-publication-details-that-can-expose-single-records.q4"
+        "math.find-aggregate-publication-details-that-can-expose-single-records.q4",
+        "math.check-sample-size-when-changing-histogram-width.pep-seven-lower-chapter-review-p179-basic",
+        "math.check-sample-size-when-changing-histogram-width.pep-seven-lower-chapter-review-p179-transfer",
+        "math.bnu-seven-upper-f-dot-loss.r350-p165-basic",
+        "math.bnu-seven-upper-f-dot-loss.r350-p165-transfer",
+        "math.bnu-seven-upper-f-two-charts.r350-p179-basic",
+        "math.bnu-seven-upper-f-two-charts.r350-p179-transfer",
+        "math.bnu-seven-upper-f-boundary.r350-p181-basic",
+        "math.bnu-seven-upper-f-boundary.r350-p181-transfer",
+        "math.bnu-seven-upper-f-hist-tail.r350-p186-basic",
+        "math.bnu-seven-upper-f-hist-tail.r350-p186-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15805,7 +16738,17 @@
         "math.estimate-population-spread-from-comparable-sample-variances",
         "math.restore-the-full-frame-between-rounds-and-compare-sample-means-to-a-known-class-mean",
         "math.survey-define-population-observation-unit-and-target-window",
-        "math.survey-estimate-population-count-with-sample-proportion"
+        "math.survey-estimate-population-count-with-sample-proportion",
+        "math.distinguish-simple-random-selection-from-guaranteed-balance-in-one-realized-sample",
+        "math.require-an-eligible-comparison-record-before-asking-a-relative-survey-item",
+        "math.estimate-bag-use-from-household-averages",
+        "math.distinguish-sample-size-from-representativeness",
+        "math.estimate-batch-from-sample-yield",
+        "math.bnu-seven-upper-f-poll-base",
+        "math.bnu-seven-upper-f-location",
+        "math.bnu-seven-upper-f-classes",
+        "math.bnu-seven-upper-f-coverage",
+        "math.bnu-seven-upper-f-fans-bias"
       ],
       "questions": [
         "math.survey-define-population-observation-unit-and-target-window.q1",
@@ -15826,7 +16769,27 @@
         "math.distinguish-group-midpoint-approximation-from-sampling-uncertainty.pep8l-statistics-p156-basic",
         "math.distinguish-group-midpoint-approximation-from-sampling-uncertainty.pep8l-statistics-p156-transfer",
         "math.restore-the-full-frame-between-rounds-and-compare-sample-means-to-a-known-class-mean.pep7l-statistical-evidence-p182-basic",
-        "math.restore-the-full-frame-between-rounds-and-compare-sample-means-to-a-known-class-mean.pep7l-statistical-evidence-p182-transfer"
+        "math.restore-the-full-frame-between-rounds-and-compare-sample-means-to-a-known-class-mean.pep7l-statistical-evidence-p182-transfer",
+        "math.distinguish-simple-random-selection-from-guaranteed-balance-in-one-realized-sample.r147-pep7-p184-basic",
+        "math.distinguish-simple-random-selection-from-guaranteed-balance-in-one-realized-sample.r147-pep7-p184-transfer",
+        "math.require-an-eligible-comparison-record-before-asking-a-relative-survey-item.r147-pep7-p184-basic",
+        "math.require-an-eligible-comparison-record-before-asking-a-relative-survey-item.r147-pep7-p184-transfer",
+        "math.estimate-bag-use-from-household-averages.pep-seven-lower-chapter-review-p158-basic",
+        "math.estimate-bag-use-from-household-averages.pep-seven-lower-chapter-review-p158-transfer",
+        "math.distinguish-sample-size-from-representativeness.pep-seven-lower-chapter-review-p181-basic",
+        "math.distinguish-sample-size-from-representativeness.pep-seven-lower-chapter-review-p181-transfer",
+        "math.estimate-batch-from-sample-yield.bnu-seven-lower-chapter-review-p70-basic",
+        "math.estimate-batch-from-sample-yield.bnu-seven-lower-chapter-review-p70-transfer",
+        "math.bnu-seven-upper-f-poll-base.r350-p169-basic",
+        "math.bnu-seven-upper-f-poll-base.r350-p169-transfer",
+        "math.bnu-seven-upper-f-location.r350-p171-basic",
+        "math.bnu-seven-upper-f-location.r350-p171-transfer",
+        "math.bnu-seven-upper-f-classes.r350-p172-basic",
+        "math.bnu-seven-upper-f-classes.r350-p172-transfer",
+        "math.bnu-seven-upper-f-coverage.r350-p173-basic",
+        "math.bnu-seven-upper-f-coverage.r350-p173-transfer",
+        "math.bnu-seven-upper-f-fans-bias.r350-p193-basic",
+        "math.bnu-seven-upper-f-fans-bias.r350-p193-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15887,7 +16850,13 @@
         "math.find-the-first-observed-lead-change-in-paired-annual-series-and-bound-the-date",
         "math.group-location-observations-only-with-a-comparable-time-window",
         "math.read-a-paired-scatterplot-when-lower-time-means-faster",
-        "math.trend-point-pattern-describes-association-not-cause"
+        "math.trend-point-pattern-describes-association-not-cause",
+        "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total",
+        "math.distinguish-a-reduction-target-from-net-zero",
+        "math.bnu-seven-upper-f-chart-match",
+        "math.bnu-seven-upper-f-crop-axis",
+        "math.bnu-seven-upper-f-stacked-share",
+        "math.bnu-seven-upper-f-report-limit"
       ],
       "questions": [
         "math.group-location-observations-only-with-a-comparable-time-window.q1",
@@ -15910,7 +16879,19 @@
         "math.choose-the-smallest-inclusive-usage-limit-covering-a-target-sample-share-and-check-ties.pep7l-statistical-evidence-p186-transfer",
         "math.compare-a-live-data-summary-with-a-fixed-snapshot-cutoff.q4",
         "math.group-location-observations-only-with-a-comparable-time-window.q4",
-        "math.read-a-paired-scatterplot-when-lower-time-means-faster.q2"
+        "math.read-a-paired-scatterplot-when-lower-time-means-faster.q2",
+        "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total.r142-pep7-p177-basic",
+        "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total.r142-pep7-p177-transfer",
+        "math.distinguish-a-reduction-target-from-net-zero.pep-seven-lower-chapter-review-p146-basic",
+        "math.distinguish-a-reduction-target-from-net-zero.pep-seven-lower-chapter-review-p146-transfer",
+        "math.bnu-seven-upper-f-chart-match.r350-p183-basic",
+        "math.bnu-seven-upper-f-chart-match.r350-p183-transfer",
+        "math.bnu-seven-upper-f-crop-axis.r350-p191-basic",
+        "math.bnu-seven-upper-f-crop-axis.r350-p191-transfer",
+        "math.bnu-seven-upper-f-stacked-share.r350-p196-basic",
+        "math.bnu-seven-upper-f-stacked-share.r350-p196-transfer",
+        "math.bnu-seven-upper-f-report-limit.r350-p198-basic",
+        "math.bnu-seven-upper-f-report-limit.r350-p198-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15925,7 +16906,13 @@
         "math.compare-daylight-seasonal-amplitudes-on-matched-dates",
         "math.daylight-compare-date-trend-versus-duration-frequency-distribution",
         "math.draw-trend-line-through-overall-pattern-not-every-dot",
-        "math.read-stabilization-with-fluctuation-in-a-cumulative-frequency-trace"
+        "math.read-stabilization-with-fluctuation-in-a-cumulative-frequency-trace",
+        "math.estimate-between-neighboring-samples-on-a-time-line-chart",
+        "math.bnu-seven-upper-f-observed",
+        "math.bnu-seven-upper-f-dual-scale",
+        "math.bnu-seven-upper-f-increase",
+        "math.bnu-seven-upper-f-season-total",
+        "math.bnu-seven-upper-f-rebound"
       ],
       "questions": [
         "math.draw-trend-line-through-overall-pattern-not-every-dot.q1",
@@ -15942,7 +16929,19 @@
         "math.daylight-compare-date-trend-versus-duration-frequency-distribution.q3",
         "math.daylight-compare-date-trend-versus-duration-frequency-distribution.q4",
         "math.align-different-unit-time-series-by-year-and-compare-only-within-series-changes.pep7l-statistical-evidence-p186-basic",
-        "math.align-different-unit-time-series-by-year-and-compare-only-within-series-changes.pep7l-statistical-evidence-p186-transfer"
+        "math.align-different-unit-time-series-by-year-and-compare-only-within-series-changes.pep7l-statistical-evidence-p186-transfer",
+        "math.estimate-between-neighboring-samples-on-a-time-line-chart.pep7l-p174-basic",
+        "math.estimate-between-neighboring-samples-on-a-time-line-chart.pep7l-p174-transfer",
+        "math.bnu-seven-upper-f-observed.r350-p182-basic",
+        "math.bnu-seven-upper-f-observed.r350-p182-transfer",
+        "math.bnu-seven-upper-f-dual-scale.r350-p184-basic",
+        "math.bnu-seven-upper-f-dual-scale.r350-p184-transfer",
+        "math.bnu-seven-upper-f-increase.r350-p185-basic",
+        "math.bnu-seven-upper-f-increase.r350-p185-transfer",
+        "math.bnu-seven-upper-f-season-total.r350-p192-basic",
+        "math.bnu-seven-upper-f-season-total.r350-p192-transfer",
+        "math.bnu-seven-upper-f-rebound.r350-p195-basic",
+        "math.bnu-seven-upper-f-rebound.r350-p195-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15983,7 +16982,12 @@
         "math.read-a-frequency-table-by-lot-when-the-random-draw-selects-one-lot",
         "math.build-a-simple-inheritance-table-with-equal-parental-contributions",
         "math.compare-win-shares-when-a-tied-round-is-replayed",
-        "math.distinguish-zero-observed-hits-from-an-impossible-event"
+        "math.distinguish-zero-observed-hits-from-an-impossible-event",
+        "math.allocate-an-interrupted-race-by-the-chances-of-winning-the-remaining-rounds",
+        "math.find-the-forward-count-needed-for-a-random-walk-with-unequal-step-lengths",
+        "math.count-union-with-shared-outcomes",
+        "math.integer-cutoff-random-outcomes",
+        "math.grid-landing-by-area"
       ],
       "questions": [
         "math.encode-a-random-event-as-a-set-of-basic-outcomes.q1",
@@ -16095,7 +17099,17 @@
         "math.compare-win-shares-when-a-tied-round-is-replayed.q2",
         "math.compare-win-shares-when-a-tied-round-is-replayed.q4",
         "math.design-a-spinner-by-converting-target-proportions-to-total-angles.q2",
-        "math.distinguish-zero-observed-hits-from-an-impossible-event.q4"
+        "math.distinguish-zero-observed-hits-from-an-impossible-event.q4",
+        "math.allocate-an-interrupted-race-by-the-chances-of-winning-the-remaining-rounds.bnu7l-probability-p69-basic",
+        "math.allocate-an-interrupted-race-by-the-chances-of-winning-the-remaining-rounds.bnu7l-probability-p69-transfer",
+        "math.find-the-forward-count-needed-for-a-random-walk-with-unequal-step-lengths.bnu7l-probability-p83-basic",
+        "math.find-the-forward-count-needed-for-a-random-walk-with-unequal-step-lengths.bnu7l-probability-p83-transfer",
+        "math.count-union-with-shared-outcomes.bnu-seven-lower-chapter-review-p73-basic",
+        "math.count-union-with-shared-outcomes.bnu-seven-lower-chapter-review-p73-transfer",
+        "math.integer-cutoff-random-outcomes.bnu-seven-lower-chapter-review-p77-basic",
+        "math.integer-cutoff-random-outcomes.bnu-seven-lower-chapter-review-p77-transfer",
+        "math.grid-landing-by-area.bnu-seven-lower-chapter-review-p82-basic",
+        "math.grid-landing-by-area.bnu-seven-lower-chapter-review-p82-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -16121,7 +17135,9 @@
         "math.compare-forecast-probability-with-relative-occurrences-over-many-comparable-cases",
         "math.use-repeated-simulation-runs-to-check-an-enumerated-probability",
         "math.estimate-pi-from-uniform-dots-in-an-inscribed-circle",
-        "math.reason-about-the-next-independent-trial-after-a-run"
+        "math.reason-about-the-next-independent-trial-after-a-run",
+        "math.forecast-chance-not-duration",
+        "math.recover-trial-count-from-ratio"
       ],
       "questions": [
         "math.read-stabilization-with-fluctuation-in-a-cumulative-frequency-trace.q1",
@@ -16177,7 +17193,11 @@
         "math.test-for-consistent-randomizer-bias-by-comparing-independent-batches.q4",
         "math.distinguish-zero-observed-hits-from-an-impossible-event.q2",
         "math.reason-about-the-next-independent-trial-after-a-run.q2",
-        "math.reason-about-the-next-independent-trial-after-a-run.q4"
+        "math.reason-about-the-next-independent-trial-after-a-run.q4",
+        "math.forecast-chance-not-duration.bnu-seven-lower-chapter-review-p59-basic",
+        "math.forecast-chance-not-duration.bnu-seven-lower-chapter-review-p59-transfer",
+        "math.recover-trial-count-from-ratio.bnu-seven-lower-chapter-review-p66-basic",
+        "math.recover-trial-count-from-ratio.bnu-seven-lower-chapter-review-p66-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -16200,7 +17220,12 @@
         "math.enumerate-cylinder-packing-layers-and-keep-the-vertical-factor-distinct",
         "math.test-allowed-rectangular-product-orientations-before-optimizing-a-packing-grid",
         "math.check-a-sports-field-layout-against-the-entire-available-width-and-length",
-        "math.unroll-cylinder-shortest-route-with-prescribed-winding"
+        "math.unroll-cylinder-shortest-route-with-prescribed-winding",
+        "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs",
+        "math.combine-field-production-by-multiplying-each-area-by-its-own-yield-rate",
+        "math.compare-three-irrigation-amounts-with-one-baseline",
+        "math.bnu-seven-upper-roll",
+        "math.bnu-seven-upper-stairs"
       ],
       "questions": [
         "math.linear-model-meeting-and-catching-up-same-clock.q1",
@@ -16238,7 +17263,17 @@
         "math.linear-model-meeting-and-catching-up-same-clock.q2",
         "math.minimize-closed-box-area-among-single-layer-aligned-cylinder-factor-pairs.q2",
         "math.shortest-perpendicular-bridge-between-parallel-banks-by-translation.q2",
-        "math.solar-noon-midpoint-as-symmetric-daylight-model.q4"
+        "math.solar-noon-midpoint-as-symmetric-daylight-model.q4",
+        "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs.r142-pep7-p100-basic",
+        "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs.r142-pep7-p100-transfer",
+        "math.combine-field-production-by-multiplying-each-area-by-its-own-yield-rate.pep-g7u-p73-basic",
+        "math.combine-field-production-by-multiplying-each-area-by-its-own-yield-rate.pep-g7u-p73-transfer",
+        "math.compare-three-irrigation-amounts-with-one-baseline.pep-seven-upper-chapter-review-p130-basic",
+        "math.compare-three-irrigation-amounts-with-one-baseline.pep-seven-upper-chapter-review-p130-transfer",
+        "math.bnu-seven-upper-roll.r350-p87-basic",
+        "math.bnu-seven-upper-roll.r350-p87-transfer",
+        "math.bnu-seven-upper-stairs.r350-p158-basic",
+        "math.bnu-seven-upper-stairs.r350-p158-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -16257,7 +17292,12 @@
         "math.separate-timetable-observations-from-distance-estimates-in-a-rail-report",
         "math.evaluate-a-paper-strip-pentagon-by-separating-measurement-variation-from-geometric-proof",
         "math.compare-packaging-material-mass-by-area-thickness-and-material-density",
-        "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout"
+        "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout",
+        "math.compare-average-fall-distance-as-an-inverse-indicator-of-reaction-speed",
+        "math.compute-an-average-daily-shift-in-a-clock-time-without-inferring-every-day",
+        "math.fit-a-long-jump-plan-on-grid-paper",
+        "math.audit-a-field-plan-against-its-written-dimensions",
+        "math.verify-sunset-switching-by-location-and-date"
       ],
       "questions": [
         "math.locate-thin-plate-center-by-two-plumb-lines-and-check.q1",
@@ -16286,7 +17326,17 @@
         "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout.pep-eight-upper-p26-basic",
         "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout.pep-eight-upper-p26-transfer",
         "math.compare-observed-associations-within-matched-conditions.q4",
-        "math.compare-packaging-material-mass-by-area-thickness-and-material-density.q2"
+        "math.compare-packaging-material-mass-by-area-thickness-and-material-density.q2",
+        "math.compare-average-fall-distance-as-an-inverse-indicator-of-reaction-speed.r147-pep7-p182-basic",
+        "math.compare-average-fall-distance-as-an-inverse-indicator-of-reaction-speed.r147-pep7-p182-transfer",
+        "math.compute-an-average-daily-shift-in-a-clock-time-without-inferring-every-day.r147-pep7-p189-basic",
+        "math.compute-an-average-daily-shift-in-a-clock-time-without-inferring-every-day.r147-pep7-p189-transfer",
+        "math.fit-a-long-jump-plan-on-grid-paper.pep-seven-upper-chapter-review-p191-basic",
+        "math.fit-a-long-jump-plan-on-grid-paper.pep-seven-upper-chapter-review-p191-transfer",
+        "math.audit-a-field-plan-against-its-written-dimensions.pep-seven-upper-chapter-review-p192-basic",
+        "math.audit-a-field-plan-against-its-written-dimensions.pep-seven-upper-chapter-review-p192-transfer",
+        "math.verify-sunset-switching-by-location-and-date.pep-seven-lower-chapter-review-p192-basic",
+        "math.verify-sunset-switching-by-location-and-date.pep-seven-lower-chapter-review-p192-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -19928,7 +20978,11 @@
         "math.weighted-average-frequency",
         "math.encode-a-random-event-as-a-set-of-basic-outcomes",
         "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges",
-        "math.positional-numerals-base-and-place-value"
+        "math.positional-numerals-base-and-place-value",
+        "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing",
+        "math.interpret-the-same-digit-string-in-two-positional-bases",
+        "math.convert-an-octal-string-by-positional-expansion",
+        "math.document-and-cross-check-a-base-conversion"
       ],
       "questions": [
         "math.equation-word-model-choose-unknown-and-translate-equality.q1",
@@ -19943,7 +20997,15 @@
         "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges.q4",
         "math.positional-numerals-base-and-place-value.q2",
         "math.positional-numerals-base-and-place-value.q4",
-        "math.positional-numerals-base-and-place-value.q5"
+        "math.positional-numerals-base-and-place-value.q5",
+        "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing.r132-basic",
+        "math.trace-every-other-vertex-to-see-whether-a-star-path-visits-all-vertices-before-closing.r132-transfer",
+        "math.interpret-the-same-digit-string-in-two-positional-bases.pep-seven-upper-chapter-review-p63-basic",
+        "math.interpret-the-same-digit-string-in-two-positional-bases.pep-seven-upper-chapter-review-p63-transfer",
+        "math.convert-an-octal-string-by-positional-expansion.pep-seven-upper-chapter-review-p66-basic",
+        "math.convert-an-octal-string-by-positional-expansion.pep-seven-upper-chapter-review-p66-transfer",
+        "math.document-and-cross-check-a-base-conversion.pep-seven-upper-chapter-review-p67-basic",
+        "math.document-and-cross-check-a-base-conversion.pep-seven-upper-chapter-review-p67-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
