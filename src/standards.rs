@@ -4630,6 +4630,18 @@ fn check_english_page_practice(
                 ),
             ],
         ),
+        asset if asset == FLTRP_SENIOR_SELECTIVE3.asset => (
+            "fltrp-selective-three-source",
+            &[
+                ("Unit 1 Face values", &[3, 4, 8, 11, 12, 15]),
+                ("Unit 2 A life’s work", &[19, 20, 25, 27, 28, 31]),
+                ("Unit 3 War and peace", &[35, 36, 40, 43, 44, 47]),
+                ("Unit 4 A glimpse of the future", &[51, 52, 56, 59, 60, 63]),
+                ("Unit 5 Learning from nature", &[67, 68, 73, 75, 76, 79]),
+                ("Unit 6 Nature in words", &[83, 84, 89, 91, 92, 95]),
+                ("Learning aid", &[109, 112, 116, 119, 124]),
+            ],
+        ),
         _ => return Ok(0),
     };
     let mut pending = BTreeMap::new();

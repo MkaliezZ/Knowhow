@@ -1987,6 +1987,21 @@
             "chemistry.filter-solid.pep-required-two-r317-p106-basic",
             "chemistry.filter-solid.pep-required-two-r317-p106-transfer"
           ]
+        },
+        {
+          "name": "人教版（五四学制·2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第二单元 溶液 · 五四学制原页研读",
+          "chapter": "实验活动3 · 第56页 · 用过滤分离不溶固体",
+          "location": "印刷第 56 页（PDF 文件第 61 页）。从固体和液体去向表核对分离结果。未溶的固体和已溶的成分在记录中分属不同部分。",
+          "reference": "https://jks-ai.bdfz.net/pdf/85fcce9b-ed0c-44cd-aa3a-e46ab38d5dab#page=61",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=85fcce9b-ed0c-44cd-aa3a-e46ab38d5dab&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.filter-solid.q1",
+            "chemistry.filter-solid.q2"
+          ]
         }
       ]
     },
@@ -3491,6 +3506,36 @@
           "diagnostic_questions": [
             "chemistry.concentration-fraction.pep-nine-lower-r328-p54-basic",
             "chemistry.concentration-fraction.pep-nine-lower-r328-p54-transfer"
+          ]
+        },
+        {
+          "name": "人教版（五四学制·2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第二单元 溶液 · 五四学制原页研读",
+          "chapter": "课题3 溶质的质量分数 · 第46页 · 根据溶质和溶液质量计算质量分数",
+          "location": "印刷第 46 页（PDF 文件第 51 页）。质量分数里的分母包含溶质和溶剂。读标签时先圈出溶液总质量，再找溶质质量。",
+          "reference": "https://jks-ai.bdfz.net/pdf/85fcce9b-ed0c-44cd-aa3a-e46ab38d5dab#page=51",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=85fcce9b-ed0c-44cd-aa3a-e46ab38d5dab&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.concentration-fraction.q1",
+            "chemistry.concentration-fraction.q2"
+          ]
+        },
+        {
+          "name": "人教版（五四学制·2022课标）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第二单元 溶液 · 五四学制原页研读",
+          "chapter": "复习与提高 · 第54页 · 根据溶质和溶液质量计算质量分数",
+          "location": "印刷第 54 页（PDF 文件第 59 页）。新页开头承接溶解度曲线问题，后面出现溶液组成的定量记录。要看清给出的百分数是针对哪一份溶液。",
+          "reference": "https://jks-ai.bdfz.net/pdf/85fcce9b-ed0c-44cd-aa3a-e46ab38d5dab#page=59",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=85fcce9b-ed0c-44cd-aa3a-e46ab38d5dab&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "chemistry.concentration-fraction.pep54-nine-r359-p54-basic",
+            "chemistry.concentration-fraction.pep54-nine-r359-p54-transfer"
           ]
         }
       ]
@@ -8225,6 +8270,32 @@
       "hint": "区分栏目名称和栏目中填写的内容。",
       "feedback": "只画栏目就能说明版面结构，展示真实号码和照片并无必要。",
       "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.concentration-fraction.pep54-nine-r359-p54-basic",
+      "topic": "chemistry.concentration-fraction",
+      "prompt": "标签甲写每80克溶液中含溶质12克，标签乙写溶质质量分数为18%。乙比甲高多少个百分点？",
+      "hint": "先把甲换算成百分数",
+      "feedback": "甲为12÷80＝15%，两者相差18－15＝3个百分点。",
+      "transfer": false,
+      "type": "number",
+      "value": 3,
+      "tolerance": 0,
+      "unit": "个百分点",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.concentration-fraction.pep54-nine-r359-p54-transfer",
+      "topic": "chemistry.concentration-fraction",
+      "prompt": "展板上甲样品的总质量是乙的两倍，两者所含同种溶质的质量相同且都大于零。甲的溶质质量分数是乙的多少倍？",
+      "hint": "观察分母变为几倍",
+      "feedback": "分子相同而分母加倍，比值变为原来的一半。",
+      "transfer": true,
+      "type": "number",
+      "value": 0.5,
+      "tolerance": 0,
+      "unit": "倍",
       "textbook_only": true
     }
   ]
