@@ -409522,6 +409522,526 @@
       "case_sensitive": true,
       "hint": "栏目记录地点，不填描述人物的词。",
       "feedback": "Country of lending museum 对应 Vietnam。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-crisp",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“These crackers snap when you bite them. They stay ___ in a sealed tin.” 根据口感提示，填一个以 cr 开头、表示“酥脆的”的五字母形容词。",
+      "transfer": true,
+      "accepted": [
+        "crisp"
+      ],
+      "case_sensitive": true,
+      "hint": "根据第一句判断咬下去时的质地。",
+      "feedback": "咬下去会咔嚓断开，描述的是口感，因此这里用 crisp 表示“酥脆的”。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-tender",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“The carrots were so tender that I could cut them with a spoon.” 从原文找出表示“软嫩的”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "tender"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "用勺子就能切开，因此这里用 tender 表示“软嫩的”。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-token",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“As a token of friendship, we exchanged small flags.” 从原文找出表示“象征友谊的信物”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "token"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "互赠小旗表达友谊，因此这里用 token 表示“象征友谊的信物”。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-perseverance",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“It took perseverance to finish the race after falling twice.” 从原文找出表示“坚持不懈”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "perseverance"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "摔倒两次仍跑完全程，因此这里用 perseverance 表示“坚持不懈”。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-preliminary",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“These preliminary figures may change when the last votes arrive.” 从原文找出表示“初步的”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "preliminary"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "还有选票没到，数字可能变化，因此这里用 preliminary 表示“初步的”。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-probe",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“The reporter decided to probe the cause of the delay by interviewing passengers.” 从原文找出表示“深入调查”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "probe"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "通过访谈追查延误原因，因此这里用 probe 表示“深入调查”。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-tactile",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“The tactile map has raised lines you can follow with your fingers.” 从原文找出表示“可通过触摸感知的”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "tactile"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "凸起的线条能用手指摸出来，因此这里用 tactile 表示“可通过触摸感知的”。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-dissolve",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“Stir until the salt crystals dissolve and are no longer visible in the water.” 从原文找出表示“溶解”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "dissolve"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "盐晶体在水中逐渐看不见了，因此这里用 dissolve 表示“溶解”。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-in-the-meantime",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“The bus is due in ten minutes. We can check the route in the meantime.” 从原文找出表示“在此期间”的连续三个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "in the meantime"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "等车的十分钟可以用来查路线，因此这里用 in the meantime 表示“在此期间”。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-envoy",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“The king sent an envoy to speak on his behalf at the meeting.” 从原文找出表示“使者”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "envoy"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "受派遣并代表国王发言，因此这里用 envoy 表示“使者”。"
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.r482-wavelength",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "type": "text",
+      "prompt": "“The distance between successive crests is the wavelength of a wave.” 从原文找出表示“波长”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "wavelength"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "量的是相邻两个波峰之间的距离，因此这里用 wavelength 表示“波长”。"
+    },
+    {
+      "id": "english.cite-visible-and-attributed-evidence-in-an-english-artwork-guide.r482-embroidery",
+      "topic": "english.cite-visible-and-attributed-evidence-in-an-english-artwork-guide",
+      "type": "text",
+      "prompt": "“The flowers on the collar are embroidery, made with a needle and silk thread.” 从原文找出表示“刺绣”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "embroidery"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "领口花纹是用针和丝线绣出的，因此这里用 embroidery 表示“刺绣”。"
+    },
+    {
+      "id": "english.heritage-repair-report-compare-authenticity-access-and-evidence.r482-artisan",
+      "topic": "english.heritage-repair-report-compare-authenticity-access-and-evidence",
+      "type": "text",
+      "prompt": "“An artisan shaped each cup by hand on a pottery wheel.” 从原文找出表示“手工艺人”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "artisan"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "用手拉坯制作杯子，因此这里用 artisan 表示“手工艺人”。"
+    },
+    {
+      "id": "english.heritage-repair-report-compare-authenticity-access-and-evidence.r482-courtyard",
+      "topic": "english.heritage-repair-report-compare-authenticity-access-and-evidence",
+      "type": "text",
+      "prompt": "“The four wings of the building surround an open courtyard.” 从原文找出表示“庭院”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "courtyard"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "四面建筑围出露天空间，因此这里用 courtyard 表示“庭院”。"
+    },
+    {
+      "id": "english.interpret-accent-and-usage-labels-in-an-english-dictionary.r482-yoghurt",
+      "topic": "english.interpret-accent-and-usage-labels-in-an-english-dictionary",
+      "type": "text",
+      "prompt": "“For breakfast I mixed plain yoghurt, a thick sour milk product, with oats.” 从原文找出表示“酸奶”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "yoghurt"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "浓稠、带酸味的乳制品，因此这里用 yoghurt 表示“酸奶”。"
+    },
+    {
+      "id": "english.qualify-an-english-environmental-claim-with-matched-boundaries.r482-renewable",
+      "topic": "english.qualify-an-english-environmental-claim-with-matched-boundaries",
+      "type": "text",
+      "prompt": "“Wind is a renewable resource because nature continually replenishes it.” 从原文找出表示“可再生的”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "renewable"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "自然过程能不断补充这种资源，因此这里用 renewable 表示“可再生的”。"
+    },
+    {
+      "id": "english.test-demand-and-viability-in-an-english-student-venture-pitch.r482-at-the-expense-of",
+      "topic": "english.test-demand-and-viability-in-an-english-student-venture-pitch",
+      "type": "text",
+      "prompt": "“The hotel added more rooms at the expense of its garden, which shrank by half.” 从原文找出表示“以牺牲……为代价”的连续四个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "at the expense of"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "客房增加，花园面积却减半，因此这里用 at the expense of 表示“以牺牲……为代价”。"
+    },
+    {
+      "id": "english.adulthood-rule-and-readiness.r482-approval",
+      "topic": "english.adulthood-rule-and-readiness",
+      "type": "text",
+      "prompt": "“We need written approval from the principal before the trip can go ahead.” 从原文找出表示“批准”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "approval"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "出发前要取得校长书面同意，因此这里用 approval 表示“批准”。"
+    },
+    {
+      "id": "english.appearance-claim-and-self-report.r482-compassion",
+      "topic": "english.appearance-claim-and-self-report",
+      "type": "text",
+      "prompt": "“Out of compassion for the stranded passengers, neighbours offered them beds.” 从原文找出表示“同情与关怀”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "compassion"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "体谅滞留旅客的处境并提供住处，因此这里用 compassion 表示“同情与关怀”。"
+    },
+    {
+      "id": "english.appearance-claim-and-self-report.r482-stereotype",
+      "topic": "english.appearance-claim-and-self-report",
+      "type": "text",
+      "prompt": "“The belief that all artists are untidy is a stereotype, not a description of each artist.” 从原文找出表示“刻板印象”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "stereotype"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "把同一特征套在所有人身上，因此这里用 stereotype 表示“刻板印象”。"
+    },
+    {
+      "id": "english.compare-natural-mystery-claims-by-source-and-test.r482-investigation",
+      "topic": "english.compare-natural-mystery-claims-by-source-and-test",
+      "type": "text",
+      "prompt": "“The missing receipts led to an investigation into how the money was spent.” 从原文找出表示“调查”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "investigation"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "追查款项的实际用途，因此这里用 investigation 表示“调查”。"
+    },
+    {
+      "id": "english.cross-community-cooperation-role-attribution.r482-assist",
+      "topic": "english.cross-community-cooperation-role-attribution",
+      "type": "text",
+      "prompt": "“Two volunteers will assist guests by carrying their bags.” 从原文找出表示“帮助”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "assist"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "志愿者替来宾提包，因此这里用 assist 表示“帮助”。"
+    },
+    {
+      "id": "english.cross-community-cooperation-role-attribution.r482-inclusive",
+      "topic": "english.cross-community-cooperation-role-attribution",
+      "type": "text",
+      "prompt": "“The inclusive workshop welcomes beginners and experts alike.” 从原文找出表示“包容的”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "inclusive"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "不同经验水平的人都能参加，因此这里用 inclusive 表示“包容的”。"
+    },
+    {
+      "id": "english.cultural-symbol-and-caption-evidence.r482-scroll",
+      "topic": "english.cultural-symbol-and-caption-evidence",
+      "type": "text",
+      "prompt": "“The guide unrolled a long paper scroll to reveal a landscape.” 从原文找出表示“卷轴”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "scroll"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "长纸展开后显出山水画，因此这里用 scroll 表示“卷轴”。"
+    },
+    {
+      "id": "english.describe-a-changing-view-with-time-place-and-sensory-evidence.r482-atop",
+      "topic": "english.describe-a-changing-view-with-time-place-and-sensory-evidence",
+      "type": "text",
+      "prompt": "“A weather vane turns atop the tower, higher than the roof.” 从原文找出表示“在……顶上”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "atop"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "风向标高于屋顶，因此这里用 atop 表示“在……顶上”。"
+    },
+    {
+      "id": "english.describe-a-changing-view-with-time-place-and-sensory-evidence.r482-dew",
+      "topic": "english.describe-a-changing-view-with-time-place-and-sensory-evidence",
+      "type": "text",
+      "prompt": "“At sunrise, tiny drops of dew glistened on the grass after a rainless night.” 从原文找出表示“露水”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "dew"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "夜里无雨，清晨草上有小水珠，因此这里用 dew 表示“露水”。"
+    },
+    {
+      "id": "english.describe-a-changing-view-with-time-place-and-sensory-evidence.r482-fade",
+      "topic": "english.describe-a-changing-view-with-time-place-and-sensory-evidence",
+      "type": "text",
+      "prompt": "“The red ink began to fade in sunlight and soon looked pale pink.” 从原文找出表示“褪色”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "fade"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "红色逐渐变浅，因此这里用 fade 表示“褪色”。"
+    },
+    {
+      "id": "english.describe-a-changing-view-with-time-place-and-sensory-evidence.r482-waterfront",
+      "topic": "english.describe-a-changing-view-with-time-place-and-sensory-evidence",
+      "type": "text",
+      "prompt": "“We walked along the waterfront, passing boats tied beside the riverbank.” 从原文找出表示“滨水地带”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "waterfront"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "沿河岸经过停泊的小船，因此这里用 waterfront 表示“滨水地带”。"
+    },
+    {
+      "id": "english.ecosystem-recovery-compare-baseline-and-outcomes.r482-erosion",
+      "topic": "english.ecosystem-recovery-compare-baseline-and-outcomes",
+      "type": "text",
+      "prompt": "“Years of erosion by waves have worn away part of the cliff.” 从原文找出表示“侵蚀”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "erosion"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "海浪长期作用使崖壁缺失一部分，因此这里用 erosion 表示“侵蚀”。"
+    },
+    {
+      "id": "english.ecosystem-recovery-compare-baseline-and-outcomes.r482-prey",
+      "topic": "english.ecosystem-recovery-compare-baseline-and-outcomes",
+      "type": "text",
+      "prompt": "“The owl caught a mouse and carried its prey back to the nest.” 从原文找出表示“猎物”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "prey"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "这里指猫头鹰捕获的老鼠，因此这里用 prey 表示“猎物”。"
+    },
+    {
+      "id": "english.historical-memory-and-source-voice.r482-solemn",
+      "topic": "english.historical-memory-and-source-voice",
+      "type": "text",
+      "prompt": "“The hall fell silent as the solemn ceremony of remembrance began.” 从原文找出表示“庄严的”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "solemn"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "纪念仪式开始时全场肃静，因此这里用 solemn 表示“庄严的”。"
+    },
+    {
+      "id": "english.nature-inspired-design-feature-function-evidence.r482-tile",
+      "topic": "english.nature-inspired-design-feature-function-evidence",
+      "type": "text",
+      "prompt": "“The builder replaced one cracked square tile in the kitchen floor.” 从原文找出表示“地砖”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "tile"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "厨房地面上的方形铺面材料，因此这里用 tile 表示“地砖”。"
+    },
+    {
+      "id": "english.poem-image-interpretation-compare-two-readings-against-text.r482-reluctant",
+      "topic": "english.poem-image-interpretation-compare-two-readings-against-text",
+      "type": "text",
+      "prompt": "“Mira was reluctant to speak and only agreed after several requests.” 从原文找出表示“不情愿的”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "reluctant"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "多次请求后才同意，因此这里用 reluctant 表示“不情愿的”。"
+    },
+    {
+      "id": "english.poem-image-interpretation-compare-two-readings-against-text.r482-undergrowth",
+      "topic": "english.poem-image-interpretation-compare-two-readings-against-text",
+      "type": "text",
+      "prompt": "“Thick undergrowth covered the forest floor below the tall trees.” 从原文找出表示“林下低矮植被”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "undergrowth"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "植被长在高大树木下方，因此这里用 undergrowth 表示“林下低矮植被”。"
+    },
+    {
+      "id": "english.poem-rhyme-and-rhythm-use-audible-pattern-as-evidence.r482-syllable",
+      "topic": "english.poem-rhyme-and-rhythm-use-audible-pattern-as-evidence",
+      "type": "text",
+      "prompt": "“In the word paper, the first syllable is stressed and the second is not.” 从原文找出表示“音节”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "syllable"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "这个单词的两个发音单位有轻重之分，因此这里用 syllable 表示“音节”。"
+    },
+    {
+      "id": "english.review-tense-through-dated-reference-and-stage.r482-dilemma",
+      "topic": "english.review-tense-through-dated-reference-and-stage",
+      "type": "text",
+      "prompt": "“I faced a dilemma: attend the final or keep my promise to help a friend.” 从原文找出表示“两难处境”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "dilemma"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "两件想做的事无法兼顾，因此这里用 dilemma 表示“两难处境”。"
+    },
+    {
+      "id": "english.career-application-match-requirements-and-transferable-evidence.r482-employer",
+      "topic": "english.career-application-match-requirements-and-transferable-evidence",
+      "type": "text",
+      "prompt": "“The bakery is my employer. It pays my wages every Friday.” 从原文找出表示“雇主”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "employer"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "给说话人发工资的一方，因此这里用 employer 表示“雇主”。"
+    },
+    {
+      "id": "english.career-application-match-requirements-and-transferable-evidence.r482-admission",
+      "topic": "english.career-application-match-requirements-and-transferable-evidence",
+      "type": "text",
+      "prompt": "“Her portfolio won her admission to the art school.” 从原文找出表示“获准入学”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "admission"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "作品集帮助她进入艺术学校，因此这里用 admission 表示“获准入学”。"
+    },
+    {
+      "id": "english.career-application-match-requirements-and-transferable-evidence.r482-trainee",
+      "topic": "english.career-application-match-requirements-and-transferable-evidence",
+      "type": "text",
+      "prompt": "“Each trainee spends a month learning the job under an experienced baker.” 从原文找出表示“受训人员”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "trainee"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "跟着有经验的师傅学习工作，因此这里用 trainee 表示“受训人员”。"
+    },
+    {
+      "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.r482-testimony",
+      "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
+      "type": "text",
+      "prompt": "“The worn steps are testimony to the many visitors who have climbed them.” 从原文找出表示“见证”的一个单词，按原文拼写作答。",
+      "transfer": false,
+      "accepted": [
+        "testimony"
+      ],
+      "case_sensitive": true,
+      "hint": "把中文释义与句中的动作、描述或解释对应起来。",
+      "feedback": "台阶的磨损能说明来访者众多，因此这里用 testimony 表示“见证”。"
     }
   ]
 }
