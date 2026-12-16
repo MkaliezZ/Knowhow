@@ -2,7 +2,17 @@
 
 [简体中文](README.md) · English
 
-## R429 · Practice review and paths across nine subjects
+## R430 · Practice review and paths across nine subjects
+
+### Offline practice bank
+
+Run `python tests/export_core_practice.py . practice.zip` to build the separate practice bank (about 712 MiB). Extract before use and import CSV fields as text to preserve fractions and leading zeros. Match topic IDs with topics.csv from the graph archive and use question IDs to look up answers.
+
+- `student/` contains subject sheets with 128,951 multiple-choice, 10,974 short-answer and 10,473 numerical questions. Keep the figures and audio directories with the sheets.
+- `teacher/` provides keys, acceptable forms or numeric tolerances, hints and explanations. IDs may suggest concepts, so renumber questions before formal assessment.
+- `summary.csv` lists subject totals. The bank includes 1,389 SVG figures and 3,767 WAV files for 3,819 audio questions. It excludes 14 previews.
+
+### Graph and standards
 
 The nine-subject archive now includes optional Grade 1–2 English classroom activities in `english-prep`. Thirteen Table 21 items have paired tasks. A separate weekly viewing log covers the final item. Six recordings, story cards and two narrated clips are included. Classroom observations are tracked separately from online questions.
 

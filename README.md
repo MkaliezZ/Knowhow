@@ -2,7 +2,17 @@
 
 简体中文 · [English](README.en.md)
 
-## R429 · 九科练习核对与关联路径
+## R430 · 九科练习核对与关联路径
+
+### 九科离线练习包
+
+运行 `python tests/export_core_practice.py . practice.zip` 可单独生成完整题库（约 712 MiB）。解压后，按文本格式导入 CSV，保留分数和前导零。按九科图谱 topics.csv 的知识点编号筛选学生题单，按题号查教师答案。
+
+- `student/` 按学科分表，包含 128,951 道单选、10,974 道短答、10,473 道数值题。配图和录音路径相对于此目录。分发时请保留 figures 和 audio 文件夹。
+- `teacher/` 提供正确选项、可接受的短答写法或数值容差，以及提示和解析。题号可能含知识点线索，正式测评请另编序号。
+- `summary.csv` 分科汇总。1,389 道配图题对应 SVG 文件，3,819 道听力题共用 3,767 个 WAV 文件。14 道预览例题不计入。
+
+### 九科图谱与课标
 
 九科包的 `english-prep` 文件夹新增一、二年级可选课堂材料。表 21 的 13 项各有基础和迁移任务，第 14 项单独记录每周视听时长。含 6 段录音、图卡和两段有声短片（[小猫找球](content/practice/english-prep-cat-ball.mp4) · [小熊送围巾](content/practice/english-prep-duck-scarf.mp4)）。课堂表现不计入在线诊断题数。
 
