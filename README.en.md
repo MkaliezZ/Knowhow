@@ -4,6 +4,14 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R383 Interpreting remainders and practicing across four subjects
+
+[Find 141 pairs by textbook page](content/textbooks/five-four-r383.md) in mathematics (grade 2), English (grade 5), biology (grade 7) and civics (grade 8). Three unnumbered English unit openers are located using the contents and adjacent pages.
+
+Each of the 17 new mathematics topics connects to another math topic and to a different subject. For example, a venue admits eight visitors per time slot. With 35 visitors, the remainder means three people need a fifth slot. [17 worked exercises in Chinese](content/textbooks/cross-subject-practice-r383.md) · [Paths and verification](handoff/windows/R383.md)
+
+This preview includes 41,856 topics and developmental goals, 181,117 diagnostic questions and 71,315 links, including 23,633 across subjects. Practice matches 331 of 989 resource identifiers in the saved core catalog by subject. All four books have partial coverage.
+
 ## R382 Shopping budgets and pressure estimates
 
 [Find 141 pairs by printed page](content/textbooks/five-four-r382.md) in mathematics (grade 2), English (grade 5), physics (grade 8) and geography (grade 7). Each page has a basic question and a transfer question. All four books have partial coverage.
