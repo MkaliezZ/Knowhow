@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 38,607 个知识点和发展目标，以及 171,893 道诊断题。62,596 条关系包含 44,430 条学科内关系和 18,166 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 22,534 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 16,964 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,746 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 38,834 个知识点和发展目标，以及 172,347 道诊断题。63,088 条关系包含 44,657 条学科内关系和 18,431 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 22,761 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 17,243 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、历史、生物、物理增加 366 个选练入口。英语辨别一项调查引起了关注，还是已经解决了问题。历史对照两册教材的时间线，区分事件发生的先后。生物学从跑步场景中区分能直接看到的活动和需要更多证据的健康评价。物理按联网路径估算信号传播时间，再与设备处理时间区分。新增 227 个知识点、454 道诊断题和 492 条图谱关系，其中 265 条跨学科。 [外研版高中英语必修第三册](content/textbooks/english-senior-fltrp-required-three-page-practice.md) · [五四学制中国历史第三册与统编八上](content/textbooks/history-junior-pep-54-china-third-page-guide.md) · [苏科版生物学八年级下册](content/textbooks/biology-junior-suke-eight-lower-continuous-reading.md) · [物理与信息技术必修二跨科练习](content/textbooks/physics-yue-it-systems-page-guide.md)
 
 英语、语文、物理、道德与法治增加 223 个选练入口。英语从教室共用场景中找出一条合适的班规。语文把人物已经做过的事与还在设想的事分开。物理沿实际曲线量路程，再与起点到终点的直线距离比较。道德与法治从想掌握的本领出发，选择自己能完成的第一步。新增 223 个知识点、446 道诊断题和 527 条图谱关系，其中 304 条跨学科。 [人教版 PEP 英语四年级下册](content/textbooks/english-pep-four-lower-page-practice.md) · [五四学制统编语文四上和五上选段](content/textbooks/chinese-five-four-reading-evidence.md) · [沪科技版高中物理必修第二册](content/textbooks/physics-shanghai-required-two-guide.md) · [道德与法治三上和六下选段](content/textbooks/civics-learning-and-shared-life.md)
 

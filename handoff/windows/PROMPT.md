@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 22,534 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 22,761 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、历史、生物、物理增加 366 个选练入口。英语辨别一项调查引起了关注，还是已经解决了问题。历史对照两册教材的时间线，区分事件发生的先后。生物学从跑步场景中区分能直接看到的活动和需要更多证据的健康评价。物理按联网路径估算信号传播时间，再与设备处理时间区分。新增 227 个知识点、454 道诊断题和 492 条图谱关系，其中 265 条跨学科。 [外研版高中英语必修第三册](../../content/textbooks/english-senior-fltrp-required-three-page-practice.md) · [五四学制中国历史第三册与统编八上](../../content/textbooks/history-junior-pep-54-china-third-page-guide.md) · [苏科版生物学八年级下册](../../content/textbooks/biology-junior-suke-eight-lower-continuous-reading.md) · [物理与信息技术必修二跨科练习](../../content/textbooks/physics-yue-it-systems-page-guide.md)
 
 英语、语文、物理、道德与法治增加 223 个选练入口。英语从教室共用场景中找出一条合适的班规。语文把人物已经做过的事与还在设想的事分开。物理沿实际曲线量路程，再与起点到终点的直线距离比较。道德与法治从想掌握的本领出发，选择自己能完成的第一步。新增 223 个知识点、446 道诊断题和 527 条图谱关系，其中 304 条跨学科。 [人教版 PEP 英语四年级下册](../../content/textbooks/english-pep-four-lower-page-practice.md) · [五四学制统编语文四上和五上选段](../../content/textbooks/chinese-five-four-reading-evidence.md) · [沪科技版高中物理必修第二册](../../content/textbooks/physics-shanghai-required-two-guide.md) · [道德与法治三上和六下选段](../../content/textbooks/civics-learning-and-shared-life.md)
 

@@ -4585,6 +4585,21 @@ fn check_english_page_practice(
                 ("Grammar", &[106, 107]),
             ],
         ),
+        asset if asset == FLTRP_SENIOR_REQUIRED3.asset => (
+            "fltrp-required-three-source",
+            &[
+                ("Unit 1 Knowing me, knowing you", &[3, 5, 9, 11, 12, 15]),
+                ("Unit 2 Making a difference", &[19, 21, 25, 27, 28, 31]),
+                ("Unit 3 The world of science", &[35, 37, 40, 43, 44, 47]),
+                ("Unit 4 Amazing art", &[51, 53, 57, 59, 60, 63]),
+                ("Unit 5 What an adventure!", &[67, 69, 73, 75, 76, 79]),
+                ("Unit 6 Disaster and hope", &[83, 85, 89, 91, 92, 95]),
+                (
+                    "Learning aid",
+                    &[115, 118, 120, 122, 124, 126, 127, 129, 130, 132, 133],
+                ),
+            ],
+        ),
         _ => return Ok(0),
     };
     let mut pending = BTreeMap::new();
