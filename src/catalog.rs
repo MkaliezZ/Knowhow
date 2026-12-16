@@ -117,7 +117,7 @@ pub struct Edition {
 }
 
 impl Edition {
-    fn has_page_reference(&self) -> bool {
+    pub(crate) fn has_page_reference(&self) -> bool {
         let Some(reference) = self.reference.as_deref() else {
             return false;
         };

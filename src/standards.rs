@@ -8181,6 +8181,84 @@ fn check_senior_vocabulary_pages(graph: &Catalog, requirements: &[Requirement]) 
     Ok(())
 }
 
+// A topic's original source stays intact when a later textbook supplies a question pair.
+fn paired_page_source(standard: &str, origin: &str) -> bool {
+    match standard {
+        "moe-senior-math-2025" => matches!(origin, "math-pep-a42-historical-2008"),
+        "moe-physics-2025" => matches!(
+            origin,
+            "moe-physics-2022"
+                | "pep-junior-physics-nine-2022"
+                | "pep-physics-eight-upper-sound-original-pages-r236"
+                | "pep-physics-junior-eight-lower-mechanics-records-r231"
+                | "physics-jiangsu-eight-lower-page-practice"
+                | "physics-jiangsu-nine-lower-page-practice"
+                | "physics-jiangsu-nine-upper-page-practice"
+                | "physics-jiaoke-eight-upper-page-practice"
+        ),
+        "moe-senior-physics-2025" => matches!(
+            origin,
+            "moe-physics-2025"
+                | "moe-senior-standards"
+                | "pep-physics-selective-three-atomic-original-pages-r221"
+                | "pep-physics-selective-three-glossary-original-pages-r226"
+                | "pep-physics-senior-selective-third-2017"
+        ),
+        "moe-biology-2025" => matches!(
+            origin,
+            "biology-bnu-seven-lower-page-practice"
+                | "biology-jishao-eight-upper-reading"
+                | "biology-jishao-revised-junior-reading-r354"
+                | "biology-jishao-revised-junior-reading-r357"
+                | "biology-north-revised-junior-reading-r354"
+                | "biology-north-revised-junior-reading-r358"
+                | "biology-suke-revised-junior-reading-r354"
+                | "biology-suke-revised-junior-reading-r356"
+                | "hebei-biology-grade7-upper-2022-official-images"
+                | "pep-biology-grade7-lower-2022-platform-pdf"
+                | "pep-biology-grade7-upper-2022-platform-pdf"
+                | "pep-biology-grade8-lower-2022-platform-pdf"
+        ),
+        "moe-senior-biology-2025" => matches!(origin, "moe-biology-2025"),
+        "moe-chemistry-2025" => matches!(
+            origin,
+            "chemistry-beijing-nine-lower-page-practice"
+                | "chemistry-hujiao-nine-upper-page-practice"
+        ),
+        "moe-senior-chemistry-2025" => matches!(
+            origin,
+            "chemistry-sstp-structure-page-practice"
+                | "moe-chemistry-2025"
+                | "moe-senior-standards"
+        ),
+        "moe-civics-2025" => matches!(
+            origin,
+            "civics-pep-eight-upper-social-life-and-responsibility"
+                | "pep-civics-five-four-four-upper-our-class-r247"
+                | "pep-civics-grade2-lower-2022-revised-platform"
+                | "pep-civics-grade2-upper-2022-revised-platform"
+                | "pep-civics-grade3-lower-2022-platform"
+                | "pep-civics-grade5-upper-2022-revised-platform"
+        ),
+        "moe-junior-geography-2025" => matches!(
+            origin,
+            "geography-guangdong-eight-upper-page-practice"
+                | "geography-guangdong-seven-upper-page-practice"
+                | "geography-xiang-eight-upper-page-practice"
+                | "guangdong-geography-grade8-lower-2022-revised"
+                | "hunan-geography-grade8-lower-2022-revised"
+                | "pep-geography-grade7-lower-2022-platform"
+                | "pep-geography-grade8-lower-2022-revised"
+                | "pep-geography-grade8-upper-2022-revised"
+                | "star-map-geography-grade8-lower-2022-revised"
+        ),
+        "moe-senior-geography-2025" => {
+            matches!(origin, "geography-hunan-selective3-resources-environment")
+        }
+        _ => false,
+    }
+}
+
 fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize> {
     let standards: BTreeMap<String, Vec<Requirement>> =
         serde_json::from_str(mapping).with_context(|| format!("读取{subject}课标对照"))?;
@@ -8410,8 +8488,35 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                         matches!(
                             (topic.band.as_str(), topic.grade),
                             ("小学", 1..=6) | ("初中", 7..=9)
-                        ),
+                        ) || (topic.grade == 6
+                            && topic.band == "初中"
+                            && section.starts_with("第四学段")
+                            && topic.editions.iter().any(|edition| {
+                                edition.grade == Some(6)
+                                    && edition.band.as_deref() == Some("初中")
+                                    && edition.name.contains("五四学制")
+                                    && edition.has_page_reference()
+                                    && edition.diagnostic_questions.contains(id)
+                            })),
                         "义教数学条款 {section} 的题目 {id} 需要义教学段题证"
+                    );
+                }
+                if paired_page_source(&source, &topic.source) {
+                    ensure!(
+                        topic.editions.iter().any(|edition| {
+                            edition.grade == Some(topic.grade)
+                                && edition.has_page_reference()
+                                && edition.diagnostic_questions.contains(id)
+                                && edition.diagnostic_questions.iter().any(|other| {
+                                    requirement.questions.contains(other)
+                                        && graph.questions.get(other).is_some_and(|paired| {
+                                            !paired.preview
+                                                && paired.topic == topic.id
+                                                && paired.transfer != question.transfer
+                                        })
+                                })
+                        }),
+                        "课标条款 {section} 的补充题 {id} 需要同年级同页的基础与迁移题"
                     );
                 }
                 evidence_topics.insert(topic.id.as_str());
@@ -8470,9 +8575,10 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                     // The source declaration below must still match every cited question exactly.
                     true
                 } else if source == "moe-civics-2025" {
-                    evidence_sources
-                        .iter()
-                        .all(|s| matches!(*s, "moe-civics-2022" | "moe-civics-2025"))
+                    evidence_sources.iter().all(|s| {
+                        matches!(*s, "moe-civics-2022" | "moe-civics-2025")
+                            || paired_page_source(&source, s)
+                    })
                 } else if source == "moe-senior-politics-2025" {
                     evidence_sources.iter().all(|s| {
                         matches!(
@@ -8493,10 +8599,12 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                         matches!(
                             *s,
                             "moe-senior-math-2025" | "moe-senior-standards" | "math-iupac-ph-2025"
-                        )
+                        ) || paired_page_source(&source, s)
                     })
                 } else {
-                    evidence_sources == BTreeSet::from([source.as_str()])
+                    evidence_sources
+                        .iter()
+                        .all(|s| *s == source.as_str() || paired_page_source(&source, s))
                 };
                 ensure!(
                     evidence_subjects == BTreeSet::from([subject]) && permitted_sources,
@@ -11546,6 +11654,31 @@ mod tests {
         mapping[source][0]["questions"] = serde_json::json!([basic, applied]);
         graph.topics.get_mut(topic).unwrap().grade = 10;
         assert!(check_subject(&graph, "生物", &mapping.to_string()).is_err());
+    }
+
+    #[test]
+    fn civics_supplement_requires_declared_origin_and_same_page_pair() {
+        let mut graph = Catalog::embedded().unwrap();
+        let key = "moe-civics-2025";
+        let topic = "civics.neighbors-warm-memory";
+        let raw: serde_json::Value =
+            serde_json::from_str(include_str!("../content/standards/civics.json")).unwrap();
+        let entry = raw[key]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|row| row["topics"].as_array().unwrap().iter().any(|u| u == topic))
+            .unwrap();
+        let mut mapping = serde_json::json!({key:[entry]});
+        let valid = mapping.to_string();
+        assert_eq!(check_subject(&graph, "道德与法治", &valid).unwrap(), 1);
+        mapping[key][0]["evidence_sources"] = serde_json::json!([key]);
+        assert!(check_subject(&graph, "道德与法治", &mapping.to_string()).is_err());
+        for edition in &mut graph.topics.get_mut(topic).unwrap().editions {
+            edition.diagnostic_questions.truncate(1);
+        }
+        let err = check_subject(&graph, "道德与法治", &valid).unwrap_err();
+        assert!(err.to_string().contains("同年级同页"));
     }
 
     #[test]
