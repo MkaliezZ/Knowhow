@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R454 · Practice review and paths across nine subjects
+## R455 · Practice review and paths across nine subjects
+
+[Junior history](content/standards/history.json) maps 86 more questions to 15 outcomes in modern world history and historical inquiry. For example, students compare electricity subscriptions and installation records to assess how widely electric lighting spread after a patent was granted.
 
 [Junior history](content/standards/history.json) links 86 more questions to 14 learning outcomes in modern Chinese and world history. For example, comparing fuel use for the same task across two steam engines supports study of power during the First Industrial Revolution. All 86 still lack verified page references.
 
@@ -16,7 +18,7 @@ Fourteen new links connect math and physics. For example, test proportionality i
 
 [Nine additional Grade 2 math exercise groups](content/textbooks/math-pep-two-lower-r447.md) give 13 existing questions their first textbook page links. Continue using the R446 practice bank.
 
-In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 9,178 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 4,768 questions await review. Curriculum alignment does not establish a textbook page.
+In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 9,264 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 4,682 questions await review. Curriculum alignment does not establish a textbook page.
 
 [Eight new biology questions](content/standards/biology.md) cover evidence in reports and food safety claims. Three citations now point to PDF page 58 of the EPA guide for the definition of a non-detect.
 
