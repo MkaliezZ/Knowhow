@@ -5104,20 +5104,57 @@ fn check_english_textbook_with_reference(
         "{label}单元词表或 A–Z 的逐页词项数量不符"
     );
     let practice_count = check_english_page_practice(graph, book, volume, &matches_reference)?;
-    let placement_count = graph
+    // Supplementary reading reuses a unit but has its own pair of questions.
+    let expected_readings = match volume.asset {
+        a if a == YILIN_PRIMARY_GRADE5_UPPER.asset
+            || a == YILIN_PRIMARY_GRADE5_LOWER.asset
+            || a == YILIN_PRIMARY_GRADE6_UPPER.asset =>
+        {
+            16
+        }
+        a if a == YILIN_PRIMARY_GRADE6_LOWER_2013.asset => 15,
+        _ => 0,
+    };
+    let mut readings = BTreeSet::new();
+    let mut placement_count = 0;
+    for placement in graph
         .topics
         .values()
         .flat_map(|topic| &topic.editions)
-        .filter(|placement| {
-            placement.name == book.edition
-                && placement.volume == book.volume
-                && (!volume.indexed_units_only
-                    || placement
-                        .unit
+        .filter(|p| p.name == book.edition && p.volume == book.volume)
+    {
+        let unit = placement.unit.as_deref().unwrap_or_default();
+        let related = unit.strip_suffix(" · 关联阅读");
+        let paged = unit.split_once(" · 分页阅读第");
+        if let Some(parent) = related.or_else(|| paged.map(|(name, _)| name)) {
+            let page = placement
+                .location
+                .strip_prefix("印刷第")
+                .and_then(|s| s.split_once('页'))
+                .and_then(|(n, _)| n.parse::<u16>().ok())
+                .with_context(|| format!("{label} {unit} 缺印刷页"))?;
+            ensure!(
+                units
+                    .get(parent)
+                    .is_some_and(|&(first, last, _)| (first..=last).contains(&page))
+                    && paged.is_none_or(|(_, suffix)| suffix == format!("{page}页"))
+                    && readings.insert(page)
+                    && placement.diagnostic_questions.len() == 2
+                    && placement.reader.as_deref() == Some(volume.reader)
+                    && placement
+                        .reference
                         .as_deref()
-                        .is_some_and(|unit| units.contains_key(unit)))
-        })
-        .count();
+                        .is_some_and(|url| matches_reference(page, url)),
+                "{label} {unit} 第{page}页阅读与原册不匹配"
+            );
+        } else if !volume.indexed_units_only || units.contains_key(unit) {
+            placement_count += 1;
+        }
+    }
+    ensure!(
+        readings.len() == expected_readings,
+        "{label}关联阅读数量不符"
+    );
     for term in volume.alphabetical_only {
         ensure!(
             alphabetical.remove(term).is_some() && !words.contains_key(term),

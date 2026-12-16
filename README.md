@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 39,616 个知识点和发展目标，以及 174,697 道诊断题。64,911 条关系包含 45,439 条学科内关系和 19,472 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 23,543 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 18,264 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 39,882 个知识点和发展目标，以及 175,413 道诊断题。65,470 条关系包含 45,705 条学科内关系和 19,765 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 23,809 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 18,574 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、语文、地理增加 541 个选练入口。英语读探望长辈的对话，找出哪句话改变了自己对生日的判断。数学想象长方形纸旗绕一条边转一圈，判断它扫出的立体。语文看猜灯谜的插图，分清看得见的动作和自己的猜想。地理比较山峰和山脚的海拔，算出两地的相对高度。新增 266 个知识点、716 道诊断题和 559 条图谱关系，其中 293 条跨学科。 [译林版英语五、六年级上下册](content/textbooks/english-yilin-primary-grade-five-six-page-reading.md) · [北师大版数学六年级下册（2011 年课标）](content/textbooks/math-bnu-six-lower-page-guide.md) · [五四学制语文一年级下册、二年级上册](content/textbooks/chinese-five-four-one-lower-two-upper-reading.md) · [湘教版地理八年级上册](content/textbooks/geography-junior-xiang-eight-upper-page-practice.md)
 
 英语、数学、语文、道德与法治增加 462 个选练入口。英语读学习记录，按事件发生的先后整理一段经历。数学比较包装盒占用的桌面和包裹外壳需要的纸，分清底面积与表面积。语文从雪地里的脚印认出小鸡。道德与法治想一想，值日时怎样提醒同学把挡路的扫帚放好。新增 158 个知识点、454 道诊断题和 360 条图谱关系，其中 202 条跨学科。 [科普版英语八年级下册](content/textbooks/english-junior-kepu-eight-lower-page-practice.md) · [北师大版数学五年级下册（2011 年课标）](content/textbooks/math-bnu-five-lower-page-guide.md) · [五四学制语文一年级上册](content/textbooks/chinese-five-four-one-upper-reading.md) · [五四学制道德与法治二年级上下册](content/textbooks/civics-five-four-two-school-and-home.md)
 
