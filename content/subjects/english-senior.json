@@ -193090,6 +193090,36 @@
       "unlocks": "english.formal-talk-signposting-separate-claim-example-and-return",
       "strength": "helpful",
       "reason": "把专题报告的例证改写成笔记时保留观测范围，例如不能从两处照片推断泥沙的具体来源。"
+    },
+    {
+      "prerequisite": "history.ashoka-kandahar-greek-aramaic-edict-and-local-public",
+      "unlocks": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
+      "strength": "helpful",
+      "reason": "先看双语铭文面向哪些读者，再核对英文展签里并列的两种语言是否承担相同的说明任务。"
+    },
+    {
+      "prerequisite": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "unlocks": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
+      "strength": "helpful",
+      "reason": "为陌生读者介绍展品时，先分清转写名称和解释材料的短注，再把两者放回展签。"
+    },
+    {
+      "prerequisite": "chinese.allusion-tone-song",
+      "unlocks": "english.cultural-allusion-explain-function-and-adapt-for-new-reader",
+      "strength": "helpful",
+      "reason": "先从词人的口吻判断用典意图，再解释英语致谢辞中合力编绳的故事如何赞扬协作。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-direct-test",
+      "unlocks": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
+      "strength": "helpful",
+      "reason": "先检查每人分摊金额是否相同，再判断辩论中的 pro rata 是按人数分摊还是各组均摊。"
+    },
+    {
+      "prerequisite": "english.paraphrase-retain-claim",
+      "unlocks": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
+      "strength": "helpful",
+      "reason": "把辩论发言写成纪要时，保留 will 和 may 的区别，分别记录已经确定的程序与可能发生的效果。"
     }
   ],
   "questions": [
@@ -213402,14 +213432,14 @@
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-19",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“The handover included a ceremonial token. A receipt records a monetary transaction at another time.” 哪项不会把仪式与买卖混同？",
+      "prompt": "“The handover included a ceremonial token. A receipt records a monetary transaction on a different date for the purchase of display cases.” 哪项不会把仪式与买卖混同？",
       "hint": "给礼仪信物和货币往来分别定位置。",
-      "feedback": "token 在此指象征性物件，ceremonial 表用于仪式的，monetary 表货币或金钱方面的。",
+      "feedback": "token 在此指象征性物件，ceremonial 表用于仪式的，monetary 表货币或金钱方面的。 收据列的是展柜，不能把仪式上的信物写成商品。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "A token is always an exact account of the monetary transaction, including its later date.",
-        "Monetary means symbolic rather than involving money, so both records describe only ceremony.",
+        "Treat the token as a receipt for the display cases because both records concern the exhibition.",
+        "Date the handover by the later payment and describe the token as part of the purchase.",
         "The small object represented a gesture in a ceremony. The financial exchange has separate dated documentation."
       ],
       "correct": 2
@@ -213447,44 +213477,44 @@
     {
       "id": "english.cultural-allusion-explain-function-and-adapt-for-new-reader.advanced-usage-02",
       "topic": "english.cultural-allusion-explain-function-and-adapt-for-new-reader",
-      "prompt": "“The host calls the expression an allusion to a well-known tale. A message to an unfamiliar audience explains only the tale detail that matters.” 哪项重写符合任务？",
+      "prompt": "“The host calls the expression an allusion to a local tale in which neighbours weave a rope together to cross a stream. Here the host is thanking volunteers for working together. A message to an unfamiliar audience explains only the tale detail that matters.” 哪项重写符合任务？",
       "hint": "先找有意唤起的故事，再选对理解有用的一小段。",
-      "feedback": "allusion 指用简短引用唤起其他故事或文化文本的典故。",
+      "feedback": "allusion 指用简短引用唤起其他故事或文化文本的典故。 只需交代合力编绳的情节，再点出它与志愿者协作的联系。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Retell every version of the tale without explaining what the host implied.",
+        "Give a detailed account of the stream and its banks without mentioning the volunteers.",
         "Briefly identify the reference and connect the needed story detail to the present meaning.",
-        "An allusion is the same as using a literal quotation with no reference outside the words."
+        "Explain that the volunteers made a rope, using the tale as a record of their work."
       ],
       "correct": 1
     },
     {
       "id": "english.cultural-allusion-explain-function-and-adapt-for-new-reader.advanced-usage-03",
       "topic": "english.cultural-allusion-explain-function-and-adapt-for-new-reader",
-      "prompt": "“The caption uses an understatement for a long delay. A classmate suggests a literal version for readers who do not share the implied tone.” 哪项能比较两个版本？",
+      "prompt": "“The caption uses the understatement ‘a short wait’ for a six-hour delay. A classmate suggests a literal version for readers who do not share the implied tone.” 哪项能比较两个版本？",
       "hint": "判断轻描淡写和明确告知时长的用途。",
-      "feedback": "understatement 指轻描淡写。",
+      "feedback": "understatement 指轻描淡写。 六小时是记录的时长，轻描淡写是表达效果。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Understatement always increases the severity of a claim and makes the time sound longer.",
+        "Translate the wait as a few minutes to preserve the apparent length in the caption.",
         "The understated version plays down the length. A literal rendering can state the duration plainly for unfamiliar readers.",
-        "A literal version removes every measurable detail so the original implied tone remains exactly the same."
+        "Describe six hours as the usual waiting time because the caption calls it short."
       ],
       "correct": 1
     },
     {
       "id": "english.cultural-allusion-explain-function-and-adapt-for-new-reader.advanced-usage-04",
       "topic": "english.cultural-allusion-explain-function-and-adapt-for-new-reader",
-      "prompt": "“A writer uses a euphemism to describe a difficult decision. The factual brief names the decision directly and gives the date.” 哪项比较语气与记录？",
+      "prompt": "“A writer uses the euphemism ‘a change of direction’ for cancelling a tour. The factual brief names the decision directly and gives the date.” 哪项比较语气与记录？",
       "hint": "分开委婉措辞与事实表述的明确程度。",
-      "feedback": "euphemism 指委婉说法。",
+      "feedback": "euphemism 指委婉说法。 措辞缓和了取消行程的语气，核对日期仍要查事实简报。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Euphemism means give a date in chronological order and cannot change a reader's impression.",
-        "A factual date proves the first writer was also completely direct in tone.",
+        "Use the softened phrase to report a change of route while keeping the tour on schedule.",
+        "Read the more direct wording as evidence that a second decision was made later.",
         "The softer wording serves a social purpose. The brief supplies a direct fact and a date."
       ],
       "correct": 2
@@ -215052,14 +215082,14 @@
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-23",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“The museum lists pottery from three sites. A report compares one terracotta object with a later enamel ornament.” 怎写归类说明？",
+      "prompt": "“The museum lists pottery from three sites. A report compares one terracotta object with a later enamel ornament.” 怎样写归类说明？",
       "hint": "分别核对较广工艺分类、陶土材料和表面装饰材料。",
-      "feedback": "pottery 指陶器，terracotta 指赤陶，enamel 指釉或珐琅涂层。",
+      "feedback": "pottery 指陶器，terracotta 指赤陶，enamel 指釉或珐琅涂层。 三处遗址是陶器的来源范围，不能把单件展品的材质推广到全部器物。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "All pottery is enamel because a later ornament appeared in the report.",
-        "Terracotta means an ornament with an enamel coating and gives its exact age.",
+        "Describe all three sites as producing the later enamel ornament.",
+        "Use the later ornament to date all the pottery and classify the earlier piece as enamel.",
         "Pottery is the broad ceramic group listed. The terracotta and enamel entries specify different materials or finishes in separate cases."
       ],
       "correct": 2
@@ -215067,15 +215097,15 @@
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-24",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“The book reproduces a papyrus fragment and a complete sheet of parchment. Both are now mounted flat, although one source describes something once kept as a scroll.” 怎么分两种材料和保存形式？",
+      "prompt": "“The book reproduces a papyrus fragment and a complete sheet of parchment. Both are now mounted flat, although one source describes one of them as once kept as a scroll without naming which.” 怎么分两种材料和保存形式？",
       "hint": "分清原本写在什么上、曾经如何存放、现今怎样展出。",
-      "feedback": "papyrus 指纸莎草纸，parchment 指羊皮纸等兽皮纸，scroll 指卷轴。",
+      "feedback": "papyrus 指纸莎草纸，parchment 指羊皮纸等兽皮纸，scroll 指卷轴。 材料与装帧是两个问题，记录没有说明哪件曾卷起。",
       "transfer": true,
       "type": "choice",
       "options": [
         "Papyrus and parchment describe writing materials. A scroll is a rolled form that one source attributes to an earlier stage.",
-        "Every flat manuscript was made from the same animal skin because both are now mounted alike.",
-        "Scroll tells which source was printed last and has nothing to do with physical form."
+        "Identify the complete sheet as the scroll because it has survived intact.",
+        "Rule out a rolled format for either item because both are now displayed flat."
       ],
       "correct": 0
     },
@@ -215112,14 +215142,14 @@
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-27",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“The facade has two public entrances. A photo from behind the building shows a narrow courtyard, not the open square in front.” 哪项英文导览能指明位置？",
+      "prompt": "“The front facade has two public entrances. A photo from behind the building shows a narrow courtyard, not the open square in front.” 哪项英文导览能指明位置？",
       "hint": "按建筑外立面和后部院落分别定位。",
-      "feedback": "facade 指建筑立面，courtyard 指院落。",
+      "feedback": "facade 指建筑立面，courtyard 指院落。 正面入口和背面院落来自不同位置，不能把后院照片当作正面广场的照片。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Courtyard means the street-facing surface, so the photo shows the front entrances clearly.",
-        "A facade names any photograph regardless of where the photographer stood.",
+        "Direct visitors to the rear courtyard for both public entrances.",
+        "Use the photograph to identify the open square beside the two front entrances.",
         "The front face contains the entrances. The picture shows the enclosed area behind the building."
       ],
       "correct": 2
@@ -215142,14 +215172,14 @@
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-29",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“The guide describes a monument with a pedestal. An engraving at its base names a donor, not the person represented.” 选说明人物区别的一句。",
+      "prompt": "“The guide describes a monument with a pedestal. An engraving at its base names the donor who funded the monument, not the person represented.” 选说明人物区别的一句。",
       "hint": "看底座、刻字和被纪念的人各属哪一类信息。",
-      "feedback": "pedestal 指底座，engraving 指刻字或雕刻图案，donor 指捐赠者。",
+      "feedback": "pedestal 指底座，engraving 指刻字或雕刻图案，donor 指捐赠者。 署名说明资助关系，不能据此确认塑像人物。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The engraving proves that anyone named was represented by the monument above it.",
-        "A pedestal is the name of the person who engraved the figure.",
+        "Identify the donor as the person portrayed because the name is on the base.",
+        "Credit the donor as the sculptor because the engraving names no other contributor.",
         "A support holds the monument. The cut inscription identifies a person who gave support, not necessarily the figure shown."
       ],
       "correct": 2
@@ -215172,15 +215202,15 @@
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-31",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“The programme moves from a procession into a banquet. A rehearsal schedule was added before both events.” 哪项适合活动导读？",
+      "prompt": "“The programme moves from a procession into a banquet. The schedule places a rehearsal on the morning before both public events.” 哪项适合活动导读？",
       "hint": "区分队列行进、宴会和实际演出前的排练。",
-      "feedback": "procession 指队列行进，banquet 指宴会，rehearsal 指排练。",
+      "feedback": "procession 指队列行进，banquet 指宴会，rehearsal 指排练。 时间表说明排练计划，没有证明排练已经举行。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Banquet means the group marching outdoors during rehearsal.",
+        "Place the meal before the procession and schedule practice after both events.",
         "The organised movement occurs before a formal meal. Practice was planned before the public events.",
-        "The procession is a preview of dinner seating rather than a public activity."
+        "Report that the morning rehearsal took place as planned because it appears on the schedule."
       ],
       "correct": 1
     },
@@ -215292,15 +215322,15 @@
     {
       "id": "english.cultural-allusion-explain-function-and-adapt-for-new-reader.advanced-usage-06",
       "topic": "english.cultural-allusion-explain-function-and-adapt-for-new-reader",
-      "prompt": "“The host calls the event a milestone and describes the route as a springboard for later collaboration.” 怎样转述给不了解比喻的读者？",
+      "prompt": "“The host calls the first joint exhibition a milestone and describes the route as a springboard for later collaboration.” 怎样转述给不了解比喻的读者？",
       "hint": "判断标志性时点与后续行动的起跳点分别是什么。",
-      "feedback": "milestone 比喻里程碑，springboard 可比喻帮助开展后续行动的跳板。",
+      "feedback": "milestone 比喻里程碑，springboard 可比喻帮助开展后续行动的跳板。 里程碑表示重要阶段，跳板说明后续合作有了起点，不能保证合作必然成功。",
       "transfer": true,
       "type": "choice",
       "options": [
         "Treat the event as an important stage and the route as a starting support for further work.",
-        "Give the physical height of the milestone and the springboard used at the event.",
-        "Springboard means the collaboration has now ended with no further activity."
+        "Treat the first exhibition as the completion of all joint work.",
+        "Describe the route as proof that every later partnership has already succeeded."
       ],
       "correct": 0
     },
@@ -215382,15 +215412,15 @@
     {
       "id": "english.moderated-debate-calibrate-concession-and-compare-trade-offs.advanced-usage-21",
       "topic": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
-      "prompt": "“A coalition offers to share funding. A bilateral agreement between only two of the partners covers staffing.” 怎么说明参与者不同？",
+      "prompt": "“A coalition of five groups offers to share funding. A bilateral agreement between only two of the partners covers staffing.” 怎么说明参与者不同？",
       "hint": "核对广泛联合和双边协议各自包括谁。",
-      "feedback": "coalition 指联合体或联盟，bilateral 表双方的。",
+      "feedback": "coalition 指联合体或联盟，bilateral 表双方的。 资金合作涉及五组，人员安排只有两方签约。",
       "transfer": false,
       "type": "choice",
       "options": [
         "The broader alliance concerns shared funding. The agreement involving two parties governs staffing.",
-        "The bilateral agreement covers every member of the coalition and their entire budget.",
-        "Coalition means a private agreement between exactly two individuals."
+        "Assign staffing duties to all five groups on the strength of the funding proposal.",
+        "Limit the funding coalition to the two partners named in the staffing agreement."
       ],
       "correct": 0
     },
@@ -215442,14 +215472,14 @@
     {
       "id": "english.moderated-debate-calibrate-concession-and-compare-trade-offs.advanced-usage-25",
       "topic": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
-      "prompt": "“The organiser offers a small stipend for training. A travel discount is discussed as an incentive to attend more often.” 项目成本单怎样写？",
+      "prompt": "“The organiser offers a small stipend for training. A travel discount is discussed but has not been approved as an incentive to attend more often.” 项目成本单怎样写？",
       "hint": "区别津贴和为促进行为提出的激励。",
-      "feedback": "stipend 指津贴，incentive 指激励。",
+      "feedback": "stipend 指津贴，incentive 指激励。 培训津贴已提出，交通优惠仍在讨论，不能合成一笔已批准的支付。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Every incentive shown is the payment already issued for completed training.",
-        "A stipend is a discount on someone else's travel and cannot be paid to trainees.",
+        "Enter the travel discount as an approved payment to everyone in training.",
+        "Treat the stipend as reimbursement for travel and omit the proposed discount.",
         "Record the training payment and the separate proposed inducement to attend."
       ],
       "correct": 2
@@ -215532,45 +215562,45 @@
     {
       "id": "english.moderated-debate-calibrate-concession-and-compare-trade-offs.advanced-usage-31",
       "topic": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
-      "prompt": "“An arbitrator will issue a decision under the agreed process. Before that step, an informal discussion may help clarify what participants can still negotiate.” 怎样写程序？",
+      "prompt": "“An arbitrator appointed as a neutral third party will issue a decision under the agreed process. Before that step, an informal discussion may help clarify what participants can still negotiate.” 怎样写程序？",
       "hint": "先确定负责裁决的角色和仍能协商的环节。",
-      "feedback": "arbitrator 指仲裁者。",
+      "feedback": "arbitrator 指仲裁者。 will 表明程序已确定，may 只修饰前期讨论可能起到的作用。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The informal meeting is already the arbitrator's binding decision, so there is nothing to discuss.",
-        "Arbitrator means someone who must advocate for one participant exclusively.",
-        "An appointed neutral party may decide the dispute later. Participants can discuss remaining points first."
+        "Report the informal discussion as the final decision under the agreed procedure.",
+        "State that the arbitrator will decide first and that negotiations can start only afterwards.",
+        "The appointed neutral party will issue a decision later. Participants can discuss the remaining points first."
       ],
       "correct": 2
     },
     {
       "id": "english.moderated-debate-calibrate-concession-and-compare-trade-offs.advanced-usage-32",
       "topic": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
-      "prompt": "“One group proposes an opt-in arrangement. Others want a default with a clear opt-out. Staff ask which rule would better suit people who miss the notice.” 哪项对照两种条件？",
+      "prompt": "“One group proposes an opt-in arrangement. Others want a default with a clear opt-out. Staff ask which rule would better suit people who miss the notice and take no action.” 哪项对照两种条件？",
       "hint": "分别确定哪种动作使人进入或退出。",
-      "feedback": "opt-in 指主动选择加入，opt-out 指主动退出，default 指默认设置。",
+      "feedback": "opt-in 指主动选择加入，opt-out 指主动退出，default 指默认设置。 未操作时，主动加入制下不会加入，默认加入制下则会加入。",
       "transfer": true,
       "type": "choice",
       "options": [
         "One approach requires people to join actively. The other includes them by default unless they choose to leave.",
-        "Both apply the same prior consent rule because opt-out and opt-in name the same action.",
-        "A default requires everyone to apply in advance, and opting in then prevents entry."
+        "Under either rule, a person who misses the notice stays outside the programme.",
+        "Both rules enrol everyone initially but offer different ways to leave."
       ],
       "correct": 0
     },
     {
       "id": "english.moderated-debate-calibrate-concession-and-compare-trade-offs.advanced-usage-33",
       "topic": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
-      "prompt": "“The team proposes a moratorium on new changes while it reviews one rollout. It may carry on with existing services during the pause.” 哪项保留规定范围？",
+      "prompt": "“The team proposes a moratorium on new changes while it reviews one rollout already under way. It may carry on with existing services during the pause.” 哪项保留规定范围？",
       "hint": "区分暂停新改动与正在展开的实施安排。",
-      "feedback": "moratorium 指暂缓或暂停，rollout 指逐步推出或实施。",
+      "feedback": "moratorium 指暂缓或暂停，rollout 指逐步推出或实施。 暂停仅限新增变更，已有服务可以继续运行。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "A moratorium ends every existing service permanently and also confirms the new rollout succeeded.",
+        "Stop existing services until the review has been completed.",
         "Temporarily stop initiating changes while reviewing the introduction already under way. Existing services can continue.",
-        "Rollout means rolling back every change before reviewing the current service."
+        "Introduce new changes during the review as long as existing services stay open."
       ],
       "correct": 1
     },
@@ -216627,15 +216657,15 @@
     {
       "id": "english.moderated-debate-calibrate-concession-and-compare-trade-offs.advanced-usage-36",
       "topic": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
-      "prompt": "“The project has a ceiling on spending. One member wants costs shared pro rata to attendance. Another argues for a fixed contribution per group.” 哪项把上限和分摊两种方法分开？",
+      "prompt": "“The project has a ceiling on spending. One member wants costs shared pro rata to attendance. Another argues for the same fixed contribution from each group. The groups have 10 and 20 attendees respectively.” 哪项把上限和分摊两种方法分开？",
       "hint": "先定总上限，再比较按人数比例和按组定额。",
-      "feedback": "ceiling 在此指上限，pro rata 指按照比例。",
+      "feedback": "ceiling 在此指上限，pro rata 指按照比例。 若分摊总额为 90 元且未超过上限，按人数分为 30 元和 60 元，均摊则各 45 元。上限只限制总额。",
       "transfer": true,
       "type": "choice",
       "options": [
         "Compare proportional payments with equal group payments, while keeping the existing cap on total spending.",
-        "Pro rata means paying the same fixed contribution per group regardless of attendance.",
-        "A spending ceiling is the minimum amount each group must pay, so the proposals give identical totals."
+        "Treat the ceiling as the amount each group must pay regardless of attendance.",
+        "Divide the cost equally under both proposals because there are two groups."
       ],
       "correct": 0
     },
@@ -216657,14 +216687,14 @@
     {
       "id": "english.moderated-debate-calibrate-concession-and-compare-trade-offs.advanced-usage-38",
       "topic": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
-      "prompt": "“The grant offers a matching contribution. A separate proposal asks one sponsor to underwrite the shortfall up to a stated amount.” 怎样说明两种资助用途？",
+      "prompt": "“The grant offers a matching contribution of one yuan per eligible yuan raised. A separate proposal asks one sponsor to underwrite the shortfall up to a stated amount.” 怎样说明两种资助用途？",
       "hint": "区分别人先出资之后匹配和对缺口作有限保证。",
-      "feedback": "matching contribution 指配套出资，underwrite 在此指承诺提供所需的资金保障。",
+      "feedback": "matching contribution 指配套出资，underwrite 在此指承诺提供所需的资金保障。 配捐随符合条件的筹款额变化，补足缺口则受约定上限约束。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Underwrite means every remaining expense is paid without a cap or condition.",
-        "A matching contribution is the exact shortfall after all other proposals have been rejected.",
+        "Treat the matching grant as a promise to cover every remaining expense.",
+        "Count the full guarantee as money already received even if no shortfall occurs.",
         "One contribution matches eligible funds. The proposal asks a sponsor to guarantee coverage of a shortfall within a limit."
       ],
       "correct": 2
@@ -218922,14 +218952,14 @@
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-41",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“One decorative pattern was made using a stencil. Another is an etched image. A label identifies its tool's shallow groove but says which date is uncertain.” 怎样归类？",
+      "prompt": "“One decorative pattern was made using a stencil. Another is an etched image. The label notes a shallow groove in the etched surface and says that the date of the etching is uncertain.” 怎样归类？",
       "hint": "分清漏印模板、刻蚀动作和表面沟槽。",
-      "feedback": "stencil 指漏印模板，etch 指刻蚀，groove 指槽或沟。",
+      "feedback": "stencil 指漏印模板，etch 指刻蚀，groove 指槽或沟。 槽痕位于刻蚀表面，年代待考的是刻蚀图像。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "A stencil is a verified date, and every etched mark was therefore made on the same day.",
-        "Groove means the whole stencil's colour and cannot identify any cut line.",
+        "Use the groove to identify the stencil as the tool used to cut both designs.",
+        "Apply the uncertainty about the etching date to the production dates of both designs.",
         "One design used a cut-out pattern. The other includes a pattern cut or formed into a surface, with dating still uncertain."
       ],
       "correct": 2
@@ -218937,15 +218967,15 @@
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-42",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“A linen covering is labelled separately from a velvet lining. A catalogue also records a fringe along one edge. Its photograph does not identify who added it.” 哪项保留清楚的实物信息？",
+      "prompt": "“A linen covering is labelled separately from a velvet lining. A catalogue also records a fringe along one edge. Neither the catalogue nor the photograph identifies who added the fringe.” 哪项保留清楚的实物信息？",
       "hint": "区分两种面料所在层和边缘饰物。",
-      "feedback": "linen 指亚麻布，velvet 指天鹅绒，fringe 指边缘的穗饰。",
+      "feedback": "linen 指亚麻布，velvet 指天鹅绒，fringe 指边缘的穗饰。 两份材料都没有署名，不能把边饰归给制作衬里的人。",
       "transfer": true,
       "type": "choice",
       "options": [
         "The fabrics have different roles as covering and lining. The decorative border is documented without known authorship.",
-        "Every linen covering is velvet because only one fabric can be displayed at a time.",
-        "A fringe is a type of author listed in the catalogue, not a feature of an edge."
+        "Credit the maker of the velvet lining with the fringe because both appear in one photograph.",
+        "Describe the velvet as the outer cover and the linen as the inner layer."
       ],
       "correct": 0
     },
@@ -218967,15 +218997,15 @@
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-44",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“The period exhibit records granite at one site and limestone at another. A later repair estimate specifies sandstone for replacement pieces.” 怎样把材料和状态分栏？",
+      "prompt": "“The period exhibit records granite at one site and limestone at another. A later repair estimate awaiting approval specifies sandstone for replacement pieces.” 怎样把材料和状态分栏？",
       "hint": "每项石材名称要和地点或后续拟用阶段对齐。",
-      "feedback": "granite 指花岗岩，limestone 指石灰岩，sandstone 指砂岩。",
+      "feedback": "granite 指花岗岩，limestone 指石灰岩，sandstone 指砂岩。 预算说明拟用材料，不能据此补写维修完工记录。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "A replacement specification establishes all original parts were built from the specified stone.",
+        "Add sandstone to the list of materials already found at both sites.",
         "Keep the stones recorded at the two sites separate. Label the third material as proposed for replacement.",
-        "The three terms give dates rather than rock types, so only one material is described."
+        "Record the replacement as complete because the estimate names the stone."
       ],
       "correct": 1
     },
@@ -219102,29 +219132,29 @@
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-53",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“The article describes a cosmopolitan port. A local survey documents multilingual notices at one market rather than across every public building.” 哪项保留范围？",
+      "prompt": "“The article describes a cosmopolitan port. A local survey documents multilingual notices at one harbour market rather than across every public building.” 哪项保留范围？",
       "hint": "找国际成分的描述与多种语言出现的实地证据。",
-      "feedback": "cosmopolitan 表有多国文化交流特征，multilingual 表使用多种语言。",
+      "feedback": "cosmopolitan 表有多国文化交流特征，multilingual 表使用多种语言。 城市的总体描述不能代替每座建筑的标识调查。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Multilingual means the study covered all buildings, even though it names just one market.",
+        "Extend the market findings to all public buildings because the port has international links.",
         "The broad description concerns links to many cultures. The survey establishes several languages only in its recorded location.",
-        "Cosmopolitan is the exact number of languages spoken by each resident."
+        "Conclude that no other markets use more than one language because only one was surveyed."
       ],
       "correct": 1
     },
     {
       "id": "english.heritage-exchange-retain-two-way-routes-and-source-boundary.advanced-usage-54",
       "topic": "english.heritage-exchange-retain-two-way-routes-and-source-boundary",
-      "prompt": "“A programme places an exhibit in a biennial event. A festival calendar marks a separate opening later during the same year.” 哪项能回答下次何时？",
+      "prompt": "“A programme places an exhibit in a biennial event held in 2024. A festival calendar marks a separate opening later during the same year.” 哪项能回答下次何时？",
       "hint": "区分两年一次的活动和另一项同年开场记录。",
-      "feedback": "biennial 表每两年一次。",
+      "feedback": "biennial 表每两年一次。 按两年一届推算下一届应在 2026 年，最终日期仍需查主办方日程。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Biennial means the first exhibit opens twice during this one calendar year.",
-        "Every museum event uses the same schedule because both appear in a programme.",
+        "Treat the later opening in 2024 as the second edition of the same event.",
+        "Expect the exhibition to return in 2025 because the calendar lists another opening.",
         "Check the two-year cycle for the first event. A later opening in the same year may belong to a different event."
       ],
       "correct": 2
@@ -219177,14 +219207,14 @@
     {
       "id": "english.cultural-allusion-explain-function-and-adapt-for-new-reader.advanced-usage-11",
       "topic": "english.cultural-allusion-explain-function-and-adapt-for-new-reader",
-      "prompt": "“A speaker uses an aphorism about time. A visitor reads it as a maxim that gives advice and asks why it fits the scene.” 哪项说明关系？",
+      "prompt": "“A speaker uses the aphorism ‘An hour saved today buys time tomorrow’ as the team prepares supplies a day early. A visitor reads it as a maxim that gives advice and asks why it fits the scene.” 哪项说明关系？",
       "hint": "区别短句的表达形式与把它当准则的作用。",
-      "feedback": "aphorism 指隽语或格言式短句，maxim 指格言或行为准则。",
+      "feedback": "aphorism 指隽语或格言式短句，maxim 指格言或行为准则。 提前准备给次日留出时间，这让一句概括性的观察在现场有了劝告作用。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "An aphorism authenticates the date shown by the clock, regardless of what its wording says.",
-        "A maxim has to be a numerical timetable rather than a short principle.",
+        "Treat the saying as a measurement showing exactly how long preparation took.",
+        "Give a general definition of time without connecting the saying to the early preparations.",
         "A concise observation can function as a practical rule. Explain how this piece of advice connects with the scene."
       ],
       "correct": 2
@@ -219207,15 +219237,15 @@
     {
       "id": "english.cultural-allusion-explain-function-and-adapt-for-new-reader.advanced-usage-13",
       "topic": "english.cultural-allusion-explain-function-and-adapt-for-new-reader",
-      "prompt": "“A review says a letter's salutation sounds archaic. A modern version keeps a respectful register but changes the opening words.” 哪项比较文体？",
+      "prompt": "“A review says a letter's salutation ‘Most honoured Sir’ sounds archaic. A modern version keeps a respectful register but changes the opening words.” 哪项比较文体？",
       "hint": "把称呼的位置与时代色彩分开，再查礼貌作用。",
-      "feedback": "salutation 指称呼或致意语，archaic 表古旧。",
+      "feedback": "salutation 指称呼或致意语，archaic 表古旧。 改写可使用现代敬称，保留礼貌不要求照搬旧式开头。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Archaic means the new letter is less polite, so the salutation cannot be changed.",
+        "Assume that changing the opening necessarily removes the respect shown to the reader.",
         "The old form of greeting is replaced with modern wording that retains respect.",
-        "A salutation is the date at the end of a report, which never carries a social tone."
+        "Keep every original word of the greeting and describe the wording as modernised."
       ],
       "correct": 1
     },
@@ -219237,15 +219267,15 @@
     {
       "id": "english.cultural-allusion-explain-function-and-adapt-for-new-reader.advanced-usage-15",
       "topic": "english.cultural-allusion-explain-function-and-adapt-for-new-reader",
-      "prompt": "“A title invokes a journey as a parable. A note makes the moral purpose explicit for readers without the cultural reference.” 哪项释义有据？",
+      "prompt": "“A title invokes a journey as a parable about patience. In the story a traveller makes steady progress by taking one small step each day. A note makes the moral purpose explicit for readers without the cultural reference.” 哪项释义有据？",
       "hint": "明确借用故事想说明的道理。",
-      "feedback": "invoke 指援引或唤起，parable 指用于说明道理的寓言式故事。",
+      "feedback": "invoke 指援引或唤起，parable 指用于说明道理的寓言式故事。 把每天迈一小步的情节与耐心的寓意相连，不能把故事当作真实行程。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "A parable gives a precise railway map and contains no lesson.",
+        "Give the length of the route as a documented historical fact.",
         "Relate the short narrative to the lesson it is meant to illustrate.",
-        "To invoke something is to remove every reference to it from the title."
+        "List the stops in order without explaining what the daily steps illustrate."
       ],
       "correct": 1
     },
