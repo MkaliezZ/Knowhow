@@ -68,6 +68,37 @@ review = [['知识点编号', '学科', '知识点', '登记条目', '核查状�
 for a, x in t.items():
     path = related.get(a, [])
     review.append([a, x['subject'], x['title'], ' | '.join(direct.get(a, [])), '直接登记' if a in direct else '待核查' if path else '无同科路径', ' → '.join(path) if len(path) > 1 else '', ' | '.join(direct[path[-1]]) if len(path) > 1 else ''])
+def supplementary_pages(item, key, topic):
+    import re
+    cited = set(item['questions'])
+    placements = []
+    for edition in topic['editions']:
+        if not cited.issubset(edition.get('diagnostic_questions', [])):
+            continue
+        location = edition['location']
+        reference = edition['reference']
+        paper = re.search(r'第\s*(\d+)\s*页', location)
+        scan = re.search(r'(?:#page=|/image/)(\d+)', reference)
+        if not paper or not scan:
+            raise ValueError(f'Missing textbook page for {topic["id"]}')
+        stated = re.findall(r'(?:平台(?:第|图)?|PDF第?)\s*(\d+)', location)
+        if stated and scan[1] not in stated:
+            raise ValueError(f'Inconsistent scan number for {topic["id"]}')
+        grade = edition['grade']
+        if item['code'] == 'zh-comp-2025':
+            stage = '一二三四'[min((grade - 1) // 2, 3)]
+            if not item['section'].startswith(f'第{stage}学段'):
+                raise ValueError(f'Wrong learning stage for {topic["id"]}')
+        placements.append([key, topic['subject'], topic['id'], topic['title'],
+                           ' | '.join(item['questions']), edition['name'], edition['volume'],
+                           grade, edition['chapter'], paper[1], scan[1], location, reference,
+                           item['section'], item['why']])
+    if not placements:
+        raise ValueError(f'No matching textbook entry for {topic["id"]}')
+    return placements
+
+
+pages = [['条目标识','学科','知识点编号','知识点','本次引用题号','版本','册次','年级','章节','印刷页','电子页或平台图号','原定位','原链接','待核课标章节','匹配理由']]
 evidence = [['状态', '条目标识', '课标章节', '学习要求', '知识点编号', '知识点', '原来源', '题号', '题干', '匹配理由']]
 by_section = {}
 for record in records[1:]:
@@ -76,6 +107,9 @@ registered = {(k, a, i) for k, a, i, _ in details[1:]}
 for item in json.loads((root / 'standards' / 'core-nine-review.json').read_bytes()):
     key, outcome = by_section[item['code'], item['section']]
     topic = item['topic']
+    pending = [qid for qid in item['questions'] if (key, topic, qid) not in registered]
+    if pending:
+        pages.extend(supplementary_pages(dict(item, questions=pending), key, t[topic]))
     for question in item['questions']:
         if qt[question] != topic or t[topic]['source'] != item['source']:
             raise ValueError(f'Invalid source or question for {topic}')
@@ -99,6 +133,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             raise ValueError(f'Cell exceeds spreadsheet limit in {name}')
         csv.writer(buf).writerows(rows)
         z.writestr(name, buf.getvalue().encode('utf-8-sig'))
+    table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
     table('outcomes.csv', records)
     table('outcome-questions.csv', details)
@@ -115,7 +150,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。题数按题库记录统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。页码来自已登记的定位信息，尚需对照原文。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。题数按题库记录统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:

@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · English
 
-## R416 · Nine-subject paths
+## R417 · Nine-subject paths
 
 The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,637 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
@@ -15,6 +15,8 @@ Filter outcome-questions.csv by outcome and topic ID to review 84,852 mappings t
 R415 adds 37 questions across 20 topics in math, civics, geography and biology. See evidence-review.csv for the rationale. The 132 supplementary mappings awaiting review are excluded from direct coverage.
 
 32 Chinese topics now link to their curriculum sections with one basic question and one transfer question each. Preparatory practice for whole-book reading still requires classroom observation.
+
+supplementary-pages.csv maps 132 items awaiting review to 146 textbook placements by question ID. It includes printed and digital page numbers and source links. These numbers were checked against the catalog and still need comparison with the original pages.
 
 `python tests/export_core_nine.py . core-nine.zip`
 
