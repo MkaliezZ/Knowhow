@@ -4,7 +4,7 @@
 
 ## Physics review in the source tree
 
-Grade 8 now links 621 additional topics to 1,242 existing exercises on measurement, phase changes, sound, optics, mechanics and investigation. Grade 9 adds links from 277 topics to 554 existing exercises on machines, heat, electromagnetism, communications and energy. The 806 physics topics awaiting review include 22 in Grade 8, 10 in Grade 9 and 774 in senior high school. All 2,383 physics topics have within-subject links. Of these, 2,015 link directly to other subjects. The [practice routes](content/textbooks/physics-cross-routes.csv) cover the remaining 368 in two steps (333) or three (35). Reverse traversal is for lookup only. Package figures below still describe R530.
+Grade 8 now links 621 additional topics to 1,242 existing exercises on measurement, phase changes, sound, optics, mechanics and investigation. Grade 9 adds links from 277 topics to 554 existing exercises on machines, heat, electromagnetism, communications and energy. Grades 11 and 12 add links from 317 topics to 634 existing exercises on waves, optics, electromagnetism, thermal physics and modern physics. Of the 489 physics topics awaiting review, 446 are in Grade 10, 11 in Grades 11 and 12 combined, and 32 in junior high school. All 2,383 physics topics have within-subject links. Of these, 2,015 link directly to other subjects. The [practice routes](content/textbooks/physics-cross-routes.csv) cover the remaining 368 in two steps (333) or three (35). Reverse traversal is for lookup only. Package figures below still describe R530.
 
 ## R530 · Practice review and paths across nine subjects
 
