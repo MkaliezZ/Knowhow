@@ -502165,9 +502165,9 @@
     {
       "id": "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation.q4",
       "topic": "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation",
-      "prompt": "f(x)=2x²−4，g(x)=x²+5。x取−4至4的整数，满足f(x)≥g(x)的有几个？",
+      "prompt": "设 f(x)=2x²−4，g(x)=x²+5。利用 x² 在原点两侧的单调性，判断从 −4 到 4（含两端）的整数中有几个满足 f(x)≥g(x)。",
       "hint": "作差为x²−9，寻找平方至少为9的候选。",
-      "feedback": "−4、−3、3、4共四个。",
+      "feedback": "作差得 x²−9。平方函数在负半轴递减、正半轴递增，故 x≤−3 或 x≥3。限于题设整数，只有 −4、−3、3、4。",
       "transfer": true,
       "type": "number",
       "value": 4.0,
@@ -508088,7 +508088,7 @@
     {
       "id": "math.derive-an-absolute-value-function-as-two-rules-with-a-shared-breakpoint.q2",
       "topic": "math.derive-an-absolute-value-function-as-two-rules-with-a-shared-breakpoint",
-      "prompt": "计算∣2x−6∣的内层为零时的x。",
+      "prompt": "把 |2x−6| 写成分段函数时，令绝对值内部为零。分界点的横坐标是多少？",
       "hint": "令2x−6=0。",
       "feedback": "分界为x=3。",
       "transfer": false,
@@ -511581,7 +511581,7 @@
     {
       "id": "math.locate-the-symmetry-line-or-center-after-shifting-a-function-graph.q4",
       "topic": "math.locate-the-symmetry-line-or-center-after-shifting-a-function-graph",
-      "prompt": "g的图像关于x=4对称，已知x=6的输出7。与(6,7)成轴对称的点的横坐标是几？",
+      "prompt": "函数 g 的图像关于直线 x=4 对称，且 g(6)=7。图像上与 (6,7) 关于该直线对称的点的横坐标是多少？",
       "hint": "成对横坐标到4的距离相等、方向相反。",
       "feedback": "横坐标为4−(6−4)=2。",
       "transfer": true,
@@ -514413,7 +514413,7 @@
     {
       "id": "math.make-comparable-function-models-by-normalizing-the-starting-baseline.q2",
       "topic": "math.make-comparable-function-models-by-normalizing-the-starting-baseline",
-      "prompt": "运动模型A(t)=8+3t、B(t)=15+t，输入单位相同。t=0至4，甲的净增量比乙多多少？",
+      "prompt": "甲、乙的累计读数分别为 A(t)=8+3t、B(t)=15+t，时间和读数单位分别一致。从 t=0 到 t=4，甲的净增量比乙多多少？",
       "hint": "起始常数分别抵消，只比较各自增加的12与4。",
       "feedback": "净增量差为12−4=8。",
       "transfer": false,
@@ -519444,9 +519444,9 @@
     {
       "id": "math.determine-a-positive-integers-digit-count-from-decimal-logarithmic-boundaries.q2",
       "topic": "math.determine-a-positive-integers-digit-count-from-decimal-logarithmic-boundaries",
-      "prompt": "N=10⁷，十进制位数是几？",
+      "prompt": "正整数 N=10⁷。利用其常用对数判断，N 的十进制表示有几位？",
       "hint": "写成1后面有七个0。",
-      "feedback": "数字1也占一位，共8位。",
+      "feedback": "正整数的十进制位数等于其常用对数向下取整后加 1。log₁₀N=7，所以共有 8 位。",
       "transfer": false,
       "type": "number",
       "value": 8.0,
@@ -524588,9 +524588,9 @@
     {
       "id": "math.derive-an-equivalent-constant-period-growth-rate-from-varying-period-factors.q2",
       "topic": "math.derive-an-equivalent-constant-period-growth-rate-from-varying-period-factors",
-      "prompt": "一个模拟值历经两个等长周期，总倍率为1.44。统一周期增长率为百分之多少？",
+      "prompt": "某个正数值经过两个等长周期后变为初值的 1.44 倍。若每周期的增长率相同且为正，每周期增长百分之多少？",
       "hint": "先算√1.44，再减去1。",
-      "feedback": "统一倍率1.2，故每周期增长率20%。",
+      "feedback": "每周期倍率为 √1.44=1.2，增长率为 1.2−1=0.2，即 20%。",
       "transfer": false,
       "type": "number",
       "value": 20.0,
@@ -524627,7 +524627,7 @@
     {
       "id": "math.derive-an-equivalent-constant-period-growth-rate-from-varying-period-factors.q5",
       "topic": "math.derive-an-equivalent-constant-period-growth-rate-from-varying-period-factors",
-      "prompt": "四个等长模拟周期合起来使剩余量变为初量的0.4096倍。若统一每周期倍率，等效每周期减少百分之多少？",
+      "prompt": "某物品经过四个等长周期后，剩余量为初量的 0.4096 倍。若每周期都按相同百分比减少且剩余量为正，每周期减少百分之多少？",
       "hint": "先找0.4096的四次正根。",
       "feedback": "0.8⁴=0.4096，统一倍率0.8对应下降20%。",
       "transfer": true,
@@ -527507,9 +527507,9 @@
     {
       "id": "math.trig-check-whether-sampling-resolves-periodic-timing.q2",
       "topic": "math.trig-check-whether-sampling-resolves-periodic-timing",
-      "prompt": "某设备按每整分钟拍照，三张照片的转轮标记方向相同。哪项解释仍与记录相容？",
+      "prompt": "设备每隔 1 分钟拍一张照片，连续三张照片中转轮上同一个标记的方向相同。若已知转轮始终沿同一方向匀速转动且转速非零，哪种运动与记录相容？",
       "hint": "只比较拍照时的终边，不能读累计圈数。",
-      "feedback": "转轮在每次拍照时可以回到同一方向。",
+      "feedback": "每分钟转一整圈时，各次拍照的标记方向相同。每分钟转两整圈也能产生相同记录。若没有运动前提，单靠这三张照片也不能排除静止。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -527539,7 +527539,7 @@
     {
       "id": "math.trig-check-whether-sampling-resolves-periodic-timing.q4",
       "topic": "math.trig-check-whether-sampling-resolves-periodic-timing",
-      "prompt": "一束模拟信号 y=cos(πt) 周期2秒。从t=0起只每秒读一次。哪些样本内并未观察到？",
+      "prompt": "模拟信号 y=cos(πt) 的周期为 2 秒。从 t=0 开始，每隔 1 秒采样一次，连续记录 5 次。哪种现象没有被采到？",
       "hint": "列出整数输入时cos(πk)的两种结果。",
       "feedback": "整数时刻只能取±1；半整数时的0被漏过。",
       "transfer": true,
@@ -539618,9 +539618,9 @@
     {
       "id": "math.complex-find-nonreal-quadratic-roots-by-completing-a-discriminant-square.q2",
       "topic": "math.complex-find-nonreal-quadratic-roots-by-completing-a-discriminant-square",
-      "prompt": "对2z²+4z+10=0，哪项准确？",
+      "prompt": "在复数范围内，方程 2z²+4z+10=0 的两个根是什么？",
       "hint": "可先除以2再配方。",
-      "feedback": "z²+2z+5=0，得到(z+1)²=−4。",
+      "feedback": "除以 2 后配方得 (z+1)²=−4，故 z=−1±2i。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -539634,7 +539634,7 @@
     {
       "id": "math.complex-find-nonreal-quadratic-roots-by-completing-a-discriminant-square.q3",
       "topic": "math.complex-find-nonreal-quadratic-roots-by-completing-a-discriminant-square",
-      "prompt": "Δ为负数时，(2az+b)²=Δ应如何拆为一次式？",
+      "prompt": "实系数二次方程 az²+bz+c=0（a≠0）的判别式 Δ=b²−4ac<0。配方得 (2az+b)²=Δ，接下来应写成哪一对一次方程？",
       "hint": "带入后应得到原来的负值。",
       "feedback": "把i和√(−Δ)都平方，得到−(−Δ)=Δ。",
       "transfer": true,
@@ -540502,9 +540502,9 @@
     {
       "id": "math.complex-prove-a-nonreal-root-of-a-real-quadratic-brings-its-conjugate.q2",
       "topic": "math.complex-prove-a-nonreal-root-of-a-real-quadratic-brings-its-conjugate",
-      "prompt": "以下哪个条件对于共轭配对的这个证明不可省去？",
+      "prompt": "为证明非实根共轭配对，对二次方程两边取共轭。若要求每个系数取共轭后都保持原值，系数必须满足什么条件？",
       "hint": "取共轭后，原多项式结构要保持。",
-      "feedback": "只有实系数会逐项保持原值。任意复系数需要另外判断。",
+      "feedback": "一个复数与自身的共轭相等当且仅当它是实数。逐项取共轭后，实系数保持不变，原根的共轭也满足原方程。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -541106,7 +541106,7 @@
     {
       "id": "math.complex-raise-a-polar-complex-number-to-an-integer-power.q4",
       "topic": "math.complex-raise-a-polar-complex-number-to-an-integer-power",
-      "prompt": "把模1、辐角π/5的复数乘到它自己的一个整数次幂中。正整数次数最少多少时，幂第一次等于1？",
+      "prompt": "复数 z 的模为 1，辐角为 π/5。使 zⁿ=1 成立的最小正整数 n 是多少？",
       "hint": "回到1需让累计角为2π的整数倍。",
       "feedback": "nπ/5=2πk，最小正数n为10。",
       "transfer": true,
@@ -541138,9 +541138,9 @@
     {
       "id": "math.complex-find-all-roots-of-unity-by-equally-spaced-polar-angles.q2",
       "topic": "math.complex-find-all-roots-of-unity-by-equally-spaced-polar-angles",
-      "prompt": "哪个复数满足z⁴=1？",
+      "prompt": "下列哪一个复数是方程 z⁴=1 的解？",
       "hint": "先筛选模为1者，再求累计转角。",
-      "feedback": "−i的四次幂为1。",
+      "feedback": "(−i)²=−1，故 (−i)⁴=1。其余选项的模都不等于 1。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -541170,7 +541170,7 @@
     {
       "id": "math.complex-find-all-roots-of-unity-by-equally-spaced-polar-angles.q4",
       "topic": "math.complex-find-all-roots-of-unity-by-equally-spaced-polar-angles",
-      "prompt": "若把教材的单位根探究推广到z⁷=1，在[0,2π)中最靠近2π的辐角是什么？",
+      "prompt": "在复平面上，方程 z⁷=1 的各个根都取 [0,2π) 内的辐角。其中最大的辐角是多少？",
       "hint": "有效序号为0到6，最大角对应序号6。",
       "feedback": "最大辐角为6×2π/7=12π/7。",
       "transfer": true,
@@ -541234,7 +541234,7 @@
     {
       "id": "math.complex-represent-same-frequency-sinusoidal-signals-with-complex-amplitude-vectors.q4",
       "topic": "math.complex-represent-same-frequency-sinusoidal-signals-with-complex-amplitude-vectors",
-      "prompt": "某次实验的同频合记录为−2i。若信号按 A cos(ωt+φ)并规定A＞0表示，它的振幅和一个初相是什么？",
+      "prompt": "用 A(cos φ+i sin φ) 表示同频余弦信号 A cos(ωt+φ)，其中 A>0。若合成信号对应的复数为 −2i，它的振幅与一个初相分别是什么？",
       "hint": "从合记录的半径和虚轴方向读取两个量。",
       "feedback": "模为2，位置在虚轴负半轴，一个辐角为−π/2，故可选A=2、φ=−π/2。",
       "transfer": true,
@@ -583947,7 +583947,7 @@
     {
       "id": "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units.q2",
       "topic": "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units",
-      "prompt": "温度T的导数在某时刻为−0.2摄氏度每分钟。近似预测之后0.5分钟温度变化，应为多少？",
+      "prompt": "某时刻温度的瞬时变化率为 −0.2 摄氏度每分钟。用这一时刻的变化率作线性近似，之后 0.5 分钟内温度大约变化多少？",
       "hint": "变化率乘经过的短时间，保留负号。",
       "feedback": "−0.2×0.5=−0.1，分钟约掉后得到温度变化量。",
       "transfer": false,
@@ -583979,9 +583979,9 @@
     {
       "id": "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units.q4",
       "topic": "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units",
-      "prompt": "一个平滑函数在u处f′(u)=0。小步长的一阶估计给增量约为0。这能断言f(u+h)=f(u)对所有小h都严格成立吗？",
+      "prompt": "可导函数满足 f′(u)=0。一阶近似给出的增量为 0，能否推出对所有充分小的 h 都有 f(u+h)=f(u)？",
       "hint": "想象f(x)=x²在原点附近的实际值。",
-      "feedback": "在x=0处导数为0，但非零h仍给变化h²。一阶预测是近似，不是恒等式。",
+      "feedback": "取 f(x)=x²、u=0，则 f′(0)=0，但 f(h)−f(0)=h²。只要 h 非零，实际增量就不为零。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -584999,9 +584999,9 @@
     {
       "id": "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend.q4",
       "topic": "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend",
-      "prompt": "两条曲线在同一区间给出相同的f′信息。已知h(x)=f(x)+5，哪项解释正确？",
+      "prompt": "函数 f 在某区间可导，h(x)=f(x)+5。两函数在该区间的图像高度和单调方向有什么关系？",
       "hint": "竖直平移给函数增加的是常数项。",
-      "feedback": "常数项导数为零，竖直平移改变函数值与零点位置，斜率保持相同。",
+      "feedback": "h′(x)=f′(x)。图像向上平移 5 个单位，单调方向不变。零点则要重新检查。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -585403,7 +585403,7 @@
     {
       "id": "math.diff-distinguish-local-peaks-and-valleys-from-global-extreme-values-by-comparing-their-heights.q2",
       "topic": "math.diff-distinguish-local-peaks-and-valleys-from-global-extreme-values-by-comparing-their-heights",
-      "prompt": "f′在x=3处由负转正，在x=9处也由负转正。只知道这一点，能否确定两点中哪个函数值更低？",
+      "prompt": "可导函数 f 的导数在 x=3 和 x=9 两处都从负变正。仅凭这些符号变化，能否确定 f(3) 与 f(9) 哪个更小？",
       "hint": "两处导数变号给的是各自附近的走势。",
       "feedback": "两处都有局部低谷，但两谷的高度可以因中间上升和下降幅度不同而不同。",
       "transfer": false,
@@ -585747,7 +585747,7 @@
     {
       "id": "math.diff-maximize-speed-by-comparing-the-magnitude-of-velocity-at-the-valid-time-candidates.q4",
       "topic": "math.diff-maximize-speed-by-comparing-the-magnitude-of-velocity-at-the-valid-time-candidates",
-      "prompt": "在相同区间内，已知速度最小值−9 m/s、最大值7 m/s。哪项正确？",
+      "prompt": "物体沿直线运动。在所考察的时间段内，有向速度的最小值为 −9 m/s，最大值为 7 m/s。关于速率，哪项正确？",
       "hint": "速率只保留大小，需比较两个速度端值的绝对值。",
       "feedback": "最大绝对值是9。速度的负号描述方向，速率非负。",
       "transfer": true,
@@ -585807,7 +585807,7 @@
     {
       "id": "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross.q4",
       "topic": "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross",
-      "prompt": "某试验在x=0可直接取消，净收益为0。其余可行范围内，净收益的最高候选为−2。应怎样选？",
+      "prompt": "以净收益最大为目标。允许选择 x=0 取消试验，净收益为 0。其余可行方案的最大净收益已确认为 −2。应怎样选？",
       "hint": "取消是可行方案，其结果也应列入比较。",
       "feedback": "0大于−2，取消在这个简化模型里给出更高的净收益。",
       "transfer": true,
@@ -585871,7 +585871,7 @@
     {
       "id": "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate.q4",
       "topic": "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate",
-      "prompt": "若f(xₖ)=0且f′(xₖ)≠0，这一步更新后得到什么？",
+      "prompt": "牛顿法按 xₖ₊₁=xₖ−f(xₖ)/f′(xₖ) 更新。若 f(xₖ)=0 且 f′(xₖ)≠0，更新后的值是什么？",
       "hint": "此时分子为零而分母不为零。",
       "feedback": "当前值已经是根，更新量f/f′为零。",
       "transfer": true,
@@ -585935,7 +585935,7 @@
     {
       "id": "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback.q4",
       "topic": "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback",
-      "prompt": "仅知在x₀的导数非常接近零且f(x₀)离零很远。对牛顿步应担心什么？",
+      "prompt": "牛顿法用曲线在 x₀ 处的切线与横轴的交点更新估计。若 f′(x₀) 非零但绝对值很小，而 |f(x₀)| 很大，应注意什么风险？",
       "hint": "看更新项f(x₀)/f′(x₀)的分母。",
       "feedback": "极小的分母能放大更新量，候选需经过区间和定义域筛查。",
       "transfer": true,
@@ -585967,7 +585967,7 @@
     {
       "id": "math.diff-separate-root-residual-from-coordinate-error-and-certify-a-root-location-using-a-bracket.q2",
       "topic": "math.diff-separate-root-residual-from-coordinate-error-and-certify-a-root-location-using-a-bracket",
-      "prompt": "连续函数的某个根被夹在[1.40,1.44]。以中点为估计时，从括区长度得到的坐标误差上界是多少？",
+      "prompt": "已知方程的一个根位于 [1.40,1.44]。取区间中点作为这个根的估计，仅由区间长度得到的绝对误差上界是多少？",
       "hint": "中点到任何一个端点的距离等于半个区间长。",
       "feedback": "中点是1.42，区间长0.04，到两端都只有0.02。",
       "transfer": false,
@@ -585995,9 +585995,9 @@
     {
       "id": "math.diff-separate-root-residual-from-coordinate-error-and-certify-a-root-location-using-a-bracket.q4",
       "topic": "math.diff-separate-root-residual-from-coordinate-error-and-certify-a-root-location-using-a-bracket",
-      "prompt": "两个候选在同一括区，A的残差较小。哪项结论由这一条证据保证？",
+      "prompt": "在同一个含根区间中，用 A、B 近似求解 f(x)=0。以 |f(x)| 为残差，已知 A 的残差较小。仅凭这一点可以保证什么？",
       "hint": "残差定义直接比较函数值绝对值。",
-      "feedback": "要从输出差推到坐标差，需要更多条件，例如斜率界或更窄的有效括区。",
+      "feedback": "较小的 |f(A)| 只保证输出更接近 0。例如 f(x)=x/(1+x²)，在 [−1,10] 内根为 0。取 A=10、B=1，残差 10/101 小于 1/2，但 A 离根更远。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -586891,7 +586891,7 @@
     {
       "id": "math.diff-derive-the-effect-of-changing-the-base-of-an-exponential-on-its-rate-per-current-level.q5",
       "topic": "math.diff-derive-the-effect-of-changing-the-base-of-an-exponential-on-its-rate-per-current-level",
-      "prompt": "对两个指数模型在同一时刻的记录见表。哪个模型的相对增长率更大？",
+      "prompt": "表中给出两个正指数增长模型在同一时刻的总量和导数，时间单位一致。比较导数与对应总量的比值，哪个模型的瞬时相对增长率更大？",
       "hint": "相对增长率是当时导数除以当时总量。",
       "feedback": "甲为60/200=0.3，乙为20/40=0.5。甲的绝对变化率更高，乙的相对增长率更高。",
       "transfer": true,
@@ -587629,7 +587629,7 @@
     {
       "id": "math.diff-choose-an-integer-design-near-a-continuous-optimum-by-comparing-feasible-neighbors.q5",
       "topic": "math.diff-choose-an-integer-design-near-a-continuous-optimum-by-comparing-feasible-neighbors",
-      "prompt": "图表列出几个整数的目标值，且连续目标在5.2左降右升。若只许取4至7的整数，最佳方案是什么？",
+      "prompt": "某成本函数在 [4,5.2] 上严格递减，在 [5.2,7] 上严格递增。若只能取 4 至 7 中的整数，根据表中数值，取哪个整数时成本最低？",
       "hint": "连续最优点右侧的第一个整数也要比目标值。",
       "feedback": "整数只需比较5和6。11.5比12小，6给出最小目标值。",
       "transfer": true,

@@ -16532,7 +16532,8 @@
         "math.verify-each-intermediate-output-before-reusing-it-as-a-function-input.q3",
         "math.verify-each-intermediate-output-before-reusing-it-as-a-function-input.q4",
         "math.radical-denominator-domain.pep-a-review-1-3a-transfer",
-        "math.inverse-function-domain.q1"
+        "math.inverse-function-domain.q1",
+        "math.recover-a-function-rule-from-an-equation-with-a-renamed-affine-input.q2"
       ],
       "evidence_sources": [
         "moe-senior-math-2025",
@@ -16541,7 +16542,7 @@
     },
     {
       "section": "必修 · 主题二 函数 · 1 函数概念与性质（1）函数概念②（第 19 页）",
-      "outcome": "辨别只定义在采样点上的函数与规定连线后的函数。",
+      "outcome": "辨别只定义在采样点上的函数与规定连线后的函数。检验候选规则在所有采样点是否吻合，判断数据能否唯一确定规则。",
       "topics": [
         "math.compare-output-ranges-of-a-sampled-function-and-an-explicitly-interpolated-function",
         "math.use-finite-table-evidence-to-rule-out-a-formula-without-identifying-it-uniquely"
@@ -16553,19 +16554,21 @@
         "math.compare-output-ranges-of-a-sampled-function-and-an-explicitly-interpolated-function.q1",
         "math.compare-output-ranges-of-a-sampled-function-and-an-explicitly-interpolated-function.q2",
         "math.compare-output-ranges-of-a-sampled-function-and-an-explicitly-interpolated-function.q4",
-        "math.compare-output-ranges-of-a-sampled-function-and-an-explicitly-interpolated-function.q5"
+        "math.compare-output-ranges-of-a-sampled-function-and-an-explicitly-interpolated-function.q5",
+        "math.use-finite-table-evidence-to-rule-out-a-formula-without-identifying-it-uniquely.q2"
       ]
     },
     {
       "section": "必修 · 主题二 函数 · 1 函数概念与性质（1）函数概念③（第 19 页）",
-      "outcome": "核对所有输入都被分段覆盖，并逐处检查重叠规则是否冲突。",
+      "outcome": "核对所有输入都被分段覆盖，并逐处检查重叠规则是否冲突。以绝对值内部的零点分段，区分先取输入的绝对值与先算函数值。",
       "topics": [
         "math.audit-piecewise-domain-coverage-and-overlap-rules-before-evaluating",
         "math.combine-piecewise-output-ranges-with-a-union-and-keep-missing-values",
         "math.derive-an-absolute-value-function-as-two-rules-with-a-shared-breakpoint",
         "math.encode-a-round-up-rule-as-a-step-function-with-the-correct-boundary",
         "math.piecewise-breakpoint-selection",
-        "math.write-the-pointwise-minimum-or-maximum-of-two-rules-as-a-piecewise-function"
+        "math.write-the-pointwise-minimum-or-maximum-of-two-rules-as-a-piecewise-function",
+        "math.distinguish-taking-the-absolute-value-of-function-inputs-from-function-outputs"
       ],
       "questions": [
         "math.audit-piecewise-domain-coverage-and-overlap-rules-before-evaluating.q1",
@@ -16591,12 +16594,15 @@
         "math.encode-a-round-up-rule-as-a-step-function-with-the-correct-boundary.q1",
         "math.encode-a-round-up-rule-as-a-step-function-with-the-correct-boundary.q2",
         "math.encode-a-round-up-rule-as-a-step-function-with-the-correct-boundary.q3",
-        "math.encode-a-round-up-rule-as-a-step-function-with-the-correct-boundary.q4"
+        "math.encode-a-round-up-rule-as-a-step-function-with-the-correct-boundary.q4",
+        "math.derive-an-absolute-value-function-as-two-rules-with-a-shared-breakpoint.q2",
+        "math.distinguish-taking-the-absolute-value-of-function-inputs-from-function-outputs.q2",
+        "math.distinguish-taking-the-absolute-value-of-function-inputs-from-function-outputs.q4"
       ]
     },
     {
       "section": "必修 · 主题二 函数 · 1 函数概念与性质（2）函数性质①（第 19 页）",
-      "outcome": "用任意两点的输出差完成单调性证明。对严格单调函数逐端检查最值能否在给定区间取得。",
+      "outcome": "用任意两点的输出差完成单调性证明。对严格单调函数逐端检查最值能否在给定区间取得。利用单调性筛选整数输入，并核验给定输出能否取得及其原像是否唯一。",
       "topics": [
         "math.check-cross-gap-pairs-before-extending-monotonic-order-to-a-disconnected-domain",
         "math.compare-interior-turning-peaks-with-all-candidate-values-for-a-global-extreme",
@@ -16613,7 +16619,8 @@
         "math.use-strict-monotonicity-to-prove-uniqueness-without-assuming-target-existence",
         "math.use-the-vertex-or-nearest-endpoint-for-a-quadratic-extreme-on-a-closed-interval",
         "math.verify-a-monotone-join-across-a-piecewise-boundary-with-one-sided-output-bounds",
-        "math.verify-the-equality-threshold-on-an-open-interval-with-an-excluded-vertex"
+        "math.verify-the-equality-threshold-on-an-open-interval-with-an-excluded-vertex",
+        "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation"
       ],
       "questions": [
         "math.prove-monotonicity-by-factorizing-the-output-difference-for-arbitrary-ordered-inputs.q1",
@@ -16682,7 +16689,12 @@
         "math.distinguish-a-possible-model-threshold-pass-from-one-guaranteed-across-input-uncertainty.q2",
         "math.distinguish-a-possible-model-threshold-pass-from-one-guaranteed-across-input-uncertainty.q3",
         "math.distinguish-a-possible-model-threshold-pass-from-one-guaranteed-across-input-uncertainty.q4",
-        "math.distinguish-a-possible-model-threshold-pass-from-one-guaranteed-across-input-uncertainty.q5"
+        "math.distinguish-a-possible-model-threshold-pass-from-one-guaranteed-across-input-uncertainty.q5",
+        "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation.q4",
+        "math.prove-square-root-monotonicity-by-rationalizing-two-valid-outputs.q4",
+        "math.prove-square-root-monotonicity-by-rationalizing-two-valid-outputs.q5",
+        "math.use-strict-monotonicity-to-prove-uniqueness-without-assuming-target-existence.q2",
+        "math.use-strict-monotonicity-to-prove-uniqueness-without-assuming-target-existence.q4"
       ]
     },
     {
@@ -16724,7 +16736,8 @@
         "math.determine-parity-of-products-and-sums-from-the-sign-of-reflected-values.q4",
         "math.determine-parity-of-products-and-sums-from-the-sign-of-reflected-values.q5",
         "math.locate-the-symmetry-line-or-center-after-shifting-a-function-graph.q1",
-        "math.locate-the-symmetry-line-or-center-after-shifting-a-function-graph.q2"
+        "math.locate-the-symmetry-line-or-center-after-shifting-a-function-graph.q2",
+        "math.locate-the-symmetry-line-or-center-after-shifting-a-function-graph.q4"
       ]
     },
     {
@@ -16853,11 +16866,12 @@
     },
     {
       "section": "必修 · 主题二 函数 · 2 幂函数、指数函数、对数函数（2）指数函数②（第 20 页）",
-      "outcome": "用指数函数解释连续时间的变化倍率。",
+      "outcome": "用指数函数解释连续时间的变化倍率。由总倍率反推每个等长周期的正倍率和变化率。",
       "topics": [
         "math.exponential-change-factor",
         "math.recognize-a-real-exponential-function-from-its-fixed-positive-nonunit-base",
-        "math.recover-exponential-amplitude-and-base-from-two-timed-values"
+        "math.recover-exponential-amplitude-and-base-from-two-timed-values",
+        "math.derive-an-equivalent-constant-period-growth-rate-from-varying-period-factors"
       ],
       "questions": [
         "math.exponential-change-factor.q1",
@@ -16871,7 +16885,10 @@
         "math.recover-exponential-amplitude-and-base-from-two-timed-values.q1",
         "math.recover-exponential-amplitude-and-base-from-two-timed-values.q2",
         "math.recover-exponential-amplitude-and-base-from-two-timed-values.q3",
-        "math.recover-exponential-amplitude-and-base-from-two-timed-values.q4"
+        "math.recover-exponential-amplitude-and-base-from-two-timed-values.q4",
+        "math.derive-an-equivalent-constant-period-growth-rate-from-varying-period-factors.q2",
+        "math.derive-an-equivalent-constant-period-growth-rate-from-varying-period-factors.q4",
+        "math.derive-an-equivalent-constant-period-growth-rate-from-varying-period-factors.q5"
       ]
     },
     {
@@ -16923,12 +16940,13 @@
         "math.derive-the-range-of-an-exponential-rule-on-an-open-or-closed-input-interval.q3",
         "math.derive-the-range-of-an-exponential-rule-on-an-open-or-closed-input-interval.q4",
         "math.derive-the-range-of-an-exponential-rule-on-an-open-or-closed-input-interval.q5",
-        "math.solve-an-exponential-equation-by-substituting-a-strictly-positive-new-variable.q2"
+        "math.solve-an-exponential-equation-by-substituting-a-strictly-positive-new-variable.q2",
+        "math.solve-an-exponential-equation-by-substituting-a-strictly-positive-new-variable.q4"
       ]
     },
     {
       "section": "必修 · 主题二 函数 · 2 幂函数、指数函数、对数函数（3）对数函数①（第 20 页）",
-      "outcome": "用两边取同底对数推导换底公式并核验分母。",
+      "outcome": "用两边取同底对数推导换底公式并核验分母。用常用对数的整数部分核验十进制位数。",
       "topics": [
         "math.apply-exponential-logarithmic-cancellation-only-in-the-correct-order-and-domain",
         "math.bracket-an-inexact-logarithm-by-comparing-the-argument-with-known-powers",
@@ -17001,7 +17019,8 @@
         "math.turn-multiplicative-hydrogen-ion-activity-changes-into-additive-ph-differences.q1",
         "math.turn-multiplicative-hydrogen-ion-activity-changes-into-additive-ph-differences.q2",
         "math.turn-multiplicative-hydrogen-ion-activity-changes-into-additive-ph-differences.q3",
-        "math.turn-multiplicative-hydrogen-ion-activity-changes-into-additive-ph-differences.q4"
+        "math.turn-multiplicative-hydrogen-ion-activity-changes-into-additive-ph-differences.q4",
+        "math.determine-a-positive-integers-digit-count-from-decimal-logarithmic-boundaries.q2"
       ],
       "evidence_sources": [
         "math-iupac-ph-2025",
@@ -17365,14 +17384,15 @@
     },
     {
       "section": "必修 · 主题二 函数 · 3 三角函数（5）三角函数应用（第 21 页）",
-      "outcome": "由带时标的峰、谷和过中线方向拟合一个正弦周期模型。",
+      "outcome": "由带时标的峰、谷和过中线方向拟合一个正弦周期模型。比较采样间隔和周期，识别离散采样遗漏的运动与过零点。",
       "topics": [
         "math.trig-convert-frequency-rotation-rate-and-angular-frequency",
         "math.trig-find-first-and-next-threshold-crossings-in-sinusoidal-model",
         "math.trig-fit-sinusoid-from-labeled-successive-landmarks",
         "math.trig-measure-phase-lag-between-same-frequency-curves",
         "math.trig-rotate-project-and-shift-from-angular-speed",
-        "math.trig-validate-a-sinusoidal-model-with-new-cycle-data"
+        "math.trig-validate-a-sinusoidal-model-with-new-cycle-data",
+        "math.trig-check-whether-sampling-resolves-periodic-timing"
       ],
       "questions": [
         "math.trig-fit-sinusoid-from-labeled-successive-landmarks.q1",
@@ -17399,31 +17419,38 @@
         "math.trig-measure-phase-lag-between-same-frequency-curves.q4",
         "math.trig-measure-phase-lag-between-same-frequency-curves.q5",
         "math.trig-validate-a-sinusoidal-model-with-new-cycle-data.q2",
-        "math.trig-validate-a-sinusoidal-model-with-new-cycle-data.q4"
+        "math.trig-validate-a-sinusoidal-model-with-new-cycle-data.q4",
+        "math.trig-check-whether-sampling-resolves-periodic-timing.q2",
+        "math.trig-check-whether-sampling-resolves-periodic-timing.q4"
       ]
     },
     {
       "section": "必修 · 主题二 函数 · 4 函数应用（1）二分法与求方程近似解①（第 22 页）",
       "outcome": "把两个函数等值转成差函数为零，并从根还原交点。",
       "topics": [
-        "math.form-the-difference-of-two-output-rules-to-find-where-their-graphs-intersect"
+        "math.form-the-difference-of-two-output-rules-to-find-where-their-graphs-intersect",
+        "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation",
+        "math.make-comparable-function-models-by-normalizing-the-starting-baseline"
       ],
       "questions": [
         "math.form-the-difference-of-two-output-rules-to-find-where-their-graphs-intersect.q1",
         "math.form-the-difference-of-two-output-rules-to-find-where-their-graphs-intersect.q2",
         "math.form-the-difference-of-two-output-rules-to-find-where-their-graphs-intersect.q3",
-        "math.form-the-difference-of-two-output-rules-to-find-where-their-graphs-intersect.q4"
+        "math.form-the-difference-of-two-output-rules-to-find-where-their-graphs-intersect.q4",
+        "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation.q2",
+        "math.make-comparable-function-models-by-normalizing-the-starting-baseline.q4"
       ]
     },
     {
       "section": "必修 · 主题二 函数 · 4 函数应用（1）二分法与求方程近似解②（第 22 页）",
-      "outcome": "用中点函数值更新二分法区间，始终保留异号边界。",
+      "outcome": "用中点函数值更新二分法区间，始终保留异号边界。区分函数值残差与根的位置误差，利用含根区间给出中点误差上界。",
       "topics": [
         "math.bound-a-bisection-midpoint-error-and-calculate-enough-halving-steps",
         "math.distinguish-a-small-equation-residual-from-a-certified-input-error",
         "math.maintain-a-sign-changing-bracket-when-updating-a-bisection-step",
         "math.test-continuity-and-opposite-endpoint-signs-before-claiming-a-root",
-        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback"
+        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback",
+        "math.diff-separate-root-residual-from-coordinate-error-and-certify-a-root-location-using-a-bracket"
       ],
       "questions": [
         "math.maintain-a-sign-changing-bracket-when-updating-a-bisection-step.q1",
@@ -17445,12 +17472,15 @@
         "math.distinguish-a-small-equation-residual-from-a-certified-input-error.q4",
         "math.maintain-a-sign-changing-bracket-when-updating-a-bisection-step.pep-a-compulsory-first-transfer",
         "math.maintain-a-sign-changing-bracket-when-updating-a-bisection-step.pep-a-review-1-4b-transfer",
-        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback.q2"
+        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback.q2",
+        "math.diff-separate-root-residual-from-coordinate-error-and-certify-a-root-location-using-a-bracket.q2",
+        "math.diff-separate-root-residual-from-coordinate-error-and-certify-a-root-location-using-a-bracket.q4",
+        "math.distinguish-a-small-equation-residual-from-a-certified-input-error.q2"
       ]
     },
     {
       "section": "必修 · 主题二 函数 · 4 函数应用（2）函数与数学模型①（第 22 页）",
-      "outcome": "用等时记录的相邻差和相邻比诊断线性或指数变化。",
+      "outcome": "用等时记录的相邻差和相邻比诊断线性或指数变化。比较净增量、单位平均量及对数图斜率，区分原始读数和变化倍率。",
       "topics": [
         "math.convert-time-units-in-a-function-model-and-check-what-the-output-unit-requires",
         "math.derive-the-halving-period-from-an-exponential-remainder-ratio",
@@ -17462,7 +17492,9 @@
         "math.model-exponential-decay-toward-a-nonzero-baseline-by-tracking-the-gap",
         "math.multiply-period-specific-growth-and-decline-factors-to-find-net-change",
         "math.round-a-continuous-threshold-time-to-the-first-valid-integer-period",
-        "math.solve-a-continuous-exponential-time-threshold-by-taking-a-valid-logarithm"
+        "math.solve-a-continuous-exponential-time-threshold-by-taking-a-valid-logarithm",
+        "math.check-an-exponential-model-by-making-multiplicative-changes-additive-on-a-log-scale",
+        "math.make-comparable-function-models-by-normalizing-the-starting-baseline"
       ],
       "questions": [
         "math.distinguish-multiplicative-and-additive-growth-from-equal-time-samples.q1",
@@ -17507,7 +17539,12 @@
         "math.model-exponential-decay-toward-a-nonzero-baseline-by-tracking-the-gap.q1",
         "math.model-exponential-decay-toward-a-nonzero-baseline-by-tracking-the-gap.q2",
         "math.model-exponential-decay-toward-a-nonzero-baseline-by-tracking-the-gap.q3",
-        "math.model-exponential-decay-toward-a-nonzero-baseline-by-tracking-the-gap.q4"
+        "math.model-exponential-decay-toward-a-nonzero-baseline-by-tracking-the-gap.q4",
+        "math.check-an-exponential-model-by-making-multiplicative-changes-additive-on-a-log-scale.q2",
+        "math.check-an-exponential-model-by-making-multiplicative-changes-additive-on-a-log-scale.q4",
+        "math.check-an-exponential-model-by-making-multiplicative-changes-additive-on-a-log-scale.q5",
+        "math.make-comparable-function-models-by-normalizing-the-starting-baseline.q2",
+        "math.model-average-cost-with-a-fixed-overhead-and-distinguish-it-from-total-cost.q4"
       ]
     },
     {
@@ -17976,7 +18013,7 @@
     },
     {
       "section": "必修 · 主题三 几何与代数 · 2 复数（2）复数的运算（第 26 页）",
-      "outcome": "逐分量计算复数的加减并核对减号如何分配。",
+      "outcome": "逐分量计算复数的加减并核对减号如何分配。用复数运算核验实系数二次方程的非实根及共轭配对。",
       "topics": [
         "math.complex-add-and-subtract-complex-numbers-by-like-components",
         "math.complex-cartesian-multiplication",
@@ -17989,7 +18026,9 @@
         "math.complex-recover-components-from-complex-conjugate-sums-and-differences",
         "math.complex-reduce-powers-of-i-using-the-four-step-cycle",
         "math.complex-turn-a-complex-product-with-its-conjugate-into-a-squared-modulus",
-        "math.complex-verify-complex-multiplication-rules-and-zero-product-factors"
+        "math.complex-verify-complex-multiplication-rules-and-zero-product-factors",
+        "math.complex-find-nonreal-quadratic-roots-by-completing-a-discriminant-square",
+        "math.complex-prove-a-nonreal-root-of-a-real-quadratic-brings-its-conjugate"
       ],
       "questions": [
         "math.complex-add-and-subtract-complex-numbers-by-like-components.q1",
@@ -18040,12 +18079,17 @@
         "math.complex-verify-complex-multiplication-rules-and-zero-product-factors.q1",
         "math.complex-verify-complex-multiplication-rules-and-zero-product-factors.q2",
         "math.complex-verify-complex-multiplication-rules-and-zero-product-factors.q3",
-        "math.complex-verify-complex-multiplication-rules-and-zero-product-factors.q4"
+        "math.complex-verify-complex-multiplication-rules-and-zero-product-factors.q4",
+        "math.complex-find-nonreal-quadratic-roots-by-completing-a-discriminant-square.q2",
+        "math.complex-find-nonreal-quadratic-roots-by-completing-a-discriminant-square.q3",
+        "math.complex-find-nonreal-quadratic-roots-by-completing-a-discriminant-square.q4",
+        "math.complex-prove-a-nonreal-root-of-a-real-quadratic-brings-its-conjugate.q2",
+        "math.complex-prove-a-nonreal-root-of-a-real-quadratic-brings-its-conjugate.q4"
       ]
     },
     {
       "section": "必修 · 主题三 几何与代数 · 2 复数（3）复数的三角表示（选学）（第 26 页）",
-      "outcome": "将非零复数的三角表示换成实部和虚部并复核模。",
+      "outcome": "将非零复数的三角表示换成实部和虚部并复核模。用模与辐角计算乘除和乘方，定位单位根，并从同频信号的复数和还原振幅与初相。",
       "topics": [
         "math.complex-convert-a-polar-complex-expression-to-standard-cartesian-form",
         "math.complex-divide-polar-complex-numbers-with-directed-angle-subtraction",
@@ -18053,7 +18097,10 @@
         "math.complex-extract-modulus-and-argument-from-cartesian-complex-coordinates",
         "math.complex-interpret-multiplication-by-a-fixed-complex-number-as-rotation-and-scaling",
         "math.complex-multiply-polar-complex-numbers-by-combining-modulus-and-angle",
-        "math.complex-raise-a-polar-complex-number-to-an-integer-power"
+        "math.complex-raise-a-polar-complex-number-to-an-integer-power",
+        "math.complex-compare-complex-product-and-quotient-moduli-with-multiply-and-divide-laws",
+        "math.complex-find-all-roots-of-unity-by-equally-spaced-polar-angles",
+        "math.complex-represent-same-frequency-sinusoidal-signals-with-complex-amplitude-vectors"
       ],
       "questions": [
         "math.complex-convert-a-polar-complex-expression-to-standard-cartesian-form.q1",
@@ -18083,7 +18130,16 @@
         "math.complex-interpret-multiplication-by-a-fixed-complex-number-as-rotation-and-scaling.q4",
         "math.complex-interpret-multiplication-by-a-fixed-complex-number-as-rotation-and-scaling.q5",
         "math.complex-raise-a-polar-complex-number-to-an-integer-power.q1",
-        "math.complex-raise-a-polar-complex-number-to-an-integer-power.q2"
+        "math.complex-raise-a-polar-complex-number-to-an-integer-power.q2",
+        "math.complex-compare-complex-product-and-quotient-moduli-with-multiply-and-divide-laws.q2",
+        "math.complex-compare-complex-product-and-quotient-moduli-with-multiply-and-divide-laws.q4",
+        "math.complex-find-all-roots-of-unity-by-equally-spaced-polar-angles.q2",
+        "math.complex-find-all-roots-of-unity-by-equally-spaced-polar-angles.q4",
+        "math.complex-find-all-roots-of-unity-by-equally-spaced-polar-angles.q5",
+        "math.complex-raise-a-polar-complex-number-to-an-integer-power.q4",
+        "math.complex-represent-same-frequency-sinusoidal-signals-with-complex-amplitude-vectors.q2",
+        "math.complex-represent-same-frequency-sinusoidal-signals-with-complex-amplitude-vectors.q4",
+        "math.complex-represent-same-frequency-sinusoidal-signals-with-complex-amplitude-vectors.q5"
       ]
     },
     {
@@ -19278,13 +19334,14 @@
     },
     {
       "section": "选择性必修 · 主题一 函数 · 2 一元函数导数及其应用（1）导数概念及其意义①（第 38 页）",
-      "outcome": "用导数解释某点的瞬时变化率。",
+      "outcome": "用导数解释某点的瞬时变化率。用瞬时变化率估计小区间增量，区分一阶近似与精确等式。",
       "topics": [
         "math.compute-a-function-average-rate-on-an-interval-of-arbitrary-length",
         "math.derivative-tangent-slope",
         "math.diff-distinguish-a-derivative-function-from-its-value-at-one-coordinate-and-from-a-functions-height",
         "math.diff-interpret-the-units-and-signs-of-position-velocity-and-acceleration-derivatives",
-        "math.diff-track-the-sign-of-a-secant-difference-quotient-when-the-moving-point-approaches-from-either-side"
+        "math.diff-track-the-sign-of-a-secant-difference-quotient-when-the-moving-point-approaches-from-either-side",
+        "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units"
       ],
       "questions": [
         "math.derivative-tangent-slope.q1",
@@ -19305,7 +19362,9 @@
         "math.diff-distinguish-a-derivative-function-from-its-value-at-one-coordinate-and-from-a-functions-height.q2",
         "math.diff-distinguish-a-derivative-function-from-its-value-at-one-coordinate-and-from-a-functions-height.q3",
         "math.diff-distinguish-a-derivative-function-from-its-value-at-one-coordinate-and-from-a-functions-height.q4",
-        "math.derivative-tangent-slope.pep-a-book-section-transfer"
+        "math.derivative-tangent-slope.pep-a-book-section-transfer",
+        "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units.q2",
+        "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units.q4"
       ]
     },
     {
@@ -19326,12 +19385,13 @@
     },
     {
       "section": "选择性必修 · 主题一 函数 · 2 一元函数导数及其应用（1）导数概念及其意义③（第 38 页）",
-      "outcome": "用曲线上真实接触点与导数写切线方程，并区分切线可以穿过曲线。",
+      "outcome": "用曲线上真实接触点与导数写切线方程，并区分切线可以穿过曲线。用切线的横轴交点更新近似解，核对非零斜率和步长。",
       "topics": [
         "math.derivative-tangent-slope",
         "math.diff-construct-a-tangent-equation-from-the-actual-contact-point-and-its-derivative",
         "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate",
-        "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate"
+        "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate",
+        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback"
       ],
       "questions": [
         "math.diff-construct-a-tangent-equation-from-the-actual-contact-point-and-its-derivative.q1",
@@ -19345,7 +19405,10 @@
         "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate.q3",
         "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate.q4",
         "math.diff-construct-a-tangent-equation-from-the-actual-contact-point-and-its-derivative.pep-a-review-4-5a-transfer",
-        "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate.q2"
+        "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate.q2",
+        "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate.q4",
+        "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate.q5",
+        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback.q4"
       ]
     },
     {
@@ -19362,7 +19425,7 @@
     },
     {
       "section": "选择性必修 · 主题一 函数 · 2 一元函数导数及其应用（2）导数运算②（第 38 页）",
-      "outcome": "用导数的线性运算处理和、差和常数倍，同时保留共同定义域。对f(ax+b)求导时先算外层斜率，再乘内层带号的输入尺度。",
+      "outcome": "用导数的线性运算处理和、差和常数倍，同时保留共同定义域。对f(ax+b)求导时先算外层斜率，再乘内层带号的输入尺度。对照指数模型的函数值和导数，区分绝对与相对增长率。",
       "topics": [
         "math.diff-apply-the-power-derivative-rule-with-the-original-domain-for-positive-negative-and-square-root-powers",
         "math.diff-apply-the-product-rule-and-check-a-case-where-multiplying-derivatives-gives-the-wrong-result",
@@ -19410,7 +19473,8 @@
         "math.diff-infer-unknown-coefficients-from-derivative-constraints-without-confusing-height-and-slope-information.q1",
         "math.diff-infer-unknown-coefficients-from-derivative-constraints-without-confusing-height-and-slope-information.q2",
         "math.diff-infer-unknown-coefficients-from-derivative-constraints-without-confusing-height-and-slope-information.q3",
-        "math.diff-infer-unknown-coefficients-from-derivative-constraints-without-confusing-height-and-slope-information.q4"
+        "math.diff-infer-unknown-coefficients-from-derivative-constraints-without-confusing-height-and-slope-information.q4",
+        "math.diff-derive-the-effect-of-changing-the-base-of-an-exponential-on-its-rate-per-current-level.q5"
       ]
     },
     {
@@ -19466,12 +19530,13 @@
         "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend.q5",
         "math.diff-build-a-derivative-sign-table-by-splitting-at-critical-values-and-testing-each-interval.pep-a-review-4-5b-transfer",
         "math.diff-test-a-plot-based-monotonicity-conjecture-by-resolving-narrow-derivative-sign-changes.q2",
-        "math.diff-test-a-plot-based-monotonicity-conjecture-by-resolving-narrow-derivative-sign-changes.q4"
+        "math.diff-test-a-plot-based-monotonicity-conjecture-by-resolving-narrow-derivative-sign-changes.q4",
+        "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题一 函数 · 2 一元函数导数及其应用（3）导数在研究函数中的应用②（第 38 页）",
-      "outcome": "在闭区间逐个比较端点和导数零点的函数值。",
+      "outcome": "在闭区间逐个比较端点和导数零点的函数值。区分局部与全局最值，核对开端点、分支值域及额外可行点。",
       "topics": [
         "math.derivative-sign-monotonic-turn",
         "math.diff-compare-original-function-values-at-endpoints-and-interior-critical-points-for-closed-interval-extrema",
@@ -19479,7 +19544,8 @@
         "math.diff-distinguish-interior-smooth-extrema-corners-and-holes-when-screening-candidates",
         "math.diff-test-whether-a-bound-is-attained-when-an-endpoint-of-the-domain-is-open",
         "math.diff-maximize-speed-by-comparing-the-magnitude-of-velocity-at-the-valid-time-candidates",
-        "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross"
+        "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross",
+        "math.diff-distinguish-local-peaks-and-valleys-from-global-extreme-values-by-comparing-their-heights"
       ],
       "questions": [
         "math.diff-compare-original-function-values-at-endpoints-and-interior-critical-points-for-closed-interval-extrema.q1",
@@ -19502,7 +19568,12 @@
         "math.diff-count-level-set-solutions-by-matching-levels-to-monotone-branches-with-shared-endpoints.q2",
         "math.diff-compare-original-function-values-at-endpoints-and-interior-critical-points-for-closed-interval-extrema.pep-a-review-4-5c-transfer",
         "math.diff-maximize-speed-by-comparing-the-magnitude-of-velocity-at-the-valid-time-candidates.q2",
-        "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross.q2"
+        "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross.q2",
+        "math.diff-count-level-set-solutions-by-matching-levels-to-monotone-branches-with-shared-endpoints.q4",
+        "math.diff-distinguish-local-peaks-and-valleys-from-global-extreme-values-by-comparing-their-heights.q2",
+        "math.diff-distinguish-local-peaks-and-valleys-from-global-extreme-values-by-comparing-their-heights.q4",
+        "math.diff-maximize-speed-by-comparing-the-magnitude-of-velocity-at-the-valid-time-candidates.q4",
+        "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross.q4"
       ]
     },
     {
@@ -21040,7 +21111,8 @@
         "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range.pep-s3-inverse-target-transfer",
         "math.paired-check-prediction-performance-on-unseen-pairs-and-compare-against-a-simple-baseline.q2",
         "math.paired-check-prediction-performance-on-unseen-pairs-and-compare-against-a-simple-baseline.q4",
-        "math.paired-linearize-an-exponential-or-power-model-with-the-correct-logarithms-and-recheck-on-the-original-scale.q4"
+        "math.paired-linearize-an-exponential-or-power-model-with-the-correct-logarithms-and-recheck-on-the-original-scale.q4",
+        "math.paired-linearize-an-exponential-or-power-model-with-the-correct-logarithms-and-recheck-on-the-original-scale.q2"
       ]
     },
     {
@@ -21364,7 +21436,7 @@
     },
     {
       "section": "选择性必修 · 主题一 函数 · 学业要求第3段（第 40 页）",
-      "outcome": "用导数符号表划分单调区间。在闭区间逐个比较端点和导数零点的函数值。",
+      "outcome": "用导数符号表划分单调区间。在闭区间逐个比较端点和导数零点的函数值。建立目标函数前检查尺寸限制，求得连续最优点后按实际取值范围比较整数候选。",
       "topics": [
         "math.diff-build-a-derivative-sign-table-by-splitting-at-critical-values-and-testing-each-interval",
         "math.diff-choose-an-integer-design-near-a-continuous-optimum-by-comparing-feasible-neighbors",
@@ -21386,7 +21458,9 @@
         "math.diff-choose-an-integer-design-near-a-continuous-optimum-by-comparing-feasible-neighbors.q4",
         "math.diff-derive-the-physical-input-domain-of-an-open-box-volume-model-from-every-positive-dimension.q4",
         "math.diff-differentiate-average-resource-use-and-compare-it-with-total-use-and-marginal-change.q2",
-        "math.diff-maximize-the-area-of-a-symmetric-rectangle-under-a-parabolic-height-constraint.q4"
+        "math.diff-maximize-the-area-of-a-symmetric-rectangle-under-a-parabolic-height-constraint.q4",
+        "math.diff-choose-an-integer-design-near-a-continuous-optimum-by-comparing-feasible-neighbors.q5",
+        "math.diff-derive-the-physical-input-domain-of-an-open-box-volume-model-from-every-positive-dimension.q5"
       ]
     },
     {
