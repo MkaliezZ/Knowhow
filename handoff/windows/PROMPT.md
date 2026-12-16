@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 24,913 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 25,333 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、地理、化学增加 488 个选练入口。英语读购物对话，先听清每瓶的价格，再算两瓶的总价。数学把 24 个桃子平均放入 3 个盘子，解释 24 除以 3 求的是什么。地理根据要观察的范围，为看全球海陆分布和给新同学指路分别选工具。化学比较两杯外观相同的水，判断哪些证据能说明成分有差异。新增 420 个知识点、976 道诊断题和 840 条图谱关系，其中 420 条跨学科。 [接力版英语六年级下册（三年级起点）](../../content/textbooks/english-jieli-six-lower-page-practice.md) · [北师大版数学二年级下册](../../content/textbooks/math-bnu-two-lower-page-guide.md) · [粤教粤人版地理七年级上册](../../content/textbooks/geography-guangdong-seven-upper-page-practice.md) · [沪教版化学九年级上册](../../content/textbooks/chemistry-hujiao-nine-upper-page-practice.md)
 
 英语、数学、物理、化学增加 414 个选练入口。英语从观察日记中分清首次记录到变化的日期与变化实际发生的日期。数学读《图书角》，想一想怎样把 28 本和 7 本先凑成 30 本再算总数。物理比较同一小球漂浮时排开的液体体积，判断哪杯液体密度更大。化学读电子云图，区分电子出现的概率和运动轨迹。新增 349 个知识点、828 道诊断题和 698 条图谱关系，其中 349 条跨学科。 [人教版 PEP 英语五年级下册（2011 年课标）](../../content/textbooks/english-pep-five-lower-2011-page-practice.md) · [北师大版数学二年级上册](../../content/textbooks/math-bnu-two-upper-page-guide.md) · [苏科版物理八年级下册](../../content/textbooks/physics-jiangsu-eight-lower-page-practice.md) · [沪科技版高中化学选择性必修第二册](../../content/textbooks/chemistry-sstp-structure-page-practice.md)
 
