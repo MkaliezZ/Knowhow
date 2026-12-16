@@ -4125,7 +4125,8 @@
         "math.qualify-a-quantity-gap-by-using-the-same-reference.basic",
         "math.qualify-a-quantity-gap-by-using-the-same-reference.transfer",
         "math.choose-estimation-nearby-tens-vs-exact-count-for-a-small-set.q4",
-        "math.equality-balance-both-expressions.q3"
+        "math.equality-balance-both-expressions.q3",
+        "math.integer-between-two-known-bounds.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4289,7 +4290,7 @@
     },
     {
       "section": "第一学段 · 数与代数 · 内容要求 1. 数与运算（5） · 印刷第18页",
-      "outcome": "把等量分组写成乘法，利用相同的数量关系解答平均分问题，并说明乘除互查的方法。",
+      "outcome": "把等量分组写成乘法，利用相同的数量关系解答平均分问题，并说明乘除互查的方法。将搭配按一种物品分组，检查每组是否列全。",
       "topics": [
         "math.multiplication-fact-from-neighboring-group",
         "math.division-leftover-smaller-group",
@@ -4298,7 +4299,9 @@
         "math.find-the-fewest-items-to-complete-the-next-group-from-a-nonzero-remainder",
         "math.infer-possible-divisors-from-a-total-and-its-remainder",
         "math.count-a-partly-filled-last-group-by-adding-occupants-or-removing-empty-places",
-        "math.recover-a-two-digit-dividend-after-its-digits-were-reversed"
+        "math.recover-a-two-digit-dividend-after-its-digits-were-reversed",
+        "math.build-each-two-part-choice-by-matching-every-item-of-one-list-with-every-item-of-the-other",
+        "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes"
       ],
       "questions": [
         "math.multiplication-fact-from-neighboring-group.q1",
@@ -4325,7 +4328,12 @@
         "math.multiplication-fact-from-neighboring-group.q4",
         "math.multiplication-fact-from-neighboring-group.q5",
         "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates.q2",
-        "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates.q4"
+        "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates.q4",
+        "math.build-each-two-part-choice-by-matching-every-item-of-one-list-with-every-item-of-the-other.q1",
+        "math.build-each-two-part-choice-by-matching-every-item-of-one-list-with-every-item-of-the-other.q2",
+        "math.build-each-two-part-choice-by-matching-every-item-of-one-list-with-every-item-of-the-other.q4",
+        "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes.q2",
+        "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4440,7 +4448,10 @@
         "math.additive-comparison-reference-unknown.q4",
         "math.integer-parts-conserve-total.q3",
         "math.multiplicative-comparison-unit-group.q3",
-        "math.multiplicative-comparison-unit-group.q4"
+        "math.multiplicative-comparison-unit-group.q4",
+        "math.enumerate-all-two-part-splits-of-a-fixed-small-total-by-moving-one-item-at-a-time.q1",
+        "math.enumerate-all-two-part-splits-of-a-fixed-small-total-by-moving-one-item-at-a-time.q2",
+        "math.integer-parts-conserve-total.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4691,7 +4702,9 @@
         "math.category-switch-criterion-same-set.q3",
         "math.classification-two-level-count-check.q3",
         "math.one-choice-survey-total-versus-marks.q3",
-        "math.one-symbol-one-count-pictograph.q4"
+        "math.one-symbol-one-count-pictograph.q4",
+        "math.read-count-table-intersection.q3",
+        "math.read-count-table-intersection.q5"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5215,7 +5228,8 @@
         "math.rounding-place-interval",
         "math.small-length-stack-divide-per-layer",
         "math.choose-decimal-rounded-precision-with-place-value-evidence",
-        "math.bracket-a-primary-division-result-with-nearby-divisible-tens"
+        "math.bracket-a-primary-division-result-with-nearby-divisible-tens",
+        "math.estimate-decimal-sum-or-difference-with-one-sided-tenths-bounds"
       ],
       "questions": [
         "math.relative-budget-estimate-bound-safe.q1",
@@ -5240,7 +5254,9 @@
         "math.choose-decimal-rounded-precision-with-place-value-evidence.q4",
         "math.rounding-place-interval.q5",
         "math.bracket-a-primary-division-result-with-nearby-divisible-tens.basic",
-        "math.bracket-a-primary-division-result-with-nearby-divisible-tens.transfer"
+        "math.bracket-a-primary-division-result-with-nearby-divisible-tens.transfer",
+        "math.estimate-decimal-sum-or-difference-with-one-sided-tenths-bounds.q2",
+        "math.rounding-place-interval.q6"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5374,7 +5390,8 @@
         "math.enumerate-three-dish-sets-once-before-testing-menu-constraints.four-lower-98-transfer",
         "math.account-for-both-gained-and-avoided-lost-points-in-a-score-swap.four-lower-102-basic",
         "math.account-for-both-gained-and-avoided-lost-points-in-a-score-swap.four-lower-102-transfer",
-        "math.navigate-monthly-calendar-rows-using-seven-day-weekday-offsets.q2"
+        "math.navigate-monthly-calendar-rows-using-seven-day-weekday-offsets.q2",
+        "math.sequence-gap-count-vs-mark-count-endpoints.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5883,14 +5900,15 @@
     },
     {
       "section": "第二学段 · 统计与概率 · 内容要求 1. 数据的收集、整理与表达（6） · 印刷第38页",
-      "outcome": "在实际情境中用图表比较类别的数量与变化，用平均数解释或比较各组数据，给出有数据支持的判断。",
+      "outcome": "在实际情境中用图表比较类别的数量与变化，用平均数解释或比较各组数据，给出有数据支持的判断。对照各项数据，筛出同时满足多个条件的方案。",
       "topics": [
         "math.multiple-bar-chart-legend-group-compare",
         "math.reconcile-total-change-with-signed-category-differences-from-paired-bars",
         "math.mean-by-equal-sharing-redistribution",
         "math.mean-compare-combine-unequal-group-counts",
         "math.rank-round-by-round-decimal-scores-using-running-totals",
-        "math.mean-and-outlier"
+        "math.mean-and-outlier",
+        "math.compare-feasible-lesson-menus-by-a-stated-objective-and-report-ties"
       ],
       "questions": [
         "math.multiple-bar-chart-legend-group-compare.q1",
@@ -5909,7 +5927,9 @@
         "math.mean-compare-combine-unequal-group-counts.q3",
         "math.mean-and-outlier.q1",
         "math.mean-and-outlier.q3",
-        "math.mean-and-outlier.q4"
+        "math.mean-and-outlier.q4",
+        "math.compare-feasible-lesson-menus-by-a-stated-objective-and-report-ties.q2",
+        "math.compare-feasible-lesson-menus-by-a-stated-objective-and-report-ties.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6203,7 +6223,8 @@
         "math.fraction-known-part-recover-referent-whole",
         "math.check-a-truncated-decimal-quotient-by-rebuilding-the-original-total-and-reading-the-remainder-unit",
         "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number",
-        "math.track-each-ingredient-through-refilling-and-pouring-a-uniform-mixture"
+        "math.track-each-ingredient-through-refilling-and-pouring-a-uniform-mixture",
+        "math.fraction-operation-estimate-by-size"
       ],
       "questions": [
         "math.fraction-common-denominator.q1",
@@ -6264,7 +6285,8 @@
         "math.fraction-common-denominator.q5",
         "math.fraction-known-part-recover-referent-whole.q3",
         "math.multiply-fraction-of.q3",
-        "math.round-a-decimal-cost-after-aggregation-when-the-charge-rule-counts-the-basket-as-one.q2"
+        "math.round-a-decimal-cost-after-aggregation-when-the-charge-rule-counts-the-basket-as-one.q2",
+        "math.fraction-operation-estimate-by-size.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6309,7 +6331,8 @@
         "math.estimate-large-count-by-representative-units.q1",
         "math.estimate-large-count-by-representative-units.q6",
         "math.estimate-large-count-by-representative-units.q7",
-        "math.decimal-multiply-scale.q9"
+        "math.decimal-multiply-scale.q9",
+        "math.estimate-large-count-by-representative-units.q5"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -6412,7 +6435,7 @@
     },
     {
       "section": "第三学段 · 数与代数 · 内容要求 2. 数量关系（6） · 印刷第24页",
-      "outcome": "选择与实际问题相符的数量关系建模求解，借助单位或形状解释计算，检查所得数量在给定条件下能否使用。",
+      "outcome": "选择与实际问题相符的数量关系建模求解，借助单位或形状解释计算，检查所得数量在给定条件下能否使用。在分配、联络和计时任务中检查容量、轮次及总量是否固定。",
       "topics": [
         "math.reverse-quantity-formula-by-meaning",
         "math.packing-grid-bound-by-whole-counts-three-axes",
@@ -6426,7 +6449,10 @@
         "math.count-equal-gaps-on-a-closed-loop-without-repeating-the-start",
         "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units",
         "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn",
-        "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline"
+        "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline",
+        "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits",
+        "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows",
+        "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
@@ -6470,7 +6496,14 @@
         "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn.q2",
         "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn.q3",
         "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline.q2",
-        "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline.q4"
+        "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline.q4",
+        "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits.q1",
+        "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits.q2",
+        "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits.q4",
+        "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q2",
+        "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q4",
+        "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule.q2",
+        "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6648,7 +6681,7 @@
     },
     {
       "section": "第三学段 · 图形与几何 · 内容要求 1. 图形的认识与测量（5） · 印刷第32–33页",
-      "outcome": "从特征与展开图认识长方体、正方体和圆柱，探究并使用三者的表面积、体积公式，认识圆锥，通过等底等高的柱、锥比较探究其体积，并用公式解决生活问题。",
+      "outcome": "从特征与展开图认识长方体、正方体和圆柱，探究并使用三者的表面积、体积公式，认识圆锥，通过等底等高的柱、锥比较探究其体积，并用公式解决生活问题。按面、棱和顶点分类，数出大正方体表面各类小正方体。",
       "topics": [
         "math.rectangular-prism-net-opposite",
         "math.net-folding-overlap-versus-six-squares",
@@ -6663,7 +6696,8 @@
         "math.cuboid-edge-lengths-by-parallel-groups",
         "math.upright-container-height-change-by-fixed-base",
         "math.three-dimensional-uniform-scale-volume-factor",
-        "math.fold-an-open-box-after-removing-four-equal-corner-squares"
+        "math.fold-an-open-box-after-removing-four-equal-corner-squares",
+        "math.count-painted-cubes-by-corners-edges-faces-and-interior"
       ],
       "questions": [
         "math.rectangular-prism-net-opposite.q1",
@@ -6718,7 +6752,9 @@
         "math.fold-an-open-box-after-removing-four-equal-corner-squares.basic",
         "math.fold-an-open-box-after-removing-four-equal-corner-squares.transfer",
         "math.rectangular-prism-net-opposite.q4",
-        "math.same-cuboid-volume-compare-surface-by-dimensions.q4"
+        "math.same-cuboid-volume-compare-surface-by-dimensions.q4",
+        "math.count-painted-cubes-by-corners-edges-faces-and-interior.q2",
+        "math.count-painted-cubes-by-corners-edges-faces-and-interior.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6743,12 +6779,13 @@
     },
     {
       "section": "第三学段 · 图形与几何 · 内容要求 1. 图形的认识与测量（7） · 印刷第33页",
-      "outcome": "在辨认物体形状和测量大小时，能借助展开与折叠、分层、单位及视图等表征解释大小和位置的变化，发展量感、空间观念和几何直观。",
+      "outcome": "在辨认物体形状和测量大小时，能借助展开与折叠、分层、单位及视图等表征解释大小和位置的变化，发展量感、空间观念和几何直观。用整面相贴的记录判断小正方体间能否逐块连通。",
       "topics": [
         "math.net-folding-overlap-versus-six-squares",
         "math.composite-solid-volume-separate-levels-and-voids",
         "math.same-cuboid-volume-compare-surface-by-dimensions",
-        "math.count-the-two-exposed-or-hidden-contact-faces-when-cutting-or-joining-blocks"
+        "math.count-the-two-exposed-or-hidden-contact-faces-when-cutting-or-joining-blocks",
+        "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces"
       ],
       "questions": [
         "math.net-folding-overlap-versus-six-squares.q2",
@@ -6760,7 +6797,9 @@
         "math.composite-solid-volume-separate-levels-and-voids.q1",
         "math.count-the-two-exposed-or-hidden-contact-faces-when-cutting-or-joining-blocks.basic",
         "math.count-the-two-exposed-or-hidden-contact-faces-when-cutting-or-joining-blocks.transfer",
-        "math.composite-solid-volume-separate-levels-and-voids.q3"
+        "math.composite-solid-volume-separate-levels-and-voids.q3",
+        "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces.q2",
+        "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6831,7 +6870,8 @@
         "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.q1",
         "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.q2",
         "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.q3",
-        "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.six-upper-basic"
+        "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.six-upper-basic",
+        "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6873,10 +6913,11 @@
     },
     {
       "section": "第三学段 · 图形与几何 · 内容要求 2. 图形的位置与运动（5） · 印刷第33页",
-      "outcome": "从平移、旋转和轴对称解释现实图案的组成和重复规律，借助方格纸设计简单图案，体会数学美并发展空间观念。",
+      "outcome": "从平移、旋转和轴对称解释现实图案的组成和重复规律，借助方格纸设计简单图案，体会数学美并发展空间观念。检查重复拼接时的周角、边长和相邻图块的接缝。",
       "topics": [
         "math.compose-repeat-pattern-by-local-transform-rules",
-        "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn"
+        "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn",
+        "math.tiling-check-local-angle-completion"
       ],
       "questions": [
         "math.compose-repeat-pattern-by-local-transform-rules.q1",
@@ -6886,7 +6927,11 @@
         "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q2",
         "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q3",
         "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q1",
-        "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q4"
+        "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q4",
+        "math.tiling-check-local-angle-completion.q2",
+        "math.tiling-check-local-angle-completion.q4",
+        "math.tiling-check-local-angle-completion.q5",
+        "math.tiling-check-local-angle-completion.q6"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15691,7 +15736,8 @@
       "topics": [
         "math.count-cardinality",
         "math.integer-parts-conserve-total",
-        "math.square-recognition-preserve-sides-corners"
+        "math.square-recognition-preserve-sides-corners",
+        "math.zero-as-none-and-origin"
       ],
       "questions": [
         "math.count-cardinality.q1",
@@ -15699,7 +15745,10 @@
         "math.integer-parts-conserve-total.q1",
         "math.integer-parts-conserve-total.q2",
         "math.square-recognition-preserve-sides-corners.q1",
-        "math.square-recognition-preserve-sides-corners.q2"
+        "math.square-recognition-preserve-sides-corners.q2",
+        "math.count-cardinality.q3",
+        "math.count-cardinality.q4",
+        "math.zero-as-none-and-origin.q3"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15734,13 +15783,15 @@
       "outcome": "联系实际需要，用数学语言说明问题与解法。",
       "topics": [
         "math.additive-comparison-reference-unknown",
-        "math.orientation-relative-to-facing-person"
+        "math.orientation-relative-to-facing-person",
+        "math.detect-missing-count-information-by-comparing-two-possible-stories"
       ],
       "questions": [
         "math.additive-comparison-reference-unknown.q1",
         "math.additive-comparison-reference-unknown.q2",
         "math.orientation-relative-to-facing-person.q1",
-        "math.orientation-relative-to-facing-person.q2"
+        "math.orientation-relative-to-facing-person.q2",
+        "math.detect-missing-count-information-by-comparing-two-possible-stories.q2"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15818,11 +15869,13 @@
     },
     {
       "section": "第三学段 · 学业质量 · 表3 · 现实情境中的问题解决 · 印刷第82页",
-      "outcome": "从生活材料中提出可检验的问题，选择数据与方法。",
+      "outcome": "从生活材料中提出可检验的问题，选择数据与方法。比较天平称量的几种方案，逐一检查平衡或一侧轻时还需查多少件。",
       "topics": [
         "math.reverse-quantity-formula-by-meaning",
         "math.map-drawing-select-scale-to-fit-paper",
-        "math.per-person-water-availability-normalize-place-time"
+        "math.per-person-water-availability-normalize-place-time",
+        "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter",
+        "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
@@ -15830,7 +15883,11 @@
         "math.map-drawing-select-scale-to-fit-paper.q1",
         "math.map-drawing-select-scale-to-fit-paper.q2",
         "math.per-person-water-availability-normalize-place-time.q1",
-        "math.per-person-water-availability-normalize-place-time.q4"
+        "math.per-person-water-availability-normalize-place-time.q4",
+        "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter.q2",
+        "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter.q4",
+        "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch.q2",
+        "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch.q4"
       ],
       "evidence_sources": [
         "moe-math-2022"

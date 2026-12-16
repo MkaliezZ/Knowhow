@@ -333529,9 +333529,9 @@
     {
       "id": "math.count-cardinality.q3",
       "topic": "math.count-cardinality",
-      "prompt": "一名同学从左向右数积木，手指第三块时跳到第五块。怎样避免少数？",
-      "hint": "要使每一块都有一次对应。",
-      "feedback": "把已数和未数分开可以避免跳过或重复。",
+      "prompt": "小文从左往右数积木，数完第三块就跳到了第五块。怎样做能避免漏数？",
+      "hint": "想一想，怎么分开数过的和没数过的积木？",
+      "feedback": "每数一块就把它移到另一边，直到原来那边没有积木。这样每块都数了一次。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -337721,14 +337721,14 @@
     {
       "id": "math.integer-parts-conserve-total.q4",
       "topic": "math.integer-parts-conserve-total",
-      "prompt": "图里有8只鸟，5只涂了蓝色，4只画了条纹。有1只是又蓝又有条纹。能把5和4当作两个互不重叠的部分吗？",
-      "hint": "找两个标记同时出现在哪只鸟上。",
-      "feedback": "分成互不重叠的两部分才可直接合计次数。",
+      "prompt": "有 8 只小鸟。5 只是蓝色的，4 只有条纹，其中有 1 只既是蓝色又有条纹。把 5 和 4 直接加起来，能算出小鸟的总数吗？",
+      "hint": "想一想，既是蓝色又有条纹的那只小鸟数了几次？",
+      "feedback": "那只蓝色又有条纹的小鸟被数了两次，要减去重复的 1 次。5+4−1=8，一共有 8 只。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "能，只要它们都是图中的鸟",
-        "能，9就是图的总数",
+        "能，因为它们都是小鸟",
+        "能，一共有 9 只",
         "不能，有一只会被算两遍"
       ],
       "correct": 2
@@ -341612,7 +341612,7 @@
     {
       "id": "math.read-count-table-intersection.q3",
       "topic": "math.read-count-table-intersection",
-      "prompt": "记录表的“星期五”行中，“铅笔”一列写6，“橡皮”列写4。请填星期五记录了几块橡皮。",
+      "prompt": "记录表中，星期五这一行写着“铅笔 6 支，橡皮 4 块”。星期五记录了几块橡皮？",
       "transfer": false,
       "hint": "沿着写星期五的行找橡皮列。",
       "feedback": "行列相交处的4就是答案。",
@@ -341987,7 +341987,7 @@
     {
       "id": "math.integer-between-two-known-bounds.q4",
       "topic": "math.integer-between-two-known-bounds",
-      "prompt": "想留给同学3到5张纸，允许正好3张或5张。同学只把4写成候选，漏了什么？",
+      "prompt": "小林可以拿 3 到 5 张纸，拿 3 张或 5 张都可以。他只写了 4 张。怎样把所有拿法写全？",
       "transfer": true,
       "hint": "题目说允许哪两种恰好的情况？",
       "feedback": "两端若都允许，3和5也与4一样符合。",
@@ -346043,7 +346043,7 @@
     {
       "id": "math.sequence-gap-count-vs-mark-count-endpoints.q4",
       "topic": "math.sequence-gap-count-vs-mark-count-endpoints",
-      "prompt": "在出发点和结束点都设标志的路上，一共有10个标志，相邻相距4米。有人算40米。应怎样改？",
+      "prompt": "一条直路从起点到终点一共立了 10 个标志，起点和终点各有一个。相邻标志相距 4 米。小明算出路长 40 米，应该怎样改？",
       "transfer": true,
       "hint": "画前三个标志，数它们之间有几段。",
       "feedback": "从第一个到最后一个，要走9段4米，所以为36米。",
@@ -355116,7 +355116,7 @@
     {
       "id": "math.tiling-check-local-angle-completion.q2",
       "topic": "math.tiling-check-local-angle-completion",
-      "prompt": "三个每角120度的纸片围到同一个内部顶点。只看这些角是否留空缝，怎样判断？",
+      "prompt": "三张纸片各有一个 120° 的角。把这三个角的顶点重合，依次紧挨着摆，不让纸片重叠。只看这个顶点周围，会留下空隙吗？",
       "transfer": false,
       "hint": "把共同顶点的三个角度相加。",
       "feedback": "120×3＝360度。在该顶点的角度上正好拼满。",
@@ -355143,7 +355143,7 @@
     {
       "id": "math.tiling-check-local-angle-completion.q4",
       "topic": "math.tiling-check-local-angle-completion",
-      "prompt": "用混合纸片已经发现某个内部顶点正好凑成360度。能直接说整个方案一定能不断向外密铺吗？",
+      "prompt": "用几种形状的纸片拼图，一个内部顶点周围的角正好合成 360°。只凭这一点，能断定整幅图可以一直铺下去，既没有空隙也没有重叠吗？",
       "transfer": true,
       "hint": "一个位置通过检验，只说明那个位置。",
       "feedback": "整个组合是否可重复还受其他顶点、边长配合及整体布置限制。",
@@ -604321,9 +604321,9 @@
     {
       "id": "math.estimate-decimal-sum-or-difference-with-one-sided-tenths-bounds.q2",
       "topic": "math.estimate-decimal-sum-or-difference-with-one-sided-tenths-bounds",
-      "prompt": "已知 8.1＜8.16＜8.2，2.3＜2.39＜2.4。用这两个夹值算 8.16－2.39 的下界，应算哪一步？",
+      "prompt": "已知 8.1＜8.16＜8.2，2.3＜2.39＜2.4。只用这两组数的左右端点，怎样列式才能得到一个一定比 8.16−2.39 小的差？",
       "hint": "要让差尽量小，同时压低被减数、抬高减数。",
-      "feedback": "用较小的8.1减去较大的2.4，得到下界5.7。",
+      "feedback": "把第一个数换成小一些的 8.1，把减去的数换成大一些的 2.4。这样算得 8.1−2.4=5.7，一定比原来的差小。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -604497,9 +604497,9 @@
     {
       "id": "math.count-painted-cubes-by-corners-edges-faces-and-interior.q2",
       "topic": "math.count-painted-cubes-by-corners-edges-faces-and-interior",
-      "prompt": "一个每棱5块的大正方体外面涂满颜料，再全拆开。恰有一面染色的单位块有几块？",
+      "prompt": "用同样大的小正方体拼成一个实心大正方体，每条棱排 5 个。把大正方体的六个面全部涂色，再拆开。恰好只有一个面涂色的小正方体有多少个？",
       "hint": "一个大面扣掉边缘后，中间还有几行几列？",
-      "feedback": "每面有3×3＝9块，6个面共54块。",
+      "feedback": "每个大面去掉最外面一圈，还剩 3×3=9 个小正方体只有一面涂色。六个面共有 6×9=54 个。",
       "transfer": false,
       "type": "number",
       "value": 54.0,
@@ -604525,7 +604525,7 @@
     {
       "id": "math.count-painted-cubes-by-corners-edges-faces-and-interior.q4",
       "topic": "math.count-painted-cubes-by-corners-edges-faces-and-interior",
-      "prompt": "两种正方体模型每条棱分别用4块和6块。外面全涂后，哪类单位块的数量保证相同？",
+      "prompt": "用同样大的小正方体拼成两个实心大正方体，每条棱分别排 4 个和 6 个。把两个大正方体的外表面全部涂色。拆开后，哪一类小正方体的数量一定相同？",
       "hint": "哪一类只由角的个数决定？",
       "feedback": "每个较大正方体都有8个角，三面染色的都是顶角小块。其他三类会随边长改变。",
       "transfer": true,
@@ -604553,7 +604553,7 @@
     {
       "id": "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule.q2",
       "topic": "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule",
-      "prompt": "同样的每轮规则下，开头1人已知。有人说两轮内共有7人知道。为什么做不到？",
+      "prompt": "起初只有 1 人知道消息。每轮开始时已经知道消息的人，每人最多通知 1 名新人。新人要到下一轮才能转告。为什么两轮结束时不可能已有 7 人知道消息？",
       "hint": "依次数第一轮结束和第二轮开始可能知道的人。",
       "feedback": "第一轮至多2人，第二轮这两人各告诉1名不同新人，结束时最多4人。",
       "transfer": false,
@@ -604731,7 +604731,7 @@
     {
       "id": "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule.q4",
       "topic": "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule",
-      "prompt": "一次联络演练一开始只有领队知道。设备规则临时改为「每轮只有领队能通知一人」。要让含领队在内的6人都知道，应按什么模型估计？",
+      "prompt": "联络演练开始时，只有领队知道消息。每轮只有领队能通知 1 名新人。要让包括领队在内的 6 人都知道消息，最少要几轮？",
       "hint": "重新检查谁有转达资格。",
       "feedback": "只有领队能转达并且单轮只通知一人。其他5人各占一轮，共需5轮。",
       "transfer": true,
@@ -604763,9 +604763,9 @@
     {
       "id": "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter.q2",
       "topic": "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter",
-      "prompt": "9个配件恰有1个较轻，已知其余配件同重。第一次如何称，才能让每种结果都至多留下3个候选？",
-      "hint": "考虑左右偏轻和平衡三种分支中最大的候选组。",
-      "feedback": "三个分支分别剩3、3、3个候选。4/4/1的最坏分支留下4个，2/2/5会留下5个。",
+      "prompt": "9 个配件中有 1 个较轻，其余一样重。用没有砝码的天平称一次，怎样分配才能保证接下来最多只需在 3 个配件中找轻的那个？",
+      "hint": "天平可能平衡，也可能左边轻或右边轻。分别看还要查哪一组。",
+      "feedback": "左右盘各放 3 个，另留 3 个。天平平衡就查留下的 3 个，不平衡就查较轻一盘的 3 个。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -604795,9 +604795,9 @@
     {
       "id": "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter.q4",
       "topic": "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter",
-      "prompt": "8个零件有1个偏轻。方案甲是3对3留2，乙是2对2留4。要求第一称以后尽量减少最坏情况下的疑似数，应选哪种？",
+      "prompt": "8 个零件中有 1 个较轻，其余一样重。用天平称一次，甲方案是两盘各放 3 个，留下 2 个。乙方案是两盘各放 2 个，留下 4 个。要让最坏情况下还需检查的零件尽量少，选哪种方案？",
       "hint": "分开看平衡和不平衡，不只看某个理想结果。",
-      "feedback": "甲的最大分支为3，乙发生平衡时要继续查4个。",
+      "feedback": "天平平衡时查留下的，不平衡时查较轻的一盘。甲最多查 3 个，乙最多查 4 个，所以选甲。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -604827,7 +604827,7 @@
     {
       "id": "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch.q2",
       "topic": "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch",
-      "prompt": "5根棒中一根较轻，首称两盘各放2根，留1根。平衡时一次结束，不平衡时还要称一次。方案最多要称几次？",
+      "prompt": "5 根棒中只有 1 根较轻，其余一样重。先在天平两盘各放 2 根，留下 1 根。如果平衡就能找到轻棒，不平衡就把较轻一盘的两根再称一次。最多要称几次？",
       "hint": "保证找到要看最长路径。",
       "feedback": "平衡直接确定；偏轻一侧有2根，再一对一称量即能确定。因此最多两次。",
       "transfer": false,
@@ -604859,15 +604859,15 @@
     {
       "id": "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch.q4",
       "topic": "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch",
-      "prompt": "10个玻璃球中恰有一个偏轻。要判断能否保证最多称2次并找出轻球，哪个理由有效？",
-      "hint": "即使每次都有三个分支，两次共有多少个叶子？",
-      "feedback": "两次的最多完整结果路径是3×3＝9，少于10个可能的轻球位置，故至少需要3次才能保证。",
+      "prompt": "10 个玻璃球中有 1 个较轻，其余一样重。用没有砝码的天平称量，能保证在两次内找到轻球吗？哪个理由正确？",
+      "hint": "想一想，第一次有几种结果？每种结果后再称一次，又各有几种结果？",
+      "feedback": "每次只有左轻、右轻、平衡三种结果。称两次最多有 3×3=9 种结果记录，不能分清 10 个球中究竟哪个轻。",
       "transfer": true,
       "type": "choice",
       "options": [
         "把10个球分成5对，两次一定能覆盖其中四对",
         "两个分支各找5个就能保证两次",
-        "两次最多区分9种结果路径，10个候选至少有两个不能区分",
+        "两次最多有 9 种结果记录，不够分清 10 个球中哪一个轻",
         "每盘只能放2个，所以至少5次"
       ],
       "correct": 2
@@ -605096,7 +605096,7 @@
     {
       "id": "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q2",
       "topic": "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows",
-      "prompt": "两量在三次观测中分别为（2，12）、（3，8）、（6，5）。按固定乘积判断这三组是否全部相容。",
+      "prompt": "两种量的三次记录分别为（2，12）、（3，8）、（6，5）。如果两种量的乘积应当保持不变，这三组记录都符合要求吗？",
       "hint": "先做三次乘法。",
       "feedback": "前两组乘积都是24，但6×5＝30，三组不能属于同一固定乘积模型。",
       "transfer": false,
@@ -605124,15 +605124,15 @@
     {
       "id": "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q4",
       "topic": "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows",
-      "prompt": "运动记录把每圈近似视为同一长度。两次测试发现圈数×每圈时间都是12分钟。要用于第三次预测总时间仍为12分钟，需要什么额外条件？",
+      "prompt": "每次跑步的总用时等于完成的圈数乘每圈平均用时。前两次的总用时都是 12 分钟。要从比赛规则保证第三次的乘积仍为 12 分钟，需要怎样规定？",
       "hint": "等乘积来自题设的固定约束还是只来自两次记录？",
-      "feedback": "两次一致可以提示关系。第三次要保证乘积仍为12，需要总时间约束和每圈用时口径一致。",
+      "feedback": "每次都跑满 12 分钟，且这段时间恰好跑完若干整圈，圈数乘每圈平均用时就等于 12 分钟。只看前两次的记录不能保证第三次也一样。",
       "transfer": true,
       "type": "choice",
       "options": [
         "每圈用时看起来越短越好",
         "测试地点相同便能自动确定耗时",
-        "三次所允许使用的总时间都固定为12分钟，且按相同方式定义每圈用时",
+        "三次都规定跑满 12 分钟，只计完整圈且每次都恰好在终点结束",
         "第三次圈数只要比前两次多"
       ],
       "correct": 2
@@ -605373,7 +605373,7 @@
     {
       "id": "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits.q1",
       "topic": "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits",
-      "prompt": "三个托盘的目标分别是2、4、5块。把拼板任意分到各托盘，且没有别的限制。怎样构造还没有任何托盘达标的最大摆法？",
+      "prompt": "三个托盘从左到右分别放满 2 块、4 块、5 块拼板就达标。每块拼板只放在一个托盘里。要让三个托盘都不达标，又放入尽可能多的拼板，应该怎样放？",
       "hint": "逐盘找刚好离目标差一块的数量。",
       "feedback": "目标数减一后分别为1、3、4，合计8块，且三盘都未达标。",
       "transfer": false,
@@ -605453,9 +605453,9 @@
     {
       "id": "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits.q2",
       "topic": "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits",
-      "prompt": "两类借阅桌分别在收到第6张和第4张卡时达到各自目标。卡片可任意分给两桌。要保证至少一桌达标，共需至少多少张卡？",
+      "prompt": "两张借阅桌分别收到第 6 张、第 4 张卡片就达标。每张卡片只交给其中一桌。至少交出多少张卡片，才能保证不管怎么分都有一桌达标？",
       "hint": "两桌都没达标时分别至多几张？",
-      "feedback": "两桌上限为5张和3张，总量至多8。9张能保证至少一桌达标。",
+      "feedback": "第一桌收到 5 张、第二桌收到 3 张时，两桌都还没达标。再交出第 9 张，无论交给哪一桌，那一桌都会达标。",
       "transfer": false,
       "type": "number",
       "value": 9.0,
@@ -605481,8 +605481,8 @@
     {
       "id": "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits.q4",
       "topic": "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits",
-      "prompt": "储物间的题目规定黄色篮需要6件才算达标，但篮子最多能装4件；蓝篮到3件达标且容量为8件。任意放件且不溢出，最少放几件能保证至少一个篮达标？",
-      "hint": "取每篮实际容量与达标数减一中较小的那个。",
+      "prompt": "黄篮最多装 4 件物品，放到 6 件才算达标。蓝篮最多装 8 件，放到 3 件就达标。把物品全部放进这两个篮子，不超过各自容量。最少放几件才能保证有一个篮子达标？",
+      "hint": "黄篮最多能装几件？蓝篮没达标时最多能装几件？",
       "feedback": "黄篮未达标且可实现的上限只有4，蓝篮上限2。6件可均未达标，7件就保证蓝篮达标。",
       "transfer": true,
       "type": "choice",
@@ -605738,7 +605738,7 @@
     {
       "id": "math.compare-feasible-lesson-menus-by-a-stated-objective-and-report-ties.q2",
       "topic": "math.compare-feasible-lesson-menus-by-a-stated-objective-and-report-ties",
-      "prompt": "练习菜单每份至少一种蔬菜且总价不超8个代币。甲无蔬菜、总价7，乙有蔬菜、总价9，丙有蔬菜、总价8，丁无蔬菜、总价6。哪些菜单能进入下一步的指标排名？",
+      "prompt": "选午餐要有蔬菜，还要花费不超过 8 个代币。甲没有蔬菜，花 7 个。乙有蔬菜，花 9 个。丙有蔬菜，花 8 个。丁没有蔬菜，花 6 个。哪些午餐符合要求？",
       "hint": "两个限制要同时合格。",
       "feedback": "只有丙既有蔬菜又没有超出总价。",
       "transfer": false,
@@ -605770,7 +605770,7 @@
     {
       "id": "math.compare-feasible-lesson-menus-by-a-stated-objective-and-report-ties.q4",
       "topic": "math.compare-feasible-lesson-menus-by-a-stated-objective-and-report-ties",
-      "prompt": "有3份课堂模拟菜单，食品种类数分别为3、4、2，价格分别为8、7、6元。现在最多花6元且至少要3种食品。哪条报告由表中数据支持？",
+      "prompt": "三份午餐中，第一份有 3 种食品，售价 8 元。第二份有 4 种，售价 7 元。第三份有 2 种，售价 6 元。最多花 6 元，至少要有 3 种食品。下面哪句话说得对？",
       "hint": "分别筛出价格达标和种类达标的项目，看有无交集。",
       "feedback": "只有第三份价格达标，但只有2种；前两份种类够但超预算。",
       "transfer": true,
@@ -606650,7 +606650,7 @@
     {
       "id": "math.detect-missing-count-information-by-comparing-two-possible-stories.q2",
       "topic": "math.detect-missing-count-information-by-comparing-two-possible-stories",
-      "prompt": "甲有12枚，乙比甲少一些。甲乙一共有几枚？下面哪两个摆法能说明现在没有唯一答案？",
+      "prompt": "甲有 12 枚棋子，乙比甲少几枚。只知道这些，能算出两人一共有几枚吗？哪两种摆法能说明答案不止一个？",
       "hint": "两种摆法都要保持甲12枚，且乙少于甲。",
       "feedback": "乙可以有10也可以有8。合计分别为22和20，因此题目少了乙的数量或正确的相差量。",
       "transfer": false,
@@ -607737,7 +607737,7 @@
     {
       "id": "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes.q2",
       "topic": "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes",
-      "prompt": "每排原有8块，只给三排中的前两排各添3块。哪条能算新添的总块数？",
+      "prompt": "三排积木每排原有 8 块。只给前两排各添 3 块。求一共新添了几块，该用哪个算式？",
       "hint": "不是每一排都添了。",
       "feedback": "实际发生变化的是两排，所以加进2个3，共6块。",
       "transfer": false,
@@ -607769,7 +607769,7 @@
     {
       "id": "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes.q4",
       "topic": "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes",
-      "prompt": "6个展示架共有18枚夹子，每架上都添同样多。现在变成30枚。每架添了几枚？",
+      "prompt": "6 个展示架上原来一共有 18 枚夹子。每个架子都添上同样多的夹子后，一共有 30 枚。每个架子添了几枚？",
       "hint": "先找一共多了多少，再均分给6架。",
       "feedback": "总增30－18＝12，每架添12÷6＝2枚。",
       "transfer": true,
@@ -607972,7 +607972,7 @@
     {
       "id": "math.rounding-place-interval.q6",
       "topic": "math.rounding-place-interval",
-      "prompt": "要在2000与3000之间插一张距离两端相同的标签，标签应写几？",
+      "prompt": "在数线上，2000 和 3000 正中间的数是多少？",
       "hint": "两整千相隔1000，走到一半有500。",
       "feedback": "2000加500到2500，离3000也正好500。",
       "transfer": true,
@@ -611363,7 +611363,7 @@
     {
       "id": "math.estimate-large-count-by-representative-units.q5",
       "topic": "math.estimate-large-count-by-representative-units",
-      "prompt": "课堂模型把每一万枚计数片记作一个标准组。一亿枚相当于多少个标准组？",
+      "prompt": "每 1 万枚计数片装成一组。1 亿枚这样的计数片可以装成多少组？",
       "hint": "求一亿里有几个一万，先在草稿按四位分级。",
       "feedback": "100000000÷10000＝10000，所以有一万个标准组。",
       "transfer": true,
@@ -612309,7 +612309,7 @@
     {
       "id": "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces.q2",
       "topic": "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces",
-      "prompt": "模型有甲、乙、丙三块。甲和乙整面相贴，乙和丙整面相贴，甲和丙不直接接触。哪项成立？",
+      "prompt": "小正方体只要能沿着整面相贴的积木从一块走到另一块，就算连成一组。甲和乙整面相贴，乙和丙整面相贴，甲和丙不直接接触。哪项正确？",
       "hint": "一次不必从甲就直接摸到丙，可沿已连好的块继续找。",
       "feedback": "甲连乙、乙连丙，因此有一串完整的整面接触连接三块。",
       "transfer": false,
@@ -612341,7 +612341,7 @@
     {
       "id": "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces.q4",
       "topic": "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces",
-      "prompt": "布置台上甲乙能连，丙丁能连，但两组没有整面接触。以下增加哪一条记录足以确认四块同属一组？",
+      "prompt": "四块小正方体中，甲和乙整面相贴，丙和丁整面相贴。两组之间的接触情况还没有记录。只沿整面相贴的积木往下找，补充哪条记录就能确认四块连成一组？",
       "hint": "需要让两组之间至少出现一处合规则的连接。",
       "feedback": "若乙和丙整面相贴，可沿甲、乙、丙、丁的接触先后找到四块。",
       "transfer": true,
@@ -612921,7 +612921,7 @@
     {
       "id": "math.tiling-check-local-angle-completion.q6",
       "topic": "math.tiling-check-local-angle-completion",
-      "prompt": "图案向右连续复制时，在重复块之间出现断缝，但每块内部所有顶点都拼足一周。应先检查什么？",
+      "prompt": "一个拼好的图案向右重复平移，每块内部都没有空隙，相邻两块之间却有一道缝。应该先检查什么？",
       "hint": "空隙出现于重复块之间。",
       "feedback": "核对基本块右边与下一块左边能否对接、移动了多远，才能解释断开的原因。",
       "transfer": true,
@@ -612929,7 +612929,7 @@
       "options": [
         "把所有图案颜色换成同一色就一定合格",
         "继续把块间距离加大",
-        "检查复制位移和相邻两块的外边是否接齐",
+        "检查每次向右移了多远，相邻两块的边有没有对齐",
         "继续检查同一块内部一个点的角和，不看块间"
       ],
       "correct": 2
@@ -613045,7 +613045,7 @@
     {
       "id": "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.q4",
       "topic": "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction",
-      "prompt": "看两个标点，列号差3、行号差2。有人直接把这两个格差相加再乘格长，报作两点直连的长度。最该核对哪项？",
+      "prompt": "在正方形方格纸上，两点的列号相差 3，行号相差 2。小明把 3 和 2 相加，再乘每格的边长，认为这就是两点间直线段的长度。应怎样检查？",
       "hint": "描述的是走两个方向，还是用一条直线直接连接？",
       "feedback": "横、纵各走一段会得到折线路长。连接起终点的直线段是另一项距离。",
       "transfer": true,
@@ -614292,7 +614292,7 @@
     {
       "id": "math.enumerate-all-two-part-splits-of-a-fixed-small-total-by-moving-one-item-at-a-time.q1",
       "topic": "math.enumerate-all-two-part-splits-of-a-fixed-small-total-by-moving-one-item-at-a-time",
-      "prompt": "6颗珠子分在左盒和右盒，允许空盒。沿着左盒从0颗一直变到6颗，一共有几种左、右数的记录？",
+      "prompt": "把 6 颗珠子全部放进左、右两个盒子，可以有一个盒子是空的。只记每盒放了几颗。左盒从 0 颗到 6 颗，一共有几种放法？",
       "hint": "别漏左盒从没有到有6颗这两个头。",
       "feedback": "左盒可取0、1、2、3、4、5、6；每个左盒数都决定右盒数，所以有7种。",
       "transfer": false,
@@ -614304,7 +614304,7 @@
     {
       "id": "math.enumerate-all-two-part-splits-of-a-fixed-small-total-by-moving-one-item-at-a-time.q2",
       "topic": "math.enumerate-all-two-part-splits-of-a-fixed-small-total-by-moving-one-item-at-a-time",
-      "prompt": "5张卡分给左、右两个盒。记录过程是左盒取0、1、3、4、5张。要列全还漏了什么？",
+      "prompt": "把 5 张卡片全部放进左、右两个盒子。小明写下左盒可以放 0、1、3、4、5 张。他漏了哪一种放法？",
       "hint": "找少记的那个左盒数。",
       "feedback": "左盒从0到5每次多一个，缺2。余下5－2＝3张在右盒。",
       "transfer": false,
@@ -614620,7 +614620,7 @@
     {
       "id": "math.build-each-two-part-choice-by-matching-every-item-of-one-list-with-every-item-of-the-other.q2",
       "topic": "math.build-each-two-part-choice-by-matching-every-item-of-one-list-with-every-item-of-the-other",
-      "prompt": "有2种果汁和5种点心。每套餐选一种果汁和一种点心。小兰只写出第一种果汁配5种点心，然后停了。她应怎样继续？",
+      "prompt": "有 2 种果汁和 5 种点心。每份套餐选一种果汁和一种点心。小兰已经把第一种果汁和每种点心各配了一次。接下来怎样做才能列全所有套餐？",
       "hint": "每一份套餐只能各选一样。",
       "feedback": "先按果汁分成两组，每组列出5种点心。两组果汁不同，套餐不会重复。",
       "transfer": false,
@@ -614648,7 +614648,7 @@
     {
       "id": "math.build-each-two-part-choice-by-matching-every-item-of-one-list-with-every-item-of-the-other.q4",
       "topic": "math.build-each-two-part-choice-by-matching-every-item-of-one-list-with-every-item-of-the-other",
-      "prompt": "4种鞋带和3种挂牌能全部两两搭配。小玲按鞋带分4组，小启按挂牌分3组。为什么两人的总结果应相同？",
+      "prompt": "做书包挂饰，每次从 4 种鞋带中选一种，再从 3 种挂牌中选一种。小玲按鞋带分组，小启按挂牌分组。两人都把搭配列全了，也没有重复。为什么总数相同？",
       "hint": "想想某一对明确写出鞋带和挂牌后，在哪一组会被记到。",
       "feedback": "每一对固定搭配在不同组织方式中恰好各数一次，所以结果同为12种。",
       "transfer": true,
