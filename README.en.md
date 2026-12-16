@@ -4,6 +4,12 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R393 English, geography and civics
+
+A reading club opened after two schools met. Did the meeting bring it about? [Four worked examples](content/textbooks/cross-subject-practice-r393.md) use English timelines, geographic data and historical records to distinguish sequence, participation and outcomes.
+
+The [page index](content/textbooks/five-four-r393.md) adds 169 pairs of original questions across 146 topics. Public previews cover second-term English in grade 4 (pages 1–41), geography in grade 7 (4–45), and civics in grades 8 (1–42) and 9 (1–44). [Scope and checks](handoff/windows/R393.md)
+
 ## R392 English, geography and physics by page
 
 Does the location of an outfall tell us how cloudy the river is downstream? [Three worked examples](content/textbooks/cross-subject-practice-r392.md) distinguish sensations from readings, temperatures from differences and source locations from measured conditions.
