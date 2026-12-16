@@ -7332,7 +7332,9 @@
       "outcome": "将重复相乘写成幂，区分底数、指数、幂的值和负号的位置。",
       "topics": [
         "math.positive-integer-power-repeated-factor-vs-count",
-        "math.exponent-base-parentheses"
+        "math.exponent-base-parentheses",
+        "math.construct-a-common-multiplicative-step-for-equal-temperament",
+        "math.test-closure-of-stacked-pure-fifths-against-octaves"
       ],
       "questions": [
         "math.positive-integer-power-repeated-factor-vs-count.q1",
@@ -7342,7 +7344,10 @@
         "math.exponent-base-parentheses.q3",
         "math.positive-integer-power-repeated-factor-vs-count.q2",
         "math.positive-integer-power-repeated-factor-vs-count.q4",
-        "math.exponent-base-parentheses.q4"
+        "math.exponent-base-parentheses.q4",
+        "math.construct-a-common-multiplicative-step-for-equal-temperament.q2",
+        "math.construct-a-common-multiplicative-step-for-equal-temperament.q4",
+        "math.test-closure-of-stacked-pure-fifths-against-octaves.q4"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7486,13 +7491,16 @@
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（2）实数③ · 印刷第54页",
       "outcome": "将相反数与绝对值的数轴解释扩展到实数，求镜像坐标及其离原点的距离。",
       "topics": [
-        "math.absolute-value-distance-origin-and-two-possible-points"
+        "math.absolute-value-distance-origin-and-two-possible-points",
+        "math.locate-the-corner-of-a-shifted-absolute-distance-graph"
       ],
       "questions": [
         "math.absolute-value-distance-origin-and-two-possible-points.q5",
         "math.absolute-value-distance-origin-and-two-possible-points.q6",
         "math.absolute-value-distance-origin-and-two-possible-points.q2",
-        "math.absolute-value-distance-origin-and-two-possible-points.q4"
+        "math.absolute-value-distance-origin-and-two-possible-points.q4",
+        "math.locate-the-corner-of-a-shifted-absolute-distance-graph.q2",
+        "math.locate-the-corner-of-a-shifted-absolute-distance-graph.q4"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7500,7 +7508,7 @@
     },
     {
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（2）实数④ · 印刷第54页",
-      "outcome": "区分平方根、非负的算术平方根和立方根，正确理解符号并用根式表示。",
+      "outcome": "区分平方根、非负的算术平方根和立方根，正确理解符号并用根式表示。结合面积条件求正长度，辨别平方根、绝对值和非负项的取值限制。",
       "topics": [
         "math.principal-square-root",
         "math.real-cube-root-unique-and-signed",
@@ -7509,7 +7517,12 @@
         "math.recover-current-magnitude-by-taking-the-square-root-of-a-heating-model",
         "math.choose-the-smallest-integer-multiplier-that-makes-a-radicand-a-square",
         "math.enumerate-integer-inputs-by-matching-a-bounded-radicand-to-square-values",
-        "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides"
+        "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides",
+        "math.compute-triangle-area-from-three-sides-with-heron-qin-formula",
+        "math.locate-concentric-boundaries-that-divide-a-disk-into-equal-areas",
+        "math.recover-lengths-from-area-when-dimensions-share-a-ratio-factor",
+        "math.use-a-nonnegative-square-to-prove-a-bound-and-equality-case",
+        "math.use-the-zero-sum-of-nonnegative-radicals-and-squares"
       ],
       "questions": [
         "math.principal-square-root.q1",
@@ -7543,7 +7556,16 @@
         "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides.q1",
         "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides.q3",
         "math.principal-square-root.q4",
-        "math.recover-current-magnitude-by-taking-the-square-root-of-a-heating-model.q2"
+        "math.recover-current-magnitude-by-taking-the-square-root-of-a-heating-model.q2",
+        "math.compute-triangle-area-from-three-sides-with-heron-qin-formula.q2",
+        "math.compute-triangle-area-from-three-sides-with-heron-qin-formula.q4",
+        "math.locate-concentric-boundaries-that-divide-a-disk-into-equal-areas.q2",
+        "math.locate-concentric-boundaries-that-divide-a-disk-into-equal-areas.q4",
+        "math.recover-lengths-from-area-when-dimensions-share-a-ratio-factor.q2",
+        "math.recover-lengths-from-area-when-dimensions-share-a-ratio-factor.q4",
+        "math.use-a-nonnegative-square-to-prove-a-bound-and-equality-case.q2",
+        "math.use-the-zero-sum-of-nonnegative-radicals-and-squares.q2",
+        "math.use-the-zero-sum-of-nonnegative-radicals-and-squares.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7649,7 +7671,8 @@
         "math.derive-a-square-root-scale-ratio-by-cancelling-the-common-model-factor",
         "math.prove-a-square-root-number-pattern-by-completing-the-next-integer-square",
         "math.fit-two-square-blanks-side-by-side-with-length-and-width-constraints",
-        "math.recover-ring-width-from-outer-and-inner-disk-areas"
+        "math.recover-ring-width-from-outer-and-inner-disk-areas",
+        "math.extract-a-variable-square-factor-with-its-absolute-value"
       ],
       "questions": [
         "math.audit-simplest-quadratic-radical-form-with-both-radicand-checks.q1",
@@ -7733,7 +7756,9 @@
         "math.fit-two-square-blanks-side-by-side-with-length-and-width-constraints.pep-eight-lower-p14-transfer",
         "math.recover-ring-width-from-outer-and-inner-disk-areas.pep-eight-lower-p14-basic",
         "math.recover-ring-width-from-outer-and-inner-disk-areas.pep-eight-lower-p14-transfer",
-        "math.derive-a-square-root-scale-ratio-by-cancelling-the-common-model-factor.q2"
+        "math.derive-a-square-root-scale-ratio-by-cancelling-the-common-model-factor.q2",
+        "math.extract-a-variable-square-factor-with-its-absolute-value.q2",
+        "math.extract-a-variable-square-factor-with-its-absolute-value.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7785,7 +7810,10 @@
         "math.use-a-partition-of-one-diameter-to-compare-sums-of-circle-circumferences",
         "math.verbal-to-algebra-comparison-order-and-grouping",
         "math.linear-profit-model-margin-based-on-cost",
-        "math.linear-system-model-define-and-reuse-two-variables"
+        "math.linear-system-model-define-and-reuse-two-variables",
+        "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+        "math.compute-a-mass-over-squared-length-index-after-unit-conversion",
+        "math.identify-when-shortest-distance-is-not-least-travel-time"
       ],
       "questions": [
         "math.verbal-to-algebra-comparison-order-and-grouping.q1",
@@ -7816,7 +7844,10 @@
         "math.use-a-partition-of-one-diameter-to-compare-sums-of-circle-circumferences.pep7u-2012-p076-transfer",
         "math.linear-profit-model-margin-based-on-cost.q4",
         "math.linear-system-model-define-and-reuse-two-variables.q2",
-        "math.system-mix-by-conserving-component-and-total-mass.q4"
+        "math.system-mix-by-conserving-component-and-total-mass.q4",
+        "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities.q2",
+        "math.compute-a-mass-over-squared-length-index-after-unit-conversion.q4",
+        "math.identify-when-shortest-distance-is-not-least-travel-time.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7831,7 +7862,10 @@
         "math.brackets-negative-factor",
         "math.evaluate-expression-by-substituting-known-group",
         "math.evaluate-by-factoring-to-match-a-given-sum-or-difference",
-        "math.translate-polynomial-into-a-cell-formula"
+        "math.translate-polynomial-into-a-cell-formula",
+        "math.build-a-derived-ratio-from-two-measured-columns",
+        "math.compute-a-mass-over-squared-length-index-after-unit-conversion",
+        "math.prove-calendar-block-product-difference-from-row-and-column-steps"
       ],
       "questions": [
         "math.evaluate-algebraic-expression-with-signed-input.q1",
@@ -7849,7 +7883,10 @@
         "math.translate-polynomial-into-a-cell-formula.transfer",
         "math.translate-polynomial-into-a-cell-formula.pep7u-2012-p071-basic",
         "math.translate-polynomial-into-a-cell-formula.pep7u-2012-p071-transfer",
-        "math.evaluate-expression-by-substituting-known-group.q4"
+        "math.evaluate-expression-by-substituting-known-group.q4",
+        "math.build-a-derived-ratio-from-two-measured-columns.q2",
+        "math.compute-a-mass-over-squared-length-index-after-unit-conversion.q2",
+        "math.prove-calendar-block-product-difference-from-row-and-column-steps.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7964,7 +8001,9 @@
         "math.polynomial-membership-variable-in-denominator-or-power",
         "math.predict-product-degree-and-leading-coefficient-before-expanding",
         "math.subtract-polynomials-change-all-subtrahend-signs",
-        "math.real-operations-exact-cancellation-before-rounding"
+        "math.real-operations-exact-cancellation-before-rounding",
+        "math.read-yanghui-triangle-coefficients-for-small-binomial-powers",
+        "math.insert-parentheses-with-signed-groups-before-using-product-formula"
       ],
       "questions": [
         "math.polynomial-membership-variable-in-denominator-or-power.q1",
@@ -8032,7 +8071,12 @@
         "math.subtract-polynomials-change-all-subtrahend-signs.q2",
         "math.subtract-polynomials-change-all-subtrahend-signs.q4",
         "math.factor-monic-quadratic-by-pairing-integer-sum-and-product.q4",
-        "math.real-operations-exact-cancellation-before-rounding.q4"
+        "math.real-operations-exact-cancellation-before-rounding.q4",
+        "math.divide-each-polynomial-term-by-the-same-nonzero-monomial.q2",
+        "math.divide-monomials-by-coefficient-and-variable-factors.q4",
+        "math.read-yanghui-triangle-coefficients-for-small-binomial-powers.q2",
+        "math.read-yanghui-triangle-coefficients-for-small-binomial-powers.q4",
+        "math.insert-parentheses-with-signed-groups-before-using-product-formula.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8041,7 +8085,7 @@
     },
     {
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（3）代数式⑥ · 印刷第55页",
-      "outcome": "从代数展开和图形面积理解平方差及和、差的完全平方公式，用公式计算和说明结果。",
+      "outcome": "从代数展开和图形面积理解平方差及和、差的完全平方公式，用公式计算和说明结果。联系拼补图形、平方末位与交叉项，核验展开和抵消的条件。",
       "topics": [
         "math.apply-product-formulas-for-near-round-number-arithmetic",
         "math.complete-a-square-of-an-adjacent-integer-product-using-the-unit-gap",
@@ -8051,7 +8095,11 @@
         "math.model-maximum-product-at-equal-parts-with-a-fixed-sum",
         "math.preserve-the-double-cross-term-in-squares-of-radical-binomial-sums",
         "math.quadratic-binomial-square-cross",
-        "math.use-a-nonnegative-square-to-prove-a-bound-and-equality-case"
+        "math.use-a-nonnegative-square-to-prove-a-bound-and-equality-case",
+        "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides",
+        "math.derive-and-use-square-pattern-for-integers-ending-in-five",
+        "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths",
+        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation"
       ],
       "questions": [
         "math.quadratic-binomial-square-cross.q1",
@@ -8085,7 +8133,14 @@
         "math.model-maximum-product-at-equal-parts-with-a-fixed-sum.q5",
         "math.model-maximum-product-at-equal-parts-with-a-fixed-sum.q6",
         "math.quadratic-binomial-square-cross.q5",
-        "math.quadratic-binomial-square-cross.q6"
+        "math.quadratic-binomial-square-cross.q6",
+        "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides.q2",
+        "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides.q4",
+        "math.derive-and-use-square-pattern-for-integers-ending-in-five.q2",
+        "math.derive-and-use-square-pattern-for-integers-ending-in-five.q4",
+        "math.derive-difference-of-squares-by-rearranging-nonoverlapping-areas.q2",
+        "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths.q2",
+        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8106,7 +8161,11 @@
         "math.group-terms-to-create-repeatable-polynomial-factors",
         "math.order-factorization-by-common-factor-before-a-quadratic-pattern",
         "math.audit-factored-result-for-remaining-common-factors-and-equivalence",
-        "math.sort-evaluated-polynomial-factors-and-use-their-differences-to-recover-a-missing-value"
+        "math.sort-evaluated-polynomial-factors-and-use-their-differences-to-recover-a-missing-value",
+        "math.derive-a-three-side-area-formula-by-eliminating-an-altitude-projection",
+        "math.distinguish-rational-and-real-quadratic-factorizations",
+        "math.factor-monic-quadratic-by-pairing-integer-sum-and-product",
+        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation"
       ],
       "questions": [
         "math.factor-common-term.q1",
@@ -8149,7 +8208,13 @@
         "math.group-terms-to-create-repeatable-polynomial-factors.q4",
         "math.order-factorization-by-common-factor-before-a-quadratic-pattern.q2",
         "math.pull-an-identical-polynomial-factor-out-of-several-terms.q2",
-        "math.square-difference-factorization.q3"
+        "math.square-difference-factorization.q3",
+        "math.derive-a-three-side-area-formula-by-eliminating-an-altitude-projection.q5",
+        "math.distinguish-rational-and-real-quadratic-factorizations.q2",
+        "math.distinguish-rational-and-real-quadratic-factorizations.q4",
+        "math.factor-monic-quadratic-by-pairing-integer-sum-and-product.q2",
+        "math.normalize-opposite-binomial-factors-to-expose-a-common-factor.q2",
+        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8158,7 +8223,7 @@
     },
     {
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（3）代数式⑧ · 印刷第55页",
-      "outcome": "解释分式及最简形式，依据等值条件进行约分、通分和简单加减乘除，保留原式的限制。",
+      "outcome": "解释分式及最简形式，依据等值条件进行约分、通分和简单加减乘除，保留原式的限制。研究分式差的符号和相邻分式的抵消时保留分母限制。",
       "topics": [
         "math.recognize-rational-expression-by-variable-in-polynomial-denominator",
         "math.judge-a-rational-expression-reduced-by-checking-whole-common-factors",
@@ -8178,7 +8243,11 @@
         "math.multiply-rational-expressions-by-factoring-before-cross-cancellation",
         "math.divide-rational-expressions-by-reciprocal-and-test-the-divisor-numerator",
         "math.use-parentheses-and-operations-order-in-mixed-rational-expressions",
-        "math.simplify-rational-expression-before-substituting-to-avoid-redundant-calculation"
+        "math.simplify-rational-expression-before-substituting-to-avoid-redundant-calculation",
+        "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+        "math.factor-a-shared-measurement-unit-to-compare-two-quantities",
+        "math.prove-signed-bounds-for-a-number-plus-its-reciprocal",
+        "math.telescope-adjacent-reciprocal-differences-and-check-finite-remainder"
       ],
       "questions": [
         "math.recognize-rational-expression-by-variable-in-polynomial-denominator.q1",
@@ -8254,7 +8323,14 @@
         "math.simplify-rational-expression-before-substituting-to-avoid-redundant-calculation.q4",
         "math.add-and-subtract-unlike-rational-expressions-by-common-denominator.q2",
         "math.divide-rational-expressions-by-reciprocal-and-test-the-divisor-numerator.q2",
-        "math.simplify-rational-expression-before-substituting-to-avoid-redundant-calculation.q2"
+        "math.simplify-rational-expression-before-substituting-to-avoid-redundant-calculation.q2",
+        "math.compare-rational-expressions-by-sign-of-a-common-denominator.q4",
+        "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities.q4",
+        "math.factor-a-shared-measurement-unit-to-compare-two-quantities.q2",
+        "math.prove-signed-bounds-for-a-number-plus-its-reciprocal.q2",
+        "math.prove-signed-bounds-for-a-number-plus-its-reciprocal.q4",
+        "math.telescope-adjacent-reciprocal-differences-and-check-finite-remainder.q2",
+        "math.telescope-adjacent-reciprocal-differences-and-check-finite-remainder.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8270,7 +8346,8 @@
         "math.prove-calendar-block-product-difference-from-row-and-column-steps",
         "math.prove-the-digit-reversal-sum-is-eleven-times-the-sum-of-the-two-digits",
         "math.use-factorization-to-prove-integer-divisibility-without-enumeration",
-        "math.verify-polynomial-identity-with-coefficient-comparison-and-counterexample"
+        "math.verify-polynomial-identity-with-coefficient-comparison-and-counterexample",
+        "math.factor-a-shared-measurement-unit-to-compare-two-quantities"
       ],
       "questions": [
         "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q1",
@@ -8293,7 +8370,8 @@
         "math.prove-calendar-block-product-difference-from-row-and-column-steps.q4",
         "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q2",
         "math.verify-polynomial-identity-with-coefficient-comparison-and-counterexample.q4",
-        "math.linear-combination-target-without-solving-all-variables.q4"
+        "math.linear-combination-target-without-solving-all-variables.q4",
+        "math.factor-a-shared-measurement-unit-to-compare-two-quantities.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8999,7 +9077,11 @@
         "math.derive-strict-domain-from-geometry-nondegeneracy",
         "math.find-all-admissible-inputs-for-a-target-output",
         "math.test-graph-membership-by-domain-and-substitution",
-        "math.connect-graph-points-only-with-supported-continuity"
+        "math.connect-graph-points-only-with-supported-continuity",
+        "math.choose-samples-to-build-a-function-value-table",
+        "math.distinguish-change-of-area-from-new-total-area",
+        "math.express-a-linked-quantity-under-a-fixed-total",
+        "math.recover-current-magnitude-by-taking-the-square-root-of-a-heating-model"
       ],
       "questions": [
         "math.intersect-algebraic-and-contextual-function-inputs.q1",
@@ -9033,7 +9115,13 @@
         "math.connect-graph-points-only-with-supported-continuity.q4",
         "math.derive-strict-domain-from-geometry-nondegeneracy.q2",
         "math.distinguish-counting-inputs-from-continuous-inputs.q7",
-        "math.solve-nonnegative-radicand-conditions-for-a-linear-expression.q2"
+        "math.solve-nonnegative-radicand-conditions-for-a-linear-expression.q2",
+        "math.choose-samples-to-build-a-function-value-table.q2",
+        "math.choose-samples-to-build-a-function-value-table.q4",
+        "math.distinguish-change-of-area-from-new-total-area.q2",
+        "math.distinguish-change-of-area-from-new-total-area.q4",
+        "math.express-a-linked-quantity-under-a-fixed-total.q4",
+        "math.recover-current-magnitude-by-taking-the-square-root-of-a-heating-model.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9047,7 +9135,8 @@
         "math.check-consistency-among-graph-table-and-formula",
         "math.plot-discrete-function-values-without-joining-points",
         "math.evaluate-a-function-value-with-input-and-units",
-        "math.choose-and-combine-function-representations-for-a-task"
+        "math.choose-and-combine-function-representations-for-a-task",
+        "math.compute-stepped-charges-by-rounding-only-the-excess"
       ],
       "questions": [
         "math.check-consistency-among-graph-table-and-formula.q1",
@@ -9063,7 +9152,8 @@
         "math.choose-and-combine-function-representations-for-a-task.q3",
         "math.choose-and-combine-function-representations-for-a-task.q4",
         "math.plot-discrete-function-values-without-joining-points.q2",
-        "math.plot-discrete-function-values-without-joining-points.q4"
+        "math.plot-discrete-function-values-without-joining-points.q4",
+        "math.compute-stepped-charges-by-rounding-only-the-excess.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9072,14 +9162,16 @@
     },
     {
       "section": "第四学段 · 数与代数 · 内容要求 3. 函数（1）函数的概念⑤ · 印刷第56页",
-      "outcome": "比较变量在不同输入或区段的变化，根据观察到的函数关系说明变化方式。",
+      "outcome": "比较变量在不同输入或区段的变化，根据观察到的函数关系说明变化方式。核对等时间间隔中的变化量并说明外推的条件。",
       "topics": [
         "math.derive-constant-increment-by-differencing-affine-values",
         "math.compare-two-functions-at-matching-inputs",
         "math.slope-as-rate",
         "math.read-rising-falling-and-flat-graph-intervals",
         "math.test-constant-change-across-unequal-table-intervals",
-        "math.compare-whole-window-and-active-time-rates-on-a-cumulative-output-graph"
+        "math.compare-whole-window-and-active-time-rates-on-a-cumulative-output-graph",
+        "math.calibrate-nonuniform-water-height-marks-against-time",
+        "math.separate-fit-of-finite-observations-from-proof-of-a-rule"
       ],
       "questions": [
         "math.derive-constant-increment-by-differencing-affine-values.q1",
@@ -9104,7 +9196,10 @@
         "math.derive-constant-increment-by-differencing-affine-values.pep8l-linear-practice-p124-transfer",
         "math.read-rising-falling-and-flat-graph-intervals.q4",
         "math.slope-as-rate.q5",
-        "math.test-constant-change-across-unequal-table-intervals.q4"
+        "math.test-constant-change-across-unequal-table-intervals.q4",
+        "math.calibrate-nonuniform-water-height-marks-against-time.q2",
+        "math.calibrate-nonuniform-water-height-marks-against-time.q4",
+        "math.separate-fit-of-finite-observations-from-proof-of-a-rule.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9119,7 +9214,8 @@
         "math.recover-an-affine-expression-from-two-axis-intercepts",
         "math.identify-an-affine-function-after-simplification",
         "math.two-linear-measurements-with-fixed-baseline-and-unit-step",
-        "math.recover-an-affine-expression-from-one-coefficient-and-a-point"
+        "math.recover-an-affine-expression-from-one-coefficient-and-a-point",
+        "math.translate-a-proportional-rule-on-a-shifted-input"
       ],
       "questions": [
         "math.model-a-nested-stack-by-its-first-height-and-overlap.q1",
@@ -9139,7 +9235,8 @@
         "math.recover-an-affine-expression-from-two-axis-intercepts.q4",
         "math.model-a-nested-stack-by-its-first-height-and-overlap.q3",
         "math.identify-an-affine-function-after-simplification.q2",
-        "math.model-a-nested-stack-by-its-first-height-and-overlap.q2"
+        "math.model-a-nested-stack-by-its-first-height-and-overlap.q2",
+        "math.translate-a-proportional-rule-on-a-shifted-input.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9158,7 +9255,8 @@
         "math.determine-affine-line-quadrants-using-signs-and-axis-crossings",
         "math.convert-increase-and-intercept-requirements-to-parameter-constraints",
         "math.vary-one-affine-parameter-at-a-time-with-a-graph-tool",
-        "math.classify-parallel-or-coincident-equation-graphs-by-coefficients"
+        "math.classify-parallel-or-coincident-equation-graphs-by-coefficients",
+        "math.compare-affine-line-steepness-by-the-absolute-value-of-k"
       ],
       "questions": [
         "math.draw-an-affine-line-using-two-separated-allowed-points.q1",
@@ -9190,7 +9288,9 @@
         "math.draw-an-affine-line-using-two-separated-allowed-points.q2",
         "math.draw-an-affine-line-using-two-separated-allowed-points.q4",
         "math.vary-one-affine-parameter-at-a-time-with-a-graph-tool.q2",
-        "math.vary-one-affine-parameter-at-a-time-with-a-graph-tool.q4"
+        "math.vary-one-affine-parameter-at-a-time-with-a-graph-tool.q4",
+        "math.compare-affine-line-steepness-by-the-absolute-value-of-k.q2",
+        "math.compare-affine-line-steepness-by-the-absolute-value-of-k.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9204,7 +9304,8 @@
         "math.read-pair-solutions-of-a-two-variable-equation-as-points-on-a-line",
         "math.solve-a-linear-equation-by-reading-the-affine-zero",
         "math.interpret-a-two-equation-system-as-the-intersection-of-graphs",
-        "math.recover-a-missing-coefficient-from-the-intersection-of-two-lines"
+        "math.recover-a-missing-coefficient-from-the-intersection-of-two-lines",
+        "math.classify-parallel-or-coincident-equation-graphs-by-coefficients"
       ],
       "questions": [
         "math.read-pair-solutions-of-a-two-variable-equation-as-points-on-a-line.q1",
@@ -9221,7 +9322,8 @@
         "math.recover-a-missing-coefficient-from-the-intersection-of-two-lines.q2",
         "math.recover-a-missing-coefficient-from-the-intersection-of-two-lines.q3",
         "math.recover-a-missing-coefficient-from-the-intersection-of-two-lines.q4",
-        "math.interpret-a-two-equation-system-as-the-intersection-of-graphs.q2"
+        "math.interpret-a-two-equation-system-as-the-intersection-of-graphs.q2",
+        "math.classify-parallel-or-coincident-equation-graphs-by-coefficients.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9246,7 +9348,8 @@
         "math.recover-each-stage-of-a-piecewise-affine-graph",
         "math.recover-usage-from-a-progressive-bill-by-comparing-the-charge-at-the-breakpoint",
         "math.convert-the-origin-of-input-in-an-affine-model",
-        "math.end-a-depletion-model-at-the-physical-boundary"
+        "math.end-a-depletion-model-at-the-physical-boundary",
+        "math.model-a-signed-gap-with-two-changing-positions"
       ],
       "questions": [
         "math.optimize-an-affine-objective-on-the-integer-feasible-range.q1",
@@ -9289,7 +9392,8 @@
         "math.convert-the-origin-of-input-in-an-affine-model.q2",
         "math.convert-the-origin-of-input-in-an-affine-model.q4",
         "math.end-a-depletion-model-at-the-physical-boundary.q2",
-        "math.end-a-depletion-model-at-the-physical-boundary.q4"
+        "math.end-a-depletion-model-at-the-physical-boundary.q4",
+        "math.model-a-signed-gap-with-two-changing-positions.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9704,10 +9808,12 @@
     },
     {
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（1）点、线、面、角④ · 印刷第63页",
-      "outcome": "在连接同一对端点的路径中识别线段最短，并据此比较直达与折线路程。",
+      "outcome": "在连接同一对端点的路径中识别线段最短，并据此比较直达与折线路程。用反射拉直折线时，核验接触点的位置和先后顺序。",
       "topics": [
         "math.shortest-single-boundary-contact-from-opposite-half-planes",
-        "math.grid-route-length-versus-net-displacement"
+        "math.grid-route-length-versus-net-displacement",
+        "math.compute-or-verify-reflected-route-contact-with-coordinate-data",
+        "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order"
       ],
       "questions": [
         "math.shortest-single-boundary-contact-from-opposite-half-planes.q2",
@@ -9717,7 +9823,10 @@
         "math.grid-route-length-versus-net-displacement.q3",
         "math.grid-route-length-versus-net-displacement.q4",
         "math.shortest-single-boundary-contact-from-opposite-half-planes.q1",
-        "math.shortest-single-boundary-contact-from-opposite-half-planes.q3"
+        "math.shortest-single-boundary-contact-from-opposite-half-planes.q3",
+        "math.compute-or-verify-reflected-route-contact-with-coordinate-data.q4",
+        "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order.q2",
+        "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9729,7 +9838,8 @@
       "outcome": "以连接两点的线段长度表达距离，能够度量并报告结果。",
       "topics": [
         "math.axis-parallel-segment-length-coordinate-difference",
-        "math.compute-two-point-distance-from-coordinate-differences"
+        "math.compute-two-point-distance-from-coordinate-differences",
+        "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position"
       ],
       "questions": [
         "math.axis-parallel-segment-length-coordinate-difference.q1",
@@ -9739,7 +9849,8 @@
         "math.axis-parallel-segment-length-coordinate-difference.q2",
         "math.axis-parallel-segment-length-coordinate-difference.q4",
         "math.compute-two-point-distance-from-coordinate-differences.q2",
-        "math.compute-two-point-distance-from-coordinate-differences.q3"
+        "math.compute-two-point-distance-from-coordinate-differences.q3",
+        "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position.q4"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -9810,7 +9921,8 @@
         "math.complement-supplement-identify-by-total-not-position",
         "math.equal-complements-and-supplements-by-shared-total",
         "math.linear-pair-shared-side-opposite-unshared-rays",
-        "math.intersecting-lines-angle-chain-anchor-relations"
+        "math.intersecting-lines-angle-chain-anchor-relations",
+        "math.derive-equal-boundary-angles-from-straightened-reflection-route"
       ],
       "questions": [
         "math.vertical-angle-proof.q1",
@@ -9834,7 +9946,8 @@
         "math.vertical-angle-proof.q5",
         "math.vertical-angle-proof.q6",
         "math.intersecting-lines-angle-chain-anchor-relations.q2",
-        "math.intersecting-lines-angle-chain-anchor-relations.q4"
+        "math.intersecting-lines-angle-chain-anchor-relations.q4",
+        "math.derive-equal-boundary-angles-from-straightened-reflection-route.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10109,7 +10222,8 @@
         "math.triangle-median-splits-area-by-shared-perpendicular-height.q1",
         "math.triangle-median-splits-area-by-shared-perpendicular-height.q3",
         "math.triangle-median-splits-area-by-shared-perpendicular-height.q4",
-        "math.triangle-median-splits-area-by-shared-perpendicular-height.q2"
+        "math.triangle-median-splits-area-by-shared-perpendicular-height.q2",
+        "math.triangle-name-opposite-side-and-angle-from-vertex.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10118,7 +10232,7 @@
     },
     {
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（3）三角形② · 印刷第64页",
-      "outcome": "证明三角形内角和定理，运用一个外角等于与它不相邻的两个内角之和的推论。",
+      "outcome": "证明三角形内角和定理，运用一个外角等于与它不相邻的两个内角之和的推论。结合内角和、外角及等腰三角形的底角关系，比较角与对边。",
       "topics": [
         "math.angles-at-intersection-of-two-interior-triangle-bisectors",
         "math.convert-forward-and-reverse-bearings-to-the-interior-angles-of-a-survey-triangle",
@@ -10126,7 +10240,8 @@
         "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram",
         "math.triangle-angle-sum-prove-by-parallel-through-vertex",
         "math.triangle-exterior-remote-angles",
-        "math.triangle-interior-angle-constraints-use-sum-and-positive-check"
+        "math.triangle-interior-angle-constraints-use-sum-and-positive-check",
+        "math.compare-triangle-sides-and-opposite-angles-within-one-triangle"
       ],
       "questions": [
         "math.triangle-angle-sum-prove-by-parallel-through-vertex.q1",
@@ -10150,7 +10265,9 @@
         "math.prove-a-strict-opposite-angle-comparison-with-a-reflected-angle-and-an-exterior-angle.pep8u-feature-p87-basic",
         "math.prove-a-strict-opposite-angle-comparison-with-a-reflected-angle-and-an-exterior-angle.pep8u-feature-p87-transfer",
         "math.angles-at-intersection-of-two-interior-triangle-bisectors.q2",
-        "math.triangle-angle-sum-prove-by-parallel-through-vertex.q2"
+        "math.triangle-angle-sum-prove-by-parallel-through-vertex.q2",
+        "math.compare-triangle-sides-and-opposite-angles-within-one-triangle.q2",
+        "math.compare-triangle-sides-and-opposite-angles-within-one-triangle.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10159,7 +10276,7 @@
     },
     {
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（3）三角形③ · 印刷第64页",
-      "outcome": "用两点之间线段最短等知识，说明非退化三角形中任意两边之和都大于第三边。",
+      "outcome": "用两点之间线段最短等知识，说明非退化三角形中任意两边之和都大于第三边。用三角不等式检验凸四边形的对角线和是否可能。",
       "topics": [
         "math.shortest-single-boundary-contact-from-opposite-half-planes",
         "math.triangle-third-side-open-interval-and-whole-lengths",
@@ -10180,7 +10297,8 @@
         "math.validate-triangle-side-data-before-using-a-three-side-area-formula.q4",
         "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities.q2",
         "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities.q3",
-        "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case.q4"
+        "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case.q4",
+        "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10199,7 +10317,9 @@
         "math.measure-inaccessible-segment-by-constructed-congruent-copy",
         "math.dynamic-geometry-test-congruence-while-preserving-given-constraints",
         "math.plan-congruence-proof-from-target-and-check-conditions-vs-results",
-        "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side"
+        "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side",
+        "math.congruence-sufficient-correspondence",
+        "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas"
       ],
       "questions": [
         "math.triangle-congruence-check-rigid-superposition-with-size.q1",
@@ -10230,7 +10350,10 @@
         "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side.pep-eight-upper-p56-basic",
         "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side.pep-eight-upper-p56-transfer",
         "math.deduce-missing-length-or-angle-from-congruent-parts-and-addition.q2",
-        "math.deduce-missing-length-or-angle-from-congruent-parts-and-addition.q4"
+        "math.deduce-missing-length-or-angle-from-congruent-parts-and-addition.q4",
+        "math.congruence-sufficient-correspondence.q3",
+        "math.congruence-sufficient-correspondence.q4",
+        "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10340,7 +10463,8 @@
       "topics": [
         "math.prove-perpendicular-bisector-point-equidistant-from-endpoints",
         "math.prove-equidistant-point-lies-on-segment-perpendicular-bisector",
-        "math.choose-feasible-intersection-for-multiple-equal-distance-constraints"
+        "math.choose-feasible-intersection-for-multiple-equal-distance-constraints",
+        "math.convert-reflection-folding-to-an-equal-distance-right-triangle-equation"
       ],
       "questions": [
         "math.prove-perpendicular-bisector-point-equidistant-from-endpoints.q1",
@@ -10354,7 +10478,8 @@
         "math.choose-feasible-intersection-for-multiple-equal-distance-constraints.q1",
         "math.choose-feasible-intersection-for-multiple-equal-distance-constraints.q2",
         "math.choose-feasible-intersection-for-multiple-equal-distance-constraints.q3",
-        "math.choose-feasible-intersection-for-multiple-equal-distance-constraints.q4"
+        "math.choose-feasible-intersection-for-multiple-equal-distance-constraints.q4",
+        "math.convert-reflection-folding-to-an-equal-distance-right-triangle-equation.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10455,7 +10580,7 @@
     },
     {
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（3）三角形⑬ · 印刷第65页",
-      "outcome": "探索直角三角形的勾股关系及其逆定理，能选择适当方向处理实际问题。",
+      "outcome": "探索直角三角形的勾股关系及其逆定理，能选择适当方向处理实际问题。用公共高、折断前后总长或实测误差核验直角三角形模型。",
       "topics": [
         "math.audit-an-equal-area-square-dissection-using-grid-steps-and-area-conservation",
         "math.build-a-root-spiral-by-adding-a-unit-leg-perpendicular-to-the-current-radius",
@@ -10499,7 +10624,8 @@
         "math.recover-a-vertical-height-from-horizontal-and-slanted-ranging-distances",
         "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position",
         "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement",
-        "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames"
+        "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames",
+        "math.solve-an-unknown-break-height-or-water-depth-by-cancelling-squared-terms"
       ],
       "questions": [
         "math.prove-pythagoras-from-one-square-and-four-congruent-right-triangles.q1",
@@ -10618,7 +10744,13 @@
         "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position.q2",
         "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement.q2",
         "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement.q4",
-        "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames.q2"
+        "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames.q2",
+        "math.derive-a-three-side-area-formula-by-eliminating-an-altitude-projection.q2",
+        "math.derive-a-three-side-area-formula-by-eliminating-an-altitude-projection.q4",
+        "math.distinguish-exact-perpendicularity-from-measurement-agreement-with-a-tolerance.q2",
+        "math.distinguish-exact-perpendicularity-from-measurement-agreement-with-a-tolerance.q4",
+        "math.solve-an-unknown-break-height-or-water-depth-by-cancelling-squared-terms.q2",
+        "math.solve-an-unknown-break-height-or-water-depth-by-cancelling-squared-terms.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10783,7 +10915,8 @@
         "math.bnu-seven-upper-pieces.r350-p131-transfer",
         "math.derive-polygon-interior-angle-sum-from-an-interior-point-and-subtract-a-full-turn.q2",
         "math.derive-polygon-interior-angle-sum-from-an-interior-point-and-subtract-a-full-turn.q4",
-        "math.triangulate-a-hinged-polygon-frame-with-nonintersecting-interior-braces.q4"
+        "math.triangulate-a-hinged-polygon-frame-with-nonintersecting-interior-braces.q4",
+        "math.screen-a-single-regular-polygon-tile-by-its-vertex-angle-and-covering-pattern.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10828,7 +10961,10 @@
         "math.extend-or-shorten-opposite-diagonal-ends-equally-to-preserve-a-parallelogram",
         "math.prove-a-central-chord-through-a-parallelogram-diagonal-intersection-is-bisected",
         "math.complete-an-ordered-coordinate-parallelogram-by-translating-the-same-side-vector",
-        "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments"
+        "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments",
+        "math.derive-two-parallel-side-pairs-from-equality-of-both-opposite-angle-pairs",
+        "math.enumerate-the-three-parallelogram-completions-for-unordered-noncollinear-points",
+        "math.recover-parallelogram-adjacent-lengths-from-perimeter-and-opposite-side-pairs"
       ],
       "questions": [
         "math.prove-opposite-sides-equal-in-a-parallelogram-using-a-diagonal-and-asa.q1",
@@ -10868,7 +11004,13 @@
         "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments.q3",
         "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments.q4",
         "math.prove-a-parallelogram-from-the-same-opposite-pair-being-parallel-and-equal.q2",
-        "math.complete-an-ordered-coordinate-parallelogram-by-translating-the-same-side-vector.q4"
+        "math.complete-an-ordered-coordinate-parallelogram-by-translating-the-same-side-vector.q4",
+        "math.derive-two-parallel-side-pairs-from-equality-of-both-opposite-angle-pairs.q2",
+        "math.derive-two-parallel-side-pairs-from-equality-of-both-opposite-angle-pairs.q4",
+        "math.enumerate-the-three-parallelogram-completions-for-unordered-noncollinear-points.q2",
+        "math.enumerate-the-three-parallelogram-completions-for-unordered-noncollinear-points.q4",
+        "math.recover-parallelogram-adjacent-lengths-from-perimeter-and-opposite-side-pairs.q2",
+        "math.recover-parallelogram-adjacent-lengths-from-perimeter-and-opposite-side-pairs.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10903,7 +11045,7 @@
     },
     {
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（4）四边形⑤ · 印刷第66页",
-      "outcome": "论证矩形、菱形的性质及其判据，包括由三个直角或平行四边形对角线等长判矩形、由四边相等或平行四边形对角线垂直判菱形，说明正方形同时满足两类性质。",
+      "outcome": "论证矩形、菱形的性质及其判据，包括由三个直角或平行四边形对角线等长判矩形、由四边相等或平行四边形对角线垂直判菱形，说明正方形同时满足两类性质。由对角线的等分和等长关系求角，并核验正方形所需的直角条件。",
       "topics": [
         "math.certify-a-rectangle-from-three-right-angles-and-reject-incomplete-corner-checks",
         "math.certify-a-square-from-bisecting-equal-perpendicular-diagonals-and-test-missing-conditions",
@@ -10918,7 +11060,9 @@
         "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas",
         "math.prove-rhombus-diagonals-perpendicular-from-an-isosceles-triangle-median",
         "math.use-rhombus-diagonals-to-bisect-their-endpoint-angles-with-correct-labels",
-        "math.use-two-strip-widths-as-altitudes-to-classify-their-overlap"
+        "math.use-two-strip-widths-as-altitudes-to-classify-their-overlap",
+        "math.find-rectangle-side-diagonal-angles-from-the-central-angle-with-isosceles-triangles",
+        "math.prove-a-rotated-inner-square-by-equal-edge-offsets-and-complementary-corner-angles"
       ],
       "questions": [
         "math.derive-four-right-angles-from-a-single-right-angle-in-a-parallelogram.q1",
@@ -10973,7 +11117,10 @@
         "math.derive-four-right-angles-from-a-single-right-angle-in-a-parallelogram.q4",
         "math.establish-a-rhombus-from-equal-adjacent-sides-in-a-parallelogram-or-four-equal-sides.q2",
         "math.establish-a-rhombus-from-equal-adjacent-sides-in-a-parallelogram-or-four-equal-sides.q4",
-        "math.prove-a-parallelogram-with-equal-diagonals-is-a-rectangle-with-sss.q2"
+        "math.prove-a-parallelogram-with-equal-diagonals-is-a-rectangle-with-sss.q2",
+        "math.find-rectangle-side-diagonal-angles-from-the-central-angle-with-isosceles-triangles.q2",
+        "math.prove-a-rotated-inner-square-by-equal-edge-offsets-and-complementary-corner-angles.q2",
+        "math.prove-a-rotated-inner-square-by-equal-edge-offsets-and-complementary-corner-angles.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11493,11 +11640,13 @@
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（6）定义、命题、定理② · 印刷第67页",
       "outcome": "分清命题的条件与结论，能交换两者写出逆命题并独立判断原命题、逆命题的真假。",
       "topics": [
-        "math.converse-swap-hypothesis-conclusion-test-counterexample"
+        "math.converse-swap-hypothesis-conclusion-test-counterexample",
+        "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof"
       ],
       "questions": [
         "math.converse-swap-hypothesis-conclusion-test-counterexample.q1",
-        "math.converse-swap-hypothesis-conclusion-test-counterexample.q4"
+        "math.converse-swap-hypothesis-conclusion-test-counterexample.q4",
+        "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof.q2"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -11505,10 +11654,17 @@
     },
     {
       "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（6）定义、命题、定理③ · 印刷第67页",
-      "outcome": "理解证明的作用，能用综合法把已知条件、依据和结论组织成合乎逻辑的论证，并以适当形式表达。",
+      "outcome": "理解证明的作用，能用综合法把已知条件、依据和结论组织成合乎逻辑的论证，并以适当形式表达。在拼补和等面积证明中检查是否有重叠、遗漏或未经证明的等量关系。",
       "topics": [
         "math.geometry-direct-proof-chain-check-known-and-conclusion",
-        "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof"
+        "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof",
+        "math.add-triangle-areas-along-a-diagonal-after-finding-a-second-right-angle",
+        "math.dynamic-geometry-test-congruence-while-preserving-given-constraints",
+        "math.measure-a-tilted-grid-square-by-subtracting-four-corner-triangles",
+        "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames",
+        "math.relate-two-lune-areas-to-a-right-triangle-by-subtracting-shared-circular-segments",
+        "math.show-opposite-complementary-parallelogram-regions-have-equal-areas-along-a-diagonal",
+        "math.transfer-square-areas-to-hypotenuse-partitions-via-doubled-triangles"
       ],
       "questions": [
         "math.geometry-direct-proof-chain-check-known-and-conclusion.q1",
@@ -11519,7 +11675,16 @@
         "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof.q3",
         "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof.q4",
         "math.geometry-direct-proof-chain-check-known-and-conclusion.pep8u-feature-p18-basic",
-        "math.geometry-direct-proof-chain-check-known-and-conclusion.pep8u-feature-p18-transfer"
+        "math.geometry-direct-proof-chain-check-known-and-conclusion.pep8u-feature-p18-transfer",
+        "math.add-triangle-areas-along-a-diagonal-after-finding-a-second-right-angle.q4",
+        "math.dynamic-geometry-test-congruence-while-preserving-given-constraints.q4",
+        "math.measure-a-tilted-grid-square-by-subtracting-four-corner-triangles.q4",
+        "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames.q4",
+        "math.relate-two-lune-areas-to-a-right-triangle-by-subtracting-shared-circular-segments.q2",
+        "math.relate-two-lune-areas-to-a-right-triangle-by-subtracting-shared-circular-segments.q4",
+        "math.show-opposite-complementary-parallelogram-regions-have-equal-areas-along-a-diagonal.q2",
+        "math.show-opposite-complementary-parallelogram-regions-have-equal-areas-along-a-diagonal.q4",
+        "math.transfer-square-areas-to-hypotenuse-partitions-via-doubled-triangles.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11531,12 +11696,16 @@
       "outcome": "用满足条件且不满足结论的具体反例否定命题。",
       "topics": [
         "math.converse-swap-hypothesis-conclusion-test-counterexample",
-        "math.expression-identity-vs-agreement-at-one-value"
+        "math.expression-identity-vs-agreement-at-one-value",
+        "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths",
+        "math.separate-fit-of-finite-observations-from-proof-of-a-rule"
       ],
       "questions": [
         "math.converse-swap-hypothesis-conclusion-test-counterexample.q2",
         "math.converse-swap-hypothesis-conclusion-test-counterexample.q3",
-        "math.expression-identity-vs-agreement-at-one-value.q4"
+        "math.expression-identity-vs-agreement-at-one-value.q4",
+        "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths.q4",
+        "math.separate-fit-of-finite-observations-from-proof-of-a-rule.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11564,7 +11733,9 @@
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair",
         "math.reflection-axis-perpendicularly-bisects-paired-point-segment",
         "math.recover-and-verify-a-common-reflection-axis-from-vertex-pairs",
-        "math.reflection-preserves-length-angle-and-area-but-reverses-order"
+        "math.reflection-preserves-length-angle-and-area-but-reverses-order",
+        "math.explain-the-thirty-degree-rectangle-fold-using-a-half-height-image-and-an-angle-bisector",
+        "math.shortest-single-boundary-contact-from-same-side-by-reflection"
       ],
       "questions": [
         "math.distinguish-axisymmetric-single-figure-from-reflected-pair.q1",
@@ -11580,7 +11751,10 @@
         "math.reflection-preserves-length-angle-and-area-but-reverses-order.q2",
         "math.reflection-preserves-length-angle-and-area-but-reverses-order.q3",
         "math.reflection-preserves-length-angle-and-area-but-reverses-order.q4",
-        "math.reflection-axis-perpendicularly-bisects-paired-point-segment.q2"
+        "math.reflection-axis-perpendicularly-bisects-paired-point-segment.q2",
+        "math.explain-the-thirty-degree-rectangle-fold-using-a-half-height-image-and-an-angle-bisector.q4",
+        "math.shortest-single-boundary-contact-from-same-side-by-reflection.q2",
+        "math.shortest-single-boundary-contact-from-same-side-by-reflection.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12713,7 +12887,8 @@
         "math.coordinate-triangle-axis-base-perpendicular-height",
         "math.recenter-local-coordinates-while-preserving-displacements",
         "math.identify-angle-versus-distance-location-coordinates",
-        "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases"
+        "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases",
+        "math.combine-signed-cardinal-legs-before-computing-a-straight-return-distance"
       ],
       "questions": [
         "math.local-map-frame-origin-orientation-and-units.q1",
@@ -12734,7 +12909,8 @@
         "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases.basic",
         "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases.transfer",
         "math.axis-aligned-rectangle-area-perimeter-from-corners.q2",
-        "math.coordinate-triangle-axis-base-perpendicular-height.q2"
+        "math.coordinate-triangle-axis-base-perpendicular-height.q2",
+        "math.combine-signed-cardinal-legs-before-computing-a-straight-return-distance.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13050,7 +13226,7 @@
     },
     {
       "section": "第四学段 · 统计与概率 · 内容要求 1. 抽样与数据分析（5） · 印刷第74页",
-      "outcome": "从数据相对均值的偏离比较波动，计算离差平方和与方差，并说明离散程度的实际意义。",
+      "outcome": "从数据相对均值的偏离比较波动，计算离差平方和与方差，并说明离散程度的实际意义。区分平均水平、离散程度和单个数据是否超限。",
       "topics": [
         "math.calculate-a-sum-of-squared-deviations-from-the-correct-center",
         "math.combine-mean-and-variance-for-a-stated-two-part-decision",
@@ -13060,7 +13236,8 @@
         "math.interpret-signed-deviations-and-their-zero-sum",
         "math.pool-subgroup-variances-with-matched-counts-and-centers",
         "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
-        "math.update-centered-sum-of-squares-after-appending-one-observation"
+        "math.update-centered-sum-of-squares-after-appending-one-observation",
+        "math.check-an-individual-tolerance-before-comparing-summary-performance"
       ],
       "questions": [
         "math.calculate-a-sum-of-squared-deviations-from-the-correct-center.q1",
@@ -13093,7 +13270,9 @@
         "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end.r97-pep8l-p175-trim-basic",
         "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end.r97-pep8l-p175-trim-transfer",
         "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-basic",
-        "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-transfer"
+        "math.interpret-signed-deviations-and-their-zero-sum.r97-pep8l-p190-counterexample-transfer",
+        "math.check-an-individual-tolerance-before-comparing-summary-performance.q2",
+        "math.check-an-individual-tolerance-before-comparing-summary-performance.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13144,7 +13323,7 @@
     },
     {
       "section": "第四学段 · 统计与概率 · 内容要求 1. 抽样与数据分析（7） · 印刷第74页",
-      "outcome": "按组界整理数据、统计各组频数，绘制频数直方图，并据柱形解释数据的集中区间、空档与分布特征。当柱面积表示频数时，用频数除以组距计算柱高。",
+      "outcome": "按组界整理数据、统计各组频数，绘制频数直方图，并据柱形解释数据的集中区间、空档与分布特征。当柱面积表示频数时，用频数除以组距计算柱高。选择足以描述分布且不会暴露单个记录的分组方式。",
       "topics": [
         "math.build-binned-frequency-table-and-reconcile-row-counts",
         "math.frequency-and-relative-frequency-with-known-denominators",
@@ -13156,7 +13335,8 @@
         "math.read-threshold-count-bounds-when-bin-is-split",
         "math.compare-histogram-shapes-only-after-aligning-bins-and-scale",
         "math.match-a-histogram-and-boxplot-using-supported-distribution-features",
-        "math.unequal-bin-width-frequency-is-rectangle-area"
+        "math.unequal-bin-width-frequency-is-rectangle-area",
+        "math.find-aggregate-publication-details-that-can-expose-single-records"
       ],
       "questions": [
         "math.build-binned-frequency-table-and-reconcile-row-counts.q1",
@@ -13201,7 +13381,9 @@
         "math.frequency-and-relative-frequency-with-known-denominators.pep8l-statistics-p155-transfer",
         "math.draw-equal-width-histogram-from-frequency-table.q2",
         "math.unequal-bin-width-frequency-is-rectangle-area.q2",
-        "math.unequal-bin-width-frequency-is-rectangle-area.q4"
+        "math.unequal-bin-width-frequency-is-rectangle-area.q4",
+        "math.find-aggregate-publication-details-that-can-expose-single-records.q2",
+        "math.find-aggregate-publication-details-that-can-expose-single-records.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13693,7 +13875,7 @@
     },
     {
       "section": "第四学段 · 综合与实践 · 内容要求 （3） · 印刷第77页",
-      "outcome": "用数学语言描述现实问题，选择图表、变量或式子表达关系并求解，说明研究方法、证据与结论在其他学科和实际问题中的意义。用直道和半圆弯道的长度差解释跑道起点的调整。",
+      "outcome": "用数学语言描述现实问题，选择图表、变量或式子表达关系并求解，说明研究方法、证据与结论在其他学科和实际问题中的意义。用直道和半圆弯道的长度差解释跑道起点的调整。用面积权重、截面长度与单位换算核对跨学科模型。",
       "topics": [
         "math.encode-a-single-melody-as-a-step-graph-with-rests",
         "math.represent-a-stopwise-box-load-as-a-discrete-table-or-a-step-graph",
@@ -13718,7 +13900,12 @@
         "math.audit-a-route-load-ledger-for-impossible-unloads-and-final-conservation",
         "math.compare-reusable-packaging-by-material-per-completed-use-and-a-break-even-count",
         "math.rescale-beat-axis-to-seconds-with-a-specified-tempo",
-        "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences"
+        "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences",
+        "math.calculate-tent-panel-area-using-a-cross-sectional-right-triangle",
+        "math.composite-uniform-plate-center-weight-by-piece-area",
+        "math.convert-a-screen-diagonal-between-centimeters-and-inches-after-calculating",
+        "math.derive-cone-slant-height-and-axial-section-area-from-radius-and-height",
+        "math.normalize-storage-units-before-estimating-large-data-volumes"
       ],
       "questions": [
         "math.encode-a-single-melody-as-a-step-graph-with-rests.q1",
@@ -13805,7 +13992,15 @@
         "math.match-physical-measurement-records-by-id-before-analyzing-two-variables.q4",
         "math.place-a-rhythmic-sequence-on-an-elapsed-beat-axis.q4",
         "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences.q2",
-        "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences.q4"
+        "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences.q4",
+        "math.calculate-tent-panel-area-using-a-cross-sectional-right-triangle.q2",
+        "math.composite-uniform-plate-center-weight-by-piece-area.q2",
+        "math.composite-uniform-plate-center-weight-by-piece-area.q4",
+        "math.convert-a-screen-diagonal-between-centimeters-and-inches-after-calculating.q4",
+        "math.derive-cone-slant-height-and-axial-section-area-from-radius-and-height.q2",
+        "math.derive-cone-slant-height-and-axial-section-area-from-radius-and-height.q4",
+        "math.normalize-storage-units-before-estimating-large-data-volumes.q2",
+        "math.normalize-storage-units-before-estimating-large-data-volumes.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15967,7 +16162,12 @@
         "math.linear-model-meeting-and-catching-up-same-clock",
         "math.revise-a-mathematical-model-after-its-assumptions-fail",
         "math.carbon-footprint-add-only-within-boundary-avoid-double-count",
-        "math.design-second-measurement-with-different-component-proportions"
+        "math.design-second-measurement-with-different-component-proportions",
+        "math.build-a-derived-ratio-from-two-measured-columns",
+        "math.calculate-tent-panel-area-using-a-cross-sectional-right-triangle",
+        "math.derive-equal-boundary-angles-from-straightened-reflection-route",
+        "math.identify-when-shortest-distance-is-not-least-travel-time",
+        "math.restrict-geometric-optimum-to-legal-segment-or-candidate-sites"
       ],
       "questions": [
         "math.linear-model-meeting-and-catching-up-same-clock.q1",
@@ -15977,7 +16177,13 @@
         "math.revise-a-mathematical-model-after-its-assumptions-fail.pep7u-feature-p142-basic",
         "math.revise-a-mathematical-model-after-its-assumptions-fail.pep7u-feature-p142-transfer",
         "math.carbon-footprint-add-only-within-boundary-avoid-double-count.q4",
-        "math.design-second-measurement-with-different-component-proportions.q5"
+        "math.design-second-measurement-with-different-component-proportions.q5",
+        "math.build-a-derived-ratio-from-two-measured-columns.q4",
+        "math.calculate-tent-panel-area-using-a-cross-sectional-right-triangle.q4",
+        "math.derive-equal-boundary-angles-from-straightened-reflection-route.q4",
+        "math.identify-when-shortest-distance-is-not-least-travel-time.q4",
+        "math.restrict-geometric-optimum-to-legal-segment-or-candidate-sites.q2",
+        "math.restrict-geometric-optimum-to-legal-segment-or-candidate-sites.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",

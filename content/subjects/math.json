@@ -335290,9 +335290,9 @@
     {
       "id": "math.congruence-sufficient-correspondence.q3",
       "topic": "math.congruence-sufficient-correspondence",
-      "prompt": "只知道一对三角形三个角都各自相等。能否确定全等？",
+      "prompt": "两个三角形的三组对应角分别相等，能否据此判定两个三角形全等？",
       "hint": "相同比例缩放会不会保持角度？",
-      "feedback": "三角对应相等只能确定相似，边长还可改变。",
+      "feedback": "例如边长为 2 和 3 的两个等边三角形，每个角都是 60°，但边长不同，不能重合。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -376798,7 +376798,7 @@
     {
       "id": "math.triangle-name-opposite-side-and-angle-from-vertex.q4",
       "topic": "math.triangle-name-opposite-side-and-angle-from-vertex",
-      "prompt": "在线段 BC 内取 D，连接 A、D。在图上要求列出以 A 为顶点且以 D 为另一顶点的两块小三角形。哪组正确？",
+      "prompt": "在 △ABC 的边 BC 上取点 D，D 不与 B、C 重合。连接 AD 后，原三角形被分成哪两个以 AD 为公共边的小三角形？",
       "hint": "确认三点不能全在同一条直线上，并且都含所要求的两个顶点。",
       "feedback": "△ABD 和 △ACD 都包含 A、D。B、C、D 共线，不能组成三角形。",
       "transfer": true,
@@ -378625,7 +378625,7 @@
     {
       "id": "math.composite-uniform-plate-center-weight-by-piece-area.q2",
       "topic": "math.composite-uniform-plate-center-weight-by-piece-area",
-      "prompt": "两块厚度和密度相同的薄板面积分别为 6、2，重心横坐标分别为 0、8。合板重心横坐标是多少？",
+      "prompt": "两块厚度和密度都相同的均匀薄板拼合且不重叠，面积分别为 6 和 2，重心横坐标分别为 0 和 8。按面积加权求平均，合板重心横坐标是多少？",
       "hint": "不能直接平均 0 与 8，应按面积给权重。",
       "feedback": "重心横坐标是 (6×0＋2×8)/(6＋2)＝2，靠近较重部分一侧。",
       "transfer": false,
@@ -380875,7 +380875,7 @@
     {
       "id": "math.dynamic-geometry-test-congruence-while-preserving-given-constraints.q4",
       "topic": "math.dynamic-geometry-test-congruence-while-preserving-given-constraints",
-      "prompt": "在动态软件中按规定约束拖动 20 次，看到三角形都能重合。报告应怎样写？",
+      "prompt": "在动态几何软件中保持题设条件不变，拖动顶点 20 次，每次都发现两个三角形能够重合。报告应怎样区分这项观察和全等证明？",
       "hint": "有限试验结果和适用于任意情形的证明各提供什么？",
       "feedback": "无法枚举连续变化的全部构形。应说明设定的条件、观察结果，再用定理证明。",
       "transfer": true,
@@ -384269,9 +384269,9 @@
     {
       "id": "math.compare-triangle-sides-and-opposite-angles-within-one-triangle.q4",
       "topic": "math.compare-triangle-sides-and-opposite-angles-within-one-triangle",
-      "prompt": "△ABC 中 AB＞AC。从 A 沿 AB 取 D 使 AD＝AC，D 在 A、B 间。哪个理由能连接 ∠ACB 和 ∠ABC？",
+      "prompt": "在 △ABC 中，AB>AC。在 A、B 之间取点 D，使 AD=AC。要证明 ∠ACB>∠ABC，哪条推理能把等腰三角形的底角与外角联系起来？",
       "hint": "先用等腰，再用小三角形的外角，把两个不同顶点的角联系起来。",
-      "feedback": "由等腰 △ADC 得 ∠ACD＝∠ADC。外角关系给 ∠ADC＞∠DBC＝∠ABC，再比较 C 的部分角与整个角即可。",
+      "feedback": "AD=AC，所以 ∠ACD=∠ADC。又因 ∠ADC 是 △DBC 的外角，∠ADC>∠DBC=∠ABC。最后由 ∠ACB>∠ACD 得证。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -384389,7 +384389,7 @@
     {
       "id": "math.shortest-single-boundary-contact-from-same-side-by-reflection.q4",
       "topic": "math.shortest-single-boundary-contact-from-same-side-by-reflection",
-      "prompt": "甲把 A 反射得到 A′ 再连 A′B，乙把 B 反射得到 B′ 再连 AB′。在无限直线同侧问题中，它们的最优接触点关系怎样？",
+      "prompt": "A、B 在直线 l 的同一侧。要求从 A 经 l 上一点到 B 的路线最短。甲将 A 关于 l 反射为 A′，连接 A′B。乙将 B 反射为 B′，连接 AB′。两条线段与 l 的交点有什么关系？",
       "hint": "把整条 A′B 关于 l 再反射，看它变成什么。",
       "feedback": "A′ 回到 A，B 变为 B′，交点 P 不动，因此两方法定位的是同一点。",
       "transfer": true,
@@ -384992,9 +384992,9 @@
     {
       "id": "math.compute-or-verify-reflected-route-contact-with-coordinate-data.q4",
       "topic": "math.compute-or-verify-reflected-route-contact-with-coordinate-data",
-      "prompt": "从 A′ 到 B 的直线与 y＝0 相交于 P，但画图表明 P 在 A′B 线段外。仅用共线能认定路径长等于 A′B 吗？",
+      "prompt": "点 A 关于 x 轴的对称点是 A′。直线 A′B 与 x 轴交于 P，但 P 在线段 A′B 外。只凭三点共线，能断定 AP+PB=A′B 吗？",
       "hint": "线段之外的点会产生哪一段重复路程？",
-      "feedback": "如果 P 在线段外，走向 P 再折回会比直达多出一段往返，不能等于下界。",
+      "feedback": "由对称性得 AP=A′P。因为 P 在线段 A′B 外，A′P+PB 比 A′B 多出一段往返距离，不能取等号。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -385022,7 +385022,7 @@
     {
       "id": "math.restrict-geometric-optimum-to-legal-segment-or-candidate-sites.q2",
       "topic": "math.restrict-geometric-optimum-to-legal-segment-or-candidate-sites",
-      "prompt": "理论交点 P 在围栏外，而记录只允许两个出入口。可把 P 直接作为推荐方案吗？",
+      "prompt": "从 A 经直线围栏上的一点到 B，按反射法算出的最短路线接触点 P 不在两个指定出入口内。若只允许在这两个出入口接触围栏，能直接推荐经过 P 的路线吗？",
       "hint": "检验参与比较的候选是否处于许可集合。",
       "feedback": "理论下界不可用时，不等于在现有约束下的可行最短路线。",
       "transfer": false,
@@ -385052,7 +385052,7 @@
     {
       "id": "math.restrict-geometric-optimum-to-legal-segment-or-candidate-sites.q4",
       "topic": "math.restrict-geometric-optimum-to-legal-segment-or-candidate-sites",
-      "prompt": "在一个景区模型中，无限制最短接触点被封闭。一位同学用“到旧交点 P 最近的合法地点”直接声称已证明新方案最短。最需要补什么？",
+      "prompt": "路线必须从 A 经边界上的一个允许点到 B。原来使总路程最短的点 P 被封闭了。有人认为只要选离 P 最近的允许点就一定最优。还需要补充什么论证？",
       "hint": "靠近旧交点与当前两段路的最小和值是不同观测。",
       "feedback": "两段路的和是实际优化目标。应证明所用替代规则在这组条件下成立，或直接比较可选路线。",
       "transfer": true,
@@ -385082,7 +385082,7 @@
     {
       "id": "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order.q2",
       "topic": "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order",
-      "prompt": "展开线段从 A′ 出发先穿 m，再穿 l。原条件却要求先到 l 再到 m。能把两个交点直接采用吗？",
+      "prompt": "从 A 经直线 l 上的点 P、再经直线 m 上的点 Q 到 B。将 A 关于 l 反射为 A′，B 关于 m 反射为 B′。从 A′ 沿线段 A′B′ 前进，先穿过 m 再穿过 l，交点不同。能直接用这两个交点使原路线达到直线距离下界吗？",
       "hint": "直达线取等需要沿着哪个排列经过两点？",
       "feedback": "只有 A′、P、Q、B′ 按同一方向依次排列才能拉直。调换字母不会改变点在哪一条线上。",
       "transfer": false,
@@ -385502,7 +385502,7 @@
     {
       "id": "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order.q4",
       "topic": "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order",
-      "prompt": "两条接触线相交。模型规定先后触点必须为不同地点，展开线却只在两线共同交点处同时穿过两条线。它能提供可行最短路径吗？",
+      "prompt": "路线必须先接触直线 l，再接触直线 m，且两次接触点必须不同。反射展开后，连接两像点的线段只在 l 与 m 的公共交点处穿过这两条线。能直接把这条展开线段还原成符合要求的最短路线吗？",
       "hint": "合法性需要验证两个点是否真的不同。",
       "feedback": "一个交点不能同时充作两个不同地点。因此这个等号候选不符合附加条件。",
       "transfer": true,
@@ -386116,7 +386116,7 @@
     {
       "id": "math.identify-when-shortest-distance-is-not-least-travel-time.q2",
       "topic": "math.identify-when-shortest-distance-is-not-least-travel-time",
-      "prompt": "甲路 6 千米，平均速度 3 千米/小时；乙路 8 千米，平均速度 8 千米/小时。谁更快？",
+      "prompt": "甲沿 6 千米的路线行进，平均速度为 3 千米/小时。乙沿 8 千米的路线行进，平均速度为 8 千米/小时。谁走完全程用时更少？",
       "hint": "分别用路程除以本路速度。",
       "feedback": "较短的甲路速度更低，耗时更多。",
       "transfer": false,
@@ -387800,7 +387800,7 @@
     {
       "id": "math.read-yanghui-triangle-coefficients-for-small-binomial-powers.q2",
       "topic": "math.read-yanghui-triangle-coefficients-for-small-binomial-powers",
-      "prompt": "由 1、3、3、1 得下一行。正中央的数字是多少？",
+      "prompt": "杨辉三角中，每一行的两端都写 1，中间的数等于上一行相邻两数之和。已知一行为 1、3、3、1，下一行正中间的数是多少？",
       "hint": "中央由上面相邻的两个内部数相加。",
       "feedback": "3＋3＝6，下一行是 1、4、6、4、1。",
       "transfer": false,
@@ -387888,7 +387888,7 @@
     {
       "id": "math.read-yanghui-triangle-coefficients-for-small-binomial-powers.q4",
       "topic": "math.read-yanghui-triangle-coefficients-for-small-binomial-powers",
-      "prompt": "有人用 1、3、3、1 处理 (x−1)³，称展开中每个系数都为正。怎样核对？",
+      "prompt": "有人按系数 1、3、3、1 展开 (x−1)³，认为各项系数都是正数。怎样检查各项的符号？",
       "hint": "把减法改写成 x＋(−1)，分别看 −1 的次数。",
       "feedback": "展开为 x³−3x²＋3x−1。三角的行仍用于计数，而代入 −1 会带来符号。",
       "transfer": true,
@@ -388410,9 +388410,9 @@
     {
       "id": "math.derive-difference-of-squares-by-rearranging-nonoverlapping-areas.q2",
       "topic": "math.derive-difference-of-squares-by-rearranging-nonoverlapping-areas",
-      "prompt": "将该类 L 形余区拆成高相同的两个矩形时，公用的窄边长应是什么？",
+      "prompt": "从边长 a 的大正方形右上角裁去边长 b 的正方形（0<b<a）。沿小正方形左边向下延长，把余下的 L 形分成两个矩形。两块各有一边的长度都可表示为哪个差？",
       "hint": "大正方形边长 a 已有一段 b 被切掉。",
-      "feedback": "剩下的窄边为 a−b，两块可按另一边 a 或 b 分开。",
+      "feedback": "左块的宽和右下块的高都是 a−b。把两块面积相加，得 a(a−b)+b(a−b)=(a+b)(a−b)。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -388778,7 +388778,7 @@
     {
       "id": "math.factor-monic-quadratic-by-pairing-integer-sum-and-product.q2",
       "topic": "math.factor-monic-quadratic-by-pairing-integer-sum-and-product",
-      "prompt": "x²−x−12 中，哪两个整数满足和 −1、积 −12？",
+      "prompt": "把 x²−x−12 分解为 (x+m)(x+n)。哪两个整数可作为 m、n，使它们的和为 −1、积为 −12？",
       "hint": "积为负时符号相异，还要看哪一个绝对值大。",
       "feedback": "3×(−4)＝−12，3＋(−4)＝−1。",
       "transfer": false,
@@ -389048,7 +389048,7 @@
     {
       "id": "math.derive-and-use-square-pattern-for-integers-ending-in-five.q4",
       "topic": "math.derive-and-use-square-pattern-for-integers-ending-in-five",
-      "prompt": "想把 126² 也用“接 25”的简法。怎样纠正？",
+      "prompt": "末位为 5 的正整数平方可用 (10n+5)²=100n(n+1)+25 计算。有人想给 126² 也套用末尾接 25 的办法。应怎样纠正？",
       "hint": "推导中哪个固定值专指个位的 5？",
       "feedback": "原推导使用了 5²＝25 和 2×10n×5＝100n。对个位 6，常数是 36，混合项也变为 120n。",
       "transfer": true,
@@ -391720,7 +391720,7 @@
     {
       "id": "math.telescope-adjacent-reciprocal-differences-and-check-finite-remainder.q2",
       "topic": "math.telescope-adjacent-reciprocal-differences-and-check-finite-remainder",
-      "prompt": "将 1/(3×4)＋1/(4×5) 拆项后，最终剩哪项？",
+      "prompt": "利用 1/[k(k+1)]=1/k−1/(k+1)，将 1/(3×4)+1/(4×5) 拆项并抵消，结果是哪一项？",
       "hint": "把两个展开式并排写，找符号相反的相同分式。",
       "feedback": "中间的 −1/4 和 ＋1/4 抵消，留下 1/3−1/5。",
       "transfer": false,
@@ -393841,7 +393841,7 @@
     {
       "id": "math.recover-current-magnitude-by-taking-the-square-root-of-a-heating-model.q4",
       "topic": "math.recover-current-magnitude-by-taking-the-square-root-of-a-heating-model",
-      "prompt": "t＝0 时，模型 Q＝I²Rt 给出 Q＝0。能由这条记录反推出 I 必为 0 吗？",
+      "prompt": "在模型 Q=I²Rt 中，R 是固定的正数。当 t=0 时记录到 Q=0。能仅由这条记录确定 I=0 吗？",
       "hint": "检查反解公式的分母 Rt 是否为零。",
       "feedback": "没有通电时间就无热量记录。此时 Rt＝0，无法借该关系把电流大小解出来。",
       "transfer": true,
@@ -393871,7 +393871,7 @@
     {
       "id": "math.compute-triangle-area-from-three-sides-with-heron-qin-formula.q2",
       "topic": "math.compute-triangle-area-from-three-sides-with-heron-qin-formula",
-      "prompt": "三边长 5、5、6 厘米，按面积公式计算面积为多少？",
+      "prompt": "三角形三边 a、b、c 分别为 5、5、6 厘米。设半周长 s=(a+b+c)/2，用 S=√[s(s−a)(s−b)(s−c)] 求面积，结果是多少平方厘米？",
       "hint": "半周长为 8，另外三个因子是 3、3、2。",
       "feedback": "被开方数 8×3×3×2＝144，面积 12 平方厘米。",
       "transfer": false,
@@ -393962,7 +393962,7 @@
     {
       "id": "math.compute-triangle-area-from-three-sides-with-heron-qin-formula.q4",
       "topic": "math.compute-triangle-area-from-three-sides-with-heron-qin-formula",
-      "prompt": "一组同学用 s＝a＋b＋c，另外三项还都按 s 减一边。如何定位错误？",
+      "prompt": "用海伦公式 S=√[s(s−a)(s−b)(s−c)] 计算三边为 a、b、c 的三角形面积时，有人把 s 写成 a+b+c。应该怎样纠正？",
       "hint": "公式里的同一 s 同时出现在首因子与哪几个差中？",
       "feedback": "把周长用于四处会分别改变每个因子，不能只调整最终系数来修正。",
       "transfer": true,
@@ -395309,7 +395309,7 @@
     {
       "id": "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation.q2",
       "topic": "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation",
-      "prompt": "仍用 u＝(1＋√5)/2、v＝(1−√5)/2。u²−v² 应先化成什么结构？",
+      "prompt": "已知 u=(1+√5)/2，v=(1−√5)/2。要利用平方差公式求 u²−v²，第一步可以改写成什么？",
       "hint": "单独求两个平方可能出现抵消项，用平方差因式更省。",
       "feedback": "平方差变成两个已知的和差因式，可直接用 u−v＝√5 和 u＋v＝1。",
       "transfer": false,
@@ -395528,7 +395528,7 @@
     {
       "id": "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides.q2",
       "topic": "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides",
-      "prompt": "若两个裁出的正方形边长为 2、3，恰好沿大正方形一边拼成完整边长，裁剪后余面积是多少？",
+      "prompt": "从大正方形内裁去边长分别为 2 和 3 的两个不重叠的小正方形。它们各有一条边首尾相接，恰好拼成大正方形的一整条边。剩余面积是多少？",
       "hint": "先算大正方形面积 5²，再扣两个小方块面积。",
       "feedback": "剩余面积为 25−4−9＝12。",
       "transfer": false,
@@ -395622,7 +395622,7 @@
     {
       "id": "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides.q4",
       "topic": "math.compute-a-leftover-square-area-by-expanding-the-sum-of-cutout-sides",
-      "prompt": "若图只画了两个不重叠的小正方形，但沿大边排布时它们之间留有空段。能直接沿用余面积等于 2uv 的公式吗？",
+      "prompt": "从大正方形内裁去边长为 u、v 的两个不重叠的小正方形。它们沿大正方形同一边排列，中间留有空段。能直接把剩余面积写成 2uv 吗？",
       "hint": "找到推导公式的第一条等式依赖了哪项尺寸信息。",
       "feedback": "余面积仍是大面积减去 u²、v²。公式 2uv 额外要求大边长恰等于 u＋v。",
       "transfer": true,
@@ -396086,7 +396086,7 @@
     {
       "id": "math.measure-a-tilted-grid-square-by-subtracting-four-corner-triangles.q4",
       "topic": "math.measure-a-tilted-grid-square-by-subtracting-four-corner-triangles",
-      "prompt": "外框中两个角部实际重叠，另有一块空白没有标出。能直接使用外框减四个三角形的面积公式吗？",
+      "prompt": "用外框面积减去四个角上的三角形面积来求内正方形面积，要求四个三角形恰好覆盖外框内正方形以外的区域。若其中两块重叠，另有一处空隙未计，能直接沿用这个算法吗？",
       "hint": "同一块面积是否被减了两次，是否有应扣的区域未扣？",
       "feedback": "差积法要求扣掉的区域恰好划分外框的剩余部分；重叠和缺口都会改变面积。",
       "transfer": true,
@@ -396433,9 +396433,9 @@
     {
       "id": "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames.q4",
       "topic": "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames",
-      "prompt": "某拼图的两种摆法中，图一剩面积 50，图二剩两个正方形，其中一块面积为 14。另一块面积多少？",
+      "prompt": "用同样的四块三角形在同一个正方形外框内拼摆两次，三角形之间不重叠。第一次剩余面积是 50，第二次剩下两个正方形，其中一个面积为 14。另一个面积是多少？",
       "hint": "先用总剩余面积做差，题目问的仍是面积。",
-      "feedback": "50−14＝36。若另问边长才取平方根 6。",
+      "feedback": "两次外框面积相同，移去的总面积也相同。第二次剩余总面积仍为 50，故另一块面积为 50−14=36。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -396463,7 +396463,7 @@
     {
       "id": "math.transfer-square-areas-to-hypotenuse-partitions-via-doubled-triangles.q2",
       "topic": "math.transfer-square-areas-to-hypotenuse-partitions-via-doubled-triangles",
-      "prompt": "甲、乙三角形已证全等，甲面积等于正方形的一半，乙面积等于矩形分区的一半。两块四边形面积有什么关系？",
+      "prompt": "两个全等三角形中，一个的面积是某正方形面积的一半，另一个的面积是某矩形面积的一半。这个正方形与矩形的面积有什么关系？",
       "hint": "对应的两个面积各是同一三角形面积的两倍。",
       "feedback": "由全等得两三角形面积相同，同时乘 2 得正方形与矩形等积。",
       "transfer": false,
@@ -397350,9 +397350,9 @@
     {
       "id": "math.solve-an-unknown-break-height-or-water-depth-by-cancelling-squared-terms.q2",
       "topic": "math.solve-an-unknown-break-height-or-water-depth-by-cancelling-squared-terms",
-      "prompt": "原长 10 米的竖直竹竿折断后，上端在距根部 6 米的水平地面处。折断点离地多少米？",
+      "prompt": "一根 10 米长的竖直竹竿折断，下段竖直不动，上段仍与下段相连且保持笔直。顶端触及水平地面，距竹竿根部 6 米。折断点离地多少米？",
       "hint": "设高度为 h，倾斜段只有 10−h，分别写出三个边长。",
-      "feedback": "由 (10−h)²＝h²＋36 得 100−20h＝36，解得 h＝3.2。",
+      "feedback": "设折断点离地 h 米。由勾股定理得 h²+6²=(10−h)²，展开后 20h=64，所以 h=3.2。代回得 3.2²+6²=6.8²。",
       "transfer": false,
       "type": "number",
       "value": 3.2,
@@ -397496,9 +397496,9 @@
     {
       "id": "math.solve-an-unknown-break-height-or-water-depth-by-cancelling-squared-terms.q4",
       "topic": "math.solve-an-unknown-break-height-or-water-depth-by-cancelling-squared-terms",
-      "prompt": "某模型中芦苇露出水面 4 厘米，却记载它的顶端可在距原水面交点 3 厘米处恰好碰到水平水面。能得到正水深吗？",
+      "prompt": "一根笔直的芦苇竖立时露出水面 4 厘米。假设底端固定，芦苇长度不变且始终笔直。有人记录它倾斜后顶端刚好触及水面，距原来穿过水面的位置 3 厘米。按此记录能求得正水深吗？",
       "hint": "检查 (h＋4)²＝h²＋3² 对正 h 是否可能。",
-      "feedback": "展开得 8h＋16＝9，对正水深不成立。需要重新检查距离或模型假设。",
+      "feedback": "设水深为 h 厘米，则 (h+4)²=h²+3²，得 8h=−7。解为负数，记录与模型不相容。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -397526,7 +397526,7 @@
     {
       "id": "math.derive-cone-slant-height-and-axial-section-area-from-radius-and-height.q2",
       "topic": "math.derive-cone-slant-height-and-axial-section-area-from-radius-and-height",
-      "prompt": "若直圆锥高为 12 米、底面半径 5 米，轴截面整条底边长多少米？",
+      "prompt": "用包含直圆锥轴线的平面截圆锥，得到一个等腰三角形。圆锥高 12 米，底面半径 5 米，这个三角形的底边长多少米？",
       "hint": "轴截面穿过圆心，从底面一端到另一端。",
       "feedback": "整条底边是圆的直径，长 2×5＝10 米。",
       "transfer": false,
@@ -398085,7 +398085,7 @@
     {
       "id": "math.convert-reflection-folding-to-an-equal-distance-right-triangle-equation.q4",
       "topic": "math.convert-reflection-folding-to-an-equal-distance-right-triangle-equation",
-      "prompt": "某同学认为折线经过点 D，所以 D 一定是三角形边 AC 的中点。对于沿折线将 A 折到 B 的图形，怎样纠正？",
+      "prompt": "在三角形纸片 ABC 上，把 A 折到 B，折痕与 AC 交于 D。有人认为 D 一定是 AC 的中点。应该怎样纠正？",
       "hint": "被折得重合的是哪两个点？",
       "feedback": "折痕是 AB 的垂直平分线。它与 AC 的交点一般不平分 AC。",
       "transfer": true,
@@ -398093,7 +398093,7 @@
       "options": [
         "折线平分一切它相交的边，D 必为 AC 中点",
         "D 必为直角顶点 C，与三边数值无关",
-        "折线平分的是 AB，D 在 AC 上时只需满足 DA＝DB"
+        "折痕垂直平分 AB，所以 DA=DB，但不能据此断定 DA=DC"
       ],
       "correct": 2
     },
@@ -398142,9 +398142,9 @@
     {
       "id": "math.combine-signed-cardinal-legs-before-computing-a-straight-return-distance.q4",
       "topic": "math.combine-signed-cardinal-legs-before-computing-a-straight-return-distance",
-      "prompt": "先向北 4 米、向东 9 米，后向南 4 米。为什么直线返回可只沿东西向？",
+      "prompt": "在平地上从起点向北走 4 米，再向东走 9 米，最后向南走 4 米。为什么从终点沿直线返回起点只需向西走？",
       "hint": "确认哪些相反走向完全抵消。",
-      "feedback": "北 4 米和南 4 米正好抵消。终点距起点东 9 米，直线向西即可返回。",
+      "feedback": "向北和向南的路程相等，纵坐标恢复原值。终点在起点正东 9 米，沿原来的东西方向向西走 9 米即可返回。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -398412,7 +398412,7 @@
     {
       "id": "math.relate-two-lune-areas-to-a-right-triangle-by-subtracting-shared-circular-segments.q2",
       "topic": "math.relate-two-lune-areas-to-a-right-triangle-by-subtracting-shared-circular-segments",
-      "prompt": "月牙证明的一步中，两个面积总量都等于 27，且从各自减去相同的两块，面积共 19。两幅剩余图面积应如何报告？",
+      "prompt": "两幅图的总面积都是 27。分别从每幅图中去掉两块互不重叠、合计面积为 19 的区域。两幅图的剩余面积分别是多少？",
       "hint": "使用等量同时减去等量。",
       "feedback": "两幅都余 27−19＝8。",
       "transfer": false,
@@ -398442,7 +398442,7 @@
     {
       "id": "math.relate-two-lune-areas-to-a-right-triangle-by-subtracting-shared-circular-segments.q4",
       "topic": "math.relate-two-lune-areas-to-a-right-triangle-by-subtracting-shared-circular-segments",
-      "prompt": "一幅修改后的图改换了一个小半圆的朝向，使它不再与大半圆共享原来的弓形。还能原样套用等面积证明吗？",
+      "prompt": "一个等面积证明从两幅总面积相同的图形中分别扣去相同的弓形。现在把其中一个小半圆翻到另一侧，它与大半圆不再共享原来的弓形。还能原样套用扣除弓形的证明吗？",
       "hint": "两个计算是否都减掉同样的面积，且减完真正得到所问的月牙？",
       "feedback": "半圆总量仍可相等，但不同朝向可能改变重叠和所问区域，必须检查图形分块。",
       "transfer": true,
@@ -399064,7 +399064,7 @@
     {
       "id": "math.add-triangle-areas-along-a-diagonal-after-finding-a-second-right-angle.q4",
       "topic": "math.add-triangle-areas-along-a-diagonal-after-finding-a-second-right-angle",
-      "prompt": "两块三角形都以 AC 为一边，且明确告知第二块完全落在第一块内部。求第一块去掉第二块后的面积，能直接把两面积相加吗？",
+      "prompt": "两个三角形有公共边 AC，第二个三角形完全包含在第一个三角形内。求从第一个三角形中去掉第二个后剩余部分的面积，能把两个面积直接相加吗？",
       "hint": "题目给的是两个不重叠区域的合并，还是从大区域挖除一块？",
       "feedback": "只有对角线组成的内部不重叠分割才相加。此处目标是剩余区域，应计算面积差。",
       "transfer": true,
@@ -399520,7 +399520,7 @@
     {
       "id": "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof.q2",
       "topic": "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof",
-      "prompt": "一条几何陈述从“三角形有直角”推出“三边满足平方关系”。它对应正定理还是逆定理？",
+      "prompt": "以勾股定理为正定理。由三角形有一个直角，推出两条直角边的平方和等于斜边的平方。这使用的是正定理还是逆定理？",
       "hint": "辨认作为前提的是直角还是边长等式。",
       "feedback": "由角得到边长关系是正定理；从边长关系去判角是逆定理。",
       "transfer": false,
@@ -399607,9 +399607,9 @@
     {
       "id": "math.derive-a-three-side-area-formula-by-eliminating-an-altitude-projection.q4",
       "topic": "math.derive-a-three-side-area-formula-by-eliminating-an-altitude-projection",
-      "prompt": "以 AC＝c 为底线推导时算出 x＜0。同学把 x 改成它的绝对值再套算式，做法有依据吗？",
+      "prompt": "在数轴上取 A(0)、C(c)，c>0。三角形顶点到底边所在直线的垂足坐标为 x。算出 x<0 后，能把公式 (c−x)² 中的 x 直接换成 |x| 吗？",
       "hint": "在底线坐标上标出 A、D、C 的实际次序。",
-      "feedback": "平方可以消掉每个真实有向差的符号；擅自改写 x 会改变 c−x 所表示的距离。",
+      "feedback": "垂足在 A 的左侧，到 C 的距离是 c−x=c+|x|。直接替换会写成 c−|x|，从而改变实际距离。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -399820,7 +399820,7 @@
     {
       "id": "math.calculate-tent-panel-area-using-a-cross-sectional-right-triangle.q4",
       "topic": "math.calculate-tent-panel-area-using-a-cross-sectional-right-triangle",
-      "prompt": "同学按图求得理想覆盖面积，实际下料直接取同值是否总够？",
+      "prompt": "帐篷顶部由两块矩形斜面组成。把两块斜面的几何面积之和直接当作购布面积，实际裁剪和缝合时一定够用吗？",
       "hint": "区分模型指定的几何区域和实际按工艺要求裁下的布。",
       "feedback": "用料还受工艺与排版影响。理想表面积适合做下界或按题设估算。",
       "transfer": true,
@@ -401401,7 +401401,7 @@
     {
       "id": "math.screen-a-single-regular-polygon-tile-by-its-vertex-angle-and-covering-pattern.q4",
       "topic": "math.screen-a-single-regular-polygon-tile-by-its-vertex-angle-and-covering-pattern",
-      "prompt": "有人拿一块方砖放在边界上，发现它未被另外三块环绕，就宣布正方形不能铺满平面。有什么错误？",
+      "prompt": "有人在一小片正方形方砖铺成的图案边界上找到一个顶点，那里没有四块砖相接，于是断言正方形不能密铺平面。这个判断错在哪里？",
       "hint": "问题的 360° 条件针对哪个位置的接点？",
       "feedback": "在有限区域边缘可止于边界。无限或局部内部的普通接点才须四角闭合。",
       "transfer": true,
@@ -401630,9 +401630,9 @@
     {
       "id": "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities.q4",
       "topic": "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities",
-      "prompt": "仅知凸四边形周长 36，从这条不等式出发，哪一个候选对角线和尚未被排除？",
+      "prompt": "非退化凸四边形的对角线长度之和大于半周长且小于周长。一个凸四边形的周长是 36。只按这个不等式筛选，哪个数还可能是对角线长度之和？",
       "hint": "对角线和在半周长和周长之间，不可取端点。",
-      "feedback": "18＜d₁＋d₂＜36，因此这三个候选中只剩 25。区间检验只表明尚未排除。",
+      "feedback": "对角线长度之和必须大于 36÷2=18 且小于 36。选项中只有 25 在这个开区间内。通过筛选并不等于已经构造出所求图形。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -401864,7 +401864,7 @@
     {
       "id": "math.recover-parallelogram-adjacent-lengths-from-perimeter-and-opposite-side-pairs.q4",
       "topic": "math.recover-parallelogram-adjacent-lengths-from-perimeter-and-opposite-side-pairs",
-      "prompt": "周长 48 厘米，较长邻边比较短邻边多 4 厘米。短边长多少？",
+      "prompt": "平行四边形的周长为 48 厘米，较长的邻边比较短的邻边长 4 厘米。较短的邻边长多少厘米？",
       "hint": "设短邻边 x，长邻边 x＋4，先合出半周长。",
       "feedback": "两邻边和是 24。2x＋4＝24，x＝10。",
       "transfer": true,
@@ -402461,7 +402461,7 @@
     {
       "id": "math.derive-two-parallel-side-pairs-from-equality-of-both-opposite-angle-pairs.q2",
       "topic": "math.derive-two-parallel-side-pairs-from-equality-of-both-opposite-angle-pairs",
-      "prompt": "四边形 ∠A＋∠B＝180°。把 AB 作为截线，可判定哪两条边平行？",
+      "prompt": "在凸四边形 ABCD 中，∠A+∠B=180°。把 AB 所在直线看作截线，可以判定哪一组对边平行？",
       "hint": "A、B 的内角两边分别用到了截线 AB 与哪条边？",
       "feedback": "两个相邻角是 AD 和 BC 被 AB 截出的同旁内角。",
       "transfer": false,
@@ -402491,7 +402491,7 @@
     {
       "id": "math.derive-two-parallel-side-pairs-from-equality-of-both-opposite-angle-pairs.q4",
       "topic": "math.derive-two-parallel-side-pairs-from-equality-of-both-opposite-angle-pairs",
-      "prompt": "两组对角分别相等后，一位同学只用 ∠A、∠B 得到了 AD∥BC。还可怎样证明 AB∥CD？",
+      "prompt": "凸四边形 ABCD 的两组对角分别相等。已由 ∠A+∠B=180° 得到 AD∥BC。还可以怎样利用相邻内角证明 AB∥CD？",
       "hint": "换一条相邻边，用另一对补角。",
       "feedback": "B、C 的内角由 BC 分别与 AB、CD 构成；互补便推出 AB∥CD。",
       "transfer": true,
@@ -402753,7 +402753,7 @@
     {
       "id": "math.enumerate-the-three-parallelogram-completions-for-unordered-noncollinear-points.q2",
       "topic": "math.enumerate-the-three-parallelogram-completions-for-unordered-noncollinear-points",
-      "prompt": "给 A(0,0)、B(4,0)、C(0,3)，若 A 是已知两边的公共点，第四点在哪里？",
+      "prompt": "在平面直角坐标系中，A(0,0)、B(4,0)、C(0,3)。以 AB 和 AC 为相邻两边作平行四边形。第四个顶点的坐标是多少？",
       "hint": "分别保留从 A 指向两个邻点的位移。",
       "feedback": "将 (4,0) 与 (0,3) 的位移合到一起，得到 (4,3)。",
       "transfer": false,
@@ -402783,7 +402783,7 @@
     {
       "id": "math.enumerate-the-three-parallelogram-completions-for-unordered-noncollinear-points.q4",
       "topic": "math.enumerate-the-three-parallelogram-completions-for-unordered-noncollinear-points",
-      "prompt": "将三个点换成同一条直线上互不相同的三点。公式可能仍能产生第四点。这样能画出真正的凸平行四边形吗？",
+      "prompt": "在同一直线上取三个不同的点，选其中一个作为两条邻边的公共端点。即使用坐标加减算出了第四个点，能否得到非退化的平行四边形？",
       "hint": "非退化图形至少要有二维的宽度。",
       "feedback": "共线输入的两个位移只有同一直线方向，合成出的新点仍在这条直线上。",
       "transfer": true,
@@ -403659,7 +403659,7 @@
     {
       "id": "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths.q4",
       "topic": "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths",
-      "prompt": "学生依据该定则写出“两条对角线长度和等于四边周长”。怎样最快检验反例？",
+      "prompt": "平行四边形的两条对角线长度的平方和等于四条边长的平方和。有人把所有平方都去掉，声称两条对角线的长度和就等于周长。哪个反例能否定这句话？",
       "hint": "观察定则等式左、右原本有哪些平方。",
       "feedback": "边长 1 的正方形满足平方和等式 2＋2＝4，却不满足线段长度和相等。",
       "transfer": true,
@@ -403689,7 +403689,7 @@
     {
       "id": "math.show-opposite-complementary-parallelogram-regions-have-equal-areas-along-a-diagonal.q2",
       "topic": "math.show-opposite-complementary-parallelogram-regions-have-equal-areas-along-a-diagonal",
-      "prompt": "过对角线上的内点作两条平行于原边的直线。对于被原对角线贯穿的两个小平行四边形，原对角线分别起什么作用？",
+      "prompt": "在平行四边形 ABCD 的对角线 AC 内部取点 P。过 P 分别作两条直线平行于 AB 和 AD，将原图分成四个小平行四边形。对于含 A 和含 C 的两个小块，AC 分别起什么作用？",
       "hint": "原线在每个被穿过的小平行四边形内都连接两对顶点中的一对。",
       "feedback": "该线在这两小块内分别构成对角线，因此均分各自的面积。",
       "transfer": false,
@@ -403851,7 +403851,7 @@
     {
       "id": "math.show-opposite-complementary-parallelogram-regions-have-equal-areas-along-a-diagonal.q4",
       "topic": "math.show-opposite-complementary-parallelogram-regions-have-equal-areas-along-a-diagonal",
-      "prompt": "若过点不再位于原对角线上，两向平行线照样画，原“扣等量”证明是否自动成立？",
+      "prompt": "在平行四边形 ABCD 内取点 P，过 P 作两组对边的平行线。原证明利用 P 在对角线 AC 上，将含 A 和含 C 的两个小块分别沿 AC 平分再扣除等量。若 P 不在 AC 上，该证明仍自动成立吗？",
       "hint": "原构造中对角线与两条新线的交点满足了什么关系？",
       "feedback": "共点保证两片被切的小块都被按自己的对角线平分。移开取点还需重新验证。",
       "transfer": true,
@@ -404121,9 +404121,9 @@
     {
       "id": "math.find-rectangle-side-diagonal-angles-from-the-central-angle-with-isosceles-triangles.q2",
       "topic": "math.find-rectangle-side-diagonal-angles-from-the-central-angle-with-isosceles-triangles",
-      "prompt": "矩形中对角线 AC、BD 交于 O，∠AOB＝120°。∠OAD 是多少度？",
+      "prompt": "矩形 ABCD 的对角线 AC、BD 相交于 O，∠AOB=120°。求 ∠OAD 的度数。",
       "hint": "先求等腰 △AOB 的底角，再从 ∠BAD 的直角中扣掉。",
-      "feedback": "∠OAB＝(180°−120°)/2＝30°，与另一邻边的夹角是 90°−30°＝60°。",
+      "feedback": "矩形的对角线相等且互相平分，所以 OA=OB。∠OAB=(180°−120°)÷2=30°，从 ∠BAD 中减去它得 ∠OAD=60°。",
       "transfer": false,
       "type": "number",
       "value": 60.0,
@@ -404450,15 +404450,15 @@
     {
       "id": "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas.q2",
       "topic": "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas",
-      "prompt": "若 △AOB≌△AOD 且 A、O 分别对应自身，可得到哪组邻边相等？",
+      "prompt": "已知 △AOB≌△AOD，且 A、O 分别与自身对应。由对应边相等可知，哪两条以 A 为端点的边相等？",
       "hint": "跟踪△AOB 与△AOD 的对应外边。",
       "feedback": "A 与 A 对应、B 与 D 对应，所以 AB＝AD。",
       "transfer": false,
       "type": "choice",
       "options": [
         "AB＝AD",
-        "AB＝BC 只因为它们有共同点",
-        "AC＝BD"
+        "AB=AO",
+        "AD=OD"
       ],
       "correct": 0
     },
@@ -405030,7 +405030,7 @@
     {
       "id": "math.prove-a-rotated-inner-square-by-equal-edge-offsets-and-complementary-corner-angles.q2",
       "topic": "math.prove-a-rotated-inner-square-by-equal-edge-offsets-and-complementary-corner-angles",
-      "prompt": "四个角部三角形已证全等。它们的哪组边给出内四边形四边等长？",
+      "prompt": "在正方形外框的四角各放一个全等的直角三角形。每个直角都与外框的一个角重合，两条直角边沿着外框的边摆放。围成中间四边形的四条等长边是这些三角形的哪些边？",
       "hint": "内侧的连线连接相邻两条外边上的取点。",
       "feedback": "每条内边都是对应角部直角三角形的斜边。",
       "transfer": false,
@@ -405154,7 +405154,7 @@
     {
       "id": "math.prove-a-rotated-inner-square-by-equal-edge-offsets-and-complementary-corner-angles.q4",
       "topic": "math.prove-a-rotated-inner-square-by-equal-edge-offsets-and-complementary-corner-angles",
-      "prompt": "只证明四条内边都等长，还能缺哪一步？",
+      "prompt": "四个全等直角三角形在外框内围出一个凸四边形。已经证明四边等长，若要判定它是正方形，还需要核对什么角度条件？",
       "hint": "正方形定义中的角度部分证明了吗？",
       "feedback": "等长给出菱形。再检查角部的两个互余锐角与内角同处一个平角，内角等于 90°。",
       "transfer": true,
@@ -405672,7 +405672,7 @@
     {
       "id": "math.explain-the-thirty-degree-rectangle-fold-using-a-half-height-image-and-an-angle-bisector.q4",
       "topic": "math.explain-the-thirty-degree-rectangle-fold-using-a-half-height-image-and-an-angle-bisector",
-      "prompt": "若矩形很窄，按所求的等距条件只能使像点 N 落在半高线的纸外延长线上。能说作品已经在纸面上作出此角吗？",
+      "prompt": "用矩形纸折角时，要求折叠后的像点 N 落在纸内的水平中线上。若按等距条件求出的所有候选点都在这条中线的纸外延长线上，能说已在这张纸上完成构造吗？",
       "hint": "折叠任务需要像点在哪个实际区域？",
       "feedback": "几何等式只确定候选像点；若真实纸面上取不到该点，则要换尺寸或另一种构造。",
       "transfer": true,
@@ -406260,9 +406260,9 @@
     {
       "id": "math.express-a-linked-quantity-under-a-fixed-total.q4",
       "topic": "math.express-a-linked-quantity-under-a-fixed-total",
-      "prompt": "公共厨房用 16 米边条做一个矩形闭合托盘，给定一边长 2.5 米。托盘面积是多少？",
+      "prompt": "用 16 米边条恰好围成一个矩形框。已知其中一边长 2.5 米，矩形的面积是多少平方米？",
       "hint": "先用半周长找另一条边。",
-      "feedback": "半周长为 8 米，另一边 5.5 米，面积 2.5×5.5=13.75。",
+      "feedback": "两条邻边的长度和为 16÷2=8 米，另一边长 5.5 米，面积为 2.5×5.5=13.75 平方米。",
       "transfer": true,
       "type": "number",
       "value": 13.75,
@@ -406911,7 +406911,7 @@
     {
       "id": "math.choose-samples-to-build-a-function-value-table.q2",
       "topic": "math.choose-samples-to-build-a-function-value-table",
-      "prompt": "为 y=15−2x（0≤x≤5）列表，x 从 0、2、5 三个值中取最后一个时，对应的 y 是多少？",
+      "prompt": "为函数 y=15−2x（0≤x≤5）列表，依次填入 x=0、2、5。最后一列对应的 y 是多少？",
       "hint": "把最后一列所选的 x 填入规则。",
       "feedback": "对应 x=5，y=15−2×5=5。",
       "transfer": false,
@@ -407401,7 +407401,7 @@
     {
       "id": "math.locate-the-corner-of-a-shifted-absolute-distance-graph.q2",
       "topic": "math.locate-the-corner-of-a-shifted-absolute-distance-graph",
-      "prompt": "y=∣x+3∣ 在图上哪个点取得零距离？",
+      "prompt": "在函数 y=|x+3| 的图像上，哪一点对应的 y 值为 0？",
       "hint": "令绝对值里面等于零。",
       "feedback": "x+3=0 给出 x=−3，纵坐标为零。",
       "transfer": false,
@@ -411599,9 +411599,9 @@
     {
       "id": "math.calibrate-nonuniform-water-height-marks-against-time.q4",
       "topic": "math.calibrate-nonuniform-water-height-marks-against-time",
-      "prompt": "容器上部宽、下部窄，实验分别在完全位于上部或下部时排水。排走相同体积的水，哪一部分的水位降得更多？",
+      "prompt": "容器有上下两段，每段内部的水平截面积固定，上段比下段宽。两次排走同样体积的水，一次水面始终在上段，另一次始终在下段。哪一次水位下降得更多？",
       "hint": "单位高度的容积随横截面积减少而减小。",
-      "feedback": "相同排水体积使较窄部分的液面下降得更多，刻度的间距更大。",
+      "feedback": "排水体积等于这一段的水平截面积乘水位下降高度。体积相同时，下段截面积小，水位下降更多。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -411749,7 +411749,7 @@
     {
       "id": "math.model-a-signed-gap-with-two-changing-positions.q2",
       "topic": "math.model-a-signed-gap-with-two-changing-positions",
-      "prompt": "走同一直线时，甲起初领先 18 米，后方的乙每秒比甲多走 3 米。几秒后位置相同？",
+      "prompt": "甲、乙沿同一直线同向匀速前进。起初甲领先 18 米，乙每秒比甲多走 3 米。多少秒后乙追上甲？",
       "hint": "每秒缩小三米的差距。",
       "feedback": "18÷3=6 秒。",
       "transfer": false,
@@ -411803,7 +411803,7 @@
     {
       "id": "math.build-a-derived-ratio-from-two-measured-columns.q2",
       "topic": "math.build-a-derived-ratio-from-two-measured-columns",
-      "prompt": "某材料的筛查练习用 Q=2L−5 估计成分质量。当读数 L 为 7、总质量为 30 克，成分占总质量的百分比是多少？填写百分号前的数。",
+      "prompt": "用 Q=2L−5 估计材料中某成分的质量，Q 的单位是克。读数 L=7，材料总质量为 30 克。按此估算，该成分占总质量的百分之几？",
       "hint": "先算成分质量，再除以总质量乘 100。",
       "feedback": "估计质量为 2×7−5=9 克，9÷30=0.3，即 30%。",
       "transfer": false,
@@ -413345,7 +413345,7 @@
     {
       "id": "math.compare-affine-line-steepness-by-the-absolute-value-of-k.q2",
       "topic": "math.compare-affine-line-steepness-by-the-absolute-value-of-k",
-      "prompt": "同一坐标系中 y=3x 和 y=−3x+5 的陡缓怎样？",
+      "prompt": "在同一平面直角坐标系中，从左向右观察直线 y=3x 和 y=−3x+5。它们的陡缓和升降方向有什么关系？",
       "hint": "把正负与大小分开。",
       "feedback": "∣3∣=∣−3∣，正号说明上升，负号说明下降。",
       "transfer": false,
@@ -413869,7 +413869,7 @@
     {
       "id": "math.translate-a-proportional-rule-on-a-shifted-input.q2",
       "topic": "math.translate-a-proportional-rule-on-a-shifted-input",
-      "prompt": "已知某函数与 x+2 成正比。输出为零时，x 等于什么？",
+      "prompt": "函数 y 与 x+2 成正比，比例系数不为零。当 y=0 时，x 等于多少？",
       "hint": "让作为比例输入的整体为零。",
       "feedback": "非零比例系数乘 x+2 为零，故 x=−2。",
       "transfer": false,
@@ -415901,9 +415901,9 @@
     {
       "id": "math.classify-parallel-or-coincident-equation-graphs-by-coefficients.q4",
       "topic": "math.classify-parallel-or-coincident-equation-graphs-by-coefficients",
-      "prompt": "有人说两个方程的书写外观不同，就一定能联立解出唯一坐标。哪个例子证据最直接？",
+      "prompt": "有人认为两个二元一次方程只要写法不同，图像就恰好有一个交点。下面哪一项既正确描述了两条直线的位置关系，又给出了反例？",
       "hint": "判断是否一条方程只是另一条的非零倍数。",
-      "feedback": "第一组第二条等式可整体除以 3，与第一条相同，任意线上点都是共同解。",
+      "feedback": "x+y=5 与 3x+3y=15 表示同一条直线，有无数个交点。y=x 与 y=2x 在原点相交。y=x 与 y=x+1 平行，不在原点相交。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -418842,7 +418842,7 @@
     {
       "id": "math.construct-a-common-multiplicative-step-for-equal-temperament.q2",
       "topic": "math.construct-a-common-multiplicative-step-for-equal-temperament",
-      "prompt": "起始音为 280 Hz，上升 3 个相邻音程后的频率用 r 怎样写？",
+      "prompt": "相邻两音的频率之比固定为 r，即每升一步都把原频率乘 r。从 280 Hz 开始，连续升 3 步后的频率用 r 怎样表示？",
       "hint": "第三步也要在第二步的频率上继续乘。",
       "feedback": "三步将初始频率乘 r×r×r。",
       "transfer": false,
@@ -418872,7 +418872,7 @@
     {
       "id": "math.construct-a-common-multiplicative-step-for-equal-temperament.q4",
       "topic": "math.construct-a-common-multiplicative-step-for-equal-temperament",
-      "prompt": "某人把 220 Hz 到 440 Hz 的 220 Hz 差值分成 12 份，每步加同样赫兹数。这能得到十二平均律吗？",
+      "prompt": "十二平均律要求相邻两音的频率比保持不变。有人把 220 Hz 到 440 Hz 的频率差平均分成 12 份，每步加同样的赫兹数。这样能满足要求吗？",
       "hint": "比较相邻两个频率的商是否处处相同。",
       "feedback": "固定正增量 d 下，相邻比为 1+d/f，随当前频率 f 改变。",
       "transfer": true,
@@ -420691,7 +420691,7 @@
     {
       "id": "math.check-an-individual-tolerance-before-comparing-summary-performance.q2",
       "topic": "math.check-an-individual-tolerance-before-comparing-summary-performance",
-      "prompt": "目标值是 10，记录为 6、10、14，允许每项误差不超过 2。能否因平均数恰为 10 说这三项都合格？",
+      "prompt": "目标值为 10，三件样品的读数是 6、10、14。每件的绝对误差都不得超过 2。平均数恰好为 10，能据此判定三件全合格吗？",
       "hint": "“每项”要求用每条记录核对。",
       "feedback": "平均达到目标也允许两端同时超限，两个极端的绝对误差均为 4。",
       "transfer": false,
@@ -424124,7 +424124,7 @@
     {
       "id": "math.compute-a-mass-over-squared-length-index-after-unit-conversion.q2",
       "topic": "math.compute-a-mass-over-squared-length-index-after-unit-conversion",
-      "prompt": "一条虚构数据质量 48 kg，身高 150 cm。按质量除以身高米数的平方算指数，结果保留两位小数是多少？",
+      "prompt": "一组虚构数据中，质量为 48 kg，身高为 150 cm。先将身高换算成米，再用质量的千克数除以身高米数的平方。结果保留两位小数是多少？",
       "hint": "先将 150 cm 换成 1.5 m，再算 48÷2.25。",
       "feedback": "计算为 48÷(1.5²)≈21.33。",
       "transfer": false,
@@ -424151,9 +424151,9 @@
     {
       "id": "math.compute-a-mass-over-squared-length-index-after-unit-conversion.q4",
       "topic": "math.compute-a-mass-over-squared-length-index-after-unit-conversion",
-      "prompt": "两条合成记录的比值恰好相同，报告能由此读出什么？",
+      "prompt": "两组虚构数据都按“质量的千克数除以身高米数的平方”计算，结果恰好相同。仅由这个相等关系能得出什么结论？",
       "hint": "同一个比值可以由不同的分子与分母配出。",
-      "feedback": "两条记录可在质量和高度均不同时具有相同的比值。",
+      "feedback": "例如 20÷1² 和 80÷2² 都是 20。比值相同并不要求原来的两个量分别相同。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -424241,7 +424241,7 @@
     {
       "id": "math.find-aggregate-publication-details-that-can-expose-single-records.q2",
       "topic": "math.find-aggregate-publication-details-that-can-expose-single-records",
-      "prompt": "听众只需要知道这组模拟数据的大致分布。选哪种材料更符合这项任务？",
+      "prompt": "一组模拟数据含姓名和每人的得分。听众只需要了解得分的大致分布，应选哪种材料展示？",
       "hint": "想清楚报告是否需要读者看到单条明细。",
       "feedback": "分布可以用适当范围的频数说明，姓名和原始测量对这个目标没有必要。",
       "transfer": false,
