@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 38,384 个知识点和发展目标，以及 171,447 道诊断题。62,069 条关系包含 44,207 条学科内关系和 17,862 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 22,311 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 16,619 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,746 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 38,607 个知识点和发展目标，以及 171,893 道诊断题。62,596 条关系包含 44,430 条学科内关系和 18,166 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 22,534 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 16,964 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,746 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、语文、物理、道德与法治增加 223 个选练入口。英语从教室共用场景中找出一条合适的班规。语文把人物已经做过的事与还在设想的事分开。物理沿实际曲线量路程，再与起点到终点的直线距离比较。道德与法治从想掌握的本领出发，选择自己能完成的第一步。新增 223 个知识点、446 道诊断题和 527 条图谱关系，其中 304 条跨学科。 [人教版 PEP 英语四年级下册](content/textbooks/english-pep-four-lower-page-practice.md) · [五四学制统编语文四上和五上选段](content/textbooks/chinese-five-four-reading-evidence.md) · [沪科技版高中物理必修第二册](content/textbooks/physics-shanghai-required-two-guide.md) · [道德与法治三上和六下选段](content/textbooks/civics-learning-and-shared-life.md)
 
 英语、物理、生物、道德与法治增加 140 个选练入口。英语用一条景物细节解释想去某地的理由。物理从彩带上不同标记开始起伏的先后判断扰动传向哪一端。生物学把题中的判断与教材图文逐项对照，指出支持判断的证据。道德与法治从钱学森的回忆中找出能说明中学生活影响的细节。新增 140 个知识点、280 道诊断题和 308 条图谱关系，其中 168 条跨学科。 [人教版 PEP 英语六年级上册](content/textbooks/english-pep-six-upper-page-practice.md) · [高中物理机械波与家庭电路选段](content/textbooks/physics-jiaoke-waves-shanghai-home-guide.md) · [初中生物学三册选段](content/textbooks/biology-junior-three-intervals-reading.md) · [小学及五四学制道德与法治四册选段](content/textbooks/civics-four-school-life-segments.md)
 
