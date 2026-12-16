@@ -9164,7 +9164,9 @@
         "math.normalize-two-affine-models-to-the-same-input-and-output-units",
         "math.optimize-an-affine-objective-on-the-integer-feasible-range",
         "math.recover-each-stage-of-a-piecewise-affine-graph",
-        "math.recover-usage-from-a-progressive-bill-by-comparing-the-charge-at-the-breakpoint"
+        "math.recover-usage-from-a-progressive-bill-by-comparing-the-charge-at-the-breakpoint",
+        "math.convert-the-origin-of-input-in-an-affine-model",
+        "math.end-a-depletion-model-at-the-physical-boundary"
       ],
       "questions": [
         "math.optimize-an-affine-objective-on-the-integer-feasible-range.q1",
@@ -9203,7 +9205,11 @@
         "math.eliminate-fixed-totals-in-a-two-by-two-transport-cost-model.q2",
         "math.normalize-two-affine-models-to-the-same-input-and-output-units.q2",
         "math.normalize-two-affine-models-to-the-same-input-and-output-units.q4",
-        "math.recover-each-stage-of-a-piecewise-affine-graph.q2"
+        "math.recover-each-stage-of-a-piecewise-affine-graph.q2",
+        "math.convert-the-origin-of-input-in-an-affine-model.q2",
+        "math.convert-the-origin-of-input-in-an-affine-model.q4",
+        "math.end-a-depletion-model-at-the-physical-boundary.q2",
+        "math.end-a-depletion-model-at-the-physical-boundary.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9460,7 +9466,8 @@
         "math.connect-the-sign-of-a-reciprocal-constant-to-its-occupied-quadrants",
         "math.order-two-reciprocal-rules-at-a-shared-nonzero-input",
         "math.draw-reciprocal-graphs-with-an-absolute-value-in-the-denominator",
-        "math.determine-when-a-proportional-line-meets-a-reciprocal-curve"
+        "math.determine-when-a-proportional-line-meets-a-reciprocal-curve",
+        "math.solve-a-reciprocal-output-threshold-separately-on-each-input-side"
       ],
       "questions": [
         "math.plot-positive-reciprocal-by-tabulation.q1",
@@ -9486,7 +9493,8 @@
         "math.determine-when-a-proportional-line-meets-a-reciprocal-curve.pep-nine-upper-p86-transfer",
         "math.complete-a-reciprocal-graph-using-origin-symmetry-instead-of-axis-reflection.q4",
         "math.order-two-reciprocal-rules-at-a-shared-nonzero-input.q2",
-        "math.plot-positive-reciprocal-by-tabulation.q4"
+        "math.plot-positive-reciprocal-by-tabulation.q4",
+        "math.solve-a-reciprocal-output-threshold-separately-on-each-input-side.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10400,7 +10408,13 @@
         "math.split-an-unknown-third-right-triangle-side-into-leg-and-hypotenuse-cases",
         "math.transfer-a-length-equality-from-congruent-right-isosceles-pairs-into-a-square-sum-proof",
         "math.transfer-square-areas-to-hypotenuse-partitions-via-doubled-triangles",
-        "math.verify-a-right-angle-inside-a-square-from-grid-distance-squares"
+        "math.verify-a-right-angle-inside-a-square-from-grid-distance-squares",
+        "math.add-triangle-areas-along-a-diagonal-after-finding-a-second-right-angle",
+        "math.compare-opposite-corner-surface-paths-on-three-two-face-box-nets",
+        "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle",
+        "math.recover-a-vertical-height-from-horizontal-and-slanted-ranging-distances",
+        "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position",
+        "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement"
       ],
       "questions": [
         "math.prove-pythagoras-from-one-square-and-four-congruent-right-triangles.q1",
@@ -10509,7 +10523,16 @@
         "math.infer-a-right-angle-from-area-relations-among-side-diameter-semicircles.q4",
         "math.model-simultaneous-perpendicular-travel-separation-from-speed-and-elapsed-time.q2",
         "math.model-simultaneous-perpendicular-travel-separation-from-speed-and-elapsed-time.q4",
-        "math.reconstruct-an-original-upright-length-from-a-known-break-height.q2"
+        "math.reconstruct-an-original-upright-length-from-a-known-break-height.q2",
+        "math.add-triangle-areas-along-a-diagonal-after-finding-a-second-right-angle.q2",
+        "math.compare-opposite-corner-surface-paths-on-three-two-face-box-nets.q2",
+        "math.compare-opposite-corner-surface-paths-on-three-two-face-box-nets.q4",
+        "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle.q4",
+        "math.recover-a-vertical-height-from-horizontal-and-slanted-ranging-distances.q2",
+        "math.recover-a-vertical-height-from-horizontal-and-slanted-ranging-distances.q4",
+        "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position.q2",
+        "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement.q2",
+        "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12870,7 +12893,9 @@
         "math.read-a-median-position-from-a-cumulative-frequency-table",
         "math.remove-one-high-and-one-low-score-without-dropping-all-ties",
         "math.update-mean-and-check-median-after-a-single-record-correction",
-        "math.weighted-average-frequency"
+        "math.weighted-average-frequency",
+        "math.compare-rankings-under-two-published-weight-schemes",
+        "math.recover-a-missing-component-in-a-weighted-average"
       ],
       "questions": [
         "math.weighted-average-frequency.q1",
@@ -12913,7 +12938,11 @@
         "math.choose-capacity-or-paid-attendance-as-weights-for-occupancy-and-unit-price.pep8l-statistics-p191-basic",
         "math.choose-capacity-or-paid-attendance-as-weights-for-occupancy-and-unit-price.pep8l-statistics-p191-transfer",
         "math.median-ordered.q3",
-        "math.normalize-purpose-weights-for-a-composite-score.q4"
+        "math.normalize-purpose-weights-for-a-composite-score.q4",
+        "math.compare-rankings-under-two-published-weight-schemes.q2",
+        "math.compare-rankings-under-two-published-weight-schemes.q4",
+        "math.recover-a-missing-component-in-a-weighted-average.q2",
+        "math.recover-a-missing-component-in-a-weighted-average.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -19697,13 +19726,15 @@
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（1）直线与方程③（第 42 页）",
       "outcome": "用斜率乘积判断倾斜直线垂直，并单独处理横竖线。",
       "topics": [
-        "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions"
+        "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions",
+        "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction"
       ],
       "questions": [
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q1",
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q3",
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q4",
-        "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q2"
+        "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q2",
+        "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.q2"
       ]
     },
     {
@@ -19758,7 +19789,8 @@
         "math.analytic-compute-planar-distance-from-point-differences-and-reject-incompatible-length-units",
         "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual",
         "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate",
-        "math.analytic-turn-equal-planar-distances-from-two-sites-into-a-linear-bisector-equation"
+        "math.analytic-turn-equal-planar-distances-from-two-sites-into-a-linear-bisector-equation",
+        "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line"
       ],
       "questions": [
         "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual.q1",
@@ -19778,7 +19810,8 @@
         "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines.q4",
         "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q1",
         "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q2",
-        "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q3"
+        "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q3",
+        "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line.q4"
       ]
     },
     {
@@ -19840,7 +19873,9 @@
         "math.analytic-substitute-a-line-parameter-into-a-circle-and-match-distinct-roots-to-geometric-points",
         "math.analytic-subtract-normalized-circle-equations-to-locate-the-common-chord-line-and-test-real-intersections",
         "math.analytic-use-a-normalized-center-to-line-residual-to-solve-a-parameter-dependent-circle-contact-condition",
-        "math.analytic-write-a-circle-tangent-at-a-known-rim-point-with-a-radius-normal-even-when-it-is-vertical"
+        "math.analytic-write-a-circle-tangent-at-a-known-rim-point-with-a-radius-normal-even-when-it-is-vertical",
+        "math.analytic-model-coverage-overlap-with-circle-boundaries-and-distinguish-two-areas-from-two-circumferences",
+        "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction"
       ],
       "questions": [
         "math.analytic-use-a-normalized-center-to-line-residual-to-solve-a-parameter-dependent-circle-contact-condition.q1",
@@ -19871,7 +19906,12 @@
         "math.analytic-combine-a-common-point-constraint-with-one-circle-to-compute-and-check-both-intersection-coordinates.q2",
         "math.analytic-combine-a-common-point-constraint-with-one-circle-to-compute-and-check-both-intersection-coordinates.q3",
         "math.analytic-combine-a-common-point-constraint-with-one-circle-to-compute-and-check-both-intersection-coordinates.q4",
-        "math.analytic-subtract-normalized-circle-equations-to-locate-the-common-chord-line-and-test-real-intersections.pep-a-review-3-2c-transfer"
+        "math.analytic-subtract-normalized-circle-equations-to-locate-the-common-chord-line-and-test-real-intersections.pep-a-review-3-2c-transfer",
+        "math.analytic-model-coverage-overlap-with-circle-boundaries-and-distinguish-two-areas-from-two-circumferences.q2",
+        "math.analytic-model-coverage-overlap-with-circle-boundaries-and-distinguish-two-areas-from-two-circumferences.q4",
+        "math.analytic-model-coverage-overlap-with-circle-boundaries-and-distinguish-two-areas-from-two-circumferences.q5",
+        "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction.q4",
+        "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction.q5"
       ]
     },
     {
