@@ -106365,6 +106365,42 @@
       "unlocks": "biology.bacterial-binary-fission-evidence",
       "strength": "helpful",
       "reason": "对比普通植物体细胞和细菌的分裂示意图，找到遗传物质复制与分配的共同点，同时保留有无成形细胞核的区别。"
+    },
+    {
+      "prerequisite": "math.weighted-average-frequency",
+      "unlocks": "biology.inheritance-segregation-ratios-with-sample-size-and-replication",
+      "strength": "helpful",
+      "reason": "将两批的频率按各自样本量加权，等价于先合并同类计数再除以总数。批次大小不同时，两批频率不能直接平均。"
+    },
+    {
+      "prerequisite": "math.compute-a-function-average-rate-on-an-interval-of-arbitrary-length",
+      "unlocks": "biology.cell-enzyme-efficiency-using-matched-comparison",
+      "strength": "helpful",
+      "reason": "选定相同的起始时间段，把产物量的变化除以经过的时间，比较曲线在该区间的平均变化率。"
+    },
+    {
+      "prerequisite": "math.jj4a-pa-loop-gap",
+      "unlocks": "biology.cell-peptide-count-accounting",
+      "strength": "helpful",
+      "reason": "把残基看作点，把相邻残基间的肽键看作间隔。首尾相接时多一个连接，分成多条直链时要分别计数。"
+    },
+    {
+      "prerequisite": "math.bnu-double-sum",
+      "unlocks": "biology.inheritance-testcross-recessive-tester-evidence",
+      "strength": "helpful",
+      "reason": "由独立掷骰子的结果组合过渡到独立后代表型，用概率乘法计算三次都出现指定表型的概率。"
+    },
+    {
+      "prerequisite": "biology.inheritance-conditional-genotype-among-visible-offspring",
+      "unlocks": "biology.inheritance-segregation-ratios-with-sample-size-and-replication",
+      "strength": "helpful",
+      "reason": "先找准条件频率的分母，再按同一分类条件合并两批后代的计数，避免混用全体与子集。"
+    },
+    {
+      "prerequisite": "biology.cell-cytoplasmic-streaming-with-fixed-reference",
+      "unlocks": "biology.cell-leaf-pigment-chromatogram-interpretation",
+      "strength": "helpful",
+      "reason": "先用固定参照识别显微影像中的整体漂移，再检查色带图是否有可供量距的起始线和前沿。"
     }
   ],
   "questions": [
@@ -121716,14 +121752,14 @@
     {
       "id": "biology.biomolecule-indicator-detection-with-controls.q2",
       "topic": "biology.biomolecule-indicator-detection-with-controls",
-      "prompt": "脂肪染色记录里，添加检测试剂的样品和同一样品未染色的空白本来都呈深橙色。此时能怎么判断？",
+      "prompt": "脂肪检测的两张记录照片中，未染色的样品本身呈深橙色，同一样品染色后也呈深橙色，肉眼看不出差别。仅凭照片能判断什么？",
       "hint": "先问信号能否区分背景。",
-      "feedback": "未经染色就有同色背景，单看深橙不足以确认检测结果。",
+      "feedback": "未染色照片已出现同样的颜色，因而不能把染色后看到的全部颜色归于检测试剂，也不能据此排除脂肪。",
       "type": "choice",
       "options": [
-        "两份都呈深橙，所以两份一定没有脂肪",
+        "染色后呈深橙色，足以确认脂肪含量很高",
         "背景色可能掩盖信号，需要有区分力的进一步证据",
-        "空白的颜色能直接给出脂肪含量"
+        "两张照片颜色一样，足以确认样品完全不含脂肪"
       ],
       "correct": 1
     },
@@ -121745,14 +121781,14 @@
     {
       "id": "biology.biomolecule-indicator-detection-with-controls.q4",
       "topic": "biology.biomolecule-indicator-detection-with-controls",
-      "prompt": "三种独立检测中，未知样在还原糖一项阴性，蛋白质一项阳性，其余未检。能写哪条结论？",
+      "prompt": "检测记录中，还原糖一栏为阴性，蛋白质一栏为阳性，两项对照均正常。脂肪一栏标为“未检”。哪项结论与记录一致？",
       "hint": "对照有效时也要保留类别和检测范围。",
-      "feedback": "糖类包含还原糖之外的类别，蛋白质信号也不能推断其他成分。",
+      "feedback": "阴性表示在本次检测范围内未取得相应信号。未检则没有这项结果，两者不能合并。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "样本含蛋白质便不能含脂肪",
-        "缺少还原糖信号证明样品没有任何糖类",
+        "还原糖和脂肪两项都已检测且均为阴性",
+        "蛋白质阳性说明它是样品中含量最多的有机物",
         "在有效检测范围内有蛋白质信号，未取得还原糖信号，其余成分待查"
       ],
       "correct": 2
@@ -122058,9 +122094,9 @@
     {
       "id": "biology.cell-peptide-count-accounting.q2",
       "topic": "biology.cell-peptide-count-accounting",
-      "prompt": "一个模型含三条彼此独立的线性肽链，分别有4、8、9个残基。线性肽键共多少个？",
+      "prompt": "蛋白质模型中有三条互不相连的线性肽链，分别含 4、8、9 个氨基酸残基。每条链只计相邻残基间的肽键，一共多少个？",
       "hint": "分别计算后相加，链间没有肽键。",
-      "feedback": "三段各有3、7、8个肽键，合计18。",
+      "feedback": "每条线性链有两个末端，n 个残基之间有 n−1 个连接。三条链合计 3＋7＋8＝18 个肽键，不能把 21 个残基当作同一条链。",
       "type": "number",
       "value": 18,
       "tolerance": 0,
@@ -122084,15 +122120,15 @@
     {
       "id": "biology.cell-peptide-count-accounting.q4",
       "topic": "biology.cell-peptide-count-accounting",
-      "prompt": "审核一段题解时发现作者把首尾已相连的环状肽也按残基数减一算。应怎样检查？",
+      "prompt": "纸面模型有 8 个氨基酸残基，除了相邻残基间的肽键，末端与首端之间也有一个肽键。有人按线性肽链算出 7 个。应怎样核对？",
       "hint": "环有一个额外的首尾连接。",
-      "feedback": "每个环状残基接向下一残基，常见单环中的肽键数等于残基数。",
+      "feedback": "线性排列有 7 个相邻连接。闭环新增一个首尾连接，所以是 8 个，不应把同一连接按两个端点计两次。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "删掉其中任意一个残基才可以看图",
-        "对所有键都乘二",
-        "把环的闭合处纳入连接计数"
+        "仍算 7 个，因为残基数没有增加",
+        "改成 9 个，因为首端和末端各算一个新增的键",
+        "计入首尾间的一个连接，合计 8 个"
       ],
       "correct": 2
     },
@@ -122258,14 +122294,14 @@
     {
       "id": "biology.cell-bilayer-fluidity-tracer-evidence.q4",
       "topic": "biology.cell-bilayer-fluidity-tracer-evidence",
-      "prompt": "膜上两个荧光区一个逐渐变宽，另一个始终跟着载玻片边缘同速移动。哪类记录更能测试膜内重分布？",
+      "prompt": "膜的荧光影像中，甲区相对细胞轮廓逐渐变宽，乙区形状不变且与载玻片上的固定标记同向等距平移。哪项更能支持膜内标记重新分布？",
       "hint": "看标记相对参照的变化。",
-      "feedback": "整体移动会带走固定标志，不能单独证明组分沿膜运动。",
+      "feedback": "参照物一起移动可由视野漂移解释。扣除整体平移后，甲区相对细胞轮廓的扩展才提供了额外信息。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只用第二个荧光区在屏幕上的位移",
-        "只比较两张图的屏幕亮度",
+        "只比较乙区相对屏幕左边缘的位移",
+        "把载玻片标记的移动距离当作膜内标记的移动距离",
         "分析第一个荧光区相对载玻片和细胞轮廓的扩展"
       ],
       "correct": 2
@@ -122461,14 +122497,14 @@
     {
       "id": "biology.cell-endomembrane-membership-and-continuity.q2",
       "topic": "biology.cell-endomembrane-membership-and-continuity",
-      "prompt": "哪个观察最直接表明两处膜有连续性？",
+      "prompt": "一组连续切面照片中，研究者想判断两个细胞内膜区域是彼此相接还是仅在投影中重叠。哪项观察最能支持膜的连续性？",
       "hint": "相近的位置不等于膜相连。",
-      "feedback": "多切面追踪中没有间断的膜线可支持连续。",
+      "feedback": "连续切面中能追踪到不间断的膜线，才直接涉及空间连接。单张投影中的重叠或染色相近都不能排除两处膜前后分离。",
       "type": "choice",
       "options": [
         "在相邻切面连续追踪膜线，可由此处延至彼处",
-        "两处结构在同一切面上呈现相近的染色深浅",
-        "两处结构在连续两张切面上具有相似的外形"
+        "两处膜在一张投影图中部分重叠",
+        "不同切面上两处膜的宽度和染色深浅相近"
       ],
       "correct": 0
     },
@@ -123745,14 +123781,14 @@
     {
       "id": "biology.cell-leaf-pigment-chromatogram-interpretation.q2",
       "topic": "biology.cell-leaf-pigment-chromatogram-interpretation",
-      "prompt": "两条相同样品的纸带，一条溶剂走得更远，各色带也走得更远。怎样比较对应色带？",
+      "prompt": "两张叶片色素分离记录图采用相同的展开体系。甲图从起始线到色带中心为 3 厘米，到溶剂前沿为 6 厘米；乙图相应为 4 厘米和 8 厘米。如何比较两条色带的相对移动？",
       "hint": "考虑展开长度差异。",
-      "feedback": "相对移动值在相同展开体系下便于对照。",
+      "feedback": "两图都从各自起始线量起。甲为 3÷6，乙为 4÷8，均为 0.5。相对移动相同不能单独证明色素身份相同。",
       "type": "choice",
       "options": [
-        "两图各按自己的前沿距离算相对移动再比",
-        "只用离纸底的绝对厘米数做身份判断",
-        "按哪条纸带更宽判断样品不同"
+        "分别用本图色带距离除以前沿距离，两者均为 0.5",
+        "乙图色带多移动 1 厘米，故相对移动也更大",
+        "用甲图的前沿距离作共同分母，得到甲为 0.5、乙约为 0.67"
       ],
       "correct": 0
     },
@@ -123774,15 +123810,15 @@
     {
       "id": "biology.cell-leaf-pigment-chromatogram-interpretation.q4",
       "topic": "biology.cell-leaf-pigment-chromatogram-interpretation",
-      "prompt": "一张图只画出三条色带，却未标起始线和前沿。如何评价？",
+      "prompt": "一张叶片色素分离图中可见三条分开的色带，却未标起始线和溶剂前沿。只有这张图，哪项报告最稳妥？",
       "hint": "区分计数与比值数据是否齐全。",
-      "feedback": "计算相对移动必须知道两种测距的公共基准。",
+      "feedback": "判断有几条可见色带不需要距离标记；计算相对移动则需要起始线和前沿。可见带数也不一定等于色素种类数。",
       "transfer": true,
       "type": "choice",
       "options": [
         "可报告示意中至少分开三带，但不能可靠算相对移动",
-        "可按同学目测直接填出每带精确的迁移比",
-        "未画前沿表示所有色带从纸顶开始迁移"
+        "直接把图的下边缘和上边缘当成起始线和前沿",
+        "根据三条色带判定原叶片恰好只含三种色素"
       ],
       "correct": 0
     },
@@ -124167,9 +124203,9 @@
     {
       "id": "biology.cell-surface-volume-exchange-scaling.q2",
       "topic": "biology.cell-surface-volume-exchange-scaling",
-      "prompt": "边长3厘米的立方体模型体积为27立方厘米，表面积为54平方厘米。单位体积对应的表面积数值是多少？",
+      "prompt": "用边长 3 厘米的立方体模拟细胞，六个面都可参与物质交换。模型体积为 27 立方厘米，表面积为 54 平方厘米。每立方厘米体积对应多少平方厘米的交换表面？",
       "hint": "作表面积与体积的比。",
-      "feedback": "54÷27得2，单位是平方厘米每立方厘米。",
+      "feedback": "交换表面积除以体积为 54÷27＝2。这个比值刻画单位体积可用的表面大小，不能直接当作实际物质交换速率。",
       "type": "number",
       "value": 2,
       "tolerance": 0,
@@ -124487,9 +124523,9 @@
     {
       "id": "biology.cell-root-tip-stage-frequency-time-estimation.q2",
       "topic": "biology.cell-root-tip-stage-frequency-time-estimation",
-      "prompt": "简化异步模型中，100个纳入的周期细胞里中期有5个。若周期长20小时，按题设比例估计中期是几小时？",
+      "prompt": "简化模型假定细胞群中各分裂时期的细胞数占比近似等于相应时期占整个细胞周期的时间比例。随机记录的 100 个周期细胞中，5 个处于分裂中期。若周期为 20 小时，估计中期约几小时？",
       "hint": "用中期所占比例乘周期长度。",
-      "feedback": "5%乘20小时为1小时，属于模型近似。",
+      "feedback": "中期占比为 5÷100＝0.05，按题设模型估计为 20×0.05＝1 小时。这里用群体比例估时，没有直接跟踪单个细胞。",
       "type": "number",
       "value": 1,
       "tolerance": 0,
@@ -124829,14 +124865,14 @@
     {
       "id": "biology.cell-enzyme-efficiency-using-matched-comparison.q2",
       "topic": "biology.cell-enzyme-efficiency-using-matched-comparison",
-      "prompt": "虚拟表中三组分别达到同样的最终产量，酶组先到。哪个指标支持酶组在共同起始阶段跑得更快？",
+      "prompt": "三条产物量曲线的起点和最终平台相同，酶组最早到达平台。要比较各组在最初 30 秒内的平均反应速率，应比较什么？",
       "hint": "用早期速率检验早期反应。",
-      "feedback": "匹配早期时间窗可比较接近平衡之前的速度。",
+      "feedback": "平均速率是这段时间的产物增量除以 30 秒。到达平台的先后涉及全程，不能代替起始时间段的比较。",
       "type": "choice",
       "options": [
-        "最终产量保留更多有效数字",
+        "各组平台处的最终产物量",
         "每组相同早期时间窗内单位时间的产物增量",
-        "从实验停止后开始计算各容器质量"
+        "各组从开始到达平台的全程平均速率"
       ],
       "correct": 1
     },
@@ -125382,13 +125418,13 @@
     {
       "id": "biology.inheritance-conditional-genotype-among-visible-offspring.q2",
       "topic": "biology.inheritance-conditional-genotype-among-visible-offspring",
-      "prompt": "统计记录中80株均为指定显性表型，其中52株确认是杂合。按该样本估计条件频率时应选哪个分母？",
+      "prompt": "样本中有 120 株植物，其中 80 株呈指定显性表型，这 80 株里有 52 株确认为杂合。估计“在该显性表型中杂合个体所占比例”时，分母应选哪一组？",
       "hint": "分母对应题目中实际纳入的条件群体。",
-      "feedback": "测量结果以满足指定表型的80株为参考，不再用全部可能植株。",
+      "feedback": "限定条件先把范围缩小到 80 株，比例为 52÷80＝65%。用 120 作分母回答的是杂合个体占整个样本的比例。",
       "type": "choice",
       "options": [
-        "亲本提供的4种可能配子组合",
-        "全田中未计数的隐性表型个体",
+        "全部 120 株植物",
+        "已经确认的 52 株杂合个体",
         "80株显性表型个体"
       ],
       "correct": 2
@@ -125466,15 +125502,15 @@
     {
       "id": "biology.inheritance-segregation-ratios-with-sample-size-and-replication.q4",
       "topic": "biology.inheritance-segregation-ratios-with-sample-size-and-replication",
-      "prompt": "第一批40个后代，第二批400个后代。若使用相同判据报告合并频率，怎样计算合适？",
+      "prompt": "同一分类标准下，第一批 40 个后代有 20 个属于甲类，第二批 400 个有 100 个属于甲类。将每个后代计一次，合并后甲类的频率约是多少？",
       "hint": "合并时每个后代作为一条记录。",
-      "feedback": "分母使用合计样本数；等权平均两批比例会把样本较少的批次权重放大。",
+      "feedback": "甲类共 120 个，总数 440 个，120÷440≈27.3%。直接平均 50% 和 25% 得到 37.5%，这会把大小不同的两批当成等权。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "将两批百分数不加权直接平均",
-        "取第二批百分数并自动当作两者合计",
-        "将该类计数相加后除以440"
+        "37.5%，取两个批次频率的算术平均数",
+        "25%，用样本更多的第二批代表全部",
+        "27.3%，用两批甲类数量之和除以两批总数"
       ],
       "correct": 2
     },
@@ -126817,15 +126853,15 @@
     {
       "id": "biology.inheritance-translation-reading-frame-and-stop-role.q4",
       "topic": "biology.inheritance-translation-reading-frame-and-stop-role",
-      "prompt": "报告只提供总格数，未标起始与终止。有无足够信息给实际多肽计数？",
+      "prompt": "一张翻译模型图共画了 30 格，每格代表一个核苷酸。图中未标出实际翻译区的起点和终止位置。只凭总格数能确定产物有多少个氨基酸残基吗？",
       "hint": "不是所有格都落在所读的区间。",
-      "feedback": "需要实际读取的范围和分组，不能只凭RNA全长判断。",
+      "feedback": "总格数包括哪些区域并不清楚，不能默认全部参与翻译，也不能默认最后三格就是终止信号。",
       "transfer": true,
       "type": "choice",
       "options": [
         "没有，需要知道被用的阅读框范围与停止位置",
-        "有，所有RNA的格数直接等于氨基酸数",
-        "有，任意RNA的全部范围都一律从头到尾用于翻译"
+        "能，30 除以 3，正好是 10 个残基",
+        "能，最后三格一定是终止信号，所以有 9 个残基"
       ],
       "correct": 0
     },
@@ -126846,14 +126882,14 @@
     {
       "id": "biology.inheritance-genetic-code-degeneracy-evidence-from-symbol-table.q2",
       "topic": "biology.inheritance-genetic-code-degeneracy-evidence-from-symbol-table",
-      "prompt": "已知两个产物在某位置的氨基酸完全相同。能据此唯一推回两个RNA都用了同一个密码子吗？",
+      "prompt": "课堂符号表中，密码子甲和乙都对应氨基酸 X，丙对应 Y。只知道两个产物在同一位置都是 X，能否确定它们的这一位置使用了同一密码子？",
       "hint": "从输出倒推时检查是否有多种候选。",
-      "feedback": "遗传密码的简并性允许不同输入给同一氨基酸。",
+      "feedback": "表中甲和乙都可对应 X，因此反推时既可能相同，也可能不同。这一例子并不说明每种氨基酸都有多个密码子。",
       "type": "choice",
       "options": [
-        "不能，因为可能有多个密码子对应该氨基酸",
-        "能，只要相同氨基酸就一定只有一种三联组",
-        "能，因为密码子不含任何其他信息"
+        "不能，两处可能同用甲，也可能分别用甲和乙",
+        "能，两处都是 X 就一定都使用甲",
+        "能，两处都是 X 就一定使用不同的密码子"
       ],
       "correct": 0
     },
