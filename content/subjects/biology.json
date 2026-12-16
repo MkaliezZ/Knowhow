@@ -106419,6 +106419,24 @@
       "unlocks": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
       "strength": "helpful",
       "reason": "先在说明文中圈出时间与地点限制，再核对新闻标题有没有把一个观察点的鸟类记录扩大成全市记录。"
+    },
+    {
+      "prerequisite": "math.percent-original-price",
+      "unlocks": "biology.biotech-protein-application-tradeoffs-stability-activity-evidence",
+      "strength": "helpful",
+      "reason": "先找百分数比较的基准量，再用期末读数除以初始读数，区分保留比例和下降比例。"
+    },
+    {
+      "prerequisite": "biology.biotech-cell-batch-passage-and-comparability-records",
+      "unlocks": "biology.biotech-readout-normalization-positive-negative-and-replication",
+      "strength": "helpful",
+      "reason": "先按样本编号区分多个观察区域，再按原图编号核对多篇报告是否引用了同一条记录。"
+    },
+    {
+      "prerequisite": "english.news-syndication-check-shared-wire-source-and-independent-confirmation",
+      "unlocks": "biology.biotech-readout-normalization-positive-negative-and-replication",
+      "strength": "helpful",
+      "reason": "先在英语报道中追溯多篇转载共有的通讯稿，再检查三份生物报告是否重复引用同一张原始图。"
     }
   ],
   "questions": [
@@ -131343,15 +131361,15 @@
     {
       "id": "biology.regulation-antigen-presentation-and-specific-recognition-model.q4",
       "topic": "biology.regulation-antigen-presentation-and-specific-recognition-model",
-      "prompt": "若只能测抗体出现的时点，能逐步核验图上哪些细胞先参加呈递吗？",
+      "prompt": "一张免疫过程时间图只标出首次记录到抗体的日期。能否据此确定此前各类细胞参与抗原呈递的先后？",
       "hint": "终点读数和中间步骤证据不同。",
-      "feedback": "只看一种产物无法完整识别具体的呈递途径。",
+      "feedback": "抗体记录只给出了一个时间点。仅凭这一点不能还原前面不同环节的时序。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "可以，抗体时点精确说明所有上游参与者",
-        "不足以逐步定位，需直接的细胞信息和时间顺序",
-        "可以，所有免疫反应都没有细胞中间步骤"
+        "可以，所有步骤都发生在图中标出的同一天",
+        "不能，图中没有不同细胞参与各环节的时间记录",
+        "可以，首次记录抗体的日期就是首次呈递的日期"
       ],
       "correct": 1
     },
@@ -139112,14 +139130,14 @@
     {
       "id": "biology.biotech-animal-cell-count-viability-and-function-readouts.q2",
       "topic": "biology.biotech-animal-cell-count-viability-and-function-readouts",
-      "prompt": "两组总细胞数一样，甲的可用存活数较少。应怎么报告？",
+      "prompt": "教学统计表把细胞分为存活和未存活两类。甲乙各记录 100 个，其中甲有 72 个存活，乙有 80 个存活。哪种描述准确？",
       "hint": "分别说两项指标。",
-      "feedback": "可见总量不能替代存活量。",
+      "feedback": "两组分母都是 100。80% 与 72% 相差 8 个百分点，72% 则是 80% 的九成。",
       "type": "choice",
       "options": [
-        "总数相同，存活数及相应比例不同",
-        "总数相同已证明质量相同",
-        "较少的可用数一定来自不同的计数位置"
+        "总数相同，乙的存活比例比甲高 8 个百分点",
+        "乙记录的细胞总数比甲多 8 个",
+        "甲的存活比例是乙的 72%"
       ],
       "correct": 0
     },
@@ -139156,14 +139174,14 @@
     {
       "id": "biology.biotech-cell-batch-passage-and-comparability-records.q1",
       "topic": "biology.biotech-cell-batch-passage-and-comparability-records",
-      "prompt": "五张图都来自同一份虚拟样本。可写独立样本数5吗？",
+      "prompt": "图册中五张图片的来源栏均写着“样本 A，观察区域 1 至 5”。报告中怎样填写样本数和图片数？",
       "hint": "重复图仍共享同一来源。",
-      "feedback": "独立样本数不等于图片数。",
+      "feedback": "区域编号说明图片覆盖了哪些位置。五张图都属于样本 A，不能把区域数当作独立样本数。",
       "type": "choice",
       "options": [
-        "应记为一个样本的多图记录",
-        "可，图越多样本一定越多",
-        "只需每张图改文件名"
+        "1 份样本，5 张图片",
+        "5 份独立样本，5 张图片",
+        "5 份独立样本，1 张图片"
       ],
       "correct": 0
     },
@@ -139199,15 +139217,15 @@
     {
       "id": "biology.biotech-cell-batch-passage-and-comparability-records.q4",
       "topic": "biology.biotech-cell-batch-passage-and-comparability-records",
-      "prompt": "报告无法追查某行来自哪个样本。怎样处置？",
+      "prompt": "汇总表最后一行的样本编号缺失，数值恰好与甲组相同。编辑准备把这一行并入甲组。怎样处理较妥当？",
       "hint": "可追溯性是关联数据的一部分。",
-      "feedback": "不知道来源时不能可靠连接实验条件和读数。",
+      "feedback": "数值相同或位置相邻都不代表来自同一个样本。保留缺失标记可以避免错误配对。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "直接给最方便的类别",
-        "标明来源不明，核对后再用于匹配判断",
-        "将其自动并入对照不留记录"
+        "按数值相同直接归入甲组",
+        "暂标来源待核，查到原始编号后再决定是否合并",
+        "按表格中上一行的编号自动补齐"
       ],
       "correct": 1
     },
@@ -139648,15 +139666,15 @@
     {
       "id": "biology.biotech-embryo-technology-goals-and-evidence-layers.q3",
       "topic": "biology.biotech-embryo-technology-goals-and-evidence-layers",
-      "prompt": "确认了受精，后来没有继续发育记录。能判断活体结局吗？",
+      "prompt": "展板在“已确认受精”一栏打了勾，“后续发育结果”一栏为空。哪句说明与展板的记录相符？",
       "hint": "早期成功与后期成功有间隔。",
-      "feedback": "每个阶段都有独立条件和相应终点。",
+      "feedback": "不同栏对应不同阶段。未记录既不能按零处理，也不能按成功处理。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "没有结果证据，应区分受精与后续发展",
-        "受精一发生就确认所有终点成功",
-        "只有显微图正面清晰便算成年"
+        "已确认受精，后续结果未记录",
+        "空白说明后续发育已经停止",
+        "确认受精就能推算出最终存活数量"
       ],
       "correct": 0
     },
@@ -139866,14 +139884,14 @@
     {
       "id": "biology.biotech-genetic-evidence-levels-presence-expression-phenotype.q2",
       "topic": "biology.biotech-genetic-evidence-levels-presence-expression-phenotype",
-      "prompt": "录得相应蛋白出现，但预期植物性状未检测。可合理写？",
+      "prompt": "一份植物资料列有相应蛋白的记录，但性状栏写着“尚未评价”。哪句适合放入摘要？",
       "hint": "一个层级的证据不能代替后续。",
-      "feedback": "蛋白存在与具体性状相关但不等价。",
+      "feedback": "产物记录和性状记录回答不同问题。“尚未评价”既不表示没有这种性状，也不表示已达到预期。",
       "type": "choice",
       "options": [
-        "在任意环境下一定表现",
-        "蛋白出现证明真实种植效果已核验",
-        "已有产物证据，性状需要独立指标"
+        "性状没有出现，所以该栏留空",
+        "蛋白已有记录，性状必然达到预期",
+        "有蛋白产物的记录，性状表现仍待评价"
       ],
       "correct": 2
     },
@@ -140145,43 +140163,43 @@
     {
       "id": "biology.biotech-readout-normalization-positive-negative-and-replication.q1",
       "topic": "biology.biotech-readout-normalization-positive-negative-and-replication",
-      "prompt": "同一张虚拟检测图被三份报告引用。可写为三次独立检测吗？",
+      "prompt": "三份报告都引用编号为 R17 的同一张原始结果图，每份报告的作者不同。统计独立原始记录时应记几份？",
       "hint": "追查原始记录来源。",
-      "feedback": "独立性来自分别取得的资料。",
+      "feedback": "按原始记录编号去重。不同作者可以提出不同解释，但不会因此增加原始记录的数量。",
       "type": "choice",
       "options": [
-        "仍是一次检测的多次引用",
-        "可，报告数量会改变采样量",
-        "可，只要文章题目不同"
+        "1 份，三份报告引用同一来源",
+        "3 份，作者不同就属于独立记录",
+        "4 份，把原图和三次引用相加"
       ],
       "correct": 0
     },
     {
       "id": "biology.biotech-readout-normalization-positive-negative-and-replication.q2",
       "topic": "biology.biotech-readout-normalization-positive-negative-and-replication",
-      "prompt": "虚拟表不同列使用不同默认单位却直接合成均值。如何检查？",
+      "prompt": "两张汇总卡记录同一指标，甲为 0.6 克，乙为 800 毫克。两项权重相同。哪项平均值和单位正确？",
       "hint": "平均前需同口径。",
-      "feedback": "合并不可比读数会掩盖实质差异。",
+      "feedback": "0.6 克等于 600 毫克。两项相加后除以 2，得到 700 毫克。",
       "type": "choice",
       "options": [
-        "把所有单位标题删去即可",
-        "不管对象，均值一定更准",
-        "先对齐范围、单位和对象，再决定能否合并"
+        "400.3 毫克",
+        "1.4 克",
+        "700 毫克"
       ],
       "correct": 2
     },
     {
       "id": "biology.biotech-readout-normalization-positive-negative-and-replication.q3",
       "topic": "biology.biotech-readout-normalization-positive-negative-and-replication",
-      "prompt": "两次独立检测一次支持、一项不支持，哪些适合保留？",
+      "prompt": "同一份课堂报告附有两条独立记录，甲支持原来的推测，乙不支持。报告应如何呈现？",
       "hint": "冲突是需要解释的证据。",
-      "feedback": "充分记录异常可检验结果是否稳健。",
+      "feedback": "结果不一致不等于记录缺失。应先如实呈现分歧，避免选择性报告。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "两条原始记录，核查对照和差异来源",
-        "只保留喜好的那一次",
-        "把两个读数改成相同值"
+        "并列两条记录，标明差异及结论的局限",
+        "只保留与原推测相符的甲",
+        "把乙写成缺失值后再作结论"
       ],
       "correct": 0
     },
@@ -140261,14 +140279,14 @@
     {
       "id": "biology.biotech-produced-proteins-identity-purity-and-functional-specs.q1",
       "topic": "biology.biotech-produced-proteins-identity-purity-and-functional-specs",
-      "prompt": "一份资料说目标蛋白身份已知、纯度也合格，活性未测。可报告什么？",
+      "prompt": "某蛋白产品档案中，身份栏为“已确认”，纯度栏为“符合要求”，功能栏为“暂无数据”。哪一项摘要没有超出档案范围？",
       "hint": "两类测量不涵盖第三类。",
-      "feedback": "活性有相应独立指标。",
+      "feedback": "暂无数据与未通过不同。已有两项记录不能替代功能栏。",
       "type": "choice",
       "options": [
-        "这些数据已自动证明所有用途都合格",
-        "可报告身份与纯度，功能结论待验",
-        "只要名称相同，任何产品活性都相同"
+        "产品的三项要求都已满足",
+        "身份已确认，纯度符合要求，功能尚无结论",
+        "功能未达要求，因此该产品的身份也不成立"
       ],
       "correct": 1
     },
@@ -140435,9 +140453,9 @@
     {
       "id": "biology.biotech-protein-application-tradeoffs-stability-activity-evidence.q1",
       "topic": "biology.biotech-protein-application-tradeoffs-stability-activity-evidence",
-      "prompt": "图中候选起点为80点，使用期末为60点。末期保留的活性占其起始值多少百分数？",
+      "prompt": "蛋白产品档案列出的活性评分起初为 80 分，期末为 60 分，量表相同。期末评分为初始评分的百分之几？",
       "hint": "用末值除以起始值。",
-      "feedback": "60÷80=75%。",
+      "feedback": "以初始读数为基准，60 ÷ 80 × 100% = 75%。下降的比例是 25%，两者相加为 100%。",
       "type": "number",
       "value": 75,
       "tolerance": 0,
@@ -140543,29 +140561,29 @@
     {
       "id": "biology.biotech-protein-application-tradeoffs-stability-activity-evidence.q2",
       "topic": "biology.biotech-protein-application-tradeoffs-stability-activity-evidence",
-      "prompt": "甲初期活性高但很快降到要求以下，乙起点较低而长时达标。若任务要求全程达标，哪个更有依据？",
+      "prompt": "某产品评分表要求三个记录时点的功能评分均不低于 70 分。甲的记录为 95、82、68，乙为 78、74、70。怎样按表判定？",
       "hint": "先读任务的时间条件。",
-      "feedback": "短时峰值不替代全程达标。",
+      "feedback": "不低于 70 分包括 70 分。甲的 68 分不能由前两个时点的高分抵消。",
       "type": "choice",
       "options": [
-        "甲因为最高值一定最合适",
-        "乙的持续达标记录",
-        "将两个初始值直接相加"
+        "甲的平均分更高，所以仅甲符合",
+        "乙三个时点均符合，甲的末次读数低于要求",
+        "乙末次恰为 70 分，因此两者都不符合"
       ],
       "correct": 1
     },
     {
       "id": "biology.biotech-protein-application-tradeoffs-stability-activity-evidence.q3",
       "topic": "biology.biotech-protein-application-tradeoffs-stability-activity-evidence",
-      "prompt": "甲在早期测，乙只在末期测。比较稳定性需添加什么？",
+      "prompt": "甲产品只有年初评分 90，乙产品只有年末评分 82。编辑据此断言甲一年内的评分下降得更少。表格缺哪项信息？",
       "hint": "稳定性涉及变化过程。",
-      "feedback": "缺少起点和共同时间窗时，不能解释哪项保持更好。",
+      "feedback": "要比较各自的下降幅度，需要分别知道每种产品的起点和终点。跨产品相减不是同一产品的变化。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "双方相同定义的起始和随时间记录",
-        "只比两个不同时间的读数",
-        "按当前读数把两限制直接忽略"
+        "同一量表下甲的年末评分和乙的年初评分",
+        "两项现有评分的算术平均数",
+        "把现有两项评分换算成百分数后的差值"
       ],
       "correct": 0
     },
