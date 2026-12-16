@@ -5049,6 +5049,7 @@ mod tests {
                     assert!(questions.insert(id));
                     assert!(id.starts_with(&format!("{}.supplement-386-", topic.id)));
                     let q = &graph.questions[id];
+                    assert!(q.textbook_only);
                     assert_eq!(q.topic, topic.id);
                     assert_eq!(q.transfer, mode);
                 }

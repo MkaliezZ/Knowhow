@@ -4,6 +4,14 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R388 Practice for four five-four school system textbooks
+
+Can two places both be 18° from the equator and lie in opposite hemispheres? Students mark two positions the same distance from zero on a number line, then identify the missing information in a latitude reading. [Three worked connections](content/textbooks/cross-subject-practice-r388.md)
+
+The [page index](content/textbooks/five-four-r388.md) adds 168 sets with 336 original questions covering 148 topics. The public previews cover grade 6 mathematics (pages 1–42), grade 3 English (1–40), grade 6 geography (1–44) and grade 9 civics (1–42). All four are first-semester volumes. For grade 6 in these books, select junior secondary school.
+
+The 72 R386 supplementary questions are now restricted to their respective chapters. [Scope and checks](handoff/windows/R388.md)
+
 ## R387 Comparing equal time per group with equal time per speaker
 
 Two groups each get twelve minutes. One has three members and the other six. In exercise 24, students work out each speaker’s time and revise the plan to keep the original promise of equal time per person.

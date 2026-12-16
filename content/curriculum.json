@@ -757,6 +757,21 @@
             "math.integer-axis.q6",
             "math.integer-axis.q7"
           ]
+        },
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "初中",
+          "unit": "第1章 有理数",
+          "chapter": "1.1 有理数的引入 · 第13页 · 两个负数的绝对值和大小",
+          "location": "印刷第 13 页（国家平台第 20 图）。两个负数的绝对值和大小。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/84695cf7-446d-1d28-3285-6b42d31003e6.t/zh-CN/1787020592065/transcode/image/20.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=84695cf7-446d-1d28-3285-6b42d31003e6&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.integer-axis.r388-ma-p13-basic",
+            "math.integer-axis.r388-ma-p13-transfer"
+          ]
         }
       ]
     },
@@ -8435,7 +8450,8 @@
       ],
       "correct": 0,
       "hint": "Yesterday 限定两个先后发生的动作。",
-      "feedback": "make 和 fly 的过去式分别是 made 和 flew。两个动作都发生在昨天。"
+      "feedback": "make 和 fly 的过去式分别是 made 和 flew。两个动作都发生在昨天。",
+      "textbook_only": true
     },
     {
       "id": "english.timeline-past.supplement-386-12-transfer",
@@ -8450,7 +8466,42 @@
       ],
       "correct": 2,
       "hint": "核对周六的动作，再看 now 表示的习惯。",
-      "feedback": "周六已种下种子，用 planted。现在每天早晨浇水，用 water。买种子发生在周五。"
+      "feedback": "周六已种下种子，用 planted。现在每天早晨浇水，用 water。买种子发生在周五。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.integer-axis.r388-ma-p13-basic",
+      "topic": "math.integer-axis",
+      "transfer": false,
+      "hint": "负数越靠近0越大。",
+      "type": "choice",
+      "prompt": "比较−11与−8，哪个大？",
+      "options": [
+        "一样大",
+        "符号相同不能比",
+        "−11",
+        "−8"
+      ],
+      "correct": 3,
+      "feedback": "8小于11，所以−8在−11右侧。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.integer-axis.r388-ma-p13-transfer",
+      "topic": "math.integer-axis",
+      "transfer": true,
+      "hint": "把0.8化成分数通分。",
+      "type": "choice",
+      "prompt": "甲地为−5/6℃，乙地为−0.8℃。哪里更暖，为什么？",
+      "options": [
+        "甲地，绝对值更大",
+        "两地一样暖",
+        "甲地，分数一定更大",
+        "乙地，绝对值更小"
+      ],
+      "correct": 3,
+      "feedback": "5/6＝25/30，0.8＝24/30。负数中−24/30更大，乙地更暖。",
+      "textbook_only": true
     }
   ]
 }
