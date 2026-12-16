@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 24,392 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 24,564 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、语文、地理、历史增加 362 个选练入口。英语读访谈开场白，辨认说话的场合。语文读《观潮》，区分听到的潮声和解释潮势的地形条件。地理结合节气和物候，思考同一节气各地的景象为什么不同。历史先读图例，再判断能否根据城市圆点的大小比较人口。新增 172 个知识点、488 道诊断题和 426 条图谱关系，其中 254 条跨学科。 [人教版高中英语选择性必修第二册](../../content/textbooks/english-pep-selective-two-current-pages.md) · [五四学制语文四年级上册](../../content/textbooks/chinese-five-four-four-upper-page-guide.md) · [粤教粤人版地理八年级上册](../../content/textbooks/geography-guangdong-eight-upper-page-practice.md) · [五四学制世界历史第一册](../../content/textbooks/history-five-four-world-first-reading.md)
 
 英语、数学、物理、道德与法治增加 300 个选练入口。英语给比赛片段配旁白，找出能说明信任队友的动作。数学估计旗杆长度时，先想一想为什么要从离地高度中减去底座高度。物理追踪遥控玩具车的转向指令和车轮转动所需的能量，分清无线信号和电池各自的作用。道德与法治从找尺子的小事出发，练习说明自己找过哪些地方，再向同学开口借用。新增 173 个知识点、476 道诊断题和 349 条图谱关系，其中 176 条跨学科。 [人教、外研版英语选页阅读](../../content/textbooks/english-page-connections-three-seven-eight.md) · [北师大版数学三年级上册](../../content/textbooks/math-bnu-three-upper-page-guide.md) · [苏科版物理九年级下册](../../content/textbooks/physics-jiangsu-nine-lower-page-practice.md) · [五四学制道德与法治一年级下册](../../content/textbooks/civics-five-four-one-lower-reading.md)
 
