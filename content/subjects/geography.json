@@ -176876,30 +176876,30 @@
       "id": "geography.identify-the-partners-and-the-direction-of-an-environmental-cooperation-exchange.pep-security-p110-basic",
       "topic": "geography.identify-the-partners-and-the-direction-of-an-environmental-cooperation-exchange",
       "type": "choice",
-      "prompt": "第110页列举我国借鉴德国等国的环保经验，也写到向其他发展中国家提供支持。若要分别给两条记录加栏目标题，哪组最贴切？",
+      "prompt": "甲国位于跨境河流上游，向下游乙国分享水质监测技术。乙国要追踪污染物的来路，最需要补充什么？",
       "options": [
-        "与发达国家交流治理经验；同一项合作产生的国内排放数值。",
-        "与发达国家交流治理经验；发展中国家之间开展南南合作。",
-        "两个栏目都写成国际组织协调研究，因为参与者跨越了国界。"
+        "两国沿河同步监测数据和水流方向",
+        "技术培训的合影",
+        "两国首都人口排名"
       ],
-      "correct": 1,
-      "hint": "逐条标出合作方，以及经验或支持的流向。",
-      "feedback": "第一条写从发达国家交流借鉴，第二条写我国与其他发展中国家的合作。仅凭跨国参与还不能认定由国际组织协调。",
+      "correct": 0,
+      "hint": "区分技术交流和污染物迁移。",
+      "feedback": "区分技术交流和污染物迁移。上下游同期监测可用于核对污染物的空间变化。",
       "transfer": false
     },
     {
       "id": "geography.identify-the-partners-and-the-direction-of-an-environmental-cooperation-exchange.pep-security-p110-transfer",
       "topic": "geography.identify-the-partners-and-the-direction-of-an-environmental-cooperation-exchange",
       "type": "choice",
-      "prompt": "展板有两则记录。甲写两个发展中国家的城市互派人员交流节水经验；乙写一个国际机构协调多个国家研究气候资料。如何归档，才能保留两件事的区别？",
+      "prompt": "甲国向乙国传授监测方法。某日风从乙国工业区吹向甲国边境站，站点浓度升高。哪项判断合理？",
       "options": [
-        "甲归入南南经验交流，乙归入国际组织协调的共同研究。",
-        "甲乙都归入发达国家技术援助，因为记录都提到国外伙伴。",
-        "甲乙都归入治理效果统计，因为人员交流和共同研究已经开展。"
+        "污染必定沿技术传播方向移动",
+        "知识与可能的污染输送方向相反，还需核查排放和风场",
+        "单个站点已能锁定污染源"
       ],
-      "correct": 0,
-      "hint": "分别辨认参与者身份以及他们实际做了什么。",
-      "feedback": "甲的主体是两个发展中国家的城市；乙明确写有国际机构的协调角色。两项记录可以说明合作方式，治理成效另需结果数据。",
+      "correct": 1,
+      "hint": "分别画出两条箭头。",
+      "feedback": "分别画出两条箭头。技术从甲到乙，气流从乙到甲，浓度升高本身不能锁定来源。",
       "transfer": true
     },
     {
@@ -193609,28 +193609,30 @@
       "topic": "geography.track-which-production-and-service-costs-in-a-supplier-diagram-are-assigned-to-the-same-object",
       "transfer": false,
       "type": "choice",
-      "prompt": "读图6-8，哪种摘录最能表现同一产品的跨地合作？",
+      "prompt": "参照图6-8的跨地支出分类，某产品在甲国采购零件，在乙国组装，在丙国销售。运送零件到装配厂的路线是哪条？",
       "options": [
-        "按材料逐项写设计、零件和服务的地点及用途，从图中查每项位置",
-        "只圈售价，把所有金额当成同一种零件费",
-        "按国家名字长度推断金额",
-        "把所有付款都写给同一个经销商"
+        "乙到丙",
+        "丙到甲",
+        "甲到乙"
       ],
-      "correct": 0,
-      "hint": "同一辆车包含不同任务，应先对照每一条金额旁的地名和活动。",
-      "feedback": "按材料逐项写设计、零件和服务的地点及用途，从图中查每项位置。同一辆车包含不同任务，应先对照每一条金额旁的地名和活动。"
+      "correct": 2,
+      "hint": "沿生产顺序追踪实物。",
+      "feedback": "沿生产顺序追踪实物。零件先从供应地运到组装地。"
     },
     {
       "id": "geography.track-which-production-and-service-costs-in-a-supplier-diagram-are-assigned-to-the-same-object.r282-p123-transfer",
       "topic": "geography.track-which-production-and-service-costs-in-a-supplier-diagram-are-assigned-to-the-same-object",
       "transfer": true,
-      "type": "number",
-      "prompt": "同页示意图中，1200美元用于一个零件条目，4500美元用于另一个零件条目。只把这两个不同条目的金额相加，共多少美元？",
-      "value": 5700,
-      "unit": "美元",
-      "tolerance": 0.0001,
-      "hint": "这两个已标出的金额单位相同且归属不同条目，可以相加。",
-      "feedback": "1200＋4500＝5700美元。这是两个指定条目的合计。"
+      "type": "choice",
+      "prompt": "同一产品在甲国采购、乙国组装、丙国销售。账单列零件1200美元、设计400美元。要判断哪段海运中断会影响成品交付，还需什么？",
+      "hint": "区分费用和运输路线。",
+      "feedback": "区分费用和运输路线。成品从组装地发往市场，费用高低不能说明经过哪个港口。",
+      "options": [
+        "乙到丙的实际航线和替代通道",
+        "两笔费用的差额",
+        "设计人员的人数"
+      ],
+      "correct": 0
     },
     {
       "id": "geography.classify-an-international-organization-by-geographic-scope-and-membership-basis-separately.r282-p124-basic",
@@ -196241,33 +196243,31 @@
     {
       "id": "geography.map-bilingual-resource-and-environment-terms-to-a-specific-data-column.pep-selective-three-r306-p116-basic",
       "topic": "geography.map-bilingual-resource-and-environment-terms-to-a-specific-data-column",
-      "prompt": "对照索引有 natural resources 和 air quality index。罗列逐日空气指标的列合适的标签是？",
+      "prompt": "双语表中natural resources对应自然资源。某区全年可供淡水80万立方米，需求100万立方米。该栏应记录怎样的供需关系？",
       "type": "choice",
       "options": [
-        "natural resources。",
-        "air quality index。",
-        "两个名词等义。",
-        "先把单位替换成公里。"
+        "富余20万立方米",
+        "短缺100万立方米",
+        "短缺20万立方米"
       ],
-      "correct": 1,
-      "hint": "表头说的是逐日空气指标。",
-      "feedback": "air quality index对应空气质量指数。",
+      "correct": 2,
+      "hint": "按同一时期比较。",
+      "feedback": "按同一时期比较。需水量比可供量多20万立方米。",
       "transfer": false
     },
     {
       "id": "geography.map-bilingual-resource-and-environment-terms-to-a-specific-data-column.pep-selective-three-r306-p116-transfer",
       "topic": "geography.map-bilingual-resource-and-environment-terms-to-a-specific-data-column",
-      "prompt": "资料页分别写“可再生资源”和“非可再生资源”。译者把两列都只记成 renewables。会失去什么？",
+      "prompt": "两地地下水均列在renewable resources栏。甲年补给50、开采70，乙年补给60、开采40，单位均为万立方米。忽略其他收支，哪地库存减少？",
       "type": "choice",
       "options": [
-        "地图比例尺的数值。",
-        "数据统计日期。",
-        "表格单位的原始长度。",
-        "原表区分资源能否补充的类别。"
+        "甲，减少20万立方米",
+        "乙，减少20万立方米",
+        "都不会减少"
       ],
-      "correct": 3,
-      "hint": "保留对照表中决定类别的区别。",
-      "feedback": "统一写同一个标签会混同两种资源类别。",
+      "correct": 0,
+      "hint": "可再生仍受补给速度限制。",
+      "feedback": "可再生仍受补给速度限制。甲的开采超过补给，乙相反。",
       "transfer": true
     },
     {
@@ -199514,32 +199514,30 @@
       "id": "geography.hunan-s3-glossary.hunan-s3-p120-basic",
       "topic": "geography.hunan-s3-glossary",
       "type": "choice",
-      "prompt": "图示碳在大气、植被和海洋间往返。哪项英文图题合适？",
+      "prompt": "图题carbon cycle表示碳循环。图示一年向大气排放8个单位，植被和海洋共吸收5个单位。大气净增加多少？",
       "options": [
-        "carbon cycle",
-        "water pollution",
-        "mineral resource",
-        "national park"
+        "13个单位",
+        "3个单位",
+        "5个单位"
       ],
-      "correct": 0,
-      "hint": "cycle 表示循环。",
-      "feedback": "carbon cycle 对应碳循环。",
+      "correct": 1,
+      "hint": "先辨箭头方向。",
+      "feedback": "先辨箭头方向。进入大气的量减去离开大气的量为3。",
       "transfer": false
     },
     {
       "id": "geography.hunan-s3-glossary.hunan-s3-p120-transfer",
       "topic": "geography.hunan-s3-glossary",
       "type": "choice",
-      "prompt": "英文图例要把可再生资源与不可再生资源分栏。左栏标题是 renewable resource，右栏应填什么？",
+      "prompt": "图例用renewable energy标出可再生能源。替代后区域年排放从10降至7，年吸收仍为6，单位相同。能否称净排放为零？",
       "options": [
-        "national park",
-        "carbon cycle",
-        "renewable resource",
-        "non-renewable resource"
+        "能，使用了可再生能源",
+        "不能，仍净排放7",
+        "不能，仍净排放1"
       ],
-      "correct": 3,
-      "hint": "留意表示否定的前缀。",
-      "feedback": "non-renewable resource 对应不可再生资源。",
+      "correct": 2,
+      "hint": "比较排放和吸收。",
+      "feedback": "比较排放和吸收。净排放由4降至1，尚未归零。",
       "transfer": true
     },
     {
@@ -203305,31 +203303,31 @@
     {
       "id": "geography.technology-use-evidence.pep-eight-upper-r318-p96-basic",
       "topic": "geography.technology-use-evidence",
-      "prompt": "展板要说明港口大型装卸设备的实际用途，哪项材料最合适？",
+      "prompt": "港口新设备用于装卸工业零件。相同货物和班组下，每小时装卸量从40吨增至60吨。哪项有数据支持？",
       "type": "choice",
       "options": [
-        "设备外壳的涂装颜色",
-        "港口附近酒店名单",
-        "设备转运集装箱的作业记录"
+        "当地工厂产量必定增加20吨",
+        "每小时多装卸20吨",
+        "所有运输时间减半"
       ],
-      "correct": 2,
-      "hint": "看设备实际完成了什么任务。",
-      "feedback": "装卸记录直接说明设备参与了货物转运。",
+      "correct": 1,
+      "hint": "先限定记录对应的环节。",
+      "feedback": "先限定记录对应的环节。装卸量提高只直接反映港口作业。",
       "transfer": false
     },
     {
       "id": "geography.technology-use-evidence.pep-eight-upper-r318-p96-transfer",
       "topic": "geography.technology-use-evidence",
-      "prompt": "某组要证明港口改用新设备后转运效率提高，哪项比较最有说服力？",
+      "prompt": "甲港旧设备8小时转运320吨，新设备6小时转运300吨。货物和班组相同，比较单位时间效率应怎样判断？",
       "type": "choice",
       "options": [
-        "同等条件下改造前后每小时转运的标准箱数",
-        "新设备和旧设备的照片大小",
-        "今年游客人数和去年员工人数"
+        "旧设备每小时多20吨",
+        "两者相同",
+        "新设备每小时多10吨"
       ],
-      "correct": 0,
-      "hint": "让前后记录用同一个工作量指标。",
-      "feedback": "相同条件下每小时处理箱数的变化能反映转运效率变化。",
+      "correct": 2,
+      "hint": "将总量换成相同时间的作业量。",
+      "feedback": "将总量换成相同时间的作业量。旧设备每小时40吨，新设备50吨。",
       "transfer": true
     },
     {
@@ -207533,31 +207531,31 @@
     {
       "id": "geography.development-time-horizon.pep-required-two-r325-p103-basic",
       "topic": "geography.development-time-horizon",
-      "prompt": "2015年通过的议程列出2016至2030年的目标。2015年对应什么？",
+      "prompt": "2015年通过的议程提出到2030年减少废物。某市要核对源头减量进展，应比较什么？",
       "type": "choice",
       "options": [
-        "全部目标实现时间",
-        "议程通过时间",
-        "目标期末年份"
+        "基年和报告年同口径的人均废物产生量",
+        "议程通过与印发相隔几天",
+        "宣传册印刷数量"
       ],
-      "correct": 1,
-      "hint": "查年份后面的动词。",
-      "feedback": "文件通过发生在目标实施期之前。",
+      "correct": 0,
+      "hint": "区分目标和实际结果。",
+      "feedback": "区分目标和实际结果。废物产生量反映源头变化，年份只说明时间。",
       "transfer": false
     },
     {
       "id": "geography.development-time-horizon.pep-required-two-r325-p103-transfer",
       "topic": "geography.development-time-horizon",
-      "prompt": "一份报告写“列入2030年目标，就说明现在已实现”。下列哪项能纠正它？",
+      "prompt": "某市以2030年为目标年。去年产生废物100吨、回收30吨，今年产生100吨、回收50吨。现有数据支持哪项？",
       "type": "choice",
       "options": [
-        "目标列得越多完成得越早",
-        "需对照目标和有年份的实际进展",
-        "目标日期必为实现日期"
+        "源头产生量减少20吨",
+        "回收比例提高，产生量未下降",
+        "已实现全部回收"
       ],
       "correct": 1,
-      "hint": "目标和实测结果来源不同。",
-      "feedback": "列入目标只说明拟达到的状态，实际进度要另查。",
+      "hint": "将产生和回收分列。",
+      "feedback": "将产生和回收分列。回收率由30%升至50%，产生量仍为100吨。",
       "transfer": true
     },
     {
@@ -207903,31 +207901,31 @@
     {
       "id": "geography.bilingual-human-geography.pep-required-two-r325-p123-basic",
       "topic": "geography.bilingual-human-geography",
-      "prompt": "术语表中population distribution对应哪一中文图题？",
+      "prompt": "地图标题为population distribution，甲乙面积各100平方千米，人口分别为2万和5万。哪地人口更密集？",
       "type": "choice",
       "options": [
-        "环境污染",
-        "人口迁移",
-        "人口分布"
+        "乙，每平方千米500人",
+        "甲，每平方千米500人",
+        "两地密度相同"
       ],
-      "correct": 2,
-      "hint": "distribution强调分布状况。",
-      "feedback": "该词组指人口在各地怎样分布。",
+      "correct": 0,
+      "hint": "分布图比较单位面积人口。",
+      "feedback": "分布图比较单位面积人口。乙为500人，甲为200人。",
       "transfer": false
     },
     {
       "id": "geography.bilingual-human-geography.pep-required-two-r325-p123-transfer",
       "topic": "geography.bilingual-human-geography",
-      "prompt": "一幅图用箭头表示人们从原居地迁往新居地，适合配哪个英文术语？",
+      "prompt": "population migration图上，甲迁往乙800人，乙迁往甲300人。只考虑两地间迁移，乙人口如何变化？",
       "type": "choice",
       "options": [
-        "urban planning",
-        "population distribution",
-        "population migration"
+        "净增1100人",
+        "净增500人",
+        "净减500人"
       ],
-      "correct": 2,
-      "hint": "看图示表示流动还是静态位置。",
-      "feedback": "migration表示迁移，与跨地区移动相符。",
+      "correct": 1,
+      "hint": "先看箭头起讫。",
+      "feedback": "先看箭头起讫。迁入减迁出为500人。",
       "transfer": true
     },
     {
@@ -208975,61 +208973,61 @@
     {
       "id": "geography.separate-english-rock-and-process-labels.pep-selective-one-r330-p94-basic",
       "topic": "geography.separate-english-rock-and-process-labels",
-      "prompt": "英文标本卡写着 granite。对照地理术语表，应补哪个中文名？",
+      "prompt": "岩石循环图上标本写granite，过程箭头写weathering。花岗岩在原地破碎后，箭头首先指向什么？",
       "type": "choice",
       "options": [
-        "石灰岩",
-        "花岗岩",
-        "砂岩"
+        "熔融岩浆",
+        "完整的新花岗岩体",
+        "岩石碎屑"
       ],
-      "correct": 1,
-      "hint": "这是岩浆岩中的一种。",
-      "feedback": "granite 对应花岗岩，石灰岩和砂岩都属于沉积岩。",
+      "correct": 2,
+      "hint": "分清岩石名称和地表过程。",
+      "feedback": "分清岩石名称和地表过程。原地物理风化产生碎屑，不需要熔融。",
       "transfer": false
     },
     {
       "id": "geography.separate-english-rock-and-process-labels.pep-selective-one-r330-p94-transfer",
       "topic": "geography.separate-english-rock-and-process-labels",
-      "prompt": "图上甲是岩石样品，乙是岩石在地表破碎或改变的过程。若词库只有 basalt 与 weathering，怎样贴签？",
+      "prompt": "图注显示granite经weathering产生碎屑，碎屑被搬运至湖底堆积。要形成碎屑沉积岩还需哪类过程？",
       "type": "choice",
       "options": [
-        "甲用 weathering，乙用 basalt",
-        "甲乙都用 weathering",
-        "甲用 basalt，乙用 weathering"
+        "压实和胶结",
+        "直接冷却结晶",
+        "仅再次搬运"
       ],
-      "correct": 2,
-      "hint": "先把岩石名与作用名分开。",
-      "feedback": "basalt 是玄武岩，weathering 表示风化作用。",
+      "correct": 0,
+      "hint": "先确定起点是沉积物。",
+      "feedback": "先确定起点是沉积物。沉积物固结成岩后才成为沉积岩。",
       "transfer": true
     },
     {
       "id": "geography.distinguish-english-front-and-ocean-current.pep-selective-one-r330-p95-basic",
       "topic": "geography.distinguish-english-front-and-ocean-current",
-      "prompt": "天气图中 front 标在冷暖气团的交界处。哪一个中文图例最合适？",
+      "prompt": "天气图中front标在冷暖气团交界处。冷空气主动推进，冷锋经过后该站通常出现哪种变化？",
       "type": "choice",
       "options": [
-        "锋",
-        "自然带",
-        "洋流"
+        "气温升高、气压降低",
+        "海水盐度一定升高",
+        "气温降低、气压升高"
       ],
-      "correct": 0,
-      "hint": "看标记指向的是空气还是海水。",
-      "feedback": "天气图语境中的 front 表示锋。",
+      "correct": 2,
+      "hint": "判断过境后由哪种气团控制。",
+      "feedback": "判断过境后由哪种气团控制。较冷空气替代暖空气，气温通常下降，气压上升。",
       "transfer": false
     },
     {
       "id": "geography.distinguish-english-front-and-ocean-current.pep-selective-one-r330-p95-transfer",
       "topic": "geography.distinguish-english-front-and-ocean-current",
-      "prompt": "海洋图的箭头表示海水沿一定方向大规模流动，天气图的符号标识低压气旋。哪组英文标注顺序正确？",
+      "prompt": "海洋图标ocean current，天气图标front。某站数小时内转北风、降温并出现降水，要检验冷锋经过，应优先对照什么？",
       "type": "choice",
       "options": [
-        "front、natural belt",
-        "ocean current、cyclone",
-        "cyclone、ocean current"
+        "连续天气图上锋线位置和本站温压记录",
+        "单张洋流图上的暖流箭头",
+        "全年平均海温"
       ],
-      "correct": 1,
-      "hint": "把两个图层分别与水体和大气对应。",
-      "feedback": "ocean current 是洋流，cyclone 是气旋。",
+      "correct": 0,
+      "hint": "选取与事件时间尺度匹配的证据。",
+      "feedback": "选取与事件时间尺度匹配的证据。锋线位移和逐时观测能互相核对。",
       "transfer": true
     },
     {
@@ -210537,31 +210535,31 @@
     {
       "id": "geography.freight-zone-glossary.pep-selective-two-r334-p92-basic",
       "topic": "geography.freight-zone-glossary",
-      "prompt": "图例把一片有边界的区域标成Free Trade Zone，中文说明应写什么？",
+      "prompt": "图上Free Trade Zone表示片区，China Railway Express表示中欧班列。要查一座内陆城市与欧洲货站的直接运输联系，先看什么？",
       "type": "choice",
       "options": [
-        "区域层级",
-        "自贸区",
-        "中欧班列"
+        "片区填色面积",
+        "班列停靠站和运行路线",
+        "片区人口总量"
       ],
       "correct": 1,
-      "hint": "先看它标出的是一个区域。",
-      "feedback": "Free Trade Zone是自贸区的英文名称，不能用列车服务名称替换。",
+      "hint": "区分面状区域和运输网络。",
+      "feedback": "区分面状区域和运输网络。班列停靠记录能确认节点间的联系。",
       "transfer": false
     },
     {
       "id": "geography.freight-zone-glossary.pep-selective-two-r334-p92-transfer",
       "topic": "geography.freight-zone-glossary",
-      "prompt": "展板从某内陆城市画出一条通往欧洲的铁路货运线，想用词表中的名称标出沿线开行的中欧班列，选哪项？",
+      "prompt": "中欧班列沿线两口岸试行单证互认，其余环节用时不变，同类货物通关等待从12小时降到5小时。能说明什么？",
       "type": "choice",
       "options": [
-        "spatial scale",
-        "China Railway Express",
-        "Free Trade Zone"
+        "自贸区面积扩大7倍",
+        "所有跨境线路都节省7小时",
+        "试行期间该环节节省7小时"
       ],
-      "correct": 1,
-      "hint": "要标的是货运服务名称。",
-      "feedback": "China Railway Express对应中欧班列，其余两项分别表示自贸区和空间尺度。",
+      "correct": 2,
+      "hint": "把结论限定在同类货物和试行口岸。",
+      "feedback": "把结论限定在同类货物和试行口岸。等待时间减少7小时，不能外推到所有线路。",
       "transfer": true
     },
     {
@@ -213747,31 +213745,31 @@
     {
       "id": "geography.cave-estimate.cmap-wang-seven-lower-r345-p121-basic",
       "topic": "geography.cave-estimate",
-      "prompt": "把一处洞穴的地面近似为长方形，宽100米、进深42米、高33米。估算地面面积是多少平方米？",
+      "prompt": "洞穴平面图比例尺为1∶1000。近似长方形的地面图上长10厘米、宽3厘米，实地面积约多大？",
       "type": "choice",
       "options": [
-        "138600",
-        "3300",
-        "4200"
+        "30平方米",
+        "3000平方米",
+        "300平方米"
       ],
-      "correct": 2,
-      "hint": "地面只需要两个水平方向的长度。",
-      "feedback": "宽乘进深得4200平方米，高度不参与地面面积的计算。",
+      "correct": 1,
+      "hint": "先分别换算两边。",
+      "feedback": "先分别换算两边。图上1厘米对应实地10米，长100米、宽30米。",
       "transfer": false
     },
     {
       "id": "geography.cave-estimate.cmap-wang-seven-lower-r345-p121-transfer",
       "topic": "geography.cave-estimate",
-      "prompt": "另一处洞穴地面完全落在宽60米、深30米的长方形内，边缘有大块缺口。直接用长方形面积会怎样？",
+      "prompt": "比例尺为1∶2000的平面图上，洞穴完全落在长3厘米、宽1.5厘米的矩形内。实际地面面积能否达到2000平方米？",
       "type": "choice",
       "options": [
-        "低估地面面积",
-        "恰好相等",
-        "高估地面面积"
+        "能，外框面积为9000平方米",
+        "不能，外框面积只有90平方米",
+        "不能，外框面积只有1800平方米"
       ],
       "correct": 2,
-      "hint": "长方形还覆盖了哪些地方？",
-      "feedback": "外接长方形把缺口部分也计算在内，因此面积偏大。",
+      "hint": "用外框求上限。",
+      "feedback": "用外框求上限。实地外框长60米、宽30米，洞穴面积不超过1800平方米。",
       "transfer": true
     },
     {
@@ -214077,31 +214075,31 @@
     {
       "id": "geography.bilingual-index.cmap-wang-seven-lower-r345-p132-basic",
       "topic": "geography.bilingual-index",
-      "prompt": "双语图册需要水资源一栏。词表中哪一个词组应放进这一栏？",
+      "prompt": "图册的water resources栏比较两地供水。甲乙年可用水量相等，甲人口是乙的两倍。甲的人均可用水量是乙的多少？",
       "type": "choice",
       "options": [
-        "mineral resources",
-        "land resources",
-        "water resources"
+        "一半",
+        "两倍",
+        "相等"
       ],
-      "correct": 2,
-      "hint": "辨别前面的限定词。",
-      "feedback": "water表示水，整个词组对应水资源。",
+      "correct": 0,
+      "hint": "总量相同要比较人口。",
+      "feedback": "总量相同要比较人口。甲的分母是乙的两倍。",
       "transfer": false
     },
     {
       "id": "geography.bilingual-index.cmap-wang-seven-lower-r345-p132-transfer",
       "topic": "geography.bilingual-index",
-      "prompt": "交通图例已标注公路为highway，另需为铁路配英文。对照附录选哪一项？",
+      "prompt": "图例列出water resources、railway和highway。要判断一处灌区旱季是否缺水，哪组数据最直接？",
       "type": "choice",
       "options": [
-        "railway",
-        "aviation",
-        "grassland"
+        "铁路总长和车站数量",
+        "当地旱季可供水量和灌溉需水量",
+        "公路等级和车道数"
       ],
-      "correct": 0,
-      "hint": "留意陆地交通工具的类别。",
-      "feedback": "railway指铁路，aviation指航空，grassland指草地。",
+      "correct": 1,
+      "hint": "先选水资源资料。",
+      "feedback": "先选水资源资料。供需比较还要匹配地点和季节。",
       "transfer": true
     },
     {
@@ -217786,25 +217784,31 @@
       "id": "geography.pep-seven-upper-gravity-ratio.pep-seven-upper-page-guide-p10-basic",
       "topic": "geography.pep-seven-upper-gravity-ratio",
       "transfer": false,
-      "hint": "把地面读数分成六等份。",
-      "type": "number",
-      "prompt": "月面重力约为地球表面的六分之一。同一台仪器在地球表面所受重力为72牛，到月球表面约为多少牛？",
-      "value": 12,
-      "tolerance": 0,
-      "unit": "",
-      "feedback": "同一仪器在月面所受重力约为地面的六分之一，72除以6得12。"
+      "hint": "明确探测对象和单位。",
+      "type": "choice",
+      "prompt": "探月任务比较同一台仪器在地球和月球表面所受重力。地面重60牛，月面约为地面的六分之一。哪条记录符合预期？",
+      "feedback": "明确探测对象和单位。60除以6为10，牛是力的单位。",
+      "options": [
+        "月面测力计约10牛",
+        "月面测力计约360牛",
+        "月面质量变成10牛"
+      ],
+      "correct": 0
     },
     {
       "id": "geography.pep-seven-upper-gravity-ratio.pep-seven-upper-page-guide-p10-transfer",
       "topic": "geography.pep-seven-upper-gravity-ratio",
       "transfer": true,
-      "hint": "这次已知的是月面的读数。",
-      "type": "number",
-      "prompt": "同一物体在地球表面所受重力约为月面的6倍。一箱样品在月面受到的重力约为8牛。运回地球表面后所受重力约为多少牛？",
-      "value": 48,
-      "tolerance": 0,
-      "unit": "",
-      "feedback": "地面重力约为月面的六倍，8乘6得48。"
+      "hint": "保持样品相同并核对仪器。",
+      "type": "choice",
+      "prompt": "要用探月档案复核同一箱样品在两地所受重力之比，哪组资料最有用？",
+      "feedback": "保持样品相同并核对仪器。比较同一对象的测力值才能检验重力比例。",
+      "options": [
+        "两地不同样品的照片",
+        "同箱样品在月面和地面静止时的校准测力记录",
+        "两次任务的发射日期"
+      ],
+      "correct": 1
     },
     {
       "id": "geography.earth-size-model-ratios-and-measurement-evidence.pep-seven-upper-page-guide-p13-basic",
@@ -221538,29 +221542,32 @@
     {
       "id": "geography.pep-g1-local-source.pep-required-one-r358-p95-basic",
       "topic": "geography.pep-g1-local-source",
-      "prompt": "要判断一批粮食能否代表本地农田条件，先查哪个信息？",
-      "hint": "看它在哪里长成",
-      "feedback": "销售地点不必是农产品的生产地。",
+      "prompt": "调查本地耕地土壤与作物的关系。市场100份蔬菜中72份来自外地，最多有多少份可继续回查本地地块？",
+      "hint": "先按产地筛选。",
+      "feedback": "先按产地筛选。剩余28份还需核实具体田块。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "种植产地",
-        "付款时刻",
-        "销售柜台编号"
+        "72份",
+        "100份",
+        "28份"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "geography.pep-g1-local-source.pep-required-one-r358-p95-transfer",
       "topic": "geography.pep-g1-local-source",
-      "prompt": "市场有100份蔬菜产地记录，其中外地运入72份，其余本地产。只研究本地土壤与蔬菜的关系，最多先筛出几份本地产记录？",
-      "hint": "从总数剔除外地来源",
-      "feedback": "一百减七十二得二十八份。",
+      "prompt": "调查组只取城郊一家商店的本地蔬菜，就判断全县土壤肥力。怎样改进？",
+      "hint": "检查样点能否代表调查范围。",
+      "feedback": "检查样点能否代表调查范围。分区取样并核对产地能减少单店来源偏差。",
       "transfer": true,
-      "type": "number",
-      "value": 28,
-      "tolerance": 1e-06,
-      "unit": "份"
+      "type": "choice",
+      "options": [
+        "按土壤类型和地形选择多处田块，配对土样和作物记录",
+        "增加同一家店的购物次数",
+        "只统计外地蔬菜价格"
+      ],
+      "correct": 0
     },
     {
       "id": "geography.pep-g1-runoff.pep-required-one-r358-p96-basic",
@@ -221736,27 +221743,30 @@
     {
       "id": "geography.pep-g1-rescue-share.pep-required-one-r358-p112-basic",
       "topic": "geography.pep-g1-rescue-share",
-      "prompt": "模拟任务表列国内6次、国际4次。国际任务占全部任务的百分之几？只填百分号前的数。",
-      "hint": "总次数含两类任务",
-      "feedback": "四除以十得到百分之四十。",
+      "prompt": "模拟洪灾救援档案列国内6次、国际4次。要同时报告国际任务占比和救援需求背景，应选哪项？",
+      "hint": "任务共10次。",
+      "feedback": "任务共10次。次数占比不能代替灾损或受影响人口。",
       "transfer": false,
-      "type": "number",
-      "value": 40,
-      "tolerance": 1e-06,
-      "unit": "％"
+      "type": "choice",
+      "options": [
+        "60%，只查任务编号",
+        "40%，据此判定国际灾损占40%",
+        "40%，另查受淹范围与暴露人口"
+      ],
+      "correct": 2
     },
     {
       "id": "geography.pep-g1-rescue-share.pep-required-one-r358-p112-transfer",
       "topic": "geography.pep-g1-rescue-share",
-      "prompt": "甲表以任务为一条，乙表以参与队员为一条。能把乙表国际队员占比直接填进甲表国际任务占比吗？",
-      "hint": "辨认每条记录代表什么",
-      "feedback": "每次任务涉及的人数可能不同。",
+      "prompt": "两地国际救援任务占比同为40%。要判断哪地应优先增加洪水避险点，还应比较什么？",
+      "hint": "核查风险与保障缺口。",
+      "feedback": "核查风险与保障缺口。相同任务占比不代表避险需求相同。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "不能，计数单位不同",
-        "能，同一队员只算一个任务",
-        "能，表格列数相同"
+        "洪水淹没区内人口与现有避险点容量",
+        "两张任务表的字体大小",
+        "只比较国际任务次数"
       ],
       "correct": 0
     },
@@ -221880,62 +221890,62 @@
     {
       "id": "geography.pep-g1-wind-terms.pep-required-one-r358-p123-basic",
       "topic": "geography.pep-g1-wind-terms",
-      "prompt": "观测记录写北风每秒4米，wind direction 栏应填哪项？",
-      "hint": "方向栏只记来向",
-      "feedback": "北风表示风从北面吹来。",
+      "prompt": "海边白天地面受热快，近地面风从东面的海吹向陆地，风速4米每秒。wind direction栏应填什么？",
+      "hint": "风向按来向记录。",
+      "feedback": "风向按来向记录。东面海上吹来的风是东风，数值填入风速栏。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "4米每秒",
-        "4千米",
-        "北"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "geography.pep-g1-wind-terms.pep-required-one-r358-p123-transfer",
-      "topic": "geography.pep-g1-wind-terms",
-      "prompt": "一队把 wind speed 填成东南，另一栏填成每秒3米。如何修正？",
-      "hint": "用量纲核对栏目",
-      "feedback": "带长度和时间单位的数值给出速度。",
-      "transfer": true,
-      "type": "choice",
-      "options": [
-        "速度栏保留东南",
-        "速度栏填每秒3米，方向栏填东南",
-        "两栏都填东南"
+        "西风",
+        "东风",
+        "4米每秒"
       ],
       "correct": 1
     },
     {
+      "id": "geography.pep-g1-wind-terms.pep-required-one-r358-p123-transfer",
+      "topic": "geography.pep-g1-wind-terms",
+      "prompt": "海在东、陆在西。夜间陆面降温较快，记录为西风2米每秒。哪项同时符合热力环流和wind speed栏要求？",
+      "hint": "陆地较冷时近地面气流可由陆向海。",
+      "feedback": "陆地较冷时近地面气流可由陆向海。风速栏记录数值和单位。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "海风，填西",
+        "陆风，填东风",
+        "陆风，填2米每秒"
+      ],
+      "correct": 2
+    },
+    {
       "id": "geography.pep-g1-legend.pep-required-one-r358-p124-basic",
       "topic": "geography.pep-g1-legend",
-      "prompt": "图例把常年河和时令河都画成蓝色，除颜色外还须核对什么？",
-      "hint": "观察蓝线是否连续",
-      "feedback": "不同线型可以区分河流类别。",
+      "prompt": "图例中蓝色虚线为时令河，黑色实线为铁路，圆点为车站。要找靠铁路且可在本站装货的仓库，先叠加哪些图层？",
+      "hint": "线路经过不等于可装货。",
+      "feedback": "线路经过不等于可装货。要核对实际货运节点。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "页码的奇偶",
-        "线条的连续或间断",
-        "地图装订厚度"
+        "时令河和降水量",
+        "仓库位置、铁路和货运站点",
+        "地形和年均温"
       ],
       "correct": 1
     },
     {
       "id": "geography.pep-g1-legend.pep-required-one-r358-p124-transfer",
       "topic": "geography.pep-g1-legend",
-      "prompt": "路线图有一条铁路和多个车站。估算车站数量应怎样读？",
-      "hint": "分清点状和线状对象",
-      "feedback": "铁路长度不能直接给出车站数量。",
+      "prompt": "铁路在甲村旁跨越时令河，最近货站却在12千米外。乙村距铁路较远，到货站公路仅4千米。若只比较公路接驳距离，哪村占优？",
+      "hint": "按道路到站点的距离比较。",
+      "feedback": "按道路到站点的距离比较。铁路和河流相交处未必有车站。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "按图例数车站符号",
-        "把每厘米铁路都算一个站",
-        "数铁路经过的弯道"
+        "甲村",
+        "两村相同",
+        "乙村"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "geography.xiang8-upper-land-and-people.xiang8-upper-page-1-basic",
@@ -226100,34 +226110,32 @@
     {
       "id": "geography.gded8-upper-sail.gded8-upper-page-2-basic",
       "topic": "geography.gded8-upper-sail",
-      "prompt": "航海笔记中“更”表示航程单位，“路”指路线图，若要查途经岛屿该看哪项？",
-      "hint": "定位经过的地点。",
-      "feedback": "航行路线图能显示所经岛屿的先后位置。",
+      "prompt": "航海资料中“更”记航程，“路”记路线。要在上北下南的图上复原一段由甲向正东的航行，除距离外还需什么？",
+      "hint": "复原路线要定位和换算。",
+      "feedback": "复原路线要定位和换算。以甲为起点，按比例尺向右量取图上距离。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "路",
-        "更数总计",
-        "船只数量",
-        "记录年代"
+        "起点位置和比例尺",
+        "船员人数",
+        "船只颜色"
       ],
       "correct": 0
     },
     {
       "id": "geography.gded8-upper-sail.gded8-upper-page-2-transfer",
       "topic": "geography.gded8-upper-sail",
-      "prompt": "一张更路经资料卡只录了总航程，若要重画路线还缺哪项关键信息？",
-      "hint": "相同航程可有不同路线。",
-      "feedback": "总距离不能唯一确定路径，要用各地名串联。",
+      "prompt": "旧航路转绘到比例尺1∶200000的图上，先向东3厘米再向北4厘米。沿航线航行多少千米？",
+      "hint": "沿折线累计而非量直线。",
+      "feedback": "沿折线累计而非量直线。图上7厘米，每厘米对应2千米。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "笔记总字数",
-        "纸张颜色",
-        "封面题字大小",
-        "沿途地名及顺序"
+        "10千米",
+        "14千米",
+        "7千米"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "geography.gded8-upper-asia.gded8-upper-page-3-basic",
@@ -229680,34 +229688,32 @@
     {
       "id": "geography.gded8-upper-caves.gded8-upper-page-122-basic",
       "topic": "geography.gded8-upper-caves",
-      "prompt": "资料标注莫高窟于1987年列入世界遗产名录，1987年指哪件事？",
-      "hint": "核对年份所在句。",
-      "feedback": "入选年份并非开凿年份。",
+      "prompt": "资料记莫高窟位于敦煌，1987年列入世界遗产名录。要研究洞窟位置与地形的联系，最应补哪份材料？",
+      "hint": "区分事件日期与空间证据。",
+      "feedback": "区分事件日期与空间证据。叠看洞窟和崖壁位置才能判断空间联系。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "敦煌建城",
-        "开始开凿",
-        "入选名录",
-        "最后一幅壁画绘成"
+        "标出洞窟分布和崖壁位置的地形图",
+        "仅有列入名录年份的年表",
+        "只有游客总数的表格"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "geography.gded8-upper-caves.gded8-upper-page-122-transfer",
       "topic": "geography.gded8-upper-caves",
-      "prompt": "介绍甘肃西部敦煌的莫高窟，哪份资料能同时说明位置和壁画特色？",
-      "hint": "两项需求分别找证据。",
-      "feedback": "位置图回答在哪里，带说明的照片展示壁画。",
+      "prompt": "有人把莫高窟列入名录的年份当作开凿年代，并据此解释古代交通影响。应如何复核？",
+      "hint": "时间和地点都要匹配。",
+      "feedback": "时间和地点都要匹配。认定日期不等于形成日期，古代交通联系要查同期材料。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "位置图配带说明的壁画照片",
-        "全国气温图",
-        "全年客流统计",
-        "单一入选日期"
+        "只看现在的旅游公路",
+        "用分期开凿资料对照同期交通路线图",
+        "用列入名录的日期推算古道长度"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "geography.gded8-upper-tour.gded8-upper-page-123-basic",
@@ -233640,34 +233646,32 @@
     {
       "id": "geography.gded7-upper-walk.gded7-upper-page-121-basic",
       "topic": "geography.gded7-upper-walk",
-      "prompt": "要让访客在几株树中认出目标树，名牌上最宜增加什么？",
-      "hint": "找能现场核验的内容。",
-      "feedback": "形态特征能与眼前植物对照。",
+      "prompt": "校园植物导赏牌要让访客找到并辨认目标树，实地记录应优先包含什么？",
+      "hint": "按导赏任务选证据。",
+      "feedback": "按导赏任务选证据。位置用于寻找，特征用于辨认。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "校车班次",
-        "打印机编号",
-        "讲解员年龄",
-        "可见的树干和叶片特征"
+        "只写该树种全球分布",
+        "只写调查小组人数",
+        "所在路段、相对地标的位置和可辨特征"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "geography.gded7-upper-walk.gded7-upper-page-121-transfer",
       "topic": "geography.gded7-upper-walk",
-      "prompt": "导赏资料说树高通常10至15米，还没量眼前这株，该怎么说？",
-      "hint": "区分通常范围和测量结果。",
-      "feedback": "物种常见高度不能替代单株实测。",
+      "prompt": "图鉴写某树种通常高10至15米。要在校园地图上标注眼前这棵树的实测高度，应怎样记录？",
+      "hint": "区分类群范围和单株观测。",
+      "feedback": "区分类群范围和单株观测。点位与方法能让他人复测同一棵树。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "写成本株必为10米",
-        "介绍资料范围并注明本株未测",
-        "将两个端点直接相加",
-        "写成本株恰好15米"
+        "标明树号与点位，记录测量方法、日期和实测值",
+        "抄下15米作为实测值",
+        "取范围中点代替测量"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "geography.gded7-upper-timeline.gded7-upper-page-122-basic",
