@@ -410042,6 +410042,1306 @@
       "case_sensitive": true,
       "hint": "把中文释义与句中的动作、描述或解释对应起来。",
       "feedback": "台阶的磨损能说明来访者众多，因此这里用 testimony 表示“见证”。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-absenteeism-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The register shows rising absenteeism on Fridays. Check the bus timetable.” 请从描述实际发现的句子中摘出表示“缺勤现象”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "absenteeism"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The register shows rising absenteeism on Fridays.” 记录发现，absenteeism 表示缺勤现象。“Check the bus timetable.” 提出后续行动。答案为 absenteeism。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-absenteeism-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“Attendance improved after the route changed. Friday ___ fell.” 从 absenteeism / turnover 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "absenteeism"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "出勤改善说明缺勤下降，人员流动需要入离职记录。答案为 absenteeism。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-backlog-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Hire a technician. The repair backlog reached 80 jobs.” 请从描述实际发现的句子中摘出表示“积压任务”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "backlog"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The repair backlog reached 80 jobs.” 记录发现，backlog 表示积压任务。“Hire a technician.” 提出后续行动。答案为 backlog。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-backlog-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“We cleared more old tickets than we received new ones. The ___ shrank.” 从 workload / backlog 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "backlog"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "未处理的旧工单属于存量，本期工作量可能很大。答案为 backlog。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-baseline-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The January baseline was 42 points. Repeat the test in June.” 请从描述实际发现的句子中摘出表示“干预前的基线”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "baseline"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The January baseline was 42 points.” 记录发现，baseline 表示干预前的基线。“Repeat the test in June.” 提出后续行动。答案为 baseline。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-baseline-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“Before changing the lighting, record current usage to establish a ___.” 从 baseline / threshold 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "baseline"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "改造前读数用作比较起点，未设触发条件。答案为 baseline。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-benchmark-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Our score exceeded the industry benchmark. Publish the method.” 请从描述实际发现的句子中摘出表示“比较用的标杆”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "benchmark"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Our score exceeded the industry benchmark.” 记录发现，benchmark 表示比较用的标杆。“Publish the method.” 提出后续行动。答案为 benchmark。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-benchmark-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“Use the national median as an external ___ for comparing schools.” 从 invoice / benchmark 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "benchmark"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "全国中位数提供比较标准，与账单无关。答案为 benchmark。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-threshold-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Check the wiring. Two sensors crossed the alert threshold.” 请从描述实际发现的句子中摘出表示“触发条件的临界值”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "threshold"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Two sensors crossed the alert threshold.” 记录发现，threshold 表示触发条件的临界值。“Check the wiring.” 提出后续行动。答案为 threshold。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-threshold-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Send a warning only above 80 units. Enter 80 as the alert ___.” 从 average / threshold 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "threshold"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "80 决定是否触发提醒，未计算均值。答案为 threshold。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-numerator-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The numerator counts completed surveys. Contact nonrespondents.” 请从描述实际发现的句子中摘出表示“分子”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "numerator"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The numerator counts completed surveys.” 记录发现，numerator 表示分子。“Contact nonrespondents.” 提出后续行动。答案为 numerator。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-numerator-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The return rate is 38/50. Label 38 as the ___.” 从 numerator / denominator 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "numerator"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "横线上的38表示已回收份数。答案为 numerator。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-denominator-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The denominator includes all invited pupils. Verify the class list.” 请从描述实际发现的句子中摘出表示“分母”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "denominator"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The denominator includes all invited pupils.” 记录发现，denominator 表示分母。“Verify the class list.” 提出后续行动。答案为 denominator。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-denominator-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“Of 65 entries, 12 won prizes. In 12/65, put 65 in the field marked ___.” 从 numerator / denominator 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "denominator"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "参赛总数65在分数线下。答案为 denominator。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-axis-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Label time in minutes. The horizontal axis lacks units.” 请从描述实际发现的句子中摘出表示“坐标轴”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "axis"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The horizontal axis lacks units.” 记录发现，axis 表示坐标轴。“Label time in minutes.” 提出后续行动。答案为 axis。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-axis-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The chart key is complete. Add seconds to the vertical ___.” 从 legend / axis 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "axis"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "vertical 指纵轴，图例已完整。答案为 axis。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-scatterplot-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The scatterplot shows two clusters. Check the sample labels.” 请从描述实际发现的句子中摘出表示“散点图”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "scatterplot"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The scatterplot shows two clusters.” 记录发现，scatterplot 表示散点图。“Check the sample labels.” 提出后续行动。答案为 scatterplot。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-scatterplot-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Plot one dot per pupil using height and stride length as coordinates. Prepare a ___.” 从 scatterplot / histogram 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "scatterplot"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "两个数决定一个点的位置，直方图按区间统计频数。答案为 scatterplot。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-moving-average-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The moving average fell in May. Review the daily data.” 请从描述实际发现的句子中摘出表示“移动平均值”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "moving average"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The moving average fell in May.” 记录发现，moving average 表示移动平均值。“Review the daily data.” 提出后续行动。答案为 moving average。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-moving-average-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Each day we average the latest seven readings and drop older ones. Report the seven-day ___.” 从 headcount / moving average 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "moving average"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "七天窗口逐日移动，统计的是读数均值。答案为 moving average。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-variance-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Keep the raw scores. The variance increased after rounding.” 请从描述实际发现的句子中摘出表示“方差”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "variance"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The variance increased after rounding.” 记录发现，variance 表示方差。“Keep the raw scores.” 提出后续行动。答案为 variance。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-variance-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“For the entire population, average the squared deviations from its mean. Label this statistic ___.” 从 variance / range 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "variance"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "离均差平方的总体平均值是总体方差，极差只看两端。答案为 variance。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-margin-of-error-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The stated margin of error is three percentage points. Increase the sample size.” 请从描述实际发现的句子中摘出表示“误差范围”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "margin of error"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The stated margin of error is three percentage points.” 记录发现，margin of error 表示误差范围。“Increase the sample size.” 提出后续行动。答案为 margin of error。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-margin-of-error-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The poll reports 52% plus or minus two percentage points. Record the two points as the ___.” 从 margin of error / response rate 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "margin of error"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "正负两点描述估计的误差幅度，回应率需有受邀人数。答案为 margin of error。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-rounding-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Early rounding changed the total. Retain extra digits.” 请从描述实际发现的句子中摘出表示“四舍五入等取近似值的操作”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "rounding"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Early rounding changed the total.” 记录发现，rounding 表示四舍五入等取近似值的操作。“Retain extra digits.” 提出后续行动。答案为 rounding。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-rounding-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The draft replaces 6.78 with 6.8 to one decimal place. Explain this as ___.” 从 sampling / rounding 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "rounding"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "改变保留位数属于取近似值，抽样改变选取的对象。答案为 rounding。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-discrepancy-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Recount the returns. A discrepancy remains between the two totals.” 请从描述实际发现的句子中摘出表示“不一致之处”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "discrepancy"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“A discrepancy remains between the two totals.” 记录发现，discrepancy 表示不一致之处。“Recount the returns.” 提出后续行动。答案为 discrepancy。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-discrepancy-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The register says 23 but the signed list says 25. Investigate the ___.” 从 discrepancy / allocation 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "discrepancy"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "两个来源对同一数量记载不同。答案为 discrepancy。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-omission-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “One omission left the date field blank. Check all required fields.” 请从描述实际发现的句子中摘出表示“遗漏”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "omission"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“One omission left the date field blank.” 记录发现，omission 表示遗漏。“Check all required fields.” 提出后续行动。答案为 omission。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-omission-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The author supplied a name but the printed credit is missing. Correct the ___.” 从 duplication / omission 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "omission"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "姓名漏印，与重复印刷含义相反。答案为 omission。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-misclassification-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “One misclassification placed a bicycle under cars. Review the vehicle codes.” 请从描述实际发现的句子中摘出表示“分类错误”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "misclassification"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“One misclassification placed a bicycle under cars.” 记录发现，misclassification 表示分类错误。“Review the vehicle codes.” 提出后续行动。答案为 misclassification。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-misclassification-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“All records are present, but a drama club appears under sport. Fix the ___.” 从 omission / misclassification 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "misclassification"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "记录存在且类别错误，排除漏记。答案为 misclassification。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-fluctuation-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Inspect the sensor. A sharp fluctuation interrupted the stable trend.” 请从描述实际发现的句子中摘出表示“波动”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "fluctuation"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“A sharp fluctuation interrupted the stable trend.” 记录发现，fluctuation 表示波动。“Inspect the sensor.” 提出后续行动。答案为 fluctuation。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-fluctuation-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The reading rose from 8 to 20 and returned to 8. Describe this temporary ___.” 从 fluctuation / plateau 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "fluctuation"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "先升后降体现波动，平台期指相对稳定。答案为 fluctuation。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-increment-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The final increment was five units. Specify a smaller step.” 请从描述实际发现的句子中摘出表示“增量”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "increment"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The final increment was five units.” 记录发现，increment 表示增量。“Specify a smaller step.” 提出后续行动。答案为 increment。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-increment-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Each stage adds exactly three minutes. Set the time ___ to three minutes.” 从 total / increment 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "increment"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "每轮增加的量与累计时间不同。答案为 increment。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-cumulative-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The cumulative total includes earlier months. Add a monthly breakdown.” 请从描述实际发现的句子中摘出表示“累计的”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "cumulative"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The cumulative total includes earlier months.” 记录发现，cumulative 表示累计的。“Add a monthly breakdown.” 提出后续行动。答案为 cumulative。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-cumulative-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“Each row adds this week to all preceding weeks. Use the heading ___ total.” 从 weekly / cumulative 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "cumulative"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "合计范围从第一周延续至本周。答案为 cumulative。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-negligible-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Repeat the trial. The time difference was negligible.” 请从描述实际发现的句子中摘出表示“小到可忽略的”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "negligible"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The time difference was negligible.” 记录发现，negligible 表示小到可忽略的。“Repeat the trial.” 提出后续行动。答案为 negligible。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-negligible-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The change is too small to affect the decision. Describe its impact as ___.” 从 negligible / substantial 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "negligible"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "不足以影响判断表示影响极小。答案为 negligible。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-erratic-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The signal was erratic throughout the trial. Test another cable.” 请从描述实际发现的句子中摘出表示“不规律的”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "erratic"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The signal was erratic throughout the trial.” 记录发现，erratic 表示不规律的。“Test another cable.” 提出后续行动。答案为 erratic。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-erratic-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The speed changed wildly with no pattern. Mark it as ___.” 从 steady / erratic 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "erratic"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "无规律剧烈变化与稳定相反。答案为 erratic。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-intermittent-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The connection was intermittent during class. Log each outage.” 请从描述实际发现的句子中摘出表示“时断时续的”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "intermittent"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The connection was intermittent during class.” 记录发现，intermittent 表示时断时续的。“Log each outage.” 提出后续行动。答案为 intermittent。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-intermittent-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The sound repeatedly stopped and resumed. Describe the audio as ___.” 从 intermittent / continuous 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "intermittent"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "多次中断又恢复说明声音不连续。答案为 intermittent。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-latency-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Move the test to Monday. Network latency peaked at noon.” 请从描述实际发现的句子中摘出表示“响应延迟”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "latency"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Network latency peaked at noon.” 记录发现，latency 表示响应延迟。“Move the test to Monday.” 提出后续行动。答案为 latency。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-latency-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“We measured the wait between a click and the first response. Report this delay as ___.” 从 latency / bandwidth 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "latency"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "点击到响应的等待时间衡量延迟，带宽衡量传输能力。答案为 latency。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-bandwidth-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Available bandwidth fell below 10 Mbps. Reschedule large uploads.” 请从描述实际发现的句子中摘出表示“网络带宽”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "bandwidth"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Available bandwidth fell below 10 Mbps.” 记录发现，bandwidth 表示网络带宽。“Reschedule large uploads.” 提出后续行动。答案为 bandwidth。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-bandwidth-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The link can carry at most 50 megabits per second. Record its maximum ___.” 从 latency / bandwidth 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "bandwidth"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "每秒可传输的比特数量表示带宽。答案为 bandwidth。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-throughput-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Scanner throughput doubled last week. Test the second scanner.” 请从描述实际发现的句子中摘出表示“单位时间的处理量”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "throughput"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Scanner throughput doubled last week.” 记录发现，throughput 表示单位时间的处理量。“Test the second scanner.” 提出后续行动。答案为 throughput。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-throughput-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The desk processes 120 forms per hour. Track hourly ___.” 从 throughput / backlog 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "throughput"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "每小时处理量体现处理速率，积压量统计尚未完成的表单。答案为 throughput。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-timestamp-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Check the clock settings. The file timestamp shows 08:15.” 请从描述实际发现的句子中摘出表示“时间戳”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "timestamp"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The file timestamp shows 08:15.” 记录发现，timestamp 表示时间戳。“Check the clock settings.” 提出后续行动。答案为 timestamp。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-timestamp-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The log needs the exact date and time of every change. Add a ___ to each entry.” 从 postcode / timestamp 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "timestamp"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "日期和时刻标记事件发生时间，邮编标识地区。答案为 timestamp。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-timesheet-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “One timesheet lacks a signature. Ask the supervisor to sign.” 请从描述实际发现的句子中摘出表示“工时表”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "timesheet"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“One timesheet lacks a signature.” 记录发现，timesheet 表示工时表。“Ask the supervisor to sign.” 提出后续行动。答案为 timesheet。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-timesheet-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“For payroll, staff must record hours worked each day on a ___.” 从 rota / timesheet 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "timesheet"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "实际工作时数写入工时表，排班表用于计划。答案为 timesheet。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-rota-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The duty rota lists two helpers for Monday. Confirm availability.” 请从描述实际发现的句子中摘出表示“轮值表”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "rota"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The duty rota lists two helpers for Monday.” 记录发现，rota 表示轮值表。“Confirm availability.” 提出后续行动。答案为 rota。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-rota-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Plan who will cover each shift next month. Prepare a duty ___.” 从 rota / receipt 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "rota"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "未来班次需要安排人员轮值。答案为 rota。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-headcount-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Open another room. The headcount reached 75 at noon.” 请从描述实际发现的句子中摘出表示“人数”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "headcount"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The headcount reached 75 at noon.” 记录发现，headcount 表示人数。“Open another room.” 提出后续行动。答案为 headcount。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-headcount-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Count each visitor once regardless of visits. Report the visitor ___.” 从 turnover / headcount 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "headcount"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "按人去重统计人数，未衡量人员更替。答案为 headcount。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-workload-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The workload rose during exams. Share marking duties.” 请从描述实际发现的句子中摘出表示“工作量”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "workload"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The workload rose during exams.” 记录发现，workload 表示工作量。“Share marking duties.” 提出后续行动。答案为 workload。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-workload-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Each tutor now marks twice as many essays in the same hours. Review the marking ___.” 从 vacancy / workload 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "workload"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "每人批阅的文章增多，反映任务量变化。答案为 workload。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-vacancy-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “One vacancy remains in the art department. Advertise the post.” 请从描述实际发现的句子中摘出表示“空缺职位”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "vacancy"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“One vacancy remains in the art department.” 记录发现，vacancy 表示空缺职位。“Advertise the post.” 提出后续行动。答案为 vacancy。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-vacancy-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“A funded post has no holder. Publish a notice of the ___.” 从 vacancy / appointment 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "vacancy"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "岗位无人担任说明存在空缺。答案为 vacancy。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-inventory-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Inspect each lens. The inventory lists twelve cameras.” 请从描述实际发现的句子中摘出表示“物品清单”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "inventory"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The inventory lists twelve cameras.” 记录发现，inventory 表示物品清单。“Inspect each lens.” 提出后续行动。答案为 inventory。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-inventory-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“List all equipment on hand with quantities and serial numbers. Update the equipment ___.” 从 itinerary / inventory 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "inventory"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "设备数量和序列号属于物品清单，行程表记录出行计划。答案为 inventory。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-invoice-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The invoice shows a duplicate fee. Request a correction.” 请从描述实际发现的句子中摘出表示“发票或付款账单”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "invoice"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The invoice shows a duplicate fee.” 记录发现，invoice 表示发票或付款账单。“Request a correction.” 提出后续行动。答案为 invoice。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-invoice-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The supplier sent an itemised bill requesting payment. File this ___ under amounts due.” 从 invoice / receipt 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "invoice"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "要求付款的账单与已付款凭证用途不同。答案为 invoice。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-quotation-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The quotation excludes delivery. Ask for a revised price.” 请从描述实际发现的句子中摘出表示“报价单”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "quotation"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The quotation excludes delivery.” 记录发现，quotation 表示报价单。“Ask for a revised price.” 提出后续行动。答案为 quotation。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-quotation-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Before placing any order, obtain a written price offer from the vendor. Request a ___.” 从 quotation / receipt 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "quotation"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "下单前征询价格，尚无收款凭证。答案为 quotation。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-expenditure-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Review expense claims. Travel expenditure exceeded the budget.” 请从描述实际发现的句子中摘出表示“支出”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "expenditure"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Travel expenditure exceeded the budget.” 记录发现，expenditure 表示支出。“Review expense claims.” 提出后续行动。答案为 expenditure。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-expenditure-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The club spent £320 on printing. Enter the amount under printing ___.” 从 revenue / expenditure 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "expenditure"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "花出去的印刷费属于支出。答案为 expenditure。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-revenue-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Ticket revenue covered half the costs. Review ticket prices.” 请从描述实际发现的句子中摘出表示“收入”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "revenue"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Ticket revenue covered half the costs.” 记录发现，revenue 表示收入。“Review ticket prices.” 提出后续行动。答案为 revenue。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-revenue-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“We received £900 from sales before deducting costs. Record sales ___.” 从 revenue / profit 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "revenue"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "销售所得尚未扣除成本，不能直接当作利润。答案为 revenue。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-deficit-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The annual deficit reached £200. Review the budget.” 请从描述实际发现的句子中摘出表示“赤字”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "deficit"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The annual deficit reached £200.” 记录发现，deficit 表示赤字。“Review the budget.” 提出后续行动。答案为 deficit。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-deficit-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Costs were £850 and income was £700. Report a £150 ___.” 从 surplus / deficit 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "deficit"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "支出比收入多150英镑。答案为 deficit。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-cash-flow-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Review payment dates. Monthly cash flow turned negative.” 请从描述实际发现的句子中摘出表示“现金流”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "cash flow"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Monthly cash flow turned negative.” 记录发现，cash flow 表示现金流。“Review payment dates.” 提出后续行动。答案为 cash flow。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-cash-flow-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Track when money actually enters and leaves the account. Forecast next month’s ___.” 从 headcount / cash flow 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "cash flow"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "核对现金进出时点和金额，与人员数量无关。答案为 cash flow。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-balance-sheet-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The balance sheet lists a new asset. Check the purchase date.” 请从描述实际发现的句子中摘出表示“资产负债表”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "balance sheet"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The balance sheet lists a new asset.” 记录发现，balance sheet 表示资产负债表。“Check the purchase date.” 提出后续行动。答案为 balance sheet。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-balance-sheet-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Show assets, liabilities and equity at year end in a ___.” 从 balance sheet / timesheet 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "balance sheet"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "年末时点的资产、负债与权益列入资产负债表。答案为 balance sheet。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-asset-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The van is listed as an asset. Update the vehicle record.” 请从描述实际发现的句子中摘出表示“资产”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "asset"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The van is listed as an asset.” 记录发现，asset 表示资产。“Update the vehicle record.” 提出后续行动。答案为 asset。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-asset-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The school owns the projector and uses it for teaching. Classify it as an ___.” 从 expense / asset 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "asset"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "题目要求归类学校持有并使用的设备本身。答案为 asset。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-liability-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Confirm the repayment date. The outstanding loan is a liability.” 请从描述实际发现的句子中摘出表示“负债”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "liability"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The outstanding loan is a liability.” 记录发现，liability 表示负债。“Confirm the repayment date.” 提出后续行动。答案为 liability。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-liability-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The club owes its supplier £400. Record the amount owed as a ___.” 从 subsidy / liability 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "liability"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "尚需向供应方支付的款项属于负债。答案为 liability。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-surcharge-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “A weekend surcharge raised the price. Check weekday rates.” 请从描述实际发现的句子中摘出表示“附加费”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "surcharge"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“A weekend surcharge raised the price.” 记录发现，surcharge 表示附加费。“Check weekday rates.” 提出后续行动。答案为 surcharge。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-surcharge-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The base fee is £30 plus an extra £5 for urgent service. Label the £5 a ___.” 从 surcharge / rebate 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "surcharge"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "额外收取的费用使应付金额增加。答案为 surcharge。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-rebate-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The energy rebate reduced the final cost. Retain the payment record.” 请从描述实际发现的句子中摘出表示“返还款”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "rebate"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The energy rebate reduced the final cost.” 记录发现，rebate 表示返还款。“Retain the payment record.” 提出后续行动。答案为 rebate。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-rebate-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Customers pay full price and later get £10 back under a promotion. Record a £10 ___.” 从 surcharge / rebate 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "rebate"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "活动结束后返还部分价款，实际花费减少。答案为 rebate。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-reimbursement-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Simplify the claim form. Travel reimbursement took six days.” 请从描述实际发现的句子中摘出表示“费用报销”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "reimbursement"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Travel reimbursement took six days.” 记录发现，reimbursement 表示费用报销。“Simplify the claim form.” 提出后续行动。答案为 reimbursement。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-reimbursement-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“A tutor paid for approved supplies personally. Ask the school for ___ of those expenses.” 从 reimbursement / depreciation 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "reimbursement"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "个人先垫付后按实际费用报销。答案为 reimbursement。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-depreciation-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Annual depreciation lowered the recorded value of the van. Check its useful life.” 请从描述实际发现的句子中摘出表示“折旧”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "depreciation"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“Annual depreciation lowered the recorded value of the van.” 记录发现，depreciation 表示折旧。“Check its useful life.” 提出后续行动。答案为 depreciation。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-depreciation-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Allocate the cost of a machine over its useful life. Enter the annual charge as ___.” 从 depreciation / revenue 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "depreciation"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "固定资产成本在使用年限内分摊形成折旧。答案为 depreciation。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-subsidy-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “A local subsidy kept fares low. Review eligibility.” 请从描述实际发现的句子中摘出表示“补贴”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "subsidy"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“A local subsidy kept fares low.” 记录发现，subsidy 表示补贴。“Review eligibility.” 提出后续行动。答案为 subsidy。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-subsidy-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The council pays part of each pupil’s fare to reduce travel costs. Record this support as a ___.” 从 fine / subsidy 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "subsidy"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "公共资金分担票价属于补贴。答案为 subsidy。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-break-even-point-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Review fixed costs. The break-even point was 80 tickets.” 请从描述实际发现的句子中摘出表示“盈亏平衡点”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "break-even point"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The break-even point was 80 tickets.” 记录发现，break-even point 表示盈亏平衡点。“Review fixed costs.” 提出后续行动。答案为 break-even point。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-break-even-point-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“At 120 sales, total revenue exactly equals total costs. Mark 120 as the ___.” 从 break-even point / profit margin 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "break-even point"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "收入与成本相等时净收益为零。答案为 break-even point。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-overdraft-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The account showed an overdraft of £40. Check pending transfers.” 请从描述实际发现的句子中摘出表示“账户透支”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "overdraft"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The account showed an overdraft of £40.” 记录发现，overdraft 表示账户透支。“Check pending transfers.” 提出后续行动。答案为 overdraft。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-overdraft-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The bank allowed spending beyond the current account balance. Record the borrowed amount as an ___.” 从 instalment / overdraft 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "overdraft"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "账户支出超出余额形成透支，分期付款描述还款安排。答案为 overdraft。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-warranty-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The warranty covers parts for two years. Save the receipt.” 请从描述实际发现的句子中摘出表示“保修承诺”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "warranty"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The warranty covers parts for two years.” 记录发现，warranty 表示保修承诺。“Save the receipt.” 提出后续行动。答案为 warranty。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-warranty-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The maker promises free repairs for faults during the first year. Check the product ___.” 从 invoice / warranty 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "warranty"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "维修承诺的范围写在保修条款中。答案为 warranty。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-waiver-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Publish the criteria. A fee waiver covered five applicants.” 请从描述实际发现的句子中摘出表示“费用豁免”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "waiver"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“A fee waiver covered five applicants.” 记录发现，waiver 表示费用豁免。“Publish the criteria.” 提出后续行动。答案为 waiver。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r486-waiver-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“Approved applicants need not pay the fee at all. Confirm each fee ___ before registration.” 从 waiver / rebate 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "waiver"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "免交费用与先付款再返还不同。答案为 waiver。"
     }
   ]
 }
