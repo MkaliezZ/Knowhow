@@ -106413,6 +106413,12 @@
       "unlocks": "biology.biotech-product-concentration-total-output-and-scale-reporting",
       "strength": "helpful",
       "reason": "先用累计记录的差除以经过时间，再核对两批食品出库记录中的总量和平均每小时完成量。"
+    },
+    {
+      "prerequisite": "chinese.preserve-time-bounds-and-record-coverage-in-exposition",
+      "unlocks": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
+      "strength": "helpful",
+      "reason": "先在说明文中圈出时间与地点限制，再核对新闻标题有没有把一个观察点的鸟类记录扩大成全市记录。"
     }
   ],
   "questions": [
@@ -138008,17 +138014,17 @@
     {
       "id": "biology.biotech-count-symbol-groups-and-missing-observations.q4",
       "topic": "biology.biotech-count-symbol-groups-and-missing-observations",
-      "prompt": "四张独立卡用同一规则点数，高低有差别。汇报怎么办？",
+      "prompt": "四张独立观察卡按同一规则分别记得 8、9、11、16 个符号。小组想让同学既能复算平均数，又能看出各卡差异。哪种报告满足要求？",
       "hint": "差别也可能是真实的观测结果。",
-      "feedback": "多份独立观测描述变化情况，不能选取符合预期的部分。",
+      "feedback": "44 ÷ 4 = 11。只有原始记录能让读者同时复算均值和查看每张卡的计数。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只留最接近猜测的一张",
-        "保留分布与各卡数据，说明样本差异",
-        "把四卡改写成一个相同个数"
+        "列出四个原始数，并注明平均每卡 11 个",
+        "只写四卡共 44 个、平均每卡 11 个",
+        "只列最少 8 个、最多 16 个和卡片数"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "biology.biotech-selective-observation-and-missed-members.q1",
@@ -138650,14 +138656,14 @@
     {
       "id": "biology.biotech-plant-tissue-development-state-evidence.q2",
       "topic": "biology.biotech-plant-tissue-development-state-evidence",
-      "prompt": "有细胞团变大但没有芽或根的资料。能证实已有完整植株吗？",
+      "prompt": "两张同一比例尺的照片显示同一植物细胞团的轮廓变大，照片中看不出根或芽。只根据照片能报告什么？",
       "hint": "区分长大与形成不同结构。",
-      "feedback": "增长本身不确认完整的发育组织。",
+      "feedback": "轮廓变大是直接观察。没有细胞计数或器官证据，不能进一步断言细胞数的变化比例或植株已经形成。",
       "type": "choice",
       "options": [
-        "只能记录观察到的增殖或变大，完整植株需独立证据",
-        "能，体积增加就等于完整个体",
-        "能，细胞越多就必定完成分化"
+        "细胞团可见范围增大，不能确认已形成完整植株",
+        "细胞数一定按轮廓面积的比例增加",
+        "已形成了根和芽，只是照片中无法分辨"
       ],
       "correct": 0
     },
@@ -138708,14 +138714,14 @@
     {
       "id": "biology.biotech-plant-regeneration-complete-plant-and-continuity.q2",
       "topic": "biology.biotech-plant-regeneration-complete-plant-and-continuity",
-      "prompt": "来自多块起始组织的图片混在一起。想证明某个编号的材料完全再生，应补什么？",
+      "prompt": "展册按日期排了三张植物发育照片，编号依次是甲、乙、甲。有人据此把三张都写成甲的连续发育记录。核对时应怎样处理？",
       "hint": "追踪材料身份。",
-      "feedback": "要把结果和提出潜能的同一个对象联系起来。",
+      "feedback": "时间顺序说明拍摄先后，编号才把照片与具体材料关联起来。",
       "type": "choice",
       "options": [
-        "能贯通该编号来源与后续各阶段的资料",
-        "只把所有图片调成相同亮度",
-        "给最成熟的照片贴该编号即可"
+        "按编号核查中间照片的来源，不能用乙的照片直接填补甲的空档",
+        "日期顺序无误就能说明三张都是甲",
+        "只要甲乙来自同一物种，就可以合并成同一个体的经历"
       ],
       "correct": 0
     },
@@ -138743,11 +138749,11 @@
       "transfer": true,
       "type": "choice",
       "options": [
-        "报告已形成的结构并限定持续性结论",
         "删去后期记录，改成可持续无限生长",
+        "报告已形成的结构并限定持续性结论",
         "把未见的结构同样写为已确认"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "biology.biotech-plant-vegetative-propagation-uniformity-and-provenance.q1",
@@ -138771,11 +138777,11 @@
       "feedback": "表型差异本身不能唯一确定遗传变化。",
       "type": "choice",
       "options": [
-        "环境可能影响表现，需可比条件或遗传检测来区分",
         "差异必是一次受精重组",
-        "只要来自同源材料就不能报告差异"
+        "只要来自同源材料就不能报告差异",
+        "环境可能影响表现，需可比条件或遗传检测来区分"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "biology.biotech-plant-vegetative-propagation-uniformity-and-provenance.q3",
@@ -138801,11 +138807,11 @@
       "transfer": true,
       "type": "choice",
       "options": [
-        "记录各批来源并做可代表不同批次的比较",
         "换同样包装颜色即可证明相同",
+        "记录各批来源并做可代表不同批次的比较",
         "把一袋的结果当所有来源的保证"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "biology.biotech-crop-clean-stock-disease-index-and-retesting.q1",
@@ -138838,17 +138844,17 @@
     {
       "id": "biology.biotech-crop-clean-stock-disease-index-and-retesting.q3",
       "topic": "biology.biotech-crop-clean-stock-disease-index-and-retesting",
-      "prompt": "甲苗外形整齐但来源不清，乙有可追溯记录及相关检查。谁的健康证据可以更直接复核？",
+      "prompt": "甲批苗木附有整齐的全景照片，乙批附有批次号、检查日期和对应检查结果。仅比较资料的可追溯性，哪项成立？",
       "hint": "考虑资料能否对应一批实际样品。",
-      "feedback": "来源和检测合用比外观更容易复核。",
+      "feedback": "批次号将检查结果和对象联系起来。能够追溯一批的记录，不能据此替其他批次作结论。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "乙",
-        "甲的外观可替代检测",
-        "二者都可省略记录"
+        "甲批照片更能说明每株苗木的检查结果",
+        "乙批的记录也可以直接代表同一苗圃其他批次",
+        "乙批资料更便于核对检查结果属于哪批苗木"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "biology.biotech-crop-clean-stock-disease-index-and-retesting.q4",
@@ -138859,11 +138865,11 @@
       "transfer": true,
       "type": "choice",
       "options": [
-        "只报告较好的一次",
         "保留初次和复测，核对具体对象和条件",
+        "只报告较好的一次",
         "默默改成所有批次永远合格"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "biology.biotech-plant-fusion-origin-markers-versus-pollen-inheritance.q1",
@@ -138902,11 +138908,11 @@
       "transfer": true,
       "type": "choice",
       "options": [
-        "完整结构和发育连续性证据",
         "知道原先两来源名字即可",
-        "将单细胞放大到和植株图片同尺寸"
+        "将单细胞放大到和植株图片同尺寸",
+        "完整结构和发育连续性证据"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "biology.biotech-plant-fusion-origin-markers-versus-pollen-inheritance.q4",
@@ -138946,25 +138952,25 @@
       "type": "choice",
       "options": [
         "能，颜色相同永远意味着分子完全相同",
-        "能，移动位置相同能测出全部功能",
-        "仍需参比或其他有区分力的证据"
+        "仍需参比或其他有区分力的证据",
+        "能，移动位置相同能测出全部功能"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "biology.biotech-plant-derived-products-tissue-versus-compound-identity.q3",
       "topic": "biology.biotech-plant-derived-products-tissue-versus-compound-identity",
-      "prompt": "甲每克干重目标成分2份，共20克。乙每克1份，共50克。哪组目标总量更高？",
+      "prompt": "展板列出两份植物干样。甲每克含目标成分 2 毫克，样品共 20 克。乙每克含 1 毫克，样品共 50 克。哪项比较正确？",
       "hint": "每克含量乘总干重。",
-      "feedback": "甲为40份，乙50份。",
+      "feedback": "甲的总量为 2 × 20 = 40 毫克，乙为 1 × 50 = 50 毫克。每克含量与整份样品里的含量不同。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "乙，合计50份",
-        "甲，因为每克读数更高",
-        "总量都为20份"
+        "甲的总量是乙的两倍，因为每克含量是两倍",
+        "乙的总量为 50 毫克，比甲多 30 毫克",
+        "乙的总量为 50 毫克，比甲多 10 毫克"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "biology.biotech-plant-derived-products-tissue-versus-compound-identity.q4",
@@ -139033,11 +139039,11 @@
       "transfer": true,
       "type": "choice",
       "options": [
-        "不同来源的细胞按各自能力与可比条件做独立验证",
         "只复用原图标注另一种名称",
-        "将所有细胞类型视作同一组织"
+        "将所有细胞类型视作同一组织",
+        "不同来源的细胞按各自能力与可比条件做独立验证"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "biology.biotech-animal-cell-count-viability-and-function-readouts.q1",
@@ -139396,16 +139402,16 @@
     {
       "id": "biology.biotech-nuclear-transfer-genetic-contribution-and-phenotype.q2",
       "topic": "biology.biotech-nuclear-transfer-genetic-contribution-and-phenotype",
-      "prompt": "两个克隆来源的个体发育条件不同，体重不同。与资料相容的是？",
+      "prompt": "档案显示两只动物的细胞核来源相同，成长环境不同，成年时体重也不同。以下哪项解释保留了记录中的不确定性？",
       "hint": "区别遗传来源与表现。",
-      "feedback": "相同的主要核遗传信息并不保证完全相同表型。",
+      "feedback": "记录显示来源相同和体重不同可以并存，但没有分离体重差异的全部影响因素。",
       "type": "choice",
       "options": [
-        "环境与调控状态可影响表现",
-        "体重不等就证明所有核源记录无效",
-        "共享核来源一定排除任何差异"
+        "体重差异可以确定完全由成长环境造成",
+        "相同的核遗传来源不保证体重相同，环境可能参与造成差异",
+        "体重不同足以推翻档案中的核来源记录"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "biology.biotech-nuclear-transfer-genetic-contribution-and-phenotype.q3",
@@ -139475,10 +139481,10 @@
       "type": "choice",
       "options": [
         "只摄取一个任意时间的边框截图",
-        "更长时序的标志与功能配对追踪",
-        "直接按样本编号决定原态"
+        "直接按样本编号决定原态",
+        "更长时序的标志与功能配对追踪"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "biology.biotech-stem-cell-self-renewal-and-differentiation-evidence.q4",
@@ -141297,40 +141303,40 @@
       "type": "choice",
       "options": [
         "不断转发未证实截图并加上结论",
-        "把新闻里所有人都当作已确诊",
-        "核对当地权威公共卫生信息并区分核实与猜测"
-      ],
-      "correct": 2
-    },
-    {
-      "id": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.q3",
-      "topic": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles",
-      "prompt": "一次审核通过，之后出现新的风险线索。为什么仍需要复查？",
-      "hint": "审核有条件和时间范围。",
-      "feedback": "持续评价有助于用新资料及时调整安全判断。",
-      "transfer": true,
-      "type": "choice",
-      "options": [
-        "审核后所有外部条件永远不会变化",
-        "新证据可改变原有适用与风险判断",
-        "发现冲突就删除证据以保原记录"
+        "核对当地权威公共卫生信息并区分核实与猜测",
+        "把新闻里所有人都当作已确诊"
       ],
       "correct": 1
     },
     {
-      "id": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.q4",
+      "id": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.q3",
       "topic": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles",
-      "prompt": "机构的两个部门一个负责读数据，一个发布社会提示。为何要划分职责？",
-      "hint": "要让判断和责任能够追溯。",
-      "feedback": "清晰分工支持可靠核实、报告和响应。",
+      "prompt": "一份评估只覆盖春季的三个观察点。夏季新增两处记录，与初报结论不一致。为何有必要重新核对？",
+      "hint": "审核有条件和时间范围。",
+      "feedback": "两份记录可能分别适用于不同的地点或季节。先核对范围，再判断是否有真正的冲突。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "一个部门发过文就等同于所有证据准确",
-        "公布消息无需核对来源",
-        "专业审核和清晰沟通都重要，作用和责任需明示"
+        "季节和覆盖地点都变了，应先比较两批记录的适用范围",
+        "后一次时间更晚，所以可以直接否定三个地点的春季记录",
+        "初报已经通过审核，夏季记录可以沿用原结论"
       ],
-      "correct": 2
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles.q4",
+      "topic": "biology.biotech-risk-governance-distinguish-oversight-and-emergency-roles",
+      "prompt": "调查组核对了原始数据，宣传组把“两个样点”改成“全区”。发布前应如何划分责任？",
+      "hint": "要让判断和责任能够追溯。",
+      "feedback": "数据核验和面向公众的转述各有责任。改动适用范围，即使数字没变也可能改变结论。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只要数字未改动，宣传组就能把样点换成全区",
+        "调查组确认数据覆盖范围，宣传组据此修正文案并标清来源",
+        "发布部门署名后，原始数据的覆盖范围就不再需要核对"
+      ],
+      "correct": 1
     },
     {
       "id": "biology.biotech-fermented-products-live-content-versus-origin.q1",
@@ -141465,46 +141471,46 @@
     {
       "id": "biology.biotech-responsible-science-communication-audience-and-uncertainty.q2",
       "topic": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
-      "prompt": "为说明一个公共事件，能只公布汇总资料时有没有必要附个人住址？",
+      "prompt": "学校要公布各年级自愿参加生态观察的人数。哪份公示既能让人核对统计范围，又避免披露与目的无关的个人信息？",
       "hint": "分清公众需要知道的事实和无关身份。",
-      "feedback": "透明可以通过可核验的汇总与来源实现。",
+      "feedback": "年级、日期和去重规则帮助读者理解结果。按年级汇总无需公开学生住址。",
       "type": "choice",
       "options": [
-        "必要性不足时应避免披露可识别信息",
-        "附住址才能表示对事实透明",
-        "任何公共教育都无限公开个人资料"
+        "列每位学生的家庭住址和年级，省略统计日期",
+        "只给全校总数，不说明年级和统计时间",
+        "列年级人数、统计日期、去重规则和负责统计的部门"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "biology.biotech-responsible-science-communication-audience-and-uncertainty.q3",
       "topic": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
-      "prompt": "某张图被裁掉统计时窗，却作新闻标题的依据。较好的下一步是什么？",
+      "prompt": "新闻截图只保留“观察到 36 种鸟”，裁掉了时间和地点。编辑想写“本周全市发现 36 种鸟”。发布前最应核对什么？",
       "hint": "判断原读数适用于哪一段。",
-      "feedback": "脱离上下文可让有限观测被错误泛化。",
+      "feedback": "转载时间不一定是观察时间。一个观察点的记录也不能自动代表全市。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "查完整报告的时间、范围和原始说明",
-        "只比较截图清晰度",
-        "把剪掉内容用想象补成最大范围"
+        "原报告的观察日期、覆盖地点和物种统计口径",
+        "转载日期是否在本周，发布者是否住在本市",
+        "图片中是否有本市常见的鸟，标题字数是否合适"
       ],
       "correct": 0
     },
     {
       "id": "biology.biotech-responsible-science-communication-audience-and-uncertainty.q4",
       "topic": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
-      "prompt": "新的权威复核更改了上一版结论。公告如何处理？",
+      "prompt": "公园初报称共记录 36 种鸟，复核发现两条名称指同一物种，修订为 35 种。公告怎样写能让读者核对变化？",
       "hint": "更新应留下可理解的依据。",
-      "feedback": "随证据变化说明修订有助于公众理解区别。",
+      "feedback": "这次更正只涉及本次调查的重复计数。保留修订说明可以解释两版数字为什么不同。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "注明更新内容、依据和适用范围",
-        "静默删除原文引用，继续传播旧结论",
-        "因为曾有变化就认为所有证据不可信"
+        "把历史上所有年份的记录各减一种",
+        "只把数字替换成 35，仍以初报作为唯一出处",
+        "列出原值与新值，注明同物异名的修订依据、日期和对应调查范围"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "biology.organism-dichotomous-key-trace.z-s4-life01-01",
