@@ -117,7 +117,42 @@ def check_new_endpoints(topics, edges, additions):
                 stack.extend(successors[item])
 
 
-GRAPH_BATCHES = {R384_TREE: 385, "acae1a45d282cc4aa200354b5ed49a1f25abe51b": 387}
+def reachable(start, adjacency, skip=None):
+    seen, stack = {start}, [start]
+    while stack:
+        current = stack.pop()
+        for nxt in adjacency.get(current, ()):
+            if nxt not in seen and (current, nxt) != skip:
+                seen.add(nxt)
+                stack.append(nxt)
+    return seen
+
+
+def check_old_shortcuts(edges, additions):
+    """Reject a new detour around an old edge that previously had no detour."""
+    before, after, reverse = defaultdict(set), defaultdict(set), defaultdict(set)
+    for a, b in edges:
+        after[a].add(b)
+        reverse[b].add(a)
+        if (a, b) not in additions:
+            before[a].add(b)
+    candidates = set()
+    for start, end in additions:
+        # A new detour must pass through at least one added edge.
+        # Use the final graph on both sides to catch combinations of additions.
+        downstream = reachable(end, after)
+        for u in reachable(start, reverse):
+            for v in before.get(u, set()) & downstream:
+                candidates.add((u, v))
+    for u, v in sorted(candidates):
+        if v not in reachable(u, before, (u, v)):
+            require(v not in reachable(u, after, (u, v)),
+                    f"New detour around old edge {u} -> {v}")
+
+
+GRAPH_BATCHES = {R384_TREE: 385, "acae1a45d282cc4aa200354b5ed49a1f25abe51b": 387,
+                 "3d810f3c77fb3c8bdfe0f32a7586fd81719811ab": 389}
+EXPECTED_CARDS = {385: 100, 387: 100, 389: 130}
 
 
 def default_base(head):
@@ -186,7 +221,10 @@ def check(base, head):
     require(after["missing"] <= before["missing"], "New core path gaps")
     if current:
         check_new_endpoints(topics, edges, additions)
-        require(counts.get(str(current)) == 100, f"Expected 100 exercises in R{current}")
+        if current >= 389:
+            check_old_shortcuts(edges, additions)
+        expected = EXPECTED_CARDS[current]
+        require(counts.get(str(current)) == expected, f"Expected {expected} exercises in R{current}")
         require(after["direct_core"] == before["direct_core"] + 2 * len(additions),
                 "Each exercise must connect two previously indirect core topics")
     else:

@@ -193000,6 +193000,24 @@
       "unlocks": "english.process-note-verify-conditional-branch-and-responsible-role",
       "reason": "把岗位、责任与交接结果逐项对应，能检查英语流程图里的条件是否已满足、下一个接手者是谁。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.identify-who-commits-and-who-is-asked-in-an-english-infinitive",
+      "unlocks": "geography.weigh-shared-observations-separately-from-announced-environmental-cooperation",
+      "strength": "helpful",
+      "reason": "英文会议报道中识别承诺人及被请求人，可以进一步核查哪些地区真正共享了观测资料。"
+    },
+    {
+      "prerequisite": "english.field-journal",
+      "unlocks": "geography.gnss-field-waypoint-format-quality-repeat-and-import",
+      "strength": "helpful",
+      "reason": "英语自然日志中统一地点、时间和观察项目，能帮助识别重复观测并区分记录精度与样点数量。"
+    },
+    {
+      "prerequisite": "english.pep-diverse-cultures-keep-planned-visits-separate-from-completed-diary-stops",
+      "unlocks": "geography.check-which-sections-of-a-school-environment-plan-still-need-results",
+      "strength": "helpful",
+      "reason": "英文游记中把已经到访与计划前往分开，迁移到区域项目表时就能区分规划数和完成数。"
     }
   ],
   "questions": [

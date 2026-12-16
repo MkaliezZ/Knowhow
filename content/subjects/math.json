@@ -325713,6 +325713,246 @@
       "unlocks": "physics.convert-signed-optical-power-and-focal-length-in-metres",
       "strength": "helpful",
       "reason": "检查带号倒数的乘积与符号，可在统一长度单位后核对焦距和焦度的配对。"
+    },
+    {
+      "prerequisite": "math.calculator-clear-check-estimate-input",
+      "unlocks": "history.agricultural-tax-abolition-and-service-financing-transition",
+      "strength": "helpful",
+      "reason": "先估量级再复核计算器输入，能发现预算材料中把不同单位直接相加造成的错误。"
+    },
+    {
+      "prerequisite": "math.compare-two-affine-plans-over-usage-ranges",
+      "unlocks": "history.shanghai-early-department-stores-fixed-pricing-and-retail-organization",
+      "strength": "helpful",
+      "reason": "分清固定收费和随件数变化的部分，才能比较不同购买量下的支出并判断价签所能证明的范围。"
+    },
+    {
+      "prerequisite": "math.choose-histogram-for-numeric-intervals-not-category-bars",
+      "unlocks": "history.eight-lower-keep-free-trade-agreements-and-designated-pilot-zones-in-separate-counts",
+      "strength": "helpful",
+      "reason": "按类别计数的图和连续分段统计的图回答的问题不同，可以借此区分单位和统计对象。"
+    },
+    {
+      "prerequisite": "math.daylight-compare-date-trend-versus-duration-frequency-distribution",
+      "unlocks": "history.western-recovery-benchmark",
+      "strength": "helpful",
+      "reason": "时间折线能显示指标何时回到基准，分组频数只能说明有几次落入某区间。"
+    },
+    {
+      "prerequisite": "math.cancel-shared-factors-after-factoring-numerator-and-denominator",
+      "unlocks": "biology.ecology-sex-ratio-and-effective-breeding-context",
+      "strength": "helpful",
+      "reason": "化简比值前先写清分子分母各包括哪些对象，能防止误用全龄数量代替繁殖年龄范围内的数量。"
+    },
+    {
+      "prerequisite": "math.add-and-subtract-same-denominator-rational-expressions-with-grouping",
+      "unlocks": "biology.attribute-trophic-input-to-local-or-external-sources",
+      "strength": "helpful",
+      "reason": "把同一总量下的各项分子先分组再相加，能在一张收支表里分清当地形成的有机物和从岸上流入的有机物。"
+    },
+    {
+      "prerequisite": "math.compare-rational-expressions-by-sign-of-a-common-denominator",
+      "unlocks": "biology.ecology-density-dependent-effect-and-environmental-driver",
+      "strength": "helpful",
+      "reason": "通分比较相对增量，能避免把原有数量较大的种群净增个体较多误读为增长比例较高。"
+    },
+    {
+      "prerequisite": "math.multiply-rational-expressions-by-factoring-before-cross-cancellation",
+      "unlocks": "biology.ecology-energy-accounting-unconsumed-and-detrital-pathway",
+      "strength": "helpful",
+      "reason": "把整批中的比例和其中一部分的比例相乘，才能区分已被取食的能量与真正被下一营养级同化的能量。"
+    },
+    {
+      "prerequisite": "math.recover-each-stage-of-a-piecewise-affine-graph",
+      "unlocks": "biology.ecology-negative-feedback-population-resource-dependence",
+      "strength": "helpful",
+      "reason": "按转折点分别计算折线每段的变化量，能从草量与食草动物的先后变化中识别抑制偏差的反馈。"
+    },
+    {
+      "prerequisite": "math.optimize-an-affine-objective-on-the-integer-feasible-range",
+      "unlocks": "biology.ecology-engineering-coordination-carrying-capacity-and-site-fit",
+      "strength": "helpful",
+      "reason": "用整数可行范围同时检查多个上限，能发现只满足草地面积要求的生态项目可能超过当地供水能力。"
+    },
+    {
+      "prerequisite": "math.read-a-median-position-from-a-cumulative-frequency-table",
+      "unlocks": "biology.desert-animals-water-budget-behavior-and-excretion",
+      "strength": "helpful",
+      "reason": "按累计频数找中间位置，能描述一组荒漠动物通常在何时活动，并分清时间证据与失水证据。"
+    },
+    {
+      "prerequisite": "math.combine-mean-and-variance-for-a-stated-two-part-decision",
+      "unlocks": "biology.relate-animal-movement-to-available-habitat-structure",
+      "strength": "helpful",
+      "reason": "先比较平均次数再比较波动，可以把动物活动是否稳定与总体出现频度分开，并结合可用空间解释差别。"
+    },
+    {
+      "prerequisite": "math.separate-a-fixed-reference-threshold-from-a-sample-quantile",
+      "unlocks": "biology.compare-foraging-sites-in-single-and-shared-bird-ranges",
+      "strength": "helpful",
+      "reason": "用相同高度界线分组，能避免把不同地点各自最高的一半记录误当成同一段觅食空间。"
+    },
+    {
+      "prerequisite": "math.write-distinct-set-elements-without-using-order-or-multiplicity",
+      "unlocks": "biology.ecology-conservation-genetic-representation-and-release-outcomes",
+      "strength": "helpful",
+      "reason": "把相同元素合并后再比较集合，能发现保存对象数量相同也可能只代表部分遗传来源。"
+    },
+    {
+      "prerequisite": "math.separate-directional-set-difference-from-symmetric-conditions",
+      "unlocks": "biology.audit-what-a-food-only-model-leaves-untracked",
+      "strength": "helpful",
+      "reason": "用完整记录减去图上已经画出的对象，能辨认食物关系图省略的去向，并避免把未画出误当成不存在。"
+    },
+    {
+      "prerequisite": "math.audit-piecewise-domain-coverage-and-overlap-rules-before-evaluating",
+      "unlocks": "biology.ecology-niche-resources-time-space-and-conditions",
+      "strength": "helpful",
+      "reason": "检查分段界线是否遗漏或重叠，可以避免把边界时刻的一次觅食算进两个时段，进而误判物种的资源使用。"
+    },
+    {
+      "prerequisite": "math.stat-explain-how-a-long-tail-can-pull-the-mean-away-from-the-median",
+      "unlocks": "biology.match-an-ecology-caption-to-the-actual-comparison-shown-in-a-chart",
+      "strength": "helpful",
+      "reason": "比较均值和中位数受极端值影响的程度，可以让生态简报把平均记录数与多数地点的实际情况分开。"
+    },
+    {
+      "prerequisite": "math.prob-translate-measured-records-to-event-labels-without-losing-the-required-detail",
+      "unlocks": "biology.ecology-information-function-effect-target-and-context",
+      "strength": "helpful",
+      "reason": "选择保留判断目标所需的记录字段，可以避免把听起来相同的信号一律归入同一种生态作用。"
+    },
+    {
+      "prerequisite": "math.prob-derive-two-event-union-probability-by-subtracting-the-double-counted-overlap",
+      "unlocks": "biology.ecology-biodiversity-service-categories-and-indicator-choice",
+      "strength": "helpful",
+      "reason": "用并集计算扣除重复计数，能保留同一地点具有多种保护价值这一事实。"
+    },
+    {
+      "prerequisite": "math.compare-additive-counting-marks-with-decimal-place-value",
+      "unlocks": "history.arabic-numerals-and-papermaking-as-exchange-cases",
+      "strength": "helpful",
+      "reason": "把累加符号和十进位值记法还原为同一数量，可以检查记录方式改变是否等同于技术起源。"
+    },
+    {
+      "prerequisite": "math.find-a-narrowest-observed-value-interval-covering-a-required-count",
+      "unlocks": "history.eastern-europe-1989-and-distinct-transitions",
+      "strength": "helpful",
+      "reason": "从排序记录里找跨度最小的一组，可以辨认时间集中程度，并保留每个事件各自的日期。"
+    },
+    {
+      "prerequisite": "math.stats-test-whether-separate-distributions-preserve-pairing",
+      "unlocks": "biology.ecology-bioaccumulation-versus-biomagnification-scale",
+      "strength": "helpful",
+      "reason": "同样一列读数与不同标签配对会出现相反趋势，因此讨论同一个体随时间的变化和食物链各层差异时都要保留配对。"
+    },
+    {
+      "prerequisite": "math.solve-for-base-year-in-multiple-year-total",
+      "unlocks": "history.vehicle-output-versus-stock-in-transport-history",
+      "strength": "helpful",
+      "reason": "由总量和倍数还原分年数后，才能检查每年的新增量与年末存量能否互相替代。"
+    },
+    {
+      "prerequisite": "math.count-window-grid-cells",
+      "unlocks": "history.claims-and-occupation-in-africa",
+      "strength": "helpful",
+      "reason": "先由两组平行线算出格数，再区分画在地图上的范围与格内留下的活动证据。"
+    },
+    {
+      "prerequisite": "math.recover-trial-count-from-ratio",
+      "unlocks": "history.german-1883-workers-sickness-insurance-contributions-and-coverage",
+      "strength": "helpful",
+      "reason": "从总次数和频率还原计数时，要先确认比例究竟以哪一组为整体。"
+    },
+    {
+      "prerequisite": "math.same-total-compare-group-size",
+      "unlocks": "history.single-whip-reform-consolidation-assessment-and-local-variation",
+      "strength": "helpful",
+      "reason": "同样的数量换一种合并方式，份数可以改变。核查征收记录时要把项目数和实缴额分开。"
+    },
+    {
+      "prerequisite": "math.bnu-late-growth-vs-local",
+      "unlocks": "biology.ecology-engineering-self-organization-resources-and-establishment",
+      "strength": "helpful",
+      "reason": "区分某年的数值高低与连续几年的变化趋势，有助于把最初建成的规模和后续自行更新的迹象分开。"
+    },
+    {
+      "prerequisite": "math.bnu-two-of-three",
+      "unlocks": "biology.ecology-restoration-sediment-control-and-signals-mismatch",
+      "strength": "helpful",
+      "reason": "把“至少两项”写成各对指标同时满足的情形，再去重，可以保留施工进展和生态变化之间的差别。"
+    },
+    {
+      "prerequisite": "math.pep5a-scale-contrast",
+      "unlocks": "history.song-jiaozi-issuer-cash-redemption-and-circulation",
+      "strength": "helpful",
+      "reason": "两个量同比扩大，商可以保持不变。借此可以区别纸币流通规模与按期兑付比例。"
+    },
+    {
+      "prerequisite": "math.pep4a-inverse-scale",
+      "unlocks": "history.ottoman-istanbul-regulation-and-measurable-trade-continuity",
+      "strength": "helpful",
+      "reason": "总额可以分解为单价和数量的积，只有一个因数保持不变时，另一个的变化才能由积直接推出。"
+    },
+    {
+      "prerequisite": "math.jj4a-poly-groups",
+      "unlocks": "history.survey-upper-hegemon-lists-shared-and-disputed-names",
+      "strength": "helpful",
+      "reason": "一个对象可同时满足两套分类条件，合并名单时须扣除交集并保留各自的入选依据。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-shoe-mode",
+      "unlocks": "biology.ecology-information-physical-chemical-behavioral-evidence",
+      "strength": "helpful",
+      "reason": "比较类别出现的次数能找出最常见的信号载体，而给类别编号后取平均并不能说明实际接收的信号类型。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-same-den",
+      "unlocks": "biology.ecology-primary-production-gpp-npp-and-carbon-uptake",
+      "strength": "helpful",
+      "reason": "用相同分母做减法时保留被减去的整组项目，可以防止遗漏植物呼吸的一部分。"
+    },
+    {
+      "prerequisite": "math.bnu-four-upper-tally-record",
+      "unlocks": "history.first-international-local-resolutions-and-cross-border-cooperation",
+      "strength": "helpful",
+      "reason": "先按图例把符号换回数量，才能判断账簿记录的实际行动和会议计划相差多少。"
+    },
+    {
+      "prerequisite": "math.bnu-six-upper-target-rate",
+      "unlocks": "history.distinguish-a-womens-conference-commitment-from-observed-changes-in-participation",
+      "strength": "helpful",
+      "reason": "比较命中率时要同时看成功次数和尝试总数，同样可以用来检查参会比例的分母。"
+    },
+    {
+      "prerequisite": "math.bnu-six-upper-replay-board",
+      "unlocks": "history.separate-a-capital-city-renaming-date-from-government-relocation",
+      "strength": "helpful",
+      "reason": "按顺序还原每一步能检验年表中相邻的动作是否被误当成同一次变化。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-grid-route",
+      "unlocks": "history.recognize-a-dated-place-name-change-without-inventing-a-moved-location",
+      "strength": "helpful",
+      "reason": "在同一坐标网下逐段比较数对，能将地点改变与图上名称的修改分开。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-nested-cut",
+      "unlocks": "history.date-the-rollout-of-compulsory-school-fee-relief-by-region-and-beneficiary",
+      "strength": "helpful",
+      "reason": "把一个整体先分成部分，再在该部分中取一部分，能读准阶段性政策记录的适用对象。"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-reverse-order",
+      "unlocks": "history.french-old-regime-privileges-and-fiscal-crisis",
+      "strength": "helpful",
+      "reason": "去掉固定项后再解倍数关系，可避免把另列的财政收入误分给两类缴纳者。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-growth-peak",
+      "unlocks": "history.survey-upper-qing-population-interval-growth-not-individual-income",
+      "strength": "helpful",
+      "reason": "相邻记录作差可以比较分段增量。缺少中间记录时，首尾差只能说明全段净变化。"
     }
   ],
   "questions": [

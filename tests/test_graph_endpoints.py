@@ -1,6 +1,6 @@
 import unittest
 
-from check_graph_extension import check_new_endpoints
+from check_graph_extension import check_new_endpoints, check_old_shortcuts
 
 
 class NewEndpoints(unittest.TestCase):
@@ -31,3 +31,21 @@ class NewEndpoints(unittest.TestCase):
     def test_grade_order(self):
         with self.assertRaisesRegex(ValueError, "increasing grade"):
             self.verify(self.old, {("b", "a")})
+
+
+class OldShortcuts(unittest.TestCase):
+    def test_combined_additions_create_detour(self):
+        baseline = {("p", "a"), ("b", "c"), ("d", "q"), ("p", "q")}
+        added = {("a", "b"), ("c", "d")}
+        for edge in added:
+            check_old_shortcuts(baseline | {edge}, {edge})
+        with self.assertRaisesRegex(ValueError, "New detour around old edge p -> q"):
+            check_old_shortcuts(baseline | added, added)
+
+    def test_existing_detour_is_not_a_new_regression(self):
+        baseline = {("p", "a"), ("b", "q"), ("p", "q"), ("p", "x"), ("x", "q")}
+        added = {("a", "b")}
+        check_old_shortcuts(baseline | added, added)
+
+    def test_unconnected_branches(self):
+        check_old_shortcuts({("p", "a"), ("a", "b"), ("b", "q")}, {("a", "b")})

@@ -129946,6 +129946,186 @@
       "unlocks": "chemistry.adjust-a-reported-enthalpy-for-a-different-final-phase",
       "strength": "helpful",
       "reason": "根据凝固放热判断物态修正项的符号，再按产物中水的物质的量换算，能得到相同反应生成冰时的焓变。"
+    },
+    {
+      "prerequisite": "physics.identify-voltage-between-a-pair-of-nodes-without-assuming-current",
+      "unlocks": "chemistry.audit-a-model-fuel-cell-experiment-with-input-supply-load-response-and-open-circuit-controls",
+      "strength": "helpful",
+      "reason": "区分开路电压与闭路电流，可核对燃料电池资料里是否有向负载交付电能的证据。"
+    },
+    {
+      "prerequisite": "physics.check-the-force-extension-measurement-by-loading-and-unloading-in-a-controlled-range",
+      "unlocks": "chemistry.attribute-directional-fiber-strength-to-chain-alignment-with-controlled-dimensional-and-loading-evidence",
+      "strength": "helpful",
+      "reason": "弹簧加载和卸载记录需要分支对齐，评价纤维取向与拉伸表现也应统一加载阶段、尺寸和比较条件。"
+    },
+    {
+      "prerequisite": "physics.design-independent-force-and-mass-controls-for-a-cart-acceleration-experiment",
+      "unlocks": "chemistry.separate-matched-and-confounded-lattice-energy-comparisons",
+      "strength": "helpful",
+      "reason": "研究小车加速度时需固定另一项因素，比较晶体的晶格能与熔点时也要先控制离子电荷和晶体结构。"
+    },
+    {
+      "prerequisite": "physics.separate-object-distance-and-object-height-when-testing-plane-mirror-image-size",
+      "unlocks": "chemistry.corrosion-matched-record",
+      "strength": "helpful",
+      "reason": "物距和物高同时变化时难以解释像的大小，比较锈蚀照片时同样要区分拍摄尺度、环境和表面防护的作用。"
+    },
+    {
+      "prerequisite": "physics.preserve-terminal-connections-when-abstracting-a-circuit-picture",
+      "unlocks": "chemistry.complete-a-voltaic-circuit-by-tracing-electrons-outside-and-ions-in-the-electrolyte",
+      "strength": "helpful",
+      "reason": "电路图重画时要保留端点连接，原电池图还要据此检查不同通道中实际移动的是哪类粒子。"
+    },
+    {
+      "prerequisite": "physics.choose-an-observation-where-two-historical-sky-models-disagree",
+      "unlocks": "chemistry.compare-predictions-about-unpaired-electrons-against-given-model-evidence",
+      "strength": "helpful",
+      "reason": "比较模型时应挑选预测不同的观测项，同一原则可用于筛查电子配对方案，避免用两个模型都符合的证据判优。"
+    },
+    {
+      "prerequisite": "physics.compare-normalized-inward-acceleration-in-two-force-records-with-different-masses",
+      "unlocks": "chemistry.compare-energy-per-gram-after-converting-molar-records-with-different-masses",
+      "strength": "helpful",
+      "reason": "把向心力除以质量才能比较单位质量上的作用，比较不同物质的能量记录时也要先统一质量基准。"
+    },
+    {
+      "prerequisite": "physics.infer-an-endpoint-energy-change-without-recovering-the-unobserved-time-profile",
+      "unlocks": "chemistry.check-both-state-endpoints-before-comparing-enthalpy-paths",
+      "strength": "helpful",
+      "reason": "由合外力功只能确定动能的端点差，迁移到焓变比较时要核对完整始末态，不能由路径相似直接断定结果。"
+    },
+    {
+      "prerequisite": "physics.align-two-height-zero-levels-before-comparing-absolute-potential-energy-labels",
+      "unlocks": "chemistry.check-if-enthalpy-data-determine-a-target-change",
+      "strength": "helpful",
+      "reason": "不同零点下的势能读数不能直接相减，处理分表列出的焓数据时同样要寻找共同参照或衔接数据。"
+    },
+    {
+      "prerequisite": "physics.choose-which-part-of-an-everyday-device-a-physics-observation-needs-to-follow",
+      "unlocks": "chemistry.distinguish-an-integrated-composite-from-loose-components-in-a-display-record",
+      "strength": "helpful",
+      "reason": "分析装置时先界定对象及其组成部分，用同一方法查看材料截面，可以判断两种成分是否共同承担结构功能。"
+    },
+    {
+      "prerequisite": "physics.keep-temperature-estimates-and-sensor-results-in-distinct-table-cells",
+      "unlocks": "chemistry.solubility-limit",
+      "strength": "helpful",
+      "reason": "将估测温度和仪表实测温度分列，才能选对溶解度表中的温度行，判断溶液是否已达饱和。"
+    },
+    {
+      "prerequisite": "physics.match-a-thermometer-card-to-its-temperature-sensitive-quantity",
+      "unlocks": "chemistry.check-the-state-implied-by-two-transition-temperatures",
+      "strength": "helpful",
+      "reason": "知道温度计靠哪种物理量响应温度变化，才能先按标定表读出温度，再与物性卡的熔点和沸点比较。"
+    },
+    {
+      "prerequisite": "physics.trace-the-same-dew-water-through-air-leaf-and-air-in-a-two-stage-observation",
+      "unlocks": "chemistry.beijing-nine-upper-bj-dissolve",
+      "strength": "helpful",
+      "reason": "追踪露珠生成时水的去向，可进一步学会分开记录物质进入另一环境和物质身份发生变化。"
+    },
+    {
+      "prerequisite": "physics.distinguish-which-colours-are-transmitted-by-a-filter-and-reflected-by-a-surface",
+      "unlocks": "chemistry.distinguish-a-fruit-color-record-from-a-chemical-identity-claim",
+      "strength": "helpful",
+      "reason": "判断不透明表面反射哪些色光，可先排除照明条件造成的外观差异，再评价物质变化的说法。"
+    },
+    {
+      "prerequisite": "physics.distinguish-force-indication-from-elastic-return-in-spring-devices",
+      "unlocks": "chemistry.identify-shape-recovery-from-matched-start-and-end-records",
+      "strength": "helpful",
+      "reason": "装置中的弹簧可能负责复位，先分清部件作用，再对照同一合金件的首末状态，能避免把指针归零当成材料恢复。"
+    },
+    {
+      "prerequisite": "physics.repeat-check-claim",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-187",
+      "strength": "helpful",
+      "reason": "区分独立复测与同一次观察的重复登记，能判断金属防护前后的差异有几份独立证据。"
+    },
+    {
+      "prerequisite": "physics.sk8u-bright-surfaces",
+      "unlocks": "chemistry.beijing-nine-upper-flame-versus-glow",
+      "strength": "helpful",
+      "reason": "从发光与反光的区别入手，先判断亮光的来源，再检查是否有支持燃烧判断的化学证据。"
+    },
+    {
+      "prerequisite": "physics.sk8u-rainbow-strip",
+      "unlocks": "chemistry.match-a-labelled-molecular-spectrum-to-its-distinct-model-motion",
+      "strength": "helpful",
+      "reason": "色散显示复合光可按波长区分，读分子光谱时也要先分清信号所在的波段，再按资料对应到可能的能量变化。"
+    },
+    {
+      "prerequisite": "physics.sk8u-shadow-minimum",
+      "unlocks": "chemistry.distinguish-a-faster-dissolving-process-from-a-larger-equilibrium-solubility",
+      "strength": "helpful",
+      "reason": "在等时间间隔的记录中定位变化停止的时段，可以区分达到平衡有多快与平衡时能溶多少。"
+    },
+    {
+      "prerequisite": "physics.sk8u-berry-crystals",
+      "unlocks": "chemistry.beijing-nine-upper-bj-flow",
+      "strength": "helpful",
+      "reason": "识别水蒸气直接变成冰晶的凝华过程，能把流程图里的物态改变和新物质生成分开。"
+    },
+    {
+      "prerequisite": "physics.yue-it-systems-weak-signal",
+      "unlocks": "chemistry.sample-grid",
+      "strength": "helpful",
+      "reason": "先用重复观测判断波动范围，再比较不同材料的响应区间，可以筛出真正有区分力的观测列。"
+    },
+    {
+      "prerequisite": "physics.yue-it-systems-workshop-energy",
+      "unlocks": "chemistry.compare-reactor-operating-options-by-matched-rate-yield-and-energy-constraints",
+      "strength": "helpful",
+      "reason": "先把设备耗电折算到每件合格品，评价化学生产方案时就能按相同合格产量比较用时、产量上限和能耗。"
+    },
+    {
+      "prerequisite": "physics.yue-it-systems-terminal-boundary",
+      "unlocks": "chemistry.distinguish-emissions-intensity-from-total-emissions-in-a-matched-community-carbon-ledger",
+      "strength": "helpful",
+      "reason": "把终端和远端耗电合并时要统一统计边界，同理，比较产品碳排放时也要在两期都计入相同环节。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-control-path",
+      "unlocks": "chemistry.copper-track-model",
+      "strength": "helpful",
+      "reason": "沿完整电流路径检查各段连接，可以区分金属线路的导电作用与绝缘基板的支撑作用。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-nameplate-quantities",
+      "unlocks": "chemistry.term-index-navigation",
+      "strength": "helpful",
+      "reason": "从电器铭牌区分数值所指的量及单位，可以迁移到化学索引，避免把量的名称与计量标准混写。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-float-indicator",
+      "unlocks": "chemistry.infer-a-reaction-rate-from-a-calibrated-species-proxy-and-its-time-resolution",
+      "strength": "helpful",
+      "reason": "先用标定表把电信号换回对应的物理量，再求时间差上的变化率，可避免直接把仪表读数当成物种浓度。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-control-review",
+      "unlocks": "chemistry.ionic-motion",
+      "strength": "helpful",
+      "reason": "同一电压下比较电流响应可排除电压变化的干扰，再结合微粒模型分析离子是否可以定向迁移。"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-barcode",
+      "unlocks": "chemistry.read-resin-identification-codes-as-material-labels",
+      "strength": "helpful",
+      "reason": "条码只按约定关联指定信息，读树脂识别代码也要先核对编码表，再区分材料类别与后续处理记录。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-charged",
+      "unlocks": "chemistry.sstp-structure-folio-82",
+      "strength": "helpful",
+      "reason": "由带电小球判断吸引与排斥后，还需区分作用方向与大小。比较离子间吸引力时先控制电荷量，再比较间距。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-trial",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-65",
+      "strength": "helpful",
+      "reason": "从多行物理测试记录中挑出条件一致的两行，可迁移到水样比较，避免把用量差异当成硬度差异。"
     }
   ],
   "questions": [
