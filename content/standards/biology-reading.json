@@ -1,0 +1,569 @@
+[
+  {
+    "topic": "biology.compare-locus-order-and-intervals-on-one-genetic-map",
+    "ask": "图上相邻的两段哪段间距更大？",
+    "criterion": "用同一标尺分别求坐标差，不把排列次序当成距离。",
+    "questions": [
+      "biology.compare-locus-order-and-intervals-on-one-genetic-map.q1",
+      "biology.compare-locus-order-and-intervals-on-one-genetic-map.q2"
+    ]
+  },
+  {
+    "topic": "biology.count-unique-algal-records-by-sample-id-across-image-views",
+    "ask": "三个视角是否一定来自三份样本？",
+    "criterion": "按样本编号去重，同号的不同角度只计一次。",
+    "questions": [
+      "biology.count-unique-algal-records-by-sample-id-across-image-views.pep7u-r204-p59-basic",
+      "biology.count-unique-algal-records-by-sample-id-across-image-views.pep7u-r204-p59-transfer"
+    ]
+  },
+  {
+    "topic": "biology.read-the-cap-gill-and-stalk-labels-on-a-known-shiitake-diagram",
+    "ask": "图中下方的褶状区位于哪里？",
+    "criterion": "先定位菌盖下表面，再指出它和柄部的分界。",
+    "questions": [
+      "biology.read-the-cap-gill-and-stalk-labels-on-a-known-shiitake-diagram.suke-seven-lower-r305-p69-basic",
+      "biology.read-the-cap-gill-and-stalk-labels-on-a-known-shiitake-diagram.suke-seven-lower-r305-p69-transfer"
+    ]
+  },
+  {
+    "topic": "biology.discovery-timeline",
+    "ask": "首次发现和实际应用分别是哪件事？",
+    "criterion": "给两个时间点各配一个动作，不能共用发现日期。",
+    "questions": [
+      "biology.discovery-timeline.suke-seven-lower-r315-p72-basic",
+      "biology.discovery-timeline.suke-seven-lower-r315-p72-transfer"
+    ]
+  },
+  {
+    "topic": "biology.plant-english-index",
+    "ask": "如何从英文索引找到蒸腾对应的正文？",
+    "criterion": "核对完整词条和页码，再用正文标题排除呼吸。",
+    "questions": [
+      "biology.plant-english-index.suke-seven-lower-r315-p155-basic",
+      "biology.plant-english-index.suke-seven-lower-r315-p155-transfer"
+    ]
+  },
+  {
+    "topic": "biology.biography-team-evidence",
+    "ask": "传记中的哪件事需要多人配合？",
+    "criterion": "指出具体分工，分开个人经历与团队成果。",
+    "questions": [
+      "biology.biography-team-evidence.pep7-lower-r324-f68-basic",
+      "biology.biography-team-evidence.pep7-lower-r324-f68-transfer"
+    ]
+  },
+  {
+    "topic": "biology.career-task-matching",
+    "ask": "去掉工作地点还能认出心理咨询师吗？",
+    "criterion": "以倾听和心理支持等任务为依据，地点不足以判断职业。",
+    "questions": [
+      "biology.career-task-matching.pep7-lower-r324-f74-basic",
+      "biology.career-task-matching.pep7-lower-r324-f74-transfer"
+    ]
+  },
+  {
+    "topic": "biology.nutritionist-workplace",
+    "ask": "学校和医院中的营养师可能有哪些共同工作？",
+    "criterion": "引用膳食评价等职责，另列服务场所。",
+    "questions": [
+      "biology.nutritionist-workplace.pep7-lower-r324-f96-basic",
+      "biology.nutritionist-workplace.pep7-lower-r324-f96-transfer"
+    ]
+  },
+  {
+    "topic": "biology.science-profile-event-timeline",
+    "ask": "获奖年份能代替研究年份吗？",
+    "criterion": "分别引用研究与授奖的动词和时间。",
+    "questions": [
+      "biology.science-profile-event-timeline.pep7-lower-r324-f115-basic",
+      "biology.science-profile-event-timeline.pep7-lower-r324-f115-transfer"
+    ]
+  },
+  {
+    "topic": "biology.label-line-scope",
+    "ask": "名称贴近两个部位时应选哪个？",
+    "criterion": "沿引线找到末端，再用图中相邻结构复核。",
+    "questions": [
+      "biology.label-line-scope.hebei-7-upper-r328-p5-basic",
+      "biology.label-line-scope.hebei-7-upper-r328-p5-transfer"
+    ]
+  },
+  {
+    "topic": "biology.silk-trade-material",
+    "ask": "丝织品沿某路线流通能否证明当地养蚕？",
+    "criterion": "运输证据只支持流通，生产还需当地养蚕记录。",
+    "questions": [
+      "biology.silk-trade-material.hebei-7-upper-r328-p124-basic",
+      "biology.silk-trade-material.hebei-7-upper-r328-p124-transfer"
+    ]
+  },
+  {
+    "topic": "biology.object-and-supporting-diagram",
+    "ask": "有十二个巢位就有十二只鸟吗？",
+    "criterion": "巢位表示容量，实际个体数要有占用记录。",
+    "questions": [
+      "biology.object-and-supporting-diagram.hebei-7-upper-r328-p125-basic",
+      "biology.object-and-supporting-diagram.hebei-7-upper-r328-p125-transfer"
+    ]
+  },
+  {
+    "topic": "biology.food-history-periods",
+    "ask": "古书记载某种食物能确定发明年份吗？",
+    "criterion": "只能确认记载时已存在，不能排除更早使用。",
+    "questions": [
+      "biology.food-history-periods.hebei-7-upper-r328-p129-basic",
+      "biology.food-history-periods.hebei-7-upper-r328-p129-transfer"
+    ]
+  },
+  {
+    "topic": "biology.team-record",
+    "ask": "最早提出问题的人是否完成了全部研究？",
+    "criterion": "按阶段列出人物和成果，指出后续贡献。",
+    "questions": [
+      "biology.team-record.pep-cells-r332-p33-basic",
+      "biology.team-record.pep-cells-r332-p33-transfer"
+    ]
+  },
+  {
+    "topic": "biology.isotope-label",
+    "ask": "质量数不同一定属于不同元素吗？",
+    "criterion": "元素由质子数确定，质量数还包含中子数。",
+    "questions": [
+      "biology.isotope-label.pep-cells-r332-p51-basic",
+      "biology.isotope-label.pep-cells-r332-p51-transfer"
+    ]
+  },
+  {
+    "topic": "biology.career-report",
+    "ask": "职业描述里哪句话说明工作对象？",
+    "criterion": "圈出被观察的材料，再单列承担的工作。",
+    "questions": [
+      "biology.career-report.pep-cells-r332-p128-basic",
+      "biology.career-report.pep-cells-r332-p128-transfer"
+    ]
+  },
+  {
+    "topic": "biology.shared-duty",
+    "ask": "公共学习区发现设施损坏该如何说明？",
+    "criterion": "说清位置、现象和报告对象，不让同伴继续使用损坏设施。",
+    "questions": [
+      "biology.shared-duty.pep-cells-r332-p131-basic",
+      "biology.shared-duty.pep-cells-r332-p131-transfer"
+    ]
+  },
+  {
+    "topic": "biology.egg-image",
+    "ask": "照片放大两倍后细胞数变了吗？",
+    "criterion": "同一视野只改变显示尺度，不能据此增加计数。",
+    "questions": [
+      "biology.egg-image.pep-inheritance-r334-p21-basic",
+      "biology.egg-image.pep-inheritance-r334-p21-transfer"
+    ]
+  },
+  {
+    "topic": "biology.chromosome-symbols",
+    "ask": "图上的符号分别指向染色体还是性状？",
+    "criterion": "依据图例分别标注载体和表现，避免混为一类。",
+    "questions": [
+      "biology.chromosome-symbols.pep-inheritance-r334-p31-basic",
+      "biology.chromosome-symbols.pep-inheritance-r334-p31-transfer"
+    ]
+  },
+  {
+    "topic": "biology.accessible-color",
+    "ask": "去掉颜色还能区分两组吗？",
+    "criterion": "补上形状或文字标记，并核对图例能否唯一识别。",
+    "questions": [
+      "biology.accessible-color.pep-inheritance-r334-p34-basic",
+      "biology.accessible-color.pep-inheritance-r334-p34-transfer"
+    ]
+  },
+  {
+    "topic": "biology.pedigree-key",
+    "ask": "怎样在两处记录中找到同一个人？",
+    "criterion": "同时核对世代和个体编号，不能只看形状。",
+    "questions": [
+      "biology.pedigree-key.pep-inheritance-r334-p40-basic",
+      "biology.pedigree-key.pep-inheritance-r334-p40-transfer"
+    ]
+  },
+  {
+    "topic": "biology.discovery-date",
+    "ask": "为什么首次记载不等于首次解释？",
+    "criterion": "分别指出早期记录的事实与后来给出的解释。",
+    "questions": [
+      "biology.discovery-date.pep-inheritance-r334-p43-basic",
+      "biology.discovery-date.pep-inheritance-r334-p43-transfer"
+    ]
+  },
+  {
+    "topic": "biology.fingerprint-metaphor",
+    "ask": "DNA指纹和手指纹路有什么不同？",
+    "criterion": "指出比喻强调区分个体，不能理解为皮肤纹路。",
+    "questions": [
+      "biology.fingerprint-metaphor.pep-inheritance-r334-p52-basic",
+      "biology.fingerprint-metaphor.pep-inheritance-r334-p52-transfer"
+    ]
+  },
+  {
+    "topic": "biology.data-role",
+    "ask": "按日期整理记录算不算解释原因？",
+    "criterion": "排序只整理资料，解释须另列证据和推论。",
+    "questions": [
+      "biology.data-role.pep-inheritance-r334-p60-basic",
+      "biology.data-role.pep-inheritance-r334-p60-transfer"
+    ]
+  },
+  {
+    "topic": "biology.symbol-spans",
+    "ask": "图上跨越两组的符号能否拼成一组？",
+    "criterion": "按图例规定的边界逐组清点，排除不完整组。",
+    "questions": [
+      "biology.symbol-spans.pep-inheritance-r334-p66-basic",
+      "biology.symbol-spans.pep-inheritance-r334-p66-transfer"
+    ]
+  },
+  {
+    "topic": "biology.frame-legend",
+    "ask": "连续三幅图里同一标记出现三次意味着什么？",
+    "criterion": "先沿标号追踪，再区分绘制次数与对象数。",
+    "questions": [
+      "biology.frame-legend.pep-inheritance-r334-p68-basic",
+      "biology.frame-legend.pep-inheritance-r334-p68-transfer"
+    ]
+  },
+  {
+    "topic": "biology.credit-record",
+    "ask": "某阶段的成果能否代表全部遗传密码研究？",
+    "criterion": "分别列出该阶段解决的问题和其他团队贡献。",
+    "questions": [
+      "biology.credit-record.pep-inheritance-r334-p70-basic",
+      "biology.credit-record.pep-inheritance-r334-p70-transfer"
+    ]
+  },
+  {
+    "topic": "biology.rice-terms",
+    "ask": "水稻株高和粒色能否放在同一性状栏比较？",
+    "criterion": "先按性状名称分栏，再比较同一栏内的类型。",
+    "questions": [
+      "biology.rice-terms.pep-inheritance-r334-p85-basic",
+      "biology.rice-terms.pep-inheritance-r334-p85-transfer"
+    ]
+  },
+  {
+    "topic": "biology.research-credit",
+    "ask": "怎样把个人贡献和合作成果分别写进展签？",
+    "criterion": "引用具体工作和共同完成的结论，避免把全组成果归给一人。",
+    "questions": [
+      "biology.research-credit.pep-eight-upper-r338-p32-basic",
+      "biology.research-credit.pep-eight-upper-r338-p32-transfer"
+    ]
+  },
+  {
+    "topic": "biology.emergency-trip-record",
+    "ask": "行车时间为什么短于任务总时长？",
+    "criterion": "标出出发、抵达与任务结束三个节点，说明未计入的时段。",
+    "questions": [
+      "biology.emergency-trip-record.pep-eight-upper-r338-p60-basic",
+      "biology.emergency-trip-record.pep-eight-upper-r338-p60-transfer"
+    ]
+  },
+  {
+    "topic": "biology.pep-regulation-career-record",
+    "ask": "掌握专业知识就等于履行记录责任吗？",
+    "criterion": "各举一条知识要求和记录要求，区分能力与实际行动。",
+    "questions": [
+      "biology.pep-regulation-career-record.pep-regulation-page-guide-p86-basic",
+      "biology.pep-regulation-career-record.pep-regulation-page-guide-p86-transfer"
+    ]
+  },
+  {
+    "topic": "biology.pep7u-hooke-book-date",
+    "ask": "观察日期与发表日期能否互换？",
+    "criterion": "用观察和公开两个事件核对对应年份。",
+    "questions": [
+      "biology.pep7u-hooke-book-date.pep7-upper-r348-f21-basic",
+      "biology.pep7u-hooke-book-date.pep7-upper-r348-f21-transfer"
+    ]
+  },
+  {
+    "topic": "biology.pep7u-label-endpoint-limit",
+    "ask": "两幅显微镜图的标线方向不同，如何确认同一部件？",
+    "criterion": "对照线端和相邻结构，不能按文字位置配对。",
+    "questions": [
+      "biology.pep7u-label-endpoint-limit.pep7-upper-r348-f22-basic",
+      "biology.pep7u-label-endpoint-limit.pep7-upper-r348-f22-transfer"
+    ]
+  },
+  {
+    "topic": "biology.pep7u-lab-goal-column",
+    "ask": "列出学习用品能说明活动目的吗？",
+    "criterion": "用可观察的学习表现写目标，把物品另列。",
+    "questions": [
+      "biology.pep7u-lab-goal-column.pep7-upper-r348-f23-basic",
+      "biology.pep7u-lab-goal-column.pep7-upper-r348-f23-transfer"
+    ]
+  },
+  {
+    "topic": "biology.pep7u-specimen-label-axes",
+    "ask": "怎样把玻片材料和保存期限分开登记？",
+    "criterion": "材料栏写对象，时间栏写期限并保留单位。",
+    "questions": [
+      "biology.pep7u-specimen-label-axes.pep7-upper-r348-f27-basic",
+      "biology.pep7u-specimen-label-axes.pep7-upper-r348-f27-transfer"
+    ]
+  },
+  {
+    "topic": "biology.pep7u-discovery-date-column",
+    "ask": "年表中同一人物出现两次该怎样核对？",
+    "criterion": "给每个年份匹配具体事件，避免仅按姓名连线。",
+    "questions": [
+      "biology.pep7u-discovery-date-column.pep7-upper-r348-f117-basic",
+      "biology.pep7u-discovery-date-column.pep7-upper-r348-f117-transfer"
+    ]
+  },
+  {
+    "topic": "biology.pep8l-genome-timeline-stage",
+    "ask": "项目启动时是否已经取得阶段成果？",
+    "criterion": "分别引用启动和成果发布的时间及内容。",
+    "questions": [
+      "biology.pep8l-genome-timeline-stage.pep8-lower-r349-f42-basic",
+      "biology.pep8l-genome-timeline-stage.pep8-lower-r349-f42-transfer"
+    ]
+  },
+  {
+    "topic": "biology.pep8l-independent-short-series",
+    "ask": "等可能是否保证十次记录各占五次？",
+    "criterion": "区分单次概率与样本频数，允许小样本偏离。",
+    "questions": [
+      "biology.pep8l-independent-short-series.pep8-lower-r349-f46-basic",
+      "biology.pep8l-independent-short-series.pep8-lower-r349-f46-transfer"
+    ]
+  },
+  {
+    "topic": "biology.pep8l-rice-dream-event",
+    "ask": "如何识别科学家尚未实现的愿望？",
+    "criterion": "对照已完成和计划中的表述，不把期望当结果。",
+    "questions": [
+      "biology.pep8l-rice-dream-event.pep8-lower-r349-f55-basic",
+      "biology.pep8l-rice-dream-event.pep8-lower-r349-f55-transfer"
+    ]
+  },
+  {
+    "topic": "biology.zj-history-century",
+    "ask": "十九世纪和一八九〇年谁能定位到单年？",
+    "criterion": "前者是时间区间，后者才是具体年份。",
+    "questions": [
+      "biology.zj-history-century.zhejiang-regulation-r351-p84-basic",
+      "biology.zj-history-century.zhejiang-regulation-r351-p84-transfer"
+    ]
+  },
+  {
+    "topic": "biology.zj-prize-timeline",
+    "ask": "获奖年能说明研究当年才完成吗？",
+    "criterion": "分开研究记录与授奖记录，指出缺失的时间信息。",
+    "questions": [
+      "biology.zj-prize-timeline.zhejiang-regulation-r351-p92-basic",
+      "biology.zj-prize-timeline.zhejiang-regulation-r351-p92-transfer"
+    ]
+  },
+  {
+    "topic": "biology.zj-plant-milestones",
+    "ask": "如何给向光性研究人物排序？",
+    "criterion": "用各自相关研究的年份排序，不用生卒年份代替。",
+    "questions": [
+      "biology.zj-plant-milestones.zhejiang-regulation-r351-p99-basic",
+      "biology.zj-plant-milestones.zhejiang-regulation-r351-p99-transfer"
+    ]
+  },
+  {
+    "topic": "biology.suke-r354-equal-paths-not-fixed-order",
+    "ask": "树状图左侧分支一定先发生吗？",
+    "criterion": "左右位置用于列举可能结果，先后须有时间依据。",
+    "questions": [
+      "biology.suke-r354-equal-paths-not-fixed-order.evidence-f92-basic",
+      "biology.suke-r354-equal-paths-not-fixed-order.evidence-f92-transfer"
+    ]
+  },
+  {
+    "topic": "biology.north-r354-portrait-to-achievement",
+    "ask": "两位科学家各自研究什么问题？",
+    "criterion": "把血液循环和遗传物质结构分别配回材料中的人物。",
+    "questions": [
+      "biology.north-r354-portrait-to-achievement.evidence-f23-basic",
+      "biology.north-r354-portrait-to-achievement.evidence-f23-transfer"
+    ]
+  },
+  {
+    "topic": "biology.north-r354-keep-the-unit-of-an-entry",
+    "ask": "条目数、物种数和方剂数能否直接相加？",
+    "criterion": "逐项写明计数单位，避免混合不同对象。",
+    "questions": [
+      "biology.north-r354-keep-the-unit-of-an-entry.evidence-f28-basic",
+      "biology.north-r354-keep-the-unit-of-an-entry.evidence-f28-transfer"
+    ]
+  },
+  {
+    "topic": "biology.suke-r356-history-of-ideas",
+    "ask": "早期研究者是否已经提出后来的解释？",
+    "criterion": "对比原文和后续说明的年代，找出不能提前归属的观点。",
+    "questions": [
+      "biology.suke-r356-history-of-ideas.evidence-f17-basic",
+      "biology.suke-r356-history-of-ideas.evidence-f17-transfer"
+    ]
+  },
+  {
+    "topic": "biology.suke-r356-people-and-achievement-card",
+    "ask": "传记中的哪一句能支持贡献判断？",
+    "criterion": "选择具体研究行动或成果，排除无关生活经历。",
+    "questions": [
+      "biology.suke-r356-people-and-achievement-card.evidence-f18-basic",
+      "biology.suke-r356-people-and-achievement-card.evidence-f18-transfer"
+    ]
+  },
+  {
+    "topic": "biology.suke-r356-date-of-reported-incident",
+    "ask": "同一故事中的年份各对应什么变化？",
+    "criterion": "用事件动词对齐年份，再核对先后。",
+    "questions": [
+      "biology.suke-r356-date-of-reported-incident.evidence-f45-basic",
+      "biology.suke-r356-date-of-reported-incident.evidence-f45-transfer"
+    ]
+  },
+  {
+    "topic": "biology.suke-r356-learning-goal-and-evidence",
+    "ask": "作品能证明哪一项目标已经达到？",
+    "criterion": "引用作品中的可见内容，对照具体目标，保留未证明部分。",
+    "questions": [
+      "biology.suke-r356-learning-goal-and-evidence.evidence-f57-basic",
+      "biology.suke-r356-learning-goal-and-evidence.evidence-f57-transfer"
+    ]
+  },
+  {
+    "topic": "biology.suke-r356-book-event-dating",
+    "ask": "怎样在达尔文生平轴上标出著作出版？",
+    "criterion": "用书名和出版年份定位，不以旅行年份替代。",
+    "questions": [
+      "biology.suke-r356-book-event-dating.evidence-f131-basic",
+      "biology.suke-r356-book-event-dating.evidence-f131-transfer"
+    ]
+  },
+  {
+    "topic": "biology.suke-r356-units-for-pictures",
+    "ask": "毫米和微米的记录如何比较？",
+    "criterion": "先把毫米数乘一千换成微米，再比较数值。",
+    "questions": [
+      "biology.suke-r356-units-for-pictures.evidence-f137-basic",
+      "biology.suke-r356-units-for-pictures.evidence-f137-transfer"
+    ]
+  },
+  {
+    "topic": "biology.suke-r356-bilingual-term-locator",
+    "ask": "中英文索引页码相同时如何确认对应术语？",
+    "criterion": "回到正文核验术语及上下文，页码相同并不足够。",
+    "questions": [
+      "biology.suke-r356-bilingual-term-locator.evidence-f138-basic",
+      "biology.suke-r356-bilingual-term-locator.evidence-f138-transfer"
+    ]
+  },
+  {
+    "topic": "biology.jishao-r357-project-initials",
+    "ask": "怎样从英文全称读出HGP？",
+    "criterion": "逐词对应Human、Genome、Project的首字母。",
+    "questions": [
+      "biology.jishao-r357-project-initials.evidence-f30-basic",
+      "biology.jishao-r357-project-initials.evidence-f30-transfer"
+    ]
+  },
+  {
+    "topic": "biology.jishao-r357-career-not-birth",
+    "ask": "袁隆平生平材料里哪些年份属于研究事件？",
+    "criterion": "将出生、逝世单列，再给研究年份配具体成果。",
+    "questions": [
+      "biology.jishao-r357-career-not-birth.evidence-f49-basic",
+      "biology.jishao-r357-career-not-birth.evidence-f49-transfer"
+    ]
+  },
+  {
+    "topic": "biology.north-r358-cell-goals",
+    "ask": "指出一个结构和比较两个结构有什么区别？",
+    "criterion": "前者准确命名，后者要使用同一指标列出异同。",
+    "questions": [
+      "biology.north-r358-cell-goals.evidence-f31-basic",
+      "biology.north-r358-cell-goals.evidence-f31-transfer"
+    ]
+  },
+  {
+    "topic": "biology.north-r358-activity-subject",
+    "ask": "图中动物细胞取自哪里？",
+    "criterion": "用活动标题和图注确定对象，避免仅凭外形推断。",
+    "questions": [
+      "biology.north-r358-activity-subject.evidence-f38-basic",
+      "biology.north-r358-activity-subject.evidence-f38-transfer"
+    ]
+  },
+  {
+    "topic": "biology.north-r358-hookes-cork",
+    "ask": "胡克的观察年份应该标在年表哪里？",
+    "criterion": "核对观察事件的年份，并用生卒时间检查范围。",
+    "questions": [
+      "biology.north-r358-hookes-cork.evidence-f46-basic",
+      "biology.north-r358-hookes-cork.evidence-f46-transfer"
+    ]
+  },
+  {
+    "topic": "biology.north-r358-history-review",
+    "ask": "显微镜改进和细胞研究发现怎样对照？",
+    "criterion": "按时期分别列出技术与观察成果，不凭同时出现断定因果。",
+    "questions": [
+      "biology.north-r358-history-review.r381-bi-p27-basic",
+      "biology.north-r358-history-review.r381-bi-p27-transfer"
+    ]
+  },
+  {
+    "topic": "biology.north-r358-animal-plant-evidence",
+    "ask": "讨论某个观点和正式发表有什么差别？",
+    "criterion": "按交流记录与出版记录分别注明事件及日期。",
+    "questions": [
+      "biology.north-r358-animal-plant-evidence.evidence-f53-basic",
+      "biology.north-r358-animal-plant-evidence.evidence-f53-transfer"
+    ]
+  },
+  {
+    "topic": "biology.north-r358-tool-table",
+    "ask": "能只看器具名称确定本次用途吗？",
+    "criterion": "在活动说明中找到对应动作，分栏写名称与用途。",
+    "questions": [
+      "biology.north-r358-tool-table.evidence-f57-basic",
+      "biology.north-r358-tool-table.evidence-f57-transfer"
+    ]
+  },
+  {
+    "topic": "biology.north-r358-project-menu",
+    "ask": "植物生活史项目和器具设计项目各要交什么？",
+    "criterion": "前者提供分期观察证据，后者说明设计和功能检验。",
+    "questions": [
+      "biology.north-r358-project-menu.evidence-f140-basic",
+      "biology.north-r358-project-menu.evidence-f140-transfer"
+    ]
+  },
+  {
+    "topic": "biology.bnu-seven-lower-folio-105",
+    "ask": "职业资料中哪里体现嗅觉的作用？",
+    "criterion": "找出辨别气味的任务，区分感受描述与职业名称。",
+    "questions": [
+      "biology.bnu-seven-lower-folio-105.bnu-seven-lower-page-105-basic",
+      "biology.bnu-seven-lower-folio-105.bnu-seven-lower-page-105-transfer"
+    ]
+  },
+  {
+    "topic": "biology.bnu-seven-lower-folio-143",
+    "ask": "写了小组分工是否足以证明任务完成？",
+    "criterion": "将每项职责对应到可检查的记录或作品。",
+    "questions": [
+      "biology.bnu-seven-lower-folio-143.bnu-seven-lower-page-143-basic",
+      "biology.bnu-seven-lower-folio-143.bnu-seven-lower-page-143-transfer"
+    ]
+  }
+]
