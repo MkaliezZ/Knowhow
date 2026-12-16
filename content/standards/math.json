@@ -25820,7 +25820,29 @@
         "math.seq-recover-a-term-from-two-neighboring-partial-sums-and-treat-the-first-term-separately",
         "math.seq-rewrite-reciprocal-products-as-neighboring-differences-to-telescope-a-finite-sum",
         "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels",
-        "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth"
+        "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth",
+        "math.separate-a-finite-sequence-pattern-from-a-rule-for-all-indices",
+        "math.tile-a-fibonacci-rectangle-to-sum-squares-of-successive-terms",
+        "math.seq-reverse-a-stacked-record-and-keep-its-level-labels",
+        "math.seq-count-point-array-growth-by-adding-a-border-once",
+        "math.seq-classify-nonstrict-and-strict-order-in-presence-of-ties",
+        "math.seq-check-parity-in-decaying-alternating-terms",
+        "math.seq-detect-a-plateau-of-maxima-from-a-zero-step-between-opposite-signs",
+        "math.seq-find-the-positive-integer-indices-nearest-an-absolute-value-zero",
+        "math.seq-count-new-line-regions-by-distinct-crossings",
+        "math.seq-collapse-a-sum-of-log-increments-by-cancelling-neighbouring-ratios",
+        "math.seq-update-two-age-groups-with-a-delay-before-adding-their-totals",
+        "math.seq-invert-a-quadratic-term-rule-and-reject-nonpositive-or-fractional-indices",
+        "math.seq-distinguish-new-and-cumulative-holes-in-a-repeated-grid-removal",
+        "math.seq-build-a-coefficient-system-from-early-partial-sums",
+        "math.seq-isolate-the-final-term-when-a-partial-sum-is-proportional-to-it",
+        "math.seq-update-a-root-estimate-by-averaging-it-with-the-complementary-quotient",
+        "math.seq-rearrange-a-positive-root-equation-as-one-plus-a-reciprocal-and-iterate",
+        "math.seq-determine-which-root-sign-is-preserved-by-an-average-quotient-iteration",
+        "math.seq-count-optimal-three-peg-transfers-via-two-smaller-subproblems",
+        "math.seq-distinguish-a-skipped-date-from-a-missing-calendar-slot-when-indexing-annual-data",
+        "math.pepa-s2-annual-index",
+        "math.pepa-s2-discrete-step"
       ],
       "questions": [
         "math.seq-translate-an-indexed-record-between-a-table-a-graph-and-a-formula-without-extending-its-domain.q1",
@@ -25855,7 +25877,51 @@
         "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels.q4",
         "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth.q2",
         "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth.q4",
-        "math.seq-derive-the-ratio-update-for-a-positive-fibonacci-type-sequence-and-distinguish-a-candidate-limit-from-a-proof.q4"
+        "math.seq-derive-the-ratio-update-for-a-positive-fibonacci-type-sequence-and-distinguish-a-candidate-limit-from-a-proof.q4",
+        "math.separate-a-finite-sequence-pattern-from-a-rule-for-all-indices.pep-a-review-4-4a-basic",
+        "math.separate-a-finite-sequence-pattern-from-a-rule-for-all-indices.pep-a-review-4-4a-transfer",
+        "math.tile-a-fibonacci-rectangle-to-sum-squares-of-successive-terms.pep-s2-fib-tiles-basic",
+        "math.tile-a-fibonacci-rectangle-to-sum-squares-of-successive-terms.pep-s2-fib-tiles-transfer",
+        "math.seq-reverse-a-stacked-record-and-keep-its-level-labels.shs-sel1-arithmetic-progressions-p132-basic",
+        "math.seq-reverse-a-stacked-record-and-keep-its-level-labels.shs-sel1-arithmetic-progressions-p132-transfer",
+        "math.seq-count-point-array-growth-by-adding-a-border-once.shs-sel1-sequence-properties-and-recursion-p151-basic",
+        "math.seq-count-point-array-growth-by-adding-a-border-once.shs-sel1-sequence-properties-and-recursion-p151-transfer",
+        "math.seq-classify-nonstrict-and-strict-order-in-presence-of-ties.shs-sel1-sequence-properties-and-recursion-p152-basic",
+        "math.seq-classify-nonstrict-and-strict-order-in-presence-of-ties.shs-sel1-sequence-properties-and-recursion-p152-transfer",
+        "math.seq-check-parity-in-decaying-alternating-terms.shs-sel1-sequence-properties-and-recursion-p153-basic",
+        "math.seq-check-parity-in-decaying-alternating-terms.shs-sel1-sequence-properties-and-recursion-p153-transfer",
+        "math.seq-detect-a-plateau-of-maxima-from-a-zero-step-between-opposite-signs.shs-sel1-sequence-properties-and-recursion-p154-basic",
+        "math.seq-detect-a-plateau-of-maxima-from-a-zero-step-between-opposite-signs.shs-sel1-sequence-properties-and-recursion-p154-transfer",
+        "math.seq-find-the-positive-integer-indices-nearest-an-absolute-value-zero.shs-sel1-sequence-properties-and-recursion-p154-basic",
+        "math.seq-find-the-positive-integer-indices-nearest-an-absolute-value-zero.shs-sel1-sequence-properties-and-recursion-p154-transfer",
+        "math.seq-count-new-line-regions-by-distinct-crossings.shs-sel1-sequence-properties-and-recursion-p155-basic",
+        "math.seq-count-new-line-regions-by-distinct-crossings.shs-sel1-sequence-properties-and-recursion-p155-transfer",
+        "math.seq-collapse-a-sum-of-log-increments-by-cancelling-neighbouring-ratios.shs-sel1-sequence-properties-and-recursion-p157-basic",
+        "math.seq-collapse-a-sum-of-log-increments-by-cancelling-neighbouring-ratios.shs-sel1-sequence-properties-and-recursion-p157-transfer",
+        "math.seq-update-two-age-groups-with-a-delay-before-adding-their-totals.shs-sel1-sequence-properties-and-recursion-p157-basic",
+        "math.seq-update-two-age-groups-with-a-delay-before-adding-their-totals.shs-sel1-sequence-properties-and-recursion-p157-transfer",
+        "math.seq-invert-a-quadratic-term-rule-and-reject-nonpositive-or-fractional-indices.shs-sel1-sequence-properties-and-recursion-p159-basic",
+        "math.seq-invert-a-quadratic-term-rule-and-reject-nonpositive-or-fractional-indices.shs-sel1-sequence-properties-and-recursion-p159-transfer",
+        "math.seq-distinguish-new-and-cumulative-holes-in-a-repeated-grid-removal.shs-sel1-sequence-properties-and-recursion-p159-basic",
+        "math.seq-distinguish-new-and-cumulative-holes-in-a-repeated-grid-removal.shs-sel1-sequence-properties-and-recursion-p159-transfer",
+        "math.seq-build-a-coefficient-system-from-early-partial-sums.shs-sel1-induction-and-iteration-p165-basic",
+        "math.seq-build-a-coefficient-system-from-early-partial-sums.shs-sel1-induction-and-iteration-p165-transfer",
+        "math.seq-isolate-the-final-term-when-a-partial-sum-is-proportional-to-it.shs-sel1-induction-and-iteration-p168-basic",
+        "math.seq-isolate-the-final-term-when-a-partial-sum-is-proportional-to-it.shs-sel1-induction-and-iteration-p168-transfer",
+        "math.seq-update-a-root-estimate-by-averaging-it-with-the-complementary-quotient.shs-sel1-induction-and-iteration-p169-basic",
+        "math.seq-update-a-root-estimate-by-averaging-it-with-the-complementary-quotient.shs-sel1-induction-and-iteration-p169-transfer",
+        "math.seq-rearrange-a-positive-root-equation-as-one-plus-a-reciprocal-and-iterate.shs-sel1-induction-and-iteration-p171-basic",
+        "math.seq-rearrange-a-positive-root-equation-as-one-plus-a-reciprocal-and-iterate.shs-sel1-induction-and-iteration-p171-transfer",
+        "math.seq-determine-which-root-sign-is-preserved-by-an-average-quotient-iteration.shs-sel1-induction-and-iteration-p172-basic",
+        "math.seq-determine-which-root-sign-is-preserved-by-an-average-quotient-iteration.shs-sel1-induction-and-iteration-p172-transfer",
+        "math.seq-count-optimal-three-peg-transfers-via-two-smaller-subproblems.shs-sel1-induction-and-iteration-p175-basic",
+        "math.seq-count-optimal-three-peg-transfers-via-two-smaller-subproblems.shs-sel1-induction-and-iteration-p175-transfer",
+        "math.seq-distinguish-a-skipped-date-from-a-missing-calendar-slot-when-indexing-annual-data.shs-sel1-chapter-openings-p131-basic",
+        "math.seq-distinguish-a-skipped-date-from-a-missing-calendar-slot-when-indexing-annual-data.shs-sel1-chapter-openings-p131-transfer",
+        "math.pepa-s2-annual-index.pepa-selective-two-chapter-review-p1-basic",
+        "math.pepa-s2-annual-index.pepa-selective-two-chapter-review-p1-transfer",
+        "math.pepa-s2-discrete-step.pepa-selective-two-chapter-review-p9-basic",
+        "math.pepa-s2-discrete-step.pepa-selective-two-chapter-review-p9-transfer"
       ]
     },
     {
@@ -25867,7 +25933,11 @@
         "math.seq-prove-that-a-regularly-sampled-arithmetic-subsequence-uses-a-multiple-of-the-original-difference",
         "math.seq-test-membership-in-a-finite-arithmetic-sequence-via-an-integer-index-and-its-allowed-bounds",
         "math.seq-use-equal-index-sums-to-pair-terms-in-an-arithmetic-progression",
-        "math.sequence-arithmetic-difference"
+        "math.sequence-arithmetic-difference",
+        "math.seq-cancel-symmetric-terms-in-an-arithmetic-mean-of-two-expressions",
+        "math.seq-characterize-an-arithmetic-progression-by-all-interior-midpoint-identities",
+        "math.seq-convert-a-fractional-recurrence-into-equal-increments-of-reciprocals",
+        "math.pepa-s2-travel-fit"
       ],
       "questions": [
         "math.sequence-arithmetic-difference.q1",
@@ -25892,7 +25962,15 @@
         "math.seq-test-membership-in-a-finite-arithmetic-sequence-via-an-integer-index-and-its-allowed-bounds.q1",
         "math.seq-test-membership-in-a-finite-arithmetic-sequence-via-an-integer-index-and-its-allowed-bounds.q2",
         "math.seq-test-membership-in-a-finite-arithmetic-sequence-via-an-integer-index-and-its-allowed-bounds.q3",
-        "math.seq-test-membership-in-a-finite-arithmetic-sequence-via-an-integer-index-and-its-allowed-bounds.q4"
+        "math.seq-test-membership-in-a-finite-arithmetic-sequence-via-an-integer-index-and-its-allowed-bounds.q4",
+        "math.seq-cancel-symmetric-terms-in-an-arithmetic-mean-of-two-expressions.shs-sel1-arithmetic-progressions-p138-basic",
+        "math.seq-cancel-symmetric-terms-in-an-arithmetic-mean-of-two-expressions.shs-sel1-arithmetic-progressions-p138-transfer",
+        "math.seq-characterize-an-arithmetic-progression-by-all-interior-midpoint-identities.shs-sel1-arithmetic-progressions-p139-basic",
+        "math.seq-characterize-an-arithmetic-progression-by-all-interior-midpoint-identities.shs-sel1-arithmetic-progressions-p139-transfer",
+        "math.seq-convert-a-fractional-recurrence-into-equal-increments-of-reciprocals.shs-sel1-induction-and-iteration-p175-basic",
+        "math.seq-convert-a-fractional-recurrence-into-equal-increments-of-reciprocals.shs-sel1-induction-and-iteration-p175-transfer",
+        "math.pepa-s2-travel-fit.pepa-selective-two-chapter-review-p25-basic",
+        "math.pepa-s2-travel-fit.pepa-selective-two-chapter-review-p25-transfer"
       ]
     },
     {
@@ -25904,7 +25982,10 @@
         "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size",
         "math.seq-recognize-arithmetic-progression-partial-sums-as-pure-linear-quadratic-forms-with-a-zero-boundary",
         "math.seq-sum-an-inclusive-block-of-arithmetic-terms-with-its-actual-first-last-and-count",
-        "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts"
+        "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts",
+        "math.seq-select-the-right-arithmetic-sum-form-when-the-last-term-is-not-given",
+        "math.seq-recover-common-increment-from-two-prefix-averages",
+        "math.seq-deduce-an-arithmetic-sequence-of-prefix-averages-from-its-endpoints"
       ],
       "questions": [
         "math.seq-derive-the-arithmetic-finite-sum-by-pairing-forward-and-backward-orders-including-odd-lengths.q1",
@@ -25929,7 +26010,13 @@
         "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size.q4",
         "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size.q5",
         "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q2",
-        "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q4"
+        "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q4",
+        "math.seq-select-the-right-arithmetic-sum-form-when-the-last-term-is-not-given.shs-sel1-arithmetic-progressions-p136-basic",
+        "math.seq-select-the-right-arithmetic-sum-form-when-the-last-term-is-not-given.shs-sel1-arithmetic-progressions-p136-transfer",
+        "math.seq-recover-common-increment-from-two-prefix-averages.shs-sel1-arithmetic-progressions-p137-basic",
+        "math.seq-recover-common-increment-from-two-prefix-averages.shs-sel1-arithmetic-progressions-p137-transfer",
+        "math.seq-deduce-an-arithmetic-sequence-of-prefix-averages-from-its-endpoints.shs-sel1-induction-and-iteration-p174-basic",
+        "math.seq-deduce-an-arithmetic-sequence-of-prefix-averages-from-its-endpoints.shs-sel1-induction-and-iteration-p174-transfer"
       ]
     },
     {
@@ -25971,7 +26058,14 @@
         "math.seq-insert-real-geometric-means-and-check-the-sign-and-nonzero-conditions",
         "math.seq-separate-a-valid-geometric-progression-from-a-zero-absorbing-multiplicative-recurrence",
         "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations",
-        "math.seq-connect-positive-geometric-sequence-values-to-a-straight-log-plot-and-check-logging-prerequisites"
+        "math.seq-connect-positive-geometric-sequence-values-to-a-straight-log-plot-and-check-logging-prerequisites",
+        "math.seq-track-piece-count-and-unit-length-in-an-iterated-outline",
+        "math.seq-equal-index-sums-give-equal-products-in-a-geometric-progression",
+        "math.seq-distinguish-perimeter-and-area-ratios-in-nested-midpoint-squares",
+        "math.seq-multiply-two-geometric-sequences-termwise-and-audit-zero-sums",
+        "math.seq-deduce-a-radius-ratio-from-collinear-tangent-semicircle-centres",
+        "math.pepa-s2-ratio-observation",
+        "math.pepa-s2-period-count"
       ],
       "questions": [
         "math.geometric-sequence-ratio.q1",
@@ -25997,7 +26091,21 @@
         "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations.q2",
         "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations.q4",
         "math.seq-connect-positive-geometric-sequence-values-to-a-straight-log-plot-and-check-logging-prerequisites.q2",
-        "math.seq-connect-positive-geometric-sequence-values-to-a-straight-log-plot-and-check-logging-prerequisites.q4"
+        "math.seq-connect-positive-geometric-sequence-values-to-a-straight-log-plot-and-check-logging-prerequisites.q4",
+        "math.seq-track-piece-count-and-unit-length-in-an-iterated-outline.shs-sel1-geometric-progressions-p140-basic",
+        "math.seq-track-piece-count-and-unit-length-in-an-iterated-outline.shs-sel1-geometric-progressions-p140-transfer",
+        "math.seq-equal-index-sums-give-equal-products-in-a-geometric-progression.shs-sel1-geometric-progressions-p142-basic",
+        "math.seq-equal-index-sums-give-equal-products-in-a-geometric-progression.shs-sel1-geometric-progressions-p142-transfer",
+        "math.seq-distinguish-perimeter-and-area-ratios-in-nested-midpoint-squares.shs-sel1-geometric-progressions-p147-basic",
+        "math.seq-distinguish-perimeter-and-area-ratios-in-nested-midpoint-squares.shs-sel1-geometric-progressions-p147-transfer",
+        "math.seq-multiply-two-geometric-sequences-termwise-and-audit-zero-sums.shs-sel1-geometric-progressions-p148-basic",
+        "math.seq-multiply-two-geometric-sequences-termwise-and-audit-zero-sums.shs-sel1-geometric-progressions-p148-transfer",
+        "math.seq-deduce-a-radius-ratio-from-collinear-tangent-semicircle-centres.shs-sel1-geometric-progressions-p150-basic",
+        "math.seq-deduce-a-radius-ratio-from-collinear-tangent-semicircle-centres.shs-sel1-geometric-progressions-p150-transfer",
+        "math.pepa-s2-ratio-observation.pepa-selective-two-chapter-review-p27-basic",
+        "math.pepa-s2-ratio-observation.pepa-selective-two-chapter-review-p27-transfer",
+        "math.pepa-s2-period-count.pepa-selective-two-chapter-review-p31-basic",
+        "math.pepa-s2-period-count.pepa-selective-two-chapter-review-p31-transfer"
       ]
     },
     {
@@ -26011,7 +26119,13 @@
         "math.seq-predict-finite-geometric-sum-sign-and-parity-patterns-when-the-ratio-is-negative",
         "math.separate-repeated-square-area-sums-from-the-area-of-their-union",
         "math.seq-use-a-finite-geometric-sum-to-compare-first-hit-by-a-deadline-and-first-hit-at-an-exact-trial",
-        "math.seq-use-a-shifted-subtraction-to-sum-products-of-an-arithmetic-index-and-geometric-weights"
+        "math.seq-use-a-shifted-subtraction-to-sum-products-of-an-arithmetic-index-and-geometric-weights",
+        "math.track-the-number-of-growth-periods-for-staggered-equal-deposits",
+        "math.seq-separate-last-allocation-from-cumulative-geometric-demand",
+        "math.seq-balance-a-halving-remainder-against-accumulated-removal",
+        "math.seq-index-an-infinite-midpoint-triangle-sum-from-the-first-included-layer",
+        "math.seq-separate-the-original-drop-from-paired-bounce-distances",
+        "math.seq-transfer-a-radius-ratio-to-semicircle-arc-sums"
       ],
       "questions": [
         "math.seq-derive-the-finite-geometric-sum-by-shifting-the-multiplied-copy-and-separating-q-equals-one.q1",
@@ -26041,7 +26155,19 @@
         "math.seq-use-a-finite-geometric-sum-to-compare-first-hit-by-a-deadline-and-first-hit-at-an-exact-trial.q4",
         "math.seq-use-a-finite-geometric-sum-to-compare-first-hit-by-a-deadline-and-first-hit-at-an-exact-trial.q5",
         "math.seq-use-a-shifted-subtraction-to-sum-products-of-an-arithmetic-index-and-geometric-weights.q2",
-        "math.seq-use-a-shifted-subtraction-to-sum-products-of-an-arithmetic-index-and-geometric-weights.q4"
+        "math.seq-use-a-shifted-subtraction-to-sum-products-of-an-arithmetic-index-and-geometric-weights.q4",
+        "math.track-the-number-of-growth-periods-for-staggered-equal-deposits.pep-a-review-4-4c-basic",
+        "math.track-the-number-of-growth-periods-for-staggered-equal-deposits.pep-a-review-4-4c-transfer",
+        "math.seq-separate-last-allocation-from-cumulative-geometric-demand.shs-sel1-geometric-progressions-p143-basic",
+        "math.seq-separate-last-allocation-from-cumulative-geometric-demand.shs-sel1-geometric-progressions-p143-transfer",
+        "math.seq-balance-a-halving-remainder-against-accumulated-removal.shs-sel1-geometric-progressions-p145-basic",
+        "math.seq-balance-a-halving-remainder-against-accumulated-removal.shs-sel1-geometric-progressions-p145-transfer",
+        "math.seq-index-an-infinite-midpoint-triangle-sum-from-the-first-included-layer.shs-sel1-geometric-progressions-p148-basic",
+        "math.seq-index-an-infinite-midpoint-triangle-sum-from-the-first-included-layer.shs-sel1-geometric-progressions-p148-transfer",
+        "math.seq-separate-the-original-drop-from-paired-bounce-distances.shs-sel1-geometric-progressions-p149-basic",
+        "math.seq-separate-the-original-drop-from-paired-bounce-distances.shs-sel1-geometric-progressions-p149-transfer",
+        "math.seq-transfer-a-radius-ratio-to-semicircle-arc-sums.shs-sel1-geometric-progressions-p150-basic",
+        "math.seq-transfer-a-radius-ratio-to-semicircle-arc-sums.shs-sel1-geometric-progressions-p150-transfer"
       ]
     },
     {
@@ -26051,7 +26177,9 @@
         "math.geometric-sequence-ratio",
         "math.seq-compare-a-constant-additive-increment-with-a-constant-factor-using-normalized-observations",
         "math.seq-find-the-first-integer-period-to-cross-a-geometric-growth-or-decay-threshold",
-        "math.model-defective-unit-counts-with-geometric-output-and-a-changing-reject-rate"
+        "math.model-defective-unit-counts-with-geometric-output-and-a-changing-reject-rate",
+        "math.seq-recover-a-constant-per-period-reduction-from-terminal-fractions",
+        "math.pepa-s2-volume-share"
       ],
       "questions": [
         "math.seq-find-the-first-integer-period-to-cross-a-geometric-growth-or-decay-threshold.q1",
@@ -26062,7 +26190,11 @@
         "math.seq-find-the-first-integer-period-to-cross-a-geometric-growth-or-decay-threshold.q4",
         "math.seq-find-the-first-integer-period-to-cross-a-geometric-growth-or-decay-threshold.q5",
         "math.model-defective-unit-counts-with-geometric-output-and-a-changing-reject-rate.pep-s2-reject-count-basic",
-        "math.model-defective-unit-counts-with-geometric-output-and-a-changing-reject-rate.pep-s2-reject-count-transfer"
+        "math.model-defective-unit-counts-with-geometric-output-and-a-changing-reject-rate.pep-s2-reject-count-transfer",
+        "math.seq-recover-a-constant-per-period-reduction-from-terminal-fractions.shs-sel1-geometric-progressions-p149-basic",
+        "math.seq-recover-a-constant-per-period-reduction-from-terminal-fractions.shs-sel1-geometric-progressions-p149-transfer",
+        "math.pepa-s2-volume-share.pepa-selective-two-chapter-review-p39-basic",
+        "math.pepa-s2-volume-share.pepa-selective-two-chapter-review-p39-transfer"
       ]
     },
     {
@@ -26084,7 +26216,16 @@
         "math.seq-complete-an-inductive-sum-identity-by-adding-exactly-the-next-missing-term",
         "math.seq-match-the-number-of-initial-cases-to-the-step-size-or-number-of-predecessors-in-induction",
         "math.seq-prove-a-sequence-divisibility-invariant-by-exposing-the-previous-multiple-and-a-new-multiple",
-        "math.seq-verify-the-correct-first-index-and-arbitrary-step-in-a-mathematical-induction-proof"
+        "math.seq-verify-the-correct-first-index-and-arbitrary-step-in-a-mathematical-induction-proof",
+        "math.seq-locate-the-last-guaranteed-index-in-a-broken-induction-chain",
+        "math.seq-substitute-a-reciprocal-conjecture-into-the-correct-recursion-step",
+        "math.seq-diagnose-a-constant-error-that-survives-the-induction-step",
+        "math.seq-distinguish-a-direct-summation-from-a-proof-using-the-induction-hypothesis",
+        "math.seq-certify-a-fitted-sum-by-its-first-value-and-forward-difference",
+        "math.seq-match-expanded-endpoints-to-the-base-case-of-a-shifted-sum",
+        "math.seq-compare-overlapping-weighted-sums-after-the-index-advances",
+        "math.pepa-s2-induction-scope",
+        "math.pepa-s2-cancel-step"
       ],
       "questions": [
         "math.seq-verify-the-correct-first-index-and-arbitrary-step-in-a-mathematical-induction-proof.q1",
@@ -26108,7 +26249,25 @@
         "math.seq-prove-a-sequence-divisibility-invariant-by-exposing-the-previous-multiple-and-a-new-multiple.q3",
         "math.seq-prove-a-sequence-divisibility-invariant-by-exposing-the-previous-multiple-and-a-new-multiple.q4",
         "math.seq-verify-the-correct-first-index-and-arbitrary-step-in-a-mathematical-induction-proof.pep-a-book-section-transfer",
-        "math.seq-carry-an-inequality-through-induction-by-validating-the-order-and-the-index-dependent-margin.q4"
+        "math.seq-carry-an-inequality-through-induction-by-validating-the-order-and-the-index-dependent-margin.q4",
+        "math.seq-locate-the-last-guaranteed-index-in-a-broken-induction-chain.shs-sel1-induction-and-iteration-p161-basic",
+        "math.seq-locate-the-last-guaranteed-index-in-a-broken-induction-chain.shs-sel1-induction-and-iteration-p161-transfer",
+        "math.seq-substitute-a-reciprocal-conjecture-into-the-correct-recursion-step.shs-sel1-induction-and-iteration-p162-basic",
+        "math.seq-substitute-a-reciprocal-conjecture-into-the-correct-recursion-step.shs-sel1-induction-and-iteration-p162-transfer",
+        "math.seq-diagnose-a-constant-error-that-survives-the-induction-step.shs-sel1-induction-and-iteration-p164-basic",
+        "math.seq-diagnose-a-constant-error-that-survives-the-induction-step.shs-sel1-induction-and-iteration-p164-transfer",
+        "math.seq-distinguish-a-direct-summation-from-a-proof-using-the-induction-hypothesis.shs-sel1-induction-and-iteration-p164-basic",
+        "math.seq-distinguish-a-direct-summation-from-a-proof-using-the-induction-hypothesis.shs-sel1-induction-and-iteration-p164-transfer",
+        "math.seq-certify-a-fitted-sum-by-its-first-value-and-forward-difference.shs-sel1-induction-and-iteration-p166-basic",
+        "math.seq-certify-a-fitted-sum-by-its-first-value-and-forward-difference.shs-sel1-induction-and-iteration-p166-transfer",
+        "math.seq-match-expanded-endpoints-to-the-base-case-of-a-shifted-sum.shs-sel1-induction-and-iteration-p167-basic",
+        "math.seq-match-expanded-endpoints-to-the-base-case-of-a-shifted-sum.shs-sel1-induction-and-iteration-p167-transfer",
+        "math.seq-compare-overlapping-weighted-sums-after-the-index-advances.shs-sel1-induction-and-iteration-p168-basic",
+        "math.seq-compare-overlapping-weighted-sums-after-the-index-advances.shs-sel1-induction-and-iteration-p168-transfer",
+        "math.pepa-s2-induction-scope.pepa-selective-two-chapter-review-p44-basic",
+        "math.pepa-s2-induction-scope.pepa-selective-two-chapter-review-p44-transfer",
+        "math.pepa-s2-cancel-step.pepa-selective-two-chapter-review-p51-basic",
+        "math.pepa-s2-cancel-step.pepa-selective-two-chapter-review-p51-transfer"
       ]
     },
     {
@@ -26120,7 +26279,10 @@
         "math.diff-distinguish-a-derivative-function-from-its-value-at-one-coordinate-and-from-a-functions-height",
         "math.diff-interpret-the-units-and-signs-of-position-velocity-and-acceleration-derivatives",
         "math.diff-track-the-sign-of-a-secant-difference-quotient-when-the-moving-point-approaches-from-either-side",
-        "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units"
+        "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units",
+        "math.seq-recover-elapsed-time-before-comparing-unequally-spaced-records",
+        "math.pepa-s2-rates-unit",
+        "math.pepa-s2-slowing-rise"
       ],
       "questions": [
         "math.derivative-tangent-slope.q1",
@@ -26143,7 +26305,13 @@
         "math.diff-distinguish-a-derivative-function-from-its-value-at-one-coordinate-and-from-a-functions-height.q4",
         "math.derivative-tangent-slope.pep-a-book-section-transfer",
         "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units.q2",
-        "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units.q4"
+        "math.diff-use-a-differentiable-functions-tangent-as-a-local-linear-estimate-with-the-original-units.q4",
+        "math.seq-recover-elapsed-time-before-comparing-unequally-spaced-records.shs-sel1-chapter-openings-p131-basic",
+        "math.seq-recover-elapsed-time-before-comparing-unequally-spaced-records.shs-sel1-chapter-openings-p131-transfer",
+        "math.pepa-s2-rates-unit.pepa-selective-two-chapter-review-p58-basic",
+        "math.pepa-s2-rates-unit.pepa-selective-two-chapter-review-p58-transfer",
+        "math.pepa-s2-slowing-rise.pepa-selective-two-chapter-review-p88-basic",
+        "math.pepa-s2-slowing-rise.pepa-selective-two-chapter-review-p88-transfer"
       ]
     },
     {
@@ -26151,7 +26319,8 @@
       "outcome": "用左右差商的共同有限极限判断导数是否存在。",
       "topics": [
         "math.diff-simplify-a-definition-based-difference-quotient-before-taking-its-limit-at-zero",
-        "math.diff-test-whether-left-and-right-difference-quotients-approach-the-same-finite-number"
+        "math.diff-test-whether-left-and-right-difference-quotients-approach-the-same-finite-number",
+        "math.pepa-s2-chord-limit"
       ],
       "questions": [
         "math.diff-test-whether-left-and-right-difference-quotients-approach-the-same-finite-number.q2",
@@ -26159,7 +26328,9 @@
         "math.diff-test-whether-left-and-right-difference-quotients-approach-the-same-finite-number.q1",
         "math.diff-test-whether-left-and-right-difference-quotients-approach-the-same-finite-number.q3",
         "math.diff-test-whether-left-and-right-difference-quotients-approach-the-same-finite-number.q4",
-        "math.diff-test-whether-left-and-right-difference-quotients-approach-the-same-finite-number.q5"
+        "math.diff-test-whether-left-and-right-difference-quotients-approach-the-same-finite-number.q5",
+        "math.pepa-s2-chord-limit.pepa-selective-two-chapter-review-p62-basic",
+        "math.pepa-s2-chord-limit.pepa-selective-two-chapter-review-p62-transfer"
       ]
     },
     {
@@ -26170,7 +26341,8 @@
         "math.diff-construct-a-tangent-equation-from-the-actual-contact-point-and-its-derivative",
         "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate",
         "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate",
-        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback"
+        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback",
+        "math.pepa-s2-slope-rank"
       ],
       "questions": [
         "math.diff-construct-a-tangent-equation-from-the-actual-contact-point-and-its-derivative.q1",
@@ -26187,19 +26359,24 @@
         "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate.q2",
         "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate.q4",
         "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate.q5",
-        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback.q4"
+        "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback.q4",
+        "math.pepa-s2-slope-rank.pepa-selective-two-chapter-review-p70-basic",
+        "math.pepa-s2-slope-rank.pepa-selective-two-chapter-review-p70-transfer"
       ]
     },
     {
       "section": "选择性必修 · 主题一 函数 · 2 一元函数导数及其应用（2）导数运算①（第 38 页）",
       "outcome": "从定义构造差商，先在非零步长下化简再靠近零。",
       "topics": [
-        "math.diff-simplify-a-definition-based-difference-quotient-before-taking-its-limit-at-zero"
+        "math.diff-simplify-a-definition-based-difference-quotient-before-taking-its-limit-at-zero",
+        "math.pepa-s2-constant-motion"
       ],
       "questions": [
         "math.diff-simplify-a-definition-based-difference-quotient-before-taking-its-limit-at-zero.q2",
         "math.diff-simplify-a-definition-based-difference-quotient-before-taking-its-limit-at-zero.q3",
-        "math.diff-simplify-a-definition-based-difference-quotient-before-taking-its-limit-at-zero.q4"
+        "math.diff-simplify-a-definition-based-difference-quotient-before-taking-its-limit-at-zero.q4",
+        "math.pepa-s2-constant-motion.pepa-selective-two-chapter-review-p72-basic",
+        "math.pepa-s2-constant-motion.pepa-selective-two-chapter-review-p72-transfer"
       ]
     },
     {
@@ -26214,7 +26391,8 @@
         "math.diff-differentiate-logarithms-with-the-required-positive-input-and-the-correct-base-factor",
         "math.diff-differentiate-sine-and-cosine-with-a-radian-input-and-separate-their-sign-patterns",
         "math.diff-infer-unknown-coefficients-from-derivative-constraints-without-confusing-height-and-slope-information",
-        "math.diff-use-the-quotient-rule-with-the-correct-numerator-order-and-original-nonzero-denominator"
+        "math.diff-use-the-quotient-rule-with-the-correct-numerator-order-and-original-nonzero-denominator",
+        "math.pepa-s2-oscillation-scale"
       ],
       "questions": [
         "math.diff-differentiate-a-sum-or-difference-term-by-term-while-keeping-the-common-input-domain.q1",
@@ -26253,7 +26431,9 @@
         "math.diff-infer-unknown-coefficients-from-derivative-constraints-without-confusing-height-and-slope-information.q2",
         "math.diff-infer-unknown-coefficients-from-derivative-constraints-without-confusing-height-and-slope-information.q3",
         "math.diff-infer-unknown-coefficients-from-derivative-constraints-without-confusing-height-and-slope-information.q4",
-        "math.diff-derive-the-effect-of-changing-the-base-of-an-exponential-on-its-rate-per-current-level.q5"
+        "math.diff-derive-the-effect-of-changing-the-base-of-an-exponential-on-its-rate-per-current-level.q5",
+        "math.pepa-s2-oscillation-scale.pepa-selective-two-chapter-review-p80-basic",
+        "math.pepa-s2-oscillation-scale.pepa-selective-two-chapter-review-p80-transfer"
       ]
     },
     {
@@ -26278,7 +26458,8 @@
         "math.diff-find-a-parameter-range-for-a-cubic-to-be-increasing-by-checking-the-minimum-of-its-derivative",
         "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend",
         "math.diff-use-factor-multiplicity-to-check-whether-the-derivative-crosses-zero-or-only-touches-zero",
-        "math.diff-test-a-plot-based-monotonicity-conjecture-by-resolving-narrow-derivative-sign-changes"
+        "math.diff-test-a-plot-based-monotonicity-conjecture-by-resolving-narrow-derivative-sign-changes",
+        "math.pepa-s2-height-or-rate"
       ],
       "questions": [
         "math.diff-build-a-derivative-sign-table-by-splitting-at-critical-values-and-testing-each-interval.q1",
@@ -26310,7 +26491,9 @@
         "math.diff-build-a-derivative-sign-table-by-splitting-at-critical-values-and-testing-each-interval.pep-a-review-4-5b-transfer",
         "math.diff-test-a-plot-based-monotonicity-conjecture-by-resolving-narrow-derivative-sign-changes.q2",
         "math.diff-test-a-plot-based-monotonicity-conjecture-by-resolving-narrow-derivative-sign-changes.q4",
-        "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend.q4"
+        "math.diff-read-function-change-from-derivative-graph-height-and-read-steepness-change-from-its-trend.q4",
+        "math.pepa-s2-height-or-rate.pepa-selective-two-chapter-review-p84-basic",
+        "math.pepa-s2-height-or-rate.pepa-selective-two-chapter-review-p84-transfer"
       ]
     },
     {
@@ -26324,7 +26507,8 @@
         "math.diff-test-whether-a-bound-is-attained-when-an-endpoint-of-the-domain-is-open",
         "math.diff-maximize-speed-by-comparing-the-magnitude-of-velocity-at-the-valid-time-candidates",
         "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross",
-        "math.diff-distinguish-local-peaks-and-valleys-from-global-extreme-values-by-comparing-their-heights"
+        "math.diff-distinguish-local-peaks-and-valleys-from-global-extreme-values-by-comparing-their-heights",
+        "math.pepa-s2-exponential-sketch"
       ],
       "questions": [
         "math.diff-compare-original-function-values-at-endpoints-and-interior-critical-points-for-closed-interval-extrema.q1",
@@ -26352,7 +26536,9 @@
         "math.diff-distinguish-local-peaks-and-valleys-from-global-extreme-values-by-comparing-their-heights.q2",
         "math.diff-distinguish-local-peaks-and-valleys-from-global-extreme-values-by-comparing-their-heights.q4",
         "math.diff-maximize-speed-by-comparing-the-magnitude-of-velocity-at-the-valid-time-candidates.q4",
-        "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross.q4"
+        "math.diff-optimize-net-benefit-by-locating-where-the-marginal-benefit-and-marginal-cost-cross.q4",
+        "math.pepa-s2-exponential-sketch.pepa-selective-two-chapter-review-p95-basic",
+        "math.pepa-s2-exponential-sketch.pepa-selective-two-chapter-review-p95-transfer"
       ]
     },
     {
@@ -26374,7 +26560,11 @@
       "topics": [
         "math.svec-place-a-spatial-point-by-choosing-three-consistent-orthogonal-axes",
         "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame",
-        "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement"
+        "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement",
+        "math.svec-distinguish-the-foot-on-an-axis-from-the-foot-on-a-coordinate-plane",
+        "math.svec-audit-which-signs-flip-across-a-coordinate-plane-or-axis",
+        "math.pepa-s1-height-component",
+        "math.pepa-s1-dual-check"
       ],
       "questions": [
         "math.svec-place-a-spatial-point-by-choosing-three-consistent-orthogonal-axes.q1",
@@ -26387,7 +26577,15 @@
         "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame.q4",
         "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame.q5",
         "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement.q2",
-        "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement.q4"
+        "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement.q4",
+        "math.svec-distinguish-the-foot-on-an-axis-from-the-foot-on-a-coordinate-plane.shs-sel1-space-coordinates-p109-basic",
+        "math.svec-distinguish-the-foot-on-an-axis-from-the-foot-on-a-coordinate-plane.shs-sel1-space-coordinates-p109-transfer",
+        "math.svec-audit-which-signs-flip-across-a-coordinate-plane-or-axis.shs-sel1-space-coordinates-p110-basic",
+        "math.svec-audit-which-signs-flip-across-a-coordinate-plane-or-axis.shs-sel1-space-coordinates-p110-transfer",
+        "math.pepa-s1-height-component.pepa-selective-one-chapter-review-p1-basic",
+        "math.pepa-s1-height-component.pepa-selective-one-chapter-review-p1-transfer",
+        "math.pepa-s1-dual-check.pepa-selective-one-chapter-review-p50-basic",
+        "math.pepa-s1-dual-check.pepa-selective-one-chapter-review-p50-transfer"
       ]
     },
     {
@@ -26395,7 +26593,9 @@
       "outcome": "用底面位移和高度差两次勾股推导空间两点距离。",
       "topics": [
         "math.svec-derive-three-dimensional-point-distance-by-horizontal-then-vertical-pythagoras",
-        "math.svec-recover-a-spatial-coordinate-from-a-fixed-distance-and-a-side-condition"
+        "math.svec-recover-a-spatial-coordinate-from-a-fixed-distance-and-a-side-condition",
+        "math.svec-recover-a-box-edge-from-the-diagonal-and-two-axis-extents",
+        "math.pepa-s1-moving-gap"
       ],
       "questions": [
         "math.svec-derive-three-dimensional-point-distance-by-horizontal-then-vertical-pythagoras.q1",
@@ -26406,19 +26606,26 @@
         "math.svec-recover-a-spatial-coordinate-from-a-fixed-distance-and-a-side-condition.q1",
         "math.svec-recover-a-spatial-coordinate-from-a-fixed-distance-and-a-side-condition.q2",
         "math.svec-recover-a-spatial-coordinate-from-a-fixed-distance-and-a-side-condition.q3",
-        "math.svec-recover-a-spatial-coordinate-from-a-fixed-distance-and-a-side-condition.q4"
+        "math.svec-recover-a-spatial-coordinate-from-a-fixed-distance-and-a-side-condition.q4",
+        "math.svec-recover-a-box-edge-from-the-diagonal-and-two-axis-extents.shs-sel1-space-coordinates-p113-basic",
+        "math.svec-recover-a-box-edge-from-the-diagonal-and-two-axis-extents.shs-sel1-space-coordinates-p113-transfer",
+        "math.pepa-s1-moving-gap.pepa-selective-one-chapter-review-p44-basic",
+        "math.pepa-s1-moving-gap.pepa-selective-one-chapter-review-p44-transfer"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 1 空间向量与立体几何（2）空间向量及其运算①（第 41 页）",
       "outcome": "用首尾相接合成一条跨越多个平面的三维位移链。",
       "topics": [
-        "math.svec-translate-positions-through-a-noncoplanar-displacement-chain"
+        "math.svec-translate-positions-through-a-noncoplanar-displacement-chain",
+        "math.svec-rewrite-a-triangle-centroid-displacement-when-moving-the-origin-to-a-vertex"
       ],
       "questions": [
         "math.svec-translate-positions-through-a-noncoplanar-displacement-chain.q4",
         "math.svec-translate-positions-through-a-noncoplanar-displacement-chain.q1",
-        "math.svec-translate-positions-through-a-noncoplanar-displacement-chain.pep-a-review-3-1a-transfer"
+        "math.svec-translate-positions-through-a-noncoplanar-displacement-chain.pep-a-review-3-1a-transfer",
+        "math.svec-rewrite-a-triangle-centroid-displacement-when-moving-the-origin-to-a-vertex.shs-sel1-space-vectors-p106-basic",
+        "math.svec-rewrite-a-triangle-centroid-displacement-when-moving-the-origin-to-a-vertex.shs-sel1-space-vectors-p106-transfer"
       ]
     },
     {
@@ -26428,7 +26635,10 @@
         "math.svec-construct-a-spatial-diagonal-with-the-parallelepiped-sum-rule",
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane",
         "math.svec-translate-positions-through-a-noncoplanar-displacement-chain",
-        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane"
+        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane",
+        "math.svec-find-a-box-face-center-by-averaging-opposite-endpoint-coefficients",
+        "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps",
+        "math.pepa-s1-parallel-bridges"
       ],
       "questions": [
         "math.svec-construct-a-spatial-diagonal-with-the-parallelepiped-sum-rule.q1",
@@ -26443,7 +26653,13 @@
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane.q3",
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane.q4",
         "math.svec-construct-a-spatial-diagonal-with-the-parallelepiped-sum-rule.pep-a-book-section-transfer",
-        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane.q2"
+        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane.q2",
+        "math.svec-find-a-box-face-center-by-averaging-opposite-endpoint-coefficients.shs-sel1-space-vectors-p107-basic",
+        "math.svec-find-a-box-face-center-by-averaging-opposite-endpoint-coefficients.shs-sel1-space-vectors-p107-transfer",
+        "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps.shs-sel1-space-review-p128-basic",
+        "math.svec-subtract-fractional-edge-heights-before-combining-oblique-base-steps.shs-sel1-space-review-p128-transfer",
+        "math.pepa-s1-parallel-bridges.pepa-selective-one-chapter-review-p42-basic",
+        "math.pepa-s1-parallel-bridges.pepa-selective-one-chapter-review-p42-transfer"
       ]
     },
     {
@@ -26454,7 +26670,8 @@
         "math.svec-choose-a-spatial-basis-by-testing-a-third-direction-against-the-first-two",
         "math.svec-distinguish-coplanar-free-vectors-from-segments-drawn-in-different-places",
         "math.svec-recover-spatial-coefficients-in-a-nonorthogonal-basis-from-a-triangular-system",
-        "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change"
+        "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change",
+        "math.svec-decide-when-a-three-leg-route-can-be-drawn-in-one-plane"
       ],
       "questions": [
         "math.svec-choose-a-spatial-basis-by-testing-a-third-direction-against-the-first-two.q1",
@@ -26475,7 +26692,9 @@
         "math.svec-recover-spatial-coefficients-in-a-nonorthogonal-basis-from-a-triangular-system.q3",
         "math.svec-recover-spatial-coefficients-in-a-nonorthogonal-basis-from-a-triangular-system.q4",
         "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change.q2",
-        "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change.q4"
+        "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change.q4",
+        "math.svec-decide-when-a-three-leg-route-can-be-drawn-in-one-plane.shs-sel1-space-vectors-p95-basic",
+        "math.svec-decide-when-a-three-leg-route-can-be-drawn-in-one-plane.shs-sel1-space-vectors-p95-transfer"
       ]
     },
     {
@@ -26483,13 +26702,25 @@
       "outcome": "由空间闭合条件反求跨层路线的漏记位移。通过全部非零参照分量核对空间向量的比例与方向。",
       "topics": [
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane",
-        "math.svec-test-three-dimensional-direction-proportionality-including-zero-components"
+        "math.svec-test-three-dimensional-direction-proportionality-including-zero-components",
+        "math.svec-recover-signed-location-along-a-space-line-from-a-common-tail-ratio",
+        "math.svec-recover-an-unknown-start-from-a-directed-spatial-step",
+        "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment",
+        "math.pepa-s1-feature-order"
       ],
       "questions": [
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane.q2",
         "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.q2",
         "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.q3",
-        "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.q4"
+        "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.q4",
+        "math.svec-recover-signed-location-along-a-space-line-from-a-common-tail-ratio.shs-sel1-space-vectors-p100-basic",
+        "math.svec-recover-signed-location-along-a-space-line-from-a-common-tail-ratio.shs-sel1-space-vectors-p100-transfer",
+        "math.svec-recover-an-unknown-start-from-a-directed-spatial-step.shs-sel1-space-coordinates-p111-basic",
+        "math.svec-recover-an-unknown-start-from-a-directed-spatial-step.shs-sel1-space-coordinates-p111-transfer",
+        "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment.shs-sel1-space-review-p129-basic",
+        "math.svec-check-an-invariant-perpendicular-direction-over-an-entire-moving-segment.shs-sel1-space-review-p129-transfer",
+        "math.pepa-s1-feature-order.pepa-selective-one-chapter-review-p23-basic",
+        "math.pepa-s1-feature-order.pepa-selective-one-chapter-review-p23-transfer"
       ]
     },
     {
@@ -26499,7 +26730,12 @@
         "math.svec-recognize-when-a-nonorthogonal-or-unequally-scaled-frame-needs-weighted-dot-products",
         "math.svec-remove-orthogonal-spatial-components-selectively-when-computing-a-dot-product",
         "math.svec-solve-for-a-spatial-third-component-to-meet-a-dot-product-constraint",
-        "math.svec-use-three-axis-reversal-signs-to-audit-spatial-dot-products"
+        "math.svec-use-three-axis-reversal-signs-to-audit-spatial-dot-products",
+        "math.svec-choose-the-correct-sign-after-reversing-one-of-two-directed-segments",
+        "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products",
+        "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles",
+        "math.pepa-s1-cancelling-work",
+        "math.pepa-s1-segment-angle"
       ],
       "questions": [
         "math.svec-solve-for-a-spatial-third-component-to-meet-a-dot-product-constraint.q1",
@@ -26516,20 +26752,36 @@
         "math.svec-solve-for-a-spatial-third-component-to-meet-a-dot-product-constraint.q2",
         "math.svec-solve-for-a-spatial-third-component-to-meet-a-dot-product-constraint.q3",
         "math.svec-solve-for-a-spatial-third-component-to-meet-a-dot-product-constraint.q4",
-        "math.svec-use-three-axis-reversal-signs-to-audit-spatial-dot-products.q4"
+        "math.svec-use-three-axis-reversal-signs-to-audit-spatial-dot-products.q4",
+        "math.svec-choose-the-correct-sign-after-reversing-one-of-two-directed-segments.shs-sel1-space-vectors-p99-basic",
+        "math.svec-choose-the-correct-sign-after-reversing-one-of-two-directed-segments.shs-sel1-space-vectors-p99-transfer",
+        "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products.shs-sel1-space-review-p128-basic",
+        "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products.shs-sel1-space-review-p128-transfer",
+        "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles.shs-sel1-space-review-p129-basic",
+        "math.svec-find-obtuse-angle-windows-on-a-space-diagonal-without-including-right-angles.shs-sel1-space-review-p129-transfer",
+        "math.pepa-s1-cancelling-work.pepa-selective-one-chapter-review-p13-basic",
+        "math.pepa-s1-cancelling-work.pepa-selective-one-chapter-review-p13-transfer",
+        "math.pepa-s1-segment-angle.pepa-selective-one-chapter-review-p21-basic",
+        "math.pepa-s1-segment-angle.pepa-selective-one-chapter-review-p21-transfer"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 1 空间向量与立体几何（3）向量基本定理及坐标表示④（第 41 页）",
       "outcome": "沿给定轴投影后，用残量构造与轴垂直的空间向量。",
       "topics": [
-        "math.svec-separate-a-spatial-vector-into-an-axial-projection-and-a-perpendicular-remainder"
+        "math.svec-separate-a-spatial-vector-into-an-axial-projection-and-a-perpendicular-remainder",
+        "math.svec-project-both-endpoints-to-find-a-spatial-segments-planar-shadow",
+        "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis"
       ],
       "questions": [
         "math.svec-separate-a-spatial-vector-into-an-axial-projection-and-a-perpendicular-remainder.q1",
         "math.svec-separate-a-spatial-vector-into-an-axial-projection-and-a-perpendicular-remainder.q2",
         "math.svec-separate-a-spatial-vector-into-an-axial-projection-and-a-perpendicular-remainder.q3",
-        "math.svec-separate-a-spatial-vector-into-an-axial-projection-and-a-perpendicular-remainder.q4"
+        "math.svec-separate-a-spatial-vector-into-an-axial-projection-and-a-perpendicular-remainder.q4",
+        "math.svec-project-both-endpoints-to-find-a-spatial-segments-planar-shadow.shs-sel1-space-vectors-p102-basic",
+        "math.svec-project-both-endpoints-to-find-a-spatial-segments-planar-shadow.shs-sel1-space-vectors-p102-transfer",
+        "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis.shs-sel1-space-review-p127-basic",
+        "math.svec-keep-the-projected-arrow-when-reversing-the-reference-axis.shs-sel1-space-review-p127-transfer"
       ]
     },
     {
@@ -26566,7 +26818,10 @@
         "math.svec-classify-line-plane-relations-by-a-normal-dot-test-and-an-anchor-test",
         "math.svec-classify-two-space-lines-by-common-point-solvability-after-checking-directions",
         "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals",
-        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane"
+        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane",
+        "math.svec-distinguish-parallel-from-identical-planes-with-a-witness-point",
+        "math.svec-check-when-one-sample-represents-a-whole-line-to-plane-clearance",
+        "math.pepa-s1-normal-check"
       ],
       "questions": [
         "math.svec-classify-line-plane-relations-by-a-normal-dot-test-and-an-anchor-test.q1",
@@ -26581,7 +26836,13 @@
         "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals.q2",
         "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals.q3",
         "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals.q4",
-        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane.q4"
+        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane.q4",
+        "math.svec-distinguish-parallel-from-identical-planes-with-a-witness-point.shs-sel1-space-coordinates-p116-basic",
+        "math.svec-distinguish-parallel-from-identical-planes-with-a-witness-point.shs-sel1-space-coordinates-p116-transfer",
+        "math.svec-check-when-one-sample-represents-a-whole-line-to-plane-clearance.shs-sel1-space-coordinates-p118-basic",
+        "math.svec-check-when-one-sample-represents-a-whole-line-to-plane-clearance.shs-sel1-space-coordinates-p118-transfer",
+        "math.pepa-s1-normal-check.pepa-selective-one-chapter-review-p41-basic",
+        "math.pepa-s1-normal-check.pepa-selective-one-chapter-review-p41-transfer"
       ]
     },
     {
@@ -26591,7 +26852,9 @@
         "math.svec-derive-plane-plane-perpendicularity-by-finding-one-normal-as-an-in-plane-direction",
         "math.svec-prove-a-line-plane-parallelism-criterion-by-expressing-a-direction-in-the-plane",
         "math.svec-prove-line-plane-perpendicularity-using-dot-product-linearity-across-a-plane-basis",
-        "math.svec-prove-plane-plane-parallelism-by-annihilating-two-independent-directions"
+        "math.svec-prove-plane-plane-parallelism-by-annihilating-two-independent-directions",
+        "math.svec-audit-an-orthogonality-proof-for-two-independent-test-directions",
+        "math.svec-transfer-orthogonality-through-the-planar-shadow-of-an-oblique-segment"
       ],
       "questions": [
         "math.svec-prove-line-plane-perpendicularity-using-dot-product-linearity-across-a-plane-basis.q1",
@@ -26607,7 +26870,11 @@
         "math.svec-prove-plane-plane-parallelism-by-annihilating-two-independent-directions.q1",
         "math.svec-prove-plane-plane-parallelism-by-annihilating-two-independent-directions.q2",
         "math.svec-prove-plane-plane-parallelism-by-annihilating-two-independent-directions.q3",
-        "math.svec-prove-plane-plane-parallelism-by-annihilating-two-independent-directions.q4"
+        "math.svec-prove-plane-plane-parallelism-by-annihilating-two-independent-directions.q4",
+        "math.svec-audit-an-orthogonality-proof-for-two-independent-test-directions.shs-sel1-space-vectors-p104-basic",
+        "math.svec-audit-an-orthogonality-proof-for-two-independent-test-directions.shs-sel1-space-vectors-p104-transfer",
+        "math.svec-transfer-orthogonality-through-the-planar-shadow-of-an-oblique-segment.shs-sel1-space-coordinates-p114-basic",
+        "math.svec-transfer-orthogonality-through-the-planar-shadow-of-an-oblique-segment.shs-sel1-space-coordinates-p114-transfer"
       ]
     },
     {
@@ -26624,7 +26891,11 @@
         "math.svec-recover-an-unoriented-space-line-angle-from-the-absolute-normalized-dot-product",
         "math.svec-turn-a-signed-plane-equation-residual-into-perpendicular-distance-by-normalizing",
         "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle",
-        "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge"
+        "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge",
+        "math.svec-infer-pyramid-height-from-volume-before-finding-an-inclination",
+        "math.svec-track-the-zero-of-signed-distance-on-a-moving-edge",
+        "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation",
+        "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem"
       ],
       "questions": [
         "math.svec-measure-point-to-spatial-line-distance-by-the-norm-of-the-perpendicular-remainder.q1",
@@ -26670,20 +26941,40 @@
         "math.svec-choose-between-length-height-and-tilt-constraints-in-a-single-spatial-model.q5",
         "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge.q2",
         "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge.q4",
-        "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge.q5"
+        "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge.q5",
+        "math.svec-infer-pyramid-height-from-volume-before-finding-an-inclination.shs-sel1-space-coordinates-p123-basic",
+        "math.svec-infer-pyramid-height-from-volume-before-finding-an-inclination.shs-sel1-space-coordinates-p123-transfer",
+        "math.svec-track-the-zero-of-signed-distance-on-a-moving-edge.shs-sel1-space-coordinates-p124-basic",
+        "math.svec-track-the-zero-of-signed-distance-on-a-moving-edge.shs-sel1-space-coordinates-p124-transfer",
+        "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation.shs-sel1-space-review-p126-basic",
+        "math.svec-show-why-the-plane-anchor-can-move-in-a-distance-calculation.shs-sel1-space-review-p126-transfer",
+        "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem.shs-sel1-space-review-p127-basic",
+        "math.svec-recover-a-regular-pyramid-face-inclination-using-the-base-apothem.shs-sel1-space-review-p127-transfer"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（1）直线与方程①（第 42 页）",
       "outcome": "判断已知点、方向、截距或距离是否足以唯一确定平面直线。",
       "topics": [
-        "math.analytic-recognize-when-position-and-direction-data-determine-exactly-one-planar-line"
+        "math.analytic-recognize-when-position-and-direction-data-determine-exactly-one-planar-line",
+        "math.test-axis-intercepts-before-using-their-product-as-a-triangle-area",
+        "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes",
+        "math.select-a-line-equation-form-that-survives-the-given-data",
+        "math.translate-a-map-line-from-grid-units-to-ground-units-on-unequal-axes"
       ],
       "questions": [
         "math.analytic-recognize-when-position-and-direction-data-determine-exactly-one-planar-line.q1",
         "math.analytic-recognize-when-position-and-direction-data-determine-exactly-one-planar-line.q2",
         "math.analytic-recognize-when-position-and-direction-data-determine-exactly-one-planar-line.q3",
-        "math.analytic-recognize-when-position-and-direction-data-determine-exactly-one-planar-line.q4"
+        "math.analytic-recognize-when-position-and-direction-data-determine-exactly-one-planar-line.q4",
+        "math.test-axis-intercepts-before-using-their-product-as-a-triangle-area.shs-sel1-lines-p13-basic",
+        "math.test-axis-intercepts-before-using-their-product-as-a-triangle-area.shs-sel1-lines-p13-transfer",
+        "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes.shs-sel1-distance-p28-basic",
+        "math.convert-a-coordinate-curve-relation-to-a-motion-record-with-labeled-axes.shs-sel1-distance-p28-transfer",
+        "math.select-a-line-equation-form-that-survives-the-given-data.shs-sel1-distance-p30-basic",
+        "math.select-a-line-equation-form-that-survives-the-given-data.shs-sel1-distance-p30-transfer",
+        "math.translate-a-map-line-from-grid-units-to-ground-units-on-unequal-axes.shs-sel1-chapter-openings-p1-basic",
+        "math.translate-a-map-line-from-grid-units-to-ground-units-on-unequal-axes.shs-sel1-chapter-openings-p1-transfer"
       ]
     },
     {
@@ -26692,7 +26983,9 @@
       "topics": [
         "math.analytic-compute-a-line-slope-from-consistently-ordered-point-differences-and-check-verticality",
         "math.analytic-read-inclination-as-a-half-turn-and-connect-it-to-the-sign-of-slope",
-        "math.analytic-separate-the-coordinate-slope-from-the-visible-screen-angle-on-unequally-scaled-axes"
+        "math.analytic-separate-the-coordinate-slope-from-the-visible-screen-angle-on-unequally-scaled-axes",
+        "math.recover-a-missing-coordinate-by-checking-collinearity-and-the-anchor-point",
+        "math.bound-a-pencil-of-slopes-using-two-endpoints-on-a-vertical-segment"
       ],
       "questions": [
         "math.analytic-compute-a-line-slope-from-consistently-ordered-point-differences-and-check-verticality.q1",
@@ -26707,7 +27000,11 @@
         "math.analytic-separate-the-coordinate-slope-from-the-visible-screen-angle-on-unequally-scaled-axes.q3",
         "math.analytic-compute-a-line-slope-from-consistently-ordered-point-differences-and-check-verticality.q4",
         "math.analytic-separate-the-coordinate-slope-from-the-visible-screen-angle-on-unequally-scaled-axes.q4",
-        "math.analytic-separate-the-coordinate-slope-from-the-visible-screen-angle-on-unequally-scaled-axes.q5"
+        "math.analytic-separate-the-coordinate-slope-from-the-visible-screen-angle-on-unequally-scaled-axes.q5",
+        "math.recover-a-missing-coordinate-by-checking-collinearity-and-the-anchor-point.shs-sel1-lines-p4-basic",
+        "math.recover-a-missing-coordinate-by-checking-collinearity-and-the-anchor-point.shs-sel1-lines-p4-transfer",
+        "math.bound-a-pencil-of-slopes-using-two-endpoints-on-a-vertical-segment.shs-sel1-lines-p5-basic",
+        "math.bound-a-pencil-of-slopes-using-two-endpoints-on-a-vertical-segment.shs-sel1-lines-p5-transfer"
       ]
     },
     {
@@ -26716,7 +27013,10 @@
       "topics": [
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions",
         "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction",
-        "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets"
+        "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets",
+        "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal",
+        "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines",
+        "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical"
       ],
       "questions": [
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q1",
@@ -26725,7 +27025,13 @@
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q2",
         "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.q2",
         "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.q4",
-        "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.q2"
+        "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.q2",
+        "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal.shs-sel1-position-p19-basic",
+        "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal.shs-sel1-position-p19-transfer",
+        "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines.shs-sel1-position-p21-basic",
+        "math.use-absolute-normal-dot-product-for-the-acute-angle-of-two-planar-lines.shs-sel1-position-p21-transfer",
+        "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical.shs-sel1-position-p22-basic",
+        "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical.shs-sel1-position-p22-transfer"
       ]
     },
     {
@@ -26737,7 +27043,14 @@
         "math.analytic-read-a-planar-line-normal-and-direction-from-the-general-equation-coefficients",
         "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets",
         "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings",
-        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy"
+        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy",
+        "math.recover-an-initial-value-from-a-later-reading-and-a-signed-rate",
+        "math.form-a-triangle-median-line-through-the-opposite-midpoint",
+        "math.locate-a-fixed-point-of-lines-by-separating-a-free-parameter",
+        "math.write-a-perpendicular-bisector-using-a-midpoint-and-segment-normal",
+        "math.convert-a-planar-direction-vector-to-a-normal-for-a-line-through-a-point",
+        "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes",
+        "math.pepa-s1-elastic-origin"
       ],
       "questions": [
         "math.analytic-build-a-point-slope-line-equation-and-handle-the-vertical-case-with-its-coordinate-constraint.q1",
@@ -26757,7 +27070,21 @@
         "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings.q4",
         "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings.q5",
         "math.analytic-derive-a-two-point-equation-by-cross-multiplying-direction-proportionality.q4",
-        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy.q2"
+        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy.q2",
+        "math.recover-an-initial-value-from-a-later-reading-and-a-signed-rate.shs-sel1-lines-p7-basic",
+        "math.recover-an-initial-value-from-a-later-reading-and-a-signed-rate.shs-sel1-lines-p7-transfer",
+        "math.form-a-triangle-median-line-through-the-opposite-midpoint.shs-sel1-lines-p10-basic",
+        "math.form-a-triangle-median-line-through-the-opposite-midpoint.shs-sel1-lines-p10-transfer",
+        "math.locate-a-fixed-point-of-lines-by-separating-a-free-parameter.shs-sel1-lines-p11-basic",
+        "math.locate-a-fixed-point-of-lines-by-separating-a-free-parameter.shs-sel1-lines-p11-transfer",
+        "math.write-a-perpendicular-bisector-using-a-midpoint-and-segment-normal.shs-sel1-lines-p14-basic",
+        "math.write-a-perpendicular-bisector-using-a-midpoint-and-segment-normal.shs-sel1-lines-p14-transfer",
+        "math.convert-a-planar-direction-vector-to-a-normal-for-a-line-through-a-point.shs-sel1-lines-p15-basic",
+        "math.convert-a-planar-direction-vector-to-a-normal-for-a-line-through-a-point.shs-sel1-lines-p15-transfer",
+        "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes.shs-sel1-distance-p31-basic",
+        "math.enumerate-intercept-signs-for-isosceles-right-triangles-on-the-axes.shs-sel1-distance-p31-transfer",
+        "math.pepa-s1-elastic-origin.pepa-selective-one-chapter-review-p67-basic",
+        "math.pepa-s1-elastic-origin.pepa-selective-one-chapter-review-p67-transfer"
       ]
     },
     {
@@ -26765,7 +27092,11 @@
       "outcome": "通过联立消元找到交点并把坐标代回两个式子。",
       "topics": [
         "math.analytic-solve-two-general-line-equations-for-their-common-point-and-verify-both-constraints",
-        "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection"
+        "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection",
+        "math.interpret-the-number-of-common-points-for-two-position-lines",
+        "math.test-concurrence-by-substituting-an-intersection-into-a-third-line",
+        "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path",
+        "math.check-a-road-intersection-against-both-segment-extents-in-a-coordinate-plan"
       ],
       "questions": [
         "math.analytic-solve-two-general-line-equations-for-their-common-point-and-verify-both-constraints.q1",
@@ -26776,7 +27107,15 @@
         "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.q1",
         "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.q2",
         "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.q3",
-        "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.q4"
+        "math.analytic-treat-a-zero-elimination-coefficient-as-a-separate-parameter-case-in-line-intersection.q4",
+        "math.interpret-the-number-of-common-points-for-two-position-lines.shs-sel1-position-p16-basic",
+        "math.interpret-the-number-of-common-points-for-two-position-lines.shs-sel1-position-p16-transfer",
+        "math.test-concurrence-by-substituting-an-intersection-into-a-third-line.shs-sel1-position-p23-basic",
+        "math.test-concurrence-by-substituting-an-intersection-into-a-third-line.shs-sel1-position-p23-transfer",
+        "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path.shs-sel1-position-p24-basic",
+        "math.find-a-reflection-point-by-unfolding-a-plane-mirror-path.shs-sel1-position-p24-transfer",
+        "math.check-a-road-intersection-against-both-segment-extents-in-a-coordinate-plan.shs-sel1-chapter-openings-p1-basic",
+        "math.check-a-road-intersection-against-both-segment-extents-in-a-coordinate-plan.shs-sel1-chapter-openings-p1-transfer"
       ]
     },
     {
@@ -26789,7 +27128,11 @@
         "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate",
         "math.analytic-turn-equal-planar-distances-from-two-sites-into-a-linear-bisector-equation",
         "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line",
-        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy"
+        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy",
+        "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance",
+        "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring",
+        "math.pepa-s1-perpendicular-gap",
+        "math.pepa-s1-height-area"
       ],
       "questions": [
         "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual.q1",
@@ -26816,7 +27159,15 @@
         "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line.q2",
         "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line.q5",
         "math.analytic-turn-equal-planar-distances-from-two-sites-into-a-linear-bisector-equation.q4",
-        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy.q4"
+        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy.q4",
+        "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance.shs-sel1-distance-p27-basic",
+        "math.retain-both-sides-when-recovering-a-coordinate-from-point-line-distance.shs-sel1-distance-p27-transfer",
+        "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring.shs-sel1-distance-p32-basic",
+        "math.test-whether-the-perpendicular-foot-lies-on-a-finite-segment-before-measuring.shs-sel1-distance-p32-transfer",
+        "math.pepa-s1-perpendicular-gap.pepa-selective-one-chapter-review-p74-basic",
+        "math.pepa-s1-perpendicular-gap.pepa-selective-one-chapter-review-p74-transfer",
+        "math.pepa-s1-height-area.pepa-selective-one-chapter-review-p77-basic",
+        "math.pepa-s1-height-area.pepa-selective-one-chapter-review-p77-transfer"
       ]
     },
     {
@@ -26831,7 +27182,13 @@
         "math.analytic-translate-a-circle-by-substituting-the-inverse-coordinate-shift-and-check-what-is-preserved",
         "math.analytic-use-the-diameter-dot-product-to-write-an-implicit-circle-and-check-its-endpoints",
         "math.analytic-use-the-isotropy-of-the-quadratic-part-as-a-necessary-check-for-a-genuine-circle",
-        "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case"
+        "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case",
+        "math.analytic-test-a-circle-equation-for-extra-points-after-multiplying-by-a-variable-factor",
+        "math.analytic-recover-the-standard-circle-equation-from-two-diameter-endpoints",
+        "math.analytic-convert-a-tangent-length-ratio-into-a-locus-using-squared-distances",
+        "math.analytic-decide-an-arrival-region-by-comparing-times-on-both-sides-of-a-distance-ratio-circle",
+        "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint",
+        "math.pepa-s1-midpoint-orbit"
       ],
       "questions": [
         "math.analytic-derive-a-circle-from-its-center-and-a-known-rim-point-while-rejecting-an-impossible-center.q1",
@@ -26869,7 +27226,19 @@
         "math.analytic-circle-center-radius.pep-a-review-3-2b-transfer",
         "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case.q2",
         "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case.q4",
-        "math.analytic-use-the-diameter-dot-product-to-write-an-implicit-circle-and-check-its-endpoints.q4"
+        "math.analytic-use-the-diameter-dot-product-to-write-an-implicit-circle-and-check-its-endpoints.q4",
+        "math.analytic-test-a-circle-equation-for-extra-points-after-multiplying-by-a-variable-factor.shs-sel1-circle-p34-basic",
+        "math.analytic-test-a-circle-equation-for-extra-points-after-multiplying-by-a-variable-factor.shs-sel1-circle-p34-transfer",
+        "math.analytic-recover-the-standard-circle-equation-from-two-diameter-endpoints.shs-sel1-circle-p35-basic",
+        "math.analytic-recover-the-standard-circle-equation-from-two-diameter-endpoints.shs-sel1-circle-p35-transfer",
+        "math.analytic-convert-a-tangent-length-ratio-into-a-locus-using-squared-distances.shs-sel1-circle-p44-basic",
+        "math.analytic-convert-a-tangent-length-ratio-into-a-locus-using-squared-distances.shs-sel1-circle-p44-transfer",
+        "math.analytic-decide-an-arrival-region-by-comparing-times-on-both-sides-of-a-distance-ratio-circle.shs-sel1-circle-p47-basic",
+        "math.analytic-decide-an-arrival-region-by-comparing-times-on-both-sides-of-a-distance-ratio-circle.shs-sel1-circle-p47-transfer",
+        "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint.shs-sel1-loci-p76-basic",
+        "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint.shs-sel1-loci-p76-transfer",
+        "math.pepa-s1-midpoint-orbit.pepa-selective-one-chapter-review-p87-basic",
+        "math.pepa-s1-midpoint-orbit.pepa-selective-one-chapter-review-p87-transfer"
       ]
     },
     {
@@ -26885,7 +27254,11 @@
         "math.analytic-write-a-circle-tangent-at-a-known-rim-point-with-a-radius-normal-even-when-it-is-vertical",
         "math.analytic-model-coverage-overlap-with-circle-boundaries-and-distinguish-two-areas-from-two-circumferences",
         "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction",
-        "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components"
+        "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components",
+        "math.analytic-recover-a-circle-parameter-from-a-secant-root-product-and-verify-distinct-intersections",
+        "math.analytic-restrict-an-exterior-secant-midpoint-locus-to-the-open-disk",
+        "math.analytic-locate-an-externally-tangent-center-on-the-ray-beyond-a-given-contact",
+        "math.pepa-s1-common-chord"
       ],
       "questions": [
         "math.analytic-use-a-normalized-center-to-line-residual-to-solve-a-parameter-dependent-circle-contact-condition.q1",
@@ -26924,20 +27297,31 @@
         "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction.q5",
         "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components.q2",
         "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components.q4",
-        "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction.q2"
+        "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction.q2",
+        "math.analytic-recover-a-circle-parameter-from-a-secant-root-product-and-verify-distinct-intersections.shs-sel1-circle-p38-basic",
+        "math.analytic-recover-a-circle-parameter-from-a-secant-root-product-and-verify-distinct-intersections.shs-sel1-circle-p38-transfer",
+        "math.analytic-restrict-an-exterior-secant-midpoint-locus-to-the-open-disk.shs-sel1-circle-p41-basic",
+        "math.analytic-restrict-an-exterior-secant-midpoint-locus-to-the-open-disk.shs-sel1-circle-p41-transfer",
+        "math.analytic-locate-an-externally-tangent-center-on-the-ray-beyond-a-given-contact.shs-sel1-circle-p45-basic",
+        "math.analytic-locate-an-externally-tangent-center-on-the-ray-beyond-a-given-contact.shs-sel1-circle-p45-transfer",
+        "math.pepa-s1-common-chord.pepa-selective-one-chapter-review-p98-basic",
+        "math.pepa-s1-common-chord.pepa-selective-one-chapter-review-p98-transfer"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（2）圆与方程③（第 43 页）",
       "outcome": "由对称端点与最高点拟合圆拱，再求实际支柱高度。",
       "topics": [
-        "math.analytic-reconstruct-an-arched-roof-from-symmetric-endpoints-and-a-crown-and-predict-a-support-height"
+        "math.analytic-reconstruct-an-arched-roof-from-symmetric-endpoints-and-a-crown-and-predict-a-support-height",
+        "math.analytic-limit-the-circle-branch-and-span-when-setting-out-a-minor-arc"
       ],
       "questions": [
         "math.analytic-reconstruct-an-arched-roof-from-symmetric-endpoints-and-a-crown-and-predict-a-support-height.q1",
         "math.analytic-reconstruct-an-arched-roof-from-symmetric-endpoints-and-a-crown-and-predict-a-support-height.q2",
         "math.analytic-reconstruct-an-arched-roof-from-symmetric-endpoints-and-a-crown-and-predict-a-support-height.q4",
-        "math.analytic-reconstruct-an-arched-roof-from-symmetric-endpoints-and-a-crown-and-predict-a-support-height.q5"
+        "math.analytic-reconstruct-an-arched-roof-from-symmetric-endpoints-and-a-crown-and-predict-a-support-height.q5",
+        "math.analytic-limit-the-circle-branch-and-span-when-setting-out-a-minor-arc.shs-sel1-circle-p36-basic",
+        "math.analytic-limit-the-circle-branch-and-span-when-setting-out-a-minor-arc.shs-sel1-circle-p36-transfer"
       ]
     },
     {
@@ -26945,7 +27329,8 @@
       "outcome": "从椭圆轨道的焦点出发，用轴端位置求最近和最远距离。",
       "topics": [
         "math.conic-distinguish-conic-sections-by-how-a-plane-meets-the-two-halves-and-generators-of-a-cone",
-        "math.conic-use-elliptic-focal-coordinate-extremes-to-find-nearest-and-farthest-orbit-positions"
+        "math.conic-use-elliptic-focal-coordinate-extremes-to-find-nearest-and-farthest-orbit-positions",
+        "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius"
       ],
       "questions": [
         "math.conic-use-elliptic-focal-coordinate-extremes-to-find-nearest-and-farthest-orbit-positions.q1",
@@ -26956,7 +27341,9 @@
         "math.conic-use-elliptic-focal-coordinate-extremes-to-find-nearest-and-farthest-orbit-positions.q2",
         "math.conic-use-elliptic-focal-coordinate-extremes-to-find-nearest-and-farthest-orbit-positions.q3",
         "math.conic-use-elliptic-focal-coordinate-extremes-to-find-nearest-and-farthest-orbit-positions.q4",
-        "math.conic-use-elliptic-focal-coordinate-extremes-to-find-nearest-and-farthest-orbit-positions.q5"
+        "math.conic-use-elliptic-focal-coordinate-extremes-to-find-nearest-and-farthest-orbit-positions.q5",
+        "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius.shs-sel1-ellipse-p53-basic",
+        "math.conic-reconstruct-orbital-axes-from-surface-altitudes-and-a-body-radius.shs-sel1-ellipse-p53-transfer"
       ]
     },
     {
@@ -26973,7 +27360,14 @@
         "math.conic-recover-ellipse-semiaxes-from-a-given-eccentricity-and-a-length-measurement",
         "math.conic-read-each-focal-distance-on-an-ellipse-from-the-signed-coordinate-along-its-major-axis",
         "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product",
-        "math.conic-test-both-axes-aligned-and-oblique-lines-for-real-intersections-with-an-ellipse"
+        "math.conic-test-both-axes-aligned-and-oblique-lines-for-real-intersections-with-an-ellipse",
+        "math.derive-an-ellipse-locus-by-scaling-one-coordinate-of-a-circle",
+        "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances",
+        "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex",
+        "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry",
+        "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing",
+        "math.conic-test-common-foci-by-axis-and-squared-focal-distance",
+        "math.pepa-s1-slope-holes"
       ],
       "questions": [
         "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.q1",
@@ -27017,7 +27411,21 @@
         "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.q2",
         "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.q4",
         "math.conic-test-both-axes-aligned-and-oblique-lines-for-real-intersections-with-an-ellipse.q2",
-        "math.conic-test-both-axes-aligned-and-oblique-lines-for-real-intersections-with-an-ellipse.q4"
+        "math.conic-test-both-axes-aligned-and-oblique-lines-for-real-intersections-with-an-ellipse.q4",
+        "math.derive-an-ellipse-locus-by-scaling-one-coordinate-of-a-circle.pep-s1-scale-circle-basic",
+        "math.derive-an-ellipse-locus-by-scaling-one-coordinate-of-a-circle.pep-s1-scale-circle-transfer",
+        "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances.shs-sel1-ellipse-p50-basic",
+        "math.conic-recover-an-ellipse-from-one-focal-pair-and-an-off-axis-point-by-summing-distances.shs-sel1-ellipse-p50-transfer",
+        "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex.shs-sel1-ellipse-p51-basic",
+        "math.conic-identify-the-equal-focal-distances-at-a-minor-axis-vertex.shs-sel1-ellipse-p51-transfer",
+        "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry.shs-sel1-ellipse-p54-basic",
+        "math.conic-verify-a-reflected-ray-at-a-minor-vertex-with-the-axis-tangent-and-symmetry.shs-sel1-ellipse-p54-transfer",
+        "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing.shs-sel1-ellipse-p55-basic",
+        "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing.shs-sel1-ellipse-p55-transfer",
+        "math.conic-test-common-foci-by-axis-and-squared-focal-distance.shs-sel1-conics-review-p91-basic",
+        "math.conic-test-common-foci-by-axis-and-squared-focal-distance.shs-sel1-conics-review-p91-transfer",
+        "math.pepa-s1-slope-holes.pepa-selective-one-chapter-review-p109-basic",
+        "math.pepa-s1-slope-holes.pepa-selective-one-chapter-review-p109-transfer"
       ]
     },
     {
@@ -27048,7 +27456,20 @@
         "math.conic-rotate-an-inverse-proportion-curve-to-reveal-a-rectangular-hyperbola",
         "math.conic-solve-an-ellipse-hyperbola-intersection-by-treating-the-two-squared-coordinates-as-unknowns",
         "math.conic-treat-an-asymptote-direction-as-a-linear-degeneration-when-intersecting-a-hyperbola",
-        "math.conic-verify-the-paired-directrix-of-an-ellipse-or-hyperbola-with-a-single-focal-distance-ratio"
+        "math.conic-verify-the-paired-directrix-of-an-ellipse-or-hyperbola-with-a-single-focal-distance-ratio",
+        "math.classify-a-parameterized-diagonal-conic-including-its-degenerate-levels",
+        "math.conic-correct-receiver-clock-offsets-before-choosing-a-delay-branch",
+        "math.conic-distinguish-hyperbola-vertices-from-conjugate-axis-endpoints",
+        "math.conic-bound-a-vertical-gap-to-an-asymptote-by-rationalizing",
+        "math.conic-test-concyclicity-of-two-perpendicular-hyperbola-focus-pairs",
+        "math.conic-locate-a-revolved-hyperbola-waist-and-distinguish-radius-from-diameter",
+        "math.conic-intersect-denominator-sign-constraints-for-a-vertical-hyperbola",
+        "math.conic-recover-both-axis-aligned-parabolas-from-one-off-axis-point",
+        "math.conic-find-a-focal-chord-length-from-the-sum-of-directrix-distances",
+        "math.switch-the-input-axis-to-read-a-sideways-parabola-as-a-function",
+        "math.distinguish-total-degree-two-from-having-two-separate-squared-variables",
+        "math.pepa-s1-secant-span",
+        "math.pepa-s1-sum-difference"
       ],
       "questions": [
         "math.conic-derive-the-hyperbola-standard-equation-from-a-signed-focal-difference-and-explain-its-positive-denominator.q1",
@@ -27133,7 +27554,33 @@
         "math.conic-treat-an-asymptote-direction-as-a-linear-degeneration-when-intersecting-a-hyperbola.q4",
         "math.conic-treat-an-asymptote-direction-as-a-linear-degeneration-when-intersecting-a-hyperbola.q5",
         "math.conic-verify-the-paired-directrix-of-an-ellipse-or-hyperbola-with-a-single-focal-distance-ratio.q2",
-        "math.conic-verify-the-paired-directrix-of-an-ellipse-or-hyperbola-with-a-single-focal-distance-ratio.q4"
+        "math.conic-verify-the-paired-directrix-of-an-ellipse-or-hyperbola-with-a-single-focal-distance-ratio.q4",
+        "math.classify-a-parameterized-diagonal-conic-including-its-degenerate-levels.pep-a-review-3-3c-basic",
+        "math.classify-a-parameterized-diagonal-conic-including-its-degenerate-levels.pep-a-review-3-3c-transfer",
+        "math.conic-correct-receiver-clock-offsets-before-choosing-a-delay-branch.shs-sel1-hyperbola-p58-basic",
+        "math.conic-correct-receiver-clock-offsets-before-choosing-a-delay-branch.shs-sel1-hyperbola-p58-transfer",
+        "math.conic-distinguish-hyperbola-vertices-from-conjugate-axis-endpoints.shs-sel1-hyperbola-p59-basic",
+        "math.conic-distinguish-hyperbola-vertices-from-conjugate-axis-endpoints.shs-sel1-hyperbola-p59-transfer",
+        "math.conic-bound-a-vertical-gap-to-an-asymptote-by-rationalizing.shs-sel1-hyperbola-p60-basic",
+        "math.conic-bound-a-vertical-gap-to-an-asymptote-by-rationalizing.shs-sel1-hyperbola-p60-transfer",
+        "math.conic-test-concyclicity-of-two-perpendicular-hyperbola-focus-pairs.shs-sel1-hyperbola-p62-basic",
+        "math.conic-test-concyclicity-of-two-perpendicular-hyperbola-focus-pairs.shs-sel1-hyperbola-p62-transfer",
+        "math.conic-locate-a-revolved-hyperbola-waist-and-distinguish-radius-from-diameter.shs-sel1-hyperbola-p63-basic",
+        "math.conic-locate-a-revolved-hyperbola-waist-and-distinguish-radius-from-diameter.shs-sel1-hyperbola-p63-transfer",
+        "math.conic-intersect-denominator-sign-constraints-for-a-vertical-hyperbola.shs-sel1-hyperbola-p64-basic",
+        "math.conic-intersect-denominator-sign-constraints-for-a-vertical-hyperbola.shs-sel1-hyperbola-p64-transfer",
+        "math.conic-recover-both-axis-aligned-parabolas-from-one-off-axis-point.shs-sel1-parabola-p68-basic",
+        "math.conic-recover-both-axis-aligned-parabolas-from-one-off-axis-point.shs-sel1-parabola-p68-transfer",
+        "math.conic-find-a-focal-chord-length-from-the-sum-of-directrix-distances.shs-sel1-parabola-p70-basic",
+        "math.conic-find-a-focal-chord-length-from-the-sum-of-directrix-distances.shs-sel1-parabola-p70-transfer",
+        "math.switch-the-input-axis-to-read-a-sideways-parabola-as-a-function.shs-sel1-chapter-openings-p33-basic",
+        "math.switch-the-input-axis-to-read-a-sideways-parabola-as-a-function.shs-sel1-chapter-openings-p33-transfer",
+        "math.distinguish-total-degree-two-from-having-two-separate-squared-variables.shs-sel1-chapter-openings-p33-basic",
+        "math.distinguish-total-degree-two-from-having-two-separate-squared-variables.shs-sel1-chapter-openings-p33-transfer",
+        "math.pepa-s1-secant-span.pepa-selective-one-chapter-review-p126-basic",
+        "math.pepa-s1-secant-span.pepa-selective-one-chapter-review-p126-transfer",
+        "math.pepa-s1-sum-difference.pepa-selective-one-chapter-review-p144-basic",
+        "math.pepa-s1-sum-difference.pepa-selective-one-chapter-review-p144-transfer"
       ]
     },
     {
@@ -27156,7 +27603,8 @@
         "math.conic-compute-vertical-clearance-inside-a-fitted-elliptical-opening-at-a-specified-offset",
         "math.conic-eliminate-time-from-an-ideal-horizontal-projectile-model-to-get-the-spatial-parabola-and-its-domain",
         "math.conic-predict-the-reflected-ray-or-backward-extension-from-the-correct-conic-mirror-model",
-        "math.conic-use-a-parabolic-profile-to-size-a-reflectors-focus-from-its-rim-diameter-and-depth"
+        "math.conic-use-a-parabolic-profile-to-size-a-reflectors-focus-from-its-rim-diameter-and-depth",
+        "math.conic-check-a-reflector-source-offset-from-the-rim-and-its-reflection-data"
       ],
       "questions": [
         "math.conic-use-a-parabolic-profile-to-size-a-reflectors-focus-from-its-rim-diameter-and-depth.q1",
@@ -27179,20 +27627,37 @@
         "math.conic-eliminate-time-from-an-ideal-horizontal-projectile-model-to-get-the-spatial-parabola-and-its-domain.q4",
         "math.conic-predict-the-reflected-ray-or-backward-extension-from-the-correct-conic-mirror-model.q1",
         "math.conic-predict-the-reflected-ray-or-backward-extension-from-the-correct-conic-mirror-model.q2",
-        "math.conic-predict-the-reflected-ray-or-backward-extension-from-the-correct-conic-mirror-model.q4"
+        "math.conic-predict-the-reflected-ray-or-backward-extension-from-the-correct-conic-mirror-model.q4",
+        "math.conic-check-a-reflector-source-offset-from-the-rim-and-its-reflection-data.shs-sel1-parabola-p71-basic",
+        "math.conic-check-a-reflector-source-offset-from-the-rim-and-its-reflection-data.shs-sel1-parabola-p71-transfer"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（4）平面解析几何的形成与发展（选学）（第 43 页）",
-      "outcome": "用可核对的文献与一个自算例子解释解析几何方法的发展。 此处考查阅读或数学方法，另交文献阅读成果。",
+      "outcome": "用可核对的文献与一个自算例子解释解析几何方法的发展。 此处考查阅读或数学方法，另交文献阅读成果。用坐标翻译几何条件时，记录消元时采用的非零条件，并从点到解和从解到点两个方向核验范围。",
       "topics": [
-        "math.conic-reconstruct-an-analytic-geometry-argument-with-source-evidence-and-modern-coordinate-notation"
+        "math.conic-reconstruct-an-analytic-geometry-argument-with-source-evidence-and-modern-coordinate-notation",
+        "math.translate-geometric-hypotheses-and-conclusions-into-polynomial-conditions",
+        "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation",
+        "math.curve-test-both-inclusions-for-the-equation-of-a-locus",
+        "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof",
+        "math.pepa-s1-analytic-cycle"
       ],
       "questions": [
         "math.conic-reconstruct-an-analytic-geometry-argument-with-source-evidence-and-modern-coordinate-notation.q1",
         "math.conic-reconstruct-an-analytic-geometry-argument-with-source-evidence-and-modern-coordinate-notation.q2",
         "math.conic-reconstruct-an-analytic-geometry-argument-with-source-evidence-and-modern-coordinate-notation.q3",
-        "math.conic-reconstruct-an-analytic-geometry-argument-with-source-evidence-and-modern-coordinate-notation.q4"
+        "math.conic-reconstruct-an-analytic-geometry-argument-with-source-evidence-and-modern-coordinate-notation.q4",
+        "math.translate-geometric-hypotheses-and-conclusions-into-polynomial-conditions.pep-s1-geometry-proof-basic",
+        "math.translate-geometric-hypotheses-and-conclusions-into-polynomial-conditions.pep-s1-geometry-proof-transfer",
+        "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation.shs-sel1-distance-p29-basic",
+        "math.distinguish-a-geometric-locus-from-one-sample-satisfying-its-equation.shs-sel1-distance-p29-transfer",
+        "math.curve-test-both-inclusions-for-the-equation-of-a-locus.shs-sel1-loci-p74-basic",
+        "math.curve-test-both-inclusions-for-the-equation-of-a-locus.shs-sel1-loci-p74-transfer",
+        "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof.shs-sel1-conics-review-p93-basic",
+        "math.compare-conic-names-by-invariant-definition-and-evidence-of-proof.shs-sel1-conics-review-p93-transfer",
+        "math.pepa-s1-analytic-cycle.pepa-selective-one-chapter-review-p80-basic",
+        "math.pepa-s1-analytic-cycle.pepa-selective-one-chapter-review-p80-transfer"
       ]
     },
     {
@@ -27213,7 +27678,12 @@
         "math.count-set-up-complement-counting-for-several-simultaneous-failure-conditions-with-a-fixed-universe",
         "math.count-sum-index-weighted-binomial-coefficients-by-differentiating-or-counting-marked-members",
         "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity",
-        "math.count-count-subsets-by-propagating-equality-and-opposite-membership-through-linked-constraints"
+        "math.count-count-subsets-by-propagating-equality-and-opposite-membership-through-linked-constraints",
+        "math.pepa-s3-expand",
+        "math.pepa-s3-alternatives",
+        "math.pepa-s3-reserve",
+        "math.pepa-s3-module",
+        "math.pepa-s3-constrained"
       ],
       "questions": [
         "math.count-apply-the-sum-rule-using-categories-that-are-complete-and-pairwise-disjoint.q1",
@@ -27257,7 +27727,17 @@
         "math.count-count-subsets-by-propagating-equality-and-opposite-membership-through-linked-constraints.q4",
         "math.count-derive-pascals-recurrence-by-splitting-subsets-on-the-membership-of-one-fixed-element.q5",
         "math.count-prove-a-diagonal-sum-in-pascals-triangle-by-classifying-a-selection-by-its-largest-label.q2",
-        "math.count-sum-index-weighted-binomial-coefficients-by-differentiating-or-counting-marked-members.q2"
+        "math.count-sum-index-weighted-binomial-coefficients-by-differentiating-or-counting-marked-members.q2",
+        "math.pepa-s3-expand.pepa-selective-three-chapter-review-p1-basic",
+        "math.pepa-s3-expand.pepa-selective-three-chapter-review-p1-transfer",
+        "math.pepa-s3-alternatives.pepa-selective-three-chapter-review-p6-basic",
+        "math.pepa-s3-alternatives.pepa-selective-three-chapter-review-p6-transfer",
+        "math.pepa-s3-reserve.pepa-selective-three-chapter-review-p7-basic",
+        "math.pepa-s3-reserve.pepa-selective-three-chapter-review-p7-transfer",
+        "math.pepa-s3-module.pepa-selective-three-chapter-review-p9-basic",
+        "math.pepa-s3-module.pepa-selective-three-chapter-review-p9-transfer",
+        "math.pepa-s3-constrained.pepa-selective-three-chapter-review-p12-basic",
+        "math.pepa-s3-constrained.pepa-selective-three-chapter-review-p12-transfer"
       ]
     },
     {
@@ -27281,7 +27761,12 @@
         "math.count-count-unlabeled-groupings-only-by-dividing-for-groups-that-can-be-interchanged",
         "math.count-divide-labeled-arrangements-by-a-uniform-multiplicity-for-indistinguishable-items",
         "math.count-evaluate-empty-and-impossible-arrangements-and-cancel-factorial-ratios-before-multiplying",
-        "math.count-prove-combination-symmetry-by-taking-the-unselected-elements-as-the-complement"
+        "math.count-prove-combination-symmetry-by-taking-the-unselected-elements-as-the-complement",
+        "math.count-distinct-intersections-by-pairs-and-correct-for-parallelism-or-concurrence",
+        "math.pepa-s3-same-order",
+        "math.pepa-s3-rotation",
+        "math.pepa-s3-unique-sum",
+        "math.pepa-s3-pattern"
       ],
       "questions": [
         "math.count-derive-the-partial-permutation-product-from-decreasing-slot-choices.q1",
@@ -27343,7 +27828,17 @@
         "math.count-evaluate-empty-and-impossible-arrangements-and-cancel-factorial-ratios-before-multiplying.q4",
         "math.count-make-the-numerator-and-denominator-use-the-same-unordered-or-ordered-sample-space.q4",
         "math.count-prove-combination-symmetry-by-taking-the-unselected-elements-as-the-complement.q2",
-        "math.count-prove-combination-symmetry-by-taking-the-unselected-elements-as-the-complement.q4"
+        "math.count-prove-combination-symmetry-by-taking-the-unselected-elements-as-the-complement.q4",
+        "math.count-distinct-intersections-by-pairs-and-correct-for-parallelism-or-concurrence.pep-a-review-5-6b-basic",
+        "math.count-distinct-intersections-by-pairs-and-correct-for-parallelism-or-concurrence.pep-a-review-5-6b-transfer",
+        "math.pepa-s3-same-order.pepa-selective-three-chapter-review-p16-basic",
+        "math.pepa-s3-same-order.pepa-selective-three-chapter-review-p16-transfer",
+        "math.pepa-s3-rotation.pepa-selective-three-chapter-review-p17-basic",
+        "math.pepa-s3-rotation.pepa-selective-three-chapter-review-p17-transfer",
+        "math.pepa-s3-unique-sum.pepa-selective-three-chapter-review-p23-basic",
+        "math.pepa-s3-unique-sum.pepa-selective-three-chapter-review-p23-transfer",
+        "math.pepa-s3-pattern.pepa-selective-three-chapter-review-p37-basic",
+        "math.pepa-s3-pattern.pepa-selective-three-chapter-review-p37-transfer"
       ]
     },
     {
@@ -27363,7 +27858,9 @@
         "math.count-extract-a-coefficient-from-a-product-by-finding-all-exponent-pairs-that-hit-the-target",
         "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio",
         "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity",
-        "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof"
+        "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof",
+        "math.collect-the-target-power-in-a-product-by-matching-exponent-pairs",
+        "math.pepa-s3-audit"
       ],
       "questions": [
         "math.count-prove-the-binomial-theorem-by-choosing-which-factors-supply-the-second-addend.q1",
@@ -27408,7 +27905,11 @@
         "math.count-extract-a-coefficient-from-a-product-by-finding-all-exponent-pairs-that-hit-the-target.q5",
         "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity.q4",
         "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof.q2",
-        "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof.q4"
+        "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof.q4",
+        "math.collect-the-target-power-in-a-product-by-matching-exponent-pairs.pep-a-review-5-6c-basic",
+        "math.collect-the-target-power-in-a-product-by-matching-exponent-pairs.pep-a-review-5-6c-transfer",
+        "math.pepa-s3-audit.pepa-selective-three-chapter-review-p42-basic",
+        "math.pepa-s3-audit.pepa-selective-three-chapter-review-p42-transfer"
       ]
     },
     {
@@ -27449,12 +27950,15 @@
       "section": "选择性必修 · 主题三 概率与统计 · 2 概率（1）随机事件的条件概率②（第 46 页）",
       "outcome": "用已知条件前后的概率是否变化检验独立。",
       "topics": [
-        "math.rv-use-conditional-invariance-as-a-test-of-independence-with-positive-reference-probabilities"
+        "math.rv-use-conditional-invariance-as-a-test-of-independence-with-positive-reference-probabilities",
+        "math.pepa-s3-replace"
       ],
       "questions": [
         "math.rv-use-conditional-invariance-as-a-test-of-independence-with-positive-reference-probabilities.q1",
         "math.rv-use-conditional-invariance-as-a-test-of-independence-with-positive-reference-probabilities.q2",
-        "math.rv-use-conditional-invariance-as-a-test-of-independence-with-positive-reference-probabilities.q4"
+        "math.rv-use-conditional-invariance-as-a-test-of-independence-with-positive-reference-probabilities.q4",
+        "math.pepa-s3-replace.pepa-selective-three-chapter-review-p77-basic",
+        "math.pepa-s3-replace.pepa-selective-three-chapter-review-p77-transfer"
       ]
     },
     {
@@ -27707,7 +28211,8 @@
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals",
         "math.rv-interpret-the-normal-mean-and-standard-deviation-as-separate-location-and-spread-controls",
         "math.rv-standardize-a-normal-threshold-and-compare-relative-positions-on-a-common-scale",
-        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results"
+        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results",
+        "math.pepa-s3-limit"
       ],
       "questions": [
         "math.rv-interpret-the-normal-mean-and-standard-deviation-as-separate-location-and-spread-controls.q1",
@@ -27724,7 +28229,9 @@
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals.q3",
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals.q4",
         "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.q2",
-        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.q4"
+        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.q4",
+        "math.pepa-s3-limit.pepa-selective-three-chapter-review-p87-basic",
+        "math.pepa-s3-limit.pepa-selective-three-chapter-review-p87-transfer"
       ]
     },
     {
@@ -27740,7 +28247,8 @@
         "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations",
         "math.paired-test-the-influence-of-an-isolated-or-high-leverage-point-with-a-documented-sensitivity-check",
         "math.paired-track-how-unit-changes-reversed-scales-and-axis-exchanges-affect-the-sample-correlation",
-        "math.paired-validate-paired-observations-by-matching-entity-time-and-units-before-filtering-or-sorting"
+        "math.paired-validate-paired-observations-by-matching-entity-time-and-units-before-filtering-or-sorting",
+        "math.pepa-s3-align"
       ],
       "questions": [
         "math.paired-interpret-pearson-correlation-as-the-cosine-between-standardized-data-vectors.q1",
@@ -27780,7 +28288,9 @@
         "math.paired-track-how-unit-changes-reversed-scales-and-axis-exchanges-affect-the-sample-correlation.q3",
         "math.paired-track-how-unit-changes-reversed-scales-and-axis-exchanges-affect-the-sample-correlation.q4",
         "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations.q4",
-        "math.paired-distinguish-deterministic-function-values-from-statistical-association-under-repeated-inputs.q2"
+        "math.paired-distinguish-deterministic-function-values-from-statistical-association-under-repeated-inputs.q2",
+        "math.pepa-s3-align.pepa-selective-three-chapter-review-p92-basic",
+        "math.pepa-s3-align.pepa-selective-three-chapter-review-p92-transfer"
       ]
     },
     {
@@ -27788,14 +28298,20 @@
       "outcome": "用绝对值比较线性关联程度，再核对样本范围。区分相关的方向与因果解释。",
       "topics": [
         "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design",
-        "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations"
+        "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations",
+        "math.pepa-s3-context",
+        "math.pepa-s3-wear"
       ],
       "questions": [
         "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.q1",
         "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.q2",
         "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.q3",
         "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.q4",
-        "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations.q2"
+        "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations.q2",
+        "math.pepa-s3-context.pepa-selective-three-chapter-review-p102-basic",
+        "math.pepa-s3-context.pepa-selective-three-chapter-review-p102-transfer",
+        "math.pepa-s3-wear.pepa-selective-three-chapter-review-p140-basic",
+        "math.pepa-s3-wear.pepa-selective-three-chapter-review-p140-transfer"
       ]
     },
     {
@@ -27817,7 +28333,8 @@
         "math.paired-compute-and-interpret-a-coefficient-of-determination-relative-to-a-mean-only-baseline",
         "math.paired-derive-the-fit-through-the-origin-and-compare-it-to-the-unconstrained-line-on-the-same-data",
         "math.paired-distinguish-a-fanning-residual-spread-from-a-drift-in-residual-center",
-        "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect"
+        "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect",
+        "math.pepa-s3-sign"
       ],
       "questions": [
         "math.paired-choose-a-fit-by-comparing-residual-squares-and-check-why-signed-errors-can-cancel.q1",
@@ -27874,7 +28391,9 @@
         "math.paired-explain-and-audit-the-sample-centroid-constraint-and-zero-residual-sum-for-a-fit-with-intercept.q4",
         "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect.q4",
         "math.paired-verify-a-software-fit-by-recomputing-centered-sums-and-checking-which-rows-and-intercept-it-used.q4",
-        "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect.q2"
+        "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect.q2",
+        "math.pepa-s3-sign.pepa-selective-three-chapter-review-p108-basic",
+        "math.pepa-s3-sign.pepa-selective-three-chapter-review-p108-transfer"
       ]
     },
     {
@@ -27884,7 +28403,9 @@
         "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population",
         "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range",
         "math.paired-check-prediction-performance-on-unseen-pairs-and-compare-against-a-simple-baseline",
-        "math.paired-linearize-an-exponential-or-power-model-with-the-correct-logarithms-and-recheck-on-the-original-scale"
+        "math.paired-linearize-an-exponential-or-power-model-with-the-correct-logarithms-and-recheck-on-the-original-scale",
+        "math.pepa-s3-units",
+        "math.pepa-s3-rate"
       ],
       "questions": [
         "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.q1",
@@ -27895,7 +28416,11 @@
         "math.paired-check-prediction-performance-on-unseen-pairs-and-compare-against-a-simple-baseline.q2",
         "math.paired-check-prediction-performance-on-unseen-pairs-and-compare-against-a-simple-baseline.q4",
         "math.paired-linearize-an-exponential-or-power-model-with-the-correct-logarithms-and-recheck-on-the-original-scale.q4",
-        "math.paired-linearize-an-exponential-or-power-model-with-the-correct-logarithms-and-recheck-on-the-original-scale.q2"
+        "math.paired-linearize-an-exponential-or-power-model-with-the-correct-logarithms-and-recheck-on-the-original-scale.q2",
+        "math.pepa-s3-units.pepa-selective-three-chapter-review-p114-basic",
+        "math.pepa-s3-units.pepa-selective-three-chapter-review-p114-transfer",
+        "math.pepa-s3-rate.pepa-selective-three-chapter-review-p121-basic",
+        "math.pepa-s3-rate.pepa-selective-three-chapter-review-p121-transfer"
       ]
     },
     {
@@ -27943,7 +28468,8 @@
         "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance",
         "math.paired-state-the-null-and-alternative-for-a-two-category-independence-test-in-the-target-population",
         "math.paired-use-the-two-by-two-cross-product-shortcut-and-check-label-order-without-losing-association-direction",
-        "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples"
+        "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples",
+        "math.pepa-s3-evidence"
       ],
       "questions": [
         "math.paired-compare-a-two-by-two-independence-statistic-with-a-preselected-chi-square-critical-value.q1",
@@ -27978,7 +28504,9 @@
         "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance.q4",
         "math.paired-use-the-two-by-two-cross-product-shortcut-and-check-label-order-without-losing-association-direction.q4",
         "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples.q2",
-        "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples.q4"
+        "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples.q4",
+        "math.pepa-s3-evidence.pepa-selective-three-chapter-review-p134-basic",
+        "math.pepa-s3-evidence.pepa-selective-three-chapter-review-p134-transfer"
       ]
     },
     {
@@ -28196,12 +28724,15 @@
       "outcome": "将等差数列顺排、倒排相加推出前缀和，兼顾奇数项。将公比倍的副本错位相减求等比前缀和，单独处理公比为一。",
       "topics": [
         "math.seq-derive-the-arithmetic-finite-sum-by-pairing-forward-and-backward-orders-including-odd-lengths",
-        "math.seq-derive-the-finite-geometric-sum-by-shifting-the-multiplied-copy-and-separating-q-equals-one"
+        "math.seq-derive-the-finite-geometric-sum-by-shifting-the-multiplied-copy-and-separating-q-equals-one",
+        "math.seq-count-triangular-stacks-by-fitting-a-reversed-copy-into-a-rectangle"
       ],
       "questions": [
         "math.seq-derive-the-arithmetic-finite-sum-by-pairing-forward-and-backward-orders-including-odd-lengths.q3",
         "math.seq-derive-the-arithmetic-finite-sum-by-pairing-forward-and-backward-orders-including-odd-lengths.q1",
-        "math.seq-derive-the-finite-geometric-sum-by-shifting-the-multiplied-copy-and-separating-q-equals-one.q1"
+        "math.seq-derive-the-finite-geometric-sum-by-shifting-the-multiplied-copy-and-separating-q-equals-one.q1",
+        "math.seq-count-triangular-stacks-by-fitting-a-reversed-copy-into-a-rectangle.shs-sel1-arithmetic-progressions-p136-basic",
+        "math.seq-count-triangular-stacks-by-fitting-a-reversed-copy-into-a-rectangle.shs-sel1-arithmetic-progressions-p136-transfer"
       ]
     },
     {
@@ -28345,13 +28876,16 @@
       "topics": [
         "math.paired-compare-a-two-by-two-independence-statistic-with-a-preselected-chi-square-critical-value",
         "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design",
-        "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population"
+        "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population",
+        "math.pepa-s3-output"
       ],
       "questions": [
         "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.q3",
         "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.q1",
         "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.q1",
-        "math.paired-compare-a-two-by-two-independence-statistic-with-a-preselected-chi-square-critical-value.q1"
+        "math.paired-compare-a-two-by-two-independence-statistic-with-a-preselected-chi-square-critical-value.q1",
+        "math.pepa-s3-output.pepa-selective-three-chapter-review-p144-basic",
+        "math.pepa-s3-output.pepa-selective-three-chapter-review-p144-transfer"
       ]
     },
     {
@@ -28372,12 +28906,27 @@
       "outcome": "把成对数据预测做成可复核的小课题。把同一对象的重复测量放进同一数据分组再验证。",
       "topics": [
         "math.paired-design-a-reproducible-paired-data-prediction-project-from-measurement-protocol-to-a-locked-evaluation",
-        "math.paired-separate-data-by-independent-group-when-evaluating-predictions-for-unseen-objects"
+        "math.paired-separate-data-by-independent-group-when-evaluating-predictions-for-unseen-objects",
+        "math.pepa-s3-sample",
+        "math.pepa-s3-time",
+        "math.pepa-s3-holdout",
+        "math.pepa-s3-rows",
+        "math.pepa-s3-report"
       ],
       "questions": [
         "math.paired-design-a-reproducible-paired-data-prediction-project-from-measurement-protocol-to-a-locked-evaluation.q4",
         "math.paired-design-a-reproducible-paired-data-prediction-project-from-measurement-protocol-to-a-locked-evaluation.q1",
-        "math.paired-separate-data-by-independent-group-when-evaluating-predictions-for-unseen-objects.q2"
+        "math.paired-separate-data-by-independent-group-when-evaluating-predictions-for-unseen-objects.q2",
+        "math.pepa-s3-sample.pepa-selective-three-chapter-review-p94-basic",
+        "math.pepa-s3-sample.pepa-selective-three-chapter-review-p94-transfer",
+        "math.pepa-s3-time.pepa-selective-three-chapter-review-p120-basic",
+        "math.pepa-s3-time.pepa-selective-three-chapter-review-p120-transfer",
+        "math.pepa-s3-holdout.pepa-selective-three-chapter-review-p141-basic",
+        "math.pepa-s3-holdout.pepa-selective-three-chapter-review-p141-transfer",
+        "math.pepa-s3-rows.pepa-selective-three-chapter-review-p143-basic",
+        "math.pepa-s3-rows.pepa-selective-three-chapter-review-p143-transfer",
+        "math.pepa-s3-report.pepa-selective-three-chapter-review-p146-basic",
+        "math.pepa-s3-report.pepa-selective-three-chapter-review-p146-transfer"
       ]
     },
     {
@@ -28509,15 +29058,21 @@
     },
     {
       "section": "选修A类 · 微积分 1(1)（印刷第51页）",
-      "outcome": "解释任意误差带和“从某项起一直成立”的先后次序。",
+      "outcome": "解释任意误差带和“从某项起一直成立”的先后次序。从舍入边界确定容许误差。一次迭代达到精度，不足以说明以后各项都在误差带内。",
       "topics": [
-        "math.elective-read-the-eventually-for-all-terms-quantifier-in-a-sequence-limit"
+        "math.elective-read-the-eventually-for-all-terms-quantifier-in-a-sequence-limit",
+        "math.seq-check-a-decimal-root-approximation-by-squaring-its-two-rounding-boundaries",
+        "math.seq-compare-iterations-by-the-first-step-meeting-the-same-error-bound"
       ],
       "questions": [
         "math.elective-read-the-eventually-for-all-terms-quantifier-in-a-sequence-limit.q1",
         "math.elective-read-the-eventually-for-all-terms-quantifier-in-a-sequence-limit.q2",
         "math.elective-read-the-eventually-for-all-terms-quantifier-in-a-sequence-limit.q3",
-        "math.elective-read-the-eventually-for-all-terms-quantifier-in-a-sequence-limit.q4"
+        "math.elective-read-the-eventually-for-all-terms-quantifier-in-a-sequence-limit.q4",
+        "math.seq-check-a-decimal-root-approximation-by-squaring-its-two-rounding-boundaries.shs-sel1-induction-and-iteration-p170-basic",
+        "math.seq-check-a-decimal-root-approximation-by-squaring-its-two-rounding-boundaries.shs-sel1-induction-and-iteration-p170-transfer",
+        "math.seq-compare-iterations-by-the-first-step-meeting-the-same-error-bound.shs-sel1-induction-and-iteration-p172-basic",
+        "math.seq-compare-iterations-by-the-first-step-meeting-the-same-error-bound.shs-sel1-induction-and-iteration-p172-transfer"
       ]
     },
     {
@@ -28548,15 +29103,24 @@
     },
     {
       "section": "选修A类 · 微积分 1(4)（印刷第51页）",
-      "outcome": "求和、差、积、商的数列极限并检验商法则的条件。",
+      "outcome": "求和、差、积、商的数列极限并检验商法则的条件。把无穷等比和写成有限部分和的极限。首项非零时先检查公比绝对值是否小于一，再对部分和公式取极限。",
       "topics": [
-        "math.elective-apply-limit-arithmetic-only-when-input-limits-and-denominator-conditions-are-valid"
+        "math.elective-apply-limit-arithmetic-only-when-input-limits-and-denominator-conditions-are-valid",
+        "math.seq-check-absolute-ratio-before-summing-an-infinite-geometric-series",
+        "math.seq-split-the-fixed-decimal-prefix-before-summing-a-repeating-tail",
+        "math.seq-bound-a-snowflake-area-while-its-perimeter-grows"
       ],
       "questions": [
         "math.elective-apply-limit-arithmetic-only-when-input-limits-and-denominator-conditions-are-valid.q1",
         "math.elective-apply-limit-arithmetic-only-when-input-limits-and-denominator-conditions-are-valid.q2",
         "math.elective-apply-limit-arithmetic-only-when-input-limits-and-denominator-conditions-are-valid.q3",
-        "math.elective-apply-limit-arithmetic-only-when-input-limits-and-denominator-conditions-are-valid.q4"
+        "math.elective-apply-limit-arithmetic-only-when-input-limits-and-denominator-conditions-are-valid.q4",
+        "math.seq-check-absolute-ratio-before-summing-an-infinite-geometric-series.shs-sel1-geometric-progressions-p146-basic",
+        "math.seq-check-absolute-ratio-before-summing-an-infinite-geometric-series.shs-sel1-geometric-progressions-p146-transfer",
+        "math.seq-split-the-fixed-decimal-prefix-before-summing-a-repeating-tail.shs-sel1-geometric-progressions-p147-basic",
+        "math.seq-split-the-fixed-decimal-prefix-before-summing-a-repeating-tail.shs-sel1-geometric-progressions-p147-transfer",
+        "math.seq-bound-a-snowflake-area-while-its-perimeter-grows.shs-sel1-induction-and-iteration-p176-basic",
+        "math.seq-bound-a-snowflake-area-while-its-perimeter-grows.shs-sel1-induction-and-iteration-p176-transfer"
       ]
     },
     {
@@ -28953,12 +29517,30 @@
     },
     {
       "section": "选修A类 · 空间向量与代数 2(1)（印刷第53页）",
-      "outcome": "区分同形矩阵相加、数乘和行列配对的乘法，核验变换次序。",
+      "outcome": "区分同形矩阵相加、数乘和行列配对的乘法，核验变换次序。把向量按统一的字段次序写成列矩阵。用两个乘积是否都为单位矩阵检验互逆，按相反次序撤销连续变换。转移模型按出发组填列，并核对每列比例之和。",
       "topics": [
         "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match",
         "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order",
         "math.solve-planar-matrix-equality-by-matching-indexed-entries",
-        "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows"
+        "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows",
+        "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders",
+        "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps",
+        "math.build-a-two-state-transfer-matrix-from-origin-based-shares",
+        "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column",
+        "math.pep-a42-span-rotate-shear",
+        "math.pep-a42-span-swap-columns",
+        "math.pep-a42-span-grouping",
+        "math.pep-a42-span-entry-association",
+        "math.pep-a42-span-shear-power",
+        "math.pep-a42-span-order-witness",
+        "math.pep-a42-span-switched-pair",
+        "math.pep-a42-span-identity-map",
+        "math.pep-a42-span-cancel-projection",
+        "math.pep-a42-span-unique-inverse",
+        "math.pep-a42-span-self-inverse",
+        "math.pep-a42-span-inverse-row",
+        "math.pep-a42-span-two-region",
+        "math.align-corresponding-components-for-arithmetic-on-data-vectors"
       ],
       "questions": [
         "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order.q1",
@@ -28974,7 +29556,43 @@
         "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows.pep-a42-p12-basic",
         "math.apply-a-two-by-two-matrix-to-a-plane-column-vector-by-rows.pep-a42-p12-transfer",
         "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order.pep-a42-p32-basic",
-        "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order.pep-a42-p32-transfer"
+        "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order.pep-a42-p32-transfer",
+        "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders.pep-a42-p45-basic",
+        "math.verify-a-two-by-two-inverse-by-restoring-the-identity-in-both-orders.pep-a42-p45-transfer",
+        "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps.pep-a42-p49-basic",
+        "math.reverse-the-factor-order-when-undoing-two-invertible-planar-maps.pep-a42-p49-transfer",
+        "math.build-a-two-state-transfer-matrix-from-origin-based-shares.pep-a42-p73-basic",
+        "math.build-a-two-state-transfer-matrix-from-origin-based-shares.pep-a42-p73-transfer",
+        "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column.pep-a42-p56-basic",
+        "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column.pep-a42-p56-transfer",
+        "math.pep-a42-span-rotate-shear.pep-a42-span-page-guide-p30-basic",
+        "math.pep-a42-span-rotate-shear.pep-a42-span-page-guide-p30-transfer",
+        "math.pep-a42-span-swap-columns.pep-a42-span-page-guide-p33-basic",
+        "math.pep-a42-span-swap-columns.pep-a42-span-page-guide-p33-transfer",
+        "math.pep-a42-span-grouping.pep-a42-span-page-guide-p36-basic",
+        "math.pep-a42-span-grouping.pep-a42-span-page-guide-p36-transfer",
+        "math.pep-a42-span-entry-association.pep-a42-span-page-guide-p37-basic",
+        "math.pep-a42-span-entry-association.pep-a42-span-page-guide-p37-transfer",
+        "math.pep-a42-span-shear-power.pep-a42-span-page-guide-p38-basic",
+        "math.pep-a42-span-shear-power.pep-a42-span-page-guide-p38-transfer",
+        "math.pep-a42-span-order-witness.pep-a42-span-page-guide-p39-basic",
+        "math.pep-a42-span-order-witness.pep-a42-span-page-guide-p39-transfer",
+        "math.pep-a42-span-switched-pair.pep-a42-span-page-guide-p40-basic",
+        "math.pep-a42-span-switched-pair.pep-a42-span-page-guide-p40-transfer",
+        "math.pep-a42-span-identity-map.pep-a42-span-page-guide-p41-basic",
+        "math.pep-a42-span-identity-map.pep-a42-span-page-guide-p41-transfer",
+        "math.pep-a42-span-cancel-projection.pep-a42-span-page-guide-p42-basic",
+        "math.pep-a42-span-cancel-projection.pep-a42-span-page-guide-p42-transfer",
+        "math.pep-a42-span-unique-inverse.pep-a42-span-page-guide-p47-basic",
+        "math.pep-a42-span-unique-inverse.pep-a42-span-page-guide-p47-transfer",
+        "math.pep-a42-span-self-inverse.pep-a42-span-page-guide-p50-basic",
+        "math.pep-a42-span-self-inverse.pep-a42-span-page-guide-p50-transfer",
+        "math.pep-a42-span-inverse-row.pep-a42-span-page-guide-p51-basic",
+        "math.pep-a42-span-inverse-row.pep-a42-span-page-guide-p51-transfer",
+        "math.pep-a42-span-two-region.pep-a42-span-page-guide-p74-basic",
+        "math.pep-a42-span-two-region.pep-a42-span-page-guide-p74-transfer",
+        "math.align-corresponding-components-for-arithmetic-on-data-vectors.pep-s1-dimensions-basic",
+        "math.align-corresponding-components-for-arithmetic-on-data-vectors.pep-s1-dimensions-transfer"
       ]
     },
     {
@@ -28992,15 +29610,30 @@
     },
     {
       "section": "选修A类 · 空间向量与代数 2(3)（印刷第53页）",
-      "outcome": "利用行的性质计算低阶行列式并识别线性相关。",
+      "outcome": "利用行的性质计算低阶行列式并识别线性相关。用二阶行列式判断可逆性，再把求出的逆矩阵乘回原矩阵核验。",
       "topics": [
-        "math.elective-use-determinant-row-properties-to-evaluate-small-determinants-and-detect-dependent-rows"
+        "math.elective-use-determinant-row-properties-to-evaluate-small-determinants-and-detect-dependent-rows",
+        "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse",
+        "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse",
+        "math.expand-a-three-by-three-determinant-along-its-first-row",
+        "math.pep-a42-span-dependent-rows",
+        "math.pep-a42-span-parameter-det"
       ],
       "questions": [
         "math.elective-use-determinant-row-properties-to-evaluate-small-determinants-and-detect-dependent-rows.q1",
         "math.elective-use-determinant-row-properties-to-evaluate-small-determinants-and-detect-dependent-rows.q2",
         "math.elective-use-determinant-row-properties-to-evaluate-small-determinants-and-detect-dependent-rows.q3",
-        "math.elective-use-determinant-row-properties-to-evaluate-small-determinants-and-detect-dependent-rows.q4"
+        "math.elective-use-determinant-row-properties-to-evaluate-small-determinants-and-detect-dependent-rows.q4",
+        "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse.pep-a42-p53-basic",
+        "math.use-a-nonzero-two-by-two-determinant-to-construct-an-inverse.pep-a42-p53-transfer",
+        "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse.pep-a42-p60-basic",
+        "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse.pep-a42-p60-transfer",
+        "math.expand-a-three-by-three-determinant-along-its-first-row.pep-a42-p62-basic",
+        "math.expand-a-three-by-three-determinant-along-its-first-row.pep-a42-p62-transfer",
+        "math.pep-a42-span-dependent-rows.pep-a42-span-page-guide-p52-basic",
+        "math.pep-a42-span-dependent-rows.pep-a42-span-page-guide-p52-transfer",
+        "math.pep-a42-span-parameter-det.pep-a42-span-page-guide-p55-basic",
+        "math.pep-a42-span-parameter-det.pep-a42-span-page-guide-p55-transfer"
       ]
     },
     {
@@ -29021,12 +29654,15 @@
       "outcome": "用自由变量描述齐次系统的所有解，区分零解和非零解。",
       "topics": [
         "math.elective-separate-a-particular-solution-from-the-kernel-directions",
-        "math.elective-use-row-elimination-on-an-augmented-matrix-and-read-unique-free-or-inconsistent-solutions"
+        "math.elective-use-row-elimination-on-an-augmented-matrix-and-read-unique-free-or-inconsistent-solutions",
+        "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution"
       ],
       "questions": [
         "math.elective-use-row-elimination-on-an-augmented-matrix-and-read-unique-free-or-inconsistent-solutions.q4",
         "math.elective-separate-a-particular-solution-from-the-kernel-directions.q1",
-        "math.elective-separate-a-particular-solution-from-the-kernel-directions.q2"
+        "math.elective-separate-a-particular-solution-from-the-kernel-directions.q2",
+        "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution.pep-a42-p59-basic",
+        "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution.pep-a42-p59-transfer"
       ]
     },
     {
@@ -29130,7 +29766,13 @@
       "outcome": "在平面平移、旋转、反射中核验对应点和距离。",
       "topics": [
         "math.analytic-choose-a-coordinate-frame-that-uses-only-symmetries-actually-given-in-a-proof",
-        "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map"
+        "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map",
+        "math.pep-a42-span-half-turn",
+        "math.pep-a42-span-rotate-thirty",
+        "math.pep-a42-span-reflect-sum",
+        "math.pep-a42-span-square-angle",
+        "math.pep-a42-span-reflect-orientation",
+        "math.pep-a42-span-inverse-rotation"
       ],
       "questions": [
         "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map.q1",
@@ -29138,20 +29780,35 @@
         "math.analytic-choose-a-coordinate-frame-that-uses-only-symmetries-actually-given-in-a-proof.q1",
         "math.analytic-choose-a-coordinate-frame-that-uses-only-symmetries-actually-given-in-a-proof.q2",
         "math.analytic-choose-a-coordinate-frame-that-uses-only-symmetries-actually-given-in-a-proof.q3",
-        "math.analytic-choose-a-coordinate-frame-that-uses-only-symmetries-actually-given-in-a-proof.q4"
+        "math.analytic-choose-a-coordinate-frame-that-uses-only-symmetries-actually-given-in-a-proof.q4",
+        "math.pep-a42-span-half-turn.pep-a42-span-page-guide-p3-basic",
+        "math.pep-a42-span-half-turn.pep-a42-span-page-guide-p3-transfer",
+        "math.pep-a42-span-rotate-thirty.pep-a42-span-page-guide-p4-basic",
+        "math.pep-a42-span-rotate-thirty.pep-a42-span-page-guide-p4-transfer",
+        "math.pep-a42-span-reflect-sum.pep-a42-span-page-guide-p16-basic",
+        "math.pep-a42-span-reflect-sum.pep-a42-span-page-guide-p16-transfer",
+        "math.pep-a42-span-square-angle.pep-a42-span-page-guide-p21-basic",
+        "math.pep-a42-span-square-angle.pep-a42-span-page-guide-p21-transfer",
+        "math.pep-a42-span-reflect-orientation.pep-a42-span-page-guide-p25-basic",
+        "math.pep-a42-span-reflect-orientation.pep-a42-span-page-guide-p25-transfer",
+        "math.pep-a42-span-inverse-rotation.pep-a42-span-page-guide-p43-basic",
+        "math.pep-a42-span-inverse-rotation.pep-a42-span-page-guide-p43-transfer"
       ]
     },
     {
       "section": "选修A类 · 空间向量与代数 5(2)（印刷第54页）",
       "outcome": "用两次平面对称变换的复合、恒等与逆检验对称群。",
       "topics": [
-        "math.elective-check-closure-identity-and-inverses-for-symmetries-under-composition"
+        "math.elective-check-closure-identity-and-inverses-for-symmetries-under-composition",
+        "math.pep-a42-span-angle-sum"
       ],
       "questions": [
         "math.elective-check-closure-identity-and-inverses-for-symmetries-under-composition.q1",
         "math.elective-check-closure-identity-and-inverses-for-symmetries-under-composition.q2",
         "math.elective-check-closure-identity-and-inverses-for-symmetries-under-composition.q3",
-        "math.elective-check-closure-identity-and-inverses-for-symmetries-under-composition.q4"
+        "math.elective-check-closure-identity-and-inverses-for-symmetries-under-composition.q4",
+        "math.pep-a42-span-angle-sum.pep-a42-span-page-guide-p29-basic",
+        "math.pep-a42-span-angle-sum.pep-a42-span-page-guide-p29-transfer"
       ]
     },
     {
@@ -29161,7 +29818,8 @@
         "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map",
         "math.elective-test-a-square-matrix-for-orthogonality-and-use-its-transpose-for-the-inverse",
         "math.read-counterclockwise-planar-rotation-from-its-two-by-two-matrix",
-        "math.distinguish-axis-reflections-by-the-coordinate-kept-fixed"
+        "math.distinguish-axis-reflections-by-the-coordinate-kept-fixed",
+        "math.pep-a42-span-basis-columns"
       ],
       "questions": [
         "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map.q1",
@@ -29173,7 +29831,9 @@
         "math.read-counterclockwise-planar-rotation-from-its-two-by-two-matrix.pep-a42-p5-basic",
         "math.read-counterclockwise-planar-rotation-from-its-two-by-two-matrix.pep-a42-p5-transfer",
         "math.distinguish-axis-reflections-by-the-coordinate-kept-fixed.pep-a42-p6-basic",
-        "math.distinguish-axis-reflections-by-the-coordinate-kept-fixed.pep-a42-p6-transfer"
+        "math.distinguish-axis-reflections-by-the-coordinate-kept-fixed.pep-a42-p6-transfer",
+        "math.pep-a42-span-basis-columns.pep-a42-span-page-guide-p14-basic",
+        "math.pep-a42-span-basis-columns.pep-a42-span-page-guide-p14-transfer"
       ]
     },
     {
@@ -30214,7 +30874,8 @@
       "outcome": "说明无标签资料以距离或相似性分组的目的。",
       "topics": [
         "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
-        "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage"
+        "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage",
+        "math.assign-a-measurement-vector-to-fixed-reference-profiles-by-distance"
       ],
       "questions": [
         "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.q1",
@@ -30226,7 +30887,9 @@
         "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.q3",
         "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.q4",
         "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k3-basic",
-        "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k3-transfer"
+        "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.isl-k3-transfer",
+        "math.assign-a-measurement-vector-to-fixed-reference-profiles-by-distance.pep-s1-nearest-profile-basic",
+        "math.assign-a-measurement-vector-to-fixed-reference-profiles-by-distance.pep-s1-nearest-profile-transfer"
       ]
     },
     {
@@ -30319,14 +30982,29 @@
     },
     {
       "section": "选修B类 · 模型 1(2)（印刷第61页）",
-      "outcome": "比较平面各方向的线性变换效果，从矩阵读出坐标变化。",
+      "outcome": "比较平面各方向的线性变换效果，从矩阵读出坐标变化。用两个坐标单位向量的像还原矩阵。检验一条直线在变换下保持不变时，分别判断像点是否仍在直线上、是否与原点位重合。",
       "topics": [
         "math.elective-combine-matrices-entry-by-entry-only-when-their-roles-and-shapes-match",
         "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order",
         "math.infer-axis-stretch-factors-from-a-diagonal-planar-map",
         "math.recover-the-shared-coordinate-and-lost-direction-in-a-planar-projection",
         "math.infer-a-horizontal-shear-factor-from-level-and-displacement",
-        "math.reconstruct-the-image-of-a-unit-square-from-the-ordered-images-of-its-basis-edges"
+        "math.reconstruct-the-image-of-a-unit-square-from-the-ordered-images-of-its-basis-edges",
+        "math.transport-a-specified-linear-combination-through-a-planar-map",
+        "math.decide-if-a-whole-line-collapses-from-the-images-of-two-distinct-points",
+        "math.decide-whether-a-planar-rotation-has-a-real-eigendirection",
+        "math.pep-a42-span-coefficient-layout",
+        "math.pep-a42-span-scale-order",
+        "math.pep-a42-span-line-stretch",
+        "math.pep-a42-span-shear-area",
+        "math.pep-a42-span-vertical-shear",
+        "math.pep-a42-span-swept-segment",
+        "math.pep-a42-span-scaled-circle",
+        "math.pep-a42-span-compressed-turn",
+        "math.pep-a42-span-undo-shear",
+        "math.pep-a42-span-collision",
+        "math.pep-a42-span-invariant-axis",
+        "math.pep-a42-span-report-check"
       ],
       "questions": [
         "math.elective-multiply-compatible-matrices-by-row-column-pairing-and-respect-composition-order.q1",
@@ -30344,7 +31022,37 @@
         "math.infer-a-horizontal-shear-factor-from-level-and-displacement.pep-a42-p8-basic",
         "math.infer-a-horizontal-shear-factor-from-level-and-displacement.pep-a42-p8-transfer",
         "math.reconstruct-the-image-of-a-unit-square-from-the-ordered-images-of-its-basis-edges.pep-a42-p20-basic",
-        "math.reconstruct-the-image-of-a-unit-square-from-the-ordered-images-of-its-basis-edges.pep-a42-p20-transfer"
+        "math.reconstruct-the-image-of-a-unit-square-from-the-ordered-images-of-its-basis-edges.pep-a42-p20-transfer",
+        "math.transport-a-specified-linear-combination-through-a-planar-map.pep-a42-p17-basic",
+        "math.transport-a-specified-linear-combination-through-a-planar-map.pep-a42-p17-transfer",
+        "math.decide-if-a-whole-line-collapses-from-the-images-of-two-distinct-points.pep-a42-p19-basic",
+        "math.decide-if-a-whole-line-collapses-from-the-images-of-two-distinct-points.pep-a42-p19-transfer",
+        "math.decide-whether-a-planar-rotation-has-a-real-eigendirection.pep-a42-p66-basic",
+        "math.decide-whether-a-planar-rotation-has-a-real-eigendirection.pep-a42-p66-transfer",
+        "math.pep-a42-span-coefficient-layout.pep-a42-span-page-guide-p2-basic",
+        "math.pep-a42-span-coefficient-layout.pep-a42-span-page-guide-p2-transfer",
+        "math.pep-a42-span-scale-order.pep-a42-span-page-guide-p15-basic",
+        "math.pep-a42-span-scale-order.pep-a42-span-page-guide-p15-transfer",
+        "math.pep-a42-span-line-stretch.pep-a42-span-page-guide-p18-basic",
+        "math.pep-a42-span-line-stretch.pep-a42-span-page-guide-p18-transfer",
+        "math.pep-a42-span-shear-area.pep-a42-span-page-guide-p23-basic",
+        "math.pep-a42-span-shear-area.pep-a42-span-page-guide-p23-transfer",
+        "math.pep-a42-span-vertical-shear.pep-a42-span-page-guide-p24-basic",
+        "math.pep-a42-span-vertical-shear.pep-a42-span-page-guide-p24-transfer",
+        "math.pep-a42-span-swept-segment.pep-a42-span-page-guide-p27-basic",
+        "math.pep-a42-span-swept-segment.pep-a42-span-page-guide-p27-transfer",
+        "math.pep-a42-span-scaled-circle.pep-a42-span-page-guide-p28-basic",
+        "math.pep-a42-span-scaled-circle.pep-a42-span-page-guide-p28-transfer",
+        "math.pep-a42-span-compressed-turn.pep-a42-span-page-guide-p34-basic",
+        "math.pep-a42-span-compressed-turn.pep-a42-span-page-guide-p34-transfer",
+        "math.pep-a42-span-undo-shear.pep-a42-span-page-guide-p44-basic",
+        "math.pep-a42-span-undo-shear.pep-a42-span-page-guide-p44-transfer",
+        "math.pep-a42-span-collision.pep-a42-span-page-guide-p46-basic",
+        "math.pep-a42-span-collision.pep-a42-span-page-guide-p46-transfer",
+        "math.pep-a42-span-invariant-axis.pep-a42-span-page-guide-p63-basic",
+        "math.pep-a42-span-invariant-axis.pep-a42-span-page-guide-p63-transfer",
+        "math.pep-a42-span-report-check.pep-a42-span-page-guide-p77-basic",
+        "math.pep-a42-span-report-check.pep-a42-span-page-guide-p77-transfer"
       ]
     },
     {
@@ -30367,7 +31075,9 @@
       "outcome": "联系光学或轨迹情境，辨别二次曲线模型及其特征。",
       "topics": [
         "math.conic-predict-the-reflected-ray-or-backward-extension-from-the-correct-conic-mirror-model",
-        "math.conic-recover-the-parabola-vertex-axis-and-focus-from-an-axis-aligned-quadratic-translation"
+        "math.conic-recover-the-parabola-vertex-axis-and-focus-from-an-axis-aligned-quadratic-translation",
+        "math.conic-classify-sections-of-a-double-cone-by-axis-plane-angle",
+        "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix"
       ],
       "questions": [
         "math.conic-predict-the-reflected-ray-or-backward-extension-from-the-correct-conic-mirror-model.q1",
@@ -30378,7 +31088,11 @@
         "math.conic-recover-the-parabola-vertex-axis-and-focus-from-an-axis-aligned-quadratic-translation.q1",
         "math.conic-recover-the-parabola-vertex-axis-and-focus-from-an-axis-aligned-quadratic-translation.q2",
         "math.conic-recover-the-parabola-vertex-axis-and-focus-from-an-axis-aligned-quadratic-translation.q3",
-        "math.conic-recover-the-parabola-vertex-axis-and-focus-from-an-axis-aligned-quadratic-translation.q4"
+        "math.conic-recover-the-parabola-vertex-axis-and-focus-from-an-axis-aligned-quadratic-translation.q4",
+        "math.conic-classify-sections-of-a-double-cone-by-axis-plane-angle.shs-sel1-parabola-p73-basic",
+        "math.conic-classify-sections-of-a-double-cone-by-axis-plane-angle.shs-sel1-parabola-p73-transfer",
+        "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix.shs-sel1-loci-p87-basic",
+        "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix.shs-sel1-loci-p87-transfer"
       ]
     },
     {
@@ -30430,11 +31144,20 @@
     },
     {
       "section": "选修B类 · 模型 5(1)（印刷第62页）",
-      "outcome": "由平面运动的参数及取值区间还原可达轨迹。",
+      "outcome": "由平面运动的参数及取值区间还原可达轨迹。极坐标拓展中，把极角作为参数，以横纵投影还原坐标。约去极径前单独核验极点，检查转角范围和重复经过的位置。",
       "topics": [
         "math.analytic-connect-a-planar-line-parameter-to-real-motion-and-eliminate-it-without-losing-a-domain",
         "math.elective-recover-the-traced-arc-from-parametric-equations-with-its-time-domain-and-direction",
-        "math.elective-map-a-moving-midpoint-locus-and-its-reachable-arc"
+        "math.elective-map-a-moving-midpoint-locus-and-its-reachable-arc",
+        "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate",
+        "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle",
+        "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance",
+        "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine",
+        "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral",
+        "math.curve-project-a-polar-radius-onto-signed-cartesian-axes",
+        "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor",
+        "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius",
+        "math.pepa-s1-common-time"
       ],
       "questions": [
         "math.elective-recover-the-traced-arc-from-parametric-equations-with-its-time-domain-and-direction.q1",
@@ -30446,7 +31169,25 @@
         "math.analytic-connect-a-planar-line-parameter-to-real-motion-and-eliminate-it-without-losing-a-domain.q3",
         "math.analytic-connect-a-planar-line-parameter-to-real-motion-and-eliminate-it-without-losing-a-domain.q4",
         "math.elective-map-a-moving-midpoint-locus-and-its-reachable-arc.parametric-curves-p24-basic",
-        "math.elective-map-a-moving-midpoint-locus-and-its-reachable-arc.parametric-curves-p24-transfer"
+        "math.elective-map-a-moving-midpoint-locus-and-its-reachable-arc.parametric-curves-p24-transfer",
+        "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate.shs-sel1-loci-p77-basic",
+        "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate.shs-sel1-loci-p77-transfer",
+        "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle.shs-sel1-loci-p78-basic",
+        "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle.shs-sel1-loci-p78-transfer",
+        "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance.shs-sel1-loci-p81-basic",
+        "math.curve-locate-a-point-by-a-polar-axis-angle-and-distance.shs-sel1-loci-p81-transfer",
+        "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine.shs-sel1-loci-p82-basic",
+        "math.curve-recognize-a-diameter-circle-in-the-polar-equation-r-equals-k-cosine.shs-sel1-loci-p82-transfer",
+        "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral.shs-sel1-loci-p83-basic",
+        "math.curve-read-turn-spacing-from-a-constant-rate-polar-spiral.shs-sel1-loci-p83-transfer",
+        "math.curve-project-a-polar-radius-onto-signed-cartesian-axes.shs-sel1-loci-p84-basic",
+        "math.curve-project-a-polar-radius-onto-signed-cartesian-axes.shs-sel1-loci-p84-transfer",
+        "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor.shs-sel1-loci-p86-basic",
+        "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor.shs-sel1-loci-p86-transfer",
+        "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius.shs-sel1-loci-p88-basic",
+        "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius.shs-sel1-loci-p88-transfer",
+        "math.pepa-s1-common-time.pepa-selective-one-chapter-review-p68-basic",
+        "math.pepa-s1-common-time.pepa-selective-one-chapter-review-p68-transfer"
       ]
     },
     {
@@ -30470,7 +31211,9 @@
       "outcome": "解释参数单位、顺序与定义域，区分轨迹相交和同时到达。",
       "topics": [
         "math.analytic-connect-a-planar-line-parameter-to-real-motion-and-eliminate-it-without-losing-a-domain",
-        "math.elective-recover-the-traced-arc-from-parametric-equations-with-its-time-domain-and-direction"
+        "math.elective-recover-the-traced-arc-from-parametric-equations-with-its-time-domain-and-direction",
+        "math.curve-build-a-parametric-line-from-two-signed-component-speeds",
+        "math.clip-the-time-inside-a-moving-disk-to-the-observation-period"
       ],
       "questions": [
         "math.elective-recover-the-traced-arc-from-parametric-equations-with-its-time-domain-and-direction.q1",
@@ -30480,7 +31223,11 @@
         "math.analytic-connect-a-planar-line-parameter-to-real-motion-and-eliminate-it-without-losing-a-domain.q1",
         "math.analytic-connect-a-planar-line-parameter-to-real-motion-and-eliminate-it-without-losing-a-domain.q2",
         "math.analytic-connect-a-planar-line-parameter-to-real-motion-and-eliminate-it-without-losing-a-domain.q3",
-        "math.analytic-connect-a-planar-line-parameter-to-real-motion-and-eliminate-it-without-losing-a-domain.q4"
+        "math.analytic-connect-a-planar-line-parameter-to-real-motion-and-eliminate-it-without-losing-a-domain.q4",
+        "math.curve-build-a-parametric-line-from-two-signed-component-speeds.shs-sel1-loci-p80-basic",
+        "math.curve-build-a-parametric-line-from-two-signed-component-speeds.shs-sel1-loci-p80-transfer",
+        "math.clip-the-time-inside-a-moving-disk-to-the-observation-period.shs-sel1-conics-review-p92-basic",
+        "math.clip-the-time-inside-a-moving-disk-to-the-observation-period.shs-sel1-conics-review-p92-transfer"
       ]
     },
     {
@@ -30918,7 +31665,8 @@
       "topics": [
         "math.elective-match-survey-collection-methods-to-observable-behavior-stated-reasons-and-records",
         "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design",
-        "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion"
+        "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion",
+        "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year"
       ],
       "questions": [
         "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion.q1",
@@ -30932,7 +31680,9 @@
         "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.q1",
         "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.q2",
         "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.q3",
-        "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.q4"
+        "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.q4",
+        "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year.r118-p91-basic",
+        "math.elective-recalculate-a-year-to-year-difference-after-a-statistical-release-revises-one-year.r118-p91-transfer"
       ]
     },
     {
@@ -31230,11 +31980,18 @@
     },
     {
       "section": "选修E类 · 校本选修 大学先修（印刷第71页）",
-      "outcome": "在选定的微积分、线性代数或数理统计问题中核验定义与条件。",
+      "outcome": "在选定的微积分、线性代数或数理统计问题中核验定义与条件。线性代数拓展中，检验非零向量是否满足 Av＝λv。用特征方向分解初始状态，逐轮跟踪特征值幂，说明衰减分量何时趋于零。",
       "topics": [
         "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed",
         "math.elective-read-the-eventually-for-all-terms-quantifier-in-a-sequence-limit",
-        "math.elective-test-a-subspace-by-zero-and-closure"
+        "math.elective-test-a-subspace-by-zero-and-closure",
+        "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier",
+        "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant",
+        "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector",
+        "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector",
+        "math.propagate-a-linear-combination-of-two-plane-eigenvectors",
+        "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component",
+        "math.pep-a42-span-eigenscale"
       ],
       "questions": [
         "math.elective-read-the-eventually-for-all-terms-quantifier-in-a-sequence-limit.q1",
@@ -31246,7 +32003,21 @@
         "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.q1",
         "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.q2",
         "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.q3",
-        "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.q4"
+        "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.q4",
+        "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier.pep-a42-p64-basic",
+        "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier.pep-a42-p64-transfer",
+        "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant.pep-a42-p69-basic",
+        "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant.pep-a42-p69-transfer",
+        "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector.pep-a42-p70-basic",
+        "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector.pep-a42-p70-transfer",
+        "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector.pep-a42-p71-basic",
+        "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector.pep-a42-p71-transfer",
+        "math.propagate-a-linear-combination-of-two-plane-eigenvectors.pep-a42-p72-basic",
+        "math.propagate-a-linear-combination-of-two-plane-eigenvectors.pep-a42-p72-transfer",
+        "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component.pep-a42-p75-basic",
+        "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component.pep-a42-p75-transfer",
+        "math.pep-a42-span-eigenscale.pep-a42-span-page-guide-p65-basic",
+        "math.pep-a42-span-eigenscale.pep-a42-span-page-guide-p65-transfer"
       ]
     }
   ]
