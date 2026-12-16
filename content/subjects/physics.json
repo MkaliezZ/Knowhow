@@ -177913,15 +177913,15 @@
       "topic": "physics.explain-a-raster-field-by-tracing-a-moving-spot-through-successive-lines",
       "type": "choice",
       "transfer": false,
-      "prompt": "显示原理图中，一个光点刚扫完最上方的一行。若还有许多行等着扫描，这一刻可以说已经完成什么？",
+      "prompt": "图中光点扫完首行但尚未换行。电子束水平向右，磁场垂直屏幕向外。只考虑磁场力，电子偏向哪边？",
       "options": [
-        "一场，因为每次横向扫过就是一场",
-        "整个屏幕的每一点在这一瞬间都被光点同时照到",
-        "一行，尚未完成从最上到最下的一场"
+        "向下，尚未完成一场",
+        "向上，尚未完成一场",
+        "向上，已完成一场"
       ],
-      "correct": 2,
-      "hint": "注意教材用哪两个位置界定一场。",
-      "feedback": "扫完一行只覆盖屏的一部分。按照图示走过各行，从最上一行到最下一行才算一场。",
+      "correct": 1,
+      "hint": "先按正电荷判断再反向。",
+      "feedback": "先按正电荷判断再反向。正电荷受力向下，电子带负电，首行只是整场的一部分。",
       "figure": {
         "caption": "逐行扫描示意。实线从左到右依次扫过第一、第二、第三行，斜线表示换到下一行的路径。",
         "width": 308,
@@ -178014,15 +178014,15 @@
       "topic": "physics.explain-a-raster-field-by-tracing-a-moving-spot-through-successive-lines",
       "type": "choice",
       "transfer": true,
-      "prompt": "教学动画本来让光点逐行下移，每秒完整扫过50场。现在保留快速横向往返，却让光点始终停留在同一高度。最可能看到什么变化？",
+      "prompt": "逐行扫描每秒完成50场，每场有200行。电子束靠磁场偏转，若电子速度不变而偏转磁场反向，每秒行数和磁场力方向分别怎样？",
       "options": [
-        "因横向仍然很快，原来各行会继续被逐行扫亮",
-        "场数一定增加为原来的两倍，与光点是否下移无关",
-        "反复扫亮同一行，其余各行得不到这束光点的扫描"
+        "250行，力反向",
+        "10000行，力不变",
+        "10000行，力反向"
       ],
       "correct": 2,
-      "hint": "检查光点走过的位置集合是否还包括不同的行。",
-      "feedback": "整屏的视觉效果来自光点按次序到达许多行。只在同一高度横扫时，横向重复次数再多也不能覆盖其他行。"
+      "hint": "行数等于每场行数乘场频。",
+      "feedback": "行数等于每场行数乘场频。速度与电荷不变，磁场反向使非零磁场力反向。"
     },
     {
       "id": "physics.compare-induced-current-polarity-using-motion-and-field-reversal-in-a-generator-demo.index-s2-28-7e833-basic",
@@ -189452,32 +189452,30 @@
       "topic": "physics.separate-a-folklore-narrative-and-a-dated-measurement-in-a-space-exhibit",
       "transfer": false,
       "type": "choice",
-      "prompt": "展板有甲“古人想象过月宫”、乙“某图像档案标有月面区块和记录时刻”、丙“这个区块是不是一直这样”。哪条可直接作为核对某时刻外观的入口？",
+      "prompt": "展板将月宫故事和月球轨道观测分栏。要检验引力随距离变化的预测，还需哪组实测量？",
       "options": [
-        "甲，因为故事出现更早。",
-        "乙，因为有具体位置和记录时间的材料。",
-        "丙，因为疑问句本身就是证据。",
-        "三条等价，因为都提到月亮。"
+        "不同轨道的中心距和周期",
+        "展板尺寸和印刷日期",
+        "故事中的飞行时间"
       ],
-      "correct": 1,
-      "hint": "只问一时刻的可观察外观。",
-      "feedback": "图像档案可供核对当时外观；故事和疑问承担其他功能。"
+      "correct": 0,
+      "hint": "比较可计算的运动数据。",
+      "feedback": "比较可计算的运动数据。圆轨道的中心距和周期可用来求向心加速度。"
     },
     {
       "id": "physics.separate-a-folklore-narrative-and-a-dated-measurement-in-a-space-exhibit.r248-p85-transfer",
       "topic": "physics.separate-a-folklore-narrative-and-a-dated-measurement-in-a-space-exhibit",
       "transfer": true,
       "type": "choice",
-      "prompt": "策展稿引用同一张照片，写“这个地点在几千万年前也与今日完全一样”。怎样缩小标题范围？",
+      "prompt": "故事预言月球会偏离某位置。引力模型预测的方向与独立观测差0.2°，观测误差范围为±0.5°。哪项表述恰当？",
       "options": [
-        "写成“照片显示该观测时刻的地表外观”，将过去状态留待另证。",
-        "保留结论，因为照片的标题包括日期。",
-        "删去观测时刻，改称所有地点都一样。",
-        "增加两段传说就能验证照片外的年代。"
+        "已证明模型永远准确",
+        "这次观测与预测相容",
+        "已确认故事中的偏离"
       ],
-      "correct": 0,
-      "hint": "一条有日期的记录能代表哪段时间？",
-      "feedback": "记录时间限制结论，跨年代变化需要独立资料。"
+      "correct": 1,
+      "hint": "先比较偏差与误差范围。",
+      "feedback": "先比较偏差与误差范围。偏差未超出误差范围，单次相符也不能证明模型唯一。"
     },
     {
       "id": "physics.derive-time-ratios-from-unequal-swept-areas-on-the-same-ellipse.r248-p86-basic",
@@ -190266,32 +190264,30 @@
       "topic": "physics.match-a-space-history-milestone-with-the-type-of-surviving-evidence",
       "transfer": false,
       "type": "choice",
-      "prompt": "展板以甲轨道记录、乙地表图像、丙样品入库凭据三份材料做标签。哪条对应准确？",
+      "prompt": "展板有绕月记录、地表照片和样品清单。已知圆轨道半径，哪份记录能配合求环绕速率？",
       "options": [
-        "三份都证明有实物样品入库。",
-        "乙本身证明人回到地球。",
-        "甲证明已有轨道位置材料；乙支持所示地表外观；丙核对样品归档。",
-        "甲只证明展示厅的相机拍摄成功。"
+        "地表照片的拍摄日期",
+        "样品清单的质量",
+        "绕月记录中的周期"
       ],
       "correct": 2,
-      "hint": "区分位置、外观和实物这三类对象。",
-      "feedback": "材料能核验的对象不同，展板应对材料类型和成果动词分别标注。"
+      "hint": "一圈路程除以周期。",
+      "feedback": "一圈路程除以周期。圆轨道周长为2π乘半径。"
     },
     {
       "id": "physics.match-a-space-history-milestone-with-the-type-of-surviving-evidence.r248-p106-transfer",
       "topic": "physics.match-a-space-history-milestone-with-the-type-of-surviving-evidence",
       "transfer": true,
       "type": "choice",
-      "prompt": "两批虚构任务都附地表图。甲另外有可追踪样品编号，乙只有图像编号。若检索条件为“有实物归档证据”，应返回什么？",
+      "prompt": "档案列同一星球的两条圆轨道，乙的轨道半径为甲的4倍。按引力提供向心力的模型，乙速率是甲的多少？",
       "options": [
-        "甲乙都返回，因为所有相片都等同实物。",
-        "返回甲；乙图像资料可另作观察记录。",
-        "只返回乙，图像数更容易数。",
-        "两者都排除，因为资料来自假设故事。"
+        "一半",
+        "两倍",
+        "四分之一"
       ],
-      "correct": 1,
-      "hint": "要匹配的是图像记录，还是可追踪的样品档案？",
-      "feedback": "实物归档需要对应物件资料，有图仍不满足这一检索条件。"
+      "correct": 0,
+      "hint": "由引力和向心力相等可知速率平方与轨道半径成反比。",
+      "feedback": "由引力和向心力相等可知速率平方与轨道半径成反比。半径增为四倍，速率减半。"
     },
     {
       "id": "physics.identify-which-mass-radius-combination-a-surface-reading-can-constrain.r248-p108-basic",
@@ -193746,32 +193742,30 @@
       "topic": "physics.separate-an-observatory-s-planned-capability-from-a-dated-astronomy-result",
       "transfer": false,
       "type": "choice",
-      "prompt": "虚构展板收到三个档案，分别是早期项目提案、设施启用简讯和带日期及对象代码的发现公报。哪份能直接支撑“已记录到指定对象”？",
+      "prompt": "观测站的提案、启用公告和星系谱线实测表中，哪项能用于判断谱线是否红移？",
       "options": [
-        "带日期与对象代码的发现公报。",
-        "仅最早的项目提案。",
-        "仅设施启用简讯。",
-        "未标注来源的彩色想象图。"
+        "启用公告中的日期",
+        "提案中的台址面积",
+        "实测波长与实验室波长的比较"
       ],
-      "correct": 0,
-      "hint": "问的是是否发现过一个对象，需哪个阶段的证据？",
-      "feedback": "设想与启用各有文档，发现公报才直接说明成果。"
+      "correct": 2,
+      "hint": "红移需要波长证据。",
+      "feedback": "红移需要波长证据。对应谱线向长波方向移动才是红移。"
     },
     {
       "id": "physics.separate-an-observatory-s-planned-capability-from-a-dated-astronomy-result.r258-p128-transfer",
       "topic": "physics.separate-an-observatory-s-planned-capability-from-a-dated-astronomy-result",
       "transfer": true,
       "type": "choice",
-      "prompt": "只查到工期总结和新展室开门日期，没有发现公报。展签能先怎么写？",
+      "prompt": "项目报告中同一谱线的实验室波长为500 nm，远星系实测为510 nm。采用退行解释，哪项成立？",
       "options": [
-        "把设计预期的每个目标写成已经发现。",
-        "根据开放日期倒推知道向来发现了多少对象。",
-        "用最受欢迎的照片替补缺失的成果记录。",
-        "写入有出处的启用记录，关于已发现目标的说法暂留待核。"
+        "相对红移为0.02",
+        "相对蓝移为0.02",
+        "由此直接得到宇宙年龄"
       ],
-      "correct": 3,
-      "hint": "展示可以保留已证实部分，但要把计划和成果分开。",
-      "feedback": "启用记录可独立介绍，成果要有另行可核的记录。"
+      "correct": 0,
+      "hint": "用波长增加量除以原波长。",
+      "feedback": "用波长增加量除以原波长。10除以500为0.02，一条谱线不足以确定宇宙年龄。"
     },
     {
       "id": "physics.write-a-bounded-comparison-of-a-spacetime-model-and-its-evidence.r258-p129-basic",
@@ -198017,32 +198011,30 @@
       "topic": "physics.distinguish-historical-evidence-for-a-transient-spark-and-a-sustained-current",
       "transfer": false,
       "type": "choice",
-      "prompt": "展板给两条档案：甲只记录了一个短火花，乙在一段时间内反复给出同方向且大小接近的电流读数。哪条能直接支持“持续电流”？",
+      "prompt": "档案甲只记一次火花，乙记闭合电路持续供电。若乙的电动势3 V，内外电阻合计6 Ω，稳定电流多大？",
       "options": [
-        "甲的单次火花。",
-        "两条都只证实一个瞬间。",
-        "乙的多时刻读数。",
-        "哪条记录日期更早就选哪条。"
+        "2 A",
+        "0.5 A",
+        "18 A"
       ],
-      "hint": "持续需要多个时间点，且同一量可比。",
-      "feedback": "乙含跨时间的同方向读数，甲只说明瞬间有电现象。",
-      "correct": 2
+      "hint": "用整个闭合回路的电阻。",
+      "feedback": "用整个闭合回路的电阻。电动势除以总电阻得0.5安。",
+      "correct": 1
     },
     {
       "id": "physics.distinguish-historical-evidence-for-a-transient-spark-and-a-sustained-current.r272-p70-transfer",
       "topic": "physics.distinguish-historical-evidence-for-a-transient-spark-and-a-sustained-current",
       "transfer": true,
       "type": "choice",
-      "prompt": "编辑把展板的历史先后顺序标正确，然后写“较早的单次记录必然已能说明此后电流保持”。应如何修订？",
+      "prompt": "持续供电记录中，电流由0.2 A升至0.4 A，端电压由1.4 V降至1.3 V。按恒定电动势模型求内阻。",
       "options": [
-        "只要把日期向后移，单次读数就变成持续证据。",
-        "年代可照录，持续性需由连续或多时刻读数另外支持。",
-        "把两个档案的用词合并为一个长期观测。",
-        "把有无电火花作为电流大小的统一刻度。"
+        "2 Ω",
+        "0.1 Ω",
+        "0.5 Ω"
       ],
-      "hint": "按历史时间排列和按观测长度判断是不同工作。",
-      "feedback": "年表能说明先后，某一记录的持续性还要核其实际观测内容。",
-      "correct": 1
+      "hint": "比较两次端电压的下降量与电流增量。",
+      "feedback": "比较两次端电压的下降量与电流增量。0.1除以0.2得0.5欧。",
+      "correct": 2
     },
     {
       "id": "physics.check-that-both-mobile-carriers-and-persistent-driving-conditions-appear-in-a-current-record.r272-p71-basic",
@@ -201976,31 +201968,31 @@
     {
       "id": "physics.compare-reported-rates-only-after-matching-the-counting-unit-and-time-unit.bnu-guo-eight-upper-r300-p53-basic",
       "topic": "physics.compare-reported-rates-only-after-matching-the-counting-unit-and-time-unit",
-      "prompt": "虚构资料卡写甲40位/秒，乙4字节/秒。题定1字节等于8位。统一成位/秒后，哪项正确？",
+      "prompt": "甲车标签为每秒行进4 m，乙车为每分钟行进180 m。哪辆车更快？",
       "type": "choice",
       "options": [
-        "乙40位/秒，与甲相同",
-        "乙0.5位/秒",
-        "乙32位/秒，小于甲"
+        "乙车",
+        "甲车",
+        "一样快"
       ],
-      "correct": 2,
-      "hint": "把每个字节换成多少位。",
-      "feedback": "4字节/秒等于32位/秒，仍与甲用同样时间单位，32小于40。",
+      "correct": 1,
+      "hint": "把时间单位统一。",
+      "feedback": "把时间单位统一。乙车每秒行进3米，小于4米。",
       "transfer": false
     },
     {
       "id": "physics.compare-reported-rates-only-after-matching-the-counting-unit-and-time-unit.bnu-guo-eight-upper-r300-p53-transfer",
       "topic": "physics.compare-reported-rates-only-after-matching-the-counting-unit-and-time-unit",
-      "prompt": "模型甲每3秒计18圈，模型乙每2秒计10圈。下列记录哪项与两张计数卡一致？",
+      "prompt": "两条传送带每次分别前进0.5 m和0.8 m。甲每分钟60次，乙每分钟45次，谁的平均速度更大？",
       "type": "choice",
       "options": [
-        "甲6圈/秒、乙5圈/秒，甲的转动计数率较大",
-        "两者均每秒1圈，因为都在转动",
-        "直接把18圈与10圈改写成18米/秒与10米/秒"
+        "甲，每分钟60 m",
+        "相同，都是每分钟30 m",
+        "乙，每分钟36 m"
       ],
-      "correct": 0,
-      "hint": "先按每秒各有几圈换算，单位保留圈。",
-      "feedback": "18÷3＝6，10÷2＝5，比较的是同一计数量每秒的变化，两条记录都未提供米数。",
+      "correct": 2,
+      "hint": "先把次数换成距离。",
+      "feedback": "先把次数换成距离。甲每分钟30米，乙每分钟36米。",
       "transfer": true
     },
     {
@@ -203132,31 +203124,31 @@
     {
       "id": "physics.distinguish-a-transcript-from-a-claim-about-the-speaker.bnu-guo-eight-upper-r301-p87-basic",
       "topic": "physics.distinguish-a-transcript-from-a-claim-about-the-speaker",
-      "prompt": "教室纸面记录卡写“一段声音被转成‘今天下雨’”。仅凭这张卡，哪项是已有处理结果？",
+      "prompt": "两人朗读同一句话，转写文字完全相同。基频和响度相近时，哪个声音特征仍有助于分辨说话人？",
       "type": "choice",
       "options": [
-        "已经确定了说话者身份",
-        "已经保存了声音的每个音高",
-        "给出了说话内容的文字结果"
+        "文字数量",
+        "音色",
+        "声速"
       ],
-      "correct": 2,
-      "hint": "找到卡片明示的输出。分清写出了什么和写了谁。",
-      "feedback": "文字结果对应所说内容，单凭这句文字无法确定说话者。",
+      "correct": 1,
+      "hint": "比较发声特征。",
+      "feedback": "比较发声特征。不同声音的波形与音色可能不同。",
       "transfer": false
     },
     {
       "id": "physics.distinguish-a-transcript-from-a-claim-about-the-speaker.bnu-guo-eight-upper-r301-p87-transfer",
       "topic": "physics.distinguish-a-transcript-from-a-claim-about-the-speaker",
-      "prompt": "两条虚构录音都得到“请翻开课本”的转写。编写课堂报告时，哪种记录分类准确？",
+      "prompt": "两份录音文字相同，音调与响度接近，但波形细节不同。哪项结论稳妥？",
       "type": "choice",
       "options": [
-        "两条文本内容一致，需要另有记录才能说由同一人发声",
-        "转写完全相同就必然同一个人",
-        "词句相同就等于声音的音色与响度都相同"
+        "文字相同就必定是同一人",
+        "波形不同就说明传播介质不同",
+        "音色可能不同，仅凭文字不能认定同一人"
       ],
-      "correct": 0,
-      "hint": "相同的词可以由不同的发声者说出。",
-      "feedback": "现有记录只给出语句的一致性，没有说话者或波形证据。",
+      "correct": 2,
+      "hint": "区分语句内容和声音特征。",
+      "feedback": "区分语句内容和声音特征。转写会丢失音色等信息。",
       "transfer": true
     },
     {
@@ -204230,31 +204222,31 @@
     {
       "id": "physics.choose-a-stage-colour-cue-that-preserves-the-required-figure-background-contrast.bnu-guo-eight-upper-r302-p118-basic",
       "topic": "physics.choose-a-stage-colour-cue-that-preserves-the-required-figure-background-contrast",
-      "prompt": "一张图稿只送红光，白色角色反射红路，蓝色背景只反射蓝路。任务要亮的角色和暗的背景。该稿符合吗？",
+      "prompt": "舞台上白色前景可反射各种色光，蓝幕只反射蓝光。只开红灯，前景与背景怎样？",
       "type": "choice",
       "options": [
-        "不符合，因为白色角色一直只能显白",
-        "符合，角色反射红路，背景缺少可反射的蓝路",
-        "两处都一样亮，因为共享同一舞台灯"
+        "前景红，背景暗",
+        "前景白，背景蓝",
+        "两者都蓝"
       ],
-      "correct": 1,
-      "hint": "按题给色卡记录两处能不能把现有红光返回。",
-      "feedback": "白色角色把红光返回，蓝色背景在这个模型里没有可用的蓝光，明暗形成对照。",
+      "correct": 0,
+      "hint": "判断入射光中可反射的成分。",
+      "feedback": "判断入射光中可反射的成分。蓝幕没有蓝光可反射。",
       "transfer": false
     },
     {
       "id": "physics.choose-a-stage-colour-cue-that-preserves-the-required-figure-background-contrast.bnu-guo-eight-upper-r302-p118-transfer",
       "topic": "physics.choose-a-stage-colour-cue-that-preserves-the-required-figure-background-contrast",
-      "prompt": "虚构导演要求改变灯色，但角色在两个场景都可见。方案甲两个场景均让角色亮、背景暗，方案乙某场景中二者都呈暗。选哪份方案有完整证据？",
+      "prompt": "对白色幕布同一区域叠加等强的理想红、绿两种原色光，旁边区域只照蓝光。两区分别呈什么颜色？",
       "type": "choice",
       "options": [
-        "方案乙，因为灯色决定一切",
-        "两方案都通过，只要看人物名称",
-        "方案甲，两个场景都满足已给的前景与背景对照"
+        "黑和蓝",
+        "黄和蓝",
+        "红和绿"
       ],
-      "correct": 2,
-      "hint": "任务说的是两个场景都要符合，逐行看亮暗对照。",
-      "feedback": "甲的两个记录都保有足够区分。乙有一个场景的轮廓缺少明暗区分。",
+      "correct": 1,
+      "hint": "按色光加法判断。",
+      "feedback": "按色光加法判断。红绿光适当叠加呈黄，蓝光单独照射呈蓝。",
       "transfer": true
     },
     {
@@ -208966,31 +208958,31 @@
     {
       "id": "physics.bound-a-binary-indicator-claim-by-the-information-it-shows.pep-nine-r310-p136-basic",
       "topic": "physics.bound-a-binary-indicator-claim-by-the-information-it-shows",
-      "prompt": "纸面模型规定数值超过5时指示灯亮。已知灯亮，能确定什么？",
+      "prompt": "模型灯在电流超过0.3 A时亮。电流表每格0.02 A，从零起偏转18格。灯应怎样？",
       "type": "choice",
       "options": [
-        "数值一定为5",
-        "数值恰为6",
-        "数值大于5"
+        "亮，电流0.36 A",
+        "不亮，电流0.18 A",
+        "亮，电流3.6 A"
       ],
-      "correct": 2,
-      "hint": "提示只划分范围。",
-      "feedback": "大于5的多个值都对应亮，不能确定精确数值。",
+      "correct": 0,
+      "hint": "用格数乘分度值。",
+      "feedback": "用格数乘分度值。0.36安超过门槛。",
       "transfer": false
     },
     {
       "id": "physics.bound-a-binary-indicator-claim-by-the-information-it-shows.pep-nine-r310-p136-transfer",
       "topic": "physics.bound-a-binary-indicator-claim-by-the-information-it-shows",
-      "prompt": "两个显示器按同一规则工作，甲输入7，乙输入9，均亮。仅凭灯态能比较大小吗？",
+      "prompt": "灯在电流大于0.3 A时亮。甲乙两次都亮，电流表0至0.6 A均分30格，分别偏转20和25格。两次电流差多少？",
       "type": "choice",
       "options": [
-        "能，先亮的值一定大",
-        "能，两者必相等",
-        "不能，两个输入落在同一范围"
+        "0 A",
+        "0.10 A",
+        "0.50 A"
       ],
-      "correct": 2,
-      "hint": "两个不同值能产生相同状态。",
-      "feedback": "同样的灯态没有保留输入数值的差异。",
+      "correct": 1,
+      "hint": "灯态不提供精确数值。",
+      "feedback": "灯态不提供精确数值。每格0.02安，相差5格。",
       "transfer": true
     },
     {
@@ -221692,31 +221684,31 @@
     {
       "id": "physics.induction-history-evidence.pep-required-three-r336-p117-basic",
       "topic": "physics.induction-history-evidence",
-      "prompt": "某科学史展板将法拉第发现的电磁感应与发电机联系起来。发电机示意图应重点突出什么？",
+      "prompt": "史料中哪条记录直接支持电磁感应，而非仅说明电力已推广？",
       "type": "choice",
       "options": [
-        "线圈中磁通量的变化",
-        "电阻的颜色",
-        "外壳是否透明"
+        "闭合线圈内磁通量改变时出现电流",
+        "街道增加了电灯",
+        "工厂统计了电费"
       ],
       "correct": 0,
-      "hint": "从产生感应电动势的条件入手。",
-      "feedback": "发电机利用电磁感应，图中应能看出穿过线圈的磁通量怎样变化。",
+      "hint": "核对装置和现象。",
+      "feedback": "核对装置和现象。闭合回路中磁通量改变可产生感应电流。",
       "transfer": false
     },
     {
       "id": "physics.induction-history-evidence.pep-required-three-r336-p117-transfer",
       "topic": "physics.induction-history-evidence",
-      "prompt": "一页笔记记载了感应电流的发现。要进一步证明某城后来已有多家工厂长期使用电力，哪项最有力？",
+      "prompt": "发电机模型的线圈在匀强磁场中转动，回路闭合。若转轴平行磁场，线圈面积与磁场不变，能持续感应发电吗？",
       "type": "choice",
       "options": [
-        "发现者的出生登记",
-        "一张线圈的原理图",
-        "逐月列出用户和用电量的供电账册"
+        "能，只要转动就行",
+        "不能，穿过线圈的磁通量不变",
+        "能，只要附近有磁场"
       ],
-      "correct": 2,
-      "hint": "所选证据要同时包含用户和持续时间。",
-      "feedback": "账册可核对不同工厂多月的实际用电情况。原理发现本身不能证明应用规模。",
+      "correct": 1,
+      "hint": "检查面积法线与磁场的夹角。",
+      "feedback": "检查面积法线与磁场的夹角。绕平行磁场的轴转动不改变该夹角。",
       "transfer": true
     },
     {
@@ -222116,31 +222108,31 @@
     {
       "id": "physics.coin-count-pooling.pep-selective-three-r337-p17-basic",
       "topic": "physics.coin-count-pooling",
-      "prompt": "每次抛四枚硬币，共记录80次，其中恰有两枚正面朝上的有30次。此事件在记录中出现的频率是多少？",
+      "prompt": "同温气体分子测速模拟中，100次独立抽样有25次落在指定速率区间。该区间的样本频率是多少？",
       "type": "choice",
       "options": [
-        "50%",
-        "37.5%",
-        "30%"
+        "4%",
+        "25%",
+        "75%"
       ],
       "correct": 1,
-      "hint": "事件次数除以抛掷轮数。",
-      "feedback": "一轮对应一次试验，30除以80等于37.5%。",
+      "hint": "用落入区间的次数除以总次数。",
+      "feedback": "用落入区间的次数除以总次数。25除以100得0.25。",
       "transfer": false
     },
     {
       "id": "physics.coin-count-pooling.pep-selective-three-r337-p17-transfer",
       "topic": "physics.coin-count-pooling",
-      "prompt": "甲组20次中有8次出现目标事件，乙组80次中出现24次。合并记录后的频率是多少？",
+      "prompt": "同一气体同温抽样，甲组20次中8次、乙组80次中24次落入同一速率区间。合并频率是多少？",
       "type": "choice",
       "options": [
-        "32%",
         "35%",
-        "40%"
+        "40%",
+        "32%"
       ],
-      "correct": 0,
-      "hint": "两组的试验次数不同。",
-      "feedback": "合计出现32次，试验总数100次。两组试验次数不等，不能把组内频率直接取平均。",
+      "correct": 2,
+      "hint": "两组样本数不同。",
+      "feedback": "两组样本数不同。合计32次命中，总计100次，不能直接平均两组百分比。",
       "transfer": true
     },
     {
@@ -223070,31 +223062,31 @@
     {
       "id": "physics.quantum-conference-record.pep-selective-three-r337-p97-basic",
       "topic": "physics.quantum-conference-record",
-      "prompt": "某展板列出1911年的第一次会议和1927年的第五次会议。按年份计算，这两次会议相隔多久？",
+      "prompt": "会议合影不能确定理论归属。报告甲提出光子能量与频率成正比。频率增至两倍，按甲的观点单个光子能量如何变化？",
       "type": "choice",
       "options": [
-        "18年",
-        "16年",
-        "15年"
+        "变为两倍",
+        "变为四倍",
+        "不变"
       ],
-      "correct": 1,
-      "hint": "用后一个年份减前一个年份。",
-      "feedback": "1927减1911等于16，届次之差不能代替年份之差。",
+      "correct": 0,
+      "hint": "看报告中的比例关系。",
+      "feedback": "看报告中的比例关系。光子能量等于普朗克常量乘频率。",
       "transfer": false
     },
     {
       "id": "physics.quantum-conference-record.pep-selective-three-r337-p97-transfer",
       "topic": "physics.quantum-conference-record",
-      "prompt": "资料中某物理学家出现在会议合影里，次年一篇量子理论论文发表。仅凭这两点能否认定此人独立提出了论文结论？",
+      "prompt": "两份会议报告都引用同一能级图。甲说跃迁能量差加倍，乙说发射光子频率减半。按单光子跃迁关系，若甲正确应怎样改乙？",
       "type": "choice",
       "options": [
-        "能，合影先于论文即可",
-        "能，所有参会者都有相同贡献",
-        "不能，还要查论文署名和研究记录"
+        "频率不变",
+        "频率加倍",
+        "频率变为四倍"
       ],
-      "correct": 2,
-      "hint": "区分时间顺序与贡献证据。",
-      "feedback": "合影能提供出席线索，不能代替论文署名或研究档案来确定成果归属。",
+      "correct": 1,
+      "hint": "用能级差核查观点。",
+      "feedback": "用能级差核查观点。跃迁能量差等于光子能量，频率与之成正比。",
       "transfer": true
     },
     {
@@ -235798,31 +235790,31 @@
     {
       "id": "physics.sk8u-shadow-minimum.jiangsu-eight-upper-r352-p46-basic",
       "topic": "physics.sk8u-shadow-minimum",
-      "prompt": "记录表依次列出11时45分、12时、12时15分，对应影长52、48、49厘米，哪一时刻最短？",
+      "prompt": "晴天同一竖直杆在水平地面上的影长每隔15分钟依次为50、42、46 cm。按光沿直线传播的模型，哪次太阳高度角最大？",
       "type": "choice",
       "options": [
-        "12时",
-        "11时45分",
-        "12时15分"
+        "第二次",
+        "第一次",
+        "第三次"
       ],
       "correct": 0,
-      "hint": "按行配对再找最小值",
-      "feedback": "48厘米是三次中最短的。",
+      "hint": "固定杆高比较。",
+      "feedback": "固定杆高比较。太阳越高，杆影越短。",
       "transfer": false
     },
     {
       "id": "physics.sk8u-shadow-minimum.jiangsu-eight-upper-r352-p46-transfer",
       "topic": "physics.sk8u-shadow-minimum",
-      "prompt": "每隔15分钟记一次影长，从11时到12时两端都记，共多少次？",
+      "prompt": "等时记录中12时的杆影最短。要更精确地判断最短影长出现的时刻，怎样改进？",
       "type": "choice",
       "options": [
-        "5次",
-        "6次",
-        "4次"
+        "每次改变杆高",
+        "保持杆高不变，在12时前后缩短采样间隔",
+        "只记录12时一次"
       ],
-      "correct": 0,
-      "hint": "时刻数比间隔数多一",
-      "feedback": "一小时有四段15分钟，加起点共五次。",
+      "correct": 1,
+      "hint": "分清采样最小值与真实最小值。",
+      "feedback": "分清采样最小值与真实最小值。加密测量可缩小判断区间。",
       "transfer": true
     },
     {
@@ -236578,31 +236570,31 @@
     {
       "id": "physics.sk8u-weather-label.jiangsu-eight-upper-r352-p85-basic",
       "topic": "physics.sk8u-weather-label",
-      "prompt": "想查看某地当天的紫外线指数，优先查什么？",
+      "prompt": "预报给出当地紫外线指数。要比较两种遮阳材料的透光表现，最有用的是哪项记录？",
       "type": "choice",
       "options": [
-        "城市道路长度",
-        "当地气象预报",
-        "某商店商品数量"
+        "不同日期的天气指数",
+        "两件产品的价格",
+        "同一光源和距离下材料后的紫外线读数"
       ],
-      "correct": 1,
-      "hint": "限定日期和地点",
-      "feedback": "气象资料对应具体时空范围。",
+      "correct": 2,
+      "hint": "把环境条件固定。",
+      "feedback": "把环境条件固定。相同入射条件下的透过读数才能比较遮挡效果。",
       "transfer": false
     },
     {
       "id": "physics.sk8u-weather-label.jiangsu-eight-upper-r352-p85-transfer",
       "topic": "physics.sk8u-weather-label",
-      "prompt": "资料甲是今天的气象预报，乙为产品包装上的编号。两者都出现数字，能直接比较吗？",
+      "prompt": "同一时段测得无遮挡时紫外线读数80，隔着遮阳布为20。读数与强度成正比，遮阳布挡去多少？",
       "type": "choice",
       "options": [
-        "不能，数字含义不同",
-        "能，数字越大表示天气越热",
-        "能，相等就表示同一指标"
+        "75%",
+        "25%",
+        "60%"
       ],
       "correct": 0,
-      "hint": "先查数字对应什么",
-      "feedback": "包装标记与环境指标不可混用。",
+      "hint": "用减少量除以原读数。",
+      "feedback": "用减少量除以原读数。减少60，占80的四分之三，不能只看预报指数。",
       "transfer": true
     },
     {
@@ -237418,31 +237410,31 @@
     {
       "id": "physics.sk8u-water-lift.jiangsu-eight-upper-r352-p115-basic",
       "topic": "physics.sk8u-water-lift",
-      "prompt": "示意图注明渠道长15千米，首尾水面距同一基准面分别为6米和14米。末端比起点高多少？",
+      "prompt": "调水线路长15 km，首尾水面相差20 m。将重100 N的水提升这一高度，克服重力做功多少？",
       "type": "choice",
       "options": [
-        "20米",
-        "8米",
-        "15千米"
+        "2000 J",
+        "1500000 J",
+        "5 J"
       ],
-      "correct": 1,
-      "hint": "用末端高度减起点高度",
-      "feedback": "十四米减六米得到竖直高差。",
+      "correct": 0,
+      "hint": "重力方向竖直。",
+      "feedback": "重力方向竖直。用100牛乘竖直高度20米。",
       "transfer": false
     },
     {
       "id": "physics.sk8u-water-lift.jiangsu-eight-upper-r352-p115-transfer",
       "topic": "physics.sk8u-water-lift",
-      "prompt": "调水路线在平面图上向北延伸，能否仅凭向北的箭头断定全程都在向高处送水？",
+      "prompt": "甲渠长8 km提升12 m，乙渠长5 km提升18 m。输送等重的水且忽略损耗，乙的提升功是甲的多少倍？",
       "type": "choice",
       "options": [
-        "能，向北输水必须逐段上升",
-        "能，地图上方就是高处",
-        "不能，还要知道沿途水面高程"
+        "0.625倍",
+        "1.5倍",
+        "相等"
       ],
-      "correct": 2,
-      "hint": "分清图中的方向和高度",
-      "feedback": "平面方位无法代替剖面上的高程记录。",
+      "correct": 1,
+      "hint": "比较相同重力下的高度。",
+      "feedback": "比较相同重力下的高度。18除以12等于1.5。",
       "transfer": true
     },
     {
@@ -238888,31 +238880,31 @@
     {
       "id": "physics.sh-lamp-evidence.wave-home-r354-p90-basic",
       "topic": "physics.sh-lamp-evidence",
-      "prompt": "课堂模拟软件中同一盏灯在两组不同设置下都不亮。下面哪句只在记录观察结果？",
+      "prompt": "模拟电路中指示灯两端电压2 V，电流0.1 A。仅按这组读数，灯消耗的功率是多少？",
       "type": "choice",
       "options": [
-        "灯一定坏了",
-        "两次画面中灯都未亮",
-        "两次一定是同一个原因"
+        "0.2 W",
+        "20 W",
+        "2.1 W"
       ],
-      "correct": 1,
-      "hint": "找不带原因推断的描述",
-      "feedback": "灯未亮是可见现象，其余说法另需证据。",
+      "correct": 0,
+      "hint": "用同一时刻的电压乘电流。",
+      "feedback": "用同一时刻的电压乘电流。2乘0.1等于0.2。",
       "transfer": false
     },
     {
       "id": "physics.sh-lamp-evidence.wave-home-r354-p90-transfer",
       "topic": "physics.sh-lamp-evidence",
-      "prompt": "模型给出两条规则，甲条件或乙条件任一成立都能使灯熄灭。只知道灯熄灭，可以推出甲条件一定成立吗？",
+      "prompt": "两只灯在模拟画面中都未显示亮光。甲读数为1 V、0.02 A，乙为0 V、0 A。哪项正确？",
       "type": "choice",
       "options": [
-        "能，甲乙必定同时成立",
-        "不能，乙条件单独成立也符合",
-        "能，只要甲可以解释熄灭就唯一"
+        "两灯功率一定都为零",
+        "甲仍消耗0.02 W，亮灭不能替代测量",
+        "甲消耗50 W"
       ],
       "correct": 1,
-      "hint": "构造只有乙成立的情形",
-      "feedback": "乙单独成立就构成反例，现象不能唯一确定甲。",
+      "hint": "由电压和电流核算。",
+      "feedback": "由电压和电流核算。显示状态相同不代表电功率相同。",
       "transfer": true
     },
     {
@@ -242311,29 +242303,31 @@
       "id": "physics.yue-it-systems-field-meter.yue-it-systems-page-guide-p19-basic",
       "topic": "physics.yue-it-systems-field-meter",
       "transfer": false,
-      "hint": "用新增水量而非最后读数。",
-      "type": "number",
-      "prompt": "田间仪表在相隔40秒的两次读数分别为120升和180升。水流在这段时间的平均流量是多少升每秒？",
-      "value": 1.5,
-      "tolerance": 0,
-      "unit": "",
-      "feedback": "水量增加60升，用时40秒，平均每秒1.5升。"
+      "hint": "先求每秒提升的质量。",
+      "type": "choice",
+      "prompt": "农田水表每20 s增加40 L。每升水质量1 kg，提升高度5 m，取g＝10 N/kg。忽略损耗，平均提升功率是多少？",
+      "feedback": "先求每秒提升的质量。每秒2千克升高5米，功率为100瓦。",
+      "options": [
+        "200 W",
+        "2000 W",
+        "100 W"
+      ],
+      "correct": 2
     },
     {
       "id": "physics.yue-it-systems-field-meter.yue-it-systems-page-guide-p19-transfer",
       "topic": "physics.yue-it-systems-field-meter",
       "transfer": true,
-      "hint": "比较等时段内的增量。",
+      "hint": "总功除以总时间。",
       "type": "choice",
-      "prompt": "同一灌溉点每隔一分钟上传累计水量，依次为10、26、42、50升。哪一段平均流量最小？",
+      "prompt": "水泵在相邻两个10 s内分别提升30 L和10 L水，高度均为4 m。每升水重10 N，全程平均有用功率是多少？",
       "options": [
-        "第一分钟",
-        "第三分钟",
-        "第二分钟",
-        "三段相等"
+        "80 W",
+        "160 W",
+        "40 W"
       ],
-      "correct": 1,
-      "feedback": "三段新增水量分别为16、16和8升，末段最小。"
+      "correct": 0,
+      "feedback": "总功除以总时间。40升水重400牛，提升功1600焦，用时20秒。"
     },
     {
       "id": "physics.yue-it-systems-video-clock.yue-it-systems-page-guide-p20-basic",
@@ -242423,29 +242417,31 @@
       "id": "physics.yue-it-systems-souvenir-mass.yue-it-systems-page-guide-p23-basic",
       "topic": "physics.yue-it-systems-souvenir-mass",
       "transfer": false,
-      "hint": "先把毫米换成厘米。",
-      "type": "number",
-      "prompt": "定制实心纪念牌的面积为20平方厘米，厚2毫米，材料密度为每立方厘米2.7克。忽略刻字损耗，质量是多少克？",
-      "value": 10.8,
-      "tolerance": 0,
-      "unit": "",
-      "feedback": "2毫米等于0.2厘米，体积4立方厘米，质量为10.8克。"
+      "hint": "先统一长度单位。",
+      "type": "choice",
+      "prompt": "实心纪念牌面积20 cm²，厚2 mm，密度3 g/cm³。质量是多少？",
+      "feedback": "先统一长度单位。厚0.2厘米，体积4立方厘米，质量12克。",
+      "options": [
+        "120 g",
+        "1.2 g",
+        "12 g"
+      ],
+      "correct": 2
     },
     {
       "id": "physics.yue-it-systems-souvenir-mass.yue-it-systems-page-guide-p23-transfer",
       "topic": "physics.yue-it-systems-souvenir-mass",
       "transfer": true,
-      "hint": "厚度没有一起缩小。",
+      "hint": "面积变为四分之一，厚度加倍。",
       "type": "choice",
-      "prompt": "同样材料和厚度下，长方形牌的长宽都缩为原来的一半，订单所列质量应变为原来的多少？",
+      "prompt": "同材料实心纪念牌的长宽各减半，厚度由2 mm改成0.4 cm。新质量是原来的多少？",
       "options": [
+        "一半",
         "四分之一",
-        "二分之一",
-        "两倍",
-        "八分之一"
+        "两倍"
       ],
       "correct": 0,
-      "feedback": "长和宽各减半，面积变成四分之一，厚度与密度不变时质量也变成四分之一。"
+      "feedback": "面积变为四分之一，厚度加倍。密度相同，质量与体积成正比。"
     },
     {
       "id": "physics.yue-it-systems-segment-rules.yue-it-systems-page-guide-p24-basic",
@@ -242543,61 +242539,61 @@
       "id": "physics.yue-it-systems-chip-density.yue-it-systems-page-guide-p27-basic",
       "topic": "physics.yue-it-systems-chip-density",
       "transfer": false,
-      "hint": "分别把元件数除以面积。",
+      "hint": "统一面积再比较。",
       "type": "choice",
-      "prompt": "两块芯片甲和乙分别容纳600个和800个微型元件，面积分别为3和5平方毫米。按每平方毫米元件数判断，哪块更密？",
+      "prompt": "芯片甲面积2 mm²，有600个晶体管，乙面积4 mm²，有800个。哪块单位面积集成的晶体管更多？",
       "options": [
-        "乙",
-        "一样密",
-        "甲",
-        "缺少总质量不能判断"
+        "乙，每平方毫米800个",
+        "甲，每平方毫米300个",
+        "相同"
       ],
-      "correct": 2,
-      "feedback": "甲每平方毫米200个，乙160个，总数更多不表示排布更密。"
+      "correct": 1,
+      "feedback": "统一面积再比较。乙每平方毫米只有200个。"
     },
     {
       "id": "physics.yue-it-systems-chip-density.yue-it-systems-page-guide-p27-transfer",
       "topic": "physics.yue-it-systems-chip-density",
       "transfer": true,
-      "hint": "正方形面积随边长的平方改变。",
+      "hint": "面积随两边同时变化。",
       "type": "choice",
-      "prompt": "一幅芯片布局图中，正方形区域边长从2毫米变为4毫米，元件总数保持不变。单位面积元件数变为原来的几分之几？",
+      "prompt": "芯片上用作开关的晶体管数增至原来的3倍，芯片长宽各增至2倍。单位面积晶体管数怎样变化？",
       "options": [
-        "二分之一",
-        "四分之一",
-        "两倍",
-        "四倍"
+        "变为原来的三倍",
+        "变为原来的六倍",
+        "变为原来的四分之三"
       ],
-      "correct": 1,
-      "feedback": "边长加倍使面积变成四倍，相同数量平均到每单位面积后只剩四分之一。"
+      "correct": 2,
+      "feedback": "面积随两边同时变化。数量比为3，面积比为4。"
     },
     {
       "id": "physics.yue-it-systems-printed-void.yue-it-systems-page-guide-p28-basic",
       "topic": "physics.yue-it-systems-printed-void",
       "transfer": false,
-      "hint": "先由质量求材料所占体积。",
-      "type": "number",
-      "prompt": "打印件外形体积为80立方厘米，只含一种密度为每立方厘米1.2克的材料，实测质量72克。忽略孔内空气质量，空隙共多少立方厘米？",
-      "value": 20,
-      "tolerance": 0,
-      "unit": "",
-      "feedback": "材料体积为72除以1.2，得60立方厘米，再从80中扣除。"
+      "hint": "实料体积等于质量除以材料密度。",
+      "type": "choice",
+      "prompt": "打印件外形体积80 cm³，质量60 g，材料密度1.2 g/cm³。忽略空气质量，内部空隙共多大？",
+      "feedback": "实料体积等于质量除以材料密度。外形体积80减去实料体积50。",
+      "options": [
+        "50 cm³",
+        "30 cm³",
+        "8 cm³"
+      ],
+      "correct": 1
     },
     {
       "id": "physics.yue-it-systems-printed-void.yue-it-systems-page-guide-p28-transfer",
       "topic": "physics.yue-it-systems-printed-void",
       "transfer": true,
-      "hint": "检查求密度时体积包含哪些部分。",
+      "hint": "先换成100立方厘米和120克。",
       "type": "choice",
-      "prompt": "同伴用打印件质量除以包含内部空隙的外形体积，所得值小于原材料密度。这能说明原材料密度一定下降了吗？",
+      "prompt": "打印件外形体积0.1 L，材料密度2 g/cm³，实测质量0.12 kg。空隙占外形体积多少？",
       "options": [
-        "一定，质量已经测过",
-        "一定，体积已经测过",
-        "不能，空隙也占了外形体积",
-        "不能，因为密度与体积计算无关"
+        "60%",
+        "20%",
+        "40%"
       ],
       "correct": 2,
-      "feedback": "空气质量忽略时，外形平均密度会因空隙而减小，即使材料密度保持不变。"
+      "feedback": "先换成100立方厘米和120克。实料占60立方厘米，空隙占40立方厘米。"
     },
     {
       "id": "physics.yue-it-systems-terminal-boundary.yue-it-systems-page-guide-p29-basic",
@@ -245338,34 +245334,32 @@
     {
       "id": "physics.suke9-upper-battery-history.suke9-upper-page-79-basic",
       "topic": "physics.suke9-upper-battery-history",
-      "prompt": "早期电池在电路中作为电源，基本作用是哪一项？",
-      "hint": "从电源的作用来判断。",
-      "feedback": "电源能在两端形成并维持电压。",
+      "prompt": "电池发明展板上，哪项描述了普通干电池放电时的主要能量转化？",
+      "hint": "先看能量从哪里来。",
+      "feedback": "先看能量从哪里来。放电时电池消耗化学能，向外电路供电。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "使导体长度消失",
-        "充当刻度尺",
-        "在两端维持一定电压",
-        "让电压单位变成安"
+        "电能转为化学能",
+        "光能转为电能",
+        "化学能转为电能"
       ],
       "correct": 2
     },
     {
       "id": "physics.suke9-upper-battery-history.suke9-upper-page-79-transfer",
       "topic": "physics.suke9-upper-battery-history",
-      "prompt": "一件早期电池复制品能否证明当年许多家庭已经使用电池？",
-      "hint": "区分发明和广泛应用。",
-      "feedback": "普及程度要看当时社会中的实际使用资料。",
+      "prompt": "应用档案中有充电和照明两幅图。充电电池储能增加、随后灯泡发光，依次发生什么？",
+      "hint": "区分充电和放电。",
+      "feedback": "区分充电和放电。充电储存化学能，放电时灯将电能转为光和内能。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "能，发明等于普及",
-        "不能，因为电池永远不能普及",
-        "不能，还需销售或使用统计",
-        "能，只要复制品足够大"
+        "电能转为化学能，放电供灯发光发热",
+        "两次都只把光能转为电能",
+        "灯泡把化学能直接送回电池"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "physics.suke9-upper-battery-evaluation.suke9-upper-page-80-basic",
@@ -248046,34 +248040,32 @@
     {
       "id": "physics.suke9-lower-gesture.suke9-lower-page-64-basic",
       "topic": "physics.suke9-lower-gesture",
-      "prompt": "课堂上约定举手表示想发言，其中可见的信号是哪一项？",
-      "hint": "寻找观察到的动作。",
-      "feedback": "举起手是可见的信号。",
+      "prompt": "课堂约定收到一个无线电脉冲表示开始。信号从地面传给真空中的接收器，承担传播的是哪一种波？",
+      "hint": "看传播条件。",
+      "feedback": "看传播条件。电磁波可以在真空中传播，开始是约定含义。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "讲台高度",
-        "发言内容",
-        "上课时长",
-        "举手动作"
+        "声波",
+        "水波",
+        "电磁波"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "physics.suke9-lower-gesture.suke9-lower-page-64-transfer",
       "topic": "physics.suke9-lower-gesture",
-      "prompt": "同一旗语在两组中分别表示开始与暂停，怎样减少误解？",
-      "hint": "核对收发约定。",
-      "feedback": "共享规则使同一信号对应同一意思。",
+      "prompt": "同一无线信号在真空中传播300 km，取波速30万km/s。若把约定含义由开始改为结束，传播时间怎样？",
+      "hint": "路程和波速都没变。",
+      "feedback": "路程和波速都没变。编码含义不会改变传播用时。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只延长动作",
-        "只改队伍人数",
-        "先统一含义表",
-        "只增加旗帜尺寸"
+        "仍为0.001 s",
+        "变为1 s",
+        "变为0 s"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "physics.suke9-lower-wired.suke9-lower-page-65-basic",
@@ -248110,62 +248102,62 @@
     {
       "id": "physics.suke9-lower-code.suke9-lower-page-66-basic",
       "topic": "physics.suke9-lower-code",
-      "prompt": "课堂码表规定短长代表甲，长短代表乙，收到长短表示什么？",
-      "hint": "核对先后顺序。",
-      "feedback": "同样一短一长，次序不同含义不同。",
+      "prompt": "无线电码用短长表示甲，长短表示乙。接收器收到长短，电磁波在真空中靠什么介质传来？",
+      "hint": "先按次序解码。",
+      "feedback": "先按次序解码。电磁波在真空中也能传播。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "无法接收",
-        "甲",
-        "两者都可",
-        "乙"
-      ],
-      "correct": 3
-    },
-    {
-      "id": "physics.suke9-lower-code.suke9-lower-page-66-transfer",
-      "topic": "physics.suke9-lower-code",
-      "prompt": "每条消息恰有三位，每位可选长或短，不计间隔，共可表示几条不同消息？",
-      "hint": "每位都有两种选法。",
-      "feedback": "二乘二乘二共有八种。",
-      "transfer": true,
-      "type": "number",
-      "value": 8.0,
-      "tolerance": 1e-05,
-      "unit": "条"
-    },
-    {
-      "id": "physics.suke9-lower-barcode.suke9-lower-page-67-basic",
-      "topic": "physics.suke9-lower-barcode",
-      "prompt": "扫描包裹条码得到一串编号，下一步查分拣地还需要什么？",
-      "hint": "编号怎样关联地址。",
-      "feedback": "编号可以作为查询对应资料的依据。",
-      "transfer": false,
-      "type": "choice",
-      "options": [
-        "纸箱颜色",
-        "包裹厚度",
-        "编号与目的地的对应资料",
-        "条码印刷面积"
+        "表示甲，必须有空气",
+        "表示乙，必须有空气",
+        "表示乙，传播不需要介质"
       ],
       "correct": 2
     },
     {
-      "id": "physics.suke9-lower-barcode.suke9-lower-page-67-transfer",
-      "topic": "physics.suke9-lower-barcode",
-      "prompt": "同一编号在两台终端上显示不同目的地，应先核对哪项？",
-      "hint": "查找解码后用的资料。",
-      "feedback": "终端查到的资料不同可导致结果不一致。",
+      "id": "physics.suke9-lower-code.suke9-lower-page-66-transfer",
+      "topic": "physics.suke9-lower-code",
+      "prompt": "同一频率的无线电波发出短长两个脉冲，持续1 ms和3 ms。忽略间隔，波速为每毫秒300 km。长脉冲在空间中占多长？",
+      "hint": "只看长脉冲持续时间。",
+      "feedback": "只看长脉冲持续时间。传播速度乘3毫秒得900千米。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "屏幕亮度",
-        "各自使用的数据版本",
-        "条码所在楼层",
-        "桌面的颜色"
+        "900 km",
+        "300 km",
+        "1200 km"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "physics.suke9-lower-barcode.suke9-lower-page-67-basic",
+      "topic": "physics.suke9-lower-barcode",
+      "prompt": "扫描包裹条码后，手持终端通过无线网络向仓库查询。哪一段用电磁波在空气中传递编号？",
+      "hint": "区分发送与检索。",
+      "feedback": "区分发送与检索。无线链路用电磁波传递信息。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "数据库按编号匹配记录",
+        "终端到无线接入点",
+        "纸箱沿皮带移动"
       ],
       "correct": 1
+    },
+    {
+      "id": "physics.suke9-lower-barcode.suke9-lower-page-67-transfer",
+      "topic": "physics.suke9-lower-barcode",
+      "prompt": "扫描器已读出编号，但连接仓库的光纤中断。哪项解释合理？",
+      "hint": "区分本地读取和远程查询。",
+      "feedback": "区分本地读取和远程查询。光纤承担传输，数据库保存记录。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "条码会自动改写",
+        "光纤负责存储全部物流信息",
+        "编号仍可显示，光信号无法沿断开的线路到达仓库"
+      ],
+      "correct": 2
     },
     {
       "id": "physics.suke9-lower-handset.suke9-lower-page-68-basic",
@@ -248374,30 +248366,32 @@
     {
       "id": "physics.suke9-lower-sensor.suke9-lower-page-75-basic",
       "topic": "physics.suke9-lower-sensor",
-      "prompt": "屏幕上显示路口照片，若要判断照片是否反映此刻情况，最应看哪一项？",
-      "hint": "图像在什么时候采集。",
-      "feedback": "图像内容对应拍摄时的场景。",
+      "prompt": "路口摄像头通过光纤发送带时间戳的画面。线路中传递信息的是什么？",
+      "hint": "看传输通道。",
+      "feedback": "看传输通道。图像编码后能用光信号在光纤中传输。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "屏幕尺寸",
-        "道路名称",
-        "拍摄时刻",
-        "图片编号"
+        "车辆产生的声波",
+        "光信号",
+        "时钟指针的运动"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "physics.suke9-lower-sensor.suke9-lower-page-75-transfer",
       "topic": "physics.suke9-lower-sensor",
-      "prompt": "路况画面在10时05分12秒采集，10时05分15秒显示，间隔几秒？",
-      "hint": "同一分钟内相减。",
-      "feedback": "十五秒减十二秒为三秒。",
+      "prompt": "一幅路况图标注10时整拍摄，经无线链路到达屏幕时为10时零5秒。能否把5秒全当成电磁波传播时间？",
+      "hint": "追踪拍摄、编码、传输和显示。",
+      "feedback": "追踪拍摄、编码、传输和显示。时间戳差反映整个过程。",
       "transfer": true,
-      "type": "number",
-      "value": 3.0,
-      "tolerance": 1e-05,
-      "unit": "s"
+      "type": "choice",
+      "options": [
+        "能，所有延迟都来自波的传播",
+        "能，图像时间就是电磁波周期",
+        "不能，还可能含处理和排队时间"
+      ],
+      "correct": 2
     },
     {
       "id": "physics.suke9-lower-remote.suke9-lower-page-76-basic",
@@ -251280,34 +251274,32 @@
     {
       "id": "physics.suke8-lower-shape.suke8-lower-page-63-basic",
       "topic": "physics.suke8-lower-shape",
-      "prompt": "图中从桥塔向桥面伸出多条斜向拉索，最接近哪类桥？",
-      "hint": "识别斜向拉索。",
-      "feedback": "桥塔与桥面间的斜索是斜拉桥的典型特征。",
+      "prompt": "照片中两根拉索对静止桥面提供向上的力，竖直分量各为300 N，水平分量抵消。忽略其他支撑，桥面重多少？",
+      "hint": "对桥面列竖直平衡。",
+      "feedback": "对桥面列竖直平衡。两个向上分量共同平衡重力。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "无索平板桥",
-        "斜拉桥",
-        "浮桥",
-        "石拱桥"
+        "300 N",
+        "0 N",
+        "600 N"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "physics.suke8-lower-shape.suke8-lower-page-63-transfer",
       "topic": "physics.suke8-lower-shape",
-      "prompt": "只看到两座桥的侧面照片，能否直接判定哪座允许承载更多？",
-      "hint": "照片提供外观信息。",
-      "feedback": "外观不能直接给出允许载荷。",
+      "prompt": "同一座桥的照片能看清支撑形式。模型桥面与载荷总重900 N，左支座向上支持力350 N，仅有左右两处支撑。右支座支持力多大？",
+      "hint": "照片不能替代受力数据。",
+      "feedback": "照片不能替代受力数据。静止时两支持力之和等于总重。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "能，有索一定更强",
-        "能，颜色深的更强",
-        "能，照片大的更强",
-        "不能，还要核对结构和承载记录"
+        "550 N",
+        "900 N",
+        "1250 N"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "physics.suke8-lower-model.suke8-lower-page-64-basic",
@@ -252952,58 +252944,62 @@
     {
       "id": "physics.suke8-lower-evolution.suke8-lower-page-121-basic",
       "topic": "physics.suke8-lower-evolution",
-      "prompt": "资料估计宇宙年龄约138亿年，改成以年为单位的科学记数法应写什么？",
-      "hint": "一亿写作十的八次方。",
-      "feedback": "一百三十八再乘十的八次方得到一点三八乘十的十次方。",
+      "prompt": "资料把宇宙年龄写为约138亿年。哪类证据能帮助研究者检验宇宙演化模型？",
+      "hint": "寻找独立观测。",
+      "feedback": "寻找独立观测。星系距离和谱线能帮助研究宇宙膨胀，书写精度不能增加证据。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "约1.38×10¹⁰年",
-        "约1.38×10⁶年",
-        "约1.38×10⁴年",
-        "约1.38×10⁸年"
+        "不同星系的距离和谱线观测",
+        "把估计值多写几位小数",
+        "统计科普文章转载次数"
       ],
       "correct": 0
     },
     {
       "id": "physics.suke8-lower-evolution.suke8-lower-page-121-transfer",
       "topic": "physics.suke8-lower-evolution",
-      "prompt": "转述宇宙年龄时删去约字并说精确到一年，有什么问题？",
-      "hint": "看看材料给了多高的精度。",
-      "feedback": "原资料是约数，转述应保留估计性质。",
+      "prompt": "两份宇宙年龄估计都引用同一台望远镜的同一批数据。要独立复核，哪项更合适？",
+      "hint": "先核对数据来源。",
+      "feedback": "先核对数据来源。不同单位或印次不会产生新观测。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "把模型估计写成了精确值",
-        "把时间写成了长度",
-        "改变了天体的亮度",
-        "让年龄变得太小"
+        "将同一结果换算成秒",
+        "用另一批经过校准的天文观测检验模型",
+        "将同一文章再印一次"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "physics.suke8-lower-crew.suke8-lower-page-122-basic",
       "topic": "physics.suke8-lower-crew",
-      "prompt": "某航天展的模拟记录中甲飞2次、乙飞1次、丙飞2次，三人合计飞行多少人次？",
-      "hint": "逐人累计飞行次数。",
-      "feedback": "二加一加二得到五人次。",
+      "prompt": "截至统计日，甲飞行两次、乙一次，每人次随飞行器沿轨道运动5400 km，用时600 s。每人次这段平均速度是多少？",
+      "hint": "里程和时间取同一段。",
+      "feedback": "里程和时间取同一段。5400除以600得9，人数不改变飞行器速度。",
       "transfer": false,
-      "type": "number",
-      "value": 5.0,
-      "tolerance": 1e-05,
-      "unit": "人次"
+      "type": "choice",
+      "options": [
+        "9 km/s",
+        "27 km/s",
+        "18 km/s"
+      ],
+      "correct": 0
     },
     {
       "id": "physics.suke8-lower-crew.suke8-lower-page-122-transfer",
       "topic": "physics.suke8-lower-crew",
-      "prompt": "某份历史统计记载共有24名航天员、38人次进入太空，扣除每人首次飞行后还余多少人次？",
-      "hint": "每人首次只计一次。",
-      "feedback": "三十八减二十四得十四人次，应保留原统计时点。",
+      "prompt": "同一航天员两次飞行的模拟数据分别为600 km用100 s、1600 km用200 s。截止第二次结束，合并平均速率约为多少？",
+      "hint": "按两次总路程和总时间计算。",
+      "feedback": "按两次总路程和总时间计算。2200除以300约为7.33。",
       "transfer": true,
-      "type": "number",
-      "value": 14.0,
-      "tolerance": 1e-05,
-      "unit": "人次"
+      "type": "choice",
+      "options": [
+        "7 km/s",
+        "7.33 km/s",
+        "11 km/s"
+      ],
+      "correct": 1
     },
     {
       "id": "physics.suke8-lower-axes.suke8-lower-page-123-basic",
@@ -254802,66 +254798,62 @@
     {
       "id": "physics.jiaoke8-upper-speech.jiaoke8-upper-page-56-basic",
       "topic": "physics.jiaoke8-upper-speech",
-      "prompt": "手机把一段口述转换成屏幕文字，主要利用了声音能传递什么？",
-      "hint": "看输出是什么。",
-      "feedback": "文字保留了话语中的信息。",
+      "prompt": "录音机保存一句话的声音，语音软件把它写成文字。这说明声音能传递什么？",
+      "hint": "分清载体和内容。",
+      "feedback": "分清载体和内容。声音携带语句信息，识别需要后续处理。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "电池重量",
         "信息",
-        "屏幕面积",
-        "纸张质量"
+        "空气本身从说话者一直搬到录音机",
+        "只能传递热量"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "physics.jiaoke8-upper-speech.jiaoke8-upper-page-56-transfer",
       "topic": "physics.jiaoke8-upper-speech",
-      "prompt": "系统把四十听成十四，最适合怎样核对？",
-      "hint": "核对所说的内容。",
-      "feedback": "语音识别的准确性要对照原话判断。",
+      "prompt": "同一句话先轻声后大声说，录音距离和增益固定，转写结果相同。哪项仍可能明显改变？",
+      "hint": "对照响度与记录条件。",
+      "feedback": "对照响度与记录条件。较响的声音通常对应较大的振幅。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只看音量大小",
-        "测机身长度",
-        "把原录音与转写结果逐词比较",
-        "换屏幕背景"
+        "空气中的声速必定翻倍",
+        "波形振幅",
+        "文字相同就说明振幅相同"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "physics.jiaoke8-upper-relic.jiaoke8-upper-page-57-basic",
       "topic": "physics.jiaoke8-upper-relic",
-      "prompt": "研究出土陶埙属于什么年代，首先找哪项？",
-      "hint": "问题关心器物历史。",
-      "feedback": "考古记录可以提供年代依据。",
+      "prompt": "陶埙档案列出出土年代与发声实验。哪项直接支持空气振动发声？",
+      "hint": "寻找随发声改变的现象。",
+      "feedback": "寻找随发声改变的现象。年代与纹饰不能说明发声条件。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "音量旋钮位置",
-        "今日展厅温度",
-        "考古发掘和年代资料",
-        "听众人数"
+        "器物年代久远",
+        "埙表面有花纹",
+        "吹奏时埙内空气周期性振动，停吹后振动逐渐消失"
       ],
       "correct": 2
     },
     {
       "id": "physics.jiaoke8-upper-relic.jiaoke8-upper-page-57-transfer",
       "topic": "physics.jiaoke8-upper-relic",
-      "prompt": "一段复原乐器的演奏录音最能直接提供什么？",
-      "hint": "留意复原二字。",
-      "feedback": "现代录音直接记录当次声音，古代情形还需别的证据。",
+      "prompt": "复制古琴实验中，手指轻按正在发声的弦，声音很快消失。还应同步记录什么才能支持振动发声的解释？",
+      "hint": "让声音和振动的记录对时。",
+      "feedback": "让声音和振动的记录对时。二者同时消失才支持这一解释。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "每位古人的听感",
-        "这次演奏的实际声音",
-        "古代全部曲目",
-        "原器物准确年代"
+        "弦的振动是否随之停止",
+        "古琴的出土年代",
+        "琴身的颜色"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "physics.jiaoke8-upper-families.jiaoke8-upper-page-58-basic",
@@ -255774,30 +255766,32 @@
     {
       "id": "physics.jiaoke8-upper-survey-rate.jiaoke8-upper-page-89-basic",
       "topic": "physics.jiaoke8-upper-survey-rate",
-      "prompt": "校园用眼调查收回60份有效答卷，其中18人选了甲项，选甲的人占有效答卷的百分之几？",
-      "hint": "用有效人数作分母。",
-      "feedback": "十八除以六十得到百分之三十。",
+      "prompt": "校园调查60份答卷中18人报告近视。按简化眼球模型，近视眼看远处时像落在何处？这18人占比多少？",
+      "hint": "先看远处光的会聚位置。",
+      "feedback": "先看远处光的会聚位置。近视眼成像偏前，18除以60得30%。",
       "transfer": false,
-      "type": "number",
-      "value": 30.0,
-      "tolerance": 1e-05,
-      "unit": "%"
+      "type": "choice",
+      "options": [
+        "视网膜后，30%",
+        "视网膜前，18%",
+        "视网膜前，30%"
+      ],
+      "correct": 2
     },
     {
       "id": "physics.jiaoke8-upper-survey-rate.jiaoke8-upper-page-89-transfer",
       "topic": "physics.jiaoke8-upper-survey-rate",
-      "prompt": "一次匿名调查显示两组记录的比例不同，单凭这张表能推出什么？",
-      "hint": "只读表内证据。",
-      "feedback": "样本中的比例差异不足以证明因果。",
+      "prompt": "问卷中四分之一的人自述看远模糊。模型实验中远景像落在接收屏前，怎样使像向后移并谨慎解释调查？",
+      "hint": "减弱会聚使像后移。",
+      "feedback": "减弱会聚使像后移。模型结果与问卷都不能代替个人检查。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "两组每个人情况相同",
-        "样本中两组比例有差别",
-        "全校每班比例都相同",
-        "一个习惯必然导致差别"
+        "加发散透镜，不能据此诊断所有受访者",
+        "加会聚透镜，所有人必为近视",
+        "加发散透镜，说明全校恰有四分之一近视"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "physics.jiaoke8-upper-variable-focus.jiaoke8-upper-page-90-basic",
@@ -256758,34 +256752,32 @@
     {
       "id": "physics.jiaoke8-upper-cloud.jiaoke8-upper-page-122-basic",
       "topic": "physics.jiaoke8-upper-cloud",
-      "prompt": "记录甲写高云，记录乙写团状积云，两种记录采用的依据分别是什么？",
-      "hint": "比较两个词描述的特征。",
-      "feedback": "高表示高度，团状描述外观形态。",
+      "prompt": "观察记录按高度和形状给云分类。若云中小水滴由水蒸气遇冷形成，发生了什么变化？",
+      "hint": "比较变化前后的状态。",
+      "feedback": "比较变化前后的状态。气态水变成液态水滴。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "都只按颜色",
-        "降雨量和风向",
-        "都只按温度",
-        "云底高度和外观形态"
+        "汽化",
+        "液化",
+        "熔化"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "physics.jiaoke8-upper-cloud.jiaoke8-upper-page-122-transfer",
       "topic": "physics.jiaoke8-upper-cloud",
-      "prompt": "只知道照片中云呈大片层状，能直接填写哪一栏？",
-      "hint": "照片能直接支持什么。",
-      "feedback": "形状可以直接描述，其他量还需数据。",
+      "prompt": "两团形状不同的云均由小水滴组成。水滴合并降落后，地面积水又变成水蒸气。最后一步是什么过程？",
+      "hint": "沿水循环追踪状态。",
+      "feedback": "沿水循环追踪状态。液态水变成气态需要吸热。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "形态",
-        "准确云底高度",
-        "实际降水量",
-        "水汽总质量"
+        "液化，放热",
+        "凝固，放热",
+        "汽化，吸热"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "physics.jiaoke8-upper-saving.jiaoke8-upper-page-123-basic",
@@ -257238,26 +257230,32 @@
     {
       "id": "physics.jiaoke8-upper-unit-table.jiaoke8-upper-page-140-basic",
       "topic": "physics.jiaoke8-upper-unit-table",
-      "prompt": "查单位表，1平方米等于多少平方厘米？",
-      "hint": "一米等于一百厘米。",
-      "feedback": "长和宽都乘一百，面积乘一万。",
+      "prompt": "查单位表后把棱长10 cm的实心立方体体积换成m³。质量2 kg，密度是多少？",
+      "hint": "长度换算要取三次方。",
+      "feedback": "长度换算要取三次方。0.1米的立方是0.001立方米。",
       "transfer": false,
-      "type": "number",
-      "value": 10000.0,
-      "tolerance": 1e-05,
-      "unit": "平方厘米"
+      "type": "choice",
+      "options": [
+        "200 kg/m³",
+        "20 kg/m³",
+        "2000 kg/m³"
+      ],
+      "correct": 2
     },
     {
       "id": "physics.jiaoke8-upper-unit-table.jiaoke8-upper-page-140-transfer",
       "topic": "physics.jiaoke8-upper-unit-table",
-      "prompt": "在密度表旁要把0.003立方米写成立方厘米，换算结果是多少立方厘米？",
-      "hint": "体积用三次长度进率。",
-      "feedback": "一立方米是一百万立方厘米，再乘零点零零三。",
+      "prompt": "薄板面积200 cm²、厚5 mm，质量270 g。密度是多少？",
+      "hint": "用面积乘厚度。",
+      "feedback": "用面积乘厚度。厚0.5厘米，体积100立方厘米。",
       "transfer": true,
-      "type": "number",
-      "value": 3000.0,
-      "tolerance": 1e-05,
-      "unit": "立方厘米"
+      "type": "choice",
+      "options": [
+        "2.7 g/cm³",
+        "0.27 g/cm³",
+        "27 g/cm³"
+      ],
+      "correct": 0
     },
     {
       "id": "physics.jiaoke8-upper-index.jiaoke8-upper-page-141-basic",
@@ -260497,34 +260495,32 @@
       "id": "physics.technology-observation-cycle.r392-ph8-p1-basic",
       "topic": "physics.technology-observation-cycle",
       "transfer": false,
-      "hint": "想想哪项概括了自然界的普遍关系。",
+      "hint": "能落在感光面的是实像。",
       "type": "choice",
-      "prompt": "展览把内容分成“物理规律”和“技术装置”两栏，哪一项应放在前一栏？",
+      "prompt": "展板说明透镜规律帮助制造照相机。景物在凸透镜两倍焦距外，感光面接到什么像？",
       "options": [
-        "能量守恒定律",
-        "发电机",
-        "照相机",
-        "显微镜"
+        "正立放大的虚像",
+        "倒立缩小的实像",
+        "倒立等大的实像"
       ],
-      "correct": 0,
-      "feedback": "能量守恒定律描述能量在变化中遵循的关系，其余三项都是利用规律制成的装置。",
+      "correct": 1,
+      "feedback": "能落在感光面的是实像。物距大于两倍焦距时像缩小。",
       "textbook_only": true
     },
     {
       "id": "physics.technology-observation-cycle.r392-ph8-p1-transfer",
       "topic": "physics.technology-observation-cycle",
       "transfer": true,
-      "hint": "分别看设计和使用仪器时，谁为谁提供了帮助。",
+      "hint": "同时满足放大和能上屏。",
       "type": "choice",
-      "prompt": "研究人员先利用透镜成像规律设计显微镜，又借助显微镜发现肉眼看不到的结构。这两件事说明什么？",
+      "prompt": "研究者借凸透镜把小标本放大投到屏上。标本应放在哪里？",
       "options": [
-        "新工具只能验证已知结果",
-        "制造仪器用不到物理知识",
-        "科学知识促进技术发展，技术也拓展观察能力",
-        "掌握规律就不再需要观察"
+        "焦点以内",
+        "两倍焦距以外",
+        "一倍与两倍焦距之间"
       ],
       "correct": 2,
-      "feedback": "成像规律指导设计，显微镜又提供新的观察手段。这两步分别体现科学推动技术和技术促进研究。",
+      "feedback": "同时满足放大和能上屏。焦点以内成虚像，超过两倍焦距成缩小实像。",
       "textbook_only": true
     },
     {
