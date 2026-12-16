@@ -133,6 +133,49 @@ for row in pages[1:]:
         row.extend(['已核对原页文字', note['kind'], note['sha256'], note['note']])
     else:
         row.extend(['仅核对登记位置', '', '', ''])
+def has_page(entry):
+    # Mirror Edition::has_page_reference in src/catalog.rs.
+    resource, _, fragment = (entry.get('reference') or '').partition('#')
+    path = resource.partition('?')[0]
+    fields = [s[5:] for s in fragment.split('&') if s.startswith('page=')]
+    if not path.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
+        return any(re.fullmatch(r'[0-9]+', s) and s.strip('0') for s in fields)
+    if fields:
+        return False
+    return bool(re.search(r'/transcode/image/[0-9]+\.(?i:jpe?g)\Z', path)
+                or re.search(r'第\s*[0-9]+(?:\s*[、，,–—至~～-]\s*[0-9]+)*\s*页', entry['location']))
+
+
+def practice_review(topics):
+    rows = [['学科', '知识点编号', '知识点', '待核版本', '待核册次', '缺项原因',
+             '待核位置', '待核来源', '可练版本', '可练册次', '可练位置', '可练来源', '诊断题号']]
+    for key, topic in sorted(topics.items()):
+        groups = collections.defaultdict(list)
+        paired = {}
+        for entry in topic['editions']:
+            label = entry['name'], entry['volume']
+            groups[label].append(entry)
+            if entry.get('diagnostic_questions') and has_page(entry):
+                paired.setdefault(label, entry)
+        if not paired:
+            raise ValueError(f'No page-linked practice for {key}')
+        for label in sorted(groups.keys() - paired.keys()):
+            entries = groups[label]
+            reason = '有页码但该页未配题' if any(map(has_page, entries)) else '未登记可定位原页'
+            alt = min(paired.values(), key=lambda e: (
+                e.get('grade', topic['grade']) != topic['grade'],
+                '课程标准' in e['name'], e['name'], e['volume']))
+            ids = alt['diagnostic_questions']
+            if any(qt.get(i) != key or not prompts.get(i) for i in ids):
+                raise ValueError(f'Invalid alternate practice for {key}')
+            rows.append([topic['subject'], key, topic['title'], *label, reason,
+                         ' | '.join(dict.fromkeys(e['location'] for e in entries)),
+                         ' | '.join(sorted({e['reference'] for e in entries if e.get('reference')})),
+                         alt['name'], alt['volume'], alt['location'], alt['reference'], ' | '.join(ids)])
+    return rows
+
+
+gaps = practice_review(t)
 out = P(sys.argv[2])
 edges = {}
 for e in links:
@@ -148,6 +191,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             raise ValueError(f'Cell exceeds spreadsheet limit in {name}')
         csv.writer(buf).writerows(rows)
         z.writestr(name, buf.getvalue().encode('utf-8-sig'))
+    table('practice-review.csv', gaps)
     table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
     table('outcomes.csv', records)
@@ -165,7 +209,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:

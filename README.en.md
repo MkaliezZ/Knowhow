@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R420 · Nine-subject paths
+## R421 · Practice review and paths across nine subjects
+
+The nine-subject archive includes `practice-review.csv` with 100 source gaps across 96 topics. Of these, 89 lack a navigable page and 11 have a page without a paired exercise. The sources include 22 textbook entries, 4 standards entries and 74 supplementary entries. Each row lists a location and question IDs for the same topic in another source. Check grade suitability before use. Additional foreign languages are deferred.
 
 The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,645 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
