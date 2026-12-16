@@ -101171,6 +101171,30 @@
       "unlocks": "chemistry.test-whether-a-single-crystal-model-can-account-for-two-independent-observations",
       "strength": "helpful",
       "reason": "若有人凭一项性质断定一种模型能解释晶体的全部性质，先写出该模型对另一项性质的预期。找到与预期冲突的结构证据，就能指出原判断的局限。"
+    },
+    {
+      "prerequisite": "chemistry.select-a-liquid-volume-measurement-by-meniscus-range-and-resolution",
+      "unlocks": "chemistry.use-density-to-turn-a-solute-per-volume-label-into-a-mass-fraction",
+      "strength": "helpful",
+      "reason": "用溶液密度换算质量前，先核对液体体积的单位与读数精度，避免把量具没有提供的数位带入质量分数。"
+    },
+    {
+      "prerequisite": "chemistry.beijing-nine-upper-bj-cement",
+      "unlocks": "chemistry.oil-feedstock-vs-energy",
+      "strength": "helpful",
+      "reason": "先区分原料转化与供能两类排放，再沿石油产品的去向核对它是进入材料还是作为燃料使用。"
+    },
+    {
+      "prerequisite": "chemistry.parse-element-symbols-at-capital-letters",
+      "unlocks": "chemistry.use-a-chemistry-term-index-to-verify-a-reference-in-context",
+      "strength": "helpful",
+      "reason": "检索易混的化学名称时，先按大小写划清元素符号边界，再由索引回到正文，对照名称和符号确认引用的对象。"
+    },
+    {
+      "prerequisite": "chemistry.compare-same-month-air-pollutant-records-before-attributing-an-emission-change",
+      "unlocks": "chemistry.interpret-school-air-sensor-data-with-colocation-time-and-pollutant-scope",
+      "strength": "helpful",
+      "reason": "把按月份和监测口径对齐的办法用于校园记录。先确认两组数据覆盖同一时段和同一指标，再判断地点差异能否解释读数差别。"
     }
   ],
   "questions": [

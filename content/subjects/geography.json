@@ -112709,6 +112709,18 @@
       "unlocks": "geography.separate-a-warning-summary-from-a-recorded-environmental-event",
       "strength": "helpful",
       "reason": "在预警、现场记录和事后评估中分别圈出预计、已观察到和评价效果的语句。核对每句话所依据的时间和材料，避免把预计影响写成已发生的损失。"
+    },
+    {
+      "prerequisite": "geography.china-mineral-reserves-production-and-transport-chain",
+      "unlocks": "geography.read-mineral-reserve-indicators-with-their-comparison-base-and-unit",
+      "strength": "helpful",
+      "reason": "先从图例和表头辨认储量与年产量，再查储量占比的分母是全国还是全球，避免把产量排名当作储量份额。"
+    },
+    {
+      "prerequisite": "geography.local-waste-survey",
+      "unlocks": "geography.solid-waste-prevention-sorting-and-final-recycling-ledger",
+      "strength": "helpful",
+      "reason": "分类意愿不能当作实际投放量。同样，分类收集台账只能说明收了多少，实际利用量还要查下一环节的记录。"
     }
   ],
   "questions": [

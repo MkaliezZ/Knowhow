@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R430 · Practice review and paths across nine subjects
+## R431 · Practice review and paths across nine subjects
+
+The graph archive now includes subject-components.csv. Traversing same-subject links in either direction connects all registered topics within each of mathematics, physics, chemistry, biology, history and geography. Chinese, English and civics still have 18, 33 and 20 separate groups respectively. Filter by the smallest topic ID in a group and check relations.csv for prerequisite direction.
 
 ### Offline practice bank
 
@@ -30,7 +32,7 @@ All 34 registered topics in the new PEP Grade 6 English second semester volume h
 
 The nine-subject archive includes `practice-review.csv` with 99 source gaps across 95 topics. Of these, 89 lack a navigable page and 10 have a page without a paired exercise. The sources include 21 textbook entries, 4 standards entries and 74 supplementary entries. Each row lists a location and question IDs for the same topic in another source. Check grade suitability before use. Additional foreign languages are deferred.
 
-The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,665 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
+The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,682 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
 R412 adds outcomes.csv with 4,362 registered learning outcomes and their question counts. In standards-review.csv, 7,521 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
@@ -44,7 +46,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
-The nine subjects have 150,398 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 185,819 diagnostic questions and 73,033 links. See the [coverage tables](content/standards/STATUS.md).
+The nine subjects have 150,398 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 185,819 diagnostic questions and 73,050 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 

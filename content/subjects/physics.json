@@ -132925,6 +132925,36 @@
       "unlocks": "physics.distinguish-flux-extrema-from-induced-emf-peaks-in-a-rotating-coil",
       "strength": "helpful",
       "reason": "按转过的周数确定角度，再由函数值逐个核对图象的过零点和峰值，检查磁通与感应电动势的相位关系。"
+    },
+    {
+      "prerequisite": "physics.use-bubble-behavior-and-a-temperature-plateau-to-identify-boiling-under-continued-heating",
+      "unlocks": "physics.evaporation-cooling",
+      "strength": "helpful",
+      "reason": "先看汽化发生在液面还是液体内部，再解释湿表面为何不必等到沸腾就能因水分蒸发而降温。"
+    },
+    {
+      "prerequisite": "physics.free-fall-model-conditions",
+      "unlocks": "physics.compare-controls-and-idealization-in-evidence-about-falling-bodies",
+      "strength": "helpful",
+      "reason": "先列出忽略空气阻力的条件，再把落体记录中直接看到的运动与理想条件下的推论分栏，检查结论适用范围。"
+    },
+    {
+      "prerequisite": "physics.infer-attractive-and-repulsive-net-molecular-forces-from-relative-distance-and-equilibrium",
+      "unlocks": "physics.explain-surface-tension-with-surface-energy-and-comparable-droplet-or-film-observations",
+      "strength": "helpful",
+      "reason": "从分子间距与相互作用出发，比较液体内部和表面附近分子周围的分布，理解形成新表面需要做功。"
+    },
+    {
+      "prerequisite": "physics.explain-a-liquid-in-glass-thermometer-reading-by-thermal-expansion-and-calibration",
+      "unlocks": "physics.use-two-point-sensor-calibration-and-check-linear-range-offset-and-resolution",
+      "strength": "helpful",
+      "reason": "先用温度计的已知温度与液柱位置理解标定，再把参考输入和传感器输出配成两组，分开读出起点偏移与每单位输入的响应。"
+    },
+    {
+      "prerequisite": "physics.compare-orders-of-length-on-a-shared-metre-scale",
+      "unlocks": "physics.compute-oil-film-molecular-scale-from-solute-fraction-drop-volume-and-film-area",
+      "strength": "helpful",
+      "reason": "把长度统一到米后再比较数量级。估计薄膜厚度时把体积和面积分别换成对应的立方米、平方米，检查相除后的长度尺度。"
     }
   ],
   "questions": [
