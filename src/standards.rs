@@ -330,6 +330,10 @@ struct Requirement {
     lexeme: Option<RussianLexeme>,
     #[serde(default)]
     preparation_only: bool,
+    #[serde(default)]
+    textbook_pairs: Vec<[String; 2]>,
+    #[serde(default)]
+    reviewed_questions: Vec<String>,
 }
 
 #[derive(Deserialize)]
@@ -609,6 +613,58 @@ fn check_chinese_practice_evidence(
                     }) && questions.insert(id)
                 }),
             "语文条款 {section} 的入口需配对基础题和迁移题 {}",
+            topic.id
+        );
+    }
+    // Individually reviewed questions have no page placement. Require a
+    // matching standards source, and never count them as textbook pairs.
+    for id in &row.reviewed_questions {
+        let question = graph.questions.get(id).context("缺少单独复核的语文题")?;
+        let topic = &graph.topics[&question.topic];
+        ensure!(
+            !question.preview
+                && topic.subject == "语文"
+                && topic.band == scope.band
+                && scope.sources.contains(&topic.source.as_str())
+                && (scope.topic_grades[0]..=scope.topic_grades[1]).contains(&topic.grade)
+                && topic
+                    .editions
+                    .iter()
+                    .all(|ed| !ed.diagnostic_questions.contains(id))
+                && questions.insert(id),
+            "语文条款 {section} 的单独复核题不符 {id}"
+        );
+        topics.insert(&topic.id);
+    }
+    // Keep the original standards placements mandatory. Additional pairs
+    // come from one textbook page and cannot replace a standards placement.
+    for pair in &row.textbook_pairs {
+        let basic = graph.questions.get(&pair[0]).context("缺少教材基础题")?;
+        let topic = &graph.topics[&basic.topic];
+        ensure!(
+            !row.preparation_only
+                && topic.subject == "语文"
+                && topic.band == scope.band
+                && (scope.topic_grades[0]..=scope.topic_grades[1]).contains(&topic.grade)
+                && topics.insert(&topic.id)
+                && topic.editions.iter().any(|edition| {
+                    edition.diagnostic_questions == *pair
+                        && edition
+                            .reference
+                            .as_deref()
+                            .is_some_and(|url| url.starts_with("https://"))
+                        && edition.location.contains('页')
+                        && (edition.grade == Some(topic.grade)
+                            || edition
+                                .grade_range
+                                .is_some_and(|[lo, hi]| (lo..=hi).contains(&topic.grade)))
+                })
+                && pair.iter().zip([false, true]).all(|(id, transfer)| {
+                    graph.questions.get(id).is_some_and(|q| {
+                        q.topic == topic.id && q.transfer == transfer && !q.preview
+                    }) && questions.insert(id)
+                }),
+            "语文条款 {section} 的教材配套题不符 {}",
             topic.id
         );
     }
@@ -9161,6 +9217,27 @@ mod tests {
             serde_json::from_str(include_str!("../content/standards/chinese.json")).unwrap();
         let rows = register.get_mut("zh-comp-2025").unwrap();
         check_chinese_stage_objectives(&graph, rows).unwrap();
+        let reviewed = rows
+            .iter()
+            .position(|r| !r.reviewed_questions.is_empty())
+            .unwrap();
+        let duplicate = rows[reviewed].reviewed_questions[0].clone();
+        rows[reviewed].reviewed_questions.push(duplicate);
+        assert!(
+            check_chinese_stage_objectives(&graph, rows)
+                .is_err_and(|error| error.to_string().contains("单独复核题不符"))
+        );
+        rows[reviewed].reviewed_questions.pop();
+        let paired = rows
+            .iter()
+            .position(|r| !r.textbook_pairs.is_empty())
+            .unwrap();
+        rows[paired].textbook_pairs[0].swap(0, 1);
+        assert!(
+            check_chinese_stage_objectives(&graph, rows)
+                .is_err_and(|error| error.to_string().contains("教材配套题不符"))
+        );
+        rows[paired].textbook_pairs[0].swap(0, 1);
         let task = rows
             .iter()
             .position(|row| row.section == "第二学段 · 跨学科学习第1项")
