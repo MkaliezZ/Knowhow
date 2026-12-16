@@ -4,6 +4,12 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R390 Mathematics and biology by page
+
+If a higher electricity rate applies only above 100 kWh, how do you check a bill for 110 kWh? [Five worked examples](content/textbooks/cross-subject-practice-r390.md) connect decimal calculations and averages to physics, English and biology.
+
+The [page index](content/textbooks/five-four-r390.md) adds 166 sets with 332 original questions across 161 topics. The four first-semester previews cover Shanghai mathematics in grades 5 and 7 and biology in grade 8 (pages 1–42 each), plus Shandong Science and Technology biology in grade 6 (pages 1–40). [Scope and checks](handoff/windows/R390.md)
+
 ## R389 Reading evidence across nine subjects
 
 A meeting had four women among its delegates. The next meeting had six. Did their share rise? Exercise 4 asks students to recover both denominators before interpreting the change.
