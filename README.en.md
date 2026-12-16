@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R563 · English preparatory classroom rechecks
+
+Use the R563 graph with the R562 practice pack. Match the topic ID in `english-prep/recheck.csv` to the first observation. Each of the 17 Grade 1 and 65 Grade 2 activities includes practice pairs within English and in another subject. Change the materials or roles and record the response and any prompts. These original activities draw on Table 21. All 82 remain classroom observations outside the direct standards count.
+
+One new same-subject link and 27 cross-subject links bring the nine-subject totals to 30,216 and 18,716 respectively. Of 25,822 registered topics, 21,140 reach another subject directly, 4,092 in two steps and 590 in three.
+
 ## R562 · Civics in grades 7–9
 
 Use both R562 archives. The final 27 registered civics topics now link to standards through 52 new scenarios and two existing textbook questions. Tasks include checking effective dates, comparing development indicators and tracing international initiatives through implementation. All 1,390 registered civics topics have direct links. The 82 remaining items across the nine subjects are preparatory English activities with classroom observation records.
@@ -354,9 +360,9 @@ All 34 registered topics in the new PEP Grade 6 English second semester volume h
 
 The nine-subject archive includes `practice-review.csv` with 90 source gaps across 87 topics. Of these, 89 lack a navigable page and one has a page without a paired exercise. The sources include 21 textbook entries, no standards entries and 69 supplementary entries. Each row lists a location and question IDs for the same topic in another source. Check grade suitability before use. Additional foreign languages are deferred.
 
-The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,904 internal links, each topic reaches another subject within three steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
+The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,932 internal links, each topic reaches another subject within three steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
-R412 introduced outcomes.csv. As of R562 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 25,740 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
+R412 introduced outcomes.csv. As of R563 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 25,740 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
 43 new same-subject links connect 388 previously isolated topics to paths toward registered outcomes.
 
@@ -368,7 +374,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
-The nine subjects have 151,347 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,768 diagnostic questions and 73,272 links. See the [coverage tables](content/standards/STATUS.md).
+The nine subjects have 151,347 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,768 diagnostic questions and 73,300 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 

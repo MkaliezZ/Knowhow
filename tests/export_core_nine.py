@@ -1003,7 +1003,7 @@ def senior_history(table):
     table('history/senior-supplements.csv', extra)
 
 
-def preparatory_pack(archive, table):
+def preparatory_pack(archive, table, selected):
     """Optional classroom observations are separate from scored diagnostic questions."""
     practice = root / 'practice'
     book = json.loads((practice / 'english-preparatory.json').read_bytes())
@@ -1041,11 +1041,29 @@ def preparatory_pack(archive, table):
                      '日期', '学生代号', '实际表现', '所需提示']]
     remaining = {k for k, topic in t.items()
                  if topic['subject'] == '英语' and topic['grade'] in (1, 2)}
+    rechecks = [['年级', '知识点编号', '知识点', '表21参考活动', '课标印刷页', '换情境任务',
+                 '可观察表现', '同科编号', '同科知识点', '同科基础题', '同科迁移题',
+                 '跨科编号', '学科', '跨科知识点', '跨科基础题', '跨科迁移题',
+                 '跨科关联理由', '日期', '学生代号', '实际表现', '所需提示']]
     for entry in json.loads((practice / 'english-preparatory-topics.json').read_bytes()):
         key, section = entry['topic'], entry['section']
         if key not in remaining or section not in items or section == weekly or not entry['action'].strip():
             raise ValueError(f'Invalid preparatory observation: {key}, {section}')
         remaining.remove(key)
+        peers = []
+        for graph in (same, cross):
+            options = [k for k in graph[key] if t[k]['grade'] <= t[key]['grade']]
+            if not options:
+                raise ValueError(f'No age-appropriate direct link for {key}')
+            peers.append(min(options, key=lambda k: (-t[k]['grade'], (k, key) not in edges, k)))
+        local, other = peers
+        reason = edges.get((other, key)) or edges[key, other]
+        if not entry['recheck'].strip() or not entry['observable'].strip():
+            raise ValueError(f'Missing classroom recheck for {key}')
+        rechecks.append([t[key]['grade'], key, t[key]['title'], section, items[section]['printed_page'],
+                         entry['recheck'], entry['observable'], local, t[local]['title'], *selected[local][-2:],
+                         other, t[other]['subject'], t[other]['title'], *selected[other][-2:], reason,
+                         '', '', '', ''])
         for field, transfer in [('basic', False), ('transfer', True)]:
             qid = entry[field]
             if qt.get(qid) != key or diagnostic_modes.get(qid) != transfer:
@@ -1056,9 +1074,11 @@ def preparatory_pack(archive, table):
     if remaining:
         raise ValueError(f'Missing preparatory observations: {sorted(remaining)}')
     table('english-prep/topic-observations.csv', observations)
+    table('english-prep/recheck.csv', rechecks)
     table('english-prep/weekly.csv', [['班级', '周起始日', '日期', '材料名称', '实际视听秒数', '备注']]
           + [[''] * 6 for _ in range(12)])
     archive.writestr('english-prep/README.txt', (
+        'recheck.csv 按知识点编号与首次观察配对。换材料、角色或问序后，先不提示，再按需示范。记录实际表现和提示，允许意思相同的回应。邻接题组供教师选用，按编号回查 relations.csv 的原始方向，不能用答题分数推断口语表现。\n'
         'topic-observations.csv 按知识点列出课前题号和课堂活动建议。先按表21参考活动查 activities.csv 的示范，再换用本行材料，记录实际表现和提示。课前题不能代替课堂观察。\n'
         '表21供开设预备级的一、二年级班级选用。activities.csv 每行是一项任务，按媒体文件名播放，'
         '听做故事可打印 story-cards.svg。关联知识点供课前练习，不代替课堂观察。\n'
@@ -1131,7 +1151,6 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
         csv.writer(buf).writerows(rows)
         z.writestr(name, buf.getvalue().encode('utf-8-sig'))
     vocabulary_practice(table)
-    observations = preparatory_pack(z, table)
     junior_history(table)
     senior_history(table)
     table('practice-review.csv', gaps)
@@ -1140,6 +1159,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     textbook_pages(table)
     chinese_lessons(table)
     selected = relation_practice(table)
+    observations = preparatory_pack(z, table, selected)
     table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
     table('outcomes.csv', records)
