@@ -64738,8 +64738,8 @@
       "unit": "第2课 古代两河流域",
       "section": "区分闰月调整季节与六十进位记录时间的用途",
       "source": "moe-junior-history-2025",
-      "goal": "按记录要解决的问题，分别判断它在调整历月与季节的关系，还是在用计数进位表达时长。",
-      "explanation": "按月相记月份和按太阳周期安排季节可能逐渐产生差距。闰月调整历月与季节的关系，六十进位则描述数量如何分组和进位。",
+      "goal": "按记录要解决的问题，分别判断它在调整历月与季节的关系，还是在用计数进位表达时长。比较两河流域与古埃及的历法成果及其计时依据。",
+      "explanation": "按月相记月份和按太阳周期安排季节可能逐渐产生差距。闰月调整历月与季节的关系，六十进位则描述数量如何分组和进位。两河流域按月相计月并用闰月调节季节差异。古埃及民用历以一年365天计，比较时应区分年长、月序和数量进位。",
       "editions": [
         {
           "name": "统编版",
@@ -70269,8 +70269,8 @@
       "source": "moe-junior-history-2025",
       "unit": "七下 · 明清社会经济与科技文化原页选练",
       "section": "第21课 明清时期的科技与文化",
-      "goal": "用书目“又称”线索辨认同一作品的别名。",
-      "explanation": "教材在名著表的书名栏同时列出《三国志通俗演义》和其通行称呼，区别题名写法和作品记录。",
+      "goal": "用书目“又称”线索辨认同一作品的别名。辨别小说题名、叙事内容与可证实的史事。",
+      "explanation": "教材在名著表的书名栏同时列出《三国志通俗演义》和其通行称呼，区别题名写法和作品记录。书目的别名说明只能解决作品识别问题。小说中的人物对话等细节，还要用独立史料核实。",
       "aliases": [],
       "editions": [
         {
@@ -70347,8 +70347,8 @@
       "source": "moe-junior-history-2025",
       "unit": "七下 · 明清社会经济与科技文化原页选练",
       "section": "第21课 明清时期的科技与文化",
-      "goal": "辨认卷、册和书种的记录口径。",
-      "explanation": "原页介绍大型典籍编纂时并列卷数、册数、字数和图书种类。",
+      "goal": "辨认卷、册和书种的记录口径。比较典籍编排与装订变化，判断目录能支持哪些文化史结论。",
+      "explanation": "原页介绍大型典籍编纂时并列卷数、册数、字数和图书种类。卷是内容编次，册是装订单位。比较著作种类还要排除异名重录，读者范围则需借阅等其他记录。",
       "aliases": [],
       "editions": [
         {
@@ -83105,8 +83105,8 @@
       "band": "初中",
       "unit": "第四单元 中国特色社会主义迈向21世纪 · 原页研读",
       "section": "第13课 中国特色社会主义事业取得新成就",
-      "goal": "从港澳区旗和区徽的图案及外圈辨认图注",
-      "explanation": "香港区旗以紫荆花为中心图案，澳门区旗有莲花、大桥和海水。区徽也有相应图案，还应检查圆形外圈与文字。",
+      "goal": "从港澳区旗和区徽的图案及外圈辨认图注。把图注与交接记录对读，区分构想和港澳实践。",
+      "explanation": "香港区旗以紫荆花为中心图案，澳门区旗有莲花、大桥和海水。区徽也有相应图案，还应检查圆形外圈与文字。区旗图案可辅助识别地区。判断制度实践的时间还要查相应的政权交接和特别行政区成立记录。",
       "source": "moe-junior-history-2025",
       "aliases": [],
       "editions": [
@@ -225010,6 +225010,134 @@
       "type": "choice",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "history.catalogue-a-ming-qing-novel-once-when-the-table-gives-an-explicit-other-title.historical-evidence-basic",
+      "topic": "history.catalogue-a-ming-qing-novel-once-when-the-table-gives-an-explicit-other-title",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "目录注明《三国志通俗演义》又称《三国演义》。两位同学分别从这两个题名下摘到同一段人物对白。能据此认定是两份独立的三国时期实录吗？",
+      "options": [
+        "可以，题名不同就是两份实录",
+        "不能，两个题名指同一部小说，且对白可能经过创作",
+        "可以，两个摘录文字一致就足够",
+        "不能，因为小说不能用于任何历史研究"
+      ],
+      "correct": 1,
+      "hint": "先核对题名关系，再考虑文体。",
+      "feedback": "目录将两名指向同一作品。重复摘引不能提供独立旁证，小说对白也不能直接当作当时的记录。"
+    },
+    {
+      "id": "history.catalogue-a-ming-qing-novel-once-when-the-table-gives-an-explicit-other-title.historical-evidence-transfer",
+      "topic": "history.catalogue-a-ming-qing-novel-once-when-the-table-gives-an-explicit-other-title",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一部历史小说有两个通行题名。要核查书中某次运输是否真的经过甲城，哪种做法最有帮助？",
+      "options": [
+        "统计两个题名各出现多少次",
+        "把同一小说的再版当作目击记录",
+        "找出故事中写得最详细的一段",
+        "对照当时独立形成的运输簿和地方记录，核验日期与地名"
+      ],
+      "correct": 3,
+      "hint": "需要独立于故事叙述的材料。",
+      "feedback": "别名和再版可以帮助追踪作品传播。核实运输路线要找相应时期能记录运输活动的材料。"
+    },
+    {
+      "id": "history.separate-titles-volumes-and-physical-books-when-comparing-compiled-collections.historical-evidence-basic",
+      "topic": "history.separate-titles-volumes-and-physical-books-when-comparing-compiled-collections",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "两份藏书目录分别记同一部典籍为“十卷五册”和“十卷十册”。仅据目录，哪种解释有依据？",
+      "options": [
+        "所记卷数一致，装订册数不同",
+        "第二份记载的篇章必定增加一倍",
+        "第二份证明读者人数翻倍",
+        "第一份一定删去了五卷"
+      ],
+      "correct": 0,
+      "hint": "区分内容编次与装订单位。",
+      "feedback": "目录直接记录了卷数与册数，无法单凭册数推出文字增删或读者人数。"
+    },
+    {
+      "id": "history.separate-titles-volumes-and-physical-books-when-comparing-compiled-collections.historical-evidence-transfer",
+      "topic": "history.separate-titles-volumes-and-physical-books-when-comparing-compiled-collections",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "某地书院旧目录记二百册，新目录记四百册。研究者想比较两个时期收藏的著作种类。怎样整理材料最可靠？",
+      "options": [
+        "直接把四百册记为四百种",
+        "把所有著作卷数相加",
+        "核对题名与作者，辨别异名和分册，再按相同规则统计书种",
+        "只比较两份目录各有多少页"
+      ],
+      "correct": 2,
+      "hint": "一部著作可能分成多册，也可能有别名。",
+      "feedback": "先统一统计单位并识别同一著作，才能比较书种。册数变化还可能来自装订方式。"
+    },
+    {
+      "id": "history.regional-symbol-caption.historical-evidence-basic",
+      "topic": "history.regional-symbol-caption",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "展览有三张卡。甲介绍“一国两制”构想，乙记录1997年香港特别行政区成立，丙记录1999年澳门特别行政区成立。给莲花、大桥和海水图案的区旗配一张说明当地实践起点的卡，应选哪张？",
+      "options": [
+        "甲，因为提出构想就是当地开始实践",
+        "乙，因为两个地区同时成立特别行政区",
+        "丙，因为图案指向澳门，成立记录对应当地实践",
+        "任选一张，三者记述的是同一件事"
+      ],
+      "correct": 2,
+      "hint": "先根据图案确定地区，再区分提出构想与付诸实践。",
+      "feedback": "图案指向澳门。1999年澳门特别行政区成立的记录，能说明这一构想在澳门的实践。"
+    },
+    {
+      "id": "history.regional-symbol-caption.historical-evidence-transfer",
+      "topic": "history.regional-symbol-caption",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一张紫荆花区旗照片没有标明拍摄日期。展签据此断言照片拍于香港回归当天。怎样修改更严谨？",
+      "options": [
+        "仅凭紫荆花就能断定拍于1997年7月1日",
+        "可认出香港区旗，说明制度实践可配特区成立档案，照片日期另查原始记录",
+        "改作澳门回归当天，因为两地都实行“一国两制”",
+        "只需找到构想提出的年份就能确定拍摄时间"
+      ],
+      "correct": 1,
+      "hint": "分开判断地区、历史事件和拍摄时间。",
+      "feedback": "地区标识能帮助归类，特区成立档案能说明实践时间，但确定照片拍摄日期还需要照片本身的来源记录。"
+    },
+    {
+      "id": "history.distinguish-seasonal-calendar-correction-from-sexagesimal-time-notation.historical-evidence-basic",
+      "topic": "history.distinguish-seasonal-calendar-correction-from-sexagesimal-time-notation",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "甲卡记录古代两河流域按月相计月，有时增设一个月。乙卡记录古埃及民用历十二个月各三十天，另加五天。两种成果怎样比较？",
+      "options": [
+        "甲乙都用增加整月的方法补足一年",
+        "甲是六十进位，乙是按月相增设闰月",
+        "乙每年都增加一个完整月份",
+        "甲用闰月调节月序与季节，乙用固定天数安排一年"
+      ],
+      "correct": 3,
+      "hint": "乙卡的五天不构成一个月。",
+      "feedback": "甲卡记录闰月调节，乙卡所示一年为十二乘三十再加五，共365天。"
+    },
+    {
+      "id": "history.distinguish-seasonal-calendar-correction-from-sexagesimal-time-notation.historical-evidence-transfer",
+      "topic": "history.distinguish-seasonal-calendar-correction-from-sexagesimal-time-notation",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "展板把两河流域的“六十个小单位进一大单位”和古埃及的“一年365天”并列，断言两地都用闰月。应怎样修订？",
+      "options": [
+        "前者说明进位，后者说明年长，要说明闰月还须找到增设月份的记录",
+        "把365改成360就能证明两地都用闰月",
+        "只凭六十进位就能断定一年有六十个月",
+        "只要都能计时，就说明历法完全相同"
+      ],
+      "correct": 0,
+      "hint": "先说明每条材料究竟记录了什么。",
+      "feedback": "计量单位的进位与历年的天数回答不同问题。两条材料都没有直接记载增设一个月。"
     }
   ]
 }

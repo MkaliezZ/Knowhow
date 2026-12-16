@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · English
 
+## R539 · Interpreting historical sources
+
+Use the R539 graph and practice archives together. Eight original questions explore alternate novel titles and independent evidence, library catalogues, regional symbols and dated records, and ancient Mesopotamian and Egyptian calendars. All 13 history readings retain their original exercise pairs in `history/reading.csv`. Four topics now have direct links through the new questions in `outcome-questions.csv`. Nine remain under review. Across nine subjects, `support-index.csv` now lists 324 topics and 1,502 distinct exercises.
+
 ## R538 · Review index for nine subjects
 
 Pair the R538 graph with the R537 practice archive. Filter the 328 entries in `support-index.csv` by subject and grade, then open the listed file for reading prompts or English observation tasks. Each starting topic and its two destinations have basic and transfer exercises, drawing on 1,522 distinct questions. Check destination grades in `topics.csv` before assigning work. Lookup paths do not establish direct curriculum alignment.
@@ -168,7 +172,7 @@ R474 links 181 history, 102 biology and 25 math questions to curriculum outcomes
 
 R473 maps 180 history, 86 biology and 67 Chinese exercises to 66 curriculum outcomes. For example, can a cropped photo establish low attendance throughout a meeting? Students check the full record. Use the R473 graph with R471 practice files.
 
-In `standards-review.csv`, 25,494 topics have direct curriculum links and 328 await review. Nearby outcomes are leads only. The header-only `question-review.csv` means all questions without page references have been classified. Full curriculum coverage remains unverified.
+In `standards-review.csv`, 25,498 topics have direct curriculum links and 324 await review. Nearby outcomes are leads only. The header-only `question-review.csv` means all questions without page references have been classified. Full curriculum coverage remains unverified.
 
 R472 links 168 history, 108 biology and 39 math exercises to 76 curriculum outcomes. For example, if a population grows despite 20 births and 21 deaths, net migration must exceed one individual. Look up R472 graph IDs in the R471 practice archive.
 
@@ -202,7 +206,7 @@ In the graph archive, `question-evidence.csv` lists 17,094 questions without pag
 
 [Eight new biology questions](content/standards/biology.md) cover evidence in reports and food safety claims. Three citations now point to PDF page 58 of the EPA guide for the definition of a non-detect.
 
-In the graph archive, `practice-sources.csv` lists source records by question ID. The deduplicated `practice-source-counts.csv` covers 150,925 questions. Of these, 133,825 have a page locator, 166 have only unpaginated links, 66 have exercise entries without source links and 16,868 have no registered exercise location. These include original exercises. The separate 90 pending checks count topic and volume combinations.
+In the graph archive, `practice-sources.csv` lists source records by question ID. The deduplicated `practice-source-counts.csv` covers 150,933 questions. Of these, 133,825 have a page locator, 166 have only unpaginated links, 66 have exercise entries without source links and 16,876 have no registered exercise location. These include original exercises. The separate 90 pending checks count topic and volume combinations.
 
 The practice bank’s `teacher/英语听力.csv` covers 3,809 questions and 3,757 recordings. Source notes supply text for 3,447 questions, two include scripts and 52 list letter sequences. This release adds [304 transcripts and four nonverbal sound descriptions](content/audio/english-listening-notes.csv) and corrects three explanations. Local speech recognition was supplemented by question checks and selective listening. Individual human review is pending. Keep the student folder next to the teacher folder.
 
@@ -260,7 +264,7 @@ The nine-subject archive includes `practice-review.csv` with 90 source gaps acro
 
 The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,889 internal links, each topic reaches another subject within three steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
-R412 introduced outcomes.csv. As of R537 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 25,494 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
+R412 introduced outcomes.csv. As of R539 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 25,498 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
 43 new same-subject links connect 388 previously isolated topics to paths toward registered outcomes.
 
@@ -272,7 +276,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
-The nine subjects have 150,925 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,346 diagnostic questions and 73,257 links. See the [coverage tables](content/standards/STATUS.md).
+The nine subjects have 150,933 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,354 diagnostic questions and 73,257 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 
