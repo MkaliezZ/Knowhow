@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R450 · Practice review and paths across nine subjects
+## R451 · Practice review and paths across nine subjects
+
+The graph archive adds `required-practice.csv` for 4,370 targets with 4,731 required links. Of these targets, 200 involve another subject. Filter by `physics.buoyancy` to review displaced volume and density in either order before practicing Archimedes’ principle. Look up both exercise IDs per row in the R446 bank. The table excludes optional links and targets without recorded prerequisites.
 
 Eighteen new links connect math to chemistry. For example, find the least common multiple of 2 and 3, then divide 6 by each electron count to obtain half-reaction multipliers of 3 and 2.
 
