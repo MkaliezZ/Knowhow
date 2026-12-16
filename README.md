@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 40,637 个知识点和发展目标，以及 177,477 道诊断题。67,096 条关系包含 46,460 条学科内关系和 20,636 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 24,564 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 19,461 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 40,986 个知识点和发展目标，以及 178,305 道诊断题。67,794 条关系包含 46,809 条学科内关系和 20,985 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 24,913 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 19,816 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、物理、化学增加 414 个选练入口。英语从观察日记中分清首次记录到变化的日期与变化实际发生的日期。数学读《图书角》，想一想怎样把 28 本和 7 本先凑成 30 本再算总数。物理比较同一小球漂浮时排开的液体体积，判断哪杯液体密度更大。化学读电子云图，区分电子出现的概率和运动轨迹。新增 349 个知识点、828 道诊断题和 698 条图谱关系，其中 349 条跨学科。 [人教版 PEP 英语五年级下册（2011 年课标）](content/textbooks/english-pep-five-lower-2011-page-practice.md) · [北师大版数学二年级上册](content/textbooks/math-bnu-two-upper-page-guide.md) · [苏科版物理八年级下册](content/textbooks/physics-jiangsu-eight-lower-page-practice.md) · [沪科技版高中化学选择性必修第二册](content/textbooks/chemistry-sstp-structure-page-practice.md)
 
 英语、语文、地理、历史增加 362 个选练入口。英语读访谈开场白，辨认说话的场合。语文读《观潮》，区分听到的潮声和解释潮势的地形条件。地理结合节气和物候，思考同一节气各地的景象为什么不同。历史先读图例，再判断能否根据城市圆点的大小比较人口。新增 172 个知识点、488 道诊断题和 426 条图谱关系，其中 254 条跨学科。 [人教版高中英语选择性必修第二册](content/textbooks/english-pep-selective-two-current-pages.md) · [五四学制语文四年级上册](content/textbooks/chinese-five-four-four-upper-page-guide.md) · [粤教粤人版地理八年级上册](content/textbooks/geography-guangdong-eight-upper-page-practice.md) · [五四学制世界历史第一册](content/textbooks/history-five-four-world-first-reading.md)
 
