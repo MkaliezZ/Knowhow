@@ -106407,6 +106407,12 @@
       "unlocks": "biology.ecology-acid-deposition-watershed-buffer-and-response",
       "strength": "helpful",
       "reason": "先用十进对数理解 pH 相差一单位的含义，再分清降水的酸碱度和单位面积上的沉降总量。"
+    },
+    {
+      "prerequisite": "math.compute-rate-from-two-cumulative-readings",
+      "unlocks": "biology.biotech-product-concentration-total-output-and-scale-reporting",
+      "strength": "helpful",
+      "reason": "先用累计记录的差除以经过时间，再核对两批食品出库记录中的总量和平均每小时完成量。"
     }
   ],
   "questions": [
@@ -137567,14 +137573,14 @@
     {
       "id": "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing.q2",
       "topic": "biology.biotech-fermentation-metabolic-transformation-versus-physical-mixing",
-      "prompt": "两杯成品看起来都黏稠。只凭外观能判它们都经历了相同发酵吗？",
+      "prompt": "甲乙两杯食品外观都很黏稠。甲的标签列出增稠剂，乙提供了发酵记录。能据此外推两杯的生产经历相同吗？",
       "hint": "多种处理可产生同一现象。",
-      "feedback": "外观只是结果之一，不独立确定成分变化原因。",
+      "feedback": "相似的质地可能有不同成因。配料表中的增稠剂既不能证明发酵发生，也不能排除发酵。",
       "type": "choice",
       "options": [
-        "能，黏稠度完全决定反应类型",
-        "还需成分变化和相应过程资料",
-        "能，所有黏稠食品都有同一来源"
+        "能，黏稠程度相似就能确定经历相同",
+        "不能，还要分别核对成分变化与生产记录",
+        "不能，因为只要列有增稠剂就必然没有发酵"
       ],
       "correct": 1
     },
@@ -137602,11 +137608,11 @@
       "transfer": true,
       "type": "choice",
       "options": [
-        "证明该产物在所有食品中都由同一路径产生",
-        "可报告已检出的转化线索，再查相应对照与时间窗",
-        "表中一个信号可判全部食品的安全性"
+        "甲在该时段未显示变化，说明以后也不会变化",
+        "乙先出现记录，说明乙的最终含量一定更高",
+        "可报告已检出的转化线索，再查相应对照与时间窗"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "biology.biotech-food-fermentation-mapping-product-signature.q1",
@@ -137630,11 +137636,11 @@
       "feedback": "酸味包含多种成分，主要产物有助于区分。",
       "type": "choice",
       "options": [
-        "甲乙酸味相同便一定有相同的酸",
-        "两类都只能由碳酸产生",
-        "甲支持乳酸类成品线索，乙支持食醋类成品线索"
+        "甲支持乳酸类成品线索，乙支持食醋类成品线索",
+        "仅凭两者都呈酸味就归为同一类成品",
+        "只按酸味强弱判断主要成分是哪一种酸"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "biology.biotech-food-fermentation-mapping-product-signature.q3",
@@ -137669,14 +137675,14 @@
     {
       "id": "biology.biotech-food-ph-labels-and-sensory-evidence.q1",
       "topic": "biology.biotech-food-ph-labels-and-sensory-evidence",
-      "prompt": "成品图中甲pH为4，乙pH为5，比较条件相同。能说“甲多出一毫升酸”吗？",
+      "prompt": "同温下，成品甲的 pH 为 4，乙的 pH 为 5。仅据这两项读数，哪句能写进比较表？",
       "hint": "先看读数定义。",
-      "feedback": "酸度指标和加入的酸量是不同量。",
+      "feedback": "pH 反映氢离子活度的对数尺度。相差 1 个单位并不直接给出两份成品的总酸量或体积差。",
       "type": "choice",
       "options": [
-        "能，差一个数字就对应一毫升",
-        "能，pH总是酸的体积读数",
-        "不能，只可先报告pH差及其物理意义"
+        "甲比乙多含 1 毫升酸",
+        "甲的总酸量是乙的 10 倍",
+        "甲的 pH 比乙低 1 个单位，无法由此算出酸的体积"
       ],
       "correct": 2
     },
@@ -137703,24 +137709,24 @@
       "transfer": true,
       "type": "choice",
       "options": [
-        "能，酸度低自动替代全部合格指标",
-        "需要按对应项目核验，当前只支持酸度记录",
-        "能，一次观察覆盖所有卫生结果"
+        "可以，已测项目有记录就代表未测项目也合格",
+        "不能，未测的项目应直接登记为不合格",
+        "需要按对应项目核验，当前只支持酸度记录"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "biology.biotech-food-ph-labels-and-sensory-evidence.q4",
       "topic": "biology.biotech-food-ph-labels-and-sensory-evidence",
-      "prompt": "报告采用两种不同量程的读数却把差异精确到小数点后四位。应该先检查什么？",
+      "prompt": "两张成品检测表分别写着 pH 4.2 和 pH 4.18。有人把差值写成 0.0200，并声称最后一位也可靠。应先核对什么？",
       "hint": "读数位数须由方法支持。",
-      "feedback": "方法精度不足时不宜报告超出依据的小数位。",
+      "feedback": "把 4.2 写成 4.2000 不会增加原记录的精度。应先确认读数能够支持的位数。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "测量分辨率与可比性",
-        "把两边数字都增加一个零",
-        "仅按产品价格推定误差"
+        "原记录的测量分辨率、舍入规则和条件是否可比",
+        "两份报告是否都把数值补足四位小数",
+        "只看差值能否用计算器显示四位小数"
       ],
       "correct": 0
     },
@@ -138094,11 +138100,11 @@
       "feedback": "质量核验提供实际满足标准的证据。",
       "type": "choice",
       "options": [
-        "按规定指标核验成品属性",
-        "只负责给产品自动增加产量",
-        "设计任意指标替代真实成分"
+        "仅汇总已完成的批次数量",
+        "只记录原料来源，代替成品指标",
+        "按规定指标核验成品属性"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "biology.biotech-industrial-fermentation-process-flow-output-identification.q3",
@@ -138197,44 +138203,44 @@
     {
       "id": "biology.biotech-product-concentration-total-output-and-scale-reporting.q2",
       "topic": "biology.biotech-product-concentration-total-output-and-scale-reporting",
-      "prompt": "甲成品浓度高但体积小，乙浓度低但体积大。总量可直接按哪项判断？",
+      "prompt": "两箱饮品标签列出同一种营养成分。甲箱每升含 8 克，共 2 升；乙箱每升含 6 克，共 3 升。哪箱这种成分的总量较大？",
       "hint": "两项的乘积才是总量。",
-      "feedback": "单看浓度无法确定总量。",
+      "feedback": "甲箱为 8 × 2 = 16 克，乙箱为 6 × 3 = 18 克。每升含量较高的那箱，总量未必较大。",
       "type": "choice",
       "options": [
-        "分别乘各自体积后再比较",
-        "只按浓度高低",
-        "按批次编号先后"
+        "乙箱多 2 克",
+        "甲箱多 2 克",
+        "乙箱多 1 克"
       ],
       "correct": 0
     },
     {
       "id": "biology.biotech-product-concentration-total-output-and-scale-reporting.q3",
       "topic": "biology.biotech-product-concentration-total-output-and-scale-reporting",
-      "prompt": "制造两批的成品量相同，甲用时一半。在按同类产出比较的前提下，哪项正确？",
+      "prompt": "两份成品出库记录都写着 120 千克。甲批用时 3 小时，乙批用时 6 小时。按各自记录计算，哪项正确？",
       "hint": "速率还需要时间分母。",
-      "feedback": "同量在更短的时段获得，平均速度更高。",
+      "feedback": "甲批每小时平均 40 千克，乙批每小时平均 20 千克。总量相同，用时不同。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "甲平均每小时产出更高",
-        "相同总量必给相同每小时量",
-        "时长不会进入速度的计算"
+        "甲批平均每小时比乙批多 20 千克",
+        "甲批总量是乙批的两倍",
+        "乙批平均每小时比甲批多 20 千克"
       ],
       "correct": 0
     },
     {
       "id": "biology.biotech-product-concentration-total-output-and-scale-reporting.q4",
       "topic": "biology.biotech-product-concentration-total-output-and-scale-reporting",
-      "prompt": "一份表把每升产出直接和整批克数相减。应改什么？",
+      "prompt": "甲饮品标注每升含糖 12 克，乙饮品每瓶 500 毫升含糖 8 克。要比较同体积饮品的含糖量，怎样改写乙的记录？",
       "hint": "分清是每体积量或总体量。",
-      "feedback": "不同分母下的读数不能直接作数量差。",
+      "feedback": "一升相当于两瓶，所以乙每升含糖 16 克。两份记录的体积基准一致后才可比较。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "保留算法，只改数字字体",
-        "把列名一律写多少以消除单位",
-        "先统一体积与物质量口径再比较"
+        "每升含糖 4 克",
+        "每升含糖 8 克",
+        "每升含糖 16 克"
       ],
       "correct": 2
     },
@@ -138252,9 +138258,9 @@
     {
       "id": "biology.biotech-separation-recovery-versus-product-purity-inventory.q2",
       "topic": "biology.biotech-separation-recovery-versus-product-purity-inventory",
-      "prompt": "另一份成品共80克，其中60克为目标物。其质量纯度为多少百分数？",
+      "prompt": "某食品成品共 80 克，其中 60 克为目标物。目标物占成品质量的百分之几？",
       "hint": "这次分母是成品全部质量。",
-      "feedback": "60÷80=75%。",
+      "feedback": "以成品的总质量为分母，60 ÷ 80 × 100% = 75%。",
       "type": "number",
       "value": 75,
       "tolerance": 0,
@@ -138263,30 +138269,30 @@
     {
       "id": "biology.biotech-separation-recovery-versus-product-purity-inventory.q3",
       "topic": "biology.biotech-separation-recovery-versus-product-purity-inventory",
-      "prompt": "去除一批杂质时同时损失不少目标物。哪两种指标可能一升一降？",
+      "prompt": "两份食品成分记录的起始目标物均为 100 克。甲成品 100 克，其中目标物 80 克。乙成品 75 克，其中目标物 66 克。与甲相比，乙的两项比例怎样变化？",
       "hint": "关注两个指标的不同分母。",
-      "feedback": "杂质降得快可使成品更纯，目标损失会降低回收。",
+      "feedback": "成品纯度由 80/100 = 80% 升至 66/75 = 88%。以起始目标物为分母，回收率由 80% 降至 66%。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "纯度可升而回收率可降",
-        "纯度上升必保证每克目标物都回收",
-        "损失目标物让成品总量一定加倍"
+        "纯度上升，回收率下降",
+        "纯度下降，回收率上升",
+        "纯度和回收率都下降"
       ],
       "correct": 0
     },
     {
       "id": "biology.biotech-separation-recovery-versus-product-purity-inventory.q4",
       "topic": "biology.biotech-separation-recovery-versus-product-purity-inventory",
-      "prompt": "甲和乙纯度相同，但甲收集的目标物更多。能说两者回收率一定相同吗？",
+      "prompt": "甲乙两份成品纯度都是 80%，其中的目标物分别为 40 克和 64 克。要判断哪份目标物回收率更高，还缺什么？",
       "hint": "还缺回收率的分母。",
-      "feedback": "初始目标量不同可改变回收率。",
+      "feedback": "回收率的分母是各自起始的目标物质量。由成品纯度可以反推成品总质量，却推不出起始目标物质量。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "能，纯度数值等于回收率数值",
-        "需核对各自起始目标量",
-        "能，同一批次必无损失"
+        "两份成品各自的总质量",
+        "两份记录中各自起始的目标物质量",
+        "两份成品中杂质的质量差"
       ],
       "correct": 1
     },
@@ -138365,14 +138371,14 @@
     {
       "id": "biology.biotech-fermentation-industry-applications-and-value-streams.q2",
       "topic": "biology.biotech-fermentation-industry-applications-and-value-streams",
-      "prompt": "农业项目旨在减少废物并得到可再用成分。仅用总进料量能判断实现了吗？",
+      "prompt": "某农业项目声称“减少废弃物，并把回收成分用于新产品”。年报只给出接收物料 200 吨。还应补充哪组记录才能核对这两项主张？",
       "hint": "任务有多个结果。",
-      "feedback": "应看残余与可利用产品去向，而非只看进入量。",
+      "feedback": "接收量说明项目规模。减量需要可比较的基准，再利用还需有实际去向和使用量记录。",
       "type": "choice",
       "options": [
-        "还要有转化后的输出、实际去向和后续效果",
-        "能，输入越多就已经减少了废物",
-        "能，进料与最终输出永远完全等量同类"
+        "可比时期的废弃物数量、回收成分的实际去向与使用量",
+        "每月接收量和各月接收量占全年的比例",
+        "接收车辆的数量和每辆车的平均载重"
       ],
       "correct": 0
     },
@@ -138385,11 +138391,11 @@
       "transfer": true,
       "type": "choice",
       "options": [
+        "同类产品的使用结果可直接算作该产品的结果",
         "可描述获得候选目标物，实际功效需要独立证据",
-        "已经可宣布任何剂型都有效",
-        "提高目标物质量就能属于某种临床结论"
+        "已有身份记录就能给出实际效果的大小"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "biology.biotech-fermentation-industry-applications-and-value-streams.q4",
@@ -141334,11 +141340,11 @@
       "feedback": "去向不同，生物转化仍可解释所得到的成分。",
       "type": "choice",
       "options": [
-        "需独立查成品状态，生产历史只说明曾利用生物过程",
-        "能，只要发酵就永久保留全部细胞",
-        "若没有细胞则以往从未发生发酵"
+        "有发酵记录就能确定销售时的成品状态",
+        "成品只含分离成分就能否定早先的发酵记录",
+        "需独立查成品状态，生产历史只说明曾利用生物过程"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "biology.biotech-fermented-products-live-content-versus-origin.q2",
@@ -141349,8 +141355,8 @@
       "type": "choice",
       "options": [
         "DNA读数不能独立证明活性，需相应成品资料",
-        "能，分子标记出现就证明细胞都能活动",
-        "能，标记强度等于任何功能的测量"
+        "能，标记与来源一致就表示所有细胞仍有活性",
+        "能，能判断来源的资料也足以判断当前活性"
       ],
       "correct": 0
     },
@@ -141378,11 +141384,11 @@
       "transfer": true,
       "type": "choice",
       "options": [
+        "同类食品的生产历史和品牌销量",
         "具体产品状态、实际摄入与所称作用的证据",
-        "只讲发酵历史即可确定全部健康结果",
-        "以包装上字的大小证明效果"
+        "该产品的风味评分和消费者购买频率"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "biology.biotech-ethics-benefits-burdens-and-fair-access.q1",
