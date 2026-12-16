@@ -67497,8 +67497,8 @@
       "source": "pep-history-grade7-lower-2024-approved-student",
       "unit": "第14课 辽宋夏金元时期的科技与文化",
       "section": "宋词和元曲 · 词牌定义",
-      "goal": "根据教材定义辨别词牌、作品题目与作者，能为陌生展签分别登记词牌和作品题目。",
-      "explanation": "原页在宋词段说明词牌用于命名词所依循的曲调，并列出若干例子。相同词牌可和不同作品题目组合，作者与时代要查独立署名。",
+      "goal": "根据教材定义辨别词牌、作品题目与作者，能为陌生展签分别登记词牌和作品题目。结合宋代城市生活，区分词牌能说明的文学形式与需要正文或其他材料支持的社会史判断。",
+      "explanation": "原页在宋词段说明词牌用于命名词所依循的曲调，并列出若干例子。相同词牌可和不同作品题目组合，作者与时代要查独立署名。教材把词的可歌唱性与宋代城市生活相联系。词牌可以提示曲调，不能单凭它断定一首词描写了哪种社会活动。",
       "aliases": [],
       "editions": [
         {
@@ -67513,7 +67513,9 @@
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&contentType=assets_document&subCatalog=tchMaterial",
           "diagnostic_questions": [
             "history.song-ci-read-tune-label-separately-from-the-poem-title.unified7l-song-yuan-basic",
-            "history.song-ci-read-tune-label-separately-from-the-poem-title.unified7l-song-yuan-transfer"
+            "history.song-ci-read-tune-label-separately-from-the-poem-title.unified7l-song-yuan-transfer",
+            "history.song-ci-read-tune-label-separately-from-the-poem-title.historical-evidence-basic",
+            "history.song-ci-read-tune-label-separately-from-the-poem-title.historical-evidence-transfer"
           ]
         },
         {
@@ -79793,8 +79795,8 @@
       "band": "初中",
       "unit": "第二单元 · 夏商周政治与文化探究",
       "section": "第8课 夏商周时期的科技与文化",
-      "goal": "能按层、组、件核对曾侯乙编钟的分项数字。",
-      "explanation": "知识拓展分别给出编钟的悬挂层次、分组及不同种类的件数。",
+      "goal": "能按层、组、件核对曾侯乙编钟的分项数字。区分出土实物的可核事实与对当时社会的推断。",
+      "explanation": "知识拓展分别给出编钟的悬挂层次、分组及不同种类的件数。教材列出一套出土编钟的悬挂结构、分项件数和铭文信息。单套器物的记录不能证明各地乐器都遵循同一配置。",
       "source": "pep-history-grade7-upper-2022-platform",
       "aliases": [],
       "editions": [
@@ -79810,7 +79812,9 @@
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8fc851b4-28df-4eaa-8e55-08d63dc1fe38&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
             "history.bianzhong-group-check.pep7-upper-r316-p49-basic",
-            "history.bianzhong-group-check.pep7-upper-r316-p49-transfer"
+            "history.bianzhong-group-check.pep7-upper-r316-p49-transfer",
+            "history.bianzhong-group-check.historical-evidence-basic",
+            "history.bianzhong-group-check.historical-evidence-transfer"
           ]
         },
         {
@@ -86588,8 +86592,8 @@
       "band": "高中",
       "unit": "第六单元 医疗与公共卫生 · 逐页读史料",
       "section": "第15课 现代医疗卫生体系与社会生活",
-      "goal": "能分辨救援资料里的人数和人次。",
-      "explanation": "汶川地震相关回顾以人次统计参与工作，阅读时要保留计量单位。",
+      "goal": "能分辨救援资料里的人数和人次。比较不同年份的历史记录，说明现代医疗卫生体系如何组织人员和设施。",
+      "explanation": "汶川地震相关回顾以人次统计参与工作，阅读时要保留计量单位。第92页将汶川地震救援中的人员投入和救治服务分别按人次统计，又列出武汉医院建设与场馆改造资料。两组材料可以说明不同的组织方式，不能直接换算成独立人数或比较成效。",
       "source": "pep-history-economic-life-platform-pdf",
       "aliases": [],
       "editions": [
@@ -86605,7 +86609,9 @@
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
             "history.el2-attendance-units.pep-el2-r350-f97-basic",
-            "history.el2-attendance-units.pep-el2-r350-f97-transfer"
+            "history.el2-attendance-units.pep-el2-r350-f97-transfer",
+            "history.el2-attendance-units.historical-evidence-basic",
+            "history.el2-attendance-units.historical-evidence-transfer"
           ]
         }
       ]
@@ -225354,6 +225360,102 @@
       "correct": 1,
       "hint": "把当时的共识与后来怎样执行分开。",
       "feedback": "会议文件能说明当时讨论和确认的内容。确认长期执行还要核查对应机构及其后续记录。"
+    },
+    {
+      "id": "history.song-ci-read-tune-label-separately-from-the-poem-title.historical-evidence-basic",
+      "topic": "history.song-ci-read-tune-label-separately-from-the-poem-title",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "一张宋词残页只看得清“念奴娇”三字，已知它们标在词牌栏。要用这页研究宋代城市生活，最稳妥的判断是什么？",
+      "options": [
+        "可以确定作者在都城写作",
+        "可识别曲调名称，作品是否描写市民生活仍需核对正文",
+        "可确定它描绘了某场集市",
+        "可以据此算出城中听众人数"
+      ],
+      "correct": 1,
+      "hint": "区分词所依循的曲调与作品表现的内容。",
+      "feedback": "词牌标明所用曲调。要把作品用作城市生活的史料，还要核对词句、年代与创作背景。"
+    },
+    {
+      "id": "history.song-ci-read-tune-label-separately-from-the-poem-title.historical-evidence-transfer",
+      "topic": "history.song-ci-read-tune-label-separately-from-the-poem-title",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "教材介绍宋代城市繁荣、市民增多和词便于歌唱的特点。有人仅凭两首词都用“满江红”就说它们记录了同一天的市集。怎样修订？",
+      "options": [
+        "相同词牌可以确定同一个地点",
+        "只有题目不同才说明城市繁荣",
+        "词牌相同说明作者一定相同",
+        "城市生活可帮助解释词的流行，具体市集仍须查词句和同期记录"
+      ],
+      "correct": 3,
+      "hint": "分清文学形式流行的社会背景和一次具体事件。",
+      "feedback": "教材给出词受到市民喜爱的背景。共同词牌只提示曲调相同，不能给一场活动定时定位。"
+    },
+    {
+      "id": "history.bianzhong-group-check.historical-evidence-basic",
+      "topic": "history.bianzhong-group-check",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "曾侯乙墓出土的编钟分三层八组，合计六十五件。根据这份实物登记，哪项结论有直接依据？",
+      "options": [
+        "这套编钟具有分层、分组的悬挂结构",
+        "战国各地的乐队都使用六十五件钟",
+        "当时每次演出都有八位乐师",
+        "三层钟架说明每天演奏三次"
+      ],
+      "correct": 0,
+      "hint": "登记对象是一套器物，层和组都描述器物的排列。",
+      "feedback": "层数、组数和件数说明这套编钟的结构与规模。人员和活动频率需要其他材料。"
+    },
+    {
+      "id": "history.bianzhong-group-check.historical-evidence-transfer",
+      "topic": "history.bianzhong-group-check",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "上层十九件，中下层四十五件甬钟，另有一件镈钟。展签写“共六十五件，证明战国各地都如此配置”。应如何审校？",
+      "options": [
+        "改为六十四件，因为镈钟不算实物",
+        "以八组代替件数，保留各地相同的结论",
+        "保留总件数，比较其他地区同时期出土记录后再讨论配置是否普遍",
+        "改为六十五组，用今天的乐团人数证明古代情况"
+      ],
+      "correct": 2,
+      "hint": "分别检查算术结果和结论的适用范围。",
+      "feedback": "十九加四十五再加一等于六十五。要判断这种配置是否普遍，需要同一时期其他地点的可比证据。"
+    },
+    {
+      "id": "history.el2-attendance-units.historical-evidence-basic",
+      "topic": "history.el2-attendance-units",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "教材回顾汶川地震时，分列医疗防疫人员投入10万人次和救治伤病员164万人次。写现代医疗卫生体系的救灾史时，应怎样使用这两项数据？",
+      "options": [
+        "相加得到参与工作的独立人数",
+        "认定每位工作人员都接待了完全相同的人数",
+        "分别说明人员动员和救治服务的规模，保留人次单位",
+        "两数相减得到没有参加救援的居民人数"
+      ],
+      "correct": 2,
+      "hint": "先辨认两项统计分别记录了谁的什么活动。",
+      "feedback": "一项统计人员投入，另一项统计救治服务。两者可说明体系组织资源和提供服务的规模，无法据此还原去重后的人数。"
+    },
+    {
+      "id": "history.el2-attendance-units.historical-evidence-transfer",
+      "topic": "history.el2-attendance-units",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "对读教材中的2008年救援人员投入记录与2020年武汉新建医院、改造场馆的记录。哪种归纳既说明体系作用又符合材料范围？",
+      "options": [
+        "只比较两段的人次即可排出服务质量高低",
+        "前者体现人员动员，后者体现设施调配，评估成效还需可比指标",
+        "医院建设天数就是参加救援的人数",
+        "场馆数量能够直接换算成全部救治人数"
+      ],
+      "correct": 1,
+      "hint": "时间、设施数和人次是不同维度的记录。",
+      "feedback": "两段材料从不同侧面展示组织能力。事件背景和计量口径不同，不能据此直接判断哪次成效更好。"
     }
   ]
 }
