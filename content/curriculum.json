@@ -4629,6 +4629,36 @@
       "unlocks": "chemistry.reduce-a-crystal-composition-ratio-after-counting-each-labelled-site",
       "strength": "helpful",
       "reason": "约分可以保持数量关系，适合把晶胞分摊后的两类粒子数写成最简组成比。"
+    },
+    {
+      "prerequisite": "science.control-variables",
+      "unlocks": "pe.check-same-start-when-comparing-quick-effort",
+      "strength": "helpful",
+      "reason": "辨认公平比较中应保持一致的条件，可以为短时输出筛选起始条件相同的记录。"
+    },
+    {
+      "prerequisite": "physics.scalars-speed",
+      "unlocks": "pe.roller-skating-level-4-officiating",
+      "strength": "helpful",
+      "reason": "由分段路程和用时算出全程平均速度，有助于复核轮滑成绩，同时明确速度不能证明是否接触。"
+    },
+    {
+      "prerequisite": "civics.private-info",
+      "unlocks": "it.encrypted-file-and-key-separation",
+      "strength": "helpful",
+      "reason": "划定个人信息的分享范围后，还要检查文件和解密凭据的接收范围是否都符合约定。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "it.senior-classify-network-scope-independently-of-access-or-medium",
+      "strength": "helpful",
+      "reason": "通过比例尺求两点实际间距，可以给网络覆盖跨度提供依据，并排除接入方式对范围判断的干扰。"
+    },
+    {
+      "prerequisite": "civics.private-info",
+      "unlocks": "science.junior-adolescent-health-privacy",
+      "strength": "helpful",
+      "reason": "按信息敏感程度确定分享范围，有助于讨论成长差异时避免把个人健康资料公开。"
     }
   ],
   "questions": [

@@ -112067,6 +112067,30 @@
       "unlocks": "geography.separate-river-section-observations-from-water-sample-indicators",
       "reason": "数字结论需要保留指标、时段和采样地点。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.china-transport-network-passenger-freight-cost-and-connection",
+      "unlocks": "it.senior-distinguish-local-frame-delivery-from-routed-ip-delivery",
+      "strength": "helpful",
+      "reason": "沿运输网络区分下一站和最终目的地，能帮助理解跨网段传输中本段交付对象为何可能不同于终点。"
+    },
+    {
+      "prerequisite": "geography.international-cooperation-transport-roles-and-reliable-routes",
+      "unlocks": "politics.weigh-market-access-and-supply-risk",
+      "strength": "helpful",
+      "reason": "沿生产和运输节点追踪一件商品，可以同时说明跨地协作的收益与单一通道的依赖。"
+    },
+    {
+      "prerequisite": "geography.xiang8-upper-network-development",
+      "unlocks": "tech.trace-a-technology-shift-through-work-and-resources",
+      "strength": "helpful",
+      "reason": "把线路长度与可达时间分开测量，可以区分技术改动对用户的收益和需要另查的资源代价。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "science.explain-air-pressure-from-liquid-level-differences",
+      "strength": "helpful",
+      "reason": "从统一基准计算两地相对高度的方法，也适用于从连通液柱两侧的刻度求高度差。"
     }
   ],
   "questions": [

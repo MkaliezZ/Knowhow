@@ -19208,6 +19208,90 @@
       "unlocks": "it.validate-interoperable-iot-replacement",
       "strength": "helpful",
       "reason": "先在模块边界写明字段、单位和更新条件，再替换同一功能的组件并按边界约定复核。"
+    },
+    {
+      "prerequisite": "it.order-subtasks-by-what-each-step-needs",
+      "unlocks": "pe.floor-acrobatics-level-2-practice",
+      "strength": "helpful",
+      "reason": "识别必须先完成的核对项，能判断技巧展示记录是否具备开始的条件。"
+    },
+    {
+      "prerequisite": "it.show-task-steps-with-picture-cards",
+      "unlocks": "pe.low-horizontal-bar-level-2-technique",
+      "strength": "helpful",
+      "reason": "把连续任务化成有约定含义的图符，可复原低杠示范记录的三个环节。"
+    },
+    {
+      "prerequisite": "it.sort-digital-items-for-a-retrieval-purpose",
+      "unlocks": "pe.chinese-wrestling-level-3-technique",
+      "strength": "helpful",
+      "reason": "依据检索目的确定分类方式，能让观察者跨图片与文字找到同一种摔跤示范标注。"
+    },
+    {
+      "prerequisite": "it.combine-switch-conditions-and-or-not",
+      "unlocks": "pe.floor-acrobatics-level-4-technique",
+      "strength": "helpful",
+      "reason": "用逻辑与核对两项必需条件，能判断技巧编排卡上的支撑标注与同伴条件是否同时得到确认。"
+    },
+    {
+      "prerequisite": "it.prioritize-a-stop-condition-in-a-simulation",
+      "unlocks": "pe.senior-long-jump-module-1-application",
+      "strength": "helpful",
+      "reason": "检验冲突信号时的优先级，能发现轮换表是否错误地让普通轮次覆盖场区暂停标记。"
+    },
+    {
+      "prerequisite": "it.infer-only-licensed-relations-in-a-knowledge-graph",
+      "unlocks": "pe.senior-long-jump-module-2-skills",
+      "strength": "helpful",
+      "reason": "检查关系方向和对象是否一致，能防止跨试次拼接助跑记录与踏跳板画面。"
+    },
+    {
+      "prerequisite": "it.curate-searchable-reusable-resources",
+      "unlocks": "pe.senior-long-jump-module-2-training",
+      "strength": "helpful",
+      "reason": "按复查用途保留出处与时间，能让下一位读者回查跳远技术资料对应的具体情境。"
+    },
+    {
+      "prerequisite": "it.improve-a-recording-by-checking-the-raw-sound",
+      "unlocks": "arts.use-markings-and-review-a-singing-recording",
+      "strength": "helpful",
+      "reason": "试录时先分清是环境声盖住人声，还是演唱本身有问题，才能用录音公平判断歌词是否唱全。"
+    },
+    {
+      "prerequisite": "it.recognize-when-an-online-step-would-authorize-a-payment",
+      "unlocks": "civics.distinguish-a-sales-invoice-from-a-tax-payment-record",
+      "strength": "helpful",
+      "reason": "把浏览、确认和付款分开记录，才能判断消费争议中哪些环节需要发票之外的证据。"
+    },
+    {
+      "prerequisite": "it.weigh-an-account-record-when-trusting-a-commitment",
+      "unlocks": "civics.fivefour4-class-verify-a-committee-action-with-a-promise-and-a-follow-up",
+      "strength": "helpful",
+      "reason": "核对账号是否兑现某项约定，能帮助班级把服务承诺、实际交付和仍待说明的缺口分开。"
+    },
+    {
+      "prerequisite": "it.check-qr-readability-and-destination",
+      "unlocks": "chinese.source-provenance-cross-check",
+      "strength": "helpful",
+      "reason": "把扫码所得内容当作待核材料，能区分读取成功和消息有据这两个判断。"
+    },
+    {
+      "prerequisite": "it.explain-protected-transport-with-limited-trust",
+      "unlocks": "civics.filter-online-reading-for-a-task-without-narrowing-to-one-view",
+      "strength": "helpful",
+      "reason": "区分连接保护与内容可信度，能让网络调查按证据筛选资料，同时保留有依据的不同意见。"
+    },
+    {
+      "prerequisite": "it.distinguish-a-local-bluetooth-link-from-an-internet-uplink",
+      "unlocks": "geography.relief-storage-siting-under-disrupted-road-network",
+      "strength": "helpful",
+      "reason": "把物资运输中的独立通道判据用于纸面数据路径，能找出看似分开的路线共用哪一段。"
+    },
+    {
+      "prerequisite": "it.identify-signal-in-rule-action-out",
+      "unlocks": "tech.set-a-system-boundary-and-track-shared-resources",
+      "strength": "helpful",
+      "reason": "从单个控制过程扩展到两个子系统时，核对共同依赖可以发现原图边界外的共享资源。"
     }
   ],
   "questions": [
@@ -31464,6 +31548,678 @@
       "correct": 1,
       "hint": "长期使用会遇到更换和复测，需要留可接手的记录。",
       "feedback": "可重复的接口和校验说明让后续维护者验证方法能否继续工作。一次表现达标尚未提供这部分证据。"
+    },
+    {
+      "id": "it.distinguish-integrated-services-from-media-and-interface-changes.r400-it1-basic",
+      "topic": "it.distinguish-integrated-services-from-media-and-interface-changes",
+      "type": "choice",
+      "prompt": "模拟校园应用原来只能查看图书目录。下列哪份改版记录最能说明查询和借阅服务已整合？",
+      "options": [
+        "查到图书后，可在本应用提交借书申请。",
+        "搜索框从页面底部移到页面顶部。",
+        "每本书的封面都增加了高清大图。",
+        "书目详情页能播放作者介绍的音频。"
+      ],
+      "correct": 0,
+      "hint": "看读者能否在同一应用中继续办理另一项业务。",
+      "feedback": "查书后还能提交借书申请，把查询和借阅两项任务连在一起。音频、图片和搜索框位置不代表新增借阅业务。",
+      "transfer": false
+    },
+    {
+      "id": "it.distinguish-integrated-services-from-media-and-interface-changes.r400-it1-transfer",
+      "topic": "it.distinguish-integrated-services-from-media-and-interface-changes",
+      "type": "choice",
+      "prompt": "模拟校展应用有三次变化。甲给展品增加三维动画，乙把翻页按钮改为左右滑动，丙让观众查看展品后直接预约讲解。按甲、乙、丙的顺序怎样分类？",
+      "options": [
+        "内容形式、交互方式、服务整合",
+        "服务整合、内容形式、交互方式",
+        "交互方式、服务整合、内容形式",
+        "内容形式、服务整合、交互方式"
+      ],
+      "correct": 0,
+      "hint": "分别问展示了什么形式、怎样操作、能办哪件新事。",
+      "feedback": "动画改变展示形式，滑动改变操作方式，预约讲解让观众在浏览之外还能办理预约。",
+      "transfer": true
+    },
+    {
+      "id": "it.trace-layer-headers-around-a-payload-in-a-paper-model.r400-it1-basic",
+      "topic": "it.trace-layer-headers-around-a-payload-in-a-paper-model",
+      "type": "choice",
+      "prompt": "纸面分层模型规定，每经过一层，就在现有纸条左端加一段本层首部。起初只有“歌谱”，先经过甲层，再经过乙层。最终从左到右怎么排？",
+      "options": [
+        "甲首部、歌谱、乙首部",
+        "乙首部、甲首部、歌谱",
+        "歌谱、甲首部、乙首部",
+        "甲首部、乙首部、歌谱"
+      ],
+      "correct": 1,
+      "hint": "每次都把新首部放在整条记录的最左端。",
+      "feedback": "先得到“甲首部、歌谱”，再在其左端加入乙首部，因此最后加入的乙首部排在最前面。",
+      "transfer": false
+    },
+    {
+      "id": "it.trace-layer-headers-around-a-payload-in-a-paper-model.r400-it1-transfer",
+      "topic": "it.trace-layer-headers-around-a-payload-in-a-paper-model",
+      "type": "choice",
+      "prompt": "课堂纸条从左到右是“丙首部、乙首部、甲首部、图画”。接收时每层只读并取下最左端属于自己的首部，再把其余部分整条交给下一层。乙层刚处理完，交给甲层的是什么？",
+      "options": [
+        "乙首部、图画",
+        "丙首部、图画",
+        "乙首部、甲首部、图画",
+        "甲首部、图画"
+      ],
+      "correct": 3,
+      "hint": "从最外面开始划掉已经处理的两段。",
+      "feedback": "丙层先取下丙首部，乙层再取下乙首部，甲首部和图画仍在一起，下一层才能继续处理。",
+      "transfer": true
+    },
+    {
+      "id": "it.plan-a-site-from-theme-sources-and-navigation.r400-it1-basic",
+      "topic": "it.plan-a-site-from-theme-sources-and-navigation",
+      "type": "choice",
+      "prompt": "班级设计纸面网站“校园运动会”。已有分项成绩表、比赛日程、场地平面图。读者想知道接力赛几点开始，最适合安排哪条导航？",
+      "options": [
+        "首页→比赛日程→接力赛时间",
+        "首页→分项成绩→接力赛用时",
+        "首页→分项成绩→接力赛名次",
+        "首页→场地地图→接力赛起点"
+      ],
+      "correct": 0,
+      "hint": "区分开赛时刻与完成比赛所用时长。",
+      "feedback": "比赛日程用于查询开始时刻，成绩表中的用时和名次不能回答几点开赛。",
+      "transfer": false
+    },
+    {
+      "id": "it.plan-a-site-from-theme-sources-and-navigation.r400-it1-transfer",
+      "topic": "it.plan-a-site-from-theme-sources-and-navigation",
+      "type": "choice",
+      "prompt": "模拟网站“老街记忆”原有“建筑”“人物”两栏。现有8份建筑图文、6份人物访谈，又收到一张标出12处建筑位置的地图。访客希望从地图找到已有建筑介绍。怎样改版最合适？",
+      "options": [
+        "增设地图入口，给有图文的地点链接介绍，其余标为待补。",
+        "保留原两栏，只把地图放进与建筑介绍无链接的相册。",
+        "删去建筑图文，把所有地点名称都放到人物访谈目录。",
+        "按地图建12个新子页，全部写成已有完整建筑介绍。"
+      ],
+      "correct": 0,
+      "hint": "已有介绍的数量与地图点位数并不相等。",
+      "feedback": "地图需要连到现有图文，同时应如实标注尚缺介绍的地点，既支持读者任务，又不会承诺不存在的内容。",
+      "transfer": true
+    },
+    {
+      "id": "it.use-markdown-to-preserve-heading-levels-in-preview.r400-it1-basic",
+      "topic": "it.use-markdown-to-preserve-heading-levels-in-preview",
+      "type": "choice",
+      "prompt": "纸面 Markdown 规则为一个井号加空格表示一级标题，两个表示二级，三个表示三级。总题是“# 观鸟笔记”，栏目是“## 春季”。要把“湖边”放在春季下面一级，写哪行？",
+      "options": [
+        "**湖边**",
+        "### 湖边",
+        "# 湖边",
+        "## 湖边"
+      ],
+      "correct": 1,
+      "hint": "栏目下一级比栏目多一个井号。",
+      "feedback": "“春季”是二级标题，直属子题“湖边”应为三级。星号加粗只强调文字，不提供标题层级。",
+      "transfer": false
+    },
+    {
+      "id": "it.use-markdown-to-preserve-heading-levels-in-preview.r400-it1-transfer",
+      "topic": "it.use-markdown-to-preserve-heading-levels-in-preview",
+      "type": "choice",
+      "prompt": "协作稿大纲依次是“# 校报”“## 新闻”“### 采访”“## 文艺”。井号越多层级越低。作者希望“新闻、采访、文艺”三栏平级，都在校报下。只改哪一行？",
+      "options": [
+        "把“# 校报”改为“## 校报”。",
+        "把“## 文艺”改为“### 文艺”。",
+        "把“## 新闻”改为“### 新闻”。",
+        "把“### 采访”改为“## 采访”。"
+      ],
+      "correct": 3,
+      "hint": "找出与另两栏井号数不同的栏目。",
+      "feedback": "新闻和文艺均为二级，采访现为新闻下的三级。把采访升为二级，三栏即可平级且仍隶属校报。",
+      "transfer": true
+    },
+    {
+      "id": "it.match-a-mobile-service-to-a-changed-communication-condition.r400-it1-basic",
+      "topic": "it.match-a-mobile-service-to-a-changed-communication-condition",
+      "type": "choice",
+      "prompt": "纸面模型设实时语音每秒至少需连续传2格数据，视频每秒至少需连续传8格。某段移动连接每秒稳定传5格。只按模型，哪种实时服务满足要求？",
+      "options": [
+        "语音和视频都能满足。",
+        "语音满足，视频不满足。",
+        "视频满足，语音不满足。",
+        "语音和视频都不能满足。"
+      ],
+      "correct": 1,
+      "hint": "把每秒可传的数据量与两条门槛分别比较。",
+      "feedback": "5格足以达到语音的2格要求，但低于视频的8格要求，所以只能支持题设语音服务。",
+      "transfer": false
+    },
+    {
+      "id": "it.match-a-mobile-service-to-a-changed-communication-condition.r400-it1-transfer",
+      "topic": "it.match-a-mobile-service-to-a-changed-communication-condition",
+      "type": "choice",
+      "prompt": "模拟直播不设缓存，每秒都要收到4格数据。甲连接连续四秒各收到4格，乙依次收到8、0、8、0格。哪项解释合理？",
+      "options": [
+        "乙最高达到8格，所以四秒都更流畅。",
+        "两者四秒总量相同，所以必然都连续。",
+        "甲每秒只有4格，所以四秒都不足。",
+        "甲每秒都够，乙有两秒可能停顿。"
+      ],
+      "correct": 3,
+      "hint": "有无缓存决定富余数据能否留到下一秒。",
+      "feedback": "两者总量均为16格，但模型没有缓存，乙的第2、4秒没有数据，不能靠此前的峰值满足连续要求。",
+      "transfer": true
+    },
+    {
+      "id": "it.compare-independent-views-outside-a-repeating-feed.r400-it1-basic",
+      "topic": "it.compare-independent-views-outside-a-repeating-feed",
+      "type": "choice",
+      "prompt": "模拟推荐页有三篇赞成延长图书馆开放时间的文章，分别来自两个账号，但都只转述同一份问卷。按独立问卷来源计，有几份支持材料？",
+      "options": [
+        "1份",
+        "6份",
+        "2份",
+        "3份"
+      ],
+      "correct": 0,
+      "hint": "区分账号数、文章数和问卷来源数。",
+      "feedback": "三篇文章共用同一份问卷，转述次数增加没有增加独立的调查来源。",
+      "transfer": false
+    },
+    {
+      "id": "it.compare-independent-views-outside-a-repeating-feed.r400-it1-transfer",
+      "topic": "it.compare-independent-views-outside-a-repeating-feed",
+      "type": "choice",
+      "prompt": "推荐页反复呈现同一视频，主张课间取消背景音乐。小组要比较保留与取消两种意见。下面哪种做法最有助于判断论据是否可靠？",
+      "options": [
+        "另找双方的原始调查，对照样本、问题与结果。",
+        "把播放量最高的三个剪辑分别算成三项调查。",
+        "统计同一作者连续发帖的次数并据此作结论。",
+        "只收集自己赞成的留言，按点赞量排序后投票。"
+      ],
+      "correct": 0,
+      "hint": "先补充不同观点，再核查每项证据从哪里来。",
+      "feedback": "不同立场的原始调查可以比较样本与提问是否一致。播放、发帖或点赞次数不能替代论据本身。",
+      "transfer": true
+    },
+    {
+      "id": "it.choose-scenes-and-assets-that-support-a-video-theme.r400-it1-basic",
+      "topic": "it.choose-scenes-and-assets-that-support-a-video-theme",
+      "type": "choice",
+      "prompt": "校园短片这段解说是“旧操场的跑道由四条增加到六条”。哪份素材最能让观众核实数量变化？",
+      "options": [
+        "开幕式的现场录音，能听到同学们的欢呼声。",
+        "改建前的看台侧面照片，能看到全部观众席。",
+        "改建后拍的跑道表面特写，能看清细小颗粒。",
+        "改建前后同位置拍的跑道全景，分道线清楚。"
+      ],
+      "correct": 3,
+      "hint": "数量变化需要两个时期都能数清跑道。",
+      "feedback": "前后两幅清晰全景能让观众分别数出四条和六条跑道。特写、欢呼声和看台照片没有提供这组对比。",
+      "transfer": false
+    },
+    {
+      "id": "it.choose-scenes-and-assets-that-support-a-video-theme.r400-it1-transfer",
+      "topic": "it.choose-scenes-and-assets-that-support-a-video-theme",
+      "type": "choice",
+      "prompt": "纸面分镜表有三段解说，甲“展厅门口挂着灯笼”，乙“每盏灯笼都由三人合作完成”，丙“夜里灯笼亮起来”。只有白天门口的全景、灯笼成品特写和夜里亮灯的全景。哪项调整能让各段都有画面依据？",
+      "options": [
+        "把甲改成灯笼作者的姓名和年龄。",
+        "把乙改成特写中可见的花纹介绍。",
+        "在乙处重复播放三遍灯笼的特写。",
+        "把丙的夜景挪到乙处说明制作人数。"
+      ],
+      "correct": 1,
+      "hint": "画面能说明成品的样子，能说明是谁做的吗？",
+      "feedback": "日景和夜景可分别支持甲与丙，成品外观无法证明制作人数。把乙改为介绍可见花纹就能填补证据缺口。",
+      "transfer": true
+    },
+    {
+      "id": "it.recognize-technical-limits-on-digital-media-use.r400-it1-basic",
+      "topic": "it.recognize-technical-limits-on-digital-media-use",
+      "type": "choice",
+      "prompt": "一部12分钟的动画，预览能从头看到结尾，清晰度与原版一样，但画面右上角始终叠有“样片”二字。这里明确出现了哪种预览标记？",
+      "options": [
+        "时长截断",
+        "画质降低",
+        "章节删减",
+        "可见水印"
+      ],
+      "correct": 3,
+      "hint": "注意画面上多出的文字。",
+      "feedback": "叠加的“样片”字样是可见水印。片长、内容和清晰度均未因这一标记而发生题中列出的限制。",
+      "transfer": false
+    },
+    {
+      "id": "it.recognize-technical-limits-on-digital-media-use.r400-it1-transfer",
+      "topic": "it.recognize-technical-limits-on-digital-media-use",
+      "type": "choice",
+      "prompt": "纸面样例中，甲画册开放全部30页的缩略图，乙画册只开放前5页的高清图，两者都无水印，也没给出转载许可。哪项判断有依据？",
+      "options": [
+        "乙可自由转载，因为高清图没有水印。",
+        "甲开放页数更多，乙提供的画质更高。",
+        "甲可自由转载，因为每页都可以预览。",
+        "甲和乙均无水印，所以开放范围相同。"
+      ],
+      "correct": 1,
+      "hint": "把页数、清晰度和转载许可分别记录。",
+      "feedback": "30页多于5页，缩略图与高清图的清晰度也不同。能预览或没有水印，都不能证明作者许可转载。",
+      "transfer": true
+    },
+    {
+      "id": "it.distinguish-a-measured-quantity-from-the-sensor-output.r400-it1-basic",
+      "topic": "it.distinguish-a-measured-quantity-from-the-sensor-output",
+      "type": "choice",
+      "prompt": "纸上框图写着“秤盘受到的压力→传感器→数字码36→显示器”。只读框图，传感器的输入量和直接输出依次是什么？",
+      "options": [
+        "显示器、数字码36",
+        "数字码36、压力",
+        "压力、36千克",
+        "压力、数字码36"
+      ],
+      "correct": 3,
+      "hint": "分别看传感器左右箭头的内容。",
+      "feedback": "秤盘受到的压力是被测量，数字码36是输出信号。框图没有提供数字码与千克之间的对应关系。",
+      "transfer": false
+    },
+    {
+      "id": "it.distinguish-a-measured-quantity-from-the-sensor-output.r400-it1-transfer",
+      "topic": "it.distinguish-a-measured-quantity-from-the-sensor-output",
+      "type": "choice",
+      "prompt": "模拟风速记录表中，甲每格表示2米每秒，乙每格表示3米每秒，均从零起算。甲输出6格，乙输出5格。哪处风速较大，大多少？",
+      "options": [
+        "甲处大3米每秒",
+        "甲处大1米每秒",
+        "乙处大3米每秒",
+        "乙处大1米每秒"
+      ],
+      "correct": 2,
+      "hint": "先用各自的刻度将格数换成风速。",
+      "feedback": "甲的风速是6×2＝12米每秒，乙是5×3＝15米每秒。乙处风速大3米每秒，直接比较格数会得出相反结论。",
+      "transfer": true
+    },
+    {
+      "id": "it.compare-sensor-sites-before-locating-a-change.r400-it1-basic",
+      "topic": "it.compare-sensor-sites-before-locating-a-change",
+      "type": "choice",
+      "prompt": "步道沿线依次有甲、乙、丙、丁四个等距测点。正午按相同标准记录的地面温度依次为26、27、35、36摄氏度。要细查相邻测点间温差最大的路段，先在哪段补点？",
+      "options": [
+        "丙与丁之间",
+        "甲与丁全段均匀补点",
+        "乙与丙之间",
+        "甲与乙之间"
+      ],
+      "correct": 2,
+      "hint": "比较每一对相邻测点的温度差。",
+      "feedback": "三段温差依次是1、8、1摄氏度，乙与丙之间最值得细查。现有数据还不能说明温差的原因。",
+      "transfer": false
+    },
+    {
+      "id": "it.compare-sensor-sites-before-locating-a-change.r400-it1-transfer",
+      "topic": "it.compare-sensor-sites-before-locating-a-change",
+      "type": "choice",
+      "prompt": "走廊沿线依次为甲、乙、丙。纸面记录显示，甲9时照度300勒克斯，乙10时照度100勒克斯，丙9时照度320勒克斯。想比较9时哪一段照度变化更大，最应补哪条记录？",
+      "options": [
+        "丙9时的温度",
+        "乙9时的照度",
+        "甲10时的照度",
+        "乙10时的温度"
+      ],
+      "correct": 1,
+      "hint": "中间测点也需同一时刻、同一指标的值。",
+      "feedback": "甲和丙已有9时照度。补乙9时照度后才能分别比较甲乙、乙丙两段，直接用10时的数据会混入时间变化。",
+      "transfer": true
+    },
+    {
+      "id": "it.read-the-named-field-in-an-iot-data-response.r400-it1-basic",
+      "topic": "it.read-the-named-field-in-an-iot-data-response",
+      "type": "choice",
+      "prompt": "模拟公交信息卡返回“站距＝800米，预计等待＝6分钟，空座＝12个”。终端的“还要等多久”一栏应填什么？",
+      "options": [
+        "12分钟",
+        "6个",
+        "6分钟",
+        "800米"
+      ],
+      "correct": 2,
+      "hint": "先找表示等候时间的字段。",
+      "feedback": "预计等待字段的数值为6，单位是分钟。站距和空座各自回答距离、数量问题，不能替代时间。",
+      "transfer": false
+    },
+    {
+      "id": "it.read-the-named-field-in-an-iot-data-response.r400-it1-transfer",
+      "topic": "it.read-the-named-field-in-an-iot-data-response",
+      "type": "choice",
+      "prompt": "模拟阅读屏只显示“剩余可借册数”。昨天返回“可借＝4册，已借＝2册”，今天返回“已借＝3册，预约＝1册”。没有借阅上限信息。今天该栏应怎样显示？",
+      "options": [
+        "剩余可借0册",
+        "剩余可借3册",
+        "暂无可借册数数据",
+        "剩余可借4册"
+      ],
+      "correct": 2,
+      "hint": "检查今天的字段名是否包含“可借”。",
+      "feedback": "今天没有返回可借册数，也没有给出上限，不能从首项、昨日数据或缺项推定今天的数值。应明确标注缺失。",
+      "transfer": true
+    },
+    {
+      "id": "it.distinguish-local-feedback-from-a-remote-notification.r400-it1-basic",
+      "topic": "it.distinguish-local-feedback-from-a-remote-notification",
+      "type": "choice",
+      "prompt": "模拟交稿记录中，K7在14时02分提交，本地同一分钟显示“K7提交成功”。教师端14时03分收到K8，14时05分收到K7。K7从提交到教师端收到相隔多久？",
+      "options": [
+        "0分钟",
+        "1分钟",
+        "3分钟",
+        "5分钟"
+      ],
+      "correct": 2,
+      "hint": "只比较编号相同的提交和接收时间。",
+      "feedback": "教师端14时05分才收到K7，减去14时02分得到3分钟。14时03分对应另一份稿件，本地提示也不代表教师端接收时刻。",
+      "transfer": false
+    },
+    {
+      "id": "it.distinguish-local-feedback-from-a-remote-notification.r400-it1-transfer",
+      "topic": "it.distinguish-local-feedback-from-a-remote-notification",
+      "type": "choice",
+      "prompt": "模拟点歌记录列出三次请求A、B、C。本地确认单上有A、C，广播室接收单上有B、C。按现有记录，哪项判断最准确？",
+      "options": [
+        "B有两处记录，A仅见远端接收记录。",
+        "三次都有请求，两处就都已确认收到。",
+        "C有两处记录，B仅见远端接收记录。",
+        "A有两处记录，C仅见本地确认记录。"
+      ],
+      "correct": 2,
+      "hint": "把本地单和远端单按请求编号配对。",
+      "feedback": "C同时出现在两张单上，B只出现在广播室接收单，A只出现在本地确认单。没有记录的一端还不能确认是否响应。",
+      "transfer": true
+    },
+    {
+      "id": "it.distinguish-face-detection-from-identity-matching.r400-it2-basic",
+      "topic": "it.distinguish-face-detection-from-identity-matching",
+      "type": "choice",
+      "prompt": "课堂虚构结果单写着“卡通画中有两个脸部框，其中一个框对应角色松鼠，另一个框没有匹配项”。怎样填写定位数与匹配成功数？",
+      "options": [
+        "定位一处，匹配两处",
+        "定位两处，匹配一处",
+        "定位两处，匹配两处",
+        "定位一处，匹配一处"
+      ],
+      "correct": 1,
+      "hint": "先数区域框，再数有对应角色的框。",
+      "feedback": "两个框都表示定位成功，只有松鼠所在的框有对应项，因此两栏分别填二和一。",
+      "transfer": false
+    },
+    {
+      "id": "it.distinguish-face-detection-from-identity-matching.r400-it2-transfer",
+      "topic": "it.distinguish-face-detection-from-identity-matching",
+      "type": "choice",
+      "prompt": "课堂纸面模型有两轮虚构结果。首轮标出三个脸部区域，均未匹配。第二轮沿用原来三个框，给其中两框标了对应的登记角色。与首轮相比，哪项变化有记录支持？",
+      "options": [
+        "定位数增加二，匹配数不变",
+        "定位数减少一，匹配数增加二",
+        "定位数不变，匹配数增加二",
+        "定位数不变，匹配数增加三"
+      ],
+      "correct": 2,
+      "hint": "第二轮有没有增减区域框？",
+      "feedback": "沿用三个框表明定位数未变。匹配数从零变成二，另一框仍无对应角色。",
+      "transfer": true
+    },
+    {
+      "id": "it.separate-a-local-observation-from-a-dated-forecast.r400-it2-basic",
+      "topic": "it.separate-a-local-observation-from-a-dated-forecast",
+      "type": "choice",
+      "prompt": "课堂虚构天气卡上有两行。甲为“周三早上八点，校门口观测气温 16℃”，乙为“周二下午发布，本区周三最高气温预计 23℃”。哪项能作为周三早上八点校门口的实测气温？",
+      "options": [
+        "乙的 23℃",
+        "两数之差 7℃",
+        "甲的 16℃",
+        "两数平均值 19.5℃"
+      ],
+      "correct": 2,
+      "hint": "查清地点、时刻和记录类型。",
+      "feedback": "甲给出指定地点和时刻的实测值。乙是区域全天最高气温预报，不能当作该时刻的实测。",
+      "transfer": false
+    },
+    {
+      "id": "it.separate-a-local-observation-from-a-dated-forecast.r400-it2-transfer",
+      "topic": "it.separate-a-local-observation-from-a-dated-forecast",
+      "type": "choice",
+      "prompt": "虚构课堂日志显示，周五发布的预报称周六下午操场可能有雨，周六上午九点操场观测记录为无雨。要核对预报对应时段实际有没有下雨，应补哪条记录？",
+      "options": [
+        "周六下午操场的降雨观测",
+        "周六上午操场的气温观测",
+        "周五下午操场的降雨观测",
+        "周六下午邻镇的降雨预报"
+      ],
+      "correct": 0,
+      "hint": "找和预报目标时段、地点一致的实况。",
+      "feedback": "预报对象是周六下午的操场降雨。早晨无雨不能说明下午情况，邻镇预报也不能替代现场记录。",
+      "transfer": true
+    },
+    {
+      "id": "it.distinguish-a-data-file-snapshot-from-a-later-retrieval.r400-it2-basic",
+      "topic": "it.distinguish-a-data-file-snapshot-from-a-later-retrieval",
+      "type": "choice",
+      "prompt": "课堂虚构档案中，甲表周一导出后离线存放，最后一行观测时间为周一 17 时。周二只给甲表改名为“最新记录”，内容未改。该表能证实的最晚观测时间是什么？",
+      "options": [
+        "周一 17 时",
+        "周一 24 时",
+        "周二改名时",
+        "周二 17 时"
+      ],
+      "correct": 0,
+      "hint": "区分文件改名时间和表内时间。",
+      "feedback": "改名不改变数据内容，末行仍为周一 17 时，没有新增观测行。",
+      "transfer": false
+    },
+    {
+      "id": "it.distinguish-a-data-file-snapshot-from-a-later-retrieval.r400-it2-transfer",
+      "topic": "it.distinguish-a-data-file-snapshot-from-a-later-retrieval",
+      "type": "choice",
+      "prompt": "纸面模拟的旧表只含观测点 Q 在 9 时和 10 时的两条记录，读数均为 18。下列哪条重取结果能证实同一观测点有更晚的观测？",
+      "options": [
+        "Q，观测 10 时，读数修正为 19",
+        "Q，观测 11 时，读数 18",
+        "P，观测 11 时，读数 19",
+        "Q，观测 9 时，打印于 12 时"
+      ],
+      "correct": 1,
+      "hint": "先对齐观测点，再比较观测时刻。",
+      "feedback": "Q 在 11 时的记录晚于旧表末行，即使数值相同也是新观测。修正旧值、改换点位和晚打印均不等于同点新观测。",
+      "transfer": true
+    },
+    {
+      "id": "it.read-an-irrigation-decision-table-by-its-primary-condition.r400-it2-basic",
+      "topic": "it.read-an-irrigation-decision-table-by-its-primary-condition",
+      "type": "choice",
+      "prompt": "课堂虚构灌溉规则只用于纸面判题。湿度低于 30 记甲，达到 60 记乙，30 至不足 60 时才查天气，有雨记丙、无雨记丁。湿度恰好为 60，预报有雨，应记什么？",
+      "options": [
+        "甲",
+        "丙",
+        "丁",
+        "乙"
+      ],
+      "correct": 3,
+      "hint": "留意“达到”是否包含界值。",
+      "feedback": "60 已满足乙的主条件，不进入中间区间，因此无需查天气。",
+      "transfer": false
+    },
+    {
+      "id": "it.read-an-irrigation-decision-table-by-its-primary-condition.r400-it2-transfer",
+      "topic": "it.read-an-irrigation-decision-table-by-its-primary-condition",
+      "type": "choice",
+      "prompt": "纸上模拟表规定湿度低于 25 时记补水，25 至不足 50 时仅在无雨时记补水，达到 50 时记不补水。要只检验中间区间内天气变化的作用，哪组记录合适？",
+      "options": [
+        "湿度 24 有雨和湿度 24 无雨",
+        "湿度 25 有雨和湿度 25 无雨",
+        "湿度 50 有雨和湿度 50 无雨",
+        "湿度 30 有雨和湿度 40 无雨"
+      ],
+      "correct": 1,
+      "hint": "控制湿度值不变，并使它落在需要查天气的区间。",
+      "feedback": "25 属于中间区间，固定为 25 而只改变天气，可以比较该分支的两种结果。30 与 40 同时改变了湿度。",
+      "transfer": true
+    },
+    {
+      "id": "it.separate-a-monitoring-alert-from-a-confirmed-response.r400-it2-basic",
+      "topic": "it.separate-a-monitoring-alert-from-a-confirmed-response",
+      "type": "choice",
+      "prompt": "课堂模拟提醒日志依次写着“E3 已显示”“E4 已显示”“E3 已接收”“E4 已人工确认”。仅核对人工确认栏，应登记哪一项？",
+      "options": [
+        "仅 E3 有确认记录",
+        "E3 与 E4 均已确认",
+        "仅 E4 有确认记录",
+        "两条都没有确认记录"
+      ],
+      "correct": 2,
+      "hint": "逐条寻找事件号和人工确认字样。",
+      "feedback": "人工确认明确对应 E4，E3 虽有接收记录，仍缺少人工确认记录。",
+      "transfer": false
+    },
+    {
+      "id": "it.separate-a-monitoring-alert-from-a-confirmed-response.r400-it2-transfer",
+      "topic": "it.separate-a-monitoring-alert-from-a-confirmed-response",
+      "type": "choice",
+      "prompt": "虚构值班表中，同一个纸箱的两次提醒分别编号为 K1 和 K2。K1 在 8 时显示、8 时 05 分确认，K2 在 9 时显示、9 时 02 分接收。哪份摘要能保留两次事件的差别？",
+      "options": [
+        "纸箱相同，K1 的确认也适用于 K2",
+        "K1 有确认，K2 只有显示和接收记录",
+        "K2 接收在后，说明两次都已确认",
+        "K1 仅有显示，K2 才有确认记录"
+      ],
+      "correct": 1,
+      "hint": "同一对象也可能产生不同编号的事件。",
+      "feedback": "确认记录归 K1，接收记录归 K2。两次提醒的对象相同，仍须按事件号分别核对。",
+      "transfer": true
+    },
+    {
+      "id": "it.distinguish-a-device-identifier-from-a-users-record.r400-it2-basic",
+      "topic": "it.distinguish-a-device-identifier-from-a-users-record",
+      "type": "choice",
+      "prompt": "课堂卡片游戏规定，编号 M6 只代表一台虚构播放器。记录仅有“M6，上午借出”，没有角色栏或其他对照表。能得出什么结论？",
+      "options": [
+        "能确定借出的物品，不能确定借用角色",
+        "能确定借用角色，不能确定借出物品",
+        "可把 M6 同时当作物品号和角色号",
+        "可以确定上午由同一角色反复借用"
+      ],
+      "correct": 0,
+      "hint": "编号规则规定了标识对象。",
+      "feedback": "M6 指向一件物品，表中没有把这件物品关联到角色的信息，无法据此确定借用者。",
+      "transfer": false
+    },
+    {
+      "id": "it.distinguish-a-device-identifier-from-a-users-record.r400-it2-transfer",
+      "topic": "it.distinguish-a-device-identifier-from-a-users-record",
+      "type": "choice",
+      "prompt": "课堂虚构借用表记录纸面模型编号、所在展区、状态和借用角色代号。展板只想比较各展区空闲模型数量。哪种汇总最符合展示目的？",
+      "options": [
+        "按角色列出所借模型编号",
+        "按模型列出展区和角色代号",
+        "按展区列出空闲模型总数",
+        "只列所有展区的空闲总数"
+      ],
+      "correct": 2,
+      "hint": "保留比较所需的分组和统计量。",
+      "feedback": "展区与各区空闲数量就能完成比较。只给全场总数无法分区，角色与单件编号也无须公开。",
+      "transfer": true
+    },
+    {
+      "id": "it.classify-an-iot-incident-from-documented-effects.r400-it2-basic",
+      "topic": "it.classify-an-iot-incident-from-documented-effects",
+      "type": "choice",
+      "prompt": "课堂模拟周报写着“查询页正常开放，但原本限甲组查看的虚构作品清单也显示给了乙组”。哪种影响已有直接证据？",
+      "options": [
+        "查询服务已经完全中断",
+        "清单展示范围超出原定对象",
+        "清单原始内容被全部删除",
+        "所有组的作品都无法查询"
+      ],
+      "correct": 1,
+      "hint": "分别看能否访问与谁看到了内容。",
+      "feedback": "查询仍可用，乙组却看到了限甲组的清单，已有展示范围扩大的直接记录。",
+      "transfer": false
+    },
+    {
+      "id": "it.classify-an-iot-incident-from-documented-effects.r400-it2-transfer",
+      "topic": "it.classify-an-iot-incident-from-documented-effects",
+      "type": "choice",
+      "prompt": "虚构课堂档案显示，上午借阅页不能打开，下午恢复。另有一条未核实的留言称“可能有别组看到了内部评分”。哪种登记恰当？",
+      "options": [
+        "中断已记录，评分披露仍待核实",
+        "中断仍待核实，评分披露已证实",
+        "页面已恢复，两种影响均可排除",
+        "出现过中断，足以证明评分披露"
+      ],
+      "correct": 0,
+      "hint": "区分运行记录与尚未核实的留言。",
+      "feedback": "上午不可用已有记录，下午恢复不消除这段中断。留言只说可能，不能确认评分已被他组看到。",
+      "transfer": true
+    },
+    {
+      "id": "it.assess-maintenance-dependencies-and-permission-to-replace-a-module.r400-it2-basic",
+      "topic": "it.assess-maintenance-dependencies-and-permission-to-replace-a-module",
+      "type": "choice",
+      "prompt": "课堂模拟采购卡中，替代模块已通过一次展示测试，接口说明可长期查阅，但未注明旧数据能否由新维护组迁移。还需查哪项？",
+      "options": [
+        "演示当天的画面配色",
+        "原维护组的展板设计稿",
+        "测试当天的观看人数",
+        "新维护组的数据迁移许可"
+      ],
+      "correct": 3,
+      "hint": "找已知条件之外的授权缺口。",
+      "feedback": "测试记录和接口说明不能代替许可，能否由新组迁移旧数据仍需核实。",
+      "transfer": false
+    },
+    {
+      "id": "it.assess-maintenance-dependencies-and-permission-to-replace-a-module.r400-it2-transfer",
+      "topic": "it.assess-maintenance-dependencies-and-permission-to-replace-a-module",
+      "type": "choice",
+      "prompt": "纸面评审要求同时具备可持续查阅的接口说明、允许新组迁移数据的许可和替换测试通过记录。哪份虚构档案满足三项要求？",
+      "options": [
+        "说明到期停阅，迁移获准，替换测试通过",
+        "说明长期可查，迁移待批，替换测试通过",
+        "说明长期可查，迁移获准，替换测试通过",
+        "说明长期可查，迁移获准，替换测试待做"
+      ],
+      "correct": 2,
+      "hint": "逐项检查资料、许可和验证状态。",
+      "feedback": "只有三项均有肯定记录才符合。到期停阅、待批和待做分别缺少一种必要条件。",
+      "transfer": true
+    },
+    {
+      "id": "it.distinguish-current-presence-from-an-identity-match.r400-it2-basic",
+      "topic": "it.distinguish-current-presence-from-an-identity-match",
+      "type": "choice",
+      "prompt": "课堂虚构角色卡写着“本次在场栏为未确认，登记匹配栏为角色云朵”。哪句复述准确？",
+      "options": [
+        "本次已确认在场，匹配结果未知",
+        "两栏结果均已得到肯定确认",
+        "匹配到云朵，本次在场未确认",
+        "本次确认不在场，登记也未匹配"
+      ],
+      "correct": 2,
+      "hint": "未确认与已确认不在场有何区别？",
+      "feedback": "登记栏有对应角色，在场栏没有肯定结论。未确认也不能推断为确定缺席。",
+      "transfer": false
+    },
+    {
+      "id": "it.distinguish-current-presence-from-an-identity-match.r400-it2-transfer",
+      "topic": "it.distinguish-current-presence-from-an-identity-match",
+      "type": "choice",
+      "prompt": "课堂模拟三张卡。甲在场已确认、匹配未知，乙在场待核、匹配成功，丙在场已确认、匹配成功。若只统计同一张卡两栏都通过的记录，应计入哪些？",
+      "options": [
+        "甲和乙",
+        "甲和丙",
+        "乙和丙",
+        "仅丙"
+      ],
+      "correct": 3,
+      "hint": "不要把不同卡的两栏拼在一起。",
+      "feedback": "甲缺匹配，乙缺在场确认，仅丙同时具备两项肯定结果。",
+      "transfer": true
     }
   ]
 }

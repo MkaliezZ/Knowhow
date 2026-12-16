@@ -4,6 +4,12 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R400 Coverage across 17 subjects
+
+Two rooms have separate lighting controls. Both go dark at once. Can a diagram of one room explain the change? [188 classroom tasks](content/textbooks/cross-subject-practice-r400.md) ask students to combine methods from different subjects and explain what evidence is still needed.
+
+This update adds 48 independent questions in information technology, politics and science. The 17 subjects contain 28,327 registered topics, each with basic and transfer questions, a same-subject link and a directed path to or from another subject. [Scope and export](handoff/windows/R400.md)
+
 ## Checking coverage across nine core subjects
 
 [Export grade summaries and individual records](handoff/windows/R399.md#english) to compare independent practice, textbook exercises and graph links. All 25,822 registered core topics have independent basic and transfer questions, a same-subject connection and a directed cross-subject path. Of these, 19,979 connect directly to another core subject and 5,843 use intermediate topics.

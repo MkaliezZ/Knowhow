@@ -131479,6 +131479,30 @@
       "unlocks": "math.curve-test-both-inclusions-for-the-equation-of-a-locus",
       "strength": "helpful",
       "reason": "用运动记录给出时间区间，再从解与图上点两个方向检查方程有没有引入多余的状态。"
+    },
+    {
+      "prerequisite": "physics.power-work-rate",
+      "unlocks": "pe.evaluate-a-quick-effort-against-a-common-start",
+      "strength": "helpful",
+      "reason": "用功与用时计算平均功率，能看出相同起始条件下短时输出和总功的区别。"
+    },
+    {
+      "prerequisite": "physics.compute-power-over-a-stated-window-including-pauses",
+      "unlocks": "pe.senior-compare-power-with-matched-start-and-valid-output",
+      "strength": "helpful",
+      "reason": "区分输出时段和含停顿的完整时段，能解释爆发力评价为何必须统一计时口径。"
+    },
+    {
+      "prerequisite": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+      "unlocks": "it.senior-select-a-transmission-medium-under-path-constraints",
+      "strength": "helpful",
+      "reason": "比较导体时逐项控制长度、材料等条件，同样能检查传输介质对照中有没有混入线路长度的影响。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-technology",
+      "unlocks": "science.read-a-four-stroke-engine-as-an-energy-history",
+      "strength": "helpful",
+      "reason": "蒸汽机带动机械的实例提供了能量用途参照，可用来解释内燃机做功时内能转化的去向。"
     }
   ],
   "questions": [

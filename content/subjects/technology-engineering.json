@@ -3132,6 +3132,24 @@
       "unlocks": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
       "reason": "先为两种挂袋确定同样的服务容量与使用期，清点各自更换次数。比较制作方案时，用同样的交付数量核对租用次数和总费用。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "tech.keep-a-design-trace-from-observed-need-to-instructions",
+      "unlocks": "it.senior-judge-whether-an-open-hardware-change-is-reproducible",
+      "strength": "helpful",
+      "reason": "追查样机改版的依据和版本对应关系，能识别公开资料中让他人无法重现某次修改的缺口。"
+    },
+    {
+      "prerequisite": "tech.classify-control-by-who-decides-and-what-is-observed",
+      "unlocks": "it.senior-bind-a-mobile-interface-event-to-the-right-state-change",
+      "strength": "helpful",
+      "reason": "区分谁作决定、哪个环节按规则执行，有助于追查原型中用户输入如何改变业务记录和界面显示。"
+    },
+    {
+      "prerequisite": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence",
+      "unlocks": "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use",
+      "strength": "helpful",
+      "reason": "在同等工作量下拆分排队和办理耗时，能定位移动服务究竟改善了哪个环节以及谁仍受限制。"
     }
   ],
   "questions": [

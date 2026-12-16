@@ -329376,6 +329376,228 @@
       "unlocks": "physics.choose-slope-aligned-axes-and-solve-acceleration-with-checked-friction-direction",
       "strength": "helpful",
       "reason": "从截面角度和边长定位倾斜坐标轴后，仍须根据实际滑动方向判断摩擦力符号。"
+    },
+    {
+      "prerequisite": "math.enumerate-all-two-part-splits-of-a-fixed-small-total-by-moving-one-item-at-a-time",
+      "unlocks": "pe.read-body-composition-as-relative-parts",
+      "strength": "helpful",
+      "reason": "列举同一个总数的不同分法，能用模型说明一次体重读数不足以反推出各成分。"
+    },
+    {
+      "prerequisite": "math.pep2b-duration-unit",
+      "unlocks": "pe.identify-quick-force-in-a-single-effort",
+      "strength": "helpful",
+      "reason": "区分秒与分钟对应的时长，可以先排除持续活动，再寻找快速发力的直接描述。"
+    },
+    {
+      "prerequisite": "math.cardinal-directions-anchor-and-opposites",
+      "unlocks": "pe.long-jump-level-2-practice",
+      "strength": "helpful",
+      "reason": "根据固定方位读出落点相对起点的方向，能把跳跃方向与结束是否稳定分别评价。"
+    },
+    {
+      "prerequisite": "math.measure-a-length-by-counting-whole-intervals-between-nonzero-ruler-marks",
+      "unlocks": "pe.roller-skating-level-2-practice",
+      "strength": "helpful",
+      "reason": "用两端刻度差核实纸图标距，能确认两张轮滑绕标记录是否具备相同的间距条件。"
+    },
+    {
+      "prerequisite": "math.tally-every-item-write-once",
+      "unlocks": "pe.count-valid-repetitions-in-local-muscle-endurance",
+      "strength": "helpful",
+      "reason": "逐条勾核原清单能保留连续次序，避免把一次未达标前后的次数合成一段耐力成绩。"
+    },
+    {
+      "prerequisite": "math.percent-original-price",
+      "unlocks": "pe.plan-a-muscle-endurance-check-with-valid-work-and-rest",
+      "strength": "helpful",
+      "reason": "辨认百分数以哪一组为整体，能避免把有效重复占比与包含休息的总时长混为一谈。"
+    },
+    {
+      "prerequisite": "math.sample-representativeness",
+      "unlocks": "pe.floor-acrobatics-level-4-practice",
+      "strength": "helpful",
+      "reason": "辨认只收录成功片段的选样偏差，可以防止把技巧集锦当作全套连贯性证据。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-team-centres",
+      "unlocks": "pe.long-jump-level-4-practice",
+      "strength": "helpful",
+      "reason": "区分队伍成绩的中心与波动，有助于解释同一跳远任务中平均远度相同为何仍需逐次核查。"
+    },
+    {
+      "prerequisite": "math.two-time-series-common-axes-comparison",
+      "unlocks": "pe.long-jump-level-4-technique",
+      "strength": "helpful",
+      "reason": "按统一横轴和纵轴读两条折线，能把助跑分段的节奏变化与最后的踏板结果分别解释。"
+    },
+    {
+      "prerequisite": "math.trend-point-pattern-describes-association-not-cause",
+      "unlocks": "pe.senior-select-flexibility-method-by-warmup-task-and-range",
+      "strength": "helpful",
+      "reason": "从点图分清相关与因果，可以判断活动时机和柔韧记录的关系是否混入部位差异。"
+    },
+    {
+      "prerequisite": "math.percent-rate-change-vs-point-difference",
+      "unlocks": "pe.senior-separate-high-force-from-sustainable-repetition",
+      "strength": "helpful",
+      "reason": "分清百分点和相对变化，能准确报告有效重复比例，并检查它是否足以解释训练目的。"
+    },
+    {
+      "prerequisite": "math.integer-parts-conserve-total",
+      "unlocks": "it.use-a-check-total-to-detect-a-transmission-error",
+      "strength": "helpful",
+      "reason": "用两个部分合成同一个总数，能解释校验信息如何发现不一致及其定位限制。"
+    },
+    {
+      "prerequisite": "math.check-a-game-instruction-by-walking-through-a-legal-sequence-instead-of-looking-only-at-the-final-score",
+      "unlocks": "it.replay-top-disc-moves-and-check-the-next-destination",
+      "strength": "helpful",
+      "reason": "逐步检查走法时要保留每一步的新局面，才能在移盘记录里找到第一处违反规则的动作。"
+    },
+    {
+      "prerequisite": "math.compare-multidigit-leading",
+      "unlocks": "it.trace-a-neighbor-swap-pass-in-bubble-sort",
+      "strength": "helpful",
+      "reason": "按高位起第一个不同数位比较大小，是决定相邻两个编号是否交换的依据。"
+    },
+    {
+      "prerequisite": "math.category-switch-criterion-same-set",
+      "unlocks": "it.distinguish-independent-login-factors",
+      "strength": "helpful",
+      "reason": "按不同标准重分同一组卡片，能看出核验步骤数和独立凭据类别数可能不同。"
+    },
+    {
+      "prerequisite": "math.fraction-known-part-recover-referent-whole",
+      "unlocks": "it.recognize-technical-limits-on-digital-media-use",
+      "strength": "helpful",
+      "reason": "把预览时长与所占分数配对，能把可计算的时长同仍需查证的画质分开。"
+    },
+    {
+      "prerequisite": "math.design-fixed-width-record-identifiers-that-distinguish-all-items-within-a-room",
+      "unlocks": "it.separate-service-port-from-host-address",
+      "strength": "helpful",
+      "reason": "固定编号用不同字段区分地点和对象，能帮助理解同一主机上为何还要区分服务。"
+    },
+    {
+      "prerequisite": "math.converse-swap-hypothesis-conclusion-test-counterexample",
+      "unlocks": "it.distinguish-current-presence-from-an-identity-match",
+      "strength": "helpful",
+      "reason": "用满足前提而结论不成立的记录找反例，可以检验在场结果能否推出身份匹配。"
+    },
+    {
+      "prerequisite": "math.signed-addition-net",
+      "unlocks": "it.test-a-game-reward-rule-against-the-intended-goal",
+      "strength": "helpful",
+      "reason": "合并带正负号的回报可以比较策略得分，进而检查奖励是否把选择引向真正的任务目标。"
+    },
+    {
+      "prerequisite": "math.evaluate-algebraic-expression-with-signed-input",
+      "unlocks": "it.trace-a-sliding-filter-to-extract-local-image-features",
+      "strength": "helpful",
+      "reason": "按同一个代数式依次代入相邻数据，才能在窗口移动后保持权重一致并解释响应差异。"
+    },
+    {
+      "prerequisite": "math.sets-union-intersection",
+      "unlocks": "it.senior-match-network-security-controls-to-scope-and-data-state",
+      "strength": "helpful",
+      "reason": "求集合的交集与并集，可以分清哪些资料同时受到传输和存储保护，哪些只在一个环节受保护。"
+    },
+    {
+      "prerequisite": "math.survey-audit-returned-records-duplicates-and-validity-rules",
+      "unlocks": "it.senior-reassemble-numbered-payloads-with-gaps-and-duplicates",
+      "strength": "helpful",
+      "reason": "汇总前按编号核对缺项与重复项，能避免消息因收到的总条数相等而被误判为完整。"
+    },
+    {
+      "prerequisite": "math.time-units-minute-second-event-size",
+      "unlocks": "it.senior-separate-a-proximity-event-from-continuous-networked-service",
+      "strength": "helpful",
+      "reason": "用起止时刻算清服务时长，才能分开一次近场触发与需要持续连接的任务。"
+    },
+    {
+      "prerequisite": "math.linear-work-total-with-rate-change-and-time-split",
+      "unlocks": "it.senior-separate-device-startup-from-repeated-sampling",
+      "strength": "helpful",
+      "reason": "分段计算工作量再累加，能提供独立的预期值，用于检查每轮采样是否错误地清空了此前累计量。"
+    },
+    {
+      "prerequisite": "math.specify-one-plane-rotation-by-center-direction-and-angle",
+      "unlocks": "it.senior-set-keyframes-around-a-3d-rotation-pivot",
+      "strength": "helpful",
+      "reason": "平面旋转中固定中心并统一转向的要求，可用来检查三维动画在垂直于转轴的视图中是否发生偏移。"
+    },
+    {
+      "prerequisite": "math.identify-function-input-output-direction",
+      "unlocks": "it.senior-trace-a-known-local-destination-through-a-switch-port-table",
+      "strength": "helpful",
+      "reason": "明确对应表的输入与输出方向，能帮助读懂本地交付表，并用新记录检验旧对应是否仍然有效。"
+    },
+    {
+      "prerequisite": "math.combine-sufficient-alternatives-by-or-and-necessary-requirements-by-and",
+      "unlocks": "it.senior-verify-a-classroom-firewall-rule-against-an-allowed-service",
+      "strength": "helpful",
+      "reason": "多个必要条件用“且”连接，可把课堂服务的许可规则转成能用正反记录检查的判断。"
+    },
+    {
+      "prerequisite": "math.check-necessity-by-seeking-a-required-condition-with-a-failed-goal",
+      "unlocks": "it.senior-separate-mobile-device-capability-from-platform-support",
+      "strength": "helpful",
+      "reason": "用必要条件成立而目标仍失败的反例，能区分移动应用依赖的硬件、系统支持和用户许可。"
+    },
+    {
+      "prerequisite": "math.pie-chart-share-total",
+      "unlocks": "labor.distinguish-volunteer-credit-from-integrated-labor-credit",
+      "strength": "helpful",
+      "reason": "画扇形先确认总体与部分的包含关系，可以发现学分表中把“其中”项目重复加总的错误。"
+    },
+    {
+      "prerequisite": "math.two-time-series-common-axes-comparison",
+      "unlocks": "politics.read-production-adjustment-lag-from-a-dated-price-and-supply-record",
+      "strength": "helpful",
+      "reason": "把两条记录放回同一时间刻度才能区分价格信号、生产决定和供给实际增加三个时点。"
+    },
+    {
+      "prerequisite": "math.model-simultaneous-capacity-and-budget-with-intersection",
+      "unlocks": "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds",
+      "strength": "helpful",
+      "reason": "把各段最低能力和最高预算写成同时成立的限制，能辨别局部提速是否真正消除了系统瓶颈。"
+    },
+    {
+      "prerequisite": "math.relative-directions-eight-point-between-cardinals",
+      "unlocks": "science.seed-orientation-root-downward",
+      "strength": "helpful",
+      "reason": "按图例和参照点辨明斜向，能把种子的初始朝向与幼根后来相对地面的方向分开。"
+    },
+    {
+      "prerequisite": "math.read-count-table-intersection",
+      "unlocks": "science.small-current-wind-tool-fan-vs-fluid",
+      "strength": "helpful",
+      "reason": "固定同一纸叶所在行再比较方向列，能减少把器具差别误读成方向差别的情况。"
+    },
+    {
+      "prerequisite": "math.line-chart-between-observations-unknown",
+      "unlocks": "science.river-bend-inner-outer-bank-evidence",
+      "strength": "helpful",
+      "reason": "区分实测点和示意连线能限定岸线与沉积变化结论的时间精度。"
+    },
+    {
+      "prerequisite": "math.mean-and-outlier",
+      "unlocks": "science.rocket-design-test-and-improve",
+      "strength": "helpful",
+      "reason": "理解极端值对平均数的影响，能避免在模型比较中把一次突出表现误当作稳定改进。"
+    },
+    {
+      "prerequisite": "math.align-different-unit-time-series-by-year-and-compare-only-within-series-changes",
+      "unlocks": "science.compare-static-pressure-at-two-flow-sections",
+      "strength": "helpful",
+      "reason": "按共同标签对齐两组不同单位的数据并分别判断变化方向，能避免把流速数值和压强数值直接相减。"
+    },
+    {
+      "prerequisite": "math.ratio-order-normalize-units-simplify",
+      "unlocks": "science.read-mass-ratios-from-balanced-formulas",
+      "strength": "helpful",
+      "reason": "按同一顺序取对应的质量份额再化简，能防止把粒子数比直接当成质量比。"
     }
   ],
   "questions": [

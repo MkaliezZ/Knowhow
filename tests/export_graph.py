@@ -10,7 +10,7 @@ import zipfile
 from check_graph_extension import CORE, analyze, files, git, load, require, resolve
 
 
-def routes(topics, edges):
+def routes(topics, edges, subjects=CORE):
     """Multi-source BFS in each direction. Keep arrows in learning order."""
     best = {}
     for reverse in (False, True):
@@ -20,7 +20,7 @@ def routes(topics, edges):
             if reverse:
                 a, b = b, a
             sa, sb = topics[a][0], topics[b][0]
-            if sa not in CORE or sb not in CORE:
+            if sa not in subjects or sb not in subjects:
                 continue
             if sa == sb:
                 same[b].append(a)
