@@ -106401,6 +106401,12 @@
       "unlocks": "biology.cell-leaf-pigment-chromatogram-interpretation",
       "strength": "helpful",
       "reason": "先用固定参照识别显微影像中的整体漂移，再检查色带图是否有可供量距的起始线和前沿。"
+    },
+    {
+      "prerequisite": "chemistry.convert-between-ph-and-hydrogen-ion-concentration-using-a-base-ten-logarithm",
+      "unlocks": "biology.ecology-acid-deposition-watershed-buffer-and-response",
+      "strength": "helpful",
+      "reason": "先用十进对数理解 pH 相差一单位的含义，再分清降水的酸碱度和单位面积上的沉降总量。"
     }
   ],
   "questions": [
@@ -129301,14 +129307,14 @@
     {
       "id": "biology.regulation-buffer-ph-response-and-capacity.q2",
       "topic": "biology.regulation-buffer-ph-response-and-capacity",
-      "prompt": "一份模拟缓冲液先对小扰动变化很小，连续扰动后变化骤增。哪项可解释？",
-      "hint": "早期缓冲能力不代表永远有库存。",
-      "feedback": "缓冲组分有限，较大或累积扰动可以超过容量。",
+      "prompt": "模拟资料中，每次扰动等量且方向相同。某溶液的 pH 依次为 7.40、7.38、7.35、6.80。哪项解释最符合这组变化？",
+      "hint": "比较相邻读数的差。",
+      "feedback": "相邻读数分别下降 0.02、0.03 和 0.55。早期的抵抗能力不能外推到任意累积扰动。",
       "type": "choice",
       "options": [
-        "所有缓冲液理应对任何量永不变",
-        "pH变化大一定说明起始没有任何缓冲能力",
-        "超过其有限缓冲容量后，额外扰动影响更明显"
+        "前三个读数接近，说明缓冲能力始终不变",
+        "最后一次下降较多，说明起初也没有缓冲作用",
+        "前两次变化小，最后一次变化明显，可能已接近或超出缓冲容量"
       ],
       "correct": 2
     },
@@ -129330,15 +129336,15 @@
     {
       "id": "biology.regulation-buffer-ph-response-and-capacity.q4",
       "topic": "biology.regulation-buffer-ph-response-and-capacity",
-      "prompt": "同学把pH下降1写成“多了1毫升酸”。应改什么？",
-      "hint": "物理量和单位在两句话中不同。",
-      "feedback": "pH表示酸碱性质的对数指标，不能直接换成所加体积。",
+      "prompt": "某模拟记录只给出 pH 从 7.4 降至 6.4。报告写成“加入了 1 毫升酸”。怎样改写最严谨？",
+      "hint": "两次读数提供了哪些量的单位？",
+      "feedback": "pH 差值不是体积。还需知道溶液组成、缓冲能力和加入物的浓度等信息。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "保留原句，因为pH和酸体积单位等价",
-        "只把毫升改克便可",
-        "报告pH差，另用经过说明的模型或测量讨论酸的量"
+        "加入的酸为原溶液体积的十分之一",
+        "溶液中的酸增加了 1 毫摩尔",
+        "pH 下降 1 个单位，所加酸的体积无法由这两个读数确定"
       ],
       "correct": 2
     },
@@ -132066,14 +132072,14 @@
     {
       "id": "biology.regulation-auxin-polar-transport-versus-gravity-orientation.q2",
       "topic": "biology.regulation-auxin-polar-transport-versus-gravity-orientation",
-      "prompt": "要检验一份结果是否只由材料顺浓度散开，哪类资料更有帮助？",
-      "hint": "比较同类起点时两个方向是否对称。",
-      "feedback": "普通对称扩散和组织定向运输可给出不同的对照结果。",
+      "prompt": "倒置的茎段从空间上方到下方依次为“原来靠近根的一端 → 原来靠近茎尖的一端”。若生长素从形态学上端运向形态学下端，应怎样标出运输方向？",
+      "hint": "先固定组织原来的两端，再读空间方向。",
+      "feedback": "倒置只改变空间方向。原来靠近茎尖的一端仍是形态学上端，此时位于下方。",
       "type": "choice",
       "options": [
-        "只向一个方向测一次并删除背景",
-        "用可比较的两端起始条件，比较两方向的结果与无组织间隔",
-        "只改变纸张颜色作为唯一对照"
+        "随重力从空间上方画向下方",
+        "从空间下方的形态学上端画向空间上方的形态学下端",
+        "倒置后原来的形态学上下端互换，所以箭头不变"
       ],
       "correct": 1
     },
@@ -132310,15 +132316,15 @@
     {
       "id": "biology.regulation-plant-directional-growth-rate-difference.q4",
       "topic": "biology.regulation-plant-directional-growth-rate-difference",
-      "prompt": "模型给信号方向和弯曲照片却没测两侧增长。什么新增资料能检验所提机制？",
-      "hint": "分别验证机制的一步。",
-      "feedback": "双侧增量是解释弯曲因果链中关键的中间证据。",
+      "prompt": "一段原本竖直的幼芽向左弯曲。模型认为两侧伸长不同造成了弯曲。起始等长的两侧在同一时间内新增的长度，哪组与模型相符？",
+      "hint": "想象内外两条弧线，哪一条更长？",
+      "feedback": "弯曲时外侧弧长较大。向左弯曲时右侧为外侧，所以模型预测右侧伸长更多。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "同一时间窗内追踪两侧伸长并与弯曲所向配对",
-        "再给原照片上色但不跟踪变化",
-        "只列温度不记录两侧长度"
+        "左侧 1 毫米，右侧 3 毫米",
+        "左侧 3 毫米，右侧 1 毫米",
+        "左侧和右侧各 2 毫米"
       ],
       "correct": 0
     },
@@ -132452,14 +132458,14 @@
     {
       "id": "biology.regulation-rooting-study-matched-groups-and-measurements.q2",
       "topic": "biology.regulation-rooting-study-matched-groups-and-measurements",
-      "prompt": "甲处理使用全部来自嫩枝的样本，乙只有老枝。两组根长不同，怎样改进？",
-      "hint": "不同枝龄可能同时改变结果。",
-      "feedback": "材料来源与处理对应时易混杂，应以匹配方式拆开。",
+      "prompt": "一份扦插记录显示，甲组全是嫩枝，平均根长 4 厘米；乙组全是老枝，平均根长 2 厘米。甲乙接受了不同处理。怎样判断差异是否与处理有关？",
+      "hint": "要分清处理差异与枝龄差异。",
+      "feedback": "原记录中处理与枝龄同时改变。按枝龄分别比较，才可检查处理差异是否随枝龄变化。",
       "type": "choice",
       "options": [
-        "继续让枝条年龄与处理绑定",
-        "从两类枝条分别进行匹配并比较处理和参照",
-        "任选一条最长的根作为所有枝条代表"
+        "把两组的样本数都加倍，仍让甲组只有嫩枝",
+        "在同一枝龄内分别比较甲乙处理，再看两种枝龄的差异是否一致",
+        "把甲乙两组的平均根长合并，作为两种处理的共同效果"
       ],
       "correct": 1
     },
@@ -132850,15 +132856,15 @@
     {
       "id": "biology.regulation-photoperiod-night-interruption-and-flowering.q4",
       "topic": "biology.regulation-photoperiod-night-interruption-and-flowering",
-      "prompt": "夜间短光组与对照组同时相差温度和用水。对花期差异如何处理？",
-      "hint": "条件差异有多个。",
-      "feedback": "排除其他发育因素有助于单独解释光周期线索。",
+      "prompt": "甲组夜间连续黑暗，温度 20 ℃。乙组夜间有一次短暂照明，温度 24 ℃。两组供水相同，乙组开花更早。若要核对 24 ℃ 时夜间照明的作用，应把乙组与哪组比较？",
+      "hint": "按问题指定的温度筛选。",
+      "feedback": "乙组和第三组温度相同，夜间光照安排不同。原来的甲乙比较同时改变了温度和光照。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只有时间感受会影响所有生长过程",
-        "删去光照记录并假定水量完全相等",
-        "匹配温水等条件后再核验光时序的影响"
+        "20 ℃，夜间短暂照明",
+        "20 ℃，夜间连续黑暗",
+        "24 ℃，夜间连续黑暗"
       ],
       "correct": 2
     },
@@ -133680,14 +133686,14 @@
     {
       "id": "biology.ecology-sex-ratio-and-effective-breeding-context.q2",
       "topic": "biology.ecology-sex-ratio-and-effective-breeding-context",
-      "prompt": "一个纸上模型规定必须一对一配对，每个个体最多进入一对。成年可繁殖甲型13只，乙型8只，最多有几对？",
-      "hint": "每对需两型各一只。",
-      "feedback": "较少的类型限定最多8个独立配对。",
+      "prompt": "种群模型中，成年可繁殖的雌性 13 只、雄性 8 只，未成年雄性 4 只。每对由成年可繁殖的雌雄各一只组成，每只只配对一次。最多形成几对？",
+      "hint": "先看年龄范围，再比较雌雄数量。",
+      "feedback": "先排除未成年个体。每对都需要一只成年雄性，因此可组成 8 对，余下 5 只成年雌性。",
       "type": "choice",
       "options": [
-        "8对",
-        "13对",
-        "21对"
+        "8 对",
+        "10 对",
+        "12 对"
       ],
       "correct": 0
     },
@@ -135858,14 +135864,14 @@
     {
       "id": "biology.ecology-information-physical-chemical-behavioral-evidence.q2",
       "topic": "biology.ecology-information-physical-chemical-behavioral-evidence",
-      "prompt": "动物伴气味与摆尾同时出现，另一动物靠近。仅凭同现能认定只用摆尾吗？",
-      "hint": "识别两种候选能否独立改变。",
-      "feedback": "多个信号并存，要用对照定位真正被利用的线索。",
+      "prompt": "同一段动物录像中，摆尾伴随气味出现，另一只动物随后靠近。哪个判断最符合记录？",
+      "hint": "区分同时出现和必须同时出现。",
+      "feedback": "一次共同出现的记录既不能证明某个线索单独足够，也不能证明两个线索都必需。",
       "type": "choice",
       "options": [
-        "能，气味在任何情况下均不可能参与",
-        "需分别控制可见动作和气味再比",
-        "能，所有动作都会被其他物种识别"
+        "靠近发生在摆尾后，已证明摆尾单独就足够",
+        "两种线索同时出现，尚不能分清各自的作用",
+        "观察到气味和动作并存，说明两者缺一不可"
       ],
       "correct": 1
     },
@@ -135887,15 +135893,15 @@
     {
       "id": "biology.ecology-information-physical-chemical-behavioral-evidence.q4",
       "topic": "biology.ecology-information-physical-chemical-behavioral-evidence",
-      "prompt": "要判断植物是否对邻居的挥发性化学线索响应，虚拟对照应匹配什么？",
-      "hint": "追查特定的信号媒介。",
-      "feedback": "分开其他因素，才可归因到所问化学线索。",
+      "prompt": "三组虚拟植物的记录如下。甲有邻株挥发性线索、光照强，乙无线索、光照强，丙无线索、光照弱。其余条件相同。哪一对可用来比较强光下有无线索时的响应？",
+      "hint": "先筛出光照相同的两组。",
+      "feedback": "甲乙都在强光下，仅线索有无不同。甲丙还相差光照，乙丙比较的是光照。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只改变灯光颜色又更换物种",
-        "在其他条件相同下比较有无该线索的响应",
-        "混合所有环境变化再归到唯一信号"
+        "甲与丙",
+        "甲与乙",
+        "乙与丙"
       ],
       "correct": 1
     },
@@ -135945,15 +135951,15 @@
     {
       "id": "biology.ecology-information-function-effect-target-and-context.q4",
       "topic": "biology.ecology-information-function-effect-target-and-context",
-      "prompt": "某图同时有报警叫和捕食者阴影。怎么检验哪个信号改变躲避行为？",
-      "hint": "考虑两个线索可能有共同作用。",
-      "feedback": "独立比较有助于定位实际接收与发挥作用的线索。",
+      "prompt": "虚拟观察中，只有报警声时 20 只动物中有 11 只躲避，同时有报警声和阴影时有 16 只躲避。若想分别比较两种线索单独出现和共同出现的结果，还缺哪两组？",
+      "hint": "将四种组合列成两行两列。",
+      "feedback": "声和影各有出现与不出现两种状态。已有两组都带声音，还缺没有声音的两种状态。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "把声影绑得更紧且同时提高",
-        "只测捕食者体重来识别信号",
-        "分别改变声与影或作组合对照，记录行为"
+        "仅阴影、声与影同时出现",
+        "两者都无、仅报警声",
+        "两者都无、仅阴影"
       ],
       "correct": 2
     },
@@ -136592,14 +136598,14 @@
     {
       "id": "biology.ecology-acid-deposition-watershed-buffer-and-response.q2",
       "topic": "biology.ecology-acid-deposition-watershed-buffer-and-response",
-      "prompt": "某表把pH从6到5写为“酸性增加一倍”。怎样改？",
-      "hint": "pH不是线性浓度读数。",
-      "feedback": "按定义差一单位可对应氢离子活度尺度的十倍差。",
+      "prompt": "同温下，两次降水记录的 pH 先后为 6 和 5。已知 pH 是氢离子活度的负常用对数。仅据此，哪项比较成立？",
+      "hint": "把两个 pH 分别还原为以 10 为底的幂。",
+      "feedback": "活度比为 10⁻⁵ ÷ 10⁻⁶ = 10。两次降水量和酸的组成未知，不能据此推算沉降总量。",
       "type": "choice",
       "options": [
-        "单位变化可直接当作线性倍数",
-        "保留pH变化并用正确的对数尺度另作解释",
-        "直接以终值5写成变小五倍"
+        "后一次氢离子活度为前一次的 6/5",
+        "后一次氢离子活度为前一次的 10 倍",
+        "后一次的酸沉降总量为前一次的 10 倍"
       ],
       "correct": 1
     },
