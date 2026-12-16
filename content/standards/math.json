@@ -10102,7 +10102,8 @@
         "math.shortest-single-boundary-contact-from-opposite-half-planes",
         "math.triangle-third-side-open-interval-and-whole-lengths",
         "math.validate-triangle-side-data-before-using-a-three-side-area-formula",
-        "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities"
+        "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities",
+        "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case"
       ],
       "questions": [
         "math.shortest-single-boundary-contact-from-opposite-half-planes.q2",
@@ -10116,7 +10117,8 @@
         "math.validate-triangle-side-data-before-using-a-three-side-area-formula.q3",
         "math.validate-triangle-side-data-before-using-a-three-side-area-formula.q4",
         "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities.q2",
-        "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities.q3"
+        "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities.q3",
+        "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10434,7 +10436,8 @@
         "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle",
         "math.recover-a-vertical-height-from-horizontal-and-slanted-ranging-distances",
         "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position",
-        "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement"
+        "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement",
+        "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames"
       ],
       "questions": [
         "math.prove-pythagoras-from-one-square-and-four-congruent-right-triangles.q1",
@@ -10552,7 +10555,8 @@
         "math.recover-a-vertical-height-from-horizontal-and-slanted-ranging-distances.q4",
         "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position.q2",
         "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement.q2",
-        "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement.q4"
+        "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement.q4",
+        "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18548,7 +18552,8 @@
       "outcome": "把等可能原样本点归入标签后，按每类合并的点数给标签概率。",
       "topics": [
         "math.prob-carry-probability-weights-when-uniform-raw-results-are-merged-into-labels",
-        "math.prob-count-favorable-outcomes-in-disjoint-blocks-when-the-comparison-depends-on-the-first-value"
+        "math.prob-count-favorable-outcomes-in-disjoint-blocks-when-the-comparison-depends-on-the-first-value",
+        "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid"
       ],
       "questions": [
         "math.prob-carry-probability-weights-when-uniform-raw-results-are-merged-into-labels.q1",
@@ -18558,7 +18563,10 @@
         "math.prob-count-favorable-outcomes-in-disjoint-blocks-when-the-comparison-depends-on-the-first-value.q1",
         "math.prob-count-favorable-outcomes-in-disjoint-blocks-when-the-comparison-depends-on-the-first-value.q2",
         "math.prob-count-favorable-outcomes-in-disjoint-blocks-when-the-comparison-depends-on-the-first-value.q3",
-        "math.prob-count-favorable-outcomes-in-disjoint-blocks-when-the-comparison-depends-on-the-first-value.q4"
+        "math.prob-count-favorable-outcomes-in-disjoint-blocks-when-the-comparison-depends-on-the-first-value.q4",
+        "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid.q2",
+        "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid.q4",
+        "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid.q5"
       ]
     },
     {
@@ -18571,7 +18579,8 @@
         "math.prob-derive-two-event-union-probability-by-subtracting-the-double-counted-overlap",
         "math.prob-prove-event-probability-monotonicity-by-adding-the-extra-part",
         "math.prob-rebuild-the-four-joint-cells-from-margins-and-an-intersection",
-        "math.prob-subtract-overlap-to-find-a-single-event-without-the-other"
+        "math.prob-subtract-overlap-to-find-a-single-event-without-the-other",
+        "math.prob-bound-an-unknown-overlap-and-union-from-two-marginal-probabilities"
       ],
       "questions": [
         "math.prob-add-probabilities-of-disjoint-events-and-check-before-summing.q1",
@@ -18601,7 +18610,9 @@
         "math.prob-rebuild-the-four-joint-cells-from-margins-and-an-intersection.q3",
         "math.prob-rebuild-the-four-joint-cells-from-margins-and-an-intersection.q4",
         "math.prob-rebuild-the-four-joint-cells-from-margins-and-an-intersection.q5",
-        "math.prob-derive-two-event-union-probability-by-subtracting-the-double-counted-overlap.pep-a-review-2-10a-transfer"
+        "math.prob-derive-two-event-union-probability-by-subtracting-the-double-counted-overlap.pep-a-review-2-10a-transfer",
+        "math.prob-bound-an-unknown-overlap-and-union-from-two-marginal-probabilities.q2",
+        "math.prob-bound-an-unknown-overlap-and-union-from-two-marginal-probabilities.q4"
       ]
     },
     {
@@ -18639,7 +18650,9 @@
         "math.prob-evaluate-how-restoring-the-pool-changes-independence-of-two-draws",
         "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation",
         "math.prob-prove-independence-survives-complementing-one-or-both-events",
-        "math.prob-test-two-event-independence-with-the-joint-product-criterion"
+        "math.prob-test-two-event-independence-with-the-joint-product-criterion",
+        "math.prob-identify-dependence-caused-by-a-shared-random-condition",
+        "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic"
       ],
       "questions": [
         "math.prob-test-two-event-independence-with-the-joint-product-criterion.q1",
@@ -18677,7 +18690,9 @@
         "math.prob-calculate-first-hit-probabilities-in-independent-stages-with-varying-rates.q4",
         "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation.q1",
         "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation.q2",
-        "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation.q4"
+        "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation.q4",
+        "math.prob-identify-dependence-caused-by-a-shared-random-condition.q2",
+        "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic.q2"
       ]
     },
     {
@@ -20036,7 +20051,8 @@
         "math.conic-show-that-a-hyperbolas-gap-to-its-asymptote-shrinks-by-rationalizing-the-difference",
         "math.conic-translate-equal-distance-to-a-focus-and-a-directrix-into-the-parabola-definition",
         "math.conic-use-the-axis-coordinate-to-measure-and-invert-the-distance-from-a-parabola-point-to-its-focus",
-        "math.conic-use-the-sign-of-the-linear-coordinate-to-derive-a-parabolas-range-axis-and-unique-vertex"
+        "math.conic-use-the-sign-of-the-linear-coordinate-to-derive-a-parabolas-range-axis-and-unique-vertex",
+        "math.conic-convert-a-two-station-arrival-delay-into-a-signed-hyperbola-constraint-with-a-physical-bound"
       ],
       "questions": [
         "math.conic-derive-the-hyperbola-standard-equation-from-a-signed-focal-difference-and-explain-its-positive-denominator.q1",
@@ -20097,7 +20113,9 @@
         "math.conic-use-the-axis-coordinate-to-measure-and-invert-the-distance-from-a-parabola-point-to-its-focus.q1",
         "math.conic-use-the-axis-coordinate-to-measure-and-invert-the-distance-from-a-parabola-point-to-its-focus.q2",
         "math.conic-use-the-axis-coordinate-to-measure-and-invert-the-distance-from-a-parabola-point-to-its-focus.q3",
-        "math.conic-use-the-axis-coordinate-to-measure-and-invert-the-distance-from-a-parabola-point-to-its-focus.q4"
+        "math.conic-use-the-axis-coordinate-to-measure-and-invert-the-distance-from-a-parabola-point-to-its-focus.q4",
+        "math.conic-convert-a-two-station-arrival-delay-into-a-signed-hyperbola-constraint-with-a-physical-bound.q2",
+        "math.conic-convert-a-two-station-arrival-delay-into-a-signed-hyperbola-constraint-with-a-physical-bound.q4"
       ]
     },
     {
@@ -20319,7 +20337,8 @@
         "math.conditional-probability-denominator",
         "math.rv-compute-a-conditional-probability-from-joint-mass-when-raw-outcomes-have-unequal-weights",
         "math.rv-distinguish-reversed-conditionals-by-keeping-the-shared-numerator-and-changing-the-reference-group",
-        "math.rv-use-complements-and-event-unions-inside-one-fixed-conditioning-slice"
+        "math.rv-use-complements-and-event-unions-inside-one-fixed-conditioning-slice",
+        "math.rv-build-a-conditional-mass-table-by-renormalizing-the-remaining-joint-rows"
       ],
       "questions": [
         "math.conditional-probability-denominator.q1",
@@ -20336,7 +20355,10 @@
         "math.rv-use-complements-and-event-unions-inside-one-fixed-conditioning-slice.q1",
         "math.rv-use-complements-and-event-unions-inside-one-fixed-conditioning-slice.q2",
         "math.rv-use-complements-and-event-unions-inside-one-fixed-conditioning-slice.q4",
-        "math.conditional-probability-denominator.pep-a-review-5-7a-transfer"
+        "math.conditional-probability-denominator.pep-a-review-5-7a-transfer",
+        "math.rv-build-a-conditional-mass-table-by-renormalizing-the-remaining-joint-rows.q2",
+        "math.rv-build-a-conditional-mass-table-by-renormalizing-the-remaining-joint-rows.q4",
+        "math.rv-build-a-conditional-mass-table-by-renormalizing-the-remaining-joint-rows.q5"
       ]
     },
     {
@@ -20376,7 +20398,8 @@
       "outcome": "按互斥且穷尽的来源分支推导全概率公式。",
       "topics": [
         "math.rv-choose-partition-branches-that-have-a-useful-known-conditional-probability-and-include-residual-cases",
-        "math.rv-derive-total-probability-by-summing-joint-paths-over-a-disjoint-and-exhaustive-source-partition"
+        "math.rv-derive-total-probability-by-summing-joint-paths-over-a-disjoint-and-exhaustive-source-partition",
+        "math.rv-solve-for-one-missing-rate-or-source-weight-by-inverting-a-total-probability-equation"
       ],
       "questions": [
         "math.rv-derive-total-probability-by-summing-joint-paths-over-a-disjoint-and-exhaustive-source-partition.q1",
@@ -20387,7 +20410,9 @@
         "math.rv-choose-partition-branches-that-have-a-useful-known-conditional-probability-and-include-residual-cases.q1",
         "math.rv-choose-partition-branches-that-have-a-useful-known-conditional-probability-and-include-residual-cases.q2",
         "math.rv-choose-partition-branches-that-have-a-useful-known-conditional-probability-and-include-residual-cases.q3",
-        "math.rv-choose-partition-branches-that-have-a-useful-known-conditional-probability-and-include-residual-cases.q4"
+        "math.rv-choose-partition-branches-that-have-a-useful-known-conditional-probability-and-include-residual-cases.q4",
+        "math.rv-solve-for-one-missing-rate-or-source-weight-by-inverting-a-total-probability-equation.q2",
+        "math.rv-solve-for-one-missing-rate-or-source-weight-by-inverting-a-total-probability-equation.q4"
       ]
     },
     {
@@ -20395,7 +20420,8 @@
       "outcome": "已知观察结果后，按全部产生它的路径更新来源权重。",
       "topics": [
         "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths",
-        "math.condition-a-prize-switch-on-how-the-host-selects-an-empty-box"
+        "math.condition-a-prize-switch-on-how-the-host-selects-an-empty-box",
+        "math.rv-update-twice-using-the-probability-of-the-second-observation-under-the-first"
       ],
       "questions": [
         "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.q1",
@@ -20405,7 +20431,9 @@
         "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.pep-a-review-2-10c-transfer",
         "math.condition-a-prize-switch-on-how-the-host-selects-an-empty-box.pep-s3-reveal-rule-basic",
         "math.condition-a-prize-switch-on-how-the-host-selects-an-empty-box.pep-s3-reveal-rule-transfer",
-        "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.q2"
+        "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.q2",
+        "math.rv-update-twice-using-the-probability-of-the-second-observation-under-the-first.q2",
+        "math.rv-update-twice-using-the-probability-of-the-second-observation-under-the-first.q4"
       ]
     },
     {
@@ -20418,7 +20446,8 @@
         "math.rv-define-a-random-variable-as-a-fixed-numerical-rule-on-complete-trial-outcomes",
         "math.rv-interpret-the-mean-as-a-model-long-run-average-distinct-from-a-single-value-or-the-mode",
         "math.rv-obtain-event-and-tail-probabilities-by-selecting-values-with-the-correct-strict-boundaries",
-        "math.rv-recover-a-parameterized-mass-table-using-total-mass-and-check-each-entry-for-feasibility"
+        "math.rv-recover-a-parameterized-mass-table-using-total-mass-and-check-each-entry-for-feasibility",
+        "math.rv-compare-a-random-score-with-a-fixed-choice-by-expected-net-score-and-disclose-the-objective"
       ],
       "questions": [
         "math.rv-build-a-probability-mass-table-by-merging-all-outcomes-with-the-same-numerical-image.q1",
@@ -20445,7 +20474,8 @@
         "math.rv-compute-model-variance-as-a-probability-weighted-squared-distance-from-the-model-mean.q3",
         "math.rv-compute-model-variance-as-a-probability-weighted-squared-distance-from-the-model-mean.q4",
         "math.rv-recover-a-parameterized-mass-table-using-total-mass-and-check-each-entry-for-feasibility.pep-a-review-5-7b-transfer",
-        "math.rv-define-a-random-variable-as-a-fixed-numerical-rule-on-complete-trial-outcomes.q2"
+        "math.rv-define-a-random-variable-as-a-fixed-numerical-rule-on-complete-trial-outcomes.q2",
+        "math.rv-compare-a-random-score-with-a-fixed-choice-by-expected-net-score-and-disclose-the-objective.q2"
       ]
     },
     {
@@ -22029,7 +22059,8 @@
         "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
         "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom",
         "math.elective-judge-a-normal-populations-variance-using-the-observed-spread-and-the-right-reference-scale",
-        "math.rv-interpret-the-normal-mean-and-standard-deviation-as-separate-location-and-spread-controls"
+        "math.rv-interpret-the-normal-mean-and-standard-deviation-as-separate-location-and-spread-controls",
+        "math.rv-estimate-a-noncentered-normal-area-by-subtracting-or-combining-standard-left-tail-probabilities"
       ],
       "questions": [
         "math.elective-calculate-uniform-interval-probabilities-from-length-proportions-and-check-support.q1",
@@ -22052,7 +22083,10 @@
         "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.q1",
         "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.q2",
         "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-chi-basic",
-        "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-chi-transfer"
+        "math.elective-distinguish-moments-of-chi-square-and-student-t-by-degrees-of-freedom.modelread-chi-transfer",
+        "math.rv-estimate-a-noncentered-normal-area-by-subtracting-or-combining-standard-left-tail-probabilities.q2",
+        "math.rv-estimate-a-noncentered-normal-area-by-subtracting-or-combining-standard-left-tail-probabilities.q4",
+        "math.rv-estimate-a-noncentered-normal-area-by-subtracting-or-combining-standard-left-tail-probabilities.q5"
       ]
     },
     {
