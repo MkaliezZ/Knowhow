@@ -9540,7 +9540,8 @@
         "math.adjacent-angle-add-subtract-check-inner-ray.q7",
         "math.adjacent-angle-add-subtract-check-inner-ray.four-upper-basic",
         "math.choose-an-angular-instrument-by-measurement-range-and-precision.pep7u-feature-p180-basic",
-        "math.choose-an-angular-instrument-by-measurement-range-and-precision.pep7u-feature-p180-transfer"
+        "math.choose-an-angular-instrument-by-measurement-range-and-precision.pep7u-feature-p180-transfer",
+        "math.angle-degrees-minutes-seconds-sixty-conversion.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9598,7 +9599,9 @@
         "math.vertical-angle-proof.q3",
         "math.vertical-angle-proof.q4",
         "math.vertical-angle-proof.q5",
-        "math.vertical-angle-proof.q6"
+        "math.vertical-angle-proof.q6",
+        "math.intersecting-lines-angle-chain-anchor-relations.q2",
+        "math.intersecting-lines-angle-chain-anchor-relations.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9640,7 +9643,8 @@
         "math.construct-perpendicular-through-point-by-intercept-bisector.q2",
         "math.construct-perpendicular-through-point-by-intercept-bisector.q4",
         "math.perpendicular-bisector-equal-radius-arcs-and-crossings.q5",
-        "math.perpendicular-bisector-equal-radius-arcs-and-crossings.q6"
+        "math.perpendicular-bisector-equal-radius-arcs-and-crossings.q6",
+        "math.perpendicular-bisector-equal-radius-arcs-and-crossings.q2"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -9871,7 +9875,8 @@
         "math.triangle-distinguish-median-angle-bisector-and-altitude-from-marks.q4",
         "math.triangle-median-splits-area-by-shared-perpendicular-height.q1",
         "math.triangle-median-splits-area-by-shared-perpendicular-height.q3",
-        "math.triangle-median-splits-area-by-shared-perpendicular-height.q4"
+        "math.triangle-median-splits-area-by-shared-perpendicular-height.q4",
+        "math.triangle-median-splits-area-by-shared-perpendicular-height.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9910,7 +9915,9 @@
         "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram.pep-eight-upper-p22-basic",
         "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram.pep-eight-upper-p22-transfer",
         "math.prove-a-strict-opposite-angle-comparison-with-a-reflected-angle-and-an-exterior-angle.pep8u-feature-p87-basic",
-        "math.prove-a-strict-opposite-angle-comparison-with-a-reflected-angle-and-an-exterior-angle.pep8u-feature-p87-transfer"
+        "math.prove-a-strict-opposite-angle-comparison-with-a-reflected-angle-and-an-exterior-angle.pep8u-feature-p87-transfer",
+        "math.angles-at-intersection-of-two-interior-triangle-bisectors.q2",
+        "math.triangle-angle-sum-prove-by-parallel-through-vertex.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9986,7 +9993,9 @@
         "math.plan-congruence-proof-from-target-and-check-conditions-vs-results.q3",
         "math.plan-congruence-proof-from-target-and-check-conditions-vs-results.q4",
         "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side.pep-eight-upper-p56-basic",
-        "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side.pep-eight-upper-p56-transfer"
+        "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side.pep-eight-upper-p56-transfer",
+        "math.deduce-missing-length-or-angle-from-congruent-parts-and-addition.q2",
+        "math.deduce-missing-length-or-angle-from-congruent-parts-and-addition.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10002,7 +10011,8 @@
       "questions": [
         "math.congruence-sufficient-correspondence.q5",
         "math.congruence-sufficient-correspondence.q7",
-        "math.congruence-sufficient-correspondence.q1"
+        "math.congruence-sufficient-correspondence.q1",
+        "math.congruence-sufficient-correspondence.q6"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -10053,7 +10063,8 @@
       "questions": [
         "math.derive-aas-congruence-by-computing-third-angle.q1",
         "math.derive-aas-congruence-by-computing-third-angle.q3",
-        "math.derive-aas-congruence-by-computing-third-angle.q2"
+        "math.derive-aas-congruence-by-computing-third-angle.q2",
+        "math.derive-aas-congruence-by-computing-third-angle.q4"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -10080,7 +10091,9 @@
         "math.angle-bisector-equal-perpendicular-distances-to-two-sides.q4",
         "math.angle-interior-equidistant-point-implies-internal-bisector.q4",
         "math.construct-angle-bisector-equal-arcs-intersection.pep-eight-upper-p49-basic",
-        "math.construct-angle-bisector-equal-arcs-intersection.pep-eight-upper-p49-transfer"
+        "math.construct-angle-bisector-equal-arcs-intersection.pep-eight-upper-p49-transfer",
+        "math.angle-bisector-both-interior-and-two-equal-angles.q2",
+        "math.angle-bisector-both-interior-and-two-equal-angles.q4"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -10162,7 +10175,12 @@
         "math.transfer-isosceles-axis-symmetry-to-corresponding-side-cevians.q3",
         "math.transfer-isosceles-axis-symmetry-to-corresponding-side-cevians.q4",
         "math.equilateral-triangle-deduce-sixty-degree-angles-and-symmetry.q2",
-        "math.equilateral-triangle-deduce-sixty-degree-angles-and-symmetry.q4"
+        "math.equilateral-triangle-deduce-sixty-degree-angles-and-symmetry.q4",
+        "math.prove-equilateral-from-equal-angles-or-isosceles-with-one-sixty.q2",
+        "math.prove-equilateral-from-equal-angles-or-isosceles-with-one-sixty.q4",
+        "math.prove-isosceles-from-equal-interior-angles-and-match-opposite-sides.q4",
+        "math.recover-isosceles-sides-from-two-cevian-conditions.q2",
+        "math.transfer-isosceles-axis-symmetry-to-corresponding-side-cevians.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10330,7 +10348,25 @@
         "math.compute-a-triangular-tent-cover-from-sloping-width-and-selected-faces.r95-pep8l-p43-basic",
         "math.compute-a-triangular-tent-cover-from-sloping-width-and-selected-faces.r95-pep8l-p43-transfer",
         "math.pythagoras-converse-test.r95-pep8l-p43-basic",
-        "math.pythagoras-converse-test.r95-pep8l-p43-transfer"
+        "math.pythagoras-converse-test.r95-pep8l-p43-transfer",
+        "math.build-a-root-spiral-by-adding-a-unit-leg-perpendicular-to-the-current-radius.q4",
+        "math.check-a-doorway-opening-by-the-maximum-straight-segment-in-its-plane.q2",
+        "math.check-a-doorway-opening-by-the-maximum-straight-segment-in-its-plane.q4",
+        "math.compare-fixed-ladder-positions-by-differencing-vertical-leg-lengths.q2",
+        "math.convert-a-rise-over-run-slope-to-a-perpendicular-distance-model.q2",
+        "math.convert-a-screen-diagonal-between-centimeters-and-inches-after-calculating.q2",
+        "math.convert-reflection-folding-to-an-equal-distance-right-triangle-equation.q2",
+        "math.derive-the-diagonal-length-of-a-rectangle-or-a-square.q2",
+        "math.derive-the-diagonal-length-of-a-rectangle-or-a-square.q4",
+        "math.enumerate-all-right-triangle-material-triples-by-fixing-the-longest-side-first.q2",
+        "math.enumerate-all-right-triangle-material-triples-by-fixing-the-longest-side-first.q4",
+        "math.generate-integer-right-triangle-triples-from-a-difference-of-squares-identity.q2",
+        "math.generate-integer-right-triangle-triples-from-a-difference-of-squares-identity.q4",
+        "math.infer-a-right-angle-from-area-relations-among-side-diameter-semicircles.q2",
+        "math.infer-a-right-angle-from-area-relations-among-side-diameter-semicircles.q4",
+        "math.model-simultaneous-perpendicular-travel-separation-from-speed-and-elapsed-time.q2",
+        "math.model-simultaneous-perpendicular-travel-separation-from-speed-and-elapsed-time.q4",
+        "math.reconstruct-an-original-upright-length-from-a-known-break-height.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10351,7 +10387,8 @@
         "math.derive-hypotenuse-leg-congruence-from-pythagoras-and-sss.q3",
         "math.right-triangle-congruence-match-hypotenuse-and-one-leg.q2",
         "math.right-triangle-congruence-match-hypotenuse-and-one-leg.q4",
-        "math.derive-hypotenuse-leg-congruence-from-pythagoras-and-sss.q2"
+        "math.derive-hypotenuse-leg-congruence-from-pythagoras-and-sss.q2",
+        "math.derive-hypotenuse-leg-congruence-from-pythagoras-and-sss.q4"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -10401,7 +10438,10 @@
         "math.construct-isosceles-triangle-from-base-and-positive-height.q3",
         "math.construct-triangle-with-compass-intersect-two-circles-for-three-sides.q2",
         "math.construct-triangle-with-compass-intersect-two-circles-for-three-sides.q4",
-        "math.construct-right-triangle-from-known-leg-and-hypotenuse.q4"
+        "math.construct-right-triangle-from-known-leg-and-hypotenuse.q4",
+        "math.construct-isosceles-triangle-from-base-and-positive-height.q2",
+        "math.construct-isosceles-triangle-from-base-and-positive-height.q4",
+        "math.construct-right-triangle-from-known-leg-and-hypotenuse.q2"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -10488,7 +10528,10 @@
         "math.bnu-seven-upper-diagonal.r350-p128-basic",
         "math.bnu-seven-upper-diagonal.r350-p128-transfer",
         "math.bnu-seven-upper-pieces.r350-p131-basic",
-        "math.bnu-seven-upper-pieces.r350-p131-transfer"
+        "math.bnu-seven-upper-pieces.r350-p131-transfer",
+        "math.derive-polygon-interior-angle-sum-from-an-interior-point-and-subtract-a-full-turn.q2",
+        "math.derive-polygon-interior-angle-sum-from-an-interior-point-and-subtract-a-full-turn.q4",
+        "math.triangulate-a-hinged-polygon-frame-with-nonintersecting-interior-braces.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10572,7 +10615,8 @@
         "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments.q2",
         "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments.q3",
         "math.prove-the-midpoint-quadrilateral-is-a-parallelogram-by-matching-triangle-midsegments.q4",
-        "math.prove-a-parallelogram-from-the-same-opposite-pair-being-parallel-and-equal.q2"
+        "math.prove-a-parallelogram-from-the-same-opposite-pair-being-parallel-and-equal.q2",
+        "math.complete-an-ordered-coordinate-parallelogram-by-translating-the-same-side-vector.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10671,7 +10715,13 @@
         "math.use-two-strip-widths-as-altitudes-to-classify-their-overlap.pep8l-quadrilateral-p75-transfer",
         "math.certify-a-rectangle-from-three-right-angles-and-reject-incomplete-corner-checks.pep8l-quadrilateral-p79-basic",
         "math.compute-rhombus-area-from-full-diagonals-and-recover-missing-dimensions.q1",
-        "math.compute-rhombus-area-from-full-diagonals-and-recover-missing-dimensions.pep8l-quadrilateral-p80-transfer"
+        "math.compute-rhombus-area-from-full-diagonals-and-recover-missing-dimensions.pep8l-quadrilateral-p80-transfer",
+        "math.compute-rhombus-area-from-full-diagonals-and-recover-missing-dimensions.q2",
+        "math.compute-rhombus-area-from-full-diagonals-and-recover-missing-dimensions.q4",
+        "math.derive-four-right-angles-from-a-single-right-angle-in-a-parallelogram.q4",
+        "math.establish-a-rhombus-from-equal-adjacent-sides-in-a-parallelogram-or-four-equal-sides.q2",
+        "math.establish-a-rhombus-from-equal-adjacent-sides-in-a-parallelogram-or-four-equal-sides.q4",
+        "math.prove-a-parallelogram-with-equal-diagonals-is-a-rectangle-with-sss.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10769,7 +10819,8 @@
         "math.transfer-equality-among-minor-arcs-chords-and-central-angles-in-equal-circles.q2",
         "math.transfer-equality-among-minor-arcs-chords-and-central-angles-in-equal-circles.q4",
         "math.identify-the-intercepted-arc-of-an-inscribed-angle-without-its-vertex.q2",
-        "math.identify-the-intercepted-arc-of-an-inscribed-angle-without-its-vertex.q4"
+        "math.identify-the-intercepted-arc-of-an-inscribed-angle-without-its-vertex.q4",
+        "math.assign-annular-bands-from-radial-inequalities-with-boundary-rules.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10855,7 +10906,11 @@
         "math.determine-the-opposite-and-exterior-angles-of-a-cyclic-quadrilateral.q4",
         "math.use-an-exterior-angle-to-find-the-sum-of-intercepted-arcs-at-crossing-chords.q1",
         "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector.q1",
-        "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector.q4"
+        "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector.q4",
+        "math.prove-the-on-a-side-case-of-the-inscribed-angle-theorem.q2",
+        "math.prove-the-on-a-side-case-of-the-inscribed-angle-theorem.q4",
+        "math.use-an-exterior-angle-to-find-the-sum-of-intercepted-arcs-at-crossing-chords.q2",
+        "math.use-an-exterior-angle-to-find-the-sum-of-intercepted-arcs-at-crossing-chords.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11154,7 +11209,10 @@
         "math.prove-that-bisecting-every-intercepted-arc-increases-an-inscribed-perimeter.basic",
         "math.prove-that-bisecting-every-intercepted-arc-increases-an-inscribed-perimeter.transfer",
         "math.bnu-seven-upper-regular.r350-p129-basic",
-        "math.bnu-seven-upper-regular.r350-p129-transfer"
+        "math.bnu-seven-upper-regular.r350-p129-transfer",
+        "math.distinguish-regular-polygons-from-equal-side-only-or-equal-angle-only-shapes.q2",
+        "math.prove-a-regular-polygon-remains-regular-when-its-side-midpoints-are-joined.q4",
+        "math.prove-an-inscribed-polygon-regular-when-its-successive-arcs-are-equal.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11269,7 +11327,8 @@
         "math.reflection-preserves-length-angle-and-area-but-reverses-order.q1",
         "math.reflection-preserves-length-angle-and-area-but-reverses-order.q2",
         "math.reflection-preserves-length-angle-and-area-but-reverses-order.q3",
-        "math.reflection-preserves-length-angle-and-area-but-reverses-order.q4"
+        "math.reflection-preserves-length-angle-and-area-but-reverses-order.q4",
+        "math.reflection-axis-perpendicularly-bisects-paired-point-segment.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11407,7 +11466,12 @@
         "math.measure-the-straight-displacement-of-a-point-after-a-quarter-turn.pep9u-rotation-exercise-steps-p97-basic",
         "math.measure-the-straight-displacement-of-a-point-after-a-quarter-turn.pep9u-rotation-exercise-steps-p97-transfer",
         "math.compose-reflections-in-two-intersecting-lines-as-a-directed-double-angle-rotation.pep9u-rotation-exercise-steps-p112-basic",
-        "math.compose-reflections-in-two-intersecting-lines-as-a-directed-double-angle-rotation.pep9u-rotation-exercise-steps-p112-transfer"
+        "math.compose-reflections-in-two-intersecting-lines-as-a-directed-double-angle-rotation.pep9u-rotation-exercise-steps-p112-transfer",
+        "math.compose-and-undo-rotations-by-signed-angles-at-a-shared-center.q4",
+        "math.construct-a-rotated-polygon-with-one-ray-and-radius-for-each-vertex.q2",
+        "math.construct-a-rotated-polygon-with-one-ray-and-radius-for-each-vertex.q4",
+        "math.convert-clock-hand-time-to-an-oriented-rotation-angle.q2",
+        "math.convert-clock-hand-time-to-an-oriented-rotation-angle.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11468,7 +11532,8 @@
         "math.choose-a-common-area-bisector-through-the-centers-of-two-pieces.q3",
         "math.choose-a-common-area-bisector-through-the-centers-of-two-pieces.q4",
         "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal.pep9u-rotation-exercise-steps-p111-basic",
-        "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal.pep9u-rotation-exercise-steps-p111-transfer"
+        "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal.pep9u-rotation-exercise-steps-p111-transfer",
+        "math.construct-a-centrally-symmetric-image-by-extending-through-the-center.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11596,7 +11661,11 @@
         "math.compose-reflections-in-perpendicular-axes-as-a-half-turn-about-their-intersection.basic",
         "math.compose-reflections-in-perpendicular-axes-as-a-half-turn-about-their-intersection.transfer",
         "math.construct-a-rhombus-from-a-side-and-an-included-angle-by-rotation-and-translation.pep9u-rotation-exercise-steps-p111-basic",
-        "math.construct-a-rhombus-from-a-side-and-an-included-angle-by-rotation-and-translation.pep9u-rotation-exercise-steps-p111-transfer"
+        "math.construct-a-rhombus-from-a-side-and-an-included-angle-by-rotation-and-translation.pep9u-rotation-exercise-steps-p111-transfer",
+        "math.build-a-rotational-pattern-by-repeating-an-asymmetric-motif-at-equal-angles.q2",
+        "math.compare-the-order-of-a-reflection-and-a-translation-in-a-pattern-recipe.q4",
+        "math.count-distinct-motif-copies-by-checking-overlap-after-rotation-and-reflection.q2",
+        "math.count-distinct-motif-copies-by-checking-overlap-after-rotation-and-reflection.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11651,7 +11720,15 @@
         "math.design-a-golden-proportion-opening-inside-a-frame-with-uniform-margins.q3",
         "math.prove-that-a-triangle-cross-section-is-parallel-from-matching-internal-side-ratios.q1",
         "math.prove-that-a-triangle-cross-section-is-parallel-from-matching-internal-side-ratios.q3",
-        "math.prove-that-a-triangle-cross-section-is-parallel-from-matching-internal-side-ratios.q4"
+        "math.prove-that-a-triangle-cross-section-is-parallel-from-matching-internal-side-ratios.q4",
+        "math.compare-segment-lengths-as-a-unit-normalized-directed-order-ratio.q2",
+        "math.derive-equivalent-proportions-by-cross-products-and-test-new-denominators.q2",
+        "math.derive-equivalent-proportions-by-cross-products-and-test-new-denominators.q4",
+        "math.locate-both-golden-section-candidates-on-a-line-segment.q2",
+        "math.prove-that-a-triangle-cross-section-is-parallel-from-matching-internal-side-ratios.q2",
+        "math.transfer-a-part-to-part-ratio-to-matching-part-to-whole-fractions.q2",
+        "math.transfer-a-part-to-part-ratio-to-matching-part-to-whole-fractions.q4",
+        "math.verify-a-proportion-with-nonzero-denominators-by-cross-products.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11678,7 +11755,8 @@
         "math.read-ordered-vertex-and-side-correspondences-from-a-similarity-statement.q2",
         "math.read-ordered-vertex-and-side-correspondences-from-a-similarity-statement.q4",
         "math.derive-a-rectangle-aspect-ratio-preserved-by-halving-the-long-side.basic",
-        "math.derive-a-rectangle-aspect-ratio-preserved-by-halving-the-long-side.transfer"
+        "math.derive-a-rectangle-aspect-ratio-preserved-by-halving-the-long-side.transfer",
+        "math.derive-the-golden-rectangle-ratio-from-removing-a-square-and-preserving-shape.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11706,7 +11784,9 @@
         "math.derive-side-division-and-nested-whole-ratios-from-a-parallel-segment-inside-a-triangle.q3",
         "math.derive-side-division-and-nested-whole-ratios-from-a-parallel-segment-inside-a-triangle.q4",
         "math.match-extended-triangle-sections-by-choosing-the-correct-rays-and-corresponding-bases.q1",
-        "math.match-extended-triangle-sections-by-choosing-the-correct-rays-and-corresponding-bases.q2"
+        "math.match-extended-triangle-sections-by-choosing-the-correct-rays-and-corresponding-bases.q2",
+        "math.derive-side-division-and-nested-whole-ratios-from-a-parallel-segment-inside-a-triangle.q2",
+        "math.match-extended-triangle-sections-by-choosing-the-correct-rays-and-corresponding-bases.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11742,7 +11822,11 @@
         "math.align-the-three-similar-right-triangles-created-by-the-altitude-to-a-hypotenuse.q4",
         "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle.q1",
         "math.test-right-triangle-similarity-from-the-hypotenuse-and-one-leg.basic",
-        "math.test-right-triangle-similarity-from-the-hypotenuse-and-one-leg.transfer"
+        "math.test-right-triangle-similarity-from-the-hypotenuse-and-one-leg.transfer",
+        "math.pair-the-crossing-diagonal-triangles-in-a-trapezoid-and-propagate-the-base-ratio.q2",
+        "math.pair-the-crossing-diagonal-triangles-in-a-trapezoid-and-propagate-the-base-ratio.q4",
+        "math.test-sas-triangle-similarity-only-with-the-included-angle-between-scaled-sides.q2",
+        "math.test-sas-triangle-similarity-only-with-the-included-angle-between-scaled-sides.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11873,7 +11957,11 @@
         "math.use-similar-triangles-to-find-a-visibility-boundary-behind-an-obstacle.q4",
         "math.bound-a-similarity-based-measurement-using-positive-input-intervals.q1",
         "math.bound-a-similarity-based-measurement-using-positive-input-intervals.q3",
-        "math.bound-a-similarity-based-measurement-using-positive-input-intervals.q4"
+        "math.bound-a-similarity-based-measurement-using-positive-input-intervals.q4",
+        "math.bound-a-similarity-based-measurement-using-positive-input-intervals.q2",
+        "math.infer-an-inaccessible-width-by-building-two-right-triangles-from-a-common-sightline.q2",
+        "math.infer-an-inaccessible-width-by-building-two-right-triangles-from-a-common-sightline.q4",
+        "math.model-a-horizontal-mirror-height-measurement-with-matched-right-triangles.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11948,7 +12036,8 @@
         "math.identify-an-acute-special-angle-from-an-exact-ratio-with-the-function-name-fixed.q1",
         "math.identify-an-acute-special-angle-from-an-exact-ratio-with-the-function-name-fixed.q2",
         "math.identify-an-acute-special-angle-from-an-exact-ratio-with-the-function-name-fixed.q3",
-        "math.identify-an-acute-special-angle-from-an-exact-ratio-with-the-function-name-fixed.q4"
+        "math.identify-an-acute-special-angle-from-an-exact-ratio-with-the-function-name-fixed.q4",
+        "math.identify-right-triangle-side-roles-relative-to-a-selected-acute-angle.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11982,7 +12071,8 @@
         "math.convert-a-percent-grade-to-an-inclination-in-degrees-and-check-the-reference.q3",
         "math.recover-a-quadrant-correct-bearing-from-two-signed-map-offsets.q1",
         "math.recover-a-quadrant-correct-bearing-from-two-signed-map-offsets.q2",
-        "math.recover-a-quadrant-correct-bearing-from-two-signed-map-offsets.q3"
+        "math.recover-a-quadrant-correct-bearing-from-two-signed-map-offsets.q3",
+        "math.use-degree-mode-to-evaluate-an-acute-angle-trig-value-and-round-only-the-result.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12075,7 +12165,11 @@
         "math.bound-a-height-estimate-from-the-angle-and-distance-intervals-of-a-trig-model.q1",
         "math.bound-a-height-estimate-from-the-angle-and-distance-intervals-of-a-trig-model.q2",
         "math.bound-a-height-estimate-from-the-angle-and-distance-intervals-of-a-trig-model.q3",
-        "math.bound-a-height-estimate-from-the-angle-and-distance-intervals-of-a-trig-model.q4"
+        "math.bound-a-height-estimate-from-the-angle-and-distance-intervals-of-a-trig-model.q4",
+        "math.locate-a-point-from-two-planar-bearings-by-splitting-a-baseline-at-its-perpendicular-foot.q4",
+        "math.solve-target-height-from-two-same-side-elevation-readings-at-a-fixed-instrument-level.q4",
+        "math.solve-two-elevation-readings-with-different-instrument-heights-on-one-datum.q4",
+        "math.solve-two-opposite-side-elevation-readings-by-splitting-a-known-baseline.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12137,7 +12231,9 @@
         "math.classify-a-planar-region-orthographic-collapse.q2",
         "math.classify-a-planar-region-orthographic-collapse.q3",
         "math.classify-a-planar-region-orthographic-collapse.q4",
-        "math.recover-depth-information-lost-in-one-orthographic-view.q2"
+        "math.recover-depth-information-lost-in-one-orthographic-view.q2",
+        "math.distinguish-central-and-parallel-rays-by-geometry.q2",
+        "math.trace-central-shadow-boundary-past-the-object.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12233,7 +12329,9 @@
         "math.compute-actual-solid-measures-only-after-identifying-the-shape.q3",
         "math.compute-actual-solid-measures-only-after-identifying-the-shape.q4",
         "math.select-the-covered-faces-of-a-solid-from-its-views-and-purpose.basic",
-        "math.select-the-covered-faces-of-a-solid-from-its-views-and-purpose.transfer"
+        "math.select-the-covered-faces-of-a-solid-from-its-views-and-purpose.transfer",
+        "math.choose-extra-layer-information-to-uniquely-rebuild-a-stack.q4",
+        "math.choose-visible-hidden-or-overlapping-edge-lines.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12308,7 +12406,9 @@
         "math.validate-an-assembled-paper-model-against-all-target-views.q1",
         "math.validate-an-assembled-paper-model-against-all-target-views.q2",
         "math.validate-an-assembled-paper-model-against-all-target-views.q3",
-        "math.validate-an-assembled-paper-model-against-all-target-views.q4"
+        "math.validate-an-assembled-paper-model-against-all-target-views.q4",
+        "math.read-facade-openings-and-plan-depth-on-a-paper-building.q2",
+        "math.read-facade-openings-and-plan-depth-on-a-paper-building.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12417,7 +12517,8 @@
         "math.resolve-a-map-distance-into-east-west-and-north-south-projections-from-a-bearing.q3",
         "math.read-a-bearing-as-an-angle-from-the-specified-cardinal-reference-ray.q2",
         "math.resolve-a-map-distance-into-east-west-and-north-south-projections-from-a-bearing.q2",
-        "math.resolve-a-map-distance-into-east-west-and-north-south-projections-from-a-bearing.q4"
+        "math.resolve-a-map-distance-into-east-west-and-north-south-projections-from-a-bearing.q4",
+        "math.read-a-bearing-as-an-angle-from-the-specified-cardinal-reference-ray.q4"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -12519,7 +12620,8 @@
         "math.survey-track-response-rates-and-follow-up-undercovered-groups.q2",
         "math.survey-track-response-rates-and-follow-up-undercovered-groups.q3",
         "math.survey-track-response-rates-and-follow-up-undercovered-groups.q4",
-        "math.sample-representativeness.pep-eight-lower-p188-basic"
+        "math.sample-representativeness.pep-eight-lower-p188-basic",
+        "math.simple-random-sample-draw-distinct-ids-from-full-frame.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12565,7 +12667,10 @@
         "math.audit-statistics-software-input-range-labels-and-counts.pep8l-statistics-p166-basic",
         "math.audit-statistics-software-input-range-labels-and-counts.pep8l-statistics-p166-transfer",
         "math.recover-total-and-missing-category-from-linked-charts.q1",
-        "math.recover-total-and-missing-category-from-linked-charts.pep7l-statistical-evidence-p185-transfer"
+        "math.recover-total-and-missing-category-from-linked-charts.pep7l-statistical-evidence-p185-transfer",
+        "math.audit-statistics-software-input-range-labels-and-counts.q2",
+        "math.draw-two-variable-points-while-preserving-each-observed-pair.q2",
+        "math.keep-distinct-data-views-when-summary-input-has-blanks-or-duplicates.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12600,7 +12705,9 @@
         "math.compare-stacked-versus-side-by-side-bars-by-question.q2",
         "math.compare-stacked-versus-side-by-side-bars-by-question.q3",
         "math.compare-stacked-versus-side-by-side-bars-by-question.q4",
-        "math.compare-category-rates-using-each-group-denominator.pep7l-statistical-evidence-p175-basic"
+        "math.compare-category-rates-using-each-group-denominator.pep7l-statistical-evidence-p175-basic",
+        "math.audit-bar-chart-visual-proportion-and-display-context.q4",
+        "math.compare-category-rates-using-each-group-denominator.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12661,7 +12768,9 @@
         "math.remove-one-high-and-one-low-score-without-dropping-all-ties.pep8l-statistics-p164-basic",
         "math.remove-one-high-and-one-low-score-without-dropping-all-ties.pep8l-statistics-p164-transfer",
         "math.choose-capacity-or-paid-attendance-as-weights-for-occupancy-and-unit-price.pep8l-statistics-p191-basic",
-        "math.choose-capacity-or-paid-attendance-as-weights-for-occupancy-and-unit-price.pep8l-statistics-p191-transfer"
+        "math.choose-capacity-or-paid-attendance-as-weights-for-occupancy-and-unit-price.pep8l-statistics-p191-transfer",
+        "math.median-ordered.q3",
+        "math.normalize-purpose-weights-for-a-composite-score.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12753,7 +12862,9 @@
         "math.optimize-three-adjacent-groups-by-evaluating-pairs-of-cut-points.q2",
         "math.optimize-three-adjacent-groups-by-evaluating-pairs-of-cut-points.q4",
         "math.select-the-least-within-group-score-instead-of-the-largest-gap.pep-eight-lower-p194-basic",
-        "math.select-the-least-within-group-score-instead-of-the-largest-gap.pep-eight-lower-p194-transfer"
+        "math.select-the-least-within-group-score-instead-of-the-largest-gap.pep-eight-lower-p194-transfer",
+        "math.enumerate-eligible-cut-points-in-sorted-numeric-data.q2",
+        "math.select-the-least-within-group-score-instead-of-the-largest-gap.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12815,7 +12926,8 @@
         "math.match-a-histogram-and-boxplot-using-supported-distribution-features.q3",
         "math.match-a-histogram-and-boxplot-using-supported-distribution-features.q4",
         "math.frequency-and-relative-frequency-with-known-denominators.pep8l-statistics-p155-basic",
-        "math.frequency-and-relative-frequency-with-known-denominators.pep8l-statistics-p155-transfer"
+        "math.frequency-and-relative-frequency-with-known-denominators.pep8l-statistics-p155-transfer",
+        "math.draw-equal-width-histogram-from-frequency-table.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12933,7 +13045,10 @@
         "math.find-the-first-observed-lead-change-in-paired-annual-series-and-bound-the-date.pep7l-statistical-evidence-p164-basic",
         "math.find-the-first-observed-lead-change-in-paired-annual-series-and-bound-the-date.pep7l-statistical-evidence-p164-transfer",
         "math.choose-the-smallest-inclusive-usage-limit-covering-a-target-sample-share-and-check-ties.pep7l-statistical-evidence-p186-basic",
-        "math.choose-the-smallest-inclusive-usage-limit-covering-a-target-sample-share-and-check-ties.pep7l-statistical-evidence-p186-transfer"
+        "math.choose-the-smallest-inclusive-usage-limit-covering-a-target-sample-share-and-check-ties.pep7l-statistical-evidence-p186-transfer",
+        "math.compare-a-live-data-summary-with-a-fixed-snapshot-cutoff.q4",
+        "math.group-location-observations-only-with-a-comparable-time-window.q4",
+        "math.read-a-paired-scatterplot-when-lower-time-means-faster.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13103,7 +13218,12 @@
         "math.read-a-frequency-table-by-lot-when-the-random-draw-selects-one-lot.basic",
         "math.read-a-frequency-table-by-lot-when-the-random-draw-selects-one-lot.transfer",
         "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.dartmouth-probability-p135-basic",
-        "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.dartmouth-probability-p135-transfer"
+        "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.dartmouth-probability-p135-transfer",
+        "math.count-overlapping-qualifiers-once-in-an-event-union.q1",
+        "math.count-overlapping-qualifiers-once-in-an-event-union.q2",
+        "math.sampling-without-replacement.q2",
+        "math.sampling-without-replacement.q3",
+        "math.tell-exactly-one-property-apart-from-at-least-one-property.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13178,7 +13298,10 @@
         "math.use-repeated-simulation-runs-to-check-an-enumerated-probability.q3",
         "math.use-repeated-simulation-runs-to-check-an-enumerated-probability.q4",
         "math.estimate-pi-from-uniform-dots-in-an-inscribed-circle.estimate",
-        "math.estimate-pi-from-uniform-dots-in-an-inscribed-circle.sampling-frame"
+        "math.estimate-pi-from-uniform-dots-in-an-inscribed-circle.sampling-frame",
+        "math.convert-an-estimated-probability-to-a-future-count-with-an-estimate-label.q2",
+        "math.distinguish-known-failures-from-unreadable-trial-records.q2",
+        "math.test-for-consistent-randomizer-bias-by-comparing-independent-batches.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13233,7 +13356,13 @@
         "math.survey-define-population-observation-unit-and-target-window.pep-eight-lower-p194-basic",
         "math.survey-define-population-observation-unit-and-target-window.pep-eight-lower-p194-transfer",
         "math.unroll-cylinder-shortest-route-with-prescribed-winding.basic",
-        "math.unroll-cylinder-shortest-route-with-prescribed-winding.transfer"
+        "math.unroll-cylinder-shortest-route-with-prescribed-winding.transfer",
+        "math.carbon-footprint-convert-activity-with-matching-factor-units.q4",
+        "math.enumerate-cylinder-packing-layers-and-keep-the-vertical-factor-distinct.q2",
+        "math.linear-model-meeting-and-catching-up-same-clock.q2",
+        "math.minimize-closed-box-area-among-single-layer-aligned-cylinder-factor-pairs.q2",
+        "math.shortest-perpendicular-bridge-between-parallel-banks-by-translation.q2",
+        "math.solar-noon-midpoint-as-symmetric-daylight-model.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13279,7 +13408,9 @@
         "math.compare-packaging-material-mass-by-area-thickness-and-material-density.q3",
         "math.compare-packaging-material-mass-by-area-thickness-and-material-density.q4",
         "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout.pep-eight-upper-p26-basic",
-        "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout.pep-eight-upper-p26-transfer"
+        "math.recover-a-perforated-uniform-plate-centroid-by-restoring-the-cutout.pep-eight-upper-p26-transfer",
+        "math.compare-observed-associations-within-matched-conditions.q4",
+        "math.compare-packaging-material-mass-by-area-thickness-and-material-density.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13390,7 +13521,14 @@
         "math.write-an-auditable-optimization-result-with-a-defined-feasible-set-and-an-independent-check.q1",
         "math.write-an-auditable-optimization-result-with-a-defined-feasible-set-and-an-independent-check.q4",
         "math.rescale-beat-axis-to-seconds-with-a-specified-tempo.pep-eight-lower-p145-basic",
-        "math.rescale-beat-axis-to-seconds-with-a-specified-tempo.pep-eight-lower-p145-transfer"
+        "math.rescale-beat-axis-to-seconds-with-a-specified-tempo.pep-eight-lower-p145-transfer",
+        "math.compare-an-octave-as-a-frequency-ratio.q2",
+        "math.compare-reusable-packaging-by-material-per-completed-use-and-a-break-even-count.q2",
+        "math.compute-route-average-speed-with-time-weights-and-zero-speed-stops.q2",
+        "math.encode-a-single-melody-as-a-step-graph-with-rests.q4",
+        "math.match-physical-measurement-records-by-id-before-analyzing-two-variables.q2",
+        "math.match-physical-measurement-records-by-id-before-analyzing-two-variables.q4",
+        "math.place-a-rhythmic-sequence-on-an-elapsed-beat-axis.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
