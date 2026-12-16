@@ -131473,6 +131473,12 @@
       "unlocks": "geography.environment-problem-source-pathway-receptor-and-scale",
       "strength": "helpful",
       "reason": "区分来源与水体观测后，能沿河流方向检查来源、输送路径和受影响地点之间的证据。"
+    },
+    {
+      "prerequisite": "physics.yue-required-one-velocity-columns",
+      "unlocks": "math.curve-test-both-inclusions-for-the-equation-of-a-locus",
+      "strength": "helpful",
+      "reason": "用运动记录给出时间区间，再从解与图上点两个方向检查方程有没有引入多余的状态。"
     }
   ],
   "questions": [

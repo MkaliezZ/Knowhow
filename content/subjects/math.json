@@ -329364,6 +329364,18 @@
       "unlocks": "physics.output-power-vertex",
       "strength": "helpful",
       "reason": "实际工作范围可能排除功率曲线的顶点，用平方差项可以计算可达功率与理论峰值相差多少。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-base",
+      "unlocks": "physics.infer-tensions-in-a-symmetric-hanging-assembly-and-test-angle-limits",
+      "strength": "helpful",
+      "reason": "认清等腰三角形的底角位置，可以避免将两绳夹角代入单根绳的分量计算。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-parts",
+      "unlocks": "physics.choose-slope-aligned-axes-and-solve-acceleration-with-checked-friction-direction",
+      "strength": "helpful",
+      "reason": "从截面角度和边长定位倾斜坐标轴后，仍须根据实际滑动方向判断摩擦力符号。"
     }
   ],
   "questions": [

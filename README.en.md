@@ -4,6 +4,12 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R398 Cross-subject practice
+
+A motion record covers just three seconds. Why might the line representing its equation include extra points? [Eight classroom prompts](content/textbooks/cross-subject-practice-r398.md) connect Chinese, English, biology, mathematics and physics with worked explanations.
+
+The new links give 16 more topics a direct cross-subject connection. Of 25,822 registered topics in the nine core subjects, 19,979 now have direct connections. The rest have paths through related topics. [Verification](handoff/windows/R398.md)
+
 ## R397 English surveys and evidence
 
 Tom swims every Friday and says he loves chess. Which hobby did he name himself? Students distinguish observations from first-hand statements and reports by classmates.

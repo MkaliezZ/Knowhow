@@ -151,8 +151,9 @@ def check_old_shortcuts(edges, additions):
 
 
 GRAPH_BATCHES = {R384_TREE: 385, "acae1a45d282cc4aa200354b5ed49a1f25abe51b": 387,
-                 "3d810f3c77fb3c8bdfe0f32a7586fd81719811ab": 389}
-EXPECTED_CARDS = {385: 100, 387: 100, 389: 130}
+                 "3d810f3c77fb3c8bdfe0f32a7586fd81719811ab": 389,
+                 "c8fe3ad1a6296292f144819e9b8e76647a8fa462": 398}
+EXPECTED_CARDS = {385: 100, 387: 100, 389: 130, 398: 8}
 
 
 def default_base(head):
