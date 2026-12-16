@@ -1,4 +1,4 @@
-"""Verify the graph-only extension from the R369 catalog using two Git trees."""
+"""Verify the graph-only extension from the R369 catalog or R384 textbook snapshot using two Git trees."""
 import argparse
 from collections import Counter, defaultdict
 from graphlib import TopologicalSorter
@@ -88,6 +88,35 @@ def analyze(topics, edges):
                 by_subject=dict(Counter(topics[k][0] for k in missing).most_common()))
 
 
+R384_TREE = "a8e9790f70f885f58a857f7a3b744446f3acfba8"
+
+
+def check_new_endpoints(topics, edges, additions):
+    """Each new core endpoint previously needed a same-subject step."""
+    used = set()
+    successors = defaultdict(set)
+    previously_direct = set()
+    for a, b in edges:
+        successors[a].add(b)
+        sa, sb = topics[a][0], topics[b][0]
+        if sa != sb and {sa, sb} <= CORE and (a, b) not in additions:
+            previously_direct.update((a, b))
+    for a, b in additions:
+        require(topics[a][1] < topics[b][1], f"Expected increasing grade {a} -> {b}")
+        require(not {a, b} & previously_direct, f"Already direct {a} -> {b}")
+        require(not {a, b} & used, f"Repeated endpoint {a} -> {b}")
+        used.update((a, b))
+        # Start at all successors except the direct destination. The graph is a DAG.
+        stack = list(successors[a] - {b})
+        seen = set()
+        while stack:
+            item = stack.pop()
+            require(item != b, f"Alternate path {a} -> {b}")
+            if item not in seen:
+                seen.add(item)
+                stack.extend(successors[item])
+
+
 def check(base, head):
     base, head = resolve(base), resolve(head)
     names = files(base)
@@ -113,11 +142,17 @@ def check(base, head):
         sa, sb = topics[a][0], topics[b][0]
         require(sa != sb and {sa, sb} <= CORE, f"Unexpected extension {a} -> {b}")
     guides = git("ls-tree", "-r", "--name-only", head, "content/textbooks").decode()
+    current = base == R384_TREE
+    if current:
+        prior = git("ls-tree", "-r", "--name-only", base, "content/textbooks").decode()
+        for name in prior.splitlines():
+            if name.startswith("content/textbooks/cross-subject-practice-r"):
+                require(load(base, name) == load(head, name), f"Old exercise changed: {name}")
     audited = set()
     counts = {}
     for name in guides.splitlines():
         match = re.fullmatch(r"content/textbooks/cross-subject-practice-r(\d+)\.md", name)
-        if not match or int(match[1]) < 370:
+        if not match or int(match[1]) < (385 if current else 370):
             continue
         cards = load(head, name).decode().split("\n## ")[1:]
         for number, card in enumerate(cards, 1):
@@ -137,14 +172,23 @@ def check(base, head):
     before = analyze(topics, edges - additions.keys())
     after = analyze(topics, edges)
     require(after["missing"] <= before["missing"], "New core path gaps")
-    require(before["links"] == 69444 and before["topics"] == 41811, "Expected R369 baseline")
+    if current:
+        check_new_endpoints(topics, edges, additions)
+        require(counts.get("385") == 100, "Expected 100 exercises in R385")
+        require(after["direct_core"] == before["direct_core"] + 2 * len(additions),
+                "Each exercise must connect two previously indirect core topics")
+    else:
+        require(before["links"] == 69444 and before["topics"] == 41811, "Expected R369 baseline")
     return dict(base_tree=base, head_tree=head, before=before, after=after,
                 exercises=counts, added=len(additions))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--base", default=BASE)
+    parser.add_argument("--base", help="Comparison snapshot (auto-detected when omitted)")
     parser.add_argument("--head", default="HEAD")
     args = parser.parse_args()
+    if args.base is None:
+        path = "content/textbooks/cross-subject-practice-r385.md"
+        args.base = R384_TREE if git("ls-tree", "--name-only", resolve(args.head), path).strip() else BASE
     print(json.dumps(check(args.base, args.head), ensure_ascii=False, indent=2))

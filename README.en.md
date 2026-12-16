@@ -4,6 +4,14 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R385 One hundred new cross-subject exercises
+
+Feed consumption rose from 400,000 to 450,000 tonnes. Why did its sector in a pie chart get smaller? Exercise 7 asks students to calculate the two angles and explain what happened to total demand.
+
+[100 exercises and worked answers in Chinese](content/textbooks/cross-subject-practice-r385.md) give 200 topics their first direct link to another core subject. Of 25,803 topics across nine core subjects, 19,480 have direct connections and 6,323 reach another subject through a same-subject path. [Grade ranges and verification](handoff/windows/R385.md)
+
+This preview contains 41,876 topics and developmental goals, 181,417 diagnostic questions and 71,455 links, including 23,753 across subjects. The additional exercises are for teacher-led practice and are counted separately.
+
 ## R384 Reasoning from partial evidence
 
 [Find 150 pairs by textbook page](content/textbooks/five-four-r384.md) in mathematics (grade 3), English (grade 5), physics (grade 9) and geography (grade 7). Each page offers a basic question and a transfer question.

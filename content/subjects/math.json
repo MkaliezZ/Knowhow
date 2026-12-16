@@ -324554,6 +324554,156 @@
       "unlocks": "geography.compare-reserve-count-total-area-and-mean-area",
       "strength": "helpful",
       "reason": "求保护区平均面积时要把总量除以个数，并保留面积的计量单位。"
+    },
+    {
+      "prerequisite": "math.perimeter-area-separate-under-fixed-boundary",
+      "unlocks": "geography.separate-reserve-locations-and-area-coverage-on-point-maps",
+      "strength": "helpful",
+      "reason": "同周长地块可以有不同面积，所以保护区个数、边界长度和覆盖面积要分别统计。"
+    },
+    {
+      "prerequisite": "math.histogram-bin-assign-boundaries-exactly-once",
+      "unlocks": "biology.distinguish-cell-lifespan-from-the-ability-to-divide",
+      "strength": "helpful",
+      "reason": "把寿命数据放进互不重叠的区间后，还要独立读取能否分裂的记录，不能从分组直接推断。"
+    },
+    {
+      "prerequisite": "math.compare-a-ratio-before-and-after-adding-equal-positive-amounts",
+      "unlocks": "geography.trade-reorientation-growth-with-partner-concentration-and-exposure",
+      "strength": "helpful",
+      "reason": "比较分子分母同时增加相同数量后的比值，可以判断新增订单集中于一个伙伴时贸易份额如何变化。"
+    },
+    {
+      "prerequisite": "math.remove-one-high-and-one-low-score-without-dropping-all-ties",
+      "unlocks": "geography.compare-downstream-flow-variability-across-a-dam-breakpoint",
+      "strength": "helpful",
+      "reason": "去极值会改变波动范围。比较水坝前后高峰时须保留真实峰值，并区分削峰与均值变化。"
+    },
+    {
+      "prerequisite": "math.update-both-margins-on-a-two-way-table-after-one-cell-count-changes",
+      "unlocks": "biology.keep-daytime-and-nighttime-sightings-in-separate-activity-windows",
+      "strength": "helpful",
+      "reason": "交叉表中一条观察记录改分类时，行列合计要同时更新，才能据此比较活动时段。"
+    },
+    {
+      "prerequisite": "math.merge-two-grouped-bar-tables-by-the-shared-category-labels",
+      "unlocks": "geography.use-a-common-location-and-legend-when-comparing-two-monthly-isotherm-maps",
+      "strength": "helpful",
+      "reason": "把不同图上的数据按地点标签配对，才能正确比较同一地点的月均温。"
+    },
+    {
+      "prerequisite": "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group",
+      "unlocks": "biology.separate-low-local-density-small-geographic-range-and-decline-when-reading-rarity",
+      "strength": "helpful",
+      "reason": "调查密度的判断线落在一个分组内部时，只能给出上下界，不能由分组表推出精确地点数或长期趋势。"
+    },
+    {
+      "prerequisite": "math.challenge-a-uniform-arrival-model-with-a-bursty-record",
+      "unlocks": "geography.tourism-market-distance-time-cost-substitutes-and-causal-checks",
+      "strength": "helpful",
+      "reason": "客源地的旅行时间包括候车时间。比较集中到站与均匀到站的等待过程，才能看出提速是否改变可达范围。"
+    },
+    {
+      "prerequisite": "math.estimate-bag-use-from-household-averages",
+      "unlocks": "geography.reconcile-population-consumption-and-impact-intensity-in-a-total",
+      "strength": "helpful",
+      "reason": "由样本均值估算总用量后，再乘单位用量的影响系数。户数与人口数不能混用。"
+    },
+    {
+      "prerequisite": "math.select-metric-for-a-lawn-task",
+      "unlocks": "geography.audit-coastal-area-length-and-island-count-as-different-spatial-indicators",
+      "strength": "helpful",
+      "reason": "岸线记录的是长度，海域记录的是面积。先区分沿边量与铺面量，才知道哪些海洋数据能相加。"
+    },
+    {
+      "prerequisite": "math.total-disjoint-age-groups-in-a-table",
+      "unlocks": "biology.read-rounded-wildlife-counts-without-inventing-annual-growth",
+      "strength": "helpful",
+      "reason": "互不重叠的保护记录先相加再按同一精度取近似值，汇报时还要保留调查时点和对象。"
+    },
+    {
+      "prerequisite": "math.pep5a-yield-per-area",
+      "unlocks": "geography.grain-cropland-sown-area-multiple-cropping-and-yield",
+      "strength": "helpful",
+      "reason": "分清每公顷播种面积的产量和实际耕地面积，才能把复种带来的增产与单产提高分开。"
+    },
+    {
+      "prerequisite": "math.pep4b-area",
+      "unlocks": "geography.compare-total-land-and-per-resident-cropland-with-the-right-indicator",
+      "strength": "helpful",
+      "reason": "土地面积要按平方单位换算，人口要用相同单位，才能分开比较国土总量和人均耕地。"
+    },
+    {
+      "prerequisite": "math.pep4a-scale-product",
+      "unlocks": "biology.ecology-three-pyramid-units-and-biomass-turnover",
+      "strength": "helpful",
+      "reason": "总质量随个体数同比变化，前提是平均个体质量固定。比较营养级时要先核对单位和个体质量。"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-growth-check",
+      "unlocks": "biology.separate-repeating-seasonal-changes-from-community-replacement",
+      "strength": "helpful",
+      "reason": "逐位比较两次统计数值之前，先核对观测地点和季节，区分同季跨年差异和季节内变化。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-two-boxes",
+      "unlocks": "biology.ecology-competition-from-resource-limitation-and-removal-evidence",
+      "strength": "helpful",
+      "reason": "在共用刻度下分开比较中位数与四分位距，才能判断两组记录是典型水平不同，还是离散程度不同。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-software-range",
+      "unlocks": "biology.compare-standing-biomass-with-matched-period-renewal",
+      "strength": "helpful",
+      "reason": "核查电子表格的取数范围时，先分清某一时点的存量列和一段时间内的新增量列。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-sales-share",
+      "unlocks": "geography.compare-energy-mix-emissions-using-common-energy-units-and-weighted-factors",
+      "strength": "helpful",
+      "reason": "从份额还原各类数量并按各自系数加权，才能比较能源总量相同、结构不同的两套方案。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-sales-dispersion",
+      "unlocks": "biology.ecology-population-management-threshold-and-rebound",
+      "strength": "helpful",
+      "reason": "把多期记录的合计与波动分开看，可以避免用总和掩盖低于管理阈值的年份。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-f-sector-angle",
+      "unlocks": "geography.decompose-food-demand-into-staple-and-feed-when-totals-stay-similar",
+      "strength": "helpful",
+      "reason": "把一类用量除以当年总量再换成扇形角度，可以解释占比下降而实际需求增加。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-scale-reading",
+      "unlocks": "biology.bnu-seven-lower-folio-141",
+      "strength": "helpful",
+      "reason": "先用相同的精度比较两次读数，再把观察记录和解释分栏，避免报告数据未支持的结论。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-footprint-change",
+      "unlocks": "biology.compare-water-and-dry-land-leaf-cross-sections-at-the-same-magnification",
+      "strength": "helpful",
+      "reason": "相同的格网只有在图像倍率一致时才能直接比较结构面积，换了倍率就要换算每格代表的实际面积。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-leaf-sample",
+      "unlocks": "biology.compare-two-plant-genotypes-across-the-same-environments",
+      "strength": "helpful",
+      "reason": "比较两个环境的叶片时，同一类对象应在两边都有样本，避免把取样偏向当成环境差异。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-percent-shade",
+      "unlocks": "geography.carbon-chart-sample-boundary",
+      "strength": "helpful",
+      "reason": "把网格份数换算成百分数时要先确定整幅图代表的整体，读森林碳储量占比也要保留这个范围。"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-chart-scale",
+      "unlocks": "geography.separate-the-rainfall-peak-from-the-length-of-the-rainy-season-in-two-climate-diagrams",
+      "strength": "helpful",
+      "reason": "选择合适的降水刻度可以同时看清最高柱和越过指定阈值的月份，避免把峰值误看成持续时间。"
     }
   ],
   "questions": [

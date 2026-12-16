@@ -129796,6 +129796,156 @@
       "unlocks": "physics.explain-surface-tension-with-surface-energy-and-comparable-droplet-or-film-observations",
       "reason": "相同形状的液滴体积随半径的三次方改变，用开立方求合并后的半径，再比较表面积就能解释收缩趋势。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.boiling-pressure",
+      "unlocks": "chemistry.compare-alcohol-boiling-records-at-matched-pressure-and-near-relative-mass",
+      "strength": "helpful",
+      "reason": "理解气压降低会使水的沸点下降后，比较不同物质的沸点就要先统一压强，再按相对分子质量相近的条件筛选记录。"
+    },
+    {
+      "prerequisite": "physics.identify-the-source-of-water-droplets-on-a-cold-surface-using-a-closed-container-control",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-124",
+      "strength": "helpful",
+      "reason": "识别冷瓶外壁的水来自周围水汽后，可以把它计入不同的称量范围，解释局部质量增加与整体质量不变如何同时成立。"
+    },
+    {
+      "prerequisite": "physics.distinguish-direct-solid-gas-changes-from-liquid-mediated-paths-using-state-evidence",
+      "unlocks": "chemistry.beijing-nine-upper-bj-ice",
+      "strength": "helpful",
+      "reason": "按物态变化的起点、终点和中间阶段识别升华后，再对比变化前后的分子组成，能区分状态改变与分子身份改变。"
+    },
+    {
+      "prerequisite": "physics.compare-covered-and-uncovered-water-loss-using-a-fair-condensation-and-return-model",
+      "unlocks": "chemistry.beijing-nine-upper-bj-vapor",
+      "strength": "helpful",
+      "reason": "了解水蒸气遇冷凝结并回到杯中的过程，可以沿水的去向核对液量变化，检验是否有生成新物质的证据。"
+    },
+    {
+      "prerequisite": "physics.set-a-tray-balance-to-zero-before-loading-then-read-weights-and-rider-together",
+      "unlocks": "chemistry.trace-salt-and-insoluble-matter-through-dissolving-filtering-and-recovery",
+      "strength": "helpful",
+      "reason": "正确合计天平的砝码与游码并扣除空盘质量，才能把实得盐量与原有盐量核对，区分难溶杂质和未回收的盐。"
+    },
+    {
+      "prerequisite": "physics.avoid-bubble-water-uptake-and-incomplete-immersion-bias-in-an-irregular-solid-density-measurement",
+      "unlocks": "chemistry.narrow-a-stated-substance-candidate-set-with-discriminating-physical-properties",
+      "strength": "helpful",
+      "reason": "先用液位差求出不规则物体的体积，再算密度，才能用候选物的物性范围筛选样品，并判断气泡会使结果偏向哪一边。"
+    },
+    {
+      "prerequisite": "physics.calibrate-a-floating-hydrometer-and-read-the-liquid-surface",
+      "unlocks": "chemistry.beijing-nine-upper-bj-criteria",
+      "strength": "helpful",
+      "reason": "先从浮杆与液面的交界读出密度，再检查是否有独立的溶解记录，能避免把溶液密度当成某种固体在液体中的溶解限度。"
+    },
+    {
+      "prerequisite": "physics.calculate-sensible-heat-with-the-actual-temperature-change",
+      "unlocks": "chemistry.keep-bond-breaking-and-bond-making-energy-signs-separate-before-predicting-net-heat",
+      "strength": "helpful",
+      "reason": "先从水的质量和温差求出吸热量，再将它和成键放能扣除断键吸能的差值核对，能把外界升温和反应净放热联系起来。"
+    },
+    {
+      "prerequisite": "physics.trace-phase-changes-in-a-local-water-return-path",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-61",
+      "strength": "helpful",
+      "reason": "沿水循环追踪蒸发、凝结和地表径流后，可以把水的来路与最终成分区分开，理解天然淡水并不必然是纯水。"
+    },
+    {
+      "prerequisite": "physics.choose-a-light-insulating-material-using-two-independent-tests",
+      "unlocks": "chemistry.test-two-composite-material-performance-claims-with-separate-measurements",
+      "strength": "helpful",
+      "reason": "同体积比质量、同条件比温升的思路能迁移到复合材料评价中，让轻量、隔热和抗弯三项主张各有对应的数据。"
+    },
+    {
+      "prerequisite": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path",
+      "unlocks": "chemistry.battery-material",
+      "strength": "helpful",
+      "reason": "先从电流读数分辨短暂的电荷转移和持续供电，再查能量来源，能解释闭路中电池与导线为何有不同作用。"
+    },
+    {
+      "prerequisite": "physics.distinguish-material-recovery-permanent-change-and-brittle-failure-in-matched-records",
+      "unlocks": "chemistry.distinguish-post-load-recovery-from-surface-wear-in-a-rubber-record",
+      "strength": "helpful",
+      "reason": "先区分受力时的伸长和撤去外力后的恢复，再用磨耗前后质量差评价耐磨性，便能分别判断橡胶的两种性能。"
+    },
+    {
+      "prerequisite": "physics.use-matched-fill-lines-to-pair-displaced-water-mass-and-sample-mass",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-190",
+      "strength": "helpful",
+      "reason": "以相同液面求出样品排开水的质量时，需要把固体称量和浸没记录配回同一编号，才能让密度证据准确对应金属样品。"
+    },
+    {
+      "prerequisite": "physics.compare-temperature-readings-before-trusting-a-touch-description",
+      "unlocks": "chemistry.beijing9-lower-qualitative",
+      "strength": "helpful",
+      "reason": "把主观触感同温度计示数分列，能帮助判断化学观察记录中哪些是性质描述，哪些能用数值和单位比较。"
+    },
+    {
+      "prerequisite": "physics.identify-the-density-maximum-in-water-cooling-data",
+      "unlocks": "chemistry.sstp-structure-folio-51",
+      "strength": "helpful",
+      "reason": "同一份水质量不变时，体积最小处密度最大。把这个宏观关系与冰晶中较开放的分子排列对照，就能解释凝固膨胀。"
+    },
+    {
+      "prerequisite": "physics.sort-material-examples-by-composition-and-use",
+      "unlocks": "chemistry.classify-separate-product-parts-by-their-own-material-records",
+      "strength": "helpful",
+      "reason": "把一个制品的用途与用料分开记录，再结合各部件的组成逐一分类，可以避免只凭主件就给整件制品贴同一个材料标签。"
+    },
+    {
+      "prerequisite": "physics.material-mass-control",
+      "unlocks": "chemistry.pep-organic-pe-density",
+      "strength": "helpful",
+      "reason": "先把几何体积固定，再用密度换算质量，就能从聚乙烯品种数据表计算替换材料的减重幅度，避免直接拿不同大小的样品比较。"
+    },
+    {
+      "prerequisite": "physics.sk8u-solar-energy",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-162",
+      "strength": "helpful",
+      "reason": "先分清太阳能热水器直接供热和光伏板发电的不同去向，才能选用同一项可复查的购电指标来估算运行阶段的减排量。"
+    },
+    {
+      "prerequisite": "physics.sk8u-same-clock",
+      "unlocks": "chemistry.read-a-first-visible-crystal-as-a-bound-rather-than-an-exact-start-time",
+      "strength": "helpful",
+      "reason": "把同一时钟给出的时刻换算为相对起点的用时，才能将相邻的未见晶体和已见晶体两次观测转成首次可见时间的区间。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-spaces",
+      "unlocks": "chemistry.separate-molecular-size-from-intermolecular-distance-when-reading-two-model-scales",
+      "strength": "helpful",
+      "reason": "从微粒排列模型中辨认粒子与空隙，可进一步区分分子直径、中心距和表面间隔，用模型说明体积变化能否归因于分子自身。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-electrons",
+      "unlocks": "chemistry.chloride-count",
+      "strength": "helpful",
+      "reason": "由摩擦带电模型中得到电子的一方带负电，迁移到单个原子的电荷核算，可以用质子数和电子数验证氯离子的电性。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-nucleon",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-93",
+      "strength": "helpful",
+      "reason": "学会分辨核内两类粒子并分别计数后，就能按质子数而非核内粒子总数将不同原子归到同一元素。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-energy",
+      "unlocks": "chemistry.beijing-nine-upper-bj-station",
+      "strength": "helpful",
+      "reason": "先辨认高处流水做功和发电机输出电能的过程，再给物质与能量分别画箭头，可避免把能量转化误读为水被消耗。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-water",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-33",
+      "strength": "helpful",
+      "reason": "确认冰与液态水具有相同的物质身份，可以把物态变化作为参照，按是否生成新物质从多项变化中找出异类。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-freezing",
+      "unlocks": "chemistry.adjust-a-reported-enthalpy-for-a-different-final-phase",
+      "strength": "helpful",
+      "reason": "根据凝固放热判断物态修正项的符号，再按产物中水的物质的量换算，能得到相同反应生成冰时的焓变。"
     }
   ],
   "questions": [
