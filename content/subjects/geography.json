@@ -38925,6 +38925,21 @@
             "geography.trace-equatorial-pacific-walker-circulation-at-two-levels.basic",
             "geography.trace-equatorial-pacific-walker-circulation-at-two-levels.transfer"
           ]
+        },
+        {
+          "name": "人教版（普通高中）",
+          "band": "高中",
+          "grade": 11,
+          "volume": "选择性必修1 自然地理基础",
+          "unit": "第三节 海—气相互作用",
+          "chapter": "第四章 水的运动 · 图4.18 · 分近地面与高空追踪赤道太平洋沃克环流",
+          "location": "印刷第 75 页（国家平台第 80 图）。图4.18要求补画箭头形成环流圈。第74页说明正常年份西部气流上升、中东部下沉。原创剖面题分别补近海面和高空的流向，第二题调换东西方位在纸面上的位置。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/373d48bd-c1b4-4edd-b148-628713692ba3.t/zh-CN/1787023155422/transcode/image/80.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=373d48bd-c1b4-4edd-b148-628713692ba3&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "geography.trace-equatorial-pacific-walker-circulation-at-two-levels.pep-p75-basic",
+            "geography.trace-equatorial-pacific-walker-circulation-at-two-levels.pep-p75-transfer"
+          ]
         }
       ]
     },
@@ -112805,6 +112820,12 @@
       "unlocks": "geography.compare-matched-satellite-image-footprints-before-judging-local-change",
       "strength": "helpful",
       "reason": "像写连续观察日记一样先核对日期与观察范围，再对齐同一河段的固定地物，只记录两幅影像都能比对的变化。"
+    },
+    {
+      "prerequisite": "geography.thermal-circulation-same-height-pressure-and-sea-breeze",
+      "unlocks": "geography.trace-equatorial-pacific-walker-circulation-at-two-levels",
+      "strength": "helpful",
+      "reason": "把热力环流剖面的两端换成赤道太平洋的西部暖水区与东部冷水区，先定升降，再分别连接近海面与高空的气流。"
     }
   ],
   "questions": [
@@ -241552,6 +241573,328 @@
       "correct": 1,
       "hint": "把岸质和水下坡度拆成两个待核实的判断。",
       "feedback": "海底地形图能帮助判断坡度。核对海岸材料还要查有相应分类图例的同一岸段资料。"
+    },
+    {
+      "id": "geography.trace-equatorial-pacific-walker-circulation-at-two-levels.pep-p75-basic",
+      "topic": "geography.trace-equatorial-pacific-walker-circulation-at-two-levels",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "正常年份赤道太平洋剖面如图。沿箭头走完一圈，近海面乙处的空气从哪里流向哪里？",
+      "options": [
+        "西部流向东部",
+        "东部流向西部",
+        "从两侧同时流向中间"
+      ],
+      "correct": 1,
+      "hint": "从东部下沉箭头的末端出发，找西部上升箭头的起点。",
+      "feedback": "东侧下沉后，空气在近海面向西流，到达较暖的西部后上升。高空回流才向东。",
+      "figure": {
+        "width": 400,
+        "height": 190,
+        "caption": "左西右东，西侧上升、东侧下沉，高空气流向右，乙在近海面。",
+        "marks": [
+          {
+            "type": "label",
+            "at": [
+              24,
+              26
+            ],
+            "text": "西部"
+          },
+          {
+            "type": "label",
+            "at": [
+              336,
+              26
+            ],
+            "text": "东部"
+          },
+          {
+            "type": "label",
+            "at": [
+              180,
+              26
+            ],
+            "text": "高空"
+          },
+          {
+            "type": "label",
+            "at": [
+              169,
+              170
+            ],
+            "text": "近海面"
+          },
+          {
+            "type": "line",
+            "from": [
+              66,
+              46
+            ],
+            "to": [
+              334,
+              46
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              334,
+              46
+            ],
+            "to": [
+              323,
+              52
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              334,
+              46
+            ],
+            "to": [
+              323,
+              40
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              346,
+              57
+            ],
+            "to": [
+              346,
+              136
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              346,
+              136
+            ],
+            "to": [
+              340,
+              125
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              346,
+              136
+            ],
+            "to": [
+              352,
+              125
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              54,
+              136
+            ],
+            "to": [
+              54,
+              57
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              54,
+              57
+            ],
+            "to": [
+              60,
+              68
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              54,
+              57
+            ],
+            "to": [
+              48,
+              68
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              193,
+              143
+            ],
+            "text": "乙"
+          }
+        ]
+      }
+    },
+    {
+      "id": "geography.trace-equatorial-pacific-walker-circulation-at-two-levels.pep-p75-transfer",
+      "topic": "geography.trace-equatorial-pacific-walker-circulation-at-two-levels",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "同学把赤道太平洋剖面改成左东右西。正常年份要让图中三段箭头首尾相接，高空甲处应怎样画？",
+      "options": [
+        "向右，表示向西流",
+        "向左，表示向西流",
+        "向左，表示向东流"
+      ],
+      "correct": 2,
+      "hint": "先找上升支的顶端，再读图上左右两端标注的方位。",
+      "feedback": "上升支在图右侧的西部，高空应从右向左接到东部下沉支。图面左右调换，实际方向仍是由西向东。",
+      "figure": {
+        "width": 400,
+        "height": 190,
+        "caption": "左东右西，左侧下沉、右侧上升，近海面向右，甲在高空。",
+        "marks": [
+          {
+            "type": "label",
+            "at": [
+              24,
+              26
+            ],
+            "text": "东部"
+          },
+          {
+            "type": "label",
+            "at": [
+              336,
+              26
+            ],
+            "text": "西部"
+          },
+          {
+            "type": "label",
+            "at": [
+              180,
+              26
+            ],
+            "text": "高空"
+          },
+          {
+            "type": "label",
+            "at": [
+              169,
+              170
+            ],
+            "text": "近海面"
+          },
+          {
+            "type": "line",
+            "from": [
+              54,
+              57
+            ],
+            "to": [
+              54,
+              136
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              54,
+              136
+            ],
+            "to": [
+              48,
+              125
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              54,
+              136
+            ],
+            "to": [
+              60,
+              125
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              346,
+              136
+            ],
+            "to": [
+              346,
+              57
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              346,
+              57
+            ],
+            "to": [
+              352,
+              68
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              346,
+              57
+            ],
+            "to": [
+              340,
+              68
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              66,
+              146
+            ],
+            "to": [
+              334,
+              146
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              334,
+              146
+            ],
+            "to": [
+              323,
+              152
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              334,
+              146
+            ],
+            "to": [
+              323,
+              140
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              193,
+              50
+            ],
+            "text": "甲"
+          }
+        ]
+      }
     }
   ]
 }
