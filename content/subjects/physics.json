@@ -132955,6 +132955,90 @@
       "unlocks": "physics.compute-oil-film-molecular-scale-from-solute-fraction-drop-volume-and-film-area",
       "strength": "helpful",
       "reason": "把长度统一到米后再比较数量级。估计薄膜厚度时把体积和面积分别换成对应的立方米、平方米，检查相除后的长度尺度。"
+    },
+    {
+      "prerequisite": "math.signed-subtraction-add-opposite-of-subtrahend",
+      "unlocks": "physics.evaluate-energy-conservation-data-through-signed-residuals-and-controlled-losses",
+      "reason": "以势能减少量减动能增加量，保留差值的符号和单位，再与实验波动比较。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.percent-original-price",
+      "unlocks": "physics.match-radiation-shield-transmission-to-the-required-spectral-band",
+      "reason": "把各波段入射能量分别视为百分之百，避免用可见光的透过率推断紫外防护效果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.subtraction-complement",
+      "unlocks": "physics.separate-displaced-air-mass-from-envelope-and-contents-in-a-lift-budget",
+      "reason": "悬浮时排开空气的质量对应总质量上限，减去模型自重所对应的质量才是可载质量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.vector-construct-vector-projection-from-component",
+      "unlocks": "physics.use-the-sign-of-an-existing-tangential-component-to-predict-a-local-speed-change",
+      "reason": "把加速度投影到速度方向，所得标量的正负决定这一刻速率增减，径向大小不能替代它。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.signed-addition-net",
+      "unlocks": "physics.distinguish-cancelled-net-work-from-zero-work-by-every-component",
+      "reason": "正功和负功相加可抵消，保留两个加数就能区分净功为零与每个力都不做功。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.uniform-speed-distance-time-roles",
+      "unlocks": "physics.compare-shutter-durations-with-aperture-fixed-to-interpret-motion-blur",
+      "reason": "画面中的像匀速移动时，用像速乘曝光时间估计拖影长度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.vector-components-addition",
+      "unlocks": "physics.static-oblique-pull-impulse",
+      "reason": "同一时间内各力的冲量按分量相加，合冲量为零仍允许单个冲量非零。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.signed-subtraction-add-opposite-of-subtrahend",
+      "unlocks": "physics.contact-force-landing-weight",
+      "reason": "取向上为正，从合力中减去带负号的重力分量，得到平均支持力。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.direct-proportion-invariant-quotient",
+      "unlocks": "physics.yue-required-one-load-friction",
+      "reason": "逐行比较滑动摩擦力与压力的比值，检验同一接触条件下的数据是否支持正比例模型。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.vector-construct-vector-projection-from-component",
+      "unlocks": "physics.yue-required-one-brush-balance",
+      "reason": "将斜推力投影到接触面法线方向，计算压力时只计入垂直分量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.uniform-speed-distance-time-roles",
+      "unlocks": "physics.yue-required-one-coasting-distance",
+      "reason": "合力为零时速度不变，按各自初速的大小乘相同时间比较路程。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.signed-subtraction-add-opposite-of-subtrahend",
+      "unlocks": "physics.yue-required-one-balanced-balloon",
+      "reason": "先约定向上为正，以浮力大小减去重力大小，用差的符号判定合力方向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.subtraction-complement",
+      "unlocks": "physics.yue-required-two-cosmic-time-origin",
+      "reason": "从时间轴上的今天减去恒星年龄，反推形成时刻相对共同起点的位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+      "unlocks": "physics.yue-it-systems-computing-efficiency",
+      "reason": "将每台设备的总耗电量除以各自完成的同类任务数，再比较单位任务耗电量。",
+      "strength": "helpful"
     }
   ],
   "questions": [
