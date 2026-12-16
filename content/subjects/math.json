@@ -578666,7 +578666,7 @@
     {
       "id": "math.seq-give-a-second-general-rule-with-the-same-finite-prefix-to-test-a-conjecture.q2",
       "topic": "math.seq-give-a-second-general-rule-with-the-same-finite-prefix-to-test-a-conjecture",
-      "prompt": "在2n上加(n−1)(n−2)(n−3)。新式在第4项得到多少？",
+      "prompt": "数列的通项为 aₙ=2n+(n−1)(n−2)(n−3)，n 从 1 开始。它的前三项与 2n 相同，第 4 项是多少？",
       "hint": "前三个序号使新增乘积为0，n=4时三个因子都非零。",
       "feedback": "2×4+(3×2×1)=8+6=14，成功构造相同前三项但不同第四项。",
       "transfer": false,
@@ -578730,7 +578730,7 @@
     {
       "id": "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth.q2",
       "topic": "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth",
-      "prompt": "某列每个相邻差都非负，有一个相邻差为0。可以得出什么？",
+      "prompt": "某数列对每个正整数 n 都有 aₙ₊₁−aₙ≥0，且至少一次取等号。下列哪个结论一定成立？",
       "hint": "严格递增要求任何相邻项都严格大于前项。",
       "feedback": "非负说明不降，有一次相等足以否定严格递增。",
       "transfer": false,
@@ -578762,7 +578762,7 @@
     {
       "id": "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth.q4",
       "topic": "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth",
-      "prompt": "某通项在连接后的曲线上连续有一小段先降后升，可是采样数列各相邻差都大于0。这两种结论冲突吗？",
+      "prompt": "函数 f 在某两个相邻正整数之间先降后升，但数列 aₙ=f(n) 满足所有 aₙ₊₁−aₙ>0。这两种情况是否矛盾？",
       "hint": "函数对连续位置的变化不决定离散采样间每一步细节。",
       "feedback": "序号点列严格上升与某种连续扩展在两点间短暂下降可同时成立。",
       "transfer": true,
@@ -578790,7 +578790,7 @@
     {
       "id": "math.seq-recover-a-term-from-two-neighboring-partial-sums-and-treat-the-first-term-separately.q2",
       "topic": "math.seq-recover-a-term-from-two-neighboring-partial-sums-and-treat-the-first-term-separately",
-      "prompt": "给出Sₙ=n²+3，公式仅适用于n≥1。首项应该取多少？",
+      "prompt": "设 Sₙ 为数列的前 n 项和，已知 Sₙ=n²+3 仅对正整数 n 成立。数列首项是多少？",
       "hint": "首项就是S₁，不应将给定表达式套到n=0。",
       "feedback": "由S₁=4得a₁=4。空前缀实际为0，而这个正整数公式在0值处不能直接使用。",
       "transfer": false,
@@ -578822,7 +578822,7 @@
     {
       "id": "math.seq-recover-a-term-from-two-neighboring-partial-sums-and-treat-the-first-term-separately.q4",
       "topic": "math.seq-recover-a-term-from-two-neighboring-partial-sums-and-treat-the-first-term-separately",
-      "prompt": "下列哪条信息足以求从第m项到第n项的和，其中1≤m≤n？",
+      "prompt": "设 S₀=0，Sₙ 为任意数列的前 n 项和。对于所有满足 1≤m≤n 的整数 m、n，哪一组信息总能确定从第 m 项到第 n 项的和？",
       "hint": "要从前n项剔除的是第m项之前的各项。",
       "feedback": "Sₙ−Sₘ₋₁保留包括第m项和第n项在内的这一段。",
       "transfer": true,
@@ -578854,7 +578854,7 @@
     {
       "id": "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels.q2",
       "topic": "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels",
-      "prompt": "写a₉−a₄为连续差的和时，最后一项应是哪一段？",
+      "prompt": "将 a₉−a₄ 按下标递增顺序写为相邻项之差的和，第一项为 a₅−a₄。最后一项是什么？",
       "hint": "终点a₉必须在最后一个差里以正号出现。",
       "feedback": "由a₅−a₄逐项加到a₉−a₈，剩a₉−a₄。没有走到a₁₀。",
       "transfer": false,
@@ -578886,7 +578886,7 @@
     {
       "id": "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels.q4",
       "topic": "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels",
-      "prompt": "递推规定aₖ₊₁−aₖ=2k。要由a₁计算aₙ，增量相加应包括哪些k？",
+      "prompt": "数列满足 aₖ₊₁−aₖ=2k（k≥1）。当 n≥2 时，由 a₁ 累加各步增量得到 aₙ，求和下标 k 应取哪些值？",
       "hint": "第n项发生在最后一次从n−1跨到n之后。",
       "feedback": "归纳展开的最后加项是2(n−1)，再加2n会错误地计算第n+1项。",
       "transfer": true,
@@ -578918,7 +578918,7 @@
     {
       "id": "math.seq-recover-a-periodic-sequence-term-from-a-remainder-with-the-zero-case-aligned-to-index-one.q2",
       "topic": "math.seq-recover-a-periodic-sequence-term-from-a-remainder-with-the-zero-case-aligned-to-index-one",
-      "prompt": "某数据按(−2,3,5)循环，第14项值是多少？",
+      "prompt": "数列从第 1 项起按 −2、3、5 的顺序不断重复。第 14 项是多少？",
       "hint": "14除以3余2。",
       "feedback": "取该周期的第2项，得到3。",
       "transfer": false,
@@ -579710,9 +579710,9 @@
     {
       "id": "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size.q4",
       "topic": "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size",
-      "prompt": "某等差列相邻四项块的和相差32。原列公差是多少？",
-      "hint": "块间差是4²次原公差。",
-      "feedback": "d=32/16=2。若只除4，会忽略每组中共有4对项。",
+      "prompt": "从等差数列的首项起，每 4 项分成一个不重叠的块。后一完整块的和比前一完整块的和多 32。原数列的公差是多少？",
+      "hint": "比较第 5 项和第 1 项，再看这样的对应项共有几对。",
+      "feedback": "后一块的每一项都比前一块对应的项多 4d。共有 4 对，因此 16d=32，得到 d=2。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -580410,9 +580410,9 @@
     {
       "id": "math.seq-factor-the-sums-of-consecutive-equal-length-geometric-blocks-and-detect-zero-blocks.q4",
       "topic": "math.seq-factor-the-sums-of-consecutive-equal-length-geometric-blocks-and-detect-zero-blocks",
-      "prompt": "等比原列的长为10，每3项分一个完整块还剩一项。能否按公比q³将第三个完整块的和直接乘到这一个余项？",
+      "prompt": "将 10 项正等比数列从首项起每 3 项分为一块，最后只剩第 10 项。设公比为 q，能否把第 7 至 9 项之和乘 q³ 当作第 10 项？",
       "hint": "对照对应位置成对的推导需要每一块有相同项数。",
-      "feedback": "尾部不满三项，应用实际余项的值，不能直接拿下一完整块的理论和。",
+      "feedback": "第 7 项乘 q³ 已经等于第 10 项。第 8、9 项乘 q³ 都为正，计入后结果会偏大。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -580566,9 +580566,9 @@
     {
       "id": "math.seq-rewrite-reciprocal-products-as-neighboring-differences-to-telescope-a-finite-sum.q2",
       "topic": "math.seq-rewrite-reciprocal-products-as-neighboring-differences-to-telescope-a-finite-sum",
-      "prompt": "若分母为k(k+2)，正确的等价拆分是？",
+      "prompt": "求数列 aₖ=1/[k(k+2)]（k 为正整数）的前 n 项和时，哪一种拆分与 aₖ 恒等？",
       "hint": "通分后1/k−1/(k+2)的分子是2。",
-      "feedback": "需要乘1/2恢复原分式的分子1。",
+      "feedback": "通分得 1/k−1/(k+2)=2/[k(k+2)]，乘 1/2 后才是原项。求和时下标相隔 2 的对应项可以抵消。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -580598,9 +580598,9 @@
     {
       "id": "math.seq-rewrite-reciprocal-products-as-neighboring-differences-to-telescope-a-finite-sum.q4",
       "topic": "math.seq-rewrite-reciprocal-products-as-neighboring-differences-to-telescope-a-finite-sum",
-      "prompt": "在连续裂项中最后一个分式是1/[n(n+1)]。最终负端的分母是什么？",
+      "prompt": "将 1/[k(k+1)] 写成 1/k−1/(k+1)，再从 k=1 累加到 k=n（n≥2）。抵消后，最后保留的负分数的分母是多少？",
       "hint": "把最后一项拆成1/n−1/(n+1)。",
-      "feedback": "内部的1/n由上一项抵消；未被抵消的最后负端为−1/(n+1)。",
+      "feedback": "每项为 1/k−1/(k+1)。中间各项抵消后，前 n 项和为 1−1/(n+1)，负分数的分母是 n+1。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -580630,7 +580630,7 @@
     {
       "id": "math.seq-use-a-shifted-subtraction-to-sum-products-of-an-arithmetic-index-and-geometric-weights.q2",
       "topic": "math.seq-use-a-shifted-subtraction-to-sum-products-of-an-arithmetic-index-and-geometric-weights",
-      "prompt": "仍取T=1+2q+3q²+4q³。T−qT在q²项上的系数为何是1？",
+      "prompt": "设 T=1+2q+3q²+4q³。将 T 与 qT 按同次幂对齐后，为什么 T−qT 中 q² 的系数为 1？",
       "hint": "按同次幂对齐，而非按每行的显示位置。",
       "feedback": "原式的3q²应减去由2q乘q得来的2q²，剩1q²。",
       "transfer": false,
@@ -580694,9 +580694,9 @@
     {
       "id": "math.seq-derive-the-ratio-update-for-a-positive-fibonacci-type-sequence-and-distinguish-a-candidate-limit-from-a-proof.q2",
       "topic": "math.seq-derive-the-ratio-update-for-a-positive-fibonacci-type-sequence-and-distinguish-a-candidate-limit-from-a-proof",
-      "prompt": "某一步的相邻项比rₙ=5/3。下一步rₙ₊₁是多少？",
-      "hint": "求上一比值的倒数，再加1。",
-      "feedback": "1+3/5=8/5，变化规律不是固定倍增。",
+      "prompt": "正数列满足 aₙ₊₂=aₙ₊₁+aₙ，定义 rₙ=aₙ₊₁/aₙ。若 rₙ=5/3，求 rₙ₊₁。",
+      "hint": "先用 aₙ₊₁ 除递推式两边。",
+      "feedback": "两边除以正数 aₙ₊₁，得 rₙ₊₁=1+1/rₙ。代入 5/3 得 1+3/5=8/5。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -580758,7 +580758,7 @@
     {
       "id": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q2",
       "topic": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts",
-      "prompt": "另一个堆垛中第4层有四行，行量依次为1、2、3、4。这一层有多少件？",
+      "prompt": "一个堆垛的第 4 层有四行，依次摆放 1、2、3、4 件物品。仅第 4 层共有多少件物品？",
       "hint": "题设这一层每行不同，不能当4×4的方阵。",
       "feedback": "第4层是1+2+3+4=10。它不包括更小的其他层。",
       "transfer": false,
@@ -582208,7 +582208,7 @@
     {
       "id": "math.seq-find-the-minimum-or-maximum-of-arithmetic-partial-sums-by-checking-the-sign-change-of-the-terms.q5",
       "topic": "math.seq-find-the-minimum-or-maximum-of-arithmetic-partial-sums-by-checking-the-sign-change-of-the-terms",
-      "prompt": "图画出单期增量aₙ而非累计和。允许n从0到5，最大累计和在哪一期达到？",
+      "prompt": "图中给出等差数列的前五项，表示各期增量。设 S₀=0，Sₙ 为前 n 项之和。在 0≤n≤5 的整数中，累计值 Sₙ 在哪一期结束时最大？",
       "hint": "加入正项时累计和升，加入负项时累计和降。",
       "feedback": "a₁到a₃为正，a₄、a₅为负，因此S₃=5+3+1=9达最大。",
       "transfer": true,
@@ -588262,7 +588262,7 @@
     {
       "id": "math.count-count-multi-stage-routes-by-aggregating-partial-counts-at-shared-intermediate-states.q4",
       "topic": "math.count-count-multi-stage-routes-by-aggregating-partial-counts-at-shared-intermediate-states",
-      "prompt": "分层网络的起点S还没走边就计1条空前缀。这样做的意义是什么？",
+      "prompt": "在逐层向前的有向网络中，从起点 S 出发。计算路线条数时，为什么尚未走过任何边就给 S 记 1 条长度为零的路线？",
       "hint": "每次延伸要从一个已到达当前节点的前缀开始。",
       "feedback": "空前缀表示已经在起点。按边延伸时给每条初始路线贡献一次。",
       "transfer": true,
@@ -589502,7 +589502,7 @@
     {
       "id": "math.count-prove-combination-symmetry-by-taking-the-unselected-elements-as-the-complement.q4",
       "topic": "math.count-prove-combination-symmetry-by-taking-the-unselected-elements-as-the-complement",
-      "prompt": "当n=12、r=0时，对称的另一边是哪一种组合？",
+      "prompt": "用补集说明 C(n,r)=C(n,n−r)。当 n=12、r=0 时，从 12 个元素中一个也不选，对应右边哪一种选法？",
       "hint": "若选中集合为空，留在未选集合的有哪些？",
       "feedback": "原来的12个都未被选择，对应右边的唯一全体组。",
       "transfer": true,
@@ -589930,9 +589930,9 @@
     {
       "id": "math.count-extract-a-coefficient-from-a-product-by-finding-all-exponent-pairs-that-hit-the-target.q4",
       "topic": "math.count-extract-a-coefficient-from-a-product-by-finding-all-exponent-pairs-that-hit-the-target",
-      "prompt": "从(1+x)⁸中只保留到一次项，再乘上(1+x)⁵。这能保证原乘积到哪一阶的系数算对？",
+      "prompt": "将 (1+x)⁸ 截去二次及更高次项，再与完整的 (1+x)⁵ 相乘。从常数项起，新乘积与原乘积的系数连续相同到哪一项？",
       "hint": "被丢弃的项至少二次，后因子没有负幂。",
-      "feedback": "最高受保证的次数为1。丢掉的项与后因子乘积无法产生零次或一次项。",
+      "feedback": "被删项的最低次数是 2，乘以第二因子的常数项 1 后，二次项就少了 28。常数项和一次项不受影响。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -590350,7 +590350,7 @@
     {
       "id": "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity.q4",
       "topic": "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity",
-      "prompt": "从(1+x)ᵐ(1+x)ⁿ提取xᵏ系数，也能得到同一求和式。原因是什么？",
+      "prompt": "从 m 个红球、n 个蓝球中共选 k 个球，每个球都有不同编号。按红球数 r 分类求和。为什么提取 (1+x)ᵐ(1+x)ⁿ 的 xᵏ 系数也能得到这一计数？",
       "hint": "两个指数必须加成目标次数k。",
       "feedback": "次数i与j的配对正对应从两组分别取i、j个。相乘并分类求和后等于C(m+n,k)。",
       "transfer": true,
@@ -590442,7 +590442,7 @@
     {
       "id": "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof.q2",
       "topic": "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof",
-      "prompt": "为什么“原行加右移的原行”会让下一行的总和翻倍？",
+      "prompt": "把杨辉三角某一行的右端补一个 0，再把同一行的左端补一个 0。两行对应位置相加，为什么所得下一行的总和是原行总和的两倍？",
       "hint": "逐项结果相加也可以交换为先对两份数组各自求和。",
       "feedback": "每个上一行元素在两份数组中各出现一次，故总和是上一行的两倍。",
       "transfer": false,
@@ -590474,7 +590474,7 @@
     {
       "id": "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof.q4",
       "topic": "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof",
-      "prompt": "想用“右移相加”证明下一行生成仍含两个1。上一行需要什么条件？",
+      "prompt": "用杨辉三角的右移相加法生成下一行。若要保证新行两端仍各是 1，应怎样利用上一行的边界值和补零规则？",
       "hint": "左端只有原行贡献，右端只有移位后的那一份贡献。",
       "feedback": "补在相邻位置的0保护两端的1，中间仍按相邻求和。",
       "transfer": true,
@@ -591692,7 +591692,7 @@
     {
       "id": "math.count-derive-pascals-recurrence-by-splitting-subsets-on-the-membership-of-one-fixed-element.q5",
       "topic": "math.count-derive-pascals-recurrence-by-splitting-subsets-on-the-membership-of-one-fixed-element",
-      "prompt": "图中四项是n=3的一行，下面是n=4的一行。哪两个上方数相加给下行索引r=2的空格？",
+      "prompt": "图中杨辉三角的每行从 r=0 开始编号。用 n=3 这一行的哪两个相邻数相加，可以填出 n=4 这一行 r=2 的空格？",
       "hint": "r=2处向上看索引r−1与r。",
       "feedback": "上面第3行索引1和2分别是3、3，合为第4行索引2的6。",
       "transfer": true,

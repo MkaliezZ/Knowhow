@@ -18962,12 +18962,19 @@
     },
     {
       "section": "选择性必修 · 主题一 函数 · 1 数列（1）数列概念（第 37 页）",
-      "outcome": "在表格、图和通项式之间换写同一个数列时保留序号范围。",
+      "outcome": "在表格、图和通项式之间换写同一个数列时保留序号范围。核对递推初值、周期和相邻差，利用前缀和与通项的关系计算区间和、还原单项或消去中间项。",
       "topics": [
         "math.seq-distinguish-ordered-indexed-sequence-terms-from-an-unordered-value-set",
         "math.seq-give-a-second-general-rule-with-the-same-finite-prefix-to-test-a-conjecture",
         "math.seq-reindex-a-finite-tail-or-regularly-spaced-subsequence-and-track-its-old-index-range",
-        "math.seq-translate-an-indexed-record-between-a-table-a-graph-and-a-formula-without-extending-its-domain"
+        "math.seq-translate-an-indexed-record-between-a-table-a-graph-and-a-formula-without-extending-its-domain",
+        "math.seq-derive-the-ratio-update-for-a-positive-fibonacci-type-sequence-and-distinguish-a-candidate-limit-from-a-proof",
+        "math.seq-identify-which-initial-terms-a-recursive-sequence-needs-before-computing-forward",
+        "math.seq-recover-a-periodic-sequence-term-from-a-remainder-with-the-zero-case-aligned-to-index-one",
+        "math.seq-recover-a-term-from-two-neighboring-partial-sums-and-treat-the-first-term-separately",
+        "math.seq-rewrite-reciprocal-products-as-neighboring-differences-to-telescope-a-finite-sum",
+        "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels",
+        "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth"
       ],
       "questions": [
         "math.seq-translate-an-indexed-record-between-a-table-a-graph-and-a-formula-without-extending-its-domain.q1",
@@ -18985,7 +18992,23 @@
         "math.seq-reindex-a-finite-tail-or-regularly-spaced-subsequence-and-track-its-old-index-range.q5",
         "math.seq-give-a-second-general-rule-with-the-same-finite-prefix-to-test-a-conjecture.q1",
         "math.seq-give-a-second-general-rule-with-the-same-finite-prefix-to-test-a-conjecture.q3",
-        "math.seq-give-a-second-general-rule-with-the-same-finite-prefix-to-test-a-conjecture.q4"
+        "math.seq-give-a-second-general-rule-with-the-same-finite-prefix-to-test-a-conjecture.q4",
+        "math.seq-derive-the-ratio-update-for-a-positive-fibonacci-type-sequence-and-distinguish-a-candidate-limit-from-a-proof.q2",
+        "math.seq-give-a-second-general-rule-with-the-same-finite-prefix-to-test-a-conjecture.q2",
+        "math.seq-identify-which-initial-terms-a-recursive-sequence-needs-before-computing-forward.q2",
+        "math.seq-identify-which-initial-terms-a-recursive-sequence-needs-before-computing-forward.q4",
+        "math.seq-identify-which-initial-terms-a-recursive-sequence-needs-before-computing-forward.q5",
+        "math.seq-recover-a-periodic-sequence-term-from-a-remainder-with-the-zero-case-aligned-to-index-one.q2",
+        "math.seq-recover-a-periodic-sequence-term-from-a-remainder-with-the-zero-case-aligned-to-index-one.q4",
+        "math.seq-recover-a-term-from-two-neighboring-partial-sums-and-treat-the-first-term-separately.q2",
+        "math.seq-recover-a-term-from-two-neighboring-partial-sums-and-treat-the-first-term-separately.q4",
+        "math.seq-recover-a-term-from-two-neighboring-partial-sums-and-treat-the-first-term-separately.q5",
+        "math.seq-rewrite-reciprocal-products-as-neighboring-differences-to-telescope-a-finite-sum.q2",
+        "math.seq-rewrite-reciprocal-products-as-neighboring-differences-to-telescope-a-finite-sum.q4",
+        "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels.q2",
+        "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels.q4",
+        "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth.q2",
+        "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth.q4"
       ]
     },
     {
@@ -19027,13 +19050,14 @@
     },
     {
       "section": "选择性必修 · 主题一 函数 · 1 数列（2）等差数列②（第 37 页）",
-      "outcome": "将等差数列顺排、倒排相加推出前缀和，兼顾奇数项。",
+      "outcome": "将等差数列顺排、倒排相加推出前缀和，兼顾奇数项。通过比较相邻块的和及单项符号，判断分块增量和累计量的极值。",
       "topics": [
         "math.seq-derive-the-arithmetic-finite-sum-by-pairing-forward-and-backward-orders-including-odd-lengths",
         "math.seq-find-the-minimum-or-maximum-of-arithmetic-partial-sums-by-checking-the-sign-change-of-the-terms",
         "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size",
         "math.seq-recognize-arithmetic-progression-partial-sums-as-pure-linear-quadratic-forms-with-a-zero-boundary",
-        "math.seq-sum-an-inclusive-block-of-arithmetic-terms-with-its-actual-first-last-and-count"
+        "math.seq-sum-an-inclusive-block-of-arithmetic-terms-with-its-actual-first-last-and-count",
+        "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts"
       ],
       "questions": [
         "math.seq-derive-the-arithmetic-finite-sum-by-pairing-forward-and-backward-orders-including-odd-lengths.q1",
@@ -19053,7 +19077,11 @@
         "math.seq-find-the-minimum-or-maximum-of-arithmetic-partial-sums-by-checking-the-sign-change-of-the-terms.q3",
         "math.seq-find-the-minimum-or-maximum-of-arithmetic-partial-sums-by-checking-the-sign-change-of-the-terms.q4",
         "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size.q1",
-        "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size.q2"
+        "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size.q2",
+        "math.seq-find-the-minimum-or-maximum-of-arithmetic-partial-sums-by-checking-the-sign-change-of-the-terms.q5",
+        "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size.q4",
+        "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size.q5",
+        "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q2"
       ]
     },
     {
@@ -19087,14 +19115,15 @@
     },
     {
       "section": "选择性必修 · 主题一 函数 · 1 数列（3）等比数列①（第 37 页）",
-      "outcome": "用固定项比建立等比模型。",
+      "outcome": "用固定项比建立等比模型。利用正数列的对数差核验公比，并检查零值是否符合模型。",
       "topics": [
         "math.geometric-sequence-ratio",
         "math.seq-derive-the-common-ratio-of-a-regularly-sampled-geometric-subsequence-and-explain-why-parity-matters",
         "math.seq-infer-a-geometric-ratio-from-separated-terms-and-classify-even-and-odd-power-ambiguity",
         "math.seq-insert-real-geometric-means-and-check-the-sign-and-nonzero-conditions",
         "math.seq-separate-a-valid-geometric-progression-from-a-zero-absorbing-multiplicative-recurrence",
-        "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations"
+        "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations",
+        "math.seq-connect-positive-geometric-sequence-values-to-a-straight-log-plot-and-check-logging-prerequisites"
       ],
       "questions": [
         "math.geometric-sequence-ratio.q1",
@@ -19118,19 +19147,23 @@
         "math.seq-derive-the-common-ratio-of-a-regularly-sampled-geometric-subsequence-and-explain-why-parity-matters.q4",
         "math.geometric-sequence-ratio.pep-a-review-4-4b-transfer",
         "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations.q2",
-        "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations.q4"
+        "math.seq-use-a-fixed-level-to-transform-an-affine-recurrence-into-a-geometric-sequence-of-deviations.q4",
+        "math.seq-connect-positive-geometric-sequence-values-to-a-straight-log-plot-and-check-logging-prerequisites.q2",
+        "math.seq-connect-positive-geometric-sequence-values-to-a-straight-log-plot-and-check-logging-prerequisites.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题一 函数 · 1 数列（3）等比数列②（第 37 页）",
-      "outcome": "将公比倍的副本错位相减求等比前缀和，单独处理公比为一。",
+      "outcome": "将公比倍的副本错位相减求等比前缀和，单独处理公比为一。核对分块长度和错位后的边界项，用有限等比和计算独立重复试验中的首次成功概率。",
       "topics": [
         "math.seq-align-the-update-and-contribution-order-when-summing-finite-compounding-cash-flow-models",
         "math.seq-calculate-geometric-interval-sums-from-the-actual-start-value-and-number-of-inclusive-terms",
         "math.seq-derive-the-finite-geometric-sum-by-shifting-the-multiplied-copy-and-separating-q-equals-one",
         "math.seq-factor-the-sums-of-consecutive-equal-length-geometric-blocks-and-detect-zero-blocks",
         "math.seq-predict-finite-geometric-sum-sign-and-parity-patterns-when-the-ratio-is-negative",
-        "math.separate-repeated-square-area-sums-from-the-area-of-their-union"
+        "math.separate-repeated-square-area-sums-from-the-area-of-their-union",
+        "math.seq-use-a-finite-geometric-sum-to-compare-first-hit-by-a-deadline-and-first-hit-at-an-exact-trial",
+        "math.seq-use-a-shifted-subtraction-to-sum-products-of-an-arithmetic-index-and-geometric-weights"
       ],
       "questions": [
         "math.seq-derive-the-finite-geometric-sum-by-shifting-the-multiplied-copy-and-separating-q-equals-one.q1",
@@ -19154,7 +19187,13 @@
         "math.seq-align-the-update-and-contribution-order-when-summing-finite-compounding-cash-flow-models.q4",
         "math.seq-align-the-update-and-contribution-order-when-summing-finite-compounding-cash-flow-models.q5",
         "math.separate-repeated-square-area-sums-from-the-area-of-their-union.pep-s2-nested-area-basic",
-        "math.separate-repeated-square-area-sums-from-the-area-of-their-union.pep-s2-nested-area-transfer"
+        "math.separate-repeated-square-area-sums-from-the-area-of-their-union.pep-s2-nested-area-transfer",
+        "math.seq-factor-the-sums-of-consecutive-equal-length-geometric-blocks-and-detect-zero-blocks.q4",
+        "math.seq-use-a-finite-geometric-sum-to-compare-first-hit-by-a-deadline-and-first-hit-at-an-exact-trial.q2",
+        "math.seq-use-a-finite-geometric-sum-to-compare-first-hit-by-a-deadline-and-first-hit-at-an-exact-trial.q4",
+        "math.seq-use-a-finite-geometric-sum-to-compare-first-hit-by-a-deadline-and-first-hit-at-an-exact-trial.q5",
+        "math.seq-use-a-shifted-subtraction-to-sum-products-of-an-arithmetic-index-and-geometric-weights.q2",
+        "math.seq-use-a-shifted-subtraction-to-sum-products-of-an-arithmetic-index-and-geometric-weights.q4"
       ]
     },
     {
@@ -20278,7 +20317,7 @@
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 1 计数原理（1）两个基本计数原理（第 45 页）",
-      "outcome": "用互斥且穷尽的分类相加计数。用每个前缀的固定续接数推导分步乘法计数。",
+      "outcome": "用互斥且穷尽的分类相加计数。用每个前缀的固定续接数推导分步乘法计数。在分层路线、受限选择和组合计数中检查每个结果被计入的次数。",
       "topics": [
         "math.count-apply-the-sum-rule-using-categories-that-are-complete-and-pairwise-disjoint",
         "math.count-combine-products-within-cases-and-a-sum-over-disjoint-cases-when-options-depend-on-a-choice",
@@ -20293,7 +20332,8 @@
         "math.count-prove-a-diagonal-sum-in-pascals-triangle-by-classifying-a-selection-by-its-largest-label",
         "math.count-set-up-complement-counting-for-several-simultaneous-failure-conditions-with-a-fixed-universe",
         "math.count-sum-index-weighted-binomial-coefficients-by-differentiating-or-counting-marked-members",
-        "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity"
+        "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity",
+        "math.count-count-subsets-by-propagating-equality-and-opposite-membership-through-linked-constraints"
       ],
       "questions": [
         "math.count-apply-the-sum-rule-using-categories-that-are-complete-and-pairwise-disjoint.q1",
@@ -20330,12 +20370,19 @@
         "math.count-set-up-complement-counting-for-several-simultaneous-failure-conditions-with-a-fixed-universe.q2",
         "math.count-set-up-complement-counting-for-several-simultaneous-failure-conditions-with-a-fixed-universe.q4",
         "math.count-sum-index-weighted-binomial-coefficients-by-differentiating-or-counting-marked-members.q4",
-        "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity.q2"
+        "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity.q2",
+        "math.count-assign-ordered-roles-with-overlapping-eligibility-by-counting-available-choices-for-the-restricted-slot.q5",
+        "math.count-count-multi-stage-routes-by-aggregating-partial-counts-at-shared-intermediate-states.q4",
+        "math.count-count-subsets-by-propagating-equality-and-opposite-membership-through-linked-constraints.q2",
+        "math.count-count-subsets-by-propagating-equality-and-opposite-membership-through-linked-constraints.q4",
+        "math.count-derive-pascals-recurrence-by-splitting-subsets-on-the-membership-of-one-fixed-element.q5",
+        "math.count-prove-a-diagonal-sum-in-pascals-triangle-by-classifying-a-selection-by-its-largest-label.q2",
+        "math.count-sum-index-weighted-binomial-coefficients-by-differentiating-or-counting-marked-members.q2"
       ]
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 1 计数原理（2）排列与组合（第 45 页）",
-      "outcome": "用逐位减少的可选数推导排列数。把每组的全部排列归并，推导组合数公式。",
+      "outcome": "用逐位减少的可选数推导排列数。把每组的全部排列归并，推导组合数公式。用补集对应与原记录数核查分组计数。",
       "topics": [
         "math.count-compute-a-small-combination-with-cancellation-and-check-ranges-and-zero-selection",
         "math.count-count-a-fixed-relative-order-by-choosing-positions-without-treating-those-items-as-adjacent",
@@ -20353,7 +20400,8 @@
         "math.count-count-seat-arrangements-with-rotations-identified-by-fixing-one-distinct-reference-item",
         "math.count-count-unlabeled-groupings-only-by-dividing-for-groups-that-can-be-interchanged",
         "math.count-divide-labeled-arrangements-by-a-uniform-multiplicity-for-indistinguishable-items",
-        "math.count-evaluate-empty-and-impossible-arrangements-and-cancel-factorial-ratios-before-multiplying"
+        "math.count-evaluate-empty-and-impossible-arrangements-and-cancel-factorial-ratios-before-multiplying",
+        "math.count-prove-combination-symmetry-by-taking-the-unselected-elements-as-the-complement"
       ],
       "questions": [
         "math.count-derive-the-partial-permutation-product-from-decreasing-slot-choices.q1",
@@ -20412,12 +20460,15 @@
         "math.count-divide-labeled-arrangements-by-a-uniform-multiplicity-for-indistinguishable-items.q2",
         "math.count-divide-labeled-arrangements-by-a-uniform-multiplicity-for-indistinguishable-items.q4",
         "math.count-evaluate-empty-and-impossible-arrangements-and-cancel-factorial-ratios-before-multiplying.q2",
-        "math.count-evaluate-empty-and-impossible-arrangements-and-cancel-factorial-ratios-before-multiplying.q4"
+        "math.count-evaluate-empty-and-impossible-arrangements-and-cancel-factorial-ratios-before-multiplying.q4",
+        "math.count-make-the-numerator-and-denominator-use-the-same-unordered-or-ordered-sample-space.q4",
+        "math.count-prove-combination-symmetry-by-taking-the-unselected-elements-as-the-complement.q2",
+        "math.count-prove-combination-symmetry-by-taking-the-unselected-elements-as-the-complement.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 1 计数原理（3）二项式定理（第 45 页）",
-      "outcome": "从每个括号选一项，数出二项展开式的系数。",
+      "outcome": "从每个括号选一项，数出二项展开式的系数。按次数配对求乘积系数，并用杨辉三角的相邻和解释系数行的变化。",
       "topics": [
         "math.count-distinguish-the-binomial-number-from-the-signed-numerical-coefficient-of-an-expanded-term",
         "math.count-infer-an-unknown-binomial-parameter-from-a-coefficient-and-check-all-real-signs",
@@ -20430,7 +20481,9 @@
         "math.translate-an-ancient-root-extraction-problem-and-verify-a-positive-fourth-root-by-binomial-expansion",
         "math.count-estimate-a-small-binomial-perturbation-and-bound-the-error-from-the-omitted-terms",
         "math.count-extract-a-coefficient-from-a-product-by-finding-all-exponent-pairs-that-hit-the-target",
-        "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio"
+        "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio",
+        "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity",
+        "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof"
       ],
       "questions": [
         "math.count-prove-the-binomial-theorem-by-choosing-which-factors-supply-the-second-addend.q1",
@@ -20470,7 +20523,12 @@
         "math.count-estimate-a-small-binomial-perturbation-and-bound-the-error-from-the-omitted-terms.q4",
         "math.count-extract-a-coefficient-from-a-product-by-finding-all-exponent-pairs-that-hit-the-target.q2",
         "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio.q2",
-        "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio.q4"
+        "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio.q4",
+        "math.count-extract-a-coefficient-from-a-product-by-finding-all-exponent-pairs-that-hit-the-target.q4",
+        "math.count-extract-a-coefficient-from-a-product-by-finding-all-exponent-pairs-that-hit-the-target.q5",
+        "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity.q4",
+        "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof.q2",
+        "math.count-test-and-explain-a-pattern-across-pascal-rows-by-separating-observations-from-an-inductive-proof.q4"
       ]
     },
     {
