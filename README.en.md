@@ -2,17 +2,19 @@
 
 [简体中文](README.md) · English
 
-## R415 · Nine-subject paths
+## R416 · Nine-subject paths
 
 The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,637 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
-R412 adds outcomes.csv with 4,362 registered learning outcomes and their question counts. In standards-review.csv, 7,466 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
+R412 adds outcomes.csv with 4,362 registered learning outcomes and their question counts. In standards-review.csv, 7,498 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
 43 new same-subject links connect 388 previously isolated topics to paths toward registered outcomes.
 
-Filter outcome-questions.csv by outcome and topic ID to review 84,788 mappings to 63,174 distinct question prompts. A question can support multiple outcomes.
+Filter outcome-questions.csv by outcome and topic ID to review 84,852 mappings to 63,238 distinct question prompts. A question can support multiple outcomes.
 
-R415 adds 37 questions across 20 topics in math, civics, geography and biology. See evidence-review.csv for the rationale. The 164 supplementary mappings awaiting review are excluded from direct coverage.
+R415 adds 37 questions across 20 topics in math, civics, geography and biology. See evidence-review.csv for the rationale. The 132 supplementary mappings awaiting review are excluded from direct coverage.
+
+32 Chinese topics now link to their curriculum sections with one basic question and one transfer question each. Preparatory practice for whole-book reading still requires classroom observation.
 
 `python tests/export_core_nine.py . core-nine.zip`
 
