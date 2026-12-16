@@ -106437,6 +106437,18 @@
       "unlocks": "biology.biotech-readout-normalization-positive-negative-and-replication",
       "strength": "helpful",
       "reason": "先在英语报道中追溯多篇转载共有的通讯稿，再检查三份生物报告是否重复引用同一张原始图。"
+    },
+    {
+      "prerequisite": "english.news-syndication-check-shared-wire-source-and-independent-confirmation",
+      "unlocks": "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust",
+      "strength": "helpful",
+      "reason": "先追溯英文报道是否共用一份通讯稿，再看不同报道引用的档案编号能否证明有多份独立证言。"
+    },
+    {
+      "prerequisite": "biology.biotech-gel-readout-migration-and-identity-uncertainty",
+      "unlocks": "biology.biotech-purity-appearance-versus-detection-evidence",
+      "strength": "helpful",
+      "reason": "先判断图像能分辨到什么程度，再检查一个图形是否足以证明只有一个来源。"
     }
   ],
   "questions": [
@@ -112827,13 +112839,13 @@
     {
       "id": "biology.abo-red-cell-matching-model.q2",
       "topic": "biology.abo-red-cell-matching-model",
-      "prompt": "教学表要在 ABO 模型中标出 A、B 两类抗原的位置，通常标在哪里？",
+      "prompt": "在血液组成示意图中，学生要给红细胞、白细胞和血小板添加说明。ABO 红细胞血型模型中的 A、B 抗原标记应画在哪里？",
       "hint": "找用于区分红细胞血型的外部标志。",
-      "feedback": "ABO 抗原通常以红细胞表面结构表示。",
+      "feedback": "这张简化图用于辨认红细胞表面的血型标记。它不提供实际输血方案。",
       "type": "choice",
       "options": [
-        "主动脉瓣外侧",
-        "组织间空气",
+        "白细胞的细胞核内",
+        "血小板的轮廓线上",
         "红细胞表面"
       ],
       "correct": 2
@@ -112856,15 +112868,15 @@
     {
       "id": "biology.abo-red-cell-matching-model.q4",
       "topic": "biology.abo-red-cell-matching-model",
-      "prompt": "同一张习题把供者与受者的角色栏互换。解题前应先核对什么？",
+      "prompt": "课堂模型规定行标题为供者红细胞，列标题为受者血浆。小组转抄时交换了行列标题，却没有转置表格内容。复核时应先检查什么？",
       "hint": "相遇的细胞与抗体来自不同一侧。",
-      "feedback": "读清供、受与成分方向才能使用给定相容性资料。",
+      "feedback": "两个维度的含义不同。交换标题而不移动数据会改变单元格的解释，须按原表核对。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只把 A 和 B 字母按字典顺序重排",
-        "是哪些红细胞与哪一方的血浆抗体接触",
-        "默认供受交换后所有结果必同"
+        "两个标题的字号是否相同",
+        "每格对应哪一方的红细胞和哪一方的血浆抗体",
+        "表格的行数和列数是否相同"
       ],
       "correct": 1
     },
@@ -128612,15 +128624,15 @@
     {
       "id": "biology.evolution-antibiotic-stewardship-selection-observation.q4",
       "topic": "biology.evolution-antibiotic-stewardship-selection-observation",
-      "prompt": "一位同学打算用公共卫生总体图给个人自行决定停药。怎样评价这项推理？",
+      "prompt": "一份汇总图比较了两年间某地区的耐药比例。有人用这个群体趋势来决定是否自行停用处方药。该推理的主要问题是什么？",
       "hint": "统计结论的对象与个体治疗的对象不同。",
-      "feedback": "总体比例不包含某个个体的具体诊疗条件。",
+      "feedback": "图表描述群体趋势，不能单独决定个人治疗。应遵照处方，有疑问时咨询医疗专业人员。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "总体图讨论群体趋势，个人用药需要专业人员结合情况指导",
-        "总体图对每个人的治疗给出唯一答案",
-        "只要曲线上升就代表所有处方都应该自行更改"
+        "群体统计不包含个人诊疗条件，用药疑问应咨询医疗专业人员",
+        "只要把纵轴从百分比换成人数，就能据图判断个人疗程",
+        "只要图表覆盖的年份更多，就可以替代个体诊疗信息"
       ],
       "correct": 0
     },
@@ -137931,28 +137943,28 @@
     {
       "id": "biology.biotech-purity-appearance-versus-detection-evidence.q1",
       "topic": "biology.biotech-purity-appearance-versus-detection-evidence",
-      "prompt": "虚拟观察图中所有斑点都呈圆形。哪项直接受到支持？",
+      "prompt": "纸面示意图上有六个圆形斑点，没有标出它们各自的来源。哪项属于直接观察？",
       "hint": "形状与来源是否经过同一检测？",
-      "feedback": "相同形状可来自多类对象，需要独立类型证据。",
+      "feedback": "轮廓形状可以从图中读出。图中未给来源记录，不能推定起点数量。",
       "type": "choice",
       "options": [
-        "样品一定只有一种遗传组成",
-        "本图所见斑点形状相似",
-        "各斑点均由同一个体产生"
+        "六个斑点来自六个独立起点",
+        "图上六个斑点的轮廓都是圆形",
+        "六个斑点都来自同一个起点"
       ],
       "correct": 1
     },
     {
       "id": "biology.biotech-purity-appearance-versus-detection-evidence.q2",
       "topic": "biology.biotech-purity-appearance-versus-detection-evidence",
-      "prompt": "一个区域颜色均一但不具足够放大能力。看不到差异能怎样记？",
+      "prompt": "一幅低分辨率图像中的灰色区域看起来均匀。图注说明小于一个像素的细节无法分辨。哪种写法最准确？",
       "hint": "查询仪器能分辨哪些东西。",
-      "feedback": "分辨能力限制可确认的细节。",
+      "feedback": "未显示差异只描述现有图像。放大已记录的像素不会增加原始细节。",
       "type": "choice",
       "options": [
-        "在当前分辨率下未显示差异",
-        "已经排除所有细类区别",
-        "图像越不清楚越容易证明完全相同"
+        "在这幅图的分辨率下未显示内部差异",
+        "无论以何种尺度观察，内部都完全一致",
+        "只要把截图放大，就能恢复原来未记录的全部细节"
       ],
       "correct": 0
     },
@@ -137974,15 +137986,15 @@
     {
       "id": "biology.biotech-purity-appearance-versus-detection-evidence.q4",
       "topic": "biology.biotech-purity-appearance-versus-detection-evidence",
-      "prompt": "学员将“一个可见斑点”写成“已知含恰好一个起始单位”。什么证据仍缺？",
+      "prompt": "图例说明一个圆点代表一处可见区域。小组把图上的一个圆点写成“恰好一个起始单位”。这一推断缺少什么依据？",
       "hint": "信号单位与初始单位不同。",
-      "feedback": "若多个来源合并为一个可见区，图像计数不能直接反推。",
+      "feedback": "图例只说明一个符号代表一处区域，未规定每处区域对应几个起始单位。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "可见信号由哪些独立来源构成的证据",
-        "外观的另一个颜色标签",
-        "只要图里的圆够完整就不缺"
+        "可见区域与起始单位之间是否一一对应",
+        "圆点和背景是否采用不同颜色",
+        "图中的圆点是否位于画面中央"
       ],
       "correct": 0
     },
@@ -141243,14 +141255,14 @@
     {
       "id": "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.q1",
       "topic": "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust",
-      "prompt": "两份历史材料一份为有出处的正式记录，另一份是无时间的截图。首先比较什么？",
+      "prompt": "核对历史伤害记录时，甲卡注明档案编号、记录时间和收藏机构，乙卡只有一张裁剪过的转载截图。要判断两张卡能否相互印证，应先查什么？",
       "hint": "可靠性依赖资料来源。",
-      "feedback": "可追溯的记录便于检验细节与影响范围。",
+      "feedback": "版式不同不能证明来源独立。先核对原件编号和转引关系，再说明每份记录能支持什么。",
       "type": "choice",
       "options": [
-        "记录来源、时点与证据能否独立核验",
-        "哪张截图看起来更恐怖",
-        "哪个标题更夸张就采用哪个"
+        "原始出处、记录时间以及两张卡是否来自同一材料",
+        "两张卡是否用了不同字体和版式",
+        "转载截图获得的评论是否比甲卡多"
       ],
       "correct": 0
     },
@@ -141271,15 +141283,15 @@
     {
       "id": "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust.q3",
       "topic": "biology.biotech-history-bioharm-evidence-humanitarian-and-public-trust",
-      "prompt": "一则二手转载被重复传播数十次。可否当多个独立受害记录？",
+      "prompt": "一份受害者证言被三篇报道转引，三篇报道均注明同一个档案编号，没有补充访谈。这些报道提供了几份可辨认的原始证言？",
       "hint": "区分重复传播与来源增多。",
-      "feedback": "相同证据重复出现不增加独立性。",
+      "feedback": "报道篇数是传播记录的数量。就题中可追溯的证言而言，三个引用只指向同一份原件。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "需追溯是否来自同一原材料",
-        "转发越多就有越多独立历史事件",
-        "场景标题有新文字便含新病例"
+        "一份，三篇都指向同一编号",
+        "三份，每篇报道各算一份",
+        "四份，把原件与三篇报道相加"
       ],
       "correct": 0
     },
