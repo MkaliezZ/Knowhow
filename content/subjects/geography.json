@@ -112607,6 +112607,72 @@
       "unlocks": "geography.consumer-service-threshold-range-and-catchments",
       "strength": "helpful",
       "reason": "先由成本线和收入线确定最低客流，再用实际道路可达的需求判断服务网点位置。"
+    },
+    {
+      "prerequisite": "math.prove-that-a-line-through-a-half-turn-center-bisects-area",
+      "unlocks": "geography.population-distribution-density-and-aggregation",
+      "strength": "helpful",
+      "reason": "先用中心对称证明可比的面积分母，再比较分区与整体统计尺度下的人口密度。"
+    },
+    {
+      "prerequisite": "math.classify-two-circles-using-their-center-distance-and-radius-thresholds",
+      "unlocks": "geography.gis-urban-service-catchments-and-population-overlap",
+      "strength": "helpful",
+      "reason": "用圆心距识别直线服务区的关系，再在同一底图上按实际路网时间核实覆盖缺口。"
+    },
+    {
+      "prerequisite": "math.choose-higher-volume-from-equal-profit-roots",
+      "unlocks": "geography.consumer-service-threshold-range-and-catchments",
+      "strength": "helpful",
+      "reason": "用实际可达顾客量核算保本门槛，在利润相同后再按服务人数作第二次比较。"
+    },
+    {
+      "prerequisite": "math.pep9b-old-minute",
+      "unlocks": "geography.coordinate-reference-with-axis-units-assignment-and-transform",
+      "strength": "helpful",
+      "reason": "把坐标轴顺序、度分单位与参考系分别核对，防止误将角分直接写到小数点后。"
+    },
+    {
+      "prerequisite": "math.compare-interior-turning-peaks-with-all-candidate-values-for-a-global-extreme",
+      "unlocks": "geography.storm-surge-astronomical-tide-and-inland-exposure",
+      "strength": "helpful",
+      "reason": "把同一基准的天文潮和增水逐时叠加，再检查每段端点，能区分局部潮峰、气象增水峰值与全时段最高水位。"
+    },
+    {
+      "prerequisite": "math.trig-radian-sector-area",
+      "unlocks": "geography.compare-rotation-distance-at-equal-time-on-different-parallels",
+      "strength": "helpful",
+      "reason": "同一自转时段提供相同圆心角，可对照弧长随半径一次变化和扇形面积随半径平方变化的不同规律。"
+    },
+    {
+      "prerequisite": "math.combine-unit-return-and-a-falling-count-with-integral-price-limits",
+      "unlocks": "geography.china-domestic-tourism-trips-spending-and-per-trip-indicators",
+      "strength": "helpful",
+      "reason": "以人次而非人数为乘数合成门票总额，可以揭示单位收入和人次反向变化的限制，也能界定景区样本的解释范围。"
+    },
+    {
+      "prerequisite": "math.identify-every-minimizer-of-a-two-point-distance-sum",
+      "unlocks": "geography.community-life-circle-network-time-and-facility-hours",
+      "strength": "helpful",
+      "reason": "在真实步行路线和入口条件下核查距离和的等号范围，能把几何最优位置集合转化为实际可达的服务点集合。"
+    },
+    {
+      "prerequisite": "math.derive-the-tangent-sum-product-relation-for-three-triangle-angles",
+      "unlocks": "geography.field-profile-chainage-elevation-and-vertical-exaggeration",
+      "strength": "helpful",
+      "reason": "用同一高程基准和一致比例取得真实的坡角正切，才能利用三角形内角和复核顶角并辨明绘图夸大的影响。"
+    },
+    {
+      "prerequisite": "math.stats-maintain-random-table-block-width-across-line-wraps",
+      "unlocks": "geography.urban-rural-survey-design-strata-and-response-record",
+      "strength": "helpful",
+      "reason": "把随机数位宽和名单所属地点时段一起保留，可以避免跨行补位错误，也能防止把不同调查层的同号记录当成同一个人。"
+    },
+    {
+      "prerequisite": "math.bnu-bike-flow-inventory",
+      "unlocks": "geography.regional-connectivity-flow-asymmetry-and-interdependence",
+      "strength": "helpful",
+      "reason": "把区域联系中的双向流量分列成站点的入账与出账，既能还原库存，也能区分净变化与交往强度。"
     }
   ],
   "questions": [

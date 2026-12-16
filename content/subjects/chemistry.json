@@ -101135,6 +101135,24 @@
       "unlocks": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means",
       "strength": "helpful",
       "reason": "先用组中值代替每台未知的实际时长，再区分按台数和按功率加权的两种统计口径。"
+    },
+    {
+      "prerequisite": "math.derive-an-inscribed-equilateral-triangle-or-dodecagon-from-six-division-points",
+      "unlocks": "chemistry.pep-organic-ring-turn",
+      "strength": "helpful",
+      "reason": "由等分弧确定旋转角度，逐一核对苯环标记位置，同时区分作图分点与模型中的原子。"
+    },
+    {
+      "prerequisite": "math.reduce-a-logarithm-and-its-reciprocal-to-a-quadratic-with-an-excluded-zero",
+      "unlocks": "chemistry.pep-principles-ph-ratio",
+      "strength": "helpful",
+      "reason": "把互换底数与真数的两项归到同一个非零对数上，再用浓度比的方向和大小排除不符的pH差。"
+    },
+    {
+      "prerequisite": "math.find-the-domain-of-a-logarithm-of-a-rational-expression-by-sign",
+      "unlocks": "chemistry.convert-between-ph-and-hydrogen-ion-concentration-using-a-base-ten-logarithm",
+      "strength": "helpful",
+      "reason": "把氢离子浓度的正值要求落实到分式符号上，可以同时找出同负与同正的区间，并区分数学定义域与近似模型的适用条件。"
     }
   ],
   "questions": [

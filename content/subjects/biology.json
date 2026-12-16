@@ -106215,6 +106215,48 @@
       "unlocks": "biology.sample-repeat-spread",
       "strength": "helpful",
       "reason": "按同一删值规则重新确定模拟记录和均值，能避免把重复极值全部删掉，也能在平均水平相同的情况下比较波动。"
+    },
+    {
+      "prerequisite": "math.round-a-continuous-threshold-time-to-the-first-valid-integer-period",
+      "unlocks": "biology.ecology-exponential-growth-ratio-and-short-window",
+      "strength": "helpful",
+      "reason": "先依据相邻倍数选择短期增长模型，再代回整数周期核对是否允许相等，可区分达到与越过数量门槛。"
+    },
+    {
+      "prerequisite": "math.stat-reconcile-the-n-and-n-minus-one-variance-conventions-in-software-reports",
+      "unlocks": "biology.sample-repeat-spread",
+      "strength": "helpful",
+      "reason": "先查模拟中的有效重复次数和方差分母，能区分软件约定造成的数值差异与两组记录实际波动的差异。"
+    },
+    {
+      "prerequisite": "math.stats-reconcile-rounded-stratum-quotas-with-fixed-total",
+      "unlocks": "biology.ecology-quadrat-random-placement-boundary-and-strata",
+      "strength": "helpful",
+      "reason": "把分层调查的整数样方名额与总体估计所用的面积权重分开，可以同时守住样方总数和不同生境的代表性。"
+    },
+    {
+      "prerequisite": "math.bnu-variable-base-domain",
+      "unlocks": "biology.ecology-exponential-growth-ratio-and-short-window",
+      "strength": "helpful",
+      "reason": "先由等时记录识别乘法增长，再区分对数式的数学定义域与种群向前增长的实际条件。"
+    },
+    {
+      "prerequisite": "math.bnu-sample-volume",
+      "unlocks": "biology.ecology-density-standardize-area-or-volume-and-zero",
+      "strength": "helpful",
+      "reason": "把观察单位分成有无出现、个体个数与取样体积，只有个数除以体积得到的密度才能据总体积推算总数。"
+    },
+    {
+      "prerequisite": "math.pepa2-random-bins",
+      "unlocks": "biology.ecology-quadrat-random-placement-boundary-and-strata",
+      "strength": "helpful",
+      "reason": "把等面积候选样方映射到等宽随机数区间，同时保留零记录，才能让抽样规则与现场执行一致。"
+    },
+    {
+      "prerequisite": "math.pepa2-merge-bars",
+      "unlocks": "biology.ecology-age-structure-projection-and-assumptions",
+      "strength": "helpful",
+      "reason": "用柱面积合并不同宽度的年龄组，先得到口径一致的年龄份额，再讨论它对种群趋势能提供多大支持。"
     }
   ],
   "questions": [

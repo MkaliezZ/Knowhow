@@ -360647,6 +360647,102 @@
       "unlocks": "chinese.summarize-a-main-claim-with-its-qualification",
       "strength": "helpful",
       "reason": "把主张按分母符号分段，用等号与例外核对压缩后的说法有没有扩大适用范围。"
+    },
+    {
+      "prerequisite": "math.combine-the-quadratic-condition-with-the-discriminant-when-a-parameter-varies",
+      "unlocks": "chinese.summarize-a-main-claim-with-its-qualification",
+      "strength": "helpful",
+      "reason": "把主张中的对象限定和判别依据分列，检查删去参数限制会不会使结论失效。"
+    },
+    {
+      "prerequisite": "math.check-half-turn-symmetry-of-a-motif-including-holes-and-oriented-marks",
+      "unlocks": "chinese.image-crop-context-effects",
+      "strength": "helpful",
+      "reason": "把裁剪掉的有向标记补回画面，逐项比对半转像，检验配文是否把局部特征扩大到全图。"
+    },
+    {
+      "prerequisite": "math.classify-a-triangles-circumcenter-position-by-its-largest-angle",
+      "unlocks": "chinese.counterexample-universal-claim",
+      "strength": "helpful",
+      "reason": "先核实反例属于原命题的对象范围，再区分推翻全称断言和建立相反全称断言。"
+    },
+    {
+      "prerequisite": "math.check-the-nondiameter-condition-when-reversing-the-perpendicular-chord-theorem",
+      "unlocks": "chinese.test-necessary-and-sufficient-claims-in-debate",
+      "strength": "helpful",
+      "reason": "逐一核查反例是否满足全部前提，找出将一个点误当作两个不同点造成的充分性漏洞。"
+    },
+    {
+      "prerequisite": "math.compare-chord-lengths-with-their-center-distances-in-a-fixed-circle",
+      "unlocks": "chinese.argument-unstated-assumption",
+      "strength": "helpful",
+      "reason": "保持原论据只改变未明说的半径条件，用计算检验结论依赖的隐含前提。"
+    },
+    {
+      "prerequisite": "math.test-four-concyclic-vertices-in-a-convex-quadrilateral-with-the-opposite-angle-converse",
+      "unlocks": "chinese.compare-two-claims-by-evidence-and-assumptions",
+      "strength": "helpful",
+      "reason": "并列两份材料所用的角和所在位置，检验相同数值是否真的支持同一个结论。"
+    },
+    {
+      "prerequisite": "math.count-tangents-through-a-fixed-point-inside-on-or-outside-a-circle",
+      "unlocks": "chinese.explain-a-complex-process-for-a-reader-to-reconstruct",
+      "strength": "helpful",
+      "reason": "把点的位置作为流程入口，每个分支给出原因、动作和示例，突出只有圆周点可直接作半径垂线。"
+    },
+    {
+      "prerequisite": "math.compare-enclosed-areas-of-specified-regular-shapes-under-the-same-perimeter",
+      "unlocks": "chinese.review-research-claim-method-and-inference",
+      "strength": "helpful",
+      "reason": "核对两文控制的周长和各自的候选集合，用复算区分结论变化与方法适用范围变化。"
+    },
+    {
+      "prerequisite": "math.write-an-auditable-optimization-result-with-a-defined-feasible-set-and-an-independent-check",
+      "unlocks": "chinese.citation-context-boundary",
+      "strength": "helpful",
+      "reason": "按来源标明抽样范围，用未测的顶点方案和新增限制下的边界方案分别复核最优主张。"
+    },
+    {
+      "prerequisite": "math.count-overlap-of-rhombi-and-rectangles",
+      "unlocks": "chinese.keep-one-referent-to-detect-equivocation",
+      "strength": "helpful",
+      "reason": "沿用首次计数的类别定义检查交集，找出换用狭义概念却保留原数字造成的重复统计。"
+    },
+    {
+      "prerequisite": "math.distinguish-diagonal-and-midline-mirrors",
+      "unlocks": "chinese.check-a-cross-media-accessibility-summary-against-the-source",
+      "strength": "helpful",
+      "reason": "对齐视频中的图形身份、折痕与旁白，检查文字合并两个片段时是否删去了决定结论的条件。"
+    },
+    {
+      "prerequisite": "math.compare-which-of-two-symbolic-roots-comes-first-when-a-parameter-varies",
+      "unlocks": "chinese.check-matched-time-and-scope-before-claiming-contradiction",
+      "strength": "helpful",
+      "reason": "按两个根的次序和重合情况列出解集，可为辨别同一条件下的矛盾与更换条件后的不同结论提供可核实例证。"
+    },
+    {
+      "prerequisite": "math.set-a-quadratic-all-real-sign-condition-using-opening-and-vertex-height",
+      "unlocks": "chinese.resolve-negation-and-scope-in-a-complex-sentence",
+      "strength": "helpful",
+      "reason": "找出顶点处的临界值，能精确检查否定词究竟排除负值还是连零也排除，防止改写扩大否定范围。"
+    },
+    {
+      "prerequisite": "math.prob-show-that-pairwise-independence-does-not-fix-a-triple-intersection",
+      "unlocks": "chinese.revise-an-argument-by-testing-a-fair-objection",
+      "strength": "helpful",
+      "reason": "用有限结果表先保留原论证前提再检验结论，可以准确指出异议攻击的是推理步骤，并据此收紧表述。"
+    },
+    {
+      "prerequisite": "math.recover-a-singleton-solution-set-from-exactly-two-subsets",
+      "unlocks": "chinese.test-necessary-and-sufficient-claims-in-debate",
+      "strength": "helpful",
+      "reason": "先把“两个子集”准确还原为一个元素，再分别验证条件的两个方向，可以判断辩论中所举情形是否真的推翻主张。"
+    },
+    {
+      "prerequisite": "math.bnu-pair-countable-sets",
+      "unlocks": "chinese.test-necessary-and-sufficient-claims-in-debate",
+      "strength": "helpful",
+      "reason": "先明确辩论中声称的充分条件，再用双向对应核实反例同时满足前提和否定结论所需的条件。"
     }
   ],
   "questions": [

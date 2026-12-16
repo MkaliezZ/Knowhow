@@ -132673,6 +132673,258 @@
       "unlocks": "physics.suke9-upper-arm-conversion",
       "strength": "helpful",
       "reason": "按三角形的顶点和底边对应关系核对力臂，再把两段垂距换成同一单位比较力矩。"
+    },
+    {
+      "prerequisite": "math.recover-a-circle-radius-from-a-chord-and-the-minor-arch-rise",
+      "unlocks": "physics.interpret-mass-spectrometer-curvature-under-fixed-speed-field-and-charge-conditions",
+      "strength": "helpful",
+      "reason": "从短弧拱高复原半径，再用相同速率和场强限定弯曲轨迹能支持的物理结论。"
+    },
+    {
+      "prerequisite": "math.calculate-minor-and-major-circular-segment-areas-from-sector-minus-triangle",
+      "unlocks": "physics.magnetic-flux-oriented-area",
+      "strength": "helpful",
+      "reason": "先由导线的闭合边界确认哪一块面积参与计算，再按面积法线与磁场的方向确定磁通量符号。"
+    },
+    {
+      "prerequisite": "math.establish-tangency-by-proving-the-right-angle-at-a-known-circle-point",
+      "unlocks": "physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent",
+      "strength": "helpful",
+      "reason": "先以等距条件识别轨迹切线，再用经过顺序从切线的两个方向中确定瞬时速度方向。"
+    },
+    {
+      "prerequisite": "math.determine-when-a-proportional-line-meets-a-reciprocal-curve",
+      "unlocks": "physics.compare-traction-force-and-speed-in-a-constant-power-model-with-drag",
+      "strength": "helpful",
+      "reason": "先由两个系数的符号判断交点，再按功率和阻力的物理定义域筛选平衡状态。"
+    },
+    {
+      "prerequisite": "math.recover-a-circular-arcs-radius-from-three-grid-points",
+      "unlocks": "physics.derive-radius-and-period-for-perpendicular-orbits-in-a-uniform-magnetic-field",
+      "strength": "helpful",
+      "reason": "先从轨迹格点恢复物理半径，再由磁力提供向心力的条件检验半径与周期的变化。"
+    },
+    {
+      "prerequisite": "math.preserve-wire-length-while-reshaping-a-square-into-a-sector",
+      "unlocks": "physics.estimate-induced-emf-from-a-flux-versus-time-slope-and-account-for-turn-count",
+      "strength": "helpful",
+      "reason": "守恒的是导线全长，须先扣掉两条半径才能算出闭合面积，再据磁通变化率求电动势。"
+    },
+    {
+      "prerequisite": "math.distinguish-a-vertex-value-from-the-number-of-horizontal-line-intersections",
+      "unlocks": "physics.separate-initial-position-and-displacement-in-a-constant-acceleration-quadratic",
+      "strength": "helpful",
+      "reason": "从有符号的初速度与加速度写出高度函数，再把顶点和交点限制在实际飞行时段内。"
+    },
+    {
+      "prerequisite": "math.distinguish-a-rotor-pattern-period-from-a-marked-blade-period",
+      "unlocks": "physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently",
+      "strength": "helpful",
+      "reason": "将图形重复所需角度与物质点转一整周分开，求实际叶尖速率必须使用真实转速。"
+    },
+    {
+      "prerequisite": "math.pep9b-old-cube",
+      "unlocks": "physics.interpret-x-ray-projection-contrast-as-transmitted-intensity-through-overlapping-materials",
+      "strength": "helpful",
+      "reason": "从正方体朝向同时读出投影外形和内部光程，区分图像宽度与同一像素对应的穿透厚度。"
+    },
+    {
+      "prerequisite": "math.solve-quadratic-inequalities-with-one-distinct-double-root-without-a-sign-flip",
+      "unlocks": "physics.compare-how-load-changes-affect-terminal-voltage-current-and-internal-loss",
+      "strength": "helpful",
+      "reason": "把负载功率和峰值之差写成负平方，可以解释重根两侧功率都下降，以及高端电压不能单独保证高输出。"
+    },
+    {
+      "prerequisite": "math.solve-an-exponential-equation-by-substituting-a-strictly-positive-new-variable",
+      "unlocks": "physics.diagnose-damped-lc-oscillations-from-waveform-envelope-and-energy-loss",
+      "strength": "helpful",
+      "reason": "用非负时间对应的正指数幂表示衰减比，能排除不可能的代数根，并把包络变化同周期读数区分开。"
+    },
+    {
+      "prerequisite": "math.distinguish-a-small-equation-residual-from-a-certified-input-error",
+      "unlocks": "physics.use-two-point-sensor-calibration-and-check-linear-range-offset-and-resolution",
+      "strength": "helpful",
+      "reason": "由两点标定的灵敏度可把电压残差换回位移误差，避免把数值很小的输出差当成输入已接近目标的证明。"
+    },
+    {
+      "prerequisite": "math.trig-sum-to-product-via-mean-and-half-gap",
+      "unlocks": "physics.use-phase-and-amplitude-together-to-distinguish-attenuation-from-perfect-cancellation",
+      "strength": "helpful",
+      "reason": "把两列波写成平均相位加减半差，可以看出相位差怎样改变叠加幅度，也能说明反相之外仍需等幅才会完全相消。"
+    },
+    {
+      "prerequisite": "math.trig-combine-shared-frequency-sine-cosine-into-one-wave",
+      "unlocks": "physics.sine-ac-instant",
+      "strength": "helpful",
+      "reason": "由正弦、余弦系数的符号确定初相，能避免只用锐角反算而把已经过去的电压峰值误作下一次峰值。"
+    },
+    {
+      "prerequisite": "math.space-find-a-prism-surface-area-by-summing-congruent-bases-and-side-faces",
+      "unlocks": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency",
+      "strength": "helpful",
+      "reason": "逐面核对棱柱的面内高和实际覆盖范围，能给辐照功率计算选对受光面积，避免把未铺设的底面也计入。"
+    },
+    {
+      "prerequisite": "math.classify-models-by-where-the-input-appears-in-power-and-log-rules",
+      "unlocks": "physics.estimate-remaining-undecayed-fraction-after-whole-half-lives-and-explain-randomness",
+      "strength": "helpful",
+      "reason": "标出变化的是时间还是剩余比例，可以辨认半衰期模型的指数关系和反求时间的对数关系，避免把逐期减半误写成幂函数。"
+    },
+    {
+      "prerequisite": "math.infer-the-first-unit-circle-point-from-a-doubled-turn",
+      "unlocks": "physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace",
+      "strength": "helpful",
+      "reason": "从两次相同转动后的投影恢复中间相位，再核对位移符号和转向，可以判断简谐运动的变化方向与下一次过零时刻。"
+    },
+    {
+      "prerequisite": "math.space-measure-the-separation-of-parallel-planes-with-one-normal-segment",
+      "unlocks": "physics.predict-capacitor-changes-with-voltage-held-or-charge-isolated",
+      "strength": "helpful",
+      "reason": "从任一点得到同一法向间距，能排除用斜线长度代入平行板电容关系的错误，再按电源状态选择不变量。"
+    },
+    {
+      "prerequisite": "math.stats-read-sigma-limits-and-distribute-a-constant",
+      "unlocks": "physics.pair-electric-work-with-the-matching-charge-and-potential-window",
+      "strength": "helpful",
+      "reason": "把同一端电压下各段电功和分段损耗一一配对，可以检查求和下标覆盖的时间段以及常数项实际出现的次数。"
+    },
+    {
+      "prerequisite": "math.compare-a-radical-gap-by-rationalising-a-fixed-numerator",
+      "unlocks": "physics.check-small-angle-pendulum-conditions-and-compare-period-by-length-and-gravity",
+      "strength": "helpful",
+      "reason": "把相同地点的周期规律代入相邻摆长的差，再用有理化判断增量，区分周期变长与周期增量变大。"
+    },
+    {
+      "prerequisite": "math.bnu-balance-area-sweep",
+      "unlocks": "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation",
+      "strength": "helpful",
+      "reason": "把移动分界线两侧的有向面积解释为分段冲量，通过面积差的符号和单调性核对等分位置。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-bound",
+      "unlocks": "physics.infer-refractive-index-from-a-sine-plot-and-diagnose-offset-errors",
+      "strength": "helpful",
+      "reason": "用单位圆坐标范围先筛除不可能的正弦值，再根据两轴的物理含义解释图线斜率。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-sine-zeros",
+      "unlocks": "physics.measure-a-pendulums-period-over-counted-same-direction-crossings",
+      "strength": "helpful",
+      "reason": "用同位置、同方向界定完整周期，再把相邻计时窗口共享的端点去重，避免周期数与打点数混淆。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-vec-match",
+      "unlocks": "physics.test-momentum-conservation-along-one-axis-and-locate-the-external-impulse",
+      "strength": "helpful",
+      "reason": "用不共线方向上的分解唯一性核对动量收支，能指出哪一个方向仍有未解释的外冲量。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-vec-trisect",
+      "unlocks": "physics.use-a-signed-displacement-projection-to-calculate-potential-drop-in-a-uniform-field",
+      "strength": "helpful",
+      "reason": "先把方向相反的分点说明换到同一起点，才能确定线段相对电场的平行方向及有向投影符号。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-vec-system",
+      "unlocks": "physics.explain-ct-reconstruction-using-multiple-projections-and-distinguish-a-slice-from-a-photograph",
+      "strength": "helpful",
+      "reason": "通过两列贡献向量能覆盖的读数范围，判断新的观测角度是否真的提供独立约束，分清原始投影和重建结果。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-t4-sign-branches",
+      "unlocks": "physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace",
+      "strength": "helpful",
+      "reason": "将同一位置的运动方向转成正弦符号条件，再从平方关系得到的两支中选出符合实际相位的一支。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-t4-divide-cos",
+      "unlocks": "physics.refraction-angle-side-ratio",
+      "strength": "helpful",
+      "reason": "先以法线作邻边还原折射三角形，再用水平与竖直位移的比代替正切，检查两段相等时分母是否消失。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-t4-match-products",
+      "unlocks": "physics.phase-lag-to-peak-delay",
+      "strength": "helpful",
+      "reason": "按嵌套次序配对正弦余弦乘积，有助于读出总相位差，再以相位差占整周的份额换算峰值时差。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-t4-saw-section",
+      "unlocks": "physics.interpret-oriented-magnetic-flux-sign-and-zero-without-confusing-it-with-the-field",
+      "strength": "helpful",
+      "reason": "先在固定直径约束下用二倍角求出最大受场面积，再分开处理磁通的大小和由法线决定的符号。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-t4-formula-path",
+      "unlocks": "physics.invert-a-critical-angle-measurement-to-a-refractive-index-ratio",
+      "strength": "helpful",
+      "reason": "从目标比值逆查所需公式，把临界条件直接代入折射定律，略去既无依据又不必要的独立参数求解。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-cx-block",
+      "unlocks": "physics.use-phase-and-amplitude-together-to-distinguish-attenuation-from-perfect-cancellation",
+      "strength": "helpful",
+      "reason": "把连续四个相位写成虚数单位的幂，成对检查反相分量的大小，识别振幅改变后留下的未抵消部分。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-cx-reverse-turn",
+      "unlocks": "physics.predict-the-field-circulation-around-a-straight-current-with-a-consistent-viewing-side",
+      "strength": "helpful",
+      "reason": "先用约定电流判定磁场环绕的方向，再把从半径到切线的转角编码为复数乘法，区分顺转四分之一周和半周。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-cx-product-angle",
+      "unlocks": "physics.free-damped-and-driven-oscillation-energy-audit",
+      "strength": "helpful",
+      "reason": "将复乘的模缩放与辐角累加分别追踪，挑出相同相位的峰值比较，避免把正负变化误读为衰减。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-cx-root-circle",
+      "unlocks": "physics.coherent-path-integer-half",
+      "strength": "helpful",
+      "reason": "把路程差换成一周内的相位，求立方根时补齐相差整周的可能，才能筛出真正同相的传播路径。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-solid-equidistant",
+      "unlocks": "physics.diagnose-why-two-mechanical-sources-do-or-do-not-form-stationary-interference",
+      "strength": "helpful",
+      "reason": "把三条等长斜线投影到同一平面，定位等路程的接收位置，再核对形成稳定干涉所需的频率条件。"
+    },
+    {
+      "prerequisite": "math.pepa-r1-exp-inverse",
+      "unlocks": "physics.estimate-remaining-undecayed-fraction-after-whole-half-lives-and-explain-randomness",
+      "strength": "helpful",
+      "reason": "由总体倍率反求指数中的时间，分清模型描述的统计比例和单个对象的随机经历。"
+    },
+    {
+      "prerequisite": "math.pepa-r1-s3-valid-domain",
+      "unlocks": "physics.use-two-polarizers-and-rotation-controls-to-evidence-a-transverse-light-property",
+      "strength": "helpful",
+      "reason": "把仪器响应和由它构造的比值分开，逐一保留分母中被约去的因子限制，避免把比值无定义误读成没有光学记录。"
+    },
+    {
+      "prerequisite": "math.pepa-r1-s3-sum-back",
+      "unlocks": "physics.separate-a-locally-zero-superposition-from-the-later-pulse-record",
+      "strength": "helpful",
+      "reason": "逐点相加得到实际可观察的合位移，再用和差角恒等式还原共同因子，区别瞬时为零和波消失。"
+    },
+    {
+      "prerequisite": "math.pepa-r1-s3-matched-coefficients",
+      "unlocks": "physics.sine-ac-instant",
+      "strength": "helpful",
+      "reason": "把正弦项和余弦项的系数还原为同一个特殊角的余弦与正弦，才能从单个波形中读取峰值及初始相位。"
+    },
+    {
+      "prerequisite": "math.pepa-r1-s3-identity-filter",
+      "unlocks": "physics.estimate-induced-emf-from-a-flux-versus-time-slope-and-account-for-turn-count",
+      "strength": "helpful",
+      "reason": "用和差相位处的磁通读数消去公共项，再把每匝磁通的差按时间和匝数换算为平均电动势。"
+    },
+    {
+      "prerequisite": "math.pepa-r1-s3-concept-network",
+      "unlocks": "physics.distinguish-flux-extrema-from-induced-emf-peaks-in-a-rotating-coil",
+      "strength": "helpful",
+      "reason": "按转过的周数确定角度，再由函数值逐个核对图象的过零点和峰值，检查磁通与感应电动势的相位关系。"
     }
   ],
   "questions": [
