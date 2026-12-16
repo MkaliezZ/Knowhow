@@ -132085,6 +132085,138 @@
       "unlocks": "math.elective-solve-square-linear-systems-with-cramer-determinants-when-the-system-determinant-is-nonzero",
       "strength": "helpful",
       "reason": "平衡条件给出两行方程。按未知量替换整列前，还要核实两个方向的方程足以唯一确定解。"
+    },
+    {
+      "prerequisite": "math.recover-usage-from-a-progressive-bill-by-comparing-the-charge-at-the-breakpoint",
+      "unlocks": "physics.suke9-lower-bill",
+      "strength": "helpful",
+      "reason": "先从分档费用反推出同一计费时段的用量，再用累计电表的读数差独立核账。"
+    },
+    {
+      "prerequisite": "math.complex-reduce-powers-of-i-using-the-four-step-cycle",
+      "unlocks": "physics.recover-amplitude-period-and-angular-frequency-from-a-calibrated-vibration-graph",
+      "strength": "helpful",
+      "reason": "用虚数单位幂的四步循环标记相位，辨明位移同为零的两个采样点是否真正处于同一运动状态。"
+    },
+    {
+      "prerequisite": "math.evaluate-both-quadratic-formula-branches-with-signed-coefficients",
+      "unlocks": "physics.solve-oblique-projectile-events-with-component-initial-velocities-and-a-valid-time-root",
+      "strength": "helpful",
+      "reason": "求根时保留正负两支和分母的符号，才能在同一高度的两个时刻中按运动阶段筛选落点。"
+    },
+    {
+      "prerequisite": "math.fraction-equation-extraneous",
+      "unlocks": "physics.ohm-test-fixed-resistor",
+      "strength": "helpful",
+      "reason": "先排除让分母为零的候选读数，再用同一工况下非零电流和对应电压求电阻。"
+    },
+    {
+      "prerequisite": "math.choose-the-unknown-in-a-power-before-selecting-an-inverse",
+      "unlocks": "physics.estimate-remaining-undecayed-fraction-after-whole-half-lives-and-explain-randomness",
+      "strength": "helpful",
+      "reason": "通过区分未知的保留因子与未知的时段数，把连续减半的总体模型对应到开方和对数两种逆运算。"
+    },
+    {
+      "prerequisite": "math.compare-count-times-arm-length-on-a-balanced-beam-with-equal-weights",
+      "unlocks": "physics.lever-perpendicular-arm",
+      "strength": "helpful",
+      "reason": "把棋子个数和格数分别换算成力与到作用线的垂直距离，就能检验简化乘积是否代表相等的力矩。"
+    },
+    {
+      "prerequisite": "math.vector-solve-components-in-an-oblique-basis",
+      "unlocks": "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation",
+      "strength": "helpful",
+      "reason": "用斜基系数还原两个直角方向的分量，可以检验分段力与时间的乘积相加后是否给出正确的总冲量。"
+    },
+    {
+      "prerequisite": "math.identify-an-operation-law-in-a-letter-equality",
+      "unlocks": "physics.pool-distance-and-time-when-the-same-motion-trial-is-divided-into-segments",
+      "strength": "helpful",
+      "reason": "把分配律中提取的公因数还原为共同用时，发现用时不等时就要分别累计路程与时间。"
+    },
+    {
+      "prerequisite": "chinese.explain-repeatable-success-by-checking-its-cause",
+      "unlocks": "physics.check-a-stable-reading-against-an-independent-mass-reference",
+      "strength": "helpful",
+      "reason": "把学习故事里的偶然成功和可复现表现分开，再引入已知质量作独立核对，才能判断稳定的读数是否准确。"
+    },
+    {
+      "prerequisite": "math.rotate-on-grid-center-direction-quarter-turn",
+      "unlocks": "physics.identify-series-and-parallel-by-shared-endpoints-after-redrawing",
+      "strength": "helpful",
+      "reason": "绕同一中心旋转时追踪对应点，再比较各灯端点是否仍重合在同一对节点上。"
+    },
+    {
+      "prerequisite": "chinese.match-each-explanation-arrow-with-the-verb-that-justifies-it",
+      "unlocks": "physics.suke9-upper-numbered-display",
+      "strength": "helpful",
+      "reason": "在流程箭头旁标明发出和提示两个动作，能分清呼叫起点与显示位置。"
+    },
+    {
+      "prerequisite": "geography.weather-forecast-window-symbols-and-wind-direction",
+      "unlocks": "physics.suke9-lower-gesture",
+      "strength": "helpful",
+      "reason": "先确认风向符号表达来向还是去向，再用同样的核对步骤解释通信信号。"
+    },
+    {
+      "prerequisite": "geography.pipeline-links",
+      "unlocks": "physics.suke9-lower-wired",
+      "strength": "helpful",
+      "reason": "沿管线追踪起点、过境点和终点时先认清所追踪的对象，换成数据后重新判断发送和接收方向。"
+    },
+    {
+      "prerequisite": "math.primary-route-follow-reverse-directions",
+      "unlocks": "physics.suke9-upper-branch-count",
+      "strength": "helpful",
+      "reason": "按路线逐段列出公共段和分岔后的不同段，就能区分干路元件与并联支路元件。"
+    },
+    {
+      "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+      "unlocks": "physics.suke9-upper-classroom-lights",
+      "strength": "helpful",
+      "reason": "把先后检查写成条件分支，能找出总开关和局部开关各自约束的路径。"
+    },
+    {
+      "prerequisite": "biology.picture-type-vs-object",
+      "unlocks": "physics.suke8-lower-states",
+      "strength": "helpful",
+      "reason": "先区分模式图为表达结构而保留的特征与绘图约定，再从相对间隔识别物态。"
+    },
+    {
+      "prerequisite": "math.percent-original-price",
+      "unlocks": "physics.compare-motor-model-performance-by-repeatable-motion",
+      "strength": "helpful",
+      "reason": "把每轮启动总数作为分母，再比较总成功率和轮间波动，避免只看成功次数。"
+    },
+    {
+      "prerequisite": "geography.renewable-site-constraints",
+      "unlocks": "physics.suke9-lower-grid",
+      "strength": "helpful",
+      "reason": "从选址所依靠的自然资源出发，沿能量转化链定位发电机的输入端和输出端。"
+    },
+    {
+      "prerequisite": "biology.pep7u-cell-duty-connectors",
+      "unlocks": "physics.suke9-lower-mini-motor",
+      "strength": "helpful",
+      "reason": "沿用细胞分工图中区分信息和能量的读图方法，分别追踪控制指令与驱动能量。"
+    },
+    {
+      "prerequisite": "math.convert-area-units",
+      "unlocks": "physics.suke9-upper-integrated-circuit",
+      "strength": "helpful",
+      "reason": "统一平方单位后比较模块占位，把面积缩减的结论限定在实际比较的部件上。"
+    },
+    {
+      "prerequisite": "chinese.write-an-experiment-report-with-conditions-and-a-supported-claim",
+      "unlocks": "physics.suke9-upper-kinetic-control",
+      "strength": "helpful",
+      "reason": "按实验报告中条件、重复次数与结果的顺序核对数据，先排除质量不同的比较组。"
+    },
+    {
+      "prerequisite": "chinese.choose-expository-methods-that-make-a-feature-clear",
+      "unlocks": "physics.distinguish-ionizing-radiation-imaging-from-therapy-by-purpose-and-evidence",
+      "strength": "helpful",
+      "reason": "根据说明目的选择信号路径图或能量分布图，从图中需要读出的量辨别技术用途。"
     }
   ],
   "questions": [

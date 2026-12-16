@@ -109450,6 +109450,24 @@
       "unlocks": "tech.classify-an-engineering-project-by-delivery-and-context",
       "strength": "helpful",
       "reason": "对照铁路技术演示和实际运输资料，能把支撑技术、交付的线路网络及其历史影响分层说明。"
+    },
+    {
+      "prerequisite": "chinese.check-a-local-message-by-source-date-and-scope",
+      "unlocks": "history.compare-museum-firsts-with-their-founder-and-public-scope",
+      "strength": "helpful",
+      "reason": "核对消息的适用范围时，把地点、创办者和开放对象都列出来，才能确定年代比较的对象。"
+    },
+    {
+      "prerequisite": "chinese.support-an-opinion-and-respond-to-a-different-view",
+      "unlocks": "history.distinguish-a-museum-education-plan-from-visitor-learning-evidence",
+      "strength": "helpful",
+      "reason": "先把教育目标写成学生能做的事，再挑能呈现这种表现的作品作论据。"
+    },
+    {
+      "prerequisite": "math.cardinal-directions-anchor-and-opposites",
+      "unlocks": "history.song-navigation-compass-observation",
+      "strength": "helpful",
+      "reason": "从已知方向推定其余方位，能说明磁针怎样帮助航海者在看不到日月时辨向。"
     }
   ],
   "questions": [

@@ -4737,6 +4737,24 @@
       "unlocks": "math.diff-use-the-quotient-rule-with-the-correct-numerator-order-and-original-nonzero-denominator",
       "strength": "helpful",
       "reason": "先分清累计路程和对应时间，才能确定商法则中的分子次序，避免把平均速率当瞬时速度。"
+    },
+    {
+      "prerequisite": "math.cuboid-volume-interior-dimensions-capacity",
+      "unlocks": "physics.mass-per-volume",
+      "strength": "helpful",
+      "reason": "把盒内尺寸相乘得到的容量作为盛满时液体的体积，再按单位体积质量比较两份液体。"
+    },
+    {
+      "prerequisite": "math.triangular-prism-net-match-lateral-edges-and-two-ends",
+      "unlocks": "physics.pressure-contact",
+      "strength": "helpful",
+      "reason": "从展开图核准每块侧面与底边的配对，才能把平放时实际接触的那一块面积代入压强计算。"
+    },
+    {
+      "prerequisite": "math.pep6b-stacked-volume",
+      "unlocks": "physics.displaced-volume",
+      "strength": "helpful",
+      "reason": "把共用底面作为分段标记，根据水面位置决定组合体中究竟哪几部分计入排液体积。"
     }
   ],
   "questions": [

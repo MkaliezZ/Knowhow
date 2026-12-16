@@ -330564,6 +330564,54 @@
       "unlocks": "physics.compare-how-load-changes-affect-terminal-voltage-current-and-internal-loss",
       "strength": "helpful",
       "reason": "从输入扣除内耗得到负载功率，再用开区间判断理论峰值和实际工作点的区别。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.space-recognize-a-frustum-by-reconstructing-the-original-apex",
+      "strength": "helpful",
+      "reason": "把影子边界的直线光路当作侧棱，反向追到光源，就能检验两平行截面能否还原出一个锥体。"
+    },
+    {
+      "prerequisite": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "unlocks": "math.space-generate-a-cylinder-cone-or-frustum-from-an-axial-rotation",
+      "strength": "helpful",
+      "reason": "把同轴轮缘路程的比较移到旋转三角形上，按各点到轴的垂距辨认截面半径。"
+    },
+    {
+      "prerequisite": "physics.use-density-as-conditional-evidence-for-material-identity-and-test-voids-or-mixtures",
+      "unlocks": "math.space-decompose-a-composite-solid-at-interfaces-and-voids",
+      "strength": "helpful",
+      "reason": "从平均密度不足以唯一识别材料出发，先识别分界面，再分别核算可能使用不同材料的各段体积。"
+    },
+    {
+      "prerequisite": "geography.contour-slope",
+      "unlocks": "math.derive-cone-slant-height-and-axial-section-area-from-radius-and-height",
+      "strength": "helpful",
+      "reason": "先由等高线疏密比较相同高差下的水平距离，再把轴截面的一半还原为坡长计算所需的直角三角形。"
+    },
+    {
+      "prerequisite": "physics.pinhole-map-ray-endpoints-to-the-limited-receiving-screen",
+      "unlocks": "math.compare-sight-angles-for-one-chord-using-a-reference-circle-and-an-exterior-angle",
+      "strength": "helpful",
+      "reason": "将小孔两条边缘光线画到屏上，把能否接住像的问题转化成同一条弦在圆内、圆上和圆外所张角的比较。"
+    },
+    {
+      "prerequisite": "physics.convert-a-known-material-mass-into-area-at-a-specified-layer-thickness",
+      "unlocks": "math.space-derive-circular-frustum-lateral-area-from-similar-cones",
+      "strength": "helpful",
+      "reason": "把材料质量换成可覆盖面积，接着用补锥相减求出圆台侧壳的实际面积需求。"
+    },
+    {
+      "prerequisite": "physics.avoid-bubble-water-uptake-and-incomplete-immersion-bias-in-an-irregular-solid-density-measurement",
+      "unlocks": "math.space-establish-the-frustum-volume-formula-from-similar-cones",
+      "strength": "helpful",
+      "reason": "用排水法的完全浸没条件建立独立量值，再用相似锥体相减得到无气泡时的体积基准。"
+    },
+    {
+      "prerequisite": "geography.anchor-two-northeast-relief-profiles-to-map-transects",
+      "unlocks": "math.recover-the-shared-coordinate-and-lost-direction-in-a-planar-projection",
+      "strength": "helpful",
+      "reason": "把地形图上固定一条剖面线的操作写成坐标限制，再检验投影矩阵是否保留了这一限制所需的信息。"
     }
   ],
   "questions": [

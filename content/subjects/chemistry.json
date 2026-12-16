@@ -101021,6 +101021,78 @@
       "unlocks": "math.elective-check-the-euler-characteristic-of-a-sphere-like-polyhedral-surface-under-edge-subdivision",
       "strength": "helpful",
       "reason": "图形细分改变顶点和棱的计数，晶胞粒子数则取决于实际粒子的位置与共享份额。"
+    },
+    {
+      "prerequisite": "math.sets-union-intersection",
+      "unlocks": "chemistry.infer-a-periodic-energy-band-from-large-gaps-rather-than-a-matching-shell-number",
+      "strength": "helpful",
+      "reason": "用两个集合分别表达能量接近和层号相同，取交集可检验两种划分是否重合。"
+    },
+    {
+      "prerequisite": "biology.observation-note-versus-claim",
+      "unlocks": "chemistry.distinguish-a-material-structure-hypothesis-from-a-documented-property-result",
+      "strength": "helpful",
+      "reason": "沿用观察记录中分开现象与解释的做法，将仪器读数和据模型提出的判断分别登记。"
+    },
+    {
+      "prerequisite": "math.test-whether-a-set-description-determines-membership",
+      "unlocks": "chemistry.sstp-structure-folio-17",
+      "strength": "helpful",
+      "reason": "把模糊的接近关系改成可逐项判定的间隔规则，再独立按主量子数核对层号。"
+    },
+    {
+      "prerequisite": "math.elapsed-time-clock",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-184",
+      "strength": "helpful",
+      "reason": "把拍照时刻减去各自开始时刻，才能按相同暴露时间配对观察。"
+    },
+    {
+      "prerequisite": "chinese.verify-attribution-and-correction-in-a-public-statement",
+      "unlocks": "chemistry.trace-each-line-in-a-material-report-to-a-matching-record-and-keep-unsupported-claims-open",
+      "strength": "helpful",
+      "reason": "把公共表达中的逐句核实和标明出处用于成果图，避免让一项测试替另一项性质背书。"
+    },
+    {
+      "prerequisite": "math.integer-axis",
+      "unlocks": "chemistry.period-high-valence",
+      "strength": "helpful",
+      "reason": "按数轴上的左右次序比较带符号的价态，再用到原点的距离判断绝对值的变化。"
+    },
+    {
+      "prerequisite": "biology.plant-project-hypothesis-check-after-confounding",
+      "unlocks": "chemistry.predict-an-unfamiliar-main-group-elements-properties-and-list-separate-testable-expectations",
+      "strength": "helpful",
+      "reason": "把行内比较与同族相似拆成两项假设，为每项单独指定可核验的记录。"
+    },
+    {
+      "prerequisite": "math.angle-size-opening-rays-length-irrelevant",
+      "unlocks": "chemistry.read-simple-molecular-shape-from-a-three-dimensional-model-not-just-its-formula",
+      "strength": "helpful",
+      "reason": "对齐中心与一条键方向后比较开口，排除模型杆长对空间形状判断的干扰。"
+    },
+    {
+      "prerequisite": "math.ordered-pair-grid-column-row-natural-position",
+      "unlocks": "chemistry.shell-position-roundtrip",
+      "strength": "helpful",
+      "reason": "把周期和主族分别绑定到行与列，按约定顺序定位后再用电子总数反查。"
+    },
+    {
+      "prerequisite": "biology.germination-oxygen-water-temperature",
+      "unlocks": "chemistry.trace-ferrous-hydroxide-change-in-air-with-time-matched-reference-records",
+      "strength": "helpful",
+      "reason": "借用萌发对照中固定观察时长、只改变供氧条件的思路，分开初始现象与后续转化。"
+    },
+    {
+      "prerequisite": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+      "unlocks": "chemistry.compare-direction-dependent-properties-of-layered-solids-using-within-layer-and-between-layer-interactions",
+      "strength": "helpful",
+      "reason": "控制导体长度和截面积后再改变晶层朝向，才能把电阻差异与电子移动方向联系起来。"
+    },
+    {
+      "prerequisite": "math.statistics-context-scope-bounded-claim",
+      "unlocks": "chemistry.qualify-a-solubility-table-claim-by-temperature-and-bracket-the-range-left-unmeasured",
+      "strength": "helpful",
+      "reason": "先界定图表实际记录的温度点，再区分两端平均变化和各小段的局部变化。"
     }
   ],
   "questions": [

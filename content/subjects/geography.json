@@ -112349,6 +112349,90 @@
       "unlocks": "math.read-counterclockwise-planar-rotation-from-its-two-by-two-matrix",
       "strength": "helpful",
       "reason": "把地点和指北箭头放进同一个旋转变换，就不会把纸面上方固定当作北方。"
+    },
+    {
+      "prerequisite": "math.cut-edge-replacement-exterior-length",
+      "unlocks": "geography.distinguish-straight-map-distance-and-a-canal-route",
+      "strength": "helpful",
+      "reason": "先记录消失与新增的边界，再把沿岸折线的净变化按比例换算，避免把端点直线距离当岸线长度。"
+    },
+    {
+      "prerequisite": "math.recognize-a-right-prism-by-the-direction-of-its-bases",
+      "unlocks": "geography.planet-orbit-structure-from-plan-and-edge-views",
+      "strength": "helpful",
+      "reason": "用直棱柱验证沿不同方向观察会丢失哪一维，再把这种判断迁移到行星轨道的俯视图与侧视图。"
+    },
+    {
+      "prerequisite": "math.plane-straight-lines-extend-before-classify",
+      "unlocks": "geography.gded7-upper-tilt",
+      "strength": "helpful",
+      "reason": "延长直线检验平行后再核对有向端点，可以区别倾斜方向一致和仅倾角数值一致。"
+    },
+    {
+      "prerequisite": "chinese.preserve-qualifiers-when-restating-an-observation",
+      "unlocks": "geography.limit-crop-expansion-claims-to-mapped-cultivation-areas-and-dates",
+      "strength": "helpful",
+      "reason": "保留观察时间和资料范围，能避免把两个年份的空间差异写成逐年变化。"
+    },
+    {
+      "prerequisite": "chinese.trace-a-nature-sentences-stimulus-and-visible-trace-with-its-verbs",
+      "unlocks": "geography.order-deposition-uplift-and-erosion-using-their-separate-landscape-traces",
+      "strength": "helpful",
+      "reason": "从动词和动作对象识别前后条件，可以把地貌形成证据整理成有根据的顺序。"
+    },
+    {
+      "prerequisite": "chinese.classify-a-reading-event-checklist-by-what-each-item-helps-the-volunteer-do",
+      "unlocks": "geography.sort-corn-belt-evidence-by-growing-conditions-machinery-and-market",
+      "strength": "helpful",
+      "reason": "按用途整理材料能把农业生产条件和市场条件分开，防止把所有优势都写成气候。"
+    },
+    {
+      "prerequisite": "chinese.several-hands-split",
+      "unlocks": "geography.gded8-upper-cluster",
+      "strength": "helpful",
+      "reason": "沿分工顺序追踪物件与消息的去向，能具体解释企业邻近为何有利于协作。"
+    },
+    {
+      "prerequisite": "math.category-switch-criterion-same-set",
+      "unlocks": "geography.gded8-upper-impact",
+      "strength": "helpful",
+      "reason": "同一批交通事件可按运输方式或服务对象重新分组，合计不变能帮助检查漏记。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "geography.resources-and-development",
+      "strength": "helpful",
+      "reason": "把表格每列改写成有指标和单位的比较句，便于区分资源产出、产业和环境证据。"
+    },
+    {
+      "prerequisite": "math.two-sided-inequality-match-bounds-and-endpoint-inclusion",
+      "unlocks": "geography.pep-g1-peaks",
+      "strength": "helpful",
+      "reason": "逐项表示含边界的取值范围，再取同时满足两项的地块，能发现只看坡度的遗漏。"
+    },
+    {
+      "prerequisite": "math.survey-response-interval-options-no-overlap-no-gaps",
+      "unlocks": "geography.classify-clastic-rock-samples-with-grain-size-and-cementation",
+      "strength": "helpful",
+      "reason": "先用互斥区间判断粒度，再检查是否固结，能分清颗粒分类和岩石鉴定。"
+    },
+    {
+      "prerequisite": "chinese.explain-open-ended-evidence",
+      "unlocks": "geography.order-folding-and-later-faulting-with-cross-cutting-evidence",
+      "strength": "helpful",
+      "reason": "把观察事实和解释分开写，能说明构造先后的依据是切割关系而非画面高低。"
+    },
+    {
+      "prerequisite": "chinese.formal-notice-required-fields",
+      "unlocks": "geography.community-flood-drill-confirmation-accessible-assistance-and-return",
+      "strength": "helpful",
+      "reason": "写清对象、时间、地点和事项后，再逐一核对送达和协助安排，便于发现遗漏。"
+    },
+    {
+      "prerequisite": "chinese.shorten-a-technical-account-without-dropping-verifiable-conditions",
+      "unlocks": "geography.tourism-mountain-rainfall-catchment-and-route-safety-decisions",
+      "strength": "helpful",
+      "reason": "压缩预案时保留条件和程序，才能分清局部天气、上游汇水风险和复评权限。"
     }
   ],
   "questions": [

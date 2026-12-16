@@ -106107,6 +106107,54 @@
       "unlocks": "math.rv-compare-a-random-score-with-a-fixed-choice-by-expected-net-score-and-disclose-the-objective",
       "strength": "helpful",
       "reason": "模型给出的概率可以用来加权计分，却不能指定少数几轮中的出现次数。"
+    },
+    {
+      "prerequisite": "math.count-at-least-one-hit-by-listing-the-all-miss-paths",
+      "unlocks": "biology.inheritance-random-pairing-model-and-trial-audit",
+      "strength": "helpful",
+      "reason": "比较两种规则下全未命中的路径概率，检查模拟配子时上一轮结果有没有改变下一轮的抽取机会。"
+    },
+    {
+      "prerequisite": "chinese.mask-code-and-character",
+      "unlocks": "biology.classify-traits-habit",
+      "strength": "helpful",
+      "reason": "明确面具上哪项共同特征提示身份，可以帮助区分生物观察中按外形分类和按行为分类的两套依据。"
+    },
+    {
+      "prerequisite": "chinese.write-an-animal-profile-with-checked-source-details",
+      "unlocks": "biology.frog-lizard-claim",
+      "strength": "helpful",
+      "reason": "写动物介绍时给每个特征标明资料对象，能阻止从共同运动方式推出相同体表结构。"
+    },
+    {
+      "prerequisite": "chinese.classify-a-reading-event-checklist-by-what-each-item-helps-the-volunteer-do",
+      "unlocks": "biology.locust-feed-motion",
+      "strength": "helpful",
+      "reason": "从动作产生的效果确定分类依据，可以把外形不同但同属运动功能的结构放在一起。"
+    },
+    {
+      "prerequisite": "history.early-human-sites-map",
+      "unlocks": "biology.human-evolution-mosaic-trait-evidence",
+      "strength": "helpful",
+      "reason": "按距今年数排序后还要核对遗存部位，时间关系不能代替同一指标的比较。"
+    },
+    {
+      "prerequisite": "chinese.shorten-a-technical-account-without-dropping-verifiable-conditions",
+      "unlocks": "biology.pep8l-ancestor-tree-tips",
+      "strength": "helpful",
+      "reason": "精简科学说明时要保留分支关系，不能把并列的两个末端改成先后相生。"
+    },
+    {
+      "prerequisite": "chinese.keep-a-proposed-explanation-separate-from-reported-facts",
+      "unlocks": "biology.separate-habitability-clues-from-direct-evidence-of-life-in-a-planet-report",
+      "strength": "helpful",
+      "reason": "区分报告中观察到的现象与提出的假说，有助于判断证据能支持多强的结论。"
+    },
+    {
+      "prerequisite": "math.converse-swap-hypothesis-conclusion-test-counterexample",
+      "unlocks": "biology.biotech-gel-readout-migration-and-identity-uncertainty",
+      "strength": "helpful",
+      "reason": "检查逆命题是否成立，有助于区分图上尺寸信息与唯一身份判断。"
     }
   ],
   "questions": [
