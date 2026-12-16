@@ -2,9 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R431 · Practice review and paths across nine subjects
+## R432 · Practice review and paths across nine subjects
 
-The graph archive now includes subject-components.csv. Traversing same-subject links in either direction connects all registered topics within each of mathematics, physics, chemistry, biology, history and geography. Chinese, English and civics still have 18, 33 and 20 separate groups respectively. Filter by the smallest topic ID in a group and check relations.csv for prerequisite direction.
+Sixty-eight new links in Chinese, English and civics connect 1,049 previously separated topics. Each subject now forms one connected group when traversed in either direction. See subject-components.csv for groups and relations.csv for prerequisite direction. Export checks for disconnected subjects, duplicate links and directed cycles across all nine subjects.
 
 ### Offline practice bank
 
@@ -26,13 +26,13 @@ Twenty exercises in Grade 6 PEP English (first semester, Unit 6) now support sev
 
 For Grade 1 mathematics, 26 existing exercises now connect 13 topics to four outcomes in the 2025 revision. The pairs address counting, addition and subtraction, classification and spatial descriptions. Each pair covers only the skill it tests.
 
-Thirteen new links connect chemistry, geography and history to other subjects. Traversing the nine-subject graph in either direction, 21,044 topics reach another subject in one step, 4,096 in two, 644 in three and 38 in four. Examples in relations.csv include conductivity curves and monotonicity, eclipses and light propagation, and archaeological context and stratigraphy.
+Thirteen new links connect chemistry, geography and history to other subjects. Traversing the nine-subject graph in either direction, 21,044 topics reach another subject in one step, 4,099 in two, 641 in three and 38 in four. Examples in relations.csv include conductivity curves and monotonicity, eclipses and light propagation, and archaeological context and stratigraphy.
 
 All 34 registered topics in the new PEP Grade 6 English second semester volume have both an English link and a direct link to another core subject. Six new links cover communication, inquiry, cards, personal information, camp retelling and listening for programme details. The 20 page gaps remain open.
 
 The nine-subject archive includes `practice-review.csv` with 99 source gaps across 95 topics. Of these, 89 lack a navigable page and 10 have a page without a paired exercise. The sources include 21 textbook entries, 4 standards entries and 74 supplementary entries. Each row lists a location and question IDs for the same topic in another source. Check grade suitability before use. Additional foreign languages are deferred.
 
-The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,682 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
+The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,750 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
 R412 adds outcomes.csv with 4,362 registered learning outcomes and their question counts. In standards-review.csv, 7,521 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
@@ -46,7 +46,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
-The nine subjects have 150,398 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 185,819 diagnostic questions and 73,050 links. See the [coverage tables](content/standards/STATUS.md).
+The nine subjects have 150,398 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 185,819 diagnostic questions and 73,118 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 

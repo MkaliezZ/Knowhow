@@ -252,6 +252,7 @@ def subject_components():
     rows = [['学科', '组内最小编号', '组内知识点数', '组内同科关系数', '组内直接跨科点数',
              '知识点编号', '主年级', '知识点']]
     remaining = set(t)
+    first = {}
     for key in sorted(t):
         if key not in remaining:
             continue
@@ -262,6 +263,9 @@ def subject_components():
                 remaining.remove(neighbor)
                 nodes.append(neighbor)
         subject = t[key]['subject']
+        if subject in first:
+            raise ValueError(f'{subject}: no same-subject path from {first[subject]} to {key}')
+        first[subject] = key
         degree_sum = sum(len(same[node]) for node in nodes)
         direct_count = sum(bool(cross[node]) for node in nodes)
         for node in sorted(nodes):
@@ -269,7 +273,35 @@ def subject_components():
                 raise ValueError(f'Unexpected subject in component {key}')
             rows.append([subject, key, len(nodes), degree_sum // 2, direct_count,
                          node, t[node]['grade'], t[node]['title']])
+    if set(first) != set(names):
+        raise ValueError(f'Missing subjects: {set(names) - set(first)}')
     return rows
+
+
+def check_direction(topics, edges):
+    """Topological traversal uses the original direction, including across subjects."""
+    count = dict.fromkeys(topics, 0)
+    successors = collections.defaultdict(list)
+    for source, target in edges:
+        successors[source].append(target)
+        count[target] += 1
+    ready = [key for key, degree in count.items() if not degree]
+    for source in ready:
+        for target in successors[source]:
+            count[target] -= 1
+            if not count[target]:
+                ready.append(target)
+    if len(ready) != len(count):
+        # Each remaining node has an incoming edge from the remainder.
+        parent = {b: a for a, b in edges if count[a] and count[b]}
+        node = next(iter(parent))
+        seen, route = {}, []
+        while node not in seen:
+            seen[node] = len(route)
+            route.append(node)
+            node = parent[node]
+        cycle = [node, *reversed(route[seen[node]:])]
+        raise ValueError('Directed cycle: ' + ' -> '.join(cycle))
 
 
 def preparatory_pack(archive, table):
@@ -321,7 +353,11 @@ for e in links:
     a, b = (e['prerequisite'], e['unlocks'])
     if a in t and b in t:
         assert e['reason'].strip()
+        if (a, b) in edges:
+            raise ValueError(f'Duplicate relation: {a} -> {b}')
         edges[a, b] = e['reason']
+check_direction(t, edges)
+component_rows = subject_components()
 with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
 
     def table(name, rows):
@@ -338,7 +374,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     table('outcome-questions.csv', details)
     table('outcome-pages.csv', page_rows)
     table('grade-coverage.csv', grade_rows)
-    table('subject-components.csv', subject_components())
+    table('subject-components.csv', component_rows)
     table('standards-review.csv', review)
     table('topics.csv', [['编号', '学科', '年级', '知识点', '学习目标', '诊断题数', '同科邻点', '跨科邻点', '预览例题数']] + [[a, x['subject'], x['grade'], x['title'], x['goal'], q[a], len(same[a]), len(cross[a]), previews[a]] for a, x in t.items()])
     table('relations.csv', [['先修编号', '后续编号', '先修学科', '后续学科', '先修知识点', '后续知识点', '关系理由']] + [[a, b, t[a]['subject'], t[b]['subject'], t[a]['title'], t[b]['title'], why] for (a, b), why in edges.items()])
