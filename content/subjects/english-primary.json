@@ -619055,6 +619055,682 @@
       "case_sensitive": true,
       "hint": "Women 已是复数，末尾没有 s。",
       "feedback": "Women 加撇号和 s 构成所有格，完整节日名为 Women's Day。"
+    },
+    {
+      "id": "english.menu-meal-label-and-choice.r484-0-basic",
+      "topic": "english.menu-meal-label-and-choice",
+      "type": "text",
+      "prompt": "读 “I’d like a bowl of soup, please.” 找出表示“一碗”的3个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "a bowl of"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "soup 前的词说明汤的分量。答案为 a bowl of。"
+    },
+    {
+      "id": "english.menu-meal-label-and-choice.r484-0-transfer",
+      "topic": "english.menu-meal-label-and-choice",
+      "type": "text",
+      "prompt": "你想点一碗面条。用 bowl、of、a 补全 “I'd like ___ noodles.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "a bowl of"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "量词放在 a 和 of 之间。答案为 a bowl of。"
+    },
+    {
+      "id": "english.origin-question-and-speaker.r484-1-basic",
+      "topic": "english.origin-question-and-speaker",
+      "type": "text",
+      "prompt": "读 “I am from Wuhan. I live in Xi'an now.” 找出表示“来自”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "am from"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "武汉是来处，西安是现居地。答案为 am from。"
+    },
+    {
+      "id": "english.origin-question-and-speaker.r484-1-transfer",
+      "topic": "english.origin-question-and-speaker",
+      "type": "text",
+      "prompt": "新同学的来处卡写着 “Mia — Dalian”。用 from、is 补全 “Mia ___ Dalian.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "is from"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "主语 Mia 是一个人，be 用 is。答案为 is from。"
+    },
+    {
+      "id": "english.animal-body-part-and-action.r484-2-basic",
+      "topic": "english.animal-body-part-and-action",
+      "type": "text",
+      "prompt": "读 “The bird has a long beak. It picks up seeds with it.” 找出表示“鸟喙”的1个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "beak"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "鸟用这个部位叼起种子。答案为 beak。"
+    },
+    {
+      "id": "english.animal-body-part-and-action.r484-2-transfer",
+      "topic": "english.animal-body-part-and-action",
+      "type": "text",
+      "prompt": "小鸭子用嘴夹起叶片。用 b 开头的四字母词补全 “The duck holds a leaf in its ___.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "beak"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "这里要填鸟类嘴部的名称。答案为 beak。"
+    },
+    {
+      "id": "english.facility-choose-by-service-and-opening.r484-3-basic",
+      "topic": "english.facility-choose-by-service-and-opening",
+      "type": "text",
+      "prompt": "读 “You can borrow books here. Please bring them back next week.” 找出表示“借书”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "borrow books"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "下周要把书带回来。答案为 borrow books。"
+    },
+    {
+      "id": "english.facility-choose-by-service-and-opening.r484-3-transfer",
+      "topic": "english.facility-choose-by-service-and-opening",
+      "type": "text",
+      "prompt": "图书馆服务卡有 read newspapers 和 borrow books。要把书带回家读，应该抄哪一项？ 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "borrow books"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "在馆读报不能满足把书带回家的需要。答案为 borrow books。"
+    },
+    {
+      "id": "english.name-card-respect-preferred-form.r484-4-basic",
+      "topic": "english.name-card-respect-preferred-form",
+      "type": "text",
+      "prompt": "读 “My name is Jing. Please call me Jo.” 找出表示“称呼我”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "call me"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "Jo 是本人希望别人使用的名字。答案为 call me。"
+    },
+    {
+      "id": "english.name-card-respect-preferred-form.r484-4-transfer",
+      "topic": "english.name-card-respect-preferred-form",
+      "type": "text",
+      "prompt": "小林想让新朋友叫自己 Lin。用 me、call 补全 “You can ___ Lin.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "call me"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "call 后接表示我的 me，再接昵称。答案为 call me。"
+    },
+    {
+      "id": "english.community-directions-cross-past-across-and-along.r484-5-basic",
+      "topic": "english.community-directions-cross-past-across-and-along",
+      "type": "text",
+      "prompt": "读 “First walk past the park. Then cross the street.” 找出表示“穿过街道”的3个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "cross the street"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "第二个动作要到街道另一侧。答案为 cross the street。"
+    },
+    {
+      "id": "english.community-directions-cross-past-across-and-along.r484-5-transfer",
+      "topic": "english.community-directions-cross-past-across-and-along",
+      "type": "text",
+      "prompt": "地图上邮局在街对面。用 street、cross、the 写出穿过街道的指令，首字母小写。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "cross the street"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "cross 后接要穿过的对象。答案为 cross the street。"
+    },
+    {
+      "id": "english.read-learning-tool-instruction.r484-6-basic",
+      "topic": "english.read-learning-tool-instruction",
+      "type": "text",
+      "prompt": "读 “First cut the paper. Then fold it.” 找出表示“剪纸这一步”的3个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "cut the paper"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "First 后面是折叠前的动作。答案为 cut the paper。"
+    },
+    {
+      "id": "english.read-learning-tool-instruction.r484-6-transfer",
+      "topic": "english.read-learning-tool-instruction",
+      "type": "text",
+      "prompt": "手工卡要求先画圆，再剪纸。用 paper、the、cut 补全 “Draw a circle and then ___.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "cut the paper"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "then 后先放表示剪的动词。答案为 cut the paper。"
+    },
+    {
+      "id": "english.community-job-match-action-service.r484-7-basic",
+      "topic": "english.community-job-match-action-service",
+      "type": "text",
+      "prompt": "读 “I work at the post office. I deliver letters by bike.” 找出表示“投递信件”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "deliver letters"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "by bike 说明工作时的交通方式。答案为 deliver letters。"
+    },
+    {
+      "id": "english.community-job-match-action-service.r484-7-transfer",
+      "topic": "english.community-job-match-action-service",
+      "type": "text",
+      "prompt": "职业卡有 sort parcels 和 deliver letters。邮递员正把信送到各家信箱，请抄写对应的任务。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "deliver letters"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "letters 指信件，parcels 指包裹。答案为 deliver letters。"
+    },
+    {
+      "id": "english.read-learning-tool-instruction.r484-8-basic",
+      "topic": "english.read-learning-tool-instruction",
+      "type": "text",
+      "prompt": "读 “Put the photo face down. Write on the back.” 找出表示“正面朝下”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "face down"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "这样才能在背面写字。答案为 face down。"
+    },
+    {
+      "id": "english.read-learning-tool-instruction.r484-8-transfer",
+      "topic": "english.read-learning-tool-instruction",
+      "type": "text",
+      "prompt": "猜图游戏开始前不能看到卡面。在 face up 和 face down 中选一项补全 “Place each card ___.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "face down"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "有图的一面不能朝上。答案为 face down。"
+    },
+    {
+      "id": "english.landmark-names-match-place-clue.r484-9-basic",
+      "topic": "english.landmark-names-match-place-clue",
+      "type": "text",
+      "prompt": "读 “Our display shows the Great Wall and its watchtowers.” 找出表示“长城”的2个连续英文单词，照原文抄写，不带句末标点。 不写冠词。",
+      "transfer": false,
+      "accepted": [
+        "Great Wall"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "名称在 the 后，watchtowers 是沿线建筑。答案为 Great Wall。"
+    },
+    {
+      "id": "english.landmark-names-match-place-clue.r484-9-transfer",
+      "topic": "english.landmark-names-match-place-clue",
+      "type": "text",
+      "prompt": "展签把 Great 与 Wall 分成两张词卡。给长城照片补全 “A walk on the ___”，按专名大写。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Great Wall"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "形容词 Great 放在 Wall 前面。答案为 Great Wall。"
+    },
+    {
+      "id": "english.age-question-versus-count-question.r484-10-basic",
+      "topic": "english.age-question-versus-count-question",
+      "type": "text",
+      "prompt": "读 “Tell me how many shells you see.” 找出表示“多少”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "how many"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "shells 是可以逐个数的物品。答案为 how many。"
+    },
+    {
+      "id": "english.age-question-versus-count-question.r484-10-transfer",
+      "topic": "english.age-question-versus-count-question",
+      "type": "text",
+      "prompt": "同学答 “Seven pencils.” 用 many、how 补全 “___ pencils are in the bag?”，注意句首大写。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "How many"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "问可数物品的数量用 How many。答案为 How many。"
+    },
+    {
+      "id": "english.shopping-find-size-colour-stock.r484-11-basic",
+      "topic": "english.shopping-find-size-colour-stock",
+      "type": "text",
+      "prompt": "读 “Blue caps are in stock. Red ones are sold out.” 找出表示“有现货”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "in stock"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "蓝帽和售罄的红帽状态相反。答案为 in stock。"
+    },
+    {
+      "id": "english.shopping-find-size-colour-stock.r484-11-transfer",
+      "topic": "english.shopping-find-size-colour-stock",
+      "type": "text",
+      "prompt": "店员能马上拿出一双白鞋。商品表只用 in stock 或 sold out，白鞋状态填什么？ 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "in stock"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "能立即提供表明还有货。答案为 in stock。"
+    },
+    {
+      "id": "english.guest-host-offer-thank-boundary.r484-12-basic",
+      "topic": "english.guest-host-offer-thank-boundary",
+      "type": "text",
+      "prompt": "读 “Excuse me, may I sit here?” 找出表示“我可以……吗”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "may I"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "说话者在请求允许。答案为 may I。"
+    },
+    {
+      "id": "english.guest-host-offer-thank-boundary.r484-12-transfer",
+      "topic": "english.guest-host-offer-thank-boundary",
+      "type": "text",
+      "prompt": "你在朋友家想用一下电话。用 I、may 补全 “___ use your phone?”，注意句首大写。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "May I"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "征求许可时 May 在主语 I 前。答案为 May I。"
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.r484-13-basic",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "type": "text",
+      "prompt": "读 “Our calendar says New Year's Eve on 31 December.” 找出表示“公历新年前夜”的3个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "New Year's Eve"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "12 月 31 日是元旦前一天。答案为 New Year's Eve。"
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.r484-13-transfer",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "type": "text",
+      "prompt": "日历上倒计时晚会在元旦前一晚举行。用 Eve、New、Year's 拼出该晚的英文名。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "New Year's Eve"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "Eve 指节日前夕，放在名称末尾。答案为 New Year's Eve。"
+    },
+    {
+      "id": "english.offer-help-specific-action-needs.r484-14-basic",
+      "topic": "english.offer-help-specific-action-needs",
+      "type": "text",
+      "prompt": "读 “My hands are full. Can you open the door?” 找出表示“把门打开”的3个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "open the door"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "说话者双手拿着东西，需要帮忙。答案为 open the door。"
+    },
+    {
+      "id": "english.offer-help-specific-action-needs.r484-14-transfer",
+      "topic": "english.offer-help-specific-action-needs",
+      "type": "text",
+      "prompt": "爸爸正端着餐盘走向关着的门。用 door、the、open 补全 “Can I ___ for you?” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "open the door"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "帮忙的动作放在门这个对象前。答案为 open the door。"
+    },
+    {
+      "id": "english.sports-activity-name-and-action-phrase.r484-15-basic",
+      "topic": "english.sports-activity-name-and-action-phrase",
+      "type": "text",
+      "prompt": "读 “We play football on the field after class.” 找出表示“踢足球”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "play football"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "field 表示活动场地。答案为 play football。"
+    },
+    {
+      "id": "english.sports-activity-name-and-action-phrase.r484-15-transfer",
+      "topic": "english.sports-activity-name-and-action-phrase",
+      "type": "text",
+      "prompt": "社团卡写着“用脚把球踢进球门”。用 football、play 补全 “We ___ on Fridays.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "play football"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "球类活动用 play 加球类名称。答案为 play football。"
+    },
+    {
+      "id": "english.picture-title-make-and-test-prediction.r484-16-basic",
+      "topic": "english.picture-title-make-and-test-prediction",
+      "type": "text",
+      "prompt": "读 “The story is called My Little Dog. The first line says a puppy is asleep.” 找出表示“小狗”的1个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "puppy"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "标题中的 Little Dog 提示了幼犬的意思。答案为 puppy。"
+    },
+    {
+      "id": "english.picture-title-make-and-test-prediction.r484-16-transfer",
+      "topic": "english.picture-title-make-and-test-prediction",
+      "type": "text",
+      "prompt": "原以为故事讲小猫，正文却说 “It is a baby dog.” 用 p 开头、以 y 结尾的五字母词给幼犬贴标签。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "puppy"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "baby dog 指年幼的狗。答案为 puppy。"
+    },
+    {
+      "id": "english.invite-partner-join-action.r484-17-basic",
+      "topic": "english.invite-partner-join-action",
+      "type": "text",
+      "prompt": "读 “I have a new story. Shall we read together?” 找出表示“一起读”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "read together"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "Shall we 表示邀请，问的是共同做什么。答案为 read together。"
+    },
+    {
+      "id": "english.invite-partner-join-action.r484-17-transfer",
+      "topic": "english.invite-partner-join-action",
+      "type": "text",
+      "prompt": "同伴带来一本漫画，你想邀请他一起读。用 together、read 补全 “Let's ___.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "read together"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "先写动作，再写表示一起的词。答案为 read together。"
+    },
+    {
+      "id": "english.ask-repeat-specific-missing-detail.r484-18-basic",
+      "topic": "english.ask-repeat-specific-missing-detail",
+      "type": "text",
+      "prompt": "读 “Sorry, could you say that again?” 找出表示“把刚才的话再说一遍”的3个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "say that again"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "again 提示请求重复。答案为 say that again。"
+    },
+    {
+      "id": "english.ask-repeat-specific-missing-detail.r484-18-transfer",
+      "topic": "english.ask-repeat-specific-missing-detail",
+      "type": "text",
+      "prompt": "广播员说了一句话，你没听清。用 again、say、that 补全 “Please ___.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "say that again"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "that 指刚才那句话，again 放在末尾。答案为 say that again。"
+    },
+    {
+      "id": "english.greeting-versus-leave-taking.r484-19-basic",
+      "topic": "english.greeting-versus-leave-taking",
+      "type": "text",
+      "prompt": "读 “Bye, Ben! I'll see you tomorrow.” 找出表示“再见面”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "see you"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "tomorrow 是下次见面的时间。答案为 see you。"
+    },
+    {
+      "id": "english.greeting-versus-leave-taking.r484-19-transfer",
+      "topic": "english.greeting-versus-leave-taking",
+      "type": "text",
+      "prompt": "同学放学告别，约好周一再见。用 you、see 补全 “___ on Monday!” 注意句首大写。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "See you"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "See you 可接下次见面的时间。答案为 See you。"
+    },
+    {
+      "id": "english.shopping-find-size-colour-stock.r484-20-basic",
+      "topic": "english.shopping-find-size-colour-stock",
+      "type": "text",
+      "prompt": "读 “The sign says all afternoon tickets are sold out.” 找出表示“售罄”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "sold out"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "下午场的票已经全卖完。答案为 sold out。"
+    },
+    {
+      "id": "english.shopping-find-size-colour-stock.r484-20-transfer",
+      "topic": "english.shopping-find-size-colour-stock",
+      "type": "text",
+      "prompt": "最后一个红书包也卖掉了。用 out、sold 补全店铺通知 “Red schoolbags are ___.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "sold out"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "sold 后面接 out 表示没有存货。答案为 sold out。"
+    },
+    {
+      "id": "english.clothing-layers-match-weather-and-action-lexicon.r484-21-basic",
+      "topic": "english.clothing-layers-match-weather-and-action-lexicon",
+      "type": "text",
+      "prompt": "读 “For the school run, wear sports shoes and a hat.” 找出表示“运动鞋”的2个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "sports shoes"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "跑步时脚上穿的是鞋。答案为 sports shoes。"
+    },
+    {
+      "id": "english.clothing-layers-match-weather-and-action-lexicon.r484-21-transfer",
+      "topic": "english.clothing-layers-match-weather-and-action-lexicon",
+      "type": "text",
+      "prompt": "运动会通知有 rain boots 和 sports shoes 两项。今天晴天，要参加短跑，请抄出适合的鞋。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "sports shoes"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "rain boots 是雨靴，短跑选择运动鞋。答案为 sports shoes。"
+    },
+    {
+      "id": "english.health-habit-plan-make-checkable-and-review.r484-22-basic",
+      "topic": "english.health-habit-plan-make-checkable-and-review",
+      "type": "text",
+      "prompt": "读 “After twenty minutes of reading, I take a break and stretch.” 找出表示“休息一下”的3个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "take a break"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "阅读暂停后做伸展动作。答案为 take a break。"
+    },
+    {
+      "id": "english.health-habit-plan-make-checkable-and-review.r484-22-transfer",
+      "topic": "english.health-habit-plan-make-checkable-and-review",
+      "type": "text",
+      "prompt": "计划表要求每练琴半小时休息一次。用 break、take、a 补全 “I ___ every thirty minutes.” 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "take a break"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "take 后面接 a break。答案为 take a break。"
+    },
+    {
+      "id": "english.read-an-english-calendar-with-solar-terms-and-festival-dates.r484-23-basic",
+      "topic": "english.read-an-english-calendar-with-solar-terms-and-festival-dates",
+      "type": "text",
+      "prompt": "读 “Solar term: the Beginning of Spring. Activity: drawing flowers.” 找出表示“立春”的4个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "the Beginning of Spring"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "Solar term 栏写节气，Activity 栏写活动。答案为 the Beginning of Spring。"
+    },
+    {
+      "id": "english.read-an-english-calendar-with-solar-terms-and-festival-dates.r484-23-transfer",
+      "topic": "english.read-an-english-calendar-with-solar-terms-and-festival-dates",
+      "type": "text",
+      "prompt": "活动卡把立春的英文词打乱成 Spring、of、the、Beginning。请还原节气栏，保留大小写。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "the Beginning of Spring"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "Beginning 在前，of 引出季节 Spring。答案为 the Beginning of Spring。"
+    },
+    {
+      "id": "english.read-an-english-calendar-with-solar-terms-and-festival-dates.r484-24-basic",
+      "topic": "english.read-an-english-calendar-with-solar-terms-and-festival-dates",
+      "type": "text",
+      "prompt": "读 “Our winter chart lists the Major Cold as a solar term.” 找出表示“大寒”的3个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "the Major Cold"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "as a solar term 表明它是节气名。答案为 the Major Cold。"
+    },
+    {
+      "id": "english.read-an-english-calendar-with-solar-terms-and-festival-dates.r484-24-transfer",
+      "topic": "english.read-an-english-calendar-with-solar-terms-and-festival-dates",
+      "type": "text",
+      "prompt": "气温记录旁要单列“大寒”。用 Cold、the、Major 还原本册节气名，保留大小写。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "the Major Cold"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "冠词在前，Major 修饰 Cold。答案为 the Major Cold。"
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.r484-25-basic",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "type": "text",
+      "prompt": "读 “World Book and Copyright Day is on 23 April. Our book swap is on Friday.” 找出表示“世界读书和版权日”的5个连续英文单词，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "World Book and Copyright Day"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "不要把校内交换书活动写进节日名。答案为 World Book and Copyright Day。"
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.r484-25-transfer",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "type": "text",
+      "prompt": "校历的纪念日栏缺少标题。用 Day、Book、World、Copyright、and 拼出世界读书和版权日的全名。 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "World Book and Copyright Day"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "World Book 在前，and 连接 Copyright，Day 放在最后。答案为 World Book and Copyright Day。"
     }
   ]
 }
