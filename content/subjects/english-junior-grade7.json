@@ -320367,7 +320367,7 @@
     {
       "id": "english.count-each-group-versus-total-in-scene-description.q2",
       "topic": "english.count-each-group-versus-total-in-scene-description",
-      "prompt": "“Room A has four chairs. Room B has three chairs.” Which count means altogether?",
+      "prompt": "平面图标注 “Room A: four chairs | Room B: three chairs”。导览员问 “How many chairs are there altogether in these two rooms?”",
       "hint": "altogether 包括两个房间。",
       "feedback": "四加三共七把。",
       "type": "choice",
@@ -320517,7 +320517,7 @@
     {
       "id": "english.count-each-group-versus-total-in-scene-description.q4",
       "topic": "english.count-each-group-versus-total-in-scene-description",
-      "prompt": "农场卡 “Each group has two visitors. Six visitors altogether.” 参观者把 six 当成每组数量。怎样从卡上说明？",
+      "prompt": "农场示意图标出三组访客。图注写 “Each group has two visitors. Six visitors altogether.” 有人把 six 当成每组人数。怎样用图注纠正？",
       "hint": "分别找 two 和 six 对应的词。",
       "feedback": "two 指每组，six 指两或多组合计，按卡应是三组。",
       "type": "choice",
@@ -320652,7 +320652,7 @@
     {
       "id": "english.family-tree-describe-relation-through-one-person.q1",
       "topic": "english.family-tree-describe-relation-through-one-person",
-      "prompt": "“Jo is my father's sister.” Jo 是说话人的什么人？",
+      "prompt": "家庭访谈中，Sam 说 “Jo is my father’s sister.” 请从 Sam 的角度填写家庭图。Jo 是 Sam 的什么人？",
       "hint": "先找爸爸，再找他的姐妹。",
       "feedback": "父亲的姐妹属于说话人的 aunt。",
       "type": "choice",
@@ -321147,7 +321147,7 @@
     {
       "id": "english.daily-routines-compare-when-local-times-are-different.q2",
       "topic": "english.daily-routines-compare-when-local-times-are-different",
-      "prompt": "练习卡 “Local time in Town A: 3 pm. Local time in Town B: 5 pm.” 两行标注说明了什么？",
+      "prompt": "同一时刻的日程卡写着 “Local time in Town A: 3 pm. Local time in Town B: 5 pm.” 这里的 local time 表示什么？",
       "hint": "每个时间后有自己的地点。",
       "feedback": "这是两地分别使用的当地时刻。",
       "type": "choice",
@@ -322685,7 +322685,7 @@
     {
       "id": "english.food-order-count-a-serving-versus-mass-food.junior-lex-02",
       "topic": "english.food-order-count-a-serving-versus-mass-food",
-      "prompt": "准备一份不含牛奶的点心。餐单列 “Biscuit containing butter, plain cucumber sticks and corn.” 哪组保留可选的两个食物？",
+      "prompt": "点心单写着 “One biscuit with butter, one serving of plain cucumber sticks, one serving of plain corn.” 需选两份不同的点心，排除含牛奶或黄油的食物。怎样点单？",
       "hint": "把有黄油的点心和蔬菜分开。",
       "feedback": "cucumber 是黄瓜，corn 是玉米，butter 是黄油，biscuit 是饼干。",
       "transfer": true,
@@ -324005,15 +324005,15 @@
     {
       "id": "english.choose-current-rule-by-source-and-notice-scope.junior-context-03",
       "topic": "english.choose-current-rule-by-source-and-notice-scope",
-      "prompt": "模拟活动 “A guard checks badges. A policeman or policewoman directs traffic outside.” 前台要把哪个岗位的来访者转到外面？",
-      "hint": "题设里的职责组合不同。",
-      "feedback": "guard 指警卫，policeman 或 policewoman 指警察。",
+      "prompt": "同学说所有问题都找门卫。今天的学校通知写着 “A guard checks badges. A policeman or policewoman directs traffic outside.” 有访客需要交通指引。前台按通知应怎样答复？",
+      "hint": "先确认今天的通知把两项工作分别交给谁。",
+      "feedback": "今天的通知把检查证件交给门卫，把室外交通指引交给警察。来访者问的是交通。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The visitor needing traffic assistance should speak to the police officer outside.",
-        "The guard inside is the only person ever allowed to help with traffic.",
-        "Both job titles mean a visitor with no duties."
+        "The visitor should ask the police officer outside for traffic directions.",
+        "The visitor should ask the guard to direct traffic inside.",
+        "The visitor should ask the police officer to check badges at the gate."
       ],
       "correct": 0
     },
@@ -324155,15 +324155,15 @@
     {
       "id": "english.school-map-fix-reference-point-and-view.junior-context-02",
       "topic": "english.school-map-fix-reference-point-and-view",
-      "prompt": "学校后方离着两行树。来访者问 “Which row is in the school yard?” 要怎么回答？",
+      "prompt": "你站在教学楼后门，面向校外。示意图从近到远为 “You → Row A → school yard fence → Row B”。围栏是校院边界。访客问 “Which row is in the school yard?” 怎样按你的位置回答？",
       "hint": "row 是一排，yard 是院子。",
-      "feedback": "按图例把两排树与边界对齐。",
+      "feedback": "从后门看，先经过 A 排再到围栏，所以近处的 A 排在院内，越过围栏的 B 排在院外。",
       "transfer": true,
       "type": "choice",
       "options": [
         "The near row is in the school yard. The far row is outside it.",
-        "Each row is an indoor classroom, so location is irrelevant.",
-        "The far row is in the yard because school yard follows its name."
+        "The far row is in the school yard. The near row is outside it.",
+        "Both rows are in the school yard, beyond the back door."
       ],
       "correct": 0
     },

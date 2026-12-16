@@ -181516,15 +181516,15 @@
     {
       "id": "english.word-formation-suffix-and-context-fit.junior-lex-02",
       "topic": "english.word-formation-suffix-and-context-fit",
-      "prompt": "阅读卡 “More than half of these actors performed outdoors. An actress joined them after school.” 哪条编辑保留演出者类别？",
-      "hint": "演员不是观众。",
-      "feedback": "actor 与 actress 都表示演员，题中应保留加入的那位。",
+      "prompt": "阅读卡写着 “More than half of these actors performed outdoors. An actress joined them after school.” 哪一版改写同时保留了演员身份、人数范围和加入时间？",
+      "hint": "分别检查数量词、人物称呼和时间。",
+      "feedback": "Over half 保留了 more than half 的数量范围，不能改成 all。actress 指女演员，spectator 指观众。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "The actors performed outdoors and an actress joined later.",
-        "The audience performed instead, and no actor joined them.",
-        "An artist taught drawing but nobody acted."
+        "Over half the actors performed outdoors, and an actress joined them after school.",
+        "All the actors performed outdoors, and an actress joined them after school.",
+        "Over half the actors performed outdoors, and a spectator joined them after school."
       ],
       "correct": 0
     },

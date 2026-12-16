@@ -86999,14 +86999,14 @@
     {
       "id": "english.passive-time-and-modal-separate-test-plan-and-capability.junior-context-03",
       "topic": "english.passive-time-and-modal-separate-test-plan-and-capability",
-      "prompt": "实验脚注 “A light beam is measured by an instrument. A test will check the new technology next week.” 如何区分现在功能和下一步？",
+      "prompt": "实验脚注 “Test plan: A light beam is measured by an instrument. The new technology will be tested next week.” 如何准确转述现行做法和计划中的测试？",
       "hint": "instrument 是仪器，technology 是技术。",
-      "feedback": "现有测量与今后的测试分别说明。",
+      "feedback": "is measured 表示当前做法。will be tested 和 next week 一起说明测试尚未进行。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The technology passed its final test now and has no measuring instrument.",
-        "The light measures the tool because all instruments emit light.",
+        "The instrument will first measure the light beam next week. The test is over.",
+        "An instrument measures the light beam. The technology was tested last week.",
         "An instrument measures the light beam. The technology will be tested next week."
       ],
       "correct": 2
