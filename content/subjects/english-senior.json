@@ -408265,6 +408265,550 @@
       "hint": "分别判断 met 缺的是地点还是原因，再看 reason 后面要解释什么。",
       "feedback": "第一处说明见面的地点，第二处解释改换场地的原因，所以依次用 where 和 why。",
       "transfer": true
+    },
+    {
+      "id": "english.compare-historical-and-present-day-travel-on-a-shared-dimension.r396-upper-basic",
+      "topic": "english.compare-historical-and-present-day-travel-on-a-shared-dimension",
+      "type": "choice",
+      "prompt": "Two fictional travel notes describe the same river crossing. An earlier visitor paid a boatman. A recent visitor took a bus across a bridge. What can be compared directly?",
+      "options": [
+        "How each visitor crossed the river.",
+        "How long each visitor stayed.",
+        "How the river's depth changed.",
+        "What the two visitors paid in total."
+      ],
+      "correct": 0,
+      "hint": "找两份记录都说明的方面。",
+      "feedback": "两人过河方式都有交代，只有早期记录提到付款，不能据此比较全部费用。",
+      "transfer": false
+    },
+    {
+      "id": "english.compare-historical-and-present-day-travel-on-a-shared-dimension.r396-upper-transfer",
+      "topic": "english.compare-historical-and-present-day-travel-on-a-shared-dimension",
+      "type": "choice",
+      "prompt": "A fictional diary from 1880 says, “I drew the tower at dusk.” A recent travel blog says, “I photographed the tower at noon and posted the picture.” Which comparison stays within the evidence?",
+      "options": [
+        "Both visitors made a visual record, one by drawing and the other by photography.",
+        "Both shared their pictures with the public.",
+        "Drawing took longer than photography on these trips.",
+        "All earlier visitors preferred drawing to writing."
+      ],
+      "correct": 0,
+      "hint": "比较相同任务的完成方式，不扩大到其他人。",
+      "feedback": "两份材料都说到用图像记录塔，但只有博客提及发布，也没有提供耗时或群体偏好。",
+      "transfer": true
+    },
+    {
+      "id": "english.end-a-brief-encounter-with-a-reason-and-reciprocal-farewell.r396-upper-basic",
+      "topic": "english.end-a-brief-encounter-with-a-reason-and-reciprocal-farewell",
+      "type": "choice",
+      "prompt": "You've enjoyed chatting with a fellow traveller, but your ferry is boarding. Which line ends the conversation warmly and explains why you need to leave?",
+      "options": [
+        "They're boarding my ferry now. It was lovely talking to you. Enjoy your trip!",
+        "Tell me more about your last holiday.",
+        "I'm leaving. Let's start a new topic.",
+        "Why didn't you mention the ferry before?"
+      ],
+      "correct": 0,
+      "hint": "选择既解释离开又表达友好的收尾。",
+      "feedback": "登船是自然的离开理由，随后表达交流愉快并祝对方旅途顺利，符合结束谈话的目的。",
+      "transfer": false
+    },
+    {
+      "id": "english.end-a-brief-encounter-with-a-reason-and-reciprocal-farewell.r396-upper-transfer",
+      "topic": "english.end-a-brief-encounter-with-a-reason-and-reciprocal-farewell",
+      "type": "choice",
+      "prompt": "A fellow passenger says, “This is my stop. Thanks for the company, and have a great day!” Which reply respects the need to leave and returns the good wishes?",
+      "options": [
+        "I'd like to change the subject now.",
+        "You must stay until I finish my story.",
+        "Before you go, could you tell me the whole story again?",
+        "You too! It was great meeting you."
+      ],
+      "correct": 3,
+      "hint": "对方已到站，回应宜简短。",
+      "feedback": "You too 回应祝愿，再说很高兴认识对方，既友善又不耽误下车。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-acknowledge-a-concern-without-endorsing-an-assumption.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-acknowledge-a-concern-without-endorsing-an-assumption",
+      "type": "choice",
+      "prompt": "A student writes, “I wasn't invited to lunch. Perhaps they don't like me. I feel lonely.” Which reply shows empathy without treating the guess as a fact?",
+      "options": [
+        "You must have done something wrong.",
+        "That sounds lonely. We don't yet know why you weren't invited.",
+        "Everyone knows they planned to leave you out.",
+        "They clearly dislike you."
+      ],
+      "correct": 1,
+      "hint": "区分已经发生的事、感受和原因推测。",
+      "feedback": "没收到邀请和孤独感都有说明，别人不喜欢自己只是猜测，回信应给原因留出空间。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-acknowledge-a-concern-without-endorsing-an-assumption.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-acknowledge-a-concern-without-endorsing-an-assumption",
+      "type": "choice",
+      "prompt": "“My tutor wrote only two words on my essay. She must think it's awful. I'm upset.” Which response recognises the feeling and offers a way to check the interpretation?",
+      "options": [
+        "She certainly loved every line. Don't ask her anything.",
+        "Short comments never matter. Forget how you feel.",
+        "I can see why you're upset. Could you ask which parts she wants you to revise?",
+        "Two words prove she hated it. Start over."
+      ],
+      "correct": 2,
+      "hint": "既不替导师下结论，也不忽略来信者的感受。",
+      "feedback": "简短评语不能确定导师的态度。先承认对方难过，再建议询问具体修改意见，可以核实推测。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-add-phrase-detail-without-shifting-what-it-modifies.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-add-phrase-detail-without-shifting-what-it-modifies",
+      "type": "choice",
+      "prompt": "Expand “A child carried a basket.” The basket was made of straw. Which revision puts that detail on the right noun?",
+      "options": [
+        "A child made a basket and carried some straw.",
+        "A child carried straw instead of a basket.",
+        "A child made of straw carried a basket.",
+        "A child carried a basket made of straw."
+      ],
+      "correct": 3,
+      "hint": "判断 made of straw 应修饰谁。",
+      "feedback": "草编的是篮子，短语紧跟 basket 保留了原来的动作和修饰关系。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-add-phrase-detail-without-shifting-what-it-modifies.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-add-phrase-detail-without-shifting-what-it-modifies",
+      "type": "choice",
+      "prompt": "Draft: “A reporter interviewed the captain.” Add two facts: the reporter was from our school, and the captain spoke for the visiting team. Which revision preserves both roles?",
+      "options": [
+        "A visiting reporter interviewed the captain of our school team.",
+        "A reporter from our school interviewed the captain of the visiting team.",
+        "A reporter from the visiting team interviewed our school captain.",
+        "The captain from our school interviewed a visiting reporter."
+      ],
+      "correct": 1,
+      "hint": "把两个身份短语各自放回中心词后。",
+      "feedback": "from our school 限定 reporter，of the visiting team 限定 captain，原句采访者与受访者的关系也保留了。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-ask-which-preference-should-guide-a-club-choice.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-ask-which-preference-should-guide-a-club-choice",
+      "type": "choice",
+      "prompt": "“I'd love to learn pottery, but the chess club meets at a better time.” Which follow-up lets the student weigh both concerns?",
+      "options": [
+        "You should forget pottery and play chess.",
+        "What matters more to you here, trying pottery or finding a time that works?",
+        "You don't really like chess, do you?",
+        "Why would anyone choose pottery?"
+      ],
+      "correct": 1,
+      "hint": "要让对方自己权衡兴趣和时间。",
+      "feedback": "第一问平等列出两个考虑因素，没有暗示必须选哪一项。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-ask-which-preference-should-guide-a-club-choice.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-ask-which-preference-should-guide-a-club-choice",
+      "type": "choice",
+      "prompt": "“I enjoy working alone, but I'd also like to make friends through a project.” Which question explores the tension without assuming that one aim is wrong?",
+      "options": [
+        "Surely group work is the only sensible choice, isn't it?",
+        "Why not give up on meeting people?",
+        "How much independent work and how much group time would suit you?",
+        "Don't you think working alone is selfish?"
+      ],
+      "correct": 2,
+      "hint": "给独立工作和结交朋友都留下空间。",
+      "feedback": "询问适合的时间组合让对方说明实际偏好，其他问法先替对方否定了某种选择。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-complement-a-club-poster-with-spoken-information.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-complement-a-club-poster-with-spoken-information",
+      "type": "choice",
+      "prompt": "A poster says, “School Radio. Wednesdays at 4. Studio B.” At the club fair, pupils ask whether beginners need experience. Which spoken line adds the missing detail?",
+      "options": [
+        "Our club is called School Radio.",
+        "Studio B is where we meet.",
+        "No experience is needed. We'll show you how to use the microphone.",
+        "We meet on Wednesdays at four."
+      ],
+      "correct": 2,
+      "hint": "别把已有的海报信息再说一遍。",
+      "feedback": "海报已有时间地点，但没说入门要求，第一项说明无需经验还提供指导。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-complement-a-club-poster-with-spoken-information.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-complement-a-club-poster-with-spoken-information",
+      "type": "choice",
+      "prompt": "A gardening club poster gives the meeting time and place. Visitors ask how to join and what to bring. The club accepts sign-ups at the fair and lends tools. Which pitch answers both questions?",
+      "options": [
+        "Put your name on our list here today. You can borrow our tools.",
+        "Look at our poster for the time and place.",
+        "We love gardens, and our meetings are fun.",
+        "Bring your own tools. We don't accept names today."
+      ],
+      "correct": 0,
+      "hint": "补齐报名方式和用品准备两个空缺。",
+      "feedback": "现场登记和可以借工具都符合补充资料，既回应来访者也不改变原规定。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-distinguish-an-immediate-alternative-from-a-longer-goal.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-distinguish-an-immediate-alternative-from-a-longer-goal",
+      "type": "choice",
+      "prompt": "“I couldn't get a place in the evening class, so I'm studying online this month. I'll apply again in June.” What is the speaker doing now?",
+      "options": [
+        "Teaching the evening class.",
+        "Applying again in June.",
+        "Attending the evening class.",
+        "Studying online."
+      ],
+      "correct": 3,
+      "hint": "用 this month 找到当前安排。",
+      "feedback": "正在做的是线上学习，六月再申请仍是计划，没有证据显示已进入晚班。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-distinguish-an-immediate-alternative-from-a-longer-goal.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-distinguish-an-immediate-alternative-from-a-longer-goal",
+      "type": "choice",
+      "prompt": "“My trip to the coast was postponed. I started a local photo diary instead. I still hope to finish the coastal series next spring.” Which summary keeps the timeline accurate?",
+      "options": [
+        "The local diary is under way. The coastal series remains a goal.",
+        "The writer gave up photography altogether.",
+        "The local diary will begin only after next spring.",
+        "The coastal series is complete, and the diary has been cancelled."
+      ],
+      "correct": 0,
+      "hint": "对比 started 和 still hope。",
+      "feedback": "started 表明本地项目已经开始，hope to finish 表示海岸系列仍待完成，延期不代表放弃。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-hold-worry-and-confidence-together-in-a-summary.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-hold-worry-and-confidence-together-in-a-summary",
+      "type": "choice",
+      "prompt": "“I'm anxious about speaking on stage, but I know my research is solid.” What does the speaker feel confident about?",
+      "options": [
+        "The size of the audience.",
+        "The quality of the research.",
+        "The length of the speech.",
+        "The stage lighting."
+      ],
+      "correct": 1,
+      "hint": "找转折后有明确把握的对象。",
+      "feedback": "solid 表示研究扎实，担心的是上台发言，两个判断针对不同方面。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-hold-worry-and-confidence-together-in-a-summary.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-hold-worry-and-confidence-together-in-a-summary",
+      "type": "choice",
+      "prompt": "“The mountain route looks difficult. I'm not sure I can keep up. Still, after months of map practice, I trust my navigation skills.” Which note reflects both sides?",
+      "options": [
+        "The writer doubts their pace but trusts their ability to find the way.",
+        "The writer feels equally confident about speed and navigation.",
+        "The writer has no confidence in any skill.",
+        "The writer fears getting lost but is certain about their speed."
+      ],
+      "correct": 0,
+      "hint": "keep up 和 navigation 指向两种能力。",
+      "feedback": "跟上队伍涉及步速，读图练习带来的信心属于辨路能力，两者可以并存。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-keep-a-camp-programme-apart-from-a-participants-hopes.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-keep-a-camp-programme-apart-from-a-participants-hopes",
+      "type": "choice",
+      "prompt": "Camp schedule: “Friday: a group concert.” Leo writes, “I hope to perform a solo.” What has the camp actually scheduled?",
+      "options": [
+        "A private lesson for Leo.",
+        "A group concert.",
+        "A singing competition.",
+        "A solo for Leo."
+      ],
+      "correct": 1,
+      "hint": "分清主办方日程与个人愿望。",
+      "feedback": "日程只确认集体音乐会，Leo 想独唱并不意味着独唱已经获准。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-keep-a-camp-programme-apart-from-a-participants-hopes.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-keep-a-camp-programme-apart-from-a-participants-hopes",
+      "type": "choice",
+      "prompt": "A camp confirms a morning workshop and says an evening show is still under discussion. Rae hopes to host the show. Which introduction is accurate?",
+      "options": [
+        "Rae has already run the workshop and the show.",
+        "The workshop is confirmed. The show is undecided, and Rae would like to host it.",
+        "Rae will host the confirmed evening show.",
+        "Both activities have been cancelled at Rae's request."
+      ],
+      "correct": 1,
+      "hint": "分别核实已定、讨论中和个人希望。",
+      "feedback": "三条信息的确定性不同，第一项既保留已定的工作坊，又没有把晚会及主持人写成定案。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-keep-a-reading-outline-solution-at-its-actual-stage.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-keep-a-reading-outline-solution-at-its-actual-stage",
+      "type": "choice",
+      "prompt": "“I kept missing deadlines. My tutor suggested a weekly planner. I bought one yesterday but haven't used it yet.” What belongs under Action taken?",
+      "options": [
+        "Met every deadline.",
+        "Bought a planner.",
+        "Used the planner for a week.",
+        "Suggested a planner to the tutor."
+      ],
+      "correct": 1,
+      "hint": "区分买下工具与用过工具。",
+      "feedback": "bought 是已完成的动作，haven't used it yet 明确说明尚未开始使用。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-keep-a-reading-outline-solution-at-its-actual-stage.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-keep-a-reading-outline-solution-at-its-actual-stage",
+      "type": "choice",
+      "prompt": "“Our group lost track of changes to the script. We set up a shared file. Starting next week, one member will check it daily.” Which outline is accurate?",
+      "options": [
+        "Problem: tracking edits. Done: created a file. Planned: daily checks.",
+        "Problem: tracking edits. Done: daily checks. Planned: create a file.",
+        "Problem: missing actors. Done: daily checks. Planned: a shared file.",
+        "Problem: checking too often. Done: deleted the file. Planned: fewer edits."
+      ],
+      "correct": 0,
+      "hint": "把过去式和下一周的将来安排分开。",
+      "feedback": "困难是难以追踪修改，已经建好共享文件，日常检查将从下周开始。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-name-which-person-acts-in-a-two-person-advice-letter.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-name-which-person-acts-in-a-two-person-advice-letter",
+      "type": "choice",
+      "prompt": "Lena asks for advice about her friend Jay, who is nervous about a new class. You want Lena to offer to walk with him. Which reply fits?",
+      "options": [
+        "Dear Lena, you could ask Jay if he'd like you to walk with him.",
+        "Dear Jay, please walk with me tomorrow.",
+        "Dear Jay, ask Lena why she's nervous.",
+        "Dear Lena, tell Jay that he must walk with you."
+      ],
+      "correct": 0,
+      "hint": "核对收信人、提议者和选择权。",
+      "feedback": "来信者是 Lena，应由她主动询问 Jay 的意愿，而不是替 Jay 决定。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-name-which-person-acts-in-a-two-person-advice-letter.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-name-which-person-acts-in-a-two-person-advice-letter",
+      "type": "choice",
+      "prompt": "Sam writes, “My sister Noor is unsure whether to enter a contest. How can I help?” Which reply gives Sam a useful role while leaving the final decision to Noor?",
+      "options": [
+        "Dear Sam, register Noor today without asking her.",
+        "Dear Noor, make Sam enter instead.",
+        "Dear Sam, you could review the rules with Noor and let her decide whether to enter.",
+        "Dear Noor, Sam must make this choice for you."
+      ],
+      "correct": 2,
+      "hint": "先找谁在求助，再找谁应决定是否参赛。",
+      "feedback": "Sam 可以帮助阅读规则，Noor 才是可能参赛的人，决定权应留给她。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-preserve-rounding-and-date-in-an-education-statistic.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-preserve-rounding-and-date-in-an-education-statistic",
+      "type": "choice",
+      "prompt": "A fictional survey reports, “In 2022, about 30% of the 200 students surveyed walked to school.” Which paraphrase is faithful?",
+      "options": [
+        "Exactly 30 students walked to school in 2022.",
+        "In 2022, roughly three in ten of those surveyed walked to school.",
+        "In 2023, most local children walked to school.",
+        "Every school reported exactly 30% in 2022."
+      ],
+      "correct": 1,
+      "hint": "留意年份、约数和样本人群。",
+      "feedback": "roughly three in ten 保留约30%的意思，those surveyed 把结论限定在参加调查的人中。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-preserve-rounding-and-date-in-an-education-statistic.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-preserve-rounding-and-date-in-an-education-statistic",
+      "type": "choice",
+      "prompt": "A fictional school report says, “In 2019, nearly half of the first-year students borrowed a laptop at least once.” Which headline avoids overstating the result?",
+      "options": [
+        "Exactly half the school bought laptops in 2020.",
+        "Nearly half of first-year students at the school borrowed a laptop in 2019.",
+        "Most first-year students borrowed laptops every day in 2019.",
+        "Half of all teenagers owned laptops in 2019."
+      ],
+      "correct": 1,
+      "hint": "核对借用与拥有、至少一次与每天。",
+      "feedback": "原报告限于该校新生、2019年和近半数，借过不等于购买、拥有或日常使用。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-read-make-the-team-as-earning-a-place.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-read-make-the-team-as-earning-a-place",
+      "type": "choice",
+      "prompt": "“Forty students tried out for the volleyball team. Only twelve made the team.” What happened to those twelve?",
+      "options": [
+        "They started a new school.",
+        "They designed the team's uniforms.",
+        "They were selected to play on the team.",
+        "They taught the coach a new game."
+      ],
+      "correct": 2,
+      "hint": "选拔发生在结果之前。",
+      "feedback": "tried out 表示参加选拔，made the team 在这里表示获得队员席位。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-read-make-the-team-as-earning-a-place.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-read-make-the-team-as-earning-a-place",
+      "type": "choice",
+      "prompt": "“The school team has existed for years. After two trials I finally made the team. My brother, meanwhile, started a new neighbourhood team.” Which contrast is correct?",
+      "options": [
+        "The speaker earned a place on an existing team. The brother formed a new one.",
+        "The speaker founded the school team. The brother passed the school's trials.",
+        "Both founded new teams.",
+        "Both joined the same school team."
+      ],
+      "correct": 0,
+      "hint": "注意队伍是否早已存在。",
+      "feedback": "校队早已存在，试训后入选用 made the team。哥哥或弟弟另组新队，原文用 started。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-separate-a-course-recommendation-from-a-requirement.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-separate-a-course-recommendation-from-a-requirement",
+      "type": "choice",
+      "prompt": "Course notice: “Students must complete one science course. Our adviser suggests astronomy if you enjoy looking at the night sky.” What is compulsory?",
+      "options": [
+        "Choosing astronomy in particular.",
+        "Studying the sky every night.",
+        "Completing one science course.",
+        "Owning a telescope."
+      ],
+      "correct": 2,
+      "hint": "比较 must 和 suggests。",
+      "feedback": "硬性要求是完成一门科学课，天文学是根据兴趣提出的建议，并非唯一选择。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-separate-a-course-recommendation-from-a-requirement.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-separate-a-course-recommendation-from-a-requirement",
+      "type": "choice",
+      "prompt": "“Drawing is optional. Ms Bell recommends it because it develops observation skills. All design students must take geometry.” Which summary keeps the source, reason and requirement straight?",
+      "options": [
+        "Ms Bell requires drawing because geometry is optional.",
+        "Design students must choose drawing instead of geometry.",
+        "Ms Bell recommends geometry because drawing is compulsory.",
+        "Ms Bell recommends drawing for observation skills. Geometry is required for design students."
+      ],
+      "correct": 3,
+      "hint": "把推荐人、理由和强制课程分栏核对。",
+      "feedback": "建议来自 Ms Bell，推荐绘画是为训练观察力，设计专业学生必须修的是几何。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-turn-a-peer-checklist-item-into-a-focused-letter-revision.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-turn-a-peer-checklist-item-into-a-focused-letter-revision",
+      "type": "choice",
+      "prompt": "Draft: “Join our tour on Sunday at 10.” Peer note: “The time is clear. Add a meeting point.” Which revision fixes the gap?",
+      "options": [
+        "Meet us at the main gate on Sunday at 10 for the tour.",
+        "Our Sunday tour will be wonderful.",
+        "Join our tour on Saturday at 10.",
+        "Join us at the main gate sometime."
+      ],
+      "correct": 0,
+      "hint": "保留原来的星期和时间，只补地点。",
+      "feedback": "第一项新增 main gate，仍写明周日十点和参观活动，符合互评意见。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-turn-a-peer-checklist-item-into-a-focused-letter-revision.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-turn-a-peer-checklist-item-into-a-focused-letter-revision",
+      "type": "choice",
+      "prompt": "Draft: “Dear Kai, I'm sorry the new words are hard. Good luck, Mo.” A reviewer asks for one practical step while keeping the supportive opening and sign-off. Which sentence should go before “Good luck”?",
+      "options": [
+        "Dear Kai, here's another greeting.",
+        "You are clearly not trying hard enough.",
+        "I hope things get better somehow.",
+        "Try using three new words in a short diary entry each night."
+      ],
+      "correct": 3,
+      "hint": "反馈要求具体行动，不能只重复祝愿。",
+      "feedback": "每晚用三个新词写短日记有明确内容和频率，插入后也保留原来的称呼、理解和落款。",
+      "transfer": true
+    },
+    {
+      "id": "english.pep-senior-teenage-use-a-heading-test-to-separate-a-main-idea-from-one-detail.r396-upper-basic",
+      "topic": "english.pep-senior-teenage-use-a-heading-test-to-separate-a-main-idea-from-one-detail",
+      "type": "choice",
+      "prompt": "“We mapped the empty lots, asked neighbours what they needed and designed a shared garden.” Which heading covers the whole paragraph?",
+      "options": [
+        "The History of All Cities",
+        "Planning a Community Garden",
+        "Counting Empty Lots",
+        "How to Grow Tomatoes"
+      ],
+      "correct": 1,
+      "hint": "标题要统领调查、征询和设计。",
+      "feedback": "三项活动都为社区花园规划服务，只写空地会漏掉后续步骤。",
+      "transfer": false
+    },
+    {
+      "id": "english.pep-senior-teenage-use-a-heading-test-to-separate-a-main-idea-from-one-detail.r396-upper-transfer",
+      "topic": "english.pep-senior-teenage-use-a-heading-test-to-separate-a-main-idea-from-one-detail",
+      "type": "choice",
+      "prompt": "A paragraph describes a pianist slowing down difficult bars, recording rehearsals and asking a teacher for feedback before a concert. Which heading fits best?",
+      "options": [
+        "How to Buy a Recorder",
+        "A Teacher's First Music Lesson",
+        "The Entire History of Piano Music",
+        "How a Pianist Prepared for a Concert"
+      ],
+      "correct": 3,
+      "hint": "找三个动作共同服务的目标。",
+      "feedback": "分段练习、录音和征求反馈都属于音乐会准备，标题既覆盖细节，也没有扩大到钢琴史。",
+      "transfer": true
+    },
+    {
+      "id": "english.retell-film-events-with-sequence-signals-and-verified-order.r396-upper-basic",
+      "topic": "english.retell-film-events-with-sequence-signals-and-verified-order",
+      "type": "choice",
+      "prompt": "Film notes: A girl finds a map. She follows a path. She reaches a lake. Which retelling keeps the order?",
+      "options": [
+        "She follows a path before finding the map and then leaves the lake.",
+        "First she finds a map. Then she follows a path. Finally she reaches a lake.",
+        "First she reaches a lake. Then she finds a map.",
+        "She finds the map only after reaching the lake."
+      ],
+      "correct": 1,
+      "hint": "先确定哪一个动作最早。",
+      "feedback": "记录依次是找到地图、沿路走、到湖边，第一项用顺序词逐步还原。",
+      "transfer": false
+    },
+    {
+      "id": "english.retell-film-events-with-sequence-signals-and-verified-order.r396-upper-transfer",
+      "topic": "english.retell-film-events-with-sequence-signals-and-verified-order",
+      "type": "choice",
+      "prompt": "In a short film, a pianist misses a bus, borrows a bike and arrives just before the concert. Which summary keeps the sequence without adding an event?",
+      "options": [
+        "The pianist arrives by bus and then borrows a bike.",
+        "Before missing the bus, the pianist buys a bike and arrives late.",
+        "After missing the bus, the pianist borrows a bike and reaches the concert just in time.",
+        "The pianist borrows a bike, misses a bus and cancels the concert."
+      ],
+      "correct": 2,
+      "hint": "核对 after 的先后关系和借车、到达两个事实。",
+      "feedback": "After missing the bus 把错过车放在前面，随后借车并及时到场，没有增加买车或取消演出的情节。",
+      "transfer": true
     }
   ]
 }
