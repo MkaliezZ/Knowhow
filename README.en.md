@@ -2,7 +2,11 @@
 
 [简体中文](README.md) · English
 
-## R475 · Practice review and paths across nine subjects
+## R476 · Practice review and paths across nine subjects
+
+R476 adds lookup routes by destination subject. In `routes/物理.csv`, filter the starting ID to `math.account-for-a-collection-baseline-when-extrapolating-a-flow`. From a math task on estimating flow, go back to equal increments of a linear function, then forward to a physics check on equal time intervals after unit conversion. The last two IDs locate exercises in the R471 practice archive.
+
+`routes/summary.csv` covers 72 ordered subject pairs. Each of 25,822 topics has eight destinations, giving 206,576 routes, including 24,939 one-step routes. Routes minimize steps while changing subjects only on the final step. The longest takes 24 steps. Arrows indicate navigation order. For reverse steps, swap the IDs to find the original rationale in `relations.csv`. Use `required-practice.csv` for mandatory prerequisites.
 
 R475 adds direct curriculum links for five math topics and links three grid reflection questions to page 33 of the 2025 edition while retaining the 2022 links. Both the 2025 and combined math counts now stand at 2,301 topics. Newly mapped questions from the review queue include 56 in history, 104 in biology and 11 in math. Pair the R475 graph with R471 practice files.
 
