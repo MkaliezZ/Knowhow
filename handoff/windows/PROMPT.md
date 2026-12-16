@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 24,037 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 24,219 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、化学、道德与法治增加 315 个选练入口。英语对照两次测量，判断影子变长能否说明物体长高。数学先核实每行果子是否一样多，再判断能否用第一行的个数乘以行数。化学比较两张茶汤照片，先看光照条件能否支持对浓度的判断。道德与法治为班级展板挑选资料，判断联合国大会决议和两国建交公报各能说明什么。新增 182 个知识点、482 道诊断题和 376 条图谱关系，其中 194 条跨学科。 [人教、北师大、译林版英语关联阅读](../../content/textbooks/english-page-connections-six-eight-nine-ten.md) · [北师大版数学三年级下册](../../content/textbooks/math-bnu-three-lower-page-guide.md) · [北京版化学九年级下册](../../content/textbooks/chemistry-beijing-nine-lower-page-practice.md) · [五四学制道德与法治五年级上册](../../content/textbooks/civics-five-four-five-upper-reading.md)
 
 英语、数学、物理、生物增加 391 个选练入口。英语从地图和图注提出问题，再读正文核实新航线有没有节省时间。数学把同样长的纸带分别涂上十分之七和百分之六十八，统一计数单位后比较涂色部分。物理从记录表里找出有效读数，再求电阻的平均值。生物比较两组种子的发芽率，说明相差几个百分点。新增 228 个知识点、618 道诊断题和 475 条图谱关系，其中 247 条跨学科。 [沪教版英语六年级下册、九年级下册](../../content/textbooks/english-shanghai-six-nine-lower-page-practice.md) · [北师大版数学四年级下册](../../content/textbooks/math-bnu-four-lower-page-guide.md) · [苏科版物理九年级上册](../../content/textbooks/physics-jiangsu-nine-upper-page-practice.md) · [冀少版生物八年级上册](../../content/textbooks/biology-jishao-eight-upper-reading.md)
 

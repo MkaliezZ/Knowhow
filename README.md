@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 40,110 个知识点和发展目标，以及 176,031 道诊断题。65,945 条关系包含 45,933 条学科内关系和 20,012 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 24,037 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 18,829 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 40,292 个知识点和发展目标，以及 176,513 道诊断题。66,321 条关系包含 46,115 条学科内关系和 20,206 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 24,219 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 19,028 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、化学、道德与法治增加 315 个选练入口。英语对照两次测量，判断影子变长能否说明物体长高。数学先核实每行果子是否一样多，再判断能否用第一行的个数乘以行数。化学比较两张茶汤照片，先看光照条件能否支持对浓度的判断。道德与法治为班级展板挑选资料，判断联合国大会决议和两国建交公报各能说明什么。新增 182 个知识点、482 道诊断题和 376 条图谱关系，其中 194 条跨学科。 [人教、北师大、译林版英语关联阅读](content/textbooks/english-page-connections-six-eight-nine-ten.md) · [北师大版数学三年级下册](content/textbooks/math-bnu-three-lower-page-guide.md) · [北京版化学九年级下册](content/textbooks/chemistry-beijing-nine-lower-page-practice.md) · [五四学制道德与法治五年级上册](content/textbooks/civics-five-four-five-upper-reading.md)
 
 英语、数学、物理、生物增加 391 个选练入口。英语从地图和图注提出问题，再读正文核实新航线有没有节省时间。数学把同样长的纸带分别涂上十分之七和百分之六十八，统一计数单位后比较涂色部分。物理从记录表里找出有效读数，再求电阻的平均值。生物比较两组种子的发芽率，说明相差几个百分点。新增 228 个知识点、618 道诊断题和 475 条图谱关系，其中 247 条跨学科。 [沪教版英语六年级下册、九年级下册](content/textbooks/english-shanghai-six-nine-lower-page-practice.md) · [北师大版数学四年级下册](content/textbooks/math-bnu-four-lower-page-guide.md) · [苏科版物理九年级上册](content/textbooks/physics-jiangsu-nine-upper-page-practice.md) · [冀少版生物八年级上册](content/textbooks/biology-jishao-eight-upper-reading.md)
 

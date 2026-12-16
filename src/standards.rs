@@ -5123,6 +5123,8 @@ fn check_english_textbook_with_reference(
     let practice_count = check_english_page_practice(graph, book, volume, &matches_reference)?;
     // Supplementary reading reuses a unit but has its own pair of questions.
     let expected_readings = match volume.asset {
+        a if a == ENGLISH_PEP_GRADE6_LOWER_2013.asset => 7,
+        a if a == ENGLISH_YILIN_GRADE9_LOWER_2013.asset => 5,
         a if a == YILIN_PRIMARY_GRADE5_UPPER.asset
             || a == YILIN_PRIMARY_GRADE5_LOWER.asset
             || a == YILIN_PRIMARY_GRADE6_UPPER.asset =>
@@ -9325,6 +9327,46 @@ mod tests {
                 ("选择性必修", 19),
                 ("选修（提高类）", 4)
             ])
+        );
+    }
+
+    #[test]
+    fn extra_english_readings_require_their_own_pages_and_pairs() {
+        let mut graph = Catalog::embedded().unwrap();
+        english_yilin_primary_grade5_upper(&graph).unwrap();
+        english_fltrp_senior_required3(&graph).unwrap();
+
+        let reading = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|p| {
+                p.reader.as_deref() == Some(YILIN_PRIMARY_GRADE5_UPPER.reader)
+                    && p.unit
+                        .as_deref()
+                        .is_some_and(|s| s.contains(" · 分页阅读第"))
+            })
+            .unwrap();
+        reading.reference = Some(ENGLISH_PEP_GRADE6_LOWER_2013.reader.to_owned());
+        assert!(
+            english_yilin_primary_grade5_upper(&graph)
+                .is_err_and(|e| e.to_string().contains("阅读与原册不匹配"))
+        );
+
+        let practice = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|p| {
+                p.reader.as_deref() == Some(FLTRP_SENIOR_REQUIRED3.reader)
+                    && p.unit
+                        .as_deref()
+                        .is_some_and(|s| s.ends_with(" · 原页专练"))
+            })
+            .unwrap();
+        practice.diagnostic_questions.pop();
+        assert!(
+            english_fltrp_senior_required3(&graph).is_err_and(|e| e.to_string().contains("缺题组"))
         );
     }
 
