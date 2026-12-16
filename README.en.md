@@ -2,11 +2,11 @@
 
 [简体中文](README.md) · English
 
-## R447 · Practice review and paths across nine subjects
+## R448 · Practice review and paths across nine subjects
 
 [Nine additional Grade 2 math exercise groups](content/textbooks/math-pep-two-lower-r447.md) give 13 existing questions their first textbook page links. Continue using the R446 practice bank.
 
-In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 9,019 questions, documented independent assessments for 2,594, and original extensions for 72. Another 5,008 require further review. Curriculum alignment does not establish a textbook page.
+In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 9,019 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. Another 5,004 questions await review. Curriculum alignment does not establish a textbook page.
 
 [Eight new biology questions](content/standards/biology.md) cover evidence in reports and food safety claims. Three citations now point to PDF page 58 of the EPA guide for the definition of a non-detect.
 
