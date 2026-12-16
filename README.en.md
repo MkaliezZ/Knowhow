@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R579 · Biology web references and exercise provenance
+
+Pair R579 graphs with R572 practice. Filter `review/biology-web.csv` by topic and edition. The 22 source records cover 28 URLs and 44 distinct exercises. Ten records have web-linked pairs. Twelve use standalone original pairs. Additional reading links do not count as exercises.
+
+The December 16, 2026 check covered titles and anchors. A Europe PMC endpoint returned 503 and the table includes the corresponding OpenAlex link. Two titles were checked via search and one dictionary entry could only be traced to its portal. These checks do not establish passage-level coverage. One Zhejiang textbook entry remains separate in `review/textbooks.csv`.
+
 ## R578 · Grade 6 English classroom activities
 
 The R578 graph pack contains 20 original tasks in `english/grade6-lower-student.csv`. Match IDs to sample responses and assessment criteria in `english/grade6-lower-teacher.csv`. Nineteen tasks offer optional R572 practice pairs. EN6B-15 supplies past-tense verbs and omits the Grade 7 exercises. Share only the student file with learners.

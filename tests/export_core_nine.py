@@ -882,6 +882,37 @@ def english_six_activities(table, selected):
     table('english/grade6-lower-teacher.csv', teacher)
 
 
+def biology_web_review(table, pairs):
+    """Keep standalone application questions separate from a source's own pair."""
+    audit = json.loads((root / 'practice/biology-web-review.json').read_bytes())
+    index = {entry['url']: entry for entry in audit}
+    if len(index) != len(audit):
+        raise ValueError('Duplicate biology URL')
+    rows = [['知识点编号', '知识点', '资料名称', '册次', '页面或索引', '网址', '核查日期',
+             '访问情况', '题组关联', '基础题号', '迁移题号', '同项其他阅读入口']]
+    used = set()
+    for gap in gaps[1:]:
+        if gap[0] != '生物':
+            continue
+        links = gap[7].split(' | ')
+        relevant = [row for row in pairs[1:] if row[:5] == gap[:5]]
+        for url in links:
+            if url not in index:
+                continue
+            used.add(url)
+            record = index[url]
+            direct = [row for row in relevant if row[8] == url]
+            standalone = [row for row in relevant if not row[8]]
+            other = sorted({row[8] for row in relevant if row[8] and row[8] != url})
+            for pair in direct or standalone or [None]:
+                kind = '题组登记此网址' if direct else '独立原创题，未挂原文' if standalone else '仅资料入口'
+                rows.append([*gap[1:5], record['title'], url, record['checked'], record['status'],
+                             kind, *(pair[9:11] if pair else ['', '']), ' | '.join(other)])
+    if used != set(index):
+        raise ValueError('Stale biology web review entry')
+    table('review/biology-web.csv', rows)
+
+
 def review_pairs():
     rows = [['学科', '知识点编号', '知识点', '待核版本', '待核册次', '缺项原因',
              '题组章节', '题组位置', '题组来源', '基础题号', '迁移题号']]
@@ -1270,6 +1301,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     reading_sources = source_tables(table)
     pairs = review_pairs()
     table('review-pairs.csv', pairs)
+    biology_web_review(table, pairs)
     sections = json.loads((root / 'practice/math-web-sections.json').read_bytes())
     index = {item['url']: item for item in sections}
     if len(index) != len(sections):
