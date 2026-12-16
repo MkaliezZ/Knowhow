@@ -28991,6 +28991,21 @@
             "math.sports-team-points-and-tie-break-by-priority.q1",
             "math.sports-team-points-and-tie-break-by-priority.q3"
           ]
+        },
+        {
+          "name": "人教版（2011课标）",
+          "volume": "四年级下册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "小数的加法和减法 · 原创迁移练习",
+          "chapter": "小数的加法和减法 · 按事先给定的计分和并列规则排出名次",
+          "location": "印刷第 75 页 · 从逐轮小数计分表恢复各时点的累计得分，用同一截止轮次排位。原创迁移练习：按同一截止轮次比较累计分。若累计分相同，再依题设公布的次序比较单轮得分。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/80.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aa00ab9d-b343-4542-b16d-9c3900b3444b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.sports-team-points-and-tie-break-by-priority.method-application-basic",
+            "math.sports-team-points-and-tie-break-by-priority.method-application-transfer"
+          ]
         }
       ]
     },
@@ -32966,6 +32981,21 @@
           "diagnostic_questions": [
             "math.construct-perpendicular-through-point-by-intercept-bisector.q1",
             "math.construct-perpendicular-through-point-by-intercept-bisector.q3"
+          ]
+        },
+        {
+          "name": "北师大版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第五章 图形的轴对称 · 原创迁移练习",
+          "chapter": "第五章 图形的轴对称 · 用过给定点的弧截直线，再作截点连段的垂直平分线",
+          "location": "印刷第 135 页（国家平台第 141 图）。把两组到端点等距的要求分别转化为中垂线，检查两线的交点。原创迁移练习：把到两个截点等距的条件转成中垂线。以给定点为圆心取截点，就能让这条垂线经过给定点。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/547e13ff-e4c3-4542-b793-2c43dedb77c5.t/zh-CN/1772437542258/transcode/image/141.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=547e13ff-e4c3-4542-b793-2c43dedb77c5&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.construct-perpendicular-through-point-by-intercept-bisector.method-application-basic",
+            "math.construct-perpendicular-through-point-by-intercept-bisector.method-application-transfer"
           ]
         }
       ]
@@ -82434,6 +82464,21 @@
           "diagnostic_questions": [
             "math.attach-branch-weights-before-comparing-unequal-tree-leaves.q1",
             "math.attach-branch-weights-before-comparing-unequal-tree-leaves.q3"
+          ]
+        },
+        {
+          "name": "北师大版（2022课标）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第六章 概率的进一步认识 · 原创迁移练习",
+          "chapter": "第六章 概率的进一步认识 · 把每级机会附到树枝上，避免按不等权末端直接计数",
+          "location": "印刷第 165 页（国家平台第 172 图）。“思考·交流”把两枚硬币的结果按第一枚、第二枚分别列成树状图和表格，两个顺序相反的异面结果各占一格。原创迁移练习：先把两次独立抛币画成四个等可能的格子，再把提前结束的分支合并，检查合并后的末端各占几格。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f797247-0ec5-4a00-9ad5-9942d4ff32c6.t/zh-CN/1787023655612/transcode/image/172.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=4f797247-0ec5-4a00-9ad5-9942d4ff32c6&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.attach-branch-weights-before-comparing-unequal-tree-leaves.method-application-basic",
+            "math.attach-branch-weights-before-comparing-unequal-tree-leaves.method-application-transfer"
           ]
         }
       ]
@@ -332380,6 +332425,24 @@
       "unlocks": "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch",
       "strength": "helpful",
       "reason": "沿每个称量分支分别数到只剩一个候选物时的步骤数，用最长的一支核对承诺的次数是否足够。"
+    },
+    {
+      "prerequisite": "math.rank-round-by-round-decimal-scores-using-running-totals",
+      "unlocks": "math.sports-team-points-and-tie-break-by-priority",
+      "strength": "helpful",
+      "reason": "按同一截止轮次比较累计分。若累计分相同，再依题设公布的次序比较单轮得分。"
+    },
+    {
+      "prerequisite": "math.choose-feasible-intersection-for-multiple-equal-distance-constraints",
+      "unlocks": "math.construct-perpendicular-through-point-by-intercept-bisector",
+      "strength": "helpful",
+      "reason": "把到两个截点等距的条件转成中垂线。以给定点为圆心取截点，就能让这条垂线经过给定点。"
+    },
+    {
+      "prerequisite": "math.give-each-stage-in-an-ordered-random-result-a-fixed-role",
+      "unlocks": "math.attach-branch-weights-before-comparing-unequal-tree-leaves",
+      "strength": "helpful",
+      "reason": "先把两次独立抛币画成四个等可能的格子，再把提前结束的分支合并，检查合并后的末端各占几格。"
     }
   ],
   "questions": [
@@ -813451,6 +813514,96 @@
       ],
       "correct": 1,
       "feedback": "中点是1.4145，离两个端点都是0.0005。继续二分才能仅凭区间长度给出更小的保证。"
+    },
+    {
+      "id": "math.sports-team-points-and-tie-break-by-priority.method-application-basic",
+      "topic": "math.sports-team-points-and-tie-break-by-priority",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "两轮比赛按总分从高到低排名，同分看第二轮，第二轮高者在前。甲两轮得8.4、9.1分，乙得8.8、8.7分。谁排在前面？",
+      "options": [
+        "甲",
+        "乙",
+        "两人并列且无法再分"
+      ],
+      "correct": 0,
+      "hint": "先分别把两轮得分相加。",
+      "feedback": "两人总分都是17.5分。按赛前规则比较第二轮，9.1大于8.7，甲在前。"
+    },
+    {
+      "id": "math.sports-team-points-and-tie-break-by-priority.method-application-transfer",
+      "topic": "math.sports-team-points-and-tie-break-by-priority",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "三轮比赛先比总分，同分再比第三轮得分，仍相同就并列。甲得8.0、9.0、9.0分，乙得8.5、8.5、9.0分，丙得9.2、9.0、8.0分。哪份记录符合规则？",
+      "options": [
+        "甲乙并列在前，丙在后",
+        "丙在前，乙凭第一轮得分超过甲",
+        "丙在前，甲乙并列在后"
+      ],
+      "correct": 2,
+      "hint": "只有总分相同才能比较第三轮。",
+      "feedback": "丙为26.2分，甲乙都为26分且第三轮都为9分。规则没有授权再看第一轮。"
+    },
+    {
+      "id": "math.construct-perpendicular-through-point-by-intercept-bisector.method-application-basic",
+      "topic": "math.construct-perpendicular-through-point-by-intercept-bisector",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "点P在直线外。以P为圆心画弧，截直线于不同的两点A、B。再找一个不同于P的点Q，使QA和QB相等。哪条直线一定经过P且垂直于原直线？",
+      "options": [
+        "直线PA",
+        "直线PQ",
+        "直线QB"
+      ],
+      "correct": 1,
+      "hint": "找出到A、B等距的两个点。",
+      "feedback": "PA和PB是同一圆的半径，Q也到两端等距。P、Q都在线段AB的垂直平分线上，所以直线PQ符合要求。"
+    },
+    {
+      "id": "math.construct-perpendicular-through-point-by-intercept-bisector.method-application-transfer",
+      "topic": "math.construct-perpendicular-through-point-by-intercept-bisector",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "以P为圆心画弧，在直线上截得A、B两点。小宁想再找一个到A、B等距且不同于P的点，连到P作垂线。下列哪种操作能保证成功？",
+      "options": [
+        "分别以A、B为圆心，都以AB长为半径画弧，选一个不同于P的交点",
+        "以A为圆心取AB长，以B为圆心取AB长的一半，选两弧交点",
+        "在原直线上任选一个不同于A、B的点"
+      ],
+      "correct": 0,
+      "hint": "检查两条弧的半径是否相同，能否得到两个交点。",
+      "feedback": "两圆半径都等于圆心距，有两个交点，至少一个不同于P。该点到A、B等距，与P共同确定中垂线。"
+    },
+    {
+      "id": "math.attach-branch-weights-before-comparing-unequal-tree-leaves.method-application-basic",
+      "topic": "math.attach-branch-weights-before-comparing-unequal-tree-leaves",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "先抛一枚均匀硬币，第一次为正面就停止，反面才独立再抛一次。把结果记成“正停、反正、反反”。若先画出两次抛币的四个等可能格子，哪两格应合成“正停”？",
+      "options": [
+        "正正和反正",
+        "反正和反反",
+        "正正和正反"
+      ],
+      "correct": 2,
+      "hint": "提前停止只看第一次，格子的第一个字表示第一次。",
+      "feedback": "正正和正反的第一次都是正。合并后正停占两格，另两个结果各占一格，三个末端并不等可能。"
+    },
+    {
+      "id": "math.attach-branch-weights-before-comparing-unequal-tree-leaves.method-application-transfer",
+      "topic": "math.attach-branch-weights-before-comparing-unequal-tree-leaves",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两枚均匀硬币独立抛出。第一枚为反面时只报“蓝”，第一枚为正面时再看第二枚，正报“红”，反报“绿”。小组按三种颜色各占三分之一备奖品。哪项修正有依据？",
+      "options": [
+        "红、绿各占一半，蓝不用准备",
+        "蓝约占一半，红、绿各约占四分之一",
+        "三种颜色都可能出现，仍按等份准备"
+      ],
+      "correct": 1,
+      "hint": "把四个有顺序的结果分别标上颜色。",
+      "feedback": "反正和反反都报蓝，正正报红，正反报绿。四个等可能格子按2、1、1合并，实际次数会波动。"
     }
   ]
 }
