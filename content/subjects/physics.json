@@ -210284,31 +210284,31 @@
     {
       "id": "physics.use-the-physics-index-to-locate-definitions-and-compare-units.pep-nine-r310-p207-basic",
       "topic": "physics.use-the-physics-index-to-locate-definitions-and-compare-units",
-      "prompt": "要查“电压”首次集中介绍的位置，索引词条后的数字表示什么？",
+      "prompt": "从索引查到电功率。灯的额定功率为20 W，正常工作3 h，耗电多少？",
       "type": "choice",
       "options": [
-        "实验次数",
-        "电压标准值",
-        "正文页码"
+        "60 W",
+        "6.67 Wh",
+        "60 Wh"
       ],
       "correct": 2,
-      "hint": "看索引的用途。",
-      "feedback": "索引数字指向书页位置。",
+      "hint": "功率乘时间得到电能。",
+      "feedback": "功率乘时间得到电能。20乘3等于60，单位为瓦时。",
       "transfer": false
     },
     {
       "id": "physics.use-the-physics-index-to-locate-definitions-and-compare-units.pep-nine-r310-p207-transfer",
       "topic": "physics.use-the-physics-index-to-locate-definitions-and-compare-units",
-      "prompt": "查回正文后，发现两份记录分别用千瓦时和千瓦。应怎样归类？",
+      "prompt": "查表区分千瓦时与千瓦后，发现设备在4 h内用了2 kWh。平均功率是多少？",
       "type": "choice",
       "options": [
-        "前者记功率，后者记电能",
-        "两者都记电压",
-        "前者记电能，后者记功率"
+        "0.5 kW",
+        "8 kW",
+        "0.5 kWh"
       ],
-      "correct": 2,
-      "hint": "比较是否包含时间因子。",
-      "feedback": "千瓦时是能量单位，千瓦是功率单位。",
+      "correct": 0,
+      "hint": "电能除以时间。",
+      "feedback": "电能除以时间。千瓦时除以小时得到千瓦。",
       "transfer": true
     },
     {
@@ -212518,32 +212518,32 @@
     {
       "id": "physics.use-table-headings-to-separate-a-physics-quantity-symbol-from-its-unit.pep-eight-upper-r317-p28-basic",
       "topic": "physics.use-table-headings-to-separate-a-physics-quantity-symbol-from-its-unit",
-      "prompt": "速度公式v＝s/t中，s代表什么？",
+      "prompt": "附录中路程记作s。若s为30 m，时间为5 s，平均速度是多少？",
       "type": "choice",
       "options": [
-        "路程",
-        "秒的个数",
-        "速度"
+        "6 m/s",
+        "150 m/s",
+        "25 m/s"
       ],
       "correct": 0,
-      "hint": "看哪个量除以时间等于速度。",
-      "feedback": "这里的s表示路程，作单位符号时s才表示秒。",
+      "hint": "路程除以用时。",
+      "feedback": "路程除以用时。30除以5得6，数值5后的s表示秒。",
       "transfer": false,
       "textbook_only": true
     },
     {
       "id": "physics.use-table-headings-to-separate-a-physics-quantity-symbol-from-its-unit.pep-eight-upper-r317-p28-transfer",
       "topic": "physics.use-table-headings-to-separate-a-physics-quantity-symbol-from-its-unit",
-      "prompt": "笔记里写着“路程s＝24 m，时间t＝6 s”。末尾紧接6的s表示什么？",
+      "prompt": "记录写着s＝24 m，t＝6 s。按附录换算，平均速度合多少千米每时？",
       "type": "choice",
       "options": [
-        "速度单位米每秒",
-        "路程的变量名",
-        "时间单位秒"
+        "4",
+        "14.4",
+        "86.4"
       ],
-      "correct": 2,
-      "hint": "数值后面跟着的是单位。",
-      "feedback": "同一字母在公式和数值后作用不同，此处6 s指6秒。",
+      "correct": 1,
+      "hint": "先统一时间单位。",
+      "feedback": "先统一时间单位。速度为4米每秒，再乘3.6。",
       "transfer": true,
       "textbook_only": true
     },
@@ -214112,31 +214112,31 @@
     {
       "id": "physics.locate-term-first-use.pep-eight-upper-r317-p159-basic",
       "topic": "physics.locate-term-first-use",
-      "prompt": "某索引说明数字表示名词首次出现的书中页码，词条为“折射104”。数字104说明什么？",
+      "prompt": "索引中“质量139”表示首次出现页。翻到该页后要测石块的质量，应找哪种仪器？",
       "type": "choice",
       "options": [
-        "折射一词第一次出现在印刷第104页",
-        "折射只在这一页出现",
-        "全书共有104个折射实验"
+        "139页，量筒",
+        "第139个实验，天平",
+        "139页，天平"
       ],
-      "correct": 0,
-      "hint": "先看索引的说明。",
-      "feedback": "索引给出第一次出现的位置，不表示出现次数，也不限于这一页。",
+      "correct": 2,
+      "hint": "先看索引说明。",
+      "feedback": "先看索引说明。数字指页码，天平比较质量。",
       "transfer": false
     },
     {
       "id": "physics.locate-term-first-use.pep-eight-upper-r317-p159-transfer",
       "topic": "physics.locate-term-first-use",
-      "prompt": "一本教材印刷第1页对应电子文件第8页，后面页序连续。若索引标有“质量139”，应跳转到文件第几页查首次出现处？",
+      "prompt": "印刷第1页是文件第8页。按“质量139”找到正文，空瓶35 g，装水后95 g。文件页码和水的质量分别是多少？",
       "type": "choice",
       "options": [
-        "146页",
-        "132页",
-        "139页"
+        "146页，60 g",
+        "147页，60 g",
+        "146页，95 g"
       ],
       "correct": 0,
-      "hint": "先求电子页码比印刷页码多多少。",
-      "feedback": "电子文件页码比印刷页码多7，139加7得到146。",
+      "hint": "页码差为7。",
+      "feedback": "页码差为7。水的质量要从总质量中扣除瓶的质量。",
       "transfer": true
     },
     {
@@ -215868,31 +215868,31 @@
     {
       "id": "physics.physics-index-first-appearance.pep-elective-one-r320-p121-basic",
       "topic": "physics.physics-index-first-appearance",
-      "prompt": "一幅波形图横轴为距离，同学要查相邻波峰间的距离叫什么。索引列出波长第68页、周期第37页、波峰第64页。要查这一距离的专名，先翻哪一页？",
+      "prompt": "索引列波长68、周期37。同一时刻相邻波峰在2 m和5 m处，求它们的间距应查哪页？结果多少？",
       "type": "choice",
       "options": [
-        "第68页",
-        "第64页",
-        "第37页"
+        "37页，3 s",
+        "68页，3 m",
+        "68页，7 m"
       ],
-      "correct": 0,
-      "hint": "目标是相邻同类波峰的空间间距。",
-      "feedback": "这一距离叫波长，对应第68页。波峰是波形的位置特征，周期则是时间。",
+      "correct": 1,
+      "hint": "空间重复距离是波长。",
+      "feedback": "空间重复距离是波长。相邻波峰坐标相减得3米。",
       "transfer": false
     },
     {
       "id": "physics.physics-index-first-appearance.pep-elective-one-r320-p121-transfer",
       "topic": "physics.physics-index-first-appearance",
-      "prompt": "同学在第37页找到“周期”后说，本书后面各节不会再用这个词。索引注明列的是首次出现页码，应怎样评价？",
+      "prompt": "索引注明周期首见于37页。后文某点相邻两次达到波峰相隔0.4 s，波长2 m。波速是多少？",
       "type": "choice",
       "options": [
-        "首见页只能定位首次出现，不能排除后文继续使用",
-        "页码唯一就说明全书只出现一次",
-        "首次出现页一定就是该章最后一页"
+        "0.8 m/s",
+        "2.5 m/s",
+        "5 m/s"
       ],
-      "correct": 0,
-      "hint": "先看索引对数字含义的说明。",
-      "feedback": "首次出现是查阅的起点，不是全部出现位置的清单，振动和波的后续内容仍会用到周期。",
+      "correct": 2,
+      "hint": "首见页不限制后文使用。",
+      "feedback": "首见页不限制后文使用。波长除以周期得到波速。",
       "transfer": true
     },
     {
@@ -217488,31 +217488,31 @@
     {
       "id": "physics.elective-two-index.pep-elective-two-r323-p115-basic",
       "topic": "physics.elective-two-index",
-      "prompt": "索引把原线圈和副线圈均标为58，应怎样理解？",
+      "prompt": "索引中原线圈与副线圈都标58。理想变压器接交流电源的一侧有600匝，输出侧200匝。原副线圈匝数比是多少？",
       "type": "choice",
       "options": [
-        "第三章从第58页开始",
-        "这两个词在全书各出现58次",
-        "两个术语的首见页都是第58页"
+        "1∶3",
+        "3∶1",
+        "1∶1"
       ],
-      "correct": 2,
-      "hint": "留意索引开头对数字的说明。",
-      "feedback": "数字给出术语首见位置，出现次数和章节首页要另查。",
+      "correct": 1,
+      "hint": "按接入端辨认原线圈。",
+      "feedback": "按接入端辨认原线圈。同页不代表匝数相同。",
       "transfer": false
     },
     {
       "id": "physics.elective-two-index.pep-elective-two-r323-p115-transfer",
       "topic": "physics.elective-two-index",
-      "prompt": "同学想依次查出调制和解调两词的首见位置，索引中两条分别标81和82。怎样安排翻页？",
+      "prompt": "按索引58页复查理想变压器。原线圈400匝，副线圈100匝，原边交流电压有效值24 V，副边是多少？",
       "type": "choice",
       "options": [
-        "两个词都只查第81页",
-        "先查第82页，再查第81页",
-        "先查第81页，再查第82页"
+        "96 V",
+        "24 V",
+        "6 V"
       ],
       "correct": 2,
-      "hint": "同一节的词语也可能在不同页首次出现。",
-      "feedback": "按词条下的页码逐个查找，调制在前，解调在后一页。",
+      "hint": "电压比等于匝数比。",
+      "feedback": "电压比等于匝数比。副边匝数为原边四分之一。",
       "transfer": true
     },
     {
@@ -218474,31 +218474,31 @@
     {
       "id": "physics.choose-physics-columns-for-evidence.pep-required-one-r331-p1-basic",
       "topic": "physics.choose-physics-columns-for-evidence",
-      "prompt": "目录旁标明“演示”主要由教师展示，“实验”主要由学生参与。找自己动手取得的读数，应先翻哪一栏的笔记？",
+      "prompt": "在学生实验栏找纸带记录。相邻计数点间隔0.1 s，间距2 cm，这段平均速度是多少？",
       "type": "choice",
       "options": [
-        "实验",
-        "复习与提高",
-        "演示"
+        "0.2 m/s",
+        "2 m/s",
+        "0.02 m/s"
       ],
       "correct": 0,
-      "hint": "先确定要查的是谁取得的记录。",
-      "feedback": "个人测量数据应在学生实验记录中寻找。",
+      "hint": "先换算长度。",
+      "feedback": "先换算长度。0.02米除以0.1秒得0.2米每秒。",
       "transfer": false
     },
     {
       "id": "physics.choose-physics-columns-for-evidence.pep-required-one-r331-p1-transfer",
       "topic": "physics.choose-physics-columns-for-evidence",
-      "prompt": "同学想核对某张纸带的点间距，却只找到练习的参考答案。最应补查哪份材料？",
+      "prompt": "回查实验原纸带，连续两段均为0.2 s，位移分别为4 cm和8 cm。两段平均速度之差（后减前）是多少？",
       "type": "choice",
       "options": [
-        "另一小组练习题的最终得分",
-        "原纸带照片及带单位的读数表",
-        "本章小结里的公式名单"
+        "0.6 m/s",
+        "0.2 m/s",
+        "0.04 m/s"
       ],
       "correct": 1,
-      "hint": "答案能否还原原始记录？",
-      "feedback": "带标尺的原件和读数表可供复查，直接引用计算结果无法核实点距。",
+      "hint": "分别求平均速度。",
+      "feedback": "分别求平均速度。后段0.4减去前段0.2，单位为米每秒。",
       "transfer": true
     },
     {
@@ -220122,31 +220122,31 @@
     {
       "id": "physics.trace-first-term-locations-in-physics-index.pep-required-one-r331-p125-basic",
       "topic": "physics.trace-first-term-locations-in-physics-index",
-      "prompt": "书末注明“名词后的数字表示首次出现的页码”。看到加速度后标27，首先应怎样使用？",
+      "prompt": "索引注明加速度首见于27页。按该词定义，速度在2 s内由正2 m/s变为正8 m/s，平均加速度是多少？",
       "type": "choice",
       "options": [
-        "翻到第27页查术语所在段落",
-        "把27当成加速度的数值",
-        "查第27道综合练习"
+        "3 m/s²",
+        "5 m/s²",
+        "6 m/s²"
       ],
       "correct": 0,
-      "hint": "先读索引的使用说明。",
-      "feedback": "27在这里是正文页码，并非物理量读数或题号。",
+      "hint": "用速度变化量除以时间。",
+      "feedback": "用速度变化量除以时间。变化量是正6米每秒。",
       "transfer": false
     },
     {
       "id": "physics.trace-first-term-locations-in-physics-index.pep-required-one-r331-p125-transfer",
       "topic": "physics.trace-first-term-locations-in-physics-index",
-      "prompt": "索引把平均速度和瞬时速度列在相近页码。同学据此说两者含义相同，如何核实？",
+      "prompt": "对照平均速度与瞬时速度词条。小车沿正向匀加速，初速2 m/s，末速6 m/s，这段平均速度是多少？",
       "type": "choice",
       "options": [
-        "查正文对时间段和时刻的不同定义",
-        "只比较条目印刷位置是否接近",
-        "按术语在索引中的顺序判断大小"
+        "6 m/s",
+        "4 m/s",
+        "2 m/s"
       ],
-      "correct": 0,
-      "hint": "索引能告诉你概念相同吗？",
-      "feedback": "页码只给出查找位置，概念的区别应从正文定义和适用条件中确认。",
+      "correct": 1,
+      "hint": "先确认是匀变速运动。",
+      "feedback": "先确认是匀变速运动。此时区间平均速度等于首末速度的算术平均。",
       "transfer": true
     },
     {
@@ -221934,31 +221934,31 @@
     {
       "id": "physics.index-electric-terms.pep-required-three-r336-p136-basic",
       "topic": "physics.index-electric-terms",
-      "prompt": "索引列出磁感应强度110、磁通量111。想查用来描述磁场本身强弱的术语初见位置，应先翻到哪页？",
+      "prompt": "索引列磁感应强度110、磁通量111。匀强磁场垂直穿过线框，面积加倍而场不变，哪个词条对应加倍的量？",
       "type": "choice",
       "options": [
-        "第111页",
-        "第110页",
-        "第136页"
+        "110页的磁感应强度",
+        "两者都加倍",
+        "111页的磁通量"
       ],
-      "correct": 1,
-      "hint": "先按物理含义选词条。",
-      "feedback": "描述场强弱的量是磁感应强度，索引把它定位到第110页。",
+      "correct": 2,
+      "hint": "比较磁场与穿面量。",
+      "feedback": "比较磁场与穿面量。垂直穿面时磁通量等于磁感应强度乘面积。",
       "transfer": false
     },
     {
       "id": "physics.index-electric-terms.pep-required-three-r336-p136-transfer",
       "topic": "physics.index-electric-terms",
-      "prompt": "目录把磁感应强度和磁通量这一节标在第109页，索引把磁通量标在第111页。两个页码有冲突吗？",
+      "prompt": "节首页109，磁通量首见页111。按词条复核，0.2 T匀强磁场垂直穿过0.5 m²平面，磁通量大小是多少？",
       "type": "choice",
       "options": [
-        "有，目录和索引必须使用同一数字",
-        "有，索引数字必须是章号",
-        "没有，分别指节首页和术语初见页"
+        "0.1 Wb",
+        "0.4 Wb",
+        "0.7 Wb"
       ],
-      "correct": 2,
-      "hint": "比较两种工具各自标注的对象。",
-      "feedback": "一节课可以跨多页，目录给出开头，索引指向相应术语的初见位置。",
+      "correct": 0,
+      "hint": "页码用途不同。",
+      "feedback": "页码用途不同。垂直穿面时用0.2乘0.5。",
       "transfer": true
     },
     {
@@ -223558,61 +223558,61 @@
     {
       "id": "physics.molecular-index-search.pep-selective-three-r337-p136-basic",
       "topic": "physics.molecular-index-search",
-      "prompt": "索引中布朗运动后面标有4。想查这个名词首次出现的位置，应先翻到哪里？",
+      "prompt": "索引“布朗运动4”指向的现象中，显微镜下直接跟踪的是什么？",
       "type": "choice",
       "options": [
-        "第四章首页",
-        "印刷第4页",
-        "第4幅插图"
+        "单个水分子的完整轨迹",
+        "液体整体的定向流动",
+        "悬浮微粒的无规则运动"
       ],
-      "correct": 1,
-      "hint": "读索引上方对数字含义的说明。",
-      "feedback": "这里的数字代表印刷页码，布朗运动的词条指向第4页。",
+      "correct": 2,
+      "hint": "区分可见对象与微观解释。",
+      "feedback": "区分可见对象与微观解释。直接观察的是悬浮微粒。",
       "transfer": false
     },
     {
       "id": "physics.molecular-index-search.pep-selective-three-r337-p136-transfer",
       "topic": "physics.molecular-index-search",
-      "prompt": "学习卡写着在显微镜下看到悬浮微粒不停做无规则运动。想找这个现象的名称和解释，哪种查法更合适？",
+      "prompt": "查布朗运动词条后发现，同温静水中大量微粒都持续向右漂移，还伴有随机抖动。怎样解释较妥当？",
       "type": "choice",
       "options": [
-        "把微粒的轨迹直接当成单个水分子的轨迹",
-        "查布朗运动词条，再回到该页读上下文",
-        "只找温标词条"
+        "先检查水流，不能只用布朗运动解释共同漂移",
+        "共同漂移证明分子只向右运动",
+        "随机抖动证明没有任何水流"
       ],
-      "correct": 1,
-      "hint": "先认清被观察的是悬浮微粒。",
-      "feedback": "悬浮微粒的无规则运动属于布朗运动，它能反映分子的热运动，两者的对象不同。",
+      "correct": 0,
+      "hint": "分别考察共同趋势和随机成分。",
+      "feedback": "分别考察共同趋势和随机成分。整体漂移提示还须排查对流等因素。",
       "transfer": true
     },
     {
       "id": "physics.chapter-static-chain.luke-required-three-r338-p1-basic",
       "topic": "physics.chapter-static-chain",
-      "prompt": "某同学想知道两个点电荷相距较远时，距离变化如何影响相互作用力。应优先查哪一节？",
+      "prompt": "从静电章查找点电荷距离与作用力关系。两电荷不变，真空中距离加倍，力的大小变为原来的多少？",
       "type": "choice",
       "options": [
-        "静电的利用与防护",
-        "恒定电流",
-        "库仑定律"
+        "二分之一",
+        "四分之一",
+        "两倍"
       ],
-      "correct": 2,
-      "hint": "先圈出点电荷和距离两个条件。",
-      "feedback": "库仑定律直接联系点电荷的电荷量、间距和作用力。",
+      "correct": 1,
+      "hint": "查库仑定律。",
+      "feedback": "查库仑定律。力与距离平方成反比。",
       "transfer": false
     },
     {
       "id": "physics.chapter-static-chain.luke-required-three-r338-p1-transfer",
       "topic": "physics.chapter-static-chain",
-      "prompt": "阅读卡提出两个问题，先问摩擦后物体为什么带电，再问周围空间如何描述电作用。哪组学习顺序与问题对应？",
+      "prompt": "查完库仑定律后比较两次记录。真空中两点电荷的电荷量大小都加倍，距离也加倍，力的大小怎样变化？",
       "type": "choice",
       "options": [
-        "先查风力发电，再查电阻率",
-        "先读静电的产生，再读电场与电场强度",
-        "先读磁通量，再读太阳能"
+        "变为两倍",
+        "变为四倍",
+        "不变"
       ],
-      "correct": 1,
-      "hint": "按问题中要解释的对象选标题。",
-      "feedback": "前一问涉及电荷转移，后一问关注带电体周围空间的性质，两者对应不同小节。",
+      "correct": 2,
+      "hint": "分别比较分子和分母。",
+      "feedback": "分别比较分子和分母。电荷量乘积和距离平方都增为四倍。",
       "transfer": true
     },
     {
@@ -227124,31 +227124,31 @@
     {
       "id": "physics.index-terms.pep-required-two-r341-p106-basic",
       "topic": "physics.index-terms",
-      "prompt": "索引注明数字表示术语首次出现的页码。若某术语旁写76，哪项理解正确？",
+      "prompt": "查线速度和角速度词条。转盘上两点随盘一起转动，哪个量必定相同？",
       "type": "choice",
       "options": [
-        "该词在书中出现76次",
-        "应从第76页查该术语的首次出现",
-        "该词只允许在第76页使用"
+        "线速度大小",
+        "角速度",
+        "向心加速度大小"
       ],
       "correct": 1,
-      "hint": "先读索引开头的说明。",
-      "feedback": "索引给的是首次出现页，不能由它推出出现次数和后文分布。",
+      "hint": "同一时间内转角相同。",
+      "feedback": "同一时间内转角相同。线速度与向心加速度还与半径有关。",
       "transfer": false
     },
     {
       "id": "physics.index-terms.pep-required-two-r341-p106-transfer",
       "topic": "physics.index-terms",
-      "prompt": "同学想分清线速度与角速度。按照术语索引找到两处正文后，哪一步最有效？",
+      "prompt": "按索引复核线速度定义。同一刚性转盘上甲乙两点距轴分别为6 cm、2 cm，转盘转动时甲的线速度大小是乙的几倍？",
       "type": "choice",
       "options": [
-        "把两处定义中的所有单位都换成米",
-        "比较单位时间内分别改变的弧长和角度",
-        "只比较两个词的页码大小"
+        "9倍",
+        "相等",
+        "3倍"
       ],
-      "correct": 1,
-      "hint": "回到每个量的定义。",
-      "feedback": "线速度大小对应弧长变化快慢，角速度对应角度变化快慢。",
+      "correct": 2,
+      "hint": "先比较角速度。",
+      "feedback": "先比较角速度。两点角速度相同，线速度大小与半径成正比。",
       "transfer": true
     },
     {
@@ -238408,31 +238408,31 @@
     {
       "id": "physics.sk8u-index-focus.jiangsu-eight-upper-r352-p148-basic",
       "topic": "physics.sk8u-index-focus",
-      "prompt": "索引写“焦点 focus、焦距 focal length”，哪个词条表示长度？",
+      "prompt": "索引列focus和focal length。平行于主轴的光经凸透镜会聚于距光心10 cm的点，10 cm表示什么？",
       "type": "choice",
       "options": [
-        "light source",
-        "focal length",
-        "focus"
+        "焦距 focal length",
+        "焦点 focus",
+        "物距"
       ],
-      "correct": 1,
-      "hint": "找对应距离的词",
-      "feedback": "焦距是光心到焦点的距离。",
+      "correct": 0,
+      "hint": "区分位置与长度。",
+      "feedback": "区分位置与长度。焦点是会聚点，焦距是它到光心的距离。",
       "transfer": false
     },
     {
       "id": "physics.sk8u-index-focus.jiangsu-eight-upper-r352-p148-transfer",
       "topic": "physics.sk8u-index-focus",
-      "prompt": "查到焦点和焦距都指向第68页，能因此把两个词互换吗？",
+      "prompt": "焦点与焦距同列于68页。凸透镜焦距10 cm，物体距透镜30 cm。光屏上清晰的像有什么特点？",
       "type": "choice",
       "options": [
-        "不能，一个指点一个指距离",
-        "能，两词首字相同",
-        "能，同页词都同义"
+        "正立放大",
+        "倒立缩小",
+        "倒立等大"
       ],
-      "correct": 0,
-      "hint": "比较所指物理对象",
-      "feedback": "同一页可以讲解不同概念。",
+      "correct": 1,
+      "hint": "比较物距和两倍焦距。",
+      "feedback": "比较物距和两倍焦距。物距大于两倍焦距时成倒立缩小的实像。",
       "transfer": true
     },
     {
@@ -242050,53 +242050,62 @@
     {
       "id": "physics.sh2-terms.sh-required-two-r355-p116-basic",
       "topic": "physics.sh2-terms",
-      "prompt": "阅读卡写“动能／68，动能定理／71”。要找合力做功与动能变化的关系，应先翻到第几页？",
-      "hint": "查找表达关系的定理",
-      "feedback": "相应词条是动能定理。",
+      "prompt": "索引列动能68、动能定理71。物体初动能6 J，合力做功4 J。查哪页的定理求末动能？",
+      "hint": "找联系功与动能变化的定理。",
+      "feedback": "找联系功与动能变化的定理。末动能等于初动能加合力功。",
       "transfer": false,
-      "type": "number",
-      "value": 71,
-      "tolerance": 1e-06,
-      "unit": "页"
+      "type": "choice",
+      "options": [
+        "71页，10 J",
+        "68页，2 J",
+        "71页，4 J"
+      ],
+      "correct": 0
     },
     {
       "id": "physics.sh2-terms.sh-required-two-r355-p116-transfer",
       "topic": "physics.sh2-terms",
-      "prompt": "另一张卡写“机械功／55，机械能／80，机械能守恒定律／81”。要确认守恒条件，优先翻到第几页？",
-      "hint": "核对完整术语",
-      "feedback": "守恒条件应从机械能守恒定律条目回查。",
+      "prompt": "从动能定理词条核对一段制动记录。动能由18 J减为5 J，合力做功是多少？",
+      "hint": "按末值减初值。",
+      "feedback": "按末值减初值。动能减少，合力做负功。",
       "transfer": true,
-      "type": "number",
-      "value": 81,
-      "tolerance": 1e-06,
-      "unit": "页"
+      "type": "choice",
+      "options": [
+        "正13 J",
+        "负13 J",
+        "负23 J"
+      ],
+      "correct": 1
     },
     {
       "id": "physics.sh2-index.sh-required-two-r355-p117-basic",
       "topic": "physics.sh2-index",
-      "prompt": "索引写着“引力常量／41，引力红移／104”。要找光的频率在引力作用下怎样变化，先查第几页？",
-      "hint": "找频率变化对应的术语",
-      "feedback": "应查引力红移条目。",
+      "prompt": "索引把运动合成和分解都列在第4页。已知向东3 m/s和向北4 m/s的分速度，求合速度属于哪种操作？",
+      "hint": "从分量回到整体。",
+      "feedback": "从分量回到整体。垂直分量用平方和开方。",
       "transfer": false,
-      "type": "number",
-      "value": 104,
-      "tolerance": 1e-06,
-      "unit": "页"
+      "type": "choice",
+      "options": [
+        "分解，大小5 m/s",
+        "合成，大小7 m/s",
+        "合成，大小5 m/s"
+      ],
+      "correct": 2
     },
     {
       "id": "physics.sh2-index.sh-required-two-r355-p117-transfer",
       "topic": "physics.sh2-index",
-      "prompt": "索引把运动的合成和运动的分解都指向第4页。能据此认定两者含义完全一样吗？",
-      "hint": "页号只给阅读位置",
-      "feedback": "同一页可以对照讲解由分到合和由合到分。",
+      "prompt": "查运动分解词条。一速度大小10 m/s，方向为东偏北30°，向北的分量大小是多少？",
+      "hint": "找角的对边。",
+      "feedback": "找角的对边。向北分量等于10乘以30°的正弦。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "能，同页一定同义",
-        "不能，两种分析方向不同",
-        "能，两个名称字数相等"
+        "5 m/s",
+        "约8.66 m/s",
+        "10 m/s"
       ],
-      "correct": 1
+      "correct": 0
     },
     {
       "id": "physics.yue-it-systems-cable-delay.yue-it-systems-page-guide-p12-basic",
@@ -246173,66 +246182,62 @@
     {
       "id": "physics.suke9-upper-index-meter.suke9-upper-page-108-basic",
       "topic": "physics.suke9-upper-index-meter",
-      "prompt": "索引中 ammeter 对应哪种测量仪表？",
-      "hint": "它测量的量用安表示。",
-      "feedback": "电流表的英文为 ammeter。",
+      "prompt": "索引中ammeter指电流表。若选0至0.6 A量程，共30个等分，每小格表示多少？",
+      "hint": "用量程跨度除以格数。",
+      "feedback": "用量程跨度除以格数。电流单位为安培。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "刻度尺",
-        "天平",
-        "电流表",
-        "电压表"
+        "0.2 A",
+        "0.02 V",
+        "0.02 A"
       ],
       "correct": 2
     },
     {
       "id": "physics.suke9-upper-index-meter.suke9-upper-page-108-transfer",
       "topic": "physics.suke9-upper-index-meter",
-      "prompt": "读到“voltmeter reading”时，记录表中哪一个单位与之相符？",
-      "hint": "先确定它测量哪种量。",
-      "feedback": "voltmeter 是电压表，电压可用伏特表示。",
+      "prompt": "按voltmeter词条核对记录。电压表选0至15 V量程，均分30格，指针在从零起第12格，示数是多少？",
+      "hint": "先认量程。",
+      "feedback": "先认量程。每小格0.5伏，12格为6伏。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "欧姆",
-        "安培",
-        "伏特",
-        "焦耳"
+        "6 V",
+        "1.2 V",
+        "6 A"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "physics.suke9-upper-index-mechanical.suke9-upper-page-109-basic",
       "topic": "physics.suke9-upper-index-mechanical",
-      "prompt": "资料卡将 mechanical efficiency 译作“机械功”，应改为什么？",
-      "hint": "观察第二个英文词。",
-      "feedback": "efficiency 表示效率，机械功用 mechanical work 表示。",
+      "prompt": "查mechanical efficiency词条。提升装置做有用功60 J，总功100 J，机械效率是多少？",
+      "hint": "效率是有用功与总功的比值。",
+      "feedback": "效率是有用功与总功的比值。它没有焦耳这样的功的单位。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "重力势能",
-        "功率",
-        "机械能",
-        "机械效率"
+        "40%",
+        "60%",
+        "60 J"
       ],
-      "correct": 3
+      "correct": 1
     },
     {
       "id": "physics.suke9-upper-index-mechanical.suke9-upper-page-109-transfer",
       "topic": "physics.suke9-upper-index-mechanical",
-      "prompt": "小组为 mechanical work 填写单位，以下哪项正确？",
-      "hint": "先核对索引中的中文含义。",
-      "feedback": "机械功是功，国际单位是焦耳。",
+      "prompt": "对照机械功和机械效率两个词条。总功150 J，额外功30 J，效率是多少？",
+      "hint": "先扣除额外功。",
+      "feedback": "先扣除额外功。120焦耳除以150焦耳得到80%。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "伏特",
-        "百分号",
-        "欧姆",
-        "焦耳"
+        "20%",
+        "120%",
+        "80%"
       ],
-      "correct": 3
+      "correct": 2
     },
     {
       "id": "physics.suke9-lower-load.suke9-lower-page-1-basic",
@@ -249497,34 +249502,32 @@
     {
       "id": "physics.suke9-lower-sun-index.suke9-lower-page-113-basic",
       "topic": "physics.suke9-lower-sun-index",
-      "prompt": "索引中太阳能标94页，可再生能源标87页，要查能源分类依据先翻哪一页？",
-      "hint": "分类要找类别词。",
-      "feedback": "可再生能源是类别词，太阳能是具体能源。",
+      "prompt": "查能量守恒定律词条。光伏板接收100 J辐射能，输出20 J电能，无储能变化，其他形式合计多少？",
+      "hint": "把输入和全部去向配平。",
+      "feedback": "把输入和全部去向配平。100减20等于80。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "第87页",
-        "第181页",
-        "第94页",
-        "第7页"
+        "20 J",
+        "80 J",
+        "120 J"
       ],
-      "correct": 0
+      "correct": 1
     },
     {
       "id": "physics.suke9-lower-sun-index.suke9-lower-page-113-transfer",
       "topic": "physics.suke9-lower-sun-index",
-      "prompt": "索引列出太阳能94页、能量守恒定律99页，查光伏转换前后总量关系用哪个词？",
-      "hint": "区分能源名称和物理规律。",
-      "feedback": "题目要解释能量转化中的总量关系，应检索守恒规律。",
+      "prompt": "从太阳能词条转查能量守恒。装置接收200 J太阳能，输出50 J电能，内部储能增加30 J，其余均向环境散热，散热多少？",
+      "hint": "分清输出和储存。",
+      "feedback": "分清输出和储存。输入减去电能输出和储能增加量。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "太阳能的英文首字母",
-        "能量守恒定律",
-        "两个页码的差",
-        "太阳能"
+        "150 J",
+        "180 J",
+        "120 J"
       ],
-      "correct": 1
+      "correct": 2
     },
     {
       "id": "physics.suke8-lower-object.suke8-lower-page-1-basic",
@@ -253113,90 +253116,92 @@
     {
       "id": "physics.suke8-lower-metric.suke8-lower-page-127-basic",
       "topic": "physics.suke8-lower-metric",
-      "prompt": "表头写着压强，数据列的单位应选哪一项？",
-      "hint": "分清力和力除以面积。",
-      "feedback": "压强的单位为帕斯卡，牛顿是力的单位。",
+      "prompt": "附录把压强单位记作Pa。20 N压力均匀作用在2 m²平面上，压强是多少？",
+      "hint": "压力除以受力面积。",
+      "feedback": "压力除以受力面积。每平方米10牛顿就是10帕。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "秒",
-        "千克",
-        "牛顿",
-        "帕斯卡"
+        "10 Pa",
+        "40 Pa",
+        "10 N"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "physics.suke8-lower-metric.suke8-lower-page-127-transfer",
       "topic": "physics.suke8-lower-metric",
-      "prompt": "表中每秒1米等于每小时3.6千米，每秒15米等于每小时几千米？",
-      "hint": "根据单位行乘进率。",
-      "feedback": "十五乘三点六等于五十四。",
+      "prompt": "按附录换算面积。平面受力面积100 cm²，垂直压力5 N，压强是多少？",
+      "hint": "先把平方厘米化为平方米。",
+      "feedback": "先把平方厘米化为平方米。100平方厘米是0.01平方米。",
       "transfer": true,
-      "type": "number",
-      "value": 54.0,
-      "tolerance": 1e-05,
-      "unit": "千米每小时"
+      "type": "choice",
+      "options": [
+        "0.05 Pa",
+        "500 Pa",
+        "5 Pa"
+      ],
+      "correct": 1
     },
     {
       "id": "physics.suke8-lower-index.suke8-lower-page-128-basic",
       "topic": "physics.suke8-lower-index",
-      "prompt": "索引给出惯性 inertia 第54页、浮力 buoyancy force 第85页，查 inertia 翻到哪页？",
-      "hint": "先读英文列再读页码列。",
-      "feedback": "惯性对应第五十四页。",
+      "prompt": "索引列惯性54、浮力85。木块漂浮在静水面上，重3 N，查哪个词条判断水向上的托力？",
+      "hint": "漂浮时竖直方向平衡。",
+      "feedback": "漂浮时竖直方向平衡。浮力大小与重力相等。",
       "transfer": false,
-      "type": "number",
-      "value": 54.0,
-      "tolerance": 1e-05,
-      "unit": "页"
+      "type": "choice",
+      "options": [
+        "浮力，3 N",
+        "惯性，3 N",
+        "浮力，0 N"
+      ],
+      "correct": 0
     },
     {
       "id": "physics.suke8-lower-index.suke8-lower-page-128-transfer",
       "topic": "physics.suke8-lower-index",
-      "prompt": "查浮力时把英文首字母当成此中文索引的分组字母会怎样？",
-      "hint": "看浮力中文读音。",
-      "feedback": "浮的拼音首字母为F，英文对照首字母并不决定该组位置。",
+      "prompt": "查buoyancy force词条。石块完全浸没在水中，排开的水重2 N，石块重5 N。石块所受浮力多大？",
+      "hint": "看排开液体的重力。",
+      "feedback": "看排开液体的重力。浮力大小等于排开的水重。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "必须查B组",
-        "应按页数从大到小查",
-        "会找错，应在拼音首字母F组查",
-        "所有词都在同一组"
+        "3 N",
+        "2 N",
+        "5 N"
       ],
-      "correct": 2
+      "correct": 1
     },
     {
       "id": "physics.suke8-lower-glossary.suke8-lower-page-129-basic",
       "topic": "physics.suke8-lower-glossary",
-      "prompt": "索引中质量对应mass，重力对应gravity，记录天平测量的量时选哪个词？",
-      "hint": "天平用来测量质量。",
-      "feedback": "质量的英文为mass，重力是力。",
+      "prompt": "对照mass与gravity。物体质量2 kg，取g为10 N/kg，它的重力大小是多少？",
+      "hint": "用质量乘重力与质量的比值。",
+      "feedback": "用质量乘重力与质量的比值。重力的单位是牛顿。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "neutron",
-        "center of gravity",
-        "mass",
-        "gravity"
+        "2 N",
+        "20 kg",
+        "20 N"
       ],
       "correct": 2
     },
     {
       "id": "physics.suke8-lower-glossary.suke8-lower-page-129-transfer",
       "topic": "physics.suke8-lower-glossary",
-      "prompt": "英文图注把物体所受重力的作用点标为center of gravity，应查中文哪一行？",
-      "hint": "留意词组开头的center。",
-      "feedback": "完整词组表示重心，单独的gravity对应重力。",
+      "prompt": "按center of gravity词条标注均匀球的受力图。球质量0.5 kg，取g为10 N/kg，重力箭头怎样画？",
+      "hint": "均匀球的重心在球心。",
+      "feedback": "均匀球的重心在球心。重力方向竖直向下，大小为0.5乘10牛顿。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "重力",
-        "质量",
-        "中子",
-        "重心"
+        "从球心竖直向下，标5 N",
+        "从球心竖直向上，标5 N",
+        "从球心竖直向下，标0.5 N"
       ],
-      "correct": 3
+      "correct": 0
     },
     {
       "id": "physics.jiaoke8-upper-world.jiaoke8-upper-page-1-basic",
@@ -257257,26 +257262,32 @@
     {
       "id": "physics.jiaoke8-upper-index.jiaoke8-upper-page-141-basic",
       "topic": "physics.jiaoke8-upper-index",
-      "prompt": "本册索引中音调对应的英文是pitch，词条后面写着44。应去正文第几页核对它首次出现的位置？",
-      "hint": "注意索引数字的含义。",
-      "feedback": "词条后的四十四表示正文页码。",
+      "prompt": "索引中pitch标44页。甲乙两音叉频率分别为440 Hz和220 Hz，查该词条后应判断哪个音调更高？",
+      "hint": "音调与频率有关。",
+      "feedback": "音调与频率有关。甲每秒振动次数更多。",
       "transfer": false,
-      "type": "number",
-      "value": 44.0,
-      "tolerance": 1e-05,
-      "unit": "页"
+      "type": "choice",
+      "options": [
+        "乙",
+        "两者一样高",
+        "甲"
+      ],
+      "correct": 2
     },
     {
       "id": "physics.jiaoke8-upper-index.jiaoke8-upper-page-141-transfer",
       "topic": "physics.jiaoke8-upper-index",
-      "prompt": "索引中音调标44，音色标47。按印刷页码计算，音色的首次出现比音调晚几页？",
-      "hint": "比较两条记录。",
-      "feedback": "四十七减四十四相差三页。",
+      "prompt": "查音调44页和音色47页。钢琴和小提琴奏出基频相同、响度相近的同一个音，仍能辨别乐器，主要依据是什么？",
+      "hint": "先排除题中相同或相近的量。",
+      "feedback": "先排除题中相同或相近的量。不同乐器的波形特点使音色不同。",
       "transfer": true,
-      "type": "number",
-      "value": 3.0,
-      "tolerance": 1e-05,
-      "unit": "页"
+      "type": "choice",
+      "options": [
+        "音色",
+        "音调",
+        "传播速度"
+      ],
+      "correct": 0
     },
     {
       "id": "physics.jiaoke8-upper-kit.r380-ph-p7-basic",
