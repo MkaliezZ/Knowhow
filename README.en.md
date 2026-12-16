@@ -2,27 +2,29 @@
 
 [简体中文](README.md) · English
 
-## R443 · Practice review and paths across nine subjects
+## R444 · Practice review and paths across nine subjects
 
-The new `chinese/specials.csv` indexes 7,913 entries across 12 primary volumes, covering character reading, alternate pronunciations, handwriting, vocabulary, strokes and radicals. They reference 15,348 distinct questions in the R437 bank. For the 72 writing characters without a separate reading entry, use `chinese/oral-student.csv` for sentence reading, phrase reading and speaking. The companion `chinese/oral-teacher.csv` lists pronunciations and writing-list locations. These original classroom tasks are separate from online diagnostic counts.
+The practice bank adds `teacher/英语听力.csv` with audio paths, durations and explanations for 3,809 English questions using 3,757 recordings. The source notes supply text for 3,447 questions and two include scripts in their feedback. Another 52 list letter sequences and 308 await transcription. The texts have not been individually checked by ear. Keep the student folder beside the teacher folder after extraction.
 
-The new `chinese/lessons.csv` links 2,921 sections and 2,335 page activities across 31 Chinese volumes to 2,541 topics and 8,381 distinct questions in the R437 practice bank. Filter by edition, volume and parent section. For 1,564 preparatory sections, use the classroom observation prompts to assess performance.
+The new `chinese/specials.csv` indexes 7,913 entries across 12 primary volumes, covering character reading, alternate pronunciations, handwriting, vocabulary, strokes and radicals. They reference 15,348 distinct questions in the R444 bank. For the 72 writing characters without a separate reading entry, use `chinese/oral-student.csv` for sentence reading, phrase reading and speaking. The companion `chinese/oral-teacher.csv` lists pronunciations and writing-list locations. These original classroom tasks are separate from online diagnostic counts.
+
+The new `chinese/lessons.csv` links 2,921 sections and 2,335 page activities across 31 Chinese volumes to 2,541 topics and 8,381 distinct questions in the R444 practice bank. Filter by edition, volume and parent section. For 1,564 preparatory sections, use the classroom observation prompts to assess performance.
 
 The [Chemistry Required 1](content/textbooks/chemistry-pep-required-one-page-guide.md) and [Selective 2](content/textbooks/chemistry-pep-structure-page-guide.md) introductions start on printed page 2 after the contents. Three new entries reuse six questions about material changes, pottery and evidence for microscopic structure.
 
-Three new indexes link textbook positions to the R437 practice bank. Physics (`physics/practice.csv`) covers 1,558 exercise groups in nine volumes. Chemistry (`chemistry/practice.csv`) covers 1,499 groups in nine volumes. Checks start on page 2 for Chemistry Required 1 and Selective 2. Unnumbered end plates use electronic page numbers. The five-four civics index (`civics/five-four/practice.csv`) covers 667 groups across 13 volumes, some only in part. The Grade 8 Unit 2 opener reuses two Grade 7 exercises. Its position was inferred from adjacent pages.
+Three new indexes link textbook positions to the R444 practice bank. Physics (`physics/practice.csv`) covers 1,558 exercise groups in nine volumes. Chemistry (`chemistry/practice.csv`) covers 1,499 groups in nine volumes. Checks start on page 2 for Chemistry Required 1 and Selective 2. Unnumbered end plates use electronic page numbers. The five-four civics index (`civics/five-four/practice.csv`) covers 667 groups across 13 volumes, some only in part. The Grade 8 Unit 2 opener reuses two Grade 7 exercises. Its position was inferred from adjacent pages.
 
 The new `same-practice.csv` pairs exercises at both ends of 30,182 within-subject links, covering all 25,822 registered topics. Together with `cross-practice.csv`, it references 51,644 distinct questions. After adding 14 within-subject and 16 cross-subject links, reaching a different subject takes at most three steps when browsing in either direction.
 
 Seven links connect mathematics to other subjects. For example, when clustering cities by temperature and rainfall, check whether changing millimetres to centimetres changes the groups before choosing scales and weights.
 
-The graph archive now includes `cross-practice.csv`. Each of the 18,609 cross-subject links retains its direction and rationale. Both endpoints list a basic question and a transfer question from the same page. Look up the 42,148 distinct questions by subject and ID in the R437 bank. The endpoints may be taught in different grades.
+The graph archive now includes `cross-practice.csv`. Each of the 18,609 cross-subject links retains its direction and rationale. Both endpoints list a basic question and a transfer question from the same page. Look up the 42,148 distinct questions by subject and ID in the R444 bank. The endpoints may be taught in different grades.
 
 The new `geography/practice.csv` covers four junior and five senior PEP geography volumes. Its 1,198 exercise groups link 977 topics to 2,262 distinct questions at 1,030 positions, including 11 chapter openers and two unnumbered maps. Export checks book identifiers, electronic page offsets and sequence gaps. These checks do not establish complete coverage of the concepts on each page.
 
 Four original biology questions draw on the [elective module guidance](content/standards/biology.md). Page 37 supports comparing research outcomes across groups, and page 45 introduces stimulus and response through language tasks.
 
-Four new geography links cover drought timing, stellar altitude, satellite reception and seabed habitats. All 26 geography topics in the source review now link directly to another core subject. The new `review-pairs.csv` lists 109 exercise groups for 97 pending source checks. Match topic, edition and volume with `practice-review.csv`, then look up both question types in the R437 practice bank. The recorded exercise locations do not establish page matches.
+Four new geography links cover drought timing, stellar altitude, satellite reception and seabed habitats. All 26 geography topics in the source review now link directly to another core subject. The new `review-pairs.csv` lists 109 exercise groups for 97 pending source checks. Match topic, edition and volume with `practice-review.csv`, then look up both question types in the R444 practice bank. The recorded exercise locations do not establish page matches.
 
 The history/senior-practice.csv index lists 1,669 distinct exercises for 101 numbered lessons and five activity lessons across five senior history books. Two further questions based on a UN document appear in history/senior-supplements.csv. The governance volume adds 82 questions, with paired exercises on all 112 pages.
 

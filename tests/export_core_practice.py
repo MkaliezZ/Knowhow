@@ -6,6 +6,8 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import re
+import wave
 from xml.etree import ElementTree as ET
 import zipfile
 
@@ -66,6 +68,64 @@ def answer(item):
         return ['', json.dumps(item['accepted'], ensure_ascii=False), '', '',
                 '是' if item.get('case_sensitive') else '否']
     raise ValueError(item['id'])
+
+
+def listening_index(archive, content, questions, topics, recordings):
+    scripts = {}
+    for line in (content / 'audio/AUDIO-SOURCES.md').read_text('utf-8').splitlines():
+        if line.startswith('| ') and '.wav' in line:
+            _, source, text, _ = line.split('|')
+        elif line.startswith('- ') and 'english-' in line and '.wav' in line:
+            match = re.match(r'^- (\S+\.wav[)\x60])\s+(?:— )?(.+)$', line)
+            if not match:
+                raise ValueError(line)
+            source, text = match.groups()
+        else:
+            continue
+        names = set(re.findall(r'[\w.-]+\.wav', source))
+        if len(names) != 1 or not text.strip():
+            raise ValueError(line)
+        name, = names
+        if name in scripts and scripts[name] != text.strip():
+            raise ValueError(f'Conflicting scripts: {name}')
+        scripts[name] = text.strip()
+
+    durations = {}
+    rows = [['题号', '主年级', '知识点编号', '知识点', '任务', '录音路径（相对教师目录）',
+             '时长（秒）', '文本依据', '原文或字母顺序', '题目解析']]
+    for item in questions:
+        name = item.get('audio')
+        if not name:
+            continue
+        if name not in durations:
+            with wave.open(str(content / 'audio' / name), 'rb') as wav:
+                frames = wav.getnframes()
+                pcm = wav.readframes(frames)
+                if (wav.getnchannels() != 1 or wav.getsampwidth() != 2
+                        or len(pcm) != 2 * frames or not pcm.strip(b'\0')):
+                    raise ValueError(f'Invalid listening audio: {name}')
+                durations[name] = round(frames / wav.getframerate(), 3)
+        feedback = item['feedback']
+        if name in scripts:
+            basis, text = '录音来源文档', scripts[name]
+        elif '录音原文：' in feedback:
+            basis, text = '题目所附原文', feedback.split('录音原文：', 1)[1].strip()
+        elif match := re.fullmatch(r'english-primary-fltrp3-upper-letter-([a-z])-(basic|transfer)\.wav', name):
+            basis, text = '解析所列字母顺序', match[1].upper()
+            if match[2] == 'transfer':
+                second = re.search(r'第二个名称是 ([A-Z])。', feedback)
+                if not second or item['options'][item['correct']] != f'{text} then {second[1]}':
+                    raise ValueError(name)
+                text += ' / ' + second[1]
+            elif f'字母 {text} 的名称' not in feedback:
+                raise ValueError(name)
+        else:
+            basis, text = '待听写', ''
+        key = item['topic']
+        _, grade, title = topics[key]
+        rows.append([item['id'], grade, key, title, '迁移' if item.get('transfer') else '基础',
+                     '../student/' + recordings[name], durations[name], basis, text, feedback])
+    table(archive, 'teacher/英语听力.csv', [rows[0], *sorted(rows[1:], key=lambda r: (r[1], r[2], r[0]))])
 
 
 def table(archive, path, rows):
@@ -139,9 +199,10 @@ def build(content, path):
                             *(sum(q['type'] == k for q in questions) for k in TYPES),
                             sum(bool(q.get('figure')) for q in questions),
                             sum(bool(q.get('audio')) for q in questions)])
+        listening_index(archive, content, by_subject['英语'], topics, recordings)
         table(archive, 'summary.csv', summary)
         archive.writestr('README.txt', (
-            '请先解压。summary.csv 按学科统计，预览例题不计入。按文本导入 CSV，保留前导零、分数和日期写法。'
+            '请先解压。teacher/英语听力.csv 按题列录音和时长，文本依据区分来源文档、题附原文、字母顺序和待听写。解析不等同于原文。summary.csv 按学科统计，预览例题不计入。按文本导入 CSV，保留前导零、分数和日期写法。'
             '以公式符号开头的文字加英文单引号防止表格软件执行，阅读时略去。\n'
             '学生使用 student 文件夹。按主年级或九科图谱 topics.csv 的知识点编号筛选。'
             '按配图和录音列中的相对路径打开 SVG 和 WAV 文件。我的答案列留给学生填写。'
