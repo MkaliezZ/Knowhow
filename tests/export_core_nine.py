@@ -854,6 +854,34 @@ def review_worklists(table, selected, routes):
             table(f'review/{group}.csv', entries)
 
 
+def english_six_activities(table, selected):
+    """Original classroom tasks stay usable even after the textbook pages are verified."""
+    cards = json.loads((root / 'practice/english-six-lower-activities.json').read_bytes())
+    pending = {r[1] for r in gaps[1:] if r[3:5] == ['人教版 PEP（三年级起点·新教材）', '六年级下册']}
+    student = [['活动编号', '英文材料', '课堂任务', '我的回答']]
+    teacher = [['活动编号', '知识点编号', '知识点', '示例回答（接受等义表达）', '观察要点',
+                '教材状态', '备用选练年级', '基础题号', '迁移题号', '使用说明']]
+    seen = set()
+    for number, card in enumerate(cards, 1):
+        key = card['topic']
+        if key in seen or t[key]['subject'] != '英语' or not all(
+                card[field].strip() for field in ('material', 'prompt', 'model', 'rubric')):
+            raise ValueError(f'Invalid English activity: {key}')
+        seen.add(key)
+        code = f'EN6B-{number:02d}'
+        student.append([code, card['material'], card['prompt'], ''])
+        alt = selected[key]
+        later = alt[3] > 6 or t[key]['grade'] > 6
+        teacher.append([code, key, t[key]['title'], card['model'], card['rubric'],
+                        '新版原页待核' if key in pending else '独立活动',
+                        alt[3], *(['', ''] if later else alt[8:10]),
+                        '仅用本卡，暂不安排高年级练习' if later else '自选备用题，非本版原页题'])
+    if pending - seen:
+        raise ValueError(f'Missing English activity: {sorted(pending - seen)}')
+    table('english/grade6-lower-student.csv', student)
+    table('english/grade6-lower-teacher.csv', teacher)
+
+
 def review_pairs():
     rows = [['学科', '知识点编号', '知识点', '待核版本', '待核册次', '缺项原因',
              '题组章节', '题组位置', '题组来源', '基础题号', '迁移题号']]
@@ -1281,6 +1309,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     textbook_pages(table)
     chinese_lessons(table)
     selected = relation_practice(table)
+    english_six_activities(table, selected)
     grade_routes(table, selected)
     # Only these three PEP volumes are modeled. Topic grades remain unchanged.
     schedule = {'必修第三册': 10, '选择性必修第二册': 11, '选择性必修第三册': 11}

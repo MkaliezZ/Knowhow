@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R578 · Grade 6 English classroom activities
+
+The R578 graph pack contains 20 original tasks in `english/grade6-lower-student.csv`. Match IDs to sample responses and assessment criteria in `english/grade6-lower-teacher.csv`. Nineteen tasks offer optional R572 practice pairs. EN6B-15 supplies past-tense verbs and omits the Grade 7 exercises. Share only the student file with learners.
+
+The December 16, 2026 check of the [national catalog](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) covered 3,565 records in four parts of version 493379552. The sole matching Wu Xin Grade 6 second-semester English entry was the previously identified older edition. These activities are separate from verified textbook pages and diagnostic counts.
+
 ## R577 · Geography, history and chemistry web sections
 
 Use R577 graphs with R572 practice. Filter `review/web-sections.csv` by subject or topic and follow the preferred reading link. The index connects 32 source records to 30 URLs, 41 practice pair records and 69 distinct exercises. Each row retains the original URL and review date.

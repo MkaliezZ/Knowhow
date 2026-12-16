@@ -2,6 +2,12 @@
 
 简体中文 · [English](README.en.md)
 
+## R578 · 英语六下独立课堂任务
+
+R578 图谱包内的 `english/grade6-lower-student.csv` 含 20 张原创任务卡，教师按活动编号在 `english/grade6-lower-teacher.csv` 查示例和观察要点。19 张卡另列 R572 练习包中的备用题。EN6B-15 提供过去式词库，省去七年级备用题。只把学生表发给学生，等义回答按观察要点判断。
+
+2026 年 12 月 16 日复查[国家平台目录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json)，版本 493379552 的四个分片共 3,565 条。按吴欣、英语、六年级、下册筛出的唯一条目仍为此前核对的旧版。活动卡不计入新版原页覆盖或诊断题数。
+
 ## R577 · 地理、历史和化学网页原节
 
 R577 图谱包配套 R572 练习包。打开 `review/web-sections.csv`，按学科或知识点筛选后使用「优先阅读入口」。32 条来源记录对应 30 个网址、41 条题组记录和 69 道不同练习。原始网址和复核日期保留在同一行。
