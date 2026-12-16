@@ -2,11 +2,13 @@
 
 [简体中文](README.md) · English
 
-## R427 · Practice review and paths across nine subjects
+## R428 · Practice review and paths across nine subjects
+
+Updated [page references](content/standards/math.md) for 33 primary math questions across 17 topics. In grade-coverage.csv, each outcome question counts once under the primary grade of its topic. The textbook grade may differ. See outcome-pages.csv for specific editions.
 
 Four Grade 5 civics questions on family responsibilities and public access now have [page references and evidence notes](content/standards/civics.md).
 
-Twenty exercises in Grade 6 PEP English (first semester, Unit 6) now support seven outcomes. Look up question IDs from outcome-questions.csv in outcome-pages.csv for the registered source pages of 54,219 questions. Another 9,065 questions lack a page in the same record. Page registration does not imply manual verification.
+Twenty exercises in Grade 6 PEP English (first semester, Unit 6) now support seven outcomes. Look up question IDs from outcome-questions.csv in outcome-pages.csv for the registered source pages of 54,252 questions. Another 9,032 questions lack a page in the same record. Page registration does not imply manual verification.
 
 For Grade 1 mathematics, 26 existing exercises now connect 13 topics to four outcomes in the 2025 revision. The pairs address counting, addition and subtraction, classification and spatial descriptions. Each pair covers only the skill it tests.
 

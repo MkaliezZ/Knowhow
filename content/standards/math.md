@@ -1,5 +1,29 @@
 # 数学课标、教材与诊断题
 
+## 人教版小学数学课标题号与原页核对
+
+依据国家平台图片识别文字与题目解析核对。题号由知识点编号、英文句点及题号后缀列中的一个后缀组成。表内迁移情境为原创。图片 SHA-256 用于复查版本，教材页码为印刷页。
+
+| 册次 | 页码 | 依据及迁移范围 | 知识点编号 | 题号后缀 | 图片 SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| 一年级上册 | [17](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.t/zh-CN/1787023025887/transcode/image/22.jpg) | 由配对比较读出大小关系，交换书写顺序后调整符号。 | `math.comparison-symbol-smaller-side` | q1、q2、q4 | `72e62d4ea6699965c1258a01c36997fa015c5b4844db52c41a03ed7e0d22dfbc` |
+| 一年级上册 | [19](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.t/zh-CN/1787023025887/transcode/image/24.jpg) | 改变起点比较排位和总数，分清第几个和一共有几个。 | `math.ordinal-start-side-reference` | q2、q3 | `1527851dda093272c046ef0a9a852770bab7df7b47b2b82536e1eb2ad3e55ff1` |
+| 一年级上册 | [32](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.t/zh-CN/1787023025887/transcode/image/37.jpg) | 对照加法卡片，配去共同加数后比较其余部分。 | `math.compare-two-sums-with-a-shared-addend-by-matching-the-rest` | q2、q4 | `af2ef10d6ee8e326322ea639fd448b0dd3ba5ccf53c22c67d7275479fe7e2c4e` |
+| 一年级上册 | [68](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.t/zh-CN/1787023025887/transcode/image/73.jpg) | 从滚动与平面特征辨别球和圆柱，判断圆柱怎样直立。 | `math.cylinder-sphere-flat-surface-test` | q2、q3 | `72f2013e416588bba7553dbd460608053874968c3f92714430fc4501ce0b92c0` |
+| 一年级上册 | [78](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c3e06fe4-c6b3-49cb-8727-4f8ff69bbfbc.t/zh-CN/1787023025887/transcode/image/83.jpg) | 沿数序确定相邻数，再按两个位置之间的间隔计数。 | `math.integer-hops-number-line` | q3、q4 | `61ee4617830e136c098cffde053589059942dac41ba643d55d986d2a102e6a4c` |
+| 一年级下册 | [3](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/8.jpg) | 用相同纸片拼图，区分拼接边与外轮廓。 | `math.compose-flat-shapes-by-matching-a-full-shared-edge` | q2、q4 | `d683b6907d4e056eabbb7529d0644c22f4b6537af6c8f9bec50ee398d26a7111` |
+| 一年级下册 | [6](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/11.jpg) | 依据物体与纸接触的面判断能描出的图形。 | `math.solid-flat-face-outline-trace` | q3、q4 | `879e6cc05e6f00d1a58ef8cbf2a35a091f674c0887cc234721911e44915151db` |
+| 一年级下册 | [9](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/14.jpg) | 从十中拿走九个，把剩下的一个和原来的散个合起来。 | `math.subtract-from-a-bundle-of-ten-before-recombining-the-extra-ones` | q2、q4 | `b7bc2cfaa01d93a2069bb86ba11a988d3881a91bc3a77e2ecd51fd8607bd452f` |
+| 一年级下册 | [19](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/24.jpg) | 由桃子吃掉一部分求剩余，迁移到连续两次取走物品。 | `math.subtract-removal-remaining-story` | q3、q4 | `5aad6f2e2f0f53ad4bab796a2b5cc9512d6fa94f2a5b5f791afe3bda7e564f5d` |
+| 一年级下册 | [43](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/48.jpg) | 对照加几个一和加几个十，解释加整十数时个位为什么不变。 | `math.separate-tens-and-ones-to-explain-adding-or-subtracting-a-whole-ten` | q2 | `b9a7d7a6e5d3f8552ab33b003907db4ee592d29a97438db5cf0d6b6d68525ae8` |
+| 一年级下册 | [44](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/49.jpg) | 将一位加数拆开，先补到下一个整十数。 | `math.mental-add-bridge-through-ten` | q5 | `6f39e507044e8d82f81a16e54de5564c6f62db6bd543a6a6fec967091f341d80` |
+| 一年级下册 | [69](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/74.jpg) | 分清新拿来的部分和已经包含在总数中的部分。 | `math.addition-once-per-object` | q3、q4 | `c46e78bfb7bb2440221e3cc3813d26e003217756b369c8ebfe629a4e2c0c628e` |
+| 一年级下册 | [70](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/75.jpg) | 从两排红旗的配对方法迁移到漏配和重复配对。 | `math.one-to-one-count` | q3、q4 | `8acf9d20ecd2705627c2d4027e498218904bf93ee870e2f20d7b187b000ecfde` |
+| 一年级下册 | [70](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/75.jpg) | 以两班小红旗配对为起点，迁移到两边同增或同减后比较相差量。 | `math.explain-why-the-gap-stays-fixed-when-equal-amounts-are-added-or-removed` | q2、q4 | `8acf9d20ecd2705627c2d4027e498218904bf93ee870e2f20d7b187b000ecfde` |
+| 一年级下册 | [81](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/86.jpg) | 从正好付清的例子迁移到面额和张数都受限的付法。 | `math.build-an-exact-payment-using-a-finite-wallet` | q2、q4 | `dab773aaff0de303a7b4694a4297e4ef02946ffa797f3f317042e019ea2276f4` |
+| 一年级下册 | [81](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/86.jpg) | 用两本书的合价与预算比较，配题增加保留余钱的条件。 | `math.compare-two-item-shopping-bundles-under-an-exact-budget` | q2、q4 | `dab773aaff0de303a7b4694a4297e4ef02946ffa797f3f317042e019ea2276f4` |
+| 三年级上册 | [57](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33c8d495-9862-4e19-aab9-61d2af08608a.t/zh-CN/1787023027022/transcode/image/62.jpg) | 用数字编码的作用判断编号能否代表物品总数。此处为三年级上册复习应用。 | `math.numeric-label-quantity-distinction` | q3、q4 | `ed91715b22153ea0428f5c5cf9c851495ff6d54eca41c4afeefdf588203fc238` |
+
 ## 人教版一年级上册与第一学段课标
 
 下表按 `moe-math-2025` 的登记顺序定位。每个知识点选一组基础题和迁移题。可在九科包的 outcome-questions.csv 按条目标识与题号中的 pep1a 筛选题干。

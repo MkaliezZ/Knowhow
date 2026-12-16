@@ -218,6 +218,34 @@ def outcome_pages():
 
 
 page_rows = outcome_pages()
+
+
+def grade_coverage():
+    linked = {r[0] for r in page_rows[1:] if r[6]}
+    pending = {r[0] for r in page_rows[1:] if not r[6]}
+    if linked & pending or linked | pending != {r[2] for r in details[1:]}:
+        raise ValueError('Page inventory must classify each outcome question exactly once')
+    counts = collections.defaultdict(collections.Counter)
+    for key, topic in t.items():
+        bucket = counts[topic['subject'], topic['grade']]
+        bucket['topics'] += 1
+        bucket['direct'] += bool(direct.get(key))
+        bucket['questions'] += q[key]
+    for question in linked | pending:
+        topic = t[qt[question]]
+        bucket = counts[topic['subject'], topic['grade']]
+        bucket['mapped'] += 1
+        bucket['located' if question in linked else 'pending'] += 1
+    rows = [['学科', '知识点主年级', '登记知识点', '课标直接关联知识点', '诊断题',
+             '课标关联题', '其中已登记原页', '其中待定位']]
+    for subject, grade in sorted(counts, key=lambda pair: (names.index(pair[0]), pair[1])):
+        bucket = counts[subject, grade]
+        rows.append([subject, grade, bucket['topics'], bucket['direct'], bucket['questions'],
+                     bucket['mapped'], bucket['located'], bucket['pending']])
+    return rows
+
+
+grade_rows = grade_coverage()
 out = P(sys.argv[2])
 edges = {}
 for e in links:
@@ -239,6 +267,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     table('outcomes.csv', records)
     table('outcome-questions.csv', details)
     table('outcome-pages.csv', page_rows)
+    table('grade-coverage.csv', grade_rows)
     table('standards-review.csv', review)
     table('topics.csv', [['编号', '学科', '年级', '知识点', '学习目标', '诊断题数', '同科邻点', '跨科邻点', '预览例题数']] + [[a, x['subject'], x['grade'], x['title'], x['goal'], q[a], len(same[a]), len(cross[a]), previews[a]] for a, x in t.items()])
     table('relations.csv', [['先修编号', '后续编号', '先修学科', '后续学科', '先修知识点', '后续知识点', '关系理由']] + [[a, b, t[a]['subject'], t[b]['subject'], t[a]['title'], t[b]['title'], why] for (a, b), why in edges.items()])
@@ -252,7 +281,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:
