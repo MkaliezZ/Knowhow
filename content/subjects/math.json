@@ -331945,6 +331945,48 @@
       "unlocks": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal",
       "strength": "helpful",
       "reason": "在垂直镜面的截面中，把横轴放在镜面与截面的交线上，保持切向坐标、反转带号高度，再换回原坐标。"
+    },
+    {
+      "prerequisite": "geography.match-bergen-climate-chart-series-to-its-own-axis",
+      "unlocks": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+      "strength": "helpful",
+      "reason": "先按各自纵轴读取气温和降水量。给城市分组前，把毫米改成厘米试算一次。若最近的中心随单位改变，应先约定两个指标的尺度和权重。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+      "strength": "helpful",
+      "reason": "同一批物体分别用两台仪器称量，先按物体配对求读数差，再考察平均差是否偏离零。样本标准差描述差值的波动，不能排除两台仪器共有的偏差。"
+    },
+    {
+      "prerequisite": "biology.sex-chromosome-model-independent-events",
+      "unlocks": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed",
+      "strength": "helpful",
+      "reason": "把独立试验的模拟记录固定为十次中六次出现甲。比较两个候选概率时，分别算出各自模型给这份记录的概率，不能为第二个模型另抽一批。"
+    },
+    {
+      "prerequisite": "biology.representation-gamete-random-union-fair",
+      "unlocks": "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence",
+      "strength": "helpful",
+      "reason": "同一套抽卡规则下，先按模型比例和总次数求每类的期望次数，再逐类比较观察次数。这里检验一组分类结果是否符合模型，不是在检验两个分类变量的独立性。"
+    },
+    {
+      "prerequisite": "physics.centripetal-acceleration-scaling",
+      "unlocks": "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns",
+      "strength": "helpful",
+      "reason": "把线速度的平方与半径的倒数作为两列，每种水平组合等次数记录。中心化后的两列正交，便于分别估算加法模型的斜率，但向心加速度由两列相乘给出，还要检查交互作用。"
+    },
+    {
+      "prerequisite": "geography.ningxia-region-plan",
+      "unlocks": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage",
+      "strength": "helpful",
+      "reason": "按降水量给站点分组，若三站依次相差十毫米，首尾就相差二十毫米。比较最近点和最远点两种合并标准，解释为何同一阈值可能得到不同分区。"
+    },
+    {
+      "prerequisite": "geography.student-resource-security-survey-neutral-questions-and-privacy",
+      "unlocks": "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias",
+      "strength": "helpful",
+      "reason": "试填“你是否了解并使用节水器具”时，了解却没用过的人无法直接作答。把了解程度和使用情况拆成两题，再请试填者检查选项能否覆盖自己的情况。"
     }
   ],
   "questions": [
