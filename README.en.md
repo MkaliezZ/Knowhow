@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## Biology review in the source tree
+
+Grades 10 and 12 now link 106 more topics to curriculum outcomes through 212 exercises paired by page. The 1,238 biology topics awaiting review include 588 in Grade 7, 382 in Grade 8, 16 in Grade 10 and 252 in Grade 11. The R532 archives below predate these changes.
+
+All 1,950 biology topics have within-subject links. Of these, 1,645 link directly to other subjects. The [biology practice routes](content/textbooks/biology-cross-routes.csv) cover the rest in two steps (270) or three (35). Look up the starting ID. Reverse traversal preserves prerequisite direction.
+
 ## R532 · Geography curriculum and cross-subject practice
 
 All 2,073 registered geography topics now have direct curriculum links. This update connects 458 Grade 7, 553 Grade 8 and 393 senior topics to 2,808 exercises paired by page. We revised 40 exercises in 20 pairs under the same IDs to test map reading, calculations or evidence evaluation. Page references locate the source material. The project supplies the new scenarios and data. Use the R532 graph and practice archives together.
