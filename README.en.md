@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · English
 
+## R544 · Structural evidence in senior chemistry
+
+Pair both R544 archives. Twelve new questions cover bond parameters, model predictions and measurements, functional groups and spectra. Two existing exercises on the bilingual glossary in the Luke edition, selective compulsory volume 2, page 133, have source notes in `registered-page-notes.csv`. Of 44 chemistry readings, 22 now have direct curriculum links and 22 remain under review.
+
 ## R543 · Interpreting materials and data in junior chemistry
 
 Use the R543 graph and practice archives together. Eighteen new questions cover nine topics. In `cross-practice.csv`, follow physics links from thickness estimates and conducting components to film comparisons and material selection, or use unit rates from math to compare household heating costs. All 44 chemistry readings remain available. Fifteen now have direct curriculum links through additional questions and 29 remain under review.
@@ -188,7 +192,7 @@ R474 links 181 history, 102 biology and 25 math questions to curriculum outcomes
 
 R473 maps 180 history, 86 biology and 67 Chinese exercises to 66 curriculum outcomes. For example, can a cropped photo establish low attendance throughout a meeting? Students check the full record. Use the R473 graph with R471 practice files.
 
-In `standards-review.csv`, 25,522 topics have direct curriculum links and 300 await review. Nearby outcomes are leads only. The header-only `question-review.csv` means all questions without page references have been classified. Full curriculum coverage remains unverified.
+In `standards-review.csv`, 25,529 topics have direct curriculum links and 293 await review. Nearby outcomes are leads only. The header-only `question-review.csv` means all questions without page references have been classified. Full curriculum coverage remains unverified.
 
 R472 links 168 history, 108 biology and 39 math exercises to 76 curriculum outcomes. For example, if a population grows despite 20 births and 21 deaths, net migration must exceed one individual. Look up R472 graph IDs in the R471 practice archive.
 
@@ -222,7 +226,7 @@ In the graph archive, `question-evidence.csv` lists 17,094 questions without pag
 
 [Eight new biology questions](content/standards/biology.md) cover evidence in reports and food safety claims. Three citations now point to PDF page 58 of the EPA guide for the definition of a non-detect.
 
-In the graph archive, `practice-sources.csv` lists source records by question ID. The deduplicated `practice-source-counts.csv` covers 150,981 questions. Of these, 133,831 have a page locator, 166 have only unpaginated links, 66 have exercise entries without source links and 16,918 have no registered exercise location. These include original exercises. The separate 90 pending checks count topic and volume combinations.
+In the graph archive, `practice-sources.csv` lists source records by question ID. The deduplicated `practice-source-counts.csv` covers 150,993 questions. Of these, 133,831 have a page locator, 166 have only unpaginated links, 66 have exercise entries without source links and 16,930 have no registered exercise location. These include original exercises. The separate 90 pending checks count topic and volume combinations.
 
 The practice bank’s `teacher/英语听力.csv` covers 3,809 questions and 3,757 recordings. Source notes supply text for 3,447 questions, two include scripts and 52 list letter sequences. This release adds [304 transcripts and four nonverbal sound descriptions](content/audio/english-listening-notes.csv) and corrects three explanations. Local speech recognition was supplemented by question checks and selective listening. Individual human review is pending. Keep the student folder next to the teacher folder.
 
@@ -234,11 +238,11 @@ The [Chemistry Required 1](content/textbooks/chemistry-pep-required-one-page-gui
 
 Three new indexes link textbook positions to the R533 practice bank. Physics (`physics/practice.csv`) covers 1,558 exercise groups in nine volumes. Chemistry (`chemistry/practice.csv`) covers 1,499 groups in nine volumes. Checks start on page 2 for Chemistry Required 1 and Selective 2. Unnumbered end plates use electronic page numbers. The five-four civics index (`civics/five-four/practice.csv`) covers 667 groups across 13 volumes, some only in part. The Grade 8 Unit 2 opener reuses two Grade 7 exercises. Its position was inferred from adjacent pages.
 
-The new `same-practice.csv` pairs exercises at both ends of 30,210 within-subject links, covering all 25,822 registered topics. Together with `cross-practice.csv`, it references 51,644 distinct questions. After adding 14 within-subject and 16 cross-subject links, reaching a different subject takes at most three steps when browsing in either direction.
+The new `same-practice.csv` pairs exercises at both ends of 30,212 within-subject links, covering all 25,822 registered topics. Together with `cross-practice.csv`, it references 51,644 distinct questions. After adding 14 within-subject and 16 cross-subject links, reaching a different subject takes at most three steps when browsing in either direction.
 
 Seven links connect mathematics to other subjects. For example, when clustering cities by temperature and rainfall, check whether changing millimetres to centimetres changes the groups before choosing scales and weights.
 
-The graph archive now includes `cross-practice.csv`. Each of the 18,687 cross-subject links retains its direction and rationale. Both endpoints list a basic question and a transfer question from the same page. Look up the 42,238 distinct questions by subject and ID in the R543 bank. The endpoints may be taught in different grades.
+The graph archive now includes `cross-practice.csv`. Each of the 18,688 cross-subject links retains its direction and rationale. Both endpoints list a basic question and a transfer question from the same page. Look up the 42,240 distinct questions by subject and ID in the R544 bank. The endpoints may be taught in different grades.
 
 The new `geography/practice.csv` covers four junior and five senior PEP geography volumes. Its 1,198 exercise groups link 977 topics to 2,262 distinct questions at 1,030 positions, including 11 chapter openers and two unnumbered maps. Export checks book identifiers, electronic page offsets and sequence gaps. These checks do not establish complete coverage of the concepts on each page.
 
@@ -272,15 +276,15 @@ Twenty exercises in Grade 6 PEP English (first semester, Unit 6) now support sev
 
 For Grade 1 mathematics, 26 existing exercises now connect 13 topics to four outcomes in the 2025 revision. The pairs address counting, addition and subtraction, classification and spatial descriptions. Each pair covers only the skill it tests.
 
-Thirteen new links connect chemistry, geography and history to other subjects. Traversing the nine-subject graph in either direction, 21,119 topics reach another subject in one step, 4,112 in two, and 591 in three. Examples in relations.csv include conductivity curves and monotonicity, eclipses and light propagation, and archaeological context and stratigraphy.
+Thirteen new links connect chemistry, geography and history to other subjects. Traversing the nine-subject graph in either direction, 21,120 topics reach another subject in one step, 4,111 in two, and 591 in three. Examples in relations.csv include conductivity curves and monotonicity, eclipses and light propagation, and archaeological context and stratigraphy.
 
 All 34 registered topics in the new PEP Grade 6 English second semester volume have both an English link and a direct link to another core subject. Six new links cover communication, inquiry, cards, personal information, camp retelling and listening for programme details. The 20 page gaps remain open.
 
 The nine-subject archive includes `practice-review.csv` with 90 source gaps across 87 topics. Of these, 89 lack a navigable page and one has a page without a paired exercise. The sources include 21 textbook entries, no standards entries and 69 supplementary entries. Each row lists a location and question IDs for the same topic in another source. Check grade suitability before use. Additional foreign languages are deferred.
 
-The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,897 internal links, each topic reaches another subject within three steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
+The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,900 internal links, each topic reaches another subject within three steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
-R412 introduced outcomes.csv. As of R543 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 25,522 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
+R412 introduced outcomes.csv. As of R544 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 25,529 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
 43 new same-subject links connect 388 previously isolated topics to paths toward registered outcomes.
 
@@ -292,7 +296,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
-The nine subjects have 150,981 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,402 diagnostic questions and 73,265 links. See the [coverage tables](content/standards/STATUS.md).
+The nine subjects have 150,993 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,414 diagnostic questions and 73,268 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 
