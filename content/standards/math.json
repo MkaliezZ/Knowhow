@@ -7093,7 +7093,8 @@
         "math.jj4a-pa-rope-groups",
         "math.jj4a-pa-mean-change",
         "math.jj4a-pa-mean-member",
-        "math.jj4a-pa-stock"
+        "math.jj4a-pa-stock",
+        "math.average-a-yearly-total-by-twelve-and-separate-mean-from-observed-months"
       ],
       "questions": [
         "math.mean-by-equal-sharing-redistribution.q1",
@@ -7119,7 +7120,9 @@
         "math.jj4a-pa-mean-member.jijiao-four-upper-chapter-review-p99-basic",
         "math.jj4a-pa-mean-member.jijiao-four-upper-chapter-review-p99-transfer",
         "math.jj4a-pa-stock.jijiao-four-upper-chapter-review-p101-basic",
-        "math.jj4a-pa-stock.jijiao-four-upper-chapter-review-p101-transfer"
+        "math.jj4a-pa-stock.jijiao-four-upper-chapter-review-p101-transfer",
+        "math.average-a-yearly-total-by-twelve-and-separate-mean-from-observed-months.r134-g5-page-basic",
+        "math.average-a-yearly-total-by-twelve-and-separate-mean-from-observed-months.r134-g5-page-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7418,7 +7421,11 @@
         "math.factor-multiple",
         "math.prime-factor-tree",
         "math.enumerate-factor-pairs-and-square-middle",
-        "math.recognize-coprime-pairs-by-their-common-divisors"
+        "math.recognize-coprime-pairs-by-their-common-divisors",
+        "math.factor-extremes",
+        "math.split-total-parity",
+        "math.bnu-five-upper-tile-factors",
+        "math.bnu-five-upper-factor-window"
       ],
       "questions": [
         "math.last-digit-multiple-divisibility-two-five-ten.q1",
@@ -7458,7 +7465,15 @@
         "math.common-multiple.q3",
         "math.common-multiple.q4",
         "math.recognize-coprime-pairs-by-their-common-divisors.basic",
-        "math.recognize-coprime-pairs-by-their-common-divisors.transfer"
+        "math.recognize-coprime-pairs-by-their-common-divisors.transfer",
+        "math.factor-extremes.pep-five-lower-chapter-review-p8-basic",
+        "math.factor-extremes.pep-five-lower-chapter-review-p8-transfer",
+        "math.split-total-parity.pep-five-lower-chapter-review-p17-basic",
+        "math.split-total-parity.pep-five-lower-chapter-review-p17-transfer",
+        "math.bnu-five-upper-tile-factors.bnu-five-upper-page-guide-p97-basic",
+        "math.bnu-five-upper-tile-factors.bnu-five-upper-page-guide-p97-transfer",
+        "math.bnu-five-upper-factor-window.bnu-five-upper-page-guide-p101-basic",
+        "math.bnu-five-upper-factor-window.bnu-five-upper-page-guide-p101-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7477,7 +7492,22 @@
         "math.fraction-compare-using-a-benchmark",
         "math.decimal-division-repeating-remainder-or-terminate",
         "math.compare-equal-numerator-fractions-by-the-size-of-one-share",
-        "math.decide-terminating-decimals-from-the-reduced-denominator"
+        "math.decide-terminating-decimals-from-the-reduced-denominator",
+        "math.fraction-after-whole-units",
+        "math.choose-reference-denominator",
+        "math.fraction-boundary-one",
+        "math.equivalent-fraction-audit",
+        "math.scale-missing-term",
+        "math.compare-reduced-models",
+        "math.compare-survey-sizes",
+        "math.fraction-report-denominator",
+        "math.combine-quarter-counts",
+        "math.pep5a-harvest-factor",
+        "math.bnu-five-upper-place-clips",
+        "math.bnu-five-upper-cents-grid",
+        "math.bnu-five-upper-scale-reading",
+        "math.bnu-five-lower-portion-table",
+        "math.pep6a-integer-bridge"
       ],
       "questions": [
         "math.fraction-number-line-distance.q1",
@@ -7508,7 +7538,37 @@
         "math.decide-terminating-decimals-from-the-reduced-denominator.transfer",
         "math.fraction-number-line-distance.q3",
         "math.mixed-fraction-quotient.q3",
-        "math.reduce-fractions.q4"
+        "math.reduce-fractions.q4",
+        "math.fraction-after-whole-units.pep-five-lower-chapter-review-p45-basic",
+        "math.fraction-after-whole-units.pep-five-lower-chapter-review-p45-transfer",
+        "math.choose-reference-denominator.pep-five-lower-chapter-review-p50-basic",
+        "math.choose-reference-denominator.pep-five-lower-chapter-review-p50-transfer",
+        "math.fraction-boundary-one.pep-five-lower-chapter-review-p53-basic",
+        "math.fraction-boundary-one.pep-five-lower-chapter-review-p53-transfer",
+        "math.equivalent-fraction-audit.pep-five-lower-chapter-review-p58-basic",
+        "math.equivalent-fraction-audit.pep-five-lower-chapter-review-p58-transfer",
+        "math.scale-missing-term.pep-five-lower-chapter-review-p59-basic",
+        "math.scale-missing-term.pep-five-lower-chapter-review-p59-transfer",
+        "math.compare-reduced-models.pep-five-lower-chapter-review-p66-basic",
+        "math.compare-reduced-models.pep-five-lower-chapter-review-p66-transfer",
+        "math.compare-survey-sizes.pep-five-lower-chapter-review-p76-basic",
+        "math.compare-survey-sizes.pep-five-lower-chapter-review-p76-transfer",
+        "math.fraction-report-denominator.pep-five-lower-chapter-review-p82-basic",
+        "math.fraction-report-denominator.pep-five-lower-chapter-review-p82-transfer",
+        "math.combine-quarter-counts.pep-five-lower-chapter-review-p96-basic",
+        "math.combine-quarter-counts.pep-five-lower-chapter-review-p96-transfer",
+        "math.pep5a-harvest-factor.pep-five-upper-chapter-review-p14-basic",
+        "math.pep5a-harvest-factor.pep-five-upper-chapter-review-p14-transfer",
+        "math.bnu-five-upper-place-clips.bnu-five-upper-page-guide-p5-basic",
+        "math.bnu-five-upper-place-clips.bnu-five-upper-page-guide-p5-transfer",
+        "math.bnu-five-upper-cents-grid.bnu-five-upper-page-guide-p7-basic",
+        "math.bnu-five-upper-cents-grid.bnu-five-upper-page-guide-p7-transfer",
+        "math.bnu-five-upper-scale-reading.bnu-five-upper-page-guide-p14-basic",
+        "math.bnu-five-upper-scale-reading.bnu-five-upper-page-guide-p14-transfer",
+        "math.bnu-five-lower-portion-table.bnu-five-lower-page-guide-p27-basic",
+        "math.bnu-five-lower-portion-table.bnu-five-lower-page-guide-p27-transfer",
+        "math.pep6a-integer-bridge.pep-six-upper-chapter-review-p107-basic",
+        "math.pep6a-integer-bridge.pep-six-upper-chapter-review-p107-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7519,13 +7579,19 @@
       "section": "第三学段 · 数与代数 · 内容要求 1. 数与运算（3） · 印刷第24页",
       "outcome": "在平均分物或分配长度时，能把整数除法所得的每份量写成分数，并分辨这一份的实际大小与它占总量的份额。",
       "topics": [
-        "math.integer-quotient-as-a-fraction-share"
+        "math.integer-quotient-as-a-fraction-share",
+        "math.equal-share-two-units",
+        "math.pep6a-land-factor"
       ],
       "questions": [
         "math.integer-quotient-as-a-fraction-share.q1",
         "math.integer-quotient-as-a-fraction-share.q2",
         "math.integer-quotient-as-a-fraction-share.q3",
-        "math.integer-quotient-as-a-fraction-share.q4"
+        "math.integer-quotient-as-a-fraction-share.q4",
+        "math.equal-share-two-units.pep-five-lower-chapter-review-p52-basic",
+        "math.equal-share-two-units.pep-five-lower-chapter-review-p52-transfer",
+        "math.pep6a-land-factor.pep-six-upper-chapter-review-p17-basic",
+        "math.pep6a-land-factor.pep-six-upper-chapter-review-p17-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7533,7 +7599,7 @@
     },
     {
       "section": "第三学段 · 数与代数 · 内容要求 1. 数与运算（4） · 印刷第24页",
-      "outcome": "会计算简单的小数、分数加减乘除及混合式，能用换单位、通分、转写或乘回检查来说明相通的运算道理。",
+      "outcome": "会计算简单的小数、分数加减乘除及混合式，能用换单位、通分、转写或乘回检查来说明相通的运算道理。通过乘积为一核对倒数，用共同的分数单位解释分数除法。",
       "topics": [
         "math.fraction-common-denominator",
         "math.decimal-multiply-scale",
@@ -7555,7 +7621,42 @@
         "math.bnu-four-lower-water-lot",
         "math.bnu-four-lower-grid-field",
         "math.bnu-four-lower-restore-dot",
-        "math.bnu-four-lower-leading-nulls"
+        "math.bnu-four-lower-leading-nulls",
+        "math.remaining-after-categories",
+        "math.subtract-different-fractions",
+        "math.recover-fraction-operator",
+        "math.subtract-from-combined-shares",
+        "math.regroup-fraction-addends",
+        "math.explain-correction-evidence",
+        "math.pep5a-repeat-cost",
+        "math.pep5a-split-units",
+        "math.pep5a-below-one",
+        "math.pep5a-extend-zero",
+        "math.pep5a-divisor-impact",
+        "math.pep5a-scale-contrast",
+        "math.bnu-five-upper-rain-delta",
+        "math.bnu-five-upper-tip-zeros",
+        "math.bnu-five-lower-split-free",
+        "math.bnu-five-lower-rain-change",
+        "math.bnu-five-lower-short-product",
+        "math.bnu-five-lower-clock-span",
+        "math.bnu-five-lower-nested-cut",
+        "math.bnu-five-lower-multiply-cancel",
+        "math.bnu-five-lower-scale-one",
+        "math.bnu-five-lower-inverse-number",
+        "math.bnu-five-lower-share-parts",
+        "math.bnu-five-lower-quotient-shift",
+        "math.sh54-5a-factor-vs-one",
+        "math.sh54-5a-decimal-quotient-point",
+        "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction",
+        "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit",
+        "math.pep6b-regroup-product",
+        "math.pep6a-paper-repeat",
+        "math.pep6a-fraction-area",
+        "math.pep6a-join-fractions",
+        "math.pep6a-split-farm",
+        "math.pep6a-cut-ribbon",
+        "math.bnu-six-upper-rhythm-block"
       ],
       "questions": [
         "math.fraction-common-denominator.q1",
@@ -7627,7 +7728,77 @@
         "math.bnu-four-lower-restore-dot.bnu-four-lower-page-guide-p40-basic",
         "math.bnu-four-lower-restore-dot.bnu-four-lower-page-guide-p40-transfer",
         "math.bnu-four-lower-leading-nulls.bnu-four-lower-page-guide-p42-basic",
-        "math.bnu-four-lower-leading-nulls.bnu-four-lower-page-guide-p42-transfer"
+        "math.bnu-four-lower-leading-nulls.bnu-four-lower-page-guide-p42-transfer",
+        "math.remaining-after-categories.pep-five-lower-chapter-review-p92-basic",
+        "math.remaining-after-categories.pep-five-lower-chapter-review-p92-transfer",
+        "math.subtract-different-fractions.pep-five-lower-chapter-review-p94-basic",
+        "math.subtract-different-fractions.pep-five-lower-chapter-review-p94-transfer",
+        "math.recover-fraction-operator.pep-five-lower-chapter-review-p95-basic",
+        "math.recover-fraction-operator.pep-five-lower-chapter-review-p95-transfer",
+        "math.subtract-from-combined-shares.pep-five-lower-chapter-review-p97-basic",
+        "math.subtract-from-combined-shares.pep-five-lower-chapter-review-p97-transfer",
+        "math.regroup-fraction-addends.pep-five-lower-chapter-review-p98-basic",
+        "math.regroup-fraction-addends.pep-five-lower-chapter-review-p98-transfer",
+        "math.explain-correction-evidence.pep-five-lower-chapter-review-p122-basic",
+        "math.explain-correction-evidence.pep-five-lower-chapter-review-p122-transfer",
+        "math.pep5a-repeat-cost.pep-five-upper-chapter-review-p7-basic",
+        "math.pep5a-repeat-cost.pep-five-upper-chapter-review-p7-transfer",
+        "math.pep5a-split-units.pep-five-upper-chapter-review-p25-basic",
+        "math.pep5a-split-units.pep-five-upper-chapter-review-p25-transfer",
+        "math.pep5a-below-one.pep-five-upper-chapter-review-p30-basic",
+        "math.pep5a-below-one.pep-five-upper-chapter-review-p30-transfer",
+        "math.pep5a-extend-zero.pep-five-upper-chapter-review-p32-basic",
+        "math.pep5a-extend-zero.pep-five-upper-chapter-review-p32-transfer",
+        "math.pep5a-divisor-impact.pep-five-upper-chapter-review-p37-basic",
+        "math.pep5a-divisor-impact.pep-five-upper-chapter-review-p37-transfer",
+        "math.pep5a-scale-contrast.pep-five-upper-chapter-review-p108-basic",
+        "math.pep5a-scale-contrast.pep-five-upper-chapter-review-p108-transfer",
+        "math.bnu-five-upper-rain-delta.bnu-five-upper-page-guide-p20-basic",
+        "math.bnu-five-upper-rain-delta.bnu-five-upper-page-guide-p20-transfer",
+        "math.bnu-five-upper-tip-zeros.bnu-five-upper-page-guide-p40-basic",
+        "math.bnu-five-upper-tip-zeros.bnu-five-upper-page-guide-p40-transfer",
+        "math.bnu-five-lower-split-free.bnu-five-lower-page-guide-p5-basic",
+        "math.bnu-five-lower-split-free.bnu-five-lower-page-guide-p5-transfer",
+        "math.bnu-five-lower-rain-change.bnu-five-lower-page-guide-p10-basic",
+        "math.bnu-five-lower-rain-change.bnu-five-lower-page-guide-p10-transfer",
+        "math.bnu-five-lower-short-product.bnu-five-lower-page-guide-p23-basic",
+        "math.bnu-five-lower-short-product.bnu-five-lower-page-guide-p23-transfer",
+        "math.bnu-five-lower-clock-span.bnu-five-lower-page-guide-p24-basic",
+        "math.bnu-five-lower-clock-span.bnu-five-lower-page-guide-p24-transfer",
+        "math.bnu-five-lower-nested-cut.bnu-five-lower-page-guide-p28-basic",
+        "math.bnu-five-lower-nested-cut.bnu-five-lower-page-guide-p28-transfer",
+        "math.bnu-five-lower-multiply-cancel.bnu-five-lower-page-guide-p29-basic",
+        "math.bnu-five-lower-multiply-cancel.bnu-five-lower-page-guide-p29-transfer",
+        "math.bnu-five-lower-scale-one.bnu-five-lower-page-guide-p30-basic",
+        "math.bnu-five-lower-scale-one.bnu-five-lower-page-guide-p30-transfer",
+        "math.bnu-five-lower-inverse-number.bnu-five-lower-page-guide-p31-basic",
+        "math.bnu-five-lower-inverse-number.bnu-five-lower-page-guide-p31-transfer",
+        "math.bnu-five-lower-share-parts.bnu-five-lower-page-guide-p55-basic",
+        "math.bnu-five-lower-share-parts.bnu-five-lower-page-guide-p55-transfer",
+        "math.bnu-five-lower-quotient-shift.bnu-five-lower-page-guide-p58-basic",
+        "math.bnu-five-lower-quotient-shift.bnu-five-lower-page-guide-p58-transfer",
+        "math.sh54-5a-factor-vs-one.r390-ma5-p5-basic",
+        "math.sh54-5a-factor-vs-one.r390-ma5-p5-transfer",
+        "math.sh54-5a-decimal-quotient-point.r390-ma5-p9-basic",
+        "math.sh54-5a-decimal-quotient-point.r390-ma5-p9-transfer",
+        "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction.r173-basic",
+        "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction.r173-transfer",
+        "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit.bnu-six-upper-page-guide-p9-basic",
+        "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit.bnu-six-upper-page-guide-p9-transfer",
+        "math.pep6b-regroup-product.pep-six-lower-chapter-review-p76-basic",
+        "math.pep6b-regroup-product.pep-six-lower-chapter-review-p76-transfer",
+        "math.pep6a-paper-repeat.pep-six-upper-chapter-review-p16-basic",
+        "math.pep6a-paper-repeat.pep-six-upper-chapter-review-p16-transfer",
+        "math.pep6a-fraction-area.pep-six-upper-chapter-review-p24-basic",
+        "math.pep6a-fraction-area.pep-six-upper-chapter-review-p24-transfer",
+        "math.pep6a-join-fractions.pep-six-upper-chapter-review-p26-basic",
+        "math.pep6a-join-fractions.pep-six-upper-chapter-review-p26-transfer",
+        "math.pep6a-split-farm.pep-six-upper-chapter-review-p33-basic",
+        "math.pep6a-split-farm.pep-six-upper-chapter-review-p33-transfer",
+        "math.pep6a-cut-ribbon.pep-six-upper-chapter-review-p34-basic",
+        "math.pep6a-cut-ribbon.pep-six-upper-chapter-review-p34-transfer",
+        "math.bnu-six-upper-rhythm-block.bnu-six-upper-page-guide-p6-basic",
+        "math.bnu-six-upper-rhythm-block.bnu-six-upper-page-guide-p6-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7641,7 +7812,9 @@
         "math.equal-operation-on-both-sides-one-step",
         "math.recover-screen-width-from-area",
         "math.bnu-four-lower-balance-equal",
-        "math.bnu-four-lower-equation-badge"
+        "math.bnu-four-lower-equation-badge",
+        "math.bnu-five-upper-pans-strip",
+        "math.pep6b-substitute-blocks"
       ],
       "questions": [
         "math.equal-operation-on-both-sides-one-step.q1",
@@ -7655,7 +7828,11 @@
         "math.bnu-four-lower-balance-equal.bnu-four-lower-page-guide-p64-basic",
         "math.bnu-four-lower-balance-equal.bnu-four-lower-page-guide-p64-transfer",
         "math.bnu-four-lower-equation-badge.bnu-four-lower-page-guide-p66-basic",
-        "math.bnu-four-lower-equation-badge.bnu-four-lower-page-guide-p66-transfer"
+        "math.bnu-four-lower-equation-badge.bnu-four-lower-page-guide-p66-transfer",
+        "math.bnu-five-upper-pans-strip.bnu-five-upper-page-guide-p59-basic",
+        "math.bnu-five-upper-pans-strip.bnu-five-upper-page-guide-p59-transfer",
+        "math.pep6b-substitute-blocks.pep-six-lower-chapter-review-p101-basic",
+        "math.pep6b-substitute-blocks.pep-six-lower-chapter-review-p101-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7668,7 +7845,15 @@
         "math.estimate-large-count-by-representative-units",
         "math.fraction-operation-estimate-by-size",
         "math.decimal-multiply-scale",
-        "math.jj4a-pa-book-scale"
+        "math.jj4a-pa-book-scale",
+        "math.pep5a-place-test",
+        "math.pep5a-energy-cost",
+        "math.pep5a-approximate-plot",
+        "math.bnu-five-upper-yarn-scale",
+        "math.bnu-five-upper-footprint-change",
+        "math.bnu-five-upper-leaf-sample",
+        "math.bnu-five-upper-leaf-report",
+        "math.bound-a-circle-area-with-full-and-boundary-grid-cells"
       ],
       "questions": [
         "math.estimate-large-count-by-representative-units.q2",
@@ -7685,7 +7870,23 @@
         "math.decimal-multiply-scale.q9",
         "math.estimate-large-count-by-representative-units.q5",
         "math.jj4a-pa-book-scale.jijiao-four-upper-chapter-review-p102-basic",
-        "math.jj4a-pa-book-scale.jijiao-four-upper-chapter-review-p102-transfer"
+        "math.jj4a-pa-book-scale.jijiao-four-upper-chapter-review-p102-transfer",
+        "math.pep5a-place-test.pep-five-upper-chapter-review-p11-basic",
+        "math.pep5a-place-test.pep-five-upper-chapter-review-p11-transfer",
+        "math.pep5a-energy-cost.pep-five-upper-chapter-review-p23-basic",
+        "math.pep5a-energy-cost.pep-five-upper-chapter-review-p23-transfer",
+        "math.pep5a-approximate-plot.pep-five-upper-chapter-review-p90-basic",
+        "math.pep5a-approximate-plot.pep-five-upper-chapter-review-p90-transfer",
+        "math.bnu-five-upper-yarn-scale.bnu-five-upper-page-guide-p41-basic",
+        "math.bnu-five-upper-yarn-scale.bnu-five-upper-page-guide-p41-transfer",
+        "math.bnu-five-upper-footprint-change.bnu-five-upper-page-guide-p76-basic",
+        "math.bnu-five-upper-footprint-change.bnu-five-upper-page-guide-p76-transfer",
+        "math.bnu-five-upper-leaf-sample.bnu-five-upper-page-guide-p111-basic",
+        "math.bnu-five-upper-leaf-sample.bnu-five-upper-page-guide-p111-transfer",
+        "math.bnu-five-upper-leaf-report.bnu-five-upper-page-guide-p112-basic",
+        "math.bnu-five-upper-leaf-report.bnu-five-upper-page-guide-p112-transfer",
+        "math.bound-a-circle-area-with-full-and-boundary-grid-cells.pep-g6u-p60-basic",
+        "math.bound-a-circle-area-with-full-and-boundary-grid-cells.pep-g6u-p60-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7700,7 +7901,13 @@
         "math.formula-assign-values-and-check-units",
         "math.linear-count-schedule-offset-start",
         "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence",
-        "math.bnu-four-lower-repeated-letter"
+        "math.bnu-four-lower-repeated-letter",
+        "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array",
+        "math.pep5a-implicit-product",
+        "math.pep5a-table-seats",
+        "math.pep5a-row-rule",
+        "math.bnu-five-upper-frog-count",
+        "math.bnu-six-upper-seat-count"
       ],
       "questions": [
         "math.literal-formula-express-varying-quantity.q1",
@@ -7718,7 +7925,19 @@
         "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence.q3",
         "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence.q4",
         "math.bnu-four-lower-repeated-letter.bnu-four-lower-page-guide-p61-basic",
-        "math.bnu-four-lower-repeated-letter.bnu-four-lower-page-guide-p61-transfer"
+        "math.bnu-four-lower-repeated-letter.bnu-four-lower-page-guide-p61-transfer",
+        "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array.r136-g5-base",
+        "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array.r136-g5-transfer",
+        "math.pep5a-implicit-product.pep-five-upper-chapter-review-p61-basic",
+        "math.pep5a-implicit-product.pep-five-upper-chapter-review-p61-transfer",
+        "math.pep5a-table-seats.pep-five-upper-chapter-review-p63-basic",
+        "math.pep5a-table-seats.pep-five-upper-chapter-review-p63-transfer",
+        "math.pep5a-row-rule.pep-five-upper-chapter-review-p66-basic",
+        "math.pep5a-row-rule.pep-five-upper-chapter-review-p66-transfer",
+        "math.bnu-five-upper-frog-count.bnu-five-upper-page-guide-p50-basic",
+        "math.bnu-five-upper-frog-count.bnu-five-upper-page-guide-p50-transfer",
+        "math.bnu-six-upper-seat-count.bnu-six-upper-page-guide-p39-basic",
+        "math.bnu-six-upper-seat-count.bnu-six-upper-page-guide-p39-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7733,7 +7952,12 @@
         "math.proportion-equal-ratios-find-missing-term",
         "math.ratio-allocation",
         "math.ratio-total-vs-difference-recover-unit",
-        "math.ratio-batch-limiting-material-and-feasible-scale"
+        "math.ratio-batch-limiting-material-and-feasible-scale",
+        "math.pep6b-ratio-equation",
+        "math.pep6b-share-ratio",
+        "math.bnu-six-upper-stride-ratio",
+        "math.bnu-six-upper-ratio-meaning",
+        "math.bnu-six-upper-rhythm-ratio"
       ],
       "questions": [
         "math.ratio-order-normalize-units-simplify.q1",
@@ -7756,7 +7980,17 @@
         "math.ratio-total-vs-difference-recover-unit.working-with-ratios-p009-basic",
         "math.ratio-total-vs-difference-recover-unit.working-with-ratios-p009-transfer",
         "math.proportion-equal-ratios-find-missing-term.q3",
-        "math.ratio-batch-limiting-material-and-feasible-scale.q2"
+        "math.ratio-batch-limiting-material-and-feasible-scale.q2",
+        "math.pep6b-ratio-equation.pep-six-lower-chapter-review-p63-basic",
+        "math.pep6b-ratio-equation.pep-six-lower-chapter-review-p63-transfer",
+        "math.pep6b-share-ratio.pep-six-lower-chapter-review-p84-basic",
+        "math.pep6b-share-ratio.pep-six-lower-chapter-review-p84-transfer",
+        "math.bnu-six-upper-stride-ratio.bnu-six-upper-page-guide-p59-basic",
+        "math.bnu-six-upper-stride-ratio.bnu-six-upper-page-guide-p59-transfer",
+        "math.bnu-six-upper-ratio-meaning.bnu-six-upper-page-guide-p60-basic",
+        "math.bnu-six-upper-ratio-meaning.bnu-six-upper-page-guide-p60-transfer",
+        "math.bnu-six-upper-rhythm-ratio.bnu-six-upper-page-guide-p62-basic",
+        "math.bnu-six-upper-rhythm-ratio.bnu-six-upper-page-guide-p62-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7769,7 +8003,9 @@
       "topics": [
         "math.direct-proportion-invariant-quotient",
         "math.direct-proportion-graph-origin-constant-slope",
-        "math.linear-count-schedule-offset-start"
+        "math.linear-count-schedule-offset-start",
+        "math.pep6b-power-table",
+        "math.pep6b-shadow-height"
       ],
       "questions": [
         "math.direct-proportion-invariant-quotient.q1",
@@ -7782,7 +8018,11 @@
         "math.direct-proportion-graph-origin-constant-slope.q1",
         "math.direct-proportion-graph-origin-constant-slope.q2",
         "math.linear-count-schedule-offset-start.q3",
-        "math.direct-proportion-graph-origin-constant-slope.q5"
+        "math.direct-proportion-graph-origin-constant-slope.q5",
+        "math.pep6b-power-table.pep-six-lower-chapter-review-p47-basic",
+        "math.pep6b-power-table.pep-six-lower-chapter-review-p47-transfer",
+        "math.pep6b-shadow-height.pep-six-lower-chapter-review-p48-basic",
+        "math.pep6b-shadow-height.pep-six-lower-chapter-review-p48-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7791,7 +8031,7 @@
     },
     {
       "section": "第三学段 · 数与代数 · 内容要求 2. 数量关系（6） · 印刷第24页",
-      "outcome": "选择与实际问题相符的数量关系建模求解，借助单位或形状解释计算，检查所得数量在给定条件下能否使用。在分配、联络和计时任务中检查容量、轮次及总量是否固定。",
+      "outcome": "选择与实际问题相符的数量关系建模求解，借助单位或形状解释计算，检查所得数量在给定条件下能否使用。在分配、联络和计时任务中检查容量、轮次及总量是否固定。总量固定时，用每份量与份数的乘积检查安排，区分固定总量和固定单价。",
       "topics": [
         "math.reverse-quantity-formula-by-meaning",
         "math.packing-grid-bound-by-whole-counts-three-axes",
@@ -7808,7 +8048,33 @@
         "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline",
         "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits",
         "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows",
-        "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule"
+        "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule",
+        "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes",
+        "math.convert-amounts-by-checking-which-currency-and-batch-size-a-rate-quotes",
+        "math.pep5a-beyond-times",
+        "math.pep5a-average-jump",
+        "math.pep5a-yield-per-area",
+        "math.pep5a-operation-sense",
+        "math.pep5a-output-hours",
+        "math.bnu-five-upper-ancient-count",
+        "math.bnu-five-lower-whole-route",
+        "math.bnu-five-lower-equal-bundles",
+        "math.bnu-five-lower-closing-rate",
+        "math.bnu-five-lower-loop-meet",
+        "math.sh54-5a-exchange-direction",
+        "math.sh54-5a-tiered-charge",
+        "math.sh54-5a-period-increments",
+        "math.predict-first-circular-meeting-or-lapping-time-from-known-lap-times",
+        "math.pep6b-tile-count",
+        "math.pep6b-lighting-days",
+        "math.pep6b-project-days",
+        "math.pep6b-remaining-paper",
+        "math.pep6b-trip-budget",
+        "math.pep6b-balance-product",
+        "math.pep6a-after-saving",
+        "math.pep6a-larger-reference",
+        "math.pep6a-joint-trip",
+        "math.pep6a-operation-map"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
@@ -7859,7 +8125,59 @@
         "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q2",
         "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q4",
         "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule.q2",
-        "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule.q4"
+        "math.prove-minimum-notification-rounds-by-doubling-and-constructing-a-schedule.q4",
+        "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes.r132-basic",
+        "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes.r132-transfer",
+        "math.convert-amounts-by-checking-which-currency-and-batch-size-a-rate-quotes.r134-g5-page-basic",
+        "math.convert-amounts-by-checking-which-currency-and-batch-size-a-rate-quotes.r134-g5-page-transfer",
+        "math.pep5a-beyond-times.pep-five-upper-chapter-review-p17-basic",
+        "math.pep5a-beyond-times.pep-five-upper-chapter-review-p17-transfer",
+        "math.pep5a-average-jump.pep-five-upper-chapter-review-p29-basic",
+        "math.pep5a-average-jump.pep-five-upper-chapter-review-p29-transfer",
+        "math.pep5a-yield-per-area.pep-five-upper-chapter-review-p78-basic",
+        "math.pep5a-yield-per-area.pep-five-upper-chapter-review-p78-transfer",
+        "math.pep5a-operation-sense.pep-five-upper-chapter-review-p107-basic",
+        "math.pep5a-operation-sense.pep-five-upper-chapter-review-p107-transfer",
+        "math.pep5a-output-hours.pep-five-upper-chapter-review-p111-basic",
+        "math.pep5a-output-hours.pep-five-upper-chapter-review-p111-transfer",
+        "math.bnu-five-upper-ancient-count.bnu-five-upper-page-guide-p81-basic",
+        "math.bnu-five-upper-ancient-count.bnu-five-upper-page-guide-p81-transfer",
+        "math.bnu-five-lower-whole-route.bnu-five-lower-page-guide-p60-basic",
+        "math.bnu-five-lower-whole-route.bnu-five-lower-page-guide-p60-transfer",
+        "math.bnu-five-lower-equal-bundles.bnu-five-lower-page-guide-p69-basic",
+        "math.bnu-five-lower-equal-bundles.bnu-five-lower-page-guide-p69-transfer",
+        "math.bnu-five-lower-closing-rate.bnu-five-lower-page-guide-p71-basic",
+        "math.bnu-five-lower-closing-rate.bnu-five-lower-page-guide-p71-transfer",
+        "math.bnu-five-lower-loop-meet.bnu-five-lower-page-guide-p74-basic",
+        "math.bnu-five-lower-loop-meet.bnu-five-lower-page-guide-p74-transfer",
+        "math.sh54-5a-exchange-direction.r390-ma5-p25-basic",
+        "math.sh54-5a-exchange-direction.r390-ma5-p25-transfer",
+        "math.sh54-5a-tiered-charge.r390-ma5-p27-basic",
+        "math.sh54-5a-tiered-charge.r390-ma5-p27-transfer",
+        "math.sh54-5a-period-increments.r390-ma5-p34-basic",
+        "math.sh54-5a-period-increments.r390-ma5-p34-transfer",
+        "math.predict-first-circular-meeting-or-lapping-time-from-known-lap-times.pep-g6u-p40-basic",
+        "math.predict-first-circular-meeting-or-lapping-time-from-known-lap-times.pep-g6u-p40-transfer",
+        "math.pep6b-tile-count.pep-six-lower-chapter-review-p49-basic",
+        "math.pep6b-tile-count.pep-six-lower-chapter-review-p49-transfer",
+        "math.pep6b-lighting-days.pep-six-lower-chapter-review-p60-basic",
+        "math.pep6b-lighting-days.pep-six-lower-chapter-review-p60-transfer",
+        "math.pep6b-project-days.pep-six-lower-chapter-review-p62-basic",
+        "math.pep6b-project-days.pep-six-lower-chapter-review-p62-transfer",
+        "math.pep6b-remaining-paper.pep-six-lower-chapter-review-p79-basic",
+        "math.pep6b-remaining-paper.pep-six-lower-chapter-review-p79-transfer",
+        "math.pep6b-trip-budget.pep-six-lower-chapter-review-p106-basic",
+        "math.pep6b-trip-budget.pep-six-lower-chapter-review-p106-transfer",
+        "math.pep6b-balance-product.pep-six-lower-chapter-review-p108-basic",
+        "math.pep6b-balance-product.pep-six-lower-chapter-review-p108-transfer",
+        "math.pep6a-after-saving.pep-six-upper-chapter-review-p27-basic",
+        "math.pep6a-after-saving.pep-six-upper-chapter-review-p27-transfer",
+        "math.pep6a-larger-reference.pep-six-upper-chapter-review-p28-basic",
+        "math.pep6a-larger-reference.pep-six-upper-chapter-review-p28-transfer",
+        "math.pep6a-joint-trip.pep-six-upper-chapter-review-p42-basic",
+        "math.pep6a-joint-trip.pep-six-upper-chapter-review-p42-transfer",
+        "math.pep6a-operation-map.pep-six-upper-chapter-review-p106-basic",
+        "math.pep6a-operation-map.pep-six-upper-chapter-review-p106-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7885,7 +8203,12 @@
         "math.jj4a-poly-which",
         "math.jj4a-pa-polygon-sum",
         "math.bnu-four-lower-straight-sum",
-        "math.bnu-four-lower-third-angle"
+        "math.bnu-four-lower-third-angle",
+        "math.pep5a-angle-fan",
+        "math.bnu-five-upper-corner-gap",
+        "math.bnu-five-upper-arc-span",
+        "math.bnu-five-upper-quad-fullturn",
+        "math.bnu-five-upper-shards-match"
       ],
       "questions": [
         "math.triangle-inequality-check.q1",
@@ -7925,7 +8248,17 @@
         "math.bnu-four-lower-straight-sum.bnu-four-lower-page-guide-p24-basic",
         "math.bnu-four-lower-straight-sum.bnu-four-lower-page-guide-p24-transfer",
         "math.bnu-four-lower-third-angle.bnu-four-lower-page-guide-p26-basic",
-        "math.bnu-four-lower-third-angle.bnu-four-lower-page-guide-p26-transfer"
+        "math.bnu-four-lower-third-angle.bnu-four-lower-page-guide-p26-transfer",
+        "math.pep5a-angle-fan.pep-five-upper-chapter-review-p115-basic",
+        "math.pep5a-angle-fan.pep-five-upper-chapter-review-p115-transfer",
+        "math.bnu-five-upper-corner-gap.bnu-five-upper-page-guide-p21-basic",
+        "math.bnu-five-upper-corner-gap.bnu-five-upper-page-guide-p21-transfer",
+        "math.bnu-five-upper-arc-span.bnu-five-upper-page-guide-p28-basic",
+        "math.bnu-five-upper-arc-span.bnu-five-upper-page-guide-p28-transfer",
+        "math.bnu-five-upper-quad-fullturn.bnu-five-upper-page-guide-p29-basic",
+        "math.bnu-five-upper-quad-fullturn.bnu-five-upper-page-guide-p29-transfer",
+        "math.bnu-five-upper-shards-match.bnu-five-upper-page-guide-p123-basic",
+        "math.bnu-five-upper-shards-match.bnu-five-upper-page-guide-p123-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7951,7 +8284,32 @@
         "math.classify-a-radius-and-diameter-by-their-endpoints-and-center",
         "math.choose-a-circle-center-from-three-points-by-testing-two-distances",
         "math.justify-an-equilateral-triangle-by-two-equal-radius-arcs",
-        "math.jj4a-poly-arc"
+        "math.jj4a-poly-arc",
+        "math.bnu-five-upper-copy-gap",
+        "math.bnu-five-upper-ring-band",
+        "math.bnu-five-upper-intersect-arcs",
+        "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square",
+        "math.preserve-remaining-area-when-moving-a-fully-contained-circular-hole",
+        "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows",
+        "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner",
+        "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region",
+        "math.pep6b-fence-paving",
+        "math.pep6a-circular-face",
+        "math.pep6a-vertex-circles",
+        "math.pep6a-measure-rim",
+        "math.pep6a-wheel-turn",
+        "math.pep6a-fence-opening",
+        "math.pep6a-boundary-area",
+        "math.pep6a-ring-gap",
+        "math.pep6a-scale-circle",
+        "math.pep6a-roller-time",
+        "math.pep6a-radius-recover",
+        "math.pep6a-cut-disks",
+        "math.bnu-six-upper-wheel-height",
+        "math.bnu-six-upper-match-disc",
+        "math.bnu-six-upper-disk-mask",
+        "math.bnu-six-upper-rim-increment",
+        "math.bnu-six-upper-mirror-fit"
       ],
       "questions": [
         "math.construct-circle-fixed-center-radius.q2",
@@ -8009,7 +8367,57 @@
         "math.justify-an-equilateral-triangle-by-two-equal-radius-arcs.sh4u-lines-p100-basic",
         "math.justify-an-equilateral-triangle-by-two-equal-radius-arcs.sh4u-lines-p100-transfer",
         "math.jj4a-poly-arc.jijiao-four-upper-chapter-review-p48-basic",
-        "math.jj4a-poly-arc.jijiao-four-upper-chapter-review-p48-transfer"
+        "math.jj4a-poly-arc.jijiao-four-upper-chapter-review-p48-transfer",
+        "math.bnu-five-upper-copy-gap.bnu-five-upper-page-guide-p24-basic",
+        "math.bnu-five-upper-copy-gap.bnu-five-upper-page-guide-p24-transfer",
+        "math.bnu-five-upper-ring-band.bnu-five-upper-page-guide-p25-basic",
+        "math.bnu-five-upper-ring-band.bnu-five-upper-page-guide-p25-transfer",
+        "math.bnu-five-upper-intersect-arcs.bnu-five-upper-page-guide-p26-basic",
+        "math.bnu-five-upper-intersect-arcs.bnu-five-upper-page-guide-p26-transfer",
+        "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square.pep-g6u-p65-basic",
+        "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square.pep-g6u-p65-transfer",
+        "math.preserve-remaining-area-when-moving-a-fully-contained-circular-hole.pep-g6u-p67-basic",
+        "math.preserve-remaining-area-when-moving-a-fully-contained-circular-hole.pep-g6u-p67-transfer",
+        "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows.r181-circle-basic",
+        "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows.r181-circle-transfer",
+        "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner.r181-circle-basic",
+        "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner.r181-circle-transfer",
+        "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region.r181-circle-basic",
+        "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region.r181-circle-transfer",
+        "math.pep6b-fence-paving.pep-six-lower-chapter-review-p86-basic",
+        "math.pep6b-fence-paving.pep-six-lower-chapter-review-p86-transfer",
+        "math.pep6a-circular-face.pep-six-upper-chapter-review-p48-basic",
+        "math.pep6a-circular-face.pep-six-upper-chapter-review-p48-transfer",
+        "math.pep6a-vertex-circles.pep-six-upper-chapter-review-p54-basic",
+        "math.pep6a-vertex-circles.pep-six-upper-chapter-review-p54-transfer",
+        "math.pep6a-measure-rim.pep-six-upper-chapter-review-p55-basic",
+        "math.pep6a-measure-rim.pep-six-upper-chapter-review-p55-transfer",
+        "math.pep6a-wheel-turn.pep-six-upper-chapter-review-p57-basic",
+        "math.pep6a-wheel-turn.pep-six-upper-chapter-review-p57-transfer",
+        "math.pep6a-fence-opening.pep-six-upper-chapter-review-p58-basic",
+        "math.pep6a-fence-opening.pep-six-upper-chapter-review-p58-transfer",
+        "math.pep6a-boundary-area.pep-six-upper-chapter-review-p66-basic",
+        "math.pep6a-boundary-area.pep-six-upper-chapter-review-p66-transfer",
+        "math.pep6a-ring-gap.pep-six-upper-chapter-review-p68-basic",
+        "math.pep6a-ring-gap.pep-six-upper-chapter-review-p68-transfer",
+        "math.pep6a-scale-circle.pep-six-upper-chapter-review-p71-basic",
+        "math.pep6a-scale-circle.pep-six-upper-chapter-review-p71-transfer",
+        "math.pep6a-roller-time.pep-six-upper-chapter-review-p73-basic",
+        "math.pep6a-roller-time.pep-six-upper-chapter-review-p73-transfer",
+        "math.pep6a-radius-recover.pep-six-upper-chapter-review-p108-basic",
+        "math.pep6a-radius-recover.pep-six-upper-chapter-review-p108-transfer",
+        "math.pep6a-cut-disks.pep-six-upper-chapter-review-p114-basic",
+        "math.pep6a-cut-disks.pep-six-upper-chapter-review-p114-transfer",
+        "math.bnu-six-upper-wheel-height.bnu-six-upper-page-guide-p12-basic",
+        "math.bnu-six-upper-wheel-height.bnu-six-upper-page-guide-p12-transfer",
+        "math.bnu-six-upper-match-disc.bnu-six-upper-page-guide-p18-basic",
+        "math.bnu-six-upper-match-disc.bnu-six-upper-page-guide-p18-transfer",
+        "math.bnu-six-upper-disk-mask.bnu-six-upper-page-guide-p29-basic",
+        "math.bnu-six-upper-disk-mask.bnu-six-upper-page-guide-p29-transfer",
+        "math.bnu-six-upper-rim-increment.bnu-six-upper-page-guide-p42-basic",
+        "math.bnu-six-upper-rim-increment.bnu-six-upper-page-guide-p42-transfer",
+        "math.bnu-six-upper-mirror-fit.bnu-six-upper-page-guide-p119-basic",
+        "math.bnu-six-upper-mirror-fit.bnu-six-upper-page-guide-p119-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8029,7 +8437,20 @@
         "math.predict-trapezoid-area-when-the-two-bases-change-but-their-sum-is-known",
         "math.convert-between-hectares-square-kilometres-and-square-metres",
         "math.separate-interior-and-boundary-lattice-points-to-check-area",
-        "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height"
+        "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height",
+        "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region",
+        "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line",
+        "math.pep5a-plot-boundary",
+        "math.pep5a-hectare-field",
+        "math.pep5a-matching-altitude",
+        "math.pep5a-channel-section",
+        "math.pep5a-missing-base",
+        "math.pep5a-equal-area",
+        "math.pep5a-wall-tiles",
+        "math.bnu-five-upper-restore-height",
+        "math.bnu-five-upper-half-strip",
+        "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
+        "math.pep6b-shared-base"
       ],
       "questions": [
         "math.parallelogram-area-cut-move-base-height.q1",
@@ -8060,7 +8481,33 @@
         "math.separate-interior-and-boundary-lattice-points-to-check-area.basic",
         "math.separate-interior-and-boundary-lattice-points-to-check-area.transfer",
         "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height.q2",
-        "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height.q4"
+        "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height.q4",
+        "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region.r136-g5-base",
+        "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region.r136-g5-transfer",
+        "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line.r138-pep-five-p82-basic",
+        "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line.r138-pep-five-p82-transfer",
+        "math.pep5a-plot-boundary.pep-five-upper-chapter-review-p72-basic",
+        "math.pep5a-plot-boundary.pep-five-upper-chapter-review-p72-transfer",
+        "math.pep5a-hectare-field.pep-five-upper-chapter-review-p75-basic",
+        "math.pep5a-hectare-field.pep-five-upper-chapter-review-p75-transfer",
+        "math.pep5a-matching-altitude.pep-five-upper-chapter-review-p77-basic",
+        "math.pep5a-matching-altitude.pep-five-upper-chapter-review-p77-transfer",
+        "math.pep5a-channel-section.pep-five-upper-chapter-review-p85-basic",
+        "math.pep5a-channel-section.pep-five-upper-chapter-review-p85-transfer",
+        "math.pep5a-missing-base.pep-five-upper-chapter-review-p86-basic",
+        "math.pep5a-missing-base.pep-five-upper-chapter-review-p86-transfer",
+        "math.pep5a-equal-area.pep-five-upper-chapter-review-p92-basic",
+        "math.pep5a-equal-area.pep-five-upper-chapter-review-p92-transfer",
+        "math.pep5a-wall-tiles.pep-five-upper-chapter-review-p94-basic",
+        "math.pep5a-wall-tiles.pep-five-upper-chapter-review-p94-transfer",
+        "math.bnu-five-upper-restore-height.bnu-five-upper-page-guide-p67-basic",
+        "math.bnu-five-upper-restore-height.bnu-five-upper-page-guide-p67-transfer",
+        "math.bnu-five-upper-half-strip.bnu-five-upper-page-guide-p68-basic",
+        "math.bnu-five-upper-half-strip.bnu-five-upper-page-guide-p68-transfer",
+        "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing.r181-circle-basic",
+        "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing.r181-circle-transfer",
+        "math.pep6b-shared-base.pep-six-lower-chapter-review-p89-basic",
+        "math.pep6b-shared-base.pep-six-lower-chapter-review-p89-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8074,7 +8521,12 @@
         "math.volume-units-cubic-cm-dm-litre-conversion",
         "math.cuboid-volume-interior-dimensions-capacity",
         "math.irregular-solid-volume-full-immersion-difference",
-        "math.select-a-calibrated-vessel-to-compare-liquid-volumes"
+        "math.select-a-calibrated-vessel-to-compare-liquid-volumes",
+        "math.volume-displacement-compare",
+        "math.cube-edge-and-unit",
+        "math.distinguish-carton-measures",
+        "math.bnu-five-lower-load-bins",
+        "math.bnu-five-lower-spill-water"
       ],
       "questions": [
         "math.volume-units-cubic-cm-dm-litre-conversion.q1",
@@ -8089,7 +8541,17 @@
         "math.cuboid-volume-interior-dimensions-capacity.q3",
         "math.irregular-solid-volume-full-immersion-difference.q3",
         "math.select-a-calibrated-vessel-to-compare-liquid-volumes.jijiao4u-p10-basic",
-        "math.select-a-calibrated-vessel-to-compare-liquid-volumes.jijiao4u-p10-transfer"
+        "math.select-a-calibrated-vessel-to-compare-liquid-volumes.jijiao4u-p10-transfer",
+        "math.volume-displacement-compare.pep-five-lower-chapter-review-p27-basic",
+        "math.volume-displacement-compare.pep-five-lower-chapter-review-p27-transfer",
+        "math.cube-edge-and-unit.pep-five-lower-chapter-review-p28-basic",
+        "math.cube-edge-and-unit.pep-five-lower-chapter-review-p28-transfer",
+        "math.distinguish-carton-measures.pep-five-lower-chapter-review-p42-basic",
+        "math.distinguish-carton-measures.pep-five-lower-chapter-review-p42-transfer",
+        "math.bnu-five-lower-load-bins.bnu-five-lower-page-guide-p43-basic",
+        "math.bnu-five-lower-load-bins.bnu-five-lower-page-guide-p43-transfer",
+        "math.bnu-five-lower-spill-water.bnu-five-lower-page-guide-p47-basic",
+        "math.bnu-five-lower-spill-water.bnu-five-lower-page-guide-p47-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8115,7 +8577,40 @@
         "math.fold-an-open-box-after-removing-four-equal-corner-squares",
         "math.count-painted-cubes-by-corners-edges-faces-and-interior",
         "math.bnu-four-upper-cylinder-print",
-        "math.bnu-four-upper-box-section"
+        "math.bnu-four-upper-box-section",
+        "math.face-edge-vertex",
+        "math.recover-hidden-face",
+        "math.base-area-height",
+        "math.distinguish-glue-tabs",
+        "math.bnu-five-lower-box-purpose",
+        "math.bnu-five-lower-paired-area",
+        "math.bnu-five-lower-table-skin",
+        "math.bnu-five-lower-cube-skin",
+        "math.bnu-five-lower-lid-flap",
+        "math.bnu-five-lower-water-mark",
+        "math.bnu-five-lower-hide-largest",
+        "math.bnu-five-lower-pack-plan",
+        "math.bnu-five-lower-sides-total",
+        "math.bnu-five-lower-net-cut",
+        "math.bnu-five-lower-net-pairs",
+        "math.bnu-five-lower-letter-fold",
+        "math.pep6b-rolling-edge",
+        "math.pep6b-open-hat",
+        "math.pep6b-cup-room",
+        "math.pep6b-wall-volume",
+        "math.pep6b-cone-height",
+        "math.pep6b-stacked-volume",
+        "math.pep6b-circumference-cone",
+        "math.pep6b-surface-family",
+        "math.pep6b-recast-volume",
+        "math.pep6b-cylinder-conserve",
+        "math.bnu-six-lower-turn-face",
+        "math.bnu-six-lower-slice-axis",
+        "math.bnu-six-lower-exposed-disc",
+        "math.bnu-six-lower-roller-swath",
+        "math.bnu-six-lower-disk-stack",
+        "math.bnu-six-lower-cone-share",
+        "math.bnu-six-lower-wrap-trial"
       ],
       "questions": [
         "math.rectangular-prism-net-opposite.q1",
@@ -8176,7 +8671,73 @@
         "math.bnu-four-upper-cylinder-print.bnu-four-upper-page-guide-p79-basic",
         "math.bnu-four-upper-cylinder-print.bnu-four-upper-page-guide-p79-transfer",
         "math.bnu-four-upper-box-section.bnu-four-upper-page-guide-p80-basic",
-        "math.bnu-four-upper-box-section.bnu-four-upper-page-guide-p80-transfer"
+        "math.bnu-four-upper-box-section.bnu-four-upper-page-guide-p80-transfer",
+        "math.face-edge-vertex.pep-five-lower-chapter-review-p18-basic",
+        "math.face-edge-vertex.pep-five-lower-chapter-review-p18-transfer",
+        "math.recover-hidden-face.pep-five-lower-chapter-review-p21-basic",
+        "math.recover-hidden-face.pep-five-lower-chapter-review-p21-transfer",
+        "math.base-area-height.pep-five-lower-chapter-review-p31-basic",
+        "math.base-area-height.pep-five-lower-chapter-review-p31-transfer",
+        "math.distinguish-glue-tabs.pep-five-lower-chapter-review-p123-basic",
+        "math.distinguish-glue-tabs.pep-five-lower-chapter-review-p123-transfer",
+        "math.bnu-five-lower-box-purpose.bnu-five-lower-foreword-p3-basic",
+        "math.bnu-five-lower-box-purpose.bnu-five-lower-foreword-p3-transfer",
+        "math.bnu-five-lower-paired-area.bnu-five-lower-page-guide-p16-basic",
+        "math.bnu-five-lower-paired-area.bnu-five-lower-page-guide-p16-transfer",
+        "math.bnu-five-lower-table-skin.bnu-five-lower-page-guide-p18-basic",
+        "math.bnu-five-lower-table-skin.bnu-five-lower-page-guide-p18-transfer",
+        "math.bnu-five-lower-cube-skin.bnu-five-lower-page-guide-p19-basic",
+        "math.bnu-five-lower-cube-skin.bnu-five-lower-page-guide-p19-transfer",
+        "math.bnu-five-lower-lid-flap.bnu-five-lower-page-guide-p49-basic",
+        "math.bnu-five-lower-lid-flap.bnu-five-lower-page-guide-p49-transfer",
+        "math.bnu-five-lower-water-mark.bnu-five-lower-page-guide-p62-basic",
+        "math.bnu-five-lower-water-mark.bnu-five-lower-page-guide-p62-transfer",
+        "math.bnu-five-lower-hide-largest.bnu-five-lower-page-guide-p80-basic",
+        "math.bnu-five-lower-hide-largest.bnu-five-lower-page-guide-p80-transfer",
+        "math.bnu-five-lower-pack-plan.bnu-five-lower-page-guide-p81-basic",
+        "math.bnu-five-lower-pack-plan.bnu-five-lower-page-guide-p81-transfer",
+        "math.bnu-five-lower-sides-total.bnu-five-lower-page-guide-p96-basic",
+        "math.bnu-five-lower-sides-total.bnu-five-lower-page-guide-p96-transfer",
+        "math.bnu-five-lower-net-cut.bnu-five-lower-page-guide-p101-basic",
+        "math.bnu-five-lower-net-cut.bnu-five-lower-page-guide-p101-transfer",
+        "math.bnu-five-lower-net-pairs.bnu-five-lower-page-guide-p103-basic",
+        "math.bnu-five-lower-net-pairs.bnu-five-lower-page-guide-p103-transfer",
+        "math.bnu-five-lower-letter-fold.bnu-five-lower-page-guide-p105-basic",
+        "math.bnu-five-lower-letter-fold.bnu-five-lower-page-guide-p105-transfer",
+        "math.pep6b-rolling-edge.pep-six-lower-chapter-review-p19-basic",
+        "math.pep6b-rolling-edge.pep-six-lower-chapter-review-p19-transfer",
+        "math.pep6b-open-hat.pep-six-lower-chapter-review-p21-basic",
+        "math.pep6b-open-hat.pep-six-lower-chapter-review-p21-transfer",
+        "math.pep6b-cup-room.pep-six-lower-chapter-review-p25-basic",
+        "math.pep6b-cup-room.pep-six-lower-chapter-review-p25-transfer",
+        "math.pep6b-wall-volume.pep-six-lower-chapter-review-p28-basic",
+        "math.pep6b-wall-volume.pep-six-lower-chapter-review-p28-transfer",
+        "math.pep6b-cone-height.pep-six-lower-chapter-review-p30-basic",
+        "math.pep6b-cone-height.pep-six-lower-chapter-review-p30-transfer",
+        "math.pep6b-stacked-volume.pep-six-lower-chapter-review-p34-basic",
+        "math.pep6b-stacked-volume.pep-six-lower-chapter-review-p34-transfer",
+        "math.pep6b-circumference-cone.pep-six-lower-chapter-review-p35-basic",
+        "math.pep6b-circumference-cone.pep-six-lower-chapter-review-p35-transfer",
+        "math.pep6b-surface-family.pep-six-lower-chapter-review-p36-basic",
+        "math.pep6b-surface-family.pep-six-lower-chapter-review-p36-transfer",
+        "math.pep6b-recast-volume.pep-six-lower-chapter-review-p37-basic",
+        "math.pep6b-recast-volume.pep-six-lower-chapter-review-p37-transfer",
+        "math.pep6b-cylinder-conserve.pep-six-lower-chapter-review-p90-basic",
+        "math.pep6b-cylinder-conserve.pep-six-lower-chapter-review-p90-transfer",
+        "math.bnu-six-lower-turn-face.bnu-six-lower-page-guide-p2-basic",
+        "math.bnu-six-lower-turn-face.bnu-six-lower-page-guide-p2-transfer",
+        "math.bnu-six-lower-slice-axis.bnu-six-lower-page-guide-p4-basic",
+        "math.bnu-six-lower-slice-axis.bnu-six-lower-page-guide-p4-transfer",
+        "math.bnu-six-lower-exposed-disc.bnu-six-lower-page-guide-p6-basic",
+        "math.bnu-six-lower-exposed-disc.bnu-six-lower-page-guide-p6-transfer",
+        "math.bnu-six-lower-roller-swath.bnu-six-lower-page-guide-p7-basic",
+        "math.bnu-six-lower-roller-swath.bnu-six-lower-page-guide-p7-transfer",
+        "math.bnu-six-lower-disk-stack.bnu-six-lower-page-guide-p8-basic",
+        "math.bnu-six-lower-disk-stack.bnu-six-lower-page-guide-p8-transfer",
+        "math.bnu-six-lower-cone-share.bnu-six-lower-page-guide-p11-basic",
+        "math.bnu-six-lower-cone-share.bnu-six-lower-page-guide-p11-transfer",
+        "math.bnu-six-lower-wrap-trial.bnu-six-lower-page-guide-p15-basic",
+        "math.bnu-six-lower-wrap-trial.bnu-six-lower-page-guide-p15-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8187,13 +8748,19 @@
       "section": "第三学段 · 图形与几何 · 内容要求 1. 图形的认识与测量（6） · 印刷第33页",
       "outcome": "把简单物体的前、侧和上方观察方向对应到各自的平面形状图，并用不同视图中的占位和高度互相核验。",
       "topics": [
-        "math.cube-stack-check-allowed-heights-from-multiple-views"
+        "math.cube-stack-check-allowed-heights-from-multiple-views",
+        "math.project-a-cube-and-a-long-rectangular-block-with-correct-width",
+        "math.bnu-six-upper-shadow-solids"
       ],
       "questions": [
         "math.cube-stack-check-allowed-heights-from-multiple-views.q1",
         "math.cube-stack-check-allowed-heights-from-multiple-views.q2",
         "math.cube-stack-check-allowed-heights-from-multiple-views.q4",
-        "math.cube-stack-check-allowed-heights-from-multiple-views.q3"
+        "math.cube-stack-check-allowed-heights-from-multiple-views.q3",
+        "math.project-a-cube-and-a-long-rectangular-block-with-correct-width.r136-g5-base",
+        "math.project-a-cube-and-a-long-rectangular-block-with-correct-width.r136-g5-transfer",
+        "math.bnu-six-upper-shadow-solids.bnu-six-upper-page-guide-p86-basic",
+        "math.bnu-six-upper-shadow-solids.bnu-six-upper-page-guide-p86-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8201,13 +8768,17 @@
     },
     {
       "section": "第三学段 · 图形与几何 · 内容要求 1. 图形的认识与测量（7） · 印刷第33页",
-      "outcome": "在辨认物体形状和测量大小时，能借助展开与折叠、分层、单位及视图等表征解释大小和位置的变化，发展量感、空间观念和几何直观。用整面相贴的记录判断小正方体间能否逐块连通。",
+      "outcome": "在辨认物体形状和测量大小时，能借助展开与折叠、分层、单位及视图等表征解释大小和位置的变化，发展量感、空间观念和几何直观。用整面相贴的记录判断小正方体间能否逐块连通。沿纸环表面连续描线或追踪剪开的边界，用返回位置和环数说明观察结果。",
       "topics": [
         "math.net-folding-overlap-versus-six-squares",
         "math.composite-solid-volume-separate-levels-and-voids",
         "math.same-cuboid-volume-compare-surface-by-dimensions",
         "math.count-the-two-exposed-or-hidden-contact-faces-when-cutting-or-joining-blocks",
-        "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces"
+        "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces",
+        "math.bnu-five-lower-wrap-cord",
+        "math.bnu-five-lower-house-fold",
+        "math.bnu-six-lower-ribbon-side",
+        "math.bnu-six-lower-ring-split"
       ],
       "questions": [
         "math.net-folding-overlap-versus-six-squares.q2",
@@ -8221,7 +8792,15 @@
         "math.count-the-two-exposed-or-hidden-contact-faces-when-cutting-or-joining-blocks.transfer",
         "math.composite-solid-volume-separate-levels-and-voids.q3",
         "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces.q2",
-        "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces.q4"
+        "math.test-whether-unit-cubes-form-one-connected-model-by-following-shared-faces.q4",
+        "math.bnu-five-lower-wrap-cord.bnu-five-lower-page-guide-p21-basic",
+        "math.bnu-five-lower-wrap-cord.bnu-five-lower-page-guide-p21-transfer",
+        "math.bnu-five-lower-house-fold.bnu-five-lower-page-guide-p78-basic",
+        "math.bnu-five-lower-house-fold.bnu-five-lower-page-guide-p78-transfer",
+        "math.bnu-six-lower-ribbon-side.bnu-six-lower-page-guide-p54-basic",
+        "math.bnu-six-lower-ribbon-side.bnu-six-lower-page-guide-p54-transfer",
+        "math.bnu-six-lower-ring-split.bnu-six-lower-page-guide-p55-basic",
+        "math.bnu-six-lower-ring-split.bnu-six-lower-page-guide-p55-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8233,7 +8812,12 @@
       "outcome": "选定参照点，以方向、偏角和距离确定目的地，逐段描述熟悉路线，并在转折或返程时重新确定参照点和行进方向。",
       "topics": [
         "math.bearing-from-reference-and-measured-distance",
-        "math.bearing-route-change-reference-and-return"
+        "math.bearing-route-change-reference-and-return",
+        "math.bnu-five-lower-angle-north",
+        "math.pep6a-angle-base",
+        "math.pep6a-move-origin",
+        "math.pep6a-locate-data",
+        "math.pep6a-flip-view"
       ],
       "questions": [
         "math.bearing-from-reference-and-measured-distance.q1",
@@ -8243,7 +8827,17 @@
         "math.bearing-route-change-reference-and-return.q4",
         "math.bearing-from-reference-and-measured-distance.q4",
         "math.bearing-route-change-reference-and-return.q2",
-        "math.bearing-route-change-reference-and-return.q3"
+        "math.bearing-route-change-reference-and-return.q3",
+        "math.bnu-five-lower-angle-north.bnu-five-lower-page-guide-p65-basic",
+        "math.bnu-five-lower-angle-north.bnu-five-lower-page-guide-p65-transfer",
+        "math.pep6a-angle-base.pep-six-upper-chapter-review-p6-basic",
+        "math.pep6a-angle-base.pep-six-upper-chapter-review-p6-transfer",
+        "math.pep6a-move-origin.pep-six-upper-chapter-review-p8-basic",
+        "math.pep6a-move-origin.pep-six-upper-chapter-review-p8-transfer",
+        "math.pep6a-locate-data.pep-six-upper-chapter-review-p10-basic",
+        "math.pep6a-locate-data.pep-six-upper-chapter-review-p10-transfer",
+        "math.pep6a-flip-view.pep-six-upper-chapter-review-p12-basic",
+        "math.pep6a-flip-view.pep-six-upper-chapter-review-p12-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8253,7 +8847,15 @@
       "section": "第三学段 · 图形与几何 · 内容要求 2. 图形的位置与运动（2） · 印刷第33页",
       "outcome": "按给定列、行约定，用自然数组成的有序数对表示方格纸上的点，在点与数对之间进行双向定位。",
       "topics": [
-        "math.ordered-pair-grid-column-row-natural-position"
+        "math.ordered-pair-grid-column-row-natural-position",
+        "math.bnu-five-upper-seats-pair",
+        "math.bnu-five-upper-grid-route",
+        "math.bnu-five-upper-translate-shape",
+        "math.bnu-five-upper-factors-direction",
+        "math.fix-one-coordinate-and-intersect-two-grid-position-conditions",
+        "math.pep6a-seat-swap",
+        "math.pep6a-five-line",
+        "math.bnu-six-upper-replay-board"
       ],
       "questions": [
         "math.ordered-pair-grid-column-row-natural-position.q1",
@@ -8261,7 +8863,23 @@
         "math.ordered-pair-grid-column-row-natural-position.q6",
         "math.ordered-pair-grid-column-row-natural-position.q3",
         "math.ordered-pair-grid-column-row-natural-position.q4",
-        "math.ordered-pair-grid-column-row-natural-position.q5"
+        "math.ordered-pair-grid-column-row-natural-position.q5",
+        "math.bnu-five-upper-seats-pair.bnu-five-upper-page-guide-p82-basic",
+        "math.bnu-five-upper-seats-pair.bnu-five-upper-page-guide-p82-transfer",
+        "math.bnu-five-upper-grid-route.bnu-five-upper-page-guide-p85-basic",
+        "math.bnu-five-upper-grid-route.bnu-five-upper-page-guide-p85-transfer",
+        "math.bnu-five-upper-translate-shape.bnu-five-upper-page-guide-p88-basic",
+        "math.bnu-five-upper-translate-shape.bnu-five-upper-page-guide-p88-transfer",
+        "math.bnu-five-upper-factors-direction.bnu-five-upper-page-guide-p89-basic",
+        "math.bnu-five-upper-factors-direction.bnu-five-upper-page-guide-p89-transfer",
+        "math.fix-one-coordinate-and-intersect-two-grid-position-conditions.pep-g6u-p2-basic",
+        "math.fix-one-coordinate-and-intersect-two-grid-position-conditions.pep-g6u-p2-transfer",
+        "math.pep6a-seat-swap.pep-six-upper-chapter-review-p3-basic",
+        "math.pep6a-seat-swap.pep-six-upper-chapter-review-p3-transfer",
+        "math.pep6a-five-line.pep-six-upper-chapter-review-p111-basic",
+        "math.pep6a-five-line.pep-six-upper-chapter-review-p111-transfer",
+        "math.bnu-six-upper-replay-board.bnu-six-upper-page-guide-p123-basic",
+        "math.bnu-six-upper-replay-board.bnu-six-upper-page-guide-p123-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8274,7 +8892,16 @@
         "math.map-drawing-select-scale-to-fit-paper",
         "math.grid-scale-shape-sides-and-area-factor",
         "math.map-graphic-scale-resize-with-drawing",
-        "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction"
+        "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction",
+        "math.translate-forty-five-degree-bearings-using-grid-diagonal-distance",
+        "math.pep6b-unified-map",
+        "math.pep6b-map-distance",
+        "math.pep6b-scale-edges",
+        "math.pep6b-scale-area",
+        "math.pep6a-check-scale",
+        "math.bnu-six-lower-reduce-pair",
+        "math.bnu-six-lower-scale-area",
+        "math.bnu-six-lower-route-sum"
       ],
       "questions": [
         "math.map-drawing-select-scale-to-fit-paper.q1",
@@ -8293,7 +8920,25 @@
         "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.q2",
         "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.q3",
         "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.six-upper-basic",
-        "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.q4"
+        "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction.q4",
+        "math.translate-forty-five-degree-bearings-using-grid-diagonal-distance.pep-g6u-p14-basic",
+        "math.translate-forty-five-degree-bearings-using-grid-diagonal-distance.pep-g6u-p14-transfer",
+        "math.pep6b-unified-map.pep-six-lower-chapter-review-p52-basic",
+        "math.pep6b-unified-map.pep-six-lower-chapter-review-p52-transfer",
+        "math.pep6b-map-distance.pep-six-lower-chapter-review-p55-basic",
+        "math.pep6b-map-distance.pep-six-lower-chapter-review-p55-transfer",
+        "math.pep6b-scale-edges.pep-six-lower-chapter-review-p57-basic",
+        "math.pep6b-scale-edges.pep-six-lower-chapter-review-p57-transfer",
+        "math.pep6b-scale-area.pep-six-lower-chapter-review-p61-basic",
+        "math.pep6b-scale-area.pep-six-lower-chapter-review-p61-transfer",
+        "math.pep6a-check-scale.pep-six-upper-chapter-review-p13-basic",
+        "math.pep6a-check-scale.pep-six-upper-chapter-review-p13-transfer",
+        "math.bnu-six-lower-reduce-pair.bnu-six-lower-page-guide-p24-basic",
+        "math.bnu-six-lower-reduce-pair.bnu-six-lower-page-guide-p24-transfer",
+        "math.bnu-six-lower-scale-area.bnu-six-lower-page-guide-p25-basic",
+        "math.bnu-six-lower-scale-area.bnu-six-lower-page-guide-p25-transfer",
+        "math.bnu-six-lower-route-sum.bnu-six-lower-page-guide-p27-basic",
+        "math.bnu-six-lower-route-sum.bnu-six-lower-page-guide-p27-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8309,7 +8954,12 @@
         "math.compose-repeat-pattern-by-local-transform-rules",
         "math.complete-a-half-pattern-and-check-its-translated-copy",
         "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling",
-        "math.complete-reflection-on-grid-paired-offsets"
+        "math.complete-reflection-on-grid-paired-offsets",
+        "math.turn-and-fraction-invariant",
+        "math.pep5a-axis-gap",
+        "math.pep5a-step-perimeter",
+        "math.pep5a-rotation-match",
+        "math.bnu-five-upper-tile-audit"
       ],
       "questions": [
         "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q2",
@@ -8326,7 +8976,17 @@
         "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling.transfer",
         "math.complete-reflection-on-grid-paired-offsets.q1",
         "math.complete-reflection-on-grid-paired-offsets.q2",
-        "math.complete-reflection-on-grid-paired-offsets.q4"
+        "math.complete-reflection-on-grid-paired-offsets.q4",
+        "math.turn-and-fraction-invariant.pep-five-lower-chapter-review-p117-basic",
+        "math.turn-and-fraction-invariant.pep-five-lower-chapter-review-p117-transfer",
+        "math.pep5a-axis-gap.pep-five-upper-chapter-review-p39-basic",
+        "math.pep5a-axis-gap.pep-five-upper-chapter-review-p39-transfer",
+        "math.pep5a-step-perimeter.pep-five-upper-chapter-review-p45-basic",
+        "math.pep5a-step-perimeter.pep-five-upper-chapter-review-p45-transfer",
+        "math.pep5a-rotation-match.pep-five-upper-chapter-review-p50-basic",
+        "math.pep5a-rotation-match.pep-five-upper-chapter-review-p50-transfer",
+        "math.bnu-five-upper-tile-audit.bnu-five-upper-page-guide-p34-basic",
+        "math.bnu-five-upper-tile-audit.bnu-five-upper-page-guide-p34-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8339,7 +8999,9 @@
       "topics": [
         "math.compose-repeat-pattern-by-local-transform-rules",
         "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn",
-        "math.tiling-check-local-angle-completion"
+        "math.tiling-check-local-angle-completion",
+        "math.bnu-five-upper-tiled-junction",
+        "math.pep6a-motif-centres"
       ],
       "questions": [
         "math.compose-repeat-pattern-by-local-transform-rules.q1",
@@ -8353,7 +9015,11 @@
         "math.tiling-check-local-angle-completion.q2",
         "math.tiling-check-local-angle-completion.q4",
         "math.tiling-check-local-angle-completion.q5",
-        "math.tiling-check-local-angle-completion.q6"
+        "math.tiling-check-local-angle-completion.q6",
+        "math.bnu-five-upper-tiled-junction.bnu-five-upper-page-guide-p32-basic",
+        "math.bnu-five-upper-tiled-junction.bnu-five-upper-page-guide-p32-transfer",
+        "math.pep6a-motif-centres.pep-six-upper-chapter-review-p70-basic",
+        "math.pep6a-motif-centres.pep-six-upper-chapter-review-p70-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8401,7 +9067,9 @@
         "math.data-choose-bar-line-pie-by-question",
         "math.draw-line-chart-by-time-and-point-value",
         "math.bnu-four-lower-plot-order",
-        "math.bnu-four-lower-compare-trend"
+        "math.bnu-four-lower-compare-trend",
+        "math.compare-lines-same-time",
+        "math.temperature-window-overlap"
       ],
       "questions": [
         "math.line-chart-change-rate.q1",
@@ -8419,7 +9087,11 @@
         "math.bnu-four-lower-plot-order.bnu-four-lower-page-guide-p88-basic",
         "math.bnu-four-lower-plot-order.bnu-four-lower-page-guide-p88-transfer",
         "math.bnu-four-lower-compare-trend.bnu-four-lower-page-guide-p89-basic",
-        "math.bnu-four-lower-compare-trend.bnu-four-lower-page-guide-p89-transfer"
+        "math.bnu-four-lower-compare-trend.bnu-four-lower-page-guide-p89-transfer",
+        "math.compare-lines-same-time.pep-five-lower-chapter-review-p107-basic",
+        "math.compare-lines-same-time.pep-five-lower-chapter-review-p107-transfer",
+        "math.temperature-window-overlap.pep-five-lower-chapter-review-p110-basic",
+        "math.temperature-window-overlap.pep-five-lower-chapter-review-p110-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8458,7 +9130,21 @@
         "math.pie-chart-rounded-labels-sum-and-precision",
         "math.distinguish-paid-discount-rate-from-the-share-saved",
         "math.infer-which-integer-counts-can-actually-be-reported-by-a-rounded-percentage",
-        "math.mark-a-percentage-with-no-eligible-observations-as-undefined-instead-of-zero"
+        "math.mark-a-percentage-with-no-eligible-observations-as-undefined-instead-of-zero",
+        "math.compare-options-using-unequal-group-sizes-and-an-overall-percentage-target",
+        "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role",
+        "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass",
+        "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress",
+        "math.pep6a-repeated-base",
+        "math.pep6a-growth-base",
+        "math.pep6a-completion-rate",
+        "math.pep6a-restore-base",
+        "math.pep6a-change-width",
+        "math.pep6a-rate-yield",
+        "math.bnu-six-upper-shift-base",
+        "math.bnu-six-upper-annual-rate",
+        "math.bnu-six-upper-term-total",
+        "math.bnu-six-upper-receipt-choice"
       ],
       "questions": [
         "math.pie-chart-share-total.q1",
@@ -8499,7 +9185,35 @@
         "math.percent-original-price.q4",
         "math.infer-which-integer-counts-can-actually-be-reported-by-a-rounded-percentage.six-upper-basic",
         "math.mark-a-percentage-with-no-eligible-observations-as-undefined-instead-of-zero.six-upper-basic",
-        "math.pie-chart-rounded-labels-sum-and-precision.q2"
+        "math.pie-chart-rounded-labels-sum-and-precision.q2",
+        "math.compare-options-using-unequal-group-sizes-and-an-overall-percentage-target.pep-g6u-p110-basic",
+        "math.compare-options-using-unequal-group-sizes-and-an-overall-percentage-target.pep-g6u-p110-transfer",
+        "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role.r173-basic",
+        "math.check-whether-a-reported-percentage-can-exceed-one-hundred-by-its-denominator-role.r173-transfer",
+        "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass.r173-basic",
+        "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass.r173-transfer",
+        "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress.r173-basic",
+        "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress.r173-transfer",
+        "math.pep6a-repeated-base.pep-six-upper-chapter-review-p88-basic",
+        "math.pep6a-repeated-base.pep-six-upper-chapter-review-p88-transfer",
+        "math.pep6a-growth-base.pep-six-upper-chapter-review-p89-basic",
+        "math.pep6a-growth-base.pep-six-upper-chapter-review-p89-transfer",
+        "math.pep6a-completion-rate.pep-six-upper-chapter-review-p90-basic",
+        "math.pep6a-completion-rate.pep-six-upper-chapter-review-p90-transfer",
+        "math.pep6a-restore-base.pep-six-upper-chapter-review-p91-basic",
+        "math.pep6a-restore-base.pep-six-upper-chapter-review-p91-transfer",
+        "math.pep6a-change-width.pep-six-upper-chapter-review-p92-basic",
+        "math.pep6a-change-width.pep-six-upper-chapter-review-p92-transfer",
+        "math.pep6a-rate-yield.pep-six-upper-chapter-review-p99-basic",
+        "math.pep6a-rate-yield.pep-six-upper-chapter-review-p99-transfer",
+        "math.bnu-six-upper-shift-base.bnu-six-upper-page-guide-p52-basic",
+        "math.bnu-six-upper-shift-base.bnu-six-upper-page-guide-p52-transfer",
+        "math.bnu-six-upper-annual-rate.bnu-six-upper-page-guide-p81-basic",
+        "math.bnu-six-upper-annual-rate.bnu-six-upper-page-guide-p81-transfer",
+        "math.bnu-six-upper-term-total.bnu-six-upper-page-guide-p85-basic",
+        "math.bnu-six-upper-term-total.bnu-six-upper-page-guide-p85-transfer",
+        "math.bnu-six-upper-receipt-choice.bnu-six-upper-page-guide-p110-basic",
+        "math.bnu-six-upper-receipt-choice.bnu-six-upper-page-guide-p110-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8512,7 +9226,8 @@
       "topics": [
         "math.data-choose-bar-line-pie-by-question",
         "math.weighted-proportions-pool-parts-and-denominators",
-        "math.line-chart-short-prediction-validate-with-new-observation"
+        "math.line-chart-short-prediction-validate-with-new-observation",
+        "math.bnu-six-upper-nested-age"
       ],
       "questions": [
         "math.data-choose-bar-line-pie-by-question.q3",
@@ -8522,7 +9237,9 @@
         "math.line-chart-short-prediction-validate-with-new-observation.q1",
         "math.line-chart-short-prediction-validate-with-new-observation.q4",
         "math.line-chart-short-prediction-validate-with-new-observation.q2",
-        "math.line-chart-short-prediction-validate-with-new-observation.q3"
+        "math.line-chart-short-prediction-validate-with-new-observation.q3",
+        "math.bnu-six-upper-nested-age.bnu-six-upper-page-guide-p92-basic",
+        "math.bnu-six-upper-nested-age.bnu-six-upper-page-guide-p92-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8560,7 +9277,11 @@
         "math.random-likelihood-equal-items-count-not-promised",
         "math.spinner-color-likelihood-by-total-angle",
         "math.simple-paired-random-outcomes-organized-count",
-        "math.compare-a-target-chance-across-different-sized-equal-item-collections-by-using-a-common-total"
+        "math.compare-a-target-chance-across-different-sized-equal-item-collections-by-using-a-common-total",
+        "math.check-whether-a-previous-random-draw-changes-the-next-conditions",
+        "math.bnu-five-upper-die-fairness",
+        "math.bnu-five-upper-cap-evidence",
+        "math.bnu-five-upper-draw-inference"
       ],
       "questions": [
         "math.random-likelihood-equal-items-count-not-promised.q1",
@@ -8577,7 +9298,15 @@
         "math.spinner-color-likelihood-by-total-angle.q3",
         "math.compare-a-target-chance-across-different-sized-equal-item-collections-by-using-a-common-total.q2",
         "math.compare-a-target-chance-across-different-sized-equal-item-collections-by-using-a-common-total.q3",
-        "math.compare-a-target-chance-across-different-sized-equal-item-collections-by-using-a-common-total.q4"
+        "math.compare-a-target-chance-across-different-sized-equal-item-collections-by-using-a-common-total.q4",
+        "math.check-whether-a-previous-random-draw-changes-the-next-conditions.r140-pep-five-p106-basic",
+        "math.check-whether-a-previous-random-draw-changes-the-next-conditions.r140-pep-five-p106-transfer",
+        "math.bnu-five-upper-die-fairness.bnu-five-upper-page-guide-p104-basic",
+        "math.bnu-five-upper-die-fairness.bnu-five-upper-page-guide-p104-transfer",
+        "math.bnu-five-upper-cap-evidence.bnu-five-upper-page-guide-p105-basic",
+        "math.bnu-five-upper-cap-evidence.bnu-five-upper-page-guide-p105-transfer",
+        "math.bnu-five-upper-draw-inference.bnu-five-upper-page-guide-p108-basic",
+        "math.bnu-five-upper-draw-inference.bnu-five-upper-page-guide-p108-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8589,7 +9318,11 @@
       "outcome": "在海拔、位置等熟悉的记录中解释零点与正方向，说明负数怎样表示与正数相反的量。",
       "topics": [
         "math.negative-quantity-baseline-and-sign-convention",
-        "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route"
+        "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route",
+        "math.pep6b-freezing-reference",
+        "math.pep6b-negative-compare",
+        "math.pep6b-cold-range",
+        "math.pep6b-weather-span"
       ],
       "questions": [
         "math.negative-quantity-baseline-and-sign-convention.q1",
@@ -8602,7 +9335,15 @@
         "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route.q1",
         "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route.q3",
         "math.negative-quantity-baseline-and-sign-convention.q6",
-        "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route.six-upper-basic"
+        "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route.six-upper-basic",
+        "math.pep6b-freezing-reference.pep-six-lower-chapter-review-p2-basic",
+        "math.pep6b-freezing-reference.pep-six-lower-chapter-review-p2-transfer",
+        "math.pep6b-negative-compare.pep-six-lower-chapter-review-p4-basic",
+        "math.pep6b-negative-compare.pep-six-lower-chapter-review-p4-transfer",
+        "math.pep6b-cold-range.pep-six-lower-chapter-review-p6-basic",
+        "math.pep6b-cold-range.pep-six-lower-chapter-review-p6-transfer",
+        "math.pep6b-weather-span.pep-six-lower-chapter-review-p73-basic",
+        "math.pep6b-weather-span.pep-six-lower-chapter-review-p73-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8635,7 +9376,10 @@
       "outcome": "从体育赛事、比赛规则或运动员的技术记录中搜集资料，提出可研究的数学问题，为计分、排序或表现比较设计并解释解决方案。",
       "topics": [
         "math.sports-team-points-and-tie-break-by-priority",
-        "math.sports-success-rate-compare-different-attempts"
+        "math.sports-success-rate-compare-different-attempts",
+        "math.pep6a-lane-start",
+        "math.pep6a-track-survey",
+        "math.pep6a-fixtures"
       ],
       "questions": [
         "math.sports-team-points-and-tie-break-by-priority.q1",
@@ -8645,7 +9389,13 @@
         "math.sports-success-rate-compare-different-attempts.q3",
         "math.sports-success-rate-compare-different-attempts.q4",
         "math.sports-success-rate-compare-different-attempts.q2",
-        "math.sports-team-points-and-tie-break-by-priority.q2"
+        "math.sports-team-points-and-tie-break-by-priority.q2",
+        "math.pep6a-lane-start.pep-six-upper-chapter-review-p75-basic",
+        "math.pep6a-lane-start.pep-six-upper-chapter-review-p75-transfer",
+        "math.pep6a-track-survey.pep-six-upper-chapter-review-p76-basic",
+        "math.pep6a-track-survey.pep-six-upper-chapter-review-p76-transfer",
+        "math.pep6a-fixtures.pep-six-upper-chapter-review-p78-basic",
+        "math.pep6a-fixtures.pep-six-upper-chapter-review-p78-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8656,7 +9406,10 @@
       "outcome": "调查每日营养需要与常见食物的成分，按实际份量分析学校或家庭一周午餐，提出改进意见，并独立或合作设计一周午餐食谱。",
       "topics": [
         "math.meal-mass-and-nutrient-percentage-denominator",
-        "math.meal-plan-check-multiple-given-constraints"
+        "math.meal-plan-check-multiple-given-constraints",
+        "math.bnu-six-upper-meal-total",
+        "math.bnu-six-upper-plate-record",
+        "math.bnu-six-upper-plate-check"
       ],
       "questions": [
         "math.meal-mass-and-nutrient-percentage-denominator.q1",
@@ -8666,7 +9419,13 @@
         "math.meal-plan-check-multiple-given-constraints.q1",
         "math.meal-plan-check-multiple-given-constraints.q3",
         "math.meal-plan-check-multiple-given-constraints.q4",
-        "math.meal-plan-check-multiple-given-constraints.q2"
+        "math.meal-plan-check-multiple-given-constraints.q2",
+        "math.bnu-six-upper-meal-total.bnu-six-upper-page-guide-p79-basic",
+        "math.bnu-six-upper-meal-total.bnu-six-upper-page-guide-p79-transfer",
+        "math.bnu-six-upper-plate-record.bnu-six-upper-page-guide-p103-basic",
+        "math.bnu-six-upper-plate-record.bnu-six-upper-page-guide-p103-transfer",
+        "math.bnu-six-upper-plate-check.bnu-six-upper-page-guide-p104-basic",
+        "math.bnu-six-upper-plate-check.bnu-six-upper-page-guide-p104-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8678,7 +9437,9 @@
       "topics": [
         "math.per-person-water-availability-normalize-place-time",
         "math.experimental-rate-measure-water-saving-matched-exposure",
-        "math.track-a-water-inventory-with-sequential-uses-and-a-capacity-limit"
+        "math.track-a-water-inventory-with-sequential-uses-and-a-capacity-limit",
+        "math.pep6b-water-price",
+        "math.pep6b-travel-survey"
       ],
       "questions": [
         "math.per-person-water-availability-normalize-place-time.q1",
@@ -8695,7 +9456,11 @@
         "math.per-person-water-availability-normalize-place-time.q3",
         "math.track-a-water-inventory-with-sequential-uses-and-a-capacity-limit.six-upper-basic",
         "math.experimental-rate-measure-water-saving-matched-exposure.q6",
-        "math.track-a-water-inventory-with-sequential-uses-and-a-capacity-limit.q2"
+        "math.track-a-water-inventory-with-sequential-uses-and-a-capacity-limit.q2",
+        "math.pep6b-water-price.pep-six-lower-chapter-review-p59-basic",
+        "math.pep6b-water-price.pep-six-lower-chapter-review-p59-transfer",
+        "math.pep6b-travel-survey.pep-six-lower-chapter-review-p104-basic",
+        "math.pep6b-travel-survey.pep-six-lower-chapter-review-p104-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -8783,14 +9548,15 @@
     },
     {
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（1）有理数④ · 印刷第54页",
-      "outcome": "正确确定带符号数的加减乘除与乘方顺序，完成以三步以内为主的混合计算，并用运算律简算。",
+      "outcome": "正确确定带符号数的加减乘除与乘方顺序，完成以三步以内为主的混合计算，并用运算律简算。核对带负号的两个数相乘是否得到 1，并排除没有倒数的 0。",
       "topics": [
         "math.derive-the-negative-product-sign-by-distributing-over-a-zero-sum",
         "math.signed-addition-net",
         "math.signed-mixed-orders-powers-and-left-association",
         "math.signed-product-magnitude-and-negative-factor-parity",
         "math.signed-quotient-inverse-and-zero-divisor-limit",
-        "math.signed-subtraction-add-opposite-of-subtrahend"
+        "math.signed-subtraction-add-opposite-of-subtrahend",
+        "math.sh54-6a-distinct-reciprocals"
       ],
       "questions": [
         "math.signed-subtraction-add-opposite-of-subtrahend.q1",
@@ -8817,7 +9583,9 @@
         "math.signed-quotient-inverse-and-zero-divisor-limit.q2",
         "math.signed-quotient-inverse-and-zero-divisor-limit.q4",
         "math.signed-subtraction-add-opposite-of-subtrahend.q2",
-        "math.signed-subtraction-add-opposite-of-subtrahend.q4"
+        "math.signed-subtraction-add-opposite-of-subtrahend.q4",
+        "math.sh54-6a-distinct-reciprocals.r388-ma-p37-basic",
+        "math.sh54-6a-distinct-reciprocals.r388-ma-p37-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11100,7 +11868,8 @@
         "math.fit-an-inverse-model-by-averaging-measured-products-and-checking-residuals",
         "math.compose-two-reciprocal-functions-and-retain-the-excluded-zero",
         "math.derive-a-fixed-product-for-intercepts-of-a-moving-tangent-between-parallel-tangents",
-        "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area"
+        "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area",
+        "math.bnu-six-lower-inverse-test"
       ],
       "questions": [
         "math.inverse-proportion-invariant-product.q1",
@@ -11121,7 +11890,9 @@
         "math.compose-two-reciprocal-functions-and-retain-the-excluded-zero.transfer",
         "math.derive-a-fixed-product-for-intercepts-of-a-moving-tangent-between-parallel-tangents.q2",
         "math.derive-a-fixed-product-for-intercepts-of-a-moving-tangent-between-parallel-tangents.q4",
-        "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area.q4"
+        "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area.q4",
+        "math.bnu-six-lower-inverse-test.bnu-six-lower-page-guide-p46-basic",
+        "math.bnu-six-lower-inverse-test.bnu-six-lower-page-guide-p46-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17218,13 +17989,19 @@
       "outcome": "在给定材料中根据末位或各位和判断倍数。",
       "topics": [
         "math.last-digit-multiple-divisibility-two-five-ten",
-        "math.digit-sum-divisibility-three"
+        "math.digit-sum-divisibility-three",
+        "math.bnu-five-upper-digit-filter",
+        "math.bnu-five-upper-digit-sum"
       ],
       "questions": [
         "math.last-digit-multiple-divisibility-two-five-ten.q1",
         "math.last-digit-multiple-divisibility-two-five-ten.q2",
         "math.digit-sum-divisibility-three.q1",
-        "math.digit-sum-divisibility-three.q2"
+        "math.digit-sum-divisibility-three.q2",
+        "math.bnu-five-upper-digit-filter.bnu-five-upper-page-guide-p91-basic",
+        "math.bnu-five-upper-digit-filter.bnu-five-upper-page-guide-p91-transfer",
+        "math.bnu-five-upper-digit-sum.bnu-five-upper-page-guide-p93-basic",
+        "math.bnu-five-upper-digit-sum.bnu-five-upper-page-guide-p93-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17236,7 +18013,18 @@
       "topics": [
         "math.common-multiple",
         "math.greatest-common-factor-max-equal-pack",
-        "math.prime-composite-exhaust-factor-pairs"
+        "math.prime-composite-exhaust-factor-pairs",
+        "math.bill-divisibility-check",
+        "math.multiple-fill-digit",
+        "math.divisor-set-overlap",
+        "math.largest-square-tiling",
+        "math.common-multiples-bounded",
+        "math.divisible-larger-lcm",
+        "math.smallest-square-tiles",
+        "math.choose-gcd-lcm",
+        "math.bnu-five-upper-factor-pairs",
+        "math.bnu-five-upper-sieve-rules",
+        "math.bnu-five-upper-common-compare"
       ],
       "questions": [
         "math.common-multiple.q1",
@@ -17244,7 +18032,29 @@
         "math.greatest-common-factor-max-equal-pack.q1",
         "math.greatest-common-factor-max-equal-pack.q2",
         "math.prime-composite-exhaust-factor-pairs.q1",
-        "math.prime-composite-exhaust-factor-pairs.q3"
+        "math.prime-composite-exhaust-factor-pairs.q3",
+        "math.bill-divisibility-check.pep-five-lower-chapter-review-p12-basic",
+        "math.bill-divisibility-check.pep-five-lower-chapter-review-p12-transfer",
+        "math.multiple-fill-digit.pep-five-lower-chapter-review-p13-basic",
+        "math.multiple-fill-digit.pep-five-lower-chapter-review-p13-transfer",
+        "math.divisor-set-overlap.pep-five-lower-chapter-review-p60-basic",
+        "math.divisor-set-overlap.pep-five-lower-chapter-review-p60-transfer",
+        "math.largest-square-tiling.pep-five-lower-chapter-review-p62-basic",
+        "math.largest-square-tiling.pep-five-lower-chapter-review-p62-transfer",
+        "math.common-multiples-bounded.pep-five-lower-chapter-review-p68-basic",
+        "math.common-multiples-bounded.pep-five-lower-chapter-review-p68-transfer",
+        "math.divisible-larger-lcm.pep-five-lower-chapter-review-p69-basic",
+        "math.divisible-larger-lcm.pep-five-lower-chapter-review-p69-transfer",
+        "math.smallest-square-tiles.pep-five-lower-chapter-review-p70-basic",
+        "math.smallest-square-tiles.pep-five-lower-chapter-review-p70-transfer",
+        "math.choose-gcd-lcm.pep-five-lower-chapter-review-p71-basic",
+        "math.choose-gcd-lcm.pep-five-lower-chapter-review-p71-transfer",
+        "math.bnu-five-upper-factor-pairs.bnu-five-upper-page-guide-p90-basic",
+        "math.bnu-five-upper-factor-pairs.bnu-five-upper-page-guide-p90-transfer",
+        "math.bnu-five-upper-sieve-rules.bnu-five-upper-page-guide-p99-basic",
+        "math.bnu-five-upper-sieve-rules.bnu-five-upper-page-guide-p99-transfer",
+        "math.bnu-five-upper-common-compare.bnu-five-upper-page-guide-p100-basic",
+        "math.bnu-five-upper-common-compare.bnu-five-upper-page-guide-p100-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17255,13 +18065,19 @@
       "outcome": "在给定材料中在数轴上比较分数并把分数化成小数。",
       "topics": [
         "math.fraction-number-line-distance",
-        "math.fraction-to-decimal-divide-and-powers-of-ten"
+        "math.fraction-to-decimal-divide-and-powers-of-ten",
+        "math.compare-distance-to-integer",
+        "math.bnu-five-lower-decimal-hundred"
       ],
       "questions": [
         "math.fraction-number-line-distance.q1",
         "math.fraction-number-line-distance.q2",
         "math.fraction-to-decimal-divide-and-powers-of-ten.q3",
-        "math.fraction-to-decimal-divide-and-powers-of-ten.q4"
+        "math.fraction-to-decimal-divide-and-powers-of-ten.q4",
+        "math.compare-distance-to-integer.pep-five-lower-chapter-review-p119-basic",
+        "math.compare-distance-to-integer.pep-five-lower-chapter-review-p119-transfer",
+        "math.bnu-five-lower-decimal-hundred.bnu-five-lower-page-guide-p7-basic",
+        "math.bnu-five-lower-decimal-hundred.bnu-five-lower-page-guide-p7-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17294,7 +18110,9 @@
       "topics": [
         "math.fraction-common-denominator",
         "math.decimal-multiply-scale",
-        "math.fraction-sum-mixed-decimal-choose-exact-notation"
+        "math.fraction-sum-mixed-decimal-choose-exact-notation",
+        "math.subtract-fraction-bracket",
+        "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions"
       ],
       "questions": [
         "math.fraction-common-denominator.q1",
@@ -17302,7 +18120,11 @@
         "math.decimal-multiply-scale.q1",
         "math.decimal-multiply-scale.q4",
         "math.fraction-sum-mixed-decimal-choose-exact-notation.q1",
-        "math.fraction-sum-mixed-decimal-choose-exact-notation.q3"
+        "math.fraction-sum-mixed-decimal-choose-exact-notation.q3",
+        "math.subtract-fraction-bracket.pep-five-lower-chapter-review-p100-basic",
+        "math.subtract-fraction-bracket.pep-five-lower-chapter-review-p100-transfer",
+        "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions.pep-g6u-p38-basic",
+        "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions.pep-g6u-p38-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17315,7 +18137,8 @@
         "math.round-a-decimal-cost-after-aggregation-when-the-charge-rule-counts-the-basket-as-one",
         "math.round-decimal-quotient-for-purpose",
         "math.apply-a-given-tax-rate-to-the-specified-assessment-base",
-        "math.count-complete-spending-thresholds-before-comparing-a-percentage-discount"
+        "math.count-complete-spending-thresholds-before-comparing-a-percentage-discount",
+        "math.pep5a-rounded-quotient"
       ],
       "questions": [
         "math.round-a-decimal-cost-after-aggregation-when-the-charge-rule-counts-the-basket-as-one.q1",
@@ -17325,7 +18148,9 @@
         "math.apply-a-given-tax-rate-to-the-specified-assessment-base.basic",
         "math.apply-a-given-tax-rate-to-the-specified-assessment-base.transfer",
         "math.count-complete-spending-thresholds-before-comparing-a-percentage-discount.basic",
-        "math.count-complete-spending-thresholds-before-comparing-a-percentage-discount.transfer"
+        "math.count-complete-spending-thresholds-before-comparing-a-percentage-discount.transfer",
+        "math.pep5a-rounded-quotient.pep-five-upper-chapter-review-p28-basic",
+        "math.pep5a-rounded-quotient.pep-five-upper-chapter-review-p28-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17377,7 +18202,14 @@
         "math.number-pattern-consecutive-and-parity-symbols",
         "math.count-unordered-point-pairs-by-adding-the-new-segments",
         "math.bnu-four-lower-letter-rate",
-        "math.bnu-four-lower-border-repeat"
+        "math.bnu-four-lower-border-repeat",
+        "math.solve-a-linked-table-seating-model-and-check-whole-table-counts",
+        "math.classify-by-independent-tests",
+        "math.pep5a-table-letter",
+        "math.pep5a-change-story",
+        "math.pep5a-letter-roles",
+        "math.bnu-five-upper-echo-trip",
+        "math.bnu-six-upper-exposed-blocks"
       ],
       "questions": [
         "math.literal-formula-express-varying-quantity.q1",
@@ -17389,7 +18221,21 @@
         "math.bnu-four-lower-letter-rate.bnu-four-lower-page-guide-p62-basic",
         "math.bnu-four-lower-letter-rate.bnu-four-lower-page-guide-p62-transfer",
         "math.bnu-four-lower-border-repeat.bnu-four-lower-page-guide-p63-basic",
-        "math.bnu-four-lower-border-repeat.bnu-four-lower-page-guide-p63-transfer"
+        "math.bnu-four-lower-border-repeat.bnu-four-lower-page-guide-p63-transfer",
+        "math.solve-a-linked-table-seating-model-and-check-whole-table-counts.r134-g5-page-basic",
+        "math.solve-a-linked-table-seating-model-and-check-whole-table-counts.r134-g5-page-transfer",
+        "math.classify-by-independent-tests.pep-five-lower-chapter-review-p118-basic",
+        "math.classify-by-independent-tests.pep-five-lower-chapter-review-p118-transfer",
+        "math.pep5a-table-letter.pep-five-upper-chapter-review-p57-basic",
+        "math.pep5a-table-letter.pep-five-upper-chapter-review-p57-transfer",
+        "math.pep5a-change-story.pep-five-upper-chapter-review-p60-basic",
+        "math.pep5a-change-story.pep-five-upper-chapter-review-p60-transfer",
+        "math.pep5a-letter-roles.pep-five-upper-chapter-review-p69-basic",
+        "math.pep5a-letter-roles.pep-five-upper-chapter-review-p69-transfer",
+        "math.bnu-five-upper-echo-trip.bnu-five-upper-page-guide-p53-basic",
+        "math.bnu-five-upper-echo-trip.bnu-five-upper-page-guide-p53-transfer",
+        "math.bnu-six-upper-exposed-blocks.bnu-six-upper-page-guide-p37-basic",
+        "math.bnu-six-upper-exposed-blocks.bnu-six-upper-page-guide-p37-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17403,7 +18249,8 @@
         "math.ratio-order-normalize-units-simplify",
         "math.proportion-equal-ratios-find-missing-term",
         "math.distinguish-shifter-combinations-from-distinct-tooth-ratios",
-        "math.maximize-travel-over-allowed-chainring-sprocket-pairs"
+        "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+        "math.pep6b-product-check"
       ],
       "questions": [
         "math.ratio-order-normalize-units-simplify.q1",
@@ -17413,7 +18260,9 @@
         "math.distinguish-shifter-combinations-from-distinct-tooth-ratios.basic",
         "math.distinguish-shifter-combinations-from-distinct-tooth-ratios.transfer",
         "math.maximize-travel-over-allowed-chainring-sprocket-pairs.pep6l-gear-range-basic",
-        "math.maximize-travel-over-allowed-chainring-sprocket-pairs.pep6l-gear-range-transfer"
+        "math.maximize-travel-over-allowed-chainring-sprocket-pairs.pep6l-gear-range-transfer",
+        "math.pep6b-product-check.pep-six-lower-chapter-review-p39-basic",
+        "math.pep6b-product-check.pep-six-lower-chapter-review-p39-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17425,13 +18274,25 @@
       "outcome": "在给定材料中用固定比值识别正比例并解释图象。",
       "topics": [
         "math.direct-proportion-invariant-quotient",
-        "math.direct-proportion-graph-origin-constant-slope"
+        "math.direct-proportion-graph-origin-constant-slope",
+        "math.bnu-six-lower-ratio-unit",
+        "math.bnu-six-lower-share-pack",
+        "math.bnu-six-lower-direct-test",
+        "math.bnu-six-lower-line-origin"
       ],
       "questions": [
         "math.direct-proportion-invariant-quotient.q1",
         "math.direct-proportion-invariant-quotient.q2",
         "math.direct-proportion-graph-origin-constant-slope.q3",
-        "math.direct-proportion-graph-origin-constant-slope.q4"
+        "math.direct-proportion-graph-origin-constant-slope.q4",
+        "math.bnu-six-lower-ratio-unit.bnu-six-lower-page-guide-p18-basic",
+        "math.bnu-six-lower-ratio-unit.bnu-six-lower-page-guide-p18-transfer",
+        "math.bnu-six-lower-share-pack.bnu-six-lower-page-guide-p19-basic",
+        "math.bnu-six-lower-share-pack.bnu-six-lower-page-guide-p19-transfer",
+        "math.bnu-six-lower-direct-test.bnu-six-lower-page-guide-p41-basic",
+        "math.bnu-six-lower-direct-test.bnu-six-lower-page-guide-p41-transfer",
+        "math.bnu-six-lower-line-origin.bnu-six-lower-page-guide-p44-basic",
+        "math.bnu-six-lower-line-origin.bnu-six-lower-page-guide-p44-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17442,13 +18303,19 @@
       "outcome": "在给定材料中结合实际条件决定答案的单位和取整方向。",
       "topics": [
         "math.reverse-quantity-formula-by-meaning",
-        "math.round-decimal-quotient-for-purpose"
+        "math.round-decimal-quotient-for-purpose",
+        "math.infer-a-parcel-weight-interval-from-a-round-up-charge",
+        "math.pep5a-taxi-round"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
         "math.reverse-quantity-formula-by-meaning.q3",
         "math.round-decimal-quotient-for-purpose.q2",
-        "math.round-decimal-quotient-for-purpose.q4"
+        "math.round-decimal-quotient-for-purpose.q4",
+        "math.infer-a-parcel-weight-interval-from-a-round-up-charge.r138-pep-five-p34-basic",
+        "math.infer-a-parcel-weight-interval-from-a-round-up-charge.r138-pep-five-p34-transfer",
+        "math.pep5a-taxi-round.pep-five-upper-chapter-review-p20-basic",
+        "math.pep5a-taxi-round.pep-five-upper-chapter-review-p20-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17477,7 +18344,15 @@
       "topics": [
         "math.parallelogram-area-cut-move-base-height",
         "math.triangle-area-origin",
-        "math.trapezoid-area-two-congruent-copies"
+        "math.trapezoid-area-two-congruent-copies",
+        "math.pep5a-triangle-pair",
+        "math.pep5a-corner-cut",
+        "math.bnu-five-upper-cut-slide",
+        "math.bnu-five-upper-pieces-area",
+        "math.bnu-five-upper-slide-rectangle",
+        "math.bnu-five-upper-trapezoids-pair",
+        "math.bnu-five-upper-floor-notch",
+        "math.bnu-six-upper-circle-strips"
       ],
       "questions": [
         "math.parallelogram-area-cut-move-base-height.q1",
@@ -17485,7 +18360,23 @@
         "math.triangle-area-origin.q1",
         "math.triangle-area-origin.q4",
         "math.trapezoid-area-two-congruent-copies.q3",
-        "math.trapezoid-area-two-congruent-copies.q2"
+        "math.trapezoid-area-two-congruent-copies.q2",
+        "math.pep5a-triangle-pair.pep-five-upper-chapter-review-p79-basic",
+        "math.pep5a-triangle-pair.pep-five-upper-chapter-review-p79-transfer",
+        "math.pep5a-corner-cut.pep-five-upper-chapter-review-p114-basic",
+        "math.pep5a-corner-cut.pep-five-upper-chapter-review-p114-transfer",
+        "math.bnu-five-upper-cut-slide.bnu-five-upper-page-guide-p33-basic",
+        "math.bnu-five-upper-cut-slide.bnu-five-upper-page-guide-p33-transfer",
+        "math.bnu-five-upper-pieces-area.bnu-five-upper-page-guide-p61-basic",
+        "math.bnu-five-upper-pieces-area.bnu-five-upper-page-guide-p61-transfer",
+        "math.bnu-five-upper-slide-rectangle.bnu-five-upper-page-guide-p64-basic",
+        "math.bnu-five-upper-slide-rectangle.bnu-five-upper-page-guide-p64-transfer",
+        "math.bnu-five-upper-trapezoids-pair.bnu-five-upper-page-guide-p69-basic",
+        "math.bnu-five-upper-trapezoids-pair.bnu-five-upper-page-guide-p69-transfer",
+        "math.bnu-five-upper-floor-notch.bnu-five-upper-page-guide-p71-basic",
+        "math.bnu-five-upper-floor-notch.bnu-five-upper-page-guide-p71-transfer",
+        "math.bnu-six-upper-circle-strips.bnu-six-upper-page-guide-p27-basic",
+        "math.bnu-six-upper-circle-strips.bnu-six-upper-page-guide-p27-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17537,13 +18428,25 @@
       "outcome": "在给定材料中选择合适的体积单位并换算容量。",
       "topics": [
         "math.volume-units-cubic-cm-dm-litre-conversion",
-        "math.relate-a-litre-to-millilitres-by-counting-equal-pours"
+        "math.relate-a-litre-to-millilitres-by-counting-equal-pours",
+        "math.soil-volume-common-unit",
+        "math.volume-shift-decimal",
+        "math.dimension-conversion-audit",
+        "math.bnu-five-lower-cubic-chain"
       ],
       "questions": [
         "math.volume-units-cubic-cm-dm-litre-conversion.q1",
         "math.volume-units-cubic-cm-dm-litre-conversion.q2",
         "math.relate-a-litre-to-millilitres-by-counting-equal-pours.jijiao4u-p11-basic",
-        "math.relate-a-litre-to-millilitres-by-counting-equal-pours.jijiao4u-p11-transfer"
+        "math.relate-a-litre-to-millilitres-by-counting-equal-pours.jijiao4u-p11-transfer",
+        "math.soil-volume-common-unit.pep-five-lower-chapter-review-p33-basic",
+        "math.soil-volume-common-unit.pep-five-lower-chapter-review-p33-transfer",
+        "math.volume-shift-decimal.pep-five-lower-chapter-review-p35-basic",
+        "math.volume-shift-decimal.pep-five-lower-chapter-review-p35-transfer",
+        "math.dimension-conversion-audit.pep-five-lower-chapter-review-p36-basic",
+        "math.dimension-conversion-audit.pep-five-lower-chapter-review-p36-transfer",
+        "math.bnu-five-lower-cubic-chain.bnu-five-lower-page-guide-p44-basic",
+        "math.bnu-five-lower-cubic-chain.bnu-five-lower-page-guide-p44-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17558,7 +18461,9 @@
         "math.bnu-four-lower-hidden-depth",
         "math.bnu-four-lower-footprint-top",
         "math.bnu-four-lower-layered-rebuild",
-        "math.bnu-four-lower-column-cross"
+        "math.bnu-four-lower-column-cross",
+        "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette",
+        "math.pep5a-view-footprint"
       ],
       "questions": [
         "math.cube-stack-check-allowed-heights-from-multiple-views.q1",
@@ -17572,7 +18477,11 @@
         "math.bnu-four-lower-layered-rebuild.bnu-four-lower-page-guide-p57-basic",
         "math.bnu-four-lower-layered-rebuild.bnu-four-lower-page-guide-p57-transfer",
         "math.bnu-four-lower-column-cross.bnu-four-lower-page-guide-p58-basic",
-        "math.bnu-four-lower-column-cross.bnu-four-lower-page-guide-p58-transfer"
+        "math.bnu-four-lower-column-cross.bnu-four-lower-page-guide-p58-transfer",
+        "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette.r136-g5-base",
+        "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette.r136-g5-transfer",
+        "math.pep5a-view-footprint.pep-five-upper-chapter-review-p109-basic",
+        "math.pep5a-view-footprint.pep-five-upper-chapter-review-p109-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17624,11 +18533,23 @@
       "section": "第三学段 · 图形与几何 · 图形的位置与运动学业要求 · 在方格图中追踪图形转动后的位置和方向 · 印刷第34页",
       "outcome": "在给定材料中在方格图中追踪图形转动后的位置和方向。",
       "topics": [
-        "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn"
+        "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn",
+        "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner",
+        "math.rotate-vertex-around-corner",
+        "math.pep5a-slide-vector",
+        "math.bnu-six-lower-flower-turn"
       ],
       "questions": [
         "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q2",
-        "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q3"
+        "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q3",
+        "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner.r138-pep-five-p48-basic",
+        "math.compose-a-quarter-turn-and-a-translation-by-tracking-a-marked-corner.r138-pep-five-p48-transfer",
+        "math.rotate-vertex-around-corner.pep-five-lower-chapter-review-p86-basic",
+        "math.rotate-vertex-around-corner.pep-five-lower-chapter-review-p86-transfer",
+        "math.pep5a-slide-vector.pep-five-upper-chapter-review-p42-basic",
+        "math.pep5a-slide-vector.pep-five-upper-chapter-review-p42-transfer",
+        "math.bnu-six-lower-flower-turn.bnu-six-lower-page-guide-p37-basic",
+        "math.bnu-six-lower-flower-turn.bnu-six-lower-page-guide-p37-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17638,11 +18559,14 @@
       "section": "第三学段 · 图形与几何 · 图形的位置与运动学业要求 · 按对称轴补全成对的点 · 印刷第34页",
       "outcome": "按同垂线和等距离补全关键点，结合平移后图形解释如何复核图案。",
       "topics": [
-        "math.complete-a-half-pattern-and-check-its-translated-copy"
+        "math.complete-a-half-pattern-and-check-its-translated-copy",
+        "math.verify-a-grid-reflection-across-a-diagonal-by-checking-midpoints-and-perpendicularity"
       ],
       "questions": [
         "math.complete-a-half-pattern-and-check-its-translated-copy.q1",
-        "math.complete-a-half-pattern-and-check-its-translated-copy.q2"
+        "math.complete-a-half-pattern-and-check-its-translated-copy.q2",
+        "math.verify-a-grid-reflection-across-a-diagonal-by-checking-midpoints-and-perpendicularity.r140-pep-five-p54-basic",
+        "math.verify-a-grid-reflection-across-a-diagonal-by-checking-midpoints-and-perpendicularity.r140-pep-five-p54-transfer"
       ],
       "evidence_sources": [
         "moe-math-2025"
@@ -17652,11 +18576,14 @@
       "section": "第三学段 · 图形与几何 · 图形的位置与运动学业要求 · 组合平移、旋转或轴对称得到指定图案 · 印刷第34页",
       "outcome": "在给定材料中组合平移、旋转或轴对称得到指定图案。",
       "topics": [
-        "math.compose-repeat-pattern-by-local-transform-rules"
+        "math.compose-repeat-pattern-by-local-transform-rules",
+        "math.track-a-coloured-vane-through-successive-turns-about-one-centre"
       ],
       "questions": [
         "math.compose-repeat-pattern-by-local-transform-rules.q1",
-        "math.compose-repeat-pattern-by-local-transform-rules.q3"
+        "math.compose-repeat-pattern-by-local-transform-rules.q3",
+        "math.track-a-coloured-vane-through-successive-turns-about-one-centre.r140-pep-five-p53-basic",
+        "math.track-a-coloured-vane-through-successive-turns-about-one-centre.r140-pep-five-p53-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17667,13 +18594,16 @@
       "outcome": "在给定材料中选取口径一致的资料并用统计图表达。",
       "topics": [
         "math.compare-estimates-from-consistent-units-and-windows",
-        "math.draw-line-chart-by-time-and-point-value"
+        "math.draw-line-chart-by-time-and-point-value",
+        "math.pep6a-matched-years"
       ],
       "questions": [
         "math.compare-estimates-from-consistent-units-and-windows.q1",
         "math.compare-estimates-from-consistent-units-and-windows.q3",
         "math.draw-line-chart-by-time-and-point-value.q1",
-        "math.draw-line-chart-by-time-and-point-value.q3"
+        "math.draw-line-chart-by-time-and-point-value.q3",
+        "math.pep6a-matched-years.pep-six-upper-chapter-review-p115-basic",
+        "math.pep6a-matched-years.pep-six-upper-chapter-review-p115-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17684,13 +18614,31 @@
       "outcome": "在给定材料中用百分数描述某部分占总体的比例。",
       "topics": [
         "math.pie-chart-share-total",
-        "math.percent-equivalent-decimal-and-fraction"
+        "math.percent-equivalent-decimal-and-fraction",
+        "math.pep6b-self-evidence",
+        "math.pep6a-threshold-rule",
+        "math.bnu-six-upper-sample-pass",
+        "math.bnu-six-upper-percent-beat",
+        "math.bnu-six-upper-percent-grid",
+        "math.bnu-six-lower-percent-shade"
       ],
       "questions": [
         "math.pie-chart-share-total.q1",
         "math.pie-chart-share-total.q2",
         "math.percent-equivalent-decimal-and-fraction.q1",
-        "math.percent-equivalent-decimal-and-fraction.q4"
+        "math.percent-equivalent-decimal-and-fraction.q4",
+        "math.pep6b-self-evidence.pep-six-lower-chapter-review-p110-basic",
+        "math.pep6b-self-evidence.pep-six-lower-chapter-review-p110-transfer",
+        "math.pep6a-threshold-rule.pep-six-upper-chapter-review-p95-basic",
+        "math.pep6a-threshold-rule.pep-six-upper-chapter-review-p95-transfer",
+        "math.bnu-six-upper-sample-pass.bnu-six-upper-page-guide-p77-basic",
+        "math.bnu-six-upper-sample-pass.bnu-six-upper-page-guide-p77-transfer",
+        "math.bnu-six-upper-percent-beat.bnu-six-upper-page-guide-p78-basic",
+        "math.bnu-six-upper-percent-beat.bnu-six-upper-page-guide-p78-transfer",
+        "math.bnu-six-upper-percent-grid.bnu-six-upper-page-guide-p84-basic",
+        "math.bnu-six-upper-percent-grid.bnu-six-upper-page-guide-p84-transfer",
+        "math.bnu-six-lower-percent-shade.bnu-six-lower-page-guide-p69-basic",
+        "math.bnu-six-lower-percent-shade.bnu-six-lower-page-guide-p69-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17700,11 +18648,14 @@
       "section": "第三学段 · 统计与概率 · 数据的收集、整理与表达学业要求 · 按问题选择合适的统计图并解释数据 · 印刷第40页",
       "outcome": "在给定材料中按问题选择合适的统计图并解释数据。",
       "topics": [
-        "math.data-choose-bar-line-pie-by-question"
+        "math.data-choose-bar-line-pie-by-question",
+        "math.bar-or-line-purpose"
       ],
       "questions": [
         "math.data-choose-bar-line-pie-by-question.q3",
-        "math.data-choose-bar-line-pie-by-question.q2"
+        "math.data-choose-bar-line-pie-by-question.q2",
+        "math.bar-or-line-purpose.pep-five-lower-chapter-review-p111-basic",
+        "math.bar-or-line-purpose.pep-five-lower-chapter-review-p111-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17715,13 +18666,16 @@
       "outcome": "在给定材料中列举可能结果并利用记录描述随机现象。",
       "topics": [
         "math.random-events-possible-results-not-order",
-        "math.random-repeated-results-data-tendency-limits"
+        "math.random-repeated-results-data-tendency-limits",
+        "math.balance-two-dice-outcome-groups-by-counting-ordered-pairs"
       ],
       "questions": [
         "math.random-events-possible-results-not-order.q1",
         "math.random-events-possible-results-not-order.q2",
         "math.random-repeated-results-data-tendency-limits.q1",
-        "math.random-repeated-results-data-tendency-limits.q4"
+        "math.random-repeated-results-data-tendency-limits.q4",
+        "math.balance-two-dice-outcome-groups-by-counting-ordered-pairs.r140-pep-five-p104-basic",
+        "math.balance-two-dice-outcome-groups-by-counting-ordered-pairs.r140-pep-five-p104-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17731,11 +18685,23 @@
       "section": "第三学段 · 统计与概率 · 随机现象发生的可能性学业要求 · 比较简单随机现象中各结果的机会 · 印刷第40页",
       "outcome": "在给定材料中比较简单随机现象中各结果的机会。",
       "topics": [
-        "math.random-likelihood-equal-items-count-not-promised"
+        "math.random-likelihood-equal-items-count-not-promised",
+        "math.design-equal-size-card-counts-to-satisfy-probability-order-and-ties",
+        "math.pep5a-odds-other",
+        "math.bnu-five-upper-spinner-shares",
+        "math.bnu-five-upper-prize-sectors"
       ],
       "questions": [
         "math.random-likelihood-equal-items-count-not-promised.q1",
-        "math.random-likelihood-equal-items-count-not-promised.q2"
+        "math.random-likelihood-equal-items-count-not-promised.q2",
+        "math.design-equal-size-card-counts-to-satisfy-probability-order-and-ties.r140-pep-five-p103-basic",
+        "math.design-equal-size-card-counts-to-satisfy-probability-order-and-ties.r140-pep-five-p103-transfer",
+        "math.pep5a-odds-other.pep-five-upper-chapter-review-p105-basic",
+        "math.pep5a-odds-other.pep-five-upper-chapter-review-p105-transfer",
+        "math.bnu-five-upper-spinner-shares.bnu-five-upper-page-guide-p106-basic",
+        "math.bnu-five-upper-spinner-shares.bnu-five-upper-page-guide-p106-transfer",
+        "math.bnu-five-upper-prize-sectors.bnu-five-upper-page-guide-p118-basic",
+        "math.bnu-five-upper-prize-sectors.bnu-five-upper-page-guide-p118-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17745,11 +18711,20 @@
       "section": "第三学段 · 综合与实践 · 综合与实践学业要求 · 从情境中的基准解释正负数 · 印刷第50页",
       "outcome": "在给定材料中从情境中的基准解释正负数。",
       "topics": [
-        "math.negative-quantity-baseline-and-sign-convention"
+        "math.negative-quantity-baseline-and-sign-convention",
+        "math.pep6a-sign-income",
+        "math.pep6a-zero-role",
+        "math.bnu-six-lower-domain-expand"
       ],
       "questions": [
         "math.negative-quantity-baseline-and-sign-convention.q1",
-        "math.negative-quantity-baseline-and-sign-convention.q3"
+        "math.negative-quantity-baseline-and-sign-convention.q3",
+        "math.pep6a-sign-income.pep-six-upper-chapter-review-p46-basic",
+        "math.pep6a-sign-income.pep-six-upper-chapter-review-p46-transfer",
+        "math.pep6a-zero-role.pep-six-upper-chapter-review-p47-basic",
+        "math.pep6a-zero-role.pep-six-upper-chapter-review-p47-transfer",
+        "math.bnu-six-lower-domain-expand.bnu-six-lower-page-guide-p64-basic",
+        "math.bnu-six-lower-domain-expand.bnu-six-lower-page-guide-p64-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17777,13 +18752,22 @@
       "outcome": "在给定材料中解释体育规则或统计表现。",
       "topics": [
         "math.sports-team-points-and-tie-break-by-priority",
-        "math.sports-success-rate-compare-different-attempts"
+        "math.sports-success-rate-compare-different-attempts",
+        "math.pep6b-finish-order",
+        "math.pep6a-sport-query",
+        "math.bnu-six-upper-target-rate"
       ],
       "questions": [
         "math.sports-team-points-and-tie-break-by-priority.q1",
         "math.sports-team-points-and-tie-break-by-priority.q3",
         "math.sports-success-rate-compare-different-attempts.q1",
-        "math.sports-success-rate-compare-different-attempts.q3"
+        "math.sports-success-rate-compare-different-attempts.q3",
+        "math.pep6b-finish-order.pep-six-lower-chapter-review-p103-basic",
+        "math.pep6b-finish-order.pep-six-lower-chapter-review-p103-transfer",
+        "math.pep6a-sport-query.pep-six-upper-chapter-review-p74-basic",
+        "math.pep6a-sport-query.pep-six-upper-chapter-review-p74-transfer",
+        "math.bnu-six-upper-target-rate.bnu-six-upper-page-guide-p75-basic",
+        "math.bnu-six-upper-target-rate.bnu-six-upper-page-guide-p75-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17794,13 +18778,19 @@
       "outcome": "在给定材料中依营养信息与约束调整午餐方案。",
       "topics": [
         "math.meal-mass-and-nutrient-percentage-denominator",
-        "math.meal-plan-check-multiple-given-constraints"
+        "math.meal-plan-check-multiple-given-constraints",
+        "math.bnu-six-upper-plate-fraction",
+        "math.bnu-six-upper-evidence-change"
       ],
       "questions": [
         "math.meal-mass-and-nutrient-percentage-denominator.q1",
         "math.meal-mass-and-nutrient-percentage-denominator.q3",
         "math.meal-plan-check-multiple-given-constraints.q1",
-        "math.meal-plan-check-multiple-given-constraints.q3"
+        "math.meal-plan-check-multiple-given-constraints.q3",
+        "math.bnu-six-upper-plate-fraction.bnu-six-upper-page-guide-p105-basic",
+        "math.bnu-six-upper-plate-fraction.bnu-six-upper-page-guide-p105-transfer",
+        "math.bnu-six-upper-evidence-change.bnu-six-upper-page-guide-p107-basic",
+        "math.bnu-six-upper-evidence-change.bnu-six-upper-page-guide-p107-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17811,13 +18801,22 @@
       "outcome": "在给定材料中统一用水观察口径后比较节水效果。",
       "topics": [
         "math.per-person-water-availability-normalize-place-time",
-        "math.experimental-rate-measure-water-saving-matched-exposure"
+        "math.experimental-rate-measure-water-saving-matched-exposure",
+        "math.pep6a-water-share",
+        "math.pep6a-water-poster",
+        "math.bnu-six-upper-poster-claim"
       ],
       "questions": [
         "math.per-person-water-availability-normalize-place-time.q1",
         "math.per-person-water-availability-normalize-place-time.q4",
         "math.experimental-rate-measure-water-saving-matched-exposure.q1",
-        "math.experimental-rate-measure-water-saving-matched-exposure.q3"
+        "math.experimental-rate-measure-water-saving-matched-exposure.q3",
+        "math.pep6a-water-share.pep-six-upper-chapter-review-p101-basic",
+        "math.pep6a-water-share.pep-six-upper-chapter-review-p101-transfer",
+        "math.pep6a-water-poster.pep-six-upper-chapter-review-p105-basic",
+        "math.pep6a-water-poster.pep-six-upper-chapter-review-p105-transfer",
+        "math.bnu-six-upper-poster-claim.bnu-six-upper-page-guide-p115-basic",
+        "math.bnu-six-upper-poster-claim.bnu-six-upper-page-guide-p115-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17829,7 +18828,9 @@
       "topics": [
         "math.signed-tolerance-around-target-and-accepted-range",
         "math.positive-integer-power-repeated-factor-vs-count",
-        "math.signed-subtraction-add-opposite-of-subtrahend"
+        "math.signed-subtraction-add-opposite-of-subtrahend",
+        "math.sh54-6a-absolute-preimages",
+        "math.sh54-6a-opposite-span"
       ],
       "questions": [
         "math.signed-tolerance-around-target-and-accepted-range.q1",
@@ -17837,7 +18838,11 @@
         "math.positive-integer-power-repeated-factor-vs-count.q1",
         "math.positive-integer-power-repeated-factor-vs-count.q3",
         "math.signed-subtraction-add-opposite-of-subtrahend.q1",
-        "math.signed-subtraction-add-opposite-of-subtrahend.q3"
+        "math.signed-subtraction-add-opposite-of-subtrahend.q3",
+        "math.sh54-6a-absolute-preimages.r388-ma-p11-basic",
+        "math.sh54-6a-absolute-preimages.r388-ma-p11-transfer",
+        "math.sh54-6a-opposite-span.r388-ma-p15-basic",
+        "math.sh54-6a-opposite-span.r388-ma-p15-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -18454,12 +19459,17 @@
     },
     {
       "section": "第三学段 · 学段目标 · 用数、字母和运算表达关系 · 印刷第13页",
-      "outcome": "用数、字母和运算表达关系，依据题中材料给出计算、判断或理由。",
+      "outcome": "用数、字母和运算表达关系，依据题中材料给出计算、判断或理由。按组数和每组上限计算能容纳的最大数量，反过来解释为什么至少有一组会超过给定上限。",
       "topics": [
         "math.last-digit-multiple-divisibility-two-five-ten",
         "math.fraction-number-line-distance",
         "math.fraction-common-denominator",
-        "math.literal-formula-express-varying-quantity"
+        "math.literal-formula-express-varying-quantity",
+        "math.cascade-notification-capacity",
+        "math.pep5a-train-parts",
+        "math.prove-a-guaranteed-occupancy-from-the-most-even-possible-allocation",
+        "math.pep6a-pigeon-limit",
+        "math.pep6a-pigeon-classes"
       ],
       "questions": [
         "math.last-digit-multiple-divisibility-two-five-ten.q1",
@@ -18469,7 +19479,17 @@
         "math.fraction-common-denominator.q1",
         "math.fraction-common-denominator.q2",
         "math.literal-formula-express-varying-quantity.q1",
-        "math.literal-formula-express-varying-quantity.q2"
+        "math.literal-formula-express-varying-quantity.q2",
+        "math.cascade-notification-capacity.pep-five-lower-chapter-review-p102-basic",
+        "math.cascade-notification-capacity.pep-five-lower-chapter-review-p102-transfer",
+        "math.pep5a-train-parts.pep-five-upper-chapter-review-p64-basic",
+        "math.pep5a-train-parts.pep-five-upper-chapter-review-p64-transfer",
+        "math.prove-a-guaranteed-occupancy-from-the-most-even-possible-allocation.q1",
+        "math.prove-a-guaranteed-occupancy-from-the-most-even-possible-allocation.q3",
+        "math.pep6a-pigeon-limit.pep-six-upper-chapter-review-p116-basic",
+        "math.pep6a-pigeon-limit.pep-six-upper-chapter-review-p116-transfer",
+        "math.pep6a-pigeon-classes.pep-six-upper-chapter-review-p117-basic",
+        "math.pep6a-pigeon-classes.pep-six-upper-chapter-review-p117-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -18481,7 +19501,9 @@
       "topics": [
         "math.parallelogram-area-cut-move-base-height",
         "math.rectangular-prism-net-opposite",
-        "math.ordered-pair-grid-column-row-natural-position"
+        "math.ordered-pair-grid-column-row-natural-position",
+        "math.compute-a-strip-area-from-effective-width-speed-and-time",
+        "math.bnu-five-upper-overlap-once"
       ],
       "questions": [
         "math.parallelogram-area-cut-move-base-height.q1",
@@ -18489,7 +19511,11 @@
         "math.rectangular-prism-net-opposite.q1",
         "math.rectangular-prism-net-opposite.q2",
         "math.ordered-pair-grid-column-row-natural-position.q1",
-        "math.ordered-pair-grid-column-row-natural-position.q2"
+        "math.ordered-pair-grid-column-row-natural-position.q2",
+        "math.compute-a-strip-area-from-effective-width-speed-and-time.r138-pep-five-p93-basic",
+        "math.compute-a-strip-area-from-effective-width-speed-and-time.r138-pep-five-p93-transfer",
+        "math.bnu-five-upper-overlap-once.bnu-five-upper-page-guide-p72-basic",
+        "math.bnu-five-upper-overlap-once.bnu-five-upper-page-guide-p72-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -18872,7 +19898,8 @@
         "math.map-drawing-select-scale-to-fit-paper",
         "math.per-person-water-availability-normalize-place-time",
         "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter",
-        "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch"
+        "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch",
+        "math.one-light-balance-branch"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
@@ -18884,7 +19911,9 @@
         "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter.q2",
         "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter.q4",
         "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch.q2",
-        "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch.q4"
+        "math.justify-worst-case-weighing-depth-by-the-most-demanding-result-branch.q4",
+        "math.one-light-balance-branch.pep-five-lower-chapter-review-p114-basic",
+        "math.one-light-balance-branch.pep-five-lower-chapter-review-p114-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
