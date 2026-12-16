@@ -32258,6 +32258,21 @@
             "biology.biotech-food-safety-case-specific-comparator-and-endpoints.r234-comparison-scope-basic",
             "biology.biotech-food-safety-case-specific-comparator-and-endpoints.r234-comparison-scope-transfer"
           ]
+        },
+        {
+          "name": "人教版",
+          "volume": "必修2 遗传与进化",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第4章 基因的表达 · 原创迁移练习",
+          "chapter": "科学·技术·社会 · 第76页 · 按具体产品和比较对象审读转基因食品安全资料",
+          "location": "印刷第 76 页 · 国家平台第85图。技术介绍中的目标、已有成果和环境影响应分别举证。原创迁移练习：把技术目标和已有证据分列，再检查一份评价涉及哪个产品、哪些条件，判断能否推广到整个类别。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/85.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.biotech-food-safety-case-specific-comparator-and-endpoints.q1",
+            "biology.biotech-food-safety-case-specific-comparator-and-endpoints.q4"
+          ]
         }
       ]
     },
@@ -32758,6 +32773,21 @@
           "diagnostic_questions": [
             "biology.biotech-health-data-purpose-limits-and-identification-risk.r169-nhgri-slide10-basic",
             "biology.biotech-health-data-purpose-limits-and-identification-risk.r169-nhgri-slide10-transfer"
+          ]
+        },
+        {
+          "name": "人教版",
+          "volume": "必修2 遗传与进化",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第5章 基因突变及其他变异 · 原创迁移练习",
+          "chapter": "科学·技术·社会 · 第86页 · 用目的限定和最少信息原则保护生物教育数据",
+          "location": "印刷第 86 页 · 国家平台第95图。个人遗传资料带有隐私属性。课堂图表可用匿名汇总或虚构数据说明统计概念。原创迁移练习：先写出课堂要比较的统计量，再决定保留哪些汇总信息。只演示计算时，改用虚构数据。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89f0368-11c8-4a21-a767-a9102c9ce872.t/zh-CN/1787023132973/transcode/image/95.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89f0368-11c8-4a21-a767-a9102c9ce872&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.biotech-health-data-purpose-limits-and-identification-risk.q1",
+            "biology.biotech-health-data-purpose-limits-and-identification-risk.q4"
           ]
         }
       ]
@@ -106535,6 +106565,18 @@
       "unlocks": "biology.biotech-purity-appearance-versus-detection-evidence",
       "strength": "helpful",
       "reason": "先判断图像能分辨到什么程度，再检查一个图形是否足以证明只有一个来源。"
+    },
+    {
+      "prerequisite": "biology.genetic-technology-claim-evidence-scope",
+      "unlocks": "biology.biotech-food-safety-case-specific-comparator-and-endpoints",
+      "strength": "helpful",
+      "reason": "把技术目标和已有证据分列，再检查一份评价涉及哪个产品、哪些条件，判断能否推广到整个类别。"
+    },
+    {
+      "prerequisite": "biology.anonymous-information",
+      "unlocks": "biology.biotech-health-data-purpose-limits-and-identification-risk",
+      "strength": "helpful",
+      "reason": "先写出课堂要比较的统计量，再决定保留哪些汇总信息。只演示计算时，改用虚构数据。"
     }
   ],
   "questions": [
