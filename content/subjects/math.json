@@ -593959,7 +593959,7 @@
       "topic": "math.rv-transform-expectation-with-a-signed-scale-and-a-shift-without-changing-the-underlying-probabilities",
       "prompt": "如果只知道E(X)=2，能否把E(X²)直接算成4？",
       "hint": "试试让X等可能取0与4。",
-      "feedback": "该例E(X)=2而E(X²)=8。线性换算公式不适用于任意非线性变换。",
+      "feedback": "例如 X 等可能取 0 和 4，E(X)=(0+4)/2=2，而 E(X²)=(0+16)/2=8。若 X 恒为 2，则 E(X²)=4。仅凭均值无法确定平方的均值。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -595023,7 +595023,7 @@
       "topic": "math.rv-compare-with-and-without-replacement-and-choose-an-exact-or-approximate-counting-model",
       "prompt": "总体有1000件物品，其中200件目标。均匀不放回抽2件。若估算用B(2,0.2)，应怎样表述？",
       "hint": "首件为目标时第二件的目标率是199/999，和0.2比较。",
-      "feedback": "比例差很小但非零。可用近似估计，再核查目标概率的误差。",
+      "feedback": "不放回时两件均为目标的精确概率为 (200/1000)×(199/999)≈0.03984。二项模型给出 0.2²=0.04。两者相差约 0.00016，是否可接受要按任务精度判断。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -598989,9 +598989,9 @@
     {
       "id": "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.q5",
       "topic": "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results",
-      "prompt": "结果表的四行均为同一离散变量的左尾累计。根据表，求P(X≥2)应使用哪一行，结果是多少？",
-      "hint": "至少2的反面是至多1，找表中对应的累计值。",
-      "feedback": "X≤1的概率是0.35，用1−0.35得到0.65。此结果含恰好等于2的概率。",
+      "prompt": "随机变量 X 只取整数。表中列出四个左尾累计概率。求 P(X≥2) 应使用哪一行，结果是多少？",
+      "hint": "先写出 X≥2 的对立事件，再利用 X 只取整数这一条件。",
+      "feedback": "X 只取整数，所以 X<2 等价于 X≤1。由表得 P(X≥2)=1−P(X≤1)=1−0.35=0.65。若 X 还可能取 1.5，就不能这样换算。",
       "transfer": true,
       "type": "choice",
       "options": [

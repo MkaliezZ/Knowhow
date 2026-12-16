@@ -18694,7 +18694,8 @@
         "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation.q2",
         "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation.q4",
         "math.prob-identify-dependence-caused-by-a-shared-random-condition.q2",
-        "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic.q2"
+        "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic.q2",
+        "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation.q5"
       ]
     },
     {
@@ -20396,7 +20397,8 @@
         "math.rv-compute-a-conditional-probability-from-joint-mass-when-raw-outcomes-have-unequal-weights",
         "math.rv-distinguish-reversed-conditionals-by-keeping-the-shared-numerator-and-changing-the-reference-group",
         "math.rv-use-complements-and-event-unions-inside-one-fixed-conditioning-slice",
-        "math.rv-build-a-conditional-mass-table-by-renormalizing-the-remaining-joint-rows"
+        "math.rv-build-a-conditional-mass-table-by-renormalizing-the-remaining-joint-rows",
+        "math.rv-explain-a-base-rate-effect-with-natural-counts-in-a-screening-or-sorting-table"
       ],
       "questions": [
         "math.conditional-probability-denominator.q1",
@@ -20416,7 +20418,9 @@
         "math.conditional-probability-denominator.pep-a-review-5-7a-transfer",
         "math.rv-build-a-conditional-mass-table-by-renormalizing-the-remaining-joint-rows.q2",
         "math.rv-build-a-conditional-mass-table-by-renormalizing-the-remaining-joint-rows.q4",
-        "math.rv-build-a-conditional-mass-table-by-renormalizing-the-remaining-joint-rows.q5"
+        "math.rv-build-a-conditional-mass-table-by-renormalizing-the-remaining-joint-rows.q5",
+        "math.rv-distinguish-reversed-conditionals-by-keeping-the-shared-numerator-and-changing-the-reference-group.q4",
+        "math.rv-explain-a-base-rate-effect-with-natural-counts-in-a-screening-or-sorting-table.q4"
       ]
     },
     {
@@ -20457,7 +20461,8 @@
       "topics": [
         "math.rv-choose-partition-branches-that-have-a-useful-known-conditional-probability-and-include-residual-cases",
         "math.rv-derive-total-probability-by-summing-joint-paths-over-a-disjoint-and-exhaustive-source-partition",
-        "math.rv-solve-for-one-missing-rate-or-source-weight-by-inverting-a-total-probability-equation"
+        "math.rv-solve-for-one-missing-rate-or-source-weight-by-inverting-a-total-probability-equation",
+        "math.prob-identify-dependence-caused-by-a-shared-random-condition"
       ],
       "questions": [
         "math.rv-derive-total-probability-by-summing-joint-paths-over-a-disjoint-and-exhaustive-source-partition.q1",
@@ -20470,7 +20475,8 @@
         "math.rv-choose-partition-branches-that-have-a-useful-known-conditional-probability-and-include-residual-cases.q3",
         "math.rv-choose-partition-branches-that-have-a-useful-known-conditional-probability-and-include-residual-cases.q4",
         "math.rv-solve-for-one-missing-rate-or-source-weight-by-inverting-a-total-probability-equation.q2",
-        "math.rv-solve-for-one-missing-rate-or-source-weight-by-inverting-a-total-probability-equation.q4"
+        "math.rv-solve-for-one-missing-rate-or-source-weight-by-inverting-a-total-probability-equation.q4",
+        "math.prob-identify-dependence-caused-by-a-shared-random-condition.q5"
       ]
     },
     {
@@ -20479,7 +20485,8 @@
       "topics": [
         "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths",
         "math.condition-a-prize-switch-on-how-the-host-selects-an-empty-box",
-        "math.rv-update-twice-using-the-probability-of-the-second-observation-under-the-first"
+        "math.rv-update-twice-using-the-probability-of-the-second-observation-under-the-first",
+        "math.rv-explain-a-base-rate-effect-with-natural-counts-in-a-screening-or-sorting-table"
       ],
       "questions": [
         "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.q1",
@@ -20491,12 +20498,13 @@
         "math.condition-a-prize-switch-on-how-the-host-selects-an-empty-box.pep-s3-reveal-rule-transfer",
         "math.rv-reverse-a-probability-tree-by-dividing-one-positive-path-by-all-positive-paths.q2",
         "math.rv-update-twice-using-the-probability-of-the-second-observation-under-the-first.q2",
-        "math.rv-update-twice-using-the-probability-of-the-second-observation-under-the-first.q4"
+        "math.rv-update-twice-using-the-probability-of-the-second-observation-under-the-first.q4",
+        "math.rv-explain-a-base-rate-effect-with-natural-counts-in-a-screening-or-sorting-table.q2"
       ]
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 2 概率（2）离散型随机变量及其分布列①（第 46 页）",
-      "outcome": "把映到同一个数值的全部结果合并成一行概率。用各取值乘对应概率计算离散变量均值。",
+      "outcome": "把映到同一个数值的全部结果合并成一行概率。用各取值乘对应概率计算离散变量均值。核验分布列各项非负且总和为一，从累计值还原单点或尾部概率。比较均值、方差及线性变换后的数字特征，区分期望可加与方差相加的条件。",
       "topics": [
         "math.rv-build-a-probability-mass-table-by-merging-all-outcomes-with-the-same-numerical-image",
         "math.rv-compute-a-discrete-expectation-as-a-probability-weighted-average-of-the-variable-values",
@@ -20505,7 +20513,18 @@
         "math.rv-interpret-the-mean-as-a-model-long-run-average-distinct-from-a-single-value-or-the-mode",
         "math.rv-obtain-event-and-tail-probabilities-by-selecting-values-with-the-correct-strict-boundaries",
         "math.rv-recover-a-parameterized-mass-table-using-total-mass-and-check-each-entry-for-feasibility",
-        "math.rv-compare-a-random-score-with-a-fixed-choice-by-expected-net-score-and-disclose-the-objective"
+        "math.rv-compare-a-random-score-with-a-fixed-choice-by-expected-net-score-and-disclose-the-objective",
+        "math.rv-add-variances-for-independent-components-and-check-why-shared-variation-breaks-the-shortcut",
+        "math.rv-aggregate-conditional-means-using-source-weights-and-distinguish-the-overall-target-population",
+        "math.rv-compare-random-models-by-spread-without-treating-equal-mean-and-variance-as-equal-tails",
+        "math.rv-construct-the-distribution-of-a-transformed-variable-by-relabeling-and-merging-old-values",
+        "math.rv-design-or-audit-a-linear-calibration-by-solving-for-target-mean-and-spread-separately",
+        "math.rv-infer-a-missing-weight-or-check-a-reported-distribution-with-a-second-moment-constraint",
+        "math.rv-read-a-discrete-cumulative-step-graph-as-probability-below-a-cut-and-recover-mass-from-jumps",
+        "math.rv-show-that-different-random-mechanisms-can-produce-the-same-finite-distribution",
+        "math.rv-transform-expectation-with-a-signed-scale-and-a-shift-without-changing-the-underlying-probabilities",
+        "math.rv-use-linearity-to-add-expected-contributions-even-when-the-components-are-dependent",
+        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results"
       ],
       "questions": [
         "math.rv-build-a-probability-mass-table-by-merging-all-outcomes-with-the-same-numerical-image.q1",
@@ -20533,19 +20552,48 @@
         "math.rv-compute-model-variance-as-a-probability-weighted-squared-distance-from-the-model-mean.q4",
         "math.rv-recover-a-parameterized-mass-table-using-total-mass-and-check-each-entry-for-feasibility.pep-a-review-5-7b-transfer",
         "math.rv-define-a-random-variable-as-a-fixed-numerical-rule-on-complete-trial-outcomes.q2",
-        "math.rv-compare-a-random-score-with-a-fixed-choice-by-expected-net-score-and-disclose-the-objective.q2"
+        "math.rv-compare-a-random-score-with-a-fixed-choice-by-expected-net-score-and-disclose-the-objective.q2",
+        "math.rv-add-variances-for-independent-components-and-check-why-shared-variation-breaks-the-shortcut.q2",
+        "math.rv-add-variances-for-independent-components-and-check-why-shared-variation-breaks-the-shortcut.q4",
+        "math.rv-aggregate-conditional-means-using-source-weights-and-distinguish-the-overall-target-population.q2",
+        "math.rv-aggregate-conditional-means-using-source-weights-and-distinguish-the-overall-target-population.q4",
+        "math.rv-compare-a-random-score-with-a-fixed-choice-by-expected-net-score-and-disclose-the-objective.q4",
+        "math.rv-compare-random-models-by-spread-without-treating-equal-mean-and-variance-as-equal-tails.q2",
+        "math.rv-compare-random-models-by-spread-without-treating-equal-mean-and-variance-as-equal-tails.q4",
+        "math.rv-compare-random-models-by-spread-without-treating-equal-mean-and-variance-as-equal-tails.q5",
+        "math.rv-construct-the-distribution-of-a-transformed-variable-by-relabeling-and-merging-old-values.q2",
+        "math.rv-construct-the-distribution-of-a-transformed-variable-by-relabeling-and-merging-old-values.q4",
+        "math.rv-define-a-random-variable-as-a-fixed-numerical-rule-on-complete-trial-outcomes.q4",
+        "math.rv-design-or-audit-a-linear-calibration-by-solving-for-target-mean-and-spread-separately.q2",
+        "math.rv-design-or-audit-a-linear-calibration-by-solving-for-target-mean-and-spread-separately.q4",
+        "math.rv-infer-a-missing-weight-or-check-a-reported-distribution-with-a-second-moment-constraint.q2",
+        "math.rv-infer-a-missing-weight-or-check-a-reported-distribution-with-a-second-moment-constraint.q4",
+        "math.rv-obtain-event-and-tail-probabilities-by-selecting-values-with-the-correct-strict-boundaries.q2",
+        "math.rv-read-a-discrete-cumulative-step-graph-as-probability-below-a-cut-and-recover-mass-from-jumps.q2",
+        "math.rv-read-a-discrete-cumulative-step-graph-as-probability-below-a-cut-and-recover-mass-from-jumps.q4",
+        "math.rv-read-a-discrete-cumulative-step-graph-as-probability-below-a-cut-and-recover-mass-from-jumps.q5",
+        "math.rv-recover-a-parameterized-mass-table-using-total-mass-and-check-each-entry-for-feasibility.q3",
+        "math.rv-show-that-different-random-mechanisms-can-produce-the-same-finite-distribution.q2",
+        "math.rv-show-that-different-random-mechanisms-can-produce-the-same-finite-distribution.q4",
+        "math.rv-transform-expectation-with-a-signed-scale-and-a-shift-without-changing-the-underlying-probabilities.q2",
+        "math.rv-transform-expectation-with-a-signed-scale-and-a-shift-without-changing-the-underlying-probabilities.q4",
+        "math.rv-use-linearity-to-add-expected-contributions-even-when-the-components-are-dependent.q2",
+        "math.rv-use-linearity-to-add-expected-contributions-even-when-the-components-are-dependent.q4",
+        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.q5"
       ]
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 2 概率（2）离散型随机变量及其分布列②（第 46 页）",
-      "outcome": "数出成功位置，再乘每条路径共有的概率，推导二项分布。",
+      "outcome": "数出成功位置，再乘每条路径共有的概率，推导二项分布。计算均值、方差和尾部概率，依据概率大小比较最可能的成功次数。",
       "topics": [
         "math.binomial-trials-conditions",
         "math.rv-choose-a-short-complement-sum-for-a-binomial-tail-and-check-the-threshold",
         "math.rv-derive-binomial-mean-and-variance-from-the-sum-of-independent-indicators",
         "math.rv-derive-the-exact-binomial-mass-from-success-position-count-and-a-common-path-probability",
         "math.rv-represent-one-bernoulli-trial-by-a-zero-one-indicator-and-read-its-mean-and-variance",
-        "math.count-equiprobable-galton-board-paths-that-merge-in-the-same-bin"
+        "math.count-equiprobable-galton-board-paths-that-merge-in-the-same-bin",
+        "math.rv-hold-the-binomial-mean-fixed-and-compare-variance-using-the-failure-factor",
+        "math.rv-use-adjacent-binomial-probability-ratios-to-locate-one-or-two-modes"
       ],
       "questions": [
         "math.rv-derive-the-exact-binomial-mass-from-success-position-count-and-a-common-path-probability.q1",
@@ -20566,12 +20614,18 @@
         "math.rv-derive-binomial-mean-and-variance-from-the-sum-of-independent-indicators.q3",
         "math.rv-derive-binomial-mean-and-variance-from-the-sum-of-independent-indicators.q4",
         "math.count-equiprobable-galton-board-paths-that-merge-in-the-same-bin.pep-s3-peg-paths-basic",
-        "math.count-equiprobable-galton-board-paths-that-merge-in-the-same-bin.pep-s3-peg-paths-transfer"
+        "math.count-equiprobable-galton-board-paths-that-merge-in-the-same-bin.pep-s3-peg-paths-transfer",
+        "math.rv-choose-a-short-complement-sum-for-a-binomial-tail-and-check-the-threshold.q2",
+        "math.rv-derive-binomial-mean-and-variance-from-the-sum-of-independent-indicators.q2",
+        "math.rv-hold-the-binomial-mean-fixed-and-compare-variance-using-the-failure-factor.q2",
+        "math.rv-hold-the-binomial-mean-fixed-and-compare-variance-using-the-failure-factor.q4",
+        "math.rv-use-adjacent-binomial-probability-ratios-to-locate-one-or-two-modes.q2",
+        "math.rv-use-adjacent-binomial-probability-ratios-to-locate-one-or-two-modes.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 2 概率（2）离散型随机变量及其分布列③（第 46 页）",
-      "outcome": "按两组各取多少计算超几何分布的一项。用每次抽取的边际目标率解释超几何均值。",
+      "outcome": "按两组各取多少计算超几何分布的一项。用每次抽取的边际目标率解释超几何均值。根据不放回抽样后的剩余数量更新模型，并比较二项近似与精确概率。",
       "topics": [
         "math.rv-compare-with-and-without-replacement-and-choose-an-exact-or-approximate-counting-model",
         "math.rv-compute-a-hypergeometric-mass-by-choosing-separately-from-two-finite-population-groups",
@@ -20596,7 +20650,10 @@
         "math.rv-compare-with-and-without-replacement-and-choose-an-exact-or-approximate-counting-model.q3",
         "math.rv-update-hypergeometric-counting-after-observing-part-of-a-sample-by-reducing-the-pool.q1",
         "math.rv-update-hypergeometric-counting-after-observing-part-of-a-sample-by-reducing-the-pool.q2",
-        "math.rv-update-hypergeometric-counting-after-observing-part-of-a-sample-by-reducing-the-pool.q3"
+        "math.rv-update-hypergeometric-counting-after-observing-part-of-a-sample-by-reducing-the-pool.q3",
+        "math.rv-compare-with-and-without-replacement-and-choose-an-exact-or-approximate-counting-model.q2",
+        "math.rv-compare-with-and-without-replacement-and-choose-an-exact-or-approximate-counting-model.q4",
+        "math.rv-update-hypergeometric-counting-after-observing-part-of-a-sample-by-reducing-the-pool.q4"
       ]
     },
     {
@@ -20621,11 +20678,12 @@
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 2 概率（3）正态分布②（第 46 页）",
-      "outcome": "区分正态曲线中心的平移和离散程度的变化。",
+      "outcome": "区分正态曲线中心的平移和离散程度的变化。从正态分布参数中读出方差，换算为标准差。",
       "topics": [
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals",
         "math.rv-interpret-the-normal-mean-and-standard-deviation-as-separate-location-and-spread-controls",
-        "math.rv-standardize-a-normal-threshold-and-compare-relative-positions-on-a-common-scale"
+        "math.rv-standardize-a-normal-threshold-and-compare-relative-positions-on-a-common-scale",
+        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results"
       ],
       "questions": [
         "math.rv-interpret-the-normal-mean-and-standard-deviation-as-separate-location-and-spread-controls.q1",
@@ -20640,7 +20698,8 @@
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals.q1",
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals.q2",
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals.q3",
-        "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals.q4"
+        "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals.q4",
+        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.q2"
       ]
     },
     {
