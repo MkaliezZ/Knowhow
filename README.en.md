@@ -2,9 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R418 · Nine-subject paths
+## R419 · Nine-subject paths
 
-The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,637 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
+The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,645 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
 R412 adds outcomes.csv with 4,362 registered learning outcomes and their question counts. In standards-review.csv, 7,498 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
@@ -16,7 +16,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 32 Chinese topics now link to their curriculum sections with one basic question and one transfer question each. Preparatory practice for whole-book reading still requires classroom observation.
 
-supplementary-pages.csv maps 132 items awaiting review to 146 textbook placements by question ID. It includes printed and digital page numbers and source links. These numbers were checked against the catalog and 29 of 140 distinct source pages were reviewed against their text. Notes and file hashes cover 32 placements. The remaining pages await review.
+All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
 `python tests/export_core_nine.py . core-nine.zip`
 

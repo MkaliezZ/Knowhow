@@ -1,5 +1,5 @@
 """Export the nine core subjects. Run with repository root and output ZIP path."""
-import collections, json, pathlib
+import collections, json, pathlib, re
 P = pathlib.Path
 import itertools, sys, csv, io, zipfile
 root = P(sys.argv[1]) / 'content'
@@ -69,7 +69,6 @@ for a, x in t.items():
     path = related.get(a, [])
     review.append([a, x['subject'], x['title'], ' | '.join(direct.get(a, [])), '直接登记' if a in direct else '待核查' if path else '无同科路径', ' → '.join(path) if len(path) > 1 else '', ' | '.join(direct[path[-1]]) if len(path) > 1 else ''])
 def supplementary_pages(item, key, topic):
-    import re
     cited = set(item['questions'])
     placements = []
     for edition in topic['editions']:
@@ -120,6 +119,11 @@ for item in json.loads((root / 'standards' / 'core-nine-review.json').read_bytes
             prompt = "'" + prompt
         evidence.append([status, key, item['section'], outcome, topic, t[topic]['title'], item['source'], question, prompt, item['why']])
 pages[0].extend(['原页复核', '来源文件格式', '来源文件SHA256', '原页与练习的关系'])
+for url, note in notes.items():
+    kind = 'PDF' if '#page=' in url else 'JPEG'
+    if (note['kind'] != kind or not re.fullmatch('[a-f0-9]{64}', note['sha256'])
+            or not note['note'].strip()):
+        raise ValueError(f'Invalid page evidence for {url}')
 for row in pages[1:]:
     note = notes.get(row[12])
     if note:
