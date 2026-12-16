@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R567 · Four grade-matched math pairs
+
+Use the R567 graph with R562 practice. Eight existing questions now link to previously indexed BNU first-semester pages. Grade 3 page 25 covers compass directions and Grade 7 page 124 covers copying an angle. Grade 9 pages 167 and 176 supply methods for enumerating equally likely outcomes and comparing frequencies. The inheritance and weather scenarios are original applications.
+
+25,798 starting topics have routes within grade. The 24 remaining cases in `routes/grade-review.csv` span physics (8), English (7), math (3), geography (3), biology (2) and history (1).
+
 ## R566 · Page selection for cross-subject practice
 
 Use the R566 graph with R562 practice. Page-linked question pairs now favor the same grade, then the nearest earlier grade, then the nearest later grade. For example, the Grade 5 triangle inequality topic now uses Grade 4 exercises. Original textbook grade labels are unchanged.
