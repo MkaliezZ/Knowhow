@@ -4600,6 +4600,21 @@ fn check_english_page_practice(
                 ),
             ],
         ),
+        asset if asset == FLTRP_SENIOR_SELECTIVE1.asset => (
+            "fltrp-selective-one-source",
+            &[
+                ("Unit 1 Laugh out loud!", &[3, 4, 9, 11, 12, 15]),
+                ("Unit 2 Onwards and upwards", &[19, 20, 24, 27, 28, 31]),
+                ("Unit 3 Faster, higher, stronger", &[35, 36, 41, 43, 44, 47]),
+                ("Unit 4 Meeting the muse", &[51, 52, 57, 59, 60, 63]),
+                ("Unit 5 Revealing nature", &[67, 68, 73, 75, 76, 79]),
+                ("Unit 6 Nurturing nature", &[83, 84, 88, 89, 91, 92, 95]),
+                (
+                    "Learning aid",
+                    &[106, 108, 110, 112, 114, 116, 118, 120, 123, 125],
+                ),
+            ],
+        ),
         _ => return Ok(0),
     };
     let mut pending = BTreeMap::new();
