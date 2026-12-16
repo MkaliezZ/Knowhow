@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 41,406 个知识点和发展目标，以及 179,281 道诊断题。68,634 条关系包含 47,229 条学科内关系和 21,405 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 25,333 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 20,242 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 41,811 个知识点和发展目标，以及 180,147 道诊断题。69,444 条关系包含 47,634 条学科内关系和 21,810 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 25,738 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 20,649 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、物理、生物、道德与法治增加 433 个选练入口。英语读职业对话，区分同伴的猜测和本人想做的工作。物理比较光和声音的传播条件，判断哪种信号可以穿过真空。生物学从投篮动作出发，解释氧怎样到达正在运动的肌肉。道德与法治改写一则虚构的保护故事，判断哪些做法值得介绍、哪些个人信息应当隐去。新增 405 个知识点、866 道诊断题和 810 条图谱关系，其中 405 条跨学科。 [闽教版英语六年级下册（三年级起点）](content/textbooks/english-fujian-six-lower-page-practice.md) · [教科版物理八年级上册](content/textbooks/physics-jiaoke-eight-upper-page-practice.md) · [北师大版生物学七年级下册](content/textbooks/biology-bnu-seven-lower-page-practice.md) · [统编版道德与法治六年级下册（五四学制）](content/textbooks/civics-five-four-six-lower-page-guide.md)
 
 英语、数学、地理、化学增加 488 个选练入口。英语读购物对话，先听清每瓶的价格，再算两瓶的总价。数学把 24 个桃子平均放入 3 个盘子，解释 24 除以 3 求的是什么。地理根据要观察的范围，为看全球海陆分布和给新同学指路分别选工具。化学比较两杯外观相同的水，判断哪些证据能说明成分有差异。新增 420 个知识点、976 道诊断题和 840 条图谱关系，其中 420 条跨学科。 [接力版英语六年级下册（三年级起点）](content/textbooks/english-jieli-six-lower-page-practice.md) · [北师大版数学二年级下册](content/textbooks/math-bnu-two-lower-page-guide.md) · [粤教粤人版地理七年级上册](content/textbooks/geography-guangdong-seven-upper-page-practice.md) · [沪教版化学九年级上册](content/textbooks/chemistry-hujiao-nine-upper-page-practice.md)
 

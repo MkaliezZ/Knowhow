@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 25,333 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 25,738 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、物理、生物、道德与法治增加 433 个选练入口。英语读职业对话，区分同伴的猜测和本人想做的工作。物理比较光和声音的传播条件，判断哪种信号可以穿过真空。生物学从投篮动作出发，解释氧怎样到达正在运动的肌肉。道德与法治改写一则虚构的保护故事，判断哪些做法值得介绍、哪些个人信息应当隐去。新增 405 个知识点、866 道诊断题和 810 条图谱关系，其中 405 条跨学科。 [闽教版英语六年级下册（三年级起点）](../../content/textbooks/english-fujian-six-lower-page-practice.md) · [教科版物理八年级上册](../../content/textbooks/physics-jiaoke-eight-upper-page-practice.md) · [北师大版生物学七年级下册](../../content/textbooks/biology-bnu-seven-lower-page-practice.md) · [统编版道德与法治六年级下册（五四学制）](../../content/textbooks/civics-five-four-six-lower-page-guide.md)
 
 英语、数学、地理、化学增加 488 个选练入口。英语读购物对话，先听清每瓶的价格，再算两瓶的总价。数学把 24 个桃子平均放入 3 个盘子，解释 24 除以 3 求的是什么。地理根据要观察的范围，为看全球海陆分布和给新同学指路分别选工具。化学比较两杯外观相同的水，判断哪些证据能说明成分有差异。新增 420 个知识点、976 道诊断题和 840 条图谱关系，其中 420 条跨学科。 [接力版英语六年级下册（三年级起点）](../../content/textbooks/english-jieli-six-lower-page-practice.md) · [北师大版数学二年级下册](../../content/textbooks/math-bnu-two-lower-page-guide.md) · [粤教粤人版地理七年级上册](../../content/textbooks/geography-guangdong-seven-upper-page-practice.md) · [沪教版化学九年级上册](../../content/textbooks/chemistry-hujiao-nine-upper-page-practice.md)
 
