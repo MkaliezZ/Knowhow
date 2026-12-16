@@ -352,6 +352,50 @@ def junior_history(table):
     table('history/volumes.csv', totals)
 
 
+def senior_history(table):
+    books = {
+        '中外历史纲要（上）': 30, '中外历史纲要（下）': 23,
+        '选择性必修1 国家制度与社会治理': 18, '选择性必修2 经济与社会生活': 15,
+        '选择性必修3 文化交流与传播': 15,
+    }
+    summary = [['册次', '编号课次', '已配题印刷页数', '已配题知识点', '去重题数', '页码区间内待核页']]
+    rows = [['册次', '类别或课次', '教材栏目', '印刷页', '知识点编号', '知识点', '原页', '基础题号', '迁移题号']]
+    for volume, expected in books.items():
+        lessons, pages, topics, questions = set(), set(), set(), set()
+        for key, topic in t.items():
+            if topic['subject'] != '历史':
+                continue
+            for e in topic['editions']:
+                if e['name'] != '统编版' or e['volume'] != volume or not has_page(e):
+                    continue
+                ids = e.get('diagnostic_questions', [])
+                if not ids:
+                    continue
+                page = int(re.search(r'第\s*(\d+)\s*页', e['location'])[1])
+                lesson = re.search(r'第\s*(\d+)\s*课', e['chapter'])
+                if lesson:
+                    tag = int(lesson[1])
+                elif '活动课' in e['chapter'] + e['location']:
+                    tag = '活动课'
+                else:
+                    tag = '其他栏目'
+                lessons.add(tag)
+                pages.add(page)
+                topics.add(key)
+                questions.update(ids)
+                pair = [' | '.join(sorted(q for q in ids if diagnostic_modes[q] == mode))
+                        for mode in (False, True)]
+                rows.append([volume, tag, e['chapter'], page, key, topic['title'], e['reference'], *pair])
+        if lessons - {'其他栏目'} != set(range(1, expected+1)) | {'活动课'}:
+            raise ValueError(f'{volume}: check lesson numbering and final activity')
+        gaps = sorted(set(range(1, max(pages)+1)) - pages)
+        summary.append([volume, expected, len(pages), len(topics), len(questions),
+                        '、'.join(map(str, gaps))])
+    rows[1:] = sorted(rows[1:], key=lambda r: (r[0], r[3], r[4]))
+    table('history/senior-volumes.csv', summary)
+    table('history/senior-practice.csv', rows)
+
+
 def preparatory_pack(archive, table):
     """Optional classroom observations are separate from scored diagnostic questions."""
     practice = root / 'practice'
@@ -416,6 +460,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
         z.writestr(name, buf.getvalue().encode('utf-8-sig'))
     preparatory_pack(z, table)
     junior_history(table)
+    senior_history(table)
     table('practice-review.csv', gaps)
     table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
@@ -437,7 +482,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 的待核页按第1页至目前登记的最大印刷页计算，须另查缺页性质。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:

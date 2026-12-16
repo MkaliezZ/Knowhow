@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R433 · Practice review and paths across nine subjects
+## R434 · Practice review and paths across nine subjects
+
+The history/senior-practice.csv index in the graph archive covers 101 numbered lessons and five activity lessons in five senior history books. The five volumes contain 1,589 distinct exercises. See history/senior-volumes.csv for remaining page gaps. The first unit on governance adds 20 exercises.
 
 The graph archive now indexes six junior history volumes. Each of the 134 numbered lessons in the [guide](content/textbooks/history-junior.md) has a basic and a transfer exercise at its listed page in history/lessons.csv. Including introductions and appendices, history/practice.csv contains 1,072 groups with 2,123 distinct questions across volumes.
 
@@ -12,7 +14,7 @@ Sixty-eight new links in Chinese, English and civics connect 1,049 previously se
 
 Run `python tests/export_core_practice.py . practice.zip` to build the separate practice bank (about 712 MiB). Extract before use and import CSV fields as text to preserve fractions and leading zeros. Match topic IDs with topics.csv from the graph archive and use question IDs to look up answers.
 
-- `student/` contains subject sheets with 128,951 multiple-choice, 10,974 short-answer and 10,473 numerical questions. Keep the figures and audio directories with the sheets.
+- `student/` contains subject sheets with 128,971 multiple-choice, 10,974 short-answer and 10,473 numerical questions. Keep the figures and audio directories with the sheets.
 - `teacher/` provides keys, acceptable forms or numeric tolerances, hints and explanations. IDs may suggest concepts, so renumber questions before formal assessment.
 - `summary.csv` lists subject totals. The bank includes 1,389 SVG figures and 3,767 WAV files for 3,819 audio questions. It excludes 14 previews.
 
@@ -48,7 +50,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
-The nine subjects have 150,398 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 185,819 diagnostic questions and 73,118 links. See the [coverage tables](content/standards/STATUS.md).
+The nine subjects have 150,418 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 185,839 diagnostic questions and 73,118 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 

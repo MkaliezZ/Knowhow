@@ -1,8 +1,25 @@
 # 统编高中历史选择性必修 1《国家制度与社会治理》逐页选练
 
-在历史的高中、高二教材筛选器选择本册。本册 83 个在库知识点均已配齐基础题与迁移题。原有 66 项活动覆盖 51 个印刷页，另增第六单元的六项史料练习。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=dzjc)
+在历史的高中、高二教材筛选器选择本册。本册 93 个已配题知识点覆盖 71 个印刷页，共 192 道不同题目。印刷第 1–18 页均有题组。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 18 页可以确认第一届全国人大第一次会议通过宪法。第 81 页可核对新中国初期外交和万隆会议，日内瓦会议的两个议题另查外交部档案。第 87 页比较诗文释义与出土钱币，第 103 页用义田收支与领取记录核实受助范围。 [外交部档案馆会议资料](https://dag.fmprc.gov.cn/chn/bjcp/201303/t20130319_736247.htm)
+
+## 第一单元新增选练
+
+按国家平台图片识别文字核对。题设的模拟记录、数字与情境为原创。每页基础题和迁移题可在九科包的 history/senior-practice.csv 按册次和印刷页查找。
+
+| 印刷页 | 练习依据 | 图片 SHA-256 |
+| --- | --- | --- |
+| [1](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/6.jpg) | 从导读的宰相制度变化追踪上报层级。明初实例由题内示意提供。 | `2d0da6dfb0f4640a756cc3dffa63bbb79dd8f04663b2c740ca31254bd54cb8f4` |
+| [2](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/7.jpg) | 依据思考点比较商代内外服与西周分封。 | `18639eb0c2f44ed8a65d053f82c21386b5151ba9b6c9a8545b0784811e96cc68` |
+| [3](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/8.jpg) | 从诸侯地方权力和对王室义务两个角度读分封制。 | `93c7c10ee3f59cbc09ebe82b36966535e65ec47b091648c2894d61fe54692998` |
+| [4](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/9.jpg) | 对照睡虎地秦简的文书要求与题设模拟收发记录，区分规定和执行。 | `3214193352f7640da62122edcbce440ac92a3dd5c117527d03801c78e6827dae` |
+| [7](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/12.jpg) | 结合两位后世作者对郡县制度的议论，区分制度评价和当时任官证据。 | `3def9ad676e7166738bf5baf9551bf9592c1c8be74089b71b4f4e40a7ced74ca` |
+| [10](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/15.jpg) | 从公民资格的限制辨析参政范围。 | `be5f46b0961cdf0a1027beefdcb9f9aa85ef50917872c267fe25a2591279a0c7` |
+| [12](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/17.jpg) | 比较联邦与州的权力划分，区分纵向分权和联邦机关分工。 | `ba8f6ad522a72d48dd702b717382bfd3329a06bc99f717a6d58b9d28a81d32ec` |
+| [13](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/18.jpg) | 以英美政府首脑的产生和更替为比较对象。 | `a81bc9a45e95a86683b87b3b28722078795c81af8bf333e4611269bf739f29e8` |
+| [14](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/19.jpg) | 用民初共和制度的文本和实施记录区分设计与实践。 | `6e3eb8f617ca392b0175379d1a3d4e2a35e951ff9d23ba0ca3dee0eb947d03a5` |
+| [16](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.t/zh-CN/1787023150371/transcode/image/21.jpg) | 比较训政下机构的实际职权与制度文本中的阶段安排。 | `a58416544f470ffb206532d1353e53a4ab1096056e4c3a99b01c8d56e33cd0de` |
 
 ## 第一单元 政治制度
 
