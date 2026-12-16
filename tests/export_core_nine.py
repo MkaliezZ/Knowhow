@@ -4,6 +4,7 @@ P = pathlib.Path
 import sys, csv, io, zipfile
 root = P(sys.argv[1]) / 'content'
 names = '语文 数学 英语 物理 化学 生物 历史 地理 道德与法治'.split()
+qt = {}
 t = {}
 q = collections.Counter()
 links = []
@@ -12,6 +13,7 @@ for f in [root / 'curriculum.json', *sorted((root / 'subjects').glob('*.json'))]
     for x in d.get('topics', []):
         if x['subject'] in names:
             t[x['id']] = x
+    qt.update({x['id']: x['topic'] for x in d.get('questions', [])})
     q.update((x['topic'] for x in d.get('questions', [])))
     links.extend(d.get('links', []))
 same = collections.defaultdict(set)
@@ -33,6 +35,32 @@ for a in queue:
             queue.append(b)
 print(len(t), sum((q[a] for a in t)), sum(map(len, same.values())) // 2, sum(map(len, cross.values())) // 2, collections.Counter((dist.get(a) for a in t)), sum((not same[a] for a in t)), sum((not q[a] for a in t)))
 assert set(t) == set(dist) and all((same[a] and q[a] for a in t))
+direct = collections.defaultdict(list)
+records = [['条目标识', '课标来源', '章节', '学习要求', '知识点编号', '知识点', '直接列出知识点', '关联题号']]
+for n, subject in zip('chinese math english physics chemistry biology history geography civics'.split(), names):
+    for code, entries in json.loads((root / 'standards' / (n + '.json')).read_bytes()).items():
+        for i, e in enumerate(entries, 1):
+            key = f'{code}/{i}'
+            groups = collections.defaultdict(list)
+            assert e['questions'] and e['outcome'].strip()
+            for question in e['questions']:
+                groups[qt[question]].append(question)
+            for a in sorted(set(e.get('topics', [])) | set(groups)):
+                assert t[a]['subject'] == subject, (a, subject)
+                direct[a].append(key)
+                records.append([key, code, e['section'], e['outcome'], a, t[a]['title'], '是' if a in e.get('topics', []) else '否', ' | '.join(groups[a])])
+related = {a: [a] for a in sorted(direct)}
+todo = list(related)
+for a in todo:
+    for b in sorted(same[a]):
+        if b not in related:
+            related[b] = [b] + related[a]
+            todo.append(b)
+print('direct', len(direct), 'reachable', len(related), 'entries', len(set((r[0] for r in records[1:]))))
+review = [['知识点编号', '学科', '知识点', '登记条目', '核查状态', '同科查阅路径（忽略方向）', '仅供核查的邻近条目']]
+for a, x in t.items():
+    path = related.get(a, [])
+    review.append([a, x['subject'], x['title'], ' | '.join(direct.get(a, [])), '直接登记' if a in direct else '待核查' if path else '无同科路径', ' → '.join(path) if len(path) > 1 else '', ' | '.join(direct[path[-1]]) if len(path) > 1 else ''])
 out = P(sys.argv[2])
 edges = {}
 for e in links:
@@ -46,6 +74,8 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
         buf = io.StringIO(newline='')
         csv.writer(buf).writerows(rows)
         z.writestr(name, buf.getvalue().encode('utf-8-sig'))
+    table('outcomes.csv', records)
+    table('standards-review.csv', review)
     table('topics.csv', [['编号', '学科', '年级', '知识点', '学习目标', '题数', '同科邻点', '跨科邻点']] + [[a, x['subject'], x['grade'], x['title'], x['goal'], q[a], len(same[a]), len(cross[a])] for a, x in t.items()])
     table('relations.csv', [['先修编号', '后续编号', '先修学科', '后续学科', '先修知识点', '后续知识点', '关系理由']] + [[a, b, t[a]['subject'], t[b]['subject'], t[a]['title'], t[b]['title'], why] for (a, b), why in edges.items()])
     paths = [['起点编号', '步序', '从', '到', '查阅方向', '出发知识点', '到达知识点', '到达学科', '原先修关系理由']]
@@ -58,7 +88,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。题数按题库记录统计。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。题数按题库记录统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题号。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     assert len(list(csv.reader(io.StringIO(z.read('topics.csv').decode('utf-8-sig'))))) == len(t) + 1

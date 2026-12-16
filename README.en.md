@@ -2,11 +2,11 @@
 
 [简体中文](README.md) · English
 
-## R411 · Nine-subject paths
+## R412 · Nine-subject paths
 
 The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,594 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
-`python tests/export_core_nine.py . core-nine.zip`
+R412 adds outcomes.csv with 4,362 registered learning outcomes and their question IDs. In standards-review.csv, 7,446 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.\n\n`python tests/export_core_nine.py . core-nine.zip`
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
