@@ -8,6 +8,7 @@ prompts = {}
 qt = {}
 t = {}
 q = collections.Counter()
+previews = collections.Counter()
 links = []
 for f in [root / 'curriculum.json', *sorted((root / 'subjects').glob('*.json'))]:
     d = json.loads(f.read_bytes())
@@ -16,7 +17,9 @@ for f in [root / 'curriculum.json', *sorted((root / 'subjects').glob('*.json'))]
             t[x['id']] = x
     prompts.update({x['id']: x['prompt'] for x in d.get('questions', []) if 'prompt' in x})
     qt.update({x['id']: x['topic'] for x in d.get('questions', [])})
-    q.update((x['topic'] for x in d.get('questions', [])))
+    for question in d.get('questions', []):
+        counts = previews if question.get('preview') else q
+        counts[question['topic']] += 1
     links.extend(d.get('links', []))
 same = collections.defaultdict(set)
 cross = collections.defaultdict(set)
@@ -150,7 +153,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     table('outcomes.csv', records)
     table('outcome-questions.csv', details)
     table('standards-review.csv', review)
-    table('topics.csv', [['编号', '学科', '年级', '知识点', '学习目标', '题数', '同科邻点', '跨科邻点']] + [[a, x['subject'], x['grade'], x['title'], x['goal'], q[a], len(same[a]), len(cross[a])] for a, x in t.items()])
+    table('topics.csv', [['编号', '学科', '年级', '知识点', '学习目标', '诊断题数', '同科邻点', '跨科邻点', '预览例题数']] + [[a, x['subject'], x['grade'], x['title'], x['goal'], q[a], len(same[a]), len(cross[a]), previews[a]] for a, x in t.items()])
     table('relations.csv', [['先修编号', '后续编号', '先修学科', '后续学科', '先修知识点', '后续知识点', '关系理由']] + [[a, b, t[a]['subject'], t[b]['subject'], t[a]['title'], t[b]['title'], why] for (a, b), why in edges.items()])
     paths = [['起点编号', '步序', '从', '到', '查阅方向', '出发知识点', '到达知识点', '到达学科', '原先修关系理由']]
     for start in t:
@@ -162,7 +165,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。题数按题库记录统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:

@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · English
 
-## R419 · Nine-subject paths
+## R420 · Nine-subject paths
 
 The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,645 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
@@ -17,6 +17,8 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 32 Chinese topics now link to their curriculum sections with one basic question and one transfer question each. Preparatory practice for whole-book reading still requires classroom observation.
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
+
+The nine subjects have 150,396 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 185,817 diagnostic questions and 73,013 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 
@@ -248,7 +250,7 @@ The snapshot has passed offline catalog and graph checks. [Browse 88 guides and 
 
 ## R347 baseline and update history
 
-The catalog has 36,821 knowledge points and developmental goals, 167,843 diagnostic questions, and 58,753 links across 23 domains. Of those links, 16,109 connect different subjects. The nine priority subjects have 100 registered topic and volume placements still awaiting paired questions.
+R347 had 36,821 knowledge points and developmental goals, 167,843 diagnostic questions, and 58,753 links across 23 domains. Of those links, 16,109 connect different subjects. The nine priority subjects have 100 registered topic and volume placements still awaiting paired questions.
 
 The latest update adds 225 textbook and original-source practice entries in English, Chinese, physics, and civics. It includes 168 new knowledge points, 450 new diagnostic questions, and 334 graph links, including 166 across subjects. Web sections are verified separately and do not count as printed textbook pages.
 

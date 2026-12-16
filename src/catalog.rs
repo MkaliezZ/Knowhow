@@ -3871,6 +3871,7 @@ mod tests {
             }
             if volume == "六年级下册" {
                 assert_eq!(selections.len(), 62);
+                assert!(selections.contains(&56) && selections.contains(&62));
                 assert!(selections.contains(&87) && selections.contains(&88));
             }
             assert_eq!(covered, lessons.collect(), "{volume}");
