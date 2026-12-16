@@ -4,6 +4,10 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R402 Practice by chapter
+
+[Find 101 practice pairs by book and page](handoff/windows/R402.md). Each entry links an existing basic question and a transfer question. Question and graph counts are unchanged. Across 17 subjects, 877 registered topic–edition–volume combinations still lack page-linked practice, down from 973. Five technology topics gained their first textbook placement, leaving 305 topics without a registered edition.
+
 ## R401 Reviewing textbook coverage
 
 A topic may have independent practice while still lacking exercises for a particular textbook. The [source inventory](handoff/windows/R401.md#english) separates these cases.
