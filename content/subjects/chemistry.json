@@ -101153,6 +101153,24 @@
       "unlocks": "chemistry.convert-between-ph-and-hydrogen-ion-concentration-using-a-base-ten-logarithm",
       "strength": "helpful",
       "reason": "把氢离子浓度的正值要求落实到分式符号上，可以同时找出同负与同正的区间，并区分数学定义域与近似模型的适用条件。"
+    },
+    {
+      "prerequisite": "math.locate-maximal-intervals-of-monotonicity-on-a-connected-graph",
+      "unlocks": "chemistry.identify-the-branch-of-a-nonmonotonic-conductivity-record-before-interpreting-a-reading",
+      "strength": "helpful",
+      "reason": "把电导率曲线在峰顶处分成上升段和下降段。过给定读数画水平线，若两段各有一个交点，就要结合测量先后才能选择对应状态。"
+    },
+    {
+      "prerequisite": "math.sets-union-intersection",
+      "unlocks": "chemistry.separate-the-first-dissociation-strength-from-the-number-of-proton-loss-stages",
+      "strength": "helpful",
+      "reason": "给同一批酸各做两张名单，一张按第一步电离强弱分组，一张按可电离的质子数分组。找两组的交集时要分别核对两个条件，不能用步数代替强弱。"
+    },
+    {
+      "prerequisite": "math.pepa-s2-induction-scope",
+      "unlocks": "chemistry.test-whether-a-single-crystal-model-can-account-for-two-independent-observations",
+      "strength": "helpful",
+      "reason": "若有人凭一项性质断定一种模型能解释晶体的全部性质，先写出该模型对另一项性质的预期。找到与预期冲突的结构证据，就能指出原判断的局限。"
     }
   ],
   "questions": [

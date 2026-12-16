@@ -112673,6 +112673,42 @@
       "unlocks": "geography.regional-connectivity-flow-asymmetry-and-interdependence",
       "strength": "helpful",
       "reason": "把区域联系中的双向流量分列成站点的入账与出账，既能还原库存，也能区分净变化与交往强度。"
+    },
+    {
+      "prerequisite": "physics.sk8u-eclipse-order",
+      "unlocks": "geography.eclipse-node-alignment-shadow-and-observer-location",
+      "strength": "helpful",
+      "reason": "先按光的传播方向标出哪个天体挡光、影子落在哪里，再检查月球是否靠近轨道交点。这样能解释为什么朔望时即使前后次序正确，也可能没有发生食。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-exchange",
+      "unlocks": "geography.test-whether-a-substitute-reduces-competition-for-the-original-land-resource",
+      "strength": "helpful",
+      "reason": "把总面积不变的土地账看作几栏之间的转账。棉田减少多少要与粮田和其他用途的增减相核对，只有转给粮田的部分才能直接计入新增粮田。"
+    },
+    {
+      "prerequisite": "math.survey-estimate-population-count-with-sample-proportion",
+      "unlocks": "geography.limit-a-resource-distribution-theory-to-the-observations-that-support-it",
+      "strength": "helpful",
+      "reason": "把早期调查过的沉积环境圈在图上，再与要讨论的全国范围比较。样区若漏掉另一类环境，样区内发现的比例就不能直接当作全国比例。"
+    },
+    {
+      "prerequisite": "biology.ecology-agroecosystem-nutrient-budget-and-regional-limits",
+      "unlocks": "geography.separate-a-high-harvest-year-from-a-long-run-cropland-capacity-record",
+      "strength": "helpful",
+      "reason": "把当季收获带走的养分、补入量和其他损失分栏记录。高产与养分净流失可能同时出现，判断持续产能还要对照多年耕地质量记录。"
+    },
+    {
+      "prerequisite": "chinese.align-multiple-source-claims-before-drawing-a-conclusion",
+      "unlocks": "geography.separate-an-awareness-event-from-measurements-of-coastal-change",
+      "strength": "helpful",
+      "reason": "给活动报道和岸线测量表分别标出日期、地点与测量对象。报道能证明活动发生过，要计算岸线变化还得找到同一基准下不同时点的位置记录。"
+    },
+    {
+      "prerequisite": "chinese.fact-opinion-language-evidence",
+      "unlocks": "geography.separate-a-warning-summary-from-a-recorded-environmental-event",
+      "strength": "helpful",
+      "reason": "在预警、现场记录和事后评估中分别圈出预计、已观察到和评价效果的语句。核对每句话所依据的时间和材料，避免把预计影响写成已发生的损失。"
     }
   ],
   "questions": [
