@@ -4,6 +4,12 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R392 English, geography and physics by page
+
+Does the location of an outfall tell us how cloudy the river is downstream? [Three worked examples](content/textbooks/cross-subject-practice-r392.md) distinguish sensations from readings, temperatures from differences and source locations from measured conditions.
+
+The [page index](content/textbooks/five-four-r392.md) adds 168 pairs of original questions covering 159 topics. Public previews cover grade 4 English (first term, pages 1–40), grade 6 geography (second term, 1–44), and grades 8 and 9 physics (first term, 1–42 each) in the five-four school system. [Scope and checks](handoff/windows/R392.md)
+
 ## R391 Reading physics graphs with quadratic functions
 
 If two curves differ by two grid squares at their peaks and troughs, has the whole curve shifted by two squares? [Four worked examples](content/textbooks/cross-subject-practice-r391.md) link variables, square ratios, vertical offsets and attainable maxima to physics.
