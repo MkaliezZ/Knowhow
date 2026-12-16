@@ -425198,7 +425198,7 @@
     {
       "id": "math.derive-a-quadratic-model-for-a-uniform-width-border.q2",
       "topic": "math.derive-a-quadratic-model-for-a-uniform-width-border",
-      "prompt": "一方形作业区边长 14 米，内侧沿四周设等宽通道，中央边长 10 米。通道宽多少米？",
+      "prompt": "正方形作业区边长 14 米，沿内侧四周铺等宽通道，中央剩下边长 10 米的正方形。通道宽多少米？",
       "hint": "被压缩的 4 米分在相对两边。",
       "feedback": "14−2x=10，所以 x=2 米。",
       "transfer": false,
@@ -425384,7 +425384,7 @@
     {
       "id": "math.recover-rectangle-dimensions-from-fixed-perimeter-and-area.q2",
       "topic": "math.recover-rectangle-dimensions-from-fixed-perimeter-and-area",
-      "prompt": "相邻两边的和为 11，积为 24。哪一对可作为两条边？",
+      "prompt": "一个矩形的两条邻边长度之和为 11，面积为 24。哪一对数可作为两条邻边的长度？",
       "hint": "两条边都要为正，同时满足和积。",
       "feedback": "3+8=11，3×8=24。",
       "transfer": false,
@@ -425987,7 +425987,7 @@
     {
       "id": "math.model-three-sided-enclosures-with-a-wall-and-check-both-layouts.q4",
       "topic": "math.model-three-sided-enclosures-with-a-wall-and-check-both-layouts",
-      "prompt": "同一模拟围栏已有候选（垂直，平行）为（3，14）或（7，6），但墙可占用的长度至多 10 米。选哪种？",
+      "prompt": "用一面墙和三段围栏围成矩形。两组候选尺寸按（垂直墙的边长，平行墙的边长）记录，单位为米，分别是（3，14）和（7，6）。可用墙长最多 10 米。应选哪组？",
       "hint": "限制的是沿墙那条边。",
       "feedback": "第一种需要沿墙 14 米而越界，第二种沿墙 6 米合适。",
       "transfer": true,
@@ -426746,7 +426746,7 @@
     {
       "id": "math.identify-a-return-time-separately-from-the-start-time-in-a-height-model.q4",
       "topic": "math.identify-a-return-time-separately-from-the-start-time-in-a-height-model",
-      "prompt": "虚构平台在 0≤t≤5 的高度为 h=10t−2t²。第几秒后回到起始高度 0？",
+      "prompt": "模拟高度 h=10t−2t²，其中 t 的单位为秒，0≤t≤5。除出发时刻外，何时高度再次为 0？",
       "hint": "将高度设为零，再保留开始之后的时刻。",
       "feedback": "2t(5−t)=0 得到 0 或 5，回到起点取 5 秒。",
       "transfer": true,
@@ -426773,7 +426773,7 @@
     {
       "id": "math.model-distance-before-a-stop-from-linearly-decreasing-speed.q2",
       "topic": "math.model-distance-before-a-stop-from-linearly-decreasing-speed",
-      "prompt": "在这类模拟规则下若 v=6−2t，第几秒停下？",
+      "prompt": "模拟装置从 t=0 开始沿直线减速，停车前的速度为 v=6−2t，t 以秒计，v 以米/秒计。从开始到速度首次为零需要多少秒？",
       "hint": "看何时速度第一次成为 0。",
       "feedback": "6−2t=0 解得 t=3。",
       "transfer": false,
@@ -427008,7 +427008,7 @@
     {
       "id": "math.model-distance-before-a-stop-from-linearly-decreasing-speed.q4",
       "topic": "math.model-distance-before-a-stop-from-linearly-decreasing-speed",
-      "prompt": "另一个模拟装置初速 8 米/秒，每秒减慢 2 米/秒。前 2 秒走多少米？",
+      "prompt": "一个模拟装置沿直线匀减速，初速度为 8 米/秒，每秒速度减小 2 米/秒。用这段时间首末速度的平均值计算，前 2 秒行进多少米？",
       "hint": "第 2 秒末的速度为 4，再用初末的平均乘时间。",
       "feedback": "平均速度 (8+4)/2=6 米/秒，两秒走 12 米。",
       "transfer": true,
@@ -427062,7 +427062,7 @@
     {
       "id": "math.translate-an-increasing-row-stack-into-a-triangular-total-model.q4",
       "topic": "math.translate-an-increasing-row-stack-into-a-triangular-total-model",
-      "prompt": "已知某个阶梯的每行从 2 开始，再逐行多一个，最末行 n 个。总数怎样写？",
+      "prompt": "用纸片排阶梯，第一行放 2 张，以后每行比上一行多 1 张，最后一行放 n 张（n≥2）。纸片总数怎样表示？",
       "hint": "与从第一行放 1 的常见模型相比，少了哪一行？",
       "feedback": "去掉原来第一行的一个，后面保持一样。",
       "transfer": true,
@@ -427092,9 +427092,9 @@
     {
       "id": "math.derive-a-cuboid-surface-equation-from-a-fixed-height-and-base-ratio.q2",
       "topic": "math.derive-a-cuboid-surface-equation-from-a-fixed-height-and-base-ratio",
-      "prompt": "高为 3 厘米，底边 x 和 2x 厘米的封闭盒表面积为 52 平方厘米。x 是多少厘米？",
+      "prompt": "封闭长方体盒高 3 厘米，底面长和宽分别为 2x 厘米和 x 厘米。已知表面积为 52 平方厘米，求 x 的正值。",
       "hint": "用 4x²+18x=52 后检查正根。",
-      "feedback": "x=2 给 16+36=52；二次式另一个根是负数，不能作为长度。",
+      "feedback": "表面积为 2(2x²+6x+3x)=52。整理得 (2x+13)(x−2)=0。舍去负根，得 x=2。",
       "transfer": false,
       "type": "number",
       "value": 2.0,
@@ -427119,7 +427119,7 @@
     {
       "id": "math.derive-a-cuboid-surface-equation-from-a-fixed-height-and-base-ratio.q4",
       "topic": "math.derive-a-cuboid-surface-equation-from-a-fixed-height-and-base-ratio",
-      "prompt": "两个设计都用同一个 x 为底边比例参数，高固定。有人把表面积式中的 2pqx² 错写成 2pqx，为什么会改变模型？",
+      "prompt": "封闭长方体盒的底面长、宽分别为 px、qx，高固定，p、q 为正常数。有人把两个底面的总面积 2pqx² 写成 2pqx。怎样解释错误？",
       "hint": "区分底面计算的乘法与底面个数。",
       "feedback": "一块底面面积为 (px)(qx)=pqx²，两块底才是 2pqx²。",
       "transfer": true,
@@ -429059,9 +429059,9 @@
     {
       "id": "math.recover-a-quadratic-rule-from-three-distinct-inputs.q2",
       "topic": "math.recover-a-quadratic-rule-from-three-distinct-inputs",
-      "prompt": "用同样的三组数据 f(0)=2、f(1)=6、f(−1)=4，b 是多少？",
+      "prompt": "已知二次函数 f(x)=ax²+bx+c 满足 f(0)=2、f(1)=6、f(−1)=4。一次项系数 b 是多少？",
       "hint": "用 f(1) 减 f(−1)，使平方项消去。",
-      "feedback": "6−4=2b，得到 b=1。",
+      "feedback": "f(1)−f(−1)=(a+b+c)−(a−b+c)=2b。代入 6−4=2，得 b=1。",
       "transfer": false,
       "type": "number",
       "value": 1.0,
@@ -431859,7 +431859,7 @@
     {
       "id": "math.check-an-idealized-rectangular-load-against-both-sides-of-an-arch.q2",
       "topic": "math.check-an-idealized-rectangular-load-against-both-sides-of-an-arch",
-      "prompt": "模拟拱高 y=9−x²。矩形上沿高为 6，左、右角横坐标为 −1、2。两角都在拱下吗？",
+      "prompt": "拱线为 y=9−x²，矩形上边的两个端点为 (−1,6) 和 (2,6)。两点是否都严格位于拱线下方？",
       "hint": "分别代入两角横坐标。",
       "feedback": "左端拱高 8，右端只有 5，右角超出。",
       "transfer": false,
@@ -431889,7 +431889,7 @@
     {
       "id": "math.check-an-idealized-rectangular-load-against-both-sides-of-an-arch.q4",
       "topic": "math.check-an-idealized-rectangular-load-against-both-sides-of-an-arch",
-      "prompt": "拱线 y=16−x²，模拟矩形居中、宽 4，高 12。题设要求留正间隙。是否满足？",
+      "prompt": "拱线为 y=16−x²。矩形底边在 x 轴上，中点为原点，宽 4、高 12，向上延伸。若顶边各点与拱线之间必须留有正的竖直间隙，是否满足？",
       "hint": "正间隙意味着拱高必须严格超过物体顶部。",
       "feedback": "两角 x=±2 的拱高均为 12，与顶部相等，达不到正间隙条件。",
       "transfer": true,
@@ -432092,7 +432092,7 @@
     {
       "id": "math.test-a-quadratic-model-of-stopping-distance-against-simulated-observations.q2",
       "topic": "math.test-a-quadratic-model-of-stopping-distance-against-simulated-observations",
-      "prompt": "同一模型 d=0.75v²，当模拟速度从 2 增到 4，理论距离怎样？",
+      "prompt": "模拟距离 d 与速度 v 满足 d=0.75v²。速度由 2 增到 4，理论距离变为原来的几倍？",
       "hint": "速度倍数要平方。",
       "feedback": "速度乘 2，使速度平方以及距离都乘 4。",
       "transfer": false,
@@ -432634,7 +432634,7 @@
     {
       "id": "math.separate-a-parabolic-profile-from-its-optical-focus-in-a-supplied-diagram.q2",
       "topic": "math.separate-a-parabolic-profile-from-its-optical-focus-in-a-supplied-diagram",
-      "prompt": "给定图中的抛物线开口向上。若只问曲线上最低位置，应找哪一个？",
+      "prompt": "一条二次函数的抛物线开口向上，对称轴上另有一个不在曲线上的反射光线会聚点。要找曲线上纵坐标最小的点，应找哪一个点？",
       "hint": "题目问的是图线上取到的最小高度。",
       "feedback": "开口向上的曲线在顶点取得最低值。",
       "transfer": false,
@@ -432664,9 +432664,9 @@
     {
       "id": "math.separate-a-parabolic-profile-from-its-optical-focus-in-a-supplied-diagram.q4",
       "topic": "math.separate-a-parabolic-profile-from-its-optical-focus-in-a-supplied-diagram",
-      "prompt": "有人把图上反射集合点当成抛物线的最大值点。怎样用图排除？",
+      "prompt": "一条开口向下的抛物线与对称轴交于 V。反射光线在轴上另一点 F 会聚。有人说 F 是抛物线的最高点，怎样检查？",
       "hint": "要读最大值应查看图线上可取的点。",
-      "feedback": "最大值出现在开口向下的顶点；反射集合点描述的是不同的图形关系。",
+      "feedback": "抛物线与对称轴只有一个交点 V，F 与 V 不同，所以 F 不在曲线上。开口向下时顶点 V 才是最高点。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -432694,7 +432694,7 @@
     {
       "id": "math.use-equal-step-second-differences-to-test-and-recover-quadratic-curvature.q2",
       "topic": "math.use-equal-step-second-differences-to-test-and-recover-quadratic-curvature",
-      "prompt": "假定表中 y 来自二次函数，等步长为 1，连续两段的输出差为 2 和 8。二次项系数是多少？",
+      "prompt": "二次函数 y=ax²+bx+c 的输入依次为 x、x+1、x+2。用后一项输出减前一项输出，两次所得的差依次为 2 和 8。求二次项系数 a。",
       "hint": "用二阶差除以 2。",
       "feedback": "二阶差是 8−2=6，等于 2a，故 a=3。",
       "transfer": false,
@@ -432721,7 +432721,7 @@
     {
       "id": "math.use-equal-step-second-differences-to-test-and-recover-quadratic-curvature.q4",
       "topic": "math.use-equal-step-second-differences-to-test-and-recover-quadratic-curvature",
-      "prompt": "一组样本在 x=0、1、3、5 记录输出。有人对相邻输出求两次差后直接用结果除以 2 求 a。哪里需要检查？",
+      "prompt": "二次函数 y=ax²+bx+c 的一组样本在 x=0、1、3、5 处记录输出。有人直接用前 3 个输出的二阶差除以 2 求 a。这个方法的问题在哪里？",
       "hint": "核对 0 到 1、1 到 3 的横向间隔。",
       "feedback": "二阶差公式要求使用等步长的输入，且除数需要包含 h²。",
       "transfer": true,
@@ -433943,7 +433943,7 @@
     {
       "id": "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area.q4",
       "topic": "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area",
-      "prompt": "两个轴平行矩形有共同顶点原点，正对角点都在同一个 y=k/x 的第一象限分支上。两个矩形一高一矮，哪项成立？",
+      "prompt": "两个矩形的边分别平行于坐标轴，都以原点为一个顶点。与原点相对的顶点均在 y=k/x（k>0）的第一象限分支上。两个矩形的面积有什么关系？",
       "hint": "高度改变时还要看宽的变化。",
       "feedback": "两矩形分别用各自的横纵坐标相乘，乘积同为 k。",
       "transfer": true,
@@ -435415,7 +435415,7 @@
     {
       "id": "math.infer-fluid-density-from-an-idealized-floats-submerged-depth.q2",
       "topic": "math.infer-fluid-density-from-an-idealized-floats-submerged-depth",
-      "prompt": "纸面练习给浮体 m=6 g，截面积 A=2 cm²，测得浸入 h=2.5 cm。计算液体密度是多少？",
+      "prompt": "一个竖直漂浮的等截面柱体满足 ρAh=m，其中 ρ 为液体密度，A 为水平截面积，h 为浸入深度，m 为质量。已知 m=6 g、A=2 cm²、h=2.5 cm，求 ρ（单位为 g/cm³）。",
       "hint": "用 ρAh=m 解 ρ。",
       "feedback": "排开体积 5 cm³，密度为 6÷5=1.2。",
       "transfer": false,
@@ -435529,7 +435529,7 @@
     {
       "id": "math.derive-diagonal-pixel-density-using-a-fixed-resolution-and-a-length-unit.q2",
       "topic": "math.derive-diagonal-pixel-density-using-a-fixed-resolution-and-a-length-unit",
-      "prompt": "已知对角线上约有 1500 个等效像素，对角线长 15 英寸。像素密度是多少？",
+      "prompt": "屏幕对角线上约有 1500 个等效像素，对角线长 15 英寸。按每英寸像素数计算，像素密度约为多少 PPI？",
       "hint": "每英寸密度用对角像素数除以英寸数。",
       "feedback": "1500÷15=100。",
       "transfer": false,
@@ -436386,9 +436386,9 @@
     {
       "id": "math.infer-a-feasible-symmetric-ramp-duration-from-an-idealized-rail-distance.q2",
       "topic": "math.infer-a-feasible-symmetric-ramp-duration-from-an-idealized-rail-distance",
-      "prompt": "虚构模型 T=0.5 h，V=240 km/h，D=96 km。两端各用多少分钟？",
+      "prompt": "一列模拟列车从静止匀加速到巡航速度 V，最后匀减速至停止，中间以 V 匀速运行。加速、减速各用 u 小时，总运行时间为 T 小时，路程 D=V(T−u)。已知 T=0.5 小时、V=240 千米/小时、D=96 千米，加速和减速各用多少分钟？",
       "hint": "u=T−D/V，然后把小时乘 60。",
-      "feedback": "0.5−96÷240=0.1 h，也就是 6 分钟。",
+      "feedback": "两端平均速度都是 V/2，路程合计 Vu。加上巡航段 V(T−2u) 得 D=V(T−u)。所以 u=0.5−96÷240=0.1 小时，即 6 分钟。",
       "transfer": false,
       "type": "number",
       "value": 6.0,
@@ -436413,7 +436413,7 @@
     {
       "id": "math.infer-a-feasible-symmetric-ramp-duration-from-an-idealized-rail-distance.q4",
       "topic": "math.infer-a-feasible-symmetric-ramp-duration-from-an-idealized-rail-distance",
-      "prompt": "两条虚构记录的 T、V 一样，甲的模拟里程更短。若两份都满足同一对称分段假设，哪一份的 u 更大？",
+      "prompt": "甲乙都按 D=V(T−u) 计算模拟里程 D，其中 T 为总运行时间，V 为正的巡航速度，起步加速、终点减速各用 u 小时，0≤2u≤T。两车 T、V 相同，甲的里程较短，哪辆车的 u 更大？",
       "hint": "将 V、T 当作固定，看 D=V(T−u) 随哪个输入变。",
       "feedback": "u 增大使原本全速的部分变短，所以相同 T、V 下 D 更小。",
       "transfer": true,
@@ -437084,7 +437084,7 @@
     {
       "id": "math.reject-inconsistent-rotation-correspondences-even-when-radii-match.q2",
       "topic": "math.reject-inconsistent-rotation-correspondences-even-when-radii-match",
-      "prompt": "已验证 A 绕 O 逆时针转 90° 得 A′。B 与 B′ 到 O 等距，B′ 在从 OB 向顺时针 90° 的位置。怎样判断？",
+      "prompt": "点 A、B 均不与 O 重合。A 绕 O 逆时针旋转 90° 到 A′。已知 OB=OB′，射线 OB 顺时针旋转 90° 与 OB′ 重合。B′ 能否由 B 按照 A 的同一次旋转得到？",
       "hint": "比较两个有向转角能否重合。",
       "feedback": "九十度的两个方向分别到达相反射线，因此仅等距不能让第二对通过检查。",
       "transfer": false,
@@ -439473,7 +439473,7 @@
     {
       "id": "math.test-diagonal-reflection-axes-of-a-reciprocal-graph-by-substitution.q2",
       "topic": "math.test-diagonal-reflection-axes-of-a-reciprocal-graph-by-substitution",
-      "prompt": "若（3，−4）在 xy=−12 上，关于 y=−x 的像是什么？",
+      "prompt": "曲线 xy=−12 上的点 (3,−4) 关于直线 y=−x 的对称点坐标是什么？",
       "hint": "沿 y=−x 反射要先交换两个坐标，再同时取反。",
       "feedback": "得到 (−(−4),−3)=(4,−3)，乘积保持 −12。",
       "transfer": false,
@@ -443786,7 +443786,7 @@
     {
       "id": "math.measure-directional-width-with-two-parallel-support-lines.q2",
       "topic": "math.measure-directional-width-with-two-parallel-support-lines",
-      "prompt": "一只正方形边长为 8。夹板先平行于边，再改为平行于对角线。宽度相等吗？",
+      "prompt": "边长为 8 的正方形被两条平行支撑线夹住。支撑线分别平行于正方形的一边和一条对角线时，两次测得的宽度相等吗？",
       "hint": "看第二种夹板各贴哪两个相对顶点。",
       "feedback": "平行于边时宽为 8；平行于一条对角线时，两支撑线间距为与它垂直的另一条对角线长 8√2。",
       "transfer": false,
@@ -443876,7 +443876,7 @@
     {
       "id": "math.build-a-reuleaux-triangle-and-derive-its-perimeter-from-three-arcs.q4",
       "topic": "math.build-a-reuleaux-triangle-and-derive-its-perimeter-from-three-arcs",
-      "prompt": "某莱洛三角形宽为 8 cm。想找一个同宽的圆形模型。该圆半径和周长分别是什么？",
+      "prompt": "一个等宽图形在任一方向上的宽度都是 8 cm。若换成同宽的圆，圆的半径和周长分别是多少？",
       "hint": "圆的方向宽度为直径。",
       "feedback": "半径是宽度的一半。周长为 π×8，与三条 60° 圆弧组成的边界长度相同。",
       "transfer": true,
@@ -443906,7 +443906,7 @@
     {
       "id": "math.distinguish-constant-axle-height-from-constant-gap-in-a-rolling-model.q2",
       "topic": "math.distinguish-constant-axle-height-from-constant-gap-in-a-rolling-model",
-      "prompt": "正方形纸片在一条边完全贴地与一个顶点朝下且对角线竖直时，哪种姿态中心更高？",
+      "prompt": "将正方形纸片竖直放置。先让一条边贴在水平地面上，再改为一个顶点着地且一条对角线竖直。哪种摆法下纸片中心离地更高？",
       "hint": "分别取边长的一半和对角线的一半。",
       "feedback": "对角线长于边，顶点朝下的中心高是半条对角线，因此更高。",
       "transfer": false,
@@ -449011,7 +449011,7 @@
     {
       "id": "math.locate-the-center-of-a-circular-paper-disk-with-two-right-angle-placements.q4",
       "topic": "math.locate-the-center-of-a-circular-paper-disk-with-two-right-angle-placements",
-      "prompt": "一次摆放中，三角尺的一边沿圆周的切线方向，只接触顶点 P。该步如何修正？",
+      "prompt": "用直角三角尺在圆形纸片上找直径。直角顶点 P 在圆周上，计划让两条直角边各与圆周再交于一点。现在其中一边沿着 P 处的切线，只有 P 一个交点。怎样调整？",
       "hint": "两边应各提供一个不同于 P 的端点。",
       "feedback": "切向的一边没有第二交点，无法构造以 P 为顶点、两端都在圆上的非退化直角。",
       "transfer": true,
@@ -449161,7 +449161,7 @@
     {
       "id": "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector.q2",
       "topic": "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector",
-      "prompt": "由弧 BM 与 MC 相等，可进一步推出哪个线段关系？",
+      "prompt": "同一个圆上的点 B、M、C 互不相同。若劣弧 BM 与劣弧 MC 等长，可以推出哪两条弦等长？",
       "hint": "关注两条等弧各自所对的弦。",
       "feedback": "同圆等弧所对弦等长，分别为 BM 和 MC。",
       "transfer": false,
@@ -451062,9 +451062,9 @@
     {
       "id": "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides.q2",
       "topic": "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides",
-      "prompt": "一个直角三角形绕斜边所在直线旋转。从直角顶点向斜边作垂线。该垂线段扫出什么？",
+      "prompt": "直角三角形绕斜边所在直线旋转一周。从直角顶点向斜边作高，这条高线段扫出的区域是什么？",
       "hint": "观察顶点到旋转轴的垂距。",
-      "feedback": "垂线从轴转到半径长度时填满一个圆盘，位于两锥连接处。",
+      "feedback": "垂足在旋转轴上不动，高线段绕垂足扫出一个圆盘。这个圆盘是两侧圆锥共用的底面。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -451092,7 +451092,7 @@
     {
       "id": "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides.q4",
       "topic": "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides",
-      "prompt": "共底双锥的外表面只包含两锥侧面，共底半径 3、两母线分别为 5 和 7。外表面积是多少？",
+      "prompt": "两个直圆锥共用半径为 3 的底面，母线长分别为 5、7。已知圆锥侧面积为 π 乘底面半径再乘母线长。只计两个侧面，组合体外表面积是多少？",
       "hint": "共用圆盘在实体内部，不计到外表面。",
       "feedback": "侧面积合为 π×3×5+π×3×7=36π。",
       "transfer": true,
@@ -451542,7 +451542,7 @@
     {
       "id": "math.divide-a-circle-into-four-eight-or-sixteen-equal-arcs-by-angle-bisection.q4",
       "topic": "math.divide-a-circle-into-four-eight-or-sixteen-equal-arcs-by-angle-bisection",
-      "prompt": "每轮把当前所有圆心角一分为二。从四等分出发，经过两轮后能得到哪结果？",
+      "prompt": "先把圆周四等分，每轮都把现有的每个圆心角平分一次。再做两轮后，圆周被等分成几份，每份圆心角是多少？",
       "hint": "每一轮都让段数乘 2。",
       "feedback": "段数变为 4×2×2=16；原来的 90° 连续除以 2 两次即 22.5°。",
       "transfer": true,
@@ -454074,7 +454074,7 @@
     {
       "id": "math.prove-the-radius-to-the-tangent-point-perpendicular-by-uniqueness-of-contact.q4",
       "topic": "math.prove-the-radius-to-the-tangent-point-perpendicular-by-uniqueness-of-contact",
-      "prompt": "题设明确 AB 是圆在 T 处的切线，求证 OT⊥AB。学生说“须先另证垂直才可用切线性质”。怎么判断？",
+      "prompt": "已知 AB 是圆 O 在 T 处的切线，要证明 OT⊥AB。有人认为必须先另证垂直才能用切线性质。这一判断正确吗？",
       "hint": "区分判定与性质给出的方向。",
       "feedback": "性质从相切推出垂直；判定在给定过圆周点并已知垂直时反向推出相切。",
       "transfer": true,
@@ -455707,7 +455707,7 @@
     {
       "id": "math.find-the-symmetry-axis-and-angle-bisectors-of-a-two-tangent-figure.q2",
       "topic": "math.find-the-symmetry-axis-and-angle-bisectors-of-a-two-tangent-figure",
-      "prompt": "从 P 引出的两切线夹角 ∠APB=76°。∠APO 等于多少度？",
+      "prompt": "从圆 O 外一点 P 引两条切线 PA、PB，切点为 A、B。若 ∠APB=76°，∠APO 是多少度？",
       "hint": "圆心与 P 的连线平分夹角。",
       "feedback": "∠APO 为 76° 的一半，即 38°。",
       "transfer": false,
@@ -455764,9 +455764,9 @@
     {
       "id": "math.relate-the-angle-between-two-tangents-to-the-central-angle-at-their-contact-points.q2",
       "topic": "math.relate-the-angle-between-two-tangents-to-the-central-angle-at-their-contact-points",
-      "prompt": "∠APB=40° 时，较小圆心角 ∠AOB 是多少？",
+      "prompt": "从圆 O 外的点 P 引切线 PA、PB，切点分别为 A、B。若 ∠APB=40°，较小的圆心角 ∠AOB 是多少度？",
       "hint": "外点角与较小圆心角之和为 180°。",
-      "feedback": "用 180°−40° 得到 140°。",
+      "feedback": "半径 OA、OB 分别垂直于 PA、PB。四边形 OAPB 的内角和为 360°，所以 ∠AOB=360°−90°−90°−40°=140°。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -457015,7 +457015,7 @@
     {
       "id": "math.derive-a-fixed-product-for-intercepts-of-a-moving-tangent-between-parallel-tangents.q2",
       "topic": "math.derive-a-fixed-product-for-intercepts-of-a-moving-tangent-between-parallel-tangents",
-      "prompt": "理想模型中圆半径 6 cm，一侧截长为 4 cm。另一侧截长是多少厘米？",
+      "prompt": "一个圆的切线模型中，两段正截长 x、y 与半径 r 满足 x/r=r/y。若 r=6 cm，x=4 cm，求 y 的厘米数。",
       "hint": "两段的乘积等于半径的平方。",
       "feedback": "由 4y=36 得 y=9 cm。",
       "transfer": false,
@@ -457042,7 +457042,7 @@
     {
       "id": "math.derive-a-fixed-product-for-intercepts-of-a-moving-tangent-between-parallel-tangents.q4",
       "topic": "math.derive-a-fixed-product-for-intercepts-of-a-moving-tangent-between-parallel-tangents",
-      "prompt": "保持圆半径 5，一次记录为 x=2、y=12.5，另一次为 x=4、y=6.4。哪一条符合固定乘积？",
+      "prompt": "同一切线模型要求正截长 x、y 的乘积等于半径的平方。半径为 5，记录一为 x=2、y=12.5，记录二为 x=4、y=6.4。哪条记录符合要求？",
       "hint": "分别与 r² 作精确比较。",
       "feedback": "第一条给 25，第二条给 25.6。增减趋势不能替代固定乘积检验。",
       "transfer": true,
@@ -457908,7 +457908,7 @@
     {
       "id": "math.use-the-line-of-centers-as-the-perpendicular-bisector-of-a-common-chord.q2",
       "topic": "math.use-the-line-of-centers-as-the-perpendicular-bisector-of-a-common-chord",
-      "prompt": "连心线为 x 轴，一个公共点为（3，4）。另一公共点是哪一点？",
+      "prompt": "两个相交圆的连心线为 x 轴，其中一个交点为 (3,4)。另一个交点的坐标是什么？",
       "hint": "关于连心线反射。",
       "feedback": "横坐标不变、纵坐标取反，得到（3，−4）。",
       "transfer": false,
@@ -457968,7 +457968,7 @@
     {
       "id": "math.derive-feasible-center-distance-ranges-for-two-moving-circles.q2",
       "topic": "math.derive-feasible-center-distance-ranges-for-two-moving-circles",
-      "prompt": "半径 8 与 5 的两圆，要求至少一个公共点且允许相切。哪项正确？",
+      "prompt": "两个圆的半径分别为 8 和 5，圆心距为 d。若两圆至少有一个公共点，允许相切，d 应满足什么条件？",
       "hint": "“至少”同时容纳一个和两个。",
       "feedback": "两端相切，中间相交，故把两个等号都纳入。",
       "transfer": false,
@@ -458859,7 +458859,7 @@
     {
       "id": "math.justify-the-largest-inside-triangle-circle-using-a-distance-weighted-area-bound.q2",
       "topic": "math.justify-the-largest-inside-triangle-circle-using-a-distance-weighted-area-bound",
-      "prompt": "三角形面积为 120，半周长为 30。在它内部放的任意圆盘半径不可能超过多少？",
+      "prompt": "三角形的面积 S=120，半周长 s=30。已知三角形内任一圆盘的半径 r 都满足 rs≤S。由此得到的半径上界是多少？",
       "hint": "用 S≥st 解 t 的上界。",
       "feedback": "120≥30t 给 t≤4，而内切圆可恰好达到 4。",
       "transfer": false,
@@ -458889,7 +458889,7 @@
     {
       "id": "math.justify-the-largest-inside-triangle-circle-using-a-distance-weighted-area-bound.q4",
       "topic": "math.justify-the-largest-inside-triangle-circle-using-a-distance-weighted-area-bound",
-      "prompt": "已经证明任何可行圆半径都不超过 S/s。要完整证明这个数是最大值，还应给哪一步？",
+      "prompt": "设三角形面积为 S，半周长为 s。已经证明放在三角形内的圆盘半径都不超过 S/s。要证明 S/s 是可以达到的最大值，还需要哪一步？",
       "hint": "最大值需要一个可行例子取到上界。",
       "feedback": "内切半径满足 S=sr，内切圆符合三边约束，所以确有一个圆达到该值。",
       "transfer": true,
@@ -459411,7 +459411,7 @@
     {
       "id": "math.construct-a-circumscribed-regular-polygon-from-tangents-at-equal-arc-points.q2",
       "topic": "math.construct-a-circumscribed-regular-polygon-from-tangents-at-equal-arc-points",
-      "prompt": "为作外切多边形的一条边，已经知道其切点 T。应过 T 作哪条线？",
+      "prompt": "要给圆心为 O 的圆作外切多边形，已知一条边的切点是 T。应过 T 作怎样的直线？",
       "hint": "半径到切点与切线成直角。",
       "feedback": "通过 T 且垂直半径的唯一直线是切线，可成为外切多边形的一条边线。",
       "transfer": false,
@@ -459441,7 +459441,7 @@
     {
       "id": "math.construct-a-circumscribed-regular-polygon-from-tangents-at-equal-arc-points.q4",
       "topic": "math.construct-a-circumscribed-regular-polygon-from-tangents-at-equal-arc-points",
-      "prompt": "为什么相邻各对切线形成的外切图有相同内角？",
+      "prompt": "把圆周等分成 n 份（n≥3），过每个分点作切线。为什么相邻切线围成的外切多边形各内角相等？",
       "hint": "围绕 O 旋转会把一条半径及其垂线一并变换。",
       "feedback": "每条切线匹配到下一条，由它们交出的角也逐一对应。旋转保持角大小。",
       "transfer": true,
@@ -460830,7 +460830,7 @@
     {
       "id": "math.step-off-a-circles-radius-as-six-equal-hexagon-chords-with-a-compass.q4",
       "topic": "math.step-off-a-circles-radius-as-six-equal-hexagon-chords-with-a-compass",
-      "prompt": "如果把开口改成原圆直径并用相同步骤截取，能得到六个不同分点吗？",
+      "prompt": "要在圆周上连续截取等长的弦来确定正六边形的六个顶点。若把圆规开口误设为该圆的直径，每次从上一个分点继续截取，能得到六个不同分点吗？",
       "hint": "最长弦的两个端点是什么关系？",
       "feedback": "截直径得到的两点相差半圈，沿原圆只能在两个端点之间往返。",
       "transfer": true,
@@ -461070,7 +461070,7 @@
     {
       "id": "math.derive-a-regular-octagon-by-equating-cut-edges-with-remaining-square-edges.q4",
       "topic": "math.derive-a-regular-octagon-by-equating-cut-edges-with-remaining-square-edges",
-      "prompt": "剪掉四个同样的等腰直角小三角形，每个直角边为 x。剩余面积如何算？",
+      "prompt": "从边长 L 的正方形四角各剪去一个直角边长均为 x 的等腰直角三角形，四块互不重叠。剩余面积怎样表示？",
       "hint": "先求单个三角形 x²/2，再乘四。",
       "feedback": "剪掉的总面积为 2x²，原正方形面积 L² 减去它。",
       "transfer": true,
@@ -461247,7 +461247,7 @@
     {
       "id": "math.bound-pi-from-perimeters-of-inscribed-and-circumscribed-regular-polygons.q4",
       "topic": "math.bound-pi-from-perimeters-of-inscribed-and-circumscribed-regular-polygons",
-      "prompt": "只有一个内接多边形的周长。能单独用它证明某个严格上界吗？",
+      "prompt": "已知圆的内接正多边形周长 p 小于圆周长 C。只使用 p<C 这一条不等式，能否给出 C 的有限上界？",
       "hint": "区分被夹区间的左端和右端来源。",
       "feedback": "内接周长低于圆周长，单独能证实下界；它本身不限制圆周长离下界有多远。",
       "transfer": true,
@@ -461277,7 +461277,7 @@
     {
       "id": "math.report-certified-decimal-precision-from-an-interval-for-pi.q2",
       "topic": "math.report-certified-decimal-precision-from-an-interval-for-pi",
-      "prompt": "两个经证明的范围为 (3.13,3.18) 和 (3.14,3.15)。合并后可报告哪个较强区间？",
+      "prompt": "同一个实数同时满足 3.13<x<3.18 和 3.14<x<3.15。合并这两个条件，x 的取值区间是什么？",
       "hint": "取两区间的公共部分。",
       "feedback": "较大的下界是 3.14，较小的上界是 3.15，两条件合成较窄范围。",
       "transfer": false,
@@ -461809,7 +461809,7 @@
     {
       "id": "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points.q2",
       "topic": "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points",
-      "prompt": "五等分取步长 2，从 0 走得到哪条完整闭合路径？",
+      "prompt": "在圆周上把五个等分点依次编号 0 至 4。从 0 出发，每次沿编号增加的方向走两格并连接起点和落点，超过 4 后回到 0 继续计数。第一次回到起点的完整路径是哪一条？",
       "hint": "跨过最大编号后按 5 绕回。",
       "feedback": "依次加 2 取余得到 2、4、1、3、0，五点全部走遍。",
       "transfer": false,
@@ -461839,7 +461839,7 @@
     {
       "id": "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points.q4",
       "topic": "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points",
-      "prompt": "八等分取步长 2，最先从 0 起笔。如何描述按这一规则组成的完整图案？",
+      "prompt": "把圆周上的八个等分点依次编号 0 至 7。从 0 开始，每次沿同一方向跨两格连线。每次闭合后从尚未经过的点重新开始。全部点都经过后，形成什么图案？",
       "hint": "先列 0→2→4→6→0，再看看还剩哪些点。",
       "feedback": "第一组四个点每隔 90°，第二组也是四个点且整体转过 45°，因而得到两个正方形。",
       "transfer": true,
@@ -462202,9 +462202,9 @@
     {
       "id": "math.find-the-peak-of-a-discrete-route-load-by-balancing-the-two-stop-counts.q2",
       "topic": "math.find-the-peak-of-a-discrete-route-load-by-balancing-the-two-stop-counts",
-      "prompt": "理想线路共有 7 站，所有前后站对恰寄 1 箱。按先卸后装，最低容量应能容纳多少箱？",
+      "prompt": "一条单向线路有 7 站。任意两个不同的站之间，都恰有 1 箱货从较早的站运到较晚的站。每站先卸后装。车厢至少要能同时装多少箱？",
       "hint": "比较 k=3、k=4 时的乘积。",
-      "feedback": "两个最接近 3.5 的整数给出 3×4 或 4×3，峰值为 12 箱。",
+      "feedback": "驶离第 k 站时，出发站有 k 种选择，到达站有 7−k 种选择，车上有 k(7−k) 箱。取 k=3 或 4 时最多，均为 12 箱。",
       "transfer": false,
       "type": "number",
       "value": 12.0,
@@ -463990,7 +463990,7 @@
     {
       "id": "math.compare-sight-angles-for-one-chord-using-a-reference-circle-and-an-exterior-angle.q4",
       "topic": "math.compare-sight-angles-for-one-chord-using-a-reference-circle-and-an-exterior-angle",
-      "prompt": "参考圆弧阈值为 60°，一观察点落在弦 AB 另一侧。能只比较它在圆内外便沿用当前 60° 阈值吗？",
+      "prompt": "在弦 AB 一侧选取过 A、B 的参考圆弧，弧上观察点看 AB 的视角是 60°。换到 AB 另一侧后，能否只看新点在原圆内还是圆外，就沿用同一条 60° 的比较规则？",
       "hint": "弦的两侧对应两个不同的截弧。",
       "feedback": "对侧的参考弧视角与 60° 互补。先统一所在侧，才能比较内外与当前阈值。",
       "transfer": true,
@@ -464095,7 +464095,7 @@
     {
       "id": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle.q2",
       "topic": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle",
-      "prompt": "路线平行于球门 AB，且与 AB 的中垂线交于 C。过 A、B、C 的参考圆为什么在 C 处与路线相切？",
+      "prompt": "一条直线路线平行于球门所在直线 AB，且不与它重合。路线与 AB 的中垂线交于 C。过 A、B、C 的圆的圆心为 O。为什么路线在 C 处与圆相切？",
       "hint": "路线平行于 AB。",
       "feedback": "OC 沿 AB 中垂线，因此垂直路线。C 在圆周，满足切线判定。",
       "transfer": false,
@@ -464125,9 +464125,9 @@
     {
       "id": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle.q4",
       "topic": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle",
-      "prompt": "同一路线上两点到这条球门中垂线的垂距分别是 2 和 5。哪点看到的球门角较大？",
+      "prompt": "在一条与球门所在直线 AB 平行且不重合的直线路线上，P、Q 到 AB 中垂线的距离分别为 2 米、5 米。比较 ∠APB 与 ∠AQB，哪个观察点的视角更大？",
       "hint": "通过球门两端与垂距为 2 的点画圆。",
-      "feedback": "该圆沿平行路线关于中垂线对称截下横向范围。垂距 5 的点超出这个范围，处在圆外，视角更小。",
+      "feedback": "过 A、B、P 作圆，圆心在 AB 中垂线上。圆与路线的两个交点关于中垂线对称，均距中垂线 2 米。Q 在圆外且与 P 在 AB 同侧，因此 ∠AQB 较小。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -464155,7 +464155,7 @@
     {
       "id": "math.distinguish-an-attained-straight-view-angle-from-a-limit-when-a-route-crosses-the-goal-interior.q2",
       "topic": "math.distinguish-an-attained-straight-view-angle-from-a-limit-when-a-route-crosses-the-goal-interior",
-      "prompt": "路线与球门所在直线相交，交点 Q 落在 B 的外侧延长线上。能沿用交点处视角为 180° 的结论吗？",
+      "prompt": "球门两端为 A、B，路线与球门所在直线交于 Q，且 A、B、Q 依次共线。此处的视角 ∠AQB 仍是 180° 吗？",
       "hint": "先检查 Q 是否位于线段 AB 里面。",
       "feedback": "延长线上的 Q 看向两端时射线同向。要另找最大点，不能照搬线段内部的平角。",
       "transfer": false,
@@ -464185,7 +464185,7 @@
     {
       "id": "math.distinguish-an-attained-straight-view-angle-from-a-limit-when-a-route-crosses-the-goal-interior.q4",
       "topic": "math.distinguish-an-attained-straight-view-angle-from-a-limit-when-a-route-crosses-the-goal-interior",
-      "prompt": "某训练规定离球门线必须至少 1 m。路线与球门开线段相交，且可接近到规定边界。还能说允许视角一定可逼近 180° 吗？",
+      "prompt": "一条直线路线穿过球门线段 AB 的内部，但规定观察点到直线 AB 的距离至少为 1 m。对固定的有限长球门，还能让视角任意接近 180° 吗？",
       "hint": "限制的是可用路段，不是整条几何直线。",
       "feedback": "离球门线至少 1 m 排除了交点附近的一段。原来从允许点逼近 Q 的条件已经不成立。",
       "transfer": true,
@@ -464215,7 +464215,7 @@
     {
       "id": "math.analyze-an-unattained-sight-angle-when-a-route-ends-at-a-goalpost.q2",
       "topic": "math.analyze-an-unattained-sight-angle-when-a-route-ends-at-a-goalpost",
-      "prompt": "路线从 A 伸向外，固定 ∠PAB=50°。P 沿这条射线靠近 A，视角 ∠APB 趋近多少？",
+      "prompt": "球门端点为 A、B。点 P 沿从 A 出发、与 AB 成 50° 的射线趋近 A，但不与 A 重合。此时 ∠ABP 趋近 0°，视角 ∠APB 趋近多少度？",
       "hint": "在 △APB 中，B 处角逐渐接近零。",
       "feedback": "内角和给 ∠APB=180°−50°−∠ABP，故趋近 130°。",
       "transfer": false,
@@ -464245,9 +464245,9 @@
     {
       "id": "math.analyze-an-unattained-sight-angle-when-a-route-ends-at-a-goalpost.q4",
       "topic": "math.analyze-an-unattained-sight-angle-when-a-route-ends-at-a-goalpost",
-      "prompt": "通过球门端点 A 的直线与 AB 形成一对 30°、150° 的夹角。若可分别从两侧靠近 A，视角上界怎样比较？",
+      "prompt": "经过球门端点 A 的直线分成两条射线，分别与射线 AB 成 30°、150°。点 P 分别沿它们趋近 A 时，∠ABP 都趋近 0°。哪一侧能使 ∠APB 逼近更大的角度？",
       "hint": "在各自三角形里用相同的内角和。",
-      "feedback": "两边的 A 处固定角互补。各自用 180° 减去该角，得到两个相应的极限。",
+      "feedback": "由三角形内角和，两个方向的视角分别趋近 180°−30°=150° 和 180°−150°=30°。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -464384,7 +464384,7 @@
     {
       "id": "math.construct-the-best-sight-point-on-a-line-crossing-a-goal-extension-by-a-length-product.q2",
       "topic": "math.construct-the-best-sight-point-on-a-line-crossing-a-goal-extension-by-a-length-product",
-      "prompt": "Q 在球门线的延长线上。QA=9 m、QB=16 m。沿许可射线的切点候选距 Q 多少米？",
+      "prompt": "A、B 是同一圆上的球门端点，Q 在 AB 的延长线上，QA=9 m，QB=16 m。从 Q 出发的一条射线与圆相切于 C。由相似三角形可得 QC²=QA×QB。QC 长多少米？",
       "hint": "切点距离的平方等于两个端点距离的乘积。",
       "feedback": "QC²=144，取正长度得 QC=12 m。",
       "transfer": false,
@@ -464411,7 +464411,7 @@
     {
       "id": "math.construct-the-best-sight-point-on-a-line-crossing-a-goal-extension-by-a-length-product.q4",
       "topic": "math.construct-the-best-sight-point-on-a-line-crossing-a-goal-extension-by-a-length-product",
-      "prompt": "Q 到球门两端分别为 3 m 和 12 m，且 A、B 在从 Q 出发的同一方向。有人把最佳距离写为 √(3×9)。哪处用错？",
+      "prompt": "从圆外点 Q 引切线 QC 和割线 QAB，Q、A、B 依次共线。已知 QA=3 m，QB=12 m，QC²=QA×QB。有人算出 QC=√(3×9) m，错在哪里？",
       "hint": "检查两个因子都从同一交会点量到端点。",
       "feedback": "实际乘积应是 QA·QB=3×12=36，故候选距离为 6 m。",
       "transfer": true,
@@ -464441,7 +464441,7 @@
     {
       "id": "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate.q2",
       "topic": "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate",
-      "prompt": "理论最佳点距 Q=8 m，实际只准在 10≤t≤15 同一射线的段上观察。哪个位置最好？",
+      "prompt": "在一条观察射线上，t 为观察点到起点 Q 的距离。视角在 t=8 m 处最大，此后随 t 严格减小。若只能在 10≤t≤15（米）内选点，哪处视角最大？",
       "hint": "该区间整个在切点之后。",
       "feedback": "越往远处视角越小，因此取左端点 10 m；理论位置 8 m 不在可行集。",
       "transfer": false,
@@ -464471,7 +464471,7 @@
     {
       "id": "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate.q4",
       "topic": "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate",
-      "prompt": "理论最佳 t=6，许可区间为 2≤t<5。模型是否有一个可取的最大值？",
+      "prompt": "沿观察射线移动时，视角在 0<t≤6 上严格增大，在 t=6 处达到理论最大值。若实数 t 只能在 2≤t<5 的范围内取值，视角有可以取到的最大值吗？",
       "hint": "查看许可区间是否包含右端点。",
       "feedback": "在 2 至 5 的范围里仍在增段，任一点还能向右选一个允许点。t=5 排除，故无已取得的最大值。",
       "transfer": true,
@@ -464501,7 +464501,7 @@
     {
       "id": "math.compare-best-viewing-angles-on-the-two-sides-of-an-oblique-route.q2",
       "topic": "math.compare-best-viewing-angles-on-the-two-sides-of-an-oblique-route",
-      "prompt": "路线垂直球门线，两侧候选点关于球门线互为镜像，球门端点都在镜线上。两个候选的视角怎样？",
+      "prompt": "观察点 P、Q 关于球门所在直线 AB 对称，且均不在直线 AB 上。∠APB 和 ∠AQB 的大小有什么关系？",
       "hint": "反射固定 A、B 并保持角大小。",
       "feedback": "这一垂直情形下反射恰把一个候选点送到另一个，两个视角等大。",
       "transfer": false,
@@ -464561,7 +464561,7 @@
     {
       "id": "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count.q2",
       "topic": "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count",
-      "prompt": "一层有 20 件，同向满格。若每行 4 件，需要几行？",
+      "prompt": "将 20 件相同的长方体商品按同一方向排满一层，每行放 4 件。需要几行？",
       "hint": "总件数等于每行数量乘行数。",
       "feedback": "行数为 20÷4=5。",
       "transfer": false,
@@ -464591,7 +464591,7 @@
     {
       "id": "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count.q4",
       "topic": "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count",
-      "prompt": "商品运输规定盒子从固定方向入架，沿货架方向最多放 3 件。一份表将 2×7 与 7×2 视为等价。怎样处理？",
+      "prompt": "长方体商品按规定方向入架，沿货架长度方向最多排 3 件。一份方案表把沿长、宽方向分别排 2×7 件与 7×2 件视为相同方案。怎样复核？",
       "hint": "尺寸上限作用于哪一个具体方向？",
       "feedback": "底盘有指定方向时不能直接去重。沿货架方向排 2 件可能合格，排 7 件则超限。",
       "transfer": true,
@@ -465357,7 +465357,7 @@
     {
       "id": "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle.q2",
       "topic": "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle",
-      "prompt": "产品的底面半径为 6 cm。按半步错排，各行圆心的水平错位是多少厘米？",
+      "prompt": "底面半径为 6 cm 的圆柱紧挨着排成一行。下一行相对这一行水平错开相邻圆心距离的一半。错开多少厘米？",
       "hint": "一整步是一个直径，半步为半个直径。",
       "feedback": "同一行两个相邻圆心间隔 12 cm，下一行错开一半，即 6 cm。",
       "transfer": false,
@@ -466208,7 +466208,7 @@
     {
       "id": "math.compute-the-bounding-rectangle-of-equal-length-staggered-cylinder-rows.q2",
       "topic": "math.compute-the-bounding-rectangle-of-equal-length-staggered-cylinder-rows",
-      "prompt": "底面半径为 1 的产品有三行紧密错排。行距都是 √3。盒底垂直宽度是多少？",
+      "prompt": "三行等半径圆紧密错排，圆的半径为 1，相邻两行圆心所在直线的距离为 √3。盒底沿垂直于行的方向至少需要多宽？",
       "hint": "三行圆心之间只有两个间隔。",
       "feedback": "圆心跨度为 2√3，再加上下各 1，宽为 2+2√3。",
       "transfer": false,
@@ -466238,7 +466238,7 @@
     {
       "id": "math.compute-the-bounding-rectangle-of-equal-length-staggered-cylinder-rows.q4",
       "topic": "math.compute-the-bounding-rectangle-of-equal-length-staggered-cylinder-rows",
-      "prompt": "若只放一行或将相邻错排行改成少一件，能直接使用“水平长度为 (2n+1)r”吗？",
+      "prompt": "半径为 r 的圆按相邻行错开一个半径的方式排列。两行各 n 个时外框水平长度为 (2n+1)r。若只放一行，或把第二行减少一个圆，仍能不加检查地套用这个公式吗？",
       "hint": "该式需要两个同样长但错开半步的行。",
       "feedback": "一行没有交替起点。若有不同行长，最左与最右极值可能来自同一行或不同行，应重新查图。",
       "transfer": true,
@@ -466353,7 +466353,7 @@
     {
       "id": "math.compare-grid-and-staggered-boxes-using-both-footprint-dimensions-and-enclosed-height.q2",
       "topic": "math.compare-grid-and-staggered-boxes-using-both-footprint-dimensions-and-enclosed-height",
-      "prompt": "用底面半径 1、高 2 的圆柱，固定两行每行三件。齐排列封闭箱长宽高为 6、4、2，表面积为多少？",
+      "prompt": "将 6 个底面半径为 1、高为 2 的圆柱直立排成两行，每行 3 个。恰好容纳它们的封闭长方体箱长、宽、高分别为 6、4、2。忽略接缝和厚度，箱子表面积是多少？",
       "hint": "两两相乘得到三个不同面，再乘二。",
       "feedback": "2×(24+12+8)=88。",
       "transfer": false,
@@ -466383,7 +466383,7 @@
     {
       "id": "math.compare-grid-and-staggered-boxes-using-both-footprint-dimensions-and-enclosed-height.q4",
       "topic": "math.compare-grid-and-staggered-boxes-using-both-footprint-dimensions-and-enclosed-height",
-      "prompt": "一份方案在封闭箱条件下较省。现在改为只包装四周和两底面中的一个。能直接复用排序吗？",
+      "prompt": "两个长方体包装方案按封闭箱的表面积排过用料多少。若改为只包四个侧面和一个底面，能否直接沿用原排序？",
       "hint": "少盖的面积 LW 在两种箱型中未必相同。",
       "feedback": "目标函数已经变化，不同方案删掉的面积可能不同，必须按新包装范围重新比较。",
       "transfer": true,
@@ -466530,7 +466530,7 @@
     {
       "id": "math.convert-tight-fit-packing-dimensions-to-inner-and-outer-dimensions-with-clearance.q2",
       "topic": "math.convert-tight-fit-packing-dimensions-to-inner-and-outer-dimensions-with-clearance",
-      "prompt": "盒内要求宽 18 cm，两侧壁各厚 2 mm。盒外宽是多少厘米？",
+      "prompt": "长方体包装盒内部宽 18 cm，左右侧壁各厚 2 mm。外部宽度是多少厘米？",
       "hint": "先将 2 mm 换成 0.2 cm 再加两次。",
       "feedback": "外宽为 18+0.2+0.2=18.4 cm。",
       "transfer": false,
@@ -466587,7 +466587,7 @@
     {
       "id": "math.convert-net-package-area-to-gross-stock-by-checking-the-waste-rate-denominator.q2",
       "topic": "math.convert-net-package-area-to-gross-stock-by-checking-the-waste-rate-denominator",
-      "prompt": "同样净料 80 cm²，这次按净料另加 20% 作备用。需要多少？",
+      "prompt": "一块展开片的净面积为 80 cm²。按净面积的 20% 另加备用材料，一共需要多少平方厘米？",
       "hint": "追加百分比乘已知的净料。",
       "feedback": "需要 80×1.2=96 cm²，和“废料占采购量”属于不同的口径。",
       "transfer": false,
@@ -468857,7 +468857,7 @@
     {
       "id": "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle.q2",
       "topic": "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle",
-      "prompt": "已知圆在合法射线的前方截得两个不同点，又无其他条件。能直接确定三角形的第三点吗？",
+      "prompt": "三角形 ABC 的 A、B 已固定。C 必须位于从 A 出发的一条指定射线上，且 BC 为给定长度。以 B 为圆心、BC 为半径的圆与射线交于两个不同的点，均不在直线 AB 上。能唯一确定 C 吗？",
       "hint": "逐个代回两个约束。",
       "feedback": "两交点都在射线上且到 B 的距离相同，需要额外条件才能筛出一个。",
       "transfer": false,
@@ -469311,7 +469311,7 @@
     {
       "id": "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle.q4",
       "topic": "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle",
-      "prompt": "如果已知同一夹角和夹角的两条边长，为什么不会出现第三点的两个位置？",
+      "prompt": "角的顶点与两条射线均已固定。若已知三角形夹在这个角两边的线段长度，并指定每条射线对应哪一个长度，为什么可以唯一确定另外两个顶点？",
       "hint": "把条件中的两个长度明确量自共同顶点。",
       "feedback": "给夹角和相邻两边，是各射线自顶点向外的指定距离，两个端点均唯一。",
       "transfer": true,
@@ -469742,7 +469742,7 @@
     {
       "id": "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle.q2",
       "topic": "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle",
-      "prompt": "AB=25 cm，直角边 AC 在 AB 上的投影 AD=9 cm。AC 多少厘米？",
+      "prompt": "在直角三角形 ABC 中，∠C=90°，CD 垂直于斜边 AB，垂足为 D。已知 AB=25 cm、AD=9 cm，求 AC 的厘米数。",
       "hint": "直角边的平方等于整斜边乘对应投影。",
       "feedback": "AC²=25×9=225，正根为 15 cm。",
       "transfer": false,
@@ -469769,7 +469769,7 @@
     {
       "id": "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle.q4",
       "topic": "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle",
-      "prompt": "给 AD=5、DB=20。以下哪个式子可独立检查 AC 和 BC 的平方和等于 AB²？",
+      "prompt": "在直角三角形 ABC 中，CD 为斜边 AB 上的高，AD=5、DB=20。由相似可得 AC²=AB·AD，BC²=AB·DB。用哪个式子能复核 AC²+BC²=AB²？",
       "hint": "按两个直角边各自对应的投影相加。",
       "feedback": "代入投影关系，系数 AB 提出后，AD+DB 即 AB，得到勾股关系作为复核。",
       "transfer": true,
@@ -475313,9 +475313,9 @@
     {
       "id": "math.check-overdetermined-right-triangle-measurements-against-an-independent-reconstructed-ratio.q4",
       "topic": "math.check-overdetermined-right-triangle-measurements-against-an-independent-reconstructed-ratio",
-      "prompt": "两个角度读数分别为 31.9°、58.2°，都标注四舍五入到 0.1°。只凭显示和为 90.1°，适合怎样判断？",
+      "prompt": "检验三角形的两个角是否可能互余。两个读数 31.9° 和 58.2° 都按四舍五入保留一位小数，恰在中点时向上取。仅凭显示值之和为 90.1°，应怎样判断？",
       "hint": "可先用真实值各可能与读数相差至多 0.05° 作必要性检查。",
-      "feedback": "显示值的和与真实值的和不必相同。按常见四舍五入，31.85° 与 58.15° 合计 90°，且可显示为 31.9° 与 58.2°；需按实际规则核对端点。",
+      "feedback": "实际角分别可能在 [31.85°,31.95°) 和 [58.15°,58.25°) 内。两个左端值恰好相加为 90°，所以不能据此排除互余，也不能断定一定互余。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -477479,7 +477479,7 @@
     {
       "id": "math.combine-multiple-bearing-legs-by-adding-signed-horizontal-components.q2",
       "topic": "math.combine-multiple-bearing-legs-by-adding-signed-horizontal-components",
-      "prompt": "地图上一段位移为向东 5、向南 3，另一段为向西 2、向北 7。首末净位移方向和分量是什么？",
+      "prompt": "地图上向东、向北分别为横轴和纵轴正向。先向东 5 个单位、向南 3 个单位，再向西 2 个单位、向北 7 个单位。终点相对起点向哪个方向各偏移多少？",
       "hint": "让东、北方向为正，逐坐标相加。",
       "feedback": "横向 5−2=3，纵向 −3+7=4，故净位移为东 3、北 4。",
       "transfer": false,
@@ -479371,7 +479371,7 @@
     {
       "id": "math.compute-hinged-rectangle-projected-area-with-cosine.q2",
       "topic": "math.compute-hinged-rectangle-projected-area-with-cosine",
-      "prompt": "一张8厘米×5厘米的矩形板绕桌面内的一边转起60°。它在桌面的正投影面积是多少平方厘米？",
+      "prompt": "一块 8 厘米×5 厘米的矩形板原先平放在桌面上，绕其中一边转起 60°。它在桌面上的正投影面积是多少平方厘米？",
       "hint": "一边照原长，另一边乘cos60°。",
       "feedback": "原来面积40平方厘米，投影面积为40×1/2=20平方厘米。",
       "transfer": false,
@@ -479606,7 +479606,7 @@
     {
       "id": "math.compare-central-projection-scales-at-two-depths.q2",
       "topic": "math.compare-central-projection-scales-at-two-depths",
-      "prompt": "灯到屏60厘米。两片等宽纸的灯距分别为15、30厘米。较大的影宽是较小影宽的几倍？",
+      "prompt": "点光源距屏幕 60 厘米，两张等宽纸片分别平行于屏幕放置在光源与屏幕之间，距光源 15 厘米和 30 厘米。分别投影且影子完整，较大的影宽是较小影宽的几倍？",
       "hint": "分别求60/15与60/30。",
       "feedback": "放大率为4和2，两影宽之比为2。",
       "transfer": false,
@@ -479633,7 +479633,7 @@
     {
       "id": "math.compare-central-projection-scales-at-two-depths.q4",
       "topic": "math.compare-central-projection-scales-at-two-depths",
-      "prompt": "灯到屏96厘米，A片的灯距为24厘米，在屏上的影宽为8厘米。B片的灯距为32厘米，实宽比A宽1厘米。B片在屏上的影宽是多少厘米？",
+      "prompt": "点光源距屏幕 96 厘米，纸片均与屏幕平行，影子完整。A片距光源 24 厘米，影宽 8 厘米。B片距光源 32 厘米，实际宽度比A片多 1 厘米。B片影宽是多少厘米？",
       "hint": "先反求A的实宽，再用B自己的比例。",
       "feedback": "A宽8÷4=2厘米，B实宽3厘米，B的影宽为3×3=9厘米。",
       "transfer": true,
@@ -483395,9 +483395,9 @@
     {
       "id": "math.minimize-equal-peak-cube-stacks-with-shared-witnesses.q2",
       "topic": "math.minimize-equal-peak-cube-stacks-with-shared-witnesses",
-      "prompt": "俯视两行两列全占位，主视两列和左视两行都各需要到2层。最少要用多少个方块？",
+      "prompt": "用相同的小正方体从底层连续堆放，不允许悬空。俯视图是 2 行 2 列，每格都有方块。主视图的两列和左视图的两列最高都为 2 层。最少用多少块？",
       "hint": "先给4格各放1块，再选两个合适的格各加1块。",
-      "feedback": "两对角格各加1使每一行一列都有2层，需要4+2=6个。",
+      "feedback": "先在 4 格各放 1 块。为使两行两列的最高层都是 2，至少再放 2 块。将它们放在对角位置就能满足条件，共 6 块。",
       "transfer": false,
       "figure": {
         "caption": "左右两列与前后两行在侧向轮廓中都达到2层。俯视的四格全占位。",
@@ -483637,9 +483637,9 @@
     {
       "id": "math.minimize-equal-peak-cube-stacks-with-shared-witnesses.q4",
       "topic": "math.minimize-equal-peak-cube-stacks-with-shared-witnesses",
-      "prompt": "俯视图为三行三列全占位，主视三列与左视三行的最高层都为3。最少要多少个方块？",
+      "prompt": "用相同的小正方体从底层连续堆放，不允许悬空。俯视图是 3 行 3 列，每格都有方块。主视图和左视图的每一列最高均为 3 层。最少用多少块？",
       "hint": "底层需9块，再用三处3层堆覆盖三行三列。",
-      "feedback": "对角线上3格各加2块，既达到下界又满足各峰，共15块。",
+      "feedback": "底层至少 9 块。每行至少有一处再叠 2 块，三行至少再用 6 块。在底层一条对角线的三个位置各加 2 块也满足每列要求，故最少 15 块。",
       "transfer": true,
       "type": "number",
       "value": 15.0,
@@ -483986,7 +483986,7 @@
     {
       "id": "math.derive-horizontal-layer-footprints-from-column-heights.q2",
       "topic": "math.derive-horizontal-layer-footprints-from-column-heights",
-      "prompt": "一张层高表有四个格，层高为0、3、2、4。第三层有多少个占位格？",
+      "prompt": "俯视图中四个格子的堆叠高度分别是 0、3、2、4 层。每列均从底部连续堆放。从下往上数，第 3 层有几个格子放着方块？",
       "hint": "只计高度至少为3的格。",
       "feedback": "层高3和4的两格符合。",
       "transfer": false,
@@ -485036,7 +485036,7 @@
     {
       "id": "math.audit-equiprobability-from-the-randomization-mechanism.q2",
       "topic": "math.audit-equiprobability-from-the-randomization-mechanism",
-      "prompt": "一个理想转盘由8个角度相同且规则完全相同的扇区组成。每区圆心角是多少度？",
+      "prompt": "圆形转盘被分成 8 个圆心角相等的扇形。每个扇形的圆心角是多少度？",
       "hint": "全圆360°平均分给8个扇区。",
       "feedback": "每区45°，可在均匀停止方向假设下逐区计数。",
       "transfer": false,
@@ -488281,7 +488281,7 @@
     {
       "id": "math.build-a-fair-random-assignment-by-rejecting-leftover-outcomes.q2",
       "topic": "math.build-a-fair-random-assignment-by-rejecting-leftover-outcomes",
-      "prompt": "均匀随机数发生器给出0至9。要分给4个组，每组恰分到2个有效数字，其余重抽。几个数字是重抽信号？",
+      "prompt": "每次等可能产生 0 至 9 中的一个整数。给 4 个组各分配 2 个互不重复的数字，其余数字出现时重抽。共有几个数字需要重抽？",
       "hint": "分给四组的结果数为4×2。",
       "feedback": "10−8=2个数字需重抽。",
       "transfer": false,
@@ -489525,7 +489525,7 @@
     {
       "id": "math.distinguish-zero-observed-hits-from-an-impossible-event.q2",
       "topic": "math.distinguish-zero-observed-hits-from-an-impossible-event",
-      "prompt": "一个已知均匀的40格转盘仅一格标星。前12次没中星。单次中星的理论概率为百分之多少？",
+      "prompt": "均匀转盘有 40 个等角扇区，只有一个标星。每次转动相互独立。前 12 次都没中星，下一次中星的概率为百分之多少？",
       "hint": "理论计算依据转盘结构。",
       "feedback": "星格占40格之一，1/40=2.5%。",
       "transfer": false,
@@ -489552,7 +489552,7 @@
     {
       "id": "math.distinguish-zero-observed-hits-from-an-impossible-event.q4",
       "topic": "math.distinguish-zero-observed-hits-from-an-impossible-event",
-      "prompt": "独立等可能地从编号1至5中抽一个号，放回后共试3次。若3次都没有抽到5，有多少条等可能的完整有序记录符合这种现象？",
+      "prompt": "每次从编号 1 至 5 中等可能地抽一个号，放回后再抽，共独立抽 3 次。三次都没有抽到 5 的有序记录共有多少种？",
       "hint": "每次未中5时有4种合法编号，三次自由组合。",
       "feedback": "4×4×4=64条，零命中的现象有很多合法路径。",
       "transfer": true,
