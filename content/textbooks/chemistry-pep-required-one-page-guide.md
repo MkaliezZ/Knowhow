@@ -169,3 +169,15 @@
 ## 卷末独立图版
 
 [元素周期表 · PDF 第 138 页](https://jks-ai.bdfz.net/pdf/5cd19072-e40d-4a73-8580-7b7ada5d4005#page=138) · 原件无印刷页码 · 从元素周期表图例找出元素格的原子序数
+
+## 第 2 页延伸练习
+
+国家平台[第 6 图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/6.jpg)是目录，[第 7 图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5cd19072-e40d-4a73-8580-7b7ada5d4005.t/zh-CN/1787023188651/transcode/image/7.jpg)为绪言。按原图文字核对栏目后，以下入口复用已有题目。题设由编者提供。
+
+- **从陶土到陶器**　绪言从陶瓷与冶金引出材料转化。回看陶罐时，先分开肉眼能记录的外形和判断产生新物质所需的证据。题组来自九年级上册，按 `chemistry.read-an-artifact-as-evidence-of-material-transformation` 查询。
+- **区分陶器的用材和用途**　沿绪言的制陶事例追问，胎体成分和内壁残留各能支持怎样的解释。两种证据是延伸问题。题组来自必修第二册，按 `chemistry.ceramic-evidence-by-source` 查询。
+
+### 书影校验
+
+- 国家平台第 6 图 SHA-256 为 `450448e0d3b223d45a3fe922881034bd5bb1ddb41ccad69c966b983f5d215c96`。
+- 国家平台第 7 图 SHA-256 为 `469aa9890fc952d188210e8d739131ae1e11fb39461e73c37247346099f066ea`。

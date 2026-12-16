@@ -136,3 +136,14 @@
 | 书中页码 | 选练 |
 | --- | --- |
 | [第105页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b82cefe7-d631-4bde-baf9-352ca033cba4.t/zh-CN/1787023190566/transcode/image/108.jpg) | 按所求结构量选取名词索引的回查入口 |
+
+## 第 2 页延伸练习
+
+国家平台[第 4 图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b82cefe7-d631-4bde-baf9-352ca033cba4.t/zh-CN/1787023190566/transcode/image/4.jpg)是目录，[第 5 图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b82cefe7-d631-4bde-baf9-352ca033cba4.t/zh-CN/1787023190566/transcode/image/5.jpg)为引言。按原图文字核对栏目后，以下入口复用已有题目。题设由编者提供。
+
+- **从组成追问结构**　引言提出组成、结构与性质的关系。先分清成分资料与排列证据，再判断能否仅凭元素含量确定结构。题组来自必修第一册，按 `chemistry.compose-or-arrange` 查询。
+
+### 书影校验
+
+- 国家平台第 4 图 SHA-256 为 `9096c2e15496239bfda94fa8f1df3cf76ffb2b92db75bb2d3e7f105788e99ead`。
+- 国家平台第 5 图 SHA-256 为 `282c4a5ba7022e9ff05468b4612d4c097da061d04168be0b1a65b99fada2f103`。

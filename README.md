@@ -2,14 +2,16 @@
 
 简体中文 · [English](README.en.md)
 
-## R440 · 九科练习核对与关联路径
+## R441 · 九科练习核对与关联路径
+
+核对国家平台书影后，确认[必修第一册绪言](content/textbooks/chemistry-pep-required-one-page-guide.md)和[选择性必修 2 引言](content/textbooks/chemistry-pep-structure-page-guide.md)均从印刷第 2 页开始，前一张均为目录。两册新增 3 个入口，复用 6 道题，分别比较器物外形与材料转化、陶器用材与用途、元素组成与微观排列。
 
 九科图谱包新增三份教材练习索引。按册次、电子页找到栏目，再按题号查 R437 练习包。
 
 | 索引 | 册数 | 练习组 | 去重题数 |
 | --- | ---: | ---: | ---: |
 | 人教物理 `physics/practice.csv` | 9 | 1,558 | 2,848 |
-| 人教化学 `chemistry/practice.csv` | 9 | 1,496 | 2,223 |
+| 人教化学 `chemistry/practice.csv` | 9 | 1,499 | 2,223 |
 | 五四学制道德与法治 `civics/five-four/practice.csv` | 13 | 667 | 1,332 |
 
 化学必修第一册、选择性必修 2 从第 2 页起核对，卷末独立图版按电子页单列。道德与法治部分册次仅覆盖节选。[八上第二单元导读](content/textbooks/five-four-r383.md)按相邻页推定为第 25 页，新增候车和通道秩序复习入口，沿用七年级的两道题。
