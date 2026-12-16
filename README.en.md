@@ -4,6 +4,10 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R408 Chinese and elementary mathematics in context
+
+[118 worked exercises in Chinese](content/textbooks/cross-subject-practice-r408.md) connect 51 Chinese language topics and 67 elementary mathematics topics to other subjects. Among the same 25,822 topics in the nine-subject graph, 136 now have shorter routes to another subject. The number requiring at least five steps fell from 532 to 414. Distance measures graph structure and does not indicate difficulty.
+
 ## R407 practice across nine subjects
 
 [107 worked exercises in Chinese](content/textbooks/cross-subject-practice-r407.md) each add a helpful link between two subjects. Among the same 25,822 topics in the nine-subject graph, 146 now have shorter routes to another subject. The number requiring at least five steps fell from 668 to 532. Distance measures graph structure and does not indicate difficulty.

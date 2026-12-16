@@ -112433,6 +112433,108 @@
       "unlocks": "geography.tourism-mountain-rainfall-catchment-and-route-safety-decisions",
       "strength": "helpful",
       "reason": "压缩预案时保留条件和程序，才能分清局部天气、上游汇水风险和复评权限。"
+    },
+    {
+      "prerequisite": "chinese.a-peak-above-the-clouds",
+      "unlocks": "geography.relative-elevation-from-common-sea-level-datum",
+      "strength": "helpful",
+      "reason": "先由形象词确定想比较的是山峰和村口之间的高低，再用同一基准下的两处海拔量化这种相对高度。"
+    },
+    {
+      "prerequisite": "chinese.a-view-through-drizzle",
+      "unlocks": "geography.compare-same-season-climate-landscape-photos-without-turning-them-into-temperature-readings",
+      "strength": "helpful",
+      "reason": "从雨中还能看见和已经看不清的细节推知词义，能进一步帮助比较景观照片并分清可见差异与待查数值。"
+    },
+    {
+      "prerequisite": "chinese.five-four-two-upper-snow-words",
+      "unlocks": "geography.weather-forecast-window-symbols-and-wind-direction",
+      "strength": "helpful",
+      "reason": "先为天气符号对应的雨雪选恰当的动作词，再按图例与时段播报，可以把图上的现象、时间和风向说准确。"
+    },
+    {
+      "prerequisite": "chinese.two-meanings-of-dense",
+      "unlocks": "geography.measure-village-spacing-in-matched-northeast-terrain-windows",
+      "strength": "helpful",
+      "reason": "由相同范围内枝条的多少体会稠与稀，可以迁移到地图上比较单位面积内的村落点数，注意点数只表示村落数量。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-month-proof",
+      "unlocks": "geography.precipitation-total-seasonal-concentration-and-missing-months",
+      "strength": "helpful",
+      "reason": "逐月核对日历能识别年度总量的缺项，计算雨季份额时才能选到完整的分母。"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-grid-field",
+      "unlocks": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "strength": "helpful",
+      "reason": "用小格解释两个小数相乘时面积单位为何又缩小一次，再将两边分别换成实长来核对图上面积。"
+    },
+    {
+      "prerequisite": "math.pep4b-endpairs",
+      "unlocks": "geography.sum-only-opened-rail-segments-by-service-and-cutoff",
+      "strength": "helpful",
+      "reason": "把图中同一类型、截止年以内的新增里程单独配对求和，再加期初存量，区分期间建设和累计通车里程。"
+    },
+    {
+      "prerequisite": "math.pep4b-flow",
+      "unlocks": "geography.population-change-births-deaths-and-net-migration",
+      "strength": "helpful",
+      "reason": "把流程的两个分支分别写成带括号的差，才能保留出生死亡与人口迁移各自的增减方向。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-half-strip",
+      "unlocks": "geography.population-density-denominator",
+      "strength": "helpful",
+      "reason": "用同底等高关系确定两个地区面积的倍数，再按各自面积折算人口，避免按总人数直接比较疏密。"
+    },
+    {
+      "prerequisite": "math.pep5a-channel-section",
+      "unlocks": "geography.river-flow-product",
+      "strength": "helpful",
+      "reason": "从灌渠剖面中找出垂直于流向的过水面积，用平均流速换算每秒穿过该断面的水量。"
+    },
+    {
+      "prerequisite": "math.pep5a-hectare-field",
+      "unlocks": "geography.test-whether-lower-irrigation-per-hectare-reduces-total-groundwater-withdrawal",
+      "strength": "helpful",
+      "reason": "把实测底和高算出的平方米换为公顷，才能和每公顷取水量相乘，核对扩种后的总量。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-domain-expand",
+      "unlocks": "geography.temperature-variation-daily-annual-ranges",
+      "strength": "helpful",
+      "reason": "允许减法结果越过零点，才能在同一温标上比较零上和零下的记录。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-reduce-pair",
+      "unlocks": "geography.compare-map-coverage-and-detail-at-equal-paper-width",
+      "strength": "helpful",
+      "reason": "连续缩放的倍数要相乘，图幅固定时用累计倍率的倒数计算实际覆盖长度。"
+    },
+    {
+      "prerequisite": "math.pep6b-fence-paving",
+      "unlocks": "geography.choose-map-layer-scale-for-task",
+      "strength": "helpful",
+      "reason": "先判断任务需要边界长度还是净面积，能决定地图上必须保留哪些细节图层。"
+    },
+    {
+      "prerequisite": "math.pep6b-shared-base",
+      "unlocks": "geography.population-density-denominator",
+      "strength": "helpful",
+      "reason": "等底等高的两种区域面积相差一倍，用实际面积作分母才能比较人口密度。"
+    },
+    {
+      "prerequisite": "math.pep6b-tile-count",
+      "unlocks": "geography.global-land-water-area-from-equal-area-samples",
+      "strength": "helpful",
+      "reason": "用不同大小的方格计数时换回相同面积单位，才能按等面积原则比较地表范围。"
+    },
+    {
+      "prerequisite": "math.pep6b-remaining-paper",
+      "unlocks": "geography.china-water-resources-total-seasonal-and-per-person-balance",
+      "strength": "helpful",
+      "reason": "用剩余水量和剩余时段重新分配额度，有助于辨认年度总量掩盖的季节性短缺。"
     }
   ],
   "questions": [

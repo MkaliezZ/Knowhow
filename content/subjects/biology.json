@@ -106155,6 +106155,42 @@
       "unlocks": "biology.biotech-gel-readout-migration-and-identity-uncertainty",
       "strength": "helpful",
       "reason": "检查逆命题是否成立，有助于区分图上尺寸信息与唯一身份判断。"
+    },
+    {
+      "prerequisite": "chinese.a-ladybirds-pattern",
+      "unlocks": "biology.suke-r354-beetle-spots-and-background",
+      "strength": "helpful",
+      "reason": "依据瓢虫外形理解“星”的特殊含义，可以把观察文字转成底色和斑点特征分列的记录，避免用一种特征替代另一种。"
+    },
+    {
+      "prerequisite": "math.count-square-metre-patches-on-a-surface",
+      "unlocks": "biology.ecology-quadrat-random-placement-boundary-and-strata",
+      "strength": "helpful",
+      "reason": "以一平方米方框的覆盖次数估出不同生境的面积，再按面积给样方密度加权，避免小区域被重复放大。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-cube-skin",
+      "unlocks": "biology.north-r358-area-volume",
+      "strength": "helpful",
+      "reason": "从露出的小面数换算实面积，再用同一总体积作比较，把方块拼接造成的交换面积变化量化。"
+    },
+    {
+      "prerequisite": "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass",
+      "unlocks": "biology.water-content",
+      "strength": "helpful",
+      "reason": "将干物与失水量统一除以鲜重，才能把两类成分作为同一整体的互补部分。"
+    },
+    {
+      "prerequisite": "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits",
+      "unlocks": "biology.germination-vigor-sample-rate",
+      "strength": "helpful",
+      "reason": "分组上限能保证某类数量，但判断发芽比例还需认清类别并考察随机样本。"
+    },
+    {
+      "prerequisite": "math.cylinder-cut-parallel-to-base-surface-change",
+      "unlocks": "biology.cell-surface-volume-exchange-scaling",
+      "strength": "helpful",
+      "reason": "用模型中新增的两个截面说明表面积可以在总体积不变时增大，再讨论细胞与环境交换的面积条件。"
     }
   ],
   "questions": [

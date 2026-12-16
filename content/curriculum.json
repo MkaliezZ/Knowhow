@@ -4755,6 +4755,78 @@
       "unlocks": "physics.displaced-volume",
       "strength": "helpful",
       "reason": "把共用底面作为分段标记，根据水面位置决定组合体中究竟哪几部分计入排液体积。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-spill-water",
+      "unlocks": "physics.displaced-volume",
+      "strength": "helpful",
+      "reason": "把未满空间和外溢量合起来还原液面以下被占据的空间，才能由收集到的水量推断实际排液量。"
+    },
+    {
+      "prerequisite": "math.pep5a-step-perimeter",
+      "unlocks": "geography.map-scale",
+      "strength": "helpful",
+      "reason": "平移台阶边可保留原路线总长，再逐类按线性比例尺换算，避免用直线距离替代围栏长度。"
+    },
+    {
+      "prerequisite": "math.pep5a-corner-cut",
+      "unlocks": "physics.pressure-contact",
+      "strength": "helpful",
+      "reason": "从完整底面扣去中点连线截掉的角，再把剩余面积作为压力相同条件下计算压强的分母。"
+    },
+    {
+      "prerequisite": "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square",
+      "unlocks": "physics.pressure-contact",
+      "strength": "helpful",
+      "reason": "内外两个正方形共用圆的直径作不同的长度基准，先辨认实际接触面积才能用压力计算压强。"
+    },
+    {
+      "prerequisite": "math.pep6b-scale-edges",
+      "unlocks": "geography.map-scale",
+      "strength": "helpful",
+      "reason": "对应边缩放倍数一致时，两条互相垂直的路线才能沿用同一换算比例。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-cone-share",
+      "unlocks": "physics.buoyancy",
+      "strength": "helpful",
+      "reason": "完全浸没时排水体积等于物体体积，等底等高的体积比由此转为浮力比。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-share-pack",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "从固定的成分比还原各自质量，再把分母换成总质量，才能得到质量分数。"
+    },
+    {
+      "prerequisite": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+      "unlocks": "physics.scalars-speed",
+      "strength": "helpful",
+      "reason": "先把踏圈数通过齿数比换成车轮圈数，再用对应路程与实际用时求速度。"
+    },
+    {
+      "prerequisite": "math.pep6b-cup-room",
+      "unlocks": "physics.mass-per-volume",
+      "strength": "helpful",
+      "reason": "用内径和有效深度还原被测液体体积，可以避开杯壁厚度对密度计算的干扰。"
+    },
+    {
+      "prerequisite": "math.pep6b-cylinder-conserve",
+      "unlocks": "physics.displaced-volume",
+      "strength": "helpful",
+      "reason": "从守恒的总体积恢复高度，再截取浸水部分，能分清材料总体积与实际排水量。"
+    },
+    {
+      "prerequisite": "math.identify-radius-and-height-from-the-chosen-rotation-axis-of-a-rectangle",
+      "unlocks": "physics.mass-per-volume",
+      "strength": "helpful",
+      "reason": "找准旋转轴才能辨别哪个尺寸要平方，进而用同种材料的质量比检验体积比。"
+    },
+    {
+      "prerequisite": "math.pep6b-cone-height",
+      "unlocks": "geography.contour-slope",
+      "strength": "helpful",
+      "reason": "先区别竖直高度、水平距离与斜长，能解释等高线疏密反映的是怎样的坡度差异。"
     }
   ],
   "questions": [

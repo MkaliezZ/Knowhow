@@ -132217,6 +132217,102 @@
       "unlocks": "physics.distinguish-ionizing-radiation-imaging-from-therapy-by-purpose-and-evidence",
       "strength": "helpful",
       "reason": "根据说明目的选择信号路径图或能量分布图，从图中需要读出的量辨别技术用途。"
+    },
+    {
+      "prerequisite": "chinese.shade-at-the-crossing",
+      "unlocks": "physics.light-ray-occlusion",
+      "strength": "helpful",
+      "reason": "从“大伞”和“遮”读出挡光物与被遮区域的关系，再结合光线方向，就能判断树荫在地面上的大致位置。"
+    },
+    {
+      "prerequisite": "math.fold-an-open-box-after-removing-four-equal-corner-squares",
+      "unlocks": "physics.design-a-single-variable-evaporation-comparison-and-normalize-loss-by-time",
+      "strength": "helpful",
+      "reason": "从剪角尺寸分别算出底面积和容量，才能把敞露液面大小与可盛水量分开，用同一时段的减重比较蒸发快慢。"
+    },
+    {
+      "prerequisite": "math.volume-displacement-compare",
+      "unlocks": "physics.avoid-bubble-water-uptake-and-incomplete-immersion-bias-in-an-irregular-solid-density-measurement",
+      "strength": "helpful",
+      "reason": "相同杯底使升高量可以直接比较体积，再把排水体积放入密度计算，追踪额外气泡带来的误差。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-box-purpose",
+      "unlocks": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "strength": "helpful",
+      "reason": "先按包装任务区分内腔体积、完整外表面积与占地面积，才能选择和地板受力相对应的接触面。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-loop-meet",
+      "unlocks": "physics.convert-motion-units-by-carrying-both-the-distance-and-time-conversions",
+      "strength": "helpful",
+      "reason": "把迎面相遇的路程和固定为一圈，再把两种速度的距离单位和时间单位都对齐后相加。"
+    },
+    {
+      "prerequisite": "math.pep5a-equal-area",
+      "unlocks": "physics.convert-a-known-material-mass-into-area-at-a-specified-layer-thickness",
+      "strength": "helpful",
+      "reason": "先用同底等高的面积关系列出覆盖需求，再把薄膜质量经密度和厚度换成同单位的供应面积。"
+    },
+    {
+      "prerequisite": "math.pep5a-implicit-product",
+      "unlocks": "physics.power-work-rate",
+      "strength": "helpful",
+      "reason": "用数字在前的简写保留时间表达式中的减法，再代入同一时间参数比较做相同功所需的时长。"
+    },
+    {
+      "prerequisite": "math.separate-interior-and-boundary-lattice-points-to-check-area",
+      "unlocks": "physics.estimate-standing-pressure-from-a-footprint-area-and-bounded-count",
+      "strength": "helpful",
+      "reason": "先用格点与割补两种方法核准足迹接触面积，再对齐单脚承受的压力，得到简化轮廓下的平均压强。"
+    },
+    {
+      "prerequisite": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region",
+      "unlocks": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "strength": "helpful",
+      "reason": "外半径只加一次环宽，再扣除中心孔，得到实际分担压力的面积。"
+    },
+    {
+      "prerequisite": "math.combine-liquid-and-air-cylindrical-sections-after-inverting-a-bottle",
+      "unlocks": "physics.convert-density-units-by-scaling-both-mass-and-cubed-length",
+      "strength": "helpful",
+      "reason": "用不同放置方向下可计算的两段体积拼出容量，再统一质量和体积单位。"
+    },
+    {
+      "prerequisite": "math.pep6b-balance-product",
+      "unlocks": "physics.lever-perpendicular-arm",
+      "strength": "helpful",
+      "reason": "相同砝码的个数代表力的相对大小，水平杆上的格数代表力臂，可以直接比较两侧力矩。"
+    },
+    {
+      "prerequisite": "math.pep6b-lighting-days",
+      "unlocks": "physics.electric-energy-power-time",
+      "strength": "helpful",
+      "reason": "由合计功率和每日使用时间求出每天耗电量，才能由总电量倒推天数。"
+    },
+    {
+      "prerequisite": "math.pep6b-project-days",
+      "unlocks": "physics.power-work-rate",
+      "strength": "helpful",
+      "reason": "同一任务的总功固定，机器并行工作时合计功率越大，所需时间越短。"
+    },
+    {
+      "prerequisite": "math.pep6b-ratio-equation",
+      "unlocks": "physics.ohm-test-fixed-resistor",
+      "strength": "helpful",
+      "reason": "用两个比相等的关系核对不同测量点，比只写出一次读数的比更能说明电阻值是否一致。"
+    },
+    {
+      "prerequisite": "math.pep6b-shadow-height",
+      "unlocks": "physics.light-ray-occlusion",
+      "strength": "helpful",
+      "reason": "用直线传播的平行光线解释两组高度与影长之比相同的条件，可以检验测量时刻是否可比。"
+    },
+    {
+      "prerequisite": "math.pep6b-substitute-blocks",
+      "unlocks": "physics.sum-series-voltage-drops-along-a-specified-path",
+      "strength": "helpful",
+      "reason": "把相等的电压段换成同一个未知量，可用总电压检查记录是否遗漏了一段。"
     }
   ],
   "questions": [
