@@ -2,9 +2,9 @@
 
 [简体中文](README.md) · English
 
-## Junior chemistry review in the source tree
+## R534 · Chemistry outcomes and guided reading
 
-The source tree links 608 more topics and 1,216 exercises paired by textbook page to 65 curriculum outcomes. Chemistry has 711 topics awaiting review, including 25 junior and 686 senior topics. The R533 graph archive below predates these new curriculum links.
+Use the R534 graph archive with the R533 practice archive. Chemistry adds 1,275 topic links (608 junior and 667 senior) with 2,550 exercises paired by page. The remaining 25 junior and 19 senior topics are listed in `chemistry/reading.csv` with teacher prompts, assessment criteria, exercise IDs and routes within and across subjects. They do not count as direct matches. Interpreting diagrams and records does not replace required student experiments.
 
 All 1,785 chemistry topics have within-subject links and 1,416 connect directly to other subjects. The [chemistry practice routes](content/textbooks/chemistry-cross-routes.csv) cover the remaining 369 in two steps (321) or three (48). Look up the starting ID and step, then find the exercise IDs in the R533 practice archive. Reverse traversal preserves prerequisite direction.
 
@@ -148,7 +148,7 @@ R474 links 181 history, 102 biology and 25 math questions to curriculum outcomes
 
 R473 maps 180 history, 86 biology and 67 Chinese exercises to 66 curriculum outcomes. For example, can a cropped photo establish low attendance throughout a meeting? Students check the full record. Use the R473 graph with R471 practice files.
 
-In `standards-review.csv`, 22,606 topics have direct curriculum links and 3,216 await review. Nearby outcomes are leads only. The header-only `question-review.csv` means all questions without page references have been classified. Full curriculum coverage remains unverified.
+In `standards-review.csv`, 23,881 topics have direct curriculum links and 1,941 await review. Nearby outcomes are leads only. The header-only `question-review.csv` means all questions without page references have been classified. Full curriculum coverage remains unverified.
 
 R472 links 168 history, 108 biology and 39 math exercises to 76 curriculum outcomes. For example, if a population grows despite 20 births and 21 deaths, net migration must exceed one individual. Look up R472 graph IDs in the R471 practice archive.
 
@@ -240,7 +240,7 @@ The nine-subject archive includes `practice-review.csv` with 90 source gaps acro
 
 The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,886 internal links, each topic reaches another subject within three steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
-R412 introduced outcomes.csv. As of R533 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 22,606 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
+R412 introduced outcomes.csv. As of R534 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 23,881 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
 43 new same-subject links connect 388 previously isolated topics to paths toward registered outcomes.
 
