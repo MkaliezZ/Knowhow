@@ -115,6 +115,10 @@
     "english-bnu-eight-lower-page-connections": {
       "label": "北师大版初中英语（2022课标修订）八年级下册原页关联阅读",
       "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=98165b99-7f4d-4534-a016-00f82526fc4d&catalogType=tchMaterial&subCatalog=dzjc"
+    },
+    "english-fltrp-eight-lower-page-connections": {
+      "label": "外研版初中英语（新教材）八年级下册原页关联阅读",
+      "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e97b46fe-ed57-9d08-5533-60ff4bb437ae&catalogType=tchMaterial&subCatalog=dzjc"
     }
   },
   "topics": [
@@ -165231,6 +165235,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.fltrp-eight-lower-reading-test-possibility",
+      "title": "用英语回应自然现象的猜想并指出还缺什么观察",
+      "subject": "英语",
+      "grade": 8,
+      "band": "初中",
+      "unit": "自然现象主题 · 可能性表达 · 关联阅读",
+      "section": "自然现象主题 · 可能性表达",
+      "goal": "回应同伴的推测时，用可能性表达保留不确定性，再说一项能帮助判断的观察。",
+      "explanation": "could have rained 保留了推测语气。查看昨夜雨量记录能帮助判断是否下过雨，数叶片无法核实降雨。",
+      "source": "english-fltrp-eight-lower-page-connections",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "外研版初中英语（新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "自然现象主题 · 可能性表达 · 关联阅读",
+          "chapter": "自然现象主题 · 可能性表达 · 第75页 · 用英语回应自然现象的猜想并指出还缺什么观察",
+          "reference": "https://jks-ai.bdfz.net/pdf/e97b46fe-ed57-9d08-5533-60ff4bb437ae#page=80",
+          "location": "印刷第75页（文件第80页）。听力表格将游客的猜想和导游的回应分列，提示栏归纳推测语气，口语活动让同伴讨论可能的解释。仅凭本页不能确定听力空格的答案。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e97b46fe-ed57-9d08-5533-60ff4bb437ae&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.fltrp-eight-lower-reading-test-possibility-basic",
+            "english.fltrp-eight-lower-reading-test-possibility-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -177059,6 +177093,18 @@
       "unlocks": "english.bnu8l-read-until-as-the-boundary-of-continuing-or-not-yet-started-action",
       "strength": "helpful",
       "reason": "数学课在时间轴上标出一段节拍的起止点。读英语 until 也可以画出时间轴，看动作到此停止还是此时才开始。"
+    },
+    {
+      "prerequisite": "english.weather-report-preserve-uncertainty-time-and-location",
+      "unlocks": "english.fltrp-eight-lower-reading-test-possibility",
+      "strength": "helpful",
+      "reason": "回应同伴的推测时，用可能性表达保留不确定性，再说一项能帮助判断的观察。"
+    },
+    {
+      "prerequisite": "science.distinguish-fossil-evidence-from-reconstruction-detail",
+      "unlocks": "english.fltrp-eight-lower-reading-test-possibility",
+      "strength": "helpful",
+      "reason": "科学课会把复原图里有证据的细节与猜测分开。英语讨论也要分清看见的现象、可能的解释和需要继续观察的内容。"
     }
   ],
   "questions": [
@@ -284904,6 +284950,38 @@
       "correct": 0,
       "hint": "把注意力放在当前活动中的用法上。",
       "feedback": "同一动作已有两种可能的解释，询问本次活动中的用法可以核实对方的意思。",
+      "transfer": true
+    },
+    {
+      "id": "english.fltrp-eight-lower-reading-test-possibility-basic",
+      "topic": "english.fltrp-eight-lower-reading-test-possibility",
+      "type": "choice",
+      "prompt": "We see small rings on a pond but cannot see what made them. Which reply leaves room for another explanation?",
+      "options": [
+        "Only a fish can make rings.",
+        "A fish certainly made every ring.",
+        "There is no doubt that it was a fish.",
+        "A fish might be moving below the surface."
+      ],
+      "correct": 3,
+      "hint": "找出哪一个词表示说话人尚未肯定。",
+      "feedback": "might 表示一种可能。看到水圈并不能确定水下有鱼，更不能断定每个水圈都由鱼造成。",
+      "transfer": false
+    },
+    {
+      "id": "english.fltrp-eight-lower-reading-test-possibility-transfer",
+      "topic": "english.fltrp-eight-lower-reading-test-possibility",
+      "type": "choice",
+      "prompt": "“There are drops on the leaves. Perhaps it rained.” Which reply takes the idea seriously and suggests a useful check?",
+      "options": [
+        "It never rains here. Let’s name the trees.",
+        "It definitely rained. Let’s count the green leaves.",
+        "It could have rained. Let’s check the rain gauge for last night.",
+        "The drops prove it. We need no other record."
+      ],
+      "correct": 2,
+      "hint": "同时找一句保留可能性的话和一个能查降雨记录的办法。",
+      "feedback": "could have rained 保留了推测语气。查看昨夜雨量记录能帮助判断是否下过雨，数叶片无法核实降雨。",
       "transfer": true
     }
   ]
