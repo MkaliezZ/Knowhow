@@ -2,11 +2,15 @@
 
 [简体中文](README.md) · English
 
-## R446 · Practice review and paths across nine subjects
+## R447 · Practice review and paths across nine subjects
+
+[Nine additional Grade 2 math exercise groups](content/textbooks/math-pep-two-lower-r447.md) give 13 existing questions their first textbook page links. Continue using the R446 practice bank.
+
+In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 9,019 questions, documented independent assessments for 2,594, and original extensions for 72. Another 5,008 require further review. Curriculum alignment does not establish a textbook page.
 
 [Eight new biology questions](content/standards/biology.md) cover evidence in reports and food safety claims. Three citations now point to PDF page 58 of the EPA guide for the definition of a non-detect.
 
-In the graph archive, `practice-sources.csv` lists source records by question ID. The deduplicated `practice-source-counts.csv` covers 150,512 questions. Of these, 133,806 have a page locator, 166 have only unpaginated links, 72 have exercise entries without source links and 16,468 have no registered exercise location. These include original exercises. The separate 93 pending checks count topic and volume combinations.
+In the graph archive, `practice-sources.csv` lists source records by question ID. The deduplicated `practice-source-counts.csv` covers 150,512 questions. Of these, 133,819 have a page locator, 166 have only unpaginated links, 72 have exercise entries without source links and 16,455 have no registered exercise location. These include original exercises. The separate 93 pending checks count topic and volume combinations.
 
 The practice bank’s `teacher/英语听力.csv` covers 3,809 questions and 3,757 recordings. Source notes supply text for 3,447 questions, two include scripts and 52 list letter sequences. This release adds [304 transcripts and four nonverbal sound descriptions](content/audio/english-listening-notes.csv) and corrects three explanations. Local speech recognition was supplemented by question checks and selective listening. Individual human review is pending. Keep the student folder next to the teacher folder.
 

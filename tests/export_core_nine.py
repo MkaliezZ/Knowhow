@@ -177,6 +177,38 @@ def practice_sources():
                           e.get('unit', ''), e['chapter'], e['location'], e.get('reference', ''), e.get('reader', '')]
 
 
+def question_evidence(table, rows):
+    outcomes = collections.defaultdict(set)
+    for outcome, topic, qid, _ in details[1:]:
+        if qt[qid] != topic:
+            raise ValueError(f'Invalid outcome topic: {qid}')
+        outcomes[qid].add(outcome)
+    guides = {}
+    for rev in range(394, 398):
+        guide = root / 'textbooks' / f'independent-r{rev}.md'
+        guides[rev] = {line.split('|')[2].strip() for line in guide.read_text('utf-8').splitlines()
+                       if line.startswith('| ') and line.count('|') >= 4}
+    review = [['题号', '学科', '知识点编号', '知识点', '任务', '直接登记的课标条目',
+               '题目用途依据', '用途说明文件', '题组定位状态', '题干']]
+    for qid, group in itertools.groupby(itertools.islice(rows, 1, None), key=lambda row: row[0]):
+        records_for_id = list(group)
+        if any(r[6] == '已登记页码' for r in records_for_id):
+            continue
+        r = records_for_id[0]
+        usage, guide = '待核查', ''
+        match = re.fullmatch(r'r(39[4-7])-.+', qid.removeprefix(r[3] + '.'))
+        if match and r[4] in guides[int(match[1])]:
+            usage, guide = '独立诊断', f'content/textbooks/independent-r{match[1]}.md'
+        elif '.supplement-386-' in qid and any('原创拓展' in item[11] for item in records_for_id):
+            usage, guide = '原创拓展', 'content/textbooks/supplement-386.md'
+        prompt = prompts[qid]
+        if prompt.lstrip().startswith(('=', '+', '-', '@')):
+            prompt = "'" + prompt
+        review.append([qid, r[2], r[3], r[4], r[1], ' | '.join(sorted(outcomes[qid])),
+                       usage, guide, ' | '.join(sorted({item[6] for item in records_for_id})), prompt])
+    table('question-evidence.csv', review)
+
+
 def source_tables(table):
     rows = list(practice_sources())
     statuses = ('已登记页码', '有链接无页码', '无原页链接', '未登记题组位置')
@@ -191,6 +223,7 @@ def source_tables(table):
         if total != sum(q[key] for key in t if t[key]['subject'] == name):
             raise ValueError(f'Question count mismatch: {name}')
         summary.append([name, total, *(counts[name][status] for status in statuses)])
+    question_evidence(table, rows)
     table('practice-sources.csv', rows)
     table('practice-source-counts.csv', summary)
 
@@ -806,7 +839,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。practice-source-counts.csv 各科按题号去重，按列从左到右取首个满足的定位状态。practice-sources.csv 按题号列出各版题组位置，同题多行。未登记题组位置时不借用同一知识点的其他题目。已登记页码仅说明链接可定位，不代表逐字核过原文。chinese/specials.csv 按册次列出小学语文专项。oral-student.csv 为原创朗读单，oral-teacher.csv 标注语境读音与写字表位置。逐项观察整句、复读、另说一句，记录独立完成、提示后完成或待练。写字表页码只定位目标字。chinese/lessons.csv 按册次、栏目列出语文课内题组与逐页活动。课堂观察与练习类型属于所在栏目，准备练习不能代替课堂表现。civics/five-four/practice.csv 收录五四学制道德与法治13册已有连续区间，部分仅覆盖节选。physics/practice.csv 和 chemistry/practice.csv 分册列出题号及电子页。卷末独立图版没有印刷页码。化学必修第一册及选择性必修2的连续检查从第2页起。same-practice.csv 和 cross-practice.csv 分别列出同科和跨科关联，每行保留一条关联的方向和理由，两端各选同页基础与迁移题各一道。按学科和题号查练习包，选练年级优先采用来源记录，缺省用知识点年级。两端是独立练习，不要求低年级提前掌握后续内容。geography/practice.csv 按人教地理九册的册内序号列出题组，章首页序和无页码附图另标。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。question-evidence.csv 列无页码题，课标条目来自按题号直接登记的记录，用途说明仅依据已核查的独立诊断和原创拓展批次。空白不代表没有教学依据。practice-source-counts.csv 各科按题号去重，按列从左到右取首个满足的定位状态。practice-sources.csv 按题号列出各版题组位置，同题多行。未登记题组位置时不借用同一知识点的其他题目。已登记页码仅说明链接可定位，不代表逐字核过原文。chinese/specials.csv 按册次列出小学语文专项。oral-student.csv 为原创朗读单，oral-teacher.csv 标注语境读音与写字表位置。逐项观察整句、复读、另说一句，记录独立完成、提示后完成或待练。写字表页码只定位目标字。chinese/lessons.csv 按册次、栏目列出语文课内题组与逐页活动。课堂观察与练习类型属于所在栏目，准备练习不能代替课堂表现。civics/five-four/practice.csv 收录五四学制道德与法治13册已有连续区间，部分仅覆盖节选。physics/practice.csv 和 chemistry/practice.csv 分册列出题号及电子页。卷末独立图版没有印刷页码。化学必修第一册及选择性必修2的连续检查从第2页起。same-practice.csv 和 cross-practice.csv 分别列出同科和跨科关联，每行保留一条关联的方向和理由，两端各选同页基础与迁移题各一道。按学科和题号查练习包，选练年级优先采用来源记录，缺省用知识点年级。两端是独立练习，不要求低年级提前掌握后续内容。geography/practice.csv 按人教地理九册的册内序号列出题组，章首页序和无页码附图另标。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:
