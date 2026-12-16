@@ -8184,6 +8184,26 @@ fn check_senior_vocabulary_pages(graph: &Catalog, requirements: &[Requirement]) 
 // A topic's original source stays intact when a later textbook supplies a question pair.
 fn paired_page_source(standard: &str, origin: &str) -> bool {
     match standard {
+        "moe-junior-history-2025" => matches!(
+            origin,
+            "pep-54-world-history-second-2019-platform"
+                | "pep-history-grade7-lower-2024-approved-student"
+                | "pep-history-grade7-upper-2022-platform"
+                | "pep-history-grade9-lower-2018-platform"
+                | "pep-history-nine-upper-cities-and-exchange-r240"
+                | "pep-history-nine-upper-early-civilization-r246"
+                | "pep-history-nine-upper-greece-rome-r220"
+        ),
+        "moe-senior-history-2025" => matches!(
+            origin,
+            "pep-history-china-survey-upper-initial-units-r303"
+                | "pep-history-china-survey-upper-prc-to-reference-r306"
+                | "pep-history-china-survey-upper-republic-to-1949-r305"
+                | "pep-history-china-survey-upper-song-to-late-qing-r304"
+                | "pep-history-cultural-exchange-platform"
+                | "pep-history-economic-life-platform-pdf"
+                | "pep-history-global-survey-lower-platform"
+        ),
         "moe-senior-math-2025" => matches!(origin, "math-pep-a42-historical-2008"),
         "moe-physics-2025" => matches!(
             origin,
@@ -8504,7 +8524,11 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 if paired_page_source(&source, &topic.source) {
                     ensure!(
                         topic.editions.iter().any(|edition| {
-                            edition.grade == Some(topic.grade)
+                            (edition.grade == Some(topic.grade)
+                                || (source == "moe-junior-history-2025"
+                                    && edition.grade.is_none()
+                                    && edition.grade_range == Some([8, 9])
+                                    && (8..=9).contains(&topic.grade)))
                                 && edition.has_page_reference()
                                 && edition.diagnostic_questions.contains(id)
                                 && edition.diagnostic_questions.iter().any(|other| {
@@ -8591,9 +8615,10 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                         .iter()
                         .all(|s| matches!(*s, "moe-math-2022" | "moe-math-2025" | "primary-math"))
                 } else if subject == "历史" && source == "moe-junior-history-2025" {
-                    evidence_sources
-                        .iter()
-                        .all(|s| matches!(*s, "moe-junior-history-2025" | "junior-history"))
+                    evidence_sources.iter().all(|s| {
+                        matches!(*s, "moe-junior-history-2025" | "junior-history")
+                            || paired_page_source(&source, s)
+                    })
                 } else if subject == "数学" && source == "moe-senior-math-2025" {
                     evidence_sources.iter().all(|s| {
                         matches!(
@@ -11171,6 +11196,28 @@ mod tests {
             );
         }
         assert_eq!(actual, expected);
+    }
+
+    #[test]
+    fn history_shared_volume_requires_matching_grade_and_page() {
+        let mut graph = Catalog::embedded().unwrap();
+        let source = "moe-junior-history-2025";
+        let id =
+            "history.build-parallel-nineteenth-century-timelines-before-claiming-a-shared-cause";
+        let topic = &graph.topics[id];
+        let mapping = serde_json::json!({source: [{
+            "section": "世界近代史", "outcome": "根据并行年表区分同时发生与因果联系。",
+            "topics": [id], "questions": topic.editions[0].diagnostic_questions,
+            "evidence_sources": [topic.source], "reference": graph.sources[source].url
+        }]})
+        .to_string();
+        assert_eq!(check_subject(&graph, "历史", &mapping).unwrap(), 1);
+        graph.topics.get_mut(id).unwrap().grade = 7;
+        assert!(check_subject(&graph, "历史", &mapping).is_err());
+        let topic = graph.topics.get_mut(id).unwrap();
+        topic.grade = 9;
+        topic.editions[0].reference = None;
+        assert!(check_subject(&graph, "历史", &mapping).is_err());
     }
 
     #[test]

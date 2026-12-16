@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R536 · History outcomes and cross-subject practice
+
+Use the R536 graph archive with the R533 practice archive. History adds 646 topic links and 1,292 exercises paired by page across 186 curriculum outcomes. Shared Grade 8–9 volumes are checked against their stated range. The 13 remaining topics have teacher prompts, assessment criteria and exercise pairs in `history/reading.csv`. They do not count as direct matches.
+
+All 1,797 history topics have within-subject links and 1,404 link directly to other subjects. The [history practice routes](content/textbooks/history-cross-routes.csv) cover the remaining 393 in two steps (343) or three (50). Look up the starting ID and step. Reverse traversal preserves prerequisite direction.
+
 ## R535 · Civics and grade alignment
 
 Use the R535 graph archive with the R533 practice archive. Civics adds 967 direct links and 1,934 exercises. All 1,390 topics have within-subject links and 1,311 have direct cross-subject links. The [practice routes](content/textbooks/civics-cross-routes.csv) cover the rest in two steps (75) or three (4). Of the 126 pending topics, [44 come from Grade 6 junior textbooks in the five-four system](content/textbooks/civics-five-four-review.csv). Their same-grade references are for review only.
@@ -154,7 +160,7 @@ R474 links 181 history, 102 biology and 25 math questions to curriculum outcomes
 
 R473 maps 180 history, 86 biology and 67 Chinese exercises to 66 curriculum outcomes. For example, can a cropped photo establish low attendance throughout a meeting? Students check the full record. Use the R473 graph with R471 practice files.
 
-In `standards-review.csv`, 24,845 topics have direct curriculum links and 977 await review. Nearby outcomes are leads only. The header-only `question-review.csv` means all questions without page references have been classified. Full curriculum coverage remains unverified.
+In `standards-review.csv`, 25,491 topics have direct curriculum links and 331 await review. Nearby outcomes are leads only. The header-only `question-review.csv` means all questions without page references have been classified. Full curriculum coverage remains unverified.
 
 R472 links 168 history, 108 biology and 39 math exercises to 76 curriculum outcomes. For example, if a population grows despite 20 births and 21 deaths, net migration must exceed one individual. Look up R472 graph IDs in the R471 practice archive.
 
@@ -246,7 +252,7 @@ The nine-subject archive includes `practice-review.csv` with 90 source gaps acro
 
 The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,886 internal links, each topic reaches another subject within three steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
-R412 introduced outcomes.csv. As of R535 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 24,845 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
+R412 introduced outcomes.csv. As of R536 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 25,491 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
 43 new same-subject links connect 388 previously isolated topics to paths toward registered outcomes.
 

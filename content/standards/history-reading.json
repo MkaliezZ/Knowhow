@@ -1,0 +1,119 @@
+[
+  {
+    "topic": "history.decode-rod-numerals-by-alternating-position-and-preserving-a-gap",
+    "ask": "算筹图中间一栏空着，右边的数位能直接左移吗？",
+    "criterion": "按表头逐位读数，空栏仍占一位。用相邻数位的纵横排列复核位置。",
+    "questions": [
+      "history.decode-rod-numerals-by-alternating-position-and-preserving-a-gap.pep7-upper-unit4-p114-basic",
+      "history.decode-rod-numerals-by-alternating-position-and-preserving-a-gap.pep7-upper-unit4-p114-transfer"
+    ]
+  },
+  {
+    "topic": "history.song-ci-read-tune-label-separately-from-the-poem-title",
+    "ask": "两首宋词的词牌相同，就一定是同一首作品吗？",
+    "criterion": "词牌对应曲调格式。再核对题目、作者和正文，不能只按词牌合并记录。",
+    "questions": [
+      "history.song-ci-read-tune-label-separately-from-the-poem-title.unified7l-song-yuan-basic",
+      "history.song-ci-read-tune-label-separately-from-the-poem-title.unified7l-song-yuan-transfer"
+    ]
+  },
+  {
+    "topic": "history.catalogue-a-ming-qing-novel-once-when-the-table-gives-an-explicit-other-title",
+    "ask": "书目中两个名称用“又称”连接时，展签应列几部作品？",
+    "criterion": "先按同一作品登记正名与别名，再核对作者和版本，不能把别名另算一部。",
+    "questions": [
+      "history.catalogue-a-ming-qing-novel-once-when-the-table-gives-an-explicit-other-title.r231-p125-basic",
+      "history.catalogue-a-ming-qing-novel-once-when-the-table-gives-an-explicit-other-title.r231-p125-transfer"
+    ]
+  },
+  {
+    "topic": "history.separate-titles-volumes-and-physical-books-when-comparing-compiled-collections",
+    "ask": "一部书分六卷、装订成两册，统计书种时记几种？",
+    "criterion": "书种记一种。六卷描述内容划分，两册描述装订，三种数字分别登记。",
+    "questions": [
+      "history.separate-titles-volumes-and-physical-books-when-comparing-compiled-collections.r231-p127-basic",
+      "history.separate-titles-volumes-and-physical-books-when-comparing-compiled-collections.r231-p127-transfer"
+    ]
+  },
+  {
+    "topic": "history.bianzhong-group-check",
+    "ask": "编钟的层数、组数和件数能相加吗？",
+    "criterion": "先确定问题要统计的单位。若求总件数，只加不重叠的各组件数，并与图注总数核对。",
+    "questions": [
+      "history.bianzhong-group-check.pep7-upper-r316-p49-basic",
+      "history.bianzhong-group-check.pep7-upper-r316-p49-transfer"
+    ]
+  },
+  {
+    "topic": "history.volleyball-title-sequence",
+    "ask": "首次夺冠和连续夺冠需要怎样不同的记录？",
+    "criterion": "首次要核对该赛事此前的成绩。连冠要先说明包含哪些赛事，再按先后检查是否中断。",
+    "questions": [
+      "history.volleyball-title-sequence.pep-eight-lower-r326-p66-basic",
+      "history.volleyball-title-sequence.pep-eight-lower-r326-p66-transfer"
+    ]
+  },
+  {
+    "topic": "history.regional-symbol-caption",
+    "ask": "两幅图都有相同花形，怎样核实哪一幅是区徽？",
+    "criterion": "核对外圈文字、整体轮廓与图注，再对照相应区旗，不能只凭花形区分。",
+    "questions": [
+      "history.regional-symbol-caption.pep-eight-lower-r326-p87-basic",
+      "history.regional-symbol-caption.pep-eight-lower-r326-p87-transfer"
+    ]
+  },
+  {
+    "topic": "history.brics-name-record",
+    "ask": "后来的合作组织缩写能直接放进早年的引文吗？",
+    "criterion": "对照原文日期和当时使用的全称。后来的名称只作注明年代的补充说明。",
+    "questions": [
+      "history.brics-name-record.pep-eight-lower-r326-p107-basic",
+      "history.brics-name-record.pep-eight-lower-r326-p107-transfer"
+    ]
+  },
+  {
+    "topic": "history.identify-the-referent-of-a-translated-historical-name-before-merging-records",
+    "ask": "译名相近的两项是否可以合并？",
+    "criterion": "逐项比对外文全名、人物或机构等类别及所处年代。证据不足时保留两条记录。",
+    "questions": [
+      "history.identify-the-referent-of-a-translated-historical-name-before-merging-records.united-nations-name-basic",
+      "history.identify-the-referent-of-a-translated-historical-name-before-merging-records.transfer"
+    ]
+  },
+  {
+    "topic": "history.distinguish-seasonal-calendar-correction-from-sexagesimal-time-notation",
+    "ask": "哪种记录能说明历月与季节的偏差得到了调整？",
+    "criterion": "寻找闰月设置和前后季节对应记录。六十进位只说明时长的计数方法。",
+    "questions": [
+      "history.distinguish-seasonal-calendar-correction-from-sexagesimal-time-notation.r139-p12-basic",
+      "history.distinguish-seasonal-calendar-correction-from-sexagesimal-time-notation.r139-p12-transfer"
+    ]
+  },
+  {
+    "topic": "history.translation-person",
+    "ask": "对照表中作者和作品挨在一起，检索时怎样避免混淆？",
+    "criterion": "先看条目类型，把人名和作品名分栏，并以书目核对作者与作品的关系。",
+    "questions": [
+      "history.translation-person.pep-54-world-second-r335-p111-basic",
+      "history.translation-person.pep-54-world-second-r335-p111-transfer"
+    ]
+  },
+  {
+    "topic": "history.lookup-organization",
+    "ask": "名称中都有同一个地名，怎样区分组织和会议？",
+    "criterion": "组织条目查成员和职责，会议条目查举行日期、议程和参会方，再核对全称。",
+    "questions": [
+      "history.lookup-organization.pep-54-world-second-r335-p112-basic",
+      "history.lookup-organization.pep-54-world-second-r335-p112-transfer"
+    ]
+  },
+  {
+    "topic": "history.el2-attendance-units",
+    "ask": "同一人两次接受帮助，汇总时如何登记？",
+    "criterion": "在同一统计期内，按人次记两次，按去重人数记一人。缺身份核对信息时不能由人次反推人数。",
+    "questions": [
+      "history.el2-attendance-units.pep-el2-r350-f97-basic",
+      "history.el2-attendance-units.pep-el2-r350-f97-transfer"
+    ]
+  }
+]
