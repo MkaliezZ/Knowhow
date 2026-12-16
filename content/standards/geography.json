@@ -1935,7 +1935,15 @@
         "geography.mars-habitat-constraints-and-measurement.q2",
         "geography.mars-habitat-constraints-and-measurement.q4",
         "geography.planet-habitability-evidence-and-limits.q2",
-        "geography.planet-habitability-evidence-and-limits.q4"
+        "geography.planet-habitability-evidence-and-limits.q4",
+        "geography.pep-g1-home.pep-required-one-r358-p1-basic",
+        "geography.pep-g1-home.pep-required-one-r358-p1-transfer",
+        "geography.pep-g1-galaxy.pep-required-one-r358-p4-basic",
+        "geography.pep-g1-galaxy.pep-required-one-r358-p4-transfer",
+        "geography.pep-g1-solar-enduse.pep-required-one-r358-p9-basic",
+        "geography.pep-g1-solar-enduse.pep-required-one-r358-p9-transfer",
+        "geography.pep-g1-glossary-sky.pep-required-one-r358-p122-basic",
+        "geography.pep-g1-glossary-sky.pep-required-one-r358-p122-transfer"
       ],
       "topics": [
         "geography.celestial-systems-scale-and-orbital-evidence",
@@ -1943,7 +1951,11 @@
         "geography.solar-irradiance-local-energy-budget",
         "geography.use-satellite-observations-to-discriminate-between-astronomical-claims",
         "geography.mars-habitat-constraints-and-measurement",
-        "geography.planet-habitability-evidence-and-limits"
+        "geography.planet-habitability-evidence-and-limits",
+        "geography.pep-g1-home",
+        "geography.pep-g1-galaxy",
+        "geography.pep-g1-solar-enduse",
+        "geography.pep-g1-glossary-sky"
       ]
     },
     {
@@ -1953,10 +1965,19 @@
         "geography.earth-seismic-wave-layers-and-rheology.q1",
         "geography.earth-seismic-wave-layers-and-rheology.q2",
         "geography.earth-seismic-wave-layers-and-rheology.q3",
-        "geography.earth-seismic-wave-layers-and-rheology.q4"
+        "geography.earth-seismic-wave-layers-and-rheology.q4",
+        "geography.pep-g1-arrival.pep-required-one-r358-p21-basic",
+        "geography.pep-g1-arrival.pep-required-one-r358-p21-transfer",
+        "geography.pep-g1-outer-shells.pep-required-one-r358-p23-basic",
+        "geography.pep-g1-outer-shells.pep-required-one-r358-p23-transfer",
+        "geography.pep-g1-landscape.pep-required-one-r358-p24-basic",
+        "geography.pep-g1-landscape.pep-required-one-r358-p24-transfer"
       ],
       "topics": [
-        "geography.earth-seismic-wave-layers-and-rheology"
+        "geography.earth-seismic-wave-layers-and-rheology",
+        "geography.pep-g1-arrival",
+        "geography.pep-g1-outer-shells",
+        "geography.pep-g1-landscape"
       ]
     },
     {
@@ -1972,12 +1993,27 @@
         "geography.earth-history-eras-and-environmental-proxies.q3",
         "geography.earth-history-eras-and-environmental-proxies.q4",
         "geography.infer-early-earth-differentiation-from-material-density-and-mobility.cosmos-basic",
-        "geography.infer-early-earth-differentiation-from-material-density-and-mobility.cosmos-transfer"
+        "geography.infer-early-earth-differentiation-from-material-density-and-mobility.cosmos-transfer",
+        "geography.pep-g1-strata.pep-required-one-r358-p15-basic",
+        "geography.pep-g1-strata.pep-required-one-r358-p15-transfer",
+        "geography.pep-g1-deep-time.pep-required-one-r358-p16-basic",
+        "geography.pep-g1-deep-time.pep-required-one-r358-p16-transfer",
+        "geography.pep-g1-mesozoic.pep-required-one-r358-p18-basic",
+        "geography.pep-g1-mesozoic.pep-required-one-r358-p18-transfer",
+        "geography.pep-g1-cenozoic.pep-required-one-r358-p19-basic",
+        "geography.pep-g1-cenozoic.pep-required-one-r358-p19-transfer",
+        "geography.pep-g1-traces.pep-required-one-r358-p20-basic",
+        "geography.pep-g1-traces.pep-required-one-r358-p20-transfer"
       ],
       "topics": [
         "geography.earth-history-eras-and-environmental-proxies",
         "geography.geologic-time-chronology-and-evidence",
-        "geography.infer-early-earth-differentiation-from-material-density-and-mobility"
+        "geography.infer-early-earth-differentiation-from-material-density-and-mobility",
+        "geography.pep-g1-strata",
+        "geography.pep-g1-deep-time",
+        "geography.pep-g1-mesozoic",
+        "geography.pep-g1-cenozoic",
+        "geography.pep-g1-traces"
       ]
     },
     {
@@ -1998,7 +2034,31 @@
         "geography.read-island-subsidence-and-reef-growth-in-a-sequence.tourism-48-basic",
         "geography.read-island-subsidence-and-reef-growth-in-a-sequence.tourism-48-transfer",
         "geography.select-coast-type-or-bathymetric-map-by-the-claim.jyt-p95-basic",
-        "geography.select-coast-type-or-bathymetric-map-by-the-claim.jyt-p95-transfer"
+        "geography.select-coast-type-or-bathymetric-map-by-the-claim.jyt-p95-transfer",
+        "geography.read-tamarisk-sand-mound-layers-as-seasonal-deposition.r142-basic",
+        "geography.read-tamarisk-sand-mound-layers-as-seasonal-deposition.r142-transfer",
+        "geography.infer-river-cutoff-from-a-connected-bend-and-an-isolated-oxbow.r154-p70-basic",
+        "geography.infer-river-cutoff-from-a-connected-bend-and-an-isolated-oxbow.r154-p70-transfer",
+        "geography.read-three-dated-shorelines-with-local-gain-and-loss.r154-p71-basic",
+        "geography.read-three-dated-shorelines-with-local-gain-and-loss.r154-p71-transfer",
+        "geography.distinguish-dune-slip-face-wind-direction-from-chain-orientation.r154-p73-basic",
+        "geography.distinguish-dune-slip-face-wind-direction-from-chain-orientation.r154-p73-transfer",
+        "geography.compare-sea-arch-connection-with-cliff-retreat-platform.r154-p74-basic",
+        "geography.compare-sea-arch-connection-with-cliff-retreat-platform.r154-p74-transfer",
+        "geography.compare-segment-grades-and-route-grade-on-a-switchback-profile.r154-p77-basic",
+        "geography.compare-segment-grades-and-route-grade-on-a-switchback-profile.r154-p77-transfer",
+        "geography.pep-g1-forms.pep-required-one-r358-p65-basic",
+        "geography.pep-g1-forms.pep-required-one-r358-p65-transfer",
+        "geography.pep-g1-karst-rock.pep-required-one-r358-p66-basic",
+        "geography.pep-g1-karst-rock.pep-required-one-r358-p66-transfer",
+        "geography.pep-g1-cave.pep-required-one-r358-p68-basic",
+        "geography.pep-g1-cave.pep-required-one-r358-p68-transfer",
+        "geography.pep-g1-wind.pep-required-one-r358-p72-basic",
+        "geography.pep-g1-wind.pep-required-one-r358-p72-transfer",
+        "geography.pep-g1-relief-form.pep-required-one-r358-p78-basic",
+        "geography.pep-g1-relief-form.pep-required-one-r358-p78-transfer",
+        "geography.pep-g1-peaks.pep-required-one-r358-p79-basic",
+        "geography.pep-g1-peaks.pep-required-one-r358-p79-transfer"
       ],
       "topics": [
         "geography.compare-karst-wind-and-coastal-landforms",
@@ -2006,7 +2066,19 @@
         "geography.landform-field-order-scale-and-profile",
         "geography.select-viewing-distance-and-angle-for-landform-evidence",
         "geography.read-island-subsidence-and-reef-growth-in-a-sequence",
-        "geography.select-coast-type-or-bathymetric-map-by-the-claim"
+        "geography.select-coast-type-or-bathymetric-map-by-the-claim",
+        "geography.read-tamarisk-sand-mound-layers-as-seasonal-deposition",
+        "geography.infer-river-cutoff-from-a-connected-bend-and-an-isolated-oxbow",
+        "geography.read-three-dated-shorelines-with-local-gain-and-loss",
+        "geography.distinguish-dune-slip-face-wind-direction-from-chain-orientation",
+        "geography.compare-sea-arch-connection-with-cliff-retreat-platform",
+        "geography.compare-segment-grades-and-route-grade-on-a-switchback-profile",
+        "geography.pep-g1-forms",
+        "geography.pep-g1-karst-rock",
+        "geography.pep-g1-cave",
+        "geography.pep-g1-wind",
+        "geography.pep-g1-relief-form",
+        "geography.pep-g1-peaks"
       ]
     },
     {
@@ -2022,12 +2094,27 @@
         "geography.atmospheric-layers-temperature-profile-and-use.q3",
         "geography.atmospheric-layers-temperature-profile-and-use.q4",
         "geography.air-pollution-inversion-ventilation-and-source-test.q1",
-        "geography.air-pollution-inversion-ventilation-and-source-test.q2"
+        "geography.air-pollution-inversion-ventilation-and-source-test.q2",
+        "geography.pep-g1-air-home.pep-required-one-r358-p27-basic",
+        "geography.pep-g1-air-home.pep-required-one-r358-p27-transfer",
+        "geography.pep-g1-emission.pep-required-one-r358-p29-basic",
+        "geography.pep-g1-emission.pep-required-one-r358-p29-transfer",
+        "geography.pep-g1-air-baseline.pep-required-one-r358-p30-basic",
+        "geography.pep-g1-air-baseline.pep-required-one-r358-p30-transfer",
+        "geography.pep-g1-lapse.pep-required-one-r358-p32-basic",
+        "geography.pep-g1-lapse.pep-required-one-r358-p32-transfer",
+        "geography.pep-g1-shield.pep-required-one-r358-p33-basic",
+        "geography.pep-g1-shield.pep-required-one-r358-p33-transfer"
       ],
       "topics": [
         "geography.air-pollution-inversion-ventilation-and-source-test",
         "geography.atmosphere-composition-dry-air-water-and-aerosols",
-        "geography.atmospheric-layers-temperature-profile-and-use"
+        "geography.atmospheric-layers-temperature-profile-and-use",
+        "geography.pep-g1-air-home",
+        "geography.pep-g1-emission",
+        "geography.pep-g1-air-baseline",
+        "geography.pep-g1-lapse",
+        "geography.pep-g1-shield"
       ]
     },
     {
@@ -2040,11 +2127,23 @@
         "geography.thermal-circulation-same-height-pressure-and-sea-breeze.q1",
         "geography.thermal-circulation-same-height-pressure-and-sea-breeze.q2",
         "geography.thermal-circulation-same-height-pressure-and-sea-breeze.q3",
-        "geography.thermal-circulation-same-height-pressure-and-sea-breeze.q4"
+        "geography.thermal-circulation-same-height-pressure-and-sea-breeze.q4",
+        "geography.pep-g1-sea-breeze.pep-required-one-r358-p38-basic",
+        "geography.pep-g1-sea-breeze.pep-required-one-r358-p38-transfer",
+        "geography.pep-g1-isobars.pep-required-one-r358-p40-basic",
+        "geography.pep-g1-isobars.pep-required-one-r358-p40-transfer",
+        "geography.pep-g1-back-radiation.pep-required-one-r358-p41-basic",
+        "geography.pep-g1-back-radiation.pep-required-one-r358-p41-transfer",
+        "geography.pep-g1-weather-source.pep-required-one-r358-p43-basic",
+        "geography.pep-g1-weather-source.pep-required-one-r358-p43-transfer"
       ],
       "topics": [
         "geography.shortwave-longwave-and-surface-heating",
-        "geography.thermal-circulation-same-height-pressure-and-sea-breeze"
+        "geography.thermal-circulation-same-height-pressure-and-sea-breeze",
+        "geography.pep-g1-sea-breeze",
+        "geography.pep-g1-isobars",
+        "geography.pep-g1-back-radiation",
+        "geography.pep-g1-weather-source"
       ]
     },
     {
@@ -2060,12 +2159,39 @@
         "geography.urban-stormwater-hydrograph-and-infiltration-design.q3",
         "geography.urban-stormwater-hydrograph-and-infiltration-design.q4",
         "geography.interpret-water-renewal-time-as-a-reservoir-scale.basic",
-        "geography.interpret-water-renewal-time-as-a-reservoir-scale.transfer"
+        "geography.interpret-water-renewal-time-as-a-reservoir-scale.transfer",
+        "geography.separate-recycled-water-throughput-from-external-makeup-in-a-habitat.q1",
+        "geography.separate-recycled-water-throughput-from-external-makeup-in-a-habitat.q2",
+        "geography.pep-g1-water-states.pep-required-one-r358-p45-basic",
+        "geography.pep-g1-water-states.pep-required-one-r358-p45-transfer",
+        "geography.pep-g1-ocean-budget.pep-required-one-r358-p46-basic",
+        "geography.pep-g1-ocean-budget.pep-required-one-r358-p46-transfer",
+        "geography.pep-g1-gravel.pep-required-one-r358-p48-basic",
+        "geography.pep-g1-gravel.pep-required-one-r358-p48-transfer",
+        "geography.pep-g1-soil-water.pep-required-one-r358-p93-basic",
+        "geography.pep-g1-soil-water.pep-required-one-r358-p93-transfer",
+        "geography.pep-g1-runoff.pep-required-one-r358-p96-basic",
+        "geography.pep-g1-runoff.pep-required-one-r358-p96-transfer",
+        "geography.pep-g1-sponge.pep-required-one-r358-p98-basic",
+        "geography.pep-g1-sponge.pep-required-one-r358-p98-transfer",
+        "geography.read-hydrosphere-inset-without-double-counting-water-categories.pep11-water-p64-basic",
+        "geography.read-hydrosphere-inset-without-double-counting-water-categories.pep11-water-p64-transfer",
+        "geography.follow-water-between-ocean-air-and-land.pep-selective-one-r330-p63-basic",
+        "geography.follow-water-between-ocean-air-and-land.pep-selective-one-r330-p63-transfer"
       ],
       "topics": [
         "geography.urban-stormwater-hydrograph-and-infiltration-design",
         "geography.water-cycle-boundary-branches-and-budget",
-        "geography.interpret-water-renewal-time-as-a-reservoir-scale"
+        "geography.interpret-water-renewal-time-as-a-reservoir-scale",
+        "geography.separate-recycled-water-throughput-from-external-makeup-in-a-habitat",
+        "geography.pep-g1-water-states",
+        "geography.pep-g1-ocean-budget",
+        "geography.pep-g1-gravel",
+        "geography.pep-g1-soil-water",
+        "geography.pep-g1-runoff",
+        "geography.pep-g1-sponge",
+        "geography.read-hydrosphere-inset-without-double-counting-water-categories",
+        "geography.follow-water-between-ocean-air-and-land"
       ]
     },
     {
@@ -2083,13 +2209,40 @@
         "geography.sea-ice-desalination-water-yield-tradeoffs.q1",
         "geography.sea-ice-desalination-water-yield-tradeoffs.q2",
         "geography.sea-ice-desalination-water-yield-tradeoffs.q3",
-        "geography.sea-ice-desalination-water-yield-tradeoffs.q4"
+        "geography.sea-ice-desalination-water-yield-tradeoffs.q4",
+        "geography.compare-ocean-temperature-depth-gradients-over-unequal-intervals.r156-pep-p50-basic",
+        "geography.compare-ocean-temperature-depth-gradients-over-unequal-intervals.r156-pep-p50-transfer",
+        "geography.compare-marine-station-seasonal-range-and-monthly-window.r156-pep-p52-basic",
+        "geography.compare-marine-station-seasonal-range-and-monthly-window.r156-pep-p52-transfer",
+        "geography.separate-coastal-climate-stations-from-basin-salinity-evidence.r156-pep-p54-basic",
+        "geography.separate-coastal-climate-stations-from-basin-salinity-evidence.r156-pep-p54-transfer",
+        "geography.compare-tidal-inundation-duration-at-two-shore-elevations.r156-pep-p59-basic",
+        "geography.compare-tidal-inundation-duration-at-two-shore-elevations.r156-pep-p59-transfer",
+        "geography.pep-g1-sst.pep-required-one-r358-p51-basic",
+        "geography.pep-g1-sst.pep-required-one-r358-p51-transfer",
+        "geography.pep-g1-freshening.pep-required-one-r358-p53-basic",
+        "geography.pep-g1-freshening.pep-required-one-r358-p53-transfer",
+        "geography.pep-g1-surge.pep-required-one-r358-p58-basic",
+        "geography.pep-g1-surge.pep-required-one-r358-p58-transfer",
+        "geography.pep-g1-tidal-hours.pep-required-one-r358-p60-basic",
+        "geography.pep-g1-tidal-hours.pep-required-one-r358-p60-transfer",
+        "geography.pep-g1-current.pep-required-one-r358-p61-basic",
+        "geography.pep-g1-current.pep-required-one-r358-p61-transfer"
       ],
       "topics": [
         "geography.local-ocean-current-transport-and-coastal-decisions",
         "geography.sea-ice-desalination-water-yield-tradeoffs",
         "geography.seawater-temperature-salinity-density-and-use",
-        "geography.waves-tides-currents-and-harbour-time-windows"
+        "geography.waves-tides-currents-and-harbour-time-windows",
+        "geography.compare-ocean-temperature-depth-gradients-over-unequal-intervals",
+        "geography.compare-marine-station-seasonal-range-and-monthly-window",
+        "geography.separate-coastal-climate-stations-from-basin-salinity-evidence",
+        "geography.compare-tidal-inundation-duration-at-two-shore-elevations",
+        "geography.pep-g1-sst",
+        "geography.pep-g1-freshening",
+        "geography.pep-g1-surge",
+        "geography.pep-g1-tidal-hours",
+        "geography.pep-g1-current"
       ]
     },
     {
@@ -2100,11 +2253,26 @@
         "geography.soil-profile-horizon-evidence-and-forming-factors.q2",
         "geography.soil-profile-horizon-evidence-and-forming-factors.q3",
         "geography.soil-profile-horizon-evidence-and-forming-factors.q4",
-        "geography.use-moist-soil-feel-as-a-texture-estimate.q2"
+        "geography.use-moist-soil-feel-as-a-texture-estimate.q2",
+        "geography.distinguish-seasonal-soil-salt-rise-from-rainfall-leaching.r142-basic",
+        "geography.distinguish-seasonal-soil-salt-rise-from-rainfall-leaching.r142-transfer",
+        "geography.pep-g1-roots.pep-required-one-r358-p81-basic",
+        "geography.pep-g1-roots.pep-required-one-r358-p81-transfer",
+        "geography.pep-g1-soil-record.pep-required-one-r358-p88-basic",
+        "geography.pep-g1-soil-record.pep-required-one-r358-p88-transfer",
+        "geography.pep-g1-profile.pep-required-one-r358-p90-basic",
+        "geography.pep-g1-profile.pep-required-one-r358-p90-transfer",
+        "geography.pep-g1-soil-time.pep-required-one-r358-p92-basic",
+        "geography.pep-g1-soil-time.pep-required-one-r358-p92-transfer"
       ],
       "topics": [
         "geography.soil-profile-horizon-evidence-and-forming-factors",
-        "geography.use-moist-soil-feel-as-a-texture-estimate"
+        "geography.use-moist-soil-feel-as-a-texture-estimate",
+        "geography.distinguish-seasonal-soil-salt-rise-from-rainfall-leaching",
+        "geography.pep-g1-roots",
+        "geography.pep-g1-soil-record",
+        "geography.pep-g1-profile",
+        "geography.pep-g1-soil-time"
       ]
     },
     {
@@ -2115,10 +2283,22 @@
         "geography.vegetation-physiognomy-water-heat-and-disturbance.q2",
         "geography.vegetation-physiognomy-water-heat-and-disturbance.q3",
         "geography.vegetation-physiognomy-water-heat-and-disturbance.q4",
-        "geography.vegetation-physiognomy-water-heat-and-disturbance.jyt-p98-basic"
+        "geography.vegetation-physiognomy-water-heat-and-disturbance.jyt-p98-basic",
+        "geography.read-forest-layering-from-local-light-gradients.r142-basic",
+        "geography.read-forest-layering-from-local-light-gradients.r142-transfer",
+        "geography.pep-g1-cover-origin.pep-required-one-r358-p82-basic",
+        "geography.pep-g1-cover-origin.pep-required-one-r358-p82-transfer",
+        "geography.pep-g1-tidal-forest.pep-required-one-r358-p85-basic",
+        "geography.pep-g1-tidal-forest.pep-required-one-r358-p85-transfer",
+        "geography.pep-g1-desert.pep-required-one-r358-p87-basic",
+        "geography.pep-g1-desert.pep-required-one-r358-p87-transfer"
       ],
       "topics": [
-        "geography.vegetation-physiognomy-water-heat-and-disturbance"
+        "geography.vegetation-physiognomy-water-heat-and-disturbance",
+        "geography.read-forest-layering-from-local-light-gradients",
+        "geography.pep-g1-cover-origin",
+        "geography.pep-g1-tidal-forest",
+        "geography.pep-g1-desert"
       ]
     },
     {
@@ -2141,14 +2321,23 @@
         "geography.relief-storage-siting-under-disrupted-road-network.q3",
         "geography.earthquake-magnitude-intensity-and-site-evidence.q1",
         "geography.earthquake-magnitude-intensity-and-site-evidence.q2",
-        "geography.earthquake-magnitude-intensity-and-site-evidence.q3"
+        "geography.earthquake-magnitude-intensity-and-site-evidence.q3",
+        "geography.pep-g1-loss.pep-required-one-r358-p99-basic",
+        "geography.pep-g1-loss.pep-required-one-r358-p99-transfer",
+        "geography.pep-g1-cooling.pep-required-one-r358-p104-basic",
+        "geography.pep-g1-cooling.pep-required-one-r358-p104-transfer",
+        "geography.pep-g1-recovery.pep-required-one-r358-p111-basic",
+        "geography.pep-g1-recovery.pep-required-one-r358-p111-transfer"
       ],
       "topics": [
         "geography.disaster-mitigation-hazard-exposure-and-redundancy",
         "geography.earthquake-magnitude-intensity-and-site-evidence",
         "geography.geologic-hazard-slope-trigger-and-exposure",
         "geography.relief-storage-siting-under-disrupted-road-network",
-        "geography.weather-hazard-types-indicators-and-compounding"
+        "geography.weather-hazard-types-indicators-and-compounding",
+        "geography.pep-g1-loss",
+        "geography.pep-g1-cooling",
+        "geography.pep-g1-recovery"
       ]
     },
     {
@@ -2167,13 +2356,22 @@
         "geography.relief-storage-siting-under-disrupted-road-network.q3",
         "geography.relief-storage-siting-under-disrupted-road-network.q4",
         "geography.read-a-station-alert-with-its-query-time-and-local-threshold.basic",
-        "geography.read-a-station-alert-with-its-query-time-and-local-threshold.transfer"
+        "geography.read-a-station-alert-with-its-query-time-and-local-threshold.transfer",
+        "geography.pep-g1-remote.pep-required-one-r358-p114-basic",
+        "geography.pep-g1-remote.pep-required-one-r358-p114-transfer",
+        "geography.pep-g1-position.pep-required-one-r358-p116-basic",
+        "geography.pep-g1-position.pep-required-one-r358-p116-transfer",
+        "geography.pep-g1-depot.pep-required-one-r358-p121-basic",
+        "geography.pep-g1-depot.pep-required-one-r358-p121-transfer"
       ],
       "topics": [
         "geography.flood-mapping-multi-date-observation-and-error-checks",
         "geography.geospatial-tools-rs-gnss-gis-roles-and-limits",
         "geography.relief-storage-siting-under-disrupted-road-network",
-        "geography.read-a-station-alert-with-its-query-time-and-local-threshold"
+        "geography.read-a-station-alert-with-its-query-time-and-local-threshold",
+        "geography.pep-g1-remote",
+        "geography.pep-g1-position",
+        "geography.pep-g1-depot"
       ]
     },
     {
@@ -2204,7 +2402,33 @@
         "geography.reasonable-population-capacity-welfare-and-policy.q2",
         "geography.reasonable-population-capacity-welfare-and-policy.q3",
         "geography.reasonable-population-capacity-welfare-and-policy.q4",
-        "geography.migrant-household-mobility-and-service-access.q2"
+        "geography.migrant-household-mobility-and-service-access.q2",
+        "geography.pep-population-read-a-density-class-without-inventing-a-point-estimate.pep-required2-population-p3-basic",
+        "geography.pep-population-read-a-density-class-without-inventing-a-point-estimate.pep-required2-population-p3-transfer",
+        "geography.pep-population-align-a-location-across-finland-population-climate-and-relief-maps.pep-required2-population-p6-basic",
+        "geography.pep-population-align-a-location-across-finland-population-climate-and-relief-maps.pep-required2-population-p6-transfer",
+        "geography.pep-population-document-dot-weight-and-gaps-in-a-historical-population-map.pep-required2-population-p7-basic",
+        "geography.pep-population-document-dot-weight-and-gaps-in-a-historical-population-map.pep-required2-population-p7-transfer",
+        "geography.pep-population-separate-journeys-unique-travellers-and-long-term-relocation.pep-required2-population-p8-basic",
+        "geography.pep-population-separate-journeys-unique-travellers-and-long-term-relocation.pep-required2-population-p8-transfer",
+        "geography.pep-population-distinguish-a-migration-memorial-from-contemporary-movement-data.pep-required2-population-p11-basic",
+        "geography.pep-population-distinguish-a-migration-memorial-from-contemporary-movement-data.pep-required2-population-p11-transfer",
+        "geography.pep-population-match-migration-arrows-to-their-period-and-origin-destination.pep-required2-population-p12-basic",
+        "geography.pep-population-match-migration-arrows-to-their-period-and-origin-destination.pep-required2-population-p12-transfer",
+        "geography.pep-population-distinguish-foreign-resident-share-from-foreign-worker-count.pep-required2-population-p14-basic",
+        "geography.pep-population-distinguish-foreign-resident-share-from-foreign-worker-count.pep-required2-population-p14-transfer",
+        "geography.pep-population-avoid-inferring-net-change-from-provincial-inflow-only.pep-required2-population-p15-basic",
+        "geography.pep-population-avoid-inferring-net-change-from-provincial-inflow-only.pep-required2-population-p15-transfer",
+        "geography.pep-population-match-age-boundary-and-reference-population-in-an-ageing-ratio.pep-required2-population-p20-basic",
+        "geography.pep-population-match-age-boundary-and-reference-population-in-an-ageing-ratio.pep-required2-population-p20-transfer",
+        "geography.pep-population-distinguish-return-business-plans-from-observed-local-employment.pep-required2-population-p22-basic",
+        "geography.pep-population-distinguish-return-business-plans-from-observed-local-employment.pep-required2-population-p22-transfer",
+        "geography.population-questions-scale.pep-required-two-r325-p1-basic",
+        "geography.population-questions-scale.pep-required-two-r325-p1-transfer",
+        "geography.migration-two-places.pep-required-two-r325-p9-basic",
+        "geography.migration-two-places.pep-required-two-r325-p9-transfer",
+        "geography.land-water-map-comparison.pep-required-two-r325-p110-basic",
+        "geography.land-water-map-comparison.pep-required-two-r325-p110-transfer"
       ],
       "topics": [
         "geography.migrant-household-mobility-and-service-access",
@@ -2213,7 +2437,20 @@
         "geography.population-concentration-link-natural-and-economic-factors",
         "geography.population-distribution-density-and-aggregation",
         "geography.population-migration-flow-matrix-and-net-change",
-        "geography.reasonable-population-capacity-welfare-and-policy"
+        "geography.reasonable-population-capacity-welfare-and-policy",
+        "geography.pep-population-read-a-density-class-without-inventing-a-point-estimate",
+        "geography.pep-population-align-a-location-across-finland-population-climate-and-relief-maps",
+        "geography.pep-population-document-dot-weight-and-gaps-in-a-historical-population-map",
+        "geography.pep-population-separate-journeys-unique-travellers-and-long-term-relocation",
+        "geography.pep-population-distinguish-a-migration-memorial-from-contemporary-movement-data",
+        "geography.pep-population-match-migration-arrows-to-their-period-and-origin-destination",
+        "geography.pep-population-distinguish-foreign-resident-share-from-foreign-worker-count",
+        "geography.pep-population-avoid-inferring-net-change-from-provincial-inflow-only",
+        "geography.pep-population-match-age-boundary-and-reference-population-in-an-ageing-ratio",
+        "geography.pep-population-distinguish-return-business-plans-from-observed-local-employment",
+        "geography.population-questions-scale",
+        "geography.migration-two-places",
+        "geography.land-water-map-comparison"
       ]
     },
     {
@@ -2229,12 +2466,36 @@
         "geography.rural-production-living-ecological-spaces-and-links.q3",
         "geography.rural-production-living-ecological-spaces-and-links.q4",
         "geography.residential-location-choice-and-sensitivity.q1",
-        "geography.residential-location-choice-and-sensitivity.q2"
+        "geography.residential-location-choice-and-sensitivity.q2",
+        "geography.settlement-land-adaptation.pep-required-two-r325-p23-basic",
+        "geography.settlement-land-adaptation.pep-required-two-r325-p23-transfer",
+        "geography.village-service-cluster.pep-required-two-r325-p25-basic",
+        "geography.village-service-cluster.pep-required-two-r325-p25-transfer",
+        "geography.urban-zone-shape.pep-required-two-r325-p27-basic",
+        "geography.urban-zone-shape.pep-required-two-r325-p27-transfer",
+        "geography.bid-rent-envelope.pep-required-two-r325-p28-basic",
+        "geography.bid-rent-envelope.pep-required-two-r325-p28-transfer",
+        "geography.urban-industry-relocation.pep-required-two-r325-p29-basic",
+        "geography.urban-industry-relocation.pep-required-two-r325-p29-transfer",
+        "geography.functional-zone-investigation.pep-required-two-r325-p30-basic",
+        "geography.functional-zone-investigation.pep-required-two-r325-p30-transfer",
+        "geography.urban-facilities-access.pep-required-two-r325-p33-basic",
+        "geography.urban-facilities-access.pep-required-two-r325-p33-transfer",
+        "geography.settlement-review-levels.pep-required-two-r325-p50-basic",
+        "geography.settlement-review-levels.pep-required-two-r325-p50-transfer"
       ],
       "topics": [
         "geography.residential-location-choice-and-sensitivity",
         "geography.rural-production-living-ecological-spaces-and-links",
-        "geography.urban-functional-zones-by-use-rent-and-time"
+        "geography.urban-functional-zones-by-use-rent-and-time",
+        "geography.settlement-land-adaptation",
+        "geography.village-service-cluster",
+        "geography.urban-zone-shape",
+        "geography.bid-rent-envelope",
+        "geography.urban-industry-relocation",
+        "geography.functional-zone-investigation",
+        "geography.urban-facilities-access",
+        "geography.settlement-review-levels"
       ]
     },
     {
@@ -2246,11 +2507,26 @@
         "geography.regional-culture-in-landscape-evidence-and-change.q3",
         "geography.regional-culture-in-landscape-evidence-and-change.q4",
         "geography.test-paris-river-landscape-interpretations-with-dated-maps.tourism-52-basic",
-        "geography.test-paris-river-landscape-interpretations-with-dated-maps.tourism-52-transfer"
+        "geography.test-paris-river-landscape-interpretations-with-dated-maps.tourism-52-transfer",
+        "geography.culture-photo-evidence.pep-required-two-r325-p42-basic",
+        "geography.culture-photo-evidence.pep-required-two-r325-p42-transfer",
+        "geography.terrace-season-views.pep-required-two-r325-p43-basic",
+        "geography.terrace-season-views.pep-required-two-r325-p43-transfer",
+        "geography.village-water-uses.pep-required-two-r325-p46-basic",
+        "geography.village-water-uses.pep-required-two-r325-p46-transfer",
+        "geography.courtyard-evidence.pep-required-two-r325-p47-basic",
+        "geography.courtyard-evidence.pep-required-two-r325-p47-transfer",
+        "geography.heritage-survey-record.pep-required-two-r325-p49-basic",
+        "geography.heritage-survey-record.pep-required-two-r325-p49-transfer"
       ],
       "topics": [
         "geography.regional-culture-in-landscape-evidence-and-change",
-        "geography.test-paris-river-landscape-interpretations-with-dated-maps"
+        "geography.test-paris-river-landscape-interpretations-with-dated-maps",
+        "geography.culture-photo-evidence",
+        "geography.terrace-season-views",
+        "geography.village-water-uses",
+        "geography.courtyard-evidence",
+        "geography.heritage-survey-record"
       ]
     },
     {
@@ -2264,11 +2540,17 @@
         "geography.urbanization-trajectories-spatial-shifts-and-impacts.q1",
         "geography.urbanization-trajectories-spatial-shifts-and-impacts.q2",
         "geography.urbanization-trajectories-spatial-shifts-and-impacts.q3",
-        "geography.urbanization-trajectories-spatial-shifts-and-impacts.q4"
+        "geography.urbanization-trajectories-spatial-shifts-and-impacts.q4",
+        "geography.urban-growth-factor.pep-required-two-r325-p34-basic",
+        "geography.urban-growth-factor.pep-required-two-r325-p34-transfer",
+        "geography.britain-town-threshold.pep-required-two-r325-p36-basic",
+        "geography.britain-town-threshold.pep-required-two-r325-p36-transfer"
       ],
       "topics": [
         "geography.urbanization-rate-decomposition-and-boundary",
-        "geography.urbanization-trajectories-spatial-shifts-and-impacts"
+        "geography.urbanization-trajectories-spatial-shifts-and-impacts",
+        "geography.urban-growth-factor",
+        "geography.britain-town-threshold"
       ]
     },
     {
@@ -2302,7 +2584,25 @@
         "geography.retail-store-online-fulfilment-and-location-change.q3",
         "geography.retail-store-online-fulfilment-and-location-change.q4",
         "geography.distinguish-retail-decline-from-a-commercial-districts-change-of-use.q1",
-        "geography.distinguish-retail-decline-from-a-commercial-districts-change-of-use.q2"
+        "geography.distinguish-retail-decline-from-a-commercial-districts-change-of-use.q2",
+        "geography.industry-site-question.pep-required-two-r325-p53-basic",
+        "geography.industry-site-question.pep-required-two-r325-p53-transfer",
+        "geography.farm-landscape-comparison.pep-required-two-r325-p55-basic",
+        "geography.farm-landscape-comparison.pep-required-two-r325-p55-transfer",
+        "geography.rice-area-yield.pep-required-two-r325-p58-basic",
+        "geography.rice-area-yield.pep-required-two-r325-p58-transfer",
+        "geography.distant-farm-market.pep-required-two-r325-p60-basic",
+        "geography.distant-farm-market.pep-required-two-r325-p60-transfer",
+        "geography.industry-flow-loop.pep-required-two-r325-p63-basic",
+        "geography.industry-flow-loop.pep-required-two-r325-p63-transfer",
+        "geography.distributed-production-links.pep-required-two-r325-p68-basic",
+        "geography.distributed-production-links.pep-required-two-r325-p68-transfer",
+        "geography.industry-move-timeline.pep-required-two-r325-p69-basic",
+        "geography.industry-move-timeline.pep-required-two-r325-p69-transfer",
+        "geography.shoe-cluster-attraction.pep-required-two-r325-p70-basic",
+        "geography.shoe-cluster-attraction.pep-required-two-r325-p70-transfer",
+        "geography.service-purpose-classification.pep-required-two-r325-p71-basic",
+        "geography.service-purpose-classification.pep-required-two-r325-p71-transfer"
       ],
       "topics": [
         "geography.agricultural-location-season-thresholds-and-output",
@@ -2312,7 +2612,16 @@
         "geography.perishable-agriculture-market-cold-chain-and-risk",
         "geography.producer-services-skilled-labour-and-business-networks",
         "geography.retail-store-online-fulfilment-and-location-change",
-        "geography.distinguish-retail-decline-from-a-commercial-districts-change-of-use"
+        "geography.distinguish-retail-decline-from-a-commercial-districts-change-of-use",
+        "geography.industry-site-question",
+        "geography.farm-landscape-comparison",
+        "geography.rice-area-yield",
+        "geography.distant-farm-market",
+        "geography.industry-flow-loop",
+        "geography.distributed-production-links",
+        "geography.industry-move-timeline",
+        "geography.shoe-cluster-attraction",
+        "geography.service-purpose-classification"
       ]
     },
     {
@@ -2342,7 +2651,27 @@
         "geography.coastal-port-resilience-hinterland-network-and-continuity.q4",
         "geography.coastal-port-resilience-hinterland-network-and-continuity.required-two-geography-basic",
         "geography.separate-port-transit-tonnage-from-local-processing-and-employment.basic",
-        "geography.separate-port-transit-tonnage-from-local-processing-and-employment.transfer"
+        "geography.separate-port-transit-tonnage-from-local-processing-and-employment.transfer",
+        "geography.urban-commute-delay.pep-required-two-r325-p38-basic",
+        "geography.urban-commute-delay.pep-required-two-r325-p38-transfer",
+        "geography.delivery-time-stages.pep-required-two-r325-p76-basic",
+        "geography.delivery-time-stages.pep-required-two-r325-p76-transfer",
+        "geography.transport-two-way-links.pep-required-two-r325-p79-basic",
+        "geography.transport-two-way-links.pep-required-two-r325-p79-transfer",
+        "geography.hub-transfer-connection.pep-required-two-r325-p82-basic",
+        "geography.hub-transfer-connection.pep-required-two-r325-p82-transfer",
+        "geography.export-oriented-rail-layout.pep-required-two-r325-p83-basic",
+        "geography.export-oriented-rail-layout.pep-required-two-r325-p83-transfer",
+        "geography.airport-target-vs-actual.pep-required-two-r325-p85-basic",
+        "geography.airport-target-vs-actual.pep-required-two-r325-p85-transfer",
+        "geography.farm-market-conversion.pep-required-two-r325-p89-basic",
+        "geography.farm-market-conversion.pep-required-two-r325-p89-transfer",
+        "geography.rail-speed-map-period.pep-required-two-r325-p90-basic",
+        "geography.rail-speed-map-period.pep-required-two-r325-p90-transfer",
+        "geography.transport-principle-tradeoff.pep-required-two-r325-p92-basic",
+        "geography.transport-principle-tradeoff.pep-required-two-r325-p92-transfer",
+        "geography.derive-tonnage-weighted-mean-haul-from-freight-turnover-and-tonnes.r88-p4-basic",
+        "geography.derive-tonnage-weighted-mean-haul-from-freight-turnover-and-tonnes.r88-p4-transfer"
       ],
       "topics": [
         "geography.coastal-port-resilience-hinterland-network-and-continuity",
@@ -2351,7 +2680,17 @@
         "geography.transport-mode-generalized-cost-and-transfer",
         "geography.transport-network-location-demand-terrain-and-staging",
         "geography.urban-congestion-bottleneck-and-modal-interventions",
-        "geography.separate-port-transit-tonnage-from-local-processing-and-employment"
+        "geography.separate-port-transit-tonnage-from-local-processing-and-employment",
+        "geography.urban-commute-delay",
+        "geography.delivery-time-stages",
+        "geography.transport-two-way-links",
+        "geography.hub-transfer-connection",
+        "geography.export-oriented-rail-layout",
+        "geography.airport-target-vs-actual",
+        "geography.farm-market-conversion",
+        "geography.rail-speed-map-period",
+        "geography.transport-principle-tradeoff",
+        "geography.derive-tonnage-weighted-mean-haul-from-freight-turnover-and-tonnes"
       ]
     },
     {
@@ -2428,14 +2767,41 @@
         "geography.food-life-cycle-emissions-per-serving-and-scenarios.q1",
         "geography.food-life-cycle-emissions-per-serving-and-scenarios.q2",
         "geography.food-life-cycle-emissions-per-serving-and-scenarios.q3",
-        "geography.food-life-cycle-emissions-per-serving-and-scenarios.q4"
+        "geography.food-life-cycle-emissions-per-serving-and-scenarios.q4",
+        "geography.society-environment-directions.pep-required-two-r325-p95-basic",
+        "geography.society-environment-directions.pep-required-two-r325-p95-transfer",
+        "geography.human-environment-chain.pep-required-two-r325-p96-basic",
+        "geography.human-environment-chain.pep-required-two-r325-p96-transfer",
+        "geography.future-aspiration-evidence.pep-required-two-r325-p101-basic",
+        "geography.future-aspiration-evidence.pep-required-two-r325-p101-transfer",
+        "geography.sustainability-roles.pep-required-two-r325-p104-basic",
+        "geography.sustainability-roles.pep-required-two-r325-p104-transfer",
+        "geography.consumption-reduction-baseline.pep-required-two-r325-p106-basic",
+        "geography.consumption-reduction-baseline.pep-required-two-r325-p106-transfer",
+        "geography.exchange-completion.pep-required-two-r325-p107-basic",
+        "geography.exchange-completion.pep-required-two-r325-p107-transfer",
+        "geography.historical-human-land-relations.pep-required-two-r325-p108-basic",
+        "geography.historical-human-land-relations.pep-required-two-r325-p108-transfer",
+        "geography.classify-everyday-environment-examples-by-the-main-action-in-a-given-table.pep-selective-three-r306-p105-basic",
+        "geography.classify-everyday-environment-examples-by-the-main-action-in-a-given-table.pep-selective-three-r306-p105-transfer",
+        "geography.hunan-s3-two-flows.hunan-s3-p14-basic",
+        "geography.hunan-s3-two-flows.hunan-s3-p14-transfer"
       ],
       "topics": [
         "geography.environment-problem-source-pathway-receptor-and-scale",
         "geography.food-life-cycle-emissions-per-serving-and-scenarios",
         "geography.land-degradation-state-drivers-and-recovery-timescale",
         "geography.sustainable-development-environment-livelihood-and-equity-evidence",
-        "geography.sustainable-production-prevention-reuse-and-treatment-stages"
+        "geography.sustainable-production-prevention-reuse-and-treatment-stages",
+        "geography.society-environment-directions",
+        "geography.human-environment-chain",
+        "geography.future-aspiration-evidence",
+        "geography.sustainability-roles",
+        "geography.consumption-reduction-baseline",
+        "geography.exchange-completion",
+        "geography.historical-human-land-relations",
+        "geography.classify-everyday-environment-examples-by-the-main-action-in-a-given-table",
+        "geography.hunan-s3-two-flows"
       ]
     },
     {
@@ -2451,13 +2817,19 @@
         "geography.national-land-space-three-control-lines-and-conflicts.q1",
         "geography.national-land-space-three-control-lines-and-conflicts.q3",
         "geography.national-land-space-three-control-lines-and-conflicts.q4",
-        "geography.national-land-space-three-control-lines-and-conflicts.required-two-geography-basic"
+        "geography.national-land-space-three-control-lines-and-conflicts.required-two-geography-basic",
+        "geography.routing-live-conditions.pep-required-two-r325-p41-basic",
+        "geography.routing-live-conditions.pep-required-two-r325-p41-transfer",
+        "geography.hunan-s3-precision-map.hunan-s3-p36-basic",
+        "geography.hunan-s3-precision-map.hunan-s3-p36-transfer"
       ],
       "topics": [
         "geography.consumer-service-threshold-range-and-catchments",
         "geography.gis-urban-service-catchments-and-population-overlap",
         "geography.migrant-household-mobility-and-service-access",
-        "geography.national-land-space-three-control-lines-and-conflicts"
+        "geography.national-land-space-three-control-lines-and-conflicts",
+        "geography.routing-live-conditions",
+        "geography.hunan-s3-precision-map"
       ]
     },
     {
@@ -2488,7 +2860,17 @@
         "geography.earth-rotation-coriolis-direction-and-limits.q3",
         "geography.earth-rotation-coriolis-direction-and-limits.q4",
         "geography.compare-rotation-distance-at-equal-time-on-different-parallels.basic",
-        "geography.compare-rotation-distance-at-equal-time-on-different-parallels.transfer"
+        "geography.compare-rotation-distance-at-equal-time-on-different-parallels.transfer",
+        "geography.separate-diurnal-and-annual-sunlight-observations.pep-selective-one-r330-p1-basic",
+        "geography.separate-diurnal-and-annual-sunlight-observations.pep-selective-one-r330-p1-transfer",
+        "geography.compare-calendar-year-to-tropical-year.pep-selective-one-r330-p6-basic",
+        "geography.compare-calendar-year-to-tropical-year.pep-selective-one-r330-p6-transfer",
+        "geography.compare-noon-altitude-at-fixed-latitude.pep-selective-one-r330-p12-basic",
+        "geography.compare-noon-altitude-at-fixed-latitude.pep-selective-one-r330-p12-transfer",
+        "geography.recover-polar-circle-from-tropic-latitude.pep-selective-one-r330-p13-basic",
+        "geography.recover-polar-circle-from-tropic-latitude.pep-selective-one-r330-p13-transfer",
+        "geography.measure-solar-term-intervals-on-a-circle.pep-selective-one-r330-p14-basic",
+        "geography.measure-solar-term-intervals-on-a-circle.pep-selective-one-r330-p14-transfer"
       ],
       "topics": [
         "geography.earth-orbit-speed-and-axis-model",
@@ -2497,7 +2879,12 @@
         "geography.longitude-time-zones-and-date-line-crossing",
         "geography.noon-solar-altitude-and-shadow-constraints",
         "geography.terminator-daylight-and-polar-day-geometry",
-        "geography.compare-rotation-distance-at-equal-time-on-different-parallels"
+        "geography.compare-rotation-distance-at-equal-time-on-different-parallels",
+        "geography.separate-diurnal-and-annual-sunlight-observations",
+        "geography.compare-calendar-year-to-tropical-year",
+        "geography.compare-noon-altitude-at-fixed-latitude",
+        "geography.recover-polar-circle-from-tropic-latitude",
+        "geography.measure-solar-term-intervals-on-a-circle"
       ]
     },
     {
@@ -2507,10 +2894,34 @@
         "geography.rock-cycle-pathways-and-evidence.q1",
         "geography.rock-cycle-pathways-and-evidence.q2",
         "geography.rock-cycle-pathways-and-evidence.q3",
-        "geography.rock-cycle-pathways-and-evidence.q4"
+        "geography.rock-cycle-pathways-and-evidence.q4",
+        "geography.compare-landform-change-rates-within-dated-windows.pep11-physical-p19-basic",
+        "geography.compare-landform-change-rates-within-dated-windows.pep11-physical-p19-transfer",
+        "geography.locate-weathering-transport-and-deposition-along-a-transect.pep11-physical-p20-basic",
+        "geography.locate-weathering-transport-and-deposition-along-a-transect.pep11-physical-p20-transfer",
+        "geography.distinguish-glacial-erosion-and-ice-melt-deposits.pep11-physical-p21-basic",
+        "geography.distinguish-glacial-erosion-and-ice-melt-deposits.pep11-physical-p21-transfer",
+        "geography.classify-igneous-rocks-by-original-cooling-location.pep11-physical-p22-basic",
+        "geography.classify-igneous-rocks-by-original-cooling-location.pep11-physical-p22-transfer",
+        "geography.test-a-sea-stack-collapse-sequence-with-dated-evidence.pep11-physical-p22-basic",
+        "geography.test-a-sea-stack-collapse-sequence-with-dated-evidence.pep11-physical-p22-transfer",
+        "geography.classify-clastic-rock-samples-with-grain-size-and-cementation.pep11-physical-p23-basic",
+        "geography.classify-clastic-rock-samples-with-grain-size-and-cementation.pep11-physical-p23-transfer",
+        "geography.test-an-ancient-process-inference-with-a-modern-analogue.pep11-physical-p25-basic",
+        "geography.test-an-ancient-process-inference-with-a-modern-analogue.pep11-physical-p25-transfer",
+        "geography.compare-landform-change-over-different-spans.pep-selective-one-r330-p17-basic",
+        "geography.compare-landform-change-over-different-spans.pep-selective-one-r330-p17-transfer"
       ],
       "topics": [
-        "geography.rock-cycle-pathways-and-evidence"
+        "geography.rock-cycle-pathways-and-evidence",
+        "geography.compare-landform-change-rates-within-dated-windows",
+        "geography.locate-weathering-transport-and-deposition-along-a-transect",
+        "geography.distinguish-glacial-erosion-and-ice-melt-deposits",
+        "geography.classify-igneous-rocks-by-original-cooling-location",
+        "geography.test-a-sea-stack-collapse-sequence-with-dated-evidence",
+        "geography.classify-clastic-rock-samples-with-grain-size-and-cementation",
+        "geography.test-an-ancient-process-inference-with-a-modern-analogue",
+        "geography.compare-landform-change-over-different-spans"
       ]
     },
     {
@@ -2557,7 +2968,21 @@
         "geography.compare-tidal-flat-accretion-and-rising-water-level-at-a-common-datum.q2",
         "geography.explain-a-mountain-road-bend-by-rise-and-horizontal-run.basic",
         "geography.explain-a-mountain-road-bend-by-rise-and-horizontal-run.transfer",
-        "geography.longshore-sediment-budget-updrift-and-downdrift.rwu-harbor-p320-basic"
+        "geography.longshore-sediment-budget-updrift-and-downdrift.rwu-harbor-p320-basic",
+        "geography.order-folding-and-later-faulting-with-cross-cutting-evidence.pep11-physical-p28-basic",
+        "geography.order-folding-and-later-faulting-with-cross-cutting-evidence.pep11-physical-p28-transfer",
+        "geography.read-red-sea-opening-arrows-and-state-projection-conditions.pep11-physical-p30-basic",
+        "geography.read-red-sea-opening-arrows-and-state-projection-conditions.pep11-physical-p30-transfer",
+        "geography.compare-mountain-road-switchbacks-and-viaducts.pep-selective-one-r330-p31-basic",
+        "geography.compare-mountain-road-switchbacks-and-viaducts.pep-selective-one-r330-p31-transfer",
+        "geography.place-alluvial-landforms-along-a-river.pep-selective-one-r330-p34-basic",
+        "geography.place-alluvial-landforms-along-a-river.pep-selective-one-r330-p34-transfer",
+        "geography.align-river-bends-in-dated-images.pep-selective-one-r330-p36-basic",
+        "geography.align-river-bends-in-dated-images.pep-selective-one-r330-p36-transfer",
+        "geography.match-riverside-settlement-to-water-level-records.pep-selective-one-r330-p37-basic",
+        "geography.match-riverside-settlement-to-water-level-records.pep-selective-one-r330-p37-transfer",
+        "geography.read-river-stages-as-morphological-evidence.pep-selective-one-r330-p38-basic",
+        "geography.read-river-stages-as-morphological-evidence.pep-selective-one-r330-p38-transfer"
       ],
       "topics": [
         "geography.chongming-estuary-shoreline-sediment-and-scenarios",
@@ -2571,7 +2996,14 @@
         "geography.river-profile-incision-lateral-erosion-and-floodplain",
         "geography.river-terraces-and-settlement-use-at-different-elevations",
         "geography.compare-tidal-flat-accretion-and-rising-water-level-at-a-common-datum",
-        "geography.explain-a-mountain-road-bend-by-rise-and-horizontal-run"
+        "geography.explain-a-mountain-road-bend-by-rise-and-horizontal-run",
+        "geography.order-folding-and-later-faulting-with-cross-cutting-evidence",
+        "geography.read-red-sea-opening-arrows-and-state-projection-conditions",
+        "geography.compare-mountain-road-switchbacks-and-viaducts",
+        "geography.place-alluvial-landforms-along-a-river",
+        "geography.align-river-bends-in-dated-images",
+        "geography.match-riverside-settlement-to-water-level-records",
+        "geography.read-river-stages-as-morphological-evidence"
       ]
     },
     {
@@ -2589,12 +3021,27 @@
         "geography.synoptic-map-timeline-with-moving-systems.q1",
         "geography.synoptic-map-timeline-with-moving-systems.q2",
         "geography.synoptic-map-timeline-with-moving-systems.q3",
-        "geography.synoptic-map-timeline-with-moving-systems.q4"
+        "geography.synoptic-map-timeline-with-moving-systems.q4",
+        "geography.pep-g1-cold-track.pep-required-one-r358-p105-basic",
+        "geography.pep-g1-cold-track.pep-required-one-r358-p105-transfer",
+        "geography.distinguish-pressure-ridges-and-troughs-from-closed-centres.pep11-atmosphere-p44-basic",
+        "geography.distinguish-pressure-ridges-and-troughs-from-closed-centres.pep11-atmosphere-p44-transfer",
+        "geography.compare-pressure-change-per-distance-in-weather-map.pep11-atmosphere-p47-basic",
+        "geography.compare-pressure-change-per-distance-in-weather-map.pep11-atmosphere-p47-transfer",
+        "geography.separate-satellite-snapshot-and-weather-forecast.pep-selective-one-r330-p41-basic",
+        "geography.separate-satellite-snapshot-and-weather-forecast.pep-selective-one-r330-p41-transfer",
+        "geography.classify-tropical-cyclone-near-centre-wind.pep-selective-one-r330-p45-basic",
+        "geography.classify-tropical-cyclone-near-centre-wind.pep-selective-one-r330-p45-transfer"
       ],
       "topics": [
         "geography.front-types-boundary-motion-and-station-sequences",
         "geography.surface-cyclone-anticyclone-wind-and-weather",
-        "geography.synoptic-map-timeline-with-moving-systems"
+        "geography.synoptic-map-timeline-with-moving-systems",
+        "geography.pep-g1-cold-track",
+        "geography.distinguish-pressure-ridges-and-troughs-from-closed-centres",
+        "geography.compare-pressure-change-per-distance-in-weather-map",
+        "geography.separate-satellite-snapshot-and-weather-forecast",
+        "geography.classify-tropical-cyclone-near-centre-wind"
       ]
     },
     {
@@ -2615,13 +3062,43 @@
         "geography.midlatitude-climates-maritime-continental-and-monsoon.q1",
         "geography.midlatitude-climates-maritime-continental-and-monsoon.q2",
         "geography.midlatitude-climates-maritime-continental-and-monsoon.q3",
-        "geography.midlatitude-climates-maritime-continental-and-monsoon.q4"
+        "geography.midlatitude-climates-maritime-continental-and-monsoon.q4",
+        "geography.match-historical-sail-heading-to-wind-origin-and-calm.pep11-atmosphere-p48-basic",
+        "geography.match-historical-sail-heading-to-wind-origin-and-calm.pep11-atmosphere-p48-transfer",
+        "geography.distinguish-polar-front-lift-from-polar-cold-subsidence.pep11-atmosphere-p49-basic",
+        "geography.distinguish-polar-front-lift-from-polar-cold-subsidence.pep11-atmosphere-p49-transfer",
+        "geography.check-closure-and-layer-arrows-in-three-cell-model.pep11-atmosphere-p50-basic",
+        "geography.check-closure-and-layer-arrows-in-three-cell-model.pep11-atmosphere-p50-transfer",
+        "geography.match-numeric-legends-before-comparing-seasonal-pressure-maps.pep11-atmosphere-p51-basic",
+        "geography.match-numeric-legends-before-comparing-seasonal-pressure-maps.pep11-atmosphere-p51-transfer",
+        "geography.match-climatogram-station-id-to-climate-zone-and-axes.pep11-atmosphere-p57-basic",
+        "geography.match-climatogram-station-id-to-climate-zone-and-axes.pep11-atmosphere-p57-transfer",
+        "geography.match-bergen-climate-chart-series-to-its-own-axis.pep11-water-p71-basic",
+        "geography.match-bergen-climate-chart-series-to-its-own-axis.pep11-water-p71-transfer",
+        "geography.read-within-year-and-between-year-rainfall-on-separate-time-axes.pep-senior-regional-resources-p25-basic",
+        "geography.read-within-year-and-between-year-rainfall-on-separate-time-axes.pep-senior-regional-resources-p25-transfer",
+        "geography.compare-east-asian-monsoon-arrow-origins.pep-selective-one-r330-p52-basic",
+        "geography.compare-east-asian-monsoon-arrow-origins.pep-selective-one-r330-p52-transfer",
+        "geography.compare-equatorial-rainfall-amount-and-seasonality.pep-selective-one-r330-p54-basic",
+        "geography.compare-equatorial-rainfall-amount-and-seasonality.pep-selective-one-r330-p54-transfer",
+        "geography.separate-national-and-local-precipitation-gradients.pep-selective-one-r330-p59-basic",
+        "geography.separate-national-and-local-precipitation-gradients.pep-selective-one-r330-p59-transfer"
       ],
       "topics": [
         "geography.climate-seasonality-pressure-controls-and-landscapes",
         "geography.global-pressure-belts-and-surface-wind-model",
         "geography.midlatitude-climates-maritime-continental-and-monsoon",
-        "geography.pressure-belt-seasonal-shift-and-monsoon-branches"
+        "geography.pressure-belt-seasonal-shift-and-monsoon-branches",
+        "geography.match-historical-sail-heading-to-wind-origin-and-calm",
+        "geography.distinguish-polar-front-lift-from-polar-cold-subsidence",
+        "geography.check-closure-and-layer-arrows-in-three-cell-model",
+        "geography.match-numeric-legends-before-comparing-seasonal-pressure-maps",
+        "geography.match-climatogram-station-id-to-climate-zone-and-axes",
+        "geography.match-bergen-climate-chart-series-to-its-own-axis",
+        "geography.read-within-year-and-between-year-rainfall-on-separate-time-axes",
+        "geography.compare-east-asian-monsoon-arrow-origins",
+        "geography.compare-equatorial-rainfall-amount-and-seasonality",
+        "geography.separate-national-and-local-precipitation-gradients"
       ]
     },
     {
@@ -2641,13 +3118,31 @@
         "geography.river-lake-connectivity-reversible-exchange-and-storage.q3",
         "geography.river-lake-connectivity-reversible-exchange-and-storage.q4",
         "geography.read-seasonal-water-symbols-without-assuming-real-time-flow.basic",
-        "geography.read-seasonal-water-symbols-without-assuming-real-time-flow.transfer"
+        "geography.read-seasonal-water-symbols-without-assuming-real-time-flow.transfer",
+        "geography.estimate-lake-storage-from-area-weighted-mean-depth.pep11-water-p65-basic",
+        "geography.estimate-lake-storage-from-area-weighted-mean-depth.pep11-water-p65-transfer",
+        "geography.separate-seasonal-lake-area-ratio-from-stored-water-ratio.pep11-water-p66-basic",
+        "geography.separate-seasonal-lake-area-ratio-from-stored-water-ratio.pep11-water-p66-transfer",
+        "geography.compare-monthly-runoff-shares-on-each-rivers-annual-base.pep11-water-p67-basic",
+        "geography.compare-monthly-runoff-shares-on-each-rivers-annual-base.pep11-water-p67-transfer",
+        "geography.compare-downstream-flow-variability-across-a-dam-breakpoint.pep11-water-p67-basic",
+        "geography.compare-downstream-flow-variability-across-a-dam-breakpoint.pep11-water-p67-transfer",
+        "geography.hunan-s3-aquifer-path.hunan-s3-p43-basic",
+        "geography.hunan-s3-aquifer-path.hunan-s3-p43-transfer",
+        "geography.hunan-s3-dry-channel.hunan-s3-p50-basic",
+        "geography.hunan-s3-dry-channel.hunan-s3-p50-transfer"
       ],
       "topics": [
         "geography.river-groundwater-exchange-head-gradient-and-reversal",
         "geography.river-lake-connectivity-reversible-exchange-and-storage",
         "geography.river-recharge-rain-snow-glacier-and-baseflow-signals",
-        "geography.read-seasonal-water-symbols-without-assuming-real-time-flow"
+        "geography.read-seasonal-water-symbols-without-assuming-real-time-flow",
+        "geography.estimate-lake-storage-from-area-weighted-mean-depth",
+        "geography.separate-seasonal-lake-area-ratio-from-stored-water-ratio",
+        "geography.compare-monthly-runoff-shares-on-each-rivers-annual-base",
+        "geography.compare-downstream-flow-variability-across-a-dam-breakpoint",
+        "geography.hunan-s3-aquifer-path",
+        "geography.hunan-s3-dry-channel"
       ]
     },
     {
@@ -2661,11 +3156,17 @@
         "geography.coastal-upwelling-nutrients-and-fishery-conditions.q1",
         "geography.coastal-upwelling-nutrients-and-fishery-conditions.q2",
         "geography.coastal-upwelling-nutrients-and-fishery-conditions.q3",
-        "geography.coastal-upwelling-nutrients-and-fishery-conditions.q4"
+        "geography.coastal-upwelling-nutrients-and-fishery-conditions.q4",
+        "geography.separate-ocean-current-arrows-from-westerly-air-route.pep11-atmosphere-p55-basic",
+        "geography.separate-ocean-current-arrows-from-westerly-air-route.pep11-atmosphere-p55-transfer",
+        "geography.reconcile-drift-endpoints-with-a-mapped-current-route.pep11-water-p69-basic",
+        "geography.reconcile-drift-endpoints-with-a-mapped-current-route.pep11-water-p69-transfer"
       ],
       "topics": [
         "geography.coastal-upwelling-nutrients-and-fishery-conditions",
-        "geography.world-ocean-gyres-boundaries-and-current-classification"
+        "geography.world-ocean-gyres-boundaries-and-current-classification",
+        "geography.separate-ocean-current-arrows-from-westerly-air-route",
+        "geography.reconcile-drift-endpoints-with-a-mapped-current-route"
       ]
     },
     {
@@ -2685,13 +3186,22 @@
         "geography.enso-teleconnections-risk-and-baseline-comparison.q3",
         "geography.enso-teleconnections-risk-and-baseline-comparison.q4",
         "geography.trace-equatorial-pacific-walker-circulation-at-two-levels.basic",
-        "geography.trace-equatorial-pacific-walker-circulation-at-two-levels.transfer"
+        "geography.trace-equatorial-pacific-walker-circulation-at-two-levels.transfer",
+        "geography.pep-g1-fishery.pep-required-one-r358-p62-basic",
+        "geography.pep-g1-fishery.pep-required-one-r358-p62-transfer",
+        "geography.distinguish-typhoon-energy-feedback-from-landfall-weakening.pep11-atmosphere-p46-basic",
+        "geography.distinguish-typhoon-energy-feedback-from-landfall-weakening.pep11-atmosphere-p46-transfer",
+        "geography.separate-pacific-anomaly-and-local-response.pep-selective-one-r330-p76-basic",
+        "geography.separate-pacific-anomaly-and-local-response.pep-selective-one-r330-p76-transfer"
       ],
       "topics": [
         "geography.air-sea-heat-moisture-flux-and-transport",
         "geography.enso-teleconnections-risk-and-baseline-comparison",
         "geography.enso-trade-wind-thermocline-and-sst-patterns",
-        "geography.trace-equatorial-pacific-walker-circulation-at-two-levels"
+        "geography.trace-equatorial-pacific-walker-circulation-at-two-levels",
+        "geography.pep-g1-fishery",
+        "geography.distinguish-typhoon-energy-feedback-from-landfall-weakening",
+        "geography.separate-pacific-anomaly-and-local-response"
       ]
     },
     {
@@ -2722,7 +3232,25 @@
         "geography.explain-local-saline-patches-within-one-climatic-belt.q1",
         "geography.explain-local-saline-patches-within-one-climatic-belt.q2",
         "geography.compare-leaching-and-retention-under-different-water-budgets.basic",
-        "geography.compare-leaching-and-retention-under-different-water-budgets.transfer"
+        "geography.compare-leaching-and-retention-under-different-water-budgets.transfer",
+        "geography.test-an-equatorial-island-climate-label-against-local-records.pep11-water-p71-basic",
+        "geography.test-an-equatorial-island-climate-label-against-local-records.pep11-water-p71-transfer",
+        "geography.separate-joint-production-from-stability-in-a-natural-system.pep11-regional-patterns-p81-basic",
+        "geography.separate-joint-production-from-stability-in-a-natural-system.pep11-regional-patterns-p81-transfer",
+        "geography.read-steady-soil-thickness-as-a-balance-between-forming-and-losing-material.pep11-regional-patterns-p82-basic",
+        "geography.read-steady-soil-thickness-as-a-balance-between-forming-and-losing-material.pep11-regional-patterns-p82-transfer",
+        "geography.separate-the-order-of-lake-infill-stages-from-their-unknown-duration.pep11-regional-patterns-p83-basic",
+        "geography.separate-the-order-of-lake-infill-stages-from-their-unknown-duration.pep11-regional-patterns-p83-transfer",
+        "geography.distinguish-first-order-changes-from-downstream-branches-in-a-reservoir-diagram.pep11-regional-patterns-p85-basic",
+        "geography.distinguish-first-order-changes-from-downstream-branches-in-a-reservoir-diagram.pep11-regional-patterns-p85-transfer",
+        "geography.distinguish-climate-zonation-from-geologic-concentration-in-resource-maps.pep-selective-three-r303-p10-basic",
+        "geography.distinguish-climate-zonation-from-geologic-concentration-in-resource-maps.pep-selective-three-r303-p10-transfer",
+        "geography.hunan-s3-forest-services.hunan-s3-p24-basic",
+        "geography.hunan-s3-forest-services.hunan-s3-p24-transfer",
+        "geography.relate-savanna-movement-to-seasonal-forage.pep-selective-one-r330-p58-basic",
+        "geography.relate-savanna-movement-to-seasonal-forage.pep-selective-one-r330-p58-transfer",
+        "geography.distinguish-linked-change-and-spatial-contrast.pep-selective-one-r330-p79-basic",
+        "geography.distinguish-linked-change-and-spatial-contrast.pep-selective-one-r330-p79-transfer"
       ],
       "topics": [
         "geography.continental-interior-moisture-zonation-and-exceptions",
@@ -2732,7 +3260,16 @@
         "geography.latitudinal-zonation-heat-gradient-and-matched-transects",
         "geography.mountain-vertical-belt-base-belt-and-slope-aspects",
         "geography.natural-environment-causal-chains-and-spatial-lags",
-        "geography.compare-leaching-and-retention-under-different-water-budgets"
+        "geography.compare-leaching-and-retention-under-different-water-budgets",
+        "geography.test-an-equatorial-island-climate-label-against-local-records",
+        "geography.separate-joint-production-from-stability-in-a-natural-system",
+        "geography.read-steady-soil-thickness-as-a-balance-between-forming-and-losing-material",
+        "geography.separate-the-order-of-lake-infill-stages-from-their-unknown-duration",
+        "geography.distinguish-first-order-changes-from-downstream-branches-in-a-reservoir-diagram",
+        "geography.distinguish-climate-zonation-from-geologic-concentration-in-resource-maps",
+        "geography.hunan-s3-forest-services",
+        "geography.relate-savanna-movement-to-seasonal-forage",
+        "geography.distinguish-linked-change-and-spatial-contrast"
       ]
     },
     {
@@ -2746,11 +3283,29 @@
         "geography.region-boundaries-gradients-and-scale-change.q1",
         "geography.region-boundaries-gradients-and-scale-change.q2",
         "geography.region-boundaries-gradients-and-scale-change.q3",
-        "geography.region-boundaries-gradients-and-scale-change.q4"
+        "geography.region-boundaries-gradients-and-scale-change.q4",
+        "geography.interpret-restricted-development-by-a-regions-main-function.q1",
+        "geography.interpret-restricted-development-by-a-regions-main-function.q2",
+        "geography.functional-map-scope.pep-required-two-r325-p112-basic",
+        "geography.functional-map-scope.pep-required-two-r325-p112-transfer",
+        "geography.limit-a-resource-distribution-theory-to-the-observations-that-support-it.pep-selective-three-r303-p36-basic",
+        "geography.limit-a-resource-distribution-theory-to-the-observations-that-support-it.pep-selective-three-r303-p36-transfer",
+        "geography.dialect-map-sampling.pep-selective-two-r334-p4-basic",
+        "geography.dialect-map-sampling.pep-selective-two-r334-p4-transfer",
+        "geography.compare-old-regions-modern-borders.pep-selective-two-r334-p6-basic",
+        "geography.compare-old-regions-modern-borders.pep-selective-two-r334-p6-transfer",
+        "geography.regional-scale-index.pep-selective-two-r334-p91-basic",
+        "geography.regional-scale-index.pep-selective-two-r334-p91-transfer"
       ],
       "topics": [
         "geography.region-boundaries-gradients-and-scale-change",
-        "geography.region-types-purpose-homogeneity-network-and-administration"
+        "geography.region-types-purpose-homogeneity-network-and-administration",
+        "geography.interpret-restricted-development-by-a-regions-main-function",
+        "geography.functional-map-scope",
+        "geography.limit-a-resource-distribution-theory-to-the-observations-that-support-it",
+        "geography.dialect-map-sampling",
+        "geography.compare-old-regions-modern-borders",
+        "geography.regional-scale-index"
       ]
     },
     {
@@ -2781,7 +3336,13 @@
         "geography.land-resource-quality-season-availability-and-comparative-fit.q3",
         "geography.land-resource-quality-season-availability-and-comparative-fit.q4",
         "geography.pair-resource-endowment-with-demand-to-test-regional-complementarity.zhongtu-region-p110-basic",
-        "geography.pair-resource-endowment-with-demand-to-test-regional-complementarity.zhongtu-region-p110-transfer"
+        "geography.pair-resource-endowment-with-demand-to-test-regional-complementarity.zhongtu-region-p110-transfer",
+        "geography.region-inside-outside-evidence.pep-selective-two-r334-p1-basic",
+        "geography.region-inside-outside-evidence.pep-selective-two-r334-p1-transfer",
+        "geography.resource-feedback-capacity.pep-selective-two-r334-p17-basic",
+        "geography.resource-feedback-capacity.pep-selective-two-r334-p17-transfer",
+        "geography.mutual-regional-flows.pep-selective-two-r334-p59-basic",
+        "geography.mutual-regional-flows.pep-selective-two-r334-p59-transfer"
       ],
       "topics": [
         "geography.land-resource-quality-season-availability-and-comparative-fit",
@@ -2790,7 +3351,10 @@
         "geography.regional-connectivity-flow-asymmetry-and-interdependence",
         "geography.regional-integrity-water-land-and-livelihood-cascades",
         "geography.regional-natural-endowment-changing-utility-and-constraints",
-        "geography.pair-resource-endowment-with-demand-to-test-regional-complementarity"
+        "geography.pair-resource-endowment-with-demand-to-test-regional-complementarity",
+        "geography.region-inside-outside-evidence",
+        "geography.resource-feedback-capacity",
+        "geography.mutual-regional-flows"
       ]
     },
     {
@@ -2808,12 +3372,30 @@
         "geography.polycentric-metropolitan-regions-spillovers-and-core-dependence.q1",
         "geography.polycentric-metropolitan-regions-spillovers-and-core-dependence.q2",
         "geography.polycentric-metropolitan-regions-spillovers-and-core-dependence.q3",
-        "geography.polycentric-metropolitan-regions-spillovers-and-core-dependence.q4"
+        "geography.polycentric-metropolitan-regions-spillovers-and-core-dependence.q4",
+        "geography.urban-benefit-chain.pep-selective-two-r334-p39-basic",
+        "geography.urban-benefit-chain.pep-selective-two-r334-p39-transfer",
+        "geography.rail-hub-timing.pep-selective-two-r334-p40-basic",
+        "geography.rail-hub-timing.pep-selective-two-r334-p40-transfer",
+        "geography.city-function-separate-size.pep-selective-two-r334-p41-basic",
+        "geography.city-function-separate-size.pep-selective-two-r334-p41-transfer",
+        "geography.national-network-coverage.pep-selective-two-r334-p45-basic",
+        "geography.national-network-coverage.pep-selective-two-r334-p45-transfer",
+        "geography.global-function-evidence.pep-selective-two-r334-p46-basic",
+        "geography.global-function-evidence.pep-selective-two-r334-p46-transfer",
+        "geography.urban-plan-vs-outcome.pep-selective-two-r334-p55-basic",
+        "geography.urban-plan-vs-outcome.pep-selective-two-r334-p55-transfer"
       ],
       "topics": [
         "geography.metropolis-radiation-inputs-outputs-and-functional-reach",
         "geography.new-york-harbour-canal-and-changing-hinterland",
-        "geography.polycentric-metropolitan-regions-spillovers-and-core-dependence"
+        "geography.polycentric-metropolitan-regions-spillovers-and-core-dependence",
+        "geography.urban-benefit-chain",
+        "geography.rail-hub-timing",
+        "geography.city-function-separate-size",
+        "geography.national-network-coverage",
+        "geography.global-function-evidence",
+        "geography.urban-plan-vs-outcome"
       ]
     },
     {
@@ -2835,14 +3417,26 @@
         "geography.mauritius-diversification-sequence-and-model-transfer-test.q1",
         "geography.mauritius-diversification-sequence-and-model-transfer-test.q3",
         "geography.separate-construction-job-years-from-continuing-regional-employment.q1",
-        "geography.separate-construction-job-years-from-continuing-regional-employment.q2"
+        "geography.separate-construction-job-years-from-continuing-regional-employment.q2",
+        "geography.separate-jiaozuo-output-recovery-from-attribution-to-one-industry.pep-senior-regional-resources-p35-basic",
+        "geography.separate-jiaozuo-output-recovery-from-attribution-to-one-industry.pep-senior-regional-resources-p35-transfer",
+        "geography.urban-spread-lag.pep-selective-two-r334-p48-basic",
+        "geography.urban-spread-lag.pep-selective-two-r334-p48-transfer",
+        "geography.value-added-stage.pep-selective-two-r334-p51-basic",
+        "geography.value-added-stage.pep-selective-two-r334-p51-transfer",
+        "geography.producer-services-contracts.pep-selective-two-r334-p54-basic",
+        "geography.producer-services-contracts.pep-selective-two-r334-p54-transfer"
       ],
       "topics": [
         "geography.industrial-structure-change-cause-testing-and-path-dependence",
         "geography.mauritius-diversification-sequence-and-model-transfer-test",
         "geography.sector-composition-share-level-and-employment-divergence",
         "geography.shanghai-industrial-transition-evidence-and-value-chain-upgrading",
-        "geography.separate-construction-job-years-from-continuing-regional-employment"
+        "geography.separate-construction-job-years-from-continuing-regional-employment",
+        "geography.separate-jiaozuo-output-recovery-from-attribution-to-one-industry",
+        "geography.urban-spread-lag",
+        "geography.value-added-stage",
+        "geography.producer-services-contracts"
       ]
     },
     {
@@ -2860,12 +3454,21 @@
         "geography.jingdezhen-ceramics-heritage-innovation-and-resource-use.q1",
         "geography.jingdezhen-ceramics-heritage-innovation-and-resource-use.q2",
         "geography.jingdezhen-ceramics-heritage-innovation-and-resource-use.q3",
-        "geography.jingdezhen-ceramics-heritage-innovation-and-resource-use.q4"
+        "geography.jingdezhen-ceramics-heritage-innovation-and-resource-use.q4",
+        "geography.match-new-industries-to-distinct-local-assets-in-jiaozuo.pep-senior-regional-resources-p34-basic",
+        "geography.match-new-industries-to-distinct-local-assets-in-jiaozuo.pep-senior-regional-resources-p34-transfer",
+        "geography.use-policy-dates-and-industry-records-to-distinguish-kitakyushu-transition-phases.pep-senior-regional-resources-p36-basic",
+        "geography.use-policy-dates-and-industry-records-to-distinguish-kitakyushu-transition-phases.pep-senior-regional-resources-p36-transfer",
+        "geography.coal-jobs-chain.pep-selective-two-r334-p33-basic",
+        "geography.coal-jobs-chain.pep-selective-two-r334-p33-transfer"
       ],
       "topics": [
         "geography.fuxin-transition-skills-site-rehabilitation-and-outcomes",
         "geography.jingdezhen-ceramics-heritage-innovation-and-resource-use",
-        "geography.resource-city-depletion-versus-market-cycle-and-exposure"
+        "geography.resource-city-depletion-versus-market-cycle-and-exposure",
+        "geography.match-new-industries-to-distinct-local-assets-in-jiaozuo",
+        "geography.use-policy-dates-and-industry-records-to-distinguish-kitakyushu-transition-phases",
+        "geography.coal-jobs-chain"
       ]
     },
     {
@@ -2879,11 +3482,35 @@
         "geography.sandland-restoration-zones-water-and-livelihood-management.q1",
         "geography.sandland-restoration-zones-water-and-livelihood-management.q2",
         "geography.sandland-restoration-zones-water-and-livelihood-management.q3",
-        "geography.sandland-restoration-zones-water-and-livelihood-management.q4"
+        "geography.sandland-restoration-zones-water-and-livelihood-management.q4",
+        "geography.read-which-karst-desertification-pressures-feed-back-to-cropland-use.pep-senior-regional-resources-p24-basic",
+        "geography.read-which-karst-desertification-pressures-feed-back-to-cropland-use.pep-senior-regional-resources-p24-transfer",
+        "geography.compare-a-fixed-grazing-range-to-seasonal-movement-on-a-sahel-diagram.pep-senior-regional-resources-p27-basic",
+        "geography.compare-a-fixed-grazing-range-to-seasonal-movement-on-a-sahel-diagram.pep-senior-regional-resources-p27-transfer",
+        "geography.keep-land-use-share-and-crop-composition-share-on-their-own-totals.pep-senior-regional-resources-p30-basic",
+        "geography.keep-land-use-share-and-crop-composition-share-on-their-own-totals.pep-senior-regional-resources-p30-transfer",
+        "geography.distinguish-which-ecosystem-state-changed-in-contrasting-landscape-labels.pep-selective-three-r306-p74-basic",
+        "geography.distinguish-which-ecosystem-state-changed-in-contrasting-landscape-labels.pep-selective-three-r306-p74-transfer",
+        "geography.compare-erosion-severity-shares-and-changed-areas-with-separate-denominators.pep-selective-three-r306-p75-basic",
+        "geography.compare-erosion-severity-shares-and-changed-areas-with-separate-denominators.pep-selective-three-r306-p75-transfer",
+        "geography.hunan-s3-erosion-barrier.hunan-s3-p21-basic",
+        "geography.hunan-s3-erosion-barrier.hunan-s3-p21-transfer",
+        "geography.dryland-wet-year-bias.pep-selective-two-r334-p26-basic",
+        "geography.dryland-wet-year-bias.pep-selective-two-r334-p26-transfer",
+        "geography.sahel-land-pressure.pep-selective-two-r334-p28-basic",
+        "geography.sahel-land-pressure.pep-selective-two-r334-p28-transfer"
       ],
       "topics": [
         "geography.ecological-fragility-sensitivity-recovery-and-pressures",
-        "geography.sandland-restoration-zones-water-and-livelihood-management"
+        "geography.sandland-restoration-zones-water-and-livelihood-management",
+        "geography.read-which-karst-desertification-pressures-feed-back-to-cropland-use",
+        "geography.compare-a-fixed-grazing-range-to-seasonal-movement-on-a-sahel-diagram",
+        "geography.keep-land-use-share-and-crop-composition-share-on-their-own-totals",
+        "geography.distinguish-which-ecosystem-state-changed-in-contrasting-landscape-labels",
+        "geography.compare-erosion-severity-shares-and-changed-areas-with-separate-denominators",
+        "geography.hunan-s3-erosion-barrier",
+        "geography.dryland-wet-year-bias",
+        "geography.sahel-land-pressure"
       ]
     },
     {
@@ -2917,7 +3544,23 @@
         "geography.plateau-to-arid-basin-water-transfer-proposal-scenario-audit.q1",
         "geography.plateau-to-arid-basin-water-transfer-proposal-scenario-audit.q2",
         "geography.plateau-to-arid-basin-water-transfer-proposal-scenario-audit.q3",
-        "geography.plateau-to-arid-basin-water-transfer-proposal-scenario-audit.q4"
+        "geography.plateau-to-arid-basin-water-transfer-proposal-scenario-audit.q4",
+        "geography.hunan-s3-line-status.hunan-s3-p72-basic",
+        "geography.hunan-s3-line-status.hunan-s3-p72-transfer",
+        "geography.hunan-s3-export-flow.hunan-s3-p74-basic",
+        "geography.hunan-s3-export-flow.hunan-s3-p74-transfer",
+        "geography.resource-field-net-supply.pep-selective-two-r334-p73-basic",
+        "geography.resource-field-net-supply.pep-selective-two-r334-p73-transfer",
+        "geography.irrigation-salt-balance.pep-selective-two-r334-p75-basic",
+        "geography.irrigation-salt-balance.pep-selective-two-r334-p75-transfer",
+        "geography.labor-per-item.pep-selective-two-r334-p77-basic",
+        "geography.labor-per-item.pep-selective-two-r334-p77-transfer",
+        "geography.inland-factory-market-route.pep-selective-two-r334-p78-basic",
+        "geography.inland-factory-market-route.pep-selective-two-r334-p78-transfer",
+        "geography.supply-chain-linkages.pep-selective-two-r334-p84-basic",
+        "geography.supply-chain-linkages.pep-selective-two-r334-p84-transfer",
+        "geography.interbasin-screen.pep-selective-two-r334-p89-basic",
+        "geography.interbasin-screen.pep-selective-two-r334-p89-transfer"
       ],
       "topics": [
         "geography.cotton-textile-transfer-fibre-mills-water-and-market",
@@ -2926,7 +3569,15 @@
         "geography.industrial-transfer-task-versus-ownership-and-employment",
         "geography.interregional-transfer-source-capacity-loss-and-demand-timing",
         "geography.plateau-to-arid-basin-water-transfer-proposal-scenario-audit",
-        "geography.south-north-water-transfer-demand-and-supply-portfolio"
+        "geography.south-north-water-transfer-demand-and-supply-portfolio",
+        "geography.hunan-s3-line-status",
+        "geography.hunan-s3-export-flow",
+        "geography.resource-field-net-supply",
+        "geography.irrigation-salt-balance",
+        "geography.labor-per-item",
+        "geography.inland-factory-market-route",
+        "geography.supply-chain-linkages",
+        "geography.interbasin-screen"
       ]
     },
     {
@@ -2949,13 +3600,25 @@
         "geography.rhine-basin-cross-border-warning-and-water-quality.q2",
         "geography.rhine-basin-cross-border-warning-and-water-quality.q3",
         "geography.rhine-basin-cross-border-warning-and-water-quality.q4",
-        "geography.xinan-river-ecological-compensation-and-shared-monitoring.regional-development-original-basic"
+        "geography.xinan-river-ecological-compensation-and-shared-monitoring.regional-development-original-basic",
+        "geography.sediment-increment.pep-selective-two-r334-p63-basic",
+        "geography.sediment-increment.pep-selective-two-r334-p63-transfer",
+        "geography.slope-gully-measures.pep-selective-two-r334-p64-basic",
+        "geography.slope-gully-measures.pep-selective-two-r334-p64-transfer",
+        "geography.downstream-loss-location.pep-selective-two-r334-p67-basic",
+        "geography.downstream-loss-location.pep-selective-two-r334-p67-transfer",
+        "geography.sector-water-volume.pep-selective-two-r334-p68-basic",
+        "geography.sector-water-volume.pep-selective-two-r334-p68-transfer"
       ],
       "topics": [
         "geography.basin-allocation-upstream-downstream-seasonal-water-account",
         "geography.rhine-basin-cross-border-warning-and-water-quality",
         "geography.xinan-river-ecological-compensation-and-shared-monitoring",
-        "geography.yellow-river-sediment-management-source-reservoir-and-channel"
+        "geography.yellow-river-sediment-management-source-reservoir-and-channel",
+        "geography.sediment-increment",
+        "geography.slope-gully-measures",
+        "geography.downstream-loss-location",
+        "geography.sector-water-volume"
       ]
     },
     {
@@ -2979,14 +3642,23 @@
         "geography.separate-port-transit-tonnage-from-local-processing-and-employment.zhongtu-region-p111-basic",
         "geography.separate-port-transit-tonnage-from-local-processing-and-employment.zhongtu-region-p111-transfer",
         "geography.separate-the-local-transport-need-from-a-cross-border-contractors-contribution.zhongtu-region-p111-basic",
-        "geography.separate-the-local-transport-need-from-a-cross-border-contractors-contribution.zhongtu-region-p111-transfer"
+        "geography.separate-the-local-transport-need-from-a-cross-border-contractors-contribution.zhongtu-region-p111-transfer",
+        "geography.interpret-a-dated-map-of-signed-cooperation-documents.zhongtu-region-p109-basic",
+        "geography.interpret-a-dated-map-of-signed-cooperation-documents.zhongtu-region-p109-transfer",
+        "geography.port-zone-local-benefit.pep-selective-two-r334-p86-basic",
+        "geography.port-zone-local-benefit.pep-selective-two-r334-p86-transfer",
+        "geography.regional-evidence-port-benefits.regional-cooperation-p113-basic",
+        "geography.regional-evidence-port-benefits.regional-cooperation-p113-transfer"
       ],
       "topics": [
         "geography.belt-road-corridors-cross-border-roles-and-interoperability",
         "geography.china-laos-railway-access-local-value-and-balances",
         "geography.international-cooperation-global-supply-risk-and-joint-governance",
         "geography.separate-port-transit-tonnage-from-local-processing-and-employment",
-        "geography.separate-the-local-transport-need-from-a-cross-border-contractors-contribution"
+        "geography.separate-the-local-transport-need-from-a-cross-border-contractors-contribution",
+        "geography.interpret-a-dated-map-of-signed-cooperation-documents",
+        "geography.port-zone-local-benefit",
+        "geography.regional-evidence-port-benefits"
       ]
     },
     {
@@ -3008,14 +3680,107 @@
         "geography.distinguish-ore-grade-and-contained-metal-from-recovered-output.hunan-minerals-p53-basic",
         "geography.distinguish-ore-grade-and-contained-metal-from-recovered-output.hunan-minerals-p53-transfer",
         "geography.read-mineral-reserve-indicators-with-their-comparison-base-and-unit.hunan-minerals-p55-basic",
-        "geography.read-mineral-reserve-indicators-with-their-comparison-base-and-unit.hunan-minerals-p55-transfer"
+        "geography.read-mineral-reserve-indicators-with-their-comparison-base-and-unit.hunan-minerals-p55-transfer",
+        "geography.distinguish-coastal-reservoir-annual-supply-from-storage-capacity.r156-pep-p56-basic",
+        "geography.distinguish-coastal-reservoir-annual-supply-from-storage-capacity.r156-pep-p56-transfer",
+        "geography.pep-g1-ice-stock.pep-required-one-r358-p63-basic",
+        "geography.pep-g1-ice-stock.pep-required-one-r358-p63-transfer",
+        "geography.compare-oil-and-gas-import-partners-using-fuel-specific-totals.zhongtu-region-p114-basic",
+        "geography.compare-oil-and-gas-import-partners-using-fuel-specific-totals.zhongtu-region-p114-transfer",
+        "geography.classify-a-mineral-under-more-than-one-explicit-criterion.hunan-resource-p57-basic",
+        "geography.classify-a-mineral-under-more-than-one-explicit-criterion.hunan-resource-p57-transfer",
+        "geography.distinguish-mineral-trade-value-and-share-on-a-dual-axis-chart.hunan-minerals-p56-basic",
+        "geography.distinguish-mineral-trade-value-and-share-on-a-dual-axis-chart.hunan-minerals-p56-transfer",
+        "geography.compare-coastal-groundwater-sections-before-and-after-saltwater-intrusion.r133-hunan-folio-basic",
+        "geography.compare-coastal-groundwater-sections-before-and-after-saltwater-intrusion.r133-hunan-folio-transfer",
+        "geography.separate-a-coal-distribution-map-from-its-economic-share-over-time.pep-senior-regional-resources-p21-basic",
+        "geography.separate-a-coal-distribution-map-from-its-economic-share-over-time.pep-senior-regional-resources-p21-transfer",
+        "geography.distinguish-physical-resource-presence-from-usable-supply-in-a-given-era.pep-selective-three-r303-p6-basic",
+        "geography.distinguish-physical-resource-presence-from-usable-supply-in-a-given-era.pep-selective-three-r303-p6-transfer",
+        "geography.account-for-a-food-products-resource-use-across-matched-chain-stages.pep-selective-three-r303-p7-basic",
+        "geography.account-for-a-food-products-resource-use-across-matched-chain-stages.pep-selective-three-r303-p7-transfer",
+        "geography.distinguish-increasing-supply-from-reducing-demand-in-a-resource-balance.pep-selective-three-r303-p26-basic",
+        "geography.distinguish-increasing-supply-from-reducing-demand-in-a-resource-balance.pep-selective-three-r303-p26-transfer",
+        "geography.reconcile-supply-and-consumption-growth-with-starting-energy-totals.pep-selective-three-r303-p29-basic",
+        "geography.reconcile-supply-and-consumption-growth-with-starting-energy-totals.pep-selective-three-r303-p29-transfer",
+        "geography.distinguish-an-energy-reserve-stock-from-a-period-supply-flow.pep-selective-three-r306-p101-basic",
+        "geography.distinguish-an-energy-reserve-stock-from-a-period-supply-flow.pep-selective-three-r306-p101-transfer",
+        "geography.separate-grouped-transport-capacity-from-what-actually-arrived.pep-selective-three-r306-p102-basic",
+        "geography.separate-grouped-transport-capacity-from-what-actually-arrived.pep-selective-three-r306-p102-transfer",
+        "geography.hunan-s3-resource-status.hunan-s3-p3-basic",
+        "geography.hunan-s3-resource-status.hunan-s3-p3-transfer",
+        "geography.hunan-s3-resource-cluster.hunan-s3-p5-basic",
+        "geography.hunan-s3-resource-cluster.hunan-s3-p5-transfer",
+        "geography.hunan-s3-coal-branches.hunan-s3-p9-basic",
+        "geography.hunan-s3-coal-branches.hunan-s3-p9-transfer",
+        "geography.hunan-s3-island-hypothesis.hunan-s3-p12-basic",
+        "geography.hunan-s3-island-hypothesis.hunan-s3-p12-transfer",
+        "geography.hunan-s3-cistern-sites.hunan-s3-p42-basic",
+        "geography.hunan-s3-cistern-sites.hunan-s3-p42-transfer",
+        "geography.hunan-s3-water-mismatch.hunan-s3-p45-basic",
+        "geography.hunan-s3-water-mismatch.hunan-s3-p45-transfer",
+        "geography.hunan-s3-new-find.hunan-s3-p60-basic",
+        "geography.hunan-s3-new-find.hunan-s3-p60-transfer",
+        "geography.hunan-s3-recovery-yield.hunan-s3-p61-basic",
+        "geography.hunan-s3-recovery-yield.hunan-s3-p61-transfer",
+        "geography.hunan-s3-fuel-shock.hunan-s3-p64-basic",
+        "geography.hunan-s3-fuel-shock.hunan-s3-p64-transfer",
+        "geography.hunan-s3-petroleum-basins.hunan-s3-p66-basic",
+        "geography.hunan-s3-petroleum-basins.hunan-s3-p66-transfer",
+        "geography.hunan-s3-reserve-horizon.hunan-s3-p67-basic",
+        "geography.hunan-s3-reserve-horizon.hunan-s3-p67-transfer",
+        "geography.hunan-s3-sea-production.hunan-s3-p68-basic",
+        "geography.hunan-s3-sea-production.hunan-s3-p68-transfer",
+        "geography.hunan-s3-producer-ranking.hunan-s3-p69-basic",
+        "geography.hunan-s3-producer-ranking.hunan-s3-p69-transfer",
+        "geography.hunan-s3-energy-mix.hunan-s3-p70-basic",
+        "geography.hunan-s3-energy-mix.hunan-s3-p70-transfer",
+        "geography.hunan-s3-import-gap.hunan-s3-p71-basic",
+        "geography.hunan-s3-import-gap.hunan-s3-p71-transfer",
+        "geography.separate-water-stock-and-annual-supply.pep-selective-one-r330-p77-basic",
+        "geography.separate-water-stock-and-annual-supply.pep-selective-one-r330-p77-transfer",
+        "geography.compare-lawn-water-at-equal-service.pep-selective-one-r330-p92-basic",
+        "geography.compare-lawn-water-at-equal-service.pep-selective-one-r330-p92-transfer",
+        "geography.energy-share-vs-tonnage.pep-selective-two-r334-p72-basic",
+        "geography.energy-share-vs-tonnage.pep-selective-two-r334-p72-transfer"
       ],
       "topics": [
         "geography.china-energy-security-regional-mix-and-quality-of-supply",
         "geography.renewable-resource-recovery-time-and-rate",
         "geography.usable-freshwater-quantity-quality-and-distance",
         "geography.read-mineral-reserve-indicators-with-their-comparison-base-and-unit",
-        "geography.distinguish-ore-grade-and-contained-metal-from-recovered-output"
+        "geography.distinguish-ore-grade-and-contained-metal-from-recovered-output",
+        "geography.distinguish-coastal-reservoir-annual-supply-from-storage-capacity",
+        "geography.pep-g1-ice-stock",
+        "geography.compare-oil-and-gas-import-partners-using-fuel-specific-totals",
+        "geography.classify-a-mineral-under-more-than-one-explicit-criterion",
+        "geography.distinguish-mineral-trade-value-and-share-on-a-dual-axis-chart",
+        "geography.compare-coastal-groundwater-sections-before-and-after-saltwater-intrusion",
+        "geography.separate-a-coal-distribution-map-from-its-economic-share-over-time",
+        "geography.distinguish-physical-resource-presence-from-usable-supply-in-a-given-era",
+        "geography.account-for-a-food-products-resource-use-across-matched-chain-stages",
+        "geography.distinguish-increasing-supply-from-reducing-demand-in-a-resource-balance",
+        "geography.reconcile-supply-and-consumption-growth-with-starting-energy-totals",
+        "geography.distinguish-an-energy-reserve-stock-from-a-period-supply-flow",
+        "geography.separate-grouped-transport-capacity-from-what-actually-arrived",
+        "geography.hunan-s3-resource-status",
+        "geography.hunan-s3-resource-cluster",
+        "geography.hunan-s3-coal-branches",
+        "geography.hunan-s3-island-hypothesis",
+        "geography.hunan-s3-cistern-sites",
+        "geography.hunan-s3-water-mismatch",
+        "geography.hunan-s3-new-find",
+        "geography.hunan-s3-recovery-yield",
+        "geography.hunan-s3-fuel-shock",
+        "geography.hunan-s3-petroleum-basins",
+        "geography.hunan-s3-reserve-horizon",
+        "geography.hunan-s3-sea-production",
+        "geography.hunan-s3-producer-ranking",
+        "geography.hunan-s3-energy-mix",
+        "geography.hunan-s3-import-gap",
+        "geography.separate-water-stock-and-annual-supply",
+        "geography.compare-lawn-water-at-equal-service",
+        "geography.energy-share-vs-tonnage"
       ]
     },
     {
@@ -3062,7 +3827,21 @@
         "geography.reconcile-cropland-gains-losses-and-annual-total.basic",
         "geography.reconcile-cropland-gains-losses-and-annual-total.transfer",
         "geography.distinguish-multiple-cropping-index-from-cultivation-ratio.basic",
-        "geography.distinguish-multiple-cropping-index-from-cultivation-ratio.transfer"
+        "geography.distinguish-multiple-cropping-index-from-cultivation-ratio.transfer",
+        "geography.test-whether-a-substitute-reduces-competition-for-the-original-land-resource.pep-selective-three-r303-p27-basic",
+        "geography.test-whether-a-substitute-reduces-competition-for-the-original-land-resource.pep-selective-three-r303-p27-transfer",
+        "geography.separate-a-temporary-market-shortfall-from-an-annual-grain-total.pep-selective-three-r305-p42-basic",
+        "geography.separate-a-temporary-market-shortfall-from-an-annual-grain-total.pep-selective-three-r305-p42-transfer",
+        "geography.decompose-food-demand-into-staple-and-feed-when-totals-stay-similar.pep-selective-three-r305-p43-basic",
+        "geography.decompose-food-demand-into-staple-and-feed-when-totals-stay-similar.pep-selective-three-r305-p43-transfer",
+        "geography.match-regional-field-quality-problems-to-separate-observation-indicators.pep-selective-three-r305-p45-basic",
+        "geography.match-regional-field-quality-problems-to-separate-observation-indicators.pep-selective-three-r305-p45-transfer",
+        "geography.classify-resource-security-cases-by-supply-distribution-or-demand-evidence.pep-selective-three-r305-p53-basic",
+        "geography.classify-resource-security-cases-by-supply-distribution-or-demand-evidence.pep-selective-three-r305-p53-transfer",
+        "geography.separate-a-high-harvest-year-from-a-long-run-cropland-capacity-record.pep-selective-three-r305-p55-basic",
+        "geography.separate-a-high-harvest-year-from-a-long-run-cropland-capacity-record.pep-selective-three-r305-p55-transfer",
+        "geography.hunan-s3-grain-axes.hunan-s3-p33-basic",
+        "geography.hunan-s3-grain-axes.hunan-s3-p33-transfer"
       ],
       "topics": [
         "geography.china-cropland-distribution-charts-area-composition-and-claims",
@@ -3071,7 +3850,14 @@
         "geography.distinguish-reserve-farmland-production-capacity-from-grain-in-storage",
         "geography.separate-regional-average-cropland-grades-from-parcel-and-area-evidence",
         "geography.reconcile-cropland-gains-losses-and-annual-total",
-        "geography.distinguish-multiple-cropping-index-from-cultivation-ratio"
+        "geography.distinguish-multiple-cropping-index-from-cultivation-ratio",
+        "geography.test-whether-a-substitute-reduces-competition-for-the-original-land-resource",
+        "geography.separate-a-temporary-market-shortfall-from-an-annual-grain-total",
+        "geography.decompose-food-demand-into-staple-and-feed-when-totals-stay-similar",
+        "geography.match-regional-field-quality-problems-to-separate-observation-indicators",
+        "geography.classify-resource-security-cases-by-supply-distribution-or-demand-evidence",
+        "geography.separate-a-high-harvest-year-from-a-long-run-cropland-capacity-record",
+        "geography.hunan-s3-grain-axes"
       ]
     },
     {
@@ -3085,11 +3871,35 @@
         "geography.coastal-port-resilience-hinterland-network-and-continuity.q1",
         "geography.coastal-port-resilience-hinterland-network-and-continuity.q2",
         "geography.coastal-port-resilience-hinterland-network-and-continuity.q3",
-        "geography.coastal-port-resilience-hinterland-network-and-continuity.q4"
+        "geography.coastal-port-resilience-hinterland-network-and-continuity.q4",
+        "geography.separate-a-marine-space-design-rendering-from-observed-site-evidence.pep-selective-three-r305-p46-basic",
+        "geography.separate-a-marine-space-design-rendering-from-observed-site-evidence.pep-selective-three-r305-p46-transfer",
+        "geography.audit-coastal-area-length-and-island-count-as-different-spatial-indicators.pep-selective-three-r305-p51-basic",
+        "geography.audit-coastal-area-length-and-island-count-as-different-spatial-indicators.pep-selective-three-r305-p51-transfer",
+        "geography.match-island-living-constraints-with-corresponding-service-records.pep-selective-three-r305-p52-basic",
+        "geography.match-island-living-constraints-with-corresponding-service-records.pep-selective-three-r305-p52-transfer",
+        "geography.hunan-s3-island-scales.hunan-s3-p76-basic",
+        "geography.hunan-s3-island-scales.hunan-s3-p76-transfer",
+        "geography.hunan-s3-sea-trade.hunan-s3-p79-basic",
+        "geography.hunan-s3-sea-trade.hunan-s3-p79-transfer",
+        "geography.hunan-s3-island-link.hunan-s3-p81-basic",
+        "geography.hunan-s3-island-link.hunan-s3-p81-transfer",
+        "geography.hunan-s3-coastal-network.hunan-s3-p82-basic",
+        "geography.hunan-s3-coastal-network.hunan-s3-p82-transfer",
+        "geography.hunan-s3-canal-compare.hunan-s3-p83-basic",
+        "geography.hunan-s3-canal-compare.hunan-s3-p83-transfer"
       ],
       "topics": [
         "geography.coastal-port-resilience-hinterland-network-and-continuity",
-        "geography.marine-space-depth-layers-time-windows-and-public-safety"
+        "geography.marine-space-depth-layers-time-windows-and-public-safety",
+        "geography.separate-a-marine-space-design-rendering-from-observed-site-evidence",
+        "geography.audit-coastal-area-length-and-island-count-as-different-spatial-indicators",
+        "geography.match-island-living-constraints-with-corresponding-service-records",
+        "geography.hunan-s3-island-scales",
+        "geography.hunan-s3-sea-trade",
+        "geography.hunan-s3-island-link",
+        "geography.hunan-s3-coastal-network",
+        "geography.hunan-s3-canal-compare"
       ]
     },
     {
@@ -3110,13 +3920,43 @@
         "geography.paris-agreement-pledges-inventory-and-joint-climate-action.q2",
         "geography.paris-agreement-pledges-inventory-and-joint-climate-action.q3",
         "geography.paris-agreement-pledges-inventory-and-joint-climate-action.q4",
-        "geography.paris-agreement-pledges-inventory-and-joint-climate-action.pep-resource-international-111-transfer"
+        "geography.paris-agreement-pledges-inventory-and-joint-climate-action.pep-resource-international-111-transfer",
+        "geography.connect-climate-negotiating-positions-to-exposure-and-capacity.pep-resource-international-109-basic",
+        "geography.connect-climate-negotiating-positions-to-exposure-and-capacity.pep-resource-international-109-transfer",
+        "geography.compare-energy-mix-emissions-using-common-energy-units-and-weighted-factors.pep-selective-three-r303-p33-basic",
+        "geography.compare-energy-mix-emissions-using-common-energy-units-and-weighted-factors.pep-selective-three-r303-p33-transfer",
+        "geography.separate-an-awareness-event-from-measurements-of-coastal-change.pep-selective-three-r306-p81-basic",
+        "geography.separate-an-awareness-event-from-measurements-of-coastal-change.pep-selective-three-r306-p81-transfer",
+        "geography.separate-observed-low-elevation-from-a-modeled-inundation-claim.pep-selective-three-r306-p84-basic",
+        "geography.separate-observed-low-elevation-from-a-modeled-inundation-claim.pep-selective-three-r306-p84-transfer",
+        "geography.distinguish-shared-climate-objectives-from-different-regional-capacities.pep-selective-three-r306-p87-basic",
+        "geography.distinguish-shared-climate-objectives-from-different-regional-capacities.pep-selective-three-r306-p87-transfer",
+        "geography.read-a-warming-projection-band-without-turning-it-into-a-single-observation.pep-selective-three-r306-p88-basic",
+        "geography.read-a-warming-projection-band-without-turning-it-into-a-single-observation.pep-selective-three-r306-p88-transfer",
+        "geography.hunan-s3-household-carbon.hunan-s3-p85-basic",
+        "geography.hunan-s3-household-carbon.hunan-s3-p85-transfer",
+        "geography.hunan-s3-equivalent.hunan-s3-p87-basic",
+        "geography.hunan-s3-equivalent.hunan-s3-p87-transfer",
+        "geography.hunan-s3-long-record.hunan-s3-p89-basic",
+        "geography.hunan-s3-long-record.hunan-s3-p89-transfer",
+        "geography.hunan-s3-allowance-balance.hunan-s3-p92-basic",
+        "geography.hunan-s3-allowance-balance.hunan-s3-p92-transfer"
       ],
       "topics": [
         "geography.atmospheric-carbon-budget-net-flow-and-concentration-trend",
         "geography.climate-security-mitigation-adaptation-and-residual-risk",
         "geography.greenhouse-longwave-energy-imbalance-and-multi-year-evidence",
-        "geography.paris-agreement-pledges-inventory-and-joint-climate-action"
+        "geography.paris-agreement-pledges-inventory-and-joint-climate-action",
+        "geography.connect-climate-negotiating-positions-to-exposure-and-capacity",
+        "geography.compare-energy-mix-emissions-using-common-energy-units-and-weighted-factors",
+        "geography.separate-an-awareness-event-from-measurements-of-coastal-change",
+        "geography.separate-observed-low-elevation-from-a-modeled-inundation-claim",
+        "geography.distinguish-shared-climate-objectives-from-different-regional-capacities",
+        "geography.read-a-warming-projection-band-without-turning-it-into-a-single-observation",
+        "geography.hunan-s3-household-carbon",
+        "geography.hunan-s3-equivalent",
+        "geography.hunan-s3-long-record",
+        "geography.hunan-s3-allowance-balance"
       ]
     },
     {
@@ -3151,7 +3991,33 @@
         "geography.giant-panda-park-cross-region-corridor-evidence.zhmap-s3-p103-basic",
         "geography.giant-panda-park-cross-region-corridor-evidence.zhmap-s3-p103-transfer",
         "geography.protected-area-effectiveness-landscape-pressure-displacement.zhmap-s3-p105-basic",
-        "geography.protected-area-effectiveness-landscape-pressure-displacement.zhmap-s3-p105-transfer"
+        "geography.protected-area-effectiveness-landscape-pressure-displacement.zhmap-s3-p105-transfer",
+        "geography.separate-reserve-locations-and-area-coverage-on-point-maps.zhmap-s3-p92-basic",
+        "geography.separate-reserve-locations-and-area-coverage-on-point-maps.zhmap-s3-p92-transfer",
+        "geography.classify-reserves-by-the-main-protection-object.zhmap-s3-p94-basic",
+        "geography.classify-reserves-by-the-main-protection-object.zhmap-s3-p94-transfer",
+        "geography.compare-reserve-count-total-area-and-mean-area.zhmap-s3-p95-basic",
+        "geography.compare-reserve-count-total-area-and-mean-area.zhmap-s3-p95-transfer",
+        "geography.distinguish-a-conservation-story-from-a-landscape-change-evidence-series.pep-selective-three-r306-p73-basic",
+        "geography.distinguish-a-conservation-story-from-a-landscape-change-evidence-series.pep-selective-three-r306-p73-transfer",
+        "geography.compare-ecological-recovery-photos-only-after-aligning-site-and-period.pep-selective-three-r306-p76-basic",
+        "geography.compare-ecological-recovery-photos-only-after-aligning-site-and-period.pep-selective-three-r306-p76-transfer",
+        "geography.separate-protected-sites-by-feature-category-before-comparing-map-counts.pep-selective-three-r306-p79-basic",
+        "geography.separate-protected-sites-by-feature-category-before-comparing-map-counts.pep-selective-three-r306-p79-transfer",
+        "geography.hunan-s3-small-island.hunan-s3-p93-basic",
+        "geography.hunan-s3-small-island.hunan-s3-p93-transfer",
+        "geography.hunan-s3-park-purpose.hunan-s3-p95-basic",
+        "geography.hunan-s3-park-purpose.hunan-s3-p95-transfer",
+        "geography.hunan-s3-ibis-trend.hunan-s3-p98-basic",
+        "geography.hunan-s3-ibis-trend.hunan-s3-p98-transfer",
+        "geography.hunan-s3-source-headwaters.hunan-s3-p101-basic",
+        "geography.hunan-s3-source-headwaters.hunan-s3-p101-transfer",
+        "geography.hunan-s3-porpoise-habitat.hunan-s3-p102-basic",
+        "geography.hunan-s3-porpoise-habitat.hunan-s3-p102-transfer",
+        "geography.regional-evidence-reserve-dates.reserve-security-p93-basic",
+        "geography.regional-evidence-reserve-dates.reserve-security-p93-transfer",
+        "geography.regional-evidence-reserve-edge.reserve-security-p98-basic",
+        "geography.regional-evidence-reserve-edge.reserve-security-p98-transfer"
       ],
       "topics": [
         "geography.giant-panda-park-cross-region-corridor-evidence",
@@ -3161,7 +4027,20 @@
         "geography.locate-a-flyway-stopover-at-route-and-wetland-scales",
         "geography.choose-a-natural-reference-site-to-assess-human-disturbance",
         "geography.distinguish-mapped-panda-habitat-from-potential-habitat-and-observations",
-        "geography.interpret-a-reserves-share-of-regional-ecosystem-service-change"
+        "geography.interpret-a-reserves-share-of-regional-ecosystem-service-change",
+        "geography.separate-reserve-locations-and-area-coverage-on-point-maps",
+        "geography.classify-reserves-by-the-main-protection-object",
+        "geography.compare-reserve-count-total-area-and-mean-area",
+        "geography.distinguish-a-conservation-story-from-a-landscape-change-evidence-series",
+        "geography.compare-ecological-recovery-photos-only-after-aligning-site-and-period",
+        "geography.separate-protected-sites-by-feature-category-before-comparing-map-counts",
+        "geography.hunan-s3-small-island",
+        "geography.hunan-s3-park-purpose",
+        "geography.hunan-s3-ibis-trend",
+        "geography.hunan-s3-source-headwaters",
+        "geography.hunan-s3-porpoise-habitat",
+        "geography.regional-evidence-reserve-dates",
+        "geography.regional-evidence-reserve-edge"
       ]
     },
     {
@@ -3185,14 +4064,26 @@
         "geography.transboundary-governance-shared-monitoring-and-cost-sharing.q3",
         "geography.transboundary-governance-shared-monitoring-and-cost-sharing.q4",
         "geography.compare-cross-border-marine-monitoring-stations-and-timing.basic",
-        "geography.compare-cross-border-marine-monitoring-stations-and-timing.transfer"
+        "geography.compare-cross-border-marine-monitoring-stations-and-timing.transfer",
+        "geography.label-source-reduction-separately-from-reported-impact-reduction.pep-selective-three-r306-p69-basic",
+        "geography.label-source-reduction-separately-from-reported-impact-reduction.pep-selective-three-r306-p69-transfer",
+        "geography.weigh-shared-observations-separately-from-announced-environmental-cooperation.pep-selective-three-r306-p71-basic",
+        "geography.weigh-shared-observations-separately-from-announced-environmental-cooperation.pep-selective-three-r306-p71-transfer",
+        "geography.hunan-s3-electronic-flow.hunan-s3-p106-basic",
+        "geography.hunan-s3-electronic-flow.hunan-s3-p106-transfer",
+        "geography.hunan-s3-cooperation-record.hunan-s3-p107-basic",
+        "geography.hunan-s3-cooperation-record.hunan-s3-p107-transfer"
       ],
       "topics": [
         "geography.crossborder-waste-transfer-risk-traceability-and-destination",
         "geography.crossborder-water-pollution-time-lag-and-load",
         "geography.transboundary-air-pollution-upwind-evidence-and-coordination",
         "geography.transboundary-governance-shared-monitoring-and-cost-sharing",
-        "geography.compare-cross-border-marine-monitoring-stations-and-timing"
+        "geography.compare-cross-border-marine-monitoring-stations-and-timing",
+        "geography.label-source-reduction-separately-from-reported-impact-reduction",
+        "geography.weigh-shared-observations-separately-from-announced-environmental-cooperation",
+        "geography.hunan-s3-electronic-flow",
+        "geography.hunan-s3-cooperation-record"
       ]
     },
     {
@@ -3209,14 +4100,50 @@
         "geography.xinan-river-ecological-compensation-and-shared-monitoring.zhmap-s3-p102-basic",
         "geography.xinan-river-ecological-compensation-and-shared-monitoring.zhmap-s3-p102-transfer",
         "geography.mangrove-service-limits-and-protection-evidence.zhmap-s3-p104-basic",
-        "geography.mangrove-service-limits-and-protection-evidence.zhmap-s3-p104-transfer"
+        "geography.mangrove-service-limits-and-protection-evidence.zhmap-s3-p104-transfer",
+        "geography.choose-an-environmental-cooperation-instrument-for-a-local-constraint.pep-security-p108-basic",
+        "geography.choose-an-environmental-cooperation-instrument-for-a-local-constraint.pep-security-p108-transfer",
+        "geography.compare-human-inputs-and-wastes-with-the-environments-service-limits.pep-selective-three-r303-p12-basic",
+        "geography.compare-human-inputs-and-wastes-with-the-environments-service-limits.pep-selective-three-r303-p12-transfer",
+        "geography.compare-farmland-case-improvement-using-a-baseline-and-a-matching-reference.pep-selective-three-r305-p56-basic",
+        "geography.compare-farmland-case-improvement-using-a-baseline-and-a-matching-reference.pep-selective-three-r305-p56-transfer",
+        "geography.read-an-environmental-service-decline-before-labelling-a-safety-threshold.pep-selective-three-r306-p57-basic",
+        "geography.read-an-environmental-service-decline-before-labelling-a-safety-threshold.pep-selective-three-r306-p57-transfer",
+        "geography.read-whether-a-shared-river-record-confirms-recovery-after-an-event.pep-selective-three-r306-p67-basic",
+        "geography.read-whether-a-shared-river-record-confirms-recovery-after-an-event.pep-selective-three-r306-p67-transfer",
+        "geography.weigh-stated-electricity-benefits-against-a-separate-evidence-category.pep-selective-three-r306-p91-basic",
+        "geography.weigh-stated-electricity-benefits-against-a-separate-evidence-category.pep-selective-three-r306-p91-transfer",
+        "geography.separate-global-environmental-goal-language-from-local-outcome-evidence.pep-selective-three-r306-p93-basic",
+        "geography.separate-global-environmental-goal-language-from-local-outcome-evidence.pep-selective-three-r306-p93-transfer",
+        "geography.classify-energy-records-into-longer-planning-and-annual-observation-columns.pep-selective-three-r306-p100-basic",
+        "geography.classify-energy-records-into-longer-planning-and-annual-observation-columns.pep-selective-three-r306-p100-transfer",
+        "geography.separate-a-warning-summary-from-a-recorded-environmental-event.pep-selective-three-r306-p103-basic",
+        "geography.separate-a-warning-summary-from-a-recorded-environmental-event.pep-selective-three-r306-p103-transfer",
+        "geography.check-which-sections-of-a-school-environment-plan-still-need-results.pep-selective-three-r306-p104-basic",
+        "geography.check-which-sections-of-a-school-environment-plan-still-need-results.pep-selective-three-r306-p104-transfer",
+        "geography.hunan-s3-marginal-land.hunan-s3-p32-basic",
+        "geography.hunan-s3-marginal-land.hunan-s3-p32-transfer",
+        "geography.hunan-s3-curve-turn.hunan-s3-p108-basic",
+        "geography.hunan-s3-curve-turn.hunan-s3-p108-transfer"
       ],
       "topics": [
         "geography.ecological-civilization-development-path-and-burden-shifts",
         "geography.environment-security-cascades-critical-service-and-recovery",
         "geography.resource-environment-policy-instruments-and-evidence-chain",
         "geography.xinan-river-ecological-compensation-and-shared-monitoring",
-        "geography.mangrove-service-limits-and-protection-evidence"
+        "geography.mangrove-service-limits-and-protection-evidence",
+        "geography.choose-an-environmental-cooperation-instrument-for-a-local-constraint",
+        "geography.compare-human-inputs-and-wastes-with-the-environments-service-limits",
+        "geography.compare-farmland-case-improvement-using-a-baseline-and-a-matching-reference",
+        "geography.read-an-environmental-service-decline-before-labelling-a-safety-threshold",
+        "geography.read-whether-a-shared-river-record-confirms-recovery-after-an-event",
+        "geography.weigh-stated-electricity-benefits-against-a-separate-evidence-category",
+        "geography.separate-global-environmental-goal-language-from-local-outcome-evidence",
+        "geography.classify-energy-records-into-longer-planning-and-annual-observation-columns",
+        "geography.separate-a-warning-summary-from-a-recorded-environmental-event",
+        "geography.check-which-sections-of-a-school-environment-plan-still-need-results",
+        "geography.hunan-s3-marginal-land",
+        "geography.hunan-s3-curve-turn"
       ]
     },
     {
@@ -3234,12 +4161,18 @@
         "geography.polaris-direction-and-latitude-with-horizon-correction.q1",
         "geography.polaris-direction-and-latitude-with-horizon-correction.q2",
         "geography.polaris-direction-and-latitude-with-horizon-correction.q3",
-        "geography.polaris-direction-and-latitude-with-horizon-correction.q4"
+        "geography.polaris-direction-and-latitude-with-horizon-correction.q4",
+        "geography.pep-g1-wander.pep-required-one-r358-p2-basic",
+        "geography.pep-g1-wander.pep-required-one-r358-p2-transfer",
+        "geography.pep-g1-moon-altitude.pep-required-one-r358-p5-basic",
+        "geography.pep-g1-moon-altitude.pep-required-one-r358-p5-transfer"
       ],
       "topics": [
         "geography.night-sky-chart-time-place-and-facing",
         "geography.northern-seasonal-constellations-at-matched-evening-hour",
-        "geography.polaris-direction-and-latitude-with-horizon-correction"
+        "geography.polaris-direction-and-latitude-with-horizon-correction",
+        "geography.pep-g1-wander",
+        "geography.pep-g1-moon-altitude"
       ]
     },
     {
@@ -3293,13 +4226,19 @@
         "geography.solar-system-bodies-by-orbit-and-physical-composition.q4",
         "geography.celestial-systems-scale-and-orbital-evidence.q4",
         "geography.earth-orbit-speed-and-axis-model.q3",
-        "geography.solar-system-bodies-by-orbit-and-physical-composition.os-astro2e-p224-transfer"
+        "geography.solar-system-bodies-by-orbit-and-physical-composition.os-astro2e-p224-transfer",
+        "geography.pep-g1-terrestrial.pep-required-one-r358-p6-basic",
+        "geography.pep-g1-terrestrial.pep-required-one-r358-p6-transfer",
+        "geography.separate-new-land-area-from-shorter-cross-water-travel-time.pep-selective-three-r305-p49-basic",
+        "geography.separate-new-land-area-from-shorter-cross-water-travel-time.pep-selective-three-r305-p49-transfer"
       ],
       "topics": [
         "geography.celestial-systems-scale-and-orbital-evidence",
         "geography.earth-orbit-speed-and-axis-model",
         "geography.planet-orbit-structure-from-plan-and-edge-views",
-        "geography.solar-system-bodies-by-orbit-and-physical-composition"
+        "geography.solar-system-bodies-by-orbit-and-physical-composition",
+        "geography.pep-g1-terrestrial",
+        "geography.separate-new-land-area-from-shorter-cross-water-travel-time"
       ]
     },
     {
@@ -3336,12 +4275,15 @@
         "geography.astronomical-tide-range-and-local-prediction.q2",
         "geography.astronomical-tide-range-and-local-prediction.q3",
         "geography.astronomical-tide-range-and-local-prediction.q4",
-        "geography.eclipse-node-alignment-shadow-and-observer-location.os-astro2e-p120-transfer"
+        "geography.eclipse-node-alignment-shadow-and-observer-location.os-astro2e-p120-transfer",
+        "geography.distinguish-lunar-phase-and-cloud-loss.pep-selective-one-r330-p15-basic",
+        "geography.distinguish-lunar-phase-and-cloud-loss.pep-selective-one-r330-p15-transfer"
       ],
       "topics": [
         "geography.astronomical-tide-range-and-local-prediction",
         "geography.eclipse-node-alignment-shadow-and-observer-location",
-        "geography.lunar-phase-sun-angle-and-observation-window"
+        "geography.lunar-phase-sun-angle-and-observation-window",
+        "geography.distinguish-lunar-phase-and-cloud-loss"
       ]
     },
     {
@@ -3357,11 +4299,20 @@
         "geography.solar-space-weather-regional-impact-evidence-map.q3",
         "geography.solar-space-weather-regional-impact-evidence-map.q4",
         "geography.solar-atmosphere-layers-by-image-channel-and-occultation.os-astro2e-p500-transfer",
-        "geography.solar-space-weather-regional-impact-evidence-map.os-astro2e-p514-basic"
+        "geography.solar-space-weather-regional-impact-evidence-map.os-astro2e-p514-basic",
+        "geography.pep-g1-solar-layers.pep-required-one-r358-p10-basic",
+        "geography.pep-g1-solar-layers.pep-required-one-r358-p10-transfer",
+        "geography.pep-g1-sunspots.pep-required-one-r358-p11-basic",
+        "geography.pep-g1-sunspots.pep-required-one-r358-p11-transfer",
+        "geography.pep-g1-cycle.pep-required-one-r358-p13-basic",
+        "geography.pep-g1-cycle.pep-required-one-r358-p13-transfer"
       ],
       "topics": [
         "geography.solar-atmosphere-layers-by-image-channel-and-occultation",
-        "geography.solar-space-weather-regional-impact-evidence-map"
+        "geography.solar-space-weather-regional-impact-evidence-map",
+        "geography.pep-g1-solar-layers",
+        "geography.pep-g1-sunspots",
+        "geography.pep-g1-cycle"
       ]
     },
     {
@@ -3950,13 +4901,16 @@
         "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.wuliangsuhai-p1575-basic",
         "geography.watershed-nitrogen-cycle-transformations-and-export-balance.luke-nitrogen-p110-soil-transfer",
         "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-basic",
-        "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-transfer"
+        "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-transfer",
+        "geography.judge-average-minimum-and-variation-by-their-own-reference-lines.r198-salem-report-basic",
+        "geography.judge-average-minimum-and-variation-by-their-own-reference-lines.r198-salem-report-transfer"
       ],
       "topics": [
         "geography.catchment-carbon-land-water-and-sediment-transfers",
         "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
         "geography.watershed-nitrogen-cycle-transformations-and-export-balance",
-        "geography.trace-two-way-environmental-flows-from-a-specified-study-object"
+        "geography.trace-two-way-environmental-flows-from-a-specified-study-object",
+        "geography.judge-average-minimum-and-variation-by-their-own-reference-lines"
       ]
     },
     {
@@ -4000,12 +4954,15 @@
         "geography.taihu-water-quality-recovery-and-multi-indicator-evidence.q2",
         "geography.taihu-water-quality-recovery-and-multi-indicator-evidence.q3",
         "geography.taihu-water-quality-recovery-and-multi-indicator-evidence.q4",
-        "geography.china-water-resources-total-overlap-uses-and-seasonal-access.q5"
+        "geography.china-water-resources-total-overlap-uses-and-seasonal-access.q5",
+        "geography.hunan-s3-water-map.hunan-s3-p48-basic",
+        "geography.hunan-s3-water-map.hunan-s3-p48-transfer"
       ],
       "topics": [
         "geography.china-surface-water-monitoring-groups-denominators-and-sites",
         "geography.china-water-resources-total-overlap-uses-and-seasonal-access",
-        "geography.taihu-water-quality-recovery-and-multi-indicator-evidence"
+        "geography.taihu-water-quality-recovery-and-multi-indicator-evidence",
+        "geography.hunan-s3-water-map"
       ]
     },
     {
@@ -4026,12 +4983,24 @@
         "geography.school-water-ph-and-turbidity-demonstration-limits.q4",
         "geography.water-sample-labels-field-duplicates-and-blank-evidence.water-p10-basic",
         "geography.school-water-ph-and-turbidity-demonstration-limits.ph-paper-reading-precision-transfer",
-        "geography.school-water-ph-and-turbidity-demonstration-limits.transparency-record-transfer"
+        "geography.school-water-ph-and-turbidity-demonstration-limits.transparency-record-transfer",
+        "geography.separate-river-section-observations-from-water-sample-indicators.jyt-p96-basic",
+        "geography.separate-river-section-observations-from-water-sample-indicators.jyt-p96-transfer",
+        "geography.flag-a-flow-observation-that-the-survey-could-not-take.r198-salem-report-basic",
+        "geography.flag-a-flow-observation-that-the-survey-could-not-take.r198-salem-report-transfer",
+        "geography.compare-station-data-by-observation-mode-in-the-survey-matrix.r198-salem-report-basic",
+        "geography.compare-station-data-by-observation-mode-in-the-survey-matrix.r198-salem-report-transfer",
+        "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings.r198-salem-report-basic",
+        "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings.r198-salem-report-transfer"
       ],
       "topics": [
         "geography.school-water-ph-and-turbidity-demonstration-limits",
         "geography.surface-water-sampling-site-time-and-mixing-design",
-        "geography.water-sample-labels-field-duplicates-and-blank-evidence"
+        "geography.water-sample-labels-field-duplicates-and-blank-evidence",
+        "geography.separate-river-section-observations-from-water-sample-indicators",
+        "geography.flag-a-flow-observation-that-the-survey-could-not-take",
+        "geography.compare-station-data-by-observation-mode-in-the-survey-matrix",
+        "geography.preserve-continuous-series-breaks-when-comparing-with-spot-readings"
       ]
     },
     {
@@ -4075,13 +5044,16 @@
         "geography.climate-ocean-heat-duration-coral-impact-and-recovery.q5",
         "geography.china-dual-carbon-pathway-cumulative-emissions-and-sector-co-benefits.required-two-food-lifecycle-basic",
         "geography.climate-warming-ecosystem-phenology-range-and-controls.plateau-phenology-p2843-transfer",
-        "geography.climate-warming-ecosystem-phenology-range-and-controls.plateau-treeline-p2844-basic"
+        "geography.climate-warming-ecosystem-phenology-range-and-controls.plateau-treeline-p2844-basic",
+        "geography.read-a-dated-tree-ring-mark-as-bracketing-a-local-glacier-advance.pep-selective-three-r306-p89-basic",
+        "geography.read-a-dated-tree-ring-mark-as-bracketing-a-local-glacier-advance.pep-selective-three-r306-p89-transfer"
       ],
       "topics": [
         "geography.carbon-peak-neutrality-path-inventory-and-implementation",
         "geography.china-dual-carbon-pathway-cumulative-emissions-and-sector-co-benefits",
         "geography.climate-ocean-heat-duration-coral-impact-and-recovery",
-        "geography.climate-warming-ecosystem-phenology-range-and-controls"
+        "geography.climate-warming-ecosystem-phenology-range-and-controls",
+        "geography.read-a-dated-tree-ring-mark-as-bracketing-a-local-glacier-advance"
       ]
     },
     {
@@ -4095,11 +5067,20 @@
         "geography.ground-ozone-photochemistry-downwind-and-health-exposure.q1",
         "geography.ground-ozone-photochemistry-downwind-and-health-exposure.q2",
         "geography.ground-ozone-photochemistry-downwind-and-health-exposure.q3",
-        "geography.ground-ozone-photochemistry-downwind-and-health-exposure.q4"
+        "geography.ground-ozone-photochemistry-downwind-and-health-exposure.q4",
+        "geography.read-aqi-from-maximum-individual-index-and-track-which-component-changed.r133-hunan-folio-basic",
+        "geography.read-aqi-from-maximum-individual-index-and-track-which-component-changed.r133-hunan-folio-transfer",
+        "geography.compare-monthly-air-quality-band-frequency-after-checking-observed-days.pep-selective-three-r306-p60-basic",
+        "geography.compare-monthly-air-quality-band-frequency-after-checking-observed-days.pep-selective-three-r306-p60-transfer",
+        "geography.hunan-s3-shared-source.hunan-s3-p17-basic",
+        "geography.hunan-s3-shared-source.hunan-s3-p17-transfer"
       ],
       "topics": [
         "geography.air-particulate-primary-secondary-and-control-evidence",
-        "geography.ground-ozone-photochemistry-downwind-and-health-exposure"
+        "geography.ground-ozone-photochemistry-downwind-and-health-exposure",
+        "geography.read-aqi-from-maximum-individual-index-and-track-which-component-changed",
+        "geography.compare-monthly-air-quality-band-frequency-after-checking-observed-days",
+        "geography.hunan-s3-shared-source"
       ]
     },
     {
@@ -4118,12 +5099,15 @@
         "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.q2",
         "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.q3",
         "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.q4",
-        "geography.china-winter-regional-smog-process-emissions-weather-and-transport.air-p43-transfer"
+        "geography.china-winter-regional-smog-process-emissions-weather-and-transport.air-p43-transfer",
+        "geography.hunan-s3-city-basin.hunan-s3-p18-basic",
+        "geography.hunan-s3-city-basin.hunan-s3-p18-transfer"
       ],
       "topics": [
         "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
         "geography.china-winter-regional-smog-process-emissions-weather-and-transport",
-        "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment"
+        "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment",
+        "geography.hunan-s3-city-basin"
       ]
     },
     {
@@ -4145,12 +5129,15 @@
         "geography.solid-waste-prevention-sorting-and-final-recycling-ledger.required-two-food-lifecycle-basic",
         "geography.china-solid-waste-reported-generation-utilization-storage-denominators.waste-glossary-p57-basic",
         "geography.china-solid-waste-reported-generation-utilization-storage-denominators.waste-glossary-p57-transfer",
-        "geography.solid-waste-city-material-fit-and-residual-safety.zero-waste-p19-basic"
+        "geography.solid-waste-city-material-fit-and-residual-safety.zero-waste-p19-basic",
+        "geography.hunan-s3-waste-stock.hunan-s3-p19-basic",
+        "geography.hunan-s3-waste-stock.hunan-s3-p19-transfer"
       ],
       "topics": [
         "geography.china-solid-waste-reported-generation-utilization-storage-denominators",
         "geography.solid-waste-city-material-fit-and-residual-safety",
-        "geography.solid-waste-prevention-sorting-and-final-recycling-ledger"
+        "geography.solid-waste-prevention-sorting-and-final-recycling-ledger",
+        "geography.hunan-s3-waste-stock"
       ]
     },
     {
@@ -4209,12 +5196,36 @@
         "geography.environment-management-assessment-permit-disclosure-and-followup.q3",
         "geography.environment-management-assessment-permit-disclosure-and-followup.q5",
         "geography.separate-private-grazing-gains-from-shared-pasture-costs.environment-elective-basic",
-        "geography.separate-private-grazing-gains-from-shared-pasture-costs.environment-elective-transfer"
+        "geography.separate-private-grazing-gains-from-shared-pasture-costs.environment-elective-transfer",
+        "geography.separate-an-event-chronology-from-an-earlier-safety-rating.pep-selective-three-r306-p63-basic",
+        "geography.separate-an-event-chronology-from-an-earlier-safety-rating.pep-selective-three-r306-p63-transfer",
+        "geography.distinguish-information-disclosure-from-recorded-public-input-and-response.pep-selective-three-r306-p106-basic",
+        "geography.distinguish-information-disclosure-from-recorded-public-input-and-response.pep-selective-three-r306-p106-transfer",
+        "geography.select-a-bilingual-environment-term-without-confusing-awareness-and-participation.pep-selective-three-r306-p117-basic",
+        "geography.select-a-bilingual-environment-term-without-confusing-awareness-and-participation.pep-selective-three-r306-p117-transfer",
+        "geography.hunan-s3-river-roles.hunan-s3-p110-basic",
+        "geography.hunan-s3-river-roles.hunan-s3-p110-transfer",
+        "geography.hunan-s3-chart-branches.hunan-s3-p111-basic",
+        "geography.hunan-s3-chart-branches.hunan-s3-p111-transfer",
+        "geography.hunan-s3-policy-map.hunan-s3-p115-basic",
+        "geography.hunan-s3-policy-map.hunan-s3-p115-transfer",
+        "geography.hunan-s3-prevention-stage.hunan-s3-p116-basic",
+        "geography.hunan-s3-prevention-stage.hunan-s3-p116-transfer",
+        "geography.hunan-s3-shared-governance.hunan-s3-p119-basic",
+        "geography.hunan-s3-shared-governance.hunan-s3-p119-transfer"
       ],
       "topics": [
         "geography.environment-management-assessment-permit-disclosure-and-followup",
         "geography.regional-environment-management-joint-monitoring-and-corrective-loop",
-        "geography.separate-private-grazing-gains-from-shared-pasture-costs"
+        "geography.separate-private-grazing-gains-from-shared-pasture-costs",
+        "geography.separate-an-event-chronology-from-an-earlier-safety-rating",
+        "geography.distinguish-information-disclosure-from-recorded-public-input-and-response",
+        "geography.select-a-bilingual-environment-term-without-confusing-awareness-and-participation",
+        "geography.hunan-s3-river-roles",
+        "geography.hunan-s3-chart-branches",
+        "geography.hunan-s3-policy-map",
+        "geography.hunan-s3-prevention-stage",
+        "geography.hunan-s3-shared-governance"
       ]
     },
     {
@@ -5459,7 +6470,13 @@
       "topics": [
         "geography.ecological-civilization-development-path-and-burden-shifts",
         "geography.marine-development-strategy-ecosystem-and-use-planning",
-        "geography.sustainable-development-environment-livelihood-and-equity-evidence"
+        "geography.sustainable-development-environment-livelihood-and-equity-evidence",
+        "geography.separate-short-term-cropland-gain-from-later-wind-erosion-evidence",
+        "geography.reconcile-population-consumption-and-impact-intensity-in-a-total",
+        "geography.test-whether-an-environment-income-curve-generalizes-beyond-its-records",
+        "geography.match-human-environment-relationship-stages-with-their-evidence-categories",
+        "geography.hunan-s3-mine-view",
+        "geography.hunan-s3-plume-evidence"
       ],
       "questions": [
         "geography.sustainable-development-environment-livelihood-and-equity-evidence.q1",
@@ -5471,7 +6488,19 @@
         "geography.ecological-civilization-development-path-and-burden-shifts.q1",
         "geography.ecological-civilization-development-path-and-burden-shifts.q2",
         "geography.ecological-civilization-development-path-and-burden-shifts.q3",
-        "geography.ecological-civilization-development-path-and-burden-shifts.q4"
+        "geography.ecological-civilization-development-path-and-burden-shifts.q4",
+        "geography.separate-short-term-cropland-gain-from-later-wind-erosion-evidence.pep-senior-regional-resources-p19-basic",
+        "geography.separate-short-term-cropland-gain-from-later-wind-erosion-evidence.pep-senior-regional-resources-p19-transfer",
+        "geography.reconcile-population-consumption-and-impact-intensity-in-a-total.pep-selective-three-r303-p24-basic",
+        "geography.reconcile-population-consumption-and-impact-intensity-in-a-total.pep-selective-three-r303-p24-transfer",
+        "geography.test-whether-an-environment-income-curve-generalizes-beyond-its-records.pep-selective-three-r303-p16-basic",
+        "geography.test-whether-an-environment-income-curve-generalizes-beyond-its-records.pep-selective-three-r303-p16-transfer",
+        "geography.match-human-environment-relationship-stages-with-their-evidence-categories.pep-selective-three-r306-p95-basic",
+        "geography.match-human-environment-relationship-stages-with-their-evidence-categories.pep-selective-three-r306-p95-transfer",
+        "geography.hunan-s3-mine-view.hunan-s3-p1-basic",
+        "geography.hunan-s3-mine-view.hunan-s3-p1-transfer",
+        "geography.hunan-s3-plume-evidence.hunan-s3-p84-basic",
+        "geography.hunan-s3-plume-evidence.hunan-s3-p84-transfer"
       ]
     },
     {
@@ -5565,7 +6594,8 @@
         "geography.surface-and-upper-air-wind-from-isobars",
         "geography.urban-heat-island",
         "geography.use-moist-soil-feel-as-a-texture-estimate",
-        "geography.waves-tides-currents-and-harbour-time-windows"
+        "geography.waves-tides-currents-and-harbour-time-windows",
+        "geography.pep-g1-smog-record"
       ],
       "questions": [
         "geography.urban-heat-island.q1",
@@ -5600,7 +6630,9 @@
         "geography.use-moist-soil-feel-as-a-texture-estimate.q2",
         "geography.shortwave-longwave-and-surface-heating.q4",
         "geography.seawater-temperature-salinity-density-and-use.q4",
-        "geography.waves-tides-currents-and-harbour-time-windows.q3"
+        "geography.waves-tides-currents-and-harbour-time-windows.q3",
+        "geography.pep-g1-smog-record.pep-required-one-r358-p44-basic",
+        "geography.pep-g1-smog-record.pep-required-one-r358-p44-transfer"
       ]
     },
     {
@@ -5739,7 +6771,10 @@
         "geography.migrant-household-mobility-and-service-access",
         "geography.student-resource-security-survey-neutral-questions-and-privacy",
         "geography.student-survey-spatial-sampling-nonresponse-and-follow-up",
-        "geography.urban-rural-survey-design-strata-and-response-record"
+        "geography.urban-rural-survey-design-strata-and-response-record",
+        "geography.choose-open-or-closed-items-to-answer-an-environment-survey-question",
+        "geography.weight-school-survey-results-by-actual-grade-populations",
+        "geography.check-that-a-survey-question-matches-its-stated-time-and-study-purpose"
       ],
       "questions": [
         "geography.migrant-household-mobility-and-service-access.q1",
@@ -5757,7 +6792,13 @@
         "geography.urban-rural-survey-design-strata-and-response-record.q1",
         "geography.urban-rural-survey-design-strata-and-response-record.q2",
         "geography.urban-rural-survey-design-strata-and-response-record.q3",
-        "geography.urban-rural-survey-design-strata-and-response-record.q4"
+        "geography.urban-rural-survey-design-strata-and-response-record.q4",
+        "geography.choose-open-or-closed-items-to-answer-an-environment-survey-question.pep-security-p113-basic",
+        "geography.choose-open-or-closed-items-to-answer-an-environment-survey-question.pep-security-p113-transfer",
+        "geography.weight-school-survey-results-by-actual-grade-populations.q1",
+        "geography.weight-school-survey-results-by-actual-grade-populations.q2",
+        "geography.check-that-a-survey-question-matches-its-stated-time-and-study-purpose.pep-selective-three-r306-p113-basic",
+        "geography.check-that-a-survey-question-matches-its-stated-time-and-study-purpose.pep-selective-three-r306-p113-transfer"
       ]
     },
     {
@@ -5769,7 +6810,8 @@
         "geography.iceberg-water-supply-transport-and-melt-budget",
         "geography.landscape-relief-uplift-denudation-and-rates",
         "geography.longshore-sediment-budget-updrift-and-downdrift",
-        "geography.orographic-rainfall-proposal-moisture-and-counterfactual"
+        "geography.orographic-rainfall-proposal-moisture-and-counterfactual",
+        "geography.separate-material-cycling-and-energy-flow-in-a-system-diagram"
       ],
       "questions": [
         "geography.landscape-relief-uplift-denudation-and-rates.q1",
@@ -5790,7 +6832,9 @@
         "geography.longshore-sediment-budget-updrift-and-downdrift.q1",
         "geography.longshore-sediment-budget-updrift-and-downdrift.q2",
         "geography.longshore-sediment-budget-updrift-and-downdrift.q3",
-        "geography.longshore-sediment-budget-updrift-and-downdrift.q4"
+        "geography.longshore-sediment-budget-updrift-and-downdrift.q4",
+        "geography.separate-material-cycling-and-energy-flow-in-a-system-diagram.pep-selective-three-r303-p13-basic",
+        "geography.separate-material-cycling-and-energy-flow-in-a-system-diagram.pep-selective-three-r303-p13-transfer"
       ]
     },
     {
@@ -5858,7 +6902,11 @@
         "geography.matched-regional-comparison-multiple-scales-and-policy-fit",
         "geography.mauritius-diversification-sequence-and-model-transfer-test",
         "geography.region-types-purpose-homogeneity-network-and-administration",
-        "geography.sector-composition-share-level-and-employment-divergence"
+        "geography.sector-composition-share-level-and-employment-divergence",
+        "geography.separate-bilateral-trade-change-from-a-single-policy-effect",
+        "geography.compare-field-fragmentation",
+        "geography.housing-compare-same-season",
+        "geography.gazetteer-time-match"
       ],
       "questions": [
         "geography.region-types-purpose-homogeneity-network-and-administration.q2",
@@ -5876,7 +6924,15 @@
         "geography.land-resource-quality-season-availability-and-comparative-fit.q3",
         "geography.land-resource-quality-season-availability-and-comparative-fit.q4",
         "geography.sector-composition-share-level-and-employment-divergence.q2",
-        "geography.sector-composition-share-level-and-employment-divergence.q4"
+        "geography.sector-composition-share-level-and-employment-divergence.q4",
+        "geography.separate-bilateral-trade-change-from-a-single-policy-effect.zhongtu-region-p112-basic",
+        "geography.separate-bilateral-trade-change-from-a-single-policy-effect.zhongtu-region-p112-transfer",
+        "geography.compare-field-fragmentation.pep-selective-two-r334-p11-basic",
+        "geography.compare-field-fragmentation.pep-selective-two-r334-p11-transfer",
+        "geography.housing-compare-same-season.pep-selective-two-r334-p12-basic",
+        "geography.housing-compare-same-season.pep-selective-two-r334-p12-transfer",
+        "geography.gazetteer-time-match.pep-selective-two-r334-p13-basic",
+        "geography.gazetteer-time-match.pep-selective-two-r334-p13-transfer"
       ]
     },
     {
@@ -5922,7 +6978,9 @@
         "geography.industrial-transfer-origin-recipient-employment-and-environment",
         "geography.jingdezhen-ceramics-heritage-innovation-and-resource-use",
         "geography.rhine-basin-cross-border-warning-and-water-quality",
-        "geography.sandland-restoration-zones-water-and-livelihood-management"
+        "geography.sandland-restoration-zones-water-and-livelihood-management",
+        "geography.compare-ecosystem-service-tradeoffs-for-distinct-beneficiaries",
+        "geography.map-conservation-benefits-and-costs-across-groups-and-time"
       ],
       "questions": [
         "geography.sandland-restoration-zones-water-and-livelihood-management.q1",
@@ -5943,7 +7001,11 @@
         "geography.industrial-transfer-origin-recipient-employment-and-environment.q1",
         "geography.industrial-transfer-origin-recipient-employment-and-environment.q2",
         "geography.industrial-transfer-origin-recipient-employment-and-environment.q3",
-        "geography.industrial-transfer-origin-recipient-employment-and-environment.q4"
+        "geography.industrial-transfer-origin-recipient-employment-and-environment.q4",
+        "geography.compare-ecosystem-service-tradeoffs-for-distinct-beneficiaries.q1",
+        "geography.compare-ecosystem-service-tradeoffs-for-distinct-beneficiaries.q2",
+        "geography.map-conservation-benefits-and-costs-across-groups-and-time.r133-hunan-folio-basic",
+        "geography.map-conservation-benefits-and-costs-across-groups-and-time.r133-hunan-folio-transfer"
       ]
     },
     {
@@ -5984,7 +7046,10 @@
         "geography.resource-import-diversity-common-route-and-substitution",
         "geography.short-pollution-peaks-versus-long-exposure",
         "geography.strategic-resource-security-access-stability-and-buffer",
-        "geography.wetland-service-beneficiaries-and-floodplain-alternatives"
+        "geography.wetland-service-beneficiaries-and-floodplain-alternatives",
+        "geography.distinguish-environmental-change-development-impacts-and-transition-research",
+        "geography.distinguish-observed-pollution-and-habitat-change-in-local-records",
+        "geography.hunan-s3-supply-chain"
       ],
       "questions": [
         "geography.wetland-service-beneficiaries-and-floodplain-alternatives.q1",
@@ -6028,7 +7093,13 @@
         "geography.environment-security-cascades-critical-service-and-recovery.q4",
         "geography.civil-nuclear-electricity-grid-options-and-life-cycle-tradeoffs.q1",
         "geography.civil-nuclear-electricity-grid-options-and-life-cycle-tradeoffs.q3",
-        "geography.civil-nuclear-electricity-grid-options-and-life-cycle-tradeoffs.q4"
+        "geography.civil-nuclear-electricity-grid-options-and-life-cycle-tradeoffs.q4",
+        "geography.distinguish-environmental-change-development-impacts-and-transition-research.pep-resource-international-112-basic",
+        "geography.distinguish-environmental-change-development-impacts-and-transition-research.pep-resource-international-112-transfer",
+        "geography.distinguish-observed-pollution-and-habitat-change-in-local-records.r131-folio-basic",
+        "geography.distinguish-observed-pollution-and-habitat-change-in-local-records.r131-folio-transfer",
+        "geography.hunan-s3-supply-chain.hunan-s3-p26-basic",
+        "geography.hunan-s3-supply-chain.hunan-s3-p26-transfer"
       ]
     },
     {
@@ -6041,7 +7112,11 @@
         "geography.giant-panda-park-cross-region-corridor-evidence",
         "geography.reconcile-domestic-crude-production-with-import-dependence",
         "geography.reserve-grain-capacity-cropland-quality-and-resilience",
-        "geography.resource-environment-policy-instruments-and-evidence-chain"
+        "geography.resource-environment-policy-instruments-and-evidence-chain",
+        "geography.distinguish-energy-use-per-unit-output-from-total-regional-energy-use",
+        "geography.separate-electricity-output-trend-from-a-published-policy-selection",
+        "geography.normalize-building-energy-comparisons-for-floor-area-and-time",
+        "geography.check-a-green-production-claim-across-input-output-and-output-normalized-burden"
       ],
       "questions": [
         "geography.china-energy-security-regional-mix-and-quality-of-supply.q1",
@@ -6067,7 +7142,15 @@
         "geography.resource-environment-policy-instruments-and-evidence-chain.q3",
         "geography.resource-environment-policy-instruments-and-evidence-chain.q4",
         "geography.reconcile-domestic-crude-production-with-import-dependence.q1",
-        "geography.reconcile-domestic-crude-production-with-import-dependence.q2"
+        "geography.reconcile-domestic-crude-production-with-import-dependence.q2",
+        "geography.distinguish-energy-use-per-unit-output-from-total-regional-energy-use.pep-senior-regional-resources-p22-basic",
+        "geography.distinguish-energy-use-per-unit-output-from-total-regional-energy-use.pep-senior-regional-resources-p22-transfer",
+        "geography.separate-electricity-output-trend-from-a-published-policy-selection.pep-selective-three-r306-p92-basic",
+        "geography.separate-electricity-output-trend-from-a-published-policy-selection.pep-selective-three-r306-p92-transfer",
+        "geography.normalize-building-energy-comparisons-for-floor-area-and-time.pep-selective-three-r306-p96-basic",
+        "geography.normalize-building-energy-comparisons-for-floor-area-and-time.pep-selective-three-r306-p96-transfer",
+        "geography.check-a-green-production-claim-across-input-output-and-output-normalized-burden.pep-selective-three-r306-p97-basic",
+        "geography.check-a-green-production-claim-across-input-output-and-output-normalized-burden.pep-selective-three-r306-p97-transfer"
       ]
     },
     {
@@ -6112,7 +7195,18 @@
         "geography.short-pollution-peaks-versus-long-exposure",
         "geography.student-resource-security-survey-neutral-questions-and-privacy",
         "geography.student-survey-spatial-sampling-nonresponse-and-follow-up",
-        "geography.audit-survey-returns-and-valid-item-responses-before-mapping-results"
+        "geography.audit-survey-returns-and-valid-item-responses-before-mapping-results",
+        "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles",
+        "geography.distinguish-cooperation-progress-and-observed-environmental-change",
+        "geography.compare-two-footprint-scenarios-with-the-same-calculator-scope",
+        "geography.separate-marine-pattern-records-from-environmental-improvement-evidence",
+        "geography.distinguish-persistent-warning-records-from-an-unexpected-environmental-shift",
+        "geography.align-different-environment-series-in-time-before-inferring-a-lag",
+        "geography.separate-mapped-monitoring-points-from-an-inferred-affected-area",
+        "geography.check-that-a-shared-event-timeline-keeps-observations-and-cooperation-apart",
+        "geography.separate-a-sustainable-development-report-date-from-the-period-of-its-claims",
+        "geography.hunan-s3-theme-index",
+        "geography.hunan-s3-standard-match"
       ],
       "questions": [
         "geography.short-pollution-peaks-versus-long-exposure.q1",
@@ -6130,7 +7224,29 @@
         "geography.student-survey-spatial-sampling-nonresponse-and-follow-up.pep-security-p114-basic",
         "geography.student-survey-spatial-sampling-nonresponse-and-follow-up.pep-security-p114-transfer",
         "geography.audit-survey-returns-and-valid-item-responses-before-mapping-results.pep-security-p114-basic",
-        "geography.audit-survey-returns-and-valid-item-responses-before-mapping-results.pep-security-p114-transfer"
+        "geography.audit-survey-returns-and-valid-item-responses-before-mapping-results.pep-security-p114-transfer",
+        "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles.r198-salem-report-basic",
+        "geography.align-date-depth-and-station-to-read-temperature-and-oxygen-profiles.r198-salem-report-transfer",
+        "geography.distinguish-cooperation-progress-and-observed-environmental-change.pep-resource-international-110-basic",
+        "geography.distinguish-cooperation-progress-and-observed-environmental-change.pep-resource-international-110-transfer",
+        "geography.compare-two-footprint-scenarios-with-the-same-calculator-scope.pep-selective-three-r303-p20-basic",
+        "geography.compare-two-footprint-scenarios-with-the-same-calculator-scope.pep-selective-three-r303-p20-transfer",
+        "geography.separate-marine-pattern-records-from-environmental-improvement-evidence.pep-selective-three-r305-p50-basic",
+        "geography.separate-marine-pattern-records-from-environmental-improvement-evidence.pep-selective-three-r305-p50-transfer",
+        "geography.distinguish-persistent-warning-records-from-an-unexpected-environmental-shift.pep-selective-three-r306-p62-basic",
+        "geography.distinguish-persistent-warning-records-from-an-unexpected-environmental-shift.pep-selective-three-r306-p62-transfer",
+        "geography.align-different-environment-series-in-time-before-inferring-a-lag.pep-selective-three-r306-p64-basic",
+        "geography.align-different-environment-series-in-time-before-inferring-a-lag.pep-selective-three-r306-p64-transfer",
+        "geography.separate-mapped-monitoring-points-from-an-inferred-affected-area.pep-selective-three-r306-p68-basic",
+        "geography.separate-mapped-monitoring-points-from-an-inferred-affected-area.pep-selective-three-r306-p68-transfer",
+        "geography.check-that-a-shared-event-timeline-keeps-observations-and-cooperation-apart.pep-selective-three-r306-p72-basic",
+        "geography.check-that-a-shared-event-timeline-keeps-observations-and-cooperation-apart.pep-selective-three-r306-p72-transfer",
+        "geography.separate-a-sustainable-development-report-date-from-the-period-of-its-claims.pep-selective-three-r306-p98-basic",
+        "geography.separate-a-sustainable-development-report-date-from-the-period-of-its-claims.pep-selective-three-r306-p98-transfer",
+        "geography.hunan-s3-theme-index.hunan-s3-p112-basic",
+        "geography.hunan-s3-theme-index.hunan-s3-p112-transfer",
+        "geography.hunan-s3-standard-match.hunan-s3-p113-basic",
+        "geography.hunan-s3-standard-match.hunan-s3-p113-transfer"
       ]
     },
     {
@@ -6141,7 +7257,11 @@
         "geography.population-concentration-link-natural-and-economic-factors",
         "geography.urban-stormwater-hydrograph-and-infiltration-design",
         "geography.use-moist-soil-feel-as-a-texture-estimate",
-        "geography.water-cycle-boundary-branches-and-budget"
+        "geography.water-cycle-boundary-branches-and-budget",
+        "geography.describe-map-pattern-with-nested-regions-and-ordered-orientation",
+        "geography.hunan-s3-river-settlement",
+        "geography.hunan-s3-atlantic-location",
+        "geography.legend-symbol-class"
       ],
       "questions": [
         "geography.water-cycle-boundary-branches-and-budget.q1",
@@ -6153,7 +7273,15 @@
         "geography.natural-environment-causal-chains-and-spatial-lags.q1",
         "geography.natural-environment-causal-chains-and-spatial-lags.q3",
         "geography.use-moist-soil-feel-as-a-texture-estimate.q1",
-        "geography.use-moist-soil-feel-as-a-texture-estimate.q2"
+        "geography.use-moist-soil-feel-as-a-texture-estimate.q2",
+        "geography.describe-map-pattern-with-nested-regions-and-ordered-orientation.pep11-atmosphere-p53-basic",
+        "geography.describe-map-pattern-with-nested-regions-and-ordered-orientation.pep11-atmosphere-p53-transfer",
+        "geography.hunan-s3-river-settlement.hunan-s3-p7-basic",
+        "geography.hunan-s3-river-settlement.hunan-s3-p7-transfer",
+        "geography.hunan-s3-atlantic-location.hunan-s3-p11-basic",
+        "geography.hunan-s3-atlantic-location.hunan-s3-p11-transfer",
+        "geography.legend-symbol-class.pep-selective-two-r334-p93-basic",
+        "geography.legend-symbol-class.pep-selective-two-r334-p93-transfer"
       ]
     },
     {

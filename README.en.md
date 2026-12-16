@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## Geography review in the source tree
+
+The senior geography update links 376 more topics to curriculum outcomes through 752 exercises paired by page. Review is pending for 1,028 geography topics, including 458 in Grade 7, 553 in Grade 8 and 17 in senior high school. The R531 archives below predate these changes.
+
+All 2,073 geography topics have within-subject connections. Of these, 1,715 link directly to other subjects. The [geography practice routes](content/textbooks/geography-cross-routes.csv) cover the rest in two steps (320) or three (38). Look up the starting ID. Reverse traversal preserves prerequisite direction.
+
 ## R531 · Physics curriculum and cross-subject practice
 
 All 2,383 registered physics topics now have direct curriculum links and within-subject connections. This update links 1,704 topics to 3,408 existing exercises. We revised 110 exercises in 55 pairs under the same IDs to test calculations and explanations. Page references locate the study material. The project supplies the new scenarios, data and answers. Classroom experiments and teacher review remain separate.
