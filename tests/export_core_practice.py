@@ -1,6 +1,7 @@
 """Build the offline nine-subject question bank from the same sources as the graph."""
 import argparse
 import csv
+import hashlib
 import io
 import json
 import os
@@ -90,9 +91,18 @@ def listening_index(archive, content, questions, topics, recordings):
             raise ValueError(f'Conflicting scripts: {name}')
         scripts[name] = text.strip()
 
+    notes = {}
+    with (content / 'audio/english-listening-notes.csv').open(encoding='utf-8') as f:
+        for name, digest, basis, text in list(csv.reader(f))[1:]:
+            if (name not in recordings or name in notes or name in scripts or not text.strip()
+                    or basis not in {'非语音提示音', '录音转写稿'}
+                    or hashlib.sha256((content / 'audio' / name).read_bytes()).hexdigest() != digest):
+                raise ValueError(f'Invalid or outdated listening note: {name}')
+            notes[name] = basis, text
+    used_notes = set()
     durations = {}
     rows = [['题号', '主年级', '知识点编号', '知识点', '任务', '录音路径（相对教师目录）',
-             '时长（秒）', '文本依据', '原文或字母顺序', '题目解析']]
+             '时长（秒）', '文本依据', '原文、转写稿或声音说明', '题目解析']]
     for item in questions:
         name = item.get('audio')
         if not name:
@@ -120,11 +130,14 @@ def listening_index(archive, content, questions, topics, recordings):
             elif f'字母 {text} 的名称' not in feedback:
                 raise ValueError(name)
         else:
-            basis, text = '待听写', ''
+            basis, text = notes[name]
+            used_notes.add(name)
         key = item['topic']
         _, grade, title = topics[key]
         rows.append([item['id'], grade, key, title, '迁移' if item.get('transfer') else '基础',
                      '../student/' + recordings[name], durations[name], basis, text, feedback])
+    if used_notes != notes.keys():
+        raise ValueError('Unused listening notes')
     table(archive, 'teacher/英语听力.csv', [rows[0], *sorted(rows[1:], key=lambda r: (r[1], r[2], r[0]))])
 
 
@@ -202,7 +215,7 @@ def build(content, path):
         listening_index(archive, content, by_subject['英语'], topics, recordings)
         table(archive, 'summary.csv', summary)
         archive.writestr('README.txt', (
-            '请先解压。teacher/英语听力.csv 按题列录音和时长，文本依据区分来源文档、题附原文、字母顺序和待听写。解析不等同于原文。summary.csv 按学科统计，预览例题不计入。按文本导入 CSV，保留前导零、分数和日期写法。'
+            '请先解压。teacher/英语听力.csv 按题列录音和时长，文本依据区分来源文档、题附原文、字母顺序、录音转写稿和非语音提示音。转写稿由本地语音识别后校订，专名拼写以题目为先。解析不等同于原文。summary.csv 按学科统计，预览例题不计入。按文本导入 CSV，保留前导零、分数和日期写法。'
             '以公式符号开头的文字加英文单引号防止表格软件执行，阅读时略去。\n'
             '学生使用 student 文件夹。按主年级或九科图谱 topics.csv 的知识点编号筛选。'
             '按配图和录音列中的相对路径打开 SVG 和 WAV 文件。我的答案列留给学生填写。'
