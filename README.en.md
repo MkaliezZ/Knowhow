@@ -4,6 +4,12 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R387 Comparing equal time per group with equal time per speaker
+
+Two groups each get twelve minutes. One has three members and the other six. In exercise 24, students work out each speaker’s time and revise the plan to keep the original promise of equal time per person.
+
+[100 new exercises in Chinese](content/textbooks/cross-subject-practice-r387.md) give 200 more topics a direct connection to another core subject. Of 25,803 core topics, 19,680 now have direct links and 6,123 use paths through the same subject. This preview has 41,876 topics and developmental goals, 181,489 diagnostic questions and 71,555 links, including 23,853 across subjects. [Verification notes](handoff/windows/R387.md)
+
 ## R386 Supplementary exercises in mathematics, English and biology
 
 Which rope is longer, a blue one measuring 1 m or a red one measuring 90 cm? In set 9, students convert the units and make the comparison in English.

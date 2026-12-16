@@ -4608,6 +4608,12 @@
       "unlocks": "it.trace-independent-confirmation-before-sharing-a-claim",
       "strength": "helpful",
       "reason": "先确定图片或通知的最早可查出处，再把同源转发归为一组，判断手上的几条记录到底有几份独立证据。"
+    },
+    {
+      "prerequisite": "math.reduce-fractions",
+      "unlocks": "chemistry.reduce-a-crystal-composition-ratio-after-counting-each-labelled-site",
+      "strength": "helpful",
+      "reason": "约分可以保持数量关系，适合把晶胞分摊后的两类粒子数写成最简组成比。"
     }
   ],
   "questions": [

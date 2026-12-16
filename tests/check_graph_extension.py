@@ -1,4 +1,4 @@
-"""Verify the graph-only extension from the R369 catalog or R384 textbook snapshot using two Git trees."""
+"""Verify the graph-only extension from a supported curriculum snapshot using two Git trees."""
 import argparse
 from collections import Counter, defaultdict
 from graphlib import TopologicalSorter
@@ -117,6 +117,18 @@ def check_new_endpoints(topics, edges, additions):
                 stack.extend(successors[item])
 
 
+GRAPH_BATCHES = {R384_TREE: 385, "acae1a45d282cc4aa200354b5ed49a1f25abe51b": 387}
+
+
+def default_base(head):
+    tree = resolve(head)
+    for base, batch in sorted(GRAPH_BATCHES.items(), key=lambda pair: -pair[1]):
+        path = f"content/textbooks/cross-subject-practice-r{batch}.md"
+        if git("ls-tree", "--name-only", tree, path).strip():
+            return base
+    return BASE
+
+
 def check(base, head):
     base, head = resolve(base), resolve(head)
     names = files(base)
@@ -142,7 +154,7 @@ def check(base, head):
         sa, sb = topics[a][0], topics[b][0]
         require(sa != sb and {sa, sb} <= CORE, f"Unexpected extension {a} -> {b}")
     guides = git("ls-tree", "-r", "--name-only", head, "content/textbooks").decode()
-    current = base == R384_TREE
+    current = GRAPH_BATCHES.get(base)
     if current:
         prior = git("ls-tree", "-r", "--name-only", base, "content/textbooks").decode()
         for name in prior.splitlines():
@@ -152,7 +164,7 @@ def check(base, head):
     counts = {}
     for name in guides.splitlines():
         match = re.fullmatch(r"content/textbooks/cross-subject-practice-r(\d+)\.md", name)
-        if not match or int(match[1]) < (385 if current else 370):
+        if not match or int(match[1]) < (current or 370):
             continue
         cards = load(head, name).decode().split("\n## ")[1:]
         for number, card in enumerate(cards, 1):
@@ -174,7 +186,7 @@ def check(base, head):
     require(after["missing"] <= before["missing"], "New core path gaps")
     if current:
         check_new_endpoints(topics, edges, additions)
-        require(counts.get("385") == 100, "Expected 100 exercises in R385")
+        require(counts.get(str(current)) == 100, f"Expected 100 exercises in R{current}")
         require(after["direct_core"] == before["direct_core"] + 2 * len(additions),
                 "Each exercise must connect two previously indirect core topics")
     else:
@@ -189,6 +201,5 @@ if __name__ == "__main__":
     parser.add_argument("--head", default="HEAD")
     args = parser.parse_args()
     if args.base is None:
-        path = "content/textbooks/cross-subject-practice-r385.md"
-        args.base = R384_TREE if git("ls-tree", "--name-only", resolve(args.head), path).strip() else BASE
+        args.base = default_base(args.head)
     print(json.dumps(check(args.base, args.head), ensure_ascii=False, indent=2))

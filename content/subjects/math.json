@@ -324717,6 +324717,300 @@
       "unlocks": "geography.separate-the-rainfall-peak-from-the-length-of-the-rainy-season-in-two-climate-diagrams",
       "strength": "helpful",
       "reason": "选择合适的降水刻度可以同时看清最高柱和越过指定阈值的月份，避免把峰值误看成持续时间。"
+    },
+    {
+      "prerequisite": "math.system-elimination",
+      "unlocks": "physics.solve-two-suspended-masses-with-a-shared-magnitude-of-acceleration",
+      "strength": "helpful",
+      "reason": "把同一根轻绳的张力作为共享未知量，通过加减消元先求共同加速度大小，再回代求张力。"
+    },
+    {
+      "prerequisite": "math.decimal-long-division-place-wise-by-integer",
+      "unlocks": "chemistry.infer-ion-amounts-and-concentrations-from-complete-dissociation-and-a-common-volume",
+      "strength": "helpful",
+      "reason": "把小数按相同单位均分，能将溶液中的离子总量换成每升的量。"
+    },
+    {
+      "prerequisite": "math.fraction-division-inverse-multiplication-operator",
+      "unlocks": "physics.sk8u-bubble-splits",
+      "strength": "helpful",
+      "reason": "把每段路程除以对应的分数时长，能在还原相邻计时差后正确比较气泡的分段速度。"
+    },
+    {
+      "prerequisite": "math.random-likelihood-equal-items-count-not-promised",
+      "unlocks": "biology.ecology-preference-choice-control",
+      "strength": "helpful",
+      "reason": "先按等大区域数估计随机机会，再评价观察到的数量差能否说明偏向。"
+    },
+    {
+      "prerequisite": "math.system-common-solution-verify-every-row",
+      "unlocks": "physics.solve-the-common-acceleration-and-contact-force-of-two-pushed-blocks",
+      "strength": "helpful",
+      "reason": "逐式代入检验一组解，能发现只满足整体运动方程但不满足单个物体受力方程的候选记录。"
+    },
+    {
+      "prerequisite": "math.model-maximum-product-at-equal-parts-with-a-fixed-sum",
+      "unlocks": "physics.compare-how-load-changes-affect-terminal-voltage-current-and-internal-loss",
+      "strength": "helpful",
+      "reason": "把电源内部压降和负载电压看成定和的两项，用平方差比较乘积，可把最大输出功率与最高交付比例区分开。"
+    },
+    {
+      "prerequisite": "math.evaluate-rational-expression-with-signed-exact-substitution",
+      "unlocks": "physics.predict-total-transferred-charge-from-a-flux-change-and-a-constant-loop-resistance",
+      "strength": "helpful",
+      "reason": "把带符号的末值和初值分别代入分式，先算代数差再取绝对值，能避免跨零时低估净电荷量。"
+    },
+    {
+      "prerequisite": "math.normalize-square-roots-of-fractions-and-terminating-decimals",
+      "unlocks": "physics.linearize-pendulum-period-against-inverse-square-root-of-effective-acceleration",
+      "strength": "helpful",
+      "reason": "把正小数比转成分数并开平方，能算出摆长不变时周期随重力加速度变化的倍数。"
+    },
+    {
+      "prerequisite": "math.derive-the-diagonal-length-of-a-rectangle-or-a-square",
+      "unlocks": "physics.test-the-two-clear-paths-in-a-relay-model",
+      "strength": "helpful",
+      "reason": "把示意图中横向和纵向的距离作为矩形的长宽，用对角线长度逐段检验直线通信距离。"
+    },
+    {
+      "prerequisite": "math.identify-function-input-output-direction",
+      "unlocks": "physics.yue-it-systems-input-units",
+      "strength": "helpful",
+      "reason": "按目标单位确定换算的输入和输出，再用反向换算核对，可发现速度数值直接抄入异单位栏的错误。"
+    },
+    {
+      "prerequisite": "math.draw-an-affine-line-using-two-separated-allowed-points",
+      "unlocks": "physics.yue-required-one-fitted-slope",
+      "strength": "helpful",
+      "reason": "一次函数直线由横坐标不同的两点确定，速度图上这两点的纵向变化量与时间差之比就是加速度。"
+    },
+    {
+      "prerequisite": "math.translate-a-proportional-rule-on-a-shifted-input",
+      "unlocks": "physics.yue-it-systems-calibration",
+      "strength": "helpful",
+      "reason": "由输出与输入相对基准的差成正比写出一次式，再反解输入，能保留温度传感器的零点偏移。"
+    },
+    {
+      "prerequisite": "math.solve-a-linear-equation-by-reading-the-affine-zero",
+      "unlocks": "physics.yue-required-one-stop-domain",
+      "strength": "helpful",
+      "reason": "把速度为零的条件写成一次方程，读出速度直线与时间轴的交点，才能在停车时结束原模型。"
+    },
+    {
+      "prerequisite": "math.compare-variation-around-the-mean-with-squared-error-around-a-target",
+      "unlocks": "physics.yue-it-systems-sensor-location",
+      "strength": "helpful",
+      "reason": "结合均值与离散程度，能识别安装位置造成的稳定偏高，避免把波动小直接等同于测得准。"
+    },
+    {
+      "prerequisite": "math.recognize-a-quadratic-function-after-simplifying-the-output-rule",
+      "unlocks": "physics.separate-initial-position-and-displacement-in-a-constant-acceleration-quadratic",
+      "strength": "helpful",
+      "reason": "把位置表达式化简并辨认常数项、一次项和二次项，就能逐项核对初位置、初速度与加速度。"
+    },
+    {
+      "prerequisite": "math.order-two-reciprocal-rules-at-a-shared-nonzero-input",
+      "unlocks": "physics.reject-a-parallel-equivalent-larger-than-one-of-its-positive-branches",
+      "strength": "helpful",
+      "reason": "把固定电压下的等效电阻写成总电流的反比例函数，再用同一输入比较等效值与支路电阻。"
+    },
+    {
+      "prerequisite": "math.verify-that-tangent-equals-sine-divided-by-cosine-for-the-same-acute-angle",
+      "unlocks": "physics.interpret-a-hanging-pointer-as-a-model-accelerometer-and-calibrate-its-zero",
+      "strength": "helpful",
+      "reason": "由正弦与余弦的商消去共同斜边，得到悬线偏角的正切，再与加速度标定关系核对。"
+    },
+    {
+      "prerequisite": "math.identify-an-acute-special-angle-from-an-exact-ratio-with-the-function-name-fixed",
+      "unlocks": "physics.optics-total-internal-reflection",
+      "strength": "helpful",
+      "reason": "先用正弦值反查临界角，再结合光经过两种介质的顺序，能分辨全反射的两个必要条件。"
+    },
+    {
+      "prerequisite": "math.solve-a-right-triangle-from-the-hypotenuse-and-one-leg-while-preserving-angle-role",
+      "unlocks": "physics.separate-magnetic-force-magnitude-from-work-using-perpendicular-velocity",
+      "strength": "helpful",
+      "reason": "把速率和沿磁场的速度分量作为斜边与一条直角边，利用余弦确定夹角后可求出磁力公式所需的垂直分量。"
+    },
+    {
+      "prerequisite": "math.compute-actual-solid-measures-only-after-identifying-the-shape",
+      "unlocks": "physics.yue-it-systems-souvenir-mass",
+      "strength": "helpful",
+      "reason": "从两个方向的视图还原圆柱直径和高度，才能用实物体积与材料密度复核质量。"
+    },
+    {
+      "prerequisite": "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn",
+      "unlocks": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "strength": "helpful",
+      "reason": "先按齿数比算出后链轮转数，再将同轴零件的相同转数分别乘以周长，可区分转角和边缘路程。"
+    },
+    {
+      "prerequisite": "math.reconcile-equal-parts-with-a-change-in-grouping-of-one-whole",
+      "unlocks": "civics.equal-access-records",
+      "strength": "helpful",
+      "reason": "把同一个整体等分成不同份数时，每份大小会改变。审视机会分配还要明确按组还是按人。"
+    },
+    {
+      "prerequisite": "math.select-a-calibrated-vessel-to-compare-liquid-volumes",
+      "unlocks": "chemistry.infer-oxygen-share-from-selective-gas-removal-and-check-systematic-bias",
+      "strength": "helpful",
+      "reason": "量器读数给出可比较的体积，不能用不同形状容器中的液面高度代替体积差。"
+    },
+    {
+      "prerequisite": "math.apply-the-correct-group-specific-score-band-before-counting",
+      "unlocks": "biology.biotech-batch-quality-specification-and-release-evidence",
+      "strength": "helpful",
+      "reason": "不同分组使用各自的判定线，合计时仍需保留每条记录的适用范围。"
+    },
+    {
+      "prerequisite": "math.write-the-material-volume-of-a-hollow-cylinder-from-its-inner-and-outer-radii",
+      "unlocks": "physics.yue-it-systems-printed-void",
+      "strength": "helpful",
+      "reason": "用同长度的外圆柱体积减去内孔体积，得到管壁可用空间，再与质量换算出的实料体积比较。"
+    },
+    {
+      "prerequisite": "math.compare-gaps-on-both-sides-of-a-round-number",
+      "unlocks": "chemistry.sstp-structure-folio-29",
+      "strength": "helpful",
+      "reason": "比较到目标数的距离时保留偏差方向，才能区分尺寸相近和符合上限。"
+    },
+    {
+      "prerequisite": "math.distinguish-a-square-of-a-sum-from-an-added-square",
+      "unlocks": "physics.reconcile-opposing-mass-and-speed-square-changes-before-comparing-kinetic-energy",
+      "strength": "helpful",
+      "reason": "明确平方只作用于速率，再按质量倍数与速率平方倍数相乘，可检验两项变化是否抵消。"
+    },
+    {
+      "prerequisite": "math.infer-still-water-speed-from-unequal-travel-times",
+      "unlocks": "physics.label-the-reference-frame-before-using-classical-velocity-addition",
+      "strength": "helpful",
+      "reason": "把两程相等的路程写成速度与时间的乘积，可反推出相对水的速度并核对相对岸的预测。"
+    },
+    {
+      "prerequisite": "math.compare-counts-with-different-unit-tiles",
+      "unlocks": "biology.standard-coal-energy-equivalent",
+      "strength": "helpful",
+      "reason": "计量单位选得不同，同一批实物会有不同的数值。读能源表时要先辨别实物单位和折算单位。"
+    },
+    {
+      "prerequisite": "math.compare-decimetre-tile-and-card",
+      "unlocks": "biology.keep-site-and-time-comparable-before-explaining-a-moss-habitat-difference",
+      "strength": "helpful",
+      "reason": "面积单位换算可以排除样框大小造成的计数差，再检查其他观察条件。"
+    },
+    {
+      "prerequisite": "math.compare-two-arrays-same-total",
+      "unlocks": "biology.cell-mitosis-dna-versus-centromere-count",
+      "strength": "helpful",
+      "reason": "把分组前后的总量和每组数量分开，便于按着丝粒口径追踪染色体和 DNA 分子。"
+    },
+    {
+      "prerequisite": "math.cube-edge-and-unit",
+      "unlocks": "biology.cell-energy-organelle-compartments-and-surface",
+      "strength": "helpful",
+      "reason": "区分平方单位和立方单位，才能读懂细胞器模型中膜面积与所占空间的差异。"
+    },
+    {
+      "prerequisite": "math.pep5a-beyond-times",
+      "unlocks": "chemistry.polymer-scale",
+      "strength": "helpful",
+      "reason": "先区分整倍数和额外常数，才能从整条链的质量反推出重复单元数。"
+    },
+    {
+      "prerequisite": "math.pep5a-average-jump",
+      "unlocks": "civics.light-pollution-proposal",
+      "strength": "helpful",
+      "reason": "由多次记录求平均可以概括持续时间，但建议书还需要保留地点和逐次信息。"
+    },
+    {
+      "prerequisite": "math.pep5a-divisor-impact",
+      "unlocks": "chemistry.connect-compression-to-gas-collision-frequency-by-checking-reactant-concentration",
+      "strength": "helpful",
+      "reason": "总数不变时，分母缩小会使单位体积内的粒子数增多，这为解释碰撞频率提供起点。"
+    },
+    {
+      "prerequisite": "math.pep5a-table-letter",
+      "unlocks": "chemistry.convert-balanced-equation-particle-ratios-into-mass-ratios-before-scaling",
+      "strength": "helpful",
+      "reason": "固定倍数表能把每种粒子的数量分别换成质量，再比较两种物质。"
+    },
+    {
+      "prerequisite": "math.pep3b-road-constant",
+      "unlocks": "civics.comparison-personal-baseline",
+      "strength": "helpful",
+      "reason": "把相同路程换成单位时间内的距离，可以对照自己的变化，避免把一次名次当作个人评价。"
+    },
+    {
+      "prerequisite": "math.pep3b-decimal-limit",
+      "unlocks": "chemistry.link-a-precipitation-indicator-threshold-to-the-residual-analyte-concentration",
+      "strength": "helpful",
+      "reason": "先弄清小数阈值是否包含端点，再把颜色变化和残留量要求配对。"
+    },
+    {
+      "prerequisite": "math.pep4b-digits",
+      "unlocks": "chemistry.mass-number-cell-distinction",
+      "strength": "helpful",
+      "reason": "读出小数的各个数位，可以识别把相对原子质量的小数位误作粒子个数的错误。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-form",
+      "unlocks": "physics.compare-row-derived-resistance-ratios-before-claiming-constancy-across-the-full-record",
+      "strength": "helpful",
+      "reason": "正比例关系要求非零输入对应的输出与输入之比固定，用这一条件可逐行筛查电阻模型。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-denominator",
+      "unlocks": "physics.trace-a-fruit-sorter-threshold-through-pressure-resistance-and-divider-output",
+      "strength": "helpful",
+      "reason": "在电阻为正的条件下消去分压不等式中的分母，可把电压门槛换算为传感电阻的临界值。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-scale",
+      "unlocks": "physics.order-electromagnetic-bands-by-frequency-and-distinguish-wave-speed-from-wavelength-in-vacuum",
+      "strength": "helpful",
+      "reason": "先用科学记数法对齐频率的数量级，再根据同一真空波速求波长，可避免把高频误读为高速。"
+    },
+    {
+      "prerequisite": "math.bnu-four-upper-beat-repeat",
+      "unlocks": "civics.distinguish-what-a-public-facility-can-show-from-observed-courtesy",
+      "strength": "helpful",
+      "reason": "两类事件在相同时段内分别合计，能把设施是否存在和实际行为出现多少次分开。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-tip-zeros",
+      "unlocks": "chemistry.trace-iron-from-ore-to-metal-and-account-for-non-iron-mass",
+      "strength": "helpful",
+      "reason": "连续乘两个含量或回收比例时，正确定位小数点能避免把产出算得比投入还多。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-pans-strip",
+      "unlocks": "chemistry.attribute-electrode-mass-changes-to-participating-species-rather-than-electrode-sign-alone",
+      "strength": "helpful",
+      "reason": "用等式两侧同时去掉同一质量的方法，识别电极记录里不随过程改变的挂架质量。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-note-zero",
+      "unlocks": "chemistry.convert-gas-volume-to-amount-only-with-the-stated-molar-volume-conditions",
+      "strength": "helpful",
+      "reason": "相同数字带不同体积单位时并不等量，先统一单位再用对应条件的气体摩尔体积。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-month-count",
+      "unlocks": "biology.distinguish-fishing-closure-records-from-resource-recovery",
+      "strength": "helpful",
+      "reason": "按年历逐月核查记录连续性，有助于分开管理执行证据和资源数量变化的证据。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-ruler-reset",
+      "unlocks": "biology.regulation-plant-directional-growth-rate-difference",
+      "strength": "helpful",
+      "reason": "测量起点不一致时要先作差，再比较两侧伸长量与弯曲方向。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-height-order",
+      "unlocks": "civics.fivefour4-class-keep-a-consistent-criterion-when-comparing-candidates",
+      "strength": "helpful",
+      "reason": "逐位比较多位数能准确应用事先公布的门槛，同时防止评选后临时改标准。"
     }
   ],
   "questions": [
