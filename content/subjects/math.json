@@ -330618,6 +330618,270 @@
       "unlocks": "math.bnu-four-upper-layer-plan",
       "strength": "helpful",
       "reason": "给句子补充能从图上核对的方位和外形，能帮助读逐层格子图时逐格确认方块数和上下支撑关系。"
+    },
+    {
+      "prerequisite": "geography.separate-navigation-position-fixes-from-aggregated-traffic-map-estimates",
+      "unlocks": "math.decompose-total-squared-deviation-into-within-and-between-groups",
+      "strength": "helpful",
+      "reason": "先按定位与停留记录排除无关样本，再固定同一组行车数据并按组人数加权，才能比较两种路况分组的解释力。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.recover-equal-offshore-distances-from-complementary-sight-angles",
+      "strength": "helpful",
+      "reason": "用统一比例尺辨明两点共用的海岸基线，再将互余的观测角对应起来，通过全等比较垂直距离。"
+    },
+    {
+      "prerequisite": "chinese.write-reproducible-instructions-with-checkable-results",
+      "unlocks": "math.bnu-eight-lower-straight",
+      "strength": "helpful",
+      "reason": "把操作顺序和作图完成标志写清楚，能保证两个底角移到顶点后没有重叠或漏角，平角才可作为验证依据。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.measure-inaccessible-segment-by-constructed-congruent-copy",
+      "strength": "helpful",
+      "reason": "先将图上直线长度按比例尺统一为实地单位，再用岸上可测的全等三角形对应边复核难以直测的河宽。"
+    },
+    {
+      "prerequisite": "geography.register-two-night-sky-observations-against-a-fixed-horizon",
+      "unlocks": "math.bnu-eight-lower-star",
+      "strength": "helpful",
+      "reason": "先用地平参照和同名星确认对应关系，再逐点比较坐标增量，避免只看两个顶点就认定整幅图是平移。"
+    },
+    {
+      "prerequisite": "english.school-tour-write-space-order-not-visit-time",
+      "unlocks": "math.bnu-eight-upper-connect",
+      "strength": "helpful",
+      "reason": "用英文导览中的起点和方位词确定地标次序，再按每段应变化的坐标检查折线是否走对方向。"
+    },
+    {
+      "prerequisite": "biology.classify-shared-traits",
+      "unlocks": "math.bnu-eight-upper-countheads",
+      "strength": "helpful",
+      "reason": "先用稳定的结构特征划分记录对象，再把各组每只动物的头数和足数作为系数，避免给两类对象套错数量关系。"
+    },
+    {
+      "prerequisite": "biology.pep7u-bird-majority-scope",
+      "unlocks": "math.bnu-eight-upper-legs",
+      "strength": "helpful",
+      "reason": "先区分鸟类共有结构与一时观察到的运动方式，再以每只动物的足数差校验分类记录中的鸡数。"
+    },
+    {
+      "prerequisite": "english.food-order-count-a-serving-versus-mass-food",
+      "unlocks": "math.bnu-eight-upper-portions",
+      "strength": "helpful",
+      "reason": "读清英文点单中茶与计量单位的关系，把每壶服务的人数倒过来换成每人对应的份数，才能正确列出分数系数。"
+    },
+    {
+      "prerequisite": "geography.check-a-fictional-campus-route-against-required-stops-before-comparing-distance",
+      "unlocks": "math.compare-detour-to-direct-edge-in-a-triangle",
+      "strength": "helpful",
+      "reason": "先用三角形边长关系核查非共线绕行数据，能防止把错误的短路线纳入必经点和通行条件的比较。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.construct-triangle-with-compass-intersect-two-circles-for-three-sides",
+      "strength": "helpful",
+      "reason": "先按比例尺把实地距离化为图上半径，再用两圆相交、相切或相离判断三个站点能否构成三角形。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-colors",
+      "unlocks": "math.optimize-three-adjacent-groups-by-evaluating-pairs-of-cut-points",
+      "strength": "helpful",
+      "reason": "在地形设色中逐一核对两个海拔分界组合，可以看出先固定最佳单个分界会拆散应当同色的相邻点。"
+    },
+    {
+      "prerequisite": "english.apply-clockwise-cardinal-order-with-a-labelled-start",
+      "unlocks": "math.bnu-eight-lower-center-turn",
+      "strength": "helpful",
+      "reason": "跟着指向标核对英文方位的顺时针次序，再用中心对称追踪对边中点，能区分地图转动和方位次序变化。"
+    },
+    {
+      "prerequisite": "chinese.turn-a-process-text-into-a-verifiable-demonstration",
+      "unlocks": "math.bnu-eight-lower-centreline",
+      "strength": "helpful",
+      "reason": "把图注拆成垂足标记、两次等距和最后判定，能让同伴沿图复查等距关系怎样传到第三个角。"
+    },
+    {
+      "prerequisite": "biology.silk-average-individual",
+      "unlocks": "math.bnu-eight-lower-least",
+      "strength": "helpful",
+      "reason": "区分个体读数与家蚕样本均值，再用总量反证，可以说明必有个体达到或超过平均水平，却未必恰等于均值。"
+    },
+    {
+      "prerequisite": "english.alphabet-match-upper-and-lower",
+      "unlocks": "math.bnu-eight-lower-letters",
+      "strength": "helpful",
+      "reason": "先把同一英文字母的大小写认准，再按指定大写字形逐笔核对镜像位置，可防止把字母名称当作对称性的依据。"
+    },
+    {
+      "prerequisite": "geography.industry-scale",
+      "unlocks": "math.bnu-eight-lower-recover",
+      "strength": "helpful",
+      "reason": "从工业地图图例读准分级边界是否包含端点，才能用区间交集的左右两端分别恢复缺失的分级参数。"
+    },
+    {
+      "prerequisite": "chinese.spoken-summary-retain-terms",
+      "unlocks": "math.bnu-eight-lower-weaker",
+      "strength": "helpful",
+      "reason": "检查转述省略的条件会不会改变最短合格长度，可以把语言中的限制词转成参数的严格上界。"
+    },
+    {
+      "prerequisite": "civics.property-case-source-check",
+      "unlocks": "math.bnu-eight-upper-cutoff-goal",
+      "strength": "helpful",
+      "reason": "把成绩记录和评价标准分栏，可以在同一组选拔数据上区分单次突破能力与持续达到门槛的表现。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-wind-source",
+      "unlocks": "math.bnu-eight-upper-vertical-proof",
+      "strength": "helpful",
+      "reason": "先按风名确定来向和去向是两条相反射线，再利用对顶角的共同补角核查移动方向与南北线的夹角。"
+    },
+    {
+      "prerequisite": "chinese.write-reproducible-instructions-with-checkable-results",
+      "unlocks": "math.combine-an-exterior-angle-bisector-and-the-extended-opposite-side-in-angle-chasing",
+      "strength": "helpful",
+      "reason": "把延长方向、量角起边和验图角度写成有次序的说明，能避免把内角当成外角平分，或认错小三角形的外角。"
+    },
+    {
+      "prerequisite": "civics.compare-online-orders-with-deadline",
+      "unlocks": "math.compare-successive-markups-with-equal-average-rates",
+      "strength": "helpful",
+      "reason": "把两次涨幅相对平均涨幅的偏差写成相反数，能用平方差核算实际总价，再和到货期限一起判断购物方案。"
+    },
+    {
+      "prerequisite": "geography.choose-the-most-detailed-scale-that-fits-two-paper-dimensions",
+      "unlocks": "math.derive-the-golden-rectangle-ratio-from-removing-a-square-and-preserving-shape",
+      "strength": "helpful",
+      "reason": "用对半分割前后的相同比值求出未知宽度，再把长宽同时按比例换算，能发现只核对长边会遗漏的超框问题。"
+    },
+    {
+      "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+      "unlocks": "math.keep-the-number-of-groups-and-comparison-rules-fixed",
+      "strength": "helpful",
+      "reason": "把组数和最低容量放在评分之前作为流程分支，能避免因细分自动降低组内误差而选中不合格方案。"
+    },
+    {
+      "prerequisite": "chinese.shorten-a-technical-account-without-dropping-verifiable-conditions",
+      "unlocks": "math.remove-the-same-overlapping-angle-from-two-congruent-corner-angles",
+      "strength": "helpful",
+      "reason": "精简说明时用具体射线和角名替换模糊指代，可以准确标出两个全等对应角共同覆盖的部分，避免扣错角。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "math.solve-an-unknown-break-height-or-water-depth-by-cancelling-squared-terms",
+      "strength": "helpful",
+      "reason": "用同一海拔基准把斜段给定的长度条件换成相对高度表达式，可以与直角三角形的另一种表示联立并消去平方项。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-rotate",
+      "unlocks": "math.solve-quadrilateral-angles-from-a-shared-variable-and-check-convexity",
+      "strength": "helpful",
+      "reason": "先用凸四边形内角和核查每个角的范围，再把内角换成转向角，才能随地图指向标确定下一段边的真实方位。"
+    },
+    {
+      "prerequisite": "english.written-ordinal-rank-and-sequence",
+      "unlocks": "math.sort-evaluated-polynomial-factors-and-use-their-differences-to-recover-a-missing-value",
+      "strength": "helpful",
+      "reason": "按英文序数定位从小到大排列的因式值，能在反推缺项时用固定差锁定指定位置，而不把第三项当成三项总和。"
+    },
+    {
+      "prerequisite": "english.use-craft-description-with-symbolic-meaning-and-its-source",
+      "unlocks": "math.verify-mixed-polygon-tile-junctions-before-claiming-a-global-tiling",
+      "strength": "helpful",
+      "reason": "先区分展签给出的作者解释与图案本身的结构证据，再逐处验边验角，能避免把作品寓意或单个示范点当作全图可铺的证明。"
+    },
+    {
+      "prerequisite": "geography.village-plan",
+      "unlocks": "math.angle-interior-equidistant-point-implies-internal-bisector",
+      "strength": "helpful",
+      "reason": "把规划图上的等距标记转成现场能复测的垂线段，可以核查角平分线证明所需的内部位置和等距条件。"
+    },
+    {
+      "prerequisite": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "unlocks": "math.bnu-eight-lower-diamonds",
+      "strength": "helpful",
+      "reason": "从等边拼片识别菱形外边和垂直高度，能在按比例尺换算两条长度时避开把斜边当高的面积错误。"
+    },
+    {
+      "prerequisite": "biology.survey-comparable-campus-count",
+      "unlocks": "math.bnu-eight-lower-heights",
+      "strength": "helpful",
+      "reason": "把观察总数除以可比的取样面积，利用角平分线保证等高，避免把样地大小误认为分布差异。"
+    },
+    {
+      "prerequisite": "civics.budget-for-need-before-promotion",
+      "unlocks": "math.bnu-eight-lower-ordering",
+      "strength": "helpful",
+      "reason": "把固定费用和按份计费都计入消费方案，从交点两边的价格关系筛出满足实际需求和预算的选项。"
+    },
+    {
+      "prerequisite": "english.apply-clockwise-cardinal-order-with-a-labelled-start",
+      "unlocks": "math.bnu-eight-upper-corners",
+      "strength": "helpful",
+      "reason": "先依据英文起点和旋转方向排好方位，再由中心到各边的距离确定坐标的数值与符号。"
+    },
+    {
+      "prerequisite": "english.written-ordinal-rank-and-sequence",
+      "unlocks": "math.bnu-eight-upper-order",
+      "strength": "helpful",
+      "reason": "先区分英文序数词指清单位置还是字段次序，再按票面约定读取两个坐标。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.bnu-eight-upper-semicircle",
+      "strength": "helpful",
+      "reason": "统一表格中的直径和面积单位，再把比较结果写成保留对象、数值与范围的结论。"
+    },
+    {
+      "prerequisite": "geography.campus-mapping-drainage-and-access-layout",
+      "unlocks": "math.choose-feasible-intersection-for-multiple-equal-distance-constraints",
+      "strength": "helpful",
+      "reason": "把两条等距轨迹叠加在校园通行与排水图上，检验几何候选点是否满足实际限制。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.compute-rhombus-area-from-full-diagonals-and-recover-missing-dimensions",
+      "strength": "helpful",
+      "reason": "用同一比例尺在图上长度与实际长度间双向换算，确保两个三角形共用的底和合高采用同一单位。"
+    },
+    {
+      "prerequisite": "chinese.write-reproducible-instructions-with-checkable-results",
+      "unlocks": "math.construct-right-triangle-from-known-leg-and-hypotenuse",
+      "strength": "helpful",
+      "reason": "按作图依赖排列说明步骤，把圆心、取点侧和可行条件写清，让读者能独立复核成图。"
+    },
+    {
+      "prerequisite": "english.procedure-sequence-dependencies",
+      "unlocks": "math.relate-two-lune-areas-to-a-right-triangle-by-subtracting-shared-circular-segments",
+      "strength": "helpful",
+      "reason": "依据英文先后提示确定比较和扣除的顺序，追踪同一对弓形在等式两边各出现一次。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position",
+      "strength": "helpful",
+      "reason": "先判断地图垂足的位置以还原底边，再统一图上和实地的单位换算距离。"
+    },
+    {
+      "prerequisite": "geography.choose-the-most-detailed-scale-that-fits-two-paper-dimensions",
+      "unlocks": "math.scale-pythagorean-integer-triples-and-check-the-integer-requirement",
+      "strength": "helpful",
+      "reason": "把实际三边按同一倍率缩放，分别核查纸面限制、直角条件和整数要求。"
+    },
+    {
+      "prerequisite": "chinese.match-caption-table-and-scope",
+      "unlocks": "math.update-centered-sum-of-squares-after-appending-one-observation",
+      "strength": "helpful",
+      "reason": "先按图注核实日期、地点和单位，合入同口径记录后重新定中心，避免对旧均值求新离差。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-survey",
+      "unlocks": "math.update-mean-and-check-median-after-a-single-record-correction",
+      "strength": "helpful",
+      "reason": "修订单条记录后分别检查总量变化与排序位置，英文陈述保留受访人数和每周统计口径。"
     }
   ],
   "questions": [

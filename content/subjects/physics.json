@@ -132313,6 +132313,366 @@
       "unlocks": "physics.sum-series-voltage-drops-along-a-specified-path",
       "strength": "helpful",
       "reason": "把相等的电压段换成同一个未知量，可用总电压检查记录是否遗漏了一段。"
+    },
+    {
+      "prerequisite": "math.underdetermined-system-enumerate-bounded-integer-solutions",
+      "unlocks": "physics.series-resistance-equivalent",
+      "strength": "helpful",
+      "reason": "串联电阻相加给出等式，元件数的整数条件和上限决定哪些搭配真的可用。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-degree",
+      "unlocks": "physics.work-net-kinetic",
+      "strength": "helpful",
+      "reason": "由动能变化计算合力功时，先展开并合并初末速度平方中的同类项才能判断功怎样随初速度变化。"
+    },
+    {
+      "prerequisite": "math.restore-shifted-unknown-after-taking-both-roots",
+      "unlocks": "physics.work-net-kinetic",
+      "strength": "helpful",
+      "reason": "对速度表达式整体开方保留两种符号，有助于看清相同动能可以对应相反的运动方向。"
+    },
+    {
+      "prerequisite": "math.solve-balance-arm-with-fixed-span",
+      "unlocks": "physics.lever-perpendicular-arm",
+      "strength": "helpful",
+      "reason": "两段力臂共用一段总距离，用同一未知数表示才能确定支点位置。"
+    },
+    {
+      "prerequisite": "math.annulus-by-shrinking-radius",
+      "unlocks": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "strength": "helpful",
+      "reason": "半径变化对应的面积差要用两个平方之差计算，面积的反比才给出压强变化。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-folded",
+      "unlocks": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
+      "strength": "helpful",
+      "reason": "从不同折法恢复同一段曲线的长度，再用能贴合曲线的工具验证。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-transpose",
+      "unlocks": "physics.sum-series-voltage-drops-along-a-specified-path",
+      "strength": "helpful",
+      "reason": "每次从总电压扣掉已知分段，都对应等式两边同时减去相同的量。"
+    },
+    {
+      "prerequisite": "math.choose-addition-or-subtraction-from-signed-coefficients",
+      "unlocks": "physics.series-resistance-equivalent",
+      "strength": "helpful",
+      "reason": "总阻值与差值中两个电阻的符号组合不同，消元运算也应随之选择。"
+    },
+    {
+      "prerequisite": "math.compose-two-stage-input-rule",
+      "unlocks": "physics.electric-energy-power-time",
+      "strength": "helpful",
+      "reason": "将上一式输出的功率连同单位代入下一式，能避免把瓦和千瓦混用。"
+    },
+    {
+      "prerequisite": "math.estimate-linear-equation-solution-by-trial-values",
+      "unlocks": "physics.ohm-test-fixed-resistor",
+      "strength": "helpful",
+      "reason": "用试算结果夹住目标值时，固定正电阻提供了电压随电流单调变化的依据。"
+    },
+    {
+      "prerequisite": "math.solve-three-pairwise-totals-by-counting-each-twice",
+      "unlocks": "physics.series-resistance-equivalent",
+      "strength": "helpful",
+      "reason": "逐个标记元件在不同组合中出现的次数，能排除合并测量结果时的重复计数。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-averagebase",
+      "unlocks": "physics.velocity-graph-signed-area",
+      "strength": "helpful",
+      "reason": "将速度图的面积还原成两底之和，再用速度变化量区分初末两端。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-divideboth",
+      "unlocks": "physics.infer-one-small-length-from-several-identical-parts-without-counting-gaps",
+      "strength": "helpful",
+      "reason": "等厚是把总厚度写成相同单份之和的条件，同时除以张数才能还原单份量。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-panels",
+      "unlocks": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
+      "strength": "helpful",
+      "reason": "从总宽扣掉每道缝再等分时，细小长度的分度值直接影响所得单扇宽度。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-priority",
+      "unlocks": "physics.work-net-kinetic",
+      "strength": "helpful",
+      "reason": "速度分量可能为负，平方的对象包含整个有符号数，动能不因此变负。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-restore",
+      "unlocks": "physics.electric-field-vector-superposition",
+      "strength": "helpful",
+      "reason": "先统一方向符号再合并相反项，能看出哪些场强分量无论取值多少都会抵消。"
+    },
+    {
+      "prerequisite": "math.reconstruct-missing-pascal-entry",
+      "unlocks": "physics.series-resistance-equivalent",
+      "strength": "helpful",
+      "reason": "相邻电阻的串联和共用中间元件，用两个方向反算能发现标签或记录中的错误。"
+    },
+    {
+      "prerequisite": "math.square-frame-four-tiles",
+      "unlocks": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "strength": "helpful",
+      "reason": "用四片面积和与外方扣内孔互相核对，避免把空隙计入支承面积。"
+    },
+    {
+      "prerequisite": "math.right-triangle-hypotenuse-median-half-and-converse",
+      "unlocks": "physics.use-the-radial-normal-at-the-curved-face-of-a-semicircular-glass-model",
+      "strength": "helpful",
+      "reason": "在直径中点和曲面点之间定位半径，便能识别曲面处的法线，避免直接套用平直面上的法线方向。"
+    },
+    {
+      "prerequisite": "math.transfer-isosceles-axis-symmetry-to-corresponding-side-cevians",
+      "unlocks": "physics.check-which-force-components-cancel-when-mirror-charge-magnitudes-change",
+      "strength": "helpful",
+      "reason": "确定轴对称下的对应点和对应线段后，再看各力在平行和垂直对称轴的方向上是否反向，避免把等长误判为相消。"
+    },
+    {
+      "prerequisite": "math.triangle-centroid-divides-median-two-to-one-from-vertex",
+      "unlocks": "physics.radial-acceleration-sensor-position-and-axis",
+      "strength": "helpful",
+      "reason": "用重心分段比例定位传感器，再从转轴量取各自半径，避免把传感器到指尖的间隔当成转动半径。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-half",
+      "unlocks": "physics.incline-effective-gravity-sine",
+      "strength": "helpful",
+      "reason": "用直角三角形中30度所对边的半长关系确定坡高与斜长之比，再用同一角度求沿坡方向的重力分量。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-support",
+      "unlocks": "physics.resolve-force-along-chosen-axes-and-check-components-recombine",
+      "strength": "helpful",
+      "reason": "先从斜撑与竖线所夹的角还原相对水平轴的角度，再按直角三角形的对边和邻边选取力的分量。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-reciprocate",
+      "unlocks": "physics.compute-heat-engine-efficiency-for-the-same-system-and-load",
+      "strength": "helpful",
+      "reason": "先确认各自输入能量有意义，再检查用作比较基准的机械输出是否为零，决定效率差与效率比哪些可以报告。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-angle-rule",
+      "unlocks": "physics.trace-the-direction-of-refraction-across-a-stack-of-parallel-layers",
+      "strength": "helpful",
+      "reason": "先用两组相等对角推出相邻角互补，确定界面和法线的平行关系，才能逐层比较光线方向与位置。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-angles",
+      "unlocks": "physics.recover-wave-rays-and-their-mirror-from-a-pictured-wave-front-and-normal",
+      "strength": "helpful",
+      "reason": "把波线垂直波阵面作为共同直角，用另一个相等角确定第三角，再将相对界面的角换成相对法线的角。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-reject",
+      "unlocks": "physics.parallel-resistance-equivalent",
+      "strength": "helpful",
+      "reason": "先保留并联电阻倒数式的定义条件，再将去分母后的候选逐个带回，防止把无意义的支路参数留在答案里。"
+    },
+    {
+      "prerequisite": "math.derive-two-parallel-side-pairs-from-equality-of-both-opposite-angle-pairs",
+      "unlocks": "physics.design-a-force-resultant-test-with-the-same-reference-endpoint-and-vector-scale",
+      "strength": "helpful",
+      "reason": "用两次同旁内角互补核准作图的两组平行边，再以统一力标尺和相同端点位置核对作图合力与实测等效力。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-compare",
+      "unlocks": "physics.infer-tensions-in-a-symmetric-hanging-assembly-and-test-angle-limits",
+      "strength": "helpful",
+      "reason": "将悬点夹角拆到两个直角三角形中，先确定变化的是哪个角，再用竖直分量不变解释绳的拉力变化。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-machine",
+      "unlocks": "physics.build-two-fair-experiments-to-separate-voltage-and-resistance-from-current",
+      "strength": "helpful",
+      "reason": "逐格核算分式输出能区分数值填错与输入条件偏离，检查控制变量时两类问题需分别处理。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-ratio",
+      "unlocks": "physics.bound-and-solve-a-resultant-from-vector-angle-and-component-information",
+      "strength": "helpful",
+      "reason": "先由角度比确定力三角形中的最大角，再区分首尾接续处内角与共点力夹角，选择合力计算方法。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-axis",
+      "unlocks": "physics.identify-which-real-forces-supply-the-required-inward-resultant",
+      "strength": "helpful",
+      "reason": "把根式坐标作为直角边求到轴的距离，再用实际半径计算径向合力，核清是哪一种相互作用提供了它。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-common",
+      "unlocks": "physics.reduce-an-identifiable-parallel-block-and-series-element-in-mixed-circuits",
+      "strength": "helpful",
+      "reason": "逐条检验方程组能把并联块内部的等压要求与串联段的总电压约束同时落实，排除只符合局部关系的候选值。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-opposite",
+      "unlocks": "physics.check-concurrent-force-equilibrium-by-two-independent-component-sums",
+      "strength": "helpful",
+      "reason": "把两个垂直方向的平衡分别列式，利用相反系数相加消元，最后独立核验两个方向是否都闭合。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-pairs",
+      "unlocks": "physics.series-resistance-equivalent",
+      "strength": "helpful",
+      "reason": "从两两相加的记录恢复只计算一次的总阻值，再用串联电流相同、各段电压相加检查总电压。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-solutions",
+      "unlocks": "physics.position-graph-slope",
+      "strength": "helpful",
+      "reason": "把方程组的公共解放回位置与时间坐标系，再分开读取交点的位置和各条直线表示速度的斜率。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-common",
+      "unlocks": "physics.electric-energy-power-time",
+      "strength": "helpful",
+      "reason": "先让每个功率与自身工作时间相乘，再核对两个耗电项中的最低指数，可以在统一单位后正确提取公共倍率。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-grid-fourth",
+      "unlocks": "physics.electric-field-vector-superposition",
+      "strength": "helpful",
+      "reason": "先枚举三种邻边配对，再根据分场矢量的共同起点确定求和对角线，可以避免把场强差误认作合场强。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-medians",
+      "unlocks": "physics.check-which-force-components-cancel-when-mirror-charge-magnitudes-change",
+      "strength": "helpful",
+      "reason": "先由两腰的中点在镜面下互换确定两条中线的方向对应，再逐轴检查等大力的分量，能避免误判两力整体抵消。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-backsolve",
+      "unlocks": "physics.sum-series-voltage-drops-along-a-specified-path",
+      "strength": "helpful",
+      "reason": "把串联回路中逐渐收窄的测量范围写成只剩末段未知量的方程组，再倒序回代能定位总电压核算中漏掉的区段。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-intercept",
+      "unlocks": "physics.velocity-graph-signed-area",
+      "strength": "helpful",
+      "reason": "从直线截距定位速度变号的时刻，能把坐标轴围出的面积和反向运动的面积分开，再分别求位移与路程。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-midpoint",
+      "unlocks": "physics.infer-tensions-in-a-symmetric-hanging-assembly-and-test-angle-limits",
+      "strength": "helpful",
+      "reason": "以等腰三角形底边中点建系可直接读出绳的竖直投影，进而说明绳长不变时增大间距为何会增加拉力。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-variance-units",
+      "unlocks": "physics.measure-a-pendulums-period-over-counted-same-direction-crossings",
+      "strength": "helpful",
+      "reason": "先统一摆的同向计时和整周期个数，再统计单周期估计的离散程度，才能区分方差的平方单位与标准差的时间单位。"
+    },
+    {
+      "prerequisite": "math.derive-and-use-square-pattern-for-integers-ending-in-five",
+      "unlocks": "physics.propagate-a-wire-diameter-bias-through-area-and-resistivity",
+      "strength": "helpful",
+      "reason": "保留整数平方末两位并还原小数位值，能准确追踪直径误差经截面积平方关系传入电阻率的放大幅度。"
+    },
+    {
+      "prerequisite": "math.determine-affine-line-quadrants-using-signs-and-axis-crossings",
+      "unlocks": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "strength": "helpful",
+      "reason": "把时间正负和位置正负分开看，可以从图线跨越坐标轴的过程区分位置变号与运动反向，进而核对位移和路程。"
+    },
+    {
+      "prerequisite": "math.unfold-two-ordered-boundary-contacts-and-check-crossing-order",
+      "unlocks": "physics.recover-wave-rays-and-their-mirror-from-a-pictured-wave-front-and-normal",
+      "strength": "helpful",
+      "reason": "按反射次序展开两段折线并检查交点顺序，能把波线方向与相对界面法线的等角条件逐次核对。"
+    },
+    {
+      "prerequisite": "math.use-parentheses-and-operations-order-in-mixed-rational-expressions",
+      "unlocks": "physics.parallel-resistance-equivalent",
+      "strength": "helpful",
+      "reason": "从同压分流得到倒数和，再按括号、取倒数、加减的顺序处理，能在约分后保留各支路最初的取值限制。"
+    },
+    {
+      "prerequisite": "math.audit-an-equal-area-square-dissection-using-grid-steps-and-area-conservation",
+      "unlocks": "physics.magnetic-flux-oriented-area",
+      "strength": "helpful",
+      "reason": "用方格跨度、拼片边界和面积守恒确认线框围成的面积，才能正确换算为平方米并取垂直磁场方向的投影。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-chord",
+      "unlocks": "physics.identify-interface-normals-and-use-snell-ratios-with-the-right-incidence-order",
+      "strength": "helpful",
+      "reason": "用同一圆弧的两个截点和等半径交弧确定界面垂线，可以把与界面的夹角换成折射定律真正使用的法线角。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-converse-mid",
+      "unlocks": "physics.coherent-path-integer-half",
+      "strength": "helpful",
+      "reason": "从两个等距点恢复整条中垂线能找出零路程差的位置，再比较非零整数倍波长的情况可以辨明亮纹与等距的关系。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-distance",
+      "unlocks": "physics.suke9-upper-perpendicular-arm",
+      "strength": "helpful",
+      "reason": "用角平分线的等距性质找出两段垂线，把施力点与支点的连线同实际力臂区分开。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-parallel-test",
+      "unlocks": "physics.trace-the-direction-of-refraction-across-a-stack-of-parallel-layers",
+      "strength": "helpful",
+      "reason": "先证明界面平行，才能用平行法线核对两次折射的角度关系。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-quotient",
+      "unlocks": "physics.calculate-signed-work-from-a-constant-force-component-along-displacement",
+      "strength": "helpful",
+      "reason": "按力与位移的相对方向给功写出符号，再由系数正负判断求位移范围时是否反向。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-rules",
+      "unlocks": "physics.thermodynamic-first-law-signs",
+      "strength": "helpful",
+      "reason": "由能量流向确定记账符号，分清改换正负约定和加入相同热量对比较顺序的不同作用。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-squares",
+      "unlocks": "physics.bound-and-solve-a-resultant-from-vector-angle-and-component-information",
+      "strength": "helpful",
+      "reason": "把按相同比例绘制的力矢量长度还原为正方形面积的平方根，核查分力夹角与合力范围。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-lattice",
+      "unlocks": "physics.magnetic-flux-oriented-area",
+      "strength": "helpful",
+      "reason": "用斜边的格点位移直接求正方形面积，换算后再按法线方向确定磁通量符号。"
+    },
+    {
+      "prerequisite": "math.calibrate-nonuniform-water-height-marks-against-time",
+      "unlocks": "physics.read-an-analog-ohmmeter-scale-with-range-multiplier-and-rezeroing",
+      "strength": "helpful",
+      "reason": "从校准记录建立位置与读数的对应，读反向非等距表盘时也要先找零点、标值和倍率。"
+    },
+    {
+      "prerequisite": "math.evaluate-by-factoring-to-match-a-given-sum-or-difference",
+      "unlocks": "physics.work-net-kinetic",
+      "strength": "helpful",
+      "reason": "把动能变化中的平方差改写为已知的和与差相乘，再按各力功的代数和求未知功。"
+    },
+    {
+      "prerequisite": "math.recover-the-altitude-to-a-right-triangle-hypotenuse-by-equating-areas",
+      "unlocks": "physics.suke9-upper-balance-table",
+      "strength": "helpful",
+      "reason": "同一三角形改换底边求出支点到力作用线的高，再检验两侧力与力臂的乘积。"
+    },
+    {
+      "prerequisite": "math.transfer-congruence-to-corresponding-medians-or-altitudes",
+      "unlocks": "physics.suke9-upper-arm-conversion",
+      "strength": "helpful",
+      "reason": "按三角形的顶点和底边对应关系核对力臂，再把两段垂距换成同一单位比较力矩。"
     }
   ],
   "questions": [

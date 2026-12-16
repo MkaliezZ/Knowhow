@@ -101093,6 +101093,48 @@
       "unlocks": "chemistry.qualify-a-solubility-table-claim-by-temperature-and-bracket-the-range-left-unmeasured",
       "strength": "helpful",
       "reason": "先界定图表实际记录的温度点，再区分两端平均变化和各小段的局部变化。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-game",
+      "unlocks": "chemistry.chemical-symbol-index",
+      "strength": "helpful",
+      "reason": "逐张检查使用次数，可以看清下标只约束一种原子而前面的系数作用于整组。"
+    },
+    {
+      "prerequisite": "math.linear-pairing-model-allocate-input-to-matching-outputs",
+      "unlocks": "chemistry.chemical-symbol-index",
+      "strength": "helpful",
+      "reason": "每个模型所需球数由下标决定，原料投入还受不同产出率和整份限制。"
+    },
+    {
+      "prerequisite": "math.simplify-multiply-divide-rational-expression-chains-by-original-order",
+      "unlocks": "chemistry.compare-fuels-by-useful-energy-not-equal-fuel-mass-alone",
+      "strength": "helpful",
+      "reason": "认清除号后是整个有用热量，才能把分母内的效率改写为第二个除数，按同样供热效果比较燃料。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-isolate",
+      "unlocks": "chemistry.mix-solutions-of-the-same-solute-by-adding-component-masses-before-dividing",
+      "strength": "helpful",
+      "reason": "借总质量方程中的单位系数先消去一个未知量，再用各份溶质质量之和核准混合后的加权比例。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-method",
+      "unlocks": "chemistry.calculate-relative-formula-mass-by-counting-atoms-and-keeping-coefficients-out",
+      "strength": "helpful",
+      "reason": "把化学式下标读成方程中的系数，利用两式对称性求出原子质量，再区分式前系数与分子内原子计数。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-regular",
+      "unlocks": "chemistry.pep-organic-ring-turn",
+      "strength": "helpful",
+      "reason": "由环上内角求每次转过一个位置的角度，再逐一追踪两个标记检验位置等价。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-lifetime-midpoint",
+      "unlocks": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means",
+      "strength": "helpful",
+      "reason": "先用组中值代替每台未知的实际时长，再区分按台数和按功率加权的两种统计口径。"
     }
   ],
   "questions": [

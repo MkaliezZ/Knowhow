@@ -106191,6 +106191,30 @@
       "unlocks": "biology.cell-surface-volume-exchange-scaling",
       "strength": "helpful",
       "reason": "用模型中新增的两个截面说明表面积可以在总体积不变时增大，再讨论细胞与环境交换的面积条件。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-f-data-route",
+      "unlocks": "biology.public-health-counts-denominator",
+      "strength": "helpful",
+      "reason": "先明确比较的是学生比例，才能选对计数对象、时间范围及分母。"
+    },
+    {
+      "prerequisite": "math.compare-cuboid-surface-material-by-the-two-scale-factors-of-each-face",
+      "unlocks": "biology.cell-surface-volume-exchange-scaling",
+      "strength": "helpful",
+      "reason": "分别计算三个方向的面，能说明非等比变大时不能把体积倍率直接当成交换面积倍率。"
+    },
+    {
+      "prerequisite": "math.read-yanghui-triangle-coefficients-for-small-binomial-powers",
+      "unlocks": "biology.evolution-hardy-weinberg-baseline-versus-observed-genotypes",
+      "strength": "helpful",
+      "reason": "用二项式中间项的系数记录两种结合次序，能解释为什么杂合子比例要合并两个等概率项。"
+    },
+    {
+      "prerequisite": "math.recompute-mean-and-variance-after-trimming-one-extreme-at-each-end",
+      "unlocks": "biology.sample-repeat-spread",
+      "strength": "helpful",
+      "reason": "按同一删值规则重新确定模拟记录和均值，能避免把重复极值全部删掉，也能在平均水平相同的情况下比较波动。"
     }
   ],
   "questions": [

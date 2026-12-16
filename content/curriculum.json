@@ -4827,6 +4827,60 @@
       "unlocks": "geography.contour-slope",
       "strength": "helpful",
       "reason": "先区别竖直高度、水平距离与斜长，能解释等高线疏密反映的是怎样的坡度差异。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-clear",
+      "unlocks": "physics.scalars-speed",
+      "strength": "helpful",
+      "reason": "去分母时休息时间也要同乘公倍数，否则总时间会与平均速度使用的时间范围不符。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-numerator",
+      "unlocks": "physics.mass-per-volume",
+      "strength": "helpful",
+      "reason": "密度公式中的分子是两次称量结果的差，两项必须作为整体参与除法。"
+    },
+    {
+      "prerequisite": "math.fixed-radius-cone-increment",
+      "unlocks": "physics.displaced-volume",
+      "strength": "helpful",
+      "reason": "固定底面积后高度差与体积差成正比，完全浸没时可用排水量复核。"
+    },
+    {
+      "prerequisite": "math.translate-polynomial-into-a-cell-formula",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "先明确质量分数分母包含的两项，再检查公式引用的是哪两格。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-divide",
+      "unlocks": "physics.acceleration-direction",
+      "strength": "helpful",
+      "reason": "用有符号的商乘回时间，能检查是否把减速误写成正向加速。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-perimeters",
+      "unlocks": "physics.pressure-contact",
+      "strength": "helpful",
+      "reason": "周长不变不代表支承面积相同，压强比较必须重新计算每种围法的面积。"
+    },
+    {
+      "prerequisite": "math.track-area-after-successive-paper-halvings",
+      "unlocks": "physics.mass-per-volume",
+      "strength": "helpful",
+      "reason": "连续对半的面积变化能解释同种均匀材料的质量为什么随体积一起变，而单位体积的质量不变。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-zero-test",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "先把溶质与全部液体质量分别放入分子和分母，再用分式为零的两个条件区分没有溶质和没有样品。"
+    },
+    {
+      "prerequisite": "math.interpret-cleared-rational-equation-as-identity-or-contradiction-on-domain",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "先确认质量分数的分母包含全部溶液，再区分对所有允许质量成立的等式与只在分母为零时才可能成立的等式。"
     }
   ],
   "questions": [

@@ -83419,6 +83419,42 @@
       "unlocks": "english.mark-which-satellite-uses-are-explicitly-mentioned-before-giving-new-examples",
       "strength": "helpful",
       "reason": "识别列举未尽的提示语，可以把材料中明确出现的用途和读者补充的例子分开。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-labelled-box",
+      "unlocks": "english.write-image-caption-title-scope-and-visual-evidence",
+      "strength": "helpful",
+      "reason": "把五个数逐一对应到竖轴上的图形部位，再从可定位的中线与须端提取英文说明的证据。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-tiles",
+      "unlocks": "english.compare-building-proposals-by-use-and-site-constraints",
+      "strength": "helpful",
+      "reason": "从英文方案抽取整米边长和场地限制，先排除不可能的尺寸，再区分面积合格与使用条件齐备。"
+    },
+    {
+      "prerequisite": "math.distinguish-reflection-and-half-turn-when-joining-congruent-triangles-at-a-side",
+      "unlocks": "english.compare-an-english-condition-with-a-stated-reason",
+      "strength": "helpful",
+      "reason": "区分实际记录和假设分支，再选择表示已有原因或待满足条件的连词。"
+    },
+    {
+      "prerequisite": "math.infer-a-right-angle-from-area-relations-among-side-diameter-semicircles",
+      "unlocks": "english.trace-a-short-written-argument-from-claim-to-evidence",
+      "strength": "helpful",
+      "reason": "辨认英文论点和理由后补上共同系数与逆定理，说明面积证据为什么能判定三角形的角。"
+    },
+    {
+      "prerequisite": "math.model-a-nested-stack-by-its-first-height-and-overlap",
+      "unlocks": "english.invention-brief-compare-prototypes-under-stated-constraints",
+      "strength": "helpful",
+      "reason": "按英文测试字段区分首件高度与每增一件的净增量，用柜体限制筛选样机并标注尚未实测的尺寸。"
+    },
+    {
+      "prerequisite": "math.simplify-rational-expression-before-substituting-to-avoid-redundant-calculation",
+      "unlocks": "english.shorten-a-clause-without-changing-role-time-or-condition",
+      "strength": "helpful",
+      "reason": "检查英语缩写是否保留执行者和先决步骤，防止在约分后漏掉原分母限制。"
     }
   ],
   "questions": [

@@ -73743,6 +73743,12 @@
       "unlocks": "civics.peace-by-conversation",
       "strength": "helpful",
       "reason": "把比例还原到实际人数，能让各方按事先商定的共同标准核对结果。"
+    },
+    {
+      "prerequisite": "math.choose-the-smallest-inclusive-usage-limit-covering-a-target-sample-share-and-check-ties",
+      "unlocks": "civics.check-opportunity-and-procedure-for-fairness",
+      "strength": "helpful",
+      "reason": "将公开的覆盖率换算为位次，再按含端点的规则重查同值记录，能复核收费是否一致。"
     }
   ],
   "questions": [

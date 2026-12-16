@@ -360533,6 +360533,120 @@
       "unlocks": "chinese.argument-qualifier-strength",
       "strength": "helpful",
       "reason": "把限定分母的词代入第二期计算，就能看出省略限定词会改变规则的实际含义。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-covers",
+      "unlocks": "chinese.exposition-structure-relationship",
+      "strength": "helpful",
+      "reason": "先跟踪展开图每条边折叠后的去向，才能用明确的方位词说明封口过程。"
+    },
+    {
+      "prerequisite": "math.describe-an-elimination-algorithm-with-a-stop-test",
+      "unlocks": "chinese.explain-a-complex-process-for-a-reader-to-reconstruct",
+      "strength": "helpful",
+      "reason": "把消元中的固定顺序和随系数变化的倍数分开写，示例才便于迁移到新方程组。"
+    },
+    {
+      "prerequisite": "math.integer-cutoff-random-outcomes",
+      "unlocks": "chinese.argument-qualifier-strength",
+      "strength": "helpful",
+      "reason": "把限定词翻译成具体的取值集合，能看清一个端点如何改变整条规则。"
+    },
+    {
+      "prerequisite": "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases",
+      "unlocks": "chinese.test-necessary-and-sufficient-claims-in-debate",
+      "strength": "helpful",
+      "reason": "将一个结论所需的条件逐一反查，再列出满足同一前提的其他情形，可以检验充分性。"
+    },
+    {
+      "prerequisite": "math.rule-out-angles-only-copy",
+      "unlocks": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+      "strength": "helpful",
+      "reason": "反例保留全部给定条件而改变待证结果，能明确原论断中需要删去的绝对判断。"
+    },
+    {
+      "prerequisite": "math.screen-a-single-regular-polygon-tile-by-its-vertex-angle-and-covering-pattern",
+      "unlocks": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+      "strength": "helpful",
+      "reason": "用角和给出否定全称判断的反例，再用可重复的拼法支撑肯定结论，把局部试拼与整面铺满分开表述。"
+    },
+    {
+      "prerequisite": "math.count-triangulations-by-the-unique-triangle-on-a-chosen-polygon-edge",
+      "unlocks": "chinese.reason-from-options-only-after-checking-exhaustiveness",
+      "strength": "helpful",
+      "reason": "固定一条边后检查各备选能否并存、是否穷尽，再判断排除一个选项能不能唯一确定结论。"
+    },
+    {
+      "prerequisite": "math.triangulate-a-hinged-polygon-frame-with-nonintersecting-interior-braces",
+      "unlocks": "chinese.explain-a-complex-process-for-a-reader-to-reconstruct",
+      "strength": "helpful",
+      "reason": "把多边形分割规律改写成带标号的操作顺序，并列出可观察的终检条件和容易失败的例外。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-complete",
+      "unlocks": "chinese.keep-one-referent-to-detect-equivocation",
+      "strength": "helpful",
+      "reason": "核查最外层运算可以提供明确的判别标准，揭示论证怎样把局部含有乘法偷换成整体已经分解。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-membership",
+      "unlocks": "chinese.test-necessary-and-sufficient-claims-in-debate",
+      "strength": "helpful",
+      "reason": "把单个候选满足等式与列出全部解分成两个命题，检查一个反例究竟反驳了哪一步充分性主张。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-reduced",
+      "unlocks": "chinese.summarize-a-main-claim-with-its-qualification",
+      "strength": "helpful",
+      "reason": "核对原分母和材料给出的范围，能区分转述时不得擅自扩大主张与独立推导时可以放宽的条件。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-team-centres",
+      "unlocks": "chinese.plan-a-small-inquiry-from-question-to-check",
+      "strength": "helpful",
+      "reason": "把笼统的队伍表现拆成两个可取证的研究问题，明确观察时段、统计量和证据边界。"
+    },
+    {
+      "prerequisite": "math.choose-a-compass-span-for-two-bisector-intersections",
+      "unlocks": "chinese.test-necessary-and-sufficient-claims-in-debate",
+      "strength": "helpful",
+      "reason": "把辩论主张分成条件与结论，利用圆的相交界限核实反例能否否定其中一个方向。"
+    },
+    {
+      "prerequisite": "math.derive-nominal-generation-area-in-a-pythagorean-tree-construction",
+      "unlocks": "chinese.keep-one-referent-to-detect-equivocation",
+      "strength": "helpful",
+      "reason": "先分支核算名义面积，再为同一个总面积说法补上计数规则，找出推理中改变的含义。"
+    },
+    {
+      "prerequisite": "math.distinguish-regular-polygons-from-equal-side-only-or-equal-angle-only-shapes",
+      "unlocks": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+      "strength": "helpful",
+      "reason": "把反驳主张的实测反例与未测条件分开，明确证据能否支持分类结论。"
+    },
+    {
+      "prerequisite": "math.explain-the-thirty-degree-rectangle-fold-using-a-half-height-image-and-an-angle-bisector",
+      "unlocks": "chinese.check-a-cross-media-accessibility-summary-against-the-source",
+      "strength": "helpful",
+      "reason": "把画面中的取点方向和半高条件都写进转述，用折叠保距和角平分关系检查候选位置。"
+    },
+    {
+      "prerequisite": "math.match-a-histogram-and-boxplot-using-supported-distribution-features",
+      "unlocks": "chinese.review-research-claim-method-and-inference",
+      "strength": "helpful",
+      "reason": "比较两种统计方法保留的范围、中心和尾部信息，区分排除矛盾与证实样本相同。"
+    },
+    {
+      "prerequisite": "math.prove-a-rotated-inner-square-by-equal-edge-offsets-and-complementary-corner-angles",
+      "unlocks": "chinese.argument-unstated-assumption",
+      "strength": "helpful",
+      "reason": "识别从边长信息跳到图形分类所缺的前提，用一致的取点方向补上内角证明。"
+    },
+    {
+      "prerequisite": "math.prove-signed-bounds-for-a-number-plus-its-reciprocal",
+      "unlocks": "chinese.summarize-a-main-claim-with-its-qualification",
+      "strength": "helpful",
+      "reason": "把主张按分母符号分段，用等号与例外核对压缩后的说法有没有扩大适用范围。"
     }
   ],
   "questions": [

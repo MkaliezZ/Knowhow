@@ -112535,6 +112535,78 @@
       "unlocks": "geography.china-water-resources-total-seasonal-and-per-person-balance",
       "strength": "helpful",
       "reason": "用剩余水量和剩余时段重新分配额度，有助于辨认年度总量掩盖的季节性短缺。"
+    },
+    {
+      "prerequisite": "math.check-every-segment-of-a-grid-route-against-an-obstacle",
+      "unlocks": "geography.china-local-environment-survey-sampling-and-action-evidence",
+      "strength": "helpful",
+      "reason": "从社区图中找必经列并逐段核对通行条件，可以把路线长度下界与实地调查对应。"
+    },
+    {
+      "prerequisite": "math.recover-a-common-threshold-from-opposite-offsets-and-a-ratio",
+      "unlocks": "geography.china-winter-summer-temperature-and-altitude-zones",
+      "strength": "helpful",
+      "reason": "把相对同一参照的正负偏差还原成同期读数，可避免把冬季的局部差异推广到全年。"
+    },
+    {
+      "prerequisite": "math.recover-use-from-a-tiered-water-bill",
+      "unlocks": "geography.china-water-resources-total-seasonal-and-per-person-balance",
+      "strength": "helpful",
+      "reason": "把分档费用换回实际用水量，才能把需求与当季可供量放到相同单位下比较。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-f-rounding",
+      "unlocks": "geography.sector-composition-share-level-and-employment-divergence",
+      "strength": "helpful",
+      "reason": "圆心角合计能检查同一整体现有份额是否完整，解释时还要辨明图中整体是哪一种总量。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-grid",
+      "unlocks": "geography.flood-mapping-multi-date-observation-and-error-checks",
+      "strength": "helpful",
+      "reason": "行总量约束能核对影像分类统计的算术一致性，地面样点才能进一步检查分类是否正确。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-ratechange",
+      "unlocks": "geography.china-lakes-storage-connectivity-and-seasonal-area",
+      "strength": "helpful",
+      "reason": "用有符号的日差乘天数计算累计水量，可避免把水量收支误读成面积变化。"
+    },
+    {
+      "prerequisite": "math.check-a-sports-field-layout-against-the-entire-available-width-and-length",
+      "unlocks": "geography.china-local-environment-survey-sampling-and-action-evidence",
+      "strength": "helpful",
+      "reason": "将道路外缘和留空区一起标在场地图上，才能分别核对长宽约束。"
+    },
+    {
+      "prerequisite": "math.locate-a-missing-light-in-a-numbered-formation",
+      "unlocks": "geography.coordinate-reference-with-axis-units-assignment-and-transform",
+      "strength": "helpful",
+      "reason": "核对数对顺序能修正行列颠倒，也提醒读图者不能混用网格编号与经纬坐标。"
+    },
+    {
+      "prerequisite": "math.exhibit-distinct-middle-spreads-despite-equal-means-and-variances",
+      "unlocks": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+      "strength": "helpful",
+      "reason": "即使均值和方差相同，中部和尾端也可能分布不同，需按相同阈值逐日核查监测记录。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-split-loss",
+      "unlocks": "geography.pep-population-read-a-density-class-without-inventing-a-point-estimate",
+      "strength": "helpful",
+      "reason": "按人口密度图例先排除需要单列的零值，再用每档自己的均值衡量组内差异，能使分级目标和图例含义一致。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-refine",
+      "unlocks": "geography.development-boundary-and-protection-lines-screening-parcels",
+      "strength": "helpful",
+      "reason": "将规划底图中的限入和排除条件依次化为集合的交与差，有助于看清每条控制线怎样改变候选位置和端点。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-break",
+      "unlocks": "geography.consumer-service-threshold-range-and-catchments",
+      "strength": "helpful",
+      "reason": "先由成本线和收入线确定最低客流，再用实际道路可达的需求判断服务网点位置。"
     }
   ],
   "questions": [
