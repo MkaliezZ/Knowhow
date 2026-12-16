@@ -4615,6 +4615,21 @@ fn check_english_page_practice(
                 ),
             ],
         ),
+        asset if asset == FLTRP_SENIOR_SELECTIVE2.asset => (
+            "fltrp-selective-two-source",
+            &[
+                ("Unit 1 Growing up", &[3, 4, 9, 11, 12, 15]),
+                ("Unit 2 Improving yourself", &[19, 20, 25, 27, 28, 31]),
+                ("Unit 3 Times change!", &[35, 36, 41, 43, 44, 47]),
+                ("Unit 4 Breaking boundaries", &[51, 52, 57, 59, 60, 63]),
+                ("Unit 5 A delicate world", &[67, 68, 71, 75, 76, 79]),
+                ("Unit 6 Survival", &[83, 84, 89, 91, 92, 95]),
+                (
+                    "Learning aid",
+                    &[106, 109, 110, 114, 116, 118, 121, 123, 125],
+                ),
+            ],
+        ),
         _ => return Ok(0),
     };
     let mut pending = BTreeMap::new();

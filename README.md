@@ -4,7 +4,9 @@
 
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 38,995 个知识点和发展目标，以及 172,699 道诊断题。63,463 条关系包含 44,818 条学科内关系和 18,645 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 22,922 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 17,468 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+当前收录 23 个领域的 39,249 个知识点和发展目标，以及 173,377 道诊断题。64,010 条关系包含 45,072 条学科内关系和 18,938 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 23,176 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 17,752 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+
+英语、数学、地理、生物增加 339 个选练入口。英语对照演讲日期和回溯词，分清发言时间与讲述的历史年代。数学按四位一组辨认大数的数位，再读列车时刻表计算往返用时。地理把地球适宜生命存在的外部条件和自身条件分开记录。生物学根据显微图的观察范围判断一次计数能说明什么。新增 254 个知识点、678 道诊断题和 547 条图谱关系，其中 293 条跨学科。 [外研版高中英语选择性必修第二册](content/textbooks/english-senior-fltrp-selective-two-page-practice.md) · [北师大版数学四年级上册（2022 年课标）](content/textbooks/math-bnu-four-upper-page-guide.md) · [人教版高中地理必修第一册](content/textbooks/geography-pep-required-one-page-guide.md) · [北师大版生物学七年级上册（2022 年课标）](content/textbooks/biology-junior-north-seven-upper-continuous-reading.md)
 
 英语、数学、历史、生物增加 323 个选练入口。英语用带日期的观察日记区分首次看见花开和实际开花的时间。数学在方格纸上交换压缩与旋转的顺序，比较同一个点的落点。历史用月份辨别同年事件的先后，两版教材的相同页面共用练习。生物学用记录中的对象分清亲子遗传与类群演化。新增 161 个知识点、352 道诊断题和 375 条图谱关系，其中 214 条跨学科。 [外研版高中英语选择性必修第一册](content/textbooks/english-senior-fltrp-selective-one-page-practice.md) · [人教 A 版选修 4-2《矩阵与变换》（2003 年课标）](content/textbooks/math-pep-a42-span-page-guide.md) · [五四学制中国历史第四册与统编八下](content/textbooks/history-junior-pep-54-china-fourth-page-guide.md) · [冀少版生物学八年级下册](content/textbooks/biology-junior-jishao-eight-lower-continuous-reading.md)
 
