@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## Junior chemistry review in the source tree
+
+The source tree links 608 more topics and 1,216 exercises paired by textbook page to 65 curriculum outcomes. Chemistry has 711 topics awaiting review, including 25 junior and 686 senior topics. The R533 graph archive below predates these new curriculum links.
+
+All 1,785 chemistry topics have within-subject links and 1,416 connect directly to other subjects. The [chemistry practice routes](content/textbooks/chemistry-cross-routes.csv) cover the remaining 369 in two steps (321) or three (48). Look up the starting ID and step, then find the exercise IDs in the R533 practice archive. Reverse traversal preserves prerequisite direction.
+
 ## R533 · Biology outcomes and guided reading
 
 Biology now links 1,281 additional topics to curriculum outcomes through 2,562 exercises paired by page. These include 560 Grade 7 topics, 367 Grade 8 topics and 354 senior topics. Another 63 await review, including 28 in Grade 7, 15 in Grade 8, 16 in Grade 10 and 4 in Grade 11.
