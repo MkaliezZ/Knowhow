@@ -1240,7 +1240,21 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     senior_history(table)
     table('practice-review.csv', gaps)
     reading_sources = source_tables(table)
-    table('review-pairs.csv', review_pairs())
+    pairs = review_pairs()
+    table('review-pairs.csv', pairs)
+    sections = json.loads((root / 'practice/math-web-sections.json').read_bytes())
+    index = {item['url']: item for item in sections}
+    if len(index) != len(sections):
+        raise ValueError('Duplicate math section URL')
+    web_rows = [['知识点编号', '知识点', '来源', '原节', '链接', '链接复核日期', '选练说明', '基础题号', '迁移题号']]
+    for row in pairs[1:]:
+        if row[0] == '数学' and row[8] in index:
+            source = index[row[8]]
+            web_rows.append([row[1], row[2], row[3], source['section'], row[8],
+                             source['checked'], row[7], row[9], row[10]])
+    if set(index) != {row[4] for row in web_rows[1:]}:
+        raise ValueError('Math section no longer linked to a review pair')
+    table('review/math-web-sections.csv', web_rows)
     textbook_pages(table)
     chinese_lessons(table)
     selected = relation_practice(table)

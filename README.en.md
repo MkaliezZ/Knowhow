@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R576 · Math web section index
+
+Pair the R576 graph with R572 practice. Open `review/math-web-sections.csv` for section titles, links and question IDs. The 15 math enrichment topics span 16 links, 17 pair records and 32 distinct exercises. The former STAT 462 link returned 404. See [Penn State STAT 501 section 12.2](https://online.stat.psu.edu/stat501/Lesson12#uncorrelated-predictors) for the example on uncorrelated predictors.
+
+On December 16, 2026, we checked responses, titles or keywords and existing anchors. Web sections remain separate from printed textbook pages in the review lists.
+
 ## R575 · Source review and alternate practice
 
 Pair the R575 graph with R572 practice. Open `review/textbooks.csv` for 20 PEP Grade 6 English second-semester entries and one Zhejiang Science Press biology entry. Another 69 records in `review/web.csv` were screened by URL and still require publisher and section checks. All 90 pending records across 87 topics remain visible.
