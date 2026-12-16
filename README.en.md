@@ -4,7 +4,7 @@
 
 ## Geography review in the source tree
 
-The source tree links 453 additional Grade 7 topics and 381 senior geography topics through 1,668 exercises paired by page. Review is pending for 570 geography topics, including 5 in Grade 7, 553 in Grade 8 and 12 in senior high school. The R531 archives below predate these changes.
+The source tree links 453 additional Grade 7 topics, 550 Grade 8 topics and 381 senior geography topics through 2,768 exercises paired by page. Review is pending for 20 geography topics, including 5 in Grade 7, 3 in Grade 8 and 12 in senior high school. The R531 archives below predate these changes.
 
 All 2,073 geography topics have within-subject connections. Of these, 1,715 link directly to other subjects. The [geography practice routes](content/textbooks/geography-cross-routes.csv) cover the rest in two steps (320) or three (38). Look up the starting ID. Reverse traversal preserves prerequisite direction.
 
