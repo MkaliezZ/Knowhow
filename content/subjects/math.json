@@ -166815,8 +166815,8 @@
       "source": "moe-senior-math-2025",
       "unit": "第10章 空间直线与平面 · 10.4–10.5 两平面的位置关系、异面直线间的距离与复习",
       "section": "课后阅读 · 苏步青",
-      "goal": "阅读苏步青的求学和任教经历时，先确认事件对应的年份。",
-      "explanation": "阅读苏步青的求学和任教经历时，先确认事件对应的年份。相减求年份差，逐年计入两个端点则要多计一个年份。",
+      "goal": "阅读苏步青的求学和任教经历时，先确认事件对应的年份。用整数集合表示逐年记录的范围，核对端点与元素个数。",
+      "explanation": "阅读苏步青的求学和任教经历时，先确认事件对应的年份。相减求年份差，逐年计入两个端点则要多计一个年份。把年份看作整数标签。从 a 年到 b 年逐年列出，若两端都计入，则集合有 b−a+1 个元素。",
       "aliases": [],
       "editions": [
         {
@@ -216495,8 +216495,8 @@
       "source": "moe-senior-math-2025",
       "unit": "按页探究与复习 · 三角函数、向量、建模、复数与立体几何",
       "section": "数系的扩充·有理数",
-      "goal": "能从等分度量的需要解释整数向有理数的扩充，并用算式或图形说明理由。",
-      "explanation": "同一长度改用不同单位，数值可能从整数变成分数。把整数按非零整数等分，需要允许非整数的有理数作答。",
+      "goal": "能从等分度量的需要解释整数向有理数的扩充，并用算式或图形说明理由。对比等分方程和平方方程，说明扩大数的范围如何让方程有解。",
+      "explanation": "同一长度改用不同单位，数值可能从整数变成分数。把整数按非零整数等分，需要允许非整数的有理数作答。例如 4x＝7 在整数中无解，在有理数中有解。类似地，x²＝−1 在实数中无解，引入满足 i²＝−1 的虚数单位后，方程有两个复数解。",
       "aliases": [],
       "editions": [
         {
@@ -216525,8 +216525,8 @@
       "source": "moe-senior-math-2025",
       "unit": "按页探究与复习 · 三角函数、向量、建模、复数与立体几何",
       "section": "数系的扩充·无理数",
-      "goal": "能用平方比较说明有理数可以逼近而不等于无理数，并用算式或图形说明理由。",
-      "explanation": "正方形的边长与对角线长之比涉及√2。用有理数从两侧夹住√2可以提高近似精度，不能据此把有限小数当成精确值。",
+      "goal": "能用平方比较说明有理数可以逼近而不等于无理数，并用算式或图形说明理由。在含根区间内用中点平方更新边界，并给出中点近似值的误差上界。",
+      "explanation": "正方形的边长与对角线长之比涉及√2。用有理数从两侧夹住√2可以提高近似精度，不能据此把有限小数当成精确值。对正数比较平方可判断中点位于 √2 的哪一侧。每次保留含根的一半，用新区间的中点近似时，误差不超过新区间长度的一半。",
       "aliases": [],
       "editions": [
         {
@@ -332260,6 +332260,24 @@
       "unlocks": "physics.verify-transformer-turn-ratio-by-pairing-measured-ac-terminal-voltages",
       "strength": "helpful",
       "reason": "理想变压器匝数比不变时，两侧电压有效值的比应保持不变。先统一比值的分子和分母对应哪一侧，再比较不同记录。"
+    },
+    {
+      "prerequisite": "math.convert-between-roster-and-set-builder-with-an-explicit-domain",
+      "unlocks": "math.space-read-time-intervals-on-a-geometer-biography",
+      "strength": "helpful",
+      "reason": "先掌握集合的列举法和描述法，再用整数条件表示年表中计入起止年份的记录范围。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-cx-measure",
+      "unlocks": "math.complex-extend-the-real-number-system-with-i-squared-minus-one",
+      "strength": "helpful",
+      "reason": "从等分引出数域限制，再用实数平方的非负性说明引入虚数单位的理由。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-cx-gap",
+      "unlocks": "math.bound-a-bisection-midpoint-error-and-calculate-enough-halving-steps",
+      "strength": "helpful",
+      "reason": "由平方比较得到含根区间，再通过区间长度给出近似误差保证。"
     }
   ],
   "questions": [
@@ -813235,6 +813253,102 @@
       "hint": "先把高度减去 2，做横轴反射后再加回 2。检查加回的次数。",
       "feedback": "F(y,z)=(y,4−z)。和点 (3,8) 的像是 (3,−4)，两个像 (1,1)、(2,−1) 之和是 (3,0)。过原点的 R 可加，F 每次多出一次固定偏移 (0,4)，不能照搬可加性。",
       "textbook_only": true
+    },
+    {
+      "id": "math.space-read-time-intervals-on-a-geometer-biography.senior-extension-basic",
+      "topic": "math.space-read-time-intervals-on-a-geometer-biography",
+      "transfer": false,
+      "hint": "先列出三个年份，再检查数域和端点。",
+      "type": "choice",
+      "prompt": "年表索引为苏步青回国当年和随后两年各设一栏，回国年份为1931。哪个集合恰好表示这三栏？",
+      "options": [
+        "{x∈ℝ | 1931≤x≤1933}",
+        "{x∈ℤ | 1931≤x<1934}",
+        "{x∈ℤ | 1931<x≤1933}",
+        "{x∈ℤ | 1931≤x≤1934}"
+      ],
+      "correct": 1,
+      "feedback": "三栏为1931、1932、1933。限定整数且不取1934，恰好得到这些年份。实数区间还包含非整数。"
+    },
+    {
+      "id": "math.space-read-time-intervals-on-a-geometer-biography.senior-extension-transfer",
+      "topic": "math.space-read-time-intervals-on-a-geometer-biography",
+      "transfer": true,
+      "hint": "两个端点已单列。先找剩下的最早和最晚年份。",
+      "type": "choice",
+      "prompt": "编辑给1919至1931年的每个年份设置索引，另将1919和1931两年的大事单列。其余年份的索引集合及元素个数是哪一组？",
+      "options": [
+        "{x∈ℤ | 1919≤x≤1931}，13个",
+        "{x∈ℤ | 1919<x≤1931}，12个",
+        "{x∈ℝ | 1919<x<1931}，11个",
+        "{x∈ℤ | 1919<x<1931}，11个"
+      ],
+      "correct": 3,
+      "feedback": "剩下的是1920至1930的全部整数，共1930−1920+1＝11个。两个端点都不属于这个集合。"
+    },
+    {
+      "id": "math.bnu-r2-cx-measure.senior-extension-basic",
+      "topic": "math.bnu-r2-cx-measure",
+      "transfer": false,
+      "hint": "分数和无理数都是实数，考虑它们平方的符号。",
+      "type": "choice",
+      "prompt": "把7米等分为4段时，允许分数就能解出 4x＝7。若希望 x²＝−1 也有解，以下哪条解释成立？",
+      "options": [
+        "把负整数加入自然数后，−1的平方是−1",
+        "允许分数后，负分数的平方为负",
+        "实数的平方非负，需要引入满足 i²＝−1 的新数",
+        "允许无理数后，负无理数的平方为负"
+      ],
+      "correct": 2,
+      "feedback": "等分问题在有理数范围内可解。但任何实数的平方都非负，扩大到复数后 i 和 −i 都满足条件。"
+    },
+    {
+      "id": "math.bnu-r2-cx-measure.senior-extension-transfer",
+      "topic": "math.bnu-r2-cx-measure",
+      "transfer": true,
+      "hint": "先求 x，再把第二式改写为 y²＝−25/9。",
+      "type": "choice",
+      "prompt": "从整数、有理数、实数、复数依次扩充。方程 3x＝5 与 9y²＝−25 各自最早在哪一步有解？",
+      "options": [
+        "有理数、复数",
+        "整数、有理数",
+        "有理数、实数",
+        "实数、复数"
+      ],
+      "correct": 0,
+      "feedback": "x＝5/3 是非整数的有理数。第二个方程没有实数解，复数范围内 y＝±5i/3，平方后可验算。"
+    },
+    {
+      "id": "math.bnu-r2-cx-gap.senior-extension-basic",
+      "topic": "math.bnu-r2-cx-gap",
+      "transfer": false,
+      "hint": "正数的平方随原数增大。",
+      "type": "choice",
+      "prompt": "已知 1.41<√2<1.42，取中点1.415，算得1.415²＝2.002225。二分一次后应保留哪个区间？",
+      "options": [
+        "[1.415,1.42]",
+        "[1.41,1.42]",
+        "[1.415,1.415]",
+        "[1.41,1.415]"
+      ],
+      "correct": 3,
+      "feedback": "中点的平方大于2，所以中点在根的右侧。替换右端点，保留原左端点。"
+    },
+    {
+      "id": "math.bnu-r2-cx-gap.senior-extension-transfer",
+      "topic": "math.bnu-r2-cx-gap",
+      "transfer": true,
+      "hint": "最远要从中点走到任一端点。",
+      "type": "choice",
+      "prompt": "用二分法把 √2 夹在 [1.414,1.415] 中。只依据这两个端点，用中点估计时能保证的最小误差上界是多少？",
+      "options": [
+        "0.001",
+        "0.0005",
+        "0.00025",
+        "0.000001"
+      ],
+      "correct": 1,
+      "feedback": "中点是1.4145，离两个端点都是0.0005。继续二分才能仅凭区间长度给出更小的保证。"
     }
   ]
 }
