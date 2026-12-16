@@ -112721,6 +112721,30 @@
       "unlocks": "geography.solid-waste-prevention-sorting-and-final-recycling-ledger",
       "strength": "helpful",
       "reason": "分类意愿不能当作实际投放量。同样，分类收集台账只能说明收了多少，实际利用量还要查下一环节的记录。"
+    },
+    {
+      "prerequisite": "math.line-chart-between-observations-unknown",
+      "unlocks": "geography.drought-meteorological-agricultural-hydrological-lags",
+      "strength": "helpful",
+      "reason": "把降雨、土壤含水量和库容的实测点按日期对齐。若两次观测之间才越过阈值，只能给出时间区间，不能把连线上的交点当作干旱实际开始的时刻。"
+    },
+    {
+      "prerequisite": "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link",
+      "unlocks": "geography.gnss-constellations-receiver-and-positioning-timing-services",
+      "strength": "helpful",
+      "reason": "从发射端、传播路径和接收端解释卫星定位。接收机在开阔处收到导航信号，不等于它已经通过移动网络下载了地图。"
+    },
+    {
+      "prerequisite": "biology.biodiversity-levels-species-genes-ecosystems",
+      "unlocks": "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost",
+      "strength": "helpful",
+      "reason": "评价海底矿产开发的生态代价时，把底栖物种数和栖息地类型分别记录。物种数暂时不变，不能排除海底生境已经改变。"
+    },
+    {
+      "prerequisite": "math.infer-object-height-by-adding-eye-level-to-the-rise-from-horizontal-distance-and-elevation",
+      "unlocks": "geography.polaris-direction-and-latitude-with-horizon-correction",
+      "strength": "helpful",
+      "reason": "测高和观测北极星都要先确定眼点处的水平线。若山脊高出水平线五度，星与山脊的角距需加上这五度，才能用星的地平高度粗估北纬。"
     }
   ],
   "questions": [

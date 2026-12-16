@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R435 · Practice review and paths across nine subjects
+## R436 · Practice review and paths across nine subjects
+
+Four new geography links cover drought timing, stellar altitude, satellite reception and seabed habitats. All 26 geography topics in the source review now link directly to another core subject. The new `review-pairs.csv` lists 111 exercise groups for 99 pending source checks. Match topic, edition and volume with `practice-review.csv`, then look up both question types in the R435 practice bank. The recorded exercise locations do not establish page matches.
 
 The history/senior-practice.csv index lists 1,669 distinct exercises for 101 numbered lessons and five activity lessons across five senior history books. Two further questions based on a UN document appear in history/senior-supplements.csv. The governance volume adds 82 questions, with paired exercises on all 112 pages.
 
@@ -30,13 +32,13 @@ Twenty exercises in Grade 6 PEP English (first semester, Unit 6) now support sev
 
 For Grade 1 mathematics, 26 existing exercises now connect 13 topics to four outcomes in the 2025 revision. The pairs address counting, addition and subtraction, classification and spatial descriptions. Each pair covers only the skill it tests.
 
-Thirteen new links connect chemistry, geography and history to other subjects. Traversing the nine-subject graph in either direction, 21,044 topics reach another subject in one step, 4,099 in two, 641 in three and 38 in four. Examples in relations.csv include conductivity curves and monotonicity, eclipses and light propagation, and archaeological context and stratigraphy.
+Thirteen new links connect chemistry, geography and history to other subjects. Traversing the nine-subject graph in either direction, 21,049 topics reach another subject in one step, 4,094 in two, 641 in three and 38 in four. Examples in relations.csv include conductivity curves and monotonicity, eclipses and light propagation, and archaeological context and stratigraphy.
 
 All 34 registered topics in the new PEP Grade 6 English second semester volume have both an English link and a direct link to another core subject. Six new links cover communication, inquiry, cards, personal information, camp retelling and listening for programme details. The 20 page gaps remain open.
 
 The nine-subject archive includes `practice-review.csv` with 99 source gaps across 95 topics. Of these, 89 lack a navigable page and 10 have a page without a paired exercise. The sources include 21 textbook entries, 4 standards entries and 74 supplementary entries. Each row lists a location and question IDs for the same topic in another source. Check grade suitability before use. Additional foreign languages are deferred.
 
-The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,750 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
+The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,754 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
 R412 adds outcomes.csv with 4,362 registered learning outcomes and their question counts. In standards-review.csv, 7,521 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
