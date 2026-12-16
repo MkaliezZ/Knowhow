@@ -361433,6 +361433,42 @@
       "unlocks": "geography.cold-surge-temperature-drop-frost-and-sector-exposure",
       "strength": "helpful",
       "reason": "把前后两处风雪描写放回叙事情境，再试写天气记录。文字能烘托气氛，判断降温幅度还需要两个时刻的气温。"
+    },
+    {
+      "prerequisite": "history.build-historical-chronologies-with-parallel-strands",
+      "unlocks": "chinese.causal-claim-alternative-explanation",
+      "strength": "helpful",
+      "reason": "把换灯日期和借阅统计口径改变的日期分栏排列，再判断先后关系能否支持校报的因果解释。"
+    },
+    {
+      "prerequisite": "biology.mineral-nutrient-growth-control",
+      "unlocks": "chinese.causal-claim-alternative-explanation",
+      "strength": "helpful",
+      "reason": "先辨认同一比较中影响生长的多个条件，再检查科学小论文的证据能否单独说明遮阳的作用。"
+    },
+    {
+      "prerequisite": "math.pep4a-counterexample",
+      "unlocks": "chinese.test-two-unqualified-claims-in-the-same-case",
+      "strength": "helpful",
+      "reason": "先用反例检验全称判断，再核对访客是否在“每位参与者”的范围内。"
+    },
+    {
+      "prerequisite": "chinese.observation-note-change-fixed-point",
+      "unlocks": "chinese.unreliable-narrator-check",
+      "strength": "helpful",
+      "reason": "先分清叙述者亲眼看见了什么，再检查他对邻居动机的推断是否有证据。"
+    },
+    {
+      "prerequisite": "chinese.describe-script-evidence-using-stroke-and-structure",
+      "unlocks": "chinese.explain-open-ended-evidence",
+      "strength": "helpful",
+      "reason": "先学会把对书法的评价落到具体笔画，再把文学赏析中的人物评价落到动作和细节。"
+    },
+    {
+      "prerequisite": "chinese.test-two-unqualified-claims-in-the-same-case",
+      "unlocks": "chinese.counterexample-universal-claim",
+      "strength": "helpful",
+      "reason": "先核对地点和时间是否一致，再检查反例中的工具是不是由原主张所说的班级借出。"
     }
   ],
   "questions": [
@@ -362723,15 +362759,15 @@
     {
       "id": "chinese.concrete-detail-show-feeling.q4",
       "topic": "chinese.concrete-detail-show-feeling",
-      "prompt": "想写弟弟不舍得结束游戏，哪句让读者容易体会？",
+      "prompt": "棋局结束了。哪句通过动作和话语，让人看出弟弟还舍不得收棋？",
       "hint": "找表现拖延和想继续的动作或语言。",
-      "feedback": "摆棋变慢和请求再玩共同表现不舍。",
+      "feedback": "收得慢、捏着最后一颗和请求再来一盘互相照应，读者能从中体会他还想继续玩。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "这是一副木头棋子。",
-        "他从抽屉里拿了另一张纸。",
-        "收玩具时他把棋子一颗颗摆慢，问：“能再下一盘吗？”"
+        "弟弟数完棋子，把缺的一颗从桌底找了回来。",
+        "弟弟合上棋盒，问我明天上学要带几本书。",
+        "弟弟慢吞吞地把棋子一颗颗放回盒里，手里还捏着最后一颗：“再下一盘，好不好？”"
       ],
       "correct": 2
     },
@@ -362963,15 +362999,15 @@
     {
       "id": "chinese.cover-index-reading-strategy.q4",
       "topic": "chinese.cover-index-reading-strategy",
-      "prompt": "目录显示第五章从 63 页开始，第六章从 81 页开始。要快速浏览第五章，应该怎么找？",
+      "prompt": "目录写着“第五章 63 页，第六章 81 页”。各章都从所标页的页首开始。要浏览第五章，应先翻到哪一页，看到哪一页为止？",
       "hint": "下一章的起始页提供了边界。",
-      "feedback": "第五章至少从 63 页起，81 页已进入第六章。",
+      "feedback": "第 63 页已经属于第五章，第 81 页起是第六章，所以浏览到第 80 页即可。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只翻前言",
-        "先翻到 63 页，并把 81 页前作为第五章的浏览范围",
-        "从 81 页起当作第五章"
+        "从第 63 页看到第 81 页",
+        "从第 63 页看到第 80 页",
+        "从第 64 页看到第 80 页"
       ],
       "correct": 1
     },
@@ -363683,15 +363719,15 @@
     {
       "id": "chinese.poetry-imagery-supported-emotion.q4",
       "topic": "chinese.poetry-imagery-supported-emotion",
-      "prompt": "两首原创短诗分别写“月色照归舟，笑语洒船头”和“孤月临空渡，行人去不回”。该怎样解读月亮？",
+      "prompt": "对读两首小诗：“月色照归舟，笑语洒船头。”“孤月临空渡，行人去不回。”怎样结合周围的词句理解两处月色？",
       "hint": "比较每首诗中月旁边搭配的动作与场景。",
-      "feedback": "“笑语”与“孤”“空”形成不同的情感语境。",
+      "feedback": "同一意象可以有不同意味。“笑语”和“孤”“空”“去不回”分别提供了判断气氛的依据。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "两首因同写月而必同样悲伤",
-        "两首都写月，但前者与团聚笑语相合，后者与空渡离别相合",
-        "前者写月亮，后者其实写太阳"
+        "两首都写月亮，所以都只能表现离别的悲伤。",
+        "前一处与归舟、笑语相映，显得欢快，后一处与空渡、离人相伴，显得冷清。",
+        "第一首写归舟，第二首写行人，所以两首都表现归来的喜悦。"
       ],
       "correct": 1
     },
@@ -363728,30 +363764,30 @@
     {
       "id": "chinese.explain-open-ended-evidence.q3",
       "topic": "chinese.explain-open-ended-evidence",
-      "prompt": "同学回答“作者重视修书者。因为作者写了修书者。”怎样补强论证？",
+      "prompt": "短文两次写到修书人手指上的裂口，又写他把每页纸轻轻托起、放平。同学只写“作者重视修书人，因为作者写了他”。如何补强这条赏析？",
       "hint": "想一想哪处写法能体现作者着意表现。",
-      "feedback": "具体的反复描写与细节解释能支撑结论。",
+      "feedback": "赏析要把细节和判断连起来。裂口写出劳动留下的痕迹，轻放纸页显示手上有伤仍细心对待书页。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "把结论多重复一遍",
-        "加入作者反复写手指的裂口和轻放书页，解释这些细节怎样凸显投入与耐心",
-        "换成介绍另一篇文章的题目"
+        "指出作者两次写到手指，因此短文的主题只能是怎样保护双手。",
+        "联系反复出现的裂口和轻放纸页的动作，说明作者怎样写出修书人的辛劳与耐心。",
+        "再写一遍“作者十分重视修书人”，用更强的语气表明态度。"
       ],
       "correct": 1
     },
     {
       "id": "chinese.explain-open-ended-evidence.q4",
       "topic": "chinese.explain-open-ended-evidence",
-      "prompt": "题目问“新栈道暖色灯光的作用”。作答只引用“一盏灯将半段木板照暖”。缺少哪一步？",
+      "prompt": "“夜雾漫上栈道。一盏灯将半段木板照暖，再远处，脚下的路又藏进雾里。”题目问灯光描写的作用，答案只抄了中间一句。还应补什么？",
       "hint": "引述之外要回答“有什么作用”。",
-      "feedback": "需解释具体描写与氛围之间的关系。",
+      "feedback": "“照暖”给人亲近感，“半段”限定了亮处的范围。再看后文的雾，就能解释读者为何仍会对前路感到不确定。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "说明暖光和受照范围如何影响读者对场景的感受",
-        "再写一次引号",
-        "把引文换成与栈道无关的诗"
+        "联系近处的暖光与远处的雾，说明短暂的安心与前路不明的感受怎样交织。",
+        "把“半段”换算成准确的道路长度，说明灯具的照明性能。",
+        "只写“使用了景物描写”，不说明它与前后文的关系。"
       ],
       "correct": 0
     },
@@ -363968,30 +364004,30 @@
     {
       "id": "chinese.causal-claim-alternative-explanation.q3",
       "topic": "chinese.causal-claim-alternative-explanation",
-      "prompt": "馆内换灯后，借阅数突然增加。同期也首次把网上续借计入借阅总数。该怎么理解？",
+      "prompt": "校报称“图书馆换灯让借阅数增加了”。对读两期报表发现，本期首次把网上续借也计入总数。哪条审稿意见最切中问题？",
       "hint": "检验前后统计的是同一个量吗？",
-      "feedback": "增加可能来自把原先遗漏的续借计入。",
+      "feedback": "新增统计项目本身就可能抬高总数。统一口径后，仍需考虑其他可能影响借阅的因素。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "统计口径一定不能影响总数",
-        "新增的所有借阅都是到馆新借",
-        "计数口径改变也可能造成表面增加"
+        "换灯和总数上升发生在同一期，足以说明换灯是原因",
+        "只要新增了续借项目，就能断定到馆新借数量有所下降",
+        "先按相同统计口径比较两期，再考察换灯与借阅变化的关系"
       ],
       "correct": 2
     },
     {
       "id": "chinese.causal-claim-alternative-explanation.q4",
       "topic": "chinese.causal-claim-alternative-explanation",
-      "prompt": "小实验中，甲组加遮阳网，乙组没加；甲组同时增加浇水，随后长势更快。怎样设计下一次比较才更能判断遮阳影响？",
+      "prompt": "科学小论文写道：“甲组加遮阳网后比乙组长得快，说明遮阳促进生长。”记录却显示甲组还增加了浇水量。怎样补充验证方案才能回应这个疑点？",
       "hint": "减少能替代解释结果的其他差异。",
-      "feedback": "控制浇水后，结果差异更可能对应遮阳这一变化。",
+      "feedback": "论点指向遮阳，证据却同时涉及浇水。只增加样本数量不能把这两种影响分开。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "每次同时更换植物品种和浇水量",
-        "保持浇水等条件一致，仅改变是否使用遮阳网",
-        "只重复给甲组种更多盆"
+        "保留原来两项差别，只把两组幼苗数同时增加一倍",
+        "两组幼苗的初始状态、浇水量等相同，只改变是否使用遮阳网",
+        "让两组都加遮阳网，仍按原计划给甲组多浇水"
       ],
       "correct": 1
     },
@@ -364088,7 +364124,7 @@
     {
       "id": "chinese.recurring-detail-symbol-development.q3",
       "topic": "chinese.recurring-detail-symbol-development",
-      "prompt": "小说前两次写一扇锁住的门，末尾主动推门迎客。哪种理解更贴合？",
+      "prompt": "小说里，老人两次听见敲门声都把门锁紧。结尾，听到孩子们又来探望，他主动推门迎客。把三处门的描写连起来，哪种理解更有依据？",
       "hint": "看门原先阻断什么，最后对谁开放。",
       "feedback": "可把对比关联到接纳他人的改变。",
       "transfer": false,
@@ -364148,15 +364184,15 @@
     {
       "id": "chinese.unreliable-narrator-check.q3",
       "topic": "chinese.unreliable-narrator-check",
-      "prompt": "人物说邻居因懒惰才没修漏屋，后文读者得知邻居因手伤不能干活。这让读者重新看待什么？",
+      "prompt": "小说用第一人称写道：“我认定邻居懒，屋顶漏了也不肯修。”后文交代邻居手受了伤，那几天不能干活。读者应怎样重新理解开头的判断？",
       "hint": "比较原判断和后来获得的事实。",
-      "feedback": "手伤提供另一解释，原讲述对邻居的评价未必可靠。",
+      "feedback": "漏屋未修是叙述者见到的情况，“懒”是对原因的推断。手伤使这一解释受到质疑，但不足以证明叙述者故意说谎。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "小说此处不再使用句子",
-        "邻居的手伤一定是假线索",
-        "叙述者把自己的推测当成了邻居真实动机"
+        "“我”从一开始就知道邻居手受伤，故意隐瞒了原因。",
+        "后文证明屋顶从来没有漏过，开头的所有见闻都不可信。",
+        "“我”把对邻居的猜测当成了事实，后文提供了被忽略的原因。"
       ],
       "correct": 2
     },
@@ -364208,30 +364244,30 @@
     {
       "id": "chinese.book-outline-arguments-relations.q3",
       "topic": "chinese.book-outline-arguments-relations",
-      "prompt": "某提要逐字抄出“第三章 样本”。为了让提要更有信息，应补什么？",
+      "prompt": "学术著作第三章介绍抽取了哪些学校和年级，第四章用调查数据讨论学生的阅读习惯。读书提要只抄了“第三章 样本”。怎样补写能说明两章的联系？",
       "hint": "说明该章如何支持或限制后续结论。",
-      "feedback": "抽取方法决定后续结论的适用边界。",
+      "feedback": "提要应说明章节承担的任务。样本来自哪些学校和年级，会限制后文结论适用的范围。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "该章说明如何选取样本，并为第四章数据能代表谁设下范围",
-        "标题一共有几个字",
-        "书封背面的印刷者电话"
+        "第三章交代样本的选取范围，帮助判断第四章的结论可以用来说明哪些学生的情况。",
+        "第三章排在第四章前面，两章都用了数字作为章节序号。",
+        "第四章给出调查结果，所以第三章的样本一定能代表所有学生。"
       ],
       "correct": 0
     },
     {
       "id": "chinese.book-outline-arguments-relations.q4",
       "topic": "chinese.book-outline-arguments-relations",
-      "prompt": "读书小组准备把反例章完全删出结构图，因为它“没有赞成作者”。什么修改更好？",
+      "prompt": "作者先提出一条通则，接着用一章讨论不符合通则的案例，末章据此补充了适用条件。怎样在全书结构图中标出中间这一章？",
       "hint": "反例如何参与全书的推理？",
-      "feedback": "检验局限和促成修正同样是论著结构的一部分。",
+      "feedback": "把开头的通则和末章的条件对读，才能看出反例在两章之间起到的作用。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "删掉一切不赞成的材料",
-        "标出反例章检验前面主张，并说明作者据此调整边界",
-        "把反例归为目录格式错误"
+        "完全否定全书，因而不必与末章相连",
+        "检验前面的通则，引出末章对适用范围的修订",
+        "继续列举通则成立的例子，使原结论适用于更多情况"
       ],
       "correct": 1
     },
@@ -364403,15 +364439,15 @@
     {
       "id": "chinese.narrative-perspective.practice-02",
       "topic": "chinese.narrative-perspective",
-      "prompt": "若将“我没看见他把票藏进抽屉”改成第三人称，想保持原叙述者的知情范围，哪句合适？",
+      "prompt": "阿圆在日记里写：“我没看见他把票藏进抽屉。”把这句话改成第三人称，怎样保留原来交代的知情范围？",
       "hint": "原来的“我”叫阿圆，故事没有给出更多人的想法。",
-      "feedback": "改为第三人称后，仍只交代阿圆未能亲眼看见。",
+      "feedback": "“没看见”只说明阿圆没有目睹这个动作。它不能证明动作没发生，更不能说明阿圆在假装。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "阿圆早已知道那张票下面还有三张。",
+        "阿圆看见他把票藏好，却装作没有看见。",
         "阿圆没有看见他把票藏进抽屉。",
-        "屋里每一个人都知道票藏在哪里。"
+        "阿圆肯定他没有把票藏进抽屉。"
       ],
       "correct": 1
     },
@@ -365159,7 +365195,7 @@
     {
       "id": "chinese.picture-and-words-check.z-stage-02",
       "topic": "chinese.picture-and-words-check",
-      "prompt": "画着三个盒子，旁边的文字是“红盒子还没打开”。该去找什么？",
+      "prompt": "桌上有三个盒子，一个红色开着盖，一个红色合着盖，一个蓝色合着盖。按提示“红盒子还没打开”，该找哪一个？",
       "hint": "把文字说的颜色和状态同时带到画里找。",
       "feedback": "找红色的、盖子合着的那个盒子。",
       "transfer": false,
@@ -365857,15 +365893,15 @@
     {
       "id": "chinese.simple-note-reader-and-action.z-stage-04",
       "topic": "chinese.simple-note-reader-and-action",
-      "prompt": "“给新同学：彩笔在第二格，画完可以放回。”柜子有两排，每排都有第二格。怎样改能让新同学找准？",
+      "prompt": "彩笔放在柜子上排，从左数第二格。柜子有两排。小米写：“给新同学：彩笔在第二格。”怎样改才能让新同学找准？",
       "hint": "把还不够清楚的地点补具体。",
-      "feedback": "加上是哪一排后，再写第二格，读者可以找到准确位置。",
+      "feedback": "要说清哪一排，还要说从哪边数第几格。只写一条线索，别人还得猜。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "把“第二格”删掉。",
-        "把“彩笔”改成“东西”。",
-        "写清“上排从左数第二格”。"
+        "彩笔在左边第二格。",
+        "彩笔在上排的一格里。",
+        "彩笔在上排从左数第二格。"
       ],
       "correct": 2
     },
@@ -365887,7 +365923,7 @@
     {
       "id": "chinese.sort-character-cards-by-one-feature.z-stage-02",
       "topic": "chinese.sort-character-cards-by-one-feature",
-      "prompt": "“林、树、棋”一组，“晴、时、明”另一组。只看两个组的左边，共同的地方是什么？",
+      "prompt": "第一组是“林、树、棋”，第二组是“晴、时、明”。看每个字的左边，两组分别有什么特点？",
       "hint": "逐一观察每组字左边的部件。",
       "feedback": "前一组的左边都是木，后一组的左边都是日。",
       "transfer": false,
@@ -536743,9 +536779,9 @@
     {
       "id": "chinese.compare-familiar-and-distant-scenes-to-read-attachment.independent-basic",
       "topic": "chinese.compare-familiar-and-distant-scenes-to-read-attachment",
-      "prompt": "作者说城里有更华丽的桥，却记得父亲牵自己走旧木桥。对比首先突出什么？",
+      "prompt": "“城里的桥有雕花的栏杆。我却总想起家乡那座旧木桥。每逢雨天，父亲就牵着我，一步一步踩过湿漉漉的木板。”两座桥的对比突出什么？",
       "hint": "在回忆中找不同地点或对象的可比较之处，定位作者赋予某一处的情意。",
-      "feedback": "故地的情意来自共同经历。",
+      "feedback": "“却”把桥的外观与难忘的经历连在一起。父亲雨天牵手的动作解释了旧桥为什么留在记忆里。",
       "type": "choice",
       "options": [
         "作者从未走过城里的桥",
@@ -536757,14 +536793,14 @@
     {
       "id": "chinese.compare-familiar-and-distant-scenes-to-read-attachment.independent-transfer",
       "topic": "chinese.compare-familiar-and-distant-scenes-to-read-attachment",
-      "prompt": "回忆录写“别处的曲子更响，村中那一声梆子却总让我想起外婆”。怎样支持一种解释？",
+      "prompt": "“别处的曲子更响，村中那一声梆子却总让我想起外婆。”哪条批注最能帮助解释作者为何偏爱村里的声音？",
       "hint": "在回忆中找不同地点或对象的可比较之处，定位作者赋予某一处的情意。",
-      "feedback": "标出两个声音，再找外婆与梆子的具体经历。",
+      "feedback": "“却”把声音的响亮程度和作者心中的分量分开了。要理解这一转折，还需找声音唤起的具体记忆。",
       "type": "choice",
       "options": [
-        "比较乐器价格，给高价者高分",
-        "标出两个声音，再找外婆与梆子的具体经历",
-        "只用分贝判断哪个场景更重要"
+        "把“更响”当作喜欢的唯一标准，认为作者更爱别处的曲子。",
+        "圈出“更响”和“却”，再从上下文找外婆与梆子声相连的经历。",
+        "只介绍梆子的制作方法，省略外婆出现的段落。"
       ],
       "correct": 1,
       "transfer": true
@@ -536772,7 +536808,7 @@
     {
       "id": "chinese.use-context-and-priorities-to-read-vernacular-classics.independent-basic",
       "topic": "chinese.use-context-and-priorities-to-read-vernacular-classics",
-      "prompt": "读古白话时，一个称呼反复出现且与人物身份有关，应先怎么做？",
+      "prompt": "古白话故事里，几个人都用同一个陌生称呼招呼来客。这个称呼关系到来客的身份。怎样利用上下文和注释弄清它的意思？",
       "hint": "判断陌生用语是否妨碍把握情节，按需要用上下文、注释或可靠资料核对。",
       "feedback": "根据其所指的人和对话作初步判断，再查注本。",
       "type": "choice",
@@ -536786,9 +536822,9 @@
     {
       "id": "chinese.use-context-and-priorities-to-read-vernacular-classics.independent-transfer",
       "topic": "chinese.use-context-and-priorities-to-read-vernacular-classics",
-      "prompt": "文中旧时用品难懂，但知道它用于取信便可以理解谁被认出。第一遍怎么读？",
+      "prompt": "故事写守门人看见一件旧物就认出了送信人。你已从前文读懂这件东西是认人的凭信，只是不清楚它的形状。第一遍想先读懂情节，怎样读更合适？",
       "hint": "判断陌生用语是否妨碍把握情节，按需要用上下文、注释或可靠资料核对。",
-      "feedback": "记下它是凭信并继续，若后文用到细节再核对。",
+      "feedback": "凭信的作用已足以解释守门人的动作。先把故事读下去，等外形影响后文理解时再查注释。",
       "type": "choice",
       "options": [
         "抄写器物的想象图当作史实",
@@ -536830,28 +536866,28 @@
     {
       "id": "chinese.select-a-representative-incident-to-write-a-character.independent-basic",
       "topic": "chinese.select-a-representative-incident-to-write-a-character",
-      "prompt": "要表现一名班长有耐心，哪则小事更有代表性？",
+      "prompt": "习作想让读者从一件小事看出班长听人说话有耐心。哪份素材最合适？",
       "hint": "从几个候选经历中选出最能支持人物特点的事，写清动作与相处方式。",
-      "feedback": "她听完两种意见，分别确认细节再组织讨论。",
+      "feedback": "让两人说完、逐个追问都写出了她怎样听别人说话。提前排座位更能表现做事有准备。",
       "type": "choice",
       "options": [
-        "她背了绿色书包",
-        "她听完两种意见，分别确认细节再组织讨论",
-        "她住在离学校一公里处"
+        "开会前，她提前十分钟把大家的座位排好。",
+        "两个同学争着发言，她请他们轮流说完，又逐个问清没听懂的地方。",
+        "讨论刚开始，她马上报出自己的方案，请大家举手。"
       ],
       "correct": 1
     },
     {
       "id": "chinese.select-a-representative-incident-to-write-a-character.independent-transfer",
       "topic": "chinese.select-a-representative-incident-to-write-a-character",
-      "prompt": "写长辈对手艺精益求精，怎样选择开头后最值得详写的内容？",
+      "prompt": "“爷爷做的木凳明明已经能坐，他却又拿出了尺子。”下文要表现爷爷对手艺精益求精，最值得详写什么？",
       "hint": "从几个候选经历中选出最能支持人物特点的事，写清动作与相处方式。",
-      "feedback": "遇到试做偏差后，他怎样反复试样、比较并改到合用。",
+      "feedback": "开头留下疑问。写出发现偏差和反复调整的经过，既回答为什么再拿尺子，也表现他对细节的要求。",
       "type": "choice",
       "options": [
-        "列出周围住户的姓名",
-        "他午饭的用餐时间",
-        "遇到试做偏差后，他怎样反复试样、比较并改到合用"
+        "工具箱里从左到右摆着哪些工具，各是什么颜色。",
+        "家里有几张木凳，平时分别放在哪些房间。",
+        "他发现凳脚略有高低，又反复量、修、试，直到凳子不再轻晃。"
       ],
       "correct": 2,
       "transfer": true
@@ -536859,9 +536895,9 @@
     {
       "id": "chinese.show-a-trait-by-changing-witness-reactions.independent-basic",
       "topic": "chinese.show-a-trait-by-changing-witness-reactions",
-      "prompt": "观众原先担心节目没有准备好，后来听见演员准确接话而安静注视。这段侧面表现什么？",
+      "prompt": "“开演前，后排有人嘀咕：‘他们来得及排练吗？’台上你一句我一句，接得又快又准。后排的人都安静下来，身子向前倾。”观众的反应从侧面表现了什么？",
       "hint": "解释旁观者为什么改判，并把可观察的新线索与被描写者的特点连起来。",
-      "feedback": "观众由担心转为投入，衬出演员配合得熟练。",
+      "feedback": "开演前的疑问与后来安静、前倾的动作形成对照。观众被吸引，间接表现了演员接话的默契。",
       "type": "choice",
       "options": [
         "观众由担心转为投入，衬出演员配合得熟练",
@@ -536873,9 +536909,9 @@
     {
       "id": "chinese.show-a-trait-by-changing-witness-reactions.independent-transfer",
       "topic": "chinese.show-a-trait-by-changing-witness-reactions",
-      "prompt": "老师起先以为小组没有标日期，拿起记录才看见日期写在图片背面。写入段落时哪项最有力？",
+      "prompt": "老师起初以为小组漏记了日期，翻过照片才看到背面的日期，随即收回批评。要写清老师怎样改变看法，哪些细节应保留？",
       "hint": "解释旁观者为什么改判，并把可观察的新线索与被描写者的特点连起来。",
-      "feedback": "同时写最初怀疑、新查到的日期和此后改判。",
+      "feedback": "翻到背面看见日期是改判的根据。少了这一步，读者就不知道老师为何收回批评。",
       "type": "choice",
       "options": [
         "把怀疑写成已经证实的结论",
@@ -536888,7 +536924,7 @@
     {
       "id": "chinese.describe-script-evidence-using-stroke-and-structure.independent-basic",
       "topic": "chinese.describe-script-evidence-using-stroke-and-structure",
-      "prompt": "“这件作品很有力量”后面哪句最能增加可核依据？",
+      "prompt": "书法社要给一幅楷书写赏析。初稿只写“这个字很有力量”。补上哪一句，能让读者对照笔画核实你的看法？",
       "hint": "在有出处的书法图像上比较粗细、转折、部件相对位置及整行章法。",
       "feedback": "这个字右竖较厚，折处清晰，几个部件的字势相互支撑。",
       "type": "choice",
@@ -536917,28 +536953,28 @@
     {
       "id": "chinese.reconstruct-a-choice-from-narrative-constraints.independent-basic",
       "topic": "chinese.reconstruct-a-choice-from-narrative-constraints",
-      "prompt": "记录说西门关闭、北门开放，角色改变计划去北门。哪项直接支持改道？",
+      "prompt": "小舟原打算从西门进公园。到了路口，他看见告示：“西门维修，暂停通行。北门照常开放。”他转身往北走。哪项最能说明他为什么改道？",
       "hint": "找出人物作决定时已有的规则、资源和时间限制，再比较采取和未采取的办法。",
-      "feedback": "西门不能通过且北门仍有入口。",
+      "feedback": "先找原来的打算，再看告示改变了什么。西门关闭解释他为什么离开，北门开放解释他为什么往北走。",
       "type": "choice",
       "options": [
-        "次日谁先到校",
-        "西门不能通过且北门仍有入口",
-        "地图上操场的颜色"
+        "公园所有入口都已关闭，他只好回家。",
+        "原定的西门不能通行，北门仍可进入。",
+        "北门离他家更近，所以他出发前就选好了北门。"
       ],
       "correct": 1
     },
     {
       "id": "chinese.reconstruct-a-choice-from-narrative-constraints.independent-transfer",
       "topic": "chinese.reconstruct-a-choice-from-narrative-constraints",
-      "prompt": "故事人物用轮换安排让三项任务皆有人负责，如果新规则要求一人同时固定带两个互斥岗位，怎么判断？",
+      "prompt": "故事里三个人轮流看书摊、送书和登记，原来三项工作分时进行。新规则要求书摊和登记处同时有人值守，两个地点又不在一起。照搬原来的轮换办法前，先查什么？",
       "hint": "找出人物作决定时已有的规则、资源和时间限制，再比较采取和未采取的办法。",
-      "feedback": "重新列出每个岗位的人选和时间，检验原安排是否可执行。",
+      "feedback": "原办法能轮流完成任务，新规则却要求两处同时有人。能否沿用要看同一时段的人手安排。",
       "type": "choice",
       "options": [
-        "任何轮换都能解开任何限制",
-        "重新列出每个岗位的人选和时间，检验原安排是否可执行",
-        "照抄原方案的结果，不核对规则"
+        "只要三个人会做三件事，就能原样照搬时间表。",
+        "把每个人的时间和地点列出来，检查同时值守的岗位是否都有人。",
+        "只要一天结束时三项工作都做过，就算满足了新规则。"
       ],
       "correct": 1,
       "transfer": true
@@ -536946,28 +536982,28 @@
     {
       "id": "chinese.test-two-unqualified-claims-in-the-same-case.independent-basic",
       "topic": "chinese.test-two-unqualified-claims-in-the-same-case",
-      "prompt": "甲说“今天开了全部馆门”，乙说“今天北门始终关闭”。先核对什么？",
+      "prompt": "甲说：“今天开馆时，所有馆门都开了。”乙说：“今天开馆时，北门一直关着。”怎样确认这两句话是否互相矛盾？",
       "hint": "确认对象、时间和条件一致，再寻找能让两句话接受同一次检验的实例。",
-      "feedback": "北门是否属于同一馆，今天是否指同日同一开放时段。",
+      "feedback": "先把地点、时间和“所有馆门”的范围对齐。条件相同且北门在范围内，两句才不能同时成立。",
       "type": "choice",
       "options": [
-        "谁的句子短",
-        "北门距南门几米",
-        "北门是否属于同一馆，今天是否指同日同一开放时段"
+        "只看谁先发言，先说的就更可信。",
+        "只查北门平时是否开放，不用查当天的情况。",
+        "核对说的是不是同一座馆、同一天的同一时刻，北门是否在甲说的馆门之内。"
       ],
       "correct": 2
     },
     {
       "id": "chinese.test-two-unqualified-claims-in-the-same-case.independent-transfer",
       "topic": "chinese.test-two-unqualified-claims-in-the-same-case",
-      "prompt": "一条规则说参与者人人发两张卡，记录说一个访客领了一张。什么材料才可证明反例？",
+      "prompt": "有人说：“这场活动的每位参与者都领到了两张卡。”记录里有位访客在上午领了一张卡。还要查清什么，才能用这条记录反驳原话？",
       "hint": "确认对象、时间和条件一致，再寻找能让两句话接受同一次检验的实例。",
-      "feedback": "证实访客也属于参与者，且同场只领了一张。",
+      "feedback": "访客未必是参与者，上午的数量也未必是全场总数。两点都核实后，才有反驳“每位”的例子。",
       "type": "choice",
       "options": [
-        "明日另一场活动的购票数",
-        "访客没有写明的兴趣爱好",
-        "证实访客也属于参与者，且同场只领了一张"
+        "他上午领卡时排在队伍的最后一位。",
+        "他上次参加同类活动时领到了两张。",
+        "他确实是本场参与者，而且活动结束时总共只领到一张。"
       ],
       "correct": 2,
       "transfer": true
@@ -536975,14 +537011,14 @@
     {
       "id": "chinese.tell-felt-duration-apart-from-clock-duration-in-a-story.independent-basic",
       "topic": "chinese.tell-felt-duration-apart-from-clock-duration-in-a-story",
-      "prompt": "故事写三分钟等待像一小时。“像一小时”主要传达什么？",
+      "prompt": "“才过了三分钟，我已经向门口望了十几回。这三分钟，简直像一个小时。”后一句主要写出了什么？",
       "hint": "依据人物的处境说明等待为什么显长或活动为什么显短，同时保留钟表测量。",
-      "feedback": "人物等得焦急。",
+      "feedback": "“才过了三分钟”交代实际时长，频频望向门口说明着急。“像一个小时”写的是等待的感受。",
       "type": "choice",
       "options": [
-        "人物等得焦急",
-        "时钟真的走过了一小时",
-        "三分钟和一小时可以互换"
+        "“我”急着等人，觉得时间过得特别慢。",
+        "“我”重新看了表，发现前面记错了时间。",
+        "门外的人约好一小时后才来。"
       ],
       "correct": 0
     },
@@ -537004,7 +537040,7 @@
     {
       "id": "chinese.choose-still-or-moving-details-for-a-place-in-time.independent-basic",
       "topic": "chinese.choose-still-or-moving-details-for-a-place-in-time",
-      "prompt": "要写空操场的宁静，哪条动作细节不破坏气氛？",
+      "prompt": "习作要写放学后空操场的宁静。想加入一处轻微的动作来衬托安静，哪句话最合适？",
       "hint": "从同时或先后可看到的细节中选出动静关系，说明它突出地点的哪种情调。",
       "feedback": "旗角偶尔轻轻翻一下，四下仍听不见脚步。",
       "type": "choice",
@@ -537018,9 +537054,9 @@
     {
       "id": "chinese.choose-still-or-moving-details-for-a-place-in-time.independent-transfer",
       "topic": "chinese.choose-still-or-moving-details-for-a-place-in-time",
-      "prompt": "同一渡口早间有排队和船声，黄昏空桥映灯。写游记怎样安排更清楚？",
+      "prompt": "游记素材有两条记录。早晨，渡口有人排队，汽笛声不断。黄昏，桥上空了，水里映着灯。怎样写才能保留同一地点的变化？",
       "hint": "从同时或先后可看到的细节中选出动静关系，说明它突出地点的哪种情调。",
-      "feedback": "分别标出时段，把每个画面各自写完整。",
+      "feedback": "“早晨”和“黄昏”把两个画面分开。让船声和空桥各留在原来的时段，读者才看得出变化。",
       "type": "choice",
       "options": [
         "把早晨和晚上的细节揉在一起但隐去时间",
@@ -537062,14 +537098,14 @@
     {
       "id": "chinese.write-a-cartoon-inference-from-visible-evidence.independent-basic",
       "topic": "chinese.write-a-cartoon-inference-from-visible-evidence",
-      "prompt": "写漫画习作时，哪个做法能让读者复核解释？",
+      "prompt": "漫画里，两个同学都把作业本推向对方，都说“你先来”。写读后感时，怎样让读者看出你的解释来自画面？",
       "hint": "把图中动作、对白和构图与自己的解释分开写，再用可对应的生活事例验证启示。",
-      "feedback": "先写出画中动作和关键对白，再解释看法。",
+      "feedback": "读者可以核对画中的动作和对白。由此推测两人相互推让有依据，却不能断言他们平时也总是这样。",
       "type": "choice",
       "options": [
-        "猜测画中人物未来几十年的经历",
-        "省去画面只写口号",
-        "先写出画中动作和关键对白，再解释看法"
+        "直接说两人平时从不合作，把这次画面当成他们每天的表现。",
+        "先给两人编出争吵的经过，再把编出的情节写成画里已有的内容。",
+        "先写两人推本子的动作和相同的对白，再解释为什么事情迟迟没有开始。"
       ],
       "correct": 2
     },
@@ -554392,7 +554428,7 @@
     {
       "id": "chinese.explain-what-a-written-exaggeration-makes-stand-out.independent-transfer",
       "topic": "chinese.explain-what-a-written-exaggeration-makes-stand-out",
-      "prompt": "给散文“等了半天，秒针仿佛拖着沙袋走”。怎样转述给读者？",
+      "prompt": "散文写道：“我盯着表，恨不得下一秒就听到消息。等了半天，秒针仿佛拖着沙袋走。”怎样向同学转述这段话的意思？",
       "hint": "比较夸张和较平直的说法，指出刻意放大的是声响、时间、动作还是情绪。",
       "feedback": "作者借夸张写等待很急，实际时长需另有记录。",
       "type": "choice",
@@ -554407,7 +554443,7 @@
     {
       "id": "chinese.compare-translations-on-meaning-and-expression.independent-basic",
       "topic": "chinese.compare-translations-on-meaning-and-expression",
-      "prompt": "甲译“大家低声互相祝贺”，乙译“人们轻轻道了喜”。哪句话比较合适？",
+      "prompt": "同一个场景，甲译作“大家低声互相祝贺”，乙译作“人们轻轻道了喜”。只比较这两句的用词，哪项说法更准确？",
       "hint": "先核对不同译法表达的共同事件或关系，再用具体差异说明语气、节奏和阅读效果。",
       "feedback": "两句都写祝贺，甲更突出相互，乙的表达较简洁。",
       "type": "choice",
@@ -554450,9 +554486,9 @@
     {
       "id": "chinese.track-feeling-turns-through-a-scenes-changing-details.independent-transfer",
       "topic": "chinese.track-feeling-turns-through-a-scenes-changing-details",
-      "prompt": "散文写广播报出列车晚点前，人物一直冲着站口站着，后来坐回长凳。怎样分析？",
+      "prompt": "“广播响起前，他一直站着，伸长脖子望向出站口。听到列车晚点两小时，他叹了口气，坐回长凳。”怎样结合消息和动作分析人物心情的变化？",
       "hint": "按事件次序寻找动作、光线或声音的新线索，用它们解释人物情绪何时、为何改变。",
-      "feedback": "把听见的消息与站、坐两处动作相连，说明行动和心情如何变化。",
+      "feedback": "站着伸长脖子写出盼望，晚点消息之后的叹气和坐回长凳写出失望。消息是连起两组动作的关键。",
       "type": "choice",
       "options": [
         "把听见的消息与站、坐两处动作相连，说明行动和心情如何变化",
@@ -554465,9 +554501,9 @@
     {
       "id": "chinese.show-how-an-ending-returns-to-an-opening-detail.independent-basic",
       "topic": "chinese.show-how-an-ending-returns-to-an-opening-detail",
-      "prompt": "开篇写一盏很旧的灯被珍藏，结尾交代它曾照着两人共同修书。怎样说明首尾关系？",
+      "prompt": "文章开头写“搬了三次家，我都舍不得丢那盏旧灯”，结尾写“当年，我和父亲就在这灯下补好了一本又一本旧书”。结尾怎样回应开头？",
       "hint": "找出开头埋下的物件、问题或时间，说明结尾怎样补全或改变读者对它的理解。",
-      "feedback": "结尾的往事解释了开头为何珍视旧灯。",
+      "feedback": "开头提出为什么舍不得丢灯，结尾写灯下共同修书的往事，让旧灯有了纪念意义。",
       "type": "choice",
       "options": [
         "只是在统计窗户电灯总数",
@@ -554494,7 +554530,7 @@
     {
       "id": "chinese.infer-a-speakers-ideals-from-an-objects-depiction-in-a-poem.independent-basic",
       "topic": "chinese.infer-a-speakers-ideals-from-an-objects-depiction-in-a-poem",
-      "prompt": "诗写一株小草在寒风后仍挺立，结尾说愿跟它一样。意图更像哪一项？",
+      "prompt": "读小诗：“昨夜风压低了草尖，清晨，它还挺直了腰。下一次风来，我也愿像它一样。”结尾借小草表达了怎样的心愿？",
       "hint": "从诗的物象、环境、动作和结尾选线索，说明诗人如何借物表达某种品格或愿望。",
       "feedback": "用小草的坚韧来寄托自己不轻易屈服的志向。",
       "type": "choice",
@@ -554508,7 +554544,7 @@
     {
       "id": "chinese.infer-a-speakers-ideals-from-an-objects-depiction-in-a-poem.independent-transfer",
       "topic": "chinese.infer-a-speakers-ideals-from-an-objects-depiction-in-a-poem",
-      "prompt": "新诗写古纸上有折痕，却始终保有记录，末尾写“该记的便要写清”。怎样读？",
+      "prompt": "读小诗：“旧纸折了又折，墨迹淡了，工友们的名字一行没少。该记的事，我也要写清。”怎样把纸上的痕迹与末句联系起来？",
       "hint": "从诗的物象、环境、动作和结尾选线索，说明诗人如何借物表达某种品格或愿望。",
       "feedback": "由纸虽受磨损仍留文字说明坚持记真事的心意。",
       "type": "choice",
@@ -554537,14 +554573,14 @@
     {
       "id": "chinese.build-a-verified-timeline-from-original-and-recollected-materials.independent-transfer",
       "topic": "chinese.build-a-verified-timeline-from-original-and-recollected-materials",
-      "prompt": "两人回忆毕业排练日期，一个说10日，另一个说11日。怎么继续？",
+      "prompt": "班级要把毕业排练写进纪念册。甲回忆是 6 月 10 日，乙回忆是 6 月 11 日。两人都说只排练过一次。下一步怎么做？",
       "hint": "辨认资料记录的是事件日期还是整理日期，分开当时记录、亲历回忆和后来的转述。",
-      "feedback": "注明两份回忆，再找当时排练表或可核记录。",
+      "feedback": "两份回忆有分歧，不能据此多写一次排练。排练计划只能说明原定日期，还要找实际到场的记录。",
       "type": "choice",
       "options": [
-        "注明两份回忆，再找当时排练表或可核记录",
-        "把两日消息相加作为日期",
-        "任取一人说法称“日期已核实”"
+        "分别记下两种说法，再核对当天签到记录或有日期的现场照片",
+        "按最先接受采访的同学说的日期定稿",
+        "把两个日期都列为已举行排练的日子"
       ],
       "correct": 0,
       "transfer": true
@@ -554552,14 +554588,14 @@
     {
       "id": "chinese.write-a-specific-wish-or-farewell-for-a-real-recipient.independent-basic",
       "topic": "chinese.write-a-specific-wish-or-farewell-for-a-real-recipient",
-      "prompt": "想给曾帮自己搬书的同学写毕业赠言，哪句更合适？",
+      "prompt": "毕业前，你想给那位曾在雨里帮你搬书的同学写赠言。哪句既写出共同的记忆，又送上祝福？",
       "hint": "根据对象与表达缘由，选能够说明希望或祝愿的具体经历，并写清希望发生的变化。",
-      "feedback": "记得你雨天把书先搬进门，愿你将这种替人着想的劲头一直带着。",
+      "feedback": "第一句点出对方雨中帮忙的举动，第二句把这份体贴化作送给对方的祝福。",
       "type": "choice",
       "options": [
-        "祝所有事都完美，此句可送给任意人",
-        "记得你雨天把书先搬进门，愿你将这种替人着想的劲头一直带着",
-        "别人都这样写，我也用同样的话"
+        "毕业了，祝全班每一位同学都能实现自己的愿望！",
+        "还记得那场雨，你先把我的书抱进了门。愿你往后也常遇见这样温暖的人！",
+        "那天我们搬了两摞书，从教室一直走到楼下。"
       ],
       "correct": 1
     },
@@ -554595,14 +554631,14 @@
     {
       "id": "chinese.curate-a-growth-album-around-readable-sections-and-evidence.independent-transfer",
       "topic": "chinese.curate-a-growth-album-around-readable-sections-and-evidence",
-      "prompt": "班级纪念册准备公开展示，选中的照片有不愿公开露脸的同学。怎样安排？",
+      "prompt": "班级纪念册有班内版和公开展览版。合照中一位同学只同意照片在班内使用。怎样为两个版本选择材料？",
       "hint": "在编年与主题栏目之间选择结构，以有说明、可定位且适合分享的资料呈现成长。",
-      "feedback": "按约定只用于班内，公开版改用获同意的照片或不露身份的其他材料。",
+      "feedback": "班内分享与公开展示的读者不同。删除姓名没有改变照片仍会公开展示这一点。",
       "type": "choice",
       "options": [
-        "去掉图注后仍公开原照不需考虑对象",
-        "放在第三页就等于得到了同意",
-        "按约定只用于班内，公开版改用获同意的照片或不露身份的其他材料"
+        "公开版沿用合照，只删去这位同学的姓名。",
+        "既然同学允许放进纪念册，公开版也可以直接用。",
+        "按约定在班内版使用合照，展览版改用获准公开的作品。"
       ],
       "correct": 2,
       "transfer": true
@@ -554610,14 +554646,14 @@
     {
       "id": "chinese.check-that-a-quotation-supports-the-claim-it-is-used-for.independent-basic",
       "topic": "chinese.check-that-a-quotation-supports-the-claim-it-is-used-for",
-      "prompt": "原话称“三个月内能借阅更多图书”，转引为“借阅量永久提升”。应怎样处理？",
+      "prompt": "校图书馆公告写道：“接下来三个月，每人一次可借的册数从三本增至五本。”班报却写成“全校借阅量永久提升”。怎样修改？",
       "hint": "区分原话、转述和自己的判断，回查引文并说明它所能或不能支撑的具体主张。",
-      "feedback": "恢复原文时段限制，按这段资料支持的范围写。",
+      "feedback": "公告说明的是限期内的借阅上限，没有报告实际借阅量，也没有说三个月后仍按新办法执行。",
       "type": "choice",
       "options": [
-        "只把“永久”加粗",
-        "恢复原文时段限制，按这段资料支持的范围写",
-        "把两句放在一起不解释它们的范围"
+        "全校学生以后每人每次都会多借两本书。",
+        "接下来三个月，每人一次最多可借五本，比原来多两本。",
+        "三个月后，图书馆会永久提高每人借阅的册数。"
       ],
       "correct": 1
     },
