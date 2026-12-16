@@ -3411,6 +3411,21 @@
             "history.primary-source-distance.q1",
             "history.primary-source-distance.q2"
           ]
+        },
+        {
+          "name": "统编版",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "七下 · 明清社会经济与科技文化原页选练 · 原创迁移练习",
+          "chapter": "七下 · 明清社会经济与科技文化原页选练 · 区分亲历材料与后人记述",
+          "location": "印刷第 121 页（国家平台第 126 图）。教材以徐霞客旅行和长期写日记说明材料来源，指出后人整理形成所见书本。原创迁移练习：在模拟游记和整理说明中区分现场观察、后人编排与后人推断。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d5b610a4-f7ff-4212-9749-6bebac05ee0f.t/zh-CN/1772437410513/transcode/image/126.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d5b610a4-f7ff-4212-9749-6bebac05ee0f&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "history.primary-source-distance.source-review-basic",
+            "history.primary-source-distance.source-review-transfer"
+          ]
         }
       ]
     },
@@ -9075,6 +9090,36 @@
       "correct": 3,
       "feedback": "5/6＝25/30，0.8＝24/30。负数中−24/30更大，乙地更暖。",
       "textbook_only": true
+    },
+    {
+      "id": "history.primary-source-distance.source-review-basic",
+      "topic": "history.primary-source-distance",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "一部游记的整理说明写道：“旅行者每天记下见闻。百年后，编者把散页按地点重新排列。”要查旅行者当时亲眼看到了什么，优先核对哪项？",
+      "options": [
+        "编者给各地起的小标题",
+        "旅行者当天写下的所见记录",
+        "新版封面绘制的沿途风景"
+      ],
+      "correct": 1,
+      "hint": "先找谁在现场，再看文字是什么时候写下的。",
+      "feedback": "当天的见闻记录最接近现场。编排和插图形成得更晚，日记中的细节仍可与别的材料互证。"
+    },
+    {
+      "id": "history.primary-source-distance.source-review-transfer",
+      "topic": "history.primary-source-distance",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "模拟日记写“午后到渡口，未见船”。后人整理时加注“当月一直停航”。哪种写法能让读者分清材料的来源？",
+      "options": [
+        "日记证实整个月都没有船经过。",
+        "后人把日记排好顺序，所以加注也属于旅行者的亲历。",
+        "日记只记当天下午未见船，整月停航是后人加注，还要另查航行记录。"
+      ],
+      "correct": 2,
+      "hint": "比一比两句话各自涵盖多长时间。",
+      "feedback": "一次观察无法证明整月情况。把加注单列并寻找其他记录，才能核对其依据。"
     }
   ]
 }

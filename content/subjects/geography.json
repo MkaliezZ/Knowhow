@@ -10126,6 +10126,21 @@
             "geography.local-ocean-current-transport-and-coastal-decisions.q1",
             "geography.local-ocean-current-transport-and-coastal-decisions.q3"
           ]
+        },
+        {
+          "name": "人教版（普通高中）",
+          "band": "高中",
+          "grade": 10,
+          "volume": "必修第一册",
+          "unit": "第三节 海水的运动 · 原创迁移练习",
+          "chapter": "第三节 海水的运动 · 用海流轨迹与观测时段解释沿岸输运",
+          "location": "印刷第 57 页 · 第三章 地球上的水 · 第三节 海水的运动 · 用时序和空间方向区分海浪、潮汐与海流。原创迁移练习：比较漂流球短时往返与全天净位移，不把潮流反向直接解释为永久洋流。",
+          "reference": "https://jks-ai.bdfz.net/pdf/e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c#page=62",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "geography.local-ocean-current-transport-and-coastal-decisions.q2",
+            "geography.local-ocean-current-transport-and-coastal-decisions.q4"
+          ]
         }
       ]
     },
@@ -41058,6 +41073,21 @@
           "diagnostic_questions": [
             "geography.select-coast-type-or-bathymetric-map-by-the-claim.jyt-p95-basic",
             "geography.select-coast-type-or-bathymetric-map-by-the-claim.jyt-p95-transfer"
+          ]
+        },
+        {
+          "name": "粤教粤人版（2022年课标修订）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第四单元 自然地理环境 · 原页专练 · 原创迁移练习",
+          "chapter": "第四单元 自然地理环境 · 原页专练 · 为海岸类型与水下地势选择相应地图",
+          "location": "印刷第 67 页（PDF 文件第 74 页）。海底地形图用坡度和水深表示陆架及其外缘地形。原创迁移练习：将海底地形资料与题设的岸段分类图对照。岸段类别为模拟资料。",
+          "reference": "https://jks-ai.bdfz.net/pdf/5aa9a6f3-6400-49bd-bea0-70ff73979cec#page=74",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5aa9a6f3-6400-49bd-bea0-70ff73979cec&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "geography.select-coast-type-or-bathymetric-map-by-the-claim.source-review-basic",
+            "geography.select-coast-type-or-bathymetric-map-by-the-claim.source-review-transfer"
           ]
         }
       ],
@@ -241492,6 +241522,36 @@
       "hint": "地图能显示通道形态，不能直接给出交换强度和水体性质。",
       "feedback": "蒸发会改变水盐比例，海水交换的影响还取决于水量和盐度。单凭出口宽窄不能认定唯一原因。",
       "transfer": true
+    },
+    {
+      "id": "geography.select-coast-type-or-bathymetric-map-by-the-claim.source-review-basic",
+      "topic": "geography.select-coast-type-or-bathymetric-map-by-the-claim",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "甲图用颜色区分岩石岸和沙质岸，乙图用等深线标出海底起伏。要比较两条离岸剖面上水深增加的快慢，先用哪种资料？",
+      "options": [
+        "乙图中沿剖面的水深和对应水平距离",
+        "甲图中两种岸段的长度",
+        "甲图中岸线转弯的次数"
+      ],
+      "correct": 0,
+      "hint": "比较同一水平距离内的深度变化。",
+      "feedback": "乙图提供水深，可借比例尺量取水平距离。甲图的岸段分类不能给出海底坡度。"
+    },
+    {
+      "id": "geography.select-coast-type-or-bathymetric-map-by-the-claim.source-review-transfer",
+      "topic": "geography.select-coast-type-or-bathymetric-map-by-the-claim",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "展板写着“此处为沙质岸，岸外海底坡度很缓”，旁边只有一张标了水深和比例尺的海底地形图。怎样补证最合适？",
+      "options": [
+        "把图上的浅水区一律改标为沙质岸",
+        "用水深变化和水平距离核对坡度，另找同一岸段的海岸类型图核对岸质",
+        "仅补一张海岸类型图，用沙质岸的颜色直接判断坡度"
+      ],
+      "correct": 1,
+      "hint": "把岸质和水下坡度拆成两个待核实的判断。",
+      "feedback": "海底地形图能帮助判断坡度。核对海岸材料还要查有相应分类图例的同一岸段资料。"
     }
   ]
 }

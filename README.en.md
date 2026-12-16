@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R569 · Historical sources and geographic evidence
+
+Use R569 for both packs. Grade 7 history uses the example of Xu Xiake’s diary and its later compilation to distinguish firsthand observations from later interpretations. Grade 10 geography compares short-term drift with daily net displacement and revisits Grade 7 seafloor maps to test claims about coastal materials. The simulated diary and coastal legends are original scenarios.
+
+The nine subjects have 151,355 diagnostic questions. Of 25,822 starting topics, 25,805 have routes within grade. See `routes/grade-review.csv` for the remaining 17 in physics (8), English (3), math (3), biology (2) and geography (1).
+
 ## R568 · Four English practice pairs for cross-subject routes
 
 Use R568 for both the graph and practice packs. Grade 6 thank-you notes and Grade 10 meeting reports reuse four questions. Two new questions cover Grade 8 body language and two cover craftsmanship. The latter revisit Grade 9 material in Grade 10 by asking whether a retest matches a product claim. The textbook pages supply themes or methods. The video call and map test are original scenarios.
@@ -404,7 +410,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
-The nine subjects have 151,351 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,772 diagnostic questions and 73,326 links. See the [coverage tables](content/standards/STATUS.md).
+The nine subjects have 151,355 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,776 diagnostic questions and 73,326 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 
