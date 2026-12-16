@@ -575131,6 +575131,656 @@
       "case_sensitive": true,
       "hint": "后一句说明人与门之间距离越来越小。",
       "feedback": "从 closer to it 可以判断，原文中符合要求的词为 toward。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-4-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 4”填入英文标签 “the ___ song”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "fourth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 4 写作 fourth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-4-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "合唱团排在第 3 个节目之后，紧接着上台。按新位置补全 “the ___ act”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "fourth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "紧接着上台，位置加一，3＋1＝4。第 4 写作 fourth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-5-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 5”填入英文标签 “the ___ runner”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "fifth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 5 写作 fifth，five 的末尾 ve 变为 f，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-5-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "接力队原排第 7，复核后前进两名。按新位置补全 “the ___ team”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "fifth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "前进两名，名次数字减二，7−2＝5。第 5 写作 fifth，five 的末尾 ve 变为 f，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-6-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 6”填入英文标签 “the ___ row”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "sixth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 6 写作 sixth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-6-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "已经看完前 5 集，今晚接着看下一集。按新位置补全 “the ___ episode”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "sixth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "已看集数加一，5＋1＝6。第 6 写作 sixth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-7-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 7”填入英文标签 “the ___ stop”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "seventh"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 7 写作 seventh，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-7-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "原来排在第 6 位的参观者让一位同伴插到自己前面。按新位置补全 “the ___ visitor”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "seventh"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "后移一位，6＋1＝7。第 7 写作 seventh，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-8-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 8”填入英文标签 “the ___ chapter”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "eighth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 8 写作 eighth，eight 末尾已有 t，只加 h。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-8-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "原定第 9 站下车，现在决定提前一站下车。按新位置补全 “the ___ stop”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "eighth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "提前一站，9−1＝8。第 8 写作 eighth，eight 末尾已有 t，只加 h。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-9-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 9”填入英文标签 “the ___ speaker”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "ninth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 9 写作 ninth，nine 去掉 e 再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-9-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "合唱团排在第 8 个节目之后，紧接着上台。按新位置补全 “the ___ act”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "ninth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "紧接着上台，位置加一，8＋1＝9。第 9 写作 ninth，nine 去掉 e 再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-10-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 10”填入英文标签 “the ___ photo”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "tenth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 10 写作 tenth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-10-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "接力队原排第 12，复核后前进两名。按新位置补全 “the ___ team”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "tenth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "前进两名，名次数字减二，12−2＝10。第 10 写作 tenth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-11-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 11”填入英文标签 “the ___ seat”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "eleventh"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 11 写作 eleventh，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-11-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "已经看完前 10 集，今晚接着看下一集。按新位置补全 “the ___ episode”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "eleventh"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "已看集数加一，10＋1＝11。第 11 写作 eleventh，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-12-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 12”填入英文标签 “the ___ page”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "twelfth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 12 写作 twelfth，twelve 的末尾 ve 变为 f，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-12-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "原来排在第 11 位的参观者让一位同伴插到自己前面。按新位置补全 “the ___ visitor”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "twelfth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "后移一位，11＋1＝12。第 12 写作 twelfth，twelve 的末尾 ve 变为 f，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-13-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 13”填入英文标签 “the ___ lesson”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "thirteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 13 写作 thirteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-13-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "原定第 14 站下车，现在决定提前一站下车。按新位置补全 “the ___ stop”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "thirteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "提前一站，14−1＝13。第 13 写作 thirteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-14-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 14”填入英文标签 “the ___ sample”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "fourteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 14 写作 fourteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-14-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "合唱团排在第 13 个节目之后，紧接着上台。按新位置补全 “the ___ act”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "fourteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "紧接着上台，位置加一，13＋1＝14。第 14 写作 fourteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-15-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 15”填入英文标签 “the ___ scene”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "fifteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 15 写作 fifteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-15-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "接力队原排第 17，复核后前进两名。按新位置补全 “the ___ team”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "fifteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "前进两名，名次数字减二，17−2＝15。第 15 写作 fifteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-16-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 16”填入英文标签 “the ___ entry”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "sixteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 16 写作 sixteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-16-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "已经看完前 15 集，今晚接着看下一集。按新位置补全 “the ___ episode”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "sixteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "已看集数加一，15＋1＝16。第 16 写作 sixteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-17-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 17”填入英文标签 “the ___ visitor”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "seventeenth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 17 写作 seventeenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-17-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "原来排在第 16 位的参观者让一位同伴插到自己前面。按新位置补全 “the ___ visitor”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "seventeenth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "后移一位，16＋1＝17。第 17 写作 seventeenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-18-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 18”填入英文标签 “the ___ video”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "eighteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 18 写作 eighteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-18-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "原定第 19 站下车，现在决定提前一站下车。按新位置补全 “the ___ stop”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "eighteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "提前一站，19−1＝18。第 18 写作 eighteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-19-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 19”填入英文标签 “the ___ poem”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "nineteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 19 写作 nineteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-19-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "合唱团排在第 18 个节目之后，紧接着上台。按新位置补全 “the ___ act”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "nineteenth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "紧接着上台，位置加一，18＋1＝19。第 19 写作 nineteenth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-20-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 20”填入英文标签 “the ___ team”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "twentieth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 20 写作 twentieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-20-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "接力队原排第 22，复核后前进两名。按新位置补全 “the ___ team”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "twentieth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "前进两名，名次数字减二，22−2＝20。第 20 写作 twentieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-30-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 30”填入英文标签 “the ___ ticket”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "thirtieth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 30 写作 thirtieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-30-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "已经看完前 29 集，今晚接着看下一集。按新位置补全 “the ___ episode”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "thirtieth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "已看集数加一，29＋1＝30。第 30 写作 thirtieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-40-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 40”填入英文标签 “the ___ message”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "fortieth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 40 写作 fortieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-40-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "原来排在第 39 位的参观者让一位同伴插到自己前面。按新位置补全 “the ___ visitor”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "fortieth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "后移一位，39＋1＝40。第 40 写作 fortieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-50-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 50”填入英文标签 “the ___ file”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "fiftieth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 50 写作 fiftieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-50-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "原定第 51 站下车，现在决定提前一站下车。按新位置补全 “the ___ stop”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "fiftieth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "提前一站，51−1＝50。第 50 写作 fiftieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-60-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 60”填入英文标签 “the ___ book”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "sixtieth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 60 写作 sixtieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-60-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "合唱团排在第 59 个节目之后，紧接着上台。按新位置补全 “the ___ act”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "sixtieth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "紧接着上台，位置加一，59＋1＝60。第 60 写作 sixtieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-70-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 70”填入英文标签 “the ___ guest”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "seventieth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 70 写作 seventieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-70-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "接力队原排第 72，复核后前进两名。按新位置补全 “the ___ team”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "seventieth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "前进两名，名次数字减二，72−2＝70。第 70 写作 seventieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-80-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 80”填入英文标签 “the ___ card”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "eightieth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 80 写作 eightieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-80-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "已经看完前 79 集，今晚接着看下一集。按新位置补全 “the ___ episode”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "eightieth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "已看集数加一，79＋1＝80。第 80 写作 eightieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-90-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 90”填入英文标签 “the ___ day”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "ninetieth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 90 写作 ninetieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-90-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "原来排在第 89 位的参观者让一位同伴插到自己前面。按新位置补全 “the ___ visitor”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "ninetieth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "后移一位，89＋1＝90。第 90 写作 ninetieth，整十数末尾 y 改为 ie，再加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-100-basic",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "把“第 100”填入英文标签 “the ___ question”。只写一个小写英语序数词。",
+      "transfer": false,
+      "accepted": [
+        "hundredth"
+      ],
+      "case_sensitive": true,
+      "hint": "标签表示位置，不能直接填表示数量的词。",
+      "feedback": "第 100 写作 hundredth，在基数词末尾加 th。"
+    },
+    {
+      "id": "english.written-ordinal-rank-and-sequence.r468-100-transfer",
+      "topic": "english.written-ordinal-rank-and-sequence",
+      "type": "text",
+      "prompt": "原定第 101 站下车，现在决定提前一站下车。按新位置补全 “the ___ stop”。只写一个小写英语序数词。",
+      "transfer": true,
+      "accepted": [
+        "hundredth"
+      ],
+      "case_sensitive": true,
+      "hint": "先判断位置的数字变大还是变小，再用序数词。",
+      "feedback": "提前一站，101−1＝100。第 100 写作 hundredth，在基数词末尾加 th。"
     }
   ]
 }
