@@ -4,7 +4,7 @@
 
 ## Biology review in the source tree
 
-Senior biology now links 354 more topics to curriculum outcomes through 708 exercises paired by page. The 990 biology topics awaiting review include 588 in Grade 7, 382 in Grade 8, 16 in Grade 10 and 4 in Grade 11. The R532 archives below predate these changes.
+Biology now links 367 additional Grade 8 topics and 354 senior topics to curriculum outcomes through 1,442 exercises paired by page. The 623 biology topics awaiting review include 588 in Grade 7, 15 in Grade 8, 16 in Grade 10 and 4 in Grade 11. The R532 archives below predate these changes.
 
 All 1,950 biology topics have within-subject links. Of these, 1,645 link directly to other subjects. The [biology practice routes](content/textbooks/biology-cross-routes.csv) cover the rest in two steps (270) or three (35). Look up the starting ID. Reverse traversal preserves prerequisite direction.
 
