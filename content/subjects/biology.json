@@ -212174,6 +212174,326 @@
       "feedback": "两份名录在同一地区、同一季节按相同标准统计，可比较记录种数。即使种数增加，也不能仅凭此断定是某一设施造成的。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds.r394-mix-basic",
+      "topic": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds",
+      "type": "choice",
+      "prompt": "图鉴把开花与夜长的关系分为三类，需长夜、需短夜、日中性。某花的资料写明“连续夜长必须超过11小时”。它属于哪一类？",
+      "options": [
+        "需长夜",
+        "需短夜",
+        "三类都符合",
+        "日中性"
+      ],
+      "correct": 0,
+      "hint": "看夜长需要高于还是低于门槛。",
+      "feedback": "超过11小时表示夜长有下限，符合需长夜的特征。",
+      "transfer": false
+    },
+    {
+      "id": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds.r394-mix-transfer",
+      "topic": "biology.compare-long-night-short-night-and-day-neutral-flowering-from-reported-thresholds",
+      "type": "choice",
+      "prompt": "花历写明甲开花要求夜长不足10小时，乙要求夜长超过10小时，丙为日中性。某日连续夜长恰好10小时，仅考虑夜长，谁没有被排除？",
+      "options": [
+        "甲和乙",
+        "只有丙",
+        "乙和丙",
+        "甲和丙"
+      ],
+      "correct": 1,
+      "hint": "恰好等于门槛时，检查“不足”和“超过”。",
+      "feedback": "10小时既不小于也不大于10小时，甲乙都不符合。丙的开花不由夜长决定，其他条件仍需另看。",
+      "transfer": true
+    },
+    {
+      "id": "biology.compare-product-impacts-for-equal-service.r394-mix-basic",
+      "topic": "biology.compare-product-impacts-for-equal-service",
+      "type": "choice",
+      "prompt": "为同样的24次午餐服务，一次性餐盒每只制造耗材15克，耐用饭盒每只制造耗材240克，可用满24次。只计制造耗材，耐用方案少用多少？",
+      "options": [
+        "120克",
+        "345克",
+        "360克",
+        "225克"
+      ],
+      "correct": 0,
+      "hint": "算出24次午餐分别需要多少只盒子。",
+      "feedback": "一次性方案需24只，耗材360克。耐用方案只需一只，两者相差120克。",
+      "transfer": false
+    },
+    {
+      "id": "biology.compare-product-impacts-for-equal-service.r394-mix-transfer",
+      "topic": "biology.compare-product-impacts-for-equal-service",
+      "type": "choice",
+      "prompt": "图书馆要包装30次借出的画册。每个纸套可用一次，资源分为3分；每个布套可用15次，制造计25分，每用一次另计1分。分值低者负担小，哪项正确？",
+      "options": [
+        "两方案都是90分",
+        "纸套方案低10分",
+        "布套方案低35分",
+        "布套方案低10分"
+      ],
+      "correct": 3,
+      "hint": "布套需要两只，使用负担按30次算。",
+      "feedback": "纸套合计90分，布套合计两次25分加30分，得80分，在题设范围内低10分。",
+      "transfer": true
+    },
+    {
+      "id": "biology.compare-shared-erosion-services-with-matched-evidence.r394-mix-basic",
+      "topic": "biology.compare-shared-erosion-services-with-matched-evidence",
+      "type": "choice",
+      "prompt": "同场降雨后，两块坡度和土质相近的样地有如下记录。林地2公顷输出泥沙12千克，草地3公顷输出15千克。哪块地每公顷流失较少？",
+      "options": [
+        "林地，每公顷少3千克",
+        "林地，每公顷少1千克",
+        "草地，每公顷少1千克",
+        "两地每公顷相等"
+      ],
+      "correct": 2,
+      "hint": "先把泥沙量除以各自的土地面积。",
+      "feedback": "林地每公顷6千克，草地每公顷5千克。这次记录中草地每公顷少1千克。",
+      "transfer": false
+    },
+    {
+      "id": "biology.compare-shared-erosion-services-with-matched-evidence.r394-mix-transfer",
+      "topic": "biology.compare-shared-erosion-services-with-matched-evidence",
+      "type": "choice",
+      "prompt": "林地记录为一整年的泥沙输出量，草地记录为雨季三个月的输出量，均已换算成每公顷数值。两地坡度、土质相近，比较前还应核对什么？",
+      "options": [
+        "记录表是否采用同一种颜色",
+        "统计时段和对应降雨条件是否相近",
+        "林地树木和草地草叶是否同高",
+        "两地到最近公路的距离是否相同"
+      ],
+      "correct": 1,
+      "hint": "单位面积相同后，还要看泥沙累积了多久。",
+      "feedback": "全年与雨季三个月经历的降水可能不同，应使用相同时段且降雨可比的资料。",
+      "transfer": true
+    },
+    {
+      "id": "biology.compare-trophic-counts-with-energy-evidence.r394-mix-basic",
+      "topic": "biology.compare-trophic-counts-with-energy-evidence",
+      "type": "choice",
+      "prompt": "某草地一周记录中，一个取食群体共有18个个体，每个平均获得5个能量单位。该群体当周共获得多少能量？",
+      "options": [
+        "90个能量单位",
+        "13个能量单位",
+        "18个能量单位",
+        "23个能量单位"
+      ],
+      "correct": 0,
+      "hint": "平均量对应每个个体。",
+      "feedback": "将18个个体各自平均获得的5个单位合并，得到90个能量单位。",
+      "transfer": false
+    },
+    {
+      "id": "biology.compare-trophic-counts-with-energy-evidence.r394-mix-transfer",
+      "topic": "biology.compare-trophic-counts-with-energy-evidence",
+      "type": "choice",
+      "prompt": "湿地月报给出甲类动物共获得360个能量单位，平均每个体12个单位；乙类共获得240个单位，平均每个体6个单位。两类动物的数量如何比较？",
+      "options": [
+        "甲比乙多120个",
+        "两类数量相等",
+        "甲比乙多10个",
+        "乙比甲多10个"
+      ],
+      "correct": 3,
+      "hint": "已知总量和平均量，反推每一类的个体数。",
+      "feedback": "甲类有360除以12即30个，乙类有240除以6即40个，能量总量较少的一类个体反而更多。",
+      "transfer": true
+    },
+    {
+      "id": "biology.estimate-biosphere-vertical-span-from-sea-level.r394-mix-basic",
+      "topic": "biology.estimate-biosphere-vertical-span-from-sea-level",
+      "type": "choice",
+      "prompt": "一幅生物分布示意图以海平面为零点，标有海面以上约3200米和海面以下约1800米两处记录。两点的垂直跨度是多少？",
+      "options": [
+        "约5000米",
+        "约1400米",
+        "约1800米",
+        "约3200米"
+      ],
+      "correct": 0,
+      "hint": "从上端到海面，再从海面到下端。",
+      "feedback": "两点分处零点两侧，3200米与1800米相加，跨度约5000米。",
+      "transfer": false
+    },
+    {
+      "id": "biology.estimate-biosphere-vertical-span-from-sea-level.r394-mix-transfer",
+      "topic": "biology.estimate-biosphere-vertical-span-from-sea-level",
+      "type": "choice",
+      "prompt": "一份生物圈局部剖面记录中，上端在海平面以上约2.5千米，两端垂直跨度约9千米。下端应标在哪里？",
+      "options": [
+        "海面以上约6.5千米",
+        "海面以下约6.5千米",
+        "海面以下约9千米",
+        "海面以下约11.5千米"
+      ],
+      "correct": 1,
+      "hint": "先扣除海平面以上的那段距离。",
+      "feedback": "从上端下行2.5千米到海面，剩下6.5千米在海面以下，估算结果也要保留约数。",
+      "transfer": true
+    },
+    {
+      "id": "biology.limit-deep-habitat-claims-to-observed-evidence.r394-mix-basic",
+      "topic": "biology.limit-deep-habitat-claims-to-observed-evidence",
+      "type": "choice",
+      "prompt": "深海档案含三张带地点和日期的同类动物照片，均来自同一次下潜、同一位置。它们能直接证明什么？",
+      "options": [
+        "三张照片至少代表三只不同个体",
+        "这里常年都有大量该动物",
+        "该动物在这次下潜的地点出现过",
+        "该地点就是分布的最深边界"
+      ],
+      "correct": 2,
+      "hint": "多张照片可能记录同一次出现。",
+      "feedback": "同一地点同一次下潜的照片可确认出现，但不能凭张数认定个体数量、出现频率或分布边界。",
+      "transfer": false
+    },
+    {
+      "id": "biology.limit-deep-habitat-claims-to-observed-evidence.r394-mix-transfer",
+      "topic": "biology.limit-deep-habitat-claims-to-observed-evidence",
+      "type": "choice",
+      "prompt": "旧图册把某动物最深的已知记录标在4200米。新档案核实了一张在4600米深处拍到该动物的照片。怎样改写最准确？",
+      "options": [
+        "已知最深记录更新到4600米",
+        "超过4600米一定没有该动物",
+        "4200至4600米处处常见该动物",
+        "该动物只能生活在4600米"
+      ],
+      "correct": 0,
+      "hint": "分清已知观测纪录和物种能够到达的极限。",
+      "feedback": "新影像扩展了已记录的深度，实际分布下限和中间各处的常见程度仍不确定。",
+      "transfer": true
+    },
+    {
+      "id": "biology.map-life-functions-to-multiple-habitats.r394-mix-basic",
+      "topic": "biology.map-life-functions-to-multiple-habitats",
+      "type": "choice",
+      "prompt": "野外记录中，某兽白天在石缝休息，傍晚到草坡吃草，夜间到溪边饮水。给草坡贴哪个功能标签最合适？",
+      "options": [
+        "日间休息地",
+        "饮水地",
+        "觅食地",
+        "已确认的育幼地"
+      ],
+      "correct": 2,
+      "hint": "找出动物在草坡上的实际行为。",
+      "feedback": "在草坡吃草对应觅食，饮水和休息分别发生在另外两处，材料没有育幼记录。",
+      "transfer": false
+    },
+    {
+      "id": "biology.map-life-functions-to-multiple-habitats.r394-mix-transfer",
+      "topic": "biology.map-life-functions-to-multiple-habitats",
+      "type": "choice",
+      "prompt": "某动物常在林地休息、在河滩觅食，两地之间只有一条已知通道。规划保留了两处场地，却没有画出通道。评估时还缺哪项信息？",
+      "options": [
+        "动物能否在两处场地间往返",
+        "两地的休息场所是否同样多",
+        "林地与河滩的面积是否完全相等",
+        "林地与河滩的植物种类是否相同"
+      ],
+      "correct": 0,
+      "hint": "多种生活需求能否在不同地点连续得到满足？",
+      "feedback": "场地各有功能，若往返受阻，保留两处的面积也不能保证动物能利用两处资源。",
+      "transfer": true
+    },
+    {
+      "id": "biology.match-shelterbelt-service-claims-to-observable-indicators.r394-mix-basic",
+      "topic": "biology.match-shelterbelt-service-claims-to-observable-indicators",
+      "type": "choice",
+      "prompt": "一条防护林的目标是减少风沙堆到公路上。哪项记录最直接反映目标的实现程度？",
+      "options": [
+        "林带入口的标牌数量",
+        "相近风况下每千米路面的积沙量",
+        "林带挂牌的年份",
+        "苗木购买总支出"
+      ],
+      "correct": 1,
+      "hint": "把目标中的对象和变化量找出来。",
+      "feedback": "目标针对路面积沙，按相同路段长度和相近风况比较积沙量，才能直接评价这项服务。",
+      "transfer": false
+    },
+    {
+      "id": "biology.match-shelterbelt-service-claims-to-observable-indicators.r394-mix-transfer",
+      "topic": "biology.match-shelterbelt-service-claims-to-observable-indicators",
+      "type": "choice",
+      "prompt": "相同风况下，有林路段每千米积沙由18千克降到9千克，无林参照段由18千克降到15千克。有林段比参照段多减少多少？",
+      "options": [
+        "每千米9千克",
+        "每千米12千克",
+        "每千米6千克",
+        "每千米3千克"
+      ],
+      "correct": 2,
+      "hint": "先分段计算减少量，再比较两个减少量。",
+      "feedback": "有林段少了9千克，参照段少了3千克，两段降幅相差每千米6千克。",
+      "transfer": true
+    },
+    {
+      "id": "biology.normalize-sighting-records-by-observer-effort.r394-mix-basic",
+      "topic": "biology.normalize-sighting-records-by-observer-effort",
+      "type": "choice",
+      "prompt": "巡护员沿同一条路线以相同方式观察。春季走了5次，见到鹿15次；秋季走了8次，见到鹿24次。按每次巡护平均目击次数比较，结果如何？",
+      "options": [
+        "都是3次",
+        "秋季多3次",
+        "秋季多9次",
+        "春季多3次"
+      ],
+      "correct": 0,
+      "hint": "分母是各季的巡护次数。",
+      "feedback": "春季15除以5、秋季24除以8都得3。总目击数不同与巡护次数不同有关。",
+      "transfer": false
+    },
+    {
+      "id": "biology.normalize-sighting-records-by-observer-effort.r394-mix-transfer",
+      "topic": "biology.normalize-sighting-records-by-observer-effort",
+      "type": "choice",
+      "prompt": "两年间，同一观察点在相同时段每小时平均目击鸟类由4次增加到6次，记录未区分个体。报告中哪句话有依据？",
+      "options": [
+        "当地鸟类的种类增加了两种",
+        "每小时目击次数增加了50%",
+        "每小时增加了6只新鸟",
+        "当地鸟类个体数增加了50%"
+      ],
+      "correct": 1,
+      "hint": "目击次数可能包含同一只鸟反复出现。",
+      "feedback": "每小时增加2次，相对原来的4次增长50%。无个体标记的记录不足以推出实际种群增长。",
+      "transfer": true
+    },
+    {
+      "id": "biology.separate-pollination-from-feeding-in-an-indirect-chain.r394-mix-basic",
+      "topic": "biology.separate-pollination-from-feeding-in-an-indirect-chain",
+      "type": "choice",
+      "prompt": "记录写着一只昆虫在花上取食花蜜，离开后又把花粉带到另一朵花的柱头。哪个动作直接体现传粉？",
+      "options": [
+        "吸取花蜜",
+        "停在叶片上休息",
+        "把花粉带到另一朵花的柱头",
+        "在两株植物间飞行"
+      ],
+      "correct": 2,
+      "hint": "传粉关注花粉被带到了哪里。",
+      "feedback": "花粉到达柱头是传粉的直接证据，取食花蜜说明摄食，单有飞行不能确认传粉。",
+      "transfer": false
+    },
+    {
+      "id": "biology.separate-pollination-from-feeding-in-an-indirect-chain.r394-mix-transfer",
+      "topic": "biology.separate-pollination-from-feeding-in-an-indirect-chain",
+      "type": "choice",
+      "prompt": "果园图例中实线表示取食花蜜，虚线表示花粉送达柱头。甲虫只有实线，乙虫同时有实线和虚线。若只看图中已有记录，能确认谁兼有两种作用？",
+      "options": [
+        "只有乙虫",
+        "两种昆虫均不能确认",
+        "只有甲虫",
+        "两种昆虫都能确认"
+      ],
+      "correct": 0,
+      "hint": "要求同一对象同时有两类关系。",
+      "feedback": "乙虫对应两种线，甲虫只有取食记录。还没有证据说明甲虫也完成了传粉。",
+      "transfer": true
     }
   ]
 }

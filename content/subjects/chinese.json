@@ -770178,6 +770178,1702 @@
       "correct": 0,
       "feedback": "逗乐大家能引出笑声。",
       "textbook_only": true
+    },
+    {
+      "id": "chinese.ask-what-repeated-phrases-add-beyond-the-information-on-the-label.r394-zh-basic",
+      "topic": "chinese.ask-what-repeated-phrases-add-beyond-the-information-on-the-label",
+      "type": "choice",
+      "prompt": "“屋檐滴着雨，藤架滴着雨，连小狗的鼻尖也滴着雨。”想研究重复句式，哪一问最有用？",
+      "options": [
+        "连写三处滴雨比只说下雨多了什么画面？",
+        "小狗是谁的？",
+        "雨从几点开始？",
+        "藤架有多高？"
+      ],
+      "correct": 0,
+      "hint": "试着将三句缩成一句。",
+      "feedback": "第一问比较详写和简写，能发现视线从屋檐移向狗鼻尖的趣味。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.ask-what-repeated-phrases-add-beyond-the-information-on-the-label.r394-zh-transfer",
+      "topic": "chinese.ask-what-repeated-phrases-add-beyond-the-information-on-the-label",
+      "type": "choice",
+      "prompt": "“妈妈等过春天，等过夏天，等过秋天。”小组想弄清为何分季节写。哪种改读最合适？",
+      "options": [
+        "换成“妈妈等了很久”，比较等待的感觉。",
+        "把妈妈换成姐姐，比较年龄。",
+        "换成“妈妈到了”，比较地点。",
+        "查三个季节的气温。"
+      ],
+      "correct": 0,
+      "hint": "保留等待这件事，只改说法。",
+      "feedback": "逐季说出比笼统说很久更能让人感到时间一点点过去。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.check-which-margin-question-is-resolved-by-the-next-section-and-which-remains-open.r394-zh-basic",
+      "topic": "chinese.check-which-margin-question-is-resolved-by-the-next-section-and-which-remains-open",
+      "type": "choice",
+      "prompt": "开头问“钟为什么不响？是谁发现的？”后文写“钟的发条松了，因此没有报时。”哪个问题已有答案？",
+      "options": [
+        "钟是哪天买的",
+        "谁发现了问题",
+        "钟为什么不响",
+        "是谁修的钟"
+      ],
+      "correct": 2,
+      "hint": "留意表示原因的句子。",
+      "feedback": "发条松了解释了不报时的原因，发现者没有出现。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.check-which-margin-question-is-resolved-by-the-next-section-and-which-remains-open.r394-zh-transfer",
+      "topic": "chinese.check-which-margin-question-is-resolved-by-the-next-section-and-which-remains-open",
+      "type": "choice",
+      "prompt": "第1段问“红绳通向哪儿，为何系在门上？”第3段写“绳的另一头拴着一只铃。”怎么更新记录？",
+      "options": [
+        "两个问题都已解决。",
+        "两项都未提到。",
+        "原因已明，去向待查。",
+        "去向已明，系在门上的原因待查。"
+      ],
+      "correct": 3,
+      "hint": "“另一头”对应哪一问？",
+      "feedback": "拴着铃交代了红绳通向哪里，不能由此断定为何系在门上。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.choose-a-question-for-one-paragraph-or-the-whole-story-from-source-notes.r394-zh-basic",
+      "topic": "chinese.choose-a-question-for-one-paragraph-or-the-whole-story-from-source-notes",
+      "type": "choice",
+      "prompt": "第2段写糖画的图案，全文写学做糖画的经过。问“这条龙的尾巴画成什么样”要先查哪里？",
+      "options": [
+        "全文所有时间词",
+        "第2段的图案描写",
+        "文末作者姓名",
+        "题目字数"
+      ],
+      "correct": 1,
+      "hint": "找能直接回答尾巴样子的部分。",
+      "feedback": "问题只问一个图案的细节，属于局部疑问。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.choose-a-question-for-one-paragraph-or-the-whole-story-from-source-notes.r394-zh-transfer",
+      "topic": "chinese.choose-a-question-for-one-paragraph-or-the-whole-story-from-source-notes",
+      "type": "choice",
+      "prompt": "第1段说我害怕黑夜，第2段记一次夜行，第3段说我爱上夜空。哪项需要合读三段？",
+      "options": [
+        "第1段我怕什么？",
+        "第2段写哪次出行？",
+        "我对黑夜的感受怎样改变，为什么？",
+        "第3段我爱上什么？"
+      ],
+      "correct": 2,
+      "hint": "看看是否要联系起点、经过和结果。",
+      "feedback": "感受变化跨越首尾，解释原因还要回看夜行经过，不能只读一句。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait.r394-zh-basic",
+      "topic": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait",
+      "type": "choice",
+      "prompt": "写两位球员，甲主动扶起跌倒的对手，乙反复练习失误的传球。怎样选材能突出不同特点？",
+      "options": [
+        "都只写参加比赛。",
+        "甲写执着练球，乙写扶人。",
+        "甲写扶人显友善，乙写反复练球显执着。",
+        "都只写穿着队服。"
+      ],
+      "correct": 2,
+      "hint": "把行动分别放回本人名下。",
+      "feedback": "扶对手和补练失误体现不同特点，且各有具体举动支持。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait.r394-zh-transfer",
+      "topic": "chinese.choose-one-distinctive-event-per-person-in-a-group-portrait",
+      "type": "choice",
+      "prompt": "合唱团里，林青发现谱子漏印一行，周航把独唱机会让给新人，夏雨每天提前练气息。若突出细心和谦让，选哪两笔？",
+      "options": [
+        "林青找出漏印，周航让出独唱。",
+        "三人一起谢幕。",
+        "林青查谱，夏雨早练。",
+        "周航让唱，夏雨早练。"
+      ],
+      "correct": 0,
+      "hint": "两个特点各需要一个动作。",
+      "feedback": "发现遗漏可见细心，让出机会可见谦让。提前练习更适合表现勤奋。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.classify-direct-and-indirect-material-relative-to-the-writer.r394-zh-basic",
+      "topic": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+      "type": "choice",
+      "prompt": "我参加了接力赛，写下冲线时的感受；校报记者没到场，阅读我的日记后写报道。赛场感受对谁属于亲历材料？",
+      "options": [
+        "对谁都不算",
+        "对我们两人",
+        "对我",
+        "只对记者"
+      ],
+      "correct": 2,
+      "hint": "看谁真正经历过冲线。",
+      "feedback": "我亲自跑过，记者通过日记得知，同一经历对两人的材料性质不同。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.classify-direct-and-indirect-material-relative-to-the-writer.r394-zh-transfer",
+      "topic": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+      "type": "choice",
+      "prompt": "“我赶到戏台时只听见掌声。散场后，演员给我演示刚才的转身。”写报道怎样交代最准确？",
+      "options": [
+        "我只听说有人鼓掌。",
+        "我目睹了全场演出。",
+        "我听见掌声，转身动作是散场后看演员演示的。",
+        "我亲眼见到转身引起掌声。"
+      ],
+      "correct": 2,
+      "hint": "区分演出现场与后来的演示。",
+      "feedback": "作者见过演示，却没看到演出中的转身，也不能据此断言掌声的起因。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.compare-a-character-self-judgment-with-the-narrators-account-of-the-ending.r394-zh-basic",
+      "topic": "chinese.compare-a-character-self-judgment-with-the-narrators-account-of-the-ending",
+      "type": "choice",
+      "prompt": "小松鼠说“我认路最准。”结尾写它跟着刺猬走出迷宫。哪一问能把两处连起来？",
+      "options": [
+        "自称认路最准的松鼠最后为什么要跟着刺猬？",
+        "松鼠住在哪里？",
+        "刺猬几岁了？",
+        "迷宫有几扇门？"
+      ],
+      "correct": 0,
+      "hint": "把自我评价和实际表现放在一起。",
+      "feedback": "跟随别人走出迷宫与自称认路最准形成值得探究的反差。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.compare-a-character-self-judgment-with-the-narrators-account-of-the-ending.r394-zh-transfer",
+      "topic": "chinese.compare-a-character-self-judgment-with-the-narrators-account-of-the-ending",
+      "type": "choice",
+      "prompt": "小鼓说“只有我能让大家跳舞。”结尾鼓声停了，孩子们仍跟着笛子跳。怎样提问能检查小鼓的说法？",
+      "options": [
+        "谁把笛子弄坏了？",
+        "鼓停后舞还在跳，这和小鼓说的“只有我”合得上吗？",
+        "鼓面是什么颜色？",
+        "孩子们为什么从来不听鼓？"
+      ],
+      "correct": 1,
+      "hint": "留意“只有”限定了什么。",
+      "feedback": "孩子跟笛声继续跳，为检验小鼓所说的唯一条件提供了证据。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.distinguish-a-question-that-suggests-a-story-answer-from-evidence-already-in-the-text.r394-zh-basic",
+      "topic": "chinese.distinguish-a-question-that-suggests-a-story-answer-from-evidence-already-in-the-text",
+      "type": "choice",
+      "prompt": "“小川看了一眼新球就回屋了。”有人问“小川为什么讨厌这个球？”问句先认定了什么？",
+      "options": [
+        "小川讨厌新球。",
+        "小川看了一眼球。",
+        "小川回了屋。",
+        "球是新的。"
+      ],
+      "correct": 0,
+      "hint": "找出故事没说的心情。",
+      "feedback": "看一眼就回屋是动作，并不能证明他讨厌球。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.distinguish-a-question-that-suggests-a-story-answer-from-evidence-already-in-the-text.r394-zh-transfer",
+      "topic": "chinese.distinguish-a-question-that-suggests-a-story-answer-from-evidence-already-in-the-text",
+      "type": "choice",
+      "prompt": "“雨停后，佳佳站在空操场边。”怎样改写“佳佳为什么又输掉比赛”才不先认定输赢？",
+      "options": [
+        "佳佳站在操场边做什么，后文有交代吗？",
+        "佳佳输了几分？",
+        "佳佳上次也输了吗？",
+        "佳佳这回输给谁？"
+      ],
+      "correct": 0,
+      "hint": "先核对比赛是否真的写出来。",
+      "feedback": "故事只写雨停和站立，第一问从可见行为出发，其余问法都暗含输过比赛。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.distinguish-two-visits-to-the-same-place-in-a-story-map.r394-zh-basic",
+      "topic": "chinese.distinguish-two-visits-to-the-same-place-in-a-story-map",
+      "type": "choice",
+      "prompt": "阿豆在面包店接到订单，去花店送货，再回面包店交回篮子。复述时第二次在面包店做什么？",
+      "options": [
+        "交回篮子",
+        "接到订单",
+        "给花店送货",
+        "挑选花束"
+      ],
+      "correct": 0,
+      "hint": "把回到原地前后的动作分开。",
+      "feedback": "送货回来才交篮子，接单发生在出发前。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.distinguish-two-visits-to-the-same-place-in-a-story-map.r394-zh-transfer",
+      "topic": "chinese.distinguish-two-visits-to-the-same-place-in-a-story-map",
+      "type": "choice",
+      "prompt": "路线是“树下→操场→树下”。小鱼先在树下发现少了跳绳，在操场找到了它，最后回树下教妹妹跳。哪项复述完整？",
+      "options": [
+        "一直在树下找绳。",
+        "树下发现少绳，操场找绳，树下教跳。",
+        "树下教跳，操场找绳，树下发现少绳。",
+        "操场发现少绳，树下找绳，操场教跳。"
+      ],
+      "correct": 1,
+      "hint": "两个树下对应不同的事情。",
+      "feedback": "第一次树下发现问题，经过操场找回跳绳，第二次树下才有条件教妹妹。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-align-old-and-present-uses-of-the-same-waterside-site.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-align-old-and-present-uses-of-the-same-waterside-site",
+      "type": "choice",
+      "prompt": "游记写“进了盐仓，墙上说明说这里从前存盐。今天，孩子们正围着画架写生。”旧用途栏应填什么？",
+      "options": [
+        "存盐",
+        "写生",
+        "办画展",
+        "制作画架"
+      ],
+      "correct": 0,
+      "hint": "按从前与今天分栏。",
+      "feedback": "存盐有说明文字作证，写生只是作者当天所见。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-align-old-and-present-uses-of-the-same-waterside-site.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-align-old-and-present-uses-of-the-same-waterside-site",
+      "type": "choice",
+      "prompt": "“我在戏楼看见茶座。转到后院，牌子说这里曾养马，如今院内摆着书摊。”后院记录怎样写？",
+      "options": [
+        "旧时摆书摊，现见马匹。",
+        "旧时养马，现见书摊。",
+        "旧时养马，现见茶座。",
+        "旧时唱戏，现见茶座。"
+      ],
+      "correct": 1,
+      "hint": "先划定后院，再分两个时段。",
+      "feedback": "茶座属于戏楼，后院的历史用途由牌子说明，当下景象是书摊。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-connect-the-final-travel-sentence-to-an-earlier-aim.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-connect-the-final-travel-sentence-to-an-earlier-aim",
+      "type": "choice",
+      "prompt": "游记开头盼听石洞回声，末句说“我的心愿在洞中实现了”。哪句最能支撑末句？",
+      "options": [
+        "我买了一张洞口明信片。",
+        "我喊了一声，片刻后石壁送回同样的声音。",
+        "向导说洞内很凉。",
+        "我远远看见石洞。"
+      ],
+      "correct": 1,
+      "hint": "心愿里有一个需要亲身体验的动作。",
+      "feedback": "原声之后听到返回的同样声音，才说明亲耳听见回声的愿望实现。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-connect-the-final-travel-sentence-to-an-earlier-aim.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-connect-the-final-travel-sentence-to-an-earlier-aim",
+      "type": "choice",
+      "prompt": "“我要在城楼上看日出。登楼时太阳已升起，我只看见金光铺满屋瓦。”结尾“如愿看清太阳跃出地平线”该怎样改？",
+      "options": [
+        "终于看清太阳如何升起。",
+        "因没登楼，我什么也没见到。",
+        "虽错过升起的一刻，我看到了初阳下的屋瓦。",
+        "城楼上从来没有日出。"
+      ],
+      "correct": 2,
+      "hint": "区别看见日出和看见日照。",
+      "feedback": "登楼时太阳已升起，过程没有目睹；屋瓦金光是确实看到的收获。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-control-a-text-and-video-comparison-by-using-the-same-scene.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-control-a-text-and-video-comparison-by-using-the-same-scene",
+      "type": "choice",
+      "prompt": "同一瀑布的游记写“水雾扑到脸上，凉丝丝的”。无声短片记录水雾越过栏杆。两份材料各支持什么？",
+      "options": [
+        "文字测出了风速。",
+        "短片证实作者一定觉得冷。",
+        "短片量出了水温。",
+        "文字写肤感，短片可核对水雾移动。"
+      ],
+      "correct": 3,
+      "hint": "分开视觉变化和个人感受。",
+      "feedback": "镜头能呈现雾的运动，脸上的凉意来自作者自述，画面不能直接测量。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-control-a-text-and-video-comparison-by-using-the-same-scene.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-control-a-text-and-video-comparison-by-using-the-same-scene",
+      "type": "choice",
+      "prompt": "研究同一片花海随风起伏的写法。哪组比较能尽量减少地点和时间不同的影响？",
+      "options": [
+        "两段不同年份的气温统计",
+        "春季花田笔记和冬季湖面录像",
+        "同一观景台同时段的文字笔记和连续录像",
+        "上午花田文字和夜市录像"
+      ],
+      "correct": 2,
+      "hint": "既要比较两种媒介，又要控制观察范围。",
+      "feedback": "同地同时段更便于核对笔记中的起伏描写与录像中的连续变化。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-distinguish-a-hidden-summit-from-a-rise-in-ground-elevation.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-distinguish-a-hidden-summit-from-a-rise-in-ground-elevation",
+      "type": "choice",
+      "prompt": "“车驶出林带，树冠后只露一点的山尖渐渐显出半边山身。”怎样解释山仿佛升高了？",
+      "options": [
+        "山在几秒内长高。",
+        "树木突然都变矮。",
+        "山顶正在发光。",
+        "车在移动，树冠遮住的部分减少。"
+      ],
+      "correct": 3,
+      "hint": "看近处的遮挡物发生了什么变化。",
+      "feedback": "车驶出林带后视线受阻较少，露出的山体增多，不能据此判定山体高度改变。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-distinguish-a-hidden-summit-from-a-rise-in-ground-elevation.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-distinguish-a-hidden-summit-from-a-rise-in-ground-elevation",
+      "type": "choice",
+      "prompt": "要说明“远峰从屋顶后升起”与观察者上楼有关，哪组笔记最有力？",
+      "options": [
+        "同一楼层只写云的颜色。",
+        "只记三楼的温度。",
+        "从一楼观察东峰，从三楼观察西峰。",
+        "同一座峰，一楼只露尖，三楼可见山腰，屋顶始终固定。"
+      ],
+      "correct": 3,
+      "hint": "比较时要保持远处对象一致。",
+      "feedback": "同峰、固定屋顶和不同楼层可对应遮挡范围，换峰会混入山体本身的差异。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-distinguish-the-route-from-the-objects-seen-along-it.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-distinguish-the-route-from-the-objects-seen-along-it",
+      "type": "choice",
+      "prompt": "“穿过竹林，到茶亭坐定，隔溪望见白墙村舍。”路线卡应记哪两个到达点？",
+      "options": [
+        "溪底、村舍",
+        "竹林、村舍",
+        "茶亭、村舍",
+        "竹林、茶亭"
+      ],
+      "correct": 3,
+      "hint": "区分穿过、到达与望见。",
+      "feedback": "村舍是隔溪望见的景物，没有走到那里，路线只记竹林和茶亭。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-distinguish-the-route-from-the-objects-seen-along-it.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-distinguish-the-route-from-the-objects-seen-along-it",
+      "type": "choice",
+      "prompt": "“在鼓楼远眺花市，随后下楼乘车直抵南园，园中地图上还标着西湖。”哪条路线没有把视线或地图当脚步？",
+      "options": [
+        "鼓楼→南园",
+        "花市→南园→西湖",
+        "鼓楼→花市→南园",
+        "鼓楼→南园→西湖"
+      ],
+      "correct": 0,
+      "hint": "注意直抵二字。",
+      "feedback": "花市是远眺对象，西湖只见于地图，两处都没有到访依据。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-explain-a-counterfactual-ending-without-treating-luck-as-a-rule.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-explain-a-counterfactual-ending-without-treating-luck-as-a-rule",
+      "type": "choice",
+      "prompt": "“若非临时折回取帽，我大概会错过这道彩虹。”实际发生了什么？",
+      "options": [
+        "帽子始终没有带来。",
+        "折回取帽，碰巧看见彩虹。",
+        "特意折回去找彩虹。",
+        "没有折回，错过彩虹。"
+      ],
+      "correct": 1,
+      "hint": "把“若非”引出的假设倒过来读。",
+      "feedback": "实际折回是为了取帽，看见彩虹是意外收获，假设说的是另一种可能。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-explain-a-counterfactual-ending-without-treating-luck-as-a-rule.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-explain-a-counterfactual-ending-without-treating-luck-as-a-rule",
+      "type": "choice",
+      "prompt": "“绕远路多走两里，却赶上一场露天戏。若按原路走，怕是听不到那段好唱腔。这弯绕得值。”怎样分析？",
+      "options": [
+        "错过戏是事实，多走路是假设。",
+        "作者早已计划绕路听戏。",
+        "多走路是事实，错过戏是假设，值得是评价。",
+        "“值”是实测票价。"
+      ],
+      "correct": 2,
+      "hint": "分出已发生、可能发生和个人判断。",
+      "feedback": "绕路和听戏已经发生，“若”引出未走的路线，“值”表达叙述者的感受。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-insert-sourced-local-history-where-it-answers-a-field-question.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-insert-sourced-local-history-where-it-answers-a-field-question",
+      "type": "choice",
+      "prompt": "“这条巷子为什么叫伞巷？”以下是虚构地方资料，哪条最能回应游记中的疑问？",
+      "options": [
+        "巷名登记注明旧时制伞铺集中，因而得名。",
+        "邻街新开了一家茶馆。",
+        "当地每年夏季多雨。",
+        "作者当时带了一把伞。"
+      ],
+      "correct": 0,
+      "hint": "寻找直接说明命名缘由的记录。",
+      "feedback": "制伞铺集中与得名之间有明确说明，多雨或个人带伞都不足以解释巷名。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-insert-sourced-local-history-where-it-answers-a-field-question.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-insert-sourced-local-history-where-it-answers-a-field-question",
+      "type": "choice",
+      "prompt": "虚构游记先写入村，再问“井边为何刻着刻度”，随后写离村。资料注明“刻度供村民记录水面高低”。怎样插入较顺畅？",
+      "options": [
+        "在问句后引资料解释刻度，再写离村。",
+        "入村前先介绍别村井的造型。",
+        "在离村后插入全镇人口表。",
+        "删掉提问，只写资料字数。"
+      ],
+      "correct": 0,
+      "hint": "让资料紧接它能回答的问题。",
+      "feedback": "用途说明可以立刻回应现场疑问，再接离村叙述，读者能看清补充资料的作用。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-keep-a-heard-warning-and-an-imagined-outcome-apart.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-keep-a-heard-warning-and-an-imagined-outcome-apart",
+      "type": "choice",
+      "prompt": "“船家提醒午后常有雨。我看见远处云层变厚，心想衣服恐怕要湿。”亲眼看见的是哪项？",
+      "options": [
+        "午后已经落雨",
+        "明天仍会降雨",
+        "云层变厚",
+        "衣服已经湿透"
+      ],
+      "correct": 2,
+      "hint": "找表示视觉观察的词。",
+      "feedback": "眼前事实只有云层变厚，常有雨来自船家，衣服湿是预想。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-keep-a-heard-warning-and-an-imagined-outcome-apart.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-keep-a-heard-warning-and-an-imagined-outcome-apart",
+      "type": "choice",
+      "prompt": "“同行者说雨后溪水会浑。我到岸边只见水面漂着叶片，猜上游也许又下雨了。”哪条记录保留了证据来源？",
+      "options": [
+        "水浑是听来的提醒，叶片是亲见，上游下雨是猜测。",
+        "同行者确认了上游降雨。",
+        "叶片只是想象，水浑是实测。",
+        "亲眼看见上游暴雨。"
+      ],
+      "correct": 0,
+      "hint": "分别标出说、见和猜。",
+      "feedback": "三个动词给出不同来源。叶片可见，却不能证明上游又下了雨。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-keep-a-transition-when-cutting-an-itinerary-receipt-list.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-keep-a-transition-when-cutting-an-itinerary-receipt-list",
+      "type": "choice",
+      "prompt": "拟缩写“存包、取号、折好票根，穿过石门转入花廊，廊上紫藤垂下来”。为使路线清楚，哪处最该保留？",
+      "options": [
+        "折好票根",
+        "取号",
+        "存包",
+        "穿过石门转入花廊"
+      ],
+      "correct": 3,
+      "hint": "找出视点从外面转到廊上的关键动作。",
+      "feedback": "穿门转入花廊说明怎样来到赏花处，其他细节可以合并省写。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-keep-a-transition-when-cutting-an-itinerary-receipt-list.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-keep-a-transition-when-cutting-an-itinerary-receipt-list",
+      "type": "choice",
+      "prompt": "缩稿为“我们走出车站。竹筏从脚下漂过。”原笔记另有“在路边买水”“顺长街登上木桥”“把瓶盖拧紧”。补哪句最能解释视点变化？",
+      "options": [
+        "在路边买水。",
+        "街上商铺很多。",
+        "顺长街登上木桥。",
+        "把瓶盖拧紧。"
+      ],
+      "correct": 2,
+      "hint": "为何能看见竹筏从脚下过？",
+      "feedback": "登上木桥补足由车站到水面上方的移动，读者便能理解脚下的视角。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-keep-speculative-time-language-when-editing-a-scene.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-keep-speculative-time-language-when-editing-a-scene",
+      "type": "choice",
+      "prompt": "“古榕根须垂进泥里，仿佛在这里等了千年。”怎样改写不把联想写成树龄结论？",
+      "options": [
+        "县志证实它已千岁。",
+        "我见证它生长千年。",
+        "望着垂地的根须，我觉得它像等过千年。",
+        "测定古榕恰有一千岁。"
+      ],
+      "correct": 2,
+      "hint": "保留表示想象的语气。",
+      "feedback": "“觉得”“像”说明这是由根须引起的联想，未提供测年或文献证据。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-keep-speculative-time-language-when-editing-a-scene.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-keep-speculative-time-language-when-editing-a-scene",
+      "type": "choice",
+      "prompt": "作者见石阶中央凹下，想到旧时行人的脚步。哪句既交代所见，又不虚构长期统计？",
+      "options": [
+        "石阶每天恰有万人走过。",
+        "石阶已有三百年无人经过。",
+        "我查清了每位行人的姓名。",
+        "石阶中央凹着，我仿佛听见许多代人的脚步。"
+      ],
+      "correct": 3,
+      "hint": "把可见形状和想象出来的历史分开。",
+      "feedback": "凹痕可见，历代脚步由“仿佛”引出，具体人数与年数没有资料支持。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-match-a-peak-height-and-a-camp-height-to-their-own-objects.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-match-a-peak-height-and-a-camp-height-to-their-own-objects",
+      "type": "choice",
+      "prompt": "虚构游记正文写“在海拔约1650米的松林营地休整”，脚注写“主峰海拔2910米”。营地标签应填什么？",
+      "options": [
+        "2910米",
+        "1260米",
+        "约4560米",
+        "约1650米"
+      ],
+      "correct": 3,
+      "hint": "按营地这个名称查数值。",
+      "feedback": "正文把约1650米与营地直接相连，脚注中的2910米属于主峰。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-match-a-peak-height-and-a-camp-height-to-their-own-objects.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-match-a-peak-height-and-a-camp-height-to-their-own-objects",
+      "type": "choice",
+      "prompt": "设定资料中，营地牌写海拔2250米，峰顶注释写海拔3100米，基准相同。怎样写既说明地点又不把高差当路程？",
+      "options": [
+        "峰顶离地面一定有5350米。",
+        "从营地到峰顶步行850米。",
+        "营地海拔850米。",
+        "主峰比营地高850米，实际步行路程未给出。"
+      ],
+      "correct": 3,
+      "hint": "同基准海拔相减得到的是竖直差值。",
+      "feedback": "3100减2250得850米，只表示高差，路程还与路线有关。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-repair-two-mixed-clauses-by-choosing-one-sentence-frame.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-repair-two-mixed-clauses-by-choosing-one-sentence-frame",
+      "type": "choice",
+      "prompt": "病句“这场讲座的主讲人是由林老师主讲的。”若强调谁担任主讲人，怎样改最简明？",
+      "options": [
+        "这场讲座是林老师的主讲人。",
+        "这场讲座的主讲人是林老师。",
+        "林老师是这场讲座主讲的。",
+        "这场讲座的主讲人由林老师主讲。"
+      ],
+      "correct": 1,
+      "hint": "保留“主讲人是……”这一套句式。",
+      "feedback": "主讲人应接具体人物，删除混入的“由……主讲”结构后意思完整。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-repair-two-mixed-clauses-by-choosing-one-sentence-frame.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-repair-two-mixed-clauses-by-choosing-one-sentence-frame",
+      "type": "choice",
+      "prompt": "草稿“这组照片的拍摄者是由校摄影社拍摄的。”展签要以照片为陈述对象，哪种改法最合适？",
+      "options": [
+        "这组照片由校摄影社拍摄。",
+        "这组照片是拍摄者校摄影社拍摄者。",
+        "这组照片的拍摄者是校摄影社。",
+        "这组照片的拍摄者由校摄影社拍摄。"
+      ],
+      "correct": 0,
+      "hint": "既要通顺，又要看主语是什么。",
+      "feedback": "“这组照片由……拍摄”以照片为主语，另一通顺说法以拍摄者为主语，和指定侧重点不同。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-report-what-a-distorting-photo-can-and-cannot-show.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-report-what-a-distorting-photo-can-and-cannot-show",
+      "type": "choice",
+      "prompt": "拍摄记录说“广角镜头下，画面边缘的圆灯显得扁长，未实测灯形”。哪条图注准确？",
+      "options": [
+        "灯具一定被压坏了。",
+        "所有灯原本都是椭圆形。",
+        "灯的长轴实测两米。",
+        "广角画面边缘的灯看起来较扁。"
+      ],
+      "correct": 3,
+      "hint": "只对画面中能观察到的现象负责。",
+      "feedback": "“看起来”限定为影像效果，不能由边缘变形推出实物尺寸或损坏原因。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-report-what-a-distorting-photo-can-and-cannot-show.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-report-what-a-distorting-photo-can-and-cannot-show",
+      "type": "choice",
+      "prompt": "镜头记录为“广角全景纳入整座庭院，近处石凳显得比远处大得多。未量尺寸。”若要说明院内布置，怎样使用这张图？",
+      "options": [
+        "断定近凳用料必然更多。",
+        "直接按照片长度标出两凳尺寸。",
+        "因比例有变化便认定院内没有石凳。",
+        "说明石凳分布，同时注明不能按画面大小推定实物比例。"
+      ],
+      "correct": 3,
+      "hint": "分别考虑空间布置和尺寸测量。",
+      "feedback": "全景能显示画面中的相对位置，远近和镜头影响大小表现，缺少实测就不能给出实际比例。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-show-how-an-exact-scene-supports-a-reflection.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-show-how-an-exact-scene-supports-a-reflection",
+      "type": "choice",
+      "prompt": "游记末句“停下来，才看见细小的世界”。前面接哪句最能支撑这层感悟？",
+      "options": [
+        "我在石旁坐定，才发觉苔间有一队搬食的蚂蚁。",
+        "远处的山很高。",
+        "车票已经买好。",
+        "车子一路开得很快。"
+      ],
+      "correct": 0,
+      "hint": "同时寻找停步和新发现。",
+      "feedback": "坐定后才注意到苔间蚂蚁，交代了停下与看见细小事物的联系。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-show-how-an-exact-scene-supports-a-reflection.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-show-how-an-exact-scene-supports-a-reflection",
+      "type": "choice",
+      "prompt": "“河流绕过田块，向三个方向分开，远处又在石桥下汇成一股。”从这段景物生出哪种联想最自然？",
+      "options": [
+        "田里的人都想出远门。",
+        "走得快就一定能先到。",
+        "不同的路也可能在远处相遇。",
+        "任何河流都会经过三座桥。"
+      ],
+      "correct": 2,
+      "hint": "抓住先分开再汇合的过程。",
+      "feedback": "分流后重聚提供了联想的具体根据，但不足以推出所有河流的规律。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-use-a-foreground-person-as-a-scale-cue-without-measuring-the-valley.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-use-a-foreground-person-as-a-scale-cue-without-measuring-the-valley",
+      "type": "choice",
+      "prompt": "“谷底的人影像几粒黑芝麻，两侧冰壁一路延伸到画面外。”同框写两者有什么作用？",
+      "options": [
+        "说明冰壁是黑色的。",
+        "测出人的真实身高。",
+        "用人影的微小衬出冰谷的开阔。",
+        "证明谷底无人。"
+      ],
+      "correct": 2,
+      "hint": "比较画面里两者所占的范围。",
+      "feedback": "小小人影与延伸出画面的冰壁构成对照，产生尺度感，却没有提供实测数据。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-use-a-foreground-person-as-a-scale-cue-without-measuring-the-valley.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-use-a-foreground-person-as-a-scale-cue-without-measuring-the-valley",
+      "type": "choice",
+      "prompt": "两份画面记录，甲只拍登记者的面部，乙从远处同时拍下谷底一列行人和两边高耸冰壁。要表现人的渺小，应选哪份并怎样说明？",
+      "options": [
+        "甲，用脸的大小推算谷宽。",
+        "乙，保留人物与冰壁的同框对照。",
+        "甲，按人物年龄判断谷深。",
+        "乙，删去行人只留天空。"
+      ],
+      "correct": 1,
+      "hint": "需要能直接比较的参照物。",
+      "feedback": "乙让观者在同一景框比较人物与冰壁，人物特写缺少冰谷作参照。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.eight-lower-travel-use-an-old-place-record-without-inventing-a-rate.r394-zh-basic",
+      "topic": "chinese.eight-lower-travel-use-an-old-place-record-without-inventing-a-rate",
+      "type": "choice",
+      "prompt": "虚构旧志摘要只说“旧驿站在城北”。今天在城北发现一处院落。最稳妥的记法是什么？",
+      "options": [
+        "驿站距城门正好二里。",
+        "旧志提供大致方位，院落身份仍待核实。",
+        "院落必为驿站原址。",
+        "旧驿站在城南。"
+      ],
+      "correct": 1,
+      "hint": "方位相同能不能确定是同一处？",
+      "feedback": "城北是范围，未给坐标或遗址证据，不能把院落直接认定为驿站。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.eight-lower-travel-use-an-old-place-record-without-inventing-a-rate.r394-zh-transfer",
+      "topic": "chinese.eight-lower-travel-use-an-old-place-record-without-inventing-a-rate",
+      "type": "choice",
+      "prompt": "模拟地志说旧茶亭位于溪口以西；游记只说新茶亭在溪口以东。展签怎样比较较严谨？",
+      "options": [
+        "新旧茶亭的建材完全相同。",
+        "新茶亭保留了旧亭原址。",
+        "以溪口为参照，两亭分处东西，是否迁建未明。",
+        "旧茶亭整体搬迁了五百米。"
+      ],
+      "correct": 2,
+      "hint": "查清材料有无迁建记录或距离。",
+      "feedback": "相对方位可以比较，迁建过程、距离和建材均未给出。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.expand-a-title-into-a-summary-with-text-supported-information.r394-zh-basic",
+      "topic": "chinese.expand-a-title-into-a-summary-with-text-supported-information",
+      "type": "choice",
+      "prompt": "《迟到的明信片》写卡片漏写门牌，邮递员核实地址后终于送到。怎样概括最完整？",
+      "options": [
+        "这是一张迟到的明信片。",
+        "邮递员忘了带卡片。",
+        "卡片因大雪遗失。",
+        "卡片因缺门牌耽搁，邮递员核实后送达。"
+      ],
+      "correct": 3,
+      "hint": "补上迟到原因和最终结果。",
+      "feedback": "门牌缺失造成耽搁，核实地址后送达，既回应标题又补足经过。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.expand-a-title-into-a-summary-with-text-supported-information.r394-zh-transfer",
+      "topic": "chinese.expand-a-title-into-a-summary-with-text-supported-information",
+      "type": "choice",
+      "prompt": "短文《半袋米》写阿公带半袋米去邻村换种子，发现村里断粮，便留下米空手回家。怎样写提要能保留转折？",
+      "options": [
+        "邻村给阿公捐了半袋米。",
+        "阿公出门时带了半袋米。",
+        "阿公用米换回种子。",
+        "阿公本想换种子，见邻村缺粮便留下米，空手回家。"
+      ],
+      "correct": 3,
+      "hint": "比较原本的目的与后来的选择。",
+      "feedback": "正文的关键是计划因缺粮而改变，标题本身没有告诉读者这个结果。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.explain-an-imagined-picture-by-pointing-to-its-original-print-shape.r394-zh-basic",
+      "topic": "chinese.explain-an-imagined-picture-by-pointing-to-its-original-print-shape",
+      "type": "choice",
+      "prompt": "一枚竖着的长圆指印下添一条弯线，变成气球。怎样向同学介绍？",
+      "options": [
+        "只画了一根绳子。",
+        "两枚指印变成两只气球。",
+        "长圆印是气球，下面的弯线是绳子。",
+        "弯线是气球，指印是绳子。"
+      ],
+      "correct": 2,
+      "hint": "分别说明原来的印和添上的线。",
+      "feedback": "长圆轮廓表现鼓起的气球，弯线表现垂下的绳子。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.explain-an-imagined-picture-by-pointing-to-its-original-print-shape.r394-zh-transfer",
+      "topic": "chinese.explain-an-imagined-picture-by-pointing-to-its-original-print-shape",
+      "type": "choice",
+      "prompt": "两枚横着的椭圆指印左右相对，中间添一条细身子，上面添两根触角，画成蝴蝶。哪句话说清了变化？",
+      "options": [
+        "两个指印都是触角。",
+        "两个椭圆印变成翅膀，身子和触角是添的。",
+        "原来就印出了完整的蝴蝶。",
+        "一个指印画成圆轮子。"
+      ],
+      "correct": 1,
+      "hint": "看看左右对称的部分是什么。",
+      "feedback": "左右指印保留椭圆外形作为翅膀，中央身体与触角靠添画补足。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.make-a-colour-expression-by-matching-its-word-pattern.r394-zh-basic",
+      "topic": "chinese.make-a-colour-expression-by-matching-its-word-pattern",
+      "type": "choice",
+      "prompt": "“雪白”借熟悉的事物说明颜色。哪个词也用了这种方法？",
+      "options": [
+        "深绿",
+        "绿油油",
+        "半青半黄",
+        "草绿"
+      ],
+      "correct": 3,
+      "hint": "看颜色前面是不是一种熟悉的东西。",
+      "feedback": "雪说明白的色调，草说明绿的色调，两词都借实物描色。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.make-a-colour-expression-by-matching-its-word-pattern.r394-zh-transfer",
+      "topic": "chinese.make-a-colour-expression-by-matching-its-word-pattern",
+      "type": "choice",
+      "prompt": "按要求给两块布贴签。第一块很黑，要仿“金灿灿”的后两字重叠样式；第二块又蓝又白，要并写两色。选哪组？",
+      "options": [
+        "半黑半灰、半蓝半白",
+        "墨黑、蓝晶晶",
+        "黑乎乎、雪白",
+        "黑乎乎、半蓝半白"
+      ],
+      "correct": 3,
+      "hint": "第一词看重叠，第二词看两种颜色。",
+      "feedback": "黑乎乎后两字相同；半蓝半白同时说明蓝和白，分别符合要求。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.match-each-explanation-arrow-with-the-verb-that-justifies-it.r394-zh-basic",
+      "topic": "chinese.match-each-explanation-arrow-with-the-verb-that-justifies-it",
+      "type": "choice",
+      "prompt": "“雨点落进水槽，沿管道流到水桶。”图上“管道→水桶”旁该写哪个动作？",
+      "options": [
+        "跳出水桶",
+        "落在屋顶",
+        "留在水槽",
+        "流入水桶"
+      ],
+      "correct": 3,
+      "hint": "找水到达水桶时的动作。",
+      "feedback": "文字说沿管道流到水桶，箭头应标出流入这一过程。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.match-each-explanation-arrow-with-the-verb-that-justifies-it.r394-zh-transfer",
+      "topic": "chinese.match-each-explanation-arrow-with-the-verb-that-justifies-it",
+      "type": "choice",
+      "prompt": "“小作者交出稿件，编辑修改，排版员把改好的稿件排成报纸。”图上已写“交稿→修改→？”末格填什么？",
+      "options": [
+        "重新交稿",
+        "编辑收到",
+        "排成报纸",
+        "作者修改"
+      ],
+      "correct": 2,
+      "hint": "看最后谁把稿件变成了什么。",
+      "feedback": "排版员接手修改过的稿件并排成报纸，这是前两步之后的动作。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.name-an-interesting-story-detail-and-explain-it-after-listening.r394-zh-basic",
+      "topic": "chinese.name-an-interesting-story-detail-and-explain-it-after-listening",
+      "type": "choice",
+      "prompt": "讲述稿“小熊给雪人围上围巾，还问它怎么没打喷嚏。”怎样说清楚有趣在哪里？",
+      "options": [
+        "这个故事非常有趣。",
+        "小熊怕雪人着凉，把雪人当成怕冷的人了。",
+        "有一条围巾。",
+        "小熊做了一件事。"
+      ],
+      "correct": 1,
+      "hint": "说明具体动作和特别之处。",
+      "feedback": "给雪人围围巾并担心它着凉，是把雪人当成人来关心，解释了笑点。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.name-an-interesting-story-detail-and-explain-it-after-listening.r394-zh-transfer",
+      "topic": "chinese.name-an-interesting-story-detail-and-explain-it-after-listening",
+      "type": "choice",
+      "prompt": "讲述稿“小蜗牛说要带朋友参观新房。它转了个身，指指背上的壳。”给讲故事的人哪条反馈最具体？",
+      "options": [
+        "我听见它说话了。",
+        "我觉得故事不长。",
+        "我以为它要领路，没想到转身就能展示背上的家。",
+        "有一只小蜗牛。"
+      ],
+      "correct": 2,
+      "hint": "说出自己原以为怎样，结果怎样。",
+      "feedback": "朋友不必走远，蜗牛的家就在背上。预期和结果的差别说明了趣味。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-adjust-reading-pace-by-shifting-from-action-to-observation.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-adjust-reading-pace-by-shifting-from-action-to-observation",
+      "type": "choice",
+      "prompt": "“他冲出门，跨过水洼，奔到树下。雨珠在叶尖颤着，映出一小片灰天。”节奏怎样变化？",
+      "options": [
+        "因写了灰天而始终静止。",
+        "由急转缓，从连续动作停到细看雨珠。",
+        "由慢转快，最后加速奔跑。",
+        "从头到尾都在追赶。"
+      ],
+      "correct": 1,
+      "hint": "比较前后句中人物动作的密度。",
+      "feedback": "冲、跨、奔连续推进，后句停下观察叶尖细节，叙述随之放缓。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-adjust-reading-pace-by-shifting-from-action-to-observation.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-adjust-reading-pace-by-shifting-from-action-to-observation",
+      "type": "choice",
+      "prompt": "上文写“她抢过接力棒，转身，冲刺，撞线。”想让读者感到比赛结束后时间慢下来，哪句最合适？",
+      "options": [
+        "她抓起外套直奔出口。",
+        "她看着鞋尖的一粒沙，听见自己一声比一声轻的呼吸。",
+        "她追上队友，拉住他，喊出比分。",
+        "她跳起、挥手、跑向看台。"
+      ],
+      "correct": 1,
+      "hint": "找一个让感官停留的片刻。",
+      "feedback": "视线落在沙粒上，听觉又捕捉呼吸变化，细部观察替代密集动作，使叙事减速。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-change-one-assumption-and-keep-the-rest-of-the-scene-coherent.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-change-one-assumption-and-keep-the-rest-of-the-scene-coherent",
+      "type": "choice",
+      "prompt": "原设定为“老邮差因木桥关闭改乘渡船送信”。只把桥改成开放，保留人物、任务和地点，哪项合适？",
+      "options": [
+        "老邮差不再送信而改开商店。",
+        "老邮差仍因桥关闭改乘渡船。",
+        "老邮差走过已开放的木桥送信。",
+        "新司机开车送菜。"
+      ],
+      "correct": 2,
+      "hint": "只替换桥的通行条件。",
+      "feedback": "开放的桥提供新的送信路线，人物和任务都保留，原来桥关闭的理由不再适用。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-change-one-assumption-and-keep-the-rest-of-the-scene-coherent.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-change-one-assumption-and-keep-the-rest-of-the-scene-coherent",
+      "type": "choice",
+      "prompt": "故事写“妹妹没带钥匙，哥哥在外地，她便到邻居家等父母。”只改成哥哥当时在家且能开门，怎样推演更连贯？",
+      "options": [
+        "妹妹仍没钥匙，敲门后哥哥给她开了门。",
+        "哥哥还在外地，邻居搬家了。",
+        "妹妹带了两把钥匙，独自进屋。",
+        "父母没出门，妹妹在家睡觉。"
+      ],
+      "correct": 0,
+      "hint": "保留妹妹没钥匙这个条件。",
+      "feedback": "唯一变化是哥哥可以开门，敲门求助由此前提自然引出，无需再改其他设定。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-compare-two-judgments-while-holding-the-conduct-constant.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-compare-two-judgments-while-holding-the-conduct-constant",
+      "type": "choice",
+      "prompt": "甲班备有许多彩纸，乙班只剩最后两张。两人各拿一张试折，前者被夸大胆，后者被劝节省。解释评价差异应先比较什么？",
+      "options": [
+        "同样试折一张纸时，两班剩余材料有多少。",
+        "哪张纸颜色更亮。",
+        "两个班谁的名字好听。",
+        "两人谁个子高。"
+      ],
+      "correct": 0,
+      "hint": "注意行为相同而资源条件不同。",
+      "feedback": "两人取纸数量相同，余量不同使试折的代价不同，这能解释两种评价。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-compare-two-judgments-while-holding-the-conduct-constant.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-compare-two-judgments-while-holding-the-conduct-constant",
+      "type": "choice",
+      "prompt": "小说中，同是提前半小时离席，甲为接送老人被称体贴，乙为躲开收拾工作被说偷懒。哪条评语有根据？",
+      "options": [
+        "离席时长相同，事情缘由不同，评价也不同。",
+        "提前离席的人一定懒惰。",
+        "两人都因接老人而离开。",
+        "甲比乙早走一小时。"
+      ],
+      "correct": 0,
+      "hint": "把可比较的行为与各自目的分开。",
+      "feedback": "离席时间不能单独决定评价，接人和避开劳动这两种缘由才体现处境差别。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-keep-a-figurative-portrait-with-its-observer.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-keep-a-figurative-portrait-with-its-observer",
+      "type": "choice",
+      "prompt": "“她把围巾一圈圈缠在颈上，我看她像一朵裹紧的花苞。”谁作了比喻，依据是什么？",
+      "options": [
+        "叙述者依据围巾层层包裹的样子作比。",
+        "叙述者认为她在种花。",
+        "围巾上印满花苞。",
+        "她亲口说自己是花苞。"
+      ],
+      "correct": 0,
+      "hint": "分清“我看”和人物说话。",
+      "feedback": "一圈圈围巾是可见外形，花苞是观察者联想到的形象。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-keep-a-figurative-portrait-with-its-observer.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-keep-a-figurative-portrait-with-its-observer",
+      "type": "choice",
+      "prompt": "“少年直直站在风里，两臂紧贴裤缝。在我眼中，他像一支削尖的铅笔。”插画旁注怎样写较准确？",
+      "options": [
+        "少年自称铅笔。",
+        "可见姿态是直立并拢双臂，铅笔是我的外形联想。",
+        "少年手里一定攥着铅笔。",
+        "铅笔证明他最擅长写作。"
+      ],
+      "correct": 1,
+      "hint": "找出比喻前能画出来的动作。",
+      "feedback": "直立而收紧的轮廓与铅笔相似，文字没有提供他持笔或写作水平的证据。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-locate-the-new-action-that-revises-a-judgment.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-locate-the-new-action-that-revises-a-judgment",
+      "type": "choice",
+      "prompt": "“我原嫌班车多停一站太慢。看见三位老人从新站台就近上车，我改口说这站添得好。”什么最能解释改口？",
+      "options": [
+        "看见新站让老人就近上车。",
+        "我原来嫌车慢。",
+        "班车换了颜色。",
+        "班车取消了停靠。"
+      ],
+      "correct": 0,
+      "hint": "找最初抱怨之后出现的新事实。",
+      "feedback": "老人上车让叙述者看见增设站点的便利，原有抱怨本身不能解释改变。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-locate-the-new-action-that-revises-a-judgment.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-locate-the-new-action-that-revises-a-judgment",
+      "type": "choice",
+      "prompt": "小文反对在操场边设安静角，认为没人会去。一周后他主动给那里送书。补哪句最能连起前后态度？",
+      "options": [
+        "他听说附近开了书店。",
+        "他发现操场入口换了门牌。",
+        "他重申安静角肯定没人用。",
+        "他接连几天看见孩子们在角落里坐满一排读书。"
+      ],
+      "correct": 3,
+      "hint": "哪条信息直接修正了“没人会去”？",
+      "feedback": "接连有人使用安静角，推翻了原来的猜想，也能解释主动送书的举动。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-preserve-the-narrators-qualification-in-a-motive-summary.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-preserve-the-narrators-qualification-in-a-motive-summary",
+      "type": "choice",
+      "prompt": "“她把最后一块饼放回盘里，也许是想留给弟弟。”哪项概括忠实？",
+      "options": [
+        "她亲口说要留给弟弟。",
+        "她一定不喜欢吃饼。",
+        "她放回饼，叙述者猜她可能想留给弟弟。",
+        "弟弟拒绝了这块饼。"
+      ],
+      "correct": 2,
+      "hint": "动作和动机的确定程度不同。",
+      "feedback": "放回饼是明确动作，“也许”说明动机仅是推测，不能改写成她的自述。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-preserve-the-narrators-qualification-in-a-motive-summary.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-preserve-the-narrators-qualification-in-a-motive-summary",
+      "type": "choice",
+      "prompt": "甲段写“我猜阿迟关灯是为了看星星”，乙段追加阿迟的话“我怕灯光打扰楼下演出”。整理读书卡时怎样处理？",
+      "options": [
+        "把两种理由都当作他的原话。",
+        "写阿迟亲证为了看星星。",
+        "把关灯也写成没有发生。",
+        "把看星星记作先前猜测，把避免扰演记作本人解释。"
+      ],
+      "correct": 3,
+      "hint": "核对每种说法出自谁。",
+      "feedback": "前一解释带有“我猜”，后一解释来自阿迟本人，应区别信息来源。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-read-animal-personification-as-a-parallel-to-human-setting.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-read-animal-personification-as-a-parallel-to-human-setting",
+      "type": "choice",
+      "prompt": "新生独坐教室角落，望着窗外“那只麻雀缩在枝头，像个插不上话的新同学”。这处拟人有什么作用？",
+      "options": [
+        "介绍麻雀的科学分类。",
+        "说明新生养了麻雀。",
+        "借麻雀仿佛难以加入的样子映出新生的孤单。",
+        "证明麻雀能听懂课堂对话。"
+      ],
+      "correct": 2,
+      "hint": "留意新生和麻雀所处的位置。",
+      "feedback": "独坐和缩在枝头相呼应，“插不上话”赋予麻雀人的感受，映照新生处境。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-read-animal-personification-as-a-parallel-to-human-setting.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-read-animal-personification-as-a-parallel-to-human-setting",
+      "type": "choice",
+      "prompt": "主人公在搬家前舍不得旧院子。要用动物的拟人描写照应这种心情，哪句最合适？",
+      "options": [
+        "燕子的尾巴有分叉。",
+        "一只燕子从东飞到西。",
+        "燕子像个急着抢头彩的选手。",
+        "檐下的燕子绕了三圈，像在同老屋一扇扇窗子道别。"
+      ],
+      "correct": 3,
+      "hint": "既要有人的情感，又要贴合离别。",
+      "feedback": "“道别”把盘旋写成留恋告别的动作，与搬家前的不舍相照应。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-read-spatial-arrangement-as-part-of-a-characters-perspective.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-read-spatial-arrangement-as-part-of-a-characters-perspective",
+      "type": "choice",
+      "prompt": "“大人坐在高台上，我陷进矮凳里，仰了半天脖子，刚到嘴边的话又咽了回去。”哪项解读有依据？",
+      "options": [
+        "我因嗓子疼不能说话。",
+        "矮凳证明我年龄最小。",
+        "高台上的人一定生气了。",
+        "高低落差和仰视伴着欲言又止，显出拘谨。"
+      ],
+      "correct": 3,
+      "hint": "把身体姿势和说话反应合起来看。",
+      "feedback": "一高一低造成仰视，想说又停给出心理线索，其他原因没有交代。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-read-spatial-arrangement-as-part-of-a-characters-perspective.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-read-spatial-arrangement-as-part-of-a-characters-perspective",
+      "type": "choice",
+      "prompt": "要用座位和视线表现陌生感渐渐消退，哪段修改最有效？",
+      "options": [
+        "屋里摆着三把颜色不同的椅子。",
+        "她看不见对方，故事就结束了。",
+        "她始终低头，姐姐一直背对她。",
+        "起初她仰望高凳上的姐姐。姐姐搬来同高的凳子，两人平视，她慢慢打开话匣。"
+      ],
+      "correct": 3,
+      "hint": "注意前后视线和交谈有无共同变化。",
+      "feedback": "从仰视到平视的变化与逐渐愿意交谈相伴，表现了陌生感的缓解。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-read-the-time-scope-of-a-negotiated-family-arrangement.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-read-the-time-scope-of-a-negotiated-family-arrangement",
+      "type": "choice",
+      "prompt": "两队商定“周六上午红队用球场，午饭后蓝队接手”。哪条预约记录正确？",
+      "options": [
+        "上午红队，午饭后蓝队。",
+        "蓝队全天使用。",
+        "红队全天使用。",
+        "上午蓝队，午饭后红队。"
+      ],
+      "correct": 0,
+      "hint": "找交替使用的时间界线。",
+      "feedback": "午饭后才换到蓝队，不能把不同时间段写成全天独占。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-read-the-time-scope-of-a-negotiated-family-arrangement.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-read-the-time-scope-of-a-negotiated-family-arrangement",
+      "type": "choice",
+      "prompt": "甲提议“今天就撤展”，乙主张“再办一周”。最后双方同意“本周只撤临时展板，下周一归还展品”。会议纪要怎么写？",
+      "options": [
+        "本周撤临时展板，下周一归还展品。",
+        "所有物品一律保留一周不动。",
+        "下周一才开始撤临时展板。",
+        "今天撤完并归还全部展品。"
+      ],
+      "correct": 0,
+      "hint": "区分各自的提议和最终共同决定。",
+      "feedback": "最终约定拆成两步，时间和对象各不相同，早先任何单方意见都不能替代决议。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-separate-documentation-and-evaluation-in-a-character-catalogue.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-separate-documentation-and-evaluation-in-a-character-catalogue",
+      "type": "choice",
+      "prompt": "虚构小说《夜班》第三节写宋姨等最后一名学生上车才离开。按“出处、事件、评价”做人物卡，哪项齐全？",
+      "options": [
+        "第三节；车站；末班车。",
+        "《夜班》第三节；宋姨等学生上车；负责。",
+        "《夜班》；宋姨；第三节。",
+        "宋姨善良、认真、负责。"
+      ],
+      "correct": 1,
+      "hint": "检查能否回读原处、看见行动、理解评价。",
+      "feedback": "第一项既标出处，又写实际行为，并由行为归纳负责的特点。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-separate-documentation-and-evaluation-in-a-character-catalogue.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-separate-documentation-and-evaluation-in-a-character-catalogue",
+      "type": "choice",
+      "prompt": "两张人物卡按“出处、关键行动、特点”整理。甲为“《风筝》第2节；修好邻童的风筝；热心”。乙的原始记录是“《送信》第5节，阿良逐户核实重名收件人”。乙怎样补写方便比较？",
+      "options": [
+        "《送信》；好人；很细心。",
+        "《送信》第5节；逐户核实重名收件人；细致。",
+        "阿良；送信；第5节。",
+        "《风筝》第2节；阿良爱交朋友；热心。"
+      ],
+      "correct": 1,
+      "hint": "沿用甲卡相同栏目和顺序。",
+      "feedback": "出处具体到节，核实名字是典型行动，细致是有行动支撑的评价。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-track-the-recipient-and-meaning-of-a-brief-payment-detail.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-track-the-recipient-and-meaning-of-a-brief-payment-detail",
+      "type": "choice",
+      "prompt": "“青禾把八元车钱交给司机。叔叔说，这一路坐车真划算。”哪项属于实际支付行为？",
+      "options": [
+        "叔叔说划算。",
+        "青禾给司机八元。",
+        "司机夸青禾。",
+        "叔叔替青禾付钱。"
+      ],
+      "correct": 1,
+      "hint": "找出钱从谁手里交给了谁。",
+      "feedback": "“交给”标明青禾付款、司机收款，“划算”属于叔叔的评价。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-track-the-recipient-and-meaning-of-a-brief-payment-detail.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-track-the-recipient-and-meaning-of-a-brief-payment-detail",
+      "type": "choice",
+      "prompt": "“小海递给店员十元，店员找回两元。姐姐说这本子买得值。”分镜说明怎样写准确？",
+      "options": [
+        "小海先付款，店员再找零，姐姐作评价。",
+        "姐姐说值，说明她付了钱。",
+        "姐姐付十元，小海找零。",
+        "店员收了十二元，姐姐替他找零。"
+      ],
+      "correct": 0,
+      "hint": "区别付款、找回和评论。",
+      "feedback": "递钱和找回的方向相反，姐姐只表达看法，没有付钱动作。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-turn-a-margin-question-into-a-checkable-reading-prediction.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-turn-a-margin-question-into-a-checkable-reading-prediction",
+      "type": "choice",
+      "prompt": "小说开头“每到傍晚，空屋窗台上都会多出一只纸鹤”。哪条旁批能在后文用具体事件核对？",
+      "options": [
+        "放纸鹤的肯定是邻居。",
+        "小说是不是都很有趣？",
+        "纸鹤真有意思！",
+        "谁在傍晚放下纸鹤，下一次会被看见吗？"
+      ],
+      "correct": 3,
+      "hint": "从已知现象提出尚待验证的问题。",
+      "feedback": "纸鹤反复出现是依据，放置者与下次出现的情形都可以跟读核实。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-turn-a-margin-question-into-a-checkable-reading-prediction.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-turn-a-margin-question-into-a-checkable-reading-prediction",
+      "type": "choice",
+      "prompt": "“小牧收到一张没有署名的车票，日期正是奶奶生日。”要检验这两条线索是否相关，哪项旁批最有针对性？",
+      "options": [
+        "火车一共有几节车厢？",
+        "奶奶肯定亲手寄了票。",
+        "后文会不会交代寄票人和奶奶生日的关系？",
+        "作者平时爱旅行吗？"
+      ],
+      "correct": 2,
+      "hint": "让问题同时保留匿名车票和生日信息。",
+      "feedback": "第一问能引导读者查找寄票人及日期的联系，并未先把猜测当成结论。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-use-a-footnote-to-explain-a-characters-material-choice.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-use-a-footnote-to-explain-a-characters-material-choice",
+      "type": "choice",
+      "prompt": "小说写卖花人把旧报纸叠好带走。注释说“当地花摊常用旧报纸包花束”。哪项推断最有根据？",
+      "options": [
+        "他可能准备用来包花。",
+        "他打算收藏所有旧报纸。",
+        "他一定要去办报社。",
+        "他从不卖花。"
+      ],
+      "correct": 0,
+      "hint": "把人物的身份和注释中的用途联系起来。",
+      "feedback": "卖花人与花摊用纸的习惯吻合，可以推测实际用途，但无法断言其他计划。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-use-a-footnote-to-explain-a-characters-material-choice.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-use-a-footnote-to-explain-a-characters-material-choice",
+      "type": "choice",
+      "prompt": "“赶集前，阿婆特意留下几片宽叶。”旁注“集市上常用宽叶垫在篮底，免得熟果擦伤”。哪种解读恰当？",
+      "options": [
+        "注释给出护果的用途，能解释赶集前留叶的可能原因。",
+        "注释给出了当天的成交价。",
+        "留叶说明她想种一片树林。",
+        "注释证明阿婆已经卖完了全部水果。"
+      ],
+      "correct": 0,
+      "hint": "看注释能解释留叶还是售卖结果。",
+      "feedback": "垫篮护果是与物品和出行情境相合的生活依据，交易是否完成没有说明。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pep9-fiction-use-two-small-actions-to-imply-the-storys-theme.r394-zh-basic",
+      "topic": "chinese.pep9-fiction-use-two-small-actions-to-imply-the-storys-theme",
+      "type": "choice",
+      "prompt": "故事开头“老师把自己凳子分给站着听课的小林一半”。多年后哪一幕最能照应这个动作，表现善意传递？",
+      "options": [
+        "小林想起教室有几扇窗。",
+        "小林统计了教室的凳子。",
+        "当老师的小林往旁边挪了挪，给站着的孩子腾出半张凳子。",
+        "小林买了张大桌子。"
+      ],
+      "correct": 2,
+      "hint": "找出时间改变后相似的待人动作。",
+      "feedback": "昔日接受照顾的人如今主动让座，两个相隔多年的细节共同表现善意延续。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pep9-fiction-use-two-small-actions-to-imply-the-storys-theme.r394-zh-transfer",
+      "topic": "chinese.pep9-fiction-use-two-small-actions-to-imply-the-storys-theme",
+      "type": "choice",
+      "prompt": "微型小说想表现“信守约定”。哪组跨时段动作能让结尾回应开头？",
+      "options": [
+        "春天他在空花盆上写下“给你留一株”；秋天他抱着那盆开花的菊花敲响朋友家门。",
+        "春天他买花盆，秋天他改骑自行车。",
+        "春天他去赏花，秋天他又赞美花色。",
+        "春天他给朋友写信，秋天看了一场电影。"
+      ],
+      "correct": 0,
+      "hint": "要有承诺的痕迹和后来兑现的行动。",
+      "feedback": "花盆上的字留下约定，抱着同一盆菊花上门让读者看到兑现过程。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.pick-one-family-anecdote-that-supports-the-trait-and-remove-redundant-episodes.r394-zh-basic",
+      "topic": "chinese.pick-one-family-anecdote-that-supports-the-trait-and-remove-redundant-episodes",
+      "type": "choice",
+      "prompt": "想写姐姐很有耐心，哪件小事最能说明？",
+      "options": [
+        "她今天穿着运动鞋。",
+        "她喜欢蓝鞋带。",
+        "她有两双新鞋。",
+        "我总把鞋带绕反，她一遍遍放慢动作陪我练。"
+      ],
+      "correct": 3,
+      "hint": "找困难出现后她怎样做。",
+      "feedback": "反复出错时仍放慢动作陪练，能从行动看出耐心，鞋的样子说明不了这一点。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.pick-one-family-anecdote-that-supports-the-trait-and-remove-redundant-episodes.r394-zh-transfer",
+      "topic": "chinese.pick-one-family-anecdote-that-supports-the-trait-and-remove-redundant-episodes",
+      "type": "choice",
+      "prompt": "作文要写爸爸爱动脑筋解决小麻烦。篇幅只够留一个镜头，选哪个？",
+      "options": [
+        "他说自己最聪明。",
+        "他走过摆满抽屉的柜子。",
+        "他买了许多不同颜色的线。",
+        "他发现抽屉里的线总打结，就用空纸筒分开绕好。"
+      ],
+      "correct": 3,
+      "hint": "找出问题和想出的办法。",
+      "feedback": "线打结是具体麻烦，用纸筒分类绕线是针对性的办法，比自夸更能表现特点。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.place-a-question-next-to-the-passage-or-at-the-end-based-on-the-evidence-it-needs.r394-zh-basic",
+      "topic": "chinese.place-a-question-next-to-the-passage-or-at-the-end-based-on-the-evidence-it-needs",
+      "type": "choice",
+      "prompt": "第3段说“他把信塞进暗格”。你的疑问是“这里的暗格在柜子哪个部位？”写在哪儿方便回查？",
+      "options": [
+        "作者名字旁",
+        "文章标题的拼音上",
+        "第3段这句话旁",
+        "封底价格旁"
+      ],
+      "correct": 2,
+      "hint": "问题对应一个具体词。",
+      "feedback": "暗格出现在第3段，疑问贴近原句便于重读它前后的线索。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.place-a-question-next-to-the-passage-or-at-the-end-based-on-the-evidence-it-needs.r394-zh-transfer",
+      "topic": "chinese.place-a-question-next-to-the-passage-or-at-the-end-based-on-the-evidence-it-needs",
+      "type": "choice",
+      "prompt": "读完《一日小站》，甲问第2段“晨班”指哪班车，乙问作者怎样按早、中、晚组织全文。怎样放批注？",
+      "options": [
+        "都写在署名旁。",
+        "甲放第2段旁，乙放全文后。",
+        "都只放第2段“晨班”旁。",
+        "甲放全文后，乙只放第2段旁。"
+      ],
+      "correct": 1,
+      "hint": "比较回答问题需要读几处。",
+      "feedback": "甲针对局部用词，乙要联系三个时段的安排，写在全文后更合适。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.recover-what-a-question-pronoun-refers-to-before-trying-to-answer.r394-zh-basic",
+      "topic": "chinese.recover-what-a-question-pronoun-refers-to-before-trying-to-answer",
+      "type": "choice",
+      "prompt": "“风筝挂在树上，帽子落到地上。阿宁抬头指着风筝问，它怎么卡住了？”它指什么？",
+      "options": [
+        "阿宁",
+        "风筝",
+        "地面",
+        "帽子"
+      ],
+      "correct": 1,
+      "hint": "注意抬头和指向的对象。",
+      "feedback": "阿宁指着树上的风筝发问，卡住的对象是风筝。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.recover-what-a-question-pronoun-refers-to-before-trying-to-answer.r394-zh-transfer",
+      "topic": "chinese.recover-what-a-question-pronoun-refers-to-before-trying-to-answer",
+      "type": "choice",
+      "prompt": "“小船驶过浮标，船后的波纹慢慢散了。”读者想追问波纹，却只写“它为什么变淡了”。怎么补最清楚？",
+      "options": [
+        "小船为什么变淡了？",
+        "它在哪里？",
+        "船后的波纹为什么慢慢变淡了？",
+        "浮标为什么消失了？"
+      ],
+      "correct": 2,
+      "hint": "直接写出想研究的对象。",
+      "feedback": "补出波纹及其变化，其他读者就不会把它理解成船或浮标。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.separate-a-characters-plan-from-the-outcome-when-registering-an-unanswered-question.r394-zh-basic",
+      "topic": "chinese.separate-a-characters-plan-from-the-outcome-when-registering-an-unanswered-question",
+      "type": "choice",
+      "prompt": "“阿朵决定在日落前拼完地图。她刚拼好北边的一角。”哪项仍要等下文回答？",
+      "options": [
+        "她拼好了哪一角？",
+        "她能在日落前拼完吗？",
+        "她给自己定了什么时间？",
+        "她想拼什么？"
+      ],
+      "correct": 1,
+      "hint": "分开目标和已经完成的部分。",
+      "feedback": "文中只有决定和一角的进度，整幅地图是否按时完成还不知道。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.separate-a-characters-plan-from-the-outcome-when-registering-an-unanswered-question.r394-zh-transfer",
+      "topic": "chinese.separate-a-characters-plan-from-the-outcome-when-registering-an-unanswered-question",
+      "type": "choice",
+      "prompt": "故事写“阿南想把歌唱给外婆听。他拨出电话，铃声响了。”三栏卡按“打算、已发生、待查”填写，选哪份？",
+      "options": [
+        "外婆听完歌；外婆鼓掌；谁拨电话？",
+        "唱给外婆听；拨通呼叫并响铃；外婆听到歌了吗？",
+        "打算鼓掌；已经唱完；何时出门？",
+        "打算响铃；外婆已听歌；唱给谁听？"
+      ],
+      "correct": 1,
+      "hint": "响铃不等于已经接听。",
+      "feedback": "想唱是计划，拨号和响铃是已写明的事，外婆是否听到歌还要看后文。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.summarize-a-class-discussion-as-advice-for-the-person-who-will-act.r394-zh-basic",
+      "topic": "chinese.summarize-a-class-discussion-as-advice-for-the-person-who-will-act",
+      "type": "choice",
+      "prompt": "同学讨论花架摆放，一致同意先放窗边，因为光线好。能否放走廊还要问老师。给值日生的便条怎么写？",
+      "options": [
+        "老师已经同意放走廊。",
+        "建议先放光线好的窗边，走廊能否摆放等老师答复。",
+        "花架不必再管。",
+        "大家决定立刻搬进走廊。"
+      ],
+      "correct": 1,
+      "hint": "分清已经同意和还要请示。",
+      "feedback": "便条写清眼下可以做的事、理由和待确认的地点，没有替老师作决定。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.summarize-a-class-discussion-as-advice-for-the-person-who-will-act.r394-zh-transfer",
+      "topic": "chinese.summarize-a-class-discussion-as-advice-for-the-person-who-will-act",
+      "type": "choice",
+      "prompt": "班会同意晴天在树下朗读，每组五分钟；雨天改去哪儿尚未定。给领读员的建议哪项最有用？",
+      "options": [
+        "不管晴雨都去树下。",
+        "晴天在树下，每组读五分钟。雨天地点另商。",
+        "只说大家都爱读书。",
+        "雨天必须到礼堂，每组十分钟。"
+      ],
+      "correct": 1,
+      "hint": "领读员需要地点、用时和适用条件。",
+      "feedback": "晴天安排已有共识，雨天地点未定，应把两种情况分开交代。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.turn-a-story-margin-doubt-into-a-question-about-a-named-change.r394-zh-basic",
+      "topic": "chinese.turn-a-story-margin-doubt-into-a-question-about-a-named-change",
+      "type": "choice",
+      "prompt": "“早晨碗里的冰块还方方正正，中午只剩一汪水。”把旁批“怎么了”改成哪句更明确？",
+      "options": [
+        "碗里的冰块为什么到中午变成了水？",
+        "碗是什么时候买的？",
+        "谁喜欢方块？",
+        "为什么？"
+      ],
+      "correct": 0,
+      "hint": "补出什么东西和怎样变化。",
+      "feedback": "冰块是对象，变成水是变化，早晨到中午提供了定位线索。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.turn-a-story-margin-doubt-into-a-question-about-a-named-change.r394-zh-transfer",
+      "topic": "chinese.turn-a-story-margin-doubt-into-a-question-about-a-named-change",
+      "type": "choice",
+      "prompt": "“上周，图书车只停校门口。这周，它还开进了小区。”要追查服务范围的变化，哪问最准确？",
+      "options": [
+        "汽车为何有轮子？",
+        "图书车这周为什么新增小区这一站？",
+        "小区里住了多少人？",
+        "图书车为什么再也不去学校了？"
+      ],
+      "correct": 1,
+      "hint": "“还”说明增加，不是取消。",
+      "feedback": "新增小区站符合两周的差别，文中并未说取消校门口停靠。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.update-a-reading-question-log-with-a-next-evidence-step-and-a-verified-answer.r394-zh-basic",
+      "topic": "chinese.update-a-reading-question-log-with-a-next-evidence-step-and-a-verified-answer",
+      "type": "choice",
+      "prompt": "第4段写“阿北把种子装进布袋”，没说为什么不用纸袋。提问表怎样更新？",
+      "options": [
+        "已知用布袋，待查选择布袋的原因。",
+        "已知他没有装种子。",
+        "布袋和纸袋的问题全都解决。",
+        "已知布袋一定便宜。"
+      ],
+      "correct": 0,
+      "hint": "把用什么和为什么分成两格。",
+      "feedback": "第4段能核对袋子的种类，不能解释选择的理由，应保留后一问。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.update-a-reading-question-log-with-a-next-evidence-step-and-a-verified-answer.r394-zh-transfer",
+      "topic": "chinese.update-a-reading-question-log-with-a-next-evidence-step-and-a-verified-answer",
+      "type": "choice",
+      "prompt": "同伴在第2段找到开馆时间，却没找到提前关门的原因。末段提到一份临时通知。下次读书会的记录怎么写？",
+      "options": [
+        "只写“再读”，不留任何问题。",
+        "已核提前关门的全部原因。",
+        "已核开馆时间，接着查临时通知是否解释早关门。",
+        "临时通知一定写了下雨。"
+      ],
+      "correct": 2,
+      "hint": "记录要保留进度和下一步查找位置。",
+      "feedback": "时间有第2段支持，原因仍需查证，末段通知提供具体的查找方向。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.use-a-later-action-to-explain-why-a-story-character-stops-asking.r394-zh-basic",
+      "topic": "chinese.use-a-later-action-to-explain-why-a-story-character-stops-asking",
+      "type": "choice",
+      "prompt": "小雪问“节目单送到班里了吗？”走进教室，她看见每张课桌上都有节目单，就没再问。什么让她停下追问？",
+      "options": [
+        "她决定取消演出。",
+        "她看见课桌上都已有节目单。",
+        "她忘了班级在哪儿。",
+        "她知道谁印了节目单。"
+      ],
+      "correct": 1,
+      "hint": "找能直接回答是否送到的场景。",
+      "feedback": "每张桌上都有节目单足以说明已经送到，送件人是谁并未提到。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.use-a-later-action-to-explain-why-a-story-character-stops-asking.r394-zh-transfer",
+      "topic": "chinese.use-a-later-action-to-explain-why-a-story-character-stops-asking",
+      "type": "choice",
+      "prompt": "阿公说会请人把院里的长凳搬进屋。晚饭前，小圆看见长凳已在屋里，没再问。哪项解释最稳妥？",
+      "options": [
+        "她亲眼看见阿公独自搬凳。",
+        "看见长凳已搬进屋，但不知道是谁搬的。",
+        "长凳从未在院里放过。",
+        "一定是邻居搬的。"
+      ],
+      "correct": 1,
+      "hint": "看到结果和看到过程是两回事。",
+      "feedback": "位置变化解释了不再追问，故事并没有写出搬凳的人。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.use-actions-before-and-after-dialogue-to-check-who-is-posing-a-story-question.r394-zh-basic",
+      "topic": "chinese.use-actions-before-and-after-dialogue-to-check-who-is-posing-a-story-question",
+      "type": "choice",
+      "prompt": "“小禾要开窗，哥哥说风大，拦了她。后来小禾要画画，哥哥递来彩笔。”旁批问“哥哥为什么不让她做？”问的是哪件事？",
+      "options": [
+        "哥哥自己画画",
+        "小禾拿起彩笔",
+        "递给小禾彩笔",
+        "阻止小禾开窗"
+      ],
+      "correct": 3,
+      "hint": "找哥哥表示反对的那次动作。",
+      "feedback": "“拦了她”与开窗相连，递彩笔反而表示支持画画。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.use-actions-before-and-after-dialogue-to-check-who-is-posing-a-story-question.r394-zh-transfer",
+      "topic": "chinese.use-actions-before-and-after-dialogue-to-check-who-is-posing-a-story-question",
+      "type": "choice",
+      "prompt": "“甲说别挪棋子，乙仍把棋子移到角上。随后乙劝甲别收棋盘，甲还是收了。”想问第二次分歧中坚持行动的人，怎么写？",
+      "options": [
+        "乙为什么收起棋盘？",
+        "乙劝阻后，甲为什么仍收起棋盘？",
+        "甲劝阻后，乙为什么仍挪棋子？",
+        "他们为什么这样？"
+      ],
+      "correct": 1,
+      "hint": "第二次谁在劝，谁在做？",
+      "feedback": "第二次是乙劝、甲收，点明两人及收棋盘的动作才能定位分歧。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.write-a-reading-question-that-connects-a-characters-observation-to-their-next-choice.r394-zh-basic",
+      "topic": "chinese.write-a-reading-question-that-connects-a-characters-observation-to-their-next-choice",
+      "type": "choice",
+      "prompt": "小艾发现矮个同学看不见高处的通知，就提议把通知贴低些。哪项提问把发现和办法连起来？",
+      "options": [
+        "通知是谁写的？",
+        "墙是什么时候刷的？",
+        "看见矮个同学读不到通知，为什么让小艾想到降低张贴位置？",
+        "小艾喜欢什么颜色？"
+      ],
+      "correct": 2,
+      "hint": "同时说出遇到的困难和提出的做法。",
+      "feedback": "读不到高处的内容是困难，降低位置是针对它的办法，第一问保留了这层联系。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.write-a-reading-question-that-connects-a-characters-observation-to-their-next-choice.r394-zh-transfer",
+      "topic": "chinese.write-a-reading-question-that-connects-a-characters-observation-to-their-next-choice",
+      "type": "choice",
+      "prompt": "“小乐看见大家总把外形相同的水杯拿错。”文段到此为止。想继续追问他会怎样利用这一发现，哪句合适？",
+      "options": [
+        "他为什么已经买了新杯子？",
+        "小乐贴上的姓名标签是什么颜色？",
+        "小乐昨天几点回家？",
+        "发现相同的杯子容易拿错，小乐会想出什么区分办法？"
+      ],
+      "correct": 3,
+      "hint": "没有写出的办法要留作问题。",
+      "feedback": "第一问以拿错水杯为依据，保留办法未知的状态，其余具体做法不能由现有文字确定。",
+      "transfer": true
     }
   ]
 }

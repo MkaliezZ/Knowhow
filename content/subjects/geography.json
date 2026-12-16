@@ -240460,6 +240460,326 @@
       "feedback": "渡口可能迁移，城址也需核实。按年代和地点对照河道图，有助于分清变化发生在哪里。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "geography.compare-marine-station-seasonal-range-and-monthly-window.r394-mix-basic",
+      "topic": "geography.compare-marine-station-seasonal-range-and-monthly-window",
+      "type": "choice",
+      "prompt": "三站连续五个月的月均水温依次为甲18、20、25、21、19℃，乙22、23、24、23、22℃，丙16、19、23、20、14℃。哪站峰值最高，哪站最高与最低之差最大？",
+      "options": [
+        "峰值丙，温差乙",
+        "峰值乙，温差丙",
+        "峰值甲，温差甲",
+        "峰值甲，温差丙"
+      ],
+      "correct": 3,
+      "hint": "每站分别列出最高值和最高减最低的差。",
+      "feedback": "三站峰值依次为25、24、23℃，最大温差依次为7、2、9℃，两项第一名不同。",
+      "transfer": false
+    },
+    {
+      "id": "geography.compare-marine-station-seasonal-range-and-monthly-window.r394-mix-transfer",
+      "topic": "geography.compare-marine-station-seasonal-range-and-monthly-window",
+      "type": "choice",
+      "prompt": "海区调查把月均水温至少22℃的月份记为达标。三站六个月记录为甲21、22、28、20、21、19℃，乙22、23、24、22、21、20℃，丙20、21、23、26、24、21℃。达标月数最多的站比峰值最高的站多达标几个月？",
+      "options": [
+        "3个月",
+        "4个月",
+        "2个月",
+        "1个月"
+      ],
+      "correct": 2,
+      "hint": "等于22℃也要计入，峰值比较则只看最高月。",
+      "feedback": "甲峰值28℃最高，但仅2个月达标；乙有4个月，丙有3个月，乙比甲多2个月。",
+      "transfer": true
+    },
+    {
+      "id": "geography.compare-ocean-temperature-depth-gradients-over-unequal-intervals.r394-mix-basic",
+      "topic": "geography.compare-ocean-temperature-depth-gradients-over-unequal-intervals",
+      "type": "choice",
+      "prompt": "某海域100米、300米、900米深处的水温分别为23℃、17℃、8℃。从300米下到900米，平均每增加100米深度降温多少？",
+      "options": [
+        "1.5℃",
+        "6℃",
+        "9℃",
+        "3℃"
+      ],
+      "correct": 0,
+      "hint": "先算出这一层包含几个100米。",
+      "feedback": "这层厚600米，降温9℃，分摊到每100米为9除以6，即1.5℃。",
+      "transfer": false
+    },
+    {
+      "id": "geography.compare-ocean-temperature-depth-gradients-over-unequal-intervals.r394-mix-transfer",
+      "topic": "geography.compare-ocean-temperature-depth-gradients-over-unequal-intervals",
+      "type": "choice",
+      "prompt": "海水剖面甲层厚150米，水温从26℃降到20℃；乙层厚500米，从20℃降到10℃。哪项比较正确？",
+      "options": [
+        "甲乙每百米降温相同",
+        "乙总降温多，甲每百米降温多",
+        "乙两项都更大",
+        "甲总降温多，乙每百米降温多"
+      ],
+      "correct": 1,
+      "hint": "总温差与单位厚度的温差要分开求。",
+      "feedback": "甲、乙总降温分别为6℃和10℃，按每百米计算分别为4℃和2℃。",
+      "transfer": true
+    },
+    {
+      "id": "geography.compare-sea-arch-connection-with-cliff-retreat-platform.r394-mix-basic",
+      "topic": "geography.compare-sea-arch-connection-with-cliff-retreat-platform",
+      "type": "choice",
+      "prompt": "海蚀拱桥的岩体上部保留，洞口贯通两侧。岸边某岩体下方可从一侧透过洞口望见另一侧海面，上方仍有连续岩石。最符合哪种形态？",
+      "options": [
+        "崖前平坦岩台",
+        "只有一端开口的海蚀穴",
+        "独立且没有孔洞的岩柱",
+        "海蚀拱桥"
+      ],
+      "correct": 3,
+      "hint": "同时看孔洞是否贯通和顶部是否完整。",
+      "feedback": "上下结构与开口情况同时符合拱桥特征，单侧洞穴没有贯通。",
+      "transfer": false
+    },
+    {
+      "id": "geography.compare-sea-arch-connection-with-cliff-retreat-platform.r394-mix-transfer",
+      "topic": "geography.compare-sea-arch-connection-with-cliff-retreat-platform",
+      "type": "choice",
+      "prompt": "一段海岸记录中，甲处低潮露出一片贴着崖脚向海缓倾的宽岩面；乙处岩壁凹入，尽头封闭。哪条说明最准确？",
+      "options": [
+        "甲处是崖前平台，乙处尚无洞穴贯通证据",
+        "甲处为封闭洞穴，乙处为宽平台",
+        "甲乙均为贯通的海蚀拱桥",
+        "乙处已能由洞口穿过整座岩体"
+      ],
+      "correct": 0,
+      "hint": "平台看岩面，拱桥看洞口能否通到另一侧。",
+      "feedback": "甲的连续缓倾岩面符合平台特征，乙的凹穴有封闭尽头，不能按贯通拱桥登记。",
+      "transfer": true
+    },
+    {
+      "id": "geography.compare-segment-grades-and-route-grade-on-a-switchback-profile.r394-mix-basic",
+      "topic": "geography.compare-segment-grades-and-route-grade-on-a-switchback-profile",
+      "type": "choice",
+      "prompt": "一段坡道全程上行，前300米水平距离升高9米，后100米水平距离升高7米。坡度按升高量除以水平距离计算，全程平均坡度是多少？",
+      "options": [
+        "5%",
+        "4%",
+        "3%",
+        "7%"
+      ],
+      "correct": 1,
+      "hint": "两段长度不同，要先把高差和水平距离各自合计。",
+      "feedback": "全程升高16米、水平距离400米，平均坡度4%。直接平均两段百分比会忽略长度。",
+      "transfer": false
+    },
+    {
+      "id": "geography.compare-segment-grades-and-route-grade-on-a-switchback-profile.r394-mix-transfer",
+      "topic": "geography.compare-segment-grades-and-route-grade-on-a-switchback-profile",
+      "type": "choice",
+      "prompt": "甲路线前半段水平200米升高4米，后半段水平200米升高20米。乙路线全程均匀上升，水平300米升高21米。哪条全程平均坡度更大，哪条包含更陡的路段？",
+      "options": [
+        "甲全程平均更大，乙局部更陡",
+        "乙的全程和局部都更陡",
+        "乙全程平均更大，甲局部更陡",
+        "两条全程平均坡度相同"
+      ],
+      "correct": 2,
+      "hint": "逐段用升高量除以水平距离，再对照全程比值。",
+      "feedback": "甲平均6%，后段10%；乙各处均为7%。因此乙平均坡度更大，甲最陡路段更陡。",
+      "transfer": true
+    },
+    {
+      "id": "geography.compare-tidal-inundation-duration-at-two-shore-elevations.r394-mix-basic",
+      "topic": "geography.compare-tidal-inundation-duration-at-two-shore-elevations",
+      "type": "choice",
+      "prompt": "岩台标高1.4米，规定水位严格高于台面才记浸水。潮位先在1.4米保持30分钟，再在1.8米保持45分钟，最后在1.2米保持25分钟。合计浸水多久？",
+      "options": [
+        "45分钟",
+        "70分钟",
+        "75分钟",
+        "100分钟"
+      ],
+      "correct": 0,
+      "hint": "恰好与台面齐平的时段不计。",
+      "feedback": "只有1.8米高于1.4米，持续45分钟，另外两段都不满足判据。",
+      "transfer": false
+    },
+    {
+      "id": "geography.compare-tidal-inundation-duration-at-two-shore-elevations.r394-mix-transfer",
+      "topic": "geography.compare-tidal-inundation-duration-at-two-shore-elevations",
+      "type": "choice",
+      "prompt": "同一潮位记录显示，水位0.6米持续1小时，1.3米持续2小时，2.1米持续半小时。甲、乙两处礁面标高分别为1米和1.8米，水位高于各自标高就算浸水。甲比乙多浸水多久？",
+      "options": [
+        "1.5小时",
+        "2小时",
+        "2.5小时",
+        "半小时"
+      ],
+      "correct": 1,
+      "hint": "两处同时浸水的时段在相减时会抵消。",
+      "feedback": "甲浸水2.5小时，乙浸水0.5小时，差值来自1.3米的两小时。",
+      "transfer": true
+    },
+    {
+      "id": "geography.distinguish-coastal-reservoir-annual-supply-from-storage-capacity.r394-mix-basic",
+      "topic": "geography.distinguish-coastal-reservoir-annual-supply-from-storage-capacity",
+      "type": "choice",
+      "prompt": "滨海水库最大蓄水容量为600万立方米，去年全年累计向城市供水900万立方米，中途有来水补充。为什么这两个数字可以同时成立？",
+      "options": [
+        "900万立方米一定同时存放在库内",
+        "容量表示城市全年用水量",
+        "累计供水量不可能超过容量",
+        "供水量可累加多次出水，容量表示一次最多可蓄多少"
+      ],
+      "correct": 3,
+      "hint": "一个量描述某时刻的上限，另一个跨越全年。",
+      "feedback": "水库在供水后又可接收补水，全年累计供水量可以超过最大蓄水容量。",
+      "transfer": false
+    },
+    {
+      "id": "geography.distinguish-coastal-reservoir-annual-supply-from-storage-capacity.r394-mix-transfer",
+      "topic": "geography.distinguish-coastal-reservoir-annual-supply-from-storage-capacity",
+      "type": "choice",
+      "prompt": "甲水库容量为1200万立方米，去年供水1800万立方米；乙水库容量为1500万立方米，去年供水1200万立方米。两库合计供水中甲占多大比例？",
+      "options": [
+        "约67%",
+        "60%",
+        "约44%",
+        "40%"
+      ],
+      "correct": 1,
+      "hint": "只汇总两库在去年实际供出的水量。",
+      "feedback": "全年合计供水3000万立方米，甲供水1800万立方米，占60%。容量不进入这项计算。",
+      "transfer": true
+    },
+    {
+      "id": "geography.distinguish-dune-slip-face-wind-direction-from-chain-orientation.r394-mix-basic",
+      "topic": "geography.distinguish-dune-slip-face-wind-direction-from-chain-orientation",
+      "type": "choice",
+      "prompt": "某新月形沙丘西侧坡面较缓，东侧较陡。按迎风坡缓、背风坡陡的特征，表示风吹去方向的箭头应怎样画？",
+      "options": [
+        "由北指向南",
+        "由西指向东",
+        "由南指向北",
+        "由东指向西"
+      ],
+      "correct": 1,
+      "hint": "箭头从来风一侧指向背风一侧。",
+      "feedback": "西坡缓，是迎风坡，风越过沙丘吹向东侧较陡的背风坡。",
+      "transfer": false
+    },
+    {
+      "id": "geography.distinguish-dune-slip-face-wind-direction-from-chain-orientation.r394-mix-transfer",
+      "topic": "geography.distinguish-dune-slip-face-wind-direction-from-chain-orientation",
+      "type": "choice",
+      "prompt": "一张旋转过的沙丘图上，指北针指向纸面右边。沙丘缓坡在纸面下方，陡坡在纸面上方。风从缓坡吹向陡坡，其真实方向是什么？",
+      "options": [
+        "从南向北",
+        "从西向东",
+        "从北向南",
+        "从东向西"
+      ],
+      "correct": 3,
+      "hint": "当北在纸面右边，顺时针转90度就是东。",
+      "feedback": "纸面下方对应东，上方对应西，从图下吹向图上即由东向西。",
+      "transfer": true
+    },
+    {
+      "id": "geography.infer-river-cutoff-from-a-connected-bend-and-an-isolated-oxbow.r394-mix-basic",
+      "topic": "geography.infer-river-cutoff-from-a-connected-bend-and-an-isolated-oxbow",
+      "type": "choice",
+      "prompt": "河流在甲处弯成马蹄形，水沿弯道从上游连续流向下游；乙处旧弯道两端都已与主河槽分离，形成弯月形湖泊。哪项分类合适？",
+      "options": [
+        "两处都是河曲",
+        "两处都是牛轭湖",
+        "甲为河曲，乙为牛轭湖",
+        "甲为牛轭湖，乙为河曲"
+      ],
+      "correct": 2,
+      "hint": "形状相似时，重点看是否还承担主河道的水流。",
+      "feedback": "甲仍是连续河段，乙由被截离的旧弯道形成，符合牛轭湖特征。",
+      "transfer": false
+    },
+    {
+      "id": "geography.infer-river-cutoff-from-a-connected-bend-and-an-isolated-oxbow.r394-mix-transfer",
+      "topic": "geography.infer-river-cutoff-from-a-connected-bend-and-an-isolated-oxbow",
+      "type": "choice",
+      "prompt": "某河段档案有三张无日期草图。甲图主流已经走捷径，原弯道两端封闭成湖；乙图主流仍绕大弯，颈部陆地连续；丙图颈部刚被冲开，旧弯道仍与新河槽连通。按一次裁弯成湖过程，应如何排序？",
+      "options": [
+        "丙、乙、甲",
+        "乙、甲、丙",
+        "甲、乙、丙",
+        "乙、丙、甲"
+      ],
+      "correct": 3,
+      "hint": "先找颈部未被冲开的阶段，再看旧弯道何时完全分离。",
+      "feedback": "先有连续河曲，随后颈部开通，最后旧弯道被截离为湖，对应乙、丙、甲。",
+      "transfer": true
+    },
+    {
+      "id": "geography.read-three-dated-shorelines-with-local-gain-and-loss.r394-mix-basic",
+      "topic": "geography.read-three-dated-shorelines-with-local-gain-and-loss",
+      "type": "choice",
+      "prompt": "海岸距固定陆上基点越远表示越向海。甲段三期距离依次为40、75、60米，乙段为90、70、50米。三期中两段分别怎样变化？",
+      "options": [
+        "甲先向海后向陆，乙持续向陆",
+        "甲持续向陆，乙持续向海",
+        "甲持续向海，乙先向陆后向海",
+        "两段都先向海后向陆"
+      ],
+      "correct": 0,
+      "hint": "相邻两期各比一次，距离增大表示向海。",
+      "feedback": "甲先增加35米再减少15米，乙两次都减少20米，两段后期都向陆移动。",
+      "transfer": false
+    },
+    {
+      "id": "geography.read-three-dated-shorelines-with-local-gain-and-loss.r394-mix-transfer",
+      "topic": "geography.read-three-dated-shorelines-with-local-gain-and-loss",
+      "type": "choice",
+      "prompt": "同一基准下向海为正。甲岸段第一期到第二期向海推进45米，随后向陆退回30米；乙岸段先向陆退10米，再向海推进35米。哪段从第一期到第三期净推进更多？",
+      "options": [
+        "甲多30米",
+        "乙多20米",
+        "乙多10米",
+        "甲多10米"
+      ],
+      "correct": 2,
+      "hint": "后退量要扣掉，再比较净变化。",
+      "feedback": "甲净推进15米，乙净推进25米，所以乙多10米。单看最大一次推进会得出不同判断。",
+      "transfer": true
+    },
+    {
+      "id": "geography.separate-coastal-climate-stations-from-basin-salinity-evidence.r394-mix-basic",
+      "topic": "geography.separate-coastal-climate-stations-from-basin-salinity-evidence",
+      "type": "choice",
+      "prompt": "甲湾沿岸代表站少雨且蒸发强，入海河流少，湾口狭窄。乙湾气候相近但有多条大河注入。要专门比较两湾河流带来的淡水补给，应优先查什么？",
+      "options": [
+        "沿海各河流的干流长度",
+        "湾口两侧港口的吞吐量",
+        "海岸线上灯塔的数量",
+        "同一年度汇入各湾的河流径流总量"
+      ],
+      "correct": 3,
+      "hint": "淡水补给要看实际流进湾内的水量。",
+      "feedback": "河流条数只能提供线索，统计同一年注入两湾的径流量才能比较河流淡水输入。",
+      "transfer": false
+    },
+    {
+      "id": "geography.separate-coastal-climate-stations-from-basin-salinity-evidence.r394-mix-transfer",
+      "topic": "geography.separate-coastal-climate-stations-from-basin-salinity-evidence",
+      "type": "choice",
+      "prompt": "两座海湾多年降水量和河流注入量相近，甲湾盐度较高。地图显示甲湾出口窄、乙湾出口宽。有同学据此断定甲湾盐度高只因出口窄。怎样补查更可靠？",
+      "options": [
+        "只比较两湾海岸线长度",
+        "用湾口宽度直接当作实际换水量",
+        "核对两湾蒸发强度、与外海交换的水量及外海盐度",
+        "用一场降雨替代多年水量记录"
+      ],
+      "correct": 2,
+      "hint": "地图能显示通道形态，不能直接给出交换强度和水体性质。",
+      "feedback": "蒸发会改变水盐比例，海水交换的影响还取决于水量和盐度。单凭出口宽窄不能认定唯一原因。",
+      "transfer": true
     }
   ]
 }

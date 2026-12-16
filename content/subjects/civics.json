@@ -134972,6 +134972,806 @@
       ],
       "correct": 2,
       "feedback": "库存可以暂时弥补供应缺口，维持这段时间的生产。"
+    },
+    {
+      "id": "civics.apply-a-queue-boundary-to-protect-the-person-at-a-service-window.r394-mix-basic",
+      "topic": "civics.apply-a-queue-boundary-to-protect-the-person-at-a-service-window",
+      "type": "choice",
+      "prompt": "校园卡补办点规定，工作人员举起绿牌才可越过等候线。前面的人还在低声核对住址，绿牌没举起。下一位该怎么做？",
+      "options": [
+        "先把自己的材料放到对方表格上",
+        "跟到桌边看前一位怎样填写",
+        "留在线后，等绿牌举起再上前",
+        "站在线内侧提醒前面的人说大声些"
+      ],
+      "correct": 2,
+      "hint": "排在第一位和得到上前提示是两件事。",
+      "feedback": "绿牌没举起，仍应在线后留出距离，让前一位安心核对个人资料。",
+      "transfer": false
+    },
+    {
+      "id": "civics.apply-a-queue-boundary-to-protect-the-person-at-a-service-window.r394-mix-transfer",
+      "topic": "civics.apply-a-queue-boundary-to-protect-the-person-at-a-service-window",
+      "type": "choice",
+      "prompt": "社团面谈室门口写着“灯亮后，名单上的下一位单独进入”。灯亮了，小东排第一，小玲排第二，想陪他看看问题。哪种安排恰当？",
+      "options": [
+        "小玲先进去问问题，小东等第二次亮灯",
+        "小东进门，小玲越线在门边听",
+        "两人同时进入，小玲只听不说",
+        "小东独自进入，小玲在线后等下一次亮灯"
+      ],
+      "correct": 3,
+      "hint": "同时核对先后顺序、人数和等候位置。",
+      "feedback": "亮灯只邀请下一位，小东进入后，小玲仍在线后等待，能给面谈者留出私人空间。",
+      "transfer": true
+    },
+    {
+      "id": "civics.distinguish-self-monitoring-from-external-reminders-under-the-same-rule.r394-mix-basic",
+      "topic": "civics.distinguish-self-monitoring-from-external-reminders-under-the-same-rule",
+      "type": "choice",
+      "prompt": "球场约定用完球要放回球筐。小竹走到门口自己想起没还球，转身放回。谁都没有提醒她。这体现了什么？",
+      "options": [
+        "按约定自我纠正",
+        "接受同伴催促后改正",
+        "按广播提示归还",
+        "临时改变了归还规则"
+      ],
+      "correct": 0,
+      "hint": "看看她因为什么转身。",
+      "feedback": "小竹自己想起并完成归还，体现了按已有约定约束自己的行为。",
+      "transfer": false
+    },
+    {
+      "id": "civics.distinguish-self-monitoring-from-external-reminders-under-the-same-rule.r394-mix-transfer",
+      "topic": "civics.distinguish-self-monitoring-from-external-reminders-under-the-same-rule",
+      "type": "choice",
+      "prompt": "美术室约定离开前擦净画桌。上周老师提醒后小岚才擦桌，这周她离开时主动检查并擦掉颜料。两次行动的直接原因依次是什么？",
+      "options": [
+        "两次都由同伴代办",
+        "两次都是老师提醒",
+        "外部提醒、自我检查",
+        "自我检查、外部提醒"
+      ],
+      "correct": 2,
+      "hint": "规则没变，留意谁先发现问题。",
+      "feedback": "第一次有老师提醒，第二次由小岚主动检查，说明同一约定可以通过不同方式落实。",
+      "transfer": true
+    },
+    {
+      "id": "civics.filter-online-reading-for-a-task-without-narrowing-to-one-view.r394-mix-basic",
+      "topic": "civics.filter-online-reading-for-a-task-without-narrowing-to-one-view",
+      "type": "choice",
+      "prompt": "网上调查是否增开校园接驳车。甲帖附候车人数记录，乙帖附空座率统计并反对加车，丙帖评选车身颜色。先保留哪些材料？",
+      "options": [
+        "甲和乙",
+        "只保留讨论颜色的丙",
+        "乙和丙",
+        "只保留支持加车的甲"
+      ],
+      "correct": 0,
+      "hint": "候车需求和现有座位利用情况都与加车有关。",
+      "feedback": "甲乙虽有不同侧重，都能帮助判断运力是否足够，车身颜色偏离问题。",
+      "transfer": false
+    },
+    {
+      "id": "civics.filter-online-reading-for-a-task-without-narrowing-to-one-view.r394-mix-transfer",
+      "topic": "civics.filter-online-reading-for-a-task-without-narrowing-to-one-view",
+      "type": "choice",
+      "prompt": "网上十篇赞成周末开放球场的文章都转载同一份问卷，另有一篇反对文章附周末场地维护表。应怎样整理？",
+      "options": [
+        "只留反对文章，删去学生需求",
+        "标出问卷的共同来源，另核实维护时段",
+        "算作十份独立问卷，忽略维护表",
+        "按文章点赞数代替开放条件"
+      ],
+      "correct": 1,
+      "hint": "转发次数不等于独立资料份数。",
+      "feedback": "同一问卷只提供一组调查证据，维护表能帮助了解时间限制，两者都值得查证。",
+      "transfer": true
+    },
+    {
+      "id": "civics.find-the-unsupported-stage-in-a-public-class-decision.r394-mix-basic",
+      "topic": "civics.find-the-unsupported-stage-in-a-public-class-decision",
+      "type": "choice",
+      "prompt": "班务栏写着周一提出换座办法、周二各组说了理由，之后就没有新记录。想知道最后采用哪种办法，还要找什么？",
+      "options": [
+        "各组发言用了几分钟",
+        "写明最后决定和开始日期的公告",
+        "周一提交的第一份草稿",
+        "周二讨论用的座位图"
+      ],
+      "correct": 1,
+      "hint": "讨论过不一定代表已经选定。",
+      "feedback": "最后的公告要能说明选了哪种办法、从哪天开始，前两次记录没有这些信息。",
+      "transfer": false
+    },
+    {
+      "id": "civics.find-the-unsupported-stage-in-a-public-class-decision.r394-mix-transfer",
+      "topic": "civics.find-the-unsupported-stage-in-a-public-class-decision",
+      "type": "choice",
+      "prompt": "班上周一预告要选运动会口号，周五公布了选中的一句。同学想知道大家怎样从三句中选出这一句。哪份材料最有用？",
+      "options": [
+        "当时比较三句口号和投票的记录",
+        "获选口号的放大海报",
+        "下次班会的座位表",
+        "运动会结束后的班级合照"
+      ],
+      "correct": 0,
+      "hint": "找找预告和结果之间发生了什么。",
+      "feedback": "比较和投票记录能补上形成决定的过程，单看获选海报只能知道结果。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-ask-an-election-followup-that-tests-the-proposed-service.r394-mix-basic",
+      "topic": "civics.fivefour4-class-ask-an-election-followup-that-tests-the-proposed-service",
+      "type": "choice",
+      "prompt": "候选人计划每周在操场带大家做一次集体游戏。最近常下雨，学校又规定雨天不能用操场。哪句提问最能帮他完善计划？",
+      "options": [
+        "你想给游戏取什么名字",
+        "你自己最喜欢哪款游戏",
+        "上周你见到几把雨伞",
+        "碰上下雨，你准备怎样改时间或更换活动地点"
+      ],
+      "correct": 3,
+      "hint": "问题要对准操场暂时不能用的困难。",
+      "feedback": "问清下雨时的替代安排，大家才能判断这项每周服务能否持续。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-ask-an-election-followup-that-tests-the-proposed-service.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-ask-an-election-followup-that-tests-the-proposed-service",
+      "type": "choice",
+      "prompt": "候选人答应每天放学收集同学建议。有人放学要赶校车，没时间当面说。哪句追问能帮助改进计划？",
+      "options": [
+        "赶车的同学还能在什么时候、用什么办法提建议",
+        "你平时坐哪一班校车",
+        "你最喜欢听谁的建议",
+        "你能把介绍再念一遍吗"
+      ],
+      "correct": 0,
+      "hint": "让来不及当面说的同学也能参与。",
+      "feedback": "问清别的时段和方式，能看出计划是否照顾到赶车的同学。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-check-a-role-promise-against-time-and-service.r394-mix-basic",
+      "topic": "civics.fivefour4-class-check-a-role-promise-against-time-and-service",
+      "type": "choice",
+      "prompt": "班级植物角需要有人周四早读前给一组和二组发观察卡。小松只有周四早读前能到。哪条承诺最合适？",
+      "options": [
+        "每天午休给全校发卡",
+        "周四早读前把卡送给一组和二组",
+        "周四放学后只给二组发卡",
+        "周五早读后给一组发卡"
+      ],
+      "correct": 1,
+      "hint": "把时间和要服务的小组一起核对。",
+      "feedback": "周四早读前送给两组，同时符合到岗时间和两个组的需要，承诺能按现有安排落实。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-check-a-role-promise-against-time-and-service.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-check-a-role-promise-against-time-and-service",
+      "type": "choice",
+      "prompt": "校报要在周二和周五午间分别送到四个小组。晴晴周二有空，小川周五有空。两人怎样合作最可靠？",
+      "options": [
+        "晴晴周二、小川周五，各送齐四组",
+        "两人周五各送两组，周二不送",
+        "晴晴包两天，小川只周五来看",
+        "小川包周二，晴晴包周五"
+      ],
+      "correct": 0,
+      "hint": "按两天各自可到岗的人来安排。",
+      "feedback": "两人各承担自己有空的一天，并且当日送齐四组，既不漏时间也不漏对象。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-check-rotation-opportunity-separately-from-work-completed.r394-mix-basic",
+      "topic": "civics.fivefour4-class-check-rotation-opportunity-separately-from-work-completed",
+      "type": "choice",
+      "prompt": "四人轮流做气象角记录员。小禾、小宇已做过，小嘉明天轮到，小石还没排过。现在谁最需要补排机会？",
+      "options": [
+        "小嘉",
+        "小禾",
+        "小石",
+        "小宇"
+      ],
+      "correct": 2,
+      "hint": "区分还没轮到和还没排上。",
+      "feedback": "小嘉已有明天的安排，小石尚无岗位时间，需为他补排。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-check-rotation-opportunity-separately-from-work-completed.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-check-rotation-opportunity-separately-from-work-completed",
+      "type": "choice",
+      "prompt": "周一原定阿青播报，因请假由阿宁代播；周二阿青补播。怎样填写“实际播报人”一栏？",
+      "options": [
+        "两天都写阿青",
+        "两天都写阿宁",
+        "周一留空，周二写两人",
+        "周一阿宁，周二阿青"
+      ],
+      "correct": 3,
+      "hint": "按当天真正完成任务的人填写。",
+      "feedback": "周一阿宁完成代播，周二阿青完成补播，实际记录应与原计划分开。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-connect-a-shared-experience-to-an-observed-class-change.r394-mix-basic",
+      "topic": "civics.fivefour4-class-connect-a-shared-experience-to-an-observed-class-change",
+      "type": "choice",
+      "prompt": "班史要写一件事和随后的变化，哪句最完整？",
+      "options": [
+        "水杯架在教室门边",
+        "我们给水杯格贴上姓名后，拿错杯子的次数从每周四次降到一次",
+        "星期二大家都带了水杯",
+        "我很喜欢新贴纸的颜色"
+      ],
+      "correct": 1,
+      "hint": "既找大家做的事，也找后来能看见的变化。",
+      "feedback": "贴姓名是具体行动，拿错次数前后对比展示了随后出现的变化。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-connect-a-shared-experience-to-an-observed-class-change.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-connect-a-shared-experience-to-an-observed-class-change",
+      "type": "choice",
+      "prompt": "照片拍到全班在操场给接力赛练习画交接区。想说明后来交接更顺利，补哪份记录合适？",
+      "options": [
+        "相册封面上画了几根接力棒",
+        "画线时共用了两盒彩笔",
+        "当天来操场的同学穿什么颜色",
+        "同样十次交接中，掉棒由三次变为一次"
+      ],
+      "correct": 3,
+      "hint": "看看哪些数字能比较交接动作。",
+      "feedback": "在同样次数的交接中比较掉棒次数，可以具体说明练习前后的表现。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-correct-an-election-notice-and-reach-earlier-readers.r394-mix-basic",
+      "topic": "civics.fivefour4-class-correct-an-election-notice-and-reach-earlier-readers",
+      "type": "choice",
+      "prompt": "原公告说班委竞选在音乐室，现改到美术室，时间仍是周二午间。哪条更正最清楚？",
+      "options": [
+        "周二请去新地方",
+        "地点变了，时间照旧",
+        "音乐室另有安排，大家猜猜去哪儿",
+        "周二午间竞选改在美术室，原音乐室安排取消"
+      ],
+      "correct": 3,
+      "hint": "读者单看新通知，也要知道何时去哪里。",
+      "feedback": "清楚说明原地点已取消，并写明日期、时段和新地点，可以减少走错的情况。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-correct-an-election-notice-and-reach-earlier-readers.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-correct-an-election-notice-and-reach-earlier-readers",
+      "type": "choice",
+      "prompt": "原竞选通知发在班级群，还给几名不上网的同学发了纸条。报名截止日提前，怎样让看到旧通知的人都知道？",
+      "options": [
+        "只改自己手上的纸条",
+        "群里更正，另给拿过纸条的同学换新条并确认收到",
+        "只在群里发一张新图",
+        "只告诉还没看过通知的同学"
+      ],
+      "correct": 1,
+      "hint": "找齐收到旧消息的两类人。",
+      "feedback": "群消息和纸条都要更新，确认旧纸条的接收者知情，才不容易漏人。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-distinguish-a-meeting-agenda-from-a-proposal-for-choice.r394-mix-basic",
+      "topic": "civics.fivefour4-class-distinguish-a-meeting-agenda-from-a-proposal-for-choice",
+      "type": "choice",
+      "prompt": "班会要决定午间活动。“先听介绍，再举手表决”和“周三午间下棋”分别属于什么？",
+      "options": [
+        "两条都是会议步骤",
+        "活动方案和会议步骤",
+        "两条都是最后决定",
+        "会议步骤和活动方案"
+      ],
+      "correct": 3,
+      "hint": "一个说怎样开会，一个说打算做什么。",
+      "feedback": "听介绍、表决是会议步骤，周三下棋是等大家比较的活动提议。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-distinguish-a-meeting-agenda-from-a-proposal-for-choice.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-distinguish-a-meeting-agenda-from-a-proposal-for-choice",
+      "type": "choice",
+      "prompt": "班会材料写着“甲方案开故事会，乙方案办谜语会”，却没写大家如何决定。补上哪一句最有用？",
+      "options": [
+        "两组依次说明方案，大家提问后投票",
+        "再添一个唱歌会的方案",
+        "谜语会可以用彩色卡片",
+        "故事会可准备三本书"
+      ],
+      "correct": 0,
+      "hint": "方案已经有了，还缺比较和选择的办法。",
+      "feedback": "说明、提问和投票交代了共同选择的步骤，增加活动内容不能补齐步骤。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-give-an-actionable-reminder-and-offer-a-repair.r394-mix-basic",
+      "topic": "civics.fivefour4-class-give-an-actionable-reminder-and-offer-a-repair",
+      "type": "choice",
+      "prompt": "同桌刚把湿雨伞放在共用坐垫上。哪句话既友善又能马上解决问题？",
+      "options": [
+        "以后有空再想想这件事吧",
+        "算了，等下一个人自己收拾",
+        "伞上的水滴到垫子上了，我们把伞挪到伞架，再擦干垫子吧",
+        "你怎么每次都这样"
+      ],
+      "correct": 2,
+      "hint": "说清眼前发生了什么，再提出能马上做的事。",
+      "feedback": "指出滴水和具体位置，再一起挪伞、擦垫子，给同伴留下改正机会。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-give-an-actionable-reminder-and-offer-a-repair.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-give-an-actionable-reminder-and-offer-a-repair",
+      "type": "choice",
+      "prompt": "小组画报明天展示，小乐发现伙伴把另一位同学的名字写错了。怎样提醒最合适？",
+      "options": [
+        "反正明天才展示，先别管",
+        "这里的“林”写成了“琳”，我们对照名单改一下吧",
+        "你总是把事情搞错",
+        "等大家看完再说是谁写错的"
+      ],
+      "correct": 1,
+      "hint": "提醒要指向可以改的地方。",
+      "feedback": "说出具体错字和校对方法，能及时改正，也不会给同伴贴标签。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-keep-a-consistent-criterion-when-comparing-candidates.r394-mix-basic",
+      "topic": "civics.fivefour4-class-keep-a-consistent-criterion-when-comparing-candidates",
+      "type": "choice",
+      "prompt": "大家约好选播音员先看读音清楚，再看能否准时到岗。哪两份资料符合这两条标准？",
+      "options": [
+        "候选人的身高和跑步时间",
+        "海报颜色和报名顺序",
+        "朋友数量和书包大小",
+        "同一段试读的录音和到岗时间记录"
+      ],
+      "correct": 3,
+      "hint": "每条标准各找一份对应记录。",
+      "feedback": "听同一段试读能比较清晰度，到岗记录能核对准时情况。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-keep-a-consistent-criterion-when-comparing-candidates.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-keep-a-consistent-criterion-when-comparing-candidates",
+      "type": "choice",
+      "prompt": "选器材员要求能清点和归还球拍。甲乙都能清点，只有甲交了归还记录，乙还没机会试。如何公平比较？",
+      "options": [
+        "让两人用同一套球拍按相同步骤试归还",
+        "直接认定乙不会归还",
+        "改看谁买过更多球拍",
+        "让甲单独再清点一次"
+      ],
+      "correct": 0,
+      "hint": "缺少记录时，应给同样的展示机会。",
+      "feedback": "相同器材和任务能补齐两人的归还表现，避免把没试过当作不会。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-keep-one-experience-and-feeling-with-the-right-group.r394-mix-basic",
+      "topic": "civics.fivefour4-class-keep-one-experience-and-feeling-with-the-right-group",
+      "type": "choice",
+      "prompt": "小麦说“在美术组调出新颜色，我很惊喜；在校园广播站第一次报幕，我有点紧张。”她的惊喜来自哪件事？",
+      "options": [
+        "加入广播站",
+        "调出新颜色",
+        "准备报幕稿",
+        "第一次报幕"
+      ],
+      "correct": 1,
+      "hint": "把感受和它前一句的活动连起来。",
+      "feedback": "惊喜跟着调色成功出现，报幕对应的是紧张，两份经历应分别记录。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-keep-one-experience-and-feeling-with-the-right-group.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-keep-one-experience-and-feeling-with-the-right-group",
+      "type": "choice",
+      "prompt": "小安在班级接力赛中接稳了棒，觉得有信心；在棋社输了一局，伙伴陪他复盘，他觉得温暖。要写棋社里的温暖，选哪句？",
+      "options": [
+        "我参加了两个集体",
+        "跑道边同学为我加油",
+        "输了棋，伙伴还陪我一步步回看棋局",
+        "接稳棒后我更有信心了"
+      ],
+      "correct": 2,
+      "hint": "题目同时限定了集体和感受。",
+      "feedback": "棋社伙伴花时间陪他回看棋局，这个具体动作对应温暖的感受。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-link-an-emblem-detail-to-an-action-that-tests-the-goal.r394-mix-basic",
+      "topic": "civics.fivefour4-class-link-an-emblem-detail-to-an-action-that-tests-the-goal",
+      "type": "choice",
+      "prompt": "班徽上的水滴代表“珍惜每一滴水”。哪份记录最能说明大家把这个目标做到了日常生活里？",
+      "options": [
+        "同学们都能说出班徽的颜色",
+        "每天轮值检查并关好未关紧的水龙头",
+        "班徽画了三滴蓝色水珠",
+        "水滴图案印在每本作业本上"
+      ],
+      "correct": 1,
+      "hint": "找和节约用水直接有关的行动。",
+      "feedback": "检查并关好水龙头是能看到、能记录的节水行为，图案本身只能说明愿望。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-link-an-emblem-detail-to-an-action-that-tests-the-goal.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-link-an-emblem-detail-to-an-action-that-tests-the-goal",
+      "type": "choice",
+      "prompt": "班徽上两只耳朵表示“认真听取别人的想法”。小组想用一周的事例说明目标有没有落实，选哪一条？",
+      "options": [
+        "老师数了每组有几枚班徽",
+        "班级给耳朵图案重新描了边",
+        "小组先复述不同意见，听对方确认后再回应",
+        "大家都把班徽别得很整齐"
+      ],
+      "correct": 2,
+      "hint": "看同伴怎样对待别人的发言。",
+      "feedback": "复述并向发言人确认，能让对方判断自己的意思是否被听懂。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-match-a-service-goal-to-a-log-field.r394-mix-basic",
+      "topic": "civics.fivefour4-class-match-a-service-goal-to-a-log-field",
+      "type": "choice",
+      "prompt": "卫生委员负责每周检查各组清洁工具有没有缺少。记录表已有日期和组名，再添哪两栏方便核对？",
+      "options": [
+        "组员身高和年龄",
+        "记录本颜色和页数",
+        "星期几和天气",
+        "应有件数和实有件数"
+      ],
+      "correct": 3,
+      "hint": "要知道少没少，得比较两个数。",
+      "feedback": "应有件数和实有件数一对比，就能看出哪一组缺几件。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-match-a-service-goal-to-a-log-field.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-match-a-service-goal-to-a-log-field",
+      "type": "choice",
+      "prompt": "学习委员答应把练习单发到每组，还要给缺席同学补发。表上已有每组首次发放数量，还应记什么？",
+      "options": [
+        "各组待补份数和实际补发日期、份数",
+        "各组课桌的排数",
+        "练习单标题的字数",
+        "纸箱放在教室的哪个角落"
+      ],
+      "correct": 0,
+      "hint": "找到第一次没发到和后来补到的记录。",
+      "feedback": "将待补数与实际补发数对应，并写下时间，才便于核实是否完成。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-post-decision-materials-with-stage-and-audience.r394-mix-basic",
+      "topic": "civics.fivefour4-class-post-decision-materials-with-stage-and-audience",
+      "type": "choice",
+      "prompt": "公告写“下周二征求大家对队名的意见”。它应贴在班务栏哪个位置？",
+      "options": [
+        "活动预告",
+        "已通过的决定",
+        "活动结束后的回顾",
+        "已完成的表决统计"
+      ],
+      "correct": 0,
+      "hint": "“下周”和“征求”表示事情到了哪一步？",
+      "feedback": "收集意见还没有开始，通知是在预告后续安排。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-post-decision-materials-with-stage-and-audience.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-post-decision-materials-with-stage-and-audience",
+      "type": "choice",
+      "prompt": "班会周一有人提议午间播放音乐，周三大家表决通过的是安静画画。为防止看错，怎样贴出这两条消息？",
+      "options": [
+        "只贴周一提议，称它是最后结果",
+        "周一标为讨论提议，周三标为正式结果",
+        "把两条日期互换后放在一起",
+        "两条都写成已通过的决定"
+      ],
+      "correct": 1,
+      "hint": "先看每条消息是想法还是决定。",
+      "feedback": "标明日期与讨论阶段，能让同学分清提过的办法和最后选定的办法。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-respect-the-agreed-action-and-reopen-a-material-change.r394-mix-basic",
+      "topic": "civics.fivefour4-class-respect-the-agreed-action-and-reopen-a-material-change",
+      "type": "choice",
+      "prompt": "班里商定周三做手工，每组需一套材料。周二发现少了两套，大家约定遇到变化就一起商量。该怎样办？",
+      "options": [
+        "悄悄取消两组参加的机会",
+        "仍宣布每组已经领到一套",
+        "说明短缺，请各组按约定一起讨论轮用办法",
+        "先到的两组独自定下新安排"
+      ],
+      "correct": 2,
+      "hint": "新情况使原计划遇到困难，看看大家原先怎样约定。",
+      "feedback": "先让各组知道短缺情况，再共同讨论轮用，能让调整也经过大家同意。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-respect-the-agreed-action-and-reopen-a-material-change.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-respect-the-agreed-action-and-reopen-a-material-change",
+      "type": "choice",
+      "prompt": "全班决定周五穿班服合影，并约好变更须再次表决。周四有人提议改穿运动服，班服仍可用，也还没再表决。现在该按哪个安排准备？",
+      "options": [
+        "按最新发言改穿运动服",
+        "由最早到校的人独自更改",
+        "认为两项都已通过，各选各的",
+        "先按班服安排，想改可申请再议"
+      ],
+      "correct": 3,
+      "hint": "新建议有没有经过约定的步骤？",
+      "feedback": "新想法可以提出，但还没有再次表决，已通过的班服安排仍然有效。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-separate-shared-preparation-and-fair-competition.r394-mix-basic",
+      "topic": "civics.fivefour4-class-separate-shared-preparation-and-fair-competition",
+      "type": "choice",
+      "prompt": "两个班合办纸飞机节，先一起贴场地标记，再各自参加同距离投准赛。哪件事属于赛前合作？",
+      "options": [
+        "一起贴场地标记",
+        "各班选手依次比赛",
+        "分别记录各班得分",
+        "按命中次数排名"
+      ],
+      "correct": 0,
+      "hint": "找两个班为了共同场地一起做的事。",
+      "feedback": "两班共同准备场地，之后才按相同条件分别参赛。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-separate-shared-preparation-and-fair-competition.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-separate-shared-preparation-and-fair-competition",
+      "type": "choice",
+      "prompt": "两班共用练习场，赛前一起修好了记分板。比赛时有人说自己班修得多，应多得一次机会。怎么做更合适？",
+      "options": [
+        "多修的班临时增加一次机会",
+        "把修理人数直接加进比赛得分",
+        "取消另一班的最后一次机会",
+        "感谢修理付出，比赛仍按事先说好的次数进行"
+      ],
+      "correct": 3,
+      "hint": "准备工作和比赛成绩分别看。",
+      "feedback": "共同准备值得肯定，双方参赛机会仍按同一规则确定，不能临时改变。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-translate-two-different-reasons-into-a-shared-check.r394-mix-basic",
+      "topic": "civics.fivefour4-class-translate-two-different-reasons-into-a-shared-check",
+      "type": "choice",
+      "prompt": "甲想把花盆放窗边，因为日照足。乙想放墙边，因为怕挡路。要一起比较两个位置，检查什么？",
+      "options": [
+        "两位同学的发言先后",
+        "两个花盆图案的颜色",
+        "两处的日照时长和剩余通道宽度",
+        "两处墙上有几张海报"
+      ],
+      "correct": 2,
+      "hint": "把每个人担心的事变成能查看的条件。",
+      "feedback": "日照时长回应光照需要，通道宽度回应通行需要，两项都能在两个位置核对。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-translate-two-different-reasons-into-a-shared-check.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-translate-two-different-reasons-into-a-shared-check",
+      "type": "choice",
+      "prompt": "制作班报时，小海想多放照片让内容好懂，小雨想把字放大让后排看清。现在有两张样稿，怎样比较？",
+      "options": [
+        "挑制作时间更短的样稿",
+        "让后排同学读两稿的字，再说出图片讲的事",
+        "只量标题里最大一个字",
+        "只数每张样稿贴了几张照片"
+      ],
+      "correct": 1,
+      "hint": "读得清、看得懂是两个要求。",
+      "feedback": "同一位置试读并讲述图片意思，能同时核对字的大小和图片的表达效果。",
+      "transfer": true
+    },
+    {
+      "id": "civics.fivefour4-class-verify-a-committee-action-with-a-promise-and-a-follow-up.r394-mix-basic",
+      "topic": "civics.fivefour4-class-verify-a-committee-action-with-a-promise-and-a-follow-up",
+      "type": "choice",
+      "prompt": "班委答应每周收两次失物招领卡。本周登记簿只写了周一一次。哪句反馈最合适？",
+      "options": [
+        "你一定一次都没收",
+        "只要答应了，就算已收两次",
+        "以后不用登记了",
+        "我只找到周一的记录，另一次收了吗？请补充日期或说明安排"
+      ],
+      "correct": 3,
+      "hint": "先说看得见的事实，再问缺少的记录。",
+      "feedback": "少一条记录可能是没收，也可能是漏记，核对日期能帮助查清。",
+      "transfer": false
+    },
+    {
+      "id": "civics.fivefour4-class-verify-a-committee-action-with-a-promise-and-a-follow-up.r394-mix-transfer",
+      "topic": "civics.fivefour4-class-verify-a-committee-action-with-a-promise-and-a-follow-up",
+      "type": "choice",
+      "prompt": "班委原来说十点前发齐队旗，十点时还差一组，十点半最后一组签收。怎样写监督记录？",
+      "options": [
+        "全部准时完成",
+        "到现在还有一组没收到",
+        "十点未发齐，十点半已补齐，附最后一组签收时间",
+        "只写有人提出过意见"
+      ],
+      "correct": 2,
+      "hint": "既要看约定时刻，也要看后来的处理。",
+      "feedback": "签收时间能证明最后补齐了，不能把迟到的半小时抹掉。",
+      "transfer": true
+    },
+    {
+      "id": "civics.line-up-the-same-field-and-unit-in-product-label-comparisons.r394-mix-basic",
+      "topic": "civics.line-up-the-same-field-and-unit-in-product-label-comparisons",
+      "type": "choice",
+      "prompt": "两瓶同类果汁，甲标净含量750毫升，乙标净含量1升。已知1升等于1000毫升。乙比甲多多少？",
+      "options": [
+        "25毫升",
+        "1750毫升",
+        "749毫升",
+        "250毫升"
+      ],
+      "correct": 3,
+      "hint": "先把瓶上的单位换成一样的。",
+      "feedback": "1升是1000毫升，减去750毫升，还多250毫升。",
+      "transfer": false
+    },
+    {
+      "id": "civics.line-up-the-same-field-and-unit-in-product-label-comparisons.r394-mix-transfer",
+      "topic": "civics.line-up-the-same-field-and-unit-in-product-label-comparisons",
+      "type": "choice",
+      "prompt": "两袋同款饼干，甲袋净含量450克，连包装重480克；乙袋内有5小包，每小包净含量90克。比较能吃到的饼干重量，应怎样说？",
+      "options": [
+        "甲比乙多360克",
+        "甲比乙多30克",
+        "两袋各有450克饼干",
+        "乙比甲多30克"
+      ],
+      "correct": 2,
+      "hint": "不要把包装也算进食物重量。",
+      "feedback": "甲看净含量450克，乙用每小包90克乘5也得450克。",
+      "transfer": true
+    },
+    {
+      "id": "civics.match-a-shopping-place-to-a-specific-service-and-item.r394-mix-basic",
+      "topic": "civics.match-a-shopping-place-to-a-specific-service-and-item",
+      "type": "choice",
+      "prompt": "明天演出需要今天拿到一条红围巾。哪家最符合需要？",
+      "options": [
+        "丙店今天只有蓝围巾",
+        "丁店只有红手套，今天可取",
+        "甲店有红围巾，今天可到店取",
+        "乙店有红围巾，后天送到"
+      ],
+      "correct": 2,
+      "hint": "商品、颜色和到手时间都要符合。",
+      "feedback": "甲店的商品和时间都符合，其他店至少有一项不合适。",
+      "transfer": false
+    },
+    {
+      "id": "civics.match-a-shopping-place-to-a-specific-service-and-item.r394-mix-transfer",
+      "topic": "civics.match-a-shopping-place-to-a-specific-service-and-item",
+      "type": "choice",
+      "prompt": "给班级买一个相框，需要放得下长30厘米的画，还希望现场帮忙装好。甲店只有20厘米的相框，乙店有30厘米的但只能寄送，丙店有合适尺寸并提供现场装框。去哪家最省事？",
+      "options": [
+        "乙店",
+        "甲店",
+        "三家都一样",
+        "丙店"
+      ],
+      "correct": 3,
+      "hint": "同时核对尺寸和装框服务。",
+      "feedback": "丙店既有能放下画的相框，又能现场装好，满足两项需求。",
+      "transfer": true
+    },
+    {
+      "id": "civics.preserve-display-condition-and-sample-boundaries-while-shopping.r394-mix-basic",
+      "topic": "civics.preserve-display-condition-and-sample-boundaries-while-shopping",
+      "type": "choice",
+      "prompt": "玩具店积木桌写着“蓝盘里的积木可以试拼，试完放回蓝盘”。小乐试完后怎么办？",
+      "options": [
+        "带走自己拼出的部分",
+        "拆下试拼件放回蓝盘",
+        "装进旁边待售的盒子",
+        "丢进别的玩具筐"
+      ],
+      "correct": 1,
+      "hint": "读清提示中试完后的要求。",
+      "feedback": "把试拼件归还到指定的蓝盘，后来的顾客也能找到这些样品。",
+      "transfer": false
+    },
+    {
+      "id": "civics.preserve-display-condition-and-sample-boundaries-while-shopping.r394-mix-transfer",
+      "topic": "civics.preserve-display-condition-and-sample-boundaries-while-shopping",
+      "type": "choice",
+      "prompt": "商店雨伞架上写着“试开请到体验区，货架商品请勿拆封”。体验区的样伞暂时被别人使用。小晨想试开，怎样做合适？",
+      "options": [
+        "等样伞用完，再到体验区试开",
+        "从货架拆一把，用完再封上",
+        "把别人正在试的伞拿过来",
+        "在货架旁随手打开一把新伞"
+      ],
+      "correct": 0,
+      "hint": "样品和地点都有明确提示。",
+      "feedback": "等待公用样伞并在体验区使用，既符合提示，也保留了其他商品的原状。",
+      "transfer": true
+    },
+    {
+      "id": "civics.turn-a-venue-observation-into-an-actionable-visitor-instruction.r394-mix-basic",
+      "topic": "civics.turn-a-venue-observation-into-an-actionable-visitor-instruction",
+      "type": "choice",
+      "prompt": "展馆发现许多游客把背包放在投影机前，挡住屏幕下方的画面。旁边已有存包架。哪条须知最能解决这个问题？",
+      "options": [
+        "请注意参观时长",
+        "请把背包放在侧边存包架，保持投影机前方空畅",
+        "请记住本厅的开放时间",
+        "请大家珍惜参观机会"
+      ],
+      "correct": 1,
+      "hint": "写出要移开的东西和可以放的位置。",
+      "feedback": "指出背包放置处和需要留空的区域，游客可以当场检查自己是否挡住投影。",
+      "transfer": false
+    },
+    {
+      "id": "civics.turn-a-venue-observation-into-an-actionable-visitor-instruction.r394-mix-transfer",
+      "topic": "civics.turn-a-venue-observation-into-an-actionable-visitor-instruction",
+      "type": "choice",
+      "prompt": "参观记录显示，有人把讲解耳机放回入口领取箱，后来者误取已用耳机。馆方在出口设了归还箱。哪条提示更清楚？",
+      "options": [
+        "请使用耳机后自行决定放在哪里",
+        "请注意爱护公共设备",
+        "入口箱只领取，使用后请投入出口的耳机归还箱",
+        "请把耳机放到最近的箱子里"
+      ],
+      "correct": 2,
+      "hint": "要让领取与归还两条路径容易区分。",
+      "feedback": "明确两个箱子的用途和位置，可以减少把已用耳机放回领取箱的情况。",
+      "transfer": true
+    },
+    {
+      "id": "civics.use-online-consultation-records-to-distinguish-input-uptake-and-effect.r394-mix-basic",
+      "topic": "civics.use-online-consultation-records-to-distinguish-input-uptake-and-effect",
+      "type": "choice",
+      "prompt": "线上意见栏里，增设自行车架的建议显示“工作人员已阅，转交讨论”。目前能确认哪一步？",
+      "options": [
+        "乱停车现象已经减少",
+        "建议已收到并转交",
+        "增设方案已经正式通过",
+        "车架已经安装完毕"
+      ],
+      "correct": 1,
+      "hint": "把处理状态逐字读完，不要替它补上后续环节。",
+      "feedback": "已阅和转交说明意见已进入讨论环节，是否采纳、实施及成效还要看后续资料。",
+      "transfer": false
+    },
+    {
+      "id": "civics.use-online-consultation-records-to-distinguish-input-uptake-and-effect.r394-mix-transfer",
+      "topic": "civics.use-online-consultation-records-to-distinguish-input-uptake-and-effect",
+      "type": "choice",
+      "prompt": "学校在网上采纳了增加午餐窗口的建议，食堂记录也显示新窗口已启用。若想知道排队时间是否缩短，还应查什么？",
+      "options": [
+        "新增窗口的编号",
+        "支持这项建议的留言数量",
+        "建议首次收到的日期",
+        "启用前后同一午餐时段、人数相近时的等候记录"
+      ],
+      "correct": 3,
+      "hint": "窗口开了和等得更短是两个不同判断。",
+      "feedback": "可比时段的实际等候时间才反映使用效果，收到和采纳的记录无法说明用餐者等了多久。",
+      "transfer": true
     }
   ]
 }

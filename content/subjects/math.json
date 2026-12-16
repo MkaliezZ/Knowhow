@@ -808387,6 +808387,1926 @@
       "correct": 2,
       "feedback": "3/8＝6/16，故4√(3/8)＝4×√6/4＝√6。",
       "textbook_only": true
+    },
+    {
+      "id": "math.add-triangle-inequalities-and-cancel-a-shared-segment-to-compare-two-detours.r394-ma-basic",
+      "topic": "math.add-triangle-inequalities-and-cancel-a-shared-segment-to-compare-two-detours",
+      "type": "choice",
+      "prompt": "在△ABC中，D在边BC内部，E在AD内部。已有AB＋BD＞AE＋ED，要通过相加消去ED并得到AB＋BC＞AE＋EC，应补哪式？",
+      "options": [
+        "AE＋ED＞AD",
+        "EC＋CD＞ED",
+        "AB＋AC＞BC",
+        "ED＋DC＞EC"
+      ],
+      "correct": 3,
+      "hint": "留意ED在第一个式子右边。",
+      "feedback": "在△EDC中，ED＋DC＞EC。两式相加后两边同减ED，再把BD＋DC合为BC即可。",
+      "transfer": false
+    },
+    {
+      "id": "math.add-triangle-inequalities-and-cancel-a-shared-segment-to-compare-two-detours.r394-ma-transfer",
+      "topic": "math.add-triangle-inequalities-and-cancel-a-shared-segment-to-compare-two-detours",
+      "type": "choice",
+      "prompt": "△ABC中，D在BC内部，E在AD内部。已知AB＋BD比AD长3厘米，ED＋DC比EC长2厘米。折线ABC比AEC长多少？",
+      "options": [
+        "5厘米",
+        "1厘米",
+        "3厘米",
+        "还要知道ED"
+      ],
+      "correct": 0,
+      "hint": "列出两个差，再用AD＝AE＋ED。",
+      "feedback": "将AB＋BD−AD和ED＋DC−EC相加，ED抵消，得到AB＋BC−AE−EC＝3＋2＝5厘米。",
+      "transfer": true
+    },
+    {
+      "id": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit.r394-ma-basic",
+      "topic": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit",
+      "type": "choice",
+      "prompt": "旋律图记录一音从第6拍到第10拍，拍速每分钟80拍。把起音改为0秒，结束时刻是多少？",
+      "options": [
+        "3秒",
+        "4秒",
+        "7.5秒",
+        "1.5秒"
+      ],
+      "correct": 0,
+      "hint": "算出一拍占几秒。",
+      "feedback": "时长为10−6＝4拍，每拍60÷80＝0.75秒，故新图在3秒处结束。",
+      "transfer": false
+    },
+    {
+      "id": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit.r394-ma-transfer",
+      "topic": "math.align-two-melody-time-axes-by-changing-origin-and-time-unit",
+      "type": "choice",
+      "prompt": "同一音高序列的甲图边界依次为2、4、7秒，乙图为第9、12、18拍，每分钟90拍。两图各自起点对齐后，乙图与甲图相比怎样？",
+      "options": [
+        "第二音晚1秒开始，同时结束",
+        "两个边界都重合",
+        "第二音同时开始，乙晚1秒结束",
+        "第二音早1秒开始，乙早1秒结束"
+      ],
+      "correct": 2,
+      "hint": "各减首个边界，再把拍数乘以每拍秒数。",
+      "feedback": "甲的相对边界为0、2、5秒。乙每拍2/3秒，边界为0、2、6秒，故第二音起点相同，乙晚1秒收尾。",
+      "transfer": true
+    },
+    {
+      "id": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector.r394-ma-basic",
+      "topic": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector",
+      "type": "choice",
+      "prompt": "向量u非零，矩阵A满足Au＝3u。A连续作用三次的结果是什么？",
+      "options": [
+        "9u",
+        "27u",
+        "6u",
+        "3u"
+      ],
+      "correct": 1,
+      "hint": "每作用一次再乘一次特征值。",
+      "feedback": "A³u＝3³u＝27u，倍率相乘，不相加。",
+      "transfer": false
+    },
+    {
+      "id": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector.r394-ma-transfer",
+      "topic": "math.apply-repeated-two-by-two-matrix-actions-to-one-eigenvector",
+      "type": "choice",
+      "prompt": "已知Bv＝−2v，v＝(−3,2)ᵀ。先把v放大为2v，再由B连续作用五次，结果是什么？",
+      "options": [
+        "(−192,128)ᵀ",
+        "(96,−64)ᵀ",
+        "(192,−128)ᵀ",
+        "(−96,64)ᵀ"
+      ],
+      "correct": 2,
+      "hint": "保留初始倍率和奇次幂的负号。",
+      "feedback": "总倍率为2×(−2)⁵＝−64，分别乘以−3和2，得到192和−128。",
+      "transfer": true
+    },
+    {
+      "id": "math.apply-the-correct-group-specific-score-band-before-counting.r394-ma-basic",
+      "topic": "math.apply-the-correct-group-specific-score-band-before-counting",
+      "type": "choice",
+      "prompt": "拼图赛限时达标。初级组用时不超过8分，高级组不超过6分。初级组有7分和9分两人，高级组有6分和7分两人。共几人达标？",
+      "options": [
+        "1人",
+        "2人",
+        "3人",
+        "4人"
+      ],
+      "correct": 1,
+      "hint": "越快用时越少，刚好达到限时也算。",
+      "feedback": "初级组7分达标，高级组6分达标，另两人各超时1分，共2人。",
+      "transfer": false
+    },
+    {
+      "id": "math.apply-the-correct-group-specific-score-band-before-counting.r394-ma-transfer",
+      "topic": "math.apply-the-correct-group-specific-score-band-before-counting",
+      "type": "choice",
+      "prompt": "识字活动一组至少认对18字、二组至少认对21字才获星。小谷认对19字，原来误记在二组，改回一组后，其他人的记录不变。获星总人数怎样变？",
+      "options": [
+        "减少1人",
+        "不变",
+        "增加1人",
+        "增加2人"
+      ],
+      "correct": 2,
+      "hint": "分别用两个组的门槛判断19字。",
+      "feedback": "19字达不到二组的21字，却达到一组的18字。只有小谷的结果改变，总人数增加1人。",
+      "transfer": true
+    },
+    {
+      "id": "math.bound-a-circle-area-with-full-and-boundary-grid-cells.r394-ma-basic",
+      "topic": "math.bound-a-circle-area-with-full-and-boundary-grid-cells",
+      "type": "choice",
+      "prompt": "圆形贴纸完全盖住24格，另只盖住28格的一部分，每格面积2平方厘米。只按这些格子的覆盖信息，面积的下界和上界各是多少？",
+      "options": [
+        "24和36平方厘米",
+        "48和104平方厘米",
+        "48和60平方厘米",
+        "24和52平方厘米"
+      ],
+      "correct": 1,
+      "hint": "下界只数整格，上界把部分覆盖的格也算满。",
+      "feedback": "24×2＝48，(24＋28)×2＝104，两个数分别是下界和上界。",
+      "transfer": false
+    },
+    {
+      "id": "math.bound-a-circle-area-with-full-and-boundary-grid-cells.r394-ma-transfer",
+      "topic": "math.bound-a-circle-area-with-full-and-boundary-grid-cells",
+      "type": "choice",
+      "prompt": "半圆模板占26个整格、18个部分格，每格边长2厘米。按每个部分格折半估算，同半径整圆的面积约多少？",
+      "options": [
+        "140平方厘米",
+        "176平方厘米",
+        "280平方厘米",
+        "352平方厘米"
+      ],
+      "correct": 2,
+      "hint": "每格面积为边长的平方，半圆估计值还要加倍。",
+      "feedback": "半圆折为26＋18÷2＝35格，每格4平方厘米，整圆约35×4×2＝280平方厘米。",
+      "transfer": true
+    },
+    {
+      "id": "math.build-a-two-state-transfer-matrix-from-origin-based-shares.r394-ma-basic",
+      "topic": "math.build-a-two-state-transfer-matrix-from-origin-based-shares",
+      "type": "choice",
+      "prompt": "列向量按甲、乙顺序记录两类数量。每轮甲有四分之一转到乙，乙有一半转到甲，余下不变。转移矩阵第一列是什么？",
+      "options": [
+        "(0.75,0.25)ᵀ",
+        "(0.25,0.75)ᵀ",
+        "(0.75,0.50)ᵀ",
+        "(0.50,0.50)ᵀ"
+      ],
+      "correct": 0,
+      "hint": "第一列只追踪原来的甲。",
+      "feedback": "甲保留75%，转到乙25%，按去向顺序排列得到第一列。",
+      "transfer": false
+    },
+    {
+      "id": "math.build-a-two-state-transfer-matrix-from-origin-based-shares.r394-ma-transfer",
+      "topic": "math.build-a-two-state-transfer-matrix-from-origin-based-shares",
+      "type": "choice",
+      "prompt": "两馆共有320册流动书，甲馆240册，乙馆80册。每轮按轮初库存同时调换，甲转出25%给乙，乙转出50%给甲。两轮后甲馆有多少册？",
+      "options": [
+        "220册",
+        "210册",
+        "215册",
+        "200册"
+      ],
+      "correct": 2,
+      "hint": "每轮按新的两馆数量重新计算。",
+      "feedback": "第一轮甲剩180册并收到40册，得220册，乙有100册。第二轮甲为220×0.75＋100×0.5＝215册。",
+      "transfer": true
+    },
+    {
+      "id": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution.r394-ma-basic",
+      "topic": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution",
+      "type": "choice",
+      "prompt": "方程组3x−2y＝0，9x−6y＝0有非零解吗？哪项判断兼有正确依据？",
+      "options": [
+        "有，系数行列式为0，(2,3)也满足两式",
+        "没有，两式右边都为0",
+        "有，系数行列式为−36",
+        "没有，第二行是第一行的3倍"
+      ],
+      "correct": 0,
+      "hint": "比较两行是否成比例。",
+      "feedback": "行列式为3×(−6)−(−2)×9＝0，代入(2,3)两式左边都为0，确有非零解。",
+      "transfer": false
+    },
+    {
+      "id": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution.r394-ma-transfer",
+      "topic": "math.check-if-a-homogeneous-two-variable-system-has-a-nonzero-solution",
+      "type": "choice",
+      "prompt": "参数k取什么值，方程组kx＋3y＝0，4x−6y＝0存在非零解？",
+      "options": [
+        "2",
+        "−2",
+        "−3",
+        "0"
+      ],
+      "correct": 1,
+      "hint": "令系数行列式为零。",
+      "feedback": "−6k−12＝0给出k＝−2，此时(3,2)同时满足两式。",
+      "transfer": true
+    },
+    {
+      "id": "math.combine-an-exterior-angle-bisector-and-the-extended-opposite-side-in-angle-chasing.r394-ma-basic",
+      "topic": "math.combine-an-exterior-angle-bisector-and-the-extended-opposite-side-in-angle-chasing",
+      "type": "choice",
+      "prompt": "△ABC中，BC延长至D，∠A＝68°，∠B＝42°。CE平分外角ACD，∠ECD是多少？",
+      "options": [
+        "35°",
+        "110°",
+        "55°",
+        "70°"
+      ],
+      "correct": 2,
+      "hint": "先求整个外角。",
+      "feedback": "∠ACD等于两不相邻内角之和110°，平分后每个角为55°。",
+      "transfer": false
+    },
+    {
+      "id": "math.combine-an-exterior-angle-bisector-and-the-extended-opposite-side-in-angle-chasing.r394-ma-transfer",
+      "topic": "math.combine-an-exterior-angle-bisector-and-the-extended-opposite-side-in-angle-chasing",
+      "type": "choice",
+      "prompt": "△ABC中，沿BC延长到D，沿BA延长到E，CE平分∠ACD。若∠BAC＝84°，∠ABC＝32°，∠BEC是多少？",
+      "options": [
+        "58°",
+        "26°",
+        "42°",
+        "52°"
+      ],
+      "correct": 1,
+      "hint": "在△BCE里，∠ECD是外角。",
+      "feedback": "∠ECD＝(84°＋32°)÷2＝58°。又因∠ECD＝∠EBC＋∠BEC，故∠BEC＝58°−32°＝26°。",
+      "transfer": true
+    },
+    {
+      "id": "math.combine-field-production-by-multiplying-each-area-by-its-own-yield-rate.r394-ma-basic",
+      "topic": "math.combine-field-production-by-multiplying-each-area-by-its-own-yield-rate",
+      "type": "choice",
+      "prompt": "两片茶园共9亩，第一片3亩，每亩收茶42千克，第二片每亩收茶35千克。两片共收多少？",
+      "options": [
+        "357千克",
+        "693千克",
+        "336千克",
+        "315千克"
+      ],
+      "correct": 2,
+      "hint": "先求第二片的面积。",
+      "feedback": "第二片9−3＝6亩，总产量为3×42＋6×35＝336千克。",
+      "transfer": false
+    },
+    {
+      "id": "math.combine-field-production-by-multiplying-each-area-by-its-own-yield-rate.r394-ma-transfer",
+      "topic": "math.combine-field-production-by-multiplying-each-area-by-its-own-yield-rate",
+      "type": "choice",
+      "prompt": "甲园有x亩，乙园有2x亩，x＞0。甲每亩收苹果1.8吨，乙每亩收1.2吨。两园合计平均每亩收多少？",
+      "options": [
+        "1.5吨",
+        "1.6吨",
+        "3吨",
+        "1.4吨"
+      ],
+      "correct": 3,
+      "hint": "总产量除以总面积，面积不同不能直接平均单产。",
+      "feedback": "总产量为1.8x＋2.4x＝4.2x吨，总面积3x亩，平均每亩1.4吨。",
+      "transfer": true
+    },
+    {
+      "id": "math.compare-a-signed-number-with-a-positive-multiple-on-either-side-of-one.r394-ma-basic",
+      "topic": "math.compare-a-signed-number-with-a-positive-multiple-on-either-side-of-one",
+      "type": "choice",
+      "prompt": "已知a＜0，b＝0.6a。比较a、b、0的大小。",
+      "options": [
+        "b＜a＜0",
+        "a＜0＜b",
+        "b＝a＜0",
+        "a＜b＜0"
+      ],
+      "correct": 3,
+      "hint": "负数乘小于1的正数后离零更近。",
+      "feedback": "b仍为负数，绝对值小于a的绝对值，所以b在a右边、0左边。",
+      "transfer": false
+    },
+    {
+      "id": "math.compare-a-signed-number-with-a-positive-multiple-on-either-side-of-one.r394-ma-transfer",
+      "topic": "math.compare-a-signed-number-with-a-positive-multiple-on-either-side-of-one",
+      "type": "choice",
+      "prompt": "三个传感器的原始偏差分别为−5、0、8，修正时统一乘1.2。与原值相比，修正后偏差的数值依次怎样变？",
+      "options": [
+        "变大、不变、变大",
+        "变小、不变、变大",
+        "变小、变小、变大",
+        "变大、不变、变小"
+      ],
+      "correct": 1,
+      "hint": "比较带符号的数值，不是比较绝对值。",
+      "feedback": "新值分别为−6、0、9.6。负数变小，零不变，正数变大。",
+      "transfer": true
+    },
+    {
+      "id": "math.compare-average-fall-distance-as-an-inverse-indicator-of-reaction-speed.r394-ma-basic",
+      "topic": "math.compare-average-fall-distance-as-an-inverse-indicator-of-reaction-speed",
+      "type": "choice",
+      "prompt": "同一零点和相同条件下，落尺距离越短表示反应越快。甲三次落距为9、15、12厘米，乙为11、13、15厘米。按平均落距比较，谁更快？",
+      "options": [
+        "乙，平均少1厘米",
+        "两者一样",
+        "甲，平均少3厘米",
+        "甲，平均少1厘米"
+      ],
+      "correct": 3,
+      "hint": "先分别求三个数的平均数。",
+      "feedback": "甲平均12厘米，乙平均13厘米。甲平均少1厘米，在这项活动中反应较快。",
+      "transfer": false
+    },
+    {
+      "id": "math.compare-average-fall-distance-as-an-inverse-indicator-of-reaction-speed.r394-ma-transfer",
+      "topic": "math.compare-average-fall-distance-as-an-inverse-indicator-of-reaction-speed",
+      "type": "choice",
+      "prompt": "同一零点的落尺记录中，甲两次平均落距14厘米，乙三次平均落距13厘米。甲补测一次后两人平均落距相等。补测落距是多少？",
+      "options": [
+        "11厘米",
+        "12厘米",
+        "13厘米",
+        "15厘米"
+      ],
+      "correct": 0,
+      "hint": "由三次目标总量扣除前两次总量。",
+      "feedback": "甲三次需合计13×3＝39厘米，前两次合计28厘米，补测为11厘米。",
+      "transfer": true
+    },
+    {
+      "id": "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut.r394-ma-basic",
+      "topic": "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut",
+      "type": "choice",
+      "prompt": "一块纸板沿一条线分成两块。甲块保留原纸板边长共17厘米，乙块保留的原边共21厘米，两块都多出同一条切线。哪块周长较长？",
+      "options": [
+        "甲多4厘米",
+        "乙多4厘米",
+        "乙多38厘米",
+        "相同"
+      ],
+      "correct": 1,
+      "hint": "两边都要加同样长的切线。",
+      "feedback": "切线长度相同，只比较保留的原边。21−17＝4厘米，乙的周长较长。",
+      "transfer": false
+    },
+    {
+      "id": "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut.r394-ma-transfer",
+      "topic": "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut",
+      "type": "choice",
+      "prompt": "一张周长48厘米的卡纸沿一条曲线分成两块，甲保留原边20厘米。乙的周长是39厘米，甲的周长是多少？",
+      "options": [
+        "28厘米",
+        "35厘米",
+        "37厘米",
+        "31厘米"
+      ],
+      "correct": 3,
+      "hint": "先找乙保留的原边，再比较周长差。",
+      "feedback": "乙保留48−20＝28厘米，比甲多8厘米。两块的新曲边一样长，因此甲周长为39−8＝31厘米。",
+      "transfer": true
+    },
+    {
+      "id": "math.compare-options-using-unequal-group-sizes-and-an-overall-percentage-target.r394-ma-basic",
+      "topic": "math.compare-options-using-unequal-group-sizes-and-an-overall-percentage-target",
+      "type": "choice",
+      "prompt": "甲组40人中75%支持，乙组60人中50%支持。按全体人数计算，支持率是多少？",
+      "options": [
+        "62.5%",
+        "55%",
+        "60%",
+        "65%"
+      ],
+      "correct": 2,
+      "hint": "每组支持率的分母不同。",
+      "feedback": "两组支持人数分别为30和30，合计60人，占100人的60%。",
+      "transfer": false
+    },
+    {
+      "id": "math.compare-options-using-unequal-group-sizes-and-an-overall-percentage-target.r394-ma-transfer",
+      "topic": "math.compare-options-using-unequal-group-sizes-and-an-overall-percentage-target",
+      "type": "choice",
+      "prompt": "项目通过须全体支持率至少65%，每组至少50%。甲组80人中75%支持，乙组20人中40%支持。哪项判断正确？",
+      "options": [
+        "两个条件都满足",
+        "全体达标，乙组未达标，不能通过",
+        "全体未达标，两组都达标",
+        "甲组未达标"
+      ],
+      "correct": 1,
+      "hint": "分别核对总人数比例与两个小组比例。",
+      "feedback": "全体支持人数为60＋8＝68人，占68%。乙组仅40%，未达到分组门槛。",
+      "transfer": true
+    },
+    {
+      "id": "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions.r394-ma-basic",
+      "topic": "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions",
+      "type": "choice",
+      "prompt": "某数先乘3/5，再除以9/10。这样算等于把原数乘几？",
+      "options": [
+        "27/50",
+        "2/3",
+        "3/2",
+        "5/6"
+      ],
+      "correct": 1,
+      "hint": "把除法改成乘以倒数。",
+      "feedback": "合成倍率为3/5×10/9＝2/3。",
+      "transfer": false
+    },
+    {
+      "id": "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions.r394-ma-transfer",
+      "topic": "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions",
+      "type": "choice",
+      "prompt": "两条彩带都先取原长的3/4，再把所得长度除以5/8。两条原长相差15厘米，换算后的长度相差多少？",
+      "options": [
+        "15厘米",
+        "12厘米",
+        "10厘米",
+        "18厘米"
+      ],
+      "correct": 3,
+      "hint": "共同倍率也适用于长度差。",
+      "feedback": "共同倍率为3/4×8/5＝6/5，长度差变为15×6/5＝18厘米。",
+      "transfer": true
+    },
+    {
+      "id": "math.compute-an-average-daily-shift-in-a-clock-time-without-inferring-every-day.r394-ma-basic",
+      "topic": "math.compute-an-average-daily-shift-in-a-clock-time-without-inferring-every-day",
+      "type": "choice",
+      "prompt": "某地同月3日日落为18时42分，9日为18时24分。按两端记录，平均每天怎样变化？",
+      "options": [
+        "推迟3分钟",
+        "提前3分钟",
+        "提前2分钟",
+        "提前6分钟"
+      ],
+      "correct": 1,
+      "hint": "两个日期之间有几个日间隔？",
+      "feedback": "提前18分钟，日期相隔9−3＝6天，平均每天提前3分钟。",
+      "transfer": false
+    },
+    {
+      "id": "math.compute-an-average-daily-shift-in-a-clock-time-without-inferring-every-day.r394-ma-transfer",
+      "topic": "math.compute-an-average-daily-shift-in-a-clock-time-without-inferring-every-day",
+      "type": "choice",
+      "prompt": "同一地点某月11日开灯时刻为17时56分，16日为18时06分，中间记录缺失。哪项表述有依据？",
+      "options": [
+        "每天一定都推迟2分钟",
+        "平均每天提前2分钟",
+        "平均每天推迟10分钟",
+        "平均每天推迟2分钟，逐日变化未知"
+      ],
+      "correct": 3,
+      "hint": "平均变化能否代表每天实际变化？",
+      "feedback": "5个间隔共推迟10分钟，平均每日推迟2分钟。缺少中间记录，不能断定每天变化一样。",
+      "transfer": true
+    },
+    {
+      "id": "math.compute-the-distance-between-two-rational-coordinates-as-an-absolute-difference.r394-ma-basic",
+      "topic": "math.compute-the-distance-between-two-rational-coordinates-as-an-absolute-difference",
+      "type": "choice",
+      "prompt": "数轴上两点坐标为−8.2和−3.7。它们相距多少个单位长度？",
+      "options": [
+        "4.5",
+        "−4.5",
+        "11.9",
+        "−11.9"
+      ],
+      "correct": 0,
+      "hint": "坐标相减后取绝对值。",
+      "feedback": "−3.7−(−8.2)＝4.5，交换顺序取绝对值结果不变。",
+      "transfer": false
+    },
+    {
+      "id": "math.compute-the-distance-between-two-rational-coordinates-as-an-absolute-difference.r394-ma-transfer",
+      "topic": "math.compute-the-distance-between-two-rational-coordinates-as-an-absolute-difference",
+      "type": "choice",
+      "prompt": "直线隧道上检修口坐标为−1.2千米。有两个标记与它相距2.7千米，分别位于它的左右两边。两标记的坐标是什么？",
+      "options": [
+        "−1.5和3.9千米",
+        "−3.9和3.9千米",
+        "−3.9和1.5千米",
+        "−2.7和2.7千米"
+      ],
+      "correct": 2,
+      "hint": "从−1.2分别向左、向右移动2.7。",
+      "feedback": "−1.2−2.7＝−3.9，−1.2＋2.7＝1.5，两个坐标与检修口坐标的差取绝对值均为2.7。",
+      "transfer": true
+    },
+    {
+      "id": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan.r394-ma-basic",
+      "topic": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan",
+      "type": "choice",
+      "prompt": "甲到东、西两站每箱运费分别为6、9元，乙到东、西分别为8、4元。甲往东和乙往西各增运2箱，另两路各减2箱，调整可行。总运费怎样变？",
+      "options": [
+        "增加14元",
+        "减少7元",
+        "不变",
+        "减少14元"
+      ],
+      "correct": 3,
+      "hint": "两条增运和两条减运线路分开计费。",
+      "feedback": "新增费用2×(6＋4)＝20元，减少2×(9＋8)＝34元，净减少14元。",
+      "transfer": false
+    },
+    {
+      "id": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan.r394-ma-transfer",
+      "topic": "math.compute-the-net-cost-of-a-balanced-swap-in-a-two-by-two-shipping-plan",
+      "type": "choice",
+      "prompt": "两仓到南、北两店的每件运价为甲仓5元和8元，乙仓7元和x元。各仓发货总量及各店收货总量不变，可成对换路。若每次换路总运费都不变，x为多少？",
+      "options": [
+        "4",
+        "10",
+        "6",
+        "12"
+      ],
+      "correct": 1,
+      "hint": "两组对角线路的单价和应相等。",
+      "feedback": "甲南与乙北各增1件，甲北与乙南各减1件，净变化5＋x−8−7＝0，故x＝10。",
+      "transfer": true
+    },
+    {
+      "id": "math.count-sticks-in-a-triangle-chain-by-tracking-the-first-piece-and-shared-edges.r394-ma-basic",
+      "topic": "math.count-sticks-in-a-triangle-chain-by-tracking-the-first-piece-and-shared-edges",
+      "type": "choice",
+      "prompt": "一排等边三角形用小棒拼成，每边一根。相邻两形共用一边，其他边不重合。拼12个三角形需多少根？",
+      "options": [
+        "24根",
+        "25根",
+        "26根",
+        "36根"
+      ],
+      "correct": 1,
+      "hint": "第一个用3根，后面每个增加2根。",
+      "feedback": "12个三角形有11条共用边，3＋11×2＝25根。",
+      "transfer": false
+    },
+    {
+      "id": "math.count-sticks-in-a-triangle-chain-by-tracking-the-first-piece-and-shared-edges.r394-ma-transfer",
+      "topic": "math.count-sticks-in-a-triangle-chain-by-tracking-the-first-piece-and-shared-edges",
+      "type": "choice",
+      "prompt": "用38根等长小棒恰好拼两排互不相接的三角形，每边一根。每排从第二个起都只与前一个共用一边。两排合计多少个三角形？",
+      "options": [
+        "18个",
+        "19个",
+        "17个",
+        "12个"
+      ],
+      "correct": 0,
+      "hint": "每排都要单独计算开头。",
+      "feedback": "每排拼n个用2n＋1根，两排共多出2根开头用棒，所以总数为(38−2)÷2＝18个。",
+      "transfer": true
+    },
+    {
+      "id": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection.r394-ma-basic",
+      "topic": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection",
+      "type": "choice",
+      "prompt": "平面绕原点旋转60°，对于实数域内的非零向量，哪个结论正确？",
+      "options": [
+        "每个方向都是特征方向",
+        "只有水平向量是特征向量",
+        "每个向量倍率都为−1",
+        "没有实特征方向"
+      ],
+      "correct": 3,
+      "hint": "实特征向量与它的像必须共线。",
+      "feedback": "转过60°后非零向量与原向量不共线，故不存在实特征方向。",
+      "transfer": false
+    },
+    {
+      "id": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection.r394-ma-transfer",
+      "topic": "math.decide-whether-a-planar-rotation-has-a-real-eigendirection",
+      "type": "choice",
+      "prompt": "先绕原点逆时针旋转120°，再绕原点同向旋转60°。合成变换对任意非零向量v的作用是什么？",
+      "options": [
+        "变为v",
+        "没有实特征向量",
+        "变为−v，所有方向都是特征方向",
+        "仅竖直方向保持共线"
+      ],
+      "correct": 2,
+      "hint": "同心同向旋转的角度可以相加。",
+      "feedback": "合成角为180°，像与原向量等长反向，故倍率为−1。",
+      "transfer": true
+    },
+    {
+      "id": "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square.r394-ma-basic",
+      "topic": "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square",
+      "type": "choice",
+      "prompt": "圆的直径为10厘米，外切正方形的边与圆相切，内接正方形四个顶点在圆上。两正方形面积之差是多少？",
+      "options": [
+        "25平方厘米",
+        "75平方厘米",
+        "50平方厘米",
+        "100平方厘米"
+      ],
+      "correct": 2,
+      "hint": "直径分别是外方的边长和内方的对角线长。",
+      "feedback": "外方面积为100，内方按两条对角线的积除以2得50，相差50平方厘米。",
+      "transfer": false
+    },
+    {
+      "id": "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square.r394-ma-transfer",
+      "topic": "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square",
+      "type": "choice",
+      "prompt": "一个圆的内接正方形面积是72平方厘米。该圆的外切正方形周长是多少？",
+      "options": [
+        "48厘米",
+        "36厘米",
+        "24厘米",
+        "144厘米"
+      ],
+      "correct": 0,
+      "hint": "内方面积等于直径平方的一半。",
+      "feedback": "直径平方为72×2＝144，直径为12厘米，外方边长也是12厘米，周长为48厘米。",
+      "transfer": true
+    },
+    {
+      "id": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions.r394-ma-basic",
+      "topic": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions",
+      "type": "choice",
+      "prompt": "要估计一台打印机在普通模式下每分钟通常打印多少张，哪种记录最合适？",
+      "options": [
+        "只记最快一次",
+        "混用普通和草稿模式，不作区分",
+        "只记录每张纸的价格",
+        "同种纸张和页面，普通模式下多次记录每分钟张数"
+      ],
+      "correct": 3,
+      "hint": "固定对象和状态再重复测量。",
+      "feedback": "相同纸张、页面和模式能让各次数据可比，多次记录比只取最快一次更能反映通常水平。",
+      "transfer": false
+    },
+    {
+      "id": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions.r394-ma-transfer",
+      "topic": "math.design-repeat-measurements-of-one-object-with-comparable-trial-conditions",
+      "type": "choice",
+      "prompt": "同一台机器标准挡每2分钟产出36、40、38件，高速挡每2分钟产出54件。按标准挡记录估计其平均每分钟产量是多少？",
+      "options": [
+        "21件",
+        "19件",
+        "38件",
+        "27件"
+      ],
+      "correct": 1,
+      "hint": "筛出标准挡，再统一时间单位。",
+      "feedback": "标准挡共用6分钟产出114件，114÷6＝19件每分钟，高速挡不参与。",
+      "transfer": true
+    },
+    {
+      "id": "math.design-separate-comparable-measures-for-reading-preference-and-quantity.r394-ma-basic",
+      "topic": "math.design-separate-comparable-measures-for-reading-preference-and-quantity",
+      "type": "choice",
+      "prompt": "调查班级学生偏爱的读物类型和上周阅读量，需要哪一对记录？",
+      "options": [
+        "最喜欢的书类、最喜欢的作者",
+        "上周总页数、上周阅读天数",
+        "最喜欢的书类、上周读完的总页数",
+        "最喜欢的书名、书的颜色"
+      ],
+      "correct": 2,
+      "hint": "一个问题需要类别，一个需要数量。",
+      "feedback": "最喜欢的书类反映爱好，上周总页数按统一单位记录阅读量，二者能分别回答两个问题。",
+      "transfer": false
+    },
+    {
+      "id": "math.design-separate-comparable-measures-for-reading-preference-and-quantity.r394-ma-transfer",
+      "topic": "math.design-separate-comparable-measures-for-reading-preference-and-quantity",
+      "type": "choice",
+      "prompt": "甲乙两班用同一选项调查最喜欢的书类。上月阅读量甲按本数记，乙按页数记，每本页数不同。想按页数比较，哪项调整合适？",
+      "options": [
+        "把甲班每本都算成1页",
+        "丢掉爱好记录，直接比较已有数字",
+        "只问乙班最喜欢哪本书",
+        "保留爱好记录，补齐甲班上月实际阅读页数"
+      ],
+      "correct": 3,
+      "hint": "时间一致还要检查单位。",
+      "feedback": "两班爱好题的口径一致。阅读量单位不同且无统一换算，需补充甲班同月实际阅读页数。",
+      "transfer": true
+    },
+    {
+      "id": "math.distinguish-simple-random-selection-from-guaranteed-balance-in-one-realized-sample.r394-ma-basic",
+      "topic": "math.distinguish-simple-random-selection-from-guaranteed-balance-in-one-realized-sample",
+      "type": "choice",
+      "prompt": "袋里有6张红卡和6张蓝卡，大小相同，充分混匀后随机取2张不放回。哪种结果有可能出现？",
+      "options": [
+        "必定一红一蓝",
+        "必定都是蓝卡",
+        "两张都是红卡",
+        "两次取到同一张卡"
+      ],
+      "correct": 2,
+      "hint": "等机会不等于每次都按比例出现。",
+      "feedback": "取走一张红卡后仍有5张红卡，第二张也可能是红卡。不放回排除了同一张卡重复出现。",
+      "transfer": false
+    },
+    {
+      "id": "math.distinguish-simple-random-selection-from-guaranteed-balance-in-one-realized-sample.r394-ma-transfer",
+      "topic": "math.distinguish-simple-random-selection-from-guaranteed-balance-in-one-realized-sample",
+      "type": "choice",
+      "prompt": "两个社团各20人，互无重叠，要抽6人并保证每团恰有3人，且人人入选机会相同。哪个方案符合？",
+      "options": [
+        "混合名册随机抽6人，不限制组别",
+        "只抽一个团的6人",
+        "两团各取名单前3人",
+        "在两团各自名册中分别随机抽3名不同成员"
+      ],
+      "correct": 3,
+      "hint": "既看名额是否固定，又看个人机会。",
+      "feedback": "两团等大，各随机抽3人使每人入选机会都是3/20，并保证人数均衡。混抽无法保证恰各3人。",
+      "transfer": true
+    },
+    {
+      "id": "math.enumerate-distinct-decimals-by-fixing-the-decimal-point-and-digit-order.r394-ma-basic",
+      "topic": "math.enumerate-distinct-decimals-by-fixing-the-decimal-point-and-digit-order",
+      "type": "choice",
+      "prompt": "数字卡1、3、7各用一次，另加一个小数点，摆成整数部分有两位的小数。共有几种？",
+      "options": [
+        "3种",
+        "9种",
+        "6种",
+        "12种"
+      ],
+      "correct": 2,
+      "hint": "先选十位，再选个位。",
+      "feedback": "十位有3种选法，个位剩2种，最后一张固定在十分位，共3×2＝6种。",
+      "transfer": false
+    },
+    {
+      "id": "math.enumerate-distinct-decimals-by-fixing-the-decimal-point-and-digit-order.r394-ma-transfer",
+      "topic": "math.enumerate-distinct-decimals-by-fixing-the-decimal-point-and-digit-order",
+      "type": "choice",
+      "prompt": "用数字卡2、4、6各一次，加一个小数点，点的前后都要有数字。能摆出几个小于25的小数？",
+      "options": [
+        "6个",
+        "8个",
+        "10个",
+        "7个"
+      ],
+      "correct": 3,
+      "hint": "先数整数部分只有一位的，再查两位的。",
+      "feedback": "整数部分一位的6个都小于25。两位的只有24.6小于25，所以共有7个。",
+      "transfer": true
+    },
+    {
+      "id": "math.expand-a-three-by-three-determinant-along-its-first-row.r394-ma-basic",
+      "topic": "math.expand-a-three-by-three-determinant-along-its-first-row",
+      "type": "choice",
+      "prompt": "矩阵三行是(2,0,1)、(1,3,0)、(0,4,2)，行列式是多少？",
+      "options": [
+        "16",
+        "8",
+        "12",
+        "−16"
+      ],
+      "correct": 0,
+      "hint": "首行第一和第三项取正号。",
+      "feedback": "按首行展开得2×(3×2−0)＋1×(1×4−0)＝16。",
+      "transfer": false
+    },
+    {
+      "id": "math.expand-a-three-by-three-determinant-along-its-first-row.r394-ma-transfer",
+      "topic": "math.expand-a-three-by-three-determinant-along-its-first-row",
+      "type": "choice",
+      "prompt": "三阶方阵三行是(1,k,0)、(2,3,1)、(0,4,2)。若行列式为−10，k为多少？",
+      "options": [
+        "−3",
+        "3",
+        "2",
+        "−2"
+      ],
+      "correct": 1,
+      "hint": "首行第二项的代数余子式带负号。",
+      "feedback": "行列式为1×(6−4)−k×(4−0)＝2−4k，令其等于−10，解得k＝3。",
+      "transfer": true
+    },
+    {
+      "id": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total.r394-ma-basic",
+      "topic": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total",
+      "type": "choice",
+      "prompt": "某展两日总人数分别为100和150，学生分别为40和45人。学生人数及其占比如何变化？",
+      "options": [
+        "人数增加，占比下降",
+        "人数和占比都增加",
+        "人数下降，占比增加",
+        "人数增加，占比不变"
+      ],
+      "correct": 0,
+      "hint": "各日分别除以该日总人数。",
+      "feedback": "人数从40增至45，占比从40%降到30%，因为总人数增长更快。",
+      "transfer": false
+    },
+    {
+      "id": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total.r394-ma-transfer",
+      "topic": "math.explain-a-rising-category-amount-with-a-falling-share-of-a-growing-total",
+      "type": "choice",
+      "prompt": "上月一类订单有60笔，占全部订单的20%。本月该类只有54笔，占比却升至30%。全部订单减少多少？",
+      "options": [
+        "6笔",
+        "180笔",
+        "300笔",
+        "120笔"
+      ],
+      "correct": 3,
+      "hint": "用部分量除以所占比例。",
+      "feedback": "上月总量60÷20%＝300笔，本月54÷30%＝180笔，总量减少120笔，所以部分量下降时占比仍能提高。",
+      "transfer": true
+    },
+    {
+      "id": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component.r394-ma-basic",
+      "topic": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component",
+      "type": "choice",
+      "prompt": "封闭两组每轮甲向乙转出30%，乙向甲转出20%，比例均按轮初各组计。平衡时甲占总量多少？",
+      "options": [
+        "40%",
+        "60%",
+        "30%",
+        "20%"
+      ],
+      "correct": 0,
+      "hint": "平衡时双向流量相等。",
+      "feedback": "0.3甲＝0.2乙，所以甲与乙之比为2∶3，甲占2/5即40%。",
+      "transfer": false
+    },
+    {
+      "id": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component.r394-ma-transfer",
+      "topic": "math.explain-two-state-equilibrium-by-the-decay-of-the-changing-component",
+      "type": "choice",
+      "prompt": "两类比例按矩阵A更新。已知Au＝u、Av＝−0.4v，u＝(0.3,0.7)ᵀ，v＝(1,−1)ᵀ。初始状态为u＋0.1v。甲类比例长期如何变化？",
+      "options": [
+        "始终保持0.4",
+        "在0.3两侧交替并趋近0.3",
+        "单调增至0.7",
+        "等幅振荡不收敛"
+      ],
+      "correct": 1,
+      "hint": "考察偏差倍率的符号和绝对值。",
+      "feedback": "第n轮甲比例为0.3＋0.1×(−0.4)ⁿ，偏差交替变号且绝对值趋于0。",
+      "transfer": true
+    },
+    {
+      "id": "math.find-a-narrowest-observed-value-interval-covering-a-required-count.r394-ma-basic",
+      "topic": "math.find-a-narrowest-observed-value-interval-covering-a-required-count",
+      "type": "choice",
+      "prompt": "六次测量值为12、5、11、6、9、20。包含至少3个测量值的最窄闭区间是哪一个？",
+      "options": [
+        "[5,9]",
+        "[6,11]",
+        "[9,12]",
+        "[11,20]"
+      ],
+      "correct": 2,
+      "hint": "先排序，再看相隔两个位置的差。",
+      "feedback": "排序为5、6、9、11、12、20，连续三项跨度为4、5、3、9，故最窄的是[9,12]。",
+      "transfer": false
+    },
+    {
+      "id": "math.find-a-narrowest-observed-value-interval-covering-a-required-count.r394-ma-transfer",
+      "topic": "math.find-a-narrowest-observed-value-interval-covering-a-required-count",
+      "type": "choice",
+      "prompt": "一组耗时为2.1、2.2、2.2、2.8、3.0、3.1、3.1、4.5秒。要用闭区间覆盖至少4条记录，最小宽度是多少秒？",
+      "options": [
+        "0.3",
+        "0.1",
+        "0.6",
+        "0.7"
+      ],
+      "correct": 0,
+      "hint": "相同读数按不同记录计数。",
+      "feedback": "比较连续四项的首尾差，依次为0.7、0.8、0.9、0.3、1.5秒，[2.8,3.1]包含四项，宽度最小。",
+      "transfer": true
+    },
+    {
+      "id": "math.find-the-two-facing-page-numbers-from-their-odd-sum.r394-ma-basic",
+      "topic": "math.find-the-two-facing-page-numbers-from-their-odd-sum",
+      "type": "choice",
+      "prompt": "书的左页为偶数，右页比左页多1。两页页码之和是105，右页是多少？",
+      "options": [
+        "52",
+        "54",
+        "53",
+        "51"
+      ],
+      "correct": 2,
+      "hint": "减去多出的1再平分，最后找右页。",
+      "feedback": "左页为(105−1)÷2＝52，右页为53。",
+      "transfer": false
+    },
+    {
+      "id": "math.find-the-two-facing-page-numbers-from-their-odd-sum.r394-ma-transfer",
+      "topic": "math.find-the-two-facing-page-numbers-from-their-odd-sum",
+      "type": "choice",
+      "prompt": "一本书左页是偶数，右页比左页多1。现在两页页码之和是89，向后翻一张纸，新的一对页码是什么？",
+      "options": [
+        "45和46",
+        "46和47",
+        "44和45",
+        "48和49"
+      ],
+      "correct": 1,
+      "hint": "翻一张纸会越过两个页码。",
+      "feedback": "原左页为(89−1)÷2＝44，原右页45，翻后新左页46，新右页47。",
+      "transfer": true
+    },
+    {
+      "id": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant.r394-ma-basic",
+      "topic": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant",
+      "type": "choice",
+      "prompt": "矩阵A的两行是(5,2)、(2,5)。A的两个特征值是什么？",
+      "options": [
+        "2和5",
+        "5和5",
+        "1和9",
+        "3和7"
+      ],
+      "correct": 3,
+      "hint": "写出(λ−5)²减去非对角元的积。",
+      "feedback": "特征方程为(λ−5)²−4＝0，得到λ＝5±2，即3和7。",
+      "transfer": false
+    },
+    {
+      "id": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant.r394-ma-transfer",
+      "topic": "math.find-two-real-eigenvalues-from-the-two-by-two-characteristic-determinant",
+      "type": "choice",
+      "prompt": "矩阵B的行是(1,−2)、(−3,2)。若一个特征值是4，另一个是多少？",
+      "options": [
+        "−1",
+        "1",
+        "−4",
+        "3"
+      ],
+      "correct": 0,
+      "hint": "两根之积等于矩阵的行列式。",
+      "feedback": "行列式为2−6＝−4，另一根为−4÷4＝−1。两根之和为3，也与对角元之和一致。",
+      "transfer": true
+    },
+    {
+      "id": "math.fix-one-coordinate-and-intersect-two-grid-position-conditions.r394-ma-basic",
+      "topic": "math.fix-one-coordinate-and-intersect-two-grid-position-conditions",
+      "type": "choice",
+      "prompt": "书架5列4行，数对先列后行。标签写成(a,3)，a可以是1至5中的任一整数。符合条件的格子有几个？",
+      "options": [
+        "4个",
+        "5个",
+        "3个",
+        "1个"
+      ],
+      "correct": 1,
+      "hint": "固定第二个数就固定了行。",
+      "feedback": "第3行有5列，每列一个位置，共5格。",
+      "transfer": false
+    },
+    {
+      "id": "math.fix-one-coordinate-and-intersect-two-grid-position-conditions.r394-ma-transfer",
+      "topic": "math.fix-one-coordinate-and-intersect-two-grid-position-conditions",
+      "type": "choice",
+      "prompt": "展柜编号先列后行。甲格在(6,2)，乙格在(3,5)。某件展品与甲同列、与乙同行，在哪格？",
+      "options": [
+        "(6,5)",
+        "(3,2)",
+        "(5,6)",
+        "(2,3)"
+      ],
+      "correct": 0,
+      "hint": "取甲的第一个数和乙的第二个数。",
+      "feedback": "甲所在列为第6列，乙所在行为第5行，唯一交点为(6,5)。",
+      "transfer": true
+    },
+    {
+      "id": "math.infer-a-piece-perimeter-from-the-exterior-of-four-rotated-rectangles.r394-ma-basic",
+      "topic": "math.infer-a-piece-perimeter-from-the-exterior-of-four-rotated-rectangles",
+      "type": "choice",
+      "prompt": "四块相同的长方形围成正方形框，外边每一边恰由一条长和一条宽接成。外边长14厘米，每块长方形周长是多少？",
+      "options": [
+        "56厘米",
+        "14厘米",
+        "28厘米",
+        "42厘米"
+      ],
+      "correct": 2,
+      "hint": "长方形周长是两组长加宽。",
+      "feedback": "一长一宽共14厘米，每块长方形周长为14×2＝28厘米。",
+      "transfer": false
+    },
+    {
+      "id": "math.infer-a-piece-perimeter-from-the-exterior-of-four-rotated-rectangles.r394-ma-transfer",
+      "topic": "math.infer-a-piece-perimeter-from-the-exterior-of-four-rotated-rectangles",
+      "type": "choice",
+      "prompt": "四块相同长方形围成正方形框，每条外边由一长一宽组成，外周长80厘米。取出其中一块，量得宽7厘米。它的长和周长各是多少？",
+      "options": [
+        "长13厘米，周长40厘米",
+        "长13厘米，周长20厘米",
+        "长20厘米，周长54厘米",
+        "长7厘米，周长28厘米"
+      ],
+      "correct": 0,
+      "hint": "先从外周长求正方形边长。",
+      "feedback": "外边长80÷4＝20厘米，长方形长20−7＝13厘米，周长20×2＝40厘米。",
+      "transfer": true
+    },
+    {
+      "id": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans.r394-ma-basic",
+      "topic": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans",
+      "type": "choice",
+      "prompt": "用量x为非负整数，三方案收费分别为甲3x＋4、乙x＋16、丙18元。甲乙同价时，哪种方案最低？",
+      "options": [
+        "甲乙并列最低",
+        "乙独自最低",
+        "三者同价",
+        "丙独自最低"
+      ],
+      "correct": 3,
+      "hint": "代入交点后别漏掉第三种价格。",
+      "feedback": "由3x＋4＝x＋16得x＝6，甲乙均22元，丙18元最低。",
+      "transfer": false
+    },
+    {
+      "id": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans.r394-ma-transfer",
+      "topic": "math.keep-only-intersections-that-change-the-cheapest-of-three-cost-plans",
+      "type": "choice",
+      "prompt": "套餐费用为甲4x、乙2x＋8、丙22元，x为非负整数。只有乙最便宜时，x可取哪些值？",
+      "options": [
+        "4、5、6",
+        "5、6",
+        "5、6、7",
+        "4、7"
+      ],
+      "correct": 1,
+      "hint": "乙要严格低于另两项。",
+      "feedback": "2x＋8＜4x给出x＞4，2x＋8＜22给出x＜7。只有5和6满足，端点处有并列。",
+      "transfer": true
+    },
+    {
+      "id": "math.minimize-the-perimeter-of-an-array-with-a-fixed-number-of-square-units.r394-ma-basic",
+      "topic": "math.minimize-the-perimeter-of-an-array-with-a-fixed-number-of-square-units",
+      "type": "choice",
+      "prompt": "18块边长1厘米的小方片无缝无重叠地铺成长方形。哪种排法周长最短？",
+      "options": [
+        "2行9列",
+        "3行6列",
+        "1行18列",
+        "三种都一样"
+      ],
+      "correct": 1,
+      "hint": "比较每种排法的行数与列数之和。",
+      "feedback": "三种排法的长宽和分别为9、11、19厘米，3行6列的周长只有18厘米，最短。",
+      "transfer": false
+    },
+    {
+      "id": "math.minimize-the-perimeter-of-an-array-with-a-fixed-number-of-square-units.r394-ma-transfer",
+      "topic": "math.minimize-the-perimeter-of-an-array-with-a-fixed-number-of-square-units",
+      "type": "choice",
+      "prompt": "20块边长2厘米的正方形砖拼成长方形，不重叠也不留空。最短周长是多少？",
+      "options": [
+        "36厘米",
+        "18厘米",
+        "40厘米",
+        "48厘米"
+      ],
+      "correct": 0,
+      "hint": "列出乘积为20的整数对，再换算实际边长。",
+      "feedback": "1×20、2×10、4×5中，4＋5最小。对应边长8和10厘米，周长为36厘米。",
+      "transfer": true
+    },
+    {
+      "id": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions.r394-ma-basic",
+      "topic": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions",
+      "type": "choice",
+      "prompt": "花圃排成4列3行，每块横向x米、纵向y米。只在相邻行列之间留宽d米的通道。整体横向和纵向长度依次是什么？",
+      "options": [
+        "4x＋3d，3y＋2d",
+        "4x＋4d，3y＋3d",
+        "3x＋2d，4y＋3d",
+        "4x＋2d，3y＋3d"
+      ],
+      "correct": 0,
+      "hint": "通道比该方向的地块少一条。",
+      "feedback": "横向跨过4块和3条通道，纵向跨过3块和2条通道，宽度都用d表示。",
+      "transfer": false
+    },
+    {
+      "id": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions.r394-ma-transfer",
+      "topic": "math.model-equal-width-interior-paths-in-a-rectangular-grid-by-two-directions",
+      "type": "choice",
+      "prompt": "相同正方形展位排成3列2行，横向总宽19米，纵向总长12米。只在相邻行列间留同宽通道。通道宽几米？",
+      "options": [
+        "1米",
+        "3米",
+        "5米",
+        "2米"
+      ],
+      "correct": 3,
+      "hint": "设展位边长为a，比较3a＋2d和2a＋d。",
+      "feedback": "3a＋2d＝19，2a＋d＝12。后式乘2减前式得a＝5，再得d＝2米。",
+      "transfer": true
+    },
+    {
+      "id": "math.pass-a-midpoint-across-two-intersecting-segments-with-parallel-side-angles.r394-ma-basic",
+      "topic": "math.pass-a-midpoint-across-two-intersecting-segments-with-parallel-side-angles",
+      "type": "choice",
+      "prompt": "A、O、B依次共线，C、O、D依次共线，两直线相交，AC平行于BD，AO＝OB。若CO＝7厘米，CD为多少？",
+      "options": [
+        "7厘米",
+        "3.5厘米",
+        "14厘米",
+        "无法确定"
+      ],
+      "correct": 2,
+      "hint": "由平行得到∠CAO＝∠DBO，再用对顶角。",
+      "feedback": "∠AOC＝∠BOD，结合平行得到的等角与AO＝OB，按角边角可证△AOC与△BOD全等。OD＝OC＝7厘米，CD＝14厘米。",
+      "transfer": false
+    },
+    {
+      "id": "math.pass-a-midpoint-across-two-intersecting-segments-with-parallel-side-angles.r394-ma-transfer",
+      "topic": "math.pass-a-midpoint-across-two-intersecting-segments-with-parallel-side-angles",
+      "type": "choice",
+      "prompt": "两根线段PR、QS相交于各自内部的M，PQ平行于RS，QM＝MS。若PM＝3x−2，MR＝x＋8，PR是多少？",
+      "options": [
+        "26",
+        "13",
+        "10",
+        "16"
+      ],
+      "correct": 0,
+      "hint": "先用平行和对顶角证明PM＝MR。",
+      "feedback": "∠PQM＝∠RSM且∠PMQ＝∠RMS，夹边相等，两三角形全等。3x−2＝x＋8得x＝5，两段各为13，故PR＝26。",
+      "transfer": true
+    },
+    {
+      "id": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights.r394-ma-basic",
+      "topic": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights",
+      "type": "choice",
+      "prompt": "投篮练习第一轮8投6中，第二轮12投7中，总命中率是多少？",
+      "options": [
+        "65%",
+        "60%",
+        "70%",
+        "75%"
+      ],
+      "correct": 0,
+      "hint": "先合计命中数和出手数。",
+      "feedback": "共20投13中，13÷20＝65%，两轮出手数不相同。",
+      "transfer": false
+    },
+    {
+      "id": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights.r394-ma-transfer",
+      "topic": "math.pool-sports-hit-rates-with-the-actual-number-of-attempts-as-weights",
+      "type": "choice",
+      "prompt": "两组练习中第一组20次命中率60%，第二组30次。若合计命中率72%，第二组命中率是多少？",
+      "options": [
+        "84%",
+        "76%",
+        "72%",
+        "80%"
+      ],
+      "correct": 3,
+      "hint": "先从合计命中数扣除第一组。",
+      "feedback": "共命中50×72%＝36次，第一组命中12次。第二组24÷30＝80%。",
+      "transfer": true
+    },
+    {
+      "id": "math.predict-first-circular-meeting-or-lapping-time-from-known-lap-times.r394-ma-basic",
+      "topic": "math.predict-first-circular-meeting-or-lapping-time-from-known-lap-times",
+      "type": "choice",
+      "prompt": "两人从环道同一点同时反向匀速出发。甲每圈4分钟，乙每圈6分钟。首次再相遇需多久？",
+      "options": [
+        "2分40秒",
+        "2分24秒",
+        "5分",
+        "12分"
+      ],
+      "correct": 1,
+      "hint": "每分钟共同走过几分之一圈？",
+      "feedback": "每分钟合走1/4＋1/6＝5/12圈，相遇需12/5分钟，即2分24秒。",
+      "transfer": false
+    },
+    {
+      "id": "math.predict-first-circular-meeting-or-lapping-time-from-known-lap-times.r394-ma-transfer",
+      "topic": "math.predict-first-circular-meeting-or-lapping-time-from-known-lap-times",
+      "type": "choice",
+      "prompt": "在同一环道上，甲每圈5分钟，乙每圈8分钟。出发时乙已在甲前方四分之一圈，两人同时开始同向匀速走。甲第一次追上乙用多久？",
+      "options": [
+        "3分20秒",
+        "3分40秒",
+        "10分",
+        "13分20秒"
+      ],
+      "correct": 0,
+      "hint": "用领先圈数除以每分钟圈数之差。",
+      "feedback": "甲每分钟多走1/5−1/8＝3/40圈，追上需1/4÷(3/40)＝10/3分钟，即3分20秒。",
+      "transfer": true
+    },
+    {
+      "id": "math.preserve-remaining-area-when-moving-a-fully-contained-circular-hole.r394-ma-basic",
+      "topic": "math.preserve-remaining-area-when-moving-a-fully-contained-circular-hole",
+      "type": "choice",
+      "prompt": "半径8厘米的圆片上有一个半径2厘米的完整圆孔。若圆孔的位置改到距圆片中心5厘米处，剩余面积是多少？",
+      "options": [
+        "36π平方厘米",
+        "64π平方厘米",
+        "39π平方厘米",
+        "60π平方厘米"
+      ],
+      "correct": 3,
+      "hint": "先检查5＋2是否超过8。",
+      "feedback": "孔的最远点距圆心7厘米，仍在圆片内，剩余面积为π×(8²−2²)＝60π平方厘米。",
+      "transfer": false
+    },
+    {
+      "id": "math.preserve-remaining-area-when-moving-a-fully-contained-circular-hole.r394-ma-transfer",
+      "topic": "math.preserve-remaining-area-when-moving-a-fully-contained-circular-hole",
+      "type": "choice",
+      "prompt": "两个半径10厘米的圆片各去掉一个半径4厘米的孔。甲孔居中，乙孔中心距圆片中心7厘米，超出纸片部分不再扣面积。两片谁剩得多？",
+      "options": [
+        "甲剩得多",
+        "剩得一样多",
+        "乙剩得多",
+        "无法判断"
+      ],
+      "correct": 2,
+      "hint": "乙的孔是否全部落在圆片里？",
+      "feedback": "7＋4＝11大于10，乙孔的一部分在纸片外，实际扣掉的面积比甲小，乙剩得更多。",
+      "transfer": true
+    },
+    {
+      "id": "math.propagate-a-linear-combination-of-two-plane-eigenvectors.r394-ma-basic",
+      "topic": "math.propagate-a-linear-combination-of-two-plane-eigenvectors",
+      "type": "choice",
+      "prompt": "若Au＝−2u，Av＝3v，且u、v不共线，A²(u＋2v)等于什么？",
+      "options": [
+        "−4u＋18v",
+        "4u＋9v",
+        "4u＋18v",
+        "−2u＋6v"
+      ],
+      "correct": 2,
+      "hint": "分别给两个方向乘上特征值的平方。",
+      "feedback": "A²u＝4u，A²v＝9v，第二项的系数2仍要保留，故为4u＋18v。",
+      "transfer": false
+    },
+    {
+      "id": "math.propagate-a-linear-combination-of-two-plane-eigenvectors.r394-ma-transfer",
+      "topic": "math.propagate-a-linear-combination-of-two-plane-eigenvectors",
+      "type": "choice",
+      "prompt": "设u＝(1,0)ᵀ，v＝(1,2)ᵀ，Au＝2u，Av＝−v。求A³(5,4)ᵀ。",
+      "options": [
+        "(22,−4)ᵀ",
+        "(26,4)ᵀ",
+        "(40,−4)ᵀ",
+        "(24,−2)ᵀ"
+      ],
+      "correct": 0,
+      "hint": "先写(5,4)ᵀ＝au＋bv，从第二分量求b。",
+      "feedback": "由2b＝4得b＝2，a＝3。三次作用后为24u−2v，合成得(22,−4)ᵀ。",
+      "transfer": true
+    },
+    {
+      "id": "math.prove-triangle-congruence-from-two-matching-sides-and-a-median-to-one-of-them.r394-ma-basic",
+      "topic": "math.prove-triangle-congruence-from-two-matching-sides-and-a-median-to-one-of-them",
+      "type": "choice",
+      "prompt": "△ABC与△PQR中，AB＝PQ，AC＝PR。D、S分别为BC、QR的中点，且BC＝QR。若另知AD＝PS，要用三边相等证明△ABD与△PQS全等，哪组边长关系必须由中点条件推出？",
+      "options": [
+        "AD＝PS",
+        "BD＝QS",
+        "AB＝PQ",
+        "AC＝PR"
+      ],
+      "correct": 1,
+      "hint": "看哪个等量关系没有直接给出。",
+      "feedback": "D、S为中点，BD和QS分别为BC与QR的一半，因此相等。加上AB＝PQ、AD＝PS可用边边边判定。",
+      "transfer": false
+    },
+    {
+      "id": "math.prove-triangle-congruence-from-two-matching-sides-and-a-median-to-one-of-them.r394-ma-transfer",
+      "topic": "math.prove-triangle-congruence-from-two-matching-sides-and-a-median-to-one-of-them",
+      "type": "choice",
+      "prompt": "△ABC和△DEF中，BC＝EF＝16，AB＝DE＝11。M、N分别是BC和EF的中点，AM＝DN＝9。若AC＝13，求DF。",
+      "options": [
+        "9",
+        "11",
+        "16",
+        "13"
+      ],
+      "correct": 3,
+      "hint": "先比较△ABM和△DEN，再找大三角形的夹角。",
+      "feedback": "BM＝EN＝8，两个小三角形三边对应相等，故∠ABC＝∠DEF。由边角边可得两大三角形全等，DF＝AC＝13。",
+      "transfer": true
+    },
+    {
+      "id": "math.recover-a-baseline-period-average-from-a-combined-total-and-a-rate-change.r394-ma-basic",
+      "topic": "math.recover-a-baseline-period-average-from-a-combined-total-and-a-rate-change",
+      "type": "choice",
+      "prompt": "前2个月平均每月售出x本，后5个月平均每月比前期多12本，7个月共售410本。正确的方程是哪一个？",
+      "options": [
+        "2x＋5(x＋12)＝410",
+        "2x＋5x＋12＝410",
+        "5x＋2(x＋12)＝410",
+        "2x＋5(x−12)＝410"
+      ],
+      "correct": 0,
+      "hint": "后期每个月都比基准多12本。",
+      "feedback": "前期总量2x，后期总量5(x＋12)，两期相加为410。",
+      "transfer": false
+    },
+    {
+      "id": "math.recover-a-baseline-period-average-from-a-combined-total-and-a-rate-change.r394-ma-transfer",
+      "topic": "math.recover-a-baseline-period-average-from-a-combined-total-and-a-rate-change",
+      "type": "choice",
+      "prompt": "图书角前5个月的月均借阅量比后2个月多14本，7个月合计532本。前5个月平均每月借出多少本？",
+      "options": [
+        "76本",
+        "66本",
+        "84本",
+        "80本"
+      ],
+      "correct": 3,
+      "hint": "设前期月均量x，后期用x−14。",
+      "feedback": "5x＋2(x−14)＝532，所以7x＝560，前期平均每月80本。",
+      "transfer": true
+    },
+    {
+      "id": "math.recover-a-common-threshold-from-opposite-offsets-and-a-ratio.r394-ma-basic",
+      "topic": "math.recover-a-common-threshold-from-opposite-offsets-and-a-ratio",
+      "type": "choice",
+      "prompt": "两个班有同一个收集目标。甲班超出目标8件，乙班差4件，甲的件数是乙的2倍。目标是多少件？",
+      "options": [
+        "16件",
+        "12件",
+        "20件",
+        "24件"
+      ],
+      "correct": 0,
+      "hint": "把实际件数分别写成目标加8和减4。",
+      "feedback": "设目标为x，则x＋8＝2(x−4)，解得x＝16。实际为24件与12件，符合倍数关系。",
+      "transfer": false
+    },
+    {
+      "id": "math.recover-a-common-threshold-from-opposite-offsets-and-a-ratio.r394-ma-transfer",
+      "topic": "math.recover-a-common-threshold-from-opposite-offsets-and-a-ratio",
+      "type": "choice",
+      "prompt": "两次阅读共用一个页数目标。第一次超出9页，第二次少6页，实际页数之比是4∶3。两次实际共读多少页？",
+      "options": [
+        "90页",
+        "102页",
+        "111页",
+        "105页"
+      ],
+      "correct": 3,
+      "hint": "实际相差的页数等于比中的几份？",
+      "feedback": "第一次比第二次多9＋6＝15页，刚好对应1份。两次合计7份，即105页。",
+      "transfer": true
+    },
+    {
+      "id": "math.remove-the-same-overlapping-angle-from-two-congruent-corner-angles.r394-ma-basic",
+      "topic": "math.remove-the-same-overlapping-angle-from-two-congruent-corner-angles",
+      "type": "choice",
+      "prompt": "射线OA、OB、OC、OD依次排列在一个平角内部。由两三角形全等知∠AOC＝∠BOD＝64°。若∠AOD＝95°，两角共有的∠BOC是多少？",
+      "options": [
+        "31°",
+        "33°",
+        "64°",
+        "62°"
+      ],
+      "correct": 1,
+      "hint": "两个角的和把共有角数了两次。",
+      "feedback": "∠AOC＋∠BOD＝∠AOD＋∠BOC，所以∠BOC＝128°−95°＝33°。",
+      "transfer": false
+    },
+    {
+      "id": "math.remove-the-same-overlapping-angle-from-two-congruent-corner-angles.r394-ma-transfer",
+      "topic": "math.remove-the-same-overlapping-angle-from-two-congruent-corner-angles",
+      "type": "choice",
+      "prompt": "在一个平角内部依次有OP、OQ、OR、OS四条射线。全等条件给出∠POR＝∠QOS，已知∠QOR＝24°且∠POS＝100°。求∠ROS。",
+      "options": [
+        "76°",
+        "62°",
+        "24°",
+        "38°"
+      ],
+      "correct": 3,
+      "hint": "从两相等角中扣掉共有角。",
+      "feedback": "两个大角均减去∠QOR，得∠POQ＝∠ROS。它们的和为100°−24°＝76°，所以各38°。",
+      "transfer": true
+    },
+    {
+      "id": "math.require-an-eligible-comparison-record-before-asking-a-relative-survey-item.r394-ma-basic",
+      "topic": "math.require-an-eligible-comparison-record-before-asking-a-relative-survey-item",
+      "type": "choice",
+      "prompt": "问卷要比较新版校报和旧版校报的排版。哪组受访者能直接比较？",
+      "options": [
+        "只读过新版的人",
+        "只读过旧版的人",
+        "读过两个版本的人",
+        "两版都没读过的人"
+      ],
+      "correct": 2,
+      "hint": "比较题需要对照对象。",
+      "feedback": "直接比较要求对两个版本都有阅读经历。只读过一版的人仍可评价那一版，但不适合直接比较。",
+      "transfer": false
+    },
+    {
+      "id": "math.require-an-eligible-comparison-record-before-asking-a-relative-survey-item.r394-ma-transfer",
+      "topic": "math.require-an-eligible-comparison-record-before-asking-a-relative-survey-item",
+      "type": "choice",
+      "prompt": "80人试用新系统，其中50人还用过旧系统。这50人都完成比较题，32人认为新版更清楚。按有效比较人数，比例是多少？",
+      "options": [
+        "40%",
+        "64%",
+        "62.5%",
+        "60%"
+      ],
+      "correct": 1,
+      "hint": "用实际有比较经历且作答的人数作分母。",
+      "feedback": "有效比较人数为50，32÷50＝64%。把80人全部作为分母会把不能比较者也算入。",
+      "transfer": true
+    },
+    {
+      "id": "math.resolve-a-single-response-count-mismatch-before-using-a-sample-share.r394-ma-basic",
+      "topic": "math.resolve-a-single-response-count-mismatch-before-using-a-sample-share",
+      "type": "choice",
+      "prompt": "单选调查注明有90份有效答卷，每份选一项，所有选项计数为21、32、42。估算全校选择第一项的人数之前，应怎样处理？",
+      "options": [
+        "先查明合计95与90不符的原因",
+        "直接用21÷90",
+        "直接用21÷95",
+        "把多出的5份任意删掉"
+      ],
+      "correct": 0,
+      "hint": "检查各互斥选项的合计。",
+      "feedback": "21＋32＋42＝95，与90份有效答卷矛盾。未核实前不能随意选择比例分母或删改计数。",
+      "transfer": false
+    },
+    {
+      "id": "math.resolve-a-single-response-count-mismatch-before-using-a-sample-share.r394-ma-transfer",
+      "topic": "math.resolve-a-single-response-count-mismatch-before-using-a-sample-share",
+      "type": "choice",
+      "prompt": "资料写有120份有效单选，三类人数为48、36、40。查原件确认第二类实为32人，其他无误。按样本比例估计全校900人中第二类约多少人？",
+      "options": [
+        "270人",
+        "240人",
+        "300人",
+        "360人"
+      ],
+      "correct": 1,
+      "hint": "先用修正计数复核合计，再换算。",
+      "feedback": "48＋32＋40＝120与有效数一致。第二类估计人数为900×32÷120＝240人。",
+      "transfer": true
+    },
+    {
+      "id": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse.r394-ma-basic",
+      "topic": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse",
+      "type": "choice",
+      "prompt": "方程组3x＋y＝7，x＋y＝3。关于系数矩阵A及解，哪项正确？",
+      "options": [
+        "det A＝2，解为(2,1)",
+        "det A＝0，无唯一解",
+        "det A＝2，解为(1,2)",
+        "det A＝4，解为(2,1)"
+      ],
+      "correct": 0,
+      "hint": "先算行列式，再用逆矩阵左乘常数列。",
+      "feedback": "行列式3−1＝2。逆矩阵两行是(1,−1)、(−1,3)各除以2，乘(7,3)ᵀ得(2,1)ᵀ，代回两式均成立。",
+      "transfer": false
+    },
+    {
+      "id": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse.r394-ma-transfer",
+      "topic": "math.solve-a-nonsingular-two-equation-system-by-applying-the-inverse",
+      "type": "choice",
+      "prompt": "方程组2x−y＝5，3x＋2y＝4。用系数矩阵的逆求解，x−y等于多少？",
+      "options": [
+        "1",
+        "−3",
+        "3",
+        "2"
+      ],
+      "correct": 2,
+      "hint": "行列式为7，注意逆矩阵的非对角元符号。",
+      "feedback": "逆矩阵两行是(2,1)、(−3,2)各除以7，乘(5,4)ᵀ得(2,−1)ᵀ，代回得5和4，所以x−y＝3。",
+      "transfer": true
+    },
+    {
+      "id": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector.r394-ma-basic",
+      "topic": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector",
+      "type": "choice",
+      "prompt": "矩阵A的两行是(4,1)、(2,3)。下列哪个向量是特征值2对应的特征向量？",
+      "options": [
+        "(1,1)ᵀ",
+        "(0,0)ᵀ",
+        "(2,−1)ᵀ",
+        "(1,−2)ᵀ"
+      ],
+      "correct": 3,
+      "hint": "解(A−2I)v＝0，并排除零向量。",
+      "feedback": "第一行要求2x＋y＝0，第二行同样。取(1,−2)ᵀ，像为(2,−4)ᵀ，恰为原向量2倍。",
+      "transfer": false
+    },
+    {
+      "id": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector.r394-ma-transfer",
+      "topic": "math.solve-the-specified-eigenvalue-equations-for-a-nonzero-vector",
+      "type": "choice",
+      "prompt": "B的行是(2,3)、(0,−1)。特征值−1对应的特征向量写成(t,4)ᵀ，t应是多少？",
+      "options": [
+        "−4",
+        "4",
+        "−6",
+        "0"
+      ],
+      "correct": 0,
+      "hint": "第一分量应满足2t＋12＝−t。",
+      "feedback": "解得3t＝−12，t＝−4。代入后得到(4,−4)ᵀ，正好是原向量的相反向量。",
+      "transfer": true
+    },
+    {
+      "id": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs.r394-ma-basic",
+      "topic": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs",
+      "type": "choice",
+      "prompt": "甲机3台各工作2小时，乙机2台各工作5小时，共完成94件。两类机器单台每小时分别完成x、y件。对应的方程是什么？",
+      "options": [
+        "3x＋2y＝94",
+        "6x＋10y＝94",
+        "2x＋5y＝94",
+        "10x＋6y＝94"
+      ],
+      "correct": 1,
+      "hint": "各类总台时等于台数乘每台工作时长。",
+      "feedback": "甲为3×2＝6台时，乙为2×5＝10台时，各乘单台每小时产量再相加。",
+      "transfer": false
+    },
+    {
+      "id": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs.r394-ma-transfer",
+      "topic": "math.solve-two-resource-output-rates-from-machine-hours-in-separate-runs",
+      "type": "choice",
+      "prompt": "首批甲机2台各工作2小时，乙机1台工作3小时，共32件。次批甲机1台工作2小时，乙机2台各工作3小时，共34件。单台效率不变，乙机每台每小时生产几件？",
+      "options": [
+        "5件",
+        "6件",
+        "4件",
+        "3件"
+      ],
+      "correct": 2,
+      "hint": "把台数和时长相乘，得到两批各类总台时。",
+      "feedback": "设甲、乙效率分别为x、y，有4x＋3y＝32，2x＋6y＝34。第二式乘2减第一式得9y＝36，故y＝4。",
+      "transfer": true
+    },
+    {
+      "id": "math.subtract-travel-times-before-and-after-a-speed-increase-on-one-route.r394-ma-basic",
+      "topic": "math.subtract-travel-times-before-and-after-a-speed-increase-on-one-route",
+      "type": "choice",
+      "prompt": "车沿同一条长84千米的路线行驶，平均速度由每小时42千米提高到56千米。用时减少多少？",
+      "options": [
+        "14分钟",
+        "45分钟",
+        "60分钟",
+        "30分钟"
+      ],
+      "correct": 3,
+      "hint": "分别算两次用时后取差。",
+      "feedback": "原用时84÷42＝2小时，现用时84÷56＝1.5小时，少0.5小时即30分钟。",
+      "transfer": false
+    },
+    {
+      "id": "math.subtract-travel-times-before-and-after-a-speed-increase-on-one-route.r394-ma-transfer",
+      "topic": "math.subtract-travel-times-before-and-after-a-speed-increase-on-one-route",
+      "type": "choice",
+      "prompt": "同一路线提速20%后平均速度为72千米每时，全程120千米。比提速前节省多少时间？",
+      "options": [
+        "24分钟",
+        "30分钟",
+        "20分钟",
+        "12分钟"
+      ],
+      "correct": 2,
+      "hint": "提速后的速度是原来的1.2倍。",
+      "feedback": "原速度72÷1.2＝60千米每时，用时2小时。新用时120÷72＝5/3小时，节省1/3小时即20分钟。",
+      "transfer": true
+    },
+    {
+      "id": "math.sum-disjoint-opening-intervals-without-counting-the-closure.r394-ma-basic",
+      "topic": "math.sum-disjoint-opening-intervals-without-counting-the-closure",
+      "type": "choice",
+      "prompt": "展室每天上午8时50分到10时20分、下午2时到4时10分开放，其余时间关闭。每天开放多长时间？",
+      "options": [
+        "3小时40分",
+        "3小时20分",
+        "4小时",
+        "7小时20分"
+      ],
+      "correct": 0,
+      "hint": "分别求两段各有多少分钟。",
+      "feedback": "上午90分钟，下午130分钟，共220分钟，合3小时40分。",
+      "transfer": false
+    },
+    {
+      "id": "math.sum-disjoint-opening-intervals-without-counting-the-closure.r394-ma-transfer",
+      "topic": "math.sum-disjoint-opening-intervals-without-counting-the-closure",
+      "type": "choice",
+      "prompt": "借阅台上午9时到11时30分开放，下午1时40分到4时开放。今天上午晚开20分钟，其他时刻不变。今天共开放多久？",
+      "options": [
+        "4小时50分",
+        "4小时30分",
+        "5小时10分",
+        "4小时10分"
+      ],
+      "correct": 1,
+      "hint": "上午实际从9时20分开始算。",
+      "feedback": "上午实际开放2小时10分，下午开放2小时20分，共4小时30分。",
+      "transfer": true
+    },
+    {
+      "id": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes.r394-ma-basic",
+      "topic": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes",
+      "type": "choice",
+      "prompt": "箱线图两端表示最小值和最大值。甲组数据从18到26，乙组从12到18。能否断言每个甲值都严格大于每个乙值？",
+      "options": [
+        "能，甲的最大值较大",
+        "能，甲最小值等于乙最大值就足够",
+        "不能，因为乙最大值大于甲最小值",
+        "不能，两组都有18"
+      ],
+      "correct": 3,
+      "hint": "严格大于是否允许相等？",
+      "feedback": "最小甲值和最大乙值同为18，这一对相等，已足以否定严格大于。",
+      "transfer": false
+    },
+    {
+      "id": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes.r394-ma-transfer",
+      "topic": "math.test-an-all-members-ordering-claim-using-two-boxplot-extremes",
+      "type": "choice",
+      "prompt": "甲组所有读数为整数，最小值23，最大值37。乙组最小值16，最大值28。若给每个甲值加同一个非负整数，要使每个新甲值都大于每个乙值，至少加多少？",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "15"
+      ],
+      "correct": 2,
+      "hint": "用最小甲值和最大乙值比较。",
+      "feedback": "设加k，则23＋k＞28，所以k＞5，最小整数为6。",
+      "transfer": true
+    },
+    {
+      "id": "math.test-both-base-and-leg-roles-for-one-sided-isosceles-perimeter-data.r394-ma-basic",
+      "topic": "math.test-both-base-and-leg-roles-for-one-sided-isosceles-perimeter-data",
+      "type": "choice",
+      "prompt": "等腰三角形周长30厘米，一边长7厘米。它的腰长是多少？",
+      "options": [
+        "7厘米",
+        "16厘米",
+        "15厘米",
+        "11.5厘米"
+      ],
+      "correct": 3,
+      "hint": "假设7厘米为腰时，两腰之和够不够长？",
+      "feedback": "若两腰各7厘米，底为16厘米，7＋7＜16不能成三角形。故7厘米为底，腰为(30−7)÷2＝11.5厘米。",
+      "transfer": false
+    },
+    {
+      "id": "math.test-both-base-and-leg-roles-for-one-sided-isosceles-perimeter-data.r394-ma-transfer",
+      "topic": "math.test-both-base-and-leg-roles-for-one-sided-isosceles-perimeter-data",
+      "type": "choice",
+      "prompt": "等腰三角形周长34厘米，已知一边为10厘米。所有可能的底边长度之和是多少？",
+      "options": [
+        "24厘米",
+        "22厘米",
+        "14厘米",
+        "10厘米"
+      ],
+      "correct": 0,
+      "hint": "先把10作为底边，再把10作为腰。",
+      "feedback": "底为10时腰为12，腰为10时底为14。两组均满足三角形不等式，底边可能值之和为24厘米。",
+      "transfer": true
+    },
+    {
+      "id": "math.test-which-vote-outcomes-remain-possible-with-unsubmitted-ballots.r394-ma-basic",
+      "topic": "math.test-which-vote-outcomes-remain-possible-with-unsubmitted-ballots",
+      "type": "choice",
+      "prompt": "甲方案有17票，乙方案有12票，还剩4人，每人必须投给其中一个方案。全部投完后哪项一定成立？",
+      "options": [
+        "乙可能追平",
+        "甲至少领先1票",
+        "乙可能反超",
+        "甲一定只领先1票"
+      ],
+      "correct": 1,
+      "hint": "把剩余票全部给乙，看差距最小是多少。",
+      "feedback": "乙最多得16票，比甲已有的17票少1票。余票若有投给甲的，差距会更大。",
+      "transfer": false
+    },
+    {
+      "id": "math.test-which-vote-outcomes-remain-possible-with-unsubmitted-ballots.r394-ma-transfer",
+      "topic": "math.test-which-vote-outcomes-remain-possible-with-unsubmitted-ballots",
+      "type": "choice",
+      "prompt": "甲现有20票，乙现有17票，还有5人每人投给两者之一。若最后两方案恰好同票，乙在新投的5票中得到几票？",
+      "options": [
+        "3票",
+        "5票",
+        "4票",
+        "2票"
+      ],
+      "correct": 2,
+      "hint": "先算最终总票数的一半。",
+      "feedback": "最终总票数为42，平票时各21票。乙已有17票，需再得4票，甲再得1票。",
+      "transfer": true
+    },
+    {
+      "id": "math.transfer-equal-acute-angles-across-vertical-angles-in-two-right-triangles.r394-ma-basic",
+      "topic": "math.transfer-equal-acute-angles-across-vertical-angles-in-two-right-triangles",
+      "type": "choice",
+      "prompt": "直线AB与CD交于O，O在AB和CD两线段内部。△AOC和△BOD分别在A、B处为直角，∠AOC＝56°。求∠BDO。",
+      "options": [
+        "56°",
+        "44°",
+        "34°",
+        "124°"
+      ],
+      "correct": 2,
+      "hint": "先找∠BOD的对顶角。",
+      "feedback": "∠BOD＝∠AOC＝56°，直角三角形BOD的两个锐角互余，故∠BDO＝34°。",
+      "transfer": false
+    },
+    {
+      "id": "math.transfer-equal-acute-angles-across-vertical-angles-in-two-right-triangles.r394-ma-transfer",
+      "topic": "math.transfer-equal-acute-angles-across-vertical-angles-in-two-right-triangles",
+      "type": "choice",
+      "prompt": "直线PR与QS交于O，O在线段PR、QS内部。△POQ在P处为直角，△ROS在R处为直角。∠PQO＝(2x＋9)°，∠RSO＝(3x−6)°，求x。",
+      "options": [
+        "3",
+        "15",
+        "39",
+        "21"
+      ],
+      "correct": 1,
+      "hint": "分别写出两个交点角的余角。",
+      "feedback": "∠POQ与∠ROS是对顶角，它们的余角相等，故2x＋9＝3x−6，解得x＝15，两锐角均为39°。",
+      "transfer": true
+    },
+    {
+      "id": "math.translate-forty-five-degree-bearings-using-grid-diagonal-distance.r394-ma-basic",
+      "topic": "math.translate-forty-five-degree-bearings-using-grid-diagonal-distance",
+      "type": "choice",
+      "prompt": "方格图向东列数增加，向北行数增加，数对先列后行。每格对角线长12米。从(8,7)沿西南方向斜穿方格走36米，到哪里？",
+      "options": [
+        "(5,4)",
+        "(11,10)",
+        "(5,10)",
+        "(11,4)"
+      ],
+      "correct": 0,
+      "hint": "西南方向每斜走一格，两个数都减1。",
+      "feedback": "36÷12＝3格，列数8−3＝5，行数7−3＝4。",
+      "transfer": false
+    },
+    {
+      "id": "math.translate-forty-five-degree-bearings-using-grid-diagonal-distance.r394-ma-transfer",
+      "topic": "math.translate-forty-five-degree-bearings-using-grid-diagonal-distance",
+      "type": "choice",
+      "prompt": "地图横坐标向东增大，纵坐标向北增大。方格对角线代表15米。从(4,6)沿东北对角线走45米，再沿东南对角线走30米，终点在哪？",
+      "options": [
+        "(5,11)",
+        "(7,9)",
+        "(9,7)",
+        "(9,11)"
+      ],
+      "correct": 2,
+      "hint": "两段向东，南北方向相反。",
+      "feedback": "第一段3格到(7,9)，第二段2格，横坐标加2、纵坐标减2，到(9,7)。",
+      "transfer": true
+    },
+    {
+      "id": "math.use-equal-travel-distances-and-midpoint-legs-to-prove-equal-perpendicular-offsets.r394-ma-basic",
+      "topic": "math.use-equal-travel-distances-and-midpoint-legs-to-prove-equal-perpendicular-offsets",
+      "type": "choice",
+      "prompt": "直线AB上M为AB中点，PA、QB分别在A、B处垂直于直线AB。若MP＝MQ＝13米，MA＝5米，QB是多少？",
+      "options": [
+        "8米",
+        "5米",
+        "12米",
+        "13米"
+      ],
+      "correct": 2,
+      "hint": "先由中点得MB，再在直角三角形中计算。",
+      "feedback": "MB＝MA＝5米，两直角三角形斜边及一直角边相等。QB²＝13²−5²＝144，故QB＝12米。",
+      "transfer": false
+    },
+    {
+      "id": "math.use-equal-travel-distances-and-midpoint-legs-to-prove-equal-perpendicular-offsets.r394-ma-transfer",
+      "topic": "math.use-equal-travel-distances-and-midpoint-legs-to-prove-equal-perpendicular-offsets",
+      "type": "choice",
+      "prompt": "M为直线AB上线段AB的中点，P、Q到直线AB的垂足分别为A、B。两人从M沿直线分别去P、Q。甲每分钟走60米，用5分钟，乙每分钟走75米，用4分钟。PA为180米，QB是多少？",
+      "options": [
+        "225米",
+        "240米",
+        "300米",
+        "180米"
+      ],
+      "correct": 3,
+      "hint": "把速度和时间换算成斜边长度。",
+      "feedback": "MP＝60×5＝300米，MQ＝75×4＝300米。又MA＝MB，两个直角三角形按斜边和直角边全等，因此QB＝PA＝180米。",
+      "transfer": true
+    },
+    {
+      "id": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier.r394-ma-basic",
+      "topic": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier",
+      "type": "choice",
+      "prompt": "矩阵A的两行是(1,−3)、(−3,1)，v＝(2,2)ᵀ。若Av＝λv，λ等于多少？",
+      "options": [
+        "2",
+        "−4",
+        "4",
+        "−2"
+      ],
+      "correct": 3,
+      "hint": "先求像，再比较对应分量的比。",
+      "feedback": "Av＝(−4,−4)ᵀ，两分量都是原来的−2倍，所以λ＝−2。",
+      "transfer": false
+    },
+    {
+      "id": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier.r394-ma-transfer",
+      "topic": "math.verify-a-real-plane-eigenvector-and-interpret-its-signed-multiplier",
+      "type": "choice",
+      "prompt": "矩阵B的两行是(2,4)、(1,2)，u＝(−2,1)ᵀ。关于u的判断正确的是哪项？",
+      "options": [
+        "u不是特征向量，因为像为零",
+        "u是特征向量，特征值为0",
+        "特征值为1",
+        "特征值为−2"
+      ],
+      "correct": 1,
+      "hint": "需要非零的是原向量还是特征值？",
+      "feedback": "Bu＝(0,0)ᵀ＝0u，而u非零，符合特征向量定义。特征值可以是零。",
+      "transfer": true
+    },
+    {
+      "id": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column.r394-ma-basic",
+      "topic": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column",
+      "type": "choice",
+      "prompt": "将2x−3y＝8和5x＋y＝9按原顺序写为A(x,y)ᵀ＝(8,9)ᵀ。A的两行是什么？",
+      "options": [
+        "(2,5)与(−3,1)",
+        "(2,3)与(5,1)",
+        "(5,1)与(2,−3)",
+        "(2,−3)与(5,1)"
+      ],
+      "correct": 3,
+      "hint": "每条方程的两个系数构成一行。",
+      "feedback": "第一行按x、y顺序是2、−3，第二行是5、1，常数项与原方程顺序一致。",
+      "transfer": false
+    },
+    {
+      "id": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column.r394-ma-transfer",
+      "topic": "math.write-a-two-variable-system-as-a-matrix-times-an-unknown-column",
+      "type": "choice",
+      "prompt": "方程组3x＋2y＝11，x−4y＝−1按原式顺序写成矩阵方程，未知量列特意改成(y,x)ᵀ。系数矩阵两行应写什么？",
+      "options": [
+        "(3,2)与(1,−4)",
+        "(2,3)与(1,−4)",
+        "(2,3)与(−4,1)",
+        "(−4,1)与(2,3)"
+      ],
+      "correct": 2,
+      "hint": "未知量换序会改变每行中系数的位置。",
+      "feedback": "每行先写y系数再写x系数。两行分别给出2y＋3x和−4y＋x，右端仍按11和−1排列。",
+      "transfer": true
+    },
+    {
+      "id": "math.write-the-material-volume-of-a-hollow-cylinder-from-its-inner-and-outer-radii.r394-ma-basic",
+      "topic": "math.write-the-material-volume-of-a-hollow-cylinder-from-its-inner-and-outer-radii",
+      "type": "choice",
+      "prompt": "圆筒形纸芯长8厘米，外半径4厘米，内半径3厘米，空腔贯通。纸芯材料的体积是多少？",
+      "options": [
+        "8π立方厘米",
+        "56π立方厘米",
+        "72π立方厘米",
+        "128π立方厘米"
+      ],
+      "correct": 1,
+      "hint": "先算外圆与内圆的面积差。",
+      "feedback": "横截面材料面积为π×(4²−3²)＝7π平方厘米，乘8厘米得56π立方厘米。",
+      "transfer": false
+    },
+    {
+      "id": "math.write-the-material-volume-of-a-hollow-cylinder-from-its-inner-and-outer-radii.r394-ma-transfer",
+      "topic": "math.write-the-material-volume-of-a-hollow-cylinder-from-its-inner-and-outer-radii",
+      "type": "choice",
+      "prompt": "一段均匀空心圆管外直径16厘米，内直径12厘米，材料体积为420π立方厘米，空腔贯通。这段管长多少厘米？",
+      "options": [
+        "15",
+        "3.75",
+        "30",
+        "105"
+      ],
+      "correct": 0,
+      "hint": "两条直径都要先除以2。",
+      "feedback": "外、内半径为8、6厘米，横截面材料面积为(64−36)π＝28π平方厘米，管长420π÷(28π)＝15厘米。",
+      "transfer": true
     }
   ]
 }

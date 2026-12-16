@@ -261735,6 +261735,1894 @@
       "correct": 1,
       "feedback": "降温6000÷(2×600)＝5℃，末温30−5＝25℃。",
       "textbook_only": true
+    },
+    {
+      "id": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency.r394-ph-basic",
+      "topic": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "单位面积每小时收到0.6千瓦时太阳能，集热面积5平方米，有效日照4小时，利用率50%。可用热量合多少千瓦时？",
+      "options": [
+        "12",
+        "1.5",
+        "6",
+        "3"
+      ],
+      "hint": "先合计入射能量。",
+      "feedback": "0.6×5×4＝12，再取一半为6。",
+      "correct": 2
+    },
+    {
+      "id": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency.r394-ph-transfer",
+      "topic": "physics.accumulate-solar-thermal-energy-from-irradiance-area-effective-hours-and-efficiency",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "每平方米每小时接收0.8千瓦时，利用率50%，集热器面积3平方米。取得6千瓦时热量需要多少有效日照小时？",
+      "options": [
+        "2.5",
+        "7.5",
+        "10",
+        "5"
+      ],
+      "hint": "每小时可用多少？",
+      "feedback": "每小时可用0.8×3×0.5＝1.2千瓦时，6÷1.2＝5。",
+      "correct": 3
+    },
+    {
+      "id": "physics.check-that-the-mass-comparison-uses-the-same-particle-inventory.r394-ph-basic",
+      "topic": "physics.check-that-the-mass-comparison-uses-the-same-particle-inventory",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "要算含2个质子和2个中子的裸核的质量亏损，哪组分离粒子与它对应？",
+      "options": [
+        "2个质子和2个中子",
+        "4个质子",
+        "2个质子和1个中子",
+        "2个质子和2个电子"
+      ],
+      "hint": "逐一核对核子种类。",
+      "feedback": "分离前后核子的种类和数量须对应，裸核不计电子。",
+      "correct": 0
+    },
+    {
+      "id": "physics.check-that-the-mass-comparison-uses-the-same-particle-inventory.r394-ph-transfer",
+      "topic": "physics.check-that-the-mass-comparison-uses-the-same-particle-inventory",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "左侧是分离的质子和中子的质量和，右侧误抄为对应中性原子的质量。若左侧不变，右侧应改成什么？",
+      "options": [
+        "中性原子质量再加电子质量",
+        "对应裸核质量",
+        "任意同质量数原子质量",
+        "单个电子质量"
+      ],
+      "hint": "两边是否都含核外电子？",
+      "feedback": "左边没有电子，右边也应采用不含核外电子的裸核质量。",
+      "correct": 1
+    },
+    {
+      "id": "physics.compare-atom-and-nucleus-lengths-on-the-same-scale.r394-ph-basic",
+      "topic": "physics.compare-atom-and-nucleus-lengths-on-the-same-scale",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "同一倍率示意图里，原子直径是核直径的十万倍。核画成1毫米时，原子直径应画成多少米？",
+      "options": [
+        "1000",
+        "0.1",
+        "10",
+        "100"
+      ],
+      "hint": "先算毫米再换成米。",
+      "feedback": "十万毫米等于100米。",
+      "correct": 3
+    },
+    {
+      "id": "physics.compare-atom-and-nucleus-lengths-on-the-same-scale.r394-ph-transfer",
+      "topic": "physics.compare-atom-and-nucleus-lengths-on-the-same-scale",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一张图把原子画成10厘米、核画成1毫米，已知真实直径比为十万比一。图中核相对原子被放大了多少倍？",
+      "options": [
+        "100",
+        "10",
+        "10000",
+        "1000"
+      ],
+      "hint": "同倍率画核应为多少毫米？",
+      "feedback": "100毫米除以十万得0.001毫米，图中1毫米是其1000倍。",
+      "correct": 3
+    },
+    {
+      "id": "physics.compare-normalized-charge-to-mass-logs-across-source-materials.r394-ph-basic",
+      "topic": "physics.compare-normalized-charge-to-mass-logs-across-source-materials",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "记录给出甲粒子的电荷量为−6个单位，质量为3个单位。按带符号的电荷量除以质量，比荷是多少？",
+      "options": [
+        "2",
+        "−2",
+        "−0.5",
+        "−18"
+      ],
+      "hint": "保留负号。",
+      "feedback": "−6÷3＝−2，符号表示电性。",
+      "correct": 1
+    },
+    {
+      "id": "physics.compare-normalized-charge-to-mass-logs-across-source-materials.r394-ph-transfer",
+      "topic": "physics.compare-normalized-charge-to-mass-logs-across-source-materials",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "相同单位下，甲的电荷量和质量为−4与2，乙为−10与5。记录支持什么判断？",
+      "options": [
+        "两者电荷量相同",
+        "两者电性相反",
+        "两者带符号比荷相同",
+        "两者质量相同"
+      ],
+      "hint": "分别计算两个比值。",
+      "feedback": "两项比荷都是−2，不能据此说质量或电荷量分别相等。",
+      "correct": 2
+    },
+    {
+      "id": "physics.distinguish-a-recorded-natural-radiation-effect-from-its-inferred-origin.r394-ph-basic",
+      "topic": "physics.distinguish-a-recorded-natural-radiation-effect-from-its-inferred-origin",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "图像记录显示遮光片后的感光材料出现斑点。哪句话只描述观察结果？",
+      "options": [
+        "已知道每个粒子的路径",
+        "已确定辐射种类",
+        "材料上有斑点",
+        "已确定发射源成分"
+      ],
+      "hint": "区别看得见的记录与解释。",
+      "feedback": "斑点是直接记录，其余都需要额外证据。",
+      "correct": 2
+    },
+    {
+      "id": "physics.distinguish-a-recorded-natural-radiation-effect-from-its-inferred-origin.r394-ph-transfer",
+      "topic": "physics.distinguish-a-recorded-natural-radiation-effect-from-its-inferred-origin",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两张感光图都有相似斑点，能否仅凭斑点外形断定来源相同？",
+      "options": [
+        "不能，多种来源可能产生相似记录",
+        "能，形状相近就是同一来源",
+        "能，斑点数量无关紧要",
+        "不能，因为斑点不属于观测现象"
+      ],
+      "hint": "结果能否唯一对应成因？",
+      "feedback": "相似现象并不唯一对应某个来源，需核对其他独立证据。",
+      "correct": 0
+    },
+    {
+      "id": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency.r394-ph-basic",
+      "topic": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "电池输出100瓦，电机接收90瓦，轴输出72瓦。只计算电机效率，分母取多少瓦？",
+      "options": [
+        "100",
+        "72",
+        "18",
+        "90"
+      ],
+      "hint": "把边界画在电机外。",
+      "feedback": "电机自身输入是90瓦，其效率为72÷90＝80%。",
+      "correct": 3
+    },
+    {
+      "id": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency.r394-ph-transfer",
+      "topic": "physics.distinguish-a-stage-power-efficiency-from-whole-vehicle-fuel-to-wheel-efficiency",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "电池输出200瓦，传到车轮的有用功率为120瓦，电机输入160瓦。从电池到车轮的总效率是多少？",
+      "options": [
+        "40%",
+        "60%",
+        "80%",
+        "75%"
+      ],
+      "hint": "总效率要从整个系统的入口算。",
+      "feedback": "120÷200＝60%，不能用中间环节160瓦作分母。",
+      "correct": 1
+    },
+    {
+      "id": "physics.distinguish-causal-generations-from-an-ordered-event-list.r394-ph-basic",
+      "topic": "physics.distinguish-causal-generations-from-an-ordered-event-list",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "事件图约定箭头表示直接导致。图中仅有甲→乙、甲→丙，乙比丙早发生。谁直接导致丙？",
+      "options": [
+        "乙",
+        "无法读出",
+        "甲",
+        "甲和乙"
+      ],
+      "hint": "查看指向丙的箭头。",
+      "feedback": "指向丙的箭头来自甲，先发生不等于直接导致。",
+      "correct": 2
+    },
+    {
+      "id": "physics.distinguish-causal-generations-from-an-ordered-event-list.r394-ph-transfer",
+      "topic": "physics.distinguish-causal-generations-from-an-ordered-event-list",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "资料记录甲、乙、丙按时间先后出现。要把三者画成甲→乙→丙的因果图还缺什么？",
+      "options": [
+        "三张不同颜色的标签",
+        "更大的时间刻度",
+        "事件的编号顺序",
+        "相邻事件之间的作用证据"
+      ],
+      "hint": "区分时间线和因果图。",
+      "feedback": "先后顺序不足以证明作用关系，应分别核实两段联系。",
+      "correct": 3
+    },
+    {
+      "id": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes.r394-ph-basic",
+      "topic": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "理想电源接两只并联电阻，甲消耗3瓦，乙消耗5瓦，导线损耗忽略。电源总输出是多少瓦？",
+      "options": [
+        "3",
+        "8",
+        "5",
+        "2"
+      ],
+      "hint": "把各支路功率相加。",
+      "feedback": "总输出等于两支路消耗之和，为8瓦。",
+      "correct": 1
+    },
+    {
+      "id": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes.r394-ph-transfer",
+      "topic": "physics.distinguish-component-power-from-total-power-in-two-series-heating-modes",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "稳压电源下甲乙并联，各消耗4瓦和6瓦。切换记录显示仅保留甲支路。总功率减少多少瓦？",
+      "options": [
+        "10",
+        "2",
+        "6",
+        "4"
+      ],
+      "hint": "甲两端电压保持不变。",
+      "feedback": "总功率从10瓦变为4瓦，减少的是乙支路的6瓦。",
+      "correct": 2
+    },
+    {
+      "id": "physics.distinguish-nuclear-change-from-ionization-in-before-after-cards.r394-ph-basic",
+      "topic": "physics.distinguish-nuclear-change-from-ionization-in-before-after-cards",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "某粒子变化前后质子数均为8，中子数均为8，电子数从8变为9。哪项判断正确？",
+      "options": [
+        "核中增加了中子",
+        "原子序数升高",
+        "获得电子形成负离子",
+        "变成另一种元素"
+      ],
+      "hint": "看发生变化的粒子在核内还是核外。",
+      "feedback": "核组成不变，多一个电子使净电荷为负。",
+      "correct": 2
+    },
+    {
+      "id": "physics.distinguish-nuclear-change-from-ionization-in-before-after-cards.r394-ph-transfer",
+      "topic": "physics.distinguish-nuclear-change-from-ionization-in-before-after-cards",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "甲记录中质子数不变而中子数增加1，乙记录中只有电子数减少1。哪一项涉及核组成改变？",
+      "options": [
+        "甲乙都有",
+        "只有乙",
+        "只有甲",
+        "两者都没有"
+      ],
+      "hint": "电子不属于核子。",
+      "feedback": "甲的核内中子数改变，乙只是核外电子数改变。",
+      "correct": 2
+    },
+    {
+      "id": "physics.distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger.r394-ph-basic",
+      "topic": "physics.distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "核内有6个质子和7个中子，核电荷为多少个元电荷？",
+      "options": [
+        "＋13",
+        "＋6",
+        "−6",
+        "＋7"
+      ],
+      "hint": "中子的净电荷为零。",
+      "feedback": "6个质子各带一个正元电荷，中子不增加核电荷。",
+      "correct": 1
+    },
+    {
+      "id": "physics.distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger.r394-ph-transfer",
+      "topic": "physics.distinguish-proton-charge-from-neutron-mass-in-a-nucleus-ledger",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "甲核含5个质子5个中子，乙核含5个质子6个中子。两者有何不同？",
+      "options": [
+        "乙核电荷大1",
+        "核电荷相同，乙质量数大1",
+        "质量数相同，乙核电荷小1",
+        "乙多一个核外电子可由题意确定"
+      ],
+      "hint": "分别统计质子和全部核子。",
+      "feedback": "两核质子数相同，质量数分别为10和11。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-lower-check-rotation-signs-when-two-forces-share-a-side.r394-ph-basic",
+      "topic": "physics.eight-lower-check-rotation-signs-when-two-forces-share-a-side",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "水平杆支点右边两处各有一个竖直向下的力。这两个力使杆转动的趋势如何？",
+      "options": [
+        "均为逆时针",
+        "只要力相等就抵消",
+        "均为顺时针",
+        "一个顺时针一个逆时针"
+      ],
+      "hint": "设想右端向下。",
+      "feedback": "支点同侧的向下作用都使右端下落，转动趋势相同。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-lower-check-rotation-signs-when-two-forces-share-a-side.r394-ph-transfer",
+      "topic": "physics.eight-lower-check-rotation-signs-when-two-forces-share-a-side",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "支点右侧0.2米处向下6牛，右侧0.3米处向上4牛，忽略杆重。杆的转动趋势怎样？",
+      "options": [
+        "两者抵消",
+        "同向叠加",
+        "顺时针占优",
+        "逆时针占优"
+      ],
+      "hint": "先看转向，再算力和力臂的乘积。",
+      "feedback": "两力方向相反且同侧，各自力矩大小均为1.2牛米，彼此抵消。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-lower-compare-ramps-with-a-matched-rise-before-inferring-effort.r394-ph-basic",
+      "topic": "physics.eight-lower-compare-ramps-with-a-matched-rise-before-inferring-effort",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "用无摩擦斜面把同一物体匀速拉高1米，斜面长分别为2米和4米。后者沿斜面拉力是前者的多少？",
+      "options": [
+        "两倍",
+        "一半",
+        "四倍",
+        "相同"
+      ],
+      "hint": "做功相同时比较距离。",
+      "feedback": "有用功相同，路程加倍所需拉力减半。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-lower-compare-ramps-with-a-matched-rise-before-inferring-effort.r394-ph-transfer",
+      "topic": "physics.eight-lower-compare-ramps-with-a-matched-rise-before-inferring-effort",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "甲斜面长3米高1米，乙长6米高2米。沿面匀速提升同一载荷且忽略摩擦，拉力怎样比较？",
+      "options": [
+        "甲为乙的两倍",
+        "乙为甲的四倍",
+        "相等",
+        "乙为甲的两倍"
+      ],
+      "hint": "比较高与长的比。",
+      "feedback": "两者高度与长度之比都为三分之一，所以拉力相同。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-lower-decide-when-a-rod-scale-marking-needs-recalibration.r394-ph-basic",
+      "topic": "physics.eight-lower-decide-when-a-rod-scale-marking-needs-recalibration",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "杆秤的提绳位置改变了，原有刻度能否直接沿用？",
+      "options": [
+        "能，只看秤砣颜色",
+        "能，支点不影响平衡",
+        "能，杆的总长没变就行",
+        "不能直接沿用，需复核力臂"
+      ],
+      "hint": "提绳处对应什么位置？",
+      "feedback": "提绳决定支点，支点移动会改变力臂和质量与刻度的对应关系。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-lower-decide-when-a-rod-scale-marking-needs-recalibration.r394-ph-transfer",
+      "topic": "physics.eight-lower-decide-when-a-rod-scale-marking-needs-recalibration",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "同一秤砣和挂钩，甲次用原支点，乙次换新支点。同一个标准物在两次平衡时对应不同位置，说明什么？",
+      "options": [
+        "物体质量必然变化",
+        "刻度要与支点配套",
+        "秤砣质量必然改变",
+        "两位置一定可通用"
+      ],
+      "hint": "题目中哪些量没有变化？",
+      "feedback": "标准物和秤砣都没换，位置改变说明平衡所需力臂不同。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-lower-intersect-two-counterweight-effort-limits-in-a-two-phase-model.r394-ph-basic",
+      "topic": "physics.eight-lower-intersect-two-counterweight-effort-limits-in-a-two-phase-model",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "模型在满载时要求配重至少30牛，空载时要求配重至多45牛。哪个配重同时合格？",
+      "options": [
+        "40牛",
+        "25牛",
+        "60牛",
+        "50牛"
+      ],
+      "hint": "同时满足上下界。",
+      "feedback": "允许区间为30至45牛，只有40牛在其中。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-lower-intersect-two-counterweight-effort-limits-in-a-two-phase-model.r394-ph-transfer",
+      "topic": "physics.eight-lower-intersect-two-counterweight-effort-limits-in-a-two-phase-model",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "某配重记作x牛，满足满载时80−x≤25，空载时x−20≤30。哪个结论正确？",
+      "options": [
+        "50牛可行",
+        "没有共同可行值",
+        "55牛可行",
+        "50至55牛均可"
+      ],
+      "hint": "先分别解两条不等式。",
+      "feedback": "第一条要求至少55牛，第二条要求至多50牛，无法兼顾。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-lower-match-vertical-work-across-routes-with-the-same-load.r394-ph-basic",
+      "topic": "physics.eight-lower-match-vertical-work-across-routes-with-the-same-load",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "一个10牛的恒定竖直向上拉力使物体斜向上移5米，实际升高3米。该力做多少焦耳的功？",
+      "options": [
+        "50",
+        "20",
+        "30",
+        "80"
+      ],
+      "hint": "取位移的竖直分量。",
+      "feedback": "力的方向是竖直向上，10×3＝30焦耳。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-lower-match-vertical-work-across-routes-with-the-same-load.r394-ph-transfer",
+      "topic": "physics.eight-lower-match-vertical-work-across-routes-with-the-same-load",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "同一竖直向上恒力为12牛，物体先上升4米再下降1米。该力全程总功是多少焦耳？",
+      "options": [
+        "12",
+        "60",
+        "36",
+        "48"
+      ],
+      "hint": "下降一段做负功。",
+      "feedback": "净升高3米，总功为48−12＝36焦耳。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-lower-read-two-way-flow-and-net-storage-in-pumped-hydro-diagrams.r394-ph-basic",
+      "topic": "physics.eight-lower-read-two-way-flow-and-net-storage-in-pumped-hydro-diagrams",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "上库白天放水发电70立方米，夜间抽回90立方米。忽略其他进出，上库水量净变化是多少？",
+      "options": [
+        "增加160立方米",
+        "减少70立方米",
+        "减少20立方米",
+        "增加20立方米"
+      ],
+      "hint": "以上库为观察对象。",
+      "feedback": "抽回为正，放出为负，90−70＝20。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-lower-read-two-way-flow-and-net-storage-in-pumped-hydro-diagrams.r394-ph-transfer",
+      "topic": "physics.eight-lower-read-two-way-flow-and-net-storage-in-pumped-hydro-diagrams",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "上下库总水量不变。上库先增加50立方米再减少80立方米，下库最终怎样变化？",
+      "options": [
+        "增加30立方米",
+        "增加130立方米",
+        "减少30立方米",
+        "不变"
+      ],
+      "hint": "上库净变化与下库相反。",
+      "feedback": "上库净减少30立方米，下库相应增加30立方米。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-lower-reconcile-a-rounded-efficiency-record-with-mechanical-work-limits.r394-ph-basic",
+      "topic": "physics.eight-lower-reconcile-a-rounded-efficiency-record-with-mechanical-work-limits",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "输入1000焦耳，有用功998焦耳，效率按百分数四舍五入到整数显示100%。实际额外功是多少焦耳？",
+      "options": [
+        "2",
+        "1000",
+        "0",
+        "998"
+      ],
+      "hint": "用原始功量相减。",
+      "feedback": "1000−998＝2，显示值经过取整。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-lower-reconcile-a-rounded-efficiency-record-with-mechanical-work-limits.r394-ph-transfer",
+      "topic": "physics.eight-lower-reconcile-a-rounded-efficiency-record-with-mechanical-work-limits",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "甲的原始效率为99.6%，乙为99.9%，均按整数百分比显示。哪种判断准确？",
+      "options": [
+        "显示不同",
+        "两者实际都无损耗",
+        "甲效率更高",
+        "显示相同但乙效率较高"
+      ],
+      "hint": "分别给两个数取整。",
+      "feedback": "两者都显示100%，原始数值仍相差0.3个百分点。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-lower-remove-the-known-holder-load-from-lever-inference.r394-ph-basic",
+      "topic": "physics.eight-lower-remove-the-known-holder-load-from-lever-inference",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "杠杆一端的盒子连同样品共重18牛，空盒重3牛，两者在同一位置。样品重多少牛？",
+      "options": [
+        "15",
+        "6",
+        "21",
+        "18"
+      ],
+      "hint": "总重里有空盒的贡献。",
+      "feedback": "同一力臂处，样品重等于总重减盒重，为15牛。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-lower-remove-the-known-holder-load-from-lever-inference.r394-ph-transfer",
+      "topic": "physics.eight-lower-remove-the-known-holder-load-from-lever-inference",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "水平轻杆左侧0.2米处挂盒和样品，右侧0.5米处挂8牛砝码，杆平衡。空盒重4牛，样品重多少牛？",
+      "options": [
+        "12",
+        "20",
+        "16",
+        "24"
+      ],
+      "hint": "用平衡条件先求左侧总重。",
+      "feedback": "总重为8×0.5÷0.2＝20牛，再扣4牛得到16牛。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-lower-separate-a-vehicle-category-rule-from-a-kinetic-energy-ranking.r394-ph-basic",
+      "topic": "physics.eight-lower-separate-a-vehicle-category-rule-from-a-kinetic-energy-ranking",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "示意牌上甲类车的速度上限低于乙类车。能直接断言任一甲车动能都较小吗？",
+      "options": [
+        "不能，因为动能与速度无关",
+        "不能，还缺实际质量与速度",
+        "能，只需比较标牌",
+        "能，只需比较车型名称"
+      ],
+      "hint": "速度上限不是实际速度。",
+      "feedback": "动能取决于质量和实际速度，标牌不能提供这两项完整数据。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-lower-separate-a-vehicle-category-rule-from-a-kinetic-energy-ranking.r394-ph-transfer",
+      "topic": "physics.eight-lower-separate-a-vehicle-category-rule-from-a-kinetic-energy-ranking",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两辆模型车速率相同，甲质量为乙的3倍。甲的动能为乙的多少倍？",
+      "options": [
+        "3",
+        "6",
+        "1",
+        "9"
+      ],
+      "hint": "固定速率后看质量。",
+      "feedback": "动能等于质量乘速率平方的一半，速率相同时比值等于质量比。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-lower-test-equal-height-states-by-summing-mechanical-energy.r394-ph-basic",
+      "topic": "physics.eight-lower-test-equal-height-states-by-summing-mechanical-energy",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "小球在无阻力轨道上来回运动，先后两次经过同一高度，方向相反。若只有重力做功，两次速率怎样？",
+      "options": [
+        "相等",
+        "第二次更大",
+        "必定都为零",
+        "第一次更大"
+      ],
+      "hint": "相同高度的重力势能相同。",
+      "feedback": "机械能守恒，动能相同，方向不同也可以有相同速率。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-lower-test-equal-height-states-by-summing-mechanical-energy.r394-ph-transfer",
+      "topic": "physics.eight-lower-test-equal-height-states-by-summing-mechanical-energy",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "同一小车先后在同一高度测得速率4米每秒和3米每秒，测量准确。哪个判断符合记录？",
+      "options": [
+        "两次动能相同",
+        "第二次重力势能一定增加",
+        "换向就能解释全部速率差",
+        "仅有动能和重力势能且二者总量守恒的模型不适用"
+      ],
+      "hint": "比较同高处的动能。",
+      "feedback": "高度相同而速率不同，动能与重力势能之和不相等，应检查其他能量去向。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-lower-test-the-rigid-bar-and-fixed-pivot-assumptions.r394-ph-basic",
+      "topic": "physics.eight-lower-test-the-rigid-bar-and-fixed-pivot-assumptions",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "固定相机记录硬杆绕固定点O转动，杆上标记A到O的距离应怎样？",
+      "options": [
+        "保持不变",
+        "每帧增加",
+        "每帧减少",
+        "转半圈后加倍"
+      ],
+      "hint": "A的轨迹是什么形状？",
+      "feedback": "固定支点和刚性杆使A沿以O为圆心的圆运动。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-lower-test-the-rigid-bar-and-fixed-pivot-assumptions.r394-ph-transfer",
+      "topic": "physics.eight-lower-test-the-rigid-bar-and-fixed-pivot-assumptions",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "同一平面内两帧等比例照片显示AB长度未变，但A到候选支点O的距离由4厘米变为6厘米。能否接受O为杆上固定支点？",
+      "options": [
+        "不能，OA应恒定",
+        "能，转动必使OA增加",
+        "能，只看AB即可",
+        "不能，因为AB必须变长"
+      ],
+      "hint": "分别检查刚性与支点条件。",
+      "feedback": "AB不变与刚性相容，但OA改变排除了O为杆上的固定支点。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle.r394-ph-basic",
+      "topic": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "刚性同轴双轮半径分别为2厘米和6厘米，一起转一周。两轮边缘所走路程之比是多少？",
+      "options": [
+        "1比1",
+        "3比1",
+        "1比3",
+        "1比9"
+      ],
+      "hint": "一周的弧长就是周长。",
+      "feedback": "转角相同，弧长比等于半径比2比6。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle.r394-ph-transfer",
+      "topic": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "同轴固定两轮的外轮半径是内轮的4倍。外轮边缘走了20厘米，内轮边缘走多少厘米？",
+      "options": [
+        "10",
+        "5",
+        "20",
+        "80"
+      ],
+      "hint": "两轮一起转过相同角度。",
+      "feedback": "内轮的半径是外轮的四分之一，边缘路程为5厘米。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-lower-use-a-motion-reversal-to-infer-a-hidden-elastic-store.r394-ph-basic",
+      "topic": "physics.eight-lower-use-a-motion-reversal-to-infer-a-hidden-elastic-store",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "小车在同一斜面向下压缩弹簧，短暂停住又上行。转向瞬间主要是哪种能量开始转化为小车动能？",
+      "options": [
+        "从外部获得的电能",
+        "凭空产生的能量",
+        "小车原有的动能",
+        "弹性势能"
+      ],
+      "hint": "观察哪个部件恢复原状。",
+      "feedback": "弹簧从压缩状态恢复时对小车做功。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-lower-use-a-motion-reversal-to-infer-a-hidden-elastic-store.r394-ph-transfer",
+      "topic": "physics.eight-lower-use-a-motion-reversal-to-infer-a-hidden-elastic-store",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "小车两次经过同一点，第一次下行，第二次在弹簧恢复后上行且更慢。无额外推动，哪项解释合理？",
+      "options": [
+        "回到同一点速度方向必相同",
+        "弹簧暂时储能，过程中有机械能损耗",
+        "弹簧在上行时仍一直吸收全部动能",
+        "恢复形变必定创造额外能量"
+      ],
+      "hint": "把回弹和速率减小分开解释。",
+      "feedback": "恢复形变能使小车反向，同高度速率更小则与有阻力损耗相符。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-lower-use-a-work-budget-for-constant-power-handovers.r394-ph-basic",
+      "topic": "physics.eight-lower-use-a-work-budget-for-constant-power-handovers",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "总任务需完成900焦耳的功，甲以30瓦工作10秒，剩余由乙以60瓦完成。乙要工作多少秒？",
+      "options": [
+        "15",
+        "10",
+        "5",
+        "20"
+      ],
+      "hint": "先扣除甲已做的功。",
+      "feedback": "甲完成300焦耳，剩600焦耳，乙用时600÷60＝10秒。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-lower-use-a-work-budget-for-constant-power-handovers.r394-ph-transfer",
+      "topic": "physics.eight-lower-use-a-work-budget-for-constant-power-handovers",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两段作业共完成1200焦耳，前段40瓦工作15秒，后段用10秒完成余下任务。后段平均功率多少瓦？",
+      "options": [
+        "40",
+        "80",
+        "60",
+        "120"
+      ],
+      "hint": "后段不承担前段已经做完的功。",
+      "feedback": "后段完成1200−40×15＝600焦耳，平均功率60瓦。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-upper-sound-check-source-and-listener-positions-in-an-acoustic-reflection-diagram.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-check-source-and-listener-positions-in-an-acoustic-reflection-diagram",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "声源相同，两点直达声一样强，反射板只把额外声能集中到甲点附近，忽略干涉。哪点接收的声音更强？",
+      "options": [
+        "乙点",
+        "必定相等",
+        "甲点",
+        "两点都没有声能"
+      ],
+      "hint": "看反射声到达的位置。",
+      "feedback": "两点直达部分相同，甲还接收集中反射的声能。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-upper-sound-check-source-and-listener-positions-in-an-acoustic-reflection-diagram.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-check-source-and-listener-positions-in-an-acoustic-reflection-diagram",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "示意图中等能量声线每条代表相同份额，同面积区域甲收到2条直达和1条反射，乙收到1条直达和4条反射。哪处接收总量较大？",
+      "options": [
+        "乙，比甲多2份",
+        "两处相同",
+        "甲，比乙多1份",
+        "乙，比甲多4份"
+      ],
+      "hint": "合计两种路径。",
+      "feedback": "甲为3份，乙为5份，乙多2份。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-upper-sound-choose-a-model-by-matching-noise-reduction-and-space-requirements.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-choose-a-model-by-matching-noise-reduction-and-space-requirements",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "模型隔音层须使读数下降至少12分贝，且厚度不超过5厘米。哪项满足两条要求？",
+      "options": [
+        "下降12分贝且厚5厘米",
+        "下降15分贝且厚6厘米",
+        "下降11分贝且厚5厘米",
+        "下降10分贝且厚4厘米"
+      ],
+      "hint": "两个边界都允许恰好相等。",
+      "feedback": "第一种衰减和厚度均合格，其他方案至少有一项超出限制。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-upper-sound-choose-a-model-by-matching-noise-reduction-and-space-requirements.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-choose-a-model-by-matching-noise-reduction-and-space-requirements",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "原读数72分贝，要求降至58分贝或更低，可用空间4厘米。哪种记录合格？",
+      "options": [
+        "厚3厘米，下降13分贝",
+        "厚4厘米，下降10分贝",
+        "厚4厘米，下降15分贝",
+        "厚5厘米，下降18分贝"
+      ],
+      "hint": "至少要下降多少？",
+      "feedback": "至少下降14分贝，且厚度不超过4厘米，首项降至57分贝。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-upper-sound-deduce-the-vibrating-part-of-a-musical-instrument-from-an-observation-card.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-deduce-the-vibrating-part-of-a-musical-instrument-from-an-observation-card",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "鼓、古筝和笛子发声时，主要振动部分依次是什么？",
+      "options": [
+        "鼓架、弦、指孔",
+        "鼓膜、琴架、指孔",
+        "鼓架、琴架、笛身",
+        "鼓膜、弦、空气柱"
+      ],
+      "hint": "找出主要产生声音的振动物体。",
+      "feedback": "三种乐器分别主要依靠膜、弦和管内空气柱振动。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-upper-sound-deduce-the-vibrating-part-of-a-musical-instrument-from-an-observation-card.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-deduce-the-vibrating-part-of-a-musical-instrument-from-an-observation-card",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "记录中甲靠绷紧的细线振动，乙靠管内空气柱振动。哪一组与记录顺序相符？",
+      "options": [
+        "鼓和木琴",
+        "长笛和小提琴",
+        "长笛和鼓",
+        "小提琴和长笛"
+      ],
+      "hint": "先匹配细线与弦。",
+      "feedback": "小提琴以弦振动，长笛以空气柱振动。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-upper-sound-distinguish-a-noise-display-from-an-intervention-that-reduces-the-noise.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-distinguish-a-noise-display-from-an-intervention-that-reduces-the-noise",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "教室外的显示屏实时显示噪声读数，没有控制输出。它直接起什么作用？",
+      "options": [
+        "阻断全部声波",
+        "记录并显示声音水平",
+        "降低声源振幅",
+        "吸收走廊的声音"
+      ],
+      "hint": "关注设备实际改变了什么。",
+      "feedback": "显示读数属于监测，不能据此说设备已经降低声音。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-upper-sound-distinguish-a-noise-display-from-an-intervention-that-reduces-the-noise.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-distinguish-a-noise-display-from-an-intervention-that-reduces-the-noise",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "安装记录仪后又加装隔声窗，关窗时室内读数降低。哪项直接作用于传播路径？",
+      "options": [
+        "抄写时间",
+        "查看曲线",
+        "保存读数",
+        "关闭隔声窗"
+      ],
+      "hint": "把测量和干预分开。",
+      "feedback": "关窗改变了传入室内的路径，记录仪用来观察变化。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-upper-sound-interpret-high-and-low-language-using-the-physical-quantity-in-context.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-interpret-high-and-low-language-using-the-physical-quantity-in-context",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "老师说“这句听不清，请把声音放大些”。这里希望改变的主要是哪个量？",
+      "options": [
+        "声速",
+        "音色",
+        "音调",
+        "响度"
+      ],
+      "hint": "听不清与听起来尖细是两种描述。",
+      "feedback": "放大声音在这里指让人听起来更响。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-upper-sound-interpret-high-and-low-language-using-the-physical-quantity-in-context.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-interpret-high-and-low-language-using-the-physical-quantity-in-context",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "合唱排练时说“保持音量，把这个音唱高一点”。希望怎样改变？",
+      "options": [
+        "只改变音色",
+        "提高响度而保持音调",
+        "提高音调而保持响度",
+        "只改变声速"
+      ],
+      "hint": "看要求保持什么。",
+      "feedback": "音量保持，唱高是要提高振动频率对应的音调。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-upper-sound-intersect-two-hearing-ranges-in-a-paper-signal-table.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-intersect-two-hearing-ranges-in-a-paper-signal-table",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "甲的可听频率范围为30至15000赫兹，乙为80至18000赫兹，边界计入。共同范围是什么？",
+      "options": [
+        "15000至18000赫兹",
+        "30至18000赫兹",
+        "30至80赫兹",
+        "80至15000赫兹"
+      ],
+      "hint": "取两个区间的交集。",
+      "feedback": "下界取较大的80，上界取较小的15000。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-upper-sound-intersect-two-hearing-ranges-in-a-paper-signal-table.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-intersect-two-hearing-ranges-in-a-paper-signal-table",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "设备甲响应50至5000赫兹，乙响应200至7000赫兹。哪个频率只有乙能响应？",
+      "options": [
+        "4500赫兹",
+        "6000赫兹",
+        "300赫兹",
+        "100赫兹"
+      ],
+      "hint": "既在乙范围内又在甲范围外。",
+      "feedback": "6000超过甲的上限，又在乙的范围内。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-upper-sound-keep-waveform-regularity-apart-from-disturbance-in-an-environment.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-keep-waveform-regularity-apart-from-disturbance-in-an-environment",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "一首节奏规则的乐曲在午休时干扰别人休息。哪项判断准确？",
+      "options": [
+        "必须频率超出听觉范围才算噪声",
+        "声音规则就不会干扰休息",
+        "只要是乐曲就不是噪声",
+        "在此情境下可视为噪声"
+      ],
+      "hint": "从听者正在做什么考虑。",
+      "feedback": "从环境影响看，干扰正常休息的声音也属于噪声。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-upper-sound-keep-waveform-regularity-apart-from-disturbance-in-an-environment.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-keep-waveform-regularity-apart-from-disturbance-in-an-environment",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "同一段音乐的波形没变，甲在欣赏，乙正专心阅读并受到干扰。哪项说明两种判断的差异？",
+      "options": [
+        "活动需求不同",
+        "声速对乙变为零",
+        "音源一定更换",
+        "波形必然变得无规则"
+      ],
+      "hint": "波形与使用场景是不同依据。",
+      "feedback": "物理波形可以相同，声音对不同任务的影响却不同。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-upper-sound-pick-a-ruler-test-to-isolate-the-vibrating-length.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-pick-a-ruler-test-to-isolate-the-vibrating-length",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "研究钢尺伸出长度与振动快慢。甲记录为伸出8厘米、初始拨动幅度2毫米，哪组可直接与甲比较？其他条件相同。",
+      "options": [
+        "伸出12厘米且幅度2毫米",
+        "伸出12厘米且幅度5毫米",
+        "伸出8厘米且幅度2毫米",
+        "伸出8厘米且幅度5毫米"
+      ],
+      "hint": "只改变伸出长度。",
+      "feedback": "选12厘米并保持2毫米，可单独比较长度变化的影响。",
+      "correct": 0
+    },
+    {
+      "id": "physics.eight-upper-sound-pick-a-ruler-test-to-isolate-the-vibrating-length.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-pick-a-ruler-test-to-isolate-the-vibrating-length",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两次记录分别换了尺的材料和伸出长度，振动快慢不同。为什么不能单独归因于长度？",
+      "options": [
+        "钢尺长度不可比较",
+        "材料也改变了",
+        "记录次数恰为偶数",
+        "振动不可能有快慢"
+      ],
+      "hint": "检查是否只有一个变量改变。",
+      "feedback": "材料变化也可能影响振动，需保留相同材料再比较。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-upper-sound-separate-an-instrument-photo-from-evidence-of-its-vibration.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-separate-an-instrument-photo-from-evidence-of-its-vibration",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "照片能看出是一把吉他。要进一步说明此次发声时哪部分在振动，哪项资料更直接？",
+      "options": [
+        "琴身颜色特写",
+        "背带长度",
+        "包装上的型号",
+        "发声时琴弦往复运动的慢镜头"
+      ],
+      "hint": "识别物品与确认运动不同。",
+      "feedback": "慢镜头记录了发声同时发生的往复运动。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-upper-sound-separate-an-instrument-photo-from-evidence-of-its-vibration.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-separate-an-instrument-photo-from-evidence-of-its-vibration",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "展板只有鼓的正面照片和出厂年份，能直接判断某次鼓声停止时鼓膜是否停止明显振动吗？",
+      "options": [
+        "能，年份足以判断",
+        "无需看鼓膜运动",
+        "不能，需同次声音与鼓膜运动的同步记录",
+        "能，鼓的外形已知"
+      ],
+      "hint": "静态资料能否显示先后变化？",
+      "feedback": "照片和年份无法比较发声与停声时的鼓膜状态。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-upper-sound-separate-source-amplitude-from-listener-distance.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-separate-source-amplitude-from-listener-distance",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "相同声源以同样幅度振动，在开阔处一人离声源2米，一人离声源8米，听力相当。谁通常听得更响？",
+      "options": [
+        "必定一样响",
+        "8米处的人",
+        "2米处的人",
+        "振幅相同就完全听不到"
+      ],
+      "hint": "声能传播时会向更大范围分散。",
+      "feedback": "声源相同，距离较近处通常听得更响。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-upper-sound-separate-source-amplitude-from-listener-distance.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-separate-source-amplitude-from-listener-distance",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "第二次声源振幅较大，听者也离得更远。仅凭这两条能否确定第二次更响？",
+      "options": [
+        "能，距离远一定更响",
+        "能，二者必定抵消",
+        "不能，两种变化的影响可能相反",
+        "能，振幅大一定更响"
+      ],
+      "hint": "看两个因素分别怎样影响响度。",
+      "feedback": "振幅变大与距离增加的影响方向不同，缺少量化记录不能确定净效果。",
+      "correct": 2
+    },
+    {
+      "id": "physics.eight-upper-sound-separate-two-parallel-paths-before-discarding-a-medium.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-separate-two-parallel-paths-before-discarding-a-medium",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "两房间间隔着墙，一段实心杆贯穿两室。关门后仍听见敲击杆的声音，哪条路径仍可能存在？",
+      "options": [
+        "声音只能从开门处进入",
+        "振动沿杆传递",
+        "真空直接传声",
+        "声音不需要任何介质"
+      ],
+      "hint": "关门改变的是哪条路径？",
+      "feedback": "杆是固体介质，门关上并未切断杆的传声路径。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-upper-sound-separate-two-parallel-paths-before-discarding-a-medium.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-separate-two-parallel-paths-before-discarding-a-medium",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "盒内发声器由硬支架固定，盒内气体减少后外面仍有微弱声音，为什么不能证明真空传声？",
+      "options": [
+        "气体越少声音必然越大",
+        "声音就是光",
+        "外面听见就说明没有振动",
+        "支架与外壳仍可能传递振动"
+      ],
+      "hint": "检查固体连接。",
+      "feedback": "支架和外壳仍构成传声通路，需排除这些路径才能解释记录。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-upper-sound-test-a-vibration-claim-with-start-stop-paired-observations.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-test-a-vibration-claim-with-start-stop-paired-observations",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "同步记录显示发声期间甲片快速往复运动，声音停止时甲片停下，乙片一直不动。哪个更符合声源特征？",
+      "options": [
+        "无法判断是否有振动",
+        "甲片",
+        "乙片",
+        "两片都完全静止"
+      ],
+      "hint": "对照发声和停声两段。",
+      "feedback": "甲片的振动与发声同步，乙片没有相应变化。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-upper-sound-test-a-vibration-claim-with-start-stop-paired-observations.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-test-a-vibration-claim-with-start-stop-paired-observations",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "甲和乙发声时都在动，停声后甲停止往复运动，乙仍以原速度平移。优先检查谁是发声体？",
+      "options": [
+        "乙，因其仍在平移",
+        "甲，因其振动随停声消失",
+        "只看物体颜色",
+        "二者只要移动就一定发声"
+      ],
+      "hint": "区分往复振动与整体平移。",
+      "feedback": "两段记录相比，甲的振动变化与声音的有无一致。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-upper-sound-track-a-propagating-disturbance-without-moving-all-medium.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-track-a-propagating-disturbance-without-moving-all-medium",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "绳波从左向右传播，绳上的彩点在原位置附近上下振动。这说明什么？",
+      "options": [
+        "波没有传递任何信息",
+        "扰动向右传而彩点不随波一直右移",
+        "彩点必须和波峰一起右移",
+        "彩点永远不动"
+      ],
+      "hint": "分别追踪波峰和彩点。",
+      "feedback": "波峰向右移动，绳上的质点在平衡位置附近振动。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-upper-sound-track-a-propagating-disturbance-without-moving-all-medium.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-track-a-propagating-disturbance-without-moving-all-medium",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "沿一排标记，甲先振动，0.2秒后乙开始振动，二者相距1米。由同一扰动求得的5米每秒指什么？",
+      "options": [
+        "所有质点的振动速度",
+        "扰动传播速度",
+        "乙持续右移的速度",
+        "甲向乙移动的平均速度"
+      ],
+      "hint": "时间差反映谁到达了乙？",
+      "feedback": "1÷0.2＝5，描述扰动从甲传到乙的速度。",
+      "correct": 1
+    },
+    {
+      "id": "physics.eight-upper-sound-use-the-medium-and-temperature-columns-before-comparing-travel-time.r394-ph-basic",
+      "topic": "physics.eight-upper-sound-use-the-medium-and-temperature-columns-before-comparing-travel-time",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "表中声速为15℃空气340米每秒、某水体1500米每秒。声音在这两种介质中各传3000米，哪段时间短？",
+      "options": [
+        "空气中，约2秒",
+        "两段相同",
+        "水中，约8.8秒",
+        "水中，约2秒"
+      ],
+      "hint": "同程比较声速。",
+      "feedback": "水中用时3000÷1500＝2秒，空气中约8.8秒。",
+      "correct": 3
+    },
+    {
+      "id": "physics.eight-upper-sound-use-the-medium-and-temperature-columns-before-comparing-travel-time.r394-ph-transfer",
+      "topic": "physics.eight-upper-sound-use-the-medium-and-temperature-columns-before-comparing-travel-time",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "表中0℃空气331米每秒、15℃空气340米每秒。15℃空气中传680米应取哪个结果？",
+      "options": [
+        "0.5秒",
+        "2秒",
+        "约2.05秒",
+        "340秒"
+      ],
+      "hint": "先按温度选行。",
+      "feedback": "取340米每秒，680÷340＝2秒。",
+      "correct": 1
+    },
+    {
+      "id": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window.r394-ph-basic",
+      "topic": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "水流质量流量为每秒100千克，有效落差10米，重力加速度按10米每二次方秒，转化效率80%。输出功率多少千瓦？",
+      "options": [
+        "8",
+        "8000",
+        "10",
+        "80"
+      ],
+      "hint": "先算每秒减少的重力势能，最后换算单位。",
+      "feedback": "100×10×10×0.8＝8000瓦，即8千瓦。",
+      "correct": 0
+    },
+    {
+      "id": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window.r394-ph-transfer",
+      "topic": "physics.estimate-a-hydropower-output-from-flow-head-and-a-stated-demand-window",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "某水电模型稳定输出6千瓦，连续运行半小时，同期用电4千瓦时。供电相差多少？",
+      "options": [
+        "少2千瓦时",
+        "正好相等",
+        "少1千瓦时",
+        "多2千瓦时"
+      ],
+      "hint": "用相同时间段的电能比较。",
+      "feedback": "半小时供电3千瓦时，比需求少1千瓦时。",
+      "correct": 2
+    },
+    {
+      "id": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency.r394-ph-basic",
+      "topic": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "风电模型每秒经过40千克空气，每千克携带50焦耳动能，其中25%转为电能。输出功率是多少瓦？",
+      "options": [
+        "500",
+        "2000",
+        "125",
+        "50"
+      ],
+      "hint": "先算每秒经过的动能。",
+      "feedback": "40×50×0.25＝500焦耳每秒。",
+      "correct": 0
+    },
+    {
+      "id": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency.r394-ph-transfer",
+      "topic": "physics.estimate-wind-electric-power-from-mass-flow-speed-and-conversion-efficiency",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "模型效率为30%，每千克空气带80焦耳动能，输出功率为1200瓦。每秒需通过多少千克空气？",
+      "options": [
+        "150",
+        "5",
+        "50",
+        "15"
+      ],
+      "hint": "每千克贡献多少电能？",
+      "feedback": "每千克贡献24焦耳，每秒需1200÷24＝50千克。",
+      "correct": 2
+    },
+    {
+      "id": "physics.group-isotopes-by-proton-count-and-use-mass-number-for-nucleons.r394-ph-basic",
+      "topic": "physics.group-isotopes-by-proton-count-and-use-mass-number-for-nucleons",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "甲核有6个质子6个中子。哪一核与甲核互为同位素？",
+      "options": [
+        "5个质子6个中子",
+        "8个质子6个中子",
+        "7个质子5个中子",
+        "6个质子8个中子"
+      ],
+      "hint": "同元素先看质子数。",
+      "feedback": "同位素的质子数相同而中子数不同。",
+      "correct": 3
+    },
+    {
+      "id": "physics.group-isotopes-by-proton-count-and-use-mass-number-for-nucleons.r394-ph-transfer",
+      "topic": "physics.group-isotopes-by-proton-count-and-use-mass-number-for-nucleons",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "甲、乙两核质量数同为14，甲有6个质子，乙有7个质子。二者是什么关系？",
+      "options": [
+        "中子数也相同",
+        "属于同一元素的同位素",
+        "一定是同一个核",
+        "属于不同元素"
+      ],
+      "hint": "质量数相同能否代替质子数相同？",
+      "feedback": "元素种类由质子数决定，6和7不同。",
+      "correct": 3
+    },
+    {
+      "id": "physics.identify-spectrum-source-by-sets-of-wavelengths-not-single-line-brightness.r394-ph-basic",
+      "topic": "physics.identify-spectrum-source-by-sets-of-wavelengths-not-single-line-brightness",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "校准后待测谱线位置为410、434、486纳米。哪组参考线与这三条全部吻合？",
+      "options": [
+        "410、434、488纳米",
+        "410、435、486纳米",
+        "410、434、486纳米",
+        "411、434、487纳米"
+      ],
+      "hint": "按位置逐个比较，本题按给定值精确匹配。",
+      "feedback": "只有第一组的三条位置都相同。",
+      "correct": 2
+    },
+    {
+      "id": "physics.identify-spectrum-source-by-sets-of-wavelengths-not-single-line-brightness.r394-ph-transfer",
+      "topic": "physics.identify-spectrum-source-by-sets-of-wavelengths-not-single-line-brightness",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两种参考谱均有一条亮线在500纳米，另有特征线分别位于530和550纳米。下一步比较什么最有区分力？",
+      "options": [
+        "只数仪器外壳的标记",
+        "另外两处是否出现对应谱线",
+        "只比较图纸大小",
+        "只看500纳米处是否存在"
+      ],
+      "hint": "共有位置能否区分两者？",
+      "feedback": "需利用不同的特征线位置补充判断。",
+      "correct": 1
+    },
+    {
+      "id": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model.r394-ph-basic",
+      "topic": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "纸面电路中两灯串联，电源6伏，只有一处断路且导线完好。甲灯两端读6伏、乙灯两端读0伏，断点更可能在哪一段？",
+      "options": [
+        "两段都短路",
+        "乙灯段",
+        "甲灯段",
+        "两段都完好"
+      ],
+      "hint": "无电流时完好灯段电压为零。",
+      "feedback": "电源电压落在开路的甲段，乙段没有电流也没有电压降。",
+      "correct": 2
+    },
+    {
+      "id": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model.r394-ph-transfer",
+      "topic": "physics.locate-one-open-series-lamp-by-comparing-voltage-drops-in-a-low-voltage-model",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "理想串联示意图中A到B、B到C和C到D三段均为电阻，A与D间9伏，只有一段开路。三段依次读0、9、0伏，哪段开路？",
+      "options": [
+        "AB",
+        "CD",
+        "三段同时开路",
+        "BC"
+      ],
+      "hint": "哪段承担了全部电压？",
+      "feedback": "BC两端为9伏，其余两段为零，符合BC开路。",
+      "correct": 3
+    },
+    {
+      "id": "physics.match-beta-decay-to-a-particle-conversion-rather-than-binding.r394-ph-basic",
+      "topic": "physics.match-beta-decay-to-a-particle-conversion-rather-than-binding",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "下列过程哪项是弱相互作用的典型例子？",
+      "options": [
+        "地球吸引月球",
+        "自由中子的β衰变",
+        "两个带电小球静电排斥",
+        "磁铁吸引铁片"
+      ],
+      "hint": "分清粒子种类变化与普通引力或电磁作用。",
+      "feedback": "自由中子的β衰变由弱相互作用引起。",
+      "correct": 1
+    },
+    {
+      "id": "physics.match-beta-decay-to-a-particle-conversion-rather-than-binding.r394-ph-transfer",
+      "topic": "physics.match-beta-decay-to-a-particle-conversion-rather-than-binding",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "资料甲描述核内核子间短程束缚，乙描述β衰变中中子转变为质子。哪项直接体现了弱相互作用引起的转变？",
+      "options": [
+        "两者都是引力现象",
+        "甲",
+        "乙",
+        "两者都是静电现象"
+      ],
+      "hint": "看哪份记录涉及β衰变。",
+      "feedback": "核内主要束缚与强相互作用有关，乙的粒子转变涉及弱相互作用。",
+      "correct": 2
+    },
+    {
+      "id": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs.r394-ph-basic",
+      "topic": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "理想导线直接连接A、B，C为另一点。已知A相对C为5伏，B相对C是多少？",
+      "options": [
+        "5伏",
+        "10伏",
+        "0伏",
+        "−5伏"
+      ],
+      "hint": "理想导线两端等电势。",
+      "feedback": "A和B等电势，参考点C不变，读数相同。",
+      "correct": 0
+    },
+    {
+      "id": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs.r394-ph-transfer",
+      "topic": "physics.merge-zero-drop-test-points-before-comparing-voltage-measurement-pairs",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "记录中A与B等电势，C与D等电势，A相对C为3伏。D相对B是多少？",
+      "options": [
+        "3伏",
+        "−3伏",
+        "0伏",
+        "6伏"
+      ],
+      "hint": "先换成等电势点，再检查顺序。",
+      "feedback": "D相对B等于C相对A，顺序反过来，符号改变。",
+      "correct": 1
+    },
+    {
+      "id": "physics.normalize-binding-energy-by-the-number-of-nucleons.r394-ph-basic",
+      "topic": "physics.normalize-binding-energy-by-the-number-of-nucleons",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "甲核有10个核子，总结合能70兆电子伏。平均每个核子的结合能是多少兆电子伏？",
+      "options": [
+        "60",
+        "7",
+        "80",
+        "700"
+      ],
+      "hint": "总量按核子个数平分。",
+      "feedback": "70÷10＝7，分母是全部核子数。",
+      "correct": 1
+    },
+    {
+      "id": "physics.normalize-binding-energy-by-the-number-of-nucleons.r394-ph-transfer",
+      "topic": "physics.normalize-binding-energy-by-the-number-of-nucleons",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "资料卡甲为总结合能60、核子数10，乙为总结合能72、核子数12，能量单位相同。哪项正确？",
+      "options": [
+        "核子数不能用于比较",
+        "平均结合能相同",
+        "乙平均结合能高12",
+        "甲平均结合能高2"
+      ],
+      "hint": "把两项都换成每个核子的平均量。",
+      "feedback": "60÷10与72÷12均为6，总量较大不等于平均量较大。",
+      "correct": 1
+    },
+    {
+      "id": "physics.normalize-scattering-counts-before-comparing-the-rare-angle-bin.r394-ph-basic",
+      "topic": "physics.normalize-scattering-counts-before-comparing-the-rare-angle-bin",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "同一角度标准下，甲记录1000次中有5次大角度偏转，乙记录2000次中有8次。哪个比例更高？",
+      "options": [
+        "相同",
+        "乙",
+        "次数不同无法比较比例",
+        "甲"
+      ],
+      "hint": "先用各自的总次数作分母。",
+      "feedback": "甲为0.5%，乙为0.4%，甲较高。",
+      "correct": 3
+    },
+    {
+      "id": "physics.normalize-scattering-counts-before-comparing-the-rare-angle-bin.r394-ph-transfer",
+      "topic": "physics.normalize-scattering-counts-before-comparing-the-rare-angle-bin",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "甲统计偏转超过60度的次数，乙统计超过90度的次数。要直接比较两组大角度偏转的比例，应先做什么？",
+      "options": [
+        "统一角度阈值并按各自总数重算",
+        "把两组总数都改成100",
+        "只比较事件数",
+        "忽略角度定义"
+      ],
+      "hint": "分子中的事件是否同类？",
+      "feedback": "阈值决定哪些事件会被统计，需要先统一口径。",
+      "correct": 0
+    },
+    {
+      "id": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers.r394-ph-basic",
+      "topic": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "电阻箱示意图的百欧、十欧、欧三档分别显示3、5、2，总示值为多少欧？",
+      "options": [
+        "352",
+        "10",
+        "253",
+        "325"
+      ],
+      "hint": "各档数字分别乘倍率。",
+      "feedback": "3×100＋5×10＋2＝352欧。",
+      "correct": 0
+    },
+    {
+      "id": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers.r394-ph-transfer",
+      "topic": "physics.read-and-set-a-decade-resistance-box-from-its-labeled-multipliers",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "千欧、百欧、十欧、欧四档依次记录为1、0、4、6。若十欧档数字改为7，其余不变，读数增加多少欧？",
+      "options": [
+        "30",
+        "70",
+        "3",
+        "300"
+      ],
+      "hint": "只算变动的档位。",
+      "feedback": "十欧档增加3格，每格10欧，合计增加30欧。",
+      "correct": 0
+    },
+    {
+      "id": "physics.read-binding-energy-from-reversed-endpoint-diagrams.r394-ph-basic",
+      "topic": "physics.read-binding-energy-from-reversed-endpoint-diagrams",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "能量图中分离核子对应12个能量单位，结合态对应5个单位。结合能是多少个能量单位？",
+      "options": [
+        "7",
+        "12",
+        "5",
+        "17"
+      ],
+      "hint": "计算两状态的能量差。",
+      "feedback": "分离态与结合态相差12−5＝7。",
+      "correct": 0
+    },
+    {
+      "id": "physics.read-binding-energy-from-reversed-endpoint-diagrams.r394-ph-transfer",
+      "topic": "physics.read-binding-energy-from-reversed-endpoint-diagrams",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "同一能量图中结合态为−8，完全分离态为0。从结合态到分离态如何交换能量？",
+      "options": [
+        "无变化",
+        "释放8个单位",
+        "吸收负8个单位",
+        "吸收8个单位"
+      ],
+      "hint": "末态能量比初态高还是低？",
+      "feedback": "0−(−8)＝8，升至分离态需吸收能量。",
+      "correct": 3
+    },
+    {
+      "id": "physics.read-cathode-ray-evidence-by-separating-glow-and-path.r394-ph-basic",
+      "topic": "physics.read-cathode-ray-evidence-by-separating-glow-and-path",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "资料中荧光屏右侧出现一个亮点。只凭这一帧图像，能直接确认什么？",
+      "options": [
+        "荧光出现的位置",
+        "射线粒子的质量",
+        "射线粒子的电荷符号",
+        "所有粒子的运动时间"
+      ],
+      "hint": "找出眼前可见的量。",
+      "feedback": "单幅图显示发光位置，其他性质需要参照和附加证据。",
+      "correct": 0
+    },
+    {
+      "id": "physics.read-cathode-ray-evidence-by-separating-glow-and-path.r394-ph-transfer",
+      "topic": "physics.read-cathode-ray-evidence-by-separating-glow-and-path",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "记录甲只有亮斑位置，乙还给出无场参照、已知电场方向及亮斑相对位移。哪项更适合判断带电粒子的电性？",
+      "options": [
+        "乙，因为可比较偏转方向和场方向",
+        "甲，因为只需亮度",
+        "甲乙均只能读出质量",
+        "只要亮斑为绿色即可"
+      ],
+      "hint": "需要相对哪一处判断偏转？",
+      "feedback": "乙给出了参照和方向，能把偏转联系到受力方向。",
+      "correct": 0
+    },
+    {
+      "id": "physics.read-the-time-direction-in-a-nuclear-splitting-diagram.r394-ph-basic",
+      "topic": "physics.read-the-time-direction-in-a-nuclear-splitting-diagram",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "示意图时间从左向右，一个较重原子核变成两个较轻原子核。这类变化称为什么？",
+      "options": [
+        "分子扩散",
+        "物态变化",
+        "核裂变",
+        "核聚变"
+      ],
+      "hint": "看原子核的数目和变化方向。",
+      "feedback": "重核分成较轻的核属于核裂变。",
+      "correct": 2
+    },
+    {
+      "id": "physics.read-the-time-direction-in-a-nuclear-splitting-diagram.r394-ph-transfer",
+      "topic": "physics.read-the-time-direction-in-a-nuclear-splitting-diagram",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一图左边有两个较轻的核，右边有一个较重的核，时间箭头指向左边。应怎样读？",
+      "options": [
+        "较重核分成两个较轻核",
+        "一个分子分为两个原子",
+        "两个原子只交换电子",
+        "两个较轻核结合成一个较重核"
+      ],
+      "hint": "从箭尾读到箭头。",
+      "feedback": "右侧是变化前的状态，故图示为较重核分开。",
+      "correct": 0
+    },
+    {
+      "id": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops.r394-ph-basic",
+      "topic": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "串联模型中电势由A经B到C依次降低。测A相对B与B相对C的正电压时，公共点B分别接哪一端？",
+      "options": [
+        "第一次正端，第二次负端",
+        "两次均接正端",
+        "两次均接负端",
+        "第一次负端，第二次正端"
+      ],
+      "hint": "每次让正端对应较高电势。",
+      "feedback": "B低于A却高于C，因此两次所接端点相反。",
+      "correct": 3
+    },
+    {
+      "id": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops.r394-ph-transfer",
+      "topic": "physics.recheck-voltmeter-polarity-when-moving-between-adjacent-series-voltage-drops",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "A、B、C电势依次为8、5、1伏。两次都把负端记在B，正端分别为A和C。读数依次是多少伏？",
+      "options": [
+        "−3和4",
+        "−3和−4",
+        "3和4",
+        "3和−4"
+      ],
+      "hint": "读数等于正端电势减负端电势。",
+      "feedback": "8−5＝3，1−5＝−4，第二个数为负。",
+      "correct": 3
+    },
+    {
+      "id": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products.r394-ph-basic",
+      "topic": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "表中两组电阻与电流分别为5欧、0.6安和10欧、0.3安。两组电阻两端的电压怎样？",
+      "options": [
+        "均为3伏",
+        "分别为3和6伏",
+        "分别为5和10伏",
+        "均为6伏"
+      ],
+      "hint": "同一行内电流和电阻相乘。",
+      "feedback": "5×0.6与10×0.3均等于3。",
+      "correct": 0
+    },
+    {
+      "id": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products.r394-ph-transfer",
+      "topic": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "要保持电压4伏，哪个电阻与电流的组合不符合要求？",
+      "options": [
+        "10欧和0.4安",
+        "8欧和0.5安",
+        "20欧和0.4安",
+        "5欧和0.8安"
+      ],
+      "hint": "逐组计算乘积。",
+      "feedback": "20×0.4为8伏，其余各组都是4伏。",
+      "correct": 2
+    },
+    {
+      "id": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading.r394-ph-basic",
+      "topic": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "模型由恒压电源和单个感温电阻组成。要使温度升高时电流减小，应选哪种特性？",
+      "options": [
+        "电阻随温度升高而减小",
+        "电阻随温度升高而增大",
+        "电阻恒为原来的一半",
+        "电阻始终不变"
+      ],
+      "hint": "在固定电压下用电流与电阻的关系。",
+      "feedback": "电阻增大时电流减小。",
+      "correct": 1
+    },
+    {
+      "id": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading.r394-ph-transfer",
+      "topic": "physics.select-a-temperature-sensitive-resistor-from-the-direction-of-a-fixed-voltage-current-reading",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "固定电阻和感温电阻串联在恒压电源两端。温度升高时感温电阻减小，电路电流怎样变化？",
+      "options": [
+        "不变",
+        "变为零",
+        "减小",
+        "增大"
+      ],
+      "hint": "先判断串联总电阻。",
+      "feedback": "固定电阻不变，总电阻减小，电流随之增大。",
+      "correct": 3
+    },
+    {
+      "id": "physics.separate-electric-repulsion-from-net-force-in-a-proton-pair.r394-ph-basic",
+      "topic": "physics.separate-electric-repulsion-from-net-force-in-a-proton-pair",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "两个质子都带正电，它们之间的静电作用表现为什么？",
+      "options": [
+        "相互排斥",
+        "没有静电作用",
+        "静电力只作用于其中一个",
+        "相互吸引"
+      ],
+      "hint": "只看电荷符号。",
+      "feedback": "同号电荷相互排斥，此处只讨论静电这一项作用。",
+      "correct": 0
+    },
+    {
+      "id": "physics.separate-electric-repulsion-from-net-force-in-a-proton-pair.r394-ph-transfer",
+      "topic": "physics.separate-electric-repulsion-from-net-force-in-a-proton-pair",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "有人说质子间有静电斥力，所以核内两质子的总作用必定是排斥。问题在哪？",
+      "options": [
+        "漏掉核子间的其他相互作用",
+        "质子不带电",
+        "同号电荷互相吸引",
+        "合力只含引力"
+      ],
+      "hint": "单一分力能否决定合力？",
+      "feedback": "在核尺度还须计入核力，不能把静电力直接当成合力。",
+      "correct": 0
+    },
+    {
+      "id": "physics.separate-light-nucleus-combination-from-molecule-formation.r394-ph-basic",
+      "topic": "physics.separate-light-nucleus-combination-from-molecule-formation",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "两个较轻原子核结合成较重原子核，主要改变的是哪个结构层次？",
+      "options": [
+        "液体表面",
+        "原子核",
+        "分子排列",
+        "物体外形"
+      ],
+      "hint": "看变化前后原子核是否重组。",
+      "feedback": "轻核结合为较重的核属于核层次的变化。",
+      "correct": 1
+    },
+    {
+      "id": "physics.separate-light-nucleus-combination-from-molecule-formation.r394-ph-transfer",
+      "topic": "physics.separate-light-nucleus-combination-from-molecule-formation",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "甲图表示两个原子核保持不变而原子组成分子，乙图表示两个较轻核结合。哪图表示核聚变？",
+      "options": [
+        "仅甲",
+        "两者都是",
+        "两者都只发生分子变化",
+        "仅乙"
+      ],
+      "hint": "区分成键与原子核变化。",
+      "feedback": "甲是分子形成，乙是核的结合。",
+      "correct": 3
+    },
+    {
+      "id": "physics.separate-neutral-model-charge-count-from-spatial-arrangement.r394-ph-basic",
+      "topic": "physics.separate-neutral-model-charge-count-from-spatial-arrangement",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "一个原子含8个质子和8个电子，净电荷为零。能说明什么？",
+      "options": [
+        "内部没有带电粒子",
+        "正电荷一定均匀分布",
+        "正负电荷总量相抵",
+        "电子都在核内"
+      ],
+      "hint": "总量和空间位置是两个问题。",
+      "feedback": "正负电荷量相等只说明整体电中性。",
+      "correct": 2
+    },
+    {
+      "id": "physics.separate-neutral-model-charge-count-from-spatial-arrangement.r394-ph-transfer",
+      "topic": "physics.separate-neutral-model-charge-count-from-spatial-arrangement",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "模型甲和乙都电中性，但甲的正电荷集中在中心，乙分散在较大范围。哪种证据更能区分模型？",
+      "options": [
+        "只看两图颜色",
+        "只数模型名称字数",
+        "相同条件下的散射角分布",
+        "只测净电荷是否为零"
+      ],
+      "hint": "找两个模型可能给出不同结果的量。",
+      "feedback": "净电荷相同不代表分布相同，散射分布能为内部结构提供线索。",
+      "correct": 2
+    },
+    {
+      "id": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path.r394-ph-basic",
+      "topic": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "一个原先带电的物体与另一物体连通后，记录到电流很快减为零。这最直接支持哪项判断？",
+      "options": [
+        "以后始终有恒定电流",
+        "没有电荷发生移动",
+        "存在短时电荷定向转移",
+        "电流会自动持续增大"
+      ],
+      "hint": "比较接通初期和稍后的读数。",
+      "feedback": "短暂读数说明有电荷转移，但没有持续形成稳定电流。",
+      "correct": 2
+    },
+    {
+      "id": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path.r394-ph-transfer",
+      "topic": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两份记录中，甲仅开始一瞬有偏转，乙在完整观察期内一直有稳定非零读数。哪份直接支持观察期内有持续电流？",
+      "options": [
+        "只有甲",
+        "两者都支持",
+        "两者都不支持",
+        "只有乙"
+      ],
+      "hint": "看非零读数持续了多久。",
+      "feedback": "乙的多时刻记录支持持续电流，甲只有瞬间信号。",
+      "correct": 3
+    },
+    {
+      "id": "physics.use-pair-types-and-range-to-test-an-electric-only-binding-model.r394-ph-basic",
+      "topic": "physics.use-pair-types-and-range-to-test-an-electric-only-binding-model",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "核内中子不带净电荷，却能参与核子间的束缚。这对只考虑核子净电荷间静电力的模型说明什么？",
+      "options": [
+        "还需考虑核子间的其他作用",
+        "静电力一定是唯一原因",
+        "所有核子都带负电",
+        "中子必定带正电"
+      ],
+      "hint": "中性粒子也参与了束缚。",
+      "feedback": "只按净电荷计算静电力无法说明核内中子的束缚，需要考虑核力。",
+      "correct": 0
+    },
+    {
+      "id": "physics.use-pair-types-and-range-to-test-an-electric-only-binding-model.r394-ph-transfer",
+      "topic": "physics.use-pair-types-and-range-to-test-an-electric-only-binding-model",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "把核子间的短程作用直接用来解释相距很远的天体绕行，主要忽略了什么？",
+      "options": [
+        "时间能用秒表示",
+        "天体具有质量",
+        "轨道可以画成曲线",
+        "相互作用的适用距离"
+      ],
+      "hint": "比较核尺度和天体尺度。",
+      "feedback": "核子间核力的作用范围很短，天体轨道运动通常由引力解释。",
+      "correct": 3
     }
   ]
 }
