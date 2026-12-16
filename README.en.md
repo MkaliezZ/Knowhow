@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · English
 
+## Physics review in the source tree
+
+The Grade 8 review links 44 more topics to 88 existing exercises. For boiling, compare bubble observations with the temperature plateau before distinguishing temperature from vaporization rate. The package figures below still describe R530.
+
 ## R530 · Practice review and paths across nine subjects
 
 R530 links 2,792 Chinese topics to 145 outcomes via 5,584 existing exercises paired by source page. All 3,188 registered Chinese topics have standards and same-subject links. Of these, 2,633 have direct cross-subject links. The [practice routes](content/textbooks/chinese-cross-routes.csv) cover the other 555 by starting ID and step. Reverse lookup preserves prerequisite direction. Oral reading, whole-book reading and independent writing still need classroom evidence. Use the R530 graph and practice archives together.
