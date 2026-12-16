@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R566 · Page selection for cross-subject practice
+
+Use the R566 graph with R562 practice. Page-linked question pairs now favor the same grade, then the nearest earlier grade, then the nearest later grade. For example, the Grade 5 triangle inequality topic now uses Grade 4 exercises. Original textbook grade labels are unchanged.
+
+Of 25,822 starting topics, 25,794 have a route within grade. Inspect editions, volumes, page references and question IDs in `routes/grade-review.csv` for the remaining 28 topics across physics (8), math (7), English (7), geography (3), biology (2) and history (1). Grade 6 English thank-you notes have original exercises but still lack a verified Grade 6 page-linked pair.
+
 ## R565 · Cross-subject routes within the starting grade
 
 Pair the R565 graph with R562 practice. Seven new same-subject and 19 new cross-subject links bring the totals to 30,223 and 18,735. For example, apply observation journal skills from Chinese to geography by matching dates and framing before comparing two images of the same river reach.

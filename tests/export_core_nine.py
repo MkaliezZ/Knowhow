@@ -435,9 +435,12 @@ def relation_practice(table):
     # Select one page per topic, keeping the two exercises on the same entry.
     def select(topic):
         paired = (e for e in topic['editions'] if e.get('diagnostic_questions') and has_page(e))
-        e = min(paired, key=lambda entry: (
-            entry.get('grade', topic['grade']) != topic['grade'],
-            '课程标准' in entry['name'], entry['name'], entry['volume'], entry['location']))
+        def rank(entry):
+            grade = entry.get('grade', topic['grade'])
+            # Prefer an exact match, then the closest earlier page before later material.
+            return (grade > topic['grade'], abs(grade - topic['grade']),
+                    '课程标准' in entry['name'], entry['name'], entry['volume'], entry['location'])
+        e = min(paired, key=rank)
         ids = e['diagnostic_questions']
         return [topic['id'], topic['subject'], topic['title'], e.get('grade', topic['grade']),
                 e['name'], e['volume'], e['location'], e['reference'],
@@ -492,6 +495,14 @@ def grade_routes(table, selected):
     if pending:
         raise ValueError(f'No cross-subject route for {min(pending)}')
     table('routes/by-grade.csv', rows)
+    review = [['起点编号', '学科', '知识点', '起点年级', '最早可用年级', '复核原因',
+               '选练年级', '版本', '册次', '位置', '来源', '基础题号', '迁移题号']]
+    for row in rows[1:]:
+        key, _, _, grade, earliest = row[:5]
+        if earliest > grade:
+            reason = '起点题组超年级' if floor[key] > grade else '沿途知识点或题组超年级'
+            review.append([*row[:5], reason, *selected[key][3:]])
+    table('routes/grade-review.csv', review)
 
 
 def destination_paths(table, selected):
