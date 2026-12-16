@@ -8408,6 +8408,10 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 has_basic |= !question.transfer;
                 has_transfer |= question.transfer;
                 let topic = &graph.topics[&question.topic];
+                // 道德与法治修订课标印刷第16页：五四学制六、七年级为第三学段。
+                // 六年级初中题另核同版同页题组，不能仅按年级放行。
+                let civics_six =
+                    source == "moe-civics-2025" && topic.band == "初中" && topic.grade == 6;
                 if source == "moe-arts-2025" {
                     ensure!(
                         matches!(
@@ -8448,7 +8452,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                             | (Some(2), "小学", 3..=4)
                             | (Some(3), "小学", 5..=6)
                             | (Some(4), "初中", 7..=9)
-                    );
+                    ) || (civics_six && requirement.stage == Some(3));
                     ensure!(
                         matched,
                         "{subject}条款 {section} 的题目 {id} 需要同学段的题证"
@@ -8521,9 +8525,15 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                         "义教数学条款 {section} 的题目 {id} 需要义教学段题证"
                     );
                 }
-                if paired_page_source(&source, &topic.source) {
+                if civics_six || paired_page_source(&source, &topic.source) {
                     ensure!(
                         topic.editions.iter().any(|edition| {
+                            if civics_six
+                                && (edition.band.as_deref() != Some("初中")
+                                    || edition.name != "统编版道德与法治（五四学制·义教修订教材）")
+                            {
+                                return false;
+                            }
                             (edition.grade == Some(topic.grade)
                                 || (source == "moe-junior-history-2025"
                                     && edition.grade.is_none()
@@ -11754,6 +11764,40 @@ mod tests {
         row[source][0]["questions"] = serde_json::json!([basic, transfer]);
         graph.topics.get_mut(topic).unwrap().grade = 7;
         assert!(check_subject(&graph, "道德与法治", &row.to_string()).is_err());
+    }
+
+    #[test]
+    fn civics_five_four_six_requires_stage_three_and_paired_edition() {
+        let mut graph = Catalog::embedded().unwrap();
+        let source = "moe-civics-2025";
+        let id = "civics.school-life-trust-restored";
+        let topic = &graph.topics[id];
+        let mut row = serde_json::json!({source:[{
+            "section":"五四学制六年级", "outcome":"用实际行动恢复同伴信任。",
+            "topics":[id], "questions":topic.editions[0].diagnostic_questions,
+            "reference":"https://example.org/standard.pdf#page=5", "printed_pages":[2],
+            "stage":3
+        }]});
+        let valid = |g: &Catalog, r: &serde_json::Value| {
+            check_subject(g, "道德与法治", &r.to_string()).is_ok()
+        };
+        assert!(valid(&graph, &row));
+        row[source][0]["stage"] = serde_json::json!(4);
+        assert!(!valid(&graph, &row));
+        row[source][0]["stage"] = serde_json::json!(3);
+        let original = graph.topics[id].editions[0].clone();
+        for case in 0..5 {
+            let mut edition = original.clone();
+            match case {
+                0 => edition.name = "统编版道德与法治".into(),
+                1 => edition.grade = Some(7),
+                2 => edition.band = Some("小学".into()),
+                3 => edition.reference = None,
+                _ => edition.diagnostic_questions.truncate(1),
+            }
+            graph.topics.get_mut(id).unwrap().editions[0] = edition;
+            assert!(!valid(&graph, &row), "invalid edition case {case}");
+        }
     }
 
     #[test]

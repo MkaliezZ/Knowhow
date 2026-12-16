@@ -3857,12 +3857,19 @@ mod tests {
                         );
                         introductions.insert(printed);
                     }
-                    let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
-                        panic!("{volume} {unit} 缺少基础题或迁移题");
-                    };
-                    assert!(!graph.questions[basic].transfer && graph.questions[transfer].transfer);
-                    assert_eq!(graph.questions[basic].topic, topic.id);
-                    assert_eq!(graph.questions[transfer].topic, topic.id);
+                    // 原页阅读与情境判断可以共用一页，每组仍须基础题在前、迁移题在后。
+                    let questions = &entry.diagnostic_questions;
+                    assert!(
+                        !questions.is_empty() && questions.len() % 2 == 0,
+                        "{volume} {unit} 缺少基础题或迁移题"
+                    );
+                    let mut seen = std::collections::BTreeSet::new();
+                    for (index, id) in questions.iter().enumerate() {
+                        assert!(seen.insert(id), "{volume} {unit} 重复题号 {id}");
+                        let question = &graph.questions[id];
+                        assert_eq!(question.transfer, index % 2 == 1, "{volume} {unit} {id}");
+                        assert_eq!(question.topic, topic.id);
+                    }
                 }
             }
             if matches!(volume, "三年级上册" | "四年级上册") || !introductions.is_empty()
