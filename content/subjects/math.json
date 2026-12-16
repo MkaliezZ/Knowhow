@@ -136598,9 +136598,13 @@
           "grade": 12,
           "chapter": "选修4-2 矩阵与变换",
           "unit": "矩阵与等距变换",
-          "location": "本册PDF第22页（印刷第16页）说明二阶线性变换与数乘的关系，并用关于x轴的反射观察向量相加。本页未展示三维空间中不经过原点的镜面、带号法向投影及镜面中点检验。",
+          "location": "本册PDF第22页（印刷第16页）说明二阶线性变换与数乘的关系，并用关于x轴的反射观察向量相加。本页未展示三维空间中不经过原点的镜面、带号法向投影及镜面中点检验。配题先用本页的轴反射，再在垂直镜面的截面内平移原点。空间情境为原创迁移。",
           "reference": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf#page=22",
-          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf"
+          "reader": "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99A%E7%89%882007%E5%B9%B4%E7%89%88/%E4%BA%BA%E6%95%99A%E7%89%88%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E9%80%89%E4%BF%AE4-2.pdf",
+          "diagnostic_questions": [
+            "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.pep-p16-basic",
+            "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.pep-p16-transfer"
+          ]
         },
         {
           "name": "佐治亚理工学院线性代数（选修拓展）",
@@ -331902,6 +331906,12 @@
       "unlocks": "math.pep-a42-span-inverse-row",
       "strength": "helpful",
       "reason": "将力的分解和重新合成视为互逆操作，利用单位矩阵中保留一个系数、消去另一个系数的那一行求逆。"
+    },
+    {
+      "prerequisite": "math.distinguish-axis-reflections-by-the-coordinate-kept-fixed",
+      "unlocks": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal",
+      "strength": "helpful",
+      "reason": "在垂直镜面的截面中，把横轴放在镜面与截面的交线上，保持切向坐标、反转带号高度，再换回原坐标。"
     }
   ],
   "questions": [
@@ -812845,6 +812855,38 @@
       "hint": "两条直径都要先除以2。",
       "feedback": "外、内半径为8、6厘米，横截面材料面积为(64−36)π＝28π平方厘米，管长420π÷(28π)＝15厘米。",
       "transfer": true
+    },
+    {
+      "id": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.pep-p16-basic",
+      "topic": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "教材用关于 x 轴的反射观察向量相加。现在取空间截面 x=1，用 (y,z−3) 作截面坐标。点 P(1,4,8) 关于平面 z=3 的像，在截面坐标和原空间坐标中分别是什么？",
+      "options": [
+        "(4,−5) 和 (1,4,−5)",
+        "(4,−5) 和 (1,4,−2)",
+        "(−4,5) 和 (1,−4,8)"
+      ],
+      "correct": 1,
+      "hint": "截面横轴就是镜面与截面的交线。第二个坐标是相对镜面的高度。",
+      "feedback": "截面中 (4,5) 关于横轴反射为 (4,−5)。解 z−3=−5 得 z=−2。两点的高度平均值为 3，连线沿镜面法向。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.pep-p16-transfer",
+      "topic": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "沿用教材中横轴反射 R(a,b)=(a,−b) 的可加性。在空间截面 x=0 中，用原坐标 (y,z) 表示关于 z=2 的反射 F。取 u=(1,3)、v=(2,5)，把坐标对相加后再反射，与分别反射再相加，结果如何？",
+      "options": [
+        "两者都是 (3,−8)",
+        "两者都是 (3,0)",
+        "F(u+v)=(3,−4)，F(u)+F(v)=(3,0)"
+      ],
+      "correct": 2,
+      "hint": "先把高度减去 2，做横轴反射后再加回 2。检查加回的次数。",
+      "feedback": "F(y,z)=(y,4−z)。和点 (3,8) 的像是 (3,−4)，两个像 (1,1)、(2,−1) 之和是 (3,0)。过原点的 R 可加，F 每次多出一次固定偏移 (0,4)，不能照搬可加性。",
+      "textbook_only": true
     }
   ]
 }
