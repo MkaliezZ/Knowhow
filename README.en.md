@@ -4,7 +4,7 @@
 
 ## Physics review in the source tree
 
-Grade 8 now links 223 additional topics to 446 existing exercises on temperature, phase changes, sound, optics and related calculations. All 2,383 physics topics have within-subject links. Of these, 2,015 link directly to other subjects. The [practice routes](content/textbooks/physics-cross-routes.csv) cover the remaining 368 in two steps (333) or three (35). Reverse traversal is for lookup only. Package figures below still describe R530.
+Grade 8 now links 621 additional topics to 1,242 existing exercises on measurement, phase changes, sound, optics, mechanics and investigation. Of the 1,083 physics topics awaiting review, 22 are in Grade 8, including support tasks such as index lookup. All 2,383 physics topics have within-subject links. Of these, 2,015 link directly to other subjects. The [practice routes](content/textbooks/physics-cross-routes.csv) cover the remaining 368 in two steps (333) or three (35). Reverse traversal is for lookup only. Package figures below still describe R530.
 
 ## R530 · Practice review and paths across nine subjects
 
