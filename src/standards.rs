@@ -5199,6 +5199,39 @@ fn check_english_textbook_with_reference(
         .filter(|p| p.name == book.edition && p.volume == book.volume)
     {
         let unit = placement.unit.as_deref().unwrap_or_default();
+        if let Some(parent) = unit.strip_suffix(" · 原创迁移练习") {
+            // Supplemental pairs must point back to an existing textbook placement.
+            // They do not increase the number of lessons in the publisher's index.
+            let page = placement
+                .location
+                .strip_prefix("印刷第")
+                .and_then(|s| s.split_once('页'))
+                .and_then(|(n, _)| n.trim().parse::<u16>().ok())
+                .with_context(|| format!("{label} {unit} 缺印刷页"))?;
+            ensure!(
+                placement.grade == Some(volume.grade)
+                    && placement.diagnostic_questions.len() == 2
+                    && placement.location.contains("原创迁移练习：")
+                    && placement
+                        .reference
+                        .as_deref()
+                        .is_some_and(|url| matches_reference(page, url))
+                    && graph
+                        .topics
+                        .values()
+                        .flat_map(|t| &t.editions)
+                        .any(|original| {
+                            original.name == placement.name
+                                && original.volume == placement.volume
+                                && original.unit.as_deref() == Some(parent)
+                                && original.reference == placement.reference
+                                && original.grade == placement.grade
+                                && original.diagnostic_questions.len() == 2
+                        }),
+                "{label} {unit} 第{page}页缺原教材题组或定位不符"
+            );
+            continue;
+        }
         let related = unit.strip_suffix(" · 关联阅读");
         let paged = unit.split_once(" · 分页阅读第");
         if let Some(parent) = related.or_else(|| paged.map(|(name, _)| name)) {

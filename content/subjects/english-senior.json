@@ -117939,6 +117939,21 @@
             "english.infer-craftsmanship-from-english-work-records-and-quality-checks.alignment-craft-basic",
             "english.infer-craftsmanship-from-english-work-records-and-quality-checks.alignment-craft-transfer"
           ]
+        },
+        {
+          "name": "沪教版初中英语（五四学制·新教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Unit 2 People and their jobs · 原页专练 · 原创迁移练习",
+          "chapter": "Unit 2 People and their jobs · 原页专练 · 第32页 · 从英文工作记录中的检验和返工理解工匠精神",
+          "location": "印刷第32页（国家平台第39图）。拓展页用工程师、制造企业和玻璃匠的工作说明工匠精神。原创迁移练习：从制作记录中找出复查、修正与再次检验的证据。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/39.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1dcc5207-c993-09a4-09a8-079686747f38&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.infer-craftsmanship-from-english-work-records-and-quality-checks.page-32-basic",
+            "english.infer-craftsmanship-from-english-work-records-and-quality-checks.page-32-transfer"
+          ]
         }
       ]
     },
@@ -125790,6 +125805,21 @@
           "diagnostic_questions": [
             "english.identify-who-commits-and-who-is-asked-in-an-english-infinitive.commit-read",
             "english.identify-who-commits-and-who-is-asked-in-an-english-infinitive.invite-revise"
+          ]
+        },
+        {
+          "name": "人教版高中英语（2019年版）",
+          "volume": "必修第二册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "Workbook · Unit 2 Wildlife Protection · 原创迁移练习",
+          "chapter": "Workbook · Unit 2 Wildlife Protection · 第68页 · 转述英语会议决定时核对谁作出承诺、谁仅被请求行动",
+          "location": "印刷第 68 页（国家平台第 75 图）。书后任务3的演讲草稿先讲主管方最重要的措施，再用第一人称承诺自己的选择，并请同伴听取后效仿。原创迁移练习：区分请求的对象和已作承诺的人，跟进回信后再更新会议记录。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/144425f4-87a0-4a3a-82b7-ea7be112856c.t/zh-CN/1787023199684/transcode/image/75.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=144425f4-87a0-4a3a-82b7-ea7be112856c&contentType=assets_document&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.identify-who-commits-and-who-is-asked-in-an-english-infinitive.invite-read",
+            "english.identify-who-commits-and-who-is-asked-in-an-english-infinitive.commit-revise"
           ]
         }
       ]
@@ -411890,6 +411920,36 @@
       "case_sensitive": true,
       "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
       "feedback": "短途线路把乘客送往铁路枢纽，起到接驳作用。答案为 feeder。"
+    },
+    {
+      "id": "english.infer-craftsmanship-from-english-work-records-and-quality-checks.page-32-basic",
+      "topic": "english.infer-craftsmanship-from-english-work-records-and-quality-checks",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "A notebook maker found that three pages came loose during a test. Which entry shows that the maker checked whether the repair worked?",
+      "options": [
+        "I changed the cover design and took a photo.",
+        "I added stronger thread and packed the books immediately.",
+        "I stitched the pages again and repeated the opening test. All pages held."
+      ],
+      "correct": 2,
+      "hint": "Look for a result after the repair.",
+      "feedback": "Repeating the test checks the new stitching against the original problem. A change of materials alone gives no test result."
+    },
+    {
+      "id": "english.infer-craftsmanship-from-english-work-records-and-quality-checks.page-32-transfer",
+      "topic": "english.infer-craftsmanship-from-english-work-records-and-quality-checks",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "A team promises that every printed map can be read in low light. Its log says, “We enlarged the labels after a reader missed two street names. Our second test was in bright sunlight.” Which revision would best support the promise?",
+      "options": [
+        "List the hours spent enlarging the labels.",
+        "Repeat the reading task in low light and record which street names readers can identify.",
+        "Ask the designer to explain why the larger labels look better."
+      ],
+      "correct": 1,
+      "hint": "Compare the promised conditions with those of the second test.",
+      "feedback": "The promise concerns reading in low light. A repeat test under that condition provides evidence about the revised labels."
     }
   ]
 }

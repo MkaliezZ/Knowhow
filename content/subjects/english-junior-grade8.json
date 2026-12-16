@@ -131508,6 +131508,21 @@
             "english.separate-observed-body-language-from-inferred-intent.shanghai54-grade9-lower-2013-phrases-body-language-basic",
             "english.separate-observed-body-language-from-inferred-intent.shanghai54-grade9-lower-2013-phrases-body-language-transfer"
           ]
+        },
+        {
+          "name": "北师大版初中英语（2022课标修订）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 4 Language and Communication · 关联阅读 · 原创迁移练习",
+          "chapter": "Unit 4 Language and Communication · 关联阅读 · 第84页 · 用英语区分观察到的身体语言和推断出的意图",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/98165b99-7f4d-4534-a016-00f82526fc4d.t/zh-CN/1772437836230/transcode/image/90.jpg",
+          "location": "印刷第84页（国家平台第90图）。阅读材料比较不同文化情境中的身体语言，提醒读者注意同一动作可能有不同含义。原创迁移练习：记录动作，再寻找能够确认对方用意的证据。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=98165b99-7f4d-4534-a016-00f82526fc4d&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.separate-observed-body-language-from-inferred-intent.page-84-basic",
+            "english.separate-observed-body-language-from-inferred-intent.page-84-transfer"
+          ]
         }
       ]
     },
@@ -294098,6 +294113,36 @@
       "case_sensitive": true,
       "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
       "feedback": "按提示核对词形和大小写。答案为 UNESCO。"
+    },
+    {
+      "id": "english.separate-observed-body-language-from-inferred-intent.page-84-basic",
+      "topic": "english.separate-observed-body-language-from-inferred-intent",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "A visitor looks at the clock twice during a talk. Which note reports only what you saw?",
+      "options": [
+        "The visitor wanted to leave.",
+        "The visitor looked at the clock twice.",
+        "The visitor found the talk boring."
+      ],
+      "correct": 1,
+      "hint": "Which detail could a silent camera record?",
+      "feedback": "Two looks at the clock are visible. Neither the reason for looking nor the visitor’s opinion is visible."
+    },
+    {
+      "id": "english.separate-observed-body-language-from-inferred-intent.page-84-transfer",
+      "topic": "english.separate-observed-body-language-from-inferred-intent",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "During a video call, Jo shook her head after Dan made a suggestion. Jo then typed, “I was telling my brother not to come in. Your idea sounds good.” Which meeting note fits both clues?",
+      "options": [
+        "Jo shook her head at her brother and liked the suggestion.",
+        "Jo rejected the idea before changing her mind.",
+        "Jo asked Dan to leave the call."
+      ],
+      "correct": 0,
+      "hint": "Who was the gesture for? Who was the message for?",
+      "feedback": "Jo explains that the gesture was for her brother. Her message supports Dan’s idea. The timing alone did not show disagreement."
     }
   ]
 }

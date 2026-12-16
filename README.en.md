@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R568 · Four English practice pairs for cross-subject routes
+
+Use R568 for both the graph and practice packs. Grade 6 thank-you notes and Grade 10 meeting reports reuse four questions. Two new questions cover Grade 8 body language and two cover craftsmanship. The latter revisit Grade 9 material in Grade 10 by asking whether a retest matches a product claim. The textbook pages supply themes or methods. The video call and map test are original scenarios.
+
+The nine subjects contain 151,351 diagnostic questions. Of 25,822 starting topics, 25,802 reach another subject within grade. See `routes/grade-review.csv` for the remaining 20 across physics (8), English (3), math (3), geography (3), biology (2) and history (1).
+
 ## R567 · Four grade-matched math pairs
 
 Use the R567 graph with R562 practice. Eight existing questions now link to previously indexed BNU first-semester pages. Grade 3 page 25 covers compass directions and Grade 7 page 124 covers copying an angle. Grade 9 pages 167 and 176 supply methods for enumerating equally likely outcomes and comparing frequencies. The inheritance and weather scenarios are original applications.
@@ -398,7 +404,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
-The nine subjects have 151,347 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,768 diagnostic questions and 73,326 links. See the [coverage tables](content/standards/STATUS.md).
+The nine subjects have 151,351 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,772 diagnostic questions and 73,326 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 
