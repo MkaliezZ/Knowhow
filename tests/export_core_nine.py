@@ -55,7 +55,7 @@ print(len(t), sum((q[a] for a in t)), sum(map(len, same.values())) // 2, sum(map
 assert set(t) == set(dist) and all((same[a] and q[a] for a in t))
 details = [['条目标识', '知识点编号', '题号', '题干']]
 direct = collections.defaultdict(list)
-records = [['条目标识', '课标来源', '章节', '学习要求', '知识点编号', '知识点', '直接列出知识点', '关联题数']]
+outcome_rows = [['条目标识', '课标来源', '章节', '学习要求', '知识点编号', '知识点', '直接列出知识点', '关联题数']]
 for n, subject in zip('chinese math english physics chemistry biology history geography civics'.split(), names):
     for code, entries in json.loads((root / 'standards' / (n + '.json')).read_bytes()).items():
         for i, e in enumerate(entries, 1):
@@ -76,7 +76,7 @@ for n, subject in zip('chinese math english physics chemistry biology history ge
             for a in sorted(groups):
                 assert t[a]['subject'] == subject, (a, subject)
                 direct[a].append(key)
-                records.append([key, code, e['section'], e['outcome'], a, t[a]['title'], '是' if a in e.get('topics', []) else '否', len(groups[a])])
+                outcome_rows.append([key, code, e['section'], e['outcome'], a, t[a]['title'], '是' if a in e.get('topics', []) else '否', len(groups[a])])
 related = {a: [a] for a in sorted(direct)}
 todo = list(related)
 for a in todo:
@@ -84,7 +84,7 @@ for a in todo:
         if b not in related:
             related[b] = [b] + related[a]
             todo.append(b)
-print('direct', len(direct), 'reachable', len(related), 'entries', len(set((r[0] for r in records[1:]))))
+print('direct', len(direct), 'reachable', len(related), 'entries', len(set((r[0] for r in outcome_rows[1:]))))
 review = [['知识点编号', '学科', '知识点', '登记条目', '核查状态', '同科查阅路径（忽略方向）', '仅供核查的邻近条目']]
 for a, x in t.items():
     path = related.get(a, [])
@@ -122,7 +122,7 @@ notes = json.loads((root / 'standards' / 'core-nine-page-notes.json').read_bytes
 pages = [['条目标识','学科','知识点编号','知识点','本次引用题号','版本','册次','年级','章节','印刷页','电子页或平台图号','原定位','原链接','待核课标章节','匹配理由']]
 evidence = [['状态', '条目标识', '课标章节', '学习要求', '知识点编号', '知识点', '原来源', '题号', '题干', '匹配理由']]
 by_section = {}
-for record in records[1:]:
+for record in outcome_rows[1:]:
     by_section[record[1], record[2]] = (record[0], record[3])
 registered = {(k, a, i) for k, a, i, _ in details[1:]}
 for item in json.loads((root / 'standards' / 'core-nine-review.json').read_bytes()):
@@ -1293,6 +1293,69 @@ def support_index(table, observations, readings, paths, selected):
     table('support-index.csv', [rows[0], *sorted(rows[1:], key=lambda r: (names.index(r[1]), int(r[2]), r[0]))])
 
 
+def outcome_coverage():
+    counts = collections.defaultdict(collections.Counter)
+    for outcome, key, qid, _ in details[1:]:
+        counts[outcome, key][diagnostic_modes[qid]] += 1
+    rows = [['条目标识', '学科', '课标来源', '章节', '学习要求', '知识点数', '基础题数',
+             '迁移题数', '同一要求下双型齐全的知识点数']]
+    for outcome, group in itertools.groupby(outcome_rows[1:], key=lambda row: row[0]):
+        entries = list(group)
+        _, code, section, text, first, *_ = entries[0]
+        total = collections.Counter()
+        both = 0
+        for row in entries:
+            modes = counts.pop((outcome, row[4]))
+            if sum(modes.values()) != row[7]:
+                raise ValueError(f'Question count mismatch: {outcome} / {row[4]}')
+            total.update(modes)
+            both += int(bool(modes[False] and modes[True]))
+        rows.append([outcome, t[first]['subject'], code, section, text, len(entries),
+                     total[False], total[True], both])
+    if counts:
+        raise ValueError('Unmatched outcome questions')
+    return rows
+
+
+def web_section_tables(table, pairs):
+    sections = json.loads((root / 'practice/math-web-sections.json').read_bytes())
+    index = {item['url']: item for item in sections}
+    if len(index) != len(sections):
+        raise ValueError('Duplicate math section URL')
+    web_rows = [['知识点编号', '知识点', '来源', '原节', '链接', '链接复核日期', '选练说明', '基础题号', '迁移题号']]
+    for row in pairs[1:]:
+        if row[0] == '数学' and row[8] in index:
+            source = index[row[8]]
+            web_rows.append([row[1], row[2], row[3], source['section'], row[8],
+                             source['checked'], row[7], row[9], row[10]])
+    if set(index) != {row[4] for row in web_rows[1:]}:
+        raise ValueError('Math section no longer linked to a review pair')
+    table('review/math-web-sections.csv', web_rows)
+    sources = json.loads((root / 'practice/web-sections.json').read_bytes())
+    sections_by_url = {item['url']: item for item in sources}
+    if len(sources) != len(sections_by_url):
+        raise ValueError('Duplicate web review URL')
+    web_records = [['学科', '知识点编号', '知识点', '来源', '册次', '原节', '优先阅读入口',
+                '原始网址', '访问情况', '核查日期', '练习范围', '基础题号', '迁移题号']]
+    for row in pairs[1:]:
+        item = sections_by_url.get(row[8])
+        if not item:
+            continue
+        link = row[8]
+        if item['status'].startswith('存档'):
+            readers = {e.get('reader', '') for e in t[row[1]]['editions']
+                       if e.get('reference') == link and e.get('diagnostic_questions')
+                       and e.get('chapter') == row[6]}
+            if len(readers) != 1 or not next(iter(readers)).startswith('https://web.archive.org/web/'):
+                raise ValueError(f'Missing archived section for {row[1]}')
+            link = readers.pop()
+        web_records.append([*row[:5], item['section'], link, row[8], item['status'],
+                        item['checked'], row[7], row[9], row[10]])
+    if set(sections_by_url) != {row[7] for row in web_records[1:]}:
+        raise ValueError('Web section no longer linked to a practice pair')
+    table('review/web-sections.csv', web_records)
+
+
 out = P(sys.argv[2])
 edges = {}
 for e in links:
@@ -1320,42 +1383,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     pairs = review_pairs()
     table('review-pairs.csv', pairs)
     biology_web_review(table, pairs)
-    sections = json.loads((root / 'practice/math-web-sections.json').read_bytes())
-    index = {item['url']: item for item in sections}
-    if len(index) != len(sections):
-        raise ValueError('Duplicate math section URL')
-    web_rows = [['知识点编号', '知识点', '来源', '原节', '链接', '链接复核日期', '选练说明', '基础题号', '迁移题号']]
-    for row in pairs[1:]:
-        if row[0] == '数学' and row[8] in index:
-            source = index[row[8]]
-            web_rows.append([row[1], row[2], row[3], source['section'], row[8],
-                             source['checked'], row[7], row[9], row[10]])
-    if set(index) != {row[4] for row in web_rows[1:]}:
-        raise ValueError('Math section no longer linked to a review pair')
-    table('review/math-web-sections.csv', web_rows)
-    sources = json.loads((root / 'practice/web-sections.json').read_bytes())
-    sections_by_url = {item['url']: item for item in sources}
-    if len(sources) != len(sections_by_url):
-        raise ValueError('Duplicate web review URL')
-    records = [['学科', '知识点编号', '知识点', '来源', '册次', '原节', '优先阅读入口',
-                '原始网址', '访问情况', '核查日期', '练习范围', '基础题号', '迁移题号']]
-    for row in pairs[1:]:
-        item = sections_by_url.get(row[8])
-        if not item:
-            continue
-        link = row[8]
-        if item['status'].startswith('存档'):
-            readers = {e.get('reader', '') for e in t[row[1]]['editions']
-                       if e.get('reference') == link and e.get('diagnostic_questions')
-                       and e.get('chapter') == row[6]}
-            if len(readers) != 1 or not next(iter(readers)).startswith('https://web.archive.org/web/'):
-                raise ValueError(f'Missing archived section for {row[1]}')
-            link = readers.pop()
-        records.append([*row[:5], item['section'], link, row[8], item['status'],
-                        item['checked'], row[7], row[9], row[10]])
-    if set(sections_by_url) != {row[7] for row in records[1:]}:
-        raise ValueError('Web section no longer linked to a practice pair')
-    table('review/web-sections.csv', records)
+    web_section_tables(table, pairs)
     textbook_pages(table)
     chinese_lessons(table)
     selected = relation_practice(table)
@@ -1379,7 +1407,8 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     observations = preparatory_pack(z, table, selected)
     table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
-    table('outcomes.csv', records)
+    table('outcomes.csv', outcome_rows)
+    table('outcome-coverage.csv', outcome_coverage())
     table('outcome-questions.csv', details)
     table('outcome-pages.csv', page_rows)
     table('grade-coverage.csv', grade_rows)
@@ -1403,6 +1432,11 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     z.writestr('README.txt', '九科知识图谱。review/ 按待核资料类型分表，网页按地址初筛，尚未证明原节有效。备用题组与图谱一致，不能据此认定待核版本已经配题。routes/longkou-2026/ 是龙口崇实中学2026-2027学年三册人教版物理选书情境。physics.csv 保留原选练年级、选书年级和出处。仅用选书年级重算这三册的练习门槛，知识点年级和其余教材不变。目录不能证明实际授课顺序或全国进度。routes/by-grade.csv 按沿途知识点和选练年级上限找最早可用的跨科路径，再取该年级内最短路线。逆向仅供回顾，不表示教学顺序。年级不保证学期或单元已学。registered-page-notes.csv 按题号列出直接登记且有原页复核说明的题目，哈希对应图片或整份 PDF。说明针对原页材料，题目为配套练习。support-index.csv 汇总未直接登记课标的知识点。起点题与两个终点题分开使用，终点年级见 topics.csv。英语预备活动以课堂观察为准。路径只供备课查阅。biology/reading.csv、chemistry/reading.csv、history/reading.csv 与 civics/reading.csv 提供教师追问、判断依据和同页题组。按同科与跨科查阅路径回查 relations.csv，辅助阅读不等于直接登记课标。routes/ 按目标学科分表。按起点编号查阅，先走同科关系，最后一步进入目标学科。只在这种走法中取最少步数，同步数时逐步优先顺向、年级相近、编号靠前的邻点。箭头表示查阅顺序，逆向回溯时交换两个编号查 relations.csv 的原始理由。终点题号见练习包。无单次跨科路径不排除经第三科到达。查阅路径不代表必需先修顺序。summary.csv 汇总各学科组合。question-evidence-counts.csv 按学科统计题目。无页码题优先计入直接登记课标，其余按用途分列。question-review.csv 按待核查题数降序列出知识点，用基础题号或迁移题号查 question-evidence.csv 中的题干。课标关联不能替代原页。english/vocabulary.csv 按词目查题号、词形位置和直接考查状态。末两列优先选择同知识点，否则选择主年级最接近的同词考查题组。空白表示未登记完整考查题组。仅出现不等于考查，也不替代课标或教材页码。required-practice.csv 按目标编号筛选，从第一层开始，同层可任选顺序。先做基础题，再用迁移题复核，已掌握的可跳过。仅展开项目中明确标为必需的先修关系，未列目标不代表无需基础。按直接必需先修编号和本行知识点编号查 relations.csv 对应理由。question-evidence.csv 列无页码题，课标条目来自按题号直接登记的记录，网页原节选练按题号匹配 review-pairs.csv，并核对项目说明中同一行的原链接与选练标题。仅确认用途，不代表已核网页正文或页码。史料核答见 history/archives.csv，核对答案依据，原始编题出处仍待查。空白不代表没有教学依据。practice-source-counts.csv 各科按题号去重，按列从左到右取首个满足的定位状态。practice-sources.csv 按题号列出各版题组位置，同题多行。未登记题组位置时不借用同一知识点的其他题目。已登记页码仅说明链接可定位，不代表逐字核过原文。chinese/specials.csv 按册次列出小学语文专项。oral-student.csv 为原创朗读单，oral-teacher.csv 标注语境读音与写字表位置。逐项观察整句、复读、另说一句，记录独立完成、提示后完成或待练。写字表页码只定位目标字。chinese/lessons.csv 按册次、栏目列出语文课内题组与逐页活动。课堂观察与练习类型属于所在栏目，准备练习不能代替课堂表现。civics/five-four/practice.csv 收录五四学制道德与法治13册已有连续区间，部分仅覆盖节选。physics/practice.csv 和 chemistry/practice.csv 分册列出题号及电子页。卷末独立图版没有印刷页码。化学必修第一册及选择性必修2的连续检查从第2页起。same-practice.csv 和 cross-practice.csv 分别列出同科和跨科关联，每行保留一条关联的方向和理由，两端各选同页基础与迁移题各一道。按学科和题号查练习包，选练年级优先采用来源记录，缺省用知识点年级。两端是独立练习，不要求低年级提前掌握后续内容。geography/practice.csv 按人教地理九册的册内序号列出题组，章首页序和无页码附图另标。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
+    with z.open('outcomes.csv') as stream:
+        exported = csv.reader(io.TextIOWrapper(stream, encoding='utf-8-sig', newline=''))
+        expected = ([str(cell) for cell in row] for row in outcome_rows)
+        if any(a != b for a, b in itertools.zip_longest(exported, expected)):
+            raise ValueError('Learning outcomes changed during CSV export')
     with z.open('outcome-questions.csv') as stream:
         rows = csv.reader(io.TextIOWrapper(stream, encoding='utf-8-sig', newline=''))
         if any(a != b for a, b in itertools.zip_longest(rows, details)):

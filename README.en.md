@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R581 · Restored standards mappings
+
+Replace the R577–R580 graph archives with R581. A web index overwrote `outcomes.csv` in those exports. The R572 practice archive remains usable. The exporter now writes the tables separately and checks every standards row after packaging.
+
+Checks against nine subject sources matched 4,362 outcomes, 38,655 topic mappings and 125,741 question references. Use `outcome-coverage.csv` to filter by question mode. In English, 25 outcomes lack basic questions and nine lack transfer questions. Across subjects, 1,563 outcome–topic pairs have only one mode. Counts cover registered outcomes only.
+
 ## R580 · Same-subject practice within grade
 
 Pair R580 graphs with R572 practice. Look up a starting ID in `routes/same-by-grade.csv`. The direction column distinguishes reviewing a prerequisite from exploring a successor. Both exercises belong to the neighboring topic. For example, recall inverse-square distance scaling in gravitation before discussing how charge signs affect attraction and repulsion.
