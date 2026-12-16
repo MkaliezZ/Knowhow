@@ -575105,6 +575105,32 @@
       "hint": "比较各场的要求，再查主持人最后有无答复。",
       "feedback": "从一张小桌到两张桌再到整间房，要求逐步扩大。最后的沉默不等于同意或拒绝。",
       "transfer": true
+    },
+    {
+      "id": "english.infer-unfamiliar-word-from-contrast-or-explanation.r467-jewelry",
+      "topic": "english.infer-unfamiliar-word-from-contrast-or-explanation",
+      "type": "text",
+      "prompt": "读句子 “The case holds jewelry, such as rings and necklaces.” 找出表示首饰的词。按原文写一个英语单词。",
+      "transfer": false,
+      "accepted": [
+        "jewelry"
+      ],
+      "case_sensitive": true,
+      "hint": "找出例子共同指向的类别。",
+      "feedback": "从 rings and necklaces 可以判断，原文中符合要求的词为 jewelry。"
+    },
+    {
+      "id": "english.infer-unfamiliar-word-from-contrast-or-explanation.r467-toward",
+      "topic": "english.infer-unfamiliar-word-from-contrast-or-explanation",
+      "type": "text",
+      "prompt": "读句子 “Mia walked toward the gate. Each step took her closer to it.” 找出表示朝着某方向的词。按原文写一个英语单词。",
+      "transfer": false,
+      "accepted": [
+        "toward"
+      ],
+      "case_sensitive": true,
+      "hint": "后一句说明人与门之间距离越来越小。",
+      "feedback": "从 closer to it 可以判断，原文中符合要求的词为 toward。"
     }
   ]
 }

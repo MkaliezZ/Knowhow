@@ -408833,6 +408833,695 @@
       "hint": "核对 after 的先后关系和借车、到达两个事实。",
       "feedback": "After missing the bus 把错过车放在前面，随后借车并及时到场，没有增加买车或取消演出的情节。",
       "transfer": true
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-afghanistan",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "展品借自阿富汗的一家博物馆，制作者身份未知。按课标参考表将地点写入英文档案 “Country of lending museum: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Afghanistan"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Country of lending museum 对应 Afghanistan。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-algeria",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "观察记录来自阿尔及利亚的一个站点，研究团队成员来自多地。按课标参考表将地点写入英文档案 “Observation site: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Algeria"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Observation site 对应 Algeria。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-austria",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "来信从奥地利寄出，写信人未注明国籍。按课标参考表将地点写入英文档案 “Place of posting: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Austria"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Place of posting 对应 Austria。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-belgium",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在比利时拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Belgium"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Photo location 对应 Belgium。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-briton",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "受访者自称“英国人”，并要求用一个名词保留这一自称。按国家名称参考表补全 “I am a ___.”，只写一个单词，首字母大写。",
+      "transfer": true,
+      "accepted": [
+        "Briton"
+      ],
+      "case_sensitive": true,
+      "hint": "查居民称谓栏，不填国名。",
+      "feedback": "a Briton 是与自述对应的称谓。没有本人提供的信息时，不能仅凭居住地推断身份。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-colombia",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "观察记录来自哥伦比亚的一个站点，研究团队成员来自多地。按课标参考表将地点写入英文档案 “Observation site: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Colombia"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Observation site 对应 Colombia。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-cuba",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "来信从古巴寄出，写信人未注明国籍。按课标参考表将地点写入英文档案 “Place of posting: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Cuba"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Place of posting 对应 Cuba。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-dane",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "受访者自称“丹麦人”，并要求用一个名词保留这一自称。按国家名称参考表补全 “I am a ___.”，只写一个单词，首字母大写。",
+      "transfer": true,
+      "accepted": [
+        "Dane"
+      ],
+      "case_sensitive": true,
+      "hint": "查居民称谓栏，不填国名。",
+      "feedback": "a Dane 是与自述对应的称谓。没有本人提供的信息时，不能仅凭居住地推断身份。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-danish",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "给“丹麦的”选来源形容词。把 Danish 和 Dane 中合适的一项填入 “a ___ school”。只写空缺词，保留大写。",
+      "transfer": false,
+      "accepted": [
+        "Danish"
+      ],
+      "case_sensitive": true,
+      "hint": "空格后已有中心名词，注意区分形容词与人物称谓。",
+      "feedback": "Danish 修饰 school，Dane 在参考表中用来称呼人。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-denmark",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "观察记录来自丹麦的一个站点，研究团队成员来自多地。按课标参考表将地点写入英文档案 “Observation site: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Denmark"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Observation site 对应 Denmark。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-egypt",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "来信从埃及寄出，写信人未注明国籍。按课标参考表将地点写入英文档案 “Place of posting: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Egypt"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Place of posting 对应 Egypt。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-finland",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在芬兰拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Finland"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Photo location 对应 Finland。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-finn",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "受访者自称“芬兰人”，并要求用一个名词保留这一自称。按国家名称参考表补全 “I am a ___.”，只写一个单词，首字母大写。",
+      "transfer": true,
+      "accepted": [
+        "Finn"
+      ],
+      "case_sensitive": true,
+      "hint": "查居民称谓栏，不填国名。",
+      "feedback": "a Finn 是与自述对应的称谓。没有本人提供的信息时，不能仅凭居住地推断身份。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-finnish",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "给“芬兰的”选来源形容词。把 Finnish 和 Finn 中合适的一项填入 “a ___ map”。只写空缺词，保留大写。",
+      "transfer": false,
+      "accepted": [
+        "Finnish"
+      ],
+      "case_sensitive": true,
+      "hint": "空格后已有中心名词，注意区分形容词与人物称谓。",
+      "feedback": "Finnish 修饰 map，Finn 在参考表中用来称呼人。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-france",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "来信从法国寄出，写信人未注明国籍。按课标参考表将地点写入英文档案 “Place of posting: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "France"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Place of posting 对应 France。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-french",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "给“法国的”选来源形容词。把 French 和 Frenchman 中合适的一项填入 “a ___ researcher”。只写空缺词，保留大写。",
+      "transfer": false,
+      "accepted": [
+        "French"
+      ],
+      "case_sensitive": true,
+      "hint": "空格后已有中心名词，注意区分形容词与人物称谓。",
+      "feedback": "French 修饰 researcher，Frenchman 在参考表中用来称呼人。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-frenchman",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "受访者自称“法国男子”，并要求用一个名词保留这一自称。按国家名称参考表补全 “I am a ___.”，只写一个单词，首字母大写。",
+      "transfer": true,
+      "accepted": [
+        "Frenchman"
+      ],
+      "case_sensitive": true,
+      "hint": "查居民称谓栏，不填国名。",
+      "feedback": "a Frenchman 是与自述对应的称谓。没有本人提供的信息时，不能仅凭居住地推断身份。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-frenchwoman",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "受访者自称“法国女子”，并要求用一个名词保留这一自称。按国家名称参考表补全 “I am a ___.”，只写一个单词，首字母大写。",
+      "transfer": true,
+      "accepted": [
+        "Frenchwoman"
+      ],
+      "case_sensitive": true,
+      "hint": "查居民称谓栏，不填国名。",
+      "feedback": "a Frenchwoman 是与自述对应的称谓。没有本人提供的信息时，不能仅凭居住地推断身份。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-germany",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "来信从德国寄出，写信人未注明国籍。按课标参考表将地点写入英文档案 “Place of posting: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Germany"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Place of posting 对应 Germany。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-greece",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在希腊拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Greece"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Photo location 对应 Greece。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-hungary",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "展品借自匈牙利的一家博物馆，制作者身份未知。按课标参考表将地点写入英文档案 “Country of lending museum: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Hungary"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Country of lending museum 对应 Hungary。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-india",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "观察记录来自印度的一个站点，研究团队成员来自多地。按课标参考表将地点写入英文档案 “Observation site: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "India"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Observation site 对应 India。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-indonesia",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "来信从印度尼西亚寄出，写信人未注明国籍。按课标参考表将地点写入英文档案 “Place of posting: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Indonesia"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Place of posting 对应 Indonesia。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-iran",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在伊朗拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Iran"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Photo location 对应 Iran。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-iraq",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "展品借自伊拉克的一家博物馆，制作者身份未知。按课标参考表将地点写入英文档案 “Country of lending museum: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Iraq"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Country of lending museum 对应 Iraq。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-ireland",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "观察记录来自爱尔兰的一个站点，研究团队成员来自多地。按课标参考表将地点写入英文档案 “Observation site: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Ireland"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Observation site 对应 Ireland。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-israel",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "来信从以色列寄出，写信人未注明国籍。按课标参考表将地点写入英文档案 “Place of posting: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Israel"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Place of posting 对应 Israel。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-italy",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在意大利拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Italy"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Photo location 对应 Italy。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-japan",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "展品借自日本的一家博物馆，制作者身份未知。按课标参考表将地点写入英文档案 “Country of lending museum: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Japan"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Country of lending museum 对应 Japan。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-jordan",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "观察记录来自约旦的一个站点，研究团队成员来自多地。按课标参考表将地点写入英文档案 “Observation site: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Jordan"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Observation site 对应 Jordan。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-kenya",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "来信从肯尼亚寄出，写信人未注明国籍。按课标参考表将地点写入英文档案 “Place of posting: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Kenya"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Place of posting 对应 Kenya。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-kuwait",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在科威特拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Kuwait"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Photo location 对应 Kuwait。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-lebanon",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "展品借自黎巴嫩的一家博物馆，制作者身份未知。按课标参考表将地点写入英文档案 “Country of lending museum: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Lebanon"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Country of lending museum 对应 Lebanon。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-malaysia",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "观察记录来自马来西亚的一个站点，研究团队成员来自多地。按课标参考表将地点写入英文档案 “Observation site: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Malaysia"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Observation site 对应 Malaysia。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-mexico",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "来信从墨西哥寄出，写信人未注明国籍。按课标参考表将地点写入英文档案 “Place of posting: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Mexico"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Place of posting 对应 Mexico。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-netherlands",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在荷兰拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: the ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Netherlands"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。定冠词已给出。",
+      "feedback": "Photo location 对应 the Netherlands。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-norway",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "展品借自挪威的一家博物馆，制作者身份未知。按课标参考表将地点写入英文档案 “Country of lending museum: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Norway"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Country of lending museum 对应 Norway。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-panama",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "观察记录来自巴拿马的一个站点，研究团队成员来自多地。按课标参考表将地点写入英文档案 “Observation site: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Panama"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Observation site 对应 Panama。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-philippine",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "补全地名“菲律宾海”。把 Philippine 和 Filipino 中合适的一项填入 “the ___ Sea”。只写空缺词，保留大写。",
+      "transfer": false,
+      "accepted": [
+        "Philippine"
+      ],
+      "case_sensitive": true,
+      "hint": "空格后已有中心名词，注意区分形容词与人物称谓。",
+      "feedback": "Philippine 修饰 Sea，Filipino 在参考表中用来称呼人。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-philippines",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在菲律宾拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: the ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Philippines"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。定冠词已给出。",
+      "feedback": "Photo location 对应 the Philippines。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-portugal",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "展品借自葡萄牙的一家博物馆，制作者身份未知。按课标参考表将地点写入英文档案 “Country of lending museum: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Portugal"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Country of lending museum 对应 Portugal。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-russia",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "观察记录来自俄罗斯的一个站点，研究团队成员来自多地。按课标参考表将地点写入英文档案 “Observation site: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Russia"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Observation site 对应 Russia。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-saudi-arabia",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "来信从沙特阿拉伯寄出，写信人未注明国籍。按课标参考表将地点写入英文档案 “Place of posting: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Saudi Arabia"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Place of posting 对应 Saudi Arabia。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-south-africa",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在南非拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "South Africa"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Photo location 对应 South Africa。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-spain",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "展品借自西班牙的一家博物馆，制作者身份未知。按课标参考表将地点写入英文档案 “Country of lending museum: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Spain"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Country of lending museum 对应 Spain。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-spaniard",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "受访者自称“西班牙人”，并要求用一个名词保留这一自称。按国家名称参考表补全 “I am a ___.”，只写一个单词，首字母大写。",
+      "transfer": true,
+      "accepted": [
+        "Spaniard"
+      ],
+      "case_sensitive": true,
+      "hint": "查居民称谓栏，不填国名。",
+      "feedback": "a Spaniard 是与自述对应的称谓。没有本人提供的信息时，不能仅凭居住地推断身份。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-spanish",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "给“西班牙的”选来源形容词。把 Spanish 和 Spaniard 中合适的一项填入 “a ___ custom”。只写空缺词，保留大写。",
+      "transfer": false,
+      "accepted": [
+        "Spanish"
+      ],
+      "case_sensitive": true,
+      "hint": "空格后已有中心名词，注意区分形容词与人物称谓。",
+      "feedback": "Spanish 修饰 custom，Spaniard 在参考表中用来称呼人。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-switzerland",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在瑞士拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Switzerland"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Photo location 对应 Switzerland。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-thailand",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "展品借自泰国的一家博物馆，制作者身份未知。按课标参考表将地点写入英文档案 “Country of lending museum: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Thailand"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Country of lending museum 对应 Thailand。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-turk",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "受访者自称“土耳其人”，并要求用一个名词保留这一自称。按国家名称参考表补全 “I am a ___.”，只写一个单词，首字母大写。",
+      "transfer": true,
+      "accepted": [
+        "Turk"
+      ],
+      "case_sensitive": true,
+      "hint": "查居民称谓栏，不填国名。",
+      "feedback": "a Turk 是与自述对应的称谓。没有本人提供的信息时，不能仅凭居住地推断身份。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-turkish",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "给“土耳其的”选来源形容词。把 Turkish 和 Turk 中合适的一项填入 “a ___ museum”。只写空缺词，保留大写。",
+      "transfer": false,
+      "accepted": [
+        "Turkish"
+      ],
+      "case_sensitive": true,
+      "hint": "空格后已有中心名词，注意区分形容词与人物称谓。",
+      "feedback": "Turkish 修饰 museum，Turk 在参考表中用来称呼人。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-turkiye",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "照片在土耳其拍摄，摄影者来自另一国家。按课标参考表将地点写入英文档案 “Photo location: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Türkiye"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Photo location 对应 Türkiye。记录限定了地点，不能据此填写人物国籍。"
+    },
+    {
+      "id": "english.edit-country-labels-and-person-descriptions-with-evidence.r467-vietnam",
+      "topic": "english.edit-country-labels-and-person-descriptions-with-evidence",
+      "type": "text",
+      "prompt": "展品借自越南的一家博物馆，制作者身份未知。按课标参考表将地点写入英文档案 “Country of lending museum: ___”。只填完整英文国名，注意大小写。",
+      "transfer": true,
+      "accepted": [
+        "Vietnam"
+      ],
+      "case_sensitive": true,
+      "hint": "栏目记录地点，不填描述人物的词。",
+      "feedback": "Country of lending museum 对应 Vietnam。记录限定了地点，不能据此填写人物国籍。"
     }
   ]
 }
