@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R428 · Practice review and paths across nine subjects
+## R429 · Practice review and paths across nine subjects
+
+The nine-subject archive now includes optional Grade 1–2 English classroom activities in `english-prep`. Thirteen Table 21 items have paired tasks. A separate weekly viewing log covers the final item. Six recordings, story cards and two narrated clips are included. Classroom observations are tracked separately from online questions.
 
 Updated [page references](content/standards/math.md) for 33 primary math questions across 17 topics. In grade-coverage.csv, each outcome question counts once under the primary grade of its topic. The textbook grade may differ. See outcome-pages.csv for specific editions.
 

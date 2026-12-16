@@ -2,7 +2,9 @@
 
 简体中文 · [English](README.en.md)
 
-## R428 · 九科练习核对与关联路径
+## R429 · 九科练习核对与关联路径
+
+九科包的 `english-prep` 文件夹新增一、二年级可选课堂材料。表 21 的 13 项各有基础和迁移任务，第 14 项单独记录每周视听时长。含 6 段录音、图卡和两段有声短片（[小猫找球](content/practice/english-prep-cat-ball.mp4) · [小熊送围巾](content/practice/english-prep-duck-scarf.mp4)）。课堂表现不计入在线诊断题数。
 
 小学数学新增 33 道题的[原页依据](content/standards/math.md)，涉及 17 个知识点。九科包中的 grade-coverage.csv 按知识点的主年级统计课标关联题，每道题只计一次。题目所用教材可跨年级，具体册次见 outcome-pages.csv。
 

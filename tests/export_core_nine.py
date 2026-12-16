@@ -246,6 +246,51 @@ def grade_coverage():
 
 
 grade_rows = grade_coverage()
+
+
+def preparatory_pack(archive, table):
+    """Optional classroom observations are separate from scored diagnostic questions."""
+    practice = root / 'practice'
+    book = json.loads((practice / 'english-preparatory.json').read_bytes())
+    extra = json.loads((practice / 'english-preparatory-classroom.json').read_bytes())
+    inventory = json.loads((root / 'standards/english-inventory.json').read_bytes())
+    items = {r['section']: r for r in inventory[book['source']]['items']
+             if r['section'].startswith('预备级 表21 ')}
+    weekly = '预备级 表21 视听 2'
+    if len(items) != 14 or weekly not in items or not book['optional']:
+        raise ValueError('Review the optional English activity inventory')
+    rows = [['表21参考活动', '类型', '名称', '关联练习知识点编号', '关联练习知识点',
+             '课前准备', '活动步骤', '录音文字', '预期表现', '观察依据', '媒体文件',
+             '日期', '学生代号', '实际表现', '所需提示']]
+    tasks = [dict(r, topic=k) for r, k in zip(book['activities'], extra['listening_topics'], strict=True)]
+    tasks.extend(extra['tasks'])
+    expected = {(s, kind) for s in items if s != weekly for kind in ('基础', '迁移')}
+    if len(tasks) != len(expected) or {(r['section'], r['kind']) for r in tasks} != expected:
+        raise ValueError('Incomplete English classroom pairs')
+    archive.write(root / book['cards'].lstrip('/'), 'english-prep/story-cards.svg')
+    for task in tasks:
+        topic = t[task['topic']]
+        if topic['subject'] != '英语' or topic['grade'] not in (1, 2):
+            raise ValueError(task['topic'])
+        media = ''
+        if 'audio' in task or 'video' in task:
+            path = root / task['audio'].lstrip('/') if 'audio' in task else practice / task['video']
+            media = path.name
+            archive.write(path, 'english-prep/' + media)
+        rows.append([task['section'], task['kind'], task['title'], task['topic'], topic['title'],
+                     task.get('materials', ''), task['instruction'], task.get('transcript', ''),
+                     task.get('expected', ''), task['criterion'], media, '', '', '', ''])
+    table('english-prep/activities.csv', rows)
+    table('english-prep/weekly.csv', [['班级', '周起始日', '日期', '材料名称', '实际视听秒数', '备注']]
+          + [[''] * 6 for _ in range(12)])
+    archive.writestr('english-prep/README.txt', (
+        '表21供开设预备级的一、二年级班级选用。activities.csv 每行是一项任务，按媒体文件名播放，'
+        '听做故事可打印 story-cards.svg。关联知识点供课前练习，不代替课堂观察。\n'
+        '视听第2项使用 weekly.csv，按班级和周汇总实际视听秒数，达到1200秒即20分钟。'
+        '只记实际播放时间，排除暂停与讨论。两段短片是活动样例，不足一周时长。此项不给学生打分。'
+    ).encode('utf-8-sig'))
+
+
 out = P(sys.argv[2])
 edges = {}
 for e in links:
@@ -261,6 +306,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             raise ValueError(f'Cell exceeds spreadsheet limit in {name}')
         csv.writer(buf).writerows(rows)
         z.writestr(name, buf.getvalue().encode('utf-8-sig'))
+    preparatory_pack(z, table)
     table('practice-review.csv', gaps)
     table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
@@ -281,7 +327,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:
