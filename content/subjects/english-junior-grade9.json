@@ -154419,6 +154419,162 @@
       "hint": "要回应不能说话，也要用上能写字的条件。",
       "feedback": "exchange notes 改成书面交流，符合当下限制。",
       "correct": 2
+    },
+    {
+      "id": "english.study-strategy-match-error-type-and-check-with-new-example.r485-3-basic",
+      "topic": "english.study-strategy-match-error-type-and-check-with-new-example",
+      "type": "text",
+      "prompt": "读 “Do not confuse the date with the deadline.” 找出表示“混淆”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "confuse"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "两个日期容易弄混。答案为 confuse。"
+    },
+    {
+      "id": "english.study-strategy-match-error-type-and-check-with-new-example.r485-3-transfer",
+      "topic": "english.study-strategy-match-error-type-and-check-with-new-example",
+      "type": "text",
+      "prompt": "用一个以 con 开头、以 fuse 结尾的动词填空 Similar signs can ___ visitors. 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "confuse"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 confuse。"
+    },
+    {
+      "id": "english.art-description-separate-visual-feature-interpretation-and-attribution.r485-4-basic",
+      "topic": "english.art-description-separate-visual-feature-interpretation-and-attribution",
+      "type": "text",
+      "prompt": "读 “The curator selected the paintings and the guide led the tour.” 找出表示“策展人”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "curator"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "选画和带队由不同的人负责。答案为 curator。"
+    },
+    {
+      "id": "english.art-description-separate-visual-feature-interpretation-and-attribution.r485-4-transfer",
+      "topic": "english.art-description-separate-visual-feature-interpretation-and-attribution",
+      "type": "text",
+      "prompt": "展览分工表中负责策划展览的人为展览选画，填 The c______ chose the works. 用以 ator 结尾的职业名 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "curator"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 curator。"
+    },
+    {
+      "id": "english.art-description-separate-visual-feature-interpretation-and-attribution.r485-10-basic",
+      "topic": "english.art-description-separate-visual-feature-interpretation-and-attribution",
+      "type": "text",
+      "prompt": "读 “That is one interpretation of the poem, not a fact about the poet.” 找出表示“解读”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "interpretation"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "诗的读法和作者的事实有区别。答案为 interpretation。"
+    },
+    {
+      "id": "english.art-description-separate-visual-feature-interpretation-and-attribution.r485-10-transfer",
+      "topic": "english.art-description-separate-visual-feature-interpretation-and-attribution",
+      "type": "text",
+      "prompt": "评论栏需要 interpret 的名词形式，填 Her ___ of the ending is different. 用以 ation 结尾的词 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "interpretation"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 interpretation。"
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.r485-14-basic",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "type": "text",
+      "prompt": "读 “Our club studies Peking opera and modern dance.” 找出表示“京剧”的2个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "Peking opera"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "and 连接两个表演门类。答案为 Peking opera。"
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.r485-14-transfer",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "type": "text",
+      "prompt": "节目单要用 opera 和 Peking 写出京剧，保留给定大小写 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Peking opera"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 Peking opera。"
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.r485-16-basic",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "type": "text",
+      "prompt": "读 “The display includes a silk qipao and a wool coat.” 找出表示“旗袍”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "qipao"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "silk 修饰前一件服装。答案为 qipao。"
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.r485-16-transfer",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "type": "text",
+      "prompt": "展品名称用拼音，按旗、袍的顺序把 pao 和 qi 连写成小写词 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "qipao"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 qipao。"
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.r485-19-basic",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "type": "text",
+      "prompt": "读 “Traditional Chinese Medicine appears as TCM on the label.” 找出表示“中医的英文缩写”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "TCM"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "as 引出标签上的短写。答案为 TCM。"
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.r485-19-transfer",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "type": "text",
+      "prompt": "为历史资料的 Traditional Chinese Medicine 栏写三个大写首字母，不加点 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "TCM"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 TCM。"
     }
   ]
 }

@@ -575859,6 +575859,422 @@
       "case_sensitive": true,
       "hint": "拿笔以后做什么？",
       "feedback": "write down 后面是要记录的地址。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-1-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “Actor: Bruce Lee. Location: Hong Kong.” 找出表示“李小龙”的2个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "Bruce Lee"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "Actor 后是人名。答案为 Bruce Lee。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-1-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "演员栏要按名在前、姓在后的顺序填写李小龙，给定 Lee 和 Bruce 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Bruce Lee"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 Bruce Lee。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-2-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “We read poetry on Burns Night and sing at New Year.” 找出表示“彭斯之夜”的2个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "Burns Night"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "读诗活动对应前一个节日。答案为 Burns Night。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-2-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "苏格兰诗歌晚会的标题要用 Night 和 Burns 组成，纪念的诗人姓氏在前 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Burns Night"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 Burns Night。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-5-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “Explore the caves online with Digital Dunhuang.” 找出表示“数字敦煌”的2个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "Digital Dunhuang"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "online 提示数字项目。答案为 Digital Dunhuang。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-5-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "把 Dunhuang 和 Digital 排成线上项目“数字敦煌”的名称，修饰词在前 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Digital Dunhuang"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 Digital Dunhuang。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-6-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “Our train goes from Lanzhou to Dunhuang.” 找出表示“敦煌”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "Dunhuang"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "to 引出目的地。答案为 Dunhuang。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-6-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "把 huang 和 Dun 连写为列车终点站敦煌的英文名 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Dunhuang"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 Dunhuang。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-9-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “The film tour starts in Hollywood and ends in Venice.” 找出表示“好莱坞”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "Hollywood"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "starts in 标记起点。答案为 Hollywood。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-9-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "把 wood 和 Holly 合写成影视导览中的好莱坞地名 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Hollywood"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 Hollywood。"
+    },
+    {
+      "id": "english.choose-current-rule-by-source-and-notice-scope.r485-11-basic",
+      "topic": "english.choose-current-rule-by-source-and-notice-scope",
+      "type": "text",
+      "prompt": "读 “Threats are a form of intimidation, not friendly advice.” 找出表示“恐吓”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "intimidation"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "威胁与友好建议含义不同。答案为 intimidation。"
+    },
+    {
+      "id": "english.choose-current-rule-by-source-and-notice-scope.r485-11-transfer",
+      "topic": "english.choose-current-rule-by-source-and-notice-scope",
+      "type": "text",
+      "prompt": "将 intimidate 变为以 tion 结尾的名词填入 The school bans ___. 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "intimidation"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 intimidation。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-13-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “We watched birds at Lugu Lake and climbed a hill later.” 找出表示“泸沽湖”的2个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "Lugu Lake"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "at 引出观察地点。答案为 Lugu Lake。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-13-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "用 Lake 和 Lugu 组成泸沽湖的地图标签，水体类别放在最后 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Lugu Lake"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 Lugu Lake。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-18-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “Our guide showed us the Stone Forest before lunch.” 找出表示“石林”的2个连续英文词或缩写，照原文抄写，不带句末标点。 不写冠词。",
+      "transfer": false,
+      "accepted": [
+        "Stone Forest"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "专名包含石头和森林两个词。答案为 Stone Forest。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-18-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "游览卡用 Forest 和 Stone 写出石林的两词专名，不加冠词 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Stone Forest"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 Stone Forest。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-20-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “In Toronto we photographed the CN Tower from a park.” 找出表示“加拿大国家电视塔（含冠词）”的3个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "the CN Tower"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "park 是拍照位置。答案为 the CN Tower。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-20-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "把 Tower、the、CN 组成多伦多塔名，保留小写冠词和大写缩写 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "the CN Tower"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 the CN Tower。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-21-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “In Paris we visited the Louvre Museum after lunch.” 找出表示“卢浮宫博物馆（含冠词）”的3个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "the Louvre Museum"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "Paris 是城市。答案为 the Louvre Museum。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-21-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "用 Museum、the、Louvre 写出游览对象卢浮宫博物馆，带小写冠词 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "the Louvre Museum"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 the Louvre Museum。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-22-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “In Nanjing we crossed the Qinhuai River twice.” 找出表示“秦淮河（含冠词）”的3个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "the Qinhuai River"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "crossed 后是被跨越的河流。答案为 the Qinhuai River。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-22-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "将 River、Qinhuai、the 排成南京秦淮河的名称，冠词小写 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "the Qinhuai River"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 the Qinhuai River。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-23-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “We toured the Shenyang Palace Museum on Monday.” 找出表示“沈阳故宫博物院（含冠词）”的4个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "the Shenyang Palace Museum"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "Monday 是参观时间。答案为 the Shenyang Palace Museum。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-23-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "用 Museum、Shenyang、the、Palace 拼出沈阳故宫博物院，城市名紧跟小写冠词 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "the Shenyang Palace Museum"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 the Shenyang Palace Museum。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-24-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “Map labels: the Taihu Lake / the Yellow River.” 找出表示“太湖（按图例带冠词）”的3个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "the Taihu Lake"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "Lake 表示湖泊。答案为 the Taihu Lake。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-24-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "照本题旧图例恢复太湖标签，用 Lake、the、Taihu，特意保留小写冠词 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "the Taihu Lake"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 the Taihu Lake。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-25-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “Country: The United Kingdom. City: York.” 找出表示“英国（含冠词）”的3个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "The United Kingdom"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "Country 字段对应国家。答案为 The United Kingdom。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-25-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "按名录格式用 Kingdom、The、United 拼出英国的三词名称，冠词首字母大写 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "The United Kingdom"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 The United Kingdom。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-27-basic",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "读 “The United States of America is listed under U.” 找出表示“美利坚合众国（含冠词）”的5个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "The United States of America"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "索引忽略了开头的冠词。答案为 The United States of America。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r485-27-transfer",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "用 of、States、The、America、United 排出美国全称，按题给大小写 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "The United States of America"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 The United States of America。"
+    },
+    {
+      "id": "english.weather-series-describe-change-over-given-interval.r485-29-basic",
+      "topic": "english.weather-series-describe-change-over-given-interval",
+      "type": "text",
+      "prompt": "读 “Fog reduced visibility but the temperature stayed steady.” 找出表示“能见度”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "visibility"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "雾影响视野。答案为 visibility。"
+    },
+    {
+      "id": "english.weather-series-describe-change-over-given-interval.r485-29-transfer",
+      "topic": "english.weather-series-describe-change-over-given-interval",
+      "type": "text",
+      "prompt": "将 visible 改为以 ity 结尾的名词填入 Thick mist means poor ___. 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "visibility"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 visibility。"
     }
   ]
 }

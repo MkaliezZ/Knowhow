@@ -293890,6 +293890,214 @@
       "case_sensitive": true,
       "hint": "先找表示容器的名词，再看装什么。",
       "feedback": "water 说明用途，bottle 表示瓶子，两词合起来指水瓶。"
+    },
+    {
+      "id": "english.personal-plan-trace-needed-precondition-and-contingency.r485-0-basic",
+      "topic": "english.personal-plan-trace-needed-precondition-and-contingency",
+      "type": "text",
+      "prompt": "读 “Keep a backup in case the original is lost.” 找出表示“备份”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "backup"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "original 指原件。答案为 backup。"
+    },
+    {
+      "id": "english.personal-plan-trace-needed-precondition-and-contingency.r485-0-transfer",
+      "topic": "english.personal-plan-trace-needed-precondition-and-contingency",
+      "type": "text",
+      "prompt": "补全文件提示 Keep a b_____ copy. 写出以 up 结尾、表示备用的六字母词 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "backup"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 backup。"
+    },
+    {
+      "id": "english.culture-comparison-scope-and-respectful-clarification.r485-7-basic",
+      "topic": "english.culture-comparison-scope-and-respectful-clarification",
+      "type": "text",
+      "prompt": "读 “The diagram shows the result but gives no explanation.” 找出表示“解释”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "explanation"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "图示有结果却没有说明原因。答案为 explanation。"
+    },
+    {
+      "id": "english.culture-comparison-scope-and-respectful-clarification.r485-7-transfer",
+      "topic": "english.culture-comparison-scope-and-respectful-clarification",
+      "type": "text",
+      "prompt": "把 explain 变成以 tion 结尾的名词填入 We need an ___ for the delay. 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "explanation"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 explanation。"
+    },
+    {
+      "id": "english.book-report-separate-premise-evidence-and-reader-recommendation.r485-8-basic",
+      "topic": "english.book-report-separate-premise-evidence-and-reader-recommendation",
+      "type": "text",
+      "prompt": "读 “I borrowed Gulliver's Travels and returned Treasure Island.” 找出表示“格列佛游记”的2个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "Gulliver's Travels"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "borrowed 后接借来的书。答案为 Gulliver's Travels。"
+    },
+    {
+      "id": "english.book-report-separate-premise-evidence-and-reader-recommendation.r485-8-transfer",
+      "topic": "english.book-report-separate-premise-evidence-and-reader-recommendation",
+      "type": "text",
+      "prompt": "用 Travels 和 Gulliver 写出《格列佛游记》英文书名，人名要改为所有格 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Gulliver's Travels"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 Gulliver's Travels。"
+    },
+    {
+      "id": "english.book-report-separate-premise-evidence-and-reader-recommendation.r485-12-basic",
+      "topic": "english.book-report-separate-premise-evidence-and-reader-recommendation",
+      "type": "text",
+      "prompt": "读 “Author: Jonathan Swift. Character: Gulliver.” 找出表示“乔纳森·斯威夫特”的2个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "Jonathan Swift"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "Author 后接作者姓名。答案为 Jonathan Swift。"
+    },
+    {
+      "id": "english.book-report-separate-premise-evidence-and-reader-recommendation.r485-12-transfer",
+      "topic": "english.book-report-separate-premise-evidence-and-reader-recommendation",
+      "type": "text",
+      "prompt": "作者索引写作 Swift, Jonathan，改写成名在前的正常署名，去掉逗号 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "Jonathan Swift"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 Jonathan Swift。"
+    },
+    {
+      "id": "english.institutional-abbreviation-first-mention-and-source.r485-15-basic",
+      "topic": "english.institutional-abbreviation-first-mention-and-source",
+      "type": "text",
+      "prompt": "读 “The glossary lists PLA for People's Liberation Army.” 找出表示“中国人民解放军的英文缩写”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "PLA"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "取三个实词的首字母。答案为 PLA。"
+    },
+    {
+      "id": "english.institutional-abbreviation-first-mention-and-source.r485-15-transfer",
+      "topic": "english.institutional-abbreviation-first-mention-and-source",
+      "type": "text",
+      "prompt": "资料索引规定把 People's Liberation Army 各词首字母大写连写，不用点号 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "PLA"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 PLA。"
+    },
+    {
+      "id": "english.indefinite-compounds-reference-and-scope.r485-17-basic",
+      "topic": "english.indefinite-compounds-reference-and-scope",
+      "type": "text",
+      "prompt": "读 “The front row is reserved for guests. Other seats are free.” 找出表示“预留的”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "reserved"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "前排留给来宾。答案为 reserved。"
+    },
+    {
+      "id": "english.indefinite-compounds-reference-and-scope.r485-17-transfer",
+      "topic": "english.indefinite-compounds-reference-and-scope",
+      "type": "text",
+      "prompt": "用 reserve 的过去分词补全 This desk is ___ for the speaker. 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "reserved"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 reserved。"
+    },
+    {
+      "id": "english.institutional-abbreviation-first-mention-and-source.r485-26-basic",
+      "topic": "english.institutional-abbreviation-first-mention-and-source",
+      "type": "text",
+      "prompt": "读 “We read a report by the United Nations Children's Fund.” 找出表示“联合国儿童基金会（含冠词）”的5个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "the United Nations Children's Fund"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "by 引出报告署名。答案为 the United Nations Children's Fund。"
+    },
+    {
+      "id": "english.institutional-abbreviation-first-mention-and-source.r485-26-transfer",
+      "topic": "english.institutional-abbreviation-first-mention-and-source",
+      "type": "text",
+      "prompt": "还原联合国儿童基金会署名，用 Fund、the、Children's、United Nations，冠词小写 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "the United Nations Children's Fund"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 the United Nations Children's Fund。"
+    },
+    {
+      "id": "english.institutional-abbreviation-first-mention-and-source.r485-28-basic",
+      "topic": "english.institutional-abbreviation-first-mention-and-source",
+      "type": "text",
+      "prompt": "读 “Source: UNESCO. Topic: education.” 找出表示“联合国教科文组织的缩写”的1个连续英文词或缩写，照原文抄写，不带句末标点。",
+      "transfer": false,
+      "accepted": [
+        "UNESCO"
+      ],
+      "case_sensitive": true,
+      "hint": "先读完整句，再核对所选词语和要求的词数。",
+      "feedback": "Source 后是来源。答案为 UNESCO。"
+    },
+    {
+      "id": "english.institutional-abbreviation-first-mention-and-source.r485-28-transfer",
+      "topic": "english.institutional-abbreviation-first-mention-and-source",
+      "type": "text",
+      "prompt": "把 United Nations Educational, Scientific and Cultural Organization 的实词首字母大写连写，略去 and 只写答案，不加句末标点。",
+      "transfer": true,
+      "accepted": [
+        "UNESCO"
+      ],
+      "case_sensitive": true,
+      "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
+      "feedback": "按提示核对词形和大小写。答案为 UNESCO。"
     }
   ]
 }
