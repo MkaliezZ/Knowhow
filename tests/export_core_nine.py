@@ -984,9 +984,30 @@ def preparatory_pack(archive, table):
                      task.get('materials', ''), task['instruction'], task.get('transcript', ''),
                      task.get('expected', ''), task['criterion'], media, '', '', '', ''])
     table('english-prep/activities.csv', rows)
+    observations = [['年级', '知识点编号', '知识点', '表21参考活动', '课标印刷页',
+                     '课前基础题', '课前迁移题', '课堂活动建议', '观察依据',
+                     '日期', '学生代号', '实际表现', '所需提示']]
+    remaining = {k for k, topic in t.items()
+                 if topic['subject'] == '英语' and topic['grade'] in (1, 2)}
+    for entry in json.loads((practice / 'english-preparatory-topics.json').read_bytes()):
+        key, section = entry['topic'], entry['section']
+        if key not in remaining or section not in items or section == weekly or not entry['action'].strip():
+            raise ValueError(f'Invalid preparatory observation: {key}, {section}')
+        remaining.remove(key)
+        for field, transfer in [('basic', False), ('transfer', True)]:
+            qid = entry[field]
+            if qt.get(qid) != key or diagnostic_modes.get(qid) != transfer:
+                raise ValueError(f'Invalid preparatory exercise: {key}, {qid}')
+        observations.append([t[key]['grade'], key, t[key]['title'], section,
+                             items[section]['printed_page'], entry['basic'], entry['transfer'],
+                             entry['action'], items[section]['observation'], '', '', '', ''])
+    if remaining:
+        raise ValueError(f'Missing preparatory observations: {sorted(remaining)}')
+    table('english-prep/topic-observations.csv', observations)
     table('english-prep/weekly.csv', [['班级', '周起始日', '日期', '材料名称', '实际视听秒数', '备注']]
           + [[''] * 6 for _ in range(12)])
     archive.writestr('english-prep/README.txt', (
+        'topic-observations.csv 按知识点列出课前题号和课堂活动建议。先按表21参考活动查 activities.csv 的示范，再换用本行材料，记录实际表现和提示。课前题不能代替课堂观察。\n'
         '表21供开设预备级的一、二年级班级选用。activities.csv 每行是一项任务，按媒体文件名播放，'
         '听做故事可打印 story-cards.svg。关联知识点供课前练习，不代替课堂观察。\n'
         '视听第2项使用 weekly.csv，按班级和周汇总实际视听秒数，达到1200秒即20分钟。'
