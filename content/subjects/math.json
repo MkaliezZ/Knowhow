@@ -332443,6 +332443,12 @@
       "unlocks": "math.attach-branch-weights-before-comparing-unequal-tree-leaves",
       "strength": "helpful",
       "reason": "先把两次独立抛币画成四个等可能的格子，再把提前结束的分支合并，检查合并后的末端各占几格。"
+    },
+    {
+      "prerequisite": "math.read-count-table-intersection",
+      "unlocks": "math.infer-a-solstice-from-comparable-noon-shadow-records",
+      "strength": "helpful",
+      "reason": "先用日期行和正午影长列找到同一地点的各次读数，再比较北半球中纬度全年最长影长所对应的日期。"
     }
   ],
   "questions": [

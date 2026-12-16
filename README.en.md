@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R580 · Same-subject practice within grade
+
+Pair R580 graphs with R572 practice. Look up a starting ID in `routes/same-by-grade.csv`. The direction column distinguishes reviewing a prerequisite from exploring a successor. Both exercises belong to the neighboring topic. For example, recall inverse-square distance scaling in gravitation before discussing how charge signs affect attraction and repulsion.
+
+The 46 new links bring the totals to 30,276 within subjects and 18,736 across subjects. All 25,822 starting topics have a same-subject neighbor and paired exercises within grade. Eight physics starting topics still use later exercises in the default cross-subject table. Neighbor practice does not assess the starting topic itself.
+
 ## R579 · Biology web references and exercise provenance
 
 Pair R579 graphs with R572 practice. Filter `review/biology-web.csv` by topic and edition. The 22 source records cover 28 URLs and 44 distinct exercises. Ten records have web-linked pairs. Twelve use standalone original pairs. Additional reading links do not count as exercises.
@@ -456,7 +462,7 @@ All 34 registered topics in the new PEP Grade 6 English second semester volume h
 
 The nine-subject archive includes `practice-review.csv` with 90 source gaps across 87 topics. Of these, 89 lack a navigable page and one has a page without a paired exercise. The sources include 21 textbook entries, no standards entries and 69 supplementary entries. Each row lists a location and question IDs for the same topic in another source. Check grade suitability before use. Additional foreign languages are deferred.
 
-The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,966 internal links, each topic reaches another subject within three steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
+The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 49,012 internal links, each topic reaches another subject within three steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
 R412 introduced outcomes.csv. As of R563 it lists 4,362 registered learning outcomes and their question counts. In standards-review.csv, 25,740 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
 
@@ -470,7 +476,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
-The nine subjects have 151,363 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,784 diagnostic questions and 73,334 links. See the [coverage tables](content/standards/STATUS.md).
+The nine subjects have 151,363 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 186,784 diagnostic questions and 73,380 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 

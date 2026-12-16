@@ -193219,6 +193219,24 @@
       "unlocks": "english.interpret-accent-and-usage-labels-in-an-english-dictionary",
       "strength": "helpful",
       "reason": "先辨认地域口语与通用说法的差别，再看英文词典中地区标签标在音标旁还是义项旁，区分读音差别和用法差别。"
+    },
+    {
+      "prerequisite": "english.dictionary-ipa-primary-stress-and-variant-check",
+      "unlocks": "english.interpret-accent-and-usage-labels-in-an-english-dictionary",
+      "strength": "helpful",
+      "reason": "先在词典中找到音标和重音，再核对地区标签贴近的是读音还是义项，避免把发音差别当成词义差别。"
+    },
+    {
+      "prerequisite": "english.obligation-prohibition-and-no-obligation-in-rules",
+      "unlocks": "english.modals-distinguish-obligation-prohibition-and-optional-action",
+      "strength": "helpful",
+      "reason": "先区分必须、禁止和没有必要，再加入 should 表达的建议，检查改写规则时有无改变约束程度。"
+    },
+    {
+      "prerequisite": "english.hear-amount-and-permission-in-a-plant-task",
+      "unlocks": "english.keep-numeric-bounds-and-estimates-in-an-english-report",
+      "strength": "helpful",
+      "reason": "先在活动说明里把人数和许可范围一起记下，再读报道中的 at least、at most 和 about，保留数量的边界。"
     }
   ],
   "questions": [

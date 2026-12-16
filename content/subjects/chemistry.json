@@ -101468,6 +101468,18 @@
       "unlocks": "chemistry.production-vs-stock",
       "strength": "helpful",
       "reason": "森林碳储量与期间变化量的区分可用于核对矿石储量和金属年产量的时间口径，二者不能直接相减。"
+    },
+    {
+      "prerequisite": "chemistry.keep-observed-metal-properties-and-reference-ratios-separate",
+      "unlocks": "chemistry.compare-length-scales-after-converting-micrometers-and-nanometers",
+      "strength": "helpful",
+      "reason": "先读表头辨认数值有没有单位，再把微米和纳米换成同一单位，避免仅按数值大小排列。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-missing-condition-records-from-known-absence",
+      "unlocks": "chemistry.distinguish-density-and-solubility-columns-on-a-gas-data-sheet",
+      "strength": "helpful",
+      "reason": "把条件图中的“未记录”和“已排除”用于物性表。密度一栏有数据而溶解情况留空时，不能把空格读作不溶。"
     }
   ],
   "questions": [

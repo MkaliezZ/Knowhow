@@ -987,6 +987,24 @@ def grade_coverage():
 grade_rows = grade_coverage()
 
 
+def grade_neighbors(table, selected):
+    rows = [['起点编号', '学科', '知识点', '主年级', '同科邻居编号', '同科知识点',
+             '邻居年级', '查阅方向', '关联理由', '邻居选练年级', '基础题号', '迁移题号']]
+    for key, topic in sorted(t.items()):
+        grade = topic['grade']
+        options = [k for k in same[key] if t[k]['grade'] <= grade]
+        if not options:
+            raise ValueError(f'Only later-grade neighbors for {key}')
+        peer = min(options, key=lambda k: (selected[k][3] > grade, (k, key) not in edges,
+                                           -t[k]['grade'], k))
+        pair = selected[peer]
+        direction = '回顾先修' if (peer, key) in edges else '查看后续'
+        exercises = pair[8:10] if pair[3] <= grade else ['', '']
+        rows.append([*selected[key][:3], grade, peer, pair[2], t[peer]['grade'],
+                     direction, edges.get((peer, key)) or edges[key, peer], pair[3], *exercises])
+    table('routes/same-by-grade.csv', rows)
+
+
 def subject_components():
     rows = [['学科', '组内最小编号', '组内知识点数', '组内同科关系数', '组内直接跨科点数',
              '知识点编号', '主年级', '知识点']]
@@ -1341,6 +1359,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     textbook_pages(table)
     chinese_lessons(table)
     selected = relation_practice(table)
+    grade_neighbors(table, selected)
     english_six_activities(table, selected)
     grade_routes(table, selected)
     # Only these three PEP volumes are modeled. Topic grades remain unchanged.

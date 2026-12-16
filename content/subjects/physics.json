@@ -133075,6 +133075,48 @@
       "unlocks": "physics.magnetic-force-velocity-angle",
       "strength": "helpful",
       "reason": "把磁场方向当作投影轴，从速度向量减去沿轴的投影。同一带电粒子在同一匀强磁场中以相同速率沿不同方向运动时，垂直分量越大，所受磁力越大；平行或反平行时垂直分量为零。"
+    },
+    {
+      "prerequisite": "physics.map-a-magnetic-field-with-a-compass-and-distinguish-a-diagram-from-physical-lines",
+      "unlocks": "physics.magnetic-flux-oriented-area",
+      "strength": "helpful",
+      "reason": "先用小磁针确定局部磁场方向，再把平面投影到与该方向垂直的面上，分清实际面积与计算磁通量所用的面积。"
+    },
+    {
+      "prerequisite": "physics.predict-a-current-carrying-conductors-force-direction-after-field-or-current-reversal",
+      "unlocks": "physics.magnetic-force-velocity-angle",
+      "strength": "helpful",
+      "reason": "回顾通电导体受力随磁场方向变化的比较，再固定磁场与粒子速率，单独改变速度方向，判断垂直分量是否为零。"
+    },
+    {
+      "prerequisite": "physics.classify-electromagnetic-spectrum-uses-by-signal-band-and-material-response",
+      "unlocks": "physics.match-radiation-shield-transmission-to-the-required-spectral-band",
+      "strength": "helpful",
+      "reason": "先根据用途确定要保留和要削弱的波段，再分别读取同一材料在这两个波段的透过率，检查两个要求能否同时满足。"
+    },
+    {
+      "prerequisite": "physics.gravitational-inverse-square",
+      "unlocks": "physics.coulomb-force-sign-distance",
+      "strength": "helpful",
+      "reason": "先按引力的平方反比关系核对距离加倍后力的大小，再把这一比例用于电荷量不变的两点电荷。吸引还是排斥要另看电荷符号。"
+    },
+    {
+      "prerequisite": "physics.infer-static-charge-from-repulsion-with-a-known-test-object",
+      "unlocks": "physics.electric-field-test-charge",
+      "strength": "helpful",
+      "reason": "由已知正电荷受到吸引还是排斥画出受力箭头，按正试探电荷的约定标出场方向，再对照负电荷的受力。"
+    },
+    {
+      "prerequisite": "physics.bound-and-solve-a-resultant-from-vector-angle-and-component-information",
+      "unlocks": "physics.electric-field-vector-superposition",
+      "strength": "helpful",
+      "reason": "先用合力的矢量三角形检查同向相加和反向相减，再把两条边换成同一点的两个分场强，核对合场强的范围。"
+    },
+    {
+      "prerequisite": "physics.sh2-sign",
+      "unlocks": "physics.equipotential-work-sign",
+      "strength": "helpful",
+      "reason": "先在匀强电场中按电场力与位移的夹角判功的正负，再用带符号的电荷量乘起点到终点的电势差交叉核对。"
     }
   ],
   "questions": [
