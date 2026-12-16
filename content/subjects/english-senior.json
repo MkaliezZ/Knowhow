@@ -193156,6 +193156,18 @@
       "unlocks": "english.locative-fronting-discover-full-inversion-and-sensitive-pronouns",
       "strength": "helpful",
       "reason": "比较否定状语前置和地点状语前置，辨认助动词移到主语前与整个谓语移到名词主语前的区别。"
+    },
+    {
+      "prerequisite": "chinese.punctuation-quotation",
+      "unlocks": "english.reported-speech-preserve-speaker-reference-time-and-force",
+      "strength": "helpful",
+      "reason": "先判断哪部分是原话，再核对英语转述中的人称和语气，避免把可选建议转述成命令。"
+    },
+    {
+      "prerequisite": "english.fitness-report-separate-comparable-gains-from-raw-counts",
+      "unlocks": "english.graph-claim-qualifier",
+      "strength": "helpful",
+      "reason": "先用场均人次核查总量变化，再据此检查图表结论有没有更换分母或比较单位。"
     }
   ],
   "questions": [
@@ -194257,15 +194269,15 @@
     {
       "id": "english.fitness-report-separate-comparable-gains-from-raw-counts.q2",
       "topic": "english.fitness-report-separate-comparable-gains-from-raw-counts",
-      "prompt": "参与率由 30% 到 35%，相差多少？",
+      "prompt": "运动简报写着 “Participation rose from 30% to 35%.” 按百分点报告时，应填写多少？",
       "hint": "直接相减得到百分点。",
-      "feedback": "35 减 30 得 5 个百分点。",
+      "feedback": "35% 减 30% 相差 5 个百分点。用差值除以原来的 30% 才得到约 16.7% 的相对增幅。",
       "type": "choice",
       "transfer": false,
       "options": [
         "Five percentage points.",
-        "Five visits.",
-        "Three times as high."
+        "Five percent of the original rate.",
+        "About 16.7 percentage points."
       ],
       "correct": 0
     },
@@ -194356,9 +194368,9 @@
     {
       "id": "english.fitness-report-separate-comparable-gains-from-raw-counts.q4",
       "topic": "english.fitness-report-separate-comparable-gains-from-raw-counts",
-      "prompt": "一份报告把上月两场共 38 人次和本月六场共 75 人次对比，写“每场参加更多，且学生踢得更好”。怎么改？",
+      "prompt": "足球活动简报只列上月两场共 38 人次、本月六场共 75 人次，却写道 “Average attendance rose and players improved their skills.” 怎样修订？",
       "hint": "用人次除场数，并检查是否测过技能。",
-      "feedback": "19 大于 12.5，所以平均每场减少；没有参与者能力测量。",
+      "feedback": "上月平均每场 38 ÷ 2 = 19 人次，本月 75 ÷ 6 = 12.5 人次。总人次增加，场均人次下降。表中没有技能测量结果。",
       "type": "choice",
       "transfer": true,
       "options": [
@@ -194386,15 +194398,15 @@
     {
       "id": "english.relative-whose-match-possession-and-antecedent.q2",
       "topic": "english.relative-whose-match-possession-and-antecedent",
-      "prompt": "“The guide met a volunteer whose sketch showed the route.” 谁画了图？",
+      "prompt": "“The guide met a volunteer whose sketch showed the route.” whose 把 sketch 与谁联系起来？",
       "hint": "找 whose 从句最合理的限定对象。",
-      "feedback": "从句修饰 volunteer，描述那位志愿者的图。",
+      "feedback": "whose 引导的从句修饰 a volunteer。句中称这张图为志愿者的图，单凭这种所属关系还不能确定执笔人。",
       "type": "choice",
       "transfer": false,
       "options": [
         "The volunteer.",
         "The guide.",
-        "The route drew it."
+        "The volunteer and the guide jointly."
       ],
       "correct": 0
     },
@@ -197687,9 +197699,9 @@
     {
       "id": "english.past-perfect-passive-check-completion-before-past-reference.q2",
       "topic": "english.past-perfect-passive-check-completion-before-past-reference",
-      "prompt": "“The sample was tested on Tuesday.” 这句话能确定什么？",
+      "prompt": "记录只写了 “The sample was tested on Tuesday.” 编辑想改为 “The sample had been tested before the review.” 哪句概括了原记录能证实的内容？",
       "hint": "材料是否提供另一过去参照点？",
-      "feedback": "只有星期二测试，不能额外得出另一事件的先后。",
+      "feedback": "was tested 只把检测放在星期二。原记录没有说明复核时间，无法判定检测是否早于复核。",
       "type": "choice",
       "transfer": false,
       "options": [
@@ -197724,7 +197736,7 @@
       "transfer": true,
       "options": [
         "The new labels had been added before any missing ones were detected.",
-        "The materials had been logged by the time the missing labels were found. New labels went on Tuesday.",
+        "The materials had been logged by the time the missing labels were noticed. The labels were replaced on Tuesday.",
         "The materials were first logged on Wednesday after all labels were found."
       ],
       "correct": 1
@@ -198319,13 +198331,13 @@
       "topic": "english.reported-speech-preserve-speaker-reference-time-and-force",
       "prompt": "主持人说 “You could send a photo, if you prefer.” 助理写成 “The chair ordered people to send photos.” 如何修改？",
       "hint": "核对原话给的是方便选择还是指令。",
-      "feedback": "可选做法不能改成命令。",
+      "feedback": "could 和 if you prefer 留出了选择。转述时用 could 和 if they wished 保留这一点。",
       "type": "choice",
       "transfer": true,
       "options": [
         "The chair banned anyone from sending a photo.",
-        "The chair offered sending a photo as an option.",
-        "The chair required every visitor to use a camera now."
+        "The chair said participants could send a photo if they wished.",
+        "The chair required every visitor to send a photo."
       ],
       "correct": 1
     },
@@ -198647,9 +198659,9 @@
     {
       "id": "english.past-progressive-passive-separate-background-and-transition.q2",
       "topic": "english.past-progressive-passive-separate-background-and-transition",
-      "prompt": "“When Jia arrived, the model had already been moved.” 到达时模型怎样？",
+      "prompt": "甲写 “When Jia arrived, the model was being moved.” 乙写 “When Jia arrived, the model had already been moved.” 只根据乙的记录，到达时模型的搬动进展如何？",
       "hint": "看 had been 与 already。",
-      "feedback": "过去完成时表示到达前已移动。",
+      "feedback": "甲的 was being moved 表示到达时还在搬动。乙的 had already been moved 表示搬动在到达前已完成。",
       "type": "choice",
       "transfer": false,
       "options": [
@@ -198799,7 +198811,7 @@
       "topic": "english.with-participle-frame-identify-local-actor-and-current-condition",
       "prompt": "“Lights were on outside. Inside, with the curtains lowered, the display room remained dark.” 哪句不改变信息？",
       "hint": "不能把外部照明状态移到内部。",
-      "feedback": "分别描述外灯与室内百叶的状态。",
+      "feedback": "outside 指室外，with the curtains lowered 说明室内窗帘已放下。两处光线状况可以同时成立。",
       "type": "choice",
       "transfer": true,
       "options": [
@@ -201006,7 +201018,7 @@
     {
       "id": "english.dramatic-blocking-stage-evidence-change-a-line-without-changing-words.q4",
       "topic": "english.dramatic-blocking-stage-evidence-change-a-line-without-changing-words",
-      "prompt": "看剧场示意。演员挡住观众看向门的指向动作，观众随后要知道行动地点。怎样修订？",
+      "prompt": "看剧场示意。演员背对观众，身体挡住了指向门的手势。观众需要看清接下来的行动地点。怎样调整走位？",
       "hint": "不改台词也能改变信息可见性。",
       "feedback": "调整站位可让方向提示清楚。",
       "type": "choice",
@@ -201783,7 +201795,7 @@
     {
       "id": "english.advice-letter-respond-to-real-constraint-and-set-review.required-context-02",
       "topic": "english.advice-letter-respond-to-real-constraint-and-set-review",
-      "prompt": "“An automatic reply apologises for the delay and asks users to wait. A separate message says the service is now available.” 当用户只需知道能否现在提交，应怎样改写？",
+      "prompt": "“An automatic reply apologises for the delay and asks users to wait. A later message says the submission service is now available.” 用户想知道现在能否提交。怎样在交代两次通知的同时说清当前状态？",
       "hint": "分析原话交际功能，再按先后选择对当前行动有用的信息。",
       "feedback": "apologise 表道歉，automatic 表由系统自动发出，available 表可用。",
       "transfer": true,
@@ -201791,7 +201803,7 @@
       "options": [
         "An apology certifies the service worked as usual, so the later message repeats the delay.",
         "Available means another automatic apology will be sent before anyone can act.",
-        "The first reply offered an apology for waiting. The later one says submission can now go ahead."
+        "The first reply apologised for the delay. The later message confirms that users can now submit their work."
       ],
       "correct": 2
     },
