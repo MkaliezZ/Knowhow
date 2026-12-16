@@ -4642,6 +4642,21 @@ fn check_english_page_practice(
                 ("Learning aid", &[109, 112, 116, 119, 124]),
             ],
         ),
+        asset if asset == FLTRP_SENIOR_SELECTIVE4.asset => (
+            "fltrp-selective-four-source",
+            &[
+                ("Unit 1 Looking forwards", &[3, 4, 11, 12, 15]),
+                ("Unit 2 Lessons in life", &[19, 20, 24, 27, 28, 31]),
+                ("Unit 3 The world meets China", &[35, 36, 41, 43, 44, 47]),
+                ("Unit 4 Everyday economics", &[51, 52, 57, 59, 60, 63]),
+                ("Unit 5 Into the unknown", &[67, 68, 72, 75, 76, 79]),
+                ("Unit 6 Space and beyond", &[83, 84, 89, 91, 92, 95]),
+                (
+                    "Learning aid",
+                    &[107, 112, 116, 118, 121, 123, 125, 127, 130, 133],
+                ),
+            ],
+        ),
         _ => return Ok(0),
     };
     let mut pending = BTreeMap::new();

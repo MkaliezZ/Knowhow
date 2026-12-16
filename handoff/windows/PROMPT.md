@@ -94,7 +94,9 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 23,254 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 23,385 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+
+英语、数学、语文、化学增加 494 个选练入口。英语读两位作家的故事，对照早年的志向和后来为人熟知的作品。数学把左边裁下的三角形平移到右边，检查图案能否无缝拼合、面积有没有改变。语文读桥洞和倒影的描写，找出作者打比方时抓住的形状特点。化学对照相邻两次观察，判断某个现象最早可能在什么时间出现。新增 131 个知识点、508 道诊断题和 330 条图谱关系，其中 199 条跨学科。 [外研版高中英语选择性必修第四册](../../content/textbooks/english-senior-fltrp-selective-four-page-practice.md) · [北师大版数学五年级上册（2022 年课标）](../../content/textbooks/math-bnu-five-upper-page-guide.md) · [五四学制语文四年级下册](../../content/textbooks/chinese-five-four-four-lower-reading.md) · [人教版五四学制化学八年级全一册](../../content/textbooks/chemistry-junior-pep-54-eight-page-guide.md)
 
 英语、数学、语文、化学增加 282 个选练入口。英语结合对白和动作，推断人物笑容背后的感受。数学在残留的圆弧上画两条不平行的弦，用它们的垂直平分线找回圆心。语文对照写字表和词语表，在词语里辨认字形。化学从表格和曲线中查找同一温度下不同物质的溶解度。新增 78 个知识点、358 道诊断题和 211 条图谱关系，其中 133 条跨学科。 [外研版高中英语选择性必修第三册](../../content/textbooks/english-senior-fltrp-selective-three-page-practice.md) · [北师大版数学六年级上册（2022 年课标）](../../content/textbooks/math-bnu-six-upper-page-guide.md) · [五四学制语文四年级下册](../../content/textbooks/chinese-five-four-four-lower-written-words.md) · [人教版五四学制化学九年级全一册](../../content/textbooks/chemistry-junior-pep-54-nine-page-guide.md)
 
