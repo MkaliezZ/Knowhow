@@ -217033,6 +217033,5478 @@
         "当年那艘游船的实物"
       ],
       "correct": 1
+    },
+    {
+      "id": "history.archaeology-pushes-back-evidenced-dates-without-backdating-written-records.r395-hi1-basic",
+      "topic": "history.archaeology-pushes-back-evidenced-dates-without-backdating-written-records",
+      "type": "choice",
+      "prompt": "模拟年代卡显示，某岛已知最早的文字记录在公元前500年，新发现的聚落遗迹约属公元前1300年，未见文字。哪项应改写？",
+      "options": [
+        "公元前500年以前岛上没有居民",
+        "可证聚落活动至少可追到约公元前1300年",
+        "聚落最早恰好建于公元前500年",
+        "最早文字记录改为公元前1300年"
+      ],
+      "correct": 1,
+      "hint": "区分遗迹能证明的活动与文字的出现。",
+      "feedback": "遗迹把可证的人类活动推到更早时期，文字记录的起点没有随之改变。",
+      "transfer": false
+    },
+    {
+      "id": "history.archaeology-pushes-back-evidenced-dates-without-backdating-written-records.r395-hi1-transfer",
+      "topic": "history.archaeology-pushes-back-evidenced-dates-without-backdating-written-records",
+      "type": "choice",
+      "prompt": "模拟展板原列某地最早记事为公元前350年。现有公元前900年左右的无字陶器和公元前420年的可读记事木简。怎样分别更新两栏？",
+      "options": [
+        "器物约公元前900年，记事公元前420年",
+        "两栏都为公元前900年",
+        "两栏都以公元前350年为准",
+        "器物公元前420年，记事公元前350年"
+      ],
+      "correct": 0,
+      "hint": "先分材料种类，再按公元前年份排先后。",
+      "feedback": "陶器可证明较早的物质活动，木简把已知文字记事从公元前350年前推到公元前420年。",
+      "transfer": true
+    },
+    {
+      "id": "history.check-a-supply-base-and-market-arrival-with-separate-evidence-in-reform-history.r395-hi1-basic",
+      "topic": "history.check-a-supply-base-and-market-arrival-with-separate-evidence-in-reform-history",
+      "type": "choice",
+      "prompt": "模拟地方档案有食品基地验收册、菜场收货单、餐馆菜单和商店价签。要确定哪几处禽蛋基地已建成，首选哪份？",
+      "options": [
+        "餐馆菜单",
+        "菜场收货单",
+        "基地验收册",
+        "商店价签"
+      ],
+      "correct": 2,
+      "hint": "问题关心生产设施是否建成。",
+      "feedback": "验收册能核对基地名称和建成情况，市场端的资料用于回答其他问题。",
+      "transfer": false
+    },
+    {
+      "id": "history.check-a-supply-base-and-market-arrival-with-separate-evidence-in-reform-history.r395-hi1-transfer",
+      "topic": "history.check-a-supply-base-and-market-arrival-with-separate-evidence-in-reform-history",
+      "type": "choice",
+      "prompt": "模拟月报记载，三处基地共发出鲜鱼80吨。某城两座市场分别签收其中31吨和27吨，其余去向未载。可以核实该城两市场共收到多少？",
+      "options": [
+        "80吨",
+        "31吨",
+        "22吨",
+        "58吨"
+      ],
+      "correct": 3,
+      "hint": "按接收地的签收量汇总。",
+      "feedback": "两张签收单合计58吨，发出的80吨不能全算作这两座市场的到货量。",
+      "transfer": true
+    },
+    {
+      "id": "history.classify-pudong-construction-evidence-by-stated-function-before-adding-site-counts.r395-hi1-basic",
+      "topic": "history.classify-pudong-construction-evidence-by-stated-function-before-adding-site-counts",
+      "type": "choice",
+      "prompt": "浦东建设主题展的模拟卡片写着，甲提供金融结算，乙承接零部件加工，丙提供航班起降服务。哪项归类正确？",
+      "options": [
+        "甲金融、乙交通、丙工业",
+        "甲金融、乙工业、丙交通",
+        "甲工业、乙交通、丙金融",
+        "甲交通、乙金融、丙工业"
+      ],
+      "correct": 1,
+      "hint": "看项目具体提供哪种服务。",
+      "feedback": "结算、加工和航班起降依次对应金融、工业和交通功能。",
+      "transfer": false
+    },
+    {
+      "id": "history.classify-pudong-construction-evidence-by-stated-function-before-adding-site-counts.r395-hi1-transfer",
+      "topic": "history.classify-pudong-construction-evidence-by-stated-function-before-adding-site-counts",
+      "type": "choice",
+      "prompt": "模拟浦东项目表中，贸易栏有甲乙丙，物流栏有乙丙丁，科研栏有丁戊。保留各栏信息后，实际涉及多少个不同项目？",
+      "options": [
+        "4个",
+        "8个",
+        "5个",
+        "6个"
+      ],
+      "correct": 2,
+      "hint": "逐个登记项目名，重复名称只计一次。",
+      "feedback": "乙、丙、丁都跨栏出现，合并后共有甲乙丙丁戊五个项目。",
+      "transfer": true
+    },
+    {
+      "id": "history.compare-cultural-award-tallies-after-aligning-their-changing-category-lists.r395-hi1-basic",
+      "topic": "history.compare-cultural-award-tallies-after-aligning-their-changing-category-lists",
+      "type": "choice",
+      "prompt": "模拟文化奖早期评选小说和戏曲，后来保留戏曲，改以电影替代小说。若只比较两期都参评的类别，应统计什么？",
+      "options": [
+        "小说和电影之和",
+        "小说",
+        "电影",
+        "戏曲"
+      ],
+      "correct": 3,
+      "hint": "同名奖项的类别也可能变化。",
+      "feedback": "两张类别表的交集只有戏曲，其他类别缺少一期可比记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.compare-cultural-award-tallies-after-aligning-their-changing-category-lists.r395-hi1-transfer",
+      "topic": "history.compare-cultural-award-tallies-after-aligning-their-changing-category-lists",
+      "type": "choice",
+      "prompt": "模拟评奖首届有文学12件、戏剧8件，第二届文学10件、戏剧9件，另新增美术6件。按原有类别合计怎样变化？",
+      "options": [
+        "减少1件",
+        "增加6件",
+        "减少2件",
+        "增加5件"
+      ],
+      "correct": 0,
+      "hint": "两届都只合计文学和戏剧。",
+      "feedback": "首届20件，第二届原类别19件。第二届全表25件包含新类别。",
+      "transfer": true
+    },
+    {
+      "id": "history.compare-greek-drama-source-material-and-civic-occasion.r395-hi1-basic",
+      "topic": "history.compare-greek-drama-source-material-and-civic-occasion",
+      "type": "choice",
+      "prompt": "模拟古剧提要讲商人远行归来的故事，演出簿记载该剧曾在城市广场向市民演出。“城市广场”应归入哪一栏？",
+      "options": [
+        "剧中人物职业",
+        "故事发生年代",
+        "公开演出场所",
+        "剧作作者籍贯"
+      ],
+      "correct": 2,
+      "hint": "判断这条信息来自剧中情节还是演出记录。",
+      "feedback": "广场是市民观看演出的地方，剧中商人的经历属于题材信息。",
+      "transfer": false
+    },
+    {
+      "id": "history.compare-greek-drama-source-material-and-civic-occasion.r395-hi1-transfer",
+      "topic": "history.compare-greek-drama-source-material-and-civic-occasion",
+      "type": "choice",
+      "prompt": "模拟剧场账簿载有节庆公演的剧名和日期，未列情节。研究者想确认该剧是否讲述神话故事，还要找什么？",
+      "options": [
+        "能核对到该剧的剧情梗概",
+        "广场的平面尺寸",
+        "当日售出的座位数量",
+        "节庆持续的天数"
+      ],
+      "correct": 0,
+      "hint": "公演时间不能直接说明戏里讲什么。",
+      "feedback": "能与剧名和版本对应的梗概可核查情节，演出规模无法判断题材。",
+      "transfer": true
+    },
+    {
+      "id": "history.compare-roman-republic-named-offices-with-recorded-authorities.r395-hi1-basic",
+      "topic": "history.compare-roman-republic-named-offices-with-recorded-authorities",
+      "type": "choice",
+      "prompt": "模拟城邦职官录把甲列在乙前面，另有细则规定甲登记申请，乙批准支出。哪条结论有依据？",
+      "options": [
+        "乙只登记申请",
+        "名录首位的甲拥有全部权限",
+        "甲乙共同批准每笔支出",
+        "支出批准权归乙"
+      ],
+      "correct": 3,
+      "hint": "核对动词“登记”和“批准”的对象。",
+      "feedback": "细则明确把批准交给乙，名次先后不能代替权限说明。",
+      "transfer": false
+    },
+    {
+      "id": "history.compare-roman-republic-named-offices-with-recorded-authorities.r395-hi1-transfer",
+      "topic": "history.compare-roman-republic-named-offices-with-recorded-authorities",
+      "type": "choice",
+      "prompt": "模拟档案中，同一工程的预算由财务官拟订，议事会可删改并定案，书记员誊写公布。哪项记录最能证明最终决定权所在？",
+      "options": [
+        "议事会删改预算并通过的会议录",
+        "三人的就职顺序",
+        "书记员的誊写用纸清单",
+        "财务官的职务名称"
+      ],
+      "correct": 0,
+      "hint": "谁能改变方案并使之生效？",
+      "feedback": "议事会能删改并定案，会议记录比文书抄写或名录更能说明这项权限。",
+      "transfer": true
+    },
+    {
+      "id": "history.compare-roman-title-ceremony-with-continuing-power.r395-hi1-basic",
+      "topic": "history.compare-roman-title-ceremony-with-continuing-power",
+      "type": "choice",
+      "prompt": "模拟年表中，某人前后十年均称执政官，早年只能提名官员，后期可直接任命。怎样概括？",
+      "options": [
+        "提名自始就等于直接任命",
+        "称号未变，任命权扩大",
+        "称号变了，权限不变",
+        "后期失去一切人事权"
+      ],
+      "correct": 1,
+      "hint": "对照同一事项上能做的决定。",
+      "feedback": "直接任命比仅提名多了最后决定的权力，即使称号没有改变。",
+      "transfer": false
+    },
+    {
+      "id": "history.compare-roman-title-ceremony-with-continuing-power.r395-hi1-transfer",
+      "topic": "history.compare-roman-title-ceremony-with-continuing-power",
+      "type": "choice",
+      "prompt": "模拟铭文中，某统治者从第七年起改用新尊号。要判断他是否也在该年取得独立征税决定权，哪份资料最合适？",
+      "options": [
+        "改号前后征税决定的审批记录",
+        "后世纪念册上的尊号译名",
+        "第七年新尊号的字形拓片",
+        "刻碑石料的产地表"
+      ],
+      "correct": 0,
+      "hint": "称号变化有时间，实际权力还要另外取证。",
+      "feedback": "对照前后由谁批准征税，可以检验决定权的变动是否与改号同步。",
+      "transfer": true
+    },
+    {
+      "id": "history.distinguish-a-charity-emblem-and-program-launch-from-school-return-results.r395-hi1-basic",
+      "topic": "history.distinguish-a-charity-emblem-and-program-launch-from-school-return-results",
+      "type": "choice",
+      "prompt": "模拟助学项目的开办通知列出两家发起机构，募款报表列出五家捐助单位。想说明谁最先共同发起项目，应依据哪项？",
+      "options": [
+        "受助学校的数量",
+        "报表中捐款最多的单位",
+        "开办通知的发起机构栏",
+        "第一位返校学生的姓名"
+      ],
+      "correct": 2,
+      "hint": "发起和出资是两种角色。",
+      "feedback": "发起机构栏直接标明谁共同设立项目，捐助多少不能代替发起身份。",
+      "transfer": false
+    },
+    {
+      "id": "history.distinguish-a-charity-emblem-and-program-launch-from-school-return-results.r395-hi1-transfer",
+      "topic": "history.distinguish-a-charity-emblem-and-program-launch-from-school-return-results",
+      "type": "choice",
+      "prompt": "模拟助学档案显示已筹款12万元、核准资助40人，开学后有34人的返校签到记录，其他情况待查。可确认什么？",
+      "options": [
+        "12万元已全部支出",
+        "40人已全部返校",
+        "其余6人确定放弃学业",
+        "至少34名受助者已返校"
+      ],
+      "correct": 3,
+      "hint": "分别看筹款、核准与真正到校的证据。",
+      "feedback": "签到记录确认34人返校，剩余6人缺记录，不能直接认定未返校。",
+      "transfer": true
+    },
+    {
+      "id": "history.distinguish-arrival-from-appointed-envoy-in-roman-contact-records.r395-hi1-basic",
+      "topic": "history.distinguish-arrival-from-appointed-envoy-in-roman-contact-records",
+      "type": "choice",
+      "prompt": "模拟港口簿记载，一位外地来客带着织物抵港并入城，未记其职务。哪项可以直接登记？",
+      "options": [
+        "这位来客负责所有对外交往",
+        "来客受国王委派",
+        "来客到达港口并携带织物",
+        "两地已签订正式协定"
+      ],
+      "correct": 2,
+      "hint": "只登记簿中确实出现的动作。",
+      "feedback": "入港和携物有明确记载，受派身份仍需授权材料。",
+      "transfer": false
+    },
+    {
+      "id": "history.distinguish-arrival-from-appointed-envoy-in-roman-contact-records.r395-hi1-transfer",
+      "topic": "history.distinguish-arrival-from-appointed-envoy-in-roman-contact-records",
+      "type": "choice",
+      "prompt": "模拟城门簿记两位同名来客先后在三月和九月入城。派遣文书仅注明九月出使者的原籍、同行人和任务。怎样查清是哪一位？",
+      "options": [
+        "两人同名，均算正式使者",
+        "比对九月入城记录中的原籍与同行人",
+        "仅凭两次入城使用同一城门认定同一人",
+        "只因三月较早就认定第一位"
+      ],
+      "correct": 1,
+      "hint": "同名时需要能区分个人与行程的资料。",
+      "feedback": "日期、原籍和同行人等信息交叉吻合，才有助于将文书对应到具体来客。",
+      "transfer": true
+    },
+    {
+      "id": "history.distinguish-enterprise-autonomy-from-worker-pay-by-linking-two-dated-records.r395-hi1-basic",
+      "topic": "history.distinguish-enterprise-autonomy-from-worker-pay-by-linking-two-dated-records",
+      "type": "choice",
+      "prompt": "模拟厂史文件准许工厂自行选择供货商，未列工资数据。哪条展签符合材料？",
+      "options": [
+        "采购成本一定降低一半",
+        "工厂可自行决定一切事务",
+        "全厂职工工资已普遍增加",
+        "工厂在采购方面获得选择权"
+      ],
+      "correct": 3,
+      "hint": "文件授予的权限有具体范围。",
+      "feedback": "选择供货商属于采购自主权，工资和成本的实际变化需要另查记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.distinguish-enterprise-autonomy-from-worker-pay-by-linking-two-dated-records.r395-hi1-transfer",
+      "topic": "history.distinguish-enterprise-autonomy-from-worker-pay-by-linking-two-dated-records",
+      "type": "choice",
+      "prompt": "模拟企业记录显示，改制后工厂可自行安排订单，销售额上涨。要查原班组职工实际领取的奖金有无增加，最适合补哪组资料？",
+      "options": [
+        "同一批职工改制前后同长度时段的实发奖金表",
+        "企业可安排订单的制度原件",
+        "改制后车间的面积图",
+        "新增客户的地址和订单数"
+      ],
+      "correct": 0,
+      "hint": "研究对象是同一批人的实际收入。",
+      "feedback": "同人、同时间长度的实发金额可以直接比较。经营指标不能自动折算成职工奖金。",
+      "transfer": true
+    },
+    {
+      "id": "history.distinguish-sculptures-pose-from-an-athletic-rulebook.r395-hi1-basic",
+      "topic": "history.distinguish-sculptures-pose-from-an-athletic-rulebook",
+      "type": "choice",
+      "prompt": "模拟石雕说明写着，一名赛跑者身体前倾，双臂一前一后。仅凭这一形象可以分析哪项？",
+      "options": [
+        "比赛规定必须跑几圈",
+        "雕刻者怎样表现奔跑姿态",
+        "每次比赛共有多少人",
+        "裁判怎样判定并列名次"
+      ],
+      "correct": 1,
+      "hint": "先把能看见的动作和制度分开。",
+      "feedback": "身体与双臂的位置属于造型证据，竞赛规程和参赛人数无法据此确认。",
+      "transfer": false
+    },
+    {
+      "id": "history.distinguish-sculptures-pose-from-an-athletic-rulebook.r395-hi1-transfer",
+      "topic": "history.distinguish-sculptures-pose-from-an-athletic-rulebook",
+      "type": "choice",
+      "prompt": "模拟展厅陈列一尊跃起的运动员雕像。讲解员想核实当时比赛是否按跳跃距离排名，应优先寻找什么？",
+      "options": [
+        "雕像底座的高度",
+        "雕塑的石材种类",
+        "同时期同类赛事的评判条款",
+        "另一尊跃起的雕像"
+      ],
+      "correct": 2,
+      "hint": "问题问的是名次依据。",
+      "feedback": "评判条款能说明距离远近与名次的关系，跃起形象不能证明采用何种标准。",
+      "transfer": true
+    },
+    {
+      "id": "history.enlightenment-contemporary-appeal-and-later-historical-evaluation.r395-hi1-basic",
+      "topic": "history.enlightenment-contemporary-appeal-and-later-historical-evaluation",
+      "type": "choice",
+      "prompt": "课堂意译材料中，康德鼓励人们独立运用理智，恩格斯从后来的历史进程讨论这一时代主张的局限。哪份材料直接体现当时的思想倡议？",
+      "options": [
+        "现代课堂的阅读顺序",
+        "恩格斯的后世评价",
+        "两文合编本的封面",
+        "康德对独立思考的倡导"
+      ],
+      "correct": 3,
+      "hint": "找面向当时读者提出主张的那一项。",
+      "feedback": "康德表达希望人们怎样思考，恩格斯回顾其历史局限，两者回答的问题不同。",
+      "transfer": false
+    },
+    {
+      "id": "history.enlightenment-contemporary-appeal-and-later-historical-evaluation.r395-hi1-transfer",
+      "topic": "history.enlightenment-contemporary-appeal-and-later-historical-evaluation",
+      "type": "choice",
+      "prompt": "模拟展览将康德关于自主运用理智的主张与恩格斯对启蒙理想实践局限的回顾并列。有人据此称当时人人都做到了独立思考。问题在哪里？",
+      "options": [
+        "有倡议就代表所有人已经做到",
+        "倡议和事后评论都不能证明当时人人的实际行为",
+        "两种材料都只记录人口数量",
+        "后世评论一定早于思想倡议"
+      ],
+      "correct": 1,
+      "hint": "留意“人人”需要多大范围的行为证据。",
+      "feedback": "主张说明追求，后世评价提供解释，要证明社会实践范围还需同时期不同群体的记录。",
+      "transfer": true
+    },
+    {
+      "id": "history.explain-a-danger-list-entry-with-the-designating-date-and-evidence-of-its-threat.r395-hi1-basic",
+      "topic": "history.explain-a-danger-list-entry-with-the-designating-date-and-evidence-of-its-threat",
+      "type": "choice",
+      "prompt": "模拟遗产年表显示，古城1998年列为世界遗产，2007年因地基沉降转入濒危名录，2016年启动修缮。哪项是濒危入列的时间与原因？",
+      "options": [
+        "2016年，启动修缮",
+        "2007年，地基沉降",
+        "1998年，地基沉降",
+        "2007年，修缮完成"
+      ],
+      "correct": 1,
+      "hint": "区分首次列为遗产和被列为濒危遗产。",
+      "feedback": "2007年的条目同时说明濒危入列和当时威胁，其他年份分别对应一般列入与修缮。",
+      "transfer": false
+    },
+    {
+      "id": "history.explain-a-danger-list-entry-with-the-designating-date-and-evidence-of-its-threat.r395-hi1-transfer",
+      "topic": "history.explain-a-danger-list-entry-with-the-designating-date-and-evidence-of-its-threat",
+      "type": "choice",
+      "prompt": "模拟档案中，甲遗址2001年被列入濒危名录，同年评估提到盐蚀，乙遗址同年出现裂缝，甲遗址2018年才报告客流压力。哪份最适合解释甲在2001年入列？",
+      "options": [
+        "乙遗址2001年裂缝照片",
+        "乙遗址后来修缮的预算",
+        "甲遗址2018年客流统计",
+        "甲遗址2001年盐蚀评估"
+      ],
+      "correct": 3,
+      "hint": "时间相符之外，还要核实对象。",
+      "feedback": "只有盐蚀评估同时对应甲遗址和入列时期，其他材料存在对象或时间错位。",
+      "transfer": true
+    },
+    {
+      "id": "history.interpret-a-historical-doubling-target-with-its-baseline-and-target-year.r395-hi1-basic",
+      "topic": "history.interpret-a-historical-doubling-target-with-its-baseline-and-target-year",
+      "type": "choice",
+      "prompt": "模拟发展纲要以2005年产量48万吨为基数，计划到2015年翻一番。2010年产量已达70万吨。目标年份和目标值分别是什么？",
+      "options": [
+        "2005年，70万吨",
+        "2015年，96万吨",
+        "2015年，140万吨",
+        "2010年，96万吨"
+      ],
+      "correct": 1,
+      "hint": "翻一番从文件指定的基期算起。",
+      "feedback": "以2005年48万吨为基数乘2得到96万吨，2010年只是中途记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.interpret-a-historical-doubling-target-with-its-baseline-and-target-year.r395-hi1-transfer",
+      "topic": "history.interpret-a-historical-doubling-target-with-its-baseline-and-target-year",
+      "type": "choice",
+      "prompt": "模拟规划要求2020年比2010年翻两番。2010年指数为30，2020年实测为105。实际与目标相差多少？",
+      "options": [
+        "高15",
+        "高45",
+        "低15",
+        "低45"
+      ],
+      "correct": 2,
+      "hint": "翻两番是连续两次加倍。",
+      "feedback": "目标指数为30乘2再乘2，即120，实际105比目标低15。",
+      "transfer": true
+    },
+    {
+      "id": "history.link-international-and-national-agenda-documents-while-requiring-local-evidence-of-implementation.r395-hi1-basic",
+      "topic": "history.link-international-and-national-agenda-documents-while-requiring-local-evidence-of-implementation",
+      "type": "choice",
+      "prompt": "模拟档案目录中，2002年国际会议提出共同计划，2003年某国政府发布响应纲要，2005年某市开始试行。哪项属于国家层面的响应？",
+      "options": [
+        "三项都属于地方执行",
+        "2005年市级试行记录",
+        "2002年国际共同计划",
+        "2003年政府纲要"
+      ],
+      "correct": 3,
+      "hint": "判断文件是谁发布的。",
+      "feedback": "一国政府发布的纲要是国家层面的回应，国际议程与城市实践分属其他层次。",
+      "transfer": false
+    },
+    {
+      "id": "history.link-international-and-national-agenda-documents-while-requiring-local-evidence-of-implementation.r395-hi1-transfer",
+      "topic": "history.link-international-and-national-agenda-documents-while-requiring-local-evidence-of-implementation",
+      "type": "choice",
+      "prompt": "模拟资料按归档顺序排列为甲市项目验收表2012年、国际组织倡议书2008年、国家行动纲要2010年。若按形成时间由早到晚展出，顺序是什么？",
+      "options": [
+        "国家纲要、国际倡议、市级验收",
+        "国际倡议、市级验收、国家纲要",
+        "国际倡议、国家纲要、市级验收",
+        "市级验收、国际倡议、国家纲要"
+      ],
+      "correct": 2,
+      "hint": "归档排列未必等于事件发生顺序。",
+      "feedback": "2008年、2010年、2012年分别对应国际倡议、国家响应和地方项目验收。",
+      "transfer": true
+    },
+    {
+      "id": "history.match-a-reform-contract-issue-record-with-a-separate-harvest-evidence-card.r395-hi1-basic",
+      "topic": "history.match-a-reform-contract-issue-record-with-a-separate-harvest-evidence-card",
+      "type": "choice",
+      "prompt": "模拟村档中，年初有承包合同签领册，年末有分户粮食实收表。要查某户何时领到合同，应先看哪项？",
+      "options": [
+        "合同规定的预计产量",
+        "粮仓的建筑面积",
+        "实收表的粮食重量",
+        "签领册中的领取日期"
+      ],
+      "correct": 3,
+      "hint": "领取是一次有日期的交接。",
+      "feedback": "签领日期对应合同交到农户手中的时间，实收表反映后续生产结果。",
+      "transfer": false
+    },
+    {
+      "id": "history.match-a-reform-contract-issue-record-with-a-separate-harvest-evidence-card.r395-hi1-transfer",
+      "topic": "history.match-a-reform-contract-issue-record-with-a-separate-harvest-evidence-card",
+      "type": "choice",
+      "prompt": "模拟资料记载，某村合同预计每亩收粮400千克，收成登记为总计90万千克，实际收获面积2500亩。能否说实际亩产达到合同预期？",
+      "options": [
+        "只要领了合同就算达到",
+        "已超过，实际每亩450千克",
+        "未达到，实际每亩360千克",
+        "已达到，实际每亩400千克"
+      ],
+      "correct": 2,
+      "hint": "把实际收获总量换成每亩数值。",
+      "feedback": "90万除以2500得360千克，比预计亩产低40千克。目标与实收应分栏。",
+      "transfer": true
+    },
+    {
+      "id": "history.match-an-observation-and-an-interview-to-distinct-claims-in-a-group-research-plan.r395-hi1-basic",
+      "topic": "history.match-an-observation-and-an-interview-to-distinct-claims-in-a-group-research-plan",
+      "type": "choice",
+      "prompt": "模拟校史调查想知道老校门现在保留了哪些装饰，以及当年为何迁建。哪套分工合适？",
+      "options": [
+        "只量校门宽度回答两个问题",
+        "现场观察装饰，访谈参与迁建者并查档",
+        "凭装饰颜色确定迁建原因",
+        "只访谈新生推测当年决策"
+      ],
+      "correct": 1,
+      "hint": "现在能看见的和当年做决定的原因需要不同材料。",
+      "feedback": "现场可记录现存装饰，迁建动机需要访谈当事人并与当时记录核对。",
+      "transfer": false
+    },
+    {
+      "id": "history.match-an-observation-and-an-interview-to-distinct-claims-in-a-group-research-plan.r395-hi1-transfer",
+      "topic": "history.match-an-observation-and-an-interview-to-distinct-claims-in-a-group-research-plan",
+      "type": "choice",
+      "prompt": "模拟研究中，一位老店员回忆旧街原有十家铺面，今天实地只见四家。为核实过去的家数，下一步做什么？",
+      "options": [
+        "把回忆和现状相加得十四家",
+        "将今天四家直接写作旧时家数",
+        "查相应年份同一路段的商户名册",
+        "只给现有四家拍近照"
+      ],
+      "correct": 2,
+      "hint": "将历史陈述与相同时地的独立记录核对。",
+      "feedback": "今天的观察反映现状，与旧名册及回忆相互参照才便于重建过去。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-align-americas-region-label-dates-before-claiming-a-shared-snapshot.r395-hi1-basic",
+      "topic": "history.nine-upper-align-americas-region-label-dates-before-claiming-a-shared-snapshot",
+      "type": "choice",
+      "prompt": "模拟文明地图图例中，圆点表示公元950年的城址，三角表示公元950年的港口，底纹表示公元700至1200年间曾有人定居的范围。哪两类可直接作同年比较？",
+      "options": [
+        "圆点与三角",
+        "圆点与全部底纹",
+        "三类全都表示同一年",
+        "三角与全部底纹"
+      ],
+      "correct": 0,
+      "hint": "留意确切时点和跨期汇总的差别。",
+      "feedback": "圆点和三角都有950年的限定，底纹不能保证各地都在这一年有人定居。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-align-americas-region-label-dates-before-claiming-a-shared-snapshot.r395-hi1-transfer",
+      "topic": "history.nine-upper-align-americas-region-label-dates-before-claiming-a-shared-snapshot",
+      "type": "choice",
+      "prompt": "模拟图将某文明区的遗址合并标为公元前800年至前300年。要与另一文明公元前500年的城市比较，缺什么资料？",
+      "options": [
+        "两个图例的颜色深浅",
+        "各遗址今日门票价格",
+        "整张地图的印刷时间",
+        "能确认该区哪些遗址在公元前500年仍有人活动的分期记录"
+      ],
+      "correct": 3,
+      "hint": "落在时间范围内不等于每处遗址同时存在。",
+      "feedback": "遗址分期可把跨数百年的汇总范围缩小到指定年代，便于进行同期比较。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-check-whether-a-students-foreign-learning-proposal-was-taken-up.r395-hi1-basic",
+      "topic": "history.nine-upper-check-whether-a-students-foreign-learning-proposal-was-taken-up",
+      "type": "choice",
+      "prompt": "《日本书纪》所载惠日等归国学生意见涉及继续向外学习。若将材料做成事件表，这条意见应放在哪里？",
+      "options": [
+        "下一批学生实际到达日期",
+        "实施后的学习成果",
+        "归国人员提出的主张",
+        "后续学校招生总数"
+      ],
+      "correct": 2,
+      "hint": "区分提出想法和已经完成的事。",
+      "feedback": "这段材料直接记录的是学习借鉴的主张，出发和学成需由后续记录证明。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-check-whether-a-students-foreign-learning-proposal-was-taken-up.r395-hi1-transfer",
+      "topic": "history.nine-upper-check-whether-a-students-foreign-learning-proposal-was-taken-up",
+      "type": "choice",
+      "prompt": "模拟资料中，归国者建议增派学生，会议同意并拨钱。展板还想写已有学生抵达学习地，最需要什么？",
+      "options": [
+        "当地学校注明来历和日期的入学簿",
+        "拟派学生人数上限",
+        "建议书的另一份抄本",
+        "拨款决议上的印章"
+      ],
+      "correct": 0,
+      "hint": "从拟派、获准到抵达还有不同环节。",
+      "feedback": "接收方入学记录能核对学生实际到达，获准和筹款只能证明准备工作。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-choose-between-two-works-by-procopius-using-what-each-could-witness.r395-hi1-basic",
+      "topic": "history.nine-upper-choose-between-two-works-by-procopius-using-what-each-could-witness",
+      "type": "choice",
+      "prompt": "课堂资料概述，普罗柯比一部著作按事件叙述公共事务，《秘史》含对宫廷的批评。要整理他给公共事件安排的先后次序，怎样起步？",
+      "options": [
+        "默认两书中所有事件发生在同年",
+        "先查事件叙述的时间线索，再与其他记录核对",
+        "只数《秘史》中的形容词",
+        "只用两书书名排事件顺序"
+      ],
+      "correct": 1,
+      "hint": "研究时序需要对应事件的时间标记。",
+      "feedback": "事件叙述能提供相对顺序，外部材料还可帮助核实作者的安排。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-choose-between-two-works-by-procopius-using-what-each-could-witness.r395-hi1-transfer",
+      "topic": "history.nine-upper-choose-between-two-works-by-procopius-using-what-each-could-witness",
+      "type": "choice",
+      "prompt": "模拟读书笔记显示，同一作者在编年作品和私下评论中都指责某官员。能否据此称已有两位独立目击者证实？",
+      "options": [
+        "不能，因为评论从来不能研究作者态度",
+        "能，书名不同就有两位目击者",
+        "能，批评重复就说明亲眼所见",
+        "不能，两文出自同一人，仍须查消息来源"
+      ],
+      "correct": 3,
+      "hint": "作品数量、作者人数和消息来源要分开。",
+      "feedback": "同一作者可能反复使用同一消息，两次表述不能自动算成两位独立目击者。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-compare-baghdad-round-city-core-and-later-urban-layer-from-a-map.r395-hi1-basic",
+      "topic": "history.nine-upper-compare-baghdad-round-city-core-and-later-urban-layer-from-a-map",
+      "type": "choice",
+      "prompt": "巴格达城史模拟图中，黑色圆环标初建圆城，灰色面标后来城区。一座桥只在灰色面内，不在圆环内。它的位置属于哪一范围？",
+      "options": [
+        "两个范围之内",
+        "后来城区范围内，初建圆城范围外",
+        "初建圆城范围内，后来城区范围外",
+        "两个范围之外"
+      ],
+      "correct": 1,
+      "hint": "分别判断圆环和灰色面的内外关系。",
+      "feedback": "灰色面覆盖桥址而初建圆环没有包围它，能判断的是位置关系。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-compare-baghdad-round-city-core-and-later-urban-layer-from-a-map.r395-hi1-transfer",
+      "topic": "history.nine-upper-compare-baghdad-round-city-core-and-later-urban-layer-from-a-map",
+      "type": "choice",
+      "prompt": "模拟巴格达分期图中，甲地位于初建圆城与后期城区的重叠处。有人据此断言甲地现存建筑在建城时就已建成。还缺哪项？",
+      "options": [
+        "城市轮廓线的印刷宽度",
+        "后来城区的总面积",
+        "该建筑自身的建造年代证据",
+        "圆城的几何中心坐标"
+      ],
+      "correct": 2,
+      "hint": "地点落在早期范围内，不表示地上建筑同样古老。",
+      "feedback": "分期图给出区域范围，具体建筑年代应另由建筑题记或考古分期核实。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-compare-who-holds-teaching-decisions-in-bologna-and-paris.r395-hi1-basic",
+      "topic": "history.nine-upper-compare-who-holds-teaching-decisions-in-bologna-and-paris",
+      "type": "choice",
+      "prompt": "课堂摘要说，早期博洛尼亚学校有学生社团参与管理，巴黎大学日常事务由教师团体决定。两条资料可共同回答哪个问题？",
+      "options": [
+        "两校的学费相差多少",
+        "两校每年毕业多少人",
+        "哪些团体参与学校管理",
+        "两城相距多远"
+      ],
+      "correct": 2,
+      "hint": "找两份材料同时出现的管理信息。",
+      "feedback": "两份摘要都涉及校内事务的管理主体，可以在同一问题下比较。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-compare-who-holds-teaching-decisions-in-bologna-and-paris.r395-hi1-transfer",
+      "topic": "history.nine-upper-compare-who-holds-teaching-decisions-in-bologna-and-paris",
+      "type": "choice",
+      "prompt": "模拟大学档案中，甲校学生会拟定上课时刻，乙校教师会决定课程时刻。哪份新增资料能最直接核实甲校学生是否也有最终定时权？",
+      "options": [
+        "乙校教师人数统计",
+        "甲校规定课程表由谁批准生效的章程",
+        "甲校教室座位图",
+        "乙校使用的教材目录"
+      ],
+      "correct": 1,
+      "hint": "拟定方案与批准方案是否由同一团体完成？",
+      "feedback": "章程可说明最终批准者，只有核实这一层才适合比较两校决定权。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-distinguish-henry-s-invitation-terms-from-actual-movement.r395-hi1-basic",
+      "topic": "history.nine-upper-distinguish-henry-s-invitation-terms-from-actual-movement",
+      "type": "choice",
+      "prompt": "英王亨利三世给巴黎大学师生的邀请曾提出居留安排。编制史料卡时，这项信息适合放在哪栏？",
+      "options": [
+        "邀请方提出的条件",
+        "已授完的课程数量",
+        "已迁入师生人数",
+        "实际居留年限"
+      ],
+      "correct": 0,
+      "hint": "看信件是在招请还是清点入住结果。",
+      "feedback": "邀请中的安排表达接纳意愿，实际响应的人数需查后续档案。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-distinguish-henry-s-invitation-terms-from-actual-movement.r395-hi1-transfer",
+      "topic": "history.nine-upper-distinguish-henry-s-invitation-terms-from-actual-movement",
+      "type": "choice",
+      "prompt": "模拟邀请书称可提供50个床位，回信中有32人愿意前往，接待处当月签到26人。哪条统计可直接使用？",
+      "options": [
+        "当月已有50人入住",
+        "当月有26人签到",
+        "未签到的6人一定永久放弃",
+        "32人已全部到达"
+      ],
+      "correct": 1,
+      "hint": "区分容量、意愿和现场登记。",
+      "feedback": "接待处登记能确认26人签到，愿意前往的人未必已经到场。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-identify-what-a-latin-book-image-can-date-about-a-transmitted-work.r395-hi1-basic",
+      "topic": "history.nine-upper-identify-what-a-latin-book-image-can-date-about-a-transmitted-work",
+      "type": "choice",
+      "prompt": "模拟馆藏目录标明某作品的希腊文译本在1510年刊行。1510年能直接填在哪一栏？",
+      "options": [
+        "所列译本的刊行时间",
+        "原作动笔时间",
+        "该作品首次被译成任何语言的时间",
+        "作者出生时间"
+      ],
+      "correct": 0,
+      "hint": "时间紧邻的是哪个版本事件？",
+      "feedback": "刊行日期对应这件译本，原作写成和第一次翻译的日期仍需说明。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-identify-what-a-latin-book-image-can-date-about-a-transmitted-work.r395-hi1-transfer",
+      "topic": "history.nine-upper-identify-what-a-latin-book-image-can-date-about-a-transmitted-work",
+      "type": "choice",
+      "prompt": "模拟藏书卡有同一著作的拉丁文抄本，抄于1420年，另有拉丁文印本刊于1490年。关于拉丁译文的存在，哪项最稳妥？",
+      "options": [
+        "两版均由同一个人翻译",
+        "至迟在1420年已有这种译文",
+        "直到1490年才首次有拉丁译文",
+        "原作一定写成于1420年"
+      ],
+      "correct": 1,
+      "hint": "较早的实物可以给出一个最迟时间。",
+      "feedback": "1420年已有译文抄本，实际译成时间可能更早，不能把印刷年份当作首译年。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-keep-an-early-territory-fill-apart-from-a-division-line.r395-hi1-basic",
+      "topic": "history.nine-upper-keep-an-early-territory-fill-apart-from-a-division-line",
+      "type": "choice",
+      "prompt": "查理曼帝国主题模拟图用蓝底表示9世纪初帝国范围，用红线表示9世纪中叶的分割。要描出早期帝国轮廓，应该沿哪里描？",
+      "options": [
+        "蓝色区域的外缘",
+        "所有红线",
+        "两条红线的中点连线",
+        "图框四边"
+      ],
+      "correct": 0,
+      "hint": "先选与目标时间一致的图层。",
+      "feedback": "蓝底对应早期帝国，红线表示较晚的分割，混用会把后期格局提前。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-keep-an-early-territory-fill-apart-from-a-division-line.r395-hi1-transfer",
+      "topic": "history.nine-upper-keep-an-early-territory-fill-apart-from-a-division-line",
+      "type": "choice",
+      "prompt": "模拟分期图中，甲乙两城在早期同一帝国底色内，后期分界线从两城间穿过。哪句话能同时保留两期信息？",
+      "options": [
+        "早期即分属两国，后来合并",
+        "早期同在帝国范围，后来分居界线两侧",
+        "两期都必然有一座城迁址",
+        "后期分界能证明早期两城没有交通"
+      ],
+      "correct": 1,
+      "hint": "城址未必移动，变化的是政治分区。",
+      "feedback": "早期底色和后期界线表示两种时间状态，可以解释两城归属关系的变化。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-keep-merchant-route-certainty-distinct-from-political-border-categories.r395-hi1-basic",
+      "topic": "history.nine-upper-keep-merchant-route-certainty-distinct-from-political-border-categories",
+      "type": "choice",
+      "prompt": "模拟商路图用棕线表示商道、绿色边框表示同一时期的政权范围。一条棕线穿过三个绿框。能确认什么？",
+      "options": [
+        "沿线全部由同一政权管辖",
+        "图示商道跨过多个政权的范围",
+        "该时期每天都有车队经过",
+        "三地使用同一种货币"
+      ],
+      "correct": 1,
+      "hint": "图例分别表示交通线和政治边界。",
+      "feedback": "棕线跨越绿框显示路线跨区，不能据此统一沿线的制度与货币。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-keep-merchant-route-certainty-distinct-from-political-border-categories.r395-hi1-transfer",
+      "topic": "history.nine-upper-keep-merchant-route-certainty-distinct-from-political-border-categories",
+      "type": "choice",
+      "prompt": "模拟地图显示一条海路连着两个不同政权的港口。要查某年哪些货物实际沿此线运抵对岸，哪组资料最有力？",
+      "options": [
+        "可匹配船次的起运清单与对岸收货账",
+        "两港之间的直线距离",
+        "两政权边界的颜色",
+        "航线两端港名的拼写"
+      ],
+      "correct": 0,
+      "hint": "路线存在还不能说明某批货物确实到达。",
+      "feedback": "同船次的装运与接收记录可核对货物、年份和运输方向。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-mark-later-historians-names-separately-from-eastern-roman-self-description.r395-hi1-basic",
+      "topic": "history.nine-upper-mark-later-historians-names-separately-from-eastern-roman-self-description",
+      "type": "choice",
+      "prompt": "东罗马帝国居民曾以罗马人自称，后世学者又使用拜占庭这一称呼。若专题栏介绍当时的自我认同，哪个名称应放在首位？",
+      "options": [
+        "后世学者使用的拜占庭命名",
+        "现代馆藏分类号",
+        "罗马人",
+        "现代地图集的分册名"
+      ],
+      "correct": 2,
+      "hint": "先看称呼是谁在什么时代使用的。",
+      "feedback": "当事人的自称反映自我认同，后世研究用语应另作说明。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-mark-later-historians-names-separately-from-eastern-roman-self-description.r395-hi1-transfer",
+      "topic": "history.nine-upper-mark-later-historians-names-separately-from-eastern-roman-self-description",
+      "type": "choice",
+      "prompt": "模拟展签将一枚同时代印章编入现代的拜占庭藏品目录。有人断言印章原文必有拜占庭一词，最该如何核对？",
+      "options": [
+        "只查展览的开幕年份",
+        "根据展柜编号推定原词",
+        "直接把目录标题抄作印文",
+        "单独查看印文释读，区分原字与现代分类"
+      ],
+      "correct": 3,
+      "hint": "编目者命名与物件本身的文字可能有别。",
+      "feedback": "核实印文才能判断当时用词，现代目录名称不能替代原文。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-read-a-medieval-town-dot-as-a-location-before-using-population-evidence.r395-hi1-basic",
+      "topic": "history.nine-upper-read-a-medieval-town-dot-as-a-location-before-using-population-evidence",
+      "type": "choice",
+      "prompt": "模拟城市图以等大黑点标出选入的主要城市，河谷有6点，山地有2点。仅据此可以说什么？",
+      "options": [
+        "所有城市人口相等",
+        "图中河谷标出的城市较多",
+        "山地城市的人口一定更少",
+        "河谷人口恰为山地三倍"
+      ],
+      "correct": 1,
+      "hint": "圆点只标位置，未编码人口。",
+      "feedback": "6与2反映所标城市的数量，城市人口需要另查统计资料。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-read-a-medieval-town-dot-as-a-location-before-using-population-evidence.r395-hi1-transfer",
+      "topic": "history.nine-upper-read-a-medieval-town-dot-as-a-location-before-using-population-evidence",
+      "type": "choice",
+      "prompt": "模拟地图中甲乙丙的城市圆点大小一致，人口簿同年记录依次为1.8万、2.6万、2.1万。若按人口由多到少重画符号，顺序是什么？",
+      "options": [
+        "甲、乙、丙",
+        "三点必须仍然一样大",
+        "乙、丙、甲",
+        "丙、乙、甲"
+      ],
+      "correct": 2,
+      "hint": "用同年人口簿而非旧点径排序。",
+      "feedback": "2.6万大于2.1万，再大于1.8万，对应乙、丙、甲。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-read-the-mali-gold-symbol-as-a-mapmakers-choice-not-a-quantity-table.r395-hi1-basic",
+      "topic": "history.nine-upper-read-the-mali-gold-symbol-as-a-mapmakers-choice-not-a-quantity-table",
+      "type": "choice",
+      "prompt": "一幅历史地图以手持金块的曼萨·穆萨表现马里。研究地图作者如何表现财富时，应记录哪个细节？",
+      "options": [
+        "矿区每年的黄金产量",
+        "市场每日成交的金价",
+        "人物手中的金块",
+        "王室每年收取的税额"
+      ],
+      "correct": 2,
+      "hint": "构图研究看画面中确实呈现的符号。",
+      "feedback": "手持金块是可辨认的绘图选择，图像本身不提供精确经济统计。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-read-the-mali-gold-symbol-as-a-mapmakers-choice-not-a-quantity-table.r395-hi1-transfer",
+      "topic": "history.nine-upper-read-the-mali-gold-symbol-as-a-mapmakers-choice-not-a-quantity-table",
+      "type": "choice",
+      "prompt": "模拟展览中，两幅不同比例的地图都画了持金人物，第二幅人物更大。有人据此称后期产金量加倍。判断前最需要什么？",
+      "options": [
+        "两时期同范围、同单位的产金记录",
+        "比较两张展板的边长",
+        "统计两图上人像的衣饰颜色",
+        "把第二幅地图放大一倍"
+      ],
+      "correct": 0,
+      "hint": "人物图案大小有没有被规定为产量尺度？",
+      "feedback": "图案大小可能由画法和版面决定，比较产金量须另查可比统计。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-separate-a-citizenship-claim-from-a-jury-finding-in-one-city-case.r395-hi1-basic",
+      "topic": "history.nine-upper-separate-a-citizenship-claim-from-a-jury-finding-in-one-city-case",
+      "type": "choice",
+      "prompt": "西蒙案材料中，西蒙主张自己是自由人，陪审团随后表示支持。整理案件过程时，哪一项应单列为当事人的诉求？",
+      "options": [
+        "陪审团作出的身份认定",
+        "现代展签对案件的归类",
+        "后来研究者的评述",
+        "西蒙要求确认自己的自由身份"
+      ],
+      "correct": 3,
+      "hint": "辨认是谁首先提出要求。",
+      "feedback": "诉求由西蒙提出，陪审团随后给出认定，两者的发出者不同。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-separate-a-citizenship-claim-from-a-jury-finding-in-one-city-case.r395-hi1-transfer",
+      "topic": "history.nine-upper-separate-a-citizenship-claim-from-a-jury-finding-in-one-city-case",
+      "type": "choice",
+      "prompt": "模拟史料中，某城陪审记录确认一名织工的自由身份。若要判断同城另一行业人员是否也曾得到类似认定，应补什么？",
+      "options": [
+        "原织工的另一张画像",
+        "这座城市的城门数量",
+        "同城同期另一行业当事人的案件记录",
+        "该织工使用的布料样本"
+      ],
+      "correct": 2,
+      "hint": "研究对象从一个人扩大到了另一个行业。",
+      "feedback": "原记录只涉及一位织工，新增判断应有另一行业的对应个案。",
+      "transfer": true
+    },
+    {
+      "id": "history.nine-upper-track-cross-regional-overlap-without-ordering-two-approximate-events.r395-hi1-basic",
+      "topic": "history.nine-upper-track-cross-regional-overlap-without-ordering-two-approximate-events",
+      "type": "choice",
+      "prompt": "模拟跨区年表中，甲地事件记为公元9世纪，乙地事件记为公元845年。只凭这两条记录，哪项可靠？",
+      "options": [
+        "两事同属9世纪，先后仍待查",
+        "两事必定同年发生",
+        "甲事一定在845年以前",
+        "甲事一定在845年以后"
+      ],
+      "correct": 0,
+      "hint": "一个世纪覆盖许多年份。",
+      "feedback": "845年属于9世纪，甲事可能在它之前或之后，也可能同年。",
+      "transfer": false
+    },
+    {
+      "id": "history.nine-upper-track-cross-regional-overlap-without-ordering-two-approximate-events.r395-hi1-transfer",
+      "topic": "history.nine-upper-track-cross-regional-overlap-without-ordering-two-approximate-events",
+      "type": "choice",
+      "prompt": "模拟年表把甲地活动限定在公元1210至1220年，乙地活动在1240至1250年。怎样说明既保留世纪又交代先后？",
+      "options": [
+        "同属13世纪，所以无法比较",
+        "两者同属13世纪，甲早于乙",
+        "同属12世纪，乙早于甲",
+        "两者活动有十年重合"
+      ],
+      "correct": 1,
+      "hint": "先检查两个区间是否相交。",
+      "feedback": "1220年早于1240年，两个范围不重叠，且都落在公元1201至1300年间。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-compare-dated-organic-intervals-with-overlap.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-compare-dated-organic-intervals-with-overlap",
+      "type": "choice",
+      "prompt": "模拟考古年表给出木片甲公元620至680年、谷粒乙公元650至700年。年代范围重叠在哪段？",
+      "options": [
+        "620至700年",
+        "620至650年",
+        "680至700年",
+        "650至680年"
+      ],
+      "correct": 3,
+      "hint": "重叠区从较晚起点到较早终点。",
+      "feedback": "650至680年同时落入两组估计，不能据此断定两件样品的严格先后。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-compare-dated-organic-intervals-with-overlap.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-compare-dated-organic-intervals-with-overlap",
+      "type": "choice",
+      "prompt": "模拟遗址资料中，甲木件年代为公元310至330年，乙木件为380至400年。有记录说木件可能被重复利用。哪句最严谨？",
+      "options": [
+        "甲木件早于乙，房屋建造次序还需核查",
+        "乙木件比甲木件更早",
+        "甲房一定在310年建成",
+        "两幢房屋一定同年建成"
+      ],
+      "correct": 0,
+      "hint": "材料的年代与它被用来建房的时间可能不同。",
+      "feedback": "样品年代不重叠，甲早乙晚；重复利用意味着建筑事件还要有独立证据。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-compare-grave-groups-under-similar-recording-conditions.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-compare-grave-groups-under-similar-recording-conditions",
+      "type": "choice",
+      "prompt": "模拟墓葬资料均属同一时期，保存完整，登记方法一致。甲区6座墓共出土随葬器物48件，乙区10座共60件。按每墓平均件数怎么比较？",
+      "options": [
+        "甲区比乙区多2件",
+        "两区平均相同",
+        "乙区比甲区多12件",
+        "乙区比甲区多2件"
+      ],
+      "correct": 0,
+      "hint": "两个区域墓数不同，先分别算平均。",
+      "feedback": "甲区每墓8件，乙区每墓6件。总件数较多的一组并非平均件数较多。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-compare-grave-groups-under-similar-recording-conditions.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-compare-grave-groups-under-similar-recording-conditions",
+      "type": "choice",
+      "prompt": "模拟墓地报告比较同一时期的陶器组合。甲区每座都登记碎片和完整器，乙区只登完整器。若要比较每墓完整器数量，先做什么？",
+      "options": [
+        "各挑器物最多的一座代表全区",
+        "从甲区记录中另取完整器，与乙按同一标准比较",
+        "把乙区没登记的碎片一律当作完整器",
+        "甲区直接用所有碎片加完整器"
+      ],
+      "correct": 1,
+      "hint": "登记单位必须能互相对应。",
+      "feedback": "两边都只计完整器，再按相近的保存状况分组，可以避免登记方式造成虚假差别。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-compare-mixed-artistic-features-and-route-evidence.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-compare-mixed-artistic-features-and-route-evidence",
+      "type": "choice",
+      "prompt": "模拟展签写明，一件浮雕采用本地故事，却使用邻区常见的卷叶边饰。哪项观察最能说明这件作品存在不同艺术传统的结合？",
+      "options": [
+        "本地叙事和邻区边饰同时出现",
+        "浮雕保存于同一展厅",
+        "展签印刷了两种文字",
+        "底座最近经过修补"
+      ],
+      "correct": 0,
+      "hint": "比较同一作品里的题材与装饰。",
+      "feedback": "故事与边饰分别对应不同传统，两类特征的并存可用于讨论融合。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-compare-mixed-artistic-features-and-route-evidence.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-compare-mixed-artistic-features-and-route-evidence",
+      "type": "choice",
+      "prompt": "模拟图录中，港城甲和内陆丙都有相似花纹。有人推测花纹经乙镇传入丙。哪项发现最有助于核查乙镇这个中间环节？",
+      "options": [
+        "两处展柜灯光颜色一致",
+        "有日期的工匠行程簿记载从甲经乙至丙并携图样",
+        "两件展品今天由同一家博物馆收藏",
+        "甲丙现代地名读音相近"
+      ],
+      "correct": 1,
+      "hint": "传播路线需要能联系中间地点的记录。",
+      "feedback": "携图样者的行程把人物、图样、时间和中途地点联系起来，比端点风格近似更能检验路径。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-distinguish-a-royal-image-from-city-wide-accounts.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-distinguish-a-royal-image-from-city-wide-accounts",
+      "type": "choice",
+      "prompt": "模拟壁画把统治者画在高台中央，两列人物在下方奉上谷物。仅凭画面适合讨论什么？",
+      "options": [
+        "画中每一袋谷物的确切重量",
+        "画家怎样突出统治者的地位",
+        "每个城镇交粮的法定比例",
+        "全国实际交粮总数"
+      ],
+      "correct": 1,
+      "hint": "观察构图中的高低和人物位置。",
+      "feedback": "高台与中央位置突出身份层次，图像无法代替计量账册。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-distinguish-a-royal-image-from-city-wide-accounts.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-distinguish-a-royal-image-from-city-wide-accounts",
+      "type": "choice",
+      "prompt": "模拟城账中，甲城应交谷物200袋，已收栏填170袋，另有庆典画描绘满载车队。若编制实际收到的谷物统计，应录入多少？",
+      "options": [
+        "200袋",
+        "370袋",
+        "170袋",
+        "30袋"
+      ],
+      "correct": 2,
+      "hint": "把应交、实收与未交数分开。",
+      "feedback": "已收栏直接记录170袋，30袋是账面差额，画中车队不能补作收据。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-keep-two-usefully-concurrent-regional-timelines.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-keep-two-usefully-concurrent-regional-timelines",
+      "type": "choice",
+      "prompt": "模拟年表中，甲地公元前900年左右已有印章，乙地约公元前700年出现相似印章。两条年代最直接支持什么？",
+      "options": [
+        "印章必由甲地直接传给乙地",
+        "现有记录中甲地的印章较早",
+        "乙地印章全部产自甲地",
+        "两地当时使用同一种语言"
+      ],
+      "correct": 1,
+      "hint": "年代可排先后，路线还需要别的资料。",
+      "feedback": "按给出的约数，甲地记录较早，相似和先后不能单独证明来源。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-keep-two-usefully-concurrent-regional-timelines.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-keep-two-usefully-concurrent-regional-timelines",
+      "type": "choice",
+      "prompt": "模拟文明对照表显示，两个相距很远的城市都在公元3世纪使用同样的计量符号。要检验商人是否曾在两地之间传递这种记法，哪项最有帮助？",
+      "options": [
+        "两城在年表中排在相邻两栏",
+        "两地遗址都在现代修过公路",
+        "记载两地商人互相解释符号的同期往来文书",
+        "两枚符号在图册里印成同样大小"
+      ],
+      "correct": 2,
+      "hint": "要找连接双方且提到符号使用的证据。",
+      "feedback": "往来文书能联系具体人物和记法，年代相近只说明两地存在时间上的重叠。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-link-a-fossil-claim-to-a-studied-bone.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-link-a-fossil-claim-to-a-studied-bone",
+      "type": "choice",
+      "prompt": "模拟博物馆卡片写着，1998年发现一件距今约40万年的骨骼化石，2015年首次向公众展出。约40万年对应什么？",
+      "options": [
+        "展览持续的年数",
+        "考古人员发现它的年份",
+        "标本所处年代与今天的大致间隔",
+        "从发现到首次展出的时间"
+      ],
+      "correct": 2,
+      "hint": "把标本年代、发现年和展出年分开。",
+      "feedback": "约40万年是标本年龄估计，1998年和2015年属于现代研究与展陈记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-link-a-fossil-claim-to-a-studied-bone.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-link-a-fossil-claim-to-a-studied-bone",
+      "type": "choice",
+      "prompt": "模拟报告仅公布了牙齿化石照片和发现地点。若要检验复原画中的直立行走姿势，哪项新增资料针对性最强？",
+      "options": [
+        "发现地点的现代邮编",
+        "相关个体骨盆和下肢结构的研究报告",
+        "照片的刊印尺寸",
+        "发掘许可证日期"
+      ],
+      "correct": 1,
+      "hint": "步态与哪些支撑身体的部位关系最直接？",
+      "feedback": "骨盆和下肢结构更能用于研究行走姿势，单张牙齿照片和发现时间不能说明步态。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-preserve-approximate-time-in-two-era-notations.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-preserve-approximate-time-in-two-era-notations",
+      "type": "choice",
+      "prompt": "模拟考古标签甲写距今约6500年，乙写约公元前2500年。录入数据库时，哪两个字段都必须保留？",
+      "options": [
+        "纪年参照和估计性质",
+        "统一改写为公元后的确切年份",
+        "统一删去约字并标成距今",
+        "只保留数字和展柜号"
+      ],
+      "correct": 0,
+      "hint": "年份依据的零点和精度各有含义。",
+      "feedback": "距今与公元前参照点不同，约字表示估计，两项都关系到时间解释。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-preserve-approximate-time-in-two-era-notations.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-preserve-approximate-time-in-two-era-notations",
+      "type": "choice",
+      "prompt": "模拟年表一项记为约公元前1800年，另一项明确为公元前1500年。哪种解说保留了原有精度？",
+      "options": [
+        "两者都精确到某月某日",
+        "前者大约早300年",
+        "前者恰好早300整年",
+        "前者约晚300年"
+      ],
+      "correct": 1,
+      "hint": "公元前年份较大者更早，约数之差仍是约数。",
+      "feedback": "1800与1500相差300，前一个年代为估计，间隔也只能说大约。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-read-covered-regions-and-species-in-farming-map.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-read-covered-regions-and-species-in-farming-map",
+      "type": "choice",
+      "prompt": "模拟早期农业图例规定斜纹表示农业活动区，稻穗表示有稻作记录。某谷地只有斜纹，没有稻穗。应如何读图？",
+      "options": [
+        "该地从未有任何农业",
+        "该地一定只种水稻",
+        "图示该地有农业活动，未单独标出稻作",
+        "该地已经证明不能种稻"
+      ],
+      "correct": 2,
+      "hint": "区域符号和物种符号传递不同信息。",
+      "feedback": "斜纹说明被列入农业区，缺少稻穗符号只能说图上未展示该作物。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-read-covered-regions-and-species-in-farming-map.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-read-covered-regions-and-species-in-farming-map",
+      "type": "choice",
+      "prompt": "模拟农业图只选取每个区域一种代表作物。甲地标出粟，乙地标出稻。要比较两地是否都出现过豆类，最可靠的办法是什么？",
+      "options": [
+        "只比较两地底纹面积",
+        "将粟和稻图标都改作豆类",
+        "据图标缺失断定两地都无豆类",
+        "查两地同阶段完整的作物遗存清单"
+      ],
+      "correct": 3,
+      "hint": "先判断制图时是否省略了其他物种。",
+      "feedback": "每区只展示一种作物，其他作物需查同一时期的完整遗存记录。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-read-indus-site-legend-without-mixing-present-boundaries.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-read-indus-site-legend-without-mixing-present-boundaries",
+      "type": "choice",
+      "prompt": "模拟印度河文明图中，星号标古遗址，浅棕色表示古文明分布区，细灰线是现代国界。哪项最适合定位一处具体遗址？",
+      "options": [
+        "现今国家的面积排名",
+        "灰线的长度",
+        "星号及其旁边的遗址名",
+        "浅棕区的总面积"
+      ],
+      "correct": 2,
+      "hint": "查找单独地点应选点状符号。",
+      "feedback": "星号和注记对应具体遗址，底色与现代界线分别说明区域和今日参照。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-read-indus-site-legend-without-mixing-present-boundaries.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-read-indus-site-legend-without-mixing-present-boundaries",
+      "type": "choice",
+      "prompt": "模拟印度河文明展图中的古文化底色跨过一条现代国界。怎样写图注最合适？",
+      "options": [
+        "两个现代国家在古代已经建立",
+        "古人已经沿这条现代国界分区",
+        "古文化区边缘就是今天的国界",
+        "按今天的定位，图示古文化区分布在界线两侧"
+      ],
+      "correct": 3,
+      "hint": "地图将两个时代的信息叠在一起。",
+      "feedback": "现代线条帮助定位古遗址，不能用来推定古代政治边界或现代国家的成立时间。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-read-labelled-city-sites-without-inferring-network-volume.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-read-labelled-city-sites-without-inferring-network-volume",
+      "type": "choice",
+      "prompt": "模拟古城图规定方块代表城市，圆点代表驿站。谷地有4个方块和7个圆点，高地有5个方块和1个圆点。图上哪个地区标出的城市更多？",
+      "options": [
+        "高地多1座",
+        "高地多4座",
+        "谷地多6座",
+        "谷地多5座"
+      ],
+      "correct": 0,
+      "hint": "只统计图例中代表城市的符号。",
+      "feedback": "谷地4座、高地5座，驿站不能并入古城数。两区面积未知，也不能由此比较密度。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-read-labelled-city-sites-without-inferring-network-volume.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-read-labelled-city-sites-without-inferring-network-volume",
+      "type": "choice",
+      "prompt": "模拟地图显示甲区选录10座大城，乙区标出全部12座城镇。有人据此说乙区城镇密度更高。应补齐哪两项？",
+      "options": [
+        "两图标题字数和出版费用",
+        "地图颜色与装订方式",
+        "两区现代人口和交通票价",
+        "统一城镇收录标准和两区面积"
+      ],
+      "correct": 3,
+      "hint": "密度需要相同的统计对象和面积分母。",
+      "feedback": "大城与全部城镇范围不同，即使口径相同，还要按单位面积计算才可比较。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-read-two-egyptian-map-boundaries-as-date-layers.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-read-two-egyptian-map-boundaries-as-date-layers",
+      "type": "choice",
+      "prompt": "模拟古埃及疆域图用实线圈定早期范围，虚线圈定晚期范围。一处绿洲在实线内、虚线外。按这幅图应怎样登记？",
+      "options": [
+        "仅早期被画入",
+        "仅晚期被画入",
+        "两期都在范围内",
+        "两期均在范围外"
+      ],
+      "correct": 0,
+      "hint": "把两种线型分别与早晚对应。",
+      "feedback": "绿洲在早期实线内，又在晚期虚线外，只有早期符合图示范围。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-read-two-egyptian-map-boundaries-as-date-layers.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-read-two-egyptian-map-boundaries-as-date-layers",
+      "type": "choice",
+      "prompt": "模拟古埃及分期图中，一座古城在公元前1500年和前1300年两幅疆域图上都处在界线以内。要说居间两百年从未改变归属，最需要补什么？",
+      "options": [
+        "两地今天的道路里程",
+        "再复制一张前1300年的地图",
+        "两图上同一城市的字体大小",
+        "两时点之间连续或分期的地方治理记录"
+      ],
+      "correct": 3,
+      "hint": "两个端点不能代表所有中间年份。",
+      "feedback": "两图能证明两个时点的图示状态，中间是否改变仍要用居间资料追踪。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-separate-law-code-and-transaction-frequency.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-separate-law-code-and-transaction-frequency",
+      "type": "choice",
+      "prompt": "模拟古代法规摘要中，规定粮仓租用期满后应归还钥匙。若要知道某月实际归还了几次，首选哪种资料？",
+      "options": [
+        "粮仓墙面的长度",
+        "规定本身出现的次数",
+        "法规的总字数",
+        "该月带日期的钥匙交还登记"
+      ],
+      "correct": 3,
+      "hint": "寻找记载每次具体行为的材料。",
+      "feedback": "条文说明应当怎样做，逐次登记才能统计实际交还的次数。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-separate-law-code-and-transaction-frequency.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-separate-law-code-and-transaction-frequency",
+      "type": "choice",
+      "prompt": "模拟史料中，法典有九条关于船运、三条关于仓储的规定。研究者要判断某港同期哪类业务更频繁，如何比较？",
+      "options": [
+        "只数港口里的仓库",
+        "用条文长短换算每月交易额",
+        "核对同一时期同一港口两类业务的实际办理笔数",
+        "用条文数认定船运恰为仓储三倍"
+      ],
+      "correct": 2,
+      "hint": "制度规定的细密程度不等于活动出现的频率。",
+      "feedback": "用同一范围实际业务记录按次比较，才能回答频率问题，法条数量并非业务量。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-separate-pyramid-construction-date-from-later-ruler-title.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-separate-pyramid-construction-date-from-later-ruler-title",
+      "type": "choice",
+      "prompt": "模拟古埃及展签中，墓室建造年代约为公元前2400年，提到该墓主某一称号的碑文刻于公元前1400年。应如何分栏？",
+      "options": [
+        "两项都写前1400年",
+        "墓室前1400年，碑文约前2400年",
+        "墓室约前2400年，碑文前1400年",
+        "两项都写约前2400年"
+      ],
+      "correct": 2,
+      "hint": "核对年代实际修饰的是建筑还是文字。",
+      "feedback": "建墓与刻碑是不同事件，较晚碑文用的称号不能自动移到建墓时代。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-separate-pyramid-construction-date-from-later-ruler-title.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-separate-pyramid-construction-date-from-later-ruler-title",
+      "type": "choice",
+      "prompt": "模拟展览用近代通用称呼介绍一位古埃及统治者。要进一步声称这也是他生前正式使用的称号，哪种证据最合适？",
+      "options": [
+        "近代展览海报",
+        "后世小说对其称呼",
+        "墓室最近一次维修日期",
+        "任内形成且能确认发文者的自称文书"
+      ],
+      "correct": 3,
+      "hint": "需要当时的人如何称呼自己的记录。",
+      "feedback": "任内文书能核实自称，后来的命名习惯和建筑维护记录不能说明生前用语。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-support-port-and-learning-center-claims-with-different-records.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-support-port-and-learning-center-claims-with-different-records",
+      "type": "choice",
+      "prompt": "模拟古城资料中，有来自多个地区的货物成交记录，也有外地学者到城中讲学的名册。哪项配对合适？",
+      "options": [
+        "两者都只用来估算运费",
+        "两者都只反映农业收成",
+        "讲学名册看贸易，成交记录看授课内容",
+        "成交记录看贸易，讲学名册看知识交流"
+      ],
+      "correct": 3,
+      "hint": "先看每项活动中的人和物。",
+      "feedback": "商品成交属于贸易往来，外地学者授课可为知识交流提供线索。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-support-port-and-learning-center-claims-with-different-records.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-support-port-and-learning-center-claims-with-different-records",
+      "type": "choice",
+      "prompt": "模拟材料记录港城在公元820至840年间有持续的跨地贸易，学者授课簿覆盖835至860年。若要展示两种职能有记录重叠的年份，应选哪段？",
+      "options": [
+        "820至860年全部年份",
+        "835至840年",
+        "841至860年",
+        "820至834年"
+      ],
+      "correct": 1,
+      "hint": "同时落在两份档案覆盖期内才可选。",
+      "feedback": "后一份从835年开始，前一份在840年结束，两份资料共同覆盖这六个年份。",
+      "transfer": true
+    },
+    {
+      "id": "history.pep9-early-civilization-test-an-ancient-calendar-adjustment-against-seasonal-observations.r395-hi1-basic",
+      "topic": "history.pep9-early-civilization-test-an-ancient-calendar-adjustment-against-seasonal-observations",
+      "type": "choice",
+      "prompt": "模拟古历研究把某一季节标志与历表所定日期的偏差记为天数，调整前连续三年相差6、8、10天，调整后为2、3、4天。可观察到什么？",
+      "options": [
+        "所列调整后三年的偏差均较小",
+        "调整前后各年的偏差相同",
+        "调整后每年误差都为零",
+        "调整后三年的偏差逐年减少"
+      ],
+      "correct": 0,
+      "hint": "先看调整前后的数值范围，再看各段内部趋势。",
+      "feedback": "调整后2至4天都低于调整前6至10天，但调整后的偏差仍逐年增加。",
+      "transfer": false
+    },
+    {
+      "id": "history.pep9-early-civilization-test-an-ancient-calendar-adjustment-against-seasonal-observations.r395-hi1-transfer",
+      "topic": "history.pep9-early-civilization-test-an-ancient-calendar-adjustment-against-seasonal-observations",
+      "type": "choice",
+      "prompt": "模拟历表调整后第一年正好对准春季标记。要检验今后十年是否仍基本对准，应怎样选资料？",
+      "options": [
+        "只看编历者是否预言长期有效",
+        "再抄十遍第一年的对照结果",
+        "逐年核对同一地区同一季节标记与历表日期",
+        "改用不同地点各自最早出现的任意节令"
+      ],
+      "correct": 2,
+      "hint": "长期判断需要连续且可比的观察。",
+      "feedback": "保持地点和标记一致，连续核对十年，可以看出是否重新累积偏差。",
+      "transfer": true
+    },
+    {
+      "id": "history.poland-postwar-boundary-map-and-stated-security-motive.r395-hi1-basic",
+      "topic": "history.poland-postwar-boundary-map-and-stated-security-motive",
+      "type": "choice",
+      "prompt": "研究者有两类资料，1937年与1945年波兰边界对照图，以及雅尔塔会议上斯大林关于安全考虑的讲话。要说明边界具体在哪里发生变化，应先读什么？",
+      "options": [
+        "会议发言的排列顺序",
+        "讲话中表达安全考虑的词句",
+        "两期地图对应地点的边界线",
+        "会议场所的座位分布"
+      ],
+      "correct": 2,
+      "hint": "空间位置和公开理由由不同材料提供。",
+      "feedback": "对齐地图上的参照地点可辨认界线变化，讲话更适合研究发言者提出的理由。",
+      "transfer": false
+    },
+    {
+      "id": "history.poland-postwar-boundary-map-and-stated-security-motive.r395-hi1-transfer",
+      "topic": "history.poland-postwar-boundary-map-and-stated-security-motive",
+      "type": "choice",
+      "prompt": "围绕波兰边界变化，某报告把斯大林在雅尔塔会议上表达的安全考虑写成所有与会者唯一的动机。怎样修订更稳妥？",
+      "options": [
+        "删去发言者身份后保留唯一动机的说法",
+        "把地图上的线型当作各方的动机",
+        "把一位发言人的理由改成所有居民的意见",
+        "标明这是斯大林公开提出的一项理由"
+      ],
+      "correct": 3,
+      "hint": "注意发言人是谁，讲话能代表哪些人。",
+      "feedback": "发言能说明本人公开表述的理由，其他参与者的考虑和更广泛的原因还需分别研究。",
+      "transfer": true
+    },
+    {
+      "id": "history.read-a-business-license-for-registered-status-before-checking-actual-business.r395-hi1-basic",
+      "topic": "history.read-a-business-license-for-registered-status-before-checking-actual-business",
+      "type": "choice",
+      "prompt": "模拟旧执照标明核准日期为1986年5月，店铺的第一张留存收款单写着同年8月。编写登记时间一栏，应填什么？",
+      "options": [
+        "1986年5月",
+        "1986年8月",
+        "1986年全年每个月",
+        "只能填收款单保存的年份"
+      ],
+      "correct": 0,
+      "hint": "核准和收款是不同环节。",
+      "feedback": "执照记录核准月份，收款单只能证明保留下来的交易发生在8月。",
+      "transfer": false
+    },
+    {
+      "id": "history.read-a-business-license-for-registered-status-before-checking-actual-business.r395-hi1-transfer",
+      "topic": "history.read-a-business-license-for-registered-status-before-checking-actual-business",
+      "type": "choice",
+      "prompt": "模拟老街资料有一份布店的营业执照，另一份同名商号的账簿来自不同街道。要确定这本账是否反映持照店铺的实际经营，先核对什么？",
+      "options": [
+        "账簿与执照是否放在同一个展柜",
+        "两条街今天是否都有商店",
+        "执照纸张和账簿封面是否同色",
+        "店主、地址变更记录及账期能否与执照对应"
+      ],
+      "correct": 3,
+      "hint": "相同字号未必对应同一家店。",
+      "feedback": "核对经营者、地点变化和时间能排除同名误配，再利用账目研究实际交易。",
+      "transfer": true
+    },
+    {
+      "id": "history.read-a-civic-campaign-illustration-without-inferring-its-audience-or-participation.r395-hi1-basic",
+      "topic": "history.read-a-civic-campaign-illustration-without-inferring-its-audience-or-participation",
+      "type": "choice",
+      "prompt": "模拟文明倡议海报列出排队乘车、爱护花木、保持整洁三项内容。哪些信息可直接从这张海报提取？",
+      "options": [
+        "活动实际参加总人数",
+        "宣传后街区发生的变化幅度",
+        "每天完成服务的小时数",
+        "宣传希望大家做到哪些行为"
+      ],
+      "correct": 3,
+      "hint": "倡议面向未来要做的事。",
+      "feedback": "海报能说明提倡的行为，参加情况和后续效果需要另外的记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.read-a-civic-campaign-illustration-without-inferring-its-audience-or-participation.r395-hi1-transfer",
+      "topic": "history.read-a-civic-campaign-illustration-without-inferring-its-audience-or-participation",
+      "type": "choice",
+      "prompt": "模拟社区周报说发出倡议卡300张，志愿服务现场有64个签到人次，其中8人各参加两次，其余每人一次。实际签到多少人？",
+      "options": [
+        "56人",
+        "300人",
+        "64人",
+        "72人"
+      ],
+      "correct": 0,
+      "hint": "把重复参加者多出来的一次扣除。",
+      "feedback": "64人次中有8次属于同一人再次参加，去重得到56人。发卡数不等于参加人数。",
+      "transfer": true
+    },
+    {
+      "id": "history.read-coastal-marks-without-filling-the-inland-on-greek-map.r395-hi1-basic",
+      "topic": "history.read-coastal-marks-without-filling-the-inland-on-greek-map",
+      "type": "choice",
+      "prompt": "模拟历史海岸图沿岸画短线，图例注明为有定居记录的岸段，未标内陆范围。看见一段连续短线，能怎样解读？",
+      "options": [
+        "这段沿岸有定居记录",
+        "内陆肯定无人居住",
+        "整个内陆都由沿岸居民控制",
+        "短线的纸面粗细就是村庄宽度"
+      ],
+      "correct": 0,
+      "hint": "核对图例限定的地理对象。",
+      "feedback": "符号记录的是岸段，既没有划出内陆边界，也不能用缺少标记否定内陆居民。",
+      "transfer": false
+    },
+    {
+      "id": "history.read-coastal-marks-without-filling-the-inland-on-greek-map.r395-hi1-transfer",
+      "topic": "history.read-coastal-marks-without-filling-the-inland-on-greek-map",
+      "type": "choice",
+      "prompt": "模拟商站图在海边标一个港口，研究者想判断定居点是否沿河深入内陆50千米。哪项补证最合适？",
+      "options": [
+        "港口当年的潮汐时刻",
+        "原图在展板上放大的倍数",
+        "海岸图上港口圆点的直径",
+        "沿河不同距离、同期且有定位的聚落遗址记录"
+      ],
+      "correct": 3,
+      "hint": "从岸边扩大到内陆，需要内陆位置的资料。",
+      "feedback": "带距离和年代的沿河遗址可核查同期定居范围，港口标记本身不能说明纵深。",
+      "transfer": true
+    },
+    {
+      "id": "history.read-roman-festival-days-without-inventing-public-expense.r395-hi1-basic",
+      "topic": "history.read-roman-festival-days-without-inventing-public-expense",
+      "type": "choice",
+      "prompt": "模拟城邦账目中，节庆从20天延长到25天，两年公共支出总额未载。哪项能计算出来？",
+      "options": [
+        "节庆日数增加25%",
+        "节庆开支增加25%",
+        "每天花费下降20%",
+        "全部财政收入增加5%"
+      ],
+      "correct": 0,
+      "hint": "只给出天数时，能求哪种增长率？",
+      "feedback": "增加5天，占原来20天的四分之一。活动日数不能直接换算成开支。",
+      "transfer": false
+    },
+    {
+      "id": "history.read-roman-festival-days-without-inventing-public-expense.r395-hi1-transfer",
+      "topic": "history.read-roman-festival-days-without-inventing-public-expense",
+      "type": "choice",
+      "prompt": "模拟财政表显示，甲年节庆支出18万、公共收入120万，乙年节庆支出20万、公共收入200万。按支出占收入比例比较，哪项正确？",
+      "options": [
+        "乙年比甲年高5个百分点",
+        "甲年比乙年高5个百分点",
+        "两年占比相同",
+        "乙年比甲年高2个百分点"
+      ],
+      "correct": 1,
+      "hint": "每年的费用都除以当年的收入。",
+      "feedback": "甲年占15%，乙年占10%。乙年支出金额更大，但在收入中占比更低。",
+      "transfer": true
+    },
+    {
+      "id": "history.read-two-legend-layers-without-merging-a-port-symbol-into-an-open-zone.r395-hi1-basic",
+      "topic": "history.read-two-legend-layers-without-merging-a-port-symbol-into-an-open-zone",
+      "type": "choice",
+      "prompt": "模拟沿海开放图中，星号表示经济特区，圆点表示开放城市，边框内的文字表示经济开放区。图中有两颗星、五个圆点、三个区域框。开放城市栏应填多少？",
+      "options": [
+        "2个",
+        "10个",
+        "3个",
+        "5个"
+      ],
+      "correct": 3,
+      "hint": "先找到与指定类别相符的符号。",
+      "feedback": "开放城市只按圆点登记，经济特区和区域框另列。",
+      "transfer": false
+    },
+    {
+      "id": "history.read-two-legend-layers-without-merging-a-port-symbol-into-an-open-zone.r395-hi1-transfer",
+      "topic": "history.read-two-legend-layers-without-merging-a-port-symbol-into-an-open-zone",
+      "type": "choice",
+      "prompt": "模拟开放地图中，甲区内有A、B两座开放城市，乙区内有C城，后期又在甲区增加D城，两区范围未变。两期城市数和区域数怎样变化？",
+      "options": [
+        "城市由2增至3，区域仍为3",
+        "城市由3增至4，区域仍为2",
+        "城市仍为3，区域由2增至3",
+        "城市由3增至4，区域也增至4"
+      ],
+      "correct": 1,
+      "hint": "在已有区域里新增点位是否等于增加区域？",
+      "feedback": "D是甲区内新增的城市点，原有两个区域没有分拆，区域数保持不变。",
+      "transfer": true
+    },
+    {
+      "id": "history.record-a-peer-objection-with-evidence-and-revise-the-exact-historical-claim.r395-hi1-basic",
+      "topic": "history.record-a-peer-objection-with-evidence-and-revise-the-exact-historical-claim",
+      "type": "choice",
+      "prompt": "模拟历史论坛上，报告称某商号连续营业十年，听众指出现有账页只覆盖其中六年。核对后确实没有另外四年的记录，怎样修改？",
+      "options": [
+        "因为有缺页，六年的记录也全部无效",
+        "继续写连续营业十年，无需说明",
+        "另外四年一定停业",
+        "现存账页能证实所列六年的经营活动"
+      ],
+      "correct": 3,
+      "hint": "区分缺证和已经证实未发生。",
+      "feedback": "保留六年有据可查的经营活动，同时撤回连续十年的过度概括，不能把缺页当作停业。",
+      "transfer": false
+    },
+    {
+      "id": "history.record-a-peer-objection-with-evidence-and-revise-the-exact-historical-claim.r395-hi1-transfer",
+      "topic": "history.record-a-peer-objection-with-evidence-and-revise-the-exact-historical-claim",
+      "type": "choice",
+      "prompt": "模拟报告把展览参观数写成800名不同观众。论坛有人指出统计表单位是人次，复核又发现重复入场。怎样留下修改记录？",
+      "options": [
+        "改为800人次，注明原表含重复入场",
+        "删除单位，只保留800",
+        "自行把800除以2写400人",
+        "改为800名首次入场者"
+      ],
+      "correct": 0,
+      "hint": "修改应针对质疑中的具体统计单位。",
+      "feedback": "原表计人次，不能直接当作去重人数；注明原因能使读者复核这次修订。",
+      "transfer": true
+    },
+    {
+      "id": "history.saharan-barrier-claim-relative-contact-with-caravan-counterevidence.r395-hi1-basic",
+      "topic": "history.saharan-barrier-claim-relative-contact-with-caravan-counterevidence",
+      "type": "choice",
+      "prompt": "一份解释强调撒哈拉沙漠阻碍往来，另一份材料记录了商队穿越沙漠贸易。两者合读，哪句更合适？",
+      "options": [
+        "有地理障碍就不可能存在贸易",
+        "既有商队就说明沙漠毫无影响",
+        "一次通行能证明各地联系同样频繁",
+        "自然条件可增加通行困难，但未完全隔绝交流"
+      ],
+      "correct": 3,
+      "hint": "区分通行困难和完全不通。",
+      "feedback": "商队往来可以反驳绝对隔绝，仍容许存在时间、成本和路线方面的限制。",
+      "transfer": false
+    },
+    {
+      "id": "history.saharan-barrier-claim-relative-contact-with-caravan-counterevidence.r395-hi1-transfer",
+      "topic": "history.saharan-barrier-claim-relative-contact-with-caravan-counterevidence",
+      "type": "choice",
+      "prompt": "模拟商队账册中，跨沙漠路线每月平均2趟，另一条路线每月平均8趟。若主张差异全由沙漠造成，还应优先核对哪些条件？",
+      "options": [
+        "两份账册的封面颜色",
+        "两条路线名称的字数",
+        "两线长度、市场需求及记录是否同样完整",
+        "现代展厅中地图的位置"
+      ],
+      "correct": 2,
+      "hint": "先排查地形以外也会改变通行次数的原因。",
+      "feedback": "需求、距离和漏记都可能影响账中趟数，不能仅凭次数差异认定单一成因。",
+      "transfer": true
+    },
+    {
+      "id": "history.separate-a-reform-decision-problem-statement-from-observed-efficiency-results.r395-hi1-basic",
+      "topic": "history.separate-a-reform-decision-problem-statement-from-observed-efficiency-results",
+      "type": "choice",
+      "prompt": "模拟改革文件把设备闲置列作现有问题，提出明年提高利用率。哪项应放进文件的问题诊断栏？",
+      "options": [
+        "已实现利用率提高",
+        "明年一定完成指标",
+        "设备存在闲置现象",
+        "新增产量已经全部售出"
+      ],
+      "correct": 2,
+      "hint": "注意现状、目标与结果的时间差。",
+      "feedback": "设备闲置属于对当时问题的描述，提高利用率是后续目标。",
+      "transfer": false
+    },
+    {
+      "id": "history.separate-a-reform-decision-problem-statement-from-observed-efficiency-results.r395-hi1-transfer",
+      "topic": "history.separate-a-reform-decision-problem-statement-from-observed-efficiency-results",
+      "type": "choice",
+      "prompt": "模拟厂史中，改革前某车间每月可用机时1000小时、实际开机600小时，改革后可用1200小时、实际开机840小时。按实际除以可用计算，利用率怎样变化？",
+      "options": [
+        "由60%升至84%",
+        "由70%降至60%",
+        "保持60%",
+        "由60%升至70%"
+      ],
+      "correct": 3,
+      "hint": "两期可用机时不同，分别计算。",
+      "feedback": "前期600除以1000为60%，后期840除以1200为70%，实际提高10个百分点。",
+      "transfer": true
+    },
+    {
+      "id": "history.separate-a-school-commemorative-calendar-from-enrollment-and-local-delivery-records.r395-hi1-basic",
+      "topic": "history.separate-a-school-commemorative-calendar-from-enrollment-and-local-delivery-records",
+      "type": "choice",
+      "prompt": "模拟教育史资料有教师节表彰会节目单、教育改革意见、某县新生登记表。要介绍当年教师节安排的活动，最适合用哪份？",
+      "options": [
+        "三份资料的总页数",
+        "县新生登记表",
+        "表彰会节目单",
+        "教育改革意见"
+      ],
+      "correct": 2,
+      "hint": "按事件选直接记录活动内容的材料。",
+      "feedback": "节目单能核对庆祝活动的安排，文件和登记表分别记录政策与入学情况。",
+      "transfer": false
+    },
+    {
+      "id": "history.separate-a-school-commemorative-calendar-from-enrollment-and-local-delivery-records.r395-hi1-transfer",
+      "topic": "history.separate-a-school-commemorative-calendar-from-enrollment-and-local-delivery-records",
+      "type": "choice",
+      "prompt": "模拟档案中，某县发出改革通知后，新生登记人数从900增至990。要进一步判断当地适龄儿童入学比例是否提高，缺哪组数字？",
+      "options": [
+        "两年同范围适龄儿童总数及其中入学人数",
+        "学校宣传栏的数量",
+        "教师节参加表彰会的人数",
+        "通知的印刷份数"
+      ],
+      "correct": 0,
+      "hint": "登记人数增加可能只是适龄人口变多。",
+      "feedback": "要把各年已入学的适龄儿童与本年适龄总数对照，单看登记人数无法比较比例。",
+      "transfer": true
+    },
+    {
+      "id": "history.separate-a-technology-education-argument-from-evidence-that-an-industry-adopted-it.r395-hi1-basic",
+      "topic": "history.separate-a-technology-education-argument-from-evidence-that-an-industry-adopted-it",
+      "type": "choice",
+      "prompt": "模拟科技教育展中，研究中心公开一项节能设计，企业代表参加了发布会。要说明设计已用于生产，应补什么？",
+      "options": [
+        "工厂注明技术名称与投用日期的生产记录",
+        "发布会听众座位表",
+        "研究中心成立周年海报",
+        "设计者出席会议的车票"
+      ],
+      "correct": 0,
+      "hint": "了解了成果和用上了成果有区别。",
+      "feedback": "生产记录能核对具体技术何时投入使用，参会仅能证明接触过介绍。",
+      "transfer": false
+    },
+    {
+      "id": "history.separate-a-technology-education-argument-from-evidence-that-an-industry-adopted-it.r395-hi1-transfer",
+      "topic": "history.separate-a-technology-education-argument-from-evidence-that-an-industry-adopted-it",
+      "type": "choice",
+      "prompt": "模拟技术推广史显示，一个行业登记企业200家，其中30家提交技术使用记录，其余未调查。哪项结论有证据？",
+      "options": [
+        "全行业正好只有15%采用",
+        "至少15%的登记企业已有采用记录",
+        "全部企业都已因技术而增产",
+        "其他170家确定拒绝采用"
+      ],
+      "correct": 1,
+      "hint": "已核实样本可给出下限，未调查者情况未知。",
+      "feedback": "30除以200为15%，这是已能确认的比例，实际采用率还可能更高。",
+      "transfer": true
+    },
+    {
+      "id": "history.separate-athenian-eligibility-payment-and-attendance-records.r395-hi1-basic",
+      "topic": "history.separate-athenian-eligibility-payment-and-attendance-records",
+      "type": "choice",
+      "prompt": "模拟城邦大会规定到会者有资格领取津贴。本次签到95人，实际领款80人。若统计签到人数，应记多少？",
+      "options": [
+        "80人",
+        "95人",
+        "15人",
+        "175人"
+      ],
+      "correct": 1,
+      "hint": "到会登记和领取款项分别计数。",
+      "feedback": "95人留下到会记录，80人是领款数，不能用领款人数替代签到人数。",
+      "transfer": false
+    },
+    {
+      "id": "history.separate-athenian-eligibility-payment-and-attendance-records.r395-hi1-transfer",
+      "topic": "history.separate-athenian-eligibility-payment-and-attendance-records",
+      "type": "choice",
+      "prompt": "模拟大会记录显示，津贴调整前有资格者300人，到会120人；调整后有资格者400人，到会160人。按到会比例，能作何判断？",
+      "options": [
+        "津贴使所有人都到会",
+        "调整后比例提高一倍",
+        "两次均为40%，未见比例上升",
+        "到会人数多40人，比例就高40个百分点"
+      ],
+      "correct": 2,
+      "hint": "两次有资格者总数发生了变化。",
+      "feedback": "120除以300和160除以400均为40%。到会人数增加，比例未变，更不能单凭两次记录推定原因。",
+      "transfer": true
+    },
+    {
+      "id": "history.separate-map-date-extent-and-change-when-reading-empire-legend.r395-hi1-basic",
+      "topic": "history.separate-map-date-extent-and-change-when-reading-empire-legend",
+      "type": "choice",
+      "prompt": "模拟历史图用蓝线标公元600年疆界，橙线标公元750年疆界。一座城在蓝线外、橙线内。哪句表述准确？",
+      "options": [
+        "600年已在界内，750年在界外",
+        "按图示，750年在界内，600年在界外",
+        "两年均在界外",
+        "可精确确定该城在601年改隶"
+      ],
+      "correct": 1,
+      "hint": "图上只有两个带年份的截面。",
+      "feedback": "线型与位置说明两个年份的归属，不能确定中间哪一年发生变化。",
+      "transfer": false
+    },
+    {
+      "id": "history.separate-map-date-extent-and-change-when-reading-empire-legend.r395-hi1-transfer",
+      "topic": "history.separate-map-date-extent-and-change-when-reading-empire-legend",
+      "type": "choice",
+      "prompt": "模拟边界图显示，甲镇在两次绘图间改隶。若要核实居民使用的书写语言是否也改变，首选什么？",
+      "options": [
+        "同一镇改隶前后的日常往来信件和契据",
+        "相邻山峰的海拔",
+        "两次地图的界线粗细",
+        "后一张地图的制图者国籍"
+      ],
+      "correct": 0,
+      "hint": "空间归属改变并不直接记载居民怎样写字。",
+      "feedback": "同地前后形成的日常文书能展示实际用语，地图主要提供比较的时间与位置。",
+      "transfer": true
+    },
+    {
+      "id": "history.separate-roman-founding-symbol-from-dated-settlement-evidence.r395-hi1-basic",
+      "topic": "history.separate-roman-founding-symbol-from-dated-settlement-evidence",
+      "type": "choice",
+      "prompt": "模拟古城展览中，传说把建城归于一对兄弟，考古层中发现约公元前700年的房屋遗迹。哪句说明最稳妥？",
+      "options": [
+        "传说证明房屋恰在某日建成",
+        "发现房屋就能确定最初建城者身份",
+        "遗迹证明两兄弟的姓名都准确",
+        "遗迹支持当地约在该时已有居住活动"
+      ],
+      "correct": 3,
+      "hint": "房屋遗迹最直接证明哪类人类活动？",
+      "feedback": "房屋和年代可支持当时存在居住活动，传说中的具体人物需要其他证据。",
+      "transfer": false
+    },
+    {
+      "id": "history.separate-roman-founding-symbol-from-dated-settlement-evidence.r395-hi1-transfer",
+      "topic": "history.separate-roman-founding-symbol-from-dated-settlement-evidence",
+      "type": "choice",
+      "prompt": "模拟展厅的壁画表现古代建城故事，署款表明画作完成于公元1600年。展签应怎样区别两个年代？",
+      "options": [
+        "以1600年标画作完成，另列故事所述时代",
+        "按故事年代给壁画断代",
+        "把1600年定为古城初建年",
+        "认定画家在现场目击了建城"
+      ],
+      "correct": 0,
+      "hint": "艺术品的制作时间和故事背景不一定相同。",
+      "feedback": "署款可说明画作的完成时间，故事描绘的事件年代要另据材料核查。",
+      "transfer": true
+    },
+    {
+      "id": "history.separate-voting-record-from-enactment-in-a-reopened-assembly.r395-hi2-basic",
+      "topic": "history.separate-voting-record-from-enactment-in-a-reopened-assembly",
+      "type": "choice",
+      "prompt": "模拟议事簿中，镇议会先定周二开集，再议改为周四。只有这两条记录，能确认什么？",
+      "options": [
+        "镇政府取消了集市。",
+        "周四已实际开集。",
+        "商贩拒绝开集。",
+        "镇议会修改了集日安排。"
+      ],
+      "correct": 3,
+      "hint": "分清定下日期和如期开集。",
+      "feedback": "再议记载了决定改变，尚无当天实际营业的记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.separate-voting-record-from-enactment-in-a-reopened-assembly.r395-hi2-transfer",
+      "topic": "history.separate-voting-record-from-enactment-in-a-reopened-assembly",
+      "type": "choice",
+      "prompt": "模拟档案中，校委会原定订报十份，复议增至十五份。账单已付十五份，收发簿仅签收十二份。哪项判断准确？",
+      "options": [
+        "收发员私藏三份。",
+        "初议决定从未调整。",
+        "实际收齐十五份。",
+        "按复议数付款，签收与付款相差三份。"
+      ],
+      "correct": 3,
+      "hint": "核对决定、支付和签收三个环节。",
+      "feedback": "复议与付款都是十五份，签收少三份，差额原因还需查证。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-1937-civilian-relief-platform-and-implementation.r395-hi2-basic",
+      "topic": "history.survey-upper-1937-civilian-relief-platform-and-implementation",
+      "type": "choice",
+      "prompt": "1937年救济提案资料摘要提到劳苦人民及受影响的小手工业者。编制拟救济对象索引时应收录哪项？",
+      "options": [
+        "处境受影响的小手工业者",
+        "负责抄录提案的人",
+        "所有签收救济品的人",
+        "后来收藏文件的人"
+      ],
+      "correct": 0,
+      "hint": "找被提议帮助的一方。",
+      "feedback": "小手工业者属于提案考虑的群体，收录时不应把拟议对象写成实际领取者。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-1937-civilian-relief-platform-and-implementation.r395-hi2-transfer",
+      "topic": "history.survey-upper-1937-civilian-relief-platform-and-implementation",
+      "type": "choice",
+      "prompt": "对照1937年救济提案和模拟地方材料。提案涉及小手工业者，某镇仅存两位鞋匠的领物签条。哪种说明合适？",
+      "options": [
+        "两份签条证明全国完成发放。",
+        "可举两位鞋匠领物的例子，全镇覆盖程度仍待查。",
+        "提案只救济鞋匠。",
+        "全镇小手工业者均已领到。"
+      ],
+      "correct": 1,
+      "hint": "个案能否代表所有拟救济者？",
+      "feedback": "提案说明考虑范围，签条支持两个个案，尚无受影响总人数和完整领取资料。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-1945-table-range-vs-date-and-chapter-index.r395-hi2-basic",
+      "topic": "history.survey-upper-1945-table-range-vs-date-and-chapter-index",
+      "type": "choice",
+      "prompt": "年表摘要将中共七大的会期记作1945年4月至6月。数据库要求填写确切闭幕日，仅据此怎样处理？",
+      "options": [
+        "填会期中点。",
+        "保留会期，闭幕日留待核实。",
+        "填6月30日。",
+        "填4月1日。"
+      ],
+      "correct": 1,
+      "hint": "月份范围能否直接提供日号？",
+      "feedback": "会期止于6月不能推得具体日，直接填月末会制造并不存在的精度。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-1945-table-range-vs-date-and-chapter-index.r395-hi2-transfer",
+      "topic": "history.survey-upper-1945-table-range-vs-date-and-chapter-index",
+      "type": "choice",
+      "prompt": "1945年时间卡中，重庆谈判开始记在8月底，日本签署投降书记在9月2日。能得出哪项结论？",
+      "options": [
+        "一定相隔三天。",
+        "可排先后，不能准确算出间隔天数。",
+        "连先后也无法区分。",
+        "一定相隔两天。"
+      ],
+      "correct": 1,
+      "hint": "先看月份，再看是否都有日号。",
+      "feedback": "8月底早于9月2日，但没有确切起日，无法只据两卡计算准确天数。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-1949-peace-draft-signature-and-execution.r395-hi2-basic",
+      "topic": "history.survey-upper-1949-peace-draft-signature-and-execution",
+      "type": "choice",
+      "prompt": "资料摘要指出，1949年北平和谈中代表拟成和平协定文本，南京国民政府拒绝签字。校对“双方已正式签约”，应改动哪处？",
+      "options": [
+        "改为双方已执行全部条款。",
+        "只删去“正式”二字。",
+        "改为代表形成文本，南京国民政府未签字。",
+        "改为没有举行任何谈判。"
+      ],
+      "correct": 2,
+      "hint": "拟成文本不等于完成签署。",
+      "feedback": "拒绝签字排除了签约说法，却不否定和谈及文本形成。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-1949-peace-draft-signature-and-execution.r395-hi2-transfer",
+      "topic": "history.survey-upper-1949-peace-draft-signature-and-execution",
+      "type": "choice",
+      "prompt": "整理1949年和平谈判材料，某目录只列“协定文本一份”。另有说明南京国民政府未签字。若展览按程序分柜，这份文本应如何陈列？",
+      "options": [
+        "只要题名有协定就放入生效文件柜。",
+        "按已执行项目陈列。",
+        "放在文本形成阶段，说明未完成签署。",
+        "删除所有文本形成记录。"
+      ],
+      "correct": 2,
+      "hint": "文件名称和程序状态分别核对。",
+      "feedback": "有文本能说明起草或议定已有成果，题名本身不能推翻未签署的说明。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-1954-constitution-article-function-index.r395-hi2-basic",
+      "topic": "history.survey-upper-1954-constitution-article-function-index",
+      "type": "choice",
+      "prompt": "1954年宪法索引摘要中，第二十二条涉及国家立法权，第二十三条涉及全国人大代表构成。查代表由哪些方面选出，先看哪条？",
+      "options": [
+        "第二十二条",
+        "仅查宪法标题",
+        "第二十三条",
+        "两条都只谈程序日期"
+      ],
+      "correct": 2,
+      "hint": "分清机构职权和组成。",
+      "feedback": "代表从哪些方面选出属于构成问题，索引指向第二十三条。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-1954-constitution-article-function-index.r395-hi2-transfer",
+      "topic": "history.survey-upper-1954-constitution-article-function-index",
+      "type": "choice",
+      "prompt": "档案卡给出1954年宪法第二十二条涉及国家立法权，第二十三条涉及代表构成。另有某次会议签到页。哪项证据配对适当？",
+      "options": [
+        "第二十三条列明当天缺席的人。",
+        "签到页决定国家立法权归属。",
+        "签到页可以代替两条宪法正文。",
+        "法定立法权查第二十二条，当天签到人员查签到页。"
+      ],
+      "correct": 3,
+      "hint": "把法律规定与会议当天的情况分开。",
+      "feedback": "职权用当时条文核对，个人出席情况属于具体会议记录的范围。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-1982-two-institutions-and-two-time-rows.r395-hi2-basic",
+      "topic": "history.survey-upper-1982-two-institutions-and-two-time-rows",
+      "type": "choice",
+      "prompt": "年表摘要列1982年9月召开中共十二大，12月全国人大会议通过新修改的宪法。哪项纠正了“十二大通过新修改宪法”的误记？",
+      "options": [
+        "把十二大移到12月就行。",
+        "通过该宪法的是12月的全国人大会议。",
+        "将两项都记在9月。",
+        "两场会议是同一机构的两种称呼。"
+      ],
+      "correct": 1,
+      "hint": "找与“通过”直接相连的机构。",
+      "feedback": "9月和12月的会议主体不同，不能仅凭年份相同合并行动。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-1982-two-institutions-and-two-time-rows.r395-hi2-transfer",
+      "topic": "history.survey-upper-1982-two-institutions-and-two-time-rows",
+      "type": "choice",
+      "prompt": "有两张1982年展签，一张写9月中共十二大，一张写12月全国人大会议通过新修改宪法。检索“全国人大形成的制度文件”时应如何筛选？",
+      "options": [
+        "保留12月通过宪法的记录。",
+        "删除文件形成机关。",
+        "把十二大也列作全国人大。",
+        "只选月份较早的会议。"
+      ],
+      "correct": 0,
+      "hint": "先按机构过滤，再看动作和文种。",
+      "feedback": "12月记录同时满足全国人大和通过制度文件两项条件，9月记录的会议机构不符。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-863-proposal-approval-and-result-register.r395-hi2-basic",
+      "topic": "history.survey-upper-863-proposal-approval-and-result-register",
+      "type": "choice",
+      "prompt": "863计划资料标记1986年3月科学家建议、11月研究计划获批。若只展出3月材料，展柜标题选什么？",
+      "options": [
+        "成果验收",
+        "计划的倡议",
+        "正式批准的时间",
+        "项目全面完成"
+      ],
+      "correct": 1,
+      "hint": "看科学家当时做了哪一步。",
+      "feedback": "3月材料直接对应建议提出，批准另在11月，更不能据此宣告成果完成。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-863-proposal-approval-and-result-register.r395-hi2-transfer",
+      "topic": "history.survey-upper-863-proposal-approval-and-result-register",
+      "type": "choice",
+      "prompt": "模拟研究档案将863计划某项任务的批准件和首次进度报告并列。报告称已完成前两项测试中的第一项。可作何判断？",
+      "options": [
+        "两项均已通过验收。",
+        "任务已有实施记录，全部测试是否完成未知。",
+        "批准时所有测试已结束。",
+        "没有执行任务。"
+      ],
+      "correct": 1,
+      "hint": "比较进度报告的范围和整项任务。",
+      "feedback": "完成第一项是执行证据，尚不足以证明第二项完成或整体验收通过。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-ancient-table-calendar-origin-and-estimates.r395-hi2-basic",
+      "topic": "history.survey-upper-ancient-table-calendar-origin-and-estimates",
+      "type": "choice",
+      "prompt": "模拟年表列“距今约八千年”和“公元前八百年”。编辑把两条都写成公元前年份且删去“约”，主要问题是什么？",
+      "options": [
+        "只改了数字字体。",
+        "两条都太精确，必须全部改成世纪。",
+        "距今和公元前本来就同义。",
+        "混淆时间起算方式，并丢掉估计性质。"
+      ],
+      "correct": 3,
+      "hint": "看数字前的标记承担什么作用。",
+      "feedback": "距今和公元前采用不同参照，约数还有不确定性，不能直接改写为确切纪年。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-ancient-table-calendar-origin-and-estimates.r395-hi2-transfer",
+      "topic": "history.survey-upper-ancient-table-calendar-origin-and-estimates",
+      "type": "choice",
+      "prompt": "模拟考古卡写甲层距今约五千年至四千年，乙层距今约三千年，两者基准相同。哪项比较恰当？",
+      "options": [
+        "按估计范围，甲层早于乙层。",
+        "甲层确切形成于公元前5000年。",
+        "甲层恰好延续一千整年。",
+        "乙层比甲层更早。"
+      ],
+      "correct": 0,
+      "hint": "距同一基准越远，年代越早。",
+      "feedback": "甲层的估计区间整体更早，约数和区间都不能直接写成精确形成日或确切时长。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-art-copy-and-visible-feature-attribution.r395-hi2-basic",
+      "topic": "history.survey-upper-art-copy-and-visible-feature-attribution",
+      "type": "choice",
+      "prompt": "模拟图录标明“后人摹本，画中三人围坐”。哪项图像观察可以直接登记？",
+      "options": [
+        "原作必定保存完好。",
+        "这件摹本呈现三人围坐的构图。",
+        "可断定摹写者就是原作者。",
+        "可由人数确定原作年代。"
+      ],
+      "correct": 1,
+      "hint": "限定到手头看到的那件作品。",
+      "feedback": "可见构图属于这件摹本，原件的保存状况、作者身份和年代需另证。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-art-copy-and-visible-feature-attribution.r395-hi2-transfer",
+      "topic": "history.survey-upper-art-copy-and-visible-feature-attribution",
+      "type": "choice",
+      "prompt": "模拟目录中，甲是壁画原址照片，乙是据壁画绘制的线描摹稿。两者都有舞者，只有照片能见红色衣纹。如何比较？",
+      "options": [
+        "把摹稿当作另一处原址。",
+        "比较舞姿轮廓，颜色说明限定在照片可见范围。",
+        "线描没有红色，原壁画一定无红色。",
+        "两件合计证明有两座洞窟。"
+      ],
+      "correct": 1,
+      "hint": "线描选择保留哪些信息？",
+      "feedback": "轮廓在两件材料中可对读，线描未保留色彩，不能由此否定照片所见。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-beiyang-1914-documents-and-retrospective-account.r395-hi2-basic",
+      "topic": "history.survey-upper-beiyang-1914-documents-and-retrospective-account",
+      "type": "choice",
+      "prompt": "模拟资料中，某年公文规定新办公程序，十年后办事员回忆自己初次照办时十分紧张。追问个人体验优先选哪项？",
+      "options": [
+        "公文中的程序编号",
+        "办事员回忆",
+        "当年的机构名录",
+        "公文的印章样式"
+      ],
+      "correct": 1,
+      "hint": "分清要查的是制度还是心情。",
+      "feedback": "回忆可说明个人如何看待经历，公文直接说明的是正式要求。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-beiyang-1914-documents-and-retrospective-account.r395-hi2-transfer",
+      "topic": "history.survey-upper-beiyang-1914-documents-and-retrospective-account",
+      "type": "choice",
+      "prompt": "1914年制度史索引中，甲为当年关于政府组织的公文，乙为后来追记当年失望心情的文章。怎样填“形成时间”和“所述时期”？",
+      "options": [
+        "乙按后来成文时间登记，所述时期另记1914年。",
+        "乙两栏必定都填1914年。",
+        "用乙的心情反推公文每条措辞。",
+        "把甲也改成乙的成文日期。"
+      ],
+      "correct": 0,
+      "hint": "写作时间不一定是经历发生的时间。",
+      "feedback": "回顾文字形成在后，却能叙述此前体验，两个时间字段应各自保留。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-beiyang-liang-constitution-label-vs-practice.r395-hi2-basic",
+      "topic": "history.survey-upper-beiyang-liang-constitution-label-vs-practice",
+      "type": "choice",
+      "prompt": "梁启超有关宪政的诘问可概括为，改变政治名号后，实际运行如何得到保证？这要求研究者继续检查什么？",
+      "options": [
+        "相关制度是否真正按程序运行。",
+        "照片的装裱年代。",
+        "名号用了几个字。",
+        "印刷字体是否统一。"
+      ],
+      "correct": 0,
+      "hint": "问句关注政治名号以外的内容。",
+      "feedback": "诘问将注意力转向制度实施条件，只变名称不能证明程序已经实行。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-beiyang-liang-constitution-label-vs-practice.r395-hi2-transfer",
+      "topic": "history.survey-upper-beiyang-liang-constitution-label-vs-practice",
+      "type": "choice",
+      "prompt": "沿梁启超区分政治名号与制度实况的思路，模拟档案中章程要求公开议程，某月十次会议只有六次留下公开凭证。如何评述？",
+      "options": [
+        "另四次一定从未公开。",
+        "有章程就无需查会议资料。",
+        "十次必然全部公开。",
+        "六次有公开凭证，其余四次公开与否仍待查。"
+      ],
+      "correct": 3,
+      "hint": "欠缺凭证和查明没有实行不同。",
+      "feedback": "章程规定应做什么，六次凭证支持对应实践，其余情况不能用规定或缺档直接替代。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-cai-hesen-published-argument-and-leasehold-record.r395-hi2-basic",
+      "topic": "history.survey-upper-cai-hesen-published-argument-and-leasehold-record",
+      "type": "choice",
+      "prompt": "目录标有蔡和森1921年在《新青年》发表的文章和后人撰写的思想史概述。要核查蔡和森当时怎样解释马克思主义，先查什么？",
+      "options": [
+        "杂志的现代广告",
+        "重印本的销售价格",
+        "后人拟写的章节标题",
+        "对应卷期中署名文章的完整上下文"
+      ],
+      "correct": 3,
+      "hint": "找观点发表时的文本。",
+      "feedback": "当年刊文最接近该次公开表达，后人概述可作线索，不能代替原文语境。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-cai-hesen-published-argument-and-leasehold-record.r395-hi2-transfer",
+      "topic": "history.survey-upper-cai-hesen-published-argument-and-leasehold-record",
+      "type": "choice",
+      "prompt": "模拟藏书记录显示某校藏有刊登蔡和森文章的《新青年》，入藏章时间晚于文章发表二十年。对此怎样表述？",
+      "options": [
+        "可证该册后来入藏，不能由此证明发表当年学生已经读到。",
+        "文章发表时全校都读过。",
+        "文章只在入藏那年发表。",
+        "有馆藏即可证明读者接受其观点。"
+      ],
+      "correct": 0,
+      "hint": "区分出版、入藏、阅读和认同。",
+      "feedback": "入藏有自己的时间和机构，具体读者的接触及态度需要借阅记录或读书笔记等另证。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-constitutional-day-and-code-type-timeline.r395-hi2-basic",
+      "topic": "history.survey-upper-constitutional-day-and-code-type-timeline",
+      "type": "choice",
+      "prompt": "法制史资料卡列2014年设立国家宪法日、2020年通过民法典。检索法典通过年份应选哪个？",
+      "options": [
+        "两条都只是校内纪念活动",
+        "2020年",
+        "2014年",
+        "两个年份都是通过年"
+      ],
+      "correct": 1,
+      "hint": "核对“设立”与“通过”的宾语。",
+      "feedback": "2014年的行动是设立纪念日，2020年对应民法典通过。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-constitutional-day-and-code-type-timeline.r395-hi2-transfer",
+      "topic": "history.survey-upper-constitutional-day-and-code-type-timeline",
+      "type": "choice",
+      "prompt": "模拟展览把“2014年设立国家宪法日”和“2020年通过民法典”都归入纪念日设立。如何修订？",
+      "options": [
+        "把两项都编入民法典实施案例。",
+        "分列纪念日设立与法典通过，分别保留时间和文种。",
+        "改记两部宪法通过。",
+        "保留同一事件号，仅改年份。"
+      ],
+      "correct": 1,
+      "hint": "同属法制史不代表行动性质相同。",
+      "feedback": "设立纪念日与通过法典是不同的制度活动，应保留各自文书性质。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-construction-disruption-rectification-timeline-distinct.r395-hi2-basic",
+      "topic": "history.survey-upper-construction-disruption-rectification-timeline-distinct",
+      "type": "choice",
+      "prompt": "模拟地方年表记1967年某校停课，另记某厂部分车间停工。哪种摘要范围准确？",
+      "options": [
+        "分别记录学校停课和部分车间停工。",
+        "该市全部学校和工厂均停摆。",
+        "某校因车间停工而停课。",
+        "该厂所有车间一直停工。"
+      ],
+      "correct": 0,
+      "hint": "注意“某校”和“部分”限定了范围。",
+      "feedback": "两条记录面向不同对象，不能扩大为全市情况，也没有说明两者的因果联系。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-construction-disruption-rectification-timeline-distinct.r395-hi2-transfer",
+      "topic": "history.survey-upper-construction-disruption-rectification-timeline-distinct",
+      "type": "choice",
+      "prompt": "研究1975年整顿，模拟资料有甲厂整顿方案和乙校复课表。要核对甲厂生产有没有恢复，怎样补证？",
+      "options": [
+        "把整顿方案当成实际产量。",
+        "只查甲厂厂名来历。",
+        "核查甲厂整顿前后同类产品的月产量和开工日志。",
+        "直接采用乙校出勤率。"
+      ],
+      "correct": 2,
+      "hint": "证据要与工厂及生产结果直接相关。",
+      "feedback": "同厂连续生产资料可描述前后变化，学校记录与工厂方案都不能代替生产实况。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-construction-period-opener-sort-domains.r395-hi2-basic",
+      "topic": "history.survey-upper-construction-period-opener-sort-domains",
+      "type": "choice",
+      "prompt": "模拟档案整理1949—1978年材料，甲为1954年宪法条文，乙为某钢厂产量年报。分别放入哪栏？",
+      "options": [
+        "两项都放宪法制定",
+        "两项都放工业产量",
+        "经济建设、制度建设",
+        "制度建设、经济建设"
+      ],
+      "correct": 3,
+      "hint": "同一时段还要辨认材料主题。",
+      "feedback": "宪法条文体现制度规定，钢厂产量反映工业生产，不能只凭时期归成一类。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-construction-period-opener-sort-domains.r395-hi2-transfer",
+      "topic": "history.survey-upper-construction-period-opener-sort-domains",
+      "type": "choice",
+      "prompt": "模拟馆藏包括1960年企业生产表、同年地方机构设置文件和1985年企业扩建记录。研究1949—1978年制度与生产变化，应怎样选？",
+      "options": [
+        "把机构文件当作企业开工证明。",
+        "把三件都作为1960年产量。",
+        "只保留1985年的扩建记录。",
+        "前两项分栏，扩建记录另作后续资料。"
+      ],
+      "correct": 3,
+      "hint": "先按时段，再按内容筛选。",
+      "feedback": "两件1960年材料在范围内但主题不同，1985年记录超出时段，不能回填早期情况。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-democratic-parties-formation-date-vs-meeting-date.r395-hi2-basic",
+      "topic": "history.survey-upper-democratic-parties-formation-date-vs-meeting-date",
+      "type": "choice",
+      "prompt": "1945年纪事分别写中国民主同盟召开全国代表会议、中国民主建国会成立。哪一条能直接用于标注组织成立时间？",
+      "options": [
+        "中国民主建国会成立这一条",
+        "中国民主同盟召开会议这一条",
+        "两条都能证明各自成立",
+        "两条都属于机构解散"
+      ],
+      "correct": 0,
+      "hint": "选事件动词明确指向组织创建的一项。",
+      "feedback": "召开会议是组织活动，不能直接当作成立；后一条明示了民建成立。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-democratic-parties-formation-date-vs-meeting-date.r395-hi2-transfer",
+      "topic": "history.survey-upper-democratic-parties-formation-date-vs-meeting-date",
+      "type": "choice",
+      "prompt": "模拟年表记某团体3月通过创立决议，10月以团体名义刊发教育主张。研究公开表达时点，应怎样做？",
+      "options": [
+        "把10月记为这份主张刊发时间，3月另列组织创立。",
+        "将团体和文章都记作同年10月创立。",
+        "把3月当作这份主张一定已发表的日期。",
+        "把10月当作团体首次成立。"
+      ],
+      "correct": 0,
+      "hint": "分开组织建立与某文发表两个动作。",
+      "feedback": "成立后可以多次发表主张，具体文章的发表应按相应的刊发记录登记。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-diplomacy-1978-2001-type-and-date.r395-hi2-basic",
+      "topic": "history.survey-upper-diplomacy-1978-2001-type-and-date",
+      "type": "choice",
+      "prompt": "模拟档案题要为“甲乙两国宣布正式建立外交关系”。最贴切的分类是什么？",
+      "options": [
+        "地方商会成立",
+        "国内立法",
+        "多边会议",
+        "双边建交"
+      ],
+      "correct": 3,
+      "hint": "关注宣布建立的是哪种关系。",
+      "feedback": "材料明示两国正式建立外交关系，不能只因两方参与就推定签订了其他条约。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-diplomacy-1978-2001-type-and-date.r395-hi2-transfer",
+      "topic": "history.survey-upper-diplomacy-1978-2001-type-and-date",
+      "type": "choice",
+      "prompt": "模拟会议日程显示七国召开会议，休会时其中两国签署一项交通条约。怎样编目？",
+      "options": [
+        "条约自动由七国共同签署。",
+        "会议按多边活动登记，交通条约按两国签约另记。",
+        "删除会议，只记录条约。",
+        "所有会议都归为建交。"
+      ],
+      "correct": 1,
+      "hint": "两个活动的参与主体数量不同。",
+      "feedback": "会议背景不能扩大签约主体，分项保留才能区分多边场合和双边行动。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-division-and-exchange-as-parallel-unit-themes.r395-hi2-basic",
+      "topic": "history.survey-upper-division-and-exchange-as-parallel-unit-themes",
+      "type": "choice",
+      "prompt": "模拟分期图显示同一年代有数个政权，另有某河谷新开水渠的记载。两项并读可说明什么？",
+      "options": [
+        "一次开渠证明全国经济同步增长。",
+        "政权并立即所有生产停顿。",
+        "政治并立时期局部仍有开发活动。",
+        "水渠直接消除了政权边界。"
+      ],
+      "correct": 2,
+      "hint": "分别核对政治格局与地方经济证据。",
+      "feedback": "图示政权并存，开渠说明一个地区的生产建设，两项可以同时成立。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-division-and-exchange-as-parallel-unit-themes.r395-hi2-transfer",
+      "topic": "history.survey-upper-division-and-exchange-as-parallel-unit-themes",
+      "type": "choice",
+      "prompt": "模拟材料为同期政权分界图、异地学者往来书信、两地集市交易簿。研究分裂时期的文化交流，最直接的组合是什么？",
+      "options": [
+        "把每笔买卖都算成学术讨论。",
+        "只凭边界断定无文化往来。",
+        "按边界长度推算交流人数。",
+        "用书信核学者联系，用分界图说明时空背景。"
+      ],
+      "correct": 3,
+      "hint": "要验证人与人思想联系，先看谁给谁写了什么。",
+      "feedback": "书信可指向具体交流，地图辅助定位，交易簿首先反映经济活动。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-dynastic-table-overlap-and-parallel-rows.r395-hi2-basic",
+      "topic": "history.survey-upper-dynastic-table-overlap-and-parallel-rows",
+      "type": "choice",
+      "prompt": "模拟政权表中甲起于910年终于970年，乙起于950年终于990年。哪一年两者同时存在？",
+      "options": [
+        "900年",
+        "920年",
+        "980年",
+        "960年"
+      ],
+      "correct": 3,
+      "hint": "同一个年份要落在两段时间内。",
+      "feedback": "960年既晚于乙建立又早于甲终结，符合两条记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-dynastic-table-overlap-and-parallel-rows.r395-hi2-transfer",
+      "topic": "history.survey-upper-dynastic-table-overlap-and-parallel-rows",
+      "type": "choice",
+      "prompt": "模拟时段为甲1000—1060年、乙1040—1100年、丙1080—1120年。哪种并存判断准确？",
+      "options": [
+        "三者同时存在于1050年。",
+        "甲乙及乙丙分别重叠，三者没有共同年份。",
+        "甲丙有共同年份。",
+        "三者完全首尾相接。"
+      ],
+      "correct": 1,
+      "hint": "逐对核对起止，再找三行公共部分。",
+      "feedback": "甲结束后丙才建立，尽管乙分别与两者重合，仍不存在三者同期。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-early-industry-retrospective-and-verifiable-indicators.r395-hi2-basic",
+      "topic": "history.survey-upper-early-industry-retrospective-and-verifiable-indicators",
+      "type": "choice",
+      "prompt": "模拟回忆称某地棉纱产量翻番。要核实这一变化，优先调取哪项？",
+      "options": [
+        "两个不同年份的服装颜色目录",
+        "后来厂门的高度",
+        "工人对食堂的回忆",
+        "同地同口径两个年份的棉纱产量表"
+      ],
+      "correct": 3,
+      "hint": "产量比较要固定产品、地域和单位。",
+      "feedback": "只有可比的产量数据能检验翻番，个人回忆可提示待查问题。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-early-industry-retrospective-and-verifiable-indicators.r395-hi2-transfer",
+      "topic": "history.survey-upper-early-industry-retrospective-and-verifiable-indicators",
+      "type": "choice",
+      "prompt": "模拟报表中某厂年产量由200吨增至300吨，同期产值由40万元增至80万元。如何校正“产量翻番”的回顾？",
+      "options": [
+        "产量和产值均翻番。",
+        "产量增长50%，产值翻番。",
+        "产量未变，只有价格变化。",
+        "产量增长100吨就等于增长100%。"
+      ],
+      "correct": 1,
+      "hint": "分别计算实物量和金额的增幅。",
+      "feedback": "产量增加100吨，占原来200吨的一半。产值由40万到80万才是原来的两倍。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-early-prc-laws-entries-and-promulgation.r395-hi2-basic",
+      "topic": "history.survey-upper-early-prc-laws-entries-and-promulgation",
+      "type": "choice",
+      "prompt": "1950年法律目录列4月的婚姻法、6月的土地改革法。哪份目录项适合研究当时家庭婚姻制度？",
+      "options": [
+        "两项都是家庭调查表",
+        "两项都只涉及耕地",
+        "6月土地改革法",
+        "4月婚姻法"
+      ],
+      "correct": 3,
+      "hint": "用法律题名确定涉及的问题。",
+      "feedback": "婚姻法对应婚姻制度，土地改革法处理不同领域的问题。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-early-prc-laws-entries-and-promulgation.r395-hi2-transfer",
+      "topic": "history.survey-upper-early-prc-laws-entries-and-promulgation",
+      "type": "choice",
+      "prompt": "档案目录列1950年6月土地改革法，模拟地方清册另有当年9月某村土地登记。做双线年表时怎样安排？",
+      "options": [
+        "全国法规到9月才出现。",
+        "该村在6月必然完成全部登记。",
+        "将村清册改为婚姻登记。",
+        "6月记全国法规节点，9月记该村登记。"
+      ],
+      "correct": 3,
+      "hint": "区分规定形成与地方记录形成。",
+      "feedback": "法律目录说明全国性文件时间，村清册只说明当地这次登记，二者不宜合并。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-eighteenth-congress-and-exhibition-dates.r395-hi2-basic",
+      "topic": "history.survey-upper-eighteenth-congress-and-exhibition-dates",
+      "type": "choice",
+      "prompt": "2012年活动索引有十八大报告和11月29日参观国家博物馆《复兴之路》展览的记录。研究展览现场活动应先查哪份？",
+      "options": [
+        "后来的年度统计",
+        "博物馆建筑预算",
+        "11月29日参观记录",
+        "大会报告目录"
+      ],
+      "correct": 2,
+      "hint": "先定位活动发生的场合。",
+      "feedback": "参观记录直接对应展览现场，报告与参观虽在同年却有各自的形成场合。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-eighteenth-congress-and-exhibition-dates.r395-hi2-transfer",
+      "topic": "history.survey-upper-eighteenth-congress-and-exhibition-dates",
+      "type": "choice",
+      "prompt": "编辑把2012年十八大报告与《复兴之路》展览参观活动中的相关表述都标作大会发言。怎样校订？",
+      "options": [
+        "逐项核对报告文本和展览活动记录，分记场合。",
+        "同年表述不必核对出处。",
+        "两项一律改成展品说明。",
+        "参观活动也算大会全体会议。"
+      ],
+      "correct": 0,
+      "hint": "同一主题可以出现在不同场合。",
+      "feedback": "会议文件与展览活动记录各有出处，只有逐项查核才能避免把现场讲话归错地点。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-end-table-date-resolution-announcements-and-decisions.r395-hi2-basic",
+      "topic": "history.survey-upper-end-table-date-resolution-announcements-and-decisions",
+      "type": "choice",
+      "prompt": "模拟近现代年表三条分别记为1912年、1919年5月、1949年10月1日。哪条可以直接标在日历的具体一天？",
+      "options": [
+        "1949年10月1日这一条",
+        "1912年这一条",
+        "三条都能精确到日",
+        "1919年5月这一条"
+      ],
+      "correct": 0,
+      "hint": "识别年月日是否齐全。",
+      "feedback": "只有第三条给出完整年月日。年份或月份本身无法指向唯一一天。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-end-table-date-resolution-announcements-and-decisions.r395-hi2-transfer",
+      "topic": "history.survey-upper-end-table-date-resolution-announcements-and-decisions",
+      "type": "choice",
+      "prompt": "模拟纪事中，甲刊在1921年7月创刊，乙社在1921年7月15日成立。只按这两条能确定什么？",
+      "options": [
+        "甲一定晚于乙。",
+        "甲一定先于乙。",
+        "同月发生，先后仍待考。",
+        "甲乙必定同日。"
+      ],
+      "correct": 2,
+      "hint": "一个月包含15日前后的多个日期。",
+      "feedback": "甲的日期尚未细到日，无法判断它在15日前、后还是当天。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-erlitou-assemblage-and-textual-attribution.r395-hi2-basic",
+      "topic": "history.survey-upper-erlitou-assemblage-and-textual-attribution",
+      "type": "choice",
+      "prompt": "模拟发掘记录列出房址、灰坑和陶片，整理者据器形提出某文化归属。哪项是解释而非出土物记录？",
+      "options": [
+        "发现房址",
+        "采集陶片",
+        "文化归属判断",
+        "发现灰坑"
+      ],
+      "correct": 2,
+      "hint": "区分实地所见与分类判断。",
+      "feedback": "文化归属需要研究者把器形等材料进行比较，是基于遗存作出的解释。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-erlitou-assemblage-and-textual-attribution.r395-hi2-transfer",
+      "topic": "history.survey-upper-erlitou-assemblage-and-textual-attribution",
+      "type": "choice",
+      "prompt": "模拟遗址有成排房址和一件刻字陶片，陶片只辨出数字。若要写“某首领下令建城”，证据还缺什么？",
+      "options": [
+        "房址照片的现代装裱纸",
+        "遗址导览票价",
+        "能联系人物、修建行为和年代的可靠记录",
+        "更多没有地点的数字"
+      ],
+      "correct": 2,
+      "hint": "文字存在不等于写明了所需内容。",
+      "feedback": "房址可证建筑遗存，数字未指明谁组织修建，人物和事件的联系仍缺证。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-first-world-war-chinese-workers-photo-scope.r395-hi2-basic",
+      "topic": "history.survey-upper-first-world-war-chinese-workers-photo-scope",
+      "type": "choice",
+      "prompt": "模拟华工史材料有一张十二人合影和当批人员名册。合影本身能直接说明什么？",
+      "options": [
+        "当批华工必定只有十二人。",
+        "每人的全程工作经历。",
+        "镜头中有十二名合影者。",
+        "所有人都来自同一村庄。"
+      ],
+      "correct": 2,
+      "hint": "先限定在照片可见范围。",
+      "feedback": "合影只给被摄者及画面信息，批次规模和籍贯须看名册等材料。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-first-world-war-chinese-workers-photo-scope.r395-hi2-transfer",
+      "topic": "history.survey-upper-first-world-war-chinese-workers-photo-scope",
+      "type": "choice",
+      "prompt": "模拟档案中某批华工名册有120行，其中5行与前列编号和姓名完全相同，核实为重复抄录，其余各不重复。怎样写人数？",
+      "options": [
+        "120条记录，去重后115人。",
+        "120人，同名同号也必是两人。",
+        "合影未入镜者都应剔除。",
+        "有5条重复就完全不能用名册。"
+      ],
+      "correct": 0,
+      "hint": "区分登记行数和实际人数。",
+      "feedback": "确认重复的5行只应计一次，120减5得115，照片取景范围不能替代名册。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-founding-publication-date-and-ceremony-date.r395-hi2-basic",
+      "topic": "history.survey-upper-founding-publication-date-and-ceremony-date",
+      "type": "choice",
+      "prompt": "资料卡有1949年开国大典影像和1950年刊有代国歌的书影。要核对代国歌在该书中的印刷版面，应用什么？",
+      "options": [
+        "后来制作的座位模型",
+        "典礼场地示意图",
+        "大典现场人群影像",
+        "1950年书影"
+      ],
+      "correct": 3,
+      "hint": "要看版面，应找出版物本身。",
+      "feedback": "书影保留该次刊印的版式，大典现场影像不能代替书页证据。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-founding-publication-date-and-ceremony-date.r395-hi2-transfer",
+      "topic": "history.survey-upper-founding-publication-date-and-ceremony-date",
+      "type": "choice",
+      "prompt": "模拟编目把1950年刊载代国歌的书页标成“开国大典当天印制”，理由是它与1949年典礼同柜。哪项处理妥当？",
+      "options": [
+        "用今天展览开幕日替代出版年。",
+        "撤去当天印制的说明，按书的出版信息标年。",
+        "同柜物件一律同年。",
+        "把开国大典改记为1950年。"
+      ],
+      "correct": 1,
+      "hint": "注意同一展览主题可容纳不同时期的实物。",
+      "feedback": "同柜不能证明同期印制，书页的时间应据版本核对，典礼另有自己的日期。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-han-poetry-and-technology-record-weights.r395-hi2-basic",
+      "topic": "history.survey-upper-han-poetry-and-technology-record-weights",
+      "type": "choice",
+      "prompt": "模拟汉代史材料中，甲是描写远行思乡的诗赋，乙是抄录造纸步骤的技术条目。研究文学表达的离乡感受应先用哪项？",
+      "options": [
+        "甲，分析诗赋如何描写思乡。",
+        "乙，推断所有人的乡愁。",
+        "甲，推算纸张销量。",
+        "乙，统计步骤数。"
+      ],
+      "correct": 0,
+      "hint": "找直接表达情绪的材料。",
+      "feedback": "诗赋可呈现文学书写中的感受，技术条目主要描述方法，不能据此统计社会情绪。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-han-poetry-and-technology-record-weights.r395-hi2-transfer",
+      "topic": "history.survey-upper-han-poetry-and-technology-record-weights",
+      "type": "choice",
+      "prompt": "模拟材料中一条技术记载说明纸张制作有所改进，另有三个地点出土同一时期的纸本文书。能怎样推进传播研究？",
+      "options": [
+        "技术一经改进，所有地区必然立刻普及。",
+        "分别核实出土地点和年代，说明这些地点已有用纸实例。",
+        "仅按文书字体判断发明者住址。",
+        "三个地点可代表全部人口。"
+      ],
+      "correct": 1,
+      "hint": "区分技术出现和各地使用。",
+      "feedback": "定年明确的纸本文书能支持具体地点的使用，普及程度还要扩大材料范围。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-han-transition-register-chronology-distinct-actions.r395-hi2-basic",
+      "topic": "history.survey-upper-han-transition-register-chronology-distinct-actions",
+      "type": "choice",
+      "prompt": "纪年摘要为公元9年王莽改国号为新，23年其政权被推翻，25年刘秀建立东汉。哪项应作为新朝终结节点？",
+      "options": [
+        "公元23年",
+        "公元9年",
+        "公元25年",
+        "公元前23年"
+      ],
+      "correct": 0,
+      "hint": "找与结束相应的事件动词。",
+      "feedback": "23年政权被推翻对应新朝终结，9年和25年分别涉及两个政权建立。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-han-transition-register-chronology-distinct-actions.r395-hi2-transfer",
+      "topic": "history.survey-upper-han-transition-register-chronology-distinct-actions",
+      "type": "choice",
+      "prompt": "时间卡列新朝终于公元23年，东汉始于公元25年。一件模拟地方契据只知作于公元24年。怎样标注较稳妥？",
+      "options": [
+        "一定是新朝建立当年签订。",
+        "一定由东汉中央颁发。",
+        "把24年直接改作25年。",
+        "处在两节点之间，当地具体行政归属须另核。"
+      ],
+      "correct": 3,
+      "hint": "契据年代位于哪两个年份之间？",
+      "feedback": "24年在23年以后、25年以前，不能强归到前后政权，更不能据年份推知签发机构。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-hegemon-lists-shared-and-disputed-names.r395-hi2-basic",
+      "topic": "history.survey-upper-hegemon-lists-shared-and-disputed-names",
+      "type": "choice",
+      "prompt": "模拟两位史家的入选名单，甲列林、周、钱，乙列周、吴、林。哪组为两份名单共有？",
+      "options": [
+        "钱、吴",
+        "吴、林",
+        "林、周",
+        "周、钱"
+      ],
+      "correct": 2,
+      "hint": "不要只看名次，要逐名核对。",
+      "feedback": "林和周都出现两次，钱仅见于甲，吴仅见于乙。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-hegemon-lists-shared-and-disputed-names.r395-hi2-transfer",
+      "topic": "history.survey-upper-hegemon-lists-shared-and-disputed-names",
+      "type": "choice",
+      "prompt": "模拟史家甲按学术成就选人，乙按地方治理选人，同一人物只见于甲。如何解释缺席？",
+      "options": [
+        "未入选即可认定毫无贡献。",
+        "先比较评选标准，再查人物事迹是否符合乙的范围。",
+        "未入乙名单证明此人不存在。",
+        "甲名单必定抄错。"
+      ],
+      "correct": 1,
+      "hint": "名单由不同筛选条件形成。",
+      "feedback": "差异可能来自选取标准，不能只凭一个名单未收便否认人物或全部贡献。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-hongkong-macao-base-year-and-growth-metric.r395-hi2-basic",
+      "topic": "history.survey-upper-hongkong-macao-base-year-and-growth-metric",
+      "type": "choice",
+      "prompt": "模拟港澳经济表中，香港某指标十年累计增20%，澳门同指标年均增3%。可直接说20%高于3%所以香港增长更快吗？",
+      "options": [
+        "可以，百分号相同就能比较。",
+        "不可，累计增幅与年均率需先统一。",
+        "不可，因为百分数永远不能比较。",
+        "可以，累计值一定是年增长率。"
+      ],
+      "correct": 1,
+      "hint": "核对数字表示一年还是整个时期。",
+      "feedback": "两个比率的时间含义不同，要转成相同区间的同类指标才能评价增速。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-hongkong-macao-base-year-and-growth-metric.r395-hi2-transfer",
+      "topic": "history.survey-upper-hongkong-macao-base-year-and-growth-metric",
+      "type": "choice",
+      "prompt": "模拟同口径指数中，香港由100升到130，澳门由200升到240，起止年份相同。哪项能区分增加点数与累计增幅？",
+      "options": [
+        "香港多增点数且增幅较大。",
+        "澳门累计增幅40%。",
+        "澳门增加的点数更多，香港累计增幅较大。",
+        "两地增长率相等。"
+      ],
+      "correct": 2,
+      "hint": "增幅要除以各自基期值。",
+      "feedback": "香港增30点即30%，澳门增40点即20%。点数差和相对增幅给出不同排序。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-huaxia-retrospective-gloss-and-period-evidence.r395-hi2-basic",
+      "topic": "history.survey-upper-huaxia-retrospective-gloss-and-period-evidence",
+      "type": "choice",
+      "prompt": "某个春秋战国时期称呼有唐代学者的解释。只就这条唐代注解，最能确认什么？",
+      "options": [
+        "战国各地都有相同自称。",
+        "这位唐代学者怎样理解该称呼。",
+        "春秋时所有人用法完全相同。",
+        "注解由春秋时当事人写成。"
+      ],
+      "correct": 1,
+      "hint": "看解释文字形成于何时。",
+      "feedback": "唐代注解是后出的理解，不能直接替代早期不同地区的当事材料。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-huaxia-retrospective-gloss-and-period-evidence.r395-hi2-transfer",
+      "topic": "history.survey-upper-huaxia-retrospective-gloss-and-period-evidence",
+      "type": "choice",
+      "prompt": "模拟语词档案有战国简牍原句、唐代释义和现代译文。要判断战国某地实际怎样使用该词，怎样取证？",
+      "options": [
+        "先核简牍的出土地、断代和原句，再借后世释义辅助解释。",
+        "忽略简牍形成地点。",
+        "把唐代注解标为战国原话。",
+        "只用现代译词反推战国语境。"
+      ],
+      "correct": 0,
+      "hint": "先找与研究时地最接近的用例。",
+      "feedback": "早期简牍中的具体用例是直接线索，唐注和现代译文分别体现后来的阐释。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-hundred-flowers-categories-and-cited-conditions.r395-hi2-basic",
+      "topic": "history.survey-upper-hundred-flowers-categories-and-cited-conditions",
+      "type": "choice",
+      "prompt": "1956年相关讲话把艺术领域的多样发展与学术领域的不同观点讨论分别说明。模拟活动中，两组学者围绕古城年代互相论证，应归哪栏？",
+      "options": [
+        "剧目统计",
+        "艺术风格展演",
+        "观众人数统计",
+        "学术争鸣"
+      ],
+      "correct": 3,
+      "hint": "判断活动主要在讨论论点还是呈现作品。",
+      "feedback": "讨论古城断代需要史料和论证，属于学术问题上的不同观点交流。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-hundred-flowers-categories-and-cited-conditions.r395-hi2-transfer",
+      "topic": "history.survey-upper-hundred-flowers-categories-and-cited-conditions",
+      "type": "choice",
+      "prompt": "按1956年有关艺术与学术的分类，模拟戏剧节展示三种舞台风格，另开研讨会讨论戏剧起源。哪项归档恰当？",
+      "options": [
+        "两项都只按演出场次统计。",
+        "同属戏剧就不能分栏。",
+        "戏剧起源讨论就是另一场舞台演出。",
+        "舞台风格归艺术多样，起源论争归学术讨论。"
+      ],
+      "correct": 3,
+      "hint": "同一主题下的活动方式可能不同。",
+      "feedback": "舞台展示呈现艺术风格，研讨会比较历史解释，应按活动内容区分。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-inquiry-activity-from-individual-review-to-group-brief.r395-hi2-basic",
+      "topic": "history.survey-upper-inquiry-activity-from-individual-review-to-group-brief",
+      "type": "choice",
+      "prompt": "小组拟研究旧城车站搬迁。以下模拟个人资料卡，哪张便于组员回查？",
+      "options": [
+        "1932年城北站平面图，市档案馆藏，图号甲7。",
+        "据说车站搬过家。",
+        "有人印过交通资料。",
+        "一张很老的车站图。"
+      ],
+      "correct": 0,
+      "hint": "核对年代、地点和可追溯出处。",
+      "feedback": "第一张给出时间、地点、保管机构和编号，便于他人找到原件复核。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-inquiry-activity-from-individual-review-to-group-brief.r395-hi2-transfer",
+      "topic": "history.survey-upper-inquiry-activity-from-individual-review-to-group-brief",
+      "type": "choice",
+      "prompt": "模拟项目有两期同尺度城区地图和一批商铺登记。哪份小组提纲最方便互评？",
+      "options": [
+        "每人选最喜欢的颜色制作封面。",
+        "甲标两期街道变化，乙核同街商铺，丙按图号和登记日期复查对应关系。",
+        "只报告大家投入了多久。",
+        "先写定商铺增加一倍，再删去不同数字。"
+      ],
+      "correct": 1,
+      "hint": "分工是否围绕同一问题并能复核？",
+      "feedback": "地图和登记有共同空间对象，复查步骤及出处明确，可检验街道与商铺变化的联系。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-international-protective-supplies-and-recipient-units.r395-hi2-basic",
+      "topic": "history.survey-upper-international-protective-supplies-and-recipient-units",
+      "type": "choice",
+      "prompt": "模拟物资交流表截至5月31日列口罩800只、防护服90件。怎样抄录保留原计量信息？",
+      "options": [
+        "口罩90件，防护服800只。",
+        "全年共890套。",
+        "防护服与口罩合计890只。",
+        "截至5月31日，口罩800只，防护服90件。"
+      ],
+      "correct": 3,
+      "hint": "注意日期、物品和量词的对应关系。",
+      "feedback": "两类物品分别以只、件计，且数据有截止日，不能改为全年成套数量。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-international-protective-supplies-and-recipient-units.r395-hi2-transfer",
+      "topic": "history.survey-upper-international-protective-supplies-and-recipient-units",
+      "type": "choice",
+      "prompt": "模拟同一接收地累计表，4月底收到口罩500只、防护服30件，5月底为620只、40件。无调减和口径变化，5月新增多少？",
+      "options": [
+        "口罩120只，防护服10件。",
+        "口罩620只，防护服40件。",
+        "防护服120件，口罩10只。",
+        "口罩1120只，防护服70件。"
+      ],
+      "correct": 0,
+      "hint": "同类累计量分别相减。",
+      "feedback": "口罩620减500为120只，防护服40减30为10件，月末累计不是当月新增。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-jianzhen-kukai-carriers-and-local-evidence.r395-hi2-basic",
+      "topic": "history.survey-upper-jianzhen-kukai-carriers-and-local-evidence",
+      "type": "choice",
+      "prompt": "材料摘要记鉴真东渡后在日本活动，空海到长安求法并携典籍返回日本。哪项直接对应空海的返程？",
+      "options": [
+        "从唐朝携典籍返回日本。",
+        "鉴真在日本的营建活动。",
+        "由日本首次抵达长安。",
+        "空海从未离开长安。"
+      ],
+      "correct": 0,
+      "hint": "明确人物、行进方向和携带物。",
+      "feedback": "空海来到长安与携书回日本是两个方向的行程，返程对应后者。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-jianzhen-kukai-carriers-and-local-evidence.r395-hi2-transfer",
+      "topic": "history.survey-upper-jianzhen-kukai-carriers-and-local-evidence",
+      "type": "choice",
+      "prompt": "制作唐代交流展，甲项记鉴真及弟子在日本参与建筑活动，乙项记空海从长安带回典籍。哪种比较有证据？",
+      "options": [
+        "带回典籍说明当地人人都读过。",
+        "两人出发地点和身份经历完全相同。",
+        "所有日本建筑都出自鉴真之手。",
+        "两项都体现文化传递，媒介分别有营建实践和典籍。"
+      ],
+      "correct": 3,
+      "hint": "分别辨认活动和载体，不扩大接受范围。",
+      "feedback": "材料呈现不同的文化交流方式，不能据个人活动直接计算当地普及率。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-jin-yuan-ming-beijing-overlay.r395-hi2-basic",
+      "topic": "history.survey-upper-jin-yuan-ming-beijing-overlay",
+      "type": "choice",
+      "prompt": "北京城址资料简述为元代城址在金代城址东北另建。若图上方为北、右方为东，新城址相对旧城址偏向哪里？",
+      "options": [
+        "右上方",
+        "左下方",
+        "左上方",
+        "右下方"
+      ],
+      "correct": 0,
+      "hint": "把东北分别对应两个方向。",
+      "feedback": "北在上，东在右，所以东北对应图面的右上方。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-jin-yuan-ming-beijing-overlay.r395-hi2-transfer",
+      "topic": "history.survey-upper-jin-yuan-ming-beijing-overlay",
+      "type": "choice",
+      "prompt": "城址说明列明代相对元代城址略向南移，后来又向南增筑外城。分层复原时应如何表示？",
+      "options": [
+        "只把整座城向北平移。",
+        "把中心移动和增筑外城合成同一条边界。",
+        "把外城画成元代原有部分。",
+        "先对照两代核心城址，再把新增外城单列为扩展层。"
+      ],
+      "correct": 3,
+      "hint": "位置变化和新增范围属于两种空间信息。",
+      "feedback": "核心城址比较说明相对移动，外城增筑说明范围扩展，分层可保留两个过程。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-kang-publication-petition-and-edict-chronology.r395-hi2-basic",
+      "topic": "history.survey-upper-kang-publication-petition-and-edict-chronology",
+      "type": "choice",
+      "prompt": "维新史分类中，有人撰书阐释改革思想，士人联名呈文，朝廷颁布诏书。哪项可直接标为正式发布政令？",
+      "options": [
+        "士人征集署名",
+        "著者完成书稿",
+        "读者评论书稿",
+        "朝廷颁布诏书"
+      ],
+      "correct": 3,
+      "hint": "看哪一项由政令发布者完成。",
+      "feedback": "著书和呈文分别表达思想、提出主张，朝廷正式颁诏才属于政令发布。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-kang-publication-petition-and-edict-chronology.r395-hi2-transfer",
+      "topic": "history.survey-upper-kang-publication-petition-and-edict-chronology",
+      "type": "choice",
+      "prompt": "模拟维新文件卡有初八联名上书、十五颁诏、二十某地收到诏令，诏令注明该地奉到即施行。该地按条文应从何时施行？",
+      "options": [
+        "十五颁诏时",
+        "二十日收到时",
+        "初八上书时",
+        "写书之日"
+      ],
+      "correct": 1,
+      "hint": "看规定把哪个动作当作生效条件。",
+      "feedback": "模拟规定以当地奉到为条件，二十日是当地收到的日期，实际落实还需另查。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-kangxi-audience-register-vs-ruler-metaphor.r395-hi2-basic",
+      "topic": "history.survey-upper-kangxi-audience-register-vs-ruler-metaphor",
+      "type": "choice",
+      "prompt": "模拟档案甲记某日皇帝在宫门听取奏报，乙是臣子评论权力集中。研究当日是否有御门听政，何者更直接？",
+      "options": [
+        "甲的当日活动记载",
+        "现代参观票据",
+        "后人的宫门插画",
+        "乙对权力集中的意见"
+      ],
+      "correct": 0,
+      "hint": "先问哪份材料写了日期和行动。",
+      "feedback": "甲直接记录听政行为，乙可供研究评价，却不直接交代该日行程。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-kangxi-audience-register-vs-ruler-metaphor.r395-hi2-transfer",
+      "topic": "history.survey-upper-kangxi-audience-register-vs-ruler-metaphor",
+      "type": "choice",
+      "prompt": "模拟记录中君主自述勤于听政，臣子认为决断过于集中，另有一月听政日期表。要研究听政频率，应怎样组织？",
+      "options": [
+        "自述勤政就证明每日听政。",
+        "依日期表核次数，君臣意见另列并限定在该月。",
+        "臣子批评就证明从未听政。",
+        "把两种评价相加得出次数。"
+      ],
+      "correct": 1,
+      "hint": "评价用语不能直接换成数量。",
+      "feedback": "有日期的记录可以核对当月次数，两种评价表达各方看法，不足以替代统计。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-land-allocation-certificate-vs-regional-map.r395-hi2-basic",
+      "topic": "history.survey-upper-land-allocation-certificate-vs-regional-map",
+      "type": "choice",
+      "prompt": "模拟土地分配证记某村赵户获分三亩地，同期示意图标出开展分配的五个村。要写赵户个案，应据什么？",
+      "options": [
+        "五村在图上的面积",
+        "村名排列顺序",
+        "制图者的签名",
+        "赵户的土地分配证"
+      ],
+      "correct": 3,
+      "hint": "个案需要能识别户别和数量。",
+      "feedback": "分配证明确记载赵户及亩数，区域示意图无法给出每户的获分数。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-land-allocation-certificate-vs-regional-map.r395-hi2-transfer",
+      "topic": "history.survey-upper-land-allocation-certificate-vs-regional-map",
+      "type": "choice",
+      "prompt": "模拟资料中，某村存十张土地分配证，分布图另标四个村。能否用这十户的平均获分数代表五村？",
+      "options": [
+        "不能，因为分配证完全没有个案价值。",
+        "能，把平均数乘五即可。",
+        "不能，样本只来自一村，还需各村可比登记。",
+        "能，分布图证明每户相等。"
+      ],
+      "correct": 2,
+      "hint": "核对样本覆盖面和结论范围。",
+      "feedback": "十张证只支持这些个案，地图说明地域范围，并未提供其他村的分配数量。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-late-qing-map-and-thesis-firms-evidence.r395-hi2-basic",
+      "topic": "history.survey-upper-late-qing-map-and-thesis-firms-evidence",
+      "type": "choice",
+      "prompt": "模拟近代示意图用斜线表示某国在一地区划定的势力范围，未标工厂。该图可以回答什么？",
+      "options": [
+        "某厂当年净利润",
+        "每家公司股东身份",
+        "图例中斜线对应的空间范围",
+        "每个工人的工时"
+      ],
+      "correct": 2,
+      "hint": "先读图例实际编码了什么。",
+      "feedback": "斜线表达空间主张，经营数据需要企业账册等材料。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-late-qing-map-and-thesis-firms-evidence.r395-hi2-transfer",
+      "topic": "history.survey-upper-late-qing-map-and-thesis-firms-evidence",
+      "type": "choice",
+      "prompt": "模拟资料中某厂位于地图阴影区，企业登记记有当地商人出资。研究工厂实际控制者，下一步应如何查？",
+      "options": [
+        "核股权、董事任免和经营章程，地图只作地区背景。",
+        "地图有界线就能确定董事会名单。",
+        "只凭厂名判定出资比例。",
+        "只凭阴影认定全部外资经营。"
+      ],
+      "correct": 0,
+      "hint": "地理位置与企业管理权是不同问题。",
+      "feedback": "所在地不直接等同于产权或控制权，要用企业自身的决策及出资记录核查。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-late-qing-opener-match-responses-and-crises.r395-hi2-basic",
+      "topic": "history.survey-upper-late-qing-opener-match-responses-and-crises",
+      "type": "choice",
+      "prompt": "晚清史展把条约压力、改革建议和后来机构变化分栏。哪条更适合归入“社会回应”？",
+      "options": [
+        "展板制作成本。",
+        "士人提出改革建议。",
+        "后来核实的新增机构数量。",
+        "条约中列出的赔款要求。"
+      ],
+      "correct": 1,
+      "hint": "区分面对压力采取的行动和行动结果。",
+      "feedback": "提出改革建议体现社会方面的回应。赔款要求属于压力，新增机构可用于研究结果。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-late-qing-opener-match-responses-and-crises.r395-hi2-transfer",
+      "topic": "history.survey-upper-late-qing-opener-match-responses-and-crises",
+      "type": "choice",
+      "prompt": "模拟晚清地方资料依次为新政倡议、办学章程、学堂招生册。有人把倡议中的拟招人数当作实际入学人数，怎样纠正？",
+      "options": [
+        "以章程页数代表学校规模。",
+        "以倡议数替代全部实际人数。",
+        "只凭发布倡议就宣布目标完成。",
+        "分别列目标和学籍实录，再核实际入学登记。"
+      ],
+      "correct": 3,
+      "hint": "预定数与实收人数需要不同来源。",
+      "feedback": "倡议体现计划，章程说明规则，核实入学人数应进一步检查实际报名入学情况。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-late-qing-written-appeal-and-school-statute.r395-hi2-basic",
+      "topic": "history.survey-upper-late-qing-written-appeal-and-school-statute",
+      "type": "choice",
+      "prompt": "模拟清末资料有革命团体发表的倡议文章和政府颁行的学制章程。要核对法定学堂层级，优先用什么？",
+      "options": [
+        "书店出售的刊物目录",
+        "政府颁行的学制章程",
+        "倡议文章的印刷数量",
+        "作者个人求学回忆"
+      ],
+      "correct": 1,
+      "hint": "辨认哪种文书具有制度规定性质。",
+      "feedback": "章程说明当时的制度安排，革命宣传文章可用于了解主张，不能直接代替学制条文。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-late-qing-written-appeal-and-school-statute.r395-hi2-transfer",
+      "topic": "history.survey-upper-late-qing-written-appeal-and-school-statute",
+      "type": "choice",
+      "prompt": "模拟材料中，某宣传刊物主张扩大入学机会，学制章程列有招生条件。如何分析两者关系？",
+      "options": [
+        "章程存在就说明所有学生均已入学。",
+        "把刊物作者都记成章程发布机关。",
+        "分别摘出社会诉求和正式条件，再对照其中差别。",
+        "文章发表就表示招生条件自动改变。"
+      ],
+      "correct": 2,
+      "hint": "先辨发布者，再辨规范效力。",
+      "feedback": "倡议与正式规定可以比较，但不能互换身份，实际入学还需学校记录。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-li-zhi-match-citation-author-and-editor.r395-hi2-basic",
+      "topic": "history.survey-upper-li-zhi-match-citation-author-and-editor",
+      "type": "choice",
+      "prompt": "李贽对部分古人言论记录提出质疑，涉及记录者加工和具体谈话场合。研究时最应补问什么？",
+      "options": [
+        "这段话由谁记录，最初对谁而说？",
+        "现用纸张的零售价是多少？",
+        "今天有多少书店？",
+        "后人排版用了几号字？"
+      ],
+      "correct": 0,
+      "hint": "回到言论从说出到写下的过程。",
+      "feedback": "说话者、记录者及听话对象各有作用，理清后才便于判断记录能否代表本意。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-li-zhi-match-citation-author-and-editor.r395-hi2-transfer",
+      "topic": "history.survey-upper-li-zhi-match-citation-author-and-editor",
+      "type": "choice",
+      "prompt": "沿用李贽对记录来源的追问，模拟甲本把一条劝告记为对特定学生所说，后出乙本删去听者姓名。哪种解释稳妥？",
+      "options": [
+        "甲乙有差异即可断定古人从未说过话。",
+        "一删姓名就证明劝告适用于所有人。",
+        "注明甲乙差别，核对传抄关系后再判断劝告适用范围。",
+        "乙本较晚，必然最接近原话。"
+      ],
+      "correct": 2,
+      "hint": "听话对象影响如何理解一段话。",
+      "feedback": "不同本子保留的情境不同，不能以省略听者为据，把个别劝告直接推广。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-liao-song-xia-jin-overlap-and-yuan-transition.r395-hi2-basic",
+      "topic": "history.survey-upper-liao-song-xia-jin-overlap-and-yuan-transition",
+      "type": "choice",
+      "prompt": "模拟分行年表的一个截面同时列辽、北宋、西夏，另一个较晚截面列元统一后的局面。怎样绘制？",
+      "options": [
+        "把元统一放到两个截面之前。",
+        "同一截面的政权分行并列，把统一阶段放在后段。",
+        "把不同截面全合成同一年。",
+        "把辽、北宋、西夏排成互不重叠的三段。"
+      ],
+      "correct": 1,
+      "hint": "区分横向并存和纵向先后。",
+      "feedback": "分行能显示同一时间的多个政权，较晚的统一阶段需要在时间轴上另标。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-liao-song-xia-jin-overlap-and-yuan-transition.r395-hi2-transfer",
+      "topic": "history.survey-upper-liao-song-xia-jin-overlap-and-yuan-transition",
+      "type": "choice",
+      "prompt": "课堂年表摘要把辽与北宋并立、金与南宋并立区分为不同阶段，后来进入元统一阶段。展板怎样防止把几个阶段混成一个？",
+      "options": [
+        "只留元这一行便可解释此前并立。",
+        "所有出现过的政权都涂满整条时间轴。",
+        "按各行有效时段展示，在不同时点分别读出并存者。",
+        "把同一地名出现两次当作两个政权同年存在。"
+      ],
+      "correct": 2,
+      "hint": "看每一行实际覆盖哪段时间。",
+      "feedback": "分时点读取能区分先后两组并立关系，统一后的阶段另行标注。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-libya-evacuation-time-scope-total.r395-hi2-basic",
+      "topic": "history.survey-upper-libya-evacuation-time-scope-total",
+      "type": "choice",
+      "prompt": "2011年撤侨资料摘要记2月22日至3月5日共35860名同胞。怎样理解这一数字？",
+      "options": [
+        "撤离交通工具的数量。",
+        "指定时段内记载的撤离同胞总数。",
+        "每天均为35860人。",
+        "3月5日单日人数。"
+      ],
+      "correct": 1,
+      "hint": "时间前后有两个端点，数字后有量词。",
+      "feedback": "“至”给出统计区间，“名同胞”限定统计对象，不能把总人数贴到单日。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-libya-evacuation-time-scope-total.r395-hi2-transfer",
+      "topic": "history.survey-upper-libya-evacuation-time-scope-total",
+      "type": "choice",
+      "prompt": "2011年撤侨摘要记2月22日至3月5日共35860名同胞。模拟研究另统计3月1日抵达某中转地的人次。可直接把后者加进前者吗？",
+      "options": [
+        "可以，不同表格必无重复。",
+        "必须先把总数改成3月1日人数。",
+        "可以，只要都发生在3月。",
+        "不可，需核对象是否重合、统计单位及行程阶段。"
+      ],
+      "correct": 3,
+      "hint": "一个人可能经过多个地点。",
+      "feedback": "中转人次可能包含已经计入总人数的人，地点、动作和人次口径都要校准。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-may-fourth-to-early-republican-three-timelines.r395-hi2-basic",
+      "topic": "history.survey-upper-may-fourth-to-early-republican-three-timelines",
+      "type": "choice",
+      "prompt": "某单元整理五四运动、国共合作和民族企业生产三条线索。模拟纱厂营业年报首先应编入哪一类？",
+      "options": [
+        "大会代表发言",
+        "学生社团章程",
+        "外交会议条约",
+        "民族企业经济活动"
+      ],
+      "correct": 3,
+      "hint": "按记录直接呈现的对象归类。",
+      "feedback": "营业年报直接反映企业经营，和政治事件同处一个时期并不改变材料类型。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-may-fourth-to-early-republican-three-timelines.r395-hi2-transfer",
+      "topic": "history.survey-upper-may-fourth-to-early-republican-three-timelines",
+      "type": "choice",
+      "prompt": "模拟资料把1919年学生运动报道、后来国共合作文件和跨年的民族企业账册放在一起。哪种方法有助于判断企业变化是否与某次事件同步？",
+      "options": [
+        "先认定全部波动都由同一事件造成。",
+        "把跨年账册全部标作1919年。",
+        "只看运动报道便可得出逐月收入。",
+        "先按月整理账册，再把有确切日期的事件与其对照。"
+      ],
+      "correct": 3,
+      "hint": "先建立各自时间线，再查相交的部分。",
+      "feedback": "两类记录对齐可检查时间上的同步，进一步解释因果还需其他证据。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-mayday-1948-cppcc-call-versus-convening-record.r395-hi2-basic",
+      "topic": "history.survey-upper-mayday-1948-cppcc-call-versus-convening-record",
+      "type": "choice",
+      "prompt": "1948年4月30日的相关文献呼吁各方召开政治协商会议。按事件阶段，哪项概括准确？",
+      "options": [
+        "宣告会议已经闭幕。",
+        "完成全部会议表决。",
+        "汇总实际与会名单。",
+        "提出召开政治协商会议的倡议。"
+      ],
+      "correct": 3,
+      "hint": "看“呼吁召开”面向过去还是未来。",
+      "feedback": "呼吁记录当时提出的主张，不能充作后来会议已举行或闭幕的证明。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-mayday-1948-cppcc-call-versus-convening-record.r395-hi2-transfer",
+      "topic": "history.survey-upper-mayday-1948-cppcc-call-versus-convening-record",
+      "type": "choice",
+      "prompt": "研究者把1948年的政治协商倡议对象直接填入后来会议的实到人数表。模拟核查中另有报名册和签到页，怎样修正？",
+      "options": [
+        "倡议对象、报名者和实际签到者分列，核人名及重复。",
+        "只要被呼吁就视为到会。",
+        "以文件页数替代人数。",
+        "把报名表人数与签到人数直接相加。"
+      ],
+      "correct": 0,
+      "hint": "区分受邀、报名和实际到场。",
+      "feedback": "三个阶段可能有同一人也可能有变化，实到统计应重点核对签到等到场凭证。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-ming-agriculture-map-crop-vs-route.r395-hi2-basic",
+      "topic": "history.survey-upper-ming-agriculture-map-crop-vs-route",
+      "type": "choice",
+      "prompt": "模拟作物图例规定圆点为玉米种植点、三角为甘薯种植点、虚线为传播路线。甲地只有三角。图上直接表示什么？",
+      "options": [
+        "甲地只种玉米。",
+        "甲地是唯一传播起点。",
+        "甲地标有甘薯种植点。",
+        "玉米由甲地传出。"
+      ],
+      "correct": 2,
+      "hint": "先读形状含义。",
+      "feedback": "三角表示甘薯种植记录，不能据一个点推定其他作物或传播方向。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-ming-agriculture-map-crop-vs-route.r395-hi2-transfer",
+      "topic": "history.survey-upper-ming-agriculture-map-crop-vs-route",
+      "type": "choice",
+      "prompt": "模拟图中玉米传播箭头经过乙地，乙地仅有甘薯种植标记，丙地有玉米种植标记。如何写图注？",
+      "options": [
+        "玉米箭头经过即证明乙地大面积种植玉米。",
+        "丙地必定早于乙地种植甘薯。",
+        "乙地可见甘薯种植标记和玉米路线，丙地标有玉米种植。",
+        "路线所过各处种植面积都相等。"
+      ],
+      "correct": 2,
+      "hint": "线路经过与种植点标注是两种图例。",
+      "feedback": "乙处两条信息涉及不同作物，不能把传播线路替换成当地种植规模。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-ming-chancellorship-compare-judgment-criteria.r395-hi2-basic",
+      "topic": "history.survey-upper-ming-chancellorship-compare-judgment-criteria",
+      "type": "choice",
+      "prompt": "观点摘要中，明太祖强调防止相权形成威胁，黄宗羲关注失去对君权的制约。两者评价废相的分歧在哪里？",
+      "options": [
+        "两人都只比较宫殿面积。",
+        "分别重视防范相权和制约君权。",
+        "两人都在统计人口。",
+        "分歧仅仅是官职读音。"
+      ],
+      "correct": 1,
+      "hint": "看每种观点主要担心哪一方权力。",
+      "feedback": "两者针对同一制度变化，却从不同权力关系评价后果。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-ming-chancellorship-compare-judgment-criteria.r395-hi2-transfer",
+      "topic": "history.survey-upper-ming-chancellorship-compare-judgment-criteria",
+      "type": "choice",
+      "prompt": "比较废相评价时，模拟档案仅列每月办结公文数。它能否直接裁定明太祖防相权和黄宗羲重制衡两种标准孰优？",
+      "options": [
+        "不能，因为公文从来没有史料价值。",
+        "能，数量越少必然相权越大。",
+        "不能，办件数量只反映部分行政活动，还需权责和决策材料。",
+        "能，数量越多必然制衡越强。"
+      ],
+      "correct": 2,
+      "hint": "指标有没有直接测出权力制约？",
+      "feedback": "办理数量与制度制衡并不等同，须结合谁能决策、复核或反驳等记录。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-ming-qing-opener-time-and-research-streams.r395-hi2-basic",
+      "topic": "history.survey-upper-ming-qing-opener-time-and-research-streams",
+      "type": "choice",
+      "prompt": "某明清单元将清代部分的下限定在1840年以前。模拟资料卡甲记1820年商路，乙记1860年市镇。哪项可直接放入本单元时段？",
+      "options": [
+        "两项都不可",
+        "两项都可",
+        "甲",
+        "乙"
+      ],
+      "correct": 2,
+      "hint": "用单元边界筛时间。",
+      "feedback": "1820年早于1840年，1860年超出本单元范围，虽属清代也要另行归档。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-ming-qing-opener-time-and-research-streams.r395-hi2-transfer",
+      "topic": "history.survey-upper-ming-qing-opener-time-and-research-streams",
+      "type": "choice",
+      "prompt": "某单元研究明代至1840年前清代的区域治理和商品流通。模拟材料为明代府县设置表、清代前期货物流向图、当代道路图。怎样分配？",
+      "options": [
+        "设置表入治理，货流图入流通，当代图只作参照。",
+        "货物流向图只能计算官员人数。",
+        "当代图直接证明清代货运量。",
+        "三项都当作明代道路实录。"
+      ],
+      "correct": 0,
+      "hint": "同时核年代和材料能回答的问题。",
+      "feedback": "府县设置与治理相关，货物流向对应经济往来，现代道路图不能充作古代现场记录。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-moderate-prosperity-scope-local-exit-and-conclusion.r395-hi2-basic",
+      "topic": "history.survey-upper-moderate-prosperity-scope-local-exit-and-conclusion",
+      "type": "choice",
+      "prompt": "模拟发展表列某年人均收入和城乡人均收入之比。要观察城乡之间的相对差距，优先读哪项？",
+      "options": [
+        "城乡人均收入之比",
+        "单一地区人口总数",
+        "全年月份数",
+        "全国平均收入一项"
+      ],
+      "correct": 0,
+      "hint": "比较平衡性需要两个群体的关系。",
+      "feedback": "城乡比值同时反映两组收入的相对关系，单一平均水平不能显示内部差距。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-moderate-prosperity-scope-local-exit-and-conclusion.r395-hi2-transfer",
+      "topic": "history.survey-upper-moderate-prosperity-scope-local-exit-and-conclusion",
+      "type": "choice",
+      "prompt": "模拟档案中甲县在2019年完成贫困县退出程序，2021年出现一份全国性总结。怎样分列？",
+      "options": [
+        "把全国所有县退出日期改为2019年。",
+        "把甲县退出日期统一改为2021年。",
+        "2019年记甲县退出，2021年记全国总结形成。",
+        "把总结成文当作甲县开始调查的日期。"
+      ],
+      "correct": 2,
+      "hint": "核对地方节点与总结文献的层级。",
+      "feedback": "一个是县级程序时间，一个是全国总结形成时间，不能用其一替换另一项。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-neo-confucian-li-across-natural-and-social-examples.r395-hi2-basic",
+      "topic": "history.survey-upper-neo-confucian-li-across-natural-and-social-examples",
+      "type": "choice",
+      "prompt": "二程与朱熹相关思想的课堂摘要把事物为何如此和人应如何相处分作两类例证。若要说明“理”也被用于伦理讨论，应选什么例子？",
+      "options": [
+        "讨论人与人交往应遵守的规范。",
+        "只列山川的高度。",
+        "只报某次观测日期。",
+        "只列一部书的页码。"
+      ],
+      "correct": 0,
+      "hint": "伦理关注人应当如何行动。",
+      "feedback": "交往规范直接涉及应当怎样做，可以说明思想家将“理”用于社会伦理解释。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-neo-confucian-li-across-natural-and-social-examples.r395-hi2-transfer",
+      "topic": "history.survey-upper-neo-confucian-li-across-natural-and-social-examples",
+      "type": "choice",
+      "prompt": "模拟理学读书卡甲整理对自然现象缘由的讨论，乙整理对家庭责任的说明。怎样概括这两类例证在考察二程、朱熹思想时的用途？",
+      "options": [
+        "两项共同证明每个家庭都按规范行事。",
+        "两项都只是作者生平年表。",
+        "分别展示事物原理和伦理规范两方面的解释。",
+        "家庭责任是自然物体的测量单位。"
+      ],
+      "correct": 2,
+      "hint": "区分对事物的解释和对行为的要求。",
+      "feedback": "两类材料能呈现概念适用范围，思想论述本身并不能证明社会实践处处一致。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-new-era-opener-document-vs-outcome-timeline.r395-hi2-basic",
+      "topic": "history.survey-upper-new-era-opener-document-vs-outcome-timeline",
+      "type": "choice",
+      "prompt": "模拟规划报告回顾上期建成十二座文化站，下期拟增建五座。阶段成果栏应填什么？",
+      "options": [
+        "现在已建成十七座。",
+        "上期只有五座。",
+        "上期建成十二座。",
+        "下期五座已全部建成。"
+      ],
+      "correct": 2,
+      "hint": "看“已建成”和“拟增建”的区别。",
+      "feedback": "十二座对应已经完成的建设，五座还属于后续规划，不能提前合入成果。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-new-era-opener-document-vs-outcome-timeline.r395-hi2-transfer",
+      "topic": "history.survey-upper-new-era-opener-document-vs-outcome-timeline",
+      "type": "choice",
+      "prompt": "整理新时代发展材料，模拟会议文件提出建设目标，后有年度进展表和部分项目验收单。怎样做证据表？",
+      "options": [
+        "会议文件列部署，进展表列报告数据，验收单核已验项目。",
+        "把进展表全改作会议原话。",
+        "用目标数直接替代验收数。",
+        "用一项验收证明规划全部达成。"
+      ],
+      "correct": 0,
+      "hint": "每种材料对应哪一个阶段？",
+      "feedback": "目标、报告和项目验收反映不同环节，逐项对应才能保留成果的核实范围。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-new-era-party-document-constitutional-amendment-roles.r395-hi2-basic",
+      "topic": "history.survey-upper-new-era-party-document-constitutional-amendment-roles",
+      "type": "choice",
+      "prompt": "资料卡列中共十九大有关党章的文件、2018年3月全国人大通过的宪法修正案。检索国家宪法文本变动应选哪项？",
+      "options": [
+        "两项都是宪法修正案",
+        "两项都是学校章程",
+        "全国人大通过的宪法修正案",
+        "党章文件"
+      ],
+      "correct": 2,
+      "hint": "按通过机关和文件类型判断。",
+      "feedback": "党章和国家宪法是不同制度文本，索引中直接对应宪法变动的是宪法修正案。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-new-era-party-document-constitutional-amendment-roles.r395-hi2-transfer",
+      "topic": "history.survey-upper-new-era-party-document-constitutional-amendment-roles",
+      "type": "choice",
+      "prompt": "模拟文献库有党章修正文件、全国人大通过的宪法修正案和中共中央全会通过的历史决议。三份材料都涉及同一主题，如何避免误引？",
+      "options": [
+        "把全会决议归到全国人大名下。",
+        "统一标注为宪法条文。",
+        "分别保留通过机构、日期和正式文种，再按主题互链。",
+        "用最晚日期覆盖此前所有日期。"
+      ],
+      "correct": 2,
+      "hint": "主题相同不表示文件来源相同。",
+      "feedback": "通过机关、时间和文种共同确定文献身份，主题可用于检索但不能代替原始著录。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-nineteenth-congress-argument-levels-and-claims.r395-hi2-basic",
+      "topic": "history.survey-upper-nineteenth-congress-argument-levels-and-claims",
+      "type": "choice",
+      "prompt": "模拟2017年报告研究卡中，甲栏摘述对当时所处阶段的判断，乙栏概括下一步要逐步完成的工作。哪项可作为当时的阶段判断？",
+      "options": [
+        "尚未进行的验收结果",
+        "后人虚拟的完成日期",
+        "甲栏的现状判断",
+        "乙栏的全部未来工作"
+      ],
+      "correct": 2,
+      "hint": "分辨对现状的认识和行动部署。",
+      "feedback": "甲记录报告形成时的判断，任务清单指向之后要做的工作。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-nineteenth-congress-argument-levels-and-claims.r395-hi2-transfer",
+      "topic": "history.survey-upper-nineteenth-congress-argument-levels-and-claims",
+      "type": "choice",
+      "prompt": "模拟展板把2017年报告中的一项逐步推进任务标成2017年已经全面完成。后续只有某地试点资料。怎样改写？",
+      "options": [
+        "2017年列任务提出，后来试点只说明当地进展。",
+        "删除任务背景只留完成口号。",
+        "将试点日期倒填为报告发布日期。",
+        "由一个试点证明全国当年完成。"
+      ],
+      "correct": 0,
+      "hint": "政策语气和试点覆盖面都要核对。",
+      "feedback": "逐步推进不是已经完成，试点仅支持该地有进展，不能扩大到全国情况。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-opium-trade-counts-context-and-lower-bound.r395-hi2-basic",
+      "topic": "history.survey-upper-opium-trade-counts-context-and-lower-bound",
+      "type": "choice",
+      "prompt": "贸易史统计摘要将1838年鸦片走私数量记为超过四万箱。下列数据库写法哪项保留了原始信息？",
+      "options": [
+        "数量恰为40001箱。",
+        "数量大于40000，单位为箱。",
+        "数量恰为40000箱。",
+        "数量小于40000箱。"
+      ],
+      "correct": 1,
+      "hint": "超过只给出了界限。",
+      "feedback": "原记录排除了等于四万箱，未给确切值，不能自行指定高出多少。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-opium-trade-counts-context-and-lower-bound.r395-hi2-transfer",
+      "topic": "history.survey-upper-opium-trade-counts-context-and-lower-bound",
+      "type": "choice",
+      "prompt": "资料给出1800年4570箱、1838年超过40000箱。只按两项数量相减，怎样描述增加量并处理贸易背景？",
+      "options": [
+        "恰增35430箱，已证明全部动因。",
+        "增加超过35430箱，贸易收支背景另查同期进出口贸易账册。",
+        "增量小于35430箱。",
+        "只需数量就能确定所有商人的动机。"
+      ],
+      "correct": 1,
+      "hint": "相减后还要保留“超过”。",
+      "feedback": "40000减4570为35430，后期实数更高，所以增加量也更大。数量差不能独自解释贸易背景。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-party-1920-opinion-1922-program-classification.r395-hi2-basic",
+      "topic": "history.survey-upper-party-1920-opinion-1922-program-classification",
+      "type": "choice",
+      "prompt": "资料目录把1920年《短言》列为刊物论述，把1922年中共二大宣言列为大会文件。研究正式会议所列纲领，应优先用哪项？",
+      "options": [
+        "目录装帧说明",
+        "刊物订阅广告",
+        "1922年中共二大宣言",
+        "1920年刊物论述"
+      ],
+      "correct": 2,
+      "hint": "辨认发布场合与文种。",
+      "feedback": "大会宣言可用于核查会议正式纲领，早期刊物反映相关思想讨论，形成机制不同。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-party-1920-opinion-1922-program-classification.r395-hi2-transfer",
+      "topic": "history.survey-upper-party-1920-opinion-1922-program-classification",
+      "type": "choice",
+      "prompt": "研究卡将实现民族独立列为民主革命阶段目标，将走向共产主义社会列为长远目标。有人把两者都写成1920年某篇文章已经完成的任务。怎样修订？",
+      "options": [
+        "分列阶段和长远目标，并据1922年二大纲领核对正式表述。",
+        "保留已完成，只改文章字体。",
+        "把长远目标改成已实现的短期结果。",
+        "用刊物发行量证明目标实现。"
+      ],
+      "correct": 0,
+      "hint": "分清目标层次、文件形成和实际完成。",
+      "feedback": "纲领提出目标不能证明已经实现，阶段目标与长远目标也应分别注明来源。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-pingxingguan-congratulatory-telegram-evidence-role.r395-hi2-basic",
+      "topic": "history.survey-upper-pingxingguan-congratulatory-telegram-evidence-role",
+      "type": "choice",
+      "prompt": "平型关相关通信目录注明蒋介石致八路军参谋处贺电。整理“发送者、接收者”，哪一行正确？",
+      "options": [
+        "蒋介石、八路军参谋处",
+        "后来的编者、蒋介石",
+        "八路军参谋处、蒋介石",
+        "档案馆、后来的编者"
+      ],
+      "correct": 0,
+      "hint": "注意“致”前后各是谁。",
+      "feedback": "“致”前是发电人，后是接收机构，汇编整理者不属于当年的通信双方。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-pingxingguan-congratulatory-telegram-evidence-role.r395-hi2-transfer",
+      "topic": "history.survey-upper-pingxingguan-congratulatory-telegram-evidence-role",
+      "type": "choice",
+      "prompt": "研究平型关贺电，模拟目录分别给事件日期、电报发出日期、文献集重印日期。要分析事后通信与事件相隔多久，应比较哪两项？",
+      "options": [
+        "重印日期和图书入藏日期",
+        "文献集页数和目录序号",
+        "事件日期和发电日期",
+        "发电日期和重印日期"
+      ],
+      "correct": 2,
+      "hint": "锁定事件与发出祝贺这两个历史动作。",
+      "feedback": "事后通信的间隔用事件与发电日期确定，重印时间属于后来的文献传播。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-postwar-reception-newspaper-and-inventory.r395-hi2-basic",
+      "topic": "history.survey-upper-postwar-reception-newspaper-and-inventory",
+      "type": "choice",
+      "prompt": "模拟资产接收清册记工厂三家，估值合计六十万元。哪项表述准确？",
+      "options": [
+        "每家工厂都已卖得六十万元。",
+        "共收到六十万元现金。",
+        "登记三家工厂，合计估值六十万元。",
+        "三家当天全部复工。"
+      ],
+      "correct": 2,
+      "hint": "估值不等于现金或开工情况。",
+      "feedback": "清册提供数量及估计价值，没有说明成交、收款或复工。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-postwar-reception-newspaper-and-inventory.r395-hi2-transfer",
+      "topic": "history.survey-upper-postwar-reception-newspaper-and-inventory",
+      "type": "choice",
+      "prompt": "模拟接收报道概括某企业已登记，资产清册给设备编号和估价。要核实其中一台设备后来交给谁，应优先补什么？",
+      "options": [
+        "报道标题字体说明",
+        "只记原估价的摘要",
+        "企业所在城市的人口表",
+        "有相同设备编号和接收方签字的移交单"
+      ],
+      "correct": 3,
+      "hint": "用标识把登记物与后续动作连接起来。",
+      "feedback": "相同编号便于确认设备身份，移交单上的签收信息能进一步追查实际去向。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-qi-succession-accounts-and-disagreement.r395-hi2-basic",
+      "topic": "history.survey-upper-qi-succession-accounts-and-disagreement",
+      "type": "choice",
+      "prompt": "启继位的两种叙述摘要中，甲称益让位给启，乙称启经争夺取得地位。哪项属于共同信息？",
+      "options": [
+        "两种都说益最后继位。",
+        "最后取得地位的是启。",
+        "益在两种记载里都主动让位。",
+        "两种都写发生争夺。"
+      ],
+      "correct": 1,
+      "hint": "先比较结果，再比较取得过程。",
+      "feedback": "甲乙都把启写为最终取得地位者，在让位还是争夺的问题上有分歧。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-qi-succession-accounts-and-disagreement.r395-hi2-transfer",
+      "topic": "history.survey-upper-qi-succession-accounts-and-disagreement",
+      "type": "choice",
+      "prompt": "现有启继位异文分别强调礼让与争夺。模拟新增丙本也写礼让，但核实丙本直接抄自原甲本。怎样评估？",
+      "options": [
+        "丙本能独立证明争夺。",
+        "丙出现后两种异文结果也不同了。",
+        "两个本子相同就证明乙必假。",
+        "注明丙依存于甲，不能仅以二比一消除过程争议。"
+      ],
+      "correct": 3,
+      "hint": "相同说法是否来自独立来源？",
+      "feedback": "抄本可说明某一说法的传播，却没有增加独立的过程证据，应保留异文及其来源关系。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-qin-legend-points-and-borders-not-one-layer.r395-hi3-basic",
+      "topic": "history.survey-upper-qin-legend-points-and-borders-not-one-layer",
+      "type": "choice",
+      "prompt": "模拟秦代地图图例规定方点表示郡级驻所、粗线表示秦边界、细虚线表示今国界。要描出秦的疆域轮廓应沿哪种记号？",
+      "options": [
+        "粗线",
+        "细虚线",
+        "方点之间的最短连线",
+        "三种记号全部相连"
+      ],
+      "correct": 0,
+      "hint": "找与目标朝代一致的面域边界。",
+      "feedback": "粗线才是图例规定的秦边界。方点标驻所，细虚线便于对照现代位置。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-qin-legend-points-and-borders-not-one-layer.r395-hi3-transfer",
+      "topic": "history.survey-upper-qin-legend-points-and-borders-not-one-layer",
+      "type": "choice",
+      "prompt": "模拟秦图上两个郡级驻所分列今国界参考线两侧，但均在秦边界以内。根据图例能得出什么？",
+      "options": [
+        "两郡分属两个古代国家",
+        "参考线就是秦代的郡界",
+        "两驻所均在图示秦境内",
+        "两郡面积必然相等"
+      ],
+      "correct": 2,
+      "hint": "分别读历史边界和现代参考线。",
+      "feedback": "秦境由秦边界确定。今国界把两个点隔开，不能用来判定古代分属关系或郡域大小。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-qin-unification-ideal-and-observed-coordination.r395-hi3-basic",
+      "topic": "history.survey-upper-qin-unification-ideal-and-observed-coordination",
+      "type": "choice",
+      "prompt": "战国思想资料概述了作者对结束纷争、实现统一的期盼。要研究当时市场之间是否已有货物流动，哪份模拟材料最直接？",
+      "options": [
+        "另一篇统一主张",
+        "后世的统一纪念诗",
+        "写有发货地和异地收货地的同期货单",
+        "讨论理想秩序的提纲"
+      ],
+      "correct": 2,
+      "hint": "货物流动需要起讫地点和实际行动。",
+      "feedback": "同期货单把货物与两个市场相连，思想资料则适合研究政治期待。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-qin-unification-ideal-and-observed-coordination.r395-hi3-transfer",
+      "topic": "history.survey-upper-qin-unification-ideal-and-observed-coordination",
+      "type": "choice",
+      "prompt": "模拟材料显示，战国商旅跨境交货时常要重新换算重量。另有统一后的计量规定。要检验换算负担后来是否减轻，最需要补查什么？",
+      "options": [
+        "同一路线上统一前后每批货的换算记录",
+        "主张统一的著作有几篇",
+        "统一后规定的抄本数量",
+        "两地城门的朝向"
+      ],
+      "correct": 0,
+      "hint": "制度规定与实际成本之间还有哪一环？",
+      "feedback": "可比货单能揭示实际换算次数的变化。发布统一规定本身不足以证明所有市场已采用。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-qing-1901-edict-terms-talk-vs-signature.r395-hi3-basic",
+      "topic": "history.survey-upper-qing-1901-edict-terms-talk-vs-signature",
+      "type": "choice",
+      "prompt": "模拟和议档案先列主要原则，另有文件指定代表继续议定细款。后一份文件在交涉中起什么作用？",
+      "options": [
+        "公布最终签署的全部条款",
+        "核定各地实际支付数字",
+        "宣布全部事项执行完毕",
+        "授予代表继续交涉的权限"
+      ],
+      "correct": 3,
+      "hint": "关注文件授予谁做什么。",
+      "feedback": "指定代表继续商议体现授权，细款尚待确定，不能当作签署或执行记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-qing-1901-edict-terms-talk-vs-signature.r395-hi3-transfer",
+      "topic": "history.survey-upper-qing-1901-edict-terms-talk-vs-signature",
+      "type": "choice",
+      "prompt": "研究1901年和议时发现一条拟议内容。要确认它是否进入正式条约，最可靠的比对是哪一组？",
+      "options": [
+        "该项提案与各方签署的条约定本",
+        "两份内容相同的报纸预测",
+        "代表名单与会场图",
+        "同一提案的两次抄录"
+      ],
+      "correct": 0,
+      "hint": "比较提议和最终形成的文本。",
+      "feedback": "提案与定本逐条比对可以确认保留、删改情况。抄录次数不能证明谈判结果。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-qing-canton-limit-scope-vs-no-trade.r395-hi3-basic",
+      "topic": "history.survey-upper-qing-canton-limit-scope-vs-no-trade",
+      "type": "choice",
+      "prompt": "课堂据清代口岸政策整理出一条限定，相关外商贸易集中在广州并由指定商人经办。以下哪种概括保留了政策范围？",
+      "options": [
+        "广州也不得发生这类贸易",
+        "对相关贸易的口岸和经办渠道加以限制",
+        "所有国内市集全部停办",
+        "各口岸均可自行受理"
+      ],
+      "correct": 1,
+      "hint": "同时找保留的渠道和受到限制的对象。",
+      "feedback": "材料明确广州仍有指定经办渠道，且对象为相关外商贸易，不能扩大成全面停止交易。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-qing-canton-limit-scope-vs-no-trade.r395-hi3-transfer",
+      "topic": "history.survey-upper-qing-canton-limit-scope-vs-no-trade",
+      "type": "choice",
+      "prompt": "模拟公文只否决了增开某口岸的请求。研究者另找到原有许可口岸同年仍有成交的账簿。如何理解？",
+      "options": [
+        "有成交就表明新口岸必已获准",
+        "否决新增等于撤销原有许可",
+        "账簿表明所有地区政策相同",
+        "未批准新渠道与旧渠道仍有交易可以并存"
+      ],
+      "correct": 3,
+      "hint": "新增申请与已有许可涉及不同事项。",
+      "feedback": "公文针对新增请求，账簿反映原渠道的交易。二者对象不同，没有必然冲突。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-qing-map-1820-separate-modern-boundary.r395-hi3-basic",
+      "topic": "history.survey-upper-qing-map-1820-separate-modern-boundary",
+      "type": "choice",
+      "prompt": "模拟1820年清朝疆域图用圆点标省级驻所、三角标府级驻所、实线标当时国界、虚线标今国界。要统计图上府级驻所应数什么？",
+      "options": [
+        "圆点符号",
+        "实线转折点",
+        "虚线与实线的交点",
+        "三角符号"
+      ],
+      "correct": 3,
+      "hint": "先辨行政层级。",
+      "feedback": "府级驻所对应三角。圆点是另一层级，界线交点没有驻所含义。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-qing-map-1820-separate-modern-boundary.r395-hi3-transfer",
+      "topic": "history.survey-upper-qing-map-1820-separate-modern-boundary",
+      "type": "choice",
+      "prompt": "1820年清朝地图的数字化副本把历史边界与今国界分层，关闭今国界图层后只剩历史边界和驻所点。此时可直接完成什么任务？",
+      "options": [
+        "计算古今国界重合比例",
+        "检查驻所点与图示清朝边界的相对位置",
+        "比较两条国界线的转折点",
+        "确定每一府的完整辖界"
+      ],
+      "correct": 1,
+      "hint": "检查完成任务所需的图层是否仍在。",
+      "feedback": "清朝边界和驻所点仍在，能比较二者位置。古今对比缺少今国界，驻所点也不提供完整府界。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-qing-population-interval-growth-not-individual-income.r395-hi3-basic",
+      "topic": "history.survey-upper-qing-population-interval-growth-not-individual-income",
+      "type": "choice",
+      "prompt": "按一组清代人口约数，1741年约1.4亿人，1840年约4.1亿人。两个时点之间人口净增约多少？",
+      "options": [
+        "5.5亿人",
+        "1.4亿人",
+        "4.1亿人",
+        "2.7亿人"
+      ],
+      "correct": 3,
+      "hint": "用末期数减去初期数。",
+      "feedback": "4.1−1.4＝2.7，输入是约数，所以增量也用约数表示。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-qing-population-interval-growth-not-individual-income.r395-hi3-transfer",
+      "topic": "history.survey-upper-qing-population-interval-growth-not-individual-income",
+      "type": "choice",
+      "prompt": "一份清代人口表只列两个相隔近百年的全国总量，后一个较高。学生想证明期间每十年都增长。最应补哪类数据？",
+      "options": [
+        "两个端点数字的精细排版",
+        "某一年的一县物价",
+        "同口径的各十年节点全国人口记录",
+        "两位作者对人口多寡的印象"
+      ],
+      "correct": 2,
+      "hint": "端点比较会遗漏哪部分信息？",
+      "feedback": "两个端点只能显示整体净变化。要逐段判断是否增长，必须核对中间各期人口。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-reform-case-resolution-and-1982-text-separate.r395-hi3-basic",
+      "topic": "history.survey-upper-reform-case-resolution-and-1982-text-separate",
+      "type": "choice",
+      "prompt": "资料目录有1980年个案平反材料、1981年历史决议和1982年宪法文本。要研究当时国家机构的宪法规定，最直接的是哪份？",
+      "options": [
+        "1980年个案材料",
+        "1981年历史决议",
+        "仅凭三份文件的年份",
+        "1982年宪法文本"
+      ],
+      "correct": 3,
+      "hint": "按研究问题选择文件类型。",
+      "feedback": "国家机构的宪法规定应查相应时期的宪法文本，个案处理和历史总结另有用途。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-reform-case-resolution-and-1982-text-separate.r395-hi3-transfer",
+      "topic": "history.survey-upper-reform-case-resolution-and-1982-text-separate",
+      "type": "choice",
+      "prompt": "模拟展板把1980年某案的处理结论当成1981年历史决议对整段历史的总结。怎样调整更准确？",
+      "options": [
+        "把个案与综合评价分列，各自标注文件和年份",
+        "把两项都改为宪法条款",
+        "保留一份个案即可代表全部评价",
+        "只按展出日期归类"
+      ],
+      "correct": 0,
+      "hint": "区分处理对象是一个案件还是一段历史。",
+      "feedback": "个案记载具体处理，历史决议作更广范围的总结。分别标明出处能避免混淆两种功能。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-reform-communique-expected-changes-vs-records.r395-hi3-basic",
+      "topic": "history.survey-upper-reform-communique-expected-changes-vs-records",
+      "type": "choice",
+      "prompt": "课堂按1978年会议公报的内容概括出三栏，分别是过往经验、拟推进的管理改革和今后发展前景。第二栏应归为什么？",
+      "options": [
+        "既成成效",
+        "此前的统计结果",
+        "后人对改革结果的测算",
+        "工作部署"
+      ],
+      "correct": 3,
+      "hint": "注意拟推进所指的时间。",
+      "feedback": "提出拟推进的事项表明当时的工作部署，不能当作改革已完成的证明。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-reform-communique-expected-changes-vs-records.r395-hi3-transfer",
+      "topic": "history.survey-upper-reform-communique-expected-changes-vs-records",
+      "type": "choice",
+      "prompt": "若公报提出对未来发展的预期，模拟地方档案另有次年工作安排。要检验该预期在当地实现到何种程度，还应补充什么？",
+      "options": [
+        "对应目标的执行记录和结果统计",
+        "更早一次会议的开幕时间",
+        "同一安排的另一份印本",
+        "公报标题的字数"
+      ],
+      "correct": 0,
+      "hint": "计划和预期之外还需要事后证据。",
+      "feedback": "次年安排仍是计划。对照执行记录及结果指标，才能判断当地实际进展。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-reform-opener-turning-points-versus-outcomes.r395-hi3-basic",
+      "topic": "history.survey-upper-reform-opener-turning-points-versus-outcomes",
+      "type": "choice",
+      "prompt": "改革开放时间轴把1978年重要会议、1992年改革开放进入新阶段和世纪末总体生活水平变化并列。哪项属于社会结果？",
+      "options": [
+        "1978年会议召开",
+        "世纪末总体生活水平变化",
+        "1992年阶段划分",
+        "时间轴的编排日期"
+      ],
+      "correct": 1,
+      "hint": "社会结果回答生活状况怎样变化。",
+      "feedback": "生活水平是社会状况指标。会议是事件，进入新阶段是历史分期。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-reform-opener-turning-points-versus-outcomes.r395-hi3-transfer",
+      "topic": "history.survey-upper-reform-opener-turning-points-versus-outcomes",
+      "type": "choice",
+      "prompt": "研究者要判断某县生活水平的变化是否与全国概括同步，手中只有全国重要会议年表。哪组材料更匹配？",
+      "options": [
+        "各次会议会场照片",
+        "该县一户居民某天的购物单",
+        "同一指标下该县与全国历年的生活统计",
+        "全国会议发言人数"
+      ],
+      "correct": 2,
+      "hint": "比较同步性需要两个层级的连续时间记录。",
+      "feedback": "县与全国的同口径序列能比较变化时间，单个家庭的一次购物无法代表全县趋势。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-republic-opener-multi-track-periodization.r395-hi3-basic",
+      "topic": "history.survey-upper-republic-opener-multi-track-periodization",
+      "type": "choice",
+      "prompt": "近代史展览有政体、社会经济、思想文化三条时间线。记录某地民族工业企业数量变化的表应放在哪里？",
+      "options": [
+        "政体线",
+        "思想文化线",
+        "社会经济线",
+        "只能放入政权更替表"
+      ],
+      "correct": 2,
+      "hint": "先看表中统计的对象。",
+      "feedback": "企业数量是经济活动指标，适合社会经济线。时代相近不意味着所有材料属于同一主题。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-republic-opener-multi-track-periodization.r395-hi3-transfer",
+      "topic": "history.survey-upper-republic-opener-multi-track-periodization",
+      "type": "choice",
+      "prompt": "某同学想分开研究民国初年的政体设计和新文化思潮的传播。资料甲为临时约法文本，乙为相关刊物各地的订阅记录，丙为工厂产量。应依次选哪两份？",
+      "options": [
+        "乙、甲",
+        "甲、乙",
+        "丙、乙",
+        "甲、丙"
+      ],
+      "correct": 1,
+      "hint": "规范文本和传播范围各需要什么证据？",
+      "feedback": "约法能查制度设计，订阅记录能查刊物到达哪些地区。产量表对应经济问题。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-republic-year-table-key-dates-and-active-verbs.r395-hi3-basic",
+      "topic": "history.survey-upper-republic-year-table-key-dates-and-active-verbs",
+      "type": "choice",
+      "prompt": "近代史卡片分别记录武昌起义爆发、南京临时政府成立、清帝退位和《中华民国临时约法》颁布。哪一项属于1911年？",
+      "options": [
+        "武昌起义爆发",
+        "南京临时政府成立",
+        "清帝退位",
+        "临时约法颁布"
+      ],
+      "correct": 0,
+      "hint": "先辨起义年份和次年的制度变化。",
+      "feedback": "武昌起义发生在1911年，另外三项发生在1912年。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-republic-year-table-key-dates-and-active-verbs.r395-hi3-transfer",
+      "topic": "history.survey-upper-republic-year-table-key-dates-and-active-verbs",
+      "type": "choice",
+      "prompt": "年表按1912年1月1日、2月12日和3月11日排了三张事件卡。首张是南京临时政府成立，末张是临时约法颁布。中间的卡应写哪个动作？",
+      "options": [
+        "武昌起义爆发",
+        "清帝退位",
+        "临时约法再次颁布",
+        "南京临时政府首次成立"
+      ],
+      "correct": 1,
+      "hint": "核对动作与日期，不要把不同事件合并。",
+      "feedback": "1912年2月12日对应清帝退位，位置在临时政府成立与临时约法颁布之间。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-resistance-table-dates-different-stage-labels.r395-hi3-basic",
+      "topic": "history.survey-upper-resistance-table-dates-different-stage-labels",
+      "type": "choice",
+      "prompt": "将九一八事变和七七事变分别放进1931年、1937年之后，还需标明抗战范围。1937年节点应配哪项？",
+      "options": [
+        "局部抗战才开始",
+        "抗战胜利",
+        "全民族抗战开始",
+        "战后阶段开始"
+      ],
+      "correct": 2,
+      "hint": "区分局部开始和范围扩大。",
+      "feedback": "1931年九一八事变后局部抗战开始，1937年七七事变是全民族抗战开始的标志。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-resistance-table-dates-different-stage-labels.r395-hi3-transfer",
+      "topic": "history.survey-upper-resistance-table-dates-different-stage-labels",
+      "type": "choice",
+      "prompt": "一份模拟检索表要查局部抗战开始后、全民族抗战开始前的资料。下列哪份时间完全落在这个区间内？",
+      "options": [
+        "1930年记录",
+        "1938年记录",
+        "1946年记录",
+        "1934年记录"
+      ],
+      "correct": 3,
+      "hint": "筛选1931年和1937年两个节点之间的年份。",
+      "feedback": "1934年位于两节点之间。1930年更早，1938年与1946年都已越过第二个节点。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-ricci-world-map-purpose-and-limits.r395-hi3-basic",
+      "topic": "history.survey-upper-ricci-world-map-purpose-and-limits",
+      "type": "choice",
+      "prompt": "研究利玛窦《坤舆万国全图》如何介绍世界地理知识，哪项观察最直接？",
+      "options": [
+        "现代展柜的宽度",
+        "现代拍摄使用的镜头",
+        "展馆当天的参观人数",
+        "图上各洲的绘制和中文说明"
+      ],
+      "correct": 3,
+      "hint": "研究地图传达的内容。",
+      "feedback": "图上的地理轮廓和文字能说明制图者传达了什么地理知识。展览条件反映的是后来的展示。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-ricci-world-map-purpose-and-limits.r395-hi3-transfer",
+      "topic": "history.survey-upper-ricci-world-map-purpose-and-limits",
+      "type": "choice",
+      "prompt": "模拟校勘发现某摹本的一段海岸轮廓与原图不同。若要评价原图的测绘局限，哪种处理更合适？",
+      "options": [
+        "将全部摹写差异归给原作者",
+        "由一处差异认定地图没有传播价值",
+        "核实原图版本，再与同尺度可靠地理资料比对",
+        "按摹本收藏地点推算海岸长度"
+      ],
+      "correct": 2,
+      "hint": "区分原图表现和后来的摹写变化。",
+      "feedback": "先排除摹写带来的差异，再比较原图与地理资料，评价才针对原图本身。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-sanyuanli-account-verifiable-claims.r395-hi3-basic",
+      "topic": "history.survey-upper-sanyuanli-account-verifiable-claims",
+      "type": "choice",
+      "prompt": "有关三元里的地方记述概括了乡村间互通消息、有人捐资、有人出力。哪条整理保留了可核对的行动？",
+      "options": [
+        "认定人人都捐了相同金额",
+        "据此算出每个乡总人口",
+        "分列传讯、捐资和出力，并记下资料出处",
+        "认为捐资人必定都来自一户"
+      ],
+      "correct": 2,
+      "hint": "不要把行动类别改成未给出的数量。",
+      "feedback": "记述能支持多种参与方式，未给出逐人名单和金额，分类记录便于后续核对。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-sanyuanli-account-verifiable-claims.r395-hi3-transfer",
+      "topic": "history.survey-upper-sanyuanli-account-verifiable-claims",
+      "type": "choice",
+      "prompt": "研究三元里社会参与时，模拟档案甲为某乡捐款名录，乙为同乡出力名单。要查同一批人是否兼有两种行动，哪一步最重要？",
+      "options": [
+        "把两表人数相加当作不同人数",
+        "只看两表纸张是否同色",
+        "任取一个同姓者认作同一人",
+        "按时间、籍贯和身份核对两份名单中的人"
+      ],
+      "correct": 3,
+      "hint": "同姓或同名未必就是同一个人。",
+      "feedback": "交叉核查身份和时段有助于找到重复参与者。直接相加会把同一人重复计算。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-seventh-congress-report-resolution-and-constitution.r395-hi3-basic",
+      "topic": "history.survey-upper-seventh-congress-report-resolution-and-constitution",
+      "type": "choice",
+      "prompt": "中共七大资料包括政治报告《论联合政府》、修改党章的报告和通过的党章。研究修改党章时提出的理由，应优先查什么？",
+      "options": [
+        "修改党章的报告",
+        "会议举办地地图",
+        "参会者住宿表",
+        "仅查正式党章的印刷页数"
+      ],
+      "correct": 0,
+      "hint": "要找的是解释修改的理由。",
+      "feedback": "修改报告可查相关论证。正式党章适合核对会议最终通过的具体表述。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-seventh-congress-report-resolution-and-constitution.r395-hi3-transfer",
+      "topic": "history.survey-upper-seventh-congress-report-resolution-and-constitution",
+      "type": "choice",
+      "prompt": "模拟编目员把七大政治报告中的一项主张直接标为正式党章条文。校对时应如何处理？",
+      "options": [
+        "只核政治报告封面的日期",
+        "把同一次会议的文本都归作党章",
+        "用后世纪念文章替代会议定本",
+        "查通过的党章是否有对应规定，再分列两份文本"
+      ],
+      "correct": 3,
+      "hint": "会议相同不等于文件性质相同。",
+      "feedback": "政治报告可研究主张，正式规定要回到通过的党章。并列出处能保留两者的区别。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-song-civil-administration-diagram-and-author-claim.r395-hi3-basic",
+      "topic": "history.survey-upper-song-civil-administration-diagram-and-author-claim",
+      "type": "choice",
+      "prompt": "北宋职权教学图把政务处理与财政收支分为两栏。若资料卡写着核算各地上缴财赋，应优先归入哪栏？",
+      "options": [
+        "一般政务中的人事任免",
+        "礼仪活动",
+        "财政收支",
+        "地名沿革"
+      ],
+      "correct": 2,
+      "hint": "找出办理对象是钱物还是人员。",
+      "feedback": "上缴财赋直接涉及财政收入，归入收支栏可以显示职能分工。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-song-civil-administration-diagram-and-author-claim.r395-hi3-transfer",
+      "topic": "history.survey-upper-song-civil-administration-diagram-and-author-claim",
+      "type": "choice",
+      "prompt": "一篇北宋奏议称各级衔接周密。现要检验某项财政事务是否传递快捷，哪份模拟资料最有价值？",
+      "options": [
+        "官署名称一览表",
+        "赞扬该制度的文章篇数",
+        "各官署的门牌尺寸",
+        "同一批公文从发出到各级收讫的日期"
+      ],
+      "correct": 3,
+      "hint": "效率判断需要事项及经过的时间。",
+      "feedback": "同批公文可以追踪各段耗时，制度图和奏议中的评价都不能直接替代办理时间。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-song-era-polities-foundation-and-overlap.r395-hi3-basic",
+      "topic": "history.survey-upper-song-era-polities-foundation-and-overlap",
+      "type": "choice",
+      "prompt": "年表只记契丹政权建立于916年、北宋建立于960年、西夏建立于1038年。由这些起始年份可直接判断什么？",
+      "options": [
+        "三者一定同年终结",
+        "北宋建立早于西夏",
+        "三者存在期间从未重合",
+        "西夏在北宋原都城建立"
+      ],
+      "correct": 1,
+      "hint": "只比较题给起始年份。",
+      "feedback": "960年早于1038年，故可排出建立顺序。是否并存还要知道终止年代，地点也需要地图证据。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-song-era-polities-foundation-and-overlap.r395-hi3-transfer",
+      "topic": "history.survey-upper-song-era-polities-foundation-and-overlap",
+      "type": "choice",
+      "prompt": "模拟政权年表甲存续于920至1000年，乙存续于960至1050年。想制作二者并存时期的地理图，应选哪一年并配什么资料？",
+      "options": [
+        "940年，配甲的建立记录",
+        "1030年，配乙的都城照片",
+        "980年，配该年两者辖境资料",
+        "1051年，配两者的建立年份"
+      ],
+      "correct": 2,
+      "hint": "先找两个存续区间的交集。",
+      "feedback": "960至1000年两者并存，980年在其中。辖境图还需要与该年对应的地理材料。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-song-yuan-porcelain-object-type-and-circulation.r395-hi3-basic",
+      "topic": "history.survey-upper-song-yuan-porcelain-object-type-and-circulation",
+      "type": "choice",
+      "prompt": "宋元瓷器展柜陈列同一时期的几件碗、瓶和盘，未列出土地点。依据器物可以直接比较什么？",
+      "options": [
+        "各海外市场的销量",
+        "每条商路的税率",
+        "口沿、器形和纹饰",
+        "各地消费者的购买频率"
+      ],
+      "correct": 2,
+      "hint": "问哪些信息可以在器物上看到。",
+      "feedback": "器形和纹饰属于物件可见特征，交易规模与流向还需要出土或商业记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-song-yuan-porcelain-object-type-and-circulation.r395-hi3-transfer",
+      "topic": "history.survey-upper-song-yuan-porcelain-object-type-and-circulation",
+      "type": "choice",
+      "prompt": "模拟考古报告记录海外两处同期遗址出土了与某窑产品相符的瓷片。若要进一步判断产品是否来自该窑，最值得补充哪项？",
+      "options": [
+        "比较两份报告封面的字体",
+        "仅统计当代复制品价格",
+        "把出土地点直接视为生产地点",
+        "将瓷片胎釉成分和工艺与已知窑址样本对照"
+      ],
+      "correct": 3,
+      "hint": "出土地能确定发现位置，产地还须另证。",
+      "feedback": "窑址样本和出土瓷片的材料、工艺对照可加强产地判断，进而研究异地流通。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-southeast-agreement-unsigned-and-local-acts.r395-hi3-basic",
+      "topic": "history.survey-upper-southeast-agreement-unsigned-and-local-acts",
+      "type": "choice",
+      "prompt": "东南互保材料记有地方与领事商议安排，也记有相关文本未签字。档案卡应如何登记？",
+      "options": [
+        "已经正式签署全部条款",
+        "交涉有记载，签署栏保留未签字",
+        "从未发生过交涉",
+        "各地执行程度完全相同"
+      ],
+      "correct": 1,
+      "hint": "协商与签字是两个环节。",
+      "feedback": "有协商记录不能改写成已签字。文本未签也不能反推双方从未商谈。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-southeast-agreement-unsigned-and-local-acts.r395-hi3-transfer",
+      "topic": "history.survey-upper-southeast-agreement-unsigned-and-local-acts",
+      "type": "choice",
+      "prompt": "研究东南互保时一份材料只有议定文本的草案，另一份是某省同一时期发出的办事指令。要核实该省实际做了什么，还缺什么？",
+      "options": [
+        "另一份相同草案",
+        "仅列各省名称的表",
+        "只记会谈人数的名单",
+        "当地收办和执行情况的记录"
+      ],
+      "correct": 3,
+      "hint": "把草案、指令与实际行为区分开。",
+      "feedback": "指令说明要求，地方办理记录才能进一步显示行动和时间，也不能从一省概括全部地区。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-spring-autumn-capital-legend-and-present-location.r395-hi3-basic",
+      "topic": "history.survey-upper-spring-autumn-capital-legend-and-present-location",
+      "type": "choice",
+      "prompt": "模拟春秋地图以双圈表示周王城，以方框表示诸侯国都。洛邑旁为双圈，曲阜旁为方框。两地在图中的类别分别是什么？",
+      "options": [
+        "诸侯国都、王城",
+        "都是王城",
+        "王城、诸侯国都",
+        "都是诸侯国都"
+      ],
+      "correct": 2,
+      "hint": "对照符号而非现代地名。",
+      "feedback": "双圈对应周王城，方框对应诸侯国都，两个点承担的政治角色不同。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-spring-autumn-capital-legend-and-present-location.r395-hi3-transfer",
+      "topic": "history.survey-upper-spring-autumn-capital-legend-and-present-location",
+      "type": "choice",
+      "prompt": "春秋图的数字索引同时列今地名和当时的地点类型。同学想汇总诸侯国都，怎样筛选才合适？",
+      "options": [
+        "凡今天是省会的一律选入",
+        "按古代国都符号筛选，再另栏保留今地名",
+        "把周王城也全算作诸侯国都",
+        "只按今天城市人口排序"
+      ],
+      "correct": 1,
+      "hint": "现代定位与古代政治身份要分开。",
+      "feedback": "诸侯国都是地图标出的历史类别，今地名用于定位，不能决定古代行政或政治身份。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-states-coins-difference-without-inferred-exchange-rates.r395-hi3-basic",
+      "topic": "history.survey-upper-states-coins-difference-without-inferred-exchange-rates",
+      "type": "choice",
+      "prompt": "列国货币图录分别收录齐、燕刀币和楚蚁鼻钱，附器物尺寸与形状，未收账簿。哪项可直接从图录比较？",
+      "options": [
+        "三地市场的总成交额",
+        "各类钱币的实时兑换价",
+        "所有市场实际接受的币种",
+        "所列钱币的外形差异"
+      ],
+      "correct": 3,
+      "hint": "先列出图录提供的字段。",
+      "feedback": "尺寸和形状能支持器物比较，市场交易与兑换情况超出图录范围。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-states-coins-difference-without-inferred-exchange-rates.r395-hi3-transfer",
+      "topic": "history.survey-upper-states-coins-difference-without-inferred-exchange-rates",
+      "type": "choice",
+      "prompt": "一处模拟遗址出土两种钱币各30枚。学生推论两币可以一比一兑换。哪类补充证据最直接？",
+      "options": [
+        "两种币放在同一展柜的照片",
+        "同地同期写明两种货币换算数额的契约",
+        "出土钱币的编号次序",
+        "两种币的现代复制品数量"
+      ],
+      "correct": 1,
+      "hint": "出土枚数是否就是交易比价？",
+      "feedback": "同处出土数量相等不代表币值相同。兑换契约中的对应金额才能核查比价。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-strait-2015-photo-and-trade-data.r395-hi3-basic",
+      "topic": "history.survey-upper-strait-2015-photo-and-trade-data",
+      "type": "choice",
+      "prompt": "资料甲是带日期和地点说明的2015年会面照片，资料乙是按年度列出的贸易额表。要核实会面地点，应查哪项？",
+      "options": [
+        "乙的最大贸易额",
+        "乙的年度增幅",
+        "甲的地点说明并核实照片出处",
+        "甲的印刷尺寸"
+      ],
+      "correct": 2,
+      "hint": "会面与统计表各自记录了什么？",
+      "feedback": "照片及其出处能核对事件场景和地点，贸易数字不能定位会面地点。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-strait-2015-photo-and-trade-data.r395-hi3-transfer",
+      "topic": "history.survey-upper-strait-2015-photo-and-trade-data",
+      "type": "choice",
+      "prompt": "模拟展板列出一次会面照片，另列两年同口径贸易额从80增到100个单位。最严谨的解读是哪项？",
+      "options": [
+        "贸易额增加25%，仅凭这些材料不能确定原因",
+        "增加20%，且全由会面导致",
+        "照片足以确定两年的交易总额",
+        "增加25%说明每一家企业交易都增加"
+      ],
+      "correct": 0,
+      "hint": "先算相对变化，再判断能否归因。",
+      "feedback": "增幅为(100−80)÷80＝25%。总量变化不能单凭会面照片解释，也不等于所有企业都增长。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-su-bingqi-network-claim-and-site-tests.r395-hi3-basic",
+      "topic": "history.survey-upper-su-bingqi-network-claim-and-site-tests",
+      "type": "choice",
+      "prompt": "模拟考古报告显示同期两地各有连续多层出土的特色器物组合。这个发现首先支持什么研究？",
+      "options": [
+        "各地文化传统的差异与延续",
+        "两地全体居民一定来自同一家庭",
+        "两地由同一位君主统治",
+        "两地之间从无任何往来"
+      ],
+      "correct": 0,
+      "hint": "区域特征和区域隔绝是不同命题。",
+      "feedback": "各自延续的组合可用于讨论多样性，不能据差异认定彼此没有联系。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-su-bingqi-network-claim-and-site-tests.r395-hi3-transfer",
+      "topic": "history.survey-upper-su-bingqi-network-claim-and-site-tests",
+      "type": "choice",
+      "prompt": "两处史前遗址有造型相似的玉饰。若要检验区域间可能有物质交流，什么新增材料最有帮助？",
+      "options": [
+        "两地现代博物馆同日开馆",
+        "年代可比，乙地玉饰原料特征与甲地特定矿源匹配",
+        "玉饰在展柜里摆放方向相同",
+        "两份报告页数一样"
+      ],
+      "correct": 1,
+      "hint": "从外形相似走向物质来源的证据。",
+      "feedback": "可比年代和原料来源线索能加强跨地联系的解释，但不能单独确定运输路线或交易方式。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-su-qin-city-description-and-counting-limits.r395-hi3-basic",
+      "topic": "history.survey-upper-su-qin-city-description-and-counting-limits",
+      "type": "choice",
+      "prompt": "一篇描写临淄的游说文字突出街市拥挤、往来频繁。用它研究城市史，哪项结论最直接？",
+      "options": [
+        "全城常住人数已有精确统计",
+        "市内每条街都同样拥挤",
+        "作者试图表现城市繁荣",
+        "所有行人都是本地户籍居民"
+      ],
+      "correct": 2,
+      "hint": "辨认说辞的表达目的。",
+      "feedback": "拥挤描写能表现繁荣印象，未提供户籍口径和具体统计方法。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-su-qin-city-description-and-counting-limits.r395-hi3-transfer",
+      "topic": "history.survey-upper-su-qin-city-description-and-counting-limits",
+      "type": "choice",
+      "prompt": "模拟城市资料甲讲赶集时人群密集，乙列同年登记户数和各户人数。要计算登记人口，应选何种方法？",
+      "options": [
+        "按乙的统计范围合计人数",
+        "将甲的形容词换算为人数",
+        "用乙的户数直接当作人数",
+        "把赶集人数与登记人数相加"
+      ],
+      "correct": 0,
+      "hint": "先确认统计单位，防止重复。",
+      "feedback": "按户汇总登记人数可得该册覆盖的人口，赶集者可能与居民重合，不能直接相加。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-sui-grain-stock-versus-display-cost.r395-hi3-basic",
+      "topic": "history.survey-upper-sui-grain-stock-versus-display-cost",
+      "type": "choice",
+      "prompt": "模拟档案中某仓年末存粮八千石，另有一次庆典支出三百石。哪项归类正确？",
+      "options": [
+        "两者都是全年粮食产量",
+        "两者都是居民实际口粮",
+        "前者是收入，后者是家庭存粮",
+        "前者是时点库存，后者是一次支出"
+      ],
+      "correct": 3,
+      "hint": "分清存量与支出。",
+      "feedback": "年末尚存多少属于库存，一场活动耗费多少属于单次支出，二者都不能直接代表家庭消费。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-sui-grain-stock-versus-display-cost.r395-hi3-transfer",
+      "topic": "history.survey-upper-sui-grain-stock-versus-display-cost",
+      "type": "choice",
+      "prompt": "某地记述既提官仓充实，又有居民生活困难的记载。要判断不同家庭实际获得粮食的状况，还需什么资料？",
+      "options": [
+        "只查官仓建筑高度",
+        "按地区和家庭核对分发及领取记录",
+        "把一次庆典支出视为全民平均口粮",
+        "以某个仓名代替户籍单"
+      ],
+      "correct": 1,
+      "hint": "库存转到居民手中还需要什么证据？",
+      "feedback": "仓储反映存粮规模，家庭领取资料才有助于分析分配差异，因此两类记述可以并存。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-tang-two-tax-poem-and-enforcement-distinction.r395-hi3-basic",
+      "topic": "history.survey-upper-tang-two-tax-poem-and-enforcement-distinction",
+      "type": "choice",
+      "prompt": "研究唐代两税法时，资料甲概述制度目标，资料乙为白居易《重赋》中对税外负担的批评。乙更适合研究什么？",
+      "options": [
+        "诗人如何反映征收中的问题",
+        "完整法令逐条规定",
+        "各地户均负担的精确数字",
+        "所有地区完全相同的执行结果"
+      ],
+      "correct": 0,
+      "hint": "注意诗歌的体裁和表达对象。",
+      "feedback": "诗歌批评提供认识执行偏差的线索，不能替代法令原文和按户征收的账目。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-tang-two-tax-poem-and-enforcement-distinction.r395-hi3-transfer",
+      "topic": "history.survey-upper-tang-two-tax-poem-and-enforcement-distinction",
+      "type": "choice",
+      "prompt": "模拟地方账册中某户应纳十单位，实收十二单位。要检验多出的两单位是否属于额外征收，下一步最有价值的是哪项？",
+      "options": [
+        "直接推断全国都多收两成",
+        "只统计诗歌行数",
+        "核对当期适用条文、账目名目与收据",
+        "把应纳数改成实收数"
+      ],
+      "correct": 2,
+      "hint": "差额存在和差额性质需要分别证明。",
+      "feedback": "名目与适用条文能帮助判断差额是否有依据，单户差额不能外推到所有地区。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-theory-entry-amendment-vs-guiding-status.r395-hi3-basic",
+      "topic": "history.survey-upper-theory-entry-amendment-vs-guiding-status",
+      "type": "choice",
+      "prompt": "会议资料显示科学发展观于2007年写入党章，2012年确立为指导思想。两个动作相隔多少年？",
+      "options": [
+        "4年",
+        "6年",
+        "5年",
+        "同一年"
+      ],
+      "correct": 2,
+      "hint": "按年份相减，不把首尾都算作完整间隔。",
+      "feedback": "2012−2007＝5。写入文本与确立指导地位是两项记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-theory-entry-amendment-vs-guiding-status.r395-hi3-transfer",
+      "topic": "history.survey-upper-theory-entry-amendment-vs-guiding-status",
+      "type": "choice",
+      "prompt": "模拟数据库只用理论名称作唯一标识，导入科学发展观的2007年写入记录和2012年确立指导思想记录时后一条覆盖前一条。怎样调整最好？",
+      "options": [
+        "删除全部年份",
+        "按理论名称、会议年份和文件动作分别存储",
+        "只保留最后一次记载",
+        "把两次会议统一改成同一年"
+      ],
+      "correct": 1,
+      "hint": "同一理论可以对应多个历史事件。",
+      "feedback": "加入时间和动作能区分同一对象在不同阶段的记录，不会把写入历程压成一个日期。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-third-line-investment-and-enterprise-shares.r395-hi3-basic",
+      "topic": "history.survey-upper-third-line-investment-and-enterprise-shares",
+      "type": "choice",
+      "prompt": "三线建设资料提到某一时期相关地区的投资占全国同期投资43.5%。计算这个比例时分母是什么？",
+      "options": [
+        "相关地区企业家数",
+        "全国当年人口",
+        "全国同期相应投资总额",
+        "相关地区职工人数"
+      ],
+      "correct": 2,
+      "hint": "投资金额要与同范围的投资总额相比。",
+      "feedback": "43.5%描述投入的金额份额，分母是全国同期投资总额，不能误用企业个数。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-third-line-investment-and-enterprise-shares.r395-hi3-transfer",
+      "topic": "history.survey-upper-third-line-investment-and-enterprise-shares",
+      "type": "choice",
+      "prompt": "模拟统计表列全国同期投资500亿元，其中某地区200亿元。全国大型企业300家，其中该地区135家。该地区两项占比依次为多少？",
+      "options": [
+        "45%和40%",
+        "40%和40%",
+        "45%和45%",
+        "40%和45%"
+      ],
+      "correct": 3,
+      "hint": "按金额和家数分别相除。",
+      "feedback": "投资占比200÷500＝40%，企业数量占比135÷300＝45%。两者分母不同。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-tokyo-trial-commence-duration-and-scope.r395-hi3-basic",
+      "topic": "history.survey-upper-tokyo-trial-commence-duration-and-scope",
+      "type": "choice",
+      "prompt": "东京审判资料将1946年标为诉讼开始的年份。把这年放在哪一栏最准确？",
+      "options": [
+        "所有被审事件的发生年份",
+        "审理程序的时间节点",
+        "全部审判结束的年份",
+        "全部案卷整理完成的年份"
+      ],
+      "correct": 1,
+      "hint": "审理行为与所审事件有不同的时间。",
+      "feedback": "诉讼开始属于司法程序的节点，不能将此前所涉事件统一改记为1946年发生。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-tokyo-trial-commence-duration-and-scope.r395-hi3-transfer",
+      "topic": "history.survey-upper-tokyo-trial-commence-duration-and-scope",
+      "type": "choice",
+      "prompt": "展览说明东京审判中有25人被判有罪。若要把该项录入统计表，应怎样命名？",
+      "options": [
+        "战后世界全部审判的被告总数",
+        "所有卷宗的文件数",
+        "全部受到调查而未经审理的人数",
+        "该次审判中被判有罪的人数"
+      ],
+      "correct": 3,
+      "hint": "同时保留程序范围和裁判结果。",
+      "feedback": "25对应这次审判中有罪判决涉及的人数，不能扩大到全部战后案件或其他程序阶段。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-treaties-by-year-and-parties-not-title-alone.r395-hi3-basic",
+      "topic": "history.survey-upper-treaties-by-year-and-parties-not-title-alone",
+      "type": "choice",
+      "prompt": "档案中同年分别有中英与中法《北京条约》。已有标题和年份，新增哪一项最能区分这两份档案？",
+      "options": [
+        "签署双方",
+        "中文标题字数",
+        "条约名称的首字",
+        "年份所在世纪"
+      ],
+      "correct": 0,
+      "hint": "应找两份档案内容不同的字段。",
+      "feedback": "一份为中英之间，另一份为中法之间。同年同名时，签署方直接区分文本。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-treaties-by-year-and-parties-not-title-alone.r395-hi3-transfer",
+      "topic": "history.survey-upper-treaties-by-year-and-parties-not-title-alone",
+      "type": "choice",
+      "prompt": "模拟资料库中两张卡均写《北京条约》，其中甲标中俄，乙只标年份。要判断乙是否与甲属于同一份条约，最稳妥的做法是什么？",
+      "options": [
+        "见同名就合并",
+        "回查乙的签署方、具体日期和条文",
+        "因卡片纸色不同判作不同条约",
+        "以扫描时间当作签署日期"
+      ],
+      "correct": 1,
+      "hint": "档案副本的制作信息不等于签约信息。",
+      "feedback": "同名条约可能涉及不同国家。补齐签署方和日期再比对文本，才能判断是否为同一文件。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-tribute-painting-attribution-and-diplomatic-records.r395-hi3-basic",
+      "topic": "history.survey-upper-tribute-painting-attribution-and-diplomatic-records",
+      "type": "choice",
+      "prompt": "一幅《职贡图》图注说明作者归属为传称，画面可见使者和携带的物品。展签怎样写才保留原有证据强度？",
+      "options": [
+        "把传称改成有亲笔签名",
+        "认定画上每件物品都有实物存世",
+        "由构图直接写出使节到达日",
+        "标记传称作者，另栏描述人物和物品"
+      ],
+      "correct": 3,
+      "hint": "将作者归属与画面观察分开。",
+      "feedback": "作者尚属传称，图中人物和物品则可以观察。二者不能互相替代。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-tribute-painting-attribution-and-diplomatic-records.r395-hi3-transfer",
+      "topic": "history.survey-upper-tribute-painting-attribution-and-diplomatic-records",
+      "type": "choice",
+      "prompt": "研究者想核对《职贡图》所绘某类使者是否曾在特定年份来访。哪份新增材料最相关？",
+      "options": [
+        "当代画框的购置发票",
+        "该年的接待文书及来使名录",
+        "作品的印刷份数",
+        "现代观众最喜欢的色彩"
+      ],
+      "correct": 1,
+      "hint": "问题要求核查真实来访和时间。",
+      "feedback": "接待文书及名录可以比对时间和人员。画面主题本身无法锁定某次来访。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-unit-outline-distinguish-periods-from-questions.r395-hi3-basic",
+      "topic": "history.survey-upper-unit-outline-distinguish-periods-from-questions",
+      "type": "choice",
+      "prompt": "研究早期国家形成、战国变法、秦汉国家建设三个阶段，若问题是某项战国变法如何改变官员选用，首选什么？",
+      "options": [
+        "战国有关任官的政令与任用记录",
+        "史前聚落分布图",
+        "汉代郡县仓储账",
+        "清代人口总表"
+      ],
+      "correct": 0,
+      "hint": "同时匹配时间和问题。",
+      "feedback": "战国政令可看任官要求，相应任用记录可核对执行。其他时期材料不能直接回答。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-unit-outline-distinguish-periods-from-questions.r395-hi3-transfer",
+      "topic": "history.survey-upper-unit-outline-distinguish-periods-from-questions",
+      "type": "choice",
+      "prompt": "模拟展览依次研究早期聚落分化、战国地方改革和秦汉郡县运作。资料甲为秦汉县署文书，乙为早期聚落等级调查，丙为战国地方政令。正确的取材顺序是什么？",
+      "options": [
+        "甲、乙、丙",
+        "乙、丙、甲",
+        "丙、乙、甲",
+        "乙、甲、丙"
+      ],
+      "correct": 1,
+      "hint": "逐一核对材料的年代和对象。",
+      "feedback": "早期聚落用乙，战国地方改革用丙，秦汉郡县运作用甲。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-war-unit-opener-place-events-in-intervals.r395-hi3-basic",
+      "topic": "history.survey-upper-war-unit-opener-place-events-in-intervals",
+      "type": "choice",
+      "prompt": "课堂分期以1931年九一八事变、1937年七七事变和1945年抗战胜利为界。1939年的记录属于哪个阶段？",
+      "options": [
+        "局部抗战开始以前",
+        "全民族抗战阶段",
+        "局部抗战开始至全民族抗战前",
+        "抗战胜利后的阶段"
+      ],
+      "correct": 1,
+      "hint": "把1939放进三个节点之间。",
+      "feedback": "1939年晚于1937年且早于1945年，落在全民族抗战阶段。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-war-unit-opener-place-events-in-intervals.r395-hi3-transfer",
+      "topic": "history.survey-upper-war-unit-opener-place-events-in-intervals",
+      "type": "choice",
+      "prompt": "模拟展柜分为局部抗战、全民族抗战、抗战胜利后。三份地方生活记录按甲1935年、乙1947年、丙1942年编号，展柜顺序应放哪几份？",
+      "options": [
+        "乙、甲、丙",
+        "甲、乙、丙",
+        "甲、丙、乙",
+        "丙、甲、乙"
+      ],
+      "correct": 2,
+      "hint": "以1937年和1945年的阶段变化为参照。",
+      "feedback": "1935年属于局部抗战时期，1942年属于全民族抗战时期，1947年已经进入战后。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-warring-states-map-as-dated-snapshot.r395-hi3-basic",
+      "topic": "history.survey-upper-warring-states-map-as-dated-snapshot",
+      "type": "choice",
+      "prompt": "一张模拟战国图注写明各国国都只按公元前300年的情况标出。哪项适合直接查图？",
+      "options": [
+        "图示年份某国国都的标注位置",
+        "该国全部迁都次数",
+        "该国每代君主居住时长",
+        "整个战国时期始终不变的疆域"
+      ],
+      "correct": 0,
+      "hint": "辨认地图代表的时点。",
+      "feedback": "单一年份给出当时的点位，无法显示之前和之后每次迁都。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-warring-states-map-as-dated-snapshot.r395-hi3-transfer",
+      "topic": "history.survey-upper-warring-states-map-as-dated-snapshot",
+      "type": "choice",
+      "prompt": "模拟战国都城图中，公元前340年某国都城标在甲地，公元前300年标在乙地。两图口径一致。能确认什么？",
+      "options": [
+        "迁都必在公元前320年",
+        "两个时点的标注不同，迁都确年仍需查证",
+        "两地在整个时期始终都是国都",
+        "前300年的图一定更早"
+      ],
+      "correct": 1,
+      "hint": "不要把两时点的中点当成事件日期。",
+      "feedback": "两图显示都城点位变化，无法仅凭两图确定变化发生的具体年份或次数。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-wartime-civilian-count-unfinished-registers.r395-hi3-basic",
+      "topic": "history.survey-upper-wartime-civilian-count-unfinished-registers",
+      "type": "choice",
+      "prompt": "某地战时平民损失的模拟汇总注明仅覆盖已报送的街区，受伤人数至少420人。哪条展签准确？",
+      "options": [
+        "全市平民死亡恰好420人",
+        "已报送街区的平民受伤人数不少于420人",
+        "全市伤亡不超过420人",
+        "全国平民受伤420人"
+      ],
+      "correct": 1,
+      "hint": "保留地区、人员类别和下限。",
+      "feedback": "至少表示下限，范围为报送街区，统计对象是受伤平民，不能改成全市死亡总数。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-wartime-civilian-count-unfinished-registers.r395-hi3-transfer",
+      "topic": "history.survey-upper-wartime-civilian-count-unfinished-registers",
+      "type": "choice",
+      "prompt": "模拟战时档案甲列某区某月平民伤者至少80人，乙列同月同区医院接收的平民伤者50人。两份名单是否重叠尚不清楚。怎样写最稳妥？",
+      "options": [
+        "保留至少80人的下限，另列医院记录并待去重",
+        "合并成恰好130人",
+        "取两数平均为65人",
+        "用50人替换全部地区记录"
+      ],
+      "correct": 0,
+      "hint": "同一伤者是否可能被两边登记？",
+      "feedback": "医院名单可能与地区记录重叠，不能直接相加。已知的地区下限仍应保留。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-wartime-pair-statements-common-theme-and-speaker.r395-hi3-basic",
+      "topic": "history.survey-upper-wartime-pair-statements-common-theme-and-speaker",
+      "type": "choice",
+      "prompt": "1937年两份材料的课堂摘要分别涉及合作抗战的安排和守土责任的表态。两者可以在什么共同议题下对读？",
+      "options": [
+        "清代口岸管理",
+        "战国时期迁都",
+        "战后审判程序",
+        "对外抗战"
+      ],
+      "correct": 3,
+      "hint": "从两份摘要提取共同背景。",
+      "feedback": "两份表述都回应抗战问题，但合作安排和守土责任各有侧重。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-wartime-pair-statements-common-theme-and-speaker.r395-hi3-transfer",
+      "topic": "history.survey-upper-wartime-pair-statements-common-theme-and-speaker",
+      "type": "choice",
+      "prompt": "整理1937年的合作宣言与另一方的讲话时，学生把宣言中一方提出的具体安排直接归到双方名下。哪种改法更准确？",
+      "options": [
+        "只要同年发布就视为逐字一致",
+        "以一种文本的承诺代替另一方行动",
+        "分列发言方、日期和各自主张，再核对共同部分",
+        "删去发言主体，只保留结果"
+      ],
+      "correct": 2,
+      "hint": "共同议题并不说明具体承诺相同。",
+      "feedback": "逐份核对谁在何时提出什么，才能区别共同议题和各自表态。是否落实还须行动记录。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-wei-policy-groups-and-actual-household-changes.r395-hi3-basic",
+      "topic": "history.survey-upper-wei-policy-groups-and-actual-household-changes",
+      "type": "choice",
+      "prompt": "北魏改革专题把改服饰、变更姓氏、鼓励通婚列为三类措施。哪种资料最适合核查一地通婚的实际情况？",
+      "options": [
+        "服饰样式的规定",
+        "改姓名单的篇幅",
+        "能核对婚姻双方身份及年代的婚姻记录",
+        "后人对改革者的总评"
+      ],
+      "correct": 2,
+      "hint": "找能辨认婚姻双方的记录。",
+      "feedback": "涉及双方身份与婚姻时间的资料可用于研究具体通婚，其他措施不能替代。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-wei-policy-groups-and-actual-household-changes.r395-hi3-transfer",
+      "topic": "history.survey-upper-wei-policy-groups-and-actual-household-changes",
+      "type": "choice",
+      "prompt": "模拟资料甲列出改革后的服饰规定，乙为同地不同时期有年代依据的服饰图像。比较两者能怎样推进研究？",
+      "options": [
+        "先整理要求，再考察当地形象变化是否与要求相符",
+        "从规定推断所有人当天已换装",
+        "以一张图像确定全国换装率",
+        "按图像颜色推断每户改姓时间"
+      ],
+      "correct": 0,
+      "hint": "把规定与采用证据分开。",
+      "feedback": "规定讲应如何改变，图像提供当地形象资料。对照可发现线索，仍须保留图像范围限制。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-wei-surname-decree-and-later-genealogy.r395-hi3-basic",
+      "topic": "history.survey-upper-wei-surname-decree-and-later-genealogy",
+      "type": "choice",
+      "prompt": "模拟北魏改姓资料有两层，正文列旧姓与新姓的对应，后世注文讨论家族身份。要制作诏令规定的改姓对照表，首选什么？",
+      "options": [
+        "正文的姓氏对应关系",
+        "后世注家的身份评价",
+        "现代读者的评论",
+        "书本装订次序"
+      ],
+      "correct": 0,
+      "hint": "先界定要整理哪个时代的内容。",
+      "feedback": "正文中的对应关系能重建改姓要求，后出的评论反映注家理解。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-wei-surname-decree-and-later-genealogy.r395-hi3-transfer",
+      "topic": "history.survey-upper-wei-surname-decree-and-later-genealogy",
+      "type": "choice",
+      "prompt": "模拟资料中，旧姓甲被规定改为乙。数代后发现一块署乙姓的墓志。若要论证墓主家族确由甲姓改来，还缺什么？",
+      "options": [
+        "另一位无关乙姓人物的画像",
+        "墓志所用石材颜色",
+        "可连续核对亲属、年代和改姓经过的文书",
+        "同一改姓名单的复印件"
+      ],
+      "correct": 2,
+      "hint": "相同姓氏是否能唯一确定家族来源？",
+      "feedback": "姓氏对应只是检索线索，家族归属要靠可衔接的人物和世代关系证明。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-well-field-text-model-and-actual-boundaries.r395-hi3-basic",
+      "topic": "history.survey-upper-well-field-text-model-and-actual-boundaries",
+      "type": "choice",
+      "prompt": "模拟井田文本将一块地等分成九块，中间一块共同耕作，外围八块分给各户。按这个模型，共作田占全部面积多少？",
+      "options": [
+        "八分之一",
+        "九分之一",
+        "九分之八",
+        "二分之一"
+      ],
+      "correct": 1,
+      "hint": "先看总份数和共作份数。",
+      "feedback": "九块等大，共作田为其中一块，因此占九分之一。这是模型比例。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-well-field-text-model-and-actual-boundaries.r395-hi3-transfer",
+      "topic": "history.survey-upper-well-field-text-model-and-actual-boundaries",
+      "type": "choice",
+      "prompt": "某遗址发现交错沟渠，研究者想把沟渠范围与井田文本中的共同耕作范围等同。哪个问题尚待验证？",
+      "options": [
+        "沟渠年代、实际用途和田块经营关系是否对应",
+        "文本在现代刊物中的字号",
+        "遗址照片的打印数量",
+        "现代展览是否使用方形柜"
+      ],
+      "correct": 0,
+      "hint": "水利设施与土地经营组织属于不同证据。",
+      "feedback": "沟渠形态并不直接表明土地由谁经营，需要核对年代、灌排范围和经营材料。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-wuhou-shrine-photo-and-third-century-writing.r395-hi3-basic",
+      "topic": "history.survey-upper-wuhou-shrine-photo-and-third-century-writing",
+      "type": "choice",
+      "prompt": "武侯祠的一张当代照片呈现祠内塑像和纪念性陈设。它最能直接支持哪项观察？",
+      "options": [
+        "汉末某次会谈逐字说了什么",
+        "汉末每位人物的真实容貌",
+        "拍摄时纪念空间怎样布置",
+        "祠内所有物件都制作于汉末"
+      ],
+      "correct": 2,
+      "hint": "看照片拍摄时间和被摄对象。",
+      "feedback": "照片记录拍摄时可见的陈设，可以研究后世纪念方式，不能作为汉末会谈的现场记录。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-wuhou-shrine-photo-and-third-century-writing.r395-hi3-transfer",
+      "topic": "history.survey-upper-wuhou-shrine-photo-and-third-century-writing",
+      "type": "choice",
+      "prompt": "展板将后世武侯祠匾额与有关汉末人物活动的早期记述并列。若分别研究后人怎样纪念和当年发生何事，应怎样安排？",
+      "options": [
+        "匾额用于纪念史，早期记述经考证用于事件史",
+        "只凭匾额确定事件发生时辰",
+        "以后来的修建日期作为活动日期",
+        "以现代照片替换全部早期记述"
+      ],
+      "correct": 0,
+      "hint": "先区分纪念行为与被纪念的事件。",
+      "feedback": "匾额反映纪念者的表达，接近事件年代的记述经来源核查后更适合研究历史活动。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-xiang-da-urban-variety-and-distribution-tests.r395-hi3-basic",
+      "topic": "history.survey-upper-xiang-da-urban-variety-and-distribution-tests",
+      "type": "choice",
+      "prompt": "向达对长安域外文化的讨论涉及多个生活领域。若小组只想核实某类域外器物是否在长安出现，首选哪组证据？",
+      "options": [
+        "只列宫廷乐曲名的目录",
+        "有出土地点、年代和器物特征的发掘记录",
+        "现代读者对文章的评分",
+        "与长安无关的地名索引"
+      ],
+      "correct": 1,
+      "hint": "让资料对应物件、地点和时代。",
+      "feedback": "发掘记录可核对器物是否在特定地点和年代出现，乐曲目录回答另一个问题。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-xiang-da-urban-variety-and-distribution-tests.r395-hi3-transfer",
+      "topic": "history.survey-upper-xiang-da-urban-variety-and-distribution-tests",
+      "type": "choice",
+      "prompt": "模拟研究把长安的文化交流分成乐舞和服饰两项。甲为有地点和年代的表演记述，乙为同期人物服饰图像。若要进一步比较两种文化现象在城内的分布，还缺什么？",
+      "options": [
+        "多个地点按同一标准整理的两类材料",
+        "只将甲再誊写三次",
+        "删去乙的地点标记",
+        "用单个表演场景代表全城"
+      ],
+      "correct": 0,
+      "hint": "一次出现和分布范围需要不同证据量。",
+      "feedback": "比较分布需要多个地点的可比记录，单个场景或重复抄本无法显示覆盖面。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-xinhai-sun-house-metaphor-before-results.r395-hi3-basic",
+      "topic": "history.survey-upper-xinhai-sun-house-metaphor-before-results",
+      "type": "choice",
+      "prompt": "孙中山1904年的一封信阐述了当时主张变革的理由。关于这份材料，哪项问题可优先用它回答？",
+      "options": [
+        "作者当时如何论证变革的必要性",
+        "1912年的临时约法有哪些正式条款",
+        "1911年后各地制度落实比例是多少",
+        "革命后的政体运行多久"
+      ],
+      "correct": 0,
+      "hint": "比较写信时间和所问事件的年代。",
+      "feedback": "信件可以呈现作者1904年的理由，对其后发生的制度变化则应查后来的文件。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-xinhai-sun-house-metaphor-before-results.r395-hi3-transfer",
+      "topic": "history.survey-upper-xinhai-sun-house-metaphor-before-results",
+      "type": "choice",
+      "prompt": "一份展览草案用孙中山1904年的主张证明辛亥革命后某项制度已经实行。怎样补足证据？",
+      "options": [
+        "将写信时间改到革命之后",
+        "用同一封信的多份译本替代执行记录",
+        "保留早期主张，另列革命后颁行文件和执行记录",
+        "把提出主张和完成目标写成同一事件"
+      ],
+      "correct": 2,
+      "hint": "提出设想与产生结果之间要查实际变化。",
+      "feedback": "前期信件能解释主张，后期制度文件与执行材料才能说明哪些变化已经发生。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-xu-heng-adaptation-analogies-vs-enactment.r395-hi3-basic",
+      "topic": "history.survey-upper-xu-heng-adaptation-analogies-vs-enactment",
+      "type": "choice",
+      "prompt": "许衡以不同环境分别适合舟和车作比。用这一思路解释制度选择，最贴切的是哪项？",
+      "options": [
+        "方案要与具体条件相适应",
+        "所有地方只能采用同一办法",
+        "制度效果只看实行速度",
+        "环境差异与制度无关"
+      ],
+      "correct": 0,
+      "hint": "舟车之别对应使用条件之别。",
+      "feedback": "不同环境适合不同工具，类比到制度上，着重说明选择要适合治理对象和实际条件。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-xu-heng-adaptation-analogies-vs-enactment.r395-hi3-transfer",
+      "topic": "history.survey-upper-xu-heng-adaptation-analogies-vs-enactment",
+      "type": "choice",
+      "prompt": "课堂把许衡的两个比喻用于分析模拟建议。建议甲按地方条件选择办法，乙按由浅入深的次序逐步推行。分别对应哪个比喻？",
+      "options": [
+        "甲对应寒暑渐变，乙对应舟车",
+        "两者都只说明推行快慢",
+        "两者都只说明地区差异",
+        "甲对应舟车，乙对应寒暑渐变"
+      ],
+      "correct": 3,
+      "hint": "一个问题关注适配，另一个关注节奏。",
+      "feedback": "舟车比喻强调因地选择，寒暑渐变强调过渡过程。二者分别回答用什么办法和如何逐步推行。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-yanan-ode-collective-voice-vs-migration-data.r395-hi3-basic",
+      "topic": "history.survey-upper-yanan-ode-collective-voice-vs-migration-data",
+      "type": "choice",
+      "prompt": "阅读《延安颂》时，学生注意到作者借景抒情并直接向城市呼告。由这些表达最适合研究什么？",
+      "options": [
+        "某年迁入青年的确切总数",
+        "作品如何传递对延安的情感",
+        "每位青年的出发日期",
+        "所有来访者的家庭住址"
+      ],
+      "correct": 1,
+      "hint": "修辞手法最直接反映表达方式。",
+      "feedback": "景物与呼告可用于分析作品的情感表达，不能直接转换成迁入人数或个体经历。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-yanan-ode-collective-voice-vs-migration-data.r395-hi3-transfer",
+      "topic": "history.survey-upper-yanan-ode-collective-voice-vs-migration-data",
+      "type": "choice",
+      "prompt": "模拟展板拟比较两年间从不同地区到延安的青年人数。除歌曲外，哪种资料最能支持这个比较？",
+      "options": [
+        "同一歌曲的乐谱版本数",
+        "两地合唱团的演出服颜色",
+        "按来源地和到达年份整理并去重的登记册",
+        "回忆录中一处抒情描写"
+      ],
+      "correct": 2,
+      "hint": "比较流动规模需要时间、来源和人数。",
+      "feedback": "登记册按相同口径分年、分来源地统计，能够回答覆盖范围内的人数变化。歌曲可补充情感背景。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-ye-shi-contrast-northern-song-rules-and-results.r395-hi3-basic",
+      "topic": "history.survey-upper-ye-shi-contrast-northern-song-rules-and-results",
+      "type": "choice",
+      "prompt": "课堂转述叶适的批评，制度条目周密，却让一些人难以发挥才能。若分成制度特点与作者认为的后果两栏，后者应写什么？",
+      "options": [
+        "制度条目繁密",
+        "人才施展受到限制",
+        "作者生活的朝代",
+        "材料的成书年代"
+      ],
+      "correct": 1,
+      "hint": "区分被评论的制度与评论者判断的影响。",
+      "feedback": "条目周密是对制度的描述，难以发挥才能才是叶适指出的后果。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-ye-shi-contrast-northern-song-rules-and-results.r395-hi3-transfer",
+      "topic": "history.survey-upper-ye-shi-contrast-northern-song-rules-and-results",
+      "type": "choice",
+      "prompt": "学者概述叶适的评价，宋初一些安排意在纠正唐代弊端，却可能引出中央和地方力量变化的问题。要检验这一后果，应优先补查什么？",
+      "options": [
+        "只查提出政策时的愿望",
+        "只统计叶适用了几个比喻",
+        "只查评论文章的现代印数",
+        "不同阶段中央与地方职权及实际办事记录"
+      ],
+      "correct": 3,
+      "hint": "用可观察的分权和运行变化核对评价。",
+      "feedback": "政策原意和实际后果需要分别查证。跨时段的职权及办理记录有助于检验评价是否成立。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-yuan-border-institutions-and-geographic-level.r395-hi3-basic",
+      "topic": "history.survey-upper-yuan-border-institutions-and-geographic-level",
+      "type": "choice",
+      "prompt": "元代治理专题中，资料卡提到宣政院处理吐蕃地区相关事务，另一卡记澎湖巡检司。要检索吐蕃地区的治理材料，先用哪个机构名？",
+      "options": [
+        "澎湖巡检司",
+        "宋代三司",
+        "秦代郡守",
+        "宣政院"
+      ],
+      "correct": 3,
+      "hint": "匹配朝代、机构和地区。",
+      "feedback": "宣政院与题中的吐蕃事务相对应。澎湖巡检司涉及另一地区，另外两项也不在元代。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-yuan-border-institutions-and-geographic-level.r395-hi3-transfer",
+      "topic": "history.survey-upper-yuan-border-institutions-and-geographic-level",
+      "type": "choice",
+      "prompt": "元代地图的两条图注把澎湖巡检司连到吐蕃，把宣政院相关事务连到澎湖。按两机构对应的地区，应如何调整？",
+      "options": [
+        "保留原来两条连线",
+        "两机构都只连澎湖",
+        "澎湖巡检司连澎湖，宣政院相关事务连吐蕃",
+        "两机构都只连吐蕃"
+      ],
+      "correct": 2,
+      "hint": "分别核对每个机构的管辖对象。",
+      "feedback": "澎湖巡检司对应澎湖地区，宣政院承担吐蕃相关治理职责。交换错置的连线后，地区和机构才能对应。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-yuanmou-discovery-year-and-antiquity.r395-hi3-basic",
+      "topic": "history.survey-upper-yuanmou-discovery-year-and-antiquity",
+      "type": "choice",
+      "prompt": "元谋人门齿化石资料写有1965年发现、相关古人类距今约170万年。要填写现代考古发现史中的年份，应填哪项？",
+      "options": [
+        "约170万年前",
+        "公元前1965年",
+        "距今约1965年",
+        "1965年"
+      ],
+      "correct": 3,
+      "hint": "考古发现发生在化石形成之后。",
+      "feedback": "1965年是现代发现的年份，约170万年前说的是古人类年代，两项含义不同。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-yuanmou-discovery-year-and-antiquity.r395-hi3-transfer",
+      "topic": "history.survey-upper-yuanmou-discovery-year-and-antiquity",
+      "type": "choice",
+      "prompt": "模拟化石档案把采集时间精确记到某月某日，但没有保存地层和测年信息。若要核查化石年代估计，最需要追索什么？",
+      "options": [
+        "出土层位、测年材料及其与化石的对应关系",
+        "采集人员当天的交通费",
+        "照片的现代冲印日期",
+        "展签重新排版的时间"
+      ],
+      "correct": 0,
+      "hint": "日期精确不等于记录的是目标年代。",
+      "feedback": "采集日期回答何时发现。年代估计需有对应地层和可靠测年依据，并说明材料关联。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-zhang-chu-name-and-identity-appeal.r395-hi3-basic",
+      "topic": "history.survey-upper-zhang-chu-name-and-identity-appeal",
+      "type": "choice",
+      "prompt": "起事者以张楚为政权称号，相关记述又显示当地存在对楚的历史记忆。这两条线索更支持哪种解释？",
+      "options": [
+        "所有居民都已表示支持",
+        "称号可能借助楚的历史记忆争取认同",
+        "原楚国各项制度全部恢复",
+        "两时期官员必定完全相同"
+      ],
+      "correct": 1,
+      "hint": "名称能传递诉求，但实际反应需另查。",
+      "feedback": "选用楚这一名称可联系政治认同的表达，不能由此断定具体支持程度或制度延续。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-zhang-chu-name-and-identity-appeal.r395-hi3-transfer",
+      "topic": "history.survey-upper-zhang-chu-name-and-identity-appeal",
+      "type": "choice",
+      "prompt": "有人据张楚称号推断其官职设置与原楚国完全相同。要检验该说法，哪种证据最有针对性？",
+      "options": [
+        "分时期对照两者的官名、职责及任职记录",
+        "继续收集含有楚字的题名",
+        "只查同名者的数量",
+        "仅看后人纪念文章的标题"
+      ],
+      "correct": 0,
+      "hint": "问题问的是具体制度是否延续。",
+      "feedback": "制度比较要看官职配置和实际职责。共同的名称只能提供查证线索。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-zhou-book-of-documents-norm-and-practice.r395-hi3-basic",
+      "topic": "history.survey-upper-zhou-book-of-documents-norm-and-practice",
+      "type": "choice",
+      "prompt": "课堂概述《尚书》中的早期文告，提出重视民众处境并持续保护民众。以文告本身为依据，能直接研究什么？",
+      "options": [
+        "所有乡里的实际粮食分配额",
+        "每户的生活是否已经改善",
+        "文告表达的治理期待",
+        "各地官员逐项完成任务的比例"
+      ],
+      "correct": 2,
+      "hint": "区分提出要求和实际办到。",
+      "feedback": "文告的措辞可用于研究施政观念，不能独立证明各地落实程度。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-zhou-book-of-documents-norm-and-practice.r395-hi3-transfer",
+      "topic": "history.survey-upper-zhou-book-of-documents-norm-and-practice",
+      "type": "choice",
+      "prompt": "模拟研究中，甲材料为要求关心民生的文告，乙为一地逐月救济名册。怎样同时利用二者而不扩大结论？",
+      "options": [
+        "由甲断言全国已落实",
+        "用甲说明要求，用乙考察该地有记录的行动",
+        "用乙推断全部地区完全相同",
+        "用乙的登记月份替代甲的发布时间"
+      ],
+      "correct": 1,
+      "hint": "规范性表达与地方记录的范围不同。",
+      "feedback": "甲能呈现目标，乙能显示特定地方和时段内的登记情况，不能直接扩大为各地执行结果。",
+      "transfer": true
+    },
+    {
+      "id": "history.survey-upper-zhou-lineage-relativity-coupled-with-delegation.r395-hi3-basic",
+      "topic": "history.survey-upper-zhou-lineage-relativity-coupled-with-delegation",
+      "type": "choice",
+      "prompt": "宗法关系示例中，某同宗诸侯相对周王属于小宗，相对本支下一级卿大夫又是大宗。为什么同一人有两种称谓？",
+      "options": [
+        "比较的宗族层级不同",
+        "同一时刻一定有两位同名诸侯",
+        "称谓只取决于封地面积",
+        "称谓只表示任职先后"
+      ],
+      "correct": 0,
+      "hint": "每个称谓都要说相对谁。",
+      "feedback": "大宗、小宗具有相对性，上下两个比较层级不同，称谓也随之改变。",
+      "transfer": false
+    },
+    {
+      "id": "history.survey-upper-zhou-lineage-relativity-coupled-with-delegation.r395-hi3-transfer",
+      "topic": "history.survey-upper-zhou-lineage-relativity-coupled-with-delegation",
+      "type": "choice",
+      "prompt": "模拟西周关系卡中，甲写某支与嫡长继承支系的亲属名分，乙写受封者得到土地并承担政治责任。两卡应分别归入什么主题？",
+      "options": [
+        "分封关系、宗法关系",
+        "都只涉及土地面积",
+        "都只涉及长幼年龄",
+        "宗法关系、分封关系"
+      ],
+      "correct": 3,
+      "hint": "一张讲宗族名分，一张讲授土与责任。",
+      "feedback": "甲以宗族支系为参照，乙强调授土与政治义务。二者可以联系，但依据不同。",
+      "transfer": true
+    },
+    {
+      "id": "history.world-map-coverage-shows-cartographic-knowledge-not-first-human-presence.r395-hi3-basic",
+      "topic": "history.world-map-coverage-shows-cartographic-knowledge-not-first-human-presence",
+      "type": "choice",
+      "prompt": "两张世界地图分别绘于15世纪和16世纪。后图标出前图没有的美洲轮廓。比较图面可直接说明哪一点？",
+      "options": [
+        "两幅地图呈现的地理范围不同",
+        "前图未画的地方当时没有人居住",
+        "后图作者亲自到过每一处海岸",
+        "所有航线都始于后图绘制年份"
+      ],
+      "correct": 0,
+      "hint": "分开地图表现与现实活动。",
+      "feedback": "后图增加的轮廓体现绘图范围差异，图上缺失不能当成现实中无人生活的证据。",
+      "transfer": false
+    },
+    {
+      "id": "history.world-map-coverage-shows-cartographic-knowledge-not-first-human-presence.r395-hi3-transfer",
+      "topic": "history.world-map-coverage-shows-cartographic-knowledge-not-first-human-presence",
+      "type": "choice",
+      "prompt": "一张古地图新画出一段海岸。有人据此认定某船队在绘图当年首次沿这段海岸航行。核实这一具体航行最需要什么？",
+      "options": [
+        "后图所用纸张的宽度",
+        "海岸线绘制的颜色",
+        "相同地图的复制数量",
+        "能核对船队、日期和路线的航海日志及港口档案"
+      ],
+      "correct": 3,
+      "hint": "绘图时间和航行时间可能不同。",
+      "feedback": "航海和港口记录可核对何时、由谁、沿哪条路线航行。若主张首次，还需要核查是否存在更早记录。",
+      "transfer": true
     }
   ]
 }

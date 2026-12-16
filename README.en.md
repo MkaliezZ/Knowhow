@@ -4,6 +4,12 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R395 History and chemistry practice
+
+What can a pattern tell us about a porcelain vessel? What evidence would we need to trace where it travelled? The [grade index](content/textbooks/independent-r395.md) connects each topic to a related topic and a cross-subject path.
+
+The 404 questions cover 171 history topics and 31 chemistry topics. Among the registered topics in nine core subjects, 840 English topics still lack independent question pairs. [Scope and verification](handoff/windows/R395.md)
+
 ## R394 Independent practice across seven subjects
 
 An efficiency display reads 100%, but a device delivers 998 joules of useful work for 1,000 joules of input. How much was lost? The question supplies the data needed to check the rounded figure.
