@@ -5582,7 +5582,8 @@
         "math.estimate-grid-area-whole-partial-squares",
         "math.split-or-complete-a-composite-rectangular-region-to-account-for-all-its-area",
         "math.distinguish-surface-area-coverage-from-the-count-of-complete-tiles-that-fit",
-        "math.measure-a-curved-grid-region-by-matching-cut-and-translated-boundaries"
+        "math.measure-a-curved-grid-region-by-matching-cut-and-translated-boundaries",
+        "math.cut-edge-replacement-exterior-length"
       ],
       "questions": [
         "math.perimeter-boundary.q1",
@@ -5619,7 +5620,9 @@
         "math.distinguish-surface-area-coverage-from-the-count-of-complete-tiles-that-fit.q4",
         "math.rectangle-area-unit-squares-rows-columns.q5",
         "math.measure-a-curved-grid-region-by-matching-cut-and-translated-boundaries.four-lower-84-basic",
-        "math.measure-a-curved-grid-region-by-matching-cut-and-translated-boundaries.four-lower-84-transfer"
+        "math.measure-a-curved-grid-region-by-matching-cut-and-translated-boundaries.four-lower-84-transfer",
+        "math.cut-edge-replacement-exterior-length.q2",
+        "math.cut-edge-replacement-exterior-length.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5886,7 +5889,8 @@
         "math.reconcile-total-change-with-signed-category-differences-from-paired-bars",
         "math.mean-by-equal-sharing-redistribution",
         "math.mean-compare-combine-unequal-group-counts",
-        "math.rank-round-by-round-decimal-scores-using-running-totals"
+        "math.rank-round-by-round-decimal-scores-using-running-totals",
+        "math.mean-and-outlier"
       ],
       "questions": [
         "math.multiple-bar-chart-legend-group-compare.q1",
@@ -5902,7 +5906,10 @@
         "math.rank-round-by-round-decimal-scores-using-running-totals.four-lower-75-basic",
         "math.rank-round-by-round-decimal-scores-using-running-totals.four-lower-75-transfer",
         "math.mean-compare-combine-unequal-group-counts.q2",
-        "math.mean-compare-combine-unequal-group-counts.q3"
+        "math.mean-compare-combine-unequal-group-counts.q3",
+        "math.mean-and-outlier.q1",
+        "math.mean-and-outlier.q3",
+        "math.mean-and-outlier.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6417,7 +6424,9 @@
         "math.split-an-unshared-and-a-shared-work-phase-before-dividing-by-combined-rates",
         "math.charge-only-the-excess-distance-in-whole-fare-units",
         "math.count-equal-gaps-on-a-closed-loop-without-repeating-the-start",
-        "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units"
+        "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units",
+        "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn",
+        "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
@@ -6457,7 +6466,11 @@
         "math.count-equal-gaps-on-a-closed-loop-without-repeating-the-start.transfer",
         "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units.basic",
         "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units.transfer",
-        "math.combine-unit-task-rates-by-shared-time.q2"
+        "math.combine-unit-task-rates-by-shared-time.q2",
+        "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn.q2",
+        "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn.q3",
+        "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline.q2",
+        "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6569,7 +6582,8 @@
         "math.triangle-area-compare-shared-height-base-ratio",
         "math.predict-trapezoid-area-when-the-two-bases-change-but-their-sum-is-known",
         "math.convert-between-hectares-square-kilometres-and-square-metres",
-        "math.separate-interior-and-boundary-lattice-points-to-check-area"
+        "math.separate-interior-and-boundary-lattice-points-to-check-area",
+        "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height"
       ],
       "questions": [
         "math.parallelogram-area-cut-move-base-height.q1",
@@ -6598,7 +6612,9 @@
         "math.convert-between-hectares-square-kilometres-and-square-metres.basic",
         "math.convert-between-hectares-square-kilometres-and-square-metres.transfer",
         "math.separate-interior-and-boundary-lattice-points-to-check-area.basic",
-        "math.separate-interior-and-boundary-lattice-points-to-check-area.transfer"
+        "math.separate-interior-and-boundary-lattice-points-to-check-area.transfer",
+        "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height.q2",
+        "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6830,7 +6846,8 @@
         "math.trace-two-reflections-across-perpendicular-grid-lines-to-compare-with-a-half-turn",
         "math.compose-repeat-pattern-by-local-transform-rules",
         "math.complete-a-half-pattern-and-check-its-translated-copy",
-        "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling"
+        "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling",
+        "math.complete-reflection-on-grid-paired-offsets"
       ],
       "questions": [
         "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn.q2",
@@ -6844,7 +6861,10 @@
         "math.trace-two-reflections-across-perpendicular-grid-lines-to-compare-with-a-half-turn.q2",
         "math.trace-two-reflections-across-perpendicular-grid-lines-to-compare-with-a-half-turn.q3",
         "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling.basic",
-        "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling.transfer"
+        "math.move-a-cutout-to-a-matching-edge-for-periodic-tiling.transfer",
+        "math.complete-reflection-on-grid-paired-offsets.q1",
+        "math.complete-reflection-on-grid-paired-offsets.q2",
+        "math.complete-reflection-on-grid-paired-offsets.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",

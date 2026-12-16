@@ -2,19 +2,21 @@
 
 [简体中文](README.md) · English
 
-## R474 · Practice review and paths across nine subjects
+## R475 · Practice review and paths across nine subjects
+
+R475 adds direct curriculum links for five math topics and links three grid reflection questions to page 33 of the 2025 edition while retaining the 2022 links. Both the 2025 and combined math counts now stand at 2,301 topics. Newly mapped questions from the review queue include 56 in history, 104 in biology and 11 in math. Pair the R475 graph with R471 practice files.
 
 R474 links 181 history, 102 biology and 25 math questions to curriculum outcomes. The 15 newly linked math topics bring the 2025 count to 2,295. The combined count is 2,296 because `math.complete-reflection-on-grid-paired-offsets` is linked only to the 2022 edition. Pair the R474 graph with R471 practice files.
 
 R473 maps 180 history, 86 biology and 67 Chinese exercises to 66 curriculum outcomes. For example, can a cropped photo establish low attendance throughout a meeting? Students check the full record. Use the R473 graph with R471 practice files.
 
-In `standards-review.csv`, 7,536 topics have direct curriculum links and 18,286 await review. Questions in `question-review.csv` span 1,169 topics, of which 451 also lack direct curriculum links. Join the two tables by topic ID. Nearby outcomes are leads only.
+In `standards-review.csv`, 7,541 topics have direct curriculum links and 18,281 await review. Questions in `question-review.csv` span 1,078 topics, of which 446 also lack direct curriculum links. Join the two tables by topic ID. Nearby outcomes are leads only.
 
 R472 links 168 history, 108 biology and 39 math exercises to 76 curriculum outcomes. For example, if a population grows despite 20 births and 21 deaths, net migration must exceed one individual. Look up R472 graph IDs in the R471 practice archive.
 
 R471 revises 25 grade 7 ordinal tasks using reverse order, tied rankings, cancellations and other changes of position. Both exporters check for prompts on the same topic that differ only in numbers. Use the R471 graph and practice archives together.
 
-R471 links 34 geography questions to curriculum outcomes. In the graph archive, `question-evidence-counts.csv` separates questions with and without page references by subject. For questions without pages, direct curriculum links take precedence over other categories. Filter `question-review.csv` by subject to review 1,169 topics. Look up basic and transfer IDs in `question-evidence.csv` for prompts and in the R471 teacher files for answers.
+R471 links 34 geography questions to curriculum outcomes. In the graph archive, `question-evidence-counts.csv` separates questions with and without page references by subject. For questions without pages, direct curriculum links take precedence over other categories. Filter `question-review.csv` by subject to review 1,078 topics. Look up basic and transfer IDs in `question-evidence.csv` for prompts and in the R471 teacher files for answers.
 
 R470 maps 15 physics and 9 chemistry questions to curriculum outcomes. Students explain why one frequency cannot establish the width of a resonance peak or calculate single-pass and overall conversion from the same flow diagram. IDs match the R471 practice archive.
 
@@ -38,7 +40,7 @@ Fourteen new links connect math and physics. For example, test proportionality i
 
 [Nine additional Grade 2 math exercise groups](content/textbooks/math-pep-two-lower-r447.md) give 13 existing questions their first textbook page links. Continue using the R471 practice bank.
 
-In the graph archive, `question-evidence.csv` lists 16,798 questions without page links. Direct curriculum registrations account for 11,514 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 2,537 questions await review. Curriculum alignment does not establish a textbook page.
+In the graph archive, `question-evidence.csv` lists 16,798 questions without page links. Direct curriculum registrations account for 11,685 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 2,366 questions await review. Curriculum alignment does not establish a textbook page.
 
 [Eight new biology questions](content/standards/biology.md) cover evidence in reports and food safety claims. Three citations now point to PDF page 58 of the EPA guide for the definition of a non-detect.
 
