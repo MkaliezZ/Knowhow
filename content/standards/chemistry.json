@@ -3078,7 +3078,8 @@
         "chemistry.beijing9-lower-fraction",
         "chemistry.beijing9-lower-fixed",
         "chemistry.beijing9-lower-common-range",
-        "chemistry.beijing9-lower-sample-vs-limit"
+        "chemistry.beijing9-lower-sample-vs-limit",
+        "chemistry.solution-bilingual-index"
       ],
       "questions": [
         "chemistry.solubility-limit.q1",
@@ -3166,7 +3167,9 @@
         "chemistry.beijing9-lower-common-range.beijing9-lower-page-61-basic",
         "chemistry.beijing9-lower-common-range.beijing9-lower-page-61-transfer",
         "chemistry.beijing9-lower-sample-vs-limit.beijing9-lower-page-62-basic",
-        "chemistry.beijing9-lower-sample-vs-limit.beijing9-lower-page-62-transfer"
+        "chemistry.beijing9-lower-sample-vs-limit.beijing9-lower-page-62-transfer",
+        "chemistry.solution-bilingual-index.concept-check-basic",
+        "chemistry.solution-bilingual-index.concept-check-transfer"
       ],
       "evidence_sources": [
         "chemistry-beijing-nine-lower-page-practice",
@@ -3901,7 +3904,8 @@
         "chemistry.write-a-neutral-formula-from-two-given-valences-in-the-simplest-integer-ratio",
         "chemistry.check-fixed-composition-by-reducing-counts-from-differently-sized-particle-models",
         "chemistry.distinguish-dissolved-ions-from-retained-molecules",
-        "chemistry.reconcile-total-charge-only-for-a-complete-particle-panel"
+        "chemistry.reconcile-total-charge-only-for-a-complete-particle-panel",
+        "chemistry.chem-quantity-unit-columns"
       ],
       "questions": [
         "chemistry.element-compound-classification.q1",
@@ -3928,7 +3932,9 @@
         "chemistry.distinguish-dissolved-ions-from-retained-molecules.pep9l-evidence-and-flows-p36-basic",
         "chemistry.distinguish-dissolved-ions-from-retained-molecules.pep9l-evidence-and-flows-p36-transfer",
         "chemistry.reconcile-total-charge-only-for-a-complete-particle-panel.pep9l-r220-p70-basic",
-        "chemistry.reconcile-total-charge-only-for-a-complete-particle-panel.pep9l-r220-p70-transfer"
+        "chemistry.reconcile-total-charge-only-for-a-complete-particle-panel.pep9l-r220-p70-transfer",
+        "chemistry.chem-quantity-unit-columns.concept-check-basic",
+        "chemistry.chem-quantity-unit-columns.concept-check-transfer"
       ]
     },
     {
@@ -4488,7 +4494,8 @@
         "chemistry.volume-label",
         "chemistry.chlorine-count",
         "chemistry.iron-mass-conversion",
-        "chemistry.pigment-iron-share"
+        "chemistry.pigment-iron-share",
+        "chemistry.term-index-navigation"
       ],
       "questions": [
         "chemistry.name-the-counted-entity-before-converting-amount-across-a-formula.q1",
@@ -4538,7 +4545,9 @@
         "chemistry.iron-mass-conversion.pep-required-one-r342-p85-basic",
         "chemistry.iron-mass-conversion.pep-required-one-r342-p85-transfer",
         "chemistry.pigment-iron-share.pep-required-one-r342-p88-basic",
-        "chemistry.pigment-iron-share.pep-required-one-r342-p88-transfer"
+        "chemistry.pigment-iron-share.pep-required-one-r342-p88-transfer",
+        "chemistry.term-index-navigation.concept-check-basic",
+        "chemistry.term-index-navigation.concept-check-transfer"
       ],
       "evidence_sources": [
         "moe-chemistry-2025",
@@ -6369,7 +6378,8 @@
         "chemistry.quotient-consistency-check",
         "chemistry.aqueous-equilibria-index",
         "chemistry.pep-principles-equilibrium-class",
-        "chemistry.pep-principles-equilibrium-form"
+        "chemistry.pep-principles-equilibrium-form",
+        "chemistry.bilingual-equilibrium-lookup"
       ],
       "questions": [
         "chemistry.write-a-concentration-equilibrium-expression-including-powers-and-omitting-fixed-pure-phases.q1",
@@ -6412,7 +6422,9 @@
         "chemistry.pep-principles-equilibrium-class.pep-principles-page-guide-p57-basic",
         "chemistry.pep-principles-equilibrium-class.pep-principles-page-guide-p57-transfer",
         "chemistry.pep-principles-equilibrium-form.pep-principles-page-guide-p88-basic",
-        "chemistry.pep-principles-equilibrium-form.pep-principles-page-guide-p88-transfer"
+        "chemistry.pep-principles-equilibrium-form.pep-principles-page-guide-p88-transfer",
+        "chemistry.bilingual-equilibrium-lookup.concept-check-basic",
+        "chemistry.bilingual-equilibrium-lookup.concept-check-transfer"
       ],
       "evidence_sources": [
         "moe-chemistry-2025",
@@ -6517,7 +6529,8 @@
         "chemistry.write-a-concentration-equilibrium-expression-including-powers-and-omitting-fixed-pure-phases",
         "chemistry.read-opposite-approaches-to-equilibrium-from-two-composition-traces",
         "chemistry.compare-equilibrium-conversion-fractions-at-one-k-with-different-initial-loads",
-        "chemistry.check-overlap-of-independent-reaction-extent-intervals-before-using-equilibrium-data"
+        "chemistry.check-overlap-of-independent-reaction-extent-intervals-before-using-equilibrium-data",
+        "chemistry.pep-principles-term-route"
       ],
       "questions": [
         "chemistry.write-a-concentration-equilibrium-expression-including-powers-and-omitting-fixed-pure-phases.q1",
@@ -6531,7 +6544,9 @@
         "chemistry.compare-equilibrium-conversion-fractions-at-one-k-with-different-initial-loads.sujiao-principles-r314-p77-basic",
         "chemistry.compare-equilibrium-conversion-fractions-at-one-k-with-different-initial-loads.sujiao-principles-r314-p77-transfer",
         "chemistry.check-overlap-of-independent-reaction-extent-intervals-before-using-equilibrium-data.sujiao-principles-r314-p63-basic",
-        "chemistry.check-overlap-of-independent-reaction-extent-intervals-before-using-equilibrium-data.sujiao-principles-r314-p63-transfer"
+        "chemistry.check-overlap-of-independent-reaction-extent-intervals-before-using-equilibrium-data.sujiao-principles-r314-p63-transfer",
+        "chemistry.pep-principles-term-route.concept-check-basic",
+        "chemistry.pep-principles-term-route.concept-check-transfer"
       ],
       "evidence_sources": [
         "moe-chemistry-2025",
@@ -8054,13 +8069,16 @@
       "outcome": "用两种原子模型的不同预测判断新证据能否区分它们。",
       "topics": [
         "chemistry.test-whether-new-atomic-evidence-discriminates-between-two-structural-models",
-        "chemistry.compare-two-atomic-model-representations-by-shared-testable-predictions"
+        "chemistry.compare-two-atomic-model-representations-by-shared-testable-predictions",
+        "chemistry.atomic-history-testable-claim"
       ],
       "questions": [
         "chemistry.test-whether-new-atomic-evidence-discriminates-between-two-structural-models.q1",
         "chemistry.test-whether-new-atomic-evidence-discriminates-between-two-structural-models.q2",
         "chemistry.compare-two-atomic-model-representations-by-shared-testable-predictions.r246-p9-basic",
-        "chemistry.compare-two-atomic-model-representations-by-shared-testable-predictions.r246-p9-transfer"
+        "chemistry.compare-two-atomic-model-representations-by-shared-testable-predictions.r246-p9-transfer",
+        "chemistry.atomic-history-testable-claim.concept-check-basic",
+        "chemistry.atomic-history-testable-claim.concept-check-transfer"
       ],
       "evidence_sources": [
         "moe-senior-chemistry-2025",
