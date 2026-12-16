@@ -566143,7 +566143,7 @@
     {
       "id": "math.analytic-derive-a-two-point-equation-by-cross-multiplying-direction-proportionality.q4",
       "topic": "math.analytic-derive-a-two-point-equation-by-cross-multiplying-direction-proportionality",
-      "prompt": "把同一点A的坐标同时当A、B用于交叉乘积形式。得到的等式表示什么？",
+      "prompt": "两点式写成 (x−x₁)(y₂−y₁)=(y−y₁)(x₂−x₁)。若输入的两个点重合，所得等式在平面上表示什么？",
       "hint": "两个差都为0，等式没有可变项。",
       "feedback": "式子变成0=0，任意(x,y)都满足，不可作为唯一直线方程。",
       "transfer": true,
@@ -566207,7 +566207,7 @@
     {
       "id": "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings.q4",
       "topic": "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings",
-      "prompt": "两截距均非零，分别为a、b。若把两个截距都变为原来的两倍且原截距均不为零，新直线与旧直线关系如何？",
+      "prompt": "一条直线在 x 轴、y 轴上的截距分别为非零实数 a、b。将两个截距同时加倍，新直线与原直线有何位置关系？",
       "hint": "把截距式化为y=b−(b/a)x，再比较斜率和截距。",
       "feedback": "两截距同倍缩放不改方向，但y轴交点从(0,b)变到(0,2b)，所以是不同平行线。",
       "transfer": true,
@@ -566875,7 +566875,7 @@
     {
       "id": "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy.q2",
       "topic": "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy",
-      "prompt": "点P代入共同表达式的结果为0，点Q的结果为−7。线段PQ与直线有何接触？",
+      "prompt": "直线方程为 F(x,y)=ax+by+c=0，其中 a、b 不同时为零。已知 F(P)=0、F(Q)=−7。线段 PQ 与这条直线有何位置关系？",
       "hint": "沿线段，表达式由0线性变化到−7。",
       "feedback": "除起点外参数为正时余值严格为负，没有第二个零点。",
       "transfer": false,
@@ -567031,7 +567031,7 @@
     {
       "id": "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q4",
       "topic": "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate",
-      "prompt": "若已找到与基准线相距正数d的一条平行线，并已知它在基准线的正法向侧。还想找同距离的负侧线，该怎么做？",
+      "prompt": "基准线为 n·X=c₀（n≠0），定义法向余值为 n·X−c₀。已知正侧一条平行线距基准线 d（d>0），如何求负侧同距离的平行线？",
       "hint": "固定基准的法向约定，正负距离表示两个侧向。",
       "feedback": "如果基准常数是c₀，已有偏移c₀+d‖n‖，另一条应取c₀−d‖n‖。",
       "transfer": true,
@@ -567223,7 +567223,7 @@
     {
       "id": "math.analytic-use-the-diameter-dot-product-to-write-an-implicit-circle-and-check-its-endpoints.q4",
       "topic": "math.analytic-use-the-diameter-dot-product-to-write-an-implicit-circle-and-check-its-endpoints",
-      "prompt": "给出的端点恰好同为A。该点积方程化为(P−A)的模平方等于0。解集是什么？",
+      "prompt": "以 A、B 为直径端点时，动点满足 (P−A)·(P−B)=0。若两个端点重合于 A，所得方程的解集是什么？",
       "hint": "向量模平方为0当且仅当位移向量为零。",
       "feedback": "唯一解是P=A，说明直径为0的输入已经退化。",
       "transfer": true,
@@ -567575,7 +567575,7 @@
     {
       "id": "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case.q2",
       "topic": "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case",
-      "prompt": "A=(1,0)、B=(6,0)，要求PA/PB=1/2。哪个平方等式正确？",
+      "prompt": "已知 A=(1,0)、B=(6,0)，动点 P=(x,y) 满足 PA/PB=1/2。哪个平方等式正确？",
       "hint": "先写2PA=PB，平方后左侧系数变为4。",
       "feedback": "到A的距离平方的4倍等于到B的距离平方。",
       "transfer": false,
@@ -567607,7 +567607,7 @@
     {
       "id": "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case.q4",
       "topic": "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case",
-      "prompt": "解距离比方程时学生把P=B写进结果。哪条复核立刻排除该点？",
+      "prompt": "A、B 是两个不同的定点。求满足 PA/PB=2 的动点 P 时，有人把 P=B 写进结果。哪条复核能立刻排除它？",
       "hint": "回到原来的比值定义。",
       "feedback": "PB=0时比例未定义；而由于A、B不同，平方化后的方程也不允许这一点。",
       "transfer": true,
@@ -567767,9 +567767,9 @@
     {
       "id": "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components.q2",
       "topic": "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components",
-      "prompt": "同一条线的方向向量换成原来的3倍，参数区间仍为全体实数。据配方关系，二次判别式怎样变化？",
+      "prompt": "将直线 P+t u（u≠0）代入圆的标准方程，直接展开得关于 t 的二次方程，不约去公因子。固定 P，把 u 改为 3u，判别式怎样变化？",
       "hint": "判别式含方向向量模的平方。",
-      "feedback": "方向的模变3倍但垂距、半径不变，判别式因此变9倍，公共点数保持。",
+      "feedback": "若原式为 At²+Bt+C=0，新式为 9At²+3Bt+C=0。新判别式为 9B²−36AC，即原来的 9 倍。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -567799,9 +567799,9 @@
     {
       "id": "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components.q4",
       "topic": "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components",
-      "prompt": "同一直线改用线上的另一个锚点，方向仍取同一个u。判别式理论上会怎样？",
-      "hint": "检查公式里是否出现锚点坐标。",
-      "feedback": "d和r以及u都未改变，判别式4‖u‖²(r²−d²)保持，根的位置随参数原点移动。",
+      "prompt": "把直线 P+t u（u≠0）代入同一个圆的标准方程，直接展开，不约去公因子。将 P 改为直线上另一点 P+s u，保持 u 不变，关于 t 的判别式怎样变化？",
+      "hint": "比较替换参数前后二次项、一次项和常数项的系数。",
+      "feedback": "设原方程为 At²+Bt+C=0。换起点相当于用 t+s 替换 t。新判别式 (2As+B)²−4A(As²+Bs+C) 仍为 B²−4AC。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -568869,7 +568869,7 @@
     {
       "id": "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q5",
       "topic": "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate",
-      "prompt": "如图两条竖直边界标出了各自横坐标。过带内各点到两边界等距的中线方程是什么？",
+      "prompt": "图中两条竖直线构成带状区域。到两条边界距离相等的点组成一条中线，它的方程是什么？",
       "hint": "同一水平截线上中线横坐标是两个边界横坐标的平均。",
       "feedback": "两直线为x=−4和x=8，平均横坐标为2，因此中线x=2。",
       "transfer": true,
@@ -571453,9 +571453,9 @@
     {
       "id": "math.conic-read-each-focal-distance-on-an-ellipse-from-the-signed-coordinate-along-its-major-axis.q2",
       "topic": "math.conic-read-each-focal-distance-on-an-ellipse-from-the-signed-coordinate-along-its-major-axis",
-      "prompt": "纵向椭圆a=5、e=4/5。曲线上一点y=−2，它到上焦点的距离为多少？",
+      "prompt": "椭圆中心在原点，长轴沿 y 轴，长半轴 a=5，离心率 e=4/5。椭圆上一点的纵坐标为 −2，它到上焦点的距离是多少？",
       "hint": "上焦点用a−ey，y是负数。",
-      "feedback": "5−(4/5)×(−2)=33/5，故点更靠近下焦点。",
+      "feedback": "焦距的一半 c=4，短半轴 b=3。代入椭圆方程得 x²=189/25。到 (0,4) 的距离为 √(189/25+36)=33/5。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -571485,7 +571485,7 @@
     {
       "id": "math.conic-read-each-focal-distance-on-an-ellipse-from-the-signed-coordinate-along-its-major-axis.q4",
       "topic": "math.conic-read-each-focal-distance-on-an-ellipse-from-the-signed-coordinate-along-its-major-axis",
-      "prompt": "若一张草图上某点到左焦点等于它到右焦点，且两焦点不同。该点在原点横向椭圆的哪条轴上？",
+      "prompt": "椭圆中心在原点，两焦点互异且位于 x 轴。椭圆上一点到两焦点等距，它在哪条坐标轴上？",
       "hint": "令a+ex=a−ex，且e非零。",
       "feedback": "必得x=0，所以位于焦点连线的中垂轴，即短轴所在的y轴。",
       "transfer": true,
@@ -571741,9 +571741,9 @@
     {
       "id": "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.q4",
       "topic": "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product",
-      "prompt": "计算中点使用两点横、纵坐标的平均。为什么相减式的平方项常能变成线性条件？",
+      "prompt": "椭圆 x²/a²+y²/b²=1 的一条弦两端为 (m+u,n+v) 和 (m−u,n−v)。固定半弦向量 (u,v) 后，为什么把两端的方程相减可得到关于中点 (m,n) 的线性条件？",
       "hint": "展开(m+s)²和(m−s)²并做差。",
-      "feedback": "m²与s²抵消，余4ms。纵坐标同理，得到带权中点关系。",
+      "feedback": "横坐标的平方差为 4mu，纵坐标的平方差为 4nv。相减再除以 4 得 mu/a²+nv/b²=0。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -572221,7 +572221,7 @@
     {
       "id": "math.conic-show-that-a-hyperbolas-gap-to-its-asymptote-shrinks-by-rationalizing-the-difference.q2",
       "topic": "math.conic-show-that-a-hyperbolas-gap-to-its-asymptote-shrinks-by-rationalizing-the-difference",
-      "prompt": "将x−√(x²−a²)乘以分式形式的共轭因子后，可改写成什么？",
+      "prompt": "研究双曲线的渐近线时，设 x>a>0。将 x−√(x²−a²) 乘以共轭式与其自身之比，结果是什么？",
       "hint": "分子用平方差。",
       "feedback": "x²−(x²−a²)=a²，所以得到固定分子和随x增长的分母。",
       "transfer": false,
@@ -572413,9 +572413,9 @@
     {
       "id": "math.conic-recover-the-distance-to-each-hyperbola-focus-on-a-chosen-branch-with-a-consistent-sign.q2",
       "topic": "math.conic-recover-the-distance-to-each-hyperbola-focus-on-a-chosen-branch-with-a-consistent-sign",
-      "prompt": "横向双曲线a=2、e=3/2。左支上一点x=−4，两条焦半径的和是多少？",
+      "prompt": "双曲线中心在原点，实轴沿 x 轴，实半轴 a=2，离心率 e=3/2。左支上一点的横坐标为 −4，它到两焦点的距离之和是多少？",
       "hint": "距离和用2e乘横坐标绝对值。",
-      "feedback": "2×(3/2)×4=12，不能把负横坐标直接当有向距离和。",
+      "feedback": "由 c=ae=3、b²=c²−a²=5 得 y²=15。到 (−3,0) 和 (3,0) 的距离依次为 √(1+15)=4 和 √(49+15)=8，和为 12。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -572541,7 +572541,7 @@
     {
       "id": "math.conic-rotate-an-inverse-proportion-curve-to-reveal-a-rectangular-hyperbola.q2",
       "topic": "math.conic-rotate-an-inverse-proportion-curve-to-reveal-a-rectangular-hyperbola",
-      "prompt": "同样换轴后得到u²−v²=−10。该曲线沿哪轴开口？",
+      "prompt": "将坐标轴旋转后，一条曲线在新坐标系中的方程为 u²−v²=−10。它沿哪条新坐标轴开口？",
       "hint": "将右侧变成正值，再辨认正平方项。",
       "feedback": "改为v²−u²=10，实轴沿v方向。",
       "transfer": false,
@@ -573177,7 +573177,7 @@
     {
       "id": "math.conic-derive-the-parabola-tangent-equation-from-a-double-root-including-the-vertex-case.q2",
       "topic": "math.conic-derive-the-parabola-tangent-equation-from-a-double-root-including-the-vertex-case",
-      "prompt": "抛物线y²=16x，在顶点处用给定的切线式得到什么？",
+      "prompt": "抛物线 y²=4qx（q>0）在曲线上点 (x₀,y₀) 处的切线为 yy₀=2q(x+x₀)。对 y²=16x，在顶点处代入该式得到什么？",
       "hint": "顶点两个坐标都是0，而q=4非零。",
       "feedback": "左边为0，右边为8x，所以切线是竖直线x=0。",
       "transfer": false,
@@ -573209,9 +573209,9 @@
     {
       "id": "math.conic-derive-the-parabola-tangent-equation-from-a-double-root-including-the-vertex-case.q4",
       "topic": "math.conic-derive-the-parabola-tangent-equation-from-a-double-root-including-the-vertex-case",
-      "prompt": "有人未验证给定点P就在抛物线上，直接把坐标代入切线式。哪一步能发现错误？",
+      "prompt": "求 y²=4qx（q>0）在 P=(x₀,y₀) 处的切线时，有人未验证 P 就套用切线公式。用过 P 的参数直线代入抛物线方程，设 P 对应 t=0，哪一步能发现 P 不在曲线上？",
       "hint": "推导中使用了y₀²=4qx₀。",
-      "feedback": "P不在曲线上就不能称“该点处的切线”，原展开也不会自动满足接触条件。",
+      "feedback": "代入 x=x₀+ut、y=y₀+vt 后，常数项是 y₀²−4qx₀。若它不为 0，t=0 就不是交点参数，不能把 P 当作切点。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -573433,7 +573433,7 @@
     {
       "id": "math.conic-classify-a-focus-directrix-locus-by-its-positive-distance-ratio-and-handle-the-unit-boundary.q2",
       "topic": "math.conic-classify-a-focus-directrix-locus-by-its-positive-distance-ratio-and-handle-the-unit-boundary",
-      "prompt": "如果距离到焦点恰好等于到准线的距离，这一定值在统一定义里对应哪类？",
+      "prompt": "定点 F 不在定直线 l 上。平面内到 F 的距离与到 l 的距离之比恒为 1 的动点轨迹是哪类曲线？",
       "hint": "两距离相等意味着比例为1。",
       "feedback": "这是抛物线焦点—准线的等距条件。",
       "transfer": false,
@@ -573529,7 +573529,7 @@
     {
       "id": "math.conic-verify-the-paired-directrix-of-an-ellipse-or-hyperbola-with-a-single-focal-distance-ratio.q4",
       "topic": "math.conic-verify-the-paired-directrix-of-an-ellipse-or-hyperbola-with-a-single-focal-distance-ratio",
-      "prompt": "某点位于横向双曲线左支，却仍然用右焦点与右准线做核验。点到右准线的正确计算是什么？",
+      "prompt": "双曲线 x²/a²−y²/b²=1（a,b>0）的离心率为 e。左支上一点横坐标为 x，核验右焦点与右准线的距离比时，怎样计算该点到右准线的距离？",
       "hint": "按几何距离处理，左支的x小于右准线位置。",
       "feedback": "固定点和直线的距离都可以从任一支计算，只要保留绝对值条件。",
       "transfer": true,
@@ -573625,7 +573625,7 @@
     {
       "id": "math.conic-solve-an-ellipse-hyperbola-intersection-by-treating-the-two-squared-coordinates-as-unknowns.q2",
       "topic": "math.conic-solve-an-ellipse-hyperbola-intersection-by-treating-the-two-squared-coordinates-as-unknowns",
-      "prompt": "若从含x²、y²的两方程消元得到x²=−1及y²=5，该怎样解释？",
+      "prompt": "联立同中心、坐标轴为对称轴的椭圆与双曲线方程，消元得到 x²=−1、y²=5。实平面上两条曲线有几个公共点？",
       "hint": "平方代换中的未知数本身要求非负。",
       "feedback": "不存在实横坐标使其平方为−1。",
       "transfer": false,
@@ -573657,7 +573657,7 @@
     {
       "id": "math.conic-solve-an-ellipse-hyperbola-intersection-by-treating-the-two-squared-coordinates-as-unknowns.q4",
       "topic": "math.conic-solve-an-ellipse-hyperbola-intersection-by-treating-the-two-squared-coordinates-as-unknowns",
-      "prompt": "如果一条曲线方程另含xy项，能直接照搬先把x²、y²作为两个未知的线性联立方法吗？",
+      "prompt": "联立两条二次曲线的方程时，若除 x²、y² 和常数项外还出现 xy 项，能直接只把 x²、y² 当作两个未知数解线性方程组吗？",
       "hint": "考虑(2,3)和(−2,3)的平方与乘积。",
       "feedback": "两点的平方坐标相同，但乘积相反。额外的xy项需要新的坐标变换或按符号分别处理。",
       "transfer": true,

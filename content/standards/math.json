@@ -19793,27 +19793,32 @@
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（1）直线与方程③（第 42 页）",
-      "outcome": "用斜率乘积判断倾斜直线垂直，并单独处理横竖线。",
+      "outcome": "用斜率乘积判断倾斜直线垂直，并单独处理横竖线。比较法向量与常数项，区分平行、重合与垂直。",
       "topics": [
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions",
-        "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction"
+        "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction",
+        "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets"
       ],
       "questions": [
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q1",
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q3",
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q4",
         "math.analytic-apply-the-negative-reciprocal-perpendicular-slope-rule-with-axis-aligned-exceptions.q2",
-        "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.q2"
+        "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.q2",
+        "math.analytic-construct-a-perpendicular-planar-line-through-a-point-using-the-original-normal-as-its-direction.q4",
+        "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.q2"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（1）直线与方程④（第 42 页）",
-      "outcome": "从给定点和斜率建立点斜式，遇竖直方向改用固定横坐标。",
+      "outcome": "从给定点和斜率建立点斜式，遇竖直方向改用固定横坐标。用两点式和截距式表达直线，检查重合点、零截距及点代入一般式后的符号。",
       "topics": [
         "math.analytic-build-a-point-slope-line-equation-and-handle-the-vertical-case-with-its-coordinate-constraint",
         "math.analytic-derive-a-two-point-equation-by-cross-multiplying-direction-proportionality",
         "math.analytic-read-a-planar-line-normal-and-direction-from-the-general-equation-coefficients",
-        "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets"
+        "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets",
+        "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings",
+        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy"
       ],
       "questions": [
         "math.analytic-build-a-point-slope-line-equation-and-handle-the-vertical-case-with-its-coordinate-constraint.q1",
@@ -19828,7 +19833,12 @@
         "math.analytic-read-a-planar-line-normal-and-direction-from-the-general-equation-coefficients.q4",
         "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.q3",
         "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.q4",
-        "math.analytic-derive-a-two-point-equation-by-cross-multiplying-direction-proportionality.q2"
+        "math.analytic-derive-a-two-point-equation-by-cross-multiplying-direction-proportionality.q2",
+        "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings.q2",
+        "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings.q4",
+        "math.analytic-construct-an-intercept-form-from-two-nonzero-axis-crossings.q5",
+        "math.analytic-derive-a-two-point-equation-by-cross-multiplying-direction-proportionality.q4",
+        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy.q2"
       ]
     },
     {
@@ -19852,14 +19862,15 @@
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（1）直线与方程⑥（第 42 页）",
-      "outcome": "用法向投影推导点到直线的距离公式并解释分母。",
+      "outcome": "用法向投影推导点到直线的距离公式并解释分母。以垂足和等距条件求对称点、平行带中线和偏移线。",
       "topics": [
         "math.analytic-align-the-normal-coefficients-before-subtracting-offsets-of-parallel-planar-lines",
         "math.analytic-compute-planar-distance-from-point-differences-and-reject-incompatible-length-units",
         "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual",
         "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate",
         "math.analytic-turn-equal-planar-distances-from-two-sites-into-a-linear-bisector-equation",
-        "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line"
+        "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line",
+        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy"
       ],
       "questions": [
         "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual.q1",
@@ -19880,12 +19891,18 @@
         "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q1",
         "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q2",
         "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q3",
-        "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line.q4"
+        "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line.q4",
+        "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q4",
+        "math.analytic-find-the-midline-and-all-equally-spaced-parallel-lines-with-a-normal-coordinate.q5",
+        "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line.q2",
+        "math.analytic-find-the-perpendicular-foot-and-reflected-point-across-an-arbitrary-coordinate-line.q5",
+        "math.analytic-turn-equal-planar-distances-from-two-sites-into-a-linear-bisector-equation.q4",
+        "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（2）圆与方程①（第 42 页）",
-      "outcome": "把已知圆心到圆周点的平方距离作为标准方程右端。",
+      "outcome": "把已知圆心到圆周点的平方距离作为标准方程右端。将距离比或直径端点条件化为圆方程，并核验原式限制与退化情形。",
       "topics": [
         "math.analytic-circle-center-radius",
         "math.analytic-complete-two-squares-in-a-circle-equation-and-classify-the-zero-radius-and-empty-cases",
@@ -19894,7 +19911,8 @@
         "math.analytic-intersect-the-perpendicular-bisector-with-a-given-center-line-before-selecting-a-radius",
         "math.analytic-translate-a-circle-by-substituting-the-inverse-coordinate-shift-and-check-what-is-preserved",
         "math.analytic-use-the-diameter-dot-product-to-write-an-implicit-circle-and-check-its-endpoints",
-        "math.analytic-use-the-isotropy-of-the-quadratic-part-as-a-necessary-check-for-a-genuine-circle"
+        "math.analytic-use-the-isotropy-of-the-quadratic-part-as-a-necessary-check-for-a-genuine-circle",
+        "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case"
       ],
       "questions": [
         "math.analytic-derive-a-circle-from-its-center-and-a-known-rim-point-while-rejecting-an-impossible-center.q1",
@@ -19929,12 +19947,15 @@
         "math.analytic-translate-a-circle-by-substituting-the-inverse-coordinate-shift-and-check-what-is-preserved.q2",
         "math.analytic-translate-a-circle-by-substituting-the-inverse-coordinate-shift-and-check-what-is-preserved.q3",
         "math.analytic-translate-a-circle-by-substituting-the-inverse-coordinate-shift-and-check-what-is-preserved.q4",
-        "math.analytic-circle-center-radius.pep-a-review-3-2b-transfer"
+        "math.analytic-circle-center-radius.pep-a-review-3-2b-transfer",
+        "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case.q2",
+        "math.analytic-derive-the-locus-for-a-fixed-positive-distance-ratio-and-handle-the-unit-ratio-case.q4",
+        "math.analytic-use-the-diameter-dot-product-to-write-an-implicit-circle-and-check-its-endpoints.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（2）圆与方程②（第 43 页）",
-      "outcome": "把圆心到直线的公式与半径比较，反解使直线相切或相交的参数。先由方程提取两个圆心和半径，再用圆心距比较并处理同心重合。",
+      "outcome": "把圆心到直线的公式与半径比较，反解使直线相切或相交的参数。先由方程提取两个圆心和半径，再用圆心距比较并处理同心重合。联系参数方程的判别式与垂距，用弦中点和方向求交点。",
       "topics": [
         "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input",
         "math.analytic-combine-a-common-point-constraint-with-one-circle-to-compute-and-check-both-intersection-coordinates",
@@ -19944,7 +19965,8 @@
         "math.analytic-use-a-normalized-center-to-line-residual-to-solve-a-parameter-dependent-circle-contact-condition",
         "math.analytic-write-a-circle-tangent-at-a-known-rim-point-with-a-radius-normal-even-when-it-is-vertical",
         "math.analytic-model-coverage-overlap-with-circle-boundaries-and-distinguish-two-areas-from-two-circumferences",
-        "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction"
+        "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction",
+        "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components"
       ],
       "questions": [
         "math.analytic-use-a-normalized-center-to-line-residual-to-solve-a-parameter-dependent-circle-contact-condition.q1",
@@ -19980,7 +20002,10 @@
         "math.analytic-model-coverage-overlap-with-circle-boundaries-and-distinguish-two-areas-from-two-circumferences.q4",
         "math.analytic-model-coverage-overlap-with-circle-boundaries-and-distinguish-two-areas-from-two-circumferences.q5",
         "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction.q4",
-        "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction.q5"
+        "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction.q5",
+        "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components.q2",
+        "math.analytic-derive-the-line-circle-discriminant-threshold-from-perpendicular-and-along-line-components.q4",
+        "math.analytic-recover-line-circle-chord-endpoints-from-the-foot-and-the-unit-line-direction.q2"
       ]
     },
     {
@@ -20017,7 +20042,7 @@
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（3）圆锥曲线与方程②（第 43 页）",
-      "outcome": "用到两定点的距离和识别椭圆及退化边界。",
+      "outcome": "用到两定点的距离和识别椭圆及退化边界。从标准式求焦半径，用弦端点方程与直线参数式判断中点条件和交点个数。",
       "topics": [
         "math.conic-compare-ellipse-eccentricities-using-scale-invariant-axis-ratios-rather-than-size",
         "math.conic-derive-the-horizontal-ellipse-equation-by-eliminating-one-focal-distance-and-checking-its-sign",
@@ -20026,7 +20051,10 @@
         "math.conic-read-the-ellipse-bounding-box-and-four-vertices-from-nonnegative-normalized-squares",
         "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary",
         "math.conic-recover-ellipse-parameters-from-point-constraints-by-solving-for-reciprocal-denominators",
-        "math.conic-recover-ellipse-semiaxes-from-a-given-eccentricity-and-a-length-measurement"
+        "math.conic-recover-ellipse-semiaxes-from-a-given-eccentricity-and-a-length-measurement",
+        "math.conic-read-each-focal-distance-on-an-ellipse-from-the-signed-coordinate-along-its-major-axis",
+        "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product",
+        "math.conic-test-both-axes-aligned-and-oblique-lines-for-real-intersections-with-an-ellipse"
       ],
       "questions": [
         "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.q1",
@@ -20064,12 +20092,18 @@
         "math.conic-infer-an-axis-aligned-ellipses-center-and-semiaxes-from-measured-extrema.q3",
         "math.conic-infer-an-axis-aligned-ellipses-center-and-semiaxes-from-measured-extrema.q4",
         "math.conic-infer-an-axis-aligned-ellipses-center-and-semiaxes-from-measured-extrema.q5",
-        "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.pep-a-book-section-transfer"
+        "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.pep-a-book-section-transfer",
+        "math.conic-read-each-focal-distance-on-an-ellipse-from-the-signed-coordinate-along-its-major-axis.q2",
+        "math.conic-read-each-focal-distance-on-an-ellipse-from-the-signed-coordinate-along-its-major-axis.q4",
+        "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.q2",
+        "math.conic-relate-an-elliptic-chord-midpoint-to-its-direction-using-a-weighted-dot-product.q4",
+        "math.conic-test-both-axes-aligned-and-oblique-lines-for-real-intersections-with-an-ellipse.q2",
+        "math.conic-test-both-axes-aligned-and-oblique-lines-for-real-intersections-with-an-ellipse.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 2 平面解析几何（3）圆锥曲线与方程③（第 43 页）",
-      "outcome": "从双曲线的距离定差推导标准式并理解c²=a²+b²。由焦点到准线的距离参数推导右开口抛物线标准方程。",
+      "outcome": "从双曲线的距离定差推导标准式并理解c²=a²+b²。由焦点到准线的距离参数推导右开口抛物线标准方程。结合焦点、准线、渐近线及方程次数，核验焦半径、交点、弦与相切条件。",
       "topics": [
         "math.conic-classify-a-fixed-absolute-focal-distance-difference-before-claiming-a-hyperbola-locus",
         "math.conic-compare-hyperbola-opening-shape-by-eccentricity-without-confusing-axis-orientation",
@@ -20086,7 +20120,16 @@
         "math.conic-translate-equal-distance-to-a-focus-and-a-directrix-into-the-parabola-definition",
         "math.conic-use-the-axis-coordinate-to-measure-and-invert-the-distance-from-a-parabola-point-to-its-focus",
         "math.conic-use-the-sign-of-the-linear-coordinate-to-derive-a-parabolas-range-axis-and-unique-vertex",
-        "math.conic-convert-a-two-station-arrival-delay-into-a-signed-hyperbola-constraint-with-a-physical-bound"
+        "math.conic-convert-a-two-station-arrival-delay-into-a-signed-hyperbola-constraint-with-a-physical-bound",
+        "math.conic-classify-a-focus-directrix-locus-by-its-positive-distance-ratio-and-handle-the-unit-boundary",
+        "math.conic-connect-the-two-endpoints-of-a-parabolic-focal-chord-by-the-root-product-including-vertical-chords",
+        "math.conic-derive-the-parabola-tangent-equation-from-a-double-root-including-the-vertex-case",
+        "math.conic-distinguish-an-axis-parallel-parabola-secant-solving-a-linear-equation-from-a-true-tangent",
+        "math.conic-recover-the-distance-to-each-hyperbola-focus-on-a-chosen-branch-with-a-consistent-sign",
+        "math.conic-rotate-an-inverse-proportion-curve-to-reveal-a-rectangular-hyperbola",
+        "math.conic-solve-an-ellipse-hyperbola-intersection-by-treating-the-two-squared-coordinates-as-unknowns",
+        "math.conic-treat-an-asymptote-direction-as-a-linear-degeneration-when-intersecting-a-hyperbola",
+        "math.conic-verify-the-paired-directrix-of-an-ellipse-or-hyperbola-with-a-single-focal-distance-ratio"
       ],
       "questions": [
         "math.conic-derive-the-hyperbola-standard-equation-from-a-signed-focal-difference-and-explain-its-positive-denominator.q1",
@@ -20149,7 +20192,29 @@
         "math.conic-use-the-axis-coordinate-to-measure-and-invert-the-distance-from-a-parabola-point-to-its-focus.q3",
         "math.conic-use-the-axis-coordinate-to-measure-and-invert-the-distance-from-a-parabola-point-to-its-focus.q4",
         "math.conic-convert-a-two-station-arrival-delay-into-a-signed-hyperbola-constraint-with-a-physical-bound.q2",
-        "math.conic-convert-a-two-station-arrival-delay-into-a-signed-hyperbola-constraint-with-a-physical-bound.q4"
+        "math.conic-convert-a-two-station-arrival-delay-into-a-signed-hyperbola-constraint-with-a-physical-bound.q4",
+        "math.conic-classify-a-fixed-absolute-focal-distance-difference-before-claiming-a-hyperbola-locus.q2",
+        "math.conic-classify-a-fixed-absolute-focal-distance-difference-before-claiming-a-hyperbola-locus.q4",
+        "math.conic-classify-a-focus-directrix-locus-by-its-positive-distance-ratio-and-handle-the-unit-boundary.q2",
+        "math.conic-classify-a-focus-directrix-locus-by-its-positive-distance-ratio-and-handle-the-unit-boundary.q4",
+        "math.conic-connect-the-two-endpoints-of-a-parabolic-focal-chord-by-the-root-product-including-vertical-chords.q2",
+        "math.conic-connect-the-two-endpoints-of-a-parabolic-focal-chord-by-the-root-product-including-vertical-chords.q4",
+        "math.conic-derive-the-parabola-tangent-equation-from-a-double-root-including-the-vertex-case.q2",
+        "math.conic-derive-the-parabola-tangent-equation-from-a-double-root-including-the-vertex-case.q4",
+        "math.conic-distinguish-an-axis-parallel-parabola-secant-solving-a-linear-equation-from-a-true-tangent.q2",
+        "math.conic-distinguish-an-axis-parallel-parabola-secant-solving-a-linear-equation-from-a-true-tangent.q4",
+        "math.conic-recover-the-distance-to-each-hyperbola-focus-on-a-chosen-branch-with-a-consistent-sign.q2",
+        "math.conic-recover-the-distance-to-each-hyperbola-focus-on-a-chosen-branch-with-a-consistent-sign.q4",
+        "math.conic-rotate-an-inverse-proportion-curve-to-reveal-a-rectangular-hyperbola.q2",
+        "math.conic-rotate-an-inverse-proportion-curve-to-reveal-a-rectangular-hyperbola.q4",
+        "math.conic-show-that-a-hyperbolas-gap-to-its-asymptote-shrinks-by-rationalizing-the-difference.q2",
+        "math.conic-solve-an-ellipse-hyperbola-intersection-by-treating-the-two-squared-coordinates-as-unknowns.q2",
+        "math.conic-solve-an-ellipse-hyperbola-intersection-by-treating-the-two-squared-coordinates-as-unknowns.q4",
+        "math.conic-treat-an-asymptote-direction-as-a-linear-degeneration-when-intersecting-a-hyperbola.q2",
+        "math.conic-treat-an-asymptote-direction-as-a-linear-degeneration-when-intersecting-a-hyperbola.q4",
+        "math.conic-treat-an-asymptote-direction-as-a-linear-degeneration-when-intersecting-a-hyperbola.q5",
+        "math.conic-verify-the-paired-directrix-of-an-ellipse-or-hyperbola-with-a-single-focal-distance-ratio.q2",
+        "math.conic-verify-the-paired-directrix-of-an-ellipse-or-hyperbola-with-a-single-focal-distance-ratio.q4"
       ]
     },
     {
