@@ -112109,6 +112109,54 @@
       "unlocks": "chinese.eight-lower-travel-connect-the-final-travel-sentence-to-an-earlier-aim",
       "strength": "helpful",
       "reason": "地图判读先核对目标地点和路段能否通行，读游记时便能把到达目标的过程与真正实现愿望的观察分开。"
+    },
+    {
+      "prerequisite": "geography.choose-the-most-detailed-scale-that-fits-two-paper-dimensions",
+      "unlocks": "math.bnu-eight-lower-extension",
+      "strength": "helpful",
+      "reason": "先将中位线延长一倍并借助全等三角形还原实地跨度，再同时核对纸面宽、高两项限制，才能选出能容纳全图的最大比例尺。"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "math.bnu-eight-lower-halfturn",
+      "strength": "helpful",
+      "reason": "先用指向标读取旋转地图的实际方向，再检查图上各点是否移到关于中心的对面，就能辨认整幅图的一次半转。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.construct-triangle-by-copying-included-angle-or-endpoint-angles",
+      "strength": "helpful",
+      "reason": "按地图比例尺把实地距离转成图上边长，可以判断哪一份资料要在角边上截长，哪一份只需依靠两条方向线交会。"
+    },
+    {
+      "prerequisite": "geography.population-density-denominator",
+      "unlocks": "math.partition-a-triangle-into-four-congruent-pieces-using-all-three-midsegments",
+      "strength": "helpful",
+      "reason": "人口密度比较必须先确定各区面积。由中位线证明小三角形全等，才能把面积四等分，避免把边长减半误当成面积减半。"
+    },
+    {
+      "prerequisite": "geography.choose-map-layer-scale-for-task",
+      "unlocks": "math.bnu-required-subsets",
+      "strength": "helpful",
+      "reason": "先根据覆盖范围和细节需要选底图、定图层，再按固定成员和自由成员区分受限子集。"
+    },
+    {
+      "prerequisite": "geography.global-land-water-area-from-equal-area-samples",
+      "unlocks": "math.prob-recover-a-marginal-from-independent-overlap",
+      "strength": "helpful",
+      "reason": "等面积抽样使海陆面积比例可以用抽中概率表示，再由独立事件乘法反求比例并检查除数。"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "math.conic-intersect-denominator-sign-constraints-for-a-vertical-hyperbola",
+      "strength": "helpful",
+      "reason": "先按指北箭头把地理上的东西方向换成图上的坐标轴，才能确定哪一项分母应为正，避免按习惯把东直接当作纸面右方。"
+    },
+    {
+      "prerequisite": "geography.pep-g1-arrival",
+      "unlocks": "math.pepa-s1-common-chord",
+      "strength": "helpful",
+      "reason": "两种波的到达时差可以换算为到各站的距离。把距离写成圆方程后，消去二次项可确定公共弦并保留全部可能位置。"
     }
   ],
   "questions": [

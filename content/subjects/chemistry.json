@@ -100985,6 +100985,18 @@
       "unlocks": "biology.cell-atp-energy-coupling-and-turnover",
       "strength": "helpful",
       "reason": "读碳循环图时分别统计流入和流出再求净量，迁移到 ATP 循环图就能分清净存量变化和实际周转量。"
+    },
+    {
+      "prerequisite": "chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount",
+      "unlocks": "math.infer-the-base-from-a-logarithmic-range-on-a-positive-interval",
+      "strength": "helpful",
+      "reason": "同温比较酸性需要先弄清刻度方向。结合端点浓度比与pH极差可恢复底数，并排除把刻度差解释成体积差的误读。"
+    },
+    {
+      "prerequisite": "chemistry.explain-why-tabulated-relative-atomic-mass-can-differ-from-isotope-mass-numbers",
+      "unlocks": "math.count-infer-an-unknown-binomial-parameter-from-a-coefficient-and-check-all-real-signs",
+      "strength": "helpful",
+      "reason": "由同位素丰度的非负性筛去偶次幂带来的负根，再将数目比转换为权重，才能计算样品的平均相对原子质量。"
     }
   ],
   "questions": [

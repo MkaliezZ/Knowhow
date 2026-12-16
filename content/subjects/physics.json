@@ -131527,6 +131527,138 @@
       "unlocks": "math.diff-separate-root-residual-from-coordinate-error-and-certify-a-root-location-using-a-bracket",
       "strength": "helpful",
       "reason": "区分显示偏差和实际位置误差，能解释为什么判断近似根还要看函数在附近变化的快慢。"
+    },
+    {
+      "prerequisite": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "unlocks": "math.bnu-r2-dial",
+      "strength": "helpful",
+      "reason": "分清共用中心与固定同转的区别后，可分别按各针周期求角位移，再用半径乘转角比较针尖路程。"
+    },
+    {
+      "prerequisite": "physics.reason-about-elastic-potential-energy-only-from-recoverable-deformation",
+      "unlocks": "math.bound-a-moving-vertex-parameter-by-the-farthest-endpoint-of-a-fixed-domain",
+      "strength": "helpful",
+      "reason": "由可恢复形变量判断储能，能把储能上限转化为端点到可移动平衡位置的两条距离约束。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-levels",
+      "unlocks": "math.cancel-an-intermediate-logarithm-base-in-a-chain-product",
+      "strength": "helpful",
+      "reason": "先分清声强比与分贝差，才知道应核对哪个对数；消去中间底数能检验两种计量写法是否等价。"
+    },
+    {
+      "prerequisite": "physics.sk8u-shadow-model",
+      "unlocks": "math.check-a-corner-clearance-at-intermediate-orientations",
+      "strength": "helpful",
+      "reason": "由平行光直线传播确定影子轮廓，再把两条相邻边的水平投影相加，才能检查转动中的宽度限制。"
+    },
+    {
+      "prerequisite": "physics.sound-pitch",
+      "unlocks": "math.recover-a-logarithmic-base-from-a-point-with-a-nonzero-ordinate",
+      "strength": "helpful",
+      "reason": "由每秒振动次数得到频率比，才能还原对数图点并求底数；再把刻度换回频率可判断音调。"
+    },
+    {
+      "prerequisite": "physics.apply-the-right-equality-for-no-slip-belt-rims-and-rigid-common-shafts",
+      "unlocks": "math.analytic-locate-an-externally-tangent-center-on-the-ray-beyond-a-given-contact",
+      "strength": "helpful",
+      "reason": "无滑动接触要比较两轮在同一切点的线速度。先沿圆心和切点的连线定位外切轮，才能确定半径比与转速关系。"
+    },
+    {
+      "prerequisite": "physics.calibrate-video-coordinates-and-compare-projectile-fit-residuals",
+      "unlocks": "math.conic-choose-the-opening-orientation-for-a-parabolic-arch-and-recover-its-height-profile-from-measurements",
+      "strength": "helpful",
+      "reason": "影像判读要先用同平面标尺把像素换成实际距离，再用未参与拟合的记录检验抛物线是否符合画面。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.conic-classify-sections-of-a-double-cone-by-axis-plane-angle",
+      "strength": "helpful",
+      "reason": "根据光沿直线传播先确定影子的边界由哪些光线限定，再比较屏面与影锥轴的夹角和半顶角，判断可见截线。"
+    },
+    {
+      "prerequisite": "physics.read-closest-and-farthest-orbital-points-from-the-focus-not-the-ellipse-center",
+      "unlocks": "math.conic-compute-the-area-of-a-right-focal-triangle-from-its-perimeter-and-focal-spacing",
+      "strength": "helpful",
+      "reason": "辨认恒星位于椭圆焦点，能把最近、最远星距转成焦距与两焦半径之和，再利用直角条件消去未知边长。"
+    },
+    {
+      "prerequisite": "physics.linearize-inverse-mass-and-interpret-acceleration-plot-slopes-only-after-control",
+      "unlocks": "math.conic-determine-a-hyperbola-from-its-asymptote-pair-and-one-off-asymptote-point",
+      "strength": "helpful",
+      "reason": "固定净力时质量与加速度成反比。换轴后的渐近线只确定形状，须用实测点定尺度，再从反比图的斜率恢复净力。"
+    },
+    {
+      "prerequisite": "physics.sound-reflection-delay",
+      "unlocks": "math.conic-find-a-focal-chord-length-from-the-sum-of-directrix-distances",
+      "strength": "helpful",
+      "reason": "回声时间对应往返路程，先还原单程焦半径，再把弦端到准线的垂距与焦半径互换，就能合并求焦点弦长。"
+    },
+    {
+      "prerequisite": "physics.compare-traction-force-and-speed-in-a-constant-power-model-with-drag",
+      "unlocks": "math.conic-recover-the-two-asymptote-lines-of-a-hyperbola-from-its-homogeneous-quadratic-part",
+      "strength": "helpful",
+      "reason": "把恒功率下的牵引力减去阻力才得到净力。这个差值决定图线中心的平移，从而决定渐近线的位置。"
+    },
+    {
+      "prerequisite": "physics.yue-required-two-radian-rate",
+      "unlocks": "math.curve-check-the-admissible-angle-after-eliminating-a-common-polar-radius",
+      "strength": "helpful",
+      "reason": "弧长除以半径给出实际转角。先据运动范围排除轨迹上没有走过的交点，再用角速度把交点方向换成时刻。"
+    },
+    {
+      "prerequisite": "physics.gravitational-inverse-square",
+      "unlocks": "math.curve-derive-a-polar-conic-from-a-focus-and-a-vertical-directrix",
+      "strength": "helpful",
+      "reason": "引力比较需要到天体中心的距离。将中心设为焦点和极点，把焦准距离比写成极径函数，便能直接取得不同方向的中心距。"
+    },
+    {
+      "prerequisite": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "unlocks": "math.curve-restore-the-pole-after-cancelling-a-polar-radius-factor",
+      "strength": "helpful",
+      "reason": "核算路程需要保留每段的端点，位移只比较首尾。对消去的零极径单独验算，可找回轨道的起终站。"
+    },
+    {
+      "prerequisite": "physics.position-graph-slope",
+      "unlocks": "math.diff-apply-monotonicity-separately-on-connected-intervals-of-a-disconnected-domain",
+      "strength": "helpful",
+      "reason": "位置图像的斜率给出该段速度方向。把导数判号限制在连续记录的各段内，才不会将局部方向误写成全程位置次序。"
+    },
+    {
+      "prerequisite": "physics.power-work-rate",
+      "unlocks": "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback",
+      "strength": "helpful",
+      "reason": "由累计功与经过时间计算平均功率需要可信的到达时刻。切线近乎水平时先用异号区间约束迭代，能防止越界估计扭曲功率判断。"
+    },
+    {
+      "prerequisite": "physics.read-local-velocity-from-tangents-on-a-curved-position-time-graph",
+      "unlocks": "math.pepa-s2-exponential-sketch",
+      "strength": "helpful",
+      "reason": "位置图上的零点对应经过原点，切线斜率的符号才表示运动方向。把乘积函数本身和导数分开判号，可避免混淆过零与折返。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "math.rv-add-variances-for-independent-components-and-check-why-shared-variation-breaks-the-shortcut",
+      "strength": "helpful",
+      "reason": "测量时要区分随机波动与固定偏差，还要查明共用零点是否使两次误差联动，才能决定方差是否可以直接相加。"
+    },
+    {
+      "prerequisite": "physics.light-reflection-angle",
+      "unlocks": "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals",
+      "strength": "helpful",
+      "reason": "读反射图先找镜面的法线，把法线写成向量后，既能算入射角，也能通过比例和点积比较多个镜面的方向。"
+    },
+    {
+      "prerequisite": "physics.predict-hydrostatic-pressure-from-vertical-depth-and-liquid-density",
+      "unlocks": "math.svec-distinguish-parallel-from-identical-planes-with-a-witness-point",
+      "strength": "helpful",
+      "reason": "静水压强取决于离液面的竖直深度，不能仅凭朝向判断。将一个面内点代入另一平面，能检查两个水平面是否处于同一高度。"
+    },
+    {
+      "prerequisite": "physics.combine-x-and-y-motion-using-the-same-time-origin-and-shared-event",
+      "unlocks": "math.infer-a-horizontal-shear-factor-from-level-and-displacement",
+      "strength": "helpful",
+      "reason": "将水平位置和纵坐标按同一时间窗配对，才能由一层的位移推定切变系数，再分清另一层的有向位移与速度。"
     }
   ],
   "questions": [

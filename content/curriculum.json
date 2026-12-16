@@ -4671,6 +4671,18 @@
       "unlocks": "math.bnu-r2-solid-fill-fraction",
       "strength": "helpful",
       "reason": "计算密度要先确定实际占据的体积，倒圆锥中不能把高度比例直接当成体积比例。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.check-an-idealized-rectangular-load-against-both-sides-of-an-arch",
+      "strength": "helpful",
+      "reason": "统一图上距离和模型实际距离后，才能用中心偏移与半宽确定两个顶角，逐处核对拱形的高度限制。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input",
+      "strength": "helpful",
+      "reason": "比例尺换算要求先找对地图上的测距端点。把服务圈方程配方，才可用圆心而非圆周测站距，并判定服务边界的接触方式。"
     }
   ],
   "questions": [

@@ -106059,6 +106059,24 @@
       "unlocks": "chemistry.check-fat-ingredient-origin-separately-from-its-appearance-and-product-title",
       "strength": "helpful",
       "reason": "生物课读食品标签时区分配料与额外提示，能在油脂产品外观相近时找到可靠的原料来源证据。"
+    },
+    {
+      "prerequisite": "biology.inheritance-random-pairing-model-and-trial-audit",
+      "unlocks": "math.binomial-trials-conditions",
+      "strength": "helpful",
+      "reason": "核查配子纸卡是否等机会抽取和放回，可以确定二项模型所需的固定次数、相同概率及独立性是否成立。"
+    },
+    {
+      "prerequisite": "biology.inheritance-monohybrid-genotype-versus-phenotype-distribution",
+      "unlocks": "math.count-find-the-largest-weighted-expansion-coefficient-by-modifying-the-adjacent-ratio",
+      "strength": "helpful",
+      "reason": "先按显性关系合并不同来源的组合，再把表型概率放进二项展开式。若只看组合数，就会把峰误判为中间的3次。"
+    },
+    {
+      "prerequisite": "biology.allele-one-from-each-parent-trace",
+      "unlocks": "math.count-locate-the-largest-binomial-number-by-dividing-adjacent-entries-and-handling-middle-ties",
+      "strength": "helpful",
+      "reason": "先追踪每个亲本提供的版本，确认两种组合等可能，才可以直接用二项式系数的峰值判断最可能的次数。"
     }
   ],
   "questions": [

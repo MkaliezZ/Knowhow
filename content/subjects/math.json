@@ -329724,6 +329724,270 @@
       "unlocks": "civics.sibling-same-choice",
       "strength": "helpful",
       "reason": "从起止时刻算出实际占用时间，可以检验看似轮流的方案是否符合双方提出的平等条件。"
+    },
+    {
+      "prerequisite": "math.account-for-both-gained-and-avoided-lost-points-in-a-score-swap",
+      "unlocks": "it.trace-branch-and-loop-exit",
+      "strength": "helpful",
+      "reason": "先算清一次替换的分差，再逐轮追踪循环停止的边界。"
+    },
+    {
+      "prerequisite": "math.bound-the-shorter-enumeration-by-reserving-one-of-the-other-kind",
+      "unlocks": "civics.public-courtesy-and-promises",
+      "strength": "helpful",
+      "reason": "列举上限时同时保留公共规则和双方约定所需的空间，能检查方案是否真的可行。"
+    },
+    {
+      "prerequisite": "math.hold-total-work-fixed-when-the-completion-time-changes",
+      "unlocks": "labor.separate-a-work-plan-from-observed-outcomes-on-a-task-sheet",
+      "strength": "helpful",
+      "reason": "任务总量不变可用于核对进度，但计划数、过程记录和验收数量要分栏保存。"
+    },
+    {
+      "prerequisite": "math.minimize-boat-hire-cost-with-spare-seats-and-whole-boats",
+      "unlocks": "civics.transparent-decision-before-announcing-result",
+      "strength": "helpful",
+      "reason": "列出整船组合能让事前公布的标准接受全班核查，算出低价也不能省略表达意见的机会。"
+    },
+    {
+      "prerequisite": "math.round-a-minimum-daily-plan-up-when-a-deadline-leaves-a-remainder",
+      "unlocks": "chinese.build-a-reading-plan-from-purpose-and-available-materials",
+      "strength": "helpful",
+      "reason": "先根据余数核查截止日期，再用实际进度调整阅读安排，才能给比较任务留足材料。"
+    },
+    {
+      "prerequisite": "math.charge-only-the-excess-distance-in-whole-fare-units",
+      "unlocks": "civics.distinguish-a-sales-invoice-from-a-tax-payment-record",
+      "strength": "helpful",
+      "reason": "分段计价会让一段里程对应同一个金额，因此核对交易金额和证明实际路程需要不同记录。"
+    },
+    {
+      "prerequisite": "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence",
+      "unlocks": "physics.scalars-speed",
+      "strength": "helpful",
+      "reason": "同一个符号始终表示同一段距离，能防止把计时数据误代入返程路程。"
+    },
+    {
+      "prerequisite": "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits",
+      "unlocks": "it.check-generated-reasoning-against-task-constraints",
+      "strength": "helpful",
+      "reason": "把模型说的“一定”改写成可以逐项核对的条件，用各类不同上限构造反例，再证明修正值足够。"
+    },
+    {
+      "prerequisite": "math.count-complete-spending-thresholds-before-comparing-a-percentage-discount",
+      "unlocks": "chinese.information-table-summary",
+      "strength": "helpful",
+      "reason": "先按档数算出可比的实付金额，再把结论限定到表中记录的这批商品。"
+    },
+    {
+      "prerequisite": "math.pep6a-pigeon-limit",
+      "unlocks": "geography.population-capacity-resource-bottleneck-and-assumptions",
+      "strength": "helpful",
+      "reason": "把各地在同一资源标准下的容量相加可判断总体能否容纳，标准改变时要先更新容量。"
+    },
+    {
+      "prerequisite": "math.audit-factored-result-for-remaining-common-factors-and-equivalence",
+      "unlocks": "physics.work-net-kinetic",
+      "strength": "helpful",
+      "reason": "先乘回核实动能差的系数，再拆平方差，能准确求出合力总功，并由各力功的代数和辨认负功。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-four-parts",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-133",
+      "strength": "helpful",
+      "reason": "从拼图中识别两块长方形贡献的中间项，能还原整板底面积，再用厚度连接面积和体积，最后按密度求质量。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-grouped",
+      "unlocks": "physics.calculate-sensible-heat-with-the-actual-temperature-change",
+      "strength": "helpful",
+      "reason": "把反向二项式统一为同一温差后，可保留吸热与放热的相反符号，避免把两份热量的大小直接相加。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-least-den",
+      "unlocks": "physics.balance-branch-currents-at-splitting-and-merging-junctions",
+      "strength": "helpful",
+      "reason": "在分流点先确定哪些电流应相加，再用各因式的最高次数构造最简公分母，才能把不同形式的支路读数合成干路电流。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-outer",
+      "unlocks": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+      "strength": "helpful",
+      "reason": "平行线扩展给出两图周长之比。把这个比换成导线长度之比，再核实材料、粗细和温度，才能解释电阻差异。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-simplify",
+      "unlocks": "physics.compare-a-combined-trip-average-velocity-with-average-speed-using-the-same-window",
+      "strength": "helpful",
+      "reason": "先化简分式再与整式相加或相减，能在同一时间段内分别求路程总和与有向位移，避免混用平均速率和平均速度。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-sixty",
+      "unlocks": "physics.bound-and-solve-a-resultant-from-vector-angle-and-component-information",
+      "strength": "helpful",
+      "reason": "识别等腰三角形中的 60° 角，可以用力的首尾相接图直接求合力，同时辨清原来两力的夹角与三角形内角。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-square-pair",
+      "unlocks": "physics.electric-field-vector-superposition",
+      "strength": "helpful",
+      "reason": "拼合全等三角形时先找到半转中心，能证明两个场源关于同一场点对称，从而确定场强矢量的相对方向。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-transversal",
+      "unlocks": "physics.charge-middle-flip",
+      "strength": "helpful",
+      "reason": "由中心截线被平分确定试探点与两场源等距，再分别核对电荷符号，能判断等大的作用力到底相消还是相加。"
+    },
+    {
+      "prerequisite": "math.classify-a-quadrilateral-as-convex-by-testing-the-lines-through-its-sides",
+      "unlocks": "chinese.counterexample-universal-claim",
+      "strength": "helpful",
+      "reason": "沿边检查凸性提供了具体反例。检查这个例子是否符合原前提、能推翻多强的结论，可训练议论中使用反例的准确性。"
+    },
+    {
+      "prerequisite": "math.count-triangulations-by-the-unique-triangle-on-a-chosen-polygon-edge",
+      "unlocks": "it.senior-translate-and-check-a-bounded-algorithm",
+      "strength": "helpful",
+      "reason": "固定边的第三顶点把剖法分成互不重叠的类别。按这些类别跟踪累计值和子问题规模，就能检查流程图与伪代码的更新和停止条件。"
+    },
+    {
+      "prerequisite": "math.find-the-side-intersection-of-a-diagonally-folded-rectangle-from-equal-distances",
+      "unlocks": "physics.yue-it-systems-segment-rules",
+      "strength": "helpful",
+      "reason": "折叠保角与平行关系给出了未知路段的等长条件。求出折线路段后可与起终点距离比较，区分累计路程与位移大小。"
+    },
+    {
+      "prerequisite": "math.preserve-a-fraction-domain-when-introducing-a-variable-factor",
+      "unlocks": "physics.ohm-test-fixed-resistor",
+      "strength": "helpful",
+      "reason": "扩分新增的非零限制能解释欧姆定律变形的适用范围，避免把仪表读数无法作商误判为电阻为零。"
+    },
+    {
+      "prerequisite": "math.prove-a-central-chord-through-a-parallelogram-diagonal-intersection-is-bisected",
+      "unlocks": "physics.suke9-upper-balance-table",
+      "strength": "helpful",
+      "reason": "先从原对角线被平分推出新截线被平分，才能确定两侧力臂，比较力和力臂的乘积可检查杠杆平衡。"
+    },
+    {
+      "prerequisite": "math.telescope-adjacent-reciprocal-differences-and-check-finite-remainder",
+      "unlocks": "physics.reset-a-reference-for-a-potential-energy-table-without-changing-its-differences",
+      "strength": "helpful",
+      "reason": "将相邻分式写成差能看清中间位置为何抵消，也能解释同一电荷的电势能零点平移不改变两点间的差。"
+    },
+    {
+      "prerequisite": "math.align-the-three-similar-right-triangles-created-by-the-altitude-to-a-hypotenuse",
+      "unlocks": "physics.yue-required-one-slope-weight",
+      "strength": "helpful",
+      "reason": "斜边高分出的两个直角三角形给出法线与竖直线的夹角，从而能在重力分解时选对正弦与余弦。"
+    },
+    {
+      "prerequisite": "math.bound-a-reciprocal-coefficient-by-a-point-in-a-given-quadrant",
+      "unlocks": "physics.pick-absolute-gas-pressure-and-test-an-isothermal-inverse-relation",
+      "strength": "helpful",
+      "reason": "利用象限和指定输入的函数值压缩反比例系数范围，再核对等温关系时必须先把表压换成绝对压强。"
+    },
+    {
+      "prerequisite": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle",
+      "unlocks": "pe.senior-football-module-1-review",
+      "strength": "helpful",
+      "reason": "用相切圆找出视角最大的位置后，再把同一位置放回传球瞬间的场地图，区分几何上的有利位置、越位位置和越位犯规。"
+    },
+    {
+      "prerequisite": "math.bnu-log-quadratic-coeff",
+      "unlocks": "chemistry.convert-between-ph-and-hydrogen-ion-concentration-using-a-base-ten-logarithm",
+      "strength": "helpful",
+      "reason": "把浓度的对数换成二次方程的未知量，用根与系数的关系直接得到pH之和，再核对浓度相差的倍数。"
+    },
+    {
+      "prerequisite": "math.bnu-power-base-log-scale",
+      "unlocks": "physics.estimate-remaining-undecayed-fraction-after-whole-half-lives-and-explain-randomness",
+      "strength": "helpful",
+      "reason": "将每期剩余倍数和累计剩余比例写成同底幂，可以反求经过的半衰期数，再说明总体比例的适用范围。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-cascade",
+      "unlocks": "physics.recover-amplitude-period-and-angular-frequency-from-a-calibrated-vibration-graph",
+      "strength": "helpful",
+      "reason": "按顺序调整振幅、角频率和初相，才能由同状态再次出现的间隔核对周期，避免把峰谷间隔读成一整周期。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-reflected-cos",
+      "unlocks": "physics.find-the-equilibrium-midline-before-measuring-harmonic-displacement-amplitude",
+      "strength": "helpful",
+      "reason": "用相邻峰谷的先后识别翻转，再从位置上下限求中点和半差，能分清坐标平移和振幅改变。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-solid-frustum-edges",
+      "unlocks": "it.senior-distinguish-mesh-geometry-from-a-printer-slice-plan",
+      "strength": "helpful",
+      "reason": "追踪截去锥尖后的边界和高度，可得到台体的几何外包尺寸，再据打印范围与层高核对切片记录。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-t4-quadratic-tan",
+      "unlocks": "physics.predict-velocity-restoring-force-and-energy-at-key-points-of-an-ideal-oscillator",
+      "strength": "helpful",
+      "reason": "用正切比求动能和势能的相对差，再结合位移变化判断能量转化方向，避免只看某刻能量大小就推断变化趋势。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-vec-common",
+      "unlocks": "physics.sum-signed-momenta-before-taking-a-system-magnitude",
+      "strength": "helpful",
+      "reason": "在同一参考系和同一组基向量下比较系数比，可以同时判断动量方向和大小关系，防止把反向误当作抵消。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-vec-distribute",
+      "unlocks": "physics.use-an-isolated-recoil-model-to-pair-opposite-momentum-changes",
+      "strength": "helpful",
+      "reason": "零总动量给出整体负号，把带负号的系数逐项分配到速度分解式，才能正确写出反向动量的两个分量。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-vec-equation",
+      "unlocks": "physics.momentum-system-boundary",
+      "strength": "helpful",
+      "reason": "先划定可用动量守恒的系统，再通过向量移项和除以非零质量还原未知速度。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-vec-trisect",
+      "unlocks": "arts.senior-test-a-third-vanishing-point-against-a-buildings-verticals",
+      "strength": "helpful",
+      "reason": "把相对两边的分点统一到同一方向，先证明实物中的平行关系，才能在仰视稿中选对检验第三消失点的线组。"
+    },
+    {
+      "prerequisite": "math.bnu-reciprocal-argument-curve",
+      "unlocks": "chemistry.transform-an-equilibrium-constant-when-reversing-or-scaling-the-equation",
+      "strength": "helpful",
+      "reason": "反写方程式使平衡常数互为倒数，取同一底数的对数后，这个关系转化为同一横坐标处纵坐标互为相反数。"
+    },
+    {
+      "prerequisite": "math.bound-a-bisection-midpoint-error-and-calculate-enough-halving-steps",
+      "unlocks": "physics.select-a-length-tool-and-correct-a-signed-zero-offset-before-using-dimensions",
+      "strength": "helpful",
+      "reason": "用区间半宽控制估计误差后，还须按符号修正零读数，才能把数字判读精度与量具偏差分开。"
+    },
+    {
+      "prerequisite": "math.check-real-power-boundaries-for-zero-and-for-negative-bases",
+      "unlocks": "biology.ecology-exponential-growth-ratio-and-short-window",
+      "strength": "helpful",
+      "reason": "先检验实数指数幂对底数的要求，再用相邻数量比和相邻差筛选可解释短期变化的种群模型。"
+    },
+    {
+      "prerequisite": "math.compare-two-exponential-bases-at-a-shared-input-by-checking-its-sign",
+      "unlocks": "biology.j-curve-increments",
+      "strength": "helpful",
+      "reason": "用指数正负判断数量比在基准日前后的变化，再看相邻差，能区分固定增长倍数和固定新增量。"
+    },
+    {
+      "prerequisite": "math.complex-solve-a-complex-square-equation-with-negative-real-target",
+      "unlocks": "geography.field-azimuth-true-magnetic-grid-north-and-back-bearing",
+      "strength": "helpful",
+      "reason": "两次转向的合成结果给出两个相反的纯虚根，只有把磁方位换到图上的真北基准，才能确定实际方向并核对反方位。"
+    },
+    {
+      "prerequisite": "math.pepa-r1-s3-phase-order",
+      "unlocks": "physics.phase-lag-to-peak-delay",
+      "strength": "helpful",
+      "reason": "把平移与横向压缩按次序代入函数后，才知道峰值时差是否被压缩，再用共同周期换算相位差。"
     }
   ],
   "questions": [
