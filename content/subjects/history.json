@@ -110287,6 +110287,36 @@
       "unlocks": "history.distinguish-world-heritage-listing-from-a-danger-list-entry",
       "strength": "helpful",
       "reason": "核对名录类别和统计日期后，分别记录遗产入选日期与进入濒危名录的日期。两次登记回答的问题不同，不能共用一个年份。"
+    },
+    {
+      "prerequisite": "geography.compare-segment-grades-and-route-grade-on-a-switchback-profile",
+      "unlocks": "history.jingzhang-1909-switchback-gradient-and-profile-evidence",
+      "strength": "helpful",
+      "reason": "先按线路纵断面区分全程平均坡度与最陡区段，再用京张铁路的线路资料和运行记录检验通行条件。"
+    },
+    {
+      "prerequisite": "math.derive-constant-increment-by-differencing-affine-values",
+      "unlocks": "history.mekong-1995-data-sharing-upstream-downstream-and-joint-responses",
+      "strength": "helpful",
+      "reason": "两站使用不同水位零点，站内两次读数相减时固定偏移会抵消。统一涨幅单位后再比较两站记录。"
+    },
+    {
+      "prerequisite": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+      "unlocks": "history.technology-social-life-inquiry-mechanism-outcomes-and-rival-explanations",
+      "strength": "helpful",
+      "reason": "先检查反例对全称判断的限制，再对照同期工人的生产记录，修订技术进步使所有人受益的说法。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "history.ecological-civilization-air-monitoring-matched-samples",
+      "strength": "helpful",
+      "reason": "把达标天数占比与年平均浓度分别转述，检查历史报告是否把一个指标的变化扩大到全部指标。"
+    },
+    {
+      "prerequisite": "history.huaihai-public-support-rosters-and-delivery-evidence",
+      "unlocks": "history.wwii-postwar-displaced-persons-registration-and-resettlement",
+      "strength": "helpful",
+      "reason": "从支前名册中人数和人次的区分出发，比较战后救助记录中同名与重复登记两种可能。"
     }
   ],
   "questions": [
@@ -113332,15 +113362,15 @@
     {
       "id": "history.han-salt-iron-and-coinage.q2",
       "topic": "history.han-salt-iron-and-coinage",
-      "prompt": "盐铁官营与重视官学中的儒学教育，分别着重解决什么事务？",
+      "prompt": "汉武帝时期的盐铁官营和兴办太学，分别可以用来研究哪两方面的制度变化？",
       "hint": "区分财源和教育。",
-      "feedback": "盐铁涉及经营和财政，太学涉及国家支持的教育与人才培养。",
+      "feedback": "盐铁官营涉及国家对重要物资经营的管理。太学与儒学教育和人才培养有关，应分栏整理。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "前者涉及经营与财政，后者涉及教育",
-        "前者统一文字，后者专管河流",
-        "两者都只涉及货币的形状"
+        "重要物资经营与财政管理、官学教育与人才培养",
+        "地方官员选任、统一文字",
+        "农田水利建设、对外贸易管理"
       ],
       "correct": 0
     },
@@ -114724,7 +114754,7 @@
     {
       "id": "history.jia-sixie-local-farming-choices.q2",
       "topic": "history.jia-sixie-local-farming-choices",
-      "prompt": "一节内容强调按时节和土地情况安排栽种。它重视的是？",
+      "prompt": "《齐民要术》的一段农事经验强调按时节和田地状况决定何时栽种。这段材料体现了怎样的生产观念？",
       "hint": "注意方法选择是否要看条件。",
       "feedback": "把栽种和地方条件、时令联系起来，是因地因时选择。",
       "transfer": false,
@@ -118186,7 +118216,7 @@
     {
       "id": "history.song-ci-yuan-drama-and-audiences.q2",
       "topic": "history.song-ci-yuan-drama-and-audiences",
-      "prompt": "想研究杂剧有没有城市观众，优先补什么？",
+      "prompt": "阅读元杂剧剧本后，学生希望验证作品在当时城市中是否有观众。还应优先寻找哪类证据？",
       "hint": "查表演场所、剧目安排及观众线索。",
       "feedback": "结合剧本与演出活动记录，可说明表演在城市生活中的位置。",
       "transfer": false,
@@ -121006,15 +121036,15 @@
     {
       "id": "history.ming-beijing-urban-axis-and-functions.q2",
       "topic": "history.ming-beijing-urban-axis-and-functions",
-      "prompt": "宫城和北京城整体范围相同吗？",
+      "prompt": "在明代北京城示意图中，宫城位于皇城以内，皇城又在城内。介绍宫城遗址时，应怎样标示它与北京城的范围关系？",
       "hint": "宫城是城市中的特定功能区域。",
-      "feedback": "宫城集中体现宫廷用途，北京城还包含其他行政和居住空间。",
+      "feedback": "先按同一时期的图例辨认三层边界。宫城在皇城内部，不能用宫城的范围代表整座城市。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "宫城仅指远离明代建筑的一处市场",
-        "宫城是北京城内的一部分",
-        "两者是整座城市完全相同的边界"
+        "宫城外墙就是北京城的外城墙",
+        "宫城只是北京城的一部分",
+        "宫城包括整个皇城以及城外的居民区"
       ],
       "correct": 1
     },
@@ -121066,15 +121096,15 @@
     {
       "id": "history.ming-qing-intellectual-arguments-and-experience.q2",
       "topic": "history.ming-qing-intellectual-arguments-and-experience",
-      "prompt": "讨论“知”及“行”的关系，可先从哪位明代思想家材料入手？",
+      "prompt": "读明代思想史材料时，一组学生想追查“知行合一”的主张。应优先查阅谁的论述？",
       "hint": "这一主张主要用于思考道德与实践。",
-      "feedback": "王守仁以知行关系讨论修养与实践。",
+      "feedback": "王守仁又称王阳明。讨论知行合一，应先查他的相关论述，再与其他思想家对实践的看法比较。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "关汉卿",
+        "顾炎武",
         "王守仁",
-        "司马迁"
+        "黄宗羲"
       ],
       "correct": 1
     },
@@ -121306,7 +121336,7 @@
     {
       "id": "history.festival-dates-lunar-calendar-and-solar-terms.q2",
       "topic": "history.festival-dates-lunar-calendar-and-solar-terms",
-      "prompt": "下列哪组对照适合说明节日与节气可能关联？",
+      "prompt": "制作传统节日年历，要找一例节日名称与二十四节气名称相同的情况。哪项合适？",
       "hint": "找在二十四节气中也出现的名字。",
       "feedback": "清明是节气，也发展成传统节日。",
       "transfer": false,
@@ -121486,7 +121516,7 @@
     {
       "id": "history.event-elements-evidence-card.q2",
       "topic": "history.event-elements-evidence-card",
-      "prompt": "“双方后来签订条款”通常属于事件的哪类要素？",
+      "prompt": "年表依次记录双方发生争端、多轮交涉、签订条款和后续执行。若研究的是这次交涉，签订条款应归入哪一栏？",
       "hint": "它是在此前争端或交涉之后出现的结果。",
       "feedback": "签订条款可作为交涉的结果，条款长期落实与否属于进一步影响。",
       "transfer": false,
@@ -122570,7 +122600,7 @@
     {
       "id": "history.wei-yuan-geography-and-learning-arguments.q2",
       "topic": "history.wei-yuan-geography-and-learning-arguments",
-      "prompt": "“介绍不同地区的地理”更容易从哪里查？",
+      "prompt": "读魏源《海国图志》时，学生要查证这部书如何介绍不同地区的地理状况。优先核对哪些内容？",
       "hint": "先寻找具体地区与材料出处。",
       "feedback": "目录与各地区资料可以核查它介绍了哪些情况。",
       "transfer": false,
@@ -128031,7 +128061,7 @@
     {
       "id": "history.local-revolutionary-history-project-and-interviews.q2",
       "topic": "history.local-revolutionary-history-project-and-interviews",
-      "prompt": "访问目击者前，应怎样处理录音与公开范围？",
+      "prompt": "小组准备采访一位本地革命历史事件的目击者，并在校内展览播放访谈片段。录音前应先怎样做？",
       "hint": "受访者需要了解资料的用途。",
       "feedback": "先说明用途并征求同意，公开范围按约定执行。",
       "transfer": false,
@@ -130779,15 +130809,15 @@
     {
       "id": "history.early-defense-modernization-and-service-organization.q2",
       "topic": "history.early-defense-modernization-and-service-organization",
-      "prompt": "下面哪类资料更直接体现国防装备生产的国产化进程？",
+      "prompt": "研究新中国国防工业建设史时，展板要说明某类工业产品逐步转向国内生产。哪组公开史料最直接？",
       "hint": "找有明确制造单位、日期和交付记录的历史资料。",
-      "feedback": "可查代表性装备的公开研制、制造及验收记录。",
+      "feedback": "生产地和年份可以帮助追踪生产来源的变化。仅凭使用地点不能推断制造地点。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "装备生产单位和交接资料",
-        "全国学校年级设置的规定",
-        "军种成立的一个项目名称和年份"
+        "不同年份标明生产地、生产单位和交付时间的档案",
+        "同一时期各地展览会的参观人数",
+        "只列使用单位、不注明生产来源的回忆录"
       ],
       "correct": 0
     },
@@ -130809,15 +130839,15 @@
     {
       "id": "history.early-defense-modernization-and-service-organization.q4",
       "topic": "history.early-defense-modernization-and-service-organization",
-      "prompt": "课堂按海、空、科研制造列三栏，发现一项装备的制造与后来交付在不同年份。怎样写？",
+      "prompt": "国防科技史年表中，一份厂史记录某批产品在甲年制成，一份接收档案记载次年交付。如何处理这两个年份？",
       "hint": "区分制造活动与部队接收，二者都保留实际时点。",
-      "feedback": "应注明制造和交接时间，并说明各自对应建设的哪个环节。",
+      "feedback": "两个日期对应生产过程中的不同事件。核对批次后可以保留两条记录，不能仅因年份不同就认定史料冲突。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只记录交接时间，并把其余档案日期都改成这一天",
-        "只将装备名称在每栏各写一遍，即可省去来源",
-        "分别标研制生产与交付时点，再在各栏关联"
+        "统一改用交付年份，因为厂史中的年份一定错误",
+        "只保留更早的年份，把接收日期也改成这一年",
+        "把制成与交付分列，注明各自出处并关联同一批产品"
       ],
       "correct": 2
     },
@@ -131879,14 +131909,14 @@
     {
       "id": "history.constitution-1982-and-grassroots-self-governance.q2",
       "topic": "history.constitution-1982-and-grassroots-self-governance",
-      "prompt": "哪类组织属于基层群众自治组织？",
+      "prompt": "整理 1982 年宪法相关史料时，哪一组应列入“基层群众性自治组织”一栏？",
       "hint": "把社区居民自治同国家权力机关分开。",
-      "feedback": "居民委员会、村民委员会属于基层群众自治组织。",
+      "feedback": "居委会和村委会属于基层群众性自治组织。另两组分别是地方国家行政机关和地方国家权力机关。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "联合国大会和安全理事会",
-        "外交部和海关",
+        "乡人民政府和镇人民政府",
+        "县人民代表大会和乡人民代表大会",
         "居民委员会和村民委员会"
       ],
       "correct": 2
@@ -132059,7 +132089,7 @@
     {
       "id": "history.defense-construction-reorientation-and-1985-reduction.q2",
       "topic": "history.defense-construction-reorientation-and-1985-reduction",
-      "prompt": "要查某单位何时完成组织调整，应首先阅读什么？",
+      "prompt": "研究 20 世纪 80 年代国防建设史，已知一项组织调整方案的公布年份。要核实某单位实际完成调整的时间，哪类公开史料更直接？",
       "hint": "找当年及后续可公开查证的调整记录。",
       "feedback": "相应的组织文件和有出处的完成记录适用。",
       "transfer": false,
@@ -132089,7 +132119,7 @@
     {
       "id": "history.defense-construction-reorientation-and-1985-reduction.q4",
       "topic": "history.defense-construction-reorientation-and-1985-reduction",
-      "prompt": "人数减少的统计能否单独解释整个军队建设质量变化？",
+      "prompt": "一份 20 世纪 80 年代的公开统计记录了人员数量减少。研究者能否仅凭这一个指标评价同期军队建设质量的全部变化？",
       "hint": "数量变化和组织、教育或其他质量指标需要分别衡量。",
       "feedback": "需把人员、组织结构及建设的其他方面按时段比较。",
       "transfer": true,
@@ -132603,7 +132633,7 @@
     {
       "id": "history.regional-development-and-science-strategy-at-century-turn.q2",
       "topic": "history.regional-development-and-science-strategy-at-century-turn",
-      "prompt": "一张工程图用于说明西电东送，首先还需标明什么？",
+      "prompt": "一张没有时间和方向标注的工程线路图要用于西部大开发史展览，说明西电东送。除线路外首先要补什么？",
       "hint": "识别能源送出地区、接收地区和时间。",
       "feedback": "可标两端及工程同期文书，解释跨区域联系。",
       "transfer": false,
@@ -132633,7 +132663,7 @@
     {
       "id": "history.regional-development-and-science-strategy-at-century-turn.q4",
       "topic": "history.regional-development-and-science-strategy-at-century-turn",
-      "prompt": "研究组看到一项电力工程和一项新学校建设，如何整理？",
+      "prompt": "研究西部大开发与科教兴国时发现，同一地区既有电力工程投产，又有新学校落成。怎样整理材料，避免把同时发生写成因果关系？",
       "hint": "区分跨区资源供给与教育发展，两者可存在联系。",
       "feedback": "按直接任务分别取证，再看教育或工程的共同条件。",
       "transfer": true,
@@ -132723,15 +132753,15 @@
     {
       "id": "history.rule-of-law-constitutional-amendment-and-social-practice.q2",
       "topic": "history.rule-of-law-constitutional-amendment-and-social-practice",
-      "prompt": "哪组文献可以核对此事的两个制度节点？",
+      "prompt": "年表要区分 1997 年中共十五大报告提出依法治国基本方略与 1999 年依法治国写入宪法两个节点。哪组材料能分别核对？",
       "hint": "找大会文件和全国人大通过的宪法修正文本。",
-      "feedback": "两类文献分别核验提出和写入。",
+      "feedback": "大会报告用于核对基本方略的提出，宪法修正案用于核对写入宪法的内容和时间。两份后期印本不能分别证明两个节点。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "大会报告和有明确年代的宪法修正文本",
-        "两家媒体转载的一篇访谈",
-        "同一天的城市行政区地图"
+        "1997 年中共十五大报告与 1999 年宪法修正案",
+        "1999 年修宪后的两种宪法印本",
+        "同一篇会议回忆文章的原刊与转载"
       ],
       "correct": 0
     },
@@ -132903,7 +132933,7 @@
     {
       "id": "history.defense-policy-and-public-modernization-evidence-in-the-1990s.q2",
       "topic": "history.defense-policy-and-public-modernization-evidence-in-the-1990s",
-      "prompt": "要验证当时开展了某项教育培训，哪类历史资料适合？",
+      "prompt": "一份 20 世纪 90 年代的文件提出加强教育培训。要核实当时某校是否已经开展培训，哪类史料更直接？",
       "hint": "选择对应单位和时间的直接记录。",
       "feedback": "有出处的课程、招生和活动档案可以用于核验。",
       "transfer": false,
@@ -132933,7 +132963,7 @@
     {
       "id": "history.defense-policy-and-public-modernization-evidence-in-the-1990s.q4",
       "topic": "history.defense-policy-and-public-modernization-evidence-in-the-1990s",
-      "prompt": "看一份1990年代建设目标和一份多年后的机构资料，应先区分什么？",
+      "prompt": "研究国防教育史时，手头有一份 20 世纪 90 年代的建设目标文件和一份多年后的机构介绍。应先区分什么？",
       "hint": "目标及执行发生在不同阶段。",
       "feedback": "按时间、文件职能和指标范围分别标注。",
       "transfer": true,
@@ -133323,7 +133353,7 @@
     {
       "id": "history.infrastructure-sports-and-comprehensive-capacity-evidence.q2",
       "topic": "history.infrastructure-sports-and-comprehensive-capacity-evidence",
-      "prompt": "青藏铁路全线通车属于哪类证据？",
+      "prompt": "研究新世纪中国西部发展时，青藏铁路全线通车的同期报道最直接属于哪类建设证据？",
       "hint": "找交通建设实例。",
       "feedback": "它可用于说明交通网络向高原地区拓展。",
       "transfer": false,
@@ -133443,7 +133473,7 @@
     {
       "id": "history.public-peacekeeping-escort-and-international-cooperation.q2",
       "topic": "history.public-peacekeeping-escort-and-international-cooperation",
-      "prompt": "想区分维和与海上护航，哪类史料最相关？",
+      "prompt": "编写中国参与国际合作的历史展板，要区分联合国维和与海上护航的任务性质。哪类公开史料最直接？",
       "hint": "比较授权来源和公开任务说明。",
       "feedback": "不同的授权文书、任务说明和履行资料可用于区分。",
       "transfer": false,
@@ -133473,7 +133503,7 @@
     {
       "id": "history.public-peacekeeping-escort-and-international-cooperation.q4",
       "topic": "history.public-peacekeeping-escort-and-international-cooperation",
-      "prompt": "媒体一张照片显示一批物资抵达，能证明一次撤离或救援的全部完成吗？",
+      "prompt": "一张新闻照片显示某次国际救援中的一批物资已经抵达。要判断整个救援项目是否完成，还需要什么资料？",
       "hint": "单张影像覆盖有限。",
       "feedback": "核对任务步骤和完成报告。",
       "transfer": true,
@@ -133563,7 +133593,7 @@
     {
       "id": "history.early-century-defense-reform-and-public-contribution.q2",
       "topic": "history.early-century-defense-reform-and-public-contribution",
-      "prompt": "建设方向与一次具体任务的关系如何？",
+      "prompt": "历史展板同时使用新世纪初的国防建设政策文件和一则同期救灾活动记录。怎样说明这两类史料各自能证明什么？",
       "hint": "先区分长期目标和实际行动。",
       "feedback": "方向可由政策了解，任务以直接记录判断。",
       "transfer": false,
@@ -133593,7 +133623,7 @@
     {
       "id": "history.early-century-defense-reform-and-public-contribution.q4",
       "topic": "history.early-century-defense-reform-and-public-contribution",
-      "prompt": "做1990年代和2000年代军队建设对照表，选什么栏目？",
+      "prompt": "按时间整理 20 世纪 90 年代和 21 世纪初的国防建设材料，怎样设栏目才能避免把计划当成已实现的成果？",
       "hint": "保留阶段、目标、公开成果与资料范围。",
       "feedback": "按阶段列政策、公开案例和出处。",
       "transfer": true,
@@ -133863,7 +133893,7 @@
     {
       "id": "history.institutional-reform-and-civil-code-milestones.q2",
       "topic": "history.institutional-reform-and-civil-code-milestones",
-      "prompt": "要验证2018年前后一个机构职能划分变化，查什么？",
+      "prompt": "研究 2018 年前后某政府机构的职责变化，哪组材料能直接核对调整前后的职能划分？",
       "hint": "找公开的机构调整依据和职能文件。",
       "feedback": "对应改革文件与前后机构的职能说明可核对。",
       "transfer": false,
@@ -134169,15 +134199,15 @@
     {
       "id": "history.overall-national-security-policy-and-2015-law.q2",
       "topic": "history.overall-national-security-policy-and-2015-law",
-      "prompt": "总体国家安全观涉及什么范围？",
+      "prompt": "整理新时代总体国家安全观的历史材料时，哪种分类能体现其涉及的多个领域？",
       "hint": "观察课堂史料中的不同公共领域。",
-      "feedback": "涉及多项领域，需结合具体对象辨认。",
+      "feedback": "总体国家安全观涉及多个领域。分类后应保留各自的材料和时间，避免用单一指标代替整体。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "包含政治、经济、社会、生态等领域",
-        "只涉及海运项目的运价",
-        "只包括一种校园设施"
+        "把政治、经济、社会、生态等方面的材料分别归类并注明年代",
+        "仅收录涉及国家边界的材料，排除经济和生态资料",
+        "只按经济增长速度排序，用这一项代替其他领域"
       ],
       "correct": 0
     },
@@ -134199,7 +134229,7 @@
     {
       "id": "history.overall-national-security-policy-and-2015-law.q4",
       "topic": "history.overall-national-security-policy-and-2015-law",
-      "prompt": "甲档案讲食品供应，乙讲生态保护，怎样组成论题？",
+      "prompt": "研究总体国家安全观涉及的领域时，甲档案讲食品供应，乙档案讲生态保护。怎样组织两组史料，避免把它们当作同一领域的重复证据？",
       "hint": "都是可能相关的领域，证据对象各异。",
       "feedback": "可分领域说明问题，再解释总体联系。",
       "transfer": true,
@@ -134229,7 +134259,7 @@
     {
       "id": "history.defense-organization-reform-in-the-new-era.q2",
       "topic": "history.defense-organization-reform-in-the-new-era",
-      "prompt": "建制公布和实际承担任务应怎样区分？",
+      "prompt": "编写新时代国防建设年表时，一份公开材料宣布某机构成立，另一份纪事记述其后来参与的活动。怎样区分建制公布与实际履职？",
       "hint": "分别核对宣布与运行。",
       "feedback": "两类结论要采用不同材料。",
       "transfer": false,
@@ -134259,7 +134289,7 @@
     {
       "id": "history.defense-organization-reform-in-the-new-era.q4",
       "topic": "history.defense-organization-reform-in-the-new-era",
-      "prompt": "试图以两个阶段的不同口号估算组织变化程度，应补什么？",
+      "prompt": "比较两个阶段的国防建设史时，学生仅凭宣传口号的变化判断组织变化程度。还应补充哪类公开史料？",
       "hint": "需要组织构成、时点、职能。",
       "feedback": "可比较同期公开资料中能核验的机构和职能。",
       "transfer": true,
@@ -134289,7 +134319,7 @@
     {
       "id": "history.special-administrative-regions-and-cross-strait-new-era-records.q2",
       "topic": "history.special-administrative-regions-and-cross-strait-new-era-records",
-      "prompt": "港珠澳大桥运营档案最适合说明什么？",
+      "prompt": "研究新时代港澳与内地的区域合作时，港珠澳大桥通车后的车流量和通行时间记录最适合说明什么？",
       "hint": "工程记录关注交通和出行效果。",
       "feedback": "能研究区域交通联通及实际运行。",
       "transfer": false,
@@ -134649,7 +134679,7 @@
     {
       "id": "history.shared-national-community-and-regional-evidence.q2",
       "topic": "history.shared-national-community-and-regional-evidence",
-      "prompt": "从一处文化项目可直接说明什么？",
+      "prompt": "某地文化交流项目留下了活动方案、参加者名册和现场记录。只用这一处项目的资料，可以直接了解什么？",
       "hint": "看材料指向的具体参与和行动。",
       "feedback": "可说明该项目的活动对象与方式。",
       "transfer": false,
@@ -135083,7 +135113,7 @@
     {
       "id": "history.trace-historical-developments-across-periods.q2",
       "topic": "history.trace-historical-developments-across-periods",
-      "prompt": "比较三个时期的农村政策，表格中最需要哪些栏目？",
+      "prompt": "比较土地改革、农业合作化和家庭联产承包责任制三个时期的农村政策。要避免把土地归属和经营方式混为一谈，表格应设哪些栏目？",
       "hint": "把时间、对象与办法对齐。",
       "feedback": "可列时期、权属、经营及证据。",
       "transfer": false,
@@ -135372,7 +135402,7 @@
     {
       "id": "history.build-historical-chronologies-with-parallel-strands.q2",
       "topic": "history.build-historical-chronologies-with-parallel-strands",
-      "prompt": "资料只能确定一件事发生在1984年，该怎样记录？",
+      "prompt": "制作改革开放大事年表时，材料只写某地在 1984 年完成一项改革，未给月份。年表的时间栏怎样填？",
       "hint": "源材料的日期精度不能任意提高。",
       "feedback": "注明1984年，月份待查。",
       "transfer": false,
@@ -135831,15 +135861,15 @@
     {
       "id": "history.radiocarbon-dating-material-and-date-interval.q2",
       "topic": "history.radiocarbon-dating-material-and-date-interval",
-      "prompt": "报告只给出估计范围，展签应如何写？",
+      "prompt": "考古报告只给出遗址中一份木炭样品的碳十四测年区间。博物馆展签应怎样表述？",
       "hint": "保留测量精度。",
-      "feedback": "应写年代区间并说明对象。",
+      "feedback": "测年针对具体样品。样品与地层、遗址活动之间的关系要另外论证，区间也不能被改写成精确年份。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "注明样品、区间与测年方法",
-        "选一个任意年份当成精确日期",
-        "去掉样品说明，保留最靠前的日期"
+        "列出样品、测年方法和估计区间，注明与遗址使用年代的关系仍需核对",
+        "取区间中点作为整座聚落建立的确切年份",
+        "把区间上限作为遗址内所有器物的制作年代"
       ],
       "correct": 0
     },
@@ -136055,7 +136085,7 @@
     {
       "id": "history.mesopotamia-rivers-irrigation-and-city-states.q4",
       "topic": "history.mesopotamia-rivers-irrigation-and-city-states",
-      "prompt": "一地仍以村落为主，邻近出现大型城市。怎样研究不同发展过程？",
+      "prompt": "两河流域两处相邻遗址，一处长期以村落为主，另一处出现了大型城市。怎样研究两地发展过程的差异？",
       "hint": "比较生产、贸易和管理条件，避免只用自然条件解释。",
       "feedback": "应把两地自然条件和公共组织资料并用。",
       "transfer": true,
@@ -136839,15 +136869,15 @@
     {
       "id": "history.ancient-indian-mathematical-and-literary-transmission.q1",
       "topic": "history.ancient-indian-mathematical-and-literary-transmission",
-      "prompt": "十进位值记数中，为什么位置不同的同一个数字表示的量不同？",
+      "prompt": "古代印度数学成就展区用现代数字演示十进位值记数。抄本中的数转写成 505，两个 5 各表示多少？",
       "hint": "数字与所在位置共同决定值。",
-      "feedback": "不同位对应十的不同幂次。",
+      "feedback": "从右往左是个位、十位、百位。十位上的零保留了数位，左边的 5 表示五个百。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "每个数字无论位置都只表示同一数量",
-        "数字形状会自动改变用途",
-        "所在数位不同，对应不同计数单位"
+        "两个都表示 5，因为字形相同",
+        "左边表示 50，右边表示 5，中间的零可以跳过",
+        "左边表示 500，右边表示 5"
       ],
       "correct": 2
     },
@@ -139794,7 +139824,7 @@
     {
       "id": "history.movable-type-and-renaissance-reading-publics.q4",
       "topic": "history.movable-type-and-renaissance-reading-publics",
-      "prompt": "展签称15世纪欧洲出现“人类最早的印刷”。哪项改法最有依据？",
+      "prompt": "展签写道“15 世纪欧洲出现了人类最早的印刷”。资料中还有年代更早的亚洲印本。哪项改写能同时保留两方面的事实？",
       "hint": "早期中国已有刻版和活字的历史。",
       "feedback": "表述应明确时间、地点和技术类型，并区分不同地区的早期技术。",
       "transfer": true,
@@ -140784,7 +140814,7 @@
     {
       "id": "history.lexington-continental-army-and-washington.q2",
       "topic": "history.lexington-continental-army-and-washington",
-      "prompt": "华盛顿在1775年担任何职？",
+      "prompt": "制作美国独立战争年表时，1775 年大陆会议任命华盛顿担任什么职务？",
       "hint": "区分战争时期身份和建国之后的身份。",
       "feedback": "第二届大陆会议任命华盛顿为大陆军总司令。",
       "transfer": false,
@@ -140904,7 +140934,7 @@
     {
       "id": "history.saratoga-alliance-yorktown-and-paris-treaty.q2",
       "topic": "history.saratoga-alliance-yorktown-and-paris-treaty",
-      "prompt": "美国与法国结成联盟的功能应归在哪栏？",
+      "prompt": "研究美国独立战争时，表格分为战局转折、对外支持、战争结束和独立获承认。法美结盟应列在哪一类？",
       "hint": "判断它是开战、外交合作还是战后承认。",
       "feedback": "结盟表明有外部外交军事支持，发生在战争过程中。",
       "transfer": false,
@@ -142282,7 +142312,7 @@
     {
       "id": "history.communist-manifesto-1848-content-and-milestone.q4",
       "topic": "history.communist-manifesto-1848-content-and-milestone",
-      "prompt": "选用不同译本制作读书单，怎样减少误读？",
+      "prompt": "比较《共产党宣言》的两个中文译本时，同一个术语有两种译法。制作班级读书单时怎样减少误读？",
       "hint": "同一术语的译法可能不完全相同。",
       "feedback": "注明版本与译者，结合段落上下文比较。",
       "transfer": true,
@@ -144119,7 +144149,7 @@
     {
       "id": "history.tokugawa-limited-trade-and-kanagawa-treaty.q2",
       "topic": "history.tokugawa-limited-trade-and-kanagawa-treaty",
-      "prompt": "“受限的对外联系”最符合哪一种情况？",
+      "prompt": "研究德川幕府时期的对外关系时，哪种史料情形最能支持“对外联系受到限制”而又不能说明往来已经完全中断？",
       "hint": "受限可以保留少数批准渠道。",
       "feedback": "部分获准的港口或对象仍可往来。",
       "transfer": false,
@@ -146926,15 +146956,15 @@
     {
       "id": "history.soviet-union-1922-formation-and-1917-distinction.q2",
       "topic": "history.soviet-union-1922-formation-and-1917-distinction",
-      "prompt": "哪组材料最直接反映联盟的最初构成？",
+      "prompt": "研究 1922 年苏联成立时有哪些加盟共和国。哪组资料最能核对成立时的构成？",
       "hint": "加盟单位应从创设文书或初期称谓核对。",
-      "feedback": "成立文件、成员名称及相关地图可互证。",
+      "feedback": "研究对象是 1922 年成立时的联盟。早期革命和后来行政区划对应别的时点，不能替代成立文件。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "同时期任一粮价的小票",
-        "仅使用解体后某地旅游图",
-        "成立宣言、条约和当时加盟单位资料"
+        "苏联解体前最后一年的行政区划图",
+        "十月革命当年的城市分布图",
+        "成立时的宣言、条约及同期加盟共和国资料"
       ],
       "correct": 2
     },
@@ -147679,7 +147709,7 @@
     {
       "id": "history.depression-cross-border-transmission-and-unemployment.q2",
       "topic": "history.depression-cross-border-transmission-and-unemployment",
-      "prompt": "比较甲乙两国失业率应先核对哪项？",
+      "prompt": "对比经济大危机期间甲乙两国的失业率，两份年鉴分别列出百分数。直接比较前应核对什么？",
       "hint": "不同分类可能改变比率的分子与分母。",
       "feedback": "需查是否采用相近的失业与劳动力定义。",
       "transfer": false,
@@ -150069,7 +150099,7 @@
     {
       "id": "history.new-states-development-choices-and-economic-sovereignty.q2",
       "topic": "history.new-states-development-choices-and-economic-sovereignty",
-      "prompt": "什么材料较适合测量新国家改善基础教育的进展？",
+      "prompt": "比较二战后两个新独立国家在独立后十年内改善基础教育的进展，哪组资料更合适？",
       "hint": "区分国家名称变化和居民实际服务。",
       "feedback": "可比较识字、入学、学校供给等资料。",
       "transfer": false,
@@ -151319,7 +151349,7 @@
     {
       "id": "history.un-2006-counter-terrorism-strategy-and-multilateral-governance.q2",
       "topic": "history.un-2006-counter-terrorism-strategy-and-multilateral-governance",
-      "prompt": "历史课展示国际应对时，哪种表述更准确？",
+      "prompt": "依据联合国大会文件制作国际反恐合作史展板，如何避免把某一机构的表态误写成所有国家都已采取的行动？",
       "hint": "依据有出处的记录说明相关行为与制度。",
       "feedback": "应就具体事件、发文机构与相关政策陈述，不把责任凭身份扩至旁人。",
       "transfer": false,
@@ -157036,7 +157066,7 @@
     {
       "id": "history.late-qing-consultative-bodies-and-constitutional-authority.q4",
       "topic": "history.late-qing-consultative-bodies-and-constitutional-authority",
-      "prompt": "材料显示清末改革扩大学堂，同时仍保留广泛的皇帝权力。怎样解释？",
+      "prompt": "清末学务资料记载学堂增设，《钦定宪法大纲》仍规定皇帝享有广泛权力。怎样兼顾两类材料评价改革？",
       "hint": "教育政策动作与政治权力约束应分别考查。",
       "feedback": "可以说明某些行政改革推进，同时检查政治改革中的权力边界。",
       "transfer": true,
@@ -159218,15 +159248,15 @@
     {
       "id": "history.huaihai-public-support-rosters-and-delivery-evidence.q2",
       "topic": "history.huaihai-public-support-rosters-and-delivery-evidence",
-      "prompt": "甲表记50人，乙表记70人次，能否直接和为120名不重复人员？",
+      "prompt": "整理支前档案时，甲册记载 50 名参与者，乙册登记 70 人次，部分人可能多次参加。能否直接写成共有 120 名不同参与者？",
       "hint": "一人参加多次会被登记多次。",
-      "feedback": "需核单位、人员匹配及两地覆盖，再计算可重建的人数。",
+      "feedback": "同一人参加多次会产生多条人次记录。即使两册互不重叠，也要先核对乙册内部的重复人员。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "应区分人数与人次，并检验是否有重叠",
-        "可用两表的差20代替总人数",
-        "两表都记参加者，可直接求和"
+        "不能，需核对乙册中的重复记录和两册之间的重合人员",
+        "能，两册分别编写就说明参加者完全不同",
+        "不能，应直接采用较大的数字，写成 70 名不同参与者"
       ],
       "correct": 0
     },
@@ -160132,15 +160162,15 @@
     {
       "id": "history.rural-contracting-residual-incentives-and-village-comparisons.q2",
       "topic": "history.rural-contracting-residual-incentives-and-village-comparisons",
-      "prompt": "甲户总产量比乙户高，要判断生产率有何不同还需哪些信息？",
+      "prompt": "研究农村改革时期的农户账本。甲户收稻谷 6000 千克，乙户收 4500 千克。要比较同一年每亩稻谷实收量，还需要什么？",
       "hint": "比较总量时要补基准。",
-      "feedback": "应核对各自耕地面积、作物、投入与实产，合理比较单位产量。",
+      "feedback": "单位面积产量要用同一作物的实收量除以相应收获面积。总产量高不一定代表亩产高。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "只比较农户承包合同长度",
-        "查可比作物和每户土地面积、投入及实收",
-        "直接给产量高者填最高亩产"
+        "两户所有作物合计的销售收入",
+        "两户当年对应的水稻收获面积和一致的计量口径",
+        "两户承包地总面积，不区分是否种植水稻"
       ],
       "correct": 1
     },
@@ -160852,15 +160882,15 @@
     {
       "id": "history.ecological-civilization-air-monitoring-matched-samples.q2",
       "topic": "history.ecological-civilization-air-monitoring-matched-samples",
-      "prompt": "达标天数占比和污染物平均浓度提供的内容有何区别？",
+      "prompt": "某城市连续两年的空气质量资料采用相同标准。第二年达标天数占比升高，同一种污染物年平均浓度也略有升高。怎样理解？",
       "hint": "明确一个统计达到标准的时间，另一个统计测量水平。",
-      "feedback": "它们可以相关但分别回答频次与总体浓度，应单独报告。",
+      "feedback": "达标天数占比统计达到标准的天数比例，年均浓度还受各日数值大小影响。少数高值日就可能拉高均值。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "两个指标都只能代表城市面积",
-        "都是同一量纲，可以直接求和",
-        "分别表示达标时间比例和污染物测量水平"
+        "达标天数占比上升就意味着每一种污染物年均浓度必然下降",
+        "年平均浓度略升就能断定第二年每天的浓度都比上年高",
+        "两项可以同时出现，还需查看每日浓度分布和其他污染物资料"
       ],
       "correct": 2
     },
@@ -163024,7 +163054,7 @@
     {
       "id": "history.andes-roads-quipu-and-administrative-coverage.q4",
       "topic": "history.andes-roads-quipu-and-administrative-coverage",
-      "prompt": "学生把山区两点直线距离当作历史沿道路实际行程。如何修订？",
+      "prompt": "研究印加道路时，两处驿站之间隔着山脊，地图上另有分段道路遗迹。学生把两站直线距离当作当年实际行程，怎样修订？",
       "hint": "弯道、高差和关隘会改变所走的路。",
       "feedback": "按有证路线估算各段距离，标地形与无证路段。",
       "transfer": true,
@@ -164122,7 +164152,7 @@
     {
       "id": "history.galileo-venus-phases-and-competing-astronomical-models.q1",
       "topic": "history.galileo-venus-phases-and-competing-astronomical-models",
-      "prompt": "传统托勒密式安排无法解释观测到的近满金星。最直接的结论是什么？",
+      "prompt": "科技史材料说明，某种传统托勒密式模型预测地球上看不到接近满相的金星，观测记录却出现了近满相。最直接的结论是什么？",
       "hint": "先比预测与观测是否冲突。",
       "feedback": "可质疑其有关金星的安排，仍要比较其他模型。",
       "transfer": false,
@@ -164137,7 +164167,7 @@
     {
       "id": "history.galileo-venus-phases-and-competing-astronomical-models.q2",
       "topic": "history.galileo-venus-phases-and-competing-astronomical-models",
-      "prompt": "为什么两种模型都能解释相位时不能只凭相位选一个？",
+      "prompt": "两种早期天文模型都能解释同一组金星相位记录。若要进一步判断哪种模型更符合观测，应怎样选择补充证据？",
       "hint": "能产生同一预期的模型无法由这一证据区分。",
       "feedback": "需要新增预测不同的证据，或比较其与更多现象的相容。",
       "transfer": false,
@@ -164336,7 +164366,7 @@
     {
       "id": "history.galileo-venus-phases-and-competing-astronomical-models.q4",
       "topic": "history.galileo-venus-phases-and-competing-astronomical-models",
-      "prompt": "同学说金星相位直接证明了17世纪后提出的每个力学定律。怎样修改？",
+      "prompt": "一份展签把伽利略观测金星相位写成“直接证明了此后提出的每一条力学定律”。应如何修订？",
       "hint": "局部现象的验证范围有限，还要考虑理论出现时间。",
       "feedback": "该观测可检验天文模型的特定预期，其他定律需各自的证据和时间轴。",
       "transfer": true,
@@ -168060,7 +168090,7 @@
     {
       "id": "history.wwii-dictatorship-employment-series-and-rearmament-evidence.q2",
       "topic": "history.wwii-dictatorship-employment-series-and-rearmament-evidence",
-      "prompt": "要检验德国若干地区的新增岗位是否更多流向军需工业，应使用什么材料？",
+      "prompt": "研究两次世界大战之间德国就业结构的变化。要判断几个地区的新增岗位是否更多流向军需工业，应对读哪些同期资料？",
       "hint": "岗位需要按行业归属和同一时段匹配。",
       "feedback": "分行业就业资料和实际订货方向有助于定位动员带动的岗位。",
       "transfer": false,
@@ -168300,15 +168330,15 @@
     {
       "id": "history.wwii-postwar-displaced-persons-registration-and-resettlement.q2",
       "topic": "history.wwii-postwar-displaced-persons-registration-and-resettlement",
-      "prompt": "同一个姓名出现在两个营地的月报中。怎样决定人数是否重复？",
+      "prompt": "二战后流离失所者救助史研究中，两处营地的同月登记表出现同名记录。要统计不重复人数，怎样核对？",
       "hint": "同名以及一人转往另一处都可能发生。",
-      "feedback": "核对可用的登记编号、出生信息和转营日期后再判断是否合并。",
+      "feedback": "不同人可能同名，同一人也可能转营。应使用相互印证的字段，并把不确定匹配保留下来。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "只要姓名相同就无条件合并",
-        "比对编号、出生资料和前后转营记录",
-        "只要营地不同就认定是两人"
+        "只要同名就合并，忽略出生年份和登记时间",
+        "在获准使用的去标识资料中核对登记代号、出生年份和转营时间，无法确定的单列",
+        "只要营地不同就分别计数，不核对是否发生转营"
       ],
       "correct": 1
     },
@@ -170002,7 +170032,7 @@
     {
       "id": "history.unesco-cultural-expressions-production-distribution-and-access.q4",
       "topic": "history.unesco-cultural-expressions-production-distribution-and-access",
-      "prompt": "一场双语展览结束后，访客增加，远离会场的社区参与少。如何描述？",
+      "prompt": "研究跨文化交流时，双语展览的总访客数比上期增加，但偏远社区居民参与仍少。怎样呈现这两条资料并提出后续调查方向？",
       "hint": "总体增长可能伴随某些群体接触不足。",
       "feedback": "同时报告访客增长与地区参与分布，并考虑交通、线上可达和翻译支持。",
       "transfer": true,
@@ -174958,7 +174988,7 @@
     {
       "id": "history.imperial-unity-inquiry-shared-goals-and-local-administrative-variants.q2",
       "topic": "history.imperial-unity-inquiry-shared-goals-and-local-administrative-variants",
-      "prompt": "如何把例外个案放到一份两地比较报告里？",
+      "prompt": "两地办理同类地方事务通常遵循相近规则，但一地档案记载了一次例外。怎样在行政制度比较报告中处理这个个案？",
       "hint": "个案有助于理解规则的边界，但也需检验常态。",
       "feedback": "应给例外注明日期、依据和触发条件，并与通常办件对照。",
       "transfer": false,
@@ -176608,7 +176638,7 @@
     {
       "id": "history.transistor-integrated-circuit-and-device-scale-manufacturing.q4",
       "topic": "history.transistor-integrated-circuit-and-device-scale-manufacturing",
-      "prompt": "某电子产品越来越小。要验证器件集成起到作用，应该补哪两类资料？",
+      "prompt": "技术史展览中的同类电子产品逐代变小。要验证器件集成是否促成了小型化，并排查外壳设计的影响，应该补充哪两类资料？",
       "hint": "整机尺寸也可能随电池、外壳等独立改变。",
       "feedback": "对照可定年的整机拆解、元件及整机设计变化，分辨各部分贡献。",
       "transfer": true,
@@ -178024,15 +178054,15 @@
     {
       "id": "history.jingzhang-1909-switchback-gradient-and-profile-evidence.q2",
       "topic": "history.jingzhang-1909-switchback-gradient-and-profile-evidence",
-      "prompt": "同样上升高度，折返方案增加行程。若其他条件不变，平均坡度如何变化？",
+      "prompt": "研究京张铁路折返线时，课堂简化图给出两条备选线路，均上升 60 米。甲沿线路的水平投影长 2 千米，乙折返后为 3 千米。按高差除以水平投影长度计算，哪项正确？",
       "hint": "比较升高与水平行进量的比值。",
-      "feedback": "同一升高量的分母变大，平均坡度变小。",
+      "feedback": "先统一为米。60÷2000＝0.03，60÷3000＝0.02。这里使用沿线路累计的水平投影长度，不能拿两端的直线距离代替。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "平均坡度变小",
-        "平均坡度和路程方向无关所以完全不变",
-        "平均坡度必定变大"
+        "甲为 30‰，乙为 20‰，折返方案平均坡度较小",
+        "甲为 20‰，乙为 30‰，折返方案平均坡度较大",
+        "两线高差相等，平均坡度一定相同"
       ],
       "correct": 0
     },
@@ -178144,15 +178174,15 @@
     {
       "id": "history.jingzhang-1909-switchback-gradient-and-profile-evidence.q4",
       "topic": "history.jingzhang-1909-switchback-gradient-and-profile-evidence",
-      "prompt": "两条铁路平均坡度一样，一条有很短但更陡的区段。为什么不能仅凭平均值确认通行条件相同？",
+      "prompt": "铁路史课堂模拟两段线路，平均坡度都是 20‰。甲各段均为 20‰，乙有一小段达 35‰。要比较当年的通行条件，还应查什么？",
       "hint": "最陡段可隐藏在整体平均里。",
-      "feedback": "应查分段坡度及历史的运行实测、耗时或班次受限情况。",
+      "feedback": "均值可能掩盖短距离陡坡。工程资料说明局部条件，当年的运行档案才可用于检验这些条件对通行的实际影响。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "另核局部最大坡度和实际运行档",
-        "均值相同直接证明每段坡度一致",
-        "用总站数代替分段高程资料"
+        "分段纵断面、局部最大坡度和同期实际运行记录",
+        "只查两线平均坡度，均值相同就说明各段条件相同",
+        "只查最陡一段的坡度，用它代替全程平均坡度"
       ],
       "correct": 0
     },
@@ -179126,7 +179156,7 @@
     {
       "id": "history.technology-social-life-inquiry-mechanism-outcomes-and-rival-explanations.q4",
       "topic": "history.technology-social-life-inquiry-mechanism-outcomes-and-rival-explanations",
-      "prompt": "某组发现一点例外会削弱“所有人都获益”的说法。怎样处理？",
+      "prompt": "技术史报告称“新工具使所有工人都提高了产量”，但同期一组工人的记录显示产量下降。该怎样处理这组材料？",
       "hint": "例外有助于查结论适用范围与条件。",
       "feedback": "先核个案证据和发生条件，修改概括并说明可能受影响的人群。",
       "transfer": true,
@@ -185800,7 +185830,7 @@
     {
       "id": "history.two-world-wars-comparable-outcomes-and-civilian-costs.q2",
       "topic": "history.two-world-wars-comparable-outcomes-and-civilian-costs",
-      "prompt": "两份表都记撤离人数，其中一份只到前半年。怎样作比较？",
+      "prompt": "比较两次世界大战对某地区居民生活的影响时，甲表记录某年全年撤离人数，乙表只到对应年份的六月底。怎样比较更可靠？",
       "hint": "观察期和撤离事件登记方式需要对齐。",
       "feedback": "可找两期共同时间和相同地区的记录，若取不到，分别报告其范围。",
       "transfer": false,
@@ -185830,7 +185860,7 @@
     {
       "id": "history.two-world-wars-comparable-outcomes-and-civilian-costs.q4",
       "topic": "history.two-world-wars-comparable-outcomes-and-civilian-costs",
-      "prompt": "一位同学用两个时期的同类伤亡人数比较比例，但两个时期该地区人口不同。需要加哪一项？",
+      "prompt": "比较两次世界大战期间同一地区平民伤亡人数占当地人口的比例。两个时期总人口不同，统计表应怎样处理？",
       "hint": "人数多不等于在人群中占比更高。",
       "feedback": "用各期同范围人口作分母，同时报告绝对人数，并检查数据的地区边界。",
       "transfer": true,
