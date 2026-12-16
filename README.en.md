@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R577 · Geography, history and chemistry web sections
+
+Use R577 graphs with R572 practice. Filter `review/web-sections.csv` by subject or topic and follow the preferred reading link. The index connects 32 source records to 30 URLs, 41 practice pair records and 69 distinct exercises. Each row retains the original URL and review date.
+
+On December 16, 2026, we located keywords directly at 24 URLs. Four returned HTTP 403 on direct access. Their text was checked through search, with anchors still unverified. The old FAO locust FAQ returned 404 and NASA’s remote sensing article redirected to an overview. Both entries prioritize checked archived copies. Web checks are separate from printed page coverage.
+
 ## R576 · Math web section index
 
 Pair the R576 graph with R572 practice. Open `review/math-web-sections.csv` for section titles, links and question IDs. The 15 math enrichment topics span 16 links, 17 pair records and 32 distinct exercises. The former STAT 462 link returned 404. See [Penn State STAT 501 section 12.2](https://online.stat.psu.edu/stat501/Lesson12#uncorrelated-predictors) for the example on uncorrelated predictors.

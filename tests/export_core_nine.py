@@ -1255,6 +1255,29 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     if set(index) != {row[4] for row in web_rows[1:]}:
         raise ValueError('Math section no longer linked to a review pair')
     table('review/math-web-sections.csv', web_rows)
+    sources = json.loads((root / 'practice/web-sections.json').read_bytes())
+    sections_by_url = {item['url']: item for item in sources}
+    if len(sources) != len(sections_by_url):
+        raise ValueError('Duplicate web review URL')
+    records = [['学科', '知识点编号', '知识点', '来源', '册次', '原节', '优先阅读入口',
+                '原始网址', '访问情况', '核查日期', '练习范围', '基础题号', '迁移题号']]
+    for row in pairs[1:]:
+        item = sections_by_url.get(row[8])
+        if not item:
+            continue
+        link = row[8]
+        if item['status'].startswith('存档'):
+            readers = {e.get('reader', '') for e in t[row[1]]['editions']
+                       if e.get('reference') == link and e.get('diagnostic_questions')
+                       and e.get('chapter') == row[6]}
+            if len(readers) != 1 or not next(iter(readers)).startswith('https://web.archive.org/web/'):
+                raise ValueError(f'Missing archived section for {row[1]}')
+            link = readers.pop()
+        records.append([*row[:5], item['section'], link, row[8], item['status'],
+                        item['checked'], row[7], row[9], row[10]])
+    if set(sections_by_url) != {row[7] for row in records[1:]}:
+        raise ValueError('Web section no longer linked to a practice pair')
+    table('review/web-sections.csv', records)
     textbook_pages(table)
     chinese_lessons(table)
     selected = relation_practice(table)
