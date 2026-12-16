@@ -7421,14 +7421,15 @@
     },
     {
       "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（2）实数① · 印刷第54页",
-      "outcome": "辨认有理数和无理数，将两者纳入实数范围，并理解每个实数和数轴上一个点唯一对应。",
+      "outcome": "辨认有理数和无理数，将两者纳入实数范围，并理解每个实数和数轴上一个点唯一对应。将循环小数写成分数，区分精确值与截断后的近似值。",
       "topics": [
         "math.irrational-number-membership",
         "math.real-line-each-coordinate-has-unique-point",
         "math.sqrt-two-irrational-reduced-fraction-parity",
         "math.rational-irrational-operation-invariance-and-counterexample",
         "math.disprove-a-least-positive-real-with-a-smaller-positive-witness",
-        "math.use-unbounded-digit-gaps-to-rule-out-a-repeating-decimal-tail"
+        "math.use-unbounded-digit-gaps-to-rule-out-a-repeating-decimal-tail",
+        "math.repeating-decimal-align-period-and-subtract-equation"
       ],
       "questions": [
         "math.irrational-number-membership.q1",
@@ -7451,7 +7452,9 @@
         "math.real-line-each-coordinate-has-unique-point.q2",
         "math.real-line-each-coordinate-has-unique-point.q4",
         "math.sqrt-two-irrational-reduced-fraction-parity.q2",
-        "math.sqrt-two-irrational-reduced-fraction-parity.q4"
+        "math.sqrt-two-irrational-reduced-fraction-parity.q4",
+        "math.repeating-decimal-align-period-and-subtract-equation.q2",
+        "math.repeating-decimal-align-period-and-subtract-equation.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7780,7 +7783,9 @@
         "math.subtract-both-copies-of-each-shared-side-from-a-chain-perimeter",
         "math.system-mix-by-conserving-component-and-total-mass",
         "math.use-a-partition-of-one-diameter-to-compare-sums-of-circle-circumferences",
-        "math.verbal-to-algebra-comparison-order-and-grouping"
+        "math.verbal-to-algebra-comparison-order-and-grouping",
+        "math.linear-profit-model-margin-based-on-cost",
+        "math.linear-system-model-define-and-reuse-two-variables"
       ],
       "questions": [
         "math.verbal-to-algebra-comparison-order-and-grouping.q1",
@@ -7808,7 +7813,10 @@
         "math.compare-total-prices-across-an-all-units-quantity-discount-cliff.pep7u-2012-p072-basic",
         "math.compare-total-prices-across-an-all-units-quantity-discount-cliff.pep7u-2012-p072-transfer",
         "math.use-a-partition-of-one-diameter-to-compare-sums-of-circle-circumferences.pep7u-2012-p076-basic",
-        "math.use-a-partition-of-one-diameter-to-compare-sums-of-circle-circumferences.pep7u-2012-p076-transfer"
+        "math.use-a-partition-of-one-diameter-to-compare-sums-of-circle-circumferences.pep7u-2012-p076-transfer",
+        "math.linear-profit-model-margin-based-on-cost.q4",
+        "math.linear-system-model-define-and-reuse-two-variables.q2",
+        "math.system-mix-by-conserving-component-and-total-mass.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7955,7 +7963,8 @@
         "math.polynomial-degree-after-combine-and-constant-term",
         "math.polynomial-membership-variable-in-denominator-or-power",
         "math.predict-product-degree-and-leading-coefficient-before-expanding",
-        "math.subtract-polynomials-change-all-subtrahend-signs"
+        "math.subtract-polynomials-change-all-subtrahend-signs",
+        "math.real-operations-exact-cancellation-before-rounding"
       ],
       "questions": [
         "math.polynomial-membership-variable-in-denominator-or-power.q1",
@@ -8022,7 +8031,8 @@
         "math.polynomial-membership-variable-in-denominator-or-power.q4",
         "math.subtract-polynomials-change-all-subtrahend-signs.q2",
         "math.subtract-polynomials-change-all-subtrahend-signs.q4",
-        "math.factor-monic-quadratic-by-pairing-integer-sum-and-product.q4"
+        "math.factor-monic-quadratic-by-pairing-integer-sum-and-product.q4",
+        "math.real-operations-exact-cancellation-before-rounding.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8282,7 +8292,8 @@
         "math.linear-combination-target-without-solving-all-variables.q2",
         "math.prove-calendar-block-product-difference-from-row-and-column-steps.q4",
         "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q2",
-        "math.verify-polynomial-identity-with-coefficient-comparison-and-counterexample.q4"
+        "math.verify-polynomial-identity-with-coefficient-comparison-and-counterexample.q4",
+        "math.linear-combination-target-without-solving-all-variables.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8310,7 +8321,8 @@
         "math.single-two-variable-equation-free-choice-and-partner",
         "math.system-internal-transfer-preserve-total-and-update-parts",
         "math.system-ratio-between-parts-versus-fraction-of-total",
-        "math.system-shared-unit-rates-from-two-batches"
+        "math.system-shared-unit-rates-from-two-batches",
+        "math.inverse-proportion-invariant-product"
       ],
       "questions": [
         "math.equation-word-model-choose-unknown-and-translate-equality.q1",
@@ -8365,7 +8377,9 @@
         "math.infer-a-fixed-planting-area-from-increments-in-yield-and-harvest.pep8u-application-p169-transfer",
         "math.inverse-system-design-scenario-with-plausible-units.q4",
         "math.linear-price-plan-break-even-at-equal-total.q2",
-        "math.linear-work-total-with-rate-change-and-time-split.q2"
+        "math.linear-work-total-with-rate-change-and-time-split.q2",
+        "math.inverse-proportion-invariant-product.q3",
+        "math.system-internal-transfer-preserve-total-and-update-parts.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8862,7 +8876,8 @@
         "math.inequality-integer-endpoint.q3",
         "math.inequality-integer-endpoint.q4",
         "math.inequality-integer-endpoint.q5",
-        "math.solve-tiered-inequality-within-each-rule-range.q4"
+        "math.solve-tiered-inequality-within-each-rule-range.q4",
+        "math.solve-tiered-inequality-within-each-rule-range.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9737,7 +9752,8 @@
         "math.adjacent-angle-add-subtract-check-inner-ray",
         "math.angle-degrees-minutes-seconds-sixty-conversion",
         "math.angle-name-middle-letter-and-context-for-single-vertex",
-        "math.choose-an-angular-instrument-by-measurement-range-and-precision"
+        "math.choose-an-angular-instrument-by-measurement-range-and-precision",
+        "math.parallel-auxiliary-line-through-bend-connect-two-turns"
       ],
       "questions": [
         "math.angle-name-middle-letter-and-context-for-single-vertex.q1",
@@ -9757,7 +9773,8 @@
         "math.adjacent-angle-add-subtract-check-inner-ray.four-upper-basic",
         "math.choose-an-angular-instrument-by-measurement-range-and-precision.pep7u-feature-p180-basic",
         "math.choose-an-angular-instrument-by-measurement-range-and-precision.pep7u-feature-p180-transfer",
-        "math.angle-degrees-minutes-seconds-sixty-conversion.q4"
+        "math.angle-degrees-minutes-seconds-sixty-conversion.q4",
+        "math.parallel-auxiliary-line-through-bend-connect-two-turns.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12689,7 +12706,7 @@
     },
     {
       "section": "第四学段 · 图形与几何 · 内容要求 3. 图形与坐标（1）图形的位置与坐标② · 印刷第69页",
-      "outcome": "按实际任务选择原点、轴的方向及单位，用平面直角坐标系表达物体的位置。",
+      "outcome": "按实际任务选择原点、轴的方向及单位，用平面直角坐标系表达物体的位置。在单位长度一致的坐标系中，由横、纵坐标差确定与坐标轴平行的边长或高。",
       "topics": [
         "math.local-map-frame-origin-orientation-and-units",
         "math.axis-aligned-rectangle-area-perimeter-from-corners",
@@ -12715,7 +12732,9 @@
         "math.identify-angle-versus-distance-location-coordinates.q2",
         "math.identify-angle-versus-distance-location-coordinates.q4",
         "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases.basic",
-        "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases.transfer"
+        "math.recover-axis-vertices-from-triangle-area-and-both-axis-cases.transfer",
+        "math.axis-aligned-rectangle-area-perimeter-from-corners.q2",
+        "math.coordinate-triangle-axis-base-perpendicular-height.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12831,13 +12850,15 @@
     },
     {
       "section": "第四学段 · 统计与概率 · 内容要求 1. 抽样与数据分析（1） · 印刷第73页",
-      "outcome": "在全面核对和抽样估计之间按任务作选择，能从完整名册实施简单随机抽样并识别抽取范围造成的偏差。",
+      "outcome": "在全面核对和抽样估计之间按任务作选择，能从完整名册实施简单随机抽样并识别抽取范围造成的偏差。核对抽样名单、名额取整和标记复抽的前提，判断样本能否支持估计。",
       "topics": [
         "math.choose-census-or-sample-by-cost-risk-and-purpose",
         "math.simple-random-sample-draw-distinct-ids-from-full-frame",
         "math.sample-representativeness",
         "math.survey-response-interval-options-no-overlap-no-gaps",
-        "math.survey-track-response-rates-and-follow-up-undercovered-groups"
+        "math.survey-track-response-rates-and-follow-up-undercovered-groups",
+        "math.mark-remix-resample-estimate-closed-population-count",
+        "math.survey-proportional-allocation-and-random-selection-within-groups"
       ],
       "questions": [
         "math.choose-census-or-sample-by-cost-risk-and-purpose.q2",
@@ -12856,7 +12877,11 @@
         "math.survey-track-response-rates-and-follow-up-undercovered-groups.q3",
         "math.survey-track-response-rates-and-follow-up-undercovered-groups.q4",
         "math.sample-representativeness.pep-eight-lower-p188-basic",
-        "math.simple-random-sample-draw-distinct-ids-from-full-frame.q4"
+        "math.simple-random-sample-draw-distinct-ids-from-full-frame.q4",
+        "math.mark-remix-resample-estimate-closed-population-count.q2",
+        "math.mark-remix-resample-estimate-closed-population-count.q4",
+        "math.survey-proportional-allocation-and-random-selection-within-groups.q2",
+        "math.survey-proportional-allocation-and-random-selection-within-groups.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12865,7 +12890,7 @@
     },
     {
       "section": "第四学段 · 统计与概率 · 内容要求 1. 抽样与数据分析（2） · 印刷第73页",
-      "outcome": "经历确定调查目标、采集、整理、描述和分析数据的过程，并能用计算器处理较复杂的数据。",
+      "outcome": "经历确定调查目标、采集、整理、描述和分析数据的过程，并能用计算器处理较复杂的数据。在汇总或比较前核对观测对象、时段、时间标准和数据是否重复。",
       "topics": [
         "math.audit-statistics-software-input-range-labels-and-counts",
         "math.draw-two-variable-points-while-preserving-each-observed-pair",
@@ -12874,7 +12899,9 @@
         "math.recover-total-and-missing-category-from-linked-charts",
         "math.survey-audit-returned-records-duplicates-and-validity-rules",
         "math.survey-neutral-question-and-specified-reference-window",
-        "math.survey-response-interval-options-no-overlap-no-gaps"
+        "math.survey-response-interval-options-no-overlap-no-gaps",
+        "math.carbon-footprint-add-only-within-boundary-avoid-double-count",
+        "math.daylight-keep-city-date-and-clock-convention-consistent"
       ],
       "questions": [
         "math.survey-neutral-question-and-specified-reference-window.q1",
@@ -12905,7 +12932,10 @@
         "math.recover-total-and-missing-category-from-linked-charts.pep7l-statistical-evidence-p185-transfer",
         "math.audit-statistics-software-input-range-labels-and-counts.q2",
         "math.draw-two-variable-points-while-preserving-each-observed-pair.q2",
-        "math.keep-distinct-data-views-when-summary-input-has-blanks-or-duplicates.q4"
+        "math.keep-distinct-data-views-when-summary-input-has-blanks-or-duplicates.q4",
+        "math.carbon-footprint-add-only-within-boundary-avoid-double-count.q2",
+        "math.daylight-keep-city-date-and-clock-convention-consistent.q2",
+        "math.daylight-keep-city-date-and-clock-convention-consistent.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13114,7 +13144,7 @@
     },
     {
       "section": "第四学段 · 统计与概率 · 内容要求 1. 抽样与数据分析（7） · 印刷第74页",
-      "outcome": "按组界整理数据、统计各组频数，绘制频数直方图，并据柱形解释数据的集中区间、空档与分布特征。",
+      "outcome": "按组界整理数据、统计各组频数，绘制频数直方图，并据柱形解释数据的集中区间、空档与分布特征。当柱面积表示频数时，用频数除以组距计算柱高。",
       "topics": [
         "math.build-binned-frequency-table-and-reconcile-row-counts",
         "math.frequency-and-relative-frequency-with-known-denominators",
@@ -13125,7 +13155,8 @@
         "math.choose-histogram-for-numeric-intervals-not-category-bars",
         "math.read-threshold-count-bounds-when-bin-is-split",
         "math.compare-histogram-shapes-only-after-aligning-bins-and-scale",
-        "math.match-a-histogram-and-boxplot-using-supported-distribution-features"
+        "math.match-a-histogram-and-boxplot-using-supported-distribution-features",
+        "math.unequal-bin-width-frequency-is-rectangle-area"
       ],
       "questions": [
         "math.build-binned-frequency-table-and-reconcile-row-counts.q1",
@@ -13168,7 +13199,9 @@
         "math.match-a-histogram-and-boxplot-using-supported-distribution-features.q4",
         "math.frequency-and-relative-frequency-with-known-denominators.pep8l-statistics-p155-basic",
         "math.frequency-and-relative-frequency-with-known-denominators.pep8l-statistics-p155-transfer",
-        "math.draw-equal-width-histogram-from-frequency-table.q2"
+        "math.draw-equal-width-histogram-from-frequency-table.q2",
+        "math.unequal-bin-width-frequency-is-rectangle-area.q2",
+        "math.unequal-bin-width-frequency-is-rectangle-area.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -13660,7 +13693,7 @@
     },
     {
       "section": "第四学段 · 综合与实践 · 内容要求 （3） · 印刷第77页",
-      "outcome": "用数学语言描述现实问题，选择图表、变量或式子表达关系并求解，说明研究方法、证据与结论在其他学科和实际问题中的意义。",
+      "outcome": "用数学语言描述现实问题，选择图表、变量或式子表达关系并求解，说明研究方法、证据与结论在其他学科和实际问题中的意义。用直道和半圆弯道的长度差解释跑道起点的调整。",
       "topics": [
         "math.encode-a-single-melody-as-a-step-graph-with-rests",
         "math.represent-a-stopwise-box-load-as-a-discrete-table-or-a-step-graph",
@@ -13684,7 +13717,8 @@
         "math.sum-live-shipments-from-an-ordered-origin-and-destination-manifest",
         "math.audit-a-route-load-ledger-for-impossible-unloads-and-final-conservation",
         "math.compare-reusable-packaging-by-material-per-completed-use-and-a-break-even-count",
-        "math.rescale-beat-axis-to-seconds-with-a-specified-tempo"
+        "math.rescale-beat-axis-to-seconds-with-a-specified-tempo",
+        "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences"
       ],
       "questions": [
         "math.encode-a-single-melody-as-a-step-graph-with-rests.q1",
@@ -13769,7 +13803,9 @@
         "math.encode-a-single-melody-as-a-step-graph-with-rests.q4",
         "math.match-physical-measurement-records-by-id-before-analyzing-two-variables.q2",
         "math.match-physical-measurement-records-by-id-before-analyzing-two-variables.q4",
-        "math.place-a-rhythmic-sequence-on-an-elapsed-beat-axis.q4"
+        "math.place-a-rhythmic-sequence-on-an-elapsed-beat-axis.q4",
+        "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences.q2",
+        "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences.q4"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15895,12 +15931,14 @@
     },
     {
       "section": "第四学段 · 学业质量 · 表3 · 知识运用与核心素养表现 · 印刷第82页",
-      "outcome": "用数式和图形完成求解与论证，解释统计与概率信息。",
+      "outcome": "用数式和图形完成求解与论证，解释统计与概率信息。在给定位值规则的拓展任务中列式解释进位，核验换算前后所表示的数是否一致。",
       "topics": [
         "math.equation-word-model-choose-unknown-and-translate-equality",
         "math.prove-congruence-by-sss-from-three-matched-lengths",
         "math.weighted-average-frequency",
-        "math.encode-a-random-event-as-a-set-of-basic-outcomes"
+        "math.encode-a-random-event-as-a-set-of-basic-outcomes",
+        "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges",
+        "math.positional-numerals-base-and-place-value"
       ],
       "questions": [
         "math.equation-word-model-choose-unknown-and-translate-equality.q1",
@@ -15910,7 +15948,12 @@
         "math.weighted-average-frequency.q1",
         "math.weighted-average-frequency.q6",
         "math.encode-a-random-event-as-a-set-of-basic-outcomes.q1",
-        "math.encode-a-random-event-as-a-set-of-basic-outcomes.q3"
+        "math.encode-a-random-event-as-a-set-of-basic-outcomes.q3",
+        "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges.q2",
+        "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges.q4",
+        "math.positional-numerals-base-and-place-value.q2",
+        "math.positional-numerals-base-and-place-value.q4",
+        "math.positional-numerals-base-and-place-value.q5"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15918,11 +15961,13 @@
     },
     {
       "section": "第四学段 · 学业质量 · 表3 · 现实情境中的问题解决 · 印刷第82–83页",
-      "outcome": "从科技或生活情境中抽象出模型，评估结论并说明适用条件。",
+      "outcome": "从科技或生活情境中抽象出模型，评估结论并说明适用条件。说明配送统计的范围，或在量程和分辨能力限制下选择可用的测量方案。",
       "topics": [
         "math.encode-a-single-melody-as-a-step-graph-with-rests",
         "math.linear-model-meeting-and-catching-up-same-clock",
-        "math.revise-a-mathematical-model-after-its-assumptions-fail"
+        "math.revise-a-mathematical-model-after-its-assumptions-fail",
+        "math.carbon-footprint-add-only-within-boundary-avoid-double-count",
+        "math.design-second-measurement-with-different-component-proportions"
       ],
       "questions": [
         "math.linear-model-meeting-and-catching-up-same-clock.q1",
@@ -15930,7 +15975,9 @@
         "math.encode-a-single-melody-as-a-step-graph-with-rests.q1",
         "math.encode-a-single-melody-as-a-step-graph-with-rests.q3",
         "math.revise-a-mathematical-model-after-its-assumptions-fail.pep7u-feature-p142-basic",
-        "math.revise-a-mathematical-model-after-its-assumptions-fail.pep7u-feature-p142-transfer"
+        "math.revise-a-mathematical-model-after-its-assumptions-fail.pep7u-feature-p142-transfer",
+        "math.carbon-footprint-add-only-within-boundary-avoid-double-count.q4",
+        "math.design-second-measurement-with-different-component-proportions.q5"
       ],
       "evidence_sources": [
         "moe-math-2022",

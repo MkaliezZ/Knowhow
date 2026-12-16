@@ -334272,9 +334272,9 @@
     {
       "id": "math.inverse-proportion-invariant-product.q3",
       "topic": "math.inverse-proportion-invariant-product",
-      "prompt": "把 48 张纸平均分给每个小组，每组原有 6 张。若改为每组 12 张，能分成多少组？",
+      "prompt": "48 张纸原来按每组 6 张分完。现在重新分组，每组 12 张，全部分完。设能分成 x 组，求 x。",
       "hint": "每组纸量增加，纸总数固定。",
-      "feedback": "48÷12＝4。",
+      "feedback": "每组 12 张，x 组共 12x 张。由 12x=48 得 x=4，代回可知 4 组刚好分完。",
       "transfer": false,
       "type": "number",
       "value": 4.0,
@@ -359146,10 +359146,10 @@
     {
       "id": "math.repeating-decimal-align-period-and-subtract-equation.q2",
       "topic": "math.repeating-decimal-align-period-and-subtract-equation",
-      "prompt": "把0.272727…设为x，哪一个倍数能移动一个完整循环，便于和x相减？",
+      "prompt": "设 x=0.272727…，其中 27 不断重复。为把 x 写成分数，下面哪个式子能把小数点向右移动一个完整循环节，使小数部分与 x 相同？",
       "transfer": false,
       "hint": "循环节有两位，须让小数点移动两个位置。",
-      "feedback": "乘100使100x＝27.2727…，小数部分与x相同。",
+      "feedback": "100x=27.272727…，所以 100x−x=27，即 x=27/99=3/11。",
       "type": "choice",
       "options": [
         "100x",
@@ -359412,7 +359412,7 @@
     {
       "id": "math.positional-numerals-base-and-place-value.q2",
       "topic": "math.positional-numerals-base-and-place-value",
-      "prompt": "四进位制下的23表示2个四和3个一。以通常的十进位制写，数值是多少？",
+      "prompt": "四进位制中，相邻两位的进率是 4。把 23₄ 换成十进制数，结果是多少？",
       "transfer": false,
       "hint": "每一位的数字乘相应的单位。",
       "feedback": "2×4＋3＝11。写法“23”在不同进位制下位权不同。",
@@ -359439,7 +359439,7 @@
     {
       "id": "math.positional-numerals-base-and-place-value.q4",
       "topic": "math.positional-numerals-base-and-place-value",
-      "prompt": "有人把64写进五进位制的两个数位，认为只要每个数字小于10就可以。哪个判断正确？",
+      "prompt": "五进位制中，满 5 个单位就向高一位进 1。有人把“64”当作一个规范的五进位数，理由是两个数字都小于 10。哪项判断正确？",
       "transfer": true,
       "hint": "满5个当前单位时要换成一个更高位单位。",
       "feedback": "6个同级单位已经够进一位，不能在标准五进位制写法中把6保留在单个数位。",
@@ -359697,7 +359697,7 @@
     {
       "id": "math.linear-profit-model-margin-based-on-cost.q4",
       "topic": "math.linear-profit-model-margin-based-on-cost",
-      "prompt": "两件物品售价相同。甲的成本比乙高。只比较利润额，哪一句正确？",
+      "prompt": "甲、乙两件商品售价相同，甲的成本更高。每件的利润额等于售价减成本。比较两件商品的利润额，哪句话正确？",
       "transfer": true,
       "hint": "把普通的售价减成本写在两条数量关系中。",
       "feedback": "售价固定时，减去更大的成本得到更小的差。这个差也可能为负。",
@@ -364859,9 +364859,9 @@
     {
       "id": "math.real-operations-exact-cancellation-before-rounding.q4",
       "topic": "math.real-operations-exact-cancellation-before-rounding",
-      "prompt": "A＝18π＋0.03，B＝18π−0.02。不近似 π，A−B 是多少？",
+      "prompt": "已知 A=18π+0.03，B=18π−0.02。不取 π 的近似值，直接去括号化简，A−B 等于多少？",
       "hint": "整体减 B 时，括号内的每一项都要变号。",
-      "feedback": "18π−18π＝0，再计算 0.03−(−0.02)＝0.05，结果是精确值。",
+      "feedback": "A−B=18π+0.03−18π+0.02。两个含 π 的项抵消，剩下 0.03+0.02=0.05。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -366361,9 +366361,9 @@
     {
       "id": "math.axis-aligned-rectangle-area-perimeter-from-corners.q2",
       "topic": "math.axis-aligned-rectangle-area-perimeter-from-corners",
-      "prompt": "一轴向矩形的左右边分别在 x＝−5、x＝1，上下边分别在 y＝4、y＝2。周长是多少个单位？",
+      "prompt": "平面直角坐标系中，矩形的左、右两边分别在直线 x=−5 和 x=1 上，上、下两边分别在直线 y=4 和 y=2 上。横纵轴的单位长度相同。矩形的周长是多少个单位长度？",
       "hint": "宽为横向跨度，高为竖向跨度，矩形各有两条等长边。",
-      "feedback": "宽 6，高 2，周长 2×(6＋2)＝16。",
+      "feedback": "横向边长为 1−(−5)=6，纵向边长为 4−2=2。周长为 2×(6+2)=16。",
       "transfer": false,
       "type": "number",
       "value": 16.0,
@@ -366770,9 +366770,9 @@
     {
       "id": "math.coordinate-triangle-axis-base-perpendicular-height.q2",
       "topic": "math.coordinate-triangle-axis-base-perpendicular-height",
-      "prompt": "底边从（2，−3）到（2，1），第三点是（−3，0）。面积是多少平方单位？",
+      "prompt": "在横纵轴单位长度相同的平面直角坐标系中，三角形的三个顶点为 A(2,−3)、B(2,1)、C(−3,0)。以 AB 为底，三角形面积是多少平方单位？",
       "hint": "底边竖直。与底垂直的高应取横向距离。",
-      "feedback": "底长 4，横向距离为 ｜−3−2｜＝5，面积 4×5÷2＝10。",
+      "feedback": "AB 长 1−(−3)=4。点 C 到直线 x=2 的距离为 2−(−3)=5，面积为 4×5÷2=10。",
       "transfer": false,
       "type": "number",
       "value": 10.0,
@@ -368441,7 +368441,7 @@
     {
       "id": "math.linear-system-model-define-and-reuse-two-variables.q2",
       "topic": "math.linear-system-model-define-and-reuse-two-variables",
-      "prompt": "设 a 为小桶每个容量（升），b 为大桶每个容量（升）。两个小桶与三个大桶盛满共 19 升。哪个系数有道理？",
+      "prompt": "每个小桶的容量是 a 升，每个大桶的容量是 b 升。2 个小桶和 3 个大桶都装满，一共装了 19 升。列等式时，怎样确定 b 的系数？",
       "hint": "下标或字母只帮助记忆对象，数量系数来自题意。",
       "feedback": "三个大桶合计容量是 3b。大、小桶体积用同一种单位填写。",
       "transfer": false,
@@ -369161,9 +369161,9 @@
     {
       "id": "math.linear-combination-target-without-solving-all-variables.q4",
       "topic": "math.linear-combination-target-without-solving-all-variables",
-      "prompt": "甲、乙每组固定产量未知，依次测得 2 组甲与 1 组乙合计 38 件，1 组甲与 2 组乙合计 34 件。如何不分别求单组产量，得到 3 组甲加 3 组乙的产量？",
+      "prompt": "甲、乙两类生产小组各自的每组产量固定。2 组甲和 1 组乙共生产 38 件，1 组甲和 2 组乙共生产 34 件。不分别求出每组产量，怎样求 3 组甲和 3 组乙的总产量？",
       "hint": "对照要找的组合，把甲、乙组数分别相加。",
-      "feedback": "两个原组合恰好各合成 3 组，因而总产量是 38＋34＝72。",
+      "feedback": "设每组产量分别为 x、y。将 2x+y=38 和 x+2y=34 两边分别相加，得到 3x+3y=72。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -369251,9 +369251,9 @@
     {
       "id": "math.system-internal-transfer-preserve-total-and-update-parts.q2",
       "topic": "math.system-internal-transfer-preserve-total-and-update-parts",
-      "prompt": "两盒原来共装 36 枚棋子，只把 5 枚从右盒移到左盒。现在两盒合计是多少？",
+      "prompt": "两盒共有 36 枚棋子，右盒至少有 5 枚。把右盒的 5 枚移到左盒，没有棋子丢失或另行加入。现在两盒一共有多少枚？",
       "hint": "移出的 5 枚是否还在两盒范围内？",
-      "feedback": "一盒减 5、另一盒加 5，合计保持不变。",
+      "feedback": "原来左盒有 x 枚，右盒有 36−x 枚。移动后两盒合计为 (x+5)+(36−x−5)=36 枚。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -369823,9 +369823,9 @@
     {
       "id": "math.system-mix-by-conserving-component-and-total-mass.q4",
       "topic": "math.system-mix-by-conserving-component-and-total-mass",
-      "prompt": "只用 8% 与 20% 两种同成分液体，无损失，试图配出 200 克 25% 的液体。可行吗？",
+      "prompt": "两种溶液中同一种溶质的质量分数分别为 8% 和 20%。只将这两种溶液混合，质量没有损失，也不发生反应。能否得到 200 克质量分数为 25% 的溶液？",
       "hint": "任何部分的成分都不超过该部分质量的 20%。",
-      "feedback": "成分最多 200×20%＝40 克，目标则要 50 克，非负质量下无解。",
+      "feedback": "设取 8% 的溶液 x 克，另一种取 200−x 克。溶质共 0.08x+0.20(200−x)=40−0.12x 克，最多 40 克。目标需要 200×25%=50 克，所以不可行。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -370018,9 +370018,9 @@
     {
       "id": "math.design-second-measurement-with-different-component-proportions.q5",
       "topic": "math.design-second-measurement-with-different-component-proportions",
-      "prompt": "两种薄片分别有固定单片质量。一次称重为甲乙各 1 片。电子秤以 5 克为最小可分辨质量差，单个乙薄片约重 1 克，量程允许其数量增加 10 片。什么新操作更容易看到由乙片产生的差？",
+      "prompt": "甲、乙两种薄片各自的单片质量固定。先把两种薄片各 1 片一起称重。秤能分辨的最小质量差为 5 克，乙每片约 1 克，再添 10 片也不超量程。怎样再称一次，更容易估出乙的单片质量？",
       "hint": "让甲的贡献不动，使乙带来的变化超过分度。",
-      "feedback": "新增约 10 克可越过 5 克分度。两次质量差来自新增的 10 片乙，除以 10 可估计单片质量。",
+      "feedback": "保持甲的数量不变，增加 10 片乙，质量约增加 10 克，超过秤能分辨的最小差值。两次读数之差除以 10，得到乙的单片质量估计值。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -372265,7 +372265,7 @@
     {
       "id": "math.solve-tiered-inequality-within-each-rule-range.q2",
       "topic": "math.solve-tiered-inequality-within-each-rule-range",
-      "prompt": "借用 n 天时，1≤n≤4 用规则 A，n＞4 用规则 B，n 为正整数。n＝4 与 n＝5 分别用什么规则？",
+      "prompt": "借用天数 n 为正整数。1≤n≤4 按规则 A 收费，n>4 按规则 B 收费。借 4 天和借 5 天分别用哪条规则？",
       "hint": "看哪一个适用范围包含边界值 4。",
       "feedback": "A 包含 4，B 从严格大于 4 开始；5 属于 B。",
       "transfer": false,
@@ -372612,7 +372612,7 @@
     {
       "id": "math.survey-proportional-allocation-and-random-selection-within-groups.q2",
       "topic": "math.survey-proportional-allocation-and-random-selection-within-groups",
-      "prompt": "按年级算好各自名额后，哪一步能避免各年级只访问容易联系的人？",
+      "prompt": "学校要按年级抽样调查学生的课外阅读情况。各年级的抽样人数已经确定。接下来怎样做，能避免只访问容易联系的学生？",
       "hint": "名额合理并不会自动使组内选择合理。",
       "feedback": "分组定名额保证覆盖，各组内随机选择才减少方便抽样偏差。",
       "transfer": false,
@@ -372642,7 +372642,7 @@
     {
       "id": "math.survey-proportional-allocation-and-random-selection-within-groups.q4",
       "topic": "math.survey-proportional-allocation-and-random-selection-within-groups",
-      "prompt": "三个组预计名额依次为 2.6、3.3、4.1，合计必须正好 10 个。若每个名额先取整数下限，再把剩余按小数部分从大到小发放，结果是什么？",
+      "prompt": "按人数比例计算，三个小组的抽样名额依次是 2.6、3.3、4.1，总数必须为 10。先给各组分配整数部分，再按小数部分从大到小依次补 1 个名额，直到分完。三组各得多少个名额？",
       "hint": "先分配 2、3、4，看最后一个席位给谁。",
       "feedback": "先分 9 个，余 1 个。小数部分最大的是 0.6，故加给第一组。",
       "transfer": true,
@@ -373130,7 +373130,7 @@
     {
       "id": "math.mark-remix-resample-estimate-closed-population-count.q2",
       "topic": "math.mark-remix-resample-estimate-closed-population-count",
-      "prompt": "用标记复抽时，哪一步使复抽中的标记比例有机会代表整盒？",
+      "prompt": "想用标记法估计一盒豆子的总数。第一次随机取出一些豆子做标记，标记不影响被抽到的机会。第二次抽取前，怎样做才能让样本中的标记比例有机会代表整盒？",
       "hint": "复抽应面对与原目标相同且混合充分的总体。",
       "feedback": "回放让标记个体重回总体，混匀和随机抽取减少位置偏差。",
       "transfer": false,
@@ -373160,9 +373160,9 @@
     {
       "id": "math.mark-remix-resample-estimate-closed-population-count.q4",
       "topic": "math.mark-remix-resample-estimate-closed-population-count",
-      "prompt": "全部标记已放回并混匀，复抽 8 颗竟没有标记。怎样继续？",
+      "prompt": "为估计一盒豆子的总数，先给 10 颗豆子做标记，放回并混匀。第二次随机抽出 8 颗，没有一颗带标记。若用样本标记比例估计整盒的标记比例，应怎样处理？",
       "hint": "分母为零反映复抽信息不足。",
-      "feedback": "这 8 颗只说明本次没有抽到标记。不能用零分母计算有限总量。",
+      "feedback": "样本标记比例为 0/8=0。用 10 除以这个比例无法得到总数，不能断定盒里没有标记豆。可以放回混匀后扩大样本再抽。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -374249,7 +374249,7 @@
     {
       "id": "math.unequal-bin-width-frequency-is-rectangle-area.q2",
       "topic": "math.unequal-bin-width-frequency-is-rectangle-area",
-      "prompt": "某组频数 20，组距 5。要使面积等于频数，应画到多高？",
+      "prompt": "画频数直方图时，规定每个长方形的面积等于该组频数。某组频数为 20，组距为 5，这个长方形的高应为多少？",
       "hint": "高与 5 相乘应得到 20。",
       "feedback": "按纵轴含义，高是 20÷5＝4。",
       "transfer": false,
@@ -375513,9 +375513,9 @@
     {
       "id": "math.carbon-footprint-add-only-within-boundary-avoid-double-count.q2",
       "topic": "math.carbon-footprint-add-only-within-boundary-avoid-double-count",
-      "prompt": "某表统计一周教室用电与纸张消耗。另一条记录为上月全校用电。应直接将三条估算相加吗？",
+      "prompt": "一份校园统计表列出上月第一周某教室用电、同一周该教室用纸和上月全校用电三项排放估算，都已换算为千克二氧化碳当量。能直接相加作为上月全校用电与用纸的排放总量吗？",
       "hint": "相同单位之外，还有哪些范围必须匹配？",
-      "feedback": "周与月、教室与全校口径不同。同一项目可能重叠，需明确边界。",
+      "feedback": "单位相同还不够。若全校用电已包括该教室，再加一次就会重复。一个教室一周的用纸也不能代表全校整月的用纸。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -375543,7 +375543,7 @@
     {
       "id": "math.carbon-footprint-add-only-within-boundary-avoid-double-count.q4",
       "topic": "math.carbon-footprint-add-only-within-boundary-avoid-double-count",
-      "prompt": "学校统计“校内配送车辆用油”时改为另行委托配送。记录显示本校自有车辆用油量为零。怎样判断配送服务是否整体减排？",
+      "prompt": "学校把配送服务委托给其他单位后，自有配送车辆的用油量变为零。若要判断完成同样配送任务的总排放是否下降，应怎样比较？",
       "hint": "排放活动是否从一个统计对象移到了另一个？",
       "feedback": "校内自有车辆指标下降可能只是边界转移，比较同一完整服务才有意义。",
       "transfer": true,
@@ -375955,7 +375955,7 @@
     {
       "id": "math.daylight-keep-city-date-and-clock-convention-consistent.q2",
       "topic": "math.daylight-keep-city-date-and-clock-convention-consistent",
-      "prompt": "一张表的日出写地方钟表时 06:00，日落写另一时区时间 19:00。可直接得出 13 小时吗？",
+      "prompt": "表中日出记为当地时间 06:00，日落记为另一时区的 19:00。只看这两个钟面时刻，能直接断定当天白昼长 13 小时吗？",
       "hint": "两条记录采用的时差是否相互抵消？",
       "feedback": "时间标准不同意味着两端用不同基准，须先统一再相减。",
       "transfer": false,
@@ -375985,15 +375985,15 @@
     {
       "id": "math.daylight-keep-city-date-and-clock-convention-consistent.q4",
       "topic": "math.daylight-keep-city-date-and-clock-convention-consistent",
-      "prompt": "收集两城市在春季同一节气日的数据后，一位同学用甲市日出和乙市日落相减作两市平均白昼。怎样改进？",
+      "prompt": "要比较两座城市在同一天的白昼时长，并求两市白昼时长的平均数。有人用乙市的日落时刻减去甲市的日出时刻。应该怎样改？",
       "hint": "每一段持续时间的起点与终点属于哪个地点？",
-      "feedback": "不同地点的事件不能拼成某地白昼。先完成两条独立的同地差值。",
+      "feedback": "先分别用各市同一天、同一时间标准的日落时刻减日出时刻。比较两个时长后，将它们相加再除以 2，才得到两市的平均时长。",
       "transfer": true,
       "type": "choice",
       "options": [
         "继续跨城市配对，因为两地同一天",
         "取两市日落时刻的平均即可",
-        "各市先用自己的同日成对数据计算白昼，再按问题决定如何比较或平均"
+        "先在每个城市内配对求时长，再比较两个时长并求平均数"
       ],
       "correct": 2
     },
@@ -615763,9 +615763,9 @@
     {
       "id": "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges.q2",
       "topic": "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges",
-      "prompt": "三进位制的记录表里，右起三个数位按“九、三、一”登记为0、4、5。进位整理后是哪一项？",
+      "prompt": "用三进位制整理计数表，每满 3 个低位单位就换成 1 个高位单位。整理前有 0 个九、4 个三、5 个一。进位后应写成哪个三进位数？",
       "hint": "先把5个一换成1个三、2个一，再整理“三”这一列。",
-      "feedback": "第二位变为5，换1个九后剩2个三，与2个一合写成122₃，十进制为17。",
+      "feedback": "5 个一换出 1 个三，余 2 个一。现在有 5 个三，再换出 1 个九，余 2 个三。结果为 122₃，核对可得 9+2×3+2=17。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -615795,7 +615795,7 @@
     {
       "id": "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges.q4",
       "topic": "math.normalize-a-place-value-record-with-successive-equal-rate-exchanges",
-      "prompt": "二进位制里给111₂再添1个个位单位。哪个写法和解释正确？",
+      "prompt": "二进位制中，每满 2 个低位单位就向左进 1。给 111₂ 再添 1 个一，哪种写法和解释正确？",
       "hint": "从最右的1开始看：1＋1要留下多少、进上去多少？",
       "feedback": "个位的2换向第二位，依次引发第二和第三位进位。更高位出现1，原来三位都归零。",
       "transfer": true,
@@ -615823,7 +615823,7 @@
     {
       "id": "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences.q2",
       "topic": "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences",
-      "prompt": "要让同一终点线下跑内道和外道的路程一样长。已知外道一圈中心线比内道长6.28米。应怎样调整外道起跑点？",
+      "prompt": "一圈比赛中，内外道共用终点线。从同一条起跑线出发，沿外道中心线跑一圈比沿内道多 6.28 米。内道起点不动，怎样调整外道起点才能让两道路程相同？",
       "hint": "外道原来较长，应在哪里开始才能少跑路？",
       "feedback": "外道起点前移会缩短从起点沿本道至共同终点的距离，所以前移6.28米。",
       "transfer": false,
@@ -615855,7 +615855,7 @@
     {
       "id": "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences.q4",
       "topic": "math.compute-individual-track-lap-lengths-from-lane-centerline-radius-differences",
-      "prompt": "从内向外排列的三道中心线相邻各差1.2米。学校算第三道相对第一道的整圈起点差。下列哪条思路正确？",
+      "prompt": "跑道每圈由两段直道和两个半圆弯道组成。各道的直道等长，相邻两道的弯道中心线半径相差 1.2 米。共用终点时，怎样计算第三道相对第一道的整圈起跑线前移量？",
       "hint": "从第一道中心线走到第三道中心线，要跨几次相邻中心线间隔？",
       "feedback": "共有两个间隔，半径差2.4米；整圈有两个半圆，起点前移量为2π×2.4米。",
       "transfer": true,
@@ -616127,7 +616127,7 @@
     {
       "id": "math.positional-numerals-base-and-place-value.q5",
       "topic": "math.positional-numerals-base-and-place-value",
-      "prompt": "合唱排练把数字牌“101”解释成二进位制的三个数位。哪条解释对了？",
+      "prompt": "一张数字牌上写着 101。按二进位制读，从右往左每高一位，计数单位就变成原来的 2 倍。哪种解释正确？",
       "hint": "从右往左三个位权分别是1、2、4。",
       "feedback": "数位权重取决于进率。按二进位制，101由一个4和一个1组成，总数5。",
       "transfer": true,
