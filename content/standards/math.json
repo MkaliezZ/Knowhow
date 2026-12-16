@@ -17793,7 +17793,7 @@
     },
     {
       "section": "必修 · 主题三 几何与代数 · 1 平面向量及其应用（4）向量应用与解三角形①（第 25–26 页）",
-      "outcome": "把同一物体上的多个力化成坐标分量求合力。",
+      "outcome": "把同一物体上的多个力化成坐标分量求合力。用单位向量和构造角平分线，用数量积证明垂直并排除零向量作为方向的情形。",
       "topics": [
         "math.vector-compose-relative-velocities-to-hit-a-ground-track",
         "math.vector-construct-internal-angle-bisector-by-adding-unit-vectors",
@@ -17831,7 +17831,10 @@
         "math.vector-compose-relative-velocities-to-hit-a-ground-track.q1",
         "math.vector-compose-relative-velocities-to-hit-a-ground-track.q2",
         "math.vector-compose-relative-velocities-to-hit-a-ground-track.q3",
-        "math.vector-compose-relative-velocities-to-hit-a-ground-track.q4"
+        "math.vector-compose-relative-velocities-to-hit-a-ground-track.q4",
+        "math.vector-construct-internal-angle-bisector-by-adding-unit-vectors.q4",
+        "math.vector-parallelogram-law-for-diagonal-lengths.q4",
+        "math.vector-prove-altitude-concurrence-by-dot-product-cancellation.q4"
       ]
     },
     {
@@ -18085,7 +18088,7 @@
     },
     {
       "section": "必修 · 主题三 几何与代数 · 3 立体几何初步（1）基本立体图形①（第 27 页）",
-      "outcome": "由平行全等底面与互相平行的侧棱识别棱柱。",
+      "outcome": "由平行全等底面与互相平行的侧棱识别棱柱。由球心到平面的距离判断球面截形，并用直角三角形求截圆半径。",
       "topics": [
         "math.space-classify-polyhedra-by-what-bounds-the-solid",
         "math.space-decompose-a-composite-solid-at-interfaces-and-voids",
@@ -18093,7 +18096,8 @@
         "math.space-generate-a-cylinder-cone-or-frustum-from-an-axial-rotation",
         "math.space-identify-a-prism-through-parallel-congruent-bases-and-side-edges",
         "math.space-identify-a-pyramid-by-one-base-and-a-common-apex",
-        "math.space-recognize-a-frustum-by-reconstructing-the-original-apex"
+        "math.space-recognize-a-frustum-by-reconstructing-the-original-apex",
+        "math.space-compute-a-sphere-section-circle-from-center-to-plane-distance"
       ],
       "questions": [
         "math.space-identify-a-prism-through-parallel-congruent-bases-and-side-edges.q1",
@@ -18126,7 +18130,10 @@
         "math.space-decompose-a-composite-solid-at-interfaces-and-voids.q2",
         "math.space-decompose-a-composite-solid-at-interfaces-and-voids.q3",
         "math.space-decompose-a-composite-solid-at-interfaces-and-voids.q4",
-        "math.space-identify-a-prism-through-parallel-congruent-bases-and-side-edges.pep-a-review-2-8a-transfer"
+        "math.space-identify-a-prism-through-parallel-congruent-bases-and-side-edges.pep-a-review-2-8a-transfer",
+        "math.space-compute-a-sphere-section-circle-from-center-to-plane-distance.q2",
+        "math.space-compute-a-sphere-section-circle-from-center-to-plane-distance.q4",
+        "math.space-compute-a-sphere-section-circle-from-center-to-plane-distance.q5"
       ]
     },
     {
@@ -18289,16 +18296,20 @@
     },
     {
       "section": "必修 · 主题三 几何与代数 · 3 立体几何初步（2）基本图形位置关系① · 基本事实3（第 27 页）",
-      "outcome": "由两个相异平面的公共点锁定交线并用第二点命名。",
+      "outcome": "由两个相异平面的公共点锁定交线并用第二点命名。用公共棱或同一面上的两个交点确定截线，辨别截面边和内部线段。",
       "topics": [
-        "math.space-use-the-plane-intersection-fact-to-find-a-unique-common-line"
+        "math.space-use-the-plane-intersection-fact-to-find-a-unique-common-line",
+        "math.space-trace-a-plane-section-through-coplanar-face-intersections"
       ],
       "questions": [
         "math.space-use-the-plane-intersection-fact-to-find-a-unique-common-line.q1",
         "math.space-use-the-plane-intersection-fact-to-find-a-unique-common-line.q2",
         "math.space-use-the-plane-intersection-fact-to-find-a-unique-common-line.q3",
         "math.space-use-the-plane-intersection-fact-to-find-a-unique-common-line.q4",
-        "math.space-use-the-plane-intersection-fact-to-find-a-unique-common-line.q5"
+        "math.space-use-the-plane-intersection-fact-to-find-a-unique-common-line.q5",
+        "math.space-trace-a-plane-section-through-coplanar-face-intersections.q2",
+        "math.space-trace-a-plane-section-through-coplanar-face-intersections.q4",
+        "math.space-trace-a-plane-section-through-coplanar-face-intersections.q5"
       ]
     },
     {
@@ -18485,7 +18496,7 @@
     },
     {
       "section": "必修 · 主题三 几何与代数 · 3 立体几何初步（3）几何学的发展（选学）（第 28 页）",
-      "outcome": "在几何证据中区分定义、基本事实和需要证明的定理。 此处考查阅读或数学方法，另交文献阅读成果。",
+      "outcome": "在几何证据中区分定义、基本事实和需要证明的定理。 此处考查阅读或数学方法，另交文献阅读成果。比较欧氏平面与球面大圆模型中平行关系的差异。",
       "topics": [
         "math.space-distinguish-a-geometric-postulate-from-a-derived-theorem",
         "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere"
@@ -18494,7 +18505,9 @@
         "math.space-distinguish-a-geometric-postulate-from-a-derived-theorem.q4",
         "math.space-distinguish-a-geometric-postulate-from-a-derived-theorem.q1",
         "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere.pep-a2-writing-basic",
-        "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere.pep-a2-writing-transfer"
+        "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere.pep-a2-writing-transfer",
+        "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere.q2",
+        "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere.q4"
       ]
     },
     {
@@ -19507,10 +19520,11 @@
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 1 空间向量与立体几何（1）空间直角坐标系①（第 41 页）",
-      "outcome": "为立体点位建立三条互相垂直的轴并说明各坐标含义。",
+      "outcome": "为立体点位建立三条互相垂直的轴并说明各坐标含义。区分平移原点对点坐标和位移向量坐标的影响。",
       "topics": [
         "math.svec-place-a-spatial-point-by-choosing-three-consistent-orthogonal-axes",
-        "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame"
+        "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame",
+        "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement"
       ],
       "questions": [
         "math.svec-place-a-spatial-point-by-choosing-three-consistent-orthogonal-axes.q1",
@@ -19521,7 +19535,9 @@
         "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame.q2",
         "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame.q3",
         "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame.q4",
-        "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame.q5"
+        "math.svec-read-sign-regions-and-coordinate-plane-traces-in-a-spatial-frame.q5",
+        "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement.q2",
+        "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement.q4"
       ]
     },
     {
@@ -19557,11 +19573,12 @@
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 1 空间向量与立体几何（2）空间向量及其运算②（第 41 页）",
-      "outcome": "用两次平行四边形合成解释平行六面体的体对角线。",
+      "outcome": "用两次平行四边形合成解释平行六面体的体对角线。通过平移两端点比较相对面上的对应对角线向量。",
       "topics": [
         "math.svec-construct-a-spatial-diagonal-with-the-parallelepiped-sum-rule",
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane",
-        "math.svec-translate-positions-through-a-noncoplanar-displacement-chain"
+        "math.svec-translate-positions-through-a-noncoplanar-displacement-chain",
+        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane"
       ],
       "questions": [
         "math.svec-construct-a-spatial-diagonal-with-the-parallelepiped-sum-rule.q1",
@@ -19575,17 +19592,19 @@
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane.q1",
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane.q3",
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane.q4",
-        "math.svec-construct-a-spatial-diagonal-with-the-parallelepiped-sum-rule.pep-a-book-section-transfer"
+        "math.svec-construct-a-spatial-diagonal-with-the-parallelepiped-sum-rule.pep-a-book-section-transfer",
+        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane.q2"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 1 空间向量与立体几何（3）向量基本定理及坐标表示①（第 41 页）",
-      "outcome": "用第三个方向能否跳出已张成的平面检验空间基底。",
+      "outcome": "用第三个方向能否跳出已张成的平面检验空间基底。更换一个基向量后，用线性表示的唯一性复核系数。",
       "topics": [
         "math.svec-characterize-a-coplanar-third-vector-by-two-independent-direction-coefficients",
         "math.svec-choose-a-spatial-basis-by-testing-a-third-direction-against-the-first-two",
         "math.svec-distinguish-coplanar-free-vectors-from-segments-drawn-in-different-places",
-        "math.svec-recover-spatial-coefficients-in-a-nonorthogonal-basis-from-a-triangular-system"
+        "math.svec-recover-spatial-coefficients-in-a-nonorthogonal-basis-from-a-triangular-system",
+        "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change"
       ],
       "questions": [
         "math.svec-choose-a-spatial-basis-by-testing-a-third-direction-against-the-first-two.q1",
@@ -19604,12 +19623,14 @@
         "math.svec-recover-spatial-coefficients-in-a-nonorthogonal-basis-from-a-triangular-system.q1",
         "math.svec-recover-spatial-coefficients-in-a-nonorthogonal-basis-from-a-triangular-system.q2",
         "math.svec-recover-spatial-coefficients-in-a-nonorthogonal-basis-from-a-triangular-system.q3",
-        "math.svec-recover-spatial-coefficients-in-a-nonorthogonal-basis-from-a-triangular-system.q4"
+        "math.svec-recover-spatial-coefficients-in-a-nonorthogonal-basis-from-a-triangular-system.q4",
+        "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change.q2",
+        "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 1 空间向量与立体几何（3）向量基本定理及坐标表示②（第 41 页）",
-      "outcome": "由空间闭合条件反求跨层路线的漏记位移。",
+      "outcome": "由空间闭合条件反求跨层路线的漏记位移。通过全部非零参照分量核对空间向量的比例与方向。",
       "topics": [
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane",
         "math.svec-test-three-dimensional-direction-proportionality-including-zero-components"
@@ -19617,12 +19638,13 @@
       "questions": [
         "math.svec-locate-the-missing-leg-of-a-three-dimensional-loop-in-a-parallel-plane.q2",
         "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.q2",
-        "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.q3"
+        "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.q3",
+        "math.svec-test-three-dimensional-direction-proportionality-including-zero-components.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 1 空间向量与立体几何（3）向量基本定理及坐标表示③（第 41 页）",
-      "outcome": "用数量积约束求空间向量的未知高度分量并识别无解情形。",
+      "outcome": "用数量积约束求空间向量的未知高度分量并识别无解情形。检查两向量的坐标是否使用同一组正交单位基。",
       "topics": [
         "math.svec-recognize-when-a-nonorthogonal-or-unequally-scaled-frame-needs-weighted-dot-products",
         "math.svec-remove-orthogonal-spatial-components-selectively-when-computing-a-dot-product",
@@ -19643,7 +19665,8 @@
         "math.svec-recognize-when-a-nonorthogonal-or-unequally-scaled-frame-needs-weighted-dot-products.q4",
         "math.svec-solve-for-a-spatial-third-component-to-meet-a-dot-product-constraint.q2",
         "math.svec-solve-for-a-spatial-third-component-to-meet-a-dot-product-constraint.q3",
-        "math.svec-solve-for-a-spatial-third-component-to-meet-a-dot-product-constraint.q4"
+        "math.svec-solve-for-a-spatial-third-component-to-meet-a-dot-product-constraint.q4",
+        "math.svec-use-three-axis-reversal-signs-to-audit-spatial-dot-products.q4"
       ]
     },
     {
@@ -19661,7 +19684,7 @@
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 1 空间向量与立体几何（4）空间向量的应用①（第 41 页）",
-      "outcome": "用两个面内非共线方向求平面的非零法向量。",
+      "outcome": "用两个面内非共线方向求平面的非零法向量。由法向量和已知点建立平面方程，代入坐标核验点的位置。",
       "topics": [
         "math.svec-compute-a-plane-normal-by-solving-two-independent-orthogonality-equations",
         "math.svec-identify-and-check-a-plane-by-a-normal-and-a-point-on-it",
@@ -19682,16 +19705,18 @@
         "math.svec-identify-and-check-a-plane-by-a-normal-and-a-point-on-it.q1",
         "math.svec-identify-and-check-a-plane-by-a-normal-and-a-point-on-it.q3",
         "math.svec-identify-and-check-a-plane-by-a-normal-and-a-point-on-it.q4",
-        "math.svec-compute-a-plane-normal-by-solving-two-independent-orthogonality-equations.pep-a-review-3-1b-transfer"
+        "math.svec-compute-a-plane-normal-by-solving-two-independent-orthogonality-equations.pep-a-review-3-1b-transfer",
+        "math.svec-identify-and-check-a-plane-by-a-normal-and-a-point-on-it.q2"
       ]
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 1 空间向量与立体几何（4）空间向量的应用②（第 41 页）",
-      "outcome": "先用方向与法向的数量积确定方向关系，再判直线在面内或与面平行。",
+      "outcome": "先用方向与法向的数量积确定方向关系，再判直线在面内或与面平行。在同一基底下逐项核验两个方向向量是否成比例。",
       "topics": [
         "math.svec-classify-line-plane-relations-by-a-normal-dot-test-and-an-anchor-test",
         "math.svec-classify-two-space-lines-by-common-point-solvability-after-checking-directions",
-        "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals"
+        "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals",
+        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane"
       ],
       "questions": [
         "math.svec-classify-line-plane-relations-by-a-normal-dot-test-and-an-anchor-test.q1",
@@ -19705,7 +19730,8 @@
         "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals.q1",
         "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals.q2",
         "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals.q3",
-        "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals.q4"
+        "math.svec-decide-plane-pair-parallelism-and-perpendicularity-through-normals.q4",
+        "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane.q4"
       ]
     },
     {
@@ -19736,7 +19762,7 @@
     },
     {
       "section": "选择性必修 · 主题二 几何与代数 · 1 空间向量与立体几何（4）空间向量的应用④（第 42 页）",
-      "outcome": "用空间位移扣掉沿线投影后计算点线最短距离。用单位法向的点积求点面距离，并解释为什么要除模取绝对值。",
+      "outcome": "用空间位移扣掉沿线投影后计算点线最短距离。用单位法向的点积求点面距离，并解释为什么要除模取绝对值。用垂直于棱且指向指定半平面的两条射线计算二面角，区分所求开口与两平面的较小夹角。",
       "topics": [
         "math.svec-choose-between-length-height-and-tilt-constraints-in-a-single-spatial-model",
         "math.svec-find-a-plane-foot-by-subtracting-the-signed-normal-projection",
@@ -19747,7 +19773,8 @@
         "math.svec-normalize-parallel-plane-equations-to-measure-their-constant-normal-gap",
         "math.svec-recover-an-unoriented-space-line-angle-from-the-absolute-normalized-dot-product",
         "math.svec-turn-a-signed-plane-equation-residual-into-perpendicular-distance-by-normalizing",
-        "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle"
+        "math.svec-use-the-sine-relationship-between-a-line-plane-angle-and-a-line-normal-angle",
+        "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge"
       ],
       "questions": [
         "math.svec-measure-point-to-spatial-line-distance-by-the-norm-of-the-perpendicular-remainder.q1",
@@ -19790,7 +19817,10 @@
         "math.svec-choose-between-length-height-and-tilt-constraints-in-a-single-spatial-model.q2",
         "math.svec-choose-between-length-height-and-tilt-constraints-in-a-single-spatial-model.q3",
         "math.svec-choose-between-length-height-and-tilt-constraints-in-a-single-spatial-model.q4",
-        "math.svec-choose-between-length-height-and-tilt-constraints-in-a-single-spatial-model.q5"
+        "math.svec-choose-between-length-height-and-tilt-constraints-in-a-single-spatial-model.q5",
+        "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge.q2",
+        "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge.q4",
+        "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge.q5"
       ]
     },
     {

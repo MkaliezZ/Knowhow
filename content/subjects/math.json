@@ -536342,9 +536342,9 @@
     {
       "id": "math.vector-parallelogram-law-for-diagonal-lengths.q4",
       "topic": "math.vector-parallelogram-law-for-diagonal-lengths",
-      "prompt": "若非退化平行四边形的两条对角线等长，数量积展开能直接推出什么？",
+      "prompt": "非退化平行四边形的两个邻边向量为 a、b，两条对角线等长。展开 |a+b|²=|a−b|² 可以推出什么？",
       "hint": "两模平方相等时，展开式相减。",
-      "feedback": "差值等于4a·b。差为0且邻边非零，因此两邻边垂直。",
+      "feedback": "两边相减得 4a·b=0。两邻边向量都非零，故邻边垂直。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -536406,9 +536406,9 @@
     {
       "id": "math.vector-construct-internal-angle-bisector-by-adding-unit-vectors.q4",
       "topic": "math.vector-construct-internal-angle-bisector-by-adding-unit-vectors",
-      "prompt": "两条射线OA、OB长度分别为3和12，夹角不为0°或180°。有人把OA+OB直接当内部角平分线，如何修正？",
+      "prompt": "在 ∠AOB 中，线段 OA、OB 的长度分别为 3 和 12，且 0°<∠AOB<180°。要用从 O 指向 A、B 的两个向量构造内角平分线的方向，应怎样处理后再相加？",
       "hint": "角平分只需方向，不应让一个方向权重更大。",
-      "feedback": "用两条单位方向作和，避免长度不同使合箭头偏向较长一边。",
+      "feedback": "分别除以各自的长度得到两个单位向量。以它们为邻边作菱形，从公共起点引出的对角线平分内角。两边方向不相反，向量和非零。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -536470,9 +536470,9 @@
     {
       "id": "math.vector-prove-altitude-concurrence-by-dot-product-cancellation.q4",
       "topic": "math.vector-prove-altitude-concurrence-by-dot-product-cancellation",
-      "prompt": "若H=A，得到a=0，则等式 a·(b−c)=0 能否单独证明从A到H的方向垂直于BC？",
+      "prompt": "非退化三角形 ABC 的垂心为 H，记从 H 指向 A、B、C 的向量为 a、b、c。若 H=A，等式 a·(b−c)=0 能否单独证明直线 AH 垂直于 BC？",
       "hint": "先检查作为直线方向的向量是否非零。",
-      "feedback": "此式无额外的方向信息。以A为交点时，从A作的高必经过A。",
+      "feedback": "当 H=A 时，a 是零向量，与任何向量的数量积都为零。重合的 A、H 不能确定直线，应过 A 另作 BC 的垂线作为高。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -545782,9 +545782,9 @@
     {
       "id": "math.space-compute-a-sphere-section-circle-from-center-to-plane-distance.q2",
       "topic": "math.space-compute-a-sphere-section-circle-from-center-to-plane-distance",
-      "prompt": "一个球半径为8，平面到球心距离正好为8。可能交成什么？",
+      "prompt": "球面半径为 8，球心到平面的垂直距离也是 8。平面与球面的公共部分是什么？",
       "hint": "球心到平面的最近点恰好在球面上。",
-      "feedback": "所有其他平面点到球心的距离都更大，所以只有垂足是交点。",
+      "feedback": "球心到平面的垂足与球心相距 8，平面上其他点到球心的距离都大于 8，因此只有一个切点。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -545814,9 +545814,9 @@
     {
       "id": "math.space-compute-a-sphere-section-circle-from-center-to-plane-distance.q4",
       "topic": "math.space-compute-a-sphere-section-circle-from-center-to-plane-distance",
-      "prompt": "某球的截圆直径为8，球心到截面距3。球半径是多少？",
+      "prompt": "一个平面与球面交成直径为 8 的圆。球心到这个平面的距离为 3，球的半径是多少？",
       "hint": "先取截圆半径4，再求直角三角形斜边。",
-      "feedback": "R=√(4²+3²)=5。",
+      "feedback": "截圆半径为 4，它与球心到截平面的垂线段构成直角三角形的两条直角边。球半径为 √(4²+3²)=5。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -546486,9 +546486,9 @@
     {
       "id": "math.space-trace-a-plane-section-through-coplanar-face-intersections.q2",
       "topic": "math.space-trace-a-plane-section-through-coplanar-face-intersections",
-      "prompt": "截平面通过长方体的一条棱，与相邻两个面均不重合。该棱所在直线与两个面的截线有什么关系？",
+      "prompt": "截平面经过长方体的一条棱，且与相邻两个面所在的平面都不重合。截平面分别与这两个平面相交，所得两条交线有什么关系？",
       "hint": "同一条棱可同时提供多个公共点。",
-      "feedback": "每个面和截平面都包含整条棱所在直线，且交线唯一。",
+      "feedback": "三个平面都包含这条棱所在的直线。相交的两个不同平面只有一条交线，所以两次得到的都是这条直线。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -546518,9 +546518,9 @@
     {
       "id": "math.space-trace-a-plane-section-through-coplanar-face-intersections.q4",
       "topic": "math.space-trace-a-plane-section-through-coplanar-face-intersections",
-      "prompt": "Q、R在同一平面且不等，二者都在截平面内。但它们所在的是模型两块不同、互不相交的面。能单凭这些就说QR是截面边吗？",
+      "prompt": "长方体边界上两点 Q、R 分别位于两个相对的面上，同一个截平面经过它们。仅凭这些条件，能断定 QR 是截面多边形的一条边吗？",
       "hint": "在截平面上的线段可以穿过多面体内部。",
-      "feedback": "QR确在截平面内，但可能只是截面多边形的内部线段。",
+      "feedback": "取长方体四条竖棱中点构成的矩形截面。连接一对相邻中点可得截面边，连接一对相对中点则是对角线。还需检查两点所在的面和截线。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -547830,9 +547830,9 @@
     {
       "id": "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere.q2",
       "topic": "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere",
-      "prompt": "为何通常选择过球心的平面截圆来讨论球面上的直线模型？",
+      "prompt": "球面几何的一种模型把大圆当作“直线”。为什么应选取经过球心的平面与球面的交圆？",
       "hint": "大圆的关键是截平面通过球心。",
-      "feedback": "偏离球心的截面通常给较小的圆，不能混入这里的大圆直线模型。",
+      "feedback": "过球心时截圆半径等于球半径，所得交圆就是大圆。截平面偏离球心且仍截出圆时，截圆半径较小。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -547862,9 +547862,9 @@
     {
       "id": "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere.q4",
       "topic": "math.space-compare-parallel-lines-in-a-plane-with-great-circle-lines-on-a-sphere",
-      "prompt": "用球面中的大圆反例，可以说明什么？",
+      "prompt": "在球面上把大圆当作“直线”，任意两个不同的大圆都交于一对对径点。这与欧氏平面上存在平行线的结论有什么关系？",
       "hint": "两个模型对什么算直线给了不同定义。",
-      "feedback": "适用对象和公理体系不同，可出现不同的平行结果。",
+      "feedback": "两个大圆所在的不同平面均过球心，交线过球心并与球面交于两点。平行关系依赖所用模型，这个例子不否定欧氏平面中的平行公理。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -561720,7 +561720,7 @@
     {
       "id": "math.svec-use-three-axis-reversal-signs-to-audit-spatial-dot-products.q4",
       "topic": "math.svec-use-three-axis-reversal-signs-to-audit-spatial-dot-products",
-      "prompt": "哪种操作可能把两个给定向量原本为正的数量积算成负值？",
+      "prompt": "两个非零向量用同一空间直角坐标系表示，数量积为正。下列哪种分量变换可能使计算出的数量积变为负数？",
       "hint": "只有一方变号时，某个分量乘积实际改变。",
       "feedback": "例如两向量都沿原第三轴正向时，错误地对一方改符号会使计算结果变负。",
       "transfer": true,
@@ -562008,7 +562008,7 @@
     {
       "id": "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change.q2",
       "topic": "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change",
-      "prompt": "若c只换成同向的d=2c，目标在a、b、c下原来的c系数为4。新d系数是多少？",
+      "prompt": "空间向量在基底 (a,b,c) 下的第三个系数为 4。把基底改为 (a,b,d)，其中 d=2c。同一向量沿 d 的系数是多少？",
       "hint": "一个d已经相当于两个c。",
       "feedback": "要让新的贡献等于4c，取2d即可。",
       "transfer": false,
@@ -562040,7 +562040,7 @@
     {
       "id": "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change.q4",
       "topic": "math.svec-track-which-spatial-basis-coordinates-survive-a-single-basis-vector-change",
-      "prompt": "点P的向量在a、b、c下没有c分量。仅把c换成d=c+ka并保留a、b基向量。此点的三个系数怎样变？",
+      "prompt": "固定原点 O，向量 OP 在空间基底 (a,b,c) 下的第三个系数为零。令 d=c+ka，k 为实数。改用基底 (a,b,d) 后，三个系数怎样变化？",
       "hint": "这个向量原来的表示只用保留的a、b。",
       "feedback": "原表示在新基下仍然成立；系数唯一，因此无需改变。",
       "transfer": true,
@@ -562072,7 +562072,7 @@
     {
       "id": "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane.q2",
       "topic": "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane",
-      "prompt": "同一个非退化平行六面体中，底面对角线方向为a+b。上方平行面中对应两端都加了c。对应上面对角线的向量是什么？",
+      "prompt": "在平行六面体中，底面一条有向对角线的向量为 a+b。将起点、终点都平移向量 c 到上底面，按原来的顺序连接新起点与新终点。所得向量是什么？",
       "hint": "两端都平移了同一个c，求差时它会抵消。",
       "feedback": "方向向量的终减起同时抵消c，所以上下两条对应线同向且分处不同平行平面。",
       "transfer": false,
@@ -562104,7 +562104,7 @@
     {
       "id": "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane.q4",
       "topic": "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane",
-      "prompt": "两条空间线段的基底系数分别为(1,2,1)、(2,4,3)。忽略第三项后看起来方向成倍，能推出平行吗？",
+      "prompt": "两条空间直线的方向向量在同一组基底下的坐标分别为 (1,2,1) 和 (2,4,3)。仅看前两项成比例，能否判定两条直线平行？",
       "hint": "判断倍数关系必须使用三个对应分量。",
       "feedback": "若第二向量是第一的2倍，第三项应为2而实际为3，所以并不共线。",
       "transfer": true,
@@ -562392,9 +562392,9 @@
     {
       "id": "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement.q2",
       "topic": "math.svec-distinguish-changing-the-origin-from-changing-the-components-of-a-displacement",
-      "prompt": "保持每条轴的正向和单位，把原点移到另一顶点。箭头AB两端坐标都改变，它的坐标会改变吗？",
+      "prompt": "在空间直角坐标系中，把原点从长方体的一个顶点移到另一个顶点，三条坐标轴的方向和单位保持不变。固定两点 A、B，向量 AB 的坐标会改变吗？",
       "hint": "写出新的终点减起点。",
-      "feedback": "同一平移在坐标差里互相抵消，AB的三项位移保持。",
+      "feedback": "设新原点的原坐标为 h，A、B 的原坐标为 a、b。新坐标之差 (b−h)−(a−h)=b−a，所以位移向量的坐标不变。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -562836,9 +562836,9 @@
     {
       "id": "math.svec-identify-and-check-a-plane-by-a-normal-and-a-point-on-it.q2",
       "topic": "math.svec-identify-and-check-a-plane-by-a-normal-and-a-point-on-it",
-      "prompt": "平面x+2y−z=3，哪个点在面上？",
-      "hint": "逐个代入左端，找恰等于3的点。",
-      "feedback": "2+2−1=3，因此(2,1,1)满足方程。",
+      "prompt": "平面经过点 (3,0,0)，法向量为 (1,2,−1)。下列哪个点在这个平面上？",
+      "hint": "先把面内点与已知点的坐标作差，再与法向量做数量积。",
+      "feedback": "法向量与面内位移垂直，故 (x−3)+2y−z=0。代入 (2,1,1) 得 2+2−1=3，满足平面方程。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -563924,9 +563924,9 @@
     {
       "id": "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge.q2",
       "topic": "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge",
-      "prompt": "棱垂射线的方向为(1,0,0)和(−1,1,0)，该指定二面角是多少？",
+      "prompt": "在空间直角坐标系中，二面角的棱是 z 轴。从原点出发，在两个指定半平面内分别作垂直于棱的射线，方向向量为 (1,0,0) 和 (−1,1,0)。这个二面角是多少？",
       "hint": "不取点积的绝对值。",
-      "feedback": "归一化点积为−1/√2，故所选两半平面的实际开口角是135°。",
+      "feedback": "两个方向向量的数量积为 −1，模分别为 1 和 √2。夹角余弦为 −1/√2，所以开口是 135°。取绝对值会把指定的钝角换成 45°。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -563956,7 +563956,7 @@
     {
       "id": "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge.q4",
       "topic": "math.svec-recover-the-specified-dihedral-angle-by-projecting-inward-rays-perpendicular-to-the-edge",
-      "prompt": "为了判定二面角，有人从棱点取的“半平面内”样点也恰好落在棱上。这个样点为何无效？",
+      "prompt": "求二面角时，从棱上一点 O 指向一个半平面内的样点 P，再减去向量 OP 沿棱的投影。若 P 也在棱上，为什么无法用它确定该侧开口？",
       "hint": "必须在指定半平面内选一个离棱的点。",
       "feedback": "沿棱的向量减去沿棱投影恰好为零，无法辨认它朝向哪侧。",
       "transfer": true,
