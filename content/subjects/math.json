@@ -331987,6 +331987,144 @@
       "unlocks": "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias",
       "strength": "helpful",
       "reason": "试填“你是否了解并使用节水器具”时，了解却没用过的人无法直接作答。把了解程度和使用情况拆成两题，再请试填者检查选项能否覆盖自己的情况。"
+    },
+    {
+      "prerequisite": "physics.trace-a-ray-through-the-optical-center-of-a-thin-lens",
+      "unlocks": "math.recover-a-dilation-center-from-one-coordinate-pair-when-the-signed-factor-is-known",
+      "strength": "helpful",
+      "reason": "在薄透镜作图中，用同一物平面上的物点和对应实像点连线寻找光心。把倒立倍率记成负数，再用第二对点检验中心。"
+    },
+    {
+      "prerequisite": "math.conic-recover-the-distance-to-each-hyperbola-focus-on-a-chosen-branch-with-a-consistent-sign",
+      "unlocks": "physics.wave-interference-path-difference",
+      "strength": "helpful",
+      "reason": "把同相点波源放在两个焦点。先按所在分支分清远近，再把两条传播距离之差的绝对值与波长比较。"
+    },
+    {
+      "prerequisite": "physics.yue-required-one-equal-time-change",
+      "unlocks": "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size",
+      "strength": "helpful",
+      "reason": "匀加速直线运动中，连续等时段的位移成等差数列。每三段合成一段，按对应位置比较相邻两组的位移和，得到更长时间尺度下的等差关系。"
+    },
+    {
+      "prerequisite": "math.choose-balanced-three-way-weighing-when-one-piece-is-known-lighter",
+      "unlocks": "physics.suke9-upper-balance-relic",
+      "strength": "helpful",
+      "reason": "等臂天平两边各放一件，第三件留在外面。已知只有一件较轻时，平衡也提供信息，此时较轻件就在秤外。"
+    },
+    {
+      "prerequisite": "math.list-factor-pairs-for-equal-area-grid-rectangles",
+      "unlocks": "geography.measure-village-spacing-in-matched-northeast-terrain-windows",
+      "strength": "helpful",
+      "reason": "在同一比例尺下画面积相同的狭长框和近方形框。比较村落间距时还要留意框形，狭长框可能截断更多横向的邻近关系。"
+    },
+    {
+      "prerequisite": "physics.predict-hydrostatic-pressure-from-vertical-depth-and-liquid-density",
+      "unlocks": "math.bnu-horizontal-circle-width",
+      "strength": "helpful",
+      "reason": "横放的圆柱形水箱中，关于圆心上下对称的两条水平弦一样长。若只知道水面宽度，就不能唯一确定箱底的水深和水产生的压强。"
+    },
+    {
+      "prerequisite": "math.pep3b-equal-cover",
+      "unlocks": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "strength": "helpful",
+      "reason": "同样十二个方格可以排成三行四列或两行六列。读校园图时，分别换算两边的实际长度，再核对两块绿地是否等面积。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-section",
+      "unlocks": "geography.anchor-two-northeast-relief-profiles-to-map-transects",
+      "strength": "helpful",
+      "reason": "给地形模型作竖直切面前，先在底图上标出剖面线的两个端点。改变切面的位置或方向，剖面经过的山脊和河谷也会变化。"
+    },
+    {
+      "prerequisite": "math.check-shared-dimension-alignment-across-three-views",
+      "unlocks": "math.test-cube-view-feasibility-with-peak-witnesses",
+      "strength": "helpful",
+      "reason": "先对齐俯视图的行列与两个立面的宽度和深度，再找能同时实现两个方向最高值的占位格。"
+    },
+    {
+      "prerequisite": "math.counting-order-combination",
+      "unlocks": "math.count-count-group-quotas-by-multiplying-groupwise-combinations-and-summing-feasible-compositions",
+      "strength": "helpful",
+      "reason": "每一类只选成员而不排次序，所以各组先用组合数计数。固定配额时相乘，互斥的配额方案之间相加。"
+    },
+    {
+      "prerequisite": "math.diff-distinguish-local-peaks-and-valleys-from-global-extreme-values-by-comparing-their-heights",
+      "unlocks": "math.elective-find-a-two-variable-stationary-point-and-compare-interior-and-boundary-candidates",
+      "strength": "helpful",
+      "reason": "区间上的局部极值未必是全局极值。推广到有边界的平面区域时，还要把内部候选点的函数值与边界上的候选值比较。"
+    },
+    {
+      "prerequisite": "math.quadrants-axes-and-origin-by-coordinate-signs",
+      "unlocks": "math.trig-derive-half-angle-with-sign",
+      "strength": "helpful",
+      "reason": "开方前先把原角范围减半，在单位圆上确定半角终边的位置。横纵坐标的符号分别给出余弦和正弦的符号。"
+    },
+    {
+      "prerequisite": "math.pythagoras-right",
+      "unlocks": "math.complex-turn-a-complex-product-with-its-conjugate-into-a-squared-modulus",
+      "strength": "helpful",
+      "reason": "把实部和虚部看成坐标，原点到对应点的距离平方就是两坐标的平方和。这也解释了复数与其共轭的乘积为何非负。"
+    },
+    {
+      "prerequisite": "math.stats-read-sigma-limits-and-distribute-a-constant",
+      "unlocks": "math.seq-complete-an-inductive-sum-identity-by-adding-exactly-the-next-missing-term",
+      "strength": "helpful",
+      "reason": "把求和上限从 k 改到 k+1，展开末尾两项，才能判断归纳假设替换的是哪一段、还缺哪一项。"
+    },
+    {
+      "prerequisite": "math.similar-scale-area",
+      "unlocks": "math.construct-a-polygon-dilation-by-scaling-each-vertex-from-one-fixed-center",
+      "strength": "helpful",
+      "reason": "按同一中心放缩多边形时，检查对应边长度所用的是倍率的绝对值。不能把面积比直接用作顶点到中心的距离比。"
+    },
+    {
+      "prerequisite": "math.apply-product-formulas-for-near-round-number-arithmetic",
+      "unlocks": "math.preserve-the-double-cross-term-in-squares-of-radical-binomial-sums",
+      "strength": "helpful",
+      "reason": "把接近整十数的平方展开，偏差与整十数的乘积要计两次。把偏差换成根式时，两项交叉乘积仍须保留。"
+    },
+    {
+      "prerequisite": "math.axis-symmetry-criterion",
+      "unlocks": "math.complex-reflect-complex-conjugates-across-real-axis",
+      "strength": "helpful",
+      "reason": "把实轴当对称轴，连接两个共轭点。非实数对应的线段垂直于实轴且中点在实轴上，实数对应的点保持不动。"
+    },
+    {
+      "prerequisite": "math.axis-symmetry-criterion",
+      "unlocks": "math.complex-recover-components-from-complex-conjugate-sums-and-differences",
+      "strength": "helpful",
+      "reason": "实轴两侧镜像点的横坐标相同，纵坐标互为相反数。两点坐标相加时纵向抵消，相减时横向抵消。"
+    },
+    {
+      "prerequisite": "math.rotate-on-grid-center-direction-quarter-turn",
+      "unlocks": "math.complex-raise-a-polar-complex-number-to-an-integer-power",
+      "strength": "helpful",
+      "reason": "从沿正实轴的单位向量开始，连续逆时针旋转四次直角会回到起点。把每次转角换成给定辐角，就能追踪单位复数乘方后的方向。"
+    },
+    {
+      "prerequisite": "math.division-remainder",
+      "unlocks": "math.integer-division-trial-quotient-bounds",
+      "strength": "helpful",
+      "reason": "试商乘回后若剩余量仍够再分一整组，余数就没有小于除数，商还应调大。"
+    },
+    {
+      "prerequisite": "math.parallel-lines-constant-perpendicular-separation",
+      "unlocks": "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles",
+      "strength": "helpful",
+      "reason": "先找出唯一一组平行对边作为梯形的底，再检验两腰。两底之间的垂直距离处处相等，并不意味着两腰等长。"
+    },
+    {
+      "prerequisite": "math.plane-straight-lines-extend-before-classify",
+      "unlocks": "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden",
+      "strength": "helpful",
+      "reason": "一边被遮住时，先延长可见的两条对边判断是否平行。若延长后相交，就可以排除所有要求这两边平行的图形。"
+    },
+    {
+      "prerequisite": "math.direct-proportion-invariant-quotient",
+      "unlocks": "physics.verify-transformer-turn-ratio-by-pairing-measured-ac-terminal-voltages",
+      "strength": "helpful",
+      "reason": "理想变压器匝数比不变时，两侧电压有效值的比应保持不变。先统一比值的分子和分母对应哪一侧，再比较不同记录。"
     }
   ],
   "questions": [

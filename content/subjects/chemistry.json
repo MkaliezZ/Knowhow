@@ -101195,6 +101195,12 @@
       "unlocks": "chemistry.interpret-school-air-sensor-data-with-colocation-time-and-pollutant-scope",
       "strength": "helpful",
       "reason": "把按月份和监测口径对齐的办法用于校园记录。先确认两组数据覆盖同一时段和同一指标，再判断地点差异能否解释读数差别。"
+    },
+    {
+      "prerequisite": "biology.cell-carbohydrate-linkages-and-role",
+      "unlocks": "chemistry.validate-sugar-property-results-by-tracing-original-and-hydrolyzed-samples-with-matched-controls",
+      "strength": "helpful",
+      "reason": "比较糖类时把原有连接方式和水解后的组成分两栏记录。水解后出现相同的单糖，不能倒推出原有的连接方式相同。"
     }
   ],
   "questions": [
