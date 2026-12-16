@@ -193120,6 +193120,42 @@
       "unlocks": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
       "strength": "helpful",
       "reason": "把辩论发言写成纪要时，保留 will 和 may 的区别，分别记录已经确定的程序与可能发生的效果。"
+    },
+    {
+      "prerequisite": "english.modals-certainty-evidence",
+      "unlocks": "english.mandative-subjunctive-distinguish-proposed-action-from-factual-inference",
+      "strength": "helpful",
+      "reason": "先用 may 和 appears 区分推测与确认，再判断要求提交、检查或免除费用的句子能否证明行动已经完成。"
+    },
+    {
+      "prerequisite": "chinese.five-four-grid-r360-if-clue",
+      "unlocks": "english.hypothetical-present-future-contrast-open-condition",
+      "strength": "helpful",
+      "reason": "先把“倘若”引出的设想和已经发生的事分开，再对读英语中设想的方案和满足条件后将采取的行动。"
+    },
+    {
+      "prerequisite": "chinese.eight-lower-travel-explain-a-counterfactual-ending-without-treating-luck-as-a-rule",
+      "unlocks": "english.past-counterfactual-and-mixed-result-time",
+      "strength": "helpful",
+      "reason": "先在游记结尾区分真实经历和想象的另一种结果，再用英语反事实条件句核对过去的条件与今天的影响。"
+    },
+    {
+      "prerequisite": "chinese.contrast-versus-cause",
+      "unlocks": "english.implicit-cohesion-infer-turn-without-explicit-connective",
+      "strength": "helpful",
+      "reason": "先判断后句是在修正预期还是说明原因，再看英文中每单包装减少与总废物增加能否并存。"
+    },
+    {
+      "prerequisite": "chinese.turn-next-panel",
+      "unlocks": "english.locative-fronting-discover-full-inversion-and-sensitive-pronouns",
+      "strength": "helpful",
+      "reason": "用方位词标出观察位置，再读英语地点倒装句，按先出现的方位和后出现的物件还原空间关系。"
+    },
+    {
+      "prerequisite": "english.negative-fronting-inversion-limit-trigger-and-scope",
+      "unlocks": "english.locative-fronting-discover-full-inversion-and-sensitive-pronouns",
+      "strength": "helpful",
+      "reason": "比较否定状语前置和地点状语前置，辨认助动词移到主语前与整个谓语移到名词主语前的区别。"
     }
   ],
   "questions": [
@@ -199315,15 +199351,15 @@
     {
       "id": "english.negative-fronting-inversion-limit-trigger-and-scope.q4",
       "topic": "english.negative-fronting-inversion-limit-trigger-and-scope",
-      "prompt": "“No guest entered before the guard checked the list.” 哪项显式强调没有访客在此时间前进入，并准确保留门卫的动作？",
+      "prompt": "“No guest entered before the guard checked the list.” 哪项把否定时间状语前置，强调核对名单前无人进入，且不推断核对后是否有人进入？",
       "hint": "保留谁进入、谁核对。",
-      "feedback": "倒装令否定条件突出，两个动作的角色保持原样。",
+      "feedback": "倒装令否定条件突出，两个动作的角色保持原样。 前置的是时间限制，主句用 did 加动词原形。核对后是否有人进入，原句没有交代。",
       "type": "choice",
       "transfer": true,
       "options": [
-        "Under no circumstances did any guest enter before the guard checked the list.",
-        "Under no circumstances did the guard check whether any guest had entered.",
-        "Never did any guest guard a list before the entrance closed."
+        "At no time before the guard checked the list did any guest enter.",
+        "Only after the guard checked the list did all the guests enter.",
+        "Never did the guard check the list before guests entered."
       ],
       "correct": 0
     },
@@ -199345,15 +199381,15 @@
     {
       "id": "english.locative-fronting-discover-full-inversion-and-sensitive-pronouns.q2",
       "topic": "english.locative-fronting-discover-full-inversion-and-sensitive-pronouns",
-      "prompt": "“Around the corner came a bus.” 读者先知道什么？",
+      "prompt": "“Around the corner came a bus.” 按原句信息出现的顺序，读者在识别车辆之前先获得什么线索？",
       "hint": "观察成分的引入次序。",
-      "feedback": "句子先提供位置，再出现车辆。",
+      "feedback": "句子先提供位置，再出现车辆。 正常语序是 A bus came around the corner。方位短语前置，车辆作为新信息最后出现。",
       "type": "choice",
       "transfer": false,
       "options": [
         "From which direction it appeared.",
-        "Why every bus stopped running.",
-        "How many people had already left."
+        "Which vehicle was approaching.",
+        "Where the vehicle would stop next."
       ],
       "correct": 0
     },
@@ -199405,15 +199441,15 @@
     {
       "id": "english.cleft-focus-correct-person-time-or-cause-without-new-claim.q2",
       "topic": "english.cleft-focus-correct-person-time-or-cause-without-new-claim",
-      "prompt": "“It was the missing date that worried the editor.” 哪项已进入讨论，句子在说明其来源？",
+      "prompt": "“Why was the editor worried?” “It was the missing date that worried the editor.” 问句已经给出了哪项信息？",
       "hint": "强调词组填入 worried 的原因。",
-      "feedback": "编辑的担心是背景，缺日期是被强调的诱因。",
+      "feedback": "编辑的担心是背景，缺日期是被强调的诱因。 问句先给出编辑担心这一背景，答句把原因聚焦在缺失的日期上。",
       "type": "choice",
       "transfer": false,
       "options": [
-        "A date that has been found.",
+        "The absence of a date.",
         "The editor's concern.",
-        "The printer's address."
+        "The reason why the date was left out."
       ],
       "correct": 1
     },
@@ -199705,15 +199741,15 @@
     {
       "id": "english.implicit-cohesion-infer-turn-without-explicit-connective.q2",
       "topic": "english.implicit-cohesion-infer-turn-without-explicit-connective",
-      "prompt": "“The small guide took only ten minutes to read. It also included a one-page index.” 隐含什么关系？",
+      "prompt": "“The small guide took only ten minutes to read. It also included a one-page index.” also 明示哪种关系？删去它，后句仍可按哪种关系理解？",
       "hint": "两项信息能同时成立吗？",
-      "feedback": "后句补充特征，没有否定前句。",
+      "feedback": "后句补充特征，没有否定前句。 also 明示补充关系。删去它后，读者仍能从两句都介绍同一本指南推断这层关系。",
       "type": "choice",
       "transfer": false,
       "options": [
         "An additional feature of the guide is provided.",
-        "The index overturns the stated reading time.",
-        "The reading time is proved by the index alone."
+        "The second sentence explains why the guide took exactly ten minutes to read.",
+        "The second sentence corrects an earlier claim that the guide lacked an index."
       ],
       "correct": 0
     },
@@ -212847,15 +212883,15 @@
     {
       "id": "english.negative-fronting-inversion-limit-trigger-and-scope.advanced-usage-05",
       "topic": "english.negative-fronting-inversion-limit-trigger-and-scope",
-      "prompt": "“Scarcely had the speaker finished when a discrepancy became apparent. Neither detail was discussed beforehand.” 要按时间先后改写，哪项准确？",
+      "prompt": "“Scarcely had the speaker finished when a discrepancy became apparent. The discrepancy had not been discussed beforehand.” 要按时间先后改写，哪项准确？",
       "hint": "看倒装结构表达的紧接关系，以及 earlier 的否定范围。",
-      "feedback": "scarcely 可表刚刚或几乎没有，beforehand 表事先。",
+      "feedback": "scarcely 可表刚刚或几乎没有，beforehand 表事先。 Scarcely had ... when ... 表示前一动作刚完成，后一情况随即出现。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The speaker saw the discrepancy well before finishing because scarcely means much earlier.",
+        "The disagreement was discussed before the talk but became clear only after the speaker finished.",
         "The disagreement in the facts became apparent just after the speaker finished. It had not previously been discussed.",
-        "Beforehand describes the next meeting after the speaker finished."
+        "The speaker finished in response to a disagreement that had already become clear."
       ],
       "correct": 1
     },
@@ -212967,15 +213003,15 @@
     {
       "id": "english.hypothetical-present-future-contrast-open-condition.advanced-usage-02",
       "topic": "english.hypothetical-present-future-contrast-open-condition",
-      "prompt": "“If equipment were scarce, the team would use a contingency plan. If today's stocktake confirms a shortage, it will notify the team first.” 怎样区分计划类型？",
+      "prompt": "“If equipment were scarce, the team would use a contingency plan. If today's stocktake confirms a shortage, the store manager will notify the team first.” 怎样区分计划类型？",
       "hint": "找假设困难的后备方案和当前要做的盘点。",
-      "feedback": "contingency 指可能发生的意外情况，stocktake 指盘点。",
+      "feedback": "contingency 指可能发生的意外情况，stocktake 指盘点。 were 搭配 would 表设想，confirms 搭配 will 说明盘点结果触发的行动。",
       "transfer": true,
       "type": "choice",
       "options": [
         "One statement describes a plan for a possible difficulty. The other is an actual decision rule tied to today's inventory check.",
-        "Both statements claim a contingency has already supplied additional equipment.",
-        "The stocktake is a report about tomorrow that can never trigger a decision today."
+        "The manager has confirmed a shortage and the team is already following the contingency plan.",
+        "The inventory check is imaginary, while the shortage is an established fact."
       ],
       "correct": 0
     },
@@ -212997,15 +213033,15 @@
     {
       "id": "english.hypothetical-present-future-contrast-open-condition.advanced-usage-04",
       "topic": "english.hypothetical-present-future-contrast-open-condition",
-      "prompt": "“The opening time is subject to checks. If the inspection clears the room, we will open it. Without the inspection, opening would be speculative.” 哪个通告最忠实？",
+      "prompt": "“The opening time is subject to checks. If the inspection clears the room, we will open it. Without the inspection, any proposed opening time would be speculative.” 哪个通告最忠实？",
       "hint": "明确条件和当前的推测程度。",
-      "feedback": "subject to 表以……为条件或受……约束，speculative 表基于推测的。",
+      "feedback": "subject to 表以……为条件或受……约束，speculative 表基于推测的。 开放以检查通过为条件，原文没有承诺具体时间。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Open immediately because subject to means already confirmed.",
-        "Preserve the real opening condition and describe an unverified date only as a possibility.",
-        "Speculative declares a firm plan with no uncertainty about the inspection."
+        "Announce that the room will open as soon as the inspection begins.",
+        "Opening depends on passing the inspection. No opening time has been confirmed.",
+        "Report that the inspection has failed and the room will stay closed."
       ],
       "correct": 1
     },
@@ -213057,15 +213093,15 @@
     {
       "id": "english.past-counterfactual-and-mixed-result-time.advanced-usage-04",
       "topic": "english.past-counterfactual-and-mixed-result-time",
-      "prompt": "“‘Had the edit been circulated, an unnecessary delay might not have ensued.’ The draft circulated only after the delay began.” 哪句还原时序？",
+      "prompt": "“‘Had the edit been circulated in time, an unnecessary delay might not have ensued.’ The draft circulated only after the delay began.” 哪句还原时序？",
       "hint": "把倒装条件改回 if，再比较真实和假想时序。",
-      "feedback": "ensue 指接着发生。",
+      "feedback": "ensue 指接着发生。 Had the edit ... 相当于 If the edit had ...。实际上分发晚于延误开始，might 只说明提前分发有可能避免延误。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "The edit was shared early and the delay followed before any mention of it.",
+        "The edit was shared before the delay, which proves that earlier circulation made no difference.",
         "The actual distribution happened late. The counterfactual suggests the delay might not have followed earlier sharing.",
-        "Ensue means come before, so the draft always followed the delay in the imagined case too."
+        "Earlier distribution would certainly have prevented the delay because the writer uses might."
       ],
       "correct": 1
     },
@@ -213087,14 +213123,14 @@
     {
       "id": "english.mandative-subjunctive-distinguish-proposed-action-from-factual-inference.advanced-usage-02",
       "topic": "english.mandative-subjunctive-distinguish-proposed-action-from-factual-inference",
-      "prompt": "“The committee recommends that the centre adopt a protocol for verifying names. The group courier says current procedures remain unchanged.” 怎样登记办理？",
+      "prompt": "“The committee recommends that the centre adopt a protocol for verifying names. The centre manager says current procedures remain unchanged.” 怎样登记办理？",
       "hint": "对应建议采用的程序与当前状态。",
-      "feedback": "protocol 在题中指正规的流程或规则。",
+      "feedback": "protocol 在题中指正规的流程或规则。 recommend 后的 adopt 表建议，remain unchanged 说明现行程序尚未改变。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "The recommendation establishes that the new protocol is already followed by every courier.",
-        "A protocol is the courier's payment, and no process was proposed.",
+        "The centre has adopted the proposed checks and now follows the new protocol.",
+        "The manager rejected the recommendation because the current process is still in use.",
         "A formal process is being proposed. The current process remains in use."
       ],
       "correct": 2
@@ -214647,14 +214683,14 @@
     {
       "id": "english.implicit-cohesion-infer-turn-without-explicit-connective.advanced-usage-06",
       "topic": "english.implicit-cohesion-infer-turn-without-explicit-connective",
-      "prompt": "“The north entrance was open all summer. Scaffolding surrounded it in September.” 哪项解释两句话的隐含关系？",
+      "prompt": "“The north entrance was open all summer. Scaffolding surrounded it in September, with no closure notice in the record.” 哪项解释两句话的隐含关系？",
       "hint": "找季节变化和新搭设结构对原预期的作用。",
-      "feedback": "scaffolding 指脚手架。",
+      "feedback": "scaffolding 指脚手架。 脚手架提示通行情况可能改变，不能直接推出入口已关闭。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Scaffolding proves the entrance was open without any restrictions in September.",
-        "Both sentences refer to the same earlier stage before the temporary structure appeared.",
+        "The September work proves that the entrance had been closed throughout the summer.",
+        "The record confirms that nobody could enter through the north entrance in September.",
         "The second gives a later physical change that may interrupt the earlier access pattern."
       ],
       "correct": 2
@@ -216132,15 +216168,15 @@
     {
       "id": "english.locative-fronting-discover-full-inversion-and-sensitive-pronouns.advanced-usage-05",
       "topic": "english.locative-fronting-discover-full-inversion-and-sensitive-pronouns",
-      "prompt": "“Over the stall hung an awning. Beside it stood a coat rack near a recessed doorway.” 哪项是能据此画图的改写？",
+      "prompt": "“Over the stall hung an awning. Beside the stall stood a coat rack near a recessed doorway.” 哪项是能据此画图的改写？",
       "hint": "按遮篷与挂衣架分别定位倒装主语。",
-      "feedback": "awning 指篷布或遮棚，coat rack 指衣帽架。",
+      "feedback": "awning 指篷布或遮棚，coat rack 指衣帽架。 两处方位都以摊位为参照，遮篷在上方，衣架在旁边。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The coat rack hung above the stall and the awning supported the building from below.",
-        "A covering hung over the stall. The coat rack stood next to it near the set-back door.",
-        "An awning is a storage rack, so both phrases show exactly the same object."
+        "The coat rack stood under the doorway and the stall was above the awning.",
+        "An awning hung over the stall. The coat rack stood beside the stall near the recessed doorway.",
+        "The awning hung over the recessed doorway and the coat rack stood inside the stall."
       ],
       "correct": 1
     },
@@ -216177,15 +216213,15 @@
     {
       "id": "english.cleft-focus-correct-person-time-or-cause-without-new-claim.advanced-usage-05",
       "topic": "english.cleft-focus-correct-person-time-or-cause-without-new-claim",
-      "prompt": "“‘It was the discrepancy in the consent form that the secretary flagged.’ Another note claims he flagged the name on the invitation.” 怎样记录被指出的问题？",
+      "prompt": "“‘It was the discrepancy in the consent form that the secretary flagged.’ Another note claims he flagged the name on the invitation.” 两份记录没有标明日期，怎样保留第一句的强调焦点和记录间的分歧？",
       "hint": "确定被指出的位置，再判断 flag 的动作意义。",
-      "feedback": "consent 指同意或许可，flag 在这里指提请注意。",
+      "feedback": "consent 指同意或许可，flag 在这里指提请注意。 第一句突出同意书的差异，另一份记录提到邀请函上的姓名。没有日期就不能断言哪份记录更晚。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The secretary consented to a new invitation and attached a physical flag to the envelope.",
-        "Both statements say the same form was republished after approval.",
-        "The later statement puts emphasis on the problem in the permission form. Flag means draw attention to it for review."
+        "The two records agree that the secretary flagged a name on the invitation.",
+        "The invitation note supersedes the consent form account because it was written later.",
+        "The first account highlights a discrepancy in the consent form. The other identifies a name on the invitation instead."
       ],
       "correct": 2
     },
@@ -216222,15 +216258,15 @@
     {
       "id": "english.hypothetical-present-future-contrast-open-condition.advanced-usage-06",
       "topic": "english.hypothetical-present-future-contrast-open-condition",
-      "prompt": "“If every session had an empty slot, we could forgo a waiting list. If one slot actually opens, we will offer it to the first person on the list.” 选有依据的安排。",
+      "prompt": "“If every session had an empty slot, we could forgo a waiting list. If one slot actually opens tomorrow, we will offer it to the first person on the list.” 选有依据的安排。",
       "hint": "区分放弃名单的设想和实际空位出现时的行动。",
-      "feedback": "forgo 指放弃或不用某物。",
+      "feedback": "forgo 指放弃或不用某物。 every session 的设想与明天出现一个空位的安排适用范围不同。",
       "transfer": true,
       "type": "choice",
       "options": [
         "Removing the list is hypothetical. Offering one real opening follows a separate future condition.",
-        "Forgo means shorten every list immediately because an opening already happened.",
-        "If actually opens confirms consent from everyone on the list in advance."
+        "Cancel the entire waiting list if a single place becomes available tomorrow.",
+        "Announce that every session already has space and the first person has been admitted."
       ],
       "correct": 0
     },
@@ -216327,15 +216363,15 @@
     {
       "id": "english.mandative-subjunctive-distinguish-proposed-action-from-factual-inference.advanced-usage-06",
       "topic": "english.mandative-subjunctive-distinguish-proposed-action-from-factual-inference",
-      "prompt": "“The committee requires that a visitor be exempt from the fee if the card is accepted. A subsequent note says the card appears to be valid.” 如何判断是否已经免除费用？",
+      "prompt": "“The committee requires that a visitor be exempt from the fee if the card is accepted by the registration desk. A subsequent note says the card appears to be valid.” 如何判断是否已经免除费用？",
       "hint": "看免除条款的前提和后来话语的确定程度。",
-      "feedback": "exempt 表免除某项要求或费用。",
+      "feedback": "exempt 表免除某项要求或费用。 看似有效不等于登记台已经接受，不能据此宣布已免除费用。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "The visitor must pay twice because exempt means subject to added fees.",
+        "The note confirms that the visitor has already been granted the exemption.",
         "The fee exclusion is conditional. The note suggests validity but does not state that the card has been accepted.",
-        "The impression of validity is itself a completed waiver in every process."
+        "The desk must waive the fee for every visitor, whether or not a card is accepted."
       ],
       "correct": 1
     },
@@ -216807,14 +216843,14 @@
     {
       "id": "english.implicit-cohesion-infer-turn-without-explicit-connective.advanced-usage-14",
       "topic": "english.implicit-cohesion-infer-turn-without-explicit-connective",
-      "prompt": "“The index shows less packaging per order. The report does not say fewer orders were placed, and its waste total rose.” 哪项解释几个指标可能同时成立？",
+      "prompt": "“The index shows less packaging by weight per order. The report does not say fewer orders were placed, and its waste total rose.” 哪项解释几个指标可能同时成立？",
       "hint": "区分每单位和总量，核对可能还有哪些来源。",
-      "feedback": "packaging 指包装材料或包装方式，index 指指数或用于衡量的指标。",
+      "feedback": "packaging 指包装材料或包装方式，index 指指数或用于衡量的指标。 例如每单从 10 克降到 8 克，订单从 100 单增至 150 单，包装总量仍会从 1000 克增至 1200 克。这只是一种可能。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Packaging per order is total waste, so the reported rise must be numerically impossible.",
-        "An index always measures the whole physical volume and cannot be per order.",
+        "Lower packaging weight per order proves that total waste fell, regardless of the number of orders.",
+        "The rise in total waste proves that each order used more packaging than before.",
         "Less wrapping per order can coexist with higher total waste. Check the total number of orders and other waste sources."
       ],
       "correct": 2
@@ -218592,15 +218628,15 @@
     {
       "id": "english.negative-fronting-inversion-limit-trigger-and-scope.advanced-usage-10",
       "topic": "english.negative-fronting-inversion-limit-trigger-and-scope",
-      "prompt": "“Only when an imminent closure was confirmed did the staff issue a new designation for the meeting point.” 哪项还原时间与标注？",
+      "prompt": "“Only when an imminent closure was confirmed did the staff issue a new designation for the same meeting point.” 哪项还原时间与标注？",
       "hint": "先标即将发生的情况，再排新指定地点的时序。",
-      "feedback": "imminent 表即将发生，designation 指指定或标示。",
+      "feedback": "imminent 表即将发生，designation 指指定或标示。 Only when 限定发出新标示的前提。标示改变不等于地点搬迁。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "The closure was confirmed as about to happen before a new meeting point was assigned.",
-        "The meeting point was assigned before any confirmation, because imminent names a distant possibility.",
-        "Designation means the date the closure physically ended."
+        "Staff issued a new label for the same meeting point only after confirming that closure was near.",
+        "The meeting point moved as soon as the closure was confirmed.",
+        "The staff changed the label before receiving confirmation of the closure."
       ],
       "correct": 0
     },
@@ -218682,15 +218718,15 @@
     {
       "id": "english.cleft-focus-correct-person-time-or-cause-without-new-claim.advanced-usage-07",
       "topic": "english.cleft-focus-correct-person-time-or-cause-without-new-claim",
-      "prompt": "“‘It was the extraneous detail about the wall colour that we deleted.’ What is the editor correcting?”",
+      "prompt": "“‘It was the extraneous detail about the wall colour that we deleted.’” 编辑强调删去的是什么？",
       "hint": "确认被删的是题外细节。",
-      "feedback": "extraneous 表无关的或额外的。",
+      "feedback": "extraneous 表无关的或额外的。 把 It was ... that 去掉，可还原为 We deleted the extraneous detail about the wall colour。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Extraneous means the editor has confirmed the new wall colour independently.",
-        "The choice of a new colour deleted every key finding in the source.",
-        "The removal concerned an irrelevant detail, not a key date or location in the note."
+        "The editor removed the instruction to repaint the wall.",
+        "The editor changed the colour named in the description.",
+        "The editor removed an irrelevant detail about the colour of the wall."
       ],
       "correct": 2
     },
@@ -218772,14 +218808,14 @@
     {
       "id": "english.past-counterfactual-and-mixed-result-time.advanced-usage-08",
       "topic": "english.past-counterfactual-and-mixed-result-time",
-      "prompt": "“Had the photocopy remained intact, the historian might still consult it today. The actual copy was damaged in storage.” 哪项准确把过去假设接到现在？",
+      "prompt": "“Had the photocopy remained intact during storage, the historian might still consult it today. The actual copy was damaged in storage.” 哪项准确把过去假设接到现在？",
       "hint": "区分可能的完整状态、过去破损及现在能否使用。",
-      "feedback": "intact 表完好无损。",
+      "feedback": "intact 表完好无损。 过去完成时标出未实现的保存条件，today 指明可能查阅的时间是现在。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "The intact copy is still available because had remained verifies its state today.",
-        "Intact means partly lost, so the historian consulted all missing pages.",
+        "The historian consulted the intact copy before it was damaged, as the sentence confirms.",
+        "The copy is intact today, but the historian might damage it during consultation.",
         "A complete undamaged copy would make present consultation possible. The damage is the recorded past event."
       ],
       "correct": 2
@@ -218847,15 +218883,15 @@
     {
       "id": "english.mandative-subjunctive-distinguish-proposed-action-from-factual-inference.advanced-usage-11",
       "topic": "english.mandative-subjunctive-distinguish-proposed-action-from-factual-inference",
-      "prompt": "“The invitation requests that the wording be kept succinct, lest readers miss a stringent entry condition. A draft merely suggests the condition may discourage some visitors.” 哪项保留语气？",
+      "prompt": "“The invitation editor requests that the wording be kept succinct, lest readers miss a stringent entry condition. A draft merely suggests the condition may discourage some visitors.” 哪项保留语气？",
       "hint": "辨别“以免”引出的预防目的和后来关于效果的推断。",
-      "feedback": "lest 表以免，stringent 表严格。",
+      "feedback": "lest 表以免，stringent 表严格。 lest 引出希望避免的情况，may 表示可能影响，原文没有报告实际效果。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "Lest reports an event already completed and proves all visitors missed the condition.",
-        "The requested wording helps prevent readers overlooking a strict requirement. The predicted effect remains uncertain.",
-        "Stringent means optional, so the draft guarantees every visitor will attend."
+        "The draft confirms that visitors stayed away because they read the condition.",
+        "The editor asks for concise wording so readers will notice the strict condition. Its effect on attendance is uncertain.",
+        "The editor wants to remove the entry condition so that the invitation can be shorter."
       ],
       "correct": 1
     },
