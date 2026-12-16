@@ -2,9 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R462 · Practice review and paths across nine subjects
+## R463 · Practice review and paths across nine subjects
 
-R461–R462 linked 178 existing [English exercises](content/standards/english.json) in Grades 3–6 to curriculum outcomes. This revision adds 101 questions across 36 outcomes. For example, students distinguish a visit with no butterflies seen from a day with no visit.
+R461–R463 linked 251 existing [English exercises](content/standards/english.json) in Grades 3–6 to curriculum outcomes. This revision adds 73 questions across 23 outcomes. Four proofreading items check whether learners can spot errors such as missing spaces. Assess actual writing with student work samples.
 
 R458–R460 linked 396 existing [primary and junior math](content/standards/math.json) exercises to 129 outcomes. This revision adds 113 primary and 28 junior questions across 53 outcomes. For example, students combine two groups of different sizes by reconstructing each total from the group mean and size before dividing the combined score by the total number of students.
 
@@ -18,7 +18,7 @@ Fourteen new links connect math and physics. For example, test proportionality i
 
 [Nine additional Grade 2 math exercise groups](content/textbooks/math-pep-two-lower-r447.md) give 13 existing questions their first textbook page links. Continue using the R446 practice bank.
 
-In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 10,117 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 3,829 questions await review. Curriculum alignment does not establish a textbook page.
+In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 10,190 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 3,756 questions await review. Curriculum alignment does not establish a textbook page.
 
 [Eight new biology questions](content/standards/biology.md) cover evidence in reports and food safety claims. Three citations now point to PDF page 58 of the EPA guide for the definition of a non-detect.
 
