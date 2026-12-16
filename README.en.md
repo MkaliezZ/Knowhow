@@ -2,9 +2,13 @@
 
 [简体中文](README.md) · English
 
-## R436 · Practice review and paths across nine subjects
+## R437 · Practice review and paths across nine subjects
 
-Four new geography links cover drought timing, stellar altitude, satellite reception and seabed habitats. All 26 geography topics in the source review now link directly to another core subject. The new `review-pairs.csv` lists 111 exercise groups for 99 pending source checks. Match topic, edition and volume with `practice-review.csv`, then look up both question types in the R435 practice bank. The recorded exercise locations do not establish page matches.
+The new `geography/practice.csv` covers four junior and five senior PEP geography volumes. Its 1,198 exercise groups link 977 topics to 2,262 distinct questions at 1,030 positions, including 11 chapter openers and two unnumbered maps. Export checks book identifiers, electronic page offsets and sequence gaps. These checks do not establish complete coverage of the concepts on each page.
+
+Four original biology questions draw on the [elective module guidance](content/standards/biology.md). Page 37 supports comparing research outcomes across groups, and page 45 introduces stimulus and response through language tasks.
+
+Four new geography links cover drought timing, stellar altitude, satellite reception and seabed habitats. All 26 geography topics in the source review now link directly to another core subject. The new `review-pairs.csv` lists 109 exercise groups for 97 pending source checks. Match topic, edition and volume with `practice-review.csv`, then look up both question types in the R437 practice bank. The recorded exercise locations do not establish page matches.
 
 The history/senior-practice.csv index lists 1,669 distinct exercises for 101 numbered lessons and five activity lessons across five senior history books. Two further questions based on a UN document appear in history/senior-supplements.csv. The governance volume adds 82 questions, with paired exercises on all 112 pages.
 
@@ -16,7 +20,7 @@ Sixty-eight new links in Chinese, English and civics connect 1,049 previously se
 
 Run `python tests/export_core_practice.py . practice.zip` to build the separate practice bank (about 712 MiB). Extract before use and import CSV fields as text to preserve fractions and leading zeros. Match topic IDs with topics.csv from the graph archive and use question IDs to look up answers.
 
-- `student/` contains subject sheets with 129,053 multiple-choice, 10,974 short-answer and 10,473 numerical questions. Keep the figures and audio directories with the sheets.
+- `student/` contains subject sheets with 129,057 multiple-choice, 10,974 short-answer and 10,473 numerical questions. Keep the figures and audio directories with the sheets.
 - `teacher/` provides keys, acceptable forms or numeric tolerances, hints and explanations. IDs may suggest concepts, so renumber questions before formal assessment.
 - `summary.csv` lists subject totals. The bank includes 1,389 SVG figures and 3,767 WAV files for 3,819 audio questions. It excludes 14 previews.
 
@@ -36,7 +40,7 @@ Thirteen new links connect chemistry, geography and history to other subjects. T
 
 All 34 registered topics in the new PEP Grade 6 English second semester volume have both an English link and a direct link to another core subject. Six new links cover communication, inquiry, cards, personal information, camp retelling and listening for programme details. The 20 page gaps remain open.
 
-The nine-subject archive includes `practice-review.csv` with 99 source gaps across 95 topics. Of these, 89 lack a navigable page and 10 have a page without a paired exercise. The sources include 21 textbook entries, 4 standards entries and 74 supplementary entries. Each row lists a location and question IDs for the same topic in another source. Check grade suitability before use. Additional foreign languages are deferred.
+The nine-subject archive includes `practice-review.csv` with 97 source gaps across 93 topics. Of these, 89 lack a navigable page and 8 have a page without a paired exercise. The sources include 21 textbook entries, 2 standards entries and 74 supplementary entries. Each row lists a location and question IDs for the same topic in another source. Check grade suitability before use. Additional foreign languages are deferred.
 
 The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,754 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
 
@@ -52,7 +56,7 @@ R415 adds 37 questions across 20 topics in math, civics, geography and biology. 
 
 All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
 
-The nine subjects have 150,500 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 185,921 diagnostic questions and 73,118 links. See the [coverage tables](content/standards/STATUS.md).
+The nine subjects have 150,504 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 185,925 diagnostic questions and 73,122 links. See the [coverage tables](content/standards/STATUS.md).
 
 `python tests/export_core_nine.py . core-nine.zip`
 

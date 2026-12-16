@@ -193,6 +193,48 @@ def practice_review(topics):
 gaps = practice_review(t)
 
 
+def geography_pages(table):
+    volumes = {
+        '七年级上册': ('4d045a6b-46f3-42de-9c91-89bc443cbeff', 122),
+        '七年级下册': ('8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac', 118),
+        '八年级上册': ('4e916d49-8495-4606-9a97-672ba6489eb8', 124),
+        '八年级下册': ('f02521c3-69db-4125-ab18-16e2232863ea', 111),
+        '必修第一册': ('e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c', 124),
+        '必修第二册': ('8452d2cf-1a23-4656-84b9-26616cbd2eff', 124),
+        '选择性必修1 自然地理基础': ('373d48bd-c1b4-4edd-b148-628713692ba3', 96),
+        '选择性必修2 区域发展': ('db7e6c9c-44b3-4818-96c6-ce81dabb3cc7', 93),
+        '选择性必修3 资源、环境与国家安全': ('f07377f5-2ced-4d59-a59d-fe3b37800ead', 118),
+    }
+    pages = collections.defaultdict(list)
+    for key, topic in t.items():
+        if topic['subject'] != '地理':
+            continue
+        for e in topic['editions']:
+            ids = e.get('diagnostic_questions', [])
+            if not ids or e['name'] not in ('人教版（2022年课标修订）', '人教版（普通高中）'):
+                continue
+            v = e['volume']
+            asset, last = volumes[v]
+            url = e['reference']
+            address = (re.fullmatch(r'https://jks-ai\.bdfz\.net/pdf/' + asset + r'#page=(\d+)', url)
+                       or re.fullmatch(r'https://r[123]-ndr\.ykt\.cbern\.com\.cn/edu_product/esp/assets/'
+                                       + asset + r'\.t/zh-CN/\d+/transcode/image/(\d+)\.jpg', url))
+            pos = re.search(r'(章首页序|册内序号)\s*(\d+)', e['location']) or re.search(r'(第)\s*(\d+)\s*页', e['location'])
+            if not address or not pos or int(pos[2]) + 5 != int(address[1]) or not 1 <= int(pos[2]) <= last:
+                raise ValueError(f'Geography page mismatch: {key} {v} {url}')
+            kind = {'第': '印刷页', '章首页序': '章首页序', '册内序号': '无页码附图'}[pos[1]]
+            pages[v].append([v, int(pos[2]), kind, int(address[1]), e['chapter'], key, topic['title'],
+                             url, *(' | '.join(i for i in ids if diagnostic_modes[i] == mode)
+                                    for mode in (False, True))])
+    rows = [['册次', '册内序号', '定位依据', '电子页', '栏目', '知识点编号', '知识点', '原页', '基础题号', '迁移题号']]
+    for v, (_, last) in volumes.items():
+        missing = set(range(1, last + 1)) - {r[1] for r in pages[v]}
+        if missing:
+            raise ValueError(f'Missing geography pages in {v}: {sorted(missing)}')
+        rows.extend(sorted(pages[v]))
+    table('geography/practice.csv', rows)
+
+
 def review_pairs():
     rows = [['学科', '知识点编号', '知识点', '待核版本', '待核册次', '缺项原因',
              '题组章节', '题组位置', '题组来源', '基础题号', '迁移题号']]
@@ -494,6 +536,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     senior_history(table)
     table('practice-review.csv', gaps)
     table('review-pairs.csv', review_pairs())
+    geography_pages(table)
     table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
     table('outcomes.csv', records)
@@ -514,7 +557,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。geography/practice.csv 按人教地理九册的册内序号列出题组，章首页序和无页码附图另标。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:

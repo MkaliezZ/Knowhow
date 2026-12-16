@@ -21600,8 +21600,12 @@
           "grade": 12,
           "unit": "学业发展基础",
           "chapter": "神经系统与疾病",
-          "location": "课标印刷第45页起。学校按条件开设，本资料配该模块的书面判读任务。",
-          "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=48"
+          "location": "课标印刷第45页（PDF第48页）· 神经系统的分析、综合与反应。用虚构语言任务比较输入与输出，不依据课堂表现判定疾病或脑区。",
+          "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=48",
+          "diagnostic_questions": [
+            "biology.regulation-cortical-language-task-dissociation-and-scope.module-p45-basic",
+            "biology.regulation-cortical-language-task-dissociation-and-scope.module-p45-transfer"
+          ]
         },
         {
           "name": "人教版（高中选修跨册阅读）",
@@ -34070,8 +34074,12 @@
           "grade": 12,
           "unit": "职业规划前瞻",
           "chapter": "生物制药",
-          "location": "课标印刷第37页起。学校按条件开设，本资料配该模块的书面判读任务。",
-          "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=40"
+          "location": "课标印刷第37页（PDF第40页）· 药物作用与研发案例。登记时间和分组均为题设，用于练习比较证据，不是课标所列的具体研究。",
+          "reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=40",
+          "diagnostic_questions": [
+            "biology.elective-read-registered-study-endpoint-and-comparator.module-p37-basic",
+            "biology.elective-read-registered-study-endpoint-and-comparator.module-p37-transfer"
+          ]
         },
         {
           "name": "人教版（高中选修跨册阅读）",
@@ -212758,6 +212766,70 @@
       "hint": "要求同一对象同时有两类关系。",
       "feedback": "乙虫对应两种线，甲虫只有取食记录。还没有证据说明甲虫也完成了传粉。",
       "transfer": true
+    },
+    {
+      "id": "biology.elective-read-registered-study-endpoint-and-comparator.module-p37-basic",
+      "topic": "biology.elective-read-registered-study-endpoint-and-comparator",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "药物研发案例课上，虚构项目事先约定比较甲、乙两组第六周达到目标的人数占各组的比例。哪份资料能直接用于这项比较？",
+      "options": [
+        "甲组研发经费与乙组经费",
+        "两组第六周的达标人数和各组总人数",
+        "两组中最早达标者的个人记录"
+      ],
+      "correct": 1,
+      "hint": "先写出每个比例的分子和分母。",
+      "feedback": "研发投入和个别记录都不能替代组内比例。两组在约定时间的达标人数分别除以本组总人数，才得到可比较的指标。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.elective-read-registered-study-endpoint-and-comparator.module-p37-transfer",
+      "topic": "biology.elective-read-registered-study-endpoint-and-comparator",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "模拟药物研发档案把“第六周甲乙两组达标率之差”列为主要指标。展板只写“甲组第三周达标率比第一周高”。评审应怎样修改展板？",
+      "options": [
+        "把标题改为甲组提前胜出",
+        "把周次删去只保留增幅",
+        "补报两组第六周达标率及差值，另列甲组的早期变化"
+      ],
+      "correct": 2,
+      "hint": "检查比较的是不同时间还是不同组。",
+      "feedback": "甲组自身的时间变化可以单列，却回答不了第六周的组间比较。即使数值都准确，也必须标清比较对象。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.regulation-cortical-language-task-dissociation-and-scope.module-p45-basic",
+      "topic": "biology.regulation-cortical-language-task-dissociation-and-scope",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "课堂模拟神经系统对信息的分析与反应。甲听到“圆形”能指对图卡，看到圆形却难以说出名称。记录直接支持哪项描述？",
+      "options": [
+        "听词选图成功，看图口头命名困难",
+        "甲不能辨认任何声音",
+        "甲无法做出指向动作"
+      ],
+      "correct": 0,
+      "hint": "分别写下每项任务接收什么信息、做什么动作。",
+      "feedback": "指对图卡说明这次听词选图成功。看图命名涉及另一条输入与表达路径，不能把一次困难推广到所有语言活动。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.regulation-cortical-language-task-dissociation-and-scope.module-p45-transfer",
+      "topic": "biology.regulation-cortical-language-task-dissociation-and-scope",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "模拟任务中，乙听到指令能选对图片，读同一句指令却选错。同学认为错在手部动作。哪项补充记录最能检验这种解释？",
+      "options": [
+        "改成听音乐并记录节奏",
+        "保持同一组图卡和指向动作，交替呈现语音与文字指令，记录多次结果",
+        "把文字换成语音，同时把指图改成口头回答"
+      ],
+      "correct": 1,
+      "hint": "要检查手部动作的解释，先让两种任务的动作相同。",
+      "feedback": "两种条件下都用相同动作，差别主要在信息输入。若差异稳定随输入变化，仅凭手部动作就解释不了结果，仍不能据此定位脑区。",
+      "textbook_only": true
     }
   ]
 }
