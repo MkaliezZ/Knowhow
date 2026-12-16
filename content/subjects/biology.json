@@ -106335,6 +106335,36 @@
       "unlocks": "biology.annelid-common-group",
       "strength": "helpful",
       "reason": "用蚯蚓与水蛭解释共同归类的依据时，逐例指出身体分节的证据。只写它们生活在什么地方，读者就看不出举例的目的。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-equal-bundles",
+      "unlocks": "biology.compound-microscope-total-magnification",
+      "strength": "helpful",
+      "reason": "把物镜倍率与目镜倍率的乘积写成总倍率，已知总倍率和一个因数时，用除法求另一个因数。"
+    },
+    {
+      "prerequisite": "math.distinguish-sample-size-from-representativeness",
+      "unlocks": "biology.germination-vigor-sample-rate",
+      "strength": "helpful",
+      "reason": "比较只多取上层种子和从不同位置随机取样，判断增加数量能否弥补遗漏下层种子造成的偏差。"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-compare-trend",
+      "unlocks": "biology.puberty-growth-curves-and-variation",
+      "strength": "helpful",
+      "reason": "在横轴时间间隔相同的折线图中比较身高增量，把某年身高与这一年的增长速度区分开。"
+    },
+    {
+      "prerequisite": "biology.germination-vigor-sample-rate",
+      "unlocks": "biology.mineral-nutrient-growth-control",
+      "strength": "helpful",
+      "reason": "先排查选取种子时的位置偏差，再检查两组幼苗的初始状态，判断能否把新叶差异归因于无机盐供应。"
+    },
+    {
+      "prerequisite": "biology.division-chromosome-copy-and-separate",
+      "unlocks": "biology.bacterial-binary-fission-evidence",
+      "strength": "helpful",
+      "reason": "对比普通植物体细胞和细菌的分裂示意图，找到遗传物质复制与分配的共同点，同时保留有无成形细胞核的区别。"
     }
   ],
   "questions": [
@@ -107882,15 +107912,15 @@
     {
       "id": "biology.division-chromosome-copy-and-separate.q4",
       "topic": "biology.division-chromosome-copy-and-separate",
-      "prompt": "一张说明图只画“原细胞的染色体分成两半”就宣称新细胞和原细胞数相同。图遗漏了什么？",
+      "prompt": "图中一个普通体细胞原有 6 条染色体。画图者把它们直接均分给两个子细胞，却在两个子细胞旁都标了 6 条。要解释正常分裂后的数量，图中漏画了什么？",
       "hint": "如果没增加副本，一套如何变成两套？",
-      "feedback": "补入复制步骤后，才能解释子细胞各获相同数目。",
+      "feedback": "直接把原有的 6 条均分只能得到每份 3 条。正常分裂前遗传物质先复制，随后复制形成的两份分开，两个子细胞才能各有 6 条染色体。",
       "transfer": true,
       "type": "choice",
       "options": [
         "分配前有遗传物质复制的阶段",
-        "两个胞核先融合为一个的阶段",
-        "所有染色体先汇入一个子细胞的阶段"
+        "把原来的 6 条按长短排好再平均分配",
+        "分配前让细胞质体积增大一倍，遗传物质的量保持不变"
       ],
       "correct": 0
     },
@@ -108288,15 +108318,15 @@
     {
       "id": "biology.ciliate-directional-response-evidence.q4",
       "topic": "biology.ciliate-directional-response-evidence",
-      "prompt": "教学片里一个对象暂在右侧出现，片尾另外几只在左侧。怎样改进记录以比较方向性？",
+      "prompt": "草履虫教学片在两端标有甲、乙。开头有一只出现在甲端，片尾有另外几只出现在乙端。要判断移动是否偏向某一端，应怎样整理影像？",
       "hint": "运动趋势需用连续轨迹与多次观察。",
-      "feedback": "定向轨迹和可比重复可以避免把偶遇当作结论。",
+      "feedback": "两帧中的个体不同，无法用它们的位置差代替移动轨迹。应先记录同一个体的起点和移动方向，再比较多个可比片段。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只选出现得最晚的一帧",
+        "把开头和片尾的不同个体连成同一条轨迹",
         "记录每段中移动方向和起始位置，再合并多个可比试次",
-        "把没有拍到的方向也全部填为右方"
+        "只数片尾乙端的个体，用这个数代表所有向乙端移动的次数"
       ],
       "correct": 1
     },
@@ -109303,13 +109333,13 @@
     {
       "id": "biology.bacterial-binary-fission-evidence.q2",
       "topic": "biology.bacterial-binary-fission-evidence",
-      "prompt": "在细菌分裂示意中，遗传物质的复制有什么作用？",
+      "prompt": "课本示意图用一条曲线表示一个细菌的遗传物质。曲线先复制成两份，随后细胞一分为二。复制对形成两个子细胞有什么意义？",
       "hint": "每个新细胞需要有自己的遗传信息。",
-      "feedback": "复制可为两个子细胞分别提供一份对应信息。",
+      "feedback": "复制为两个子细胞分别获得遗传信息提供了条件。细胞变大本身不能说明已形成两个细胞。",
       "type": "choice",
       "options": [
-        "让细菌在每次分裂时都产生细胞核",
-        "让所有遗传信息只归其中一个",
+        "只增加原细胞的体积，不影响遗传信息的分配",
+        "让一个子细胞保留全部遗传信息，另一个只获得细胞质",
         "让形成的两个子细胞各获得遗传信息"
       ],
       "correct": 2
@@ -109332,14 +109362,14 @@
     {
       "id": "biology.bacterial-binary-fission-evidence.q4",
       "topic": "biology.bacterial-binary-fission-evidence",
-      "prompt": "甲图为二分裂的细菌，乙图为普通有核体细胞分裂。两图即使不使用相同的核标签，哪一条共用图例仍适合？",
+      "prompt": "甲图的细菌没有成形的细胞核，乙图的普通植物体细胞有细胞核。两图都画出遗传物质复制、分开和形成两个子细胞的过程。哪条图例可以共用？",
       "hint": "比较共同过程和结构差异。",
-      "feedback": "两类细胞均要向子细胞分配遗传信息，核结构表现不同。",
+      "feedback": "两图都记录遗传信息的分配。细菌没有成形的细胞核，不能把真核细胞的核分裂标签照搬过去。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "两个细胞类型都会生成成形的细胞核",
-        "只有细菌的两个子细胞需要遗传信息",
+        "两个子细胞的细胞核都由原来的细胞核分裂形成",
+        "只要细胞体积增大一倍，子细胞数目就已增加",
         "遗传信息在形成的两个子细胞之间分配"
       ],
       "correct": 2
@@ -109448,15 +109478,15 @@
     {
       "id": "biology.fungal-spore-versus-seed-and-bud.q4",
       "topic": "biology.fungal-spore-versus-seed-and-bud",
-      "prompt": "同一张图里有静止的散点，也有连续帧显示母细胞小芽长大。想用它证明出芽，应引用哪一证据？",
+      "prompt": "酵母菌示意图中，甲是散点的单幅图片，乙连续展示同一母细胞表面出现小芽、小芽长大并分离。哪项最支持图示的繁殖方式是出芽？",
       "hint": "关注直接记录到的过程。",
-      "feedback": "连续记录能区分生成的小芽与本来就散在周围的结构。",
+      "feedback": "出芽的关键证据是同一母细胞局部形成突起，并逐渐发育成新个体。单张图上的大小差异不能证明这个过程。",
       "transfer": true,
       "type": "choice",
       "options": [
         "连续帧记录了从表面突起到可分离的新细胞",
-        "很多散点只要聚在一起就证明出芽",
-        "图的页码里有数字"
+        "甲图中大小不同的散点相互靠近",
+        "乙图最后一帧有两个分开的细胞，不必看前几帧"
       ],
       "correct": 0
     },
@@ -109535,13 +109565,13 @@
     {
       "id": "biology.virus-cell-dependency-from-existing-record.q2",
       "topic": "biology.virus-cell-dependency-from-existing-record",
-      "prompt": "展示图只在一个时刻检测到颗粒，没有前后数量变化。能说已观测到颗粒增殖吗？",
+      "prompt": "病毒科普动画在一个时间点画出若干颗粒，没有标出先前数量或来源。仅凭这一帧能否断定画面中已经发生了增殖？",
       "hint": "区分存在和过程两种证据。",
-      "feedback": "单次检测可说明当时检出，不能直接说明过程。",
+      "feedback": "这一帧只能说明图示时点存在颗粒。判断是否增殖，还要区分新产生的颗粒和从其他位置移入的颗粒。",
       "type": "choice",
       "options": [
-        "能，存在就等于已经在此处增殖",
-        "一定能，因为同一时刻也经历了多个世代",
+        "能，同一画面里有多个颗粒就说明它们在这里产生",
+        "能，颗粒集中在画面一侧就说明数量在这一侧增加",
         "不能，单次存在记录没有展示数量变化"
       ],
       "correct": 2
@@ -109564,14 +109594,14 @@
     {
       "id": "biology.virus-cell-dependency-from-existing-record.q4",
       "topic": "biology.virus-cell-dependency-from-existing-record",
-      "prompt": "某科普录像把“颗粒随空气到达一个地方”和“颗粒在此增加”用同一个标记。该怎样改更准确？",
+      "prompt": "科普动画用同一个箭头表示“病毒颗粒随空气到达某处”和“该处颗粒总数增加”。为了让观众分清图示事实，应怎样修改？",
       "hint": "空间位置改变与生成新的颗粒是不同现象。",
-      "feedback": "是否转移与是否增殖需要各自证据。",
+      "feedback": "位移描述位置变化，数量变化要比较同一范围内不同时点的记录。即使总数增加，也可能来自外部移入。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "只要移到新位置就必然已经增殖",
-        "把两个过程都标成植物光合作用",
+        "只要箭头指向该处，就把数量增加标为当地增殖",
+        "用箭头长度直接表示新增数量，不再标注比较时点",
         "分别标注位置变化和数量变化，两者由不同证据判断"
       ],
       "correct": 2
@@ -110117,14 +110147,14 @@
     {
       "id": "biology.germination-vigor-sample-rate.q2",
       "topic": "biology.germination-vigor-sample-rate",
-      "prompt": "想了解仓库某一整袋的发芽情况，应怎样取样？",
+      "prompt": "同一袋种子上层较干，下层偏湿。想用有限数量的种子估计整袋的发芽率，哪种取样方法更能代表整袋？",
       "hint": "样本应代表目标整袋。",
-      "feedback": "在不同位置随机取样可降低只选优质种子的偏差。",
+      "feedback": "只在一处抽取会漏掉其他位置的差异。把不同位置都纳入取样范围，再随机选取，可减少位置造成的偏差。",
       "type": "choice",
       "options": [
-        "只取袋口最饱满的一层",
+        "从最容易够到的上层连续取两倍数量的种子",
         "从袋内不同位置随机取样",
-        "只取外壳颜色最深的"
+        "在各层只挑选外观饱满的种子"
       ],
       "correct": 1
     },
@@ -110592,15 +110622,15 @@
     {
       "id": "biology.mineral-nutrient-growth-control.q4",
       "topic": "biology.mineral-nutrient-growth-control",
-      "prompt": "研究想判断从出苗到两周的叶片形成，两个记录组的起始苗高差异很大。下次如何改进？",
+      "prompt": "甲乙两组幼苗的培养条件只想在某种无机盐的供应量上有所不同，但甲组起初明显更高。要比较两周内新叶形成情况，下次怎样改进？",
       "hint": "可比较的起点有助于解释变化量。",
-      "feedback": "初始差异可能影响结果，需控制并明确测量指标。",
+      "feedback": "起始状态也可能影响新叶形成。选取起始状态相近的幼苗，保持其他条件一致，用新增叶片数比较两组。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "让大苗组多缺两种盐以抵消",
+        "继续使用原来两组，只比较两周后叶片总数",
         "用起始状态相近的苗，并分别记录新叶变化",
-        "用终点最高苗代替整组"
+        "给较矮的一组延长光照时间，使两组终点苗高接近"
       ],
       "correct": 1
     },
@@ -111774,15 +111804,15 @@
     {
       "id": "biology.puberty-growth-curves-and-variation.q4",
       "topic": "biology.puberty-growth-curves-and-variation",
-      "prompt": "一份健康课作业要展示班里生长变化，哪种数据处理更恰当？",
+      "prompt": "班级想用折线图展示同龄学生青春期身高增长速度的个体差异，同时保护隐私。哪种记录方式合适？",
       "hint": "展示规律不需要披露个人资料。",
-      "feedback": "匿名连续数据既支持趋势分析，又能尊重隐私。",
+      "feedback": "同一个体相邻两次的身高差除以时间间隔，才反映这段时间的平均增长速度。用模拟编号保留连续记录，避免公开个人信息。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "在全班黑板上公布每个同学的真实身体资料",
-        "用匿名或模拟连续记录讨论趋势，不公开个人身体资料",
-        "只写一个具体同学的身高就代表全班"
+        "把不同学生在同一天的身高从低到高连成一条生长曲线",
+        "选用多名模拟学生各自连续几年的等间隔记录，按编号分别作图并比较每年增量",
+        "只画每年全班的平均身高，用它代表每个人的增长过程"
       ],
       "correct": 1
     },
@@ -113747,13 +113777,13 @@
     {
       "id": "biology.dialysis-membrane-model-vs-nephron.q2",
       "topic": "biology.dialysis-membrane-model-vs-nephron",
-      "prompt": "这个课堂模型最适合说明哪一项？",
+      "prompt": "透析课堂模型用一层膜隔开两路液体。图中有些小分子的箭头穿过膜，代表血细胞的大圆点都留在原侧。仅凭这些符号能说明什么？",
       "hint": "只解释图上能看到的分隔和箭头。",
-      "feedback": "部分小物质可透过膜，血细胞通常保留在血液侧。",
+      "feedback": "跨膜箭头支持图示小分子能通过这层膜。图中没有把物质从肾小管送回血液的路径，不能据此宣称完整模拟了肾单位。",
       "type": "choice",
       "options": [
-        "肾小管在装置内重新长成",
-        "所有血细胞都应穿过膜进入另一侧",
+        "两路液体中的所有物质都能以相同速度穿过膜",
+        "只要画出一层膜，就已经展示了肾单位的滤过和重吸收两个过程",
         "一些小物质可以经膜从一路液体转移到另一路"
       ],
       "correct": 2
@@ -116272,14 +116302,14 @@
     {
       "id": "biology.ecology-preference-choice-control.q2",
       "topic": "biology.ecology-preference-choice-control",
-      "prompt": "为什么将湿的一侧从左换到右，再在相近布置重复比较？",
+      "prompt": "两侧光照、温度相同的选择装置中，第一段录像左侧较湿，小动物多聚在左侧。第二段把较湿的一侧换到右边。对读两段录像主要想排除什么解释？",
       "hint": "交换后两个解释会有不同预测。",
-      "feedback": "偏向随条件换边比一直偏左更支持与湿度有关。",
+      "feedback": "若聚集位置随较湿的一侧改变，固定位置偏好就难以单独解释结果。还要比较多次记录。",
       "type": "choice",
       "options": [
-        "检查观察对象究竟跟随湿度变化还是偏好左侧位置",
-        "为了使所有动物都能看到观察者",
-        "为避免记录任何分布数字"
+        "小动物本来就偏向左侧，与湿度无关",
+        "小动物只在较高温度下聚集",
+        "光照强弱决定了小动物移动的快慢"
       ],
       "correct": 0
     },
@@ -118114,14 +118144,14 @@
     {
       "id": "biology.graft-rootstock-scion-function-lineage.q2",
       "topic": "biology.graft-rootstock-scion-function-lineage",
-      "prompt": "嫁接初期仍看见两部分叶色不同。把接穗负责供水的原完整根系重画在图上，是否合适？",
+      "prompt": "果树嫁接示意图中，带芽的枝段接在一株保留完整根系的幼树上。成活后要标出主要吸水根系属于哪一部分，应该怎么标？",
       "hint": "观察组合后仍保留哪一方的根。",
-      "feedback": "砧木通常提供根系，接穗需要通过连接获得水等。",
+      "feedback": "带芽枝段是接穗，保留原有根系的幼树是砧木。判断根的归属要看连接前的来源。",
       "type": "choice",
       "options": [
         "应将题中主要根系标作砧木部分",
-        "两部分必须各有完整土壤根系",
-        "任何根都不参与连接后的供水"
+        "把根系标作接穗，因为新梢长在接穗上",
+        "把根系一分为二，接口上下各分一半"
       ],
       "correct": 0
     },
@@ -120712,14 +120742,14 @@
     {
       "id": "biology.human-evolution-mosaic-trait-evidence.q2",
       "topic": "biology.human-evolution-mosaic-trait-evidence",
-      "prompt": "要比较历史标本的头骨内部空间，更有用的记录是什么？",
+      "prompt": "两件古人类头骨化石的骨壁厚度不同。要比较颅腔内部可容纳的空间，哪组资料最直接？",
       "hint": "指标要对应到具体身体部位。",
-      "feedback": "头骨测量能提供内部空间大小线索。",
+      "feedback": "颅腔容积描述内部空间。外轮廓相近的头骨也可能因骨壁厚度不同而有不同的内部容积。",
       "type": "choice",
       "options": [
-        "邻近河流当日经过船只的数量",
-        "可比的头骨体积或相应模型",
-        "仅有模糊脚印照片"
+        "只比较两件头骨最宽处的外径",
+        "用同一尺度重建的两件颅腔内部模型及其容积",
+        "比较两件头骨连同骨壁在内的外部总体积"
       ],
       "correct": 1
     },
