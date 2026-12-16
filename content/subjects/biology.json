@@ -29632,7 +29632,11 @@
           "unit": "机构配套案例",
           "chapter": "Five keys to safer food · 五要点海报",
           "location": "Five keys to safer food · 五要点海报 · 从卫生、安全原料和储存等不同维度复核食品安全主张。",
-          "reference": "https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf#page=1"
+          "reference": "https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf#page=1",
+          "diagnostic_questions": [
+            "biology.biotech-traditional-fermented-food-source-and-quality-claims.who-p1-basic",
+            "biology.biotech-traditional-fermented-food-source-and-quality-claims.who-p1-transfer"
+          ]
         },
         {
           "name": "人教版",
@@ -29746,8 +29750,12 @@
           "grade": 11,
           "unit": "机构配套案例",
           "chapter": "Data Quality Assessment: A Reviewer’s Guide · non-detects",
-          "location": "Data Quality Assessment: A Reviewer’s Guide · non-detects · PDF第21页 · 解释已完成检测的检出界限，把低于该界限、未取样和确认不存在分别记录。",
-          "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=21"
+          "location": "印刷第52页（PDF第58页）· Values below Detection Limits。原文讨论化学测量中未检出的数值含义。仅借用报告界限的读法，课堂情境为虚构，不据此作生物鉴定或质量认证。",
+          "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=58",
+          "diagnostic_questions": [
+            "biology.biotech-microbial-sample-sterility-claims-and-detection-limit.epa-p58-basic",
+            "biology.biotech-microbial-sample-sterility-claims-and-detection-limit.epa-p58-transfer"
+          ]
         },
         {
           "grade": 11,
@@ -30626,8 +30634,12 @@
           "grade": 11,
           "unit": "机构配套案例",
           "chapter": "Data Quality Assessment: A Reviewer’s Guide · non-detects",
-          "location": "Data Quality Assessment: A Reviewer’s Guide · non-detects · PDF第21页 · 解释已完成检测的检出界限，把低于该界限、未取样和确认不存在分别记录。",
-          "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=21"
+          "location": "印刷第52页（PDF第58页）· Values below Detection Limits。原文讨论化学测量中未检出的数值含义。仅借用报告界限的读法，课堂情境为虚构，不据此作生物鉴定或质量认证。",
+          "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=58",
+          "diagnostic_questions": [
+            "biology.biotech-crop-clean-stock-disease-index-and-retesting.epa-p58-basic",
+            "biology.biotech-crop-clean-stock-disease-index-and-retesting.epa-p58-transfer"
+          ]
         },
         {
           "grade": 11,
@@ -31584,8 +31596,12 @@
           "grade": 11,
           "unit": "机构配套案例",
           "chapter": "Data Quality Assessment: A Reviewer’s Guide · non-detects",
-          "location": "Data Quality Assessment: A Reviewer’s Guide · non-detects · PDF第21页 · 解释已完成检测的检出界限，把低于该界限、未取样和确认不存在分别记录。",
-          "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=21"
+          "location": "印刷第52页（PDF第58页）· Values below Detection Limits。原文讨论化学测量中未检出的数值含义。仅借用报告界限的读法，课堂情境为虚构，不据此作生物鉴定或质量认证。",
+          "reference": "https://www.epa.gov/sites/default/files/2015-08/documents/g9r-final.pdf#page=58",
+          "diagnostic_questions": [
+            "biology.biotech-dna-identification-evidence-in-finished-records.epa-p58-basic",
+            "biology.biotech-dna-identification-evidence-in-finished-records.epa-p58-transfer"
+          ]
         },
         {
           "name": "中国农业大学等 · 已发表食品资料（课堂补充阅读）",
@@ -212853,6 +212869,134 @@
       "correct": 1,
       "hint": "要检查手部动作的解释，先让两种任务的动作相同。",
       "feedback": "两种条件下都用相同动作，差别主要在信息输入。若差异稳定随输入变化，仅凭手部动作就解释不了结果，仍不能据此定位脑区。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-crop-clean-stock-disease-index-and-retesting.epa-p58-basic",
+      "topic": "biology.biotech-crop-clean-stock-disease-index-and-retesting",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "苗木档案把一项环境指标记作“小于 2”，脚注说 2 是检出界限。班报哪种写法保留了原始信息？",
+      "options": [
+        "该项为零",
+        "该项低于 2，具体数值未定",
+        "该项等于 2"
+      ],
+      "correct": 1,
+      "hint": "分清界限与测量值。",
+      "feedback": "2 是报告界限，不能用它或零代替未知的具体值。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-crop-clean-stock-disease-index-and-retesting.epa-p58-transfer",
+      "topic": "biology.biotech-crop-clean-stock-disease-index-and-retesting",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "园艺社的两次档案分别记着同一指标“小于 5”和“小于 3”，单位相同。能否在图上画一条从 5 降到 3 的实测折线？",
+      "options": [
+        "可以，数值下降了 2",
+        "可以，斜率一定为负",
+        "不能，两次只给了上界，实际变化方向未知"
+      ],
+      "correct": 2,
+      "hint": "想想两次实际值能否都为 1。",
+      "feedback": "两次结果都可能是 1，也可能一高一低。界限变化无法证明实测值变化。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-dna-identification-evidence-in-finished-records.epa-p58-basic",
+      "topic": "biology.biotech-dna-identification-evidence-in-finished-records",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "展览档案的一栏是样品外观照片，另一栏写“目标信号未检出，报告界限见注”。编辑怎样写图注才准确？",
+      "options": [
+        "分别记录外观与未检出结果，保留界限注释",
+        "照片能证明目标信号超过界限",
+        "把未检出改写成目标绝对不存在"
+      ],
+      "correct": 0,
+      "hint": "照片和报告栏提供了不同类型的信息。",
+      "feedback": "照片只呈现外观。未检出有报告界限，不能据此作绝对的身份判断。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-dna-identification-evidence-in-finished-records.epa-p58-transfer",
+      "topic": "biology.biotech-dna-identification-evidence-in-finished-records",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "数字展馆中，甲件的身份资料栏为空，乙件的相应报告写“低于检出界限”。导出数据时有人把两项都编码为数值 0。应如何处理？",
+      "options": [
+        "保留两个零，便于求平均",
+        "甲标资料缺失，乙保留低于界限的说明",
+        "两件都记作已确认不含目标物"
+      ],
+      "correct": 1,
+      "hint": "区分没有记录与有记录但未给出确值。",
+      "feedback": "空栏无法说明是否获得过结果。乙有带界限的记录，两者都不是实测零值。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-microbial-sample-sterility-claims-and-detection-limit.epa-p58-basic",
+      "topic": "biology.biotech-microbial-sample-sterility-claims-and-detection-limit",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "展馆清洁简报写“台面无可见污迹，指标 M 未检出”。审核时应删去哪句增写的结论？",
+      "options": [
+        "外观记录未见污迹",
+        "M 的结果受报告界限约束",
+        "台面所有指标都为零"
+      ],
+      "correct": 2,
+      "hint": "看清记录的指标和能报告的范围。",
+      "feedback": "一个指标未检出不能代表所有指标为零，外观记录也不能扩大结论范围。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-microbial-sample-sterility-claims-and-detection-limit.epa-p58-transfer",
+      "topic": "biology.biotech-microbial-sample-sterility-claims-and-detection-limit",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两份场馆质量报告都只列指标 M。甲写“小于 4”，乙写“小于 6”，单位相同。如何回应“甲的实际读数必定更小，且已经达到无菌目标”？",
+      "options": [
+        "两个界限不能排出实际读数的高低，也不能证明无菌",
+        "甲的界限更小，两个结论都成立",
+        "乙的实际读数一定等于 6"
+      ],
+      "correct": 0,
+      "hint": "比较两个可能取值范围有没有重叠。",
+      "feedback": "例如甲为 3、乙为 1 也符合记录。单个指标的上界不足以证明更广的质量目标。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-traditional-fermented-food-source-and-quality-claims.who-p1-basic",
+      "topic": "biology.biotech-traditional-fermented-food-source-and-quality-claims",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "展板要按食品安全海报的不同要求整理传统食品资料。哪条记录应放进“生熟分开”一栏？",
+      "options": [
+        "工作人员清洁双手",
+        "生食和熟食分别放在独立容器里",
+        "采购单标明原料来源"
+      ],
+      "correct": 1,
+      "hint": "找出直接描述两类食品如何分放的记录。",
+      "feedback": "分容器存放对应生熟分开。另两项分别涉及清洁和原料信息。",
+      "textbook_only": true
+    },
+    {
+      "id": "biology.biotech-traditional-fermented-food-source-and-quality-claims.who-p1-transfer",
+      "topic": "biology.biotech-traditional-fermented-food-source-and-quality-claims",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一家传统食品店展示了清洁记录和合格原料凭据，宣传稿据此写“海报的每一项要求都有记录支持”。哪条审阅意见恰当？",
+      "options": [
+        "再加一张顾客好评即可",
+        "配方沿用多年就能补足其余记录",
+        "把结论限于已有记录，另核对适用的储存温度、生熟分开等项目"
+      ],
+      "correct": 2,
+      "hint": "逐项对照证据，别把一栏的材料当成全部。",
+      "feedback": "海报分列多个方面，清洁和原料记录不能代替其他适用要求的证据。",
       "textbook_only": true
     }
   ]
