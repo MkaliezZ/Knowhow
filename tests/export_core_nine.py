@@ -216,6 +216,69 @@ def relation_practice(table):
     table('cross-practice.csv', cross_rows)
 
 
+def chinese_lessons(table):
+    entries = collections.defaultdict(set)
+    for key, topic in t.items():
+        if topic['subject'] == '语文':
+            for e in topic['editions']:
+                if e.get('diagnostic_questions'):
+                    entries[e['name'], e['volume'], e['chapter'], e['reference'], key].add(
+                        tuple(sorted(e['diagnostic_questions'])))
+
+    header = ['版本', '册次', '单元', '所属栏目', '栏目类型', '选练标题', '起页', '止页',
+              '知识点编号', '基础题号', '迁移题号', '练习目标', '课标文件', '学习内容',
+              '栏目练习类型', '栏目课堂观察', '原页']
+    rows = [header]
+    volumes = set()
+    for path in sorted((root / 'textbooks').glob('chinese-*.json')):
+        book = json.loads(path.read_bytes())
+        if not isinstance(book, dict) or not book.get('lessons'):
+            continue
+        label = book['edition'], book['volume']
+        if label in volumes:
+            raise ValueError(f'Duplicate Chinese book: {label}')
+        volumes.add(label)
+        offset = 5 if 'primary-' in path.name or 'senior-pep-selective-' in path.name else 7
+        asset = book['reader'].split('contentId=')[1].split('&')[0]
+        lessons = {r['section']: r for r in book['lessons']}
+        if len(lessons) != len(book['lessons']):
+            raise ValueError(f'Duplicate lesson in {path}')
+        children = collections.defaultdict(list)
+        for child in book['page_activities']:
+            parent = lessons[child['parent_section']]
+            if child['printed_page'] not in parent['printed_pages']:
+                raise ValueError(f'Activity outside lesson: {child["section"]}')
+            children[parent['section']].append(child)
+        for title, lesson in lessons.items():
+            pages = lesson['printed_pages']
+            if pages != list(range(pages[0], pages[-1] + 1)) or not lesson['observation'].strip():
+                raise ValueError(f'Invalid Chinese lesson: {title}')
+            for r in [lesson, *children[title]]:
+                if r is lesson:
+                    key, = r['topics']
+                    first, last = pages[0], pages[-1]
+                    kind = r['kind']
+                else:
+                    key = r['topic']
+                    first = last = r['printed_page']
+                    kind = '逐页活动'
+                url = r['reference']
+                locator = re.search(r'(?:#page=|/image/)(\d+)(?:\.jpg)?$', url)
+                ids = r['questions']
+                if (not locator or int(locator[1]) != first + offset or asset not in url
+                        or tuple(sorted(ids)) not in entries[label[0], label[1], r['section'], url, key]
+                        or len(ids) != 2 or {diagnostic_modes[i] for i in ids} != {False, True}):
+                    raise ValueError(f'Chinese reference or question mismatch: {path} {r["section"]}')
+                rows.append([*label, lesson['unit'], title, kind, r['section'], first, last, key,
+                             *sorted(ids, key=diagnostic_modes.get), r['outcome'], book['source'],
+                             ' | '.join(r['learning_contents']),
+                             '准备练习' if lesson.get('preparation_only') else '在线诊断',
+                             lesson['observation'], url])
+    if len(volumes) < 31:
+        raise ValueError('Missing Chinese textbook catalog')
+    table('chinese/lessons.csv', rows)
+
+
 def textbook_pages(table):
     # Asset ID, electronic offset, first and last indexed position, optional unnumbered plate.
     volume_pages(table, '地理', 'geography', {
@@ -620,6 +683,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     table('practice-review.csv', gaps)
     table('review-pairs.csv', review_pairs())
     textbook_pages(table)
+    chinese_lessons(table)
     relation_practice(table)
     table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
@@ -641,7 +705,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。civics/five-four/practice.csv 收录五四学制道德与法治13册已有连续区间，部分仅覆盖节选。physics/practice.csv 和 chemistry/practice.csv 分册列出题号及电子页。卷末独立图版没有印刷页码。化学必修第一册及选择性必修2的连续检查从第2页起。same-practice.csv 和 cross-practice.csv 分别列出同科和跨科关联，每行保留一条关联的方向和理由，两端各选同页基础与迁移题各一道。按学科和题号查练习包，选练年级优先采用来源记录，缺省用知识点年级。两端是独立练习，不要求低年级提前掌握后续内容。geography/practice.csv 按人教地理九册的册内序号列出题组，章首页序和无页码附图另标。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。chinese/lessons.csv 按册次、栏目列出语文课内题组与逐页活动。课堂观察与练习类型属于所在栏目，准备练习不能代替课堂表现。civics/five-four/practice.csv 收录五四学制道德与法治13册已有连续区间，部分仅覆盖节选。physics/practice.csv 和 chemistry/practice.csv 分册列出题号及电子页。卷末独立图版没有印刷页码。化学必修第一册及选择性必修2的连续检查从第2页起。same-practice.csv 和 cross-practice.csv 分别列出同科和跨科关联，每行保留一条关联的方向和理由，两端各选同页基础与迁移题各一道。按学科和题号查练习包，选练年级优先采用来源记录，缺省用知识点年级。两端是独立练习，不要求低年级提前掌握后续内容。geography/practice.csv 按人教地理九册的册内序号列出题组，章首页序和无页码附图另标。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:

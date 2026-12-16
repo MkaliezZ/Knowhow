@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R441 · Practice review and paths across nine subjects
+## R442 · Practice review and paths across nine subjects
+
+The new `chinese/lessons.csv` links 2,921 sections and 2,335 page activities across 31 Chinese volumes to 2,541 topics and 8,381 distinct questions in the R437 practice bank. Filter by edition, volume and parent section. For 1,564 preparatory sections, use the classroom observation prompts to assess performance. Separate primary character recognition and handwriting lists are outside this index.
 
 The [Chemistry Required 1](content/textbooks/chemistry-pep-required-one-page-guide.md) and [Selective 2](content/textbooks/chemistry-pep-structure-page-guide.md) introductions start on printed page 2 after the contents. Three new entries reuse six questions about material changes, pottery and evidence for microscopic structure.
 
