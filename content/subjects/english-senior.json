@@ -193042,6 +193042,24 @@
       "unlocks": "english.pep-diverse-cultures-interpret-a-diversity-survey-description-with-its-sampling-scope",
       "strength": "helpful",
       "reason": "先把英文抽选说明限定的人群和人数读准，再用统一名次规则比较同一百分位，避免把样本位置差说成总体差。"
+    },
+    {
+      "prerequisite": "math.vector-vectors-versus-scalars",
+      "unlocks": "english.formal-report-finding-recommendation-and-redundancy",
+      "strength": "helpful",
+      "reason": "先判断物理量是否有方向，再改写英文报告中的 vector 和 scalar，保留速度的方向及温度的数值和单位。"
+    },
+    {
+      "prerequisite": "physics.jk-wave-crests",
+      "unlocks": "english.formal-report-finding-recommendation-and-redundancy",
+      "strength": "helpful",
+      "reason": "先用相邻波峰间距确定波长，再读英文波形说明，避免把横向的 wavelength 与从平衡位置量起的 amplitude 混写。"
+    },
+    {
+      "prerequisite": "english.paraphrase-retain-claim",
+      "unlocks": "english.formal-report-finding-recommendation-and-redundancy",
+      "strength": "helpful",
+      "reason": "先核对改写是否保留原句的范围和条件，再把工作记录写成摘要，区分已验证结果、拟议措施和待查事项。"
     }
   ],
   "questions": [
@@ -214284,7 +214302,7 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-27",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“A footbridge connects the estates. The detour around its work zone takes longer. The project plans to reopen the adjoining path first.” 哪项说明路线调整？",
+      "prompt": "“A footbridge connects the estates. The detour around the bridge work zone takes longer. The project plans to reopen the adjoining path first.” 哪项说明路线调整？",
       "hint": "区分别称桥体、绕行路线和相邻路段。",
       "feedback": "footbridge 指人行桥，detour 指绕行，adjoining 表相邻。",
       "transfer": false,
@@ -214314,7 +214332,7 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-29",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“One tender lists maintenance as an ongoing expense. A quotation for installation gives a single fee but explicitly excludes upkeep.” 哪项可用于公平比较？",
+      "prompt": "“One tender includes installation and lists maintenance as an ongoing expense. A quotation for installation gives a one-off fee for the same installation but explicitly excludes upkeep.” 哪项可用于公平比较？",
       "hint": "核对采购出价与报价各自列了哪些周期性费用。",
       "feedback": "tender 在此指投标书，quotation 指报价，upkeep 指维护保养。",
       "transfer": false,
@@ -214869,9 +214887,9 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-46",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The graph shows a cumulative total. Each new increment is the difference between two points. The endpoint represents the last day observed.” 怎样说明读图步骤？",
+      "prompt": "“The graph shows a cumulative total at the end of every day, starting with a baseline of zero. Each daily increment is the difference between consecutive totals. The endpoint represents the last day observed.” 怎样说明读图步骤？",
       "hint": "分清累计、增量与统计到哪里。",
-      "feedback": "cumulative 表累计的，increment 指增量，endpoint 指终点。",
+      "feedback": "cumulative 表累计的，increment 指增量，endpoint 指终点。相邻两天的累计数相减得到后一天的新增量，不能把最后一天的累计数当成当天增量。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -214884,7 +214902,7 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-47",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The scatterplot uses one marker per group. The horizontal axis gives size. A percentile column is listed separately in the report.” 选正确的读图安排。",
+      "prompt": "“The scatterplot uses one marker per group. The horizontal axis gives size. A percentile column for the same groups is listed separately in the report.” 选正确的读图安排。",
       "hint": "分别找到点的坐标和排行位置的字段。",
       "feedback": "scatterplot 指散点图，axis 指坐标轴，percentile 指百分位数。",
       "transfer": false,
@@ -214914,7 +214932,7 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-49",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The study describes a counterbalancing sequence with two orders for the same tasks. It reports an average for each order, with no pooled estimate.” 哪项方法说明准确？",
+      "prompt": "“The study describes a counterbalancing sequence with two orders for the same tasks. It reports an arithmetic mean for each order, with no pooled estimate.” 哪项方法说明准确？",
       "hint": "找到顺序差异的用途和统计没有合并的事实。",
       "feedback": "counterbalancing 指平衡不同顺序等可能影响，pooled 指合并处理的。",
       "transfer": false,
@@ -214944,9 +214962,9 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-51",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The worksheet gives the numerator in the ratio. To compare readings with different units, the student needs a conversion factor.” 哪项不能直接跳过？",
+      "prompt": "“The worksheet gives a ratio written as a fraction and labels its numerator. To compare length readings in metres and centimetres, the student needs a conversion factor.” 哪项不能直接跳过？",
       "hint": "分别理解分数位置与计量单位换算。",
-      "feedback": "numerator 指分子，conversion factor 指换算因子。",
+      "feedback": "numerator 指分子，conversion factor 指换算因子。先说明分子所数的对象，再把米和厘米换成相同单位，例如 1 m = 100 cm。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -214959,7 +214977,7 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-52",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The model gives an asymmetry around the centre line. The reference drawing is symmetrical. The report checks whether the mismatch can be reproduced.” 哪项报告句忠实？",
+      "prompt": "“The simulation shows an asymmetry around the centre line. The reference drawing is symmetrical. The report checks whether the mismatch can be reproduced.” 哪项报告句忠实？",
       "hint": "对比中心线两侧关系而非只查是否画了线。",
       "feedback": "asymmetry 指不对称，symmetrical 表对称的。",
       "transfer": true,
@@ -216324,9 +216342,9 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-53",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The club records ticket revenue of 480 yuan and expenditure of 530 yuan. The difference is described as a deficit for that event.” 哪项报告句准确？",
+      "prompt": "“The club records ticket revenue of 480 yuan as its only income and total expenditure of 530 yuan, all paid in cash. The difference is described as a deficit for that event.” 哪项报告句准确？",
       "hint": "先查进账和支出，再计算方向与差额。",
-      "feedback": "revenue 指收入，expenditure 指支出，deficit 指不足额或赤字。",
+      "feedback": "revenue 指收入，expenditure 指支出，deficit 指不足额或赤字。总支出减总收入为 530 − 480 = 50 元，所以报告中应写 shortfall。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -216416,7 +216434,7 @@
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
       "prompt": "“The wholesaler sells boxes of fifty. The retailer sells individual items. The unit price comparison uses the same currency and count.” 选适用于比较报价的一行。",
       "hint": "先按批发和零售各自单位，再换算成同一口径。",
-      "feedback": "wholesaler 指批发商，retailer 指零售商。",
+      "feedback": "wholesaler 指批发商，retailer 指零售商。同币种下将整箱价格除以 50，才能和单件售价比较。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -216429,7 +216447,7 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-60",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The month saw higher staff turnover and higher processing throughput. A separate output log counts only completed requests.” 哪项说明统计含义？",
+      "prompt": "“The month saw higher staff turnover due to departures and replacements and higher processing throughput. A separate output log counts only completed requests.” 哪项说明统计含义？",
       "hint": "找到人员变动和处理量的统计对象。",
       "feedback": "turnover 可指人员流动，throughput 指处理吞吐量。",
       "transfer": true,
@@ -216984,7 +217002,7 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-72",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“A commuter group meets in the station concourse. Their route summary names the escalator near the west gate as a landmark, not a required step.” 哪项报到说明准确？",
+      "prompt": "“A commuter group meets in the indoor station concourse. Their route summary names the escalator near the west gate as a landmark, not a required step.” 哪项报到说明准确？",
       "hint": "区分日常通勤人群、站内大厅和用作参照的设施。",
       "feedback": "commuter 指通勤者，concourse 指车站等公共大厅，escalator 指自动扶梯。",
       "transfer": true,
@@ -217149,7 +217167,7 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-83",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“A supply notice describes a durable fastener and a drawstring bag. The packaging list specifies two sizes but no colour.” 怎么写采购摘要？",
+      "prompt": "“A supply notice describes a durable fastener and a drawstring bag. The packaging list gives only the two available sizes, with no colour specified.” 怎么写采购摘要？",
       "hint": "分别找连接构件、拉绳结构和可知规格。",
       "feedback": "fastener 指扣件或紧固件，drawstring 指拉绳。",
       "transfer": false,
@@ -217164,7 +217182,7 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-84",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The inventory lists a trolley used for unloading. A pallet contains boxes marked fragile and must be kept in the shaded area according to the label.” 选交接单。",
+      "prompt": "“The inventory lists a trolley used for unloading. A pallet holds boxes marked fragile and must be kept in the shaded area according to the label.” 选交接单。",
       "hint": "将运输工具、承载底板与易损标签区分。",
       "feedback": "trolley 是推车，pallet 指托盘底板，fragile 表易损。",
       "transfer": true,
@@ -217539,9 +217557,9 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-90",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The record labels motion by a vector. A different table gives a scalar temperature value without direction.” 哪项辨别在比较时要保留的信息？",
+      "prompt": "“The record gives a cyclist’s nonzero velocity as a vector. A different table gives a scalar temperature value without direction.” 哪项辨别在比较时要保留的信息？",
       "hint": "分别核对量的大小和方向是不是所需字段。",
-      "feedback": "vector 指有大小和方向的矢量，scalar 指标量。",
+      "feedback": "vector 指有大小和方向的矢量，scalar 指标量。速度记录需要保留大小与方向，温度只需数值和单位。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -217554,9 +217572,9 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-91",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The sketch labels wavelength along the horizontal axis and amplitude vertically. A separate note gives the graph's units.” 怎样避免看错两个长度？",
+      "prompt": "“A snapshot of a wave labels wavelength between adjacent crests along the horizontal distance axis and amplitude vertically from equilibrium to a crest. A separate note gives the graph's units.” 怎样避免看错两个长度？",
       "hint": "看横向重复间隔与离开中线的程度。",
-      "feedback": "wavelength 指波长，amplitude 指振幅。",
+      "feedback": "wavelength 指波长，amplitude 指振幅。沿横轴从一个波峰量到相邻波峰得到波长，从平衡位置竖直到波峰得到振幅。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -218499,7 +218517,7 @@
     {
       "id": "english.formal-report-finding-recommendation-and-redundancy.advanced-usage-97",
       "topic": "english.formal-report-finding-recommendation-and-redundancy",
-      "prompt": "“The audio desk tested a headset in the main room. The trial says the connector worked there. Separate documentation lists other peripherals without any tests.” 哪项范围正确？",
+      "prompt": "“The audio desk tested a headset in the main room. The trial says both the headset and its connector worked there. Separate documentation lists other peripherals without any tests.” 哪项范围正确？",
       "hint": "分别标已验证设备、连接件和只被列出的外围设备。",
       "feedback": "headset 指头戴式听音装置，connector 指连接件，peripheral 指外围设备。",
       "transfer": false,
