@@ -16123,7 +16123,7 @@
     },
     {
       "section": "必修 · 主题一 预备知识 · 2 常用逻辑用语（1）必要条件、充分条件、充要条件③（第 15 页）",
-      "outcome": "用不同依据逐向证明一个充要条件。",
+      "outcome": "用不同依据逐向证明一个充要条件。检查等式两边同乘变量或平方后能否逆推，剔除增根。",
       "topics": [
         "math.disprove-both-implication-directions-with-separate-witnesses",
         "math.label-squaring-and-multiplying-equation-steps-as-one-way-or-reversible",
@@ -16138,7 +16138,10 @@
         "math.disprove-both-implication-directions-with-separate-witnesses.q5",
         "math.prove-an-iff-by-testing-the-reverse-direction-independently.q2",
         "math.prove-an-iff-by-testing-the-reverse-direction-independently.q4",
-        "math.label-squaring-and-multiplying-equation-steps-as-one-way-or-reversible.q3"
+        "math.label-squaring-and-multiplying-equation-steps-as-one-way-or-reversible.q3",
+        "math.label-squaring-and-multiplying-equation-steps-as-one-way-or-reversible.q2",
+        "math.label-squaring-and-multiplying-equation-steps-as-one-way-or-reversible.q4",
+        "math.label-squaring-and-multiplying-equation-steps-as-one-way-or-reversible.q5"
       ]
     },
     {
@@ -16289,12 +16292,14 @@
         "math.check-whether-proposed-equality-conditions-in-a-bound-can-hold-together.q2",
         "math.check-whether-proposed-equality-conditions-in-a-bound-can-hold-together.q3",
         "math.check-whether-proposed-equality-conditions-in-a-bound-can-hold-together.q4",
-        "math.check-whether-proposed-equality-conditions-in-a-bound-can-hold-together.q5"
+        "math.check-whether-proposed-equality-conditions-in-a-bound-can-hold-together.q5",
+        "math.compare-a-ratio-with-one-only-after-checking-the-denominator-sign.q2",
+        "math.solve-products-with-a-possibly-zero-factor-by-preserving-the-zero-case.q5"
       ]
     },
     {
       "section": "必修 · 主题一 预备知识 · 3 相等关系与不等关系（2）基本不等式（第 16 页）",
-      "outcome": "在正数和固定时求乘积最大值并验证取等。固定正数积时求和的最小值并还原取等方案。",
+      "outcome": "在正数和固定时求乘积最大值并验证取等。固定正数积时求和的最小值并还原取等方案。比较算术平均与几何平均，用半圆中的高解释取等条件，并检验离散候选。",
       "topics": [
         "math.bound-the-sum-of-a-positive-ratio-and-its-reciprocal-and-check-scaled-equality",
         "math.choose-a-useful-pair-in-a-reciprocal-expression-with-a-constant-product",
@@ -16355,7 +16360,13 @@
         "math.explain-am-gm-geometrically-by-comparing-an-altitude-with-a-semicircle-radius.q1",
         "math.maximize-a-product-under-a-fixed-positive-sum-with-equality-attainment.pep-a-compulsory-first-transfer",
         "math.limit-the-product-by-a-sum-cap-and-a-realizable-equality-pair.q4",
-        "math.use-am-gm-to-check-whether-a-given-sum-and-product-pair-is-feasible.q4"
+        "math.use-am-gm-to-check-whether-a-given-sum-and-product-pair-is-feasible.q4",
+        "math.bound-the-sum-of-a-positive-ratio-and-its-reciprocal-and-check-scaled-equality.q2",
+        "math.derive-two-term-am-gm-from-the-square-of-root-difference.q4",
+        "math.explain-am-gm-geometrically-by-comparing-an-altitude-with-a-semicircle-radius.q2",
+        "math.explain-am-gm-geometrically-by-comparing-an-altitude-with-a-semicircle-radius.q4",
+        "math.find-a-constrained-reciprocal-sum-optimum-when-the-equality-point-is-outside.q2",
+        "math.use-am-gm-to-check-whether-a-given-sum-and-product-pair-is-feasible.q2"
       ]
     },
     {
@@ -16456,7 +16467,8 @@
         "math.read-a-constant-nonzero-quadratic-sign-when-there-are-no-real-roots.q2",
         "math.read-a-constant-nonzero-quadratic-sign-when-there-are-no-real-roots.q3",
         "math.match-the-shape-of-a-quadratic-solution-set-to-root-and-endpoint-information.q3",
-        "math.match-the-shape-of-a-quadratic-solution-set-to-root-and-endpoint-information.q4"
+        "math.match-the-shape-of-a-quadratic-solution-set-to-root-and-endpoint-information.q4",
+        "math.use-a-factored-quadratic-sign-table-with-root-order-and-leading-sign.q4"
       ]
     },
     {
@@ -17480,7 +17492,7 @@
     },
     {
       "section": "必修 · 主题二 函数 · 4 函数应用（2）函数与数学模型①（第 22 页）",
-      "outcome": "用等时记录的相邻差和相邻比诊断线性或指数变化。比较净增量、单位平均量及对数图斜率，区分原始读数和变化倍率。",
+      "outcome": "用等时记录的相邻差和相邻比诊断线性或指数变化。比较净增量、单位平均量及对数图斜率，区分原始读数和变化倍率。以正参考值为分母建立相对误差模型，按阈值筛选可行输入。",
       "topics": [
         "math.convert-time-units-in-a-function-model-and-check-what-the-output-unit-requires",
         "math.derive-the-halving-period-from-an-exponential-remainder-ratio",
@@ -17494,7 +17506,8 @@
         "math.round-a-continuous-threshold-time-to-the-first-valid-integer-period",
         "math.solve-a-continuous-exponential-time-threshold-by-taking-a-valid-logarithm",
         "math.check-an-exponential-model-by-making-multiplicative-changes-additive-on-a-log-scale",
-        "math.make-comparable-function-models-by-normalizing-the-starting-baseline"
+        "math.make-comparable-function-models-by-normalizing-the-starting-baseline",
+        "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference"
       ],
       "questions": [
         "math.distinguish-multiplicative-and-additive-growth-from-equal-time-samples.q1",
@@ -17544,7 +17557,10 @@
         "math.check-an-exponential-model-by-making-multiplicative-changes-additive-on-a-log-scale.q4",
         "math.check-an-exponential-model-by-making-multiplicative-changes-additive-on-a-log-scale.q5",
         "math.make-comparable-function-models-by-normalizing-the-starting-baseline.q2",
-        "math.model-average-cost-with-a-fixed-overhead-and-distinguish-it-from-total-cost.q4"
+        "math.model-average-cost-with-a-fixed-overhead-and-distinguish-it-from-total-cost.q4",
+        "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference.q2",
+        "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference.q4",
+        "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference.q5"
       ]
     },
     {
@@ -18568,7 +18584,7 @@
     },
     {
       "section": "必修 · 主题四 概率与统计 · 1 概率（1）随机事件与概率①（第 30 页）",
-      "outcome": "先固定观察什么与何时停止，再列出这次试验的有限样本空间。用不能同时发生与覆盖所有结果两项判定对立关系。通过对立事件计算其余概率。",
+      "outcome": "先固定观察什么与何时停止，再列出这次试验的有限样本空间。用不能同时发生与覆盖所有结果两项判定对立关系。通过对立事件计算其余概率。从观察结果反查所有可能的来源，判断能否唯一还原原始状态。",
       "topics": [
         "math.complement-chance",
         "math.prob-build-an-event-difference-from-membership-and-track-the-order",
@@ -18578,7 +18594,9 @@
         "math.prob-rewrite-complements-of-unions-and-intersections-using-event-logic",
         "math.prob-specify-a-finite-sample-space-by-fixing-the-stopping-and-recording-rules",
         "math.prob-translate-measured-records-to-event-labels-without-losing-the-required-detail",
-        "math.prob-verify-that-categories-form-a-disjoint-exhaustive-partition-before-adding-probabilities"
+        "math.prob-verify-that-categories-form-a-disjoint-exhaustive-partition-before-adding-probabilities",
+        "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype",
+        "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol"
       ],
       "questions": [
         "math.prob-specify-a-finite-sample-space-by-fixing-the-stopping-and-recording-rules.q1",
@@ -18615,16 +18633,19 @@
         "math.prob-verify-that-categories-form-a-disjoint-exhaustive-partition-before-adding-probabilities.q1",
         "math.prob-verify-that-categories-form-a-disjoint-exhaustive-partition-before-adding-probabilities.q2",
         "math.prob-verify-that-categories-form-a-disjoint-exhaustive-partition-before-adding-probabilities.q3",
-        "math.prob-verify-that-categories-form-a-disjoint-exhaustive-partition-before-adding-probabilities.q4"
+        "math.prob-verify-that-categories-form-a-disjoint-exhaustive-partition-before-adding-probabilities.q4",
+        "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype.q2",
+        "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol.q2"
       ]
     },
     {
       "section": "必修 · 主题四 概率与统计 · 1 概率（1）随机事件与概率②（第 30 页）",
-      "outcome": "把等可能原样本点归入标签后，按每类合并的点数给标签概率。",
+      "outcome": "把等可能原样本点归入标签后，按每类合并的点数给标签概率。用成功码数与总码数之比检验有限模拟的精度。",
       "topics": [
         "math.prob-carry-probability-weights-when-uniform-raw-results-are-merged-into-labels",
         "math.prob-count-favorable-outcomes-in-disjoint-blocks-when-the-comparison-depends-on-the-first-value",
-        "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid"
+        "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid",
+        "math.prob-bound-probability-approximation-error-with-a-fixed-number-of-random-codes"
       ],
       "questions": [
         "math.prob-carry-probability-weights-when-uniform-raw-results-are-merged-into-labels.q1",
@@ -18637,7 +18658,10 @@
         "math.prob-count-favorable-outcomes-in-disjoint-blocks-when-the-comparison-depends-on-the-first-value.q4",
         "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid.q2",
         "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid.q4",
-        "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid.q5"
+        "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid.q5",
+        "math.prob-bound-probability-approximation-error-with-a-fixed-number-of-random-codes.q2",
+        "math.prob-bound-probability-approximation-error-with-a-fixed-number-of-random-codes.q4",
+        "math.prob-bound-probability-approximation-error-with-a-fixed-number-of-random-codes.q5"
       ]
     },
     {
@@ -18688,11 +18712,15 @@
     },
     {
       "section": "必修 · 主题四 概率与统计 · 1 概率（1）随机事件与概率④（第 30 页）",
-      "outcome": "区分频率估计的绝对差和相对差，解释稀少事件的偏差。",
+      "outcome": "区分频率估计的绝对差和相对差，解释稀少事件的偏差。保留模拟的生成规则、初始条件与分组记录，区分样本波动和模型限制。",
       "topics": [
         "math.prob-compare-absolute-and-relative-errors-when-evaluating-a-frequency-estimate",
         "math.prob-count-complete-simulation-replicates-rather-than-internal-draws-when-trials-stop",
-        "math.prob-use-the-number-of-eligible-opportunities-as-the-frequency-denominator"
+        "math.prob-use-the-number-of-eligible-opportunities-as-the-frequency-denominator",
+        "math.prob-combine-reproducible-random-seeds-with-independently-generated-simulation-batches",
+        "math.prob-sum-separate-model-expected-counts-when-repeat-batches-have-different-rates",
+        "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic",
+        "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol"
       ],
       "questions": [
         "math.prob-compare-absolute-and-relative-errors-when-evaluating-a-frequency-estimate.q1",
@@ -18706,12 +18734,17 @@
         "math.prob-compare-absolute-and-relative-errors-when-evaluating-a-frequency-estimate.q5",
         "math.prob-count-complete-simulation-replicates-rather-than-internal-draws-when-trials-stop.q2",
         "math.prob-count-complete-simulation-replicates-rather-than-internal-draws-when-trials-stop.q4",
-        "math.prob-count-complete-simulation-replicates-rather-than-internal-draws-when-trials-stop.q5"
+        "math.prob-count-complete-simulation-replicates-rather-than-internal-draws-when-trials-stop.q5",
+        "math.prob-combine-reproducible-random-seeds-with-independently-generated-simulation-batches.q2",
+        "math.prob-combine-reproducible-random-seeds-with-independently-generated-simulation-batches.q4",
+        "math.prob-sum-separate-model-expected-counts-when-repeat-batches-have-different-rates.q2",
+        "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic.q4",
+        "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol.q4"
       ]
     },
     {
       "section": "必修 · 主题四 概率与统计 · 1 概率（2）随机事件的独立性（第 30 页）",
-      "outcome": "用联合概率与边际概率的乘积检验两事件独立。",
+      "outcome": "用联合概率与边际概率的乘积检验两事件独立。用有限样本空间检查共同随机来源及多事件联合概率。",
       "topics": [
         "math.prob-calculate-first-hit-probabilities-in-independent-stages-with-varying-rates",
         "math.prob-check-independence-in-an-exact-two-by-two-count-model",
@@ -18723,7 +18756,8 @@
         "math.prob-prove-independence-survives-complementing-one-or-both-events",
         "math.prob-test-two-event-independence-with-the-joint-product-criterion",
         "math.prob-identify-dependence-caused-by-a-shared-random-condition",
-        "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic"
+        "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic",
+        "math.prob-show-that-pairwise-independence-does-not-fix-a-triple-intersection"
       ],
       "questions": [
         "math.prob-test-two-event-independence-with-the-joint-product-criterion.q1",
@@ -18764,7 +18798,10 @@
         "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation.q4",
         "math.prob-identify-dependence-caused-by-a-shared-random-condition.q2",
         "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic.q2",
-        "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation.q5"
+        "math.prob-keep-separate-independent-random-draws-in-a-two-stage-simulation.q5",
+        "math.prob-identify-dependence-caused-by-a-shared-random-condition.q4",
+        "math.prob-show-that-pairwise-independence-does-not-fix-a-triple-intersection.q2",
+        "math.prob-show-that-pairwise-independence-does-not-fix-a-triple-intersection.q4"
       ]
     },
     {
@@ -18837,7 +18874,7 @@
     },
     {
       "section": "必修 · 主题四 概率与统计 · 2 统计（2）抽样②（第 31 页）",
-      "outcome": "用总体层权重合并各层样本均值以估计总体均值。用总体层占比同时合并层内方差和层均值之间的差异。将通过率视为零一变量的均值，区分实际构成下的总体率和统一权重后的比较结果。",
+      "outcome": "用总体层权重合并各层样本均值以估计总体均值。用总体层占比同时合并层内方差和层均值之间的差异。将通过率视为零一变量的均值，区分实际构成下的总体率和统一权重后的比较结果。用组别占比对各组的预测比例加权。",
       "topics": [
         "math.stat-allocate-stratified-sample-slots-with-a-minimum-and-a-fixed-budget",
         "math.stat-choose-strata-that-partition-the-population-and-fit-the-measurement-goal",
@@ -18845,7 +18882,9 @@
         "math.stat-compute-stratified-population-mean-with-population-share-weights",
         "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion",
         "math.stat-estimate-a-population-rate-or-count-within-strata-before-combining",
-        "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed"
+        "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed",
+        "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype",
+        "math.prob-sum-separate-model-expected-counts-when-repeat-batches-have-different-rates"
       ],
       "questions": [
         "math.stat-compute-stratified-population-mean-with-population-share-weights.q1",
@@ -18870,7 +18909,9 @@
         "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion.q2",
         "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed.q2",
         "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed.q4",
-        "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed.q5"
+        "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed.q5",
+        "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype.q4",
+        "math.prob-sum-separate-model-expected-counts-when-repeat-batches-have-different-rates.q4"
       ]
     },
     {
@@ -18887,12 +18928,13 @@
     },
     {
       "section": "必修 · 主题四 概率与统计 · 2 统计（3）统计图表（第 31 页）",
-      "outcome": "按问题、抽样、图表与结论四个相连环节设计可核验统计案例。核对报告的分组、判断阈值与比较条件，限定统计结论的适用范围。",
+      "outcome": "按问题、抽样、图表与结论四个相连环节设计可核验统计案例。核对报告的分组、判断阈值与比较条件，限定统计结论的适用范围。根据统计目的选取汇总层级，检查缺失格能否由行列合计还原。",
       "topics": [
         "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion",
         "math.stat-normalize-frequency-density-when-two-histograms-have-different-sample-sizes",
         "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits",
-        "math.stat-preselect-a-decision-threshold-and-report-uncertainty-when-a-sample-is-near-it"
+        "math.stat-preselect-a-decision-threshold-and-report-uncertainty-when-a-sample-is-near-it",
+        "math.stat-share-aggregated-statistics-without-exposing-identifiable-single-records"
       ],
       "questions": [
         "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion.choose-a-distribution-graph",
@@ -18904,7 +18946,10 @@
         "math.stat-normalize-frequency-density-when-two-histograms-have-different-sample-sizes.q5",
         "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits.q2",
         "math.stat-preselect-a-decision-threshold-and-report-uncertainty-when-a-sample-is-near-it.q2",
-        "math.stat-preselect-a-decision-threshold-and-report-uncertainty-when-a-sample-is-near-it.q4"
+        "math.stat-preselect-a-decision-threshold-and-report-uncertainty-when-a-sample-is-near-it.q4",
+        "math.stat-share-aggregated-statistics-without-exposing-identifiable-single-records.q2",
+        "math.stat-share-aggregated-statistics-without-exposing-identifiable-single-records.q4",
+        "math.stat-share-aggregated-statistics-without-exposing-identifiable-single-records.q5"
       ]
     },
     {
@@ -19031,7 +19076,7 @@
     },
     {
       "section": "选择性必修 · 主题一 函数 · 1 数列（1）数列概念（第 37 页）",
-      "outcome": "在表格、图和通项式之间换写同一个数列时保留序号范围。核对递推初值、周期和相邻差，利用前缀和与通项的关系计算区间和、还原单项或消去中间项。",
+      "outcome": "在表格、图和通项式之间换写同一个数列时保留序号范围。核对递推初值、周期和相邻差，利用前缀和与通项的关系计算区间和、还原单项或消去中间项。由递推关系推导相邻项比，区别稳定值的候选条件和收敛证明。",
       "topics": [
         "math.seq-distinguish-ordered-indexed-sequence-terms-from-an-unordered-value-set",
         "math.seq-give-a-second-general-rule-with-the-same-finite-prefix-to-test-a-conjecture",
@@ -19077,7 +19122,8 @@
         "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels.q2",
         "math.seq-sum-consecutive-recursive-increments-by-canceling-intermediate-levels.q4",
         "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth.q2",
-        "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth.q4"
+        "math.seq-test-the-sign-of-discrete-consecutive-differences-and-distinguish-monotonicity-from-eventual-growth.q4",
+        "math.seq-derive-the-ratio-update-for-a-positive-fibonacci-type-sequence-and-distinguish-a-candidate-limit-from-a-proof.q4"
       ]
     },
     {
@@ -19119,7 +19165,7 @@
     },
     {
       "section": "选择性必修 · 主题一 函数 · 1 数列（2）等差数列②（第 37 页）",
-      "outcome": "将等差数列顺排、倒排相加推出前缀和，兼顾奇数项。通过比较相邻块的和及单项符号，判断分块增量和累计量的极值。",
+      "outcome": "将等差数列顺排、倒排相加推出前缀和，兼顾奇数项。通过比较相邻块的和及单项符号，判断分块增量和累计量的极值。在分层堆垛中标明每层的等差和与整体累计的范围。",
       "topics": [
         "math.seq-derive-the-arithmetic-finite-sum-by-pairing-forward-and-backward-orders-including-odd-lengths",
         "math.seq-find-the-minimum-or-maximum-of-arithmetic-partial-sums-by-checking-the-sign-change-of-the-terms",
@@ -19150,7 +19196,8 @@
         "math.seq-find-the-minimum-or-maximum-of-arithmetic-partial-sums-by-checking-the-sign-change-of-the-terms.q5",
         "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size.q4",
         "math.seq-form-an-arithmetic-progression-from-equal-length-consecutive-block-sums-and-explain-its-step-size.q5",
-        "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q2"
+        "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q2",
+        "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q4"
       ]
     },
     {
@@ -20901,7 +20948,7 @@
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 2 概率（3）正态分布①（第 46 页）",
-      "outcome": "用误差直方图检查正态假设，识别偏斜与多个峰。",
+      "outcome": "用误差直方图检查正态假设，识别偏斜与多个峰。用连续密度下的区间面积解释舍入与端点是否计入的影响。",
       "topics": [
         "math.rv-assess-a-normal-error-model-using-area-scaled-histograms-and-checking-for-subgroup-mixtures",
         "math.rv-distinguish-point-probability-from-interval-area-for-a-continuous-measurement-model",
@@ -20916,12 +20963,14 @@
         "math.rv-use-normal-symmetry-to-transfer-equal-length-reflected-intervals-and-pair-the-two-tails.q5",
         "math.rv-assess-a-normal-error-model-using-area-scaled-histograms-and-checking-for-subgroup-mixtures.q2",
         "math.rv-assess-a-normal-error-model-using-area-scaled-histograms-and-checking-for-subgroup-mixtures.q3",
-        "math.rv-assess-a-normal-error-model-using-area-scaled-histograms-and-checking-for-subgroup-mixtures.q4"
+        "math.rv-assess-a-normal-error-model-using-area-scaled-histograms-and-checking-for-subgroup-mixtures.q4",
+        "math.rv-distinguish-point-probability-from-interval-area-for-a-continuous-measurement-model.q2",
+        "math.rv-distinguish-point-probability-from-interval-area-for-a-continuous-measurement-model.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 2 概率（3）正态分布②（第 46 页）",
-      "outcome": "区分正态曲线中心的平移和离散程度的变化。从正态分布参数中读出方差，换算为标准差。",
+      "outcome": "区分正态曲线中心的平移和离散程度的变化。从正态分布参数中读出方差，换算为标准差。区分正态尾部的极小概率和舍入后的显示值。",
       "topics": [
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals",
         "math.rv-interpret-the-normal-mean-and-standard-deviation-as-separate-location-and-spread-controls",
@@ -20942,7 +20991,8 @@
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals.q2",
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals.q3",
         "math.rv-apply-the-normal-one-two-three-sigma-coverage-rule-to-centered-intervals.q4",
-        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.q2"
+        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.q2",
+        "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.q4"
       ]
     },
     {
@@ -21018,7 +21068,7 @@
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 3 统计（2）一元线性回归模型①（第 47 页）",
-      "outcome": "用残差平方和比较同一批数据的候选直线。结合变量尺度、截距约束和残差图解释最小二乘拟合，并用均值基线核对决定系数。",
+      "outcome": "用残差平方和比较同一批数据的候选直线。结合变量尺度、截距约束和残差图解释最小二乘拟合，并用均值基线核对决定系数。结合样本筛选方式解释回归到均值，避免从前后变化直接推出因果。",
       "topics": [
         "math.paired-choose-a-fit-by-comparing-residual-squares-and-check-why-signed-errors-can-cancel",
         "math.paired-choose-the-explanatory-and-response-variables-from-the-prediction-task-and-available-inputs",
@@ -21091,7 +21141,8 @@
         "math.paired-distinguish-a-fanning-residual-spread-from-a-drift-in-residual-center.q5",
         "math.paired-explain-and-audit-the-sample-centroid-constraint-and-zero-residual-sum-for-a-fit-with-intercept.q4",
         "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect.q4",
-        "math.paired-verify-a-software-fit-by-recomputing-centered-sums-and-checking-which-rows-and-intercept-it-used.q4"
+        "math.paired-verify-a-software-fit-by-recomputing-centered-sums-and-checking-which-rows-and-intercept-it-used.q4",
+        "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect.q2"
       ]
     },
     {
@@ -21150,7 +21201,7 @@
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 3 统计（3）2×2列联表②（第 47 页）",
-      "outcome": "预先选显著性水平，用2×2表的临界值作结论。检查边际合计是否允许计算统计量，用组内率比较方向。",
+      "outcome": "预先选显著性水平，用2×2表的临界值作结论。检查边际合计是否允许计算统计量，用组内率比较方向。固定行列合计后，由一个格的计数还原整表，区分单表概率和按给定规则汇总的尾概率。",
       "topics": [
         "math.paired-check-small-expected-counts-and-nonindependent-observations-before-using-the-chi-square-reference",
         "math.paired-compare-a-two-by-two-independence-statistic-with-a-preselected-chi-square-critical-value",
@@ -21159,7 +21210,8 @@
         "math.paired-interpret-a-right-tail-p-value-as-a-probability-under-the-null-and-state-the-limits-of-nonrejection",
         "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance",
         "math.paired-state-the-null-and-alternative-for-a-two-category-independence-test-in-the-target-population",
-        "math.paired-use-the-two-by-two-cross-product-shortcut-and-check-label-order-without-losing-association-direction"
+        "math.paired-use-the-two-by-two-cross-product-shortcut-and-check-label-order-without-losing-association-direction",
+        "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples"
       ],
       "questions": [
         "math.paired-compare-a-two-by-two-independence-statistic-with-a-preselected-chi-square-critical-value.q1",
@@ -21192,7 +21244,9 @@
         "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance.q2",
         "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance.q3",
         "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance.q4",
-        "math.paired-use-the-two-by-two-cross-product-shortcut-and-check-label-order-without-losing-association-direction.q4"
+        "math.paired-use-the-two-by-two-cross-product-shortcut-and-check-label-order-without-losing-association-direction.q4",
+        "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples.q2",
+        "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples.q4"
       ]
     },
     {

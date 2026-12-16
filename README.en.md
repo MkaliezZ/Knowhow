@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R492 · Practice review and paths across nine subjects
+## R493 · Practice review and paths across nine subjects
+
+R493 links 41 senior mathematics questions to curriculum outcomes across 25 topics, including nine newly linked topics. The 28 revised prompts define the events in a two-coin trial and clarify rounding boundaries, among other changes. All 342 remaining mathematics questions in `question-review.csv` are in primary or junior grades. Separately, `practice-review.csv` lists 14 senior mathematics enrichment references for review. Use the R493 graph and practice archives together.
 
 R492 links 57 senior mathematics questions on functions, derivatives and complex numbers to curriculum outcomes across 35 topics, including 14 newly linked topics. We revised 28 prompts. The teacher key uses f(x)=x/(1+x²) to distinguish residuals from errors in root estimates. The residual at 10 is smaller than at 1, yet 10 is farther from the only real root, 0. Use the R492 graph and practice archives together.
 
@@ -46,19 +48,19 @@ R474 links 181 history, 102 biology and 25 math questions to curriculum outcomes
 
 R473 maps 180 history, 86 biology and 67 Chinese exercises to 66 curriculum outcomes. For example, can a cropped photo establish low attendance throughout a meeting? Students check the full record. Use the R473 graph with R471 practice files.
 
-In `standards-review.csv`, 7,800 topics have direct curriculum links and 18,022 await review. Questions in `question-review.csv` span 605 topics, of which 187 also lack direct curriculum links. Join the two tables by topic ID. Nearby outcomes are leads only.
+In `standards-review.csv`, 7,809 topics have direct curriculum links and 18,013 await review. Questions in `question-review.csv` span 580 topics, of which 178 also lack direct curriculum links. Join the two tables by topic ID. Nearby outcomes are leads only.
 
 R472 links 168 history, 108 biology and 39 math exercises to 76 curriculum outcomes. For example, if a population grows despite 20 births and 21 deaths, net migration must exceed one individual. Look up R472 graph IDs in the R471 practice archive.
 
 R471 revises 25 grade 7 ordinal tasks using reverse order, tied rankings, cancellations and other changes of position. Both exporters check for prompts on the same topic that differ only in numbers. Use the R471 graph and practice archives together.
 
-R471 links 34 geography questions to curriculum outcomes. In the graph archive, `question-evidence-counts.csv` separates questions with and without page references by subject. For questions without pages, direct curriculum links take precedence over other categories. Filter `question-review.csv` by subject to review 605 topics. Look up basic and transfer IDs in `question-evidence.csv` for prompts and in the R492 teacher files for answers.
+R471 links 34 geography questions to curriculum outcomes. In the graph archive, `question-evidence-counts.csv` separates questions with and without page references by subject. For questions without pages, direct curriculum links take precedence over other categories. Filter `question-review.csv` by subject to review 580 topics. Look up basic and transfer IDs in `question-evidence.csv` for prompts and in the R493 teacher files for answers.
 
 R470 maps 15 physics and 9 chemistry questions to curriculum outcomes. Students explain why one frequency cannot establish the width of a resonance peak or calculate single-pass and overall conversion from the same flow diagram. IDs match the R471 practice archive.
 
 R469 links 30 senior English report exercises to four learning outcomes. For example, does a supplier accepting an order mean the chairs have arrived? Use the R469 graph with the R471 practice archive.
 
-R468 adds 50 grade 7 short-answer questions on 25 English ordinals. Students spell an ordinal and then work out a new position from a change in rank, performance order or travel plans. Look up R492 exercise IDs in `english/vocabulary.csv` in the graph archive. Of 7,740 entries, 6,822 have both basic and transfer assessments and 918 appear only in context. The final columns prefer a pair on the same topic, then the closest grade for that term. They stay blank when no complete pair exists.
+R468 adds 50 grade 7 short-answer questions on 25 English ordinals. Students spell an ordinal and then work out a new position from a change in rank, performance order or travel plans. Look up R493 exercise IDs in `english/vocabulary.csv` in the graph archive. Of 7,740 entries, 6,822 have both basic and transfer assessments and 918 appear only in context. The final columns prefer a pair on the same topic, then the closest grade for that term. They stay blank when no complete pair exists.
 
 R464–R465 linked 175 [junior English exercises](content/standards/english.json) to curriculum outcomes across Grades 7, 8 and 9 (60, 70 and 45 questions respectively). This revision adds 72 questions across 32 outcomes. For example, students infer the meaning of “damp” and identify “a little wet” in the following sentence as the clue.
 
@@ -68,15 +70,15 @@ R458–R460 linked 396 existing [primary and junior math](content/standards/math
 
 R453–R457 linked 524 existing [history](content/standards/history.json) exercises to 104 learning outcomes. This revision adds 25 junior and 147 senior history questions across 20 outcomes. For example, students identify the purpose of Shang and Western Zhou records before comparing institutions. See `outcome-questions.csv` for IDs and outcomes. Textbook pages remain unverified.
 
-The graph archive adds `required-practice.csv` for 4,370 targets with 4,731 required links. Of these targets, 200 involve another subject. Filter by `physics.buoyancy` to review displaced volume and density in either order before practicing Archimedes’ principle. Look up both exercise IDs per row in the R492 bank. The table excludes optional links and targets without recorded prerequisites.
+The graph archive adds `required-practice.csv` for 4,370 targets with 4,731 required links. Of these targets, 200 involve another subject. Filter by `physics.buoyancy` to review displaced volume and density in either order before practicing Archimedes’ principle. Look up both exercise IDs per row in the R493 bank. The table excludes optional links and targets without recorded prerequisites.
 
 Eighteen new links connect math to chemistry. For example, find the least common multiple of 2 and 3, then divide 6 by each electron count to obtain half-reaction multipliers of 3 and 2.
 
 Fourteen new links connect math and physics. For example, test proportionality in a table, then check whether sliding friction divided by normal force stays constant. Find both sets of exercises in `cross-practice.csv`.
 
-[Nine additional Grade 2 math exercise groups](content/textbooks/math-pep-two-lower-r447.md) give 13 existing questions their first textbook page links. Continue using the R492 practice bank.
+[Nine additional Grade 2 math exercise groups](content/textbooks/math-pep-two-lower-r447.md) give 13 existing questions their first textbook page links. Continue using the R493 practice bank.
 
-In the graph archive, `question-evidence.csv` lists 17,068 questions without page links. Direct curriculum registrations account for 13,033 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 1,288 questions await review. Curriculum alignment does not establish a textbook page.
+In the graph archive, `question-evidence.csv` lists 17,068 questions without page links. Direct curriculum registrations account for 13,074 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 1,247 questions await review. Curriculum alignment does not establish a textbook page.
 
 [Eight new biology questions](content/standards/biology.md) cover evidence in reports and food safety claims. Three citations now point to PDF page 58 of the EPA guide for the definition of a non-detect.
 
@@ -84,25 +86,25 @@ In the graph archive, `practice-sources.csv` lists source records by question ID
 
 The practice bank’s `teacher/英语听力.csv` covers 3,809 questions and 3,757 recordings. Source notes supply text for 3,447 questions, two include scripts and 52 list letter sequences. This release adds [304 transcripts and four nonverbal sound descriptions](content/audio/english-listening-notes.csv) and corrects three explanations. Local speech recognition was supplemented by question checks and selective listening. Individual human review is pending. Keep the student folder next to the teacher folder.
 
-The new `chinese/specials.csv` indexes 7,913 entries across 12 primary volumes, covering character reading, alternate pronunciations, handwriting, vocabulary, strokes and radicals. They reference 15,348 distinct questions in the R492 bank. For the 72 writing characters without a separate reading entry, use `chinese/oral-student.csv` for sentence reading, phrase reading and speaking. The companion `chinese/oral-teacher.csv` lists pronunciations and writing-list locations. These original classroom tasks are separate from online diagnostic counts.
+The new `chinese/specials.csv` indexes 7,913 entries across 12 primary volumes, covering character reading, alternate pronunciations, handwriting, vocabulary, strokes and radicals. They reference 15,348 distinct questions in the R493 bank. For the 72 writing characters without a separate reading entry, use `chinese/oral-student.csv` for sentence reading, phrase reading and speaking. The companion `chinese/oral-teacher.csv` lists pronunciations and writing-list locations. These original classroom tasks are separate from online diagnostic counts.
 
-The new `chinese/lessons.csv` links 2,921 sections and 2,335 page activities across 31 Chinese volumes to 2,541 topics and 8,381 distinct questions in the R492 practice bank. Filter by edition, volume and parent section. For 1,564 preparatory sections, use the classroom observation prompts to assess performance.
+The new `chinese/lessons.csv` links 2,921 sections and 2,335 page activities across 31 Chinese volumes to 2,541 topics and 8,381 distinct questions in the R493 practice bank. Filter by edition, volume and parent section. For 1,564 preparatory sections, use the classroom observation prompts to assess performance.
 
 The [Chemistry Required 1](content/textbooks/chemistry-pep-required-one-page-guide.md) and [Selective 2](content/textbooks/chemistry-pep-structure-page-guide.md) introductions start on printed page 2 after the contents. Three new entries reuse six questions about material changes, pottery and evidence for microscopic structure.
 
-Three new indexes link textbook positions to the R492 practice bank. Physics (`physics/practice.csv`) covers 1,558 exercise groups in nine volumes. Chemistry (`chemistry/practice.csv`) covers 1,499 groups in nine volumes. Checks start on page 2 for Chemistry Required 1 and Selective 2. Unnumbered end plates use electronic page numbers. The five-four civics index (`civics/five-four/practice.csv`) covers 667 groups across 13 volumes, some only in part. The Grade 8 Unit 2 opener reuses two Grade 7 exercises. Its position was inferred from adjacent pages.
+Three new indexes link textbook positions to the R493 practice bank. Physics (`physics/practice.csv`) covers 1,558 exercise groups in nine volumes. Chemistry (`chemistry/practice.csv`) covers 1,499 groups in nine volumes. Checks start on page 2 for Chemistry Required 1 and Selective 2. Unnumbered end plates use electronic page numbers. The five-four civics index (`civics/five-four/practice.csv`) covers 667 groups across 13 volumes, some only in part. The Grade 8 Unit 2 opener reuses two Grade 7 exercises. Its position was inferred from adjacent pages.
 
 The new `same-practice.csv` pairs exercises at both ends of 30,182 within-subject links, covering all 25,822 registered topics. Together with `cross-practice.csv`, it references 51,644 distinct questions. After adding 14 within-subject and 16 cross-subject links, reaching a different subject takes at most three steps when browsing in either direction.
 
 Seven links connect mathematics to other subjects. For example, when clustering cities by temperature and rainfall, check whether changing millimetres to centimetres changes the groups before choosing scales and weights.
 
-The graph archive now includes `cross-practice.csv`. Each of the 18,641 cross-subject links retains its direction and rationale. Both endpoints list a basic question and a transfer question from the same page. Look up the 42,212 distinct questions by subject and ID in the R492 bank. The endpoints may be taught in different grades.
+The graph archive now includes `cross-practice.csv`. Each of the 18,641 cross-subject links retains its direction and rationale. Both endpoints list a basic question and a transfer question from the same page. Look up the 42,212 distinct questions by subject and ID in the R493 bank. The endpoints may be taught in different grades.
 
 The new `geography/practice.csv` covers four junior and five senior PEP geography volumes. Its 1,198 exercise groups link 977 topics to 2,262 distinct questions at 1,030 positions, including 11 chapter openers and two unnumbered maps. Export checks book identifiers, electronic page offsets and sequence gaps. These checks do not establish complete coverage of the concepts on each page.
 
 Four original biology questions draw on the [elective module guidance](content/standards/biology.md). Page 37 supports comparing research outcomes across groups, and page 45 introduces stimulus and response through language tasks.
 
-Four new geography links cover drought timing, stellar altitude, satellite reception and seabed habitats. All 26 geography topics in the source review now link directly to another core subject. The new `review-pairs.csv` lists 105 exercise groups for 93 pending source checks. Match topic, edition and volume with `practice-review.csv`, then look up both question types in the R492 practice bank. The recorded exercise locations do not establish page matches.
+Four new geography links cover drought timing, stellar altitude, satellite reception and seabed habitats. All 26 geography topics in the source review now link directly to another core subject. The new `review-pairs.csv` lists 105 exercise groups for 93 pending source checks. Match topic, edition and volume with `practice-review.csv`, then look up both question types in the R493 practice bank. The recorded exercise locations do not establish page matches.
 
 The history/senior-practice.csv index lists 1,669 distinct exercises for 101 numbered lessons and five activity lessons across five senior history books. Two further questions based on a UN document appear in history/senior-supplements.csv. The governance volume adds 82 questions, with paired exercises on all 112 pages.
 

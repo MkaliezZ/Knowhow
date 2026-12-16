@@ -500316,9 +500316,9 @@
     {
       "id": "math.bound-the-sum-of-a-positive-ratio-and-its-reciprocal-and-check-scaled-equality.q2",
       "topic": "math.bound-the-sum-of-a-positive-ratio-and-its-reciprocal-and-check-scaled-equality",
-      "prompt": "a=2、b=8。2a/b+b/(2a)等于多少？用小数回答。",
+      "prompt": "基本不等式给出 t+1/t≥2（t>0）。取 t=2a/b，a=2、b=8。求 t+1/t 的值，用小数回答。",
       "hint": "依次计算两个互为倒数的数。",
-      "feedback": "两项为1/2与2，相加为2.5。",
+      "feedback": "t=4/8=0.5，故 t+1/t=0.5+2=2.5。因为 t≠1，未取等号。",
       "transfer": false,
       "type": "number",
       "value": 2.5,
@@ -501261,9 +501261,9 @@
     {
       "id": "math.find-a-constrained-reciprocal-sum-optimum-when-the-equality-point-is-outside.q2",
       "topic": "math.find-a-constrained-reciprocal-sum-optimum-when-the-equality-point-is-outside",
-      "prompt": "令F(x)=x+18/x，计算F(6)−F(3)。",
+      "prompt": "正整数 x 的目标函数为 F(x)=x+18/x。连续取等点 √18 不是整数。比较候选值时，F(6)−F(3) 是多少？",
       "hint": "这两个输入分列√18两侧，直接代入，或比较6×3与18。",
-      "feedback": "F(6)=9、F(3)=9，差为0；也可由uv=18得到。",
+      "feedback": "F(6)=6+3=9，F(3)=3+6=9，差为 0。这只说明这两个候选值相同，不能据此认定它们最优，例如 F(4)=8.5。",
       "transfer": false,
       "type": "number",
       "value": 0.0,
@@ -501657,9 +501657,9 @@
     {
       "id": "math.explain-am-gm-geometrically-by-comparing-an-altitude-with-a-semicircle-radius.q2",
       "topic": "math.explain-am-gm-geometrically-by-comparing-an-altitude-with-a-semicircle-radius",
-      "prompt": "直径两段分别为4和9。按斜边高关系，分点到半圆的垂线段长是多少？",
+      "prompt": "在直径为 AB 的半圆中，点 D 在线段 AB 上，AD=4，DB=9。过 D 作 AB 的垂线交半圆弧于 P。求线段 DP 的长度。",
       "hint": "把两段长度相乘再取正平方根。",
-      "feedback": "高的平方等于4×9=36，高为6。",
+      "feedback": "∠APB 为直角，DP 是斜边上的高，故 DP²=AD×DB=36。取正根得 DP=6，即两段长度的几何平均数。",
       "transfer": false,
       "type": "number",
       "value": 6.0,
@@ -501684,9 +501684,9 @@
     {
       "id": "math.explain-am-gm-geometrically-by-comparing-an-altitude-with-a-semicircle-radius.q4",
       "topic": "math.explain-am-gm-geometrically-by-comparing-an-altitude-with-a-semicircle-radius",
-      "prompt": "某半圆直径长14。为了让图中垂线高等于半径，左段直径应取多少？",
+      "prompt": "半圆的直径 AB 长 14。D 在 AB 上，过 D 作垂线交圆弧于 P。若 DP 恰等于半径，AD 应为多少？",
       "hint": "取等要求垂足放在圆心。",
-      "feedback": "直径从中心等分，左段长为7。",
+      "feedback": "设 AD=x，则 DP²=x(14−x)=49−(x−7)²。要使 DP=7，须 x=7，即 D 是圆心。",
       "transfer": true,
       "type": "number",
       "value": 7.0,
@@ -505556,7 +505556,7 @@
     {
       "id": "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference.q2",
       "topic": "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference",
-      "prompt": "某时刻正基准输出为20，测得输出为18。以基准作分母，相对偏差是百分之多少？",
+      "prompt": "参考输出 R=20，实测输出 M=18。用 |M−R|/R 表示相对偏差的大小。这个偏差是百分之多少？",
       "hint": "用两数差的绝对值除以20。",
       "feedback": "偏差2除以基准20等于10%。",
       "transfer": false,
@@ -505717,7 +505717,7 @@
     {
       "id": "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference.q4",
       "topic": "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference",
-      "prompt": "设R(x)=x+4，M(x)=R(x)+x²。对候选整数x=0、1、2、3、4，用相对偏差不超过25%筛选，有几个合格？",
+      "prompt": "设参考值 R(x)=x+4，测值 M(x)=R(x)+x²。在整数 0 至 4 中，有几个 x 满足 |M(x)−R(x)|/R(x)≤25%？",
       "hint": "候选的R均正，条件化为4x²≤x+4。",
       "feedback": "只有0和1满足；对2、3、4代入均超过界限。",
       "transfer": true,
@@ -505729,7 +505729,7 @@
     {
       "id": "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference.q5",
       "topic": "math.solve-a-quadratic-model-agreement-band-relative-to-a-varying-positive-reference",
-      "prompt": "参考R(t)=10+2t，测值模型M(t)=R(t)+(t−2)²。t只取0至6的整数。用相对偏差不超过20%验收，有几个时点合格？",
+      "prompt": "参考值 R(t)=10+2t，测值 M(t)=R(t)+(t−2)²。若 t 只取 0 至 6 的整数，有几个时点满足 |M(t)−R(t)|/R(t)≤20%？",
       "hint": "各候选R皆正，比较(t−2)²与2+0.4t。",
       "feedback": "t=1、2、3达标；0与4的平方差为4且超过各自界，其余候选也不达标。",
       "transfer": true,
@@ -552933,7 +552933,7 @@
     {
       "id": "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol.q2",
       "topic": "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol",
-      "prompt": "该随机应答规则对“是”和“否”各有固定答复的路径。看到某个人答“是”，能否直接确定真实答案？",
+      "prompt": "调查时每人独立随机抽取一条保密指令，概率分别为 1/4 固定答“是”、1/4 固定答“否”、1/2 如实回答。只看到某人答“是”，能否确定其真实答案？",
       "hint": "列出某个“是”如何从两条路径产生。",
       "feedback": "强制与如实的路径都可能得到“是”，仅由这一条输出无法唯一确定真实值。",
       "transfer": false,
@@ -552965,7 +552965,7 @@
     {
       "id": "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol.q4",
       "topic": "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol",
-      "prompt": "有限样本观察“是”略低于25%，公式2(q−1/4)给负值。应怎样解释？",
+      "prompt": "随机应答模型中，真实比例为 p，答“是”的概率为 1/4+p/2。用样本中答“是”的频率 q 估计 p，得到 2(q−1/4)。若 q 略低于 25%，怎样解释这个负估计值？",
       "hint": "比较公式的结果与目标参数的可行范围。",
       "feedback": "模型中的总“是”概率至少为25%，有限样本的观测比例可以更低。超界值不能当作真实比例。",
       "transfer": true,
@@ -558613,7 +558613,7 @@
     {
       "id": "math.prob-identify-dependence-caused-by-a-shared-random-condition.q4",
       "topic": "math.prob-identify-dependence-caused-by-a-shared-random-condition",
-      "prompt": "两台独立机器每次各自取一张随机条件卡，两个抽卡过程独立。与两台共用一张条件卡相比，变化是什么？",
+      "prompt": "两台设备原先每轮共用一张随机条件卡。改为每轮各自独立地从相同的条件分布抽一张卡。这个改动直接消除了哪种依赖来源？",
       "hint": "独立取卡仍可能恰巧抽到同一标签。",
       "feedback": "共用随机变量的耦合被移除。如果还有其他共用机制，应另外检验。",
       "transfer": true,
@@ -558765,9 +558765,9 @@
     {
       "id": "math.prob-show-that-pairwise-independence-does-not-fix-a-triple-intersection.q2",
       "topic": "math.prob-show-that-pairwise-independence-does-not-fix-a-triple-intersection",
-      "prompt": "对同一硬币模型，A∩B∩C的概率是多少？",
+      "prompt": "独立抛两枚公平硬币各一次。A 表示第一枚正面朝上，B 表示第二枚正面朝上，C 表示两枚朝向相同。求 P(A∩B∩C)。",
       "hint": "前两枚都正时，同面必发生。",
-      "feedback": "只剩正正，实际概率1/4，大于三个边际乘积1/8。",
+      "feedback": "四种等可能结果中，只有两枚都为正面时三个事件同时发生，所以概率是 1/4。三事件的概率乘积为 1/8，不能把它们当作相互独立。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -558797,9 +558797,9 @@
     {
       "id": "math.prob-show-that-pairwise-independence-does-not-fix-a-triple-intersection.q4",
       "topic": "math.prob-show-that-pairwise-independence-does-not-fix-a-triple-intersection",
-      "prompt": "三个独立随机位分别由不同公平硬币获得，另一方案在第二位为0时让第三位等于第一位，为1时取第一位的相反值。为何不能只比较各位的边际来判断两个方案等价？",
+      "prompt": "甲用三枚独立公平硬币生成三个随机位。乙先独立生成前两个公平随机位，第二位为 0 时第三位复制第一位，为 1 时第三位取第一位的相反值。为何只比较各位的边际概率不足以判断两方案等价？",
       "hint": "第三位是否由前两位控制会影响可能的整体组合。",
-      "feedback": "边际仅描述单个位置的机会，不能说明各位置联合分布。",
+      "feedback": "每一位取 0 的概率都为 1/2。但输出 000 的概率在甲中为 1/8，在乙中为 1/4，联合分布不同。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -558953,9 +558953,9 @@
     {
       "id": "math.prob-sum-separate-model-expected-counts-when-repeat-batches-have-different-rates.q2",
       "topic": "math.prob-sum-separate-model-expected-counts-when-repeat-batches-have-different-rates",
-      "prompt": "60个时段中30个给出30%概率，另30个给出10%概率。要判断采用两档概率的模型是否与记录大致一致，应优先保留什么？",
+      "prompt": "60 个时段中，模型对其中 30 个预测事件发生概率为 30%，另 30 个预测为 10%。要分别核对两档概率与实测频率是否大致一致，应保留什么信息？",
       "hint": "使每档预测和实测有同一个样本范围。",
-      "feedback": "整体误差可能抵消，分档记录可揭示究竟在哪一档偏离。",
+      "feedback": "两档的预计次数分别为 30×0.3=9 和 30×0.1=3。只看总数 12 会掩盖两档方向相反的偏差，应分档保留实际次数和时段数。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -559049,7 +559049,7 @@
     {
       "id": "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic.q4",
       "topic": "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic",
-      "prompt": "有两份20轮试验记录，甲的同发频率偏差大，乙小。负责人只公开乙并说过程独立。哪项做法更可靠？",
+      "prompt": "两批各 20 轮的试验中，甲批两事件同时发生的频率与两边际频率之积相差较大，乙批相差较小。负责人只公布乙批就声称两事件独立。怎样处理更可靠？",
       "hint": "选择公开哪一批会改变读者看到的证据。",
       "feedback": "保留完整观察与预先确定的重复方式可以检验结论是否稳定。",
       "transfer": true,
@@ -559081,7 +559081,7 @@
     {
       "id": "math.prob-bound-probability-approximation-error-with-a-fixed-number-of-random-codes.q2",
       "topic": "math.prob-bound-probability-approximation-error-with-a-fixed-number-of-random-codes",
-      "prompt": "用均匀0到9的一位数字模拟37%的成功率，且每码须计入。可实现的最小绝对差是？",
+      "prompt": "每轮从 0 至 9 等概率抽一个数字。固定每个数字代表成功或失败，不丢弃任何数字，也不另抽。用这种方法模拟 37% 的成功率，可实现的最小绝对误差是多少个百分点？",
       "hint": "最接近37%的可实现比例是40%。",
       "feedback": "最近整数成功码数为4，4/10=40%，与37%相差3个百分点。",
       "transfer": false,
@@ -559113,7 +559113,7 @@
     {
       "id": "math.prob-bound-probability-approximation-error-with-a-fixed-number-of-random-codes.q4",
       "topic": "math.prob-bound-probability-approximation-error-with-a-fixed-number-of-random-codes",
-      "prompt": "用一次有效均匀抽码模拟0.35。方案甲用0到9，方案乙用00到99，每个码都必须计入。关于精确性哪项成立？",
+      "prompt": "每轮只抽一个等可能的码，预先把所有码分别标为成功或失败。为模拟成功率 0.35，甲用 0 至 9，乙用 00 至 99。哪种说法正确？",
       "hint": "精确实现需要目标概率乘码数是整数。",
       "feedback": "0.35×100=35可行，而0.35×10=3.5个码不可实现。",
       "transfer": true,
@@ -559273,7 +559273,7 @@
     {
       "id": "math.prob-combine-reproducible-random-seeds-with-independently-generated-simulation-batches.q2",
       "topic": "math.prob-combine-reproducible-random-seeds-with-independently-generated-simulation-batches",
-      "prompt": "为了让同学复现某一批模拟，最直接应分享哪些信息？",
+      "prompt": "用伪随机数生成器模拟抛硬币。若想让同学按相同顺序复现这批模拟及其频率，除约定相同的成功判定规则与轮数外，还应分享哪些信息？",
       "hint": "复现同一序列和判定规则需要可追踪的输入。",
       "feedback": "把发生器、初始化和映射规则说清才能重演该批。",
       "transfer": false,
@@ -559305,7 +559305,7 @@
     {
       "id": "math.prob-combine-reproducible-random-seeds-with-independently-generated-simulation-batches.q4",
       "topic": "math.prob-combine-reproducible-random-seeds-with-independently-generated-simulation-batches",
-      "prompt": "同一批模拟计算结果与理论值不同，怀疑映射代码写反。初查为什么可以重用原种子？",
+      "prompt": "模拟频率与理论概率不同，怀疑把成功和失败的编码写反。在相同的伪随机算法、参数和抽取顺序下，初查时重用原种子有什么好处？",
       "hint": "测试程序时需要固定触发问题的输入。",
       "feedback": "在同一序列上对照手算与实现，可定位差异由映射还是数据解读造成。",
       "transfer": true,
@@ -559337,7 +559337,7 @@
     {
       "id": "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype.q2",
       "topic": "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype",
-      "prompt": "单基因模型里两方均呈显性表型，共同模型出现过一个aa后代。在模型假设成立时，哪一对亲本基因型可解释？",
+      "prompt": "在一个理想概率模型里，每一方的类型为 AA、Aa 或 aa，各自随机贡献一个字母。AA 和 Aa 均显示为显性，aa 显示为隐性。已知双方都显性，且曾共同给出结果 aa。哪一对类型符合观察？",
       "hint": "要出现aa，两方都要能贡献a，还须各自表型显性。",
       "feedback": "同时满足两条件的亲本分别须有一个A和一个a。",
       "transfer": false,
@@ -559369,9 +559369,9 @@
     {
       "id": "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype.q4",
       "topic": "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype",
-      "prompt": "某显性表型个体与基因型aa组成理想模型。分析者直接取AA和Aa的两个预测的平均。额外需要什么才能把这个平均解释为总体概率？",
+      "prompt": "从只含 AA 和 Aa 两类的显性群体随机选一个个体，与 aa 配对。两类对应的结果 aa 的预测概率分别为 0 和 1/2。要计算总体概率，何时能直接取算术平均？比例不等时应怎样处理？",
       "hint": "列出两种可能与确定两者同样常见是不同步骤。",
-      "feedback": "报告总体预测需用每个隐藏基因型的实际或假定比例加权。",
+      "feedback": "若 Aa 占比为 p，则总体概率为 (1−p)×0+p×1/2=p/2。只有 p=1/2 时才等于两种预测的算术平均数 1/4。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -580726,7 +580726,7 @@
     {
       "id": "math.seq-derive-the-ratio-update-for-a-positive-fibonacci-type-sequence-and-distinguish-a-candidate-limit-from-a-proof.q4",
       "topic": "math.seq-derive-the-ratio-update-for-a-positive-fibonacci-type-sequence-and-distinguish-a-candidate-limit-from-a-proof",
-      "prompt": "一份报告计算了若干项比并解出正固定值，就断言所有这样的数列比一定收敛。还缺哪条论证？",
+      "prompt": "正数列满足 aₙ₊₂=aₙ₊₁+aₙ。设 rₙ=aₙ₊₁/aₙ，则 rₙ₊₁=1+1/rₙ。有人算了几项，再解出 r=1+1/r 的正根，就断言比值数列一定收敛。还缺哪一步？",
       "hint": "固定值方程描述“如果稳定，可能在哪里”，并不证明会稳定。",
       "feedback": "需要独立地论证比值的收敛性，不能用已经假设的极限去证明极限存在。",
       "transfer": true,
@@ -580790,9 +580790,9 @@
     {
       "id": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts.q4",
       "topic": "math.seq-turn-a-layered-solid-count-into-a-nested-sequence-sum-and-check-which-layer-a-formula-counts",
-      "prompt": "你读到古代计算的一张层状示意图，想用现代等差和符号写解答。哪种做法合理？",
+      "prompt": "一幅古代堆垛示意图把第 k 层画成 k 行，每行依次有 1 至 k 件。用现代等差数列求和符号说明前 n 层共有多少件时，应怎样交代排布与记法？",
       "hint": "形状和层号决定每层公式，记法来源也应明确。",
-      "feedback": "同层和全部累计有不同的计数对象。说明原图假设与自己的转写，有助于读者核验结果。",
+      "feedback": "第 k 层有 1+2+…+k=k(k+1)/2 件。把该式从 k=1 累加到 n 才是总数。应写明依据的排布，并说明这些符号是现代转写。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -595145,13 +595145,13 @@
     {
       "id": "math.rv-distinguish-point-probability-from-interval-area-for-a-continuous-measurement-model.q2",
       "topic": "math.rv-distinguish-point-probability-from-interval-area-for-a-continuous-measurement-model",
-      "prompt": "仪器四舍五入到0.1 cm，屏上显示10.0 cm。连续真实值大致落在哪个区间？",
+      "prompt": "某仪器只对连续读数做四舍五入，保留到 0.1 cm，恰在中点时向上取。屏幕显示 10.0 cm，舍入前的读数在哪个区间？",
       "hint": "舍入到一位小数时，半个舍入单位是多少？",
-      "feedback": "临近的两个分界是10.0±0.05。精确分界的入选方式不改变连续模型下的区间概率。",
+      "feedback": "9.95 cm 恰好进到 10.0 cm，而 10.05 cm 进到 10.1 cm。因此原读数区间为 [9.95,10.05) cm。连续密度下单个端点的概率为零。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "从9.95 cm到10.05 cm",
+        "[9.95,10.05) cm",
         "只等于10.0 cm",
         "从9.90 cm到10.10 cm",
         "从10.0 cm到10.1 cm"
@@ -595177,7 +595177,7 @@
     {
       "id": "math.rv-distinguish-point-probability-from-interval-area-for-a-continuous-measurement-model.q4",
       "topic": "math.rv-distinguish-point-probability-from-interval-area-for-a-continuous-measurement-model",
-      "prompt": "X有连续密度。要比较P(a<X<b)和P(a≤X≤b)，应怎么判断？",
+      "prompt": "随机变量 X 具有连续概率密度，例如服从正态分布。若 a<b，比较 P(a<X<b) 和 P(a≤X≤b)，哪个判断正确？",
       "hint": "两事件的差别仅是两个单点。",
       "feedback": "给连续区间加上两个零质量端点不会改变总概率。",
       "transfer": true,
@@ -595605,9 +595605,9 @@
     {
       "id": "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.q4",
       "topic": "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results",
-      "prompt": "软件给一个尾概率显示为0.000。要判断模型中的事件是否绝对不可能，首先查什么？",
+      "prompt": "一个正态分布模型的右尾概率在软件中显示为 0.000。要判断该事件是否真的不可能，首先应查什么？",
       "hint": "极小但正的数可能被固定小数格式显示成零。",
-      "feedback": "可增加显示精度或用事件是否包含可行取值来复核。打印为零本身无法证明精确零。",
+      "feedback": "先核对显示精度、阈值和模型范围。方差为正的正态分布在任何有限阈值右侧都有正概率，保留三位小数时很小的概率可能显示为 0.000。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -600978,7 +600978,7 @@
     {
       "id": "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect.q2",
       "topic": "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect",
-      "prompt": "只选首次极慢的一群完成第二次任务，第二次平均没有首次那么极端。能否仅由这一比较证明新训练有效？",
+      "prompt": "只挑选首次用时特别长的学生接受训练并复测。复测的平均用时比首次短，能否仅凭这一比较证明训练有效？",
       "hint": "首次筛选可能选进受到偶然因素影响特别大的读数。",
       "feedback": "第二次偶然因素改变后，整体可能靠近中心。需加入相同筛选规则下的对照来识别训练作用。",
       "transfer": false,
@@ -601782,9 +601782,9 @@
     {
       "id": "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples.q2",
       "topic": "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples",
-      "prompt": "固定2×2表边际时，为什么只要知道左上格概率，就能给对应整个表赋同样的概率？",
+      "prompt": "固定 2×2 列联表的两行合计与两列合计。为什么左上格频数等于某个可行整数 k 的概率，恰好等于观察到对应整张表的概率？",
       "hint": "从第一行与第一列合计分别扣掉左上格。",
-      "feedback": "有了另外两格，右下也由总数决定。左上格取值与可行整表一一对应。",
+      "feedback": "已知左上格为 k，从第一行合计扣去 k 得右上格，从第一列合计扣去 k 得左下格。最后一格也随之确定，因此两个事件完全相同。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -601814,7 +601814,7 @@
     {
       "id": "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples.q4",
       "topic": "math.paired-connect-fixed-margin-exact-table-probabilities-to-hypergeometric-counting-for-small-samples",
-      "prompt": "某次精确比较只算观测到的那一张表的概率。若题目问“达到或比它更极端”的概率，还应做什么？",
+      "prompt": "固定 2×2 列联表的行列合计。按事先规定的统计量做精确检验时，已经算出观测表本身的概率。若要求与观测表同样极端或更极端的总概率，还要怎样做？",
       "hint": "“达到或更极端”通常包含多种可能的表。",
       "feedback": "须给可行表计算权重，并明确单侧或双侧及其极端规则，才能加总所问事件。",
       "transfer": true,
