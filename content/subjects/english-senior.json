@@ -411342,6 +411342,422 @@
       "case_sensitive": true,
       "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
       "feedback": "免交费用与先付款再返还不同。答案为 waiver。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-extrapolate-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The analysts used June figures to extrapolate to July. Check the July returns.” 请从描述实际发现的句子中摘出表示“根据已有数据外推”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "extrapolate"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The analysts used June figures to extrapolate to July.” 记录发现，extrapolate 表示根据已有数据外推。“Check the July returns.” 提出后续行动。答案为 extrapolate。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-extrapolate-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“Only two days were measured. To estimate the whole week we must ___ from those days.” 从 extrapolate / transcribe 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "extrapolate"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "用两天的数据推估一周需要外推，抄录只会得到原数据。答案为 extrapolate。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-counterexample-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Revise the conclusion. The appendix gives a counterexample to the claim.” 请从描述实际发现的句子中摘出表示“反例”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "counterexample"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The appendix gives a counterexample to the claim.” 记录发现，counterexample 表示反例。“Revise the conclusion.” 提出后续行动。答案为 counterexample。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-counterexample-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“The report says every trip was late. One early arrival is a ___.” 从 confirmation / counterexample 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "counterexample"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "一次提前到达就足以反驳全部迟到的说法。答案为 counterexample。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-appendix-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The appendix contains the full survey. Shorten the introduction.” 请从描述实际发现的句子中摘出表示“附录”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "appendix"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The appendix contains the full survey.” 记录发现，appendix 表示附录。“Shorten the introduction.” 提出后续行动。答案为 appendix。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-appendix-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“The detailed tables follow the final chapter. See the ___ at the back.” 从 appendix / preface 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "appendix"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "正文后补充详细表格的是附录，前言通常在正文前。答案为 appendix。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-spurious-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “A faulty sensor produced a spurious alarm. Replace the sensor.” 请从描述实际发现的句子中摘出表示“虚假的”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "spurious"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“A faulty sensor produced a spurious alarm.” 记录发现，spurious 表示虚假的。“Replace the sensor.” 提出后续行动。答案为 spurious。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-spurious-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“A software fault created a visit that never happened. Mark the entry as ___.” 从 legitimate / spurious 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "spurious"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "实际没有发生的访问产生了虚假记录。答案为 spurious。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-legitimate-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Keep the receipt. The audit confirmed a legitimate expense.” 请从描述实际发现的句子中摘出表示“正当的”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "legitimate"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The audit confirmed a legitimate expense.” 记录发现，legitimate 表示正当的。“Keep the receipt.” 提出后续行动。答案为 legitimate。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-legitimate-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“The rules expressly allow this claim and the receipts are genuine. The claim is ___.” 从 fraudulent / legitimate 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "legitimate"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "符合规定且凭证真实支持申请正当。答案为 legitimate。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-provenance-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The archive documents the painting’s provenance. Publish the ownership list.” 请从描述实际发现的句子中摘出表示“来源与流转历史”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "provenance"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The archive documents the painting’s provenance.” 记录发现，provenance 表示来源与流转历史。“Publish the ownership list.” 提出后续行动。答案为 provenance。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-provenance-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“The file traces the manuscript from its first owner to the museum. It documents its ___.” 从 provenance / condition 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "provenance"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "历任持有者说明藏品来历，保存状况需要另一类证据。答案为 provenance。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-bibliographic-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The index contains bibliographic details. Add the missing dates.” 请从描述实际发现的句子中摘出表示“书目方面的”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "bibliographic"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The index contains bibliographic details.” 记录发现，bibliographic 表示书目方面的。“Add the missing dates.” 提出后续行动。答案为 bibliographic。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-bibliographic-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“The list gives titles, publishers and publication dates. These are ___ details.” 从 biographical / bibliographic 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "bibliographic"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "书名和出版信息属于书目资料，人物生平才属于传记资料。答案为 bibliographic。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-erratum-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Update the budget table. An erratum corrects the stated cost.” 请从描述实际发现的句子中摘出表示“勘误条目”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "erratum"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“An erratum corrects the stated cost.” 记录发现，erratum 表示勘误条目。“Update the budget table.” 提出后续行动。答案为 erratum。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-erratum-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全行动安排或建议。“The journal issued a formal correction for one misprinted number. File the ___ with the article.” 从 abstract / erratum 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "erratum"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "单项印刷错误的正式更正属于勘误，摘要用于概括文章。答案为 erratum。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-annotation-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “An annotation explains the blue line. Check the chart labels.” 请从描述实际发现的句子中摘出表示“注释”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "annotation"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“An annotation explains the blue line.” 记录发现，annotation 表示注释。“Check the chart labels.” 提出后续行动。答案为 annotation。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-annotation-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“A note beside the graph explains a symbol. Keep this ___ next to the symbol.” 从 annotation / headline 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "annotation"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "紧邻图示解释符号的是注释。答案为 annotation。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-residual-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The test detected residual noise after filtering. Check the filter.” 请从描述实际发现的句子中摘出表示“残留的”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "residual"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The test detected residual noise after filtering.” 记录发现，residual 表示残留的。“Check the filter.” 提出后续行动。答案为 residual。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-residual-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“Most moisture was removed by drying. Measure the ___ moisture still in the sample.” 从 initial / residual 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "residual"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "干燥后仍留下的是残余水分，初始水分在干燥前测量。答案为 residual。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-redact-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Review the public copy. The editor had to redact home addresses.” 请从描述实际发现的句子中摘出表示“遮去敏感信息”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "redact"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The editor had to redact home addresses.” 记录发现，redact 表示遮去敏感信息。“Review the public copy.” 提出后续行动。答案为 redact。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-redact-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“Names must be hidden in the published transcript. Please ___ them before release.” 从 redact / highlight 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "redact"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "公开稿需要隐去姓名，突出显示会让姓名更醒目。答案为 redact。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-pseudonym-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “One speaker used a pseudonym. Protect the identity list.” 请从描述实际发现的句子中摘出表示“化名”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "pseudonym"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“One speaker used a pseudonym.” 记录发现，pseudonym 表示化名。“Protect the identity list.” 提出后续行动。答案为 pseudonym。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-pseudonym-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“The writer signs stories with an invented name to keep her identity private. She uses a ___.” 从 pseudonym / surname 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "pseudonym"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "为保护身份而虚构的署名是化名。答案为 pseudonym。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-municipal-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The municipal council approved the repairs. Request a start date.” 请从描述实际发现的句子中摘出表示“市政的”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "municipal"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The municipal council approved the repairs.” 记录发现，municipal 表示市政的。“Request a start date.” 提出后续行动。答案为 municipal。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-municipal-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“The city government owns and runs the library. It is a ___ facility.” 从 private / municipal 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "municipal"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "由市政府所有并运营说明属于市政设施。答案为 municipal。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-transit-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “Include ferry routes. The transit survey covered buses and trains.” 请从描述实际发现的句子中摘出表示“公共交通”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "transit"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The transit survey covered buses and trains.” 记录发现，transit 表示公共交通。“Include ferry routes.” 提出后续行动。答案为 transit。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-transit-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“The city offers one pass for buses and underground trains. It is a public ___ pass.” 从 transit / parking 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "transit"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "乘公交和地铁共用的票证用于公共交通，停车证用于停放车辆。答案为 transit。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-terminus-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The route ends at the riverside terminus. Update the route map.” 请从描述实际发现的句子中摘出表示“终点站”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "terminus"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The route ends at the riverside terminus.” 记录发现，terminus 表示终点站。“Update the route map.” 提出后续行动。答案为 terminus。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-terminus-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“All passengers leave here because the line ends here. This station is the ___.” 从 midpoint / terminus 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "terminus"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "线路在本站结束，说明它是终点站。答案为 terminus。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-feeder-basic",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "工作报告草稿 “The feeder bus connects the village to the main line. Check transfer times.” 请从描述实际发现的句子中摘出表示“接驳的”的英文词或短语，保留原拼写，不带标点。",
+      "transfer": false,
+      "accepted": [
+        "feeder"
+      ],
+      "case_sensitive": true,
+      "hint": "先区分已经观察到的情况和建议采取的行动。",
+      "feedback": "“The feeder bus connects the village to the main line.” 记录发现，feeder 表示接驳的。“Check transfer times.” 提出后续行动。答案为 feeder。"
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.r498-feeder-transfer",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "type": "text",
+      "prompt": "编辑工作报告，补全报告内容。“A short local route takes riders to the regional rail hub. It serves as a ___ route.” 从 long-distance / feeder 中选出合适的表达，只写所选英文。",
+      "transfer": true,
+      "accepted": [
+        "feeder"
+      ],
+      "case_sensitive": true,
+      "hint": "核对报告中的单位、对象和时间，再判断两个备选词的区别。",
+      "feedback": "短途线路把乘客送往铁路枢纽，起到接驳作用。答案为 feeder。"
     }
   ]
 }
