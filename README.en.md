@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R439 · Practice review and paths across nine subjects
+## R440 · Practice review and paths across nine subjects
+
+Three new indexes link textbook positions to the R437 practice bank. Physics (`physics/practice.csv`) covers 1,558 exercise groups in nine volumes. Chemistry (`chemistry/practice.csv`) covers 1,496 groups in nine volumes. Checks start on page 2 for Chemistry Required 1 and Selective 2. Unnumbered end plates use electronic page numbers. The five-four civics index (`civics/five-four/practice.csv`) covers 667 groups across 13 volumes, some only in part. The Grade 8 Unit 2 opener reuses two Grade 7 exercises. Its position was inferred from adjacent pages.
 
 The new `same-practice.csv` pairs exercises at both ends of 30,182 within-subject links, covering all 25,822 registered topics. Together with `cross-practice.csv`, it references 51,644 distinct questions. After adding 14 within-subject and 16 cross-subject links, reaching a different subject takes at most three steps when browsing in either direction.
 

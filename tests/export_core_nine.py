@@ -216,46 +216,106 @@ def relation_practice(table):
     table('cross-practice.csv', cross_rows)
 
 
-def geography_pages(table):
-    volumes = {
-        '七年级上册': ('4d045a6b-46f3-42de-9c91-89bc443cbeff', 122),
-        '七年级下册': ('8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac', 118),
-        '八年级上册': ('4e916d49-8495-4606-9a97-672ba6489eb8', 124),
-        '八年级下册': ('f02521c3-69db-4125-ab18-16e2232863ea', 111),
-        '必修第一册': ('e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c', 124),
-        '必修第二册': ('8452d2cf-1a23-4656-84b9-26616cbd2eff', 124),
-        '选择性必修1 自然地理基础': ('373d48bd-c1b4-4edd-b148-628713692ba3', 96),
-        '选择性必修2 区域发展': ('db7e6c9c-44b3-4818-96c6-ce81dabb3cc7', 93),
-        '选择性必修3 资源、环境与国家安全': ('f07377f5-2ced-4d59-a59d-fe3b37800ead', 118),
-    }
+def textbook_pages(table):
+    # Asset ID, electronic offset, first and last indexed position, optional unnumbered plate.
+    volume_pages(table, '地理', 'geography', {
+        ('人教版（2022年课标修订）', '七年级上册'): ('4d045a6b-46f3-42de-9c91-89bc443cbeff', 5, 1, 122, None),
+        ('人教版（2022年课标修订）', '七年级下册'): ('8bc3c0a8-5f4b-4d80-8427-e5d35a8669ac', 5, 1, 118, None),
+        ('人教版（2022年课标修订）', '八年级上册'): ('4e916d49-8495-4606-9a97-672ba6489eb8', 5, 1, 124, None),
+        ('人教版（2022年课标修订）', '八年级下册'): ('f02521c3-69db-4125-ab18-16e2232863ea', 5, 1, 111, None),
+        ('人教版（普通高中）', '必修第一册'): ('e2c5fb9c-9a73-4f1a-8fb5-10b1299c7f5c', 5, 1, 124, None),
+        ('人教版（普通高中）', '必修第二册'): ('8452d2cf-1a23-4656-84b9-26616cbd2eff', 5, 1, 124, None),
+        ('人教版（普通高中）', '选择性必修1 自然地理基础'): ('373d48bd-c1b4-4edd-b148-628713692ba3', 5, 1, 96, None),
+        ('人教版（普通高中）', '选择性必修2 区域发展'): ('db7e6c9c-44b3-4818-96c6-ce81dabb3cc7', 5, 1, 93, None),
+        ('人教版（普通高中）', '选择性必修3 资源、环境与国家安全'): ('f07377f5-2ced-4d59-a59d-fe3b37800ead', 5, 1, 118, None),
+    })
+    volume_pages(table, '物理', 'physics', {
+        ('人教版（2022课标）', '八年级上册'): ('e5618f17-c06e-4c4c-944e-0ee8ced25391', 7, 1, 159, None),
+        ('人教版（2022课标）', '八年级下册'): ('aec6de38-33d2-417a-bbdb-e39154a046a9', 5, 1, 124, None),
+        ('人教版（2022课标）', '九年级全一册'): ('ed5f6a59-0cc5-47e9-adc3-0033711700ea', 7, 1, 207, None),
+        ('人教版（2017课标）', '必修第一册'): ('708256b6-6f06-4d14-89c7-4df16dfe3b81', 5, 1, 125, None),
+        ('人教版（2017课标）', '必修第二册'): ('55baa3cc-156f-4358-8e28-bfa21a864450', 5, 1, 106, None),
+        ('人教版（2017课标）', '必修第三册'): ('dcd8cc6b-5380-4008-a2d0-a061f24d34dd', 5, 1, 136, None),
+        ('人教版（2017课标）', '选择性必修第一册'): ('346c3c04-1663-472c-849e-ff876dcf293f', 5, 1, 121, None),
+        ('人教版（2017课标）', '选择性必修第二册'): ('2ee7d7fa-1920-4d37-a179-91d5fd59b8c1', 5, 1, 115, None),
+        ('人教版（2017课标）', '选择性必修第三册'): ('2109c25c-2e52-4da3-8ab3-18cbe632ec11', 5, 1, 136, None),
+    })
+    volume_pages(table, '化学', 'chemistry', {
+        ('人教版（2022课标）', '九年级上册'): ('8c419b19-b3a9-4dbf-a8b4-546b7d337528', 7, 1, 186, None),
+        ('人教版（2022课标）', '九年级下册'): ('1998204c-f017-4f49-9000-0ba0b93d2a4d', 5, 1, 117, None),
+        ('人教版（五四学制·2022课标）', '八年级全一册'): ('29d7ea64-d588-4594-b06c-21412e8c0597', 7, 1, 186, None),
+        ('人教版（五四学制·2022课标）', '九年级全一册'): ('85fcce9b-ed0c-44cd-aa3a-e46ab38d5dab', 5, 1, 117, None),
+        ('人教版（2017课标）', '必修第一册'): ('5cd19072-e40d-4a73-8580-7b7ada5d4005', 5, 2, 129, 138),
+        ('人教版（2017课标）', '必修第二册'): ('07f7d663-a867-4eb6-ad39-03b55dbd4a65', 5, 1, 129, 138),
+        ('人教版（2017课标）', '选择性必修1 化学反应原理'): ('3502fe81-b23e-4f68-aa3d-7921e7932ec9', 5, 1, 127, 138),
+        ('人教版（2017课标）', '选择性必修2 物质结构与性质'): ('b82cefe7-d631-4bde-baf9-352ca033cba4', 3, 2, 105, 114),
+        ('人教版（2017课标）', '选择性必修3 有机化学基础'): ('c561d8ee-7c06-4cb1-9a4d-e34036f02d53', 5, 1, 154, 162),
+    })
+    volume_pages(table, '道德与法治', 'civics/five-four', {
+        ('统编版道德与法治（五四学制·义教修订教材）', '八年级下册'): ('87605985-2343-4f12-b4bc-c51a17dff568', 7, 1, 42, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '一年级下册'): ('4acfc766-9f04-4bc0-91e1-4abb64020ad7', 5, 1, 62, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '二年级上册'): ('e16e7a8b-dd2b-408f-b292-79f279284ef7', 5, 1, 65, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '二年级下册'): ('07a207cc-8036-42cc-b539-aad77bf82385', 5, 1, 61, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '四年级上册'): ('c9f3fb22-7b48-48c9-a9bc-1c1d9654093f', 5, 2, 40, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '五年级上册'): ('d5b96287-0ef2-4a42-a417-f641844cc99b', 5, 1, 74, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '六年级下册'): ('51d187c6-7b5e-44de-9e34-27803248a0e5', 5, 1, 65, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '九年级下册'): ('a6342782-d271-4dea-851f-f7c11b0d20ac', 5, 1, 44, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '八年级上册'): ('ff837c7b-5626-485a-86db-61c88fcbe1e5', 7, 2, 37, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '九年级上册'): ('f5c8772a-7d8d-446e-8c34-d8ad92d79dac', 7, 1, 42, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '七年级上册'): ('9be0610d-9353-b4b1-ac5b-13c27fba8c8e', 7, 18, 41, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '六年级上册'): ('0b612a58-cb04-0079-06ca-3fa0f245327f', 5, 2, 27, None),
+        ('统编版道德与法治（五四学制·义教修订教材）', '三年级上册'): ('08ebb0ae-d661-4a4e-bf41-0d8b0d541484', 5, 1, 87, None),
+    })
+
+
+def volume_pages(table, subject, path, volumes):
+    names = {name for name, _ in volumes}
     pages = collections.defaultdict(list)
     for key, topic in t.items():
-        if topic['subject'] != '地理':
+        if topic['subject'] != subject:
             continue
         for e in topic['editions']:
             ids = e.get('diagnostic_questions', [])
-            if not ids or e['name'] not in ('人教版（2022年课标修订）', '人教版（普通高中）'):
+            if not ids or e['name'] not in names:
                 continue
             v = e['volume']
-            asset, last = volumes[v]
+            label = e['name'], v
+            asset, offset, first, last, plate = volumes[label]
             url = e['reference']
             address = (re.fullmatch(r'https://jks-ai\.bdfz\.net/pdf/' + asset + r'#page=(\d+)', url)
                        or re.fullmatch(r'https://r[123]-ndr\.ykt\.cbern\.com\.cn/edu_product/esp/assets/'
                                        + asset + r'\.t/zh-CN/\d+/transcode/image/(\d+)\.jpg', url))
-            pos = re.search(r'(章首页序|册内序号)\s*(\d+)', e['location']) or re.search(r'(第)\s*(\d+)\s*页', e['location'])
-            if not address or not pos or int(pos[2]) + 5 != int(address[1]) or not 1 <= int(pos[2]) <= last:
-                raise ValueError(f'Geography page mismatch: {key} {v} {url}')
-            kind = {'第': '印刷页', '章首页序': '章首页序', '册内序号': '无页码附图'}[pos[1]]
-            pages[v].append([v, int(pos[2]), kind, int(address[1]), e['chapter'], key, topic['title'],
+            pos = re.search(r'(章首页序|册内序号|单元导语页序)\s*(\d+)', e['location']) or re.search(r'(第)\s*(\d+)\s*页', e['location'])
+            if not address or not pos:
+                raise ValueError(f'Invalid {subject} reference: {key} {v} {url}')
+            number, electronic = int(pos[2]), int(address[1])
+            if e['location'].startswith('卷末独立图版'):
+                if electronic != plate or number != plate:
+                    raise ValueError(f'Invalid plate: {key} {url}')
+                kind, number = '卷末独立图版', ''
+            else:
+                if number + offset != electronic or not first <= number <= last:
+                    raise ValueError(f'Page mismatch: {key} {v} {url}')
+                kind = {'第': '印刷页', '章首页序': '章首页序', '册内序号': '无页码附图',
+                        '单元导语页序': '单元导语页序'}[pos[1]]
+                if '无印刷号' in e['location']:
+                    kind = '相邻页推定'
+            pages[label].append([v, number, kind, electronic, e['chapter'], key, topic['title'],
                              url, *(' | '.join(i for i in ids if diagnostic_modes[i] == mode)
                                     for mode in (False, True))])
     rows = [['册次', '册内序号', '定位依据', '电子页', '栏目', '知识点编号', '知识点', '原页', '基础题号', '迁移题号']]
-    for v, (_, last) in volumes.items():
-        missing = set(range(1, last + 1)) - {r[1] for r in pages[v]}
+    if path != 'geography':
+        rows[0].append('版本')
+    for label, (_, offset, first, last, plate) in volumes.items():
+        expected = set(range(first + offset, last + offset + 1))
+        if plate is not None:
+            expected.add(plate)
+        missing = expected - {r[3] for r in pages[label]}
         if missing:
-            raise ValueError(f'Missing geography pages in {v}: {sorted(missing)}')
-        rows.extend(sorted(pages[v]))
-    table('geography/practice.csv', rows)
+            raise ValueError(f'Missing electronic pages in {label}: {sorted(missing)}')
+        for row in sorted(pages[label], key=lambda r: (r[3], r[4], r[5])):
+            rows.append(row if path == 'geography' else [*row, label[0]])
+    table(f'{path}/practice.csv', rows)
 
 
 def review_pairs():
@@ -559,7 +619,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     senior_history(table)
     table('practice-review.csv', gaps)
     table('review-pairs.csv', review_pairs())
-    geography_pages(table)
+    textbook_pages(table)
     relation_practice(table)
     table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
@@ -581,7 +641,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。same-practice.csv 和 cross-practice.csv 分别列出同科和跨科关联，每行保留一条关联的方向和理由，两端各选同页基础与迁移题各一道。按学科和题号查练习包，选练年级优先采用来源记录，缺省用知识点年级。两端是独立练习，不要求低年级提前掌握后续内容。geography/practice.csv 按人教地理九册的册内序号列出题组，章首页序和无页码附图另标。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。civics/five-four/practice.csv 收录五四学制道德与法治13册已有连续区间，部分仅覆盖节选。physics/practice.csv 和 chemistry/practice.csv 分册列出题号及电子页。卷末独立图版没有印刷页码。化学必修第一册及选择性必修2的连续检查从第2页起。same-practice.csv 和 cross-practice.csv 分别列出同科和跨科关联，每行保留一条关联的方向和理由，两端各选同页基础与迁移题各一道。按学科和题号查练习包，选练年级优先采用来源记录，缺省用知识点年级。两端是独立练习，不要求低年级提前掌握后续内容。geography/practice.csv 按人教地理九册的册内序号列出题组，章首页序和无页码附图另标。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:
