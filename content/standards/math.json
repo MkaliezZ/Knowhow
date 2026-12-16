@@ -5438,7 +5438,31 @@
         "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once",
         "math.separate-an-exact-change-to-wan-or-yi-units-from-rounding",
         "math.sh54-3a-carry-through-two-columns",
-        "math.sh54-3a-trace-a-missing-or-repeated-carry"
+        "math.sh54-3a-trace-a-missing-or-repeated-carry",
+        "math.distinguish-place-value-radix-from-four-place-group-size",
+        "math.decide-which-zero-blocks-are-spoken-in-a-large-integer",
+        "math.regroup-international-thousands-into-wan-and-yi-without-changing-digits",
+        "math.maximize-a-number-while-controlling-how-many-zeros-are-read",
+        "math.choose-the-first-discarded-digit-for-wan-or-yi-rounding",
+        "math.compare-gaps-on-both-sides-of-a-round-number",
+        "math.interpret-forest-size-in-ten-thousands",
+        "math.distinguish-poetic-ten-thousand-from-count",
+        "math.count-ten-millions-into-hundred-million",
+        "math.find-rounding-band-for-visitor-count",
+        "math.pep4a-silent-tail",
+        "math.pep4a-dictated",
+        "math.pep4a-big-units",
+        "math.pep4a-billion-read",
+        "math.pep4a-nearest",
+        "math.jj4a-bn-zero-bridge",
+        "math.jj4a-bn-placeholders",
+        "math.jj4a-bn-growth-check",
+        "math.jj4a-bn-sort-register",
+        "math.jj4a-bn-cut-thousands",
+        "math.jj4a-bn-round-window",
+        "math.jj4a-bn-empty-level",
+        "math.jj4a-bn-equivalent-units",
+        "math.jj4a-bn-two-scales"
       ],
       "questions": [
         "math.large-integers-four-digit-groups.q1",
@@ -5497,7 +5521,55 @@
         "math.long-division-placeholder-zero-quotient.q3",
         "math.partial-products-two-digit-place-value.q3",
         "math.partial-products-two-digit-place-value.q4",
-        "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once.q1"
+        "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once.q1",
+        "math.distinguish-place-value-radix-from-four-place-group-size.sh4u-large-p41-basic",
+        "math.distinguish-place-value-radix-from-four-place-group-size.sh4u-large-p41-transfer",
+        "math.decide-which-zero-blocks-are-spoken-in-a-large-integer.sh4u-large-p42-basic",
+        "math.decide-which-zero-blocks-are-spoken-in-a-large-integer.sh4u-large-p42-transfer",
+        "math.regroup-international-thousands-into-wan-and-yi-without-changing-digits.sh4u-large-p45-basic",
+        "math.regroup-international-thousands-into-wan-and-yi-without-changing-digits.sh4u-large-p45-transfer",
+        "math.maximize-a-number-while-controlling-how-many-zeros-are-read.sh4u-large-p46-basic",
+        "math.maximize-a-number-while-controlling-how-many-zeros-are-read.sh4u-large-p46-transfer",
+        "math.choose-the-first-discarded-digit-for-wan-or-yi-rounding.sh4u-large-p49-basic",
+        "math.choose-the-first-discarded-digit-for-wan-or-yi-rounding.sh4u-large-p49-transfer",
+        "math.compare-gaps-on-both-sides-of-a-round-number.sh4u-large-p50-basic",
+        "math.compare-gaps-on-both-sides-of-a-round-number.sh4u-large-p50-transfer",
+        "math.interpret-forest-size-in-ten-thousands.sujiao-four-upper-chapter-review-p67-basic",
+        "math.interpret-forest-size-in-ten-thousands.sujiao-four-upper-chapter-review-p67-transfer",
+        "math.distinguish-poetic-ten-thousand-from-count.sujiao-four-upper-chapter-review-p70-basic",
+        "math.distinguish-poetic-ten-thousand-from-count.sujiao-four-upper-chapter-review-p70-transfer",
+        "math.count-ten-millions-into-hundred-million.sujiao-four-upper-chapter-review-p74-basic",
+        "math.count-ten-millions-into-hundred-million.sujiao-four-upper-chapter-review-p74-transfer",
+        "math.find-rounding-band-for-visitor-count.sujiao-four-upper-chapter-review-p87-basic",
+        "math.find-rounding-band-for-visitor-count.sujiao-four-upper-chapter-review-p87-transfer",
+        "math.pep4a-silent-tail.pep-four-upper-chapter-review-p5-basic",
+        "math.pep4a-silent-tail.pep-four-upper-chapter-review-p5-transfer",
+        "math.pep4a-dictated.pep-four-upper-chapter-review-p7-basic",
+        "math.pep4a-dictated.pep-four-upper-chapter-review-p7-transfer",
+        "math.pep4a-big-units.pep-four-upper-chapter-review-p10-basic",
+        "math.pep4a-big-units.pep-four-upper-chapter-review-p10-transfer",
+        "math.pep4a-billion-read.pep-four-upper-chapter-review-p12-basic",
+        "math.pep4a-billion-read.pep-four-upper-chapter-review-p12-transfer",
+        "math.pep4a-nearest.pep-four-upper-chapter-review-p115-basic",
+        "math.pep4a-nearest.pep-four-upper-chapter-review-p115-transfer",
+        "math.jj4a-bn-zero-bridge.jijiao-four-upper-chapter-review-p70-basic",
+        "math.jj4a-bn-zero-bridge.jijiao-four-upper-chapter-review-p70-transfer",
+        "math.jj4a-bn-placeholders.jijiao-four-upper-chapter-review-p71-basic",
+        "math.jj4a-bn-placeholders.jijiao-four-upper-chapter-review-p71-transfer",
+        "math.jj4a-bn-growth-check.jijiao-four-upper-chapter-review-p72-basic",
+        "math.jj4a-bn-growth-check.jijiao-four-upper-chapter-review-p72-transfer",
+        "math.jj4a-bn-sort-register.jijiao-four-upper-chapter-review-p73-basic",
+        "math.jj4a-bn-sort-register.jijiao-four-upper-chapter-review-p73-transfer",
+        "math.jj4a-bn-cut-thousands.jijiao-four-upper-chapter-review-p74-basic",
+        "math.jj4a-bn-cut-thousands.jijiao-four-upper-chapter-review-p74-transfer",
+        "math.jj4a-bn-round-window.jijiao-four-upper-chapter-review-p75-basic",
+        "math.jj4a-bn-round-window.jijiao-four-upper-chapter-review-p75-transfer",
+        "math.jj4a-bn-empty-level.jijiao-four-upper-chapter-review-p79-basic",
+        "math.jj4a-bn-empty-level.jijiao-four-upper-chapter-review-p79-transfer",
+        "math.jj4a-bn-equivalent-units.jijiao-four-upper-chapter-review-p80-basic",
+        "math.jj4a-bn-equivalent-units.jijiao-four-upper-chapter-review-p80-transfer",
+        "math.jj4a-bn-two-scales.jijiao-four-upper-chapter-review-p81-basic",
+        "math.jj4a-bn-two-scales.jijiao-four-upper-chapter-review-p81-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5541,7 +5613,31 @@
         "math.bnu-three-upper-tenths-meter",
         "math.bnu-three-upper-ruler-count",
         "math.bnu-three-upper-note-zero",
-        "math.bnu-three-upper-decimal-check"
+        "math.bnu-three-upper-decimal-check",
+        "math.track-a-single-cell-after-repeated-paper-halving",
+        "math.verify-equal-area-before-naming-one-of-several-pieces",
+        "math.translate-spoken-fraction-into-unit-and-count",
+        "math.reconstruct-a-fraction-from-a-gap-between-its-terms",
+        "math.trace-a-half-of-the-remainder-back-to-the-starting-strip",
+        "math.name-a-fraction-of-a-collection-by-counting-equal-groups",
+        "math.update-both-counts-of-a-fraction-after-adding-an-item",
+        "math.compare-the-share-of-a-fixed-selection-in-different-collections",
+        "math.read-tenths-of-a-metre-from-decimetre-intervals",
+        "math.select-a-full-time-cycle-for-a-fractional-duration",
+        "math.reverse-a-unit-fraction-to-state-a-whole-number-multiple",
+        "math.reset-the-whole-after-removing-the-first-fraction-of-a-collection",
+        "math.pep4b-finer",
+        "math.pep4b-digits",
+        "math.pep4b-line",
+        "math.pep4b-fixed",
+        "math.pep4b-tail",
+        "math.pep4b-inverse",
+        "math.pep4b-interval",
+        "math.pep4b-roundtrip",
+        "math.pep4b-units",
+        "math.pep4a-scale-talk",
+        "math.bnu-four-lower-divide-strip",
+        "math.bnu-four-lower-first-difference"
       ],
       "questions": [
         "math.decimal-tenths-hundredths-same-unit.q1",
@@ -5638,7 +5734,55 @@
         "math.bnu-three-upper-note-zero.bnu-three-upper-page-guide-p87-basic",
         "math.bnu-three-upper-note-zero.bnu-three-upper-page-guide-p87-transfer",
         "math.bnu-three-upper-decimal-check.bnu-three-upper-page-guide-p88-basic",
-        "math.bnu-three-upper-decimal-check.bnu-three-upper-page-guide-p88-transfer"
+        "math.bnu-three-upper-decimal-check.bnu-three-upper-page-guide-p88-transfer",
+        "math.track-a-single-cell-after-repeated-paper-halving.sh4u-fractions-p58-basic",
+        "math.track-a-single-cell-after-repeated-paper-halving.sh4u-fractions-p58-transfer",
+        "math.verify-equal-area-before-naming-one-of-several-pieces.sh4u-fractions-p59-basic",
+        "math.verify-equal-area-before-naming-one-of-several-pieces.sh4u-fractions-p59-transfer",
+        "math.translate-spoken-fraction-into-unit-and-count.sh4u-fractions-p61-basic",
+        "math.translate-spoken-fraction-into-unit-and-count.sh4u-fractions-p61-transfer",
+        "math.reconstruct-a-fraction-from-a-gap-between-its-terms.sh4u-fractions-p67-basic",
+        "math.reconstruct-a-fraction-from-a-gap-between-its-terms.sh4u-fractions-p67-transfer",
+        "math.trace-a-half-of-the-remainder-back-to-the-starting-strip.sh4u-fractions-p68-basic",
+        "math.trace-a-half-of-the-remainder-back-to-the-starting-strip.sh4u-fractions-p68-transfer",
+        "math.name-a-fraction-of-a-collection-by-counting-equal-groups.sh4u-fractions-p69-basic",
+        "math.name-a-fraction-of-a-collection-by-counting-equal-groups.sh4u-fractions-p69-transfer",
+        "math.update-both-counts-of-a-fraction-after-adding-an-item.sh4u-fractions-p70-basic",
+        "math.update-both-counts-of-a-fraction-after-adding-an-item.sh4u-fractions-p70-transfer",
+        "math.compare-the-share-of-a-fixed-selection-in-different-collections.sh4u-fractions-p72-basic",
+        "math.compare-the-share-of-a-fixed-selection-in-different-collections.sh4u-fractions-p72-transfer",
+        "math.read-tenths-of-a-metre-from-decimetre-intervals.sh4u-fractions-p74-basic",
+        "math.read-tenths-of-a-metre-from-decimetre-intervals.sh4u-fractions-p74-transfer",
+        "math.select-a-full-time-cycle-for-a-fractional-duration.sh4u-fractions-p76-basic",
+        "math.select-a-full-time-cycle-for-a-fractional-duration.sh4u-fractions-p76-transfer",
+        "math.reverse-a-unit-fraction-to-state-a-whole-number-multiple.sh4u-fractions-p77-basic",
+        "math.reverse-a-unit-fraction-to-state-a-whole-number-multiple.sh4u-fractions-p77-transfer",
+        "math.reset-the-whole-after-removing-the-first-fraction-of-a-collection.sh4u-review-p114-basic",
+        "math.reset-the-whole-after-removing-the-first-fraction-of-a-collection.sh4u-review-p114-transfer",
+        "math.pep4b-finer.pep-four-lower-chapter-review-p33-basic",
+        "math.pep4b-finer.pep-four-lower-chapter-review-p33-transfer",
+        "math.pep4b-digits.pep-four-lower-chapter-review-p36-basic",
+        "math.pep4b-digits.pep-four-lower-chapter-review-p36-transfer",
+        "math.pep4b-line.pep-four-lower-chapter-review-p37-basic",
+        "math.pep4b-line.pep-four-lower-chapter-review-p37-transfer",
+        "math.pep4b-fixed.pep-four-lower-chapter-review-p39-basic",
+        "math.pep4b-fixed.pep-four-lower-chapter-review-p39-transfer",
+        "math.pep4b-tail.pep-four-lower-chapter-review-p41-basic",
+        "math.pep4b-tail.pep-four-lower-chapter-review-p41-transfer",
+        "math.pep4b-inverse.pep-four-lower-chapter-review-p45-basic",
+        "math.pep4b-inverse.pep-four-lower-chapter-review-p45-transfer",
+        "math.pep4b-interval.pep-four-lower-chapter-review-p52-basic",
+        "math.pep4b-interval.pep-four-lower-chapter-review-p52-transfer",
+        "math.pep4b-roundtrip.pep-four-lower-chapter-review-p54-basic",
+        "math.pep4b-roundtrip.pep-four-lower-chapter-review-p54-transfer",
+        "math.pep4b-units.pep-four-lower-chapter-review-p55-basic",
+        "math.pep4b-units.pep-four-lower-chapter-review-p55-transfer",
+        "math.pep4a-scale-talk.pep-four-upper-chapter-review-p27-basic",
+        "math.pep4a-scale-talk.pep-four-upper-chapter-review-p27-transfer",
+        "math.bnu-four-lower-divide-strip.bnu-four-lower-page-guide-p2-basic",
+        "math.bnu-four-lower-divide-strip.bnu-four-lower-page-guide-p2-transfer",
+        "math.bnu-four-lower-first-difference.bnu-four-lower-page-guide-p9-basic",
+        "math.bnu-four-lower-first-difference.bnu-four-lower-page-guide-p9-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5714,7 +5858,19 @@
         "math.associate-and-reorder-with-one-operation",
         "math.multiplication-distribution",
         "math.identify-an-operation-law-in-a-letter-equality",
-        "math.sh54-3a-place-one-digit-under-ones"
+        "math.sh54-3a-place-one-digit-under-ones",
+        "math.quantify-an-omitted-distributive-copy",
+        "math.choose-a-product-pair-and-regroup-without-losing-a-factor",
+        "math.pep4b-commute",
+        "math.pep4b-batch",
+        "math.pep4b-endpairs",
+        "math.pep4b-regroup",
+        "math.pep4b-rescue",
+        "math.pep4b-explain",
+        "math.bnu-four-upper-swap-array",
+        "math.bnu-four-upper-scale-pair",
+        "math.bnu-four-upper-area-law",
+        "math.bnu-four-upper-beat-repeat"
       ],
       "questions": [
         "math.associate-and-reorder-with-one-operation.q1",
@@ -5736,7 +5892,31 @@
         "math.multiplication-distribution.q4",
         "math.multiplication-distribution.q5",
         "math.sh54-3a-place-one-digit-under-ones.r384-ma-p16-basic",
-        "math.sh54-3a-place-one-digit-under-ones.r384-ma-p16-transfer"
+        "math.sh54-3a-place-one-digit-under-ones.r384-ma-p16-transfer",
+        "math.quantify-an-omitted-distributive-copy.sh4u-inverse-p20-basic",
+        "math.quantify-an-omitted-distributive-copy.sh4u-inverse-p20-transfer",
+        "math.choose-a-product-pair-and-regroup-without-losing-a-factor.sh4u-measures-p15-basic",
+        "math.choose-a-product-pair-and-regroup-without-losing-a-factor.sh4u-measures-p15-transfer",
+        "math.pep4b-commute.pep-four-lower-chapter-review-p17-basic",
+        "math.pep4b-commute.pep-four-lower-chapter-review-p17-transfer",
+        "math.pep4b-batch.pep-four-lower-chapter-review-p22-basic",
+        "math.pep4b-batch.pep-four-lower-chapter-review-p22-transfer",
+        "math.pep4b-endpairs.pep-four-lower-chapter-review-p23-basic",
+        "math.pep4b-endpairs.pep-four-lower-chapter-review-p23-transfer",
+        "math.pep4b-regroup.pep-four-lower-chapter-review-p25-basic",
+        "math.pep4b-regroup.pep-four-lower-chapter-review-p25-transfer",
+        "math.pep4b-rescue.pep-four-lower-chapter-review-p31-basic",
+        "math.pep4b-rescue.pep-four-lower-chapter-review-p31-transfer",
+        "math.pep4b-explain.pep-four-lower-chapter-review-p103-basic",
+        "math.pep4b-explain.pep-four-lower-chapter-review-p103-transfer",
+        "math.bnu-four-upper-swap-array.bnu-four-upper-page-guide-p67-basic",
+        "math.bnu-four-upper-swap-array.bnu-four-upper-page-guide-p67-transfer",
+        "math.bnu-four-upper-scale-pair.bnu-four-upper-page-guide-p69-basic",
+        "math.bnu-four-upper-scale-pair.bnu-four-upper-page-guide-p69-transfer",
+        "math.bnu-four-upper-area-law.bnu-four-upper-page-guide-p74-basic",
+        "math.bnu-four-upper-area-law.bnu-four-upper-page-guide-p74-transfer",
+        "math.bnu-four-upper-beat-repeat.bnu-four-upper-page-guide-p76-basic",
+        "math.bnu-four-upper-beat-repeat.bnu-four-upper-page-guide-p76-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5745,13 +5925,18 @@
     },
     {
       "section": "第二学段 · 数与代数 · 内容要求 1. 数与运算（5） · 印刷第21页",
-      "outcome": "用数和编码描述生活中对象的特征，根据数字所在字段和取值范围解释信息，发展数感、运算与初步推理能力。",
+      "outcome": "用数和编码描述生活中对象的特征，根据数字所在字段和取值范围解释信息，发展数感、运算与初步推理能力。区分编号前导零与整数数值中的零，按信息用途确定各段位数。",
       "topics": [
         "math.structured-code-read-fields-preserve-width",
         "math.design-fixed-width-record-identifiers-that-distinguish-all-items-within-a-room",
         "math.verify-a-code-against-field-ranges-and-the-original-item-record",
         "math.keep-an-assigned-student-id-stable-when-grade-level-changes",
-        "math.pep3a-code-slots"
+        "math.pep3a-code-slots",
+        "math.jj4a-bn-code-read",
+        "math.jj4a-bn-code-capacity",
+        "math.bnu-four-upper-tally-record",
+        "math.bnu-four-upper-code-prefix",
+        "math.bnu-four-upper-code-padding"
       ],
       "questions": [
         "math.structured-code-read-fields-preserve-width.q1",
@@ -5767,7 +5952,17 @@
         "math.keep-an-assigned-student-id-stable-when-grade-level-changes.transfer",
         "math.verify-a-code-against-field-ranges-and-the-original-item-record.q2",
         "math.pep3a-code-slots.pep-three-upper-chapter-review-p60-basic",
-        "math.pep3a-code-slots.pep-three-upper-chapter-review-p60-transfer"
+        "math.pep3a-code-slots.pep-three-upper-chapter-review-p60-transfer",
+        "math.jj4a-bn-code-read.jijiao-four-upper-chapter-review-p87-basic",
+        "math.jj4a-bn-code-read.jijiao-four-upper-chapter-review-p87-transfer",
+        "math.jj4a-bn-code-capacity.jijiao-four-upper-chapter-review-p88-basic",
+        "math.jj4a-bn-code-capacity.jijiao-four-upper-chapter-review-p88-transfer",
+        "math.bnu-four-upper-tally-record.bnu-four-upper-page-guide-p14-basic",
+        "math.bnu-four-upper-tally-record.bnu-four-upper-page-guide-p14-transfer",
+        "math.bnu-four-upper-code-prefix.bnu-four-upper-page-guide-p19-basic",
+        "math.bnu-four-upper-code-prefix.bnu-four-upper-page-guide-p19-transfer",
+        "math.bnu-four-upper-code-padding.bnu-four-upper-page-guide-p22-basic",
+        "math.bnu-four-upper-code-padding.bnu-four-upper-page-guide-p22-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5792,7 +5987,16 @@
         "math.bnu-three-lower-pack-swap",
         "math.bnu-three-upper-donate-round",
         "math.sh54-3a-list-pairs-within-a-budget",
-        "math.sh54-3a-choose-a-bound-to-test-affordability"
+        "math.sh54-3a-choose-a-bound-to-test-affordability",
+        "math.compare-rounding-a-total-with-adding-rounded-parts",
+        "math.scale-average-quantity-to-many-trees",
+        "math.group-large-counts-by-familiar-benchmarks",
+        "math.estimate-large-stack-by-block-thickness",
+        "math.convert-grain-count-estimate-into-kilograms",
+        "math.estimate-reading-volume-from-daily-time",
+        "math.pep4a-stack",
+        "math.pep4a-check-calc",
+        "math.jj4a-bn-hundred-million"
       ],
       "questions": [
         "math.relative-budget-estimate-bound-safe.q1",
@@ -5835,7 +6039,25 @@
         "math.sh54-3a-list-pairs-within-a-budget.r384-ma-p11-basic",
         "math.sh54-3a-list-pairs-within-a-budget.r384-ma-p11-transfer",
         "math.sh54-3a-choose-a-bound-to-test-affordability.r384-ma-p24-basic",
-        "math.sh54-3a-choose-a-bound-to-test-affordability.r384-ma-p24-transfer"
+        "math.sh54-3a-choose-a-bound-to-test-affordability.r384-ma-p24-transfer",
+        "math.compare-rounding-a-total-with-adding-rounded-parts.sh4u-large-p48-basic",
+        "math.compare-rounding-a-total-with-adding-rounded-parts.sh4u-large-p48-transfer",
+        "math.scale-average-quantity-to-many-trees.sujiao-four-upper-chapter-review-p88-basic",
+        "math.scale-average-quantity-to-many-trees.sujiao-four-upper-chapter-review-p88-transfer",
+        "math.group-large-counts-by-familiar-benchmarks.sujiao-four-upper-chapter-review-p104-basic",
+        "math.group-large-counts-by-familiar-benchmarks.sujiao-four-upper-chapter-review-p104-transfer",
+        "math.estimate-large-stack-by-block-thickness.sujiao-four-upper-chapter-review-p105-basic",
+        "math.estimate-large-stack-by-block-thickness.sujiao-four-upper-chapter-review-p105-transfer",
+        "math.convert-grain-count-estimate-into-kilograms.sujiao-four-upper-chapter-review-p107-basic",
+        "math.convert-grain-count-estimate-into-kilograms.sujiao-four-upper-chapter-review-p107-transfer",
+        "math.estimate-reading-volume-from-daily-time.sujiao-four-upper-chapter-review-p114-basic",
+        "math.estimate-reading-volume-from-daily-time.sujiao-four-upper-chapter-review-p114-transfer",
+        "math.pep4a-stack.pep-four-upper-chapter-review-p24-basic",
+        "math.pep4a-stack.pep-four-upper-chapter-review-p24-transfer",
+        "math.pep4a-check-calc.pep-four-upper-chapter-review-p56-basic",
+        "math.pep4a-check-calc.pep-four-upper-chapter-review-p56-transfer",
+        "math.jj4a-bn-hundred-million.jijiao-four-upper-chapter-review-p86-basic",
+        "math.jj4a-bn-hundred-million.jijiao-four-upper-chapter-review-p86-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5847,7 +6069,10 @@
       "outcome": "借助计算器进行生活情境中的计算，核对输入与结果，改变输入值来寻找、检验和解释简单的数量规律。",
       "topics": [
         "math.calculator-clear-check-estimate-input",
-        "math.calculator-pattern-test-more-than-examples"
+        "math.calculator-pattern-test-more-than-examples",
+        "math.correct-a-single-calculator-entry",
+        "math.jj4a-bn-key-pattern",
+        "math.jj4a-bn-input-check"
       ],
       "questions": [
         "math.calculator-clear-check-estimate-input.q3",
@@ -5857,7 +6082,13 @@
         "math.calculator-pattern-test-more-than-examples.q4",
         "math.calculator-clear-check-estimate-input.q1",
         "math.calculator-clear-check-estimate-input.q2",
-        "math.calculator-pattern-test-more-than-examples.q3"
+        "math.calculator-pattern-test-more-than-examples.q3",
+        "math.correct-a-single-calculator-entry.sujiao-four-upper-chapter-review-p99-basic",
+        "math.correct-a-single-calculator-entry.sujiao-four-upper-chapter-review-p99-transfer",
+        "math.jj4a-bn-key-pattern.jijiao-four-upper-chapter-review-p83-basic",
+        "math.jj4a-bn-key-pattern.jijiao-four-upper-chapter-review-p83-transfer",
+        "math.jj4a-bn-input-check.jijiao-four-upper-chapter-review-p84-basic",
+        "math.jj4a-bn-input-check.jijiao-four-upper-chapter-review-p84-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -5879,7 +6110,21 @@
         "math.pep3a-times-change",
         "math.pep3a-group-base",
         "math.pep3b-unit-load",
-        "math.bnu-three-lower-speech-rate"
+        "math.bnu-three-lower-speech-rate",
+        "math.match-the-time-unit-to-a-work-rate-before-multiplying",
+        "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time",
+        "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle",
+        "math.hold-total-work-fixed-when-the-completion-time-changes",
+        "math.separate-completed-work-before-finding-the-second-stage-rate",
+        "math.fill-inverse-multiplication-table",
+        "math.extend-fixed-rate-table",
+        "math.regroup-an-unchanged-total",
+        "math.compute-rate-from-two-cumulative-readings",
+        "math.fill-time-count-table-by-machine-rate",
+        "math.pep4a-time-total",
+        "math.jj4a-table-rate",
+        "math.jj4a-bn-million-time",
+        "math.bnu-four-upper-tile-product"
       ],
       "questions": [
         "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total.q1",
@@ -5916,7 +6161,35 @@
         "math.pep3b-unit-load.pep-three-lower-chapter-review-p33-basic",
         "math.pep3b-unit-load.pep-three-lower-chapter-review-p33-transfer",
         "math.bnu-three-lower-speech-rate.bnu-three-lower-page-guide-p62-basic",
-        "math.bnu-three-lower-speech-rate.bnu-three-lower-page-guide-p62-transfer"
+        "math.bnu-three-lower-speech-rate.bnu-three-lower-page-guide-p62-transfer",
+        "math.match-the-time-unit-to-a-work-rate-before-multiplying.sh4u-operations-p35-basic",
+        "math.match-the-time-unit-to-a-work-rate-before-multiplying.sh4u-operations-p35-transfer",
+        "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time.sh4u-operations-p36-basic",
+        "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time.sh4u-operations-p36-transfer",
+        "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle.sh4u-operations-p37-basic",
+        "math.infer-a-required-fleet-size-from-a-fixed-load-per-vehicle.sh4u-operations-p37-transfer",
+        "math.hold-total-work-fixed-when-the-completion-time-changes.sh4u-operations-p38-basic",
+        "math.hold-total-work-fixed-when-the-completion-time-changes.sh4u-operations-p38-transfer",
+        "math.separate-completed-work-before-finding-the-second-stage-rate.sh4u-operations-p39-basic",
+        "math.separate-completed-work-before-finding-the-second-stage-rate.sh4u-operations-p39-transfer",
+        "math.fill-inverse-multiplication-table.sujiao-four-upper-chapter-review-p52-basic",
+        "math.fill-inverse-multiplication-table.sujiao-four-upper-chapter-review-p52-transfer",
+        "math.extend-fixed-rate-table.sujiao-four-upper-chapter-review-p53-basic",
+        "math.extend-fixed-rate-table.sujiao-four-upper-chapter-review-p53-transfer",
+        "math.regroup-an-unchanged-total.sujiao-four-upper-chapter-review-p55-basic",
+        "math.regroup-an-unchanged-total.sujiao-four-upper-chapter-review-p55-transfer",
+        "math.compute-rate-from-two-cumulative-readings.sujiao-four-upper-chapter-review-p56-basic",
+        "math.compute-rate-from-two-cumulative-readings.sujiao-four-upper-chapter-review-p56-transfer",
+        "math.fill-time-count-table-by-machine-rate.sujiao-four-upper-chapter-review-p112-basic",
+        "math.fill-time-count-table-by-machine-rate.sujiao-four-upper-chapter-review-p112-transfer",
+        "math.pep4a-time-total.pep-four-upper-chapter-review-p42-basic",
+        "math.pep4a-time-total.pep-four-upper-chapter-review-p42-transfer",
+        "math.jj4a-table-rate.jijiao-four-upper-chapter-review-p41-basic",
+        "math.jj4a-table-rate.jijiao-four-upper-chapter-review-p41-transfer",
+        "math.jj4a-bn-million-time.jijiao-four-upper-chapter-review-p85-basic",
+        "math.jj4a-bn-million-time.jijiao-four-upper-chapter-review-p85-transfer",
+        "math.bnu-four-upper-tile-product.bnu-four-upper-page-guide-p57-basic",
+        "math.bnu-four-upper-tile-product.bnu-four-upper-page-guide-p57-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5957,7 +6230,17 @@
         "math.account-for-both-gained-and-avoided-lost-points-in-a-score-swap",
         "math.pep3b-verify-residue",
         "math.bnu-three-lower-beat-cycle",
-        "math.bnu-three-upper-shift-divide"
+        "math.bnu-three-upper-shift-divide",
+        "math.test-a-candidate-count-by-dividing-the-unassigned-total-exactly",
+        "math.bound-the-shorter-enumeration-by-reserving-one-of-the-other-kind",
+        "math.round-a-minimum-daily-plan-up-when-a-deadline-leaves-a-remainder",
+        "math.round-up-coach-count-with-passengers",
+        "math.verify-division-by-inverse-and-bound",
+        "math.jj4a-remainder-clock",
+        "math.jj4a-choose-load",
+        "math.jj4a-budget-change",
+        "math.jj4a-album-select",
+        "math.bnu-four-upper-face-repeat"
       ],
       "questions": [
         "math.division-remainder.q1",
@@ -5991,7 +6274,27 @@
         "math.bnu-three-lower-beat-cycle.bnu-three-lower-page-guide-p79-basic",
         "math.bnu-three-lower-beat-cycle.bnu-three-lower-page-guide-p79-transfer",
         "math.bnu-three-upper-shift-divide.bnu-three-upper-page-guide-p69-basic",
-        "math.bnu-three-upper-shift-divide.bnu-three-upper-page-guide-p69-transfer"
+        "math.bnu-three-upper-shift-divide.bnu-three-upper-page-guide-p69-transfer",
+        "math.test-a-candidate-count-by-dividing-the-unassigned-total-exactly.sh4u-review-p105-basic",
+        "math.test-a-candidate-count-by-dividing-the-unassigned-total-exactly.sh4u-review-p105-transfer",
+        "math.bound-the-shorter-enumeration-by-reserving-one-of-the-other-kind.sh4u-review-p106-basic",
+        "math.bound-the-shorter-enumeration-by-reserving-one-of-the-other-kind.sh4u-review-p106-transfer",
+        "math.round-a-minimum-daily-plan-up-when-a-deadline-leaves-a-remainder.sh4u-review-p109-basic",
+        "math.round-a-minimum-daily-plan-up-when-a-deadline-leaves-a-remainder.sh4u-review-p109-transfer",
+        "math.round-up-coach-count-with-passengers.sujiao-four-upper-chapter-review-p12-basic",
+        "math.round-up-coach-count-with-passengers.sujiao-four-upper-chapter-review-p12-transfer",
+        "math.verify-division-by-inverse-and-bound.sujiao-four-upper-chapter-review-p14-basic",
+        "math.verify-division-by-inverse-and-bound.sujiao-four-upper-chapter-review-p14-transfer",
+        "math.jj4a-remainder-clock.jijiao-four-upper-chapter-review-p21-basic",
+        "math.jj4a-remainder-clock.jijiao-four-upper-chapter-review-p21-transfer",
+        "math.jj4a-choose-load.jijiao-four-upper-chapter-review-p25-basic",
+        "math.jj4a-choose-load.jijiao-four-upper-chapter-review-p25-transfer",
+        "math.jj4a-budget-change.jijiao-four-upper-chapter-review-p30-basic",
+        "math.jj4a-budget-change.jijiao-four-upper-chapter-review-p30-transfer",
+        "math.jj4a-album-select.jijiao-four-upper-chapter-review-p116-basic",
+        "math.jj4a-album-select.jijiao-four-upper-chapter-review-p116-transfer",
+        "math.bnu-four-upper-face-repeat.bnu-four-upper-page-guide-p84-basic",
+        "math.bnu-four-upper-face-repeat.bnu-four-upper-page-guide-p84-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6011,7 +6314,11 @@
         "math.parallel-lines-constant-perpendicular-separation",
         "math.trace-the-face-and-boundary-of-a-half-twisted-paper-loop",
         "math.pep3a-angle-def",
-        "math.pep3a-name-segments"
+        "math.pep3a-name-segments",
+        "math.read-a-ray-name-with-its-endpoint-first",
+        "math.remove-repeated-lines-through-collinear-points",
+        "math.count-segments-rays-and-lines-with-the-same-marked-points",
+        "math.bnu-four-upper-overlap-view"
       ],
       "questions": [
         "math.segment-ray-line.q1",
@@ -6053,7 +6360,15 @@
         "math.pep3a-angle-def.bnu-three-upper-page-guide-p49-basic",
         "math.pep3a-angle-def.bnu-three-upper-page-guide-p49-transfer",
         "math.pep3a-name-segments.pep-three-upper-chapter-review-p72-basic",
-        "math.pep3a-name-segments.pep-three-upper-chapter-review-p72-transfer"
+        "math.pep3a-name-segments.pep-three-upper-chapter-review-p72-transfer",
+        "math.read-a-ray-name-with-its-endpoint-first.sh4u-lines-p79-basic",
+        "math.read-a-ray-name-with-its-endpoint-first.sh4u-lines-p79-transfer",
+        "math.remove-repeated-lines-through-collinear-points.sh4u-lines-p80-basic",
+        "math.remove-repeated-lines-through-collinear-points.sh4u-lines-p80-transfer",
+        "math.count-segments-rays-and-lines-with-the-same-marked-points.sh4u-lines-p93-basic",
+        "math.count-segments-rays-and-lines-with-the-same-marked-points.sh4u-lines-p93-transfer",
+        "math.bnu-four-upper-overlap-view.bnu-four-upper-page-guide-p58-basic",
+        "math.bnu-four-upper-overlap-view.bnu-four-upper-page-guide-p58-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6077,7 +6392,13 @@
         "math.bnu-three-upper-overlay-angle",
         "math.bnu-three-upper-narrow-arms",
         "math.bnu-three-upper-right-benchmark",
-        "math.bnu-three-upper-clock-corners"
+        "math.bnu-three-upper-clock-corners",
+        "math.convert-equal-sectors-of-a-full-turn-into-degrees",
+        "math.pep4a-restore-angle",
+        "math.jj4a-tools",
+        "math.jj4a-poly-puzzle",
+        "math.bnu-four-upper-angle-repeat",
+        "math.bnu-four-lower-corner-pack"
       ],
       "questions": [
         "math.angle-size-opening-rays-length-irrelevant.q1",
@@ -6122,7 +6443,19 @@
         "math.bnu-three-upper-right-benchmark.bnu-three-upper-page-guide-p54-basic",
         "math.bnu-three-upper-right-benchmark.bnu-three-upper-page-guide-p54-transfer",
         "math.bnu-three-upper-clock-corners.bnu-three-upper-page-guide-p60-basic",
-        "math.bnu-three-upper-clock-corners.bnu-three-upper-page-guide-p60-transfer"
+        "math.bnu-three-upper-clock-corners.bnu-three-upper-page-guide-p60-transfer",
+        "math.convert-equal-sectors-of-a-full-turn-into-degrees.sh4u-lines-p86-basic",
+        "math.convert-equal-sectors-of-a-full-turn-into-degrees.sh4u-lines-p86-transfer",
+        "math.pep4a-restore-angle.pep-four-upper-chapter-review-p38-basic",
+        "math.pep4a-restore-angle.pep-four-upper-chapter-review-p38-transfer",
+        "math.jj4a-tools.jijiao-four-upper-chapter-review-p3-basic",
+        "math.jj4a-tools.jijiao-four-upper-chapter-review-p3-transfer",
+        "math.jj4a-poly-puzzle.jijiao-four-upper-chapter-review-p67-basic",
+        "math.jj4a-poly-puzzle.jijiao-four-upper-chapter-review-p67-transfer",
+        "math.bnu-four-upper-angle-repeat.bnu-four-upper-page-guide-p31-basic",
+        "math.bnu-four-upper-angle-repeat.bnu-four-upper-page-guide-p31-transfer",
+        "math.bnu-four-lower-corner-pack.bnu-four-lower-page-guide-p77-basic",
+        "math.bnu-four-lower-corner-pack.bnu-four-lower-page-guide-p77-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6144,7 +6477,11 @@
         "math.bnu-three-lower-hat-check",
         "math.bnu-three-lower-height-near",
         "math.bnu-three-upper-pole-scale",
-        "math.bnu-three-upper-pole-base"
+        "math.bnu-three-upper-pole-base",
+        "math.compare-counts-with-different-unit-tiles",
+        "math.count-square-metre-patches-on-a-surface",
+        "math.estimate-floor-area-and-free-region",
+        "math.choose-between-length-and-area-methods"
       ],
       "questions": [
         "math.length-mm-dm-km-scale-selection.q1",
@@ -6181,7 +6518,15 @@
         "math.bnu-three-upper-pole-scale.bnu-three-upper-page-guide-p19-basic",
         "math.bnu-three-upper-pole-scale.bnu-three-upper-page-guide-p19-transfer",
         "math.bnu-three-upper-pole-base.bnu-three-upper-page-guide-p20-basic",
-        "math.bnu-three-upper-pole-base.bnu-three-upper-page-guide-p20-transfer"
+        "math.bnu-three-upper-pole-base.bnu-three-upper-page-guide-p20-transfer",
+        "math.compare-counts-with-different-unit-tiles.sujiao-four-upper-chapter-review-p28-basic",
+        "math.compare-counts-with-different-unit-tiles.sujiao-four-upper-chapter-review-p28-transfer",
+        "math.count-square-metre-patches-on-a-surface.sujiao-four-upper-chapter-review-p36-basic",
+        "math.count-square-metre-patches-on-a-surface.sujiao-four-upper-chapter-review-p36-transfer",
+        "math.estimate-floor-area-and-free-region.sujiao-four-upper-chapter-review-p37-basic",
+        "math.estimate-floor-area-and-free-region.sujiao-four-upper-chapter-review-p37-transfer",
+        "math.choose-between-length-and-area-methods.sujiao-four-upper-chapter-review-p108-basic",
+        "math.choose-between-length-and-area-methods.sujiao-four-upper-chapter-review-p108-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6199,7 +6544,15 @@
         "math.preserve-a-three-strut-frame-under-pinned-corners",
         "math.derive-quadrilateral-angle-sum-by-accounting-for-partition-angles",
         "math.pep3b-fold-corner",
-        "math.bnu-three-upper-joined-outline"
+        "math.bnu-three-upper-joined-outline",
+        "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays",
+        "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden",
+        "math.pep4b-frame",
+        "math.pep4a-classify-shapes",
+        "math.jj4a-poly-brace",
+        "math.jj4a-poly-join",
+        "math.jj4a-poly-cut",
+        "math.jj4a-poly-overlap"
       ],
       "questions": [
         "math.recognize-a-simple-polygon-by-a-closed-loop-of-straight-segments.q1",
@@ -6225,7 +6578,23 @@
         "math.pep3b-fold-corner.pep-three-lower-chapter-review-p42-basic",
         "math.pep3b-fold-corner.pep-three-lower-chapter-review-p42-transfer",
         "math.bnu-three-upper-joined-outline.bnu-three-upper-page-guide-p107-basic",
-        "math.bnu-three-upper-joined-outline.bnu-three-upper-page-guide-p107-transfer"
+        "math.bnu-three-upper-joined-outline.bnu-three-upper-page-guide-p107-transfer",
+        "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays.pep-four-upper-chapter-review-p77-basic",
+        "math.construct-a-rectangle-from-two-given-lengths-by-transferring-them-onto-perpendicular-rays.pep-four-upper-chapter-review-p77-transfer",
+        "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden.r185-quad-basic",
+        "math.distinguish-possible-from-necessary-quadrilaterals-when-one-side-is-hidden.r185-quad-transfer",
+        "math.pep4b-frame.pep-four-lower-chapter-review-p57-basic",
+        "math.pep4b-frame.pep-four-lower-chapter-review-p57-transfer",
+        "math.pep4a-classify-shapes.pep-four-upper-chapter-review-p111-basic",
+        "math.pep4a-classify-shapes.pep-four-upper-chapter-review-p111-transfer",
+        "math.jj4a-poly-brace.jijiao-four-upper-chapter-review-p44-basic",
+        "math.jj4a-poly-brace.jijiao-four-upper-chapter-review-p44-transfer",
+        "math.jj4a-poly-join.jijiao-four-upper-chapter-review-p56-basic",
+        "math.jj4a-poly-join.jijiao-four-upper-chapter-review-p56-transfer",
+        "math.jj4a-poly-cut.jijiao-four-upper-chapter-review-p64-basic",
+        "math.jj4a-poly-cut.jijiao-four-upper-chapter-review-p64-transfer",
+        "math.jj4a-poly-overlap.jijiao-four-upper-chapter-review-p66-basic",
+        "math.jj4a-poly-overlap.jijiao-four-upper-chapter-review-p66-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6254,7 +6623,13 @@
         "math.pep3b-equal-panels",
         "math.bnu-three-lower-leaf-thread",
         "math.bnu-three-lower-folded-boundary",
-        "math.bnu-three-lower-measure-plan"
+        "math.bnu-three-lower-measure-plan",
+        "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip",
+        "math.measure-curved-outline-with-thread",
+        "math.preserve-wire-length-when-reshaping",
+        "math.square-area-as-equal-row-counts",
+        "math.list-factor-pairs-for-equal-area-grid-rectangles",
+        "math.jj4a-pa-trace"
       ],
       "questions": [
         "math.perimeter-boundary.q1",
@@ -6311,7 +6686,19 @@
         "math.bnu-three-lower-folded-boundary.bnu-three-lower-page-guide-p38-basic",
         "math.bnu-three-lower-folded-boundary.bnu-three-lower-page-guide-p38-transfer",
         "math.bnu-three-lower-measure-plan.bnu-three-lower-page-guide-p40-basic",
-        "math.bnu-three-lower-measure-plan.bnu-three-lower-page-guide-p40-transfer"
+        "math.bnu-three-lower-measure-plan.bnu-three-lower-page-guide-p40-transfer",
+        "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip.sujiao4u-p41-basic",
+        "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip.sujiao4u-p41-transfer",
+        "math.measure-curved-outline-with-thread.sujiao-four-upper-chapter-review-p20-basic",
+        "math.measure-curved-outline-with-thread.sujiao-four-upper-chapter-review-p20-transfer",
+        "math.preserve-wire-length-when-reshaping.sujiao-four-upper-chapter-review-p26-basic",
+        "math.preserve-wire-length-when-reshaping.sujiao-four-upper-chapter-review-p26-transfer",
+        "math.square-area-as-equal-row-counts.sujiao-four-upper-chapter-review-p31-basic",
+        "math.square-area-as-equal-row-counts.sujiao-four-upper-chapter-review-p31-transfer",
+        "math.list-factor-pairs-for-equal-area-grid-rectangles.sujiao-four-upper-chapter-review-p121-basic",
+        "math.list-factor-pairs-for-equal-area-grid-rectangles.sujiao-four-upper-chapter-review-p121-transfer",
+        "math.jj4a-pa-trace.jijiao-four-upper-chapter-review-p90-basic",
+        "math.jj4a-pa-trace.jijiao-four-upper-chapter-review-p90-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6332,7 +6719,11 @@
         "math.bnu-three-upper-opposite-seats",
         "math.bnu-three-upper-height-order",
         "math.bnu-three-upper-window-frame",
-        "math.bnu-three-upper-corner-photo"
+        "math.bnu-three-upper-corner-photo",
+        "math.bnu-four-upper-raised-view",
+        "math.bnu-four-upper-photo-order",
+        "math.bnu-four-upper-camera-path",
+        "math.bnu-four-upper-binary-view"
       ],
       "questions": [
         "math.recognize-object-view-front-top-side.q1",
@@ -6362,7 +6753,15 @@
         "math.bnu-three-upper-window-frame.bnu-three-upper-page-guide-p47-basic",
         "math.bnu-three-upper-window-frame.bnu-three-upper-page-guide-p47-transfer",
         "math.bnu-three-upper-corner-photo.bnu-three-upper-page-guide-p48-basic",
-        "math.bnu-three-upper-corner-photo.bnu-three-upper-page-guide-p48-transfer"
+        "math.bnu-three-upper-corner-photo.bnu-three-upper-page-guide-p48-transfer",
+        "math.bnu-four-upper-raised-view.bnu-four-upper-page-guide-p59-basic",
+        "math.bnu-four-upper-raised-view.bnu-four-upper-page-guide-p59-transfer",
+        "math.bnu-four-upper-photo-order.bnu-four-upper-page-guide-p60-basic",
+        "math.bnu-four-upper-photo-order.bnu-four-upper-page-guide-p60-transfer",
+        "math.bnu-four-upper-camera-path.bnu-four-upper-page-guide-p61-basic",
+        "math.bnu-four-upper-camera-path.bnu-four-upper-page-guide-p61-transfer",
+        "math.bnu-four-upper-binary-view.bnu-four-upper-page-guide-p81-basic",
+        "math.bnu-four-upper-binary-view.bnu-four-upper-page-guide-p81-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6383,7 +6782,8 @@
         "math.pep3a-fold-overlap",
         "math.bnu-three-lower-net-sort",
         "math.bnu-three-lower-flap-ignore",
-        "math.bnu-three-lower-net-mix"
+        "math.bnu-three-lower-net-mix",
+        "math.bnu-four-lower-flat-solid"
       ],
       "questions": [
         "math.infer-view-ambiguity-request-second-view.q1",
@@ -6410,7 +6810,9 @@
         "math.bnu-three-lower-flap-ignore.bnu-three-lower-page-guide-p99-basic",
         "math.bnu-three-lower-flap-ignore.bnu-three-lower-page-guide-p99-transfer",
         "math.bnu-three-lower-net-mix.bnu-three-lower-page-guide-p101-basic",
-        "math.bnu-three-lower-net-mix.bnu-three-lower-page-guide-p101-transfer"
+        "math.bnu-three-lower-net-mix.bnu-three-lower-page-guide-p101-transfer",
+        "math.bnu-four-lower-flat-solid.bnu-four-lower-page-guide-p20-basic",
+        "math.bnu-four-lower-flat-solid.bnu-four-lower-page-guide-p20-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6427,7 +6829,8 @@
         "math.pep3b-mirror-line",
         "math.bnu-three-lower-fold-orient",
         "math.bnu-three-lower-motif-fit",
-        "math.bnu-three-lower-mirror-test"
+        "math.bnu-three-lower-mirror-test",
+        "math.pep4a-crease"
       ],
       "questions": [
         "math.classify-transform-by-correspondence-and-orientation.q1",
@@ -6447,7 +6850,9 @@
         "math.bnu-three-lower-motif-fit.bnu-three-lower-page-guide-p29-basic",
         "math.bnu-three-lower-motif-fit.bnu-three-lower-page-guide-p29-transfer",
         "math.bnu-three-lower-mirror-test.bnu-three-lower-page-guide-p93-basic",
-        "math.bnu-three-lower-mirror-test.bnu-three-lower-page-guide-p93-transfer"
+        "math.bnu-three-lower-mirror-test.bnu-three-lower-page-guide-p93-transfer",
+        "math.pep4a-crease.pep-four-upper-chapter-review-p76-basic",
+        "math.pep4a-crease.pep-four-upper-chapter-review-p76-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6467,7 +6872,11 @@
         "math.bnu-three-lower-crease-hole",
         "math.bnu-three-lower-crease-join",
         "math.bnu-three-lower-patch-net",
-        "math.bnu-three-lower-motif-grid"
+        "math.bnu-three-lower-motif-grid",
+        "math.pep4b-cuts",
+        "math.pep4b-staircase",
+        "math.bnu-four-upper-lane-parallels",
+        "math.bnu-four-upper-roll-face"
       ],
       "questions": [
         "math.translation-vector-grid.q1",
@@ -6500,7 +6909,15 @@
         "math.bnu-three-lower-patch-net.bnu-three-lower-page-guide-p28-basic",
         "math.bnu-three-lower-patch-net.bnu-three-lower-page-guide-p28-transfer",
         "math.bnu-three-lower-motif-grid.bnu-three-lower-page-guide-p30-basic",
-        "math.bnu-three-lower-motif-grid.bnu-three-lower-page-guide-p30-transfer"
+        "math.bnu-three-lower-motif-grid.bnu-three-lower-page-guide-p30-transfer",
+        "math.pep4b-cuts.pep-four-lower-chapter-review-p82-basic",
+        "math.pep4b-cuts.pep-four-lower-chapter-review-p82-transfer",
+        "math.pep4b-staircase.pep-four-lower-chapter-review-p85-basic",
+        "math.pep4b-staircase.pep-four-lower-chapter-review-p85-transfer",
+        "math.bnu-four-upper-lane-parallels.bnu-four-upper-page-guide-p28-basic",
+        "math.bnu-four-upper-lane-parallels.bnu-four-upper-page-guide-p28-transfer",
+        "math.bnu-four-upper-roll-face.bnu-four-upper-page-guide-p83-basic",
+        "math.bnu-four-upper-roll-face.bnu-four-upper-page-guide-p83-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6551,7 +6968,10 @@
         "math.apply-the-correct-group-specific-score-band-before-counting",
         "math.test-which-vote-outcomes-remain-possible-with-unsubmitted-ballots",
         "math.pep3b-vote-color",
-        "math.pep3b-group-limits"
+        "math.pep3b-group-limits",
+        "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group",
+        "math.combine-class-headcounts-with-unknown-row",
+        "math.total-disjoint-age-groups-in-a-table"
       ],
       "questions": [
         "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals.q1",
@@ -6570,7 +6990,13 @@
         "math.pep3b-vote-color.bnu-three-upper-page-guide-p90-basic",
         "math.pep3b-vote-color.bnu-three-upper-page-guide-p90-transfer",
         "math.pep3b-group-limits.pep-three-lower-chapter-review-p75-basic",
-        "math.pep3b-group-limits.pep-three-lower-chapter-review-p75-transfer"
+        "math.pep3b-group-limits.pep-three-lower-chapter-review-p75-transfer",
+        "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group.pep4u-r226-p100-basic",
+        "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group.pep4u-r226-p100-transfer",
+        "math.combine-class-headcounts-with-unknown-row.sujiao-four-upper-chapter-review-p57-basic",
+        "math.combine-class-headcounts-with-unknown-row.sujiao-four-upper-chapter-review-p57-transfer",
+        "math.total-disjoint-age-groups-in-a-table.sujiao-four-upper-chapter-review-p110-basic",
+        "math.total-disjoint-age-groups-in-a-table.sujiao-four-upper-chapter-review-p110-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6584,7 +7010,12 @@
         "math.draw-bar-chart-axes-scale-and-width",
         "math.bar-chart-axis-scale",
         "math.multiple-bar-chart-legend-group-compare",
-        "math.allocate-boundary-scores-to-exclusive-bar-chart-intervals"
+        "math.allocate-boundary-scores-to-exclusive-bar-chart-intervals",
+        "math.count-all-highest-bars-when-the-maximum-is-shared",
+        "math.choose-a-grid-step-that-fits-the-largest-bar-with-exact-grid-tops",
+        "math.read-a-horizontal-bar-between-numbered-marks-by-its-small-intervals",
+        "math.bnu-four-upper-table-bars",
+        "math.bnu-four-lower-chart-scale"
       ],
       "questions": [
         "math.draw-bar-chart-axes-scale-and-width.q1",
@@ -6597,7 +7028,17 @@
         "math.multiple-bar-chart-legend-group-compare.q2",
         "math.bar-chart-axis-scale.q4",
         "math.allocate-boundary-scores-to-exclusive-bar-chart-intervals.four-lower-94-basic",
-        "math.allocate-boundary-scores-to-exclusive-bar-chart-intervals.four-lower-94-transfer"
+        "math.allocate-boundary-scores-to-exclusive-bar-chart-intervals.four-lower-94-transfer",
+        "math.count-all-highest-bars-when-the-maximum-is-shared.pep4u-r226-p89-basic",
+        "math.count-all-highest-bars-when-the-maximum-is-shared.pep4u-r226-p89-transfer",
+        "math.choose-a-grid-step-that-fits-the-largest-bar-with-exact-grid-tops.pep4u-r226-p90-basic",
+        "math.choose-a-grid-step-that-fits-the-largest-bar-with-exact-grid-tops.pep4u-r226-p90-transfer",
+        "math.read-a-horizontal-bar-between-numbered-marks-by-its-small-intervals.pep4u-r226-p94-basic",
+        "math.read-a-horizontal-bar-between-numbered-marks-by-its-small-intervals.pep4u-r226-p94-transfer",
+        "math.bnu-four-upper-table-bars.bnu-four-upper-page-guide-p96-basic",
+        "math.bnu-four-upper-table-bars.bnu-four-upper-page-guide-p96-transfer",
+        "math.bnu-four-lower-chart-scale.bnu-four-lower-page-guide-p87-basic",
+        "math.bnu-four-lower-chart-scale.bnu-four-lower-page-guide-p87-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6610,7 +7051,11 @@
       "topics": [
         "math.statistics-context-scope-bounded-claim",
         "math.bar-chart-axis-scale",
-        "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals"
+        "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals",
+        "math.use-response-identifiers-to-find-an-omission-hidden-by-a-repeat",
+        "math.pep4a-population",
+        "math.pep4a-row-order",
+        "math.jj4a-pa-study-card"
       ],
       "questions": [
         "math.statistics-context-scope-bounded-claim.q1",
@@ -6622,7 +7067,15 @@
         "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals.q4",
         "math.statistics-context-scope-bounded-claim.public-chart-1",
         "math.statistics-context-scope-bounded-claim.public-chart-2",
-        "math.statistics-context-scope-bounded-claim.q2"
+        "math.statistics-context-scope-bounded-claim.q2",
+        "math.use-response-identifiers-to-find-an-omission-hidden-by-a-repeat.pep4u-r226-p92-basic",
+        "math.use-response-identifiers-to-find-an-omission-hidden-by-a-repeat.pep4u-r226-p92-transfer",
+        "math.pep4a-population.pep-four-upper-chapter-review-p1-basic",
+        "math.pep4a-population.pep-four-upper-chapter-review-p1-transfer",
+        "math.pep4a-row-order.pep-four-upper-chapter-review-p14-basic",
+        "math.pep4a-row-order.pep-four-upper-chapter-review-p14-transfer",
+        "math.jj4a-pa-study-card.jijiao-four-upper-chapter-review-p103-basic",
+        "math.jj4a-pa-study-card.jijiao-four-upper-chapter-review-p103-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -6630,10 +7083,17 @@
     },
     {
       "section": "第二学段 · 统计与概率 · 内容要求 1. 数据的收集、整理与表达（5） · 印刷第38页",
-      "outcome": "用均分或移多补少解释平均数的含义，在简单的实际问题中求平均数或还原总量。",
+      "outcome": "用均分或移多补少解释平均数的含义，在简单的实际问题中求平均数或还原总量。比较记录天数或组内人数不同的两组数据时，先说明平均数的分母。",
       "topics": [
         "math.mean-by-equal-sharing-redistribution",
-        "math.mean-reconstruct-total-and-missing-entry"
+        "math.mean-reconstruct-total-and-missing-entry",
+        "math.compare-average-daily-output-from-unequal-observation-days",
+        "math.normalize-weather-counts-to-observed-days-before-comparing-months",
+        "math.compare-waste-amounts-on-an-equal-per-hundred-residents-basis",
+        "math.jj4a-pa-rope-groups",
+        "math.jj4a-pa-mean-change",
+        "math.jj4a-pa-mean-member",
+        "math.jj4a-pa-stock"
       ],
       "questions": [
         "math.mean-by-equal-sharing-redistribution.q1",
@@ -6645,7 +7105,21 @@
         "math.mean-by-equal-sharing-redistribution.grade-three-electricity-basic",
         "math.mean-by-equal-sharing-redistribution.grade-three-electricity-transfer",
         "math.mean-reconstruct-total-and-missing-entry.q3",
-        "math.mean-reconstruct-total-and-missing-entry.q4"
+        "math.mean-reconstruct-total-and-missing-entry.q4",
+        "math.compare-average-daily-output-from-unequal-observation-days.sujiao4u-p7-basic",
+        "math.compare-average-daily-output-from-unequal-observation-days.sujiao4u-p7-transfer",
+        "math.normalize-weather-counts-to-observed-days-before-comparing-months.pep4u-r226-p95-basic",
+        "math.normalize-weather-counts-to-observed-days-before-comparing-months.pep4u-r226-p95-transfer",
+        "math.compare-waste-amounts-on-an-equal-per-hundred-residents-basis.pep4u-r226-p99-basic",
+        "math.compare-waste-amounts-on-an-equal-per-hundred-residents-basis.pep4u-r226-p99-transfer",
+        "math.jj4a-pa-rope-groups.jijiao-four-upper-chapter-review-p96-basic",
+        "math.jj4a-pa-rope-groups.jijiao-four-upper-chapter-review-p96-transfer",
+        "math.jj4a-pa-mean-change.jijiao-four-upper-chapter-review-p97-basic",
+        "math.jj4a-pa-mean-change.jijiao-four-upper-chapter-review-p97-transfer",
+        "math.jj4a-pa-mean-member.jijiao-four-upper-chapter-review-p99-basic",
+        "math.jj4a-pa-mean-member.jijiao-four-upper-chapter-review-p99-transfer",
+        "math.jj4a-pa-stock.jijiao-four-upper-chapter-review-p101-basic",
+        "math.jj4a-pa-stock.jijiao-four-upper-chapter-review-p101-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -6653,7 +7127,7 @@
     },
     {
       "section": "第二学段 · 统计与概率 · 内容要求 1. 数据的收集、整理与表达（6） · 印刷第38页",
-      "outcome": "在实际情境中用图表比较类别的数量与变化，用平均数解释或比较各组数据，给出有数据支持的判断。对照各项数据，筛出同时满足多个条件的方案。",
+      "outcome": "在实际情境中用图表比较类别的数量与变化，用平均数解释或比较各组数据，给出有数据支持的判断。对照各项数据，筛出同时满足多个条件的方案。区分类别总数、单个类别的值和跨时段的累计结果。",
       "topics": [
         "math.multiple-bar-chart-legend-group-compare",
         "math.reconcile-total-change-with-signed-category-differences-from-paired-bars",
@@ -6663,7 +7137,13 @@
         "math.mean-and-outlier",
         "math.compare-feasible-lesson-menus-by-a-stated-objective-and-report-ties",
         "math.pep3b-sample-limit",
-        "math.bnu-three-upper-growth-peak"
+        "math.bnu-three-upper-growth-peak",
+        "math.separate-a-class-donation-projection-from-the-measured-two-class-total",
+        "math.distinguish-a-peak-sales-day-from-the-larger-total-in-a-fixed-pair-of-days",
+        "math.choose-between-a-category-with-the-largest-total-and-the-largest-group-gap",
+        "math.recover-one-missing-subgroup-bar-from-a-known-pair-total",
+        "math.find-when-a-series-first-leads-in-the-running-total",
+        "math.pep4b-double"
       ],
       "questions": [
         "math.multiple-bar-chart-legend-group-compare.q1",
@@ -6688,7 +7168,19 @@
         "math.pep3b-sample-limit.pep-three-lower-chapter-review-p76-basic",
         "math.pep3b-sample-limit.pep-three-lower-chapter-review-p76-transfer",
         "math.bnu-three-upper-growth-peak.bnu-three-upper-page-guide-p36-basic",
-        "math.bnu-three-upper-growth-peak.bnu-three-upper-page-guide-p36-transfer"
+        "math.bnu-three-upper-growth-peak.bnu-three-upper-page-guide-p36-transfer",
+        "math.separate-a-class-donation-projection-from-the-measured-two-class-total.pep4u-r226-p91-basic",
+        "math.separate-a-class-donation-projection-from-the-measured-two-class-total.pep4u-r226-p91-transfer",
+        "math.distinguish-a-peak-sales-day-from-the-larger-total-in-a-fixed-pair-of-days.pep4u-r226-p93-basic",
+        "math.distinguish-a-peak-sales-day-from-the-larger-total-in-a-fixed-pair-of-days.pep4u-r226-p93-transfer",
+        "math.choose-between-a-category-with-the-largest-total-and-the-largest-group-gap.pep4u-r226-p97-basic",
+        "math.choose-between-a-category-with-the-largest-total-and-the-largest-group-gap.pep4u-r226-p97-transfer",
+        "math.recover-one-missing-subgroup-bar-from-a-known-pair-total.pep4u-r226-p98-basic",
+        "math.recover-one-missing-subgroup-bar-from-a-known-pair-total.pep4u-r226-p98-transfer",
+        "math.find-when-a-series-first-leads-in-the-running-total.pep4u-r226-p101-basic",
+        "math.find-when-a-series-first-leads-in-the-running-total.pep4u-r226-p101-transfer",
+        "math.pep4b-double.pep-four-lower-chapter-review-p91-basic",
+        "math.pep4b-double.pep-four-lower-chapter-review-p91-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6829,7 +7321,12 @@
         "math.translate-left-and-right-turns-into-cardinal-headings-after-each-direction-change",
         "math.locate-a-map-point-by-cross-checking-two-location-clues",
         "math.read-a-clock-direction-from-the-observers-current-heading",
-        "math.bnu-three-upper-between-cardinals"
+        "math.bnu-three-upper-between-cardinals",
+        "math.reverse-a-diagonal-landmark-direction-by-swapping-viewpoints",
+        "math.check-the-circular-order-of-an-eight-direction-dial",
+        "math.pep4a-map-origin",
+        "math.pep4a-route-replay",
+        "math.jj4a-compass"
       ],
       "questions": [
         "math.relative-directions-eight-point-between-cardinals.q1",
@@ -6847,7 +7344,17 @@
         "math.translate-left-and-right-turns-into-cardinal-headings-after-each-direction-change.q2",
         "math.translate-left-and-right-turns-into-cardinal-headings-after-each-direction-change.q4",
         "math.bnu-three-upper-between-cardinals.bnu-three-upper-page-guide-p25-basic",
-        "math.bnu-three-upper-between-cardinals.bnu-three-upper-page-guide-p25-transfer"
+        "math.bnu-three-upper-between-cardinals.bnu-three-upper-page-guide-p25-transfer",
+        "math.reverse-a-diagonal-landmark-direction-by-swapping-viewpoints.sh4u-measures-p22-basic",
+        "math.reverse-a-diagonal-landmark-direction-by-swapping-viewpoints.sh4u-measures-p22-transfer",
+        "math.check-the-circular-order-of-an-eight-direction-dial.sh4u-measures-p23-basic",
+        "math.check-the-circular-order-of-an-eight-direction-dial.sh4u-measures-p23-transfer",
+        "math.pep4a-map-origin.pep-four-upper-chapter-review-p102-basic",
+        "math.pep4a-map-origin.pep-four-upper-chapter-review-p102-transfer",
+        "math.pep4a-route-replay.pep-four-upper-chapter-review-p106-basic",
+        "math.pep4a-route-replay.pep-four-upper-chapter-review-p106-transfer",
+        "math.jj4a-compass.jijiao-four-upper-chapter-review-p119-basic",
+        "math.jj4a-compass.jijiao-four-upper-chapter-review-p119-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6863,7 +7370,11 @@
         "math.mass-g-kg-tonne-choose-convert",
         "math.compare-historical-measures-by-the-standard-behind-the-unit",
         "math.classify-a-historical-unit-by-the-quantity-measured",
-        "math.pep3a-idiom-weight"
+        "math.pep3a-idiom-weight",
+        "math.find-several-parts-of-a-jin-under-different-liang-standards",
+        "math.separate-a-literal-quantity-in-an-idiom-from-a-measurement",
+        "math.spot-a-missing-rate-in-a-historical-measure-conversion",
+        "math.pair-an-instrument-and-unit-with-a-display-measurement"
       ],
       "questions": [
         "math.measure-one-surface-with-nonoverlapping-units-and-detect-double-coverage.q2",
@@ -6879,7 +7390,15 @@
         "math.classify-a-historical-unit-by-the-quantity-measured.sujiao4u-p90-basic",
         "math.classify-a-historical-unit-by-the-quantity-measured.sujiao4u-p90-transfer",
         "math.pep3a-idiom-weight.pep-three-upper-chapter-review-p38-basic",
-        "math.pep3a-idiom-weight.pep-three-upper-chapter-review-p38-transfer"
+        "math.pep3a-idiom-weight.pep-three-upper-chapter-review-p38-transfer",
+        "math.find-several-parts-of-a-jin-under-different-liang-standards.sh4u-measures-p54-basic",
+        "math.find-several-parts-of-a-jin-under-different-liang-standards.sh4u-measures-p54-transfer",
+        "math.separate-a-literal-quantity-in-an-idiom-from-a-measurement.sh4u-measures-p55-basic",
+        "math.separate-a-literal-quantity-in-an-idiom-from-a-measurement.sh4u-measures-p55-transfer",
+        "math.spot-a-missing-rate-in-a-historical-measure-conversion.sh4u-measures-p56-basic",
+        "math.spot-a-missing-rate-in-a-historical-measure-conversion.sh4u-measures-p56-transfer",
+        "math.pair-an-instrument-and-unit-with-a-display-measurement.sh4u-measures-p57-basic",
+        "math.pair-an-instrument-and-unit-with-a-display-measurement.sh4u-measures-p57-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7031,7 +7550,12 @@
         "math.check-a-truncated-decimal-quotient-by-rebuilding-the-original-total-and-reading-the-remainder-unit",
         "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number",
         "math.track-each-ingredient-through-refilling-and-pouring-a-uniform-mixture",
-        "math.fraction-operation-estimate-by-size"
+        "math.fraction-operation-estimate-by-size",
+        "math.interpret-equal-addends-in-team-arrays",
+        "math.bnu-four-lower-water-lot",
+        "math.bnu-four-lower-grid-field",
+        "math.bnu-four-lower-restore-dot",
+        "math.bnu-four-lower-leading-nulls"
       ],
       "questions": [
         "math.fraction-common-denominator.q1",
@@ -7093,7 +7617,17 @@
         "math.fraction-known-part-recover-referent-whole.q3",
         "math.multiply-fraction-of.q3",
         "math.round-a-decimal-cost-after-aggregation-when-the-charge-rule-counts-the-basket-as-one.q2",
-        "math.fraction-operation-estimate-by-size.q2"
+        "math.fraction-operation-estimate-by-size.q2",
+        "math.interpret-equal-addends-in-team-arrays.sujiao-four-upper-chapter-review-p45-basic",
+        "math.interpret-equal-addends-in-team-arrays.sujiao-four-upper-chapter-review-p45-transfer",
+        "math.bnu-four-lower-water-lot.bnu-four-lower-page-guide-p37-basic",
+        "math.bnu-four-lower-water-lot.bnu-four-lower-page-guide-p37-transfer",
+        "math.bnu-four-lower-grid-field.bnu-four-lower-page-guide-p38-basic",
+        "math.bnu-four-lower-grid-field.bnu-four-lower-page-guide-p38-transfer",
+        "math.bnu-four-lower-restore-dot.bnu-four-lower-page-guide-p40-basic",
+        "math.bnu-four-lower-restore-dot.bnu-four-lower-page-guide-p40-transfer",
+        "math.bnu-four-lower-leading-nulls.bnu-four-lower-page-guide-p42-basic",
+        "math.bnu-four-lower-leading-nulls.bnu-four-lower-page-guide-p42-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7104,7 +7638,10 @@
       "section": "第三学段 · 数与代数 · 内容要求 2. 数量关系（1） · 印刷第24页",
       "outcome": "在天平等情境中说明等式两端怎样同时变化仍然相等，并辨认同除一个数时对除数的限制。",
       "topics": [
-        "math.equal-operation-on-both-sides-one-step"
+        "math.equal-operation-on-both-sides-one-step",
+        "math.recover-screen-width-from-area",
+        "math.bnu-four-lower-balance-equal",
+        "math.bnu-four-lower-equation-badge"
       ],
       "questions": [
         "math.equal-operation-on-both-sides-one-step.q1",
@@ -7112,7 +7649,13 @@
         "math.equal-operation-on-both-sides-one-step.q3",
         "math.equal-operation-on-both-sides-one-step.q4",
         "math.equal-operation-on-both-sides-one-step.q5",
-        "math.equal-operation-on-both-sides-one-step.q6"
+        "math.equal-operation-on-both-sides-one-step.q6",
+        "math.recover-screen-width-from-area.sujiao-four-upper-chapter-review-p33-basic",
+        "math.recover-screen-width-from-area.sujiao-four-upper-chapter-review-p33-transfer",
+        "math.bnu-four-lower-balance-equal.bnu-four-lower-page-guide-p64-basic",
+        "math.bnu-four-lower-balance-equal.bnu-four-lower-page-guide-p64-transfer",
+        "math.bnu-four-lower-equation-badge.bnu-four-lower-page-guide-p66-basic",
+        "math.bnu-four-lower-equation-badge.bnu-four-lower-page-guide-p66-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7124,7 +7667,8 @@
       "topics": [
         "math.estimate-large-count-by-representative-units",
         "math.fraction-operation-estimate-by-size",
-        "math.decimal-multiply-scale"
+        "math.decimal-multiply-scale",
+        "math.jj4a-pa-book-scale"
       ],
       "questions": [
         "math.estimate-large-count-by-representative-units.q2",
@@ -7139,7 +7683,9 @@
         "math.estimate-large-count-by-representative-units.q6",
         "math.estimate-large-count-by-representative-units.q7",
         "math.decimal-multiply-scale.q9",
-        "math.estimate-large-count-by-representative-units.q5"
+        "math.estimate-large-count-by-representative-units.q5",
+        "math.jj4a-pa-book-scale.jijiao-four-upper-chapter-review-p102-basic",
+        "math.jj4a-pa-book-scale.jijiao-four-upper-chapter-review-p102-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7153,7 +7699,8 @@
         "math.number-pattern-consecutive-and-parity-symbols",
         "math.formula-assign-values-and-check-units",
         "math.linear-count-schedule-offset-start",
-        "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence"
+        "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence",
+        "math.bnu-four-lower-repeated-letter"
       ],
       "questions": [
         "math.literal-formula-express-varying-quantity.q1",
@@ -7169,7 +7716,9 @@
         "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence.q1",
         "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence.q2",
         "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence.q3",
-        "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence.q4"
+        "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence.q4",
+        "math.bnu-four-lower-repeated-letter.bnu-four-lower-page-guide-p61-basic",
+        "math.bnu-four-lower-repeated-letter.bnu-four-lower-page-guide-p61-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7319,10 +7868,24 @@
     },
     {
       "section": "第三学段 · 图形与几何 · 内容要求 1. 图形的认识与测量（1） · 印刷第32页",
-      "outcome": "用三边的长度检查两条边合起来能否超过第三边，知道三角形三个内角合成平角，并用 180° 求缺角或检查测量值。",
+      "outcome": "用三边的长度检查两条边合起来能否超过第三边，知道三角形三个内角合成平角，并用 180° 求缺角或检查测量值。把凸多边形分成三角形，借三角形的内角和核查角度总数。",
       "topics": [
         "math.triangle-inequality-check",
-        "math.triangle-interior-angle-sum-missing-angle"
+        "math.triangle-interior-angle-sum-missing-angle",
+        "math.read-the-overhang-in-a-two-side-triangle-comparison",
+        "math.classify-a-triangle-after-reconstructing-its-covered-angle",
+        "math.pep4b-rods",
+        "math.pep4b-split",
+        "math.pep4b-combine",
+        "math.jj4a-poly-close",
+        "math.jj4a-poly-detour",
+        "math.jj4a-poly-limit",
+        "math.jj4a-poly-straight",
+        "math.jj4a-poly-right",
+        "math.jj4a-poly-which",
+        "math.jj4a-pa-polygon-sum",
+        "math.bnu-four-lower-straight-sum",
+        "math.bnu-four-lower-third-angle"
       ],
       "questions": [
         "math.triangle-inequality-check.q1",
@@ -7334,7 +7897,35 @@
         "math.triangle-inequality-check.q2",
         "math.triangle-interior-angle-sum-missing-angle.q3",
         "math.triangle-inequality-check.q3",
-        "math.triangle-inequality-check.q6"
+        "math.triangle-inequality-check.q6",
+        "math.read-the-overhang-in-a-two-side-triangle-comparison.sh4u-lines-p98-basic",
+        "math.read-the-overhang-in-a-two-side-triangle-comparison.sh4u-lines-p98-transfer",
+        "math.classify-a-triangle-after-reconstructing-its-covered-angle.sh4u-review-p115-basic",
+        "math.classify-a-triangle-after-reconstructing-its-covered-angle.sh4u-review-p115-transfer",
+        "math.pep4b-rods.pep-four-lower-chapter-review-p64-basic",
+        "math.pep4b-rods.pep-four-lower-chapter-review-p64-transfer",
+        "math.pep4b-split.pep-four-lower-chapter-review-p67-basic",
+        "math.pep4b-split.pep-four-lower-chapter-review-p67-transfer",
+        "math.pep4b-combine.pep-four-lower-chapter-review-p68-basic",
+        "math.pep4b-combine.pep-four-lower-chapter-review-p68-transfer",
+        "math.jj4a-poly-close.jijiao-four-upper-chapter-review-p45-basic",
+        "math.jj4a-poly-close.jijiao-four-upper-chapter-review-p45-transfer",
+        "math.jj4a-poly-detour.jijiao-four-upper-chapter-review-p49-basic",
+        "math.jj4a-poly-detour.jijiao-four-upper-chapter-review-p49-transfer",
+        "math.jj4a-poly-limit.jijiao-four-upper-chapter-review-p50-basic",
+        "math.jj4a-poly-limit.jijiao-four-upper-chapter-review-p50-transfer",
+        "math.jj4a-poly-straight.jijiao-four-upper-chapter-review-p52-basic",
+        "math.jj4a-poly-straight.jijiao-four-upper-chapter-review-p52-transfer",
+        "math.jj4a-poly-right.jijiao-four-upper-chapter-review-p53-basic",
+        "math.jj4a-poly-right.jijiao-four-upper-chapter-review-p53-transfer",
+        "math.jj4a-poly-which.jijiao-four-upper-chapter-review-p68-basic",
+        "math.jj4a-poly-which.jijiao-four-upper-chapter-review-p68-transfer",
+        "math.jj4a-pa-polygon-sum.jijiao-four-upper-chapter-review-p105-basic",
+        "math.jj4a-pa-polygon-sum.jijiao-four-upper-chapter-review-p105-transfer",
+        "math.bnu-four-lower-straight-sum.bnu-four-lower-page-guide-p24-basic",
+        "math.bnu-four-lower-straight-sum.bnu-four-lower-page-guide-p24-transfer",
+        "math.bnu-four-lower-third-angle.bnu-four-lower-page-guide-p26-basic",
+        "math.bnu-four-lower-third-angle.bnu-four-lower-page-guide-p26-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7355,7 +7946,12 @@
         "math.tangent-circle-in-square-fit-by-diameter",
         "math.work-out-a-starting-offset-that-equalizes-track-distances-for-a-given-finish",
         "math.find-the-center-of-a-paper-circle-by-two-distinct-diameter-folds",
-        "math.measure-a-taut-loop-around-an-array-of-equal-round-cans"
+        "math.measure-a-taut-loop-around-an-array-of-equal-round-cans",
+        "math.recognize-a-circle-by-a-constant-distance-during-rotation",
+        "math.classify-a-radius-and-diameter-by-their-endpoints-and-center",
+        "math.choose-a-circle-center-from-three-points-by-testing-two-distances",
+        "math.justify-an-equilateral-triangle-by-two-equal-radius-arcs",
+        "math.jj4a-poly-arc"
       ],
       "questions": [
         "math.construct-circle-fixed-center-radius.q2",
@@ -7403,7 +7999,17 @@
         "math.find-the-center-of-a-paper-circle-by-two-distinct-diameter-folds.basic",
         "math.find-the-center-of-a-paper-circle-by-two-distinct-diameter-folds.transfer",
         "math.measure-a-taut-loop-around-an-array-of-equal-round-cans.basic",
-        "math.measure-a-taut-loop-around-an-array-of-equal-round-cans.transfer"
+        "math.measure-a-taut-loop-around-an-array-of-equal-round-cans.transfer",
+        "math.recognize-a-circle-by-a-constant-distance-during-rotation.sh4u-lines-p81-basic",
+        "math.recognize-a-circle-by-a-constant-distance-during-rotation.sh4u-lines-p81-transfer",
+        "math.classify-a-radius-and-diameter-by-their-endpoints-and-center.sh4u-lines-p83-basic",
+        "math.classify-a-radius-and-diameter-by-their-endpoints-and-center.sh4u-lines-p83-transfer",
+        "math.choose-a-circle-center-from-three-points-by-testing-two-distances.sh4u-lines-p94-basic",
+        "math.choose-a-circle-center-from-three-points-by-testing-two-distances.sh4u-lines-p94-transfer",
+        "math.justify-an-equilateral-triangle-by-two-equal-radius-arcs.sh4u-lines-p100-basic",
+        "math.justify-an-equilateral-triangle-by-two-equal-radius-arcs.sh4u-lines-p100-transfer",
+        "math.jj4a-poly-arc.jijiao-four-upper-chapter-review-p48-basic",
+        "math.jj4a-poly-arc.jijiao-four-upper-chapter-review-p48-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7467,7 +8073,8 @@
       "topics": [
         "math.volume-units-cubic-cm-dm-litre-conversion",
         "math.cuboid-volume-interior-dimensions-capacity",
-        "math.irregular-solid-volume-full-immersion-difference"
+        "math.irregular-solid-volume-full-immersion-difference",
+        "math.select-a-calibrated-vessel-to-compare-liquid-volumes"
       ],
       "questions": [
         "math.volume-units-cubic-cm-dm-litre-conversion.q1",
@@ -7480,7 +8087,9 @@
         "math.irregular-solid-volume-full-immersion-difference.q4",
         "math.volume-units-cubic-cm-dm-litre-conversion.q3",
         "math.cuboid-volume-interior-dimensions-capacity.q3",
-        "math.irregular-solid-volume-full-immersion-difference.q3"
+        "math.irregular-solid-volume-full-immersion-difference.q3",
+        "math.select-a-calibrated-vessel-to-compare-liquid-volumes.jijiao4u-p10-basic",
+        "math.select-a-calibrated-vessel-to-compare-liquid-volumes.jijiao4u-p10-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -7488,7 +8097,7 @@
     },
     {
       "section": "第三学段 · 图形与几何 · 内容要求 1. 图形的认识与测量（5） · 印刷第32–33页",
-      "outcome": "从特征与展开图认识长方体、正方体和圆柱，探究并使用三者的表面积、体积公式，认识圆锥，通过等底等高的柱、锥比较探究其体积，并用公式解决生活问题。按面、棱和顶点分类，数出大正方体表面各类小正方体。",
+      "outcome": "从特征与展开图认识长方体、正方体和圆柱，探究并使用三者的表面积、体积公式，认识圆锥，通过等底等高的柱、锥比较探究其体积，并用公式解决生活问题。按面、棱和顶点分类，数出大正方体表面各类小正方体。对照底面和截面示意图，判断与底面平行的切面形状。",
       "topics": [
         "math.rectangular-prism-net-opposite",
         "math.net-folding-overlap-versus-six-squares",
@@ -7504,7 +8113,9 @@
         "math.upright-container-height-change-by-fixed-base",
         "math.three-dimensional-uniform-scale-volume-factor",
         "math.fold-an-open-box-after-removing-four-equal-corner-squares",
-        "math.count-painted-cubes-by-corners-edges-faces-and-interior"
+        "math.count-painted-cubes-by-corners-edges-faces-and-interior",
+        "math.bnu-four-upper-cylinder-print",
+        "math.bnu-four-upper-box-section"
       ],
       "questions": [
         "math.rectangular-prism-net-opposite.q1",
@@ -7561,7 +8172,11 @@
         "math.rectangular-prism-net-opposite.q4",
         "math.same-cuboid-volume-compare-surface-by-dimensions.q4",
         "math.count-painted-cubes-by-corners-edges-faces-and-interior.q2",
-        "math.count-painted-cubes-by-corners-edges-faces-and-interior.q4"
+        "math.count-painted-cubes-by-corners-edges-faces-and-interior.q4",
+        "math.bnu-four-upper-cylinder-print.bnu-four-upper-page-guide-p79-basic",
+        "math.bnu-four-upper-cylinder-print.bnu-four-upper-page-guide-p79-transfer",
+        "math.bnu-four-upper-box-section.bnu-four-upper-page-guide-p80-basic",
+        "math.bnu-four-upper-box-section.bnu-four-upper-page-guide-p80-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7784,7 +8399,9 @@
         "math.line-chart-change-rate",
         "math.pie-chart-share-total",
         "math.data-choose-bar-line-pie-by-question",
-        "math.draw-line-chart-by-time-and-point-value"
+        "math.draw-line-chart-by-time-and-point-value",
+        "math.bnu-four-lower-plot-order",
+        "math.bnu-four-lower-compare-trend"
       ],
       "questions": [
         "math.line-chart-change-rate.q1",
@@ -7798,7 +8415,11 @@
         "math.line-chart-change-rate.q3",
         "math.draw-line-chart-by-time-and-point-value.q2",
         "math.draw-line-chart-by-time-and-point-value.q4",
-        "math.line-chart-change-rate.q4"
+        "math.line-chart-change-rate.q4",
+        "math.bnu-four-lower-plot-order.bnu-four-lower-page-guide-p88-basic",
+        "math.bnu-four-lower-plot-order.bnu-four-lower-page-guide-p88-transfer",
+        "math.bnu-four-lower-compare-trend.bnu-four-lower-page-guide-p89-basic",
+        "math.bnu-four-lower-compare-trend.bnu-four-lower-page-guide-p89-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15568,11 +16189,53 @@
       "section": "第二学段 · 数与代数 · 数与运算学业要求 · 读写大数、解释计数单位 · 印刷第21–22页",
       "outcome": "在给定材料中读写大数、解释计数单位。",
       "topics": [
-        "math.large-integers-four-digit-groups"
+        "math.large-integers-four-digit-groups",
+        "math.compare-identical-leading-digits-in-different-number-groups",
+        "math.optimize-a-digit-card-number-under-a-rounded-target",
+        "math.identify-place-by-counting-from-units",
+        "math.pep4a-ten-wan",
+        "math.pep4a-digit-weight",
+        "math.pep4a-highest",
+        "math.pep4a-expand",
+        "math.pep4a-grade-chart",
+        "math.pep4a-constrained",
+        "math.jj4a-bn-level-column",
+        "math.jj4a-bn-big-level",
+        "math.jj4a-bn-ten-trade",
+        "math.jj4a-bn-repeat-digit",
+        "math.jj4a-bn-counting-tools"
       ],
       "questions": [
         "math.large-integers-four-digit-groups.q1",
-        "math.large-integers-four-digit-groups.q5"
+        "math.large-integers-four-digit-groups.q5",
+        "math.compare-identical-leading-digits-in-different-number-groups.sh4u-large-p43-basic",
+        "math.compare-identical-leading-digits-in-different-number-groups.sh4u-large-p43-transfer",
+        "math.optimize-a-digit-card-number-under-a-rounded-target.sh4u-large-p51-basic",
+        "math.optimize-a-digit-card-number-under-a-rounded-target.sh4u-large-p51-transfer",
+        "math.identify-place-by-counting-from-units.sujiao-four-upper-chapter-review-p69-basic",
+        "math.identify-place-by-counting-from-units.sujiao-four-upper-chapter-review-p69-transfer",
+        "math.pep4a-ten-wan.pep-four-upper-chapter-review-p2-basic",
+        "math.pep4a-ten-wan.pep-four-upper-chapter-review-p2-transfer",
+        "math.pep4a-digit-weight.pep-four-upper-chapter-review-p8-basic",
+        "math.pep4a-digit-weight.pep-four-upper-chapter-review-p8-transfer",
+        "math.pep4a-highest.pep-four-upper-chapter-review-p13-basic",
+        "math.pep4a-highest.pep-four-upper-chapter-review-p13-transfer",
+        "math.pep4a-expand.pep-four-upper-chapter-review-p22-basic",
+        "math.pep4a-expand.pep-four-upper-chapter-review-p22-transfer",
+        "math.pep4a-grade-chart.pep-four-upper-chapter-review-p108-basic",
+        "math.pep4a-grade-chart.pep-four-upper-chapter-review-p108-transfer",
+        "math.pep4a-constrained.pep-four-upper-chapter-review-p112-basic",
+        "math.pep4a-constrained.pep-four-upper-chapter-review-p112-transfer",
+        "math.jj4a-bn-level-column.jijiao-four-upper-chapter-review-p69-basic",
+        "math.jj4a-bn-level-column.jijiao-four-upper-chapter-review-p69-transfer",
+        "math.jj4a-bn-big-level.jijiao-four-upper-chapter-review-p76-basic",
+        "math.jj4a-bn-big-level.jijiao-four-upper-chapter-review-p76-transfer",
+        "math.jj4a-bn-ten-trade.jijiao-four-upper-chapter-review-p77-basic",
+        "math.jj4a-bn-ten-trade.jijiao-four-upper-chapter-review-p77-transfer",
+        "math.jj4a-bn-repeat-digit.jijiao-four-upper-chapter-review-p78-basic",
+        "math.jj4a-bn-repeat-digit.jijiao-four-upper-chapter-review-p78-transfer",
+        "math.jj4a-bn-counting-tools.jijiao-four-upper-chapter-review-p82-basic",
+        "math.jj4a-bn-counting-tools.jijiao-four-upper-chapter-review-p82-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15580,7 +16243,7 @@
     },
     {
       "section": "第二学段 · 数与代数 · 数与运算学业要求 · 用分步计算处理多位数乘除法 · 印刷第22页",
-      "outcome": "在给定材料中用分步计算处理多位数乘除法。借助数位解释乘法进位和除法商中零的占位，估算后检查结果。",
+      "outcome": "在给定材料中用分步计算处理多位数乘除法。借助数位解释乘法进位和除法商中零的占位，估算后检查结果。先用两位数乘法核验观察到的规律，再判断它是否符合题设的数字条件。",
       "topics": [
         "math.exchange-a-remainder-in-a-higher-place-for-ten-times-as-many-next-place-units",
         "math.partial-products-two-digit-place-value",
@@ -15605,7 +16268,22 @@
         "math.sh54-3a-hold-one-factor-and-scale-the-other",
         "math.sh54-3a-sum-three-partial-products",
         "math.sh54-3a-carry-hundreds-into-thousands",
-        "math.sh54-3a-divide-a-count-of-tens"
+        "math.sh54-3a-divide-a-count-of-tens",
+        "math.predict-product-change-with-one-factor-fixed",
+        "math.square-two-digit-numbers-ending-in-five",
+        "math.multiply-common-tens-and-complementary-units",
+        "math.pep4a-split-oral",
+        "math.pep4a-scale-product",
+        "math.pep4a-inverse-scale",
+        "math.pep4a-evidence",
+        "math.jj4a-tens-division",
+        "math.jj4a-adjust-up",
+        "math.jj4a-round-up",
+        "math.jj4a-first-tens",
+        "math.jj4a-two-stage",
+        "math.jj4a-digits-by-bound",
+        "math.jj4a-leading-digit",
+        "math.bnu-four-upper-pixel-place"
       ],
       "questions": [
         "math.exchange-a-remainder-in-a-higher-place-for-ten-times-as-many-next-place-units.q1",
@@ -15655,7 +16333,37 @@
         "math.sh54-3a-carry-hundreds-into-thousands.r384-ma-p22-basic",
         "math.sh54-3a-carry-hundreds-into-thousands.r384-ma-p22-transfer",
         "math.sh54-3a-divide-a-count-of-tens.r384-ma-p38-basic",
-        "math.sh54-3a-divide-a-count-of-tens.r384-ma-p38-transfer"
+        "math.sh54-3a-divide-a-count-of-tens.r384-ma-p38-transfer",
+        "math.predict-product-change-with-one-factor-fixed.sujiao-four-upper-chapter-review-p96-basic",
+        "math.predict-product-change-with-one-factor-fixed.sujiao-four-upper-chapter-review-p96-transfer",
+        "math.square-two-digit-numbers-ending-in-five.sujiao-four-upper-chapter-review-p100-basic",
+        "math.square-two-digit-numbers-ending-in-five.sujiao-four-upper-chapter-review-p100-transfer",
+        "math.multiply-common-tens-and-complementary-units.sujiao-four-upper-chapter-review-p101-basic",
+        "math.multiply-common-tens-and-complementary-units.sujiao-four-upper-chapter-review-p101-transfer",
+        "math.pep4a-split-oral.pep-four-upper-chapter-review-p39-basic",
+        "math.pep4a-split-oral.pep-four-upper-chapter-review-p39-transfer",
+        "math.pep4a-scale-product.pep-four-upper-chapter-review-p49-basic",
+        "math.pep4a-scale-product.pep-four-upper-chapter-review-p49-transfer",
+        "math.pep4a-inverse-scale.pep-four-upper-chapter-review-p52-basic",
+        "math.pep4a-inverse-scale.pep-four-upper-chapter-review-p52-transfer",
+        "math.pep4a-evidence.pep-four-upper-chapter-review-p120-basic",
+        "math.pep4a-evidence.pep-four-upper-chapter-review-p120-transfer",
+        "math.jj4a-tens-division.jijiao-four-upper-chapter-review-p14-basic",
+        "math.jj4a-tens-division.jijiao-four-upper-chapter-review-p14-transfer",
+        "math.jj4a-adjust-up.jijiao-four-upper-chapter-review-p17-basic",
+        "math.jj4a-adjust-up.jijiao-four-upper-chapter-review-p17-transfer",
+        "math.jj4a-round-up.jijiao-four-upper-chapter-review-p19-basic",
+        "math.jj4a-round-up.jijiao-four-upper-chapter-review-p19-transfer",
+        "math.jj4a-first-tens.jijiao-four-upper-chapter-review-p23-basic",
+        "math.jj4a-first-tens.jijiao-four-upper-chapter-review-p23-transfer",
+        "math.jj4a-two-stage.jijiao-four-upper-chapter-review-p24-basic",
+        "math.jj4a-two-stage.jijiao-four-upper-chapter-review-p24-transfer",
+        "math.jj4a-digits-by-bound.jijiao-four-upper-chapter-review-p28-basic",
+        "math.jj4a-digits-by-bound.jijiao-four-upper-chapter-review-p28-transfer",
+        "math.jj4a-leading-digit.jijiao-four-upper-chapter-review-p111-basic",
+        "math.jj4a-leading-digit.jijiao-four-upper-chapter-review-p111-transfer",
+        "math.bnu-four-upper-pixel-place.bnu-four-upper-page-guide-p47-basic",
+        "math.bnu-four-upper-pixel-place.bnu-four-upper-page-guide-p47-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15670,7 +16378,14 @@
         "math.pep3b-overlap-poles",
         "math.bnu-three-upper-decimal-wallet",
         "math.bnu-three-upper-growing-height",
-        "math.bnu-three-upper-decimal-unit"
+        "math.bnu-three-upper-decimal-unit",
+        "math.complete-a-whole-with-a-missing-same-denominator-addend",
+        "math.pep4b-sequence",
+        "math.pep4b-receipt",
+        "math.pep4b-path",
+        "math.pep4b-regroup-dec",
+        "math.pep4b-bill",
+        "math.pep4b-compare-dec"
       ],
       "questions": [
         "math.decimal-tenths-hundredths-same-unit.q1",
@@ -15684,7 +16399,21 @@
         "math.bnu-three-upper-growing-height.bnu-three-upper-page-guide-p83-basic",
         "math.bnu-three-upper-growing-height.bnu-three-upper-page-guide-p83-transfer",
         "math.bnu-three-upper-decimal-unit.bnu-three-upper-page-guide-p84-basic",
-        "math.bnu-three-upper-decimal-unit.bnu-three-upper-page-guide-p84-transfer"
+        "math.bnu-three-upper-decimal-unit.bnu-three-upper-page-guide-p84-transfer",
+        "math.complete-a-whole-with-a-missing-same-denominator-addend.sh4u-fractions-p65-basic",
+        "math.complete-a-whole-with-a-missing-same-denominator-addend.sh4u-fractions-p65-transfer",
+        "math.pep4b-sequence.pep-four-lower-chapter-review-p72-basic",
+        "math.pep4b-sequence.pep-four-lower-chapter-review-p72-transfer",
+        "math.pep4b-receipt.pep-four-lower-chapter-review-p73-basic",
+        "math.pep4b-receipt.pep-four-lower-chapter-review-p73-transfer",
+        "math.pep4b-path.pep-four-lower-chapter-review-p74-basic",
+        "math.pep4b-path.pep-four-lower-chapter-review-p74-transfer",
+        "math.pep4b-regroup-dec.pep-four-lower-chapter-review-p76-basic",
+        "math.pep4b-regroup-dec.pep-four-lower-chapter-review-p76-transfer",
+        "math.pep4b-bill.pep-four-lower-chapter-review-p77-basic",
+        "math.pep4b-bill.pep-four-lower-chapter-review-p77-transfer",
+        "math.pep4b-compare-dec.pep-four-lower-chapter-review-p78-basic",
+        "math.pep4b-compare-dec.pep-four-lower-chapter-review-p78-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15707,7 +16436,24 @@
         "math.bnu-three-lower-balance-add",
         "math.bnu-three-upper-card-use",
         "math.sh54-3a-retain-the-uncomputed-part",
-        "math.sh54-3a-restore-total-from-three-parts"
+        "math.sh54-3a-restore-total-from-three-parts",
+        "math.switch-the-given-and-unknown-count-in-a-part-whole-story",
+        "math.distinguish-a-missing-minuend-from-a-missing-subtrahend",
+        "math.recover-a-nonzero-divisor-using-dividend-and-quotient",
+        "math.preserve-the-total-when-reversing-an-operation-without-recomputing",
+        "math.substitute-a-recovered-value-into-a-second-operation",
+        "math.separate-independent-brackets-from-shared-operands",
+        "math.keep-the-outer-operation-in-nested-brackets",
+        "math.replace-an-intermediate-result-with-its-producing-expression",
+        "math.use-every-number-once-without-brackets",
+        "math.protect-the-whole-divisor-when-merging-steps",
+        "math.reverse-a-two-stage-machine-in-reverse-order",
+        "math.verify-complement-pattern-in-calculator-rows",
+        "math.pep4b-recover",
+        "math.pep4b-flow",
+        "math.jj4a-missing-factor",
+        "math.jj4a-check-remainder",
+        "math.jj4a-reflect"
       ],
       "questions": [
         "math.mixed-operations-priority-and-parentheses.q3",
@@ -15737,7 +16483,41 @@
         "math.sh54-3a-retain-the-uncomputed-part.r384-ma-p2-basic",
         "math.sh54-3a-retain-the-uncomputed-part.r384-ma-p2-transfer",
         "math.sh54-3a-restore-total-from-three-parts.r384-ma-p6-basic",
-        "math.sh54-3a-restore-total-from-three-parts.r384-ma-p6-transfer"
+        "math.sh54-3a-restore-total-from-three-parts.r384-ma-p6-transfer",
+        "math.switch-the-given-and-unknown-count-in-a-part-whole-story.sh4u-inverse-p2-basic",
+        "math.switch-the-given-and-unknown-count-in-a-part-whole-story.sh4u-inverse-p2-transfer",
+        "math.distinguish-a-missing-minuend-from-a-missing-subtrahend.sh4u-inverse-p3-basic",
+        "math.distinguish-a-missing-minuend-from-a-missing-subtrahend.sh4u-inverse-p3-transfer",
+        "math.recover-a-nonzero-divisor-using-dividend-and-quotient.sh4u-inverse-p7-basic",
+        "math.recover-a-nonzero-divisor-using-dividend-and-quotient.sh4u-inverse-p7-transfer",
+        "math.preserve-the-total-when-reversing-an-operation-without-recomputing.sh4u-inverse-p8-basic",
+        "math.preserve-the-total-when-reversing-an-operation-without-recomputing.sh4u-inverse-p8-transfer",
+        "math.substitute-a-recovered-value-into-a-second-operation.sh4u-inverse-p9-basic",
+        "math.substitute-a-recovered-value-into-a-second-operation.sh4u-inverse-p9-transfer",
+        "math.separate-independent-brackets-from-shared-operands.sh4u-operations-p26-basic",
+        "math.separate-independent-brackets-from-shared-operands.sh4u-operations-p26-transfer",
+        "math.keep-the-outer-operation-in-nested-brackets.sh4u-operations-p27-basic",
+        "math.keep-the-outer-operation-in-nested-brackets.sh4u-operations-p27-transfer",
+        "math.replace-an-intermediate-result-with-its-producing-expression.sh4u-operations-p28-basic",
+        "math.replace-an-intermediate-result-with-its-producing-expression.sh4u-operations-p28-transfer",
+        "math.use-every-number-once-without-brackets.sh4u-operations-p29-basic",
+        "math.use-every-number-once-without-brackets.sh4u-operations-p29-transfer",
+        "math.protect-the-whole-divisor-when-merging-steps.jijiao-four-upper-chapter-review-p40-basic",
+        "math.protect-the-whole-divisor-when-merging-steps.jijiao-four-upper-chapter-review-p40-transfer",
+        "math.reverse-a-two-stage-machine-in-reverse-order.sh4u-operations-p31-basic",
+        "math.reverse-a-two-stage-machine-in-reverse-order.sh4u-operations-p31-transfer",
+        "math.verify-complement-pattern-in-calculator-rows.sujiao-four-upper-chapter-review-p103-basic",
+        "math.verify-complement-pattern-in-calculator-rows.sujiao-four-upper-chapter-review-p103-transfer",
+        "math.pep4b-recover.pep-four-lower-chapter-review-p7-basic",
+        "math.pep4b-recover.pep-four-lower-chapter-review-p7-transfer",
+        "math.pep4b-flow.pep-four-lower-chapter-review-p106-basic",
+        "math.pep4b-flow.pep-four-lower-chapter-review-p106-transfer",
+        "math.jj4a-missing-factor.jijiao-four-upper-chapter-review-p32-basic",
+        "math.jj4a-missing-factor.jijiao-four-upper-chapter-review-p32-transfer",
+        "math.jj4a-check-remainder.jijiao-four-upper-chapter-review-p34-basic",
+        "math.jj4a-check-remainder.jijiao-four-upper-chapter-review-p34-transfer",
+        "math.jj4a-reflect.jijiao-four-upper-chapter-review-p118-basic",
+        "math.jj4a-reflect.jijiao-four-upper-chapter-review-p118-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15774,7 +16554,13 @@
         "math.bnu-three-lower-shelf-split",
         "math.bnu-three-upper-next-month",
         "math.sh54-3a-compare-pooled-demand-and-capacity",
-        "math.sh54-3a-add-personal-cost-and-shared-fee"
+        "math.sh54-3a-add-personal-cost-and-shared-fee",
+        "math.reconstruct-an-original-unit-price-from-paid-total-and-batch-savings",
+        "math.check-a-verbal-operation-against-the-final-step",
+        "math.reconstruct-a-starting-balance-from-later-deposits-and-spending",
+        "math.combine-a-sequence-of-calculations-by-replacing-intermediate-results",
+        "math.pep4b-menu",
+        "math.jj4a-return-cost"
       ],
       "questions": [
         "math.mixed-operations-priority-and-parentheses.q3",
@@ -15794,7 +16580,19 @@
         "math.sh54-3a-compare-pooled-demand-and-capacity.r384-ma-p4-basic",
         "math.sh54-3a-compare-pooled-demand-and-capacity.r384-ma-p4-transfer",
         "math.sh54-3a-add-personal-cost-and-shared-fee.r384-ma-p8-basic",
-        "math.sh54-3a-add-personal-cost-and-shared-fee.r384-ma-p8-transfer"
+        "math.sh54-3a-add-personal-cost-and-shared-fee.r384-ma-p8-transfer",
+        "math.reconstruct-an-original-unit-price-from-paid-total-and-batch-savings.pep4-upper-modeling-basic",
+        "math.reconstruct-an-original-unit-price-from-paid-total-and-batch-savings.pep4-upper-modeling-transfer",
+        "math.check-a-verbal-operation-against-the-final-step.sh4u-operations-p32-basic",
+        "math.check-a-verbal-operation-against-the-final-step.sh4u-operations-p32-transfer",
+        "math.reconstruct-a-starting-balance-from-later-deposits-and-spending.sh4u-operations-p33-basic",
+        "math.reconstruct-a-starting-balance-from-later-deposits-and-spending.sh4u-operations-p33-transfer",
+        "math.combine-a-sequence-of-calculations-by-replacing-intermediate-results.sh4u-review-p108-basic",
+        "math.combine-a-sequence-of-calculations-by-replacing-intermediate-results.sh4u-review-p108-transfer",
+        "math.pep4b-menu.pep-four-lower-chapter-review-p97-basic",
+        "math.pep4b-menu.pep-four-lower-chapter-review-p97-transfer",
+        "math.jj4a-return-cost.jijiao-four-upper-chapter-review-p43-basic",
+        "math.jj4a-return-cost.jijiao-four-upper-chapter-review-p43-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15818,7 +16616,23 @@
         "math.pep3b-rate-table",
         "math.bnu-three-upper-cost-gap",
         "math.bnu-three-upper-race-decimal",
-        "math.sh54-3a-accumulate-trips-across-days"
+        "math.sh54-3a-accumulate-trips-across-days",
+        "math.order-three-travellers-by-linking-an-equal-time-comparison-and-an-equal-distance-comparison",
+        "math.keep-outbound-distance-fixed-when-inferring-a-return-speed-from-shorter-time",
+        "math.compare-two-schedules-for-same-distance",
+        "math.match-price-label-unit-to-purchase",
+        "math.compare-unequal-time-walks-per-minute",
+        "math.recover-shared-unit-price-from-table",
+        "math.distinguish-person-ticket-from-room-night",
+        "math.assemble-appliance-order-by-category",
+        "math.pep4b-speeds",
+        "math.pep4a-affordable",
+        "math.jj4a-same-time",
+        "math.jj4a-fixed-total",
+        "math.jj4a-equal-money",
+        "math.bnu-four-upper-meeting-rate",
+        "math.bnu-four-upper-span-timing",
+        "math.bnu-four-upper-closest-time"
       ],
       "questions": [
         "math.price-quantity-total-cost-role.q1",
@@ -15850,7 +16664,39 @@
         "math.bnu-three-upper-race-decimal.bnu-three-upper-page-guide-p80-basic",
         "math.bnu-three-upper-race-decimal.bnu-three-upper-page-guide-p80-transfer",
         "math.sh54-3a-accumulate-trips-across-days.r384-ma-p26-basic",
-        "math.sh54-3a-accumulate-trips-across-days.r384-ma-p26-transfer"
+        "math.sh54-3a-accumulate-trips-across-days.r384-ma-p26-transfer",
+        "math.order-three-travellers-by-linking-an-equal-time-comparison-and-an-equal-distance-comparison.pep4-upper-modeling-basic",
+        "math.order-three-travellers-by-linking-an-equal-time-comparison-and-an-equal-distance-comparison.pep4-upper-modeling-transfer",
+        "math.keep-outbound-distance-fixed-when-inferring-a-return-speed-from-shorter-time.pep4-upper-modeling-basic",
+        "math.keep-outbound-distance-fixed-when-inferring-a-return-speed-from-shorter-time.pep4-upper-modeling-transfer",
+        "math.compare-two-schedules-for-same-distance.sujiao-four-upper-chapter-review-p44-basic",
+        "math.compare-two-schedules-for-same-distance.sujiao-four-upper-chapter-review-p44-transfer",
+        "math.match-price-label-unit-to-purchase.sujiao-four-upper-chapter-review-p49-basic",
+        "math.match-price-label-unit-to-purchase.sujiao-four-upper-chapter-review-p49-transfer",
+        "math.compare-unequal-time-walks-per-minute.sujiao-four-upper-chapter-review-p50-basic",
+        "math.compare-unequal-time-walks-per-minute.sujiao-four-upper-chapter-review-p50-transfer",
+        "math.recover-shared-unit-price-from-table.sujiao-four-upper-chapter-review-p54-basic",
+        "math.recover-shared-unit-price-from-table.sujiao-four-upper-chapter-review-p54-transfer",
+        "math.distinguish-person-ticket-from-room-night.sujiao-four-upper-chapter-review-p65-basic",
+        "math.distinguish-person-ticket-from-room-night.sujiao-four-upper-chapter-review-p65-transfer",
+        "math.assemble-appliance-order-by-category.sujiao-four-upper-chapter-review-p94-basic",
+        "math.assemble-appliance-order-by-category.sujiao-four-upper-chapter-review-p94-transfer",
+        "math.pep4b-speeds.pep-four-lower-chapter-review-p49-basic",
+        "math.pep4b-speeds.pep-four-lower-chapter-review-p49-transfer",
+        "math.pep4a-affordable.pep-four-upper-chapter-review-p57-basic",
+        "math.pep4a-affordable.pep-four-upper-chapter-review-p57-transfer",
+        "math.jj4a-same-time.jijiao-four-upper-chapter-review-p29-basic",
+        "math.jj4a-same-time.jijiao-four-upper-chapter-review-p29-transfer",
+        "math.jj4a-fixed-total.jijiao-four-upper-chapter-review-p35-basic",
+        "math.jj4a-fixed-total.jijiao-four-upper-chapter-review-p35-transfer",
+        "math.jj4a-equal-money.jijiao-four-upper-chapter-review-p36-basic",
+        "math.jj4a-equal-money.jijiao-four-upper-chapter-review-p36-transfer",
+        "math.bnu-four-upper-meeting-rate.bnu-four-upper-page-guide-p93-basic",
+        "math.bnu-four-upper-meeting-rate.bnu-four-upper-page-guide-p93-transfer",
+        "math.bnu-four-upper-span-timing.bnu-four-upper-page-guide-p100-basic",
+        "math.bnu-four-upper-span-timing.bnu-four-upper-page-guide-p100-transfer",
+        "math.bnu-four-upper-closest-time.bnu-four-upper-page-guide-p102-basic",
+        "math.bnu-four-upper-closest-time.bnu-four-upper-page-guide-p102-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15894,11 +16740,17 @@
       "section": "第二学段 · 图形与几何 · 图形的认识与测量学业要求 · 比较角并选择量角器的读数 · 印刷第30页",
       "outcome": "在给定材料中比较角并选择量角器的读数。",
       "topics": [
-        "math.protractor-center-zero-and-scale-choice"
+        "math.protractor-center-zero-and-scale-choice",
+        "math.use-an-estimated-angle-class-to-check-a-scale-reading",
+        "math.pep4a-angle-tools"
       ],
       "questions": [
         "math.protractor-center-zero-and-scale-choice.q1",
-        "math.protractor-center-zero-and-scale-choice.q2"
+        "math.protractor-center-zero-and-scale-choice.q2",
+        "math.use-an-estimated-angle-class-to-check-a-scale-reading.sh4u-lines-p89-basic",
+        "math.use-an-estimated-angle-class-to-check-a-scale-reading.sh4u-lines-p89-transfer",
+        "math.pep4a-angle-tools.pep-four-upper-chapter-review-p37-basic",
+        "math.pep4a-angle-tools.pep-four-upper-chapter-review-p37-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15912,7 +16764,10 @@
         "math.triangle-classify-by-side-equalities",
         "math.sh54-3a-classify-triangles-from-angle-counts",
         "math.sh54-3a-recognize-a-rotated-right-triangle",
-        "math.sh54-3a-judge-a-triangle-from-partial-evidence"
+        "math.sh54-3a-judge-a-triangle-from-partial-evidence",
+        "math.pep4b-height",
+        "math.jj4a-poly-angle",
+        "math.jj4a-poly-fold"
       ],
       "questions": [
         "math.triangle-classify-by-largest-interior-angle.q1",
@@ -15924,7 +16779,13 @@
         "math.sh54-3a-recognize-a-rotated-right-triangle.r384-ma-p34-basic",
         "math.sh54-3a-recognize-a-rotated-right-triangle.r384-ma-p34-transfer",
         "math.sh54-3a-judge-a-triangle-from-partial-evidence.r384-ma-p37-basic",
-        "math.sh54-3a-judge-a-triangle-from-partial-evidence.r384-ma-p37-transfer"
+        "math.sh54-3a-judge-a-triangle-from-partial-evidence.r384-ma-p37-transfer",
+        "math.pep4b-height.pep-four-lower-chapter-review-p58-basic",
+        "math.pep4b-height.pep-four-lower-chapter-review-p58-transfer",
+        "math.jj4a-poly-angle.jijiao-four-upper-chapter-review-p46-basic",
+        "math.jj4a-poly-angle.jijiao-four-upper-chapter-review-p46-transfer",
+        "math.jj4a-poly-fold.jijiao-four-upper-chapter-review-p51-basic",
+        "math.jj4a-poly-fold.jijiao-four-upper-chapter-review-p51-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15938,7 +16799,22 @@
         "math.bnu-three-upper-rectangle-grid",
         "math.bnu-three-upper-angle-sort",
         "math.sh54-3a-test-four-right-angles-and-equal-sides",
-        "math.sh54-3a-nest-squares-inside-rectangles"
+        "math.sh54-3a-nest-squares-inside-rectangles",
+        "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles",
+        "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut",
+        "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases",
+        "math.pep4a-opposite",
+        "math.pep4a-counterexample",
+        "math.jj4a-right-corner",
+        "math.jj4a-poly-sides",
+        "math.jj4a-poly-check",
+        "math.jj4a-poly-hinge",
+        "math.jj4a-poly-strip",
+        "math.jj4a-poly-height",
+        "math.jj4a-poly-channel",
+        "math.jj4a-poly-legs",
+        "math.jj4a-poly-special",
+        "math.jj4a-poly-groups"
       ],
       "questions": [
         "math.quadrilateral-classes-by-parallel-pairs.q1",
@@ -15950,7 +16826,37 @@
         "math.sh54-3a-test-four-right-angles-and-equal-sides.r384-ma-p31-basic",
         "math.sh54-3a-test-four-right-angles-and-equal-sides.r384-ma-p31-transfer",
         "math.sh54-3a-nest-squares-inside-rectangles.r384-ma-p32-basic",
-        "math.sh54-3a-nest-squares-inside-rectangles.r384-ma-p32-transfer"
+        "math.sh54-3a-nest-squares-inside-rectangles.r384-ma-p32-transfer",
+        "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles.pep-four-upper-chapter-review-p83-basic",
+        "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles.pep-four-upper-chapter-review-p83-transfer",
+        "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut.r185-quad-basic",
+        "math.split-a-parallelogram-into-two-trapezoids-by-choosing-the-endpoints-of-a-cut.r185-quad-transfer",
+        "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases.r185-quad-basic",
+        "math.track-a-sliding-top-vertex-through-triangle-trapezoid-and-parallelogram-cases.r185-quad-transfer",
+        "math.pep4a-opposite.pep-four-upper-chapter-review-p79-basic",
+        "math.pep4a-opposite.pep-four-upper-chapter-review-p79-transfer",
+        "math.pep4a-counterexample.pep-four-upper-chapter-review-p87-basic",
+        "math.pep4a-counterexample.pep-four-upper-chapter-review-p87-transfer",
+        "math.jj4a-right-corner.jijiao-four-upper-chapter-review-p4-basic",
+        "math.jj4a-right-corner.jijiao-four-upper-chapter-review-p4-transfer",
+        "math.jj4a-poly-sides.jijiao-four-upper-chapter-review-p54-basic",
+        "math.jj4a-poly-sides.jijiao-four-upper-chapter-review-p54-transfer",
+        "math.jj4a-poly-check.jijiao-four-upper-chapter-review-p55-basic",
+        "math.jj4a-poly-check.jijiao-four-upper-chapter-review-p55-transfer",
+        "math.jj4a-poly-hinge.jijiao-four-upper-chapter-review-p57-basic",
+        "math.jj4a-poly-hinge.jijiao-four-upper-chapter-review-p57-transfer",
+        "math.jj4a-poly-strip.jijiao-four-upper-chapter-review-p58-basic",
+        "math.jj4a-poly-strip.jijiao-four-upper-chapter-review-p58-transfer",
+        "math.jj4a-poly-height.jijiao-four-upper-chapter-review-p59-basic",
+        "math.jj4a-poly-height.jijiao-four-upper-chapter-review-p59-transfer",
+        "math.jj4a-poly-channel.jijiao-four-upper-chapter-review-p60-basic",
+        "math.jj4a-poly-channel.jijiao-four-upper-chapter-review-p60-transfer",
+        "math.jj4a-poly-legs.jijiao-four-upper-chapter-review-p61-basic",
+        "math.jj4a-poly-legs.jijiao-four-upper-chapter-review-p61-transfer",
+        "math.jj4a-poly-special.jijiao-four-upper-chapter-review-p62-basic",
+        "math.jj4a-poly-special.jijiao-four-upper-chapter-review-p62-transfer",
+        "math.jj4a-poly-groups.jijiao-four-upper-chapter-review-p63-basic",
+        "math.jj4a-poly-groups.jijiao-four-upper-chapter-review-p63-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -15967,7 +16873,9 @@
         "math.pep3a-track-km",
         "math.pep3a-fixed-trip",
         "math.bnu-three-upper-hundred-pace",
-        "math.bnu-three-upper-distance-scale"
+        "math.bnu-three-upper-distance-scale",
+        "math.choose-a-fractional-unit-from-the-rate-between-measures",
+        "math.compare-distance-table-in-ten-thousand-km"
       ],
       "questions": [
         "math.length-mm-dm-km-scale-selection.q1",
@@ -15985,7 +16893,11 @@
         "math.bnu-three-upper-hundred-pace.bnu-three-upper-page-guide-p16-basic",
         "math.bnu-three-upper-hundred-pace.bnu-three-upper-page-guide-p16-transfer",
         "math.bnu-three-upper-distance-scale.bnu-three-upper-page-guide-p18-basic",
-        "math.bnu-three-upper-distance-scale.bnu-three-upper-page-guide-p18-transfer"
+        "math.bnu-three-upper-distance-scale.bnu-three-upper-page-guide-p18-transfer",
+        "math.choose-a-fractional-unit-from-the-rate-between-measures.sh4u-fractions-p75-basic",
+        "math.choose-a-fractional-unit-from-the-rate-between-measures.sh4u-fractions-p75-transfer",
+        "math.compare-distance-table-in-ten-thousand-km.sujiao-four-upper-chapter-review-p85-basic",
+        "math.compare-distance-table-in-ten-thousand-km.sujiao-four-upper-chapter-review-p85-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15998,7 +16910,10 @@
       "topics": [
         "math.convert-area-units",
         "math.area-unit-scale-choose-square-measure",
-        "math.pep3b-unit-square"
+        "math.pep3b-unit-square",
+        "math.distinguish-linear-and-square-unit-steps",
+        "math.compare-decimetre-tile-and-card",
+        "math.pep4b-area"
       ],
       "questions": [
         "math.convert-area-units.q3",
@@ -16006,7 +16921,13 @@
         "math.area-unit-scale-choose-square-measure.q3",
         "math.area-unit-scale-choose-square-measure.q4",
         "math.pep3b-unit-square.pep-three-lower-chapter-review-p58-basic",
-        "math.pep3b-unit-square.pep-three-lower-chapter-review-p58-transfer"
+        "math.pep3b-unit-square.pep-three-lower-chapter-review-p58-transfer",
+        "math.distinguish-linear-and-square-unit-steps.sujiao-four-upper-chapter-review-p109-basic",
+        "math.distinguish-linear-and-square-unit-steps.sujiao-four-upper-chapter-review-p109-transfer",
+        "math.compare-decimetre-tile-and-card.sujiao-four-upper-chapter-review-p117-basic",
+        "math.compare-decimetre-tile-and-card.sujiao-four-upper-chapter-review-p117-transfer",
+        "math.pep4b-area.pep-four-lower-chapter-review-p47-basic",
+        "math.pep4b-area.pep-four-lower-chapter-review-p47-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -16022,7 +16943,18 @@
         "math.pep3b-trace-route",
         "math.bnu-three-lower-wall-fence",
         "math.bnu-three-lower-rectangle-record",
-        "math.bnu-three-lower-outline-delta"
+        "math.bnu-three-lower-outline-delta",
+        "math.compare-a-triangle-perimeter-with-a-segment-by-joining-side-copies",
+        "math.recover-edge-of-square-frame",
+        "math.trace-new-boundary-around-square-notch",
+        "math.jj4a-poly-equal",
+        "math.jj4a-pa-half-trim",
+        "math.jj4a-pa-triangle-border",
+        "math.jj4a-pa-copy-start",
+        "math.jj4a-pa-grid-edge",
+        "math.jj4a-pa-common-border",
+        "math.jj4a-pa-three-sides",
+        "math.jj4a-wire"
       ],
       "questions": [
         "math.perimeter-boundary.q1",
@@ -16038,7 +16970,29 @@
         "math.bnu-three-lower-rectangle-record.bnu-three-lower-page-guide-p39-basic",
         "math.bnu-three-lower-rectangle-record.bnu-three-lower-page-guide-p39-transfer",
         "math.bnu-three-lower-outline-delta.bnu-three-lower-page-guide-p94-basic",
-        "math.bnu-three-lower-outline-delta.bnu-three-lower-page-guide-p94-transfer"
+        "math.bnu-three-lower-outline-delta.bnu-three-lower-page-guide-p94-transfer",
+        "math.compare-a-triangle-perimeter-with-a-segment-by-joining-side-copies.sh4u-lines-p96-basic",
+        "math.compare-a-triangle-perimeter-with-a-segment-by-joining-side-copies.sh4u-lines-p96-transfer",
+        "math.recover-edge-of-square-frame.sujiao-four-upper-chapter-review-p24-basic",
+        "math.recover-edge-of-square-frame.sujiao-four-upper-chapter-review-p24-transfer",
+        "math.trace-new-boundary-around-square-notch.sujiao-four-upper-chapter-review-p25-basic",
+        "math.trace-new-boundary-around-square-notch.sujiao-four-upper-chapter-review-p25-transfer",
+        "math.jj4a-poly-equal.jijiao-four-upper-chapter-review-p47-basic",
+        "math.jj4a-poly-equal.jijiao-four-upper-chapter-review-p47-transfer",
+        "math.jj4a-pa-half-trim.jijiao-four-upper-chapter-review-p89-basic",
+        "math.jj4a-pa-half-trim.jijiao-four-upper-chapter-review-p89-transfer",
+        "math.jj4a-pa-triangle-border.jijiao-four-upper-chapter-review-p91-basic",
+        "math.jj4a-pa-triangle-border.jijiao-four-upper-chapter-review-p91-transfer",
+        "math.jj4a-pa-copy-start.jijiao-four-upper-chapter-review-p92-basic",
+        "math.jj4a-pa-copy-start.jijiao-four-upper-chapter-review-p92-transfer",
+        "math.jj4a-pa-grid-edge.jijiao-four-upper-chapter-review-p93-basic",
+        "math.jj4a-pa-grid-edge.jijiao-four-upper-chapter-review-p93-transfer",
+        "math.jj4a-pa-common-border.jijiao-four-upper-chapter-review-p94-basic",
+        "math.jj4a-pa-common-border.jijiao-four-upper-chapter-review-p94-transfer",
+        "math.jj4a-pa-three-sides.jijiao-four-upper-chapter-review-p95-basic",
+        "math.jj4a-pa-three-sides.jijiao-four-upper-chapter-review-p95-transfer",
+        "math.jj4a-wire.jijiao-four-upper-chapter-review-p114-basic",
+        "math.jj4a-wire.jijiao-four-upper-chapter-review-p114-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -16051,7 +17005,14 @@
         "math.perimeter-area-separate-under-fixed-boundary",
         "math.pep3b-surface-area",
         "math.pep3b-two-measures",
-        "math.pep3b-same-side"
+        "math.pep3b-same-side",
+        "math.distinguish-floor-coverage-and-edge-trim",
+        "math.trace-one-face-and-shade-interior",
+        "math.compare-corner-cut-and-edge-notch",
+        "math.distinguish-centimetre-and-square-centimetre",
+        "math.select-metric-for-a-lawn-task",
+        "math.apply-count-per-square-metre-to-rectangles",
+        "math.jj4a-review-sort"
       ],
       "questions": [
         "math.perimeter-area-separate-under-fixed-boundary.q1",
@@ -16061,7 +17022,21 @@
         "math.pep3b-two-measures.pep-three-lower-chapter-review-p60-basic",
         "math.pep3b-two-measures.pep-three-lower-chapter-review-p60-transfer",
         "math.pep3b-same-side.pep-three-lower-chapter-review-p97-basic",
-        "math.pep3b-same-side.pep-three-lower-chapter-review-p97-transfer"
+        "math.pep3b-same-side.pep-three-lower-chapter-review-p97-transfer",
+        "math.distinguish-floor-coverage-and-edge-trim.sujiao-four-upper-chapter-review-p17-basic",
+        "math.distinguish-floor-coverage-and-edge-trim.sujiao-four-upper-chapter-review-p17-transfer",
+        "math.trace-one-face-and-shade-interior.sujiao-four-upper-chapter-review-p18-basic",
+        "math.trace-one-face-and-shade-interior.sujiao-four-upper-chapter-review-p18-transfer",
+        "math.compare-corner-cut-and-edge-notch.sujiao-four-upper-chapter-review-p19-basic",
+        "math.compare-corner-cut-and-edge-notch.sujiao-four-upper-chapter-review-p19-transfer",
+        "math.distinguish-centimetre-and-square-centimetre.sujiao-four-upper-chapter-review-p32-basic",
+        "math.distinguish-centimetre-and-square-centimetre.sujiao-four-upper-chapter-review-p32-transfer",
+        "math.select-metric-for-a-lawn-task.sujiao-four-upper-chapter-review-p39-basic",
+        "math.select-metric-for-a-lawn-task.sujiao-four-upper-chapter-review-p39-transfer",
+        "math.apply-count-per-square-metre-to-rectangles.sujiao-four-upper-chapter-review-p113-basic",
+        "math.apply-count-per-square-metre-to-rectangles.sujiao-four-upper-chapter-review-p113-transfer",
+        "math.jj4a-review-sort.jijiao-four-upper-chapter-review-p108-basic",
+        "math.jj4a-review-sort.jijiao-four-upper-chapter-review-p108-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -16100,7 +17075,9 @@
         "math.collect-data-select-method-match-question",
         "math.frequency-table-category",
         "math.pep3b-combine-table",
-        "math.bnu-three-lower-trip-quote"
+        "math.bnu-three-lower-trip-quote",
+        "math.update-both-margins-on-a-two-way-table-after-one-cell-count-changes",
+        "math.merge-two-grouped-bar-tables-by-the-shared-category-labels"
       ],
       "questions": [
         "math.collect-data-select-method-match-question.q1",
@@ -16110,7 +17087,11 @@
         "math.pep3b-combine-table.pep-three-lower-chapter-review-p67-basic",
         "math.pep3b-combine-table.pep-three-lower-chapter-review-p67-transfer",
         "math.bnu-three-lower-trip-quote.bnu-three-lower-page-guide-p87-basic",
-        "math.bnu-three-lower-trip-quote.bnu-three-lower-page-guide-p87-transfer"
+        "math.bnu-three-lower-trip-quote.bnu-three-lower-page-guide-p87-transfer",
+        "math.update-both-margins-on-a-two-way-table-after-one-cell-count-changes.pep4-upper-modeling-basic",
+        "math.update-both-margins-on-a-two-way-table-after-one-cell-count-changes.pep4-upper-modeling-transfer",
+        "math.merge-two-grouped-bar-tables-by-the-shared-category-labels.pep4u-r226-p96-basic",
+        "math.merge-two-grouped-bar-tables-by-the-shared-category-labels.pep4u-r226-p96-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -16137,11 +17118,17 @@
       "section": "第二学段 · 统计与概率 · 数据的收集、整理与表达学业要求 · 用均分或移多补少解释平均数 · 印刷第38–39页",
       "outcome": "在给定材料中用均分或移多补少解释平均数。",
       "topics": [
-        "math.mean-by-equal-sharing-redistribution"
+        "math.mean-by-equal-sharing-redistribution",
+        "math.jj4a-pa-common-height",
+        "math.jj4a-pa-drop-extremes"
       ],
       "questions": [
         "math.mean-by-equal-sharing-redistribution.q1",
-        "math.mean-by-equal-sharing-redistribution.q2"
+        "math.mean-by-equal-sharing-redistribution.q2",
+        "math.jj4a-pa-common-height.jijiao-four-upper-chapter-review-p98-basic",
+        "math.jj4a-pa-common-height.jijiao-four-upper-chapter-review-p98-transfer",
+        "math.jj4a-pa-drop-extremes.jijiao-four-upper-chapter-review-p100-basic",
+        "math.jj4a-pa-drop-extremes.jijiao-four-upper-chapter-review-p100-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -16185,7 +17172,9 @@
       "topics": [
         "math.relative-directions-eight-point-between-cardinals",
         "math.read-a-clock-direction-from-the-observers-current-heading",
-        "math.bnu-three-upper-clock-position"
+        "math.bnu-three-upper-clock-position",
+        "math.read-a-vane-against-a-rotated-compass-dial",
+        "math.jj4a-clock-bearing"
       ],
       "questions": [
         "math.relative-directions-eight-point-between-cardinals.q1",
@@ -16193,7 +17182,11 @@
         "math.read-a-clock-direction-from-the-observers-current-heading.q1",
         "math.read-a-clock-direction-from-the-observers-current-heading.q2",
         "math.bnu-three-upper-clock-position.bnu-three-upper-page-guide-p26-basic",
-        "math.bnu-three-upper-clock-position.bnu-three-upper-page-guide-p26-transfer"
+        "math.bnu-three-upper-clock-position.bnu-three-upper-page-guide-p26-transfer",
+        "math.read-a-vane-against-a-rotated-compass-dial.sh4u-measures-p24-basic",
+        "math.read-a-vane-against-a-rotated-compass-dial.sh4u-measures-p24-transfer",
+        "math.jj4a-clock-bearing.jijiao-four-upper-chapter-review-p120-basic",
+        "math.jj4a-clock-bearing.jijiao-four-upper-chapter-review-p120-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -16343,11 +17336,20 @@
       "section": "第三学段 · 数与代数 · 数量关系学业要求 · 对等式两边做相同变换 · 印刷第25页",
       "outcome": "在给定材料中对等式两边做相同变换。",
       "topics": [
-        "math.equal-operation-on-both-sides-one-step"
+        "math.equal-operation-on-both-sides-one-step",
+        "math.bnu-four-lower-both-sides",
+        "math.bnu-four-lower-divide-sets",
+        "math.bnu-four-lower-reverse-order"
       ],
       "questions": [
         "math.equal-operation-on-both-sides-one-step.q1",
-        "math.equal-operation-on-both-sides-one-step.q2"
+        "math.equal-operation-on-both-sides-one-step.q2",
+        "math.bnu-four-lower-both-sides.bnu-four-lower-page-guide-p68-basic",
+        "math.bnu-four-lower-both-sides.bnu-four-lower-page-guide-p68-transfer",
+        "math.bnu-four-lower-divide-sets.bnu-four-lower-page-guide-p70-basic",
+        "math.bnu-four-lower-divide-sets.bnu-four-lower-page-guide-p70-transfer",
+        "math.bnu-four-lower-reverse-order.bnu-four-lower-page-guide-p72-basic",
+        "math.bnu-four-lower-reverse-order.bnu-four-lower-page-guide-p72-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -16373,7 +17375,9 @@
       "topics": [
         "math.literal-formula-express-varying-quantity",
         "math.number-pattern-consecutive-and-parity-symbols",
-        "math.count-unordered-point-pairs-by-adding-the-new-segments"
+        "math.count-unordered-point-pairs-by-adding-the-new-segments",
+        "math.bnu-four-lower-letter-rate",
+        "math.bnu-four-lower-border-repeat"
       ],
       "questions": [
         "math.literal-formula-express-varying-quantity.q1",
@@ -16381,7 +17385,11 @@
         "math.number-pattern-consecutive-and-parity-symbols.q2",
         "math.number-pattern-consecutive-and-parity-symbols.q3",
         "math.count-unordered-point-pairs-by-adding-the-new-segments.basic",
-        "math.count-unordered-point-pairs-by-adding-the-new-segments.transfer"
+        "math.count-unordered-point-pairs-by-adding-the-new-segments.transfer",
+        "math.bnu-four-lower-letter-rate.bnu-four-lower-page-guide-p62-basic",
+        "math.bnu-four-lower-letter-rate.bnu-four-lower-page-guide-p62-transfer",
+        "math.bnu-four-lower-border-repeat.bnu-four-lower-page-guide-p63-basic",
+        "math.bnu-four-lower-border-repeat.bnu-four-lower-page-guide-p63-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -16528,11 +17536,14 @@
       "section": "第三学段 · 图形与几何 · 图形的认识与测量学业要求 · 选择合适的体积单位并换算容量 · 印刷第34页",
       "outcome": "在给定材料中选择合适的体积单位并换算容量。",
       "topics": [
-        "math.volume-units-cubic-cm-dm-litre-conversion"
+        "math.volume-units-cubic-cm-dm-litre-conversion",
+        "math.relate-a-litre-to-millilitres-by-counting-equal-pours"
       ],
       "questions": [
         "math.volume-units-cubic-cm-dm-litre-conversion.q1",
-        "math.volume-units-cubic-cm-dm-litre-conversion.q2"
+        "math.volume-units-cubic-cm-dm-litre-conversion.q2",
+        "math.relate-a-litre-to-millilitres-by-counting-equal-pours.jijiao4u-p11-basic",
+        "math.relate-a-litre-to-millilitres-by-counting-equal-pours.jijiao4u-p11-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -16542,11 +17553,26 @@
       "section": "第三学段 · 图形与几何 · 图形的认识与测量学业要求 · 结合多个方向的视图判断简单立体图形 · 印刷第34页",
       "outcome": "在给定材料中结合多个方向的视图判断简单立体图形。",
       "topics": [
-        "math.cube-stack-check-allowed-heights-from-multiple-views"
+        "math.cube-stack-check-allowed-heights-from-multiple-views",
+        "math.bnu-four-upper-layer-plan",
+        "math.bnu-four-lower-hidden-depth",
+        "math.bnu-four-lower-footprint-top",
+        "math.bnu-four-lower-layered-rebuild",
+        "math.bnu-four-lower-column-cross"
       ],
       "questions": [
         "math.cube-stack-check-allowed-heights-from-multiple-views.q1",
-        "math.cube-stack-check-allowed-heights-from-multiple-views.q4"
+        "math.cube-stack-check-allowed-heights-from-multiple-views.q4",
+        "math.bnu-four-upper-layer-plan.bnu-four-upper-page-guide-p82-basic",
+        "math.bnu-four-upper-layer-plan.bnu-four-upper-page-guide-p82-transfer",
+        "math.bnu-four-lower-hidden-depth.bnu-four-lower-page-guide-p55-basic",
+        "math.bnu-four-lower-hidden-depth.bnu-four-lower-page-guide-p55-transfer",
+        "math.bnu-four-lower-footprint-top.bnu-four-lower-page-guide-p56-basic",
+        "math.bnu-four-lower-footprint-top.bnu-four-lower-page-guide-p56-transfer",
+        "math.bnu-four-lower-layered-rebuild.bnu-four-lower-page-guide-p57-basic",
+        "math.bnu-four-lower-layered-rebuild.bnu-four-lower-page-guide-p57-transfer",
+        "math.bnu-four-lower-column-cross.bnu-four-lower-page-guide-p58-basic",
+        "math.bnu-four-lower-column-cross.bnu-four-lower-page-guide-p58-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17228,7 +18254,8 @@
       "topics": [
         "math.large-integers-four-digit-groups",
         "math.decimal-tenths-hundredths-same-unit",
-        "math.identify-an-operation-law-in-a-letter-equality"
+        "math.identify-an-operation-law-in-a-letter-equality",
+        "math.jj4a-poly-tree"
       ],
       "questions": [
         "math.large-integers-four-digit-groups.q1",
@@ -17236,7 +18263,9 @@
         "math.decimal-tenths-hundredths-same-unit.q1",
         "math.decimal-tenths-hundredths-same-unit.q2",
         "math.identify-an-operation-law-in-a-letter-equality.q1",
-        "math.identify-an-operation-law-in-a-letter-equality.q2"
+        "math.identify-an-operation-law-in-a-letter-equality.q2",
+        "math.jj4a-poly-tree.jijiao-four-upper-chapter-review-p65-basic",
+        "math.jj4a-poly-tree.jijiao-four-upper-chapter-review-p65-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17249,7 +18278,9 @@
       "topics": [
         "math.recognize-a-simple-polygon-by-a-closed-loop-of-straight-segments",
         "math.perimeter-boundary",
-        "math.classify-transform-by-correspondence-and-orientation"
+        "math.classify-transform-by-correspondence-and-orientation",
+        "math.jj4a-pa-fan-lines",
+        "math.bnu-four-lower-tile-rule"
       ],
       "questions": [
         "math.recognize-a-simple-polygon-by-a-closed-loop-of-straight-segments.q1",
@@ -17257,7 +18288,11 @@
         "math.perimeter-boundary.q1",
         "math.perimeter-boundary.q2",
         "math.classify-transform-by-correspondence-and-orientation.q1",
-        "math.classify-transform-by-correspondence-and-orientation.q2"
+        "math.classify-transform-by-correspondence-and-orientation.q2",
+        "math.jj4a-pa-fan-lines.jijiao-four-upper-chapter-review-p104-basic",
+        "math.jj4a-pa-fan-lines.jijiao-four-upper-chapter-review-p104-transfer",
+        "math.bnu-four-lower-tile-rule.bnu-four-lower-page-guide-p76-basic",
+        "math.bnu-four-lower-tile-rule.bnu-four-lower-page-guide-p76-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17272,7 +18307,9 @@
         "math.mean-by-equal-sharing-redistribution",
         "math.bnu-three-lower-alphabet-run",
         "math.bnu-three-lower-alpha-break",
-        "math.bnu-three-lower-book-insert"
+        "math.bnu-three-lower-book-insert",
+        "math.separate-a-zero-category-from-an-unrecorded-day-before-counting-weather",
+        "math.pep4b-reflection"
       ],
       "questions": [
         "math.collect-data-select-method-match-question.q1",
@@ -17286,7 +18323,11 @@
         "math.bnu-three-lower-alpha-break.bnu-three-lower-page-guide-p73-basic",
         "math.bnu-three-lower-alpha-break.bnu-three-lower-page-guide-p73-transfer",
         "math.bnu-three-lower-book-insert.bnu-three-lower-page-guide-p103-basic",
-        "math.bnu-three-lower-book-insert.bnu-three-lower-page-guide-p103-transfer"
+        "math.bnu-three-lower-book-insert.bnu-three-lower-page-guide-p103-transfer",
+        "math.separate-a-zero-category-from-an-unrecorded-day-before-counting-weather.pep4u-r226-p88-basic",
+        "math.separate-a-zero-category-from-an-unrecorded-day-before-counting-weather.pep4u-r226-p88-transfer",
+        "math.pep4b-reflection.pep-four-lower-chapter-review-p111-basic",
+        "math.pep4b-reflection.pep-four-lower-chapter-review-p111-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17330,7 +18371,24 @@
         "math.pep3b-only-one",
         "math.bnu-three-upper-wheel-spares",
         "math.bnu-three-upper-common-stop",
-        "math.bnu-three-upper-route-product"
+        "math.bnu-three-upper-route-product",
+        "math.remove-reordered-three-book-sets-before-counting-feasible-budget-options",
+        "math.translate-a-three-of-four-budget-cap-into-the-minimum-price-of-the-book-left-out",
+        "math.infer-rider-count-from-two-fleet-plans-only-when-the-full-seat-condition-is-known",
+        "math.keep-the-number-of-set-meals-fixed-while-testing-single-replacements-against-budget",
+        "math.find-when-a-group-ticket-costs-less-as-the-child-to-adult-mix-changes",
+        "math.find-several-equal-groups-from-a-total-and-a-fraction",
+        "math.compare-two-grid-routes-by-counting-horizontal-and-vertical-steps",
+        "math.find-the-first-draw-for-a-given-count-of-one-colour",
+        "math.identify-missing-trip-cost-input",
+        "math.audit-trip-plan-for-return-and-transfer",
+        "math.pep4b-routes",
+        "math.pep4a-equal-gaps",
+        "math.jj4a-pa-row-gap",
+        "math.jj4a-pa-loop-gap",
+        "math.jj4a-corner-lights",
+        "math.bnu-four-upper-grid-band",
+        "math.bnu-four-lower-task-overlap"
       ],
       "questions": [
         "math.price-quantity-total-cost-role.q1",
@@ -17354,7 +18412,41 @@
         "math.bnu-three-upper-common-stop.bnu-three-upper-page-guide-p38-basic",
         "math.bnu-three-upper-common-stop.bnu-three-upper-page-guide-p38-transfer",
         "math.bnu-three-upper-route-product.bnu-three-upper-page-guide-p63-basic",
-        "math.bnu-three-upper-route-product.bnu-three-upper-page-guide-p63-transfer"
+        "math.bnu-three-upper-route-product.bnu-three-upper-page-guide-p63-transfer",
+        "math.remove-reordered-three-book-sets-before-counting-feasible-budget-options.pep4-upper-modeling-basic",
+        "math.remove-reordered-three-book-sets-before-counting-feasible-budget-options.pep4-upper-modeling-transfer",
+        "math.translate-a-three-of-four-budget-cap-into-the-minimum-price-of-the-book-left-out.pep4-upper-modeling-basic",
+        "math.translate-a-three-of-four-budget-cap-into-the-minimum-price-of-the-book-left-out.pep4-upper-modeling-transfer",
+        "math.infer-rider-count-from-two-fleet-plans-only-when-the-full-seat-condition-is-known.pep4-upper-modeling-basic",
+        "math.infer-rider-count-from-two-fleet-plans-only-when-the-full-seat-condition-is-known.pep4-upper-modeling-transfer",
+        "math.keep-the-number-of-set-meals-fixed-while-testing-single-replacements-against-budget.pep4-upper-modeling-basic",
+        "math.keep-the-number-of-set-meals-fixed-while-testing-single-replacements-against-budget.pep4-upper-modeling-transfer",
+        "math.find-when-a-group-ticket-costs-less-as-the-child-to-adult-mix-changes.pep4-upper-modeling-basic",
+        "math.find-when-a-group-ticket-costs-less-as-the-child-to-adult-mix-changes.pep4-upper-modeling-transfer",
+        "math.find-several-equal-groups-from-a-total-and-a-fraction.sh4u-fractions-p73-basic",
+        "math.find-several-equal-groups-from-a-total-and-a-fraction.sh4u-fractions-p73-transfer",
+        "math.compare-two-grid-routes-by-counting-horizontal-and-vertical-steps.sh4u-lines-p102-basic",
+        "math.compare-two-grid-routes-by-counting-horizontal-and-vertical-steps.sh4u-lines-p102-transfer",
+        "math.find-the-first-draw-for-a-given-count-of-one-colour.sh4u-review-p104-basic",
+        "math.find-the-first-draw-for-a-given-count-of-one-colour.sh4u-review-p104-transfer",
+        "math.identify-missing-trip-cost-input.sujiao-four-upper-chapter-review-p64-basic",
+        "math.identify-missing-trip-cost-input.sujiao-four-upper-chapter-review-p64-transfer",
+        "math.audit-trip-plan-for-return-and-transfer.sujiao-four-upper-chapter-review-p66-basic",
+        "math.audit-trip-plan-for-return-and-transfer.sujiao-four-upper-chapter-review-p66-transfer",
+        "math.pep4b-routes.pep-four-lower-chapter-review-p2-basic",
+        "math.pep4b-routes.pep-four-lower-chapter-review-p2-transfer",
+        "math.pep4a-equal-gaps.pep-four-upper-chapter-review-p23-basic",
+        "math.pep4a-equal-gaps.pep-four-upper-chapter-review-p23-transfer",
+        "math.jj4a-pa-row-gap.jijiao-four-upper-chapter-review-p106-basic",
+        "math.jj4a-pa-row-gap.jijiao-four-upper-chapter-review-p106-transfer",
+        "math.jj4a-pa-loop-gap.jijiao-four-upper-chapter-review-p107-basic",
+        "math.jj4a-pa-loop-gap.jijiao-four-upper-chapter-review-p107-transfer",
+        "math.jj4a-corner-lights.jijiao-four-upper-chapter-review-p117-basic",
+        "math.jj4a-corner-lights.jijiao-four-upper-chapter-review-p117-transfer",
+        "math.bnu-four-upper-grid-band.bnu-four-upper-page-guide-p78-basic",
+        "math.bnu-four-upper-grid-band.bnu-four-upper-page-guide-p78-transfer",
+        "math.bnu-four-lower-task-overlap.bnu-four-lower-page-guide-p81-basic",
+        "math.bnu-four-lower-task-overlap.bnu-four-lower-page-guide-p81-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -17729,7 +18821,8 @@
       "topics": [
         "math.price-quantity-total-cost-role",
         "math.equal-quantity-replacement-weigh-in-parts",
-        "math.bnu-three-lower-empty-share"
+        "math.bnu-three-lower-empty-share",
+        "math.choose-linked-conditions-before-division"
       ],
       "questions": [
         "math.price-quantity-total-cost-role.q1",
@@ -17737,7 +18830,9 @@
         "math.equal-quantity-replacement-weigh-in-parts.q1",
         "math.equal-quantity-replacement-weigh-in-parts.q5",
         "math.bnu-three-lower-empty-share.bnu-three-lower-page-guide-p54-basic",
-        "math.bnu-three-lower-empty-share.bnu-three-lower-page-guide-p54-transfer"
+        "math.bnu-three-lower-empty-share.bnu-three-lower-page-guide-p54-transfer",
+        "math.choose-linked-conditions-before-division.sujiao-four-upper-chapter-review-p11-basic",
+        "math.choose-linked-conditions-before-division.sujiao-four-upper-chapter-review-p11-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022"
