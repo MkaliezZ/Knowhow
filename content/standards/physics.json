@@ -2715,13 +2715,18 @@
         "physics.isolate-current-caused-compass-deflection-with-off-and-reversed-controls.q1",
         "physics.isolate-current-caused-compass-deflection-with-off-and-reversed-controls.q3",
         "physics.bound-the-visible-field-through-an-opening-from-a-fixed-eye-point.pep8u-2012-basic",
-        "physics.bound-the-visible-field-through-an-opening-from-a-fixed-eye-point.pep8u-2012-transfer"
+        "physics.bound-the-visible-field-through-an-opening-from-a-fixed-eye-point.pep8u-2012-transfer",
+        "physics.light-ray-occlusion.q3",
+        "physics.light-ray-occlusion.q4",
+        "physics.trace-light-from-a-source-via-a-nonluminous-object-to-the-eye-and-locate-an-obstruction.q2"
       ],
       "topics": [
         "physics.extrapolate-cart-resistance-with-matched-entry-speed",
         "physics.isolate-current-caused-compass-deflection-with-off-and-reversed-controls",
         "physics.test-coplanarity-in-a-reflection-experiment-by-folding-one-half-of-the-observation-screen",
-        "physics.bound-the-visible-field-through-an-opening-from-a-fixed-eye-point"
+        "physics.bound-the-visible-field-through-an-opening-from-a-fixed-eye-point",
+        "physics.light-ray-occlusion",
+        "physics.trace-light-from-a-source-via-a-nonluminous-object-to-the-eye-and-locate-an-obstruction"
       ],
       "reference": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=22"
     },
@@ -2734,12 +2739,14 @@
         "physics.set-a-lever-test-to-balance-its-empty-weight-before-changing-torques.q1",
         "physics.set-a-lever-test-to-balance-its-empty-weight-before-changing-torques.q3",
         "physics.test-coplanarity-in-a-reflection-experiment-by-folding-one-half-of-the-observation-screen.q1",
-        "physics.test-coplanarity-in-a-reflection-experiment-by-folding-one-half-of-the-observation-screen.q3"
+        "physics.test-coplanarity-in-a-reflection-experiment-by-folding-one-half-of-the-observation-screen.q3",
+        "physics.trace-light-from-a-source-via-a-nonluminous-object-to-the-eye-and-locate-an-obstruction.q4"
       ],
       "topics": [
         "physics.identify-uniform-straight-line-motion-by-equal-distance-in-equal-time-and-constant-direction",
         "physics.set-a-lever-test-to-balance-its-empty-weight-before-changing-torques",
-        "physics.test-coplanarity-in-a-reflection-experiment-by-folding-one-half-of-the-observation-screen"
+        "physics.test-coplanarity-in-a-reflection-experiment-by-folding-one-half-of-the-observation-screen",
+        "physics.trace-light-from-a-source-via-a-nonluminous-object-to-the-eye-and-locate-an-obstruction"
       ],
       "reference": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=22"
     },
@@ -3169,7 +3176,8 @@
         "physics.ticker-frequency-time-base-and-speed-scale",
         "physics.uniform-acceleration-velocity-time",
         "physics.velocity-graph-signed-area",
-        "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point"
+        "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point",
+        "physics.compare-boat-crossing-time-and-downstream-drift-using-relative-velocities"
       ],
       "questions": [
         "physics.compare-signed-displacement-and-path-length-after-a-direction-change.q1",
@@ -3279,7 +3287,9 @@
         "physics.rank-average-acceleration-magnitudes-by-both-velocity-change-and-duration.yue1-motion-p24-basic",
         "physics.rank-average-acceleration-magnitudes-by-both-velocity-change-and-duration.yue1-motion-p24-transfer",
         "physics.interpret-speeding-and-slowing-from-the-sign-pair-of-velocity-and-acceleration.yue1-motion-p25-transfer",
-        "physics.infer-acceleration-from-a-velocity-time-slope-and-distinguish-it-from-the-height.yue1-motion-p26-basic"
+        "physics.infer-acceleration-from-a-velocity-time-slope-and-distinguish-it-from-the-height.yue1-motion-p26-basic",
+        "physics.compare-boat-crossing-time-and-downstream-drift-using-relative-velocities.q2",
+        "physics.compare-boat-crossing-time-and-downstream-drift-using-relative-velocities.q4"
       ]
     },
     {
@@ -3558,7 +3568,8 @@
       "topics": [
         "physics.compare-kinetic-energies-by-mass-and-speed-squared-in-the-same-frame",
         "physics.use-cumulative-net-work-to-check-intermediate-accessible-states-and-a-turning-point",
-        "physics.work-net-kinetic"
+        "physics.work-net-kinetic",
+        "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation"
       ],
       "questions": [
         "physics.work-net-kinetic.q1",
@@ -3571,7 +3582,8 @@
         "physics.use-cumulative-net-work-to-check-intermediate-accessible-states-and-a-turning-point.q1",
         "physics.use-cumulative-net-work-to-check-intermediate-accessible-states-and-a-turning-point.q2",
         "physics.work-net-kinetic.q2",
-        "physics.work-net-kinetic.q3"
+        "physics.work-net-kinetic.q3",
+        "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation.q4"
       ]
     },
     {
@@ -3708,7 +3720,8 @@
         "physics.compose-a-joint-displacement-with-the-motion-of-its-pivot",
         "physics.calibrate-a-photo-distance-with-a-coplanar-length-reference",
         "physics.classify-a-motion-by-its-observed-spatial-path-and-a-fixed-circle-center",
-        "physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent"
+        "physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent",
+        "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point"
       ],
       "questions": [
         "physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently.q1",
@@ -3766,7 +3779,9 @@
         "physics.classify-a-motion-by-its-observed-spatial-path-and-a-fixed-circle-center.index-b2-22-04135-transfer",
         "physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent.q1",
         "physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent.index-b2-23-6747a-transfer",
-        "physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently.index-b2-24-920fa-transfer"
+        "physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently.index-b2-24-920fa-transfer",
+        "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point.q2",
+        "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point.q4"
       ]
     },
     {
@@ -4111,7 +4126,9 @@
         "physics.calculate-loaded-voltage-divider-using-the-loads-parallel-equivalent",
         "physics.compare-meter-range-extension-with-a-series-multiplier-or-parallel-shunt",
         "physics.parallel-resistance-equivalent",
-        "physics.estimate-parallel-resistance-by-the-smaller-branch-and-quantify-the-error"
+        "physics.estimate-parallel-resistance-by-the-smaller-branch-and-quantify-the-error",
+        "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window",
+        "physics.relate-current-to-carrier-density-cross-section-and-drift-speed"
       ],
       "questions": [
         "physics.parallel-resistance-equivalent.q1",
@@ -4127,7 +4144,10 @@
         "physics.parallel-resistance-equivalent.q3",
         "physics.parallel-resistance-equivalent.q4",
         "physics.estimate-parallel-resistance-by-the-smaller-branch-and-quantify-the-error.q1",
-        "physics.estimate-parallel-resistance-by-the-smaller-branch-and-quantify-the-error.chapter-review-transfer"
+        "physics.estimate-parallel-resistance-by-the-smaller-branch-and-quantify-the-error.chapter-review-transfer",
+        "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window.q4",
+        "physics.relate-current-to-carrier-density-cross-section-and-drift-speed.q2",
+        "physics.relate-current-to-carrier-density-cross-section-and-drift-speed.q4"
       ]
     },
     {
@@ -4411,7 +4431,8 @@
         "physics.sum-signed-momenta-before-taking-a-system-magnitude",
         "physics.test-momentum-conservation-along-one-axis-and-locate-the-external-impulse",
         "physics.use-an-isolated-recoil-model-to-pair-opposite-momentum-changes",
-        "physics.verify-collision-momentum-with-time-aligned-pre-and-post-gate-or-video-observations"
+        "physics.verify-collision-momentum-with-time-aligned-pre-and-post-gate-or-video-observations",
+        "physics.split-a-moving-systems-momentum-between-common-drift-and-internal-exchange"
       ],
       "questions": [
         "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation.q1",
@@ -4449,7 +4470,10 @@
         "physics.use-an-isolated-recoil-model-to-pair-opposite-momentum-changes.q3",
         "physics.use-an-isolated-recoil-model-to-pair-opposite-momentum-changes.q4",
         "physics.impulse-change-momentum.chapter-review-transfer",
-        "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation.index-s1-6-20cce-transfer"
+        "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation.index-s1-6-20cce-transfer",
+        "physics.split-a-moving-systems-momentum-between-common-drift-and-internal-exchange.q1",
+        "physics.split-a-moving-systems-momentum-between-common-drift-and-internal-exchange.q2",
+        "physics.split-a-moving-systems-momentum-between-common-drift-and-internal-exchange.q4"
       ]
     },
     {
@@ -4540,7 +4564,8 @@
         "physics.recover-amplitude-period-and-angular-frequency-from-a-calibrated-vibration-graph.index-s1-37-bef7f-basic",
         "physics.recover-amplitude-period-and-angular-frequency-from-a-calibrated-vibration-graph.index-s1-37-bef7f-transfer",
         "physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace.index-s1-38-402eb-basic",
-        "physics.infer-small-amplitude-spring-period-changes-from-mass-and-stiffness.q2"
+        "physics.infer-small-amplitude-spring-period-changes-from-mass-and-stiffness.q2",
+        "physics.justify-the-tangential-restoring-component-of-gravity-in-a-small-angle-pendulum.q4"
       ]
     },
     {
@@ -5101,7 +5126,8 @@
       "topics": [
         "physics.map-a-sensor-chain-from-the-physical-input-to-a-calibrated-electrical-output",
         "physics.use-two-point-sensor-calibration-and-check-linear-range-offset-and-resolution",
-        "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve"
+        "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve",
+        "physics.match-sensor-response-time-and-sampling-to-the-event-and-check-missed-peaks"
       ],
       "questions": [
         "physics.map-a-sensor-chain-from-the-physical-input-to-a-calibrated-electrical-output.q1",
@@ -5112,7 +5138,8 @@
         "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve.research-e2-112-basic",
         "physics.include-preload-and-compare-local-sensitivity-on-a-pressure-sensor-curve.research-e2-112-transfer",
         "physics.use-two-point-sensor-calibration-and-check-linear-range-offset-and-resolution.q2",
-        "physics.use-two-point-sensor-calibration-and-check-linear-range-offset-and-resolution.q4"
+        "physics.use-two-point-sensor-calibration-and-check-linear-range-offset-and-resolution.q4",
+        "physics.match-sensor-response-time-and-sampling-to-the-event-and-check-missed-peaks.q2"
       ]
     },
     {
@@ -5277,7 +5304,8 @@
         "physics.explain-gas-pressure-from-wall-collision-momentum-transfer-and-ensemble-averaging",
         "physics.pick-absolute-gas-pressure-and-test-an-isothermal-inverse-relation",
         "physics.select-a-thermodynamic-system-and-its-macroscopic-state-variables",
-        "physics.test-thermodynamic-equilibrium-against-multiple-state-readings-over-time"
+        "physics.test-thermodynamic-equilibrium-against-multiple-state-readings-over-time",
+        "physics.convert-between-celsius-and-kelvin-without-shifting-temperature-differences"
       ],
       "questions": [
         "physics.pick-absolute-gas-pressure-and-test-an-isothermal-inverse-relation.q1",
@@ -5298,7 +5326,9 @@
         "physics.select-a-thermodynamic-system-and-its-macroscopic-state-variables.index-s3-19-34ec9-basic",
         "physics.select-a-thermodynamic-system-and-its-macroscopic-state-variables.index-s3-19-34ec9-transfer",
         "physics.test-thermodynamic-equilibrium-against-multiple-state-readings-over-time.index-s3-20-05a93-basic",
-        "physics.test-thermodynamic-equilibrium-against-multiple-state-readings-over-time.index-s3-20-05a93-transfer"
+        "physics.test-thermodynamic-equilibrium-against-multiple-state-readings-over-time.index-s3-20-05a93-transfer",
+        "physics.convert-between-celsius-and-kelvin-without-shifting-temperature-differences.q2",
+        "physics.convert-between-celsius-and-kelvin-without-shifting-temperature-differences.q4"
       ]
     },
     {
@@ -6758,12 +6788,18 @@
       "outcome": "面对同一现象的竞争解释，选出能区分二者的新观察或对照；给出作出结论还需要的测量条件。",
       "topics": [
         "physics.evaluate-energy-conservation-data-through-signed-residuals-and-controlled-losses",
-        "physics.test-a-gravitational-perturbation-explanation-with-new-orbit-observations"
+        "physics.test-a-gravitational-perturbation-explanation-with-new-orbit-observations",
+        "physics.align-time-origin-and-reference-events-before-comparing-two-motion-records",
+        "physics.compare-blackbody-spectra-by-peak-shift-and-total-radiated-power-at-different-temperatures",
+        "physics.match-sensor-response-time-and-sampling-to-the-event-and-check-missed-peaks"
       ],
       "questions": [
         "physics.test-a-gravitational-perturbation-explanation-with-new-orbit-observations.q2",
         "physics.test-a-gravitational-perturbation-explanation-with-new-orbit-observations.q4",
-        "physics.evaluate-energy-conservation-data-through-signed-residuals-and-controlled-losses.q4"
+        "physics.evaluate-energy-conservation-data-through-signed-residuals-and-controlled-losses.q4",
+        "physics.align-time-origin-and-reference-events-before-comparing-two-motion-records.q4",
+        "physics.compare-blackbody-spectra-by-peak-shift-and-total-radiated-power-at-different-temperatures.q4",
+        "physics.match-sensor-response-time-and-sampling-to-the-event-and-check-missed-peaks.q4"
       ]
     },
     {
@@ -6859,7 +6895,10 @@
       "topics": [
         "physics.check-double-slit-wavelength-repeatability-with-screen-distance-and-measurement-origin-controls",
         "physics.fit-pendulum-period-squared-to-effective-length-and-interpret-g-and-offset",
-        "physics.compute-a-signed-measurement-error-from-a-specified-true-value"
+        "physics.compute-a-signed-measurement-error-from-a-specified-true-value",
+        "physics.align-time-origin-and-reference-events-before-comparing-two-motion-records",
+        "physics.compare-blackbody-spectra-by-peak-shift-and-total-radiated-power-at-different-temperatures",
+        "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window"
       ],
       "questions": [
         "physics.fit-pendulum-period-squared-to-effective-length-and-interpret-g-and-offset.q2",
@@ -6867,7 +6906,10 @@
         "physics.check-double-slit-wavelength-repeatability-with-screen-distance-and-measurement-origin-controls.q3",
         "physics.check-double-slit-wavelength-repeatability-with-screen-distance-and-measurement-origin-controls.q4",
         "physics.compute-a-signed-measurement-error-from-a-specified-true-value.index-b1-123-0e094-basic",
-        "physics.compute-a-signed-measurement-error-from-a-specified-true-value.index-b1-123-0e094-transfer"
+        "physics.compute-a-signed-measurement-error-from-a-specified-true-value.index-b1-123-0e094-transfer",
+        "physics.align-time-origin-and-reference-events-before-comparing-two-motion-records.q2",
+        "physics.compare-blackbody-spectra-by-peak-shift-and-total-radiated-power-at-different-temperatures.q2",
+        "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window.q2"
       ]
     },
     {
@@ -6890,13 +6932,15 @@
       "topics": [
         "physics.compare-two-ideal-gas-states-with-the-same-amount-and-check-leaks-or-model-limits",
         "physics.distinguish-repeating-motion-from-a-validated-harmonic-sinusoidal-model",
-        "physics.infer-a-small-dense-positive-nucleus-from-rare-large-angle-scattering-and-mostly-straight-passages"
+        "physics.infer-a-small-dense-positive-nucleus-from-rare-large-angle-scattering-and-mostly-straight-passages",
+        "physics.locate-tension-along-a-taut-string-and-check-when-equal-tension-is-valid"
       ],
       "questions": [
         "physics.distinguish-repeating-motion-from-a-validated-harmonic-sinusoidal-model.q2",
         "physics.compare-two-ideal-gas-states-with-the-same-amount-and-check-leaks-or-model-limits.q3",
         "physics.distinguish-repeating-motion-from-a-validated-harmonic-sinusoidal-model.q4",
-        "physics.infer-a-small-dense-positive-nucleus-from-rare-large-angle-scattering-and-mostly-straight-passages.q3"
+        "physics.infer-a-small-dense-positive-nucleus-from-rare-large-angle-scattering-and-mostly-straight-passages.q3",
+        "physics.locate-tension-along-a-taut-string-and-check-when-equal-tension-is-valid.q4"
       ]
     }
   ]
