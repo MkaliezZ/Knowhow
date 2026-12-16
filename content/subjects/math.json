@@ -329598,6 +329598,132 @@
       "unlocks": "science.read-mass-ratios-from-balanced-formulas",
       "strength": "helpful",
       "reason": "按同一顺序取对应的质量份额再化简，能防止把粒子数比直接当成质量比。"
+    },
+    {
+      "prerequisite": "math.use-new-measurements-to-validate-a-function-model-outside-its-fit-points",
+      "unlocks": "chemistry.compare-two-atomic-model-representations-by-shared-testable-predictions",
+      "strength": "helpful",
+      "reason": "数学建模要用未参与定参的记录检验预测。把这条规则用于不同形式的原子模型，可以用同一物理量和同一偏差标准公平比较。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-increase",
+      "unlocks": "history.interpret-a-historical-doubling-target-with-its-baseline-and-target-year",
+      "strength": "helpful",
+      "reason": "把增长后的量写成原量的倍数，能核准历史文献中翻番目标的基期与目标年份，避免选错中间年份。"
+    },
+    {
+      "prerequisite": "math.equation-word-model-choose-unknown-and-translate-equality",
+      "unlocks": "history.track-what-a-fixed-tax-policy-left-for-household-disposition",
+      "strength": "helpful",
+      "reason": "用一个未知量表达相继扣除后的余额，能把粮食税、税后余粮与实际出售数量放在不同环节，并辨明处分权的含义。"
+    },
+    {
+      "prerequisite": "math.apply-a-fixed-product-model-to-physical-bounds-on-both-quantities",
+      "unlocks": "geography.match-island-living-constraints-with-corresponding-service-records",
+      "strength": "helpful",
+      "reason": "将人均量下限换成人口上限，再与登记范围取交集，可以核查岛屿供水记录是否达标，并识别不相干的交通资料。"
+    },
+    {
+      "prerequisite": "math.respect-open-and-closed-endpoints-when-intersecting-intervals",
+      "unlocks": "geography.resource-field-net-supply",
+      "strength": "helpful",
+      "reason": "把产地可外调余量、输送能力和需求分别写成区间，可逐个核对边界，防止把产量误作实际供气能力。"
+    },
+    {
+      "prerequisite": "math.apply-product-formulas-for-near-round-number-arithmetic",
+      "unlocks": "physics.compare-kinetic-energies-by-mass-and-speed-squared-in-the-same-frame",
+      "strength": "helpful",
+      "reason": "速度在同一数值两侧等距时，平方差能把动能比较化为一个小差与一个整数和的乘积。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-common-den",
+      "unlocks": "physics.parallel-resistance-equivalent",
+      "strength": "helpful",
+      "reason": "并联时相加的是电阻的倒数，先用公分母确定各分子的倍数，最后再取倒数。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-middle",
+      "unlocks": "physics.compare-kinetic-energies-by-mass-and-speed-squared-in-the-same-frame",
+      "strength": "helpful",
+      "reason": "动能与速率平方成正比，完全平方的中间项决定相同速率增量在不同初速下造成的动能变化。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-identify",
+      "unlocks": "physics.check-concurrent-force-equilibrium-by-two-independent-component-sums",
+      "strength": "helpful",
+      "reason": "把两个方向的平衡条件分别写成方程，可以检查未知量和已知力是否遗漏或混到另一个方向。"
+    },
+    {
+      "prerequisite": "math.bnu-r2-t4-pair-invariant",
+      "unlocks": "physics.find-the-equilibrium-midline-before-measuring-harmonic-displacement-amplitude",
+      "strength": "helpful",
+      "reason": "交换两端时，和与差的绝对值不变，所以从读数恢复振动参数无需先指定正端。"
+    },
+    {
+      "prerequisite": "math.encode-products-and-quotients-as-weighted-sums-of-known-logarithms",
+      "unlocks": "chemistry.convert-between-ph-and-hydrogen-ion-concentration-using-a-base-ten-logarithm",
+      "strength": "helpful",
+      "reason": "把积与商的对数改写成加减，能把浓度的倍数变化换成 pH 的差值。"
+    },
+    {
+      "prerequisite": "math.pepa-r1-s3-scale-origin",
+      "unlocks": "physics.recover-amplitude-period-and-angular-frequency-from-a-calibrated-vibration-graph",
+      "strength": "helpful",
+      "reason": "逐点追踪时间坐标的变化，再用相邻同向峰的时间差读出周期。"
+    },
+    {
+      "prerequisite": "math.read-a-strict-level-set-from-a-vertically-shifted-sine-graph",
+      "unlocks": "physics.find-the-equilibrium-midline-before-measuring-harmonic-displacement-amplitude",
+      "strength": "helpful",
+      "reason": "先把位置扣除平衡位置，再用正弦不等式判断高于给定刻度的时段。"
+    },
+    {
+      "prerequisite": "math.number-line-orientation-origin-unit-scale",
+      "unlocks": "physics.eight-lower-decide-when-a-rod-scale-marking-needs-recalibration",
+      "strength": "helpful",
+      "reason": "数轴刻度既要核对原点又要核对单位长度。杆秤换支点后即使空载点相同，每百克对应的间隔也可能不同。"
+    },
+    {
+      "prerequisite": "math.translate-inequality-verbal-ceilings-floors-and-strictly",
+      "unlocks": "physics.audit-separate-inward-contributors-against-a-given-cap-without-collecting-a-new-one",
+      "strength": "helpful",
+      "reason": "把“至多”和“严格小于”翻译为是否包含边界的数学条件，才能判断两项同向作用合计能否达到指定需求。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-separation",
+      "unlocks": "physics.decide-whether-effective-surface-gravity-is-a-fair-proxy-in-a-stated-comparison",
+      "strength": "helpful",
+      "reason": "用两点间距离的算法求两数之差的绝对值，可以避免负差被误当作很小的误差，再按题设界限判断近似是否可用。"
+    },
+    {
+      "prerequisite": "math.derive-the-negative-product-sign-by-distributing-over-a-zero-sum",
+      "unlocks": "physics.compare-the-potential-energy-changes-of-opposite-sign-probes-on-the-same-endpoints",
+      "strength": "helpful",
+      "reason": "用分配律把两个乘积的和写成电荷量之和乘同一电势差，就能检验只改变电荷符号时两次能量变化是否互为相反数。"
+    },
+    {
+      "prerequisite": "math.compare-category-rates-using-each-group-denominator",
+      "unlocks": "biology.count-functional-gametes-separately-from-meiotic-products",
+      "strength": "helpful",
+      "reason": "比较不同规模的组别要用各自总数作分母，才能把分裂产物总数和其中具有配子功能的比例分开。"
+    },
+    {
+      "prerequisite": "math.sort-by-retrieval-purpose",
+      "unlocks": "civics.keep-a-campus-workers-completed-work-useful",
+      "strength": "helpful",
+      "reason": "先看别人按什么条件找书再分类，学生就能用归还时的具体行动维护工作人员的整理成果。"
+    },
+    {
+      "prerequisite": "math.locate-the-first-inconsistent-step-in-a-three-column-calculation",
+      "unlocks": "civics.remove-a-repeat-check-with-a-reliable-classroom-submission",
+      "strength": "helpful",
+      "reason": "沿竖式找到最先漏掉的步骤，能把“交前自己检查”变成一项明确、可执行的责任。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-match-delta",
+      "unlocks": "civics.sibling-same-choice",
+      "strength": "helpful",
+      "reason": "从起止时刻算出实际占用时间，可以检验看似轮流的方案是否符合双方提出的平等条件。"
     }
   ],
   "questions": [

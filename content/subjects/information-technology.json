@@ -19336,6 +19336,12 @@
       "unlocks": "tech.set-a-system-boundary-and-track-shared-resources",
       "strength": "helpful",
       "reason": "从单个控制过程扩展到两个子系统时，核对共同依赖可以发现原图边界外的共享资源。"
+    },
+    {
+      "prerequisite": "it.reverse-a-wraparound-shift-on-the-designated-symbols",
+      "unlocks": "math.complex-reduce-powers-of-i-using-the-four-step-cycle",
+      "strength": "helpful",
+      "reason": "循环移位把完整一圈和剩下的步数分开，能解释为什么计算 i 的幂只需看指数除以 4 的余数。"
     }
   ],
   "questions": [

@@ -100973,6 +100973,18 @@
       "unlocks": "chemistry.design-a-chemical-experiment-record-with-linked-sample-identities-raw-readings-and-stated-units",
       "reason": "明确各次记录等权后，保留来源和修改前后的数值，能让另一位读者按同一权重重算平均数。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount",
+      "unlocks": "math.diff-differentiate-logarithms-with-the-required-positive-input-and-the-correct-base-factor",
+      "strength": "helpful",
+      "reason": "先用 pH 与浓度变化方向相反检查斜率符号，再辨认底数和真数，才能在求导时保留 ln10 并正确限定自变量。"
+    },
+    {
+      "prerequisite": "chemistry.hujiao-nine-upper-folio-156",
+      "unlocks": "biology.cell-atp-energy-coupling-and-turnover",
+      "strength": "helpful",
+      "reason": "读碳循环图时分别统计流入和流出再求净量，迁移到 ATP 循环图就能分清净存量变化和实际周转量。"
     }
   ],
   "questions": [

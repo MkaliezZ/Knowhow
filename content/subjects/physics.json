@@ -131503,6 +131503,30 @@
       "unlocks": "science.read-a-four-stroke-engine-as-an-energy-history",
       "strength": "helpful",
       "reason": "蒸汽机带动机械的实例提供了能量用途参照，可用来解释内燃机做功时内能转化的去向。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-nucleus",
+      "unlocks": "chemistry.halogen-electron-pattern",
+      "strength": "helpful",
+      "reason": "先在原子结构图里分清原子核和核外电子，再按由内到外的顺序读每层数字，就能比较卤素最外层并判断电子数变化的位置。"
+    },
+    {
+      "prerequisite": "physics.sk8u-medium-model",
+      "unlocks": "chemistry.keep-observation-oxidation-number-and-electron-model-in-distinct-columns",
+      "strength": "helpful",
+      "reason": "物理中听到声音变弱与据此作出的推论分属两层。用同样的区分读化学记录，能将宏观现象与用于解释现象的符号和粒子模型分开。"
+    },
+    {
+      "prerequisite": "physics.sk8u-wax-plateau",
+      "unlocks": "chemistry.read-a-fat-phase-state-from-a-given-melting-interval-and-temperature",
+      "strength": "helpful",
+      "reason": "比较冰与石蜡的熔化曲线时要区分固定熔点和一段变化范围。读油脂资料同样要把观察温度分别对照开始和结束两个界限。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "math.diff-separate-root-residual-from-coordinate-error-and-certify-a-root-location-using-a-bracket",
+      "strength": "helpful",
+      "reason": "区分显示偏差和实际位置误差，能解释为什么判断近似根还要看函数在附近变化的快慢。"
     }
   ],
   "questions": [
