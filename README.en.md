@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R575 · Source review and alternate practice
+
+Pair the R575 graph with R572 practice. Open `review/textbooks.csv` for 20 PEP Grade 6 English second-semester entries and one Zhejiang Science Press biology entry. Another 69 records in `review/web.csv` were screened by URL and still require publisher and section checks. All 90 pending records across 87 topics remain visible.
+
+Each row links an alternate page and a pair of questions to a cross-subject route and destination exercises. A shared selection rule resolves seven discrepancies between review and graph pages. Alternate exercises do not establish coverage in the pending edition.
+
 ## R574 · Physics routes under a local textbook schedule
 
 Pair R574 graphs with R572 practice. Under the unchanged default grades in `routes/by-grade.csv`, 25,814 of 25,822 starting topics reach another subject within grade. Eight physics topics use later practice. A new link connects vector projection to perpendicular velocity, bringing the totals to 30,230 same-subject and 18,736 cross-subject links.

@@ -392,7 +392,21 @@ def source_tables(table):
     return [r for r in rows if r[2] in READING_SUBJECTS.values()]
 
 
-def practice_review(topics):
+# Select one page per topic, keeping the two exercises on the same entry.
+def select_practice(topic):
+    paired = (e for e in topic['editions'] if e.get('diagnostic_questions') and has_page(e))
+    def rank(entry):
+        grade = entry.get('grade', topic['grade'])
+        # Prefer an exact match, then the closest earlier page before later material.
+        return (grade > topic['grade'], abs(grade - topic['grade']),
+                '课程标准' in entry['name'], entry['name'], entry['volume'], entry['location'])
+    e = min(paired, key=rank)
+    ids = e['diagnostic_questions']
+    return [topic['id'], topic['subject'], topic['title'], e.get('grade', topic['grade']),
+            e['name'], e['volume'], e['location'], e['reference'],
+            *(next(i for i in ids if diagnostic_modes[i] == mode) for mode in (False, True))]
+
+def practice_review(topics, choices):
     rows = [['学科', '知识点编号', '知识点', '待核版本', '待核册次', '缺项原因',
              '待核位置', '待核来源', '可练版本', '可练册次', '可练位置', '可练来源', '诊断题号']]
     for key, topic in sorted(topics.items()):
@@ -415,40 +429,25 @@ def practice_review(topics):
         for label in sorted(groups.keys() - paired.keys()):
             entries = groups[label]
             reason = '有页码但该页未配题' if any(map(has_page, entries)) else '未登记可定位原页'
-            alt = min(paired.values(), key=lambda e: (
-                e.get('grade', topic['grade']) != topic['grade'],
-                '课程标准' in e['name'], e['name'], e['volume']))
-            ids = alt['diagnostic_questions']
+            alt = choices[key]
+            ids = alt[8:10]
             if any(qt.get(i) != key or not prompts.get(i) for i in ids):
                 raise ValueError(f'Invalid alternate practice for {key}')
             rows.append([topic['subject'], key, topic['title'], *label, reason,
                          ' | '.join(dict.fromkeys(e['location'] for e in entries)),
                          ' | '.join(sorted({e['reference'] for e in entries if e.get('reference')})),
-                         alt['name'], alt['volume'], alt['location'], alt['reference'], ' | '.join(ids)])
+                         *alt[4:8], ' | '.join(ids)])
     return rows
 
 
-gaps = practice_review(t)
+practice_choices = {key: select_practice(topic) for key, topic in t.items()}
+gaps = practice_review(t, practice_choices)
 
 
 def relation_practice(table):
-    # Select one page per topic, keeping the two exercises on the same entry.
-    def select(topic):
-        paired = (e for e in topic['editions'] if e.get('diagnostic_questions') and has_page(e))
-        def rank(entry):
-            grade = entry.get('grade', topic['grade'])
-            # Prefer an exact match, then the closest earlier page before later material.
-            return (grade > topic['grade'], abs(grade - topic['grade']),
-                    '课程标准' in entry['name'], entry['name'], entry['volume'], entry['location'])
-        e = min(paired, key=rank)
-        ids = e['diagnostic_questions']
-        return [topic['id'], topic['subject'], topic['title'], e.get('grade', topic['grade']),
-                e['name'], e['volume'], e['location'], e['reference'],
-                *(next(i for i in ids if diagnostic_modes[i] == mode) for mode in (False, True))]
-
     columns = ['编号', '学科', '知识点', '选练年级', '版本', '册次', '位置', '来源', '基础题号', '迁移题号']
     header = [prefix + col for prefix in ('先修', '后续') for col in columns] + ['关系理由']
-    selected = {key: select(topic) for key, topic in t.items()}
+    selected = practice_choices
     same_rows, cross_rows = [header], [header]
     for (a, b), reason in sorted(edges.items()):
         rows = same_rows if t[a]['subject'] == t[b]['subject'] else cross_rows
@@ -495,6 +494,8 @@ def grade_routes(table, selected, folder='routes'):
     if pending:
         raise ValueError(f'No cross-subject route for {min(pending)}')
     table(f'{folder}/by-grade.csv', rows)
+    if folder == 'routes':
+        review_worklists(table, selected, {row[0]: row for row in rows[1:]})
     review = [['起点编号', '学科', '知识点', '起点年级', '最早可用年级', '复核原因',
                '选练年级', '版本', '册次', '位置', '来源', '基础题号', '迁移题号']]
     for row in rows[1:]:
@@ -815,6 +816,42 @@ def volume_pages(table, subject, path, volumes):
         for row in sorted(pages[label], key=lambda r: (r[3], r[4], r[5])):
             rows.append(row if path == 'geography' else [*row, label[0]])
     table(f'{path}/practice.csv', rows)
+
+
+def review_worklists(table, selected, routes):
+    """Preserve unresolved sources separately from their usable replacement pairs."""
+    from urllib.parse import urlsplit
+    header = ['学科', '知识点编号', '知识点', '待核版本', '待核册次', '待核位置', '待核来源',
+              '下一步核查', '主年级', '备用选练年级', '备用版本', '备用册次', '备用位置',
+              '备用原页', '基础题号', '迁移题号', '跨科最早可用年级', '沿途编号', '查阅方向',
+              '终点学科', '终点知识点', '终点基础题号', '终点迁移题号', '跨科理由']
+    work = {name: [header] for name in ('textbooks', 'web', 'unclassified')}
+    for gap in gaps[1:]:
+        subject, key, title, edition, volume, reason, location, source = gap[:8]
+        links = [urlsplit(url) for url in source.split(' | ') if url]
+        if edition == '人教版 PEP（三年级起点·新教材）' and volume == '六年级下册':
+            group = 'textbooks'
+            action = '核对2024年审定本正文和活动要求，再配同页题组。目录或试教项目不能替代正文。'
+        elif reason == '有页码但该页未配题':
+            group = 'textbooks'
+            action = '核对已定位页与题目的对应关系，分别登记基础题和迁移题。'
+        elif links and all(url.scheme in ('http', 'https') and url.hostname and
+                           not url.path.lower().endswith(('.pdf', '.jpg', '.png', '.webp'))
+                           for url in links):
+            group = 'web'
+            action = '核对发布机构、标题、原节和引用范围。若为网页，保留原节定位，不补造页码。'
+        else:
+            group = 'unclassified'
+            action = '先核实资料类型及原始出处。'
+        route = routes[key]
+        alt = selected[key]
+        if gap[8:12] != alt[4:8] or gap[12] != ' | '.join(alt[8:10]):
+            raise ValueError(f'Inconsistent alternate practice for {key}')
+        work[group].append([subject, key, title, edition, volume, location, source, action,
+                            route[3], *alt[3:10], route[4], *route[6:]])
+    for group, entries in work.items():
+        if len(entries) > 1:
+            table(f'review/{group}.csv', entries)
 
 
 def review_pairs():
@@ -1246,7 +1283,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     readings = {slug: guided_reading(table, paths, reading_sources, slug, subject)
                 for slug, subject in READING_SUBJECTS.items()}
     support_index(table, observations, readings, paths, selected)
-    z.writestr('README.txt', '九科知识图谱。routes/longkou-2026/ 是龙口崇实中学2026-2027学年三册人教版物理选书情境。physics.csv 保留原选练年级、选书年级和出处。仅用选书年级重算这三册的练习门槛，知识点年级和其余教材不变。目录不能证明实际授课顺序或全国进度。routes/by-grade.csv 按沿途知识点和选练年级上限找最早可用的跨科路径，再取该年级内最短路线。逆向仅供回顾，不表示教学顺序。年级不保证学期或单元已学。registered-page-notes.csv 按题号列出直接登记且有原页复核说明的题目，哈希对应图片或整份 PDF。说明针对原页材料，题目为配套练习。support-index.csv 汇总未直接登记课标的知识点。起点题与两个终点题分开使用，终点年级见 topics.csv。英语预备活动以课堂观察为准。路径只供备课查阅。biology/reading.csv、chemistry/reading.csv、history/reading.csv 与 civics/reading.csv 提供教师追问、判断依据和同页题组。按同科与跨科查阅路径回查 relations.csv，辅助阅读不等于直接登记课标。routes/ 按目标学科分表。按起点编号查阅，先走同科关系，最后一步进入目标学科。只在这种走法中取最少步数，同步数时逐步优先顺向、年级相近、编号靠前的邻点。箭头表示查阅顺序，逆向回溯时交换两个编号查 relations.csv 的原始理由。终点题号见练习包。无单次跨科路径不排除经第三科到达。查阅路径不代表必需先修顺序。summary.csv 汇总各学科组合。question-evidence-counts.csv 按学科统计题目。无页码题优先计入直接登记课标，其余按用途分列。question-review.csv 按待核查题数降序列出知识点，用基础题号或迁移题号查 question-evidence.csv 中的题干。课标关联不能替代原页。english/vocabulary.csv 按词目查题号、词形位置和直接考查状态。末两列优先选择同知识点，否则选择主年级最接近的同词考查题组。空白表示未登记完整考查题组。仅出现不等于考查，也不替代课标或教材页码。required-practice.csv 按目标编号筛选，从第一层开始，同层可任选顺序。先做基础题，再用迁移题复核，已掌握的可跳过。仅展开项目中明确标为必需的先修关系，未列目标不代表无需基础。按直接必需先修编号和本行知识点编号查 relations.csv 对应理由。question-evidence.csv 列无页码题，课标条目来自按题号直接登记的记录，网页原节选练按题号匹配 review-pairs.csv，并核对项目说明中同一行的原链接与选练标题。仅确认用途，不代表已核网页正文或页码。史料核答见 history/archives.csv，核对答案依据，原始编题出处仍待查。空白不代表没有教学依据。practice-source-counts.csv 各科按题号去重，按列从左到右取首个满足的定位状态。practice-sources.csv 按题号列出各版题组位置，同题多行。未登记题组位置时不借用同一知识点的其他题目。已登记页码仅说明链接可定位，不代表逐字核过原文。chinese/specials.csv 按册次列出小学语文专项。oral-student.csv 为原创朗读单，oral-teacher.csv 标注语境读音与写字表位置。逐项观察整句、复读、另说一句，记录独立完成、提示后完成或待练。写字表页码只定位目标字。chinese/lessons.csv 按册次、栏目列出语文课内题组与逐页活动。课堂观察与练习类型属于所在栏目，准备练习不能代替课堂表现。civics/five-four/practice.csv 收录五四学制道德与法治13册已有连续区间，部分仅覆盖节选。physics/practice.csv 和 chemistry/practice.csv 分册列出题号及电子页。卷末独立图版没有印刷页码。化学必修第一册及选择性必修2的连续检查从第2页起。same-practice.csv 和 cross-practice.csv 分别列出同科和跨科关联，每行保留一条关联的方向和理由，两端各选同页基础与迁移题各一道。按学科和题号查练习包，选练年级优先采用来源记录，缺省用知识点年级。两端是独立练习，不要求低年级提前掌握后续内容。geography/practice.csv 按人教地理九册的册内序号列出题组，章首页序和无页码附图另标。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。review/ 按待核资料类型分表，网页按地址初筛，尚未证明原节有效。备用题组与图谱一致，不能据此认定待核版本已经配题。routes/longkou-2026/ 是龙口崇实中学2026-2027学年三册人教版物理选书情境。physics.csv 保留原选练年级、选书年级和出处。仅用选书年级重算这三册的练习门槛，知识点年级和其余教材不变。目录不能证明实际授课顺序或全国进度。routes/by-grade.csv 按沿途知识点和选练年级上限找最早可用的跨科路径，再取该年级内最短路线。逆向仅供回顾，不表示教学顺序。年级不保证学期或单元已学。registered-page-notes.csv 按题号列出直接登记且有原页复核说明的题目，哈希对应图片或整份 PDF。说明针对原页材料，题目为配套练习。support-index.csv 汇总未直接登记课标的知识点。起点题与两个终点题分开使用，终点年级见 topics.csv。英语预备活动以课堂观察为准。路径只供备课查阅。biology/reading.csv、chemistry/reading.csv、history/reading.csv 与 civics/reading.csv 提供教师追问、判断依据和同页题组。按同科与跨科查阅路径回查 relations.csv，辅助阅读不等于直接登记课标。routes/ 按目标学科分表。按起点编号查阅，先走同科关系，最后一步进入目标学科。只在这种走法中取最少步数，同步数时逐步优先顺向、年级相近、编号靠前的邻点。箭头表示查阅顺序，逆向回溯时交换两个编号查 relations.csv 的原始理由。终点题号见练习包。无单次跨科路径不排除经第三科到达。查阅路径不代表必需先修顺序。summary.csv 汇总各学科组合。question-evidence-counts.csv 按学科统计题目。无页码题优先计入直接登记课标，其余按用途分列。question-review.csv 按待核查题数降序列出知识点，用基础题号或迁移题号查 question-evidence.csv 中的题干。课标关联不能替代原页。english/vocabulary.csv 按词目查题号、词形位置和直接考查状态。末两列优先选择同知识点，否则选择主年级最接近的同词考查题组。空白表示未登记完整考查题组。仅出现不等于考查，也不替代课标或教材页码。required-practice.csv 按目标编号筛选，从第一层开始，同层可任选顺序。先做基础题，再用迁移题复核，已掌握的可跳过。仅展开项目中明确标为必需的先修关系，未列目标不代表无需基础。按直接必需先修编号和本行知识点编号查 relations.csv 对应理由。question-evidence.csv 列无页码题，课标条目来自按题号直接登记的记录，网页原节选练按题号匹配 review-pairs.csv，并核对项目说明中同一行的原链接与选练标题。仅确认用途，不代表已核网页正文或页码。史料核答见 history/archives.csv，核对答案依据，原始编题出处仍待查。空白不代表没有教学依据。practice-source-counts.csv 各科按题号去重，按列从左到右取首个满足的定位状态。practice-sources.csv 按题号列出各版题组位置，同题多行。未登记题组位置时不借用同一知识点的其他题目。已登记页码仅说明链接可定位，不代表逐字核过原文。chinese/specials.csv 按册次列出小学语文专项。oral-student.csv 为原创朗读单，oral-teacher.csv 标注语境读音与写字表位置。逐项观察整句、复读、另说一句，记录独立完成、提示后完成或待练。写字表页码只定位目标字。chinese/lessons.csv 按册次、栏目列出语文课内题组与逐页活动。课堂观察与练习类型属于所在栏目，准备练习不能代替课堂表现。civics/five-four/practice.csv 收录五四学制道德与法治13册已有连续区间，部分仅覆盖节选。physics/practice.csv 和 chemistry/practice.csv 分册列出题号及电子页。卷末独立图版没有印刷页码。化学必修第一册及选择性必修2的连续检查从第2页起。same-practice.csv 和 cross-practice.csv 分别列出同科和跨科关联，每行保留一条关联的方向和理由，两端各选同页基础与迁移题各一道。按学科和题号查练习包，选练年级优先采用来源记录，缺省用知识点年级。两端是独立练习，不要求低年级提前掌握后续内容。geography/practice.csv 按人教地理九册的册内序号列出题组，章首页序和无页码附图另标。review-pairs.csv 按知识点、版本、册次列出待核来源已有的基础与迁移题。每行只保留题组自身的位置和链接，不借用其他记录的页码。history/senior-practice.csv 按高中教材栏目登记，题号可跨页复用。senior-volumes.csv 按各册核定的印刷页范围统计。联合国文献题另列于 senior-supplements.csv，不计入教材页数。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:
