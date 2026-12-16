@@ -5024,6 +5024,45 @@ mod tests {
     }
 
     #[test]
+    fn supplementary_pairs_keep_their_own_scope_without_claiming_textbook_pages() {
+        let graph = Catalog::embedded().unwrap();
+        let mut pairs = BTreeSet::new();
+        let mut questions = BTreeSet::new();
+        let mut subjects = BTreeMap::new();
+        for topic in graph.topics.values() {
+            for e in &topic.editions {
+                if !e
+                    .diagnostic_questions
+                    .iter()
+                    .any(|id| id.contains(".supplement-386-"))
+                {
+                    continue;
+                }
+                assert!(!e.has_page_reference());
+                assert!(e.location.starts_with("原创拓展"));
+                assert!(e.chapter.as_ref().unwrap().contains("原创拓展"));
+                assert!(pairs.insert((&topic.id, &e.name, &e.volume)));
+                let [basic, transfer] = e.diagnostic_questions.as_slice() else {
+                    panic!("missing exercise pair for {}", topic.id);
+                };
+                for (id, mode) in [(basic, false), (transfer, true)] {
+                    assert!(questions.insert(id));
+                    assert!(id.starts_with(&format!("{}.supplement-386-", topic.id)));
+                    let q = &graph.questions[id];
+                    assert_eq!(q.topic, topic.id);
+                    assert_eq!(q.transfer, mode);
+                }
+                *subjects.entry(topic.subject.as_str()).or_insert(0) += 1;
+            }
+        }
+        assert_eq!(
+            subjects,
+            BTreeMap::from([("数学", 1), ("英语", 13), ("生物", 22)])
+        );
+        assert_eq!(questions.len(), 72);
+    }
+
+    #[test]
     fn pep_grade_six_lower_connects_preview_pages_to_their_own_diagnostics() {
         let graph = Catalog::embedded().unwrap();
         let mut pages = BTreeMap::new();

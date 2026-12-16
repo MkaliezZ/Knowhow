@@ -1597,6 +1597,19 @@
             "english.timeline-past.q1",
             "english.timeline-past.pep9lower-source-p45-transfer"
           ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "Unit 3 Then and now · 原创拓展",
+          "chapter": "Unit 3 Then and now · 原创拓展 · 用过去时串起经历",
+          "location": "原创拓展练习，题中提供全部材料。关联主题为“用时间词建立过去叙事”，未核实对应原页。",
+          "diagnostic_questions": [
+            "english.timeline-past.supplement-386-12-basic",
+            "english.timeline-past.supplement-386-12-transfer"
+          ]
         }
       ]
     },
@@ -8402,6 +8415,36 @@
       "tolerance": 0,
       "unit": "倍",
       "textbook_only": true
+    },
+    {
+      "id": "english.timeline-past.supplement-386-12-basic",
+      "topic": "english.timeline-past",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "Yesterday I ___ a kite and then ___ it in the park. 选出表示先制作后放飞的词组。",
+      "options": [
+        "made / flew",
+        "make / fly",
+        "made / fly"
+      ],
+      "correct": 0,
+      "hint": "Yesterday 限定两个先后发生的动作。",
+      "feedback": "make 和 fly 的过去式分别是 made 和 flew。两个动作都发生在昨天。"
+    },
+    {
+      "id": "english.timeline-past.supplement-386-12-transfer",
+      "topic": "english.timeline-past",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "日记时间轴写着 Last Friday: bought seeds. Saturday: planted them. Now: water the plants every morning. 哪句区分了已完成的动作和现在的习惯？",
+      "options": [
+        "I plant the seeds on Saturday. Now I watered the plants every morning.",
+        "I bought the seeds on Saturday. Now I water the plants every morning.",
+        "I planted the seeds on Saturday. Now I water the plants every morning."
+      ],
+      "correct": 2,
+      "hint": "核对周六的动作，再看 now 表示的习惯。",
+      "feedback": "周六已种下种子，用 planted。现在每天早晨浇水，用 water。买种子发生在周五。"
     }
   ]
 }

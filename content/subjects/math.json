@@ -134335,6 +134335,19 @@
             "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.r193-kovacs-184-basic",
             "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.r193-kovacs-184-transfer"
           ]
+        },
+        {
+          "name": "人教A版（2003课标选修·历史教材）",
+          "volume": "选修4-2 矩阵与变换",
+          "grade": 12,
+          "band": "高中",
+          "unit": "矩阵与等距变换 · 原创拓展",
+          "chapter": "矩阵与等距变换 · 原创拓展 · 空间镜像的垂足和像点",
+          "location": "原创拓展练习，题中提供全部材料。关联主题为“沿法向分量把空间点反射到不经过原点的平面另一侧”，未核实对应原页。",
+          "diagnostic_questions": [
+            "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.supplement-386-01-basic",
+            "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.supplement-386-01-transfer"
+          ]
         }
       ]
     },
@@ -795185,6 +795198,36 @@
       "correct": 1,
       "feedback": "5个再分一轮，每份多1个，余数变成3。",
       "textbook_only": true
+    },
+    {
+      "id": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.supplement-386-01-basic",
+      "topic": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "镜面为 x=3，点 P(1,4,−2) 关于它的像点是哪一个？",
+      "options": [
+        "(3,4,−2)",
+        "(5,4,−2)",
+        "(−1,4,−2)"
+      ],
+      "correct": 1,
+      "hint": "先确定垂足，再沿同一直线走相同距离。",
+      "feedback": "垂足是 (3,4,−2)，从 P 到垂足沿 x 正向移动 2，再走 2 得像点 (5,4,−2)。只把 x 变号对应的是 x=0。"
+    },
+    {
+      "id": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal.supplement-386-01-transfer",
+      "topic": "math.elective-reflect-a-point-across-an-offset-plane-by-projecting-onto-its-normal",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "对平面 x+y=4，有人给出点 P(1,1,2) 的三个候选像点。哪个同时满足中点在平面上、连线垂直平面？",
+      "options": [
+        "(3,3,2)",
+        "(5,1,2)",
+        "(2,2,2)"
+      ],
+      "correct": 0,
+      "hint": "法向量可取 (1,1,0)，逐个检查连线方向和中点。",
+      "feedback": "连线向量 (2,2,0) 平行法向量，中点 (2,2,2) 在平面上。(5,1,2) 只满足中点条件，(2,2,2) 是垂足。"
     }
   ]
 }

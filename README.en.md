@@ -4,6 +4,12 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R386 Supplementary exercises in mathematics, English and biology
+
+Which rope is longer, a blue one measuring 1 m or a red one measuring 90 cm? In set 9, students convert the units and make the comparison in English.
+
+[36 pairs of exercises with hints and learning paths](content/textbooks/supplement-386.md) add 72 original questions across 33 topics. Select the corresponding volume and look for 原创拓展. The 100 outstanding page or source checks across the nine core subjects remain open. [Verification notes](handoff/windows/R386.md)
+
 ## R385 One hundred new cross-subject exercises
 
 Feed consumption rose from 400,000 to 450,000 tonnes. Why did its sector in a pie chart get smaller? Exercise 7 asks students to calculate the two angles and explain what happened to total demand.
