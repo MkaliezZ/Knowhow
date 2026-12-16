@@ -2,9 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R464 · Practice review and paths across nine subjects
+## R465 · Practice review and paths across nine subjects
 
-[Junior English](content/standards/english.json) links 103 exercises to 42 outcomes across Grades 7, 8 and 9 (37, 40 and 26 questions respectively). For example, students distinguish total successes from success rates when reading a scorecard. Four successes in five attempts beat five in ten on rate alone.
+R464–R465 linked 175 [junior English exercises](content/standards/english.json) to curriculum outcomes across Grades 7, 8 and 9 (60, 70 and 45 questions respectively). This revision adds 72 questions across 32 outcomes. For example, students infer the meaning of “damp” and identify “a little wet” in the following sentence as the clue.
 
 R461–R463 linked 251 existing [English exercises](content/standards/english.json) in Grades 3–6 to curriculum outcomes. This revision adds 73 questions across 23 outcomes. Four proofreading items check whether learners can spot errors such as missing spaces. Assess actual writing with student work samples.
 
@@ -20,7 +20,7 @@ Fourteen new links connect math and physics. For example, test proportionality i
 
 [Nine additional Grade 2 math exercise groups](content/textbooks/math-pep-two-lower-r447.md) give 13 existing questions their first textbook page links. Continue using the R446 practice bank.
 
-In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 10,293 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 3,653 questions await review. Curriculum alignment does not establish a textbook page.
+In the graph archive, `question-evidence.csv` lists 16,693 questions without page links. Direct curriculum registrations account for 10,365 questions, documented independent assessments for 2,594, and original extensions for 72. [Four history answers](content/textbooks/history-archives.csv) were checked against archival documents. Their authorship sources remain unknown. For 77 web exercises (43 geography, 20 math, 14 biology), the exercise title and source URL match a single line in the linked project guide. Look up IDs in `review-pairs.csv`. This confirms the intended use only. Another 3,581 questions await review. Curriculum alignment does not establish a textbook page.
 
 [Eight new biology questions](content/standards/biology.md) cover evidence in reports and food safety claims. Three citations now point to PDF page 58 of the EPA guide for the definition of a non-detect.
 
@@ -254,7 +254,7 @@ This preview contains 41,876 topics and developmental goals, 181,417 diagnostic 
 
 Can one visible acute angle prove that a triangle is acute? Cover two corners of a set square to find a counterexample. Each of the 20 new math topics connects to a math prerequisite and an application in another subject. [20 worked exercises in Chinese](content/textbooks/cross-subject-practice-r384.md) · [Scope and verification](handoff/windows/R384.md)
 
-This preview includes 41,876 topics and developmental goals, 181,417 diagnostic questions and 71,355 links, including 23,653 across subjects. Practice matches 335 of 989 resource identifiers in the saved core catalog by subject. All four books have partial coverage.
+This preview includes 41,876 topics and developmental goals, 181,417 diagnostic questions and 71,355 links, including 23,581 across subjects. Practice matches 335 of 989 resource identifiers in the saved core catalog by subject. All four books have partial coverage.
 
 ## R383 Interpreting remainders and practicing across four subjects
 
