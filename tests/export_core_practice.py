@@ -11,7 +11,7 @@ import re
 import wave
 from xml.etree import ElementTree as ET
 import zipfile
-from core_prompt_check import check_templates
+from core_prompt_check import check_templates, check_text_key
 
 SUBJECTS = '语文 数学 英语 物理 化学 生物 历史 地理 道德与法治'.split()
 TYPES = {'choice': '单选', 'number': '数值', 'text': '短答'}
@@ -169,6 +169,7 @@ def build(content, path):
             key = item['topic']
             if key not in topics or item.get('preview'):
                 continue
+            check_text_key(item)
             if item['id'] in seen or not item['feedback'].strip():
                 raise ValueError(item['id'])
             seen.add(item['id'])

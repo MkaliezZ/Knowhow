@@ -2,7 +2,7 @@
 import collections, json, pathlib, re
 P = pathlib.Path
 import itertools, sys, csv, io, zipfile
-from core_prompt_check import check_templates
+from core_prompt_check import check_templates, check_text_key
 root = P(sys.argv[1]) / 'content'
 names = '语文 数学 英语 物理 化学 生物 历史 地理 道德与法治'.split()
 prompts = {}
@@ -22,6 +22,7 @@ for f in [root / 'curriculum.json', *sorted((root / 'subjects').glob('*.json'))]
     prompts.update({x['id']: x['prompt'] for x in d.get('questions', []) if 'prompt' in x})
     qt.update({x['id']: x['topic'] for x in d.get('questions', [])})
     for question in d.get('questions', []):
+        check_text_key(question)
         if question['topic'].startswith('english.'):
             english_answers[question['id']] = ([question['options'][question['correct']]]
                                                 if question['type'] == 'choice' else question.get('accepted', []))

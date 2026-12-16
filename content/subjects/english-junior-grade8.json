@@ -293864,6 +293864,32 @@
       "hint": "改变人称时保留过去时间和原因。",
       "feedback": "missed 和 woke up 仍是过去式，两处行动者都换成 I。",
       "correct": 1
+    },
+    {
+      "id": "english.institutional-abbreviation-first-mention-and-source.r483-27",
+      "topic": "english.institutional-abbreviation-first-mention-and-source",
+      "type": "text",
+      "prompt": "资料卡写着 “Source: United Nations Children's Fund (UNICEF). Design: School Art Club.” 只用大写字母填入资料来源机构的缩写。",
+      "transfer": true,
+      "accepted": [
+        "UNICEF"
+      ],
+      "case_sensitive": true,
+      "hint": "区分提供资料和设计卡片的机构。",
+      "feedback": "Source 一栏的括号中给出 UNICEF，设计者不属于来源署名。"
+    },
+    {
+      "id": "english.word-compounds-and-same-form-conversion.r483-29",
+      "topic": "english.word-compounds-and-same-form-conversion",
+      "type": "text",
+      "prompt": "失物招领卡写着 “A water bottle and a pencil case were found.” 根据构词判断，能用来装饮用水的是哪件物品？照抄两个单词。",
+      "transfer": true,
+      "accepted": [
+        "water bottle"
+      ],
+      "case_sensitive": true,
+      "hint": "先找表示容器的名词，再看装什么。",
+      "feedback": "water 说明用途，bottle 表示瓶子，两词合起来指水瓶。"
     }
   ]
 }

@@ -575781,6 +575781,84 @@
       "case_sensitive": true,
       "hint": "先确定从哪一端开始数，算出位置后再写序数词。",
       "feedback": "99＋1＝100。第 100 写作 hundredth。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.r483-18",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "type": "text",
+      "prompt": "英语地图索引列出 “Zhalong Nature Reserve — wetlands” 和 “Mount Tai — mountain”。给扎龙湿地观鸟记录填地点全名，照抄三个单词。",
+      "transfer": true,
+      "accepted": [
+        "Zhalong Nature Reserve"
+      ],
+      "case_sensitive": true,
+      "hint": "wetlands 表示湿地。",
+      "feedback": "湿地条目对应 Zhalong Nature Reserve，破折号后的地貌说明无需抄入。"
+    },
+    {
+      "id": "english.infer-unfamiliar-word-from-contrast-or-explanation.r483-22",
+      "topic": "english.infer-unfamiliar-word-from-contrast-or-explanation",
+      "type": "text",
+      "prompt": "借阅说明写着 “Download the e-book. Read it on your tablet.” 后一句的 it 指什么？从前一句抄一个带连字符的单词。",
+      "transfer": false,
+      "accepted": [
+        "e-book"
+      ],
+      "case_sensitive": true,
+      "hint": "平板电脑是阅读工具，找出下载的内容。",
+      "feedback": "it 代指下载的电子书 e-book。"
+    },
+    {
+      "id": "english.read-a-fixed-phrase-as-one-vocabulary-entry.r483-23",
+      "topic": "english.read-a-fixed-phrase-as-one-vocabulary-entry",
+      "type": "text",
+      "prompt": "“Please fill in this form before class.” 找出表示“填写”的两个连续单词。",
+      "transfer": false,
+      "accepted": [
+        "fill in"
+      ],
+      "case_sensitive": true,
+      "hint": "表格是动作的对象。",
+      "feedback": "fill in 后接 this form，表示填写这张表。"
+    },
+    {
+      "id": "english.read-a-fixed-phrase-as-one-vocabulary-entry.r483-24",
+      "topic": "english.read-a-fixed-phrase-as-one-vocabulary-entry",
+      "type": "text",
+      "prompt": "“The bell is ringing. It's time for lunch.” 从第二句抄出表示“到……时间了”的三个单词，保留缩写。",
+      "transfer": false,
+      "accepted": [
+        "It's time for"
+      ],
+      "case_sensitive": true,
+      "hint": "不要抄入具体的活动。",
+      "feedback": "It's time for 后接名词 lunch，表示到午饭时间了。"
+    },
+    {
+      "id": "english.read-a-fixed-phrase-as-one-vocabulary-entry.r483-25",
+      "topic": "english.read-a-fixed-phrase-as-one-vocabulary-entry",
+      "type": "text",
+      "prompt": "“Please put away the toys after the game.” 抄出表示“把东西收好”的两个连续单词。",
+      "transfer": false,
+      "accepted": [
+        "put away"
+      ],
+      "case_sensitive": true,
+      "hint": "留意 toys 前的动词和小词。",
+      "feedback": "put away 表示把物品收回适当的位置。"
+    },
+    {
+      "id": "english.read-a-fixed-phrase-as-one-vocabulary-entry.r483-26",
+      "topic": "english.read-a-fixed-phrase-as-one-vocabulary-entry",
+      "type": "text",
+      "prompt": "“Take a pen and write down the address.” 哪两个连续单词表示“记下”？照抄原文。",
+      "transfer": false,
+      "accepted": [
+        "write down"
+      ],
+      "case_sensitive": true,
+      "hint": "拿笔以后做什么？",
+      "feedback": "write down 后面是要记录的地址。"
     }
   ]
 }

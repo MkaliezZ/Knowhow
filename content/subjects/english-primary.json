@@ -618925,6 +618925,136 @@
       "hint": "注意话题从运动转到生日。",
       "feedback": "By the way 用来顺便提起另一件事。",
       "correct": 3
+    },
+    {
+      "id": "english.guest-host-offer-thank-boundary.r483-1",
+      "topic": "english.guest-host-offer-thank-boundary",
+      "type": "text",
+      "prompt": "你背着书包，邻居帮你扶住了门。用两个英语单词当面道谢，首词以 T 开头，不写标点。",
+      "transfer": true,
+      "accepted": [
+        "Thank you"
+      ],
+      "case_sensitive": true,
+      "hint": "对方帮你进门，要回应这份帮助。",
+      "feedback": "Thank you 是直接向对方致谢的说法。"
+    },
+    {
+      "id": "english.match-a-familiar-english-word-to-its-role-in-a-short-turn.r483-3",
+      "topic": "english.match-a-familiar-english-word-to-its-role-in-a-short-turn",
+      "type": "text",
+      "prompt": "活动卡写着 “We go skating on the ice.” 找出表示“去滑冰”的两个连续单词。",
+      "transfer": false,
+      "accepted": [
+        "go skating"
+      ],
+      "case_sensitive": true,
+      "hint": "留意冰面上的运动。",
+      "feedback": "on the ice 说明活动地点，go skating 是活动名称。"
+    },
+    {
+      "id": "english.tell-daily-routine-by-period.r483-5",
+      "topic": "english.tell-daily-routine-by-period",
+      "type": "text",
+      "prompt": "家里的饭前提醒是 “First wash your hands. Then sit down.” 把先做的动作抄下来，写三个单词。",
+      "transfer": false,
+      "accepted": [
+        "wash your hands"
+      ],
+      "case_sensitive": true,
+      "hint": "先找 First。",
+      "feedback": "First 后的 wash your hands 表示先洗手，坐下在后。"
+    },
+    {
+      "id": "english.facility-choose-by-service-and-opening.r483-7",
+      "topic": "english.facility-choose-by-service-and-opening",
+      "type": "text",
+      "prompt": "地图标出 train station 和 bus stop。叔叔要乘火车去外地，给他发哪个地点名？按地图写两个单词。",
+      "transfer": false,
+      "accepted": [
+        "train station"
+      ],
+      "case_sensitive": true,
+      "hint": "火车和公共汽车要去不同的站点。",
+      "feedback": "train 表示火车，train station 是火车站。"
+    },
+    {
+      "id": "english.sports-activity-name-and-action-phrase.r483-11",
+      "topic": "english.sports-activity-name-and-action-phrase",
+      "type": "text",
+      "prompt": "体育课上，老师让大家分成两队，把球投进篮筐。用两个英语单词补全 “We ___ after class.”，首词以 p 开头。",
+      "transfer": true,
+      "accepted": [
+        "play basketball"
+      ],
+      "case_sensitive": true,
+      "hint": "动作词后面写球类名称。",
+      "feedback": "向篮筐投球是打篮球，play basketball 中间不用冠词。"
+    },
+    {
+      "id": "english.street-map-match-mode-to-marked-space.r483-12",
+      "topic": "english.street-map-match-mode-to-marked-space",
+      "type": "text",
+      "prompt": "步行路线更新为 “Bridge closed. Follow the footpath beside the lake.” 请抄出现在要走的路的英文名称，只写一个单词。",
+      "transfer": true,
+      "accepted": [
+        "footpath"
+      ],
+      "case_sensitive": true,
+      "hint": "桥已关闭，留意 follow 后面的名词。",
+      "feedback": "footpath 指人走的小路，beside the lake 说明位置。"
+    },
+    {
+      "id": "english.tell-a-habit-from-an-action-happening-now.r483-13",
+      "topic": "english.tell-a-habit-from-an-action-happening-now",
+      "type": "text",
+      "prompt": "读 “I usually drink milk. I am drinking orange juice now.” 现在喝的是什么？从原文抄两个单词。",
+      "transfer": false,
+      "accepted": [
+        "orange juice"
+      ],
+      "case_sensitive": true,
+      "hint": "找 now 对应的动作。",
+      "feedback": "am drinking 表示此刻正在喝，orange juice 是橙汁。"
+    },
+    {
+      "id": "english.explain-a-marked-crossing-from-signals-and-waiting-conditions.r483-14",
+      "topic": "english.explain-a-marked-crossing-from-signals-and-waiting-conditions",
+      "type": "text",
+      "prompt": "英国街道图例写着 “Walk on the pavement beside the road.” 找出表示“人行道”的一个单词。",
+      "transfer": false,
+      "accepted": [
+        "pavement"
+      ],
+      "case_sensitive": true,
+      "hint": "找出道路旁供人行走的区域。",
+      "feedback": "在这条英式英语提示中，pavement 是路边的人行道。"
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.r483-15",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "type": "text",
+      "prompt": "学校日历把“教师节”和当天的“感谢卡展”分作两栏。请按本册写法只填节日名，以 Teachers 的复数所有格开头。",
+      "transfer": true,
+      "accepted": [
+        "Teachers' Day"
+      ],
+      "case_sensitive": true,
+      "hint": "复数词尾已有 s。",
+      "feedback": "Teachers 后加撇号，再写 Day，展览名称不属于节名。"
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.r483-16",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "type": "text",
+      "prompt": "海报把三月八日的“妇女节”与当天的讲座混写了。只给节日栏填两个英文单词，用 Women 的所有格。",
+      "transfer": true,
+      "accepted": [
+        "Women's Day"
+      ],
+      "case_sensitive": true,
+      "hint": "Women 已是复数，末尾没有 s。",
+      "feedback": "Women 加撇号和 s 构成所有格，完整节日名为 Women's Day。"
     }
   ]
 }
