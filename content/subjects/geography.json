@@ -112157,6 +112157,198 @@
       "unlocks": "math.pepa-s1-common-chord",
       "strength": "helpful",
       "reason": "两种波的到达时差可以换算为到各站的距离。把距离写成圆方程后，消去二次项可确定公共弦并保留全部可能位置。"
+    },
+    {
+      "prerequisite": "geography.choose-map-layer-scale-for-task",
+      "unlocks": "math.bnu-eight-lower-inside",
+      "strength": "helpful",
+      "reason": "地图可以支持平面张角的比较，视线是否通畅则要补充相应图层。"
+    },
+    {
+      "prerequisite": "geography.climate-graph-months",
+      "unlocks": "math.bnu-eight-lower-positive",
+      "strength": "helpful",
+      "reason": "在气候图中先选对表示气温的曲线，再把横轴上方的部分翻译成时间区间。"
+    },
+    {
+      "prerequisite": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "unlocks": "math.bnu-eight-lower-same-height",
+      "strength": "helpful",
+      "reason": "先由作图条件确认相邻两边正是长和宽，再分别换算，避免只给面积乘一次比例尺倍数。"
+    },
+    {
+      "prerequisite": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "unlocks": "math.bnu-eight-upper-straightedge-check",
+      "strength": "helpful",
+      "reason": "先验证地块能按矩形计算，再把两个方向的图长分别换为实长。"
+    },
+    {
+      "prerequisite": "geography.global-land-water-area-from-equal-area-samples",
+      "unlocks": "math.bnu-eight-upper-window",
+      "strength": "helpful",
+      "reason": "先用外框减去角部求留白比例，再核查地图是否等面积，才能决定该比例有没有实际地理意义。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.compare-triangle-sides-and-opposite-angles-within-one-triangle",
+      "strength": "helpful",
+      "reason": "先用比例尺统一三条边的长度单位，再在同一三角形中按对边长短比较角，避免把最长边的端点当作最大角顶点。"
+    },
+    {
+      "prerequisite": "geography.population-density-denominator",
+      "unlocks": "math.divide-each-polynomial-term-by-the-same-nonzero-monomial",
+      "strength": "helpful",
+      "reason": "人口总量要先除以相应面积才能比较密度，分子各项都须除以同一个面积因子。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "math.prove-calendar-block-product-difference-from-row-and-column-steps",
+      "strength": "helpful",
+      "reason": "地图相对高度取决于共同基准下的高差。把起点改写为变量，就能证明固定行列高差决定的乘积差不随基准变动。"
+    },
+    {
+      "prerequisite": "geography.separate-a-rail-lines-design-speed-from-a-whole-trip-average",
+      "unlocks": "math.separate-equation-solutions-from-feasible-answers",
+      "strength": "helpful",
+      "reason": "解分式方程后要排除零分母和不可能的用时，才能从完整行程判断实际平均速度与线路指标的差别。"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "math.use-the-sum-of-interior-angles-to-locate-the-intersection-side-of-a-transversal",
+      "strength": "helpful",
+      "reason": "用同旁内角和判定图上相交的一侧，再根据指向标转换成实际方向，不能把纸面上方直接说成北。"
+    },
+    {
+      "prerequisite": "geography.distinguish-straight-map-distance-and-a-canal-route",
+      "unlocks": "math.derive-a-perimeter-ratio-from-one-scale-on-corresponding-sides",
+      "strength": "helpful",
+      "reason": "相似图形的各段按同一倍率变动，故整条折线按同一倍率换算，但地图上仍要分清所量的是路线还是端点直距。"
+    },
+    {
+      "prerequisite": "geography.xiang8-upper-national-terrain-colours",
+      "unlocks": "math.derive-horizontal-layer-footprints-from-column-heights",
+      "strength": "helpful",
+      "reason": "地形设色表示地面高度，转换成立体分层后，判断某层是否被占用要比较高度下限，不能只挑恰好标为该高度的格子。"
+    },
+    {
+      "prerequisite": "geography.separate-pasture-scenery-from-comparable-forage-observations",
+      "unlocks": "math.justify-the-largest-inside-triangle-circle-using-a-distance-weighted-area-bound",
+      "strength": "helpful",
+      "reason": "面积与垂距给出的上限能检验取样面积是否可比，防止一地取完整圆、另一地被边界截去一块。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-altitude-estimate",
+      "unlocks": "math.bnu-equality-order-contrast",
+      "strength": "helpful",
+      "reason": "把高度增加写成负的温差变化，能解释为何较高地点对应较小的温差数值，同时区分等号与不等号。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-daily",
+      "unlocks": "math.bnu-r2-tangent-parity",
+      "strength": "helpful",
+      "reason": "把自转时长转成半周数，再独立处理初始角方向，能避免把负角与反向自转混为一谈。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.bnu-r2-vec-ambiguous",
+      "strength": "helpful",
+      "reason": "先按比例尺把实地长度和纸上长度统一，再按三角形内角和排除补角解，避免把反正弦主值当成唯一依据。"
+    },
+    {
+      "prerequisite": "geography.distinguish-straight-map-distance-and-a-canal-route",
+      "unlocks": "math.bnu-r2-vec-third",
+      "strength": "helpful",
+      "reason": "正弦定理求的是两码头之间的直线段。地图判读还要分清连线与沿河路线，明确计算结果可填在哪一栏。"
+    },
+    {
+      "prerequisite": "geography.read-precipitation-as-accumulated-water-depth-for-a-stated-time-period",
+      "unlocks": "math.bnu-wall-partitions",
+      "strength": "helpful",
+      "reason": "把降水量理解为单位面积上的累计水深，才能把接水量最大转为面积最大，共用隔栏只占一份进深。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "math.compute-cotangent-from-the-two-legs-relative-to-a-specified-angle",
+      "strength": "helpful",
+      "reason": "先由海拔差还原直角三角形的竖直边，再根据指定角决定余切的分子，避免误把海拔当高差。"
+    },
+    {
+      "prerequisite": "geography.distinguish-built-footprint-and-floor-area-under-one-land-total",
+      "unlocks": "math.minimize-an-uneven-border-by-expanding-the-outer-rectangle",
+      "strength": "helpful",
+      "reason": "分清地面用地与各层楼面后，再按不同方向边道宽度扩大外框，能避免遗漏角块或重复叠加楼层。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-daily",
+      "unlocks": "math.pepa-r1-s3-compare-turns",
+      "strength": "helpful",
+      "reason": "由自转周期找出整圈后对应的方向，再在同一四分之一圈内比较正弦，不能直接按累计角度大小判断高度。"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "math.pepa2-diagonal-split",
+      "strength": "helpful",
+      "reason": "读旋转地图时先用坐标定位交点和分段比例，再按指北箭头还原实际方位，不能把图上的右上直接当东北。"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "math.rotate-a-nonunit-point-through-a-quarter-turn-about-the-origin",
+      "strength": "helpful",
+      "reason": "按指北箭头判读旋转地图，需要让位置向量与指北箭头一起转动，保留实际距离和地理方位。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "math.space-calculate-a-regular-pyramid-edge-from-an-apex-over-the-base-center",
+      "strength": "helpful",
+      "reason": "地形图给出的是海拔，立体模型需要相对高度。先做差再定位底面中心，才不会把底边或海拔直接当作直角边。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "math.space-minimize-the-angle-with-a-plane-by-taking-the-projection-direction",
+      "strength": "helpful",
+      "reason": "从海拔差取得真实竖直高度后，还要选用视线正投影所在的水平方向，才能量出仰角。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.write-a-median-as-half-the-sum-of-two-side-vectors",
+      "strength": "helpful",
+      "reason": "找两站正中的位置要平均有方向的坐标，不能平均两段路程。得到图上中线长度后才可按比例尺换算。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-daily",
+      "unlocks": "math.write-all-tangent-solutions-using-a-half-turn-period",
+      "strength": "helpful",
+      "reason": "把地球转动时间换成有向角，再用正切的半圈周期，能找全一次自转中方向相反而斜率相同的时刻。"
+    },
+    {
+      "prerequisite": "geography.temperature-variation-daily-annual-ranges",
+      "unlocks": "math.rv-estimate-a-noncentered-normal-area-by-subtracting-or-combining-standard-left-tail-probabilities",
+      "strength": "helpful",
+      "reason": "温差指标先要对齐时间尺度，随后才能标准化并将两个左尾面积相减。"
+    },
+    {
+      "prerequisite": "geography.climate-graph-months",
+      "unlocks": "math.rv-infer-a-missing-weight-or-check-a-reported-distribution-with-a-second-moment-constraint",
+      "strength": "helpful",
+      "reason": "先分清气候图中降水量的统计时段和单位，才能用日数据的均值、方差反推概率。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "math.rv-transform-expectation-with-a-signed-scale-and-a-shift-without-changing-the-underlying-probabilities",
+      "strength": "helpful",
+      "reason": "先定高差基准和正方向，再按带负号的线性关系变换期望。"
+    },
+    {
+      "prerequisite": "geography.tropical-altitude-temperature",
+      "unlocks": "math.seq-cancel-symmetric-terms-in-an-arithmetic-mean-of-two-expressions",
+      "strength": "helpful",
+      "reason": "在纬度等条件相近且降温率固定时，等高差才对应等温差。"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "math.read-counterclockwise-planar-rotation-from-its-two-by-two-matrix",
+      "strength": "helpful",
+      "reason": "把地点和指北箭头放进同一个旋转变换，就不会把纸面上方固定当作北方。"
     }
   ],
   "questions": [

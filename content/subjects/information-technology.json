@@ -19342,6 +19342,24 @@
       "unlocks": "math.complex-reduce-powers-of-i-using-the-four-step-cycle",
       "strength": "helpful",
       "reason": "循环移位把完整一圈和剩下的步数分开，能解释为什么计算 i 的幂只需看指数除以 4 的余数。"
+    },
+    {
+      "prerequisite": "it.protocol-encode-order-reassemble",
+      "unlocks": "math.read-yanghui-triangle-coefficients-for-small-binomial-powers",
+      "strength": "helpful",
+      "reason": "按二项式系数清点编码中同一类符号的排列，可判断传输摘要是否丢掉还原消息所需的位置信息。"
+    },
+    {
+      "prerequisite": "it.isolate-decoding-temperature-from-training-data-and-prompt",
+      "unlocks": "math.prob-calculate-first-hit-probabilities-in-independent-stages-with-varying-rates",
+      "strength": "helpful",
+      "reason": "区分生成设置与训练数据，才能按各轮不同的候选概率计算首次出现事件，并避免把多样性解释为准确性。"
+    },
+    {
+      "prerequisite": "it.explain-network-interchange-and-alternative-paths",
+      "unlocks": "math.prob-compare-all-required-success-with-at-least-one-sufficient-success-in-reliability",
+      "strength": "helpful",
+      "reason": "先识别路径之间的串接和备选关系才能选择交集或对立事件，通信兼容性则决定模型是否适用。"
     }
   ],
   "questions": [

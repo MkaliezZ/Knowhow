@@ -3238,6 +3238,42 @@
       "unlocks": "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use",
       "strength": "helpful",
       "reason": "在同等工作量下拆分排队和办理耗时，能定位移动服务究竟改善了哪个环节以及谁仍受限制。"
+    },
+    {
+      "prerequisite": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "unlocks": "math.diff-prove-a-bound-by-using-derivatives-to-locate-the-minimum-of-the-difference",
+      "strength": "helpful",
+      "reason": "在比较方案优劣之前，要先把硬约束与所有可选尺寸下的理论下界比较。"
+    },
+    {
+      "prerequisite": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "unlocks": "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal",
+      "strength": "helpful",
+      "reason": "先选能显示夹角的视图，再用法向量检验垂直要求。平面投影无法独立回答深度问题。"
+    },
+    {
+      "prerequisite": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "unlocks": "math.svec-check-when-one-sample-represents-a-whole-line-to-plane-clearance",
+      "strength": "helpful",
+      "reason": "选择能呈现高度变化的尺寸视图，才有依据判断直线是否与平面等距。"
+    },
+    {
+      "prerequisite": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "unlocks": "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products",
+      "strength": "helpful",
+      "reason": "先用俯视和正视图区分所在平面，再从实际尺寸写方向，才能检查空间垂直。"
+    },
+    {
+      "prerequisite": "tech.verify-a-sensor-with-known-inputs-and-repeat-observations",
+      "unlocks": "math.elective-calculate-uniform-distribution-mean-and-variance-by-tracking-shifts-and-scales",
+      "strength": "helpful",
+      "reason": "校正均值不会缩小误差区间，标定后的独立检验要同时看偏差和波动。"
+    },
+    {
+      "prerequisite": "tech.improve-assembly-and-manufacture-with-explicit-acceptance-criteria",
+      "unlocks": "math.elective-use-a-common-normal-for-the-distance-between-skew-lines",
+      "strength": "helpful",
+      "reason": "装配门槛约束的是最小距离，任取两点计算长度会掩盖最靠近处的不足。"
     }
   ],
   "questions": [

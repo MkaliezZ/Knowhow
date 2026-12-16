@@ -100997,6 +100997,30 @@
       "unlocks": "math.count-infer-an-unknown-binomial-parameter-from-a-coefficient-and-check-all-real-signs",
       "strength": "helpful",
       "reason": "由同位素丰度的非负性筛去偶次幂带来的负根，再将数目比转换为权重，才能计算样品的平均相对原子质量。"
+    },
+    {
+      "prerequisite": "chemistry.use-solid-solubility-per-100-grams-of-solvent-to-find-an-upper-mass",
+      "unlocks": "math.bnu-equation-boundary-map",
+      "strength": "helpful",
+      "reason": "从每100克水的溶解上限建立容量差，零点就是恰好全溶的边界，判断剩余时要处理好等号。"
+    },
+    {
+      "prerequisite": "chemistry.read-a-solubility-curve-and-predict-how-much-solid-crystallizes-on-cooling",
+      "unlocks": "math.pepa-r1-exp-bisect",
+      "strength": "helpful",
+      "reason": "先按不变的水量把实际配比化到曲线单位，才能用中点的符号定位饱和边界，再核对降温后的溶解上限。"
+    },
+    {
+      "prerequisite": "chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount",
+      "unlocks": "math.solve-same-base-logarithmic-inequalities-and-retain-all-positive-argument-constraints",
+      "strength": "helpful",
+      "reason": "同温酸性比较需按负对数的方向翻转不等号，还要同时保留两份浓度为正的条件。"
+    },
+    {
+      "prerequisite": "chemistry.count-effective-crystal-unit-cell-particles-with-vertex-edge-face-and-interior-sharing",
+      "unlocks": "math.elective-check-the-euler-characteristic-of-a-sphere-like-polyhedral-surface-under-edge-subdivision",
+      "strength": "helpful",
+      "reason": "图形细分改变顶点和棱的计数，晶胞粒子数则取决于实际粒子的位置与共享份额。"
     }
   ],
   "questions": [

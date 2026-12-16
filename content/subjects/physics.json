@@ -131659,6 +131659,432 @@
       "unlocks": "math.infer-a-horizontal-shear-factor-from-level-and-displacement",
       "strength": "helpful",
       "reason": "将水平位置和纵坐标按同一时间窗配对，才能由一层的位移推定切变系数，再分清另一层的有向位移与速度。"
+    },
+    {
+      "prerequisite": "physics.sound-reflection-delay",
+      "unlocks": "math.compute-the-external-tangent-segment-length-with-a-right-triangle",
+      "strength": "helpful",
+      "reason": "把回声总路程折半得到单程切线长度，再利用圆心、切点和外点组成的直角三角形还原中心距离。"
+    },
+    {
+      "prerequisite": "physics.sk8u-echo-time",
+      "unlocks": "math.prove-equality-of-two-tangent-segments-from-the-same-external-point",
+      "strength": "helpful",
+      "reason": "同圆同外点的切线长相等可作为两条单程距离的校验条件，帮助发现回声记录中漏除以二的问题。"
+    },
+    {
+      "prerequisite": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "unlocks": "math.bnu-r2-perimeter",
+      "strength": "helpful",
+      "reason": "压强的分母要用真实接触面，扇形周长包含两条直边，须先还原弧长再算面积。"
+    },
+    {
+      "prerequisite": "physics.mirror-virtual-image",
+      "unlocks": "math.bnu-r2-vec-common-mid",
+      "strength": "helpful",
+      "reason": "平行四边形的对角线互相平分给出缺失点，用平面镜的等距和垂直条件可独立核对它是否为像点。"
+    },
+    {
+      "prerequisite": "physics.sound-reflection-delay",
+      "unlocks": "math.bnu-r2-vec-diameter",
+      "strength": "helpful",
+      "reason": "声波往返记录给出的是双程路程，必须先还原对角所对应的单程边长，才能反求外接圆。"
+    },
+    {
+      "prerequisite": "physics.ohm-test-fixed-resistor",
+      "unlocks": "math.bnu-reciprocal-turn",
+      "strength": "helpful",
+      "reason": "先用同电压下的欧姆定律分别求支路电流，合计后形成倒数和式，可用两个输入的乘积比较变化。"
+    },
+    {
+      "prerequisite": "physics.electric-energy-power-time",
+      "unlocks": "math.compare-a-constant-plus-reciprocal-on-a-bounded-speed-interval",
+      "strength": "helpful",
+      "reason": "路程固定时功率与用时同时改变。用功率乘时间得到含正倒数的能耗函数，才能在规定速度范围内找最小值。"
+    },
+    {
+      "prerequisite": "physics.light-reflection-angle",
+      "unlocks": "math.construct-both-perpendicular-unit-directions-in-the-plane",
+      "strength": "helpful",
+      "reason": "反射定律中的角从法线量起。由镜线方向生成单位法向量，还要选对朝向，才能读出正确的锐角。"
+    },
+    {
+      "prerequisite": "physics.lever-perpendicular-arm",
+      "unlocks": "math.convert-a-right-triangle-angle-model-to-a-radius-model",
+      "strength": "helpful",
+      "reason": "用支点到作用线的垂距确定有效旋转半径，才能把角度参数换成长度参数，并避免拿整段杆长当作力臂。"
+    },
+    {
+      "prerequisite": "physics.light-reflection-angle",
+      "unlocks": "math.deduce-an-apex-ratio-from-one-base-angle-in-an-isosceles-triangle",
+      "strength": "helpful",
+      "reason": "等距离标记让光路构成等腰三角形，先用底角恢复顶角，再按法线而非镜面量入射角。"
+    },
+    {
+      "prerequisite": "physics.circuit-parallel-voltage",
+      "unlocks": "math.find-a-constrained-reciprocal-sum-optimum-when-the-equality-point-is-outside",
+      "strength": "helpful",
+      "reason": "认出并联支路共用电压才能写出倒数和，取等点受限时用作差找到可用范围内的最小值。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-slider-current",
+      "unlocks": "math.find-an-output-range-by-solving-for-a-real-input-in-the-stated-domain",
+      "strength": "helpful",
+      "reason": "串联总电阻决定电流，将电流反解回电阻才能检验每个端点是否对应允许的状态。"
+    },
+    {
+      "prerequisite": "physics.sound-pitch",
+      "unlocks": "math.find-the-constant-vertical-scale-between-two-logarithmic-graphs",
+      "strength": "helpful",
+      "reason": "区分物理频率和音高图刻度，能用换底系数解释纵向压缩而不误认为声音降低。"
+    },
+    {
+      "prerequisite": "physics.mirror-virtual-image",
+      "unlocks": "math.identify-a-vertical-complex-displacement-by-matching-real-parts",
+      "strength": "helpful",
+      "reason": "平面镜对称保留沿镜面的坐标，改变法向坐标的符号。用复数的实部和虚部能同时检查移动方向与物像间距。"
+    },
+    {
+      "prerequisite": "physics.reason-about-elastic-potential-energy-only-from-recoverable-deformation",
+      "unlocks": "math.inverse-function-domain",
+      "strength": "helpful",
+      "reason": "区分压缩和伸长能解释同一储能为何有两个原像，限定形变方向才能反查位置。"
+    },
+    {
+      "prerequisite": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "unlocks": "math.maximize-an-inscribed-semicircle-rectangle-via-double-angle",
+      "strength": "helpful",
+      "reason": "固定压力时最低压强由最大实际接触面积决定，必须优化矩形而非直接代入半圆的名义面积。"
+    },
+    {
+      "prerequisite": "physics.calculate-sensible-heat-with-the-actual-temperature-change",
+      "unlocks": "math.model-exponential-decay-toward-a-nonzero-baseline-by-tracking-the-gap",
+      "strength": "helpful",
+      "reason": "先扣除环境温度求衰减倍率，再加回基线求实际温度，才能用真实降温量算放热。"
+    },
+    {
+      "prerequisite": "physics.convert-density-units-by-scaling-both-mass-and-cubed-length",
+      "unlocks": "math.order-the-five-standard-power-values-on-either-side-of-input-one",
+      "strength": "helpful",
+      "reason": "同密度把质量比较化成体积比较，结合立方单位换算可以检验面积与质量倍率的反转。"
+    },
+    {
+      "prerequisite": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms",
+      "unlocks": "math.pepa-r1-exp-bound",
+      "strength": "helpful",
+      "reason": "读声波时需分开振幅和周期，先用倒数底数的单调性估计振幅，再看周期是否改变。"
+    },
+    {
+      "prerequisite": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms",
+      "unlocks": "math.pepa-r1-exp-map",
+      "strength": "helpful",
+      "reason": "由波形周期求频率后，两个音的频率比给出指数式的幂值，要求翻倍次数就要用对数反查指数。"
+    },
+    {
+      "prerequisite": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "unlocks": "math.pepa-r1-exp-roots",
+      "strength": "helpful",
+      "reason": "同一参考方向下电压和电流同时反号，功率不变。由功率反求电流时要区分方程的两个解与表示大小的算术平方根。"
+    },
+    {
+      "prerequisite": "physics.count-current-direction-changes-from-complete-ac-cycles",
+      "unlocks": "math.pepa-r1-exp-touch",
+      "strength": "helpful",
+      "reason": "判断电流方向要看正负号，故图像与横轴相交时还要检查两侧符号，不能把零点数当作换向次数。"
+    },
+    {
+      "prerequisite": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms",
+      "unlocks": "math.pepa-r1-s3-cos-shift",
+      "strength": "helpful",
+      "reason": "波形的相邻过零点与峰值相隔四分之一周期，用对应峰的位置可判断平移方向，并区分相位与音调变化。"
+    },
+    {
+      "prerequisite": "physics.light-reflection-angle",
+      "unlocks": "math.pepa-r1-s3-coupled-angles",
+      "strength": "helpful",
+      "reason": "法线垂直镜面，保证两个复合角互余，也给出角的范围。恢复余弦时可据此排除负根。"
+    },
+    {
+      "prerequisite": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms",
+      "unlocks": "math.pepa-r1-s3-peak-test",
+      "strength": "helpful",
+      "reason": "波形读数相加要保留相位差。用合成正弦求振幅后，还要检查记录时段能否覆盖真实波峰。"
+    },
+    {
+      "prerequisite": "physics.time-a-pendulum-by-counting-complete-returns-to-the-same-state",
+      "unlocks": "math.pepa-r1-s3-phase-amount",
+      "strength": "helpful",
+      "reason": "先按括号中时间的系数恢复真实延迟，再找相同状态下的最高点。按峰之间的间隔计时，可避免多算一个周期。"
+    },
+    {
+      "prerequisite": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "unlocks": "math.pepa-r1-s3-square-sequence",
+      "strength": "helpful",
+      "reason": "实际功率需要把同一元件的电压和电流配对。配对后出现互余角的正弦平方，恰可化成平方和。"
+    },
+    {
+      "prerequisite": "physics.trace-a-ray-through-the-optical-center-of-a-thin-lens",
+      "unlocks": "math.pepa-r1-s3-tan-period",
+      "strength": "helpful",
+      "reason": "光心光线的直线延长提示同一直线有相反方向。正切以半圈为周期，但两端都要排除竖直方向。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.pepa-r1-s3-tangent-ray",
+      "strength": "helpful",
+      "reason": "影子边界由掠过板顶的直线确定。在单位圆切线上读出交点纵坐标，就能把正切值转成屏上的遮光范围。"
+    },
+    {
+      "prerequisite": "physics.set-a-plane-mirror-orientation-from-the-incident-and-required-outgoing-rays",
+      "unlocks": "math.pepa-r1-s3-triangle-reduce",
+      "strength": "helpful",
+      "reason": "由入、出光路确定法线前要恢复反射点的夹角。内角和关系同时决定两端角之和的余弦符号。"
+    },
+    {
+      "prerequisite": "physics.predict-output-motion-from-a-rotated-plane-mirror-with-a-fixed-incident-ray",
+      "unlocks": "math.pepa-r1-s3-twice-from-tan",
+      "strength": "helpful",
+      "reason": "固定入射光时先用对称关系确定反射方向的转角，再用原角正切求双角函数，避免把镜面转角直接当作出光转角。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.preserve-excluded-axis-angles-in-reciprocal-square-identities",
+      "strength": "helpful",
+      "reason": "影子边界给出实际边长比，三角恒等式的除数限制恰能解释水平光下模型失效的原因。"
+    },
+    {
+      "prerequisite": "physics.compare-sound-level-readings-with-the-same-distance-settings-and-background",
+      "unlocks": "math.preserve-the-domain-of-a-logarithm-when-removing-an-even-power",
+      "strength": "helpful",
+      "reason": "相同测量条件下，带符号读数经平方给出同一等级。化简时保留绝对值才能覆盖两个方向。"
+    },
+    {
+      "prerequisite": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms",
+      "unlocks": "math.pull-back-a-cosine-monotone-interval-with-a-reversing-inner-angle",
+      "strength": "helpful",
+      "reason": "读出峰到谷的时间需要在内部角递减时正确反解不等式，再把半周期还原成整周期比较音调。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-levels",
+      "unlocks": "math.read-the-standard-logarithm-graph-domain-range-and-common-axis-anchor",
+      "strength": "helpful",
+      "reason": "用声强比解释对数图的共同点和正输入范围，可分清零分贝差、负分贝差与零声强。"
+    },
+    {
+      "prerequisite": "physics.time-a-pendulum-by-counting-complete-returns-to-the-same-state",
+      "unlocks": "math.recover-all-cosine-maxima-and-minima-from-half-turns",
+      "strength": "helpful",
+      "reason": "将整半圈按奇偶拆开，能分清摆动的两个端点，再用同端点之间的间隔数出完整往返次数。"
+    },
+    {
+      "prerequisite": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms",
+      "unlocks": "math.recover-the-sine-cosine-product-from-their-sum",
+      "strength": "helpful",
+      "reason": "读声波图需区分某时刻的有向读数和整周期。平方和关系能检验两读数的符号，重复间隔才决定频率。"
+    },
+    {
+      "prerequisite": "physics.sound-pitch",
+      "unlocks": "math.relate-logarithm-graphs-with-reciprocal-bases-by-vertical-reflection",
+      "strength": "helpful",
+      "reason": "借频率比判断实际音调，再用倒数底数的对数关系解释图像翻转，避免误读音高。"
+    },
+    {
+      "prerequisite": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "unlocks": "math.solve-products-with-a-possibly-zero-factor-by-preserving-the-zero-case",
+      "strength": "helpful",
+      "reason": "先据实际工作点求功率，再保留公因子为零的分支，避免漏掉两元件都没有电流的状态。"
+    },
+    {
+      "prerequisite": "physics.test-coplanarity-in-a-reflection-experiment-by-folding-one-half-of-the-observation-screen",
+      "unlocks": "math.space-derive-a-line-perpendicular-to-one-of-two-orthogonal-planes-from-their-intersection",
+      "strength": "helpful",
+      "reason": "用面面垂直的性质找到折屏轴所对应的法线，再根据光线共面关系解释屏上光迹的变化。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.space-derive-an-angle-bisector-from-the-projection-of-an-equiangular-ray",
+      "strength": "helpful",
+      "reason": "先用投影定位光源在地面的方位，再按光线直线传播判断背光方向，能分清角平分线和实际影子所在的射线。"
+    },
+    {
+      "prerequisite": "physics.light-reflection-angle",
+      "unlocks": "math.space-prove-line-plane-perpendicularity-with-two-intersecting-in-plane-lines",
+      "strength": "helpful",
+      "reason": "反射角要从法线起算，先用面内两条相交直线检验法线，才能把与镜面的夹角正确换算。"
+    },
+    {
+      "prerequisite": "physics.sk8u-shadow-model",
+      "unlocks": "math.space-relate-a-parallel-cone-section-area-to-height-from-the-apex",
+      "strength": "helpful",
+      "reason": "从挡光物轮廓引出影子的边界光线，就能把影子看成同一锥体的平行截面，解释面积放大的平方关系。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.space-transfer-perpendicularity-between-an-inclined-line-and-its-projection",
+      "strength": "helpful",
+      "reason": "把光线与杆影识别为斜线和正投影，可将空间垂直条件转回地面图，并用背光条件定向。"
+    },
+    {
+      "prerequisite": "physics.sk8u-train-table",
+      "unlocks": "math.split-a-trip-at-each-distance-threshold-before-adding-fares",
+      "strength": "helpful",
+      "reason": "先把到发时刻与累计里程对应成同一段行程，再按实际乘坐的里程分档，能避免将终点累计值误作计费路程。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "math.stat-derive-and-check-the-mean-of-squares-minus-square-of-mean-variance-identity",
+      "strength": "helpful",
+      "reason": "离均量消去共同平移，因此用方差衡量波动时，不能把波动小误认为固定测量偏差也小。"
+    },
+    {
+      "prerequisite": "physics.reason-about-elastic-potential-energy-only-from-recoverable-deformation",
+      "unlocks": "math.switch-the-maximizing-endpoint-as-a-parabola-axis-moves-across-the-midpoint",
+      "strength": "helpful",
+      "reason": "由弹性件相对自然位置的形变量确定对称轴，再和观测区间中点比较，可确定哪端储能较多。"
+    },
+    {
+      "prerequisite": "physics.sum-series-voltage-drops-along-a-specified-path",
+      "unlocks": "math.tighten-an-interval-bound-by-substituting-a-dependence-between-inputs",
+      "strength": "helpful",
+      "reason": "沿同一回路相加时，各段必须对应同一状态，先合并共同变量可找出真正可达的压降。"
+    },
+    {
+      "prerequisite": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms",
+      "unlocks": "math.track-two-sign-reversals-in-the-monotonicity-of-a-sine-composition",
+      "strength": "helpful",
+      "reason": "读波形要看有向纵坐标的变化，又要区分振幅和周期。内部角倒走及外部负号共同决定曲线走向。"
+    },
+    {
+      "prerequisite": "physics.ohm-test-fixed-resistor",
+      "unlocks": "math.transfer-order-and-odd-symmetry-to-an-inverse-function",
+      "strength": "helpful",
+      "reason": "定值电阻的伏安关系给出双向唯一对应，用带方向的读数可检验反查时次序和相反数关系。"
+    },
+    {
+      "prerequisite": "physics.temperature-thermal-transfer",
+      "unlocks": "math.undo-vertical-shifts-before-solving-an-exponential-level-condition",
+      "strength": "helpful",
+      "reason": "先识别指数项的正值限制，再比较物体与环境温度，才能同时判断阈值是否可达和传热方向。"
+    },
+    {
+      "prerequisite": "physics.read-density-from-mass-versus-volume-slope-and-distinguish-an-empty-container-offset",
+      "unlocks": "math.use-the-original-range-as-the-domain-of-an-inverse-rule",
+      "strength": "helpful",
+      "reason": "由质量体积图分清容器质量和材料密度，先求实际总质量范围，才能给反函数设定合法输入。"
+    },
+    {
+      "prerequisite": "physics.size-a-storage-energy-window-separately-from-output-power",
+      "unlocks": "math.write-the-pointwise-minimum-or-maximum-of-two-rules-as-a-piecewise-function",
+      "strength": "helpful",
+      "reason": "能量和瞬时输出是两个独立约束，选逐点较小值才能判断不同供电时长下的可用功率。"
+    },
+    {
+      "prerequisite": "physics.circular-acceleration-direction",
+      "unlocks": "math.curve-distinguish-the-covered-arc-from-its-full-parametric-circle",
+      "strength": "helpful",
+      "reason": "完整圆方程并不说明实际走过哪一段。由参数范围和顺序确定终点，才能判断切向和向心方向。"
+    },
+    {
+      "prerequisite": "physics.combine-x-and-y-motion-using-the-same-time-origin-and-shared-event",
+      "unlocks": "math.curve-enumerate-all-parameters-for-a-repeated-horizontal-coordinate",
+      "strength": "helpful",
+      "reason": "同一横坐标能对应多个时刻，必须用每个时刻分别核对另一分运动。"
+    },
+    {
+      "prerequisite": "physics.mirror-virtual-image",
+      "unlocks": "math.curve-invert-a-midpoint-map-to-recover-the-moving-endpoint",
+      "strength": "helpful",
+      "reason": "平面镜两侧物像对称，物像连线的中点落在镜面上，虚像的坐标范围因此转化成镜面的位置条件。"
+    },
+    {
+      "prerequisite": "physics.resolve-force-along-chosen-axes-and-check-components-recombine",
+      "unlocks": "math.curve-project-a-polar-radius-onto-signed-cartesian-axes",
+      "strength": "helpful",
+      "reason": "极径投影要保留符号，分量合成时仅核对大小会漏掉朝向错误。"
+    },
+    {
+      "prerequisite": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "unlocks": "math.diff-apply-the-product-rule-and-check-a-case-where-multiplying-derivatives-gives-the-wrong-result",
+      "strength": "helpful",
+      "reason": "实际功率来自同一时刻的电压和电流，两个读数都变时要把两项贡献相加。"
+    },
+    {
+      "prerequisite": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "unlocks": "math.diff-count-level-set-solutions-by-matching-levels-to-monotone-branches-with-shared-endpoints",
+      "strength": "helpful",
+      "reason": "同一位置可能被多次经过，转向点只算一次。位移仍只看起点和终点。"
+    },
+    {
+      "prerequisite": "physics.position-graph-slope",
+      "unlocks": "math.diff-derive-a-newton-update-from-the-tangent-x-intercept-and-apply-it-to-a-root-estimate",
+      "strength": "helpful",
+      "reason": "位置图切线等价于在当前速度下做局部匀速估计，切线过零和真实运动过零要分别核实。"
+    },
+    {
+      "prerequisite": "physics.position-graph-slope",
+      "unlocks": "math.diff-find-tangents-through-an-external-point-by-solving-for-the-unknown-contact-coordinate",
+      "strength": "helpful",
+      "reason": "位置图上的速度属于切点时刻，不能把延长线经过的点当作接触点。"
+    },
+    {
+      "prerequisite": "physics.position-graph-slope",
+      "unlocks": "math.diff-infer-unknown-coefficients-from-derivative-constraints-without-confusing-height-and-slope-information",
+      "strength": "helpful",
+      "reason": "位置读数和图线斜率提供两种不同的约束，只有速度记录时不一定能恢复轨迹。"
+    },
+    {
+      "prerequisite": "physics.size-a-storage-energy-window-separately-from-output-power",
+      "unlocks": "math.diff-test-whether-a-bound-is-attained-when-an-endpoint-of-the-domain-is-open",
+      "strength": "helpful",
+      "reason": "能量决定时长表达式，功率的开放边界决定估算上限是否真的可达。"
+    },
+    {
+      "prerequisite": "physics.horizontal-projectile-components",
+      "unlocks": "math.distinguish-total-degree-two-from-having-two-separate-squared-variables",
+      "strength": "helpful",
+      "reason": "由两个分运动得到的轨迹要保留原点和时间范围，按单项式总次数和解集都能发现多乘因子的错误。"
+    },
+    {
+      "prerequisite": "physics.light-reflection-angle",
+      "unlocks": "math.enumerate-both-lines-through-a-point-at-a-prescribed-angle-including-vertical",
+      "strength": "helpful",
+      "reason": "反射角相对法线测量。数学上先找全两条直线，再由入射方向和镜面所在位置选定射线。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "math.rv-compute-model-variance-as-a-probability-weighted-squared-distance-from-the-model-mean",
+      "strength": "helpful",
+      "reason": "用带号均值描述偏移，用离均平方的加权和描述波动，两者回答不同问题。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "math.seq-find-the-positive-integer-indices-nearest-an-absolute-value-zero",
+      "strength": "helpful",
+      "reason": "找出与标准值最接近的单项后，还要查看整组读数，区分个别吻合与整体稳定。"
+    },
+    {
+      "prerequisite": "physics.magnetic-flux-oriented-area",
+      "unlocks": "math.svec-compute-a-plane-normal-by-solving-two-independent-orthogonality-equations",
+      "strength": "helpful",
+      "reason": "磁通量计算使用场与面积法线的夹角，先由面内两个独立方向确定法线，才能判断投影。"
+    },
+    {
+      "prerequisite": "physics.test-center-of-gravity-with-two-suspensions",
+      "unlocks": "math.svec-rewrite-a-triangle-centroid-displacement-when-moving-the-origin-to-a-vertex",
+      "strength": "helpful",
+      "reason": "改换坐标起点时要把几何预测与实测直线放在同一坐标系中，再看实验能否唯一定位重心。"
+    },
+    {
+      "prerequisite": "physics.check-concurrent-force-equilibrium-by-two-independent-component-sums",
+      "unlocks": "math.elective-separate-a-particular-solution-from-the-kernel-directions",
+      "strength": "helpful",
+      "reason": "分别沿两个方向列平衡条件，能看出三项未知分量还保留一个自由度。"
+    },
+    {
+      "prerequisite": "physics.check-concurrent-force-equilibrium-by-two-independent-component-sums",
+      "unlocks": "math.elective-solve-square-linear-systems-with-cramer-determinants-when-the-system-determinant-is-nonzero",
+      "strength": "helpful",
+      "reason": "平衡条件给出两行方程。按未知量替换整列前，还要核实两个方向的方程足以唯一确定解。"
     }
   ],
   "questions": [

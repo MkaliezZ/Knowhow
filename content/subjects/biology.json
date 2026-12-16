@@ -106077,6 +106077,36 @@
       "unlocks": "math.count-locate-the-largest-binomial-number-by-dividing-adjacent-entries-and-handling-middle-ties",
       "strength": "helpful",
       "reason": "先追踪每个亲本提供的版本，确认两种组合等可能，才可以直接用二项式系数的峰值判断最可能的次数。"
+    },
+    {
+      "prerequisite": "biology.crop-density-total",
+      "unlocks": "math.bnu-eight-upper-harvest",
+      "strength": "helpful",
+      "reason": "把各类束数作为产量方程系数，还能从总束数还原株数，从而区别按株和按面积比较时的分母。"
+    },
+    {
+      "prerequisite": "biology.compare-measured-moss-and-fern-heights-with-sample-limits",
+      "unlocks": "math.bnu-eight-upper-seed",
+      "strength": "helpful",
+      "reason": "先统一株高记录单位，再反推一次函数的起始值，有助于区分个体实测与外推结果。"
+    },
+    {
+      "prerequisite": "biology.genetic-technology-claim-evidence-scope",
+      "unlocks": "math.model-total-output-using-two-changing-linear-factors-and-a-feasible-count",
+      "strength": "helpful",
+      "reason": "同时追踪株数与单株产量可以识别密度对总量的影响，避免把栽植条件带来的变化当成遗传技术的证据。"
+    },
+    {
+      "prerequisite": "biology.representation-gamete-random-union-fair",
+      "unlocks": "math.prob-evaluate-how-restoring-the-pool-changes-independence-of-two-draws",
+      "strength": "helpful",
+      "reason": "通过抽卡后的剩余组成算联合概率，能检验复位规则是否真正保留两次选择的独立性。"
+    },
+    {
+      "prerequisite": "biology.sex-chromosome-model-independent-events",
+      "unlocks": "math.rv-compare-a-random-score-with-a-fixed-choice-by-expected-net-score-and-disclose-the-objective",
+      "strength": "helpful",
+      "reason": "模型给出的概率可以用来加权计分，却不能指定少数几轮中的出现次数。"
     }
   ],
   "questions": [

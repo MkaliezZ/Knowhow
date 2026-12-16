@@ -4683,6 +4683,60 @@
       "unlocks": "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input",
       "strength": "helpful",
       "reason": "比例尺换算要求先找对地图上的测距端点。把服务圈方程配方，才可用圆心而非圆周测站距，并判定服务边界的接触方式。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.bnu-eight-lower-inner",
+      "strength": "helpful",
+      "reason": "利用中点关系得到图上总长，再统一厘米与米进行比例尺换算。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.identify-a-triangle-midsegment-by-two-side-midpoints-and-distinguish-medians",
+      "strength": "helpful",
+      "reason": "地图测距前要确认所量线段的两个端点，区分中位线和中线能避免把错误的图上长度带入比例尺。"
+    },
+    {
+      "prerequisite": "physics.pressure-contact",
+      "unlocks": "math.pair-the-crossing-diagonal-triangles-in-a-trapezoid-and-propagate-the-base-ratio",
+      "strength": "helpful",
+      "reason": "压强比较需要的是受力面积之比，对角线分出的相似三角形提供边长比，须先平方。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.bnu-r2-vec-inverse",
+      "strength": "helpful",
+      "reason": "地图长度和实地长度先要放到同一尺度，才能用三边关系反算角并用最长边复核。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.compute-area-from-three-sides-with-the-semiperimeter",
+      "strength": "helpful",
+      "reason": "读地图时长度和面积的换算倍率不同。三条图上边长先确定三角形面积，再按比例尺的平方换算。"
+    },
+    {
+      "prerequisite": "physics.buoyancy",
+      "unlocks": "math.space-circumscribe-a-sphere-about-a-right-triangular-prism",
+      "strength": "helpful",
+      "reason": "浮力判断需要的是球形外壳排开水的体积，先由内接棱柱的外心和半高确定球半径，不能把柱体积当作排水体积。"
+    },
+    {
+      "prerequisite": "physics.displaced-volume",
+      "unlocks": "math.space-find-a-hemisphere-radius-from-a-cube-on-its-base",
+      "strength": "helpful",
+      "reason": "排液体积取决于实际浸入部分。先从半球中心到方块顶点的距离反求棱长，才能排除透明罩体积的干扰。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.vector-classify-triangle-angles-by-the-largest-side-square",
+      "strength": "helpful",
+      "reason": "先用统一比例尺把图距换为同一单位的实距，再比较最长边平方与另两边平方和，可判断站点布局中的最大角。"
+    },
+    {
+      "prerequisite": "physics.scalars-speed",
+      "unlocks": "math.diff-use-the-quotient-rule-with-the-correct-numerator-order-and-original-nonzero-denominator",
+      "strength": "helpful",
+      "reason": "先分清累计路程和对应时间，才能确定商法则中的分子次序，避免把平均速率当瞬时速度。"
     }
   ],
   "questions": [

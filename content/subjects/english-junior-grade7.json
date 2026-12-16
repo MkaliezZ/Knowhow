@@ -319716,6 +319716,12 @@
       "unlocks": "chinese.check-fixed-expression-against-form-and-occasion",
       "strength": "helpful",
       "reason": "先按语境读懂英语习语的整体意思，再用相同方法核对中文熟语的固定形式和对听者的影响。"
+    },
+    {
+      "prerequisite": "english.weather-report-preserve-uncertainty-time-and-location",
+      "unlocks": "math.prob-distinguish-model-frequency-and-personal-judgement-behind-equal-numbers",
+      "strength": "helpful",
+      "reason": "转述预报要保留地点、时段和不确定性，再查概率数字来自模型、实测频率还是个人判断，避免只看数值。"
     }
   ],
   "questions": [

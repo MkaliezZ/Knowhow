@@ -177306,6 +177306,30 @@
       "unlocks": "geography.hunan-s3-fuel-shock",
       "strength": "helpful",
       "reason": "把英文照片说明改写成可核实的问题，可以检验购油排队是否真的由供应减少或价格变化造成。"
+    },
+    {
+      "prerequisite": "english.read-shopping-offers-with-eligibility-and-final-payment",
+      "unlocks": "math.audit-the-range-of-a-coupon-model-when-rules-change",
+      "strength": "helpful",
+      "reason": "英文券面的时间和品类决定公式的适用范围。构造总额达标而指定品类不足的订单，可以检验简化模型。"
+    },
+    {
+      "prerequisite": "english.read-shopping-offers-with-eligibility-and-final-payment",
+      "unlocks": "math.filter-ineligible-discounts-before-selecting-one-reduction",
+      "strength": "helpful",
+      "reason": "读清over与or more的边界差异，先按商品和金额筛券，再在互斥方案中比较减免额。"
+    },
+    {
+      "prerequisite": "english.read-shopping-offers-with-eligibility-and-final-payment",
+      "unlocks": "math.interpret-a-jump-in-the-coupon-rate-at-the-next-threshold",
+      "strength": "helpful",
+      "reason": "读懂英文中的商品范围与不可叠加限制，才能在分段图上把新门槛画为切换减免额的跳点。"
+    },
+    {
+      "prerequisite": "english.sh8-imagine-rebuild-a-fictional-interview-by-keeping-each-witnesss-observation-and-inference-in-its-own-turn",
+      "unlocks": "math.prob-compare-best-of-three-with-one-game",
+      "strength": "helpful",
+      "reason": "按说话人区分现场观察和预测，可以把历史频率与假设胜率分开，再按赛制枚举互斥获胜路径。"
     }
   ],
   "questions": [

@@ -329988,6 +329988,582 @@
       "unlocks": "physics.phase-lag-to-peak-delay",
       "strength": "helpful",
       "reason": "把平移与横向压缩按次序代入函数后，才知道峰值时差是否被压缩，再用共同周期换算相位差。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-degree",
+      "unlocks": "it.senior-validate-an-algorithm-against-independent-expected-results",
+      "strength": "helpful",
+      "reason": "先独立推导预期工作量，再拿实际计数核对程序，可以避免用一次运行代替一般性证明。"
+    },
+    {
+      "prerequisite": "math.cancel-one-term-to-obtain-a-monomial",
+      "unlocks": "physics.net-force",
+      "strength": "helpful",
+      "reason": "先反推哪一项需要被抵消，再按共线力的正方向解释加数的符号，能把代数结果还原为力的方向。"
+    },
+    {
+      "prerequisite": "math.disprove-a-least-positive-real-with-a-smaller-positive-witness",
+      "unlocks": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+      "strength": "helpful",
+      "reason": "在原集合内找更小的数，可以区分研究报告中只覆盖样本的证据和足以推翻总体断言的反例。"
+    },
+    {
+      "prerequisite": "math.equalize-two-position-usage-by-swapping-roles",
+      "unlocks": "physics.electric-energy-power-time",
+      "strength": "helpful",
+      "reason": "交换位置会改变两台设备各自的功率。按分段功率乘时间建立两份电能记录，才能安排等量使用。"
+    },
+    {
+      "prerequisite": "math.inequality-constant-true-false-after-variables-cancel",
+      "unlocks": "physics.sk8u-relay-position",
+      "strength": "helpful",
+      "reason": "未知项抵消后区分恒等与矛盾，就能辨明间距不变和位置重合是两种不同的运动描述。"
+    },
+    {
+      "prerequisite": "math.locate-zero-before-shortening-a-product-chain",
+      "unlocks": "physics.scalars-speed",
+      "strength": "helpful",
+      "reason": "零速率乘时间能给出零路程，却不能把零速率当除数。分清两种角色后才能正确累计全程时间。"
+    },
+    {
+      "prerequisite": "math.sqrt-two-irrational-reduced-fraction-parity",
+      "unlocks": "chinese.preserve-conditional-direction-in-a-complex-sentence",
+      "strength": "helpful",
+      "reason": "追踪最简整数比证明中的关键一步，可检验条件句改写是否保留了推理方向。"
+    },
+    {
+      "prerequisite": "math.use-unbounded-digit-gaps-to-rule-out-a-repeating-decimal-tail",
+      "unlocks": "physics.suke9-lower-code",
+      "strength": "helpful",
+      "reason": "按音长顺序还原编码，才会保留逐段加长的间隔，这正是排除固定循环节的证据。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-diamonds",
+      "unlocks": "arts.senior-predict-the-bridges-in-a-folded-paper-cut",
+      "strength": "helpful",
+      "reason": "判断折剪作品的连通性要区分保留的折边和外轮廓，计算周长也不能重复计入内部接缝。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-exterior",
+      "unlocks": "physics.identify-interface-normals-and-use-snell-ratios-with-the-right-incidence-order",
+      "strength": "helpful",
+      "reason": "把棱镜外角换成光线与界面的夹角，才能转成折射定律需要的法线角。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-extract",
+      "unlocks": "physics.compare-kinetic-energies-by-mass-and-speed-squared-in-the-same-frame",
+      "strength": "helpful",
+      "reason": "从动能式中先分离质量的一半，再检查剩余部分是不是同一参考系下的速率平方。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-medians",
+      "unlocks": "arts.senior-distinguish-reflection-from-perceived-visual-balance",
+      "strength": "helpful",
+      "reason": "数学反射可核对装饰线的位置和长度，艺术判断还要检查线宽、明暗等视觉要素。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-parallel-test",
+      "unlocks": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "strength": "helpful",
+      "reason": "先从尺寸证明投影中的平行关系，再判断图样省略的高度是否会影响空间结论。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-recover",
+      "unlocks": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "strength": "helpful",
+      "reason": "从可行区间恢复两项独立门槛时，要同时读出端点数值与能否取等。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-straight",
+      "unlocks": "tech.trace-load-through-a-structure-and-its-supports",
+      "strength": "helpful",
+      "reason": "用平行线还原两根斜杆的相对方向，再按支撑连接追踪载荷。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-support",
+      "unlocks": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "strength": "helpful",
+      "reason": "识别图中的30°后，还要核对实物与投影是否等长。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-type",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "先用溶质质量和溶液总质量写出比例，确认分母为正后才可保持不等号方向。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-alternate-test",
+      "unlocks": "physics.trace-front-and-back-glass-interfaces-with-pin-or-ray-records-before-estimating-index",
+      "strength": "helpful",
+      "reason": "判定两面的方向关系后，再区分砖内光线与外部光线以及界面角与法线角。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-choose",
+      "unlocks": "physics.sum-series-voltage-drops-along-a-specified-path",
+      "strength": "helpful",
+      "reason": "列式要根据电压表覆盖的区段表达记录，消元则把共同的重叠区段单独求出，二者分别完成建模和检验。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-count",
+      "unlocks": "chinese.create-objection",
+      "strength": "helpful",
+      "reason": "化简根式能验证例子是否真的推翻异议，也能看出先列异议后举例反驳的论证结构。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-infer",
+      "unlocks": "physics.acceleration-direction",
+      "strength": "helpful",
+      "reason": "正比例函数的相反输出对应相反输入，恢复速度符号后才能由速度变化量判断加速度方向。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-print",
+      "unlocks": "chinese.trace-print-circulation-from-reproduction-to-evidence-of-reading",
+      "strength": "helpful",
+      "reason": "先由固定费和单价求印数上限，再把复制、流通和实际阅读拆开，能防止用生产数量替代传播效果。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-ratio",
+      "unlocks": "chinese.choose-a-rebuttal-target-by-reconstructing-the-other-argument",
+      "strength": "helpful",
+      "reason": "由单位正方形检验整数比，可以把反驳准确落在“近似即相等”这一步，同时说明为何换一个最简比也不行。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-reduce",
+      "unlocks": "chemistry.calculate-dilution-with-conserved-solute-mass-and-a-changing-total",
+      "strength": "helpful",
+      "reason": "按总质量与溶质质量分别登记，能看出纯水在糖量式中的系数为零，消元时不会把加水量误算为糖量。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-supplementary-test",
+      "unlocks": "physics.predict-capacitor-changes-with-voltage-held-or-charge-isolated",
+      "strength": "helpful",
+      "reason": "先用图中角度核对平行板模型的几何前提，再按连接状态判断控制量。"
+    },
+    {
+      "prerequisite": "math.build-a-root-spiral-by-adding-a-unit-leg-perpendicular-to-the-current-radius",
+      "unlocks": "physics.find-the-resultant-displacement-from-two-perpendicular-legs",
+      "strength": "helpful",
+      "reason": "合成垂直位移的勾股关系可反复使用，但每次都要对准已有合位移，不能把相邻两段当作必然垂直。"
+    },
+    {
+      "prerequisite": "math.convert-increase-and-intercept-requirements-to-parameter-constraints",
+      "unlocks": "physics.use-an-origin-line-and-axis-units-to-interpret-an-iu-plot",
+      "strength": "helpful",
+      "reason": "把方向与截距分别变成参数条件，再结合伏安图两轴认清斜率含义，可以避免把电流对电压的斜率当成电阻。"
+    },
+    {
+      "prerequisite": "math.derive-polygon-interior-angle-sum-from-an-interior-point-and-subtract-a-full-turn",
+      "unlocks": "physics.unwrap-a-sequence-of-angles-with-a-fixed-positive-direction-and-a-turn-bound",
+      "strength": "helpful",
+      "reason": "区分起止刻度与实际转过的角度，就能识别三角形角和中多算的内点一周。"
+    },
+    {
+      "prerequisite": "math.distinguish-rational-and-real-quadratic-factorizations",
+      "unlocks": "physics.sh2-solve",
+      "strength": "helpful",
+      "reason": "系数范围决定代数式能分解到哪一步，动能与速率的关系又要求从实根中筛出非负的速率。"
+    },
+    {
+      "prerequisite": "math.dynamic-geometry-test-congruence-while-preserving-given-constraints",
+      "unlocks": "chinese.counterexample-universal-claim",
+      "strength": "helpful",
+      "reason": "检验全等猜想时要锁定已知条件，这也是判断反例是否真正针对原论断的依据。"
+    },
+    {
+      "prerequisite": "math.enumerate-integer-inputs-by-matching-a-bounded-radicand-to-square-values",
+      "unlocks": "physics.sh2-solve",
+      "strength": "helpful",
+      "reason": "合力做功确定动能后，先枚举允许范围内的完全平方数，可不遗漏地筛选整数速率。"
+    },
+    {
+      "prerequisite": "math.enumerate-the-three-parallelogram-completions-for-unordered-noncollinear-points",
+      "unlocks": "physics.compare-signed-displacement-and-path-length-after-a-direction-change",
+      "strength": "helpful",
+      "reason": "轮换共同顶点能列全平行四边形的可能位置，再用终点减起点的有向坐标差匹配运动记录。"
+    },
+    {
+      "prerequisite": "math.factor-nested-differences-of-squares-and-retain-stopping-domain",
+      "unlocks": "physics.work-net-kinetic",
+      "strength": "helpful",
+      "reason": "动能差里还可能含第二层平方差，完整分解可核查合力做功的符号和大小。"
+    },
+    {
+      "prerequisite": "math.find-rectangle-side-diagonal-angles-from-the-central-angle-with-isosceles-triangles",
+      "unlocks": "physics.sh2-project",
+      "strength": "helpful",
+      "reason": "先由矩形半对角线等长求底角，再取直角的余角，能为斜拉功选定真正的力与位移夹角。"
+    },
+    {
+      "prerequisite": "math.group-terms-to-create-repeatable-polynomial-factors",
+      "unlocks": "physics.calculate-sensible-heat-with-the-actual-temperature-change",
+      "strength": "helpful",
+      "reason": "分组提取相同温差，能看清何时可把两物体的质量相加计算吸热量。"
+    },
+    {
+      "prerequisite": "math.intersect-nonnegative-conditions-from-multiple-radicals",
+      "unlocks": "physics.choose-a-time-free-kinematic-relation-and-resolve-velocity-sign-with-context",
+      "strength": "helpful",
+      "reason": "对每个根式单独检查条件，能排除无法同时描述两段运动的参数，再把速率大小与方向分开。"
+    },
+    {
+      "prerequisite": "math.judge-a-rational-expression-reduced-by-checking-whole-common-factors",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-133",
+      "strength": "helpful",
+      "reason": "用密度连接质量和体积时要把重复出现的公共尺寸因子约尽，剩余因子才表示密度的变化。"
+    },
+    {
+      "prerequisite": "math.locate-a-moving-ray-point-from-the-order-of-base-end-angles",
+      "unlocks": "physics.locate-a-point-with-a-declared-axis-origin-direction-and-unit",
+      "strength": "helpful",
+      "reason": "由同一起边的角度变化定位射线上的点，再按选定原点和正方向把图形位置写成一维坐标。"
+    },
+    {
+      "prerequisite": "math.plan-congruence-proof-from-target-and-check-conditions-vs-results",
+      "unlocks": "chinese.explain-a-material-to-claim-connection-and-check-exceptions",
+      "strength": "helpful",
+      "reason": "从待证边反找两个三角形，再核对独立的全等条件，能在论证稿中发现并修正循环论证。"
+    },
+    {
+      "prerequisite": "math.predict-product-degree-and-leading-coefficient-before-expanding",
+      "unlocks": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "strength": "helpful",
+      "reason": "预判多项式乘积的首项，有助于识别电压和电流都随状态变化时实际功率的变化关系。"
+    },
+    {
+      "prerequisite": "math.prove-a-square-root-number-pattern-by-completing-the-next-integer-square",
+      "unlocks": "physics.sh2-factor",
+      "strength": "helpful",
+      "reason": "把相邻平方的差配成完全平方，能揭示动能与速度关系中的质量系数为什么不能省略。"
+    },
+    {
+      "prerequisite": "math.prove-a-strict-opposite-angle-comparison-with-a-reflected-angle-and-an-exterior-angle",
+      "unlocks": "chinese.preserve-conditional-direction-in-a-complex-sentence",
+      "strength": "helpful",
+      "reason": "检查外角论证能否成立，能识别“只要”引出的充分条件是否被不当放宽到等号情形。"
+    },
+    {
+      "prerequisite": "math.prove-kite-diagonal-bisects-a-vertex-angle-by-sss",
+      "unlocks": "physics.optics-total-internal-reflection",
+      "strength": "helpful",
+      "reason": "先用全等确定入射线与法线的夹角，再检查介质顺序和临界角，避免把整个筝形顶角当成入射角。"
+    },
+    {
+      "prerequisite": "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas",
+      "unlocks": "physics.suke9-upper-cross-section",
+      "strength": "helpful",
+      "reason": "先用全等排除长度差异，才能从横截面积单独解释导线电阻的差别。"
+    },
+    {
+      "prerequisite": "math.prove-rhombus-diagonals-perpendicular-from-an-isosceles-triangle-median",
+      "unlocks": "physics.suke9-upper-perpendicular-arm",
+      "strength": "helpful",
+      "reason": "证明对角线垂直并互相平分，可以找到转轴到力的作用线的最短距离，避免误用斜边或整条对角线。"
+    },
+    {
+      "prerequisite": "math.recover-the-five-tip-angle-sum-of-an-irregular-pentagram",
+      "unlocks": "chinese.confidence-counter",
+      "strength": "helpful",
+      "reason": "利用星形中不依赖等角条件的角度关系，可检验反例既符合原话前提又否定其结论。"
+    },
+    {
+      "prerequisite": "math.use-rhombus-diagonals-to-bisect-their-endpoint-angles-with-correct-labels",
+      "unlocks": "physics.infer-tensions-in-a-symmetric-hanging-assembly-and-test-angle-limits",
+      "strength": "helpful",
+      "reason": "菱形对角线把两力的完整夹角分成两个半角，计算竖直分量时使用的是半角。"
+    },
+    {
+      "prerequisite": "math.use-the-zero-sum-of-nonnegative-radicals-and-squares",
+      "unlocks": "physics.balance-energy-input-output-and-storage-over-a-chosen-interval",
+      "strength": "helpful",
+      "reason": "先从能量账中扣除有效输出和储能增加量，才可用非负项之和为零反推两个参数。"
+    },
+    {
+      "prerequisite": "math.choose-higher-volume-from-equal-profit-roots",
+      "unlocks": "politics.compare-output-revenue-cost-and-profit",
+      "strength": "helpful",
+      "reason": "同一利润可能对应不同销量。把收入和成本分别复算，能验证降价清库存时是否仍达成利润目标。"
+    },
+    {
+      "prerequisite": "math.compare-optimal-integer-price-changes-under-different-upward-and-downward-demand-rates",
+      "unlocks": "politics.price-signal-vs-cost",
+      "strength": "helpful",
+      "reason": "分段比较价格与销量能选出模拟利润最大的方案，区分模型中的调价和现实价格成因则需要独立的成本、供需证据。"
+    },
+    {
+      "prerequisite": "math.compare-the-altitude-and-the-geometric-mean-of-the-two-hypotenuse-segments",
+      "unlocks": "physics.circular-acceleration-direction",
+      "strength": "helpful",
+      "reason": "区分半弦与半径既可比较几何平均数和算术平均数，也能避免把弦的中点误作向心加速度所指的圆心。"
+    },
+    {
+      "prerequisite": "math.derive-a-regular-hexagon-vertex-height-from-its-circumradius",
+      "unlocks": "physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent",
+      "strength": "helpful",
+      "reason": "由外接圆半径定位正六边形顶点，再结合半径方向和经过顺序，才能确定圆周轨迹上的有向切线。"
+    },
+    {
+      "prerequisite": "math.derive-area-of-a-regular-polygon-from-perimeter-and-apothem",
+      "unlocks": "geography.pep-population-read-a-density-class-without-inventing-a-point-estimate",
+      "strength": "helpful",
+      "reason": "把共同边心距作为各小三角形的高求得面积后，才能将人口密度图的分级区间换成人数范围，并保留图例的缺测含义。"
+    },
+    {
+      "prerequisite": "math.enumerate-cylinder-packing-layers-and-keep-the-vertical-factor-distinct",
+      "unlocks": "physics.yue-it-systems-souvenir-mass",
+      "strength": "helpful",
+      "reason": "按整层行列枚举箱子尺寸后，还须分清外箱包络体积与实心纪念品体积，才能用密度正确复核质量。"
+    },
+    {
+      "prerequisite": "math.extend-the-inscribed-angle-proof-by-adding-or-subtracting-angles-along-a-diameter",
+      "unlocks": "physics.unwrap-a-sequence-of-angles-with-a-fixed-positive-direction-and-a-turn-bound",
+      "strength": "helpful",
+      "reason": "借助直径分清弧段相加还是相减，才能确定指针实际转角，再将跨零的转动换回刻度读数。"
+    },
+    {
+      "prerequisite": "math.prove-the-radius-to-the-tangent-point-perpendicular-by-uniqueness-of-contact",
+      "unlocks": "physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent",
+      "strength": "helpful",
+      "reason": "证明切线与半径垂直可确定速度所在直线，轨迹经过的先后顺序再从两个可能方向中选出一个。"
+    },
+    {
+      "prerequisite": "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area",
+      "unlocks": "physics.velocity-graph-signed-area",
+      "strength": "helpful",
+      "reason": "反比例函数投影矩形的面积只给出乘积大小，结合象限保留符号后才能把速度图有向面积解释为位移。"
+    },
+    {
+      "prerequisite": "math.recover-a-quadratic-rule-from-three-distinct-inputs",
+      "unlocks": "physics.yue-required-one-fall-fit",
+      "strength": "helpful",
+      "reason": "三组记录能确定二次式各项，随后用非零时刻的比值检查是否真的只含时间平方项。"
+    },
+    {
+      "prerequisite": "math.solve-regular-polygon-side-length-or-apothem-from-a-half-center-triangle",
+      "unlocks": "physics.convert-cycle-count-period-angular-speed-and-tangential-speed-consistently",
+      "strength": "helpful",
+      "reason": "用中心到边的垂线和半边确定顶点的运动半径，才能在角速度相同的转盘上算出顶点线速度。"
+    },
+    {
+      "prerequisite": "math.bound-a-real-exponent-power-by-comparing-two-rational-exponent-approximations",
+      "unlocks": "physics.estimate-remaining-undecayed-fraction-after-whole-half-lives-and-explain-randomness",
+      "strength": "helpful",
+      "reason": "减半规律决定指数底数小于1，夹逼指数时必须反转不等号，并分清统计比例与单个事件。"
+    },
+    {
+      "prerequisite": "math.bound-a-signed-weighted-sum-from-independent-measurement-ranges",
+      "unlocks": "physics.switch-potential-difference-order-and-check-shared-reference-in-data",
+      "strength": "helpful",
+      "reason": "有向电势差确定两项系数的符号，负系数一项在求上界时要选自身下端点。"
+    },
+    {
+      "prerequisite": "math.carry-a-sign-chart-through-three-linear-factors-and-repeated-roots",
+      "unlocks": "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation",
+      "strength": "helpful",
+      "reason": "按零点重数辨别曲线所在半平面，才能给各段几何面积配正负号并算出净冲量。"
+    },
+    {
+      "prerequisite": "math.compare-logarithm-bases-at-a-fixed-argument-on-the-correct-side-of-one",
+      "unlocks": "biology.population-formula-versus-curve",
+      "strength": "helpful",
+      "reason": "选择短期固定倍数模型后，才能用相同真数比较达到同一增长比例所需的时间。"
+    },
+    {
+      "prerequisite": "math.complex-find-nonreal-quadratic-roots-by-completing-a-discriminant-square",
+      "unlocks": "physics.free-damped-and-driven-oscillation-energy-audit",
+      "strength": "helpful",
+      "reason": "把负判别式对应的根分成实部和虚部，就能按模型分别读取振幅衰减与振动频率，并结合驱动记录判型。"
+    },
+    {
+      "prerequisite": "math.construct-an-in-plane-perpendicular-to-a-slanted-line-using-its-projection",
+      "unlocks": "physics.use-a-signed-displacement-projection-to-calculate-potential-drop-in-a-uniform-field",
+      "strength": "helpful",
+      "reason": "利用斜线的非零投影在面内确定垂直方向，可直接找到有向电势差为零的位移，并解释退化情形。"
+    },
+    {
+      "prerequisite": "math.decide-the-sign-of-a-logarithm-from-the-base-and-argument-relative-to-one",
+      "unlocks": "chemistry.predict-net-reaction-direction-by-comparing-an-instantaneous-quotient-with-the-matching-k",
+      "strength": "helpful",
+      "reason": "以同温同反应的商与常数之比为真数，先辨底数方向，才能从带符号的对数读数还原变化方向。"
+    },
+    {
+      "prerequisite": "math.derive-the-halving-period-from-an-exponential-remainder-ratio",
+      "unlocks": "physics.estimate-remaining-undecayed-fraction-after-whole-half-lives-and-explain-randomness",
+      "strength": "helpful",
+      "reason": "把剩余比例还原为减半次数，可反推统计模型的时间尺度并辨别个体寿命误读。"
+    },
+    {
+      "prerequisite": "math.derive-the-range-of-an-exponential-rule-on-an-open-or-closed-input-interval",
+      "unlocks": "physics.interpret-transient-capacitor-charging-and-discharging-readings",
+      "strength": "helpful",
+      "reason": "用电流方向和电压趋势识别放电，再按递减性把时间区间两端的开闭对应到电压端点。"
+    },
+    {
+      "prerequisite": "math.distinguish-a-zero-input-value-from-its-graph-intersection-and-ordinate",
+      "unlocks": "physics.predict-velocity-restoring-force-and-energy-at-key-points-of-an-ideal-oscillator",
+      "strength": "helpful",
+      "reason": "把零点当作时刻而把零函数值当作位移，才能正确对应振动状态，避免把位移为零误读为静止。"
+    },
+    {
+      "prerequisite": "math.enumerate-subsets-by-independent-include-or-exclude-decisions",
+      "unlocks": "biology.track-retained-lost-and-new-taxa-through-community-change",
+      "strength": "helpful",
+      "reason": "列全候选物种的子集后逐项对照旧名录，能识别丰富度不变却有组成更替的情形。"
+    },
+    {
+      "prerequisite": "math.infer-an-exponential-base-from-the-output-spread-at-two-adjacent-inputs",
+      "unlocks": "biology.j-curve-increments",
+      "strength": "helpful",
+      "reason": "利用增长方向确定区间两端的大小，再由差求增长因子，可以检验固定倍数和固定增加量是否混淆。"
+    },
+    {
+      "prerequisite": "math.predict-the-output-multiplier-when-a-positive-power-model-input-is-rescaled",
+      "unlocks": "physics.compare-point-source-field-strength-when-charge-and-distance-both-change",
+      "strength": "helpful",
+      "reason": "用负幂求距离缩放倍数，再乘电量的变化倍数，可同时核对两种因素对场强的作用。"
+    },
+    {
+      "prerequisite": "math.prob-check-independence-in-an-exact-two-by-two-count-model",
+      "unlocks": "geography.audit-survey-returns-and-valid-item-responses-before-mapping-results",
+      "strength": "helpful",
+      "reason": "清理重复和单题缺答后用四格计数检验独立，结论范围取决于实际调查总体。"
+    },
+    {
+      "prerequisite": "math.prob-distinguish-disjointness-from-independence-in-positive-and-zero-cases",
+      "unlocks": "geography.compare-monthly-air-quality-band-frequency-after-checking-observed-days",
+      "strength": "helpful",
+      "reason": "先核对有效天数和互斥等级，才能在同一总体中区分正频与零频事件的独立性。"
+    },
+    {
+      "prerequisite": "math.prob-refine-unequal-branch-weights-into-equal-micro-outcomes-with-a-common-grid",
+      "unlocks": "biology.ecology-quadrat-random-placement-boundary-and-strata",
+      "strength": "helpful",
+      "reason": "分层调查要保留生境面积权重，把不同路径折成统一份额后才可合计有记录的概率。"
+    },
+    {
+      "prerequisite": "math.prove-square-root-monotonicity-by-rationalizing-two-valid-outputs",
+      "unlocks": "physics.fit-pendulum-period-squared-to-effective-length-and-interpret-g-and-offset",
+      "strength": "helpful",
+      "reason": "由周期平方图读取斜率并核对截距，才可取周期的正根，用根差证明随摆长的变化方向。"
+    },
+    {
+      "prerequisite": "math.read-the-positive-range-and-unattained-zero-boundary-of-an-exponential-graph",
+      "unlocks": "physics.free-damped-and-driven-oscillation-energy-audit",
+      "strength": "helpful",
+      "reason": "从供能记录与同向峰值识别衰减后，指数曲线的正值性可以区分显示为零与振幅真正消失。"
+    },
+    {
+      "prerequisite": "math.recover-a-singleton-solution-set-from-exactly-two-subsets",
+      "unlocks": "it.senior-translate-a-business-question-into-an-auditable-data-plan",
+      "strength": "helpful",
+      "reason": "把显示选择表述为实根集合的子集，可由验收样例反推唯一实根条件，再检验数据去重规则。"
+    },
+    {
+      "prerequisite": "math.recover-equal-positive-arguments-from-equal-logs-with-the-same-base",
+      "unlocks": "chemistry.convert-between-ph-and-hydrogen-ion-concentration-using-a-base-ten-logarithm",
+      "strength": "helpful",
+      "reason": "先还原相同pH对应的浓度，再代回两项原式，能发现浓度为零导致对数读数失效的代数根。"
+    },
+    {
+      "prerequisite": "math.relate-exponential-graphs-with-reciprocal-bases-by-horizontal-reflection",
+      "unlocks": "biology.ecology-exponential-growth-ratio-and-short-window",
+      "strength": "helpful",
+      "reason": "时间反向使相邻倍数互为倒数，可以用输入取反解释同一批种群记录的两种指数图像。"
+    },
+    {
+      "prerequisite": "math.rewrite-distinct-exponential-bases-on-a-common-base-before-solving",
+      "unlocks": "biology.j-curve-increments",
+      "strength": "helpful",
+      "reason": "把两个短期增长模型化成同底幂可找出交会时点，再由前两段增量识别固定倍数的含义。"
+    },
+    {
+      "prerequisite": "math.solve-a-continuous-exponential-time-threshold-by-taking-a-valid-logarithm",
+      "unlocks": "biology.ecology-exponential-growth-ratio-and-short-window",
+      "strength": "helpful",
+      "reason": "先用等时数量比核查增长模型，再以对数反解阈值，能区分模型时刻和实际记录时点。"
+    },
+    {
+      "prerequisite": "math.solve-a-logarithmic-equation-with-combined-terms-and-recheck-each-original-argument",
+      "unlocks": "chemistry.convert-between-ph-and-hydrogen-ion-concentration-using-a-base-ten-logarithm",
+      "strength": "helpful",
+      "reason": "把两份浓度分别转成pH后才能列出对数和，合并后仍需回到每份浓度核查正值条件。"
+    },
+    {
+      "prerequisite": "math.space-compute-regular-frustum-lateral-area-by-summing-trapezoids",
+      "unlocks": "arts.senior-adapt-decorative-spacing-to-a-curved-container",
+      "strength": "helpful",
+      "reason": "由棱台侧梯形确定展开面积和两边长度，才能调整环绕纹样的宽度，让各面交接处连续。"
+    },
+    {
+      "prerequisite": "math.space-decompose-a-composite-solid-at-interfaces-and-voids",
+      "unlocks": "it.senior-choose-extrusion-or-revolution-from-the-required-solid",
+      "strength": "helpful",
+      "reason": "沿实体接合面分解能确定草图该拉伸还是旋转，同时识别外表面积中重复计入的接触面。"
+    },
+    {
+      "prerequisite": "math.space-find-a-prism-surface-area-by-summing-congruent-bases-and-side-faces",
+      "unlocks": "arts.senior-reserve-carving-stock-by-aligning-animal-views",
+      "strength": "helpful",
+      "reason": "把前视轮廓与其他视图中的纵深配准，才能判断各侧面是否共用同一高，进而核算仿刻体各面。"
+    },
+    {
+      "prerequisite": "math.split-a-sum-of-absolute-affine-expressions-at-both-breakpoints",
+      "unlocks": "physics.switch-potential-difference-order-and-check-shared-reference-in-data",
+      "strength": "helpful",
+      "reason": "先按端点顺序写出电势差，再按两项变号位置分段，才能区分路径上的累计幅度与有向净差。"
+    },
+    {
+      "prerequisite": "math.swap-coordinates-to-relate-the-exponential-and-logarithmic-graphs-with-one-base",
+      "unlocks": "physics.estimate-remaining-undecayed-fraction-after-whole-half-lives-and-explain-randomness",
+      "strength": "helpful",
+      "reason": "用总体减半规律建立正向图，再交换坐标，能正确限制反查的剩余比例和时间范围。"
+    },
+    {
+      "prerequisite": "math.track-the-minimum-as-the-end-of-an-interval-passes-a-fixed-vertex",
+      "unlocks": "physics.compare-how-load-changes-affect-terminal-voltage-current-and-internal-loss",
+      "strength": "helpful",
+      "reason": "用能量账求负载功率并配方后，可以判断移动的工作区间何时覆盖最优电流，何时只能取端点。"
+    },
+    {
+      "prerequisite": "math.trig-extend-sinusoid-properties-through-affine-phase",
+      "unlocks": "physics.sine-model-sampled-displacement",
+      "strength": "helpful",
+      "reason": "反解相位区间可定位振动的递增时段和峰值，再用成对时刻的位移复核模型。"
+    },
+    {
+      "prerequisite": "math.trig-normalize-negative-frequency-and-amplitude",
+      "unlocks": "physics.read-harmonic-state-and-next-event-from-phase-in-a-displacement-time-trace",
+      "strength": "helpful",
+      "reason": "把内外负号一起处理后，相位的增加方向才清楚，可区分同样过中线时的两种运动方向。"
+    },
+    {
+      "prerequisite": "math.trig-preserve-domain-in-trig-cancellation",
+      "unlocks": "physics.infer-refractive-index-from-a-sine-plot-and-diagnose-offset-errors",
+      "strength": "helpful",
+      "reason": "用正弦坐标图求斜率时，直线方程与约分后的单点比值适用范围不同，原点必须另查。"
+    },
+    {
+      "prerequisite": "math.trig-restricted-trig-range",
+      "unlocks": "physics.find-the-equilibrium-midline-before-measuring-harmonic-displacement-amplitude",
+      "strength": "helpful",
+      "reason": "截段值域要比较内部峰值和端点，再分辨记录窗口是否覆盖两个极限位置，才能从图上判断振幅。"
+    },
+    {
+      "prerequisite": "math.use-a-cross-product-square-to-check-a-two-term-cauchy-bound",
+      "unlocks": "physics.use-a-signed-displacement-projection-to-calculate-potential-drop-in-a-uniform-field",
+      "strength": "helpful",
+      "reason": "电势差只取决于有向投影，展开平方差可说明场强与位移长度给出的上界何时能达到。"
+    },
+    {
+      "prerequisite": "math.verify-origin-symmetry-by-checking-both-signs-of-a-rational-power",
+      "unlocks": "chemistry.heat-boundary-exchange",
+      "strength": "helpful",
+      "reason": "体系和环境的热量符号相反，纵轴变换须对负数有定义且保持奇性，因此要检查根指数与分子奇偶性。"
+    },
+    {
+      "prerequisite": "math.verify-the-equality-threshold-on-an-open-interval-with-an-excluded-vertex",
+      "unlocks": "physics.compare-how-load-changes-affect-terminal-voltage-current-and-internal-loss",
+      "strength": "helpful",
+      "reason": "从输入扣除内耗得到负载功率，再用开区间判断理论峰值和实际工作点的区别。"
     }
   ],
   "questions": [
