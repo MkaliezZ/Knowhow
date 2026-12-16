@@ -101246,6 +101246,114 @@
       "unlocks": "chemistry.validate-sugar-property-results-by-tracing-original-and-hydrolyzed-samples-with-matched-controls",
       "strength": "helpful",
       "reason": "比较糖类时把原有连接方式和水解后的组成分两栏记录。水解后出现相同的单糖，不能倒推出原有的连接方式相同。"
+    },
+    {
+      "prerequisite": "math.compare-estimates-from-consistent-units-and-windows",
+      "unlocks": "chemistry.read-electron-flow-arrows-and-distinguish-per-atom-change-from-total-transfer",
+      "reason": "核对统计对象，失去和得到记录的是同一批电子，不能把两端的计数相加。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.decimal-place-alignment",
+      "unlocks": "chemistry.verify-strong-acid-base-titration-by-linking-delivered-volume-to-equivalence-and-a-repeatable-endpoint",
+      "reason": "将滴定体积的起止读数按小数点对齐，在刻度沿交付方向增加时用终读数减起读数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.proportion-equal-ratios-find-missing-term",
+      "unlocks": "chemistry.translate-a-titration-result-into-total-acid-on-the-labelled-volume-basis-with-sample-dilution",
+      "reason": "用原样体积和对应酸质量列比例，求每百毫升原样所含的折算酸质量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-two-variable-unit-yields-by-dividing-normalized-quantities",
+      "unlocks": "chemistry.superabsorbent-network-water-uptake-per-dry-mass",
+      "reason": "湿质量减干质量得到吸水量，再除以干质量，才能比较取样量不同的树脂。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.two-time-series-common-axes-comparison",
+      "unlocks": "chemistry.read-opposite-approaches-to-equilibrium-from-two-composition-traces",
+      "reason": "把两组记录放在相同时间和组成刻度上，比较各自从上方还是下方接近同一平台。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.subtraction-complement",
+      "unlocks": "chemistry.complete-a-dissociation-balance-row-by-adding-ionized-and-molecular-fractions",
+      "reason": "从起始弱酸份数扣除未电离的份数，按题设的一对一关系核对酸根份数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.one-decimal-add-subtract-regroup-tenths",
+      "unlocks": "chemistry.cross-check-paired-ph-and-poh-columns-before-classifying-an-anonymous-row",
+      "reason": "从给定总和中减去已知的一位小数，借一作十核对另一栏的十分位。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.converse-swap-hypothesis-conclusion-test-counterexample",
+      "unlocks": "chemistry.identify-which-pair-breaks-a-boiling-point-order-and-limit-the-suggested-explanation",
+      "reason": "若声称沸点随相对分子质量严格递增，找出一对次序相反的同压数据即可否定这一说法。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.translate-inequality-verbal-ceilings-floors-and-strictly",
+      "unlocks": "chemistry.use-a-stated-property-gap-to-check-which-stream-can-hold-a-target",
+      "reason": "把每种物质的液相上限分别写成小于等于条件，一项超限就能排除该分流记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.translate-inequality-verbal-ceilings-floors-and-strictly",
+      "unlocks": "chemistry.read-component-share-and-solubility-together-before-predicting-a-crystal-label",
+      "reason": "对同一物质同时检查液相量不超过原有总量和给定溶解上限，再由差额核对剩余量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.ratio-order-normalize-units-simplify",
+      "unlocks": "chemistry.sodium-oxygen",
+      "reason": "按钠在前、氧在后的顺序列原子数比并约分，比较两种化合物的组成。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.signed-addition-net",
+      "unlocks": "chemistry.outer-pair",
+      "reason": "将阳离子和阴离子的电荷数带符号相加，判断给定组合是否电中性。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.ordered-pair-grid-column-row-natural-position",
+      "unlocks": "chemistry.mini-table-moves",
+      "reason": "用行列共同定位元素，注意题中周期先报行、族再报列，与先列后行的数对顺序不同。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.signed-subtraction-add-opposite-of-subtrahend",
+      "unlocks": "chemistry.pep-principles-dynamic-solid",
+      "reason": "把同一时段进入固相的数量减去离开量，净变化为零仍可有双向交换。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.common-multiple",
+      "unlocks": "chemistry.pep-principles-half-balance",
+      "reason": "求每次得失电子数的最小公倍数，再分别除以单次电子数，确定两项的最小正整数倍数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.ordered-pair-grid-column-row-natural-position",
+      "unlocks": "chemistry.sstp-structure-folio-99",
+      "reason": "先固定周期对应的行，再比较元素所在列，区分同行与同列。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.equal-groups-multiplication",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-85",
+      "reason": "将每个模型单元看作一组，用每组同类小球数乘单元数核对重组前后的总数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.converse-swap-hypothesis-conclusion-test-counterexample",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-92",
+      "reason": "把所有粒子都直行看作全称判断，只需一个可靠的偏转反例即可说明原模型需要修改。",
+      "strength": "helpful"
     }
   ],
   "questions": [

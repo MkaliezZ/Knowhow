@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R449 · Practice review and paths across nine subjects
+## R450 · Practice review and paths across nine subjects
+
+Eighteen new links connect math to chemistry. For example, find the least common multiple of 2 and 3, then divide 6 by each electron count to obtain half-reaction multipliers of 3 and 2.
 
 Fourteen new links connect math and physics. For example, test proportionality in a table, then check whether sliding friction divided by normal force stays constant. Find both sets of exercises in `cross-practice.csv`.
 
@@ -28,7 +30,7 @@ The new `same-practice.csv` pairs exercises at both ends of 30,182 within-subjec
 
 Seven links connect mathematics to other subjects. For example, when clustering cities by temperature and rainfall, check whether changing millimetres to centimetres changes the groups before choosing scales and weights.
 
-The graph archive now includes `cross-practice.csv`. Each of the 18,623 cross-subject links retains its direction and rationale. Both endpoints list a basic question and a transfer question from the same page. Look up the 42,176 distinct questions by subject and ID in the R446 bank. The endpoints may be taught in different grades.
+The graph archive now includes `cross-practice.csv`. Each of the 18,641 cross-subject links retains its direction and rationale. Both endpoints list a basic question and a transfer question from the same page. Look up the 42,212 distinct questions by subject and ID in the R446 bank. The endpoints may be taught in different grades.
 
 The new `geography/practice.csv` covers four junior and five senior PEP geography volumes. Its 1,198 exercise groups link 977 topics to 2,262 distinct questions at 1,030 positions, including 11 chapter openers and two unnumbered maps. Export checks book identifiers, electronic page offsets and sequence gaps. These checks do not establish complete coverage of the concepts on each page.
 
@@ -62,7 +64,7 @@ Twenty exercises in Grade 6 PEP English (first semester, Unit 6) now support sev
 
 For Grade 1 mathematics, 26 existing exercises now connect 13 topics to four outcomes in the 2025 revision. The pairs address counting, addition and subtraction, classification and spatial descriptions. Each pair covers only the skill it tests.
 
-Thirteen new links connect chemistry, geography and history to other subjects. Traversing the nine-subject graph in either direction, 21,088 topics reach another subject in one step, 4,124 in two, and 610 in three. Examples in relations.csv include conductivity curves and monotonicity, eclipses and light propagation, and archaeological context and stratigraphy.
+Thirteen new links connect chemistry, geography and history to other subjects. Traversing the nine-subject graph in either direction, 21,106 topics reach another subject in one step, 4,124 in two, and 592 in three. Examples in relations.csv include conductivity curves and monotonicity, eclipses and light propagation, and archaeological context and stratigraphy.
 
 All 34 registered topics in the new PEP Grade 6 English second semester volume have both an English link and a direct link to another core subject. Six new links cover communication, inquiry, cards, personal information, camp retelling and listening for programme details. The 20 page gaps remain open.
 
