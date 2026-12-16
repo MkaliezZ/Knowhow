@@ -2,9 +2,9 @@
 
 简体中文 · [English](README.en.md)
 
-## R434 · 九科练习核对与关联路径
+## R435 · 九科练习核对与关联路径
 
-九科包的 history/senior-practice.csv 按教材栏目列出高中历史五册 101 个编号课次和 5 个活动课的练习，跨册共 1,589 道不同题目。history/senior-volumes.csv 另列待核页码。[国家制度与社会治理](content/textbooks/history-senior-governance-selective-first.md)第一单元新增 20 道题。
+九科包的 history/senior-practice.csv 收录高中历史五册 101 个编号课次和 5 个活动课的教材练习，共 1,669 道不同题目。另有 2 道联合国文献题列在 history/senior-supplements.csv。[国家制度与社会治理](content/textbooks/history-senior-governance-selective-first.md)新增 82 道题，第 1–112 页均有基础题与迁移题。
 
 九科包新增初中历史六册索引。[逐课目录](content/textbooks/history-junior.md)中的 134 个编号课次均可在 history/lessons.csv 查到目录指定页的基础题和迁移题。history/practice.csv 包含导读、附录等在内的 1,072 组练习，跨册去重共 2,123 道题。
 
@@ -14,7 +14,7 @@
 
 运行 `python tests/export_core_practice.py . practice.zip` 可单独生成完整题库（约 712 MiB）。解压后，按文本格式导入 CSV，保留分数和前导零。按九科图谱 topics.csv 的知识点编号筛选学生题单，按题号查教师答案。
 
-- `student/` 按学科分表，包含 128,971 道单选、10,974 道短答、10,473 道数值题。配图和录音路径相对于此目录。分发时请保留 figures 和 audio 文件夹。
+- `student/` 按学科分表，包含 129,053 道单选、10,974 道短答、10,473 道数值题。配图和录音路径相对于此目录。分发时请保留 figures 和 audio 文件夹。
 - `teacher/` 提供正确选项、可接受的短答写法或数值容差，以及提示和解析。题号可能含知识点线索，正式测评请另编序号。
 - `summary.csv` 分科汇总。1,389 道配图题对应 SVG 文件，3,819 道听力题共用 3,767 个 WAV 文件。14 道预览例题不计入。
 
@@ -50,7 +50,7 @@ R415 为数学、道德与法治、地理和生物补入 20 个知识点的 37 �
 
 本批 132 项补充材料涉及 146 个教材位置，已对照全部 140 个不同页面的文字。supplementary-pages.csv 记录来源文件哈希、原页依据与需要合读的内容。原页复核与课标直接登记分别统计。新增 5 条语文关联和 3 条跨科关联，涉及从描写中找证据、读流程图和区分观察与转述。
 
-九科共有 150,418 道诊断题，另有 14 道预览例题。全库包含 41,895 个知识点与发展目标、185,839 道诊断题和 73,118 条关联。其余八门普通学科还有 542 个在库点待配。详见[分科覆盖表](content/standards/STATUS.md)。
+九科共有 150,500 道诊断题，另有 14 道预览例题。全库包含 41,895 个知识点与发展目标、185,921 道诊断题和 73,118 条关联。其余八门普通学科还有 542 个在库点待配。详见[分科覆盖表](content/standards/STATUS.md)。
 
 `python tests/export_core_nine.py . core-nine.zip`
 
