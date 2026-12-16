@@ -55,7 +55,12 @@ for n, subject in zip('chinese math english physics chemistry biology history ge
                 if prompt.lstrip().startswith(('=', '+', '-', '@')):
                     prompt = "'" + prompt
                 details.append([key, qt[question], question, prompt])
-            for a in sorted(set(e.get('topics', [])) | set(groups)):
+            if len(e['questions']) != len(set(e['questions'])):
+                raise ValueError(f'{key}: repeated question in one learning outcome')
+            if 'topics' in e and set(e['topics']) != set(groups):
+                difference = sorted(set(e['topics']) ^ set(groups))
+                raise ValueError(f'{key}: topic and question evidence disagree: {difference}')
+            for a in sorted(groups):
                 assert t[a]['subject'] == subject, (a, subject)
                 direct[a].append(key)
                 records.append([key, code, e['section'], e['outcome'], a, t[a]['title'], '是' if a in e.get('topics', []) else '否', len(groups[a])])
