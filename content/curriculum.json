@@ -757,6 +757,21 @@
             "math.integer-axis.q6",
             "math.integer-axis.q7"
           ]
+        },
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "初中",
+          "unit": "第1章 有理数",
+          "chapter": "1.1 有理数的引入 · 第13页 · 两个负数的绝对值和大小",
+          "location": "印刷第 13 页（国家平台第 20 图）。两个负数的绝对值和大小。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/84695cf7-446d-1d28-3285-6b42d31003e6.t/zh-CN/1787020592065/transcode/image/20.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=84695cf7-446d-1d28-3285-6b42d31003e6&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.integer-axis.r388-ma-p13-basic",
+            "math.integer-axis.r388-ma-p13-transfer"
+          ]
         }
       ]
     },
@@ -1596,6 +1611,19 @@
           "diagnostic_questions": [
             "english.timeline-past.q1",
             "english.timeline-past.pep9lower-source-p45-transfer"
+          ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "Unit 3 Then and now · 原创拓展",
+          "chapter": "Unit 3 Then and now · 原创拓展 · 用过去时串起经历",
+          "location": "原创拓展练习，题中提供全部材料。关联主题为“用时间词建立过去叙事”，未核实对应原页。",
+          "diagnostic_questions": [
+            "english.timeline-past.supplement-386-12-basic",
+            "english.timeline-past.supplement-386-12-transfer"
           ]
         }
       ]
@@ -4595,6 +4623,570 @@
       "unlocks": "it.trace-independent-confirmation-before-sharing-a-claim",
       "strength": "helpful",
       "reason": "先确定图片或通知的最早可查出处，再把同源转发归为一组，判断手上的几条记录到底有几份独立证据。"
+    },
+    {
+      "prerequisite": "math.reduce-fractions",
+      "unlocks": "chemistry.reduce-a-crystal-composition-ratio-after-counting-each-labelled-site",
+      "strength": "helpful",
+      "reason": "约分可以保持数量关系，适合把晶胞分摊后的两类粒子数写成最简组成比。"
+    },
+    {
+      "prerequisite": "science.control-variables",
+      "unlocks": "pe.check-same-start-when-comparing-quick-effort",
+      "strength": "helpful",
+      "reason": "辨认公平比较中应保持一致的条件，可以为短时输出筛选起始条件相同的记录。"
+    },
+    {
+      "prerequisite": "physics.scalars-speed",
+      "unlocks": "pe.roller-skating-level-4-officiating",
+      "strength": "helpful",
+      "reason": "由分段路程和用时算出全程平均速度，有助于复核轮滑成绩，同时明确速度不能证明是否接触。"
+    },
+    {
+      "prerequisite": "civics.private-info",
+      "unlocks": "it.encrypted-file-and-key-separation",
+      "strength": "helpful",
+      "reason": "划定个人信息的分享范围后，还要检查文件和解密凭据的接收范围是否都符合约定。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "it.senior-classify-network-scope-independently-of-access-or-medium",
+      "strength": "helpful",
+      "reason": "通过比例尺求两点实际间距，可以给网络覆盖跨度提供依据，并排除接入方式对范围判断的干扰。"
+    },
+    {
+      "prerequisite": "civics.private-info",
+      "unlocks": "science.junior-adolescent-health-privacy",
+      "strength": "helpful",
+      "reason": "按信息敏感程度确定分享范围，有助于讨论成长差异时避免把个人健康资料公开。"
+    },
+    {
+      "prerequisite": "chinese.claim-evidence",
+      "unlocks": "history.japan-meiji-institution",
+      "strength": "helpful",
+      "reason": "判断材料是否支持观点时特别检查“只”的范围，可以用不同领域的改革措施修正对明治维新的单一解释。"
+    },
+    {
+      "prerequisite": "physics.mass-per-volume",
+      "unlocks": "math.bnu-r2-solid-fill-fraction",
+      "strength": "helpful",
+      "reason": "计算密度要先确定实际占据的体积，倒圆锥中不能把高度比例直接当成体积比例。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.check-an-idealized-rectangular-load-against-both-sides-of-an-arch",
+      "strength": "helpful",
+      "reason": "统一图上距离和模型实际距离后，才能用中心偏移与半宽确定两个顶角，逐处核对拱形的高度限制。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.analytic-classify-two-coordinatized-circles-after-extracting-centers-and-radii-and-checking-degenerate-input",
+      "strength": "helpful",
+      "reason": "比例尺换算要求先找对地图上的测距端点。把服务圈方程配方，才可用圆心而非圆周测站距，并判定服务边界的接触方式。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.bnu-eight-lower-inner",
+      "strength": "helpful",
+      "reason": "利用中点关系得到图上总长，再统一厘米与米进行比例尺换算。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.identify-a-triangle-midsegment-by-two-side-midpoints-and-distinguish-medians",
+      "strength": "helpful",
+      "reason": "地图测距前要确认所量线段的两个端点，区分中位线和中线能避免把错误的图上长度带入比例尺。"
+    },
+    {
+      "prerequisite": "physics.pressure-contact",
+      "unlocks": "math.pair-the-crossing-diagonal-triangles-in-a-trapezoid-and-propagate-the-base-ratio",
+      "strength": "helpful",
+      "reason": "压强比较需要的是受力面积之比，对角线分出的相似三角形提供边长比，须先平方。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.bnu-r2-vec-inverse",
+      "strength": "helpful",
+      "reason": "地图长度和实地长度先要放到同一尺度，才能用三边关系反算角并用最长边复核。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.compute-area-from-three-sides-with-the-semiperimeter",
+      "strength": "helpful",
+      "reason": "读地图时长度和面积的换算倍率不同。三条图上边长先确定三角形面积，再按比例尺的平方换算。"
+    },
+    {
+      "prerequisite": "physics.buoyancy",
+      "unlocks": "math.space-circumscribe-a-sphere-about-a-right-triangular-prism",
+      "strength": "helpful",
+      "reason": "浮力判断需要的是球形外壳排开水的体积，先由内接棱柱的外心和半高确定球半径，不能把柱体积当作排水体积。"
+    },
+    {
+      "prerequisite": "physics.displaced-volume",
+      "unlocks": "math.space-find-a-hemisphere-radius-from-a-cube-on-its-base",
+      "strength": "helpful",
+      "reason": "排液体积取决于实际浸入部分。先从半球中心到方块顶点的距离反求棱长，才能排除透明罩体积的干扰。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.vector-classify-triangle-angles-by-the-largest-side-square",
+      "strength": "helpful",
+      "reason": "先用统一比例尺把图距换为同一单位的实距，再比较最长边平方与另两边平方和，可判断站点布局中的最大角。"
+    },
+    {
+      "prerequisite": "physics.scalars-speed",
+      "unlocks": "math.diff-use-the-quotient-rule-with-the-correct-numerator-order-and-original-nonzero-denominator",
+      "strength": "helpful",
+      "reason": "先分清累计路程和对应时间，才能确定商法则中的分子次序，避免把平均速率当瞬时速度。"
+    },
+    {
+      "prerequisite": "math.cuboid-volume-interior-dimensions-capacity",
+      "unlocks": "physics.mass-per-volume",
+      "strength": "helpful",
+      "reason": "把盒内尺寸相乘得到的容量作为盛满时液体的体积，再按单位体积质量比较两份液体。"
+    },
+    {
+      "prerequisite": "math.triangular-prism-net-match-lateral-edges-and-two-ends",
+      "unlocks": "physics.pressure-contact",
+      "strength": "helpful",
+      "reason": "从展开图核准每块侧面与底边的配对，才能把平放时实际接触的那一块面积代入压强计算。"
+    },
+    {
+      "prerequisite": "math.pep6b-stacked-volume",
+      "unlocks": "physics.displaced-volume",
+      "strength": "helpful",
+      "reason": "把共用底面作为分段标记，根据水面位置决定组合体中究竟哪几部分计入排液体积。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-spill-water",
+      "unlocks": "physics.displaced-volume",
+      "strength": "helpful",
+      "reason": "把未满空间和外溢量合起来还原液面以下被占据的空间，才能由收集到的水量推断实际排液量。"
+    },
+    {
+      "prerequisite": "math.pep5a-step-perimeter",
+      "unlocks": "geography.map-scale",
+      "strength": "helpful",
+      "reason": "平移台阶边可保留原路线总长，再逐类按线性比例尺换算，避免用直线距离替代围栏长度。"
+    },
+    {
+      "prerequisite": "math.pep5a-corner-cut",
+      "unlocks": "physics.pressure-contact",
+      "strength": "helpful",
+      "reason": "从完整底面扣去中点连线截掉的角，再把剩余面积作为压力相同条件下计算压强的分母。"
+    },
+    {
+      "prerequisite": "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square",
+      "unlocks": "physics.pressure-contact",
+      "strength": "helpful",
+      "reason": "内外两个正方形共用圆的直径作不同的长度基准，先辨认实际接触面积才能用压力计算压强。"
+    },
+    {
+      "prerequisite": "math.pep6b-scale-edges",
+      "unlocks": "geography.map-scale",
+      "strength": "helpful",
+      "reason": "对应边缩放倍数一致时，两条互相垂直的路线才能沿用同一换算比例。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-cone-share",
+      "unlocks": "physics.buoyancy",
+      "strength": "helpful",
+      "reason": "完全浸没时排水体积等于物体体积，等底等高的体积比由此转为浮力比。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-share-pack",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "从固定的成分比还原各自质量，再把分母换成总质量，才能得到质量分数。"
+    },
+    {
+      "prerequisite": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+      "unlocks": "physics.scalars-speed",
+      "strength": "helpful",
+      "reason": "先把踏圈数通过齿数比换成车轮圈数，再用对应路程与实际用时求速度。"
+    },
+    {
+      "prerequisite": "math.pep6b-cup-room",
+      "unlocks": "physics.mass-per-volume",
+      "strength": "helpful",
+      "reason": "用内径和有效深度还原被测液体体积，可以避开杯壁厚度对密度计算的干扰。"
+    },
+    {
+      "prerequisite": "math.pep6b-cylinder-conserve",
+      "unlocks": "physics.displaced-volume",
+      "strength": "helpful",
+      "reason": "从守恒的总体积恢复高度，再截取浸水部分，能分清材料总体积与实际排水量。"
+    },
+    {
+      "prerequisite": "math.identify-radius-and-height-from-the-chosen-rotation-axis-of-a-rectangle",
+      "unlocks": "physics.mass-per-volume",
+      "strength": "helpful",
+      "reason": "找准旋转轴才能辨别哪个尺寸要平方，进而用同种材料的质量比检验体积比。"
+    },
+    {
+      "prerequisite": "math.pep6b-cone-height",
+      "unlocks": "geography.contour-slope",
+      "strength": "helpful",
+      "reason": "先区别竖直高度、水平距离与斜长，能解释等高线疏密反映的是怎样的坡度差异。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-clear",
+      "unlocks": "physics.scalars-speed",
+      "strength": "helpful",
+      "reason": "去分母时休息时间也要同乘公倍数，否则总时间会与平均速度使用的时间范围不符。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-numerator",
+      "unlocks": "physics.mass-per-volume",
+      "strength": "helpful",
+      "reason": "密度公式中的分子是两次称量结果的差，两项必须作为整体参与除法。"
+    },
+    {
+      "prerequisite": "math.fixed-radius-cone-increment",
+      "unlocks": "physics.displaced-volume",
+      "strength": "helpful",
+      "reason": "固定底面积后高度差与体积差成正比，完全浸没时可用排水量复核。"
+    },
+    {
+      "prerequisite": "math.translate-polynomial-into-a-cell-formula",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "先明确质量分数分母包含的两项，再检查公式引用的是哪两格。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-divide",
+      "unlocks": "physics.acceleration-direction",
+      "strength": "helpful",
+      "reason": "用有符号的商乘回时间，能检查是否把减速误写成正向加速。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-perimeters",
+      "unlocks": "physics.pressure-contact",
+      "strength": "helpful",
+      "reason": "周长不变不代表支承面积相同，压强比较必须重新计算每种围法的面积。"
+    },
+    {
+      "prerequisite": "math.track-area-after-successive-paper-halvings",
+      "unlocks": "physics.mass-per-volume",
+      "strength": "helpful",
+      "reason": "连续对半的面积变化能解释同种均匀材料的质量为什么随体积一起变，而单位体积的质量不变。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-zero-test",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "先把溶质与全部液体质量分别放入分子和分母，再用分式为零的两个条件区分没有溶质和没有样品。"
+    },
+    {
+      "prerequisite": "math.interpret-cleared-rational-equation-as-identity-or-contradiction-on-domain",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "先确认质量分数的分母包含全部溶液，再区分对所有允许质量成立的等式与只在分母为零时才可能成立的等式。"
+    },
+    {
+      "prerequisite": "civics.revise-an-idea-using-observations",
+      "unlocks": "civics.separate-an-explanation-from-observation-in-science-history",
+      "strength": "helpful",
+      "reason": "先拿观察记录核对一个想法，再读科学史时就能分清哪些话记下了当时看到的现象，哪些话是研究者据此提出的解释。"
+    },
+    {
+      "prerequisite": "civics.read-four-development-graphs-without-ranking-unlike-raw-units",
+      "unlocks": "civics.assess-development-quality-with-comparable-indicators",
+      "strength": "helpful",
+      "reason": "把四张图的年份对齐并标出各自单位，才能分辨哪一项只反映规模变化，评价发展质量时还缺哪些资源投入或受益群体资料。"
+    },
+    {
+      "prerequisite": "civics.connect-a-middle-school-goal-to-a-checkable-near-term-milestone",
+      "unlocks": "civics.break-a-term-goal-into-weekly-actions",
+      "strength": "helpful",
+      "reason": "先给长远愿望设一个能看出进步的阶段目标，再倒排每周能完成的行动和检查日期，便于发现计划中缺少的步骤。"
+    },
+    {
+      "prerequisite": "civics.commitment-communicate",
+      "unlocks": "civics.keep-a-first-short-term-agreement-under-a-later-incentive",
+      "strength": "helpful",
+      "reason": "学会向原约定对象说明变动并商量补救，再遇到更有吸引力的新邀请时，就知道先查时间是否冲突、原约定能否协商调整。"
+    },
+    {
+      "prerequisite": "civics.capture-reflection-at-a-fixed-time-and-check-the-same-change-later",
+      "unlocks": "civics.review-a-routine-from-health-records",
+      "strength": "helpful",
+      "reason": "把下一次复盘的日期和准备改变的一项做法写清楚，才方便把调整前后的作息记录与次日状态逐一对照。"
+    },
+    {
+      "prerequisite": "civics.separate-a-teacher-s-observed-action-from-a-possible-reason",
+      "unlocks": "civics.recognize-the-work-behind-a-lesson",
+      "strength": "helpful",
+      "reason": "把亲眼看到的批改、询问和提醒同对老师用意的猜测分开，便能用具体工作说明不同老师怎样帮助学生。"
+    },
+    {
+      "prerequisite": "civics.trace-different-workers-in-one-service",
+      "unlocks": "civics.write-a-specific-thank-you-for-a-school-staff-member-s-contribution",
+      "strength": "helpful",
+      "reason": "先沿一项校园服务找出各岗位分别完成的工作，感谢卡上就能准确写出收卡人做了哪一步、给谁带来什么帮助。"
+    },
+    {
+      "prerequisite": "english.pep-starting-line-g2l-restore-an-initial-letter-in-an-a-to-d-word",
+      "unlocks": "english.short-vowel-decoding",
+      "strength": "helpful",
+      "reason": "听熟词补出词首字母时先把起始音和字形对上，再拼读 cat 和 cot 这类短词，就能保留相同的首尾辅音，专心辨认中间元音。"
+    },
+    {
+      "prerequisite": "geography.classify-reserves-by-the-main-protection-object",
+      "unlocks": "geography.protected-area-network-core-buffer-and-ecological-processes",
+      "strength": "helpful",
+      "reason": "先辨认保护区重点保护的是哪种生物、生态系统或自然遗迹，才能判断划界时应追踪动物移动路线、水源联系还是遗迹分布。"
+    },
+    {
+      "prerequisite": "geography.china-marine-resources-spatial-overlap-and-conservation",
+      "unlocks": "geography.read-aquaculture-choices-on-two-qualitative-axes",
+      "strength": "helpful",
+      "reason": "在海图上找出养殖空间与敏感海域的重叠，能为养殖和保护的争论提供依据。要判断能否保障消费，还需另查供应量与需求量。"
+    },
+    {
+      "prerequisite": "geography.industrial-waste",
+      "unlocks": "geography.environment-problem-source-pathway-receptor-and-scale",
+      "strength": "helpful",
+      "reason": "先追踪排放物进入了水体、空气还是土壤，再沿相应的输送路径寻找受影响对象，避免把发现污染的位置直接当成源头。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "strength": "helpful",
+      "reason": "理解图上一个长度单位对应多少个相同的实地单位，才能检查量图时的厘米与题目要求的千米应在哪一步换算。"
+    },
+    {
+      "prerequisite": "history.oracle-bones-limit",
+      "unlocks": "history.distinguish-a-modern-museum-display-from-the-artifacts-it-groups",
+      "strength": "helpful",
+      "reason": "读甲骨文字时先限定一条记载能回答的问题，参观六朝展览时也可逐件查验器物或石刻能证明什么，避免把现代展陈分组当作古代人的分类。"
+    },
+    {
+      "prerequisite": "math.number-pattern-consecutive-and-parity-symbols",
+      "unlocks": "math.check-connectedness-and-odd-degrees-before-selecting-an-edge-once-trail",
+      "strength": "helpful",
+      "reason": "用偶数表示成对的进出边、用奇数表示配对后还多一条边，就能解释为什么先确认连通后，要把仅有的两个奇度顶点分别安排在一笔走的两端。"
+    },
+    {
+      "prerequisite": "biology.bnu-seven-lower-folio-89",
+      "unlocks": "biology.reflex-arc-order-and-broken-link",
+      "strength": "helpful",
+      "reason": "在反射弧图中先标出信号从感受器到效应器的先后顺序，再沿箭头检查中断点之后哪些环节收不到信号，才能解释特定反射为何缺失。"
+    },
+    {
+      "prerequisite": "biology.check-a-protective-color-against-the-background-actually-recorded",
+      "unlocks": "biology.adaptation-selection-variation",
+      "strength": "helpful",
+      "reason": "同一种体色在不同背景中的显眼程度可能相反。先说清体色与背景的关系，再检查性状能否遗传、留下后代的机会是否不同，避免仅凭隐蔽效果断定种群已发生演变。"
+    },
+    {
+      "prerequisite": "biology.show-a-city-ecosystems-external-supply-as-a-boundary-crossing",
+      "unlocks": "biology.biosphere-boundaries-and-connected-systems",
+      "strength": "helpful",
+      "reason": "沿城市食物或水的来源箭头追到系统边界外，能具体说明一个生态系统如何依赖另一个，再据此解释局部变化为什么可能影响生物圈中的其他地区。"
+    },
+    {
+      "prerequisite": "chemistry.repair-an-all-metals-claim-with-one-documented-counterexample",
+      "unlocks": "chemistry.select-an-alloy-by-comparing-measured-properties-with-service-limits",
+      "strength": "helpful",
+      "reason": "用不同金属导电能力的记录反驳“性质都一样”，再把纯金属与合金的导电性、强度等逐项对照用途要求，才能判断哪些材料真正合适。"
+    },
+    {
+      "prerequisite": "chemistry.evaluate-metal-recovery-with-stream-purity-yield-and-contamination",
+      "unlocks": "chemistry.check-the-population-and-year-before-combining-waste-charts",
+      "strength": "helpful",
+      "reason": "比较回收率和纯度时要先标出各自分母对应哪一批物料。读垃圾组成图时沿用这个检查，核对分类占比和清运总量的对象与年份是否一致，再估算分类质量。"
+    },
+    {
+      "prerequisite": "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators",
+      "unlocks": "chemistry.interpret-crust-element-mass-shares-at-the-reported-scale",
+      "strength": "helpful",
+      "reason": "读元素质量分数时先辨清分母是纯物质还是整份样品。迁移到地壳组成图，要把各扇区对应到同一地壳总质量，不能把整体均值直接套给一块岩石。"
+    },
+    {
+      "prerequisite": "physics.test-a-common-source-parameter-pair-against-two-recorded-operating-states",
+      "unlocks": "physics.recover-emf-and-internal-resistance-from-intercept-and-negative-slope-of-terminal-data",
+      "strength": "helpful",
+      "reason": "先核对两组电流和端电压记录能否共用同一组电源参数，再把同一线性模型下的记录画在图上，才能把纵截距解释为电动势、把斜率的相反数解释为内阻。"
+    },
+    {
+      "prerequisite": "physics.recompute-the-incidence-angle-from-the-local-normal-on-a-turned-interface",
+      "unlocks": "physics.refraction-air-water",
+      "strength": "helpful",
+      "reason": "先过入射点画出垂直于界面的法线，把光线与界面的夹角换成与法线的夹角，再按空气与水的先后顺序比较两侧角度，判断折射光靠近还是远离法线。"
+    },
+    {
+      "prerequisite": "chinese.select-a-verified-moment-for-a-news-feature",
+      "unlocks": "chinese.yuan-longping-follow-observation-and-repeated-checks-in-a-profile",
+      "strength": "helpful",
+      "reason": "从核实过的采访记录中选出田间发现的瞬间，再补上后续比较和验证的经过，才能说明人物通讯怎样用一连串行动表现科研态度。"
+    },
+    {
+      "prerequisite": "chinese.sequence-a-scientific-discovery-by-claim-and-check",
+      "unlocks": "chinese.read-an-exploration-account-as-sequence-evidence-and-reflection",
+      "strength": "helpful",
+      "reason": "把表示时间先后的箭头和表示证据支持的箭头分开，就能在探险纪实中辨出途中实见的现象和事后补出的解释。"
+    },
+    {
+      "prerequisite": "chinese.test-an-interpretation-of-authorial-purpose-against-the-work",
+      "unlocks": "chinese.marquez-macondo-link-insomnia-to-collective-memory",
+      "strength": "helpful",
+      "reason": "先核对情节次序和措辞，再读马孔多居民从标出物名到补写用途的变化，可以用文本说明遗忘怎样影响共同生活，也能避免把自己的解释当成作者自述。"
+    },
+    {
+      "prerequisite": "chinese.adapt-a-literary-technique-after-comparing-reader-experience",
+      "unlocks": "chinese.microfiction-build-a-small-scene-with-an-earned-turn",
+      "strength": "helpful",
+      "reason": "借鉴小说中初读不起眼的细节，请同伴读完转折后指出能回查的伏笔，便能据其反馈调整集中场景里的提示分量。"
+    },
+    {
+      "prerequisite": "chinese.summarize-a-main-claim-with-its-qualification",
+      "unlocks": "chinese.guan-zengjian-astronomy-dispute-use-predictions-and-historical-tests",
+      "strength": "helpful",
+      "reason": "概括天文模型时保留观测对象、时代和工具的限制，才能说清一次历史验证检验了哪条预测、又有哪些主张仍待核实。"
+    },
+    {
+      "prerequisite": "chinese.verse-imagine-specific-scene",
+      "unlocks": "chinese.five-four-two-upper-monthly-flowers",
+      "strength": "helpful",
+      "reason": "先把儿歌里花儿的动作想成看得见的样子，再找对应的月份，就能说清哪种花在什么时候有了怎样的变化。"
+    },
+    {
+      "prerequisite": "chinese.separate-a-small-local-problem-from-an-opinion-and-propose-a-check",
+      "unlocks": "chinese.choose-evidence-to-settle-a-classroom-proposal",
+      "strength": "helpful",
+      "reason": "说清小事带来的影响和想试的办法，能帮助小组决定该在哪个时段观察、记录什么，给改进建议找到依据。"
+    },
+    {
+      "prerequisite": "chinese.recommend-an-object-by-matching-a-feature-to-a-need",
+      "unlocks": "chinese.keep-both-effects-of-one-design-in-a-paired-sentence",
+      "strength": "helpful",
+      "reason": "能把物件的一个特点和它帮上的忙说清楚，再读介绍设计的两个并列分句，就能逐一核对同一种设计带来了哪两项好处。"
+    },
+    {
+      "prerequisite": "chinese.show-which-object-a-metaphor-describes-in-a-childrens-story",
+      "unlocks": "chinese.compare-personification-metaphor",
+      "strength": "helpful",
+      "reason": "先说清故事里的角色觉得一件东西像什么、哪里像，再检查句子有没有赋予它人的动作或心愿，就能辨别比喻和拟人的写法。"
+    },
+    {
+      "prerequisite": "chinese.extract-an-item-from-an-observed-list-with-its-category",
+      "unlocks": "chinese.write-a-book-sorting-label-with-a-checkable-count",
+      "strength": "helpful",
+      "reason": "先按说得清的用途给词卡分组，遇到一物多用时也坚持同一分法，再给图书角写分类标签和清点册数，就能减少重放漏记。"
+    },
+    {
+      "prerequisite": "chinese.field-question-from-observed-difference",
+      "unlocks": "chinese.tell-a-first-notice-from-a-more-detailed-follow-up",
+      "strength": "helpful",
+      "reason": "把初次观察中没弄明白的差别写成下次要看的问题，回读两次记录时就能指出哪些细节是后来才发现的。"
+    },
+    {
+      "prerequisite": "chinese.fiction-continue-setting",
+      "unlocks": "chinese.use-a-physical-similarity-to-invent-a-new-use",
+      "strength": "helpful",
+      "reason": "续写时先保留原有物件，让它做一件接得上前文的事，再找出它的形状或材料能支持什么新用途，想象就有了可说明的依据。"
+    },
+    {
+      "prerequisite": "chinese.infer-a-character-s-unspoken-thought-from-conversation",
+      "unlocks": "chinese.temperament-action-inference",
+      "strength": "helpful",
+      "reason": "把人物说的话和前后的神态放在一起推测心思，再用另一个动作核实，能让态度判断落在当时的处境里。"
+    },
+    {
+      "prerequisite": "chinese.retell-short-story-event-chain",
+      "unlocks": "chinese.retell-conflicting-requests-in-the-order-they-change",
+      "strength": "helpful",
+      "reason": "按发生顺序讲清使故事转向的几个动作，再把每次改要求和当时的答复记在同一行，复述时就不容易串错轮次。"
+    },
+    {
+      "prerequisite": "chinese.poem-scene-spatial-imagination",
+      "unlocks": "chinese.link-sensory-weather-details-to-a-seasonal-portrait",
+      "strength": "helpful",
+      "reason": "先从诗句里的景物和动静还原画面，再把不同时节的声响、颜色和触感逐项对照，便能用具体词句解释景物特点的变化。"
+    },
+    {
+      "prerequisite": "chinese.connect-main-event-to-feeling-through-detail",
+      "unlocks": "chinese.trace-a-small-decision-to-reciprocal-care-in-a-narrative",
+      "strength": "helpful",
+      "reason": "从主要事件中选出能传达情意的动作，再对照另一方的反应和计划变化，可以说明两个人怎样彼此照顾。"
+    },
+    {
+      "prerequisite": "chinese.choose-original-and-secondary-citation",
+      "unlocks": "chinese.mark-a-historical-work-s-reconstruction-separately-from-a-record",
+      "strength": "helpful",
+      "reason": "先追问记录者是谁、材料经过谁转引，再给纪实作品中的亲历、转述和场景再现分别标注，能指出哪些细节仍须独立核实。"
+    },
+    {
+      "prerequisite": "chinese.identify-a-local-exception-that-limits-a-general-explanation",
+      "unlocks": "chinese.argument-qualifier-strength",
+      "strength": "helpful",
+      "reason": "读清科普段落中例外成立的条件，便能检验把“通常”改成“总是”会漏掉哪种情况，说明限定词如何改变论断强度。"
+    },
+    {
+      "prerequisite": "chinese.cover-index-reading-strategy",
+      "unlocks": "chinese.separate-an-editors-reading-introduction-from-a-labeled-classic-excerpt",
+      "strength": "helpful",
+      "reason": "会用封面查书名、用目录找章回，再循教材节录后的出处回查原书，能分清哪些话出自作品、哪些是编者的导读。"
+    },
+    {
+      "prerequisite": "chinese.separate-a-background-reading-links-first-person-voice-from-the-main-story",
+      "unlocks": "chinese.narrative-perspective",
+      "strength": "helpful",
+      "reason": "先用栏目标记和人称变化辨认阅读链接里新出现的叙述者，再追问这个“我”亲历过什么，便不会把补充材料中的回忆归给正文人物。"
+    },
+    {
+      "prerequisite": "chinese.arrange-stated-past-environments-with-time-words",
+      "unlocks": "chinese.chronological-connectors",
+      "strength": "helpful",
+      "reason": "先找出讲解中标明先后的词，按它们排列场所的几次变化，再用时间连接词写过程，能交代顺序并避免添上原文没有的年份。"
+    },
+    {
+      "prerequisite": "chinese.trace-one-imagined-cloud-outline-from-first-recognition-through-its-changing-parts",
+      "unlocks": "chinese.align-two-landscape-features-with-different-sentences-from-the-same-paragraph-group",
+      "strength": "helpful",
+      "reason": "先追踪马形云从腿伸开到轮廓模糊的顺序，再用表示时间和形体变化的语句举证，避免用颜色多来说明形状变得快。"
+    },
+    {
+      "prerequisite": "chinese.distinguish-several-characters-guesses-about-one-sign-from-what-the-narrator-knows",
+      "unlocks": "chinese.revise-a-readers-interpretation-after-a-late-line-reveals-a-hidden-identity",
+      "strength": "helpful",
+      "reason": "先分清树上各角色看到的迹象和各自的猜测，才能用妈妈最后的称呼检验叙述者原先的判断。"
+    },
+    {
+      "prerequisite": "chinese.match-a-moving-description-to-its-two-observable-features-without-mixing-their-words",
+      "unlocks": "chinese.align-two-landscape-features-with-different-sentences-from-the-same-paragraph-group",
+      "strength": "helpful",
+      "reason": "先把泡泡的光色变化和形状变化分别记录，再读火烧云时也可以给两项特点各找一组证据。"
+    },
+    {
+      "prerequisite": "chinese.read-rhetorical-questions-about-missing-sounds-as-part-of-the-scenes-contrast",
+      "unlocks": "chinese.pair-the-sound-and-sight-of-one-landscape-moment-without-merging-separate-scenes",
+      "strength": "helpful",
+      "reason": "辨认暴风雨前声音的消失，再读云层变暗和雨声出现的片段，能把听觉线索与视觉线索分开。"
+    },
+    {
+      "prerequisite": "chinese.pair-the-sound-and-sight-of-one-landscape-moment-without-merging-separate-scenes",
+      "unlocks": "chinese.interpret-a-landscape-texts-life-like-claim-as-observed-movement-and-change",
+      "strength": "helpful",
+      "reason": "先从雨前、雨中、雨后的变化找出具体景象，解释自然景物为什么显得有生命时就有文字依据。"
+    },
+    {
+      "prerequisite": "chinese.attribute-an-observers-quoted-report-separately-from-the-narrators-direct-record",
+      "unlocks": "english.weather-forecast-versus-weather-report",
+      "strength": "helpful",
+      "reason": "先问消息由谁提供、哪些是亲眼所见，再读英语天气记录时核对时间和信息来源，区分预报与已经发生的天气。"
+    },
+    {
+      "prerequisite": "chinese.turn-a-completed-flowchart-into-a-short-oral-account-with-one-stage-per-step",
+      "unlocks": "math.pep4b-flow",
+      "strength": "helpful",
+      "reason": "先顺着箭头逐格说出每一步的输入和结果，再遇到两条支路汇合的计算流程，就能判断哪些结果要作为整体参加下一步。"
+    },
+    {
+      "prerequisite": "english.plant-care-read-and-do-sequence",
+      "unlocks": "chinese.repair-a-process-paragraph-by-checking-sequence-words-against-an-existing-record",
+      "strength": "helpful",
+      "reason": "读英语照料卡时按动作和先后词复原顺序，再用同样的方法核对习作里的先后词是否与活动记录相符。"
     }
   ],
   "questions": [
@@ -8401,6 +8993,72 @@
       "value": 0.5,
       "tolerance": 0,
       "unit": "倍",
+      "textbook_only": true
+    },
+    {
+      "id": "english.timeline-past.supplement-386-12-basic",
+      "topic": "english.timeline-past",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "Yesterday I ___ a kite and then ___ it in the park. 选出表示先制作后放飞的词组。",
+      "options": [
+        "made / flew",
+        "make / fly",
+        "made / fly"
+      ],
+      "correct": 0,
+      "hint": "Yesterday 限定两个先后发生的动作。",
+      "feedback": "make 和 fly 的过去式分别是 made 和 flew。两个动作都发生在昨天。",
+      "textbook_only": true
+    },
+    {
+      "id": "english.timeline-past.supplement-386-12-transfer",
+      "topic": "english.timeline-past",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "日记时间轴写着 Last Friday: bought seeds. Saturday: planted them. Now: water the plants every morning. 哪句区分了已完成的动作和现在的习惯？",
+      "options": [
+        "I plant the seeds on Saturday. Now I watered the plants every morning.",
+        "I bought the seeds on Saturday. Now I water the plants every morning.",
+        "I planted the seeds on Saturday. Now I water the plants every morning."
+      ],
+      "correct": 2,
+      "hint": "核对周六的动作，再看 now 表示的习惯。",
+      "feedback": "周六已种下种子，用 planted。现在每天早晨浇水，用 water。买种子发生在周五。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.integer-axis.r388-ma-p13-basic",
+      "topic": "math.integer-axis",
+      "transfer": false,
+      "hint": "负数越靠近0越大。",
+      "type": "choice",
+      "prompt": "比较−11与−8，哪个大？",
+      "options": [
+        "一样大",
+        "符号相同不能比",
+        "−11",
+        "−8"
+      ],
+      "correct": 3,
+      "feedback": "8小于11，所以−8在−11右侧。",
+      "textbook_only": true
+    },
+    {
+      "id": "math.integer-axis.r388-ma-p13-transfer",
+      "topic": "math.integer-axis",
+      "transfer": true,
+      "hint": "把0.8化成分数通分。",
+      "type": "choice",
+      "prompt": "甲地为−5/6℃，乙地为−0.8℃。哪里更暖，为什么？",
+      "options": [
+        "甲地，绝对值更大",
+        "两地一样暖",
+        "甲地，分数一定更大",
+        "乙地，绝对值更小"
+      ],
+      "correct": 3,
+      "feedback": "5/6＝25/30，0.8＝24/30。负数中−24/30更大，乙地更暖。",
       "textbook_only": true
     }
   ]

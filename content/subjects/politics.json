@@ -13825,6 +13825,70 @@
       "correct": 1,
       "hint": "把“收到一份材料”和“最终采信它”分别放在证据列。",
       "feedback": "回执证明收到，结论说明才能说明使用什么支持认定。编号可帮助核对说的是哪一件材料。"
+    },
+    {
+      "id": "politics.read-production-adjustment-lag-from-a-dated-price-and-supply-record.r400-it2-basic",
+      "topic": "politics.read-production-adjustment-lag-from-a-dated-price-and-supply-record",
+      "type": "choice",
+      "prompt": "虚构市场日历显示，3 月 1 日纸灯笼价格上升，3 月 4 日厂商决定增产，3 月 18 日新增灯笼到达市场。从作出决定到新增供给到达相隔多少天？",
+      "options": [
+        "3 天",
+        "17 天",
+        "18 天",
+        "14 天"
+      ],
+      "correct": 3,
+      "hint": "计算经过时间，以决定日为起点。",
+      "feedback": "3 月 18 日减去 3 月 4 日相隔 14 天，价格信号出现得更早。",
+      "transfer": false
+    },
+    {
+      "id": "politics.read-production-adjustment-lag-from-a-dated-price-and-supply-record.r400-it2-transfer",
+      "topic": "politics.read-production-adjustment-lag-from-a-dated-price-and-supply-record",
+      "type": "choice",
+      "prompt": "课堂模拟市场中，6 月雨伞涨价，生产者当月决定增产，新增雨伞 8 月才上市。记录没有 8 月的需求量和其他生产者的供货情况。如何评价“8 月伞价必然下降”？",
+      "options": [
+        "新增供给有时滞，届时价格仍难确定",
+        "增产决定一作出，新增雨伞便已上市",
+        "只要新增供给到达，价格就一定下降",
+        "从决定到上市有时滞，价格就必然上涨"
+      ],
+      "correct": 0,
+      "hint": "区分已知的时间顺序与未知的供求变化。",
+      "feedback": "决定和上市相隔约两个月，反映供给调整需要时间。8 月其他供给与需求未给出，无法断言价格走势。",
+      "transfer": true
+    },
+    {
+      "id": "politics.compare-output-per-labour-hour-and-labour-time-per-unit.r400-it2-basic",
+      "topic": "politics.compare-output-per-labour-hour-and-labour-time-per-unit",
+      "type": "choice",
+      "prompt": "课堂虚构生产表中，一人用 90 分钟完成 45 件同规格、同质量的书签。平均每小时产量和平均每件用时分别是多少？",
+      "options": [
+        "每小时 30 件，每件 2 分钟",
+        "每小时 45 件，每件 2 分钟",
+        "每小时 30 件，每件 3 分钟",
+        "每小时 90 件，每件半分钟"
+      ],
+      "correct": 0,
+      "hint": "先将总时间换算成小时，再分别计算两个比值。",
+      "feedback": "90 分钟等于 1.5 小时，45 除以 1.5 得每小时 30 件，90 除以 45 得每件 2 分钟。",
+      "transfer": false
+    },
+    {
+      "id": "politics.compare-output-per-labour-hour-and-labour-time-per-unit.r400-it2-transfer",
+      "topic": "politics.compare-output-per-labour-hour-and-labour-time-per-unit",
+      "type": "choice",
+      "prompt": "虚构课堂记录中，甲组用 6 人时完成 144 件产品，乙组用 4 人时完成 120 件同规格同质量产品。哪项比较正确？",
+      "options": [
+        "甲组每人时多产 6 件，每件少用 0.5 人分",
+        "乙组每人时多产 24 件，每件多用 1 人分",
+        "甲组总产量较大，每人时也多产 24 件",
+        "乙组每人时多产 6 件，每件少用 0.5 人分"
+      ],
+      "correct": 3,
+      "hint": "分别用各组总劳动时间作分母，再比较每件耗时。",
+      "feedback": "甲组每人时 24 件，每件耗 2.5 人分。乙组每人时 30 件，每件耗 2 人分。乙组单位时间多产 6 件，单件少用 0.5 人分。",
+      "transfer": true
     }
   ]
 }

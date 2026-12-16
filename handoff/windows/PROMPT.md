@@ -1,5 +1,7 @@
 # 复制给 Windows Codex
 
+R420 交付限九科，其他学科暂缓。先核对当前分支的覆盖表与测试结果。以下按批次记录既有工作。
+
 历史、地理两册学生书和一册体育教师用书增加44项原页选练、88道新题。高中历史可比较大学就职演说与办学记录，七上地理可用校园平面图估算绿地面积。体育提供22组规则与课堂观察练习，其中21个在库知识点首次配齐同页题组。 [统编高中历史选必3](../../content/textbooks/history-senior-cultural-exchange.md) · [人教七上地理](../../content/textbooks/geography-junior-pep-seven-upper.md) · [沪教五四制新兴体育教师用书](../../content/textbooks/physical-education-shanghai-emerging-sports.md)
 
 上一批五册教材增加29项原页选练，使用58道不同的题，其中48道为新编。译林八上、八下英语都已配齐本册登记点。高中生物可从塞罕坝资料分别读出覆盖率与树种组成，粤教高一物理可用纸带两侧的点距估计某个时刻的速度。 [译林八上英语](../../content/textbooks/english-junior-yilin-grade8.md) · [人教生物学选必2《生物与环境》](../../content/textbooks/biology-senior-pep-organisms-environment.md) · [粤教高中物理必修第一册](../../content/textbooks/physics-senior-guangdong-motion.md)
@@ -94,7 +96,7 @@
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 25,738 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 664 个在库点待配，其中艺术有 222 个，科学有 59 个，信息科技有 108 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 25,822 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 100 个缺口。其余八门普通学科有 542 个在库点待配，其中艺术有 188 个，科学有 33 个，信息科技有 72 个。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
 英语、物理、生物、道德与法治增加 433 个选练入口。英语读职业对话，区分同伴的猜测和本人想做的工作。物理比较光和声音的传播条件，判断哪种信号可以穿过真空。生物学从投篮动作出发，解释氧怎样到达正在运动的肌肉。道德与法治改写一则虚构的保护故事，判断哪些做法值得介绍、哪些个人信息应当隐去。新增 405 个知识点、866 道诊断题和 810 条图谱关系，其中 405 条跨学科。 [闽教版英语六年级下册（三年级起点）](../../content/textbooks/english-fujian-six-lower-page-practice.md) · [教科版物理八年级上册](../../content/textbooks/physics-jiaoke-eight-upper-page-practice.md) · [北师大版生物学七年级下册](../../content/textbooks/biology-bnu-seven-lower-page-practice.md) · [统编版道德与法治六年级下册（五四学制）](../../content/textbooks/civics-five-four-six-lower-page-guide.md)
 

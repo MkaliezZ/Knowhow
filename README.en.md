@@ -2,15 +2,259 @@
 
 [简体中文](README.md) · English
 
+## R420 · Nine-subject paths
+
+The nine-subject graph covers Chinese, math, English, physics, chemistry, biology, history, geography and civics. All 25,822 registered topics have questions and same-subject links. Using only the 48,645 internal links, each topic reaches another subject within four steps. Reverse traversal is marked explicitly. This check does not establish textbook edition completeness.
+
+R412 adds outcomes.csv with 4,362 registered learning outcomes and their question counts. In standards-review.csv, 7,498 topics are explicitly referenced by topic or question. Nearby paths are suggestions for review only.
+
+43 new same-subject links connect 388 previously isolated topics to paths toward registered outcomes.
+
+Filter outcome-questions.csv by outcome and topic ID to review 84,852 mappings to 63,238 distinct question prompts. A question can support multiple outcomes.
+
+R415 adds 37 questions across 20 topics in math, civics, geography and biology. See evidence-review.csv for the rationale. The 132 supplementary mappings awaiting review are excluded from direct coverage.
+
+32 Chinese topics now link to their curriculum sections with one basic question and one transfer question each. Preparatory practice for whole-book reading still requires classroom observation.
+
+All 140 distinct pages for the 132 supplementary items were checked against their text. See supplementary-pages.csv for 146 textbook placements, source hashes and notes on adjacent pages. Page review is counted separately from direct standards alignment. Five new Chinese links and three cross-subject links cover descriptive evidence, flowcharts and reported observations.
+
+The nine subjects have 150,396 diagnostic questions and 14 separate preview examples. The full catalog contains 41,895 topics and developmental goals, 185,817 diagnostic questions and 73,013 links. See the [coverage tables](content/standards/STATUS.md).
+
+`python tests/export_core_nine.py . core-nine.zip`
+
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
-## Current coverage
+## R410 Applying mathematics in grades 9–12
 
-The catalog has 41,811 knowledge points and developmental goals, 180,147 diagnostic questions, and 69,444 links across 23 domains. Of those links, 21,810 connect different subjects. The nine priority subjects have 100 registered topic and volume placements still awaiting paired questions.
+[249 worked exercises in Chinese](content/textbooks/cross-subject-practice-r410.md) connect 56 grade 9 and 193 senior high mathematics topics to other subjects. Among the same 25,822 topics in the nine-subject graph, 325 now have shorter routes to another subject. All registered core topics now have a route of at most four steps to another core subject. Textbook and curriculum coverage require separate review.
 
-The latest update adds 433 textbook and original-source practice entries in English, physics, biology, and civics. It includes 405 new knowledge points, 866 new diagnostic questions, and 810 graph links, including 405 across subjects. Web sections are verified separately and do not count as printed textbook pages.
+## R409 Applying mathematics in grades 7 and 8
 
-All 25,738 cataloged points in the nine priority subjects have a link within their subject, and 20,649 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
+[163 worked exercises in Chinese](content/textbooks/cross-subject-practice-r409.md) connect 43 grade 7 and 120 grade 8 mathematics topics to other subjects. Among the same 25,822 topics in the nine-subject graph, 205 now have shorter routes to another subject. The number requiring at least five steps fell from 414 to 249. Distance measures graph structure and does not indicate difficulty.
+
+## R408 Chinese and elementary mathematics in context
+
+[118 worked exercises in Chinese](content/textbooks/cross-subject-practice-r408.md) connect 51 Chinese language topics and 67 elementary mathematics topics to other subjects. Among the same 25,822 topics in the nine-subject graph, 136 now have shorter routes to another subject. The number requiring at least five steps fell from 532 to 414. Distance measures graph structure and does not indicate difficulty.
+
+## R407 practice across nine subjects
+
+[107 worked exercises in Chinese](content/textbooks/cross-subject-practice-r407.md) each add a helpful link between two subjects. Among the same 25,822 topics in the nine-subject graph, 146 now have shorter routes to another subject. The number requiring at least five steps fell from 668 to 532. Distance measures graph structure and does not indicate difficulty.
+
+## R407 practice across nine subjects
+
+[107 worked exercises in Chinese](content/textbooks/cross-subject-practice-r407.md) each add a helpful link between two subjects. Among the same 25,822 topics in the nine-subject graph, 146 now have shorter routes to another subject. The number requiring at least five steps fell from 668 to 532. Distance measures graph structure and does not indicate difficulty.
+
+## R406 First textbook references
+
+[Browse by subject and volume](handoff/windows/R406.md). For 60 previously unplaced topics, each page now links to an existing basic and transfer question. Across 17 subjects, 245 registered topics still have no textbook edition, down from 305.
+
+## R405 Mathematics across subjects
+
+[Browse 250 worked exercises](content/textbooks/cross-subject-practice-r405.md). Each new link connects a topic previously at least five steps from another subject to a direct learning partner in the 17-subject graph. These optional links leave diagnostic scores and question pools unchanged.
+
+## R404 Mathematics and Chinese across subjects
+
+[Browse 85 worked exercises](content/textbooks/cross-subject-practice-r404.md). Each new link connects a topic previously at least five steps from another subject to a direct learning partner in the 17-subject graph. These optional links leave diagnostic scores and question pools unchanged.
+
+## R403 Cross-subject practice
+
+[Browse 71 worked exercises](content/textbooks/cross-subject-practice-r403.md). Each new link connects a topic previously at least four steps from another subject to a direct learning partner in the 17-subject graph. These optional links leave diagnostic scores and question pools unchanged.
+
+## R402 Practice by chapter
+
+[Find 101 practice pairs by book and page](handoff/windows/R402.md). Each entry links an existing basic question and a transfer question. Question and graph counts are unchanged. Across 17 subjects, 877 registered topic–edition–volume combinations still lack page-linked practice, down from 973. Five technology topics gained their first textbook placement, leaving 305 topics without a registered edition.
+
+## R401 Reviewing textbook coverage
+
+A topic may have independent practice while still lacking exercises for a particular textbook. The [source inventory](handoff/windows/R401.md#english) separates these cases.
+
+Of 28,327 registered topics across 17 subjects, 310 have no edition listed, 354 have no page-linked practice in any listed volume, and 437 have partial coverage. The remaining 27,226 have page-linked practice in every listed volume. The audit covers only the entries in this catalog.
+
+## R400 Coverage across 17 subjects
+
+Two rooms have separate lighting controls. Both go dark at once. Can a diagram of one room explain the change? [188 classroom tasks](content/textbooks/cross-subject-practice-r400.md) ask students to combine methods from different subjects and explain what evidence is still needed.
+
+This update adds 48 independent questions in information technology, politics and science. The 17 subjects contain 28,327 registered topics, each with basic and transfer questions, a same-subject link and a directed path to or from another subject. [Scope and export](handoff/windows/R400.md)
+
+## Checking coverage across nine core subjects
+
+[Export grade summaries and individual records](handoff/windows/R399.md#english) to compare independent practice, textbook exercises and graph links. All 25,822 registered core topics have independent basic and transfer questions, a same-subject connection and a directed cross-subject path. Of these, 19,979 connect directly to another core subject and 5,843 use intermediate topics.
+
+The audit cannot detect curriculum requirements absent from the catalog, verify textbook pages or assess student mastery.
+
+## R398 Cross-subject practice
+
+A motion record covers just three seconds. Why might the line representing its equation include extra points? [Eight classroom prompts](content/textbooks/cross-subject-practice-r398.md) connect Chinese, English, biology, mathematics and physics with worked explanations.
+
+The new links give 16 more topics a direct cross-subject connection. Of 25,822 registered topics in the nine core subjects, 19,979 now have direct connections. The rest have paths through related topics. [Verification](handoff/windows/R398.md)
+
+## R397 English surveys and evidence
+
+Tom swims every Friday and says he loves chess. Which hobby did he name himself? Students distinguish observations from first-hand statements and reports by classmates.
+
+The [practice index](content/textbooks/independent-r397.md) covers 121 Grade 5, 269 Grade 8 and 142 Grade 9 topics with 1,064 new questions. All 25,822 registered topics in the nine core subjects now have independent basic and transfer questions. Source-page verification and curriculum completeness checks continue. [Scope and verification](handoff/windows/R397.md)
+
+## R396 English practice
+
+Jo starts with a flower lantern in mind, then changes her plan. What will she and Mina make? The listening task asks learners to track who agreed to do what.
+
+The [grade index](content/textbooks/independent-r396.md) covers 308 topics with 616 new questions, including eight that use existing recordings. Across the nine core subjects, 532 registered English topics still lack independent pairs. [Scope and verification](handoff/windows/R396.md)
+
+## R395 History and chemistry practice
+
+What can a pattern tell us about a porcelain vessel? What evidence would we need to trace where it travelled? The [grade index](content/textbooks/independent-r395.md) connects each topic to a related topic and a cross-subject path.
+
+The 404 questions cover 171 history topics and 31 chemistry topics. Among the registered topics in nine core subjects, 840 English topics still lack independent question pairs. [Scope and verification](handoff/windows/R395.md)
+
+## R394 Independent practice across seven subjects
+
+An efficiency display reads 100%, but a device delivers 998 joules of useful work for 1,000 joules of input. How much was lost? The question supplies the data needed to check the rounded figure.
+
+The [practice index and connections](content/textbooks/independent-r394.md) cover 257 topics with 514 new questions. Previously these topics had only textbook-specific practice. Within the nine core subjects, 1,042 registered topics still lack independent pairs, including 840 in English, 171 in history and 31 in chemistry. [Scope and checks](handoff/windows/R394.md)
+
+## R393 English, geography and civics
+
+A reading club opened after two schools met. Did the meeting bring it about? [Four worked examples](content/textbooks/cross-subject-practice-r393.md) use English timelines, geographic data and historical records to distinguish sequence, participation and outcomes.
+
+The [page index](content/textbooks/five-four-r393.md) adds 169 pairs of original questions across 146 topics. Public previews cover second-term English in grade 4 (pages 1–41), geography in grade 7 (4–45), and civics in grades 8 (1–42) and 9 (1–44). [Scope and checks](handoff/windows/R393.md)
+
+## R392 English, geography and physics by page
+
+Does the location of an outfall tell us how cloudy the river is downstream? [Three worked examples](content/textbooks/cross-subject-practice-r392.md) distinguish sensations from readings, temperatures from differences and source locations from measured conditions.
+
+The [page index](content/textbooks/five-four-r392.md) adds 168 pairs of original questions covering 159 topics. Public previews cover grade 4 English (first term, pages 1–40), grade 6 geography (second term, 1–44), and grades 8 and 9 physics (first term, 1–42 each) in the five-four school system. [Scope and checks](handoff/windows/R392.md)
+
+## R391 Reading physics graphs with quadratic functions
+
+If two curves differ by two grid squares at their peaks and troughs, has the whole curve shifted by two squares? [Four worked examples](content/textbooks/cross-subject-practice-r391.md) link variables, square ratios, vertical offsets and attainable maxima to physics.
+
+The [page index](content/textbooks/five-four-r391.md) adds 170 pairs of original questions across 148 topics. The five-four school system previews cover Shanghai mathematics for grades 7 (second term), 8 and 9 (first term), pages 1–42 each, and Shandong Science and Technology biology for grade 6 (second term), pages 1–44. [Scope and checks](handoff/windows/R391.md)
+
+## R390 Mathematics and biology by page
+
+If a higher electricity rate applies only above 100 kWh, how do you check a bill for 110 kWh? [Five worked examples](content/textbooks/cross-subject-practice-r390.md) connect decimal calculations and averages to physics, English and biology.
+
+The [page index](content/textbooks/five-four-r390.md) adds 166 sets with 332 original questions across 161 topics. The four first-semester previews cover Shanghai mathematics in grades 5 and 7 and biology in grade 8 (pages 1–42 each), plus Shandong Science and Technology biology in grade 6 (pages 1–40). [Scope and checks](handoff/windows/R390.md)
+
+## R389 Reading evidence across nine subjects
+
+A meeting had four women among its delegates. The next meeting had six. Did their share rise? Exercise 4 asks students to recover both denominators before interpreting the change.
+
+[130 exercises with worked answers in Chinese](content/textbooks/cross-subject-practice-r389.md) directly connect 260 more topics to another core subject. Of 25,806 core topics, 19,944 have a direct connection and 5,862 follow a path through the same subject. [Selection and verification](handoff/windows/R389.md)
+
+The development branch contains 41,879 topics and developmental goals, 181,825 diagnostic questions and 71,691 links, including 23,986 between subjects. Teacher-led exercises are counted separately.
+
+## R388 Practice for four five-four school system textbooks
+
+Can two places both be 18° from the equator and lie in opposite hemispheres? Students mark two positions the same distance from zero on a number line, then identify the missing information in a latitude reading. [Three worked connections](content/textbooks/cross-subject-practice-r388.md)
+
+The [page index](content/textbooks/five-four-r388.md) adds 168 sets with 336 original questions covering 148 topics. The public previews cover grade 6 mathematics (pages 1–42), grade 3 English (1–40), grade 6 geography (1–44) and grade 9 civics (1–42). All four are first-semester volumes. For grade 6 in these books, select junior secondary school.
+
+The 72 R386 supplementary questions are now restricted to their respective chapters. [Scope and checks](handoff/windows/R388.md)
+
+## R387 Comparing equal time per group with equal time per speaker
+
+Two groups each get twelve minutes. One has three members and the other six. In exercise 24, students work out each speaker’s time and revise the plan to keep the original promise of equal time per person.
+
+[100 new exercises in Chinese](content/textbooks/cross-subject-practice-r387.md) give 200 more topics a direct connection to another core subject. Of 25,803 core topics, 19,680 now have direct links and 6,123 use paths through the same subject. This preview has 41,876 topics and developmental goals, 181,489 diagnostic questions and 71,555 links, including 23,853 across subjects. [Verification notes](handoff/windows/R387.md)
+
+## R386 Supplementary exercises in mathematics, English and biology
+
+Which rope is longer, a blue one measuring 1 m or a red one measuring 90 cm? In set 9, students convert the units and make the comparison in English.
+
+[36 pairs of exercises with hints and learning paths](content/textbooks/supplement-386.md) add 72 original questions across 33 topics. Select the corresponding volume and look for 原创拓展. The 100 outstanding page or source checks across the nine core subjects remain open. [Verification notes](handoff/windows/R386.md)
+
+## R385 One hundred new cross-subject exercises
+
+Feed consumption rose from 400,000 to 450,000 tonnes. Why did its sector in a pie chart get smaller? Exercise 7 asks students to calculate the two angles and explain what happened to total demand.
+
+[100 exercises and worked answers in Chinese](content/textbooks/cross-subject-practice-r385.md) give 200 topics their first direct link to another core subject. Of 25,803 topics across nine core subjects, 19,480 have direct connections and 6,323 reach another subject through a same-subject path. [Grade ranges and verification](handoff/windows/R385.md)
+
+This preview contains 41,876 topics and developmental goals, 181,417 diagnostic questions and 71,455 links, including 23,753 across subjects. The additional exercises are for teacher-led practice and are counted separately.
+
+## R384 Reasoning from partial evidence
+
+[Find 150 pairs by textbook page](content/textbooks/five-four-r384.md) in mathematics (grade 3), English (grade 5), physics (grade 9) and geography (grade 7). Each page offers a basic question and a transfer question.
+
+Can one visible acute angle prove that a triangle is acute? Cover two corners of a set square to find a counterexample. Each of the 20 new math topics connects to a math prerequisite and an application in another subject. [20 worked exercises in Chinese](content/textbooks/cross-subject-practice-r384.md) · [Scope and verification](handoff/windows/R384.md)
+
+This preview includes 41,876 topics and developmental goals, 181,417 diagnostic questions and 71,355 links, including 23,653 across subjects. Practice matches 335 of 989 resource identifiers in the saved core catalog by subject. All four books have partial coverage.
+
+## R383 Interpreting remainders and practicing across four subjects
+
+[Find 141 pairs by textbook page](content/textbooks/five-four-r383.md) in mathematics (grade 2), English (grade 5), biology (grade 7) and civics (grade 8). Three unnumbered English unit openers are located using the contents and adjacent pages.
+
+Each of the 17 new mathematics topics connects to another math topic and to a different subject. For example, a venue admits eight visitors per time slot. With 35 visitors, the remainder means three people need a fifth slot. [17 worked exercises in Chinese](content/textbooks/cross-subject-practice-r383.md) · [Paths and verification](handoff/windows/R383.md)
+
+This preview includes 41,856 topics and developmental goals, 181,117 diagnostic questions and 71,315 links, including 23,633 across subjects. Practice matches 331 of 989 resource identifiers in the saved core catalog by subject. All four books have partial coverage.
+
+## R382 Shopping budgets and pressure estimates
+
+[Find 141 pairs by printed page](content/textbooks/five-four-r382.md) in mathematics (grade 2), English (grade 5), physics (grade 8) and geography (grade 7). Each page has a basic question and a transfer question. All four books have partial coverage.
+
+The 17 new grade 2 math topics each have one link within math and one to another subject. Students can use successive subtraction to check a shopping list, then decide in civics whether a special offer leaves enough for essentials. [17 worked exercises in Chinese](content/textbooks/cross-subject-practice-r382.md) · [Paths and verification](handoff/windows/R382.md)
+
+This preview includes 41,839 topics and developmental goals, 180,835 diagnostic questions and 71,281 links, including 23,616 across subjects. Practice matches 327 of 989 resource identifiers in the saved core catalog by subject. Identifiers do not measure full-book coverage.
+
+## R381 reading clocks and practice in four subjects
+
+[Find 118 pairs by printed page](content/textbooks/five-four-r381.md) in mathematics (grade 1), English (grade 4), biology and civics (grade 7). Each pair consists of a basic question and a transfer question. Coverage is partial in all four books.
+
+The 11 new grade 1 mathematics topics include recognizing the clock hands, reading hours and half hours, and putting events in order. Each has a link within mathematics and a direct link to another core subject. [11 worked exercises in Chinese](content/textbooks/cross-subject-practice-r381.md) [Paths and verification](handoff/windows/R381.md)
+
+This preview includes 41,822 topics and developmental goals, 180,553 diagnostic questions and 71,247 links, including 23,599 across subjects. Practice matches 323 of 989 resource identifiers in the saved core catalog by subject. Identifiers do not measure full-book coverage.
+
+## R380 textbook practice for the five-four curriculum
+
+[Page index in Chinese](content/textbooks/five-four-r380.md) covers selected pages of four books for grades 1 (mathematics), 3 (English), 8 (physics) and 7 (geography). Each of the 85 new entries has a basic question and a transfer question limited to the selected chapter.
+
+A grade 6 topic can now use junior secondary placement when a five-four edition explicitly supplies both grade and stage. The default remains primary school.
+
+The preview includes 41,811 topics and developmental goals, 180,317 diagnostic questions and 71,222 links. Within the saved core catalog, 319 of 989 resource identifiers match practice in the same subject. This does not establish whole-book coverage. For the nine priority subjects, 100 registered topic and volume combinations still lack page-specific practice. [Verification and integration](handoff/windows/R380.md)
+
+## R379 graph preview
+
+[497 worked exercises in Chinese](content/textbooks/cross-subject-practice-r379.md) address the remaining mathematics and Chinese gaps. All 25,738 registered core topics have same-subject links and a directed path to or from a different core subject. Paths may include same-subject steps. This does not establish complete textbook coverage.
+
+Run `python tests/export_graph.py knowhow.zip` at the repository root to export GraphML, core routes and exercise references.
+
+R378 · [223 worked exercises in Chinese](content/textbooks/cross-subject-practice-r378.md)
+
+R377 · [254 worked exercises in Chinese](content/textbooks/cross-subject-practice-r377.md)
+
+R376 · [301 worked mathematics exercises in Chinese](content/textbooks/cross-subject-practice-r376.md)
+
+R375 · [170 worked exercises in Chinese](content/textbooks/cross-subject-practice-r375.md)
+
+R374 · [115 worked exercises in Chinese](content/textbooks/cross-subject-practice-r374.md)
+
+[Graph verification and release handoff](handoff/windows/R379.md)
+
+R373 · [105 worked exercises in Chinese](content/textbooks/cross-subject-practice-r373.md)
+
+R372 · [52 worked exercises in Chinese](content/textbooks/cross-subject-practice-r372.md)
+
+R371 · [42 worked exercises in Chinese](content/textbooks/cross-subject-practice-r371.md)
+
+R370 · [19 exercises with answers in Chinese](content/textbooks/cross-subject-practice-r370.md)
+
+[Edit a class yearbook](content/textbooks/english-civics-yearbook-r369.md) · [Grade 6 English practice index](content/textbooks/english-alternate-practice-r369.md)
+
+In the saved nine-subject directory, 315 of 989 resource IDs match at least one page-specific practice set. Multiple IDs can refer to one book, and a match may cover only part of a book. All 25,738 registered topics in these subjects have a same-subject link. Of these, 21,558 also have a direct link to another subject.
+
+[Eight additional cross-subject exercises](content/textbooks/cross-subject-practice-r368.md)
+
+This branch collects the R348–R379 textbook and graph changes. It contains 41,811 knowledge points and developmental goals, 180,147 diagnostic questions and 71,222 links, including 23,588 across subjects. R369 adds 433 practice entries for English, physics, biology and civic education.
+
+The snapshot has passed offline catalog and graph checks. [Browse 88 guides and validation notes](handoff/windows/R369.md) or [open the verified R356 release](https://github.com/MkaliezZ/Knowhow/tree/be16b09164ec90a771e50133385172d7412fafa0).
+
+## R347 baseline and update history
+
+R347 had 36,821 knowledge points and developmental goals, 167,843 diagnostic questions, and 58,753 links across 23 domains. Of those links, 16,109 connect different subjects. The nine priority subjects have 100 registered topic and volume placements still awaiting paired questions.
+
+The latest update adds 225 textbook and original-source practice entries in English, Chinese, physics, and civics. It includes 168 new knowledge points, 450 new diagnostic questions, and 334 graph links, including 166 across subjects. Web sections are verified separately and do not count as printed textbook pages.
+
+All 20,748 cataloged points in the nine priority subjects have a link within their subject, and 14,777 also have a direct cross-subject link. The coverage ledger tracks the current catalog and remaining work across editions, volumes, and curriculum standards. A volume's page-anchored count includes registered knowledge points with both a foundational and a transfer question on the same source entry. Uncataloged curriculum and textbook material is reviewed against the originals. [Coverage ledger](content/standards/STATUS.md)
 
 ## Run locally
 

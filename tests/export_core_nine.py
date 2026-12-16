@@ -1,0 +1,176 @@
+"""Export the nine core subjects. Run with repository root and output ZIP path."""
+import collections, json, pathlib, re
+P = pathlib.Path
+import itertools, sys, csv, io, zipfile
+root = P(sys.argv[1]) / 'content'
+names = '语文 数学 英语 物理 化学 生物 历史 地理 道德与法治'.split()
+prompts = {}
+qt = {}
+t = {}
+q = collections.Counter()
+previews = collections.Counter()
+links = []
+for f in [root / 'curriculum.json', *sorted((root / 'subjects').glob('*.json'))]:
+    d = json.loads(f.read_bytes())
+    for x in d.get('topics', []):
+        if x['subject'] in names:
+            t[x['id']] = x
+    prompts.update({x['id']: x['prompt'] for x in d.get('questions', []) if 'prompt' in x})
+    qt.update({x['id']: x['topic'] for x in d.get('questions', [])})
+    for question in d.get('questions', []):
+        counts = previews if question.get('preview') else q
+        counts[question['topic']] += 1
+    links.extend(d.get('links', []))
+same = collections.defaultdict(set)
+cross = collections.defaultdict(set)
+for e in links:
+    a, b = (e['prerequisite'], e['unlocks'])
+    if a in t and b in t:
+        g = same if t[a]['subject'] == t[b]['subject'] else cross
+        g[a].add(b)
+        g[b].add(a)
+dist = dict.fromkeys(cross, 0)
+queue = list(dist)
+parent = {}
+for a in queue:
+    for b in sorted(same[a]):
+        if b not in dist:
+            parent[b] = a
+            dist[b] = dist[a] + 1
+            queue.append(b)
+print(len(t), sum((q[a] for a in t)), sum(map(len, same.values())) // 2, sum(map(len, cross.values())) // 2, collections.Counter((dist.get(a) for a in t)), sum((not same[a] for a in t)), sum((not q[a] for a in t)))
+assert set(t) == set(dist) and all((same[a] and q[a] for a in t))
+details = [['条目标识', '知识点编号', '题号', '题干']]
+direct = collections.defaultdict(list)
+records = [['条目标识', '课标来源', '章节', '学习要求', '知识点编号', '知识点', '直接列出知识点', '关联题数']]
+for n, subject in zip('chinese math english physics chemistry biology history geography civics'.split(), names):
+    for code, entries in json.loads((root / 'standards' / (n + '.json')).read_bytes()).items():
+        for i, e in enumerate(entries, 1):
+            key = f'{code}/{i}'
+            groups = collections.defaultdict(list)
+            assert e['questions'] and e['outcome'].strip()
+            for question in e['questions']:
+                groups[qt[question]].append(question)
+                prompt = prompts[question]
+                if prompt.lstrip().startswith(('=', '+', '-', '@')):
+                    prompt = "'" + prompt
+                details.append([key, qt[question], question, prompt])
+            for a in sorted(set(e.get('topics', [])) | set(groups)):
+                assert t[a]['subject'] == subject, (a, subject)
+                direct[a].append(key)
+                records.append([key, code, e['section'], e['outcome'], a, t[a]['title'], '是' if a in e.get('topics', []) else '否', len(groups[a])])
+related = {a: [a] for a in sorted(direct)}
+todo = list(related)
+for a in todo:
+    for b in sorted(same[a]):
+        if b not in related:
+            related[b] = [b] + related[a]
+            todo.append(b)
+print('direct', len(direct), 'reachable', len(related), 'entries', len(set((r[0] for r in records[1:]))))
+review = [['知识点编号', '学科', '知识点', '登记条目', '核查状态', '同科查阅路径（忽略方向）', '仅供核查的邻近条目']]
+for a, x in t.items():
+    path = related.get(a, [])
+    review.append([a, x['subject'], x['title'], ' | '.join(direct.get(a, [])), '直接登记' if a in direct else '待核查' if path else '无同科路径', ' → '.join(path) if len(path) > 1 else '', ' | '.join(direct[path[-1]]) if len(path) > 1 else ''])
+def supplementary_pages(item, key, topic):
+    cited = set(item['questions'])
+    placements = []
+    for edition in topic['editions']:
+        if not cited.issubset(edition.get('diagnostic_questions', [])):
+            continue
+        location = edition['location']
+        reference = edition['reference']
+        paper = re.search(r'第\s*(\d+)\s*页', location)
+        scan = re.search(r'(?:#page=|/image/)(\d+)', reference)
+        if not paper or not scan:
+            raise ValueError(f'Missing textbook page for {topic["id"]}')
+        stated = re.findall(r'(?:平台(?:第|图)?|PDF第?)\s*(\d+)', location)
+        if stated and scan[1] not in stated:
+            raise ValueError(f'Inconsistent scan number for {topic["id"]}')
+        grade = edition['grade']
+        if item['code'] == 'zh-comp-2025':
+            stage = '一二三四'[min((grade - 1) // 2, 3)]
+            if not item['section'].startswith(f'第{stage}学段'):
+                raise ValueError(f'Wrong learning stage for {topic["id"]}')
+        placements.append([key, topic['subject'], topic['id'], topic['title'],
+                           ' | '.join(item['questions']), edition['name'], edition['volume'],
+                           grade, edition['chapter'], paper[1], scan[1], location, reference,
+                           item['section'], item['why']])
+    if not placements:
+        raise ValueError(f'No matching textbook entry for {topic["id"]}')
+    return placements
+
+
+notes = json.loads((root / 'standards' / 'core-nine-page-notes.json').read_bytes())
+pages = [['条目标识','学科','知识点编号','知识点','本次引用题号','版本','册次','年级','章节','印刷页','电子页或平台图号','原定位','原链接','待核课标章节','匹配理由']]
+evidence = [['状态', '条目标识', '课标章节', '学习要求', '知识点编号', '知识点', '原来源', '题号', '题干', '匹配理由']]
+by_section = {}
+for record in records[1:]:
+    by_section[record[1], record[2]] = (record[0], record[3])
+registered = {(k, a, i) for k, a, i, _ in details[1:]}
+for item in json.loads((root / 'standards' / 'core-nine-review.json').read_bytes()):
+    key, outcome = by_section[item['code'], item['section']]
+    topic = item['topic']
+    pending = [qid for qid in item['questions'] if (key, topic, qid) not in registered]
+    if pending:
+        pages.extend(supplementary_pages(dict(item, questions=pending), key, t[topic]))
+    for question in item['questions']:
+        if qt[question] != topic or t[topic]['source'] != item['source']:
+            raise ValueError(f'Invalid source or question for {topic}')
+        status = '已登记' if (key, topic, question) in registered else '补充材料待核查'
+        prompt = prompts[question]
+        if prompt.lstrip().startswith(('=', '+', '-', '@')):
+            prompt = "'" + prompt
+        evidence.append([status, key, item['section'], outcome, topic, t[topic]['title'], item['source'], question, prompt, item['why']])
+pages[0].extend(['原页复核', '来源文件格式', '来源文件SHA256', '原页与练习的关系'])
+for url, note in notes.items():
+    kind = 'PDF' if '#page=' in url else 'JPEG'
+    if (note['kind'] != kind or not re.fullmatch('[a-f0-9]{64}', note['sha256'])
+            or not note['note'].strip()):
+        raise ValueError(f'Invalid page evidence for {url}')
+for row in pages[1:]:
+    note = notes.get(row[12])
+    if note:
+        row.extend(['已核对原页文字', note['kind'], note['sha256'], note['note']])
+    else:
+        row.extend(['仅核对登记位置', '', '', ''])
+out = P(sys.argv[2])
+edges = {}
+for e in links:
+    a, b = (e['prerequisite'], e['unlocks'])
+    if a in t and b in t:
+        assert e['reason'].strip()
+        edges[a, b] = e['reason']
+with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
+
+    def table(name, rows):
+        buf = io.StringIO(newline='')
+        if any(len(str(cell).encode('utf-16-le')) > 65534 for row in rows for cell in row):
+            raise ValueError(f'Cell exceeds spreadsheet limit in {name}')
+        csv.writer(buf).writerows(rows)
+        z.writestr(name, buf.getvalue().encode('utf-8-sig'))
+    table('supplementary-pages.csv', pages)
+    table('evidence-review.csv', evidence)
+    table('outcomes.csv', records)
+    table('outcome-questions.csv', details)
+    table('standards-review.csv', review)
+    table('topics.csv', [['编号', '学科', '年级', '知识点', '学习目标', '诊断题数', '同科邻点', '跨科邻点', '预览例题数']] + [[a, x['subject'], x['grade'], x['title'], x['goal'], q[a], len(same[a]), len(cross[a]), previews[a]] for a, x in t.items()])
+    table('relations.csv', [['先修编号', '后续编号', '先修学科', '后续学科', '先修知识点', '后续知识点', '关系理由']] + [[a, b, t[a]['subject'], t[b]['subject'], t[a]['title'], t[b]['title'], why] for (a, b), why in edges.items()])
+    paths = [['起点编号', '步序', '从', '到', '查阅方向', '出发知识点', '到达知识点', '到达学科', '原先修关系理由']]
+    for start in t:
+        a = start
+        for i in range(dist[start] + 1):
+            b = parent[a] if a in parent else min(cross[a], key=lambda k: ((a, k) not in edges, abs(t[k]['grade'] - t[a]['grade']), k))
+            forward = (a, b) in edges
+            paths.append([start, i + 1, a, b, '顺向' if forward else '逆向回溯', t[a]['title'], t[b]['title'], t[b]['subject'], edges[a, b] if forward else edges[b, a]])
+            a = b
+        assert t[a]['subject'] != t[start]['subject']
+    table('paths.csv', paths)
+    z.writestr('README.txt', '九科知识图谱。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+with zipfile.ZipFile(out) as z:
+    assert z.testzip() is None
+    with z.open('outcome-questions.csv') as stream:
+        rows = csv.reader(io.TextIOWrapper(stream, encoding='utf-8-sig', newline=''))
+        if any(a != b for a, b in itertools.zip_longest(rows, details)):
+            raise ValueError('Question details changed during CSV export')
+    assert len(list(csv.reader(io.StringIO(z.read('topics.csv').decode('utf-8-sig'))))) == len(t) + 1
+print(len(edges), len(paths) - 1)

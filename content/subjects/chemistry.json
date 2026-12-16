@@ -100349,6 +100349,810 @@
       "unlocks": "chemistry.hujiao-nine-upper-folio-202",
       "strength": "helpful",
       "reason": "观察不明样品要选择不直接接触的安全方式。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-artwork",
+      "unlocks": "chemistry.sort-elemental-and-combined-particle-models-by-which-symbols-are-bonded",
+      "reason": "把线段的两个端点配成一组，再看组内元素是否相同，就能区分单质、化合物和混合物的模型。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.percent-original-price",
+      "unlocks": "chemistry.separate-a-visual-concentration-clue-from-a-reported-mass-fraction",
+      "reason": "求溶质质量分数时，要先认清百分数所对照的整体是整份溶液的质量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-angle-sort",
+      "unlocks": "chemistry.classify-a-symbolic-reaction-by-the-particle-types-on-both-sides",
+      "reason": "给图形做双重分类时要分别核对两种特征，给反应分类也要同时看物质种类数和各物质的组成。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.read-density-tables-with-the-given-temperature-and-pressure",
+      "unlocks": "chemistry.identify-the-scope-of-a-saturation-label-when-temperature-or-water-mass-is-omitted",
+      "reason": "查密度表时要核对温度等适用条件，引用饱和记录也要保留温度、溶剂种类和质量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-balance-equal",
+      "unlocks": "chemistry.read-an-abstract-oxygen-bookkeeping-diagram-without-predicting-a-method",
+      "reason": "把前后模型的氧原子总数写成等量关系，再比较各组增减，就能追踪氧的归属变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.read-a-barrier-diagram-by-where-a-path-is-interrupted",
+      "unlocks": "physics.suke9-lower-diagram",
+      "reason": "沿线路逐段检查是否连通的方法，也能用来检查材料截面图中的空隙是否贯穿隔离层。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.evaluate-a-reaction-type-claim-using-both-sides-rather-than-one-substance",
+      "unlocks": "chinese.confidence-counter",
+      "reason": "检验只要出现单质就属于置换的断言时，只需举出有单质却不满足置换定义的一例。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep6b-finish-order",
+      "unlocks": "chemistry.test-a-complete-metal-order-against-each-independent-record",
+      "reason": "把每一条比较结果改写成先后关系，再用候选顺序逐条回查，可以发现遗漏的排序约束。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.eight-upper-sound-pick-a-ruler-test-to-isolate-the-vibrating-length",
+      "unlocks": "chemistry.explain-an-aluminum-passivation-record-using-bulk-composition-and-surface-evidence",
+      "reason": "钢尺比较要只改变伸出长度，判断铝表层膜的作用也要找出只有表层状态不同的两项记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-repeated-letter",
+      "unlocks": "chemistry.extend-the-acyclic-alkane-series-and-check-the-model-assumptions",
+      "reason": "把每个碳原子提供的成键位置和碳碳连接占用的位置分别写成含 n 的式子，可推出开链烷烃通式。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.a-claim-with-its-limits",
+      "unlocks": "chemistry.read-pesticide-or-cleaning-product-labels-by-use-boundary-and-compare-exposure-with-hazard",
+      "reason": "概括标签文字时保留适用对象的限制条件，再把标签与另行记录的接触情况分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-slice-axis",
+      "unlocks": "chemistry.read-a-layered-material-label-without-projecting-the-skin-to-the-core",
+      "reason": "把截面位置对应到材料的具体层次，能判断外表观察是否包含芯材信息。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-select",
+      "unlocks": "chemistry.use-volatility-and-a-flammable-label-to-choose-storage-for-an-organic-product",
+      "reason": "像按多项要求筛选工程材料一样，审核虚构储位表时要逐项匹配标签中的两种标志。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.mean-and-outlier",
+      "unlocks": "chemistry.identify-a-drug-quality-test-endpoint-and-avoid-claiming-an-unmeasured-health-outcome",
+      "reason": "用偏离均值的个体检验平均数能否代表每一份样品，再检查报告是否测过所声称的效果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.signed-addition-net",
+      "unlocks": "chemistry.distinguish-ammonia-and-ammonium-in-aqueous-particle-models",
+      "reason": "把正负电荷按代数和核对，可区分中性分子和带电粒子，并检查图中电荷总数是否守恒。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep6a-fixtures",
+      "unlocks": "chemistry.match-functional-group-tables-by-site-without-reusing-part-of-one-group",
+      "reason": "赛程中同一场比赛不能从两队各数一次，结构表中已经计入完整羧基的片段也要防止重复计数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-vertex",
+      "unlocks": "chemistry.track-the-alkene-double-bond-through-a-two-site-addition-model",
+      "reason": "从线段的公共端点整理连接关系，可以分别核对双键两端在加成模型中各多了什么、少了什么。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.allow-repeat-labels-when-simulating-a-within-batch-collision",
+      "unlocks": "chemistry.identify-substitution-by-mapping-a-replaced-atom-group-without-changing-the-carbon-skeleton",
+      "reason": "同一种原子出现多次时给每个原子保留独立编号，便于追踪取代前后是哪一个连接发生了变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.set-a-research-conclusion-beside-a-competing-explanation",
+      "unlocks": "chemistry.infer-ferric-ion-evidence-from-a-reference-color-response-and-test-its-limits",
+      "reason": "用参比记录限定显色证据能支持的结论，避免把信号相符扩大成含量相等。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-board",
+      "unlocks": "chemistry.compare-main-group-atomic-radius-trends-by-holding-period-or-group-fixed",
+      "reason": "用行列变化检查比较对象是否仍在同一周期或同一主族，可以防止把单方向趋势误用在斜向比较上。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "chemistry.compare-alkali-metal-patterns-using-valence-shell-and-matched-rate-evidence",
+      "reason": "转述碱金属资料表时，把每行都相同的外层电子数与逐行变化的指标分别写清楚。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "biology.light-comparison-material",
+      "unlocks": "chemistry.interpret-matched-ethanol-and-acetic-acid-lab-records-with-independent-identity-and-acidity-evidence",
+      "reason": "检查对照表时要区分真正改变的条件，核验背景与核验酸性响应需要不同的参照记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-conductivity-materials",
+      "unlocks": "chemistry.match-silicon-and-silica-to-different-properties-and-material-functions",
+      "reason": "用物理中的导电能力分类核对材料用途，再查化学组成，避免把含硅材料都当成半导体。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-repeated-letter",
+      "unlocks": "chemistry.map-ethene-monomers-to-polyethylene-repeat-units-and-chain-ends",
+      "reason": "把单体贡献的碳原子数看作每份量，用字母表示链中重复部分的总量，另算链端。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-required-overlap",
+      "unlocks": "chemistry.check-both-shared-formula-pattern-and-equal-valence-count-for-an-isoelectronic-analogy",
+      "reason": "把通式相同和价电子总数相等分别记为两个条件，取交集才能筛出可作类比的对象。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-inverse",
+      "unlocks": "chemistry.account-for-ion-charge-before-estimating-central-lone-pairs-in-a-main-group-model",
+      "reason": "把离子带符号的电荷数放入减法式，分清运算符号和数本身的符号。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-radius",
+      "unlocks": "chemistry.count-sigma-and-pi-bonds-in-single-double-and-triple-bonds-and-explain-rotation-constraints",
+      "reason": "沿键轴看轨道标记的转动，用到轴心的距离和转角分辨侧向重叠所需的取向变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-mirror",
+      "unlocks": "chemistry.match-a-spatial-molecule-model-to-a-flat-drawing-with-an-out-of-plane-marker",
+      "reason": "用侧视图的前后次序检查平面结构图的楔线，补回正视图中看不出的深度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-six-upper-seat-count",
+      "unlocks": "chemistry.audit-an-electron-configuration-shorthand-by-expanding-the-core-once",
+      "reason": "把压缩记法和逐项求和的算式并排核对，查明重复计入的那一层电子。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.write-an-experiment-report-with-conditions-and-a-supported-claim",
+      "unlocks": "chemistry.compare-overlap-diagrams-while-keeping-nuclear-centers-and-orientation-distinct",
+      "reason": "按条件、结果和结论组织短报告，让轨道重叠图的比较只支持实际可分辨的因素。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.draw-trend-line-through-overall-pattern-not-every-dot",
+      "unlocks": "chemistry.report-a-periodic-table-trend-with-its-local-reversals-and-common-baseline",
+      "reason": "把顺序和测量值配成点，区分趋势线的整体方向与相邻数据的局部变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.check-injectivity-by-reversing-the-arrows-in-a-finite-function-table",
+      "unlocks": "chemistry.compare-two-indicator-observations-using-their-stated-discriminating-ranges",
+      "reason": "把溶液性质到记录代码的对应关系反向读取，检查同一个代码能否唯一指回某种性质。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.axis-symmetry-criterion",
+      "unlocks": "chemistry.distinguish-sigma-and-pi-bonds-from-head-on-and-sideways-orbital-overlap",
+      "reason": "以核连线为对称轴检查重叠区域的位置，分清轴上集中与轴两侧成对分布。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.pep2b-match-word",
+      "unlocks": "chemistry.count-ligand-donor-atoms-and-infer-coordination-number-from-given-complex-geometry",
+      "reason": "先说清每份代表一个配体还是一个直接连接的原子，再用乘法和加法统计配位数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.literal-formula-express-varying-quantity",
+      "unlocks": "chemistry.map-sp-sp2-and-sp3-hybridization-to-sigma-frameworks-and-remaining-p-orbitals",
+      "reason": "把可供选择的三个p轨道作为固定总量，用同一个字母表示参与和留下的轨道数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.atlas-legend-readback",
+      "unlocks": "chemistry.read-a-periodic-table-block-from-the-labelled-table-rather-than-the-final-written-s-term",
+      "reason": "像辨认地图图例一样同时核对分区边界与填充纹样，避免用格内排布式的书写次序代替图例。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.ordered-review",
+      "unlocks": "chemistry.choose-the-correct-explanatory-model-for-a-molecule-shape-summary",
+      "reason": "把并列介绍的两种模型分别配上要回答的问题，避免把方向排列和轨道来源混成一问。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compute-origin-symmetric-coordinates-by-reversing-both-components",
+      "unlocks": "chemistry.keep-two-lobes-of-one-p-orbital-associated-with-the-correct-coordinate-axis",
+      "reason": "用关于原点对称的坐标关系配对叶瓣，再按所在坐标轴辨认轨道取向。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.news-clear-terms",
+      "unlocks": "chemistry.pair-crystal-glossary-terms-with-their-whole-or-unit-scale-before-translating-a-diagram",
+      "reason": "用面向普通读者的说明区分局部重复单元和晶体整体，使图注的对象范围准确。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.match-each-explanation-arrow-with-the-verb-that-justifies-it",
+      "unlocks": "chemistry.identify-electron-pair-donation-and-acceptance-in-a-coordinate-bond-model",
+      "reason": "给配位示意的箭头补上主语和动词，明确谁提供电子对、谁有接受位置。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-two-whole-group-counts-using-the-same-group-size",
+      "unlocks": "chemistry.reconcile-a-period-row-width-with-the-capacity-of-its-listed-orbital-group",
+      "reason": "先按每个轨道框容纳两电子换算总席位，再用席位差反推遗漏的整框数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.classification-two-level-count-check",
+      "unlocks": "chemistry.audit-an-orbital-hybridization-ledger-by-preserving-count-and-object-identity",
+      "reason": "先按所属原子分组，再在同一原子内部按轨道类型分类，防止总数正确却混用了别处的轨道。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.identify-the-least-positive-rotation-of-a-finite-symmetric-pattern",
+      "unlocks": "chemistry.infer-electron-group-arrangement-from-lewis-structures-with-multiple-bonds-counted-as-one-direction",
+      "reason": "用正三角形的旋转对称性检查三域理想模型中相邻方向的等分角。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.prism-pyramid-distinguish-base-and-side-face-incidence",
+      "unlocks": "chemistry.infer-molecular-shape-separately-from-electron-pair-arrangement-by-hiding-lone-pairs",
+      "reason": "用一个顶点和三角形底面的相对位置辨认三角锥，分清电子域方向与原子核构成的形状。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.check-connectedness-and-odd-degrees-before-selecting-an-edge-once-trail",
+      "unlocks": "chemistry.pep-organic-pe-path",
+      "reason": "把碳原子当作顶点、碳碳连接当作边，逐点数度数，能排除折线走向对支链判断的干扰。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-six-upper-seat-count",
+      "unlocks": "chemistry.identify-all-relevant-organic-functional-groups-without-double-counting-nested-motifs",
+      "reason": "统计相邻结构时先圈出已计入整体的部分，才能发现同一段原子连接是否被算了两遍。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.linear-combination-target-without-solving-all-variables",
+      "unlocks": "chemistry.read-skeletal-organic-structures-by-counting-implicit-carbon-sites-and-hydrogen-valence",
+      "reason": "把每个碳的四个成键份额合并，扣去碳碳键在两端各占的份额，能直接求出所有隐含氢的总数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-required-overlap",
+      "unlocks": "chemistry.check-shared-structural-family-before-using-a-repeated-methylene-composition-step",
+      "reason": "把结构同类和组成差满足要求分别列成集合，取交集才不会把只满足一项的分子对选进来。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.build-binned-frequency-table-and-reconcile-row-counts",
+      "unlocks": "chemistry.classify-symbolic-halogen-derivative-cards-on-independent-count-and-skeleton-axes",
+      "reason": "逐项划记能核对每种卤素标记的出现次数，避免把频数之和写成种类数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.ratio-order-normalize-units-simplify",
+      "unlocks": "chemistry.pep-organic-glucose-ratio",
+      "reason": "按同一元素顺序列出两组比，先乘对应相对原子质量再约分，能检验原子数比和质量比是否混用。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.compare-two-functions-at-matching-inputs",
+      "unlocks": "chemistry.derive-hydrogen-counts-from-bond-order-while-stating-the-open-chain-model",
+      "reason": "用碳数作共同横坐标比较两个组成公式，纵坐标之差表示同碳数下氢数的差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.one-to-one-count",
+      "unlocks": "chemistry.map-substituted-alkene-monomer-atoms-to-backbone-and-pendant-groups-of-an-addition-polymer",
+      "reason": "将单体原来的双键碳逐个和链节主链位置配对，再配对附着标记，可以找到漏画的侧基。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.write-an-experiment-report-with-conditions-and-a-supported-claim",
+      "unlocks": "chemistry.limit-a-structure-property-claim-to-the-observed-conditions-and-neighbor-sites",
+      "reason": "把资料中的条件、观察结果和结论分别写清，才能判断从一个局部结构推到全部性质是否越界。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.counted-process",
+      "unlocks": "chemistry.distinguish-substitution-from-elimination-in-a-haloalkane-paper-model-by-tracing-neighboring-sites",
+      "reason": "将变化总数还原为逐项核查的记录，才能辨明相邻碳上的标记变化和键级改变是否同时出现。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-exchange",
+      "unlocks": "chemistry.classify-alkane-reaction-records-by-carbon-skeleton-retention-and-complete-combustion-products",
+      "reason": "像核对转账两端的总额一样核对全部碳标记的去向，可以区分保留骨架与拆分成单碳产物两类记录。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.convert-between-roster-and-set-builder-with-an-explicit-domain",
+      "unlocks": "chemistry.distinguish-alkene-alkyne-and-ring-candidates-with-a-hydrogen-deficiency-account",
+      "reason": "将缺氢数改写成带非负整数范围的集合条件，逐个列出候选组合，避免把组成当成唯一结构。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.distinguish-multiplicative-and-additive-growth-from-equal-time-samples",
+      "unlocks": "chemistry.track-stepwise-addition-across-a-triple-bond-with-atom-inventory-and-bond-order",
+      "reason": "按等步长比较相邻记录的差，能同时检查键级是否逐步降低和新增原子是否逐步补齐。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.count-diagonals-drawn-from-one-fixed-vertex-of-a-convex-polygon",
+      "unlocks": "chemistry.predict-primary-secondary-and-tertiary-alcohol-oxidation-outcomes-from-the-carbon-bearing-oh",
+      "reason": "区分多边形顶点的两个相邻点与对角线另一端的点，有助于只数与羟基所在碳直接相连的碳。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.pep-organic-mirror-label",
+      "unlocks": "math.elective-compose-spatial-symmetries-on-cube-coordinates",
+      "reason": "把四面体嵌入立方体并追踪对称操作交换的顶点，能解释相同标记为什么会使镜像重新重合。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-mismatch",
+      "unlocks": "chemistry.trace-carbonyl-reduction-to-alcohols-and-check-that-the-carbon-skeleton-stays-intact",
+      "reason": "先用统一的平移量找回同一碳的位置，再检查还原后的羟基是否标在正确的碳上。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.sh2-pace",
+      "unlocks": "chemistry.pep-organic-enzyme-meaning",
+      "reason": "物理中做相同的功可按用时比较快慢，读催化资料也要先固定反应进度再比较时间。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.two-sided-inequality-match-bounds-and-endpoint-inclusion",
+      "unlocks": "chemistry.bracket-a-visual-comparison-between-two-adjacent-reference-levels",
+      "reason": "将“比浅档深且比深档浅”翻译为两个严格不等式，能保留比色证据允许的完整范围。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-radius",
+      "unlocks": "chemistry.interpret-aromatic-ring-bond-equalization-and-distinguish-it-from-three-independent-alkene-bonds",
+      "reason": "用同一中心、相同转角和不变半径检查环上各边的对应关系，再对照键长资料判断交替画线的含义。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.mass-per-volume",
+      "unlocks": "chemistry.pep-organic-phase-amount",
+      "reason": "从密度的单位体积质量概念迁移到质量浓度，区分每单位体积所含溶质的质量与整相的质量，再乘体积还原溶质量。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-if-then",
+      "unlocks": "chemistry.use-immediate-carbonyl-carbon-neighbors-to-classify-aldehydes-and-ketones",
+      "reason": "把分类判断拆成条件和结论，可找出从羰基直接跳到酮时漏掉的邻接条件。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.distinguish-observation-and-conjecture-in-notes",
+      "unlocks": "chemistry.distinguish-changes-on-an-aromatic-ring-from-changes-on-its-side-chain-using-atom-mapping",
+      "reason": "把原子连接图上能逐项核对的变化与只凭分子式提出的猜想分开，才能定位环上或侧链上的变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.hujiao-nine-upper-folio-202",
+      "unlocks": "chinese.sensory-revision-constraint",
+      "reason": "叙述者能够写出的感官信息受原始观察条件限制，化学图注也不能凭颜色自行补写气味或味道。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.emblem-and-poster",
+      "unlocks": "chemistry.beijing-nine-upper-sign-purpose",
+      "reason": "按标识希望读者获得的信息来区分禁止、提醒和位置说明，不能仅凭图案的醒目程度分类。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-exchange",
+      "unlocks": "chemistry.read-oxygen-generation-equations-by-identifying-oxygen-sources-and-catalyst-roles",
+      "reason": "把变化前后同种原子的总数看成守恒量，先扣除留在其他粒子中的氧，再核对氧分子一栏。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-mean-outlier",
+      "unlocks": "chemistry.keep-an-unexpected-observation-visible-while-a-data-exclusion-is-reviewed",
+      "reason": "同一组数据添入偏离原均值的记录会改变平均数，变化的大小不能作为删除原值的理由。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.choose-original-and-secondary-citation",
+      "unlocks": "chemistry.trace-a-reported-correction-back-to-the-labelled-source-row-and-recompute-the-summary",
+      "reason": "区分带编号的原始表和转抄汇总表，能准确标明改动依据并让别人复算更正后的结果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.compare-jing-wei-turbidity-at-matching-confluence-times",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-76",
+      "reason": "清浊记录要对齐水源和时间，才可判断两份净水模型资料能否直接比较。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-f-survey-review",
+      "unlocks": "chemistry.distinguish-two-molecular-kinds-in-a-model-with-the-same-two-elements",
+      "reason": "先确定粒子类别的划分规则，再分列类别数与各类出现的次数，可避免把元素种类当成物质种类。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.enumerate-eligible-cut-points-in-sorted-numeric-data",
+      "unlocks": "chemistry.use-hydrogen-as-order-marker",
+      "reason": "把已排好序的记录按给定分界点分组时，须先确认分界标记本身是否属于计数对象。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.check-the-one-changing-condition-before-attributing-a-shadow-length-difference",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-134",
+      "reason": "判断条件与表现的联系时，只有其余记录项一致的资料对才能把差异归到指定栏目。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.beijing-nine-upper-filter-branches",
+      "unlocks": "geography.hunan-s3-water-map",
+      "reason": "地理水质图常将浑浊程度与溶解物指标分列，物质去向图也要分别核对颗粒和溶解物。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-arrows",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-17",
+      "reason": "用物态箭头核对变化前后的物质名称，再辨认有没有新物质，可以区分状态变化和物质身份变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-70",
+      "reason": "按样品行与现象列双向核对总数，可以找出把氧气资料误记到另一种气体名下的错误。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.separate-metal-activity-predictions-from-recorded-verification",
+      "unlocks": "chinese.prediction-proof",
+      "reason": "先从已有顺序形成预测，再查是否有独立记录支持，能区分推理所得和资料已经确认的结果。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.explain-why-the-gap-stays-fixed-when-equal-amounts-are-added-or-removed",
+      "unlocks": "chemistry.separate-air-fractionation-from-oxygen-formation",
+      "reason": "把两栏同种分子配成对，每去掉一对，两栏数量差不变，剩余的卡片能提示原有成分和新生成物的区别。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.classify-a-displacement-reaction-by-tracking-elemental-and-compound-roles",
+      "unlocks": "math.bnu-member-rule-statement",
+      "reason": "将参与物按所含元素的种数分为两类，再检查两侧是否同时具备单质和化合物的角色。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.read-chemical-hazard-labels-and-recognize-when-a-school-operation-must-stop",
+      "unlocks": "chinese.summarize-a-main-claim-with-its-qualification",
+      "reason": "转述含有多个条件的规则时，删掉任一必要条件都可能让记录表给出相反判定。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.hujiao-nine-upper-folio-174",
+      "unlocks": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+      "reason": "材料的导电表现要在长度和粗细等条件相同时才可比较，延展性还要另看材料说明。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.audit-a-phase-change-review-map-by-checking-paired-arrows-and-their-heat-labels",
+      "unlocks": "chemistry.separate-distillation",
+      "reason": "读懂液体与蒸气之间的双向物态箭头，再联系挥发性差异，能解释蒸馏概念图为何包含两种物态变化。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-coast",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-69",
+      "reason": "水质结论要由对应污染物的指标支持，颗粒外观和溶解物指标不可以互相替代。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.choose-a-cylinder-that-covers-both-readings-and-the-required-graduation",
+      "unlocks": "chemistry.select-a-liquid-volume-measurement-by-meniscus-range-and-resolution",
+      "reason": "量筒图必须同时交代量程和每格代表的体积，再按图示液面的规定位置读取刻度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.compare-a-narrative-words-sense-and-emotional-register-in-context",
+      "unlocks": "chemistry.assign-solvent-labels-to-two-miscible-liquids-using-the-specified-water-convention",
+      "reason": "同一词在不同约定下有特定所指，给混合物命名要先读本题为“溶剂”规定了什么含义。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-62",
+      "reason": "把表中的位置、时间和计数一并写进结论，能把分层描述和未经证实的成分推断分开。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.multiplication-fact-from-neighboring-group",
+      "unlocks": "chemistry.apply-elemental-substance-writing-conventions-to-mixed-cards",
+      "reason": "把每个粒子含的原子个数看作每组数量，增加一个粒子时的增量恰好能核查化学式下标。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.classify-a-snapshot-by-separate-shape-and-volume-observations",
+      "unlocks": "chemistry.distinguish-a-suspension-from-an-emulsion-by-the-dispersed-state",
+      "reason": "先根据形状和体积特征区分分散相的物态，再把记录的位置与乳浊液、悬浊液的类别对应。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.select-a-medium-for-the-evidence-the-audience-must-inspect",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-74",
+      "reason": "围绕听众需要核对的证据选择图示，能判断化学模型是否真的回答展示任务。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-hidden-depth",
+      "unlocks": "chemistry.distinguish-emulsified-droplets-from-dissolved-substances-using-separation-evidence",
+      "reason": "不同组成在简化视图中可能有相同轮廓，需回到能显示内部差异的图层判断分散状态。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-repeated-letter",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-54",
+      "reason": "重复出现的一整组原子要把每组个数乘组数，再加括号外的个数，才能核对含氧物质的组成。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "geography.compare-equal-coverage-monitoring-to-local-stories-in-ecological-cooperation",
+      "unlocks": "chemistry.interpret-school-air-sensor-data-with-colocation-time-and-pollutant-scope",
+      "reason": "同一指标、同一时间窗和可比的仪器基线是核对地区差异的证据，不能把不同时段的读数差全算成地点差。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-limit",
+      "unlocks": "chemistry.bracket-the-onset-of-a-visible-change-from-timestamped-observations",
+      "reason": "时间区间左端能否取到，取决于最后一次明确未见现象的记录，右端则由首次已见记录限定。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.use-public-safety-evidence-and-respect-the-scope-of-food-and-medicine-labels",
+      "unlocks": "chinese.trace-claim-source",
+      "reason": "把转述拆成来源与依据两问，才能识别把一种产品的标签内容移到另一类产品上的错误。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-sound-level-readings-with-the-same-distance-settings-and-background",
+      "unlocks": "chemistry.explain-dissolved-gas-loss-with-temperature-and-gas-pressure-matched",
+      "reason": "如同核对声源背景是否相同，解读溶解量资料时也须固定其余条件，才能分别讨论温度或分压。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.write-an-experiment-report-with-conditions-and-a-supported-claim",
+      "unlocks": "chemistry.verify-acid-and-base-properties-with-independent-reference-tests-and-matched-controls",
+      "reason": "把参照条件、实际记录和能支持的结论分栏，可以区分酸碱两类资料各自的共同表现与彼此差异。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.express-a-minimum-reduction-as-an-upper-bound",
+      "unlocks": "chemistry.evaluate-a-model-water-filter-by-paired-inlet-and-outlet-measurements",
+      "reason": "将两项指标的最低降幅分别换算成出口的数值上限，可以判断模型资料支持哪一项改善。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.infer-a-partial-metal-activity-order-from-displacement-of-metal-ions",
+      "unlocks": "math.maintain-implication-direction-through-a-chain-of-conditions",
+      "reason": "把两条方向一致的条件关系连起来，能从已确认的置换关系推出相对活动性，同时保留未直接记录的界限。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.changed-object",
+      "unlocks": "chemistry.atomic-history-testable-claim",
+      "reason": "追踪同一词在不同时期的所指，能把早期命名观念与现代结构证据区分开来。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "physics.compare-microscopic-and-astronomical-scales-after-unit-conversion",
+      "unlocks": "chemistry.crystal-grain-versus-powder-shape",
+      "reason": "把整堆粉末和单个晶粒的尺寸换成同一单位，能辨别外形判断针对的是哪个观察尺度。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.crystal-property-research-columns",
+      "unlocks": "chinese.compare-two-claims-by-evidence-and-assumptions",
+      "reason": "分别检查结构证据、性质证据和比较前提，能检验材料用途的论断是否有两类资料共同支撑。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-same-weights",
+      "unlocks": "chemistry.design-a-chemical-experiment-record-with-linked-sample-identities-raw-readings-and-stated-units",
+      "reason": "明确各次记录等权后，保留来源和修改前后的数值，能让另一位读者按同一权重重算平均数。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount",
+      "unlocks": "math.diff-differentiate-logarithms-with-the-required-positive-input-and-the-correct-base-factor",
+      "strength": "helpful",
+      "reason": "先用 pH 与浓度变化方向相反检查斜率符号，再辨认底数和真数，才能在求导时保留 ln10 并正确限定自变量。"
+    },
+    {
+      "prerequisite": "chemistry.hujiao-nine-upper-folio-156",
+      "unlocks": "biology.cell-atp-energy-coupling-and-turnover",
+      "strength": "helpful",
+      "reason": "读碳循环图时分别统计流入和流出再求净量，迁移到 ATP 循环图就能分清净存量变化和实际周转量。"
+    },
+    {
+      "prerequisite": "chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount",
+      "unlocks": "math.infer-the-base-from-a-logarithmic-range-on-a-positive-interval",
+      "strength": "helpful",
+      "reason": "同温比较酸性需要先弄清刻度方向。结合端点浓度比与pH极差可恢复底数，并排除把刻度差解释成体积差的误读。"
+    },
+    {
+      "prerequisite": "chemistry.explain-why-tabulated-relative-atomic-mass-can-differ-from-isotope-mass-numbers",
+      "unlocks": "math.count-infer-an-unknown-binomial-parameter-from-a-coefficient-and-check-all-real-signs",
+      "strength": "helpful",
+      "reason": "由同位素丰度的非负性筛去偶次幂带来的负根，再将数目比转换为权重，才能计算样品的平均相对原子质量。"
+    },
+    {
+      "prerequisite": "chemistry.use-solid-solubility-per-100-grams-of-solvent-to-find-an-upper-mass",
+      "unlocks": "math.bnu-equation-boundary-map",
+      "strength": "helpful",
+      "reason": "从每100克水的溶解上限建立容量差，零点就是恰好全溶的边界，判断剩余时要处理好等号。"
+    },
+    {
+      "prerequisite": "chemistry.read-a-solubility-curve-and-predict-how-much-solid-crystallizes-on-cooling",
+      "unlocks": "math.pepa-r1-exp-bisect",
+      "strength": "helpful",
+      "reason": "先按不变的水量把实际配比化到曲线单位，才能用中点的符号定位饱和边界，再核对降温后的溶解上限。"
+    },
+    {
+      "prerequisite": "chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount",
+      "unlocks": "math.solve-same-base-logarithmic-inequalities-and-retain-all-positive-argument-constraints",
+      "strength": "helpful",
+      "reason": "同温酸性比较需按负对数的方向翻转不等号，还要同时保留两份浓度为正的条件。"
+    },
+    {
+      "prerequisite": "chemistry.count-effective-crystal-unit-cell-particles-with-vertex-edge-face-and-interior-sharing",
+      "unlocks": "math.elective-check-the-euler-characteristic-of-a-sphere-like-polyhedral-surface-under-edge-subdivision",
+      "strength": "helpful",
+      "reason": "图形细分改变顶点和棱的计数，晶胞粒子数则取决于实际粒子的位置与共享份额。"
+    },
+    {
+      "prerequisite": "math.sets-union-intersection",
+      "unlocks": "chemistry.infer-a-periodic-energy-band-from-large-gaps-rather-than-a-matching-shell-number",
+      "strength": "helpful",
+      "reason": "用两个集合分别表达能量接近和层号相同，取交集可检验两种划分是否重合。"
+    },
+    {
+      "prerequisite": "biology.observation-note-versus-claim",
+      "unlocks": "chemistry.distinguish-a-material-structure-hypothesis-from-a-documented-property-result",
+      "strength": "helpful",
+      "reason": "沿用观察记录中分开现象与解释的做法，将仪器读数和据模型提出的判断分别登记。"
+    },
+    {
+      "prerequisite": "math.test-whether-a-set-description-determines-membership",
+      "unlocks": "chemistry.sstp-structure-folio-17",
+      "strength": "helpful",
+      "reason": "把模糊的接近关系改成可逐项判定的间隔规则，再独立按主量子数核对层号。"
+    },
+    {
+      "prerequisite": "math.elapsed-time-clock",
+      "unlocks": "chemistry.hujiao-nine-upper-folio-184",
+      "strength": "helpful",
+      "reason": "把拍照时刻减去各自开始时刻，才能按相同暴露时间配对观察。"
+    },
+    {
+      "prerequisite": "chinese.verify-attribution-and-correction-in-a-public-statement",
+      "unlocks": "chemistry.trace-each-line-in-a-material-report-to-a-matching-record-and-keep-unsupported-claims-open",
+      "strength": "helpful",
+      "reason": "把公共表达中的逐句核实和标明出处用于成果图，避免让一项测试替另一项性质背书。"
+    },
+    {
+      "prerequisite": "math.integer-axis",
+      "unlocks": "chemistry.period-high-valence",
+      "strength": "helpful",
+      "reason": "按数轴上的左右次序比较带符号的价态，再用到原点的距离判断绝对值的变化。"
+    },
+    {
+      "prerequisite": "biology.plant-project-hypothesis-check-after-confounding",
+      "unlocks": "chemistry.predict-an-unfamiliar-main-group-elements-properties-and-list-separate-testable-expectations",
+      "strength": "helpful",
+      "reason": "把行内比较与同族相似拆成两项假设，为每项单独指定可核验的记录。"
+    },
+    {
+      "prerequisite": "math.angle-size-opening-rays-length-irrelevant",
+      "unlocks": "chemistry.read-simple-molecular-shape-from-a-three-dimensional-model-not-just-its-formula",
+      "strength": "helpful",
+      "reason": "对齐中心与一条键方向后比较开口，排除模型杆长对空间形状判断的干扰。"
+    },
+    {
+      "prerequisite": "math.ordered-pair-grid-column-row-natural-position",
+      "unlocks": "chemistry.shell-position-roundtrip",
+      "strength": "helpful",
+      "reason": "把周期和主族分别绑定到行与列，按约定顺序定位后再用电子总数反查。"
+    },
+    {
+      "prerequisite": "biology.germination-oxygen-water-temperature",
+      "unlocks": "chemistry.trace-ferrous-hydroxide-change-in-air-with-time-matched-reference-records",
+      "strength": "helpful",
+      "reason": "借用萌发对照中固定观察时长、只改变供氧条件的思路，分开初始现象与后续转化。"
+    },
+    {
+      "prerequisite": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+      "unlocks": "chemistry.compare-direction-dependent-properties-of-layered-solids-using-within-layer-and-between-layer-interactions",
+      "strength": "helpful",
+      "reason": "控制导体长度和截面积后再改变晶层朝向，才能把电阻差异与电子移动方向联系起来。"
+    },
+    {
+      "prerequisite": "math.statistics-context-scope-bounded-claim",
+      "unlocks": "chemistry.qualify-a-solubility-table-claim-by-temperature-and-bracket-the-range-left-unmeasured",
+      "strength": "helpful",
+      "reason": "先界定图表实际记录的温度点，再区分两端平均变化和各小段的局部变化。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-game",
+      "unlocks": "chemistry.chemical-symbol-index",
+      "strength": "helpful",
+      "reason": "逐张检查使用次数，可以看清下标只约束一种原子而前面的系数作用于整组。"
+    },
+    {
+      "prerequisite": "math.linear-pairing-model-allocate-input-to-matching-outputs",
+      "unlocks": "chemistry.chemical-symbol-index",
+      "strength": "helpful",
+      "reason": "每个模型所需球数由下标决定，原料投入还受不同产出率和整份限制。"
+    },
+    {
+      "prerequisite": "math.simplify-multiply-divide-rational-expression-chains-by-original-order",
+      "unlocks": "chemistry.compare-fuels-by-useful-energy-not-equal-fuel-mass-alone",
+      "strength": "helpful",
+      "reason": "认清除号后是整个有用热量，才能把分母内的效率改写为第二个除数，按同样供热效果比较燃料。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-isolate",
+      "unlocks": "chemistry.mix-solutions-of-the-same-solute-by-adding-component-masses-before-dividing",
+      "strength": "helpful",
+      "reason": "借总质量方程中的单位系数先消去一个未知量，再用各份溶质质量之和核准混合后的加权比例。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-method",
+      "unlocks": "chemistry.calculate-relative-formula-mass-by-counting-atoms-and-keeping-coefficients-out",
+      "strength": "helpful",
+      "reason": "把化学式下标读成方程中的系数，利用两式对称性求出原子质量，再区分式前系数与分子内原子计数。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-regular",
+      "unlocks": "chemistry.pep-organic-ring-turn",
+      "strength": "helpful",
+      "reason": "由环上内角求每次转过一个位置的角度，再逐一追踪两个标记检验位置等价。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-lifetime-midpoint",
+      "unlocks": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means",
+      "strength": "helpful",
+      "reason": "先用组中值代替每台未知的实际时长，再区分按台数和按功率加权的两种统计口径。"
+    },
+    {
+      "prerequisite": "math.derive-an-inscribed-equilateral-triangle-or-dodecagon-from-six-division-points",
+      "unlocks": "chemistry.pep-organic-ring-turn",
+      "strength": "helpful",
+      "reason": "由等分弧确定旋转角度，逐一核对苯环标记位置，同时区分作图分点与模型中的原子。"
+    },
+    {
+      "prerequisite": "math.reduce-a-logarithm-and-its-reciprocal-to-a-quadratic-with-an-excluded-zero",
+      "unlocks": "chemistry.pep-principles-ph-ratio",
+      "strength": "helpful",
+      "reason": "把互换底数与真数的两项归到同一个非零对数上，再用浓度比的方向和大小排除不符的pH差。"
+    },
+    {
+      "prerequisite": "math.find-the-domain-of-a-logarithm-of-a-rational-expression-by-sign",
+      "unlocks": "chemistry.convert-between-ph-and-hydrogen-ion-concentration-using-a-base-ten-logarithm",
+      "strength": "helpful",
+      "reason": "把氢离子浓度的正值要求落实到分式符号上，可以同时找出同负与同正的区间，并区分数学定义域与近似模型的适用条件。"
     }
   ],
   "questions": [
@@ -194017,6 +194821,998 @@
         "无色等于无杂质"
       ],
       "correct": 1
+    },
+    {
+      "id": "chemistry.check-a-phase-model-by-tracking-intact-molecular-units-across-a-change.r395-ch-basic",
+      "topic": "chemistry.check-a-phase-model-by-tracking-intact-molecular-units-across-a-change",
+      "type": "choice",
+      "prompt": "某分子模型前后各有8个相同的三原子分子。各分子内部的连接和键角均不变，分子朝向由整齐一致变得杂乱。记录中哪项发生变化？",
+      "options": [
+        "单个分子所含的原子数",
+        "分子总数",
+        "分子间的相对取向",
+        "分子内部的键角"
+      ],
+      "correct": 2,
+      "hint": "分开观察单个分子和分子群。",
+      "feedback": "前后每个分子仍由三个原子组成且键角未变，改变的是各分子之间的相对取向。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.check-a-phase-model-by-tracking-intact-molecular-units-across-a-change.r395-ch-transfer",
+      "topic": "chemistry.check-a-phase-model-by-tracking-intact-molecular-units-across-a-change",
+      "type": "choice",
+      "prompt": "结构档案说“六个彼此独立的分子由一排移成两排”，编辑据此注释“每个分子已经分裂”。哪条补充记录能直接否定这句注释？",
+      "options": [
+        "逐个跟踪发现原有原子组合与内部连接均保留",
+        "两排的间距为三格",
+        "第一排有三个图标",
+        "背景颜色未变"
+      ],
+      "correct": 0,
+      "hint": "分裂意味着原分子的内部组合发生改变。",
+      "feedback": "跟踪到每个原有分子都保持完整，说明变化只涉及整体摆放。排距或图标数本身不说明内部连接。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.check-an-angle-label-at-the-common-center-before-classifying-linear-or-planar-geometry.r395-ch-basic",
+      "topic": "chemistry.check-an-angle-label-at-the-common-center-before-classifying-linear-or-planar-geometry",
+      "type": "choice",
+      "prompt": "模型中三条键的公共中心是X，三条键为XA、XB、XC。核对XA与XC的夹角，角名应写成什么？",
+      "options": [
+        "∠XAC",
+        "∠ACX",
+        "∠AXC",
+        "∠AXB"
+      ],
+      "correct": 2,
+      "hint": "角名中间的字母代表顶点。",
+      "feedback": "两键共用X，另外两端分别是A和C，因此应读∠AXC。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.check-an-angle-label-at-the-common-center-before-classifying-linear-or-planar-geometry.r395-ch-transfer",
+      "topic": "chemistry.check-an-angle-label-at-the-common-center-before-classifying-linear-or-planar-geometry",
+      "type": "choice",
+      "prompt": "甲模型只有两条中心键，夹角为180°。乙模型的三条中心键共面，相邻夹角依次为120°、120°、120°，旁边比例尺还画了一个180°角。两模型分别属于什么构型？",
+      "options": [
+        "直线形、平面三角形",
+        "都是直线形",
+        "平面三角形、直线形",
+        "都是平面三角形"
+      ],
+      "correct": 0,
+      "hint": "只读各自公共中心处的键角。",
+      "feedback": "甲的两键反向共线，乙的三键均分平面周角。比例尺上的角不以分子的中心原子为顶点。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.compare-opposing-ion-balance-effects-on-the-same-paper-scale.r395-ch-basic",
+      "topic": "chemistry.compare-opposing-ion-balance-effects-on-the-same-paper-scale",
+      "type": "choice",
+      "prompt": "一张模拟效应表约定酸向记负、碱向记正，1格相当于3点。酸向记4格，碱向记9点。净效应是什么？",
+      "options": [
+        "酸向3点",
+        "碱向5点",
+        "碱向3点",
+        "酸向13点"
+      ],
+      "correct": 0,
+      "hint": "把格数换成点数再合计。",
+      "feedback": "酸向计−12点，碱向计9点，合计−3点即酸向3点。这是题设指标，不是直接相加的pH值。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.compare-opposing-ion-balance-effects-on-the-same-paper-scale.r395-ch-transfer",
+      "topic": "chemistry.compare-opposing-ion-balance-effects-on-the-same-paper-scale",
+      "type": "choice",
+      "prompt": "纸面模型规定只有两种方向相反的效应。酸向原记5份，碱向记15点，二者恰好抵消。沿用同一换算，酸向变成7份、碱向仍为15点，净结果怎样？",
+      "options": [
+        "碱向8点",
+        "酸向2点",
+        "酸向6点",
+        "仍抵消"
+      ],
+      "correct": 2,
+      "hint": "根据首次抵消反推每份的点数。",
+      "feedback": "5份对应15点，故每份3点。7份对应21点，抵消15点后还剩酸向6点。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.compare-three-tabulated-material-properties-with-a-fixed-column-and-state-label.r395-ch-basic",
+      "topic": "chemistry.compare-three-tabulated-material-properties-with-a-fixed-column-and-state-label",
+      "type": "choice",
+      "prompt": "同压物性表按熔点、沸点、同温水中溶解度排列。甲为−5、86、12，乙为3、75、18，前两列单位为℃，末列为克每百克水。哪项数据甲比乙大？",
+      "options": [
+        "仅熔点",
+        "仅溶解度",
+        "仅沸点",
+        "熔点和溶解度"
+      ],
+      "correct": 2,
+      "hint": "同一列上下比较，别忽略负号。",
+      "feedback": "甲的熔点较低，溶解度较小，只有沸点86℃高于乙的75℃。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.compare-three-tabulated-material-properties-with-a-fixed-column-and-state-label.r395-ch-transfer",
+      "topic": "chemistry.compare-three-tabulated-material-properties-with-a-fixed-column-and-state-label",
+      "type": "choice",
+      "prompt": "模拟筛选要求同压沸点高于90℃、同温溶解度不低于8克每百克水。记录按熔点、沸点、溶解度排列，甲为5、90、12，乙为6、98、8，丙为10、95、7，丁为8、89、10。哪项合格？",
+      "options": [
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "correct": 1,
+      "hint": "第二列严格大于90，第三列允许等于8。",
+      "feedback": "乙的98和8同时满足要求。甲、丁沸点未过界，丙的溶解度不足，第一列不参与筛选。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.compare-two-indicator-observations-using-their-stated-discriminating-ranges.r395-ch-basic",
+      "topic": "chemistry.compare-two-indicator-observations-using-their-stated-discriminating-ranges",
+      "type": "choice",
+      "prompt": "三类盐溶液标签互斥且完备。观察甲能区分碱性和非碱性，观察乙能区分中性和非中性。某行记录为非碱性、非中性，能判为哪类？",
+      "options": [
+        "酸性",
+        "中性",
+        "碱性",
+        "酸性或中性都有可能"
+      ],
+      "correct": 0,
+      "hint": "分别排除被两项记录否定的类别。",
+      "feedback": "非碱性排除碱性，非中性再排除中性，三类只剩酸性。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.compare-two-indicator-observations-using-their-stated-discriminating-ranges.r395-ch-transfer",
+      "topic": "chemistry.compare-two-indicator-observations-using-their-stated-discriminating-ranges",
+      "type": "choice",
+      "prompt": "记录P可标出酸性或非酸性，Q可标出碱性或非碱性。三行依次为甲“酸性、缺记”，乙“缺记、非碱性”，丙“非酸性、碱性”。按酸、中、碱三分类，哪一行仍未决？",
+      "options": [
+        "仅甲",
+        "甲和乙",
+        "仅丙",
+        "仅乙"
+      ],
+      "correct": 3,
+      "hint": "有空白不一定就不能分类。",
+      "feedback": "甲已确定酸性，丙已确定碱性。乙只排除了碱性，酸性和中性均有可能。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.complete-a-dissociation-balance-row-by-adding-ionized-and-molecular-fractions.r395-ch-basic",
+      "topic": "chemistry.complete-a-dissociation-balance-row-by-adding-ionized-and-molecular-fractions",
+      "type": "choice",
+      "prompt": "单质子弱酸模型中，含A的微粒只有HA与A⁻。平衡表一行列出HA为76份，A⁻为4份。按含A总份数计算，已电离比例是多少？",
+      "options": [
+        "4%",
+        "5%",
+        "约5.26%",
+        "95%"
+      ],
+      "correct": 1,
+      "hint": "分母要包括电离和未电离两部分。",
+      "feedback": "总份数76＋4＝80，已电离部分为4份，4÷80＝5%。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.complete-a-dissociation-balance-row-by-adding-ionized-and-molecular-fractions.r395-ch-transfer",
+      "topic": "chemistry.complete-a-dissociation-balance-row-by-adding-ionized-and-molecular-fractions",
+      "type": "choice",
+      "prompt": "单质子弱酸的纸面模型中，每个HA电离产生一个A⁻，没有其他含A组分。初始含A总数和电离比例已核准，分别为500份和8%。下列哪行平衡记录同时符合两项条件？",
+      "options": [
+        "HA为500份，A⁻为40份",
+        "HA为492份，A⁻为8份",
+        "HA为450份，A⁻为50份",
+        "HA为460份，A⁻为40份"
+      ],
+      "correct": 3,
+      "hint": "既检查合计，也检查已电离部分。",
+      "feedback": "500×8%＝40份转为A⁻，未电离HA剩460份。只满足两栏和为500还不够。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.count-distinct-hydrogen-link-endpoints-without-counting-strokes-or-shared-sites-twice.r395-ch-basic",
+      "topic": "chemistry.count-distinct-hydrogen-link-endpoints-without-counting-strokes-or-shared-sites-twice",
+      "type": "choice",
+      "prompt": "图例中虚线表示氢键，实线表示分子内部的共价键。虚线登记为P1—Q2、Q2—P1、Q3—R1、R1—Q3，实线另有两条。按无向端点对计，有几条不同氢键？",
+      "options": [
+        "4条",
+        "6条",
+        "2条",
+        "3条"
+      ],
+      "correct": 2,
+      "hint": "把端点顺序相反的记录合并。",
+      "feedback": "前两条端点相同，后两条也相同，合并后为两条。实线不参与氢键计数。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.count-distinct-hydrogen-link-endpoints-without-counting-strokes-or-shared-sites-twice.r395-ch-transfer",
+      "topic": "chemistry.count-distinct-hydrogen-link-endpoints-without-counting-strokes-or-shared-sites-twice",
+      "type": "choice",
+      "prompt": "字母表示分子，数字表示分子中的位点。氢键记录有A1—B1、A2—B2、B1—A1、B3—C1。按无向端点对和无向分子对分别去重，结果依次是什么？",
+      "options": [
+        "2个端点对、3个分子对",
+        "4个端点对、4个分子对",
+        "3个端点对、3个分子对",
+        "3个端点对、2个分子对"
+      ],
+      "correct": 3,
+      "hint": "先保留位点号去重，再只看字母。",
+      "feedback": "反向重描A1—B1只算一次，另两组位点不同。去掉位点号后只涉及AB、BC两组分子。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.cross-check-paired-ph-and-poh-columns-before-classifying-an-anonymous-row.r395-ch-basic",
+      "topic": "chemistry.cross-check-paired-ph-and-poh-columns-before-classifying-an-anonymous-row",
+      "type": "choice",
+      "prompt": "某温度下题给pH＋pOH＝13.6。三行按pH、pOH顺序为甲(5.1,8.5)、乙(7.2,6.8)、丙(6.8,6.8)。哪一行与规定不符？",
+      "options": [
+        "甲",
+        "丙",
+        "三行都符合",
+        "乙"
+      ],
+      "correct": 3,
+      "hint": "按题给温度下的和逐行计算。",
+      "feedback": "甲和丙各为13.6，乙合计14.0，只有乙应标记为异常。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.cross-check-paired-ph-and-poh-columns-before-classifying-an-anonymous-row.r395-ch-transfer",
+      "topic": "chemistry.cross-check-paired-ph-and-poh-columns-before-classifying-an-anonymous-row",
+      "type": "choice",
+      "prompt": "纸面记录满足同温pH＋pOH＝14.0。两次记录的pH由4.8升至6.3。pOH栏应怎样变？",
+      "options": [
+        "由9.2升至10.7",
+        "由9.2降至7.7",
+        "由4.8升至6.3",
+        "由7.7升至9.2"
+      ],
+      "correct": 1,
+      "hint": "同一行两栏的和保持不变。",
+      "feedback": "14.0减4.8得9.2，减6.3得7.7，所以pH升高1.5时pOH下降1.5。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means.r395-ch-basic",
+      "topic": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means",
+      "type": "choice",
+      "prompt": "两台储能设备额定功率分别为2和6兆瓦，额定能量分别为8和12兆瓦时。名牌时长等于能量除以功率。逐台时长等权平均是多少？",
+      "options": [
+        "2.5小时",
+        "4小时",
+        "3小时",
+        "2小时"
+      ],
+      "correct": 2,
+      "hint": "先各自相除，再给每台相同权重。",
+      "feedback": "两台时长为8÷2＝4小时、12÷6＝2小时，等权平均为3小时。总能量除以总功率则是另一口径。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means.r395-ch-transfer",
+      "topic": "chemistry.distinguish-average-battery-duration-from-the-ratio-of-capacity-means",
+      "type": "choice",
+      "prompt": "甲的名牌功率为1兆瓦，能量为2兆瓦时。乙为4兆瓦和20兆瓦时。报告用能量均值除以功率均值，得到的时长与逐台时长等权平均相比怎样？",
+      "options": [
+        "低0.9小时",
+        "相等",
+        "高1.8小时",
+        "高0.9小时"
+      ],
+      "correct": 3,
+      "hint": "比较总能量除以总功率和各自比值的平均。",
+      "feedback": "均值之比是22÷5＝4.4小时。逐台时长为2、5小时，平均3.5小时。前者给功率大的乙更高权重，因此高0.9小时。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.distinguish-which-ph-curve-rises-by-its-starting-and-ending-side.r395-ch-basic",
+      "topic": "chemistry.distinguish-which-ph-curve-rises-by-its-starting-and-ending-side",
+      "type": "choice",
+      "prompt": "同一横轴向右表示时间推进，甲的pH依次为8.1、7.4、7.0，乙为5.9、6.6、7.0。哪条曲线起点较高且逐次下降？",
+      "options": [
+        "乙",
+        "甲",
+        "两条都是",
+        "两条都不是"
+      ],
+      "correct": 1,
+      "hint": "起点看首项，方向看后续差值。",
+      "feedback": "甲从8.1降至7.0，乙从5.9升至7.0。终点相同不代表起点或走势相同。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.distinguish-which-ph-curve-rises-by-its-starting-and-ending-side.r395-ch-transfer",
+      "topic": "chemistry.distinguish-which-ph-curve-rises-by-its-starting-and-ending-side",
+      "type": "choice",
+      "prompt": "两条折线时间顺序均为0、1、2。甲的pH依次为4、6、8，乙依次为9、6、5。若把曲线标签擦掉，哪条描述可以唯一指向乙？",
+      "options": [
+        "在时刻1经过pH为6的点",
+        "从4起步并持续上升",
+        "最后高于另一条线",
+        "交点前较高，过交点后继续下降"
+      ],
+      "correct": 3,
+      "hint": "交点处两条线的读数相同。",
+      "feedback": "乙从9降到6再降到5，交点前位于甲上方。只写时刻1的读数不能区分两条曲线。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.identify-the-branch-of-a-nonmonotonic-conductivity-record-before-interpreting-a-reading.r395-ch-basic",
+      "topic": "chemistry.identify-the-branch-of-a-nonmonotonic-conductivity-record-before-interpreting-a-reading",
+      "type": "choice",
+      "prompt": "电导率曲线由序号1到6的读数依次为1、4、8、10、8、2。标签写“峰值后的第一个8”，应贴在哪个序号？",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": 2,
+      "hint": "先定位最高值10。",
+      "feedback": "峰值在序号4。读数为8的两个点分别在3和5，其中5位于下降支。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.identify-the-branch-of-a-nonmonotonic-conductivity-record-before-interpreting-a-reading.r395-ch-transfer",
+      "topic": "chemistry.identify-the-branch-of-a-nonmonotonic-conductivity-record-before-interpreting-a-reading",
+      "type": "choice",
+      "prompt": "一条连续曲线在横坐标4之前严格上升，之后严格下降。某读数对应横坐标2和7两个点，另知待标记点位于横坐标5与8之间。它属于哪一支、坐标是多少？",
+      "options": [
+        "下降支，7",
+        "上升支，2",
+        "下降支，2",
+        "上升支，7"
+      ],
+      "correct": 0,
+      "hint": "用附加范围排除一个同值点。",
+      "feedback": "2不在指定范围内，留下7。7大于峰值所在的4，因此该点属于下降支。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.identify-which-pair-breaks-a-boiling-point-order-and-limit-the-suggested-explanation.r395-ch-basic",
+      "topic": "chemistry.identify-which-pair-breaks-a-boiling-point-order-and-limit-the-suggested-explanation",
+      "type": "choice",
+      "prompt": "四种分子按相对分子质量递增排序为甲乙丙丁。同压沸点依次为−18、−25、−12、−4℃。哪一对相邻记录出现质量增大而沸点降低？",
+      "options": [
+        "甲乙",
+        "乙丙",
+        "丙丁",
+        "没有反序"
+      ],
+      "correct": 0,
+      "hint": "负温度也要按数轴次序比较。",
+      "feedback": "−25℃低于−18℃，首对出现反序。随后由−25升至−12再升至−4，没有再次降低。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.identify-which-pair-breaks-a-boiling-point-order-and-limit-the-suggested-explanation.r395-ch-transfer",
+      "topic": "chemistry.identify-which-pair-breaks-a-boiling-point-order-and-limit-the-suggested-explanation",
+      "type": "choice",
+      "prompt": "同压下甲的相对分子质量小于乙，沸点却较高。要评估“甲的分子间作用不同导致反序”这一解释，哪项新增资料最切题？",
+      "options": [
+        "只把沸点改用开尔文表示",
+        "只增加甲的名称缩写",
+        "在同一标准下比较两者结构和分子间作用的证据",
+        "按沸点重新排序后删除原质量栏"
+      ],
+      "correct": 2,
+      "hint": "区分现象记录与解释原因的证据。",
+      "feedback": "沸点反序只描述现象。两种物质在相同标准下的结构和分子间作用资料才有助于检验所提原因。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures.r395-ch-basic",
+      "topic": "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures",
+      "type": "choice",
+      "prompt": "在同一压强下，纯物质M熔点为−12℃，沸点为45℃。按达到稳定状态的简化模型，−5℃时M是什么物态？",
+      "options": [
+        "液态",
+        "固态",
+        "气态",
+        "恰好处于熔点"
+      ],
+      "correct": 0,
+      "hint": "把三个温度放在同一条数轴上。",
+      "feedback": "−12＜−5＜45，给定温度位于熔点和沸点之间，所以为液态。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures.r395-ch-transfer",
+      "topic": "chemistry.infer-a-pure-substances-stable-phase-from-tabulated-transition-temperatures",
+      "type": "choice",
+      "prompt": "同压下纯物质甲的熔点与沸点为5℃和35℃，乙为−10℃和50℃。两者温度都为35℃，按稳定状态模型，哪项最严谨？",
+      "options": [
+        "两者必定都是气态",
+        "乙为液态，甲在沸点处不能只凭温度确定单一物态",
+        "甲一定只有液态，乙为气态",
+        "乙在熔点处，甲为固态"
+      ],
+      "correct": 1,
+      "hint": "恰好达到相变温度时注意两相共存的可能。",
+      "feedback": "乙的温度介于两个界点之间。甲恰在沸点，不能仅凭温度排除气液共存，也就不能断言只有一种物态。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.keep-bond-dipoles-and-whole-molecule-charge-centers-in-separate-table-fields.r395-ch-basic",
+      "topic": "chemistry.keep-bond-dipoles-and-whole-molecule-charge-centers-in-separate-table-fields",
+      "type": "choice",
+      "prompt": "某分子两条键的偶极箭头长度相等且非零、方向相反，题设规定它们是仅有的偶极贡献。关于局部与整体极性，哪项符合？",
+      "options": [
+        "两键有极性，分子整体无极性",
+        "两键均无极性，分子有极性",
+        "只要有极性键，分子必有极性",
+        "两键偶极会同向叠加"
+      ],
+      "correct": 0,
+      "hint": "整体要考虑方向。",
+      "feedback": "两条箭头均非零，表示键有极性。等大反向使合偶极为零，分子的正负电荷重心重合。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.keep-bond-dipoles-and-whole-molecule-charge-centers-in-separate-table-fields.r395-ch-transfer",
+      "topic": "chemistry.keep-bond-dipoles-and-whole-molecule-charge-centers-in-separate-table-fields",
+      "type": "choice",
+      "prompt": "甲乙两分子的模型都含极性键。甲的正、负电荷重心间距为0，乙为0.03个长度单位。若按整体电荷重心分类，结果是什么？",
+      "options": [
+        "仅甲为极性分子",
+        "仅乙为极性分子",
+        "二者必定都有极性",
+        "二者必定都没有极性"
+      ],
+      "correct": 1,
+      "hint": "关注整体重心分离与否。",
+      "feedback": "甲的两个重心重合，整体无极性。乙的重心分离，整体有极性。局部键的极性不能独自决定整体分类。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.locate-the-steepest-recorded-ph-change-by-dividing-by-each-interval-width.r395-ch-basic",
+      "topic": "chemistry.locate-the-steepest-recorded-ph-change-by-dividing-by-each-interval-width",
+      "type": "choice",
+      "prompt": "记录横坐标0、2、5、6对应pH为4、6、9、11。每单位横坐标的平均增量最大的是哪一段？",
+      "options": [
+        "0至2",
+        "5至6",
+        "2至5",
+        "三段相同"
+      ],
+      "correct": 1,
+      "hint": "比较纵坐标差除以横坐标差。",
+      "feedback": "三段平均变化率分别为2÷2＝1、3÷3＝1和2÷1＝2，最后一段最大。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.locate-the-steepest-recorded-ph-change-by-dividing-by-each-interval-width.r395-ch-transfer",
+      "topic": "chemistry.locate-the-steepest-recorded-ph-change-by-dividing-by-each-interval-width",
+      "type": "choice",
+      "prompt": "甲段横坐标从2到8，pH由11降至8。乙段横坐标从8到10，pH由8降至6。以平均变化率的绝对值表示陡峭程度，两段怎样比较？",
+      "options": [
+        "乙为甲的2倍",
+        "甲为乙的1.5倍",
+        "两者相同",
+        "乙为甲的3倍"
+      ],
+      "correct": 0,
+      "hint": "下降时比较每单位横坐标减少多少。",
+      "feedback": "甲段绝对变化率为3÷6＝0.5，乙段为2÷2＝1，乙为甲的2倍。总降幅较大不一定更陡。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.match-a-spatial-molecule-model-to-a-flat-drawing-with-an-out-of-plane-marker.r395-ch-basic",
+      "topic": "chemistry.match-a-spatial-molecule-model-to-a-flat-drawing-with-an-out-of-plane-marker",
+      "type": "choice",
+      "prompt": "结构图规定从中心向外的实楔指向纸前，虚楔指向纸后，普通线位于纸面。甲、乙、丙三端分别用虚楔、普通线、实楔表示。哪一端位于纸后？",
+      "options": [
+        "乙",
+        "甲",
+        "丙",
+        "甲和丙"
+      ],
+      "correct": 1,
+      "hint": "按本图图例解读各线型。",
+      "feedback": "甲用虚楔，代表在纸后。乙位于纸面，丙伸向纸前。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.match-a-spatial-molecule-model-to-a-flat-drawing-with-an-out-of-plane-marker.r395-ch-transfer",
+      "topic": "chemistry.match-a-spatial-molecule-model-to-a-flat-drawing-with-an-out-of-plane-marker",
+      "type": "choice",
+      "prompt": "同一立体模型的两张图分别从纸面正反两侧观看。规定实楔向观察者、虚楔背向观察者。正面图里端点M朝向观察者，N背向观察者。从背面看应怎样编码？",
+      "options": [
+        "M实楔，N虚楔",
+        "M与N都用实楔",
+        "M虚楔，N实楔",
+        "M与N均改用纸面普通线"
+      ],
+      "correct": 2,
+      "hint": "观察方向反转，模型本身没有移动。",
+      "feedback": "从背面看，M变成远端、N变成近端，图例含义不变，故M用虚楔而N用实楔。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.narrow-a-stated-substance-candidate-set-with-discriminating-physical-properties.r395-ch-basic",
+      "topic": "chemistry.narrow-a-stated-substance-candidate-set-with-discriminating-physical-properties",
+      "type": "choice",
+      "prompt": "同温资料表只列两种候选纯物质。甲乙均为无色液体，密度分别为0.8和1.2克每立方厘米。未知样品限定在这两种内，密度记录为1.2克每立方厘米。怎样归类？",
+      "options": [
+        "在给定范围内符合甲",
+        "两种密度相同，无法区分",
+        "无色即可排除乙",
+        "在给定范围内符合乙"
+      ],
+      "correct": 3,
+      "hint": "寻找两个候选的不同性质。",
+      "feedback": "两者外观相同，但同温密度记录只匹配乙。结论只在给定候选范围内成立。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.narrow-a-stated-substance-candidate-set-with-discriminating-physical-properties.r395-ch-transfer",
+      "topic": "chemistry.narrow-a-stated-substance-candidate-set-with-discriminating-physical-properties",
+      "type": "choice",
+      "prompt": "虚构候选表同压熔点和沸点依次为甲(10,80)、乙(10,95)、丙(20,95)，单位℃。某纯样品只可能是三者之一，已有熔点10℃、沸点95℃的记录。哪项判断正确？",
+      "options": [
+        "合并两列可唯一选乙",
+        "仅凭熔点就能唯一选甲",
+        "仅凭沸点就能唯一选丙",
+        "两列合看仍有两个候选"
+      ],
+      "correct": 0,
+      "hint": "取两栏各自支持的候选集合的交集。",
+      "feedback": "熔点保留甲乙，沸点保留乙丙，两组交集只有乙。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.normalize-interaction-energy-table-units-before-comparing-the-two-structural-levels.r395-ch-basic",
+      "topic": "chemistry.normalize-interaction-energy-table-units-before-comparing-the-two-structural-levels",
+      "type": "choice",
+      "prompt": "同一计量基准下，分子间作用的能量为12千焦，分子内某键对应能量为360000焦。后者是前者的多少倍？",
+      "options": [
+        "3倍",
+        "30倍",
+        "300倍",
+        "30000倍"
+      ],
+      "correct": 1,
+      "hint": "1千焦等于1000焦。",
+      "feedback": "360000焦为360千焦，360÷12＝30，先统一单位才能比较倍率。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.normalize-interaction-energy-table-units-before-comparing-the-two-structural-levels.r395-ch-transfer",
+      "topic": "chemistry.normalize-interaction-energy-table-units-before-comparing-the-two-structural-levels",
+      "type": "choice",
+      "prompt": "同一基准下，甲项分子间作用能量为15000焦，乙项分子内键能量为0.24兆焦。两者相差多少千焦？",
+      "options": [
+        "255千焦",
+        "16千焦",
+        "239.985千焦",
+        "225千焦"
+      ],
+      "correct": 3,
+      "hint": "把两个数都换成千焦再相减。",
+      "feedback": "15000焦为15千焦，0.24兆焦为240千焦，较大值减较小值得225千焦。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.rank-actual-bond-angle-records-by-deviation-from-a-shared-spatial-reference.r395-ch-basic",
+      "topic": "chemistry.rank-actual-bond-angle-records-by-deviation-from-a-shared-spatial-reference",
+      "type": "choice",
+      "prompt": "以120°为共同参照，甲、乙、丙的同类键角分别为114°、125°、122°。谁最接近参照角？",
+      "options": [
+        "丙",
+        "乙",
+        "甲",
+        "三者一样近"
+      ],
+      "correct": 0,
+      "hint": "比较各角与120°之差的绝对值。",
+      "feedback": "绝对偏差依次是6°、5°、2°，丙最小。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.rank-actual-bond-angle-records-by-deviation-from-a-shared-spatial-reference.r395-ch-transfer",
+      "topic": "chemistry.rank-actual-bond-angle-records-by-deviation-from-a-shared-spatial-reference",
+      "type": "choice",
+      "prompt": "报告将甲的107°与109°相比，将乙的112°与120°相比。审核要求两者都改用109.5°作参照。重新比较后怎样？",
+      "options": [
+        "甲偏差小6°",
+        "乙偏差小5°",
+        "偏差相同，都是2.5°",
+        "甲乙偏差都为0°"
+      ],
+      "correct": 2,
+      "hint": "舍去旧参照，重新求两个绝对差。",
+      "feedback": "109.5−107与112−109.5都等于2.5，原报告的两个偏差基准不同，不能沿用。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed.r395-ch-basic",
+      "topic": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed",
+      "type": "choice",
+      "prompt": "同温记录中溶质P在溶剂甲中易溶，在乙中微溶。溶质Q在甲、乙中都微溶。哪组记录用来比较不同溶剂对P的影响？",
+      "options": [
+        "P与Q在甲中的记录",
+        "P在甲和Q在乙中的记录",
+        "Q在甲和乙中的记录",
+        "P在甲和乙中的记录"
+      ],
+      "correct": 3,
+      "hint": "固定所问的溶质P。",
+      "feedback": "只比较P在甲、乙中的记录，改变的是溶剂。P与Q之间的比较无法单独回答这个问题。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed.r395-ch-transfer",
+      "topic": "chemistry.read-a-solute-solvent-result-matrix-with-one-identity-held-fixed",
+      "type": "choice",
+      "prompt": "同一套表中，溶剂甲对X和Y的记录分别为易溶、微溶，溶剂乙对X和Y分别为易溶、易溶。哪条结论既正确又没有扩大范围？",
+      "options": [
+        "固定X时，乙中的等级更高",
+        "甲对所有物质都比乙差",
+        "固定Y时，乙中的溶解性等级更高",
+        "固定甲时，Y比X更易溶"
+      ],
+      "correct": 2,
+      "hint": "分别核对同一溶质在两种溶剂中的等级。",
+      "feedback": "Y在甲中微溶、乙中易溶，X在两种溶剂中均易溶，因此只能就Y说乙的等级更高。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.read-separate-dissolution-and-deposition-zones-in-a-paper-karst-cross-section.r395-ch-basic",
+      "topic": "chemistry.read-separate-dissolution-and-deposition-zones-in-a-paper-karst-cross-section",
+      "type": "choice",
+      "prompt": "岩溶剖面资料显示，甲处岩石中的一部分物质进入水中，乙处水中原有的溶解组分转为附着在岩壁上的固体。甲乙过程依次叫什么？",
+      "options": [
+        "沉积、溶解",
+        "都是溶解",
+        "都是沉积",
+        "溶解、沉积"
+      ],
+      "correct": 3,
+      "hint": "看物质从固相到水相，还是从水相到固相。",
+      "feedback": "甲的固体组分进入水中，属于溶解。乙的溶解组分成为附着的固体，属于沉积。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.read-separate-dissolution-and-deposition-zones-in-a-paper-karst-cross-section.r395-ch-transfer",
+      "topic": "chemistry.read-separate-dissolution-and-deposition-zones-in-a-paper-karst-cross-section",
+      "type": "choice",
+      "prompt": "岩层剖面显示同一水流依次经过P、Q、R区。某组分的溶解量依次从20增至32、保持32、再降至25克。没有其他来源或去向，变化只来自与岩层间的溶解或沉积。哪两区分别出现净溶解与净沉积？",
+      "options": [
+        "Q和R",
+        "P和R",
+        "P和Q",
+        "R和P"
+      ],
+      "correct": 1,
+      "hint": "沿水流方向逐段作差。",
+      "feedback": "P增加12克，说明净溶解。Q不变。R减少7克，说明净沉积。净变化为零不能单独说明没有微观交换。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.report-the-intersection-of-two-ph-reading-intervals-with-matched-sample-identifiers.r395-ch-basic",
+      "topic": "chemistry.report-the-intersection-of-two-ph-reading-intervals-with-matched-sample-identifiers",
+      "type": "choice",
+      "prompt": "同一样品在相同条件下有两份pH区间记录，分别为[4.2,4.9]和[4.7,5.1]，端点都可取。共同允许的范围是什么？",
+      "options": [
+        "[4.7,4.9]",
+        "[4.2,5.1]",
+        "[4.2,4.7]",
+        "[4.9,5.1]"
+      ],
+      "correct": 0,
+      "hint": "取较大的下限和较小的上限。",
+      "feedback": "同时满足两份记录要求不低于4.7且不高于4.9，故交集为[4.7,4.9]。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.report-the-intersection-of-two-ph-reading-intervals-with-matched-sample-identifiers.r395-ch-transfer",
+      "topic": "chemistry.report-the-intersection-of-two-ph-reading-intervals-with-matched-sample-identifiers",
+      "type": "choice",
+      "prompt": "甲表按编号记为M的pH在[7.1,7.4]，N在[6.8,7.0]。乙表换了行序，N在[6.9,7.1]，M在[7.5,7.8]。全部端点可取，同编号对应同一条件下同一样本。哪个编号的两份记录没有公共值？",
+      "options": [
+        "仅N",
+        "两者都没有",
+        "两者都有",
+        "仅M"
+      ],
+      "correct": 3,
+      "hint": "先按编号配对再求交集。",
+      "feedback": "M的第一份上限7.4低于第二份下限7.5，没有交集。N有公共区间[6.9,7.0]。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.route-an-ion-equilibrium-claim-to-the-evidence-column-that-can-test-it.r395-ch-basic",
+      "topic": "chemistry.route-an-ion-equilibrium-claim-to-the-evidence-column-that-can-test-it",
+      "type": "choice",
+      "prompt": "概念图上写“同温下样本甲的pH低于样本乙”。哪份资料能直接核对这一结论？",
+      "options": [
+        "只有乙的颜色记录",
+        "同温同标度的甲乙pH对照表",
+        "甲的容器编号",
+        "两者外观照片的尺寸"
+      ],
+      "correct": 1,
+      "hint": "结论比较了两个样本的同一个量。",
+      "feedback": "核查大小关系需要两个样本在相同条件下的pH读数，颜色或容器编号不能替代这些数据。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.route-an-ion-equilibrium-claim-to-the-evidence-column-that-can-test-it.r395-ch-transfer",
+      "topic": "chemistry.route-an-ion-equilibrium-claim-to-the-evidence-column-that-can-test-it",
+      "type": "choice",
+      "prompt": "概念图结论为“某段时间内水相中X的浓度稳定，且底部固体量持续减少”。同温记录只有三个时刻相同的X浓度。现有证据支持到哪一步？",
+      "options": [
+        "已证明固体量持续减少",
+        "已证明固体完全消失",
+        "三个时刻浓度相同，固体量趋势仍待核对",
+        "已证明这段时间内所有变化都停止"
+      ],
+      "correct": 2,
+      "hint": "把复合结论拆成水相和固相两个判断。",
+      "feedback": "浓度数据只能确认三个记录时刻的数值一致。要判断固体量是否持续减少，还需要相应的固相记录。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.screen-a-paper-ph-interval-with-full-containment-and-partial-overlap.r395-ch-basic",
+      "topic": "chemistry.screen-a-paper-ph-interval-with-full-containment-and-partial-overlap",
+      "type": "choice",
+      "prompt": "纸面分类表给甲的适宜pH为[5.0,6.2]，乙为[6.2,7.5]，两端都包含。pH恰为6.2时符合哪类？",
+      "options": [
+        "仅甲",
+        "甲乙都符合",
+        "仅乙",
+        "两类都不符合"
+      ],
+      "correct": 1,
+      "hint": "检查共同端点是否包括在内。",
+      "feedback": "6.2既是甲的上限也是乙的下限，两者都是闭区间，因而同时符合。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.screen-a-paper-ph-interval-with-full-containment-and-partial-overlap.r395-ch-transfer",
+      "topic": "chemistry.screen-a-paper-ph-interval-with-full-containment-and-partial-overlap",
+      "type": "choice",
+      "prompt": "某记录的pH只确定在[7.2,7.8]。甲的适宜范围为[7.0,7.6]，乙为[7.1,8.0]，丙为[7.4,8.2]。若要求记录可能的每个值都适宜，哪些可选？",
+      "options": [
+        "仅乙",
+        "仅甲",
+        "甲和丙",
+        "三者都可"
+      ],
+      "correct": 0,
+      "hint": "适宜区间要覆盖整个记录区间。",
+      "feedback": "乙包含7.2至7.8全部数值。甲漏掉7.6以上部分，丙漏掉7.4以下部分，二者均只部分重合。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.separate-dissolved-amount-and-visible-solid-in-a-saturation-record.r395-ch-basic",
+      "topic": "chemistry.separate-dissolved-amount-and-visible-solid-in-a-saturation-record",
+      "type": "choice",
+      "prompt": "一份记录写“未见固体颗粒，水相中的目标离子浓度为0.15毫摩尔每升”。应怎样登记？",
+      "options": [
+        "两栏都记零",
+        "将0.15记入固体质量栏",
+        "固相栏记未见，水相栏记0.15毫摩尔每升",
+        "固相栏记已见，水相栏留空"
+      ],
+      "correct": 2,
+      "hint": "观测对象和计量单位要对应。",
+      "feedback": "未见固体描述外观，水相浓度描述溶液内粒子。肉眼是否见到固体不能替代水相读数。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.separate-dissolved-amount-and-visible-solid-in-a-saturation-record.r395-ch-transfer",
+      "topic": "chemistry.separate-dissolved-amount-and-visible-solid-in-a-saturation-record",
+      "type": "choice",
+      "prompt": "甲乙两个样本均可见底部固体。甲水相目标离子读数为0.06，乙低于0.01的检出限，单位相同。哪项结论最准确？",
+      "options": [
+        "两者均有固体，所以浓度相同",
+        "乙水相一定没有这种离子",
+        "甲的固体质量必定较大",
+        "甲水相读数较高，乙不能直接记作零"
+      ],
+      "correct": 3,
+      "hint": "检出限给出的是范围信息。",
+      "feedback": "乙低于0.01，故低于甲的0.06，但不能据此确定为零。固体是否可见也不表示它的质量大小。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.separate-molecular-size-from-intermolecular-distance-when-reading-two-model-scales.r395-ch-basic",
+      "topic": "chemistry.separate-molecular-size-from-intermolecular-distance-when-reading-two-model-scales",
+      "type": "choice",
+      "prompt": "模型甲中分子球直径为3格，中心间距为8格。模型乙中直径为4格，中心间距仍为8格。按同一比例尺，哪项发生变化？",
+      "options": [
+        "球的直径不变，中心间距增大",
+        "两者都增大",
+        "球的直径增大，中心间距不变",
+        "两者都不变"
+      ],
+      "correct": 2,
+      "hint": "把单个球和两球中心之间分别读数。",
+      "feedback": "直径由3变成4，中心间距保持8。图中单个球变大不代表两球中心更远。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.separate-molecular-size-from-intermolecular-distance-when-reading-two-model-scales.r395-ch-transfer",
+      "topic": "chemistry.separate-molecular-size-from-intermolecular-distance-when-reading-two-model-scales",
+      "type": "choice",
+      "prompt": "两球模型沿中心连线的近表面间隙等于中心距减去两个半径。甲模型两球半径分别为1和2格，中心距8格。乙模型两球半径各2格，中心距9格。间隙比较结果是什么？",
+      "options": [
+        "甲多1格",
+        "都是5格",
+        "乙多1格",
+        "都是6格"
+      ],
+      "correct": 1,
+      "hint": "两模型分别减去各自的半径和。",
+      "feedback": "甲为8−1−2＝5格，乙为9−2−2＝5格。中心距增加的1格正好被半径和的增加抵消。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.separate-the-first-dissociation-strength-from-the-number-of-proton-loss-stages.r395-ch-basic",
+      "topic": "chemistry.separate-the-first-dissociation-strength-from-the-number-of-proton-loss-stages",
+      "type": "choice",
+      "prompt": "同温下两种弱酸的第一步电离常数为甲3×10⁻⁵、乙7×10⁻⁶，甲可分一步失去质子，乙可分三步。按第一步常数越大电离倾向越强，哪项判断正确？",
+      "options": [
+        "乙第一步较强，甲步数较多",
+        "甲第一步较强且步数较多",
+        "步数多的一定第一步较强",
+        "甲第一步较强，乙步数较多"
+      ],
+      "correct": 3,
+      "hint": "先把科学记数法中的指数对齐。",
+      "feedback": "3×10⁻⁵等于30×10⁻⁶，大于7×10⁻⁶。另查步数，乙有三步，多于甲。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.separate-the-first-dissociation-strength-from-the-number-of-proton-loss-stages.r395-ch-transfer",
+      "topic": "chemistry.separate-the-first-dissociation-strength-from-the-number-of-proton-loss-stages",
+      "type": "choice",
+      "prompt": "三种弱酸同温资料按“可分步失去质子的步数、第一步常数”记录。P为(2,6×10⁻⁶)，Q为(1,9×10⁻⁵)，R为(3,2×10⁻⁶)。只在步数至少为2的对象中，哪种第一步电离倾向最强？",
+      "options": [
+        "P",
+        "Q",
+        "R",
+        "P与R相同"
+      ],
+      "correct": 0,
+      "hint": "先按步数筛选，再比较常数。",
+      "feedback": "Q仅一步，先排除。P和R都满足步数门槛，P的第一步常数是R的3倍，所以选P。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.sort-water-ion-product-and-neutral-ph-using-matching-temperature-rows.r395-ch-basic",
+      "topic": "chemistry.sort-water-ion-product-and-neutral-ph-using-matching-temperature-rows",
+      "type": "choice",
+      "prompt": "在某温度的课堂模型下，水的离子积为10⁻¹²，中性时氢离子与氢氧根离子浓度相等，两者乘积等于离子积。以摩尔每升计，中性氢离子浓度是多少？",
+      "options": [
+        "10⁻¹²",
+        "10⁻⁶",
+        "10⁻⁷",
+        "10⁻²⁴"
+      ],
+      "correct": 1,
+      "hint": "两个因数相同，求正平方根。",
+      "feedback": "设中性浓度为c，则c²＝10⁻¹²，所以c＝10⁻⁶摩尔每升，离子积本身不能当成单项浓度。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.sort-water-ion-product-and-neutral-ph-using-matching-temperature-rows.r395-ch-transfer",
+      "topic": "chemistry.sort-water-ion-product-and-neutral-ph-using-matching-temperature-rows",
+      "type": "choice",
+      "prompt": "甲温时中性pH为7.2，乙温时中性pH为6.6。两份样本分别处于甲温和乙温，pH都为6.9。按低于同温中性值为酸性、高于为碱性判断，结果依次怎样？",
+      "options": [
+        "碱性、酸性",
+        "都是酸性",
+        "酸性、碱性",
+        "都是中性"
+      ],
+      "correct": 2,
+      "hint": "各自减去所处温度的中性参照。",
+      "feedback": "甲温的6.9比7.2低，乙温的6.9比6.6高，所以两者分别呈酸性和碱性。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.test-whether-a-periodic-crystal-projection-identifies-the-stacking-on-hidden-layers.r395-ch-basic",
+      "topic": "chemistry.test-whether-a-periodic-crystal-projection-identifies-the-stacking-on-hidden-layers",
+      "type": "choice",
+      "prompt": "晶体模型中P和Q的水平位置完全相同，高度分别为1格与3格。沿竖直方向俯视时二者重合。哪种记录能直接分辨它们的上下位置？",
+      "options": [
+        "保留高度轴的侧视图",
+        "同方向俯视图再放大两倍",
+        "只比较俯视点的横坐标",
+        "只记录俯视图背景色"
+      ],
+      "correct": 0,
+      "hint": "俯视投影省略了哪个方向？",
+      "feedback": "俯视时高度差被压到同一点。保留高度轴的侧视图能显示1格和3格的不同位置。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.test-whether-a-periodic-crystal-projection-identifies-the-stacking-on-hidden-layers.r395-ch-transfer",
+      "topic": "chemistry.test-whether-a-periodic-crystal-projection-identifies-the-stacking-on-hidden-layers",
+      "type": "choice",
+      "prompt": "晶体的水平坐标记作(x,y)，高度为z。俯视时A、B、C都落在(2,4)，另一张侧视图标出三点的(x,z)分别为(2,3)、(2,1)、(2,2)。由下到上的次序是什么？",
+      "options": [
+        "A、B、C",
+        "B、C、A",
+        "A、C、B",
+        "C、B、A"
+      ],
+      "correct": 1,
+      "hint": "从第二幅图读取z并升序排列。",
+      "feedback": "B的高度1最小，C为2，A为3。水平投影重合并不表示处于同一高度。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.track-intermolecular-paths-around-a-closed-intramolecular-link.r395-ch-basic",
+      "topic": "chemistry.track-intermolecular-paths-around-a-closed-intramolecular-link",
+      "type": "choice",
+      "prompt": "分子模型用字母标分子，用数字标位点。虚线为M1—M3、M2—N1、N2—N4。只看跨分子的联系，一共有几条？",
+      "options": [
+        "2条",
+        "3条",
+        "0条",
+        "1条"
+      ],
+      "correct": 3,
+      "hint": "比较每条虚线两端的字母。",
+      "feedback": "首尾两条的端点属于同一分子，只有M2—N1跨越M和N两个分子。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.track-intermolecular-paths-around-a-closed-intramolecular-link.r395-ch-transfer",
+      "topic": "chemistry.track-intermolecular-paths-around-a-closed-intramolecular-link",
+      "type": "choice",
+      "prompt": "四个分子A、B、C、D之间，虚线记录为A1—B1、B2—C1、C2—C3、D1—D2。把同一分子看作一个节点，只用跨分子虚线连接。从A能到达的其他分子有哪些？",
+      "options": [
+        "仅B",
+        "B和C",
+        "B、C和D",
+        "仅D"
+      ],
+      "correct": 1,
+      "hint": "先删除同一字母内部的联系，再沿跨分子边追踪。",
+      "feedback": "跨分子边只有AB和BC，所以从A能通过B到达C。D只有内部联系，无法从A到达。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.verify-a-layer-gap-by-reading-the-profile-not-the-parallel-line-view.r395-ch-basic",
+      "topic": "chemistry.verify-a-layer-gap-by-reading-the-profile-not-the-parallel-line-view",
+      "type": "choice",
+      "prompt": "层状晶体的各层水平。沿垂直于层面的方向俯视，图中同一层两个相邻点的距离为2格。这个量描述什么？",
+      "options": [
+        "相邻两层的间隔",
+        "所有层的总厚度",
+        "层数",
+        "层内相邻点的间距"
+      ],
+      "correct": 3,
+      "hint": "先问两点是不是在同一层。",
+      "feedback": "两点同处一层，所读距离描述层内排列。层间间隔需比较不同层沿法向的位置。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.verify-a-layer-gap-by-reading-the-profile-not-the-parallel-line-view.r395-ch-transfer",
+      "topic": "chemistry.verify-a-layer-gap-by-reading-the-profile-not-the-parallel-line-view",
+      "type": "choice",
+      "prompt": "同一比例尺下，两模型的侧视图分别显示五层平行点列。第一层到第五层的垂直跨度甲为16格、乙为20格，各自层间等距。俯视图显示两者层内最近邻距离均为3格。哪项正确？",
+      "options": [
+        "乙的层间距多4格，层内间距相同",
+        "两者层间距都是3格",
+        "乙的层间距比甲多1格，层内间距相同",
+        "乙层内间距比甲多1格"
+      ],
+      "correct": 2,
+      "hint": "五层之间有四段间隔。",
+      "feedback": "甲层间距16÷4＝4格，乙为20÷4＝5格，相差1格。俯视的3格是另一方向上的层内距离。",
+      "transfer": true
     }
   ]
 }

@@ -2,53 +2,262 @@
 
 简体中文 · [English](README.en.md)
 
+## R420 · 九科关联路径
+
+九科独立图谱覆盖语文、数学、英语、物理、化学、生物、历史、地理、道德与法治。25,822 个已登记知识点均有题目和同科关联。仅使用这九科的 48,645 条关系，每个知识点都可在四步内到达另一科。逆向查阅先修关系的步骤已标明。该检查不验证教材版本完整性。
+
+R412 新增课标核对表。outcomes.csv 列出九科已登记的 4,362 条学习要求和对应题数。standards-review.csv 区分直接登记的 7,498 个知识点和待核查项。邻近路径仅供查阅，不能证明符合课标。
+
+新增 43 条同科先修关系，连接此前无法沿同科关系查到课标条目的 388 个知识点。
+
+按条目标识和知识点编号筛选 outcome-questions.csv，可查阅 84,852 条题目关联和 63,238 道不同题目的题干。同一题可支持多条学习要求。
+
+R415 为数学、道德与法治、地理和生物补入 20 个知识点的 37 道题。evidence-review.csv 列出匹配理由，并将 132 项补充材料单列待核查，未计入直接登记。
+
+语文新增 32 个知识点的课标练习入口，每组各有一道基础题和一道迁移题。整本书阅读的准备练习仍需结合课堂观察。
+
+本批 132 项补充材料涉及 146 个教材位置，已对照全部 140 个不同页面的文字。supplementary-pages.csv 记录来源文件哈希、原页依据与需要合读的内容。原页复核与课标直接登记分别统计。新增 5 条语文关联和 3 条跨科关联，涉及从描写中找证据、读流程图和区分观察与转述。
+
+九科共有 150,396 道诊断题，另有 14 道预览例题。全库包含 41,895 个知识点与发展目标、185,817 道诊断题和 73,013 条关联。其余八门普通学科还有 542 个在库点待配。详见[分科覆盖表](content/standards/STATUS.md)。
+
+`python tests/export_core_nine.py . core-nine.zip`
+
 Knowhow 是供 Jenny 使用的学前至高中知识库。Rust 服务内嵌知识点、关联图谱、诊断题、活动观察和教材定位，可以独立运行。学生能按学科、学段、年级或教材筛选知识点，作答后查看反馈并继续 SQLite 中保存的学习会话。
 
-当前收录 23 个领域的 41,811 个知识点和发展目标，以及 180,147 道诊断题。69,444 条关系包含 47,634 条学科内关系和 21,810 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 25,738 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 20,649 个另有直接的跨学科关系。其余八门普通学科另有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,797 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
+## R410 九至十二年级数学跨科练习
 
-英语、物理、生物、道德与法治增加 433 个选练入口。英语读职业对话，区分同伴的猜测和本人想做的工作。物理比较光和声音的传播条件，判断哪种信号可以穿过真空。生物学从投篮动作出发，解释氧怎样到达正在运动的肌肉。道德与法治改写一则虚构的保护故事，判断哪些做法值得介绍、哪些个人信息应当隐去。新增 405 个知识点、866 道诊断题和 810 条图谱关系，其中 405 条跨学科。 [闽教版英语六年级下册（三年级起点）](content/textbooks/english-fujian-six-lower-page-practice.md) · [教科版物理八年级上册](content/textbooks/physics-jiaoke-eight-upper-page-practice.md) · [北师大版生物学七年级下册](content/textbooks/biology-bnu-seven-lower-page-practice.md) · [统编版道德与法治六年级下册（五四学制）](content/textbooks/civics-five-four-six-lower-page-guide.md)
+[249 道练习与解答](content/textbooks/cross-subject-practice-r410.md)将 56 个九年级和 193 个高中数学知识点与其他主科相连。每道题对应一条可从两端查看的辅助关联。以九科的 25,822 个知识点为范围，325 个知识点的最短跨科路径缩短，所有已登记主科知识点均能在四步以内连接到另一门主科。步数描述关联距离，教材与课标覆盖仍需逐项核验。
 
-英语、数学、地理、化学增加 488 个选练入口。英语读购物对话，先听清每瓶的价格，再算两瓶的总价。数学把 24 个桃子平均放入 3 个盘子，解释 24 除以 3 求的是什么。地理根据要观察的范围，为看全球海陆分布和给新同学指路分别选工具。化学比较两杯外观相同的水，判断哪些证据能说明成分有差异。新增 420 个知识点、976 道诊断题和 840 条图谱关系，其中 420 条跨学科。 [接力版英语六年级下册（三年级起点）](content/textbooks/english-jieli-six-lower-page-practice.md) · [北师大版数学二年级下册](content/textbooks/math-bnu-two-lower-page-guide.md) · [粤教粤人版地理七年级上册](content/textbooks/geography-guangdong-seven-upper-page-practice.md) · [沪教版化学九年级上册](content/textbooks/chemistry-hujiao-nine-upper-page-practice.md)
+## R409 七、八年级数学跨科练习
 
-英语、数学、物理、化学增加 414 个选练入口。英语从观察日记中分清首次记录到变化的日期与变化实际发生的日期。数学读《图书角》，想一想怎样把 28 本和 7 本先凑成 30 本再算总数。物理比较同一小球漂浮时排开的液体体积，判断哪杯液体密度更大。化学读电子云图，区分电子出现的概率和运动轨迹。新增 349 个知识点、828 道诊断题和 698 条图谱关系，其中 349 条跨学科。 [人教版 PEP 英语五年级下册（2011 年课标）](content/textbooks/english-pep-five-lower-2011-page-practice.md) · [北师大版数学二年级上册](content/textbooks/math-bnu-two-upper-page-guide.md) · [苏科版物理八年级下册](content/textbooks/physics-jiangsu-eight-lower-page-practice.md) · [沪科技版高中化学选择性必修第二册](content/textbooks/chemistry-sstp-structure-page-practice.md)
+[163 道练习与解答](content/textbooks/cross-subject-practice-r409.md)将 43 个七年级和 120 个八年级数学知识点与其他主科相连。每道题对应一条可从两端查看的辅助关联。以九科的 25,822 个知识点为范围，205 个知识点的最短跨科路径缩短，仍需至少五步的从 414 个降至 249 个。步数描述关联距离，不代表学习难度。
 
-英语、语文、地理、历史增加 362 个选练入口。英语读访谈开场白，辨认说话的场合。语文读《观潮》，区分听到的潮声和解释潮势的地形条件。地理结合节气和物候，思考同一节气各地的景象为什么不同。历史先读图例，再判断能否根据城市圆点的大小比较人口。新增 172 个知识点、488 道诊断题和 426 条图谱关系，其中 254 条跨学科。 [人教版高中英语选择性必修第二册](content/textbooks/english-pep-selective-two-current-pages.md) · [五四学制语文四年级上册](content/textbooks/chinese-five-four-four-upper-page-guide.md) · [粤教粤人版地理八年级上册](content/textbooks/geography-guangdong-eight-upper-page-practice.md) · [五四学制世界历史第一册](content/textbooks/history-five-four-world-first-reading.md)
+## R408 从语文和小学数学出发
 
-英语、数学、物理、道德与法治增加 300 个选练入口。英语给比赛片段配旁白，找出能说明信任队友的动作。数学估计旗杆长度时，先想一想为什么要从离地高度中减去底座高度。物理追踪遥控玩具车的转向指令和车轮转动所需的能量，分清无线信号和电池各自的作用。道德与法治从找尺子的小事出发，练习说明自己找过哪些地方，再向同学开口借用。新增 173 个知识点、476 道诊断题和 349 条图谱关系，其中 176 条跨学科。 [人教、外研版英语选页阅读](content/textbooks/english-page-connections-three-seven-eight.md) · [北师大版数学三年级上册](content/textbooks/math-bnu-three-upper-page-guide.md) · [苏科版物理九年级下册](content/textbooks/physics-jiangsu-nine-lower-page-practice.md) · [五四学制道德与法治一年级下册](content/textbooks/civics-five-four-one-lower-reading.md)
+[118 道练习与解答](content/textbooks/cross-subject-practice-r408.md)将 51 个语文知识点和 67 个小学数学知识点与其他主科相连。每道题对应一条可从两端查看的辅助关联。以九科的 25,822 个知识点为范围，136 个知识点的最短跨科路径缩短，仍需至少五步的从 532 个降至 414 个。步数描述关联距离，不代表学习难度。
 
-英语、数学、化学、道德与法治增加 315 个选练入口。英语对照两次测量，判断影子变长能否说明物体长高。数学先核实每行果子是否一样多，再判断能否用第一行的个数乘以行数。化学比较两张茶汤照片，先看光照条件能否支持对浓度的判断。道德与法治为班级展板挑选资料，判断联合国大会决议和两国建交公报各能说明什么。新增 182 个知识点、482 道诊断题和 376 条图谱关系，其中 194 条跨学科。 [人教、北师大、译林版英语关联阅读](content/textbooks/english-page-connections-six-eight-nine-ten.md) · [北师大版数学三年级下册](content/textbooks/math-bnu-three-lower-page-guide.md) · [北京版化学九年级下册](content/textbooks/chemistry-beijing-nine-lower-page-practice.md) · [五四学制道德与法治五年级上册](content/textbooks/civics-five-four-five-upper-reading.md)
+## R407 九科跨科练习
 
-英语、数学、物理、生物增加 391 个选练入口。英语从地图和图注提出问题，再读正文核实新航线有没有节省时间。数学把同样长的纸带分别涂上十分之七和百分之六十八，统一计数单位后比较涂色部分。物理从记录表里找出有效读数，再求电阻的平均值。生物比较两组种子的发芽率，说明相差几个百分点。新增 228 个知识点、618 道诊断题和 475 条图谱关系，其中 247 条跨学科。 [沪教版英语六年级下册、九年级下册](content/textbooks/english-shanghai-six-nine-lower-page-practice.md) · [北师大版数学四年级下册](content/textbooks/math-bnu-four-lower-page-guide.md) · [苏科版物理九年级上册](content/textbooks/physics-jiangsu-nine-upper-page-practice.md) · [冀少版生物八年级上册](content/textbooks/biology-jishao-eight-upper-reading.md)
+[107 道练习与解答](content/textbooks/cross-subject-practice-r407.md)覆盖英语、数学、语文、物理、化学、生物、历史、地理和道德与法治。每道题对应一条可从两端查看的辅助关联。以九科的 25,822 个知识点为范围，146 个知识点的最短跨科路径缩短，仍需至少五步的从 668 个降至 532 个。步数描述关联距离，不代表学习难度。
 
-英语、数学、语文、地理增加 541 个选练入口。英语读探望长辈的对话，找出哪句话改变了自己对生日的判断。数学想象长方形纸旗绕一条边转一圈，判断它扫出的立体。语文看猜灯谜的插图，分清看得见的动作和自己的猜想。地理比较山峰和山脚的海拔，算出两地的相对高度。新增 266 个知识点、716 道诊断题和 559 条图谱关系，其中 293 条跨学科。 [译林版英语五、六年级上下册](content/textbooks/english-yilin-primary-grade-five-six-page-reading.md) · [北师大版数学六年级下册（2011 年课标）](content/textbooks/math-bnu-six-lower-page-guide.md) · [五四学制语文一年级下册、二年级上册](content/textbooks/chinese-five-four-one-lower-two-upper-reading.md) · [湘教版地理八年级上册](content/textbooks/geography-junior-xiang-eight-upper-page-practice.md)
+## R407 九科跨科练习
 
-英语、数学、语文、道德与法治增加 462 个选练入口。英语读学习记录，按事件发生的先后整理一段经历。数学比较包装盒占用的桌面和包裹外壳需要的纸，分清底面积与表面积。语文从雪地里的脚印认出小鸡。道德与法治想一想，值日时怎样提醒同学把挡路的扫帚放好。新增 158 个知识点、454 道诊断题和 360 条图谱关系，其中 202 条跨学科。 [科普版英语八年级下册](content/textbooks/english-junior-kepu-eight-lower-page-practice.md) · [北师大版数学五年级下册（2011 年课标）](content/textbooks/math-bnu-five-lower-page-guide.md) · [五四学制语文一年级上册](content/textbooks/chinese-five-four-one-upper-reading.md) · [五四学制道德与法治二年级上下册](content/textbooks/civics-five-four-two-school-and-home.md)
+[107 道练习与解答](content/textbooks/cross-subject-practice-r407.md)覆盖英语、数学、语文、物理、化学、生物、历史、地理和道德与法治。每道题对应一条可从两端查看的辅助关联。以九科的 25,822 个知识点为范围，146 个知识点的最短跨科路径缩短，仍需至少五步的从 668 个降至 532 个。步数描述关联距离，不代表学习难度。
 
-英语、数学、语文、化学增加 494 个选练入口。英语读两位作家的故事，对照早年的志向和后来为人熟知的作品。数学把左边裁下的三角形平移到右边，检查图案能否无缝拼合、面积有没有改变。语文读桥洞和倒影的描写，找出作者打比方时抓住的形状特点。化学对照相邻两次观察，判断某个现象最早可能在什么时间出现。新增 131 个知识点、508 道诊断题和 330 条图谱关系，其中 199 条跨学科。 [外研版高中英语选择性必修第四册](content/textbooks/english-senior-fltrp-selective-four-page-practice.md) · [北师大版数学五年级上册（2022 年课标）](content/textbooks/math-bnu-five-upper-page-guide.md) · [五四学制语文四年级下册](content/textbooks/chinese-five-four-four-lower-reading.md) · [人教版五四学制化学八年级全一册](content/textbooks/chemistry-junior-pep-54-eight-page-guide.md)
+## R406 首次定位到教材的练习
 
-英语、数学、语文、化学增加 282 个选练入口。英语结合对白和动作，推断人物笑容背后的感受。数学在残留的圆弧上画两条不平行的弦，用它们的垂直平分线找回圆心。语文对照写字表和词语表，在词语里辨认字形。化学从表格和曲线中查找同一温度下不同物质的溶解度。新增 78 个知识点、358 道诊断题和 211 条图谱关系，其中 133 条跨学科。 [外研版高中英语选择性必修第三册](content/textbooks/english-senior-fltrp-selective-three-page-practice.md) · [北师大版数学六年级上册（2022 年课标）](content/textbooks/math-bnu-six-upper-page-guide.md) · [五四学制语文四年级下册](content/textbooks/chinese-five-four-four-lower-written-words.md) · [人教版五四学制化学九年级全一册](content/textbooks/chemistry-junior-pep-54-nine-page-guide.md)
+[按学科和教材查阅](handoff/windows/R406.md)。技术与工程 8 组、艺术 19 组、体育与健康 33 组，共 60 个知识点首次登记教材原页和对应的基础、迁移题。十七科未登记版本的知识点从 305 个降到 245 个。题目与关联图谱保持不变。
 
-英语、数学、地理、生物增加 339 个选练入口。英语对照演讲日期和回溯词，分清发言时间与讲述的历史年代。数学按四位一组辨认大数的数位，再读列车时刻表计算往返用时。地理把地球适宜生命存在的外部条件和自身条件分开记录。生物学根据显微图的观察范围判断一次计数能说明什么。新增 254 个知识点、678 道诊断题和 547 条图谱关系，其中 293 条跨学科。 [外研版高中英语选择性必修第二册](content/textbooks/english-senior-fltrp-selective-two-page-practice.md) · [北师大版数学四年级上册（2022 年课标）](content/textbooks/math-bnu-four-upper-page-guide.md) · [人教版高中地理必修第一册](content/textbooks/geography-pep-required-one-page-guide.md) · [北师大版生物学七年级上册（2022 年课标）](content/textbooks/biology-junior-north-seven-upper-continuous-reading.md)
+## R405 数学跨科应用
 
-英语、数学、历史、生物增加 323 个选练入口。英语用带日期的观察日记区分首次看见花开和实际开花的时间。数学在方格纸上交换压缩与旋转的顺序，比较同一个点的落点。历史用月份辨别同年事件的先后，两版教材的相同页面共用练习。生物学用记录中的对象分清亲子遗传与类群演化。新增 161 个知识点、352 道诊断题和 375 条图谱关系，其中 214 条跨学科。 [外研版高中英语选择性必修第一册](content/textbooks/english-senior-fltrp-selective-one-page-practice.md) · [人教 A 版选修 4-2《矩阵与变换》（2003 年课标）](content/textbooks/math-pep-a42-span-page-guide.md) · [五四学制中国历史第四册与统编八下](content/textbooks/history-junior-pep-54-china-fourth-page-guide.md) · [冀少版生物学八年级下册](content/textbooks/biology-junior-jishao-eight-lower-continuous-reading.md)
+[按知识点选练](content/textbooks/cross-subject-practice-r405.md)。本次增加 250 条直接跨科关联，每条配一项原创任务和参考答案。选取的知识点原先至少要经过五条关联才能在十七科图谱中到达另一学科，现可直接查看应用。例如，第 3 秒末的平均速率和它的变化率分别是多少？学生先用物理确定路程和时间，再用数学核对商的导数。箭头表示学习顺序，不限制学生选题。
 
-英语、历史、生物、物理增加 366 个选练入口。英语辨别一项调查引起了关注，还是已经解决了问题。历史对照两册教材的时间线，区分事件发生的先后。生物学从跑步场景中区分能直接看到的活动和需要更多证据的健康评价。物理按联网路径估算信号传播时间，再与设备处理时间区分。新增 227 个知识点、454 道诊断题和 492 条图谱关系，其中 265 条跨学科。 [外研版高中英语必修第三册](content/textbooks/english-senior-fltrp-required-three-page-practice.md) · [五四学制中国历史第三册与统编八上](content/textbooks/history-junior-pep-54-china-third-page-guide.md) · [苏科版生物学八年级下册](content/textbooks/biology-junior-suke-eight-lower-continuous-reading.md) · [物理与信息技术必修二跨科练习](content/textbooks/physics-yue-it-systems-page-guide.md)
+## R404 数学与语文的跨科应用
 
-英语、语文、物理、道德与法治增加 223 个选练入口。英语从教室共用场景中找出一条合适的班规。语文把人物已经做过的事与还在设想的事分开。物理沿实际曲线量路程，再与起点到终点的直线距离比较。道德与法治从想掌握的本领出发，选择自己能完成的第一步。新增 223 个知识点、446 道诊断题和 527 条图谱关系，其中 304 条跨学科。 [人教版 PEP 英语四年级下册](content/textbooks/english-pep-four-lower-page-practice.md) · [五四学制统编语文四上和五上选段](content/textbooks/chinese-five-four-reading-evidence.md) · [沪科技版高中物理必修第二册](content/textbooks/physics-shanghai-required-two-guide.md) · [道德与法治三上和六下选段](content/textbooks/civics-learning-and-shared-life.md)
+[按知识点选练](content/textbooks/cross-subject-practice-r404.md)。本次增加 85 条直接跨科关联，每条配一项原创任务和参考答案。选取的知识点原先至少要经过五条关联才能在十七科图谱中到达另一学科，现可直接查看应用。箭头表示学习顺序，不限制学生选题。
 
-英语、物理、生物、道德与法治增加 140 个选练入口。英语用一条景物细节解释想去某地的理由。物理从彩带上不同标记开始起伏的先后判断扰动传向哪一端。生物学把题中的判断与教材图文逐项对照，指出支持判断的证据。道德与法治从钱学森的回忆中找出能说明中学生活影响的细节。新增 140 个知识点、280 道诊断题和 308 条图谱关系，其中 168 条跨学科。 [人教版 PEP 英语六年级上册](content/textbooks/english-pep-six-upper-page-practice.md) · [高中物理机械波与家庭电路选段](content/textbooks/physics-jiaoke-waves-shanghai-home-guide.md) · [初中生物学三册选段](content/textbooks/biology-junior-three-intervals-reading.md) · [小学及五四学制道德与法治四册选段](content/textbooks/civics-four-school-life-segments.md)
+## R403 九科跨科练习
 
-英语、语文、历史、地理增加 98 个选练入口。英语对读两份朋友介绍，找出共同点并用 both 表达。语文读《北京的春节》，想一想删去摊上的春联和年画，读者还能从哪些细节看出快过年了。历史对照冯子材小传和注释，区分钦州的历史归属和今天的行政区划。地理比较塔拉滩同地同季的植被盖度，区分首尾变化和中途回落。新增 98 个知识点、196 道诊断题和 216 条图谱关系，其中 118 条跨学科。 [人教版 PEP 英语五年级上册](content/textbooks/english-pep-five-upper-page-practice.md) · [统编语文六年级下册](content/textbooks/chinese-primary-pep-six-lower-2019-continuous-reading.md) · [统编历史八上和选择性必修 1 选段](content/textbooks/history-social-records-two-segments.md) · [地理四册区域案例选段](content/textbooks/geography-regional-evidence-four-segments.md)
+[按知识点选练](content/textbooks/cross-subject-practice-r403.md)。本次增加 71 条直接跨科关联，每条配一项原创任务和参考答案。选取的知识点原先至少要经过四条关联才能在十七科图谱中到达另一学科，现可直接查看应用。箭头表示学习顺序，不限制学生选题。
 
-英语、语文、物理、地理增加 294 个选练入口。英语看两人合提篮子的照片，用 together 说明合作。语文读《草原》，从衣裳颜色和队伍的动势解释作者为什么想到彩虹。物理观察杯口发声，区分声音的来源和听到的差别。地理从课间休息地点出发，追问树荫和同学选择的关系。新增 263 个知识点、588 道诊断题和 559 条图谱关系，其中 296 条跨学科。 [人教版 PEP 英语四年级上册](content/textbooks/english-pep-four-upper-page-practice.md) · [统编语文六年级上册](content/textbooks/chinese-primary-pep-six-upper-continuous-reading.md) · [苏科版物理八年级上册](content/textbooks/physics-jiangsu-eight-upper-page-guide.md) · [人教版地理七年级上册](content/textbooks/geography-pep-seven-upper-page-guide.md)
+## R402 按教材章节选练
 
-英语、语文、生物、道德与法治增加 215 个选练入口。英语区分多久制订一次计划和用什么方式记录计划。语文读《桂花雨》，解释眼前的花为什么让作者想起儿时的院落。生物学根据图表解释内环境怎样保持相对稳定。道德与法治从分享跳格子的新玩法出发，练习边说边示范第一步。新增 215 个知识点、430 道诊断题和 470 条图谱关系，其中 255 条跨学科。 [沪教版五四学制英语六年级上册](content/textbooks/english-she54-six-upper-page-practice.md) · [统编语文五年级上册](content/textbooks/chinese-primary-pep-five-upper-continuous-reading.md) · [浙科版生物学选择性必修1《稳态与调节》](content/textbooks/biology-zhejiang-regulation-page-guide.md) · [统编道德与法治一年级下册](content/textbooks/civics-pep-one-lower-page-guide.md)
+[查看 101 组练习与对应页](handoff/windows/R402.md)。新增科学 50 组、技术与工程 7 组、艺术 27 组、信息科技 11 组、体育与健康 6 组。每组沿用已有的一道基础题和一道迁移题，题库和图谱数量不变。十七科按“知识点、版本、册次”统计的原页练习缺口从 973 项降至 877 项。其中 5 组首次登记人教版高中通用技术，未登记版本的知识点从 310 个降至 305 个。
 
-英语、数学、历史、化学增加 478 个选练入口。英语从小组人数和一天用水量判断人均用水量。数学从日常物品辨认立体图形。历史从粮食结余追问社会分工的条件。化学用观察到的现象和证据解释物质的变化。新增 368 个知识点、956 道诊断题和 740 条图谱关系，其中 372 条跨学科。 [沪教版五四学制英语八年级上册](content/textbooks/english-she54-eight-upper-page-practice.md) · [北师大版数学七年级上册](content/textbooks/math-bnu-seven-upper-page-guide.md) · [统编历史选择性必修2《经济与社会生活》](content/textbooks/history-senior-economic-and-social-life-continuous-reading.md) · [北京版化学九年级上册](content/textbooks/chemistry-beijing-nine-upper-page-guide.md)
+## R401 教材原页练习核对
 
-英语、语文、物理、生物增加 275 个选练入口。英语从智能家居插图分辨可见物品和待核实的功能。语文读《祖父的园子》，从孩子找谷穗的动作推断他的想法。物理从篮球的连续位置判断运动轨迹。生物学区分个体繁殖和生物多样性保护两类问题。新增 177 个知识点、550 道诊断题和 376 条图谱关系，其中 199 条跨学科。 [沪教版五四学制英语七年级上册](content/textbooks/english-she54-seven-upper-page-practice.md) · [统编语文五年级下册](content/textbooks/chinese-primary-pep-five-lower-continuous-reading.md) · [粤教版高中物理必修第二册](content/textbooks/physics-yue-required-two-page-guide.md) · [人教版生物学八年级下册](content/textbooks/biology-junior-pep-eight-lower-continuous-reading.md)
+一个知识点可以有独立练习，也可以只在某一册教材中有对应页面的题。查找还缺哪一册，请用[原页核对清单](handoff/windows/R401.md)。
 
-英语、生物、道德与法治、地理增加 302 个选练入口。英语读音乐节图注，区分器乐独奏和集体合唱。生物学观察叶片排列，区分所见现象和对其意义的解释。道德与法治沿时间线整理延安参观记录。地理读东北地区地形图，辨认周围山脉。新增 302 个知识点、604 道诊断题和 647 条图谱关系，其中 345 条跨学科。 [沪教版五四学制英语七年级下册](content/textbooks/english-she54-seven-lower-page-practice.md) · [人教版生物学七年级上册](content/textbooks/biology-junior-pep-seven-upper-continuous-reading.md) · [统编道德与法治九年级上册](content/textbooks/civics-pep-nine-upper-page-guide.md) · [粤教粤人版地理八年级下册](content/textbooks/geography-guangdong-eight-lower-page-guide.md)
+十七科登记的 28,327 个知识点中，310 个未登记版本，354 个已登记但没有任何册次具备原页练习，437 个有部分册次待核。其余 27,226 个在每个已登记册次中都有原页练习。这些统计只反映当前登记记录。
+
+## R400 十七科覆盖核对
+
+两个教室都装了自动调光装置，却同时停灯。只画一个房间的控制流程，能解释这次变化吗？[188 个跨科任务](content/textbooks/cross-subject-practice-r400.md)把各科的方法放在同一个问题里，要求学生说明哪些判断已有依据、哪些还要补查。
+
+本次为信息科技、思想政治、科学补入 48 道题。九科加上体育与健康、科学、信息科技、艺术、思想政治、技术与工程、劳动和综合实践活动，共登记 28,327 个知识点。每个点都有独立基础题和迁移题、同科关联和跨科路径。[导出明细和核对范围](handoff/windows/R400.md)
+
+## 九科覆盖核对
+
+[导出年级汇总和逐点清单](handoff/windows/R399.md)可以查看某个知识点的普通基础题、迁移题、教材专属题、同科关联和跨科路径。当前九科登记 25,822 个知识点，全部具备普通题对、同科关联和跨科路径。19,979 个有直接跨科关系，其余 5,843 个需要经过同科知识点。
+
+统计范围以库内登记为准。尚未登记的课标要求、教材原页核验和学生实际掌握程度需要分别检查。
+
+## R398 跨学科练习
+
+同一条匀变速运动记录只覆盖前三秒，为什么一条满足方程的直线仍会画出多余的点？[八项课堂追问](content/textbooks/cross-subject-practice-r398.md)从语文、英语、生物、数学和物理的具体任务出发，每题都附推理过程。
+
+新关联为 16 个原本需要间接查找的知识点提供直接跨科路径。九科已登记的 25,822 个知识点均有同科关联和跨科路径，其中 19,979 个有直接跨科关系。[检查方法](handoff/windows/R398.md)
+
+## R397 英语调查与信息核对
+
+Tom 每周五都去游泳，自己却说喜欢下棋。填兴趣调查表时，哪条信息来自 Tom 本人？这类练习让学生区分亲眼所见、本人表达和同伴转述。
+
+[按年级选练](content/textbooks/independent-r397.md)为五年级 121 个、八年级 269 个、九年级 142 个知识点新增 1,064 道普通诊断题。九科已登记的 25,822 个知识点现均有独立基础题和迁移题。教材原页核验和课程完整性仍在检查。[核对方法](handoff/windows/R397.md)
+
+## R396 英语普通诊断
+
+听小组讨论时，Jo 先说要做花形灯笼，后来改了主意。她和 Mina 最后各做什么？这道题要求学生把人名、最初的想法和最终分工分开记录。
+
+[按年级选练](content/textbooks/independent-r396.md)新增 308 个知识点的 616 道题，其中 8 道听辨题使用已有录音。九科已登记知识点中仍有 532 个英语知识点缺少普通诊断题对。[范围与检查方法](handoff/windows/R396.md)
+
+## R395 历史与化学普通诊断
+
+一件瓷器的纹样能说明什么？要判断它曾流通到哪里，还得查哪些出土记录？[按年级选练](content/textbooks/independent-r395.md)把 171 个历史知识点和 31 个化学知识点放回具体材料中，每个知识点都有基础题、迁移题和关联路径。
+
+新增 404 道题。九科已登记知识点中仍有 840 个英语知识点缺少普通诊断题对。[核对范围](handoff/windows/R395.md)
+
+## R394 七科普通诊断
+
+同一条记录说“效率显示为 100%”，原始数据却是输入 1000 焦耳、有用功 998 焦耳。学生要从原始数据找出取整时隐藏的损耗。这样的题可以直接按知识点练习，题干给出所需材料。
+
+[七科选练与关联路径](content/textbooks/independent-r394.md)新增 514 道题，覆盖此前只能按教材栏目练习的 257 个知识点。九科中仍有 1,042 个已登记知识点缺少成对的普通诊断题，涉及英语 840 个、历史 171 个和化学 31 个。[范围与复核](handoff/windows/R394.md)
+
+## R393 英语、地理与道德与法治
+
+两地会面后开办了读书会，能否断定读书会由会面促成？[四道跨科讨论题](content/textbooks/cross-subject-practice-r393.md)用英语时间轴、地理资料和历史记录帮助学生区分先后顺序、参与方式与实际成果。
+
+[四册逐页索引](content/textbooks/five-four-r393.md)新增 169 组、338 道原创题，涉及 146 个知识点。覆盖鲁科版英语四下第 1–41 页、中华中图版地理七下第 4–45 页、统编版道德与法治八下第 1–42 页和九下第 1–44 页。[核对范围](handoff/windows/R393.md)
+
+## R392 英语、地理与物理四册选练
+
+河边画出了排水口，能据此判断下游的水有多浑浊吗？[三道跨科讨论题](content/textbooks/cross-subject-practice-r392.md)引导学生分清感受与读数、温度与温差、污染线索与水体观测。
+
+[逐页索引](content/textbooks/five-four-r392.md)新增 168 组、336 道原创题，涉及 159 个知识点。五四学制公开预览覆盖鲁科版英语四上第 1–40 页、鲁教版地理六下第 1–44 页、鲁科版物理八上和九上各第 1–42 页。[范围与核对方法](handoff/windows/R392.md)
+
+## R391 从函数图像读物理记录
+
+两条曲线的最高点和最低点都相差两格，能断定整条曲线平移了两格吗？[四道跨科练习](content/textbooks/cross-subject-practice-r391.md)从选择变量、核对平方关系、比较纵差到判断可达峰值，把九上数学接到物理读图中。
+
+[四册逐页索引](content/textbooks/five-four-r391.md)新增 170 组、340 道原创题，涉及 148 个知识点。覆盖五四学制沪教版数学七下、八上、九上各第 1–42 页和鲁科版生物六下第 1–44 页。[选练与核验范围](handoff/windows/R391.md)
+
+## R390 数学与生物逐页练习
+
+前 100 度电每度 0.5 元，超出部分每度 0.7 元。用了 110 度，可以直接乘 0.7 吗？从五年级数学的分档计算，到物理课上的电费账单，[五道跨科练习](content/textbooks/cross-subject-practice-r390.md)给出了推理过程。
+
+[四册索引](content/textbooks/five-four-r390.md)新增 166 组、332 道原创题，涉及 161 个知识点。公开预览覆盖沪教版数学五上、七上和生物八上各第 1–42 页，以及鲁科版生物六上第 1–40 页。均按五四学制选册。[范围与核验](handoff/windows/R390.md)
+
+## R389 九科跨科练习
+
+一份名单上，女性代表从 4 人增加到 6 人，占比也上升了吗？[第 4 题](content/textbooks/cross-subject-practice-r389.md#4-到场人数和参与比例)让学生把两次会议的代表总数放回材料，再判断哪些结论有依据。
+
+[130 道新题和解析](content/textbooks/cross-subject-practice-r389.md)将 260 个此前需要同科中转的知识点直接连到其他主科。九科 25,806 个知识点中，19,944 个有直接跨科关系，5,862 个沿同科路径连接其他主科。[按学科选题与复核](handoff/windows/R389.md)
+
+开发版共有 41,879 个知识点与发展目标、181,825 道诊断题和 71,691 条关联，其中 23,986 条跨学科。跨科选练另计。
+
+## R388 五四学制四册选练
+
+两地都离赤道 18°，会不会分处南北半球？学生先在数轴上标出距零点同样远的两个数，再看纬度数值还缺什么信息。[三道跨科题与解析](content/textbooks/cross-subject-practice-r388.md)
+
+[四册逐页索引](content/textbooks/five-four-r388.md)新增 168 组选练、336 道原创诊断题，涉及 148 个知识点。数学与地理按五四学制选择「初中」「六年级」。本次覆盖的是公开预览中的正文范围。
+
+| 教材 | 页码 | 题数 |
+|---|---|---|
+| 沪教版数学六上 | 1–42 | 84 |
+| 鲁科版英语三上 | 1–40 | 80 |
+| 鲁教版地理六上 | 1–44 | 88 |
+| 统编版道德与法治九上 | 1–42 | 84 |
+
+R386 的 72 道原创拓展题现仅从对应栏目选取。[选练方法、预览范围与验证](handoff/windows/R388.md)
+
+## R387 九科新增 100 道跨科练习
+
+两个小组各有 12 分钟，一组 3 人，另一组 6 人。每个人都能讲一样久吗？[第 24 题](content/textbooks/cross-subject-practice-r387.md#24-每组各一次就一样多吗)请学生先算每人的时间，再按事先承诺的分配标准重新安排。
+
+[100 道题和解析](content/textbooks/cross-subject-practice-r387.md)把另外 200 个知识点直接连到其他主科。九科 25,803 个知识点中，19,680 个有直接跨科关系，6,123 个通过同科路径关联其他主科。开发版现有 41,876 个知识点及发展目标、181,489 道诊断题和 71,555 条关联，其中跨学科 23,853 条。[使用和核验](handoff/windows/R387.md)
+
+## R386 数学、英语和生物原创拓展
+
+为什么 1 米的蓝绳比 90 厘米的红绳长？第 9 组先统一单位，再用英语比较级说清比较方向。另有镜像几何、短剧接话和生物资料阅读等练习。
+
+[36 组题目、提示和知识路径](content/textbooks/supplement-386.md)覆盖 33 个知识点，共 72 道新题。在对应版本和册次下选择带「原创拓展」的栏目。九科仍有 100 项待核原页或资料类型。[核验范围](handoff/windows/R386.md)
+
+## R385 九科新增 100 道跨科练习
+
+某地饲料用粮从 40 万吨增加到 45 万吨，为什么在粮食需求饼图中的扇形反而变窄了？[第 7 题](content/textbooks/cross-subject-practice-r385.md#7-扇形变窄用量未必减少)给出两年的总需求，学生可以算出两个圆心角，再解释变化。
+
+[100 道跨科练习与参考答案](content/textbooks/cross-subject-practice-r385.md)把 200 个原本需要经同科知识点中转的知识点直接连到另一学科。九科 25,803 个知识点中，19,480 个有直接跨科关系，6,323 个有间接路径。每个知识点都保留同科关系。[分组、年级与核验方法](handoff/windows/R385.md)
+
+开发版共 41,876 个知识点与发展目标、181,417 道诊断题和 71,455 条关系，其中跨学科 23,753 条。跨科练习供教师选用，未计入自动诊断题。
+
+## R384 从图形判断到证据推理
+
+[按教材页查找 150 组练习](content/textbooks/five-four-r384.md)，覆盖沪教版数学三上第 1–42 页、鲁科版英语五下第 2–37 页、沪科技版物理九上第 1–36 页和中华中图版地理七上第 10–45 页。每组含一道基础题和一道迁移题。
+
+三角形只露出一个锐角，能断定它是锐角三角形吗？把三角尺遮住两个角，就能给出一个反例。本批新增 20 个数学知识点，分别连接同科前置知识和另一学科的应用，共 40 条关系。[20 道跨科练习与答案](content/textbooks/cross-subject-practice-r384.md) · [适用范围和核验方法](handoff/windows/R384.md)
+
+本开发版共 41,876 个知识点与发展目标、181,417 道诊断题、71,355 条关系，其中跨学科 23,653 条。保存的九科平台目录中，335/989 个资源编号已匹配同科题组。编号与册次并非一一对应，四册均为部分选练。
+
+## R383 余数的单位与四科选练
+
+[按教材页查找 141 组练习](content/textbooks/five-four-r383.md)，包括沪教版数学二下第 8–42 页、鲁科版英语五上第 1–36 页、沪教版生物七下第 8–42 页、统编版五四学制道德与法治八上第 2–24 和 26–37 页。英语三张单元首页按目录定位。
+
+新增 17 个二年级数学知识点和 34 条关系。比如，35 人参观展览，每个时段最多接待 8 人。算出商 4 余 3 后，学生还要解释为什么需要 5 个时段。这个问题把余数的单位和地理中的访客分流联系起来。[17 道跨科练习与答案](content/textbooks/cross-subject-practice-r383.md) · [路径和验证方法](handoff/windows/R383.md)
+
+本开发版共 41,856 个知识点与发展目标、181,117 道诊断题、71,315 条关系，其中跨学科 23,633 条。保存的九科平台目录中，331/989 个资源编号已匹配同科题组。编号与册次并非一一对应，四册均为部分选练。
+
+## R382 从购物核账到压强估算
+
+[按印刷页查找 141 组练习](content/textbooks/five-four-r382.md)，包括沪教版数学二上第 1–42 页、英语五上第 2–32 页、沪科技版物理八下第 1–35 页和鲁教版地理七下第 12–44 页。各页配一道基础题和一道迁移题。
+
+新增 17 个二年级数学知识点、17 条数学内部关系和 17 条跨科关系。例如，先学会连续扣除两笔支出，再核算采购清单，最后在道德与法治课上判断参加促销是否影响必需品预算。[17 道跨科练习与答案](content/textbooks/cross-subject-practice-r382.md) · [图谱路径和验证方法](handoff/windows/R382.md)
+
+本开发版共 41,839 个知识点与发展目标、180,835 道诊断题、71,281 条关系，其中跨学科 23,616 条。保存的九科平台目录中，327/989 个资源编号已匹配同科题组。编号与册次并非一一对应，四册均为部分选练。
+
+## R381 数学读钟与四科选练
+
+[按印刷页查找 118 组练习](content/textbooks/five-four-r381.md)覆盖沪教版数学一下第 1–42 页、英语四上第 2–30 页、生物七上第 20–42 页，以及统编版五四学制道德与法治七上第 18–41 页。每组有一道基础题和一道迁移题。
+
+新增 11 个一年级数学知识点和 25 条关系。例如，先辨认长短针，再读整时、半时，最后把参观活动按时间排序。[11 道跨科练习与参考答案](content/textbooks/cross-subject-practice-r381.md)分别对应这 11 个新点，按后续学科的年级使用。[路径和验证方法](handoff/windows/R381.md)
+
+本开发版共 41,822 个知识点与发展目标、180,553 道诊断题、71,247 条关系，其中跨学科 23,599 条。保存的九科平台目录中，323/989 个资源编号已匹配同科题组。编号与册次并非一一对应，四册均为部分选练。
+
+## R380 五四学制教材选练
+
+[四册逐页选练表](content/textbooks/five-four-r380.md)收录沪教版数学一上第 1–28 页、沪教版英语三上第 2–22 页、沪科技版物理八上第 7–24 页和鲁教版地理七上第 26–43 页。共增加 85 个选练入口和 170 道诊断题，只在相应教材章节中使用。四册均为局部覆盖。
+
+六年级知识点可以依据五四学制教材明确标注的年级和学段归入初中。未标明这种归属的六年级知识点仍按小学校验。
+
+本开发版有 41,811 个知识点及发展目标、180,317 道诊断题和 71,222 条关系。按保存的平台九科目录，同学科可匹配题组的资源编号增至 319/989。资源编号可能对应同一本书，不能据此计算全册完成率。九科仍有 100 个已登记的知识点与册次组合缺少可按原页选练的题组。[验证与接入说明](handoff/windows/R380.md)
+
+## R379 跨科图谱预览
+
+[497 道数学与语文跨科练习](content/textbooks/cross-subject-practice-r379.md)补上了上批列出的路径缺口。已收录的 25,738 个九科知识点都有同科联系，也都能沿同一方向直接或经同科知识点连接到另一门主科。这个结果不代表所有教材已收录，也不保证每个点都直接跨科。
+
+从仓库根目录运行 `python tests/export_graph.py knowhow.zip`，可导出 GraphML、九科路径索引与配套题号。
+
+R378 · [223 道小学数学与语文跨科练习](content/textbooks/cross-subject-practice-r378.md)
+
+R377 · [254 道跨科练习与解答](content/textbooks/cross-subject-practice-r377.md)
+
+R376 · [301 道数学跨科练习与解答](content/textbooks/cross-subject-practice-r376.md)
+
+R375 · [170 道语文跨科练习及解答](content/textbooks/cross-subject-practice-r375.md)
+
+R374 · [115 道生物跨科练习及解答](content/textbooks/cross-subject-practice-r374.md)
+
+[图谱核验与主线交接](handoff/windows/R379.md)
+
+R373 · [105 道英语和化学跨科练习及解答](content/textbooks/cross-subject-practice-r373.md)
+
+R372 · [52 道物理跨科练习及解答](content/textbooks/cross-subject-practice-r372.md)
+
+R371 · [数学与语文的 42 道跨科练习及解答](content/textbooks/cross-subject-practice-r371.md)
+
+R370 · [19 道跨学科练习和参考答案](content/textbooks/cross-subject-practice-r370.md)
+
+[英语跨科任务 · 给班级纪念册做编辑](content/textbooks/english-civics-yearbook-r369.md) · [六年级英语补练索引](content/textbooks/english-alternate-practice-r369.md)
+
+按已保存的平台九科目录核对，989 个资源编号中有 315 个能直接匹配到原页题组。同书可能有多个编号，匹配到题组也可能仅覆盖部分章节。九科已登记 25,738 个点均有同科联系，21,558 个点另有直接跨科联系。
+
+[跨学科迁移练习](content/textbooks/cross-subject-practice-r368.md) · 8 组试教题单列。
+
+本分支汇总 R348 至 R379 的教材与图谱改动。当前有 41,811 个知识点和发展目标、180,147 道诊断题、71,222 条关系，其中 23,588 条跨科。R369 增加英语六下、物理八上、生物七下和五四学制道德与法治六下共 433 个选练入口。
+
+[88 份分册导读与验收范围](handoff/windows/R369.md) · [已验收主线 R356](https://github.com/MkaliezZ/Knowhow/tree/be16b09164ec90a771e50133385172d7412fafa0)
+
+## R347 主线基准与更新记录
+
+R347 收录 23 个领域的 36,821 个知识点和发展目标，以及 167,843 道诊断题。58,753 条关系包含 42,644 条学科内关系和 16,109 条跨学科关系，忽略方向后全部条目相连。8,422 项已登记的课标与课程方案要求及示例有可追溯的题证或课堂准备题。九门优先学科的 20,748 个在库知识点均已有同页基础题和迁移题。这九科的每个在库点均已连入同科图谱，其中 14,777 个另有直接的跨学科关系。R347 当时其余八科有 664 个在库点待配。全量开发按各学段正式课程及教材逐项对照。历史 1,702 个在库点均有同页基础题和迁移题。一年级下册数学的 49 个和《中外历史纲要（下）》的 196 个在库点已配齐本册题组。 [国家课程覆盖进度](content/standards/STATUS.md) · [一下数学](content/textbooks/math-primary-pep-one-lower.md) · [中外历史纲要（下）](content/textbooks/history-senior-outline-lower.md)
 
 英语、语文、物理、道德与法治增加 225 个选练入口。英语读文化遗产保护工程年表，核对求助、开工和完工的年份。语文读《乡下人家》，找出鸡鸭各自的活动和地点。物理从导言进入运动学，导言与正文分别核对页码。道德与法治用广场调查记录判断分时使用场地的建议是否有效。新增 168 个知识点、450 道诊断题和 334 条图谱关系，其中 166 条跨学科。 [人教版高中英语必修第二册](content/textbooks/english-pep-senior-required-two-page-practice.md) · [统编语文四年级下册](content/textbooks/chinese-primary-pep-four-lower-continuous-reading.md) · [粤教版高中物理必修第一册](content/textbooks/physics-yue-required-one-page-guide.md) · [统编道德与法治八年级上册](content/textbooks/civics-pep-eight-upper-page-guide.md)
 

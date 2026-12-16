@@ -1598,6 +1598,34 @@ mod tests {
     use super::*;
 
     #[test]
+    fn junior_grade_six_requires_an_explicit_five_four_placement() {
+        let graph = Catalog::embedded().unwrap();
+        let mut topic = graph.topics["civics.school-life-junior-influence"].clone();
+        assert!(topic.valid_stage());
+        topic
+            .editions
+            .retain(|e| e.grade == Some(6) && e.band.as_deref() == Some("初中"));
+        let original = topic.editions[0].clone();
+        topic.editions = vec![original.clone()];
+        topic.editions[0].grade = None;
+        assert!(!topic.valid_stage());
+        topic.editions[0] = original.clone();
+        topic.editions[0].band = Some("小学".into());
+        assert!(!topic.valid_stage());
+        topic.editions[0] = original.clone();
+        topic.editions[0].name = "普通版".into();
+        assert!(!topic.valid_stage());
+        topic.editions[0] = original;
+        topic.grade = 5;
+        assert!(!topic.valid_stage());
+        topic.grade = 6;
+        topic.editions.clear();
+        assert!(!topic.valid_stage());
+        topic.band = "小学".into();
+        assert!(topic.valid_stage());
+    }
+
+    #[test]
     fn field_lab_activities_keep_their_printed_pages_and_diagnostic_pairs() {
         let graph = Catalog::embedded().unwrap();
         let expected = [
@@ -3577,7 +3605,6 @@ mod tests {
     #[test]
     fn civics_textbook_lessons_offer_exercises_on_the_correct_printed_pages() {
         let graph = Catalog::embedded().unwrap();
-        junior_grade_six_requires_an_explicit_five_four_placement(&graph);
         let books: &[(u8, &str, &str, usize, &[usize])] = &[
             (
                 1,
@@ -3843,36 +3870,12 @@ mod tests {
                 assert_eq!(introductions, openers.iter().copied().collect(), "{volume}");
             }
             if volume == "六年级下册" {
+                assert_eq!(selections.len(), 62);
                 assert!(selections.contains(&56) && selections.contains(&62));
+                assert!(selections.contains(&87) && selections.contains(&88));
             }
             assert_eq!(covered, lessons.collect(), "{volume}");
         }
-    }
-
-    fn junior_grade_six_requires_an_explicit_five_four_placement(graph: &Catalog) {
-        let mut topic = graph.topics["civics.school-life-junior-influence"].clone();
-        assert!(topic.valid_stage());
-        topic
-            .editions
-            .retain(|e| e.grade == Some(6) && e.band.as_deref() == Some("初中"));
-        let original = topic.editions[0].clone();
-        topic.editions = vec![original.clone()];
-        topic.editions[0].grade = None;
-        assert!(!topic.valid_stage());
-        topic.editions[0] = original.clone();
-        topic.editions[0].band = Some("小学".into());
-        assert!(!topic.valid_stage());
-        topic.editions[0] = original.clone();
-        topic.editions[0].name = "普通版".into();
-        assert!(!topic.valid_stage());
-        topic.editions[0] = original;
-        topic.grade = 5;
-        assert!(!topic.valid_stage());
-        topic.grade = 6;
-        topic.editions.clear();
-        assert!(!topic.valid_stage());
-        topic.band = "小学".into();
-        assert!(topic.valid_stage());
     }
 
     #[test]
@@ -5019,6 +5022,46 @@ mod tests {
             assert_eq!(scope.reference.as_ref(), index.pages.get(&pages[0]));
         }
         assert!(scopes.is_empty());
+    }
+
+    #[test]
+    fn supplementary_pairs_keep_their_own_scope_without_claiming_textbook_pages() {
+        let graph = Catalog::embedded().unwrap();
+        let mut pairs = BTreeSet::new();
+        let mut questions = BTreeSet::new();
+        let mut subjects = BTreeMap::new();
+        for topic in graph.topics.values() {
+            for e in &topic.editions {
+                if !e
+                    .diagnostic_questions
+                    .iter()
+                    .any(|id| id.contains(".supplement-386-"))
+                {
+                    continue;
+                }
+                assert!(!e.has_page_reference());
+                assert!(e.location.starts_with("原创拓展"));
+                assert!(e.chapter.as_ref().unwrap().contains("原创拓展"));
+                assert!(pairs.insert((&topic.id, &e.name, &e.volume)));
+                let [basic, transfer] = e.diagnostic_questions.as_slice() else {
+                    panic!("missing exercise pair for {}", topic.id);
+                };
+                for (id, mode) in [(basic, false), (transfer, true)] {
+                    assert!(questions.insert(id));
+                    assert!(id.starts_with(&format!("{}.supplement-386-", topic.id)));
+                    let q = &graph.questions[id];
+                    assert!(q.textbook_only);
+                    assert_eq!(q.topic, topic.id);
+                    assert_eq!(q.transfer, mode);
+                }
+                *subjects.entry(topic.subject.as_str()).or_insert(0) += 1;
+            }
+        }
+        assert_eq!(
+            subjects,
+            BTreeMap::from([("数学", 1), ("英语", 13), ("生物", 22)])
+        );
+        assert_eq!(questions.len(), 72);
     }
 
     #[test]

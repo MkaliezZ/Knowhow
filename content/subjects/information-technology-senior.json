@@ -7082,6 +7082,24 @@
       "unlocks": "it.senior-match-analysis-targets-to-methods-and-validation",
       "strength": "helpful",
       "reason": "先判断一个中心数能否回答问题，再区分需要平均值还是要按两个分类变量交叉计数。"
+    },
+    {
+      "prerequisite": "it.senior-publish-an-open-hardware-revision-with-a-traceable-design-package",
+      "unlocks": "chinese.build-a-research-evidence-file-with-quotes-and-interviews",
+      "strength": "helpful",
+      "reason": "引用档案中的来源和版本记录，可以帮助接手者区分原作者贡献与后续改作。"
+    },
+    {
+      "prerequisite": "it.senior-implement-a-filtered-accumulator-from-a-data-rule",
+      "unlocks": "math.seq-match-expanded-endpoints-to-the-base-case-of-a-shifted-sum",
+      "strength": "helpful",
+      "reason": "从采样下标恢复实际项数，可以独立核对筛选程序的计数器。"
+    },
+    {
+      "prerequisite": "it.senior-translate-and-check-a-bounded-algorithm",
+      "unlocks": "math.seq-rearrange-a-positive-root-equation-as-one-plus-a-reciprocal-and-iterate",
+      "strength": "helpful",
+      "reason": "把方程变成可重复执行的更新规则，还要按计数器检查循环边界和输出时的平移量。"
     }
   ],
   "questions": [

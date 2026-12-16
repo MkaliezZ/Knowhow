@@ -47,7 +47,23 @@
       "goal": "能判断从问题到样机再到改版的证据断点，并留下可供别人复用的版本说明。",
       "explanation": "把使用困难翻译成验收条件，记录解决方案、样机版本和试验条件。改版时同时更新受影响的图样和说明，并注明未验收的性能。",
       "source": "moe-senior-general-technology-2020",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/28.jpg",
+          "unit": "工程设计的一般过程",
+          "chapter": "工程设计的活动",
+          "location": "印刷第21页。设计阶段表把需求、工程图、原型验证和设计说明书相连。",
+          "diagnostic_questions": [
+            "tech.keep-a-design-trace-from-observed-need-to-instructions.q1",
+            "tech.keep-a-design-trace-from-observed-need-to-instructions.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
@@ -624,7 +640,23 @@
       "goal": "区分工序、逻辑先后、等待和同一设备引起的资源冲突。",
       "explanation": "只有当前置结果已可使用且所需人员与设备可用时，步骤才能开始。流程图可标明分支、并行和汇合条件，避免仅因书写顺序把独立工序全排成串行。",
       "source": "moe-senior-general-technology-2020",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "必修 技术与设计2",
+          "location": "印刷第 32 页",
+          "grade": 10,
+          "unit": "流程及其设计",
+          "chapter": "1.1 流程的含义及特点",
+          "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=39",
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf",
+          "diagnostic_questions": [
+            "tech.read-a-process-by-prerequisites-and-resource-sharing.q1",
+            "tech.read-a-process-by-prerequisites-and-resource-sharing.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence",
@@ -637,7 +669,23 @@
       "goal": "能从记录中判断主要等待环节，改流程后以同等工作量验证结果。",
       "explanation": "结束总时长包含操作、等待和返工。减少某一步的单次用时未必缩短全程。流程优化前后应按相同工作量记录交付时间及质量结果。",
       "source": "moe-senior-general-technology-2020",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "必修 技术与设计2",
+          "location": "印刷第 43 页",
+          "grade": 10,
+          "unit": "流程及其设计",
+          "chapter": "2.2 流程的优化",
+          "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=50",
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf",
+          "diagnostic_questions": [
+            "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence.q1",
+            "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.set-a-system-boundary-and-track-shared-resources",
@@ -650,7 +698,23 @@
       "goal": "根据所要解释的现象划边界，识别子系统、接口及其相互依赖。",
       "explanation": "系统边界决定哪些资源记在内部。总服务受多个环节影响。两个局部单元共享一项资源时，单独测试可能无法说明同时运行的效果。",
       "source": "moe-senior-general-technology-2020",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "必修 技术与设计2",
+          "location": "印刷第 59 页",
+          "grade": 10,
+          "unit": "系统及其设计",
+          "chapter": "1.1 系统的概念及基本构成",
+          "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=66",
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf",
+          "diagnostic_questions": [
+            "tech.set-a-system-boundary-and-track-shared-resources.q1",
+            "tech.set-a-system-boundary-and-track-shared-resources.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds",
@@ -663,7 +727,23 @@
       "goal": "结合需求与资源约束判断在哪个子系统加资源才有效，核查整体优化代价。",
       "explanation": "串联系统的稳定处理量受最慢环节约束。投入应针对实际阻碍。如果先改一个局部，须复查瓶颈是否转移以及是否达到服务目标。",
       "source": "moe-senior-general-technology-2020",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "必修 技术与设计2",
+          "location": "印刷第 77 页",
+          "grade": 10,
+          "unit": "系统及其设计",
+          "chapter": "3.1 系统的优化",
+          "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=84",
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf",
+          "diagnostic_questions": [
+            "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds.q1",
+            "tech.optimize-a-system-with-shared-bottlenecks-and-thresholds.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.classify-control-by-who-decides-and-what-is-observed",
@@ -676,7 +756,23 @@
       "goal": "能按每次决策由谁作出、执行依据和是否使用推断判断控制方式。",
       "explanation": "人工直接决定并执行时是手动控制。固定规则可以自动执行。称作智能控制时应说明用于识别或预测的依据和人在何处接管。自动执行也可能只是定时。",
       "source": "moe-senior-general-technology-2020",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "必修 技术与设计2",
+          "location": "印刷第 92、93 页",
+          "grade": 10,
+          "unit": "控制及其设计",
+          "chapter": "1.2 控制的方法",
+          "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=99",
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf",
+          "diagnostic_questions": [
+            "tech.classify-control-by-who-decides-and-what-is-observed.q1",
+            "tech.classify-control-by-who-decides-and-what-is-observed.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop",
@@ -699,7 +795,11 @@
           "unit": "控制及其设计",
           "chapter": "2.2 控制系统的基本组成与工作过程",
           "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=106",
-          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf"
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf",
+          "diagnostic_questions": [
+            "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop.q1",
+            "tech.locate-the-feedback-sensor-and-disturbance-in-a-control-loop.q2"
+          ]
         }
       ]
     },
@@ -724,7 +824,11 @@
           "unit": "控制及其设计",
           "chapter": "3.1 控制系统设计的一般过程",
           "reference": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=111",
-          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf"
+          "reader": "https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf",
+          "diagnostic_questions": [
+            "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance.q1",
+            "tech.evaluate-a-controller-with-a-setpoint-and-repeatable-disturbance.q2"
+          ]
         }
       ]
     },
@@ -742,6 +846,22 @@
       "aliases": [
         "通用技术",
         "科学技术工程"
+      ],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/10.jpg",
+          "unit": "工程设计概述",
+          "chapter": "科学、技术与工程",
+          "location": "印刷第3页。先区分认识规律、形成方法和交付具体工程。",
+          "diagnostic_questions": [
+            "tech.separate-scientific-evidence-technical-method-and-engineering-delivery.q1",
+            "tech.separate-scientific-evidence-technical-method-and-engineering-delivery.q2"
+          ]
+        }
       ]
     },
     {
@@ -755,7 +875,23 @@
       "goal": "把早期方案偏好和用户任务分开，利用观察、模型和复测迭代问题定义。",
       "explanation": "设计思维从实际使用者的任务出发。问题陈述应包含障碍、使用条件和可检查的结果。用低成本模型观察效果，再修订问题或方案；有分歧时保留证据和受影响者。",
       "source": "senior-technology-engineering-2025-commentary",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/29.jpg",
+          "unit": "工程设计的一般过程",
+          "chapter": "工程设计的活动",
+          "location": "印刷第22页。概念设计从识别客户与需求开始，允许不同的备选方案。",
+          "diagnostic_questions": [
+            "tech.revise-the-problem-after-observing-different-users.q1",
+            "tech.revise-the-problem-after-observing-different-users.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.trace-a-key-technical-breakthrough-to-verified-engineering-performance",
@@ -794,7 +930,23 @@
       "goal": "用项目步骤的时间、汇合和资源复用约束核算最早完工时间和变更影响。",
       "explanation": "无资源冲突时，项目最早完工由最长依赖链决定。缩短非关键任务可能不改变交付时间。两项独立任务若必须共用同一台设备，则还需要安排互斥顺序。",
       "source": "senior-technology-engineering-2025-commentary",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/94.jpg",
+          "unit": "工程决策与管理",
+          "chapter": "时间进度管理",
+          "location": "印刷第87页。表4-8以时差识别关键活动，本页同时讨论关键路径和资源调度。",
+          "diagnostic_questions": [
+            "tech.separate-critical-dependencies-from-staff-scheduling.q1",
+            "tech.separate-critical-dependencies-from-staff-scheduling.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.use-calibrated-root-zone-data-to-verify-an-irrigation-improvement",
@@ -820,7 +972,23 @@
       "goal": "从制备、使用、维修与退出环节追踪资源和维护影响，选取适合的比较口径。",
       "explanation": "只比较购置或单次使用容易漏掉更换和废弃。先明确比较的服务单位和期限。改动可能将负担移到其他环节，应用可追溯记录逐项核查。",
       "source": "senior-technology-engineering-2025-commentary",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/102.jpg",
+          "unit": "工程决策与管理",
+          "chapter": "生命周期成本管理",
+          "location": "印刷第95页。耐用性、维修频次、再制造与材料再用都会影响生命周期成本。",
+          "diagnostic_questions": [
+            "tech.compare-equivalent-service-over-a-product-lifecycle.q1",
+            "tech.compare-equivalent-service-over-a-product-lifecycle.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities",
@@ -833,7 +1001,23 @@
       "goal": "先确保各待比方案可行，按一致评分方向和透明权重比较，检验优先级变化是否改排名。",
       "explanation": "把不同量纲转换为明示规则下可比的分数。分数越高统一代表越合适。在可行方案间求加权和，并用不同合理权重复算，确定排序是否稳健。",
       "source": "senior-technology-engineering-2025-commentary",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/88.jpg",
+          "unit": "工程决策与管理",
+          "chapter": "决策与评价",
+          "location": "印刷第81页。表4-4将评价等级、权重和加权结果置于同一决策矩阵。",
+          "diagnostic_questions": [
+            "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities.q1",
+            "tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.adapt-a-benchmark-only-after-checking-service-conditions",
@@ -846,7 +1030,23 @@
       "goal": "确定某项工程性能的参照样例，区分可学习的方法和不可直接复用的指标。",
       "explanation": "标杆分析找可解释的参照和绩效差距。先比任务、计量方法和负荷，再解释为什么参照做法可能适用。找不到可比条件时，应另做匹配试验。",
       "source": "senior-technology-engineering-2025-commentary",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/31.jpg",
+          "unit": "工程设计的一般过程",
+          "chapter": "工程设计的活动",
+          "location": "印刷第24页。标杆分析用产品和流程比较识别差距，初步比较仍需验证。",
+          "diagnostic_questions": [
+            "tech.adapt-a-benchmark-only-after-checking-service-conditions.q1",
+            "tech.adapt-a-benchmark-only-after-checking-service-conditions.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
@@ -859,7 +1059,23 @@
       "goal": "在估算工程项目成本时区分一次性投入与每批费用，能复核阈值和估算假设。",
       "explanation": "比较前先规定服务量、服务期及应计费用，再分别列出固定成本、变动成本和有时间条件的维护。用边界值检验在什么情况下应切换方案。",
       "source": "senior-technology-engineering-2025-commentary",
-      "aliases": []
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版普通高中通用技术",
+          "volume": "选择性必修3 工程设计基础",
+          "grade": 11,
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f89ada7a-09df-4892-aaf4-37e016cf0192&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/100.jpg",
+          "unit": "工程决策与管理",
+          "chapter": "生命周期成本管理",
+          "location": "印刷第93页。本页比较制造成本构成及自制与外购的决策因素。",
+          "diagnostic_questions": [
+            "tech.estimate-a-cost-break-even-over-a-shared-service-period.q1",
+            "tech.estimate-a-cost-break-even-over-a-shared-service-period.q2"
+          ]
+        }
+      ]
     },
     {
       "id": "tech.classify-an-engineering-project-by-delivery-and-context",
@@ -3132,6 +3348,60 @@
       "unlocks": "tech.estimate-a-cost-break-even-over-a-shared-service-period",
       "reason": "先为两种挂袋确定同样的服务容量与使用期，清点各自更换次数。比较制作方案时，用同样的交付数量核对租用次数和总费用。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "tech.keep-a-design-trace-from-observed-need-to-instructions",
+      "unlocks": "it.senior-judge-whether-an-open-hardware-change-is-reproducible",
+      "strength": "helpful",
+      "reason": "追查样机改版的依据和版本对应关系，能识别公开资料中让他人无法重现某次修改的缺口。"
+    },
+    {
+      "prerequisite": "tech.classify-control-by-who-decides-and-what-is-observed",
+      "unlocks": "it.senior-bind-a-mobile-interface-event-to-the-right-state-change",
+      "strength": "helpful",
+      "reason": "区分谁作决定、哪个环节按规则执行，有助于追查原型中用户输入如何改变业务记录和界面显示。"
+    },
+    {
+      "prerequisite": "tech.optimize-a-workflow-using-actual-queue-and-rework-evidence",
+      "unlocks": "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use",
+      "strength": "helpful",
+      "reason": "在同等工作量下拆分排队和办理耗时，能定位移动服务究竟改善了哪个环节以及谁仍受限制。"
+    },
+    {
+      "prerequisite": "tech.screen-designs-by-hard-constraints-then-weigh-tradeoffs",
+      "unlocks": "math.diff-prove-a-bound-by-using-derivatives-to-locate-the-minimum-of-the-difference",
+      "strength": "helpful",
+      "reason": "在比较方案优劣之前，要先把硬约束与所有可选尺寸下的理论下界比较。"
+    },
+    {
+      "prerequisite": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "unlocks": "math.solve-for-a-line-coefficient-by-making-two-normals-orthogonal",
+      "strength": "helpful",
+      "reason": "先选能显示夹角的视图，再用法向量检验垂直要求。平面投影无法独立回答深度问题。"
+    },
+    {
+      "prerequisite": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "unlocks": "math.svec-check-when-one-sample-represents-a-whole-line-to-plane-clearance",
+      "strength": "helpful",
+      "reason": "选择能呈现高度变化的尺寸视图，才有依据判断直线是否与平面等距。"
+    },
+    {
+      "prerequisite": "tech.choose-and-read-a-view-for-the-information-to-be-built",
+      "unlocks": "math.svec-determine-a-box-height-by-cancelling-face-diagonal-products",
+      "strength": "helpful",
+      "reason": "先用俯视和正视图区分所在平面，再从实际尺寸写方向，才能检查空间垂直。"
+    },
+    {
+      "prerequisite": "tech.verify-a-sensor-with-known-inputs-and-repeat-observations",
+      "unlocks": "math.elective-calculate-uniform-distribution-mean-and-variance-by-tracking-shifts-and-scales",
+      "strength": "helpful",
+      "reason": "校正均值不会缩小误差区间，标定后的独立检验要同时看偏差和波动。"
+    },
+    {
+      "prerequisite": "tech.improve-assembly-and-manufacture-with-explicit-acceptance-criteria",
+      "unlocks": "math.elective-use-a-common-normal-for-the-distance-between-skew-lines",
+      "strength": "helpful",
+      "reason": "装配门槛约束的是最小距离，任取两点计算长度会掩盖最靠近处的不足。"
     }
   ],
   "questions": [
