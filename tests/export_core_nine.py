@@ -304,6 +304,54 @@ def check_direction(topics, edges):
         raise ValueError('Directed cycle: ' + ' -> '.join(cycle))
 
 
+def junior_history(table):
+    guide = (root / 'textbooks/history-junior.md').read_text(encoding='utf8')
+    totals = [['册次', '编号课次', '登记知识点', '原页题组', '去重题数']]
+    lessons = [['册次', '课次', '课名', '知识点编号', '知识点', '目录原页', '基础题号', '迁移题号']]
+    practice = [['册次', '知识点编号', '教材栏目', '位置', '原页', '基础题号', '迁移题号']]
+    for volume, expected in zip((g+'年级'+s+'册' for g in '七八九' for s in '上下'),
+                                (21, 22, 22, 24, 22, 23), strict=True):
+        edition = '统编版（2018年审定）' if volume == '九年级下册' else '统编版'
+        section = guide.split('## '+volume+'\n', 1)[1].split('\n## ', 1)[0]
+        entries = {}
+        for n, title, ref in re.findall(r'^\| 第(\d+)课\s+([^|]+)\| .*?\]\(([^)]+)\)', section, re.M):
+            entries.setdefault(int(n), (title.strip(), ref))
+        if set(entries) != set(range(1, expected+1)):
+            raise ValueError(f'{volume}: incomplete history guide')
+        seen, registered, questions = set(), set(), set()
+        matches = collections.defaultdict(set)
+        for key, topic in t.items():
+            if topic['subject'] != '历史':
+                continue
+            for e in topic['editions']:
+                if (e['name'], e['volume']) != (edition, volume):
+                    continue
+                registered.add(key)
+                ids = e.get('diagnostic_questions', [])
+                if not ids or not has_page(e):
+                    continue
+                ref = e['reference']
+                pair = tuple(' | '.join(sorted(i for i in ids if diagnostic_modes[i] == mode))
+                             for mode in (False, True))
+                if (key, ref, pair) not in seen:
+                    practice.append([volume, key, e['chapter'], e['location'], ref, *pair])
+                    seen.add((key, ref, pair))
+                questions.update(ids)
+                for num in re.findall(r'第\s*(\d+)\s*课', e['chapter']+' '+e['unit']):
+                    n = int(num)
+                    if n in entries and ref == entries[n][1]:
+                        matches[n].add((key, *pair))
+        for n, (title, ref) in entries.items():
+            if not matches[n]:
+                raise ValueError(f'{volume} lesson {n}: no pair on the guide page')
+            for key, basic, transfer in sorted(matches[n]):
+                lessons.append([volume, n, title, key, t[key]['title'], ref, basic, transfer])
+        totals.append([volume, expected, len(registered), len(seen), len(questions)])
+    table('history/lessons.csv', lessons)
+    table('history/practice.csv', practice)
+    table('history/volumes.csv', totals)
+
+
 def preparatory_pack(archive, table):
     """Optional classroom observations are separate from scored diagnostic questions."""
     practice = root / 'practice'
@@ -367,6 +415,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
         csv.writer(buf).writerows(rows)
         z.writestr(name, buf.getvalue().encode('utf-8-sig'))
     preparatory_pack(z, table)
+    junior_history(table)
     table('practice-review.csv', gaps)
     table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
@@ -388,7 +437,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             a = b
         assert t[a]['subject'] != t[start]['subject']
     table('paths.csv', paths)
-    z.writestr('README.txt', '九科知识图谱。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
+    z.writestr('README.txt', '九科知识图谱。history/lessons.csv 按初中历史六册目录原页列题，一课可有多行。history/practice.csv 含其他原页及附录题组，按题号查离线练习包。subject-components.csv 按同科关系双向可达范围分组。每个知识点一行，组内各项统计重复展示，汇总前按组内最小编号去重。english-prep 文件夹含一、二年级可选英语课堂活动和视听记录表，使用方法见其中的 README.txt。grade-coverage.csv 按知识点主年级分科汇总，课标关联题按题号去重，已登记原页与待定位两列只统计这些课标关联题。跨年级复习用的教材册次另见 outcome-pages.csv。用 outcome-questions.csv 的题号查 outcome-pages.csv，按题列出同条登记的来源页。完全相同的行只列一次，一题可有多个出处。定位状态只说明题号和页码是否同条登记，未逐页校读，也不以同知识点的其他题代替。practice-review.csv 每行对应一个缺少原页配题的知识点与来源册次，含课标和拓展资料。可练列给出同一知识点在其他来源的一处练习，不能替代待核来源的原页证据。supplementary-pages.csv 按题号列出待核查材料的教材位置，同一题可能出现于多个版本。原页复核列区分已核对文字的页面和仅核对位置的页面。哈希值对应来源图片或整本 PDF。原页与练习有关联不等于直接登记课标。evidence-review.csv 列出本轮复核的题目与理由，补充材料不计入课标直接登记。按 topics.csv 的编号筛选 paths.csv 起点编号，按步序查阅。逆向回溯表示查找先修内容，理由仍按原先修方向描述。relations.csv 保留原始方向。路径用于探索关联，不代表推荐授课顺序。诊断题数不含预览例题，两类题目分列统计。outcomes.csv 按课标文件内顺序编号，列出登记的知识点及题数。按条目标识和知识点编号，在 outcome-questions.csv 筛选题号及题干。以公式符号开头的题干附加英文单引号以供表格软件安全阅读。standards-review.csv 中邻近条目仅供人工核查，不构成课标匹配证据。'.encode('utf-8-sig'))
 with zipfile.ZipFile(out) as z:
     assert z.testzip() is None
     with z.open('outcome-questions.csv') as stream:

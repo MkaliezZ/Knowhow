@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · English
 
-## R432 · Practice review and paths across nine subjects
+## R433 · Practice review and paths across nine subjects
+
+The graph archive now indexes six junior history volumes. Each of the 134 numbered lessons in the [guide](content/textbooks/history-junior.md) has a basic and a transfer exercise at its listed page in history/lessons.csv. Including introductions and appendices, history/practice.csv contains 1,072 groups with 2,123 distinct questions across volumes.
 
 Sixty-eight new links in Chinese, English and civics connect 1,049 previously separated topics. Each subject now forms one connected group when traversed in either direction. See subject-components.csv for groups and relations.csv for prerequisite direction. Export checks for disconnected subjects, duplicate links and directed cycles across all nine subjects.
 
