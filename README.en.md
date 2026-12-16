@@ -4,6 +4,12 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R391 Reading physics graphs with quadratic functions
+
+If two curves differ by two grid squares at their peaks and troughs, has the whole curve shifted by two squares? [Four worked examples](content/textbooks/cross-subject-practice-r391.md) link variables, square ratios, vertical offsets and attainable maxima to physics.
+
+The [page index](content/textbooks/five-four-r391.md) adds 170 pairs of original questions across 148 topics. The five-four school system previews cover Shanghai mathematics for grades 7 (second term), 8 and 9 (first term), pages 1–42 each, and Shandong Science and Technology biology for grade 6 (second term), pages 1–44. [Scope and checks](handoff/windows/R391.md)
+
 ## R390 Mathematics and biology by page
 
 If a higher electricity rate applies only above 100 kWh, how do you check a bill for 110 kWh? [Five worked examples](content/textbooks/cross-subject-practice-r390.md) connect decimal calculations and averages to physics, English and biology.
