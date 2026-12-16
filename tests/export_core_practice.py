@@ -11,6 +11,7 @@ import re
 import wave
 from xml.etree import ElementTree as ET
 import zipfile
+from core_prompt_check import check_templates
 
 SUBJECTS = '语文 数学 英语 物理 化学 生物 历史 地理 道德与法治'.split()
 TYPES = {'choice': '单选', 'number': '数值', 'text': '短答'}
@@ -175,6 +176,8 @@ def build(content, path):
             by_subject[topics[key][0]].append(item)
     if covered != topics.keys():
         raise ValueError('Topics without diagnostic questions')
+    check_templates((q['topic'], q['id'], q['prompt'])
+                    for group in by_subject.values() for q in group)
     recordings = {}
     figures = 0
     with zipfile.ZipFile(path, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=3) as archive:
