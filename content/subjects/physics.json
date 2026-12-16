@@ -133069,6 +133069,12 @@
       "unlocks": "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point",
       "strength": "helpful",
       "reason": "统一计时起点并区分时刻和时长，再判断某时刻星下点重合能否说明它一直相对地面静止。"
+    },
+    {
+      "prerequisite": "math.svec-separate-a-spatial-vector-into-an-axial-projection-and-a-perpendicular-remainder",
+      "unlocks": "physics.magnetic-force-velocity-angle",
+      "strength": "helpful",
+      "reason": "把磁场方向当作投影轴，从速度向量减去沿轴的投影。同一带电粒子在同一匀强磁场中以相同速率沿不同方向运动时，垂直分量越大，所受磁力越大；平行或反平行时垂直分量为零。"
     }
   ],
   "questions": [
