@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R564 · Grade-aware cross-subject practice
+
+Use the R564 graph and R562 practice pack. Filter `routes/by-grade.csv` by starting subject and grade. Compare the earliest usable grade with the starting grade. The search minimizes the highest grade across topics and selected exercises, then minimizes steps. Reverse steps are for review. Check term and unit order separately.
+
+Of 25,822 starting topics, 25,763 can reach another subject within their grade ceiling, including 17,923 directly. The 59 requiring later content span math (18), Chinese (11), English (11), physics (9), geography (4), civics (3), biology (2) and history (1). The three-step result below applies without a grade ceiling.
+
 ## R563 · English preparatory classroom rechecks
 
 Use the R563 graph with the R562 practice pack. Match the topic ID in `english-prep/recheck.csv` to the first observation. Each of the 17 Grade 1 and 65 Grade 2 activities includes practice pairs within English and in another subject. Change the materials or roles and record the response and any prompts. These original activities draw on Table 21. All 82 remain classroom observations outside the direct standards count.
