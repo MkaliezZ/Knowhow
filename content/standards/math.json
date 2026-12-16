@@ -18700,7 +18700,7 @@
     },
     {
       "section": "必修 · 主题四 概率与统计 · 2 统计（1）获取数据的基本途径及相关概念①（第 31 页）",
-      "outcome": "按观测单位、覆盖范围和时段选择能回答问题的数据源。",
+      "outcome": "按观测单位、覆盖范围和时段选择能回答问题的数据源。对照修订记录，按同一版本比较不同时点的数据。",
       "topics": [
         "math.stat-reconcile-two-public-data-reports-before-choosing-a-trend",
         "math.stat-select-a-data-source-by-matching-its-unit-scope-and-observation-window",
@@ -18717,7 +18717,8 @@
         "math.stat-separate-random-sampling-people-from-randomly-assigning-treatments.q1",
         "math.stat-separate-random-sampling-people-from-randomly-assigning-treatments.q2",
         "math.stat-separate-random-sampling-people-from-randomly-assigning-treatments.q3",
-        "math.stat-separate-random-sampling-people-from-randomly-assigning-treatments.q4"
+        "math.stat-separate-random-sampling-people-from-randomly-assigning-treatments.q4",
+        "math.stat-reconcile-two-public-data-reports-before-choosing-a-trend.q2"
       ]
     },
     {
@@ -18735,12 +18736,13 @@
     },
     {
       "section": "必修 · 主题四 概率与统计 · 2 统计（2）抽样①（第 31 页）",
-      "outcome": "按约定的数字读取规则从有效编号中随机选人。",
+      "outcome": "按约定的数字读取规则从有效编号中随机选人。比较简单随机抽样和固定步长抽样可能得到的样本组合。",
       "topics": [
         "math.stat-compare-a-sample-mean-to-the-fixed-mean-of-its-population-across-draws",
         "math.stat-distinguish-equal-inclusion-chances-from-equal-chances-for-complete-samples",
         "math.stat-trace-coverage-error-to-the-sampling-frame-before-randomization",
-        "math.stat-use-a-fixed-random-digit-rule-to-sample-ids-without-bias"
+        "math.stat-use-a-fixed-random-digit-rule-to-sample-ids-without-bias",
+        "math.stat-diagnose-how-a-periodic-list-can-distort-a-random-start-systematic-sample"
       ],
       "questions": [
         "math.stat-use-a-fixed-random-digit-rule-to-sample-ids-without-bias.q1",
@@ -18759,19 +18761,22 @@
         "math.stat-trace-coverage-error-to-the-sampling-frame-before-randomization.q3",
         "math.stat-trace-coverage-error-to-the-sampling-frame-before-randomization.q4",
         "math.stat-use-a-fixed-random-digit-rule-to-sample-ids-without-bias.q2",
-        "math.stat-use-a-fixed-random-digit-rule-to-sample-ids-without-bias.q5"
+        "math.stat-use-a-fixed-random-digit-rule-to-sample-ids-without-bias.q5",
+        "math.stat-diagnose-how-a-periodic-list-can-distort-a-random-start-systematic-sample.q2",
+        "math.stat-diagnose-how-a-periodic-list-can-distort-a-random-start-systematic-sample.q4"
       ]
     },
     {
       "section": "必修 · 主题四 概率与统计 · 2 统计（2）抽样②（第 31 页）",
-      "outcome": "用总体层权重合并各层样本均值以估计总体均值。用总体层占比同时合并层内方差和层均值之间的差异。",
+      "outcome": "用总体层权重合并各层样本均值以估计总体均值。用总体层占比同时合并层内方差和层均值之间的差异。将通过率视为零一变量的均值，区分实际构成下的总体率和统一权重后的比较结果。",
       "topics": [
         "math.stat-allocate-stratified-sample-slots-with-a-minimum-and-a-fixed-budget",
         "math.stat-choose-strata-that-partition-the-population-and-fit-the-measurement-goal",
         "math.stat-combine-within-and-between-stratum-spread-with-population-weights",
         "math.stat-compute-stratified-population-mean-with-population-share-weights",
         "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion",
-        "math.stat-estimate-a-population-rate-or-count-within-strata-before-combining"
+        "math.stat-estimate-a-population-rate-or-count-within-strata-before-combining",
+        "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed"
       ],
       "questions": [
         "math.stat-compute-stratified-population-mean-with-population-share-weights.q1",
@@ -18793,7 +18798,10 @@
         "math.stat-combine-within-and-between-stratum-spread-with-population-weights.q3",
         "math.stat-combine-within-and-between-stratum-spread-with-population-weights.q4",
         "math.stat-combine-within-and-between-stratum-spread-with-population-weights.q5",
-        "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion.q2"
+        "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion.q2",
+        "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed.q2",
+        "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed.q4",
+        "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed.q5"
       ]
     },
     {
@@ -18810,10 +18818,12 @@
     },
     {
       "section": "必修 · 主题四 概率与统计 · 2 统计（3）统计图表（第 31 页）",
-      "outcome": "按问题、抽样、图表与结论四个相连环节设计可核验统计案例。",
+      "outcome": "按问题、抽样、图表与结论四个相连环节设计可核验统计案例。核对报告的分组、判断阈值与比较条件，限定统计结论的适用范围。",
       "topics": [
         "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion",
-        "math.stat-normalize-frequency-density-when-two-histograms-have-different-sample-sizes"
+        "math.stat-normalize-frequency-density-when-two-histograms-have-different-sample-sizes",
+        "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits",
+        "math.stat-preselect-a-decision-threshold-and-report-uncertainty-when-a-sample-is-near-it"
       ],
       "questions": [
         "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion.choose-a-distribution-graph",
@@ -18822,16 +18832,20 @@
         "math.stat-normalize-frequency-density-when-two-histograms-have-different-sample-sizes.q2",
         "math.stat-normalize-frequency-density-when-two-histograms-have-different-sample-sizes.q3",
         "math.stat-normalize-frequency-density-when-two-histograms-have-different-sample-sizes.q4",
-        "math.stat-normalize-frequency-density-when-two-histograms-have-different-sample-sizes.q5"
+        "math.stat-normalize-frequency-density-when-two-histograms-have-different-sample-sizes.q5",
+        "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits.q2",
+        "math.stat-preselect-a-decision-threshold-and-report-uncertainty-when-a-sample-is-near-it.q2",
+        "math.stat-preselect-a-decision-threshold-and-report-uncertainty-when-a-sample-is-near-it.q4"
       ]
     },
     {
       "section": "必修 · 主题四 概率与统计 · 2 统计（4）用样本估计总体①（第 32 页）",
-      "outcome": "用离中心的极端数值解释均值与中位数的分歧。",
+      "outcome": "用离中心的极端数值解释均值与中位数的分歧。比较前后数据时统一所用的集中趋势指标。",
       "topics": [
         "math.stat-estimate-a-population-total-for-a-quantitative-variable-from-a-mean",
         "math.stat-explain-how-a-long-tail-can-pull-the-mean-away-from-the-median",
-        "math.stat-locate-a-modal-class-by-frequency-density-without-inferring-an-exact-mode"
+        "math.stat-locate-a-modal-class-by-frequency-density-without-inferring-an-exact-mode",
+        "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits"
       ],
       "questions": [
         "math.stat-explain-how-a-long-tail-can-pull-the-mean-away-from-the-median.q1",
@@ -18845,12 +18859,13 @@
         "math.stat-locate-a-modal-class-by-frequency-density-without-inferring-an-exact-mode.q1",
         "math.stat-locate-a-modal-class-by-frequency-density-without-inferring-an-exact-mode.q2",
         "math.stat-locate-a-modal-class-by-frequency-density-without-inferring-an-exact-mode.q3",
-        "math.stat-locate-a-modal-class-by-frequency-density-without-inferring-an-exact-mode.q4"
+        "math.stat-locate-a-modal-class-by-frequency-density-without-inferring-an-exact-mode.q4",
+        "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits.q4"
       ]
     },
     {
       "section": "必修 · 主题四 概率与统计 · 2 统计（4）用样本估计总体②（第 32 页）",
-      "outcome": "用方差的非负平方根给出与原数据同单位的离散程度。",
+      "outcome": "用方差的非负平方根给出与原数据同单位的离散程度。复核分组造成的信息损失、方差分母和用标准差描述数据范围的条件。",
       "topics": [
         "math.stat-count-observed-records-in-a-mean-plus-or-minus-standard-deviation-band",
         "math.stat-derive-and-check-the-mean-of-squares-minus-square-of-mean-variance-identity",
@@ -18885,7 +18900,11 @@
         "math.stat-estimate-spread-from-grouped-data-and-state-lost-within-bin-differences.q1",
         "math.stat-estimate-spread-from-grouped-data-and-state-lost-within-bin-differences.q2",
         "math.stat-reconcile-the-n-and-n-minus-one-variance-conventions-in-software-reports.q1",
-        "math.stat-reconcile-the-n-and-n-minus-one-variance-conventions-in-software-reports.q3"
+        "math.stat-reconcile-the-n-and-n-minus-one-variance-conventions-in-software-reports.q3",
+        "math.stat-count-observed-records-in-a-mean-plus-or-minus-standard-deviation-band.q4",
+        "math.stat-estimate-spread-from-grouped-data-and-state-lost-within-bin-differences.q4",
+        "math.stat-reconcile-the-n-and-n-minus-one-variance-conventions-in-software-reports.q2",
+        "math.stat-reconcile-the-n-and-n-minus-one-variance-conventions-in-software-reports.q4"
       ]
     },
     {
@@ -20704,7 +20723,7 @@
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 3 统计（1）成对数据的统计相关性①（第 47 页）",
-      "outcome": "把样本相关系数解释为标准化数据向量的夹角余弦。",
+      "outcome": "把样本相关系数解释为标准化数据向量的夹角余弦。辨认确定性函数关系与统计相关的区别。",
       "topics": [
         "math.paired-check-nonlinear-association-with-a-scatterplot-when-linear-correlation-cancels",
         "math.paired-compute-pearson-sample-correlation-from-centered-sums-and-diagnose-a-constant-column",
@@ -20754,25 +20773,28 @@
         "math.paired-track-how-unit-changes-reversed-scales-and-axis-exchanges-affect-the-sample-correlation.q2",
         "math.paired-track-how-unit-changes-reversed-scales-and-axis-exchanges-affect-the-sample-correlation.q3",
         "math.paired-track-how-unit-changes-reversed-scales-and-axis-exchanges-affect-the-sample-correlation.q4",
-        "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations.q4"
+        "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations.q4",
+        "math.paired-distinguish-deterministic-function-values-from-statistical-association-under-repeated-inputs.q2"
       ]
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 3 统计（1）成对数据的统计相关性②（第 47 页）",
-      "outcome": "用绝对值比较线性关联程度，再核对样本范围。",
+      "outcome": "用绝对值比较线性关联程度，再核对样本范围。区分相关的方向与因果解释。",
       "topics": [
-        "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design"
+        "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design",
+        "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations"
       ],
       "questions": [
         "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.q1",
         "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.q2",
         "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.q3",
-        "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.q4"
+        "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.q4",
+        "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations.q2"
       ]
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 3 统计（2）一元线性回归模型①（第 47 页）",
-      "outcome": "用残差平方和比较同一批数据的候选直线。",
+      "outcome": "用残差平方和比较同一批数据的候选直线。结合变量尺度、截距约束和残差图解释最小二乘拟合，并用均值基线核对决定系数。",
       "topics": [
         "math.paired-choose-a-fit-by-comparing-residual-squares-and-check-why-signed-errors-can-cancel",
         "math.paired-choose-the-explanatory-and-response-variables-from-the-prediction-task-and-available-inputs",
@@ -20784,7 +20806,12 @@
         "math.paired-explain-and-audit-the-sample-centroid-constraint-and-zero-residual-sum-for-a-fit-with-intercept",
         "math.paired-interpret-a-fitted-slope-and-intercept-with-their-units-and-the-valid-input-range",
         "math.paired-separate-the-population-mean-line-from-observed-responses-random-errors-and-fitted-residuals",
-        "math.paired-verify-a-software-fit-by-recomputing-centered-sums-and-checking-which-rows-and-intercept-it-used"
+        "math.paired-verify-a-software-fit-by-recomputing-centered-sums-and-checking-which-rows-and-intercept-it-used",
+        "math.paired-check-when-the-square-of-pearson-r-equals-in-sample-r-squared-and-when-the-identity-does-not-apply",
+        "math.paired-compute-and-interpret-a-coefficient-of-determination-relative-to-a-mean-only-baseline",
+        "math.paired-derive-the-fit-through-the-origin-and-compare-it-to-the-unconstrained-line-on-the-same-data",
+        "math.paired-distinguish-a-fanning-residual-spread-from-a-drift-in-residual-center",
+        "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect"
       ],
       "questions": [
         "math.paired-choose-a-fit-by-comparing-residual-squares-and-check-why-signed-errors-can-cancel.q1",
@@ -20824,22 +20851,43 @@
         "math.paired-connect-the-fitted-slope-to-correlation-and-the-units-of-response-and-explanatory-spread.q1",
         "math.paired-verify-a-software-fit-by-recomputing-centered-sums-and-checking-which-rows-and-intercept-it-used.q1",
         "math.paired-verify-a-software-fit-by-recomputing-centered-sums-and-checking-which-rows-and-intercept-it-used.q2",
-        "math.paired-verify-a-software-fit-by-recomputing-centered-sums-and-checking-which-rows-and-intercept-it-used.q3"
+        "math.paired-verify-a-software-fit-by-recomputing-centered-sums-and-checking-which-rows-and-intercept-it-used.q3",
+        "math.paired-check-when-the-square-of-pearson-r-equals-in-sample-r-squared-and-when-the-identity-does-not-apply.q2",
+        "math.paired-check-when-the-square-of-pearson-r-equals-in-sample-r-squared-and-when-the-identity-does-not-apply.q4",
+        "math.paired-compute-and-interpret-a-coefficient-of-determination-relative-to-a-mean-only-baseline.q2",
+        "math.paired-compute-and-interpret-a-coefficient-of-determination-relative-to-a-mean-only-baseline.q4",
+        "math.paired-compute-and-interpret-a-coefficient-of-determination-relative-to-a-mean-only-baseline.q5",
+        "math.paired-connect-the-fitted-slope-to-correlation-and-the-units-of-response-and-explanatory-spread.q2",
+        "math.paired-connect-the-fitted-slope-to-correlation-and-the-units-of-response-and-explanatory-spread.q4",
+        "math.paired-derive-the-fit-through-the-origin-and-compare-it-to-the-unconstrained-line-on-the-same-data.q2",
+        "math.paired-derive-the-fit-through-the-origin-and-compare-it-to-the-unconstrained-line-on-the-same-data.q4",
+        "math.paired-diagnose-constant-explanatory-values-and-avoid-interpreting-an-unidentified-slope.q4",
+        "math.paired-distinguish-a-fanning-residual-spread-from-a-drift-in-residual-center.q2",
+        "math.paired-distinguish-a-fanning-residual-spread-from-a-drift-in-residual-center.q4",
+        "math.paired-distinguish-a-fanning-residual-spread-from-a-drift-in-residual-center.q5",
+        "math.paired-explain-and-audit-the-sample-centroid-constraint-and-zero-residual-sum-for-a-fit-with-intercept.q4",
+        "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect.q4",
+        "math.paired-verify-a-software-fit-by-recomputing-centered-sums-and-checking-which-rows-and-intercept-it-used.q4"
       ]
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 3 统计（2）一元线性回归模型②（第 47 页）",
-      "outcome": "代入经验线前同时检查输入范围和适用对象。",
+      "outcome": "代入经验线前同时检查输入范围和适用对象。用未参与选择的同批记录，在相同量纲下比较预测误差。",
       "topics": [
         "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population",
-        "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range"
+        "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range",
+        "math.paired-check-prediction-performance-on-unseen-pairs-and-compare-against-a-simple-baseline",
+        "math.paired-linearize-an-exponential-or-power-model-with-the-correct-logarithms-and-recheck-on-the-original-scale"
       ],
       "questions": [
         "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.q1",
         "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.q2",
         "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.q4",
         "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range.pep-s3-inverse-target-basic",
-        "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range.pep-s3-inverse-target-transfer"
+        "math.invert-an-empirical-mean-response-line-with-units-and-a-calibration-range.pep-s3-inverse-target-transfer",
+        "math.paired-check-prediction-performance-on-unseen-pairs-and-compare-against-a-simple-baseline.q2",
+        "math.paired-check-prediction-performance-on-unseen-pairs-and-compare-against-a-simple-baseline.q4",
+        "math.paired-linearize-an-exponential-or-power-model-with-the-correct-logarithms-and-recheck-on-the-original-scale.q4"
       ]
     },
     {
@@ -20877,7 +20925,7 @@
     },
     {
       "section": "选择性必修 · 主题三 概率与统计 · 3 统计（3）2×2列联表②（第 47 页）",
-      "outcome": "预先选显著性水平，用2×2表的临界值作结论。",
+      "outcome": "预先选显著性水平，用2×2表的临界值作结论。检查边际合计是否允许计算统计量，用组内率比较方向。",
       "topics": [
         "math.paired-check-small-expected-counts-and-nonindependent-observations-before-using-the-chi-square-reference",
         "math.paired-compare-a-two-by-two-independence-statistic-with-a-preselected-chi-square-critical-value",
@@ -20917,7 +20965,9 @@
         "math.paired-check-small-expected-counts-and-nonindependent-observations-before-using-the-chi-square-reference.q4",
         "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance.q1",
         "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance.q2",
-        "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance.q3"
+        "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance.q3",
+        "math.paired-separate-strength-and-direction-of-group-differences-from-sample-size-driven-significance.q4",
+        "math.paired-use-the-two-by-two-cross-product-shortcut-and-check-label-order-without-losing-association-direction.q4"
       ]
     },
     {

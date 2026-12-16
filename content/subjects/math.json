@@ -552869,9 +552869,9 @@
     {
       "id": "math.stat-diagnose-how-a-periodic-list-can-distort-a-random-start-systematic-sample.q2",
       "topic": "math.stat-diagnose-how-a-periodic-list-can-distort-a-random-start-systematic-sample",
-      "prompt": "某名单按甲、乙、甲、乙交替排列。随机取第1或第2项开始，随后每隔2项选一个。这次样本有可能两类都出现吗？",
+      "prompt": "名单按甲、乙、甲、乙交替排列，编号从 1 开始。在 1 和 2 中随机选一个起始编号，此后每次将编号加 2，直到超出名单。一次抽出的样本可能同时包含甲和乙吗？",
       "hint": "比较同一个起点与加2后编号的奇偶性。",
-      "feedback": "加2不变奇偶，任何一次抽样只能从一种类型取人。",
+      "feedback": "从 1 开始只会选到 1、3、5 等奇数号，均属甲。从 2 开始只会选到偶数号，均属乙。随机起点不能消除步长与名单周期重合带来的问题。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -556652,8 +556652,8 @@
     {
       "id": "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed.q5",
       "topic": "math.stat-account-for-composition-reversals-by-holding-stratum-weights-fixed",
-      "prompt": "表中每层甲成功率都较高。若按甲乙各自实际构成合并，哪句正确？",
-      "hint": "先分别用两层成功数之和除以本方案总步数，再单独比较各层的比例。",
+      "prompt": "表中甲在每层的成功率都较高。分别按甲乙各自的实际构成合并，再让两者采用相同的分层权重，哪句正确？",
+      "hint": "先用各方案两层的成功总数除以尝试总次数，再比较两方案按同一组权重加权的成功率。",
       "feedback": "甲合计54/110，乙84/110，乙较高。层内甲分别90%、45%，乙80%、40%；相同权重下甲较高。",
       "transfer": true,
       "type": "choice",
@@ -600362,9 +600362,9 @@
     {
       "id": "math.paired-connect-the-fitted-slope-to-correlation-and-the-units-of-response-and-explanatory-spread.q2",
       "topic": "math.paired-connect-the-fitted-slope-to-correlation-and-the-units-of-response-and-explanatory-spread",
-      "prompt": "两个样本都给r=0.8。甲的sᵧ/sₓ=5，乙的比值=1。哪个斜率较大？",
+      "prompt": "甲、乙两组数据各自用含截距的一元线性最小二乘法拟合 y 对 x 的回归直线。两组相关系数都为 0.8，甲的标准差比 sᵧ/sₓ=5，乙为 1。哪个斜率较大？",
       "hint": "先算每组的r乘尺度比。",
-      "feedback": "同样紧密的直线关系，不同单位化变动幅度可给不同的斜率。",
+      "feedback": "斜率等于 r×sᵧ/sₓ。甲为 0.8×5=4，乙为 0.8×1=0.8。两组相关系数相同，斜率仍会因尺度比不同而不同。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -600394,9 +600394,9 @@
     {
       "id": "math.paired-connect-the-fitted-slope-to-correlation-and-the-units-of-response-and-explanatory-spread.q4",
       "topic": "math.paired-connect-the-fitted-slope-to-correlation-and-the-units-of-response-and-explanatory-spread",
-      "prompt": "若测量系统将x和y都做了正的单位换算，r与斜率有什么可能的变化？",
+      "prompt": "两列非恒定数据中，x 和 y 分别乘以正常数 a 和 b。样本相关系数 r 与含截距的 y 对 x 最小二乘回归斜率会怎样变化？",
       "hint": "当x乘10、y乘100时，相同的图像增量如何换算？",
-      "feedback": "相关的两种正倍数在公式分子分母约去；斜率则乘100/10。",
+      "feedback": "正倍数换算不改变标准化后的数据，所以 r 不变。标准差比变为原来的 b/a，斜率也乘以 b/a。例如 x 乘 10、y 乘 100 时，斜率乘 10。",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -600674,7 +600674,7 @@
     {
       "id": "math.paired-distinguish-a-fanning-residual-spread-from-a-drift-in-residual-center.q2",
       "topic": "math.paired-distinguish-a-fanning-residual-spread-from-a-drift-in-residual-center",
-      "prompt": "较大x处残差多围绕3，小x处多围绕0，两处上下波动宽度相近。首先应查什么？",
+      "prompt": "定义残差为实测值减预测值。在较大的 x 处，残差多围绕 3，在较小的 x 处多围绕 0，两处上下波动宽度相近。首先应查什么？",
       "hint": "关注中心偏差，而非只看宽度。",
       "feedback": "大x的残差中心偏正表示局部预测偏低，需检查曲线形状或组别因素。",
       "transfer": false,
@@ -600794,9 +600794,9 @@
     {
       "id": "math.paired-check-when-the-square-of-pearson-r-equals-in-sample-r-squared-and-when-the-identity-does-not-apply.q2",
       "topic": "math.paired-check-when-the-square-of-pearson-r-equals-in-sample-r-squared-and-when-the-identity-does-not-apply",
-      "prompt": "两个样本相关分别为0.7和−0.7。分别以同样的一元含截距规则拟合。相应训练R²有何关系？",
+      "prompt": "两个样本的相关系数分别为 0.7 和 −0.7。各自用含截距的一元线性最小二乘法拟合，训练样本上的 R² 有何关系？",
       "hint": "平方使正、负相关同幅度时给出同一值。",
-      "feedback": "均为0.49。斜率符号各随原r改变，决定系数本身不保存方向。",
+      "feedback": "含截距的一元线性最小二乘回归中，R²=r²。两者都是 0.49，但斜率的符号相反。",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -600826,7 +600826,7 @@
     {
       "id": "math.paired-check-when-the-square-of-pearson-r-equals-in-sample-r-squared-and-when-the-identity-does-not-apply.q4",
       "topic": "math.paired-check-when-the-square-of-pearson-r-equals-in-sample-r-squared-and-when-the-identity-does-not-apply",
-      "prompt": "一组非恒定训练数据做有截距的一元回归。已知Sxx=4、Syy=9、Sxy=3。哪组SSE和R²相符？",
+      "prompt": "对同一批数据作含截距的一元线性最小二乘回归。已知中心化平方和 Sxx=4、Syy=9，中心化乘积和 Sxy=3。哪组残差平方和 SSE 与决定系数 R² 相符？",
       "hint": "先算r=3/√(4×9)，或者用公式直接减Sxy²/Sxx。",
       "feedback": "r=0.5，R²=0.25。因SST=9，残余平方误差为9×0.75=6.75。",
       "transfer": true,
@@ -601010,7 +601010,7 @@
     {
       "id": "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect.q4",
       "topic": "math.paired-explain-regression-toward-the-mean-via-standardized-linear-predictions-when-correlation-is-imperfect",
-      "prompt": "若r=1，两次标准化值的经验回归会呈现怎样的情形？",
+      "prompt": "对两次测量结果分别做标准化，再用第一次的标准分预测第二次的标准分。若相关系数 r=1，含截距的最小二乘回归会呈现怎样的情形？",
       "hint": "标准化斜率就是r本身。",
       "feedback": "r=1时ŷ=x，线性预测的标准化幅值不被缩小。",
       "transfer": true,
@@ -601502,7 +601502,7 @@
     {
       "id": "math.paired-use-the-two-by-two-cross-product-shortcut-and-check-label-order-without-losing-association-direction.q4",
       "topic": "math.paired-use-the-two-by-two-cross-product-shortcut-and-check-label-order-without-losing-association-direction",
-      "prompt": "出现一个整列的合计为0，能直接用这个快捷式吗？",
+      "prompt": "用四格频数 a、b、c、d 计算 2×2 列联表的卡方统计量，快捷公式的分母是两行合计与两列合计的乘积。若有一列合计为 0，能直接使用该公式吗？",
       "hint": "分母用到每一行与每一列合计。",
       "feedback": "空列对应格期望为0，普通2×2公式不适用。先检查分类或当前样本是否具备可比较类别。",
       "transfer": true,
@@ -603062,7 +603062,7 @@
       "topic": "math.paired-compute-and-interpret-a-coefficient-of-determination-relative-to-a-mean-only-baseline",
       "prompt": "表中各结果来自同一批训练记录。以均值线作基线，甲模型的R²是多少？",
       "hint": "用1减甲模型SSE与均值线平方误差和的比。",
-      "feedback": "均值线的误差和为40，甲模型是10。R²=1−10/40=0.75。",
+      "feedback": "均值线的平方误差和是 40，甲模型的平方误差和是 10。R²=1−10/40=0.75。",
       "transfer": true,
       "type": "choice",
       "options": [
