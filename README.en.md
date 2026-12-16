@@ -4,6 +4,12 @@
 
 Knowhow is a curriculum knowledge base for Jenny, covering preschool through upper secondary school. The standalone Rust service includes knowledge points, prerequisite and cross-subject links, diagnostic questions, textbook references, and classroom activity guides. The learning interface supports browsing by subject, year, textbook edition, and unit. It saves diagnostic sessions in a local SQLite database.
 
+## R397 English surveys and evidence
+
+Tom swims every Friday and says he loves chess. Which hobby did he name himself? Students distinguish observations from first-hand statements and reports by classmates.
+
+The [practice index](content/textbooks/independent-r397.md) covers 121 Grade 5, 269 Grade 8 and 142 Grade 9 topics with 1,064 new questions. All 25,822 registered topics in the nine core subjects now have independent basic and transfer questions. Source-page verification and curriculum completeness checks continue. [Scope and verification](handoff/windows/R397.md)
+
 ## R396 English practice
 
 Jo starts with a flower lantern in mind, then changes her plan. What will she and Mina make? The listening task asks learners to track who agreed to do what.

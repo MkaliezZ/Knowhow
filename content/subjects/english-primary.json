@@ -614915,6 +614915,3878 @@
       "hint": "把床和浴缸分别换成英语。",
       "feedback": "bed 加 room 是卧室 bedroom，bath 加 room 是浴室 bathroom。",
       "correct": 1
+    },
+    {
+      "id": "english.jieli5b-lex-choose-learn-for-gaining-a-skill-and-know-for-information-already-held.r397-e-basic",
+      "topic": "english.jieli5b-lex-choose-learn-for-gaining-a-skill-and-know-for-information-already-held",
+      "type": "choice",
+      "prompt": "“I already ___ the days of the week. Now I want to ___ the months.” Mia 已经知道星期名称，想学月份名称。两空填什么？",
+      "options": [
+        "learn, know",
+        "know, learn",
+        "knows, learns",
+        "learning, knowing"
+      ],
+      "correct": 1,
+      "hint": "already 对应已有知识，want to 后写新目标。",
+      "feedback": "已经知道用 know，想学新内容用 want to learn。两个动词的主语都是 I。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-choose-learn-for-gaining-a-skill-and-know-for-information-already-held.r397-e-transfer",
+      "topic": "english.jieli5b-lex-choose-learn-for-gaining-a-skill-and-know-for-information-already-held",
+      "type": "choice",
+      "prompt": "Ben 已经知道怎样骑自行车，正跟哥哥学滑冰。哪句说对了两件事？",
+      "options": [
+        "Ben knows how to ride a bike. He’s learning to skate.",
+        "Ben knows how to skate. He’s learning to ride a bike.",
+        "Ben is learning to do both.",
+        "Ben doesn’t know how to ride a bike."
+      ],
+      "correct": 0,
+      "hint": "区分已经会的和正在学的。",
+      "feedback": "knows how to ride 说明已经会骑车，is learning to skate 表示正在学滑冰，两项不能调换。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-distinguish-pe-as-a-subject-from-a-sport-entered-on-an-interest-card.r397-e-basic",
+      "topic": "english.jieli5b-lex-distinguish-pe-as-a-subject-from-a-sport-entered-on-an-interest-card",
+      "type": "choice",
+      "prompt": "课程表上写着 “Tuesday, 9:00 — PE”。运动兴趣卡写着 “My favorite sport is tennis.” What class do you have at nine on Tuesday?",
+      "options": [
+        "Tennis.",
+        "PE.",
+        "Music.",
+        "Art."
+      ],
+      "correct": 1,
+      "hint": "class 问的是课程表上的课名。",
+      "feedback": "课程表列出 PE，即体育课。tennis 是兴趣卡上的运动项目，不能由此断定体育课上打网球。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-distinguish-pe-as-a-subject-from-a-sport-entered-on-an-interest-card.r397-e-transfer",
+      "topic": "english.jieli5b-lex-distinguish-pe-as-a-subject-from-a-sport-entered-on-an-interest-card",
+      "type": "choice",
+      "prompt": "Nora likes PE at school. After school, she likes playing basketball. 表格顺序是 Sport after school 和 School subject，应该怎样填？",
+      "options": [
+        "basketball, PE",
+        "PE, basketball",
+        "basketball, music",
+        "football, PE"
+      ],
+      "correct": 0,
+      "hint": "先读栏名，再取信息。",
+      "feedback": "放学后的运动是篮球，学科名称是 PE。表格的顺序与句子顺序相反。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-keep-play-chess-play-the-piano-and-play-with-in-the-right-collocation.r397-e-basic",
+      "topic": "english.jieli5b-lex-keep-play-chess-play-the-piano-and-play-with-in-the-right-collocation",
+      "type": "choice",
+      "prompt": "要写“和小狗玩”，哪个短语最合适？",
+      "options": [
+        "play with the puppy",
+        "play the piano",
+        "play chess",
+        "play the puppy"
+      ],
+      "correct": 0,
+      "hint": "这里的小狗是玩伴。",
+      "feedback": "play with 后面可以接玩伴，所以用 play with the puppy。下棋和弹琴的搭配不同。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-keep-play-chess-play-the-piano-and-play-with-in-the-right-collocation.r397-e-transfer",
+      "topic": "english.jieli5b-lex-keep-play-chess-play-the-piano-and-play-with-in-the-right-collocation",
+      "type": "choice",
+      "prompt": "课后安排依次是下棋、拉小提琴、玩玩具车。哪行英语按原顺序写对了？",
+      "options": [
+        "play the chess, play violin, play toy cars",
+        "play chess, play the violin, play with toy cars",
+        "play with chess, play the violin, play the toy cars",
+        "play the violin, play chess, play with toy cars"
+      ],
+      "correct": 1,
+      "hint": "检查棋类前的冠词、乐器前的 the 和玩具前的 with。",
+      "feedback": "下棋说 play chess，拉小提琴说 play the violin，玩玩具车说 play with toy cars。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-label-a-photo-that-shows-snow-without-counting-it-as-a-snowman.r397-e-basic",
+      "topic": "english.jieli5b-lex-label-a-photo-that-shows-snow-without-counting-it-as-a-snowman",
+      "type": "choice",
+      "prompt": "文字图卡：雪地里只有一个堆好的雪人。Which word names the thing you can count here?",
+      "options": [
+        "snowman",
+        "snow",
+        "water",
+        "ice"
+      ],
+      "correct": 0,
+      "hint": "区分地上的材料和堆出的成品。",
+      "feedback": "一个雪人是 a snowman。地上的雪用 snow，这里不逐个计数。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-label-a-photo-that-shows-snow-without-counting-it-as-a-snowman.r397-e-transfer",
+      "topic": "english.jieli5b-lex-label-a-photo-that-shows-snow-without-counting-it-as-a-snowman",
+      "type": "choice",
+      "prompt": "相册左页有一个雪人，右页是另外三个雪人，两页地面都有雪。哪条英文统计准确？",
+      "options": [
+        "There are two snows and four snowman.",
+        "There are three snowmen in all.",
+        "There is no snow in the first picture.",
+        "There is snow in both pictures. There are four snowmen in all."
+      ],
+      "correct": 3,
+      "hint": "把雪人总数与两张照片都有的材料分开。",
+      "feedback": "地面上的雪用 snow。1＋3＝4，snowman 的复数为 snowmen，四个雪人用 four snowmen。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-record-ask-and-answer-by-speaker-and-the-direction-of-the-exchange.r397-e-basic",
+      "topic": "english.jieli5b-lex-record-ask-and-answer-by-speaker-and-the-direction-of-the-exchange",
+      "type": "choice",
+      "prompt": "Amy: Where is my bag? Tim: It’s on the sofa. Who asks the question?",
+      "options": [
+        "Tim.",
+        "Both of them.",
+        "Amy.",
+        "No one."
+      ],
+      "correct": 2,
+      "hint": "看谁在询问位置。",
+      "feedback": "Amy 用 Where 提出问题，Tim 提供沙发这个位置，所以提问者是 Amy。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-record-ask-and-answer-by-speaker-and-the-direction-of-the-exchange.r397-e-transfer",
+      "topic": "english.jieli5b-lex-record-ask-and-answer-by-speaker-and-the-direction-of-the-exchange",
+      "type": "choice",
+      "prompt": "Eva: What time is it? Leo: It’s six. Where is Dad? Eva: He’s in the kitchen. 第二轮是谁提问、谁回答？",
+      "options": [
+        "Eva asks. Leo answers.",
+        "Leo asks. Eva answers.",
+        "Leo asks and answers his own question.",
+        "Eva asks both questions."
+      ],
+      "correct": 1,
+      "hint": "第二个问号前的话是谁说的？",
+      "feedback": "Leo 在回答时间以后又问爸爸在哪里。Eva 回答爸爸在厨房，两人交换了角色。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-separate-a-printed-sign-from-the-rule-it-communicates.r397-e-basic",
+      "topic": "english.jieli5b-lex-separate-a-printed-sign-from-the-rule-it-communicates",
+      "type": "choice",
+      "prompt": "墙上有块蓝牌子，写着 “No running.” 哪个英语词表示墙上的牌子本身？",
+      "options": [
+        "rule",
+        "wall",
+        "sign",
+        "game"
+      ],
+      "correct": 2,
+      "hint": "找可以挂在墙上的物件名称。",
+      "feedback": "sign 是标牌，rule 是规定。禁止奔跑是标牌传达的内容。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-separate-a-printed-sign-from-the-rule-it-communicates.r397-e-transfer",
+      "topic": "english.jieli5b-lex-separate-a-printed-sign-from-the-rule-it-communicates",
+      "type": "choice",
+      "prompt": "校门口有一块牌，牌上有两条不同要求：“Walk here.” 和 “Keep the gate clear.” 记录标牌数和规定数，分别是多少？",
+      "options": [
+        "Two signs, one rule.",
+        "One sign, two rules.",
+        "Two signs, two rules.",
+        "One sign, no rules."
+      ],
+      "correct": 1,
+      "hint": "一块牌可以写几条要求？",
+      "feedback": "只挂了一块牌，所以有 one sign。两句要求内容不同，记作 two rules。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-separate-find-as-an-outcome-from-feel-as-a-persons-reaction.r397-e-basic",
+      "topic": "english.jieli5b-lex-separate-find-as-an-outcome-from-feel-as-a-persons-reaction",
+      "type": "choice",
+      "prompt": "“When I ___ my missing red pen, I ___ happy.” 想表达找到笔时的心情，应依次填什么？",
+      "options": [
+        "find, feel",
+        "feel, find",
+        "find, find",
+        "feel, feel"
+      ],
+      "correct": 0,
+      "hint": "第一空接物品，第二空接感受。",
+      "feedback": "find my red pen 表示找到笔，feel happy 表示感到开心。两个词引出的内容不同。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-separate-find-as-an-outcome-from-feel-as-a-persons-reaction.r397-e-transfer",
+      "topic": "english.jieli5b-lex-separate-find-as-an-outcome-from-feel-as-a-persons-reaction",
+      "type": "choice",
+      "prompt": "Ivy 说：“My dog is back! I feel so happy.” Max 说：“I found your dog near the park.” 哪个记录正确？",
+      "options": [
+        "Ivy found the dog. Max felt happy.",
+        "Max found the dog. Ivy felt happy.",
+        "Max found Ivy near the park.",
+        "Ivy lost the dog again."
+      ],
+      "correct": 1,
+      "hint": "找出说 I found 和 I feel 的人。",
+      "feedback": "Max 说自己在公园附近找到了狗，Ivy 说狗回来让她开心，所以找到狗和表达感受的不是同一人。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-separate-take-a-trip-from-take-a-physical-item-away.r397-e-basic",
+      "topic": "english.jieli5b-lex-separate-take-a-trip-from-take-a-physical-item-away",
+      "type": "choice",
+      "prompt": "Dad says, “We’re going to take a trip this weekend.” 周末计划是什么？",
+      "options": [
+        "拿走箱子",
+        "买一张桌子",
+        "打扫教室",
+        "去旅行"
+      ],
+      "correct": 3,
+      "hint": "看 take 后面接的完整短语。",
+      "feedback": "take a trip 表示去旅行。句子提到周末计划，没有说要把什么物品拿走。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-separate-take-a-trip-from-take-a-physical-item-away.r397-e-transfer",
+      "topic": "english.jieli5b-lex-separate-take-a-trip-from-take-a-physical-item-away",
+      "type": "choice",
+      "prompt": "周五老师请大家把旧海报拿走，周六大家去旅行。两张便条应怎样写？",
+      "options": [
+        "Friday: Take the old posters away. Saturday: Take a trip.",
+        "Friday: Take a trip. Saturday: Take the old posters away.",
+        "Friday: Make a poster. Saturday: Stay at home.",
+        "Friday: Take the old posters away. Saturday: Make posters."
+      ],
+      "correct": 0,
+      "hint": "核对两个日期和 away 的位置。",
+      "feedback": "take the old posters away 表示拿走旧海报。take a trip 表示旅行，因此前者在周五，后者在周六。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-tell-a-letter-greeting-from-the-exclamation-oh-dear.r397-e-basic",
+      "topic": "english.jieli5b-lex-tell-a-letter-greeting-from-the-exclamation-oh-dear",
+      "type": "choice",
+      "prompt": "“Oh dear! My ice cream is on the floor!” 这里的 Oh dear! 表达什么？",
+      "options": [
+        "冰激凌掉地上时的懊恼",
+        "写信时称呼收信人",
+        "说冰激凌很贵",
+        "询问冰激凌的口味"
+      ],
+      "correct": 0,
+      "hint": "看看感叹号后的事情。",
+      "feedback": "冰激凌掉了，Oh dear! 表达惊讶或懊恼。这里没有在称呼谁。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-tell-a-letter-greeting-from-the-exclamation-oh-dear.r397-e-transfer",
+      "topic": "english.jieli5b-lex-tell-a-letter-greeting-from-the-exclamation-oh-dear",
+      "type": "choice",
+      "prompt": "A 是写给奶奶的信开头，B 是发现错过公交车时的感叹。补全 “___ Grandma,” 和 “___! We missed the bus.”",
+      "options": [
+        "Oh dear, Dear",
+        "Hello dear, Dear Grandma",
+        "Oh, Dear Tom",
+        "Dear, Oh dear"
+      ],
+      "correct": 3,
+      "hint": "第一处紧接收信人，第二处单独成句。",
+      "feedback": "Dear Grandma 是写信时给奶奶的称呼。发现错过车时可以感叹 Oh dear!，两处用途不同。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-use-call-for-reaching-someone-and-talk-for-the-content-exchange.r397-e-basic",
+      "topic": "english.jieli5b-lex-use-call-for-reaching-someone-and-talk-for-the-content-exchange",
+      "type": "choice",
+      "prompt": "“Here’s my phone number. Please ___ me at six.” 想请朋友六点打电话，选哪个词？",
+      "options": [
+        "talk",
+        "write",
+        "call",
+        "look"
+      ],
+      "correct": 2,
+      "hint": "空格后直接接 me，前面给了电话号码。",
+      "feedback": "call me 表示给我打电话。talk 表示交谈，通常要用 talk to me 或 talk with me。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-use-call-for-reaching-someone-and-talk-for-the-content-exchange.r397-e-transfer",
+      "topic": "english.jieli5b-lex-use-call-for-reaching-someone-and-talk-for-the-content-exchange",
+      "type": "choice",
+      "prompt": "约定写着“先给 Dan 打电话，接通后谈谈我们的野餐”。哪句同时说清联系方式和谈话内容？",
+      "options": [
+        "Let’s talk Dan and call about our picnic.",
+        "Let’s write to Dan about our picnic.",
+        "Let’s call Dan and talk about his bike.",
+        "Let’s call Dan and talk about our picnic."
+      ],
+      "correct": 3,
+      "hint": "找出电话要打给谁、话题是什么。",
+      "feedback": "call Dan 表示给 Dan 打电话，talk about our picnic 表示谈论我们的野餐。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-use-go-to-the-cinema-and-go-shopping-for-separate-purpose-fields.r397-e-basic",
+      "topic": "english.jieli5b-lex-use-go-to-the-cinema-and-go-shopping-for-separate-purpose-fields",
+      "type": "choice",
+      "prompt": "“We have tickets for a film. Let’s ___.” 要用去影院看电影的短语补全计划，选哪项？",
+      "options": [
+        "go to the cinema",
+        "go shopping",
+        "go to the zoo",
+        "go fishing"
+      ],
+      "correct": 0,
+      "hint": "film 和 tickets 指向什么活动？",
+      "feedback": "去电影院说 go to the cinema。go shopping 表示购物，不能表示看电影。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-use-go-to-the-cinema-and-go-shopping-for-separate-purpose-fields.r397-e-transfer",
+      "topic": "english.jieli5b-lex-use-go-to-the-cinema-and-go-shopping-for-separate-purpose-fields",
+      "type": "choice",
+      "prompt": "Lucy buys fruit in the morning. In the afternoon, she watches a film at the cinema. 哪张计划卡时间和活动都对应？",
+      "options": [
+        "Morning: go to the cinema. Afternoon: go shopping.",
+        "Morning: go swimming. Afternoon: go shopping.",
+        "Morning: go shopping. Afternoon: go to the cinema.",
+        "Morning: go shopping. Afternoon: go to the park."
+      ],
+      "correct": 2,
+      "hint": "先看 buys，再看 watches a film。",
+      "feedback": "买水果属于购物，上午用 go shopping。下午去影院看电影，用 go to the cinema。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-use-river-and-sea-as-water-place-labels-selected-from-caption-evidence.r397-e-basic",
+      "topic": "english.jieli5b-lex-use-river-and-sea-as-water-place-labels-selected-from-caption-evidence",
+      "type": "choice",
+      "prompt": "海边照片的文字描述是“海浪冲上沙滩，孩子们在海边捡贝壳”。填出照片中的水域名：“We are by the ___.”",
+      "options": [
+        "river",
+        "sea",
+        "road",
+        "hill"
+      ],
+      "correct": 1,
+      "hint": "找英语里表示大海的名词。",
+      "feedback": "sea 表示海。题目明确描述海边沙滩，所以用 by the sea。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-use-river-and-sea-as-water-place-labels-selected-from-caption-evidence.r397-e-transfer",
+      "topic": "english.jieli5b-lex-use-river-and-sea-as-water-place-labels-selected-from-caption-evidence",
+      "type": "choice",
+      "prompt": "甲图描述一座桥跨过村里的河，乙图描述一艘船在海上。要依次补全 “a bridge over the ___” 和 “a boat on the ___”，填什么？",
+      "options": [
+        "sea, river",
+        "road, lake",
+        "sea, sea",
+        "river, sea"
+      ],
+      "correct": 3,
+      "hint": "先匹配桥下的水域，再匹配船所在的水域。",
+      "feedback": "村里的河用 river，海上用 on the sea。不能只因两图都有水就填同一个词。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-use-station-for-a-place-and-by-bus-for-a-transport-field.r397-e-basic",
+      "topic": "english.jieli5b-lex-use-station-for-a-place-and-by-bus-for-a-transport-field",
+      "type": "choice",
+      "prompt": "“Let’s meet at Green Station. I’ll come by bus.” 表格哪项填在 How will you get there? 下面？",
+      "options": [
+        "Green Station.",
+        "By bus.",
+        "At ten.",
+        "My friend."
+      ],
+      "correct": 1,
+      "hint": "How 问出行方式。",
+      "feedback": "by bus 表示乘公交车，是交通方式。Green Station 回答约在哪里见面。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-use-station-for-a-place-and-by-bus-for-a-transport-field.r397-e-transfer",
+      "topic": "english.jieli5b-lex-use-station-for-a-place-and-by-bus-for-a-transport-field",
+      "type": "choice",
+      "prompt": "通知：“Meet at the bus station. Tom will walk there. Sara will come by bus.” 要写 Tom 的会合地点和出行方式，哪项正确？",
+      "options": [
+        "At the bus station, by bus.",
+        "At school, on foot.",
+        "At the bus station, on foot.",
+        "At school, by bus."
+      ],
+      "correct": 2,
+      "hint": "地点名称里的 bus 不代表每个人都乘车。",
+      "feedback": "Tom 步行去公交车站，所以地点是 the bus station，方式是 on foot。乘公交车的是 Sara。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-lex-use-their-before-a-noun-and-them-as-an-object.r397-e-basic",
+      "topic": "english.jieli5b-lex-use-their-before-a-noun-and-them-as-an-object",
+      "type": "choice",
+      "prompt": "Leo and Max are brothers. This is ___ room. 选择表示房间属于他们的词。",
+      "options": [
+        "them",
+        "they",
+        "their",
+        "we"
+      ],
+      "correct": 2,
+      "hint": "空格后紧跟 room。",
+      "feedback": "their 放在名词前表示他们的，their room 是他们的房间。them 不能直接修饰 room。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-lex-use-their-before-a-noun-and-them-as-an-object.r397-e-transfer",
+      "topic": "english.jieli5b-lex-use-their-before-a-noun-and-them-as-an-object",
+      "type": "choice",
+      "prompt": "两个女孩带着自己的风筝，我们给她们拍了一张照片。补全 “The girls brought ___ kite. We took a photo of ___.”",
+      "options": [
+        "their, them",
+        "them, their",
+        "their, their",
+        "they, them"
+      ],
+      "correct": 0,
+      "hint": "第一空修饰 kite，第二空跟在 of 后。",
+      "feedback": "物品所属用 their kite，介词 of 后用宾格 them。两个词都指这两个女孩。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-photo-compare-a-matching-attribute-between-then-and-now.r397-e-basic",
+      "topic": "english.jieli5b-photo-compare-a-matching-attribute-between-then-and-now",
+      "type": "choice",
+      "prompt": "同一个人的两张照片：旧照里 Ben 戴红色眼镜，新照里他戴蓝色眼镜。哪句比较的是眼镜颜色？",
+      "options": [
+        "His glasses were blue. Now they’re red.",
+        "His glasses were red. Now they’re blue.",
+        "His shoes were red. Now they’re blue.",
+        "His glasses are still red."
+      ],
+      "correct": 1,
+      "hint": "只比较同一件物品从前与现在的颜色。",
+      "feedback": "glasses 指眼镜。旧照红色用 were red，现在蓝色用 are blue。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-photo-compare-a-matching-attribute-between-then-and-now.r397-e-transfer",
+      "topic": "english.jieli5b-photo-compare-a-matching-attribute-between-then-and-now",
+      "type": "choice",
+      "prompt": "旧照里 Ana 留长发、穿绿裙子。新照里她留短发、仍穿绿裙子。哪句话同时写对变化和不变的特征？",
+      "options": [
+        "Her hair was short. Now it’s long. Her dress is still green.",
+        "Her hair is still long. Her dress is now blue.",
+        "Her hair is still short. Her dress was blue.",
+        "Her hair was long. Now it’s short. Her dress is still green."
+      ],
+      "correct": 3,
+      "hint": "把头发长度与裙子颜色逐项对照。",
+      "feedback": "长发变短发，裙子仍是绿色。still green 表示颜色与过去一样。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-photo-complete-a-past-caption-when-the-subject-switches-from-i-to-we.r397-e-basic",
+      "topic": "english.jieli5b-photo-complete-a-past-caption-when-the-subject-switches-from-i-to-we",
+      "type": "choice",
+      "prompt": "旧照中的我和 Dan 都在图书馆里。“I ___ near the door. We ___ in the library.” 依次填什么？",
+      "options": [
+        "was, were",
+        "were, was",
+        "were, were",
+        "am, are"
+      ],
+      "correct": 0,
+      "hint": "两句都讲过去，主语不同。",
+      "feedback": "旧照用过去时。I 后用 was，We 后用 were。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-photo-complete-a-past-caption-when-the-subject-switches-from-i-to-we.r397-e-transfer",
+      "topic": "english.jieli5b-photo-complete-a-past-caption-when-the-subject-switches-from-i-to-we",
+      "type": "choice",
+      "prompt": "旧照片拍摄时，我和妹妹在公园，我当时七岁。哪句照片说明时态和主语搭配正确？",
+      "options": [
+        "My sister and I was in the park. I were seven.",
+        "My sister and I are in the park. I was seven.",
+        "My sister and I were in the park. I were seven.",
+        "My sister and I were in the park. I was seven."
+      ],
+      "correct": 3,
+      "hint": "My sister and I 可以换成 We。",
+      "feedback": "两个人作主语用 were，单独的 I 用 was，两句都对应拍照时。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-photo-distinguish-a-shared-then-description-from-one-persons-current-detail.r397-e-basic",
+      "topic": "english.jieli5b-photo-distinguish-a-shared-then-description-from-one-persons-current-detail",
+      "type": "choice",
+      "prompt": "旧照中 Eva 和 Lisa 都在同一辆校车上，今天 Eva 骑车来校，Lisa 步行。哪句只写两人拍照时共同的情况？",
+      "options": [
+        "They walk to school today.",
+        "They were on bikes.",
+        "They ride bikes today.",
+        "They were on the school bus."
+      ],
+      "correct": 3,
+      "hint": "限定在拍照时，并核对两个人。",
+      "feedback": "旧照中两人都在校车上，用 They were on the school bus。今天两人的上学方式不同。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-photo-distinguish-a-shared-then-description-from-one-persons-current-detail.r397-e-transfer",
+      "topic": "english.jieli5b-photo-distinguish-a-shared-then-description-from-one-persons-current-detail",
+      "type": "choice",
+      "prompt": "“Dan and I were in Class 2 last year. Now I’m in Class 3 and Dan is in Class 4.” 作者是 Amy。哪份记录正确？",
+      "options": [
+        "去年同在二班，现在 Amy 四班、Dan 三班",
+        "去年同在二班，现在 Amy 三班、Dan 四班",
+        "去年 Amy 三班、Dan 四班，现在都在二班",
+        "去年和现在两人都在二班"
+      ],
+      "correct": 1,
+      "hint": "I 指 Amy，now 后面要按人拆开。",
+      "feedback": "去年两人都在二班。现在 I 指 Amy，她在三班，Dan 在四班。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-photo-keep-the-age-in-a-photo-tied-to-the-time-actually-given.r397-e-basic",
+      "topic": "english.jieli5b-photo-keep-the-age-in-a-photo-tied-to-the-time-actually-given",
+      "type": "choice",
+      "prompt": "旧照问答：“How old were you in this photo?” “I was six.” 这句话能直接确定什么？",
+      "options": [
+        "现在六岁",
+        "六年前拍的照片",
+        "照片里有六个人",
+        "拍照时六岁"
+      ],
+      "correct": 3,
+      "hint": "注意 in this photo 限定了时点。",
+      "feedback": "six 回答拍照那时的年龄，不是照片经过的年数，也不能直接当作现在的年龄。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-photo-keep-the-age-in-a-photo-tied-to-the-time-actually-given.r397-e-transfer",
+      "topic": "english.jieli5b-photo-keep-the-age-in-a-photo-tied-to-the-time-actually-given",
+      "type": "choice",
+      "prompt": "Ben says, “I was eight in this picture.” 注明照片正好拍于今天两年前。Which sentence is right?",
+      "options": [
+        "Ben was ten then. He’s eight now.",
+        "Ben is still eight.",
+        "Ben was eight then. He’s ten now.",
+        "Ben was six then. He’s eight now."
+      ],
+      "correct": 2,
+      "hint": "从拍照时的年龄往后推整整两年。",
+      "feedback": "拍照时八岁，正好过去两年，现在十岁。过去用 was，现在用 is。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-photo-label-which-people-were-in-the-past-photo-before-describing-them.r397-e-basic",
+      "topic": "english.jieli5b-photo-label-which-people-were-in-the-past-photo-before-describing-them",
+      "type": "choice",
+      "prompt": "旧合照里最左边是妈妈，右边是两个表哥。两位表哥那时都是小学生。只介绍右边两人，选哪句？",
+      "options": [
+        "They were pupils then.",
+        "She was a pupil then.",
+        "They are my parents.",
+        "He was my teacher."
+      ],
+      "correct": 0,
+      "hint": "右边是两人，时间是过去。",
+      "feedback": "两位表哥合起来用 They，过去是小学生用 were pupils。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-photo-label-which-people-were-in-the-past-photo-before-describing-them.r397-e-transfer",
+      "topic": "english.jieli5b-photo-label-which-people-were-in-the-past-photo-before-describing-them",
+      "type": "choice",
+      "prompt": "Tom 指旧照说：“That’s me on the left. The two girls are my sisters.” 当时 Tom 戴帽子，两个妹妹都穿白衣服。哪条图注以 Tom 的口吻写得正确？",
+      "options": [
+        "My sisters had hats on. I was in white.",
+        "I had a hat on. My sisters were in white.",
+        "We were all in white hats.",
+        "My sister was on the left. I was in white."
+      ],
+      "correct": 1,
+      "hint": "先由 me 确认 Tom，再读两人的服装。",
+      "feedback": "Tom 是左边戴帽子的人，故说 I had a hat on。两个妹妹穿白衣，用 My sisters were in white。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-photo-pick-the-caption-that-keeps-the-shooting-place-and-time-available.r397-e-basic",
+      "topic": "english.jieli5b-photo-pick-the-caption-that-keeps-the-shooting-place-and-time-available",
+      "type": "choice",
+      "prompt": "相片背面只写着 “June 2020”，未注明地点。档案卡先写 Date，再写 Place，应怎样填？",
+      "options": [
+        "June 2020, unknown",
+        "unknown, June 2020",
+        "June 2020, London",
+        "June 2021, unknown"
+      ],
+      "correct": 0,
+      "hint": "unknown 表示资料中没有说明。",
+      "feedback": "日期可记录为2020年6月，地点没有给出，不能自行补成 London。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-photo-pick-the-caption-that-keeps-the-shooting-place-and-time-available.r397-e-transfer",
+      "topic": "english.jieli5b-photo-pick-the-caption-that-keeps-the-shooting-place-and-time-available",
+      "type": "choice",
+      "prompt": "照片 A 标着 “In the park, 2021”，照片 B 只写 “At the zoo”。同学想把 B 也标为2021年。怎样填写最可靠？",
+      "options": [
+        "A: park, 2021. B: zoo, 2021.",
+        "A: zoo, 2021. B: park, year unknown.",
+        "A: park, 2021. B: zoo, year unknown.",
+        "A: park, year unknown. B: zoo, 2021."
+      ],
+      "correct": 2,
+      "hint": "两张照片的年份要分别核实。",
+      "feedback": "A 有公园和年份，B 只给出动物园。即使放在同一相册，也不能把 A 的年份直接写给 B。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-photo-use-the-written-sound-key-to-match-ow-and-ou-examples.r397-e-basic",
+      "topic": "english.jieli5b-photo-use-the-written-sound-key-to-match-ow-and-ou-examples",
+      "type": "choice",
+      "prompt": "只看纸面注音：now 的 ow 标 /aʊ/，out 的 ou 标 /aʊ/，show 的 ow 标 /əʊ/。哪两个词标出的音相同，拼写却不同？",
+      "options": [
+        "now 和 show",
+        "out 和 show",
+        "now 和 out",
+        "三个词都相同"
+      ],
+      "correct": 2,
+      "hint": "先找两个 /aʊ/，再核对字母组合。",
+      "feedback": "now 写 ow，out 写 ou，卡片把它们都标成 /aʊ/。show 的标音不同。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-photo-use-the-written-sound-key-to-match-ow-and-ou-examples.r397-e-transfer",
+      "topic": "english.jieli5b-photo-use-the-written-sound-key-to-match-ow-and-ou-examples",
+      "type": "choice",
+      "prompt": "读词卡：how 中的 ow 是 /aʊ/，slow 中的 ow 是 /əʊ/，loud 中的 ou 是 /aʊ/，soup 中的 ou 是 /uː/。把 /aʊ/ 组按先 ou 后 ow 排列，应选哪项？",
+      "options": [
+        "how, loud",
+        "soup, slow",
+        "loud, slow",
+        "loud, how"
+      ],
+      "correct": 3,
+      "hint": "要同时满足音标和书写顺序。",
+      "feedback": "先筛出 loud 和 how，再按要求让含 ou 的 loud 在前，含 ow 的 how 在后。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-plans-ask-for-a-missing-destination-on-an-action-card.r397-e-basic",
+      "topic": "english.jieli5b-plans-ask-for-a-missing-destination-on-an-action-card",
+      "type": "choice",
+      "prompt": "计划卡 “Activity: fly a kite. Place: ___.” 想把地点补上，问哪句话？",
+      "options": [
+        "Where are you going to fly your kite?",
+        "When are you going to fly your kite?",
+        "What color is your kite?",
+        "Who made the kite?"
+      ],
+      "correct": 0,
+      "hint": "Place 要填地点。",
+      "feedback": "Where 问在哪里，能补齐放风筝的地点。When 问时间。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-plans-ask-for-a-missing-destination-on-an-action-card.r397-e-transfer",
+      "topic": "english.jieli5b-plans-ask-for-a-missing-destination-on-an-action-card",
+      "type": "choice",
+      "prompt": "Ben: I’m going to swim on Sunday. Mia: I’m going to swim at Green Pool. 只给还缺地点的同学提问，哪句话最合适？",
+      "options": [
+        "Mia, where are you going to swim?",
+        "Ben, when are you going to swim?",
+        "Ben, where are you going to swim?",
+        "Mia, what are you going to do?"
+      ],
+      "correct": 2,
+      "hint": "两人都说了活动，谁只补了日期？",
+      "feedback": "Ben 说了周日游泳，却没说地点。Mia 已说 Green Pool，所以要向 Ben 问 where。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-plans-check-whether-a-predicted-story-participant-was-actually-found.r397-e-basic",
+      "topic": "english.jieli5b-plans-check-whether-a-predicted-story-participant-was-actually-found",
+      "type": "choice",
+      "prompt": "故事开头：“I think the rabbit is in the garden,” says Kit. 结尾：“I found the rabbit in the kitchen!” Where did Kit find the rabbit?",
+      "options": [
+        "In the garden.",
+        "In the park.",
+        "In the classroom.",
+        "In the kitchen."
+      ],
+      "correct": 3,
+      "hint": "I think 是猜测，I found 是后来发现。",
+      "feedback": "Kit 原来以为兔子在花园，结尾明确说在厨房找到了它。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-plans-check-whether-a-predicted-story-participant-was-actually-found.r397-e-transfer",
+      "topic": "english.jieli5b-plans-check-whether-a-predicted-story-participant-was-actually-found",
+      "type": "choice",
+      "prompt": "捉迷藏记录：Max 预计能在树旁找到 Lily 和 Bo。结尾只写 “Max found Lily by the gate. He was still looking for Bo.” 哪项结论符合？",
+      "options": [
+        "在树旁找到两人",
+        "在门边找到 Lily，还没有找到 Bo",
+        "只找到了 Bo",
+        "在门边找到了两人"
+      ],
+      "correct": 1,
+      "hint": "区分 found 和 was still looking for。",
+      "feedback": "Lily 已在门边被找到，Max 仍在寻找 Bo。开头的预计不能当作最终发现。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-plans-distinguish-the-destination-and-the-sequenced-actions-after-arrival.r397-e-basic",
+      "topic": "english.jieli5b-plans-distinguish-the-destination-and-the-sequenced-actions-after-arrival",
+      "type": "choice",
+      "prompt": "“We’re going to the park. First we’ll play ball. Then we’ll have lunch.” What will the children do after playing ball?",
+      "options": [
+        "Go to school.",
+        "Do homework.",
+        "Play ball for the first time.",
+        "Have lunch."
+      ],
+      "correct": 3,
+      "hint": "找 Then 后面的行动。",
+      "feedback": "first 先打球，then 再吃午饭。the park 是地点，不是打球后的活动。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-plans-distinguish-the-destination-and-the-sequenced-actions-after-arrival.r397-e-transfer",
+      "topic": "english.jieli5b-plans-distinguish-the-destination-and-the-sequenced-actions-after-arrival",
+      "type": "choice",
+      "prompt": "旅行便条 “At the farm, we’ll feed the ducks first. Then we’ll pick apples. Later we’ll ride the bus home.” 按到达地点、第一项活动、第二项活动记录，选哪行？",
+      "options": [
+        "Farm, pick apples, feed the ducks.",
+        "Farm, feed the ducks, pick apples.",
+        "Bus, feed the ducks, pick apples.",
+        "Farm, feed the ducks, ride home."
+      ],
+      "correct": 1,
+      "hint": "Later 引出的返程在两项活动之后。",
+      "feedback": "先到农场，先喂鸭子再摘苹果。坐车回家排在这两件事以后。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-plans-find-ir-in-the-correct-part-of-a-longer-printed-word.r397-e-basic",
+      "topic": "english.jieli5b-plans-find-ir-in-the-correct-part-of-a-longer-printed-word",
+      "type": "choice",
+      "prompt": "拼写卡给出 birthday＝birth＋day。要圈出连续的 ir，应该圈哪一部分？",
+      "options": [
+        "bi[rt]hday",
+        "birth[da]y",
+        "b[ir]thday",
+        "[bi]rthday"
+      ],
+      "correct": 2,
+      "hint": "在第一个小词里依次找 i 和 r。",
+      "feedback": "birth 的第二、三个字母是 i 和 r，组合到 birthday 中仍然相邻。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-plans-find-ir-in-the-correct-part-of-a-longer-printed-word.r397-e-transfer",
+      "topic": "english.jieli5b-plans-find-ir-in-the-correct-part-of-a-longer-printed-word",
+      "type": "choice",
+      "prompt": "两张长词卡写着 first aid＝first＋aid，bluebird＝blue＋bird。分别找出含连续 ir 的完整小词，顺序是什么？",
+      "options": [
+        "aid, blue",
+        "first, bird",
+        "first, blue",
+        "aid, bird"
+      ],
+      "correct": 1,
+      "hint": "每张卡先分成两个部分，再查字母。",
+      "feedback": "first 和 bird 都含相邻的 i、r。一个在第一张卡前半，另一个在第二张卡后半。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-plans-match-a-character-to-the-intended-hiding-place-and-position-word.r397-e-basic",
+      "topic": "english.jieli5b-plans-match-a-character-to-the-intended-hiding-place-and-position-word",
+      "type": "choice",
+      "prompt": "“The cat is under the table. The dog is behind the door.” Where is the dog?",
+      "options": [
+        "Under the table.",
+        "Behind the door.",
+        "On the table.",
+        "Behind the table."
+      ],
+      "correct": 1,
+      "hint": "把 dog 后面整段位置读完。",
+      "feedback": "狗在门后，用 behind the door。桌子下面是猫的位置。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-plans-match-a-character-to-the-intended-hiding-place-and-position-word.r397-e-transfer",
+      "topic": "english.jieli5b-plans-match-a-character-to-the-intended-hiding-place-and-position-word",
+      "type": "choice",
+      "prompt": "剧场布置要求小熊在盒子里，小鸟在盒子上，兔子在书包后面。哪句英语安排准确？",
+      "options": [
+        "The bear is in the box. The bird is on the box. The rabbit is behind the bag.",
+        "The bear is on the box. The bird is in the box. The rabbit is behind the bag.",
+        "The bear is in the bag. The bird is on the box. The rabbit is behind the box.",
+        "The bear is in the box. The bird is on the bag. The rabbit is in the bag."
+      ],
+      "correct": 0,
+      "hint": "每个角色都要核对方位和参照物。",
+      "feedback": "熊在盒里用 in the box，鸟在盒上用 on the box，兔子在包后用 behind the bag。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-plans-separate-a-group-activity-from-the-items-packed-for-it.r397-e-basic",
+      "topic": "english.jieli5b-plans-separate-a-group-activity-from-the-items-packed-for-it",
+      "type": "choice",
+      "prompt": "“We’re going to paint pictures. Please bring your brushes.” 计划表的 Things to bring 填哪项？",
+      "options": [
+        "paint pictures",
+        "go home",
+        "brushes",
+        "the art room"
+      ],
+      "correct": 2,
+      "hint": "bring 后面是要携带的物件。",
+      "feedback": "brushes 是画笔，属于随带物品。paint pictures 是活动。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-plans-separate-a-group-activity-from-the-items-packed-for-it.r397-e-transfer",
+      "topic": "english.jieli5b-plans-separate-a-group-activity-from-the-items-packed-for-it",
+      "type": "choice",
+      "prompt": "班级安排：“We’re going to watch birds. Bring a notebook and a pencil.” 按活动和两件随带物品分别填写，哪项准确？",
+      "options": [
+        "Watch birds / a notebook and a pencil",
+        "Draw birds / a notebook and a pencil",
+        "Watch birds / a notebook and a ruler",
+        "Bring birds / a pencil and a bird"
+      ],
+      "correct": 0,
+      "hint": "计划做的事在 going to 后，清单在 Bring 后。",
+      "feedback": "活动是观察鸟类，随带的是笔记本和铅笔。观察并不等于画鸟。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-plans-separate-an-after-school-plan-from-an-after-dinner-plan.r397-e-basic",
+      "topic": "english.jieli5b-plans-separate-an-after-school-plan-from-an-after-dinner-plan",
+      "type": "choice",
+      "prompt": "“I’m going to play tennis after school and read after dinner,” says Ella. What is Ella going to do after dinner?",
+      "options": [
+        "Read.",
+        "Play tennis.",
+        "Cook dinner.",
+        "Go to school."
+      ],
+      "correct": 0,
+      "hint": "先找到 after dinner。",
+      "feedback": "read 和 after dinner 连在一起，打网球是放学后的安排。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-plans-separate-an-after-school-plan-from-an-after-dinner-plan.r397-e-transfer",
+      "topic": "english.jieli5b-plans-separate-an-after-school-plan-from-an-after-dinner-plan",
+      "type": "choice",
+      "prompt": "Owen: After school, I’ll swim. After dinner, I’ll draw. Kim: After school, I’ll draw. After dinner, I’ll sing. 谁计划在什么时候画画？",
+      "options": [
+        "Owen 放学后，Kim 晚饭后",
+        "Owen 晚饭后，Kim 放学后",
+        "两人都放学后",
+        "两人都晚饭后"
+      ],
+      "correct": 1,
+      "hint": "在每个人的记录中分别找 draw。",
+      "feedback": "Owen 把画画放在 after dinner，Kim 放在 after school，虽然做同一件事，时间不同。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-plans-use-a-previous-turn-as-a-reason-without-reassigning-the-next-turn.r397-e-basic",
+      "topic": "english.jieli5b-plans-use-a-previous-turn-as-a-reason-without-reassigning-the-next-turn",
+      "type": "choice",
+      "prompt": "Mum: Who’s going to feed the cat tonight? Ben: I fed her yesterday. Joy: It’s my turn tonight. 谁今天晚上负责？",
+      "options": [
+        "Ben.",
+        "Mum.",
+        "Both children.",
+        "Joy."
+      ],
+      "correct": 3,
+      "hint": "分开 yesterday 和 tonight。",
+      "feedback": "Ben 说昨天已经喂过猫，Joy 表示今晚轮到自己，所以今天的任务归 Joy。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-plans-use-a-previous-turn-as-a-reason-without-reassigning-the-next-turn.r397-e-transfer",
+      "topic": "english.jieli5b-plans-use-a-previous-turn-as-a-reason-without-reassigning-the-next-turn",
+      "type": "choice",
+      "prompt": "家务便条：“Dad washed the dishes yesterday. He’s working late tonight. I’ll wash them tonight. — Anna” 今天的安排和原因是什么？",
+      "options": [
+        "爸爸洗碗，因为 Anna 今天工作到很晚",
+        "Anna 洗碗，因为爸爸今晚工作到很晚",
+        "Anna 昨天洗过，今天仍由爸爸洗",
+        "今晚没人洗碗"
+      ],
+      "correct": 1,
+      "hint": "从署名找到 I，再查爸爸今天的情况。",
+      "feedback": "署名者 Anna 承诺今晚洗碗。爸爸昨天洗过，今天工作到很晚，这是更换安排的原因。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-plans-use-to-after-the-intended-action-under-going-to-learn.r397-e-basic",
+      "topic": "english.jieli5b-plans-use-to-after-the-intended-action-under-going-to-learn",
+      "type": "choice",
+      "prompt": "“I’m going ___ learn ___ skate.” 想表达我打算学滑冰，依次填什么？",
+      "options": [
+        "to, to",
+        "to, at",
+        "at, to",
+        "for, for"
+      ],
+      "correct": 0,
+      "hint": "分别补齐 be going to 和 learn to。",
+      "feedback": "I’m going to 表示打算，learn to skate 表示学习滑冰。两处都需要 to。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-plans-use-to-after-the-intended-action-under-going-to-learn.r397-e-transfer",
+      "topic": "english.jieli5b-plans-use-to-after-the-intended-action-under-going-to-learn",
+      "type": "choice",
+      "prompt": "卡片写着“现在会画画，下个月打算学做饭”。以 Leo 为主语，哪句准确？",
+      "options": [
+        "Leo can cook. He’s going to learn to draw next month.",
+        "Leo can draw. He’s going to learns to cook next month.",
+        "Leo can draw. He’s going to learn to cook next month.",
+        "Leo can draw. He’s going learn cook next month."
+      ],
+      "correct": 2,
+      "hint": "先区分已有本领和学习计划，再看两个 to。",
+      "feedback": "会画画用 can draw，打算学做饭用 is going to learn to cook，两个 to 后都接动词原形。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-answer-a-why-question-with-the-characters-stated-reason.r397-e-basic",
+      "topic": "english.jieli5b-review-answer-a-why-question-with-the-characters-stated-reason",
+      "type": "choice",
+      "prompt": "Mia says, “I’m hungry. I want a sandwich.” Why does Mia want a sandwich?",
+      "options": [
+        "Because she’s cold.",
+        "Because the shop is closed.",
+        "Because her dog wants one.",
+        "Because she’s hungry."
+      ],
+      "correct": 3,
+      "hint": "找 Mia 自己说的感受。",
+      "feedback": "I’m hungry 意思是我饿了。这是她想吃三明治的原因。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-answer-a-why-question-with-the-characters-stated-reason.r397-e-transfer",
+      "topic": "english.jieli5b-review-answer-a-why-question-with-the-characters-stated-reason",
+      "type": "choice",
+      "prompt": "“I want to go home because I’m tired,” says Ben. “I want to go home because it’s raining,” says Lily. Why does Lily want to go home?",
+      "options": [
+        "Because it’s raining.",
+        "Because she’s tired.",
+        "Because Ben is hungry.",
+        "Because she lost her bag."
+      ],
+      "correct": 0,
+      "hint": "两个人目的相同，但 because 后的理由不同。",
+      "feedback": "Lily 明确说原因是下雨。累了是 Ben 给出的理由。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-check-a-city-facility-by-reading-the-full-sign-name.r397-e-basic",
+      "topic": "english.jieli5b-review-check-a-city-facility-by-reading-the-full-sign-name",
+      "type": "choice",
+      "prompt": "商场两块指示牌分别写着 “Flower Shop” 和 “Pet Shop”。想找卖花的地方，应该跟着哪块牌走？",
+      "options": [
+        "Pet Shop",
+        "两块都可以，只要有 Shop",
+        "两块都不是商店",
+        "Flower Shop"
+      ],
+      "correct": 3,
+      "hint": "看 Shop 前面的词。",
+      "feedback": "Flower 表示花，Pet 表示宠物。两个地方都是商店，但出售的东西不同。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-check-a-city-facility-by-reading-the-full-sign-name.r397-e-transfer",
+      "topic": "english.jieli5b-review-check-a-city-facility-by-reading-the-full-sign-name",
+      "type": "choice",
+      "prompt": "完整楼层表：1F — Toy Shop；2F — Shoe Shop；3F — Sports Shop。Ben 想买玩具汽车，Ann 想买鞋。他们依次去几楼？",
+      "options": [
+        "二楼、一楼",
+        "三楼、二楼",
+        "一楼、二楼",
+        "一楼、三楼"
+      ],
+      "correct": 2,
+      "hint": "不要只看三个名称里都有的 Shop。",
+      "feedback": "玩具车属于玩具，去一楼 Toy Shop。鞋对应二楼 Shoe Shop。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-cite-which-character-actually-reported-the-bag-contents.r397-e-basic",
+      "topic": "english.jieli5b-review-cite-which-character-actually-reported-the-bag-contents",
+      "type": "choice",
+      "prompt": "Tom: I can see a red ball and a blue bag. Eva: I can see a yellow kite. Who sees the blue bag?",
+      "options": [
+        "Eva.",
+        "Tom.",
+        "Both children say they see it.",
+        "Nobody says they see it."
+      ],
+      "correct": 1,
+      "hint": "按冒号前的人名查找 blue bag。",
+      "feedback": "Tom 的话里有 a blue bag，Eva 只报告看到黄色风筝。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-cite-which-character-actually-reported-the-bag-contents.r397-e-transfer",
+      "topic": "english.jieli5b-review-cite-which-character-actually-reported-the-bag-contents",
+      "type": "choice",
+      "prompt": "Lee: I see two boats. Ann: I see one boat and three birds. 记录员想只写 Ann 亲口报告的内容，哪行合适？",
+      "options": [
+        "Two boats and three birds.",
+        "Two boats only.",
+        "Three boats and three birds.",
+        "One boat and three birds."
+      ],
+      "correct": 3,
+      "hint": "不要把 Lee 的数量加给 Ann。",
+      "feedback": "Ann 说自己看到一条船和三只鸟。Lee 看见的两条船属于另一条记录。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-colour-a-board-square-only-after-the-stated-success-condition.r397-e-basic",
+      "topic": "english.jieli5b-review-colour-a-board-square-only-after-the-stated-success-condition",
+      "type": "choice",
+      "prompt": "游戏规则：“Color the box if you spell the word correctly.” 目标词是 garden，Sam 写成了 gaden，已经核对。现在怎样做？",
+      "options": [
+        "不涂，因为少了 r",
+        "涂色，因为已经尝试",
+        "涂色，因为开头字母正确",
+        "不涂，因为还没有核对"
+      ],
+      "correct": 0,
+      "hint": "规则中 correctly 是什么要求？",
+      "feedback": "garden 的 a 后有 r，gaden 漏了这个字母。已核对且未正确拼出，不满足涂色条件。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-colour-a-board-square-only-after-the-stated-success-condition.r397-e-transfer",
+      "topic": "english.jieli5b-review-colour-a-board-square-only-after-the-stated-success-condition",
+      "type": "choice",
+      "prompt": "过关规则：正确回答两问并得到确认，才能给星星涂色。A 两题已确认正确，B 第一题正确、第二题待查，C 两题都已核对且错一题。现在哪些星能涂？",
+      "options": [
+        "A 和 B",
+        "A 和 C",
+        "全部",
+        "只有 A"
+      ],
+      "correct": 3,
+      "hint": "待查不能当成正确，已作答也不等于答对。",
+      "feedback": "A 满足两题都已确认正确。B 还需核查，C 已有错题，暂时都不能涂。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-compare-an-expected-object-location-with-the-later-correction.r397-e-basic",
+      "topic": "english.jieli5b-review-compare-an-expected-object-location-with-the-later-correction",
+      "type": "choice",
+      "prompt": "“I think my cap is on the bed,” says Jim. Then he sees it under the chair. Where is the cap?",
+      "options": [
+        "On the bed.",
+        "On the chair.",
+        "Under the bed.",
+        "Under the chair."
+      ],
+      "correct": 3,
+      "hint": "看后一句真正看到的位置。",
+      "feedback": "on the bed 只是 Jim 的猜想，后来他看见帽子在椅子下，所以用 under the chair。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-compare-an-expected-object-location-with-the-later-correction.r397-e-transfer",
+      "topic": "english.jieli5b-review-compare-an-expected-object-location-with-the-later-correction",
+      "type": "choice",
+      "prompt": "最初记录：“The book and the pen are on the desk.” 更正：“The book is in the bag. The pen is still on the desk.” 最终应该怎么画？",
+      "options": [
+        "书和笔都在包里",
+        "书在桌上，笔在包里",
+        "书在包里，笔在桌上",
+        "两样都在桌上"
+      ],
+      "correct": 2,
+      "hint": "找出 still 保留下来的位置。",
+      "feedback": "更正只改变书的位置，笔仍在桌上，不能把两件物品一起移动。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-distinguish-a-prompt-to-answer-from-scrambled-words-to-unpack.r397-e-basic",
+      "topic": "english.jieli5b-review-distinguish-a-prompt-to-answer-from-scrambled-words-to-unpack",
+      "type": "choice",
+      "prompt": "任务卡写着 “Answer the question: Where is your bag?” 已知你的包在椅子上。应交哪一句？",
+      "options": [
+        "Where is your bag?",
+        "Is it on my chair?",
+        "It’s on my chair.",
+        "My bag is blue."
+      ],
+      "correct": 2,
+      "hint": "Answer 要你提供所问信息。",
+      "feedback": "Where 要求说明位置，It’s on my chair 直接作答。照抄或换成另一个问句都没有完成任务。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-distinguish-a-prompt-to-answer-from-scrambled-words-to-unpack.r397-e-transfer",
+      "topic": "english.jieli5b-review-distinguish-a-prompt-to-answer-from-scrambled-words-to-unpack",
+      "type": "choice",
+      "prompt": "卡片 A 要求 “Put the words in order: is / Tom / where / ?” 卡片 B 要求 “Answer the question.” 资料为 Tom 在公园。两格依次写什么？",
+      "options": [
+        "He’s in the park. / Where is Tom?",
+        "Is Tom where? / Yes, he is.",
+        "Where is Tom? / He likes the park.",
+        "Where is Tom? / He’s in the park."
+      ],
+      "correct": 3,
+      "hint": "A 只用给词重排，B 才用资料回答。",
+      "feedback": "A 的特殊疑问句是 Where is Tom? B 问地点，用 He’s in the park 作答。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-find-the-stated-problem-that-prompts-a-route-request.r397-e-basic",
+      "topic": "english.jieli5b-review-find-the-stated-problem-that-prompts-a-route-request",
+      "type": "choice",
+      "prompt": "“I'm going to see a film. I have my ticket, but I can't find the cinema.” Why does the child ask for directions?",
+      "options": [
+        "The child needs a ticket.",
+        "The child wants to buy food.",
+        "The child can’t find the cinema.",
+        "The child has lost a bag."
+      ],
+      "correct": 2,
+      "hint": "but 后面写着眼前的困难。",
+      "feedback": "孩子已有电影票，问路是因为找不到影院。看电影是目标，找不到地点才是当前问题。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-find-the-stated-problem-that-prompts-a-route-request.r397-e-transfer",
+      "topic": "english.jieli5b-review-find-the-stated-problem-that-prompts-a-route-request",
+      "type": "choice",
+      "prompt": "Nina 要参加朋友的生日会。她已到公园，邀请卡只写 “Meet at the red bridge.” 她找不到那座桥。哪一问最能解决眼前的问题？",
+      "options": [
+        "When is my birthday?",
+        "Excuse me, where is the red bridge?",
+        "How old is your friend?",
+        "Where can I buy a cake?"
+      ],
+      "correct": 1,
+      "hint": "她已经到公园，还缺哪个位置？",
+      "feedback": "当前要找的是红桥。Where is the red bridge 直接询问会合点的位置。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-follow-a-where-question-up-with-an-action-question-when-the-place-is-known.r397-e-basic",
+      "topic": "english.jieli5b-review-follow-a-where-question-up-with-an-action-question-when-the-place-is-known",
+      "type": "choice",
+      "prompt": "旅行卡 “Place: Blue Lake. Activity: ___.” 对方已经说 “I’m going to Blue Lake.” 接下来问哪句能补齐活动栏？",
+      "options": [
+        "Where are you going?",
+        "Who is going with you?",
+        "What are you going to do there?",
+        "How are you going there?"
+      ],
+      "correct": 2,
+      "hint": "there 代替已经知道的地点。",
+      "feedback": "What are you going to do there 问到那里打算做什么。其他问题问地点、同伴或交通方式。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-follow-a-where-question-up-with-an-action-question-when-the-place-is-known.r397-e-transfer",
+      "topic": "english.jieli5b-review-follow-a-where-question-up-with-an-action-question-when-the-place-is-known",
+      "type": "choice",
+      "prompt": "Max: I’m going to the beach with my dad on Sunday. Amy: ___ Max: We’re going to fly a kite. 中间哪句与答语相配？",
+      "options": [
+        "What are you going to do at the beach?",
+        "Who are you going with?",
+        "When are you going?",
+        "Where is your dad now?"
+      ],
+      "correct": 0,
+      "hint": "末句给出的是放风筝这项活动。",
+      "feedback": "Max 已给出地点、同伴和时间，新的答案是活动，因此问 What are you going to do at the beach?",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-identify-a-question-first-before-reading-a-reordered-sentence.r397-e-basic",
+      "topic": "english.jieli5b-review-identify-a-question-first-before-reading-a-reordered-sentence",
+      "type": "choice",
+      "prompt": "你不确定教室里有没有时钟。把 is、a clock、there、in the classroom 排成一个一般疑问句。",
+      "options": [
+        "There is a clock in the classroom.",
+        "Is there a clock in the classroom?",
+        "Where is the clock?",
+        "There are clocks in the classroom."
+      ],
+      "correct": 1,
+      "hint": "询问有没有时，让 is 放到 there 前。",
+      "feedback": "Is there a clock in the classroom? 用给定词询问是否存在。There is 开头的陈述句直接说明有钟。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-identify-a-question-first-before-reading-a-reordered-sentence.r397-e-transfer",
+      "topic": "english.jieli5b-review-identify-a-question-first-before-reading-a-reordered-sentence",
+      "type": "choice",
+      "prompt": "调查表要先问公园里有没有两张长椅，再用完整陈述句记录已核实有两张。哪组符合顺序？",
+      "options": [
+        "Are there two benches in the park? / There are two benches in the park.",
+        "There are two benches in the park. / Are there two benches in the park?",
+        "Is there a bench in the park? / There is a bench in the park.",
+        "Are there two benches in the park? / There are three benches in the park."
+      ],
+      "correct": 0,
+      "hint": "先看 are 与 there 的顺序，再核对数量。",
+      "feedback": "疑问句用 Are there，陈述句用 There are。两句都要保留 two benches。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-label-before-a-meal-as-a-relative-time-in-a-diary.r397-e-basic",
+      "topic": "english.jieli5b-review-label-before-a-meal-as-a-relative-time-in-a-diary",
+      "type": "choice",
+      "prompt": "“I fed the fish before I went to school.” Which happened first?",
+      "options": [
+        "I went to school.",
+        "Both happened at the same time.",
+        "I came home from school.",
+        "I fed the fish."
+      ],
+      "correct": 3,
+      "hint": "before 后面是用来比较的另一件事。",
+      "feedback": "fed the fish 在 went to school 之前，所以先喂鱼。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-label-before-a-meal-as-a-relative-time-in-a-diary.r397-e-transfer",
+      "topic": "english.jieli5b-review-label-before-a-meal-as-a-relative-time-in-a-diary",
+      "type": "choice",
+      "prompt": "“Before I went to bed, I read a book. Before I read the book, I brushed my teeth.” 日记没写钟点。哪条整理正确？",
+      "options": [
+        "先睡觉，再看书，最后刷牙",
+        "看书后才刷牙，然后睡觉",
+        "先刷牙，再看书，最后睡觉",
+        "晚上八点整刷牙，八点十分就睡觉"
+      ],
+      "correct": 2,
+      "hint": "分别给两句 before 画先后箭头。",
+      "feedback": "刷牙在看书前，看书在睡觉前，所以顺序为刷牙、看书、睡觉。没有钟点，不能补出具体时间。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-match-a-verb-and-object-with-the-action-recorded-on-a-card.r397-e-basic",
+      "topic": "english.jieli5b-review-match-a-verb-and-object-with-the-action-recorded-on-a-card",
+      "type": "choice",
+      "prompt": "文字图卡：Mum 拿着水壶给窗台的花浇水，桌上有一本合着的书。选择对应的动作短语。",
+      "options": [
+        "read the book",
+        "water the flowers",
+        "buy some flowers",
+        "open the book"
+      ],
+      "correct": 1,
+      "hint": "找正在做的事，以及动作落在哪个物品上。",
+      "feedback": "给花浇水是 water the flowers。合着的书只是旁边的物品，没有读书或打开书的动作。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-match-a-verb-and-object-with-the-action-recorded-on-a-card.r397-e-transfer",
+      "topic": "english.jieli5b-review-match-a-verb-and-object-with-the-action-recorded-on-a-card",
+      "type": "choice",
+      "prompt": "记录写着“Lee 擦干净窗户，然后给奶奶写了一封信”。哪句英文同时配对了动作和物品？",
+      "options": [
+        "Lee opened the window and read a letter.",
+        "Lee cleaned the door and wrote a letter.",
+        "Lee cleaned the window and wrote a letter.",
+        "Lee painted the window and sent a card."
+      ],
+      "correct": 2,
+      "hint": "两件事的动词和名词都要对应。",
+      "feedback": "擦窗对应 cleaned the window，写信对应 wrote a letter。换成门、读信或寄卡片都会改变记录。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-order-the-route-story-by-information-gaps-and-solutions.r397-e-basic",
+      "topic": "english.jieli5b-review-order-the-route-story-by-information-gaps-and-solutions",
+      "type": "choice",
+      "prompt": "三张故事卡 A: I asked a girl for help. B: I followed her directions and found the pool. C: I didn’t know the way to the pool. 故事顺序是什么？",
+      "options": [
+        "C, A, B",
+        "A, B, C",
+        "C, B, A",
+        "B, C, A"
+      ],
+      "correct": 0,
+      "hint": "先遇到困难，接着求助，最后到达。",
+      "feedback": "C 写不知道路，A 向女孩问路，B 根据她的指引找到泳池，三个动作依次衔接。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-order-the-route-story-by-information-gaps-and-solutions.r397-e-transfer",
+      "topic": "english.jieli5b-review-order-the-route-story-by-information-gaps-and-solutions",
+      "type": "choice",
+      "prompt": "“Tom couldn’t find the bus stop. ___ The man showed him the way. Then Tom found the bus stop.” 哪句话最能补出求助的那一步？",
+      "options": [
+        "He got home before he left.",
+        "He asked a man, “Where is the bus stop?”",
+        "He told the man where the bus stop was.",
+        "He found the bus stop before he asked."
+      ],
+      "correct": 1,
+      "hint": "中间的请求要能引出那位男士的指路。",
+      "feedback": "Tom 当时不知道车站位置，向男士询问后才获得指引。直接说已找到会打乱事件顺序。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-qualify-a-map-no-by-the-visible-crop-versus-a-complete-map.r397-e-basic",
+      "topic": "english.jieli5b-review-qualify-a-map-no-by-the-visible-crop-versus-a-complete-map",
+      "type": "choice",
+      "prompt": "地图 A 只拍到了公园北边的一角，照片里看不到厕所标志。能确定什么？",
+      "options": [
+        "整个公园一定没有厕所",
+        "厕所一定在南门",
+        "这张照片里没看到，整个公园的情况还不知道",
+        "厕所一定有两个"
+      ],
+      "correct": 2,
+      "hint": "照片覆盖了整个公园吗？",
+      "feedback": "只拍到一角，其他区域没有展示。可以记录画面中未见，不能推断全园都没有。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-qualify-a-map-no-by-the-visible-crop-versus-a-complete-map.r397-e-transfer",
+      "topic": "english.jieli5b-review-qualify-a-map-no-by-the-visible-crop-versus-a-complete-map",
+      "type": "choice",
+      "prompt": "A 卡写着 “All shops on Hill Street: a toy shop and a flower shop.” B 卡只显示 Lake Street 上两家店，其他部分缺失。两卡都没出现书店。按资料怎样填“有无书店”？",
+      "options": [
+        "Hill Street 没有，Lake Street 待查",
+        "两条街都没有",
+        "Hill Street 待查，Lake Street 没有",
+        "两条街都有"
+      ],
+      "correct": 0,
+      "hint": "注意 All 与只显示一部分的差别。",
+      "feedback": "A 明确列出街上全部商店，可以排除书店。B 缺少其余部分，不能确定整条街是否有书店。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-rebuild-a-negative-instruction-separately-from-time-marked-questions.r397-e-basic",
+      "topic": "english.jieli5b-review-rebuild-a-negative-instruction-separately-from-time-marked-questions",
+      "type": "choice",
+      "prompt": "教室标牌要写“不要在这里吃东西”。选正确的英语指令。",
+      "options": [
+        "Don’t eating here.",
+        "Don’t eat here.",
+        "Did you eat here?",
+        "You ate here."
+      ],
+      "correct": 1,
+      "hint": "否定指令用 Don’t 加动词原形。",
+      "feedback": "Don’t eat here 表示禁止在这里吃东西。Did you eat here 是问过去有没有吃过。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-rebuild-a-negative-instruction-separately-from-time-marked-questions.r397-e-transfer",
+      "topic": "english.jieli5b-review-rebuild-a-negative-instruction-separately-from-time-marked-questions",
+      "type": "choice",
+      "prompt": "A 是标牌“不要打开这扇门”，B 是询问“你昨天打开这扇门了吗？” 哪组都正确？",
+      "options": [
+        "Don’t opened this door. / Did you open this door yesterday?",
+        "Don’t open this door. / Did you opened this door yesterday?",
+        "Did you open this door? / Don’t open this door.",
+        "Don’t open this door. / Did you open this door yesterday?"
+      ],
+      "correct": 3,
+      "hint": "Don’t 和 Did 后的主要动词都看原形。",
+      "feedback": "标牌用 Don’t open，过去时问句用 Did you open，yesterday 指昨天。两个 open 都保持原形。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-resolve-who-sees-the-visitor-when-two-characters-are-named.r397-e-basic",
+      "topic": "english.jieli5b-review-resolve-who-sees-the-visitor-when-two-characters-are-named",
+      "type": "choice",
+      "prompt": "“Ben met Lucy at the gate. He gave her a flower.” 谁把花送给了谁？",
+      "options": [
+        "Lucy gave Ben a flower.",
+        "Ben gave himself a flower.",
+        "Ben gave Lucy a flower.",
+        "Lucy gave herself a flower."
+      ],
+      "correct": 2,
+      "hint": "先找送花动作的主语 He。",
+      "feedback": "He 指 Ben，her 指 Lucy。Lucy 虽离第二句较近，却是收花的人。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-resolve-who-sees-the-visitor-when-two-characters-are-named.r397-e-transfer",
+      "topic": "english.jieli5b-review-resolve-who-sees-the-visitor-when-two-characters-are-named",
+      "type": "choice",
+      "prompt": "“Tina went to see May at May’s house. May opened the door and said to Tina, ‘Come in!’ She then showed Tina her new room.” 最后一句里是谁带 Tina 看房间？",
+      "options": [
+        "Tina.",
+        "Both girls showed Tina their rooms.",
+        "A neighbor.",
+        "May."
+      ],
+      "correct": 3,
+      "hint": "谁是开门接待来客的人？",
+      "feedback": "Tina 是访客，May 开门请她进屋。最后一句 Tina 是被带着参观的人，所以 She 指 May。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-select-three-distinct-time-cues-for-routine-a-past-exception-and-a-plan.r397-e-basic",
+      "topic": "english.jieli5b-review-select-three-distinct-time-cues-for-routine-a-past-exception-and-a-plan",
+      "type": "choice",
+      "prompt": "“Eva usually ___ to school, but yesterday she ___ the bus.” 她平时步行，昨天乘公交车。填哪一组？",
+      "options": [
+        "walk, takes",
+        "walked, takes",
+        "walks, take",
+        "walks, took"
+      ],
+      "correct": 3,
+      "hint": "usually 表示习惯，yesterday 表示昨天。",
+      "feedback": "第三人称单数习惯动作是 walks，昨天坐公交车用 took the bus。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-select-three-distinct-time-cues-for-routine-a-past-exception-and-a-plan.r397-e-transfer",
+      "topic": "english.jieli5b-review-select-three-distinct-time-cues-for-routine-a-past-exception-and-a-plan",
+      "type": "choice",
+      "prompt": "Tom 平时放学踢足球，昨天改去游泳，明天计划骑车。哪条英语日程表正确？",
+      "options": [
+        "He usually plays football. He swam yesterday. He’s going to ride his bike tomorrow.",
+        "He usually play football. He swims yesterday. He rode his bike tomorrow.",
+        "He usually swims. He played football yesterday. He’s going to ride his bike tomorrow.",
+        "He usually plays football. He rode his bike yesterday. He’s going to swim tomorrow."
+      ],
+      "correct": 0,
+      "hint": "分别找平时、昨天和明天的动作。",
+      "feedback": "习惯用 plays，昨天游泳用 swam，明天计划骑车用 is going to ride。动作和时段都要匹配。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-separate-dated-past-action-from-tomorrows-plan-and-a-standing-preference.r397-e-basic",
+      "topic": "english.jieli5b-review-separate-dated-past-action-from-tomorrows-plan-and-a-standing-preference",
+      "type": "choice",
+      "prompt": "日记写着 “I visited the farm today. I’m going to make a photo book tomorrow. I love animals.” 哪一句写的是长期喜好？",
+      "options": [
+        "I visited the farm today.",
+        "I love animals.",
+        "I’m going to make a photo book tomorrow.",
+        "I made a photo book yesterday."
+      ],
+      "correct": 1,
+      "hint": "喜好可以跨越日记中的当天和明天。",
+      "feedback": "I love animals 表达喜欢动物。参观农场是已做的事，制作相册是明天的计划。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-separate-dated-past-action-from-tomorrows-plan-and-a-standing-preference.r397-e-transfer",
+      "topic": "english.jieli5b-review-separate-dated-past-action-from-tomorrows-plan-and-a-standing-preference",
+      "type": "choice",
+      "prompt": "日记日期为6月8日：“I finished my picture today. I’ll show it to Dad tomorrow. I like drawing cats.” 哪张摘要卡准确？",
+      "options": [
+        "6月8日已给爸爸看，6月9日才画完，喜欢画猫",
+        "6月8日画完，6月9日计划画狗，喜欢养猫",
+        "6月8日画完，6月9日计划给爸爸看，喜欢画猫",
+        "6月9日已给爸爸看，平时不爱画猫"
+      ],
+      "correct": 2,
+      "hint": "先用日记日期换算 tomorrow，再区分计划与完成。",
+      "feedback": "today 指6月8日，tomorrow 指6月9日。I’ll show 表示计划，I like drawing cats 表示喜好。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-switch-short-answer-pronouns-when-a-printed-interview-becomes-a-report.r397-e-basic",
+      "topic": "english.jieli5b-review-switch-short-answer-pronouns-when-a-printed-interview-becomes-a-report",
+      "type": "choice",
+      "prompt": "采访时 Lily 回答 “Yes, I did.” 她回答的是昨天有没有去公园。记者被问 “Did Lily go to the park yesterday?” 应怎样代她转述？",
+      "options": [
+        "Yes, I did.",
+        "No, she didn’t.",
+        "Yes, she did.",
+        "Yes, she does."
+      ],
+      "correct": 2,
+      "hint": "记者现在说的是 Lily 的事。",
+      "feedback": "Lily 自己用 I，记者用 she 指 Lily。原答为肯定，过去式助动词 did 保留。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-switch-short-answer-pronouns-when-a-printed-interview-becomes-a-report.r397-e-transfer",
+      "topic": "english.jieli5b-review-switch-short-answer-pronouns-when-a-printed-interview-becomes-a-report",
+      "type": "choice",
+      "prompt": "记者 Ana 问 Leo 昨天是否画了船。Leo 说 “No, I didn’t. I drew a kite.” Ana 随后被问 “Did Leo draw a boat?” 和 “Did he draw a kite?” 她应依次答什么？",
+      "options": [
+        "Yes, he did. / No, he didn’t.",
+        "No, I didn’t. / Yes, I did.",
+        "Yes, she did. / No, she didn’t.",
+        "No, he didn’t. / Yes, he did."
+      ],
+      "correct": 3,
+      "hint": "转述时把 Leo 口中的 I 改成 he。",
+      "feedback": "Leo 没有画船，但画了风筝。记者说的是 Leo，先用 he 否定，再用 he 肯定。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-tell-a-free-sentence-square-from-a-source-based-answer-square.r397-e-basic",
+      "topic": "english.jieli5b-review-tell-a-free-sentence-square-from-a-source-based-answer-square",
+      "type": "choice",
+      "prompt": "练习 A 写 “Make your own sentence with a park.” 练习 B 写 “Read the town card. Is there a park?” 哪一格允许自编一句含 a park 的英语句子？",
+      "options": [
+        "只有 B",
+        "只有 A",
+        "两格都能随意编",
+        "两格都必须回答 Yes"
+      ],
+      "correct": 1,
+      "hint": "找表示自己造句的指令。",
+      "feedback": "Make your own sentence 要求自编例句。B 要先查城镇资料，不能随意决定有无公园。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-tell-a-free-sentence-square-from-a-source-based-answer-square.r397-e-transfer",
+      "topic": "english.jieli5b-review-tell-a-free-sentence-square-from-a-source-based-answer-square",
+      "type": "choice",
+      "prompt": "A 格要求用 There is 自由造句，学生写 “There is a pool near my home.” B 格要根据学校卡回答 “Is there a pool at school?” 学校卡明确写 “No pool.” B 应填什么？",
+      "options": [
+        "Yes, there is.",
+        "There are two pools.",
+        "No, there isn’t.",
+        "I live near a pool."
+      ],
+      "correct": 2,
+      "hint": "自由造句中的地点和学校卡中的地点不同。",
+      "feedback": "学校卡写明没有泳池，所以答 No, there isn’t。自己家附近的例句不能当学校资料。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-tell-a-repeated-refrain-from-a-new-count-of-objects.r397-e-basic",
+      "topic": "english.jieli5b-review-tell-a-repeated-refrain-from-a-new-count-of-objects",
+      "type": "choice",
+      "prompt": "自编英文儿歌把 “One blue kite by the tree.” 连唱三遍，画面始终是同一只标着 K1 的风筝。确认有几只风筝？",
+      "options": [
+        "2只",
+        "3只",
+        "4只",
+        "1只"
+      ],
+      "correct": 3,
+      "hint": "看物品编号是否改变。",
+      "feedback": "三次唱的都是同一只 K1。歌词重复只增加演唱次数，没有增加风筝数量。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-tell-a-repeated-refrain-from-a-new-count-of-objects.r397-e-transfer",
+      "topic": "english.jieli5b-review-tell-a-repeated-refrain-from-a-new-count-of-objects",
+      "type": "choice",
+      "prompt": "自编歌谣配图记录：第1段桥边有小船 B1，第2段仍是桥边的 B1，第3段岸边新出现 B2，桥边的 B1 还在。最后两段都重复 “A boat by the bridge.” 结尾共有几条不同的小船？",
+      "options": [
+        "2条",
+        "1条",
+        "3条",
+        "4条"
+      ],
+      "correct": 0,
+      "hint": "先按编号去重，再看最后一段是否新增。",
+      "feedback": "桥边反复出现的是 B1，岸边新增的是 B2。结尾两条船都在，重复的句子不额外计数。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-treat-a-shared-upcoming-destination-as-a-group-plan-only-when-we-refers-to-it.r397-f-basic",
+      "topic": "english.jieli5b-review-treat-a-shared-upcoming-destination-as-a-group-plan-only-when-we-refers-to-it",
+      "type": "choice",
+      "prompt": "Ben asks, “Where are you going?” Ada says, “My brother and I are going out. We want to see the zoo.” Who does “we” mean?",
+      "options": [
+        "Ben and his brother.",
+        "Ben alone.",
+        "Ada and her brother.",
+        "Ada and Ben."
+      ],
+      "correct": 2,
+      "hint": "先看 Ada 提到要和谁一起出门。",
+      "feedback": "Ada 说的 My brother and I 是她和哥哥或弟弟，提问的 Ben 不在其中。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-treat-a-shared-upcoming-destination-as-a-group-plan-only-when-we-refers-to-it.r397-f-transfer",
+      "topic": "english.jieli5b-review-treat-a-shared-upcoming-destination-as-a-group-plan-only-when-we-refers-to-it",
+      "type": "choice",
+      "prompt": "Jo asks Mia about her trip. Mia says, “My aunt and I are on a bus. We are going to Lake Park. Dad is at home.” Which note fits?",
+      "options": [
+        "Jo and Mia → Lake Park",
+        "Mia and Dad → home",
+        "Jo and Dad → Lake Park",
+        "Mia and her aunt → Lake Park"
+      ],
+      "correct": 3,
+      "hint": "先确定 We 指谁，再找目的地。",
+      "feedback": "车上同行的是 Mia 和她称为 my aunt 的亲属，两人要去 Lake Park。Jo 只负责提问。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-review-write-mixed-bag-inventory-with-some-and-a-counted-plural.r397-f-basic",
+      "topic": "english.jieli5b-review-write-mixed-bag-inventory-with-some-and-a-counted-plural",
+      "type": "choice",
+      "prompt": "袋中有一些没数过的豆子和四个已点数的苹果。怎样登记最准确？",
+      "options": [
+        "One bean and four apples.",
+        "Four beans and some apples.",
+        "Some beans and four apples.",
+        "Some beans and five apples."
+      ],
+      "correct": 2,
+      "hint": "数字只用在已经点数的物品上。",
+      "feedback": "豆子数目未知，用 some beans，苹果确定有四个，用 four apples。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-review-write-mixed-bag-inventory-with-some-and-a-counted-plural.r397-f-transfer",
+      "topic": "english.jieli5b-review-write-mixed-bag-inventory-with-some-and-a-counted-plural",
+      "type": "choice",
+      "prompt": "“There are six forks, some cheese and three plates.” Which shopping note keeps all the numbers?",
+      "options": [
+        "3 forks, some cheese, 6 plates",
+        "6 forks, 3 pieces of cheese, some plates",
+        "6 forks, some cheese, 3 plates",
+        "Some forks, 6 pieces of cheese, 3 plates"
+      ],
+      "correct": 2,
+      "hint": "奶酪的数量有没有写明？",
+      "feedback": "叉子和盘子分别有六件和三件，奶酪只有 some 这个不定量说明。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-room-bind-the-story-character-and-action-to-its-own-room.r397-f-basic",
+      "topic": "english.jieli5b-room-bind-the-story-character-and-action-to-its-own-room",
+      "type": "choice",
+      "prompt": "“Tia sings in the music room. In the kitchen, she makes tea.” Where does Tia sing?",
+      "options": [
+        "In the kitchen.",
+        "In the music room.",
+        "In the garden.",
+        "In the bedroom."
+      ],
+      "correct": 1,
+      "hint": "找到 sings 所在的句子。",
+      "feedback": "唱歌与音乐室在同一句，厨房是泡茶的地方。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-room-bind-the-story-character-and-action-to-its-own-room.r397-f-transfer",
+      "topic": "english.jieli5b-room-bind-the-story-character-and-action-to-its-own-room",
+      "type": "choice",
+      "prompt": "“Pat wraps a gift in the bedroom. Lee writes a card in the study. Later, Pat gives Lee the gift in the hall.” What does Pat do in the hall?",
+      "options": [
+        "Wraps the gift.",
+        "Gives Lee the gift.",
+        "Gets a gift from Lee.",
+        "Writes the card."
+      ],
+      "correct": 1,
+      "hint": "找出大厅那一幕的主语和动作。",
+      "feedback": "大厅里 Pat 把礼物送给 Lee，包装发生在卧室，写卡片的人是 Lee。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-room-distinguish-changing-a-location-from-changing-the-number.r397-f-basic",
+      "topic": "english.jieli5b-room-distinguish-changing-a-location-from-changing-the-number",
+      "type": "choice",
+      "prompt": "Before: two balls in the box. After: two balls under the bed. What changed?",
+      "options": [
+        "Nothing.",
+        "Both the number and the place.",
+        "The number only.",
+        "The place only."
+      ],
+      "correct": 3,
+      "hint": "比较两个数字和两处位置。",
+      "feedback": "两球数量不变，位置从盒内变成床下。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-room-distinguish-changing-a-location-from-changing-the-number.r397-f-transfer",
+      "topic": "english.jieli5b-room-distinguish-changing-a-location-from-changing-the-number",
+      "type": "choice",
+      "prompt": "第一幅图有三只盘子在橱柜里，一只碗在桌上。第二幅图有四只盘子在橱柜里，一只碗在水槽里。怎样记录？",
+      "options": [
+        "Plates: number changed. Bowl: place changed.",
+        "Both changed in number only.",
+        "Both changed in place only.",
+        "Plates: place changed. Bowl: number changed."
+      ],
+      "correct": 0,
+      "hint": "分别核对盘子和碗的数量、位置。",
+      "feedback": "盘子仍在柜里但多了一只，碗仍是一只但移到了水槽。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-room-follow-an-inner-place-from-the-building-to-a-room-and-an-object.r397-f-basic",
+      "topic": "english.jieli5b-room-follow-an-inner-place-from-the-building-to-a-room-and-an-object",
+      "type": "choice",
+      "prompt": "Story map: Blue House → kitchen → clock. Which is the room?",
+      "options": [
+        "Blue House.",
+        "Clock.",
+        "Blue.",
+        "Kitchen."
+      ],
+      "correct": 3,
+      "hint": "中间一层表示房间。",
+      "feedback": "Blue House 是房屋，kitchen 是屋内的厨房，clock 是物件。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-room-follow-an-inner-place-from-the-building-to-a-room-and-an-object.r397-f-transfer",
+      "topic": "english.jieli5b-room-follow-an-inner-place-from-the-building-to-a-room-and-an-object",
+      "type": "choice",
+      "prompt": "Map: Red House → study → globe. Red House → kitchen → lamp. White House → study → lamp. Which path leads to the lamp in a study?",
+      "options": [
+        "White House → study → lamp",
+        "Red House → study → globe",
+        "Red House → kitchen → lamp",
+        "White House → kitchen → lamp"
+      ],
+      "correct": 0,
+      "hint": "两个地方都有灯，只要书房里那一盏。",
+      "feedback": "红屋的灯在厨房，白屋的灯才在书房，三个层次都要匹配。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-room-introduce-a-room-with-counted-furniture-and-a-separate-property.r397-f-basic",
+      "topic": "english.jieli5b-room-introduce-a-room-with-counted-furniture-and-a-separate-property",
+      "type": "choice",
+      "prompt": "“There are two beds. Only the bed by the door is green.” Which note is correct?",
+      "options": [
+        "Two green beds.",
+        "Two beds. Neither is green.",
+        "Two beds. One is green.",
+        "One bed. It is green."
+      ],
+      "correct": 2,
+      "hint": "only 限制颜色适用的范围。",
+      "feedback": "房间有两张床，只有门旁一张是绿色的，不能把颜色扩大到两张。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-room-introduce-a-room-with-counted-furniture-and-a-separate-property.r397-f-transfer",
+      "topic": "english.jieli5b-room-introduce-a-room-with-counted-furniture-and-a-separate-property",
+      "type": "choice",
+      "prompt": "房里有四张书桌，只有中间两张有抽屉。哪句介绍准确？",
+      "options": [
+        "There are four desks. Only the two in the middle have drawers.",
+        "There are two desks. Both have drawers.",
+        "All four desks have drawers.",
+        "There are four desks. Only one has drawers."
+      ],
+      "correct": 0,
+      "hint": "先写桌子总数，再写哪几张有抽屉。",
+      "feedback": "four desks 写明总数，only the two in the middle 把抽屉这一特征限定在中间两张。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-room-link-new-written-ai-and-ay-words-to-the-given-vowel-card.r397-f-basic",
+      "topic": "english.jieli5b-room-link-new-written-ai-and-ay-words-to-the-given-vowel-card",
+      "type": "choice",
+      "prompt": "读音卡给出 tail 的 ai 读 /eɪ/，day 的 ay 读 /eɪ/，toy 的 oy 读 /ɔɪ/。哪个词的 ay 与 tail 的 ai 同音？",
+      "options": [
+        "day",
+        "三词都含 ay",
+        "tail",
+        "toy"
+      ],
+      "correct": 0,
+      "hint": "同时检查拼写和题给读音。",
+      "feedback": "day 含 ay，表中它和 tail 的目标音都是 /eɪ/。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-room-link-new-written-ai-and-ay-words-to-the-given-vowel-card.r397-f-transfer",
+      "topic": "english.jieli5b-room-link-new-written-ai-and-ay-words-to-the-given-vowel-card",
+      "type": "choice",
+      "prompt": "按读音卡给两个 /eɪ/ 的词排队，先 ai，后 ay。卡片有 mail /eɪ/、stay /eɪ/、said /e/、boy /ɔɪ/。哪组符合？",
+      "options": [
+        "mail, boy",
+        "stay, mail",
+        "said, stay",
+        "mail, stay"
+      ],
+      "correct": 3,
+      "hint": "含 ai 的词在这张表中不一定同音。",
+      "feedback": "mail 与 stay 的元音符合要求，拼写也依次为 ai 和 ay。said 的元音不同。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-room-reconstruct-a-text-map-by-checking-the-reference-after-a-preposition.r397-f-basic",
+      "topic": "english.jieli5b-room-reconstruct-a-text-map-by-checking-the-reference-after-a-preposition",
+      "type": "choice",
+      "prompt": "图卡说明“花瓶放在钢琴顶上”。Complete the label: “The vase is ___ the piano.”",
+      "options": [
+        "beside",
+        "under",
+        "behind",
+        "on"
+      ],
+      "correct": 3,
+      "hint": "区分接触顶面和放在旁边。",
+      "feedback": "花瓶在钢琴顶面上，介词用 on，beside 表示旁边。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-room-reconstruct-a-text-map-by-checking-the-reference-after-a-preposition.r397-f-transfer",
+      "topic": "english.jieli5b-room-reconstruct-a-text-map-by-checking-the-reference-after-a-preposition",
+      "type": "choice",
+      "prompt": "一幅房间图中，鼓放在沙发旁，帽子放在鼓上。哪句同时写对这两个位置？",
+      "options": [
+        "The drum is on the sofa. The hat is beside the drum.",
+        "The drum is beside the sofa. The hat is on the drum.",
+        "The drum is beside the sofa. The hat is on the sofa.",
+        "The hat is on the drum. The sofa is on the drum."
+      ],
+      "correct": 1,
+      "hint": "别把第二句的参照物换成沙发。",
+      "feedback": "鼓在沙发旁是 beside the sofa，帽子接触的是鼓面，要写 on the drum。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-room-recover-which-furniture-a-description-pronoun-points-to.r397-f-basic",
+      "topic": "english.jieli5b-room-recover-which-furniture-a-description-pronoun-points-to",
+      "type": "choice",
+      "prompt": "“There is a desk between two beds. It has a red drawer.” What does “it” mean?",
+      "options": [
+        "The drawer.",
+        "The desk.",
+        "The room.",
+        "Both beds."
+      ],
+      "correct": 1,
+      "hint": "寻找上一句单数的家具。",
+      "feedback": "desk 是单数，two beds 是复数，It 接回书桌。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-room-recover-which-furniture-a-description-pronoun-points-to.r397-f-transfer",
+      "topic": "english.jieli5b-room-recover-which-furniture-a-description-pronoun-points-to",
+      "type": "choice",
+      "prompt": "“Two chairs are by a table. They are yellow. The table is old. It has three legs.” Which note is right?",
+      "options": [
+        "Yellow chairs; a table with three legs.",
+        "Two old tables; three chairs.",
+        "A yellow table; chairs with three legs.",
+        "Three yellow tables; one chair."
+      ],
+      "correct": 0,
+      "hint": "先看 They 的复数，再看 It 的单数。",
+      "feedback": "They 对应两把椅子，It 接回紧邻的桌子，因此黄色说椅子，三条腿说桌子。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-room-track-only-the-object-that-changes-between-two-room-images.r397-f-basic",
+      "topic": "english.jieli5b-room-track-only-the-object-that-changes-between-two-room-images",
+      "type": "choice",
+      "prompt": "Picture A: a kite on the wall, a bag on the floor. Picture B: the kite on the wall, the bag on the bed. What moved?",
+      "options": [
+        "The bag.",
+        "Both items.",
+        "The kite.",
+        "Neither item."
+      ],
+      "correct": 0,
+      "hint": "比较同一物品在两图中的位置。",
+      "feedback": "风筝始终在墙上，包从地板移到床上。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-room-track-only-the-object-that-changes-between-two-room-images.r397-f-transfer",
+      "topic": "english.jieli5b-room-track-only-the-object-that-changes-between-two-room-images",
+      "type": "choice",
+      "prompt": "图甲中，花在桌上，鞋在门旁，球在桌下。图乙中，花在桌上，鞋在床旁，球在门旁。只报告发生的位置变化，选哪项？",
+      "options": [
+        "Only the flowers moved.",
+        "All three moved.",
+        "Only the ball moved.",
+        "The shoes and the ball moved."
+      ],
+      "correct": 3,
+      "hint": "按物品追踪，不要只看门旁是否有东西。",
+      "feedback": "鞋由门旁移到床旁，球由桌下移到门旁，花始终在桌上。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-route-anchor-next-to-it-in-the-landmark-named-in-the-reply.r397-f-basic",
+      "topic": "english.jieli5b-route-anchor-next-to-it-in-the-landmark-named-in-the-reply",
+      "type": "choice",
+      "prompt": "“Find the bank. The bakery is next to it.” Which place is the bakery next to?",
+      "options": [
+        "The lake.",
+        "The school.",
+        "The library.",
+        "The bank."
+      ],
+      "correct": 3,
+      "hint": "用上一句里的地名替换 it。",
+      "feedback": "it 指上一句要求寻找的 bank，面包店就在银行旁边。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-route-anchor-next-to-it-in-the-landmark-named-in-the-reply.r397-f-transfer",
+      "topic": "english.jieli5b-route-anchor-next-to-it-in-the-landmark-named-in-the-reply",
+      "type": "choice",
+      "prompt": "“Leave the park. Walk to the museum. The toy shop is next to it.” Which pair should be neighbours on the map?",
+      "options": [
+        "The park and the toy shop.",
+        "The museum and the toy shop.",
+        "The museum and the station.",
+        "The park and the school."
+      ],
+      "correct": 1,
+      "hint": "离开的地点和接下来到的地点不同。",
+      "feedback": "到达 museum 后才说明 next to it，所以应把玩具店画在博物馆旁。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-route-build-a-shared-city-model-and-keep-the-same-nearby-pair.r397-f-basic",
+      "topic": "english.jieli5b-route-build-a-shared-city-model-and-keep-the-same-nearby-pair",
+      "type": "choice",
+      "prompt": "Map, left to right: café, hotel, bank. What is next to the café?",
+      "options": [
+        "The bank.",
+        "The zoo.",
+        "The park.",
+        "The hotel."
+      ],
+      "correct": 3,
+      "hint": "三个地点按从左到右排成一行。",
+      "feedback": "旅馆紧挨咖啡馆，银行与咖啡馆之间还隔着旅馆。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-route-build-a-shared-city-model-and-keep-the-same-nearby-pair.r397-f-transfer",
+      "topic": "english.jieli5b-route-build-a-shared-city-model-and-keep-the-same-nearby-pair",
+      "type": "choice",
+      "prompt": "Map: On North Street, a pool is next to a school. On South Street, another pool is next to a shop. Which question and answer identify the pool by the shop?",
+      "options": [
+        "Which pool is next to the shop? The one on South Street.",
+        "Where is the shop? On North Street.",
+        "Which pool is next to the school? The one on South Street.",
+        "Which pool is next to the shop? The one on North Street."
+      ],
+      "correct": 0,
+      "hint": "区分两个同名的游泳池。",
+      "feedback": "商店与南街的泳池相邻，问题和答语都应锁定这一个泳池。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-route-choose-a-follow-up-that-specifies-the-remaining-turn-detail.r397-f-basic",
+      "topic": "english.jieli5b-route-choose-a-follow-up-that-specifies-the-remaining-turn-detail",
+      "type": "choice",
+      "prompt": "“Walk to the fountain and turn.” You know the place but not the direction. What should you ask?",
+      "options": [
+        "Who made the fountain?",
+        "What colour is the fountain?",
+        "Is the fountain old?",
+        "Do I turn left or right at the fountain?"
+      ],
+      "correct": 3,
+      "hint": "追问缺少的转向。",
+      "feedback": "已知在喷泉处转弯，只缺左转还是右转，第一项正好补齐方向。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-route-choose-a-follow-up-that-specifies-the-remaining-turn-detail.r397-f-transfer",
+      "topic": "english.jieli5b-route-choose-a-follow-up-that-specifies-the-remaining-turn-detail",
+      "type": "choice",
+      "prompt": "“Turn left at the café. Go to the clock tower and turn again.” Which question asks only for the missing detail?",
+      "options": [
+        "Where is the first turn?",
+        "How tall is the clock tower?",
+        "Do I turn left at the café?",
+        "Which way do I turn at the clock tower?"
+      ],
+      "correct": 3,
+      "hint": "第一次方向已经给出，第二次仍未说明。",
+      "feedback": "again 表示再次转弯，没有说明向哪边转，所以只需问钟楼处的方向。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-route-clarify-a-vague-location-question-by-naming-the-destination.r397-f-basic",
+      "topic": "english.jieli5b-route-clarify-a-vague-location-question-by-naming-the-destination",
+      "type": "choice",
+      "prompt": "You want the school office. You ask, “Where am I?” A pupil says, “You're in the hall.” What should you ask next?",
+      "options": [
+        "How do I get to the school office from here?",
+        "Is this a big school?",
+        "Am I in the hall?",
+        "What is your name?"
+      ],
+      "correct": 0,
+      "hint": "对方只回答了你现在在哪儿。",
+      "feedback": "从大厅到校务办公室的走法还没给出，下一问应说出目的地。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-route-clarify-a-vague-location-question-by-naming-the-destination.r397-f-transfer",
+      "topic": "english.jieli5b-route-clarify-a-vague-location-question-by-naming-the-destination",
+      "type": "choice",
+      "prompt": "A visitor wants the lift. “Can you help me?” “Yes.” Which follow-up makes the visitor's need clear?",
+      "options": [
+        "Are you sure you can help?",
+        "Do you work here?",
+        "Where's the lift, please?",
+        "Is it a nice day?"
+      ],
+      "correct": 2,
+      "hint": "对方答应帮忙，还不知道你要找什么。",
+      "feedback": "具体问 lift 的位置才能让对方指路，重复询问能否帮忙不会补足目的地。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-route-distinguish-a-shop-exists-from-a-shop-is-currently-open.r397-f-basic",
+      "topic": "english.jieli5b-route-distinguish-a-shop-exists-from-a-shop-is-currently-open",
+      "type": "choice",
+      "prompt": "“There is a café by the lake. It's closed today.” Which statement fits?",
+      "options": [
+        "The lake is closed forever.",
+        "The café is there but isn't open today.",
+        "There is no café.",
+        "The café is open today."
+      ],
+      "correct": 1,
+      "hint": "存在和营业是两件事。",
+      "feedback": "There is 确认有咖啡馆，closed today 只说明今天不营业。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-route-distinguish-a-shop-exists-from-a-shop-is-currently-open.r397-f-transfer",
+      "topic": "english.jieli5b-route-distinguish-a-shop-exists-from-a-shop-is-currently-open",
+      "type": "choice",
+      "prompt": "Town map: pool by the park, gym by the station. Today's signs: pool closed, gym open. Which place is open and where is it?",
+      "options": [
+        "The pool by the park.",
+        "The gym by the station.",
+        "The gym by the park.",
+        "The pool by the station."
+      ],
+      "correct": 1,
+      "hint": "先按告示选开放的设施，再查地图。",
+      "feedback": "今天开放的是 gym，地图把它标在车站旁边。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-route-distinguish-the-side-of-the-turn-from-the-side-of-the-destination.r397-f-basic",
+      "topic": "english.jieli5b-route-distinguish-the-side-of-the-turn-from-the-side-of-the-destination",
+      "type": "choice",
+      "prompt": "“Turn right at the post office. The hotel is on your left.” Which way do you turn?",
+      "options": [
+        "No turn.",
+        "Back.",
+        "Right.",
+        "Left."
+      ],
+      "correct": 2,
+      "hint": "问的是转弯动作。",
+      "feedback": "turn right 表示右转，on your left 描述右转后旅馆所在的一侧。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-route-distinguish-the-side-of-the-turn-from-the-side-of-the-destination.r397-f-transfer",
+      "topic": "english.jieli5b-route-distinguish-the-side-of-the-turn-from-the-side-of-the-destination",
+      "type": "choice",
+      "prompt": "在纸面地图上朝北走，指令是“Turn left at the gate. The pond is on your right.”转弯后面朝哪方，池塘在路的哪侧？",
+      "options": [
+        "朝北，池塘在路东侧。",
+        "朝东，池塘在路南侧。",
+        "朝西，池塘在路北侧。",
+        "朝西，池塘在路南侧。"
+      ],
+      "correct": 2,
+      "hint": "按转弯后的朝向重新判断右手边。",
+      "feedback": "朝北左转后面向西，面向西时右手边是北，因此池塘在路北侧。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-route-read-a-compound-place-label-as-the-turn-landmark-not-as-an-action.r397-f-basic",
+      "topic": "english.jieli5b-route-read-a-compound-place-label-as-the-turn-landmark-not-as-an-action",
+      "type": "choice",
+      "prompt": "“Meet me at the bus stop.” Which words name the meeting place?",
+      "options": [
+        "Bus stop.",
+        "Meet me.",
+        "Me.",
+        "Meet."
+      ],
+      "correct": 0,
+      "hint": "找 at 后面完整的地点短语。",
+      "feedback": "bus stop 合起来指公交车站，meet 才是相见的动作。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-route-read-a-compound-place-label-as-the-turn-landmark-not-as-an-action.r397-f-transfer",
+      "topic": "english.jieli5b-route-read-a-compound-place-label-as-the-turn-landmark-not-as-an-action",
+      "type": "choice",
+      "prompt": "“Stop at the bus stop.” How is the word stop used in this line?",
+      "options": [
+        "Both times an action.",
+        "First a place, then an action.",
+        "First an action, then part of a place name.",
+        "Both times a place."
+      ],
+      "correct": 2,
+      "hint": "同一个词在动词位置和地点短语中的作用不同。",
+      "feedback": "句首 Stop 要求停下，后面的 bus stop 是停车站点。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-route-recover-a-return-direction-from-the-stated-new-position.r397-f-basic",
+      "topic": "english.jieli5b-route-recover-a-return-direction-from-the-stated-new-position",
+      "type": "choice",
+      "prompt": "Map game: You went from the farm to the lake. Now the card says, “Go back to the farm.” Where should your game piece end up?",
+      "options": [
+        "At the farm.",
+        "At a shop.",
+        "At a station.",
+        "At the lake."
+      ],
+      "correct": 0,
+      "hint": "先看棋子现在在哪儿，再看返回目标。",
+      "feedback": "棋子已经到湖边，go back 要求回到先前的农场。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-route-recover-a-return-direction-from-the-stated-new-position.r397-f-transfer",
+      "topic": "english.jieli5b-route-recover-a-return-direction-from-the-stated-new-position",
+      "type": "choice",
+      "prompt": "Game map: Gate → Fountain → Café. You are at the café. “Go back to the fountain. Turn right there for the tower.” Where do you turn, and what comes next?",
+      "options": [
+        "At the tower, then back to the café.",
+        "At the fountain, then to the tower.",
+        "At the café, then to the gate.",
+        "At the gate, then to the fountain."
+      ],
+      "correct": 1,
+      "hint": "there 接回返回后的地点。",
+      "feedback": "应从咖啡馆回喷泉，在喷泉处右转去塔楼，不能在当前位置马上转弯。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-route-treat-a-transport-suggestion-and-a-persons-routine-as-different-information.r397-f-basic",
+      "topic": "english.jieli5b-route-treat-a-transport-suggestion-and-a-persons-routine-as-different-information",
+      "type": "choice",
+      "prompt": "“You can take a taxi. I usually walk.” How does the speaker usually travel?",
+      "options": [
+        "By taxi.",
+        "On foot.",
+        "By bike.",
+        "By train."
+      ],
+      "correct": 1,
+      "hint": "can 是一种选择，usually 说平常做法。",
+      "feedback": "I usually walk 表示说话人通常步行，出租车只是给对方的选项。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-route-treat-a-transport-suggestion-and-a-persons-routine-as-different-information.r397-f-transfer",
+      "topic": "english.jieli5b-route-treat-a-transport-suggestion-and-a-persons-routine-as-different-information",
+      "type": "choice",
+      "prompt": "“You can cycle to the farm. I usually take a bus.” You want the bus number. What question is still needed?",
+      "options": [
+        "Which bus goes to the farm?",
+        "Can I cycle to the farm?",
+        "Is a bike a bicycle?",
+        "Do you usually take a bus?"
+      ],
+      "correct": 0,
+      "hint": "已经知道可骑车，也知道说话人常坐公交车。",
+      "feedback": "原话没有说明公交线路，Which bus 可以进一步确认要坐哪一路。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-school-keep-your-school-tied-to-the-person-being-interviewed.r397-f-basic",
+      "topic": "english.jieli5b-school-keep-your-school-tied-to-the-person-being-interviewed",
+      "type": "choice",
+      "prompt": "Ned from Hill School asks Ada from Lake School, “Is there a garden at your school?” Which school is he asking about?",
+      "options": [
+        "Neither school.",
+        "Both schools.",
+        "Hill School.",
+        "Lake School."
+      ],
+      "correct": 3,
+      "hint": "your 指听话人所属的学校。",
+      "feedback": "Ada 是被提问的人，她就读 Lake School，所以问题针对该校。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-school-keep-your-school-tied-to-the-person-being-interviewed.r397-f-transfer",
+      "topic": "english.jieli5b-school-keep-your-school-tied-to-the-person-being-interviewed",
+      "type": "choice",
+      "prompt": "I ask Tom from Oak School, “Does your school have a pool?” He says yes. I ask Jill from Pine School the same question. She says no. Which note fits?",
+      "options": [
+        "Both: no.",
+        "Oak: yes. Pine: no.",
+        "Both: yes.",
+        "Oak: no. Pine: yes."
+      ],
+      "correct": 1,
+      "hint": "第二次问同一句话时，听话人变了。",
+      "feedback": "Tom 的 yes 对应 Oak School，Jill 的 no 对应 Pine School。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-school-report-two-school-facilities-with-the-same-comparison-column.r397-f-basic",
+      "topic": "english.jieli5b-school-report-two-school-facilities-with-the-same-comparison-column",
+      "type": "choice",
+      "prompt": "River School has a garden and a hall. Star School has a hall but no garden. What do both schools have?",
+      "options": [
+        "A pool.",
+        "A farm.",
+        "A garden.",
+        "A hall."
+      ],
+      "correct": 3,
+      "hint": "在两份记录中寻找都明确有的设施。",
+      "feedback": "两校都说有 hall，花园只有 River School 有。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-school-report-two-school-facilities-with-the-same-comparison-column.r397-f-transfer",
+      "topic": "english.jieli5b-school-report-two-school-facilities-with-the-same-comparison-column",
+      "type": "choice",
+      "prompt": "Oak: gym yes, pool no. Lime: gym no, pool yes. Rose: gym yes, pool yes. Which pair has the same answer about the pool?",
+      "options": [
+        "Lime and Rose.",
+        "All three schools.",
+        "Oak and Lime.",
+        "Oak and Rose."
+      ],
+      "correct": 0,
+      "hint": "本题只比较 pool 一栏。",
+      "feedback": "Lime 和 Rose 都有泳池，Oak 没有。Oak 和 Rose 的相同点在体育馆一栏。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-season-change-the-reporting-voice-without-moving-season-or-activity.r397-f-basic",
+      "topic": "english.jieli5b-season-change-the-reporting-voice-without-moving-season-or-activity",
+      "type": "choice",
+      "prompt": "Ray says, “I like summer. I swim in the sea.” Report his words.",
+      "options": [
+        "Ray likes summer and swims in the sea.",
+        "Ray likes winter and swims in the sea.",
+        "Ray like summer and swim in the sea.",
+        "Ray likes summer and skates on ice."
+      ],
+      "correct": 0,
+      "hint": "主语换成 Ray，季节和活动不变。",
+      "feedback": "Ray 是第三人称单数，动词用 likes 和 swims，保留夏季和海里游泳。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-season-change-the-reporting-voice-without-moving-season-or-activity.r397-f-transfer",
+      "topic": "english.jieli5b-season-change-the-reporting-voice-without-moving-season-or-activity",
+      "type": "choice",
+      "prompt": "Rita writes, “I like autumn. I collect leaves with Dad.” Which line tells her story correctly?",
+      "options": [
+        "She likes spring and collects flowers with her dad.",
+        "She likes autumn and collects leaves with my dad.",
+        "She likes autumn and collects leaves with her dad.",
+        "She like autumn and collect leaves alone."
+      ],
+      "correct": 2,
+      "hint": "说出 Rita 和她自己的爸爸做什么。",
+      "feedback": "代词要随视角改为 she 和 her，动词也改为 likes 和 collects，活动仍是收集树叶。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-season-keep-the-reason-with-the-speaker-who-gave-it.r397-f-basic",
+      "topic": "english.jieli5b-season-keep-the-reason-with-the-speaker-who-gave-it",
+      "type": "choice",
+      "prompt": "Mona says, “I like winter because I can skate.” Dan says, “I like winter because I can make snowmen.” Why does Dan like winter?",
+      "options": [
+        "He can swim.",
+        "He can skate.",
+        "He can make snowmen.",
+        "He can fly kites."
+      ],
+      "correct": 2,
+      "hint": "同一个季节可能有不同理由。",
+      "feedback": "Dan 的 because 后接 make snowmen，滑冰是 Mona 的理由。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-season-keep-the-reason-with-the-speaker-who-gave-it.r397-f-transfer",
+      "topic": "english.jieli5b-season-keep-the-reason-with-the-speaker-who-gave-it",
+      "type": "choice",
+      "prompt": "Kim and Pat both like summer. Kim loves long days. Pat loves the school holiday. Which report matches both reasons?",
+      "options": [
+        "Both give the holiday as their reason.",
+        "Both give long days as their reason.",
+        "Kim likes the long days. Pat likes the holiday.",
+        "Pat likes the long days. Kim likes the holiday."
+      ],
+      "correct": 2,
+      "hint": "分别核对两个名字后面的原因。",
+      "feedback": "Kim 提到白天长，Pat 提到学校放假，不能因为都爱夏天就合并理由。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-season-read-personified-weather-as-a-sensory-clue-in-a-poem.r397-f-basic",
+      "topic": "english.jieli5b-season-read-personified-weather-as-a-sensory-clue-in-a-poem",
+      "type": "choice",
+      "prompt": "Read the line “The spring wind kisses my cheek.” What does it help you imagine?",
+      "options": [
+        "A heavy bag.",
+        "A soft touch on the face.",
+        "A dark room.",
+        "A loud crash."
+      ],
+      "correct": 1,
+      "hint": "把风的亲吻想成皮肤上的感受。",
+      "feedback": "kisses my cheek 把风轻轻吹过脸颊写成亲吻，表现柔和的触感。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-season-read-personified-weather-as-a-sensory-clue-in-a-poem.r397-f-transfer",
+      "topic": "english.jieli5b-season-read-personified-weather-as-a-sensory-clue-in-a-poem",
+      "type": "choice",
+      "prompt": "A poem says, “The spring wind combs the grass. Green waves run past my shoes.” What is happening in the picture the words create?",
+      "options": [
+        "A child uses a comb on the grass.",
+        "The grass moves in the wind like waves.",
+        "The wind turns grass into water.",
+        "The shoes run away."
+      ],
+      "correct": 1,
+      "hint": "combs 和 waves 在这里是形象的说法。",
+      "feedback": "春风吹动青草，草叶起伏像波浪。梳理是赋予风的动作，没有真正的梳子。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-season-separate-a-favourite-from-an-activity-available-in-another-season.r397-f-basic",
+      "topic": "english.jieli5b-season-separate-a-favourite-from-an-activity-available-in-another-season",
+      "type": "choice",
+      "prompt": "“I swim in summer, but I like autumn best.” Which season is the speaker's favourite?",
+      "options": [
+        "Autumn.",
+        "Winter.",
+        "Spring.",
+        "Summer."
+      ],
+      "correct": 0,
+      "hint": "活动所在季节不一定最受喜爱。",
+      "feedback": "like autumn best 明确说最喜欢秋天，夏天是游泳时间。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-season-separate-a-favourite-from-an-activity-available-in-another-season.r397-f-transfer",
+      "topic": "english.jieli5b-season-separate-a-favourite-from-an-activity-available-in-another-season",
+      "type": "choice",
+      "prompt": "Ned says, “Spring is my favourite. I also enjoy skating in winter.” Which two boxes should we tick?",
+      "options": [
+        "Favourite: winter. Spring activity: skating.",
+        "Favourite: spring. Winter activity: skating.",
+        "Favourite: spring. Winter activity: swimming.",
+        "Favourite: winter. Winter activity: skiing."
+      ],
+      "correct": 1,
+      "hint": "把 favourite 和 also 后的信息分开。",
+      "feedback": "最喜欢的季节是春天，另外还喜欢在冬天滑冰，不能把冬天登记为最爱。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-season-sort-written-ea-words-using-two-given-sound-models.r397-f-basic",
+      "topic": "english.jieli5b-season-sort-written-ea-words-using-two-given-sound-models",
+      "type": "choice",
+      "prompt": "读音卡给出 beach /iː/、head /e/、leaf /iː/。按 ea 的读音，哪个词和 beach 同组？",
+      "options": [
+        "leaf",
+        "两个词都不同组",
+        "head",
+        "两个词都同组"
+      ],
+      "correct": 0,
+      "hint": "查表比较 ea 对应的符号。",
+      "feedback": "leaf 和 beach 都标 /iː/，head 标 /e/。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-season-sort-written-ea-words-using-two-given-sound-models.r397-f-transfer",
+      "topic": "english.jieli5b-season-sort-written-ea-words-using-two-given-sound-models",
+      "type": "choice",
+      "prompt": "照读音表分组。meat /iː/，bread /e/，seat /iː/，ready /e/。先放两个 /e/ 的词，再放两个 /iː/ 的词，选哪项？",
+      "options": [
+        "bread, ready / meat, seat",
+        "bread, meat / ready, seat",
+        "meat, seat / bread, ready",
+        "ready, seat / meat, bread"
+      ],
+      "correct": 0,
+      "hint": "两组的顺序也要符合题意。",
+      "feedback": "bread 和 ready 属于 /e/，meat 和 seat 属于 /iː/，表明 ea 在这些词里有两种读法。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-season-use-a-picture-to-check-what-a-first-person-story-line-means.r397-f-basic",
+      "topic": "english.jieli5b-season-use-a-picture-to-check-what-a-first-person-story-line-means",
+      "type": "choice",
+      "prompt": "末幅画面中，Tom 的头正好出现在一朵巨大纸花的中间。他笑着说“Look! I'm a flower!”笑点是什么？",
+      "options": [
+        "他正在卖鲜花。",
+        "他的脸看起来像纸花的花心。",
+        "画面中找不到 Tom。",
+        "他真的变成了植物。"
+      ],
+      "correct": 1,
+      "hint": "把说话人的脸和纸花的位置联系起来。",
+      "feedback": "脸正处在花心位置形成视觉玩笑，表达的是看起来像花。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-season-use-a-picture-to-check-what-a-first-person-story-line-means.r397-f-transfer",
+      "topic": "english.jieli5b-season-use-a-picture-to-check-what-a-first-person-story-line-means",
+      "type": "choice",
+      "prompt": "Final picture: two long leaves stick up behind Emma's head. She points to them and says, “I have rabbit ears today!” Which detail explains the joke?",
+      "options": [
+        "The leaves look like ears above her head.",
+        "A rabbit is eating the leaves.",
+        "Emma has lost her hat.",
+        "The leaves are under her feet."
+      ],
+      "correct": 0,
+      "hint": "看末幅中叶子相对头部的位置。",
+      "feedback": "两片长叶从头后竖起，像兔耳朵。画面位置解释了 Emma 的玩笑。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-sign-check-the-oa-word-family-with-both-sound-and-spelling-evidence.r397-f-basic",
+      "topic": "english.jieli5b-sign-check-the-oa-word-family-with-both-sound-and-spelling-evidence",
+      "type": "choice",
+      "prompt": "题卡要求拼写含 oa，目标音为 /əʊ/。给定 road /əʊ/，snow /əʊ/，cow /aʊ/，red /e/。选哪个词？",
+      "options": [
+        "cow",
+        "snow",
+        "red",
+        "road"
+      ],
+      "correct": 3,
+      "hint": "读音相同后还要检查字母。",
+      "feedback": "road 同时符合 oa 拼写和 /əʊ/ 读音，snow 虽同音但拼写不同。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-sign-check-the-oa-word-family-with-both-sound-and-spelling-evidence.r397-f-transfer",
+      "topic": "english.jieli5b-sign-check-the-oa-word-family-with-both-sound-and-spelling-evidence",
+      "type": "choice",
+      "prompt": "读音表标出 goat /əʊ/、soap /əʊ/、show /əʊ/、broad /ɔː/。要找两个写 oa 且标 /əʊ/ 的词。",
+      "options": [
+        "soap, broad",
+        "show, broad",
+        "goat, show",
+        "goat, soap"
+      ],
+      "correct": 3,
+      "hint": "排除拼写不符或只满足拼写的词。",
+      "feedback": "show 不含 oa，broad 的目标音不同，只有 goat 和 soap 同时满足两项。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-sign-keep-a-here-prohibition-limited-to-the-zone-shown-by-the-sign.r397-f-basic",
+      "topic": "english.jieli5b-sign-keep-a-here-prohibition-limited-to-the-zone-shown-by-the-sign",
+      "type": "choice",
+      "prompt": "一块牌子只放在展厅的红毯区，写着“Don't sit here.”这里的 here 明确指哪里？",
+      "options": [
+        "隔壁公园",
+        "整个城市",
+        "红毯区",
+        "全校教室"
+      ],
+      "correct": 2,
+      "hint": "先看牌子放在何处。",
+      "feedback": "here 指向牌子所在的红毯区，没有材料把范围扩大到其他地点。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-sign-keep-a-here-prohibition-limited-to-the-zone-shown-by-the-sign.r397-f-transfer",
+      "topic": "english.jieli5b-sign-keep-a-here-prohibition-limited-to-the-zone-shown-by-the-sign",
+      "type": "choice",
+      "prompt": "Map key: A = photo room, B = café. Only A has a sign, “Don't eat here.” What does this sign tell us about B?",
+      "options": [
+        "It gives no rule for B.",
+        "B is closed today.",
+        "Everyone must eat in B.",
+        "Eating is banned in B too."
+      ],
+      "correct": 0,
+      "hint": "只依据 A 区的告示判断。",
+      "feedback": "here 限定在 A 区，不能用这块牌子推断 B 区是否允许用餐。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-sign-pair-a-matching-replacement-action-with-a-different-rule-in-the-same-set.r397-f-basic",
+      "topic": "english.jieli5b-sign-pair-a-matching-replacement-action-with-a-different-rule-in-the-same-set",
+      "type": "choice",
+      "prompt": "“Don't draw on the wall. Use the paper on the desk.” Where should you draw?",
+      "options": [
+        "On the desk itself.",
+        "On the wall.",
+        "On the paper.",
+        "On the floor."
+      ],
+      "correct": 2,
+      "hint": "看 Use 后面真正要用的东西。",
+      "feedback": "应画在纸上，on the desk 只是说明纸放在哪里。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-sign-pair-a-matching-replacement-action-with-a-different-rule-in-the-same-set.r397-f-transfer",
+      "topic": "english.jieli5b-sign-pair-a-matching-replacement-action-with-a-different-rule-in-the-same-set",
+      "type": "choice",
+      "prompt": "“Don't eat in the hall. Eat in the garden. Don't leave bags in the garden. Use the lockers.” What should Jay do with lunch and his bag?",
+      "options": [
+        "Eat in the hall. Put the bag in a locker.",
+        "Eat in the garden. Leave the bag there.",
+        "Eat in the garden. Put the bag in a locker.",
+        "Eat in the hall. Put the bag in the garden."
+      ],
+      "correct": 2,
+      "hint": "吃饭和存包分别有自己的去处。",
+      "feedback": "午饭应在花园吃，包却应放储物柜，不能沿用同一个地点。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-sign-record-the-response-to-a-reminder-without-inventing-follow-through.r397-f-basic",
+      "topic": "english.jieli5b-sign-record-the-response-to-a-reminder-without-inventing-follow-through",
+      "type": "choice",
+      "prompt": "“Please close the door.” “OK,” says Ian. The story stops here. What do we know?",
+      "options": [
+        "Ian agreed to close the door.",
+        "Ian said no.",
+        "Ian closed the door.",
+        "Ian opened the window."
+      ],
+      "correct": 0,
+      "hint": "对话停在答应的时候。",
+      "feedback": "OK 表示接受提醒，后文没写关门动作，无法确认是否已完成。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-sign-record-the-response-to-a-reminder-without-inventing-follow-through.r397-f-transfer",
+      "topic": "english.jieli5b-sign-record-the-response-to-a-reminder-without-inventing-follow-through",
+      "type": "choice",
+      "prompt": "Mum says, “Put your shoes away.” Liz says, “Sure.” The last picture shows Liz putting her shoes in the cupboard. Which note fits?",
+      "options": [
+        "She said yes and put the shoes away.",
+        "She said yes but no action was shown.",
+        "She only talked about buying shoes.",
+        "She said no and left the shoes out."
+      ],
+      "correct": 0,
+      "hint": "分别检查答话和末幅动作。",
+      "feedback": "Sure 表示同意，最后鞋子被放入柜中说明她确实照做了。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-sign-separate-a-warning-explanation-from-the-requested-action.r397-f-basic",
+      "topic": "english.jieli5b-sign-separate-a-warning-explanation-from-the-requested-action",
+      "type": "choice",
+      "prompt": "“The baby is asleep. Please speak softly.” Which sentence tells you what to do?",
+      "options": [
+        "The baby is asleep.",
+        "Please wake the baby.",
+        "The baby is awake.",
+        "Please speak softly."
+      ],
+      "correct": 3,
+      "hint": "区分情况说明和礼貌要求。",
+      "feedback": "Please speak softly 要求轻声说话。宝宝睡着了是给出这条要求的理由。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-sign-separate-a-warning-explanation-from-the-requested-action.r397-f-transfer",
+      "topic": "english.jieli5b-sign-separate-a-warning-explanation-from-the-requested-action",
+      "type": "choice",
+      "prompt": "Notice: “These books are very old. Please turn the pages slowly.” Which pair matches the notice?",
+      "options": [
+        "Reason: slow reading. Action: buy books.",
+        "Reason: old books. Action: turn pages fast.",
+        "Reason: new books. Action: read aloud.",
+        "Reason: old books. Action: turn pages slowly."
+      ],
+      "correct": 3,
+      "hint": "第一句介绍物品状态，第二句提出做法。",
+      "feedback": "书很旧是原因，应慢慢翻页是动作要求，不能把 slowly 改成 fast。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-song-tell-a-sound-word-from-the-action-reported-in-a-song.r397-f-basic",
+      "topic": "english.jieli5b-song-tell-a-sound-word-from-the-action-reported-in-a-song",
+      "type": "choice",
+      "prompt": "Read the rhyme: “Ding, dong! The children run to class.” Which words copy a sound?",
+      "options": [
+        "The children",
+        "To class",
+        "Run",
+        "Ding, dong!"
+      ],
+      "correct": 3,
+      "hint": "分清铃声和孩子的动作。",
+      "feedback": "Ding, dong 模拟铃响，run 才是孩子跑的动作。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-song-tell-a-sound-word-from-the-action-reported-in-a-song.r397-f-transfer",
+      "topic": "english.jieli5b-song-tell-a-sound-word-from-the-action-reported-in-a-song",
+      "type": "choice",
+      "prompt": "“Splash! A duck jumps in. Flap, flap! It spreads its wings.” Which list gives the actions, not the sounds?",
+      "options": [
+        "Splash, jumps in.",
+        "Jumps in, spreads its wings.",
+        "Splash, flap.",
+        "Flap, spreads its wings."
+      ],
+      "correct": 1,
+      "hint": "找主语 duck 和 it 后的动作。",
+      "feedback": "jumps in 和 spreads its wings 说明鸭子做了什么。Splash 和单独呼出的 Flap, flap 在此模拟声音。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-story-cite-an-earlier-notice-before-explaining-the-later-problem.r397-f-basic",
+      "topic": "english.jieli5b-story-cite-an-earlier-notice-before-explaining-the-later-problem",
+      "type": "choice",
+      "prompt": "“Put the cap on your pen,” Dad says. Jim leaves it off. The next day the pen is dry. Which reminder did Jim miss?",
+      "options": [
+        "Open a book.",
+        "Put the cap on.",
+        "Wash the desk.",
+        "Buy a new pen."
+      ],
+      "correct": 1,
+      "hint": "检查前面提醒与后面问题的关系。",
+      "feedback": "爸爸让 Jim 盖好笔帽，Jim 却没盖，第二天笔干了。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-story-cite-an-earlier-notice-before-explaining-the-later-problem.r397-f-transfer",
+      "topic": "english.jieli5b-story-cite-an-earlier-notice-before-explaining-the-later-problem",
+      "type": "choice",
+      "prompt": "Scene 1: “Save your drawing before you close the app.” Scene 2: May closes it without saving. Scene 3: The drawing is gone. Which detail explains the problem?",
+      "options": [
+        "May did not save the drawing.",
+        "The teacher deleted the drawing.",
+        "May used a blue pencil.",
+        "The screen was too small."
+      ],
+      "correct": 0,
+      "hint": "用第二幕的操作回查第一幕的提醒。",
+      "feedback": "提醒要求先保存，May 直接关闭了应用，未保存是故事给出的关键线索。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-story-reconstruct-two-yesterday-time-slots-with-the-right-activities.r397-f-basic",
+      "topic": "english.jieli5b-story-reconstruct-two-yesterday-time-slots-with-the-right-activities",
+      "type": "choice",
+      "prompt": "“Yesterday morning I danced in the hall. In the afternoon I read in the garden.” Where did I read?",
+      "options": [
+        "At the cinema.",
+        "In the garden.",
+        "In the hall.",
+        "In the classroom."
+      ],
+      "correct": 1,
+      "hint": "先定位动词 read 所在时段。",
+      "feedback": "阅读发生在昨天下午，地点是花园，大厅是上午跳舞的地方。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-story-reconstruct-two-yesterday-time-slots-with-the-right-activities.r397-f-transfer",
+      "topic": "english.jieli5b-story-reconstruct-two-yesterday-time-slots-with-the-right-activities",
+      "type": "choice",
+      "prompt": "“Yesterday afternoon Kim played tennis in the park. In the morning she cooked at home.” Which diary entry puts the events in time order?",
+      "options": [
+        "Morning: played tennis at home. Afternoon: cooked in the park.",
+        "Morning: played tennis in the park. Afternoon: cooked at home.",
+        "Morning: cooked at home. Afternoon: played tennis in the park.",
+        "Morning: cooked in the park. Afternoon: played tennis at home."
+      ],
+      "correct": 2,
+      "hint": "叙述先说下午，日记应从早写起。",
+      "feedback": "先写上午在家做饭，再写下午在公园打网球，每项活动的地点要随之保留。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-story-reconstruct-who-asked-whom-to-act-in-a-written-dialogue.r397-f-basic",
+      "topic": "english.jieli5b-story-reconstruct-who-asked-whom-to-act-in-a-written-dialogue",
+      "type": "choice",
+      "prompt": "“Lily, please pass the bread,” said Dad. Who made the request?",
+      "options": [
+        "Lily.",
+        "No one.",
+        "Mum.",
+        "Dad."
+      ],
+      "correct": 3,
+      "hint": "先看引号后的 said Dad。",
+      "feedback": "爸爸是说话人，Lily 是被叫到的听话人，递面包的请求由爸爸提出。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-story-reconstruct-who-asked-whom-to-act-in-a-written-dialogue.r397-f-transfer",
+      "topic": "english.jieli5b-story-reconstruct-who-asked-whom-to-act-in-a-written-dialogue",
+      "type": "choice",
+      "prompt": "“Tim, please call Rose,” said Jo. “Rose, please bring your map,” said Tim. Who asked whom to bring a map?",
+      "options": [
+        "Jo asked Tim.",
+        "Rose asked Jo.",
+        "Jo asked Rose.",
+        "Tim asked Rose."
+      ],
+      "correct": 3,
+      "hint": "找出包含 bring 的那句台词。",
+      "feedback": "第一轮 Jo 请 Tim 打电话，第二轮才是 Tim 请 Rose 带地图。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-story-separate-the-last-visited-room-from-the-object-actually-found.r397-f-basic",
+      "topic": "english.jieli5b-story-separate-the-last-visited-room-from-the-object-actually-found",
+      "type": "choice",
+      "prompt": "“I thought my cap was on the bed. I found it under the chair.” Where was the cap found?",
+      "options": [
+        "Under the bed.",
+        "Under the chair.",
+        "On the bed.",
+        "On the chair."
+      ],
+      "correct": 1,
+      "hint": "thought 是猜想，found 是发现。",
+      "feedback": "床上只是最初的猜测，最后在椅子下找到帽子。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-story-separate-the-last-visited-room-from-the-object-actually-found.r397-f-transfer",
+      "topic": "english.jieli5b-story-separate-the-last-visited-room-from-the-object-actually-found",
+      "type": "choice",
+      "prompt": "Jo guessed her ring was in the kitchen. Mum asked, “Is it on the shelf?” At last Jo found it in her coat pocket. Which note fits?",
+      "options": [
+        "Jo's guess: coat pocket. Found: shelf.",
+        "Jo's guess: kitchen. Found: shelf.",
+        "Jo's guess: shelf. Found: kitchen.",
+        "Jo's guess: kitchen. Found: coat pocket."
+      ],
+      "correct": 3,
+      "hint": "妈妈的问句没有确认物件位置。",
+      "feedback": "Jo 猜在厨房，妈妈只询问架子，最后确认位置是外套口袋。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-visit-keep-here-and-there-tied-to-the-right-city-in-a-phone-note.r397-f-basic",
+      "topic": "english.jieli5b-visit-keep-here-and-there-tied-to-the-right-city-in-a-phone-note",
+      "type": "choice",
+      "prompt": "Nora is in York. Tom is in Bath. Nora calls Tom and says, “It's sunny here.” Which city is sunny in her report?",
+      "options": [
+        "Both cities.",
+        "Neither city.",
+        "York.",
+        "Bath."
+      ],
+      "correct": 2,
+      "hint": "here 指说话人所在的地方。",
+      "feedback": "当前发话人是 Nora，她在 York，所以阳光明媚的是 York。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-visit-keep-here-and-there-tied-to-the-right-city-in-a-phone-note.r397-f-transfer",
+      "topic": "english.jieli5b-visit-keep-here-and-there-tied-to-the-right-city-in-a-phone-note",
+      "type": "choice",
+      "prompt": "Jay is in Leeds. Sue is in London. Jay asks, “Is it warm there?” Sue replies, “Yes, it's warm here.” Which cities do there and here mean?",
+      "options": [
+        "Leeds and London.",
+        "London and Leeds.",
+        "London and London.",
+        "Leeds and Leeds."
+      ],
+      "correct": 2,
+      "hint": "换人说话以后，定位词也跟着换。",
+      "feedback": "Jay 问对方所在地 London，Sue 在 London 用 here 回答，两个词都指伦敦。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-visit-plan-link-two-stated-interests-to-spoken-venue-evidence.r397-f-basic",
+      "topic": "english.jieli5b-visit-plan-link-two-stated-interests-to-spoken-venue-evidence",
+      "type": "choice",
+      "prompt": "Dana likes swimming and art. A town guide lists an open pool and an art museum. Which visit plan matches both interests?",
+      "options": [
+        "Visit two bookshops.",
+        "Swim at the pool and visit the art museum.",
+        "Swim at the pool and go shopping.",
+        "Visit the art museum and watch TV at home."
+      ],
+      "correct": 1,
+      "hint": "要让两个爱好都能在已知地点实现。",
+      "feedback": "泳池对应游泳，美术馆对应艺术，两处都在资料中明确列出。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-visit-plan-link-two-stated-interests-to-spoken-venue-evidence.r397-f-transfer",
+      "topic": "english.jieli5b-visit-plan-link-two-stated-interests-to-spoken-venue-evidence",
+      "type": "choice",
+      "prompt": "Felix wants to skate and see animals. The guide lists a zoo but says nothing about an ice rink. What can you plan now?",
+      "options": [
+        "Tell Felix there is no ice rink for sure.",
+        "Skip the zoo because the town has no animals.",
+        "Visit the zoo and ask if there is an ice rink.",
+        "Book the ice rink because it must be there."
+      ],
+      "correct": 2,
+      "hint": "没写到一处设施不能证明有或没有。",
+      "feedback": "动物园已确认，可以安排参观；滑冰场资料缺失，应先查询。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-weekend-choose-a-base-verb-after-did-and-a-past-verb-after-the-answer-subject.r397-f-basic",
+      "topic": "english.jieli5b-weekend-choose-a-base-verb-after-did-and-a-past-verb-after-the-answer-subject",
+      "type": "choice",
+      "prompt": "“Did you ___ the cake?” “Yes, I ___ it yesterday.” Choose the right pair.",
+      "options": [
+        "make, made",
+        "made, made",
+        "made, make",
+        "make, make"
+      ],
+      "correct": 0,
+      "hint": "问句有 did，答句中有 yesterday。",
+      "feedback": "did 后用原形 make，完整回答用过去式 made。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-weekend-choose-a-base-verb-after-did-and-a-past-verb-after-the-answer-subject.r397-f-transfer",
+      "topic": "english.jieli5b-weekend-choose-a-base-verb-after-did-and-a-past-verb-after-the-answer-subject",
+      "type": "choice",
+      "prompt": "Notes: Ava went to the beach on Sunday. Which question and full answer are correct?",
+      "options": [
+        "Did Ava go to the beach? Yes, she go there on Sunday.",
+        "Did Ava go to the park? Yes, she went there on Sunday.",
+        "Did Ava go to the beach? Yes, she went there on Sunday.",
+        "Did Ava went to the beach? Yes, she went there on Sunday."
+      ],
+      "correct": 2,
+      "hint": "既核对动词形式，也核对目的地。",
+      "feedback": "Did 后用 go，答句用 went，地点是 beach 而不是 park。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-weekend-count-survey-participants-once-when-an-activity-is-reported-twice.r397-f-basic",
+      "topic": "english.jieli5b-weekend-count-survey-participants-once-when-an-activity-is-reported-twice",
+      "type": "choice",
+      "prompt": "Club list: Iris ran. Ted ran. Iris ran. Both Iris entries are for the same pupil. How many different pupils ran?",
+      "options": [
+        "Three.",
+        "One.",
+        "Two.",
+        "Four."
+      ],
+      "correct": 2,
+      "hint": "先把同一位 Iris 的两行合并。",
+      "feedback": "参加跑步的是 Iris 和 Ted 两人，记录行数为三，人数为二。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-weekend-count-survey-participants-once-when-an-activity-is-reported-twice.r397-f-transfer",
+      "topic": "english.jieli5b-weekend-count-survey-participants-once-when-an-activity-is-reported-twice",
+      "type": "choice",
+      "prompt": "同名均指同一人。上午记录“Leo, Ava and Ben swam.”下午记录“Ava and Kim swam.”这一天共有几位不同的游泳者？",
+      "options": [
+        "Three.",
+        "Five.",
+        "Two.",
+        "Four."
+      ],
+      "correct": 3,
+      "hint": "找出上午和下午都游泳的人。",
+      "feedback": "Ava 在两次记录里各出现一次，只计一人，另外有 Leo、Ben、Kim，共四人。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-weekend-distinguish-a-repeated-announcement-from-verified-story-events.r397-f-basic",
+      "topic": "english.jieli5b-weekend-distinguish-a-repeated-announcement-from-verified-story-events",
+      "type": "choice",
+      "prompt": "Panel 1: Dan calls, “The bus is here!” twice. Panel 2: The road is empty. What does Panel 1 confirm?",
+      "options": [
+        "Dan got on a bus.",
+        "One bus stopped.",
+        "Dan called out twice.",
+        "Two buses arrived."
+      ],
+      "correct": 2,
+      "hint": "台词次数不是实物出现次数。",
+      "feedback": "可以确认 Dan 喊了两次，画面没有证实车辆到达或上车。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-weekend-distinguish-a-repeated-announcement-from-verified-story-events.r397-f-transfer",
+      "topic": "english.jieli5b-weekend-distinguish-a-repeated-announcement-from-verified-story-events",
+      "type": "choice",
+      "prompt": "Scene A: “The kite is back!” Kim calls, but we see only clouds. Scene B: Kim calls again, and a red kite appears above the tree. Which scene shows a kite?",
+      "options": [
+        "Both scenes.",
+        "Scene B only.",
+        "Neither scene.",
+        "Scene A only."
+      ],
+      "correct": 1,
+      "hint": "把喊声和实际可见的东西分栏。",
+      "feedback": "两幕都有人喊，只有 B 幕明确画出树上方的红风筝。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-weekend-do-not-assign-an-activity-to-every-person-from-a-shared-weekend-title.r397-f-basic",
+      "topic": "english.jieli5b-weekend-do-not-assign-an-activity-to-every-person-from-a-shared-weekend-title",
+      "type": "choice",
+      "prompt": "Report title: “Our Weekend”. Zoe says, “I baked bread.” Ali says, “I painted a boat.” Who baked bread?",
+      "options": [
+        "Their teacher.",
+        "Zoe.",
+        "Both pupils.",
+        "Ali."
+      ],
+      "correct": 1,
+      "hint": "标题中的 Our 不表示每件事都一起做。",
+      "feedback": "烤面包出自 Zoe 的自述，Ali 只说给船上色。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-weekend-do-not-assign-an-activity-to-every-person-from-a-shared-weekend-title.r397-f-transfer",
+      "topic": "english.jieli5b-weekend-do-not-assign-an-activity-to-every-person-from-a-shared-weekend-title",
+      "type": "choice",
+      "prompt": "“Our Sunday” notes: Rita played chess and sang. Ken sang and danced. Which activity did both report?",
+      "options": [
+        "Dancing.",
+        "Singing.",
+        "Playing chess and dancing.",
+        "Playing chess."
+      ],
+      "correct": 1,
+      "hint": "比较两个人的记录，找重复的活动。",
+      "feedback": "两条都有 sang。下棋只有 Rita 提到，跳舞只有 Ken 提到。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-weekend-keep-an-unshown-next-event-open-in-a-story-record.r397-f-basic",
+      "topic": "english.jieli5b-weekend-keep-an-unshown-next-event-open-in-a-story-record",
+      "type": "choice",
+      "prompt": "Final picture: Kai stands at a door and knocks. The story asks, “Who will open it?” What is still unknown?",
+      "options": [
+        "Who opens the door.",
+        "Who knocks.",
+        "What Kai does at the door.",
+        "Where Kai stands."
+      ],
+      "correct": 0,
+      "hint": "结尾问句没有给出后续画面。",
+      "feedback": "能确认 Kai 在门口敲门，还不知道谁会开门。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-weekend-keep-an-unshown-next-event-open-in-a-story-record.r397-f-transfer",
+      "topic": "english.jieli5b-weekend-keep-an-unshown-next-event-open-in-a-story-record",
+      "type": "choice",
+      "prompt": "Last scene: Emma holds an envelope. She says, “Shall I send this letter?” Which ending note stays with the evidence?",
+      "options": [
+        "Emma has decided to throw it away.",
+        "Emma has the letter. We don't know if she sends it.",
+        "Emma has already sent the letter.",
+        "The letter has reached her friend."
+      ],
+      "correct": 1,
+      "hint": "Shall I 表明她还在考虑。",
+      "feedback": "她拿着信并询问是否寄出，寄信动作和结果都没有出现。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-weekend-keep-the-day-when-a-follow-up-changes-the-speaker.r397-f-basic",
+      "topic": "english.jieli5b-weekend-keep-the-day-when-a-follow-up-changes-the-speaker",
+      "type": "choice",
+      "prompt": "“What did you do on Tuesday, Max?” “I swam. What about you, Lily?” “I drew a dog.” Which day is Lily talking about?",
+      "options": [
+        "Monday.",
+        "Sunday.",
+        "Wednesday.",
+        "Tuesday."
+      ],
+      "correct": 3,
+      "hint": "追问换了人，没有换日期。",
+      "feedback": "What about you 沿用前问的星期二，所以 Lily 说的是周二画狗。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-weekend-keep-the-day-when-a-follow-up-changes-the-speaker.r397-f-transfer",
+      "topic": "english.jieli5b-weekend-keep-the-day-when-a-follow-up-changes-the-speaker",
+      "type": "choice",
+      "prompt": "Pia asks, “What did you do on Friday?” Roy says, “I danced. What about you?” Pia says, “I read. And what did you do on Saturday?” Roy says, “I cooked.” Which note is right?",
+      "options": [
+        "Roy read on Friday. Pia cooked on Saturday.",
+        "Pia cooked on both days.",
+        "Pia read on Saturday. Roy cooked on Friday.",
+        "Pia read on Friday. Roy cooked on Saturday."
+      ],
+      "correct": 3,
+      "hint": "直到有人明确说 Saturday 才更换日期。",
+      "feedback": "简短追问仍谈星期五，Pia 在那天阅读。后一句明确改问周六，Roy 回答做饭。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-weekend-keep-the-object-of-a-regular-past-activity-while-changing-the-narrator.r397-f-basic",
+      "topic": "english.jieli5b-weekend-keep-the-object-of-a-regular-past-activity-while-changing-the-narrator",
+      "type": "choice",
+      "prompt": "Ann says, “I fed my rabbit yesterday.” How can you report this about Ann?",
+      "options": [
+        "Ann fed her rabbit yesterday.",
+        "Ann fed my cat yesterday.",
+        "Ann feeds my rabbit yesterday.",
+        "Ann fed his rabbit yesterday."
+      ],
+      "correct": 0,
+      "hint": "my 指说话人 Ann 自己的。",
+      "feedback": "第三人称转述时，my 换成 her，过去式 fed 和动物 rabbit 保持不变。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-weekend-keep-the-object-of-a-regular-past-activity-while-changing-the-narrator.r397-f-transfer",
+      "topic": "english.jieli5b-weekend-keep-the-object-of-a-regular-past-activity-while-changing-the-narrator",
+      "type": "choice",
+      "prompt": "Ted says, “I fixed my bike.” Beth says, “I fixed my sister's clock.” Which report keeps both owners right?",
+      "options": [
+        "Ted fixed Beth's bike. Beth fixed his clock.",
+        "Ted fixes his bike. Beth fixes her own clock.",
+        "Ted fixed his bike. Beth fixed her sister's clock.",
+        "Ted fixed a clock. Beth fixed her bike."
+      ],
+      "correct": 2,
+      "hint": "两次 my 由不同的人说出。",
+      "feedback": "Ted 自己的自行车写作 his bike。Beth 修的是姐姐或妹妹的钟，用 her sister's clock，两个动作都用过去式。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-weekend-keep-two-recorded-actions-under-one-person-and-day.r397-f-basic",
+      "topic": "english.jieli5b-weekend-keep-two-recorded-actions-under-one-person-and-day",
+      "type": "choice",
+      "prompt": "“On Monday, Ada bought a pen and wrote a letter.” What did Ada do that day?",
+      "options": [
+        "Bought a letter and wrote a book.",
+        "Only wrote a letter.",
+        "Bought a pen and wrote a letter.",
+        "Bought a pen and read a book."
+      ],
+      "correct": 2,
+      "hint": "and 前后两个动作共用主语和日期。",
+      "feedback": "Monday 和 Ada 同时限定 bought a pen 与 wrote a letter，两个动作都应登记。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-weekend-keep-two-recorded-actions-under-one-person-and-day.r397-f-transfer",
+      "topic": "english.jieli5b-weekend-keep-two-recorded-actions-under-one-person-and-day",
+      "type": "choice",
+      "prompt": "“On Sunday Luis washed his bike and visited his aunt. On Monday he called his uncle.” Which row belongs to Sunday?",
+      "options": [
+        "Luis: washed his bike, called his uncle.",
+        "Luis: washed his bike, visited his aunt.",
+        "Luis: only called his uncle.",
+        "Luis: visited his aunt, called his uncle."
+      ],
+      "correct": 1,
+      "hint": "第二个日期出现前仍属周日。",
+      "feedback": "周日两件事由 and 连接，打电话给另一位亲属是星期一的事。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-weekend-order-a-diary-by-day-and-part-of-day-before-adding-a-summary.r397-f-basic",
+      "topic": "english.jieli5b-weekend-order-a-diary-by-day-and-part-of-day-before-adding-a-summary",
+      "type": "choice",
+      "prompt": "Diary cards: Monday afternoon — made a cake. Monday morning — bought eggs. Which line puts them in time order?",
+      "options": [
+        "I made a cake and then bought eggs.",
+        "I did both in the morning.",
+        "I bought eggs and then made a cake.",
+        "I bought eggs on Tuesday."
+      ],
+      "correct": 2,
+      "hint": "同一天里先上午再下午。",
+      "feedback": "买鸡蛋在早上，做蛋糕在下午，叙述顺序要和时间一致。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-weekend-order-a-diary-by-day-and-part-of-day-before-adding-a-summary.r397-f-transfer",
+      "topic": "english.jieli5b-weekend-order-a-diary-by-day-and-part-of-day-before-adding-a-summary",
+      "type": "choice",
+      "prompt": "Diary notes: 4 May morning — went home. 3 May afternoon — sang. 3 May morning — met the group. Comment: “A lovely trip!” Which summary fits?",
+      "options": [
+        "I went home before I met the group. It was a lovely trip.",
+        "I sang on 4 May and met the group later.",
+        "I met the group, sang and went home the next morning. It was a lovely trip.",
+        "I went home on 3 May. It was a bad trip."
+      ],
+      "correct": 2,
+      "hint": "先排日期，再排同日的早晚，最后保留感受。",
+      "feedback": "3日先见面后唱歌，4日早晨回家，lovely 表示旅途愉快。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-weekend-pair-written-ar-examples-with-their-given-vowel.r397-f-basic",
+      "topic": "english.jieli5b-weekend-pair-written-ar-examples-with-their-given-vowel",
+      "type": "choice",
+      "prompt": "按书面读音卡分组。star 中 ar 标为 /ɑː/，card 中 ar 标为 /ɑː/，warm 中 ar 标为 /ɔː/。哪一个词与 star 的目标音相同？",
+      "options": [
+        "card",
+        "两个都不同",
+        "warm",
+        "两个都相同"
+      ],
+      "correct": 0,
+      "hint": "分组只依据卡中给出的 ar 读音。",
+      "feedback": "card 和 star 都标 /ɑː/，warm 在此表中标 /ɔː/。",
+      "transfer": false
+    },
+    {
+      "id": "english.jieli5b-weekend-pair-written-ar-examples-with-their-given-vowel.r397-f-transfer",
+      "topic": "english.jieli5b-weekend-pair-written-ar-examples-with-their-given-vowel",
+      "type": "choice",
+      "prompt": "表内给定 ar 的读音，yard /ɑː/，mark /ɑː/，war /ɔː/，warm /ɔː/。按 /ɑː/ 组、/ɔː/ 组的顺序选词。",
+      "options": [
+        "yard, warm / mark, war",
+        "war, warm / yard, mark",
+        "yard, war / mark, warm",
+        "yard, mark / war, warm"
+      ],
+      "correct": 3,
+      "hint": "既检查每组内部是否同音，也检查组的先后。",
+      "feedback": "yard 与 mark 在表中同属 /ɑː/ 组，war 与 warm 同属 /ɔː/ 组，不能只凭 ar 的相同拼写分组。",
+      "transfer": true
+    },
+    {
+      "id": "english.recount-a-volunteer-experience-and-personal-learning.r397-f-basic",
+      "topic": "english.recount-a-volunteer-experience-and-personal-learning",
+      "type": "choice",
+      "prompt": "志愿服务记录“Kim and I / library / put books away / learnt to work together”。哪句既报告行动又提到收获？",
+      "options": [
+        "Kim and I put books away in the library.",
+        "Kim and I put books away in the library. I learnt to work with others.",
+        "I bought books alone. Kim stayed home.",
+        "Kim and I read books in the park. I felt cold."
+      ],
+      "correct": 1,
+      "hint": "看报告有没有回答做了什么和学到了什么。",
+      "feedback": "第一项保留同伴、图书馆和整理图书，还用 work with others 表达学会合作的收获。",
+      "transfer": false
+    },
+    {
+      "id": "english.recount-a-volunteer-experience-and-personal-learning.r397-f-transfer",
+      "topic": "english.recount-a-volunteer-experience-and-personal-learning",
+      "type": "choice",
+      "prompt": "Your notes: “Tom and I helped at the school fair. We showed visitors the way. I learnt to give clear directions.” Which closing line best follows “Tom and I showed visitors the way at the school fair”?",
+      "options": [
+        "Tom and I will visit the fair next year.",
+        "I learnt to make cakes for the fair.",
+        "I sold maps at the station.",
+        "I learnt how to explain a route clearly."
+      ],
+      "correct": 3,
+      "hint": "开头已有地点和行动，结尾补个人收获。",
+      "feedback": "explain a route clearly 与 give clear directions 都表示清楚地指路，符合记录中的收获。",
+      "transfer": true
+    },
+    {
+      "id": "english.jieli5b-hobby-avoid-turning-an-observed-routine-into-a-claimed-interest.r397-g5d-basic",
+      "topic": "english.jieli5b-hobby-avoid-turning-an-observed-routine-into-a-claimed-interest",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "I see Tom swim every Friday. Tom says, “I love chess.” 哪项兴趣是 Tom 亲口表达的？",
+      "options": [
+        "Swimming",
+        "Reading",
+        "Dancing",
+        "Playing chess"
+      ],
+      "hint": "看引号内他自己的话。",
+      "feedback": "I love chess 是本人表达，周五游泳来自旁人的观察。",
+      "correct": 3
+    },
+    {
+      "id": "english.jieli5b-hobby-avoid-turning-an-observed-routine-into-a-claimed-interest.r397-g5d-transfer",
+      "topic": "english.jieli5b-hobby-avoid-turning-an-observed-routine-into-a-claimed-interest",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "Nora walks a dog each morning. She says, “My hobby is drawing.” 给调查表写哪条最准确？",
+      "options": [
+        "Nora never draws.",
+        "Nora says she likes drawing.",
+        "Nora says her hobby is walking dogs.",
+        "Nora likes dogs more than art."
+      ],
+      "hint": "区分日常行动和自述。",
+      "feedback": "My hobby is drawing 说明兴趣，遛狗的频率不能证明她更喜欢什么。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-hobby-check-the-ee-letter-sequence-in-the-model-word-cards.r397-g5d-basic",
+      "topic": "english.jieli5b-hobby-check-the-ee-letter-sequence-in-the-model-word-cards",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "看字母卡。哪个单词里连续两个 e 紧挨着？",
+      "options": [
+        "here",
+        "green",
+        "near",
+        "these"
+      ],
+      "hint": "看拼写，两个 e 中间不能插入字母。",
+      "feedback": "green 的第三、四个字母都是 e。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-hobby-check-the-ee-letter-sequence-in-the-model-word-cards.r397-g5d-transfer",
+      "topic": "english.jieli5b-hobby-check-the-ee-letter-sequence-in-the-model-word-cards",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "把有 ee 的单词按位置分组。哪一对依次是 ee 在中间、ee 在末尾？",
+      "options": [
+        "sleep, tree",
+        "sea, bee",
+        "bee, sea",
+        "tree, sleep"
+      ],
+      "hint": "末尾出现 ee 时，后面没有其他字母。",
+      "feedback": "sleep 的 ee 后面有 p，tree 以 ee 结束。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-hobby-correct-a-survey-cell-by-reading-the-name-row-and-hobby-column.r397-g5d-basic",
+      "topic": "english.jieli5b-hobby-correct-a-survey-cell-by-reading-the-name-row-and-hobby-column",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "表头按 Music、Art、Sport 排列。Leo 一行是 ✓、空、✓。Leo 勾了哪两栏？",
+      "options": [
+        "Music and Art",
+        "Art only",
+        "Art and Sport",
+        "Music and Sport"
+      ],
+      "hint": "对齐第一和第三个位置。",
+      "feedback": "第一栏是 Music，第三栏是 Sport。",
+      "correct": 3
+    },
+    {
+      "id": "english.jieli5b-hobby-correct-a-survey-cell-by-reading-the-name-row-and-hobby-column.r397-g5d-transfer",
+      "topic": "english.jieli5b-hobby-correct-a-survey-cell-by-reading-the-name-row-and-hobby-column",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "调查表改为 Art、Sport、Music。Uma 行为 ✓、✓、空，Joe 行为空、✓、✓。谁同时勾选 Sport 和 Music？",
+      "options": [
+        "Neither",
+        "Joe",
+        "Both",
+        "Uma"
+      ],
+      "hint": "换表后重看列名。",
+      "feedback": "Joe 的第二、三栏都有勾，Uma 没勾 Music。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-hobby-distinguish-a-request-to-join-from-a-request-to-help.r397-g5d-basic",
+      "topic": "english.jieli5b-hobby-distinguish-a-request-to-join-from-a-request-to-help",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "Mia 问 Can I play with you? 她希望做什么？",
+      "options": [
+        "请人搬书",
+        "询问游戏时间",
+        "加入游戏",
+        "让别人替她玩"
+      ],
+      "hint": "留意 I 和 with you。",
+      "feedback": "Can I 和 with you 合用，这里是在请求一起玩。",
+      "correct": 2
+    },
+    {
+      "id": "english.jieli5b-hobby-distinguish-a-request-to-join-from-a-request-to-help.r397-g5d-transfer",
+      "topic": "english.jieli5b-hobby-distinguish-a-request-to-join-from-a-request-to-help",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "Ben: Can you help me carry this? Eva: Sure. Can I join your game later? 两个请求依次是什么？",
+      "options": [
+        "两次都请人搬东西",
+        "两次都要加入游戏",
+        "请人帮忙、请求参加",
+        "请求参加、请人帮忙"
+      ],
+      "hint": "分清两个 Can 后是谁来做。",
+      "feedback": "Ben 请 Eva 帮忙搬东西，Eva 想稍后加入游戏。",
+      "correct": 2
+    },
+    {
+      "id": "english.jieli5b-hobby-keep-a-stated-hobby-separate-from-the-task-happening-now.r397-g5d-basic",
+      "topic": "english.jieli5b-hobby-keep-a-stated-hobby-separate-from-the-task-happening-now",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "Kai loves cooking. In this photo, he is riding a bike. 哪句适合做照片的动作说明？",
+      "options": [
+        "Kai is cooking.",
+        "Kai is riding a bike.",
+        "Kai is eating.",
+        "Kai loves running."
+      ],
+      "hint": "定位 In this photo 后面的内容。",
+      "feedback": "照片拍到骑车，cooking 是他平时的爱好。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-hobby-keep-a-stated-hobby-separate-from-the-task-happening-now.r397-g5d-transfer",
+      "topic": "english.jieli5b-hobby-keep-a-stated-hobby-separate-from-the-task-happening-now",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "I enjoy dancing. I’m making a cake in this picture. 为这位同学填 Hobby 和 Now 两栏。",
+      "options": [
+        "making a cake, eating it",
+        "dancing, dancing",
+        "making a cake, dancing",
+        "dancing, making a cake"
+      ],
+      "hint": "enjoy 和 in this picture 提供不同线索。",
+      "feedback": "爱好是跳舞，这张照片中正做蛋糕。",
+      "correct": 3
+    },
+    {
+      "id": "english.jieli5b-hobby-mark-which-information-is-first-hand-and-which-a-friend-reports.r397-g5d-basic",
+      "topic": "english.jieli5b-hobby-mark-which-information-is-first-hand-and-which-a-friend-reports",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "Sue says, “I like skating.” Dan says, “Sue likes music.” 哪条是 Sue 的自述？",
+      "options": [
+        "I like skating.",
+        "I like skiing.",
+        "Sue likes music.",
+        "Dan likes music."
+      ],
+      "hint": "先找发言者 Sue。",
+      "feedback": "Sue 自己说喜欢滑冰，音乐来自 Dan 的说法。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-hobby-mark-which-information-is-first-hand-and-which-a-friend-reports.r397-g5d-transfer",
+      "topic": "english.jieli5b-hobby-mark-which-information-is-first-hand-and-which-a-friend-reports",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "你只采访了 Phil。他说 My friend Ana loves books. 给 Ana 的兴趣标注来源，选哪句？",
+      "options": [
+        "Ana told me she loves books.",
+        "Phil loves books.",
+        "Phil says Ana loves books.",
+        "Ana and Phil told me together."
+      ],
+      "hint": "别把提供信息的人和被介绍的人写反。",
+      "feedback": "这次是 Phil 介绍 Ana，因此要保留 Phil says。",
+      "correct": 2
+    },
+    {
+      "id": "english.jieli5b-hobby-read-really-as-strength-of-liking-without-inventing-frequency.r397-g5d-basic",
+      "topic": "english.jieli5b-hobby-read-really-as-strength-of-liking-without-inventing-frequency",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "I really like tennis. 可以确定哪一项？",
+      "options": [
+        "从没打过球",
+        "很喜欢网球",
+        "每天打球",
+        "每周打两次"
+      ],
+      "hint": "really 在这里修饰 like。",
+      "feedback": "really like 强调喜欢的程度，没有报告次数。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-hobby-read-really-as-strength-of-liking-without-inventing-frequency.r397-g5d-transfer",
+      "topic": "english.jieli5b-hobby-read-really-as-strength-of-liking-without-inventing-frequency",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "Ben really likes singing. 表中还要登记每周次数，接着问哪句？",
+      "options": [
+        "Who is Ben?",
+        "How many times a week do you sing?",
+        "What song do you like best?",
+        "Do you really like singing?"
+      ],
+      "hint": "缺少的是频率。",
+      "feedback": "How many times a week 才能补上每周次数。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-hobby-repair-a-label-with-the-correct-hobby-phrase-and-its-object.r397-g5d-basic",
+      "topic": "english.jieli5b-hobby-repair-a-label-with-the-correct-hobby-phrase-and-its-object",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "原话是 I like making model cars. 兴趣标签要保留动作和对象，写什么？",
+      "options": [
+        "driving cars",
+        "looking at cars",
+        "making model cars",
+        "making model boats"
+      ],
+      "hint": "逐个核对 making 和 model cars。",
+      "feedback": "动作是制作，对象是汽车模型。",
+      "correct": 2
+    },
+    {
+      "id": "english.jieli5b-hobby-repair-a-label-with-the-correct-hobby-phrase-and-its-object.r397-g5d-transfer",
+      "topic": "english.jieli5b-hobby-repair-a-label-with-the-correct-hobby-phrase-and-its-object",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "Li says, “I enjoy painting birds.” 原标签写 watching birds。怎样只修错处？",
+      "options": [
+        "feeding birds",
+        "painting birds",
+        "watching flowers",
+        "painting fish"
+      ],
+      "hint": "对象 birds 原本正确。",
+      "feedback": "把 watching 换成 painting 即可保留原话的动作和对象。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-hobby-track-the-attempt-and-its-stated-reason-in-a-story.r397-g5d-basic",
+      "topic": "english.jieli5b-hobby-track-the-attempt-and-its-stated-reason-in-a-story",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "First, Dan tried skating. His feet hurt, so he stopped. Then he tried reading. Dan 为什么停止滑冰？",
+      "options": [
+        "His feet hurt.",
+        "It was dark.",
+        "His book was lost.",
+        "He had no time."
+      ],
+      "hint": "找 so he stopped 前面的原因。",
+      "feedback": "脚疼导致他停止滑冰，阅读是下一次尝试。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-hobby-track-the-attempt-and-its-stated-reason-in-a-story.r397-g5d-transfer",
+      "topic": "english.jieli5b-hobby-track-the-attempt-and-its-stated-reason-in-a-story",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "In Scene 1, rain stops our game. In Scene 2, we try painting but run out of paint. 第二场停止的原因是哪项？",
+      "options": [
+        "We forget the paper.",
+        "It rains.",
+        "We lose the game.",
+        "No paint is left."
+      ],
+      "hint": "只取 Scene 2 的原因。",
+      "feedback": "run out of paint 意思是颜料用完了。下雨属于第一场。",
+      "correct": 3
+    },
+    {
+      "id": "english.jieli5b-holiday-answer-where-with-a-destination-and-did-with-a-confirmed-activity.r397-g5d-basic",
+      "topic": "english.jieli5b-holiday-answer-where-with-a-destination-and-did-with-a-confirmed-activity",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "We went to the lake. We didn’t swim. 给 Where did you go? 选答句。",
+      "options": [
+        "With Dad.",
+        "No, we didn’t.",
+        "On Sunday.",
+        "To the lake."
+      ],
+      "hint": "Where 要地点。",
+      "feedback": "the lake 是目的地，没游泳回答的是另一类问题。",
+      "correct": 3
+    },
+    {
+      "id": "english.jieli5b-holiday-answer-where-with-a-destination-and-did-with-a-confirmed-activity.r397-g5d-transfer",
+      "topic": "english.jieli5b-holiday-answer-where-with-a-destination-and-did-with-a-confirmed-activity",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "I went to the park. I took no photos. 依次回答 Where did you go? 和 Did you take photos?",
+      "options": [
+        "To the zoo. No, I didn’t.",
+        "No, I didn’t. To the park.",
+        "To the park. Yes, I did.",
+        "To the park. No, I didn’t."
+      ],
+      "hint": "第二问查有没有拍照。",
+      "feedback": "park 回答地点，no photos 说明没拍照。",
+      "correct": 3
+    },
+    {
+      "id": "english.jieli5b-holiday-assign-the-visited-place-and-the-confirmed-food-to-the-same-travel-story.r397-g5d-basic",
+      "topic": "english.jieli5b-holiday-assign-the-visited-place-and-the-confirmed-food-to-the-same-travel-story",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "Where did you go? To Qingdao. Did you try the fish? No, I tried noodles. 实际尝了什么？",
+      "options": [
+        "Nothing",
+        "Both",
+        "Fish",
+        "Noodles"
+      ],
+      "hint": "读完 No 后的回答。",
+      "feedback": "鱼是提问里的猜测，回答说尝了面条。",
+      "correct": 3
+    },
+    {
+      "id": "english.jieli5b-holiday-assign-the-visited-place-and-the-confirmed-food-to-the-same-travel-story.r397-g5d-transfer",
+      "topic": "english.jieli5b-holiday-assign-the-visited-place-and-the-confirmed-food-to-the-same-travel-story",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "Did you visit Xi’an? No, we went to Chengdu. What did you try? Rice cakes. 选旅行记录。",
+      "options": [
+        "Chengdu, rice cakes",
+        "Xi’an, noodles",
+        "Chengdu, rice",
+        "Xi’an, rice cakes"
+      ],
+      "hint": "目的地以更正后的回答为准。",
+      "feedback": "No 排除了西安，回答将成都和米糕配在一起。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-holiday-check-the-er-sound-without-inferring-that-every-er-word-is-a-job.r397-g5d-basic",
+      "topic": "english.jieli5b-holiday-check-the-er-sound-without-inferring-that-every-er-word-is-a-job",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "teacher 和 winter 末尾的 er 都轻读。哪个词指人？",
+      "options": [
+        "两个都指季节",
+        "两个都指人",
+        "teacher",
+        "winter"
+      ],
+      "hint": "按整个词的意思分类。",
+      "feedback": "teacher 是教师，winter 是冬季，结尾读音相近不决定词义。",
+      "correct": 2
+    },
+    {
+      "id": "english.jieli5b-holiday-check-the-er-sound-without-inferring-that-every-er-word-is-a-job.r397-g5d-transfer",
+      "topic": "english.jieli5b-holiday-check-the-er-sound-without-inferring-that-every-er-word-is-a-job",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "farmer, river, sister, ruler 都有轻读的 er。哪组两个词都表示人？",
+      "options": [
+        "farmer and ruler",
+        "river and ruler",
+        "sister and river",
+        "farmer and sister"
+      ],
+      "hint": "先找职业和亲属称呼，这里 ruler 指尺子。",
+      "feedback": "farmer 是农民，sister 是姐妹，其余为河流和尺子。",
+      "correct": 3
+    },
+    {
+      "id": "english.jieli5b-holiday-correct-a-suggested-activity-with-the-travellers-own-record.r397-g5d-basic",
+      "topic": "english.jieli5b-holiday-correct-a-suggested-activity-with-the-travellers-own-record",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "Did you go boating? 你没划船，去钓鱼了。选完整回答。",
+      "options": [
+        "Yes, I did. I went fishing.",
+        "No, I didn’t. I went fishing.",
+        "No, I didn’t. I went boating.",
+        "I like boats."
+      ],
+      "hint": "先回应划船，再说实际活动。",
+      "feedback": "没划船先用 No，后面补充 went fishing。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-holiday-correct-a-suggested-activity-with-the-travellers-own-record.r397-g5d-transfer",
+      "topic": "english.jieli5b-holiday-correct-a-suggested-activity-with-the-travellers-own-record",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "朋友问 Did you buy a kite? 你只买了一本书。哪句既回答提问又交代实际购买？",
+      "options": [
+        "No, I didn’t. I bought a book.",
+        "No, I didn’t. I made a kite.",
+        "Yes, I did. I bought a book.",
+        "Books are fun."
+      ],
+      "hint": "问题中的 kite 与买下的物品不一样。",
+      "feedback": "No 否定买风筝，a book 写清实际买了什么。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-holiday-distinguish-did-not-visit-from-a-claim-the-place-does-not-exist.r397-g5d-basic",
+      "topic": "english.jieli5b-holiday-distinguish-did-not-visit-from-a-claim-the-place-does-not-exist",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "I’ve never been to Green Park. 说话人确认了什么？",
+      "options": [
+        "所有同学都没去过",
+        "自己没去过那里",
+        "公园关门了",
+        "那里没有公园"
+      ],
+      "hint": "注意主语 I。",
+      "feedback": "never been to 只报告个人经历。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-holiday-distinguish-did-not-visit-from-a-claim-the-place-does-not-exist.r397-g5d-transfer",
+      "topic": "english.jieli5b-holiday-distinguish-did-not-visit-from-a-claim-the-place-does-not-exist",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "Mia says, “I haven’t visited the town library.” 同伴想写 There is no library in town. 怎样改才有依据？",
+      "options": [
+        "The library is gone.",
+        "There are two libraries.",
+        "Mia hasn’t been to the town library.",
+        "Nobody has visited the library."
+      ],
+      "hint": "只保留 Mia 讲过的内容。",
+      "feedback": "Mia 说的是自己未去过，无法推出图书馆不存在。",
+      "correct": 2
+    },
+    {
+      "id": "english.jieli5b-holiday-explain-a-characters-kindness-with-a-seen-action-instead-of-a-label.r397-g5d-basic",
+      "topic": "english.jieli5b-holiday-explain-a-characters-kindness-with-a-seen-action-instead-of-a-label",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "I gave Ben half my apple. Ben gave me some bread. 哪个评价有双向行动作证？",
+      "options": [
+        "We shared our food.",
+        "Ben ate everything.",
+        "I gave Ben nothing.",
+        "We sold our lunch."
+      ],
+      "hint": "找双方各给了什么。",
+      "feedback": "一个人分苹果，另一个分面包，体现互相分享。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-holiday-explain-a-characters-kindness-with-a-seen-action-instead-of-a-label.r397-g5d-transfer",
+      "topic": "english.jieli5b-holiday-explain-a-characters-kindness-with-a-seen-action-instead-of-a-label",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "记录只有 Amy shared her pencils with Jo. 要支持 They shared things with each other，补哪句最有用？",
+      "options": [
+        "Jo lent Amy an eraser.",
+        "Amy gave Jo another pencil.",
+        "Jo smiled.",
+        "Amy bought more pencils."
+      ],
+      "hint": "还缺从 Jo 到 Amy 的行动。",
+      "feedback": "Jo 把橡皮借给 Amy，两个方向都有具体例子。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-holiday-fill-two-people-at-the-same-destination-without-sharing-activity-cells.r397-g5d-basic",
+      "topic": "english.jieli5b-holiday-fill-two-people-at-the-same-destination-without-sharing-activity-cells",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "Trip log: June — zoo, drew bears. Ali — zoo, watched birds. 谁画了熊？",
+      "options": [
+        "Ali",
+        "Neither",
+        "June",
+        "Both"
+      ],
+      "hint": "两人地点相同，找动作栏。",
+      "feedback": "drew bears 在 June 的记录里。",
+      "correct": 2
+    },
+    {
+      "id": "english.jieli5b-holiday-fill-two-people-at-the-same-destination-without-sharing-activity-cells.r397-g5d-transfer",
+      "topic": "english.jieli5b-holiday-fill-two-people-at-the-same-destination-without-sharing-activity-cells",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "Pat: beach, read. Sam: beach, swam. Jo: park, read. 哪个同学在海边读书？",
+      "options": [
+        "Pat",
+        "Sam and Jo",
+        "Sam",
+        "Jo"
+      ],
+      "hint": "同一行必须同时有 beach 和 read。",
+      "feedback": "Sam 地点相符但在游泳，Jo 在公园，只有 Pat 符合两项。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-holiday-read-a-song-comparison-as-a-description-not-as-a-new-object.r397-g5d-basic",
+      "topic": "english.jieli5b-holiday-read-a-song-comparison-as-a-description-not-as-a-new-object",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "Two clouds like sheep float by. 歌谣明确说有几只真羊经过？",
+      "options": [
+        "没有明确提到真羊",
+        "两只",
+        "一只",
+        "四只"
+      ],
+      "hint": "like 在这里表示像。",
+      "feedback": "歌谣写两朵云，sheep 只是用来比喻外形。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-holiday-read-a-song-comparison-as-a-description-not-as-a-new-object.r397-g5d-transfer",
+      "topic": "english.jieli5b-holiday-read-a-song-comparison-as-a-description-not-as-a-new-object",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "Three boats like leaves dance on the lake. 画面必须按数字画出的是什么？",
+      "options": [
+        "Three boats",
+        "Three boats and three real leaves",
+        "Six boats",
+        "Three leaves"
+      ],
+      "hint": "找紧接 Three 的词。",
+      "feedback": "three 数的是小船，like leaves 形容小船的样子。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-holiday-update-a-character-inventory-after-each-explicit-gift.r397-g5d-basic",
+      "topic": "english.jieli5b-holiday-update-a-character-inventory-after-each-explicit-gift",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "I had eight cards. I gave two to Ann and one to Dan. How many are left?",
+      "options": [
+        "Eleven",
+        "Six",
+        "Seven",
+        "Five"
+      ],
+      "hint": "两次给出去都要扣除。",
+      "feedback": "先剩六张，再给一张，剩五张。",
+      "correct": 3
+    },
+    {
+      "id": "english.jieli5b-holiday-update-a-character-inventory-after-each-explicit-gift.r397-g5d-transfer",
+      "topic": "english.jieli5b-holiday-update-a-character-inventory-after-each-explicit-gift",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "Leo had six apples. He gave two away. Mum gave him three more. Then he ate one. 最后还剩几个？",
+      "options": [
+        "Two",
+        "Seven",
+        "Six",
+        "Four"
+      ],
+      "hint": "看清第二次是谁给谁。",
+      "feedback": "先剩4个，再得到3个，吃掉1个后还剩6个。",
+      "correct": 2
+    },
+    {
+      "id": "english.jieli5b-lex-check-close-closet-and-clothes-by-the-role-in-the-sentence.r397-g5d-basic",
+      "topic": "english.jieli5b-lex-check-close-closet-and-clothes-by-the-role-in-the-sentence",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "Please ___ the door. 哪个词能表示关门的动作？",
+      "options": [
+        "clock",
+        "close",
+        "closet",
+        "clothes"
+      ],
+      "hint": "空格要填动词。",
+      "feedback": "close 在这里是关上，closet 是衣橱，clothes 是衣物。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-lex-check-close-closet-and-clothes-by-the-role-in-the-sentence.r397-g5d-transfer",
+      "topic": "english.jieli5b-lex-check-close-closet-and-clothes-by-the-role-in-the-sentence",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "Put the ___ in the ___, then close the door. 要表达把衣物放进衣橱，依次选什么？",
+      "options": [
+        "close, closet",
+        "clothes, closet",
+        "clothes, close",
+        "closet, clothes"
+      ],
+      "hint": "先填被放进去的物品，再填收纳处。",
+      "feedback": "clothes 指衣物，放入 closet，最后 close 表示关门。",
+      "correct": 1
+    },
+    {
+      "id": "english.jieli5b-lex-check-whether-farm-names-a-place-or-far-describes-its-distance.r397-g5d-basic",
+      "topic": "english.jieli5b-lex-check-whether-farm-names-a-place-or-far-describes-its-distance",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "The zoo is ___ from my home. 要说很远，选哪个词？",
+      "options": [
+        "far",
+        "fan",
+        "farmer",
+        "farm"
+      ],
+      "hint": "这里说明距离。",
+      "feedback": "far from 表示离某处远。",
+      "correct": 0
+    },
+    {
+      "id": "english.jieli5b-lex-check-whether-farm-names-a-place-or-far-describes-its-distance.r397-g5d-transfer",
+      "topic": "english.jieli5b-lex-check-whether-farm-names-a-place-or-far-describes-its-distance",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "The ___ is not ___ from school. 想说农场离学校不远，依次填什么？",
+      "options": [
+        "far, far",
+        "farm, farm",
+        "farm, far",
+        "far, farm"
+      ],
+      "hint": "第一空命名地点，第二空说距离。",
+      "feedback": "farm 是农场，not far from 是离某地不远。",
+      "correct": 2
+    },
+    {
+      "id": "english.jieli5b-lex-choose-by-the-way-or-on-the-way-home-from-the-function-of-the-sentence.r397-g5d-basic",
+      "topic": "english.jieli5b-lex-choose-by-the-way-or-on-the-way-home-from-the-function-of-the-sentence",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "We saw a rainbow ___ home. 想说在回家的路上，选哪项？",
+      "options": [
+        "all the day",
+        "by the home",
+        "on the way",
+        "by the way"
+      ],
+      "hint": "后面是目的地 home。",
+      "feedback": "on the way home 表示回家途中。",
+      "correct": 2
+    },
+    {
+      "id": "english.jieli5b-lex-choose-by-the-way-or-on-the-way-home-from-the-function-of-the-sentence.r397-g5d-transfer",
+      "topic": "english.jieli5b-lex-choose-by-the-way-or-on-the-way-home-from-the-function-of-the-sentence",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "We talked about sports. “___, is your birthday tomorrow?” 说话人顺便问另一件事，选哪项？",
+      "options": [
+        "On the way home",
+        "In the car",
+        "At the park",
+        "By the way"
+      ],
+      "hint": "注意话题从运动转到生日。",
+      "feedback": "By the way 用来顺便提起另一件事。",
+      "correct": 3
     }
   ]
 }
