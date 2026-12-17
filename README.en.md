@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R618 · Reading historical evidence in the five-four system
+
+Pair R618 with R606 practice. The 87 new history links include sorting evidence by theater of war before assessing the scope of a turning point. Under the R616 school schedule, all 784 history placements now offer both branches, resolving 90 gaps from R617.
+
+Across nine subjects, 21,947 of 22,064 five-four placements have both branches. Filter either step count for zero in `routes/five-four/placements.csv` to locate the remaining 60 geography, 33 biology and 24 chemistry entries. These counts cover registered practice only.
+
 ## R617 · Within-subject review for five-four placements
 
 Use R617 with R606 practice. The graph adds 83 links within history (43), English (15), mathematics (13) and Chinese (12). For example, learners interpret finds at Zhoukoudian before citing the evidence on an exhibit label. The graph now has 30,389 within-subject and 18,790 cross-subject links.

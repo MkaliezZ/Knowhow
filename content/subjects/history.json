@@ -89427,6 +89427,528 @@
   ],
   "links": [
     {
+      "prerequisite": "history.arab-empire-expansion-and-regional-government",
+      "unlocks": "history.africa-map-date",
+      "strength": "helpful",
+      "reason": "比较分期疆域图时先对齐图例与年代，再看非洲同一地区的政区名称和边界如何改变，不把底图配色差异当成政权变化。"
+    },
+    {
+      "prerequisite": "history.bandung-conference-and-common-ground",
+      "unlocks": "history.bandung-parties",
+      "strength": "helpful",
+      "reason": "从亚非会议发言中提取与会各方关注的问题，再与联合公报比对，才能说明来自不同地区的代表为何能够共同讨论合作。"
+    },
+    {
+      "prerequisite": "history.bandung-conference-and-common-ground",
+      "unlocks": "history.bandung-voices",
+      "strength": "helpful",
+      "reason": "把会议发言中的不同意见和公报中的共同主张分开摘录，用具体议题说明求同并不意味着分歧消失。"
+    },
+    {
+      "prerequisite": "history.timeline-span",
+      "unlocks": "history.bric-chronology",
+      "strength": "helpful",
+      "reason": "沿用国际组织年表按事件分类的办法，把金砖概念首次提出和领导人首次会晤写入不同栏，避免把名称出现当成会议召开。"
+    },
+    {
+      "prerequisite": "history.roman-division-western-fall-and-eastern-continuity",
+      "unlocks": "history.byzantium-crises-1204-and-1453-timeline",
+      "strength": "helpful",
+      "reason": "先在罗马帝国分裂的年表上追踪东部政权，再把两次危机各自的攻占者和后续政权变化配回对应年份。"
+    },
+    {
+      "prerequisite": "history.distinguish-a-charity-emblem-and-program-launch-from-school-return-results",
+      "unlocks": "history.check-a-supply-base-and-market-arrival-with-separate-evidence-in-reform-history",
+      "strength": "helpful",
+      "reason": "像分别核对项目发起和实际受益记录一样，把副食品生产基地的建设资料与市场到货单分开，后者才能直接核对送到市场的数量。"
+    },
+    {
+      "prerequisite": "history.urban-reform-1984-and-coastal-opening-expansion",
+      "unlocks": "history.classify-pudong-construction-evidence-by-stated-function-before-adding-site-counts",
+      "strength": "helpful",
+      "reason": "先区别城市改革举措和沿海开放范围，再按浦东项目实际承担的功能归类，兼有多种功能的项目保留多个标签并注明依据。"
+    },
+    {
+      "prerequisite": "history.compare-historical-output-totals-and-per-capita-indicators-using-population",
+      "unlocks": "history.compare-family-transport-changes-with-representative-period-records",
+      "strength": "helpful",
+      "reason": "先确定用车统计的地区、年份和人口基数，再用家庭照片补充一个出行实例，不能把某一家有车当作当地普及率。"
+    },
+    {
+      "prerequisite": "history.tang-dance-tradition",
+      "unlocks": "history.compare-greek-drama-source-material-and-civic-occasion",
+      "strength": "helpful",
+      "reason": "介绍唐代乐舞时要区分传说和画面出处。研究戏剧时也要分别查剧本所写的故事和演出记录里的地点、观众，不能从剧情推出实际演出场合。"
+    },
+    {
+      "prerequisite": "history.distinguish-inspection-records-from-local-direct-administration-in-han-sources",
+      "unlocks": "history.compare-roman-republic-named-offices-with-recorded-authorities",
+      "strength": "helpful",
+      "reason": "官名可以帮助查找职务，实际权限还要看任命文书或办事记录。用巡察与直接施政的区别检查名录能否证明某人有权决策。"
+    },
+    {
+      "prerequisite": "history.china-the-eastern-theater-and-allied-cooperation",
+      "unlocks": "history.declaration-by-united-nations-1942-and-allied-cooperation",
+      "strength": "helpful",
+      "reason": "先把各地战场放在同一时间框架内，再核对宣言的签署国与共同承诺，分清各国分别作战和正式结盟的证据。"
+    },
+    {
+      "prerequisite": "history.trace-international-support-before-association",
+      "unlocks": "history.declaration-members",
+      "strength": "helpful",
+      "reason": "国家之间可以在组织成立前已有合作。先用成立宣言确定组织起点，再用后续会议和项目记录检验合作怎样展开。"
+    },
+    {
+      "prerequisite": "history.separate-industrial-technical-dates-from-social-indicators-in-a-unit-overview",
+      "unlocks": "history.distinguish-application-and-invention-dates",
+      "strength": "helpful",
+      "reason": "编工业革命年表时把动力用于生产和机车完成试车分别写成动作，不能让同一种动力的两次应用共享一个发明日期。"
+    },
+    {
+      "prerequisite": "history.silk-road-two-way",
+      "unlocks": "history.distinguish-arrival-from-appointed-envoy-in-roman-contact-records",
+      "strength": "helpful",
+      "reason": "从往来材料判断旅行方向后，还要查委派者和任务，不能仅凭某人到访过一地就认定他是官方使者。"
+    },
+    {
+      "prerequisite": "history.separate-a-reform-decision-problem-statement-from-observed-efficiency-results",
+      "unlocks": "history.distinguish-enterprise-autonomy-from-worker-pay-by-linking-two-dated-records",
+      "strength": "helpful",
+      "reason": "改革文件说明企业可以决定哪些事，职工收入是否随之改变要另查工资记录。把授权条文和结果数据分栏才便于核对。"
+    },
+    {
+      "prerequisite": "history.separate-song-composition-and-public-naming",
+      "unlocks": "history.distinguish-musical-dedication-changes-from-listener-reception-records",
+      "strength": "helpful",
+      "reason": "先区分作品创作与后来传播的资料，再分别查题署修改的版本和同时代听众的评论，不能从改题推定听众反应。"
+    },
+    {
+      "prerequisite": "history.russian-territorial-expansion-through-treaties",
+      "unlocks": "history.distinguish-occupation-marking-from-later-treaty-scope-on-an-ili-map",
+      "strength": "helpful",
+      "reason": "核对分区地图所示年代后，再查交涉文书中的处置条款。伊犁一度被占的范围不能直接当作交涉后的边界。"
+    },
+    {
+      "prerequisite": "history.tang-frontier-institutions-and-regional-contacts",
+      "unlocks": "history.distinguish-poetic-mourning-and-travel-account",
+      "strength": "helpful",
+      "reason": "用地图定位唐代往来路线后，分别查诗歌中的送别场景与行程记录中的实际到达地点，不能让诗意代替行程。"
+    },
+    {
+      "prerequisite": "history.distinguish-yumen-pass-site-evidence-from-a-later-image-of-a-journey",
+      "unlocks": "history.distinguish-sculptures-pose-from-an-athletic-rulebook",
+      "strength": "helpful",
+      "reason": "图像中的出使场景与地点实证回答不同问题。同样，运动员雕塑可以用来观察动作表现，竞赛规则仍需查文字记载。"
+    },
+    {
+      "prerequisite": "history.china-modern-ledger-legacy",
+      "unlocks": "history.egyptian-wafd-1919-and-conditional-independence-1922",
+      "strength": "helpful",
+      "reason": "用不同证据说明政治变化的成果和局限。阅读英国关于埃及的声明时，把承认的独立地位和仍保留的事项分别摘出。"
+    },
+    {
+      "prerequisite": "history.yuan-canal-and-sea-lines-separate-new-segments-from-the-network",
+      "unlocks": "history.eight-lower-distinguish-dated-high-speed-rail-coverage-from-a-train-photo",
+      "strength": "helpful",
+      "reason": "先用交通图追踪线路连接的地点，再把动车照片当作车辆实例。照片能展示车型，却不能替代全国铁路分布图。"
+    },
+    {
+      "prerequisite": "history.china-modern-ledger-loss",
+      "unlocks": "history.eight-lower-give-a-heritage-list-count-its-date-and-enrolment-category",
+      "strength": "helpful",
+      "reason": "统计文化遗产前先确认名录收录哪一类对象、截至何时，再报出数量，避免把不同类别或不同日期的数字混用。"
+    },
+    {
+      "prerequisite": "history.build-historical-chronologies-with-parallel-strands",
+      "unlocks": "history.eight-lower-index-launch-opening-and-return-as-separate-civil-space-milestones",
+      "strength": "helpful",
+      "reason": "给航天与导航档案逐行填写时间、事件动词和来源，同一项目的发射与开通、着陆与返回需要各自的日期依据。"
+    },
+    {
+      "prerequisite": "history.china-modern-ledger-site",
+      "unlocks": "history.eight-lower-keep-a-place-renaming-date-separate-from-the-date-of-a-photograph",
+      "strength": "helpful",
+      "reason": "先看照片是当年拍摄还是后来重访，再查地名变更记录，图注采用的新地名不一定能确定照片的拍摄年份。"
+    },
+    {
+      "prerequisite": "history.separate-a-school-commemorative-calendar-from-enrollment-and-local-delivery-records",
+      "unlocks": "history.eight-lower-match-school-inquiry-questions-to-period-appropriate-record-types",
+      "strength": "helpful",
+      "reason": "研究教育变化时，学校名册适合核对入学人数，亲历叙述适合说明个人体验。先把问题写清楚再选档案或访谈。"
+    },
+    {
+      "prerequisite": "history.check-silver-dollar-and-tael-units-before-comparing-treaty-indemnities",
+      "unlocks": "history.eight-lower-normalize-historical-record-units-using-a-documented-period-factor",
+      "strength": "helpful",
+      "reason": "比较以不同名称记录的量时，像核对银元和银两一样先查换算依据，再确认时段和统计对象相同才计算差值。"
+    },
+    {
+      "prerequisite": "history.timeline-span",
+      "unlocks": "history.europe-names",
+      "strength": "helpful",
+      "reason": "给国际组织年表增加当时使用的正式名称，把欧共体与欧盟对应到各自的成立节点，避免把后来的名称提前使用。"
+    },
+    {
+      "prerequisite": "history.timeline-span",
+      "unlocks": "history.g20-level-and-foundation",
+      "strength": "helpful",
+      "reason": "把组织成立和加入分栏的办法也适用于会议层级变化。二十国集团成立与首次领导人峰会应按两个事件查年。"
+    },
+    {
+      "prerequisite": "history.defensive-period-and-student-peace-movement",
+      "unlocks": "history.gandhi-1920-noncooperation-and-indian-mass-participation",
+      "strength": "helpful",
+      "reason": "把运动倡议、群众参与和后续变化分栏，分别找出号召、实际行动及暂停的依据，不用倡议文字代替参与记录。"
+    },
+    {
+      "prerequisite": "history.brics-name-record",
+      "unlocks": "history.group-name-headcount",
+      "strength": "helpful",
+      "reason": "核对成立时使用的组织名称后，再按年份查成员名册，七十七国集团的名称不能直接当作后来任一年的成员数。"
+    },
+    {
+      "prerequisite": "history.trace-historical-developments-across-periods",
+      "unlocks": "history.historical-analogy",
+      "strength": "helpful",
+      "reason": "跨时期比较先把共同问题写成一句问话，再分别列出当时的条件，防止因现象相似就推断两者有相同原因。"
+    },
+    {
+      "prerequisite": "history.declaration-of-rights-and-active-citizenship-1791",
+      "unlocks": "history.homestead-act-1862-land-claims-and-competing-interests",
+      "strength": "helpful",
+      "reason": "区分权利原则和实际门槛后，再把宅地法条文拆成谁能申请、满足什么条件才能取得土地两栏，实际影响还要另查执行材料。"
+    },
+    {
+      "prerequisite": "history.two-world-wars-comparable-outcomes-and-civilian-costs",
+      "unlocks": "history.india-burden",
+      "strength": "helpful",
+      "reason": "用同一套指标比较战争代价时，分别列出印度承担的人员、物资与经费，保留各自单位，不把人数和金额合成一个总数。"
+    },
+    {
+      "prerequisite": "history.separate-a-capital-city-renaming-date-from-government-relocation",
+      "unlocks": "history.india-government-transfer-1858-and-colonial-continuity",
+      "strength": "helpful",
+      "reason": "在政权变动年表中写明谁从谁手中接管。英国政府接管印度与印度取得独立的权力转移方向不同，不能合并为一次交接。"
+    },
+    {
+      "prerequisite": "history.compare-farm-household-and-cultivated-land-shares-before-land-reform",
+      "unlocks": "history.interpret-jiangnan-bureau-overhead-share-with-its-denominator-and-peak",
+      "strength": "helpful",
+      "reason": "先问比例以哪笔总经费为分母，再分别标记大致占比和最高占比，不能把某个时期的峰值写作常年水平。"
+    },
+    {
+      "prerequisite": "history.colonial-rivalry-and-changing-overseas-control",
+      "unlocks": "history.italian-fascism-and-ethiopia-invasion",
+      "strength": "helpful",
+      "reason": "分期地图先定位扩张区域，再将意大利政权文件与非洲当地记录对读，分清扩张方的说法和当地遭遇。"
+    },
+    {
+      "prerequisite": "history.china-modern-ledger-starts",
+      "unlocks": "history.label-regional-and-world-war-milestones-by-the-scale-of-the-event-being-dated",
+      "strength": "helpful",
+      "reason": "先确定中国局部抗战和全民族抗战各自的起点，再另列世界大战全面爆发的节点，时间轴上每一项都要标出事件范围。"
+    },
+    {
+      "prerequisite": "history.compare-song-yuan-trading-partner-counts-without-inferring-trade-value",
+      "unlocks": "history.limit-global-trade-inferences-from-a-single-household-account",
+      "strength": "helpful",
+      "reason": "从一户购物单中的产地和销售地可以识别跨国联系，正如伙伴数量只能说明贸易范围，个别订单不能代表全国贸易总额。"
+    },
+    {
+      "prerequisite": "history.autonomous-regions-map-and-development-evidence",
+      "unlocks": "history.local-memory",
+      "strength": "helpful",
+      "reason": "把长辈回忆中的地点和时段标在分期地图上，再用同地的环境记录复核，避免把不同地点的景象当成前后变化。"
+    },
+    {
+      "prerequisite": "history.brics-name-record",
+      "unlocks": "history.lookup-organization",
+      "strength": "helpful",
+      "reason": "按当时文献核对译名后，给续表增列对象类别。组织可以长期存在，一次会议则有具体会期，二者不能按相近名称合并。"
+    },
+    {
+      "prerequisite": "history.atlantic-forced-migration-and-plantation-economy",
+      "unlocks": "history.market-motive",
+      "strength": "helpful",
+      "reason": "沿贸易箭头核对货物的种类和方向，再从生产者角度分开原料从哪里来、成品卖到哪里去。"
+    },
+    {
+      "prerequisite": "history.beiyang-warlord-factions-and-regional-power",
+      "unlocks": "history.nanjing-government-constituency-and-territorial-claim",
+      "strength": "helpful",
+      "reason": "从军阀分化图辨认控制范围变化，可以说明形式上统一涉及哪些地区。判断南京国民政府的政治性质还须另查政策及社会基础。"
+    },
+    {
+      "prerequisite": "history.social-records-province-proposal",
+      "unlocks": "history.nine-upper-check-whether-a-students-foreign-learning-proposal-was-taken-up",
+      "strength": "helpful",
+      "reason": "先给惠日等人的建议标出提出者和时间，再像核查建省建议一样追查实施记录，不能把提出方案当作已被采用。"
+    },
+    {
+      "prerequisite": "history.song-economy-map-read-city-points-crop-areas-and-product-symbols",
+      "unlocks": "history.nine-upper-read-a-medieval-town-dot-as-a-location-before-using-population-evidence",
+      "strength": "helpful",
+      "reason": "区分城市点与区域底色后，再查图例是否用符号大小表示人口。等大的城市点只标位置时不能用来排列人口多少。"
+    },
+    {
+      "prerequisite": "history.distinguish-yumen-pass-site-evidence-from-a-later-image-of-a-journey",
+      "unlocks": "history.nine-upper-read-the-mali-gold-symbol-as-a-mapmakers-choice-not-a-quantity-table",
+      "strength": "helpful",
+      "reason": "先把地图中的地点信息与人物图像分开，再看制图者怎样用手持金块的形象表现曼萨·穆萨，不能据此计算当地黄金产量。"
+    },
+    {
+      "prerequisite": "history.athenian-citizenship-and-participation-limits",
+      "unlocks": "history.nine-upper-separate-a-citizenship-claim-from-a-jury-finding-in-one-city-case",
+      "strength": "helpful",
+      "reason": "把公民资格与参加议事的记录分开后，再读西蒙个案，分别标注本人主张、陪审认定和判决适用对象。"
+    },
+    {
+      "prerequisite": "history.distinguish-economic-agreement-policies-and-observed-local-uptake",
+      "unlocks": "history.panama-canal-1977-treaties-and-1999-transfer",
+      "strength": "helpful",
+      "reason": "对照协议安排与实际管理记录，把巴拿马运河签约、过渡管理、正式移交分成三个节点，各查对应文件。"
+    },
+    {
+      "prerequisite": "history.zheng-return-envoys",
+      "unlocks": "history.parade-country-participant",
+      "strength": "helpful",
+      "reason": "先给使团数字标明单位，再把同一办法用于国际交流材料。来自几个国家和共有多少人参加是两个统计问题。"
+    },
+    {
+      "prerequisite": "history.zheng-return-envoys",
+      "unlocks": "history.paris-participants-count",
+      "strength": "helpful",
+      "reason": "先从会议注释找出计数单位和纳入范围，再比较两种参会数字，避免把统计口径不同误判为一方抄错。"
+    },
+    {
+      "prerequisite": "history.early-republic-marriage-law-and-equal-rights",
+      "unlocks": "history.participation-evidence",
+      "strength": "helpful",
+      "reason": "把法律规定和实际参与分开核对。女性参政个案可以证明某人在某时参加了政治活动，还不能代表所有女性的实际处境。"
+    },
+    {
+      "prerequisite": "history.chongqing-negotiations-and-october-tenth-agreement",
+      "unlocks": "history.peace-trend",
+      "strength": "helpful",
+      "reason": "和平谈判记录证明有人作出努力，却不能证明所有冲突已经结束。检验绝对化判断时要在指定时段和地域内寻找反例。"
+    },
+    {
+      "prerequisite": "history.archaeology-exhibit-evidence-chain",
+      "unlocks": "history.pep9-early-civilization-compare-grave-groups-under-similar-recording-conditions",
+      "strength": "helpful",
+      "reason": "把每座墓的年代、地点和随葬品分别登记，再选择发掘条件相近的墓葬比较，不能把记录详略直接解释为随葬差异。"
+    },
+    {
+      "prerequisite": "history.arabic-numerals-and-papermaking-as-exchange-cases",
+      "unlocks": "history.pep9-early-civilization-keep-two-usefully-concurrent-regional-timelines",
+      "strength": "helpful",
+      "reason": "分开文化起源、传播和当地采用后，把多个文明的时间线并排。若要从先后关系推到传播，还须找到接触途径。"
+    },
+    {
+      "prerequisite": "history.archaeology-exhibit-evidence-chain",
+      "unlocks": "history.pep9-early-civilization-link-a-fossil-claim-to-a-studied-bone",
+      "strength": "helpful",
+      "reason": "给化石做展签时，把发现日期与标本年代分开，再注明骨骼的哪一处特征支持哪一个判断。"
+    },
+    {
+      "prerequisite": "history.song-economy-map-read-city-points-crop-areas-and-product-symbols",
+      "unlocks": "history.pep9-early-civilization-read-covered-regions-and-species-in-farming-map",
+      "strength": "helpful",
+      "reason": "把分布图里的区域底色和具体物种标记分别对回图例，某处没有图标时先看图上是否收录该类信息。"
+    },
+    {
+      "prerequisite": "history.compare-ceramic-storage-and-habitation-evidence",
+      "unlocks": "history.pep9-early-civilization-separate-pyramid-construction-date-from-later-ruler-title",
+      "strength": "helpful",
+      "reason": "史书的编订年代不能直接代替所记事件年代。给古埃及陵墓写展签时，也要分开陵墓建造年代和后人使用某个称号的年代。"
+    },
+    {
+      "prerequisite": "history.china-modern-ledger-dated-counts",
+      "unlocks": "history.poverty-alleviation-outcome-and-threshold-interpretation",
+      "strength": "helpful",
+      "reason": "给脱贫数字补上截止时点、统计对象和采用的标准，再说明截至2020年底的攻坚结果，避免扩大到其他口径。"
+    },
+    {
+      "prerequisite": "history.armistice-caption",
+      "unlocks": "history.poverty-visit-caption",
+      "strength": "helpful",
+      "reason": "像用签字照片核对事件一样，逐项检查图注中的时间、地点、人物和动作，避免把村庄座谈和大会报告的照片互换。"
+    },
+    {
+      "prerequisite": "history.autonomous-regions-map-and-development-evidence",
+      "unlocks": "history.power-transfer-records",
+      "strength": "helpful",
+      "reason": "把地方材料中的工程起点、终点分别落到地图上，再用输送方向核对送出地区与接收地区各自承担的作用。"
+    },
+    {
+      "prerequisite": "history.compare-historical-output-totals-and-per-capita-indicators-using-population",
+      "unlocks": "history.pressure-scale",
+      "strength": "helpful",
+      "reason": "先对齐人口与资源总量的统计年份，再计算每人的平均量，才能解释人口和人均资源的变化方向为什么可能不同。"
+    },
+    {
+      "prerequisite": "history.distinguish-economic-agreement-policies-and-observed-local-uptake",
+      "unlocks": "history.read-a-business-license-for-registered-status-before-checking-actual-business",
+      "strength": "helpful",
+      "reason": "登记文件与实际使用记录的区别也适用于营业执照。执照可核对登记范围，实际经营情况还要查交易或营业记录。"
+    },
+    {
+      "prerequisite": "history.compare-industrial-starting-points-using-the-years-in-each-table-heading",
+      "unlocks": "history.read-current-price-and-poverty-standard-notes-on-the-1978-2012-living-standards-chart",
+      "strength": "helpful",
+      "reason": "读生活水平图时先核对表头的年份和现价口径，再查扶贫标准的注记，不能把现价金额变化直接解释成购买力变化。"
+    },
+    {
+      "prerequisite": "history.check-silver-dollar-and-tael-units-before-comparing-treaty-indemnities",
+      "unlocks": "history.read-roman-festival-days-without-inventing-public-expense",
+      "strength": "helpful",
+      "reason": "比较公共开支需要可比的金额和计算范围。节庆持续天数只能说明时长，缺少经费账目时不能推算实际开支。"
+    },
+    {
+      "prerequisite": "history.separate-a-school-commemorative-calendar-from-enrollment-and-local-delivery-records",
+      "unlocks": "history.regional-development-and-science-strategy-at-century-turn",
+      "strength": "helpful",
+      "reason": "把教育政策和地方实施记录分开，再分别给科教兴国和西部大开发列出目标及对应的政策文件，避免用个别学校的情况概括两项战略。"
+    },
+    {
+      "prerequisite": "history.russian-february-revolution-and-dual-power",
+      "unlocks": "history.revolution-reach",
+      "strength": "helpful",
+      "reason": "先用政权变动资料写清俄国国内发生了什么，再为其他国家的反应另拟小标题，区分国内变化与国际影响。"
+    },
+    {
+      "prerequisite": "history.self-strengthening-education-and-new-services",
+      "unlocks": "history.trace-imperial-university-reopening-and-distinguish-its-successor-branches",
+      "strength": "helpful",
+      "reason": "先用洋务时期的办学和译书材料辨认人才培养目标，再查大学堂的沿革记录，区分学校复办、增设学科和另立分支各有何证据。"
+    },
+    {
+      "prerequisite": "history.daqing-oil-and-industrial-supply-networks",
+      "unlocks": "history.separate-a-technology-education-argument-from-evidence-that-an-industry-adopted-it",
+      "strength": "helpful",
+      "reason": "从单个项目走向行业判断需要补查其他单位的记录。说明科技教育成果被采用时，也要找出实际使用者及使用范围。"
+    },
+    {
+      "prerequisite": "history.build-historical-chronologies-with-parallel-strands",
+      "unlocks": "history.separate-prize-fund-creation-first-award-and-later-prize-categories",
+      "strength": "helpful",
+      "reason": "科学文化年表中为奖项设立、第一次颁发和后来增设类别分别配上来源，不能把今天的全部类别写入创设之年。"
+    },
+    {
+      "prerequisite": "history.tang-dance-tradition",
+      "unlocks": "history.separate-what-a-prehistoric-painting-shows-from-claims-about-its-makers",
+      "strength": "helpful",
+      "reason": "先说清史前绘画中能直接看到的形象，再给作者意图的解释标明推测依据，不把画面内容和创作动机混为一谈。"
+    },
+    {
+      "prerequisite": "history.separate-a-global-downturn-period-from-claims-about-when-local-conditions-changed",
+      "unlocks": "history.social-support",
+      "strength": "helpful",
+      "reason": "给社会保障政策首次出现和战后覆盖范围扩大各列一栏，像核对危机发生和应对措施一样分别查找年份。"
+    },
+    {
+      "prerequisite": "history.soviet-peace-and-land-decrees-versus-implementation",
+      "unlocks": "history.distinguish-a-constitutional-milestone-from-implementation-and-evaluation-of-an-economic-model",
+      "strength": "helpful",
+      "reason": "把和平与土地文件同后续条约和地方执行材料分开后，再读1936年的制度文本，分别寻找制度规定、执行过程和实际效果的证据。"
+    },
+    {
+      "prerequisite": "history.textile-machinery-and-changing-production-bottlenecks",
+      "unlocks": "history.britains-early-industrialization-and-diffusion",
+      "strength": "helpful",
+      "reason": "先比较纺纱和织布先后提速怎样改变生产瓶颈，再结合动力与产业分布资料解释工业化的扩展，避免把整个进程归结为一台机器。"
+    },
+    {
+      "prerequisite": "history.use-labeled-years-to-read-an-unscaled-textbook-timeline",
+      "unlocks": "history.trace-medieval-city-university-time-lag",
+      "strength": "helpful",
+      "reason": "先按世纪标记确定每一段的大致年份范围，再比较西欧城市复兴与大学兴起的先后，不把世纪当作精确年份。"
+    },
+    {
+      "prerequisite": "history.separate-a-reform-decision-problem-statement-from-observed-efficiency-results",
+      "unlocks": "history.trace-the-1975-rectification-from-railways-to-industry-and-limit-the-output-claim",
+      "strength": "helpful",
+      "reason": "把1975年整顿推进的先后顺序和年度产值分栏，避免把全年汇总数字直接归因于年内某一项措施。"
+    },
+    {
+      "prerequisite": "history.shimonoseki-treaty-factory-and-territory",
+      "unlocks": "history.treaty-system",
+      "strength": "helpful",
+      "reason": "先从单份和约中找出具体义务，再将它放回战后各项条约的目录中，不能用一份和约代替整个条约体系。"
+    },
+    {
+      "prerequisite": "history.balanced-diplomacy-and-participation-in-world-forums",
+      "unlocks": "history.turn-century-milestones",
+      "strength": "helpful",
+      "reason": "从新世纪外交记录中辨认国际组织事项，另列同一时期的民生节点，不能因年份相近就归入同一政策主题。"
+    },
+    {
+      "prerequisite": "history.socialist-market-economy-target-and-institutions",
+      "unlocks": "history.twentieth-congress-chinese-modernization-and-two-step-plan",
+      "strength": "helpful",
+      "reason": "先分清文件中的目标与制度安排，再按二十大报告中的阶段表述核对两步走各自的时间范围和目标。"
+    },
+    {
+      "prerequisite": "history.sixteen-kingdoms-grouping",
+      "unlocks": "history.two-turns",
+      "strength": "helpful",
+      "reason": "先界定地区合称涉及哪些政权，再将东欧各国的变化与苏联解体分行标年，不能把区域性变化压成一个日期。"
+    },
+    {
+      "prerequisite": "history.timeline-span",
+      "unlocks": "history.un-date",
+      "strength": "helpful",
+      "reason": "年表中分别填写联合国筹建活动和正式成立的依据，再把成员国参加的节点另列，避免错用筹备会议的日期。"
+    },
+    {
+      "prerequisite": "history.cao-stage-historical-image",
+      "unlocks": "history.un-emblem",
+      "strength": "helpful",
+      "reason": "先看联合国徽记中地图画出了哪些空间信息，再结合组织说明解释橄榄枝的象征意义，不能按一般政区图读出成员名单。"
+    },
+    {
+      "prerequisite": "history.sort-postwar-sources-by-recovery-opposing-blocs-and-newly-independent-states",
+      "unlocks": "history.war-order-strands",
+      "strength": "helpful",
+      "reason": "把战后资料索引按主题拆开，国际组织与国际关系安排放在一栏，各国内部社会变化放在另一栏，再分别补上年份。"
+    },
+    {
+      "prerequisite": "history.anti-japanese-front-cooperation-and-society",
+      "unlocks": "history.war-role",
+      "strength": "helpful",
+      "reason": "先把战场作战和社会支援分开，再对照参战名单与华工记录，说明国家参战和个人承担劳务各需要什么证据。"
+    },
+    {
+      "prerequisite": "history.china-modern-ledger-salutation",
+      "unlocks": "history.welfare-image",
+      "strength": "helpful",
+      "reason": "研究制度执行要另找实践记录。读社会保障漫画时先辨认作者突出哪种作用或局限，再用实际覆盖资料检查能否推广。"
+    },
+    {
+      "prerequisite": "history.china-modern-ledger-foundation",
+      "unlocks": "history.write-short-historical-argument-with-source-and-limits",
+      "strength": "helpful",
+      "reason": "先把史料按要回答的问题分类，再为论证选一条可查出处的材料，写出材料怎样支持判断，避免只列史实不作解释。"
+    },
+    {
+      "prerequisite": "history.balanced-diplomacy-and-participation-in-world-forums",
+      "unlocks": "history.wto-mandate",
+      "strength": "helpful",
+      "reason": "核对全球合作资料时先找出议题和组织名称，再根据贸易规则或贸易争端等事项判断为何应查世界贸易组织的职能。"
+    },
+    {
+      "prerequisite": "history.china-the-eastern-theater-and-allied-cooperation",
+      "unlocks": "history.wwii-turning-points-by-front-and-outcome",
+      "strength": "helpful",
+      "reason": "沿多战场框架给三场战役分别标注战区，再对照各自战前和战后的局势，说明转折发生在哪个范围。"
+    },
+    {
+      "prerequisite": "history.winter-event-month-span",
+      "unlocks": "history.year-overlap",
+      "strength": "helpful",
+      "reason": "同一年发生的两件事仍可按月份进一步排序。把对象、地点和行动各填一栏，不能只凭同年就把两件事合成一件。"
+    },
+    {
       "prerequisite": "history.beijing-hominin-fire-evidence",
       "unlocks": "history.archaeology-exhibit-evidence-chain",
       "strength": "helpful",
