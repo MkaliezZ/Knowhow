@@ -6978,6 +6978,18 @@
   ],
   "links": [
     {
+      "prerequisite": "politics.distinguish-power-organ-and-department",
+      "unlocks": "politics.autonomous-area-and-common-state-system",
+      "strength": "helpful",
+      "reason": "先按机关名称和职能整理材料，再查设立依据，说明哪些信息能支持对民族区域自治的判断。"
+    },
+    {
+      "prerequisite": "politics.compare-output-per-labour-hour-and-labour-time-per-unit",
+      "unlocks": "politics.recognize-skilled-labour-contribution",
+      "strength": "helpful",
+      "reason": "先把工时和产量换成可比指标，再查返工率和质量记录，说明改进工艺的劳动贡献。"
+    },
+    {
       "prerequisite": "politics.opportunity-cost",
       "unlocks": "politics.comparative-advantage-time",
       "strength": "required",

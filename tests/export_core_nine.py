@@ -5,6 +5,8 @@ import itertools, sys, csv, io, zipfile
 from core_prompt_check import check_templates, check_text_key
 root = P(sys.argv[1]) / 'content'
 names = '语文 数学 英语 物理 化学 生物 历史 地理 道德与法治'.split()
+politics = {}
+political_questions = {}
 prompts = {}
 history_answers = {}
 english_answers = {}
@@ -19,6 +21,8 @@ for f in [root / 'curriculum.json', *sorted((root / 'subjects').glob('*.json'))]
     for x in d.get('topics', []):
         if x['subject'] in names:
             t[x['id']] = x
+        elif x['subject'] == '思想政治':
+            politics[x['id']] = x
     prompts.update({x['id']: x['prompt'] for x in d.get('questions', []) if 'prompt' in x})
     qt.update({x['id']: x['topic'] for x in d.get('questions', [])})
     for question in d.get('questions', []):
@@ -29,6 +33,8 @@ for f in [root / 'curriculum.json', *sorted((root / 'subjects').glob('*.json'))]
         if f.name == 'history.json' and question.get('type') == 'choice':
             history_answers[question['id']] = question['options'][question['correct']]
         if not question.get('preview'):
+            if question['topic'].startswith('politics.'):
+                political_questions[question['id']] = question
             diagnostic_modes[question['id']] = question.get('transfer', False)
         counts = previews if question.get('preview') else q
         counts[question['topic']] += 1
@@ -187,6 +193,101 @@ def practice_sources():
                           e.get('unit', ''), e['chapter'], e['location'], e.get('reference', ''), e.get('reader', '')]
 
 
+def senior_politics(table, selected):
+    """Keep supplemental material distinct from the core-nine counts."""
+    folder = 'politics/'
+    student = [['题号', '知识点编号', '任务', '题干', '选项或单位']]
+    teacher = [['题号', '知识点编号', '答案', '解析']]
+    pages = [['知识点编号', '知识点', '版本', '册次', '年级', '章节', '位置', '原页', '基础题', '迁移题']]
+    routes = [['起点编号', '起点年级', '分支', '步序', '上一步', '方向', '原始理由', '知识点编号',
+               '学科', '知识点', '选练年级', '基础题', '迁移题', '查题位置']]
+    def safe(text):
+        return "'" + text if text.startswith(('=', '+', '-', '@')) else text
+
+    for qid, item in sorted(political_questions.items()):
+        key = item['topic']
+        if key not in politics or qid not in diagnostic_modes:
+            raise ValueError(qid)
+        if item['type'] == 'choice':
+            choices = [f'{i}. {s}' for i, s in enumerate(item['options'], 1)]
+            options = ' / '.join(choices)
+            answer = choices[item['correct']]
+        elif item['type'] == 'number':
+            options = item.get('unit', '')
+            answer = str(item['value']) + options
+            if item.get('tolerance'):
+                answer += ' ± ' + str(item['tolerance'])
+        else:
+            raise ValueError(qid)
+        student.append([qid, key, '迁移' if diagnostic_modes[qid] else '基础', safe(item['prompt']), options])
+        teacher.append([qid, key, safe(answer), safe(item['feedback'])])
+
+    picks = {}
+    for key, topic in sorted(politics.items()):
+        for e in topic['editions']:
+            ids = e.get('diagnostic_questions', [])
+            if not ids or not has_page(e):
+                continue
+            pair = sorted(ids, key=diagnostic_modes.get)
+            if ([diagnostic_modes[q] for q in pair] != [False, True] or
+                    any(q not in political_questions or qt[q] != key for q in pair)):
+                raise ValueError(f'Invalid politics exercise pair: {key}')
+            grade = e.get('grade', topic['grade'])
+            pages.append([key, topic['title'], e['name'], e['volume'], grade, e['chapter'],
+                          e['location'], e['reference'], *pair])
+            if grade <= topic['grade']:
+                picks.setdefault(key, (grade, *pair))
+    if picks.keys() != politics.keys():
+        raise ValueError(f'Missing grade-ready politics practice: {politics.keys() - picks.keys()}')
+
+    adj = collections.defaultdict(set)
+    reasons = {}
+    nodes = {**t, **politics}
+    for link in links:
+        a, b = link['prerequisite'], link['unlocks']
+        if (a in politics or b in politics) and a in nodes and b in nodes:
+            adj[a].add(b)
+            adj[b].add(a)
+            reasons[a, b] = link['reason']
+    for start, topic in sorted(politics.items()):
+        grade = topic['grade']
+        def eligible(k):
+            return nodes[k]['grade'] <= grade and (k in politics or selected[k][3] <= grade)
+        local = sorted(k for k in adj[start] if k in politics and eligible(k))
+        queue = collections.deque([[start]])
+        seen = {start}
+        while queue:
+            path = queue.popleft()
+            if path[-1] in t:
+                break
+            for k in sorted(adj[path[-1]]):
+                if k not in seen and eligible(k):
+                    seen.add(k)
+                    queue.append(path + [k])
+        else:
+            raise ValueError(f'Missing politics crossing: {start}')
+        if not local:
+            raise ValueError(f'Missing politics peer: {start}')
+        for branch, chain in [('起点', [start]), ('同科', local[:1]), ('跨科', path[1:])]:
+            prev = '' if branch == '起点' else start
+            for pos, k in enumerate(chain, int(bool(prev))):
+                direction = reason = ''
+                if prev:
+                    forward = (prev, k) in reasons
+                    direction = '顺向' if forward else '逆向回溯'
+                    reason = reasons[prev, k] if forward else reasons[k, prev]
+                entry = nodes[k]
+                if k in politics:
+                    source, pick = 'politics/', picks[k]
+                else:
+                    source, pick = '九科练习包', (selected[k][3], *selected[k][8:10])
+                routes.append([start, grade, branch, pos, prev, direction, reason, k, entry['subject'],
+                               entry['title'], *pick, source])
+                prev = k
+    for name, rows in [('student', student), ('teacher', teacher), ('pages', pages), ('routes', routes)]:
+        table(folder + name + '.csv', rows)
+
+
 def catalog_review(table):
     """Inventory exact platform IDs, never infer a page match from a similar title."""
     source = root / 'textbooks/smartedu-core-493379552.csv'
@@ -197,7 +298,7 @@ def catalog_review(table):
         raise ValueError('Invalid SmartEdu 493379552 inventory')
     matches = collections.defaultdict(lambda: collections.defaultdict(set))
     pattern = re.compile(r'\b[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\b', re.I)
-    for key, topic in t.items():
+    for key, topic in itertools.chain(t.items(), politics.items()):
         for e in topic['editions']:
             links = ' '.join(e.get(field) or '' for field in ('reference', 'reader'))
             for uid in ids.intersection(pattern.findall(links.lower())):
@@ -1847,6 +1948,7 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     textbook_pages(table)
     chinese_lessons(table)
     selected = relation_practice(table)
+    senior_politics(table, selected)
     five_four_routes(table, selected)
     z.writestr('routes/five-four/README.txt', (
         '在 placements.csv 按版本、册次、单元选记录号，在 steps.csv 查同科和跨科分支。'

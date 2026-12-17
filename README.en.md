@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R647 · Senior politics supplement
+
+The R647 graph package includes 154 topics, 384 diagnostic questions and 182 page-based practice entries under `politics/`. Choose a starting topic and branch in `routes.csv`, then check references in `pages.csv`. Give students `student.csv` and keep `teacher.csv` for marking. Cross-subject endpoints use the R606 practice package. Two new grade 10 links connect topics within politics. Counts remain separate from the core nine.
+
+The national catalog check in `review/smartedu.csv` now includes politics. All seven unified senior politics textbooks have matching IDs. Four still have some linked topics without both exercise types in that volume. Across the core and supplement, 363 IDs match and 687 need alternate-source checks. Student readers are counted separately.
+
 ## R646 · National textbook catalog cross-check
 
 Filter `review/smartedu.csv` in the graph package by subject and volume to see topic counts, distinct exercises and topics with both exercise types. The four shards of [SmartEdu catalog](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) version 493379552 yielded 1,050 records for the nine subjects across regular primary and secondary stages, including five-four programs, geography atlases and senior politics. Special education and records without a stage tag are excluded.
