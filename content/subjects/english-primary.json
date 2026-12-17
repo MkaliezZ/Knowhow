@@ -621090,6 +621090,126 @@
         "Both families use dates in their rice cakes."
       ],
       "correct": 1
+    },
+    {
+      "id": "english.group-conversation-keep-proposal-and-agreement-separate.compulsory-application-13",
+      "topic": "english.group-conversation-keep-proposal-and-agreement-separate",
+      "prompt": "核对英语讨论记录。Mia: How about Friday? Jo: I can't. Mia: Then Saturday? Jo: Yes! Mia: Great, Saturday it is. 怎样更新班级日历？",
+      "hint": "区分最初提议和双方最后确认的日期。",
+      "feedback": "周五被 Jo 否决。周六得到 Yes 和 Saturday it is 的双重确认。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Keep Friday as the agreed date.",
+        "Put the meeting on Saturday.",
+        "Add two meetings, one on each day."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.then-now-compare-same-indicator-with-dated-records.compulsory-application-15",
+      "topic": "english.then-now-compare-same-indicator-with-dated-records",
+      "prompt": "班级要给南街写英文变化说明。旧记录 In 2015, two buses served South Street each hour. 新记录 Today, four buses serve North Street each hour. 要判断南街班次是否增多，还需哪条信息？",
+      "hint": "让地点、计量单位相同，只改变时间。",
+      "feedback": "新记录来自北街。需要今天南街每小时的班次数才能和旧记录比较。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "How many seats are on each bus today?",
+        "How many buses served North Street in 2015?",
+        "How many buses serve South Street each hour today?"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.travel-option-tradeoff-time-cost-and-change.compulsory-application-16",
+      "topic": "english.travel-option-tradeoff-time-cost-and-change",
+      "prompt": "读行程短信 Bus A costs £3 and arrives at ten with one change. Bus B goes straight there for £5 and arrives at eleven. 你有 £5，须在中午前到且不换车。哪句回复合适？",
+      "hint": "分别核对费用、时间和换乘条件。",
+      "feedback": "B 直达，花费正好五英镑，十一点到达。A 虽便宜但要换车。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "I'll take A. It's the only direct bus.",
+        "Neither bus arrives before noon.",
+        "I'll take B. It's direct and within my budget."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.festival-name-and-activity-english-card.compulsory-application-39",
+      "topic": "english.festival-name-and-activity-english-card",
+      "prompt": "班级要给外国伙伴制作端午文化卡。图中是大家一起赛龙舟。哪句既呼应图画，又表达自己珍惜这项活动的感受？",
+      "hint": "同时检查活动和说话人的感受。",
+      "feedback": "dragon boat races 对应赛龙舟，I love 表达个人喜爱，不替别人作判断。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "We fly kites in this picture.",
+        "I love watching the dragon boat races with my family at Duanwu.",
+        "Everyone in the world likes the same festival."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.give-simple-preference-reason-with-because.compulsory-application-42",
+      "topic": "english.give-simple-preference-reason-with-because",
+      "prompt": "同看一场雨，Bo 说 I like the rain because my flowers need water. Bo 喜欢这场雨的原因是什么？",
+      "hint": "找出 because 后从种花人角度给出的理由。",
+      "feedback": "my flowers need water 说明雨能给花补水，这是 Bo 的理由。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "他想去踢球",
+        "他不喜欢花",
+        "花需要水"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.feelings-speaker-text-clue.compulsory-application-47",
+      "topic": "english.feelings-speaker-text-clue",
+      "prompt": "故事中 Ana 找回了小猫。你也有过失而复得的经历，想表达“我为她感到高兴”。哪句最合适？",
+      "hint": "区分自己的感受和故事中发生的事。",
+      "feedback": "happy for Ana 表示为她高兴。故事没有说 Ana 弄丢了你的猫。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Ana lost my cat.",
+        "I'm angry with Ana.",
+        "I'm happy for Ana."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.choose-a-model-and-ask-about-the-part-still-unclear.compulsory-application-54",
+      "topic": "english.choose-a-model-and-ask-about-the-part-still-unclear",
+      "prompt": "和同桌一起练读 ship，你拿不准开头的发音。哪句话最方便同桌示范并让你跟读？",
+      "hint": "说明困难出现在什么位置，想请对方怎样帮忙。",
+      "feedback": "first sound 指开头的音，after you 表明要听过示范再尝试。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Can you say the first sound in ship? I'll try it after you.",
+        "Can you write the last letter for me?",
+        "Do you like ships?"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.trace-a-change-of-mind-in-a-short-chores-story.compulsory-application-57",
+      "topic": "english.trace-a-change-of-mind-in-a-short-chores-story",
+      "prompt": "故事写 Lin wanted to play first. She saw Dad carrying two bags, so she stopped to help. 哪句评价有这一次行动的依据？",
+      "hint": "分清这次改变主意的原因和对一贯性格的判断。",
+      "feedback": "看到爸爸提包是改变计划的线索。一次行动无法证明从来或每次都怎样。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "她从来都不喜欢玩",
+        "她看到爸爸提着两个包，临时改了主意去帮忙",
+        "她每次都要别人提醒才肯帮忙"
+      ],
+      "correct": 1
     }
   ]
 }

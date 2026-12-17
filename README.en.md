@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R598 · Compulsory English practice coverage
+
+Use the R598 graph and practice packs together. Eleven new basic and five new transfer items (IDs containing `compulsory-application-`) plus 41 existing exercises complete both modes for all 8,883 topic links across 692 registered compulsory English outcomes. For example, students distinguish the date of a street photograph from its publication date and identify changes supported by the captions. Reading aloud, live conversation and classroom performance still need separate assessment.
+
+The nine-subject bank holds 151,779 questions. Of 38,655 registered outcome–topic pairs, 565 still lack one mode across senior English (174), history (249) and biology (142). See `review/outcome-gaps.csv`. These figures cover registered links only and do not establish textbook completeness.
+
 ## R597 · Checking records and responding in English
 
 Use the R597 graph and practice packs together. Nineteen new primary and junior English items (IDs containing `situated-task-`) and 13 existing exercises close 32 gaps. Students distinguish zero from missing data, attribute reported information and respond to a teammate whose last bus leaves before practice. See `teacher/英语听力.csv` for recording paths and transcript sources for the four listening items.

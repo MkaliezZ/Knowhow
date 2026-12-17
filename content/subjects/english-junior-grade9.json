@@ -154891,6 +154891,111 @@
         "Lin started a beginners' group."
       ],
       "correct": 2
+    },
+    {
+      "id": "english.sentence-structure-count-independent-and-dependent-clauses.compulsory-application-1",
+      "topic": "english.sentence-structure-count-independent-and-dependent-clauses",
+      "prompt": "Although it rained, the concert continued. 哪一部分是能独立表达主要事件的主句？",
+      "hint": "找出让步条件之外的完整陈述。",
+      "feedback": "Although 引出让步从句。主句有主语 the concert 和谓语 continued，说明音乐会照常进行。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The concert continued.",
+        "Although it rained.",
+        "Although it rained, the concert"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.space-brief-separate-mission-goal-measurement-and-interpretation.compulsory-application-3",
+      "topic": "english.space-brief-separate-mission-goal-measurement-and-interpretation",
+      "prompt": "任务流程图写 Plan the flight → Collect images → Check the images. 要给第二步配图，选哪条图注？",
+      "hint": "按箭头从左往右找中间的任务。",
+      "feedback": "Collect images 指获取图像。规划路线在前，检查图像在后。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The team draws a route for tomorrow.",
+        "The camera takes pictures.",
+        "The team checks the pictures for errors."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.study-strategy-match-error-type-and-check-with-new-example.compulsory-application-4",
+      "topic": "english.study-strategy-match-error-type-and-check-with-new-example",
+      "prompt": "同难度听力记录写 Week 1: dates 2/5, names 3/5. Week 2: dates 5/5, names 3/5. 哪项结论有记录支持？",
+      "hint": "比较同一类题两周的答对数。",
+      "feedback": "日期由两题提高到五题，人名仍是三题。可换一段新录音复查人名。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "两类题都已全对",
+        "日期题答对更多，人名题还需练习",
+        "人名题进步了，日期题没有变化"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.paired-place-images-match-viewpoint-and-caption-time.compulsory-application-6",
+      "topic": "english.paired-place-images-match-viewpoint-and-caption-time",
+      "prompt": "两张同角度街景照片的图注分别是 May: an empty square 和 July: benches in the square。可以确认哪项变化？",
+      "hint": "区分照片中的变化和未注明的安装时间。",
+      "feedback": "五月广场空着，七月已有长椅。拍摄月份不能确定具体安装日期。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "广场五月已有长椅",
+        "七月照片证明长椅是七月一日安装的",
+        "七月照片中广场多了长椅"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.biography-select-turning-point-and-contribution-evidence.compulsory-application-8",
+      "topic": "english.biography-select-turning-point-and-contribution-evidence",
+      "prompt": "画家小传写 After moving to the coast, I began painting in blue to show the quiet sea. 哪个说法直接来自画家对用色的解释？",
+      "hint": "找出 to show 后说明的意图。",
+      "feedback": "画家说蓝色表现宁静的海，孤独感和全镇的偏好都没有出现在自述里。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Blue meant the artist was lonely.",
+        "Blue showed the quiet sea.",
+        "Blue was the town's favourite colour."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.use-a-real-english-exchange-to-resolve-an-information-gap.compulsory-application-38",
+      "topic": "english.use-a-real-english-exchange-to-resolve-an-information-gap",
+      "prompt": "交流活动中你以为 tea 指品茶，主人却说 We'll have tea at six. Bring your appetite! 要避免误会，如何礼貌核实？",
+      "hint": "结合 appetite 判断哪个词的含义需要确认。",
+      "feedback": "appetite 提示可能与吃饭有关。直接询问主人在这里的用法能避免把自己的理解当成定论。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Tea always means a drink. You must be wrong.",
+        "I'll tell everyone there's no food at six.",
+        "When you say tea here, do you mean a meal or a drink?"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.lyric-repetition-and-word-choice-support-a-reading.compulsory-application-41",
+      "topic": "english.lyric-repetition-and-word-choice-support-a-reading",
+      "prompt": "读自编诗行 We mend the chairs. We mend the gate. We mend our school together. 反复出现的 We mend 突出了什么？",
+      "hint": "看反复出现的主语和动作。",
+      "feedback": "We 指共同参与的人，mend 表示修补，结尾的 together 进一步突出合作。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "大家一起动手修缮校园",
+        "大家在等别人来修",
+        "大家只观察校园的风景"
+      ],
+      "correct": 0
     }
   ]
 }
