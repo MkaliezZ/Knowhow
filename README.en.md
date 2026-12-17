@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R599 · Reading and evaluating evidence in senior English
+
+Use the R599 graph and practice packs together. Twelve new basic and eight new transfer items (IDs containing `senior-evidence-`) cover changing map boundaries, weekly visits versus new memberships, and the limits of staffing commitments. Another 29 existing questions close 30 gaps. The evening theatre item tests both the distinction between promotion and itinerary conditions and the entry information a visitor needs.
+
+The bank holds 151,799 questions. Of 38,655 registered outcome–topic pairs, 515 still lack one practice mode across senior English (124), history (249) and biology (142). See `review/outcome-gaps.csv`. These figures do not establish textbook completeness.
+
 ## R598 · Compulsory English practice coverage
 
 Use the R598 graph and practice packs together. Eleven new basic and five new transfer items (IDs containing `compulsory-application-`) plus 41 existing exercises complete both modes for all 8,883 topic links across 692 registered compulsory English outcomes. For example, students distinguish the date of a street photograph from its publication date and identify changes supported by the captions. Reading aloud, live conversation and classroom performance still need separate assessment.

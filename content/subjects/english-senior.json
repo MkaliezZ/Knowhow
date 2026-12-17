@@ -411983,6 +411983,306 @@
       "correct": 1,
       "hint": "Compare the promised conditions with those of the second test.",
       "feedback": "The promise concerns reading in low light. A repeat test under that condition provides evidence about the revised labels."
+    },
+    {
+      "id": "english.festival-narrative-connect-a-specific-experience-and-cultural-meaning.senior-evidence-3",
+      "topic": "english.festival-narrative-connect-a-specific-experience-and-cultural-meaning",
+      "prompt": "给节庆回忆录补一句转折。I expected to watch the lantern parade from the pavement. Then my neighbour handed me a lantern and invited me to walk with her. 哪句既忠于经历，又点出个人体会？",
+      "hint": "分开原先的打算、后来的行动和个人感受。",
+      "feedback": "原先只想旁观，后来受邀参加。第一句保留了变化，也把归属感限定在叙述者本人。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "I watched from the pavement throughout, just as I had planned.",
+        "I had planned to watch, but walking with my neighbour made me feel part of the celebration.",
+        "Everyone in town had always carried a lantern with my neighbour."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.formal-talk-signposting-separate-claim-example-and-return.senior-evidence-8",
+      "topic": "english.formal-talk-signposting-separate-claim-example-and-return",
+      "prompt": "演讲幻灯片显示两片深色屋顶。讲者说 For example, these two roofs look alike, but only the caption tells us which one was repaired. 回到主张时，怎样区分画面与文字的作用？",
+      "hint": "找出 only the caption 限定的那条信息。",
+      "feedback": "图中可比较颜色，修缮对象由图注确认。相似的颜色无法证明两处都修过。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The colour proves that both roofs were repaired.",
+        "The image lets us compare colour. The caption identifies the repaired roof.",
+        "The caption tells us nothing that the colour cannot show."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.question-tag-auxiliary-polarity-and-reference.senior-evidence-10",
+      "topic": "english.question-tag-auxiliary-polarity-and-reference",
+      "prompt": "领队不确定两位队员是否到齐，想用升调求证。They've both arrived, ___? 哪个附加问句与主句一致？",
+      "hint": "先还原 They've 中的助动词，再看主语。",
+      "feedback": "They've 是 They have。肯定主句接否定附加问句，升调在这里表示等待确认。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "haven't they",
+        "don't they",
+        "has he"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.historical-map-names-match-date-boundary-and-modern-reference.senior-evidence-12",
+      "topic": "english.historical-map-names-match-date-boundary-and-modern-reference",
+      "prompt": "报道标题为 Old Port doubles in size。旧图图例写 Old Port: docks only，新图写 Old Port: docks and market。正文说 The docks have not expanded. 哪条核查意见最准确？",
+      "hint": "先比较两个图例如何划定范围。",
+      "feedback": "新图多计入市场，正文明确码头没有扩大。名称相同不足以说明边界相同。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The docks doubled because both maps say Old Port.",
+        "The maps cover different areas. The headline alone cannot establish growth of the docks.",
+        "The market must have been built after the newer map appeared."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.paragraph-cohesive-reference.senior-evidence-13",
+      "topic": "english.paragraph-cohesive-reference",
+      "prompt": "首段结尾写 Several students miss the first bus because it leaves before breakfast ends. 第二段要引出学校调整车次的方案，哪句承接最清楚？",
+      "hint": "找出能回指上一段矛盾并引出方案的表达。",
+      "feedback": "this timing problem 指早餐与发车时间冲突，later departure 针对这一问题提出方案。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "This proves that breakfast should be more expensive.",
+        "To address this timing problem, the school proposes a later departure.",
+        "Another bus has blue seats and wide windows."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.news-headline-lead-and-body-preserve-claim-strength.senior-evidence-14",
+      "topic": "english.news-headline-lead-and-body-preserve-claim-strength",
+      "prompt": "新闻导语写 The town opened a trial reading room on Monday. 正文末段写 A second room may open next year. 末段起什么作用？",
+      "hint": "比较 opened 和 may open 的确定程度。",
+      "feedback": "导语报道已经发生的事，末段用 may 补充可能的发展，不能把计划写成结果。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "补充尚未确定的后续计划",
+        "证实两间阅览室已同时开放",
+        "否定首间阅览室已经试开放"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.space-argument-compare-evidence-with-alternative-and-opportunity-cost.senior-evidence-15",
+      "topic": "english.space-argument-compare-evidence-with-alternative-and-opportunity-cost",
+      "prompt": "短论首段主张 Use satellite images to map the whole valley. 次段写 However, field visits are better for identifying individual plants. 第二段如何推进论证？",
+      "hint": "看 however 后比较的是哪种任务。",
+      "feedback": "绘制全谷地图和识别单株植物的目标不同，次段说明了实地走访的优势。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "用实地走访证明卫星能识别每株植物",
+        "重复第一段对覆盖面积的判断",
+        "指出另一种方法适合不同任务，限定首段建议的适用范围"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.workplace-change-log-trace-version-owner-and-acknowledgment.senior-evidence-17",
+      "topic": "english.workplace-change-log-trace-version-owner-and-acknowledgment",
+      "prompt": "变更单写 Approved: move to Room B. Start time unchanged. 要请同事确认收到并理解变更，哪句最合适？",
+      "hint": "分别核对已变更和未变更的字段。",
+      "feedback": "确认问句应同时保留新地点 B 和原开始时间，不能引入延期或取消。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Can you approve a later start in Room A?",
+        "Could you confirm that we'll start at the usual time in Room B?",
+        "Why did you cancel the meeting?"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.historical-map-names-match-date-boundary-and-modern-reference.senior-evidence-20",
+      "topic": "english.historical-map-names-match-date-boundary-and-modern-reference",
+      "prompt": "英文社区导览要对照旧图和现行地图。档案写 Mill Square was renamed River Square in 1998. Its boundaries stayed the same. 本周合唱在 River Square。哪句便于拿旧图的人找到活动？",
+      "hint": "区别改名和迁址。",
+      "feedback": "资料只记录改名且边界未变。保留现名和旧图名称就能指向同一地点。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The choir meets outside the former Mill Square because the boundary moved.",
+        "Mill Square and River Square are two separate stops on the tour.",
+        "The choir meets in River Square, marked Mill Square on maps from before 1998."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.music-video-consider-sound-image-and-caption-contributions.senior-evidence-22",
+      "topic": "english.music-video-consider-sound-image-and-caption-contributions",
+      "prompt": "社区合唱视频画面显示十位歌手，字幕写 Voices recorded separately and mixed later. 哪条说明尊重两种材料的证据？",
+      "hint": "区分合成画面和录音方式。",
+      "feedback": "画面能说明出现人数，字幕补充录制与混音方式。分开录音无法证明歌手从未见面。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The ten singers all recorded together in one room.",
+        "The video shows ten singers. Their voices were mixed after separate recordings.",
+        "The caption says the singers never met in person."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.news-headline-lead-and-body-preserve-claim-strength.senior-evidence-26",
+      "topic": "english.news-headline-lead-and-body-preserve-claim-strength",
+      "prompt": "给家长的校报正文写 Six of ten pupils in the pilot found the guide helpful. 哪个标题与调查对象和结果一致？",
+      "hint": "找出调查总人数、肯定人数和参与范围。",
+      "feedback": "十名试用者中有六名作出正面评价，不能扩大到全校，也不能把学生数写成学校数。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Guide Helps Every Pupil in School",
+        "Six of Ten Pilot Participants Found the Guide Helpful",
+        "Six Schools Approve New Guide"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.counterargument-rebuttal-relevance.senior-evidence-27",
+      "topic": "english.counterargument-rebuttal-relevance",
+      "prompt": "家长质疑夜间开放图书馆是否有人值班。校方材料写 Two staff members have agreed to cover Tuesdays only. 哪句适合写进回复，既回应疑问又保留限制？",
+      "hint": "反驳应直接回答人手问题，并核对 only 的范围。",
+      "feedback": "材料只支持周二有人值班。阅读需求不能证明有人值班，也不能把承诺扩大到每晚。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Two staff members can cover Tuesday evenings. Other evenings still need a staffing plan.",
+        "The books are popular, so staffing is no concern.",
+        "Two staff members will cover every evening."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.relative-fronted-preposition-fit-antecedent-and-verb.senior-evidence-28",
+      "topic": "english.relative-fronted-preposition-fit-antecedent-and-verb",
+      "prompt": "正式致谢信中要保留 speak to 的对象。The adviser ___ we spoke helped us revise the plan. 选择介词前置的写法。",
+      "hint": "先还原 we spoke to the adviser。",
+      "feedback": "adviser 指人，to 后用 whom，组成 to whom we spoke。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "to whom",
+        "to which",
+        "with whose"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.author-purpose-evidence.senior-evidence-30",
+      "topic": "english.author-purpose-evidence",
+      "prompt": "同一场活动要分别给朋友发私信、给校长写正式邀请。哪组措辞符合两种关系又保留邀请目的？",
+      "hint": "先判断两句是否都在邀请，再看正式程度。",
+      "feedback": "朋友间可以省略主语和助动词，正式信件用委婉句式。命令或取消均改变交际目的。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "朋友：The event is over. 校长：You must attend.",
+        "朋友：Want to join us? 校长：We would be honoured if you could join us.",
+        "朋友：I can't come. 校长：Please cancel the event."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.news-headline-lead-and-body-preserve-claim-strength.senior-evidence-31",
+      "topic": "english.news-headline-lead-and-body-preserve-claim-strength",
+      "prompt": "图表标题是 Weekly visits to one branch，数据为 Week 1: 80, Week 2: 100。哪个新闻标题准确保留单位和范围？",
+      "hint": "区分到访次数、独立读者和新增会员。",
+      "feedback": "100 减 80 为 20 次到访。表格没有标明独立人数、会员身份或其他分馆情况。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Twenty New Readers Join Every Branch",
+        "Weekly Visits Rise by 20 at One Branch",
+        "One Branch Gains 100 New Members"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.historical-map-names-match-date-boundary-and-modern-reference.senior-evidence-32",
+      "topic": "english.historical-map-names-match-date-boundary-and-modern-reference",
+      "prompt": "同一片河岸在旧图上标作 East Bank，新图标作 Riverside。边界未变。表格记录步道长度 2010: 2 km, 2025: 3 km。哪条英文图注准确？",
+      "hint": "先确认新旧名称对应的区域，再算长度差。",
+      "feedback": "两个地名指向同一区域，步道增加 1 千米。3 千米是期末长度。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The path in Riverside, formerly East Bank, grew by 1 km from 2010 to 2025.",
+        "Riverside added 3 km after its boundary changed.",
+        "East Bank and Riverside each gained a 1 km path."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.festival-narrative-connect-a-specific-experience-and-cultural-meaning.senior-evidence-36",
+      "topic": "english.festival-narrative-connect-a-specific-experience-and-cultural-meaning",
+      "prompt": "节庆回忆写 My aunt lit a lantern. She carried it to the bridge to welcome us. 第二句怎样承接前句？",
+      "hint": "找出前一句的行动者和物品。",
+      "feedback": "She 延续前一句的行动者 my aunt，it 回指 a lantern，两个代词保持了叙事连贯。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "She 指姑姑，it 指灯笼",
+        "She 指灯笼，it 指桥",
+        "She 指桥，it 指姑姑"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.participle-clause-shared-subject.senior-evidence-40",
+      "topic": "english.participle-clause-shared-subject",
+      "prompt": "Startled by the sudden noise, Ana stopped reading. 句首过去分词短语描述谁受到惊吓？",
+      "hint": "找出主句的主语。",
+      "feedback": "被吓到的是 Ana，句首分词短语和主句共用主语，噪声是引起反应的原因。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "the sudden noise",
+        "Ana",
+        "the book"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.festival-narrative-connect-a-specific-experience-and-cultural-meaning.senior-evidence-44",
+      "topic": "english.festival-narrative-connect-a-specific-experience-and-cultural-meaning",
+      "prompt": "节庆短文写 First we made lanterns. At dusk we lit them. Only then did I understand why Grandma called it a night of reunion. 哪项最能概括组织方式？",
+      "hint": "留意时间词和最后一句的视角变化。",
+      "feedback": "First 和 At dusk 推进事件，末句从亲身经历转向对团聚意义的理解。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "先提出收费方案，再列开支",
+        "按时间叙述经历，最后写个人体会",
+        "列出制作材料并逐步发出操作指令"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.space-argument-compare-evidence-with-alternative-and-opportunity-cost.senior-evidence-50",
+      "topic": "english.space-argument-compare-evidence-with-alternative-and-opportunity-cost",
+      "prompt": "短论写 We should fund satellite mapping instead of a second field trip. One image covered the entire valley in minutes. 哪条是作者提出的主张？",
+      "hint": "区分建议采取的行动和支持建议的事实。",
+      "feedback": "should fund 引出资源分配建议。覆盖速度是支持理由，文中没有提供两种方案的成本。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Fund satellite mapping rather than another field trip.",
+        "One image covered the valley in minutes.",
+        "Both methods cost exactly the same."
+      ],
+      "correct": 0
     }
   ]
 }
