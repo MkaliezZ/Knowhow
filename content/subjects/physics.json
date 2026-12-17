@@ -265274,6 +265274,426 @@
       "hint": "比较核尺度和天体尺度。",
       "feedback": "核子间核力的作用范围很短，天体轨道运动通常由引力解释。",
       "correct": 3
+    },
+    {
+      "id": "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point.paired-concept-6",
+      "topic": "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point",
+      "prompt": "地球静止卫星一直在同一地面点上空。以随地球转动的地面为参考系，卫星在十分钟内的位移和平均速度怎样？",
+      "type": "choice",
+      "options": [
+        "位移为零，平均速度不为零",
+        "两者都不为零",
+        "两者都为零"
+      ],
+      "correct": 2,
+      "hint": "先判断在指定参考系中位置有没有变。",
+      "feedback": "卫星相对地面的位置不变，位移为零，位移除以这段时间仍为零。",
+      "transfer": false
+    },
+    {
+      "id": "physics.use-a-mechanical-energy-limit-along-a-track-with-checked-contact-conditions.paired-concept-8",
+      "topic": "physics.use-a-mechanical-energy-limit-along-a-track-with-checked-contact-conditions",
+      "prompt": "小车沿光滑轨道滑向一个凸起。能量计算表明它能达到顶端高度，但假设贴轨算出的支持力为负，轨道只能推车。该怎样修正？",
+      "type": "choice",
+      "options": [
+        "继续把负支持力当作轨道的拉力",
+        "检查脱离位置，脱离后不再计入支持力",
+        "把重力反向后继续贴轨计算"
+      ],
+      "correct": 1,
+      "hint": "区分能到达某个高度和能保持接触。",
+      "feedback": "单侧轨道不能拉住小车。需要负支持力意味着贴轨假设失效，脱离后支持力为零。",
+      "transfer": true
+    },
+    {
+      "id": "physics.action-reaction.paired-concept-10",
+      "topic": "physics.action-reaction",
+      "prompt": "同学用两根绳同时拉同一个结点。作平行四边形求结点所受合拉力，应选哪两个力？",
+      "type": "choice",
+      "options": [
+        "两根绳分别对结点的拉力",
+        "一根绳拉结点的力与结点拉这根绳的力",
+        "两个结点分别受到的一个力"
+      ],
+      "correct": 0,
+      "hint": "先确定合力的受力对象。",
+      "feedback": "两个分力都必须作用在这个结点上。相互作用力分别作用在不同物体上，不能相加求结点的合力。",
+      "transfer": false
+    },
+    {
+      "id": "physics.choose-slope-aligned-axes-and-solve-acceleration-with-checked-friction-direction.paired-concept-12",
+      "topic": "physics.choose-slope-aligned-axes-and-solve-acceleration-with-checked-friction-direction",
+      "prompt": "物块在光滑固定斜面上自由下滑，以沿斜面向下为正。质量为 m，重力沿斜面分量为 F。沿斜面的加速度是多少？",
+      "type": "choice",
+      "options": [
+        "−F/m",
+        "F/m",
+        "0"
+      ],
+      "correct": 1,
+      "hint": "支持力垂直斜面。",
+      "feedback": "沿斜面合力为正的 F，由牛顿第二定律得到 a＝F/m。",
+      "transfer": false
+    },
+    {
+      "id": "physics.use-cumulative-net-work-to-check-intermediate-accessible-states-and-a-turning-point.paired-concept-13",
+      "topic": "physics.use-cumulative-net-work-to-check-intermediate-accessible-states-and-a-turning-point",
+      "prompt": "小车沿直线运动，一段路程内合力始终为零。由牛顿第二定律和净功判断，这一段的加速度和动能变化量分别是多少？",
+      "type": "choice",
+      "options": [
+        "0，等于初动能",
+        "0，0",
+        "大于零，0"
+      ],
+      "correct": 1,
+      "hint": "分别考虑合力和合力的功。",
+      "feedback": "合力为零时加速度为零，累积净功也为零，所以动能变化量为零。",
+      "transfer": false
+    },
+    {
+      "id": "physics.linearize-inverse-mass-and-interpret-acceleration-plot-slopes-only-after-control.paired-concept-14",
+      "topic": "physics.linearize-inverse-mass-and-interpret-acceleration-plot-slopes-only-after-control",
+      "prompt": "实验组作加速度 a 对质量倒数 1/m 的图，横轴用 kg⁻¹，纵轴用 m/s²。拟合斜率为 3.0，若净外力恒定，应给斜率标什么单位？",
+      "type": "choice",
+      "options": [
+        "N",
+        "N/kg",
+        "kg²·m/s²"
+      ],
+      "correct": 0,
+      "hint": "斜率单位等于纵轴单位除以横轴单位。",
+      "feedback": "用 m/s² 除以 kg⁻¹ 得 kg·m/s²，即牛顿，正好是恒定合力的单位。",
+      "transfer": true
+    },
+    {
+      "id": "physics.estimate-elastic-energy-from-the-loading-curve-relative-to-the-undeformed-state.paired-concept-15",
+      "topic": "physics.estimate-elastic-energy-from-the-loading-curve-relative-to-the-undeformed-state",
+      "prompt": "理想弹簧从原长缓慢拉长 0.20 m，拉力沿位移方向从零均匀增加到 10 N。用时 4 s，拉力的平均功率是多少？",
+      "type": "choice",
+      "options": [
+        "0.50 W",
+        "2.50 W",
+        "0.25 W"
+      ],
+      "correct": 2,
+      "hint": "用力与位移图下的三角形面积算功。",
+      "feedback": "功为 10×0.20÷2＝1 J，除以 4 s 得 0.25 W。",
+      "transfer": true
+    },
+    {
+      "id": "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation.paired-concept-17",
+      "topic": "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation",
+      "prompt": "孤立的两个分子相互靠近，分子间势能从 −2 个能量单位降到 −5 个单位。没有其他能量变化，两分子的总动能怎样变化？",
+      "type": "choice",
+      "options": [
+        "减少 3 个单位",
+        "增加 3 个单位",
+        "增加 7 个单位"
+      ],
+      "correct": 1,
+      "hint": "先算末势能减初势能。",
+      "feedback": "势能变化为 −5−(−2)＝−3，内力做正功，总动能增加 3 个单位。",
+      "transfer": false
+    },
+    {
+      "id": "physics.justify-the-tangential-restoring-component-of-gravity-in-a-small-angle-pendulum.paired-concept-19",
+      "topic": "physics.justify-the-tangential-restoring-component-of-gravity-in-a-small-angle-pendulum",
+      "prompt": "摆球经过最低点时仍有速度，绳竖直，合力指向悬点。此刻速度与合力是什么关系？",
+      "type": "choice",
+      "options": [
+        "速度沿水平切线，与合力垂直",
+        "速度沿绳向上，与合力同向",
+        "速度沿绳向下，与合力反向"
+      ],
+      "correct": 0,
+      "hint": "找最低点处圆弧的切线。",
+      "feedback": "最低点的切线水平，合力竖直向上，改变速度方向。",
+      "transfer": false
+    },
+    {
+      "id": "physics.distinguish-bending-field-and-energy-gain-gaps-in-a-cyclotron-model.paired-concept-20",
+      "topic": "physics.distinguish-bending-field-and-energy-gain-gaps-in-a-cyclotron-model",
+      "prompt": "课堂回旋运动仿真把粒子速度逐步提高到接近光速。仍用低速经典公式精确预测周期，首先要质疑哪项前提？",
+      "type": "choice",
+      "options": [
+        "粒子具有电荷",
+        "轨道画在平面内",
+        "速度远小于光速"
+      ],
+      "correct": 2,
+      "hint": "注意提高速度改变了哪个近似条件。",
+      "feedback": "接近光速时相对论效应不可忽略，低速公式无法保持原来的预测精度。",
+      "transfer": false
+    },
+    {
+      "id": "physics.distinguish-electron-deflection-evidence-from-an-entire-atomic-structure-model.paired-concept-21",
+      "topic": "physics.distinguish-electron-deflection-evidence-from-an-entire-atomic-structure-model",
+      "prompt": "偏转仿真里，电子只受电场力，受力向上，大小为 F，电子电荷量的绝对值为 e。该点电场怎样？",
+      "type": "choice",
+      "options": [
+        "大小 F/e，方向向上",
+        "大小 F/e，方向向下",
+        "大小 Fe，方向向下"
+      ],
+      "correct": 1,
+      "hint": "场强的方向按正试探电荷规定。",
+      "feedback": "电子带负电，受力方向与场强相反，场强大小为 F/e。",
+      "transfer": true
+    },
+    {
+      "id": "physics.explain-source-maintenance-of-potential-difference-by-energy-conversion.paired-concept-22",
+      "topic": "physics.explain-source-maintenance-of-potential-difference-by-energy-conversion",
+      "prompt": "仿真中要用多用电表核对一节电池在未接负载时是否仍维持电势差。已知电压约 1.5 V，哪种设置合适？",
+      "type": "choice",
+      "options": [
+        "交流电压 2 V 挡，测交流分量",
+        "直流电压 2 V 挡，跨接电池两端",
+        "只看电池外壳上的标称值"
+      ],
+      "correct": 1,
+      "hint": "判断电池两端待测量的性质。",
+      "feedback": "电池维持直流电压，2 V 量程覆盖预估值。标称值不能代替测量。",
+      "transfer": true
+    },
+    {
+      "id": "physics.read-a-current-voltage-curve-with-explicit-axes-to-separate-operating-resistance-and-linearity.paired-concept-23",
+      "topic": "physics.read-a-current-voltage-curve-with-explicit-axes-to-separate-operating-resistance-and-linearity",
+      "prompt": "教学仿真要记录元件的伏安曲线，已有电流读数。现在要取得横轴上的直流电压 U，应选哪个测量方案？",
+      "type": "choice",
+      "options": [
+        "直流电压挡并接在元件两端",
+        "只记录电路中的时间",
+        "再记录一次相同的电流"
+      ],
+      "correct": 0,
+      "hint": "横轴表示元件两端的电势差。",
+      "feedback": "电压表并接在元件两端，电压值与同一状态的电流组成图上的一个点。",
+      "transfer": false
+    },
+    {
+      "id": "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window.paired-concept-24",
+      "topic": "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window",
+      "prompt": "并联电路两支路电流方向均流向汇合点。2 s 内分别有 4 C、6 C 电荷流入，结点无电荷积累。流出干路的平均电流是多少？",
+      "type": "choice",
+      "options": [
+        "10 A",
+        "1 A",
+        "5 A"
+      ],
+      "correct": 2,
+      "hint": "先求同一时段流出的总电荷量。",
+      "feedback": "电荷守恒给出干路电荷量为 10 C，除以 2 s 得 5 A。",
+      "transfer": false
+    },
+    {
+      "id": "physics.compare-ideal-transformer-voltage-ratio-and-current-ratio-with-a-defined-load.paired-concept-27",
+      "topic": "physics.compare-ideal-transformer-voltage-ratio-and-current-ratio-with-a-defined-load",
+      "prompt": "理想变压器模型中，原线圈通恒定直流且已达到稳态，两线圈共用的磁通量不变。副线圈闭合时有持续的感应电流吗？",
+      "type": "choice",
+      "options": [
+        "没有，磁通量不变",
+        "有，只要副线圈闭合即可",
+        "有，只要铁芯中有磁场即可"
+      ],
+      "correct": 0,
+      "hint": "看磁通量是否随时间改变。",
+      "feedback": "稳态磁通量变化率为零，副线圈没有感应电动势，闭合也没有持续感应电流。",
+      "transfer": false
+    },
+    {
+      "id": "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation.paired-concept-32",
+      "topic": "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation",
+      "prompt": "研究组把两分子间距从很远逐渐缩短。势能曲线先下降再上升。哪种解释能同时说明两个区间的变化？",
+      "type": "choice",
+      "options": [
+        "较远时引力占优，过近时斥力占优",
+        "两个区间都只有引力",
+        "两个区间都没有相互作用"
+      ],
+      "correct": 0,
+      "hint": "考虑靠近时分子力做功的正负。",
+      "feedback": "势能下降时分子力对靠近过程做正功，势能上升时做负功，对应引力和斥力分别占优。",
+      "transfer": true
+    },
+    {
+      "id": "physics.distinguish-electron-deflection-evidence-from-an-entire-atomic-structure-model.paired-concept-40",
+      "topic": "physics.distinguish-electron-deflection-evidence-from-an-entire-atomic-structure-model",
+      "prompt": "电子束偏转表明原子中有带负电的成分。要进一步支持正电荷集中在很小的核内，还应看哪项证据？",
+      "type": "choice",
+      "options": [
+        "电子带负电的实验被重复一次",
+        "少数入射粒子发生大角度散射",
+        "光源的亮度发生变化"
+      ],
+      "correct": 1,
+      "hint": "区分发现电子与确定正电荷的空间分布。",
+      "feedback": "偏转说明有带电成分，少数大角度散射才为正电荷高度集中提供关键证据。",
+      "transfer": false
+    },
+    {
+      "id": "physics.compare-ac-transformer-routing-and-long-distance-dc-conversion-as-energy-paths.paired-concept-42",
+      "topic": "physics.compare-ac-transformer-routing-and-long-distance-dc-conversion-as-energy-paths",
+      "prompt": "比较风电和燃煤发电，二者都通过同一交流升压输电系统送电。应按什么区分一次能源是否可再生？",
+      "type": "choice",
+      "options": [
+        "升压变压器原副线圈匝数比",
+        "输电线路末端的电压",
+        "风和煤在利用时间尺度上的补充速度"
+      ],
+      "correct": 2,
+      "hint": "从输电环节往前追溯到能源来源。",
+      "feedback": "变压器只改变输电条件。风能可自然补充，煤的形成时间远长于人类取用周期。",
+      "transfer": false
+    },
+    {
+      "id": "physics.resolve-force-along-chosen-axes-and-check-components-recombine.paired-concept-43",
+      "topic": "physics.resolve-force-along-chosen-axes-and-check-components-recombine",
+      "prompt": "实验用两测力计把结点拉到标记处。按纸上坐标，两拉力分量分别为 (3,1) N 和 (−1,2) N。复现同一结点位置的单个等效拉力应取哪组分量？",
+      "type": "choice",
+      "options": [
+        "(4,3) N",
+        "(2,−1) N",
+        "(2,3) N"
+      ],
+      "correct": 2,
+      "hint": "分方向相加，保留正负号。",
+      "feedback": "横向为 3−1＝2 N，纵向为 1＋2＝3 N。等效力与两力的合力同向。",
+      "transfer": true
+    },
+    {
+      "id": "physics.evaluate-energy-conservation-data-through-signed-residuals-and-controlled-losses.paired-concept-48",
+      "topic": "physics.evaluate-energy-conservation-data-through-signed-residuals-and-controlled-losses",
+      "prompt": "机械能实验中，重力势能减少量总比动能增加量大。要区分计时误差和轨道阻力，先用什么办法单独核查计时？",
+      "type": "choice",
+      "options": [
+        "换轨道并同时换计时装置",
+        "保持轨道不变，用独立计时装置同步记录",
+        "删去差值较大的几轮"
+      ],
+      "correct": 1,
+      "hint": "让两种计时方法观察同一次运动。",
+      "feedback": "同步记录使轨道阻力相同，比较两套时间读数可以单独检查计时问题。",
+      "transfer": false
+    },
+    {
+      "id": "physics.align-time-origin-and-reference-events-before-comparing-two-motion-records.paired-concept-49",
+      "topic": "physics.align-time-origin-and-reference-events-before-comparing-two-motion-records",
+      "prompt": "两台相机拍到同一事件的时间戳差 0.3 s。要区分固定起点差和走时速率不同，还需要什么记录？",
+      "type": "choice",
+      "options": [
+        "只记录第一台相机的颜色",
+        "隔一段时间再同步拍一次闪光",
+        "把两张照片裁成同样大小"
+      ],
+      "correct": 1,
+      "hint": "观察时间差是否随时间改变。",
+      "feedback": "若时差持续改变，固定起点差不足以解释，需要核查两台设备的走时速率。",
+      "transfer": false
+    },
+    {
+      "id": "physics.compare-blackbody-spectra-by-peak-shift-and-total-radiated-power-at-different-temperatures.paired-concept-50",
+      "topic": "physics.compare-blackbody-spectra-by-peak-shift-and-total-radiated-power-at-different-temperatures",
+      "prompt": "两个理想黑体的接收信号强度不同，可能是温度不同，也可能是接收面积不同。哪项观测有助于排除仅由面积造成的差异？",
+      "type": "choice",
+      "options": [
+        "在相同波长标定下比较峰值波长",
+        "只比较接收信号的总量",
+        "只数图上的采样点"
+      ],
+      "correct": 0,
+      "hint": "整体放大一条谱线不会移动峰位。",
+      "feedback": "峰值波长随温度改变，单纯按比例改变接收面积不会使峰位移动。",
+      "transfer": false
+    },
+    {
+      "id": "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation.paired-concept-52",
+      "topic": "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation",
+      "prompt": "两次碰撞中，同一方向合力随时间图象的有向面积相等。仅凭这条记录能确定什么？",
+      "type": "choice",
+      "options": [
+        "两次动能变化必相等",
+        "两次碰撞一定都是弹性碰撞",
+        "沿该方向的动量变化相等"
+      ],
+      "correct": 2,
+      "hint": "面积给出合力的冲量。",
+      "feedback": "冲量等于动量变化。判断动能变化还需质量及初末速度等信息。",
+      "transfer": false
+    },
+    {
+      "id": "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window.paired-concept-61",
+      "topic": "physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window",
+      "prompt": "两组都报告 2 s 内通过同一截面的净电荷量，甲记为 +6 C，乙记为 −6 C。甲向右为正，乙向左为正，时间窗相同。统一向右为正后怎样比较？",
+      "type": "choice",
+      "options": [
+        "两组电流大小相等、方向相反",
+        "合并后电流为零",
+        "两组平均电流都是 +3 A"
+      ],
+      "correct": 2,
+      "hint": "先把乙的符号换成甲的规定。",
+      "feedback": "乙的 −6 C 表示向右 6 C，两组均得 6÷2＝3 A，是同一过程的两份记录。",
+      "transfer": true
+    },
+    {
+      "id": "physics.fit-free-fall-acceleration-from-a-height-versus-time-squared-graph.paired-concept-62",
+      "topic": "physics.fit-free-fall-acceleration-from-a-height-versus-time-squared-graph",
+      "prompt": "自由落体实验中，h 对 t² 图有一点远离拟合线。有人建议只为提高拟合度而删去它。首先该做什么？",
+      "type": "choice",
+      "options": [
+        "把偏离点直接移到直线上",
+        "保留原始点，核对高度、计时及记录过程",
+        "只保留能算出预期 g 值的点"
+      ],
+      "correct": 1,
+      "hint": "拟合结果不能代替原始记录。",
+      "feedback": "偏离可能来自读数或模型条件，须先查明原因，再说明是否剔除及其影响。",
+      "transfer": false
+    },
+    {
+      "id": "physics.evaluate-energy-conservation-data-through-signed-residuals-and-controlled-losses.paired-concept-64",
+      "topic": "physics.evaluate-energy-conservation-data-through-signed-residuals-and-controlled-losses",
+      "prompt": "机械能实验有一轮能量差比其他轮次大。为使平均差接近零而直接删掉这一轮，问题在哪里？",
+      "type": "choice",
+      "options": [
+        "按期望结果筛选会掩盖损失或测量偏差",
+        "保留原始数据会改变物体真实的能量",
+        "能量差只要不为零就必是笔误"
+      ],
+      "correct": 0,
+      "hint": "考虑异常值可能包含的信息。",
+      "feedback": "先复查原始记录、仪器和重复波动，再按可解释的标准处理并披露异常值。",
+      "transfer": false
+    },
+    {
+      "id": "physics.compare-two-ideal-gas-states-with-the-same-amount-and-check-leaks-or-model-limits.paired-concept-65",
+      "topic": "physics.compare-two-ideal-gas-states-with-the-same-amount-and-check-leaks-or-model-limits",
+      "prompt": "同一份气体的 pV/T 连续偏离初值。想判断是气体漏出还是理想气体近似失效，优先补查哪一项？",
+      "type": "choice",
+      "options": [
+        "只把压强单位换一次",
+        "直接强制两次计算结果相等",
+        "容器密封情况和前后气体质量"
+      ],
+      "correct": 2,
+      "hint": "状态比较假定气体的量不变。",
+      "feedback": "先核查气体质量能检验漏气解释。排除漏气后还需检查测量及模型适用条件。",
+      "transfer": false
+    },
+    {
+      "id": "physics.locate-tension-along-a-taut-string-and-check-when-equal-tension-is-valid.paired-concept-67",
+      "topic": "physics.locate-tension-along-a-taut-string-and-check-when-equal-tension-is-valid",
+      "prompt": "用轻绳和理想滑轮预测两侧张力相等，但两只测力计总读出不同值。要先区分仪表偏差与装置不理想，怎样复核？",
+      "type": "choice",
+      "options": [
+        "把两个读数都改成平均值",
+        "保持装置状态，交换两只表的位置再比较",
+        "换绳、换滑轮并同时改变负载"
+      ],
+      "correct": 1,
+      "hint": "看偏差跟着仪表还是跟着位置。",
+      "feedback": "交换后若偏差跟着同一只表，应先检查仪表。若跟着位置，再查滑轮摩擦等条件。",
+      "transfer": false
     }
   ]
 }

@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R586 · Physics and chemistry practice
+
+Use both R586 archives together. This release adds 28 physics questions. The 67 physics and 34 chemistry mappings reference 99 distinct exercises. Registered pairs in physics, Chinese and civics now have both practice modes. Under default grade assignments, eight physics topics still require cross-grade practice for cross-subject links.
+
+Of 38,655 registered pairs, 578 lack basic practice and 502 lack transfer practice. Filter `review/outcome-gaps.csv` by subject. These counts cover registered mappings only.
+
 ## R585 · Chinese and civics practice
 
 Use both R585 archives together. Twenty-one new questions and 14 existing ones complete 33 Chinese and two civics outcome–topic pairs. Supplementary Chinese references are recorded in `reviewed_questions`, preserving existing textbook placements.
