@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R637 · Grade 8 English practice
+
+The graph adds 85 links within English and eight from geography, civics, physics and mathematics. Students compare a monthly rainfall chart with an English country profile. They identify the wettest month and follow the chart from December into January to check when a rainy season spanning two calendar years starts and ends.
+
+Use the R637 graph with R606 practice. Another 85 grade 8 English placements no longer need general practice. All 75 English placements still needing it are in grade 9. Across nine subjects, 21,710 of 22,064 registered five-four placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 354.
+
 ## R636 · Grade 7 English practice
 
 The graph adds 92 links within English and nine from civics, geography and mathematics. Students check a map’s revision date against the effective dates of travel restrictions in an English school report. They rule out closed routes before comparing journey times.
