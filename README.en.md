@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R620 · Prefer five-four practice on both branches
+
+Pair R620 with R606 practice. Look up a placement ID in `routes/five-four/steps.csv`. Both branches favor five-four practice at or below the starting volume grade. The cross-subject branch minimizes steps within that constraint. Both branches use only five-four practice for 20,212 of 22,064 placements. Check publisher and teaching order separately.
+
+Placements needing general practice fell from 5,914 to 1,852. Inspect individual steps in `general-review.csv`. The longest five-four route takes nine steps. For 3,631 placements, `shortcuts.csv` retains a shorter R619 cross-subject alternative using general practice. Starting pairs and grades are unchanged.
+
 ## R619 · Both branches for five-four practice
 
 Use R619 with R606 practice. New within-subject links in geography (60), biology (33) and chemistry (19) resolve the last 117 placement gaps from R618. The nine subjects now have 30,588 within-subject and 18,790 cross-subject links.

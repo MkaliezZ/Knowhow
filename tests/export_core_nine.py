@@ -501,6 +501,20 @@ def five_four_chapter_pairs(table, review, index):
     table('routes/five-four/review.csv', unresolved)
 
 
+def five_four_distances(choices, grade):
+    """Minimum hops to another subject using only eligible five-four placements."""
+    eligible = {k for k, refs in choices.items() if any(r[0] <= grade for _, r in refs)}
+    distance = {k: 1 for k in eligible if cross[k] & eligible}
+    queue = collections.deque(distance)
+    while queue:
+        k = queue.popleft()
+        for peer in same[k] & eligible:
+            if peer not in distance:
+                distance[peer] = distance[k] + 1
+                queue.append(peer)
+    return distance
+
+
 def five_four_routes(table, selected):
     """Use the placement's own pair even when a topic occurs in several books."""
     import hashlib
@@ -595,6 +609,10 @@ def five_four_routes(table, selected):
                          '仅按该校同名统编教材册次选练，目录未确认审定年份及具体页码。'])
     table('routes/five-four/history-schedule.csv', adoption)
     five_four_chapter_pairs(table, review, index)
+    distances = {g: five_four_distances(choices, g) for g in {r[4] for r in index[1:]}}
+    shortcuts = []
+    fallback = [['记录号', '起点学科', '起点知识点编号', '起点知识点', '册次年级', '分支',
+                 '通用选练编号', '通用选练知识点', '核对原因']]
     for row in index[1:]:
         code, grade, start = row[0], row[4], row[9]
         refs = {}
@@ -633,9 +651,23 @@ def five_four_routes(table, selected):
         if not peer or not route:
             missing = 'same-subject' if not peer else 'cross-subject'
             raise ValueError(f'Missing {missing} route for {code} ({start}, grade {grade})')
+        distance = distances[grade]
+        short = []
+        if start in distance and any(refs[k][0].startswith('通用') for k in route):
+            if len(route) < distance[start]:
+                short = route
+            route = []
+            node = start
+            for remaining in range(distance[start], 0, -1):
+                options = neighbors(node, cross if remaining == 1 else same)
+                node = next(k for k in options if not refs[k][0].startswith('通用')
+                            and (remaining == 1 or distance.get(k) == remaining - 1))
+                route.append(node)
+        if start in distance and len(route) != distance[start]:
+            raise ValueError(f'Nonminimal five-four route: {code}')
         row.extend([len(peer), len(route)])
         row.append(local_grades.get(code, '教材登记或册名'))
-        for branch, keys in [('起点', [start]), ('同科', peer), ('跨科', route)]:
+        for branch, keys in [('起点', [start]), ('同科', peer), ('跨科', route), ('跨科短路径', short)]:
             prev = '' if branch == '起点' else start
             for pos, k in enumerate(keys, int(bool(prev))):
                 direction = reason = ''
@@ -644,14 +676,20 @@ def five_four_routes(table, selected):
                     direction = '顺向' if forward else '逆向回溯'
                     reason = edges[prev, k] if forward else edges[k, prev]
                 source, ref = refs[k]
-                steps.append([code, grade, branch, pos, prev, direction, reason, k,
-                              t[k]['subject'], t[k]['title'], t[k]['grade'], source, *ref,
-                              local_grades.get(source, '')])
+                output = shortcuts if branch == '跨科短路径' else steps
+                output.append([code, grade, branch, pos, prev, direction, reason, k,
+                               t[k]['subject'], t[k]['title'], t[k]['grade'], source, *ref,
+                               local_grades.get(source, '')])
+                if output is steps and source.startswith('通用'):
+                    why = '五四题组仅见于更高年级' if k in choices else '该知识点无已登记五四选练'
+                    fallback.append([code, row[1], start, row[10], grade, branch, k, t[k]['title'], why])
                 prev = k
     index[0].append('年级依据')
     steps[0].append('校本年级依据')
     table('routes/five-four/placements.csv', index)
     table('routes/five-four/steps.csv', steps)
+    table('routes/five-four/shortcuts.csv', [steps[0], *shortcuts])
+    table('routes/five-four/general-review.csv', fallback)
 
 
 def grade_routes(table, selected, folder='routes'):
@@ -1762,7 +1800,9 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     five_four_routes(table, selected)
     z.writestr('routes/five-four/README.txt', (
         '在 placements.csv 按版本、册次、单元选记录号，在 steps.csv 查同科和跨科分支。'
-        '步数为零表示本年级未找到可用路径。选练来源是记录号时可回查对应登记页，'
+        '主路径优先使用不超过册次年级的五四题组，可能涉及不同出版社和册次。'
+        'shortcuts.csv 仅列可借用通用选练缩短的跨科分支，从原起点出发。'
+        'general-review.csv 按步骤列主路径借用通用练习的原因。选练来源是记录号时可回查对应登记页，'
         '通用选练需另核版本。册次年级用于选题，不修改主年级。逆向查阅的理由保留原方向。'
         '按学科和题号查配套练习包。edition- 开头的记录按学科文件登记，页码见 steps.csv 位置列。'
         '册名明确写出年级时按册名补读年级。历史按高格庄中心初级中学的用书方案，涉及历史的路径也受此限制，详见 history-schedule.csv。'
