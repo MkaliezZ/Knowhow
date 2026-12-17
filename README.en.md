@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R604 · Comparing sources in senior history
+
+Use the R604 graph and practice packs together. Senior history adds 14 basic and eight transfer items (IDs containing `senior-source-comparison-`) and links 91 existing questions. Students distinguish namesakes in migration records, compare scheduled and actual train services, and check payments against agreed amounts. All 2,529 registered history pairs now have both modes, including 1,534 in junior and 995 in senior history.
+
+The bank holds 151,928 questions. Of 38,655 registered pairs, 142 in biology still lack one mode. See `review/outcome-gaps.csv`. Textbook completeness, historical sources and graph relationships require separate verification.
+
 ## R603 · Junior history practice coverage
 
 Use the R603 graph and practice packs together. Junior history adds 23 basic and two transfer items (IDs containing `junior-source-check-`) and links 45 existing questions. All 1,534 topic links across 183 registered junior history outcomes now have both modes. Students distinguish exam permits from admission records, check whether accounts are independent and relate labour records to irrigation schedules.

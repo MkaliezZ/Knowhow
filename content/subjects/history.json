@@ -226131,6 +226131,336 @@
         "只凭两村靠近同一河流就断定分水完全平均"
       ],
       "correct": 0
+    },
+    {
+      "id": "history.landsat-land-use-observation-coverage-resolution-and-comparability.senior-source-comparison-1",
+      "topic": "history.landsat-land-use-observation-coverage-resolution-and-comparability",
+      "prompt": "研究遥感技术怎样改变土地调查队的分工。哪组资料能直接比较采用卫星影像前后的工作安排？",
+      "hint": "找能看出谁负责哪道工序的记录。",
+      "feedback": "岗位表和日志可显示判读、现场复核等任务怎样分配。单张影像不能说明调查队的组织变化。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "同一地区两期调查的岗位表、外业日志和影像判读记录",
+        "一幅只有地块边界的卫星图",
+        "两个时期不同地区的降雨总量"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.technology-social-life-exhibit-reproducible-evidence-and-uncertainty.senior-source-comparison-2",
+      "topic": "history.technology-social-life-exhibit-reproducible-evidence-and-uncertainty",
+      "prompt": "研究铁路通车怎样改变沿线居民的通勤方式，应优先比较哪组记录？",
+      "hint": "区分能否乘车和居民是否实际乘车。",
+      "feedback": "时刻表说明出行条件，调查说明实际选择，合起来能检查技术变化与日常生活之间的联系。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "开工典礼出席人数与车站建筑面积",
+        "车票图案和铁路公司徽标的颜色",
+        "同一批沿线社区通车前后的出行调查和列车时刻表"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.aapravasi-ghat-registration-return-and-settlement.senior-source-comparison-6",
+      "topic": "history.aapravasi-ghat-registration-return-and-settlement",
+      "prompt": "模拟移民档案里，抵达册和返乡册各有一名同名工人。两册所记村名不同，旧地名表显示村庄曾更名。下一步怎样核验身份？",
+      "hint": "先还原登记时的地名，再核对个人信息。",
+      "feedback": "更名可能解释地址差异，却不能证明同一身份。多项相符且没有时间冲突才有较强依据。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "地名不同就判为两个人",
+        "直接按同名合并并统计为返乡者",
+        "核对更名时间、出生年份、登记号和亲属栏"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.chinese-educational-mission-enrollment-return-and-knowledge-use.senior-source-comparison-7",
+      "topic": "history.chinese-educational-mission-enrollment-return-and-knowledge-use",
+      "prompt": "留学名册和校友录中的两个中文姓名相同，英文拼法不同。哪组字段最适合先核对是否为同一人？",
+      "hint": "优先找能约束个人经历的信息。",
+      "feedback": "拼写差异可能来自转写习惯。个人背景和教育时间线有助于区分同名者。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "两份资料的装订颜色",
+        "两所学校今天的招生总数",
+        "出生年、籍贯、入学年份和就读学校"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.windrush-1948-passenger-list-and-postwar-settlement-evidence.senior-source-comparison-8",
+      "topic": "history.windrush-1948-passenger-list-and-postwar-settlement-evidence",
+      "prompt": "1948年旅客名单中的某港口沿用旧名。整理家庭迁移地图时，应该如何标注？",
+      "hint": "区分记录形成时的称呼和今天的名称。",
+      "feedback": "原名便于复查，历史地图和沿革资料帮助确认位置，避免把同名异地混在一起。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "用今天最相近的拼写直接替换",
+        "保留原名，核对当年地图与地名沿革后补注今名",
+        "把旅客职业栏当作港口名称"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.early-prc-diplomacy-principles-conference-and-treaty-evidence.senior-source-comparison-31",
+      "topic": "history.early-prc-diplomacy-principles-conference-and-treaty-evidence",
+      "prompt": "给一次国际会议制作时空卡片，哪组材料最能核对会议的举办时间、地点与中国代表的发言？",
+      "hint": "三个字段分别需要哪些原始记录。",
+      "feedback": "日程与会址对应时间地点，发言稿对应代表提出的主张，不能用参会名单代替发言内容。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "后来发行的纪念邮票面值",
+        "会议日程、会址记录及署明日期的发言稿",
+        "当年所有参会国的人口总表"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.nanking-government-formal-unification-and-administrative-reach.senior-source-comparison-32",
+      "topic": "history.nanking-government-formal-unification-and-administrative-reach",
+      "prompt": "东北易帜通电可帮助确定事件的时间。若要在地图上表示各地实际响应的先后，最应补充什么？",
+      "hint": "区分发出通电和地方实际响应。",
+      "feedback": "各地回电或公告可以对照地点和时序，发出通电的日期本身不能代表所有地方的执行时间。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "各地当时的回电、公告及所署日期",
+        "同一通电的多种现代字体版本",
+        "今天的行政区面积排名"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.world-war-one-chinese-industry-output-imports-and-counterexamples.senior-source-comparison-37",
+      "topic": "history.world-war-one-chinese-industry-output-imports-and-counterexamples",
+      "prompt": "模拟工厂史料显示，进口减少后甲厂产量上升，乙作坊产量未变。要检验生产组织是否影响两者承接订单的能力，最适合补查什么？",
+      "hint": "同时查生产条件与订单是否实际完成。",
+      "feedback": "分工和设备记录可说明生产条件，订单与交付可检验实际反应。还需考虑资金和原料差异。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "两处同期的分工表、设备使用记录、订单量和交货记录",
+        "只比较两处建筑物现在的高度",
+        "仅凭进口减少认定所有作坊都已改成工厂"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.tazara-railway-cooperation-training-handover-and-service.senior-source-comparison-40",
+      "topic": "history.tazara-railway-cooperation-training-handover-and-service",
+      "prompt": "研究坦赞铁路沿线居民日常出行的变化，哪份资料能补充铁路移交文件没有说明的信息？",
+      "hint": "区分工程节点和交通工具的实际使用。",
+      "feedback": "移交文件记录工程进程，出行日记与客运记录能显示居民使用情况及其变化。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "移交仪式的座次表",
+        "沿线居民分期出行日记和车站客运记录",
+        "开工纪念章上的装饰图案"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.rosetta-decree-multiple-scripts-and-aligned-readings.senior-source-comparison-42",
+      "topic": "history.rosetta-decree-multiple-scripts-and-aligned-readings",
+      "prompt": "同一法令的三种文字版本与后来学者的译注都保留下来。整理证据时，应如何标明它们的关系？",
+      "hint": "区分文本版本、历史事件和研究解释。",
+      "feedback": "同一事件可能留下多个版本。对照能帮助释读，但不同版本不能自动算作独立事件。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "把每种文字都算作独立发生的一次立法",
+        "把译注中的解释全部当作法令原文",
+        "把同一法令的不同文本并列校读，另列后人译注"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.tazara-railway-cooperation-training-handover-and-service.senior-source-comparison-47",
+      "topic": "history.tazara-railway-cooperation-training-handover-and-service",
+      "prompt": "某铁路月报列计划开行20班、实际开行12班，另一份记录只统计其中8班货车。要向读者解释三项数字，怎样标注？",
+      "hint": "检查货车是否已包含在实际总班次中。",
+      "feedback": "12除以20得60%。货车属于实际开行班次的一部分，不能与总数再次相加。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "货车有8班，所以全部列车兑现率为40%",
+        "将12班和8班相加，说明计划全部完成",
+        "全部班次兑现率为60%，8班只说明其中货车数量"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.wartime-lend-lease-agreements-delivery-and-use.senior-source-comparison-52",
+      "topic": "history.wartime-lend-lease-agreements-delivery-and-use",
+      "prompt": "模拟援助档案中，协议批准120箱，发运单列90箱，接收方当月签收75箱。若报告要说明本月确认到货占批准量的比例，应怎样写？",
+      "hint": "分清批准、发运、签收三个节点。",
+      "feedback": "签收75箱除以批准120箱得62.5%。未在本月签收的部分不能直接判为遗失。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "按发运单计算为75%，认定已全部到货",
+        "按批准数量认定本月已收120箱",
+        "按签收单计算为62.5%，其余需核对后续记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.jinggangshan-local-social-investigation-and-revolutionary-adaptation.senior-source-comparison-61",
+      "topic": "history.jinggangshan-local-social-investigation-and-revolutionary-adaptation",
+      "prompt": "某份基层调查只走访一处山区的三个村。要研究政策调整前这里的土地使用情况，最合适的初始范围是什么？",
+      "hint": "先界定材料覆盖的人群、地点和时间。",
+      "feedback": "调查结论首先适用于实际走访范围。向外推广需要其他地区与时期的可比证据。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "同期全国全部城乡",
+        "从调查当年一直到今天的所有山区",
+        "调查所涉及的村庄和走访时段"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.technology-social-life-exhibit-reproducible-evidence-and-uncertainty.senior-source-comparison-65",
+      "topic": "history.technology-social-life-exhibit-reproducible-evidence-and-uncertainty",
+      "prompt": "技术史展览要比较电车通车前后居民的出行时间。怎样确定比较范围？",
+      "hint": "检查统计群体和路线是否一致。",
+      "feedback": "同路线和相似人群可减少距离及人员差异的影响，也要注意其他交通条件的变化。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "用通车后全市平均时间和通车前最快个人纪录对比",
+        "用两个城市不同年代的单次庆典行程比较",
+        "选同一路线、相近时段和可比人群的通车前后记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.andes-roads-quipu-and-administrative-coverage.senior-source-comparison-75",
+      "topic": "history.andes-roads-quipu-and-administrative-coverage",
+      "prompt": "研究安第斯山地道路的实际通达性，为什么不宜只量两座驿站在小比例尺图上的直线距离？",
+      "hint": "比较平面距离和地形约束。",
+      "feedback": "小比例尺图会省略局部起伏，结合地形和道路痕迹才能更好估算历史路线。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "直线距离总等于山路长度",
+        "山脊与坡度会改变实际路径，需要较详细的地形图和道路遗迹",
+        "只有现代国界才决定古代行程"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.shared-future-inquiry-negotiate-and-revise-cooperation-proposal.senior-source-comparison-79",
+      "topic": "history.shared-future-inquiry-negotiate-and-revise-cooperation-proposal",
+      "prompt": "跨地区防洪协作的会议纪要写着“双方同意共享水情”。这份纪要能直接说明什么？",
+      "hint": "区分达成承诺与落实效果。",
+      "feedback": "纪要可核对协商结果，执行频次要查传送日志，减灾效果还需比较灾情资料。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "信息已经每小时准时传送",
+        "两地水灾损失都已下降一半",
+        "会议记录了一项共享信息的约定"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.ethnic-area-public-education-language-access-and-actual-provision.senior-source-comparison-90",
+      "topic": "history.ethnic-area-public-education-language-access-and-actual-provision",
+      "prompt": "某地区教材登记表显示学校已签收一批双语教材。要研究学生能否在课堂上实际使用，还应选择哪些不同渠道的材料？",
+      "hint": "沿着学校收货到学生使用的过程找证据。",
+      "feedback": "发放清册、课堂记录和访谈分别反映领取、使用与学习经历，复制签收表不会增加独立证据。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "班级发放清册、课堂记录与学生访谈",
+        "同一签收表的三份扫描件",
+        "教材封面的三张不同角度照片"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.versailles-reparations-liability-assessment-and-receipts.senior-source-comparison-96",
+      "topic": "history.versailles-reparations-liability-assessment-and-receipts",
+      "prompt": "赔款清算表列本季应付120个记账单位，交付方声称已付90。要确认其中多少被收款方正式抵扣，下一步应怎样做？",
+      "hint": "应付、发出和认可入账是不同环节。",
+      "feedback": "对方验收与清算账能够检验交付方的说法，确定实际认可的金额。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "将应付120直接填为实付",
+        "把交付方同一份声明的多个译本相加",
+        "按批次将交付单与收款方验收记录、抵扣账对读"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.wwii-dictatorship-employment-series-and-rearmament-evidence.senior-source-comparison-101",
+      "topic": "history.wwii-dictatorship-employment-series-and-rearmament-evidence",
+      "prompt": "两份就业报告给出相反判断。一份按在岗人数统计，另一份按登记失业率统计。若要复核两种判断是否可以同时成立，应补查什么？",
+      "hint": "先找百分比的分母和统计对象。",
+      "feedback": "劳动力规模或登记规则改变时，在岗人数和失业率可能同时上升。需要统一口径后再解释。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只比较两份报道的标题长短",
+        "把就业人数和失业率直接相减",
+        "同期劳动力总量、登记资格变化和原始就业表"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.imperial-unity-inquiry-shared-goals-and-local-administrative-variants.senior-source-comparison-108",
+      "topic": "history.imperial-unity-inquiry-shared-goals-and-local-administrative-variants",
+      "prompt": "模拟两地行政档案显示，甲办结100件、乙办结160件。有人据此认定统一制度在乙地更有效。怎样检验这一解释？",
+      "hint": "考虑工作量和处理条件是否可比。",
+      "feedback": "办结数受受理规模影响。用可比案件的办结率和办理条件，才能检验制度执行的差异。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "补查受理总数、案件难度和办理期限，再比较同类案件办结率",
+        "只比较办结总数，数量大就说明制度更有效",
+        "把两地办结数相加，用合计数解释地区差异"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.versailles-reparations-liability-assessment-and-receipts.senior-source-comparison-110",
+      "topic": "history.versailles-reparations-liability-assessment-and-receipts",
+      "prompt": "两位研究者评价同一时期赔款负担，一人使用协议规定总额，另一人使用实际支付额占同期收入的比例。为什么结论可能不同？",
+      "hint": "比较金额对应的环节和分母。",
+      "feedback": "规定总额、实际支付和收入占比回答不同问题，应先对齐评价尺度，再讨论观点是否矛盾。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "两人研究同一时期，任何数字都应相同",
+        "只要资料署名不同，其中一份必定失实",
+        "前者衡量约定义务，后者衡量实际支付相对收入的压力"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.unesco-cultural-expressions-production-distribution-and-access.senior-source-comparison-113",
+      "topic": "history.unesco-cultural-expressions-production-distribution-and-access",
+      "prompt": "某地要评估传统工艺展是否既促进文化交流又满足传承人的需要。哪组材料最合适？",
+      "hint": "分别找能反映传播、传承和当地诉求的证据。",
+      "feedback": "展品来源与观众反馈有助判断交流情况，访谈和学徒记录可检验本地需求与持续传承。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "历届展品来源、传承人访谈、学徒持续参与记录和观众反馈",
+        "只统计海报的印刷量",
+        "只比较两次开幕式的时长"
+      ],
+      "correct": 0
     }
   ]
 }
