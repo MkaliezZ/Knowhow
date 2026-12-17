@@ -814270,6 +814270,552 @@
       "unit": "",
       "value": 3.0,
       "tolerance": 0.0
+    },
+    {
+      "id": "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position.paired-geometry-1",
+      "topic": "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position",
+      "prompt": "从 P 向直线 AB 作垂线，垂足 F 在线段 AB 内。AF＝6 厘米，FB＝8 厘米。A、B 两点间的距离是多少厘米？",
+      "hint": "先按 A、F、B 的顺序看底边。",
+      "feedback": "F 在 A、B 之间，AB＝AF＋FB＝14 厘米。",
+      "transfer": false,
+      "type": "number",
+      "unit": "厘米",
+      "value": 14.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.parallel-auxiliary-line-through-bend-connect-two-turns.paired-geometry-2",
+      "topic": "math.parallel-auxiliary-line-through-bend-connect-two-turns",
+      "prompt": "两条水平线平行，A 在上方直线上，B 在下方直线上，折点 P 在两线之间且在 A、B 右侧。从 A 到 P 的线段向右下倾斜 32°，从 B 到 P 的线段向右上倾斜 21°，均以水平向右为基准。较小的 ∠APB 是多少度？",
+      "hint": "过 P 向左画水平射线。",
+      "feedback": "由平行线的角关系，PA 和 PB 分处辅助射线上下两侧，夹角为 32°＋21°＝53°。",
+      "transfer": true,
+      "type": "number",
+      "unit": "度",
+      "value": 53.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.distinguish-an-attained-straight-view-angle-from-a-limit-when-a-route-crosses-the-goal-interior.paired-geometry-3",
+      "topic": "math.distinguish-an-attained-straight-view-angle-from-a-limit-when-a-route-crosses-the-goal-interior",
+      "prompt": "观测路线穿过线段 AB 的内点 Q，但规定不能在 Q 停留。P 可沿该直线无限接近 Q，路线与 AB 不重合。∠APB 能达到 180° 吗？",
+      "hint": "检查形成平角的点是否允许取到。",
+      "feedback": "只有在 Q 处两射线才反向共线。P 趋近 Q 时视角可趋近 180°，但每个允许位置的三角形内角都小于 180°。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "能，只要 P 离 Q 不到一厘米",
+        "不能，允许的点都与 A、B 构成非退化三角形",
+        "能，路线与 AB 有交点就够了"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case.paired-geometry-4",
+      "topic": "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case",
+      "prompt": "圆的半径为 6 厘米。圆上两点 A、B 间的直线距离最大是多少厘米？",
+      "hint": "把 A、B 分别连到圆心 O。",
+      "feedback": "AB 不超过 AO＋OB＝12 厘米。A、O、B 共线且 O 在中间时达到上限。",
+      "transfer": false,
+      "type": "number",
+      "unit": "厘米",
+      "value": 12.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.dynamic-geometry-test-congruence-while-preserving-given-constraints.paired-geometry-5",
+      "topic": "math.dynamic-geometry-test-congruence-while-preserving-given-constraints",
+      "prompt": "动态几何中两组三角形始终有 AB＝DE、AC＝DF。拖动顶点时，增加哪项约束就能用边角边保证 △ABC≌△DEF？",
+      "hint": "找出两条已知边的公共端点。",
+      "feedback": "两组边的夹角分别在 A 与 D。控制非夹角一般不能保证三角形全等。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "∠BAC＝∠EDF",
+        "∠ABC＝∠DEF",
+        "∠ACB＝∠DFE"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas.paired-geometry-6",
+      "topic": "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas",
+      "prompt": "平行四边形 ABCD 的对角线在 O 处垂直相交。要用边角边证明 △AOB≌△AOD，已有 AO 为公共边和两个直角，还缺哪一对相等的边？",
+      "hint": "等角两侧的边要分别对应。",
+      "feedback": "平行四边形的对角线互相平分，故 OB＝OD。得到全等后可推得相邻边 AB＝AD。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "AB＝CD",
+        "AO＝OC",
+        "OB＝OD"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.transfer-square-areas-to-hypotenuse-partitions-via-doubled-triangles.paired-geometry-7",
+      "topic": "math.transfer-square-areas-to-hypotenuse-partitions-via-doubled-triangles",
+      "prompt": "直角三角形两条直角边上的正方形面积分别为 9 和 16 平方厘米。斜边上的正方形面积是多少平方厘米？",
+      "hint": "把每块正方形的面积写成对应边长的平方。",
+      "feedback": "勾股定理给出斜边的平方等于两直角边平方之和，面积为 9＋16＝25。",
+      "transfer": false,
+      "type": "number",
+      "unit": "平方厘米",
+      "value": 25.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position.paired-geometry-8",
+      "topic": "math.reuse-a-perpendicular-altitude-in-two-right-triangles-and-track-foot-position",
+      "prompt": "屋架顶点 P 到水平底边 AB 的垂足 F 在 A、B 之间。PA＝13 米，PB＝15 米，AF＝5 米。求底边 AB 的长度。",
+      "hint": "两个直角三角形共用高 PF。",
+      "feedback": "PF²＝13²−5²＝144，FB²＝15²−144＝81，故 AB＝5＋9＝14 米。",
+      "transfer": true,
+      "type": "number",
+      "unit": "米",
+      "value": 14.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.distinguish-constant-axle-height-from-constant-gap-in-a-rolling-model.paired-geometry-9",
+      "topic": "math.distinguish-constant-axle-height-from-constant-gap-in-a-rolling-model",
+      "prompt": "矩形板边长为 6 厘米和 8 厘米，轴心在对角线交点。先让长边水平贴地，再转到一条对角线竖直且最低顶点触地。轴心升高了多少厘米？",
+      "hint": "比较短边的一半和对角线的一半。",
+      "feedback": "贴长边时轴高 3 厘米。对角线长 √(6²＋8²)＝10 厘米，竖直时轴高 5 厘米，升高 2 厘米。",
+      "transfer": true,
+      "type": "number",
+      "unit": "厘米",
+      "value": 2.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.measure-directional-width-with-two-parallel-support-lines.paired-geometry-10",
+      "topic": "math.measure-directional-width-with-two-parallel-support-lines",
+      "prompt": "两条平行支撑线分别通过矩形一条对角线的两个端点，都与该对角线垂直。矩形边长为 5、12 厘米，求两支撑线之间的距离。",
+      "hint": "垂直于两条平行线的线段才量出线间距离。",
+      "feedback": "该对角线恰是两支撑线之间的公垂线段，长度为 √(5²＋12²)＝13 厘米。",
+      "transfer": true,
+      "type": "number",
+      "unit": "厘米",
+      "value": 13.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.audit-equiprobability-from-the-randomization-mechanism.paired-geometry-11",
+      "topic": "math.audit-equiprobability-from-the-randomization-mechanism",
+      "prompt": "转盘指针方向均匀随机。红色区域由两个不重叠的扇形组成，圆心角分别是 40° 和 50°。蓝色区域由一个 90° 的扇形组成。哪种判断正确？",
+      "hint": "把同色扇形所对的弧合并考虑。",
+      "feedback": "红色合计 90°，蓝色也是 90°。均匀转向下，两者各占整圆的四分之一。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "红色概率是蓝色两倍，因为红色分成两块",
+        "蓝色概率更大，因为蓝色单块的弧更长",
+        "红蓝概率相等，因为所占圆心角总和相等"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector.paired-geometry-12",
+      "topic": "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector",
+      "prompt": "圆上 A、B、C 三点确定 ∠BAC＝56°，角平分线再交圆于 M，M 在不含 A 的弧 BC 上。该弧中从 B 到 M 的一段弧所对的圆心角是多少度？",
+      "hint": "先求 ∠BAM，再找它所对的弧。",
+      "feedback": "∠BAM＝28°。同弧所对圆心角为圆周角的两倍，所以为 56°。",
+      "transfer": true,
+      "type": "number",
+      "unit": "度",
+      "value": 56.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.locate-the-center-of-a-circular-paper-disk-with-two-right-angle-placements.paired-geometry-13",
+      "topic": "math.locate-the-center-of-a-circular-paper-disk-with-two-right-angle-placements",
+      "prompt": "在圆形纸片上取互异三点 A、B、C，量得 ∠ACB＝90°。要找圆心，可以先确定哪条线段是直径？",
+      "hint": "找直角所对的弦。",
+      "feedback": "直角所对弧的度数为 180°，弦 AB 为直径，取其中点即为圆心。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "AC",
+        "AB",
+        "BC"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle.paired-geometry-14",
+      "topic": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle",
+      "prompt": "以球门两端 A、B 为弦端点，参照圆的圆心为 O。劣弧 AB 对应 ∠AOB＝84°，观察点 P 在优弧 AB 上。视角 ∠APB 是多少度？",
+      "hint": "视角截取不含 P 的劣弧。",
+      "feedback": "同弧所对的圆周角是圆心角的一半，84°÷2＝42°。",
+      "transfer": false,
+      "type": "number",
+      "unit": "度",
+      "value": 42.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.construct-a-circumscribed-regular-polygon-from-tangents-at-equal-arc-points.paired-geometry-15",
+      "topic": "math.construct-a-circumscribed-regular-polygon-from-tangents-at-equal-arc-points",
+      "prompt": "要给圆作外切正六边形，已经找到圆周六等分点。在每个分点怎样画边所在的直线，才能保证各边与圆相切？",
+      "hint": "注意切点处半径与切线的夹角。",
+      "feedback": "过半径外端且垂直于半径的直线是切线。连接相邻分点得到的是内接多边形。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "依次连接相邻分点",
+        "过分点和圆心画直线",
+        "过分点作对应半径的垂线"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle.paired-geometry-16",
+      "topic": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle",
+      "prompt": "以球门两端 A、B 为弦端点作参照圆，半径为 10 米。一条平行于 AB 的直线路线到圆心的距离先为 12 米，再向圆心平移 2 米。平移后路线与圆有几个公共点？",
+      "hint": "先比较新的圆心距与半径。",
+      "feedback": "新圆心距为 12−2＝10 米，等于半径，故路线与圆相切，只有一个公共点。",
+      "transfer": true,
+      "type": "number",
+      "unit": "个",
+      "value": 1.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.locate-the-center-of-a-circular-paper-disk-with-two-right-angle-placements.paired-geometry-17",
+      "topic": "math.locate-the-center-of-a-circular-paper-disk-with-two-right-angle-placements",
+      "prompt": "只保留了一段圆弧，在弧上标出三个不共线的点 A、B、C。怎样只用直尺和圆规恢复原圆心？",
+      "hint": "圆心到三个点的距离相同。",
+      "feedback": "两条弦的垂直平分线交于唯一一点，此点到 A、B、C 等距。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "连接 AB 与 BC 的中点并取这条线段的中点",
+        "作 AB 与 BC 的垂直平分线并取交点",
+        "作 ∠ABC 的角平分线并任选一点"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.relate-the-angle-between-two-tangents-to-the-central-angle-at-their-contact-points.paired-geometry-18",
+      "topic": "math.relate-the-angle-between-two-tangents-to-the-central-angle-at-their-contact-points",
+      "prompt": "圆外一点 P 向圆作两条切线，切点为 A、B。测得 ∠APB＝68°。圆心为 O，求较小的 ∠AOB 的度数。",
+      "hint": "先在四边形 OAPB 中标出两个直角。",
+      "feedback": "半径与对应切线垂直，故 ∠AOB＝360°−90°−90°−68°＝112°。",
+      "transfer": true,
+      "type": "number",
+      "unit": "度",
+      "value": 112.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides.paired-geometry-19",
+      "topic": "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides",
+      "prompt": "直角三角形绕一直角边旋转得到圆锥，底面半径为 3 厘米，母线长 5 厘米。侧面展开成扇形，圆心角是多少度？",
+      "hint": "展开扇形的弧长等于底面周长。",
+      "feedback": "弧长为 6π 厘米，占半径 5 厘米的整圆周长的 3/5，故圆心角为 216°。",
+      "transfer": false,
+      "type": "number",
+      "unit": "度",
+      "value": 216.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.find-rectangle-side-diagonal-angles-from-the-central-angle-with-isosceles-triangles.paired-geometry-20",
+      "topic": "math.find-rectangle-side-diagonal-angles-from-the-central-angle-with-isosceles-triangles",
+      "prompt": "正方形 ABCD 的两条对角线交于 O。连接相邻顶点 A、B 得到等腰三角形 AOB。∠OAB 是多少度？",
+      "hint": "正方形的四个顶点将外接圆四等分。",
+      "feedback": "∠AOB＝90°，且 OA＝OB，两个底角均为 45°。",
+      "transfer": false,
+      "type": "number",
+      "unit": "度",
+      "value": 45.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.compare-enclosed-areas-of-specified-regular-shapes-under-the-same-perimeter.paired-geometry-21",
+      "topic": "math.compare-enclosed-areas-of-specified-regular-shapes-under-the-same-perimeter",
+      "prompt": "用两根长度均为 24 厘米的细绳，一根围正方形，另一根围长 8 厘米的矩形。正方形比矩形多围出多少平方厘米？",
+      "hint": "由周长分别求出正方形边长和矩形宽。",
+      "feedback": "正方形面积 6²＝36，矩形宽 12−8＝4，面积 32，二者相差 4 平方厘米。",
+      "transfer": true,
+      "type": "number",
+      "unit": "平方厘米",
+      "value": 4.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.construct-a-circumscribed-regular-polygon-from-tangents-at-equal-arc-points.paired-geometry-22",
+      "topic": "math.construct-a-circumscribed-regular-polygon-from-tangents-at-equal-arc-points",
+      "prompt": "圆外切正八边形各边的切点把圆周八等分。相邻两个切点所对的较小圆心角是多少度？",
+      "hint": "一周是 360°。",
+      "feedback": "八个相等的圆心角总和为 360°，每个为 360°÷8＝45°。",
+      "transfer": false,
+      "type": "number",
+      "unit": "度",
+      "value": 45.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof.paired-geometry-23",
+      "topic": "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof",
+      "prompt": "展板要用三根木条的实测长度判定拼出的三角形是否为直角三角形。已知最长边 c 满足 c²＝a²＋b²。此时直接使用哪一命题？",
+      "hint": "分清已知的是边长关系还是角的类型。",
+      "feedback": "由平方关系推出直角，条件和结论与勾股定理交换，使用逆定理。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "勾股定理的逆定理",
+        "已知直角推出三边平方关系的正定理",
+        "等腰三角形的两个底角相等"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.add-triangle-areas-along-a-diagonal-after-finding-a-second-right-angle.paired-geometry-24",
+      "topic": "math.add-triangle-areas-along-a-diagonal-after-finding-a-second-right-angle",
+      "prompt": "凸四边形 ABCD 沿对角线 AC 分成两个三角形。要证明其面积为 AC 乘以 B、D 到 AC 的距离之和的一半，直接依据是什么？",
+      "hint": "检查分割后能否直接相加。",
+      "feedback": "分别用底乘高的一半计算两个面积，再提取公共因子 AC/2，不需假设两高相等。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "四边形两条对角线一定相等",
+        "两三角形一定全等",
+        "两三角形共底 AC，内部不重叠且合成原图"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.dynamic-geometry-test-congruence-while-preserving-given-constraints.paired-geometry-25",
+      "topic": "math.dynamic-geometry-test-congruence-while-preserving-given-constraints",
+      "prompt": "几何软件中保持三角形两边及其夹角不变，连续拖动后第三边读数始终相同。要证明所有符合条件的三角形第三边都相等，应补哪一步？",
+      "hint": "普遍结论要说明任意两个图形的关系。",
+      "feedback": "有限次观察支持猜想。由边角边得全等，再由对应边相等完成证明。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "再拖动十次并保存截图",
+        "把读数保留到更多小数位",
+        "用边角边判定任意两个这样的三角形全等"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.measure-a-tilted-grid-square-by-subtracting-four-corner-triangles.paired-geometry-26",
+      "topic": "math.measure-a-tilted-grid-square-by-subtracting-four-corner-triangles",
+      "prompt": "网格中倾斜正方形被一个边长 7 的外框正方形包住，四角恰好留下四个直角边为 3 和 4 的三角形。用割补法求内正方形面积。",
+      "hint": "确认四个角上的区域互不重叠。",
+      "feedback": "外框面积 49，四个三角形面积共 4×3×4÷2＝24，剩余 25。",
+      "transfer": false,
+      "type": "number",
+      "unit": "平方单位",
+      "value": 25.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames.paired-geometry-27",
+      "topic": "math.prove-pythagoras-by-rearranging-the-same-pieces-in-equal-frames",
+      "prompt": "用同样的四个直角三角形在两个全等正方形框中分别拼摆，各框内三角形互不重叠。为什么两框剩余区域面积相同？",
+      "hint": "分开比较外框面积与被占面积。",
+      "feedback": "外框等大，四个三角形总面积相同。面积相等无需剩余部分全等。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "从相同面积中减去了相同的总面积",
+        "剩余区域一定形状相同",
+        "所有剩余区域的周长一定相等"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.transfer-square-areas-to-hypotenuse-partitions-via-doubled-triangles.paired-geometry-28",
+      "topic": "math.transfer-square-areas-to-hypotenuse-partitions-via-doubled-triangles",
+      "prompt": "一份勾股定理拼图证明已说明某矩形面积等于三角形甲面积的两倍，某正方形面积等于三角形乙面积的两倍。若甲乙全等，怎样推出矩形和正方形等面积？",
+      "hint": "把两个大图形分别写成小三角形面积的倍数。",
+      "feedback": "甲乙面积相等，其两倍也相等，故这两个大图形的面积相同。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "由全等得三角形等面积，再把等式两边同乘 2",
+        "由全等推出矩形和正方形的周长相同",
+        "只比较两个图形各有几条边"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.expression-identity-vs-agreement-at-one-value.paired-geometry-29",
+      "topic": "math.expression-identity-vs-agreement-at-one-value",
+      "prompt": "某人声称对所有实数 x 都有 (x＋1)²＝x²＋1。取哪个数能作反例？",
+      "hint": "反例要让左右两边不相等。",
+      "feedback": "代入 1，左边为 4，右边为 2。代入 0 时两边相等，不能用来推翻命题。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "x＝0",
+        "不存在反例",
+        "x＝1"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths.paired-geometry-30",
+      "topic": "math.derive-the-parallelogram-law-for-the-sum-of-squared-diagonal-lengths",
+      "prompt": "有人说所有平行四边形的两条对角线都等长。哪项能作为反例？",
+      "hint": "反例既要是平行四边形，又要有不等长的对角线。",
+      "feedback": "菱形是平行四边形，两条对角线长度不同。此菱形边长为 5，仍满足 6²＋8²＝4×5²，可见平方和关系并不要求两条对角线等长。另两种图形的对角线都相等。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "边长为 5 的正方形",
+        "一块对角线分别长 6 和 8 的菱形",
+        "长 6、宽 4 的矩形"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.separate-fit-of-finite-observations-from-proof-of-a-rule.paired-geometry-31",
+      "topic": "math.separate-fit-of-finite-observations-from-proof-of-a-rule",
+      "prompt": "记录表前两行是 (1,3)、(2,5)，据此猜测所有后续记录都符合 y＝2x＋1。哪条新增记录足以推翻这一猜测？",
+      "hint": "逐个代入对应的 x。",
+      "feedback": "x＝4 时规则给出 9，表中却为 8。一个不满足规则的已知点就能否定这个全称猜测。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "(3,7)",
+        "(4,8)",
+        "(5,11)"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.measure-directional-width-with-two-parallel-support-lines.paired-geometry-32",
+      "topic": "math.measure-directional-width-with-two-parallel-support-lines",
+      "prompt": "有人说任一凸图形在两条平行支撑线之间的宽度都与方向无关。下列哪个图形能推翻它？",
+      "hint": "比较矩形水平和竖直两个方向的宽度。",
+      "feedback": "矩形在这两个方向的宽度分别是 6 和 4。圆在任意方向的宽度均为直径。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "长 6、宽 4 的矩形",
+        "半径为 4 的圆",
+        "直径为 6 的圆"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.explain-the-thirty-degree-rectangle-fold-using-a-half-height-image-and-an-angle-bisector.paired-geometry-33",
+      "topic": "math.explain-the-thirty-degree-rectangle-fold-using-a-half-height-image-and-an-angle-bisector",
+      "prompt": "矩形纸折叠后，顶点 A 落在纸内水平中线上的 N 点。折痕上任取一点 P，已知 PA＝7 厘米，PN 是多少厘米？",
+      "hint": "折痕是 A 与 N 的对称轴。",
+      "feedback": "折痕上的点到一对对应点等距，所以 PN＝PA。",
+      "transfer": false,
+      "type": "number",
+      "unit": "厘米",
+      "value": 7.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.compare-best-viewing-angles-on-the-two-sides-of-an-oblique-route.paired-geometry-34",
+      "topic": "math.compare-best-viewing-angles-on-the-two-sides-of-an-oblique-route",
+      "prompt": "球门两端 A、B 和两条观测路线关于直线 l 对称，其中 A、B 关于 l 互换，路线也互换。路线一上的 P 关于 l 的像为 Q。若 ∠APB＝38°，则 ∠BQA 是多少度？",
+      "hint": "把两条视线的端点都映射过去。",
+      "feedback": "轴对称把 PA、PB 分别映到 QB、QA，保持夹角大小。",
+      "transfer": true,
+      "type": "number",
+      "unit": "度",
+      "value": 38.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.recover-depth-information-lost-in-one-orthographic-view.paired-geometry-35",
+      "topic": "math.recover-depth-information-lost-in-one-orthographic-view",
+      "prompt": "模型中两个点横坐标和高度都相同，前后深度不同。沿深度方向作平行投影时两点重合。若改用前方有限距离处的点光源向后方屏幕投影，且两点不与光源共线，结果如何？",
+      "hint": "从点光源分别向两个点作射线。",
+      "feedback": "中心投影使用经过光源的射线。两点不与光源共线，两条不同射线在屏幕上产生不同交点。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "任何中心投影都必定重合",
+        "两点的投影分开，能看出原先被遮掉的差别",
+        "只要高度相同，两种投影就完全一样"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle.paired-geometry-36",
+      "topic": "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle",
+      "prompt": "圆柱罐直立错排，俯视图中相邻两排的两个相切圆圆心相距 10 厘米，沿排方向错开 6 厘米。两排中心线之间的垂直距离是多少厘米？",
+      "hint": "俯视图中，圆心连线是直角三角形斜边。",
+      "feedback": "排距平方为 10²−6²＝64，取正根得 8 厘米。",
+      "transfer": true,
+      "type": "number",
+      "unit": "厘米",
+      "value": 8.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.combine-signed-cardinal-legs-before-computing-a-straight-return-distance.paired-geometry-37",
+      "topic": "math.combine-signed-cardinal-legs-before-computing-a-straight-return-distance",
+      "prompt": "校园平面图以校门为原点，向东为 x 正向，向北为 y 正向，每格 1 米。由校门先向东 9 米，再向西 4 米，最后向北 6 米。终点横坐标是多少？",
+      "hint": "南北方向的移动不改变横坐标。",
+      "feedback": "向东记正，向西记负，横坐标为 9−4＝5。",
+      "transfer": false,
+      "type": "number",
+      "unit": "米",
+      "value": 5.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.survey-response-interval-options-no-overlap-no-gaps.paired-geometry-38",
+      "topic": "math.survey-response-interval-options-no-overlap-no-gaps",
+      "prompt": "调查全校学生每周阅读时间，只能访问部分学生。哪种安排既考虑年级差异，又保证每个非负时长只落在一个选项里？",
+      "hint": "同时检查抽样对象和区间端点。",
+      "feedback": "分年级随机抽取可覆盖不同年级。两个分界值 1、3 都只被计入一个区间。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "只访问读书社成员，两个相邻区间都包含 1 小时",
+        "只访问一个班，选项不包含恰好 3 小时",
+        "各年级随机抽取，选项为不足 1 小时、满 1 不足 3 小时、至少 3 小时"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.carbon-footprint-add-only-within-boundary-avoid-double-count.paired-geometry-39",
+      "topic": "math.carbon-footprint-add-only-within-boundary-avoid-double-count",
+      "prompt": "学生调查某月校园用电排放，汇总表中教学楼总计 360 千克，其中照明 90 千克。另有独立计量的体育馆 140 千克。两栋楼合计应报多少千克？",
+      "hint": "先标出已包含在总量中的子项。",
+      "feedback": "照明已经计入教学楼总量，不能重复加。两栋楼合计 360＋140＝500 千克。",
+      "transfer": true,
+      "type": "number",
+      "unit": "千克",
+      "value": 500.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.distinguish-zero-observed-hits-from-an-impossible-event.paired-geometry-40",
+      "topic": "math.distinguish-zero-observed-hits-from-an-impossible-event",
+      "prompt": "抛两次均匀硬币，按先后顺序列表。虽然之前五组试验都没有出现两次正面，但这次列表中仍有多少个结果是两次正面？",
+      "hint": "列出正正、正反、反正、反反。",
+      "feedback": "四个有序结果中正正占一个。之前没有观察到它，不代表它不在可能结果中。",
+      "transfer": false,
+      "type": "number",
+      "unit": "个",
+      "value": 1.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.zero-as-none-and-origin.paired-geometry-41",
+      "topic": "math.zero-as-none-and-origin",
+      "prompt": "小松鼠在标着 0 的起点有 3 颗松果。走到标着 2 的位置又捡到 1 颗，接着把手里的松果全放进篮子。现在手里还有几颗？",
+      "hint": "路上的数字表示位置，手里的松果要另外数。",
+      "feedback": "原有 3 颗又捡到 1 颗，共 4 颗。放下全部 4 颗后手里有 0 颗。",
+      "transfer": true,
+      "type": "number",
+      "unit": "颗",
+      "value": 0.0,
+      "tolerance": 0.0
     }
   ]
 }

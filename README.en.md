@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R591 · Geometry and statistics in compulsory education
+
+Use both R591 archives. Filter the student and teacher math sheets for IDs containing `paired-geometry-` to find 23 numerical questions and 18 multiple-choice questions. Topics include inscribed angles, the Pythagorean theorem, counterexamples, sampling and possible outcomes.
+
+All registered compulsory-education math pairs have both practice modes. The 85 remaining math gaps are in senior high. Across nine subjects, 854 registered pairs still lack one mode. See `review/outcome-gaps.csv` for individual entries.
+
 ## R590 · Math calculations and modeling
 
 The R590 graph and practice archives include 50 new compulsory-education math questions, with 28 basic and 22 transfer tasks. Filter the student and teacher math sheets for IDs containing `paired-model-`. The 30 numerical answers were independently recalculated. The 20 multiple-choice questions cover equations, feasible solutions, functions and domains.
