@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R590 · Math calculations and modeling
+
+The R590 graph and practice archives include 50 new compulsory-education math questions, with 28 basic and 22 transfer tasks. Filter the student and teacher math sheets for IDs containing `paired-model-`. The 30 numerical answers were independently recalculated. The 20 multiple-choice questions cover equations, feasible solutions, functions and domains.
+
+Math has 126 outcome–topic pairs with only one practice mode. Across 38,655 registered pairs in nine subjects, 463 lack basic questions and 432 lack transfer questions. See `review/outcome-gaps.csv`.
+
 ## R589 · Geography maps, regional comparisons and fieldwork
 
 Use both R589 archives together. Geography adds 25 new questions and reuses 80 existing ones across 71 outcomes. Look up the 105 mappings in `outcome-questions.csv` for exercises on route distances, historical map comparisons and regional service areas.
