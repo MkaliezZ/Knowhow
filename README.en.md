@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R605 · Biological models and evidence
+
+Use the R605 graph and practice packs together. Ten new basic and six new transfer questions (IDs containing `model-evidence-`) plus 65 existing exercises close 33 junior and 48 senior biology gaps. Students compare population densities across different areas, distinguish snapshots from trends and check whether two timestamps share a common reference.
+
+The bank holds 151,944 questions. Of 38,655 registered pairs, 61 still lack one mode across junior biology (11) and senior biology (50). See `review/outcome-gaps.csv`. Textbook completeness and graph relationships require separate verification.
+
 ## R604 · Comparing sources in senior history
 
 Use the R604 graph and practice packs together. Senior history adds 14 basic and eight transfer items (IDs containing `senior-source-comparison-`) and links 91 existing questions. Students distinguish namesakes in migration records, compare scheduled and actual train services, and check payments against agreed amounts. All 2,529 registered history pairs now have both modes, including 1,534 in junior and 995 in senior history.

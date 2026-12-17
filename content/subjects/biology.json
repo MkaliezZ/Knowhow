@@ -215256,6 +215256,246 @@
       "correct": 0,
       "hint": "把历史年代与单位产出所用时间分开。",
       "feedback": "同等产量和质量要求下的工时才可用于比较效率，文献年代和口味偏好不能直接证明效率差异。"
+    },
+    {
+      "id": "biology.puberty-growth-curves-and-variation.model-evidence-3",
+      "topic": "biology.puberty-growth-curves-and-variation",
+      "prompt": "两条匿名身高曲线中，甲的快速增长期比乙早一年。展板据此写“只看身高就能确定性激素水平”。应如何修订？",
+      "hint": "先看纵轴记录的是身高还是激素水平。",
+      "feedback": "身高曲线能显示生长速度和时间差异。发育受多种因素影响，图中并未测量激素水平。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "两人同龄，所以两条曲线必须重合",
+        "曲线显示生长时间有差异，不能直接读出激素水平",
+        "增长较早说明身高变化只受性激素控制"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.endocrine-gland-hormone-target-map.model-evidence-4",
+      "topic": "biology.endocrine-gland-hormone-target-map",
+      "prompt": "教材示意图把睾丸、卵巢、甲状腺分别连到相关激素。哪一项属于性激素？",
+      "hint": "区分性腺和其他内分泌器官。",
+      "feedback": "雌激素属于性激素，参与青春期发育。甲状腺激素和胰岛素有其他主要调节功能。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "甲状腺激素",
+        "雌激素",
+        "胰岛素"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.endocrine-gland-hormone-target-map.model-evidence-15",
+      "topic": "biology.endocrine-gland-hormone-target-map",
+      "prompt": "同学听到起跑声后迅速起跑，青春期身高则在较长时间内发生变化。哪项解释符合这两个例子？",
+      "hint": "比较两种变化的时间尺度与作用对象。",
+      "feedback": "听到信号后的运动涉及神经调节，持续生长还受多种激素等因素影响，两种调节可以协调作用。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "声音由性激素直接传给肌肉",
+        "身高增长只靠听觉反射",
+        "快速运动反应有神经系统参与，持续生长有激素参与"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.guard-cells-stoma-opening.model-evidence-24",
+      "topic": "biology.guard-cells-stoma-opening",
+      "prompt": "叶表皮图中，两枚保卫细胞之间可见一道开口。哪句话只描述图中能直接观察到的内容？",
+      "hint": "留意图像的空间和时间范围。",
+      "feedback": "图像显示局部开口。全天失水量和昨天的状态都需其他记录，不能靠一张图确定。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "此时整株植物的失水量达到全天最大",
+        "昨天这片叶的气孔一定全部关闭",
+        "两枚保卫细胞之间有空隙"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.endocrine-gland-hormone-target-map.model-evidence-39",
+      "topic": "biology.endocrine-gland-hormone-target-map",
+      "prompt": "教材关系图中，“内分泌腺分泌物经血液运输，作用于能识别它的靶细胞”描述的是哪类调节？",
+      "hint": "关注信号由谁产生、如何到达作用对象。",
+      "feedback": "内分泌腺分泌的激素可经血液到达靶细胞，与感受声音、清除异物的过程不同。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "听觉感受器接收声音",
+        "激素调节",
+        "吞噬细胞清除异物"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.endocrine-gland-hormone-target-map.model-evidence-40",
+      "topic": "biology.endocrine-gland-hormone-target-map",
+      "prompt": "青春期发育图中，卵巢与雌激素之间的箭头表示什么？",
+      "hint": "分清器官、激素和个体差异。",
+      "feedback": "卵巢是能分泌雌激素的器官。关系图说明分泌来源，不能确定每个人发育的具体时间。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "雌激素是一种生殖器官",
+        "卵巢能分泌雌激素",
+        "所有人会在同一年龄出现相同变化"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.blood-pressure-two-values-and-state.model-evidence-43",
+      "topic": "biology.blood-pressure-two-values-and-state",
+      "prompt": "两组模拟血压记录，一组来自安静休息时，另一组来自运动刚结束时。哪种表格最有助于读者发现比较限制？",
+      "hint": "让读者既看见测量结果也看见测量情境。",
+      "feedback": "分别列出指标、单位与状态能看出记录条件不同，不能直接把差异归因于人群特征。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "每组只保留一个最大值并删除状态",
+        "把两项读数合成一个无单位的总分",
+        "分列记录状态、收缩压、舒张压和单位"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.inheritance-testcross-recessive-tester-evidence.model-evidence-63",
+      "topic": "biology.inheritance-testcross-recessive-tester-evidence",
+      "prompt": "纸面遗传模型中，Aa 一方提供 A 或 a 的概率各为一半，aa 一方只提供 a。在完全显性且各组合机会相同的条件下，后代表现隐性性状的概率是多少？",
+      "hint": "列出另一方只能提供 a 时可能出现的组合。",
+      "feedback": "Aa 和 aa 各占一半，只有 aa 表现隐性性状。不能套用两个杂合子组合的比例。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "1/2",
+        "1/4",
+        "3/4"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.regulation-glial-support-versus-neuronal-signal.model-evidence-67",
+      "topic": "biology.regulation-glial-support-versus-neuronal-signal",
+      "prompt": "动画把接收刺激、沿轴突传递信号、肌肉收缩画成一条路径，又标出轴突旁的支持细胞。哪处字幕需要改正？",
+      "hint": "区分提供支持和沿轴突传递信号两种作用。",
+      "feedback": "胶质细胞具有多种支持和调节功能，不能据此把它们全部画成通向肌肉的运动神经元。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "神经元能沿轴突传递信号",
+        "所有胶质细胞都直接替代运动神经元向肌肉发出指令",
+        "部分胶质细胞为神经元提供支持"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.regulation-hormone-intervention-claim-evidence-and-tradeoff.model-evidence-68",
+      "topic": "biology.regulation-hormone-intervention-claim-evidence-and-tradeoff",
+      "prompt": "课堂反馈图中，下丘脑通过垂体调节甲状腺，甲状腺激素对上游有负反馈。假定其余条件不变，图中末端激素水平升高，上游促甲状腺激素的分泌趋势怎样？",
+      "hint": "沿反馈箭头判断促进还是抑制。",
+      "feedback": "在题给模型中，末端激素升高会加强对上游的抑制。模型只支持变化方向，不能给出精确幅度。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "趋于减少",
+        "必定同比例增加",
+        "垂体立即变成甲状腺"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.regulation-transplant-compatibility-versus-other-outcomes.model-evidence-69",
+      "topic": "biology.regulation-transplant-compatibility-versus-other-outcomes",
+      "prompt": "教学图甲标出免疫细胞识别移入组织的不同标记，图乙只显示器官功能变化。有人把乙图所有变化都归因于免疫识别，怎样评价？",
+      "hint": "把识别对象和后续结果分开。",
+      "feedback": "甲图给出识别线索，乙图呈现功能变化。两者同时出现不足以排除其他解释。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "图乙能直接显示全部免疫细胞识别了什么",
+        "只要出现不同标记，所有功能变化就必然同源",
+        "识别对象可从甲图判断，乙图的变化原因还需独立证据"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.ecology-mark-resight-bias-direction-and-closed-assumption.model-evidence-76",
+      "topic": "biology.ecology-mark-resight-bias-direction-and-closed-assumption",
+      "prompt": "两个同种动物种群各有约120只，甲分布在2平方千米内，乙分布在4平方千米内。按该次估计，哪个种群密度较高？",
+      "hint": "用估计个体数除以对应面积。",
+      "feedback": "甲约为每平方千米60只，乙约为30只。数量相同并不代表单位面积内个体数相同。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "乙，约为甲的两倍",
+        "甲，约为乙的两倍",
+        "两者数量相同，所以密度相同"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.ecology-population-management-threshold-and-rebound.model-evidence-78",
+      "topic": "biology.ecology-population-management-threshold-and-rebound",
+      "prompt": "湿地保护项目同时希望候鸟种群稳定、当地多种水鸟继续利用湿地。首年一种候鸟数量刚超过目标线。次年应怎样核查？",
+      "hint": "两个目标分别涉及种群趋势与物种多样性。",
+      "feedback": "连续同季记录有助于识别数量波动，多种水鸟的出现情况提供群落层面的证据，单次达标不能覆盖两个目标。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把该种首年数量直接当作湿地物种数",
+        "只统计宣传活动参与人数",
+        "在相同季节复查该种数量，并比较多种水鸟的持续出现记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.ecology-climate-water-scarcity-demand-flow-and-adaptation.model-evidence-79",
+      "topic": "biology.ecology-climate-water-scarcity-demand-flow-and-adaptation",
+      "prompt": "学校节水项目要比较改造前后的人均用水量。哪份材料适合作为基线？",
+      "hint": "基线应能还原行动前的同一指标。",
+      "feedback": "用水总量结合人数和天数可计算日均人均用水量，选同季能减少季节差异的干扰。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "改造后的宣传海报数量",
+        "邻校某一天的降水量",
+        "改造前同季的用水总量、在校人数和统计天数"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.cell-surface-volume-exchange-scaling.model-evidence-120",
+      "topic": "biology.cell-surface-volume-exchange-scaling",
+      "prompt": "两个模型都预测小立方体交换较快，但一个只考虑表面积与体积比，另一个还考虑表面通透性。哪种纸面比较最能区分这两种解释？",
+      "hint": "让一个模型认为相同、另一个模型预期不同。",
+      "feedback": "几何条件不变时，两者的表面积与体积比相同。若通透性不同仍对应交换差异，仅用几何比例就不足以解释。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "只把同一个立方体换一种颜色",
+        "形状与大小相同，给定不同的表面通透性",
+        "把边长和通透性同时改变且不记录数值"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.regulation-axon-propagation-latency-with-shared-clock.model-evidence-133",
+      "topic": "biology.regulation-axon-propagation-latency-with-shared-clock",
+      "prompt": "动画标出轴突上甲点记录到波峰为8毫秒，乙点为11毫秒，但两台记录器的起始时刻未知。怎样判断“信号从甲到乙用了3毫秒”这句话？",
+      "hint": "不同记录器的零点是否可比。",
+      "feedback": "只有时间基准一致且两个波峰对应同一次传播，时间差才能解释为传播时延。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只要两数相差3就证明传播用了3毫秒",
+        "把8与11相加作为传播时间",
+        "先核对两个时钟的共同起点和波峰对应关系"
+      ],
+      "correct": 2
     }
   ]
 }
