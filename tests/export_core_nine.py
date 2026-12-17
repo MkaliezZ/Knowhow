@@ -459,6 +459,126 @@ def relation_practice(table):
     return selected
 
 
+def five_four_routes(table, selected):
+    """Use the placement's own pair even when a topic occurs in several books."""
+    import hashlib
+    books = {}
+    registered = set()
+    choices = collections.defaultdict(list)
+    index = [['记录号', '学科', '版本', '册次', '册次年级', '单元', '章节', '印刷页',
+              '平台图序', '知识点编号', '知识点', '主年级', '基础题号', '迁移题号',
+              '原图', '阅读入口', '登记SHA256', '同科步数', '跨科步数']]
+    steps = [['记录号', '起点年级', '分支', '步序', '来自编号', '方向', '原关系理由',
+              '知识点编号', '学科', '知识点', '主年级', '选练来源', '选练年级',
+              '版本', '册次', '位置', '来源', '基础题号', '迁移题号']]
+    for path in sorted((root / 'textbooks').glob('five-four-r*.json')):
+        for book in json.loads(path.read_bytes()).values():
+            uid = book['book']
+            if uid in books or not book['placements']:
+                raise ValueError(f'Duplicate or empty volume: {uid}')
+            books[uid] = book
+            for i, x in enumerate(book['placements'], 1):
+                k, e = x['topic'], x['entry']
+                code = f'{uid}/{i:03d}'
+                pair = e['diagnostic_questions']
+                if (t[k]['subject'] != book['subject'] or x['title'] != t[k]['title']
+                        or t[k]['editions'].count(e) != 1 or uid not in e['reader']
+                        or uid not in e['reference'] or not e['reference'].endswith(f"/{x['leaf']}.jpg")
+                        or not re.fullmatch('[0-9a-f]{64}', x['sha256']) or len(pair) != 2
+                        or any(qt.get(q) != k or diagnostic_modes.get(q) != m
+                               for m, q in enumerate(pair))):
+                    raise ValueError(f'Invalid placement: {code}')
+                ref = [e['grade'], e['name'], e['volume'], e['location'], e['reference'], *pair]
+                choices[k].append((code, ref))
+                registered.add((k, tuple(pair), e['reference']))
+                index.append([code, book['subject'], *ref[1:3], ref[0], e['unit'], e['chapter'],
+                              x['printed'], x['leaf'], k, x['title'], t[k]['grade'], *pair,
+                              e['reference'], e['reader'], x['sha256']])
+    if not books:
+        raise ValueError('No five-four volumes')
+    review = [['学科', '知识点编号', '版本', '册次', '位置', '来源', '缺项', '基础题号', '迁移题号']]
+    for k, topic in sorted(t.items()):
+        for e in topic['editions']:
+            if '五四' not in e['name']:
+                continue
+            ids = e.get('diagnostic_questions', [])
+            if (k, tuple(ids), e.get('reference')) in registered:
+                continue
+            named_grade = re.fullmatch(r'([一二三四五六七八九])年级[上下]册', e['volume'])
+            if named_grade:
+                grade = '一二三四五六七八九'.index(named_grade[1]) + 1
+                if e.get('grade', grade) != grade:
+                    raise ValueError(f'Grade conflicts with volume name: {k}')
+                e = dict(e, grade=grade)
+            missing = [label for label, ok in [('册次年级', e.get('grade')),
+                       ('原页', has_page(e)), ('题组', ids)] if not ok]
+            if missing:
+                pair = [next((q for q in ids if diagnostic_modes[q] == m), '') for m in (0, 1)]
+                review.append([topic['subject'], k, e['name'], e['volume'], e.get('location', ''),
+                               e.get('reference', ''), '、'.join(missing), *pair])
+                continue
+            ref = select_practice(dict(topic, editions=[e]))[3:]
+            token = json.dumps([k, e], sort_keys=True).encode()
+            code = 'edition-' + hashlib.sha256(token).hexdigest()[:20]
+            choices[k].append((code, ref))
+            index.append([code, topic['subject'], *ref[1:3], ref[0], e.get('unit', ''), e['chapter'],
+                          '', '', k, topic['title'], topic['grade'], *ref[-2:],
+                          e['reference'], e.get('reader', ''), ''])
+    if len({r[0] for r in index}) != len(index):
+        raise ValueError('Duplicate five-four placement code')
+    table('routes/five-four/review.csv', review)
+    for row in index[1:]:
+        code, grade, start = row[0], row[4], row[9]
+        refs = {}
+
+        def available(k):
+            if k not in refs:
+                options = [(c, r) for c, r in choices.get(k, ()) if r[0] <= grade]
+                if options:
+                    refs[k] = min(options, key=lambda v: (v[0] != code, v[1][1] != row[2],
+                                                           -v[1][0], v[0]))
+                elif max(t[k]['grade'], selected[k][3]) <= grade:
+                    refs[k] = ('通用选练（核对版本）', selected[k][3:])
+            return k in refs
+
+        def neighbors(k, links):
+            return sorted((p for p in links[k] if available(p)),
+                          key=lambda p: (p not in choices or refs[p][0].startswith('通用'),
+                                         (k, p) not in edges, p))
+
+        if not available(start) or refs[start][0] != code:
+            raise ValueError(f'Lost volume-specific start: {code}')
+        peer = neighbors(start, same)[:1]
+        queue = collections.deque([(start, [])])
+        seen = {start}
+        route = []
+        while queue:
+            node, trail = queue.popleft()
+            targets = neighbors(node, cross)
+            if targets:
+                route = trail + targets[:1]
+                break
+            for other in neighbors(node, same):
+                if other not in seen:
+                    queue.append((other, trail + [other]))
+                    seen.add(other)
+        row.extend([len(peer), len(route)])
+        for branch, keys in [('起点', [start]), ('同科', peer), ('跨科', route)]:
+            prev = '' if branch == '起点' else start
+            for pos, k in enumerate(keys, int(bool(prev))):
+                direction = reason = ''
+                if prev:
+                    forward = (prev, k) in edges
+                    direction = '顺向' if forward else '逆向回溯'
+                    reason = edges[prev, k] if forward else edges[k, prev]
+                source, ref = refs[k]
+                steps.append([code, grade, branch, pos, prev, direction, reason, k,
+                              t[k]['subject'], t[k]['title'], t[k]['grade'], source, *ref])
+                prev = k
+    table('routes/five-four/placements.csv', index)
+    table('routes/five-four/steps.csv', steps)
+
+
 def grade_routes(table, selected, folder='routes'):
     """Find the earliest feasible grade, then minimize hops at that grade."""
     rows = [['起点编号', '起点学科', '起点知识点', '起点年级', '最早可用年级', '步数',
@@ -1564,6 +1684,14 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     textbook_pages(table)
     chinese_lessons(table)
     selected = relation_practice(table)
+    five_four_routes(table, selected)
+    z.writestr('routes/five-four/README.txt', (
+        '在 placements.csv 按版本、册次、单元选记录号，在 steps.csv 查同科和跨科分支。'
+        '步数为零表示本年级未找到可用路径。选练来源是记录号时可回查对应登记页，'
+        '通用选练需另核版本。册次年级用于选题，不修改主年级。逆向查阅的理由保留原方向。'
+        '按学科和题号查配套练习包。edition- 开头的记录按学科文件登记，页码见 steps.csv 位置列。'
+        '册名明确写出年级时按册名补读年级。review.csv 列出缺项，未定年级的题号仅供教师复核。'
+        '仅覆盖已登记位置，未逐页重读，未重算图片哈希。').encode('utf-8-sig'))
     neighbors = grade_neighbors(table, selected)
     english_six_activities(table, selected)
     routes = grade_routes(table, selected)

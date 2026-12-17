@@ -2,6 +2,14 @@
 
 [简体中文](README.md) · English
 
+## R615 · Practice by volume in the five-four school system
+
+Pair R615 with R606 practice. Filter `routes/five-four/placements.csv` by edition, volume and unit, then find the record ID in `steps.csv` for the original questions and both branches. Check the edition of general practice suggestions. Zero steps indicate no eligible path.
+
+Of 22,069 entries with 五四 in the edition name, 21,280 across eight subjects and 86 edition–volume combinations have grade-specific practice for 5,228 distinct topics. Both branches are available for 21,026 entries. Another 254 lack at least one branch. The volume grade differs from the main grade for 11,786 entries. The index preserves both and reads 726 Chinese grades from explicit volume titles.
+
+The separate `review.csv` lists 784 history entries without confirmed volume grades and five entries without assigned questions (four civics, one mathematics). Counts cover registered entries only.
+
 ## R614 · Connections within geometry
 
 Pair R614 with R606 practice. Thirty new mathematics links include using the altitude of a triangle in an axial section to distinguish a cone’s height from its slant height. The nine subjects have 30,306 within-subject and 18,790 cross-subject links.
