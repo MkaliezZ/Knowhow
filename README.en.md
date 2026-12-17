@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R638 · Five-four English practice
+
+The graph adds 75 links within English and eight across subjects. Students locate Earth’s axis and orbital path on a diagram before describing the two motions with “rotates on its axis” and “orbits the Sun.”
+
+Use the R638 graph with R606 practice. The last 75 grade 9 English placements no longer need general practice. All 16,238 registered English placements and 21,785 of 22,064 across nine subjects use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 279. Counts use distinct placement IDs. A topic may appear in multiple placements.
+
 ## R637 · Grade 8 English practice
 
 The graph adds 85 links within English and eight from geography, civics, physics and mathematics. Students compare a monthly rainfall chart with an English country profile. They identify the wettest month and follow the chart from December into January to check when a rainy season spanning two calendar years starts and ends.
