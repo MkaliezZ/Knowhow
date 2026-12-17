@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R622 · Chinese practice in the five-four curriculum
+
+The R622 graph adds 12 Chinese links and uses the R606 practice pack. For example, students compare festival activities described in the poem *Qiqiao* with present-day accounts to identify which practices have continued.
+
+Another 65 Chinese placements now use five-four practice throughout both main routes, reducing those needing general practice from 210 to 145. Across nine subjects, 20,898 of 22,064 registered placements use five-four practice throughout. See `routes/five-four/general-review.csv` for the remaining 1,166.
+
 ## R621 · English practice in the five-four curriculum
 
 The R621 graph adds 51 English links and uses the R606 practice pack. For example, after reading a measurement with its unit, students use “above sea level” and “above the valley floor” to distinguish elevation from relative height.
