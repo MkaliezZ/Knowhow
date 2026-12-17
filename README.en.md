@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R639 · Chinese practice in grades 1–2
+
+The graph adds 43 links within Chinese and three across subjects. Students count everyone in a jump-rope picture, check the totals for turners and jumpers, then describe each person’s role.
+
+Pair the R639 graph with R606 practice. Another 46 Chinese placements now use five-four exercises throughout both primary routes, covering all registered Chinese placements in grades 1–2. Across nine subjects, 21,831 of 22,064 placements meet this criterion. The remaining 99 Chinese and 134 civics placements are listed in `routes/five-four/general-review.csv`.
+
 ## R638 · Five-four English practice
 
 The graph adds 75 links within English and eight across subjects. Students locate Earth’s axis and orbital path on a diagram before describing the two motions with “rotates on its axis” and “orbits the Sun.”
