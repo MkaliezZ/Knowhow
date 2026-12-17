@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R587 · Independent cross-subject practice for physics
+
+Eight physics topics have default textbook exercises one grade later than the topic grade. In the R587 graph archive, `routes/physics-independent/` offers alternatives for all eight. After checking what students have studied, assign six math connections and two chemistry connections from student.csv. Use teacher.csv for scoring and steps.csv to locate practice in the R586 exercise archive.
+
+The 19 steps use 34 distinct question IDs. Independent questions have no textbook page attribution. Textbook grades, default routes and Longkou selections are unchanged. Across nine subjects, 1,080 registered outcome–topic pairs still lack one practice mode.
+
 ## R586 · Physics and chemistry practice
 
 Use both R586 archives together. This release adds 28 physics questions. The 67 physics and 34 chemistry mappings reference 99 distinct exercises. Registered pairs in physics, Chinese and civics now have both practice modes. Under default grade assignments, eight physics topics still require cross-grade practice for cross-subject links.

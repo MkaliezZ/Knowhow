@@ -506,6 +506,54 @@ def grade_routes(table, selected, folder='routes'):
     table(f'{folder}/grade-review.csv', review)
 
 
+def physics_alternatives(table, selected):
+    """Offer separate teacher-selected routes without changing textbook grades."""
+    cards = json.loads((root / 'practice/physics-cross-grade-alternatives.json').read_bytes())
+    independent = {}
+    for card in cards:
+        key = card['path'][0]
+        ids = card['independent']
+        placed = {qid for e in t[key]['editions'] for qid in e.get('diagnostic_questions', [])}
+        if (key in independent or t[key]['subject'] != '物理' or len(ids) != 2
+                or placed.intersection(ids) or any(qt.get(qid) != key or
+                    diagnostic_modes.get(qid) != mode for mode, qid in enumerate(ids))):
+            raise ValueError(f'Invalid independent practice for {key}')
+        independent[key] = ids
+    header = ['起点编号', '知识点年级', '起点知识点', '目标学科', '目标知识点', '跨科任务']
+    student = [header]
+    teacher = [header + ['参考答案', '核答要点', '原教材选练年级', '原册次', '原页']]
+    steps = [['起点编号', '顺序', '知识点编号', '学科', '知识点', '知识点年级', '题组来源',
+              '基础题号', '迁移题号', '到下一步方向', '原关系理由']]
+    for card in cards:
+        path = card['path']
+        start, end = path[0], path[-1]
+        grade = t[start]['grade']
+        if (len(set(path)) != len(path) or t[end]['subject'] == '物理'
+                or any(t[k]['subject'] != '物理' for k in path[:-1])):
+            raise ValueError(f'Invalid subject transition for {start}')
+        task = [start, grade, t[start]['title'], t[end]['subject'], t[end]['title'], card['prompt']]
+        student.append(task)
+        teacher.append([*task, card['answer'], card['criteria'], selected[start][3],
+                        selected[start][5], selected[start][7]])
+        for i, key in enumerate(path):
+            entry = selected[key]
+            if t[key]['grade'] > grade or (key not in independent and entry[3] > grade):
+                raise ValueError(f'Later material on route {start}: {key}')
+            source = '独立题（无教材页码）' if key in independent else f'{entry[3]}年级 · {entry[5]} · {entry[6]}'
+            pair = independent.get(key, entry[8:10])
+            direction = reason = ''
+            if key != end:
+                nxt = path[i+1]
+                forward = (key, nxt) in edges
+                direction = '顺向' if forward else '逆向回溯'
+                reason = edges[key, nxt] if forward else edges[nxt, key]
+            steps.append([start, i+1, key, *entry[1:3], t[key]['grade'], source,
+                          *pair, direction, reason])
+    table('routes/physics-independent/student.csv', student)
+    table('routes/physics-independent/teacher.csv', teacher)
+    table('routes/physics-independent/steps.csv', steps)
+
+
 def destination_paths(table, selected):
     """Shortest lookup paths with exactly one subject change, on the last edge."""
     summary = [['起点学科', '目标学科', '起点总数', '直接到达', '经同科到达', '无单次跨科路径', '最长步数']]
@@ -1395,6 +1443,12 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     grade_neighbors(table, selected)
     english_six_activities(table, selected)
     grade_routes(table, selected)
+    physics_alternatives(table, selected)
+    z.writestr('routes/physics-independent/README.txt', (
+        '供教师确认学生已学相关内容后选用。student.csv 为跨科任务，teacher.csv 为核答表。'
+        'steps.csv 按起点编号和顺序列练习，题号对应九科练习包各科学生卷和教师卷。'
+        '独立题按知识点年级选用，不推定授课进度，也不改变教材题原有年级。'
+        '逆向回溯时，理由仍按原始关联方向表述。').encode('utf-8-sig'))
     # Only these three PEP volumes are modeled. Topic grades remain unchanged.
     schedule = {'必修第三册': 10, '选择性必修第二册': 11, '选择性必修第三册': 11}
     url = 'https://www.yantai.gov.cn/col/col94288/art/2026/art_1f07c2d1730d44f6b9c2406690b2126c.html'

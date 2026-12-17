@@ -1,0 +1,109 @@
+[
+  {
+    "path": [
+      "physics.coulomb-force-sign-distance",
+      "chemistry.explain-ionic-bonding-through-attraction-and-the-smallest-neutral-composition-ratio"
+    ],
+    "independent": [
+      "physics.coulomb-force-sign-distance.q3",
+      "physics.coulomb-force-sign-distance.q4"
+    ],
+    "prompt": "把两个离子看作点电荷。Ca²⁺ 和 Cl⁻ 的间距变为原来的两倍，作用力方向和大小怎样变化？只含这两种离子的中性化合物中，离子个数比是多少？",
+    "answer": "异号相吸，力的大小变为原来的 1/4。Ca²⁺ 与 Cl⁻ 个数比为 1∶2。",
+    "criteria": "分别写出距离平方反比和 2n(Ca²⁺)＝n(Cl⁻)。电荷守恒决定配比，距离不决定配比。"
+  },
+  {
+    "path": [
+      "physics.electric-field-test-charge",
+      "physics.electric-field-vector-superposition",
+      "math.vector-sum-forces-in-one-body-diagram"
+    ],
+    "independent": [
+      "physics.electric-field-test-charge.q3",
+      "physics.electric-field-test-charge.q4"
+    ],
+    "prompt": "取向东、向北为正方向。同一点两分场分别向东 3 N/C、向北 4 N/C。把 +2 μC 的试探电荷换为 −2 μC，求更换前后合力的分量和大小。",
+    "answer": "原合力为 (6,8) μN，新合力为 (−6,−8) μN，两者大小均为 10 μN。",
+    "criteria": "先叠加得到场强 (3,4) N/C，再乘带符号的电荷量。试探电荷改变时，外场不变。"
+  },
+  {
+    "path": [
+      "physics.electric-field-vector-superposition",
+      "math.vector-sum-forces-in-one-body-diagram"
+    ],
+    "independent": [
+      "physics.electric-field-vector-superposition.q3",
+      "physics.electric-field-vector-superposition.q4"
+    ],
+    "prompt": "取向右、向上为正方向，同一点两分场的分量为 (6,−2) 和 (−3,6)，单位 N/C。求合场强分量与大小。若这两组数表示作用于同一物体的力，算法和单位有什么变化？",
+    "answer": "合场强 (3,4) N/C，大小 5 N/C。若改成力，合力为 (3,4) N，大小 5 N。",
+    "criteria": "同一坐标系下逐分量相加，再用勾股关系求模。运算相同，量纲不同。"
+  },
+  {
+    "path": [
+      "physics.emf-terminal-voltage-load",
+      "physics.ohm-test-fixed-resistor",
+      "math.bnu-reciprocal-turn"
+    ],
+    "independent": [
+      "physics.emf-terminal-voltage-load.q3",
+      "physics.emf-terminal-voltage-load.q4"
+    ],
+    "prompt": "某电源电动势 6 V、内阻 1 Ω。两只相同的定值电阻并联，每只阻值由 4 Ω 换成 2 Ω。比较两次外电路电导、总电流和端电压。为什么电导翻倍而总电流没有翻倍？",
+    "answer": "电导从 0.5 S 到 1 S，总电流从 2 A 到 3 A，端电压从 4 V 到 3 V。",
+    "criteria": "两支路电导按倒数相加。外电阻由 2 Ω 变为 1 Ω，计入内阻后总电阻从 3 Ω 变为 2 Ω。不能把电动势当作恒定端电压。"
+  },
+  {
+    "path": [
+      "physics.equipotential-work-sign",
+      "physics.sh2-sign",
+      "math.vector-recover-vector-angle-from-normalized-dot-product"
+    ],
+    "independent": [
+      "physics.equipotential-work-sign.q3",
+      "physics.equipotential-work-sign.q4"
+    ],
+    "prompt": "匀强电场中电荷受恒力 (3,4) N。它先位移 (4,−3) m，再位移 (−4,0) m。由数量积判断哪段两端等势，哪段电场力做负功，并求后一段力和位移夹角的余弦。",
+    "answer": "第一段功为 0，两端等势。第二段功为 −12 J，夹角余弦为 −3/5。",
+    "criteria": "第一段 3×4＋4×(−3)＝0。第二段用 −12 除以 5×4，负余弦对应钝角。"
+  },
+  {
+    "path": [
+      "physics.magnetic-flux-oriented-area",
+      "math.bnu-r2-solid-roof-area"
+    ],
+    "independent": [
+      "physics.magnetic-flux-oriented-area.q3",
+      "physics.magnetic-flux-oriented-area.q4"
+    ],
+    "prompt": "一块面积为 8 m² 的斜屋面与水平面夹角 60°。把它看作平面线圈，匀强磁场竖直向上，大小 0.5 T。求水平投影面积和取朝上法线时的磁通量。仅改取相反法线会怎样？",
+    "answer": "水平投影为 4 m²，磁通量为 2 Wb。改取反向法线后磁通量为 −2 Wb，投影面积仍为 4 m²。",
+    "criteria": "用 8 cos 60° 算水平投影。投影面积非负，有向磁通量随法线约定反号。"
+  },
+  {
+    "path": [
+      "physics.magnetic-force-velocity-angle",
+      "math.svec-separate-a-spatial-vector-into-an-axial-projection-and-a-perpendicular-remainder"
+    ],
+    "independent": [
+      "physics.magnetic-force-velocity-angle.q3",
+      "physics.magnetic-force-velocity-angle.q4"
+    ],
+    "prompt": "磁场沿 z 轴正向。粒子速度 (3,4,12) m/s。写出沿磁场的投影向量和垂直分量。若只把 z 分量改为 24 m/s，磁力大小如何变化？",
+    "answer": "平行分量 (0,0,12) m/s，垂直分量 (3,4,0) m/s。磁力大小不变。",
+    "criteria": "从原向量减去轴向投影得垂直分量，模为 5 m/s。电荷量和磁场不变时，磁力大小只与垂直速率有关。"
+  },
+  {
+    "path": [
+      "physics.thermodynamic-first-law-signs",
+      "chemistry.interpret-chemical-system-energy-by-fixing-the-boundary-and-identifying-heat-and-work"
+    ],
+    "independent": [
+      "physics.thermodynamic-first-law-signs.q3",
+      "physics.thermodynamic-first-law-signs.q4"
+    ],
+    "prompt": "把密闭容器内的反应物及生成物作为系统。系统放热 80 J，同时外界压缩系统做功 30 J。用外界对系统做功为正的约定求内能变化，再换成系统对外做功为正的约定验算。",
+    "answer": "ΔU＝−80＋30＝−50 J。改用系统对外做功 W＝−30 J，ΔU＝Q−W＝−50 J。",
+    "criteria": "先固定系统边界。改变功的符号约定时要同时改变公式，反应放出的热不能重复计入。"
+  }
+]
