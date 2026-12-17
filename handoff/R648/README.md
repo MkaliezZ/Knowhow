@@ -18,7 +18,7 @@
 1. 从交接 ZIP 的 pending-catalog.csv 开始。国家平台目录版本 493379552 选取 1,050 条，363 个编号已引用，687 个待用书名、出版社、学制、册次、修订年份核对。编号不是整册覆盖率。五四道德与法治优先查一年级上册、三年级下册、五年级下册，见 next-books.csv。下载尝试已停止，无新原页结论。按正文标记印刷页和 PDF 页，核对题干与迁移任务，不能直接复制六三学制的页码。再查英语 331 条、数学 154 条及其余科目。
 2. review/textbooks.csv 有 21 条已登记原页待核，其中 20 条是人教版 PEP 新六下英语，试教项目及旧版不能替代新版正文。另 1 条为浙科版生物选择性必修 1。网页记录在 review/web-evidence.csv 单独核对。原页缺口与平台目录核对可能重叠，不能相加。
 3. 课标从 content/standards/ 各学科来源逐项反查，现有 outcome-gaps 只核已登记要求。新增内容后复核 tests/export_core_nine.py、tests/export_core_practice.py 及 tests/audit_core.py。按 tests/edge-smoke.mjs 和 tests/edge_smoke_process.py 的受控入口运行浏览器，保持静音、限时和退出清理。不要批量结束浏览器或其他工作进程。
-4. 发布前用当前提交重建学生与教师包、Windows 包并复查音频、检索、跨科跳转和课堂样例。公开仓库遵守 LICENSE、content/LICENSE 和 NOTICE.md，勿上传教材原件、凭据或个人目录。
+4. 发布前用当前提交重建学生与教师包、Windows 包并复查音频、检索、跨科跳转和课堂样例。公开仓库遵守 当前分支的 LICENSE 和 NOTICE.md。交接压缩包保留发布时的许可说明，勿上传教材原件、凭据或个人目录。
 
 ## 复现与核验
 

@@ -29,4 +29,4 @@ Every registered core topic has basic and transfer exercises, a same-subject lin
 
 ## License
 
-The service, UI and bundled original resources use [AGPL-3.0-only](LICENSE). Original teaching materials may also be used independently under [CC BY-SA 4.0](content/LICENSE). Third-party materials retain their own terms. See [attribution, deployment and historical licenses](NOTICE.md).
+The service, UI and bundled original resources use [AGPL-3.0-only](LICENSE). Third-party materials retain their own terms. See [attribution, deployment and historical licenses](NOTICE.md).

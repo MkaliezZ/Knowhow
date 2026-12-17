@@ -102,4 +102,4 @@ $Book.lessons[0].questions
 - [知识点、题目和关系](../../content/subjects)按所属知识点分文件。英语关系集中在 [english-links.json](../../content/subjects/english-links.json)。优先复用适合的知识点，有独立学习目标才建新点。保留已发布 ID 和已存会话的连续性。
 - [课标条款](../../content/standards)和[教材定位](../../content/textbooks)记录来源、印刷页、课标及基础题和迁移题。教材词表与 A–Z 可共用同一题组。公开提交包含原创题、原创听辨和可复核书影链接。课本扫描、第三方教辅和本地测试库留在公开提交范围之外。
 - [课标检查](../../src/standards.rs)、[命令入口](../../src/main.rs)、[HTTP 路由](../../src/api.rs)和[内嵌音频](../../src/audio.rs)按既有入口注册。全量验收先检查覆盖统计，再抽查原页、课堂实践与课标题证是否真正对应。已登记的条款数量是基线统计，完整度以实际对照为准。
-- 公库代码采用 AGPL-3.0-only，独立使用的原创题库、文本和录音采用 CC BY-SA 4.0，已发布的历史 MIT 版本仍按历史许可使用。修改版服务的 `KNOWHOW_SOURCE_URL` 应指向实际运行版本对应的完整源码。[代码许可](../../LICENSE) · [题库许可](../../content/LICENSE) · [历史许可](../../docs/licenses/MIT-historical.txt) · [资料来源与署名](../../NOTICE.md)
+- 代码与原创教学内容采用 AGPL-3.0-only，已发布的历史 MIT 版本仍按历史许可使用。修改版服务的 `KNOWHOW_SOURCE_URL` 应指向实际运行版本对应的完整源码。[代码许可](../../LICENSE) · [历史许可](../../docs/licenses/MIT-historical.txt) · [资料来源与署名](../../NOTICE.md)

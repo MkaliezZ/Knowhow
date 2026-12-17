@@ -29,4 +29,4 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 ## 许可
 
-服务、界面和随程序发布的原创资源采用 [AGPL-3.0-only](LICENSE)。独立使用原创教学内容时也可选择 [CC BY-SA 4.0](content/LICENSE)。第三方资料保留各自权利。详见[署名、部署与历史版本说明](NOTICE.md)。
+服务、界面和随程序发布的原创资源采用 [AGPL-3.0-only](LICENSE)。第三方资料保留各自权利。详见[署名、部署与历史版本说明](NOTICE.md)。
