@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R646 · National textbook catalog cross-check
+
+Filter `review/smartedu.csv` in the graph package by subject and volume to see topic counts, distinct exercises and topics with both exercise types. The four shards of [SmartEdu catalog](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json) version 493379552 yielded 1,050 records for the nine subjects across regular primary and secondary stages, including five-four programs, geography atlases and senior politics. Special education and records without a stage tag are excluded.
+
+Source or reader links match 357 resource IDs. The Zhejiang science edition of Homeostasis and Regulation has both exercise types for 123 of 124 linked topics. Check the remaining 693 IDs against alternate sources by title and edition. ID matches do not establish whole-book coverage. The Wu Xin grade 6 second-semester English listing still refers to the older edition. Use R606 practice.
+
 ## R645 · English preparatory practice and teacher reference
 
 Use `support-index.csv` with R606 practice for grades 1–2. All 82 preparatory topics now use the same within-subject and cross-subject exercises as `english-prep/recheck.csv`. Both topic and exercise grades stay at or below the starting grade.

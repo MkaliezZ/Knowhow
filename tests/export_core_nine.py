@@ -187,6 +187,37 @@ def practice_sources():
                           e.get('unit', ''), e['chapter'], e['location'], e.get('reference', ''), e.get('reader', '')]
 
 
+def catalog_review(table):
+    """Inventory exact platform IDs, never infer a page match from a similar title."""
+    source = root / 'textbooks/smartedu-core-493379552.csv'
+    with source.open(encoding='utf8', newline='') as f:
+        header, *books = csv.reader(f)
+    ids = {r[0] for r in books}
+    if len(books) != len(ids) or len(ids) != 1050 or any(len(r) != 7 or not all(r) for r in books):
+        raise ValueError('Invalid SmartEdu 493379552 inventory')
+    matches = collections.defaultdict(lambda: collections.defaultdict(set))
+    pattern = re.compile(r'\b[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\b', re.I)
+    for key, topic in t.items():
+        for e in topic['editions']:
+            links = ' '.join(e.get(field) or '' for field in ('reference', 'reader'))
+            for uid in ids.intersection(pattern.findall(links.lower())):
+                modes = matches[uid][key]
+                for qid in e.get('diagnostic_questions', []):
+                    if qt.get(qid) != key or qid not in diagnostic_modes:
+                        raise ValueError(f'Invalid catalog exercise: {uid} / {qid}')
+                    modes.add(qid)
+    result = [header + ['同编号知识点数', '去重题数', '双题型知识点数', '核查提示', '平台入口']]
+    for book in books:
+        topics = matches.get(book[0], {})
+        paired = sum(len({diagnostic_modes[q] for q in qs}) == 2 for qs in topics.values())
+        note = ('按书名和版本核对其他来源' if not topics else
+                '核对题型缺项' if paired < len(topics) else '已引用，仍需按目录核对全册')
+        result.append(book + [len(topics), len(set().union(*topics.values())), paired, note,
+                      'https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId='
+                      + book[0] + '&catalogType=tchMaterial&subCatalog=dzjc'])
+    table('review/smartedu.csv', result)
+
+
 def vocabulary_practice(table):
     import unicodedata
 
@@ -388,6 +419,7 @@ def source_tables(table):
                                        for mode in (False, True))])
     table('question-review.csv', queue)
     table('practice-sources.csv', rows)
+    catalog_review(table)
     table('practice-source-counts.csv', summary)
     return [r for r in rows if r[2] in READING_SUBJECTS.values()]
 
