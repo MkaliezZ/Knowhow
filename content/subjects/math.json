@@ -258153,6 +258153,90 @@
   ],
   "links": [
     {
+      "prerequisite": "english.farm-observation-chart-keep-conditions",
+      "unlocks": "math.bnu-four-lower-plot-order",
+      "strength": "helpful",
+      "reason": "对照英语种植日记，先确认两条记录跟踪的是同一株苗、用的是同一长度单位，再按日期标出株高。后一个点更高才表示这段时间长高了。"
+    },
+    {
+      "prerequisite": "civics.estimate-repeated-leftovers-with-conditions",
+      "unlocks": "math.bnu-four-lower-water-lot",
+      "strength": "helpful",
+      "reason": "把关紧水龙头前后每班每天少用的水量写清楚。若各班每天都节约同样多的水，按班数和实际上课天数相乘才能估出全校这批用水节省了多少。"
+    },
+    {
+      "prerequisite": "civics.keep-the-denominator-and-reported-period-when-sharing-a-civic-technology-result",
+      "unlocks": "math.compare-waste-amounts-on-an-equal-per-hundred-residents-basis",
+      "strength": "helpful",
+      "reason": "转述两社区一个月的借书记录时，把借阅册数和居民人数分别记下。用各自的册数除以各自的人数再乘一百，得到每百人借阅册数，避免把人口多当作借阅更频繁。"
+    },
+    {
+      "prerequisite": "civics.read-the-time-and-scope-of-an-incomplete-public-safety-summary",
+      "unlocks": "math.jj4a-bn-equivalent-units",
+      "strength": "helpful",
+      "reason": "摘录报道中的人数时，保留统计范围和“约”字。把一亿二千三百万人写成1.23亿人只换了单位，写成约1亿人则舍去了部分精度，转述时要交代区别。"
+    },
+    {
+      "prerequisite": "civics.budget-for-need-before-promotion",
+      "unlocks": "math.pep5a-divisor-impact",
+      "strength": "helpful",
+      "reason": "比较同价的两包同款铅笔时，先固定整包价格，再用总价除以支数。支数更多的一包单价更低，但购买前还要核对是否需要这么多。"
+    },
+    {
+      "prerequisite": "english.recipe-scale-each-ingredient-by-same-factor",
+      "unlocks": "math.pep5a-scale-contrast",
+      "strength": "helpful",
+      "reason": "把食谱的份数和面粉总质量都加倍，每份面粉质量这个商不变。再把长方形烤盘的长和宽都加倍，铺满盘底的面积这个积却变为四倍。"
+    },
+    {
+      "prerequisite": "english.recipe-scale-each-ingredient-by-same-factor",
+      "unlocks": "math.sh54-5a-factor-vs-one",
+      "strength": "helpful",
+      "reason": "读食谱时先把原来的份数看作一倍。要做原来0.8倍的份数，面粉用量就应少于原量，做1.2倍则应更多，可以在计算前预判乘积大小。"
+    },
+    {
+      "prerequisite": "english.read-celsius-and-fahrenheit-labels-in-english",
+      "unlocks": "math.bnu-six-lower-domain-expand",
+      "strength": "helpful",
+      "reason": "在摄氏温度记录上把2°C再降低5°C，原有的非负数不足以写出结果。保留摄氏单位，用负数写成−3°C，才能记下越过零点后的读数。"
+    },
+    {
+      "prerequisite": "english.recipe-scale-each-ingredient-by-same-factor",
+      "unlocks": "math.bnu-six-lower-share-pack",
+      "strength": "helpful",
+      "reason": "从英语食谱摘出原来两种食材的克数。新配方只给出其中一种的克数时，用它求出放大倍数，再把另一种按同一倍数换算，才能保持配比。"
+    },
+    {
+      "prerequisite": "english.she54-six-lower-distinct-month-city",
+      "unlocks": "math.negative-quantity-baseline-and-sign-convention",
+      "strength": "helpful",
+      "reason": "读两座城市同月的摄氏气温时，先核对两列是否共用0°C作参照。−4°C指低于该零点4摄氏度，不能据此说当地比昨天降了4摄氏度。"
+    },
+    {
+      "prerequisite": "english.make-an-english-resource-saving-plan-with-checkable-actions",
+      "unlocks": "math.pep6a-cut-disks",
+      "strength": "helpful",
+      "reason": "要核查“改剪小圆更省纸”的计划，先限定两张正方形纸一样大。分别从纸张面积中减去一个大圆或全部小圆的面积，再比较余料，不能只数剪出的圆。"
+    },
+    {
+      "prerequisite": "english.allowance-ledger-distinguish-balance-from-flow",
+      "unlocks": "math.pep6a-sign-income",
+      "strength": "helpful",
+      "reason": "先从英语账本分出期初余额、收入和支出。约定流入记正、流出记负后，只给本次收支标方向，期初余额留作计算结余的起点。"
+    },
+    {
+      "prerequisite": "english.jieli6b-climate-p18",
+      "unlocks": "math.pep6b-cold-range",
+      "strength": "helpful",
+      "reason": "在同月两地的记录中只取摄氏气温列。若一地为−3°C，另一地为5°C，从−3到0再到5共跨8摄氏度，衣着描述不能替代这两个读数。"
+    },
+    {
+      "prerequisite": "english.she54-six-lower-distinct-month-city",
+      "unlocks": "math.pep6b-negative-compare",
+      "strength": "helpful",
+      "reason": "对齐英语气温表中的月份和摄氏单位后，保留两个读数的负号。−2°C比−8°C离零点更近，所以前者气温更高。"
+    },
+    {
       "prerequisite": "civics.realistic-schedule",
       "unlocks": "math.sh54-3a-accumulate-trips-across-days",
       "strength": "helpful",

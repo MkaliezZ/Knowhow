@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · English
 
+## R609 · Comparing negative numbers in a weather table
+
+Pair the R609 graph with R606 practice. Sixteen new links include matching months and units in an English weather table before comparing −2°C and −8°C. Compared with R608, 33 starts have shorter paths in `routes/by-grade.csv`, including 16 that went from five steps to one. Sixteen five-step starts remain. The nine subjects now have 49,035 links.
+
 ## R608 · Shorter routes for elementary mathematics
 
 Pair the R608 graph with R606 practice. Seven links from Chinese and civics to mathematics connect skills such as mapping a story to counting the legs of a round trip. Compared with R607, 11 starts have shorter routes in `routes/by-grade.csv`. The maximum fell from seven steps to five, with 32 starts still at five. The nine subjects have 30,276 within-subject and 18,743 cross-subject links. Route length does not measure learning difficulty.
