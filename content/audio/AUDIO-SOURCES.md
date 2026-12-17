@@ -3347,7 +3347,7 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 
 ## 冀教版小学英语三年级下册原创听辨
 
-下列 56 段配合独立编写的情境与题目，使用 Piper 的 `en_US-ljspeech-medium` 模型合成，采用单声道、22,050 Hz、16 位 PCM WAV。录音文本和成品按 CC BY-SA 4.0 发布。语音题使用有代表性的美式英语熟词作为参照。
+下列 56 段配合独立编写的情境与题目，使用 Piper 的 `en_US-ljspeech-medium` 模型合成，采用单声道、22,050 Hz、16 位 PCM WAV。语音题使用有代表性的美式英语熟词作为参照。
 
 | 文件 | 原创台词 |
 | --- | --- |
@@ -3410,7 +3410,7 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 
 ## 冀教版小学英语四年级上册原创听辨
 
-下列 50 段采用 Piper 的 `en_US-ljspeech-medium` 模型合成，采用单声道、22,050 Hz、16 位 PCM WAV。录音台词与题目独立编写，录音与台词按 CC BY-SA 4.0 发布。比较 ask、fast 和 father 时以本段英语口音为参照。
+下列 50 段采用 Piper 的 `en_US-ljspeech-medium` 模型合成，采用单声道、22,050 Hz、16 位 PCM WAV。录音台词与题目独立编写，比较 ask、fast 和 father 时以本段英语口音为参照。
 
 | 文件 | 原创台词 |
 | --- | --- |
@@ -3467,7 +3467,7 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 
 ## 冀教版小学英语四年级下册原创听辨
 
-下列 54 段采用 Piper 的 `en_US-ljspeech-medium` 模型合成，格式为单声道、22,050 Hz、16 位 PCM WAV。英文题境和录音台词独立编写。录音与台词按 CC BY-SA 4.0 发布。
+下列 54 段采用 Piper 的 `en_US-ljspeech-medium` 模型合成，格式为单声道、22,050 Hz、16 位 PCM WAV。英文题境和录音台词独立编写。
 
 | 文件 | 原创台词 |
 | --- | --- |
@@ -3528,7 +3528,7 @@ Knowhow 独立编写台词，用 Piper 1.8 和本页所列 LJSpeech medium 声�
 
 ## 冀教版小学英语五年级上册原创听辨
 
-这 50 段英语短录音使用 Piper 的 `en_US-ljspeech-medium` 模型合成，采用单声道、22,050 Hz、16 位 PCM WAV。英文试题情境与台词独立编写。录音及台词按 CC BY-SA 4.0 发布。
+这 50 段英语短录音使用 Piper 的 `en_US-ljspeech-medium` 模型合成，采用单声道、22,050 Hz、16 位 PCM WAV。英文试题情境与台词独立编写。
 
 | 文件 | 原创台词 |
 | --- | --- |

@@ -1,0 +1,109 @@
+# Knowhow 运行与接口参考
+
+[返回首页](../README.md)
+
+## 本地运行
+
+Windows Codex 接手可从仓库根目录读取交接包，内含 Windows 运行指引、验收基线和接手提示词。[R648 开发交接](../handoff/R648/README.md)
+
+安装 Rust 和 Cargo 后，在仓库根目录运行。首次构建需要下载锁定的依赖。
+
+```sh
+cargo run --release --locked -- check
+cargo run --release --locked -- coverage --enforce
+cargo run --release --locked -- coverage --by-volume 数学
+cargo run --release --locked -- coverage --by-volume 体育与健康 6
+cargo run --release --locked -- serve knowhow.sqlite 8799
+```
+
+`coverage --enforce` 同时检查原有 11 科的规模门槛和全库的孤立知识点。任一学科有知识点缺少关系时，命令返回失败，完整 ID 列在 JSON 的 `isolated_topic_ids` 中。
+
+核对逐页出处时，在命令输出或 `GET /api/coverage` 的 `subject_coverage` 中选择学科。每科的 `with_edition` 是有版本记录的知识点数，`with_page_reference` 是其中能定位到具体页的知识点数。同一知识点有多个页码仍只计一次。用 `topics - with_page_reference` 可算出该科在库知识点还缺多少逐页出处。
+
+`coverage --by-volume` 按库中登记的学科、版本和册次列出结果。命令末尾可以加学科名，再加年级（1 至 12，学前用 0）。指定年级后，只统计教材中适用于该年级的记录；同册高年级复习题不会计入低年级的已配题数。
+
+每册的 `registered_topics` 按知识点去重，`with_page_anchored_practice` 统计在该册同一原页记录上配有基础与迁移题的点。`missing_practice_topic_ids` 列出本册仍待配题的知识点，课堂观察目标另计入 `observation_only`。课标和配套资料按各自登记名称列出。同一知识点可关联多册，各册合计会重复计数。尚未录入的教材内容仍需对照原书核查。
+
+打开 `http://127.0.0.1:8799/` 使用学习界面。`GET /api/coverage` 给出当前覆盖统计和孤立知识点 ID（`isolated_topic_ids`），每科的 `linked_topics` 统计至少有一条先修或后续关系的知识点。`GET /api/topics` 支持按学科、年级、教材和单元检索。诊断会话保存在启动命令指定的本地数据库中。答题接口的 `next.type` 标明选择题、数值题或短文本题（`choice`、`number`、`text`）。短文本继续用同一个接口提交 `answer` 字符串，按题中要求输入词、短语或短句。专门检测大写的题保留大小写判分。`GET /api/practice/english-preparatory` 提供一至二年级可选听做活动的录音、打印图卡和教师观察判据。 [教师活动指南](../content/practice/english-preparatory.md)
+
+`GET /api/practice/english-primary-pep-grade6-lower-2013` 返回人教 PEP 六年级下册在架版的原页、知识点、题号和现行课标定位。按该接口给出的版本、册次和 `lessons[].section`，以小学六年级启动选练。
+
+`GET /api/practice/integrated-practice` 返回综合实践活动的学段、原表定位、诊断题和过程取证。推荐主题配有同学段准备题组。 [活动使用说明](../content/standards/integrated-practice.md)
+
+`GET /api/practice/english-primary-yilin-grade6-lower-2013` 返回译林版小学英语六下在架本原页及选练入口。使用接口所列版本、册次和栏目，以小学六年级发起诊断。
+
+`GET /api/practice/english-junior-shanghai-54-grade9-lower-2013` 返回沪教版五四学制英语九下在架版正文、项目及已登记附录的原页、知识点、题号和现行课标位置。使用返回的版本、册次及栏目发起初中九年级诊断。
+
+`GET /api/practice/english-junior-yilin-grade9-lower-2013` 返回译林九下在架版的原页、知识点和题号。按接口给出的版本、册次和 `lessons[].section`，以初中九年级发起诊断。
+
+`GET /api/practice/english-junior-yilin-grade9-upper-appendices` 提供译林新版九上附录的原页、选练栏目、知识点和题号。按返回的版本、册次和 `lessons[].section`，以初中九年级发起诊断。
+
+`GET /api/practice/english-junior-yilin-grade9-upper-workbook` 提供译林新版九上 Workbook 原页及 A1–C2 的小题定位、诊断题和课堂观察要求。按返回的 `lessons[].section` 可发起分项诊断。
+
+`GET /api/practice/english-junior-pep-grade8-upper-lexicon` 提供人教版八上逐词选练题号、印刷页和课标。分单元词表和 A–Z 可用各自的 `section` 发起同一题组。 [词表双索引](../content/textbooks/english-junior-pep-grade8-upper.md#分单元词表与-az-双索引)
+
+`GET /api/practice/english-junior-pep-grade8-lower-appendices` 提供人教版八下附录的逐项原页、基础题和迁移题及适用课标。用对应的 `section` 发起专项练习。 [八下附录逐项索引](../content/textbooks/english-junior-pep-grade8-lower-appendices.json)
+
+`GET /api/practice/english-primary-yilin-grade4-lower` 提供译林版小学四下正文、项目及附录的原页、课标和题号。用返回的版本、册次和 `lessons[].section` 发起小学四年级选练。 [译林版四下逐页对照](../content/textbooks/english-primary-yilin-grade4-lower.md)
+
+`GET /api/practice/english-primary-yilin-grade5-upper` 提供译林版小学五上的原页、课标和题号。按返回的版本、册次与 `lessons[].section` 发起小学五年级选练。 [译林版五上原页与诊断](../content/textbooks/english-primary-yilin-grade5-upper.md)
+
+`GET /api/practice/english-primary-yilin-grade4-upper` 提供译林版小学四上正文、项目及附录的原页、现行课标和题号。用返回的版本、册次和 `lessons[].section`，以小学四年级发起选练。 [译林版四上逐页对照](../content/textbooks/english-primary-yilin-grade4-upper.md)
+
+`GET /api/practice/english-primary-fltrp-grade3-upper` 提供外研版小学三上正文、逐词附录、原页、课标与题号。 [外研版小学三上逐页对照](../content/textbooks/english-primary-fltrp-grade3-upper.md)
+
+`GET /api/practice/english-primary-fltrp-grade3-lower` 提供外研版小学三下逐页原图、逐词选练范围、课标与题号。 [外研版小学三下逐页对照](../content/textbooks/english-primary-fltrp-grade3-lower.md)
+
+`GET /api/practice/english-primary-fltrp-grade4-upper` 提供外研版小学四上逐页书影、附录选练入口、课标和题号。 [四上逐页对照](../content/textbooks/english-primary-fltrp-grade4-upper.md)
+
+`GET /api/practice/english-primary-fltrp-grade6-upper` 提供外研版小学六上的逐页原图、课标和题号。 [六上原页与诊断](../content/textbooks/english-primary-fltrp-grade6-upper.md)
+
+`GET /api/practice/english-primary-fltrp-grade6-upper-lexicon` 提供六上分单元词表和 A–Z 的逐词原页、课标及题号。两个索引的 `section` 可分别选取同一题组。 [六上词表选练索引](../content/textbooks/english-primary-fltrp-grade6-upper-lexicon.json)
+
+`GET /api/practice/english-primary-fltrp-grade5-upper` 提供外研版小学五上正文、补充活动、剧本以及逐项专名和剧本词汇的页码、课标与题号。 [五上原页与诊断](../content/textbooks/english-primary-fltrp-grade5-upper.md)
+
+`GET /api/practice/english-primary-fltrp-grade5-upper-lexicon` 提供外研版五上分单元词表和 A–Z 的逐词原页、课标与题号。用各自的 `section` 可以启动同一词项的基础题与迁移题。 [五上词表选练索引](../content/textbooks/english-primary-fltrp-grade5-upper-lexicon.json)
+
+`GET /api/practice/english-primary-fltrp-grade5-lower` 提供外研版小学五下六单元的教材页、课标、双型题号和课堂取证建议。 [五下原页与诊断](../content/textbooks/english-primary-fltrp-grade5-lower.md)
+
+`GET /api/practice/english-primary-fltrp-grade5-lower-appendices` 提供词表、A–Z、专名和剧本词汇的页码、课标与题号。用返回的 `lessons[].section` 设置 `scope.unit`，结合对应的版本、册别和年级发起逐词诊断。 [五下附录选练索引](../content/textbooks/english-primary-fltrp-grade5-lower-appendices.json)
+
+`GET /api/practice/english-junior-pep-grade8-lower-lexicon` 提供八下普通词项的两份原页索引、课标与题号。分单元和 A–Z 的 `section` 可分别发起同一词项的题组。 [八下词表选练索引](../content/textbooks/english-junior-pep-grade8-lower-lexicon.json)
+
+`GET /api/practice/english-junior-pep-grade9-upper-appendices` 提供人教版九上附录分项的原页、知识点与题号。使用返回的 `lessons[].section` 可按具体动词、专名或语法条目发起诊断。
+
+`GET /api/practice/chinese-senior-references` 返回高中语文教学提示、课内外读物建议和古诗文背诵原页索引。`learning_contents` 可作课标学习范围，已配逐篇诊断的普通条目带有 `exercise.section` 和知识点 ID。「古代文论选段」每个分项的练习登记在 `selections[].exercise`。[高中语文课堂使用说明](../content/practice/chinese-senior-standards.md)
+
+已核对的统编小学语文十二册通过 `GET /api/practice/chinese-primary-pep-{册别}` 提供教材入口、原页和相应学段的课标关联。册别为 `grade1-upper`、`grade1-lower`、`grade2-upper`、`grade2-lower`、`grade3-upper`、`grade3-lower`、`grade4-upper`、`grade4-lower-2019`、`grade5-upper`、`grade5-lower-2019`、`grade6-upper` 或 `grade6-lower-2019`。按入口诊断时设置对应 `grade`，将返回的 `edition`、`volume` 和 `lessons[].section` 填入 `scope` 中对应的 `edition`、`volume` 和 `unit`。
+
+一年级上、下册均返回 `recognition_practice`、`writing_practice` 与 `radical_practice`，上册另有 `stroke_practice`。二年级和三年级上、下册、四年级和五年级的上册及在架下册接口返回 `recognition_practice`、`writing_practice` 和 `word_practice`。六年级上册及在架下册的两张附表使用 `writing_practice` 和 `word_practice`。逐字逐词选练用该项的 `section` 填入 `scope.unit`，沿用对应的册次、教材版本与年级筛选。两题预算依次给出基础题和迁移题，写字迁移题的 `next.type` 为 `text`。教材接口的 `writing_observation` 提供手写观察方法。一个字在同类栏目有多个读音时，`section` 包含具体拼音，例如五年级下册的「多音 · 啊 · ā」和「多音 · 啊 · a」。
+
+五四学制初中语文六年级上下册使用 `GET /api/practice/chinese-junior-pep-five-four-grade6-{upper|lower}`。按年级 6、学段初中及返回的教材版本、册次、栏目范围选练。
+
+五四学制初中语文七年级上下册使用 `GET /api/practice/chinese-junior-pep-five-four-grade7-{upper|lower}`。按年级 7、学段初中及返回的教材版本、册次、栏目范围选练。
+
+五四学制初中语文八年级上下册使用 `GET /api/practice/chinese-junior-pep-five-four-grade8-{upper|lower}`。按年级 8、学段初中及返回的教材版本、册次、栏目范围选练。
+
+五四学制初中语文九年级上册使用 `GET /api/practice/chinese-junior-pep-five-four-grade9-upper`，下册（2019 年审定）使用 `GET /api/practice/chinese-junior-pep-five-four-grade9-lower-2019`。按年级 9、学段初中及返回的教材版本、册次、栏目范围选练。
+
+统编初中语文七、八年级上、下册及九年级上册通过 `GET /api/practice/chinese-junior-pep-{册别}` 提供原页、第四学段课标关联和课堂观察项。册别为 `grade7-upper`、`grade7-lower`、`grade8-upper`、`grade8-lower` 或 `grade9-upper`。按入口诊断使用对应年级、学段初中，以及返回的 `edition`、`volume` 和 `lessons[].section`。
+
+在架 2018 年审定九年级下册使用 `GET /api/practice/chinese-junior-pep-grade9-lower-2018`。选练时使用该接口返回的教材版本和册次。课标字段对应 2025 年修订课标。
+
+统编高中语文五册通过 `GET /api/practice/chinese-senior-pep-{册别}` 提供教材入口、原页、课标学习内容和课堂观察项。册别依次为 `required-upper`、`required-lower`、`selective-upper`、`selective-middle` 和 `selective-lower`。把返回的 `edition`、`volume` 和 `lessons[].section` 分别填入诊断 `scope` 的 `edition`、`volume` 和 `unit`，即可按入口发起两题诊断。
+
+## 其他学科
+
+按同一原页的基础题和迁移题统计，九科以外的其余八门普通学科还有 542 个在库点待配。详见[各科覆盖表](../content/standards/STATUS.md)。
+
+## 继续开发
+
+知识点、诊断题和关系在 [content/subjects](../content/subjects)，课标条款与题号的对应关系在 [content/standards](../content/standards)。[教材定位](../content/textbooks)保留版本和页码，[课堂活动](../content/practice)说明应收集什么作品或操作证据。基础题、迁移题和学生实际完成的作品应分别核验。教材位置的 `diagnostic_questions` 可为指定栏目登记题号，至少包含同一知识点的一道基础题和一道迁移题。
+
+英语知识点按主年级归档为小学、初中七至九年级、高中共五份。题目随所属知识点归档，跨学段的教材定位仍可引用同一个知识点。英语学科的多数关系收录在 [english-links.json](../content/subjects/english-links.json)，部分分册新增关系随学段题库归档。
+
+```sh
+cargo fmt --check
+cargo test --release --locked
+cargo clippy --release --locked --all-targets -- -D warnings
+```
