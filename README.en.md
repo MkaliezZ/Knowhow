@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R585 · Chinese and civics practice
+
+Use both R585 archives together. Twenty-one new questions and 14 existing ones complete 33 Chinese and two civics outcome–topic pairs. Supplementary Chinese references are recorded in `reviewed_questions`, preserving existing textbook placements.
+
+All registered pairs for these two subjects now have both practice modes. Across nine subjects, 1,181 pairs still lack one mode. See `review/outcome-gaps.csv` for the list. Coverage counts do not assess classroom performance or the quality of student work.
+
 ## R584 · Math and English practice mappings
 
 Use the R584 graph with the R582 practice archive. Across 42 math and 14 English outcomes, 98 references to existing exercises were added (58 basic and 40 transfer). Look up exercises and answers by ID in `outcome-questions.csv`.

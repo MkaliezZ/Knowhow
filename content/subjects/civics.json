@@ -139275,6 +139275,36 @@
       "correct": 2,
       "hint": "替代方案能否在需要时满足需求。",
       "feedback": "协调不同生产环节要核实供给条件，增加渠道本身不能保证消除缺口。"
+    },
+    {
+      "id": "civics.keep-a-safety-map-label-source-and-revision-date-together.paired-practice-34",
+      "topic": "civics.keep-a-safety-map-label-source-and-revision-date-together",
+      "prompt": "同学发现展厅的新图和旧图把问讯台画在不同地方。要改班级参观图，哪种做法能让下次使用的人也知道改动依据？",
+      "type": "choice",
+      "options": [
+        "向展厅核对现用图，标出来源和核对日期再改图。",
+        "挑颜色鲜艳的图照着改，把日期擦掉。",
+        "按投票最多的位置改图，只记投票人数。"
+      ],
+      "correct": 0,
+      "hint": "既要查清现状，也要让别人能回查。",
+      "feedback": "向展厅查证后留下图的来源和核对日期，别人可以复查并及时更新。",
+      "transfer": true
+    },
+    {
+      "id": "civics.swimming-material.paired-practice-35",
+      "topic": "civics.swimming-material",
+      "prompt": "小林想知道游泳馆的参观时间有没有改。他手里只有去年的通知。下一步怎样做能查清楚？",
+      "type": "choice",
+      "options": [
+        "把去年的通知再抄一遍。",
+        "请老师帮忙核对场馆本周的参观通知。",
+        "按自己喜欢的时间填上去。"
+      ],
+      "correct": 1,
+      "hint": "留意通知是哪一年的。",
+      "feedback": "旧通知只能说明当时的安排，核对场馆的新通知才能确认本周时间。",
+      "transfer": false
     }
   ]
 }

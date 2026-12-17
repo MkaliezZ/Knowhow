@@ -773680,6 +773680,291 @@
       "hint": "没有写出的办法要留作问题。",
       "feedback": "第一问以拿错水杯为依据，保留办法未知的状态，其余具体做法不能由现有文字确定。",
       "transfer": true
+    },
+    {
+      "id": "chinese.silent-read-locate-detail.paired-practice-2",
+      "topic": "chinese.silent-read-locate-detail",
+      "prompt": "默读阅览室门牌：“书包放进柜子。看完的书放到蓝车上。”小羽刚读完一本书，该把书放在哪里？",
+      "type": "choice",
+      "options": [
+        "书包柜里",
+        "门牌旁边",
+        "蓝车上"
+      ],
+      "correct": 2,
+      "hint": "找写着“看完的书”的那一句。",
+      "feedback": "“放到蓝车上”说的是看完的书，柜子是放书包的地方。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.cover-index-reading-strategy.paired-practice-3",
+      "topic": "chinese.cover-index-reading-strategy",
+      "prompt": "目录写着“种豆子、浇水、长出新叶”。默读这三行，猜一猜这本小书主要讲什么？",
+      "type": "choice",
+      "options": [
+        "豆子怎样长大",
+        "水壶怎样做成",
+        "各种叶子有什么不同"
+      ],
+      "correct": 0,
+      "hint": "试着把三行连成一件事。",
+      "feedback": "从播种、照料到长出新叶，这几个标题写出了豆子的生长过程。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.use-context-and-priorities-to-read-vernacular-classics.paired-practice-5",
+      "topic": "chinese.use-context-and-priorities-to-read-vernacular-classics",
+      "prompt": "浏览一回古白话故事，要找出店家何时认出了客人。下面哪处值得先停下来细读？",
+      "type": "choice",
+      "options": [
+        "店家瞧见那块玉佩，忙唤道：“原来是故人！”",
+        "门前挑着酒旗，风吹得呼呼响。",
+        "且说次日清晨，客人已离店赶路。"
+      ],
+      "correct": 0,
+      "hint": "留心能表示认出对方的称呼和动作。",
+      "feedback": "“故人”指老相识，“瞧见”“忙唤”把认出的时刻连到了玉佩上。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.use-context-and-priorities-to-read-vernacular-classics.paired-practice-8",
+      "topic": "chinese.use-context-and-priorities-to-read-vernacular-classics",
+      "prompt": "古白话故事里写：“那人叫声‘店家’，掌柜的应声从柜台后走出。”同桌把“店家”理解为店铺。用哪条批注纠正最合适？",
+      "type": "choice",
+      "options": [
+        "柜台放在店里，可见称呼的是房屋。",
+        "掌柜应声而来，可见这里是在称呼人。",
+        "先写喊话再写走出，可见店铺已经打烊。"
+      ],
+      "correct": 1,
+      "hint": "看看谁回应了这声招呼。",
+      "feedback": "前文是对人的呼唤，后文用掌柜的回应说明了称呼所指。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.reconstruct-a-choice-from-narrative-constraints.paired-practice-14",
+      "topic": "chinese.reconstruct-a-choice-from-narrative-constraints",
+      "prompt": "故事写小禾本想把最后一张彩纸剪成花，看见妹妹的纸船漏了，便把纸折成了新船。哪条读书笔记既概括转折，又有细节支持感受？",
+      "type": "choice",
+      "options": [
+        "小禾把做花的纸改折成船，我从这个改变看出她在意妹妹。",
+        "小禾把纸花送给妹妹，我觉得她很会装饰纸船。",
+        "妹妹要求小禾放弃做花，我觉得她想学剪纸。"
+      ],
+      "correct": 0,
+      "hint": "比较原先的打算和最后的行动。",
+      "feedback": "纸的用途因妹妹的需要而改变，这一处选择支持了读者的感受。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.check-that-a-quotation-supports-the-claim-it-is-used-for.paired-practice-17",
+      "topic": "chinese.check-that-a-quotation-supports-the-claim-it-is-used-for",
+      "prompt": "班会发言要建议增设午间借阅时段。哪句话引用了能直接支持建议的调查结果？",
+      "type": "choice",
+      "options": [
+        "“有二十名同学喜欢童话。”建议午间也开放。",
+        "“有二十名同学只有午休能来借书。”建议午间也开放。",
+        "“有二十名同学带了书签。”建议午间也开放。"
+      ],
+      "correct": 1,
+      "hint": "建议改变的是开放时间。",
+      "feedback": "可到馆的时段直接关系到开放时间，阅读喜好和书签数量不能说明午间需求。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.show-a-trait-by-changing-witness-reactions.paired-practice-18",
+      "topic": "chinese.show-a-trait-by-changing-witness-reactions",
+      "prompt": "写校运会见闻，想借旁人的反应表现小林从落后到追上的过程。哪一句最合适？",
+      "type": "choice",
+      "options": [
+        "小林早早换好鞋，在跑道边系紧鞋带。",
+        "跑道两边插着彩旗，终点旁摆着一排桌子。",
+        "起先同桌急得直跺脚，快到终点时，他跳起来喊：“追平了！”"
+      ],
+      "correct": 2,
+      "hint": "找出旁观者在两个时刻的反应。",
+      "feedback": "同桌由焦急到兴奋，喊声也交代了赛况的变化。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.show-how-an-ending-returns-to-an-opening-detail.paired-practice-19",
+      "topic": "chinese.show-how-an-ending-returns-to-an-opening-detail",
+      "prompt": "互改习作。开头是“那把小伞曾替我挡过雨”，结尾想写我开始照顾别人。哪句既照应开头又用对了标点？",
+      "type": "choice",
+      "options": [
+        "我撑开那把小伞，说，“一起走吧！”",
+        "我撑开那把小伞，说：“一起走吧！”",
+        "傍晚，天边的云慢慢散开了。"
+      ],
+      "correct": 1,
+      "hint": "检查小伞是否再次出现，再看说话前的提示语。",
+      "feedback": "小伞从曾经保护我到被我用来照顾别人。这里“说”在完整引语前，应接冒号。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.write-a-cartoon-inference-from-visible-evidence.paired-practice-20",
+      "topic": "chinese.write-a-cartoon-inference-from-visible-evidence",
+      "prompt": "漫画里两个人各举着一块“请节约用纸”的牌子，脚边却堆着他们刚丢掉的空白纸。改成广播短评，怎样让没看过画的人也听出讽刺？",
+      "type": "choice",
+      "options": [
+        "只读牌上的话，再请听众想象画面的颜色。",
+        "只说地上有纸，再断定两人都不会写字。",
+        "先说牌上的话，再说丢空白纸的动作，点出言行矛盾。"
+      ],
+      "correct": 2,
+      "hint": "画面能同时呈现的两件事，广播要分别说清。",
+      "feedback": "用口头描述还原标语和动作，听众才能判断讽刺的依据。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.write-a-cartoon-inference-from-visible-evidence.paired-practice-22",
+      "topic": "chinese.write-a-cartoon-inference-from-visible-evidence",
+      "prompt": "漫画短评写“公共座位要给大家用”。画里一人坐着，背包占了旁边的座位，另一人站着等。哪条生活事例最能说明短评的道理？",
+      "type": "choice",
+      "options": [
+        "出门前我把背包里的课本按大小排好。",
+        "等车时我发现座椅的颜色换了。",
+        "候车时我把包放到膝上，让站着的乘客坐下。"
+      ],
+      "correct": 2,
+      "hint": "找和图中同样涉及共享座位的行为。",
+      "feedback": "移开背包让别人坐下，具体说明怎样合理使用公共座位。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.show-a-trait-by-changing-witness-reactions.paired-practice-27",
+      "topic": "chinese.show-a-trait-by-changing-witness-reactions",
+      "prompt": "小说里，邻居先嫌修伞老人动作慢，看见他把每根伞骨都试了一遍后，又把自己的伞交给他。哪条批注说清了人物描写的方法？",
+      "type": "choice",
+      "options": [
+        "邻居始终不愿修伞，说明老人拒绝帮忙。",
+        "邻居试遍了伞骨，说明他比老人更懂修伞。",
+        "邻居由嫌慢到信任，侧面写出老人做事仔细。"
+      ],
+      "correct": 2,
+      "hint": "看谁在试伞，谁改变了看法。",
+      "feedback": "试伞的是老人，态度变化的是邻居。两者前后相连，突出老人的细致。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.exposition-structure-relationship.paired-practice-29",
+      "topic": "chinese.exposition-structure-relationship",
+      "prompt": "要给第一次来学校的客人写一段从校门到展厅的指引，怎样安排内容最方便边走边看？",
+      "type": "choice",
+      "options": [
+        "按建筑年代排列，在最老的楼前详写校史。",
+        "按展品大小排列，在最大的展品旁详写作者。",
+        "按行走顺序写路口，在要转弯处详写标志。"
+      ],
+      "correct": 2,
+      "hint": "想想读者途中最需要作什么决定。",
+      "feedback": "路线按空间顺序展开，转弯处写清标志能帮助读者判断方向。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.narrative-perspective.paired-practice-30",
+      "topic": "chinese.narrative-perspective",
+      "prompt": "写第一人称见闻，想保留误会到最后才解开的效果。“我”当时只看见同桌收起一张纸。开头怎样写最合适？",
+      "type": "choice",
+      "options": [
+        "他把纸折好放进口袋，我猜那是成绩单。",
+        "他把给我准备的惊喜贺卡收好，打算放学时送我。",
+        "他早已决定用贺卡给我一个惊喜，我当时全知道。"
+      ],
+      "correct": 0,
+      "hint": "限制在当时能看到或猜到的范围内。",
+      "feedback": "把猜测标明为猜测，既保留第一人称的知情范围，也给结尾留下揭晓的空间。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.field-question-from-observed-difference.paired-practice-1",
+      "topic": "chinese.field-question-from-observed-difference",
+      "prompt": "小鱼记下：“早上操场有三处小水洼，午后只剩一处。”他想明天接着观察。哪个问题可以用同样的方法回答？",
+      "type": "choice",
+      "options": [
+        "明天早上和午后各有几处水洼？",
+        "水洼最喜欢什么天气？",
+        "哪一处水洼最可爱？"
+      ],
+      "correct": 0,
+      "hint": "想想用眼睛看、用笔记能回答什么。",
+      "feedback": "再到同一操场数两次，就能用记录回答数量怎样变化。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.cover-index-reading-strategy.paired-practice-4",
+      "topic": "chinese.cover-index-reading-strategy",
+      "prompt": "要查“候鸟为什么秋天离开”，手边有《鸟的生活》，目录列“羽毛 6、筑巢 20、迁徙 38”。怎样先找到可能有用的材料？",
+      "type": "choice",
+      "options": [
+        "翻到第38页，看迁徙一章是否讲季节。",
+        "翻到第6页，只看羽毛的颜色。",
+        "抄下封面上的书名就作为答案。"
+      ],
+      "correct": 0,
+      "hint": "把问题中的动作和目录里的主题对应起来。",
+      "feedback": "随季节换地方生活属于迁徙，找到相应章节后还要核实正文。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.discussion-summarize-agreement.paired-practice-16",
+      "topic": "chinese.discussion-summarize-agreement",
+      "prompt": "甲说：“周五办朗读会，想请家长来。”乙说：“周五可以，邀请谁等问过大家再定。”给缺席同学转述时，哪句分清了共识和待定事项？",
+      "type": "choice",
+      "options": [
+        "两人都同意周五办，是否邀请家长还要商量。",
+        "两人已决定周五请家长来听。",
+        "两人都没有确定举办日期。"
+      ],
+      "correct": 0,
+      "hint": "把日期和邀请对象分开听。",
+      "feedback": "乙接受了日期，却保留了对邀请对象的意见，转述时要保留这个区别。",
+      "transfer": true
+    },
+    {
+      "id": "chinese.argument-unstated-assumption.paired-practice-31",
+      "topic": "chinese.argument-unstated-assumption",
+      "prompt": "“新阅览室座位更多，所以学生一定能读完更多书。”从座位数推到阅读量，发言者漏掉了哪项关键前提？",
+      "type": "choice",
+      "options": [
+        "新增座位会被利用，并使学生有机会完成更多阅读。",
+        "新阅览室的门牌是蓝色的。",
+        "旧阅览室的座位也有编号。"
+      ],
+      "correct": 0,
+      "hint": "找能把设施变化和阅读结果联系起来的条件。",
+      "feedback": "空着的座位不会自动增加阅读量，论证还需使用情况和阅读结果的证据。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.citation-context-boundary.paired-practice-32",
+      "topic": "chinese.citation-context-boundary",
+      "prompt": "社论写：“尽管试行首日出现排队，我们仍主张继续试行，理由是本周平均等候时间已经缩短。”哪条摘要保留了主张及主要依据？",
+      "type": "choice",
+      "options": [
+        "作者反对试行，因为第一天有人排队。",
+        "作者支持继续试行，依据是本周平均等候时间缩短。",
+        "作者认为每天都没有人排队。"
+      ],
+      "correct": 1,
+      "hint": "分清让步内容、中心判断和支持理由。",
+      "feedback": "“尽管”引出局部情况，“仍主张”点明立场，后句提供全周数据作依据。",
+      "transfer": false
+    },
+    {
+      "id": "chinese.narrative-perspective.paired-practice-28",
+      "topic": "chinese.narrative-perspective",
+      "prompt": "小说开篇写“我以为他把盒子丢了”，结尾写“原来他把盒子交到了失物招领处”。删去开头的“以为”，会怎样影响读者对叙述的理解？",
+      "type": "choice",
+      "options": [
+        "更清楚地标出这只是当时的猜测。",
+        "把叙述者当时的推测写成了事实，和结尾产生冲突。",
+        "只改变句子长短，不影响叙述者的知情范围。"
+      ],
+      "correct": 1,
+      "hint": "联系结尾，判断开头的“我”当时知道多少。",
+      "feedback": "“以为”标明第一人称叙述者认识有限，结尾才揭示盒子的去向。删去它会把误判当成实情。",
+      "transfer": true
     }
   ]
 }
