@@ -814816,6 +814816,1131 @@
       "unit": "颗",
       "value": 0.0,
       "tolerance": 0.0
+    },
+    {
+      "id": "math.read-a-constant-nonzero-quadratic-sign-when-there-are-no-real-roots.paired-senior-1",
+      "topic": "math.read-a-constant-nonzero-quadratic-sign-when-there-are-no-real-roots",
+      "prompt": "模型只在 0≤t≤6 有效。若合格条件为 t²＋4＞0，合格时段是什么？",
+      "hint": "先判断平方项的符号，再看模型范围。",
+      "feedback": "t²＋4 至少为 4，恒正。与模型时段取交集得 [0,6]。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "[0,6]",
+        "全体实数",
+        "空集"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.turn-a-nonzero-output-threshold-into-a-horizontal-line-crossing.paired-senior-2",
+      "topic": "math.turn-a-nonzero-output-threshold-into-a-horizontal-line-crossing",
+      "prompt": "已知 f(x)＞5 的解集恰为 (−2,4)，其中 f 是二次函数。方程 f(x)＝5 的两个实根之和是多少？",
+      "hint": "区间两端是图象与水平线的交点横坐标。",
+      "feedback": "f(x)−5 在两端为零，根之和为 −2＋4＝2。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 2.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.solve-quadratic-inequalities-with-one-distinct-double-root-without-a-sign-flip.paired-senior-3",
+      "topic": "math.solve-quadratic-inequalities-with-one-distinct-double-root-without-a-sign-flip",
+      "prompt": "某开口向上的抛物线在且仅在 1＜x＜7 时位于横轴下方。若生产批次 x 只能取正整数，有几个批次使函数值不大于零？",
+      "hint": "“不大于”包括零点。",
+      "feedback": "由负值区间反推零点为 1 和 7，闭区间 [1,7] 内有 7 个整数。",
+      "transfer": true,
+      "type": "number",
+      "unit": "个",
+      "value": 7.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation.paired-senior-4",
+      "topic": "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation",
+      "prompt": "设 0≤a＜b。用输出差证明 f(x)＝x²＋2x 在非负半轴递增，哪项分解正确？",
+      "hint": "先分解平方差。",
+      "feedback": "差等于 (b−a)(b＋a＋2)，两个因子均为正，故 f(b)＞f(a)。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "f(b)−f(a)＝(b−a)(b＋a−2)",
+        "f(b)−f(a)＝(b−a)(b＋a＋2)",
+        "f(b)−f(a)＝(b＋a)(b−a＋2)"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.count-real-nth-roots-by-the-parity-of-the-index-and-sign-of-the-target.paired-senior-5",
+      "topic": "math.count-real-nth-roots-by-the-parity-of-the-index-and-sign-of-the-target",
+      "prompt": "方程 x⁴＝81 有两个实根。按正底数分数指数的定义，81 的四分之一次方是多少？",
+      "hint": "分数指数在这里取正的四次方根。",
+      "feedback": "3 和 −3 的四次方都是 81，但 81 的四分之一次方只取正值 3。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 3.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation.paired-senior-6",
+      "topic": "math.compare-two-quadratic-rules-through-their-difference-and-check-degree-cancellation",
+      "prompt": "两组成本模型为 A(x)＝x²＋5x、B(x)＝2x²＋2x，产量 x＞0。在哪个产量下两组成本相同？",
+      "hint": "令两式之差为零，检查零产量是否允许。",
+      "feedback": "B−A＝x(x−3)，排除 0 后只剩 3。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 3.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.make-comparable-function-models-by-normalizing-the-starting-baseline.paired-senior-7",
+      "topic": "math.make-comparable-function-models-by-normalizing-the-starting-baseline",
+      "prompt": "甲的记录为 A(t)＝12＋2t，乙为 B(t)＝4t，两表以同一时刻为零点，单位相同。差函数 A−B 的零点是多少？",
+      "hint": "令 12＋2t−4t＝0。",
+      "feedback": "12−2t＝0 得 t＝6，此时两表读数均为 24。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 6.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback.paired-senior-8",
+      "topic": "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback",
+      "prompt": "连续函数 f(x)＝(x−1)² 在区间 [0,3] 两端都为正。有人因此拒绝检查区间内的零点。怎样纠正？",
+      "hint": "看看函数图象是否一定穿过横轴。",
+      "feedback": "平方项在 x＝1 处为零却不变号，常规异号二分的初始条件没有满足。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "连续函数两端同号就一定无根",
+        "端点同号不能排除相切零点，此处 x＝1 就是零点",
+        "取任意一半区间都能保持端点异号"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.make-comparable-function-models-by-normalizing-the-starting-baseline.paired-senior-9",
+      "topic": "math.make-comparable-function-models-by-normalizing-the-starting-baseline",
+      "prompt": "两台设备每隔相同时间记录一次，甲为 5、10、15、20，乙为 5、10、20、40。哪种描述准确？",
+      "hint": "不要只看头两项。",
+      "feedback": "甲每次加 5，乙每次乘 2。相同的初始两项不能区分两种模型。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "甲相邻差固定，乙相邻比固定",
+        "两者都按固定差增长",
+        "两者都按固定比增长"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.vector-components-addition.paired-senior-10",
+      "topic": "math.vector-components-addition",
+      "prompt": "机器人先移动向量 (3,−2)，再移动 (x,5)，最终相对起点的位移为 (−4,3)。求 x。",
+      "hint": "先对齐横坐标。",
+      "feedback": "3＋x＝−4 得 x＝−7，纵向 −2＋5＝3 也吻合。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": -7.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.space-use-two-points-in-a-plane-to-establish-line-containment.paired-senior-11",
+      "topic": "math.space-use-two-points-in-a-plane-to-establish-line-containment",
+      "prompt": "支架上 A、B、C 三点不共线，D 位于直线 AB 上但在线段 AB 外。由三点确定的平板所在平面是否含 D？",
+      "hint": "区分有限的板面和无限延伸的平面。",
+      "feedback": "三点确定唯一平面，其中有直线 AB 上的两个点，故整条直线都在此平面内。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "不含 D，因为 D 在线段外",
+        "只有 D 与 C 重合才含 D",
+        "含 D，因为平面包含经过 A、B 的整条直线"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.space-transfer-parallelism-between-three-distinct-space-lines.paired-senior-12",
+      "topic": "math.space-transfer-parallelism-between-three-distinct-space-lines",
+      "prompt": "空间中 A、B、C 不共线。过 C 的导轨 l 和直线 AB 都平行于同一直线 m，且均与 m 不重合。l 与平面 ABC 有何关系？",
+      "hint": "先确定 l 与 AB 的方向关系。",
+      "feedback": "l 与 AB 平行，过 C 平行于 AB 的唯一一条直线就在三点确定的平面内。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "l 与平面 ABC 没有公共点",
+        "l 在平面 ABC 内",
+        "l 垂直平面 ABC"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.space-compare-space-angles-whose-corresponding-rays-are-parallel.paired-senior-13",
+      "topic": "math.space-compare-space-angles-whose-corresponding-rays-are-parallel",
+      "prompt": "不共线三点 A、B、C 确定平面，∠BAC＝65°。另一平面上同一起点的两条射线分别与 AB 同向平行、与 AC 反向平行。它们构成的较小角是多少度？",
+      "hint": "只把其中一条射线反向。",
+      "feedback": "两边均同向时角为 65°，一边反向后取补角，180°−65°＝115°。",
+      "transfer": true,
+      "type": "number",
+      "unit": "度",
+      "value": 115.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.space-prove-a-third-plane-cuts-two-parallel-planes-in-parallel-lines.paired-senior-14",
+      "topic": "math.space-prove-a-third-plane-cuts-two-parallel-planes-in-parallel-lines",
+      "prompt": "两层平行隔板分别位于 α、β 平面，一块斜板所在平面 γ 与它们交于 a、b。若 a 上有一道笔直刻线，怎样确定 b 的方向？",
+      "hint": "两条交线都在 γ 内。",
+      "feedback": "若 a、b 相交，交点将同时属于两个平行平面，矛盾。因此两线共面且平行。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "让 b 与 a 平行",
+        "让 b 与 a 垂直",
+        "令 b 与 a 在 γ 内交于一点"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.space-derive-parallel-lines-from-a-common-perpendicular-plane.paired-senior-15",
+      "topic": "math.space-derive-parallel-lines-from-a-common-perpendicular-plane",
+      "prompt": "两根不同立柱的轴线都垂直同一地面。过第一根轴线作一平面 γ，与不含第一根轴线的墙面 α 相交，第二根轴线位于 α 内。交线与第一根轴线有何关系？",
+      "hint": "先从同垂直于地面得到两轴线平行。",
+      "feedback": "第一根轴线平行于墙内第二根且不在墙面内，故平行墙面。过它的 γ 与墙面的交线平行于它。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "垂直",
+        "必为同一直线",
+        "平行"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.space-derive-a-line-perpendicular-to-one-of-two-orthogonal-planes-from-their-intersection.paired-senior-16",
+      "topic": "math.space-derive-a-line-perpendicular-to-one-of-two-orthogonal-planes-from-their-intersection",
+      "prompt": "墙面 α 与地面 β 垂直，交线为 l。墙面内一条刻线 m 垂直 l。另有地面内直线 n 平行 l。下列哪个结论必然成立？",
+      "hint": "用两垂直平面的交线判定。",
+      "feedback": "在 α 内垂直交线 l 的 m 垂直另一平面 β，也不可能与 n 平行。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "m 平行 β",
+        "m 平行 n",
+        "m 垂直 β"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.space-prove-plane-plane-parallelism-with-two-intersecting-witness-lines.paired-senior-17",
+      "topic": "math.space-prove-plane-plane-parallelism-with-two-intersecting-witness-lines",
+      "prompt": "平台 β 中有两条相交横梁，各自平行于地面 α 内的一条直线。已知两梁都不在 α 内。能否推出 β 与 α 平行？",
+      "hint": "先分别证明线面平行。",
+      "feedback": "面外直线与面内直线平行，可得线面平行。β 内两条相交直线均平行 α，故两平面平行。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "不能，必须有第三条横梁",
+        "能，两条相交横梁都平行于 α",
+        "不能，只有两梁互相垂直才行"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.space-prove-line-plane-perpendicularity-with-two-intersecting-in-plane-lines.paired-senior-18",
+      "topic": "math.space-prove-line-plane-perpendicularity-with-two-intersecting-in-plane-lines",
+      "prompt": "框架的一根杆 m 同时垂直于台面内两条相交直线。另一根杆 n 与 m 平行且不在台面内。n 与台面是什么关系？",
+      "hint": "先确定 m 与台面的关系。",
+      "feedback": "由两条相交线判定 m 垂直台面，n 与 m 平行，故 n 也垂直台面。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "垂直",
+        "平行",
+        "无法确定，因为没有给出两条相交线的夹角"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.space-prove-perpendicular-planes-by-containing-a-line-normal-to-the-other-plane.paired-senior-19",
+      "topic": "math.space-prove-perpendicular-planes-by-containing-a-line-normal-to-the-other-plane",
+      "prompt": "竖直支柱垂直水平地面。隔板里有一条直线与支柱平行，支柱本身不在隔板平面内。怎样判定隔板与地面的关系？",
+      "hint": "先判断板内那条直线与地面的关系。",
+      "feedback": "与支柱平行的直线也垂直地面。一个平面含另一平面的垂线，两平面垂直。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "隔板包含地面的垂线，因此两面垂直",
+        "隔板与地面平行，因为板内直线平行支柱",
+        "必须让支柱穿过隔板才能判断"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype.paired-senior-20",
+      "topic": "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype",
+      "prompt": "抽象遗传概率模型中，一方可能为 AA 或 Aa，另一方为 aa。只记录一次配对所得的字母组合，不计顺序，记录后停止。所有可能的组合有几种？",
+      "hint": "分别列出两种隐藏情形产生的结果再去重。",
+      "feedback": "AA 与 aa 只能得到 Aa，Aa 与 aa 可得 Aa 或 aa，合并为两种。",
+      "transfer": true,
+      "type": "number",
+      "unit": "种",
+      "value": 2.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol.paired-senior-21",
+      "topic": "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol",
+      "prompt": "匿名问卷模型先等可能抽到“固定答是”或“如实答”，再记录一次回答即停止。若同时记录规则与回答，且被调查者中两类真实回答都存在，可能出现几种不同记录？",
+      "hint": "固定规则下只有一个可能回答。",
+      "feedback": "可能记录为固定答是且答是、如实答且答是、如实答且答否。固定答是且答否不可能。",
+      "transfer": true,
+      "type": "number",
+      "unit": "种",
+      "value": 3.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.prob-sum-separate-model-expected-counts-when-repeat-batches-have-different-rates.paired-senior-22",
+      "topic": "math.prob-sum-separate-model-expected-counts-when-repeat-batches-have-different-rates",
+      "prompt": "甲组 100 次试验预测命中 10 次，实际 12 次。乙组 100 次预测命中 50 次，实际 52 次。两组绝对频率差相同。以各自预测频率为分母，甲的相对误差是乙的几倍？",
+      "hint": "两组的绝对差均为 0.02。",
+      "feedback": "甲相对误差为 0.02÷0.10＝0.20，乙为 0.02÷0.50＝0.04，比值为 5。",
+      "transfer": true,
+      "type": "number",
+      "unit": "倍",
+      "value": 5.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic.paired-senior-23",
+      "topic": "math.prob-treat-the-gap-between-empirical-joint-frequency-and-marginal-product-as-diagnostic",
+      "prompt": "某批记录中 A、B 的频率为 0.4 和 0.5，同时出现的频率为 0.23。联合频率与两边际频率乘积的绝对差是多少？",
+      "hint": "先相乘再取差的绝对值。",
+      "feedback": "两频率乘积为 0.20，绝对差 0.03。一次抽样的偏差不能直接判定总体不独立。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 0.03,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol.paired-senior-24",
+      "topic": "math.stat-recover-an-anonymous-population-rate-from-a-randomized-response-protocol",
+      "prompt": "匿名统计模型预计答“是”的比例为 0.60，实际频率为 0.63。以预测比例为基准，相对误差是多少百分数？只填百分号前的数。",
+      "hint": "绝对差除以预测比例。",
+      "feedback": "0.03÷0.60＝0.05，即 5%。",
+      "transfer": false,
+      "type": "number",
+      "unit": "%",
+      "value": 5.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.stat-allocate-stratified-sample-slots-with-a-minimum-and-a-fixed-budget.paired-senior-25",
+      "topic": "math.stat-allocate-stratified-sample-slots-with-a-minimum-and-a-fixed-budget",
+      "prompt": "两个年级人数比为 3∶2，按人数比例共抽 50 人。两层样本平均阅读时间为 40 和 25 分钟。按总体人数权重估计全校平均阅读时间。",
+      "hint": "第一层权重为 3/5。",
+      "feedback": "两层分别抽 30、20 人，估计均值为 0.6×40＋0.4×25＝34 分钟。",
+      "transfer": true,
+      "type": "number",
+      "unit": "分钟",
+      "value": 34.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion.paired-senior-26",
+      "topic": "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion",
+      "prompt": "报告要估计全镇家庭的平均出行次数。城区占 80%，乡村占 20%，各随机访问 50 户，两组均值分别为 5 和 2 次。报告中的总体估计应为多少次？",
+      "hint": "等量访问不改变总体构成。",
+      "feedback": "用总体权重计算 5×0.8＋2×0.2＝4.4，直接取两个均值的平均会高估乡村权重。",
+      "transfer": true,
+      "type": "number",
+      "unit": "次",
+      "value": 4.4,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype.paired-senior-27",
+      "topic": "math.prob-separate-hidden-genotype-possibilities-before-predicting-a-dominant-phenotype",
+      "prompt": "模拟数据把隐藏类型分成甲、乙两层，占比分别为 0.75 和 0.25。某特征用出现记 1、未出现记 0，各层记录均值为 1 和 0.5。总体特征比例估计是多少？",
+      "hint": "指示变量均值就是出现比例。",
+      "feedback": "按两层占比合并，0.75×1＋0.25×0.5＝0.875。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 0.875,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.prob-sum-separate-model-expected-counts-when-repeat-batches-have-different-rates.paired-senior-28",
+      "topic": "math.prob-sum-separate-model-expected-counts-when-repeat-batches-have-different-rates",
+      "prompt": "生产记录分两类，分别占总体的 60% 和 40%，各类平均耗时为 8 和 13 分钟。估计随机取一件的平均耗时。",
+      "hint": "为每组平均耗时乘上相应占比。",
+      "feedback": "0.6×8＋0.4×13＝10 分钟。",
+      "transfer": false,
+      "type": "number",
+      "unit": "分钟",
+      "value": 10.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits.paired-senior-29",
+      "topic": "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits",
+      "prompt": "校方想复查午餐排队是否缩短。第一次只测周一高峰，第二次只测周五低峰。怎样重做调查更能支持前后比较？",
+      "hint": "时段本身可能影响排队时长。",
+      "feedback": "控制星期和时段，统一起止标准，再比较分布，能减少样本结构变化带来的干扰。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只增加第二次低峰的样本量",
+        "只公布两期最短记录",
+        "在前后两期抽取相同星期与时段，用同口径图表比较"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits.paired-senior-30",
+      "topic": "math.stat-plan-a-follow-up-comparison-with-aligned-baselines-and-reporting-limits",
+      "prompt": "复查排队记录时得到 4、5、5、6、30 分钟。平均数比中位数大多少分钟？",
+      "hint": "排序后取中间的数，再算均值。",
+      "feedback": "总和 50，平均数 10，中位数 5。较大的 30 拉高了均值，差为 5。",
+      "transfer": false,
+      "type": "number",
+      "unit": "分钟",
+      "value": 5.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.sequence-arithmetic-difference.paired-senior-31",
+      "topic": "math.sequence-arithmetic-difference",
+      "prompt": "读书计划第一天 6 页，此后每天增加 2 页。恰好累计到 50 页时是第几天？",
+      "hint": "写出前 n 天总页数。",
+      "feedback": "总页数为 n(n＋5)。第 4 天累计 36 页，第 5 天累计 50 页。",
+      "transfer": false,
+      "type": "number",
+      "unit": "天",
+      "value": 5.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.geometric-sequence-ratio.paired-senior-32",
+      "topic": "math.geometric-sequence-ratio",
+      "prompt": "初值为 3 的计数器，每更新一次变为上一次的 2 倍。首次达到或超过 40 需要更新几次？",
+      "hint": "初值表示已经更新零次。",
+      "feedback": "更新三次为 24，四次为 48，所以首次达标需要四次。",
+      "transfer": false,
+      "type": "number",
+      "unit": "次",
+      "value": 4.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.seq-compare-a-constant-additive-increment-with-a-constant-factor-using-normalized-observations.paired-senior-33",
+      "topic": "math.seq-compare-a-constant-additive-increment-with-a-constant-factor-using-normalized-observations",
+      "prompt": "甲方案起始 10，每轮增加 10。乙方案起始 2，每轮翻倍。经过几轮更新，乙首次严格超过甲？",
+      "hint": "分别写成 10＋10n 与 2×2ⁿ。",
+      "feedback": "前四轮乙为 4、8、16、32，均低于甲。第五轮乙为 64，超过甲的 60。",
+      "transfer": true,
+      "type": "number",
+      "unit": "轮",
+      "value": 5.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.diff-simplify-a-definition-based-difference-quotient-before-taking-its-limit-at-zero.paired-senior-34",
+      "topic": "math.diff-simplify-a-definition-based-difference-quotient-before-taking-its-limit-at-zero",
+      "prompt": "计费模型 f(x)＝｜x−2｜。在 x＝2 处，正、负增量对应的差商分别是多少？",
+      "hint": "把差商写成 ｜h｜/h。",
+      "feedback": "h＞0 时差商为 1，h＜0 时为 −1，左右极限不同。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "都是 1，因此可导",
+        "都是 0，因此可导",
+        "1 与 −1，因此不可导"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback.paired-senior-35",
+      "topic": "math.diff-guard-a-tangent-root-update-using-a-sign-changing-bracket-and-a-bisection-fallback",
+      "prompt": "曲线 y＝x² 在横坐标 3 处的切线为 y＝6x＋b。求 b。",
+      "hint": "切线经过曲线上的实际切点。",
+      "feedback": "切点为 (3,9)，由 9＝18＋b 得 b＝−9。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": -9.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.derivative-sign-monotonic-turn.paired-senior-36",
+      "topic": "math.derivative-sign-monotonic-turn",
+      "prompt": "某产量模型在 0＜t＜6 内的导数为 (t−2)(t−5)。哪个区间内产量严格下降？",
+      "hint": "导数两个因子异号时乘积为负。",
+      "feedback": "在 2 与 5 之间，第一因子正、第二因子负，故原函数递减。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "(2,5)",
+        "(0,2)",
+        "(5,6)"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane.paired-senior-37",
+      "topic": "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane",
+      "prompt": "平行六面体从同一顶点出发的棱向量为 a、b、c，彼此线性无关。截面内两方向为 a＋b 和 c。若体对角线向量写为 s(a＋b)＋tc，求 s＋t。",
+      "hint": "先合成底面对角线，再加第三条棱。",
+      "feedback": "体对角线为 a＋b＋c，比较三个基向量的系数得 s＝t＝1。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 2.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane.paired-senior-38",
+      "topic": "math.svec-use-coefficient-equality-to-prove-a-line-direction-lies-in-a-section-plane",
+      "prompt": "平面法向量为 (1,−1,0)，直线方向向量为 (k,3,2)。若直线方向平行于该平面，求 k。",
+      "hint": "方向向量与法向量数量积为零。",
+      "feedback": "数量积为 k−3，令其为零得 k＝3。直线是否就在平面内还要检查位置。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 3.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.svec-prove-line-plane-perpendicularity-using-dot-product-linearity-across-a-plane-basis.paired-senior-39",
+      "topic": "math.svec-prove-line-plane-perpendicularity-using-dot-product-linearity-across-a-plane-basis",
+      "prompt": "平面内两条非共线方向为 u、v，方向 d 满足 d·u＝d·v＝0。若检验方向换成 3u−2v，求 d·(3u−2v)。",
+      "hint": "对数量积使用分配律。",
+      "feedback": "结果为 3(d·u)−2(d·v)＝0，这也说明 d 垂直于面内任意非零方向。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 0.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.paired-senior-40",
+      "topic": "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets",
+      "prompt": "图纸有直线 2x＋y＝3 和 4x＋2y＝9。要另画一条与这两条不同的平行线都垂直的直线，它的斜率是多少？",
+      "hint": "先检查两条原直线是否重合，再求斜率。",
+      "feedback": "两式化为 y＝−2x＋3 和 y＝−2x＋4.5，平行不重合。垂线斜率为 1/2。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 0.5,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets.paired-senior-41",
+      "topic": "math.analytic-test-whether-two-general-line-equations-have-identical-or-parallel-distinct-zero-sets",
+      "prompt": "通过点 (4,−3) 且平行于直线 x＝7 的直线如何表示？",
+      "hint": "竖直线的横坐标恒定。",
+      "feedback": "所求线斜率不存在，用经过点的横坐标表示为 x＝4。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "x＝4",
+        "y＝−3",
+        "x＝7"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy.paired-senior-42",
+      "topic": "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy",
+      "prompt": "过 (2,1) 且斜率为 2 的直线写成 F＝2x−y−3＝0。若另一人用 −2F＝0 判断两点是否同侧，结果会怎样？",
+      "hint": "比较两个非线上点的函数值乘积。",
+      "feedback": "两个值各乘 −2，乘积乘 4，正负不变。重新定向只改变两侧的名称。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "一切同侧点变成异侧点",
+        "直线位置改变",
+        "两点的符号同时反转，同侧判断不变"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy.paired-senior-43",
+      "topic": "math.analytic-use-normalized-signed-line-values-to-check-which-side-points-occupy",
+      "prompt": "求点 (1,2) 到直线 3x＋4y−1＝0 的距离。",
+      "hint": "用直线表达式绝对值除以法向量长度。",
+      "feedback": "分子为 ｜3＋8−1｜＝10，分母为 5，距离为 2。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 2.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity.paired-senior-44",
+      "topic": "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity",
+      "prompt": "从 3 名甲组和 4 名乙组同学中选 2 人，不分顺序，至少有 1 人来自甲组。按甲组人数分类，共有多少种选法？",
+      "hint": "甲组人数只能为 1 或 2。",
+      "feedback": "一甲一乙有 3×4＝12 种，两甲有 3 种，互不重复，共 15 种。",
+      "transfer": true,
+      "type": "number",
+      "unit": "种",
+      "value": 15.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity.paired-senior-45",
+      "topic": "math.count-sum-two-group-selection-products-by-double-counting-the-total-size-with-vandermondes-identity",
+      "prompt": "在 (1＋x)²(1＋x)³ 的展开式中，x² 的系数是多少？",
+      "hint": "把次数 2 分成 0＋2、1＋1、2＋0。",
+      "feedback": "三种配对分别贡献 3、6、1，合计 10。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 10.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.prob-identify-dependence-caused-by-a-shared-random-condition.paired-senior-46",
+      "topic": "math.prob-identify-dependence-caused-by-a-shared-random-condition",
+      "prompt": "甲、乙两类题各占一半。答对概率分别为 0.8 和 0.4。随机抽一题作答，总答对概率是多少？",
+      "hint": "题型互斥且包含全部情况。",
+      "feedback": "答对概率依赖题型，按全概率公式得 0.5×0.8＋0.5×0.4＝0.6。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 0.6,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results.paired-senior-47",
+      "topic": "math.rv-verify-which-tail-a-probability-function-returns-before-comparing-software-and-hand-results",
+      "prompt": "随机变量 X 只取 0、1、2，对应概率为 0.2、0.5、0.3。求 P(X≥1)。",
+      "hint": "右尾包括端点 1。",
+      "feedback": "把取值 1 和 2 对应的概率相加，得 0.8。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 0.8,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations.paired-senior-48",
+      "topic": "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations",
+      "prompt": "某班身高与跳远成绩的样本相关系数为 0.7。仅凭这个数，哪项成立？",
+      "hint": "相关系数没有长度单位。",
+      "feedback": "它反映标准化后的线性关联方向和程度，不能直接作斜率或因果解释。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "每增加 1 厘米身高必多跳 0.7 厘米",
+        "该样本中两变量呈正的线性关联",
+        "身高决定了成绩的 70%"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations.paired-senior-49",
+      "topic": "math.paired-separate-an-observed-linear-association-from-a-causal-effect-by-checking-alternative-explanations",
+      "prompt": "甲校只取训练时长 2 至 3 小时的学生，相关系数为 −0.8。乙校取 0 至 8 小时，系数为 0.6。怎样比较更严谨？",
+      "hint": "先比较绝对值，再看两组的取样范围。",
+      "feedback": "0.8 大于 0.6，但范围不同可能影响相关估计，不能由此确定因果。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "乙的相关一定更强，因为正数大于负数",
+        "甲的样本相关绝对值更大，跨校推断还要核对取样范围",
+        "甲校多训练必然导致成绩降低"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.paired-distinguish-deterministic-function-values-from-statistical-association-under-repeated-inputs.paired-senior-50",
+      "topic": "math.paired-distinguish-deterministic-function-values-from-statistical-association-under-repeated-inputs",
+      "prompt": "同一批观测中，直线甲的残差是 1、−1、0，直线乙的残差是 0、0、2。乙的残差平方和比甲大多少？",
+      "hint": "先平方再相加，不能抵消正负残差。",
+      "feedback": "甲为 1＋1＝2，乙为 4，差为 2。两条线都未完全拟合。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 2.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.paired-interpret-a-right-tail-p-value-as-a-probability-under-the-null-and-state-the-limits-of-nonrejection.paired-senior-51",
+      "topic": "math.paired-interpret-a-right-tail-p-value-as-a-probability-under-the-null-and-state-the-limits-of-nonrejection",
+      "prompt": "社团调查预先取显著性水平 0.05，独立性检验的右尾 p 值为 0.12。报告应怎样写？",
+      "hint": "区分未拒绝和证明。",
+      "feedback": "在原假设下得到当前或更大统计量的概率为 0.12，高于阈值，未拒绝并不证明独立。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "独立性假设成立的概率是 12%",
+        "两变量已经被证明完全独立",
+        "在该水平下未拒绝独立性假设，证据不足以断定有关联"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.translate-venn-diagram-regions-into-membership-signatures.paired-senior-52",
+      "topic": "math.translate-venn-diagram-regions-into-membership-signatures",
+      "prompt": "全集为 1 至 12 的整数，A 是偶数集，B 是 3 的倍数集。维恩图只涂 A 内且在 B 外的部分。涂色区含几个元素？",
+      "hint": "从偶数中去掉同时是 3 的倍数的数。",
+      "feedback": "A 中去掉 6、12，留下 2、4、8、10。",
+      "transfer": true,
+      "type": "number",
+      "unit": "个",
+      "value": 4.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.prove-an-iff-by-testing-the-reverse-direction-independently.paired-senior-53",
+      "topic": "math.prove-an-iff-by-testing-the-reverse-direction-independently",
+      "prompt": "有人声称整数 n 是 6 的倍数当且仅当 n 是 3 的倍数。怎样评价？",
+      "hint": "分别检查必要性和充分性。",
+      "feedback": "若 n＝6k，则 n＝3(2k)。反过来 3 能被 3 整除，却不能被 6 整除。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "两个方向都成立",
+        "正向成立，反向可用 n＝3 推翻",
+        "正向可用 n＝6 推翻"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.match-the-shape-of-a-quadratic-solution-set-to-root-and-endpoint-information.paired-senior-54",
+      "topic": "math.match-the-shape-of-a-quadratic-solution-set-to-root-and-endpoint-information",
+      "prompt": "装饰灯的亮度模型为 f(t)＝9−(t−4)²，定义域为 [1,7]。亮度严格大于 5 的时段共持续多少个时间单位？",
+      "hint": "画出开口向下的图象和水平线 y＝5。",
+      "feedback": "解得 (t−4)²＜4，即 2＜t＜6，持续长度为 4。",
+      "transfer": true,
+      "type": "number",
+      "unit": "个时间单位",
+      "value": 4.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.compare-output-ranges-of-a-sampled-function-and-an-explicitly-interpolated-function.paired-senior-55",
+      "topic": "math.compare-output-ranges-of-a-sampled-function-and-an-explicitly-interpolated-function",
+      "prompt": "两个输入 1 和 2 都对应输出 7，且没有别的输入或输出。它是否定义了函数？",
+      "hint": "看每个输入的输出个数。",
+      "feedback": "每个输入恰有一个输出即可定义函数，两个输入可以共用同一个值。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "是，值域只有一个元素 7",
+        "否，不同输入必须有不同输出",
+        "否，值域的元素必须比定义域多"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.trig-trig-monotonic-pieces.paired-senior-56",
+      "topic": "math.trig-trig-monotonic-pieces",
+      "prompt": "资料只画出余弦函数在 [0,π] 上的下降曲线。利用偶性补出 [−π,0] 上的图象，该段如何变化？",
+      "hint": "关于纵轴反射会颠倒横坐标的先后。",
+      "feedback": "cos(−x)＝cos x，按横坐标从 −π 到 0 读，函数值从 −1 增至 1。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "从 1 严格减小到 −1",
+        "始终保持 1",
+        "从 −1 严格增加到 1"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.distinguish-multiplicative-and-additive-growth-from-equal-time-samples.paired-senior-57",
+      "topic": "math.distinguish-multiplicative-and-additive-growth-from-equal-time-samples",
+      "prompt": "等时记录为 2、4、8，选用连续模型 y＝2×2ᵗ。用二分法求 y＝6 的时刻，从 [0,2] 出发，第一次取中点后保留什么区间？",
+      "hint": "以 y−6 的符号为依据。",
+      "feedback": "相邻比为 2。中点 1 的函数值为 4，低于 6，右端值为 8，故保留 [1,2]。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "[0,1]",
+        "[1,2]",
+        "[0,0.5]"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.vector-sum-forces-in-one-body-diagram.paired-senior-58",
+      "topic": "math.vector-sum-forces-in-one-body-diagram",
+      "prompt": "两股力的方向向量为 (1,1) 和 (1,−1)。合力为 (8,2)，写成 a(1,1)＋b(1,−1)。求 a。",
+      "hint": "列出两个坐标方程相加。",
+      "feedback": "两方向非共线，表示唯一。a＋b＝8，a−b＝2，得 a＝5。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 5.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.space-identify-a-prism-through-parallel-congruent-bases-and-side-edges.paired-senior-59",
+      "topic": "math.space-identify-a-prism-through-parallel-congruent-bases-and-side-edges",
+      "prompt": "一个模型有两个互相平行的全等五边形底面，对应顶点由平行且等长的侧棱连接，侧棱与底面不垂直。它是哪种几何体？",
+      "hint": "先按底面与侧棱判断，再看是否垂直。",
+      "feedback": "满足棱柱定义，底面有五条边，侧棱倾斜，故为斜五棱柱。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "斜五棱柱",
+        "五棱锥",
+        "直五棱柱"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.space-prove-space-perpendicularity-with-a-chain-of-intersection-and-classification-steps.paired-senior-60",
+      "topic": "math.space-prove-space-perpendicularity-with-a-chain-of-intersection-and-classification-steps",
+      "prompt": "直棱柱侧面与底面相交于棱 l。侧面内一条直线经过 l 上一点且与 l 垂直。怎样判断它与底面的关系？",
+      "hint": "先说明直棱柱的侧面与底面垂直。",
+      "feedback": "侧面含垂直底面的侧棱，两面垂直。再用面面垂直性质得到结论。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只要线在侧面内就一定垂直底面",
+        "线与底面一定平行",
+        "由两面垂直和线垂直交线，得线垂直底面"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.stat-explain-how-a-long-tail-can-pull-the-mean-away-from-the-median.paired-senior-61",
+      "topic": "math.stat-explain-how-a-long-tail-can-pull-the-mean-away-from-the-median",
+      "prompt": "两校报名人数相差很大，都有少数人等待时间极长。既要比较各校典型等待时间，又要估计全体报名者平均等待时间，哪种做法合理？",
+      "hint": "区分典型水平与全体平均。",
+      "feedback": "长尾会拉高均值，中位数可描述典型位置。全体均值要按各校人数加权。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只取两校均值的简单平均代表总体",
+        "删除所有长等待记录再声称代表全部人",
+        "分校比较中位数，总体均值按各校报名人数加权合并校均值"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.stat-compare-a-sample-mean-to-the-fixed-mean-of-its-population-across-draws.paired-senior-62",
+      "topic": "math.stat-compare-a-sample-mean-to-the-fixed-mean-of-its-population-across-draws",
+      "prompt": "同一总体均值为 50，两个独立随机样本均值分别为 48 和 53。第二次估计的绝对误差比第一次大多少？",
+      "hint": "分别计算样本均值与总体均值之差的绝对值。",
+      "feedback": "两次误差分别为 2 和 3，相差 1，重复抽样的结果可以不同。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 1.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion.paired-senior-63",
+      "topic": "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion",
+      "prompt": "要展示同一抽样方案下样本均值的波动，应怎样组织记录？",
+      "hint": "重新抽取和复制记录含义不同。",
+      "feedback": "保持方案一致而重新抽样，才可以观察抽样本身带来的变异。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "固定总体、样本量与抽法，重复抽样并记录每次均值",
+        "把同一批数据原样复制十份",
+        "只保留最接近预期的一次"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.use-new-measurements-to-validate-a-function-model-outside-its-fit-points.paired-senior-64",
+      "topic": "math.use-new-measurements-to-validate-a-function-model-outside-its-fit-points",
+      "prompt": "调查小组用前四周数据拟合食堂客流，想检验下周预测能力。哪一步最合适？",
+      "hint": "验证数据要独立于模型拟合。",
+      "feedback": "在获知实测值前固定预测，能避免把验证信息提前用于拟合。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "先保存预测，再按相同时间段收集第五周实测值比较误差",
+        "先把第五周纳入拟合，再用它宣称独立验证",
+        "只画前四周拟合图，不保留预测"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.seq-derive-the-finite-geometric-sum-by-shifting-the-multiplied-copy-and-separating-q-equals-one.paired-senior-65",
+      "topic": "math.seq-derive-the-finite-geometric-sum-by-shifting-the-multiplied-copy-and-separating-q-equals-one",
+      "prompt": "甲、乙两个储存计划首日均存 2 枚代币。甲每天比前一天多存 2 枚，乙每天存前一天的 2 倍。前 5 天乙累计比甲多存几枚？",
+      "hint": "甲用首尾配对，乙用错位相减。",
+      "feedback": "甲累计 (2＋10)×5÷2＝30。乙累计 2(2⁵−1)＝62，相差 32。",
+      "transfer": true,
+      "type": "number",
+      "unit": "枚",
+      "value": 32.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.diff-compare-original-function-values-at-endpoints-and-interior-critical-points-for-closed-interval-extrema.paired-senior-66",
+      "topic": "math.diff-compare-original-function-values-at-endpoints-and-interior-critical-points-for-closed-interval-extrema",
+      "prompt": "设备模型 f(t)＝t³−3t 定义在 [0,3]。由导数判定单调性后，求该区间内的最大函数值。",
+      "hint": "检查区间内的驻点与两个端点。",
+      "feedback": "导数为 3(t²−1)，先负后正。f(0)＝0，f(1)＝−2，f(3)＝18，最大为 18。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 18.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.svec-turn-a-signed-plane-equation-residual-into-perpendicular-distance-by-normalizing.paired-senior-67",
+      "topic": "math.svec-turn-a-signed-plane-equation-residual-into-perpendicular-distance-by-normalizing",
+      "prompt": "空间中平面过原点，面内有两个非共线方向 (1,0,1) 和 (0,1,1)。以 n＝(−1,−1,1) 为正法向，求点 (0,0,3) 到该面的有向距离的平方。",
+      "hint": "核对 n 与两方向都垂直，再归一化。",
+      "feedback": "两个数量积均为零。有向距离为 3/√3，平方为 3。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 3.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary.paired-senior-68",
+      "topic": "math.conic-recognize-an-ellipse-from-a-fixed-focal-distance-sum-and-test-the-triangle-inequality-boundary",
+      "prompt": "两个固定信标相距 10 千米。定位记录称一点到两信标的距离和恰为 10 千米。所有可能的位置构成什么？",
+      "hint": "判断三角不等式何时取等。",
+      "feedback": "距离和等于焦距时，点必须在两焦点之间或端点上。和严格大于焦距才得到非退化椭圆。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "连接两信标的闭线段",
+        "一条非退化椭圆",
+        "以两信标为直径端点的圆"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual.paired-senior-69",
+      "topic": "math.analytic-derive-a-point-to-line-distance-from-the-normal-and-the-coordinate-residual",
+      "prompt": "平面内两个非共线方向为 (1,0,1)、(0,1,0)，平面经过原点。由法向量投影求点 (4,2,0) 到平面的距离平方。",
+      "hint": "可选法向量 (1,0,−1)。",
+      "feedback": "该向量与两个方向都正交。距离平方为 4²÷(1²＋1²)＝8。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 8.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.count-multiply-the-choices-for-required-stages-when-each-partial-result-has-the-same-number-of-continuations.paired-senior-70",
+      "topic": "math.count-multiply-the-choices-for-required-stages-when-each-partial-result-has-the-same-number-of-continuations",
+      "prompt": "展板第一格只能选 3 张地图之一，第二格选 4 张照片之一，第三格选 2 张说明卡之一。另有 5 套不可拆换的成品方案，与自选方案均不同。一共有几种展示方案？",
+      "hint": "同一类分步骤相乘，不同类再相加。",
+      "feedback": "自选有 3×4×2＝24 种，加上互斥的 5 套成品，共 29 种。",
+      "transfer": true,
+      "type": "number",
+      "unit": "种",
+      "value": 29.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.count-derive-the-partial-permutation-product-from-decreasing-slot-choices.paired-senior-71",
+      "topic": "math.count-derive-the-partial-permutation-product-from-decreasing-slot-choices",
+      "prompt": "从 5 位同学中选两人分别担任主持和记录。若先用 (1＋x)⁵ 中 x² 的系数选无序二人组，再分工，共有多少种安排？",
+      "hint": "每个无序二人组有两种分工。",
+      "feedback": "二次项系数为 10，乘 2 得 20，与依次选人的 5×4 一致。",
+      "transfer": true,
+      "type": "number",
+      "unit": "种",
+      "value": 20.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design.paired-senior-72",
+      "topic": "math.paired-compare-several-sample-correlations-by-magnitude-and-qualify-them-with-range-and-design",
+      "prompt": "甲资料在 x 为 1 至 4 时得到相关系数 0.95，乙资料在 x 为 1 至 10 时得到 0.80。两组对象相同，要预测 x＝8 时的结果，哪种说法合理？",
+      "hint": "先看预测点是否落在样本范围内。",
+      "feedback": "甲在 8 处需要外推，乙在观测范围内。还需比较模型误差与适用条件。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "乙覆盖目标输入，不能只因甲的相关系数较大就选甲",
+        "甲的系数较大，所以任何范围都应选甲",
+        "两个系数都为正，所以预测必相等"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.paired-compare-a-two-by-two-independence-statistic-with-a-preselected-chi-square-critical-value.paired-senior-73",
+      "topic": "math.paired-compare-a-two-by-two-independence-statistic-with-a-preselected-chi-square-critical-value",
+      "prompt": "研究组事先约定用临界值 3.84 检查一张 2×2 表，统计量超过该值时拒绝独立性假设。实际为 4.20。哪项结论恰当？",
+      "hint": "沿用分析前确定的规则。",
+      "feedback": "4.20＞3.84，满足拒绝条件，关联证据不能直接给出因果方向。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "按约定拒绝独立性假设，但不能单凭此表推断因果",
+        "因差距小而临时改用更高阈值",
+        "统计量大于 1 就说明两个变量完全相同"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.rv-use-normal-symmetry-to-transfer-equal-length-reflected-intervals-and-pair-the-two-tails.paired-senior-74",
+      "topic": "math.rv-use-normal-symmetry-to-transfer-equal-length-reflected-intervals-and-pair-the-two-tails",
+      "prompt": "正态变量 X 关于 50 对称，已知 P(X＞58)＝0.08。求 P(42≤X≤58)。",
+      "hint": "两侧界点与中心等距。",
+      "feedback": "左尾与右尾各为 0.08，中央区间概率为 1−2×0.08＝0.84。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 0.84,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.paired-separate-data-by-independent-group-when-evaluating-predictions-for-unseen-objects.paired-senior-75",
+      "topic": "math.paired-separate-data-by-independent-group-when-evaluating-predictions-for-unseen-objects",
+      "prompt": "团队研究同一批学生的练习时长与成绩，部分学生有多次记录。若目标是预测新学生，怎样划分训练集和验证集？",
+      "hint": "验证对象应代表从未参与拟合的人。",
+      "feedback": "按人分组能避免同一学生的信息泄露到验证集，贴近预测新学生的任务。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "每人的相同记录都复制到两侧",
+        "按学生分组，同一人的记录只进一侧",
+        "用全部成绩选完模型后再把其中一半称为独立验证"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion.paired-senior-76",
+      "topic": "math.stat-design-a-complete-stratified-statistics-case-from-question-to-checkable-conclusion",
+      "prompt": "一条客流预测线从旧数据拟合。三次独立复查的预测值为 20、24、30，实测值为 22、21、31。平均绝对误差是多少人？",
+      "hint": "逐次求绝对差后取平均。",
+      "feedback": "三个差的绝对值为 2、3、1，合计 6，除以 3 得 2。",
+      "transfer": true,
+      "type": "number",
+      "unit": "人",
+      "value": 2.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.vector-prove-altitude-concurrence-by-dot-product-cancellation.paired-senior-77",
+      "topic": "math.vector-prove-altitude-concurrence-by-dot-product-cancellation",
+      "prompt": "设从点 H 指向三角形顶点的向量为 a、b、c。若 a·(b−c)＝0 且 b·(c−a)＝0，求 c·(a−b)。",
+      "hint": "展开两个等式，利用数量积的交换律。",
+      "feedback": "a·b＝a·c，b·c＝b·a，因此 c·a＝c·b，两者相减为零。这验证了第三条高的正交关系。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 0.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.prob-test-two-event-independence-with-the-joint-product-criterion.paired-senior-78",
+      "topic": "math.prob-test-two-event-independence-with-the-joint-product-criterion",
+      "prompt": "等可能地掷一次普通六面骰，A 表示点数为偶数，B 表示点数大于 4。记录一次就停。A、B 是否独立？",
+      "hint": "列出交集中的点数。",
+      "feedback": "A 有 3 个结果，B 有 2 个，交集只有 6。1/2×1/3＝1/6，满足独立条件。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "不独立，因为都与同一枚骰子有关",
+        "互斥，因为偶数都不大于 4",
+        "独立，交集概率与两概率之积同为 1/6"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population.paired-senior-79",
+      "topic": "math.paired-use-a-fitted-line-for-a-prediction-only-after-checking-the-input-range-and-target-population",
+      "prompt": "模型用测点到平面 2z−6＝0 的距离 d 预测读数，经验式为 4＋2d，适用于同类测点且 0≤d≤5。同类测点 (1,2,7) 的预测读数是多少？",
+      "hint": "先把平面表达式的绝对值除以法向量长度。",
+      "feedback": "d＝｜14−6｜÷2＝4，在适用范围内。代入得 4＋2×4＝12。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 12.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.elective-check-the-hypotheses-and-conclusion-of-the-lagrange-mean-value-theorem.paired-senior-80",
+      "topic": "math.elective-check-the-hypotheses-and-conclusion-of-the-lagrange-mean-value-theorem",
+      "prompt": "函数在 [1,4] 连续、在内部可导，且内部处处满足 ｜f′(x)｜≤3。由拉格朗日中值定理得到的 ｜f(4)−f(1)｜ 上界是多少？",
+      "hint": "导数上界乘以区间长度。",
+      "feedback": "存在内部点 ξ 使端点差等于 3f′(ξ)，取绝对值得上界 9。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 9.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.elective-use-row-elimination-on-an-augmented-matrix-and-read-unique-free-or-inconsistent-solutions.paired-senior-81",
+      "topic": "math.elective-use-row-elimination-on-an-augmented-matrix-and-read-unique-free-or-inconsistent-solutions",
+      "prompt": "齐次方程组消元后为 x＋2z＝0、y−z＝0。取 z＝t，通解是哪项？",
+      "hint": "分别移项表示两个主元变量。",
+      "feedback": "由 x＝−2z、y＝z，代入任意实数 t 得全部解。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "(−2t,t,t)",
+        "(2t,t,t)",
+        "(−2t,−t,t)"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "math.elective-solve-square-linear-systems-with-cramer-determinants-when-the-system-determinant-is-nonzero.paired-senior-82",
+      "topic": "math.elective-solve-square-linear-systems-with-cramer-determinants-when-the-system-determinant-is-nonzero",
+      "prompt": "某成本分摊方程为 2x＋y＝7，x−y＝2。用克拉默法则求 x。",
+      "hint": "把系数矩阵第一列换成右端列。",
+      "feedback": "系数行列式为 −3，替换第一列后的行列式为 −9，商为 3。",
+      "transfer": true,
+      "type": "number",
+      "unit": "",
+      "value": 3.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map.paired-senior-83",
+      "topic": "math.elective-separate-the-orthogonal-and-translation-parts-of-a-rigid-map",
+      "prompt": "三维空间关于平面 z＝4 的反射写成 (x,y,z) 映到 (x,y,−z)＋b。平移向量 b 的第三个分量是多少？",
+      "hint": "反射点与原像点的高度平均值为 4。",
+      "feedback": "新高度为 8−z，故正交线性部分取反 z 后还要加 8。",
+      "transfer": false,
+      "type": "number",
+      "unit": "",
+      "value": 8.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.elective-use-row-elimination-on-an-augmented-matrix-and-read-unique-free-or-inconsistent-solutions.paired-senior-84",
+      "topic": "math.elective-use-row-elimination-on-an-augmented-matrix-and-read-unique-free-or-inconsistent-solutions",
+      "prompt": "四个未知量的齐次系统消元后只有两个主元。描述全部解时需要几个独立自由参数？",
+      "hint": "每个非主元列对应一个自由变量。",
+      "feedback": "自由变量个数为 4−2＝2，齐次系统总有零解。",
+      "transfer": false,
+      "type": "number",
+      "unit": "个",
+      "value": 2.0,
+      "tolerance": 0.0
+    },
+    {
+      "id": "math.elective-solve-square-linear-systems-with-cramer-determinants-when-the-system-determinant-is-nonzero.paired-senior-85",
+      "topic": "math.elective-solve-square-linear-systems-with-cramer-determinants-when-the-system-determinant-is-nonzero",
+      "prompt": "两份订单形成方程 x＋2y＝5、2x＋4y＝11。系数行列式为零。结合右端列，系统有多少组解？",
+      "hint": "第二行减去第一行的两倍。",
+      "feedback": "消元得到 0＝1，故无解。单凭行列式为零不能区分无解与无穷多解。",
+      "transfer": true,
+      "type": "number",
+      "unit": "组",
+      "value": 0.0,
+      "tolerance": 0.0
     }
   ]
 }

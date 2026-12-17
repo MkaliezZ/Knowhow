@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R592 · Senior high math practice
+
+Use both R592 archives. Senior high math adds 27 basic and 58 transfer questions on functions, geometry, vectors, sequences, probability, statistics and electives. Filter math IDs for `paired-senior-` to locate 50 numerical questions and 35 multiple-choice questions.
+
+All registered math outcome–topic pairs now have both modes. Across nine subjects, 769 pairs still lack one mode, including 378 in English, 249 in history and 142 in biology. See `review/outcome-gaps.csv`. Coverage does not measure textbook completeness or student mastery.
+
 ## R591 · Geometry and statistics in compulsory education
 
 Use both R591 archives. Filter the student and teacher math sheets for IDs containing `paired-geometry-` to find 23 numerical questions and 18 multiple-choice questions. Topics include inscribed angles, the Pythagorean theorem, counterexamples, sampling and possible outcomes.
