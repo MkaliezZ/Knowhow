@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R589 · Geography maps, regional comparisons and fieldwork
+
+Use both R589 archives together. Geography adds 25 new questions and reuses 80 existing ones across 71 outcomes. Look up the 105 mappings in `outcome-questions.csv` for exercises on route distances, historical map comparisons and regional service areas.
+
+All registered pairs in geography, Chinese, civics, physics and chemistry have both basic and transfer practice. Across nine subjects, 945 pairs still lack one mode. See `review/outcome-gaps.csv`. This measure does not establish page-by-page textbook coverage.
+
 ## R588 · Chemistry practice
 
 Use the R588 graph and practice archives together. Thirty new questions cover 26 chemistry outcomes, with 12 questions for junior high and 18 for senior high. Filter `outcome-questions.csv` for IDs starting with `chemistry.` and containing `paired-concept-`, then use the full ID to match student and teacher sheets.

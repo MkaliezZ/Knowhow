@@ -241907,6 +241907,381 @@
           }
         ]
       }
+    },
+    {
+      "id": "geography.taiwan-relief-rainfall-and-western-settlement-pattern.paired-concept-5",
+      "topic": "geography.taiwan-relief-rainfall-and-western-settlement-pattern",
+      "prompt": "台湾某山地两侧各有一座纬度、海拔相近的气象站。东风带来海上水汽时，东坡月雨量 310 毫米，西坡 95 毫米。哪项解释最贴合资料？",
+      "type": "choice",
+      "options": [
+        "东坡迎风，湿空气沿坡上升，降水较多",
+        "西坡纬度一定高得多",
+        "东坡海拔一定比西坡低得多"
+      ],
+      "correct": 0,
+      "hint": "先在剖面图上沿风向找迎风坡。",
+      "feedback": "气流从东面来，东坡先迫使湿空气抬升。两站纬度和海拔相近，不能用两者的巨大差异解释。",
+      "transfer": true
+    },
+    {
+      "id": "geography.russia-europe-asia-spatial-span-and-settlement-skew.paired-concept-13",
+      "topic": "geography.russia-europe-asia-spatial-span-and-settlement-skew",
+      "prompt": "在俄罗斯人口分布图上，要比较两个等面积网格的聚居程度，并初步分析严寒的影响，选哪组图层？",
+      "type": "choice",
+      "options": [
+        "国界线和全国总面积",
+        "同年常住人口数和多年冬季平均气温",
+        "两个网格的名称和图框颜色"
+      ],
+      "correct": 1,
+      "hint": "比较人口和自然条件各需一类资料。",
+      "feedback": "等面积网格的人口数可以比较疏密，再叠加气温资料考察空间对应关系，不能据此断定唯一原因。",
+      "transfer": false
+    },
+    {
+      "id": "geography.china-mountain-plain-basin-and-local-land-suitability.paired-concept-23",
+      "topic": "geography.china-mountain-plain-basin-and-local-land-suitability",
+      "prompt": "东北某农场选连片机械作业区。等比例尺图上甲地等高线稀疏、地块连续，乙地等高线密集、地块零散。两图等高距相同，其他条件相近。哪项建议有依据？",
+      "type": "choice",
+      "options": [
+        "优先考察甲地，坡缓且便于连续作业",
+        "优先考察乙地，等高线密表示地面平坦",
+        "仅按两地在图上的南北位置决定"
+      ],
+      "correct": 0,
+      "hint": "把坡度和地块连通性一起看。",
+      "feedback": "同尺度、同等高距下，线距较大表示较缓。甲地还减少了机械在零散地块间转移的需要。",
+      "transfer": true
+    },
+    {
+      "id": "geography.development-cooperation-indicators-total-and-per-person.paired-concept-25",
+      "topic": "geography.development-cooperation-indicators-total-and-per-person",
+      "prompt": "甲县有空余客运运力，乙县居民跨县通勤需求较大。要判断合作开行班车能否供需匹配，先对照什么？",
+      "type": "choice",
+      "options": [
+        "两县全年工业总产值",
+        "两县面积之和",
+        "各时段空余座位和对应方向的乘车需求"
+      ],
+      "correct": 2,
+      "hint": "供给和需求要在同一时间和方向比较。",
+      "feedback": "有空车的时间、方向与乘客出行相符，才可能形成有效服务。",
+      "transfer": false
+    },
+    {
+      "id": "geography.loulan-site-evidence.paired-concept-27",
+      "topic": "geography.loulan-site-evidence",
+      "prompt": "想查古楼兰聚落是否临近当时的河道，应把遗址分布图与哪项资料对照？",
+      "type": "choice",
+      "options": [
+        "与聚落年代相近的古河道复原资料",
+        "今天的游客接待量",
+        "一张只有今天天气的照片"
+      ],
+      "correct": 0,
+      "hint": "先让水系与聚落的年代相符。",
+      "feedback": "河道可能改道。同期古河道位置更能检验当时水源与聚落的空间联系。",
+      "transfer": false
+    },
+    {
+      "id": "geography.china-local-environment-survey-sampling-and-action-evidence.paired-concept-29",
+      "topic": "geography.china-local-environment-survey-sampling-and-action-evidence",
+      "prompt": "沿家乡老街行走，两处地名都带“埠”字。要检验它们是否曾与沿河装卸有关，怎样补记？",
+      "type": "choice",
+      "options": [
+        "把所有带“埠”的地方直接标成现有码头",
+        "只拍新铺的路面，不记位置",
+        "给两处定位，核对旧河道、码头档案和访谈年代"
+      ],
+      "correct": 2,
+      "hint": "地名是线索，还要找独立证据。",
+      "feedback": "定位能把沿途观察和旧图对齐，码头记录与访谈可以相互印证过去的土地用途。",
+      "transfer": true
+    },
+    {
+      "id": "geography.china-local-environment-survey-sampling-and-action-evidence.paired-concept-30",
+      "topic": "geography.china-local-environment-survey-sampling-and-action-evidence",
+      "prompt": "旧图上社区有连续树荫，新图显示部分树带改成车位。现在比较两套补绿方案，怎样同时核对变化和实施代价？",
+      "type": "choice",
+      "options": [
+        "只按植树株数排名",
+        "对齐两期树冠范围，再比较遮阴增量、通行净宽和养护费",
+        "只按新图停车位多少推测过去的树荫"
+      ],
+      "correct": 1,
+      "hint": "分清历史变化和方案评价两个环节。",
+      "feedback": "统一范围才能量出树荫变化，遮阴、通行和费用分别反映生态服务、可达性和成本。",
+      "transfer": false
+    },
+    {
+      "id": "geography.russia-resource-railways-and-distance-cost.paired-concept-33",
+      "topic": "geography.russia-resource-railways-and-distance-cost",
+      "prompt": "俄罗斯某资源区铁路图比例尺为 1∶5 000 000。沿图例中的铁路量得矿区至港口 6 厘米，两点直线距离 4 厘米。按图估计铁路里程是多少？",
+      "type": "choice",
+      "options": [
+        "200 千米",
+        "30 千米",
+        "300 千米"
+      ],
+      "correct": 2,
+      "hint": "先选铁路曲线长度，再换算厘米与千米。",
+      "feedback": "图上 1 厘米代表 50 千米。铁路长约 6×50＝300 千米，直线距离不能代替里程。",
+      "transfer": true
+    },
+    {
+      "id": "geography.global-major-terrain-belts-and-ocean-ridge-positions.paired-concept-34",
+      "topic": "geography.global-major-terrain-belts-and-ocean-ridge-positions",
+      "prompt": "南美洲地形图的西缘有狭长高地。沿东西向作剖面，哪项最能说明这段高地是起伏明显的山地？",
+      "type": "choice",
+      "options": [
+        "全段海拔较高而高度几乎不变",
+        "图上南北方向跨度很长",
+        "短距离内出现多个高峰和深谷"
+      ],
+      "correct": 2,
+      "hint": "看相邻地点海拔差。",
+      "feedback": "山地剖面起伏显著。海拔高而内部平坦也可能出现在高原面上。",
+      "transfer": false
+    },
+    {
+      "id": "geography.western-europe-cross-border-tourism-access-and-capacity.paired-concept-36",
+      "topic": "geography.western-europe-cross-border-tourism-access-and-capacity",
+      "prompt": "计划从西欧一座城市乘铁路到邻国，再步行游览老城。全国铁路图不显示小巷，怎样组合地图？",
+      "type": "choice",
+      "options": [
+        "用跨国铁路图定换乘站，再用大比例尺街区图查步行入口",
+        "用一张欧洲气候图找巷口",
+        "只用老城街区图确定跨国列车换乘"
+      ],
+      "correct": 0,
+      "hint": "两段行程需要不同空间范围。",
+      "feedback": "铁路网图覆盖跨国联系，街区图保留步行所需的道路细节。",
+      "transfer": true
+    },
+    {
+      "id": "geography.introduced-food-crop-route-and-adoption-evidence.paired-concept-37",
+      "topic": "geography.introduced-food-crop-route-and-adoption-evidence",
+      "prompt": "旧档案记录同一种作物先到港口、后在内陆种植。要检验它是否沿当时的水路传播，地图上应叠加什么？",
+      "type": "choice",
+      "options": [
+        "有年代的首次种植点与同期可通航河段",
+        "现代机场与今天的粮食价格",
+        "不带日期的全国作物总产量"
+      ],
+      "correct": 0,
+      "hint": "路线和记录要在时间上相容。",
+      "feedback": "同期航道显示可能路径，种植点的时间先后可检验传播方向，还需运输记录佐证。",
+      "transfer": true
+    },
+    {
+      "id": "geography.loess-plateau-uniform-deposit-and-wind-evidence.paired-concept-42",
+      "topic": "geography.loess-plateau-uniform-deposit-and-wind-evidence",
+      "prompt": "校园黄土坡观察组发现雨后多了一条浅沟，但雨量记录中有一小时缺测。怎样绘制本次考察图表最便于复核？",
+      "type": "choice",
+      "options": [
+        "把缺测直接填作零并删除雨前照片",
+        "只画最深的沟，不标位置与日期",
+        "标出前后同一坡段的沟线和拍摄时间，在雨量图中注明缺测"
+      ],
+      "correct": 2,
+      "hint": "区分没有降雨与没有观测。",
+      "feedback": "同地点的前后记录便于比较，缺测标记能防止把不完整时段误作完整雨量。",
+      "transfer": true
+    },
+    {
+      "id": "geography.residential-location-choice-and-sensitivity.paired-concept-52",
+      "topic": "geography.residential-location-choice-and-sensitivity",
+      "prompt": "某居民在中心区上晚班。郊区住房月租低 500 元，末班车却早于下班时间。想判断郊区是否更适合居住，该怎样比较？",
+      "type": "choice",
+      "options": [
+        "只比较白天最快列车的运行时间",
+        "仅凭租金低就认定开支更少",
+        "按下班时刻核算可用交通、门到门时间和每月租行合计费用"
+      ],
+      "correct": 2,
+      "hint": "把工作时段和交通服务时段对齐。",
+      "feedback": "晚班结束时可能没有列车。居住区选择还需计入替代交通的时间与费用。",
+      "transfer": true
+    },
+    {
+      "id": "geography.migrant-household-mobility-and-service-access.paired-concept-53",
+      "topic": "geography.migrant-household-mobility-and-service-access",
+      "prompt": "调查随迁家庭儿童到学校是否方便。已有学校位置和步行路网，还应优先补哪一层？",
+      "type": "choice",
+      "options": [
+        "全市工厂年度产值",
+        "按居住地汇总的随迁学龄儿童人数格网",
+        "各街道名称的字数"
+      ],
+      "correct": 1,
+      "hint": "要知道有需求的人住在哪里。",
+      "feedback": "把居住需求与沿路可达的学校范围相交，才能估计不同片区的服务缺口。",
+      "transfer": false
+    },
+    {
+      "id": "geography.celestial-systems-scale-and-orbital-evidence.paired-concept-59",
+      "topic": "geography.celestial-systems-scale-and-orbital-evidence",
+      "prompt": "太阳系俯视示意图上，甲沿轨道绕太阳公转，乙主要绕甲公转。要判断乙是否是甲的卫星，图中最关键的依据是什么？",
+      "type": "choice",
+      "options": [
+        "乙相对甲的绕行关系",
+        "乙在纸面上画得更亮",
+        "乙的图标采用蓝色"
+      ],
+      "correct": 0,
+      "hint": "辨认轨道围绕的主要天体。",
+      "feedback": "在题设模型中乙绕甲运行。亮度和绘图颜色不能替代轨道关系。",
+      "transfer": false
+    },
+    {
+      "id": "geography.climate-security-mitigation-adaptation-and-residual-risk.paired-concept-63",
+      "topic": "geography.climate-security-mitigation-adaptation-and-residual-risk",
+      "prompt": "模拟海岸图给出同一基准下天文潮位 2.1 米、风暴增水 0.9 米，简化模型把二者相加。城市已降低年度排放，能否因此把本次总水位按 2.1 米绘制？",
+      "type": "choice",
+      "options": [
+        "不能，按模型应绘为 3.0 米",
+        "可以，减排会立即抵消全部风暴增水",
+        "不能，应把增水从潮位中扣除"
+      ],
+      "correct": 0,
+      "hint": "分开长期减排与本次水位计算。",
+      "feedback": "两项同基准数据相加得 3.0 米。年度减排信息没有改变图中本次增水数值。",
+      "transfer": true
+    },
+    {
+      "id": "geography.diaoyu-islands-chart-baseline-and-source-distinction.paired-concept-64",
+      "topic": "geography.diaoyu-islands-chart-baseline-and-source-distinction",
+      "prompt": "课堂练习要在钓鱼岛及其附属岛屿示意图上辨认图中已标注的领海基线。图例写明蓝实线为基线，灰虚线为航迹。量取图示海域宽度时应从哪条线起算？",
+      "type": "choice",
+      "options": [
+        "图例标明的蓝实线",
+        "灰色船舶航迹",
+        "地图的外边框"
+      ],
+      "correct": 0,
+      "hint": "只按本图给出的线型含义读图。",
+      "feedback": "蓝实线在题图中明确标作基线。航迹只表示船舶经过的路径，不能用它代替图示基线。",
+      "transfer": false
+    },
+    {
+      "id": "geography.climate-security-mitigation-adaptation-and-residual-risk.paired-concept-65",
+      "topic": "geography.climate-security-mitigation-adaptation-and-residual-risk",
+      "prompt": "某城把修缮堤防列为适应洪涝的措施。为什么评价效果时仍要查看堤后新增住房分布？",
+      "type": "choice",
+      "options": [
+        "修堤必然减少全年温室气体排放",
+        "堤防建成后任何洪水都不会造成损失",
+        "堤后暴露的人口和资产可能增加，仍有剩余风险"
+      ],
+      "correct": 2,
+      "hint": "区分工程防护和受影响对象的变化。",
+      "feedback": "堤防能减轻部分洪水影响，但超过设计条件时仍可能有损失，新增住房会改变暴露程度。",
+      "transfer": false
+    },
+    {
+      "id": "geography.slope-warning-precursors-multiple-signals-and-reporting.paired-concept-67",
+      "topic": "geography.slope-warning-precursors-multiple-signals-and-reporting",
+      "prompt": "社区演练卡规定“坡道出现新变形标记时改用备用集合点”。演练记录哪一项能说明小组按这个条件调整了安排？",
+      "type": "choice",
+      "options": [
+        "只记下多年前的裂缝照片",
+        "收到新变形标记后，记录了改用备用点的时间与清点结果",
+        "只比较两处集合点名称的长短"
+      ],
+      "correct": 1,
+      "hint": "按演练卡核对触发条件和后续记录。",
+      "feedback": "新标记对应演练条件，时间和清点结果能核对小组是否完成了调整。",
+      "transfer": false
+    },
+    {
+      "id": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard.paired-concept-68",
+      "topic": "geography.earthquake-early-warning-after-origin-versus-long-term-hazard",
+      "prompt": "校园演练时间轴显示，模拟地震在第 0 秒开始，提示在第 6 秒到达，模拟强震动在第 10 秒到达。提示与强震动之间相隔多久？",
+      "type": "choice",
+      "options": [
+        "4 秒",
+        "6 秒",
+        "10 秒"
+      ],
+      "correct": 0,
+      "hint": "取两个到达时刻的差。",
+      "feedback": "10−6＝4 秒。这是该次演练的模拟间隔，不代表实际事件中的固定时长。",
+      "transfer": false
+    },
+    {
+      "id": "geography.karst-village-development-water-and-terrain-tradeoffs.paired-concept-69",
+      "topic": "geography.karst-village-development-water-and-terrain-tradeoffs",
+      "prompt": "某喀斯特村开通观景步道，年门票收入增加。要判断本村居民是否得到更多就业收益，优先查哪项？",
+      "type": "choice",
+      "options": [
+        "全部游客在外地购买车票的金额",
+        "景区岩洞的总长度",
+        "本村居民在项目中新增的有薪工时及报酬"
+      ],
+      "correct": 2,
+      "hint": "把项目收入和本地劳动所得分开。",
+      "feedback": "有薪工时和报酬能反映本地就业收益。门票总收入可能还要支付外地服务和运营支出。",
+      "transfer": false
+    },
+    {
+      "id": "geography.rural-settlement-floodplain-upland-and-plot-evidence.paired-concept-70",
+      "topic": "geography.rural-settlement-floodplain-upland-and-plot-evidence",
+      "prompt": "丘陵乡的几个村落被沟谷分隔，拟共用一个乡级服务站。比较候选站点的服务范围，最适合哪项资料？",
+      "type": "choice",
+      "options": [
+        "各候选点到县界的直线距离",
+        "乡政府办公楼的占地面积",
+        "各村居住点沿实际道路到站的时间"
+      ],
+      "correct": 2,
+      "hint": "考虑住宅分散和道路绕行。",
+      "feedback": "沟谷会使路程与直线距离不同。逐村比较到站时间，才能识别服务不足的聚落。",
+      "transfer": false
+    },
+    {
+      "id": "geography.geographic-data-lineage-with-source-time-location-and-coverage.paired-concept-71",
+      "topic": "geography.geographic-data-lineage-with-source-time-location-and-coverage",
+      "prompt": "详细规划图使用新版地块编码，专项规划表仍用旧编码，直接联表出现大量空值。怎样核对两份方案的用地冲突？",
+      "type": "choice",
+      "options": [
+        "把空值一律填为没有冲突",
+        "先查地块分合和编码对照，再在统一底图上叠加复核",
+        "按表格行号强行匹配"
+      ],
+      "correct": 1,
+      "hint": "同一行号不一定代表同一块土地。",
+      "feedback": "编码更新和地块分合都会导致错配。先恢复空间对应关系，再比对规划用途。",
+      "transfer": true
+    },
+    {
+      "id": "geography.geographic-data-lineage-with-source-time-location-and-coverage.paired-concept-74",
+      "topic": "geography.geographic-data-lineage-with-source-time-location-and-coverage",
+      "prompt": "数字城市的热环境图把昨日测温值贴到今天更新的建筑模型上。要回查某栋楼拆除前的遮阴效果，怎样处理？",
+      "type": "choice",
+      "options": [
+        "把模型更新时间当作测温时间",
+        "用全市平均温度替代该点记录",
+        "保留测温时间与传感器位置，匹配观测当时的建筑版本"
+      ],
+      "correct": 2,
+      "hint": "把观测和地理实体按地点、时间配对。",
+      "feedback": "模型更新不改变历史观测时间。回查旧环境需要当时的建筑几何和相应测点信息。",
+      "transfer": true
+    },
+    {
+      "id": "geography.metropolis-radiation-inputs-outputs-and-functional-reach.paired-concept-91",
+      "topic": "geography.metropolis-radiation-inputs-outputs-and-functional-reach",
+      "prompt": "调查中心城医院对周边县的服务范围，小组只在周一上午访问一个入口的就诊者。怎样改进抽样并便于复核？",
+      "type": "choice",
+      "options": [
+        "分日期、时段和入口抽样，按县汇总来源并记录各层样本数",
+        "只增加同一时段同一入口的访问数量",
+        "直接用医院周围等距离圆代替调查"
+      ],
+      "correct": 0,
+      "hint": "留意不同入口和时段可能接待不同人群。",
+      "feedback": "分层记录能检查覆盖偏差，按县汇总可比较实际服务联系，不需要收集个人详细住址。",
+      "transfer": true
     }
   ]
 }
