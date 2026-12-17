@@ -87316,6 +87316,366 @@
   ],
   "links": [
     {
+      "prerequisite": "geography.landform-form-relative-relief-elevation-evidence",
+      "unlocks": "geography.pep-seven-upper-slope-use",
+      "strength": "helpful",
+      "reason": "先从海拔和起伏辨认山地，再看农田的边缘和坡面走向，说明生产者怎样利用较平缓的地段。"
+    },
+    {
+      "prerequisite": "geography.neighbor-contact-evidence",
+      "unlocks": "geography.pep-seven-upper-local-world",
+      "strength": "helpful",
+      "reason": "对照两地位置只能说明彼此相邻。要从本地生产说到跨地区联系，还需找出原料来源或产品去向。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-place-question",
+      "unlocks": "geography.pep-seven-upper-observation-check",
+      "strength": "helpful",
+      "reason": "把观察到的现象改写成两个地点可以比较的问题，再约定同一时段、同一指标和记录办法，才能复核差异。"
+    },
+    {
+      "prerequisite": "geography.continent-ocean-distribution-relative-positions",
+      "unlocks": "geography.identify-a-photo-viewpoint-before-extrapolating-from-the-visible-part-of-earth",
+      "strength": "helpful",
+      "reason": "先用相邻的大洲和大洋定位照片中央，再沿球面向边缘辨认视野范围，不能把背向镜头的区域当成不存在。"
+    },
+    {
+      "prerequisite": "geography.earth-orbit-seasons",
+      "unlocks": "geography.gded7-upper-order",
+      "strength": "helpful",
+      "reason": "先辨认公转图里地球所绕的中心，再在多条轨道上从太阳向外依次核对行星位置，不能把季节示意中的多个地球看成多颗行星。"
+    },
+    {
+      "prerequisite": "geography.development-cooperation-indicators-total-and-per-person",
+      "unlocks": "geography.gded7-upper-compare",
+      "strength": "helpful",
+      "reason": "比较地区要统一指标和单位。读行星表时同样先按问题选择温度等有关列，再核对各行是否采用相同口径。"
+    },
+    {
+      "prerequisite": "geography.separate-navigation-position-fixes-from-aggregated-traffic-map-estimates",
+      "unlocks": "geography.gded7-upper-events",
+      "strength": "helpful",
+      "reason": "跟踪车辆时要把时间和位置配给同一对象。读航天员年表时也要把人名、年份和到达位置逐项对齐，区分进入太空与登上月球。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-events",
+      "unlocks": "geography.gded7-upper-timeline",
+      "strength": "helpful",
+      "reason": "先从人物年表中摘出每次航天活动的年份，再按统一比例把年份差换成线段长度，不能按事件条数等距排点。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-events",
+      "unlocks": "geography.gded7-upper-talk",
+      "strength": "helpful",
+      "reason": "演讲中若要说明人类活动范围扩大，就要用进入太空和登上月球各自的人物、时间与到达地点支撑判断。"
+    },
+    {
+      "prerequisite": "geography.identify-a-photo-viewpoint-before-extrapolating-from-the-visible-part-of-earth",
+      "unlocks": "geography.distinguish-analogy-voyage-and-orbital-observation-in-earth-shape-history",
+      "strength": "helpful",
+      "reason": "明确单幅照片的可见范围后，再比较卫星从不同方向拍到的轮廓、环球航行的路线和日常类比，说明它们分别支持什么判断。"
+    },
+    {
+      "prerequisite": "geography.choose-map-layer-scale-for-task",
+      "unlocks": "geography.earth-size-model-ratios-and-measurement-evidence",
+      "strength": "helpful",
+      "reason": "地图上的长度要联系比例尺才能还原实地距离。读地球模型也要分清模型尺寸和地球实际半径，再另查观测记录判断地表是否弯曲。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-equator",
+      "unlocks": "geography.gded7-upper-axis",
+      "strength": "helpful",
+      "reason": "先在地球仪上找到赤道及其南北两侧，再比较连接两极的表面半圆与穿过球心的假想轴线。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-equator",
+      "unlocks": "geography.gded7-upper-seam",
+      "strength": "helpful",
+      "reason": "赤道是南北纬的共同起点。标好这条大圆后，检查南北两极是否分别位于纬度最大的两个位置。"
+    },
+    {
+      "prerequisite": "geography.latitude-longitude-labels",
+      "unlocks": "geography.gded7-upper-prime",
+      "strength": "helpful",
+      "reason": "读经度时要知道从哪条经线起算。比较采用不同起点的标注，就能说明约定本初子午线对统一位置记录的作用。"
+    },
+    {
+      "prerequisite": "geography.latitude-longitude-labels",
+      "unlocks": "geography.gded7-upper-hemisphere",
+      "strength": "helpful",
+      "reason": "先读出经度数值和东西经，再用划分东西半球的两条经线检查所在区间，不能只看经度后的方向字母。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-equator",
+      "unlocks": "geography.gded7-upper-grid",
+      "strength": "helpful",
+      "reason": "从赤道向北或向南读出纬度变化方向，再对照经度的变化方向给两组数字补齐标记，避免同一数值指向不同地点。"
+    },
+    {
+      "prerequisite": "geography.earth-orbit-seasons",
+      "unlocks": "geography.gded7-upper-shadow",
+      "strength": "helpful",
+      "reason": "在公转示意中先找太阳与地球的相对位置，再看地球哪一半朝向光源，避免用季节名称直接判断某地此刻的昼夜。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-shadow",
+      "unlocks": "geography.gded7-upper-marker",
+      "strength": "helpful",
+      "reason": "在受光半球上标出固定地点，转动模型时始终跟踪这个标记，看它何时进入亮面、何时离开。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-marker",
+      "unlocks": "geography.gded7-upper-east",
+      "strength": "helpful",
+      "reason": "先跟踪一个标记随自转进入亮面的过程，再比较同一纬线上两个标记到达相同光照位置的先后，解释地方时的早晚。"
+    },
+    {
+      "prerequisite": "geography.earth-orbit-seasons",
+      "unlocks": "geography.gded7-upper-tilt",
+      "strength": "helpful",
+      "reason": "解释南北季节差异时要对照不同公转位置的地轴。检查各幅图是否让地轴近似平行并指向同一方向。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-map-switch",
+      "unlocks": "geography.choose-map-evidence-by-date-media-and-actual-update-status",
+      "strength": "helpful",
+      "reason": "从景区定位转到实时选路时，先查底图制作时间和路况更新时间，不能把交通数据刚更新理解成图上设施也刚核实。"
+    },
+    {
+      "prerequisite": "geography.separate-navigation-position-fixes-from-aggregated-traffic-map-estimates",
+      "unlocks": "geography.pep-seven-upper-weather-tense",
+      "strength": "helpful",
+      "reason": "读路况记录要先看采集时间。对照天气话语也要把现象发生时间和发布时刻分开，判断是在回顾、报告实况还是预报。"
+    },
+    {
+      "prerequisite": "geography.choose-map-layer-scale-for-task",
+      "unlocks": "geography.use-globe-to-check-projection-distortion-before-comparing-mapped-areas",
+      "strength": "helpful",
+      "reason": "选择比例尺合适的地图后，还要核对球面展开时面积有没有被拉伸。比较不同纬度的区域不能只量普通平面图上的色块。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-map-tools",
+      "unlocks": "geography.atlas-legend",
+      "strength": "helpful",
+      "reason": "查明地图图例后，分别找出表示单个地点、延伸路线和成片区域的符号，不能用线的粗细直接判断实地宽度。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-map-tools",
+      "unlocks": "geography.gded7-upper-scale",
+      "strength": "helpful",
+      "reason": "先从地图要素中选出比例尺，按图上厘米数换得实地厘米数，再按十万厘米等于一千米换算。"
+    },
+    {
+      "prerequisite": "geography.landform-form-relative-relief-elevation-evidence",
+      "unlocks": "geography.gded7-upper-bend",
+      "strength": "helpful",
+      "reason": "先从标高辨清高低两侧，再沿等高线看弯曲处凸向高处还是低处，据此区分谷地和山脊。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "geography.distinguish-isobath-depth-from-seafloor-steepness",
+      "strength": "helpful",
+      "reason": "先核对等深线的深度基准，用标数读水深，再在等深距相同的图上按线距比较海底坡度。"
+    },
+    {
+      "prerequisite": "geography.landform-form-relative-relief-elevation-evidence",
+      "unlocks": "geography.gded7-upper-colors",
+      "strength": "helpful",
+      "reason": "先确认某地海拔数值，再回查图例中容纳这个数值的色带，不能从颜色深浅直接推断当地起伏。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-layers",
+      "unlocks": "geography.gded7-upper-services",
+      "strength": "helpful",
+      "reason": "选择同时标出道路与公共设施的城市图，先定位服务点，再沿实际相连的道路核对通行路线。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-scale",
+      "unlocks": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "strength": "helpful",
+      "reason": "把校园平面图的长与宽分别用同一比例尺还原为实地长度，再统一单位相乘，不能只把图上面积乘一次长度倍数。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-place-question",
+      "unlocks": "geography.record-plant-count-and-patch-area-as-different-survey-measures",
+      "strength": "helpful",
+      "reason": "把校园哪里植物多改成具体样区之间的比较，约定按株还是按片记录，并在平面图上标出对应范围。"
+    },
+    {
+      "prerequisite": "geography.climate-type-rainfall-and-temperature-regimes",
+      "unlocks": "geography.india-monsoon-onset-water-timing-and-crop-choice",
+      "strength": "helpful",
+      "reason": "先从全年温度与降水的组合辨认干湿季，再核对印度季风雨到来的月份，说明哪些农业安排受到降水时序的影响。"
+    },
+    {
+      "prerequisite": "geography.asia-extent-latitude-and-sides-of-continent",
+      "unlocks": "geography.climate-extent-not-variety",
+      "strength": "helpful",
+      "reason": "先按纬度和海陆位置圈定亚洲的范围，再在范围内数气候类型并分别看各色块的大小，不能用类型多说明某一类覆盖广。"
+    },
+    {
+      "prerequisite": "geography.population-density-denominator",
+      "unlocks": "geography.population-increment-denominator",
+      "strength": "helpful",
+      "reason": "比较人口密度时要明确分母是面积。计算大洲人口占比和新增人口占比时，也要分别核对分母是同期总人口还是期间新增人口。"
+    },
+    {
+      "prerequisite": "geography.southeast-asia-river-delta-rice-and-settlement",
+      "unlocks": "geography.gded7-upper-delta",
+      "strength": "helpful",
+      "reason": "从三角洲平原的地势和水源条件推到耕作便利，再与聚落点位对照，解释人口集聚还需哪些证据。"
+    },
+    {
+      "prerequisite": "geography.introduced-food-crop-route-and-adoption-evidence",
+      "unlocks": "geography.pin-a-cultural-history-description-to-its-formation-period-and-current-map-scope",
+      "strength": "helpful",
+      "reason": "像追踪作物传播那样分别记下早期地点、出现时间和后来分布，避免用今天流行的地区替代文化传统的源地。"
+    },
+    {
+      "prerequisite": "geography.neighbor-contact-evidence",
+      "unlocks": "geography.gded7-upper-dialogue",
+      "strength": "helpful",
+      "reason": "两地相邻只说明具备接触的可能。要论证文明互学，还需找到双方分别借鉴了什么以及如何采用的记录。"
+    },
+    {
+      "prerequisite": "geography.plate-boundaries-earthquake-volcano-patterns-evidence",
+      "unlocks": "geography.eruption-transport-impacts",
+      "strength": "helpful",
+      "reason": "板块与火山分布图能帮助定位喷发区域。报道中航线是否中断、哪些地区受影响，还要核对交通部门的记录。"
+    },
+    {
+      "prerequisite": "geography.plate-boundaries-earthquake-volcano-patterns-evidence",
+      "unlocks": "geography.earthquake-education-evidence",
+      "strength": "helpful",
+      "reason": "先从日本附近地震和火山分布辨认风险，再按识别危险、了解路线或演练行动等不同用途整理防灾教育图文。"
+    },
+    {
+      "prerequisite": "geography.country-ratio-base",
+      "unlocks": "geography.ageing-share-not-count",
+      "strength": "helpful",
+      "reason": "换算人均指标要知道人口基数，读年龄构成图也一样。把老年人口占比与同年总人口配对，才能估算人数。"
+    },
+    {
+      "prerequisite": "geography.ageing-share-not-count",
+      "unlocks": "geography.employment-eligibility-vs-outcome",
+      "strength": "helpful",
+      "reason": "先用年龄构成资料说明人口背景，再把就业安排与实际就业人数分开核对，不能从年龄占比直接判断政策成效。"
+    },
+    {
+      "prerequisite": "geography.ageing-share-not-count",
+      "unlocks": "geography.ageing-policy-horizons",
+      "strength": "helpful",
+      "reason": "按年龄组读人口结构后，再看服务直接面向谁，区分提供老年照护的项目与支持抚育儿童的项目。"
+    },
+    {
+      "prerequisite": "geography.japan-pacific-industrial-coast-import-export-links",
+      "unlocks": "geography.gded7-upper-chain",
+      "strength": "helpful",
+      "reason": "从临海工业的原料到港和成品外运环节入手，按箭头逐步查明产品在哪些地点加工、装配与销售。"
+    },
+    {
+      "prerequisite": "geography.japan-pacific-industrial-coast-import-export-links",
+      "unlocks": "geography.investment-flow-map",
+      "strength": "helpful",
+      "reason": "先用日本工业分布图定位国内工业区，再在投资图上沿箭头查资金投向，不能把海外投资目的地画成国内生产基地。"
+    },
+    {
+      "prerequisite": "geography.river-city-country-table",
+      "unlocks": "geography.peninsula-versus-island-group",
+      "strength": "helpful",
+      "reason": "沿河找到中南半岛的城市后，再从所在陆地向北追踪与大陆的连接，对照海峡隔开的岛屿群。"
+    },
+    {
+      "prerequisite": "geography.crop-zone-evidence-pair",
+      "unlocks": "geography.rubber-product-chain",
+      "strength": "helpful",
+      "reason": "先从地形与雨量资料找出适宜种植作物的地区，再查加工品说明中的原料，区分种植条件与实际加工联系。"
+    },
+    {
+      "prerequisite": "geography.india-monsoon-onset-water-timing-and-crop-choice",
+      "unlocks": "geography.rainy-day-versus-climate",
+      "strength": "helpful",
+      "reason": "解释农业季节安排需要比较多年降雨时序。同样，热带雨林区一天的天气记录只能说明当天，不能替代多年气候图。"
+    },
+    {
+      "prerequisite": "geography.transect-read-west-east",
+      "unlocks": "geography.north-south-india-relief",
+      "strength": "helpful",
+      "reason": "沿纬线读剖面时按东西顺序排地形。改沿印度的南北向剖面时先核对起点，再按沿途高低排列山地、平原和高原。"
+    },
+    {
+      "prerequisite": "geography.country-ratio-base",
+      "unlocks": "geography.population-market-pressure",
+      "strength": "helpful",
+      "reason": "用人口总量说明潜在消费规模时还需考虑购买力，分析资源压力则要把可用资源量换成人均指标，不能只凭人口数同时下两个结论。"
+    },
+    {
+      "prerequisite": "geography.qinling-table-by-row",
+      "unlocks": "geography.gded8-upper-crops",
+      "strength": "helpful",
+      "reason": "对齐秦岭淮河两侧的热量、水分与耕地类型，再比较相应的作物组合，避免把常见组合当成各地唯一选择。"
+    },
+    {
+      "prerequisite": "geography.regional-planning-purpose",
+      "unlocks": "geography.boundary-and-transition",
+      "strength": "helpful",
+      "reason": "先问区划依据是管理范围还是自然特征。行政归属按界线核对，自然条件的变化还要看界线附近的过渡区域。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-map-tools",
+      "unlocks": "geography.gded8-upper-legend",
+      "strength": "helpful",
+      "reason": "选择地图符号时先查本图图例，定位车站用点状符号，追踪站间线路用线状符号。"
+    },
+    {
+      "prerequisite": "geography.northeast-framing-ranges",
+      "unlocks": "geography.northern-relief-farming",
+      "strength": "helpful",
+      "reason": "在东北图上用方向描述平原与山地之后，再扩大到北方地区，用同一方向基准比较平原和高原的东西位置。"
+    },
+    {
+      "prerequisite": "geography.northern-china-dryland-season-and-irrigation-balance",
+      "unlocks": "geography.xiang8-upper-crop-output",
+      "strength": "helpful",
+      "reason": "解释旱作生产先区分生长期和灌溉需求等条件，再查历年图表中的产量指标，不能把总产增长直接说成单位面积增产。"
+    },
+    {
+      "prerequisite": "geography.location-conditions-and-work",
+      "unlocks": "geography.old-industry-location-shift",
+      "strength": "helpful",
+      "reason": "先按位置与资源条件解释工业布局，再加入不同时期的约束材料，区分东北工业早期发展的优势与后来遇到的限制。"
+    },
+    {
+      "prerequisite": "geography.qinling-table-by-row",
+      "unlocks": "geography.xiang8-upper-paddy-dryland",
+      "strength": "helpful",
+      "reason": "先在秦岭淮河附近核对图例中的水田和旱地，再沿色块追踪其分布，不能用南北位置直接代替图例。"
+    },
+    {
+      "prerequisite": "geography.capital-siting",
+      "unlocks": "geography.beijing-plain-mountain-gateway-and-water-conditions",
+      "strength": "helpful",
+      "reason": "查古城选址条件时先定位北京城址，再辨认周围山地、平原和河流的相对位置，说明自然格局。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-heritage",
+      "unlocks": "geography.hutong-soundscape",
+      "strength": "helpful",
+      "reason": "从街巷和院落的空间关系定位一处胡同，再把生活记录中的具体活动放回相应地点，避免只罗列文化标签。"
+    },
+    {
+      "prerequisite": "geography.trace-settlement-expansion-by-comparing-the-built-edge-and-land-use-in-successive-maps",
+      "unlocks": "geography.shougang-reuse",
+      "strength": "helpful",
+      "reason": "对齐同一厂区不同时期的地图，逐处核对首钢园建筑的原用途与新用途，不能用建筑保留推断功能未变。"
+    },
+    {
+      "prerequisite": "geography.china-standard-map-island-insets-and-cartographic-checks",
+      "unlocks": "geography.old-map-regional-names",
+      "strength": "helpful",
+      "reason": "先用标准地图核对山川和海陆轮廓，再比对古地图上的地名与相对位置，给可能变更的名称保留核查依据。"
+    },
+    {
       "prerequisite": "geography.map-orientation-arrow",
       "unlocks": "geography.map-scale",
       "strength": "helpful",

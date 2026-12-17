@@ -82543,6 +82543,204 @@
   ],
   "links": [
     {
+      "prerequisite": "biology.observation-note-versus-claim",
+      "unlocks": "biology.cite-the-surrounding-habitat-clue-rather-than-an-organism-name-alone",
+      "strength": "helpful",
+      "reason": "先把照片中看得见的水面、岩石或植被写成观察记录，再提出对生境的猜测，不能凭画面直接填入温度等未测条件。"
+    },
+    {
+      "prerequisite": "biology.sort-biology-questions-by-form-function-and-environment-relationship",
+      "unlocks": "biology.north-r354-natural-history-and-naming",
+      "strength": "helpful",
+      "reason": "按形态、活动和环境给日常见闻分栏，再看系统分类资料采用哪些共同特征，区分零散记载和按标准整理的成果。"
+    },
+    {
+      "prerequisite": "biology.pep7u-matched-outline-columns",
+      "unlocks": "biology.pep7u-frog-ginkgo-units",
+      "strength": "helpful",
+      "reason": "从外形比较中确认看到的是哪些部位，再另查细胞层面的材料，不能用外形不同否定动植物共有的细胞基础。"
+    },
+    {
+      "prerequisite": "biology.pep7u-matched-outline-columns",
+      "unlocks": "biology.suke-r356-same-family-two-aspects",
+      "strength": "helpful",
+      "reason": "比较亲子照片时要对照同一部位，分别记下相似和不同的特征，避免把观察角度不同当成个体差异。"
+    },
+    {
+      "prerequisite": "biology.roundworm-annelid-arthropod-structural-key",
+      "unlocks": "biology.separate-a-marine-habitat-from-echinoderm-body-evidence",
+      "strength": "helpful",
+      "reason": "比较无脊椎动物时应依据身体结构。把海洋环境和棘皮动物体表的可见特点分栏，不能仅凭生活在海里判断类群。"
+    },
+    {
+      "prerequisite": "biology.pep7u-flower-observation-purpose",
+      "unlocks": "biology.choose-comparable-reproductive-structures-for-flowering-plant-classification",
+      "strength": "helpful",
+      "reason": "先明确要比较什么，再把不同植物的花、果实和种子各放在相应栏目，避免用一种植物的花与另一种的果实直接比较。"
+    },
+    {
+      "prerequisite": "biology.separate-a-life-scene-caption-from-a-period-activity-record",
+      "unlocks": "biology.north-r354-chipmunk-in-a-still-picture",
+      "strength": "helpful",
+      "reason": "单幅画面能支持某一时刻的姿态或动作。给动物写图注时只描述可见行为，不能补写此前经过或活动频率。"
+    },
+    {
+      "prerequisite": "biology.pep7u-matched-outline-columns",
+      "unlocks": "biology.pep7u-muscle-caption-scale",
+      "strength": "helpful",
+      "reason": "比较图中相应部位前先核对图注，辨明哪幅展示整体、哪幅把局部放大，不能按图面大小比较真实尺寸。"
+    },
+    {
+      "prerequisite": "biology.distinguish-cell-count-from-whole-organism-count-in-algal-records",
+      "unlocks": "biology.bnu-seven-lower-folio-9",
+      "strength": "helpful",
+      "reason": "比较资料时先统一计量对象。食物成分表中每份的克数可能不同，要把同一成分换算到相同食物质量下再比较。"
+    },
+    {
+      "prerequisite": "biology.north-r354-prediction-keeps-its-condition",
+      "unlocks": "biology.north-r354-what-follows-from-a-mismatch",
+      "strength": "helpful",
+      "reason": "保留原有预期的条件，再检查记录是否满足前提、结果是否相符，不能用条件不明的记录直接否定预期。"
+    },
+    {
+      "prerequisite": "biology.survey-comparable-campus-count",
+      "unlocks": "biology.north-r354-many-kinds-on-one-plate",
+      "strength": "helpful",
+      "reason": "像限定校园观察范围一样，先圈定照片实际展示的对象，说明图中出现了哪些类群，不能把一版图片当作全部种类名录。"
+    },
+    {
+      "prerequisite": "biology.observation-note-versus-claim",
+      "unlocks": "biology.bnu-seven-lower-folio-141",
+      "strength": "helpful",
+      "reason": "按评价表逐句核对，先标出可直接从观察记录抄到的信息，再把对成因的解释列入推论栏。"
+    },
+    {
+      "prerequisite": "biology.bnu-seven-lower-folio-9",
+      "unlocks": "biology.bnu-seven-lower-folio-25",
+      "strength": "helpful",
+      "reason": "读清每百克所含的成分量，再用实际份量除以一百克得到份数，按这个倍数换算该份包含的成分量。"
+    },
+    {
+      "prerequisite": "biology.survey-comparable-campus-count",
+      "unlocks": "biology.bnu-seven-lower-folio-61",
+      "strength": "helpful",
+      "reason": "先核对观察范围和记录是否完整。没有填写的区域可能根本未观察，不能直接与已观察且计数为零的区域合并。"
+    },
+    {
+      "prerequisite": "biology.historical-observation-boundary",
+      "unlocks": "biology.pep7u-hooke-book-date",
+      "strength": "helpful",
+      "reason": "读科学史图时把图中观察到的现象与后来写成的说明分开，分别核对观察和发表的日期。"
+    },
+    {
+      "prerequisite": "biology.historical-observation-boundary",
+      "unlocks": "biology.pep7u-microscopy-era-detail",
+      "strength": "helpful",
+      "reason": "分清科学史材料中的现象和解释后，再比较不同年代图像的清晰程度，不能把后来才看清的结构说成后来才出现。"
+    },
+    {
+      "prerequisite": "biology.printed-symbol-vs-cell",
+      "unlocks": "biology.pep7u-label-endpoint-limit",
+      "strength": "helpful",
+      "reason": "先沿标线找到图中实际所指的部位，再对照两幅显微镜示意图中相同部件的位置，不能把文字标签所在处当成部件所在处。"
+    },
+    {
+      "prerequisite": "biology.cite-the-surrounding-habitat-clue-rather-than-an-organism-name-alone",
+      "unlocks": "biology.chinese-rare-species-and-field-record-scope",
+      "strength": "helpful",
+      "reason": "给珍稀动植物配生境说明时，先核对照片中的对象和背景，再查文字资料所记的地点，不能将展示环境当成天然分布。"
+    },
+    {
+      "prerequisite": "biology.distinguish-cell-count-from-whole-organism-count-in-algal-records",
+      "unlocks": "biology.north-r354-keep-the-unit-of-an-entry",
+      "strength": "helpful",
+      "reason": "数细胞和数完整个体时要区分计数单位。读资料目录也要把条目、物种和方剂的数量分开，不能把条目总数当作物种数。"
+    },
+    {
+      "prerequisite": "biology.match-a-conservation-announcement-to-a-separate-outcome-record",
+      "unlocks": "biology.distinguish-a-plant-input-effect-from-a-whole-biosphere-benefit-claim",
+      "strength": "helpful",
+      "reason": "判断保护效果需要独立的环境记录。同理，植物原料数量变化只能反映所列材料，还需更大范围的资料才能判断生物圈的整体变化。"
+    },
+    {
+      "prerequisite": "biology.seed-coat-embryo-stored-food",
+      "unlocks": "biology.north-r358-reserve-groups",
+      "strength": "helpful",
+      "reason": "沿种子剖面图找到贮存营养的结构，再把结构名称与所含成分分别填入两栏，不能把成分名当作部位名。"
+    },
+    {
+      "prerequisite": "biology.separate-a-plant-use-label-from-its-taxonomic-evidence",
+      "unlocks": "biology.keep-a-plant-use-column-separate-from-its-taxonomic-group",
+      "strength": "helpful",
+      "reason": "读植物展签时先分开生活用途和结构特征，再选能支持类群判断的证据，同一用途并不意味着同属一个类群。"
+    },
+    {
+      "prerequisite": "biology.pep7u-flower-observation-purpose",
+      "unlocks": "biology.read-leaf-venation-from-the-pattern-of-connected-veins",
+      "strength": "helpful",
+      "reason": "比较叶片时先统一观察部位，再看叶脉的延伸方向和相互连接情况，不能只按叶片宽窄判断脉序。"
+    },
+    {
+      "prerequisite": "biology.north-r354-many-kinds-on-one-plate",
+      "unlocks": "biology.name-the-counting-whole-before-reading-a-biodiversity-category-share",
+      "strength": "helpful",
+      "reason": "先区分图片选例和完整名录，再看类群比例表的总数具体包括哪些物种，不能把一地的占比外推到全部物种。"
+    },
+    {
+      "prerequisite": "biology.roundworm-annelid-arthropod-structural-key",
+      "unlocks": "biology.annelid-common-group",
+      "strength": "helpful",
+      "reason": "先用体节和附肢等相同栏目对照几种无脊椎动物，再指出环节动物例子共有的分节特征，不能仅凭分节排除其他类群。"
+    },
+    {
+      "prerequisite": "biology.separate-a-plant-use-label-from-its-taxonomic-evidence",
+      "unlocks": "biology.chapter-map-tasks",
+      "strength": "helpful",
+      "reason": "把展签中的类群名称、结构特点和生活用途拆成三栏，再在概念图上分别用“属于”“具有”和“用于”连接。"
+    },
+    {
+      "prerequisite": "biology.roundworm-annelid-arthropod-structural-key",
+      "unlocks": "biology.place-insects-within-arthropods-without-naming-every-arthropod-an-insect",
+      "strength": "helpful",
+      "reason": "先核对节肢动物共有的结构特点，再比较其中昆虫与其他例子，说明昆虫属于节肢动物而并非全部节肢动物都是昆虫。"
+    },
+    {
+      "prerequisite": "biology.silkworm-life-phases",
+      "unlocks": "biology.silkworm-observation-and-history-of-sericulture",
+      "strength": "helpful",
+      "reason": "从生活史图辨认家蚕的不同阶段后，再查有年代的文献或实物说明养蚕历史，不能用发育次序替代历史年代。"
+    },
+    {
+      "prerequisite": "biology.pep7u-lab-goal-column",
+      "unlocks": "biology.object-and-supporting-diagram",
+      "strength": "helpful",
+      "reason": "先从课堂图中找出活动所用的物品，再指认被观察的生物个体，不能把配套用品也算作生物的一部分。"
+    },
+    {
+      "prerequisite": "biology.distinguish-algal-food-and-oxygen-paths-in-an-aquatic-diagram",
+      "unlocks": "biology.separate-shared-water-layer-from-shared-diet-in-fish-records",
+      "strength": "helpful",
+      "reason": "水域关系图中食物来源和氧气来源需要分栏。比较淡水鱼时也要分开栖息水层与食物记录，不能仅凭所在水层判定食物。"
+    },
+    {
+      "prerequisite": "biology.pep7u-matched-outline-columns",
+      "unlocks": "biology.use-both-eye-position-and-resting-side-to-read-a-flatfish-picture",
+      "strength": "helpful",
+      "reason": "比较鱼体两侧时先核对图中眼睛的位置，再与贴底方向对应，不能把纸面朝下的一边直接当成贴底的一侧。"
+    },
+    {
+      "prerequisite": "biology.pep7u-fish-motion-respiration",
+      "unlocks": "biology.fish-body-fin-and-trunk-function",
+      "strength": "helpful",
+      "reason": "先从鱼体图分清呼吸与游泳相关结构，再按运动记录区分前进、改变方向和维持姿态，不能把所有动作都归为推进。"
+    },
+    {
+      "prerequisite": "biology.invertebrate-absence-vertebral-column",
+      "unlocks": "biology.test-whether-scales-are-necessary-using-a-labelled-fish-example",
+      "strength": "helpful",
+      "reason": "区分动物类群时要找稳定的结构依据。遇到没有明显鳞片的鱼类例子，就要重新检查把鳞片当作必要特征的判断。"
+    },
+    {
       "prerequisite": "biology.cell-nucleus-function",
       "unlocks": "biology.dominant-heterozygote",
       "strength": "helpful",

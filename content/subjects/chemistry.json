@@ -80410,6 +80410,120 @@
   ],
   "links": [
     {
+      "prerequisite": "chemistry.element-compound-classification",
+      "unlocks": "chemistry.apply-elemental-substance-writing-conventions-to-mixed-cards",
+      "strength": "helpful",
+      "reason": "先按元素种类识别单质，再看材料说明它由原子还是分子构成，不能因为只有一种元素就一律省去化学式下标。"
+    },
+    {
+      "prerequisite": "chemistry.recover-a-participating-mass-from-a-complete-reaction-ledger",
+      "unlocks": "chemistry.check-whether-reacted-mass-ledger-rows-share-one-equation-scale",
+      "strength": "helpful",
+      "reason": "从完整质量记录中辨认实际参加反应的各部分，再检查每一项是否按相同倍数缩放，不能只调整其中一种物质的质量。"
+    },
+    {
+      "prerequisite": "chemistry.match-air-components-to-evidence-of-inertness-oxygen-support-and-industrial-use",
+      "unlocks": "chemistry.choose-a-substance-design-by-matching-properties-to-several-use-constraints",
+      "strength": "helpful",
+      "reason": "从同一用途对性质的要求出发，逐一列出候选材料的两项可比较性质，再说明取舍，不能只凭材料名称选择。"
+    },
+    {
+      "prerequisite": "chemistry.check-the-denominators-of-ocean-surface-coverage-and-earth-water-storage",
+      "unlocks": "chemistry.combine-unequal-rock-sample-masses-using-the-element-amounts",
+      "strength": "helpful",
+      "reason": "先核对质量分数的分母。合并两份岩样时应分别合计同一元素的质量与岩样总质量，不能直接平均两个百分数。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-a-physical-property-measurement-from-a-chemical-property-test",
+      "unlocks": "chemistry.compare-a-temperature-interval-with-a-tabulated-melting-point",
+      "strength": "helpful",
+      "reason": "把熔点认作描述物质状态变化的物理性质，再核对同一条件下记录的温度区间是否跨过表中数值。"
+    },
+    {
+      "prerequisite": "chemistry.read-how-model-particles-are-grouped-when-atom-inventories-match",
+      "unlocks": "chemistry.compare-carbon-cage-counts-with-equal-atom-inventories",
+      "strength": "helpful",
+      "reason": "先分清图中数的是分子还是原子，再将碳笼分子数乘每个笼中的碳原子数，不能把单个分子的下标当成全部原子数。"
+    },
+    {
+      "prerequisite": "chemistry.use-chinese-element-name-radicals-as-limited-category-clues",
+      "unlocks": "chemistry.compare-element-categories-across-periods-and-check-exceptions",
+      "strength": "helpful",
+      "reason": "按元素名称作出的分类要查表复核，再把多个周期相应位置的类别并排记录，区分反复出现的特点和例外。"
+    },
+    {
+      "prerequisite": "chemistry.link-particle-theory-claims-to-their-historical-evidence",
+      "unlocks": "chemistry.distinguish-a-chemist-measured-data-from-an-industrial-process-contribution",
+      "strength": "helpful",
+      "reason": "按年代整理化学史材料时，把人物、研究对象和成果逐项配对，另找资料确认成果用途，不能把后来应用都算作最初发现。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-missing-condition-records-from-known-absence",
+      "unlocks": "chemistry.distinguish-a-necessary-condition-from-a-sufficient-set",
+      "strength": "helpful",
+      "reason": "先找出材料明确说明缺少某条件的情况，再检查具备该条件的各例是否都有预期结果，分清必要与充分。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-density-and-solubility-columns-on-a-gas-data-sheet",
+      "unlocks": "chemistry.distinguish-poor-gas-solubility-from-zero-solubility",
+      "strength": "helpful",
+      "reason": "读气体性质表时只看与溶解有关的说明，辨清“不易溶”仍可能有少量溶解，不能用密度一栏推断溶解程度。"
+    },
+    {
+      "prerequisite": "chemistry.atomic-number-protons",
+      "unlocks": "chemistry.distinguish-relative-mass-column-from-periodic-table-order",
+      "strength": "helpful",
+      "reason": "用质子数确认元素身份，再把符号和名称对照到相对原子质量表，避免把原子序数当作相对原子质量。"
+    },
+    {
+      "prerequisite": "chemistry.identify-fossil-fuel-origin-and-renewability-with-the-replenishment-timescale",
+      "unlocks": "chemistry.estimate-a-fossil-reserve-duration-only-under-a-fixed-annual-flow",
+      "strength": "helpful",
+      "reason": "确认资源补给和消耗的时间尺度后，再用储量除以年产量估算静态年限，并注明假设年产量不变且不计新增储量。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-an-experimental-result-from-a-claim-outside-the-tested-range",
+      "unlocks": "chemistry.infer-a-burning-condition-from-paired-classroom-records-and-confound-checks",
+      "strength": "helpful",
+      "reason": "检查已有对照记录的条件范围，若两项因素同时改变，就不能把结果差异单独归给其中一项。"
+    },
+    {
+      "prerequisite": "chemistry.read-the-scope-of-a-material-comparison-chart",
+      "unlocks": "chemistry.read-resin-identification-codes-as-material-labels",
+      "strength": "helpful",
+      "reason": "将包装上的树脂代码与附表同一行的材料名称配对，不能把识别材料的编号当作当地一定接收回收的证明。"
+    },
+    {
+      "prerequisite": "chemistry.explain-carbon-neutrality-with-a-bounded-balance-of-emissions-and-removals",
+      "unlocks": "chemistry.reconcile-regional-water-reallocation-without-counting-the-same-volume-twice",
+      "strength": "helpful",
+      "reason": "先给水量记录划定相同地区和时段，再按调入、调出和区内变化核对余额，避免把区域内部调配重复计入总量。"
+    },
+    {
+      "prerequisite": "chemistry.mark-an-unchecked-product-identity-as-missing-in-a-change-record",
+      "unlocks": "chemistry.separate-a-color-reversal-from-a-complete-composition-reversal",
+      "strength": "helpful",
+      "reason": "颜色恢复是外观记录，物质身份是否恢复需另有依据。把尚未核实的项保留为空，不能写成所有物质都已复原。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-two-molecular-kinds-in-a-model-with-the-same-two-elements",
+      "unlocks": "chemistry.separate-carbon-dioxide-and-carbon-monoxide-by-composition-provenance-and-relevant-sensors",
+      "strength": "helpful",
+      "reason": "先在粒子图中核对碳、氧原子个数比，分清两种氧化物的化学式，再判断题给检测记录能支持哪一种物质的结论。"
+    },
+    {
+      "prerequisite": "chemistry.read-heat-flow-direction-by-fixing-system-and-surroundings",
+      "unlocks": "chemistry.trace-energy-conversion-and-material-flows-in-cells-without-confusing-fuel-and-storage",
+      "strength": "helpful",
+      "reason": "在能量示意图上先圈出设备边界，再分别读出跨越边界的输入与输出。都有电能输出并不表示三种设备的能量来源相同。"
+    },
+    {
+      "prerequisite": "chemistry.check-a-chemical-experiment-with-a-blank-and-a-known-reference",
+      "unlocks": "chemistry.verify-collected-oxygen-by-a-reference-observation-and-a-sampling-control",
+      "strength": "helpful",
+      "reason": "对照参考记录判断题中现象所支持的气体身份，再看取样位置对应哪一部分，不能用局部记录代表所有位置。"
+    },
+    {
       "prerequisite": "chemistry.classify-pure-mixture",
       "unlocks": "chemistry.separate-distillation",
       "strength": "helpful",

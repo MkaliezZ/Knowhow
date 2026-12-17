@@ -630,6 +630,9 @@ def five_four_routes(table, selected):
                 if other not in seen:
                     queue.append((other, trail + [other]))
                     seen.add(other)
+        if not peer or not route:
+            missing = 'same-subject' if not peer else 'cross-subject'
+            raise ValueError(f'Missing {missing} route for {code} ({start}, grade {grade})')
         row.extend([len(peer), len(route)])
         row.append(local_grades.get(code, '教材登记或册名'))
         for branch, keys in [('起点', [start]), ('同科', peer), ('跨科', route)]:

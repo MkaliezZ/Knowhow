@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R619 · Both branches for five-four practice
+
+Use R619 with R606 practice. New within-subject links in geography (60), biology (33) and chemistry (19) resolve the last 117 placement gaps from R618. The nine subjects now have 30,588 within-subject and 18,790 cross-subject links.
+
+Under the R616 school schedule, all 22,064 practice placements across 92 edition–volume combinations have both branches. Look up the record ID from `routes/five-four/placements.csv` in the adjacent `steps.csv`. Export reports the record and topic if either branch is missing. Routes for 5,914 placements include general practice, so check editions and teaching order. This verifies registered practice only. Exhaustive textbook coverage remains unverified.
+
 ## R618 · Reading historical evidence in the five-four system
 
 Pair R618 with R606 practice. The 87 new history links include sorting evidence by theater of war before assessing the scope of a turning point. Under the R616 school schedule, all 784 history placements now offer both branches, resolving 90 gaps from R617.
