@@ -4,6 +4,12 @@
 
 **[R648 developer handoff](handoff/R648/README.md)** · [Download handoff ZIP](https://github.com/MkaliezZ/Knowhow/raw/main/handoff/R648/Knowhow-R648-handoff.zip) · [Verification script](handoff/R648/verify.py)
 
+## R649 · Three civics lessons for the five-year primary curriculum
+
+Grade 1 pupils respond to a greeting. Grade 3 pupils explain how a new neighborhood service makes an errand easier. Grade 5 pupils report which public facilities work and which remain unchecked. Each lesson pairs a basic question with a transfer task on one verified page. The grade 1 and 3 books carry 2024 approval marks and the grade 5 book carries a 2019 mark.
+
+Use the R649 graph and practice bank together. The nine subjects now include 25,825 topics and 151,986 diagnostic questions. The catalog has 366 cited resource IDs and 684 awaiting review. A citation does not establish full book coverage. [Page references and handoff notes](handoff/R649/README.md)
+
 ## R648 · Senior politics cross-module reading
 
 The graph package adds 36 original exercises across 18 topic–volume pairs in four books. Each pair has a basic and a transfer task. For example, students calculate one household’s food budget share, then explain how two households can rank differently by food spending and by budget share.

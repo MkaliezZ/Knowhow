@@ -767,8 +767,16 @@ def five_four_routes(table, selected):
             if basis:
                 local_grades[code] = basis
             choices[k].append((code, ref))
+            # Keep printed, PDF and preview numbering independent. Never infer an offset.
+            pages = re.match(r'印刷第\s*([1-9]\d*)\s*页（PDF\s*第\s*([1-9]\d*)\s*页，国家平台第\s*([1-9]\d*)\s*图）',
+                             e.get('location') or '')
+            printed = preview = ''
+            if pages:
+                printed, pdf, preview = pages.groups()
+                if not e['reference'].endswith('#page=' + pdf):
+                    raise ValueError(f'PDF page conflicts with location: {k}')
             index.append([code, topic['subject'], *ref[1:3], ref[0], e.get('unit', ''), e['chapter'],
-                          '', '', k, topic['title'], topic['grade'], *ref[-2:],
+                          printed, preview, k, topic['title'], topic['grade'], *ref[-2:],
                           e['reference'], e.get('reader', ''), ''])
     if len({r[0] for r in index}) != len(index):
         raise ValueError('Duplicate five-four placement code')
