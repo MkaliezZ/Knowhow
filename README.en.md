@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R645 · English preparatory practice and teacher reference
+
+Use `support-index.csv` with R606 practice for grades 1–2. All 82 preparatory topics now use the same within-subject and cross-subject exercises as `english-prep/recheck.csv`. Both topic and exercise grades stay at or below the starting grade.
+
+The original lookup paths are in `review/support-lookup.csv` for teacher reference. All 82 within-subject paths and 13 cross-subject paths reach higher grades. Nearby standards are indirect references only. Speaking still requires classroom observation.
+
 ## R644 · Five-four routes across nine subjects
 
 The last 45 civics placements in grades 8–9 now have dedicated routes. This update adds 45 links within civics and six across subjects. It also corrects the direction of 112 supporting links by registered topic grade while preserving textbook placement grades.
