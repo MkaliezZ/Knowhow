@@ -258153,6 +258153,48 @@
   ],
   "links": [
     {
+      "prerequisite": "civics.realistic-schedule",
+      "unlocks": "math.sh54-3a-accumulate-trips-across-days",
+      "strength": "helpful",
+      "reason": "把一周日程中每天步行到图书室的安排圈出来。若每天都走两次、每次路程相同，就能按每次米数、每天次数和实际安排的天数求总路程，休馆日不能算进去。"
+    },
+    {
+      "prerequisite": "chinese.distinguish-two-visits-to-the-same-place-in-a-story-map",
+      "unlocks": "math.pep3a-round-trip",
+      "strength": "helpful",
+      "reason": "复述时把离家、到站、回家依次标在图上。两次出现的家是同一地点，却分别是去程起点和返程终点，一次往返要算两段。"
+    },
+    {
+      "prerequisite": "chinese.distinguish-two-visits-to-the-same-place-in-a-story-map",
+      "unlocks": "math.pep3a-track-km",
+      "strength": "helpful",
+      "reason": "给故事中每次回到同一地标的事件编号，再把跑道起点当作这个地标。出发时记零，沿跑道每完整返回一次才多算一圈，最后没跑完的一段另计。"
+    },
+    {
+      "prerequisite": "chinese.follow-a-character-through-specified-locations-on-a-story-map",
+      "unlocks": "math.pep3b-trace-route",
+      "strength": "helpful",
+      "reason": "像画故事路线图一样，依次标出场地各个转角。把相邻转角之间的路段逐一相加，最后从末个转角回到起点的一段也要计入。"
+    },
+    {
+      "prerequisite": "chinese.limit-a-story-lesson-to-conditions-supported-by-a-reading",
+      "unlocks": "math.sh54-3a-judge-a-triangle-from-partial-evidence",
+      "strength": "helpful",
+      "reason": "读故事时要查证一句概括能否覆盖所有情形。三角形只露出一个锐角时，也可以画出另有直角和另有钝角的两个例子，检验“一定是锐角三角形”能否成立。"
+    },
+    {
+      "prerequisite": "civics.plan-routine-backward-from-bedtime",
+      "unlocks": "math.sh54-1b-order-hours-and-halves",
+      "strength": "helpful",
+      "reason": "在睡前作息卡上标出洗漱和上床的约定时刻。把七时、七时半、八时放到钟面上依次核对，就能发现把洗漱排到上床之后的错误。"
+    },
+    {
+      "prerequisite": "chinese.follow-a-character-through-specified-locations-on-a-story-map",
+      "unlocks": "math.compare-a-connecting-route-with-a-direct-route-between-the-same-places",
+      "strength": "helpful",
+      "reason": "把两条路线中的出发地和目的地分别对齐，再按叙述顺序标出中转站。中转路线要合计到站前后两段，才能和同起终点的直达路程比较。"
+    },
+    {
       "prerequisite": "math.place-value",
       "unlocks": "math.decimal-place-alignment",
       "strength": "helpful",

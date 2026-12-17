@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · English
 
+## R608 · Shorter routes for elementary mathematics
+
+Pair the R608 graph with R606 practice. Seven links from Chinese and civics to mathematics connect skills such as mapping a story to counting the legs of a round trip. Compared with R607, 11 starts have shorter routes in `routes/by-grade.csv`. The maximum fell from seven steps to five, with 32 starts still at five. The nine subjects have 30,276 within-subject and 18,743 cross-subject links. Route length does not measure learning difficulty.
+
 ## R607 · Find practice within and across subjects
 
 Filter `routes/grade-practice.csv` in the R607 graph by starting ID. Do step 0, then follow either branch from that same starting point. Look up each subject and question ID in the R606 student and teacher files. When tracing an edge backwards, read its rationale in the original direction.
