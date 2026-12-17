@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R606 · Both practice modes for all registered pairs
+
+Use the R606 graph and practice packs together. Biology adds 14 basic and 22 transfer questions and links 25 existing items to close the last 61 gaps. The bank holds 151,980 questions. All 38,655 registered outcome–topic pairs across 4,362 outcomes have both modes. See `outcome-coverage.csv` and `outcome-questions.csv`. Only the header remains in `review/outcome-gaps.csv`.
+
+All 25,822 topics have same-subject links. The prerequisite graph is acyclic, with 30,276 same-subject and 18,736 cross-subject edges covering all 36 subject combinations. For undirected browsing without grade restrictions, 21,149 topics have direct cross-subject links, 4,083 need one same-subject step first and 590 need two. This does not imply directed reachability. Textbook completeness, link rationale and classroom performance require separate review.
+
 ## R605 · Biological models and evidence
 
 Use the R605 graph and practice packs together. Ten new basic and six new transfer questions (IDs containing `model-evidence-`) plus 65 existing exercises close 33 junior and 48 senior biology gaps. Students compare population densities across different areas, distinguish snapshots from trends and check whether two timestamps share a common reference.

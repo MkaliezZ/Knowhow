@@ -215496,6 +215496,546 @@
         "先核对两个时钟的共同起点和波峰对应关系"
       ],
       "correct": 2
+    },
+    {
+      "id": "biology.bacterial-binary-fission-evidence.evidence-boundary-1",
+      "topic": "biology.bacterial-binary-fission-evidence",
+      "prompt": "两幅细菌生长示意图中，甲的一个细胞变长但仍只有一个完整边界，乙从一个细胞变为两个各有完整边界的子细胞。怎样订正“图甲和图乙都表示数量翻倍”？",
+      "hint": "区分单个细胞的尺寸与独立细胞的数量。",
+      "feedback": "甲显示生长，乙显示分裂完成。不能用一个细胞的长度代替细胞数。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只有乙显示细胞数量由一变二",
+        "甲只要长度加倍就有两个细胞",
+        "乙只表示原细胞体积增大"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.food-fermentation-microbes-product-evidence.evidence-boundary-3",
+      "topic": "biology.food-fermentation-microbes-product-evidence",
+      "prompt": "面包切面有不少小孔，展签却写“从孔的形状可以认出其中气体的化学名称”。怎样改写更符合图像证据？",
+      "hint": "照片记录的是形状还是物质组成。",
+      "feedback": "切面显示孔隙的形态和分布，不能直接给出气体成分或糖的含量。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "圆形小孔一定只含二氧化碳",
+        "切面可见孔隙，气体种类需另有成分记录支持",
+        "孔隙多就能确定糖的剩余质量"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.fermentation-record-physical-versus-chemical-signs.evidence-boundary-5",
+      "topic": "biology.fermentation-record-physical-versus-chemical-signs",
+      "prompt": "某款酸奶包装写有发酵菌名称，课堂资料另列该批成品的酸度和消费者口感评分。要描述成品酸度，哪条说法合适？",
+      "hint": "区分配料信息、检测指标和个人评价。",
+      "feedback": "酸度记录回答成品的酸度问题，菌名和喜好人数都不能替代这一指标。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "引用该批酸度记录，另列口感评分说明个人感受",
+        "根据菌名直接填写成品酸度",
+        "把喜欢这款酸奶的人数当作酸度数值"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.fermentation-record-physical-versus-chemical-signs.evidence-boundary-7",
+      "topic": "biology.fermentation-record-physical-versus-chemical-signs",
+      "prompt": "记录卡有“面包表面颜色”“酸奶酸度”“泡菜包装净含量”三栏。哪一栏直接描述食品的酸性特征？",
+      "hint": "看记录栏对应的物理量或性质。",
+      "feedback": "酸度直接描述酸性特征。颜色是外观信息，净含量表示包装内食品的量。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "面包表面颜色",
+        "泡菜包装净含量",
+        "酸奶酸度"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.food-fermentation-microbes-product-evidence.evidence-boundary-10",
+      "topic": "biology.food-fermentation-microbes-product-evidence",
+      "prompt": "班级要给面包、酸奶和泡菜三张食品卡配证据。面包卡写“切面孔隙分布不均”，另外两张卡给出了酸度数据。哪种安排能直接支持面包卡？",
+      "hint": "证据需要同时对应食品对象和所述特征。",
+      "feedback": "切面照片能显示孔隙的空间分布，其他食品的酸度与这一判断无关。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "附上该面包完整切面的清晰照片",
+        "改用酸奶的酸度数字",
+        "把泡菜的酸度换算成面包孔数"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.fermentation-record-physical-versus-chemical-signs.evidence-boundary-11",
+      "topic": "biology.fermentation-record-physical-versus-chemical-signs",
+      "prompt": "食品资料中哪一项只记录了外观变化？",
+      "hint": "判断哪一项无需知道化学成分。",
+      "feedback": "裂纹可直接从外观辨认。成分名称和质量属于另一类信息。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "检测报告列出有机酸名称",
+        "成分表列出了糖的质量",
+        "面包表面出现裂纹"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.cell-enzyme-substrate-specificity-and-indicator-confounds.evidence-boundary-14",
+      "topic": "biology.cell-enzyme-substrate-specificity-and-indicator-confounds",
+      "prompt": "教材图表中，两列分别写“模型中酶能识别的对象”和“图例颜色”。学生说两幅图都用了蓝色，所以两种酶识别同一对象。应如何评价？",
+      "hint": "区分绘图约定与模型表达的关系。",
+      "feedback": "图例的颜色由绘图者约定。比较专一性要看图中明确表示的识别关系。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "先核对两图图例和对象名称，配色相同不足以说明识别对象相同",
+        "颜色相同就能证明两种酶完全相同",
+        "图中蓝色面积就是酶的实际质量"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.evolution-antibiotic-stewardship-selection-observation.evidence-boundary-20",
+      "topic": "biology.evolution-antibiotic-stewardship-selection-observation",
+      "prompt": "纸面种群模型中，环境变化前已有两种可遗传性状。环境变化后，甲类平均留下的可繁殖后代更多。哪句能解释随后甲类比例上升？",
+      "hint": "先判断差异在什么时候已经存在。",
+      "feedback": "模型给出了原有的可遗传差异和后代数差异，支持特定环境下的自然选择解释，不能推广到所有环境。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "环境按需要让每个个体同时产生甲性状",
+        "比例变化证明甲在任何环境都占优势",
+        "原有差异与繁殖成功率不同，使甲类在后代中占比提高"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.biotech-crop-trait-effect-environment-and-field-comparison.evidence-boundary-23",
+      "topic": "biology.biotech-crop-trait-effect-environment-and-field-comparison",
+      "prompt": "一份作物报告用甲地全年产量和乙地春季每平方米产量作比较。两者首先缺少什么可比条件？",
+      "hint": "留意总量与单位面积量的区别。",
+      "feedback": "统计时间和面积口径不一致，不能用两个数直接判断哪地单位面积产出更高。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "一致的面积单位和统计时段",
+        "相同的报告封面",
+        "相同的记录员姓名"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-fermented-products-live-content-versus-origin.evidence-boundary-24",
+      "topic": "biology.biotech-fermented-products-live-content-versus-origin",
+      "prompt": "商店介绍某食品“由发酵制成”，同学据此推断“这包成品在保质期末仍含特定数量的活菌”。哪种评价恰当？",
+      "hint": "区分过去的加工经历与特定时间点的成品状态。",
+      "feedback": "发酵来源和期末活菌数量是两个问题。后者需要与该成品、时间和指标相符的记录。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "凡是发酵食品，期末活菌数量都相同",
+        "食品名称直接给出了每克活菌的数值",
+        "标签说明生产经历，无法单独证明期末活菌数量"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.biotech-technology-choice-evidence-target-and-domain.evidence-boundary-25",
+      "topic": "biology.biotech-technology-choice-evidence-target-and-domain",
+      "prompt": "植物展览中，图册甲按时间展示同一来源的离体植物组织逐渐形成完整植株，乙只有成熟植株照片。若要介绍植物细胞的发育潜能，怎样选材？",
+      "hint": "看哪份材料能连接起点与结果。",
+      "feedback": "连续图像和来源记录能支持实例中的发育过程，单张成株照片不显示起点，也不能把个例推广为无条件规律。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只用乙就能证明它来自哪一种组织",
+        "用甲证明所有植物细胞在任何情况下都能发育成植株",
+        "优先用甲并注明材料来源，结论限于记录中的实例"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.biotech-amplification-concept-and-signal-limits.evidence-boundary-26",
+      "topic": "biology.biotech-amplification-concept-and-signal-limits",
+      "prompt": "商品性状展板并列“果皮颜色照片”和“遗传信息示意图”。哪项可以从照片直接判断？",
+      "hint": "把可见性状与分子层面的信息分开。",
+      "feedback": "颜色属于可观察的表型。照片没有给出分子数量或因果关系。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "遗传信息片段的实际拷贝数",
+        "照片中果皮呈现的颜色",
+        "产生该性状的全部分子原因"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.biotech-molecular-tool-role-not-equivalent-to-evidence.evidence-boundary-27",
+      "topic": "biology.biotech-molecular-tool-role-not-equivalent-to-evidence",
+      "prompt": "商品说明把一张标有“分子工具”的通用示意图贴在紫色果实旁，声称这证明该果实颜色来自图中的技术。怎样审读？",
+      "hint": "检查图示是否具有指向这批商品的证据。",
+      "feedback": "工具的用途和具体产品经历是不同命题。示意图没有建立这批商品与该技术的联系。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "通用图说明工具的概念，无法独立证明这批果实的来源",
+        "两张图放在一起就能证明因果",
+        "颜色越深，越能确定技术来源"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence.evidence-boundary-28",
+      "topic": "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence",
+      "prompt": "一份抗体产品资料只报告对给定样本的分类结果。它直接涉及哪类问题？",
+      "hint": "先判断报告记录的结果是什么。",
+      "feedback": "分类结果可用于描述识别表现，不能替代疗效资料或个人授权记录。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "该产品在这组样本上的识别表现",
+        "使用者的长期治疗结局",
+        "所有参与者是否同意公开个人资料"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-produced-proteins-identity-purity-and-functional-specs.evidence-boundary-29",
+      "topic": "biology.biotech-produced-proteins-identity-purity-and-functional-specs",
+      "prompt": "某蛋白产品档案只列了成分名称。以下哪项仍不能从该栏确定？",
+      "hint": "区分名称记录和性能记录。",
+      "feedback": "名称栏说明所列成分是什么，不能据此给出该批产品的功能表现。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "档案中写出的成分名称",
+        "这份档案有没有列出名称",
+        "该批产品实际达到的功能指标"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.biotech-batch-quality-specification-and-release-evidence.evidence-boundary-30",
+      "topic": "biology.biotech-batch-quality-specification-and-release-evidence",
+      "prompt": "包装上印有质量标准的编号，另有同批成品的检测报告。查找该批产品的实测数值应先看什么？",
+      "hint": "区分标准标识和批次结果。",
+      "feedback": "标准编号标识所引用的标准，具体数值应从对应批次的结果栏读取。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "包装上标准编号的末位数字",
+        "检测报告中对应批号的结果栏",
+        "宣传页的销售排名"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.biotech-responsible-science-communication-audience-and-uncertainty.evidence-boundary-31",
+      "topic": "biology.biotech-responsible-science-communication-audience-and-uncertainty",
+      "prompt": "学校准备发布一份匿名体验调查。参加者只同意汇总展示，原稿却附了姓名和逐人评价。怎样修改既保留信息又尊重约定？",
+      "hint": "核对参与者同意的用途和信息范围。",
+      "feedback": "同意汇总展示不等于同意公开个人信息，报告还应保留样本范围和不确定性。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只改标题，保留姓名和原话",
+        "删除可识别信息，按授权范围报告汇总结果和样本局限",
+        "把一个人的评价改成所有参加者的结论"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.biotech-nuclear-transfer-genetic-contribution-and-phenotype.evidence-boundary-32",
+      "topic": "biology.biotech-nuclear-transfer-genetic-contribution-and-phenotype",
+      "prompt": "教材中的动物来源图把细胞核来源标为甲、细胞质来源标为乙、孕育环境标为丙。解说员说“核来自甲，所以个体的全部特征一定与甲一致”。如何评价？",
+      "hint": "区分遗传信息的来源与表型的形成。",
+      "feedback": "来源图标明不同贡献，核来源一致不足以保证所有性状和经历相同。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "图能说明核的来源，不能排除细胞质和环境等因素对表型的影响",
+        "孕育环境一定提供了全部核遗传信息",
+        "只要细胞核来源相同，经历和行为也必然相同"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-molecular-tool-role-not-equivalent-to-evidence.evidence-boundary-34",
+      "topic": "biology.biotech-molecular-tool-role-not-equivalent-to-evidence",
+      "prompt": "教材有一栏介绍分子工具的一般用途，另一栏记录某案例的实际结论。哪栏能直接告诉读者该案例报告了什么？",
+      "hint": "区分工具能做什么与案例报告了什么。",
+      "feedback": "用途是一般性说明，案例结论才针对特定对象，结论可靠程度还要看证据。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "工具的一般用途栏",
+        "插图配色说明",
+        "案例结论栏"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.biotech-purity-appearance-versus-detection-evidence.evidence-boundary-35",
+      "topic": "biology.biotech-purity-appearance-versus-detection-evidence",
+      "prompt": "展览卡只给出一张外观均匀的样品照片。哪项属于照片可直接支持的判断？",
+      "hint": "区分肉眼所见和组成判断。",
+      "feedback": "可见外观不直接揭示全部组成，也不能代表其他批次。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "样品中只有一种物质",
+        "照片所示区域颜色均匀",
+        "照片外的所有批次也完全相同"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence.evidence-boundary-36",
+      "topic": "biology.biotech-antibody-application-diagnostics-versus-treatment-evidence",
+      "prompt": "某产品说明引用一份样本分类准确率统计，随后声称“同样比例的使用者会获得治疗改善”。怎样修订？",
+      "hint": "核对统计的对象是分类结果还是人的结局。",
+      "feedback": "识别准确率与治疗改善率衡量不同结果，无法从前者推算后者。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "保留分类统计并写明样本范围，删除缺少结局资料的疗效推断",
+        "把分类准确率改名为康复率即可",
+        "只要产品名称相同，两项指标就相等"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-count-symbol-groups-and-missing-observations.evidence-boundary-37",
+      "topic": "biology.biotech-count-symbol-groups-and-missing-observations",
+      "prompt": "抽象符号图有四个等大区域。前三个区域的圆点数为4、0、5，第四区被遮挡。有人把四区总数写成9。怎样修改？",
+      "hint": "区分确实观察为零和无法读取。",
+      "feedback": "已读区域的合计为9，但未知区域可能还有圆点，不能把部分计数当作全图总数。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "可见三区共9个，第四区未知",
+        "四区一定共9个，因为遮挡等于零",
+        "第四区一定有3个，因为前三个平均是3"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-dna-identification-evidence-in-finished-records.evidence-boundary-41",
+      "topic": "biology.biotech-dna-identification-evidence-in-finished-records",
+      "prompt": "两份存档的遗传信息摘要在所列项目上相同。报道据此称两份材料的全部遗传信息完全一致。哪句更准确？",
+      "hint": "关注摘要实际覆盖哪些项目。",
+      "feedback": "已记录项目相符只能支持限定范围内的一致，未知部分不能推定相同或不同。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "所列项目一致，未报告的部分无法由摘要判断",
+        "摘要相同就证明全部信息相同",
+        "未列出的项目必定全部不同"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-gel-readout-migration-and-identity-uncertainty.evidence-boundary-42",
+      "topic": "biology.biotech-gel-readout-migration-and-identity-uncertainty",
+      "prompt": "两幅课堂示意图上的条带恰好画在同一高度，但图注没有说明纵轴尺度是否一致。哪项是读图时能保留的结论？",
+      "hint": "先分清图上的位置和图外的身份判断。",
+      "feedback": "相同页面高度只是可见特征。缺少可比尺度及身份信息，不能把外观相似推成身份一致。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "两幅图的对象必然完全相同",
+        "条带高度相同就说明来源个体相同",
+        "版面位置相近，不能单凭这一点判定对象身份相同"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.biotech-microbial-sample-sterility-claims-and-detection-limit.evidence-boundary-43",
+      "topic": "biology.biotech-microbial-sample-sterility-claims-and-detection-limit",
+      "prompt": "新闻将报告中的“本次检验未检出所列对象”改为“任何时候都绝对不存在”。怎样评价这次改写？",
+      "hint": "留意本次和所列两处范围限定。",
+      "feedback": "原句保留观察边界。绝对不存在还涉及未覆盖的时间和对象，已超出报告。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "两句话的时间和对象范围完全相同",
+        "未检出表示从未进行过记录",
+        "把限定于本次检验的结论扩大成了无条件断言"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.biotech-purity-appearance-versus-detection-evidence.evidence-boundary-44",
+      "topic": "biology.biotech-purity-appearance-versus-detection-evidence",
+      "prompt": "甲报告只写“外观清澈”，乙报告给出特定项目的检测结论。要给展览编写说明，哪种写法准确？",
+      "hint": "分清描述性记录和有范围的检测结论。",
+      "feedback": "外观与组成属于不同层次。检测结论也只适用于其列明的项目。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "甲已证明所有杂质都不存在",
+        "甲描述外观，乙只支持已列项目的判断",
+        "乙列出一个项目就能证明其他项目也合格"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.biotech-medium-purpose-versus-evidence-of-identity.evidence-boundary-46",
+      "topic": "biology.biotech-medium-purpose-versus-evidence-of-identity",
+      "prompt": "档案目录将一份材料归在“某类对象的研究用途”下，学生把目录标题当成实际对象的身份证明。应如何修正？",
+      "hint": "标题说明用途还是确认了结果。",
+      "feedback": "用途标签说明原本想研究什么，不能直接证明实际对象的身份。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把预定用途与实际身份分栏，后者在资料不足时标为待核",
+        "只凭目录标题确定具体身份",
+        "将目录标题中的字数当作对象数量"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.evidence-boundary-47",
+      "topic": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control",
+      "prompt": "图示中同一种抗体对符号甲有结合记录，对乙无结合记录，丙没有资料。讲解员说“它在所有对象中只识别甲”。如何修改？",
+      "hint": "比较范围是否覆盖了题目中的所有对象。",
+      "feedback": "甲乙的记录支持有限范围内的区别，未记录的丙和其他对象不能被自动归类。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "丙没有资料就等于与乙结果相同",
+        "甲有记录就证明所有对象都能结合",
+        "在已比较的甲乙两项中只记录到与甲结合，丙未知"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.biotech-purity-appearance-versus-detection-evidence.evidence-boundary-48",
+      "topic": "biology.biotech-purity-appearance-versus-detection-evidence",
+      "prompt": "若只知道样品看起来颜色一致，哪一个结论需要外观以外的证据？",
+      "hint": "想想颜色相似的物质能否有不同组成。",
+      "feedback": "颜色一致并不排除多种成分，组成单一的判断需要其他证据。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "观察者记录了相同颜色",
+        "样品的组成完全单一",
+        "记录讨论了外观"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.biotech-medium-purpose-versus-evidence-of-identity.evidence-boundary-49",
+      "topic": "biology.biotech-medium-purpose-versus-evidence-of-identity",
+      "prompt": "甲说“用途标签足以确定物品身份”，乙说“同一用途可对应不同物品”。什么记录能直接反驳甲？",
+      "hint": "寻找符合前提但不符合结论的反例。",
+      "feedback": "用途相同而身份不同，说明从用途到身份并非一一对应。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "同一张标签被拍了两次",
+        "两种身份已明确的不同物品具有相同用途标签",
+        "一张没有用途信息的空白卡"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.ecology-decomposition-mass-loss-versus-physical-export.evidence-boundary-50",
+      "topic": "biology.ecology-decomposition-mass-loss-versus-physical-export",
+      "prompt": "两份模拟湿地记录都显示落叶质量下降。甲还记录到部分碎片被水带走，乙没有记录碎片去向。怎样比较？",
+      "hint": "先列出使原处质量下降的不同途径。",
+      "feedback": "分解和物质外移都能造成原处失重，缺少去向记录时不能确定各自贡献。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "两处均有失重，不能把全部差额直接等同于分解量",
+        "乙没有记录外流就证明外流为零",
+        "甲出现碎片说明没有任何分解"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.cell-enzyme-substrate-specificity-and-indicator-confounds.evidence-boundary-53",
+      "topic": "biology.cell-enzyme-substrate-specificity-and-indicator-confounds",
+      "prompt": "教材曲线的图例写“横轴为对象类别，纵轴为指示信号”。哪一个是图中作为结果记录的量？",
+      "hint": "找出纵轴给出的变量。",
+      "feedback": "图中直接记录的是指示信号。要解释它和酶作用的关系，还应区分指标与所代表的现象。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "对象类别",
+        "指示信号",
+        "坐标轴的字体"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.biotech-amplification-concept-and-signal-limits.evidence-boundary-58",
+      "topic": "biology.biotech-amplification-concept-and-signal-limits",
+      "prompt": "图表有三行指示信号记录，都来自同一份原始数据的不同显示格式。报告把它写成三次独立证据，怎样修正？",
+      "hint": "回查数据来源而非显示次数。",
+      "feedback": "同一份数据重复呈现不会增加独立观测次数，结论范围不随图表数量扩大。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "按三次独立记录处理，因为版面不同",
+        "按一份原始记录处理，说明三种显示方式",
+        "只要其中一行字体更大，证据就更强"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "biology.biotech-dna-identification-evidence-in-finished-records.evidence-boundary-59",
+      "topic": "biology.biotech-dna-identification-evidence-in-finished-records",
+      "prompt": "一份遗传信息比对摘要有十个栏目，其中两个标为未记录。判断已比对范围时应怎样统计？",
+      "hint": "区分缺失值和比较结果。",
+      "feedback": "未记录表示没有可用结果，不能当作相同或不同。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "八个栏目有记录，另两项单列为缺失",
+        "十个栏目都已确认一致",
+        "两项缺失均判为不一致"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "biology.biotech-microbial-sample-sterility-claims-and-detection-limit.evidence-boundary-60",
+      "topic": "biology.biotech-microbial-sample-sterility-claims-and-detection-limit",
+      "prompt": "报告中“未检出”和“未检查”能否合并成一种结果？",
+      "hint": "判断是否实际形成了观察结果。",
+      "feedback": "未检出是有范围的报告结论，未检查没有提供该项目的结果。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "能，两者都表示确定不存在",
+        "能，两者都表示确认存在",
+        "不能，前者有检验结论，后者没有该项记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "biology.biotech-purity-appearance-versus-detection-evidence.evidence-boundary-61",
+      "topic": "biology.biotech-purity-appearance-versus-detection-evidence",
+      "prompt": "同一张清澈样品的照片被裁成六张局部图，研究摘要声称“六批样品组成相同”。哪项批评同时指出两个问题？",
+      "hint": "分别审查独立样本数与图像所能表达的信息。",
+      "feedback": "裁图不会增加独立批次，照片也只展示外观，不能据此证明不同批次的组成。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "裁成六张就等于六个独立批次",
+        "只要图片亮度相同就可以判定组成一致",
+        "局部图来自同一照片，外观也不能确定组成"
+      ],
+      "correct": 2
     }
   ]
 }
