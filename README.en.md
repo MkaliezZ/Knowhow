@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R612 · Page content and fragment checks
+
+Use R612 with R606 practice. Filter `review/web-evidence.csv` by topic to check URLs, sections and access notes. Of 15 same-page alternatives missing separate records in R611, nine returned the text and fragment directly. Five returned HTTP 403 but had readable search results. One returned HTTP 404. The last six still need direct checks. All 97 topic–URL combinations have review records, including failed requests.
+
+For NASA imagery, read Observing in Infrared before How to Interpret Common False Color Images. The USGS water-quality page now records a failed direct recheck alongside the earlier fragment check.
+
 ## R611 · Review sources by URL
 
 Pair R611 with R606 practice. Filter `review/web-evidence.csv` by topic for sections, access notes and follow-up actions. The 69 web entries in R610 span 97 topic–URL combinations. All 69 have some recorded checks. Absence of a printed page does not indicate whether a website has been checked. Fifteen same-page alternatives need separate location checks. The history writing guide now identifies sections on footnotes, conflicting evidence and citation examples. There are still 21 textbook entries under review.

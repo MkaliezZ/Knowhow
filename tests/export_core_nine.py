@@ -1453,6 +1453,10 @@ def web_evidence(table, work, biology, math, sections):
     from urllib.parse import urldefrag
     extra = json.loads((root / 'practice/web-alternates.json').read_bytes())
     pending = set(extra)
+    anchors = json.loads((root / 'practice/web-anchor-checks.json').read_bytes())
+    checks = {(e['topic'], e['target']): e for e in anchors}
+    if len(checks) != len(anchors):
+        raise ValueError('Duplicate anchor check')
     index = collections.defaultdict(set)
     for r in biology:
         index[r[0], r[2], r[3], r[5]].add((r[4], r[6], r[7], 'biology-web.csv'))
@@ -1472,6 +1476,14 @@ def web_evidence(table, work, biology, math, sections):
             matches = index.get((*prefix, url), set())
             siblings = [u for u in urls if u != url and (*prefix, u) in index
                         and urldefrag(u).url == urldefrag(url).url]
+            for target in siblings:
+                if url != urldefrag(target).url:
+                    continue
+                check = checks.pop((key, target), None)
+                if check:
+                    if matches or not all(check[f].strip() for f in ('section', 'checked', 'status')):
+                        raise ValueError(f'Invalid anchor check: {target}')
+                    matches = {(check['section'], check['checked'], check['status'], '')}
             if url in extra:
                 entry = extra[url]
                 pending.discard(url)
@@ -1495,6 +1507,8 @@ def web_evidence(table, work, biology, math, sections):
             rows.append([*item[:5], url, *detail, ' | '.join(siblings), action])
     if pending:
         raise ValueError(f'Unused alternate URLs: {pending}')
+    if checks:
+        raise ValueError(f'Unused anchor checks: {sorted(checks)}')
     table('review/web-evidence.csv', rows)
 
 
