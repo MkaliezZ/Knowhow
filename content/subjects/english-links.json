@@ -3,6 +3,612 @@
   "topics": [],
   "links": [
     {
+      "prerequisite": "english.she54-seven-lower-distinct-polite-animal-appeal",
+      "unlocks": "english.adapt-a-model-reply-with-own-facts-and-reader",
+      "strength": "helpful",
+      "reason": "圈出英文来信中的请求，按范例保留称呼、回应和结尾，把中间的经历换成自己的真实信息。"
+    },
+    {
+      "prerequisite": "english.word-compounds-and-same-form-conversion",
+      "unlocks": "english.check-which-parts-of-a-chinese-expression-carry-over-into-english",
+      "strength": "helpful",
+      "reason": "先看英语单词在句中作名词还是动词，再用汉语解释整句，核对相同拼写在不同位置能否沿用同一译法。"
+    },
+    {
+      "prerequisite": "english.infer-an-english-negative-prefix-from-base-and-context",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-adjective-opposites",
+      "strength": "helpful",
+      "reason": "从故事人物相反的行为找出性格对照，再查词典核对反义词能否用否定前缀构成。"
+    },
+    {
+      "prerequisite": "english.she54-seven-lower-distinct-tree-blog-purpose",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-blog-answers",
+      "strength": "helpful",
+      "reason": "在博客中分开事实与心得，再把每条读者问题连到直接表达作者看法的那一句。"
+    },
+    {
+      "prerequisite": "english.borrow-learning-item-and-respond",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-can-meaning",
+      "strength": "helpful",
+      "reason": "对读 Can I borrow this? 和 Can you swim?，根据借物和询问本领两种情境辨认许可与能力。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-clause-certainty",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-clause-focus",
+      "strength": "helpful",
+      "reason": "先看从句内容是否已经确定，再区分陈述事实的 that 和询问是否的 whether，若缺地点则检查 where。"
+    },
+    {
+      "prerequisite": "english.present-perfect-adverbs-separate-experience-and-completion",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-done-or-missing",
+      "strength": "helpful",
+      "reason": "对照设备查找清单，把已经查过的地方标为 already checked，把还没查的地方写成 haven't checked yet。"
+    },
+    {
+      "prerequisite": "english.object-clause-content-statement-or-open-yes-no",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-embedded-question",
+      "strength": "helpful",
+      "reason": "对照 I wonder whether it works 和 I wonder how it works，保留从句主语在谓语前的次序。"
+    },
+    {
+      "prerequisite": "english.compare-the-same-technology-task-across-two-dates",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-expand-example",
+      "strength": "helpful",
+      "reason": "先按日期和任务整理技术变化，再判断下一句是在举前一句的例子，还是另加一种变化。"
+    },
+    {
+      "prerequisite": "english.used-to-affirm-negative-and-question-for-past-pattern",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-former-habit",
+      "strength": "helpful",
+      "reason": "从传记中圈出 used to 后的动作，另找描述现状的句子，核对习惯发生了什么变化。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-first-person-account",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-hero-interview",
+      "strength": "helpful",
+      "reason": "标出访谈中受访者亲历的行动，再把勇敢等评价词与能支持它的事例配成一组。"
+    },
+    {
+      "prerequisite": "english.read-an-english-percentage-with-its-reference-group",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-leaflet-facts",
+      "strength": "helpful",
+      "reason": "抄录每个自然资源百分比时补全 of 后面的整体，先检查分母是否相同再比较。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-biography-order",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-nomination-reason",
+      "strength": "helpful",
+      "reason": "把候选人的身份与事迹分栏，推荐信中为每个获奖理由配上一件可核查的行动。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-space-roles",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-number-meaning",
+      "strength": "helpful",
+      "reason": "在科技项目卡中定位任务和用途，再按年份标记与百分号给数字分类，避免用比例回答时间问题。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-interrupted-event",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-past-scene",
+      "strength": "helpful",
+      "reason": "在帮助同伴的故事中找出已经在进行的动作，再用一般过去时交代突然发生的事。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-negative-modal",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-place-rule",
+      "strength": "helpful",
+      "reason": "逐项核对告示中允许和禁止的行为，保留地点限制，避免把不推荐改写成禁止。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-heading-scope",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-question-topic",
+      "strength": "helpful",
+      "reason": "提取答复首句的中心词，像给段落选小标题一样排除只在后文顺带提及的问题。"
+    },
+    {
+      "prerequisite": "english.read-an-english-percentage-with-its-reference-group",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-rate-scope",
+      "strength": "helpful",
+      "reason": "为教育报道中的每个百分数补写学段和受访群体，检查两项比例能否直接比较。"
+    },
+    {
+      "prerequisite": "english.compare-the-same-technology-task-across-two-dates",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-school-tech",
+      "strength": "helpful",
+      "reason": "将旧工具与现在的课堂用途按时间配对，把含预测语气的未来判断另列一栏。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-local-problem",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-service-audience",
+      "strength": "helpful",
+      "reason": "沿报道中的服务对象追问谁向谁介绍了什么，分清发言者、听众与宣讲主题。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-fact-potential",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-smart-city-idea",
+      "strength": "helpful",
+      "reason": "把智慧城市材料已举出的便利与可能的好处分开，再用 I suggest 引出个人补充的设想。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-opinion-reasons",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-speech-plan",
+      "strength": "helpful",
+      "reason": "先找各段支持同一主张的理由，再核对校园发言稿的最后一句怎样回应开头。"
+    },
+    {
+      "prerequisite": "english.connect-two-english-clauses-by-addition-contrast-choice-or-result",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-add-another",
+      "strength": "helpful",
+      "reason": "先确认两个住宅特点是并列补充关系，再比较 It also has a garden 和 It has a garden as well 的位置。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-tech-vocabulary",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-add-to-list",
+      "strength": "helpful",
+      "reason": "按索引中的名称类别圈出项目全名，再沿 added to 找出接收该项目的名单名称。"
+    },
+    {
+      "prerequisite": "english.spending-plan-protect-needed-cost-and-reserve",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-budget-balance",
+      "strength": "helpful",
+      "reason": "把预算表中每项必需支出勾掉一次，从周总额扣除实际支出，再用结余差额查找漏项。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-calm-interval",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-changing-weather",
+      "strength": "helpful",
+      "reason": "沿天气变化顺序找出雪屋先后发生的变化，标出原文支持的因果关系。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-show-verbs",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-director-view",
+      "strength": "helpful",
+      "reason": "按导演和演员分别归入动作与引语，把导演希望表达的内容和演员亲身经历分栏。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-quantity-interview",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-enough-count",
+      "strength": "helpful",
+      "reason": "按名词是否可数选择 too many 或 too much，再用 not enough 指明缺少的资源。"
+    },
+    {
+      "prerequisite": "english.classify-entertainment-by-performance-evidence",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-entertainment-example",
+      "strength": "helpful",
+      "reason": "从表演线索确定娱乐类别，再用 such as 列举确实属于这个类别的具体项目。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-hero-title",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-legacy-example",
+      "strength": "helpful",
+      "reason": "先用时间词锁定人物晚年事迹，再用这一时期的具体行动说明作者为什么作出该评价。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-money-perspective",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-loan-dialogue",
+      "strength": "helpful",
+      "reason": "先确定谁需要借钱，再按现有金额和目标金额算出缺额，把对方的建议另记一栏。"
+    },
+    {
+      "prerequisite": "english.archaeology-description-compare-hypotheses-and-needed-evidence",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-object-caption",
+      "strength": "helpful",
+      "reason": "从展签中摘出实物材质和形状，再给用途推测保留 may 等限定词，注明还缺哪种证据。"
+    },
+    {
+      "prerequisite": "english.she54-seven-lower-distinct-past-clock",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-past-in-progress",
+      "strength": "helpful",
+      "reason": "先定位昨天的具体时刻，再按人物单复数选择 was 或 were，接上当时正在进行的动作。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-house-as-verb",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-shared-dwelling",
+      "strength": "helpful",
+      "reason": "判断 house 在介绍中指建筑还是容纳，再逐层标出用途，另记居民共用的区域。"
+    },
+    {
+      "prerequisite": "english.compare-matched-community-views-by-location-and-date",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-snow-house",
+      "strength": "helpful",
+      "reason": "对照同一住所不同季节的图片，再比较不同住所的材料，避免将季节差异误作建材变化。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-custom-food",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-special-feature",
+      "strength": "helpful",
+      "reason": "先写居住者的实际需要，再说明理想住宅中的哪项设计怎样满足这种需要。"
+    },
+    {
+      "prerequisite": "english.she54-seven-upper-distinct-strong-mind-evidence",
+      "unlocks": "english.hear-a-reasoned-way-to-respond-to-a-setback",
+      "strength": "helpful",
+      "reason": "把听到的失利事件和后来采取的行动配对，再回听解释调整理由的原话。"
+    },
+    {
+      "prerequisite": "english.dictionary-ipa-primary-stress-and-variant-check",
+      "unlocks": "english.hear-final-schwa-in-an-unstressed-syllable",
+      "strength": "helpful",
+      "reason": "在词典中标出主重音，再听非重读词尾是否出现 /ə/，用音标复核听到的元音。"
+    },
+    {
+      "prerequisite": "english.hear-a-written-consonant-with-no-separate-sound",
+      "unlocks": "english.hear-unreleased-stop-between-words",
+      "strength": "helpful",
+      "reason": "对照单独读和连读的录音，在相邻塞音之间标出前一个音未明显爆破的位置，模仿时不另加元音。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-old-negative",
+      "unlocks": "english.recognize-used-to-across-a-spoken-word-boundary",
+      "strength": "helpful",
+      "reason": "先听完整语块，再看句中是否已有 did，用这一线索还原 used to 或 use to 的拼写。"
+    },
+    {
+      "prerequisite": "english.she54-seven-lower-distinct-tree-blog-purpose",
+      "unlocks": "english.she54-seven-lower-distinct-advice-by-speaker",
+      "strength": "helpful",
+      "reason": "把护树经历与建议分开，再沿引语提示核对哪位受访者提出了对应的做法。"
+    },
+    {
+      "prerequisite": "english.report-an-english-mistake-and-agree-a-specific-repair",
+      "unlocks": "english.she54-seven-lower-distinct-apology-space",
+      "strength": "helpful",
+      "reason": "明确为追问私人问题道歉，再补上 You don't have to answer，给对方保留不回答的选择。"
+    },
+    {
+      "prerequisite": "english.gist-evidence-across-sentences",
+      "unlocks": "english.she54-seven-lower-distinct-choir-evidence",
+      "strength": "helpful",
+      "reason": "先用段落主旨限定回答范围，再把能直接回答表头问题的细节填入对应栏目。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-leaflet-sections",
+      "unlocks": "english.she54-seven-lower-distinct-communication-channel",
+      "strength": "helpful",
+      "reason": "先判断任务需要展示位置、解释步骤还是回答疑问，再选配图、文字或口头问答。"
+    },
+    {
+      "prerequisite": "english.punctuate-short-direct-speech-with-speaker-tag",
+      "unlocks": "english.she54-seven-lower-distinct-courtroom-clues",
+      "strength": "helpful",
+      "reason": "按引号和发话提示标出说话人，区分本人报出的姓名和旁人提供的身份线索。"
+    },
+    {
+      "prerequisite": "english.coordinate-a-gesture-with-an-english-oral-explanation",
+      "unlocks": "english.she54-seven-lower-distinct-culture-action",
+      "strength": "helpful",
+      "reason": "找出营地伙伴用来弥补语言差异的手势和演示，再查对方的回应是否显示理解。"
+    },
+    {
+      "prerequisite": "english.she54-seven-lower-distinct-assistance-order",
+      "unlocks": "english.she54-seven-lower-distinct-help-survey",
+      "strength": "helpful",
+      "reason": "给时间轴上每个帮助动作补上发出者和接受者，核对人物在下一轮互助中是否交换角色。"
+    },
+    {
+      "prerequisite": "english.infer-what-a-story-character-values-from-a-choice",
+      "unlocks": "english.she54-seven-lower-distinct-honest-action",
+      "strength": "helpful",
+      "reason": "比较人物说的话和实际作出的选择，用两者是否一致解释诚实的判断。"
+    },
+    {
+      "prerequisite": "english.alternative-question-answer-with-offered-choice",
+      "unlocks": "english.she54-seven-lower-distinct-honest-choice",
+      "strength": "helpful",
+      "reason": "用 or 把两种做法放入同一选择问句，回答时明确选哪一项并补充理由。"
+    },
+    {
+      "prerequisite": "english.write-a-helping-story-with-action-and-change",
+      "unlocks": "english.she54-seven-lower-distinct-letter-impact",
+      "strength": "helpful",
+      "reason": "从助人经历中提取对方的具体行动，接着说明它带来的改变，用来充实感谢信。"
+    },
+    {
+      "prerequisite": "english.she54-seven-lower-distinct-animal-plan",
+      "unlocks": "english.she54-seven-lower-distinct-needed-help",
+      "strength": "helpful",
+      "reason": "先复述当事人眼前的困难，再按可用时间和资源挑出能实际提供的帮助。"
+    },
+    {
+      "prerequisite": "english.she54-seven-upper-distinct-postcard-simile",
+      "unlocks": "english.she54-seven-lower-distinct-rainbow-image",
+      "strength": "helpful",
+      "reason": "先从景物比喻找出相似之处，再回看结尾谁解决了什么困难，解释乌云和彩虹各指什么。"
+    },
+    {
+      "prerequisite": "english.test-a-story-preview-against-the-next-scene",
+      "unlocks": "english.she54-seven-lower-distinct-repeat-image",
+      "strength": "helpful",
+      "reason": "对照阅读标题时的猜想和结尾的线索，分别写出实际得到的东西与从经历中获得的成长。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-show-verbs",
+      "unlocks": "english.she54-seven-lower-distinct-scene-performers",
+      "strength": "helpful",
+      "reason": "对照图注中的表演动作与人物名称，区分一人独奏和多人合唱，避免按照片人数猜测。"
+    },
+    {
+      "prerequisite": "english.summarize-how-a-hobby-helps",
+      "unlocks": "english.she54-seven-lower-distinct-speech-solution",
+      "strength": "helpful",
+      "reason": "沿问题、行动与结果的结构整理演讲，分别写下沟通受阻的原因、用过的办法及听众反应。"
+    },
+    {
+      "prerequisite": "english.write-a-nature-protection-note-from-observed-evidence",
+      "unlocks": "english.she54-seven-lower-distinct-tree-advice",
+      "strength": "helpful",
+      "reason": "把护树报告的现场记录和建议分开，再为每条建议补上提出者以及支持它的理由。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-injury-place",
+      "unlocks": "english.she54-seven-lower-distinct-tree-scene",
+      "strength": "helpful",
+      "reason": "先用地点词定位树木周围的环境，再把人物和动作组成短句，检查图中能否找到依据。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-tech-vocabulary",
+      "unlocks": "english.she54-seven-upper-distinct-action-verbs",
+      "strength": "helpful",
+      "reason": "核对动作的实际执行者，区分设备提醒人做事和设备替人完成任务。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-cartoon-roles",
+      "unlocks": "english.she54-seven-upper-distinct-animation-medium",
+      "strength": "helpful",
+      "reason": "找出动画制作人员负责的画面部分，再将资料中点明的传统工艺与对应元素配对。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-clarification",
+      "unlocks": "english.she54-seven-upper-distinct-clarify-club",
+      "strength": "helpful",
+      "reason": "没听清时请求重说，听清但不懂社团术语时询问意思，再复述一次核对。"
+    },
+    {
+      "prerequisite": "english.try-two-english-practice-methods-with-matched-checks",
+      "unlocks": "english.she54-seven-upper-distinct-class-word-survey",
+      "strength": "helpful",
+      "reason": "把同伴介绍的记词方法录入调查表，再用难度相近的词表记录自己试用后的结果。"
+    },
+    {
+      "prerequisite": "english.she54-seven-lower-distinct-service-nouns",
+      "unlocks": "english.she54-seven-upper-distinct-delivery-code",
+      "strength": "helpful",
+      "reason": "从配送说明里找出表示地点的名词，再对照分拣代码和地址栏，分清中转站与收件地点。"
+    },
+    {
+      "prerequisite": "english.invention-explanation-problem-part-and-function",
+      "unlocks": "english.she54-seven-upper-distinct-design-details",
+      "strength": "helpful",
+      "reason": "将智能设备的具体动作接到使用者遇到的问题后，补一句说明使用者因此省去了哪一步。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-boarding-scale",
+      "unlocks": "english.she54-seven-upper-distinct-desk-plan",
+      "strength": "helpful",
+      "reason": "从寄宿旅行材料摘出路程和可用时长，先排除赶不上的项目，再按个人兴趣选择活动。"
+    },
+    {
+      "prerequisite": "english.she54-seven-upper-distinct-smart-picture",
+      "unlocks": "english.she54-seven-upper-distinct-device-choice",
+      "strength": "helpful",
+      "reason": "从设备说明核实触发条件和实际动作，再用 because 说明这种联动为什么适合自己的生活。"
+    },
+    {
+      "prerequisite": "english.she54-seven-lower-distinct-feeling-inference",
+      "unlocks": "english.she54-seven-upper-distinct-emotion-clue-map",
+      "strength": "helpful",
+      "reason": "在情节图中对照人物前后两次动作，给每次心情变化找一处画面依据。"
+    },
+    {
+      "prerequisite": "english.make-a-short-english-note-from-relevant-keywords-and-a-remaining-question",
+      "unlocks": "english.she54-seven-upper-distinct-feature-information-gap",
+      "strength": "helpful",
+      "reason": "把人物特写能回答的要点逐一勾出，保留找不到原文依据的问题作为后续采访项。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-instead-replace",
+      "unlocks": "english.she54-seven-upper-distinct-film-decision",
+      "strength": "helpful",
+      "reason": "用 instead 标出被替换的影片，再查两位说话人是否都同意最后一个片名。"
+    },
+    {
+      "prerequisite": "english.write-an-english-performance-review-with-a-checkable-detail",
+      "unlocks": "english.she54-seven-upper-distinct-film-quality",
+      "strength": "helpful",
+      "reason": "从一个可回查的镜头出发，提出可以对照画面讨论的问题，例如取景是否让观众看清关键动作。"
+    },
+    {
+      "prerequisite": "english.tell-a-setback-story-through-a-change-and-its-evidence",
+      "unlocks": "english.she54-seven-upper-distinct-first-attempt-plan",
+      "strength": "helpful",
+      "reason": "先在提纲中写受挫的具体原因和再次尝试的办法，再为结果补上当事人的感受。"
+    },
+    {
+      "prerequisite": "english.hear-narrative-order-and-correct-a-retelling",
+      "unlocks": "english.she54-seven-upper-distinct-first-try-pictures",
+      "strength": "helpful",
+      "reason": "按录音复述的事件次序核对连环图，给第一次尝试的各步动作加上先后标记。"
+    },
+    {
+      "prerequisite": "english.compare-recollections-extract-shared-facts-and-check-disagreement",
+      "unlocks": "english.she54-seven-upper-distinct-gift-meaning",
+      "strength": "helpful",
+      "reason": "对照赠礼双方的回忆，找出共同提及的事件，再说明礼物的哪个细节让人想起这段经历。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-not-at-all",
+      "unlocks": "english.she54-seven-upper-distinct-gift-qualifier",
+      "strength": "helpful",
+      "reason": "对照程度不同的评价语气，转述时把 may 保留为可能，把 not necessarily 保留为未必。"
+    },
+    {
+      "prerequisite": "english.hear-a-job-duty-and-a-reason-in-short-accounts",
+      "unlocks": "english.she54-seven-upper-distinct-job-interview-impression",
+      "strength": "helpful",
+      "reason": "将职业独白中的任务与感受两栏用于采访记录，把每天做什么和怎样看待工作分别摘出。"
+    },
+    {
+      "prerequisite": "english.gist-evidence-across-sentences",
+      "unlocks": "english.she54-seven-upper-distinct-job-topic-sentence",
+      "strength": "helpful",
+      "reason": "找出职业介绍中几项职责共同服务的目标，用一句能统领这些细节的话开头。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-local-problem",
+      "unlocks": "english.she54-seven-upper-distinct-jobs-contributions",
+      "strength": "helpful",
+      "reason": "从社区人物的服务对象反查工作动作，具体说明这份职业为谁解决什么问题。"
+    },
+    {
+      "prerequisite": "english.she54-seven-lower-distinct-service-nouns",
+      "unlocks": "english.she54-seven-upper-distinct-jobs-mentioned",
+      "strength": "helpful",
+      "reason": "用职业名词与地点名词的区别筛查歌词，只列出文字稿实际出现的职业名称。"
+    },
+    {
+      "prerequisite": "english.explain-a-river-city-relationship-from-english-evidence",
+      "unlocks": "english.she54-seven-upper-distinct-landscape-roles",
+      "strength": "helpful",
+      "reason": "对照河流与城市关系的文字证据，在山河图片中找出人正在进行的活动，限定环境作用的解释。"
+    },
+    {
+      "prerequisite": "english.trace-an-english-design-analogy-by-a-shared-function",
+      "unlocks": "english.she54-seven-upper-distinct-layer-diagrams",
+      "strength": "helpful",
+      "reason": "先沿两幅图各层的功能说明逐项配对，再检查位置不同的部分是否承担相似任务。"
+    },
+    {
+      "prerequisite": "english.pair-sound-action-and-image-cues-to-recall-english",
+      "unlocks": "english.she54-seven-upper-distinct-opera-expression",
+      "strength": "helpful",
+      "reason": "从介绍中分别圈出演唱声音和身体动作，再说明两类线索怎样共同表现角色。"
+    },
+    {
+      "prerequisite": "english.she54-seven-upper-distinct-smart-picture",
+      "unlocks": "english.she54-seven-upper-distinct-opinion-scope",
+      "strength": "helpful",
+      "reason": "先列出单件设备能做什么，再核对负面评价针对设备本身还是多台设备的联动方式。"
+    },
+    {
+      "prerequisite": "english.check-a-future-food-claim-against-evidence-and-limit",
+      "unlocks": "english.she54-seven-upper-distinct-opportunity-outcome",
+      "strength": "helpful",
+      "reason": "借用区分已证实结果和预测的方法，看结尾写的是已经完成的事还是刚得到的机会。"
+    },
+    {
+      "prerequisite": "english.leave-and-relay-an-english-phone-message-with-confirmed-fields",
+      "unlocks": "english.she54-seven-upper-distinct-outing-promise",
+      "strength": "helpful",
+      "reason": "分开记录初步提议与已经确认的约定，再检查改期后还有哪一段时间与其他安排冲突。"
+    },
+    {
+      "prerequisite": "english.she54-seven-lower-distinct-voice-change",
+      "unlocks": "english.she54-seven-upper-distinct-picture-shift",
+      "strength": "helpful",
+      "reason": "沿组图找出面对同一挑战时前后不同的动作，再用这些行为说明信心怎样变化。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-upper-distinct-stage-versions",
+      "unlocks": "english.she54-seven-upper-distinct-review-notes",
+      "strength": "helpful",
+      "reason": "先从画面描述中圈出人物造型和舞台环境，再回到故事梗概找出冲突发生的原因。"
+    },
+    {
+      "prerequisite": "english.infer-what-a-story-character-values-from-a-choice",
+      "unlocks": "english.she54-seven-upper-distinct-scarce-chance",
+      "strength": "helpful",
+      "reason": "对比得知机会有限前后的选择，找出人物改变主意的依据，说明他开始看重什么。"
+    },
+    {
+      "prerequisite": "english.she54-seven-lower-distinct-story-planning",
+      "unlocks": "english.she54-seven-upper-distinct-subplot-outline",
+      "strength": "helpful",
+      "reason": "用引导问题检查结尾解决的是哪一个难题，再把只影响某一段的事件结果移到支线。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-heading-scope",
+      "unlocks": "english.she54-seven-upper-distinct-support-table",
+      "strength": "helpful",
+      "reason": "将设备说明细节归入相应小标题，再把自己的便利与负担评价另列，避免误作说明原文。"
+    },
+    {
+      "prerequisite": "english.present-perfect-adverbs-separate-experience-and-completion",
+      "unlocks": "english.she54-seven-upper-distinct-task-record",
+      "strength": "helpful",
+      "reason": "用 Have you finished yet? 核对进展，听到肯定回答后再用 When did you finish? 追问具体时间。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-negative-modal",
+      "unlocks": "english.she54-seven-upper-distinct-theatre-rules",
+      "strength": "helpful",
+      "reason": "把剧场告示写明的规定与观众当场做出的反应分别记录，避免从一次行为推断场馆要求。"
+    },
+    {
+      "prerequisite": "english.she54-seven-upper-distinct-diary-feeling-order",
+      "unlocks": "english.she54-seven-upper-distinct-theme-versus-diary",
+      "strength": "helpful",
+      "reason": "将当天的事件与事后反思配对，再去掉具体人名和日期，检查提炼的主题能否解释相似经历。"
+    },
+    {
+      "prerequisite": "english.trace-a-digital-product-complaint-to-a-checkable-next-step",
+      "unlocks": "english.she54-seven-upper-distinct-user-comment",
+      "strength": "helpful",
+      "reason": "把语音识别评论中的背景条件、说出的指令和设备响应分栏，找出哪些条件伴随识别失败。"
+    },
+    {
+      "prerequisite": "civics.compare-two-help-offers-by-privacy-and-recipient-choice",
+      "unlocks": "english.she54-seven-lower-distinct-needed-help",
+      "strength": "helpful",
+      "reason": "先查当事人愿意接受哪种帮助，再用英语提出具体且尊重隐私的选择。"
+    },
+    {
+      "prerequisite": "civics.keep-the-denominator-and-reported-period-when-sharing-a-civic-technology-result",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-rate-scope",
+      "strength": "helpful",
+      "reason": "摘录英语教育报道的百分数时，把调查年份、学段和受访范围放在同一行，逐项检查比较条件。"
+    },
+    {
+      "prerequisite": "civics.choose-a-neutral-question-that-can-collect-a-teacher-s-own-story",
+      "unlocks": "english.she54-seven-upper-distinct-feature-information-gap",
+      "strength": "helpful",
+      "reason": "把人物特写中缺少的事实写成不预设答案的英语追问，再核对是否已能从原文作答。"
+    },
+    {
+      "prerequisite": "math.reconstruct-a-starting-balance-from-later-deposits-and-spending",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-budget-balance",
+      "strength": "helpful",
+      "reason": "用英文周预算表的结余加回已记录的支出，若与期初金额和本周收入之和不符，回查漏记项目。"
+    },
+    {
+      "prerequisite": "math.fraction-compare-shared-denominator-numerators",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-leaflet-facts",
+      "strength": "helpful",
+      "reason": "先标出英文百分数对应的整体，再看两个数能否用来比较实际数量，避免只看百分号前的数。"
+    },
+    {
+      "prerequisite": "geography.grass-hut-feature-climate",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-snow-house",
+      "strength": "helpful",
+      "reason": "分开摘录英语民居说明里的建材、屋顶形状和季节性使用方式，核对哪些内容能支持适应环境的解释。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-roofs",
+      "unlocks": "english.fltrp-wusi-seven-upper-distinct-special-feature",
+      "strength": "helpful",
+      "reason": "对照屋顶形状和当地气候的关系，给理想住宅写一句说明设计如何回应实际气候需要的英语句子。"
+    },
+    {
+      "prerequisite": "geography.choose-map-evidence-by-date-media-and-actual-update-status",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-adjective-opposites",
+      "strength": "helpful",
+      "reason": "核对学校周边路线图的更新日期，再查英文报道中的通行限制何时生效，避免沿用过期路线。"
+    },
+    {
+      "prerequisite": "civics.spot-an-unscored-case-while-testing-a-class-rule-card",
+      "unlocks": "english.fltrp-wusi-seven-lower-distinct-place-rule",
+      "strength": "helpful",
+      "reason": "试读英文场地说明，检查是否交代了允许使用的时段和禁止行为，把未说明的情况列为待确认事项。"
+    },
+    {
       "prerequisite": "english.school-map-fix-reference-point-and-view",
       "unlocks": "english.colour-key-read-map-symbol",
       "strength": "helpful",

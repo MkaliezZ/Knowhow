@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R636 · Grade 7 English practice
+
+The graph adds 92 links within English and nine from civics, geography and mathematics. Students check a map’s revision date against the effective dates of travel restrictions in an English school report. They rule out closed routes before comparing journey times.
+
+Use the R636 graph with R606 practice. Another 92 grade 7 English placements no longer need general practice. The remaining English placements are in grade 8 (85) and grade 9 (75). Across nine subjects, 21,625 of 22,064 registered five-four placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 439.
+
 ## R635 · Grade 6 English practice
 
 The graph adds 62 links within English and nine from Chinese, mathematics and geography. Students match temperatures to months in an English table and check the units before describing a trend across three readings.
