@@ -3,6 +3,96 @@
   "topics": [],
   "links": [
     {
+      "prerequisite": "english.pep5b11-month-p67",
+      "unlocks": "english.align-english-month-and-weekday-with-a-calendar-grid",
+      "strength": "helpful",
+      "reason": "先用月份天数排除不可能的英文日期，再在当月日历找到日期所在的格子，沿同一列向上读星期名称。"
+    },
+    {
+      "prerequisite": "english.jieli6a-leave-an-unknown-food-field-open-in-an-animal-observation",
+      "unlocks": "english.animal-profile-choose-purpose-and-supported-fact",
+      "strength": "helpful",
+      "reason": "把记录里没有写到的动物特征留空，再检查图文页中每一句介绍能否从观察记录或有出处的材料里找到依据。"
+    },
+    {
+      "prerequisite": "english.fj6b-job-p42",
+      "unlocks": "english.ask-a-career-interview-follow-up-from-the-answer",
+      "strength": "helpful",
+      "reason": "先听出对方已经回答了哪一项工作内容，再针对其中一个动作追问怎样做或为什么这样做，避免重复问职业名称。"
+    },
+    {
+      "prerequisite": "english.rule-unless-exception-and-evidence",
+      "unlocks": "english.compare-an-english-condition-with-a-stated-reason",
+      "strength": "helpful",
+      "reason": "读规则时先找出在什么情况下才执行某个动作，再看英文从句是用 if 提出这个条件，还是用 because 交代已经发生的原因。"
+    },
+    {
+      "prerequisite": "english.pep-four-lower-original-contest-budget",
+      "unlocks": "english.degree-too-enough-threshold",
+      "strength": "helpful",
+      "reason": "比较服装价格和每人预算时，把预算当成能否购买的界线。价格超过上限可以说 too expensive，钱刚好够时仍可说 enough money。"
+    },
+    {
+      "prerequisite": "english.pep-six-upper-original-might-vs-found",
+      "unlocks": "english.explain-a-nature-discovery-with-observation-and-inference",
+      "strength": "helpful",
+      "reason": "把观察笔记里的事实与含 might 的猜测分栏，能帮助判断自然发现报道中的哪一句解释还需要进一步验证。"
+    },
+    {
+      "prerequisite": "english.invention-explanation-problem-part-and-function",
+      "unlocks": "english.explain-an-invention-by-need-change-and-test",
+      "strength": "helpful",
+      "reason": "从发明说明中找到待解决的问题及起作用的部件，再比较改动前后的测试记录，才能说出这次改变有没有满足原来的需要。"
+    },
+    {
+      "prerequisite": "english.describe-an-action-without-labeling-a-person",
+      "unlocks": "english.infer-craftsmanship-from-english-work-records-and-quality-checks",
+      "strength": "helpful",
+      "reason": "先摘出检查、发现偏差和返工的具体动作，再用这些事实解释对工匠工作态度的评价，避免只凭职业名称判断。"
+    },
+    {
+      "prerequisite": "english.jieli5a-life-mark-not-observed-apart-from-a-confirmed-no-in-a-family-survey",
+      "unlocks": "english.keep-a-teenage-talk-claim-within-the-speakers-evidence",
+      "strength": "helpful",
+      "reason": "在成长调查中把没有回答的人和明确表示否定的人分开，再把结论限定在实际作答的范围内，不能把小组意见写成所有青少年的看法。"
+    },
+    {
+      "prerequisite": "english.fj6b-why-p49",
+      "unlocks": "english.match-a-job-listing-to-evidence-and-availability",
+      "strength": "helpful",
+      "reason": "解释职业愿望时用经历说明自己做过什么。核对招聘启事时再逐项检查这些经历是否符合技能要求，空闲时间能否覆盖岗位时段。"
+    },
+    {
+      "prerequisite": "english.habit-today-action-contrast",
+      "unlocks": "english.passive-time-and-modal-separate-test-plan-and-capability",
+      "strength": "helpful",
+      "reason": "先读时间线索判断动作是日常发生还是特定时刻发生，再以承受动作的事物作主语，核对被动句说的是固定流程、已经完成的试验还是将来任务。"
+    },
+    {
+      "prerequisite": "english.test-a-small-invention-compare-evidence-and-claim",
+      "unlocks": "english.popular-explanation-map-question-example-and-takeaway",
+      "strength": "helpful",
+      "reason": "先把英语测试记录中直接观察到的数据与推广判断分开，再读科普文章时就能看清哪句话在举例，哪句话是需要证据支持的结论。"
+    },
+    {
+      "prerequisite": "english.jieli6b-way-p10",
+      "unlocks": "english.relate-school-advice-to-a-specific-problem",
+      "strength": "helpful",
+      "reason": "从建议中提取一个可以实际执行的动作，再回到学校故事中找出谁做了这件事以及结果怎样，用情节解释建议的作用。"
+    },
+    {
+      "prerequisite": "english.energy-use-record-compare-like-for-like",
+      "unlocks": "english.report-a-conservation-change-with-comparable-evidence",
+      "strength": "helpful",
+      "reason": "对照用能数据时要核对时间跨度和单位。读保护成效报告时也先对齐统计时段、调查范围和计量单位，再描述前后变化。"
+    },
+    {
+      "prerequisite": "english.space-biography-timeline-person-and-contribution",
+      "unlocks": "english.separate-invention-and-discovery-in-an-english-timeline",
+      "strength": "helpful",
+      "reason": "将英文时间线上的人物、时间和实际行动配对，再看这个行动是发现已有现象、制成新装置，还是把装置用于新场景。"
+    },
+    {
       "prerequisite": "chinese.formal-notice-required-fields",
       "unlocks": "english.club-poster-choose-readable-format-for-audience",
       "strength": "helpful",

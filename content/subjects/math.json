@@ -258153,6 +258153,84 @@
   ],
   "links": [
     {
+      "prerequisite": "math.pep4a-equal-gaps",
+      "unlocks": "math.bnu-seven-upper-ticks",
+      "strength": "helpful",
+      "reason": "用两个已知刻度的数值差除以中间的等长间隔数，先求每格表示多少，再反推一个数值单位占几格。"
+    },
+    {
+      "prerequisite": "math.find-which-tenths-mark-is-permitted-between-two-measured-decimals",
+      "unlocks": "math.bnu-seven-upper-sequence",
+      "strength": "helpful",
+      "reason": "在刻度线上标出范围的下界，先判断边界能否取到，再向右找第一个落在范围内的整数，并用上界复核。"
+    },
+    {
+      "prerequisite": "math.pep6a-sign-income",
+      "unlocks": "math.bnu-seven-upper-scores",
+      "strength": "helpful",
+      "reason": "沿用收入记正、支出记负的办法，把得分和失分写成带符号的数，先抵消等量的得失再求净分。"
+    },
+    {
+      "prerequisite": "math.negative-quantity-baseline-and-sign-convention",
+      "unlocks": "math.bnu-seven-upper-walk",
+      "strength": "helpful",
+      "reason": "在共同零点两侧标明正负方向，再把每次变化画成从上一次终点出发的移动，最后读出总变化对应的位置。"
+    },
+    {
+      "prerequisite": "math.pep6b-cold-range",
+      "unlocks": "math.bnu-seven-upper-cold",
+      "strength": "helpful",
+      "reason": "求日较差时从最低温移到最高温。若两者分居零点两侧，先算到零的温差再加上从零到最高温的温差。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-walk",
+      "unlocks": "math.bnu-seven-upper-reorder",
+      "strength": "helpful",
+      "reason": "把连续减去几个数看成沿数轴依次向相反方向移动，每一步都写成加上原数的相反数，负数前的减号也要处理。"
+    },
+    {
+      "prerequisite": "math.pep6b-cold-range",
+      "unlocks": "math.bnu-seven-upper-separation",
+      "strength": "helpful",
+      "reason": "跨零温差只取两个温度之间相隔的格数。把这个想法用到任意两个数轴点，交换相减顺序不改变差的绝对值。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-walk",
+      "unlocks": "math.bnu-seven-upper-recover",
+      "strength": "helpful",
+      "reason": "在数轴上标出最终位置，把每一次移动方向反过来并按倒序走回去，相当于从终值减去总变化量。"
+    },
+    {
+      "prerequisite": "math.pep4a-scale-product",
+      "unlocks": "math.bnu-seven-upper-powers",
+      "strength": "helpful",
+      "reason": "固定每次相乘的倍数，连续写出每轮的结果，再把重复出现的相同因数用幂表示，指数记录相乘的次数。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-powers",
+      "unlocks": "math.bnu-seven-upper-powersign",
+      "strength": "helpful",
+      "reason": "先把幂还原成相同因数连乘，再把负因数两两配对。偶数个负因数全部配完，奇数个还剩一个负因数。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-powersign",
+      "unlocks": "math.bnu-seven-upper-brackets",
+      "strength": "helpful",
+      "reason": "判断负因数的个数之前，先比较负号是否被括号圈在底数内。括号外的负号不随指数重复，不能参与配对。"
+    },
+    {
+      "prerequisite": "math.trace-a-half-of-the-remainder-back-to-the-starting-strip",
+      "unlocks": "math.bnu-seven-upper-half",
+      "strength": "helpful",
+      "reason": "每次取走当时剩余量的一半，也就留下另一半。用原量连续乘二分之一，乘的次数与操作次数相同。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-powers",
+      "unlocks": "math.compute-measurement-ratios-or-products-in-scientific-notation",
+      "strength": "helpful",
+      "reason": "把十的幂展开成重复相乘的十，乘法时合并因数，除法时约去相同因数，再把系数调整到规定范围并核对单位。"
+    },
+    {
       "prerequisite": "math.bnu-four-upper-box-section",
       "unlocks": "math.bnu-six-lower-slice-axis",
       "strength": "helpful",

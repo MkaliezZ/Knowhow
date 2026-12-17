@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R617 · Within-subject review for five-four placements
+
+Use R617 with R606 practice. The graph adds 83 links within history (43), English (15), mathematics (13) and Chinese (12). For example, learners interpret finds at Zhoukoudian before citing the evidence on an exhibit label. The graph now has 30,389 within-subject and 18,790 cross-subject links.
+
+With the same local schedule as R616, 21,857 of 22,064 placements support both branches, up by 183. Filter either step count for zero in `routes/five-four/placements.csv` to find 90 history, 60 geography, 33 biology and 24 chemistry entries still missing a branch. Volume grades, starting question pairs and main topic grades are unchanged.
+
 ## R616 · Local history schedule and chapter references
 
 Pair R616 with R606 practice. Gaogezhuang Central Junior High School in Laiyang lists Chinese History volumes 1–2 for grade 6, volumes 3–4 for grade 7 and World History volumes 1–2 for grade 8 in its [fall 2025](https://www.yantai.gov.cn/art/2025/9/22/art_72453_3290555.html) and [spring 2026](https://www.yantai.gov.cn/col/col72453/art/2026/art_8787eba24f774ef78b58ac70b3de83c7.html) catalogs. This local schedule applies to 784 history entries and routes using them. See `routes/five-four/history-schedule.csv`. The catalogs do not establish approval years, page numbers or other schools’ schedules.

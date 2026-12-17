@@ -89427,6 +89427,264 @@
   ],
   "links": [
     {
+      "prerequisite": "history.beijing-hominin-fire-evidence",
+      "unlocks": "history.archaeology-exhibit-evidence-chain",
+      "strength": "helpful",
+      "reason": "先用周口店的石器、动物遗存等材料说明生活方式，再把推断写成展签。展签要标明发掘地点和遗物种类，让读者能回查判断的依据。"
+    },
+    {
+      "prerequisite": "history.hanjia-evidence-scale",
+      "unlocks": "history.bianzhong-group-check",
+      "strength": "helpful",
+      "reason": "含嘉仓资料里的仓窖总数和发掘数量不能相加。读编钟资料也要先认准层、组、件的计数单位，再汇总同一单位下互不重叠的分项。"
+    },
+    {
+      "prerequisite": "history.tang-arts-dunhuang-and-attribution",
+      "unlocks": "history.bound-claims-about-festival-customs-from-a-dated-genre-painting",
+      "strength": "helpful",
+      "reason": "给画作标明时代和地点后，再找画中节日活动的细节，就能把结论限定在相应时地，不把一幅画推广到所有地区。"
+    },
+    {
+      "prerequisite": "history.select-a-qing-reference-work-by-its-entries-excerpts-or-four-divisions",
+      "unlocks": "history.catalogue-a-ming-qing-novel-once-when-the-table-gives-an-explicit-other-title",
+      "strength": "helpful",
+      "reason": "查典籍时先认清书名和条目用途，再看书目中的“又称”连接的是哪两个名称，避免把一书的两个名字算作两部作品。"
+    },
+    {
+      "prerequisite": "history.tang-rural-periodic-markets-and-transport-junctions",
+      "unlocks": "history.changan-market-hours",
+      "strength": "helpful",
+      "reason": "先把草市材料中的交易地点和开市时间分栏记录，再用相同两栏比较长安城内坊市的限制，不能拿城外交易直接证明城内规定已经改变。"
+    },
+    {
+      "prerequisite": "history.kaiyuan-prosperity-indicators",
+      "unlocks": "history.compare-cultivated-area-growth-over-specified-intervals-with-acres-kept-fixed",
+      "strength": "helpful",
+      "reason": "判断一段时期的经济变化要先选可比指标。读耕地表时核对起止年份和面积单位，再用期末数减期初数，不能只比两个期末总数。"
+    },
+    {
+      "prerequisite": "history.hanjia-evidence-scale",
+      "unlocks": "history.decode-rod-numerals-by-alternating-position-and-preserving-a-gap",
+      "strength": "helpful",
+      "reason": "考古记录里的大数要按数位读清。看算筹表时逐列对照位名，留空的数位也要保留位置，才能把古代记录转成正确的数值。"
+    },
+    {
+      "prerequisite": "history.use-labelled-qin-han-years-to-test-intervals-on-a-schematic-timeline",
+      "unlocks": "history.disambiguate-a-sexagenary-year-with-a-dated-reference-and-a-time-window",
+      "strength": "helpful",
+      "reason": "先把两个已知纪年放到时间轴上，再检查同名干支年中哪一次落在给出的年代范围内，不能只凭名称确定年份。"
+    },
+    {
+      "prerequisite": "history.distinguish-a-sites-occupation-range-from-the-date-of-an-individual-artifact",
+      "unlocks": "history.distinguish-a-coin-name-from-its-first-issue-era",
+      "strength": "helpful",
+      "reason": "遗址年代范围不能直接当作一件器物的年代。同样，钱名开始使用的时代也不能直接写成眼前这枚钱的铸造年份。"
+    },
+    {
+      "prerequisite": "history.archaeology-exhibit-evidence-chain",
+      "unlocks": "history.distinguish-a-pottery-findspot-from-a-place-of-production",
+      "strength": "helpful",
+      "reason": "给陶器写展签时先把发掘地点登记在出土栏。若要另写制作地，还要找窑址、原料或制作痕迹等独立证据。"
+    },
+    {
+      "prerequisite": "history.hanjia-evidence-scale",
+      "unlocks": "history.distinguish-recovered-complete-ceramics-from-all-reported-shipwreck-finds",
+      "strength": "helpful",
+      "reason": "读发掘统计先给每个数补上统计对象。沉船材料中的发现文物总数和已出水完整瓷器件数，受到打捞进度、器类和完整程度的不同限制。"
+    },
+    {
+      "prerequisite": "history.song-ci-yuan-drama-and-audiences",
+      "unlocks": "history.distinguish-song-urban-wazi-markets-from-goulan-performance-spaces",
+      "strength": "helpful",
+      "reason": "从城市文化记录中分出交易和演出两类活动，再看材料写的是整个瓦子还是其中供表演的勾栏。"
+    },
+    {
+      "prerequisite": "history.late-tang-to-five-dynasties-map",
+      "unlocks": "history.dynasty-transition-card",
+      "strength": "helpful",
+      "reason": "把前后政权分行排在同一年表上，就能看出同一年份可能既标志旧朝结束又标志新朝建立，不需要多算一年。"
+    },
+    {
+      "prerequisite": "history.distinguish-a-travel-diary-date-from-a-later-compilation-or-catalogue-date",
+      "unlocks": "history.early-calendar-observation-records",
+      "strength": "helpful",
+      "reason": "记录一次天象和编订历法属于不同事件。像区分游记观察与成书时间一样，先核对日期所对应的行动，再判断它是观测还是制度安排。"
+    },
+    {
+      "prerequisite": "history.historical-map-date-legend-boundaries",
+      "unlocks": "history.early-human-sites-map",
+      "strength": "helpful",
+      "reason": "查明遗址分布图的年代范围和符号含义后，再把各遗址的位置与年代配对，不能只按地图上的远近判断先后。"
+    },
+    {
+      "prerequisite": "history.distinguish-a-sites-occupation-range-from-the-date-of-an-individual-artifact",
+      "unlocks": "history.early-pottery-bounds",
+      "strength": "helpful",
+      "reason": "单件陶片能说明其所属年代已有相关制作活动，却不能把目前所见最早陶片的年代直接当作人类开始制陶的时刻。"
+    },
+    {
+      "prerequisite": "history.sixteen-kingdoms-grouping",
+      "unlocks": "history.feishui-and-divided-order",
+      "strength": "helpful",
+      "reason": "先核对十六国时期有哪些政权在何地并存，再比较淝水之战前后的南北形势，避免把北方的局部统一当成全国统一。"
+    },
+    {
+      "prerequisite": "history.baijiaxing-order",
+      "unlocks": "history.follow-the-direction-and-sample-limits-of-a-surname-table",
+      "strength": "helpful",
+      "reason": "姓氏材料中的排列次序未必表示人口多少。读改姓表时也要按表头判断旧姓和新姓的对应方向，不能用表内样例估算改姓人口。"
+    },
+    {
+      "prerequisite": "history.early-calendar-observation-records",
+      "unlocks": "history.guo-shoujing-and-yuan-calendar",
+      "strength": "helpful",
+      "reason": "先把观测记录与制度安排分开，再看郭守敬的测量活动为编订授时历提供了什么依据，避免把一次测量当成历法颁行。"
+    },
+    {
+      "prerequisite": "history.shang-yang-reform-mechanisms",
+      "unlocks": "history.guoren-ancient-context",
+      "strength": "helpful",
+      "reason": "解释一项历史行动前要先辨明当时涉及哪些人。读西周记载时按课下注释界定“国人”，不能照搬现代词义。"
+    },
+    {
+      "prerequisite": "history.jiangnan-regional-development",
+      "unlocks": "history.huang-daopo-trace-learning-transmission-and-a-production-center",
+      "strength": "helpful",
+      "reason": "把技术因素从江南开发的多种条件中单列出来，再按地点和行动梳理黄道婆向谁学习、后来改进了什么、技术传到了哪里。"
+    },
+    {
+      "prerequisite": "history.tang-contacts-count-units",
+      "unlocks": "history.jianzhen-and-japanese-envoys",
+      "strength": "helpful",
+      "reason": "先在唐代交往材料里认清派出方和到达方，再画出鉴真东渡与遣唐使来华的箭头，不能因为都属中日交流就画成同一方向。"
+    },
+    {
+      "prerequisite": "history.han-buddhism-and-daoism-transmission",
+      "unlocks": "history.jin-classics-translation",
+      "strength": "helpful",
+      "reason": "区分文化传入与在当地形成之后，再读译经机构和译本的记录，才能说明儒学典籍如何在金朝传播，而不是在那里首次形成。"
+    },
+    {
+      "prerequisite": "history.compare-mencius-and-xunzi-within-confucianism",
+      "unlocks": "history.jixia-hall-functions",
+      "strength": "helpful",
+      "reason": "孟子与荀子的主张显示同一学派内部也有分歧。读稷下学宫材料时再找不同意见得以交流的场所和活动，不把共同讨论写成观点一致。"
+    },
+    {
+      "prerequisite": "history.jiangnan-harvest-diversity",
+      "unlocks": "history.keep-food-and-market-crop-record-columns-separate-when-reading-local-products",
+      "strength": "helpful",
+      "reason": "先区分粮食增产与经营品种增加，再把材料中的粮食作物和经济作物分别归类，避免把新增种植品种直接计入粮食产量。"
+    },
+    {
+      "prerequisite": "history.artifact-shape-use-traces-and-alternative-functions",
+      "unlocks": "history.keep-the-degree-of-certainty-in-a-prehistoric-comparison-table",
+      "strength": "helpful",
+      "reason": "依据器形和磨痕推测用途时要说明推理过程。整理古人类生活比较表时也要分开实物记录与用途推断，给后者保留“可能”等限定词。"
+    },
+    {
+      "prerequisite": "history.historical-map-date-legend-boundaries",
+      "unlocks": "history.limit-a-river-work-claim-to-the-part-of-a-painting-actually-reproduced",
+      "strength": "helpful",
+      "reason": "先从图名、图例和边界认出河工图画的是哪一段，再列出判断全河治理情况还缺哪些河段的资料。"
+    },
+    {
+      "prerequisite": "history.compare-legal-praise-and-enforcement-records-in-a-reform",
+      "unlocks": "history.ming-code-revisions",
+      "strength": "helpful",
+      "reason": "把制度文本与执行情况分开后，再按史料中的动作词区分开始制订和正式颁行。两处日期回答的是不同问题。"
+    },
+    {
+      "prerequisite": "history.distinguish-a-travel-diary-date-from-a-later-compilation-or-catalogue-date",
+      "unlocks": "history.ming-geometry-translation-and-proof-language",
+      "strength": "helpful",
+      "reason": "区分记录、成书与印本的时间，有助于把几何原本的原著、明代译本和后续版本分开，再用术语核对所读文本。"
+    },
+    {
+      "prerequisite": "history.compare-song-yuan-trading-partner-counts-without-inferring-trade-value",
+      "unlocks": "history.ming-qing-merchant-guilds-and-market-networks",
+      "strength": "helpful",
+      "reason": "交往对象的数量不能代替贸易金额。读晋商、徽商的会馆和账册资料时，也要分清哪些能定位经营联系，哪些能核对具体交易。"
+    },
+    {
+      "prerequisite": "history.erlitou-center-and-identification",
+      "unlocks": "history.overview-institution-shift",
+      "strength": "helpful",
+      "reason": "把聚落中心的考古迹象和文字材料中的制度安排分开，再按单元导读梳理王室权威变化，不能只凭遗址规模判断制度细节。"
+    },
+    {
+      "prerequisite": "history.use-multiple-mawangdui-find-types-without-treating-one-tomb-as-a-household-sample",
+      "unlocks": "history.past-remains-question-limit",
+      "strength": "helpful",
+      "reason": "同一墓葬中的不同遗物能回答不同问题。研究古人类时也应分清哪些材料能说明日常习俗，哪些证据才与亲缘问题有关。"
+    },
+    {
+      "prerequisite": "history.zhang-qian-mission-and-information",
+      "unlocks": "history.qing-canton-trade-scope-and-diplomacy",
+      "strength": "helpful",
+      "reason": "先区分使团原来的任务与实际结果，再读马戛尔尼来华材料，分别标出使团诉求、清廷答复和当时已有的贸易限制。"
+    },
+    {
+      "prerequisite": "history.later-jin-to-qing-entry",
+      "unlocks": "history.qing-overview-categories",
+      "strength": "helpful",
+      "reason": "先练习把清朝建立和入关分别标在时间轴上，再按主题整理条约与通商节点。即使顺序改变，尼布楚条约和通商口岸规定仍各自保留原来的年份。"
+    },
+    {
+      "prerequisite": "history.song-economy-map-read-city-points-crop-areas-and-product-symbols",
+      "unlocks": "history.read-reference-map-markers-as-economic-presence-before-proposing-a-traffic-link",
+      "strength": "helpful",
+      "reason": "先分清作物分布区、产品符号和城市点，再查图中是否另画了运输路线。产区相邻本身不能证明两地存在贸易往来。"
+    },
+    {
+      "prerequisite": "history.iron-oxen-farming-capacity",
+      "unlocks": "history.read-tang-plough-and-waterwheel-images-by-their-different-farm-tasks",
+      "strength": "helpful",
+      "reason": "先把农业生产分成耕地和灌溉等环节，再看曲辕犁与筒车图上哪个部件入土、哪个部件提水，用结构解释各自用途。"
+    },
+    {
+      "prerequisite": "history.distinguish-inspection-records-from-local-direct-administration-in-han-sources",
+      "unlocks": "history.separate-a-hereditary-fief-from-an-appointed-office",
+      "strength": "helpful",
+      "reason": "先从材料判断地方官员实际承担什么职责，再查谁任命、职位怎样交接，不能只凭治理地点判断管理方式。"
+    },
+    {
+      "prerequisite": "history.early-calendar-observation-records",
+      "unlocks": "history.shen-kuo-calendar",
+      "strength": "helpful",
+      "reason": "区分天象观测和历法编排后，再核对沈括十二气历材料中的月和节气怎样对应，不能把不同时间单位混用。"
+    },
+    {
+      "prerequisite": "history.archaeology-exhibit-evidence-chain",
+      "unlocks": "history.song-bell-record",
+      "strength": "helpful",
+      "reason": "把器物展签上能直接观察的纹饰和需要文献支持的流转经历分栏，不能从卤簿钟上的图案推断它经过哪些地点。"
+    },
+    {
+      "prerequisite": "history.cultivation-hunting-coexist",
+      "unlocks": "history.song-farm-painting-separate-stages-from-a-single-moment",
+      "strength": "helpful",
+      "reason": "先认出图中各种农事动作，再按生产过程排列。画家把多个阶段画在同一幅图上，并不能证明这些活动同时发生。"
+    },
+    {
+      "prerequisite": "history.tang-arts-dunhuang-and-attribution",
+      "unlocks": "history.song-yuan-artwork-detail-limit-whole-roll-inferences",
+      "strength": "helpful",
+      "reason": "核对画作的年代与地点时也要查看图注是否写有“局部”。只有节选画面时，描述应限于看得见的部分，不能替全卷下结论。"
+    },
+    {
+      "prerequisite": "history.jianzhen-and-japanese-envoys",
+      "unlocks": "history.tang-poetry-exchange-directions",
+      "strength": "helpful",
+      "reason": "读唐诗中的学习场景时，像辨认使者来往一样先找出谁向谁学习，再区分人物移动方向和知识传播方向。"
+    },
+    {
+      "prerequisite": "history.separate-the-warring-states-from-the-compilation-date-of-its-sources",
+      "unlocks": "history.zu-chongzhi-stamp-dates",
+      "strength": "helpful",
+      "reason": "史书记述时代与编订时代可能相隔很久。同样，纪念邮票的发行年对应纪念活动，需要另查人物资料才能确定科学家生活的年代。"
+    },
+    {
       "prerequisite": "history.sequence-evidence",
       "unlocks": "history.revolution-timeline-1911",
       "strength": "helpful",
