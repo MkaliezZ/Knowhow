@@ -258153,6 +258153,204 @@
   ],
   "links": [
     {
+      "prerequisite": "math.test-graph-membership-by-domain-and-substitution",
+      "unlocks": "math.recover-a-quadratic-rule-from-three-distinct-inputs",
+      "strength": "helpful",
+      "reason": "把三组输入输出逐一代入待定式列出等式，求出系数后再回代三点，并检查二次项系数是否为零。"
+    },
+    {
+      "prerequisite": "math.absolute-value-distance-origin-and-two-possible-points",
+      "unlocks": "math.bnu-seven-upper-separation",
+      "strength": "helpful",
+      "reason": "从一点到原点的距离出发，把两点同时平移到其中一点落在原点，另一点的新坐标取绝对值就是原来的间距。"
+    },
+    {
+      "prerequisite": "math.distinguish-terms-by-story",
+      "unlocks": "math.compare-average-daily-output-from-unequal-observation-days",
+      "strength": "helpful",
+      "reason": "把各时段的总产量看成被分的总数，把各自的天数看成份数，分别求出每天平均产量再比较。"
+    },
+    {
+      "prerequisite": "math.combine-the-quadratic-condition-with-the-discriminant-when-a-parameter-varies",
+      "unlocks": "math.match-the-discriminant-to-crossing-touching-or-missing-the-x-axis",
+      "strength": "helpful",
+      "reason": "先排除二次项系数为零的参数，再把判别式的三种符号分别对应到抛物线与横轴的交点个数。"
+    },
+    {
+      "prerequisite": "math.pep6a-zero-role",
+      "unlocks": "math.pep6a-sign-income",
+      "strength": "helpful",
+      "reason": "把没有收支变化记作零，再约定收入为正，检查每笔支出是否记在零的另一侧。"
+    },
+    {
+      "prerequisite": "math.number-line-orientation-origin-unit-scale",
+      "unlocks": "math.bnu-seven-upper-ticks",
+      "strength": "helpful",
+      "reason": "标出原点和正方向后，用两处已知刻度的数值差除以间隔数，反查每一小格代表多少。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-compare",
+      "unlocks": "math.bnu-seven-upper-sequence",
+      "strength": "helpful",
+      "reason": "沿数轴从左往右检查范围的左端点是否包含在内，找到第一个允许取到的整数后再核对右端点。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-match",
+      "unlocks": "math.bnu-seven-upper-scores",
+      "strength": "helpful",
+      "reason": "把得分和失分分别记为正数和负数，抵消相等的部分后，用绝对值较大的一方判断净分的符号。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-walk",
+      "unlocks": "math.bnu-seven-upper-groups",
+      "strength": "helpful",
+      "reason": "把数轴上两次移动调换次序，核对终点不变，再选择能先凑成整十数的移动组合。"
+    },
+    {
+      "prerequisite": "math.opposite-number-symmetry-and-nested-sign",
+      "unlocks": "math.pair-complementary-rational-addends-before-summing",
+      "strength": "helpful",
+      "reason": "先配出关于原点对称的两个数，使这一组的和为零，再检查剩余加数能否凑成整数。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-reorder",
+      "unlocks": "math.bnu-seven-upper-cold",
+      "strength": "helpful",
+      "reason": "将最高气温减最低气温写成加上最低气温的相反数，解释为什么跨过零度的两段温差要相加。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-reorder",
+      "unlocks": "math.bnu-seven-upper-ledger",
+      "strength": "helpful",
+      "reason": "把减法都改写成加上相反数，连同符号抄下每一项，再分组计算正项和与负项和。"
+    },
+    {
+      "prerequisite": "math.signed-product-magnitude-and-negative-factor-parity",
+      "unlocks": "math.bnu-seven-upper-powers",
+      "strength": "helpful",
+      "reason": "把连续翻倍写成初始量乘若干个二，数清重复因子的个数，避免把初始那次记录也算成翻倍。"
+    },
+    {
+      "prerequisite": "math.signed-product-magnitude-and-negative-factor-parity",
+      "unlocks": "math.bnu-seven-upper-powersign",
+      "strength": "helpful",
+      "reason": "把负底数的幂展开成相同因数的乘积，用负因数的个数说明指数奇偶怎样影响结果的符号。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-brackets",
+      "unlocks": "math.signed-mixed-orders-powers-and-left-association",
+      "strength": "helpful",
+      "reason": "先圈出乘方的底数，再安排乘方与取相反数的次序，用负三的平方和三的平方的相反数核对差异。"
+    },
+    {
+      "prerequisite": "math.distinguish-terms-by-story",
+      "unlocks": "math.mean-by-equal-sharing-redistribution",
+      "strength": "helpful",
+      "reason": "把移多补少前后保持不变的总量和份数写出来，再用总量除以份数核对每份最后有多少。"
+    },
+    {
+      "prerequisite": "math.uncover-the-two-cross-products-in-a-binomial-square",
+      "unlocks": "math.determine-missing-coefficient-or-constant-for-a-perfect-square",
+      "strength": "helpful",
+      "reason": "试填缺项后展开候选平方，核对两个交叉乘积的和是否正好给出所需的一次项。"
+    },
+    {
+      "prerequisite": "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule",
+      "unlocks": "math.optimize-a-three-sided-enclosure-with-an-additional-width-limit",
+      "strength": "helpful",
+      "reason": "先把长和宽都写成同一个变量的式子，用两边都大于零限制取值，再在该范围内比较三边围栏的面积。"
+    },
+    {
+      "prerequisite": "math.polynomial-degree-after-combine-and-constant-term",
+      "unlocks": "math.sh54-9a-variable-degree",
+      "strength": "helpful",
+      "reason": "分别把不同字母看作常数，合并关于自变量的同类项，再检查最高次项系数在指定条件下是否消失。"
+    },
+    {
+      "prerequisite": "math.polynomial-degree-after-combine-and-constant-term",
+      "unlocks": "math.recognize-a-quadratic-function-after-simplifying-the-output-rule",
+      "strength": "helpful",
+      "reason": "先展开并合并输出式，检查化简后最高的非零项是否恰为二次项，再判定函数类型。"
+    },
+    {
+      "prerequisite": "math.plot-the-base-parabola-using-symmetric-sample-pairs",
+      "unlocks": "math.sh54-9a-square-ratio",
+      "strength": "helpful",
+      "reason": "先比较一对相反输入的输出，再用绝对值不同的非零输入核对输出与输入平方之比是否相同。"
+    },
+    {
+      "prerequisite": "math.translate-a-parabola-vertically-by-adding-to-its-output",
+      "unlocks": "math.sh54-9a-constant-offset",
+      "strength": "helpful",
+      "reason": "把顶点和其他点都按同一高度移动，再在相同横坐标处相减，检查各处纵差是否一致。"
+    },
+    {
+      "prerequisite": "math.price-quantity-total-cost-role",
+      "unlocks": "math.build-a-profit-parabola-from-unit-margin-and-linear-demand",
+      "strength": "helpful",
+      "reason": "从单价乘件数得到收入，再按同一销量扣除总成本，整理成每件利润与销量的乘积。"
+    },
+    {
+      "prerequisite": "math.compare-parabolic-values-by-distance-from-the-symmetry-axis",
+      "unlocks": "math.sh54-9a-feasible-peak",
+      "strength": "helpful",
+      "reason": "先用与对称轴的距离筛出最接近顶点的可行输入，再把它代回顶点式计算与理论最大值相差多少。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-separation",
+      "unlocks": "geography.relative-elevation-from-common-sea-level-datum",
+      "strength": "helpful",
+      "reason": "将同一基准下的两个海拔标在竖直数轴上，用差的绝对值求相对高度，交换两地顺序复核距离不变。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-ticks",
+      "unlocks": "geography.pep-seven-upper-map-tools",
+      "strength": "helpful",
+      "reason": "把线段比例尺两端标出的实际距离之差除以等长间隔数，求出一格对应的实地距离，再量算图上路线。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-ticks",
+      "unlocks": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
+      "strength": "helpful",
+      "reason": "分清刻度线条数和间隔数，求出每个间隔所代表的长度，再判断尺子的分度值是否满足测量要求。"
+    },
+    {
+      "prerequisite": "math.mean-by-equal-sharing-redistribution",
+      "unlocks": "physics.suke8-lower-clips",
+      "strength": "helpful",
+      "reason": "把扣除容器后的总质量平均分给称量的物件数，给商写上质量单位，并说明它代表单枚平均质量。"
+    },
+    {
+      "prerequisite": "math.jj4a-pa-mean-member",
+      "unlocks": "physics.suke8-lower-clips",
+      "strength": "helpful",
+      "reason": "把各枚物件的质量想成若干份可以移多补少的量，说明成组称量得到的平均值为什么未必等于任意指定一枚的实测值。"
+    },
+    {
+      "prerequisite": "math.mean-by-equal-sharing-redistribution",
+      "unlocks": "physics.infer-one-small-length-from-several-identical-parts-without-counting-gaps",
+      "strength": "helpful",
+      "reason": "把多段等长小段的总长度除以段数，核对计数时用的是实际段数而非两端在内的刻线条数。"
+    },
+    {
+      "prerequisite": "math.choose-a-fractional-unit-from-the-rate-between-measures",
+      "unlocks": "physics.choose-a-length-unit-for-the-scale-and-convert-before-comparing",
+      "strength": "helpful",
+      "reason": "先写出小单位是大单位的几分之一，再把两项长度换到同一单位，避免只比较数值大小。"
+    },
+    {
+      "prerequisite": "math.match-the-time-unit-to-a-work-rate-before-multiplying",
+      "unlocks": "physics.compare-duration-scales-before-choosing-a-timing-resolution",
+      "strength": "helpful",
+      "reason": "把工作时间换成与效率配套的单位后，再用相同的换算方法统一两份计时记录，检查计时精度能否分辨差异。"
+    },
+    {
+      "prerequisite": "math.statistics-context-scope-bounded-claim",
+      "unlocks": "physics.suke9-upper-table-units",
+      "strength": "helpful",
+      "reason": "先核对表名和栏目限制的比较范围，再读热值单位，判断表中数据能否直接用于比较相同质量的燃料。"
+    },
+    {
       "prerequisite": "math.pep4a-equal-gaps",
       "unlocks": "math.bnu-seven-upper-ticks",
       "strength": "helpful",

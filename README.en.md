@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R624 · Applying mathematics in geography and physics
+
+The graph adds 24 links within mathematics, two to geography and seven to physics. Students plot elevations against a common datum and take the absolute difference to find relative height. They also use a group weighing to explain why the mean mass may differ from the mass of a particular item.
+
+Use the R624 graph with R606 practice. Mathematics placements needing general practice fell from 140 to 105. Across nine subjects, 20,983 of 22,064 registered five-four placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 1,081.
+
 ## R623 · Civics practice in the five-four curriculum
 
 The R623 graph adds 31 civics links and uses the R606 practice pack. Students can sort community interview notes into suggestions, replies, actions and follow-up findings, then check whether residents’ concerns were addressed.
