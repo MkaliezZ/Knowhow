@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R623 · Civics practice in the five-four curriculum
+
+The R623 graph adds 31 civics links and uses the R606 practice pack. Students can sort community interview notes into suggestions, replies, actions and follow-up findings, then check whether residents’ concerns were addressed.
+
+Another 50 civics placements now use five-four practice throughout both main routes, reducing those needing general practice from 184 to 134. Across nine subjects, 20,948 of 22,064 registered placements use five-four practice throughout. See `routes/five-four/general-review.csv` for the remaining 1,116.
+
 ## R622 · Chinese practice in the five-four curriculum
 
 The R622 graph adds 12 Chinese links and uses the R606 practice pack. For example, students compare festival activities described in the poem *Qiqiao* with present-day accounts to identify which practices have continued.
