@@ -9120,6 +9120,36 @@
       "correct": 2,
       "hint": "比一比两句话各自涵盖多长时间。",
       "feedback": "一次观察无法证明整月情况。把加注单列并寻找其他记录，才能核对其依据。"
+    },
+    {
+      "id": "english.timeline-past.paired-usage-100",
+      "topic": "english.timeline-past",
+      "prompt": "昨天带来了地图。Yesterday I ___ a map. 选 bring 的正确形式。",
+      "hint": "昨天是已经结束的时间。",
+      "feedback": "bring 的过去式是不规则形式 brought。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "brought",
+        "bring",
+        "bringed"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.present-habits.paired-usage-107",
+      "topic": "english.present-habits",
+      "prompt": "把值日表 We wash the cups every day. 改成只写 Leo 的日常任务。",
+      "hint": "检查主语人数与动词词尾。",
+      "feedback": "一般现在时的第三人称单数主语 Leo 要搭配 washes。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Leo wash the cups every day.",
+        "Leo washes the cups every day.",
+        "Leo washing the cups every day."
+      ],
+      "correct": 1
     }
   ]
 }

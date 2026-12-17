@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R593 · English place names, verbs and grammar in context
+
+Use the R593 graph and practice packs together. The 16 new basic and 14 transfer questions cover countries and nationalities, geographical names, irregular verbs and questions for interviews and travel. Filter question IDs by `paired-usage-`.
+
+Of 38,655 registered outcome–topic pairs, 739 still lack one practice mode across English (348), history (249) and biology (142). See `review/outcome-gaps.csv`. This measure does not establish textbook completeness or student mastery.
+
 ## R592 · Senior high math practice
 
 Use both R592 archives. Senior high math adds 27 basic and 58 transfer questions on functions, geometry, vectors, sequences, probability, statistics and electives. Filter math IDs for `paired-senior-` to locate 50 numerical questions and 35 multiple-choice questions.

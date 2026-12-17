@@ -294158,6 +294158,36 @@
         "had to"
       ],
       "correct": 1
+    },
+    {
+      "id": "english.present-perfect-adverbs-separate-experience-and-completion.paired-usage-105",
+      "topic": "english.present-perfect-adverbs-separate-experience-and-completion",
+      "prompt": "I have read the story. 这里 read 怎么读？",
+      "hint": "先判断它是原形还是过去分词。",
+      "feedback": "have 后是过去分词，read 拼写不变，读 /red/。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "/riːd/",
+        "/reɪd/",
+        "/red/"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.word-formation-suffix-and-context-fit.paired-usage-109",
+      "topic": "english.word-formation-suffix-and-context-fit",
+      "prompt": "录音导演想让演员改变说话方式。Speak softly here. 哪个词直接提出了方式要求？",
+      "hint": "哪个词回答 how。",
+      "feedback": "softly 由 soft 加后缀 -ly 构成，说明说话方式。here 表示地点。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "softly",
+        "here",
+        "Speak"
+      ],
+      "correct": 0
     }
   ]
 }

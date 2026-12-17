@@ -620340,6 +620340,276 @@
         "第一个月"
       ],
       "correct": 1
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.paired-usage-89",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "国名 Canada 对应的国籍形容词是什么？",
+      "hint": "看空格能否放在 school 前。",
+      "feedback": "Canadian 可修饰 school，Canada 是国名，Canadians 指多人。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Canada",
+        "Canadian",
+        "Canadians"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.paired-usage-90",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "把“来自中国的中国画家”写进展签。A ___ painter from ___.",
+      "hint": "先看哪个空修饰职业。",
+      "feedback": "Chinese 修饰 painter，from 后用国名 China。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Chinese / China",
+        "China / Chinese",
+        "Chinese / Chinese"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.origin-question-and-speaker.paired-usage-91",
+      "topic": "english.origin-question-and-speaker",
+      "prompt": "记者问两名中国队员 Where are you from? 两人一起怎样回答并说明国籍？",
+      "hint": "回答者要包括自己。",
+      "feedback": "两人自述用 we，来源地用 China，国籍用 Chinese。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "We're from China. We're Chinese.",
+        "They're from China. They're Chinese.",
+        "We're from Chinese. We're China."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.paired-usage-92",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "交换生档案写着 Country: France。编辑要把国名改成修饰 student 的形容词，选哪句？",
+      "hint": "区分国家与国籍形容词。",
+      "feedback": "French 修饰 student，保留国名时可写 a student from France。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "A France student joined us.",
+        "A student from French joined us.",
+        "A French student joined us."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.paired-usage-93",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "Germany 对应的国籍形容词是哪一个？",
+      "hint": "试着修饰名词 music。",
+      "feedback": "German music 指德国音乐，Germany 是德国的国名。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Germany",
+        "German",
+        "Germans"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.paired-usage-94",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "校刊要用一个表示人的名词介绍来自新西兰的队长。Our captain is a ___.",
+      "hint": "看冠词和人数。",
+      "feedback": "New Zealander 表示一个新西兰人，New Zealand 是地名。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "New Zealand",
+        "New Zealander",
+        "New Zealanders"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.landscape-english-clues-country-and-feature.paired-usage-96",
+      "topic": "english.landscape-english-clues-country-and-feature",
+      "prompt": "图注 Mount Qomolangma 指哪种地理事物？",
+      "hint": "关注专名前的通名。",
+      "feedback": "Mount 表示山，整个名称指珠穆朗玛峰。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "河流",
+        "海峡",
+        "山峰"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.landscape-english-clues-country-and-feature.paired-usage-97",
+      "topic": "english.landscape-english-clues-country-and-feature",
+      "prompt": "The Changjiang River 的另一个英文名称是什么？",
+      "hint": "先辨认 Changjiang 的中文所指。",
+      "feedback": "Changjiang 和 Yangtze 在这里都指长江。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The Yellow River",
+        "The Thames",
+        "The Yangtze River"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.landscape-english-clues-country-and-feature.paired-usage-98",
+      "topic": "english.landscape-english-clues-country-and-feature",
+      "prompt": "英文地图把黄河标成 The Yangtze River。怎样改才能保留原图的中文所指？",
+      "hint": "先排除长江的两个英文名称。",
+      "feedback": "The Yellow River 指黄河，另外两个名称都指长江。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "改为 The Changjiang River",
+        "改为 The Yellow River",
+        "保留 The Yangtze River"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.festival-feature-compare-one-shared-dimension.paired-usage-99",
+      "topic": "english.festival-feature-compare-one-shared-dimension",
+      "prompt": "比较两种节日食品时，mooncake 指什么？",
+      "hint": "留意 moon 与 cake 的组合。",
+      "feedback": "mooncake 指月饼。比较馅料时可以说 mooncake fillings。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "月饼",
+        "粽子",
+        "汤圆"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.progressive-in-progress.paired-usage-108",
+      "topic": "english.progressive-in-progress",
+      "prompt": "现场连线中，记者要确认孩子们此刻是否正在排练。选哪句？",
+      "hint": "疑问句中把进行时的助动词提前。",
+      "feedback": "进行时用 be 加动词的 -ing 形式，children 对应 are。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Are the children rehearsing now?",
+        "Do the children rehearsing now?",
+        "Have the children rehearsing now?"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.superlative-comparison-group.paired-usage-110",
+      "topic": "english.superlative-comparison-group",
+      "prompt": "在三名选手中跑得最快，填哪个副词形式？Of the three, Ana ran ___.",
+      "hint": "判断是在两人间比较还是在全组中取最高程度。",
+      "feedback": "fast 的最高级 fastest 修饰 ran，范围为三人。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "faster",
+        "fastly",
+        "fastest"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.whose-object-match-owner-label.paired-usage-113",
+      "topic": "english.whose-object-match-owner-label",
+      "prompt": "失物台已确定物品是一本书，只需问归谁。___ book is this?",
+      "hint": "答案将是某人的所有物。",
+      "feedback": "Whose book 问书的归属，Which book 问哪一本。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Whose",
+        "Who",
+        "Which"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.countable-food-quantity.paired-usage-114",
+      "topic": "english.countable-food-quantity",
+      "prompt": "采购单 Eggs 的单位是 dozen，数量为 2。应准备多少个鸡蛋？",
+      "hint": "一打有十二个。",
+      "feedback": "2 dozen eggs 是两打鸡蛋，共 24 个。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "12",
+        "2",
+        "24"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.indefinite-article-first-sound.paired-usage-115",
+      "topic": "english.indefinite-article-first-sound",
+      "prompt": "校报首次介绍一位诚实的向导，下一句指回同一个人。We met ___ honest guide. ___ guide helped us.",
+      "hint": "先判断 honest 的起始音，再看是否已提过。",
+      "feedback": "honest 的 h 不发音，开头是元音音素。第二次提到同一位向导用 The。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "a / The",
+        "an / An",
+        "an / The"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.there-be-existence.paired-usage-116",
+      "topic": "english.there-be-existence",
+      "prompt": "哪句可以用 Yes, there is. 回答？",
+      "hint": "找询问是否存在的句型。",
+      "feedback": "Is there 加单数名词构成一般疑问句，另外两句分别问地点和数量。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Where is the library?",
+        "Is there a library nearby?",
+        "How many libraries are there?"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.origin-question-and-speaker.paired-usage-117",
+      "topic": "english.origin-question-and-speaker",
+      "prompt": "访谈答案是 My grandparents came from Peru. 要追问祖父母原来来自哪里，用哪句？",
+      "hint": "来源地和现居地可能不同。",
+      "feedback": "Where ... come from 询问来源。过去时由 did 表示，come 用原形。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Where did your grandparents come from?",
+        "When did your grandparents come here?",
+        "Where do your grandparents live now?"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.travel-option-tradeoff-time-cost-and-change.paired-usage-118",
+      "topic": "english.travel-option-tradeoff-time-cost-and-change",
+      "prompt": "要知道换乘需要多长时间，选哪个问句？",
+      "hint": "想得到的答案是分钟数。",
+      "feedback": "How long 问时长，How much 在这里问费用，Where 问地点。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "How long does the transfer take?",
+        "How much does the transfer cost?",
+        "Where do I change trains?"
+      ],
+      "correct": 0
     }
   ]
 }

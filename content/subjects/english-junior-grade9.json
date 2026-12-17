@@ -154725,6 +154725,36 @@
         "CTM"
       ],
       "correct": 1
+    },
+    {
+      "id": "english.present-perfect-past-anchor.paired-usage-104",
+      "topic": "english.present-perfect-past-anchor",
+      "prompt": "I have ___ my key. 选 lose 的正确形式。",
+      "hint": "看 have 后需要的形式。",
+      "feedback": "现在完成时由 have 加过去分词构成，lose 的过去分词是 lost。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "lost",
+        "lose",
+        "losing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.present-perfect-past-anchor.paired-usage-106",
+      "topic": "english.present-perfect-past-anchor",
+      "prompt": "I saw it yesterday. 改用 I have ___ it before. 应填什么？",
+      "hint": "区分过去式与过去分词。",
+      "feedback": "see 的过去式为 saw，过去分词为 seen。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "saw",
+        "see",
+        "seen"
+      ],
+      "correct": 2
     }
   ]
 }

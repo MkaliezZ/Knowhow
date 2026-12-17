@@ -576320,6 +576320,96 @@
         "印度洋"
       ],
       "correct": 2
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.paired-usage-95",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "prompt": "地图索引中的 UK 对应哪个全称？",
+      "hint": "注意第二个字母。",
+      "feedback": "K 来自 Kingdom，UK 是英国的简称。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The United Kingdom",
+        "The United States",
+        "The United Nations"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.past-regular-vs-irregular.paired-usage-101",
+      "topic": "english.past-regular-vs-irregular",
+      "prompt": "buy 的一般过去式是哪一个？",
+      "hint": "不要直接套用加 ed 的规则。",
+      "feedback": "buy 的过去式和过去分词都是 bought。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "buyed",
+        "buying",
+        "bought"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.past-regular-vs-irregular.paired-usage-102",
+      "topic": "english.past-regular-vs-irregular",
+      "prompt": "改校报中的两处空格。Last year we ___ to Xi’an. This year our coach has ___ there alone.",
+      "hint": "分别看时间和助动词。",
+      "feedback": "last year 对应过去式 went，has 后接过去分词 gone。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "gone / went",
+        "went / gone",
+        "goed / gone"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.timeline-past.paired-usage-103",
+      "topic": "english.timeline-past",
+      "prompt": "行程表写着 Monday: go to the lake。周五回顾本周一，哪句准确？",
+      "hint": "已结束的具体日期用一般过去时。",
+      "feedback": "go 的过去式 went 能独立作谓语，gone 不能单独作过去式。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "We have gone to the lake last Monday.",
+        "We went to the lake on Monday.",
+        "We gone to the lake on Monday."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.joint-or-separate-ownership-in-family-labels.paired-usage-111",
+      "topic": "english.joint-or-separate-ownership-in-family-labels",
+      "prompt": "This is my bag. The bag is ___. 选能独立表示“我的”的词。",
+      "hint": "空格后没有名词。",
+      "feedback": "mine 可以独立表示 my bag，my 通常放在名词前。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "my",
+        "mine",
+        "me"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.inferring-pronoun-reference.paired-usage-112",
+      "topic": "english.inferring-pronoun-reference",
+      "prompt": "校刊写道 Jo herself designed the poster. 删掉 herself 后发生什么变化？",
+      "hint": "找出 designed 的宾语。",
+      "feedback": "宾语是 the poster，herself 强调 Jo 本人。Jo saw herself 中才是动作对象。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "动作失去了宾语",
+        "仍是 Jo 设计，少了亲自完成的强调",
+        "设计者变成别人"
+      ],
+      "correct": 1
     }
   ]
 }
