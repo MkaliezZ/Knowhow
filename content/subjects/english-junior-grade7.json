@@ -576410,6 +576410,36 @@
         "设计者变成别人"
       ],
       "correct": 1
+    },
+    {
+      "id": "english.procedure-sequence-dependencies.paired-context-93",
+      "topic": "english.procedure-sequence-dependencies",
+      "prompt": "社团做书签，油墨干后才能装袋。哪条英文说明能避免同伴把湿书签装袋？",
+      "hint": "判断哪一步必须先完成。",
+      "feedback": "after 引出的油墨干燥先发生，装袋在后。before 会颠倒顺序。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Put it in the bag before the ink dries.",
+        "Put it in the bag after the ink dries.",
+        "Put it in the bag while the ink is still wet."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.notice-and-repair-your-own-english-meaning-error.paired-context-101",
+      "topic": "english.notice-and-repair-your-own-english-meaning-error",
+      "prompt": "你想说“我借入了一本书”，却说 I lent a book. 哪句能纠正借书方向？",
+      "hint": "分清书是拿进来还是借出去。",
+      "feedback": "borrow 表示借入，lend 表示借出。改变数量无法修正方向。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Sorry, I lent two books.",
+        "Sorry, I lost a book.",
+        "Sorry, I borrowed a book."
+      ],
+      "correct": 2
     }
   ]
 }

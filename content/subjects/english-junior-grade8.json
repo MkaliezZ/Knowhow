@@ -90944,7 +90944,7 @@
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/154.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1dcc5207-c993-09a4-09a8-079686747f38&catalogType=tchMaterial&subCatalog=tchMaterial",
           "diagnostic_questions": [
-            "english.irregular-verb-forms-in-three-positions.fltrp8-lower-verb-find-basic",
+            "english.irregular-verb-forms-in-three-positions.paired-context-91",
             "english.irregular-verb-forms-in-three-positions.shanghai54-g9-upper-verb-find-transfer"
           ]
         },
@@ -91559,7 +91559,7 @@
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/155.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1dcc5207-c993-09a4-09a8-079686747f38&catalogType=tchMaterial&subCatalog=tchMaterial",
           "diagnostic_questions": [
-            "english.irregular-verb-forms-in-three-positions.z-appendix3-show",
+            "english.irregular-verb-forms-in-three-positions.paired-context-90",
             "english.irregular-verb-forms-in-three-positions.shanghai54-g9-upper-verb-show-transfer"
           ]
         },
@@ -294188,6 +294188,98 @@
         "Speak"
       ],
       "correct": 0
+    },
+    {
+      "id": "english.irregular-verb-forms-in-three-positions.paired-context-90",
+      "topic": "english.irregular-verb-forms-in-three-positions",
+      "prompt": "The film is ___ every Friday. 选 show 的正确形式，表示影片每周五都被放映。",
+      "hint": "先看影片是放映对象还是执行者。",
+      "feedback": "一般现在时的被动结构是 is 加过去分词，show 的过去分词是 shown。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "shown",
+        "showed",
+        "show"
+      ],
+      "correct": 0,
+      "textbook_only": true
+    },
+    {
+      "id": "english.irregular-verb-forms-in-three-positions.paired-context-91",
+      "topic": "english.irregular-verb-forms-in-three-positions",
+      "prompt": "The keys were ___ yesterday. 选 find 的正确形式表示钥匙昨天被找到了。",
+      "hint": "钥匙是被找到的物品。",
+      "feedback": "were found 表示过去被找到，found 是 find 的过去分词。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "found",
+        "find",
+        "finding"
+      ],
+      "correct": 0,
+      "textbook_only": true
+    },
+    {
+      "id": "english.culture-advice-set-result-urgency-and-exception.paired-context-94",
+      "topic": "english.culture-advice-set-result-urgency-and-exception",
+      "prompt": "寄宿家庭留言 Please call as soon as you arrive, even if it is late. 晚上十点才到，怎样回应最符合留言？",
+      "hint": "分别找出时间要求和让步条件。",
+      "feedback": "as soon as 要求一到就打电话，even if 表明晚到也要这样做。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "I'll wait until tomorrow to call.",
+        "I'll call when I get there tonight.",
+        "I'll call only if I arrive early."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.word-formation-suffix-and-context-fit.paired-context-98",
+      "topic": "english.word-formation-suffix-and-context-fit",
+      "prompt": "词典例句为 She spoke quietly. 要记住 quietly 的构词和用法，哪张词卡准确？",
+      "hint": "看 quietly 在例句中回答什么问题。",
+      "feedback": "quietly 是副词，修饰 spoke，回答怎样说话。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "quiet 加 -ly，表示说话的人",
+        "quiet 加 -ly，说明说话的方式",
+        "quiet 加 -ly，表示说话的地点"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.word-formation-suffix-and-context-fit.paired-context-99",
+      "topic": "english.word-formation-suffix-and-context-fit",
+      "prompt": "看到 light 先猜是“灯”。读到 The bag was light enough for a child to carry. 应改成哪个意思？",
+      "hint": "细读后面关于提包的线索。",
+      "feedback": "孩子能提动这个包，light 在 was 后说明包的重量。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "轻的",
+        "灯",
+        "点燃"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.culture-comparison-scope-and-respectful-clarification.paired-context-103",
+      "topic": "english.culture-comparison-scope-and-respectful-clarification",
+      "prompt": "交流生说 In my family, we share rice cakes at New Year. 怎样理解最准确？",
+      "hint": "看说话人限定了哪些人和时间。",
+      "feedback": "in my family 限定家庭，at New Year 限定时间，不能推广到所有人。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "该国每个家庭都必须吃年糕",
+        "这位同学家过年会分享年糕",
+        "这个家庭每天都吃年糕"
+      ],
+      "correct": 1
     }
   ]
 }

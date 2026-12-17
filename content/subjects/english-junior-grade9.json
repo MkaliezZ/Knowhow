@@ -154755,6 +154755,111 @@
         "seen"
       ],
       "correct": 2
+    },
+    {
+      "id": "english.irregular-verb-variants-by-inflection-slot.paired-context-89",
+      "topic": "english.irregular-verb-variants-by-inflection-slot",
+      "prompt": "英语角要展示截至今天的学习成果。So far we have ___ three songs. 编辑允许英美两种常见拼法，哪些能保留？",
+      "hint": "想一想 have 后所需的动词形式。",
+      "feedback": "so far 把过去的学习和现在联系起来。learned 和 learnt 都可作 learn 的过去分词。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只能用 learn",
+        "learned 和 learnt 都可以",
+        "只能用 learning"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.object-clause-content-statement-or-open-yes-no.paired-context-92",
+      "topic": "english.object-clause-content-statement-or-open-yes-no",
+      "prompt": "If it rains, we will stay inside. 句中的 if 表示什么？",
+      "hint": "判断待在室内要看什么情况。",
+      "feedback": "下雨是留在室内的条件。I wonder if it will rain 中的 if 才表示是否。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "是否，引出待确认的问题",
+        "尽管，表示让步",
+        "如果，提出条件"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.use-a-real-english-exchange-to-resolve-an-information-gap.paired-context-100",
+      "topic": "english.use-a-real-english-exchange-to-resolve-an-information-gap",
+      "prompt": "英语角老师说 Meet at ten. 你听清了时间，还不知道地点。怎样确认并追问？",
+      "hint": "先复述已知信息，再问缺少的部分。",
+      "feedback": "先确认 ten，再用 where 询问集合地点。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Ten o'clock, right? Where shall we meet?",
+        "At school, right? What time shall we meet?",
+        "Ten o'clock, right? Who will come?"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.paired-context-104",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "给初次接触剪纸的外国同学介绍自家的红色窗花。你喜欢它迎接新年的喜庆感。哪句既解释做法，又表达自己的感受？",
+      "hint": "读者需要看懂物件和你的感受。",
+      "feedback": "paper cuttings 和 windows 解释了窗花，I love 引出个人审美，也给不同家庭的习惯留出空间。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "We put red paper cuttings on our windows. I love how festive they look at New Year.",
+        "We put up chuanghua. Everyone knows what that means.",
+        "All families everywhere welcome the new year in exactly this way."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.archaeology-description-compare-hypotheses-and-needed-evidence.paired-context-105",
+      "topic": "english.archaeology-description-compare-hypotheses-and-needed-evidence",
+      "prompt": "展签写 This stone may have been a tool or a decoration. 哪个词表明用途尚未确定？",
+      "hint": "找表达可能性的词。",
+      "feedback": "may 表示推测。要比较两种解释还需查看磨损痕迹等证据。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "stone",
+        "decoration",
+        "may"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.trace-a-short-written-argument-from-claim-to-evidence.paired-context-106",
+      "topic": "english.trace-a-short-written-argument-from-claim-to-evidence",
+      "prompt": "校报主张 Add a shaded bench. 理由是学生因太晒而避开操场。也有人认为是午休太短。哪项调查最能检验遮阴的作用？",
+      "hint": "让两种解释中的一个因素保持不变。",
+      "feedback": "固定午休时长后比较遮阴条件，能减少午休长短对判断的干扰。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "同时延长午休并增加遮阴，只统计改动后的人数",
+        "只记录同学们喜欢什么颜色的长椅",
+        "保持午休时长一致，在天气相似的日子比较同一长椅有无遮阴时的使用人数"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.use-peer-teach-back-to-check-english-understanding.paired-context-109",
+      "topic": "english.use-peer-teach-back-to-check-english-understanding",
+      "prompt": "同伴刚学了 before 和 after。哪种办法能检查他是否听懂动作顺序？",
+      "hint": "检查他能否独立说明先后。",
+      "feedback": "复述并举例能显示他是否理解时间关系，抄写只能看到拼写。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "请他用自己的话解释并举一个新例子",
+        "问一句懂了吗，点头就结束",
+        "让他抄写这两个词各一遍"
+      ],
+      "correct": 0
     }
   ]
 }

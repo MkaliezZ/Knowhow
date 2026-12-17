@@ -620610,6 +620610,96 @@
         "Where do I change trains?"
       ],
       "correct": 0
+    },
+    {
+      "id": "english.give-simple-preference-reason-with-because.paired-context-95",
+      "topic": "english.give-simple-preference-reason-with-because",
+      "prompt": "Mei 说 I like the market because I can talk to the farmers. 从她的角度看，喜欢集市的原因是什么？",
+      "hint": "寻找 because 后的内容。",
+      "feedback": "Mei 说的是交流机会，价格和距离都没有提到。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "可以和农户聊天",
+        "水果价格低",
+        "离家近"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.use-an-english-screen-rule-to-protect-personal-information.paired-context-96",
+      "topic": "english.use-an-english-screen-rule-to-protect-personal-information",
+      "prompt": "展馆屏幕写着 Hide your phone number on any public screen. This also applies to the lobby display. 大厅屏幕上要展示作品，怎样做符合规定？",
+      "hint": "看 any 的范围和 also 加入的对象。",
+      "feedback": "any public screen 覆盖所有公共屏幕，also 明确大厅屏幕也在其中。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只在大厅屏幕上隐藏电话",
+        "除大厅外都隐藏电话",
+        "在大厅和其他公共屏幕上都隐藏电话"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.invite-partner-join-action.paired-context-97",
+      "topic": "english.invite-partner-join-action",
+      "prompt": "想邀请同伴和自己一起画画，应该说哪句？",
+      "hint": "找提出共同行动的说法。",
+      "feedback": "Let's 后接动词原形，表示邀请对方一起做某事。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "I drew a picture.",
+        "Where is my pencil?",
+        "Let's draw together."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.compare-seasonal-perspectives-on-one-event.paired-context-102",
+      "topic": "english.compare-seasonal-perspectives-on-one-event",
+      "prompt": "排练时你觉得院子里太冷，想建议进屋并听听同伴的意见。哪句合适？",
+      "hint": "表达自己的感受，给别人回应机会。",
+      "feedback": "第一人称说明自己觉得冷，再提议并征求意见，避免替大家判断。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "You all hate winter. Go inside now.",
+        "I feel cold outside. Can we go in? What do you think?",
+        "I like the yard. Let's stay outside."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.check-which-english-words-still-need-a-prompt.paired-context-107",
+      "topic": "english.check-which-english-words-still-need-a-prompt",
+      "prompt": "周一看图能说出 kite、boat、train，周五去掉图片后只忘了 boat。要练到不看图也能说，下周怎么安排？",
+      "hint": "把练习重点放在撤掉提示后出错的词上。",
+      "feedback": "boat 仍依赖图片，撤图复测能检查是否记住，也能复查另两个词。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "一直看着图片读三个词，读完就算达标",
+        "重点练 boat，隔天撤图再测三个词",
+        "只练已经能独立说出的 kite 和 train"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.try-two-english-practice-methods-with-matched-checks.paired-context-108",
+      "topic": "english.try-two-english-practice-methods-with-matched-checks",
+      "prompt": "比较两种记词方法，怎样安排测试更公平？",
+      "hint": "除学习方法外，尽量保持其他条件相同。",
+      "feedback": "词的难度、练习时长和测试间隔都可能影响成绩。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "用难度相近的词组，练习时间和测试间隔相同",
+        "第一组练十分钟，第二组练一分钟",
+        "一组马上测，另一组一周后测"
+      ],
+      "correct": 0
     }
   ]
 }

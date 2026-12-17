@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R594 · English in context and learning strategies
+
+Use the R594 graph and practice packs together. Filter question IDs by `paired-context-` for 14 basic and seven transfer exercises on perfect and passive forms, clause relationships, intercultural communication, reasoning and self-assessment. These written items assess comprehension and judgement in context. Listening and speaking require separate evidence. The Grade 9 first-volume verb appendix (Shanghai 5–4 edition) now pairs new textbook-only passive exercises for show and find with the existing transfer items. The shared topic retains its primary Grade 8 placement.
+
+Of 38,655 registered outcome–topic pairs, 718 still lack one mode across English (327), history (249) and biology (142). See `review/outcome-gaps.csv`. This measure does not establish textbook completeness or student mastery.
+
 ## R593 · English place names, verbs and grammar in context
 
 Use the R593 graph and practice packs together. The 16 new basic and 14 transfer questions cover countries and nationalities, geographical names, irregular verbs and questions for interviews and travel. Filter question IDs by `paired-usage-`.
