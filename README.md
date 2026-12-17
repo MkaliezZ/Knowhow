@@ -15,15 +15,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R648
+## 当前进度 · R651
 
-九科图谱收录 **25,822 个知识点**、**151,980 道诊断题**和 **50,658 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、384 道诊断题。
+九科图谱收录 **25,834 个知识点**、**152,006 道诊断题**和 **50,685 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、386 道诊断题。
 
-已登记的九科知识点都有基础题、迁移题、同科关联和跨科路径。仍有 687 条教材目录记录需核对版本及来源，21 条教材原页记录待核。两类清单可能重叠。R648 是开发交接版，尚未完成全版本教材核对和课堂验收。
+已登记的九科知识点都有基础题、迁移题、同科关联和跨科路径。仍有 671 条教材目录记录需核对版本及来源，21 条教材原页记录待核。两类清单可能重叠。R651 是开发交接版，尚未完成全版本教材核对和课堂验收。
 
 ## 开发与交接
 
-- [交接说明](handoff/R648/README.md) · [下载交接 ZIP](https://github.com/MkaliezZ/Knowhow/raw/main/handoff/R648/Knowhow-R648-handoff.zip) · [核验脚本](handoff/R648/verify.py)
+- [交接说明](handoff/R651/README.md) · [下载交接 ZIP](https://github.com/MkaliezZ/Knowhow/raw/main/handoff/R651/Knowhow-R651-handoff.zip) · [核验脚本](handoff/R651/verify.py)
 - [知识点与题目](content/subjects/) · [教材索引](content/textbooks/) · [课标与覆盖记录](content/standards/STATUS.md) · [历次更新](https://github.com/MkaliezZ/Knowhow/blob/212265dec123b6372db0630a0e755917a7ce8a50/README.md)
 - 提交内容时请注明来源、适用年级和题号，并运行 `cargo test --release --locked`。
 

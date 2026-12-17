@@ -773,6 +773,21 @@
             "politics.distinguish-ideas-and-institutional-history.course-b1-1-2-basic",
             "politics.distinguish-ideas-and-institutional-history.course-b1-1-2-transfer"
           ]
+        },
+        {
+          "name": "习近平新时代中国特色社会主义思想学生读本（人民出版社）",
+          "volume": "高中",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第1讲 指导思想",
+          "chapter": "第1讲 · 历史年表中的文献与政治事件",
+          "location": "印刷第 2 页（国家平台第 12 图）。年表并列作品出版、文献发表、革命胜利和会议召开。练习用事件动词区分理论传播和政治实践。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ac2acabd-ec0a-47be-bf73-b7e64a9cf856.t/zh-CN/1787023680641/transcode/image/12.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ac2acabd-ec0a-47be-bf73-b7e64a9cf856&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.distinguish-ideas-and-institutional-history.r651-p2-basic",
+            "politics.distinguish-ideas-and-institutional-history.r651-p2-transfer"
+          ]
         }
       ]
     },
@@ -13901,6 +13916,36 @@
       "hint": "分别用各组总劳动时间作分母，再比较每件耗时。",
       "feedback": "甲组每人时 24 件，每件耗 2.5 人分。乙组每人时 30 件，每件耗 2 人分。乙组单位时间多产 6 件，单件少用 0.5 人分。",
       "transfer": true
+    },
+    {
+      "id": "politics.distinguish-ideas-and-institutional-history.r651-p2-basic",
+      "topic": "politics.distinguish-ideas-and-institutional-history",
+      "transfer": false,
+      "hint": "关注两条材料分别用了什么动词。",
+      "type": "choice",
+      "prompt": "年表列有“1848 年，《共产党宣言》发表”和“1917 年，俄国十月革命胜利”。若按文献传播和政治实践分栏，应怎样放置？",
+      "options": [
+        "两条都属于文献传播，因为都写进了年表。",
+        "前者放入文献传播，后者放入政治实践。",
+        "前者放入政治实践，后者放入文献传播。"
+      ],
+      "correct": 1,
+      "feedback": "发表说明文献问世，革命胜利记载政治实践。年表是记录形式，不能代替对事件性质的判断。"
+    },
+    {
+      "id": "politics.distinguish-ideas-and-institutional-history.r651-p2-transfer",
+      "topic": "politics.distinguish-ideas-and-institutional-history",
+      "transfer": true,
+      "hint": "出版、开会和生效是否一定发生在同一天？",
+      "type": "choice",
+      "prompt": "展览中，一张卡写“某著作于这一年出版”，另一张写“某次会议在这一年召开”。策展人想据此注明一项制度开始实施的日期。还缺什么证据？",
+      "options": [
+        "著作首次印刷的册数与销售地区。",
+        "会议照片中参会者的座次安排。",
+        "明确该制度何时生效的正式文件或实施记录。"
+      ],
+      "correct": 2,
+      "feedback": "著作和会议可以提供历史背景。要把实施日期写入展签，还应找到直接标明生效时间的文件或实施记录。"
     }
   ]
 }
