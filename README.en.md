@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R640 · Chinese practice in grades 3–5
+
+The graph adds 44 links within Chinese and five across subjects. Students mark the full bridge length and the span of one arch on a side view, then match each measurement in the text to its segment.
+
+Pair the R640 graph with R606 practice. Another 47 placements now use five-four exercises throughout both primary routes, covering all registered Chinese placements in grades 1–5. Across nine subjects, 21,878 of 22,064 placements meet this criterion. See `routes/five-four/general-review.csv` for the remaining 52 Chinese placements in grades 6–9 and 134 civics placements.
+
 ## R639 · Chinese practice in grades 1–2
 
 The graph adds 43 links within Chinese and three across subjects. Students count everyone in a jump-rope picture, check the totals for turners and jumpers, then describe each person’s role.
