@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R642 · Civics practice in grades 1–5
+
+The graph adds 46 links within civics and five across subjects. Students check row and column labels to distinguish how many people attended an activity from how many met its learning objectives.
+
+Pair the R642 graph with R606 practice. Another 46 placements now use five-four exercises throughout both primary routes, covering all 524 registered civics placements in grades 1–5. Across nine subjects, 21,976 of 22,064 placements meet this criterion. The remaining unique placement IDs in `routes/five-four/general-review.csv` are all in civics, with 43 in grade 6, 21 in grade 8 and 24 in grade 9.
+
 ## R641 · Chinese practice in grades 6–9
 
 The graph adds 50 links within Chinese and six across subjects. Students use a map legend to locate entrances and exits, then check opening hours to see whether their planned visit will work.
