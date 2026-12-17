@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R584 · Math and English practice mappings
+
+Use the R584 graph with the R582 practice archive. Across 42 math and 14 English outcomes, 98 references to existing exercises were added (58 basic and 40 transfer). Look up exercises and answers by ID in `outcome-questions.csv`.
+
+Compared row by row with R583, `review/outcome-gaps.csv` has 70 fewer math pairs and 28 fewer English pairs. Among 38,655 registered outcome–topic pairs, 661 lack basic practice and 555 lack transfer practice. Practice coverage does not establish student mastery.
+
 ## R583 · History mappings and an itemized review list
 
 Use the R583 graph with R582 practice. Across 58 history outcomes, 215 references to existing questions (167 basic and 48 transfer) reduced single-mode history pairs from 464 to 249.
