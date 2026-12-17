@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R634 · English practice in grades 3–5
+
+The graph adds 62 links within English and eight from Chinese, civics and mathematics. When completing a nature log in English, students record zero if they looked and found nothing. If they did not observe, they use the form’s missing-data marker.
+
+Use the R634 graph with R606 practice. English placements needing general practice fell from 377 to 315, all in grades 6–9. Across nine subjects, 21,470 of 22,064 registered five-four placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 594.
+
 ## R633 · Five-four mathematics practice
 
 The graph adds 50 links within mathematics and seven from civics, English and Chinese. For example, students check an itinerary by adding travel time to the end of one activity and comparing the result with the start of the next.
