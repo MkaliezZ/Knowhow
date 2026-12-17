@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R582 · English appendix practice and coverage across nine subjects
+
+Use the R582 graph and practice archives together. The 25 new basic questions and nine transfer questions cover place names, holidays, cultural terms and must. Match student prompts to teacher answers by ID.
+
+All 4,362 registered outcomes now have both modes. Of 38,655 outcome–topic pairs, 1,529 still have a single mode, including 464 in history, 406 in English and 246 in math. In `outcome-coverage.csv`, compare the topic count with the count of topics with both modes. The scope of registered outcomes is unchanged.
+
 ## R581 · Restored standards mappings
 
 Replace the R577–R580 graph archives with R581. A web index overwrote `outcomes.csv` in those exports. The R572 practice archive remains usable. The exporter now writes the tables separately and checks every standards row after packaging.

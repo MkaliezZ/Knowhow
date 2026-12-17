@@ -154575,6 +154575,156 @@
       "case_sensitive": true,
       "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
       "feedback": "按提示核对词形和大小写。答案为 TCM。"
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.appendix3-pair-315",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "Beijing opera 在节目单上表示哪种艺术？",
+      "hint": "辨认演出形式。",
+      "feedback": "Beijing opera 指京剧，剧院作为场所可用 theatre。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "京剧",
+        "北京的歌剧院",
+        "北京音乐节"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.appendix3-pair-316",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "菜单写 “Beijing roast duck, served with pancakes.” 要把主菜和搭配分栏，哪项正确？",
+      "hint": "看 served with 引出哪部分。",
+      "feedback": "Beijing roast duck 指北京烤鸭，with 后列出搭配。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "主菜薄饼，搭配北京烤鸭",
+        "主菜北京烤鸭，搭配薄饼",
+        "主菜烤鸭薄饼，搭配未说明"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.appendix3-pair-317",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "在菜单 “We ordered hot pot for dinner.” 中 hot pot 是什么？",
+      "hint": "从点餐情境判断。",
+      "feedback": "hot pot 在此是餐食名称。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "发烫的空锅",
+        "热水壶",
+        "火锅"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.appendix3-pair-319",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "“We shared a mooncake.” 中大家分享了什么？",
+      "hint": "关注食物名称。",
+      "feedback": "mooncake 表示月饼，可用 a 表示一个。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "月亮的照片",
+        "中秋节假期",
+        "月饼"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.appendix3-pair-320",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "“This red paper-cut is on the window.” 中 paper-cut 指什么？",
+      "hint": "判断能贴在窗上的物件。",
+      "feedback": "本句 paper-cut 是一件剪纸作品。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "剪纸作品",
+        "剪刀",
+        "裁纸的动作"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.appendix3-pair-321",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "展签写 “A silk qipao made in Shanghai.” 录入“服装类型”和“面料”两栏应怎样填？",
+      "hint": "分别辨认衣物与材质。",
+      "feedback": "qipao 是旗袍，silk 表示面料，Shanghai 表示制作地点。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "丝绸 / 旗袍",
+        "旗袍 / 上海",
+        "旗袍 / 丝绸"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.appendix3-pair-322",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "Spring Festival couplets 指哪种节庆物品？",
+      "hint": "couplets 指成对的联语。",
+      "feedback": "Spring Festival couplets 是春节张贴的春联。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "春联",
+        "春卷",
+        "灯笼"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.appendix3-pair-323",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "小吃摊写 “One spring roll per person. Tea is free.” 两人都按规定领取，应拿什么？",
+      "hint": "结合食物名和 per person。",
+      "feedback": "spring roll 是春卷，每人一根，两人共两根。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "一根春卷",
+        "两根春卷",
+        "两副春联"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.appendix3-pair-324",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "历史展板上的 The Silk Road 指什么？",
+      "hint": "整体识别专名。",
+      "feedback": "The Silk Road 是丝绸之路的英文名称。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "丝绸之路",
+        "一匹丝绸",
+        "丝绸商店"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.cultural-term-gloss-fit-reader-and-known-detail.appendix3-pair-325",
+      "topic": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "prompt": "Traditional Chinese Medicine 的通用英文缩写是哪项？",
+      "hint": "依次取三个词的首字母。",
+      "feedback": "Traditional、Chinese、Medicine 依次给出 T、C、M。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "TMC",
+        "TCM",
+        "CTM"
+      ],
+      "correct": 1
     }
   ]
 }

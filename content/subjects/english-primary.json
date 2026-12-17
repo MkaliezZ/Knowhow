@@ -620040,6 +620040,306 @@
       "case_sensitive": true,
       "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
       "feedback": "World Book 在前，and 连接 Copyright，Day 放在最后。答案为 World Book and Copyright Day。"
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.appendix3-pair-268",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "在 “I live in America.” 中，哪个词是地名？",
+      "hint": "介词 in 后写居住地。",
+      "feedback": "America 在本句指地点，American 可修饰人或事物。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "America",
+        "American",
+        "Americans"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.appendix3-pair-275",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "补全地名和语言名。I live in ___ and speak ___.",
+      "hint": "分别找居住地和语言。",
+      "feedback": "England 指英格兰，English 在 speak 后指英语。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "England / English",
+        "English / England",
+        "England / England"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.appendix3-pair-276",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "“欧洲的一座城市”怎样填？a city in ___",
+      "hint": "in 后需要洲名。",
+      "feedback": "Europe 是洲名，European 可以修饰 city。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "European",
+        "Europeans",
+        "Europe"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.appendix3-pair-280",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "“一位来自意大利的厨师”中 from 后填什么？a cook from ___",
+      "hint": "这里要填国家名。",
+      "feedback": "Italy 指国家，Italian 可修饰 cook。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Italian",
+        "Italy",
+        "Italians"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.appendix3-pair-286",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "哪组依次是“俄罗斯”和“俄语”？",
+      "hint": "国家和语言分开看。",
+      "feedback": "Russia 是国家名，Russian 可指俄语。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Russia / Russian",
+        "Russian / Russia",
+        "Russia / Russia"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.place-names-and-demonyms-by-role.appendix3-pair-287",
+      "topic": "english.place-names-and-demonyms-by-role",
+      "prompt": "“一位新加坡学生”中哪个词可直接表示国籍？a ___ student",
+      "hint": "选国籍形容词。",
+      "feedback": "Singaporean 可修饰 student，Singapore 是地名。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Singaporeans",
+        "Singaporean",
+        "Singaporean's"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.appendix3-pair-294",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "prompt": "校历有 “Children’s Day — 1 June” 和 “Children’s concert — 3 June”。只抄节日名和日期，应选哪项？",
+      "hint": "区分节日和演出。",
+      "feedback": "Day 对应节日，concert 是另一天的演出。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Children’s Day — 3 June",
+        "Children’s concert — 1 June",
+        "Children’s Day — 1 June"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.appendix3-pair-295",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "prompt": "Double Ninth Festival 指哪个节日？",
+      "hint": "关注 Ninth 所指的节名。",
+      "feedback": "Double Ninth Festival 是重阳节，登山是可安排的活动。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "重阳节",
+        "重阳节前的登山活动",
+        "元宵节"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.festival-name-and-activity-english-card.appendix3-pair-296",
+      "topic": "english.festival-name-and-activity-english-card",
+      "prompt": "报道写 “We watched a boat race during the Dragon Boat Festival.” 给节日和活动分别加标签，顺序应是？",
+      "hint": "during 引出节日背景。",
+      "feedback": "观看的是比赛，时间背景是端午节。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "boat race / Dragon Boat Festival",
+        "Dragon Boat Festival / boat race",
+        "Dragon Boat Festival / Dragon Boat Festival"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.appendix3-pair-297",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "prompt": "公告写 “Labour Day: 1 May. School sports day: 6 May.” 英国笔友问劳动节日期，回复哪句？",
+      "hint": "按节名对应日期。",
+      "feedback": "Labour Day 是劳动节，6 日对应校运会。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Labour Day is on 1 May.",
+        "Labour Day is on 6 May.",
+        "Sports day is on 1 May."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.appendix3-pair-298",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "prompt": "Lantern Festival 在节日表中指什么？",
+      "hint": "看名称的中心词。",
+      "feedback": "Festival 表示节日，整组词指元宵节。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "制作灯笼",
+        "元宵节",
+        "赏灯路线"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.appendix3-pair-300",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "prompt": "“National Day parade” 中哪一部分是国庆节的名称？",
+      "hint": "找出修饰游行的完整节日名。",
+      "feedback": "National Day 表示国庆节，parade 指游行。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "parade",
+        "National Day",
+        "Day parade"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.appendix3-pair-302",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "prompt": "中国节日表上的 PLA Day 指什么？",
+      "hint": "PLA 是中国人民解放军的英文缩写。",
+      "feedback": "PLA Day 指建军节，表演需另加活动名称。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "建军节",
+        "建军节文艺演出",
+        "国庆节"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.distinguish-new-year-event-calendar-and-custom.appendix3-pair-303",
+      "topic": "english.distinguish-new-year-event-calendar-and-custom",
+      "prompt": "将“春节”填入英文节日栏，哪项最明确？",
+      "hint": "区分春节和公历元旦。",
+      "feedback": "Spring Festival 指春节，New Year’s Day 通常指元旦。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "New Year’s Day",
+        "spring holiday",
+        "Spring Festival"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.holiday-names-versus-events-in-english-calendars.appendix3-pair-305",
+      "topic": "english.holiday-names-versus-events-in-english-calendars",
+      "prompt": "Tomb-Sweeping Day 在中国节日表中对应哪一项？",
+      "hint": "注意完整名称以 Day 结尾。",
+      "feedback": "Tomb-Sweeping Day 是清明节的英文名称。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "清扫工具",
+        "清明节",
+        "扫墓路线"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.landscape-english-clues-country-and-feature.appendix3-pair-307",
+      "topic": "english.landscape-english-clues-country-and-feature",
+      "prompt": "在 “Mount Huangshan has many peaks.” 中，完整山名是哪项？",
+      "hint": "保留通名和专名。",
+      "feedback": "Mount 表明山岳，Huangshan 指明哪座山。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "many peaks",
+        "Mount Huangshan",
+        "Mount"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.landmark-names-match-place-clue.appendix3-pair-309",
+      "topic": "english.landmark-names-match-place-clue",
+      "prompt": "导游说 “We climbed Mount Taishan and stayed at the Taishan Hotel.” 在路线图的山峰图标旁应写什么？",
+      "hint": "看 climbed 的宾语。",
+      "feedback": "Mount Taishan 是泰山，Hotel 标的是住宿处。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Taishan Hotel",
+        "Mount Taishan",
+        "Mount Taishan Hotel"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.landmark-names-match-place-clue.appendix3-pair-312",
+      "topic": "english.landmark-names-match-place-clue",
+      "prompt": "北京景点词表中 The Palace Museum 对应哪一处？",
+      "hint": "先看 Museum 表示的场所。",
+      "feedback": "The Palace Museum 是故宫博物院的英文名称。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "天安门广场",
+        "颐和园",
+        "故宫博物院"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.landmark-names-match-place-clue.appendix3-pair-314",
+      "topic": "english.landmark-names-match-place-clue",
+      "prompt": "行程单写 “Meet at Tian’anmen Square, then walk to the Palace Museum.” 发集合定位时应选哪里？",
+      "hint": "找 Meet at 后的地点。",
+      "feedback": "Tian’anmen Square 指天安门广场，then 后才是下一站。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "故宫博物院",
+        "天安门广场",
+        "两地之间的步道"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.festival-name-and-activity-english-card.appendix3-pair-318",
+      "topic": "english.festival-name-and-activity-english-card",
+      "prompt": "“the first month of the lunar calendar” 中 lunar calendar 指什么？",
+      "hint": "把月份和历法分开。",
+      "feedback": "这里的 lunar calendar 指农历，first month 表示第一个月。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "活动日程",
+        "农历",
+        "第一个月"
+      ],
+      "correct": 1
     }
   ]
 }

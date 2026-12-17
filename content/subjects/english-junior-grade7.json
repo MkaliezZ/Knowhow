@@ -576275,6 +576275,51 @@
       "case_sensitive": true,
       "hint": "先确定要表达的动作或名称，再检查词序和大小写。",
       "feedback": "按提示核对词形和大小写。答案为 visibility。"
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.appendix3-pair-269",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "prompt": "地图有“洲”和“考察站”两栏。卡片写着 “Our station is on the continent of Antarctica.” 应怎样录入？",
+      "hint": "看 continent of 后面介绍什么。",
+      "feedback": "Antarctica 是南极洲的名称，原句没有给出站名。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "站名填 Antarctica，洲待查",
+        "洲填 Antarctica，站名待查",
+        "两栏都填 Antarctica"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.appendix3-pair-283",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "prompt": "地图索引中，地名“纽约”的标准英文拼写是哪项？",
+      "hint": "注意分词和首字母。",
+      "feedback": "New York 分为两个词，两个首字母都大写。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "York New",
+        "New Yolk",
+        "New York"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.atlas-index-english-place-scope-and-aliases.appendix3-pair-290",
+      "topic": "english.atlas-index-english-place-scope-and-aliases",
+      "prompt": "地图上 The Indian Ocean 指的是哪片海洋？",
+      "hint": "识别 Ocean 前的限定词。",
+      "feedback": "Indian 指明印度洋，另两者分别用 Pacific 和 Atlantic。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "太平洋",
+        "大西洋",
+        "印度洋"
+      ],
+      "correct": 2
     }
   ]
 }
