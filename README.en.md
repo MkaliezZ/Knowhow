@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R596 · Everyday tasks in primary English
+
+Use the R596 graph and practice packs together. Sixteen new items (IDs containing `primary-use-`) and 26 existing exercises close 42 gaps. Students ask about sizes, predict story events from visual and verbal clues, interpret changes to event notices and distinguish preferences from group decisions. The nine-subject bank now holds 151,744 questions.
+
+Of 38,655 registered outcome–topic pairs, 654 still lack one practice mode across English (263), history (249) and biology (142). See `review/outcome-gaps.csv`. Practice coverage does not establish textbook completeness or assess spoken and classroom performance.
+
 ## R595 · English listening evidence
 
 Use the R595 graph and practice packs together. Linking 21 existing audio questions closed 22 gaps (10 basic and 12 transfer). The school book swap announcement supports both topic identification and listening for preparation requirements. The bank remains at 151,728 questions. After extraction, use question IDs in `teacher/英语听力.csv` to locate recordings, transcript sources and explanations.

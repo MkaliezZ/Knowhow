@@ -620700,6 +620700,246 @@
         "一组马上测，另一组一周后测"
       ],
       "correct": 0
+    },
+    {
+      "id": "english.animal-body-part-and-action.primary-use-3",
+      "topic": "english.animal-body-part-and-action",
+      "prompt": "你给动物图册贴标签。图中小鸟展开双翅，箭头只指向其中一只翅膀。旁边的词卡写着 wing、tail、foot，应该贴哪张？",
+      "hint": "看箭头指向飞行时展开的哪个部位。",
+      "feedback": "wing 表示一只翅膀，tail 是尾巴，foot 是脚。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "tail",
+        "wing",
+        "foot"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.garden-sign-symbol-and-action.primary-use-5",
+      "topic": "english.garden-sign-symbol-and-action",
+      "prompt": "花园牌子画着一朵红花，下面写着 Look, but do not pick. 哪条信息需要读文字才知道？",
+      "hint": "分清看图能知道的细节和文字规定的行为。",
+      "feedback": "花的图案提示主题，do not pick 补充了不能摘花的规定。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "只能欣赏，不能摘花",
+        "图案是一朵花",
+        "花是红色的"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.rule-suggest-alternative-and-check-agreement.primary-use-9",
+      "topic": "english.rule-suggest-alternative-and-check-agreement",
+      "prompt": "爷爷说 I need a quiet room. 你和朋友正要在屋里排练歌曲，院子允许唱歌。怎样既照顾爷爷又继续排练？",
+      "hint": "找能改变排练地点的建议。",
+      "feedback": "去院子唱歌能让房间保持安静，也能继续排练。instead 表示改用另一个办法。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Let's sing in the yard instead.",
+        "Let's sing louder in this room.",
+        "Let's stop singing for the whole week."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.thank-apology-response.primary-use-10",
+      "topic": "english.thank-apology-response",
+      "prompt": "奶奶帮你修好了风筝。哪句英语能直接感谢她的帮助？",
+      "hint": "看谁提供了帮助，谁要表达感谢。",
+      "feedback": "Thank you for 后接具体的帮助。You're welcome 是回应别人的感谢。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Thank you for fixing my kite.",
+        "Sorry I broke your kite.",
+        "You're welcome."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.distinguish-dialogue-story-and-notice-purpose.primary-use-11",
+      "topic": "english.distinguish-dialogue-story-and-notice-purpose",
+      "prompt": "店员说 We have blue shirts. 你想买蓝色小码，颜色已经确认。下一句应该怎样追问？",
+      "hint": "找出还缺的尺码信息。",
+      "feedback": "small 询问小码，one 指前面提到的衬衫。重复询问颜色不能确认尺码。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Do you have blue shirts?",
+        "Do you like my shirt?",
+        "Do you have a small one?"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.distinguish-dialogue-story-and-notice-purpose.primary-use-12",
+      "topic": "english.distinguish-dialogue-story-and-notice-purpose",
+      "prompt": "故事标题是 A Lost Hat，插图中帽子挂在树上。开头写着 Ben looks up at the tree. 接下来最值得读下去核对的猜想是哪项？",
+      "hint": "把标题、图中物品和人物视线连起来。",
+      "feedback": "Ben 抬头看的方向有丢失的帽子，发现帽子是有依据的预测，仍需后文确认。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Ben 已经把帽子带回家了",
+        "Ben 可能会发现帽子",
+        "Ben 明天一定会去游泳"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.distinguish-dialogue-story-and-notice-purpose.primary-use-13",
+      "topic": "english.distinguish-dialogue-story-and-notice-purpose",
+      "prompt": "读通知 Art Day, Friday, 3 pm, Room 2. 其中哪一项说明活动地点？",
+      "hint": "找回答 Where 的内容。",
+      "feedback": "Room 2 是地点，Friday 是星期，3 pm 是时刻。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Friday",
+        "Room 2",
+        "3 pm"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.choose-a-next-step-after-success-or-frustration-in-english.primary-use-19",
+      "topic": "english.choose-a-next-step-after-success-or-frustration-in-english",
+      "prompt": "故事写道 Mia forgot her lines and felt upset. She took a breath and tried one short line. 哪一项准确区分了难过的原因和她随后采取的办法？",
+      "hint": "先找 felt upset 前的事件，再找她做了什么。",
+      "feedback": "forgot her lines 是原因，took a breath 和 tried one short line 是调节行动。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "忘了台词，深呼吸后先试一句短的",
+        "因为深呼吸而难过，决定忘掉台词",
+        "因为台词太短而难过，离开了舞台"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.work-and-play-plan-priorities-and-backup.primary-use-20",
+      "topic": "english.work-and-play-plan-priorities-and-backup",
+      "prompt": "任务卡说 Finish your poster before playtime. 海报还差标题就完成了。现在先做什么？",
+      "hint": "找出卡片规定的顺序和还没完成的部分。",
+      "feedback": "before playtime 要求先完成海报，补标题即可。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Play a game.",
+        "Start a new poster.",
+        "Add the title."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.future-plan-time-and-confirmed-conditions.primary-use-21",
+      "topic": "english.future-plan-time-and-confirmed-conditions",
+      "prompt": "出行计划写 We will meet on Sunday at the gate. 大家还没约几点见面。下一步该问什么？",
+      "hint": "区分日期、地点和具体时刻。",
+      "feedback": "Sunday 和 at the gate 已给出日期和地点，What time 才能补上具体时刻。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Which day shall we meet?",
+        "What time shall we meet?",
+        "Where shall we meet?"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.describe-an-action-without-labeling-a-person.primary-use-26",
+      "topic": "english.describe-an-action-without-labeling-a-person",
+      "prompt": "记录写着 Jo found a pen and gave it back to Ben. 哪句只说了记录中能确认的行为？",
+      "hint": "区分看到的动作和猜测的动机。",
+      "feedback": "gave it back 表示归还，记录没有说明 Jo 想得到奖励或让 Ben 难过。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Jo wanted a prize from Ben.",
+        "Jo returned the pen to Ben.",
+        "Jo took the pen to upset Ben."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.write-an-english-saving-tip-for-a-specific-place-and-reader.primary-use-33",
+      "topic": "english.write-an-english-saving-tip-for-a-specific-place-and-reader",
+      "prompt": "编辑收到三条建议。Switch off unused lights. Turn off the fan when you leave. Shut down idle computers. 要写一个概括全部建议的标题，选哪项？",
+      "hint": "找三种动作共同节省的资源。",
+      "feedback": "三条建议都要求停用暂时不需要的电器。只写风扇会遗漏灯和电脑。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "How to Turn Off a Fan",
+        "Buy New Computers for School",
+        "Save Electricity in Our Classroom"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.check-which-outdoor-plan-an-english-forecast-changes.primary-use-34",
+      "topic": "english.check-which-outdoor-plan-an-english-forecast-changes",
+      "prompt": "原活动卡写 Picnic in the park. 更新写 Heavy rain. Meet in the hall instead. 应该去哪里集合？",
+      "hint": "看 instead 前的新地点。",
+      "feedback": "下雨使地点改变，in the hall 是更新后的要求。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "In the park.",
+        "At the pool.",
+        "In the hall."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.travel-journal-event-order-and-personal-response.primary-use-41",
+      "topic": "english.travel-journal-event-order-and-personal-response",
+      "prompt": "游记写 On Friday, Lin visited the lake. Then she walked to the tower. Lin 先去了哪里？",
+      "hint": "找 Then 之前的地点。",
+      "feedback": "先到湖边，随后才步行去塔边。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The lake.",
+        "The tower.",
+        "The station."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.map-scale-label-versus-unscaled-picture-in-english.primary-use-42",
+      "topic": "english.map-scale-label-versus-unscaled-picture-in-english",
+      "prompt": "海报路线图标着博物馆和学校，正文写 Meet at the school gate. 图上两处相距 2 cm。要确定集合点，哪条信息最有用？",
+      "hint": "区分集合要求和地图距离。",
+      "feedback": "正文指定在校门口集合，图上距离和比例尺用于计算路程。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "2 cm",
+        "1 cm stands for 1 km.",
+        "Meet at the school gate."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.group-conversation-keep-proposal-and-agreement-separate.primary-use-47",
+      "topic": "english.group-conversation-keep-proposal-and-agreement-separate",
+      "prompt": "小组讨论海报。Kai 说 Friday might work. Jo 回答 I definitely prefer Saturday. 哪条会议记录最准确？",
+      "hint": "比较 might 和 definitely 的语气。",
+      "feedback": "might 表示可能，definitely prefer 表示明确偏好。两人尚未达成一致。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "两人已一致决定周五",
+        "Kai 坚决反对周六",
+        "Jo 明确偏向周六，Kai 只说周五可能可行"
+      ],
+      "correct": 2
     }
   ]
 }
