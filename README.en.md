@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R630 · Five-four biology practice
+
+The graph adds 37 links within biology and five from geography to biology. Students apply map scale reasoning to blood cell images, converting lengths to micrometres using each image’s scale bar before comparing cell sizes.
+
+Use the R630 graph with R606 practice. Biology placements needing general practice fell from 38 to zero across 184 registered five-four records. Across nine subjects, 21,242 of 22,064 registered placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 822.
+
 ## R629 · Five-four physics practice
 
 The graph adds 49 links within physics, four from chemistry and two each from mathematics and geography. For example, students subtract cumulative distances at two train stations and divide by elapsed time, including intermediate stops, to find average speed.
