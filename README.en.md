@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R629 · Five-four physics practice
+
+The graph adds 49 links within physics, four from chemistry and two each from mathematics and geography. For example, students subtract cumulative distances at two train stations and divide by elapsed time, including intermediate stops, to find average speed.
+
+Use the R629 graph with R606 practice. Physics placements needing general practice fell from 49 to zero across 173 registered five-four records. Across nine subjects, 21,204 of 22,064 registered placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 860.
+
 ## R628 · Five-four geography practice
 
 The graph adds 38 links within geography, three each from mathematics and civics, and two from Chinese. To compare population growth over unequal periods, students check that the figures cover the same area and divide each change by the number of years elapsed.

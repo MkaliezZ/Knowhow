@@ -102987,6 +102987,348 @@
   ],
   "links": [
     {
+      "prerequisite": "physics.suke9-upper-heat-quantity",
+      "unlocks": "physics.suke9-upper-thermal-direction",
+      "strength": "helpful",
+      "reason": "在热传递示意图上先标出两个物体的温度，再从高温物体向低温物体画出净传热方向。"
+    },
+    {
+      "prerequisite": "physics.application-performance-claim",
+      "unlocks": "physics.report-a-saving-estimate-separately-from-follow-up-measurement",
+      "strength": "helpful",
+      "reason": "把节能技术要解决的问题写成可测指标，分别列出预计值和同条件实测值，再用运行记录解释差异。"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-energy-branch",
+      "unlocks": "physics.compare-energy-supply-options-for-the-same-service-and-boundary",
+      "strength": "helpful",
+      "reason": "先在能量分支图中圈定交付给用户的有用输出，统一交付量、统计时段和系统边界后再比较输入。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-inquiry",
+      "unlocks": "physics.suke9-upper-chapter-electricity",
+      "strength": "helpful",
+      "reason": "把家中两盏灯能分别开关的观察改写成可比较的问题，记录不同开关状态下每盏灯的亮灭。"
+    },
+    {
+      "prerequisite": "physics.distinguish-an-atomic-model-from-a-charge-transfer-sketch",
+      "unlocks": "physics.tell-a-brief-charge-transfer-from-a-sustained-current-with-a-source-and-a-closed-path",
+      "strength": "helpful",
+      "reason": "先从摩擦起电模型认清电荷转移，再比较记录中短时偏转和持续读数所对应的电荷移动过程。"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-housing",
+      "unlocks": "physics.decide-whether-to-retain-or-dissipate-static-charge-for-a-purpose",
+      "strength": "helpful",
+      "reason": "在材料剖面中标出能导电的部分与绝缘外层，再检查需要导走静电的部位是否有连续导电路径。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-inquiry",
+      "unlocks": "physics.suke9-upper-control-path",
+      "strength": "helpful",
+      "reason": "把灯为什么不亮改写为开关状态与通路是否完整的问题，沿图从电源一端经过灯泡追到另一端，另查是否有导线绕过灯泡。"
+    },
+    {
+      "prerequisite": "physics.application-performance-claim",
+      "unlocks": "physics.technology-observation-cycle",
+      "strength": "helpful",
+      "reason": "从技术解决的问题追溯所用物理规律，再找新仪器使原来难以观测的现象可被记录的例子，分别标明作用方向。"
+    },
+    {
+      "prerequisite": "physics.application-performance-claim",
+      "unlocks": "physics.jiaoke8-upper-technology",
+      "strength": "helpful",
+      "reason": "先指出机械原来需要怎样的动力，再从蒸汽机带动部件运动的记录中识别有用的机械输出。"
+    },
+    {
+      "prerequisite": "physics.observation-inference-pair",
+      "unlocks": "physics.suke8-lower-shape",
+      "strength": "helpful",
+      "reason": "先描出照片里能直接看见的拱、梁或缆索，再按支撑结构分类，给被遮挡的部分保留待核标记。"
+    },
+    {
+      "prerequisite": "physics.repeat-check-claim",
+      "unlocks": "physics.separate-a-predicted-position-from-a-telescope-observation",
+      "strength": "helpful",
+      "reason": "把预测的天体位置与望远镜首次观测分栏，再用后续多次位置记录检查观测是否持续支持预测。"
+    },
+    {
+      "prerequisite": "physics.state-the-reference-object-before-claiming-an-object-moves-or-stays-still",
+      "unlocks": "physics.jiaoke8-upper-frame",
+      "strength": "helpful",
+      "reason": "分别以路旁树木和行驶中的车辆为参照，比较建筑相对它们的位置在一段时间内是否改变。"
+    },
+    {
+      "prerequisite": "physics.state-the-reference-object-before-claiming-an-object-moves-or-stays-still",
+      "unlocks": "physics.jiaoke8-upper-mechanical",
+      "strength": "helpful",
+      "reason": "固定同一参照物，按先后顺序描出运动轨迹，再看整个轨迹是否沿一条直线，避免只连接首尾两点。"
+    },
+    {
+      "prerequisite": "physics.relative-motion-pair",
+      "unlocks": "physics.jiaoke8-upper-together",
+      "strength": "helpful",
+      "reason": "对同一对物体交换参照，分别记录间距和相对地面固定方向的方位，检查是否只保持了距离。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-speed-ratio",
+      "unlocks": "physics.jiaoke8-upper-race",
+      "strength": "helpful",
+      "reason": "从速度表示单位时间内通过的路程出发，分别判断同时间比赛应比较路程、同路程比赛应比较用时。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-speed-ratio",
+      "unlocks": "physics.convert-motion-units-by-carrying-both-the-distance-and-time-conversions",
+      "strength": "helpful",
+      "reason": "把速度单位拆成路程单位和时间单位，分别换算分子与分母后再比较两个速度。"
+    },
+    {
+      "prerequisite": "physics.align-timing-events-with-distance-markers-when-measuring-average-cart-speed",
+      "unlocks": "physics.recover-the-time-over-a-fixed-distance-by-dividing-by-the-matching-speed",
+      "strength": "helpful",
+      "reason": "先把给定平均速度与对应路段配对，再用同一段的路程除以平均速度求用时，核对时间单位。"
+    },
+    {
+      "prerequisite": "physics.align-timing-events-with-distance-markers-when-measuring-average-cart-speed",
+      "unlocks": "physics.jiaoke8-upper-change",
+      "strength": "helpful",
+      "reason": "将每段路程对准相应的计时区间，比较相等时间内的路程，再用速度表检查哪些区间出现变化。"
+    },
+    {
+      "prerequisite": "physics.align-timing-events-with-distance-markers-when-measuring-average-cart-speed",
+      "unlocks": "physics.jiaoke8-upper-segment",
+      "strength": "helpful",
+      "reason": "标出起点、中点和终点各自对应的时刻，从全程分别扣除前半程的路程和用时，再求后半程平均速度。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-speed-ratio",
+      "unlocks": "physics.compare-motion-graph-steepness-only-on-the-same-distance-and-time-scales",
+      "strength": "helpful",
+      "reason": "从两条路程图线上分别读出同一时间段的路程增量，用增量除以时长，避免用终点纵坐标直接比较快慢。"
+    },
+    {
+      "prerequisite": "physics.align-timing-events-with-distance-markers-when-measuring-average-cart-speed",
+      "unlocks": "physics.sk8u-track-splits",
+      "strength": "helpful",
+      "reason": "把赛道标记与计时时刻逐一对应，在相等时间段内分别用末读数减初读数，比较实际跑过的路程。"
+    },
+    {
+      "prerequisite": "physics.select-a-clock-or-video-timebase-and-compute-the-interval-between-the-same-events",
+      "unlocks": "physics.sk8u-train-table",
+      "strength": "helpful",
+      "reason": "从到达时刻减去出发时刻，保留这段行程中的停站时间，再用对应的累计里程差除以总用时。"
+    },
+    {
+      "prerequisite": "physics.align-timing-events-with-distance-markers-when-measuring-average-cart-speed",
+      "unlocks": "physics.distinguish-a-segment-average-speed-from-a-speed-at-one-moment",
+      "strength": "helpful",
+      "reason": "将整段计时对应的平均速度与终点处的瞬时读数分别标在时间轴上，说明二者各自描述的范围。"
+    },
+    {
+      "prerequisite": "physics.observation-inference-pair",
+      "unlocks": "physics.sound-concept-map",
+      "strength": "helpful",
+      "reason": "把声源的可见振动、接收处听到的声音和对中间传播过程的解释分开，再标明应用利用了哪种声音特性。"
+    },
+    {
+      "prerequisite": "physics.observation-inference-pair",
+      "unlocks": "physics.vibration-indicator",
+      "strength": "helpful",
+      "reason": "先记录轻小物体接触发声体时出现的跳动，再用停止发声后的对照说明这一现象怎样支持振动解释。"
+    },
+    {
+      "prerequisite": "physics.application-performance-claim",
+      "unlocks": "physics.trace-groove-and-stylus-motion-from-stored-shape-to-playback-sound",
+      "strength": "helpful",
+      "reason": "从重放声音的用途反推各部件的任务，依次说明沟槽如何带动唱针以及振动怎样传到发声体。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-inquiry",
+      "unlocks": "physics.sound-medium",
+      "strength": "helpful",
+      "reason": "把声音是否需要介质改成比较问题，在声源条件相同的记录中核对传播路径上物质的变化和接收结果。"
+    },
+    {
+      "prerequisite": "physics.select-a-clock-or-video-timebase-and-compute-the-interval-between-the-same-events",
+      "unlocks": "physics.sound-reflection-delay",
+      "strength": "helpful",
+      "reason": "用收到回声的时刻减去发声时刻，确认声源和接收者同处一地且反射面静止，再用声速乘往返时间的一半求单程距离。"
+    },
+    {
+      "prerequisite": "physics.sk8u-hypothesis-talk",
+      "unlocks": "physics.classify-vibration-events-as-the-source-path-or-receiver-of-a-sound",
+      "strength": "helpful",
+      "reason": "分别标出声源、传播介质和接收处，注明哪些振动能直接看到，哪些需要借助传播模型解释。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-ice",
+      "unlocks": "physics.jiaoke8-upper-frost",
+      "strength": "helpful",
+      "reason": "先区分冰晶、小液滴与不可见的水蒸气，再查水蒸气变成冰晶前是否出现液态阶段。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-kit",
+      "unlocks": "physics.lk54-9a-sensation-reading",
+      "strength": "helpful",
+      "reason": "选用能测温度的仪器复核两次冷热感受，记录相同条件下的示值，检查感觉差异是否对应温度差异。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-cylinder",
+      "unlocks": "physics.explain-a-liquid-in-glass-thermometer-reading-by-thermal-expansion-and-calibration",
+      "strength": "helpful",
+      "reason": "先从液柱位置与刻度对应的读数方法出发，再说明液体体积随温度改变时，经过标定的液柱高度怎样表示温度。"
+    },
+    {
+      "prerequisite": "physics.sk8u-cooling-table",
+      "unlocks": "physics.recognize-solidification-from-cooling-data-and-explain-heat-release-during-a-plateau",
+      "strength": "helpful",
+      "reason": "把时间放在横轴、温度放在纵轴，按记录顺序描点，再查冷却曲线中温度保持不变的区段。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "physics.jiaoke8-upper-eye-level",
+      "strength": "helpful",
+      "reason": "将读数视线偏斜、玻璃泡碰壁等可纠正的问题与正常读数波动分开，先判断哪些记录需要重测。"
+    },
+    {
+      "prerequisite": "physics.lk54-9a-scale-origin",
+      "unlocks": "physics.calculate-sensible-heat-with-the-actual-temperature-change",
+      "strength": "helpful",
+      "reason": "先把初温和末温换到同一温标，作差时消去共同的零点偏移，按比热容单位要求使用相应温差。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-isothermal-melting",
+      "unlocks": "physics.jiaoke8-upper-plateau",
+      "strength": "helpful",
+      "reason": "在加热曲线上标出温度不变而仍吸热的区段，再结合物态记录确认晶体固液共存的起止时刻。"
+    },
+    {
+      "prerequisite": "physics.identify-melting-and-solidification-in-the-stages-of-an-extrusion-print-model",
+      "unlocks": "physics.jiaoke8-upper-softening",
+      "strength": "helpful",
+      "reason": "将材料形态变化与温度记录逐段对应，比较逐渐软化的温度范围和晶体定温熔化的区段。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-isothermal-melting",
+      "unlocks": "physics.sk8u-ice-carton",
+      "strength": "helpful",
+      "reason": "由冰熔化时吸热而温度基本不变，解释冷藏箱中冰水共存时怎样减缓箱内物品升温。"
+    },
+    {
+      "prerequisite": "physics.design-a-single-variable-evaporation-comparison-and-normalize-loss-by-time",
+      "unlocks": "physics.jiaoke8-upper-evaporate",
+      "strength": "helpful",
+      "reason": "从液面面积影响蒸发的记录确认蒸发发生的位置，再对照沸腾时液体内部和表面同时汽化的现象。"
+    },
+    {
+      "prerequisite": "physics.observation-inference-pair",
+      "unlocks": "physics.jiaoke8-upper-boiling",
+      "strength": "helpful",
+      "reason": "把气泡从形成到上升时的变化和对应温度逐段列出，避免仅凭加热初期出现小气泡就断言已经沸腾。"
+    },
+    {
+      "prerequisite": "physics.interpret-atmospheric-pressure-from-a-liquid-column-difference",
+      "unlocks": "physics.boiling-pressure",
+      "strength": "helpful",
+      "reason": "先用气压计液柱高度差判断外界气压的变化，再对照同种液体的沸点记录解释沸腾温度差异。"
+    },
+    {
+      "prerequisite": "physics.evaporation-cooling",
+      "unlocks": "physics.sk8u-reverse-thermal",
+      "strength": "helpful",
+      "reason": "从液态水蒸发吸热出发，把起点和终点对调得到液化，再标出反向变化时的放热方向。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-canal",
+      "unlocks": "physics.jiaoke8-upper-cycle",
+      "strength": "helpful",
+      "reason": "从暗渠减少水面蒸发的实例辨认液态水进入大气的路径，再把植物蒸腾和沿地面流动的径流分别标出。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-mass",
+      "unlocks": "physics.sk8u-water-shares",
+      "strength": "helpful",
+      "reason": "先判断资料描述的是水的多少还是覆盖范围，再分开标出水量占比和面积占比的分母及单位。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-inquiry",
+      "unlocks": "physics.lk54-9a-water-evidence",
+      "strength": "helpful",
+      "reason": "将河段差异改写成同一时段、同一测量方法下的水温或透明度比较，注明单项物理指标不能独自确定污染来源。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-canal",
+      "unlocks": "physics.jiaoke8-upper-saving",
+      "strength": "helpful",
+      "reason": "从暗渠减少蒸发损失的记录判断节水量，再检查流程图中是否有已用过的水重新进入使用环节。"
+    },
+    {
+      "prerequisite": "physics.distinguish-direct-solid-gas-changes-from-liquid-mediated-paths-using-state-evidence",
+      "unlocks": "physics.jiaoke8-upper-arrows",
+      "strength": "helpful",
+      "reason": "先检查固态与气态之间是否经过液态，再按起点和终点逐对核对三种物态之间的六个箭头。"
+    },
+    {
+      "prerequisite": "physics.identify-the-source-of-water-droplets-on-a-cold-surface-using-a-closed-container-control",
+      "unlocks": "physics.compare-covered-and-uncovered-water-loss-using-a-fair-condensation-and-return-model",
+      "strength": "helpful",
+      "reason": "确认盖内液滴的水汽来源，再沿蒸发、凝结和滴回的路线解释带盖容器与敞口容器失水量的差异。"
+    },
+    {
+      "prerequisite": "physics.use-particle-spacing-and-interactions-to-explain-compression-and-shape",
+      "unlocks": "physics.suke8-lower-cohesion",
+      "strength": "helpful",
+      "reason": "从粒子间距和相互作用模型出发，核对分离物体时的受力证据，排除气压差等其他作用后再讨论分子间引力。"
+    },
+    {
+      "prerequisite": "math.sh54-5a-period-increments",
+      "unlocks": "physics.sk8u-train-table",
+      "strength": "helpful",
+      "reason": "先用到站与出发站的累计里程之差求路程，再除以对应的实际经历时间，核对两次作差的起止站一致。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-ticks",
+      "unlocks": "physics.compare-motion-graph-steepness-only-on-the-same-distance-and-time-scales",
+      "strength": "helpful",
+      "reason": "分别由横轴、纵轴上的相邻标值算出每格的时间和路程，再比较相同时间跨度内两条图线的路程增量。"
+    },
+    {
+      "prerequisite": "chemistry.check-the-denominators-of-ocean-surface-coverage-and-earth-water-storage",
+      "unlocks": "physics.sk8u-water-shares",
+      "strength": "helpful",
+      "reason": "用海洋面积占地表面积的例子辨认面积分母，再将淡水体积与全球水总体积相比，区分两类百分数。"
+    },
+    {
+      "prerequisite": "chemistry.limit-a-water-quality-summary-to-the-independently-recorded-indicators",
+      "unlocks": "physics.lk54-9a-water-evidence",
+      "strength": "helpful",
+      "reason": "将水质表中的指标与河段观察记录逐项对齐，只用地点、时段和单位可比的记录说明相应变化。"
+    },
+    {
+      "prerequisite": "geography.reclaimed-water",
+      "unlocks": "physics.jiaoke8-upper-saving",
+      "strength": "helpful",
+      "reason": "从再生水用途追踪水是否再次使用，再核算它替代的自来水量，避免把全部回用水量直接当成节水量。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-phase-change-from-decomposition-in-water-records",
+      "unlocks": "physics.jiaoke8-upper-arrows",
+      "strength": "helpful",
+      "reason": "先核对水分子在变化前后是否保持原有身份，再用物态变化箭头描述状态改变，排除水分解的情形。"
+    },
+    {
+      "prerequisite": "chemistry.reconcile-regional-water-reallocation-without-counting-the-same-volume-twice",
+      "unlocks": "physics.compare-covered-and-uncovered-water-loss-using-a-fair-condensation-and-return-model",
+      "strength": "helpful",
+      "reason": "把容器和盖子看作同一个系统，分开记录内部回流和穿过边界散失的水，解释液滴回落为什么不算外界补水。"
+    },
+    {
+      "prerequisite": "geography.loess-water",
+      "unlocks": "physics.compare-energy-supply-options-for-the-same-service-and-boundary",
+      "strength": "helpful",
+      "reason": "把节水农业比较中固定面积与时段的做法迁移到能源评价，明确各方案为同一任务交付的有用能量再比较消耗。"
+    },
+    {
       "prerequisite": "physics.jiaoke8-upper-kit",
       "unlocks": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
       "strength": "helpful",
