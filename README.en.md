@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R625 · Measurement in physics using mathematics
+
+The graph adds 35 links within physics and eight from mathematics to physics. Students plot the measured density range and candidate materials’ density ranges on one number line. If several materials overlap the measured range, identifying the material requires further evidence.
+
+Use the R625 graph with R606 practice. Physics placements needing general practice fell from 96 to 49. Across nine subjects, 21,030 of 22,064 registered five-four placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 1,034.
+
 ## R624 · Applying mathematics in geography and physics
 
 The graph adds 24 links within mathematics, two to geography and seven to physics. Students plot elevations against a common datum and take the absolute difference to find relative height. They also use a group weighing to explain why the mean mass may differ from the mass of a particular item.

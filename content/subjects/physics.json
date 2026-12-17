@@ -102987,6 +102987,264 @@
   ],
   "links": [
     {
+      "prerequisite": "physics.jiaoke8-upper-kit",
+      "unlocks": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
+      "strength": "helpful",
+      "reason": "先确定要测的是长度，排除测质量或温度的仪器，再按待测物的尺寸和形状选择合适的尺。"
+    },
+    {
+      "prerequisite": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
+      "unlocks": "physics.sk8u-ruler-edge",
+      "strength": "helpful",
+      "reason": "确认毫米尺的分度值后，分别读出起点和终点并估读到下一位，再把两次读数相减。"
+    },
+    {
+      "prerequisite": "physics.select-a-clock-or-video-timebase-and-compute-the-interval-between-the-same-events",
+      "unlocks": "physics.sk8u-swing-period",
+      "strength": "helpful",
+      "reason": "选定同一位置且运动方向相同的两次经过作为整周期的边界，用一段总时长除以其中完整往返的次数。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-two-heating-paths",
+      "unlocks": "physics.suke9-upper-heat-quantity",
+      "strength": "helpful",
+      "reason": "对照摩擦升温和接触热物体升温，指出哪一段能量因温差而传递，再用热量描述这段传递的多少。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-isothermal-melting",
+      "unlocks": "physics.infer-heat-capacity-from-matched-heating-and-temperature-time-curves",
+      "strength": "helpful",
+      "reason": "先排除发生物态变化的区段，再在质量相同、有效加热功率相同的条件下比较等时升温幅度。"
+    },
+    {
+      "prerequisite": "physics.separate-average-particle-motion-from-total-internal-energy",
+      "unlocks": "physics.suke9-upper-specific-heat-unit",
+      "strength": "helpful",
+      "reason": "区分样品的质量和温度变化后，分别把质量折算到一千克、温升折算到一摄氏度，说明比热容的两个单位条件。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-isothermal-melting",
+      "unlocks": "physics.calculate-sensible-heat-with-the-actual-temperature-change",
+      "strength": "helpful",
+      "reason": "从温度记录中选出物态不变的区段，核对初温和末温，再按比热容近似不变的条件计算吸热量或放热量。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-inquiry",
+      "unlocks": "physics.application-performance-claim",
+      "strength": "helpful",
+      "reason": "把技术改进的目标写成可记录的比较问题，再用相同任务和相同单位下的前后数据说明改进效果。"
+    },
+    {
+      "prerequisite": "physics.repeat-check-claim",
+      "unlocks": "physics.compare-complete-swing-times-before-extending-a-pendulum-observation",
+      "strength": "helpful",
+      "reason": "先用同一摆复测相同次数完整往返的用时，再说明这些记录是否足以判断其他摆的运动情况。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-mass",
+      "unlocks": "physics.suke8-lower-clips",
+      "strength": "helpful",
+      "reason": "先明确质量描述的是样品所含物质的多少，再把一组物件的总质量与单枚平均质量分开记录。"
+    },
+    {
+      "prerequisite": "physics.normalize-mixed-mass-units-before-checking-an-estimate",
+      "unlocks": "physics.suke8-lower-clips",
+      "strength": "helpful",
+      "reason": "先把估计值和实测值换成相同质量单位，再用成组称量所得的平均值核对单枚质量的估计。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-beam",
+      "unlocks": "physics.suke8-lower-clips",
+      "strength": "helpful",
+      "reason": "把砝码总质量与游码示值相加得到整组读数，再扣除容器质量并除以件数。"
+    },
+    {
+      "prerequisite": "physics.separate-a-scales-gross-load-limit-from-its-net-display",
+      "unlocks": "physics.suke8-lower-clips",
+      "strength": "helpful",
+      "reason": "确认秤是否已经去皮，再决定是否还需减去容器质量，避免求单枚平均质量时重复扣除。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-inquiry",
+      "unlocks": "physics.material-mass-control",
+      "strength": "helpful",
+      "reason": "把哪种材料更轻改写成相同体积下哪份样品质量更小，标明固定量和待测量。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-inquiry",
+      "unlocks": "physics.pair-one-materials-different-volumes-before-testing-proportional-mass",
+      "strength": "helpful",
+      "reason": "选取同一种均匀材料的不同体积样品，分别记录体积和质量，用对应的倍数关系检验猜想。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-ratio",
+      "unlocks": "physics.predict-hydrostatic-pressure-from-vertical-depth-and-liquid-density",
+      "strength": "helpful",
+      "reason": "由质量和体积求出液体密度，统一各组单位后，再在相同深度和液面气压下比较液体压强。"
+    },
+    {
+      "prerequisite": "physics.read-density-tables-with-the-given-temperature-and-pressure",
+      "unlocks": "physics.predict-hydrostatic-pressure-from-vertical-depth-and-liquid-density",
+      "strength": "helpful",
+      "reason": "查表时先核对液体所处的温度和压强，再选用相应密度比较同一深度处的静水压强。"
+    },
+    {
+      "prerequisite": "physics.identify-the-density-maximum-in-water-cooling-data",
+      "unlocks": "physics.predict-hydrostatic-pressure-from-vertical-depth-and-liquid-density",
+      "strength": "helpful",
+      "reason": "从同一份水的体积最小处确定密度最大时的温度，再推断相同深度下水柱产生的压强怎样变化。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "physics.suke8-lower-identify",
+      "strength": "helpful",
+      "reason": "先排除可纠正的读数错误，再用合理的测量范围筛选与样品密度相容的材料。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-halve",
+      "unlocks": "physics.predict-hydrostatic-pressure-from-vertical-depth-and-liquid-density",
+      "strength": "helpful",
+      "reason": "取走部分均匀液体后，先判断密度是否改变，再看固定探头到新液面的深度怎样变化，分别解释两项影响。"
+    },
+    {
+      "prerequisite": "physics.observation-inference-pair",
+      "unlocks": "physics.jiaoke8-upper-identify",
+      "strength": "helpful",
+      "reason": "把测得的密度值和对材料名称的推断分栏，若多个候选的密度都相符，就保留这些可能性。"
+    },
+    {
+      "prerequisite": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
+      "unlocks": "physics.jiaoke8-upper-cylinder",
+      "strength": "helpful",
+      "reason": "从尺上辨认分度值的方法迁移到量筒，数清两个标值间的间隔，再按量筒单位读液面位置。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "physics.suke8-lower-rise",
+      "strength": "helpful",
+      "reason": "核对两次读数时的视线、石块浸没情况和气泡，再用液面示数之差求石块体积。"
+    },
+    {
+      "prerequisite": "physics.sk8u-hypothesis-talk",
+      "unlocks": "physics.interpret-a-repeatable-density-discrepancy-between-sources",
+      "strength": "helpful",
+      "reason": "把多次测得的密度差写在观察栏，把成分不同等可能原因写在猜想栏，并提出能区分这些解释的检查。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "physics.measure-liquid-density-by-matching-transferred-volume-with-a-before-after-mass-difference",
+      "strength": "helpful",
+      "reason": "检查倒出时有无洒漏，确保称量减少的质量与量筒接收的液体对应，再用两者求密度。"
+    },
+    {
+      "prerequisite": "physics.choose-a-pressure-control-when-both-force-and-area-change",
+      "unlocks": "physics.check-the-validity-of-a-friction-area-comparison",
+      "strength": "helpful",
+      "reason": "先分别列出压力和接触面积变化的倍率，再判断两组记录能否单独说明面积对压强的影响。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-pad",
+      "unlocks": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "strength": "helpful",
+      "reason": "将压力折算到单位面积后，核对参与计算的是垂直接触面的力和实际接触面积。"
+    },
+    {
+      "prerequisite": "physics.compare-liquid-pressure-at-equal-depth-in-different-directions",
+      "unlocks": "physics.estimate-deep-water-force-from-patch",
+      "strength": "helpful",
+      "reason": "在同一静止液体中确认水平面各小块深度相同，再由相同压强按面积比例推算整块所受压力。"
+    },
+    {
+      "prerequisite": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "unlocks": "physics.suke8-lower-speed-ratio",
+      "strength": "helpful",
+      "reason": "把压力除以受力面积和路程除以时间并排写出，分别说清单位面积和单位时间对应的物理量。"
+    },
+    {
+      "prerequisite": "physics.distinguish-diffusion-from-bulk-flow-with-a-tracer-control",
+      "unlocks": "physics.distinguish-three-heat-transfer-mechanisms-by-the-presence-of-matter-and-bulk-motion",
+      "strength": "helpful",
+      "reason": "先看流体是否发生整体运动，再结合是否有介质和能量传递方式，判断主要的传热途径。"
+    },
+    {
+      "prerequisite": "physics.separate-average-particle-motion-from-total-internal-energy",
+      "unlocks": "physics.separate-heat-buffer-material-comparison-from-local-weather-claims",
+      "strength": "helpful",
+      "reason": "先区分温度和内能，再限定水和对照物质量相同、吸热相同且物态不变，比较各自的温升。"
+    },
+    {
+      "prerequisite": "physics.trace-work-and-heat-across-the-same-system-boundary",
+      "unlocks": "physics.suke9-upper-cooling-medium",
+      "strength": "helpful",
+      "reason": "以冷却液为研究对象，分清它从热源吸收的能量和其他能量交换，再比较相同工况下带走的热量。"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-energy-branch",
+      "unlocks": "physics.compute-heat-engine-efficiency-for-the-same-system-and-load",
+      "strength": "helpful",
+      "reason": "从能量分支图找到有用机械功和燃料输入能量，核对两者属于同一时段，再计算热机效率。"
+    },
+    {
+      "prerequisite": "physics.recognize-four-stroke-engine-phases-from-valves-and-piston-motion",
+      "unlocks": "physics.suke9-upper-cycle-count",
+      "strength": "helpful",
+      "reason": "根据进气、压缩、做功和排气的次序划出完整循环，再按每四个冲程一组统计循环次数。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-engine-use",
+      "unlocks": "physics.compare-vehicle-energy-paths-by-their-final-converter",
+      "strength": "helpful",
+      "reason": "从车轮沿动力链向前追溯，找到最后提供机械输出的部件，再区分热机驱动与电动机驱动。"
+    },
+    {
+      "prerequisite": "math.pair-an-instrument-and-unit-with-a-display-measurement",
+      "unlocks": "physics.jiaoke8-upper-kit",
+      "strength": "helpful",
+      "reason": "先把待测对象和单位配对，再用仪器刻度上的单位检查是否选对了测量工具。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-separation",
+      "unlocks": "physics.sk8u-ruler-edge",
+      "strength": "helpful",
+      "reason": "将尺上两端的读数看作数轴上的位置，用差的绝对值求长度，检查起点没有对零时是否仍得出同样的结果。"
+    },
+    {
+      "prerequisite": "math.sh54-5a-period-increments",
+      "unlocks": "physics.sk8u-swing-period",
+      "strength": "helpful",
+      "reason": "把首末两次计时记录之差作为总用时，数清其中完整往返的间隔数，避免把起点记录也算作一次摆动。"
+    },
+    {
+      "prerequisite": "math.compute-measurement-ratios-or-products-in-scientific-notation",
+      "unlocks": "physics.suke8-lower-ratio",
+      "strength": "helpful",
+      "reason": "将质量与体积都写成约定单位下的科学记数法，分别处理系数和十的幂，并把商的单位写成质量单位除以体积单位。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-overlap",
+      "unlocks": "physics.suke8-lower-identify",
+      "strength": "helpful",
+      "reason": "在同一数轴上画出测量范围和各材料的密度范围，只保留与测量范围有公共点的候选。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-ticks",
+      "unlocks": "physics.jiaoke8-upper-cylinder",
+      "strength": "helpful",
+      "reason": "用相邻标值之差除以中间的等长间隔数，求出量筒每小格代表的毫升数，再读液面示值。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-quotient-unit",
+      "unlocks": "physics.suke8-lower-speed-ratio",
+      "strength": "helpful",
+      "reason": "在两个除法式旁分别写出每秒通过的距离和每平方米承受的压力，用商的单位区分速度和压强。"
+    },
+    {
+      "prerequisite": "math.sh54-2b-name-quotient-and-remainder",
+      "unlocks": "physics.suke9-upper-cycle-count",
+      "strength": "helpful",
+      "reason": "从进气冲程开始计数，将冲程总数除以四，商表示完整循环数，余数表示下一循环已经完成的冲程数。"
+    },
+    {
       "prerequisite": "biology.trace-several-sources-of-water-vapor-in-a-diagram-without-inventing-shares",
       "unlocks": "physics.jiaoke8-upper-droplets",
       "strength": "helpful",
