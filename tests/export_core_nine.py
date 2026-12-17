@@ -1200,13 +1200,15 @@ def english_six_activities(table, selected):
         task = transfer[key]
         peer = task['peer']
         ref = selected[peer]
+        # A transfer activity can follow a prerequisite or revisit it in reverse.
+        reason = edges.get((peer, key)) or edges.get((key, peer))
         if (t[peer]['subject'] == '英语' or max(t[peer]['grade'], ref[3]) > 6
-                or not edges.get((peer, key)) or not all(ref[8:10])
+                or not reason or not all(ref[8:10])
                 or not all(task[k].strip() for k in ('prompt', 'model', 'rubric'))):
             raise ValueError(f'Invalid grade six transfer task for {key}')
         follow.append([code, card['material'], task['prompt'], ''])
         note = '原创跨科练习，非教材原页题。' + ('英语仅用卡片词库，不调用高年级题。' if later else '')
-        guide.append([code, key, ref[1], peer, ref[2], edges[peer, key], task['model'],
+        guide.append([code, key, ref[1], peer, ref[2], reason, task['model'],
                       task['rubric'], ref[3], *ref[8:10], note])
         teacher.append([code, key, t[key]['title'], card['model'], card['rubric'],
                         '新版原页待核' if key in pending else '独立活动',

@@ -2,6 +2,14 @@
 
 [简体中文](README.md) · English
 
+## R644 · Five-four routes across nine subjects
+
+The last 45 civics placements in grades 8–9 now have dedicated routes. This update adds 45 links within civics and six across subjects. It also corrects the direction of 112 supporting links by registered topic grade while preserving textbook placement grades.
+
+Pair the R644 graph with R606 practice. All 22,064 registered five-four placements use five-four exercises throughout both primary routes. The file `routes/five-four/general-review.csv` contains only the header. Optional shortcuts may still use general exercises. History follows the Gaogezhuang school schedule.
+
+All 25,822 registered topics across nine subjects have basic and transfer exercises, a same-subject link and a cross-subject path. This audit does not establish exhaustive coverage of every textbook edition or source page.
+
 ## R643 · Grade 6 civics practice
 
 The graph adds 43 links within civics and seven across subjects. Students identify the whole in a fraction, then check chart titles and notes to determine which people or cases form the denominator of each percentage.

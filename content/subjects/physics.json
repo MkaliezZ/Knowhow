@@ -103197,8 +103197,8 @@
       "reason": "先把初温和末温换到同一温标，作差时消去共同的零点偏移，按比热容单位要求使用相应温差。"
     },
     {
-      "prerequisite": "physics.suke9-upper-isothermal-melting",
-      "unlocks": "physics.jiaoke8-upper-plateau",
+      "prerequisite": "physics.jiaoke8-upper-plateau",
+      "unlocks": "physics.suke9-upper-isothermal-melting",
       "strength": "helpful",
       "reason": "在加热曲线上标出温度不变而仍吸热的区段，再结合物态记录确认晶体固液共存的起止时刻。"
     },
@@ -103209,8 +103209,8 @@
       "reason": "将材料形态变化与温度记录逐段对应，比较逐渐软化的温度范围和晶体定温熔化的区段。"
     },
     {
-      "prerequisite": "physics.suke9-upper-isothermal-melting",
-      "unlocks": "physics.sk8u-ice-carton",
+      "prerequisite": "physics.sk8u-ice-carton",
+      "unlocks": "physics.suke9-upper-isothermal-melting",
       "strength": "helpful",
       "reason": "由冰熔化时吸热而温度基本不变，解释冷藏箱中冰水共存时怎样减缓箱内物品升温。"
     },
@@ -103275,8 +103275,8 @@
       "reason": "确认盖内液滴的水汽来源，再沿蒸发、凝结和滴回的路线解释带盖容器与敞口容器失水量的差异。"
     },
     {
-      "prerequisite": "physics.use-particle-spacing-and-interactions-to-explain-compression-and-shape",
-      "unlocks": "physics.suke8-lower-cohesion",
+      "prerequisite": "physics.suke8-lower-cohesion",
+      "unlocks": "physics.use-particle-spacing-and-interactions-to-explain-compression-and-shape",
       "strength": "helpful",
       "reason": "从粒子间距和相互作用模型出发，核对分离物体时的受力证据，排除气压差等其他作用后再讨论分子间引力。"
     },
@@ -103293,8 +103293,8 @@
       "reason": "分别由横轴、纵轴上的相邻标值算出每格的时间和路程，再比较相同时间跨度内两条图线的路程增量。"
     },
     {
-      "prerequisite": "chemistry.check-the-denominators-of-ocean-surface-coverage-and-earth-water-storage",
-      "unlocks": "physics.sk8u-water-shares",
+      "prerequisite": "physics.sk8u-water-shares",
+      "unlocks": "chemistry.check-the-denominators-of-ocean-surface-coverage-and-earth-water-storage",
       "strength": "helpful",
       "reason": "用海洋面积占地表面积的例子辨认面积分母，再将淡水体积与全球水总体积相比，区分两类百分数。"
     },
@@ -103311,14 +103311,14 @@
       "reason": "从再生水用途追踪水是否再次使用，再核算它替代的自来水量，避免把全部回用水量直接当成节水量。"
     },
     {
-      "prerequisite": "chemistry.distinguish-phase-change-from-decomposition-in-water-records",
-      "unlocks": "physics.jiaoke8-upper-arrows",
+      "prerequisite": "physics.jiaoke8-upper-arrows",
+      "unlocks": "chemistry.distinguish-phase-change-from-decomposition-in-water-records",
       "strength": "helpful",
       "reason": "先核对水分子在变化前后是否保持原有身份，再用物态变化箭头描述状态改变，排除水分解的情形。"
     },
     {
-      "prerequisite": "chemistry.reconcile-regional-water-reallocation-without-counting-the-same-volume-twice",
-      "unlocks": "physics.compare-covered-and-uncovered-water-loss-using-a-fair-condensation-and-return-model",
+      "prerequisite": "physics.compare-covered-and-uncovered-water-loss-using-a-fair-condensation-and-return-model",
+      "unlocks": "chemistry.reconcile-regional-water-reallocation-without-counting-the-same-volume-twice",
       "strength": "helpful",
       "reason": "把容器和盖子看作同一个系统，分开记录内部回流和穿过边界散失的水，解释液滴回落为什么不算外界补水。"
     },
