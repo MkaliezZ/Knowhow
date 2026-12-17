@@ -1295,6 +1295,7 @@ def support_index(table, observations, readings, paths, selected):
 
 def outcome_coverage():
     counts = collections.defaultdict(collections.Counter)
+    gaps = [['条目标识', '学科', '章节', '学习要求', '知识点编号', '知识点', '缺少练习', '基础题数', '迁移题数']]
     for outcome, key, qid, _ in details[1:]:
         counts[outcome, key][diagnostic_modes[qid]] += 1
     rows = [['条目标识', '学科', '课标来源', '章节', '学习要求', '知识点数', '基础题数',
@@ -1310,11 +1311,15 @@ def outcome_coverage():
                 raise ValueError(f'Question count mismatch: {outcome} / {row[4]}')
             total.update(modes)
             both += int(bool(modes[False] and modes[True]))
+            for mode, label in ((False, '基础'), (True, '迁移')):
+                if not modes[mode]:
+                    gaps.append([outcome, t[row[4]]['subject'], section, text, row[4], row[5],
+                                 label, modes[False], modes[True]])
         rows.append([outcome, t[first]['subject'], code, section, text, len(entries),
                      total[False], total[True], both])
     if counts:
         raise ValueError('Unmatched outcome questions')
-    return rows
+    return rows, gaps
 
 
 def web_section_tables(table, pairs):
@@ -1408,7 +1413,9 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     table('supplementary-pages.csv', pages)
     table('evidence-review.csv', evidence)
     table('outcomes.csv', outcome_rows)
-    table('outcome-coverage.csv', outcome_coverage())
+    coverage, gaps = outcome_coverage()
+    table('outcome-coverage.csv', coverage)
+    table('review/outcome-gaps.csv', gaps)
     table('outcome-questions.csv', details)
     table('outcome-pages.csv', page_rows)
     table('grade-coverage.csv', grade_rows)

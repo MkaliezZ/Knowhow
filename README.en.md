@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R583 · History mappings and an itemized review list
+
+Use the R583 graph with R582 practice. Across 58 history outcomes, 215 references to existing questions (167 basic and 48 transfer) reduced single-mode history pairs from 464 to 249.
+
+Filter `review/outcome-gaps.csv` by subject, section or missing mode. Of 38,655 registered outcome–topic pairs, 719 lack basic practice and 595 lack transfer practice. Source checks verify question IDs and modes. Instructional alignment still needs teacher review.
+
 ## R582 · English appendix practice and coverage across nine subjects
 
 Use the R582 graph and practice archives together. The 25 new basic questions and nine transfer questions cover place names, holidays, cultural terms and must. Match student prompts to teacher answers by ID.
