@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R610 · From word riddles to Sudoku
+
+Pair the R610 graph with R606 practice. Eleven new links include checking each clue in a riddle and ruling out conflicting cells in Sudoku. Compared with R609, 24 starts have shorter routes in `routes/by-grade.csv`, with five five-step starts remaining out of the previous 16. The nine subjects have 49,046 links.
+
+Of 21 open entries in `review/textbooks.csv`, 20 concern the new PEP English grade 6 second volume for learners starting in grade 3. Pilot materials do not establish textbook pages. Another 69 web references remain in `review/web.csv`. These counts cover registered review items only.
+
 ## R609 · Comparing negative numbers in a weather table
 
 Pair the R609 graph with R606 practice. Sixteen new links include matching months and units in an English weather table before comparing −2°C and −8°C. Compared with R608, 33 starts have shorter paths in `routes/by-grade.csv`, including 16 that went from five steps to one. Sixteen five-step starts remain. The nine subjects now have 49,035 links.

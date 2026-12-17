@@ -258153,6 +258153,48 @@
   ],
   "links": [
     {
+      "prerequisite": "chinese.test-a-character-riddle-against-all-its-clues",
+      "unlocks": "math.locate-the-only-cell-available-for-a-particular-digit",
+      "strength": "helpful",
+      "reason": "猜字谜要让谜底同时符合几条线索。固定要填的数字后，对这一行的每个空格逐一检查所在列和小宫，排除冲突的格子，若只剩一格就能确定位置。"
+    },
+    {
+      "prerequisite": "chinese.match-a-paired-word-to-its-situation",
+      "unlocks": "math.sh54-2a-follow-changing-references",
+      "strength": "helpful",
+      "reason": "“多”和“少”要对着同一对人物来读。把“小林比小青多两张”换说成“小青比小林少两张”，再看下一句是拿谁作比较，避免把每个人都跟第一人比。"
+    },
+    {
+      "prerequisite": "chinese.change-play-words-when-the-number-of-players-changes",
+      "unlocks": "math.sh54-2b-zero-divided-by-positive",
+      "strength": "helpful",
+      "reason": "先把游戏规则中的参加人数和每人分得的卡片数分开。三人平分一盒已经用完的卡片，每人分到零张，因为三份零张合起来仍是零张，参加人数却不是零。"
+    },
+    {
+      "prerequisite": "chinese.chronological-connectors",
+      "unlocks": "math.bnu-three-lower-leaf-thread",
+      "strength": "helpful",
+      "reason": "用“先、再、最后”复述测量过程。先在叶缘定起点，再让不易伸长的软线沿叶缘绕回起点并做标记，最后拉直量两标记间的长度。若贴边前就拉直，量到的就不是曲线长度。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.compose-two-stage-input-rule",
+      "strength": "helpful",
+      "reason": "在标有直线路段的地图上，先把这段路的图上厘米数按比例尺换成实际距离。若下一步用每小时行驶的千米数求时间，就把上一步换成千米的结果代入路程除以速度的式子，不能直接代入图上厘米数。"
+    },
+    {
+      "prerequisite": "physics.preserve-terminal-connections-when-abstracting-a-circuit-picture",
+      "unlocks": "math.bnu-r2-solid-frame-joints",
+      "strength": "helpful",
+      "reason": "把实物连接画成电路图时，几段导线可以接在同一个接点。数立体线框时也要区分每根杆的两个端点和实际接头，例如三根杆共用一处接头，那里有三个杆端却只有一个接头。"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-network",
+      "unlocks": "math.bnu-r2-solid-honeycomb",
+      "strength": "helpful",
+      "reason": "在用正六边形表示小区的蜂窝覆盖示意图上选一片连通且没有空洞的区域，先标出相邻两格共用的边。逐格数边会把每条共边数两次，所以求外围边数时，要从各格边数之和中扣掉两倍的共边数。"
+    },
+    {
       "prerequisite": "english.farm-observation-chart-keep-conditions",
       "unlocks": "math.bnu-four-lower-plot-order",
       "strength": "helpful",
