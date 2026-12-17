@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R631 · English listening, reading and cross-subject practice
+
+The graph adds 38 links within English, three from Chinese and one each from mathematics and civics. For example, students reading a spending plan in English subtract essential expenses and required savings before using the unit price to check how many items they can afford.
+
+Use the R631 graph with R606 practice. English placements needing general practice fell from 438 to 377. Across nine subjects, 21,303 of 22,064 registered five-four placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 761.
+
 ## R630 · Five-four biology practice
 
 The graph adds 37 links within biology and five from geography to biology. Students apply map scale reasoning to blood cell images, converting lengths to micrometres using each image’s scale bar before comparing cell sizes.
