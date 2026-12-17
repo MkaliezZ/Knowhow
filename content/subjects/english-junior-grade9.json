@@ -154860,6 +154860,37 @@
         "让他抄写这两个词各一遍"
       ],
       "correct": 0
+    },
+    {
+      "id": "english.sports-discussion-respond-to-concern-and-qualify-agreement.situated-task-23",
+      "topic": "english.sports-discussion-respond-to-concern-and-qualify-agreement",
+      "prompt": "听队友回复带队训练的邀请。你可以调整分组，怎样回应既考虑她的交通顾虑又让她自己选择？",
+      "hint": "注意末班车和训练开始的先后，再听她问的是哪一天。",
+      "feedback": "周五末班车在训练开始前就开走了。询问她是否愿意带周六组，既回应她的问题又保留了选择。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Would you like to lead the Saturday group instead?",
+        "You must lead the Friday group.",
+        "I will tell everyone you never want to lead."
+      ],
+      "correct": 0,
+      "audio": "english-implied-intent-01.wav"
+    },
+    {
+      "id": "english.biography-select-turning-point-and-contribution-evidence.situated-task-25",
+      "topic": "english.biography-select-turning-point-and-contribution-evidence",
+      "prompt": "队长小传写 In May, Lin opened a practice group for beginners. In June, six new players joined it. 哪个行动直接给初学者提供了训练机会？",
+      "hint": "找出五月队长做的事。",
+      "feedback": "五月开设初学者小组是具体贡献，六月人数是后续记录。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Six players won a match.",
+        "Lin closed the practice group.",
+        "Lin started a beginners' group."
+      ],
+      "correct": 2
     }
   ]
 }

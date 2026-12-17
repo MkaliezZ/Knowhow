@@ -576440,6 +576440,36 @@
         "Sorry, I borrowed a book."
       ],
       "correct": 2
+    },
+    {
+      "id": "english.first-person-witness-separate-observed-and-reported-events.situated-task-13",
+      "topic": "english.first-person-witness-separate-observed-and-reported-events",
+      "prompt": "I saw the team move to Room 4. Jay told me the hall was full. 转告缺席同学时，哪句准确标出原因的来源？",
+      "hint": "区分 I saw 和 Jay told me。",
+      "feedback": "亲眼看到的是队伍换教室，原场地已满这个原因来自 Jay。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "I saw that the hall was full.",
+        "Jay said the hall was full.",
+        "Jay saw the team leave Room 4."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.unambiguous-date-format-use-labeled-convention.situated-task-14",
+      "topic": "english.unambiguous-date-format-use-labeled-convention",
+      "prompt": "邀请卡只写了 04/05。想确认指的是四月五日还是五月四日，应该怎样问？",
+      "hint": "把可能的月份写成单词。",
+      "feedback": "月份用单词写出后，两种日期都能明确辨认。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Do you mean 5 April or 4 May?",
+        "Does it start at four or five?",
+        "Is it in Room 4 or Room 5?"
+      ],
+      "correct": 0
     }
   ]
 }

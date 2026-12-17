@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R597 · Checking records and responding in English
+
+Use the R597 graph and practice packs together. Nineteen new primary and junior English items (IDs containing `situated-task-`) and 13 existing exercises close 32 gaps. Students distinguish zero from missing data, attribute reported information and respond to a teammate whose last bus leaves before practice. See `teacher/英语听力.csv` for recording paths and transcript sources for the four listening items.
+
+The nine-subject bank holds 151,763 questions. Of 38,655 registered outcome–topic pairs, 622 still lack one practice mode across English (231), history (249) and biology (142). See `review/outcome-gaps.csv`. Practice coverage does not establish textbook completeness or assess reading aloud and live conversation.
+
 ## R596 · Everyday tasks in primary English
 
 Use the R596 graph and practice packs together. Sixteen new items (IDs containing `primary-use-`) and 26 existing exercises close 42 gaps. Students ask about sizes, predict story events from visual and verbal clues, interpret changes to event notices and distinguish preferences from group decisions. The nine-subject bank now holds 151,744 questions.

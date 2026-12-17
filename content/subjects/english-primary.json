@@ -620940,6 +620940,156 @@
         "Jo 明确偏向周六，Kai 只说周五可能可行"
       ],
       "correct": 2
+    },
+    {
+      "id": "english.rewrite-rule-to-fit-stated-purpose.situated-task-2",
+      "topic": "english.rewrite-rule-to-fit-stated-purpose",
+      "prompt": "手工卡写 Use the ruler to draw a line before you cut. 为了让同伴既用对工具又不剪错顺序，怎样改写？",
+      "hint": "检查 before 两边的行动和画线工具。",
+      "feedback": "先用尺子画线再剪，first 和 then 把先后次序写清楚了。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Cut first. Then draw a line with the ruler.",
+        "Draw a line with the scissors first. Then cut.",
+        "Draw a line with the ruler first. Then cut."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.spending-plan-protect-needed-cost-and-reserve.situated-task-3",
+      "topic": "english.spending-plan-protect-needed-cost-and-reserve",
+      "prompt": "预算卡写 Keep 8 yuan for the bus. 购物记录为 Books: 12 yuan, Snacks: 0 yuan, Pens: no record. 手上原有 25 元，怎样判断还能否买 5 元的贴纸？",
+      "hint": "一项明确写零，另一项没有记录。",
+      "feedback": "留足车费并扣除书费后只剩 5 元，笔的支出尚未核实，不能把空缺直接算作零。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "可以买，笔和零食都记为零元",
+        "先查笔花了多少钱，零食已确认没花钱",
+        "不能买，因为车费还没记入零食栏"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.health-habit-plan-make-checkable-and-review.situated-task-4",
+      "topic": "english.health-habit-plan-make-checkable-and-review",
+      "prompt": "目标是每天晚饭后散步。记录 Mon: 15 min, Tue: 0 min, Wed: no entry. 哪条英文周报准确？",
+      "hint": "区分零分钟和未填写。",
+      "feedback": "周二明确是零分钟，周三没有记录，还需确认是否散步。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "I missed both Tuesday and Wednesday.",
+        "I walked on Monday and did not walk on Tuesday. I need to check Wednesday.",
+        "I walked for fifteen minutes every day."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.travel-journal-event-order-and-personal-response.situated-task-5",
+      "topic": "english.travel-journal-event-order-and-personal-response",
+      "prompt": "同伴担心下雨会毁掉行程。你的游记写 First we went to the museum. After the rain stopped, we walked by the river. 如何用自己的经历提出可行建议？",
+      "hint": "既回应担心，又核对室内外活动的顺序。",
+      "feedback": "先参观室内展览，雨停再散步，既符合游记也照顾了同伴的顾虑。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "I know you're worried. We visited the museum first. Let's walk outside after the rain stops.",
+        "Don't worry. We walked by the river first and then visited the museum.",
+        "We stayed outdoors all day. Let's skip the museum."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.follow-a-problem-suggestion-and-response-in-an-english-message.situated-task-6",
+      "topic": "english.follow-a-problem-suggestion-and-response-in-an-english-message",
+      "prompt": "同伴留言 I can't carry both boxes. Could you take the small one? 哪句能确认你理解了分工？",
+      "hint": "找出请求中由你拿的箱子。",
+      "feedback": "对方希望你拿小箱子。用 right 结尾可以请对方确认。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "You want me to take both boxes, right?",
+        "You'll take the small one, right?",
+        "I'll take the small box, right?"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.write-an-english-saving-tip-for-a-specific-place-and-reader.situated-task-7",
+      "topic": "english.write-an-english-saving-tip-for-a-specific-place-and-reader",
+      "prompt": "写给教室最后一位离开的同学，哪条节电提示说清了地点和行动？",
+      "hint": "想想读者能否照着提示行动。",
+      "feedback": "第一句明确了教室、最后离开的人和关灯这个动作。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Our school has many rooms.",
+        "Saving energy is a good idea.",
+        "Turn off the classroom lights when you leave last."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.art-label-identify-creator-work-and-form.situated-task-8",
+      "topic": "english.art-label-identify-creator-work-and-form",
+      "prompt": "校园画展卡写 River Morning, a painting by Lin, Room 3. 哪句适合补进英文活动介绍？",
+      "hint": "核对作品名、创作者、形式与地点。",
+      "feedback": "by Lin 指作者，painting 表明是画作，Room 3 给出地点。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Meet the painter River Morning in Room 3.",
+        "See Lin's painting River Morning in Room 3.",
+        "See Lin's sculpture in Room 2."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.compare-seasonal-perspectives-on-one-event.situated-task-10",
+      "topic": "english.compare-seasonal-perspectives-on-one-event",
+      "prompt": "Farmer: Rain helps my rice. Runner: Rain makes the track wet. 谁从作物生长的角度看雨？",
+      "hint": "找出提到庄稼的人。",
+      "feedback": "农民提到雨对水稻的帮助，跑步者关注跑道。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The farmer.",
+        "The runner.",
+        "Both speakers."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.story-resolve-conflict-from-two-perspectives.situated-task-11",
+      "topic": "english.story-resolve-conflict-from-two-perspectives",
+      "prompt": "May needs quiet to read. Bo wants to practise a song. 两人共用一间房。哪个安排同时考虑两人的需要？",
+      "hint": "分别找出两个人希望做的事。",
+      "feedback": "分开使用场地既给 May 安静，也让 Bo 能练歌。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Bo 在 May 身边大声唱歌",
+        "两个人今天都不许做自己的事",
+        "Bo 先去音乐室练歌，May 留在房间读书"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.food-name-does-not-fix-ingredient-list.situated-task-12",
+      "topic": "english.food-name-does-not-fix-ingredient-list",
+      "prompt": "两家人分享节庆食谱。A: Our rice cakes have beans. B: We put dates in ours. 给交流手册写说明，哪句尊重两家的做法又不扩大结论？",
+      "hint": "比较共同的食物名和各自的配料。",
+      "feedback": "两家都做米糕，一家用豆，一家用枣。材料只能说明这两个家庭的做法。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "All rice cakes must have beans.",
+        "These families use different ingredients for rice cakes.",
+        "Both families use dates in their rice cakes."
+      ],
+      "correct": 1
     }
   ]
 }

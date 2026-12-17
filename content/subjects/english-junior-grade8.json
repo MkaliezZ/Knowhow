@@ -294280,6 +294280,81 @@
         "这个家庭每天都吃年糕"
       ],
       "correct": 1
+    },
+    {
+      "id": "english.book-report-separate-premise-evidence-and-reader-recommendation.situated-task-26",
+      "topic": "english.book-report-separate-premise-evidence-and-reader-recommendation",
+      "prompt": "书评材料写 The boat was stuck. Ana pushed it free. I loved the ending. 补全故事概述时，哪句交代了改变结果的行动？",
+      "hint": "区分困难、解决动作和读者感受。",
+      "feedback": "船被卡住是困境，Ana 把船推开才使情况改变，最后一句是评价。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The boat was stuck.",
+        "Ana pushed the boat free.",
+        "I loved the ending."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.could-subject-distinguish-request-from-permission.situated-task-27",
+      "topic": "english.could-subject-distinguish-request-from-permission",
+      "prompt": "同伴说 We need a room. 你想请他告诉你需要多少个座位，选哪一句？",
+      "hint": "找出请求的对象和缺少的数量信息。",
+      "feedback": "Could you tell me 请求对方提供信息，how many seats 明确要核对的数量。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Could you tell me how many seats we need?",
+        "Could I leave the room?",
+        "Could you open the door?"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.home-chore-handoff-confirm-owner-and-checkpoint.situated-task-30",
+      "topic": "english.home-chore-handoff-confirm-owner-and-checkpoint",
+      "prompt": "Bo 说 I can wash the cups if you dry them. 怎样确认自己接下来的任务？",
+      "hint": "分清 I 和 you 对应的人。",
+      "feedback": "Bo 负责洗杯子，条件是你负责擦干，复述后可以让他确认。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "So I'll wash the cups, right?",
+        "So I'll dry the cups, right?",
+        "So you'll wash and dry them, right?"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.home-chore-handoff-confirm-owner-and-checkpoint.situated-task-31",
+      "topic": "english.home-chore-handoff-confirm-owner-and-checkpoint",
+      "prompt": "小组要用英语介绍家务分工。卡片写 Jo explains the washing steps. Kai repeats them to check. Then swap roles. 第一轮谁负责复述核对？",
+      "hint": "先看交换角色之前的安排。",
+      "feedback": "第一轮 Jo 解释，Kai 复述核对，随后才交换角色。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Jo",
+        "Kai",
+        "Both at once"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.read-a-country-profile-across-language-geography-and-dated-change.situated-task-32",
+      "topic": "english.read-a-country-profile-across-language-geography-and-dated-change",
+      "prompt": "导览卡写 The river runs east of the town. A footbridge crosses it near the market. 小组没有测量距离。哪句英文导览有依据？",
+      "hint": "核对方向和地标，不添加没有测量的距离。",
+      "feedback": "河在镇东，桥在市场附近。卡片没有提供公里数。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Look for the footbridge near the market, east of town.",
+        "The bridge is exactly two kilometres from the market.",
+        "The river runs west of town."
+      ],
+      "correct": 0
     }
   ]
 }
