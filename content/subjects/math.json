@@ -258153,6 +258153,384 @@
   ],
   "links": [
     {
+      "prerequisite": "math.pep1a-fruit-kinds",
+      "unlocks": "math.pep1a-object-shape",
+      "strength": "helpful",
+      "reason": "先给每组取一个能说清的名称再点数，换成按形状分时，检查颜色不同的球有没有放在一起。"
+    },
+    {
+      "prerequisite": "math.cylinder-sphere-flat-surface-test",
+      "unlocks": "math.pep1a-fruit-kinds",
+      "strength": "helpful",
+      "reason": "先试着把圆柱换个方向放，和球没有平面的特点比较，再把同类物品放在一起分别数数。"
+    },
+    {
+      "prerequisite": "math.solid-flat-face-outline-trace",
+      "unlocks": "math.pep1a-fruit-kinds",
+      "strength": "helpful",
+      "reason": "把盒子和圆柱平放在纸上，沿接触纸面的边界描一圈，再按描出的平面形状将这些面分组点数。"
+    },
+    {
+      "prerequisite": "math.cuboid-cube-check-three-dimensions",
+      "unlocks": "math.pep1a-fruit-kinds",
+      "strength": "helpful",
+      "reason": "在长方体盒子的同一角找出三个方向的边，核对是否一样长，再分别数一数正方体盒子和其余盒子。"
+    },
+    {
+      "prerequisite": "math.pep1a-scattered-flock",
+      "unlocks": "math.pep1a-marks",
+      "strength": "helpful",
+      "reason": "先读目标数字，圈一个就给它做一次记号，最后从头点数圈内物品核对有没有重数。"
+    },
+    {
+      "prerequisite": "math.pep1a-model-five",
+      "unlocks": "math.pep1a-ten-part",
+      "strength": "helpful",
+      "reason": "把十个圆片分成两堆，固定一堆的个数后移动另一堆的位置，检查凑成十所需的个数是否改变。"
+    },
+    {
+      "prerequisite": "math.pep1b-break-ten",
+      "unlocks": "math.pep1b-borrow-mental",
+      "strength": "helpful",
+      "reason": "把要拿走的个数与散个一一对应，发现不够时再从整捆里拆出十个一继续减。"
+    },
+    {
+      "prerequisite": "math.comparison-symbol-smaller-side",
+      "unlocks": "math.pep1b-missing-card",
+      "strength": "helpful",
+      "reason": "逐张算出得数，用等号把结果相同的卡片连起来，再找出得数不同的那一张。"
+    },
+    {
+      "prerequisite": "math.pep1a-match-story",
+      "unlocks": "math.pep1a-take-twice",
+      "strength": "helpful",
+      "reason": "看图中两次拿走的动作，各用一个减号和相应数量记录，核对每个减数都能在图上找到。"
+    },
+    {
+      "prerequisite": "math.read-the-brace-and-question-mark-to-identify-whole-or-part",
+      "unlocks": "math.pep1b-add-when",
+      "strength": "helpful",
+      "reason": "先看括线是否同时包含原有和新添的物品，再看问号是否在总数处，决定把哪两个数相加。"
+    },
+    {
+      "prerequisite": "math.pep1a-parts-order",
+      "unlocks": "math.pep1a-ten-bundle",
+      "strength": "helpful",
+      "reason": "把两部分小棒合到一起数满十根再捆起来，拆开再数一次，检查摆放和捆扎有没有改变总根数。"
+    },
+    {
+      "prerequisite": "math.pep1a-next-ten",
+      "unlocks": "math.pep1b-regroup",
+      "strength": "helpful",
+      "reason": "从九根散棒再添一根得到十根，把这十根合成一捆，在十位记一，个位记零。"
+    },
+    {
+      "prerequisite": "math.pep1b-place-swap",
+      "unlocks": "math.pep1a-ten-map",
+      "strength": "helpful",
+      "reason": "十位数字对照捆数，个位数字对照散棒数，逐位指出写反或漏记的是哪一处。"
+    },
+    {
+      "prerequisite": "math.pep1b-neighbours",
+      "unlocks": "math.pep1b-roll-hundred",
+      "strength": "helpful",
+      "reason": "从整十数前后相邻的写法出发，给九十九添一，先将十个一换成一个十，再将十个十换成一个百。"
+    },
+    {
+      "prerequisite": "math.use-fixed-ten-column-grid-to-find-adjacent-number-patterns",
+      "unlocks": "math.pep1b-hundred",
+      "strength": "helpful",
+      "reason": "在每行十格的百数表上用一行表示一个十，数满十行后用一个百表示整个方阵。"
+    },
+    {
+      "prerequisite": "math.sh54-1b-expanded-tens-ones",
+      "unlocks": "math.sh54-1b-hundred-grid-count",
+      "strength": "helpful",
+      "reason": "把两位数拆成整十数和一位数，在百格图上分别指出整行和剩下的单格，再合起来核数。"
+    },
+    {
+      "prerequisite": "math.separate-tens-and-ones-to-explain-adding-or-subtracting-a-whole-ten",
+      "unlocks": "math.sh54-2a-subtract-ones-or-tens",
+      "strength": "helpful",
+      "reason": "对照减三和减三十的过程，指出拿走的是三根还是三捆，解释只减整十时个位为什么不变。"
+    },
+    {
+      "prerequisite": "math.sh54-1b-expanded-tens-ones",
+      "unlocks": "math.sh54-2a-subtract-parts-and-recombine",
+      "strength": "helpful",
+      "reason": "把两个数都拆成几十和几，先用个位够减的例子分别减十和一，再合并两部分的差。"
+    },
+    {
+      "prerequisite": "math.sh54-2a-unmatched-segment",
+      "unlocks": "math.subtraction-complement",
+      "strength": "helpful",
+      "reason": "在线段图中对齐已有量和目标量的起点，指出还缺的一段，用目标量减已有量求出要增加多少。"
+    },
+    {
+      "prerequisite": "math.pep2b-digit-five",
+      "unlocks": "math.sh54-2a-reverse-two-digit-cards",
+      "strength": "helpful",
+      "reason": "将数字卡交换前后的十位和个位分别写成实际的值，再用较大的两位数减较小的两位数。"
+    },
+    {
+      "prerequisite": "math.shopping-change-and-receipt-balance",
+      "unlocks": "math.bnu-two-upper-change-audit",
+      "strength": "helpful",
+      "reason": "先从付款中减去找零还原售价，再用付款减售价检查是否能得到收据上的找零数。"
+    },
+    {
+      "prerequisite": "math.sh54-2a-read-denomination-with-unit",
+      "unlocks": "math.bnu-two-upper-read-price",
+      "strength": "helpful",
+      "reason": "先把价签上的元和角分别读出，再按票面单位分两步凑钱，检查同一个数字表示的是元还是角。"
+    },
+    {
+      "prerequisite": "math.decide-total-by-row-meaning",
+      "unlocks": "math.select-repeat-addition-at-shop",
+      "strength": "helpful",
+      "reason": "逐排检查物品是否同样多，只有每排数量相同才用一个数反复相加表示总数。"
+    },
+    {
+      "prerequisite": "math.equal-groups-multiplication",
+      "unlocks": "math.pep2b-match-word",
+      "strength": "helpful",
+      "reason": "给乘法算式配图时指出每组几个和共有几组，再与只要求两部分合计的加法图比较。"
+    },
+    {
+      "prerequisite": "math.integer-hops-number-line",
+      "unlocks": "math.bnu-two-upper-equal-hops",
+      "strength": "helpful",
+      "reason": "从零出发每次跨过同样多的格子，把每次到达的数依次写下，核对步长和步数分别表示什么。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-quotient-unit",
+      "unlocks": "math.price-per-item-or-count",
+      "strength": "helpful",
+      "reason": "用总钱数除以件数得到每件多少钱，除以单价得到能买几件，按商的单位核对回答的问题。"
+    },
+    {
+      "prerequisite": "math.pep1a-scattered-flock",
+      "unlocks": "math.sh54-2b-use-each-number-card-once",
+      "strength": "helpful",
+      "reason": "把点数时逐个标记防止重复的方法用到算二十四的牌面上，每用一张原牌划去一次，中间结果单独记下。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-leftover",
+      "unlocks": "math.division-leftover-smaller-group",
+      "strength": "helpful",
+      "reason": "检查余下的物品能不能再给每人发一个，能再发一轮就说明余数还不够小。"
+    },
+    {
+      "prerequisite": "math.pep2b-division-line",
+      "unlocks": "math.pep2b-quotient-check",
+      "strength": "helpful",
+      "reason": "把竖式里的乘积和余数加起来还原被除数，再查余数是否小于除数，两项都符合才接受这个商。"
+    },
+    {
+      "prerequisite": "math.pep2b-whole-groups",
+      "unlocks": "math.sh54-2b-classify-calculations-by-remainder",
+      "strength": "helpful",
+      "reason": "每道题先分出完整的组和剩下的个数，再按剩下几个归类，避免按整组数量归类。"
+    },
+    {
+      "prerequisite": "math.sh54-2b-pose-two-division-questions",
+      "unlocks": "math.sh54-2b-choose-exact-and-nonexact-groups",
+      "strength": "helpful",
+      "reason": "保持总数不变，改换每组个数，分别提出能分完和还会剩下的分组问题。"
+    },
+    {
+      "prerequisite": "math.pep1b-place-swap",
+      "unlocks": "math.integer-scale-ten-to-next-unit",
+      "strength": "helpful",
+      "reason": "从十根小棒换一捆的数位记录出发，依次说明十个十和十个百各能换成什么。"
+    },
+    {
+      "prerequisite": "math.pep1a-count-beads",
+      "unlocks": "math.sh54-2b-read-one-abacus-rod",
+      "strength": "helpful",
+      "reason": "先把物品数量用一颗代表一个的珠子表示，再换到算盘一档，比较五个一怎样由一颗靠梁上珠表示。"
+    },
+    {
+      "prerequisite": "math.pep2b-dot-table",
+      "unlocks": "math.sh54-2b-read-adjacent-abacus-rods",
+      "strength": "helpful",
+      "reason": "将算盘每一档表示的数字先填到数位表，再从高位开始连读，保留中间没有靠梁算珠的数位。"
+    },
+    {
+      "prerequisite": "math.pep2b-digit-five",
+      "unlocks": "math.bnu-two-lower-block-exchange",
+      "strength": "helpful",
+      "reason": "把百位和十位上的数字分别换成百板和十条，按每块一百、每条十复核摆出的总数。"
+    },
+    {
+      "prerequisite": "math.sh54-2b-convert-pieces-to-packs-before-combining",
+      "unlocks": "math.sh54-2b-regroup-hundreds-as-tens",
+      "strength": "helpful",
+      "reason": "用一包十件的办法把一百件换成十包，再把整百和整十所对应的包数合计。"
+    },
+    {
+      "prerequisite": "math.pep2b-neighbors",
+      "unlocks": "math.sh54-2b-carry-through-four-nines",
+      "strength": "helpful",
+      "reason": "从数线上找到整百前后的邻数，再逐位追踪九千九百九十九添一时哪一位满十、哪一位接收进位。"
+    },
+    {
+      "prerequisite": "math.pep2b-sum-or-gap",
+      "unlocks": "math.sh54-3a-compare-pooled-demand-and-capacity",
+      "strength": "helpful",
+      "reason": "把几批人数相加，把各区座位数也分别合计，再比较两个总数，用差说明空余或缺少几个座位。"
+    },
+    {
+      "prerequisite": "math.locate-the-first-inconsistent-step-in-a-three-column-calculation",
+      "unlocks": "math.bnu-three-upper-add-three-carry",
+      "strength": "helpful",
+      "reason": "沿竖式从个位开始核对三项的和，满几个十就向十位进几，特别检查和超过十九时的进数。"
+    },
+    {
+      "prerequisite": "math.check-subtraction-using-inverse-addition",
+      "unlocks": "math.sh54-3a-restore-total-from-three-parts",
+      "strength": "helpful",
+      "reason": "把已经用掉的两部分和算出的剩余量加起来，检查能否还原最初总量。"
+    },
+    {
+      "prerequisite": "math.sh54-2a-remove-two-batches",
+      "unlocks": "math.pep3a-two-days",
+      "strength": "helpful",
+      "reason": "把连续减去的两批物品先圈在一起，比较依次减和一次减去两批总和的结果。"
+    },
+    {
+      "prerequisite": "math.sh54-2b-divide-before-adding-or-subtracting",
+      "unlocks": "math.sh54-3a-add-personal-cost-and-shared-fee",
+      "strength": "helpful",
+      "reason": "把共同费用除以分担人数得到每人那一份，再加个人开支，指出算式中除法先算的原因。"
+    },
+    {
+      "prerequisite": "math.sh54-2a-check-shopping-list-against-limit",
+      "unlocks": "math.sh54-3a-list-pairs-within-a-budget",
+      "strength": "helpful",
+      "reason": "逐对列出两件商品的合计金额，按限额筛选，保留恰好等于限额的组合。"
+    },
+    {
+      "prerequisite": "math.partial-products-two-digit-place-value",
+      "unlocks": "math.bnu-three-lower-ones-carry",
+      "strength": "helpful",
+      "reason": "先把个位乘出的部分积写开，再将其中的整十移到十位，说明竖式上小数字的实际大小。"
+    },
+    {
+      "prerequisite": "math.locate-the-first-inconsistent-step-in-a-three-column-calculation",
+      "unlocks": "math.sh54-3a-carry-through-two-columns",
+      "strength": "helpful",
+      "reason": "按竖式从个位向高位逐步核对，把十位乘积加上个位进数，再把其中每十个十换成一个百。"
+    },
+    {
+      "prerequisite": "math.carry-through-an-interior-zero-when-multiplying-by-one-digit",
+      "unlocks": "math.sh54-3a-trace-a-missing-or-repeated-carry",
+      "strength": "helpful",
+      "reason": "逐位写出本位乘积、收到的进数和送出的进数，对照竖式找出第一次漏加或重复加的位置。"
+    },
+    {
+      "prerequisite": "math.two-step-intermediate-quantity",
+      "unlocks": "math.pep3a-ticket-rule",
+      "strength": "helpful",
+      "reason": "先按票价条件确定各类购票人数，把免票者单列，再分别求成人和儿童票款后合计。"
+    },
+    {
+      "prerequisite": "math.sh54-2a-check-shopping-list-against-limit",
+      "unlocks": "math.sh54-3a-choose-a-bound-to-test-affordability",
+      "strength": "helpful",
+      "reason": "将清单中各件商品的价格都往大估，若估出的总额仍在限额内，就能确定实际购买时钱够用。"
+    },
+    {
+      "prerequisite": "math.equal-groups-multiplication",
+      "unlocks": "math.sh54-3a-accumulate-trips-across-days",
+      "strength": "helpful",
+      "reason": "把每天相同的几段路程看作一组，先求一天总路程，再按每天路程相同的天数求合计。"
+    },
+    {
+      "prerequisite": "math.pep3a-angle-def",
+      "unlocks": "math.angle-size-opening-rays-length-irrelevant",
+      "strength": "helpful",
+      "reason": "先检查两条直边是否从同一个端点出发，确认画出角后再比较两边张开的程度。"
+    },
+    {
+      "prerequisite": "math.recognize-a-simple-polygon-by-a-closed-loop-of-straight-segments",
+      "unlocks": "math.bnu-three-upper-angle-sort",
+      "strength": "helpful",
+      "reason": "沿图形边界逐段检查直线段是否首尾相接且没有交叉，数清边和顶点后再按边角特点分类。"
+    },
+    {
+      "prerequisite": "math.pep3a-square-check",
+      "unlocks": "math.sh54-3a-test-four-right-angles-and-equal-sides",
+      "strength": "helpful",
+      "reason": "用三角尺逐个核对四个角是否都是直角，再比较四条边的长度，判断是不是正方形。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-angle-sort",
+      "unlocks": "math.sh54-3a-nest-squares-inside-rectangles",
+      "strength": "helpful",
+      "reason": "按边数和角的特征分别归类，说明正方形既有四条边又有四个直角，因此也满足长方形的条件。"
+    },
+    {
+      "prerequisite": "math.sh54-3a-divide-a-count-of-tens",
+      "unlocks": "math.bnu-three-upper-shift-divide",
+      "strength": "helpful",
+      "reason": "把整十件物品改记成每包十件的包数再平均分，比较商之前先确认两边用的是包还是件。"
+    },
+    {
+      "prerequisite": "math.exchange-a-remainder-in-a-higher-place-for-ten-times-as-many-next-place-units",
+      "unlocks": "math.bnu-three-upper-equal-packets",
+      "strength": "helpful",
+      "reason": "将分整捆和拆开余下的捆再分散棒两步连起来，用总根数除以份数表示整个过程。"
+    },
+    {
+      "prerequisite": "chinese.extract-an-item-from-an-observed-list-with-its-category",
+      "unlocks": "math.pep1a-object-shape",
+      "strength": "helpful",
+      "reason": "先按用途分文具，再把同一批物品改按立体形状分，说明同一件物品为什么会换组。"
+    },
+    {
+      "prerequisite": "chinese.show-which-object-a-metaphor-describes-in-a-childrens-story",
+      "unlocks": "math.cylinder-sphere-flat-surface-test",
+      "strength": "helpful",
+      "reason": "用故事里的比喻说出物品像什么，再用能否平放检查它更像圆柱还是球。"
+    },
+    {
+      "prerequisite": "chinese.read-an-animal-feature-in-a-poem-and-check-the-picture",
+      "unlocks": "math.solid-flat-face-outline-trace",
+      "strength": "helpful",
+      "reason": "从图中指出和形状词对应的轮廓，再描出盒子一个面的边界，分清平面的形状与整件物品的形状。"
+    },
+    {
+      "prerequisite": "civics.organize-personal-items-by-category-and-label",
+      "unlocks": "math.cuboid-cube-check-three-dimensions",
+      "strength": "helpful",
+      "reason": "给正方体学具盒贴分类标签前，核对同一顶点处三个方向的边，避免只看盒盖就把长方体放错组。"
+    },
+    {
+      "prerequisite": "chinese.classify-animal-name-cards-by-an-explained-feature",
+      "unlocks": "math.sh54-2b-classify-calculations-by-remainder",
+      "strength": "helpful",
+      "reason": "把名称卡按单一特点分类的方法用于算式卡，明确这一轮只看余数，再逐张复查分组。"
+    },
+    {
+      "prerequisite": "english.read-and-check-counts-eleven-to-twenty",
+      "unlocks": "math.sh54-3a-compare-pooled-demand-and-capacity",
+      "strength": "helpful",
+      "reason": "先把英文报名表里的数词换成各批实际人数，再合计人数并与座位数比较。"
+    },
+    {
+      "prerequisite": "civics.check-whether-a-written-game-rule-covers-the-edge-case",
+      "unlocks": "math.sh54-3a-list-pairs-within-a-budget",
+      "strength": "helpful",
+      "reason": "像检查游戏规则中的边界情况一样，专门找一组金额恰好达到上限的商品，判断是否符合不超过的要求。"
+    },
+    {
+      "prerequisite": "chinese.explain-an-imagined-picture-by-pointing-to-its-original-print-shape",
+      "unlocks": "math.recognize-a-simple-polygon-by-a-closed-loop-of-straight-segments",
+      "strength": "helpful",
+      "reason": "对比添画前后的轮廓，指出哪些边仍是曲线，再用全由直线段围成的条件筛选多边形。"
+    },
+    {
       "prerequisite": "math.test-graph-membership-by-domain-and-substitution",
       "unlocks": "math.recover-a-quadratic-rule-from-three-distinct-inputs",
       "strength": "helpful",

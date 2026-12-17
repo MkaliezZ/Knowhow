@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R632 · Mathematics practice in grades 1–3
+
+The graph adds 55 links within mathematics and eight from Chinese, civics and English. Students sort classroom supplies by use, regroup them by three-dimensional shape and explain why the same item can change groups.
+
+Use the R632 graph with R606 practice. All registered five-four mathematics placements in grades 1–3 now use five-four practice throughout both main routes. Mathematics placements needing general practice fell from 105 to 50. Across nine subjects, 21,358 of 22,064 registered placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 706.
+
 ## R631 · English listening, reading and cross-subject practice
 
 The graph adds 38 links within English, three from Chinese and one each from mathematics and civics. For example, students reading a spending plan in English subtract essential expenses and required savings before using the unit price to check how many items they can afford.
