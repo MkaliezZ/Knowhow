@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R635 · Grade 6 English practice
+
+The graph adds 62 links within English and nine from Chinese, mathematics and geography. Students match temperatures to months in an English table and check the units before describing a trend across three readings.
+
+Use the R635 graph with R606 practice. Another 62 grade 6 and one grade 8 English placements no longer need general practice. The remaining 252 English placements are in grades 7–9. Across nine subjects, 21,533 of 22,064 registered five-four placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 531.
+
 ## R634 · English practice in grades 3–5
 
 The graph adds 62 links within English and eight from Chinese, civics and mathematics. When completing a nature log in English, students record zero if they looked and found nothing. If they did not observe, they use the form’s missing-data marker.

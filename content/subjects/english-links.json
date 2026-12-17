@@ -3,6 +3,432 @@
   "topics": [],
   "links": [
     {
+      "prerequisite": "english.school-map-fix-reference-point-and-view",
+      "unlocks": "english.colour-key-read-map-symbol",
+      "strength": "helpful",
+      "reason": "先在校园图上定位参照物，再逐项对照英文图例，用本图的约定解释颜色，不把别处地图的配色套进来。"
+    },
+    {
+      "prerequisite": "english.conditional-first-outcome",
+      "unlocks": "english.compare-an-english-condition-with-a-stated-reason",
+      "strength": "helpful",
+      "reason": "对读 If it rains 和 Because it is raining，分别标出尚待满足的条件和说话人已经给出的原因。"
+    },
+    {
+      "prerequisite": "english.travel-option-tradeoff-time-cost-and-change",
+      "unlocks": "english.compare-school-journeys-by-route-and-barrier",
+      "strength": "helpful",
+      "reason": "从路线比较表中先剔除上学时段禁止通行的路段，再比剩余路线的用时和换乘次数。"
+    },
+    {
+      "prerequisite": "english.read-an-english-year-and-keep-it-distinct-from-a-count",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-ancient-date",
+      "strength": "helpful",
+      "reason": "先把古城说明里的四位数字读成年份，再圈出同句的建造或修复动作，逐年核对事件。"
+    },
+    {
+      "prerequisite": "english.shopping-find-size-colour-stock",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-clothing-shop",
+      "strength": "helpful",
+      "reason": "从标签确认所需尺码还有哪种颜色，再用 Do you have it in blue? 和 How much is it? 分别询问颜色和价格。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-lower-distinct-time-signals",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-fashion-questions",
+      "strength": "helpful",
+      "reason": "从服饰博客里找出 usually 或 right now，再决定问 What do you wear? 还是 What are you wearing?"
+    },
+    {
+      "prerequisite": "english.future-plan-time-and-confirmed-conditions",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-future-order",
+      "strength": "helpful",
+      "reason": "把旅行计划中的 We will leave 改成 Will we leave?，检查 will 是否移到主语之前、leave 是否仍用原形。"
+    },
+    {
+      "prerequisite": "english.organize-a-safety-leaflet-by-condition-and-audience",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-look-out-for",
+      "strength": "helpful",
+      "reason": "从营地提醒中分别摘出适用条件和要留意的动作，再核对这条注释针对哪项活动。"
+    },
+    {
+      "prerequisite": "english.event-retell-distinguish-after-from-because",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-lost-story",
+      "strength": "helpful",
+      "reason": "检查后一个动作是否由发现失物这一事实引起，有因果依据时才用 so 连接两句。"
+    },
+    {
+      "prerequisite": "english.sports-activity-name-and-action-phrase",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-outdoor-collocations",
+      "strength": "helpful",
+      "reason": "从 play football 和 go swimming 等熟悉搭配入手，按户外图卡上的物件选择动作，再读完整短语核对。"
+    },
+    {
+      "prerequisite": "english.report-an-animal-feature-with-evidence-about-one-individual",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-rare-individual",
+      "strength": "helpful",
+      "reason": "先给报道中的动物个体标出名字和观察范围，再查哪些句子另有资料支持对整个种群的描述。"
+    },
+    {
+      "prerequisite": "english.past-regular-vs-irregular",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-rescue-recount",
+      "strength": "helpful",
+      "reason": "沿时间线列出动物已经做过的动作，分别核对规则词尾和不规则过去式，再将动词填回故事。"
+    },
+    {
+      "prerequisite": "english.sports-safety-instructions-match-people-and-sequence",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-sports-conditions",
+      "strength": "helpful",
+      "reason": "将运动任务卡中只在某种情况下适用的说明圈出，再与答疑里的常规玩法分栏比较。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-lower-distinct-animal-age",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-time-linker",
+      "strength": "helpful",
+      "reason": "先标出叙事的时间参照点，再把 before long 对应的事情放在不久之后，把 long before that 对应的事情放在很久以前。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-lower-distinct-town-clue",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-town-compounds",
+      "strength": "helpful",
+      "reason": "从寄信、借书等事务反查城镇场所，再按完整地点名称核对 post office 等词组，避免只读一个词。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-lower-distinct-clothes-diary",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-wear-or-put",
+      "strength": "helpful",
+      "reason": "将街头照片中已经穿着的状态写成 is wearing，再用 is putting on 描述正在把衣物穿上的动作。"
+    },
+    {
+      "prerequisite": "english.resolve-a-word-sense-from-grammatical-role",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-word-family",
+      "strength": "helpful",
+      "reason": "把 run、runner 和 running 放回人物故事，结合句中位置判断这里写的是动作、做事的人还是活动名称。"
+    },
+    {
+      "prerequisite": "english.past-regular-vs-irregular",
+      "unlocks": "english.fltrp-wusi-six-lower-distinct-writing-check",
+      "strength": "helpful",
+      "reason": "互评时先圈出叙述过去事件的动词并核对词形，再沿 first、then 和 finally 检查事件顺序。"
+    },
+    {
+      "prerequisite": "english.work-and-play-plan-priorities-and-backup",
+      "unlocks": "english.fltrp-wusi-six-upper-distinct-afford",
+      "strength": "helpful",
+      "reason": "给计划卡补上可用时间与费用，分别用 afford the ticket 和 afford the time 说明限制来自哪里。"
+    },
+    {
+      "prerequisite": "english.she54-six-lower-distinct-speech-outline",
+      "unlocks": "english.fltrp-wusi-six-upper-distinct-examples",
+      "strength": "helpful",
+      "reason": "借用演讲提纲中观点与例子的对应关系，在理想学校的一项主张后用 for example 补充具体活动。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-collocations",
+      "unlocks": "english.fltrp-wusi-six-upper-distinct-forest-day",
+      "strength": "helpful",
+      "reason": "将作息表里的动作和时间词配对，分开整理 during the day 与 at night 对应的活动。"
+    },
+    {
+      "prerequisite": "english.spatial-preposition-static",
+      "unlocks": "english.fltrp-wusi-six-upper-distinct-front",
+      "strength": "helpful",
+      "reason": "画出房间边界并标明参照物，用 in front of the room 指房间前方，用 at the front of the room 指室内前部。"
+    },
+    {
+      "prerequisite": "english.school-tour-write-space-order-not-visit-time",
+      "unlocks": "english.fltrp-wusi-six-upper-distinct-on-way",
+      "strength": "helpful",
+      "reason": "沿校园导览标出目的地，对读 on the way to school 和 on the way home，检查 home 作方向副词时是否多写了 to。"
+    },
+    {
+      "prerequisite": "english.school-time-point-and-duration",
+      "unlocks": "english.fltrp-wusi-six-upper-distinct-routine-order",
+      "strength": "helpful",
+      "reason": "把每项活动的开始时刻与持续时间分开，再沿开始时刻排序，核对日程中先后出现的动作。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-leftovers",
+      "unlocks": "english.fltrp-wusi-six-upper-distinct-shopping-list",
+      "strength": "helpful",
+      "reason": "从冰箱清单摘出已有量，再与食谱中的所需量统一单位，逐项算出还缺多少。"
+    },
+    {
+      "prerequisite": "english.she54-six-upper-distinct-celebration-caption",
+      "unlocks": "english.hear-fact-and-opinion-in-a-festival-plan",
+      "strength": "helpful",
+      "reason": "先用庆祝照片区分活动事实和个人心情，再听节日方案，将时间地点与说话人的喜好分开记录。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-lower-distinct-vowel-group",
+      "unlocks": "english.read-air-words-by-keeping-their-shared-vowel-and-final-sound",
+      "strength": "helpful",
+      "reason": "以范读中 chair 的元音为参照，按同一份音标表核对 hair 和 pair，标出共享的拼写部分。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-vowel-table",
+      "unlocks": "english.read-two-syllable-word-with-one-strong-beat",
+      "strength": "helpful",
+      "reason": "先对照音标找到双音节词中的两个元音核心，再看主重音符号位于哪个音节前，跟读时突出该音节。"
+    },
+    {
+      "prerequisite": "english.community-change-weigh-parallel-causes-with-timeline",
+      "unlocks": "english.separate-invention-and-discovery-in-an-english-timeline",
+      "strength": "helpful",
+      "reason": "在时间线上把发现现象、发明工具和后来投入使用分作三类事件，按每个年份旁的动词核实。"
+    },
+    {
+      "prerequisite": "english.she54-six-lower-distinct-season-reply",
+      "unlocks": "english.she54-six-lower-distinct-diary-header",
+      "strength": "helpful",
+      "reason": "将日记开头的日期和天气同正文的时间词及户外活动对照，标出需要回查的矛盾。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-lower-distinct-plan-ticks",
+      "unlocks": "english.she54-six-lower-distinct-host-update",
+      "strength": "helpful",
+      "reason": "先在任务列和星期行的交点找到待确认的安排，再按 Who will…? 的回答只修改对应的负责人。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-lower-distinct-animal-age",
+      "unlocks": "english.she54-six-lower-distinct-life-headings",
+      "strength": "helpful",
+      "reason": "从传记里抽取年份与事件排成时间线，再概括每段主要讲什么，避免把一串年份当作段意。"
+    },
+    {
+      "prerequisite": "english.should-could-advice-and-available-option",
+      "unlocks": "english.she54-six-lower-distinct-modal-choice",
+      "strength": "helpful",
+      "reason": "先辨认 should 提出的建议，再对照 I can 和 Can I 在环保对话中分别表达的能力和许可请求。"
+    },
+    {
+      "prerequisite": "english.she54-six-lower-distinct-month-city",
+      "unlocks": "english.weather-series-describe-change-over-given-interval",
+      "strength": "helpful",
+      "reason": "先将英文气温表中的月份与读数逐一配对，核实温度单位一致后再判断连续三次记录的变化趋势。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-family-email",
+      "unlocks": "english.she54-six-lower-distinct-person-evidence",
+      "strength": "helpful",
+      "reason": "用照片说明核对人物姓名，再回查同名资料卡上的贡献，避免把旁人的事迹写到照片主角名下。"
+    },
+    {
+      "prerequisite": "english.travel-option-tradeoff-time-cost-and-change",
+      "unlocks": "english.she54-six-lower-distinct-polar-view",
+      "strength": "helpful",
+      "reason": "先列出不同出行选择的时间和费用，再分栏摘录旅行收获及作者据此给出的建议。"
+    },
+    {
+      "prerequisite": "english.she54-six-lower-distinct-festival-cues",
+      "unlocks": "english.she54-six-lower-distinct-post-plan",
+      "strength": "helpful",
+      "reason": "将节庆插图里的两项活动写进提纲，再核对帖子中节日专名的拼写和作者亲历的活动。"
+    },
+    {
+      "prerequisite": "english.she54-six-lower-distinct-notice-repair",
+      "unlocks": "english.she54-six-lower-distinct-programme-slot",
+      "strength": "helpful",
+      "reason": "按活动通知必须交代的时间和地点核对活动周表，确认两个字段来自同一场次。"
+    },
+    {
+      "prerequisite": "english.should-could-advice-and-available-option",
+      "unlocks": "english.she54-six-lower-distinct-reuse-reply",
+      "strength": "helpful",
+      "reason": "先回应同伴已做出的环保努力，再用 You could 提出一项可选的改进办法。"
+    },
+    {
+      "prerequisite": "english.future-discussion-distinguish-scenario-prediction-and-proposal",
+      "unlocks": "english.she54-six-lower-distinct-survey-layers",
+      "strength": "helpful",
+      "reason": "将未来讨论中的设想和已有事实分开，再检查问卷询问的是社区现在有什么还是希望将来有什么。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-lower-distinct-stripes-without",
+      "unlocks": "english.she54-six-upper-distinct-animal-modifiers",
+      "strength": "helpful",
+      "reason": "先用 with 找到要说明的特征，再把修饰词放到相应名词前，例如 with a long tail，避免把长度误配给别的部位。"
+    },
+    {
+      "prerequisite": "english.animal-description-link-feature-to-a-supported-function",
+      "unlocks": "english.she54-six-upper-distinct-animals-help",
+      "strength": "helpful",
+      "reason": "从图片说明里找出动物的具体动作，再核对文字是否交代了动作给人带来的帮助。"
+    },
+    {
+      "prerequisite": "english.compare-menu-custom-by-evidence",
+      "unlocks": "english.she54-six-upper-distinct-city-contrast",
+      "strength": "helpful",
+      "reason": "沿用同一角度比较饮食的办法，给两座城市各设交通和食物两栏，只在对应栏间作比较。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-lower-distinct-get-to",
+      "unlocks": "english.she54-six-upper-distinct-diary-time-feeling",
+      "strength": "helpful",
+      "reason": "先按农场日记的时间词定位劳动，再从同一段找出人物对此事的感受，检查是否串到了另一项活动。"
+    },
+    {
+      "prerequisite": "english.stage-adaptation-preserve-causal-clue-and-viewpoint",
+      "unlocks": "english.she54-six-upper-distinct-drama-shift",
+      "strength": "helpful",
+      "reason": "按人物视角还原台词与舞台动作，比较同一角色在关键事件前后的措辞与动作，指出态度变化。"
+    },
+    {
+      "prerequisite": "english.read-food-memories-with-a-specific-sensory-clue",
+      "unlocks": "english.she54-six-upper-distinct-family-image",
+      "strength": "helpful",
+      "reason": "从唤起家庭记忆的味道或声音入手，再回读比喻后的诗句，找出家人与所比事物共享的特点。"
+    },
+    {
+      "prerequisite": "english.follow-a-problem-suggestion-and-response-in-an-english-message",
+      "unlocks": "english.she54-six-upper-distinct-follow-up-care",
+      "strength": "helpful",
+      "reason": "在给建议前先用 What happened? 询问具体情况，再核对自己的回应是否针对同伴刚说的困难。"
+    },
+    {
+      "prerequisite": "english.tradition-description-separate-story-and-practice",
+      "unlocks": "english.she54-six-upper-distinct-food-legend",
+      "strength": "helpful",
+      "reason": "在传统食物的起源故事前保留 Legend has it that 等提示语，把传说同今天可观察的做法分开。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-leftovers",
+      "unlocks": "english.she54-six-upper-distinct-missing-shopping-item",
+      "strength": "helpful",
+      "reason": "用冰箱清单核对备料对话中的已有食材，把缺少或数量不够的项目列入购物单。"
+    },
+    {
+      "prerequisite": "english.procedure-sequence-dependencies",
+      "unlocks": "english.she54-six-upper-distinct-ordered-instructions",
+      "strength": "helpful",
+      "reason": "先用顺序词还原食谱中必须先做的事，再把各步改成动词原形开头的短指令。"
+    },
+    {
+      "prerequisite": "english.habit-today-action-contrast",
+      "unlocks": "english.she54-six-upper-distinct-phone-now",
+      "strength": "helpful",
+      "reason": "从电话里的 now 确定正在发生的动作，再按说话人选择 am、is 或 are 并接动词的 -ing 形式。"
+    },
+    {
+      "prerequisite": "english.caption-an-event-photo-with-participant-action-and-time",
+      "unlocks": "english.she54-six-upper-distinct-photo-location-action",
+      "strength": "helpful",
+      "reason": "给校园照片中的同一组学生分别回答 Where are they? 和 What are they doing?，将地点和动作分栏。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-pieces",
+      "unlocks": "english.she54-six-upper-distinct-quantity-choices",
+      "strength": "helpful",
+      "reason": "对照早餐对话中的面包和面包片，按食物呈现形式选择 bread 或 two pieces of bread 等表达。"
+    },
+    {
+      "prerequisite": "english.plan-review-separate-action-completion-from-outcome",
+      "unlocks": "english.she54-six-upper-distinct-reading-plan-log",
+      "strength": "helpful",
+      "reason": "把计划中的目标页数和日志中的已读页数标在同一日期下，再说明完成了多少、还差多少。"
+    },
+    {
+      "prerequisite": "english.follow-food-route-from-source-to-table",
+      "unlocks": "english.she54-six-upper-distinct-recipe-card-fields",
+      "strength": "helpful",
+      "reason": "先从做菜故事中摘出原料名称，再按每种原料何时被用到检查制作步骤的顺序。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-polar",
+      "unlocks": "english.she54-six-upper-distinct-reply-boundaries",
+      "strength": "helpful",
+      "reason": "对读 You can join. 和 Can you join?，核对校园回帖中的句首大写、词序及句末标点。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-lower-distinct-mind-map-use",
+      "unlocks": "english.she54-six-upper-distinct-self-check-sentences",
+      "strength": "helpful",
+      "reason": "将借助思维导图完成的步骤与独立完成的步骤分列，再用一次不看提示的组句结果核对自评项目。"
+    },
+    {
+      "prerequisite": "english.caption-an-event-photo-with-participant-action-and-time",
+      "unlocks": "english.she54-six-upper-distinct-sports-report-action",
+      "strength": "helpful",
+      "reason": "先把照片中的运动员和动作对上，再写运动会报道，无法从图片确认的名次需另查成绩。"
+    },
+    {
+      "prerequisite": "english.will-or-going-to-by-evidence-and-decision-time",
+      "unlocks": "english.she54-six-upper-distinct-travel-plan-subject",
+      "strength": "helpful",
+      "reason": "先确认出行决定已经作出，再把 I am going to 改为 They are going to，核对人称变化后地点和行动仍一致。"
+    },
+    {
+      "prerequisite": "english.read-a-travel-heading-by-checking-shared-comparison-points",
+      "unlocks": "english.she54-six-upper-distinct-travel-post-theme",
+      "strength": "helpful",
+      "reason": "在旅行帖中找出多项活动共同指向的内容，再用它核对标题是否概括全文还是只写了一站。"
+    },
+    {
+      "prerequisite": "english.contextual-polite-request",
+      "unlocks": "english.thank-apology-response",
+      "strength": "helpful",
+      "reason": "先听清上一句是在感谢还是道歉，再分别选择 You're welcome 或 That's all right 等合适回应。"
+    },
+    {
+      "prerequisite": "english.personal-plan-trace-needed-precondition-and-contingency",
+      "unlocks": "english.write-a-future-self-letter-with-a-checkable-next-step",
+      "strength": "helpful",
+      "reason": "在写给未来自己的信里，把长期目标拆成一件有日期、有完成标志的小任务，再说明到时怎样核对。"
+    },
+    {
+      "prerequisite": "geography.atlas-legend",
+      "unlocks": "english.colour-key-read-map-symbol",
+      "strength": "helpful",
+      "reason": "用地图中先看图例再读符号的方法，在英文说明里找到每种颜色对应的对象，再回图中核对。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-timeline",
+      "unlocks": "english.separate-invention-and-discovery-in-an-english-timeline",
+      "strength": "helpful",
+      "reason": "把英语科技材料里的三个年份按实际间隔标在时间轴上，再分别写上发现、发明或应用对应的事件。"
+    },
+    {
+      "prerequisite": "math.read-count-table-intersection",
+      "unlocks": "english.she54-six-lower-distinct-host-update",
+      "strength": "helpful",
+      "reason": "用行列交叉定位任务格，再按英语问答修改对应人名，避免把同一任务的其他日期一起改掉。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-reschedule",
+      "unlocks": "english.she54-six-lower-distinct-programme-slot",
+      "strength": "helpful",
+      "reason": "为活动周中相邻的两项安排留出换场时间，检查英文日程给出的场地和时段能否衔接。"
+    },
+    {
+      "prerequisite": "math.jj4a-return-cost",
+      "unlocks": "english.she54-six-lower-distinct-polar-view",
+      "strength": "helpful",
+      "reason": "将旅行讨论里的交通费和住宿费按各自计价方式核算，再区分实际支出与同伴给出的省钱建议。"
+    },
+    {
+      "prerequisite": "chinese.keep-date-weekday-and-weather-in-a-diary-heading-before-its-story",
+      "unlocks": "english.she54-six-lower-distinct-diary-header",
+      "strength": "helpful",
+      "reason": "用日记首行的时间和天气定位当天记录，再检查英文正文中的活动是否与这一天对应。"
+    },
+    {
+      "prerequisite": "chinese.make-a-festival-report-with-time-place-and-source",
+      "unlocks": "english.she54-six-lower-distinct-post-plan",
+      "strength": "helpful",
+      "reason": "对照节日调查的资料来源，在英语帖子中分开写亲身经历和从他人处听来的活动。"
+    },
+    {
+      "prerequisite": "chinese.match-caption-table-and-scope",
+      "unlocks": "english.she54-six-lower-distinct-person-evidence",
+      "strength": "helpful",
+      "reason": "把图注与资料卡中的同一人物配对，核查英文姓名与贡献是否分别有文字依据。"
+    },
+    {
+      "prerequisite": "chinese.shift-viewpoint-with-travel-transition",
+      "unlocks": "english.she54-six-upper-distinct-travel-post-theme",
+      "strength": "helpful",
+      "reason": "用旅行帖中表示地点转换的语句划分各站，再把几站共同的活动归纳成一个英语主题。"
+    },
+    {
       "prerequisite": "english.picture-caption-matching",
       "unlocks": "english.pep4-farm-photo-log-record-seen-or-uncertain-separately",
       "strength": "helpful",
