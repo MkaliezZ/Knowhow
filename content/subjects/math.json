@@ -258153,6 +258153,348 @@
   ],
   "links": [
     {
+      "prerequisite": "math.multiplication-distribution",
+      "unlocks": "math.bnu-seven-upper-split",
+      "strength": "helpful",
+      "reason": "把公分母作为括号外的乘数，逐项相乘后分别约分，检查括号内有没有漏乘的项。"
+    },
+    {
+      "prerequisite": "math.reciprocal-product-one-and-zero-exception",
+      "unlocks": "math.bnu-seven-upper-reciprocal",
+      "strength": "helpful",
+      "reason": "先用乘积为一核对每个非零除数的倒数，再从左往右逐个把除法换成乘倒数，保留原来的被除数。"
+    },
+    {
+      "prerequisite": "math.reciprocal-product-one-and-zero-exception",
+      "unlocks": "math.sh54-6a-distinct-reciprocals",
+      "strength": "helpful",
+      "reason": "逐对检查两张卡上的数相乘是否为一，配成一对就移走两张，遇到一或负一也要核对是否有第二张卡。"
+    },
+    {
+      "prerequisite": "math.decimal-multiply-scale",
+      "unlocks": "math.bnu-five-upper-tip-zeros",
+      "strength": "helpful",
+      "reason": "先按两个因数的小数位数在积中点好小数点，再去掉小数部分末尾的零，保留用来占位的零。"
+    },
+    {
+      "prerequisite": "math.bnu-four-lower-grid-field",
+      "unlocks": "math.decimal-multiply-scale",
+      "strength": "helpful",
+      "reason": "把单位正方形的两边都分成一百份，用一小格占整个正方形的万分之一解释两个两位小数相乘时积的位数。"
+    },
+    {
+      "prerequisite": "math.decimal-long-division-place-wise-by-integer",
+      "unlocks": "math.sh54-5a-decimal-quotient-point",
+      "strength": "helpful",
+      "reason": "把个位分剩的量换成十分之一继续分，指出商中哪一位表示几个一，再在它的右边点上小数点。"
+    },
+    {
+      "prerequisite": "math.decimal-trailing-zeros-equivalent-units",
+      "unlocks": "math.pep4b-tail",
+      "strength": "helpful",
+      "reason": "将一分米再分成十厘米，比较零点一米与零点一零米对应的线段，再解释为何整数末尾添零不能照搬这个结论。"
+    },
+    {
+      "prerequisite": "math.sh54-5a-factor-vs-one",
+      "unlocks": "math.division-by-fraction-predict-result-relative-to-input",
+      "strength": "helpful",
+      "reason": "把商与正除数相乘还原正被除数，按除数大于一还是小于一判断商与被除数的大小。"
+    },
+    {
+      "prerequisite": "math.mixed-operations-priority-and-parentheses",
+      "unlocks": "math.jj4a-bn-input-check",
+      "strength": "helpful",
+      "reason": "先标出括号和乘除的计算顺序，再分步按键，用估出的数量级检查结果是否可能输错。"
+    },
+    {
+      "prerequisite": "math.sh54-5a-period-increments",
+      "unlocks": "math.bnu-five-upper-rain-delta",
+      "strength": "helpful",
+      "reason": "从两次累计示数中确定同一时段的起点和终点，将小数点对齐，用末读数减初读数求这一段的用量。"
+    },
+    {
+      "prerequisite": "math.mean-by-equal-sharing-redistribution",
+      "unlocks": "math.bnu-two-lower-stride-total",
+      "strength": "helpful",
+      "reason": "用一段已知距离除以所走步数得到平均步长，再乘另一段的步数，说明步长变化为什么会影响估计。"
+    },
+    {
+      "prerequisite": "math.pep4a-affordable",
+      "unlocks": "math.bnu-three-lower-pack-swap",
+      "strength": "helpful",
+      "reason": "先按所需数量剔除供应不足的方案，再按同一购买任务比较实际要付的总费用。"
+    },
+    {
+      "prerequisite": "math.round-decimal-quotient-for-purpose",
+      "unlocks": "math.jj4a-album-select",
+      "strength": "helpful",
+      "reason": "用待装总量除以单个容器容量，余下的部分也要有容器可装，再按各方案所需的整数个容器比较总价。"
+    },
+    {
+      "prerequisite": "math.pep1b-roll-hundred",
+      "unlocks": "math.bnu-three-lower-reschedule",
+      "strength": "helpful",
+      "reason": "把旅行活动按开始时间排序，给上一项的结束时刻加上转场时间，再与下一项开始时刻比较。"
+    },
+    {
+      "prerequisite": "math.price-quantity-total-cost-role",
+      "unlocks": "math.jj4a-return-cost",
+      "strength": "helpful",
+      "reason": "分别写出单程票价对应的乘车次数与每晚房价对应的住宿晚数，各自求积后再合计。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-reorder",
+      "unlocks": "math.keep-the-sign-when-exchanging-rational-addends",
+      "strength": "helpful",
+      "reason": "先将减法改写为加上相反数，给每个加数连同符号画圈，再交换整项的位置。"
+    },
+    {
+      "prerequisite": "math.intersecting-lines-angle-chain-anchor-relations",
+      "unlocks": "math.recover-parallel-angle-from-neighbor",
+      "strength": "helpful",
+      "reason": "先在同一交点用平角减去已知角求出邻补角，再沿截线核对它与另一交点处的角是否同位且相等。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-cube",
+      "unlocks": "math.bnu-eight-upper-scale",
+      "strength": "helpful",
+      "reason": "从正方体棱长自乘三次得到体积，反过来由体积求棱长，再用同样的关系把体积倍数还原成棱长倍数。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-powersign",
+      "unlocks": "math.bnu-eight-upper-sign",
+      "strength": "helpful",
+      "reason": "负数的三次方仍为负数，用候选立方根连乘三次，逐项核对符号和绝对值。"
+    },
+    {
+      "prerequisite": "math.identify-the-radicand-from-the-scope-of-the-radical-sign",
+      "unlocks": "math.bnu-eight-upper-mix",
+      "strength": "helpful",
+      "reason": "沿两条根号横线分别标出覆盖范围，先辨认内层的根指数和被开方数，再把结果代入外层。"
+    },
+    {
+      "prerequisite": "math.rational-irrational-operation-invariance-and-counterexample",
+      "unlocks": "math.bnu-eight-upper-polynomial-check",
+      "strength": "helpful",
+      "reason": "对连续几个输入都成立的猜想，另选零、负数或边界值检查，找到一个合法反例就能推翻全称判断。"
+    },
+    {
+      "prerequisite": "math.sh54-2a-reverse-two-digit-cards",
+      "unlocks": "math.bound-the-shorter-enumeration-by-reserving-one-of-the-other-kind",
+      "strength": "helpful",
+      "reason": "从限额中先扣除另一类至少一件的费用，再用剩余金额确定第一类最多能列到几件。"
+    },
+    {
+      "prerequisite": "math.convert-historical-length-with-a-specified-shi-to-metric-standard",
+      "unlocks": "math.choose-a-fractional-unit-from-the-rate-between-measures",
+      "strength": "helpful",
+      "reason": "把一个大单位换成若干相同的小单位，再把其中一个小单位写成整个大单位的几分之一。"
+    },
+    {
+      "prerequisite": "math.triangle-interior-angle-sum-missing-angle",
+      "unlocks": "math.classify-a-triangle-after-reconstructing-its-covered-angle",
+      "strength": "helpful",
+      "reason": "用一百八十度减去已知两个角的和，补出第三个角后找出最大角，再与直角比较。"
+    },
+    {
+      "prerequisite": "math.copy-a-segment-using-fixed-compass-opening",
+      "unlocks": "math.compare-a-triangle-perimeter-with-a-segment-by-joining-side-copies",
+      "strength": "helpful",
+      "reason": "在同一射线上依次接量三条边，每次从上一段终点开始，再比较总长与给定线段。"
+    },
+    {
+      "prerequisite": "math.pep1b-zero-place",
+      "unlocks": "math.compare-gaps-on-both-sides-of-a-round-number",
+      "strength": "helpful",
+      "reason": "把到左右整十数的距离比较推广到任意目标数，分别用大数减小数，差较小的更接近目标。"
+    },
+    {
+      "prerequisite": "math.compare-equal-numerator-fractions-by-the-size-of-one-share",
+      "unlocks": "math.compare-the-share-of-a-fixed-selection-in-different-collections",
+      "strength": "helpful",
+      "reason": "取出的件数相同，分别写出它占两个总数的分数，再从每一份大小解释为什么总数越大占比越小。"
+    },
+    {
+      "prerequisite": "math.triangle-interior-angle-sum-missing-angle",
+      "unlocks": "math.derive-quadrilateral-angle-sum-by-accounting-for-partition-angles",
+      "strength": "helpful",
+      "reason": "先沿对角线把凸四边形分成两个三角形，再比较从内部一点连向四个顶点的分法，说明后一种要扣除中心的一周角。"
+    },
+    {
+      "prerequisite": "math.fraction-numerator-counting-unit",
+      "unlocks": "math.find-several-equal-groups-from-a-total-and-a-fraction",
+      "strength": "helpful",
+      "reason": "先用总数除以分母求出一份有多少，再用分子确定要合计几份。"
+    },
+    {
+      "prerequisite": "math.spot-a-missing-rate-in-a-historical-measure-conversion",
+      "unlocks": "math.find-several-parts-of-a-jin-under-different-liang-standards",
+      "strength": "helpful",
+      "reason": "先查资料采用一斤十两还是一斤十六两，再把各自的一斤等分成两份，核对半斤分别是五两还是八两。"
+    },
+    {
+      "prerequisite": "math.prove-a-guaranteed-occupancy-from-the-most-even-possible-allocation",
+      "unlocks": "math.find-the-first-draw-for-a-given-count-of-one-colour",
+      "strength": "helpful",
+      "reason": "先让每一类都比目标件数少一件，合计出仍能避开目标的最大总数，再添一件说明为什么一定达标。"
+    },
+    {
+      "prerequisite": "math.hold-total-work-fixed-when-the-completion-time-changes",
+      "unlocks": "math.separate-completed-work-before-finding-the-second-stage-rate",
+      "strength": "helpful",
+      "reason": "用原计划每天完成量乘原定天数还原任务总量，再扣掉已经完成的部分，按剩余天数反求新效率。"
+    },
+    {
+      "prerequisite": "math.construct-circle-fixed-center-radius",
+      "unlocks": "math.justify-an-equilateral-triangle-by-two-equal-radius-arcs",
+      "strength": "helpful",
+      "reason": "分别以两个已知顶点为圆心画相同半径的弧，说明交点为什么同时满足到两个顶点距离相等的条件。"
+    },
+    {
+      "prerequisite": "math.match-the-time-unit-to-a-work-rate-before-multiplying",
+      "unlocks": "math.separate-completed-work-before-finding-the-second-stage-rate",
+      "strength": "helpful",
+      "reason": "先按效率的时间单位把工时换成小时或分钟，再求已经完成的总量，避免把分钟数直接乘每小时的完成量。"
+    },
+    {
+      "prerequisite": "math.decide-which-zero-blocks-are-spoken-in-a-large-integer",
+      "unlocks": "math.maximize-a-number-while-controlling-how-many-zeros-are-read",
+      "strength": "helpful",
+      "reason": "将数字卡按数级排好，分别圈出级末的零和级内需要读出的零，读一遍核对次数。"
+    },
+    {
+      "prerequisite": "math.translate-spoken-fraction-into-unit-and-count",
+      "unlocks": "math.name-a-fraction-of-a-collection-by-counting-equal-groups",
+      "strength": "helpful",
+      "reason": "把整组物品当作一个整体，按每组同样多分好，再用总组数和选中组数分别确定分母和分子。"
+    },
+    {
+      "prerequisite": "math.combine-a-sequence-of-calculations-by-replacing-intermediate-results",
+      "unlocks": "math.protect-the-whole-divisor-when-merging-steps",
+      "strength": "helpful",
+      "reason": "将前一步的结果放回除数位置时，把求这个结果的整个算式括起来，再按原顺序试算。"
+    },
+    {
+      "prerequisite": "math.check-the-circular-order-of-an-eight-direction-dial",
+      "unlocks": "math.read-a-vane-against-a-rotated-compass-dial",
+      "strength": "helpful",
+      "reason": "先按顺时针顺序核对方位盘，再根据图例分清箭头表示吹去的方向还是来向，按风吹来的方向命名。"
+    },
+    {
+      "prerequisite": "math.convert-historical-length-with-a-specified-shi-to-metric-standard",
+      "unlocks": "math.read-tenths-of-a-metre-from-decimetre-intervals",
+      "strength": "helpful",
+      "reason": "把一米换成十分米，逐段数出米尺上经过的分米间隔，再写成十分之几米。"
+    },
+    {
+      "prerequisite": "math.construct-circle-fixed-center-radius",
+      "unlocks": "math.recognize-a-circle-by-a-constant-distance-during-rotation",
+      "strength": "helpful",
+      "reason": "把转动中的固定点看作圆心，检查运动点到它的距离是否始终等于圆规开口，再根据转过的范围区分圆弧和整圆。"
+    },
+    {
+      "prerequisite": "math.compare-equal-numerator-fractions-by-the-size-of-one-share",
+      "unlocks": "math.reconcile-equal-parts-with-a-change-in-grouping-of-one-whole",
+      "strength": "helpful",
+      "reason": "保持同一张纸大小不变，比较平均分成四份和八份时的一份，说明等分数加倍后分数单位怎样变化。"
+    },
+    {
+      "prerequisite": "math.division-multiplication-fact-family",
+      "unlocks": "math.reverse-a-unit-fraction-to-state-a-whole-number-multiple",
+      "strength": "helpful",
+      "reason": "把一份的数量乘份数还原总数，再把一份占总数几分之一改说成总数是一份的几倍。"
+    },
+    {
+      "prerequisite": "math.pep3b-verify-residue",
+      "unlocks": "math.round-a-minimum-daily-plan-up-when-a-deadline-leaves-a-remainder",
+      "strength": "helpful",
+      "reason": "用天数乘每天的计划量再加余数还原总任务，有余数时检查按原商每天完成是否会超过截止日期。"
+    },
+    {
+      "prerequisite": "math.pep2b-sum-or-gap",
+      "unlocks": "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time",
+      "strength": "helpful",
+      "reason": "先求一辆车在规定时间内运了多少，把每辆车同样的运量看作一组，再乘车辆数。"
+    },
+    {
+      "prerequisite": "math.classify-a-historical-unit-by-the-quantity-measured",
+      "unlocks": "math.separate-a-literal-quantity-in-an-idiom-from-a-measurement",
+      "strength": "helpful",
+      "reason": "先按长度或质量辨认成语中的计量单位，再说明换算得到的是字面数量，实际情况还要有测量记录。"
+    },
+    {
+      "prerequisite": "math.large-number-truncated-unit-vs-rounding",
+      "unlocks": "math.separate-an-exact-change-to-wan-or-yi-units-from-rounding",
+      "strength": "helpful",
+      "reason": "从整万数的准确改写出发，再核对改写成亿时是否改变原值，凡按指定位舍入都要标明近似。"
+    },
+    {
+      "prerequisite": "math.pep1b-neighbours",
+      "unlocks": "math.statistics-context-scope-bounded-claim",
+      "strength": "helpful",
+      "reason": "按行列标题找到数据后，再读总标题、时间和参与对象，判断结论能否推广到表外的人群。"
+    },
+    {
+      "prerequisite": "math.pep3b-verify-residue",
+      "unlocks": "math.test-a-candidate-count-by-dividing-the-unassigned-total-exactly",
+      "strength": "helpful",
+      "reason": "每列出一种数量就扣除它占用的总量，再用余下的量除以另一类的每份数量，核对余数是否为零。"
+    },
+    {
+      "prerequisite": "math.trace-a-half-of-the-remainder-back-to-the-starting-strip",
+      "unlocks": "math.track-a-single-cell-after-repeated-paper-halving",
+      "strength": "helpful",
+      "reason": "每次对折都把原来的一份再平分，展开后数出同样大的小格，核对一格占原纸的份额。"
+    },
+    {
+      "prerequisite": "math.verify-equal-area-before-naming-one-of-several-pieces",
+      "unlocks": "math.translate-spoken-fraction-into-unit-and-count",
+      "strength": "helpful",
+      "reason": "先确认所有小块等大，再用总块数说清每一份是几分之一，用取出的块数读出所表示的分数。"
+    },
+    {
+      "prerequisite": "civics.budget-for-need-before-promotion",
+      "unlocks": "math.bnu-three-lower-pack-swap",
+      "strength": "helpful",
+      "reason": "从实际需要列出必须满足的数量条件，剔除低价但数量不足的选项，再比较能满足需要的方案。"
+    },
+    {
+      "prerequisite": "civics.identify-what-screen-time-displaces",
+      "unlocks": "math.bnu-three-lower-reschedule",
+      "strength": "helpful",
+      "reason": "对照调整前后的旅行计划，找出延长一项活动后被占用的时段，核对是否仍赶得上下一项安排。"
+    },
+    {
+      "prerequisite": "english.jieli5a-rev2-keep-the-party-date-apart-from-actions-at-each-reported-moment",
+      "unlocks": "math.jj4a-return-cost",
+      "strength": "helpful",
+      "reason": "先从时间标记中辨认到达日与离开日，再数清中间经过的夜晚，分别列出住宿和往返车费。"
+    },
+    {
+      "prerequisite": "chinese.retain-the-scope-of-an-approximation-and-a-guess-when-summarizing-an-observation-text",
+      "unlocks": "math.separate-an-exact-change-to-wan-or-yi-units-from-rounding",
+      "strength": "helpful",
+      "reason": "将摘记中的约字与原始数字对照，判断改用万作单位后是等值改写还是取了近似值。"
+    },
+    {
+      "prerequisite": "civics.keep-the-denominator-and-reported-period-when-sharing-a-civic-technology-result",
+      "unlocks": "math.statistics-context-scope-bounded-claim",
+      "strength": "helpful",
+      "reason": "把统计对象、时间和指标连同数字一起写下，再逐项核对图表能否支持面向更大范围的结论。"
+    },
+    {
+      "prerequisite": "civics.read-the-time-and-scope-of-an-incomplete-public-safety-summary",
+      "unlocks": "math.statistics-context-scope-bounded-claim",
+      "strength": "helpful",
+      "reason": "圈出报道中的截至日期和不完全统计等限定语，检查转成图表后是否仍保留这些限制。"
+    },
+    {
+      "prerequisite": "civics.read-which-travel-context-a-paper-reminder-covers-without-planning-a-route",
+      "unlocks": "math.jj4a-return-cost",
+      "strength": "helpful",
+      "reason": "将车票按去程和返程归档，房费另按住宿日期排列，核对每笔支出是否只计算了一次。"
+    },
+    {
       "prerequisite": "math.pep1a-fruit-kinds",
       "unlocks": "math.pep1a-object-shape",
       "strength": "helpful",

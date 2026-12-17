@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R633 · Five-four mathematics practice
+
+The graph adds 50 links within mathematics and seven from civics, English and Chinese. For example, students check an itinerary by adding travel time to the end of one activity and comparing the result with the start of the next.
+
+Use the R633 graph with R606 practice. Mathematics placements needing general practice fell from 50 to zero across 558 registered five-four records. Across nine subjects, 21,408 of 22,064 registered placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 656.
+
 ## R632 · Mathematics practice in grades 1–3
 
 The graph adds 55 links within mathematics and eight from Chinese, civics and English. Students sort classroom supplies by use, regroup them by three-dimensional shape and explain why the same item can change groups.
