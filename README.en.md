@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R626 · Five-four chemistry practice
+
+The graph adds 55 links within chemistry, three from physics and two from mathematics. Students plot a pH reading interval on a number line. If it spans the neutral value, a more precise measurement is needed to classify the sample.
+
+Use the R626 graph with R606 practice. Of 303 registered five-four chemistry placements, none now require general practice on either main route, down from 64. Across nine subjects, 21,094 of 22,064 registered placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 970.
+
 ## R625 · Measurement in physics using mathematics
 
 The graph adds 35 links within physics and eight from mathematics to physics. Students plot the measured density range and candidate materials’ density ranges on one number line. If several materials overlap the measured range, identifying the material requires further evidence.

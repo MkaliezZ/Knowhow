@@ -80410,6 +80410,366 @@
   ],
   "links": [
     {
+      "prerequisite": "chemistry.distinguish-relative-mass-column-from-periodic-table-order",
+      "unlocks": "chemistry.calculate-relative-formula-mass-by-counting-atoms-and-keeping-coefficients-out",
+      "strength": "helpful",
+      "reason": "按元素符号查对相对原子质量，分别乘以一个分子中该元素的原子个数，再将各项相加。"
+    },
+    {
+      "prerequisite": "chemistry.select-a-qualitative-indicator-or-ph-paper-by-the-needed-acidity-result",
+      "unlocks": "chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount",
+      "strength": "helpful",
+      "reason": "先看测量方法能分辨到什么程度，再比较同温溶液的酸碱性强弱，避免把两个 pH 数值的比当作酸性强弱的倍数。"
+    },
+    {
+      "prerequisite": "chemistry.separate-the-equation-total-relationship-from-time-based-comparisons",
+      "unlocks": "chemistry.compare-catalysed-and-uncatalysed-rate-with-matched-endpoints",
+      "strength": "helpful",
+      "reason": "在相同时间尺度上比较有无催化剂的反应曲线，把速率变化和最终生成量分开说明。"
+    },
+    {
+      "prerequisite": "chemistry.reconcile-regional-water-reallocation-without-counting-the-same-volume-twice",
+      "unlocks": "chemistry.compare-freshwater-availability-and-use-with-a-shared-place-and-time-window",
+      "strength": "helpful",
+      "reason": "先统一水量账本的地域边界和年份，再区分淡水总储量、可用资源量与当年用水量。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-an-experimental-result-from-a-claim-outside-the-tested-range",
+      "unlocks": "chemistry.compare-same-month-air-pollutant-records-before-attributing-an-emission-change",
+      "strength": "helpful",
+      "reason": "先核对监测地点、月份和统计时段，再比较同一污染物的浓度，说明哪些时段不能由这些记录代表。"
+    },
+    {
+      "prerequisite": "chemistry.pair-four-kinds-of-formula-statements-with-their-level-and-count-type",
+      "unlocks": "chemistry.compute-an-element-mass-fraction-from-formula-mass-and-check-label-denominators",
+      "strength": "helpful",
+      "reason": "先从化学式读出指定元素的原子个数，再用它对相对分子质量的贡献求质量分数，核对标签标的是化合物还是整份产品。"
+    },
+    {
+      "prerequisite": "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture",
+      "unlocks": "chemistry.concentration-fraction",
+      "strength": "helpful",
+      "reason": "先在均匀溶液中认清溶质和溶剂，再把已溶溶质的质量除以溶液总质量，避免把溶剂单独当作分母。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-a-necessary-condition-from-a-sufficient-set",
+      "unlocks": "chemistry.isolate-water-and-oxygen-effects-in-matched-iron-corrosion-records",
+      "strength": "helpful",
+      "reason": "分别找出只有水或氧气条件不同的对照记录，区分锈蚀所需条件与加快锈蚀的环境因素。"
+    },
+    {
+      "prerequisite": "chemistry.match-instrument-parts-to-their-functions-in-an-appendix",
+      "unlocks": "chemistry.select-a-liquid-volume-measurement-by-meniscus-range-and-resolution",
+      "strength": "helpful",
+      "reason": "在器材表中认出量取液体的仪器，再按量程、分度值和液面位置核对体积读数。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-a-reagent-label-from-an-observed-appearance",
+      "unlocks": "chemistry.apply-the-rain-sample-threshold-only-to-records-of-rain",
+      "strength": "helpful",
+      "reason": "用采样编号把降水和其他水样分开，只有确认属于降水的记录才按题给酸雨标准判断。"
+    },
+    {
+      "prerequisite": "chemistry.test-mass-conservation-with-a-closed-boundary-and-the-balance-resolution",
+      "unlocks": "chemistry.audit-a-sodium-chloride-solution-preparation-by-weighing-transfer-and-label-records",
+      "strength": "helpful",
+      "reason": "沿称量和转移过程追踪哪一部分物质有损失，再分别修正氯化钠质量与溶液总质量，判断质量分数的偏差方向。"
+    },
+    {
+      "prerequisite": "chemistry.bracket-a-dissolving-threshold-with-tabulated-solubility-values",
+      "unlocks": "chemistry.choose-cooling-or-evaporation-crystallization-by-solubility-change-and-objective",
+      "strength": "helpful",
+      "reason": "用相邻温度的溶解度数据约束完全溶解的温区，再根据冷却时溶解度变化的幅度判断能否靠降温析晶。"
+    },
+    {
+      "prerequisite": "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture",
+      "unlocks": "chemistry.calculate-dilution-with-conserved-solute-mass-and-a-changing-total",
+      "strength": "helpful",
+      "reason": "分清加水时增加的是溶剂，原有溶质质量保持不变，再由目标质量分数反求最终溶液质量。"
+    },
+    {
+      "prerequisite": "chemistry.read-how-model-particles-are-grouped-when-atom-inventories-match",
+      "unlocks": "chemistry.check-fixed-composition-by-reducing-counts-from-differently-sized-particle-models",
+      "strength": "helpful",
+      "reason": "从各批模型分别数出每种原子的总数，再按相同的元素顺序约成最简比，消除模型数量不同造成的差异。"
+    },
+    {
+      "prerequisite": "chemistry.select-a-qualitative-indicator-or-ph-paper-by-the-needed-acidity-result",
+      "unlocks": "chemistry.check-which-acidity-classes-a-reading-interval-can-support",
+      "strength": "helpful",
+      "reason": "根据测量方法确定可能的读数范围，再检查整个范围是否落在中性值的同一侧，跨界时保留不确定性。"
+    },
+    {
+      "prerequisite": "chemistry.pair-four-kinds-of-formula-statements-with-their-level-and-count-type",
+      "unlocks": "chemistry.choose-a-valence-from-a-multiple-value-row-using-the-specific-compound",
+      "strength": "helpful",
+      "reason": "先把化学式下标读成原子个数，再用已知化合价和化合物中正负化合价代数和为零的条件筛选候选值。"
+    },
+    {
+      "prerequisite": "chemistry.compare-equal-sample-masses-by-the-composition-mass-ratio",
+      "unlocks": "chemistry.combine-unequal-rock-sample-masses-using-the-element-amounts",
+      "strength": "helpful",
+      "reason": "先按组成比求出各份等质量样品中目标元素的质量，再合并这些质量，用样品总质量核算整体占比。"
+    },
+    {
+      "prerequisite": "chemistry.match-an-open-system-mass-graph-to-an-exit-interval",
+      "unlocks": "chemistry.compare-local-ph-changes-using-the-graph-horizontal-span",
+      "strength": "helpful",
+      "reason": "借用分段读图的方法，分别记录每段的起止横坐标与 pH 变化量，区分下降幅度大和单位横轴跨度内下降快。"
+    },
+    {
+      "prerequisite": "chemistry.convert-mineral-label-figures-between-compound-and-element",
+      "unlocks": "chemistry.compare-matching-nutrition-amounts-and-distinguish-ingredient-and-nutrient-labels",
+      "strength": "helpful",
+      "reason": "先查标签按每份还是每百克标示，再折算到同一份量比较营养素，配料名称用于核对来源。"
+    },
+    {
+      "prerequisite": "chemistry.choose-cooling-or-evaporation-crystallization-by-solubility-change-and-objective",
+      "unlocks": "chemistry.compare-saturated-mass-fractions-at-a-solubility-intersection-and-check-sample-status",
+      "strength": "helpful",
+      "reason": "在溶解度曲线交点读出共同温度和溶解度，确认两份都是该温度的饱和溶液后再比较溶质质量分数。"
+    },
+    {
+      "prerequisite": "chemistry.compare-mineral-resource-options-with-stock-flow-and-recovery-records",
+      "unlocks": "chemistry.compare-scrap-metal-collection-value-using-accepted-mass-and-unit-price",
+      "strength": "helpful",
+      "reason": "从金属回收记录中取实际入库量，按各类金属对应的计价单位折算后乘单价，避免用理论可回收量计价。"
+    },
+    {
+      "prerequisite": "chemistry.compare-solubility-changes-over-the-same-temperature-interval",
+      "unlocks": "chemistry.choose-cooling-or-evaporation-crystallization-by-solubility-change-and-objective",
+      "strength": "helpful",
+      "reason": "用同一对起止温度计算两种固体的溶解度增量，再判断相同水量下哪种饱和溶液降温时可能析出更多固体。"
+    },
+    {
+      "prerequisite": "chemistry.check-whether-reacted-mass-ledger-rows-share-one-equation-scale",
+      "unlocks": "chemistry.compute-active-reactant-in-a-solution-before-applying-a-balanced-mass-ratio",
+      "strength": "helpful",
+      "reason": "先由溶液总质量和质量分数求出溶质质量，再用实际参加反应的质量按方程式中的比例换算产物质量。"
+    },
+    {
+      "prerequisite": "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture",
+      "unlocks": "chemistry.convert-a-target-mass-fraction-to-a-solute-per-water-demand-before-checking-saturation",
+      "strength": "helpful",
+      "reason": "先从目标溶液质量扣除溶质质量得到水的质量，再按每百克水折算需求量，与指定温度的溶解度比较。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-missing-condition-records-from-known-absence",
+      "unlocks": "chemistry.describe-a-discrete-ph-series-without-inventing-between-reading-values",
+      "strength": "helpful",
+      "reason": "把没有读数的时点明确标成未测，只用相邻且有记录的两个时点判断 pH 下降还是持平。"
+    },
+    {
+      "prerequisite": "chemistry.read-cross-matched-solute-and-solvent-comparisons-from-a-two-by-two-record",
+      "unlocks": "chemistry.distinguish-a-faster-dissolving-process-from-a-larger-equilibrium-solubility",
+      "strength": "helpful",
+      "reason": "对照相同溶质、溶剂和温度下的记录，分别比较达到饱和所需时间和最终能溶解的质量。"
+    },
+    {
+      "prerequisite": "chemistry.separate-the-equation-total-relationship-from-time-based-comparisons",
+      "unlocks": "chemistry.distinguish-material-efficiency-from-reaction-speed",
+      "strength": "helpful",
+      "reason": "从反应进度记录读取达到相同产量所需的时间，再另查原料投入和剩余量，分别评价反应速度与利用率。"
+    },
+    {
+      "prerequisite": "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture",
+      "unlocks": "chemistry.distinguish-saturation-and-amount-after-splitting",
+      "strength": "helpful",
+      "reason": "同温下均匀分取不含未溶固体的溶液，比较每份的组成比例和实际溶质质量，说明饱和状态为何可以保持。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-tabulated-solubility-from-a-curve-estimate",
+      "unlocks": "chemistry.choose-cooling-or-evaporation-crystallization-by-solubility-change-and-objective",
+      "strength": "helpful",
+      "reason": "标明哪些溶解度来自表格、哪些由曲线估读，再用变化趋势判断结晶方法，避免把估读值当成精确界限。"
+    },
+    {
+      "prerequisite": "chemistry.separate-component-material-flow-from-operating-energy-supply-in-a-resource-map",
+      "unlocks": "chemistry.distinguish-waste-prevention-direct-reuse-and-material-recovery",
+      "strength": "helpful",
+      "reason": "沿物品从购入到废弃的路线标出改变发生在哪一步，区分减少购入、原物再用与回收加工。"
+    },
+    {
+      "prerequisite": "chemistry.compute-a-dry-air-component-volume-with-the-correct-mixture-denominator",
+      "unlocks": "chemistry.evaluate-an-oxygen-supply-model-by-output-rate-duration-and-a-demand-window",
+      "strength": "helpful",
+      "reason": "从给定气体组成和体积估算氧气量，再按供给时段核对每段可用量与需求，检查总量足够时是否仍有时段不足。"
+    },
+    {
+      "prerequisite": "chemistry.identify-solute-and-solvent-from-a-stable-uniform-mixture",
+      "unlocks": "chemistry.hold-temperature-and-solute-fixed-while-separating-solubility-from-capacity-as-water-amount-changes",
+      "strength": "helpful",
+      "reason": "区分水的实际质量和溶解度规定的水量基准，再判断定温改变水量时最多可溶质量怎样变化。"
+    },
+    {
+      "prerequisite": "chemistry.order-metals-relative-to-hydrogen-using-comparable-acid-evidence",
+      "unlocks": "chemistry.infer-incomplete-metal-order",
+      "strength": "helpful",
+      "reason": "先按记录将金属分到氢的两侧，再检查同侧金属之间有没有直接比较证据，保留尚不能确定的次序。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-an-experimental-result-from-a-claim-outside-the-tested-range",
+      "unlocks": "chemistry.interpret-school-air-sensor-data-with-colocation-time-and-pollutant-scope",
+      "strength": "helpful",
+      "reason": "先对照同地同时的仪器记录判断读数差异，再比较不同时段或地点的数据，标明监测结论适用的范围。"
+    },
+    {
+      "prerequisite": "chemistry.match-each-question-in-a-chemical-summary-to-the-record-that-can-answer-it",
+      "unlocks": "chemistry.map-chemistry-goals-to-evidence",
+      "strength": "helpful",
+      "reason": "把节水、减排等目标改写成能用数据回答的问题，为每项指标配上单位、比较基准和证据来源。"
+    },
+    {
+      "prerequisite": "chemistry.match-air-components-to-evidence-of-inertness-oxygen-support-and-industrial-use",
+      "unlocks": "chemistry.match-one-acid-and-many-uses",
+      "strength": "helpful",
+      "reason": "从气体性质与用途的对应表中找出同一物质的不同用途，再沿产品一栏核对它含有哪些不同成分。"
+    },
+    {
+      "prerequisite": "chemistry.combine-unequal-rock-sample-masses-using-the-element-amounts",
+      "unlocks": "chemistry.mix-solutions-of-the-same-solute-by-adding-component-masses-before-dividing",
+      "strength": "helpful",
+      "reason": "沿用合并样品时分别加总分子与分母的方法，先合计两份溶液中同一溶质的质量，再除以合并后的溶液质量。"
+    },
+    {
+      "prerequisite": "chemistry.reconcile-regional-water-reallocation-without-counting-the-same-volume-twice",
+      "unlocks": "chemistry.pair-a-water-conservation-message-with-a-record-that-could-check-it",
+      "strength": "helpful",
+      "reason": "先限定同一用水区域和统计时段，再对照措施前后的用水账本，检查人数和用水任务是否相当。"
+    },
+    {
+      "prerequisite": "chemistry.separate-component-material-flow-from-operating-energy-supply-in-a-resource-map",
+      "unlocks": "chemistry.place-waste-reduction-actions-at-their-material-cycle-stage",
+      "strength": "helpful",
+      "reason": "把原料投入、产品使用和废弃物流向分别标在图上，再看每项措施减少了哪一段的消耗或废弃物。"
+    },
+    {
+      "prerequisite": "chemistry.plot-solubility-points-from-one-solute-row",
+      "unlocks": "chemistry.choose-cooling-or-evaporation-crystallization-by-solubility-change-and-objective",
+      "strength": "helpful",
+      "reason": "将同种溶质的温度与溶解度逐对描点，读出降温时溶解度变化的方向，再判断降温结晶是否合适。"
+    },
+    {
+      "prerequisite": "chemistry.compare-a-temperature-interval-with-a-tabulated-melting-point",
+      "unlocks": "chemistry.read-a-metal-property-table-with-a-separate-range-and-typical-row",
+      "strength": "helpful",
+      "reason": "先判断实测范围是否全部落在允许范围内，再逐栏核对物性要求，区分确定合格和仅有可能合格。"
+    },
+    {
+      "prerequisite": "chemistry.convert-mineral-label-figures-between-compound-and-element",
+      "unlocks": "chemistry.read-fortification-claim-and-amount",
+      "strength": "helpful",
+      "reason": "分开读强化成分名称和含量的计量基准，再按一份食品的实际质量折算其中的元素质量。"
+    },
+    {
+      "prerequisite": "chemistry.trace-oxygen-transfer-between-labeled-particle-models",
+      "unlocks": "chemistry.read-oxygen-generation-equations-by-identifying-oxygen-sources-and-catalyst-roles",
+      "strength": "helpful",
+      "reason": "沿模型图追踪含氧粒子变化，再对照反应式中的含氧反应物，核对生成氧气中的氧元素来自哪里。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-poor-gas-solubility-from-zero-solubility",
+      "unlocks": "chemistry.read-the-special-dash-in-a-solubility-table-within-its-stated-conditions",
+      "strength": "helpful",
+      "reason": "先区分难溶和完全不溶，再按表注核对每种符号的含义，避免把空白格也读成难溶。"
+    },
+    {
+      "prerequisite": "chemistry.recompute-a-volume-difference-only-after-checking-both-reading-offsets",
+      "unlocks": "chemistry.infer-oxygen-share-from-selective-gas-removal-and-check-systematic-bias",
+      "strength": "helpful",
+      "reason": "先核对两次体积读数的基准和条件，求出净减少量后再除以初始空气体积，估计被去除气体所占比例。"
+    },
+    {
+      "prerequisite": "chemistry.match-each-question-in-a-chemical-summary-to-the-record-that-can-answer-it",
+      "unlocks": "chemistry.route-a-solution-question-to-the-right-branch-of-a-concept-map",
+      "strength": "helpful",
+      "reason": "根据题目要判断组成、浓度还是饱和状态列出所需证据，再在知识图中选择对应分支。"
+    },
+    {
+      "prerequisite": "chemistry.link-particle-theory-claims-to-their-historical-evidence",
+      "unlocks": "chemistry.separate-discovery-and-award-dates",
+      "strength": "helpful",
+      "reason": "把科学史材料中的年份同事件逐一配对，分别标出首次发现、后续解释与获奖时间。"
+    },
+    {
+      "prerequisite": "chemistry.test-base-classification-with-an-alkaline-salt-counterexample",
+      "unlocks": "chemistry.separate-familiar-name-and-formula-card",
+      "strength": "helpful",
+      "reason": "从俗称里含有碱字的物品查到具体成分，再分别判断物质类别和水溶液的酸碱性。"
+    },
+    {
+      "prerequisite": "chemistry.order-metals-relative-to-hydrogen-using-comparable-acid-evidence",
+      "unlocks": "chemistry.separate-metal-activity-predictions-from-recorded-verification",
+      "strength": "helpful",
+      "reason": "先由金属相对氢的位置写出预测，再把给定条件下的实际现象写在另一栏，检查两者是否一致。"
+    },
+    {
+      "prerequisite": "chemistry.trace-digestion-products-and-oxidation-as-different-fates-of-food-nutrients",
+      "unlocks": "chemistry.separate-nutrient-category-and-energy",
+      "strength": "helpful",
+      "reason": "先按成分列出营养物质，再沿体内变化记录查找能提供能量的证据，用两个标准分别归类。"
+    },
+    {
+      "prerequisite": "chemistry.track-molecular-identity-through-phase-change-and-chemical-rearrangement",
+      "unlocks": "chemistry.track-unaffected-particle-cards-separately-from-changed-cards",
+      "strength": "helpful",
+      "reason": "给变化前后的粒子图使用相同标签，逐类检查哪些粒子保留了原有身份，哪些只是组成原子仍在。"
+    },
+    {
+      "prerequisite": "chemistry.test-mass-conservation-with-a-closed-boundary-and-the-balance-resolution",
+      "unlocks": "chemistry.use-a-consistent-dry-mass-basis-before-comparing-two-salt-recovery-yields",
+      "strength": "helpful",
+      "reason": "核对称量中包含的容器和水分，统一到干物质质量后再比较实测产量与理论产量。"
+    },
+    {
+      "prerequisite": "chemistry.limit-a-water-quality-summary-to-the-independently-recorded-indicators",
+      "unlocks": "chemistry.use-an-air-quality-index-band-and-separate-the-leading-pollutant",
+      "strength": "helpful",
+      "reason": "把水质报告中逐项核对指标的方法用于空气质量日报，分别查总指数对应的等级和各污染物分指数。"
+    },
+    {
+      "prerequisite": "chemistry.use-hydrogen-as-order-marker",
+      "unlocks": "chemistry.order-metals-relative-to-hydrogen-using-comparable-acid-evidence",
+      "strength": "helpful",
+      "reason": "先把氢标作活动性顺序的参照点，再用给定反应记录判断金属相对于氢的位置，统计金属种类时排除氢。"
+    },
+    {
+      "prerequisite": "chemistry.pair-four-kinds-of-formula-statements-with-their-level-and-count-type",
+      "unlocks": "chemistry.write-a-neutral-formula-from-two-given-valences-in-the-simplest-integer-ratio",
+      "strength": "helpful",
+      "reason": "把化学式下标理解为组成粒子的个数比，用正负化合价总和为零求出配比，再检查能否同时约分。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-cylinder",
+      "unlocks": "chemistry.select-a-liquid-volume-measurement-by-meniscus-range-and-resolution",
+      "strength": "helpful",
+      "reason": "用物理课上读量筒的方法数清相邻标值间的间隔，再核对化学记录中体积单位和液面对应的读数。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "chemistry.interpret-school-air-sensor-data-with-colocation-time-and-pollutant-scope",
+      "strength": "helpful",
+      "reason": "把同地校对中的偶然波动和可纠正的仪器操作问题分开，再看两处空气监测值的差别能否支持地点间的比较。"
+    },
+    {
+      "prerequisite": "physics.measure-liquid-density-by-matching-transferred-volume-with-a-before-after-mass-difference",
+      "unlocks": "chemistry.audit-a-sodium-chloride-solution-preparation-by-weighing-transfer-and-label-records",
+      "strength": "helpful",
+      "reason": "对照转移前后的称量记录，核对质量差对应的物质实际进入了哪个容器，再判断配制结果的偏差。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-overlap",
+      "unlocks": "chemistry.check-which-acidity-classes-a-reading-interval-can-support",
+      "strength": "helpful",
+      "reason": "在同一数轴上标出可能的 pH 区间和题给酸碱性分区，检查读数范围是否同时落入多个分区。"
+    },
+    {
+      "prerequisite": "math.sh54-5a-period-increments",
+      "unlocks": "chemistry.compare-local-ph-changes-using-the-graph-horizontal-span",
+      "strength": "helpful",
+      "reason": "借用相邻记录之差除以实际间隔的方法，比较横轴跨度不同的两段曲线上 pH 的平均变化率。"
+    },
+    {
       "prerequisite": "chemistry.element-compound-classification",
       "unlocks": "chemistry.apply-elemental-substance-writing-conventions-to-mixed-cards",
       "strength": "helpful",
