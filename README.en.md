@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R602 · Evaluating sources in junior history
+
+Use the R602 graph and practice packs together. Six new basic and 14 new transfer questions (IDs containing `historical-evidence-`) plus 46 existing exercises close 66 gaps. Students check whether a chronicle covers the period in question, distinguish murals from modern adaptations and compare units across historical datasets.
+
+The bank holds 151,881 questions. Of 38,655 registered pairs, 325 still lack one practice mode across junior history (70), senior history (113) and biology (142). See `review/outcome-gaps.csv`. Textbook completeness and source verification require separate checks.
+
 ## R601 · Basic and transfer practice across English
 
 Use the R601 graph and practice packs together. Senior English adds 23 basic and 21 transfer questions (IDs containing `senior-context-review-`) and links 35 existing items to close 79 gaps. Students compare explanations, interpret irony, clarify indirect requests and check possessives. All 13,511 registered English outcome–topic pairs now have both modes, including 8,883 in compulsory education and 4,628 in senior high school.

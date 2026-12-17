@@ -225456,6 +225456,306 @@
       "correct": 1,
       "hint": "时间、设施数和人次是不同维度的记录。",
       "feedback": "两段材料从不同侧面展示组织能力。事件背景和计量口径不同，不能据此直接判断哪次成效更好。"
+    },
+    {
+      "id": "history.revolutionary-print-circulation-and-evidence.historical-evidence-2",
+      "topic": "history.revolutionary-print-circulation-and-evidence",
+      "prompt": "要研究晚清新式印刷品怎样把革命主张传给读者，哪组材料最能同时说明内容和传播范围？",
+      "hint": "分别寻找读者可能读到什么、书刊送到了哪里的证据。",
+      "feedback": "正文说明主张，印数与发行记录可追踪传播范围。实际接受程度还要查读者反应。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "印刷机的外观与厂房面积",
+        "作者的出生年份和同乡人数",
+        "小册子的正文、印数和各地发行记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.hundred-days-reform-measures-and-reversal.historical-evidence-3",
+      "topic": "history.hundred-days-reform-measures-and-reversal",
+      "prompt": "研究戊戌变法期间的新式教育举措，哪份材料能直接说明当时计划创办什么学校？",
+      "hint": "区分筹办时的制度文件和后来的校园记录。",
+      "feedback": "诏令可说明办学决策。要判断实际招生和课程实施情况，还需校务档案。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "后来学校举办校庆的合影",
+        "当时关于设立京师大学堂的诏令",
+        "当代校舍的测绘图"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.tokugawa-limited-trade-and-kanagawa-treaty.historical-evidence-4",
+      "topic": "history.tokugawa-limited-trade-and-kanagawa-treaty",
+      "prompt": "展览前栏介绍中古日本，后栏介绍德川幕府限制对外交往的做法。有人想把后栏规定写成整个中古日本都实行的制度。怎样核查？",
+      "hint": "比较历史社会时先检查制度的时间边界。",
+      "feedback": "德川幕府时期的限制不能直接套用于此前的中古社会。分期核对才能说明交往方式的变化。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只要都在日本，就把后栏规定直接移到前栏",
+        "按规定的颁行时间和适用港口分期，再找中古日本的交往记录比较",
+        "只用今天的港口分布反推两个时期的规定"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.steam-railways-and-market-integration.historical-evidence-10",
+      "topic": "history.steam-railways-and-market-integration",
+      "prompt": "比较早期铁路和水运对某地货物流通的影响，哪组资料能直接显示同一路段的运送效率？",
+      "hint": "先保持路线、货量和年份可比。",
+      "feedback": "相同运输任务下的耗时和费用能反映效率差别，工具的画面大小无法衡量货运表现。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "同年同货量的起点、终点、运输时间与费用",
+        "两种交通工具在纪念画上的大小",
+        "两位设计者的出生地和求学经历"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.historical-image-content-production-and-use.historical-evidence-12",
+      "topic": "history.historical-image-content-production-and-use",
+      "prompt": "电影重现一次历史集会，导演给人物补写了对话。要核实哪些说法当天确实出现过，先查什么？",
+      "hint": "把当时留下的记录和后来的艺术加工分开。",
+      "feedback": "现场笔记和会议记录有助核验发言，仍应比较不同记录。影片台词本身不能证明当日原话。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "影片海报中人物的位置",
+        "有明确日期和记录者的现场笔记或会议记录",
+        "观众最喜欢的台词排名"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.neolithic-farming-evidence.historical-evidence-17",
+      "topic": "history.neolithic-farming-evidence",
+      "prompt": "模拟聚落甲位于湿润河谷，多见稻谷遗存和架高地板。乙位于较干旱台地，多见粟粒和半地穴房址。哪条展签最符合证据？",
+      "hint": "分别按作物、房屋和环境比较两地。",
+      "feedback": "稻与粟、架高地板与半地穴房址构成两组差异。仅凭差异不能断定完全隔绝。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "两地房屋不同足以证明居民从不交流",
+        "两地作物与居住方式有差异，可结合各自环境继续解释",
+        "甲地出土稻谷说明乙地也只种水稻"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.tang-poetry-worlds-and-sources.historical-evidence-19",
+      "topic": "history.tang-poetry-worlds-and-sources",
+      "prompt": "读到唐诗写异乡客商在城中出售货物，想研究外地商人进入唐代城市的情况。最适合怎样使用这首诗？",
+      "hint": "辨别诗人描写的对象和作者本人的身份。",
+      "feedback": "诗句能提供交往场景，客商来源和规模需要其他材料验证。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "提取人物和货物线索，再核对同地同时期的交易记录",
+        "把诗中的人数直接当作全城外商总数",
+        "只根据作者籍贯确定客商来自哪里"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.tang-arts-dunhuang-and-attribution.historical-evidence-20",
+      "topic": "history.tang-arts-dunhuang-and-attribution",
+      "prompt": "展板想用敦煌壁画中的外来乐器形象说明隋唐文化交流。甲图是有洞窟编号和年代依据的原壁画照片，乙图是现代人据此改绘的演出海报。怎样选材？",
+      "hint": "先判断图像的制作年代和改绘关系。",
+      "feedback": "原壁画可提供当时形象线索，其他材料有助判断传播方向。现代海报新增内容不能直接回推。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把乙图新增的服装当作隋唐交流的直接证据",
+        "只凭乐器形状断定演奏者走过的完整路线",
+        "以甲图核对形象与年代，再与同期乐器实物和文字记载比较"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.zizhi-tongjian-chronology-and-source-selection.historical-evidence-22",
+      "topic": "history.zizhi-tongjian-chronology-and-source-selection",
+      "prompt": "小组想按年整理南宋港口的外贸活动，手边有《资治通鉴》和注明年份的南宋港口记录。哪种编表办法合适？",
+      "hint": "辨别史书的编排方法与记事时限。",
+      "feedback": "《资治通鉴》记事止于五代，不能直接提供南宋交易。可借鉴其编年方法，另取同时期资料。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把《资治通鉴》的成书年代当作其中每笔南宋交易的日期",
+        "借鉴编年体排序，用南宋港口记录填写具体交易",
+        "只查编者生平就列出各港货物数量"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.zhang-juzheng-reform-office-and-taxes.historical-evidence-25",
+      "topic": "history.zhang-juzheng-reform-office-and-taxes",
+      "prompt": "明代某地改革后征收簿列出折银税额，研究者据此断言当地农户都已改种商品作物。还要核对什么？",
+      "hint": "区分缴税方式和生产选择。",
+      "feedback": "折银征收说明税款计征方式，不能直接说明种什么。土地和销售资料可检验商品化程度。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把税额直接换算成商品作物种植面积",
+        "只看税目合并前后的名称长短",
+        "同地土地利用册、作物种类和农户出售记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.defensive-period-and-student-peace-movement.historical-evidence-31",
+      "topic": "history.defensive-period-and-student-peace-movement",
+      "prompt": "展板要标出全面内战初期战场形势的变化。现有两张不同月份的战线图和同年学生运动传单。怎样安排材料？",
+      "hint": "分别判断地图与传单能够说明的问题。",
+      "feedback": "分期战线图用于比较军事形势，传单提供社会反应线索，二者不能直接互换。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "用传单印刷量代替战线位置",
+        "先统一图例并按月比较战线，再用传单说明同期社会诉求",
+        "按地图纸张的新旧排列作战日期"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.construction-exemplars-collective-work-and-evidence.historical-evidence-33",
+      "topic": "history.construction-exemplars-collective-work-and-evidence",
+      "prompt": "某水利工程展柜中，人物照片标注为“参与设计”，年表列出开工、完工和开始供水三项日期。要说明工程何时开始发挥供水作用，怎样写？",
+      "hint": "区分人物经历、建设过程和实际运行。",
+      "feedback": "设计参与者的照片不能确定供水时间。运行记录可验证何时开始提供服务。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把人物拍照日直接定为供水日",
+        "把开工日写成全流域供水完成日",
+        "用供水记录核定投入使用时间，另用照片说明人物参与"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.targeted-poverty-alleviation-measures-and-local-evidence.historical-evidence-35",
+      "topic": "history.targeted-poverty-alleviation-measures-and-local-evidence",
+      "prompt": "某县两期帮扶简报分别列出“获助家庭数”和“获助人数”。学生想直接相减说明覆盖面变化。怎样修订？",
+      "hint": "先核对单位和分母。",
+      "feedback": "户数和人数不能直接相减。统一口径后才可判断覆盖变化，评价效果还需看后续情况。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把每户都视为一人再相减",
+        "统一统计对象、地区和时段，再比较两期数据",
+        "用第二期人数直接代表两期新增家庭数"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.byzantine-capital-bosporus-and-exchange.historical-evidence-42",
+      "topic": "history.byzantine-capital-bosporus-and-exchange",
+      "prompt": "展览要解释拜占庭文化怎样传到其他地区。手中有君士坦丁堡的交通图、异地收藏的抄本及抄写年代记录。哪种说明更有依据？",
+      "hint": "区分传播可能性、实际流转和最初编纂。",
+      "feedback": "区位说明交通条件，抄本与流转记录才有助于追查具体传播过程。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只凭交通便利就断定所有法典都经同一条路传播",
+        "把今天收藏抄本的地方认作编纂法典的地点",
+        "用交通图提出可能路线，再按抄本年代和流转记录核实传播"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.inca-andean-road-network-and-quipu-records.historical-evidence-45",
+      "topic": "history.inca-andean-road-network-and-quipu-records",
+      "prompt": "模拟安第斯展览同时展示印加道路图和出土地点明确的结绳。要研究地区间的联系，还应怎样做？",
+      "hint": "路网与物件各能说明什么。",
+      "feedback": "道路图提示可能的联系，地点、年代和独立记录有助于核实往来。绳结数量不能直接换算成旅次。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把道路节点、遗物年代和相关记载对照，区分可通行与确有往来",
+        "将每个绳结都直接解释为一趟跨区旅行",
+        "只按现代国界推定古道路的终点"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.english-republic-protectorate-and-restoration.historical-evidence-47",
+      "topic": "history.english-republic-protectorate-and-restoration",
+      "prompt": "阅读英国革命时期宣布废除王政、建立共和国的文件，首先可以从中确认哪项制度变化？",
+      "hint": "区分文件当时宣布的制度和长期结果。",
+      "feedback": "废除王政直接涉及君主职位。选举范围和后来是否恢复王政，需要另查制度与时序材料。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "所有成年居民立即取得平等选举权",
+        "此后英国再也没有恢复君主制",
+        "国家正式取消了君主职位"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.industrial-pollution-evidence-and-unequal-exposure.historical-evidence-56",
+      "topic": "history.industrial-pollution-evidence-and-unequal-exposure",
+      "prompt": "模拟工业城市资料显示，新动力设备启用后产量增加，厂区附近烟尘记录也增多。要判断生产扩张与环境变化的关系，哪种补证最有用？",
+      "hint": "同时核对生产规模和烟尘分布条件。",
+      "feedback": "多项记录可比较产量变化、燃料使用与不同地区的暴露情况。时间重合尚不足以确定原因。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只凭一次烟雾照片断言全城污染程度相同",
+        "只要产量增加就断定设备没有环境影响",
+        "核对同期燃料消耗、产量、风向和不同街区的烟尘记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.van-gogh-sunflowers-series-and-image-context.historical-evidence-57",
+      "topic": "history.van-gogh-sunflowers-series-and-image-context",
+      "prompt": "校刊介绍近代绘画如何影响今天的审美。学生手中有《向日葵》系列的完整图像、裁切海报和观众评论。怎样组织材料？",
+      "hint": "区分原作、传播中的改动和接受者的反应。",
+      "feedback": "比较版本能辨明哪些画面属于原作，评论能说明特定观众的理解，不能替代所有人的反应。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把广告设计者新增的字样当作画家的原话",
+        "核对作品版本和海报裁切，再用评论说明部分观众如何理解色彩",
+        "以一条评论概括所有时代观众的看法"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.poland-1939-and-european-war-outbreak.historical-evidence-62",
+      "topic": "history.poland-1939-and-european-war-outbreak",
+      "prompt": "时间轴把德国进攻波兰与后来签署《联合国家宣言》画在同一天。要说明从欧洲战事爆发到多国共同抗敌的过程，怎样改？",
+      "hint": "区分战争进程与同盟文件的形成。",
+      "feedback": "进攻波兰和签署宣言属于不同阶段。日期、签署方与文件内容共同说明合作的形成。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "把签署国都标成1939年同一天参战",
+        "分列1939年欧洲战事和1942年宣言，另标签署国及共同承诺",
+        "只保留宣言签署地点，删去两个事件的时间"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.wwii-1941-expansion-soviet-and-pacific-fronts.historical-evidence-63",
+      "topic": "history.wwii-1941-expansion-soviet-and-pacific-fronts",
+      "prompt": "有人说1941年战事扩大后，各国在所有战时会议上都由同一批代表出席。用什么资料检验这个判断？",
+      "hint": "参战范围和具体会议参与范围有区别。",
+      "feedback": "战事扩大不能证明各次会议人员相同，逐次对照名单及公报才能确定参与方与议题。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "逐次核对会议日期、与会国名单和联合公报",
+        "把1941年的战场分布图当作每次会议的签到表",
+        "用某一场会议的合影代替其余会议记录"
+      ],
+      "correct": 0
     }
   ]
 }
