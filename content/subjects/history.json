@@ -225756,6 +225756,381 @@
         "用某一场会议的合影代替其余会议记录"
       ],
       "correct": 0
+    },
+    {
+      "id": "history.new-states-development-choices-and-economic-sovereignty.junior-source-check-1",
+      "topic": "history.new-states-development-choices-and-economic-sovereignty",
+      "prompt": "模拟展览列出某国独立宣言、运河管理权交接书和次年出口统计。要判断殖民控制的变化与经济发展是否同步，怎样使用这些材料？",
+      "hint": "三类记录分别能给什么事件定年。",
+      "feedback": "政治地位和管理权可由相应文书核对。判断经济发展趋势还要补充同口径的连续记录。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "分别核对政治独立、管理权移交和多年经济指标",
+        "把独立宣言的日期直接当作经济完全自主的日期",
+        "只看一年出口额就能确定运河何时交接"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.climate-cooperation-paris-agreement-and-observed-results.junior-source-check-2",
+      "topic": "history.climate-cooperation-paris-agreement-and-observed-results",
+      "prompt": "研究各国应对气候变化的合作，哪组材料能区分国际约定和各国实际进展？",
+      "hint": "分别寻找共同承诺和执行记录。",
+      "feedback": "协定写明合作框架，履约报告记录实施情况。单日天气无法说明长期合作成效。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "一次寒潮的照片与当日气温",
+        "某市一天的用电量与人口数",
+        "协定文本与各国分年度履约报告"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.tokugawa-limited-trade-and-kanagawa-treaty.junior-source-check-6",
+      "topic": "history.tokugawa-limited-trade-and-kanagawa-treaty",
+      "prompt": "把《神奈川条约》涉及的指定港口标在历史地图上，应先核对哪两项？",
+      "hint": "地图要与文件的时间和范围对应。",
+      "feedback": "条约中的港口有明确范围，不能把现代所有港口都画成当时的开放港口。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "现代日本所有港口及其货运排名",
+        "绘图软件的版本和屏幕大小",
+        "条约所处年份和条文明列的港口"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.yangshao-pottery-connection.junior-source-check-7",
+      "topic": "history.yangshao-pottery-connection",
+      "prompt": "绘制仰韶文化彩陶遗址分期图，哪两个字段决定一件器物应标在哪一层、哪个位置？",
+      "hint": "区分出土环境和后来收藏地点。",
+      "feedback": "考古分期需要年代依据，地理定位需要遗址位置。展柜只能说明目前陈列情况。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "展柜编号与博物馆所在地",
+        "照片发布日期与拍摄者住址",
+        "出土层位对应的年代与遗址坐标"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.early-century-defense-reform-and-public-contribution.junior-source-check-10",
+      "topic": "history.early-century-defense-reform-and-public-contribution",
+      "prompt": "年表要标注某次跨地区救灾中队伍到达灾区的时间和地点。哪条信息最直接？",
+      "hint": "判断材料中的时间属于哪次活动。",
+      "feedback": "接收记录指向到达事件，纪念展与出版记录是后来发生的事。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "当时接收单位记载的到达日期与接收地点",
+        "多年后纪念展的开幕日期和地点",
+        "回忆录的出版日期和出版地"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.wu-yizhou-voyage-record.junior-source-check-16",
+      "topic": "history.wu-yizhou-voyage-record",
+      "prompt": "某史书记载东吴曾派卫温等航行至夷洲。现代读物注明这段叙述转引自该书。两者能算几条相互独立的航行记载？",
+      "hint": "追查叙述所据的原始出处。",
+      "feedback": "后来的转引可以帮助查找原文，但没有增加一份独立见证。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "两条，因为出版年代不同",
+        "两条，因为排版不同",
+        "一条，现代读物沿用了同一来源"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.restoration-of-entrance-exams-and-education-access.junior-source-check-19",
+      "topic": "history.restoration-of-entrance-exams-and-education-access",
+      "prompt": "研究恢复高考初期的个人经历。一张写有考生姓名和考场的准考证能直接支持哪项判断？",
+      "hint": "区分考试安排、实际到场和录取结果。",
+      "feedback": "准考证能说明考试安排。核实录取还要查录取名册或通知书。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "该考生获安排在指定考场参加考试",
+        "该考生最终一定被录取",
+        "该考生后来一定完成了大学学业"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.lexington-continental-army-and-washington.junior-source-check-23",
+      "topic": "history.lexington-continental-army-and-washington",
+      "prompt": "一幅后人创作的莱克星顿题材绘画与当事人的日记相比，哪项属于绘画本身直接提供的信息？",
+      "hint": "分清创作呈现与亲历记录。",
+      "feedback": "画面能直接显示构图和人物塑造，具体言行还需要同时期材料核实。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "画家如何安排人物和表现现场",
+        "每位在场者当天说过的原话",
+        "当事人写日记时删去的文字"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.nazi-rise-dictatorship-and-state-persecution.junior-source-check-24",
+      "topic": "history.nazi-rise-dictatorship-and-state-persecution",
+      "prompt": "研究纳粹上台时期的宣传，一幅宣称“全民拥护”的政治海报最直接说明什么？",
+      "hint": "考虑海报是谁制作、给谁看的。",
+      "feedback": "宣传口号能反映制作者的意图。判断实际态度还需核对不同群体的独立记录。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "所有居民都真实表达了同一意见",
+        "政治反对者当时已完全不存在",
+        "制作者希望塑造广泛支持的印象"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.public-peacekeeping-escort-and-international-cooperation.junior-source-check-25",
+      "topic": "history.public-peacekeeping-escort-and-international-cooperation",
+      "prompt": "国际救援展中有一张标明拍摄者、日期和地点的现场照片。判断某支队伍在当地承担了哪些任务，还应优先查什么？",
+      "hint": "照片只能留下特定时刻的画面。",
+      "feedback": "任务记录与日志可核对分工和时间，帮助解释照片中的活动，避免把一个画面扩大为全部工作。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "纪念相册的封面颜色",
+        "后来参观展览的总人数",
+        "同期任务记录与参与者的工作日志"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.build-historical-chronologies-with-parallel-strands.junior-source-check-26",
+      "topic": "history.build-historical-chronologies-with-parallel-strands",
+      "prompt": "开放史年表中，两项政策都在同年公布。仅凭这个信息可以确认什么？",
+      "hint": "日期相同能否说明决策理由。",
+      "feedback": "同年公布是可以核实的时间关系。因果关系要另查决策依据和实施过程。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "前一项一定直接导致后一项",
+        "两项政策的公布年份相同",
+        "两项政策在各地的成效完全相同"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.egyptian-hieroglyphs-calendars-and-cultural-evidence.junior-source-check-35",
+      "topic": "history.egyptian-hieroglyphs-calendars-and-cultural-evidence",
+      "prompt": "有人依据一块多文字铭刻中已读懂的部分，提出另一区段几个符号的读法。怎样表述这一判断最稳妥？",
+      "hint": "区分材料中看得到的对应和研究者推出的读法。",
+      "feedback": "平行文本为释读提供线索。能否稳定解释其他铭文，是检验读法的重要依据。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "现已证明所有符号在任何时代都只有一种读法",
+        "这是借平行文本提出的解释，可用其他铭文复核",
+        "只要文字排列相似就能确定所有人的身份"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.ming-late-diplomacy-longqing-and-korea.junior-source-check-39",
+      "topic": "history.ming-late-diplomacy-longqing-and-korea",
+      "prompt": "材料写“和议后某地互市次数增加”。哪项属于在这条记录之上提出的因果解释？",
+      "hint": "寻找说明为什么变化的句子。",
+      "feedback": "把环境改善与交易增长联系起来是在解释原因，仍需对照其他地区和政策资料。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "材料记载了和议后互市次数增加",
+        "往来环境改善可能促进了当地交易",
+        "这条材料提到的是某一地区"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.old-babylon-unification-and-kingdom-administration.junior-source-check-40",
+      "topic": "history.old-babylon-unification-and-kingdom-administration",
+      "prompt": "一篇王室铭文称汉谟拉比治理有方。若要评价具体治理效果，应优先补充什么？",
+      "hint": "找能检验王室自述的独立材料。",
+      "feedback": "行政和纠纷记录可观察治理实践，铭文的重复抄本不会增加独立的评价依据。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "另一份逐字抄录这篇铭文的材料",
+        "同一时期的地方行政文书和纠纷处理记录",
+        "现代展览中纪念像的高度"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.russian-february-revolution-and-dual-power.junior-source-check-42",
+      "topic": "history.russian-february-revolution-and-dual-power",
+      "prompt": "下列关于俄国二月革命的说法，哪一句是在陈述可由当时政治文件核实的政权变化？",
+      "hint": "区分发生了什么与为何发生、如何评价。",
+      "feedback": "政权变化可以通过当时文件核对。唯一原因和全体态度都需要更广泛的证据。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "战争是革命发生的唯一原因",
+        "所有社会群体对结果都同样满意",
+        "沙皇统治结束"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.tang-arts-dunhuang-and-attribution.junior-source-check-43",
+      "topic": "history.tang-arts-dunhuang-and-attribution",
+      "prompt": "敦煌壁画中的乐舞场景可以直接用于研究哪一项？",
+      "hint": "只选择画面本身能够呈现的信息。",
+      "feedback": "壁画能提供服饰与动作的视觉线索，人数统计和个人看法需要其他材料。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "当时每场演出的实际观众人数",
+        "所有画师对音乐的个人评价",
+        "画面如何表现服饰与动作"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.wwii-1941-expansion-soviet-and-pacific-fronts.junior-source-check-44",
+      "topic": "history.wwii-1941-expansion-soviet-and-pacific-fronts",
+      "prompt": "年表列出1941年6月和12月两次使战事扩大的事件。只依据年表，能直接判断哪项？",
+      "hint": "时间轴能显示顺序，原因另需证据。",
+      "feedback": "日期可支持先后判断。要解释不同事件的决策背景，需要分别查阅相关档案。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "后一次事件的全部决策动机",
+        "两次事件的先后顺序",
+        "两次事件必然出于同一个原因"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.internationale-lyrics-music-and-early-publication.junior-source-check-51",
+      "topic": "history.internationale-lyrics-music-and-early-publication",
+      "prompt": "《国际歌》的歌词与曲谱分别署名。要判断某种译词何时开始流传，哪组材料最有用？",
+      "hint": "注意研究的是某一译词的传播。",
+      "feedback": "译本和演唱记录能给出已知传播节点，最早找到的记录也未必就是首次传播。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "只有原曲作曲者的出生年月",
+        "今天一次演出的售票总数",
+        "可定年的译本、刊物及同期演唱记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.communist-manifesto-1848-content-and-milestone.junior-source-check-54",
+      "topic": "history.communist-manifesto-1848-content-and-milestone",
+      "prompt": "研究《共产党宣言》发表后的传播情况，哪一句属于超出单份出版记录所能支持的评价？",
+      "hint": "区分文本出版与读者实际接受。",
+      "feedback": "出版记录能帮助定位版本。读者怎样理解和接受主张还要查阅读、讨论或实践资料。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "这份出版记录证明所有工人都接受了书中的主张",
+        "这份记录列有出版年份",
+        "这份记录可以用来查找对应版本"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.mesopotamia-rivers-irrigation-and-city-states.junior-source-check-56",
+      "topic": "history.mesopotamia-rivers-irrigation-and-city-states",
+      "prompt": "两河流域某地有灌渠遗迹。哪句话提出了需要额外证据的社会组织解释？",
+      "hint": "哪一句涉及组织者及调配方式。",
+      "feedback": "渠道的位置和尺寸可以测量。谁组织劳动、持续多久，还需文书或相关证据。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "遗址平面图标有渠道位置",
+        "发掘记录列出了渠道的宽度",
+        "修渠由统一机构长期调配各村劳力"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.regional-development-and-science-strategy-at-century-turn.junior-source-check-58",
+      "topic": "history.regional-development-and-science-strategy-at-century-turn",
+      "prompt": "研究科教兴国战略与某地区发展。哪一项最能区分政策目标和实施结果？",
+      "hint": "目标、实施和成效对应不同材料。",
+      "feedback": "政策文件说明预期方向，地方连续记录有助于判断具体进展，还要注意其他影响因素。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "用战略名称直接证明每所学校都已改善",
+        "将政策文件中的目标与当地分年教育投入和办学记录对照",
+        "把一次会议召开日期当作所有项目竣工日期"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.cross-strait-contact-and-early-negotiating-institutions.junior-source-check-64",
+      "topic": "history.cross-strait-contact-and-early-negotiating-institutions",
+      "prompt": "受访者回忆曾在1987年后赴大陆探亲。要核实他个人的出行日期，可优先对照哪项？",
+      "hint": "材料要能对应同一个人和同一次行程。",
+      "feedback": "票据和同期家信可与口述互证，全国统计不能确定个人行程。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "本人同意提供的当次行程票据和同期家信",
+        "同一年全国旅客总数",
+        "其他家庭多年后的合影"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "history.hong-kong-macao-cooperation-and-cross-strait-exchange.junior-source-check-65",
+      "topic": "history.hong-kong-macao-cooperation-and-cross-strait-exchange",
+      "prompt": "调查两岸直接通邮前后家庭通信的变化，哪组材料最适合核对一封信寄出和送达的间隔？",
+      "hint": "把寄出和收件两端对应到同一件实物。",
+      "feedback": "同一邮件的两端日期可用于估算递送时间。判断总体变化还要收集更多可比样本。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "不同家庭不同年份的邮票面值",
+        "通航航线的累计数量",
+        "同一封信的寄件邮戳和收件日期记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "history.twelfth-party-congress-and-early-moderate-prosperity-goal.junior-source-check-66",
+      "topic": "history.twelfth-party-congress-and-early-moderate-prosperity-goal",
+      "prompt": "调查改革开放以来社区生活的变化，会议文件与居民家庭账本分别适合说明什么？",
+      "hint": "从记录的形成目的和对象判断。",
+      "feedback": "会议文件可交代背景，家庭账本提供个案。总体判断还需要口径一致的统计资料。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "前者直接列出每户消费，后者决定全国政策",
+        "前者说明政策方向，后者记录具体家庭的开支",
+        "两者都能独立代表全国居民的平均生活水平"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "history.mesopotamia-rivers-irrigation-and-city-states.junior-source-check-68",
+      "topic": "history.mesopotamia-rivers-irrigation-and-city-states",
+      "prompt": "模拟两河流域资料中，甲表按月列出各村清理灌渠的人数，乙表记录田地受水时间。怎样解释两表的联系？",
+      "hint": "先让劳动和用水记录在地点、时间上对应。",
+      "feedback": "同一渠段的清理与受水记录能说明维护劳动如何服务生产，不能直接推出收成和分配结果。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "核对同一渠段和季节，分析劳动安排怎样配合灌溉",
+        "按清渠人数直接计算每户全年收成",
+        "只凭两村靠近同一河流就断定分水完全平均"
+      ],
+      "correct": 0
     }
   ]
 }

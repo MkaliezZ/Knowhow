@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R603 · Junior history practice coverage
+
+Use the R603 graph and practice packs together. Junior history adds 23 basic and two transfer items (IDs containing `junior-source-check-`) and links 45 existing questions. All 1,534 topic links across 183 registered junior history outcomes now have both modes. Students distinguish exam permits from admission records, check whether accounts are independent and relate labour records to irrigation schedules.
+
+The bank holds 151,906 questions. Of 38,655 registered pairs, 255 still lack one mode across senior history (113) and biology (142). See `review/outcome-gaps.csv`. Practice coverage does not establish textbook completeness or verify historical sources.
+
 ## R602 · Evaluating sources in junior history
 
 Use the R602 graph and practice packs together. Six new basic and 14 new transfer questions (IDs containing `historical-evidence-`) plus 46 existing exercises close 66 gaps. Students check whether a chronicle covers the period in question, distinguish murals from modern adaptations and compare units across historical datasets.
