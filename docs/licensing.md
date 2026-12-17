@@ -1,6 +1,6 @@
 # Knowhow 公开版本的许可说明
 
-本版本的原创 Rust 服务、界面和随程序发布的原创资源采用 **AGPL-3.0-only**。原创题目、解说、课堂任务、音频和本项目可授权的数据库内容也可以独立按 **CC BY-SA 4.0** 使用。已公开的 MIT 版本继续依原许可提供。[GNU AGPL 正文](https://www.gnu.org/licenses/agpl-3.0.html) · [CC BY-SA 4.0 正文](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) · [历史 MIT 正文](LICENSE-MIT)
+本版本的原创 Rust 服务、界面和随程序发布的原创资源采用 **AGPL-3.0-only**。原创题目、解说、课堂任务、音频和本项目可授权的数据库内容也可以独立按 **CC BY-SA 4.0** 使用。已公开的 MIT 版本继续依原许可提供。[GNU AGPL 正文](https://www.gnu.org/licenses/agpl-3.0.html) · [CC BY-SA 4.0 正文](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) · [历史 MIT 正文](licenses/MIT-historical.txt)
 
 | 下游使用方式 | 许可要求 |
 | --- | --- |
@@ -11,4 +11,4 @@
 
 学校改编并公开一组诊断题时，可在题目页保留 Knowhow 署名、来源、许可链接及改动说明。平台提供修改版 Knowhow 网络服务时，可把 `KNOWHOW_SOURCE_URL` 指向运行版本对应的源码快照。服务界面底部提供该链接。[GNU 对独立与组合程序的说明](https://www.gnu.org/licenses/gpl-faq.html#MereAggregation) · [Creative Commons 对改编的说明](https://creativecommons.org/faq/#when-is-my-use-considered-an-adaptation)
 
-项目根目录保留原 MIT 版权声明，Cargo 元数据和内容目录分别列出当前许可。外链课标、教材和第三方依赖保留其既有权利。[此前公开提交的许可](https://github.com/MkaliezZ/Knowhow/blob/6cfa831c52fa5985317722a19a1c50dff4be7dff/LICENSE) · [署名与资料来源](NOTICE.md)
+项目在历史许可目录保留原 MIT 版权声明，Cargo 元数据和内容目录分别列出当前许可。外链课标、教材和第三方依赖保留其既有权利。[此前公开提交的许可](https://github.com/MkaliezZ/Knowhow/blob/6cfa831c52fa5985317722a19a1c50dff4be7dff/LICENSE) · [署名与资料来源](../NOTICE.md)
