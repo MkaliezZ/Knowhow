@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R648 · Senior politics cross-module reading
+
+The graph package adds 36 original exercises across 18 topic–volume pairs in four books. Each pair has a basic and a transfer task. For example, students calculate one household’s food budget share, then explain how two households can rank differently by food spending and by budget share.
+
+Filter `politics/reading-student.csv` by recommended grade. There are two tasks each for grades 10 and 11 and 32 for grade 12. Match IDs in `politics/reading-teacher.csv` for textbook references, supplementary sources and answer keys. Placement uses the highest registered grade of the topic and both readings. These tasks are counted separately from page-based diagnostics.
+
 ## R647 · Senior politics supplement
 
 The R647 graph package includes 154 topics, 384 diagnostic questions and 182 page-based practice entries under `politics/`. Choose a starting topic and branch in `routes.csv`, then check references in `pages.csv`. Give students `student.csv` and keep `teacher.csv` for marking. Cross-subject endpoints use the R606 practice package. Two new grade 10 links connect topics within politics. Counts remain separate from the core nine.

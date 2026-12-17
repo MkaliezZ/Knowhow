@@ -286,6 +286,43 @@ def senior_politics(table, selected):
                 prev = k
     for name, rows in [('student', student), ('teacher', teacher), ('pages', pages), ('routes', routes)]:
         table(folder + name + '.csv', rows)
+    politics_reading(table)
+
+
+def politics_reading(table):
+    """Original extension questions use both sources and do not count as page diagnostics."""
+    student = [['题号', '建议年级', '册次', '任务', '题干', '我的回答']]
+    teacher = [['题号', '建议年级', '知识点编号', '知识点', '册次', '教材入口', '教材链接',
+                '专题材料', '专题位置', '专题链接', '参考答案', '使用说明']]
+    seen = set()
+    tasks = json.loads((root / 'practice/politics-cross-reading.json').read_bytes())
+    for i, row in enumerate(tasks, 1):
+        key, volume = row['topic'], row['volume']
+        topic = politics[key]
+        if (key, volume) in seen or row['reference'] == row['support']:
+            raise ValueError(f'Duplicate politics reading: {key} / {volume}')
+        seen.add((key, volume))
+        entries = topic['editions']
+        book, = [e for e in entries if e['volume'] == volume and
+                 e.get('reference') == row['reference'] and has_page(e)]
+        sources = [e for e in entries if e.get('reference') == row['support']
+                   and e.get('diagnostic_questions') and has_page(e)]
+        if not sources or len({e['location'] for e in sources}) != 1:
+            raise ValueError(f'Check politics reading evidence: {key}')
+        grade = max([topic['grade']] + [e.get('grade', topic['grade']) for e in [book, *sources]])
+        for mode, label in [('basic', '基础'), ('transfer', '迁移')]:
+            code = f'POL-READ-{i:02d}-{mode}'
+            answer = row[mode + '_key']
+            if not row[mode].strip() or not answer.strip():
+                raise ValueError(f'Incomplete politics activity: {code}')
+            student.append([code, grade, volume, label, row[mode], ''])
+            teacher.append([code, grade, key, topic['title'], volume, book['location'], row['reference'],
+                            sources[0]['volume'], sources[0]['location'], row['support'], answer,
+                            '原创跨模块练习，教材页仅为阅读入口。接受依据充分的等义答案。'])
+    if not seen:
+        raise ValueError('Missing politics reading tasks')
+    table('politics/reading-student.csv', student)
+    table('politics/reading-teacher.csv', teacher)
 
 
 def catalog_review(table):
