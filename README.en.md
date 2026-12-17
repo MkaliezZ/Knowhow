@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R627 · Five-four history practice
+
+The graph adds 17 links within history and two each from geography and civics to history. Students check dates, legends and coverage on two railway maps, then use passenger numbers, freight volumes and shipping costs before and after a line opened to explain changes in regional connections.
+
+Use the R627 graph with R606 practice. Under the registered five-four teaching schedule, history placements needing general practice fell from 17 to zero across 784 records. Across nine subjects, 21,111 of 22,064 registered placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 953.
+
 ## R626 · Five-four chemistry practice
 
 The graph adds 55 links within chemistry, three from physics and two from mathematics. Students plot a pH reading interval on a number line. If it spans the neutral value, a more precise measurement is needed to classify the sample.
