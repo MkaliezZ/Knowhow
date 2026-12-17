@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R628 · Five-four geography practice
+
+The graph adds 38 links within geography, three each from mathematics and civics, and two from Chinese. To compare population growth over unequal periods, students check that the figures cover the same area and divide each change by the number of years elapsed.
+
+Use the R628 graph with R606 practice. Geography placements needing general practice fell from 44 to zero across 217 registered five-four records. Across nine subjects, 21,155 of 22,064 registered placements use five-four practice throughout both main routes. See `routes/five-four/general-review.csv` for the remaining 909.
+
 ## R627 · Five-four history practice
 
 The graph adds 17 links within history and two each from geography and civics to history. Students check dates, legends and coverage on two railway maps, then use passenger numbers, freight volumes and shipping costs before and after a line opened to explain changes in regional connections.

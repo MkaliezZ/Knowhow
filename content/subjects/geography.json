@@ -87316,6 +87316,282 @@
   ],
   "links": [
     {
+      "prerequisite": "geography.gded7-upper-equator",
+      "unlocks": "geography.gded7-upper-gradient",
+      "strength": "helpful",
+      "reason": "从赤道向南北两侧分别标出纬度递增的方向，再沿同一经线读等温线数值，概括气温随纬度变化的总体趋势。"
+    },
+    {
+      "prerequisite": "geography.climate-graph-months",
+      "unlocks": "geography.gded7-upper-rainmap",
+      "strength": "helpful",
+      "reason": "先按月份读同一站点降水柱的高低，再按图例比较不同地点同一时段的降水量，分开回答何时多和哪里多。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-map-tools",
+      "unlocks": "geography.pep-seven-upper-wind-source",
+      "strength": "helpful",
+      "reason": "先用指向标确定图上方位，从观测点标出风吹来的方向，再向相反一侧画出空气移动的箭头。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-altitude-estimate",
+      "unlocks": "geography.tropical-altitude-temperature",
+      "strength": "helpful",
+      "reason": "在纬度相近的两站间求相对高度，估算海拔差能解释的温差，再与实测温差比较。"
+    },
+    {
+      "prerequisite": "geography.ageing-share-not-count",
+      "unlocks": "geography.survey-review",
+      "strength": "helpful",
+      "reason": "先核对两张扇形图各自的调查总人数和分类标准，再判断扇区大小能否直接说明人数多少。"
+    },
+    {
+      "prerequisite": "geography.find-same-month-overlap-between-the-warm-season-and-rainfall-on-an-east-coast-climate-chart",
+      "unlocks": "geography.separate-the-rainfall-peak-from-the-length-of-the-rainy-season-in-two-climate-diagrams",
+      "strength": "helpful",
+      "reason": "把每根降水柱对回月份，分别记下最高柱的数值和连续达到题给湿润标准的月份数。"
+    },
+    {
+      "prerequisite": "geography.boundary-and-transition",
+      "unlocks": "geography.treat-the-january-zero-isotherm-as-an-approximate-transition-between-two-monsoon-climates",
+      "strength": "helpful",
+      "reason": "将一月零度线两侧邻近站点的月均温按位置排开，说明自然条件怎样逐渐过渡，并与行政界线区分。"
+    },
+    {
+      "prerequisite": "geography.asia-rainfall-ocean-distance-and-relief-transect",
+      "unlocks": "geography.explain-variable-landscape-evidence-within-one-temperate-continental-climate-zone",
+      "strength": "helpful",
+      "reason": "沿降水剖面选择属于同一气候大类的地点，按雨量排序后对照植被照片，辨认内部差异。"
+    },
+    {
+      "prerequisite": "geography.northern-china-dryland-season-and-irrigation-balance",
+      "unlocks": "geography.loess-water",
+      "strength": "helpful",
+      "reason": "核对种植面积、作物和灌溉时段后，把灌溉总量折算到相同面积，再比较实际用水。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-observation-check",
+      "unlocks": "geography.classify-the-setting-and-evidence-of-a-historical-hazard-storyboard-without-blending-scenes",
+      "strength": "helpful",
+      "reason": "逐个场景写出需要核实的地理判断，把能查到依据的图名、图例和位置记在相应标签下。"
+    },
+    {
+      "prerequisite": "geography.warning-matrix",
+      "unlocks": "geography.climate-graph-months",
+      "strength": "helpful",
+      "reason": "先用行列标题辨认月份和气象要素，再对照气候图左右两条纵轴，分别读取温度与降水量。"
+    },
+    {
+      "prerequisite": "geography.population-market-pressure",
+      "unlocks": "geography.gded7-upper-debate",
+      "strength": "helpful",
+      "reason": "把市场和就业资料放在发展一侧，把资源消耗和环境变化记录放在另一侧，检查双方论据是否针对同一区域。"
+    },
+    {
+      "prerequisite": "geography.loess-plateau-uniform-deposit-and-wind-evidence",
+      "unlocks": "geography.order-deposition-uplift-and-erosion-using-their-separate-landscape-traces",
+      "strength": "helpful",
+      "reason": "先区分物质堆积和沟壑切割留下的痕迹，再结合题给地层高度变化判断抬升发生在哪个阶段。"
+    },
+    {
+      "prerequisite": "geography.slope-evidence",
+      "unlocks": "geography.erosion-causes",
+      "strength": "helpful",
+      "reason": "将坡度、土质和降雨记录与耕作、植被清除记录分栏，再说明各项因素怎样影响坡面泥沙流失。"
+    },
+    {
+      "prerequisite": "geography.loess-river",
+      "unlocks": "geography.loess-treatment",
+      "strength": "helpful",
+      "reason": "把治理地点和措施标在河段图上，再查治理前后可比的泥沙记录，区分工程完成与泥沙减少。"
+    },
+    {
+      "prerequisite": "geography.loess-river",
+      "unlocks": "geography.gully-sediment",
+      "strength": "helpful",
+      "reason": "沿水流方向比对沟道上下游的泥沙输送记录，再用同一剖面的淤积层变化核对泥沙留在哪里。"
+    },
+    {
+      "prerequisite": "geography.terrain-river-gradient",
+      "unlocks": "geography.forest-and-river",
+      "strength": "helpful",
+      "reason": "沿地势追踪坡面径流汇入沟道的路线，分别标出植被减缓冲刷和河道工程拦截泥沙的位置。"
+    },
+    {
+      "prerequisite": "geography.spring-water-deficit",
+      "unlocks": "geography.reclaimed-water",
+      "strength": "helpful",
+      "reason": "将各时段再生水供给与可替代的用水需求配对，只统计原来使用自来水且实际改用再生水的部分。"
+    },
+    {
+      "prerequisite": "geography.conference-geography",
+      "unlocks": "geography.capital-role",
+      "strength": "helpful",
+      "reason": "从会议的举办地和参与者辨认实际活动，再说明哪些活动能支持北京具有国际交往职能。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-heritage",
+      "unlocks": "geography.heritage-tourism",
+      "strength": "helpful",
+      "reason": "在古城街巷图上分别标出需要保护的建筑格局和游客使用的服务设施，检查两类需求在哪里相遇。"
+    },
+    {
+      "prerequisite": "geography.atlas-legend",
+      "unlocks": "geography.beijing-zones",
+      "strength": "helpful",
+      "reason": "先辨认规划图中表示片区的色块与表示道路的线条，再说明功能区的相邻关系和交通联系。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "strength": "helpful",
+      "reason": "先用数字比例尺将图上两条边分别换成实地长度，统一单位后再相乘求面积，避免只换算一次比例尺。"
+    },
+    {
+      "prerequisite": "geography.asia-extent-latitude-and-sides-of-continent",
+      "unlocks": "geography.anchor-a-world-outline-sketch-to-graticule-and-neighbor-relations",
+      "strength": "helpful",
+      "reason": "用纬线核对大陆南北位置，再检查相邻海域是否画在正确一侧，用两种线索发现略图错位。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-milestone",
+      "unlocks": "geography.compare-population-growth-bars-with-unequal-year-spans-using-a-shared-time-base",
+      "strength": "helpful",
+      "reason": "给每根人口柱标明年份和统计范围，求出相邻两柱的增量后再除以实际相隔年数。"
+    },
+    {
+      "prerequisite": "geography.population-dots",
+      "unlocks": "geography.gded7-upper-scope",
+      "strength": "helpful",
+      "reason": "先查每个点代表多少人，再说明聚集区域能够反映什么，避免把示意点当成具体住址。"
+    },
+    {
+      "prerequisite": "geography.cultural-distribution-language-map-and-overlap",
+      "unlocks": "geography.pep-seven-upper-shared-space",
+      "strength": "helpful",
+      "reason": "对照同一区域多种语言和文化并存的记录，说明分布图中的主要群体特征为什么不能直接套到个人身上。"
+    },
+    {
+      "prerequisite": "geography.relate-a-clothing-feature-to-a-weather-record-without-treating-one-cause-as-universal",
+      "unlocks": "geography.sichuan-culture",
+      "strength": "helpful",
+      "reason": "将饮食记录同当地季节和生活场景配对，说明材料能反映哪种习惯，并保留不同家庭的差异。"
+    },
+    {
+      "prerequisite": "geography.keep-distinct-kinds-of-cultural-records-separate-when-reading-a-curated-inventory",
+      "unlocks": "geography.gded7-upper-festivals",
+      "strength": "helpful",
+      "reason": "先分清记录中的节庆名称、举办场次和地点，再逐条配对，保留同一个节庆在多地举行的情况。"
+    },
+    {
+      "prerequisite": "geography.choose-map-layer-scale-for-task",
+      "unlocks": "geography.gded7-upper-social",
+      "strength": "helpful",
+      "reason": "根据问题需要比较人口疏密还是聚落位置，分别选取人口密度图层或聚落分布图层，再检查比例尺。"
+    },
+    {
+      "prerequisite": "geography.separate-navigation-position-fixes-from-aggregated-traffic-map-estimates",
+      "unlocks": "geography.gded7-upper-sample",
+      "strength": "helpful",
+      "reason": "对照路况调查中行驶车辆和停车车辆的记录，说明哪些样本能回答行驶速度问题，哪些需另列。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-heritage",
+      "unlocks": "geography.gded7-upper-settle",
+      "strength": "helpful",
+      "reason": "从街巷和房屋的整体排列判断聚落沿线延伸还是集中成团，再用多处建筑的位置验证判断。"
+    },
+    {
+      "prerequisite": "geography.trace-settlement-expansion-by-comparing-the-built-edge-and-land-use-in-successive-maps",
+      "unlocks": "geography.gded7-upper-village",
+      "strength": "helpful",
+      "reason": "对齐两期地图的边界和地标，再找同一位置的景观照片，核对用地和建筑的实际变化。"
+    },
+    {
+      "prerequisite": "geography.slope-evidence",
+      "unlocks": "geography.two-village-surveys",
+      "strength": "helpful",
+      "reason": "把地形、水系与道路、产业分别填入调查表，遇到沿河建厂的记录时分开写出自然条件和经济活动。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-colors",
+      "unlocks": "geography.xiang8-upper-national-terrain-colours",
+      "strength": "helpful",
+      "reason": "先把各地区的颜色还原成图例给出的海拔区间，再比较高低，同一色带内保留无法确定的次序。"
+    },
+    {
+      "prerequisite": "geography.beijing-capital-functions-and-spatial-evidence",
+      "unlocks": "geography.capital-zones",
+      "strength": "helpful",
+      "reason": "将设施的实际活动与功能区图例逐项对照，区分片区的主导任务和区内个别场所的用途。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-colors",
+      "unlocks": "geography.gded7-upper-air",
+      "strength": "helpful",
+      "reason": "沿用查海拔分级表时核对区间端点的方法，将日报指数归入对应等级，特别检查恰好落在界值上的读数。"
+    },
+    {
+      "prerequisite": "geography.hutong-soundscape",
+      "unlocks": "geography.bj-civic-collections",
+      "strength": "helpful",
+      "reason": "从有地点的文化记录中提取展览、阅读或演出等服务内容，再说明哪些设施体现北京的文化中心职能。"
+    },
+    {
+      "prerequisite": "geography.match-regional-scene-notes-to-the-labeled-intervals-of-a-transect",
+      "unlocks": "geography.gded7-upper-notes",
+      "strength": "helpful",
+      "reason": "按游记中的行进顺序给景观描述标上观察地点，再沿路线回查地形剖面，区分沿途所见与作者推测。"
+    },
+    {
+      "prerequisite": "math.sh54-5a-period-increments",
+      "unlocks": "geography.compare-population-growth-bars-with-unequal-year-spans-using-a-shared-time-base",
+      "strength": "helpful",
+      "reason": "把相邻人口柱的差看成这一段的总增量，用实际相隔年数求年均增量，再比较长短不同的两个时期。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-ticks",
+      "unlocks": "geography.gded7-upper-rainmap",
+      "strength": "helpful",
+      "reason": "先由纵轴两个已知数值算出每格表示多少毫米，再读降水柱高度，避免直接比较刻度不同的两幅图。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-overlap",
+      "unlocks": "geography.gded7-upper-air",
+      "strength": "helpful",
+      "reason": "把日报指数标在数轴上，对照各等级区间的开闭端点，检查边界数值是否只归入一个等级。"
+    },
+    {
+      "prerequisite": "chinese.shift-viewpoint-with-travel-transition",
+      "unlocks": "geography.gded7-upper-notes",
+      "strength": "helpful",
+      "reason": "圈出游记中提示移动和转向的过渡句，把前后两次观察分别放回路线图上的位置。"
+    },
+    {
+      "prerequisite": "chinese.keep-each-buildings-use-attached-to-its-place-and-its-time",
+      "unlocks": "geography.heritage-tourism",
+      "strength": "helpful",
+      "reason": "分栏记录古建筑的位置、建造年代和现今用途，再区分历史风貌保护与游客服务的证据。"
+    },
+    {
+      "prerequisite": "civics.compare-two-dated-views-of-home",
+      "unlocks": "geography.gded7-upper-village",
+      "strength": "helpful",
+      "reason": "用地名和日期核对两张家乡照片，确认拍的是同一地点后再描述前后变化。"
+    },
+    {
+      "prerequisite": "civics.keep-the-denominator-and-reported-period-when-sharing-a-civic-technology-result",
+      "unlocks": "geography.loess-water",
+      "strength": "helpful",
+      "reason": "保留灌溉统计的时间、面积和计量单位，核对两组数据能否用来判断相同面积上的节水效果。"
+    },
+    {
+      "prerequisite": "civics.trace-public-places-in-a-day-story-by-shared-use",
+      "unlocks": "geography.capital-role",
+      "strength": "helpful",
+      "reason": "从活动记录找出场所实际提供的服务，再判断这条记录能说明哪项城市职能。"
+    },
+    {
       "prerequisite": "geography.landform-form-relative-relief-elevation-evidence",
       "unlocks": "geography.pep-seven-upper-slope-use",
       "strength": "helpful",
