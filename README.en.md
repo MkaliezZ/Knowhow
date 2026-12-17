@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R616 · Local history schedule and chapter references
+
+Pair R616 with R606 practice. Gaogezhuang Central Junior High School in Laiyang lists Chinese History volumes 1–2 for grade 6, volumes 3–4 for grade 7 and World History volumes 1–2 for grade 8 in its [fall 2025](https://www.yantai.gov.cn/art/2025/9/22/art_72453_3290555.html) and [spring 2026](https://www.yantai.gov.cn/col/col72453/art/2026/art_8787eba24f774ef78b58ac70b3de83c7.html) catalogs. This local schedule applies to 784 history entries and routes using them. See `routes/five-four/history-schedule.csv`. The catalogs do not establish approval years, page numbers or other schools’ schedules.
+
+Across 92 edition–volume combinations in nine subjects, 22,064 entries have practice and 21,674 have both branches. Of the 390 missing a branch, 136 are history entries. Five further chapter summaries link to 11 existing question pairs in `chapters.csv`. These links do not imply coverage of every page.
+
 ## R615 · Practice by volume in the five-four school system
 
 Pair R615 with R606 practice. Filter `routes/five-four/placements.csv` by edition, volume and unit, then find the record ID in `steps.csv` for the original questions and both branches. Check the edition of general practice suggestions. Zero steps indicate no eligible path.

@@ -459,11 +459,63 @@ def relation_practice(table):
     return selected
 
 
+def five_four_chapter_pairs(table, review, index):
+    """Link chapter summaries to their registered pages without inventing new pairs."""
+    pages = {
+        'civics.trace-distinct-contributions-to-a-shared-history': {131},
+        'civics.connect-wartime-records-with-a-historical-role': {131},
+        'civics.locate-china-and-taiwan-using-map-legends': {118, 120},
+        'civics.distinguish-landscape-location-from-picture-style': {122, 123},
+        'math.identify-an-operation-law-in-a-letter-equality': {10, 11, 12, 14, 16},
+    }
+    result = [review[0][:6] + ['所选印刷页', '记录号', '选练来源', '基础题号', '迁移题号']]
+    unresolved = [review[0]]
+    for item in review[1:]:
+        _, key, edition, volume, location, _, missing = item[:7]
+        if missing != '题组' or key not in pages:
+            unresolved.append(item)
+            continue
+        bounds = re.search(r'印刷第(\d+)(?:–(\d+))?页', location)
+        if not bounds:
+            raise ValueError(f'No printed page range: {key}')
+        low = int(bounds[1])
+        high = int(bounds[2] or low)
+        found = {}
+        for r in index[1:]:
+            if r[9] != key or r[2:4] != [edition, volume]:
+                continue
+            entry = next(e for e in t[key]['editions'] if e.get('reference') == r[14]
+                         and e['name'] == edition and e['volume'] == volume
+                         and all(q in e.get('diagnostic_questions', []) for q in r[12:14]))
+            match = re.search(r'印刷第\s*(\d+)\s*页', entry['location'])
+            if not match:
+                continue
+            page = int(match[1])
+            if page in pages[key] and low <= page <= high:
+                found.setdefault((page, *r[12:14]), r)
+        if {k[0] for k in found} != pages[key]:
+            raise ValueError(f'Missing chapter practice: {key}')
+        for (page, basic, transfer), r in sorted(found.items()):
+            result.append([*item[:6], page, r[0], r[14], basic, transfer])
+    table('routes/five-four/chapters.csv', result)
+    table('routes/five-four/review.csv', unresolved)
+
+
 def five_four_routes(table, selected):
     """Use the placement's own pair even when a topic occurs in several books."""
     import hashlib
     books = {}
     registered = set()
+    school = '莱阳市高格庄中心初级中学'
+    terms = {
+        '2025秋': 'https://www.yantai.gov.cn/art/2025/9/22/art_72453_3290555.html',
+        '2026春': 'https://www.yantai.gov.cn/col/col72453/art/2026/art_8787eba24f774ef78b58ac70b3de83c7.html',
+    }
+    schedule = {'中国历史第一册': (6, '2025秋'), '中国历史第二册': (6, '2026春'),
+                '中国历史第三册': (7, '2025秋'), '中国历史第四册': (7, '2026春'),
+                '世界历史第一册': (8, '2025秋'), '世界历史第二册': (8, '2026春')}
+    counts = collections.Counter()
+    local_grades = {}
     choices = collections.defaultdict(list)
     index = [['记录号', '学科', '版本', '册次', '册次年级', '单元', '章节', '印刷页',
               '平台图序', '知识点编号', '知识点', '主年级', '基础题号', '迁移题号',
@@ -504,6 +556,14 @@ def five_four_routes(table, selected):
             ids = e.get('diagnostic_questions', [])
             if (k, tuple(ids), e.get('reference')) in registered:
                 continue
+            basis = None
+            if (topic['subject'] == '历史' and e['name'] in (
+                    '统编历史（五四学制·2022课标修订教材）', '统编历史（五四学制·2019年审定教材）')
+                    and e['volume'] in schedule and not e.get('grade')):
+                grade, term = schedule[e['volume']]
+                counts[e['name'], e['volume']] += 1
+                basis = school + ' · ' + term
+                e = dict(e, grade=grade)
             named_grade = re.fullmatch(r'([一二三四五六七八九])年级[上下]册', e['volume'])
             if named_grade:
                 grade = '一二三四五六七八九'.index(named_grade[1]) + 1
@@ -520,13 +580,21 @@ def five_four_routes(table, selected):
             ref = select_practice(dict(topic, editions=[e]))[3:]
             token = json.dumps([k, e], sort_keys=True).encode()
             code = 'edition-' + hashlib.sha256(token).hexdigest()[:20]
+            if basis:
+                local_grades[code] = basis
             choices[k].append((code, ref))
             index.append([code, topic['subject'], *ref[1:3], ref[0], e.get('unit', ''), e['chapter'],
                           '', '', k, topic['title'], topic['grade'], *ref[-2:],
                           e['reference'], e.get('reader', ''), ''])
     if len({r[0] for r in index}) != len(index):
         raise ValueError('Duplicate five-four placement code')
-    table('routes/five-four/review.csv', review)
+    adoption = [['适用学校', '学期', '用书年级', '登记版本', '册次', '记录数', '学校目录', '适用范围']]
+    for (edition, volume), count in sorted(counts.items()):
+        grade, term = schedule[volume]
+        adoption.append([school, term, grade, edition, volume, count, terms[term],
+                         '仅按该校同名统编教材册次选练，目录未确认审定年份及具体页码。'])
+    table('routes/five-four/history-schedule.csv', adoption)
+    five_four_chapter_pairs(table, review, index)
     for row in index[1:]:
         code, grade, start = row[0], row[4], row[9]
         refs = {}
@@ -563,6 +631,7 @@ def five_four_routes(table, selected):
                     queue.append((other, trail + [other]))
                     seen.add(other)
         row.extend([len(peer), len(route)])
+        row.append(local_grades.get(code, '教材登记或册名'))
         for branch, keys in [('起点', [start]), ('同科', peer), ('跨科', route)]:
             prev = '' if branch == '起点' else start
             for pos, k in enumerate(keys, int(bool(prev))):
@@ -573,8 +642,11 @@ def five_four_routes(table, selected):
                     reason = edges[prev, k] if forward else edges[k, prev]
                 source, ref = refs[k]
                 steps.append([code, grade, branch, pos, prev, direction, reason, k,
-                              t[k]['subject'], t[k]['title'], t[k]['grade'], source, *ref])
+                              t[k]['subject'], t[k]['title'], t[k]['grade'], source, *ref,
+                              local_grades.get(source, '')])
                 prev = k
+    index[0].append('年级依据')
+    steps[0].append('校本年级依据')
     table('routes/five-four/placements.csv', index)
     table('routes/five-four/steps.csv', steps)
 
@@ -1690,7 +1762,8 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
         '步数为零表示本年级未找到可用路径。选练来源是记录号时可回查对应登记页，'
         '通用选练需另核版本。册次年级用于选题，不修改主年级。逆向查阅的理由保留原方向。'
         '按学科和题号查配套练习包。edition- 开头的记录按学科文件登记，页码见 steps.csv 位置列。'
-        '册名明确写出年级时按册名补读年级。review.csv 列出缺项，未定年级的题号仅供教师复核。'
+        '册名明确写出年级时按册名补读年级。历史按高格庄中心初级中学的用书方案，涉及历史的路径也受此限制，详见 history-schedule.csv。'
+        'chapters.csv 把章节指向同册页段内已有题组，不表示逐页配题。review.csv 列出尚未定位的缺项。'
         '仅覆盖已登记位置，未逐页重读，未重算图片哈希。').encode('utf-8-sig'))
     neighbors = grade_neighbors(table, selected)
     english_six_activities(table, selected)
