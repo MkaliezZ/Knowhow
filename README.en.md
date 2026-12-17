@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R643 · Grade 6 civics practice
+
+The graph adds 43 links within civics and seven across subjects. Students identify the whole in a fraction, then check chart titles and notes to determine which people or cases form the denominator of each percentage.
+
+Pair the R643 graph with R606 practice. Another 43 placements now use five-four exercises throughout both primary routes, covering all 91 registered grade 6 civics placements. Across nine subjects, 22,019 of 22,064 placements meet this criterion. The remaining unique placement IDs in `routes/five-four/general-review.csv` are all in civics, with 21 in grade 8 and 24 in grade 9.
+
 ## R642 · Civics practice in grades 1–5
 
 The graph adds 46 links within civics and five across subjects. Students check row and column labels to distinguish how many people attended an activity from how many met its learning objectives.
