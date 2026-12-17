@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R611 · Review sources by URL
+
+Pair R611 with R606 practice. Filter `review/web-evidence.csv` by topic for sections, access notes and follow-up actions. The 69 web entries in R610 span 97 topic–URL combinations. All 69 have some recorded checks. Absence of a printed page does not indicate whether a website has been checked. Fifteen same-page alternatives need separate location checks. The history writing guide now identifies sections on footnotes, conflicting evidence and citation examples. There are still 21 textbook entries under review.
+
+Two new links connect fair comparisons in English materials to geometry problems with equal bases and heights. The nine subjects have 49,048 links and three five-step starts in the grade-based routes.
+
 ## R610 · From word riddles to Sudoku
 
 Pair the R610 graph with R606 practice. Eleven new links include checking each clue in a riddle and ruling out conflicting cells in Sudoku. Compared with R609, 24 starts have shorter routes in `routes/by-grade.csv`, with five five-step starts remaining out of the previous 16. The nine subjects have 49,046 links.

@@ -494,8 +494,6 @@ def grade_routes(table, selected, folder='routes'):
     if pending:
         raise ValueError(f'No cross-subject route for {min(pending)}')
     table(f'{folder}/by-grade.csv', rows)
-    if folder == 'routes':
-        review_worklists(table, selected, {row[0]: row for row in rows[1:]})
     review = [['起点编号', '学科', '知识点', '起点年级', '最早可用年级', '复核原因',
                '选练年级', '版本', '册次', '位置', '来源', '基础题号', '迁移题号']]
     for row in rows[1:]:
@@ -937,6 +935,7 @@ def review_worklists(table, selected, routes):
     for group, entries in work.items():
         if len(entries) > 1:
             table(f'review/{group}.csv', entries)
+    return work['web'][1:]
 
 
 def english_six_activities(table, selected):
@@ -996,6 +995,7 @@ def biology_web_review(table, pairs):
     if used != set(index):
         raise ValueError('Stale biology web review entry')
     table('review/biology-web.csv', rows)
+    return rows[1:]
 
 
 def review_pairs():
@@ -1445,6 +1445,57 @@ def web_section_tables(table, pairs):
     if set(sections_by_url) != {row[7] for row in web_records[1:]}:
         raise ValueError('Web section no longer linked to a practice pair')
     table('review/web-sections.csv', web_records)
+    return web_rows[1:], web_records[1:]
+
+
+def web_evidence(table, work, biology, math, sections):
+    """Track each URL separately. A related page cannot verify a different URL."""
+    from urllib.parse import urldefrag
+    extra = json.loads((root / 'practice/web-alternates.json').read_bytes())
+    pending = set(extra)
+    index = collections.defaultdict(set)
+    for r in biology:
+        index[r[0], r[2], r[3], r[5]].add((r[4], r[6], r[7], 'biology-web.csv'))
+    for r in math:
+        index[r[0], r[2], None, r[4]].add((r[3], r[5], '链接及原节登记', 'math-web-sections.csv'))
+    for r in sections:
+        index[r[1], r[3], r[4], r[7]].add((r[5], r[9], r[8], 'web-sections.csv'))
+    rows = [['学科', '知识点编号', '知识点', '来源', '册次', '网址', '登记位置', '核查日期',
+             '已有核查记录', '明细表', '同页已登记网址（仅定位不同）', '后续处理']]
+    for item in work:
+        subject, key, _, edition, volume = item[:5]
+        urls = item[6].split(' | ')
+        if not all(urls) or len(set(urls)) != len(urls):
+            raise ValueError(f'Invalid URL list for {key}')
+        for url in urls:
+            prefix = key, edition, None if subject == '数学' else volume
+            matches = index.get((*prefix, url), set())
+            siblings = [u for u in urls if u != url and (*prefix, u) in index
+                        and urldefrag(u).url == urldefrag(url).url]
+            if url in extra:
+                entry = extra[url]
+                pending.discard(url)
+                if matches or entry['topic'] != key:
+                    raise ValueError(f'Alternate URL mismatch: {url}')
+                matches = {(entry['section'], entry['checked'], entry['status'], '')}
+            if len(matches) > 1:
+                raise ValueError(f'Conflicting review records for {key}: {url}')
+            detail = next(iter(matches), ('', '', '未单列此网址的核查记录', ''))
+            status = detail[2]
+            if not matches and siblings:
+                action = '同页入口，单独核对定位'
+            elif not matches:
+                action = '核对该入口或确认与主入口的关系'
+            elif any(s in status for s in ('待核', '异常', '超时', '503', '404', '跳转', '403')):
+                action = '复查访问异常或待核定位'
+            elif '标题' in status:
+                action = '复核正文与题组引用范围'
+            else:
+                action = '按登记原节复查引用范围'
+            rows.append([*item[:5], url, *detail, ' | '.join(siblings), action])
+    if pending:
+        raise ValueError(f'Unused alternate URLs: {pending}')
+    table('review/web-evidence.csv', rows)
 
 
 out = P(sys.argv[2])
@@ -1473,14 +1524,16 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     reading_sources = source_tables(table)
     pairs = review_pairs()
     table('review-pairs.csv', pairs)
-    biology_web_review(table, pairs)
-    web_section_tables(table, pairs)
+    biology_records = biology_web_review(table, pairs)
+    math_records, sections = web_section_tables(table, pairs)
     textbook_pages(table)
     chinese_lessons(table)
     selected = relation_practice(table)
     neighbors = grade_neighbors(table, selected)
     english_six_activities(table, selected)
     routes = grade_routes(table, selected)
+    web_work = review_worklists(table, selected, routes)
+    web_evidence(table, web_work, biology_records, math_records, sections)
     grade_practice(table, selected, neighbors, routes, *physics_alternatives(table, selected))
     z.writestr('routes/grade-practice.txt', (
         '在 grade-practice.csv 按起点编号筛选。先做第 0 步，再从起点分别进入同科或跨科分支。'
