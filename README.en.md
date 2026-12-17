@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R621 · English practice in the five-four curriculum
+
+The R621 graph adds 51 English links and uses the R606 practice pack. For example, after reading a measurement with its unit, students use “above sea level” and “above the valley floor” to distinguish elevation from relative height.
+
+Another 621 English placements now use five-four practice throughout both main routes. Across nine subjects, 20,833 of 22,064 registered placements meet this condition. Of the 1,231 still using general practice, 438 are English. Check individual steps in `routes/five-four/general-review.csv` and find 3,834 shorter alternatives in `shortcuts.csv`.
+
 ## R620 · Prefer five-four practice on both branches
 
 Pair R620 with R606 practice. Look up a placement ID in `routes/five-four/steps.csv`. Both branches favor five-four practice at or below the starting volume grade. The cross-subject branch minimizes steps within that constraint. Both branches use only five-four practice for 20,212 of 22,064 placements. Check publisher and teaching order separately.
