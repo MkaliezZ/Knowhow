@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R595 · English listening evidence
+
+Use the R595 graph and practice packs together. Linking 21 existing audio questions closed 22 gaps (10 basic and 12 transfer). The school book swap announcement supports both topic identification and listening for preparation requirements. The bank remains at 151,728 questions. After extraction, use question IDs in `teacher/英语听力.csv` to locate recordings, transcript sources and explanations.
+
+Of 38,655 registered outcome–topic pairs, 696 still lack one practice mode across English (305), history (249) and biology (142). See `review/outcome-gaps.csv`. Oral retelling, live communication and textbook completeness require separate checks.
+
 ## R594 · English in context and learning strategies
 
 Use the R594 graph and practice packs together. Filter question IDs by `paired-context-` for 14 basic and seven transfer exercises on perfect and passive forms, clause relationships, intercultural communication, reasoning and self-assessment. These written items assess comprehension and judgement in context. Listening and speaking require separate evidence. The Grade 9 first-volume verb appendix (Shanghai 5–4 edition) now pairs new textbook-only passive exercises for show and find with the existing transfer items. The shared topic retains its primary Grade 8 placement.
