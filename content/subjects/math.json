@@ -258153,6 +258153,186 @@
   ],
   "links": [
     {
+      "prerequisite": "math.bnu-four-upper-box-section",
+      "unlocks": "math.bnu-six-lower-slice-axis",
+      "strength": "helpful",
+      "reason": "先在方盒上找出切面平行的那一面，再把同一判断用到圆柱。平行底面切得同样大的圆，经过轴的纵切面则以底面直径和直圆柱的高为邻边。"
+    },
+    {
+      "prerequisite": "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height",
+      "unlocks": "math.pep6b-cone-height",
+      "strength": "helpful",
+      "reason": "在沿直圆锥的轴切开得到的三角形中，把底面直径选作底，顶点到底的垂线落在圆心。连到直径端点的斜边不垂直于底，不能用作高。"
+    },
+    {
+      "prerequisite": "math.align-printed-edge-marks-from-the-same-corner-when-folding-a-cube-net",
+      "unlocks": "math.bnu-seven-upper-covers",
+      "strength": "helpful",
+      "reason": "给排成一行的侧面纸带的上、下边分别做两种记号。折成直棱柱后，同一种记号围成同一个开口，两块底面必须分别封住不同记号的开口。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-cone-share",
+      "unlocks": "math.cone-volume-equal-base-height-third-cylinder",
+      "strength": "helpful",
+      "reason": "把等底等高的圆锥容器装满三次恰好注满圆柱的观察写成数量关系，圆柱容积等于三份圆锥容积，每份就是圆柱容积的三分之一。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-slice-axis",
+      "unlocks": "math.cylinder-cut-parallel-to-base-surface-change",
+      "strength": "helpful",
+      "reason": "确认圆柱平行于底面的截面与底面全等后，再分别查看切开的两段。每段各多出一个这样的圆面，新增面积是两个底面积。"
+    },
+    {
+      "prerequisite": "math.align-printed-edge-marks-from-the-same-corner-when-folding-a-cube-net",
+      "unlocks": "math.triangular-prism-net-match-lateral-edges-and-two-ends",
+      "strength": "helpful",
+      "reason": "在三块侧面组成的纸带上给同一端标色，折起后核对三条着色边能否围成底面三角形，再检查另一块三角形是否封在另一端。"
+    },
+    {
+      "prerequisite": "math.set-square-perpendicular-through-point",
+      "unlocks": "math.measure-cylinder-and-cone-heights-perpendicular-to-the-base",
+      "strength": "helpful",
+      "reason": "在经过轴的剖面图中，让三角尺一条直角边贴住底面所在的直线，另一条直角边指出从顶点或上底向下量高的方向。"
+    },
+    {
+      "prerequisite": "math.bnu-four-upper-box-section",
+      "unlocks": "math.count-the-two-exposed-or-hidden-contact-faces-when-cutting-or-joining-blocks",
+      "strength": "helpful",
+      "reason": "先按切面平行的盒面确定切口长和宽，再算一块切面的面积。把两块分开后，这一面积在两边各出现一次。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-disk-stack",
+      "unlocks": "math.combine-liquid-and-air-cylindrical-sections-after-inverting-a-bottle",
+      "strength": "helpful",
+      "reason": "正放时把水看成等厚圆层叠成的柱体，倒放时把空余部分也看成圆层。只要两段各在直筒部分，就能分别算出体积再相加。"
+    },
+    {
+      "prerequisite": "math.bnu-six-upper-shadow-solids",
+      "unlocks": "math.identify-radius-and-height-from-the-chosen-rotation-axis-of-a-rectangle",
+      "strength": "helpful",
+      "reason": "从侧面看旋转得到的直圆柱，轮廓中平行于旋转轴的边表示高。长方形绕一边旋转时，垂直于轴的另一边扫出底面半径。"
+    },
+    {
+      "prerequisite": "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height",
+      "unlocks": "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line",
+      "strength": "helpful",
+      "reason": "把固定边选作三角形的底，分别从移动前后的顶点向底边所在直线作垂线。顶点沿平行线移动，垂直距离不变，面积也不变。"
+    },
+    {
+      "prerequisite": "math.ring-area-subtract-inner-circle-radius-squared",
+      "unlocks": "math.write-the-material-volume-of-a-hollow-cylinder-from-its-inner-and-outer-radii",
+      "strength": "helpful",
+      "reason": "垂直管轴截开圆管，管壁截面是圆环。先从外圆面积扣除内孔面积，再乘同一管长，得到管壁材料的体积。"
+    },
+    {
+      "prerequisite": "math.area-unit-scale-choose-square-measure",
+      "unlocks": "math.distinguish-linear-and-square-unit-steps",
+      "strength": "helpful",
+      "reason": "用边长一分米的正方形作参照。每边排十个一厘米长的单位，铺满却要十行各十个单位方格，这说明面积进率为什么不是十。"
+    },
+    {
+      "prerequisite": "math.area-unit-scale-choose-square-measure",
+      "unlocks": "math.compare-decimetre-tile-and-card",
+      "strength": "helpful",
+      "reason": "把一平方分米的纸样看作边长十厘米的正方形，先数出相当于多少平方厘米，再与借书卡的面积比较。"
+    },
+    {
+      "prerequisite": "math.rectangle-area-unit-squares-rows-columns",
+      "unlocks": "math.list-factor-pairs-for-equal-area-grid-rectangles",
+      "strength": "helpful",
+      "reason": "用每行格数乘行数检验不同长方形所占的格数相同，再沿边数单位线段。乘积一样的两组长宽，和却可能不同。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-cone-share",
+      "unlocks": "math.fixed-radius-cone-increment",
+      "strength": "helpful",
+      "reason": "用等底等高圆柱体积的三分之一表示圆锥体积。保持底面不变时，圆柱体积随高增加到原来的几倍，对应的圆锥体积也变成原来的几倍。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-exposed-disc",
+      "unlocks": "math.pep6b-open-hat",
+      "strength": "helpful",
+      "reason": "先把封闭圆柱的纸样分成侧面和两个圆面。每打开一端就从用料中少算一个底面，侧面用料保持不变。"
+    },
+    {
+      "prerequisite": "math.grid-scale-shape-sides-and-area-factor",
+      "unlocks": "math.pep6b-scale-area",
+      "strength": "helpful",
+      "reason": "在方格纸上把长和宽各放大到原来的两倍，每行格数和行数都变成两倍，总格数就变成四倍，不能把边长倍数直接当成面积倍数。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-disk-stack",
+      "unlocks": "math.pep6b-cylinder-conserve",
+      "strength": "helpful",
+      "reason": "把改形后的圆柱看成底面积相同的薄层叠起来。每单位高度所占的体积已知，用保持不变的总体积除以底面积就能还原高度。"
+    },
+    {
+      "prerequisite": "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height",
+      "unlocks": "math.pep5a-channel-section",
+      "strength": "helpful",
+      "reason": "梯形渠道截面的上、下底互相平行，从渠口到底边所在直线作垂线得到深度。倾斜渠壁的长度不能代替这段距离。"
+    },
+    {
+      "prerequisite": "math.bnu-four-upper-box-section",
+      "unlocks": "math.bnu-seven-upper-boundary",
+      "strength": "helpful",
+      "reason": "平行于长方体某个面的截面保留该面的两条邻边长度，求周长时只用这两条边，切口离原面多远不影响周长。"
+    },
+    {
+      "prerequisite": "math.cuboid-volume-interior-dimensions-capacity",
+      "unlocks": "math.bnu-seven-upper-volume",
+      "strength": "helpful",
+      "reason": "先用旧包装内部长宽高算出容量，明确新旧两盒要装下同样的体积，再用容量除以新盒内部底面积求内高。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-disk-stack",
+      "unlocks": "math.bnu-seven-upper-water",
+      "strength": "helpful",
+      "reason": "把同体积的水分成等厚圆层。底面积越大，每一层装的水越多，所需层数越少，液面就越低。"
+    },
+    {
+      "prerequisite": "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height",
+      "unlocks": "math.bnu-five-upper-restore-height",
+      "strength": "helpful",
+      "reason": "先确定题目给出的底边，画出对应的垂线，再把三角形面积乘二除以这条底边的长，求得的才是对应的高。"
+    },
+    {
+      "prerequisite": "math.parallelogram-area-cut-move-base-height",
+      "unlocks": "math.bnu-five-upper-half-strip",
+      "strength": "helpful",
+      "reason": "先将平行四边形剪拼成长方形确认底乘高，再沿平行四边形的对角线分成两个全等三角形，说明同底等高三角形的面积是它的一半。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-net-pairs",
+      "unlocks": "math.bnu-five-lower-box-purpose",
+      "strength": "helpful",
+      "reason": "把长方体包装展开后，六个面的总面积对应封闭盒身的用纸量。若只问占地，取摆放时接触桌面的那一面，不能把六面都算进去。"
+    },
+    {
+      "prerequisite": "math.cuboid-volume-interior-dimensions-capacity",
+      "unlocks": "math.bnu-five-lower-load-bins",
+      "strength": "helpful",
+      "reason": "货厢内长、宽、高的乘积给出可用容积。即使货物体积更小，按指定方向放置时仍要逐一核对三条边能否装下。"
+    },
+    {
+      "prerequisite": "math.cuboid-layered-volume",
+      "unlocks": "math.bnu-five-lower-water-mark",
+      "strength": "helpful",
+      "reason": "直筒容器内部每层的横截面积相等，等厚的每层容量相同。液面高度占内高的几分之几，水量就占满容量的几分之几。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-flat-to-form",
+      "unlocks": "math.bnu-three-lower-net-sort",
+      "strength": "helpful",
+      "reason": "把纸样的侧片沿折线立起来，看每一片与底面哪条边相接，再检查能否围合，排除侧面重叠或缺一面的图。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-flat-to-form",
+      "unlocks": "math.bnu-three-lower-flap-ignore",
+      "strength": "helpful",
+      "reason": "先模拟把侧片折起围成盒身，再找出贴在已有侧面内侧的窄片。它用来连接纸边，不另外构成一个盒面。"
+    },
+    {
       "prerequisite": "english.use-an-english-shadow-story-to-plan-a-fair-comparison",
       "unlocks": "math.bnu-six-lower-cone-share",
       "strength": "helpful",

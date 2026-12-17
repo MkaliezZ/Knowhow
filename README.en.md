@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R614 · Connections within geometry
+
+Pair R614 with R606 practice. Thirty new mathematics links include using the altitude of a triangle in an axial section to distinguish a cone’s height from its slant height. The nine subjects have 30,306 within-subject and 18,790 cross-subject links.
+
+Compared with R613, 31 starts in `routes/by-grade.csv` have shorter paths with unchanged earliest grades. The three five-step paths now take two, three and two steps. The maximum is four steps for 265 starts. Steps can include backward review and do not count required lessons.
+
 ## R613 · Grade 6 English across subjects
 
 In the R613 graph package, match the original cards by activity ID with `english/grade6-lower-transfer-student.csv`. The 20 new tasks connect to Chinese (12), mathematics (5) and civics (3). Use `english/grade6-lower-transfer-teacher.csv` for sample answers, marking criteria and related R606 question IDs. EN6B-15 supplies past forms without assigning grade 7 English questions.
