@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R613 · Grade 6 English across subjects
+
+In the R613 graph package, match the original cards by activity ID with `english/grade6-lower-transfer-student.csv`. The 20 new tasks connect to Chinese (12), mathematics (5) and civics (3). Use `english/grade6-lower-transfer-teacher.csv` for sample answers, marking criteria and related R606 question IDs. EN6B-15 supplies past forms without assigning grade 7 English questions.
+
+The tasks add 18 cross-subject links and use two existing ones. They are counted separately from the question bank. The 20 page references for the new PEP English grade 6 second volume for learners starting in grade 3 remain unverified.
+
 ## R612 · Page content and fragment checks
 
 Use R612 with R606 practice. Filter `review/web-evidence.csv` by topic to check URLs, sections and access notes. Of 15 same-page alternatives missing separate records in R611, nine returned the text and fragment directly. Five returned HTTP 403 but had readable search results. One returned HTTP 404. The last six still need direct checks. All 97 topic–URL combinations have review records, including failed requests.

@@ -941,6 +941,14 @@ def review_worklists(table, selected, routes):
 def english_six_activities(table, selected):
     """Original classroom tasks stay usable even after the textbook pages are verified."""
     cards = json.loads((root / 'practice/english-six-lower-activities.json').read_bytes())
+    tasks = json.loads((root / 'practice/english-six-lower-transfer.json').read_bytes())
+    transfer = {r['topic']: r for r in tasks}
+    if len(transfer) != len(tasks) or transfer.keys() != {c['topic'] for c in cards}:
+        raise ValueError('English transfer tasks must match the activity cards one to one')
+    follow = [['活动编号', '英文材料', '跨科任务', '我的回答']]
+    guide = [['活动编号', '英语知识点编号', '关联学科', '关联知识点编号', '关联知识点',
+              '关联理由', '示例回答（接受等义表达）', '核答要点', '关联选练年级',
+              '关联基础题号', '关联迁移题号', '使用说明']]
     pending = {r[1] for r in gaps[1:] if r[3:5] == ['人教版 PEP（三年级起点·新教材）', '六年级下册']}
     student = [['活动编号', '英文材料', '课堂任务', '我的回答']]
     teacher = [['活动编号', '知识点编号', '知识点', '示例回答（接受等义表达）', '观察要点',
@@ -956,6 +964,17 @@ def english_six_activities(table, selected):
         student.append([code, card['material'], card['prompt'], ''])
         alt = selected[key]
         later = alt[3] > 6 or t[key]['grade'] > 6
+        task = transfer[key]
+        peer = task['peer']
+        ref = selected[peer]
+        if (t[peer]['subject'] == '英语' or max(t[peer]['grade'], ref[3]) > 6
+                or not edges.get((peer, key)) or not all(ref[8:10])
+                or not all(task[k].strip() for k in ('prompt', 'model', 'rubric'))):
+            raise ValueError(f'Invalid grade six transfer task for {key}')
+        follow.append([code, card['material'], task['prompt'], ''])
+        note = '原创跨科练习，非教材原页题。' + ('英语仅用卡片词库，不调用高年级题。' if later else '')
+        guide.append([code, key, ref[1], peer, ref[2], edges[peer, key], task['model'],
+                      task['rubric'], ref[3], *ref[8:10], note])
         teacher.append([code, key, t[key]['title'], card['model'], card['rubric'],
                         '新版原页待核' if key in pending else '独立活动',
                         alt[3], *(['', ''] if later else alt[8:10]),
@@ -964,6 +983,8 @@ def english_six_activities(table, selected):
         raise ValueError(f'Missing English activity: {sorted(pending - seen)}')
     table('english/grade6-lower-student.csv', student)
     table('english/grade6-lower-teacher.csv', teacher)
+    table('english/grade6-lower-transfer-student.csv', follow)
+    table('english/grade6-lower-transfer-teacher.csv', guide)
 
 
 def biology_web_review(table, pairs):

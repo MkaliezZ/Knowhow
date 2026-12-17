@@ -1,0 +1,142 @@
+[
+  {
+    "topic": "english.club-poster-choose-readable-format-for-audience",
+    "peer": "chinese.formal-notice-required-fields",
+    "prompt": "新生问能否只写 Art Club 和时间。补一句英文，说明地点和准备事项。",
+    "model": "Come to Room 5 and bring a pencil.",
+    "rubric": "地点和物品各一项。"
+  },
+  {
+    "topic": "english.comparison-adjective-than",
+    "peer": "math.pep1b-compare-gap",
+    "prompt": "用 wider 和 narrower 各写一句，每句都说明相差多少厘米。",
+    "model": "The red bag is 10 cm wider than the blue bag. The blue bag is 10 cm narrower than the red bag.",
+    "rubric": "两次差值都是10厘米，主语与比较方向正确。"
+  },
+  {
+    "topic": "english.cross-check-person-action-and-time-in-two-english-sources",
+    "peer": "chinese.find-the-date-place-and-person-in-a-story-opening",
+    "prompt": "同学写了 Lin showed the map on May 6. 请按两份记录改成两句英文，并注明各自来自哪份材料。",
+    "model": "Diary: Lin drew the map on May 6. Notice: Lan showed it on May 8.",
+    "rubric": "两组姓名、日期、动作和来源各自配对。"
+  },
+  {
+    "topic": "english.event-host-give-cue-and-hand-over-clearly",
+    "peer": "chinese.plan-a-school-reading-performance-with-stage-cues",
+    "prompt": "把“何时开口”写进方括号，再写一句英语引出下一位表演者和节目。",
+    "model": "[After Ben finishes his song] Here is Mei with a story!",
+    "rubric": "不打断前一个节目，交代下一位和节目。"
+  },
+  {
+    "topic": "english.festival-feature-compare-one-shared-dimension",
+    "peer": "chinese.organize-an-expository-composition-by-separating-collected-material-from-the-selected-feature",
+    "prompt": "制作两行英文对照表，第一行只写食物，第二行只写表演。每行都按 A、B 的顺序。",
+    "model": "Food: rice cakes / soup. Performance: singing / dancing.",
+    "rubric": "两行分类清楚，两列顺序一致。"
+  },
+  {
+    "topic": "english.graduation-reflect-on-one-skill-and-evidence",
+    "peer": "civics.compare-two-matched-practice-records-before-claiming-progress",
+    "prompt": "同伴说你六月的发音一定更好了。用英语说出记录能证明的变化，再提出一种核查发音的方法。",
+    "model": "In June I used only three key words. We can listen to recordings of the same words from both months.",
+    "rubric": "说出提示方式变化，提出可比较的发音证据。"
+  },
+  {
+    "topic": "english.invention-explanation-problem-part-and-function",
+    "peer": "chinese.from-flood-to-harvest",
+    "prompt": "若书夹太松，书又合上了。用两句英语说明问题，并建议换一个怎样的夹子。",
+    "model": "The book closes again. Try a stronger clip to hold the pages open.",
+    "rubric": "指出故障，建议能让书页保持打开。"
+  },
+  {
+    "topic": "english.old-new-technology-compare-what-a-task-can-do",
+    "peer": "civics.compare-a-change-in-communication-under-a-shared-delivery-goal-and-condition",
+    "prompt": "今天就要让朋友听到你的声音。只按材料选一种方式，并用英语解释为什么另一种不合适。",
+    "model": "I would call. My friend can hear me now. The letter takes three days.",
+    "rubric": "同时考虑语音与时效，理由限于材料。"
+  },
+  {
+    "topic": "english.read-short-play-speaker-stage-directions-and-cue",
+    "peer": "chinese.plan-a-school-reading-performance-with-stage-cues",
+    "prompt": "Kai 在盒子打开前就说了台词。用英文给 Kai 写一条括号内提示，再写出台词。",
+    "model": "[Wait until Jo opens the box.] A kite!",
+    "rubric": "提示不读出，台词在开盒后说。"
+  },
+  {
+    "topic": "english.revise-an-english-poster-sentence-and-recheck-the-source",
+    "peer": "chinese.ask-the-person-described-to-check-a-specific-portrait-detail",
+    "prompt": "Bo 确认是周二种了四棵树。修改 Bo planted five trees on Tuesday and won a prize. 只留下有依据的事实。",
+    "model": "Bo planted four trees on Tuesday.",
+    "rubric": "保留日期、改正数量并删除奖项。"
+  },
+  {
+    "topic": "english.story-resolve-conflict-from-two-perspectives",
+    "peer": "chinese.repeat-a-friends-reason-before-proposing-a-shared-plan",
+    "prompt": "Ava 现在在安静的阅览室。用英语给 Max 一个可行建议，再向两人确认是否同意。",
+    "model": "Max, please practise in the music room so Ava can read here. Does that work for both of you?",
+    "rubric": "安排兼顾安静与练歌，并征求双方意见。"
+  },
+  {
+    "topic": "english.structure-a-short-english-talk-around-a-question-evidence-and-action",
+    "peer": "math.sh54-3a-restore-total-from-three-parts",
+    "prompt": "上周三个小组共节约了材料中所写的张数。前两组分别节约 8 张和 7 张。列式求第三组节约的张数，用英语报告。",
+    "model": "20 − 8 − 7 = 5. Group Three saved five sheets last week.",
+    "rubric": "三组相加等于20，英文说明组别、数量和时间。"
+  },
+  {
+    "topic": "english.test-a-small-invention-compare-evidence-and-claim",
+    "peer": "math.random-repeated-results-data-tendency-limits",
+    "prompt": "改写 B always holds more coins. 说出本次相差多少枚，并提出下一次如何公平复测。",
+    "model": "B held two more coins in this test. Test both bridges again with the same kind of coins.",
+    "rubric": "差值正确，限定本次结果并说明相同测试条件。"
+  },
+  {
+    "topic": "english.then-now-compare-same-indicator-with-dated-records",
+    "peer": "math.pep3b-sample-limit",
+    "prompt": "每次只观察了一天。用英语报告多了多少辆自行车，并说明能否断定每天都增加了。",
+    "model": "We saw 12 more bikes at the gate from 8 to 9 am in the 2026 count. We cannot say this happens every day.",
+    "rubric": "差值和时段准确，不推断每一天。"
+  },
+  {
+    "topic": "english.timeline-past",
+    "peer": "chinese.chronological-connectors",
+    "prompt": "补充一项 9:30 的活动 wash our hands（洗手，过去式 washed）。在 visited 和 fed 两件事之间插入它，按时间用英语复述四件事，可用 First、Next、Then、Finally。",
+    "model": "First we visited the farm. Next we washed our hands. Then we fed the goats. Finally we went home.",
+    "rubric": "洗手在参观后、喂羊前，四件事齐全。允许查词库。"
+  },
+  {
+    "topic": "english.track-known-questions-and-evidence-in-an-english-project",
+    "peer": "math.elapsed-time-clock",
+    "prompt": "补充说明是上午九点到下午五点，中间不停。列式算出开放时长，用英语回答 How long is it open?",
+    "model": "17 − 9 = 8. It is open for eight hours.",
+    "rubric": "区分下午五点和五小时，回答时长。"
+  },
+  {
+    "topic": "english.tradition-description-separate-story-and-practice",
+    "peer": "chinese.retell-a-myth-by-separating-its-imagined-motif-from-a-source-claim",
+    "prompt": "改写 A bird started the fair on Sunday. 按三种来源分别写一句英文，不推断集市的起源。",
+    "model": "In the story, a bird brought the first seed. Our diary says we planted seeds on Sunday. The notice says the fair is held every spring.",
+    "rubric": "三种来源对应准确，未把传说当成集市起源。"
+  },
+  {
+    "topic": "english.use-an-english-screen-rule-to-protect-personal-information",
+    "peer": "civics.private-info",
+    "prompt": "同伴建议直接把原图发到公共网页。用英文说明先处理什么信息，以及作业应保存在哪里。",
+    "model": "Remove the phone number. Save the drawing in Class Work. Do not post the original online.",
+    "rubric": "保护电话号码，明确保存位置，避免公开原图。"
+  },
+  {
+    "topic": "english.write-a-greeting-card-fit-occasion-and-reader",
+    "peer": "chinese.formal-notice-required-fields",
+    "prompt": "只有星期和地点，没有具体时刻。写英语邀请，并告诉老师稍后确认时间，不自行填入钟点。",
+    "model": "Dear Ms Li, please join us for the Class Show in the school hall on Monday. I will confirm the time later.",
+    "rubric": "对象、活动、日期和地点齐全，未虚构时刻。"
+  },
+  {
+    "topic": "english.write-a-thank-you-mention-a-specific-action",
+    "peer": "chinese.thank-a-family-member-for-a-specific-action",
+    "prompt": "将 Thanks for everything. 改成写给 Leo 的两句英文，分别写出他的帮助和你的收获。",
+    "model": "Leo, thank you for showing me how to read the bus map. I found the right stop.",
+    "rubric": "写明读图帮助和找到车站的结果。"
+  }
+]
