@@ -197516,6 +197516,456 @@
       "correct": 1,
       "hint": "时间先后之外还要核对研究对象。",
       "feedback": "甲和乙不是同一样品。没有甲的后续可比记录，不能把差异归因于甲随时间发生变化。"
+    },
+    {
+      "id": "chemistry.choose-cooling-or-evaporation-crystallization-by-solubility-change-and-objective.paired-concept-1",
+      "topic": "chemistry.choose-cooling-or-evaporation-crystallization-by-solubility-change-and-objective",
+      "prompt": "要比较降温和蒸发两种方式对同一种溶液析晶量的影响，哪种起始安排便于公平比较？",
+      "type": "choice",
+      "options": [
+        "把同温的同一批饱和溶液按质量等分",
+        "两组分别用不同的盐和相同质量的水",
+        "两组溶质相同但起始浓度和质量都不同"
+      ],
+      "correct": 0,
+      "hint": "除析晶方式外，先让两组起点一致。",
+      "feedback": "同温、同组成、等质量使初始溶质和水量相同，之后还要写清降温幅度和蒸发量。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.read-nitrogen-phosphorus-and-potassium-as-nutrients-not-complete-fertilizer-mass.paired-concept-2",
+      "topic": "chemistry.read-nitrogen-phosphorus-and-potassium-as-nutrients-not-complete-fertilizer-mass",
+      "prompt": "两种肥料按实际氮的质量分数标注，甲为 20%，乙为 10%。只比较提供 1 kg 氮所需运输的肥料质量，哪项正确？",
+      "type": "choice",
+      "options": [
+        "甲需 10 kg，乙需 5 kg",
+        "两者都只需 1 kg",
+        "甲需 5 kg，乙需 10 kg"
+      ],
+      "correct": 2,
+      "hint": "用氮的质量除以氮的质量分数。",
+      "feedback": "1÷0.20＝5，1÷0.10＝10。这个比较只说明运输质量，不能单凭它评价全部环境影响。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.compare-acid-properties-without-inferring-concentration-from-class-or-appearance.paired-concept-3",
+      "topic": "chemistry.compare-acid-properties-without-inferring-concentration-from-class-or-appearance",
+      "prompt": "两款除垢材料的资料都标明呈酸性。要判断哪款适合铝制品，优先比较哪项资料？",
+      "type": "choice",
+      "options": [
+        "两种产品的瓶身颜色",
+        "相同使用条件下对铝表面的腐蚀记录",
+        "名称里是否都有“酸”字"
+      ],
+      "correct": 1,
+      "hint": "使用对象是特定材质。",
+      "feedback": "酸性是共性，不能代表对铝的影响相同。应看与铝制品用途匹配的材料相容性记录。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.interpret-essential-elements-and-trace-elements-by-function-form-and-amount.paired-concept-4",
+      "topic": "chemistry.interpret-essential-elements-and-trace-elements-by-function-form-and-amount",
+      "prompt": "展板把食品标签中的“铁”和铁钉写成同一种物质。标签只列每份铁元素的质量。哪种改法有证据支持？",
+      "type": "choice",
+      "options": [
+        "食品中铁元素的质量就是铁钉的质量",
+        "两者都含铁元素，标签没有确定铁在食品中的存在形式",
+        "既然都含铁元素，食品也一定有金属光泽"
+      ],
+      "correct": 1,
+      "hint": "元素名称能说明组成的哪一层？",
+      "feedback": "元素相同不代表物质相同。标签中的含量不能单独确定铁的化学形态或宏观性质。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.separate-carbon-dioxide-and-carbon-monoxide-by-composition-provenance-and-relevant-sensors.paired-concept-5",
+      "topic": "chemistry.separate-carbon-dioxide-and-carbon-monoxide-by-composition-provenance-and-relevant-sensors",
+      "prompt": "一张碳元素质量分数图把 CO 和 CO₂ 的柱画得一样高。取 C 为 12、O 为 16，怎样纠正？",
+      "type": "choice",
+      "options": [
+        "CO 为 12/28，CO₂ 为 12/44",
+        "两者都是 12/16",
+        "CO 为 12/44，CO₂ 为 12/28"
+      ],
+      "correct": 0,
+      "hint": "一个分子中氧原子的个数不同。",
+      "feedback": "两式各含一个碳原子，相对分子质量分别为 28 和 44，CO 的碳质量分数较大。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.separate-oxygen-supporting-oxidation-from-being-a-fuel.paired-concept-6",
+      "topic": "chemistry.separate-oxygen-supporting-oxidation-from-being-a-fuel",
+      "prompt": "铁制品表面逐渐产生含铁的新化合物，过程中没有看到火焰。哪条证据足以说明发生了化学变化？",
+      "type": "choice",
+      "options": [
+        "没有看到火焰",
+        "观察持续了几天",
+        "检出了原来没有的含铁化合物"
+      ],
+      "correct": 2,
+      "hint": "判断变化类型要看物质种类。",
+      "feedback": "生成新物质是化学变化的依据。缓慢氧化不一定出现火焰。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.trace-methane-and-hydrogen-emissions-from-use-back-to-production-data.paired-concept-7",
+      "topic": "chemistry.trace-methane-and-hydrogen-emissions-from-use-back-to-production-data",
+      "prompt": "一份模拟排放表写着“16 g 甲烷完全燃烧只生成 44 g 二氧化碳”。按 CH₄＋2O₂→CO₂＋2H₂O，若有 64 g 氧气恰好参与，还漏记了多少水？",
+      "type": "choice",
+      "options": [
+        "20 g",
+        "64 g",
+        "36 g"
+      ],
+      "correct": 2,
+      "hint": "把参与反应的氧气也计入反应物质量。",
+      "feedback": "反应物共 80 g，扣除 44 g 二氧化碳，余下 36 g 是水，与方程式中水的系数相符。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.separate-carbon-dioxide-and-carbon-monoxide-by-composition-provenance-and-relevant-sensors.paired-concept-8",
+      "topic": "chemistry.separate-carbon-dioxide-and-carbon-monoxide-by-composition-provenance-and-relevant-sensors",
+      "prompt": "两条生产线各生产一吨同种产品。要比较单位产量的一氧化碳排放，应读取哪一列？",
+      "type": "choice",
+      "options": [
+        "每吨产品排出的 CO₂ 质量",
+        "每吨产品排出的 CO 质量",
+        "每吨产品排出的水蒸气质量"
+      ],
+      "correct": 1,
+      "hint": "核对气体的化学式与统计分母。",
+      "feedback": "一氧化碳是 CO。即使分母一致，也不能拿 CO₂ 的数值代替 CO。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.trace-methane-and-hydrogen-emissions-from-use-back-to-production-data.paired-concept-9",
+      "topic": "chemistry.trace-methane-and-hydrogen-emissions-from-use-back-to-production-data",
+      "prompt": "比较两种供热方案每提供相同热量的全程排放，哪组记录的统计范围一致？",
+      "type": "choice",
+      "options": [
+        "两者都计入燃料制取、运输和使用",
+        "甲只计使用，乙计制取到使用",
+        "甲按每小时计，乙按全年计且未折算"
+      ],
+      "correct": 0,
+      "hint": "同时统一服务量和过程范围。",
+      "feedback": "制取、运输及使用都可能产生排放。相同供热量和相同边界才能支持全程比较。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.link-polymer-structure-and-origin-to-relevant-material-tests.paired-concept-10",
+      "topic": "chemistry.link-polymer-structure-and-origin-to-relevant-material-tests",
+      "prompt": "要比较两种塑料周转箱完成 100 次同量运输后的废弃材料量，至少还要知道什么？假设报废后均不回收。",
+      "type": "choice",
+      "options": [
+        "每箱质量和能重复使用的次数",
+        "只有塑料名称的字数",
+        "只有首次购买价格"
+      ],
+      "correct": 0,
+      "hint": "每箱能用几次决定需要多少只箱子。",
+      "feedback": "先按寿命统计为完成运输而报废的箱数，再结合每箱质量计算废弃量。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.recognize-a-chemical-salt-by-its-ion-pair-and-distinguish-it-from-food-salt.paired-concept-11",
+      "topic": "chemistry.recognize-a-chemical-salt-by-its-ion-pair-and-distinguish-it-from-food-salt",
+      "prompt": "待测样品由 Na⁺ 和 Cl⁻ 构成，参比卡甲写 NaCl，乙写 Na₂CO₃。哪种核对最有区分力？",
+      "type": "choice",
+      "options": [
+        "只看两张卡上都有 Na",
+        "只看两种固体都可能呈白色",
+        "比较阴离子，待测样品与甲一致"
+      ],
+      "correct": 2,
+      "hint": "寻找两张参比卡不同的组成信息。",
+      "feedback": "两者均有钠离子，甲含氯离子，乙含碳酸根离子。阴离子能区分这两个候选。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount.paired-concept-12",
+      "topic": "chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount",
+      "prompt": "同温下两份稀盐酸的 pH 分别为 2 和 4。哪份氢离子浓度较大？",
+      "type": "choice",
+      "options": [
+        "pH 为 4 的一份",
+        "pH 为 2 的一份",
+        "只要都是盐酸就相同"
+      ],
+      "correct": 1,
+      "hint": "在相同温度下比较 pH。",
+      "feedback": "在稀溶液近似下，pH 越小，氢离子浓度越大。这还不能说明中和整份溶液需要多少碱。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.select-macroscopic-particle-and-symbolic-evidence-for-one-chemical-claim.paired-concept-13",
+      "topic": "chemistry.select-macroscopic-particle-and-symbolic-evidence-for-one-chemical-claim",
+      "prompt": "丁达尔效应演示中，样品和空白的观察背景应怎样安排，才能判断光路是否来自样品散射？",
+      "type": "choice",
+      "options": [
+        "只给样品组打开背景灯",
+        "保持光源、背景和观察方向相同",
+        "只把空白组换成更亮的光源"
+      ],
+      "correct": 1,
+      "hint": "空白也要经历相同的观察条件。",
+      "feedback": "可见光路属于宏观现象。排除背景和光源差异后，才有依据讨论样品粒子的散射。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.distinguish-carbonate-and-bicarbonate-using-comparative-transformation-records.paired-concept-14",
+      "topic": "chemistry.distinguish-carbonate-and-bicarbonate-using-comparative-transformation-records",
+      "prompt": "氯离子检验资料注明碳酸根也能与银离子形成沉淀。含 Na₂CO₃ 的参比液出现沉淀，说明什么？",
+      "type": "choice",
+      "options": [
+        "仅凭出现沉淀不能认定有氯离子",
+        "Na₂CO₃ 的化学式中含有氯",
+        "所有沉淀都是氯化银"
+      ],
+      "correct": 0,
+      "hint": "看参比液里是否另有能生成沉淀的离子。",
+      "feedback": "碳酸根可造成干扰，即使没有氯离子也可能出现沉淀。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.trace-ferrous-hydroxide-change-in-air-with-time-matched-reference-records.paired-concept-15",
+      "topic": "chemistry.trace-ferrous-hydroxide-change-in-air-with-time-matched-reference-records",
+      "prompt": "某记录以 0.020 mol FeCl₂ 配成 0.100 L 溶液，随后用它观察氢氧化亚铁随时间的变化。沉淀形成前，原溶液中 FeCl₂ 的物质的量浓度是多少？",
+      "type": "choice",
+      "options": [
+        "0.0020 mol/L",
+        "5.0 mol/L",
+        "0.20 mol/L"
+      ],
+      "correct": 2,
+      "hint": "分母用配好后的溶液总体积。",
+      "feedback": "c＝n/V＝0.020÷0.100＝0.20 mol/L。比较随时间变化的记录，还要核对起始浓度。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.verify-an-observed-sulfur-state-change-by-comparing-product-identity-and-controls.paired-concept-16",
+      "topic": "chemistry.verify-an-observed-sulfur-state-change-by-comparing-product-identity-and-controls",
+      "prompt": "在一份含硫样品分析表中，已知不含氯的同组成参比也出现银盐沉淀。另一组仅凭沉淀就认定样品有氯且硫的价态改变。怎样评价？",
+      "type": "choice",
+      "options": [
+        "沉淀同时证明两项结论",
+        "参比不含氯，所以样品必定不含氯",
+        "参比提示有干扰，两项结论都需独立证据"
+      ],
+      "correct": 2,
+      "hint": "区分沉淀来源和价态变化所需的证据。",
+      "feedback": "参比说明沉淀并非氯离子所独有。判断硫的价态还需比较变化前后的含硫物种。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.use-similar-solubility-as-a-conditional-heuristic-with-specific-particle-interactions.paired-concept-17",
+      "topic": "chemistry.use-similar-solubility-as-a-conditional-heuristic-with-specific-particle-interactions",
+      "prompt": "甲组用水在 20 ℃ 记录某固体溶解所需时间，乙组换用另一溶剂并升至 40 ℃。有人只用温度解释时间差。怎样重选数据？",
+      "type": "choice",
+      "options": [
+        "保持温度相同，只换溶剂",
+        "选同种溶剂、相同粒度和用量而温度不同的两组",
+        "两组同时改变粒度和溶剂"
+      ],
+      "correct": 1,
+      "hint": "溶剂与溶质的相互作用也会影响记录。",
+      "feedback": "溶剂改变可能使溶解能力不同。要考查温度对溶解快慢的影响，应保持其他条件及判定终点一致。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.map-ethene-monomers-to-polyethylene-repeat-units-and-chain-ends.paired-concept-18",
+      "topic": "chemistry.map-ethene-monomers-to-polyethylene-repeat-units-and-chain-ends",
+      "prompt": "乙烯分子形成聚乙烯链时，原双键两端的碳原子在重复单元中怎样连接？",
+      "type": "choice",
+      "options": [
+        "以单键相连，并各向链的另一侧延伸一个单键",
+        "仍以双键相连，并各增添两个氢原子",
+        "两个碳原子完全分离，各自成为一条链"
+      ],
+      "correct": 0,
+      "hint": "比较 CH₂＝CH₂ 与 —CH₂—CH₂—。",
+      "feedback": "双键中的一个成键部分转为链的延伸连接，原来的两个碳仍彼此相连。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.relate-water-ion-product-and-neutrality-to-the-temperature-specific-hydrogen-ion-level.paired-concept-19",
+      "topic": "chemistry.relate-water-ion-product-and-neutrality-to-the-temperature-specific-hydrogen-ion-level",
+      "prompt": "25 ℃ 下某稀弱酸溶液稀释后，电离比例上升，[H⁺] 从 10⁻³ 降至 10⁻⁴ mol/L。取 Kw＝10⁻¹⁴。此时 [OH⁻] 怎样变化？",
+      "type": "choice",
+      "options": [
+        "由 10⁻¹¹ 升至 10⁻¹⁰ mol/L",
+        "由 10⁻¹⁰ 降至 10⁻¹¹ mol/L",
+        "保持 10⁻⁷ mol/L"
+      ],
+      "correct": 0,
+      "hint": "同温下两种离子的浓度乘积固定。",
+      "feedback": "用 Kw 除以各次氢离子浓度。电离比例增加不代表单位体积的氢离子数增加。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.relate-water-ion-product-and-neutrality-to-the-temperature-specific-hydrogen-ion-level.paired-concept-20",
+      "topic": "chemistry.relate-water-ion-product-and-neutrality-to-the-temperature-specific-hydrogen-ion-level",
+      "prompt": "某温度下 Kw＝10⁻¹²，纯水中 [H⁺]＝[OH⁻]。按稀溶液近似，纯水的 pH 为多少？",
+      "type": "choice",
+      "options": [
+        "7",
+        "12",
+        "6"
+      ],
+      "correct": 2,
+      "hint": "先对离子积开平方，再取负对数。",
+      "feedback": "两种离子浓度各为 10⁻⁶ mol/L，pH 为 6。在这个温度下它仍是中性。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.screen-atomic-spectrum-identifications-with-reference-lines-and-resolution.paired-concept-21",
+      "topic": "chemistry.screen-atomic-spectrum-identifications-with-reference-lines-and-resolution",
+      "prompt": "原子吸收光谱在频率 ν 处有一条可靠的吸收线。对应跃迁的高低能级差是多少？h 为普朗克常量。",
+      "type": "choice",
+      "options": [
+        "h/ν",
+        "hν",
+        "ν/h"
+      ],
+      "correct": 1,
+      "hint": "一次吸收对应一个光子的能量。",
+      "feedback": "光子能量为 hν，原子吸收后能量增加。单条谱线通常不足以唯一识别元素。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.derive-simple-cation-electron-configurations-by-removing-outer-electrons-from-the-neutral-atom.paired-concept-22",
+      "topic": "chemistry.derive-simple-cation-electron-configurations-by-removing-outer-electrons-from-the-neutral-atom",
+      "prompt": "某同学从 Fe²⁺ 的 [Ar]3d⁶ 倒推中性 Fe，把新增的两个电子都填入 3d。已知中性铁基态先占满 4s 再排入 3d。应怎样改？",
+      "type": "choice",
+      "options": [
+        "写作 [Ar]3d⁸",
+        "写作 [Ar]3d⁶4s²",
+        "写作 [Ar]3d⁵4s³"
+      ],
+      "correct": 1,
+      "hint": "先核对电子总数，再看 4s 的容量与占据。",
+      "feedback": "中性铁有 26 个电子，基态为 [Ar]3d⁶4s²。形成 Fe²⁺ 时失去两个 4s 电子。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.map-sp-sp2-and-sp3-hybridization-to-sigma-frameworks-and-remaining-p-orbitals.paired-concept-23",
+      "topic": "chemistry.map-sp-sp2-and-sp3-hybridization-to-sigma-frameworks-and-remaining-p-orbitals",
+      "prompt": "在乙烯的 sp² 杂化模型中，每个碳都保留一个未杂化 p 轨道。这两个 p 轨道怎样构成 π 键？",
+      "type": "choice",
+      "options": [
+        "相互平行并侧向重叠",
+        "沿碳碳核间轴迎头重叠",
+        "彼此垂直且不发生重叠"
+      ],
+      "correct": 0,
+      "hint": "区分沿轴重叠和侧向重叠。",
+      "feedback": "未杂化 p 轨道侧向重叠形成 π 键，碳碳双键还包含一个沿轴重叠形成的 σ 键。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.distinguish-ir-functional-group-evidence-from-complete-organic-connectivity.paired-concept-24",
+      "topic": "chemistry.distinguish-ir-functional-group-evidence-from-complete-organic-connectivity",
+      "prompt": "红外资料支持样品含羟基。候选简式甲为 CH₃CH₂OH，乙为 HOCH₂CH₃。有人据此列出两种异构体。应怎样核对？",
+      "type": "choice",
+      "options": [
+        "羟基写在两端，所以一定是两种",
+        "红外能直接判断简式从左还是从右书写",
+        "沿碳链反向读，两式连接相同，只算一种"
+      ],
+      "correct": 2,
+      "hint": "追踪氧原子直接连着哪个碳及氢。",
+      "feedback": "把链反向后两式重合，都是乙醇。羟基信号支持官能团存在，不会把同一结构的两种写法变成异构体。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.connect-open-chain-and-ring-models-of-glucose-to-their-shared-formula-and-distinct-local-structure.paired-concept-25",
+      "topic": "chemistry.connect-open-chain-and-ring-models-of-glucose-to-their-shared-formula-and-distinct-local-structure",
+      "prompt": "淀粉和纤维素完全水解都可得到葡萄糖。展板把葡萄糖的开链式与环式并列，便断言两种多糖也有相同的链结构。怎样修订？",
+      "type": "choice",
+      "options": [
+        "只需核对两幅葡萄糖图的碳原子数",
+        "只要水解产物相同，链结构就唯一",
+        "还要比较葡萄糖单元之间的连接方式"
+      ],
+      "correct": 2,
+      "hint": "区分单个糖分子的表示和多个单元间的连接。",
+      "feedback": "开链和环式描述葡萄糖本身。淀粉与纤维素中葡萄糖单元的连接方式不同，可产生不同性质。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.compare-multistep-organic-route-yield-and-material-impact-with-a-common-product-basis.paired-concept-26",
+      "topic": "chemistry.compare-multistep-organic-route-yield-and-material-impact-with-a-common-product-basis",
+      "prompt": "某流程图中，第一步由原料得到中间体，第二步用中间体得到产品，两步收率均为 80%，无回流。按理论产量计，总收率是多少？",
+      "type": "choice",
+      "options": [
+        "80%",
+        "64%",
+        "160%"
+      ],
+      "correct": 1,
+      "hint": "第二步只处理第一步实际得到的中间体。",
+      "feedback": "串联两步的收率相乘，0.80×0.80＝0.64。没有回流时不应把损失重复算作投入。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.identify-ethanols-alcohol-group-and-track-its-carbon-containing-oxidation-series.paired-concept-27",
+      "topic": "chemistry.identify-ethanols-alcohol-group-and-track-its-carbon-containing-oxidation-series",
+      "prompt": "同学画乙醇 CH₃CH₂OH 的电子式，羟基氧与碳、氢各共享一对电子，却没有画未成键电子对。按氧有 6 个价电子，如何补全中性氧的通常结构？",
+      "type": "choice",
+      "options": [
+        "氧上补两对孤电子对",
+        "氧上补一对孤电子对",
+        "另画两个氧氢单键"
+      ],
+      "correct": 0,
+      "hint": "氧为两个单键各提供一个电子。",
+      "feedback": "氧剩下的四个价电子组成两对孤电子对，与两对共享电子共同满足八电子结构。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.distinguish-carbonate-and-bicarbonate-using-comparative-transformation-records.paired-concept-28",
+      "topic": "chemistry.distinguish-carbonate-and-bicarbonate-using-comparative-transformation-records",
+      "prompt": "两份等物质的量的纯盐分别为 Na₂CO₃ 和 NaHCO₃。资料给出相同条件下受热，甲有水和二氧化碳生成，乙未出现这种变化。已知只有碳酸氢钠在该条件下发生这类分解。哪项推断恰当？",
+      "type": "choice",
+      "options": [
+        "甲为 NaHCO₃，结论限于给定条件和候选范围",
+        "乙为 NaHCO₃，因为没检测到水",
+        "任何条件下乙都不可能发生变化"
+      ],
+      "correct": 0,
+      "hint": "把产物证据和条件一起使用。",
+      "feedback": "甲的两种产物符合碳酸氢钠分解记录。乙在本次条件下未变化，不能外推到所有条件。",
+      "transfer": true
+    },
+    {
+      "id": "chemistry.distinguish-carbonate-and-bicarbonate-using-comparative-transformation-records.paired-concept-29",
+      "topic": "chemistry.distinguish-carbonate-and-bicarbonate-using-comparative-transformation-records",
+      "prompt": "按 2NaHCO₃ → Na₂CO₃＋CO₂＋H₂O，若 0.60 mol NaHCO₃ 完全按此式分解，生成多少 Na₂CO₃？",
+      "type": "choice",
+      "options": [
+        "0.60 mol",
+        "1.20 mol",
+        "0.30 mol"
+      ],
+      "correct": 2,
+      "hint": "比较反应物与目标产物的系数。",
+      "feedback": "两者物质的量之比为 2∶1，因此目标产物为 0.60÷2＝0.30 mol。",
+      "transfer": false
+    },
+    {
+      "id": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume.paired-concept-30",
+      "topic": "chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume",
+      "prompt": "用理想晶胞的净质量除以晶胞体积来估算整块样品的密度，直接采用这一估计需要哪项条件？",
+      "type": "choice",
+      "options": [
+        "样品中任意比例的空洞都不影响总体积",
+        "样品近似由同类晶胞紧密重复构成，宏观孔隙可忽略",
+        "只要外形是立方体就一定适用"
+      ],
+      "correct": 1,
+      "hint": "检查晶胞能否代表总体材料。",
+      "feedback": "晶胞密度描述理想晶体。孔隙增加总体积却几乎不增加质量，会使样品体密度偏低。",
+      "transfer": false
     }
   ]
 }

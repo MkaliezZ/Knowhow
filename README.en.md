@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R588 · Chemistry practice
+
+Use the R588 graph and practice archives together. Thirty new questions cover 26 chemistry outcomes, with 12 questions for junior high and 18 for senior high. Filter `outcome-questions.csv` for IDs starting with `chemistry.` and containing `paired-concept-`, then use the full ID to match student and teacher sheets.
+
+All registered pairs in Chinese, civics, physics and chemistry have both basic and transfer practice. Across the nine subjects, 1,050 of 38,655 pairs still lack one mode. These counts do not measure textbook completeness or student mastery.
+
 ## R587 · Independent cross-subject practice for physics
 
 Eight physics topics have default textbook exercises one grade later than the topic grade. In the R587 graph archive, `routes/physics-independent/` offers alternatives for all eight. After checking what students have studied, assign six math connections and two chemistry connections from student.csv. Use teacher.csv for scoring and steps.csv to locate practice in the R586 exercise archive.
