@@ -1,5 +1,8 @@
 # 复制给 Windows Codex
 
+> 当前接手请先读 [R648 开发交接](../R648/README.md) 和 [进度清单](../R648/state.json)。下文及本目录 state.json 保留为旧版记录。
+
+
 R420 交付限九科，其他学科暂缓。先核对当前分支的覆盖表与测试结果。以下按批次记录既有工作。
 
 历史、地理两册学生书和一册体育教师用书增加44项原页选练、88道新题。高中历史可比较大学就职演说与办学记录，七上地理可用校园平面图估算绿地面积。体育提供22组规则与课堂观察练习，其中21个在库知识点首次配齐同页题组。 [统编高中历史选必3](../../content/textbooks/history-senior-cultural-exchange.md) · [人教七上地理](../../content/textbooks/geography-junior-pep-seven-upper.md) · [沪教五四制新兴体育教师用书](../../content/textbooks/physical-education-shanghai-emerging-sports.md)

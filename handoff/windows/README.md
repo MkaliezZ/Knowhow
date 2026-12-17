@@ -1,5 +1,8 @@
 # Windows Codex 开发交接
 
+> 当前接手请先读 [R648 开发交接](../R648/README.md) 和 [进度清单](../R648/state.json)。下文及本目录 state.json 保留为旧版记录。
+
+
 ## 无头 Edge 测试
 
 Windows 下的 Node 浏览器测试统一从 [Edge 启动器](../../tests/edge-smoke.mjs) 导入 `startEdge`。工作目录使用当前测试自己的目录，数据库、报告和截图写在浏览器 profile 外。把连接、导航和作答放入 `edge.untilExit(...)`，在 `finally` 中等待 `edge.close()`。

@@ -2,6 +2,8 @@
 
 简体中文 · [English](README.en.md)
 
+**[R648 开发交接](handoff/R648/README.md)** · [下载交接 ZIP](https://github.com/MkaliezZ/Knowhow/raw/main/handoff/R648/Knowhow-R648-handoff.zip) · [核验脚本](handoff/R648/verify.py)
+
 ## R648 · 高中思想政治跨模块阅读
 
 四册教材的 18 组关联新增 36 道原创练习，每组一题基础、一题迁移。例如，先算一个家庭的食品支出占比，再比较两个家庭的支出金额和占比为什么可能排出不同顺序。

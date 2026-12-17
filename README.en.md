@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · English
 
+**[R648 developer handoff](handoff/R648/README.md)** · [Download handoff ZIP](https://github.com/MkaliezZ/Knowhow/raw/main/handoff/R648/Knowhow-R648-handoff.zip) · [Verification script](handoff/R648/verify.py)
+
 ## R648 · Senior politics cross-module reading
 
 The graph package adds 36 original exercises across 18 topic–volume pairs in four books. Each pair has a basic and a transfer task. For example, students calculate one household’s food budget share, then explain how two households can rank differently by food spending and by budget share.
