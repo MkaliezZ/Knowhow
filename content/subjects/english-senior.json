@@ -412553,6 +412553,666 @@
         "The student wants every event moved to another day."
       ],
       "correct": 0
+    },
+    {
+      "id": "english.author-purpose-evidence.senior-context-review-1",
+      "topic": "english.author-purpose-evidence",
+      "prompt": "合作方只同意借展至周四，你需要多展一天。怎样写给项目负责人，说明事实、需要和待确认的请求？",
+      "hint": "分清已获同意和仍需确认的日期。",
+      "feedback": "第一封列出原期限、延长一天的需求和请求。周五尚未获批。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The loan ends on Thursday. We need one more day. Could you check whether Friday is possible?",
+        "The loan now ends on Friday. Thanks for confirming.",
+        "We need more time. The exhibition was interesting."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.metaphor-irony-effect-check-transfer-of-meaning-and-stance.senior-context-review-3",
+      "topic": "english.metaphor-irony-effect-check-transfer-of-meaning-and-stance",
+      "prompt": "故事结尾写 After a week of waiting, the locked gate finally smiled at us as it swung open. 哪种解读既解释拟人又不越过文本？",
+      "hint": "关注 locked 到 open 的变化和 smiled 的语气。",
+      "feedback": "把微笑赋予大门，能表现等待结束后的亲切和宽慰，不能据此预测未来制度。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The gate proves that nobody will ever be refused again.",
+        "The opening feels welcoming after a long wait.",
+        "The narrator dislikes every person inside."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.metaphor-irony-effect-check-transfer-of-meaning-and-stance.senior-context-review-8",
+      "topic": "english.metaphor-irony-effect-check-transfer-of-meaning-and-stance",
+      "prompt": "读诗句 The kettle sings, but no one sets a second cup. 有人把它理解为热闹聚会。哪条回应更能解释整句？",
+      "hint": "注意 but 后出现的空缺。",
+      "feedback": "水壶的拟人化歌声与无人摆第二只杯子形成反差，支持孤独的读法，具体原因仍未说明。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Sings proves a crowd is performing in the room.",
+        "The lively sound contrasts with the missing second cup, suggesting solitude.",
+        "No second cup proves the speaker dislikes tea."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.counterargument-rebuttal-relevance.senior-context-review-10",
+      "topic": "english.counterargument-rebuttal-relevance",
+      "prompt": "社论称 Attendance rose because we added music. 同周门票也降价。怎样设计比较来检验音乐的作用？",
+      "hint": "把票价这个替代解释控制住。",
+      "feedback": "同价且其他条件相近时比较有无音乐的场次，更有助于判断音乐的作用。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Compare similar sessions with and without music at the same price.",
+        "Compare a cheap concert with an expensive silent session.",
+        "Count the people who already like music without checking attendance."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.author-purpose-evidence.senior-context-review-11",
+      "topic": "english.author-purpose-evidence",
+      "prompt": "文章呼吁 Keep the reading room open later because exams are near. 编辑怀疑晚间人多只是白天施工所致。哪条证据最能帮助判断？",
+      "hint": "让考试阶段相近，改变施工条件。",
+      "feedback": "比较相似考试周的晚间使用情况能检验施工是否影响需求，帮助评估延时开放的理由。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "List the colours of the reading room walls.",
+        "Ask only whether construction workers like books.",
+        "Compare evening use on similar exam weeks with and without daytime construction."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.formal-report-finding-recommendation-and-redundancy.senior-context-review-19",
+      "topic": "english.formal-report-finding-recommendation-and-redundancy",
+      "prompt": "报告要按问题与办法组织。记录写 In May, seven bookings were duplicated. In June, staff added a unique code to each booking. 如何概述而不虚构效果？",
+      "hint": "核对数量所指、月份及是否有成效记录。",
+      "feedback": "记录支持先有重复预订再加编号，未给出实施后的差错率。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "After seven duplicate bookings in May, staff introduced booking codes in June.",
+        "Codes introduced in May eliminated all errors in June.",
+        "Seven staff members cancelled every June booking."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.reported-speech-preserve-speaker-reference-time-and-force.senior-context-review-20",
+      "topic": "english.reported-speech-preserve-speaker-reference-time-and-force",
+      "prompt": "发给负责人的纪要要转述 Jo 说的 We may finish on Monday. 哪句保留了原话的确定程度？",
+      "hint": "关注 may 表示的可能性。",
+      "feedback": "might 保留可能性。guaranteed 变成保证，ruled out 则排除了可能。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Jo guaranteed completion on Monday.",
+        "Jo ruled out finishing on Monday.",
+        "Jo said the team might finish on Monday."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.career-application-match-requirements-and-transferable-evidence.senior-context-review-27",
+      "topic": "english.career-application-match-requirements-and-transferable-evidence",
+      "prompt": "面试官指着岗位说明中的 weekend shifts，问 Would Saturdays be possible for you? 他主要想确认什么？",
+      "hint": "把手势指向的排班信息和问句结合起来。",
+      "feedback": "面试官指向周末班次并询问周六是否可行，目的是核实可工作时间。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Whether the applicant can work on Saturdays.",
+        "Whether the applicant wrote the job description.",
+        "Whether the office should stop weekend work."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.hedging-politeness-preserve-commitment-and-next-action.senior-context-review-32",
+      "topic": "english.hedging-politeness-preserve-commitment-and-next-action",
+      "prompt": "学生第一次给馆长写信，想核实引文。哪种说法委婉且允许对方纠正？",
+      "hint": "看是否礼貌请求对方核对。",
+      "feedback": "Could you 引出请求，whether 留出核实或指出错误的空间。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Could you let me know whether I have quoted you accurately?",
+        "Approve my quotation immediately.",
+        "I know my quotation is perfect, so no reply is needed."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.moderation-enter-repair-and-return-with-a-clear-speaker-role.senior-context-review-34",
+      "topic": "english.moderation-enter-repair-and-return-with-a-clear-speaker-role",
+      "prompt": "主持人问 Can you run the workshop all month? 合作方说 We can cover the first week for now. 对方实际承诺了多久？",
+      "hint": "留意 first 和 for now 的限制。",
+      "feedback": "目前只确认第一周，主持人的整月请求并未获得完整承诺。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Every week this month.",
+        "No time at all.",
+        "The first week only, for now."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.dramatic-politeness-and-implicit-attitude-from-action.senior-context-review-35",
+      "topic": "english.dramatic-politeness-and-implicit-attitude-from-action",
+      "prompt": "短剧中客人问 Can we use this room every week? 主人边收钥匙边答 You're welcome today. 应如何向同伴转述？",
+      "hint": "把礼貌用语与时间范围分开。",
+      "feedback": "today 限定许可，收钥匙的动作也不能单独证明长期安排。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The host has promised us the room every week.",
+        "We have permission for today. We should ask about future weeks.",
+        "The host has withdrawn today's permission."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.hedging-politeness-preserve-commitment-and-next-action.senior-context-review-36",
+      "topic": "english.hedging-politeness-preserve-commitment-and-next-action",
+      "prompt": "向不了解本地习俗的伙伴介绍灯会。记录只来自一个家庭，哪句既解释做法又保留范围？",
+      "hint": "检查来源范围和语气强度。",
+      "feedback": "限定在受访家庭并使用 may，避免将个别解释推广到所有人。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "In our host family's account, the lanterns may stand for reunion.",
+        "Every family everywhere gives lanterns exactly the same meaning.",
+        "Lanterns can never carry a family meaning."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.metaphor-irony-effect-check-transfer-of-meaning-and-stance.senior-context-review-37",
+      "topic": "english.metaphor-irony-effect-check-transfer-of-meaning-and-stance",
+      "prompt": "原诗行 Rain drums, drums, drums on the roof. 改写成 Rain falls on the roof. 朗读比较后，怎样解释原句的效果？",
+      "hint": "把反复读出的重音与雨声联系起来。",
+      "feedback": "drums 的连续重复模拟敲击节奏，改写保留事件却减弱了声响意象。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Repeating drums creates a beat that recalls raindrops striking the roof.",
+        "Repeating drums makes the roof completely silent.",
+        "The revision keeps all three accented beats on drums."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.metaphor-irony-effect-check-transfer-of-meaning-and-stance.senior-context-review-38",
+      "topic": "english.metaphor-irony-effect-check-transfer-of-meaning-and-stance",
+      "prompt": "计划十分钟完成，实际排队两小时。叙述者说 What a quick service! 哪个细节最支持反讽读法？",
+      "hint": "比较评价词和实际等待时长。",
+      "feedback": "quick 与两小时等待形成落差，支持不满的解读，但不能据此推断每次服务都慢。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The speaker used a complete sentence.",
+        "The service had a printed name.",
+        "The two-hour wait conflicts with quick."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.editorial-review-audience-judgment-versus-evidence.senior-context-review-39",
+      "topic": "english.editorial-review-audience-judgment-versus-evidence",
+      "prompt": "社论依据两名夜班工人的访谈，建议试行晚班车。哪句评论保留证据范围？",
+      "hint": "看访谈人数能支持多强的结论。",
+      "feedback": "两份访谈说明存在需求线索，可支持试行，不能直接推算全城使用率或收益。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The interviews prove every resident will ride nightly.",
+        "The interviews suggest a need worth testing with a limited trial.",
+        "Two workers can tell us the exact annual income of the route."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.senior-context-review-40",
+      "topic": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+      "prompt": "制作无声播放的宣传片，原声广播说 The last bus leaves at six. 哪项字幕能让静音观众获得相同的行动信息？",
+      "hint": "找出需要观众记住的班次和时间。",
+      "feedback": "字幕保留末班车与发车时刻。色彩和音乐提示无法补回时间信息。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Music grows louder.",
+        "Last bus departs at 6:00.",
+        "The bus is blue."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.moderated-debate-calibrate-concession-and-compare-trade-offs.senior-context-review-42",
+      "topic": "english.moderated-debate-calibrate-concession-and-compare-trade-offs",
+      "prompt": "辩论中有人说 Online forms save time. 反方指出 Some visitors lack internet access. 哪句先承认异议再给出办法？",
+      "hint": "先看是否承认有人无法上网。",
+      "feedback": "回应承认使用障碍并提出纸质备选方式，直接处理反方关切。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Everyone has access because the forms are popular.",
+        "The online form uses a blue heading.",
+        "Some visitors do lack access, so we should keep a paper option too."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.cleft-focus-correct-person-time-or-cause-without-new-claim.senior-context-review-43",
+      "topic": "english.cleft-focus-correct-person-time-or-cause-without-new-claim",
+      "prompt": "诗句 It was your voice that brought me home. 强调结构把情感焦点放在什么上？",
+      "hint": "找 It was 和 that 之间的成分。",
+      "feedback": "your voice 是被强调的成分，突出了声音对归家者的意义。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "the date of the journey",
+        "the length of the road",
+        "your voice"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.senior-context-review-46",
+      "topic": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+      "prompt": "视频只给画面，旁白说 The entrance has moved to the east gate. 现场屏幕静音，应补哪行文字？",
+      "hint": "要让无法听到旁白的人也能找到入口。",
+      "feedback": "字幕应保留入口改变和新方位，光线或音乐说明无法传递路线变化。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Entrance now at the east gate.",
+        "Gate shown in daylight.",
+        "Background music begins."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.compare-exhibition-layout-for-audience-and-evidence.senior-context-review-48",
+      "topic": "english.compare-exhibition-layout-for-audience-and-evidence",
+      "prompt": "两幅画并排展示，音频只说 Look at the one on the left. 手机上图片改成上下排列。怎样修改导览以适应两种版面？",
+      "hint": "找不随排列方式变化的识别信息。",
+      "feedback": "稳定的作品标题把声音和对应图像联系起来，左右方位随设备变化可能失效。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Keep saying left even when the images are stacked.",
+        "Give each image a visible title and refer to that title in the audio.",
+        "Remove the labels and rely on screen size."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.hedging-politeness-preserve-commitment-and-next-action.senior-context-review-49",
+      "topic": "english.hedging-politeness-preserve-commitment-and-next-action",
+      "prompt": "主持人想让尚未发言的来宾补充，同时保留拒绝的空间。哪句合适？",
+      "hint": "关注主持人能否邀请而不强迫。",
+      "feedback": "Would you like to 提供发言机会，同时允许来宾自行决定是否补充。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "You must speak before anyone else can continue.",
+        "Would you like to add anything before we move on?",
+        "I will answer for you without asking."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.hedging-politeness-preserve-commitment-and-next-action.senior-context-review-50",
+      "topic": "english.hedging-politeness-preserve-commitment-and-next-action",
+      "prompt": "同事说 The delivery is likely to arrive on Tuesday. 哪句话能核对不确定性？",
+      "hint": "留意 likely 的语气强度。",
+      "feedback": "likely 表示有较大可能，确认时应保留尚未保证的部分。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "So Tuesday is expected but not guaranteed, correct?",
+        "So arrival on Tuesday is guaranteed, right?",
+        "So Tuesday has been ruled out, right?"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.dramatic-politeness-and-implicit-attitude-from-action.senior-context-review-51",
+      "topic": "english.dramatic-politeness-and-implicit-attitude-from-action",
+      "prompt": "排练时演员说 Fine, I suppose. 随后停顿并看向导演。你要核实他是否愿意改动结尾，怎样回应？",
+      "hint": "把犹豫线索作为追问的理由。",
+      "feedback": "I suppose 和停顿提示可能犹豫。先邀请澄清，既不把猜测当结论，也让演员能够解释。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Your pause means you have definitely agreed.",
+        "I'll announce that you refuse all changes.",
+        "You sound unsure. Would you like to discuss the ending before we decide?"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.senior-context-review-52",
+      "topic": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+      "prompt": "广告只拍摄无人的半边广场，配字 Nobody visits this square. 要核实这个暗示，先查什么？",
+      "hint": "检查取景范围和观察时间是否足够。",
+      "feedback": "局部空镜头不能代表整个广场和所有时段。完整画面及多时段记录可检验说法。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "广告标题用了几种字体",
+        "配乐有没有重复节奏",
+        "完整画面及多个时段的到访记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.layout-type-hierarchy-disclosure-and-scan-order.senior-context-review-54",
+      "topic": "english.layout-type-hierarchy-disclosure-and-scan-order",
+      "prompt": "你要查展馆今天的开放时间及百年前大厅的样貌。网页标题为 Opening hours updated today，纸本目录有 Hall photographs, 1926。怎样选材？",
+      "hint": "让资料日期和栏目功能对应各自的问题。",
+      "feedback": "开放时间需要当前公告，历史外观适合查有年代标注的图像。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "查最新网页确定开放时间，查带年份的照片了解旧貌",
+        "用旧照片判断今天的开放时间",
+        "只凭网页标题推断旧大厅的颜色"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.senior-context-review-55",
+      "topic": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+      "prompt": "要核对广告中的客流数字，哪一项最便于追查原始依据？",
+      "hint": "找能定位原始记录的字段。",
+      "feedback": "调查名称、日期和表号可以指向来源，人物特写和音量不能验证人数。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "A caption naming the survey, date and table number.",
+        "A louder soundtrack.",
+        "A close-up of a smiling visitor."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.hedging-politeness-preserve-commitment-and-next-action.senior-context-review-57",
+      "topic": "english.hedging-politeness-preserve-commitment-and-next-action",
+      "prompt": "项目邮件说 We could consider a trial, subject to approval. 同事把它译成“试行已获批准”。应怎样纠正？",
+      "hint": "同时核对 could 和 subject to。",
+      "feedback": "could consider 表示可以考虑，subject to approval 表示还须获批。语气和条件都不支持已经开办。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The trial has officially started.",
+        "A trial is a possibility and still needs approval.",
+        "The team has rejected every trial."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.senior-context-review-58",
+      "topic": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+      "prompt": "广告大字写 Unlimited access，脚注写 Unlimited here means any number of visits during staffed hours. 访客想午夜入馆，怎样解释？",
+      "hint": "区分不限次数和不限时间。",
+      "feedback": "脚注明确限定服务时段，不限的是该时段内的到访次数。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The word unlimited guarantees entry at any hour.",
+        "The number of visits is unlimited during staffed hours. Check whether the venue is staffed at midnight.",
+        "The note limits every visitor to one visit."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.editorial-review-audience-judgment-versus-evidence.senior-context-review-59",
+      "topic": "english.editorial-review-audience-judgment-versus-evidence",
+      "prompt": "社论写 The pilot may help some commuters. 哪个改写保留了作者的语气和范围？",
+      "hint": "分别找表示可能性和受益人范围的词。",
+      "feedback": "could 对应 may，some 仍限定为部分通勤者。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Some commuters could benefit from the pilot.",
+        "Every commuter will benefit from the pilot.",
+        "The pilot cannot help any commuters."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.advice-letter-respond-to-real-constraint-and-set-review.senior-context-review-60",
+      "topic": "english.advice-letter-respond-to-real-constraint-and-set-review",
+      "prompt": "采访记录 Mei: I look after my brother at home after school. Our library hosts a reading group at lunch. 编辑要给 Mei 写建议，怎样安排才符合记录？",
+      "hint": "逐项核对人物、场所与时间。",
+      "feedback": "午间读书会在图书馆，放学后 Mei 在家照顾弟弟。第一条建议保留了两个安排。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Attend the library group after school because it meets at your home.",
+        "Ask your brother to run the school library at noon.",
+        "Try the lunchtime reading group at the library, since you help at home after school."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.learning-profile-match-goal-evidence-and-request.senior-context-review-61",
+      "topic": "english.learning-profile-match-goal-evidence-and-request",
+      "prompt": "采访中 Arun 说 I practise English with my sister at home on Sundays. Our school club meets on Fridays. 哪项能填入他的家庭学习记录？",
+      "hint": "区分个人的家庭活动和学校社团日程。",
+      "feedback": "家庭练习对应周日、姐姐或妹妹和家中，周五属于校内社团安排。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Friday practice at home with the whole club.",
+        "Sunday meetings of the school club.",
+        "Sunday practice with his sister at home."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.nonverbal-evidence-check-context-and-ask-before-attributing.senior-context-review-66",
+      "topic": "english.nonverbal-evidence-check-context-and-ask-before-attributing",
+      "prompt": "交流会上，一位参与者说 I nodded to show I was listening. 另一位以为点头就是同意。怎样处理更合适？",
+      "hint": "比较当事人的解释和旁观者的推断。",
+      "feedback": "点头在这里表示倾听。确认是否同意能避免把个人习惯当成文化定律。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Treat every nod in that person's country as agreement.",
+        "Ask whether the person agrees before recording a decision.",
+        "Stop inviting that person to speak."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.science-text-compare-rival-explanations-by-different-predictions.senior-context-review-67",
+      "topic": "english.science-text-compare-rival-explanations-by-different-predictions",
+      "prompt": "模拟资料写 Site A: parallel marks on seafloor rock. Model: moving sediment may produce such marks. 编辑要把解释推广到地点 B，哪句最审慎？",
+      "hint": "区分已经看到的痕迹和可能产生痕迹的过程。",
+      "feedback": "A 的观察与一种模型相容，但不能排除别的解释。推广到 B 还需可比的当地记录。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The marks at A prove that every rock at B formed the same way.",
+        "Check comparable observations at B and test whether another process could also make these marks.",
+        "Because a model exists, no observations at B are needed."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.space-argument-compare-evidence-with-alternative-and-opportunity-cost.senior-context-review-68",
+      "topic": "english.space-argument-compare-evidence-with-alternative-and-opportunity-cost",
+      "prompt": "模拟英文简报写 Two lunar samples from Site A contain dark grains. 哪项是直接观察支持的结论？",
+      "hint": "注意样本数量和地点。",
+      "feedback": "证据只涉及 A 地的两份样本，不能由此概括整个月球或唯一成因。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Dark grains were found in the two samples from A.",
+        "All lunar rocks contain the same proportion of dark grains.",
+        "The grains prove a single origin for every lunar rock."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.anchor-routine-completed-and-interrupted-events-in-a-report.senior-context-review-71",
+      "topic": "english.anchor-routine-completed-and-interrupted-events-in-a-report",
+      "prompt": "活动预告写 The panel will announce the results on Friday. 哪个词组表示已宣布的下一步行动？",
+      "hint": "区分未来事件、已完成事件和日常行为。",
+      "feedback": "will announce 指将要公布，on Friday 指明计划时间。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "announced yesterday",
+        "will announce",
+        "announces every week"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.relative-whose-match-possession-and-antecedent.senior-context-review-72",
+      "topic": "english.relative-whose-match-possession-and-antecedent",
+      "prompt": "表格中一栏是两位导游共同撰写的一份报告，另一栏是每名导游各自的笔记。哪组英文表头同时标清复数所有者和文件数量？",
+      "hint": "先确定所有者为复数，再核对报告的单复数。",
+      "feedback": "规则复数 guides 后加撇号表示多位导游所有。joint report 用单数，individual guides' notes 表示各人的笔记。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Two guides' joint report / Individual guides' notes",
+        "One guide's joint report / One guide's notes",
+        "Two guide's joint reports / Individual guide's notes"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.choose-word-family-member-by-sentence-role-and-meaning.senior-context-review-73",
+      "topic": "english.choose-word-family-member-by-sentence-role-and-meaning",
+      "prompt": "核对访谈和日志。Did Jo ___ the gate? The log says she ___ it at six. It has remained ___ since then. 依次选择 close 的形式。",
+      "hint": "分别看 did、过去时间和 remained 后的状态。",
+      "feedback": "did 后接原形，过去动作使用 closed，remained closed 表示持续关闭的状态。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "close / closed / closed",
+        "closed / close / closing",
+        "closing / closed / close"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.phrase-head-distinguish-form-and-role-with-qualifiers.senior-context-review-74",
+      "topic": "english.phrase-head-distinguish-form-and-role-with-qualifiers",
+      "prompt": "展签要描述展品表面看起来光滑，并说明工匠小心地打磨它。The surface looks ___. The artist polished it ___.",
+      "hint": "区分表面性质和动作方式。",
+      "feedback": "looks 是系动词，后接形容词 smooth。carefully 作副词修饰 polished。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "smoothly / careful",
+        "smooth / careful",
+        "smooth / carefully"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.sentence-pattern-identify-object-complement-and-obligatory-place.senior-context-review-75",
+      "topic": "english.sentence-pattern-identify-object-complement-and-obligatory-place",
+      "prompt": "展签写 The fabric remained flexible after drying. flexible 在句中描述什么？",
+      "hint": "判断 remained 后面是否在说明主语状态。",
+      "feedback": "flexible 是表语形容词，补充说明织物干燥后仍然柔韧。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "干燥动作的速度",
+        "主语 the fabric 的性质",
+        "制造者的身份"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.long-sentence-map-main-clause-embedded-conditions-and-scope.senior-context-review-76",
+      "topic": "english.long-sentence-map-main-clause-embedded-conditions-and-scope",
+      "prompt": "编辑要求把 Despite the rain, the concert continued. 改成含完整让步从句的句子，哪句保留原意？",
+      "hint": "检查连接词后是名词短语还是主谓完整的分句。",
+      "feedback": "although 可引出完整让步从句。despite 通常接名词性成分，because 会改成因果。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Despite it was raining, the concert continued.",
+        "Although it was raining, the concert continued.",
+        "Because it was raining, the concert continued."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.question-tag-auxiliary-polarity-and-reference.senior-context-review-77",
+      "topic": "english.question-tag-auxiliary-polarity-and-reference",
+      "prompt": "核实过去发生的事情。Nell sent the file yesterday. 对应的一般疑问句是哪句？",
+      "hint": "把过去时标记放在助动词上。",
+      "feedback": "过去时用 Did 加主语和动词原形 send，不能再用 sent。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Did Nell send the file yesterday?",
+        "Did Nell sent the file yesterday?",
+        "Does Nell sent the file yesterday?"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.long-sentence-map-main-clause-embedded-conditions-and-scope.senior-context-review-78",
+      "topic": "english.long-sentence-map-main-clause-embedded-conditions-and-scope",
+      "prompt": "采访原句 After the meeting, the students who had prepared the maps explained the route. 删去背景时间并保留讲解者身份，哪句准确？",
+      "hint": "先找主句谓语 explained 的执行者。",
+      "feedback": "主语中心词是 students，who 从句限定为准备地图的学生。句首时间状语可以删去，不能扩大主语范围。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The maps explained the route to the students.",
+        "All the students at the meeting prepared the maps.",
+        "The students who had prepared the maps explained the route."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.science-text-compare-rival-explanations-by-different-predictions.senior-context-review-79",
+      "topic": "english.science-text-compare-rival-explanations-by-different-predictions",
+      "prompt": "模拟调查写 Most reports came from the east district. 一种解释是东区实际发生更多，另一种是东区记录人员更多。比较前应先查什么？",
+      "hint": "考虑报告数可能受记录机会影响。",
+      "feedback": "同一时段的记录人数可帮助判断观察机会是否均衡。仅凭报告聚集在东区还无法确定实际发生率。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Which district name has more letters.",
+        "Whether the report used a larger font for east.",
+        "How many observers worked in each district over the same period."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.nonverbal-evidence-check-context-and-ask-before-attributing.senior-context-review-7",
+      "topic": "english.nonverbal-evidence-check-context-and-ask-before-attributing",
+      "prompt": "交流会上，来宾把椅子挪向屏幕，说 The print is rather small from here. 你掌握演示文稿，怎样回应最能核实他的间接请求？",
+      "hint": "结合挪动椅子的行为和对字号的评论。",
+      "feedback": "来宾可能希望看清文字，提出放大并询问是否有帮助，比推断他反对结论更有依据。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "You clearly disagree with my conclusion.",
+        "I can see that you want the meeting to end.",
+        "Would it help if I enlarged the text?"
+      ],
+      "correct": 2
     }
   ]
 }

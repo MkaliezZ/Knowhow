@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R601 · Basic and transfer practice across English
+
+Use the R601 graph and practice packs together. Senior English adds 23 basic and 21 transfer questions (IDs containing `senior-context-review-`) and links 35 existing items to close 79 gaps. Students compare explanations, interpret irony, clarify indirect requests and check possessives. All 13,511 registered English outcome–topic pairs now have both modes, including 8,883 in compulsory education and 4,628 in senior high school.
+
+The bank holds 151,861 questions. Of 38,655 registered pairs, 391 still lack one mode across history (249) and biology (142). See `review/outcome-gaps.csv`. These figures do not establish textbook completeness or replace reading aloud, live conversation and classroom observation.
+
 ## R600 · Audience and purpose in senior English
 
 Use the R600 graph and practice packs together. Nine new basic and nine new transfer items (IDs containing `audience-purpose-`) plus 27 existing exercises close 45 gaps. Students turn a casual message into a formal application, clarify attendance conditions and use filming times to evaluate a park advertisement.
