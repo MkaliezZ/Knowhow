@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R607 · Find practice within and across subjects
+
+Filter `routes/grade-practice.csv` in the R607 graph by starting ID. Do step 0, then follow either branch from that same starting point. Look up each subject and question ID in the R606 student and teacher files. When tracing an edge backwards, read its rationale in the original direction.
+
+Across 88,105 rows for 25,822 starts, every topic and practice grade stays within the starting grade. Eight physics starts use independent exercises after a teacher checks readiness. See `routes/physics-independent/` for tasks and `routes/by-grade.csv` for unchanged textbook routes. This check does not establish teaching order within a grade or exhaustive textbook coverage.
+
 ## R606 · Both practice modes for all registered pairs
 
 Use the R606 graph and practice packs together. Biology adds 14 basic and 22 transfer questions and links 25 existing items to close the last 61 gaps. The bank holds 151,980 questions. All 38,655 registered outcome–topic pairs across 4,362 outcomes have both modes. See `outcome-coverage.csv` and `outcome-questions.csv`. Only the header remains in `review/outcome-gaps.csv`.

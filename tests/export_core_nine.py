@@ -504,6 +504,7 @@ def grade_routes(table, selected, folder='routes'):
             reason = '起点题组超年级' if floor[key] > grade else '沿途知识点或题组超年级'
             review.append([*row[:5], reason, *selected[key][3:]])
     table(f'{folder}/grade-review.csv', review)
+    return {r[0]: r for r in rows[1:]}
 
 
 def physics_alternatives(table, selected):
@@ -552,6 +553,42 @@ def physics_alternatives(table, selected):
     table('routes/physics-independent/student.csv', student)
     table('routes/physics-independent/teacher.csv', teacher)
     table('routes/physics-independent/steps.csv', steps)
+    return {c['path'][0]: c['path'] for c in cards}, independent
+
+
+def grade_practice(table, selected, neighbors, routes, alternatives, independent):
+    """Join both branches at the start, keeping textbook choices where feasible."""
+    delayed = {k for k, r in routes.items() if r[4] > r[3]}
+    if delayed != set(alternatives):
+        raise ValueError(f'Check independent route coverage: {delayed ^ set(alternatives)}')
+    rows = [['起点编号', '起点学科', '起点知识点', '起点年级', '分支', '步序',
+             '上一步编号', '查阅方向', '原关系理由', '知识点编号', '学科', '知识点',
+             '知识点年级', '选练年级', '选练依据', '基础题号', '迁移题号']]
+    for start, topic in sorted(t.items()):
+        grade = topic['grade']
+        path = alternatives[start][1:] if start in delayed else routes[start][6].split(' | ')
+        branches = [('起点', [start]), ('同科', [neighbors[start]]), ('跨科', path)]
+        for branch, keys in branches:
+            prev = ''
+            for i, key in enumerate(keys):
+                entry = selected[key]
+                level, pair = entry[3], entry[8:10]
+                source = '原选练'
+                if level > grade:
+                    level, pair = t[key]['grade'], independent[key]
+                    source = '独立题（教师确认进度）'
+                if max(level, t[key]['grade']) > grade or not all(pair):
+                    raise ValueError(f'Unusable practice from {start} to {key}')
+                direction = reason = ''
+                if branch != '起点':
+                    prev = keys[i-1] if i else start
+                    forward = (prev, key) in edges
+                    direction = '顺向' if forward else '逆向回溯'
+                    reason = edges[prev, key] if forward else edges[key, prev]
+                rows.append([*selected[start][:3], grade, branch, i + int(bool(prev)),
+                             prev, direction, reason, *entry[:3], t[key]['grade'],
+                             level, source, *pair])
+    table('routes/grade-practice.csv', rows)
 
 
 def destination_paths(table, selected):
@@ -1051,6 +1088,7 @@ def grade_neighbors(table, selected):
         rows.append([*selected[key][:3], grade, peer, pair[2], t[peer]['grade'],
                      direction, edges.get((peer, key)) or edges[key, peer], pair[3], *exercises])
     table('routes/same-by-grade.csv', rows)
+    return {r[0]: r[4] for r in rows[1:]}
 
 
 def subject_components():
@@ -1440,10 +1478,15 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
     textbook_pages(table)
     chinese_lessons(table)
     selected = relation_practice(table)
-    grade_neighbors(table, selected)
+    neighbors = grade_neighbors(table, selected)
     english_six_activities(table, selected)
-    grade_routes(table, selected)
-    physics_alternatives(table, selected)
+    routes = grade_routes(table, selected)
+    grade_practice(table, selected, neighbors, routes, *physics_alternatives(table, selected))
+    z.writestr('routes/grade-practice.txt', (
+        '在 grade-practice.csv 按起点编号筛选。先做第 0 步，再从起点分别进入同科或跨科分支。'
+        '按学科和题号在配套练习包 student 和 teacher 目录查题、核答。'
+        '逆向回溯的理由按原方向阅读。独立题需教师确认进度，可按起点查 physics-independent 的跨科任务。'
+        '按年级筛选不能保证同年级内的教学顺序。').encode('utf-8-sig'))
     z.writestr('routes/physics-independent/README.txt', (
         '供教师确认学生已学相关内容后选用。student.csv 为跨科任务，teacher.csv 为核答表。'
         'steps.csv 按起点编号和顺序列练习，题号对应九科练习包各科学生卷和教师卷。'
