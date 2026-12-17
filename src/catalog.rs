@@ -1597,9 +1597,15 @@ fn valid_id(id: &str) -> bool {
 mod tests {
     use super::*;
 
+    // Read-only tests share the validated catalog. Mutation tests build their own copy.
+    fn shared_catalog() -> &'static Catalog {
+        static CATALOG: std::sync::OnceLock<Catalog> = std::sync::OnceLock::new();
+        CATALOG.get_or_init(|| Catalog::embedded().unwrap())
+    }
+
     #[test]
     fn junior_grade_six_requires_an_explicit_five_four_placement() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut topic = graph.topics["civics.school-life-junior-influence"].clone();
         assert!(topic.valid_stage());
         topic
@@ -1627,7 +1633,7 @@ mod tests {
 
     #[test]
     fn field_lab_activities_keep_their_printed_pages_and_diagnostic_pairs() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let expected = [
             (49, 53, "valley-flow"),
             (51, 55, "profile-stations"),
@@ -1673,7 +1679,7 @@ mod tests {
 
     #[test]
     fn pep_2012_grade_eight_physics_pairs_all_numbered_lessons_with_this_editions_pages() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let book_pdf = "https://huggingface.co/datasets/RainPPR/china-textbook/resolve/main/%E5%88%9D%E4%B8%AD%E7%89%A9%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%882011/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%89%A9%E7%90%86%E5%85%AB%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf";
         // One independently checked printed page per numbered lesson, in the publisher's order.
         let lessons = [
@@ -1750,7 +1756,7 @@ mod tests {
         use Pages::{Images, Pdf, PdfOrImages, PublishedPdf};
 
         const SENIOR_CHEMISTRY_STANDARD: &str = "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf";
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         for (subject, edition, volume, pages, minimum_topics) in [
             (
                 "英语",
@@ -2426,7 +2432,7 @@ mod tests {
                 registered += 1;
                 assert!(
                     entries.any(|e| {
-                        let [basic, transfer] = e.diagnostic_questions.as_slice() else {
+                        let [basic, transfer, ..] = e.diagnostic_questions.as_slice() else {
                             return false;
                         };
                         e.has_page_reference()
@@ -2435,8 +2441,8 @@ mod tests {
                             })
                             && !graph.questions[basic].transfer
                             && graph.questions[transfer].transfer
-                            && [basic, transfer].iter().all(|id| {
-                                let question = &graph.questions[*id];
+                            && e.diagnostic_questions.iter().all(|id| {
+                                let question = &graph.questions[id];
                                 question.topic == topic.id && !question.preview
                             })
                     }),
@@ -2454,7 +2460,7 @@ mod tests {
     #[test]
     fn grade_one_upper_math_covers_every_registered_unit_with_scoped_printed_practice() {
         use std::collections::BTreeSet;
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let sections = [
             (1, "数学游戏"),
             (12, "5以内数的认识和加、减法"),
@@ -2530,9 +2536,12 @@ mod tests {
                     );
                     e.reference.as_deref() == Some(url.as_str())
                 }), "原图与页码不符 {} 第{page}页", topic.id);
-                let [basic, transfer] = e.diagnostic_questions.as_slice() else {
+                let [basic, transfer, ..] = e.diagnostic_questions.as_slice() else {
                     panic!("本页需要基础和迁移题 {}", topic.id)
                 };
+                if review {
+                    assert_eq!(e.diagnostic_questions.len(), 2);
+                }
                 for (id, kind) in [(basic, false), (transfer, true)] {
                     let q = &graph.questions[id];
                     assert_eq!(q.topic, topic.id);
@@ -2571,7 +2580,7 @@ mod tests {
 
     #[test]
     fn primary_math_reprints_share_page_specific_practice_across_both_catalog_names() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let names = ["人教版（旧版）", "人教版（2011课标）"];
         let fourth_sections = [
             (7, "四则运算"),
@@ -2765,7 +2774,7 @@ mod tests {
 
     #[test]
     fn primary_science_lessons_keep_their_reviewed_pairs_under_the_original_lesson_filter() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         for (grade, volume, resource, lessons, offset) in [
             (
                 1,
@@ -2950,7 +2959,7 @@ mod tests {
 
     #[test]
     fn junior_civics_closing_activities_keep_their_printed_pages_and_question_pairs() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         for (volume, pdf, printed_pages, offset) in [
             (
                 "七年级上册",
@@ -3043,7 +3052,7 @@ mod tests {
 
     #[test]
     fn historical_geography_electives_offer_printed_page_practice_in_every_section() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let cosmos = [
             (2, "第一章第一节 天体和星空"),
             (15, "第一章第二节 探索宇宙"),
@@ -3265,7 +3274,7 @@ mod tests {
 
     #[test]
     fn older_grade_nine_math_index_links_each_term_to_a_separate_question_pair() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut entries = std::collections::BTreeMap::new();
         let mut basic_questions = std::collections::BTreeSet::new();
         for topic in graph.topics.values().filter(|t| t.subject == "数学") {
@@ -3322,7 +3331,7 @@ mod tests {
 
     #[test]
     fn fourth_grade_chinese_legacy_name_remains_available_in_the_2019_edition() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let volume = "四年级下册";
         let legacy = "统编语文（义务教育教科书）";
         let canonical = "统编语文（2019年审定教材）";
@@ -3352,7 +3361,7 @@ mod tests {
 
     #[test]
     fn fourth_grade_math_review_and_optional_puzzle_keep_their_printed_pages() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let base = "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image";
         for (topic, section, printed) in [
             ("math.two-step-intermediate-quantity", "复习与关联", 110),
@@ -3404,7 +3413,7 @@ mod tests {
 
     #[test]
     fn senior_math_completed_books_keep_each_glossary_page_and_distinct_question_pairs() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut entries = BTreeSet::new();
         let mut questions = BTreeSet::new();
         let first = "6e764703-6e5e-4ea3-9462-34652c2678ef";
@@ -3466,7 +3475,7 @@ mod tests {
 
     #[test]
     fn junior_history_books_keep_page_specific_pairs_for_each_lesson_and_chronology_page() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let books = [
             (
                 "七年级上册",
@@ -3568,7 +3577,7 @@ mod tests {
 
     #[test]
     fn civics_historical_fifth_grade_activities_keep_their_own_edition_and_pages() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         for (chapter, printed) in [
             ("第3课 主动拒绝烟酒与毒品", 25),
             ("第5课 协商决定班级事务", 38),
@@ -3604,7 +3613,7 @@ mod tests {
 
     #[test]
     fn civics_textbook_lessons_offer_exercises_on_the_correct_printed_pages() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let books: &[(u8, &str, &str, usize, &[usize])] = &[
             (
                 1,
@@ -3887,7 +3896,7 @@ mod tests {
 
     #[test]
     fn russian_textbooks_keep_curriculum_evidence_for_shared_topics() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         crate::languages::check(&graph).unwrap();
         crate::languages::check_russian_grade8_upper(&graph).unwrap();
         crate::standards::check(&graph).unwrap();
@@ -4047,7 +4056,7 @@ mod tests {
 
     #[test]
     fn physics_elective_activities_keep_their_standard_clauses_and_printed_pages() {
-        let catalog = Catalog::embedded().unwrap();
+        let catalog = shared_catalog();
         let coverage = catalog.coverage();
         let physics = &coverage.subject_coverage["物理"];
         assert_eq!(physics.with_page_anchored_practice, physics.topics);
@@ -4168,7 +4177,7 @@ mod tests {
 
     #[test]
     fn published_information_technology_guides_keep_diagnoses_for_each_lesson() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let national = "义务教育信息科技教学指南（国家平台）";
         let regional = "安徽省义务教育信息科技教学指南";
         for (edition, volume, grade, lessons) in [
@@ -4278,7 +4287,7 @@ mod tests {
 
     #[test]
     fn published_prerequisites_follow_the_suggested_grade_order() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         for link in &graph.links {
             let earlier = &graph.topics[&link.prerequisite];
             let later = &graph.topics[&link.unlocks];
@@ -4295,7 +4304,7 @@ mod tests {
 
     #[test]
     fn primary_arts_editions_keep_grade_specific_activities_and_diagnostics() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let books = [
             ("一年级上册", 1, 15, 17),
             ("一年级下册", 1, 14, 17),
@@ -4362,7 +4371,7 @@ mod tests {
 
     #[test]
     fn shanghai_senior_arts_has_diagnostics_for_every_numbered_lesson() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let edition = "沪教版高中艺术";
         for (volume, chapters) in [
             (
@@ -4548,7 +4557,7 @@ mod tests {
         delimiter: char,
         volumes: &[(&str, &str)],
     ) {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         for &(volume, contents) in volumes {
             let expected: BTreeSet<_> = contents
                 .split(delimiter)
@@ -4955,7 +4964,7 @@ mod tests {
             assert_eq!(index.pages[&page], format!("{image_base}/{}.jpg", page + 5));
         }
 
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut scopes = BTreeMap::new();
         for topic in graph.topics.values() {
             for scope in &topic.editions {
@@ -5033,8 +5042,9 @@ mod tests {
 
     #[test]
     fn supplementary_pairs_keep_their_own_scope_without_claiming_textbook_pages() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut pairs = BTreeSet::new();
+        let mut references = BTreeSet::new();
         let mut questions = BTreeSet::new();
         let mut subjects = BTreeMap::new();
         for topic in graph.topics.values() {
@@ -5046,7 +5056,40 @@ mod tests {
                 {
                     continue;
                 }
-                assert!(!e.has_page_reference());
+                // R517 added separate source pages to three existing original pairs.
+                if e.has_page_reference() {
+                    let [basic, transfer] = e.diagnostic_questions.as_slice() else {
+                        panic!("invalid supplementary reference for {}", topic.id);
+                    };
+                    let number = basic
+                        .strip_prefix(&format!("{}.supplement-386-", topic.id))
+                        .and_then(|s| s.strip_suffix("-basic"))
+                        .unwrap();
+                    let page = match number {
+                        "19" => 50,
+                        "22" => 31,
+                        "32" => 3,
+                        _ => panic!("unexpected page for {basic}"),
+                    };
+                    assert!(references.insert(number));
+                    assert!(
+                        e.reference
+                            .as_deref()
+                            .unwrap()
+                            .ends_with(&format!("#page={page}"))
+                    );
+                    assert_eq!(
+                        transfer,
+                        &format!("{}.supplement-386-{number}-transfer", topic.id)
+                    );
+                    assert!(topic.editions.iter().any(|other| {
+                        !other.has_page_reference()
+                            && other.name == e.name
+                            && other.volume == e.volume
+                            && other.diagnostic_questions == e.diagnostic_questions
+                    }));
+                    continue;
+                }
                 assert!(e.location.starts_with("原创拓展"));
                 assert!(e.chapter.as_ref().unwrap().contains("原创拓展"));
                 assert!(pairs.insert((&topic.id, &e.name, &e.volume)));
@@ -5068,12 +5111,13 @@ mod tests {
             subjects,
             BTreeMap::from([("数学", 1), ("英语", 13), ("生物", 22)])
         );
+        assert_eq!(references, BTreeSet::from(["19", "22", "32"]));
         assert_eq!(questions.len(), 72);
     }
 
     #[test]
     fn pep_grade_six_lower_connects_preview_pages_to_their_own_diagnostics() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut pages = BTreeMap::new();
         let mut recordings = BTreeSet::new();
         let mut planning_chapters = BTreeSet::new();
@@ -5152,7 +5196,7 @@ mod tests {
 
     #[test]
     fn pep_grade_nine_lower_keeps_public_sample_scopes_and_question_pairs() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let sample = "https://www.easethework.com/book/RJG9Xbook.html";
         let mut scopes = BTreeMap::new();
         let mut recordings = BTreeSet::new();
@@ -5281,7 +5325,7 @@ mod tests {
 
     #[test]
     fn pep_grade_nine_lower_printed_pages_resolve_the_same_sample_questions() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut pages = BTreeSet::new();
         let mut supplemental_pages = BTreeSet::new();
         let mut drama_scenes = BTreeMap::new();
@@ -5441,7 +5485,7 @@ mod tests {
 
     #[test]
     fn shanghai_grade_six_lower_appendices_cover_each_printed_group() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let groups: [(&str, u16, &[usize]); 5] = [
             ("Notes", 97, &[6, 4, 4]),
             ("Sound file", 100, &[29, 24]),
@@ -5518,7 +5562,7 @@ mod tests {
 
     #[test]
     fn shanghai_grade_seven_lower_appendices_match_pages_and_recordings() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let groups: [(&str, u16, &[usize]); 5] = [
             ("附录注释", 107, &[2, 5, 2]),
             ("附录语音", 110, &[9, 13, 14]),
@@ -5657,7 +5701,7 @@ mod tests {
         groups: &[(&str, u16, &[usize])],
         expected_recordings: usize,
     ) {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut counts = BTreeMap::new();
         let mut recordings = BTreeSet::new();
         for topic in graph.topics.values() {
@@ -5716,7 +5760,7 @@ mod tests {
 
     #[test]
     fn shanghai_grade_seven_upper_appendices_match_printed_pages_and_recordings() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let groups: [(&str, u16, &[usize]); 5] = [
             ("附录注释", 119, &[4, 4, 1]),
             ("附录语音", 122, &[16, 18, 10]),
@@ -5792,7 +5836,7 @@ mod tests {
 
     #[test]
     fn shanghai_grade_six_study_appendices_cover_each_printed_page() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let groups: [(&str, u16, &[usize]); 4] = [
             ("Notes", 107, &[5, 6, 6, 4]),
             ("Word study support", 113, &[1, 1, 2, 2]),
@@ -5838,7 +5882,7 @@ mod tests {
 
     #[test]
     fn shanghai_grade_six_sound_file_registers_each_group_with_two_recordings() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let expected: [(&str, &[&str]); 2] = [
             (
                 "120.jpg",
@@ -5909,7 +5953,7 @@ mod tests {
         asset: &str,
         chapters: &[&str],
     ) -> (usize, usize) {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let filter = Filter {
             subject: Some("英语".into()),
             grade: Some(grade),
@@ -5920,6 +5964,8 @@ mod tests {
         };
         let mut located = BTreeSet::new();
         let mut practice_pages = BTreeSet::new();
+        let mut originals = BTreeSet::new();
+        let mut extensions = BTreeSet::new();
         for topic in graph.search(&filter) {
             for placement in topic
                 .editions
@@ -5927,10 +5973,15 @@ mod tests {
                 .filter(|p| filter.matches_edition(topic, p))
             {
                 let reference = placement.reference.as_deref().unwrap();
+                let extension = placement
+                    .unit
+                    .as_deref()
+                    .and_then(|u| u.strip_suffix(" · 原页专练 · 原创迁移练习"));
                 if let Some(unit) = placement
                     .unit
                     .as_deref()
                     .and_then(|name| name.strip_suffix(" · 原页专练"))
+                    .or(extension)
                 {
                     let (number, source) = placement
                         .location
@@ -5938,12 +5989,24 @@ mod tests {
                         .and_then(|s| s.split_once("页（"))
                         .expect("practice must identify a printed page and its source");
                     let printed = number.parse::<u16>().unwrap();
-                    assert!(printed > 0 && practice_pages.insert(printed));
+                    assert!(printed > 0);
+                    if extension.is_none() {
+                        assert!(practice_pages.insert(printed));
+                        originals.insert((unit, printed, reference));
+                    } else {
+                        assert!(source.contains("原创迁移练习"));
+                        extensions.insert((unit, printed, reference));
+                    }
                     let leaf = printed.checked_add(page_offset).unwrap();
                     assert_eq!(placement.grade, Some(grade));
                     assert_eq!(placement.band.as_deref(), Some("初中"));
                     let chapter = placement.chapter.as_deref().unwrap();
-                    assert!(chapter.starts_with(&format!("{unit} · 第{printed}页 · ")));
+                    let label = if extension.is_some() {
+                        " · 原页专练"
+                    } else {
+                        ""
+                    };
+                    assert!(chapter.starts_with(&format!("{unit}{label} · 第{printed}页 · ")));
                     if source.starts_with(&format!("PDF 第{leaf}页）。")) {
                         let (id, _) = asset.split_once(".t/").unwrap();
                         assert_eq!(
@@ -5975,6 +6038,10 @@ mod tests {
                 assert!(located.insert(placement.chapter.as_deref().unwrap()));
             }
         }
+        assert!(
+            extensions.is_subset(&originals),
+            "迁移练习须对应同单元、同页的原页专练"
+        );
         for chapter in chapters {
             assert!(located.contains(chapter), "missing entry {chapter}");
         }
@@ -5983,7 +6050,7 @@ mod tests {
 
     #[test]
     fn grade_and_edition_filters_are_independent() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let found = graph.search(&Filter {
             q: "排水体积".into(),
             grade: Some(8),
@@ -6002,7 +6069,7 @@ mod tests {
 
     #[test]
     fn vocabulary_search_finds_the_percent_symbol_in_both_widths() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut filter = Filter {
             subject: Some("日语".into()),
             grade: Some(9),
@@ -6022,7 +6089,7 @@ mod tests {
 
     #[test]
     fn grade_uses_the_selected_textbook_placement() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut filter = Filter {
             q: "science.compass-align-reference-map".into(),
             grade: Some(1),
@@ -6053,7 +6120,7 @@ mod tests {
 
     #[test]
     fn band_uses_the_effective_grade_for_a_textbook_placement() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut filter = Filter {
             q: "math.triangle-inequality-check".into(),
             band: Some("初中".into()),
@@ -6078,7 +6145,7 @@ mod tests {
 
     #[test]
     fn five_four_sixth_grade_uses_the_junior_band_and_book_chapter() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut filter = Filter {
             subject: Some("体育与健康".into()),
             band: Some("初中".into()),
@@ -6114,7 +6181,7 @@ mod tests {
 
     #[test]
     fn teacher_book_grade_range_matches_every_listed_grade_and_band() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let mut filter = Filter {
             subject: Some("体育与健康".into()),
             band: Some("初中".into()),
@@ -6137,7 +6204,7 @@ mod tests {
 
     #[test]
     fn a_textbook_unit_uses_the_matching_placement_only() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let topic = &graph.topics["math.direct-proportion-graph-origin-constant-slope"];
         let mut filter = Filter {
             q: topic.id.clone(),
@@ -6176,7 +6243,7 @@ mod tests {
 
     #[test]
     fn every_prerequisite_precedes_its_successor() {
-        let graph = Catalog::embedded().unwrap();
+        let graph = shared_catalog();
         let index: BTreeMap<_, _> = graph
             .order
             .iter()

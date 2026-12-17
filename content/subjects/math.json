@@ -28997,8 +28997,23 @@
           "volume": "四年级下册",
           "band": "小学",
           "grade": 4,
-          "unit": "小数的加法和减法 · 原创迁移练习",
-          "chapter": "小数的加法和减法 · 按事先给定的计分和并列规则排出名次",
+          "unit": "小数的加法和减法",
+          "chapter": "小数的加法和减法 · 原创迁移练习 · 按事先给定的计分和并列规则排出名次",
+          "location": "印刷第 75 页 · 从逐轮小数计分表恢复各时点的累计得分，用同一截止轮次排位。原创迁移练习：按同一截止轮次比较累计分。若累计分相同，再依题设公布的次序比较单轮得分。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/80.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aa00ab9d-b343-4542-b16d-9c3900b3444b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.sports-team-points-and-tie-break-by-priority.method-application-basic",
+            "math.sports-team-points-and-tie-break-by-priority.method-application-transfer"
+          ]
+        },
+        {
+          "name": "人教版（旧版）",
+          "volume": "四年级下册",
+          "band": "小学",
+          "grade": 4,
+          "unit": "小数的加法和减法",
+          "chapter": "小数的加法和减法 · 原创迁移练习 · 按事先给定的计分和并列规则排出名次",
           "location": "印刷第 75 页 · 从逐轮小数计分表恢复各时点的累计得分，用同一截止轮次排位。原创迁移练习：按同一截止轮次比较累计分。若累计分相同，再依题设公布的次序比较单轮得分。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/80.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aa00ab9d-b343-4542-b16d-9c3900b3444b&catalogType=tchMaterial&subCatalog=dzjc",
@@ -258149,6 +258164,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.infer-the-positive-direction-from-a-signed-example",
+      "title": "从一条带符号的记录反推正方向",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第一章 有理数",
+      "section": "1.1 正数和负数 · 图1.1-2与做一做",
+      "goal": "根据一条已知记录推断正方向，在同一约定下表示相反方向的量。",
+      "explanation": "先把样例中的方向和符号配起来。若样例是负数，正方向与样例方向相反。记录另一笔变化时，大小按新数据填写，符号只看方向和约定。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "冀教版数学（2024年审核通过）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第一章 有理数",
+          "chapter": "1.1 正数和负数 · 图1.1-2与做一做",
+          "location": "印刷第 3 页（国家平台第 8 图）。图1.1-2以收支和气温引出符号约定，页下表格让学生补全方向、盈亏和水位的表示。迁移题改用设备移动记录。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd6e3358-ba9e-455d-8042-53a9780287da.t/zh-CN/1787023098892/transcode/image/8.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bd6e3358-ba9e-455d-8042-53a9780287da&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.infer-the-positive-direction-from-a-signed-example.basic",
+            "math.infer-the-positive-direction-from-a-signed-example.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -333805,6 +333850,18 @@
       "unlocks": "math.infer-a-solstice-from-comparable-noon-shadow-records",
       "strength": "helpful",
       "reason": "先用日期行和正午影长列找到同一地点的各次读数，再比较北半球中纬度全年最长影长所对应的日期。"
+    },
+    {
+      "prerequisite": "math.pep6a-sign-income",
+      "unlocks": "math.infer-the-positive-direction-from-a-signed-example",
+      "strength": "helpful",
+      "reason": "从已知收入为正时怎样记录支出，进一步学习从一条已标符号的记录还原约定。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "math.infer-the-positive-direction-from-a-signed-example",
+      "strength": "helpful",
+      "reason": "比较海拔先统一基准面，读带符号的位置记录也要先找到共同起点和规定的正方向。"
     }
   ],
   "questions": [
@@ -817297,6 +817354,36 @@
       "unit": "组",
       "value": 0.0,
       "tolerance": 0.0
+    },
+    {
+      "id": "math.infer-the-positive-direction-from-a-signed-example.basic",
+      "topic": "math.infer-the-positive-direction-from-a-signed-example",
+      "transfer": false,
+      "hint": "从岗亭出发，向北和向南的方向相反。",
+      "type": "choice",
+      "prompt": "巡查日志把“从岗亭向南走 3 千米”记为 −3 千米。沿用这个约定，从岗亭向北走 5 千米怎样记？",
+      "options": [
+        "+5 千米",
+        "−5 千米",
+        "+3 千米"
+      ],
+      "correct": 0,
+      "feedback": "向南记负，向北就记正。新路程为 5 千米，所以记作 +5 千米。"
+    },
+    {
+      "id": "math.infer-the-positive-direction-from-a-signed-example.transfer",
+      "topic": "math.infer-the-positive-direction-from-a-signed-example",
+      "transfer": true,
+      "hint": "先从旧记录判断设备把哪个方向定为正。",
+      "type": "choice",
+      "prompt": "升降台的旧记录写着“下降 4 厘米，记作 +4 厘米”。新记录只有 −6 厘米。沿用旧约定，它表示什么？",
+      "options": [
+        "下降 6 厘米",
+        "上升 6 厘米",
+        "上升 2 厘米"
+      ],
+      "correct": 1,
+      "feedback": "这里下降为正，负号表示上升。6 是这次移动的厘米数，旧记录中的 4 只用于辨认约定。"
     }
   ]
 }

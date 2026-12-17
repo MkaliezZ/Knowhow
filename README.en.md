@@ -4,6 +4,12 @@
 
 **[R648 developer handoff](handoff/R648/README.md)** · [Download handoff ZIP](https://github.com/MkaliezZ/Knowhow/raw/main/handoff/R648/Knowhow-R648-handoff.zip) · [Verification script](handoff/R648/verify.py)
 
+## R650 · Reading a class roster and interpreting signed values
+
+Grade 3 pupils match English number words to names in both directions. Three printings of the same textbook share a verified roster page and one exercise pair. Grade 7 pupils infer the positive direction from a patrol log, then interpret a lift record where downward travel is positive. Both catalog names for the grade 4 mathematics reprint now lead to the same cumulative scoring task.
+
+Use the R650 graph and practice bank together. The nine subjects contain 25,827 topics and 151,990 diagnostic questions. All 1,050 platform records matched by ID, title and classification tags. Of these, 370 IDs have citations and 680 still need page or alternative source checks. [Page evidence and handoff](handoff/R650/README.md)
+
 ## R649 · Three civics lessons for the five-year primary curriculum
 
 Grade 1 pupils respond to a greeting. Grade 3 pupils explain how a new neighborhood service makes an errand easier. Grade 5 pupils report which public facilities work and which remain unchecked. Each lesson pairs a basic question with a transfer task on one verified page. The grade 1 and 3 books carry 2024 approval marks and the grade 5 book carries a 2019 mark.

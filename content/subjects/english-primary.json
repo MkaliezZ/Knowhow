@@ -276777,6 +276777,66 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.match-a-spoken-number-to-a-class-roster",
+      "title": "在英文名册里按数词找人，也能按姓名找编号",
+      "subject": "英语",
+      "grade": 3,
+      "band": "小学",
+      "unit": "Starter",
+      "section": "Starter · A Listen and say",
+      "goal": "在简短的英文名册里，按同一行的编号和姓名辨认人物。",
+      "explanation": "先看问题给了姓名还是编号。沿着同一行读到另一栏。例如，six 和 Lily 在同一行，听到 Number six 就能找到 Lily。名单换了顺序，仍要看编号栏。",
+      "source": "en-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教大同版英语（2024年版·2024年第1次印刷）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "Starter",
+          "chapter": "Starter · A Listen and say",
+          "location": "印刷第 2 页（国家平台第 7 图）。教室插图旁的名册列出编号、英文数词、姓名和头像。以下为纸面辨认练习，使用新的姓名和编号。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f38f12ef-f856-54dc-0064-af0a6441a88b.t/zh-CN/1750313199705/transcode/image/7.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f38f12ef-f856-54dc-0064-af0a6441a88b&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.match-a-spoken-number-to-a-class-roster.basic",
+            "english.match-a-spoken-number-to-a-class-roster.transfer"
+          ]
+        },
+        {
+          "name": "人教大同版英语（2024年版·2025年第2次印刷）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "Starter",
+          "chapter": "Starter · A Listen and say",
+          "location": "印刷第 2 页（国家平台第 7 图）。教室插图旁的名册列出编号、英文数词、姓名和头像。以下为纸面辨认练习，使用新的姓名和编号。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/85abe93c-f91e-0b0a-0afa-ebe2655e03a0.t/zh-CN/1759025261071/transcode/image/7.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=85abe93c-f91e-0b0a-0afa-ebe2655e03a0&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.match-a-spoken-number-to-a-class-roster.basic",
+            "english.match-a-spoken-number-to-a-class-roster.transfer"
+          ]
+        },
+        {
+          "name": "人教大同版英语（2024年版·2026年第3次印刷）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "Starter",
+          "chapter": "Starter · A Listen and say",
+          "location": "印刷第 2 页（国家平台第 7 图）。教室插图旁的名册列出编号、英文数词、姓名和头像。以下为纸面辨认练习，使用新的姓名和编号。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be006a8b-9219-af51-5af4-659a04a2baae.t/zh-CN/1787989283688/transcode/image/7.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=be006a8b-9219-af51-5af4-659a04a2baae&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.match-a-spoken-number-to-a-class-roster.basic",
+            "english.match-a-spoken-number-to-a-class-roster.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -292625,6 +292685,18 @@
       "unlocks": "english.match-home-room-words-to-activities-and-labels",
       "strength": "helpful",
       "reason": "先用校园标牌把地点与活动配对，再把 music room 等词拆开，检查前一个词提示的用途。"
+    },
+    {
+      "prerequisite": "english.number-label-or-quantity-in-context",
+      "unlocks": "english.match-a-spoken-number-to-a-class-roster",
+      "strength": "helpful",
+      "reason": "名册中的数词是分给每个人的编号。听到一个号码，只需找到对应的那位同学。"
+    },
+    {
+      "prerequisite": "math.numeric-label-quantity-distinction",
+      "unlocks": "english.match-a-spoken-number-to-a-class-roster",
+      "strength": "helpful",
+      "reason": "把数学中用号码标记物品的办法用到英文名册上，按编号查找，不按人数猜测。"
     }
   ],
   "questions": [
@@ -621210,6 +621282,36 @@
         "她每次都要别人提醒才肯帮忙"
       ],
       "correct": 1
+    },
+    {
+      "id": "english.match-a-spoken-number-to-a-class-roster.basic",
+      "topic": "english.match-a-spoken-number-to-a-class-roster",
+      "transfer": false,
+      "hint": "先找到 three，再看它旁边的名字。",
+      "type": "choice",
+      "prompt": "小组名册上写着“two — Ben，three — Amy，four — Sam”。老师说“Number three, please.”，该谁回答？",
+      "options": [
+        "Ben",
+        "Amy",
+        "Sam"
+      ],
+      "correct": 1,
+      "feedback": "three 和 Amy 在同一行。Sam 虽然排在第三行，编号却是 four。"
+    },
+    {
+      "id": "english.match-a-spoken-number-to-a-class-roster.transfer",
+      "topic": "english.match-a-spoken-number-to-a-class-roster",
+      "transfer": true,
+      "hint": "先找 May，再读她名字后面的数词。",
+      "type": "choice",
+      "prompt": "运动会检录卡按姓名排列，写着“Kit — nine，May — seven，Tom — eight”。May 要读出自己的号码，她该说什么？",
+      "options": [
+        "Number eight.",
+        "Number nine.",
+        "Number seven."
+      ],
+      "correct": 2,
+      "feedback": "May 的号码是 seven。名单按姓名排列，不能把第二行当成二号。"
     }
   ]
 }
