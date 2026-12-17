@@ -2,6 +2,12 @@
 
 [简体中文](README.md) · English
 
+## R600 · Audience and purpose in senior English
+
+Use the R600 graph and practice packs together. Nine new basic and nine new transfer items (IDs containing `audience-purpose-`) plus 27 existing exercises close 45 gaps. Students turn a casual message into a formal application, clarify attendance conditions and use filming times to evaluate a park advertisement.
+
+The bank holds 151,817 questions. Of 38,655 registered outcome–topic pairs, 470 still lack one mode across senior English (79), history (249) and biology (142). See `review/outcome-gaps.csv`. Textbook completeness and live conversation require separate checks.
+
 ## R599 · Reading and evaluating evidence in senior English
 
 Use the R599 graph and practice packs together. Twelve new basic and eight new transfer items (IDs containing `senior-evidence-`) cover changing map boundaries, weekly visits versus new memberships, and the limits of staffing commitments. Another 29 existing questions close 30 gaps. The evening theatre item tests both the distinction between promotion and itinerary conditions and the entry information a visitor needs.

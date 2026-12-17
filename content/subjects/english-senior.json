@@ -412283,6 +412283,276 @@
         "Both methods cost exactly the same."
       ],
       "correct": 0
+    },
+    {
+      "id": "english.news-headline-lead-and-body-preserve-claim-strength.audience-purpose-2",
+      "topic": "english.news-headline-lead-and-body-preserve-claim-strength",
+      "prompt": "校报标题为 Library considers later closing on Fridays。想知道本周五能否晚走，读者应如何利用标题并核对正文？",
+      "hint": "注意标题中表示决策进度的动词。",
+      "feedback": "considers 表示正在考虑。需要从正文确认方案是否获批、何时实施，才能安排行程。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只看 later closing 就认定本周五已延时",
+        "把 Fridays 当作每天都延时的证据",
+        "把延时视为讨论中的方案，再查正文有没有批准日期和生效时间"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.dramatic-politeness-and-implicit-attitude-from-action.audience-purpose-8",
+      "topic": "english.dramatic-politeness-and-implicit-attitude-from-action",
+      "prompt": "短剧中来访者向前走，接待员抬手示意暂停并说 Would you mind waiting here until I check your name? 哪句回应既理解礼貌请求又确认下一步？",
+      "hint": "把抬手动作与 until 引出的条件结合起来。",
+      "feedback": "接待员要先核对姓名。访客同意等候并确认地点，既回应了请求也没有交换双方角色。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "Thanks. I'll go straight in without waiting.",
+        "Of course. Shall I wait by this chair while you check?",
+        "I'll check your name while you wait outside."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.festival-narrative-connect-a-specific-experience-and-cultural-meaning.audience-purpose-10",
+      "topic": "english.festival-narrative-connect-a-specific-experience-and-cultural-meaning",
+      "prompt": "同一镇的节庆采访中，学生说 We carried lanterns after dark. 店主说 We hung lanterns above our doors before sunset. 以使用灯笼的方式为共同维度，怎样写展签？",
+      "hint": "比较两个动词并保留各自的说话群体。",
+      "feedback": "carried 和 hung 分别表示提灯和挂灯。两份记录能比较做法，无法代表镇上所有人。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "The students carried lanterns, while the shopkeepers hung theirs over doorways.",
+        "Every resident carried a lantern after dark.",
+        "The two groups lived in different towns and celebrated different festivals."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.heritage-repair-report-compare-authenticity-access-and-evidence.audience-purpose-11",
+      "topic": "english.heritage-repair-report-compare-authenticity-access-and-evidence",
+      "prompt": "展签写 The original drum is kept indoors. A replica is played during the annual parade. 游行时敲的是哪件物品？",
+      "hint": "留意 original 与 replica 分别对应的动作。",
+      "feedback": "原鼓在室内保存，游行使用复制品。展示传统演奏和保护原件可以同时做到。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The original drum.",
+        "Both drums together.",
+        "A copy of the drum."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.place-portrait-combine-community-voices-with-a-common-dimension.audience-purpose-13",
+      "topic": "english.place-portrait-combine-community-voices-with-a-common-dimension",
+      "prompt": "社区晚餐采访中，甲说 In my family, we wait for Grandma to sit down. 乙说 At our club, the host asks guests to start first. 比较用餐顺序时，怎样解释两句话？",
+      "hint": "分别确定家庭成员和社团来宾的身份。",
+      "feedback": "第一句话限定在甲的家庭，第二句描述社团中主人的邀请。两者适用的关系和场合不同。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "All families wait for the oldest person, even at the club.",
+        "One family waits for Grandma. At the club, guests are invited to begin.",
+        "Guests at the club must wait until every host has finished."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.question-tag-auxiliary-polarity-and-reference.audience-purpose-19",
+      "topic": "english.question-tag-auxiliary-polarity-and-reference",
+      "prompt": "老师拿着尚未签字的名单问组长 You've checked the names, haven't you? 末尾语调上扬。老师在确认什么？",
+      "hint": "先读附加问句前的陈述，再判断 you 指谁。",
+      "feedback": "老师对组长说话，have checked 表示询问已有进展。未签字的名单不能证明核对已经完成。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "组长是否已经核对姓名",
+        "老师自己是否已经签字",
+        "组长明天能否打印名单"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.advice-letter-respond-to-real-constraint-and-set-review.audience-purpose-21",
+      "topic": "english.advice-letter-respond-to-real-constraint-and-set-review",
+      "prompt": "来信写 I have only ten minutes at lunch. I confuse similar words. 学习记录写 Short contrast exercises helped last week. 哪条建议同时利用两份材料？",
+      "hint": "一份材料给时间限制，另一份给有效做法。",
+      "feedback": "短时对比练习既针对易混词，也能在已有的午休时间内完成。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Spend an hour copying every word at lunch.",
+        "Try one ten-minute word comparison at lunch.",
+        "Ignore the word pairs and practise only handwriting."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.writing-system-source-date-versus-origin-and-continuity.audience-purpose-22",
+      "topic": "english.writing-system-source-date-versus-origin-and-continuity",
+      "prompt": "展柜说明 One family wrote wishes on paper. Another carved them on wood. 仅依据这段话，比较两家的哪一项最可靠？",
+      "hint": "找到 paper 和 wood 所属的共同类别。",
+      "feedback": "材料直接说明纸和木两种载体，没有提供文字起源或村民识字人数。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The exact origin of writing in the region.",
+        "The materials used to record wishes.",
+        "The number of people who could read in each village."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.exchange-programme-compare-participants-accounts-with-rules.audience-purpose-26",
+      "topic": "english.exchange-programme-compare-participants-accounts-with-rules",
+      "prompt": "交流项目手册分为 Weekly Schedule、Student Reflections 和 Travel Costs。要确认同伴交流是否固定在周三，应先查哪一栏？",
+      "hint": "区分正式安排和参加者的个人体验。",
+      "feedback": "周计划列出固定活动时间。个人回忆能描述某次体验，不能单独确认每周安排。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Student Reflections",
+        "Weekly Schedule",
+        "Travel Costs"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.poem-image-interpretation-compare-two-readings-against-text.audience-purpose-28",
+      "topic": "english.poem-image-interpretation-compare-two-readings-against-text",
+      "prompt": "导览册把诗行 The river wears a silver ribbon 放在首页，路线栏写 Cross the bridge and turn left. 游客要找路，怎样用这两处文字？",
+      "hint": "辨别描写景色的意象和可以执行的指令。",
+      "feedback": "银带是对河面景象的比喻，方向来自动词 cross 和 turn 及方位词 left。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "用诗句想象河面光带，按路线栏的动作过桥左转",
+        "把 silver ribbon 当成必须找到的实体路标",
+        "只看诗句就能确定桥的方向和距离"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim.audience-purpose-29",
+      "topic": "english.multimodal-ad-crop-sound-caption-evaluate-implied-claim",
+      "prompt": "公园广告截取空旷步道，画面写 Always quiet。导览页底部注明 Filmed at 6 am on a weekday. 周末访客想判断是否安静，怎样使用这些信息？",
+      "hint": "找出图注限定的时间和广告承诺之间的差距。",
+      "feedback": "拍摄时间只对应工作日清晨。周末是否安静需要相应时段的证据，图注也没有给出开放时间。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "只看空镜头就能确认周末全天安静",
+        "把 6 am 当作公园每天唯一的开放时段",
+        "查拍摄条件，再找周末对应时段的客流记录"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.author-purpose-evidence.audience-purpose-31",
+      "topic": "english.author-purpose-evidence",
+      "prompt": "社论结尾写 Choose refill stations to cut waste. 正文只调查了同学喜欢哪种水杯颜色。怎样评价它的劝说效果？",
+      "hint": "先定位作者希望读者做什么，再看调查变量。",
+      "feedback": "作者建议设置补水站以减少浪费。颜色偏好无法检验这一效果，杯子用量与主张更直接相关。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "调查了颜色偏好就证明废弃物已经减少",
+        "建议明确，但还需比较设置补水站前后一次性杯子的用量",
+        "结尾没有提出行动，所以无需任何证据"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.author-purpose-evidence.audience-purpose-36",
+      "topic": "english.author-purpose-evidence",
+      "prompt": "同伴私聊说 I'd love to help out at the museum. 现在要写正式申请，哪句能保留意愿、表明目的并适合收件人？",
+      "hint": "区分本人申请、转述结果和直接命令。",
+      "feedback": "正式申请应以本人身份说明申请志愿岗位的意愿。原话没有表示已被录用。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "I am writing to apply for a volunteer position at the museum.",
+        "My friend said the museum had already hired me.",
+        "Hey, put me on the list right now!"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.nonrestrictive-which-reference-event-versus-noun.audience-purpose-37",
+      "topic": "english.nonrestrictive-which-reference-event-versus-noun",
+      "prompt": "The guide showed us a loom, which was made in 1920. 逗号后的从句给什么对象补充信息？",
+      "hint": "判断什么东西能在 1920 年被制成。",
+      "feedback": "which 在此回指织机，说明它的制作年份，补充信息紧跟在所指名词之后。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "a loom",
+        "the guide",
+        "the act of showing us around"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "english.compare-exhibition-layout-for-audience-and-evidence.audience-purpose-38",
+      "topic": "english.compare-exhibition-layout-for-audience-and-evidence",
+      "prompt": "展览第一页首次出现版画 River Light，第二页介绍新作品，最后一页列所有作者。观众常把 River Light 误认作第二页作者的作品。作者姓名放在哪里最能消除歧义？",
+      "hint": "找出读者第一次需要建立作者与作品联系的位置。",
+      "feedback": "在作品首次出现处标明作者，读者就能立即确定所指，减少跨页误读。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "只写在第二页新作品的段末",
+        "从展览中删掉所有作品名",
+        "紧邻第一页的 River Light 标题"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.career-application-match-requirements-and-transferable-evidence.audience-purpose-43",
+      "topic": "english.career-application-match-requirements-and-transferable-evidence",
+      "prompt": "招聘公告写 Applicants must attend every Monday. 你只能隔周一出席。哪句适合在申请前发给负责人核实资格？",
+      "hint": "如实说明限制，再礼貌询问能否例外。",
+      "feedback": "every other Monday 表示隔周一。询问是否接受这种安排能避免虚假承诺，也尊重对方的规定。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "I can attend every Monday without exception.",
+        "You must change your timetable for me.",
+        "Could you clarify whether attendance every other Monday would be acceptable?"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "english.author-purpose-evidence.audience-purpose-44",
+      "topic": "english.author-purpose-evidence",
+      "prompt": "校外讲者回复 I can join online, but not in person. 班委要确认改为线上讲座的意愿，哪句既说明目的又尊重对方的限制？",
+      "hint": "注意线上可参加和现场不能参加是两个不同条件。",
+      "feedback": "第一句询问对方是否愿意线上演讲，没有坚持现场出席或擅自宣布取消。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "We expect you to appear in person as planned.",
+        "Would you be willing to give the talk online instead?",
+        "Your message confirms that the entire event is cancelled."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "english.exchange-programme-compare-participants-accounts-with-rules.audience-purpose-45",
+      "topic": "english.exchange-programme-compare-participants-accounts-with-rules",
+      "prompt": "项目说明写 Students may ask for clarification. 交流生指着日程表说 Could you say that time again? 哪种解释有言语和动作共同支持？",
+      "hint": "把指向的材料和问句中的 that time 联系起来。",
+      "feedback": "手指日程表并请求再说一遍时间，符合项目允许的澄清行为，不能据此推断拒绝参加。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "The student wants to check the time.",
+        "The student refuses to take part.",
+        "The student wants every event moved to another day."
+      ],
+      "correct": 0
     }
   ]
 }
