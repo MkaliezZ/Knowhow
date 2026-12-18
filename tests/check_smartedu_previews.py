@@ -96,6 +96,12 @@ def main(directory, output, math_images=None, english_images=None):
                 image = english_images / f"{uid}-{slide}.jpg"
                 if hashlib.sha256(image.read_bytes()).hexdigest() != row[key]:
                     raise ValueError(f"Image digest mismatch for {uid} / {slide}")
+    grade3 = json.loads((HANDOFF.parent / "R657/pages.json").read_bytes())
+    for row in grade3:
+        uid = row["book"]
+        for slide, field in [(1, "cover"), (row["slide"], "reference")]:
+            if index.get((uid, slide)) != row[field]:
+                raise ValueError(f"Grade 3 catalog mismatch for {uid} / {slide}")
     if output:
         with output.open("x", encoding="utf-8-sig", newline="") as f:
             writer = csv.writer(f, lineterminator="\n")
@@ -109,7 +115,7 @@ def main(directory, output, math_images=None, english_images=None):
     print(f"{len(index)} previews, {len(exceptions)} exceptions in "
           f"{len({x[0] for x in exceptions})} books, {len(pages)} English pairs, "
           f"{len(math)} math covers and pages, {len(candidates)} candidates, "
-          f"{len(english)} additional English pairs")
+          f"{len(english)} additional English pairs, {len(grade3)} grade 3 covers and pages")
 
 
 if __name__ == "__main__":
