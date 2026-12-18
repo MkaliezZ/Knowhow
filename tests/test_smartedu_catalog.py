@@ -33,3 +33,25 @@ class CatalogMetadata(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CatalogPreviews(unittest.TestCase):
+    def test_mixed_assets_and_page_identity(self):
+        from check_smartedu_previews import check_pages, preview_index
+        first = "https://example.org/assets/a.t/zh-CN/123/transcode/image/1.jpg"
+        shared = "https://example.org/assets_document/b.t/zh-CN/124/transcode/image/2.jpg"
+        preview = {"Slide1": first, "Slide2": shared}
+        book = {"id": "a", "custom_properties": {"preview": preview}}
+        index, exceptions = preview_index([book])
+        self.assertEqual(exceptions, [("a", 2, "b", shared)])
+        pair = dict(book="a", slide=2, reference=shared, comparison="a",
+                    comparison_slide=1, comparison_reference=first)
+        check_pages(index, [pair])
+        for change in (dict(book="b"), dict(slide=1), dict(comparison_reference=shared)):
+            with self.assertRaises(ValueError):
+                check_pages(index, [dict(pair, **change)])
+        with self.assertRaises(ValueError):
+            preview_index([book, book])
+        preview["Slide2"] = first
+        with self.assertRaises(ValueError):
+            preview_index([book])

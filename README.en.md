@@ -15,15 +15,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R652
+## Current status · R653
 
-The core graph contains **25,834 topics**, **152,006 diagnostic questions** and **50,698 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 386 diagnostic questions.
+The core graph contains **25,843 topics**, **152,024 diagnostic questions** and **50,716 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 386 diagnostic questions.
 
-Five-four civics exercises now link to textbook pages for all 16 lessons in Grade 1, term 1, all 12 in Grade 3, term 2, and the first three in Grade 5, term 2. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path. Edition and source checks remain for 671 catalog records, and 21 textbook page references need verification. These lists may overlap. R652 is a developer handoff. Full edition coverage and classroom acceptance remain open.
+In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path. Edition and source checks remain for 669 catalog records, and 21 textbook page references need verification. These lists may overlap. R653 is a developer handoff. Full edition coverage and classroom acceptance remain open.
 
 ## Development and handoff
 
-- [Handoff notes](handoff/R652/README.md) · [Download ZIP](handoff/R652/Knowhow-R652-handoff.zip) · [Verification script](handoff/R652/verify.py)
+- [Handoff notes](handoff/R653/README.md) · [Download ZIP](handoff/R653/Knowhow-R653-handoff.zip) · [Verification script](handoff/R653/verify.py)
 - [Topics and questions](content/subjects/) · [Textbooks](content/textbooks/) · [Standards and coverage](content/standards/STATUS.md) · [Update history](https://github.com/MkaliezZ/Knowhow/blob/212265dec123b6372db0630a0e755917a7ce8a50/README.en.md)
 - Include sources, intended grades and question IDs with contributions. Run `cargo test --release --locked`.
 
