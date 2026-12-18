@@ -43,7 +43,7 @@ def check_pages(index, pages):
                 raise ValueError(f"Catalog mismatch for {uid} / {n}")
 
 
-def main(directory, output, math_images=None):
+def main(directory, output, math_images=None, english_images=None):
     with INVENTORY.open(encoding="utf-8-sig", newline="") as f:
         _, *books = csv.reader(f)
     ids = {r[0] for r in books}
@@ -68,6 +68,34 @@ def main(directory, output, math_images=None):
                 key = "cover_sha256" if field == "cover" else "sha256"
                 if hashlib.sha256(image.read_bytes()).hexdigest() != row[key]:
                     raise ValueError(f"Image digest mismatch for {uid} / {slide}")
+    english = json.loads((HANDOFF.parent / "R656/pages.json").read_bytes())
+    english = [page for page in english if page["standard"] == "en-comp-2025"]
+    for row in english:
+        for uid, slide, field, key in [
+            (row["book"], 1, "cover", "cover_sha256"),
+            (row["book"], row["slide"], "reference", "sha256"),
+            (row["comparison"], row["slide"], "comparison_reference", "comparison_sha256"),
+        ]:
+            catalog_url = index.get((uid, slide))
+            if not catalog_url:
+                raise ValueError(f"Missing English catalog entry for {uid} / {slide}")
+            if catalog_url != row[field]:
+                # Two older references use another CDN host. Match the complete
+                # resource path and verify the stored copy separately when supplied.
+                hosts = {f"r{i}-ndr.ykt.cbern.com.cn" for i in (1, 2, 3)}
+                stored, listed = urlsplit(row[field]), urlsplit(catalog_url)
+                if (field != "comparison_reference" or stored.netloc not in hosts
+                        or listed.netloc not in hosts
+                        or stored._replace(netloc=listed.netloc) != listed):
+                    raise ValueError(f"English catalog mismatch for {uid} / {slide}")
+                if english_images is not None:
+                    original = english_images / f"{uid}-{slide}-stored.jpg"
+                    if hashlib.sha256(original.read_bytes()).hexdigest() != row[key]:
+                        raise ValueError(f"Stored image mismatch for {uid} / {slide}")
+            if english_images is not None:
+                image = english_images / f"{uid}-{slide}.jpg"
+                if hashlib.sha256(image.read_bytes()).hexdigest() != row[key]:
+                    raise ValueError(f"Image digest mismatch for {uid} / {slide}")
     if output:
         with output.open("x", encoding="utf-8-sig", newline="") as f:
             writer = csv.writer(f, lineterminator="\n")
@@ -80,7 +108,8 @@ def main(directory, output, math_images=None):
             raise ValueError("Preview exceptions differ from the handoff")
     print(f"{len(index)} previews, {len(exceptions)} exceptions in "
           f"{len({x[0] for x in exceptions})} books, {len(pages)} English pairs, "
-          f"{len(math)} math covers and pages, {len(candidates)} candidates")
+          f"{len(math)} math covers and pages, {len(candidates)} candidates, "
+          f"{len(english)} additional English pairs")
 
 
 if __name__ == "__main__":
@@ -89,5 +118,7 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path)
     parser.add_argument("--math-images", type=Path,
                         help="Verify R655 covers and pages saved as <catalog-id>-<slide>.jpg")
+    parser.add_argument("--english-images", type=Path,
+                        help="Verify R656 English images saved as <catalog-id>-<slide>.jpg")
     args = parser.parse_args()
-    main(args.directory, args.output, args.math_images)
+    main(args.directory, args.output, args.math_images, args.english_images)

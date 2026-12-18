@@ -5206,6 +5206,9 @@ fn check_english_textbook_with_reference(
     let mut parallel: Vec<ParallelPage> = serde_json::from_str(include_str!(
         "../content/textbooks/english-parallel-pages.json"
     ))?;
+    parallel.extend(serde_json::from_str::<Vec<ParallelPage>>(include_str!(
+        "../content/textbooks/english-parallel-pages-r656.json"
+    ))?);
     parallel.retain(|page| page.name == book.edition && page.volume == book.volume);
     let mut placement_count = 0;
     for (topic, placement) in graph
