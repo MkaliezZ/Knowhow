@@ -1,6 +1,7 @@
 """Audit pinned preview links without assuming the image ID is the catalog ID."""
 import argparse
 import csv
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -42,7 +43,7 @@ def check_pages(index, pages):
                 raise ValueError(f"Catalog mismatch for {uid} / {n}")
 
 
-def main(directory, output):
+def main(directory, output, math_images=None):
     with INVENTORY.open(encoding="utf-8-sig", newline="") as f:
         _, *books = csv.reader(f)
     ids = {r[0] for r in books}
@@ -55,6 +56,18 @@ def main(directory, output):
     index, exceptions = preview_index(records)
     pages = json.loads((HANDOFF / "english-comparison.json").read_bytes())
     check_pages(index, pages)
+    math = json.loads((HANDOFF.parent / "R655/pages.json").read_bytes())
+    candidates = json.loads((HANDOFF.parent / "R655/grade2-candidates.json").read_bytes())
+    for row in math + candidates:
+        uid = row["book"]
+        for slide, field in [(1, "cover"), (row["slide"], "reference")]:
+            if index.get((uid, slide)) != row[field]:
+                raise ValueError(f"Catalog mismatch for {uid} / {slide}")
+            if math_images is not None:
+                image = math_images / f"{uid}-{slide}.jpg"
+                key = "cover_sha256" if field == "cover" else "sha256"
+                if hashlib.sha256(image.read_bytes()).hexdigest() != row[key]:
+                    raise ValueError(f"Image digest mismatch for {uid} / {slide}")
     if output:
         with output.open("x", encoding="utf-8-sig", newline="") as f:
             writer = csv.writer(f, lineterminator="\n")
@@ -66,12 +79,15 @@ def main(directory, output):
         if saved != [[uid, str(n), image, url] for uid, n, image, url in exceptions]:
             raise ValueError("Preview exceptions differ from the handoff")
     print(f"{len(index)} previews, {len(exceptions)} exceptions in "
-          f"{len({x[0] for x in exceptions})} books, {len(pages)} English pairs")
+          f"{len({x[0] for x in exceptions})} books, {len(pages)} English pairs, "
+          f"{len(math)} math covers and pages, {len(candidates)} candidates")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path)
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--math-images", type=Path,
+                        help="Verify R655 covers and pages saved as <catalog-id>-<slide>.jpg")
     args = parser.parse_args()
-    main(args.directory, args.output)
+    main(args.directory, args.output, args.math_images)
