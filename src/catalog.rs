@@ -5962,6 +5962,19 @@ mod tests {
             volume: Some(volume.into()),
             ..Filter::default()
         };
+        // Parallel catalog resources have their own slide numbering and may
+        // repeat a chapter title. Check them separately from the indexed book.
+        let pages: Vec<serde_json::Value> = serde_json::from_str(include_str!(
+            "../content/textbooks/english-parallel-pages.json"
+        ))
+        .unwrap();
+        let mut parallel: std::collections::BTreeMap<_, _> = pages
+            .iter()
+            .filter(|page| {
+                page["name"] == filter.edition.as_deref().unwrap() && page["volume"] == volume
+            })
+            .map(|page| (page["reference"].as_str().unwrap(), page))
+            .collect();
         let mut located = BTreeSet::new();
         let mut practice_pages = BTreeSet::new();
         let mut originals = BTreeSet::new();
@@ -5973,6 +5986,28 @@ mod tests {
                 .filter(|p| filter.matches_edition(topic, p))
             {
                 let reference = placement.reference.as_deref().unwrap();
+                let [basic, transfer] = placement.diagnostic_questions.as_slice() else {
+                    panic!("expected two questions at {}", placement.location);
+                };
+                assert_eq!(graph.questions[basic].topic, topic.id);
+                assert_eq!(graph.questions[transfer].topic, topic.id);
+                assert!(!graph.questions[basic].transfer && graph.questions[transfer].transfer);
+                if let Some(page) = parallel.remove(reference) {
+                    let book = page["book"].as_str().unwrap();
+                    let slide = page["slide"].as_u64().unwrap();
+                    assert_eq!(page["grade"], grade);
+                    assert_eq!(page["topic"], topic.id);
+                    assert_eq!(page["questions"][0], basic.as_str());
+                    assert_eq!(page["questions"][1], transfer.as_str());
+                    assert!(placement.reader.as_deref().unwrap().contains(book));
+                    assert!(reference.ends_with(&format!("/image/{slide}.jpg")));
+                    assert!(
+                        placement
+                            .location
+                            .contains(&format!("国家平台第 {slide} 图"))
+                    );
+                    continue;
+                }
                 let extension = placement
                     .unit
                     .as_deref()
@@ -6029,15 +6064,10 @@ mod tests {
                     let image = format!("/{asset}/transcode/image/{}.jpg", printed + page_offset);
                     assert!(reference.ends_with(&image));
                 }
-                let [basic, transfer] = placement.diagnostic_questions.as_slice() else {
-                    panic!("expected two questions at {}", placement.location);
-                };
-                assert_eq!(graph.questions[basic].topic, topic.id);
-                assert_eq!(graph.questions[transfer].topic, topic.id);
-                assert!(!graph.questions[basic].transfer && graph.questions[transfer].transfer);
                 assert!(located.insert(placement.chapter.as_deref().unwrap()));
             }
         }
+        assert!(parallel.is_empty(), "{volume} 缺另册页面");
         assert!(
             extensions.is_subset(&originals),
             "迁移练习须对应同单元、同页的原页专练"

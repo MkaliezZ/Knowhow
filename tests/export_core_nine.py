@@ -775,6 +775,12 @@ def five_four_routes(table, selected):
                 printed, pdf, preview = pages.groups('')
                 if not e['reference'].endswith('#page=' + pdf):
                     raise ValueError(f'PDF page conflicts with location: {k}')
+            elif match := re.search(r'（国家平台第 ([1-9]\d*) 图，本册原图）', e.get('location') or ''):
+                preview = match[1]
+                if not e['reference'].endswith('/image/' + preview + '.jpg'):
+                    raise ValueError(f'Preview number conflicts with location: {k}')
+                if page := re.match(r'印刷第 ([1-9]\d*) 页', e['location']):
+                    printed = page[1]
             index.append([code, topic['subject'], *ref[1:3], ref[0], e.get('unit', ''), e['chapter'],
                           printed, preview, k, topic['title'], topic['grade'], *ref[-2:],
                           e['reference'], e.get('reader', ''), ''])

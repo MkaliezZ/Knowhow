@@ -5191,13 +5191,48 @@ fn check_english_textbook_with_reference(
         _ => 0,
     };
     let mut readings = BTreeSet::new();
+    // A second catalog resource can share the printed edition and volume.
+    // Keep its verified page pairs separate from this reader's lesson count.
+    #[derive(Deserialize)]
+    struct ParallelPage {
+        book: String,
+        name: String,
+        volume: String,
+        topic: String,
+        grade: u8,
+        reference: String,
+        questions: [String; 2],
+    }
+    let mut parallel: Vec<ParallelPage> = serde_json::from_str(include_str!(
+        "../content/textbooks/english-parallel-pages.json"
+    ))?;
+    parallel.retain(|page| page.name == book.edition && page.volume == book.volume);
     let mut placement_count = 0;
-    for placement in graph
+    for (topic, placement) in graph
         .topics
         .values()
-        .flat_map(|topic| &topic.editions)
-        .filter(|p| p.name == book.edition && p.volume == book.volume)
+        .flat_map(|topic| topic.editions.iter().map(move |p| (topic, p)))
+        .filter(|(_, p)| p.name == book.edition && p.volume == book.volume)
     {
+        if let Some(i) = parallel.iter().position(|page| {
+            placement.reference.as_deref() == Some(page.reference.as_str())
+                && topic.id == page.topic
+        }) {
+            let page = parallel.swap_remove(i);
+            let reader = format!(
+                "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId={}&catalogType=tchMaterial&subCatalog=dzjc",
+                page.book
+            );
+            ensure!(
+                reader != book.reader
+                    && placement.reader.as_deref() == Some(reader.as_str())
+                    && placement.grade == Some(page.grade)
+                    && topic.grade == page.grade
+                    && placement.diagnostic_questions == page.questions,
+                "{label} 另册原页或题组不匹配"
+            );
+            continue;
+        }
         let unit = placement.unit.as_deref().unwrap_or_default();
         if let Some(parent) = unit.strip_suffix(" · 原创迁移练习") {
             // Supplemental pairs must point back to an existing textbook placement.
@@ -5263,6 +5298,7 @@ fn check_english_textbook_with_reference(
         readings.len() == expected_readings,
         "{label}关联阅读数量不符"
     );
+    ensure!(parallel.is_empty(), "{label} 缺另册原页");
     for term in volume.alphabetical_only {
         ensure!(
             alphabetical.remove(term).is_some() && !words.contains_key(term),
@@ -9580,6 +9616,29 @@ mod tests {
                 ("选择性必修", 19),
                 ("选修（提高类）", 4)
             ])
+        );
+    }
+
+    #[test]
+    fn parallel_english_pages_require_their_own_reader() {
+        let mut graph = Catalog::embedded().unwrap();
+        let book = serde_json::from_str(ENGLISH_PRIMARY_FLTRP_GRADE3_UPPER).unwrap();
+        let volume = &FLTRP_PRIMARY_GRADE3_UPPER;
+        check_english_textbook(&graph, &book, volume).unwrap();
+        let page = graph
+            .topics
+            .values_mut()
+            .flat_map(|topic| &mut topic.editions)
+            .find(|p| {
+                p.name == book.edition
+                    && p.volume == book.volume
+                    && p.location.contains("，本册原图）")
+            })
+            .unwrap();
+        page.reader = Some(book.reader.clone());
+        assert!(
+            check_english_textbook(&graph, &book, volume)
+                .is_err_and(|e| e.to_string().contains("另册原页或题组不匹配"))
         );
     }
 
