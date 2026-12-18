@@ -102,6 +102,12 @@ def main(directory, output, math_images=None, english_images=None):
         for slide, field in [(1, "cover"), (row["slide"], "reference")]:
             if index.get((uid, slide)) != row[field]:
                 raise ValueError(f"Grade 3 catalog mismatch for {uid} / {slide}")
+    reviewed = json.loads((HANDOFF.parent / "R658/review.json").read_bytes())
+    for row in reviewed:
+        uid = row["book"]
+        for slide, field in [(row["first_slide"], "first"), (row["slide"], "reference")]:
+            if index.get((uid, slide)) != row[field]:
+                raise ValueError(f"R658 catalog mismatch for {uid} / {slide}")
     if output:
         with output.open("x", encoding="utf-8-sig", newline="") as f:
             writer = csv.writer(f, lineterminator="\n")
@@ -115,7 +121,8 @@ def main(directory, output, math_images=None, english_images=None):
     print(f"{len(index)} previews, {len(exceptions)} exceptions in "
           f"{len({x[0] for x in exceptions})} books, {len(pages)} English pairs, "
           f"{len(math)} math covers and pages, {len(candidates)} candidates, "
-          f"{len(english)} additional English pairs, {len(grade3)} grade 3 covers and pages")
+          f"{len(english)} additional English pairs, {len(grade3)} grade 3 covers and pages, "
+          f"{len(reviewed)} R658 preview pairs")
 
 
 if __name__ == "__main__":
