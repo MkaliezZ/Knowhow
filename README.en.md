@@ -15,15 +15,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R658
+## Current status · R659
 
-The core graph contains **25,858 topics**, **152,056 diagnostic questions** and **50,750 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 386 diagnostic questions.
+The core graph contains **25,862 topics**, **152,068 diagnostic questions** and **50,759 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 386 diagnostic questions.
 
-In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. All 53 mathematics records for Grades 1–3 in the catalog now have page-linked exercises. We reviewed source images for 77 Grade 3 English and 10 Grade 4 mathematics records. These records still await exercise matching. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path. Edition and source checks remain for 587 catalog records, and 21 textbook page references need verification. These lists may overlap. R658 is a developer handoff. Full edition coverage and classroom acceptance remain open.
+In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. All 70 mathematics records for Grades 1–4 in the catalog have page-linked exercises. Two Grade 3 English records from the five-four 鲁科版 edition cover stating and asking about food preferences. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path. Edition and source checks remain for 575 catalog records, and 21 textbook page references need verification. These lists may overlap. R659 is a developer handoff. Full edition coverage and classroom acceptance remain open.
 
 ## Development and handoff
 
-- [Handoff notes](handoff/R658/README.md) · [Download ZIP](handoff/R658/Knowhow-R658-handoff.zip) · [Verification script](handoff/R658/verify.py) · [Previous exercise pack](handoff/R657/README.md)
+- [Handoff notes](handoff/R659/README.md) · [Download ZIP](handoff/R659/Knowhow-R659-handoff.zip) · [Verification script](handoff/R659/verify.py) · [Source review](handoff/R658/README.md)
 - [Topics and questions](content/subjects/) · [Textbooks](content/textbooks/) · [Standards and coverage](content/standards/STATUS.md) · [Update history](https://github.com/MkaliezZ/Knowhow/blob/212265dec123b6372db0630a0e755917a7ce8a50/README.en.md)
 - Include sources, intended grades and question IDs with contributions. Run `cargo test --release --locked`.
 

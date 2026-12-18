@@ -277347,6 +277347,66 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.separate-dislike-from-the-next-food",
+      "title": "辨认早餐对话里不喜欢和喜欢的食物",
+      "subject": "英语",
+      "grade": 3,
+      "band": "小学",
+      "unit": "辨认早餐对话里不喜欢和喜欢的食物",
+      "section": "辨认早餐对话里不喜欢和喜欢的食物",
+      "goal": "说出自己不喜欢的一种食物，再说喜欢的另一种食物。",
+      "explanation": "用 I don’t like 表达不喜欢，用 I like 表达喜欢。每次都要听清紧接着说的是哪种食物。",
+      "source": "en-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版小学英语（五四学制·新教材）",
+          "volume": "三年级下册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "Unit 1 · I like eggs",
+          "chapter": "Unit 1 · I like eggs · 辨认早餐对话里不喜欢和喜欢的食物",
+          "location": "印刷第 2 页（国家平台第 10 图，本册原图）。早餐时表达对食物的喜好。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8b7b834d-6a81-f67e-ce56-446b708b13dc&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8b7b834d-6a81-f67e-ce56-446b708b13dc.t/zh-CN/1772168805753/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "english.separate-dislike-from-the-next-food.r659.basic",
+            "english.separate-dislike-from-the-next-food.r659.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.ask-about-food-and-answer-for-yourself",
+      "title": "围绕同一道菜轮流询问和回答喜好",
+      "subject": "英语",
+      "grade": 3,
+      "band": "小学",
+      "unit": "围绕同一道菜轮流询问和回答喜好",
+      "section": "围绕同一道菜轮流询问和回答喜好",
+      "goal": "用 Do you like 提问，按自己的喜好作肯定或否定的简短回答。",
+      "explanation": "Do you like fish? 问对方是否喜欢鱼。回答时轮到自己说，用 Yes, I do. 或 No, I don’t. 换人以后要按新说话人的喜好回答。",
+      "source": "en-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁科版小学英语（五四学制·新教材）",
+          "volume": "三年级下册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "Unit 1 · Do you like fish?",
+          "chapter": "Unit 1 · Do you like fish? · 围绕同一道菜轮流询问和回答喜好",
+          "location": "印刷第 4 页（国家平台第 14 图，本册原图）。午餐时询问是否喜欢鱼和蔬菜。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ddd8b05c-38ec-4fdb-8759-62c3a0f7b457&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ddd8b05c-38ec-4fdb-8759-62c3a0f7b457.t/zh-CN/1750816519362/transcode/image/14.jpg",
+          "diagnostic_questions": [
+            "english.ask-about-food-and-answer-for-yourself.r659.basic",
+            "english.ask-about-food-and-answer-for-yourself.r659.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -293279,6 +293339,30 @@
       "unlocks": "english.answer-where-with-in-or-on",
       "strength": "helpful",
       "reason": "从描述里找出物品与周围事物的相对位置，再换成英语回答。"
+    },
+    {
+      "prerequisite": "english.pep-three-upper-fruit-choice",
+      "unlocks": "english.separate-dislike-from-the-next-food",
+      "strength": "helpful",
+      "reason": "把听懂水果选择的方法用在自己介绍早餐喜好时。"
+    },
+    {
+      "prerequisite": "chinese.retell-conflicting-requests-in-the-order-they-change",
+      "unlocks": "english.separate-dislike-from-the-next-food",
+      "strength": "helpful",
+      "reason": "按先后把每次表达的态度与对应食物配在一起。"
+    },
+    {
+      "prerequisite": "english.separate-dislike-from-the-next-food",
+      "unlocks": "english.ask-about-food-and-answer-for-yourself",
+      "strength": "helpful",
+      "reason": "先能陈述自己的喜好，再轮流发问和作答。"
+    },
+    {
+      "prerequisite": "chinese.choose-how-to-read-dialogue-aloud-from-the-speakers-purpose-and-stage",
+      "unlocks": "english.ask-about-food-and-answer-for-yourself",
+      "strength": "helpful",
+      "reason": "分清哪一轮是在询问，哪一轮是在回答，再换角色朗读。"
     }
   ],
   "questions": [
@@ -622074,6 +622158,66 @@
       "correct": 2,
       "hint": "找出移动后的地点，再看物品有几件。",
       "feedback": "两本书现在都在桌面上，用 They’re on the desk. 回答。"
+    },
+    {
+      "id": "english.separate-dislike-from-the-next-food.r659.basic",
+      "topic": "english.separate-dislike-from-the-next-food",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "小乐不喜欢牛奶。哪句能表达他的意思？",
+      "options": [
+        "I like milk.",
+        "I don’t like milk.",
+        "I have milk."
+      ],
+      "correct": 1,
+      "hint": "留意表示否定的词。",
+      "feedback": "don’t like 表示不喜欢，have 只能说明有。"
+    },
+    {
+      "id": "english.separate-dislike-from-the-next-food.r659.transfer",
+      "topic": "english.separate-dislike-from-the-next-food",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "你不喜欢面包，喜欢鸡蛋。怎样一次把两件事说清楚？",
+      "options": [
+        "I don’t like bread. I like eggs.",
+        "I like bread. I don’t like eggs.",
+        "I don’t like bread. I don’t like eggs."
+      ],
+      "correct": 0,
+      "hint": "每句话分别核对食物和态度。",
+      "feedback": "第一句说明不喜欢面包，第二句用 I like 表明喜欢鸡蛋。"
+    },
+    {
+      "id": "english.ask-about-food-and-answer-for-yourself.r659.basic",
+      "topic": "english.ask-about-food-and-answer-for-yourself",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "午餐时想问同伴喜不喜欢鱼，应该怎样问？",
+      "options": [
+        "Do you like fish?",
+        "I like fish.",
+        "Do you like rice?"
+      ],
+      "correct": 0,
+      "hint": "既要发问，也要问对菜名。",
+      "feedback": "Do you like 用来询问喜好，fish 是鱼。"
+    },
+    {
+      "id": "english.ask-about-food-and-answer-for-yourself.r659.transfer",
+      "topic": "english.ask-about-food-and-answer-for-yourself",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "Ann 喜欢鱼，Ben 不喜欢。Ann 问 Ben “Do you like fish?” Ben 回答后也这样问 Ann。两人依次怎样回答？",
+      "options": [
+        "Yes, I do. / No, I don’t.",
+        "Yes, I do. / Yes, I do.",
+        "No, I don’t. / Yes, I do."
+      ],
+      "correct": 2,
+      "hint": "先答的是 Ben，后答的是 Ann。",
+      "feedback": "Ben 不喜欢鱼，先作否定回答。Ann 喜欢鱼，再作肯定回答。"
     }
   ]
 }
