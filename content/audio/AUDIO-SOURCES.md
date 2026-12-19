@@ -4223,3 +4223,11 @@ Knowhow 独立编写台词并用 Piper 1.8 与 LJSpeech medium 合成。按印�
 - `english-pep9-lower-deer-listen-basic.wav` Nia agreed to keep the new mural covered until Friday. Then the show manager said that any group ready today could have a longer time on stage. Nia turned to her group and asked if they could show the mural a day early.
 
 - `english-pep9-lower-deer-listen-transfer.wav` Ravi promised to deliver the club model by four, but the side door was locked. Students could use that door only if a teacher was with them. His science teacher called and offered to meet him by the door. Ravi picked up the model and walked towards it.
+
+## R668 六年级英语学习访谈
+
+两段原创访谈使用上文 LJSpeech (medium) 公有领域音色和 Piper 1.9.2 在本地合成。每段由同一声音朗读提问和回答，问答间留有停顿。录音格式为单声道 22,050 Hz、16 位 PCM。
+
+- `english-r668-study-interview-basic.wav` How did you learn English last year? I listened to English songs after school. Now I read stories with my friends.
+
+- `english-r668-study-interview-transfer.wav` Did you watch English films last summer? No, my brother did. I listened to short stories and repeated the words. This year, I watch films too.
