@@ -120,12 +120,15 @@ def main(directory, output, math_images=None, english_images=None):
         for slide, field in [(row["first_slide"], "first"), (row["slide"], "reference")]:
             if index.get((uid, slide)) != row[field]:
                 raise ValueError(f"R661 catalog mismatch for {uid} / {slide}")
-    pending = json.loads((HANDOFF.parent / "R663/review.json").read_bytes())
-    for row in pending:
-        uid = row["book"]
-        for slide, field in [(row["first_slide"], "first"), (row["slide"], "reference")]:
-            if index.get((uid, slide)) != row[field]:
-                raise ValueError(f"R663 catalog mismatch for {uid} / {slide}")
+    reviewed_counts = []
+    for batch in ("R663", "R666"):
+        pending = json.loads((HANDOFF.parent / batch / "review.json").read_bytes())
+        for row in pending:
+            uid = row["book"]
+            for slide, field in [(row["first_slide"], "first"), (row["slide"], "reference")]:
+                if index.get((uid, slide)) != row[field]:
+                    raise ValueError(f"{batch} catalog mismatch for {uid} / {slide}")
+        reviewed_counts.append(f"{len(pending)} {batch} preview pairs")
     if output:
         with output.open("x", encoding="utf-8-sig", newline="") as f:
             writer = csv.writer(f, lineterminator="\n")
@@ -141,7 +144,7 @@ def main(directory, output, math_images=None, english_images=None):
           f"{len(math)} math covers and pages, {len(candidates)} candidates, "
           f"{len(english)} additional English pairs, {len(grade3)} grade 3 covers and pages, "
           f"{len(reviewed)} R658 preview pairs, {len(matched)} R660 activities, "
-          f"{len(grade45)} R661 preview pairs, {len(pending)} R663 preview pairs")
+          f"{len(grade45)} R661 preview pairs, " + ", ".join(reviewed_counts))
 
 
 if __name__ == "__main__":
