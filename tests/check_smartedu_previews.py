@@ -121,7 +121,7 @@ def main(directory, output, math_images=None, english_images=None):
             if index.get((uid, slide)) != row[field]:
                 raise ValueError(f"R661 catalog mismatch for {uid} / {slide}")
     reviewed_counts = []
-    for batch in ("R663", "R666", "R669"):
+    for batch in ("R663", "R666", "R669", "R672"):
         pending = json.loads((HANDOFF.parent / batch / "review.json").read_bytes())
         for row in pending:
             uid = row["book"]
