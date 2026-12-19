@@ -8586,7 +8586,11 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                             ("小学", 1..=6) | ("初中", 7..=9)
                         ) || (topic.grade == 6
                             && topic.band == "初中"
-                            && section.starts_with("第四学段")
+                            // 数学课标修订版第15页，五四学制六至七年级衔接六三学制第三、第四学段。
+                            && matches!(
+                                section.split('·').next().unwrap_or("").trim(),
+                                "第三学段" | "第四学段"
+                            )
                             && topic.editions.iter().any(|edition| {
                                 edition.grade == Some(6)
                                     && edition.band.as_deref() == Some("初中")
@@ -11699,6 +11703,37 @@ mod tests {
                 .to_string()
                 .contains("本版数学课标")
         );
+    }
+
+    #[test]
+    fn five_four_grade_six_math_requires_a_matching_page_for_transition_stages() {
+        let mut graph = Catalog::embedded().unwrap();
+        let topic = "math.ratio-value-after-unit-conversion";
+        let check = |graph: &Catalog, stage: &str| {
+            let mapping = serde_json::json!({
+                "moe-math-2025": [{
+                    "section": format!("{stage} · 数量关系"), "outcome": "统一单位求比值。",
+                    "topics": [topic],
+                    "questions": [format!("{topic}.r664.basic"), format!("{topic}.r664.transfer")]
+                }]
+            });
+            check_subject(graph, "数学", &mapping.to_string())
+        };
+        assert_eq!(check(&graph, "第三学段").unwrap(), 1);
+        assert!(check(&graph, "第二学段").is_err());
+        let original = graph.topics[topic].editions[0].clone();
+        for field in ["grade", "band", "name", "page", "question"] {
+            let edition = &mut graph.topics.get_mut(topic).unwrap().editions[0];
+            *edition = original.clone();
+            match field {
+                "grade" => edition.grade = Some(7),
+                "band" => edition.band = Some("小学".into()),
+                "name" => edition.name = "沪教版".into(),
+                "page" => edition.reference = None,
+                _ => edition.diagnostic_questions.clear(),
+            }
+            assert!(check(&graph, "第三学段").is_err(), "{field}");
+        }
     }
 
     #[test]
