@@ -15,16 +15,16 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R668
+## Current status · R669
 
 The core graph contains **25,976 topics**, **152,296 diagnostic questions** and **50,988 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 386 diagnostic questions.
 
-In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. Page-linked exercises cover all 105 math records for Grades 1–6 and all 281 English records for Grades 3–6. This update pairs 31 Grade 6 primary English records with 62 basic and transfer questions, including two original interview recordings. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path. Edition and source checks remain for 347 catalog records, and 21 textbook page references need verification. These lists may overlap. R668 is a developer handoff. Full edition coverage and classroom acceptance remain open.
+In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. Page-linked exercises cover all 105 math records for Grades 1–6 and all 281 English records for Grades 3–6. This review checks the source images for 16 Grade 7 math records and 23 Grade 7 English records. Exercise matching is pending. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path. Edition and source checks remain for 347 catalog records, and 21 textbook page references need verification. These lists may overlap. R668 is a developer handoff. Full edition coverage and classroom acceptance remain open.
 
 ## Development and handoff
 
 - [Handoff notes](handoff/R668/README.md) · [Download ZIP](handoff/R668/Knowhow-R668-handoff.zip) · [Verification script](handoff/R668/verify.py) · [Grade 6 primary English page matches](handoff/R668/pages.json)
-- [R666 page review](handoff/R666/README.md) · [Download review ZIP](handoff/R666/Knowhow-R666-handoff.zip) · [Book list](handoff/R666/review.json)
+- [R669 page review](handoff/R669/README.md) · [Download review ZIP](handoff/R669/Knowhow-R669-handoff.zip) · [Book list](handoff/R669/review.json)
 - [Topics and questions](content/subjects/) · [Textbooks](content/textbooks/) · [Standards and coverage](content/standards/STATUS.md) · [Update history](https://github.com/MkaliezZ/Knowhow/blob/212265dec123b6372db0630a0e755917a7ce8a50/README.en.md)
 - Include sources, intended grades and question IDs with contributions. Run `cargo test --release --locked`.
 
