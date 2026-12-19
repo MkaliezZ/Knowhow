@@ -1,6 +1,6 @@
 # 复制给 Windows Codex
 
-> 当前接手请先读 [R658 原图预核](../R658/README.md)、[R660 开发交接](../R660/README.md) 和 [进度清单](../R660/state.json)。下文及本目录 state.json 保留为旧版记录。
+> 当前接手请先读 [四年级英语预核](../R661/english-review.json)、[R661 开发交接](../R661/README.md) 和 [进度清单](../R661/state.json)。下文及本目录 state.json 保留为旧版记录。
 
 
 R420 交付限九科，其他学科暂缓。先核对当前分支的覆盖表与测试结果。以下按批次记录既有工作。
