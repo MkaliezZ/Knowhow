@@ -15,15 +15,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R661
+## Current status · R662
 
-The core graph contains **25,883 topics**, **152,110 diagnostic questions** and **50,802 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 386 diagnostic questions.
+The core graph contains **25,907 topics**, **152,158 diagnostic questions** and **50,850 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 386 diagnostic questions.
 
-In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. All 87 mathematics records for Grades 1–5 and all 108 Grade 3 English records in the catalog have page-linked exercises. This update adds exercises for 12 Grade 5 mathematics records. We reviewed images for 52 Grade 4 English records that still need exercises. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path. Edition and source checks remain for 488 catalog records, and 21 textbook page references need verification. These lists may overlap. R661 is a developer handoff. Full edition coverage and classroom acceptance remain open.
+In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. Page-linked exercises now cover all 87 mathematics records for Grades 1–5, all 108 Grade 3 English records and all 70 Grade 4 English records in the catalog. This update matches the remaining 52 Grade 4 English records to 64 distinct questions. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path. Edition and source checks remain for 436 catalog records, and 21 textbook page references need verification. These lists may overlap. R662 is a developer handoff. Full edition coverage and classroom acceptance remain open.
 
 ## Development and handoff
 
-- [Handoff notes](handoff/R661/README.md) · [Download ZIP](handoff/R661/Knowhow-R661-handoff.zip) · [Verification script](handoff/R661/verify.py) · [Grade 4 English source review](handoff/R661/english-review.json)
+- [Handoff notes](handoff/R662/README.md) · [Download ZIP](handoff/R662/Knowhow-R662-handoff.zip) · [Verification script](handoff/R662/verify.py) · [Grade 4 English page matches](handoff/R662/pages.json)
 - [Topics and questions](content/subjects/) · [Textbooks](content/textbooks/) · [Standards and coverage](content/standards/STATUS.md) · [Update history](https://github.com/MkaliezZ/Knowhow/blob/212265dec123b6372db0630a0e755917a7ce8a50/README.en.md)
 - Include sources, intended grades and question IDs with contributions. Run `cargo test --release --locked`.
 
