@@ -317,6 +317,8 @@ struct Requirement {
     questions: Vec<String>,
     reference: Option<String>,
     printed_pages: Option<Vec<u16>>,
+    archive_member: Option<String>,
+    pdf_pages: Option<Vec<u16>>,
     stage: Option<u8>,
     grade: Option<u8>,
     topics: Option<BTreeSet<String>>,
@@ -8157,6 +8159,11 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         "劳动",
         include_str!("../content/standards/labor.json"),
     )?;
+    let senior_arts = check_subject(
+        graph,
+        "艺术",
+        include_str!("../content/standards/arts-senior.json"),
+    )?;
     let arts = check_subject(
         graph,
         "艺术",
@@ -8177,6 +8184,7 @@ pub fn check(graph: &Catalog) -> Result<usize> {
         + physical_education
         + labor
         + arts
+        + senior_arts
         + engineering
         + politics
         + civics
@@ -8257,6 +8265,16 @@ fn check_senior_vocabulary_pages(graph: &Catalog, requirements: &[Requirement]) 
 fn paired_page_source(standard: &str, origin: &str) -> bool {
     match standard {
         "moe-arts-2025" => origin == "primary-arts-pep-visual-books",
+        "moe-senior-arts-2020" => matches!(
+            origin,
+            "senior-arts-shanghai-selective-books"
+                | "senior-arts-shanghai-required-books"
+                | "senior-arts-guangdong-required-books"
+                | "senior-arts-guangdong-selective-books"
+                | "senior-arts-pep-required-books"
+                | "senior-arts-pep-selective-books"
+                | "senior-arts-2025-revision-commentary"
+        ),
         "moe-junior-history-2025" => matches!(
             origin,
             "pep-54-world-history-second-2019-platform"
@@ -8372,7 +8390,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 source.as_str(),
                 "moe-labor-2025" | "moe-senior-labor-plan-2025"
             ),
-            "艺术" => source == "moe-arts-2025",
+            "艺术" => matches!(source.as_str(), "moe-arts-2025" | "moe-senior-arts-2020"),
             "俄语" => source == RUSSIAN_COMPULSORY_SOURCE,
             _ => true,
         };
@@ -8425,11 +8443,26 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 subject,
                 "生物" | "道德与法治" | "思想政治" | "技术与工程" | "劳动" | "体育与健康" | "艺术"
             ) {
-                let anchored = requirement
-                    .reference
-                    .as_deref()
-                    .and_then(|url| url.rsplit_once("#page="))
-                    .is_some_and(|(_, leaf)| leaf.parse::<u16>().is_ok_and(|page| page > 0));
+                let anchored = if source == "moe-senior-arts-2020" {
+                    // The ministry publishes this PDF as one member of a ZIP archive.
+                    let printed = requirement.printed_pages.as_deref().unwrap_or_default();
+                    requirement.reference.as_deref() == Some(graph.sources[&source].url.as_str())
+                        && requirement.archive_member.as_deref()
+                            == Some("13.普通高中艺术课程标准（2017年版2020年修订）.pdf")
+                        && requirement.pdf_pages.as_ref().is_some_and(|leaves| {
+                            printed.len() == leaves.len()
+                                && printed
+                                    .iter()
+                                    .zip(leaves)
+                                    .all(|(p, leaf)| p.checked_add(8) == Some(*leaf))
+                        })
+                } else {
+                    requirement
+                        .reference
+                        .as_deref()
+                        .and_then(|url| url.rsplit_once("#page="))
+                        .is_some_and(|(_, leaf)| leaf.parse::<u16>().is_ok_and(|page| page > 0))
+                };
                 let pages = requirement.printed_pages.as_deref().unwrap_or_default();
                 ensure!(
                     anchored && !pages.is_empty() && pages.iter().all(|p| *p > 0),
@@ -8561,6 +8594,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                         | "moe-senior-labor-plan-2025"
                         | "moe-senior-general-technology-2020"
                         | "moe-senior-pe-health-2025"
+                        | "moe-senior-arts-2020"
                 ) {
                     ensure!(
                         topic.band == "高中" && (10..=12).contains(&topic.grade),
@@ -8612,6 +8646,9 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                                 return false;
                             }
                             (edition.grade == Some(topic.grade)
+                                || (source == "moe-senior-arts-2020"
+                                    && edition.grade.is_none()
+                                    && edition.grade_range == Some([topic.grade, 12]))
                                 || (source == "moe-junior-history-2025"
                                     && edition.grade.is_none()
                                     && edition.grade_range == Some([8, 9])
@@ -8648,7 +8685,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                 ) | ("物理", "moe-physics-2025" | "moe-senior-physics-2025")
                     | ("技术与工程", "moe-senior-general-technology-2020")
                     | ("劳动", "moe-labor-2025" | "moe-senior-labor-plan-2025")
-                    | ("艺术", "moe-arts-2025")
+                    | ("艺术", "moe-arts-2025" | "moe-senior-arts-2020")
                     | (
                         "体育与健康",
                         "moe-pe-health-2025" | "moe-senior-pe-health-2025"
@@ -10383,6 +10420,32 @@ mod tests {
             "预备级 表21 听做 3",
         ] {
             assert_eq!(kinds[section], BTreeSet::from(["基础", "迁移"]));
+        }
+    }
+
+    #[test]
+    fn senior_arts_requires_the_ministry_archive_member_and_matching_leaf() {
+        let input = include_str!("../content/standards/arts-senior.json");
+        let graph = Catalog::embedded().unwrap();
+        let original: serde_json::Value = serde_json::from_str(input).unwrap();
+        let source = "moe-senior-arts-2020";
+        let rows = original[source].as_array().unwrap();
+        assert_eq!(check_subject(&graph, "艺术", input).unwrap(), rows.len());
+        for (key, value) in [
+            ("archive_member", serde_json::json!("音乐.pdf")),
+            ("pdf_pages", serde_json::json!([1])),
+            ("printed_pages", serde_json::json!([])),
+            (
+                "reference",
+                serde_json::json!(graph.sources["moe-arts-2025"].url),
+            ),
+        ] {
+            let mut changed = original.clone();
+            changed[source][0][key] = value;
+            assert!(
+                check_subject(&graph, "艺术", &changed.to_string()).is_err(),
+                "{key}"
+            );
         }
     }
 

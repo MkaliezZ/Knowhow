@@ -58,6 +58,10 @@ def reviewed_pairs(pages):
             if (not p['standard_pages'] or evidence.get('reference', p['standard_reference']) != p['standard_reference']
                     or evidence.get('printed_pages', p['standard_pages']) != p['standard_pages']):
                 raise ValueError(f'Wrong standard reference for {key}')
+            if evidence.get('archive_member'):
+                if (evidence['archive_member'] != p.get('standard_file')
+                        or evidence['pdf_pages'] != p.get('standard_pdf_pages')):
+                    raise ValueError(f'Wrong archived PDF or page for {key}')
         elif (p['standard'] != 'senior-technology-engineering-2025-commentary'
               or not p.get('standard_status') or p['standard_pages']):
             raise ValueError(f'Unverified curriculum citation for {key}')
@@ -123,17 +127,23 @@ def write_pairs(archive, pages, web=None):
                '课标印刷页', '课标或解读链接', '核查说明', '原学科', '同科知识点', '同科编号', '同科理由',
                '关联学科', '跨科知识点', '跨科编号', '跨科理由', '课堂观察']]
     groups = defaultdict(lambda: ([SHEET], [KEY]))
-    if web:
+    details = bool(web) or any('material_kind' in p for p in pages)
+    archived = any('standard_file' in p for p in pages)
+    if details:
         guides[0].extend(['资料类型', '年级说明', '补充核验链接', '源稿行号'])
+    if archived:
+        guides[0].extend(['课标压缩包内文件', '课标电子页'])
     sections = [guides[0][:9] + ['网页小节'] + guides[0][10:]]
     for p, pair, guide in reviewed_pairs(pages + (web or [])):
         online = p.get('format') == 'HTML'
         label = p['subject'] + ('-网页拓展' if online else '')
         student, teacher = groups[label]
-        if web:
+        if details:
             guide.extend([p['material_kind'], p.get('grade_note', ''),
                           p.get('source_reference') or p.get('standard_transcription', ''),
                           p.get('source_lines', '')])
+        if archived:
+            guide.extend([p.get('standard_file', ''), '、'.join(map(str, p.get('standard_pdf_pages', [])))])
         if online:
             guide[18] = p['source_status']
             sections.append(guide)

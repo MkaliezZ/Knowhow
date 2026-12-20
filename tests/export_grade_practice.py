@@ -287,12 +287,18 @@ def write_group(z, grade, subject, rows, data, activities, commit, files, page_p
     audio = {}
     standards = [['知识点编号', '知识点', '教材基础题', '教材迁移题', '对应方式', '课标或活动条目',
                   '登记基础题', '登记迁移题']]
+    observations = [['知识点编号', '知识点', '课标活动', '课堂任务', '首次用语与准备', '首次观察要点',
+                     '首次表现', '再次观察', '再次观察要点', '再次表现', '提示或条件变化', '课前基础题', '课前迁移题']]
     figures = observed = 0
     for row in rows:
         key, peer = row[2], row[8]
         chain = row[9].split(' → ')
         reasons = [links[frozenset(pair)] for pair in zip(chain, chain[1:])]
         activity = activities.get(key, {})
+        if activity:
+            observations.append([key, titles[key], activity['section'], activity['action'], activity['cue'],
+                                 activity['first_look'], '', activity['recheck'], activity['observable'],
+                                 '', '', activity['basic'], activity['transfer']])
         observed += bool(activity)
         guide.append(row + [titles[peer], links[frozenset((key, peer))],
                             ' → '.join(titles[k] for k in chain), ' / '.join(reasons),
@@ -341,6 +347,8 @@ def write_group(z, grade, subject, rows, data, activities, commit, files, page_p
     table(z, entry(folder + 'teacher/答案.csv'), teacher)
     table(z, entry(folder + 'teacher/选练.csv'), guide)
     table(z, entry(folder + 'teacher/教材.csv'), sources)
+    if observed:
+        table(z, entry(folder + 'teacher/预备级观察记录.csv'), observations)
     if page_pairs is not None:
         table(z, entry(folder + 'teacher/同页选练.csv'), pages)
         table(z, entry(folder + 'teacher/同页课标.csv'), standards)
@@ -358,6 +366,13 @@ def build(output, commit=None, *, include_pages=False):
     entries = curriculum_entries() if include_pages else None
     data = materials(groups, page_pairs)
     activities = {t['topic']: t for t in read('practice/english-preparatory-topics.json')}
+    cues = read('practice/english-preparatory-cues.json')
+    if len(cues) != len(activities) or {c['topic'] for c in cues} != activities.keys():
+        raise ValueError('Expected one initial observation per preparatory activity')
+    for cue in cues:
+        if not cue['cue'].strip() or not cue['first_look'].strip():
+            raise ValueError(f"Missing initial observation for {cue['topic']}")
+        activities[cue['topic']].update(cue=cue['cue'], first_look=cue['first_look'])
     summary = [['年级', '学科', '知识点', '去重题数', '配图', '录音', '课堂观察']]
     with output.open('xb') as stream:
         try:
@@ -385,7 +400,8 @@ def build(output, commit=None, *, include_pages=False):
                     '不限教材时选“普通基础题”和“普通迁移题”两列。相同题号只收录一次。\n' + pages_note +
                     '三至九年级英语课堂活动按编号查教师参考。课标登记题号供另行选练，课堂任务接受等义表达。\n'
                     '六年级英语另有原创任务与教师参考。两类活动均独立于教材原页题和题量统计。\n'
-                    '一年级数学和三至九年级英语另附关联练习。听辨任务请教师按参考表朗读。活动按编号查阅，不计入诊断题数。\n'
+                    '一至三年级数学和三至九年级英语另附关联练习。听辨任务请教师按参考表朗读。活动按编号查阅，不计入诊断题数。\n'
+                    '一、二年级英语请先读预备级观察记录中的首次用语，记录第一次观察，再变换情境复查。记录实际表现和提示，未观察到的项目留空。\n'
                     '跨科箭头表示查阅顺序。预备级英语需另做课堂活动，课前作答不能代替课堂观察。\n'
                 ).encode('utf-8-sig'))
         except BaseException:

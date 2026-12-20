@@ -1,5 +1,7 @@
 # 体育与健康课程标准对照
 
+[沪教五四制 10 册选练](../textbooks/physical-education-r691.md)补齐 54 个知识点的 108 道题。教学年级按教师用书前言、所在单元和学生用书册次确定，保留观察与安全提示。
+
 沪教五四制教师用书增加[球类 26 组](../textbooks/physical-education-shanghai-ball.md)和[民族民间传统体育 12 组](../textbooks/physical-education-shanghai-traditional.md)。按册内单元选教学年级。观察表和纸笔题分别记录。
 
 [沪教五四制羽毛球与网球](../textbooks/physical-education-shanghai-racket.md)补入 12 组教师用书原页练习。选练年级按教师用书列出，动作表现由教师现场观察。
@@ -65,7 +67,7 @@
 
 新增 66 个知识点、132 道诊断题及 76 条关联，其中 10 条跨学科。数学比例尺与地理等高线用于定向路线，物理接触条件用于轮滑复测，劳动交接与历史节庆考证用于舞龙，信息科技用于审查共享的观察片段。建议按四、六、九年级和项目单元检索。实作、体能测评、合作、赛事次数及实际锻炼由教师使用现场观察和真实记录核验。[专项课堂取证](../practice/physical-education.md#中华传统体育与新兴体育的专项取证)
 
-义务教育体育与健康有 795 项课标原页对照，直接引用 349 个不同知识点和 920 道不同的诊断题。义务教育学科收录 387 个知识点和 1,269 道诊断题。六类专项的总体栏和原书列举项目已对照。沪教版五四学制学生用书的一至八年级、分项目教师用书及华东师大版九年级可按版本和册次检索。[五四学制学生用书](../textbooks/physical-education-five-four.md) · [教师用书](../textbooks/physical-education-five-four-teachers.md)
+义务教育体育与健康有 795 项课标原页对照，直接引用 361 个不同知识点和 1,028 道不同的诊断题。义务教育学科收录 387 个知识点和 1,377 道诊断题。六类专项的总体栏和原书列举项目已对照。沪教版五四学制学生用书的一至八年级、分项目教师用书及华东师大版九年级可按版本和册次检索。[五四学制学生用书](../textbooks/physical-education-five-four.md) · [教师用书](../textbooks/physical-education-five-four-teachers.md)
 
 ## 普通高中必修必学
 

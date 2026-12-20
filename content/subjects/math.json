@@ -198071,7 +198071,7 @@
           "band": "小学",
           "unit": "三年级下册 · 整数乘除法、图形、关系与数据",
           "chapter": "编者寄语 · 编者寄语（文件第3页） · 检查圈出的每组是否同样多",
-          "location": "编者寄语，原件无印刷页码（PDF 文件第 3 页）。编者用不同圈法点数成排的苹果并提出估重问题",
+          "location": "编者寄语，原件无印刷页码（PDF 文件第 3 页）。编者用不同圈法点数成排的草莓并提出估重问题",
           "reference": "https://jks-ai.bdfz.net/pdf/83ac3d84-ba3a-4672-ac43-09dbc81c4769#page=3",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=83ac3d84-ba3a-4672-ac43-09dbc81c4769&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -340342,6 +340342,588 @@
       "unlocks": "math.use-nearby-allowed-sums-to-spot-an-impossible-teen-addition-record",
       "strength": "helpful",
       "reason": "检查一个和能否出现时，先用两边允许取的最大数相加，再把得数和目标比较。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-team-measure",
+      "unlocks": "math.add-adjacent-segments",
+      "strength": "helpful",
+      "reason": "把前一段的终点接作后一段的起点，合起来的长度才没有遗漏或重复。"
+    },
+    {
+      "prerequisite": "math.pep2b-pack-count",
+      "unlocks": "math.addition-regroup-ten",
+      "strength": "helpful",
+      "reason": "散张满十张封成一包，正好能看见个位满十后十位多一的原因。"
+    },
+    {
+      "prerequisite": "math.pep1a-bounded-card",
+      "unlocks": "math.arrange-given-digits-to-make-the-largest-or-smallest-legal-whole-number",
+      "strength": "helpful",
+      "reason": "先排除不符合条件的卡，再决定哪张放在最高位，可以避免把零放在最前面。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-shaped-loop",
+      "unlocks": "math.bnu-two-lower-frame-change",
+      "strength": "helpful",
+      "reason": "围框材料的长度不变，拉斜后仍可逐边核查，角却可能改变。"
+    },
+    {
+      "prerequisite": "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram",
+      "unlocks": "math.bnu-two-lower-stride-total",
+      "strength": "helpful",
+      "reason": "估测前要说清从哪里走到哪里算一步，免得把步数和脚印个数混在一起。"
+    },
+    {
+      "prerequisite": "math.length-unit-same-place-different-object",
+      "unlocks": "math.bnu-two-upper-common-unit",
+      "strength": "helpful",
+      "reason": "同一个长度用米或厘米表示时，数值会改变，核对报告要先看清单位。"
+    },
+    {
+      "prerequisite": "chinese.east-west-character-match",
+      "unlocks": "math.bnu-two-upper-orient-map",
+      "strength": "helpful",
+      "reason": "读清东和西两个方位字，再对照地图的指向箭头，可发现把左右当东西的错误。"
+    },
+    {
+      "prerequisite": "math.select-repeat-addition-at-shop",
+      "unlocks": "math.build-four-fact-by-doubling-pairs",
+      "strength": "helpful",
+      "reason": "把相同加数先两个一组，能看清两个小组里的和也相同。"
+    },
+    {
+      "prerequisite": "chinese.a-sunday-in-the-diary",
+      "unlocks": "math.calendar-step-same-weekday",
+      "strength": "helpful",
+      "reason": "日记里写的星期可以在日历上找到。同一列每隔七天又是这一天。"
+    },
+    {
+      "prerequisite": "math.select-body-span-for-purpose",
+      "unlocks": "math.calibrate-a-body-based-length-unit-before-estimating-another-object",
+      "strength": "helpful",
+      "reason": "选一拃还是一步，要考虑被量的东西有多长，还要先量出自己所选的单位。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-board-rule",
+      "unlocks": "math.carry-symbol-value-across-equations",
+      "strength": "helpful",
+      "reason": "先求出一个格子所代表的值，再把它带到下一格，同一记号要始终表示同一个数。"
+    },
+    {
+      "prerequisite": "math.pep2b-round-sum",
+      "unlocks": "math.check-the-reasonableness-of-a-large-integer-difference-with-nearby-landmarks",
+      "strength": "helpful",
+      "reason": "把接近整百的两个数都看成几个百，可粗查结果有没有多写一位或少写一位。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-round-score",
+      "unlocks": "math.choose-the-least-available-score-that-strictly-overtakes-a-leader",
+      "strength": "helpful",
+      "reason": "先合计每人已有得分，再检查新分数能带来领先还是只能追平。"
+    },
+    {
+      "prerequisite": "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates",
+      "unlocks": "math.combine-two-whole-container-sizes-for-an-exact-total",
+      "strength": "helpful",
+      "reason": "按一种盒子的数量逐一试，再核对剩下的物品能否恰好装满另一种盒子。"
+    },
+    {
+      "prerequisite": "math.match-same-product-different-facts",
+      "unlocks": "math.compare-companion-quotients",
+      "strength": "helpful",
+      "reason": "积相同时，两个乘数都能当除数。要先认准选的是哪一句口诀。"
+    },
+    {
+      "prerequisite": "math.category-switch-criterion-same-set",
+      "unlocks": "math.compare-equal-small-products-by-regrouping-pairs-of-columns",
+      "strength": "helpful",
+      "reason": "变换分组方法以后可重数总量，核对有没有少算或重复。"
+    },
+    {
+      "prerequisite": "math.order-fact-cards-by-factor",
+      "unlocks": "math.count-extra-swapped-facts",
+      "strength": "helpful",
+      "reason": "补口诀卡时同时看两个乘数。交换后还是同一个算式的只留一张。"
+    },
+    {
+      "prerequisite": "math.primary-route-follow-reverse-directions",
+      "unlocks": "math.count-gaps-in-step-markers",
+      "strength": "helpful",
+      "reason": "沿指定方向走时，起点是出发的位置，数完一段才到下一个标记。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-coin-tens",
+      "unlocks": "math.currency-denominations-equivalent-exchange",
+      "strength": "helpful",
+      "reason": "先把散分凑成角，再把整角凑成元，每换一次都要保持总金额。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-division-label",
+      "unlocks": "math.distinguish-terms-by-story",
+      "strength": "helpful",
+      "reason": "看清每个数所带的单位，才能分清东西的总数、平均分成的份数和每份的数量。"
+    },
+    {
+      "prerequisite": "math.decide-total-by-row-meaning",
+      "unlocks": "math.grow-seven-table-by-a-row",
+      "strength": "helpful",
+      "reason": "先确认每排都同样多，才能用缺少的排数算还差多少块。"
+    },
+    {
+      "prerequisite": "math.equal-groups-multiplication",
+      "unlocks": "math.identify-square-product-duplicate",
+      "strength": "helpful",
+      "reason": "正方形阵列横着分和竖着分，每组数量和组数都相等。"
+    },
+    {
+      "prerequisite": "math.pep2b-remainder-return",
+      "unlocks": "math.infer-possible-divisors-from-a-total-and-its-remainder",
+      "strength": "helpful",
+      "reason": "先拿走剩余部分，才能用完整组的总数反推份数。最后还要检验余数是否合适。"
+    },
+    {
+      "prerequisite": "math.read-division-in-objects",
+      "unlocks": "math.pair-row-and-column-divisions",
+      "strength": "helpful",
+      "reason": "同一批物品可以沿行或列圈组。每次都要按圈法说清除数表示什么。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-tab-count",
+      "unlocks": "math.pep2b-bridge-ten",
+      "strength": "helpful",
+      "reason": "整百边界前后仍按同样的步长数，跨整千时也要保持步长。"
+    },
+    {
+      "prerequisite": "math.pep2b-near-thousand",
+      "unlocks": "math.pep2b-close-hundred",
+      "strength": "helpful",
+      "reason": "判断接近哪一个整千数和整百数都可以先找左右邻居，再比较两段距离。"
+    },
+    {
+      "prerequisite": "math.abacus-beads-active-rod-value",
+      "unlocks": "math.pep2b-dot-table",
+      "strength": "helpful",
+      "reason": "点数相同，所在的栏不同，表示的数值也不同，和算珠所在的档一样。"
+    },
+    {
+      "prerequisite": "math.pep2b-pack-count",
+      "unlocks": "math.pep2b-place-order",
+      "strength": "helpful",
+      "reason": "把十张合一包、十包合一盒的办法再用下去，可以读清相邻计数单位的关系。"
+    },
+    {
+      "prerequisite": "civics.use-one-shared-cue-to-coordinate-a-class-start",
+      "unlocks": "math.pep2b-timer-check",
+      "strength": "helpful",
+      "reason": "只有起止信号一致，两组记录的变化量才适合放在一起比较。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-last-group",
+      "unlocks": "math.pep2b-trial-product",
+      "strength": "helpful",
+      "reason": "先用相邻两句口诀夹住总数，就能说明为什么所选的商已经最大。"
+    },
+    {
+      "prerequisite": "math.abacus-beads-active-rod-value",
+      "unlocks": "math.place-value-alignment-in-integer-columns",
+      "strength": "helpful",
+      "reason": "从最右边的个位开始对档，和把不同位数的整数放进同一张数位表一样。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-ages",
+      "unlocks": "math.recompute-an-age-multiple-when-both-ages-change",
+      "strength": "helpful",
+      "reason": "两人同时长大时，年龄差不变，但比较几倍要用变化后的小年龄重新计算。"
+    },
+    {
+      "prerequisite": "math.order-fact-cards-by-factor",
+      "unlocks": "math.recover-missing-factor-swap",
+      "strength": "helpful",
+      "reason": "以同一个乘数整理的口诀卡能同时帮助填写乘号左边或右边的空格。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-division-label",
+      "unlocks": "math.recover-quotient-with-spoken-fact",
+      "strength": "helpful",
+      "reason": "把乘法口诀用在除法里时，先在口诀里找总数和已经知道的那个乘数。"
+    },
+    {
+      "prerequisite": "math.order-fact-cards-by-factor",
+      "unlocks": "math.restore-a-multiplication-table-fragment-from-neighboring-product-differences",
+      "strength": "helpful",
+      "reason": "同一行按次序放口诀卡，每向后一格就多出一份。"
+    },
+    {
+      "prerequisite": "math.pep2b-counter-pattern",
+      "unlocks": "math.reverse-two-place-value-copy-errors-in-an-addition-total",
+      "strength": "helpful",
+      "reason": "计数器上同一颗珠在不同数位上表示的数不同，可用两次读数的差纠正结果。"
+    },
+    {
+      "prerequisite": "math.pep2b-table-sum",
+      "unlocks": "math.sh54-2a-combine-vehicles-then-subtract-category",
+      "strength": "helpful",
+      "reason": "先按行合并两个来源的总量，再去掉已知部分，能避免漏掉第二车。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-change-audit",
+      "unlocks": "math.sh54-2a-match-buyer-and-seller-ledgers",
+      "strength": "helpful",
+      "reason": "买方付出的净额和卖方收到的净额应相同，可用找零记录核对。"
+    },
+    {
+      "prerequisite": "math.pep1a-take-twice",
+      "unlocks": "math.sh54-2a-remove-two-batches",
+      "strength": "helpful",
+      "reason": "连续拿走两批要逐次更新剩下的数量，也可以先把两批合计再核对。"
+    },
+    {
+      "prerequisite": "chinese.match-a-paired-word-to-its-situation",
+      "unlocks": "math.sh54-2a-reverse-more-and-less",
+      "strength": "helpful",
+      "reason": "说清谁比谁多时，把对象对调就要把多换成少，实际相差的数量不变。"
+    },
+    {
+      "prerequisite": "math.subtraction-borrow-across-empty-tens",
+      "unlocks": "math.sh54-2a-subtract-tens-after-exchange",
+      "strength": "helpful",
+      "reason": "从十位借走一个十给个位后，计算十位时要按剩余的十来算。"
+    },
+    {
+      "prerequisite": "math.pep2b-sum-or-gap",
+      "unlocks": "math.sh54-2a-two-offsets-from-a-known-base",
+      "strength": "helpful",
+      "reason": "把两个数量分别和同一个基准比较，能分清一次要加而另一次要减。"
+    },
+    {
+      "prerequisite": "math.count-addends-not-plus-signs",
+      "unlocks": "math.sh54-2a-two-repeated-sums",
+      "strength": "helpful",
+      "reason": "用加法写乘法时，先数加数的个数，不能把加号个数当成份数。"
+    },
+    {
+      "prerequisite": "math.pep2b-digit-limit",
+      "unlocks": "math.sh54-2b-bracket-by-neighboring-tens",
+      "strength": "helpful",
+      "reason": "先看十位落在哪一段，再看个位，能判断这个数位于哪两个整十数之间。"
+    },
+    {
+      "prerequisite": "math.choose-operation-by-question",
+      "unlocks": "math.sh54-2b-divide-before-adding-or-subtracting",
+      "strength": "helpful",
+      "reason": "听清每人可以拿到几件，先用除法算出这一份，再与原有的数量合并。"
+    },
+    {
+      "prerequisite": "math.pep2b-middle-zeros",
+      "unlocks": "math.sh54-2b-rebuild-four-digits-from-values",
+      "strength": "helpful",
+      "reason": "读四位数时听到几百、几十，可以把对应数字放回它所在的数位。"
+    },
+    {
+      "prerequisite": "math.match-same-product-different-facts",
+      "unlocks": "math.single-division-from-square-fact",
+      "strength": "helpful",
+      "reason": "同一个积可能出现在多句口诀里。只用指定的一句，还要看两个乘数是否相同。"
+    },
+    {
+      "prerequisite": "math.one-symbol-one-count-pictograph",
+      "unlocks": "math.split-key-colours-by-group",
+      "strength": "helpful",
+      "reason": "每个琴键只记一次，按颜色分别记录后再把两类数量相加。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-pivot-turn",
+      "unlocks": "math.angle-size-opening-rays-length-irrelevant",
+      "strength": "helpful",
+      "reason": "固定活动角的顶点，两条边张开得越多，夹着的角越大。"
+    },
+    {
+      "prerequisite": "chinese.compare-advice-by-checking-whose-conditions-match-the-problem",
+      "unlocks": "math.apply-the-correct-group-specific-score-band-before-counting",
+      "strength": "helpful",
+      "reason": "先把要求中的适用对象和条件连起来读，再按各自的要求统计。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-shape-choice",
+      "unlocks": "math.bnu-three-lower-motion-sort",
+      "strength": "helpful",
+      "reason": "同一个装置的不同部件可能有不同运动，要看各自的位置和朝向怎样变化。"
+    },
+    {
+      "prerequisite": "chinese.locate-a-place-from-a-written-profile-and-one-map-clue",
+      "unlocks": "math.bnu-three-upper-between-cardinals",
+      "strength": "helpful",
+      "reason": "按地标说位置时要明确从哪里看，同时说明两个基本方向能定位斜向。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-height-near",
+      "unlocks": "math.bnu-three-upper-decimal-height",
+      "strength": "helpful",
+      "reason": "比较身高时要把米和厘米换成同一个单位，再对齐小数点。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-overlay-angle",
+      "unlocks": "math.bnu-three-upper-narrow-arms",
+      "strength": "helpful",
+      "reason": "顶点和一条边对齐后，另一条边的方向决定开口，画出的边可以长短不同。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-rectangle-record",
+      "unlocks": "math.bnu-three-upper-rectangle-grid",
+      "strength": "helpful",
+      "reason": "核对方格外框要数相邻格点之间的段数，画对边时也按相同的段数检查。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-clock-corners",
+      "unlocks": "math.bnu-three-upper-right-benchmark",
+      "strength": "helpful",
+      "reason": "钟面上两针的开口可用作参照，把动作图中的夹角与直角比较。"
+    },
+    {
+      "prerequisite": "math.read-length-in-decimetres-and-centimetres",
+      "unlocks": "math.bnu-three-upper-tenths-meter",
+      "strength": "helpful",
+      "reason": "每十厘米是一分米，一米可分成十个这样长的小段，每段就是 0.1 米。"
+    },
+    {
+      "prerequisite": "math.pep3b-choose-division",
+      "unlocks": "math.bracket-a-primary-division-result-with-nearby-divisible-tens",
+      "strength": "helpful",
+      "reason": "选两个容易平均分的数夹住总数，能先判断实际每份量的范围。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-zeros-place",
+      "unlocks": "math.carry-through-an-interior-zero-when-multiplying-by-one-digit",
+      "strength": "helpful",
+      "reason": "乘数中间的零要占位。该位乘出的零还要加上前一位送来的数。"
+    },
+    {
+      "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+      "unlocks": "math.check-that-a-shared-displacement-mark-justifies-equal-replacement",
+      "strength": "helpful",
+      "reason": "描述水线时要把参照容器和观察条件一起说清楚，才能判断两次是否等量。"
+    },
+    {
+      "prerequisite": "math.pep3a-product-map",
+      "unlocks": "math.count-trailing-zeros-in-an-integer-product-by-testing-the-nonzero-parts",
+      "strength": "helpful",
+      "reason": "把整十数看成几个十，先算有多少个十，能检查最后要写几个零。"
+    },
+    {
+      "prerequisite": "math.compare-direct-and-bent-paths",
+      "unlocks": "math.distance-two-points-shortest-straight-segment",
+      "strength": "helpful",
+      "reason": "比较直路和绕行的路时先固定两端，再把折线各段的长度合计。"
+    },
+    {
+      "prerequisite": "math.pep3b-unit-square",
+      "unlocks": "math.distinguish-surface-area-coverage-from-the-count-of-complete-tiles-that-fit",
+      "strength": "helpful",
+      "reason": "数小方格能比较总面积，放整块材料还要核对每一边分别能排下几块。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-wall-fence",
+      "unlocks": "math.distinguish-which-edges-become-boundary-when-a-perimeter-has-a-gate-or-an-unused-wall",
+      "strength": "helpful",
+      "reason": "借用墙面和留下门洞都会减少实际使用的围栏长度，各段只扣一次。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-overlay-angle",
+      "unlocks": "math.find-a-right-acute-or-obtuse-angle-by-overlaying-a-reference-corner",
+      "strength": "helpful",
+      "reason": "顶点重合、起边重合，再看另一条边落在直角的里面还是外面。"
+    },
+    {
+      "prerequisite": "math.pep3b-read-decimal",
+      "unlocks": "math.find-which-tenths-mark-is-permitted-between-two-measured-decimals",
+      "strength": "helpful",
+      "reason": "把小数逐位读清楚，才能按每小格代表的十分之一判断端点是否符合要求。"
+    },
+    {
+      "prerequisite": "math.pep3a-panel-grid",
+      "unlocks": "math.fraction-compare-shared-denominator-numerators",
+      "strength": "helpful",
+      "reason": "在同样大小的版面上用相同小格表示每份，可以直接比较所占的格数。"
+    },
+    {
+      "prerequisite": "math.join-different-unit-fractions-across-a-common-whole-fraction-wall",
+      "unlocks": "math.fraction-same-denominator-add-subtract-units",
+      "strength": "helpful",
+      "reason": "用同样大小的分数片拼一个整体，合起来的份数不能超过整份的份数。"
+    },
+    {
+      "prerequisite": "math.pep3a-compare-count",
+      "unlocks": "math.fraction-same-label-different-whole",
+      "strength": "helpful",
+      "reason": "同一个分数描述的是各自整体里的份数，判断实际数量还要看每份有多少。"
+    },
+    {
+      "prerequisite": "math.pep3a-equal-share",
+      "unlocks": "math.fraction-unit-compare-same-whole",
+      "strength": "helpful",
+      "reason": "先保证两次分的是同样大的整体且各份相等，再比较每次分出的一份。"
+    },
+    {
+      "prerequisite": "math.design-fixed-width-record-identifiers-that-distinguish-all-items-within-a-room",
+      "unlocks": "math.keep-an-assigned-student-id-stable-when-grade-level-changes",
+      "strength": "helpful",
+      "reason": "设计长期编号时要分清表示身份的字段和随位置、年份变化的字段。"
+    },
+    {
+      "prerequisite": "math.pep3a-join-dots",
+      "unlocks": "math.list-distinct-angles-from-labelled-rays-that-share-one-vertex",
+      "strength": "helpful",
+      "reason": "每次固定一条边，只和排在它后面的边配对，能避免把同一个角数两遍。"
+    },
+    {
+      "prerequisite": "math.mass-g-kg-tonne-choose-convert",
+      "unlocks": "math.bnu-three-lower-ton-ref",
+      "strength": "helpful",
+      "reason": "先把吨换成千克，再把千克换成克，能分清相邻质量单位各差多少倍。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-corner-photo",
+      "unlocks": "math.match-opposite-observer-views-by-reversing-left-and-right",
+      "strength": "helpful",
+      "reason": "从照片中两件物品的顺序能推测观察者站在哪边，换到对面要重新确定左右。"
+    },
+    {
+      "prerequisite": "math.pep3b-rectangle-perimeter",
+      "unlocks": "math.minimize-the-perimeter-of-an-array-with-a-fixed-number-of-square-units",
+      "strength": "helpful",
+      "reason": "同样数量的小正方形能排出不同的长和宽，比较外框时按两组对边分别合计。"
+    },
+    {
+      "prerequisite": "math.pep3b-decimal-price",
+      "unlocks": "math.one-decimal-add-subtract-regroup-tenths",
+      "strength": "helpful",
+      "reason": "角和元之间每满十换一，正好对应十分位与个位的进位和退位。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-board-rule",
+      "unlocks": "math.pep3a-order-compare",
+      "strength": "helpful",
+      "reason": "先按规则求出每个格子的值，才能决定两格之间应该放哪个比较符号。"
+    },
+    {
+      "prerequisite": "math.decide-total-by-row-meaning",
+      "unlocks": "math.pep3a-partition-choice",
+      "strength": "helpful",
+      "reason": "逐排核对物品的数量，可以发现总数相同的两幅图中哪幅真正表示了平均分。"
+    },
+    {
+      "prerequisite": "math.pep3a-two-days",
+      "unlocks": "math.pep3a-regroup",
+      "strength": "helpful",
+      "reason": "一次减去两项的和，要先用括号标出合起来减的两项。去掉括号可能改变第二项的作用。"
+    },
+    {
+      "prerequisite": "math.frequency-table-category",
+      "unlocks": "math.pep3b-only-one",
+      "strength": "helpful",
+      "reason": "把人分成互不重复的几类后，每个人只记一次，才能得到实际人数。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-quotient-start",
+      "unlocks": "math.pep3b-operation-direction",
+      "strength": "helpful",
+      "reason": "除法先看高位够不够分，加减法从个位起算以便处理进位和退位。"
+    },
+    {
+      "prerequisite": "math.pep3b-compare-rate",
+      "unlocks": "math.pep3b-road-constant",
+      "strength": "helpful",
+      "reason": "用相同的一小时来比较路程，能看出走同一段路时谁平均每小时走得远。"
+    },
+    {
+      "prerequisite": "math.equal-groups-multiplication",
+      "unlocks": "math.pep3b-row-count",
+      "strength": "helpful",
+      "reason": "当每一行人数相同，既可以把一个方阵看成一份，也可以把每一行看成一份。"
+    },
+    {
+      "prerequisite": "math.pep3b-unit-square",
+      "unlocks": "math.pep3b-square-grid",
+      "strength": "helpful",
+      "reason": "数正方形里的小格时，横向一排的格数和纵向的排数相同。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-patch-net",
+      "unlocks": "math.pep3b-translate",
+      "strength": "helpful",
+      "reason": "拼图只平移时，每一个角都应沿同一方向移动同样的距离。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-rectangle-record",
+      "unlocks": "math.pep3b-two-measures",
+      "strength": "helpful",
+      "reason": "数外圈的线段得到周长，数内部铺满的方格得到面积，使用的单位不同。"
+    },
+    {
+      "prerequisite": "math.pep3a-fraction-name",
+      "unlocks": "math.reconcile-equal-parts-with-a-change-in-grouping-of-one-whole",
+      "strength": "helpful",
+      "reason": "读分数先认分母，它说明整体被平均分成多少份。再次等分会改变一小份的大小。"
+    },
+    {
+      "prerequisite": "math.pep3a-ticket-rate",
+      "unlocks": "math.sh54-3a-add-personal-cost-and-shared-fee",
+      "strength": "helpful",
+      "reason": "先区分每个人自己的花费和全组共同的花费，再把应由每个人承担的部分相加。"
+    },
+    {
+      "prerequisite": "math.sh54-3a-classify-triangles-from-angle-counts",
+      "unlocks": "math.sh54-3a-judge-a-triangle-from-partial-evidence",
+      "strength": "helpful",
+      "reason": "看见一个直角或钝角就能判断三角形的类别，只看见锐角还要核查其余角。"
+    },
+    {
+      "prerequisite": "math.pep3a-product-map",
+      "unlocks": "math.sh54-3a-multiply-a-count-of-hundreds",
+      "strength": "helpful",
+      "reason": "把整百数看成几个百参与乘法，先算百的个数，再按实际数位写结果。"
+    },
+    {
+      "prerequisite": "math.pep3a-align-product",
+      "unlocks": "math.sh54-3a-place-one-digit-under-ones",
+      "strength": "helpful",
+      "reason": "交换乘数不改变积，写竖式时可以让一位数写在下方并对齐个位。"
+    },
+    {
+      "prerequisite": "math.pep3a-table-parts",
+      "unlocks": "math.sh54-3a-retain-the-uncomputed-part",
+      "strength": "helpful",
+      "reason": "当一整段算式是表格里的一个加数时，要先算完这一段，并保留另一个加数。"
+    },
+    {
+      "prerequisite": "math.pep3a-split-mouth",
+      "unlocks": "math.sh54-3a-sum-three-partial-products",
+      "strength": "helpful",
+      "reason": "先按整十和个位拆开两位数，推广到三位数时再加入整百的一部分。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-ones-carry",
+      "unlocks": "math.sh54-3a-trace-a-missing-or-repeated-carry",
+      "strength": "helpful",
+      "reason": "进位数的单位是高一位的计数单位。核对乘法时要查它有没有加、是否只加了一次。"
+    },
+    {
+      "prerequisite": "math.pep3b-unit-square",
+      "unlocks": "math.split-or-complete-a-composite-rectangular-region-to-account-for-all-its-area",
+      "strength": "helpful",
+      "reason": "把组合图补成矩形后，用相同的面积单位数出补入的格子，再从总格数中扣掉。"
+    },
+    {
+      "prerequisite": "math.pep3a-unfold-face",
+      "unlocks": "math.track-face-adjacency-when-opening-and-refolding-a-box",
+      "strength": "helpful",
+      "reason": "纸盒展开后仍相连的面沿保留下来的棱翻折，剪开的棱要等合拢时重新对上。"
+    },
+    {
+      "prerequisite": "math.pep3a-zero-groups",
+      "unlocks": "math.use-the-inverse-product-to-explain-zero-dividend-and-impossible-zero-divisor",
+      "strength": "helpful",
+      "reason": "把每份都是零的情形写成乘法，可以检验零除以非零数的结果，也能说明不能用零作除数。"
     }
   ],
   "questions": [
