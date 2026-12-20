@@ -340924,6 +340924,1734 @@
       "unlocks": "math.use-the-inverse-product-to-explain-zero-dividend-and-impossible-zero-divisor",
       "strength": "helpful",
       "reason": "把每份都是零的情形写成乘法，可以检验零除以非零数的结果，也能说明不能用零作除数。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-wall-fence",
+      "unlocks": "math.apply-count-per-square-metre-to-rectangles",
+      "strength": "helpful",
+      "reason": "先认出哪条边已经有墙，围栏才不会多算，种植面积仍要算整块地。"
+    },
+    {
+      "prerequisite": "math.pep3b-decimal-price",
+      "unlocks": "math.bnu-four-lower-divide-strip",
+      "strength": "helpful",
+      "reason": "元、角、分的关系能帮助判断价格线上一小格表示零点几元。"
+    },
+    {
+      "prerequisite": "english.ask-and-report-height-with-unit",
+      "unlocks": "math.bnu-four-lower-first-difference",
+      "strength": "helpful",
+      "reason": "问清身高并保留单位，才能把测量记录放在同一数位上比较。"
+    },
+    {
+      "prerequisite": "math.infer-view-ambiguity-request-second-view",
+      "unlocks": "math.bnu-four-lower-footprint-top",
+      "strength": "helpful",
+      "reason": "从上面看到的是每一堆占的位置，单凭这个轮廓无法知道每堆有多高。"
+    },
+    {
+      "prerequisite": "math.jj4a-pa-common-border",
+      "unlocks": "math.bnu-four-upper-area-law",
+      "strength": "helpful",
+      "reason": "拼纸时先找重合的整条边，既能核对外圈减少的长度，也能认出面积算式中相同的因数。"
+    },
+    {
+      "prerequisite": "math.repeating-pattern-smallest-whole-block",
+      "unlocks": "math.bnu-four-upper-beat-repeat",
+      "strength": "helpful",
+      "reason": "找出从头到尾反复出现的一小节，就能按节数分别统计两种节拍。"
+    },
+    {
+      "prerequisite": "english.number-words-seat-row-check",
+      "unlocks": "math.bnu-four-upper-code-prefix",
+      "strength": "helpful",
+      "reason": "英文座位卡上的排号和座号各有位置，分开记录才不会把同号座位混在一起。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-common-stop",
+      "unlocks": "math.bnu-four-upper-meeting-rate",
+      "strength": "helpful",
+      "reason": "相向走时两段路程在相遇处接起来，每分钟走的两段也可合成一段。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-desk-block",
+      "unlocks": "math.bnu-four-upper-overlap-view",
+      "strength": "helpful",
+      "reason": "检查遮挡时要顺着眼睛到目标的直线看，不能只看中间有没有物体。"
+    },
+    {
+      "prerequisite": "math.equal-groups-multiplication",
+      "unlocks": "math.bnu-four-upper-swap-array",
+      "strength": "helpful",
+      "reason": "同一方阵按行分组或按列分组，每组人数和组数互换，总人数不变。"
+    },
+    {
+      "prerequisite": "english.pep-four-upper-original-season-poll",
+      "unlocks": "math.bnu-four-upper-table-bars",
+      "strength": "helpful",
+      "reason": "用英语说完整季节调查结果时，要把人数和季节对准，画图时还要把人数换成格数。"
+    },
+    {
+      "prerequisite": "math.match-same-product-different-facts",
+      "unlocks": "math.bnu-four-upper-tile-product",
+      "strength": "helpful",
+      "reason": "找出积相同的两句口诀，就能改变每行个数而保留图案总数。"
+    },
+    {
+      "prerequisite": "math.jj4a-poly-arc",
+      "unlocks": "math.choose-a-circle-center-from-three-points-by-testing-two-distances",
+      "strength": "helpful",
+      "reason": "圆规开口不变时，两个圆弧的交点到两处圆心的距离都等于这个开口。"
+    },
+    {
+      "prerequisite": "math.scaled-pictograph-use-key-interval",
+      "unlocks": "math.choose-a-grid-step-that-fits-the-largest-bar-with-exact-grid-tops",
+      "strength": "helpful",
+      "reason": "知道一格代表多少，才能把图例里的实际数量换回格数并检查图纸是否放得下。"
+    },
+    {
+      "prerequisite": "chinese.choose-medium-for-observation-evidence",
+      "unlocks": "math.choose-between-length-and-area-methods",
+      "strength": "helpful",
+      "reason": "向同伴介绍一块展板时，画外边线和画方格分别能说明不同的测量问题。"
+    },
+    {
+      "prerequisite": "math.pep3a-name-segments",
+      "unlocks": "math.classify-a-radius-and-diameter-by-their-endpoints-and-center",
+      "strength": "helpful",
+      "reason": "先按端点把线段名称写全，再看端点和圆心的位置，就能区分半径与直径。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-parallel-pair",
+      "unlocks": "math.classify-right-and-isosceles-trapezoids-by-their-legs-and-base-angles",
+      "strength": "helpful",
+      "reason": "先排除两组对边都平行的图形，再在梯形中核对腰和直角。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-team-measure",
+      "unlocks": "math.compare-a-triangle-perimeter-with-a-segment-by-joining-side-copies",
+      "strength": "helpful",
+      "reason": "把前一段的终点接作后一段的起点，可以在直线上量出三条边的总长。"
+    },
+    {
+      "prerequisite": "math.trace-new-boundary-around-square-notch",
+      "unlocks": "math.compare-corner-cut-and-edge-notch",
+      "strength": "helpful",
+      "reason": "比较剪口前后，先划掉消失的边，再描出新边，能分清角上和边中间的不同。"
+    },
+    {
+      "prerequisite": "math.pep3a-panel-grid",
+      "unlocks": "math.compare-counts-with-different-unit-tiles",
+      "strength": "helpful",
+      "reason": "同一版面上的方格大小改变后，格数会变，各栏占整版的份额仍可核对。"
+    },
+    {
+      "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+      "unlocks": "math.compare-decimetre-tile-and-card",
+      "strength": "helpful",
+      "reason": "介绍两块不同大小的纸片时，把测量对象和面积单位都交代清楚，读者才能复核差值。"
+    },
+    {
+      "prerequisite": "math.keep-outbound-distance-fixed-when-inferring-a-return-speed-from-shorter-time",
+      "unlocks": "math.compare-two-schedules-for-same-distance",
+      "strength": "helpful",
+      "reason": "原路返回时两趟路程相同，可以分别算出每小时行程，检验用时和快慢的关系。"
+    },
+    {
+      "prerequisite": "chinese.keep-a-short-observation-time-and-its-count-together",
+      "unlocks": "math.compare-unequal-time-walks-per-minute",
+      "strength": "helpful",
+      "reason": "把一段时间的记录整理成每分钟做了多少，能让不同时长的走路记录直接比较。"
+    },
+    {
+      "prerequisite": "math.pep3b-unit-square",
+      "unlocks": "math.convert-area-units",
+      "strength": "helpful",
+      "reason": "把每条边都等分成十段，就能看清相邻面积单位为什么要按一百来换。"
+    },
+    {
+      "prerequisite": "math.pep3a-clock-parts",
+      "unlocks": "math.convert-equal-sectors-of-a-full-turn-into-degrees",
+      "strength": "helpful",
+      "reason": "分针绕钟面一圈经过12个大格，每格既是一小时的十二分之一，也是一周转角的十二分之一。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-metre-extra",
+      "unlocks": "math.convert-mixed-metric-measures-by-separating-whole-and-part",
+      "strength": "helpful",
+      "reason": "先把整米段和不足一米的部分分开，零头转成小数时才不会错位。"
+    },
+    {
+      "prerequisite": "math.join-each-dot-pair-once",
+      "unlocks": "math.count-segments-rays-and-lines-with-the-same-marked-points",
+      "strength": "helpful",
+      "reason": "按两个点一组列出所有线段后，可检查换端点或改变延伸方向会不会得到新的图形。"
+    },
+    {
+      "prerequisite": "chinese.retain-the-scope-of-an-approximation-and-a-guess-when-summarizing-an-observation-text",
+      "unlocks": "math.count-square-metre-patches-on-a-surface",
+      "strength": "helpful",
+      "reason": "用方框目测整块地面时，每行个数可能只是估计，转述结果应保留估计语气。"
+    },
+    {
+      "prerequisite": "math.identify-place-by-counting-from-units",
+      "unlocks": "math.count-ten-millions-into-hundred-million",
+      "strength": "helpful",
+      "reason": "从靠近整万处向上数，逐位观察进位，就能看出跨到一亿时各级怎样一起变化。"
+    },
+    {
+      "prerequisite": "math.pep4a-dictated",
+      "unlocks": "math.decide-which-zero-blocks-are-spoken-in-a-large-integer",
+      "strength": "helpful",
+      "reason": "听读大数时将个级补齐四位，再对照读音，可以找出写出来却不逐个读的零。"
+    },
+    {
+      "prerequisite": "civics.line-up-the-same-field-and-unit-in-product-label-comparisons",
+      "unlocks": "math.decimal-comparison-first-differing-place",
+      "strength": "helpful",
+      "reason": "商品标签要先找同一栏、同一单位，再按小数的数位比较。"
+    },
+    {
+      "prerequisite": "math.keep-the-number-of-set-meals-fixed-while-testing-single-replacements-against-budget",
+      "unlocks": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+      "strength": "helpful",
+      "reason": "先保持套餐份数不变，每换一份多花的钱就是还原两类份数的依据。"
+    },
+    {
+      "prerequisite": "math.pep2b-digit-limit",
+      "unlocks": "math.distinguish-a-digit-limit-from-the-absence-of-a-largest-natural-number",
+      "strength": "helpful",
+      "reason": "一个固定位数有上界，在这个上界添1会多出一位，便能检验自然数是否有上界。"
+    },
+    {
+      "prerequisite": "math.pep3b-same-side",
+      "unlocks": "math.distinguish-linear-and-square-unit-steps",
+      "strength": "helpful",
+      "reason": "正方形的边长只量一条边，计算面积时要把两个方向的长度相乘，换单位的次数也不同。"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-repeat-digit",
+      "unlocks": "math.distinguish-place-value-radix-from-four-place-group-size",
+      "strength": "helpful",
+      "reason": "观察同一数字在不同数位上的值，可以比较向左移一位和向左移一整级的区别。"
+    },
+    {
+      "prerequisite": "math.pep3b-verify-residue",
+      "unlocks": "math.division-remainder-scaling-justify-back",
+      "strength": "helpful",
+      "reason": "把商乘回原除数再添余数，可以检查缩小后的余数有没有换回原单位。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-shift-divide",
+      "unlocks": "math.division-scale-both-integers-invariant",
+      "strength": "helpful",
+      "reason": "同时换用相同包装单位表示总量和每份量，完整份数保持不变。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-overlay-angle",
+      "unlocks": "math.draw-angle-mark-terminal-ray",
+      "strength": "helpful",
+      "reason": "先让顶点和起边重合，才能从正确方向找角度，检查另一条边的位置。"
+    },
+    {
+      "prerequisite": "math.pep4b-fixed",
+      "unlocks": "math.estimate-decimal-sum-or-difference-with-one-sided-tenths-bounds",
+      "strength": "helpful",
+      "reason": "在整十分数末尾补0，能让结果与上下两个相邻的整十分数逐位比较。"
+    },
+    {
+      "prerequisite": "english.pep-three-lower-distinct-sell-two",
+      "unlocks": "math.fill-inverse-multiplication-table",
+      "strength": "helpful",
+      "reason": "根据英文交易记录辨认件数与单价，能确定表中该用乘法求总价还是用除法求件数。"
+    },
+    {
+      "prerequisite": "english.colour-sort-pictograph-in-english",
+      "unlocks": "math.find-several-equal-groups-from-a-total-and-a-fraction",
+      "strength": "helpful",
+      "reason": "先按颜色分成几组，再把算出来的实际数量填进英语句子，分数和个数才不会混淆。"
+    },
+    {
+      "prerequisite": "chinese.five-four-four-upper-reading-total-note",
+      "unlocks": "math.find-when-a-series-first-leads-in-the-running-total",
+      "strength": "helpful",
+      "reason": "先分清当页数量和到本页为止的合计，才能找出累计名次第一次改变的月份。"
+    },
+    {
+      "prerequisite": "math.jj4a-fixed-total",
+      "unlocks": "math.hold-total-work-fixed-when-the-completion-time-changes",
+      "strength": "helpful",
+      "reason": "总任务不随天数变化，用原来的每天完成量乘天数，才能确定新计划每天应做多少。"
+    },
+    {
+      "prerequisite": "math.pep4b-explain",
+      "unlocks": "math.identify-an-operation-law-in-a-letter-equality",
+      "strength": "helpful",
+      "reason": "从算式两边追踪每个数的位置和括号里的伙伴，可以识别字母等式表示的运算律。"
+    },
+    {
+      "prerequisite": "chinese.letter-note-provide-missing-reader-detail",
+      "unlocks": "math.identify-missing-trip-cost-input",
+      "strength": "helpful",
+      "reason": "把询价短信中缺少的人数、单价和乘车次数找齐，才可以写出旅行费用算式。"
+    },
+    {
+      "prerequisite": "math.recover-screen-width-from-area",
+      "unlocks": "math.infer-an-unchanged-rectangle-side-from-the-area-of-an-added-or-removed-strip",
+      "strength": "helpful",
+      "reason": "把裁下的条带单独看成长方形，已知它的面积和宽，就能反推出整块布不变的那条边。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-seat-limit",
+      "unlocks": "math.infer-rider-count-from-two-fleet-plans-only-when-the-full-seat-condition-is-known",
+      "strength": "helpful",
+      "reason": "座位总数只有在全部坐满时才等于总人数，两份方案中的空位都要查清。"
+    },
+    {
+      "prerequisite": "math.regroup-international-thousands-into-wan-and-yi-without-changing-digits",
+      "unlocks": "math.jj4a-bn-empty-level",
+      "strength": "helpful",
+      "reason": "把三位一组的写法改按四位分级，空着的万级就容易看清。"
+    },
+    {
+      "prerequisite": "civics.compare-life-before-and-after-by-a-common-measure",
+      "unlocks": "math.jj4a-bn-growth-check",
+      "strength": "helpful",
+      "reason": "比较生活条件变化时要保留同一地点和同一统计项目，随后才能比较数字的大小。"
+    },
+    {
+      "prerequisite": "math.correct-a-single-calculator-entry",
+      "unlocks": "math.jj4a-bn-input-check",
+      "strength": "helpful",
+      "reason": "核对按键时逐项对照原题与屏幕，可以区分按错数字和先后次序弄错。"
+    },
+    {
+      "prerequisite": "math.interpret-forest-size-in-ten-thousands",
+      "unlocks": "math.jj4a-bn-level-column",
+      "strength": "helpful",
+      "reason": "把统计中的整万部分还原成具体数量，就能比较同一个数字在万级与个级的值。"
+    },
+    {
+      "prerequisite": "civics.estimate-repeated-leftovers-with-conditions",
+      "unlocks": "math.jj4a-bn-million-time",
+      "strength": "helpful",
+      "reason": "估算许多次滴水要多久，必须写清频率固定和连续计时的条件。"
+    },
+    {
+      "prerequisite": "math.pep4a-highest",
+      "unlocks": "math.jj4a-bn-placeholders",
+      "strength": "helpful",
+      "reason": "先由读数确定最高位，再按两级填数，可以用总位数发现漏掉的占位零。"
+    },
+    {
+      "prerequisite": "math.find-rounding-band-for-visitor-count",
+      "unlocks": "math.jj4a-bn-round-window",
+      "strength": "helpful",
+      "reason": "找到刚好进到目标万数的最小整数和将要进到下一个万数前的最大整数，能确定整个范围。"
+    },
+    {
+      "prerequisite": "chinese.write-a-book-sorting-label-with-a-checkable-count",
+      "unlocks": "math.jj4a-bn-sort-register",
+      "strength": "helpful",
+      "reason": "图书标签把类别与数量配在一起，数量重新排序后仍要能看出每个数属于哪类书。"
+    },
+    {
+      "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+      "unlocks": "math.jj4a-compass",
+      "strength": "helpful",
+      "reason": "说明方位要交代朝向，方向盘上的北方改变位置后，其他方向也要一起转动。"
+    },
+    {
+      "prerequisite": "math.pep4a-time-total",
+      "unlocks": "math.jj4a-pa-common-height",
+      "strength": "helpful",
+      "reason": "用同样多的次数表示每份都有的部分，可以单独合计多出来的量，再平分。"
+    },
+    {
+      "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+      "unlocks": "math.jj4a-pa-drop-extremes",
+      "strength": "helpful",
+      "reason": "把评分规则写成有先后的步骤，遇到并列时就能明确划去几项、留下几项。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-rectangle-record",
+      "unlocks": "math.jj4a-pa-grid-edge",
+      "strength": "helpful",
+      "reason": "沿方格图核对外框时，要先认准每格边长，再把四条边全部换成实际长度。"
+    },
+    {
+      "prerequisite": "math.pep3b-group-limits",
+      "unlocks": "math.jj4a-pa-mean-member",
+      "strength": "helpful",
+      "reason": "一组人的总量可以求出平均数，却不能据此给每个人填入同一个记录。"
+    },
+    {
+      "prerequisite": "civics.compare-two-matched-practice-records-before-claiming-progress",
+      "unlocks": "math.jj4a-pa-rope-groups",
+      "strength": "helpful",
+      "reason": "先核实计时长度和有效次数的判定办法一致，再按人均次数比较不同人数的小组。"
+    },
+    {
+      "prerequisite": "math.classify-a-triangle-after-reconstructing-its-covered-angle",
+      "unlocks": "math.jj4a-poly-angle",
+      "strength": "helpful",
+      "reason": "补出被遮住的角后，才能找出最大角，图形朝向不会改变分类。"
+    },
+    {
+      "prerequisite": "english.colour-key-read-map-symbol",
+      "unlocks": "math.jj4a-poly-channel",
+      "strength": "helpful",
+      "reason": "先读懂截面图的英文颜色图例，才能用边上的标记找出平行关系。"
+    },
+    {
+      "prerequisite": "chinese.follow-a-character-through-specified-locations-on-a-story-map",
+      "unlocks": "math.jj4a-poly-detour",
+      "strength": "helpful",
+      "reason": "在故事路线图上标出经过的地点，能分清直达的一段和绕行的两段。"
+    },
+    {
+      "prerequisite": "math.jj4a-pa-triangle-border",
+      "unlocks": "math.jj4a-poly-equal",
+      "strength": "helpful",
+      "reason": "从花边总长去掉底边用量，剩下的正是两条腰合用的长度。"
+    },
+    {
+      "prerequisite": "math.pep3b-mirror-line",
+      "unlocks": "math.jj4a-poly-fold",
+      "strength": "helpful",
+      "reason": "沿折痕检查两条边能否重合时，也能用重合的角判断两边夹出的角是否一样大。"
+    },
+    {
+      "prerequisite": "math.category-switch-criterion-same-set",
+      "unlocks": "math.jj4a-poly-groups",
+      "strength": "helpful",
+      "reason": "以平行对边的组数作唯一标准，可以把图形分进互不重叠的类别后核对总数。"
+    },
+    {
+      "prerequisite": "math.pep4a-counterexample",
+      "unlocks": "math.jj4a-poly-special",
+      "strength": "helpful",
+      "reason": "检验“正方形一定不能归到别类”时，只要找出一个同时满足两类条件的例子。"
+    },
+    {
+      "prerequisite": "math.plane-straight-lines-extend-before-classify",
+      "unlocks": "math.jj4a-poly-strip",
+      "strength": "helpful",
+      "reason": "同一平面内两条直边的垂直间隔若发生变化，延长后就会相交。"
+    },
+    {
+      "prerequisite": "english.jieli4-time-preserve-the-minute-place-when-reading-a-digital-clock-in-english",
+      "unlocks": "math.jj4a-remainder-clock",
+      "strength": "helpful",
+      "reason": "把数字钟的小时和分钟分开读，跨过整天后就能保留原时刻的分钟数再加余时。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-trial-fit",
+      "unlocks": "math.jj4a-round-up",
+      "strength": "helpful",
+      "reason": "用除数乘相邻两个试商，可以确定还够不够再分一份。"
+    },
+    {
+      "prerequisite": "math.pep3b-tens-divide",
+      "unlocks": "math.jj4a-tens-division",
+      "strength": "helpful",
+      "reason": "整十数换成几个十后，总量和每组量用的是同一个单位，可以直接用口诀。"
+    },
+    {
+      "prerequisite": "math.pep4b-rods",
+      "unlocks": "math.justify-an-equilateral-triangle-by-two-equal-radius-arcs",
+      "strength": "helpful",
+      "reason": "先检验两条较短边的和是否超过最长边，再看两道圆弧能否交出第三个顶点。"
+    },
+    {
+      "prerequisite": "math.replace-an-intermediate-result-with-its-producing-expression",
+      "unlocks": "math.keep-the-outer-operation-in-nested-brackets",
+      "strength": "helpful",
+      "reason": "中间数换回原算式时先辨认它参与了哪一步，化简时也要保留外面运算的对象。"
+    },
+    {
+      "prerequisite": "math.pep3b-rectangle-perimeter",
+      "unlocks": "math.list-factor-pairs-for-equal-area-grid-rectangles",
+      "strength": "helpful",
+      "reason": "用长和宽各算两次求周长，才能比较同样多的方格拼成的图形需要多长的围边。"
+    },
+    {
+      "prerequisite": "math.pep1a-bounded-card",
+      "unlocks": "math.maximize-a-number-while-controlling-how-many-zeros-are-read",
+      "strength": "helpful",
+      "reason": "按读零条件先筛掉不合格的数，再从最高位开始选较大的数字卡。"
+    },
+    {
+      "prerequisite": "math.combine-class-headcounts-with-unknown-row",
+      "unlocks": "math.mean-reconstruct-total-and-missing-entry",
+      "strength": "helpful",
+      "reason": "先求整组总数，再把表中已经有记录的部分合在一起，就能补回空格。"
+    },
+    {
+      "prerequisite": "math.compare-bent-cords-with-aligned-ends",
+      "unlocks": "math.measure-curved-outline-with-thread",
+      "strength": "helpful",
+      "reason": "曲边贴合完再把线理直，并对准尺的起点，量到的才是同一段长度。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-clue-box",
+      "unlocks": "math.optimize-a-digit-card-number-under-a-rounded-target",
+      "strength": "helpful",
+      "reason": "先用能否满足近似值来排除不可能的开头，再从留下的数里找最大数。"
+    },
+    {
+      "prerequisite": "math.pep3b-compare-rate",
+      "unlocks": "math.order-three-travellers-by-linking-an-equal-time-comparison-and-an-equal-distance-comparison",
+      "strength": "helpful",
+      "reason": "把两次比较都换到同样时长，再借两次都出现的对象把快慢关系接起来。"
+    },
+    {
+      "prerequisite": "math.group-large-counts-by-familiar-benchmarks",
+      "unlocks": "math.pep4a-big-units",
+      "strength": "helpful",
+      "reason": "把一亿看成一整批，批数逢十进一，就能用同一种单位说出十亿和百亿。"
+    },
+    {
+      "prerequisite": "math.jj4a-right-corner",
+      "unlocks": "math.pep4a-classify-shapes",
+      "strength": "helpful",
+      "reason": "四条边长度相等与四角都是直角是两个不同条件，须逐项核对。"
+    },
+    {
+      "prerequisite": "math.pep1b-zero-place",
+      "unlocks": "math.pep4a-constrained",
+      "strength": "helpful",
+      "reason": "数位上的0保留了空位，才能同时满足题目给出的位数和数字位置。"
+    },
+    {
+      "prerequisite": "math.check-two-equal-paper-parts-by-folding-or-rearranging",
+      "unlocks": "math.pep4a-crease",
+      "strength": "helpful",
+      "reason": "对折后两侧完全重合，说明折痕把原来的平角分成两个同样大的角。"
+    },
+    {
+      "prerequisite": "math.abacus-beads-active-rod-value",
+      "unlocks": "math.pep4a-digit-weight",
+      "strength": "helpful",
+      "reason": "算盘上相同的珠数放在不同数位档，表示的数值就会跟着数位变化。"
+    },
+    {
+      "prerequisite": "math.sequence-gap-count-vs-mark-count-endpoints",
+      "unlocks": "math.pep4a-equal-gaps",
+      "strength": "helpful",
+      "reason": "把两端也算在内，刻度线会比间隔多一条，等分总差时要用间隔数。"
+    },
+    {
+      "prerequisite": "math.jj4a-bn-counting-tools",
+      "unlocks": "math.pep4a-grade-chart",
+      "strength": "helpful",
+      "reason": "把算盘各档与数位对应，再按每四档一组整理，能发现标签缺口。"
+    },
+    {
+      "prerequisite": "civics.match-a-school-history-date-to-the-event-shown",
+      "unlocks": "math.pep4a-row-order",
+      "strength": "helpful",
+      "reason": "先将校史事件和年份一一配好，按数量排序时才不会错换事件所属年份。"
+    },
+    {
+      "prerequisite": "math.pep1b-hundred",
+      "unlocks": "math.pep4a-ten-wan",
+      "strength": "helpful",
+      "reason": "十个十换成一百的进位办法，同样适用于从万起的计数单位。"
+    },
+    {
+      "prerequisite": "math.axis-symmetry-criterion",
+      "unlocks": "math.pep4b-cuts",
+      "strength": "helpful",
+      "reason": "沿折痕展开时，一对对应点到折痕的垂直距离相等，可以据此恢复另一半轮廓。"
+    },
+    {
+      "prerequisite": "math.pair-small-collections-to-explain-the-alternation-of-odd-and-even",
+      "unlocks": "math.pep4b-endpairs",
+      "strength": "helpful",
+      "reason": "先看项数能否两两配完，再用首尾配对，就不会漏掉中间的一项。"
+    },
+    {
+      "prerequisite": "math.recognize-a-simple-polygon-by-a-closed-loop-of-straight-segments",
+      "unlocks": "math.pep4b-frame",
+      "strength": "helpful",
+      "reason": "辨认照片中的多边形要沿直边走回起点，才知道哪些线段真的围成了面。"
+    },
+    {
+      "prerequisite": "math.jj4a-tools",
+      "unlocks": "math.pep4b-height",
+      "strength": "helpful",
+      "reason": "确定要作的线与底边成直角后，才能选用三角尺的直角边来作高。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-coin-tens",
+      "unlocks": "math.pep4b-regroup-dec",
+      "strength": "helpful",
+      "reason": "把硬币凑成整元的办法可以用来找小数部分相加为1的两个加数。"
+    },
+    {
+      "prerequisite": "civics.explain-how-a-technology-changed-a-task",
+      "unlocks": "math.pep4b-speeds",
+      "strength": "helpful",
+      "reason": "比较两种设备完成同一任务时的快慢，要把相同时间内前进的距离换成同一种单位。"
+    },
+    {
+      "prerequisite": "math.translation-vector-grid",
+      "unlocks": "math.pep4b-staircase",
+      "strength": "helpful",
+      "reason": "平移线段保持长度和方向，可以把台阶的横段和竖段分别接成直线。"
+    },
+    {
+      "prerequisite": "civics.revise-an-idea-using-observations",
+      "unlocks": "math.perimeter-area-separate-under-fixed-boundary",
+      "strength": "helpful",
+      "reason": "用同样长的绳子围出不同长方形并记录面积，可以检验“周长一样面积就一样”的猜想。"
+    },
+    {
+      "prerequisite": "chinese.simple-project-record-and-share",
+      "unlocks": "math.perpendicular-distance-from-point-to-line",
+      "strength": "helpful",
+      "reason": "把几条线段的长度和直角标记记录在一起，同伴就能核对哪条垂直线段最短。"
+    },
+    {
+      "prerequisite": "civics.test-a-small-design-against-an-everyday-need",
+      "unlocks": "math.preserve-a-three-strut-frame-under-pinned-corners",
+      "strength": "helpful",
+      "reason": "把改动前后的纸框在同样条件下试一试，可以看出加一根斜条解决了哪种变形问题。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-equal-packets",
+      "unlocks": "math.protect-the-whole-divisor-when-merging-steps",
+      "strength": "helpful",
+      "reason": "分两步的平均分可以合并成按总份数来除，合并时总份数要完整保留。"
+    },
+    {
+      "prerequisite": "chinese.chronological-connectors",
+      "unlocks": "math.protractor-center-zero-and-scale-choice",
+      "strength": "helpful",
+      "reason": "按操作顺序说清对准、找零和读数三步，能帮助同伴重现量角过程。"
+    },
+    {
+      "prerequisite": "math.bnu-two-upper-two-props",
+      "unlocks": "math.quantify-an-omitted-distributive-copy",
+      "strength": "helpful",
+      "reason": "每位表演者手里和头上的道具都要重复领取，漏掉一类的份数就会少算。"
+    },
+    {
+      "prerequisite": "civics.fivefour4-class-keep-a-consistent-criterion-when-comparing-candidates",
+      "unlocks": "math.rank-round-by-round-decimal-scores-using-running-totals",
+      "strength": "helpful",
+      "reason": "按事先公布的同一评选标准核对候选记录，能避免把单轮领先误作累计领先。"
+    },
+    {
+      "prerequisite": "chinese.check-scenic-description-against-a-supporting-map",
+      "unlocks": "math.read-a-ray-name-with-its-endpoint-first",
+      "strength": "helpful",
+      "reason": "结合图中景物的位置核对出发地和方向，才能把射线名称里的字母按顺序写对。"
+    },
+    {
+      "prerequisite": "math.jj4a-poly-check",
+      "unlocks": "math.recover-edge-of-square-frame",
+      "strength": "helpful",
+      "reason": "确认四边等长、四角为直角后，就可以把一圈分成四段相等的边。"
+    },
+    {
+      "prerequisite": "math.pep3a-join-dots",
+      "unlocks": "math.remove-repeated-lines-through-collinear-points",
+      "strength": "helpful",
+      "reason": "逐点连向已经画出的点，能先列全点对，再去掉落在同一条直线上的重复画法。"
+    },
+    {
+      "prerequisite": "math.mental-round-ten-compensate-add-subtract",
+      "unlocks": "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once",
+      "strength": "helpful",
+      "reason": "用整十数代替原数后，先判断多算还是少算，再按每份的量修正。"
+    },
+    {
+      "prerequisite": "math.reconstruct-an-original-unit-price-from-paid-total-and-batch-savings",
+      "unlocks": "math.reverse-a-two-stage-machine-in-reverse-order",
+      "strength": "helpful",
+      "reason": "根据交易经过还原折前总价，再平分到每件，正好与原来的计算顺序相反。"
+    },
+    {
+      "prerequisite": "civics.check-product-labels-against-a-specific-buying-need",
+      "unlocks": "math.select-a-calibrated-vessel-to-compare-liquid-volumes",
+      "strength": "helpful",
+      "reason": "根据需要先看瓶身标出的净含量，再用同单位的量杯检验，不能只看瓶子高矮。"
+    },
+    {
+      "prerequisite": "civics.fivefour4-class-translate-two-different-reasons-into-a-shared-check",
+      "unlocks": "math.select-metric-for-a-lawn-task",
+      "strength": "helpful",
+      "reason": "把两份方案都需要核对的条件整理成长度和面积两栏，才能讨论哪项采购量合适。"
+    },
+    {
+      "prerequisite": "math.pep4a-stack",
+      "unlocks": "math.small-length-stack-divide-per-layer",
+      "strength": "helpful",
+      "reason": "同样的薄片按相同条件叠放，可以先平均到一片，再推算另一摞的厚度。"
+    },
+    {
+      "prerequisite": "math.pep2b-change-times",
+      "unlocks": "math.solve-two-type-counts-by-unit-difference-from-a-common-baseline",
+      "strength": "helpful",
+      "reason": "替换一件后只应计算新旧两件之间多出的部分，才知道总量怎样变化。"
+    },
+    {
+      "prerequisite": "math.interpret-equal-addends-in-team-arrays",
+      "unlocks": "math.square-area-as-equal-row-counts",
+      "strength": "helpful",
+      "reason": "把正方形看作若干同样长的行，每行格数与行数相同，连加就能改写成两个相同数相乘。"
+    },
+    {
+      "prerequisite": "english.follow-an-english-colour-cue-and-its-action",
+      "unlocks": "math.trace-one-face-and-shade-interior",
+      "strength": "helpful",
+      "reason": "听懂不同颜色对应的动作，能把描外框与涂内部两种任务分清。"
+    },
+    {
+      "prerequisite": "math.jj4a-clock-bearing",
+      "unlocks": "math.use-a-half-or-full-turn-as-a-complement-to-a-directional-rotation",
+      "strength": "helpful",
+      "reason": "把钟面上每个方向换成相对起点的转角，能核对离半周或一周还差多少。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-clock-corners",
+      "unlocks": "math.use-an-estimated-angle-class-to-check-a-scale-reading",
+      "strength": "helpful",
+      "reason": "钟面上的直角能作估测参照，先判断开口类别，再排查读反了的量角器刻度。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-card-use",
+      "unlocks": "math.use-every-number-once-without-brackets",
+      "strength": "helpful",
+      "reason": "先逐张核对数字卡有没有漏掉或多用，再按括号和乘除顺序验算，两个条件都要满足。"
+    },
+    {
+      "prerequisite": "civics.check-whether-a-written-game-rule-covers-the-edge-case",
+      "unlocks": "math.balance-two-dice-outcome-groups-by-counting-ordered-pairs",
+      "strength": "helpful",
+      "reason": "先把边界点数的归属说清，再按红骰和蓝骰各自的点数清点双方的机会。"
+    },
+    {
+      "prerequisite": "math.soil-volume-common-unit",
+      "unlocks": "math.base-area-height",
+      "strength": "helpful",
+      "reason": "把底边长度和体积换成配套的单位，才能用每层的体积倒推盒高。"
+    },
+    {
+      "prerequisite": "math.dimension-conversion-audit",
+      "unlocks": "math.bnu-five-lower-cubic-chain",
+      "strength": "helpful",
+      "reason": "看清记录表示一条棱、一个面还是整个方块，能确定长度进率需要连乘几次。"
+    },
+    {
+      "prerequisite": "math.compare-distance-to-integer",
+      "unlocks": "math.bnu-five-lower-decimal-hundred",
+      "strength": "helpful",
+      "reason": "把两种数放到同一把尺上，才能按离整刻度的距离比较接近程度。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-pack-plan",
+      "unlocks": "math.bnu-five-lower-hide-largest",
+      "strength": "helpful",
+      "reason": "把叠放和并排时被遮住的面列出来，能用接触面积比较包装用纸。"
+    },
+    {
+      "prerequisite": "english.follow-an-english-craft-card-and-check-operation-order",
+      "unlocks": "math.bnu-five-lower-house-fold",
+      "strength": "helpful",
+      "reason": "读清纸艺卡的工具和检查时点，再沿端面逐边核对需要的侧面。"
+    },
+    {
+      "prerequisite": "chinese.spoken-summary-retain-terms",
+      "unlocks": "math.bnu-five-lower-load-bins",
+      "strength": "helpful",
+      "reason": "转述装货要求时保留朝向限制，才能判断体积足够时货物能不能进厢。"
+    },
+    {
+      "prerequisite": "math.compute-distance-for-decimal-hours",
+      "unlocks": "math.bnu-five-lower-loop-meet",
+      "strength": "helpful",
+      "reason": "用各自的速度求出同一段时间里走的路程，两段正好拼成首次迎面相遇走完的一圈。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-short-product",
+      "unlocks": "math.bnu-five-lower-multiply-cancel",
+      "strength": "helpful",
+      "reason": "先识别乘积中分子与分母的公因数，再把分数乘法的结果约到最简。"
+    },
+    {
+      "prerequisite": "chinese.write-reproducible-instructions-with-checkable-results",
+      "unlocks": "math.bnu-five-lower-net-cut",
+      "strength": "helpful",
+      "reason": "写清数连接边的步骤和自查办法，能把展开图中保留的连接和裁开的棱一一对应。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-net-pairs",
+      "unlocks": "math.bnu-five-lower-paired-area",
+      "strength": "helpful",
+      "reason": "先按长宽配对核实纸样的六个面，再把三对面的面积合起来。"
+    },
+    {
+      "prerequisite": "math.pep5a-divisor-impact",
+      "unlocks": "math.bnu-five-lower-quotient-shift",
+      "strength": "helpful",
+      "reason": "固定总量后，每份越小能分出的份数越多，据此可把除以分数的商和原数比较。"
+    },
+    {
+      "prerequisite": "math.infer-view-ambiguity-request-second-view",
+      "unlocks": "math.bnu-five-lower-sides-total",
+      "strength": "helpful",
+      "reason": "先判断只看到一个面还缺哪条尺寸，再从相邻面补出第三条棱长。"
+    },
+    {
+      "prerequisite": "chinese.match-caption-table-and-scope",
+      "unlocks": "math.bnu-five-lower-spill-water",
+      "strength": "helpful",
+      "reason": "把图注所说的排水量和表中的溢水量分开核对，才能补回先填满空处的那部分水。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-whole-route",
+      "unlocks": "math.bnu-five-lower-water-mark",
+      "strength": "helpful",
+      "reason": "将直筒的满高和满容量在线段图上按相同份数分开，能从部分水量反推满容量。"
+    },
+    {
+      "prerequisite": "chinese.keep-a-proposed-explanation-separate-from-reported-facts",
+      "unlocks": "math.bnu-five-upper-cap-evidence",
+      "strength": "helpful",
+      "reason": "把试验记录和对记录的解释分开转述，才能看出有限次试验能支持多强的判断。"
+    },
+    {
+      "prerequisite": "math.classify-a-triangle-after-reconstructing-its-covered-angle",
+      "unlocks": "math.bnu-five-upper-corner-gap",
+      "strength": "helpful",
+      "reason": "把平角中相邻的角扣去，就能补出拼片的内角，再按最大的内角分类。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-digit-filter",
+      "unlocks": "math.bnu-five-upper-digit-sum",
+      "strength": "helpful",
+      "reason": "用同一批编号分别检验 2、5、3 的倍数，可以看出何时只看末位就够了。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-factors-direction",
+      "unlocks": "math.bnu-five-upper-factor-window",
+      "strength": "helpful",
+      "reason": "将队形中的行数和每行人数看成总人数的一对因数，再依照每行分组的要求筛选倍数。"
+    },
+    {
+      "prerequisite": "english.number-words-seat-row-check",
+      "unlocks": "math.bnu-five-upper-grid-route",
+      "strength": "helpful",
+      "reason": "把英文卡片上的列号、行号按数对的约定排好，才有准确的移动起点。"
+    },
+    {
+      "prerequisite": "chinese.speed-link",
+      "unlocks": "math.bnu-five-upper-half-strip",
+      "strength": "helpful",
+      "reason": "先读准倍数句中谁和谁比，再用共同的底与高判断哪块图形是另一块的两倍。"
+    },
+    {
+      "prerequisite": "math.triangle-inequality-check",
+      "unlocks": "math.bnu-five-upper-intersect-arcs",
+      "strength": "helpful",
+      "reason": "先比较两短边的和与底边，能预判从底边两端画出的弧能否在底边上方相交。"
+    },
+    {
+      "prerequisite": "civics.transparent-decision-before-announcing-result",
+      "unlocks": "math.bnu-five-upper-prize-sectors",
+      "strength": "helpful",
+      "reason": "把奖区改动前后的机会说清楚，能给全班讨论新规则提供共同依据。"
+    },
+    {
+      "prerequisite": "civics.save-water-by-matching-use-to-need",
+      "unlocks": "math.bnu-five-upper-rain-delta",
+      "strength": "helpful",
+      "reason": "找出用水过程中可以改变的环节，再按水表累计读数作差，就能检验节水办法的效果。"
+    },
+    {
+      "prerequisite": "math.pep5a-matching-altitude",
+      "unlocks": "math.bnu-five-upper-restore-height",
+      "strength": "helpful",
+      "reason": "明确面积公式里和底成对的是垂直高度，才能沿正确的方向反求长度。"
+    },
+    {
+      "prerequisite": "chinese.match-each-explanation-arrow-with-the-verb-that-justifies-it",
+      "unlocks": "math.bnu-five-upper-slide-rectangle",
+      "strength": "helpful",
+      "reason": "用准确的动词给剪拼图标出每一步，能说明面积为何保持、长方形的长和宽从哪里来。"
+    },
+    {
+      "prerequisite": "math.pep4b-split",
+      "unlocks": "math.bnu-five-upper-tiled-junction",
+      "strength": "helpful",
+      "reason": "由分成的三角形求出正多边形每个内角，才能判断几个相同的角能否围满一周。"
+    },
+    {
+      "prerequisite": "chinese.check-scenic-description-against-a-supporting-map",
+      "unlocks": "math.bnu-five-upper-translate-shape",
+      "strength": "helpful",
+      "reason": "把附图两个位置的行列变化译成方向和格数，才能核对说明中整幅图案的移动。"
+    },
+    {
+      "prerequisite": "math.pep5a-rounded-quotient",
+      "unlocks": "math.check-a-truncated-decimal-quotient-by-rebuilding-the-original-total-and-reading-the-remainder-unit",
+      "strength": "helpful",
+      "reason": "比较四舍五入的商与实际可分出的量，需要多算一位，再用乘法检查是否超出总量。"
+    },
+    {
+      "prerequisite": "math.fraction-report-denominator",
+      "unlocks": "math.compare-equal-numerator-fractions-by-the-size-of-one-share",
+      "strength": "helpful",
+      "reason": "当两个分组里取出的人数相同，先找对各自的总人数，才能用每份大小比较所占份额。"
+    },
+    {
+      "prerequisite": "math.track-a-single-cell-after-repeated-paper-halving",
+      "unlocks": "math.compare-reduced-models",
+      "strength": "helpful",
+      "reason": "先根据对折次数认出每格是全纸的几分之一，才能把两张纸的涂色份额约简后比较。"
+    },
+    {
+      "prerequisite": "chinese.make-an-information-report-by-naming-what-changed-and-why",
+      "unlocks": "math.compare-two-triangle-areas-by-sliding-an-apex-along-a-parallel-line",
+      "strength": "helpful",
+      "reason": "按变化和理由分句概括实验，有助于说清顶点位置改变时哪些面积条件依然成立。"
+    },
+    {
+      "prerequisite": "math.bnu-four-upper-box-section",
+      "unlocks": "math.composite-solid-volume-separate-levels-and-voids",
+      "strength": "helpful",
+      "reason": "先找出平行于底面的截面有多大，就能分层计算带缺口的立体所占空间。"
+    },
+    {
+      "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+      "unlocks": "math.convert-between-hectares-square-kilometres-and-square-metres",
+      "strength": "helpful",
+      "reason": "给面积数字补全所指地块和单位，能避免把一边能排的块数当成整片的块数。"
+    },
+    {
+      "prerequisite": "math.keep-the-reference-when-reading-signed-measures",
+      "unlocks": "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes",
+      "strength": "helpful",
+      "reason": "读准零下温度的符号，再按两种刻度的倍率与零点差换算，能把温度读数和升温幅度分开。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-table-skin",
+      "unlocks": "math.count-painted-cubes-by-corners-edges-faces-and-interior",
+      "strength": "helpful",
+      "reason": "紧贴别的小块的面涂不到颜色，按外露面数就能把各处的小块分到四类。"
+    },
+    {
+      "prerequisite": "math.classify-a-historical-unit-by-the-quantity-measured",
+      "unlocks": "math.cube-edge-and-unit",
+      "strength": "helpful",
+      "reason": "根据旧记录所量的对象辨明长度、面积和体积，才能为方块模型选对相应的单位。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-sieve-rules",
+      "unlocks": "math.decide-terminating-decimals-from-the-reduced-denominator",
+      "strength": "helpful",
+      "reason": "先认出分母中的质因数，再判断能否补齐成 10、100 等十进制分母。"
+    },
+    {
+      "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+      "unlocks": "math.decimal-division-repeating-remainder-or-terminate",
+      "strength": "helpful",
+      "reason": "把余数归零、重复和首次出现写成三种分支，可以说明除法何时停止或开始循环。"
+    },
+    {
+      "prerequisite": "math.pep5a-below-one",
+      "unlocks": "math.decimal-long-division-place-wise-by-integer",
+      "strength": "helpful",
+      "reason": "比较被除数和除数能先判定商的个位，再把余量逐次换成更小的单位均分。"
+    },
+    {
+      "prerequisite": "civics.consumer-choice-effects",
+      "unlocks": "math.distinguish-carton-measures",
+      "strength": "helpful",
+      "reason": "选箱前先明确需要装多少，再比较合用的箱子要耗多少纸板，才能兼顾使用和节约。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-factor-pairs",
+      "unlocks": "math.divisor-set-overlap",
+      "strength": "helpful",
+      "reason": "成对列因数并把平方数的重复一对合并，有助于找全两张表中的共同数字。"
+    },
+    {
+      "prerequisite": "math.explain-correction-evidence",
+      "unlocks": "math.equivalent-fraction-audit",
+      "strength": "helpful",
+      "reason": "纠正分子分母同加的错误后，再用一对新数检验能否保持分数的大小。"
+    },
+    {
+      "prerequisite": "chinese.choose-medium-for-observation-evidence",
+      "unlocks": "math.fold-an-open-box-after-removing-four-equal-corner-squares",
+      "strength": "helpful",
+      "reason": "在纸样图上标出裁角和折线，比只记原纸尺寸更容易看清盒底长宽和折起的高度。"
+    },
+    {
+      "prerequisite": "math.choose-a-fractional-unit-from-the-rate-between-measures",
+      "unlocks": "math.fraction-after-whole-units",
+      "strength": "helpful",
+      "reason": "把不足一个大单位的尾段改用小单位量，再按进率写成大单位的几分之几。"
+    },
+    {
+      "prerequisite": "math.select-a-full-time-cycle-for-a-fractional-duration",
+      "unlocks": "math.fraction-boundary-one",
+      "strength": "helpful",
+      "reason": "先选定完整的一小时，才能按每段时间占几份判断累计时长够不够一个整体。"
+    },
+    {
+      "prerequisite": "civics.school-life-careful-report",
+      "unlocks": "math.line-chart-between-observations-unknown",
+      "strength": "helpful",
+      "reason": "把未观察的时刻如实保留，能避免将折线上的估计值写成实测记录。"
+    },
+    {
+      "prerequisite": "english.farm-observation-chart-keep-conditions",
+      "unlocks": "math.line-chart-change-rate",
+      "strength": "helpful",
+      "reason": "读清英语观察记录的对象、单位和间隔，才能把最高的读数和增长最快的一段分开。"
+    },
+    {
+      "prerequisite": "math.linear-count-schedule-offset-start",
+      "unlocks": "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array",
+      "strength": "helpful",
+      "reason": "从起始行数加上每次增加的行数，才能确定拼成长方形后应按几行几列计数。"
+    },
+    {
+      "prerequisite": "math.division-remainder",
+      "unlocks": "math.mixed-fraction-quotient",
+      "strength": "helpful",
+      "reason": "把余数解释成凑不成一个整体的单位份，能判断带分数的分数部分该怎么写。"
+    },
+    {
+      "prerequisite": "math.pep3b-verify-residue",
+      "unlocks": "math.packing-grid-bound-by-whole-counts-three-axes",
+      "strength": "helpful",
+      "reason": "按每个方向的商和余量分别验算，才能确认边角余下的空间还能否再排一件。"
+    },
+    {
+      "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+      "unlocks": "math.pep5a-approximate-plot",
+      "strength": "helpful",
+      "reason": "保留估算中的近似程度，需要同时说清用什么图形近似和最后怎样取整。"
+    },
+    {
+      "prerequisite": "chinese.follow-changing-reference-in-a-chain-of-comparisons",
+      "unlocks": "math.pep5a-beyond-times",
+      "strength": "helpful",
+      "reason": "找出连续两次比较各自的参照物，才能知道哪一步只求几倍、哪一步还得加上多出的量。"
+    },
+    {
+      "prerequisite": "chinese.spot-a-missing-condition-before-using-a-written-clue",
+      "unlocks": "math.pep5a-channel-section",
+      "strength": "helpful",
+      "reason": "摘录尺寸时保留“垂直”这个条件，才能分清梯形断面的高和边坡长度。"
+    },
+    {
+      "prerequisite": "civics.keep-the-same-service-and-stage-boundary-when-reading-carbon-records",
+      "unlocks": "math.pep5a-energy-cost",
+      "strength": "helpful",
+      "reason": "比较同样照明任务的用电记录时先说明统计范围，才能把可估的电费差和仍缺资料的环保判断分开。"
+    },
+    {
+      "prerequisite": "civics.classify-forest-benefits-from-products-and-shared-environment",
+      "unlocks": "math.pep5a-hectare-field",
+      "strength": "helpful",
+      "reason": "分清资料中的林地范围和林产品产量，才能选对尺寸计算林地面积并用公顷报告。"
+    },
+    {
+      "prerequisite": "math.pep5a-letter-roles",
+      "unlocks": "math.pep5a-implicit-product",
+      "strength": "helpful",
+      "reason": "先分清数量之间是相乘还是相加，才知道简写时哪些运算符必须留下。"
+    },
+    {
+      "prerequisite": "math.check-a-verbal-operation-against-the-final-step",
+      "unlocks": "math.pep5a-missing-base",
+      "strength": "helpful",
+      "reason": "先弄清综合算式最后一步要扣除什么，能避免把求出的两底之和当成未知底。"
+    },
+    {
+      "prerequisite": "math.check-whether-a-previous-random-draw-changes-the-next-conditions",
+      "unlocks": "math.pep5a-odds-other",
+      "strength": "helpful",
+      "reason": "先核对摸出的球有没有放回，再区分较大的机会和必然的结果。"
+    },
+    {
+      "prerequisite": "english.school-time-point-and-duration",
+      "unlocks": "math.pep5a-output-hours",
+      "strength": "helpful",
+      "reason": "把英文工作表的开始时刻和暂停时长分清，才能用实际工作时间计算累计完成量。"
+    },
+    {
+      "prerequisite": "english.price-versus-count-read-shop-card",
+      "unlocks": "math.pep5a-place-test",
+      "strength": "helpful",
+      "reason": "先从英语标签中分清每袋价格和袋内件数，再按所买袋数估计总价，核对乘积的小数点。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-parallel-pair",
+      "unlocks": "math.pep5a-plot-boundary",
+      "strength": "helpful",
+      "reason": "沿田界依次核对两组对边，能判断应选平行四边形还是梯形计算面积。"
+    },
+    {
+      "prerequisite": "english.number-label-or-quantity-in-context",
+      "unlocks": "math.pep5a-row-rule",
+      "strength": "helpful",
+      "reason": "识别英文标牌中表示行号的数，可以防止把行号误读成这一行的物件数。"
+    },
+    {
+      "prerequisite": "math.count-decimal-units-in-a-grid",
+      "unlocks": "math.pep5a-split-units",
+      "strength": "helpful",
+      "reason": "在等分图和数位表中对齐一个整体与十个十分之一，就能把整单位的余数并入下一位一起分。"
+    },
+    {
+      "prerequisite": "math.pep3b-rate-table",
+      "unlocks": "math.pep5a-table-letter",
+      "strength": "helpful",
+      "reason": "从同价商品表里找出每件的价钱，再用这个固定倍数把件数写成总价式。"
+    },
+    {
+      "prerequisite": "civics.explain-whom-a-public-order-arrangement-protects",
+      "unlocks": "math.pep5a-table-seats",
+      "strength": "helpful",
+      "reason": "看清公共场所哪些位置须留作通道，才能在扣除拼桌接缝的座位后算出实际可坐人数。"
+    },
+    {
+      "prerequisite": "english.travel-option-tradeoff-time-cost-and-change",
+      "unlocks": "math.pep5a-taxi-round",
+      "strength": "helpful",
+      "reason": "先读清英语行程中的时间和换乘次数，再依里程规则核算车费，才能逐项检查出行条件。"
+    },
+    {
+      "prerequisite": "english.clock-time-with-schedule-use",
+      "unlocks": "math.pep5a-train-parts",
+      "strength": "helpful",
+      "reason": "按英语活动卡把整点和半点排好，才能剔除停留时间并合计两段同速行程。"
+    },
+    {
+      "prerequisite": "english.imperative-instructions",
+      "unlocks": "math.pep5a-triangle-pair",
+      "strength": "helpful",
+      "reason": "用动作清楚的英文指令演示转动与拼接，能让同伴看见面积公式中除以二的依据。"
+    },
+    {
+      "prerequisite": "math.bnu-four-upper-layer-plan",
+      "unlocks": "math.pep5a-view-footprint",
+      "strength": "helpful",
+      "reason": "先说明高层小方块由哪一格支撑，才能把俯视图中的各列高度还原成逐层块数。"
+    },
+    {
+      "prerequisite": "civics.revise-an-idea-using-observations",
+      "unlocks": "math.pep5a-yield-per-area",
+      "strength": "helpful",
+      "reason": "用两块地的实收记录核对丰收判断，需要把不同大小地块的收成先换算到每公顷。"
+    },
+    {
+      "prerequisite": "chinese.retell-a-scientific-change-with-its-evidence-and-qualifiers",
+      "unlocks": "math.predict-trapezoid-area-when-the-two-bases-change-but-their-sum-is-known",
+      "strength": "helpful",
+      "reason": "复述面积实验时留下高度条件，才能准确说明两条底怎样改变仍保持面积相等。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-tile-factors",
+      "unlocks": "math.prime-factor-tree",
+      "strength": "helpful",
+      "reason": "把方砖排成长方形得到一对因数，继续拆开其中的合数，就能找齐质因数。"
+    },
+    {
+      "prerequisite": "math.largest-square-tiling",
+      "unlocks": "math.recognize-coprime-pairs-by-their-common-divisors",
+      "strength": "helpful",
+      "reason": "能同时铺满长和宽的整厘米边长对应公因数，最大边长为 1 厘米时长宽的数值互质。"
+    },
+    {
+      "prerequisite": "english.shopping-check-order-to-receipt-lines",
+      "unlocks": "math.round-a-decimal-cost-after-aggregation-when-the-charge-rule-counts-the-basket-as-one",
+      "strength": "helpful",
+      "reason": "先对上英语订单与小票中的数量和计价说明，才能判断金额差异来自哪一步取近似。"
+    },
+    {
+      "prerequisite": "civics.fivefour4-class-translate-two-different-reasons-into-a-shared-check",
+      "unlocks": "math.same-cuboid-volume-compare-surface-by-dimensions",
+      "strength": "helpful",
+      "reason": "把两种包装意见整理成相同的容量、封闭方式和用料标准，才能公平比较盒子。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-cents-grid",
+      "unlocks": "math.scale-missing-term",
+      "strength": "helpful",
+      "reason": "把百分格按相同数量分组，能从每组格数看出等值分数的分子和分母一起怎样变化。"
+    },
+    {
+      "prerequisite": "math.recognize-a-simple-polygon-by-a-closed-loop-of-straight-segments",
+      "unlocks": "math.separate-interior-and-boundary-lattice-points-to-check-area",
+      "strength": "helpful",
+      "reason": "沿闭合且不交叉的边界走一圈并标出顶点，可以避免漏数直边上的格点或重复计算转角。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-place-clips",
+      "unlocks": "math.sh54-5a-decimal-quotient-point",
+      "strength": "helpful",
+      "reason": "辨清相同数字在不同数位表示多少个单位，才能把各位分得的数写到商的对应位置。"
+    },
+    {
+      "prerequisite": "civics.compare-two-dated-views-of-home",
+      "unlocks": "math.sh54-5a-period-increments",
+      "strength": "helpful",
+      "reason": "把家乡同一地点的记录按年末排好，才能用相同口径的累计数和实际相隔年数比较变化。"
+    },
+    {
+      "prerequisite": "math.common-multiples-bounded",
+      "unlocks": "math.smallest-square-tiles",
+      "strength": "helpful",
+      "reason": "按边长范围列出砖长和砖宽的公倍数，可以找出同向整砖能铺成的最小正方形。"
+    },
+    {
+      "prerequisite": "math.jj4a-clock-bearing",
+      "unlocks": "math.track-a-coloured-vane-through-successive-turns-about-one-centre",
+      "strength": "helpful",
+      "reason": "把钟面每一大格对应的角度用在同一片叶片上，可以分段验证风车的转向和最终位置。"
+    },
+    {
+      "prerequisite": "english.food-name-does-not-fix-ingredient-list",
+      "unlocks": "math.track-each-ingredient-through-refilling-and-pouring-a-uniform-mixture",
+      "strength": "helpful",
+      "reason": "核对英文配料表后，才能分别追踪倒出和兑满时杯中每种成分的量。"
+    },
+    {
+      "prerequisite": "math.parallelogram-opposite-edge-directions",
+      "unlocks": "math.trapezoid-area-two-congruent-copies",
+      "strength": "helpful",
+      "reason": "先按两组对边的走向确认拼出的是平行四边形，才能用它的底和高解释梯形面积公式。"
+    },
+    {
+      "prerequisite": "math.substitute-a-recovered-value-into-a-second-operation",
+      "unlocks": "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence",
+      "strength": "helpful",
+      "reason": "从已知式求出的数值带入另一式时，每一个相同的字母都要换成这次求出的值。"
+    },
+    {
+      "prerequisite": "math.choose-reference-denominator",
+      "unlocks": "math.triangle-area-compare-shared-height-base-ratio",
+      "strength": "helpful",
+      "reason": "先找准面积比较时以哪一块作参照，再利用共同的高把面积份额化成底边份额。"
+    },
+    {
+      "prerequisite": "math.jj4a-tools",
+      "unlocks": "math.triangle-area-origin",
+      "strength": "helpful",
+      "reason": "先选合适的工具检查底和高是否垂直，再确定应代入三角形面积公式的长度。"
+    },
+    {
+      "prerequisite": "math.volume-units-cubic-cm-dm-litre-conversion",
+      "unlocks": "math.upright-container-height-change-by-fixed-base",
+      "strength": "helpful",
+      "reason": "先用立方厘米与毫升的对应关系换算水量，再把减少的水看成一层等底的长方体。"
+    },
+    {
+      "prerequisite": "math.axis-symmetry-criterion",
+      "unlocks": "math.verify-a-grid-reflection-across-a-diagonal-by-checking-midpoints-and-perpendicularity",
+      "strength": "helpful",
+      "reason": "用翻折时能否重合来找对应点，再核对它们的连线是否被斜轴垂直平分。"
+    },
+    {
+      "prerequisite": "chinese.write-a-small-test-with-observations-separated-from-explanation",
+      "unlocks": "math.volume-displacement-compare",
+      "strength": "helpful",
+      "reason": "按做法、观察和发现记录排水实验，能交代清楚比较物体体积时保持了哪些条件。"
+    },
+    {
+      "prerequisite": "chinese.use-at-least-and-about-to-keep-two-different-number-claims-separate",
+      "unlocks": "math.adjust-a-guaranteed-threshold-when-different-groups-have-different-limits",
+      "strength": "helpful",
+      "reason": "把“至少”读作能保证的下限，再用一例尚未达到目标的分配检查少一件是否仍够。"
+    },
+    {
+      "prerequisite": "math.pep6b-power-table",
+      "unlocks": "math.bnu-six-lower-direct-test",
+      "strength": "helpful",
+      "reason": "从账单分出固定费，才能分清总价中的哪些量随用量按同一比值变化。"
+    },
+    {
+      "prerequisite": "math.jj4a-clock-bearing",
+      "unlocks": "math.bnu-six-lower-flower-turn",
+      "strength": "helpful",
+      "reason": "钟面的一大格对应固定转角，可用相邻花瓣指向的时刻间隔检验旋转是否均匀。"
+    },
+    {
+      "prerequisite": "civics.read-public-statistical-bars-with-their-axis-origin-and-unit",
+      "unlocks": "math.bnu-six-lower-line-origin",
+      "strength": "helpful",
+      "reason": "公共统计图的截短纵轴会改变可见柱高，核对零刻度后才能判断两种量的图线是否经过原点。"
+    },
+    {
+      "prerequisite": "math.estimate-water-loss-from-timed-samples",
+      "unlocks": "math.bnu-six-lower-ratio-unit",
+      "strength": "helpful",
+      "reason": "定时接水能得到每分钟的水量，用累计水量逐次除以对应时长，可检查估算所用的速率。"
+    },
+    {
+      "prerequisite": "chinese.write-a-small-test-with-observations-separated-from-explanation",
+      "unlocks": "math.bnu-six-lower-ribbon-side",
+      "strength": "helpful",
+      "reason": "把纸条接法、描线经过和观察结论分开写，才能让读者复查两种纸环的表面有何不同。"
+    },
+    {
+      "prerequisite": "chinese.check-an-itinerary-against-map-labels-and-opening-conditions",
+      "unlocks": "math.bnu-six-lower-route-sum",
+      "strength": "helpful",
+      "reason": "先依开放通知从地图中筛出可走的通道，再按通行顺序合计各段，避免把封闭的近路算进路程。"
+    },
+    {
+      "prerequisite": "math.pep3b-same-side",
+      "unlocks": "math.bnu-six-lower-scale-area",
+      "strength": "helpful",
+      "reason": "对照正方形四边的格数与内部的行列数，可看出边长放大时周长和面积的倍率为何不同。"
+    },
+    {
+      "prerequisite": "math.estimate-grid-area-whole-partial-squares",
+      "unlocks": "math.bnu-six-upper-disk-mask",
+      "strength": "helpful",
+      "reason": "数出完全和部分覆盖的小格得到面积范围，再用半径算圆面积，可以发现把直径当半径的错误。"
+    },
+    {
+      "prerequisite": "civics.prevent-food-waste-by-adjusting-portions-to-observed-need",
+      "unlocks": "math.bnu-six-upper-meal-total",
+      "strength": "helpful",
+      "reason": "根据餐盘剩余量调整下一份餐食，必须先用同一份餐食的总质量和各类占比还原实际取用量。"
+    },
+    {
+      "prerequisite": "english.colour-key-read-map-symbol",
+      "unlocks": "math.bnu-six-upper-percent-grid",
+      "strength": "helpful",
+      "reason": "按英文图例选对需要统计的色块，再把百格中的相应格数写成百分数和小数。"
+    },
+    {
+      "prerequisite": "math.fraction-common-denominator",
+      "unlocks": "math.bnu-six-upper-rhythm-ratio",
+      "strength": "helpful",
+      "reason": "分母不同的时值先换成同样大小的时间单位，两个时长的比才可以直接比较份数。"
+    },
+    {
+      "prerequisite": "math.pep6a-fence-opening",
+      "unlocks": "math.bnu-six-upper-rim-increment",
+      "strength": "helpful",
+      "reason": "圆形围栏有开口时要从整周扣掉缺口。内外开口弧长相同，比较用料时这两段恰好抵消。"
+    },
+    {
+      "prerequisite": "math.spinner-color-likelihood-by-total-angle",
+      "unlocks": "math.bound-the-reachable-disk-sector-at-an-exterior-rectangular-corner",
+      "strength": "helpful",
+      "reason": "把建筑遮挡角和转盘扇区对照，可用同一整周中所占的角度解释可达面积与方向机会。"
+    },
+    {
+      "prerequisite": "civics.keep-a-safety-map-label-source-and-revision-date-together",
+      "unlocks": "math.campus-map-control-points-check-consistency",
+      "strength": "helpful",
+      "reason": "核对平面图的图例与更新日期，才能选取位置可靠的地标作为参照，另量一段距离检查比例。"
+    },
+    {
+      "prerequisite": "english.use-an-english-screen-rule-to-protect-personal-information",
+      "unlocks": "math.check-file-fit-and-estimate-remaining-copy-time-from-reported-progress",
+      "strength": "helpful",
+      "reason": "读清电脑室规则规定的提交内容，才能按所需文件的大小检查空间并估计剩余复制时间。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-short-product",
+      "unlocks": "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number",
+      "strength": "helpful",
+      "reason": "先把总件数与分母的公共因数约去，可以判断按给定分数分配完整物品时是否还会剩下非整数。"
+    },
+    {
+      "prerequisite": "math.ratio-value-after-unit-conversion",
+      "unlocks": "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn",
+      "strength": "helpful",
+      "reason": "把两种车轮的周长换为同一长度单位，再按各自齿数比算出脚踏一圈的行程，才能按相同口径比较。"
+    },
+    {
+      "prerequisite": "math.volume-units-cubic-cm-dm-litre-conversion",
+      "unlocks": "math.combine-liquid-and-air-cylindrical-sections-after-inverting-a-bottle",
+      "strength": "helpful",
+      "reason": "分别用等截面直筒段算出水和空气所占的立方厘米数，合计后可用毫升与升复核瓶身容量。"
+    },
+    {
+      "prerequisite": "civics.transparent-decision-before-announcing-result",
+      "unlocks": "math.compare-options-using-unequal-group-sizes-and-an-overall-percentage-target",
+      "strength": "helpful",
+      "reason": "表决前明确支持率的分母和门槛，汇总时才能按人数合并各组结果并核查决定是否符合公示规则。"
+    },
+    {
+      "prerequisite": "math.reciprocal-product-one-and-zero-exception",
+      "unlocks": "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions",
+      "strength": "helpful",
+      "reason": "把除法改写成乘倒数，检查合并后的两个因数乘积是否为 1，就能解释一串运算对不同起数的共同作用。"
+    },
+    {
+      "prerequisite": "math.count-matches-in-a-single-round-robin",
+      "unlocks": "math.count-unordered-point-pairs-by-adding-the-new-segments",
+      "strength": "helpful",
+      "reason": "把参赛队标作点，一场比赛对应两个点之间的一条连线，新队加入只会增加它与原来各队的配对。"
+    },
+    {
+      "prerequisite": "math.bnu-six-upper-exposed-blocks",
+      "unlocks": "math.cylinder-cut-parallel-to-base-surface-change",
+      "strength": "helpful",
+      "reason": "拼接时一对接触面藏在内部，分离时这两个面同时露出。用方块的接缝可以核对圆柱切面的数量。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-net-pairs",
+      "unlocks": "math.cylinder-net-surface",
+      "strength": "helpful",
+      "reason": "先数清封闭纸样需要包住哪些面，再展开圆柱侧面，可以辨别长方体的多个矩形面和圆柱的一整片侧面。"
+    },
+    {
+      "prerequisite": "math.three-dimensional-uniform-scale-volume-factor",
+      "unlocks": "math.cylinder-volume-base-area-times-height",
+      "strength": "helpful",
+      "reason": "把圆柱看作相同圆层的叠加，半径扩大影响每层的面积，高度扩大影响层数，两个倍率要分别计算。"
+    },
+    {
+      "prerequisite": "math.two-time-series-common-axes-comparison",
+      "unlocks": "math.direct-proportion-graph-origin-constant-slope",
+      "strength": "helpful",
+      "reason": "把两张正比例表画在同一组刻度上，既能检查两条线是否从原点出发，又能在同一时刻读出数量差。"
+    },
+    {
+      "prerequisite": "civics.fivefour4-class-keep-a-consistent-criterion-when-comparing-candidates",
+      "unlocks": "math.distinguish-a-rank-cutoff-from-the-share-meeting-a-tied-score",
+      "strength": "helpful",
+      "reason": "公开的入选条件如果按分数划线，位次只用来找门槛，门槛上的每个人都应适用同一标准。"
+    },
+    {
+      "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+      "unlocks": "math.estimate-a-common-circumference-to-diameter-ratio-from-multiple-measured-circles",
+      "strength": "helpful",
+      "reason": "实测周长与直径的比值会有小幅差别，转述共同规律时保留“大约”，才能区分测量近似与精确等式。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-leaf-report",
+      "unlocks": "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
+      "strength": "helpful",
+      "reason": "比较扫过的圆面与参照场地，先统一面积单位，再检查用面积倍数推断能否实际摆下是否有依据。"
+    },
+    {
+      "prerequisite": "math.pep3b-mirror-line",
+      "unlocks": "math.find-the-center-of-a-paper-circle-by-two-distinct-diameter-folds",
+      "strength": "helpful",
+      "reason": "沿折痕重合是确认对称轴的依据。纸圆的两条不同对称轴都是直径所在的直线，它们的交点才能定位圆心。"
+    },
+    {
+      "prerequisite": "math.pep6a-after-saving",
+      "unlocks": "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction",
+      "strength": "helpful",
+      "reason": "每轮减少的是当时高度的一部分，先用 1 减去减少的分率，再把保留分率逐次作用在上一次结果上。"
+    },
+    {
+      "prerequisite": "math.locate-a-map-point-by-cross-checking-two-location-clues",
+      "unlocks": "math.fix-one-coordinate-and-intersect-two-grid-position-conditions",
+      "strength": "helpful",
+      "reason": "单条位置线索只能限定一组候选点，固定数对的列号和行号分别筛选，交点才同时满足两条线索。"
+    },
+    {
+      "prerequisite": "math.sh54-5a-factor-vs-one",
+      "unlocks": "math.fraction-operation-estimate-by-size",
+      "strength": "helpful",
+      "reason": "小数和分数都可与一倍、半倍比较。先认出倍率所在的范围，就能在计算前排除不合理的结果。"
+    },
+    {
+      "prerequisite": "math.jj4a-fixed-total",
+      "unlocks": "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows",
+      "strength": "helpful",
+      "reason": "工作总量固定时，每天的完成量乘天数总是同一个数，用这个乘积既能检验反比例，也能推算新方案。"
+    },
+    {
+      "prerequisite": "math.fix-a-line-with-two-distinct-points",
+      "unlocks": "math.identify-radius-and-height-from-the-chosen-rotation-axis-of-a-rectangle",
+      "strength": "helpful",
+      "reason": "两个不同端点可唯一确定旋转轴，先辨明是哪条边所在的直线，才能找出沿轴的高和垂直于轴的半径。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-survey",
+      "unlocks": "math.infer-which-integer-counts-can-actually-be-reported-by-a-rounded-percentage",
+      "strength": "helpful",
+      "reason": "读班级调查的英文结论要保留调查范围，还原人数还要核查百分数是否已取近似值。"
+    },
+    {
+      "prerequisite": "english.jieli5a-life-mark-not-observed-apart-from-a-confirmed-no-in-a-family-survey",
+      "unlocks": "math.mark-a-percentage-with-no-eligible-observations-as-undefined-instead-of-zero",
+      "strength": "helpful",
+      "reason": "调查表中的明确否定、没有尝试和没有记录含义不同。只有有效尝试次数大于零时，才有计算成功率的分母。"
+    },
+    {
+      "prerequisite": "math.reconstruct-a-snug-rectangular-frame-from-equal-circles-in-straight-rows",
+      "unlocks": "math.measure-a-taut-loop-around-an-array-of-equal-round-cans",
+      "strength": "helpful",
+      "reason": "整齐排列的圆罐外框宽度按直径数计算，绳子的直段只跨首尾两个圆心的距离，四角还要另加圆弧。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-cone-share",
+      "unlocks": "math.measure-cylinder-and-cone-heights-perpendicular-to-the-base",
+      "strength": "helpful",
+      "reason": "比较圆锥和圆柱容积前，要先确认底面积相同且垂直高相等，不能拿圆锥侧面的斜长代替高。"
+    },
+    {
+      "prerequisite": "chinese.match-caption-table-and-scope",
+      "unlocks": "math.pep6a-circular-face",
+      "strength": "helpful",
+      "reason": "核对图注的拍摄方向与表格所记的观察对象，能把照片里看到的轮廓和物体实际的圆形平面分开。"
+    },
+    {
+      "prerequisite": "civics.separate-a-public-plan-from-reported-completion",
+      "unlocks": "math.pep6a-completion-rate",
+      "strength": "helpful",
+      "reason": "公示里的拟办数量给出计划基数，已办数量才是实际完成量。用两者算完成率后还要扣除原计划的 100%。"
+    },
+    {
+      "prerequisite": "math.equal-share-two-units",
+      "unlocks": "math.pep6a-cut-ribbon",
+      "strength": "helpful",
+      "reason": "长度、总长的份额和段数有不同含义。先判断题中给的是段数还是一段的实际长度，就能选出合适的除数。"
+    },
+    {
+      "prerequisite": "math.translation-vector-grid",
+      "unlocks": "math.pep6a-five-line",
+      "strength": "helpful",
+      "reason": "按固定步长排列的棋子可看作前一枚不断平移的结果。每步列号和行号的变化相同，可从两端核对空位。"
+    },
+    {
+      "prerequisite": "math.pep6b-finish-order",
+      "unlocks": "math.pep6a-fixtures",
+      "strength": "helpful",
+      "reason": "先把比赛记录还原成有先后的对阵表，再按双方队名核对，可发现交换队名后重复登记的一场。"
+    },
+    {
+      "prerequisite": "math.dimension-conversion-audit",
+      "unlocks": "math.pep6a-fraction-area",
+      "strength": "helpful",
+      "reason": "先把相邻两边都换成同一种长度单位，再计算面积，能看出面积单位换算为什么要计入两个方向。"
+    },
+    {
+      "prerequisite": "math.division-by-fraction-predict-result-relative-to-input",
+      "unlocks": "math.pep6a-integer-bridge",
+      "strength": "helpful",
+      "reason": "先按除数与 1 的关系估计商，再把正整数写成分母为 1 的分数，可用乘倒数统一解释两类除法。"
+    },
+    {
+      "prerequisite": "math.pep6b-regroup-product",
+      "unlocks": "math.pep6a-join-fractions",
+      "strength": "helpful",
+      "reason": "两部分以同一个总数作整体时，分配律把分别求部分量再相加与先合并分率再求总量联系起来。"
+    },
+    {
+      "prerequisite": "math.scale-a-fleet-output-through-one-vehicle-in-the-same-time",
+      "unlocks": "math.pep6a-joint-trip",
+      "strength": "helpful",
+      "reason": "先从同一轮的车队运量求单车运量，再把两车各运的数量换成同一批货的份额，才能相加求轮数。"
+    },
+    {
+      "prerequisite": "math.work-out-a-starting-offset-that-equalizes-track-distances-for-a-given-finish",
+      "unlocks": "math.pep6a-lane-start",
+      "strength": "helpful",
+      "reason": "两道直段等长时，外道应前移的长度只取决于多跑的弯道弧长。一个半圆与两个半圆需要不同的补偿量。"
+    },
+    {
+      "prerequisite": "chinese.write-reproducible-instructions-with-checkable-results",
+      "unlocks": "math.pep6a-measure-rim",
+      "strength": "helpful",
+      "reason": "把起止标记、操作顺序和复查条件写清，读者才能判断绕测或滚测是否真的量到完整一周。"
+    },
+    {
+      "prerequisite": "math.compose-repeat-pattern-by-local-transform-rules",
+      "unlocks": "math.pep6a-motif-centres",
+      "strength": "helpful",
+      "reason": "一组同心圆平移重复时，组与组之间只改变圆心，同一组内只改变半径，两个规则要分开执行。"
+    },
+    {
+      "prerequisite": "civics.consumer-choice-effects",
+      "unlocks": "math.pep6a-paper-repeat",
+      "strength": "helpful",
+      "reason": "先用单件耗用的分数累加出总需求，再扣除还能用的余料，就能按实际需要购买并安排剩料用途。"
+    },
+    {
+      "prerequisite": "english.follow-food-route-from-source-to-table",
+      "unlocks": "math.pep6a-rate-yield",
+      "strength": "helpful",
+      "reason": "按英文说明追踪食材从来源到加工再到供应的先后，能确定出品率的分母是原料量，分子是成品量。"
+    },
+    {
+      "prerequisite": "math.match-the-time-unit-to-a-work-rate-before-multiplying",
+      "unlocks": "math.pep6a-roller-time",
+      "strength": "helpful",
+      "reason": "每分钟转数限定了时间单位，先把运行时长换成分钟，所得总圈数才能与每圈前进距离相乘。"
+    },
+    {
+      "prerequisite": "math.pep3b-equal-panels",
+      "unlocks": "math.pep6a-split-farm",
+      "strength": "helpful",
+      "reason": "先把总面积细分成可平均分配的小份，再把每组的面积乘回组数，可以核实等分中没有遗漏或重复。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-roller-swath",
+      "unlocks": "math.pep6a-wheel-turn",
+      "strength": "helpful",
+      "reason": "滚筒无滑动时一圈前进一个底面周长，行程就是覆盖长条的长度，再乘接触宽度才得到面积。"
+    },
+    {
+      "prerequisite": "math.use-two-radii-to-recover-a-diameter",
+      "unlocks": "math.pep6b-circumference-cone",
+      "strength": "helpful",
+      "reason": "用底面周长除以圆周率先得到直径，再从直径中找出半径，才能用半径的平方计算圆锥底面积。"
+    },
+    {
+      "prerequisite": "math.pep5a-matching-altitude",
+      "unlocks": "math.pep6b-cone-height",
+      "strength": "helpful",
+      "reason": "平面图形选底后要找对应的垂线。把这个判断用于圆锥的轴截面，可以排除从顶点连到圆周的斜边。"
+    },
+    {
+      "prerequisite": "civics.save-water-by-matching-use-to-need",
+      "unlocks": "math.pep6b-cup-room",
+      "strength": "helpful",
+      "reason": "先按容器内径和使用水深算出所需水量，再查接水时在哪一步多放了水，才能提出具体的节水办法。"
+    },
+    {
+      "prerequisite": "math.pep5a-divisor-impact",
+      "unlocks": "math.pep6b-cylinder-conserve",
+      "strength": "helpful",
+      "reason": "同一块材料改形时，原体积是固定的被除数，圆形底面积作除数，可先据此判断高度怎样变化。"
+    },
+    {
+      "prerequisite": "english.jieli5b-direct-over-and-fence-in-a-paper-model-caption",
+      "unlocks": "math.pep6b-fence-paving",
+      "strength": "helpful",
+      "reason": "读懂纸模中 fence 所指的边栏和 over 表示的上方位置，能分清沿边围一圈与在内部铺满两种任务。"
+    },
+    {
+      "prerequisite": "math.soil-volume-common-unit",
+      "unlocks": "math.pep6b-recast-volume",
+      "strength": "helpful",
+      "reason": "土方从坑中移到新位置，先把深度与坑底尺寸统一为米，再按不损耗且松紧不变的条件用同一体积求新厚度。"
+    },
+    {
+      "prerequisite": "civics.community-environment-habit-evaluation",
+      "unlocks": "math.pep6b-remaining-paper",
+      "strength": "helpful",
+      "reason": "把班级用纸的前后记录放到相同天数和任务下比较，再用本周已用数调整余下每日限量，才能检验减量目标。"
+    },
+    {
+      "prerequisite": "math.pep5a-scale-contrast",
+      "unlocks": "math.pep6b-scale-edges",
+      "strength": "helpful",
+      "reason": "长和宽都按同一倍率变化时，长宽之商不变而面积会按倍率的平方变化，可用这两点复核缩放。"
+    },
+    {
+      "prerequisite": "english.use-an-english-shadow-story-to-plan-a-fair-comparison",
+      "unlocks": "math.pep6b-shadow-height",
+      "strength": "helpful",
+      "reason": "读懂英文记录中的测量时刻，选出同一时地的影长，才能用竖杆高度和影长的比估算树高。"
+    },
+    {
+      "prerequisite": "math.bnu-five-lower-equal-bundles",
+      "unlocks": "math.pep6b-substitute-blocks",
+      "strength": "helpful",
+      "reason": "把大图形按等值关系换成若干个小图形，替换后的份数就对应总量与倍数方程中的各项。"
+    },
+    {
+      "prerequisite": "english.map-scale-label-versus-unscaled-picture-in-english",
+      "unlocks": "math.pep6b-unified-map",
+      "strength": "helpful",
+      "reason": "先读懂英文地图是否按比例绘制，再把图上与实地距离换成相同单位，才能写成前项为 1 的数字比例尺。"
+    },
+    {
+      "prerequisite": "math.compare-unit-rate-choice-by-division",
+      "unlocks": "math.pep6b-wall-volume",
+      "strength": "helpful",
+      "reason": "比较两种墙体要先把不同长度的耗材量换成每米用量，再用同一份余料求各自可增加的长度。"
+    },
+    {
+      "prerequisite": "english.pep-three-lower-distinct-choice-chart",
+      "unlocks": "math.percent-equivalent-decimal-and-fraction",
+      "strength": "helpful",
+      "reason": "把英文统计图中的选项字母与人数一一对应，再将人数占总数的分数改写为百分之一的份数，可以避免读错数据。"
+    },
+    {
+      "prerequisite": "math.pep6a-sport-query",
+      "unlocks": "math.predict-first-circular-meeting-or-lapping-time-from-known-lap-times",
+      "strength": "helpful",
+      "reason": "把快慢统一为每分钟完成的圈数，并明确第一次相遇与第一次套圈各按什么条件计数，才能选择求和还是求差。"
+    },
+    {
+      "prerequisite": "math.pep6a-ring-gap",
+      "unlocks": "math.preserve-remaining-area-when-moving-a-fully-contained-circular-hole",
+      "strength": "helpful",
+      "reason": "相减时同样大的圆孔面积可以抵消，平移圆孔只要没有越出外圆，就不会改变需要扣掉的面积。"
+    },
+    {
+      "prerequisite": "math.ratio-batch-limiting-material-and-feasible-scale",
+      "unlocks": "math.proportion-equal-ratios-find-missing-term",
+      "strength": "helpful",
+      "reason": "固定配比可以列出两个相等的比求缺项，算出的搭配量还要与库存核对，才能找到限制总份数的材料。"
+    },
+    {
+      "prerequisite": "english.she54-six-upper-distinct-missing-shopping-item",
+      "unlocks": "math.ratio-allocation",
+      "strength": "helpful",
+      "reason": "从英文对话找出已有食材的数量，再从按比算出的各项需求中分别扣除，才能列出准确的补购清单。"
+    },
+    {
+      "prerequisite": "math.pep6b-share-ratio",
+      "unlocks": "math.ratio-total-vs-difference-recover-unit",
+      "strength": "helpful",
+      "reason": "两个部分的差对应份数之差，求其中一部分占整体时则要合计份数，两次计算的分母来自不同问题。"
+    },
+    {
+      "prerequisite": "chinese.turn-observation-notes-into-an-audience-script",
+      "unlocks": "math.reconcile-dry-mass-and-water-share-against-the-same-wet-mass",
+      "strength": "helpful",
+      "reason": "讲解称量记录时保留测量条件与共同的原质量，听众才能复算干物比例和失水比例，检查两者是否互补。"
+    },
+    {
+      "prerequisite": "math.pep6a-boundary-area",
+      "unlocks": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region",
+      "strength": "helpful",
+      "reason": "外侧围边按外圆周长计，外圈铺面按两圆面积差计。确定外半径时从圆心到边缘只经过一次路宽。"
+    },
+    {
+      "prerequisite": "english.read-celsius-and-fahrenheit-labels-in-english",
+      "unlocks": "math.sh54-6a-absolute-preimages",
+      "strength": "helpful",
+      "reason": "读英语温度记录要保留摄氏或华氏单位，并用表示零上、零下的词确定温度线上的方向。"
+    },
+    {
+      "prerequisite": "math.pep6b-cold-range",
+      "unlocks": "math.sh54-6a-opposite-span",
+      "strength": "helpful",
+      "reason": "跨零温差是两端到零距离的和。一对相反数到零等距，可把总温差平分后恢复两次读数。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-afford",
+      "unlocks": "math.split-an-unshared-and-a-shared-work-phase-before-dividing-by-combined-rates",
+      "strength": "helpful",
+      "reason": "要说明能否抽出时间，先把独做和合做的用时相加，再从总时限中扣除任务所需时间，才能判断额外安排。"
+    },
+    {
+      "prerequisite": "math.pep3b-rectangle-perimeter",
+      "unlocks": "math.tangent-circle-in-square-fit-by-diameter",
+      "strength": "helpful",
+      "reason": "长方形的半周长是长与宽之和。用它找出短边后，扣掉两侧留空的长度，才能确定可容纳的最大圆直径。"
+    },
+    {
+      "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+      "unlocks": "math.translate-forty-five-degree-bearings-using-grid-diagonal-distance",
+      "strength": "helpful",
+      "reason": "写方位说明时交代起点、指北方向和距离标记所指的线段，听者才能把斜向距离换成格数并复原终点。"
     }
   ],
   "questions": [

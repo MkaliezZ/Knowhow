@@ -6,6 +6,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 from export_core_practice import KEY, SHEET, figure_svg, question_rows, table
+from export_english_unit import write_english_unit
 from export_grade_practice import entry
 from export_handoff import put
 
@@ -176,6 +177,12 @@ def build(directory, output):
                 for path in sorted((directory / 'pep-check').glob('*')):
                     if path.name in ('README.md', 'checklist.csv'):
                         put(archive, path.relative_to(directory).as_posix(), path.read_bytes())
+                unit = directory / 'english.json'
+                if unit.is_file():
+                    english = read(unit)
+                    # Older handoffs store a list of preparatory observations here.
+                    if isinstance(english, dict) and 'activities' in english:
+                        write_english_unit(archive, english)
                 web = directory / 'web.json'
                 write_pairs(archive, pages, read(web) if web.is_file() else None)
                 if (directory / 'math-web.json').is_file():
