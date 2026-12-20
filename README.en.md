@@ -15,15 +15,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R676
+## Current status · R677
 
-The core graph contains **26,040 topics**, **152,424 diagnostic questions** and **51,118 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 386 diagnostic questions.
+The core graph contains **26,052 topics**, **152,448 diagnostic questions** and **51,142 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 386 diagnostic questions.
 
-In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. Page-linked exercises cover all 152 math records for Grades 1–8 and all 330 English records for Grades 3–7. All 20 Grade 7 geography records, 18 atlases and 18 biology records now have page-linked exercises. This update links 18 Grade 8 math records to 36 basic and transfer questions. Another 56 Grade 8 records have reviewed source images and await exercises. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path. Edition and source checks remain for 258 catalog records, and 21 textbook page references need verification. These lists may overlap. Use the R675 page review with the R676 developer handoff. Full edition coverage and classroom acceptance remain open.
+In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. Page-linked exercises cover all 152 math records for Grades 1–8 and all 362 English records for Grades 3–8. All 20 Grade 7 geography records, 18 atlases and 18 biology records now have page-linked exercises. This update links 12 Grade 8 English records to 24 basic and transfer questions. Another 44 Grade 8 records have reviewed source images and await exercises. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path. Edition and source checks remain for 246 catalog records, and 21 textbook page references need verification. These lists may overlap. Use the R675 page review with the R677 developer handoff. Full edition coverage and classroom acceptance remain open.
 
 ## Development and handoff
 
-- [Handoff notes](handoff/R676/README.md) · [Download ZIP](handoff/R676/Knowhow-R676-handoff.zip) · [Verification script](handoff/R676/verify.py) · [Grade 8 math page matches](handoff/R676/pages.json)
+- [Handoff notes](handoff/R677/README.md) · [Download ZIP](handoff/R677/Knowhow-R677-handoff.zip) · [Verification script](handoff/R677/verify.py) · [Grade 8 English page matches](handoff/R677/pages.json)
 - [R675 page review](handoff/R675/README.md) · [Download review ZIP](handoff/R675/Knowhow-R675-handoff.zip) · [Book list](handoff/R675/review.json)
 - [Topics and questions](content/subjects/) · [Textbooks](content/textbooks/) · [Standards and coverage](content/standards/STATUS.md) · [Update history](https://github.com/MkaliezZ/Knowhow/blob/212265dec123b6372db0630a0e755917a7ce8a50/README.en.md)
 - Include sources, intended grades and question IDs with contributions. Run `cargo test --release --locked`.
