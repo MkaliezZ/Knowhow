@@ -7760,6 +7760,21 @@
             "english.regular-plural-word-endings.pep7u-p013-basic",
             "english.regular-plural-word-endings.pep7u-p013-transfer"
           ]
+        },
+        {
+          "name": "接力版小学英语（2022课标修订）",
+          "volume": "四年级下册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "Ask and answer",
+          "chapter": "Ask and answer · 第47页 · 按词尾形式拼写常见规则复数",
+          "location": "印刷第 47 页 · 国家平台第 56 图。从食物图卡中的 potatoes 和 tomatoes 提取复数词尾，换到新的商品标签。题目为原创选练。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6a850434-e0b2-405b-9abe-6d9f7b2503dc&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6a850434-e0b2-405b-9abe-6d9f7b2503dc.t/zh-CN/1772437802788/transcode/image/56.jpg",
+          "diagnostic_questions": [
+            "english.regular-plural-word-endings.r687.basic",
+            "english.regular-plural-word-endings.r687.transfer"
+          ]
         }
       ]
     },
@@ -125792,6 +125807,21 @@
             "english.event-host-give-cue-and-hand-over-clearly.supplement-386-03-basic",
             "english.event-host-give-cue-and-hand-over-clearly.supplement-386-03-transfer"
           ]
+        },
+        {
+          "name": "沪教版初中英语（五四学制·新教材）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "初中",
+          "unit": "Unit 1 · Speaking",
+          "chapter": "Unit 1 · Speaking · 第11页 · 用英语给活动出场提示并清楚交接给下一位",
+          "location": "印刷第 11 页 · 国家平台第 18 图。从活动安排图中读取主持人与下一项任务，再按节目顺序作口头交接。题目为原创选练。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec3945f9-9e54-f3f1-471c-45d9675fa73b&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/18.jpg",
+          "diagnostic_questions": [
+            "english.event-host-give-cue-and-hand-over-clearly.r687.basic",
+            "english.event-host-give-cue-and-hand-over-clearly.r687.transfer"
+          ]
         }
       ]
     },
@@ -127523,6 +127553,21 @@
           "diagnostic_questions": [
             "english.read-flood-closure-map-and-verified-update.q1",
             "english.read-flood-closure-map-and-verified-update.q4"
+          ]
+        },
+        {
+          "name": "沪教版初中英语（五四学制·新教材）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "初中",
+          "unit": "Unit 2 · Writing",
+          "chapter": "Unit 2 · Writing · 第26页 · 根据模拟汛期通知区分关闭路段和确认可用的安排",
+          "location": "印刷第 26 页 · 国家平台第 33 图。从活动通知中提取时间、地点和规则，在模拟汛期更新中核对有效安排。题目为原创选练。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec3945f9-9e54-f3f1-471c-45d9675fa73b&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec3945f9-9e54-f3f1-471c-45d9675fa73b.t/zh-CN/1771057435928/transcode/image/33.jpg",
+          "diagnostic_questions": [
+            "english.read-flood-closure-map-and-verified-update.r687.basic",
+            "english.read-flood-closure-map-and-verified-update.r687.transfer"
           ]
         }
       ]
@@ -298940,6 +298985,12 @@
       "unlocks": "english.study-interview-past-method",
       "strength": "helpful",
       "reason": "转述采访时保留人物与时间限制。"
+    },
+    {
+      "prerequisite": "chinese.formal-notice-required-fields",
+      "unlocks": "english.read-flood-closure-map-and-verified-update",
+      "strength": "helpful",
+      "reason": "写学校通知时要交代适用对象、时间、地点和行动要求，读英文更新时也逐项复核。"
     }
   ],
   "questions": [
@@ -630677,6 +630728,102 @@
       "hint": "分辨 my brother 和 I，再听 this year 前的内容。",
       "feedback": "去年暑假看电影的是哥哥或弟弟，受访者听短故事并跟读单词，今年也看电影。",
       "audio": "english-r668-study-interview-transfer.wav"
+    },
+    {
+      "id": "english.regular-plural-word-endings.r687.basic",
+      "topic": "english.regular-plural-word-endings",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "摊位上有三个番茄。哪张英语标签的拼写正确？",
+      "options": [
+        "three tomato",
+        "three tomatos",
+        "three tomatoes"
+      ],
+      "correct": 2,
+      "hint": "看 tomato 的复数末尾是否有 es。",
+      "feedback": "这里有三个番茄，要用复数。tomato 的复数是 tomatoes，和 potatoes 一样以 oes 结尾。"
+    },
+    {
+      "id": "english.regular-plural-word-endings.r687.transfer",
+      "topic": "english.regular-plural-word-endings",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "给两盒草莓和四个玩具写英文清单。只看 strawberry 和 toy 的复数，哪项都正确？",
+      "options": [
+        "strawberries, toys",
+        "strawberrys, toies",
+        "strawberries, toies"
+      ],
+      "correct": 0,
+      "hint": "比较两个 y 前面各是什么字母。",
+      "feedback": "strawberry 的 y 前是辅音字母 r，改 y 为 i 再加 es。toy 的 y 前是元音字母 o，直接加 s。"
+    },
+    {
+      "id": "english.event-host-give-cue-and-hand-over-clearly.r687.basic",
+      "topic": "english.event-host-give-cue-and-hand-over-clearly",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "活动卡写着“Host: Lin. First: Song by Amy. Next: Story by Tom.” 歌曲刚结束。Lin 应说哪句？",
+      "options": [
+        "Tom is our host. I will tell the story.",
+        "Welcome, Amy. Please sing the first song now.",
+        "Thank you, Amy. Tom, please tell us your story."
+      ],
+      "correct": 2,
+      "hint": "先看谁在主持，再找 Next 后面的人和任务。",
+      "feedback": "主持人 Lin 要感谢刚唱完的 Amy，并把发言交给讲故事的 Tom。"
+    },
+    {
+      "id": "english.event-host-give-cue-and-hand-over-clearly.r687.transfer",
+      "topic": "english.event-host-give-cue-and-hand-over-clearly",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "主持人收到更新“Ben will show his pictures after the game. The dance will come last.” 游戏刚结束，怎样把舞台交给下一位？",
+      "options": [
+        "That was a fun game. Ben, please show us your pictures.",
+        "It’s time for our last dance. Ben can wait.",
+        "Thank you, Ben. Now let’s start the game."
+      ],
+      "correct": 0,
+      "hint": "找更新中 after the game 所接的活动。",
+      "feedback": "游戏后是 Ben 展示图片，舞蹈排在最后。串词要给 Ben 清楚的出场信号。"
+    },
+    {
+      "id": "english.read-flood-closure-map-and-verified-update.r687.basic",
+      "topic": "english.read-flood-closure-map-and-verified-update",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "学校演练卡写着“School notice, 8:00. River Road is closed. Please meet at the library at 9:00.” 哪句转述正确？",
+      "options": [
+        "八点到 River Road 集合。",
+        "九点集合，集合地点还没定。",
+        "九点到图书馆集合，不走 River Road。"
+      ],
+      "correct": 2,
+      "hint": "区分通知发出时间和集合时间。",
+      "feedback": "8:00 是发出通知的时间。closed 表示道路关闭，meet at the library 指明集合点。"
+    },
+    {
+      "id": "english.read-flood-closure-map-and-verified-update.r687.transfer",
+      "topic": "english.read-flood-closure-map-and-verified-update",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "学校演练通知先写“Meet at Gate A at 10:00.” 随后更新“9:30 update: Gate A is closed. Use Gate B. The time is the same.” 应怎样提醒同伴？",
+      "options": [
+        "Meet at Gate A at 10:00.",
+        "Meet at Gate B at 9:30.",
+        "Meet at Gate B at 10:00."
+      ],
+      "correct": 2,
+      "hint": "找出哪一项改变了，哪一项保持不变。",
+      "feedback": "新通知只把入口改成了 B 门。9:30 是更新时间，原定十点集合没有改变。"
     }
   ]
 }

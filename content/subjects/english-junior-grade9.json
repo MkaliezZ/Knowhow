@@ -46997,6 +46997,21 @@
             "english.track-which-partner-agreed-to-what-in-an-international-news-update.theme7-news-partners",
             "english.track-which-partner-agreed-to-what-in-an-international-news-update.theme7-news-update"
           ]
+        },
+        {
+          "name": "冀教版初中英语（2024年审定）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Unit 2 Communication · 原创迁移练习",
+          "chapter": "Unit 2 Communication · 原创迁移练习 · 第27页 · 用英语简讯分清跨国合作的参与方、共同约定和待议事项",
+          "location": "印刷第 27 页 · 国家平台第 33 图。用团队计划表中的参与者、任务和时间整理合作简讯，区分共同确认与单方建议。原创迁移练习：按更新内容修订合作简讯。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1b40f564-90cc-47d8-d7fd-9ce4362cc82d&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1b40f564-90cc-47d8-d7fd-9ce4362cc82d.t/zh-CN/1786458575961/transcode/image/33.jpg",
+          "diagnostic_questions": [
+            "english.track-which-partner-agreed-to-what-in-an-international-news-update.r687.basic",
+            "english.track-which-partner-agreed-to-what-in-an-international-news-update.r687.transfer"
+          ]
         }
       ],
       "aliases": []
@@ -47630,6 +47645,21 @@
           "diagnostic_questions": [
             "english.read-an-expedition-diary-with-problems-responses-and-limits.appendix5-identify-the-date-place-and-response-from-an-ice-sheet-note",
             "english.read-an-expedition-diary-with-problems-responses-and-limits.bnu-r2-u5-p37-transfer"
+          ]
+        },
+        {
+          "name": "外研版初中英语（五四学制·新教材）",
+          "volume": "九年级全一册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Unit 3 · No limits",
+          "chapter": "Unit 3 · No limits · 第39页 · 从英语探险日记梳理困难、应对、进度和未确定结果",
+          "location": "印刷第 39 页 · 国家平台第 45 图。从登山记录中找困难与行动的因果关系，在原创探险日记中区分已完成和计划中的路段。题目为原创选练。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed902c9b-1f3a-9106-f610-a2a16e2cd73f&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/45.jpg",
+          "diagnostic_questions": [
+            "english.read-an-expedition-diary-with-problems-responses-and-limits.r687.basic",
+            "english.read-an-expedition-diary-with-problems-responses-and-limits.r687.transfer"
           ]
         }
       ]
@@ -83707,6 +83737,12 @@
       "unlocks": "english.late-arrival-repair",
       "strength": "helpful",
       "reason": "保留时间限制，避免提出已经来不及的安排。"
+    },
+    {
+      "prerequisite": "civics.trace-contributions-to-cooperative-results",
+      "unlocks": "english.track-which-partner-agreed-to-what-in-an-international-news-update",
+      "strength": "helpful",
+      "reason": "评价国际合作项目时要区分共同承诺、单方意向和实际完成的任务，分别核对参与记录。"
     }
   ],
   "questions": [
@@ -155428,6 +155464,70 @@
       "correct": 2,
       "hint": "比较步行时间与闭馆前剩余时间。",
       "feedback": "步行需要二十分钟，今天来不及。回应先宽慰，再提出改日参观。"
+    },
+    {
+      "id": "english.read-an-expedition-diary-with-problems-responses-and-limits.r687.basic",
+      "topic": "english.read-an-expedition-diary-with-problems-responses-and-limits",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "读探险日记“Day 4, North Camp. Thick fog hid the path, so we stayed in camp and checked our map. We hope to reach the lake tomorrow.” 哪项已发生？",
+      "options": [
+        "The team lost the map in the fog.",
+        "The team reached the lake on Day 4.",
+        "The team stayed at North Camp because of the fog."
+      ],
+      "correct": 2,
+      "hint": "把 so 前后的事实与 hope 后的愿望分开。",
+      "feedback": "大雾挡住道路，所以队员留在营地查看地图。到湖边仍是第二天的愿望。"
+    },
+    {
+      "id": "english.read-an-expedition-diary-with-problems-responses-and-limits.r687.transfer",
+      "topic": "english.read-an-expedition-diary-with-problems-responses-and-limits",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "前一天的计划是登顶。今天的日记写道“Day 6. We repaired the radio and reached the ridge. With snow falling again, we turned back before the summit.” 哪个标题最符合今天的记录？",
+      "options": [
+        "Broken radio keeps the team in camp all day",
+        "Team reaches the summit despite snow",
+        "Radio fixed, ridge reached, summit still ahead"
+      ],
+      "correct": 2,
+      "hint": "核对表示完成的动词和 before the summit。",
+      "feedback": "队员修好了电台并到达山脊，在登顶之前折返。标题应同时保留已取得的进展和未达到的目标。"
+    },
+    {
+      "id": "english.track-which-partner-agreed-to-what-in-an-international-news-update.r687.basic",
+      "topic": "english.track-which-partner-agreed-to-what-in-an-international-news-update",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "读模拟校报简讯“Schools in China and Kenya agreed to share monthly rainfall records. The Kenyan students also suggested a joint exhibition. The Chinese team will discuss it next week.” 双方已同意什么？",
+      "options": [
+        "Moving the exhibition to China.",
+        "Holding a joint exhibition next week.",
+        "Sharing monthly rainfall records."
+      ],
+      "correct": 2,
+      "hint": "看 agreed to 的内容，再区分 suggested 和 will discuss。",
+      "feedback": "双方已经同意分享月度降雨记录。联合展览是肯方建议，下周讨论不等于下周举行。"
+    },
+    {
+      "id": "english.track-which-partner-agreed-to-what-in-an-international-news-update.r687.transfer",
+      "topic": "english.track-which-partner-agreed-to-what-in-an-international-news-update",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "跨国河流保护项目的旧简讯说双方计划六月公布地图。更新写道“Both teams have moved the release to July. Team A offered to add photos, but Team B has not replied.” 哪句可作最新摘要？",
+      "options": [
+        "Both teams will release the map in June with photos.",
+        "Team B has refused to include any photos.",
+        "Both teams agreed on July. The photo idea is still open."
+      ],
+      "correct": 2,
+      "hint": "先找双方都确认的改动，再判断沉默能否说明反对。",
+      "feedback": "双方已把发布时间改到七月。A 队提议加入照片，B 队没有回复，不能写成接受或拒绝。"
     }
   ]
 }
