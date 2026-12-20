@@ -1,5 +1,7 @@
 # 浙科版生物学 · 选择性必修1 稳态与调节 · 按页选练
 
+R690 复核[印刷第 82 页](https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=90)（电子第 90 页）。图 4-10 支持特异性概念辨析，未提供原拓展题所用的检测资料。该题的教材出处仍待核。
+
 选择高中生物、11 年级、「浙科版」和「选择性必修1 稳态与调节」。浙江科学技术出版社。[国家平台整册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2&catalogType=tchMaterial&subCatalog=dzjc) · [目录一](https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=7) · [目录二](https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=8) · [内环境与稳态](https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=9) · [神经调节](https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=25) · [体液调节](https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=51) · [免疫调节](https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=77) · [植物生命活动的调节](https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=103)
 
 书页第 1–123 页对应 PDF 第 9–131 页。各页可独立选择一组基础题和迁移题，题号互不重复。PDF 第 1–8 页含封面、版权、寄语、空页和目录。

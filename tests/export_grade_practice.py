@@ -118,7 +118,7 @@ def curriculum_guide(subject, standards, entries, activities):
         yield [key, title, kind, section, *entries[subject, section], basic, transfer, observation]
 
 
-def page_pair(topic, questions, row, evidence=None):
+def page_pair(topic, questions, row, evidence=None, preferred=None):
     """Choose both modes from one placement. Never borrow a later grade's exercise."""
     grade = topic['grade']
     included = set(row[6:8] + row[11:13])
@@ -140,11 +140,14 @@ def page_pair(topic, questions, row, evidence=None):
             ids = [basic, transfer]
             linked = evidence is not None and shared_rows(evidence, basic, transfer)
             rank = (kind != '教材', grade - level, kind == '补充资料', not linked,
-                    len(set(ids) - included), ids != row[6:8], ids != row[11:13])
+                    len(set(ids) - included), ids != row[6:8], ids != row[11:13],
+                    bool(preferred and entry.get('reference') != preferred))
             candidates.append((rank, entry, ids))
     if not candidates:
         raise ValueError(f"No page pair at or below Grade {grade}: {topic['id']}")
     _, entry, ids = min(candidates, key=lambda item: item[0])
+    if preferred and entry.get('reference') != preferred:
+        raise ValueError(f"Reviewed placement no longer matches: {topic['id']}")
     return entry, ids
 
 
@@ -169,11 +172,13 @@ def materials(groups, page_pairs=None):
         for link in pack['links']:
             if link['reason'].strip():
                 links.setdefault(frozenset((link['prerequisite'], link['unlocks'])), link['reason'])
+    preferred = {t['topic']: t['preferred_reference'] for t in read('practice/grade-review-tasks.json')
+                 if 'preferred_reference' in t} if page_pairs is not None else {}
     evidence = standard_rows(questions, routes) if page_pairs is not None else None
     for key, topic in placements.items():
         grade = topic['grade']
         if page_pairs is not None:
-            edition, pair = page_pair(topic, questions, routes[key], evidence)
+            edition, pair = page_pair(topic, questions, routes[key], evidence, preferred.get(key))
             page_pairs[key] = edition, pair, shared_rows(evidence, *pair)
             wanted.update(pair)
         for e in topic.get('editions', []):
@@ -240,6 +245,34 @@ def write_performance_tasks(z, groups):
         folder = f'grade-{grade}/英语/'
         table(z, entry(folder + 'student/课堂活动.csv'), student)
         table(z, entry(folder + 'teacher/课堂活动参考.csv'), teacher)
+
+
+def write_review_tasks(z, groups, data):
+    """Provide tasks on individual links, even if another path later becomes shorter."""
+    _, titles, links, _, levels = data
+    routes = {row[2]: row for rows in groups.values() for row in rows}
+    sheets = defaultdict(lambda: (
+        [['编号', '活动方式', '任务', '我的回答']],
+        [['编号', '知识点编号', '知识点', '教师准备', '参考回答', '关联学科', '关联年级',
+          '关联编号', '关联知识点', '关联理由', '课标或活动条目', '基础题', '迁移题']]))
+    seen = set()
+    for task in read('practice/grade-review-tasks.json'):
+        code, key, peer = task['id'], task['topic'], task['peer']
+        subject, grade = levels[key]
+        other_subject, other_grade = levels[peer]
+        if (code in seen or key == peer or not 1 <= other_grade <= grade <= 9
+                or (subject, grade) != (task['subject'], task['grade'])
+                or not all(task[field].strip() for field in ('id', 'prompt', 'teacher', 'model', 'mode'))):
+            raise ValueError(f'Invalid review task {code}')
+        seen.add(code)
+        student, teacher = sheets[grade, subject]
+        student.append([code, task['mode'], task['prompt'], ''])
+        teacher.append([code, key, titles[key], task['teacher'], task['model'], other_subject,
+                        other_grade, peer, titles[peer], links[frozenset((key, peer))], *routes[key][5:8]])
+    for (grade, subject), (student, teacher) in sorted(sheets.items()):
+        folder = f'grade-{grade}/{subject}/'
+        table(z, entry(folder + 'student/关联练习.csv'), student)
+        table(z, entry(folder + 'teacher/关联练习参考.csv'), teacher)
 
 
 def write_group(z, grade, subject, rows, data, activities, commit, files, page_pairs=None, entries=None):
@@ -334,6 +367,7 @@ def build(output, commit=None, *, include_pages=False):
                                                page_pairs, entries))
                 write_english_cards(z, data)
                 write_performance_tasks(z, groups)
+                write_review_tasks(z, groups, data)
                 table(z, entry('summary.csv'), summary)
                 media = '录音列链接到 GitHub，需要联网播放。' if commit else '录音列指向 student 目录下的 WAV 文件。'
                 pages_note = (
@@ -351,6 +385,7 @@ def build(output, commit=None, *, include_pages=False):
                     '不限教材时选“普通基础题”和“普通迁移题”两列。相同题号只收录一次。\n' + pages_note +
                     '三至九年级英语课堂活动按编号查教师参考。课标登记题号供另行选练，课堂任务接受等义表达。\n'
                     '六年级英语另有原创任务与教师参考。两类活动均独立于教材原页题和题量统计。\n'
+                    '一年级数学和三至九年级英语另附关联练习。听辨任务请教师按参考表朗读。活动按编号查阅，不计入诊断题数。\n'
                     '跨科箭头表示查阅顺序。预备级英语需另做课堂活动，课前作答不能代替课堂观察。\n'
                 ).encode('utf-8-sig'))
         except BaseException:

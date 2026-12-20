@@ -40,6 +40,9 @@ def reviewed_pairs(pages):
     for p in pages:
         key, grade = p['topic'], p['grade']
         topic = topics[key]
+        web = p.get('format') == 'HTML'
+        if web and ('printed' in p or '#page=' in p['reference'] or not p.get('subsection')):
+            raise ValueError(f'Expected a web section without a printed page for {key}')
         if topic['grade'] != p['topic_grade'] or any(topic[f] != p[f] for f in ('subject', 'title')):
             raise ValueError(f'Wrong main grade or topic for {key}')
         placement, = [e for e in topic['editions'] if e.get('diagnostic_questions') == p['questions']
@@ -69,12 +72,14 @@ def reviewed_pairs(pages):
         pair = [questions[q] for q in p['questions']]
         for i, question in enumerate(pair):
             if (question['topic'] != key or bool(question.get('transfer')) != bool(i)
-                    or not question.get('textbook_only') or question.get('preview') or question.get('audio')):
+                    or (not web and not question.get('textbook_only'))
+                    or question.get('preview') or question.get('audio')):
                 raise ValueError(f'Invalid or unsupported item {question["id"]}')
         label = str(span[0]) if span[0] == span[1] else f'{span[0]}–{span[1]}'
         yield p, pair, [
             key, topic['title'], topic['subject'], topic['grade'], label, p['name'], p['volume'],
-            p['unit'], p['chapter'], p['printed'], p['reference'], p['observation'], *p['questions'],
+            p['unit'], p['chapter'], p['subsection'] if web else p['printed'],
+            p['reference'], p['observation'], *p['questions'],
             '课标题证' if evidence else '解读主题，正式条款待核', p['section'],
             '、'.join(map(str, p['standard_pages'])), p['standard_reference'],
             p.get('standard_status') or p.get('standard_check', ''), *peers, p.get('classroom_observation', ''),
@@ -112,19 +117,32 @@ def write_math_web(archive, web):
     table(archive, entry('teacher/数学网页与选练.csv'), guides)
 
 
-def write_pairs(archive, pages):
+def write_pairs(archive, pages, web=None):
     guides = [['知识点编号', '知识点', '学科', '主年级', '教材选练年级', '版本', '册次', '单元',
                '栏目', '印刷页', '原页', '原页与选练的关系', '基础题', '迁移题', '对应方式', '条目或主题',
                '课标印刷页', '课标或解读链接', '核查说明', '原学科', '同科知识点', '同科编号', '同科理由',
                '关联学科', '跨科知识点', '跨科编号', '跨科理由', '课堂观察']]
     groups = defaultdict(lambda: ([SHEET], [KEY]))
-    for p, pair, guide in reviewed_pairs(pages):
-        student, teacher = groups[p['subject']]
-        guides.append(guide)
+    if web:
+        guides[0].extend(['资料类型', '年级说明', '补充核验链接', '源稿行号'])
+    sections = [guides[0][:9] + ['网页小节'] + guides[0][10:]]
+    for p, pair, guide in reviewed_pairs(pages + (web or [])):
+        online = p.get('format') == 'HTML'
+        label = p['subject'] + ('-网页拓展' if online else '')
+        student, teacher = groups[label]
+        if web:
+            guide.extend([p['material_kind'], p.get('grade_note', ''),
+                          p.get('source_reference') or p.get('standard_transcription', ''),
+                          p.get('source_lines', '')])
+        if online:
+            guide[18] = p['source_status']
+            sections.append(guide)
+        else:
+            guides.append(guide)
         for q in pair:
             image = ''
             if q.get('figure'):
-                image = f'figures/{p["subject"]}-{len(student):04}.svg'
+                image = f'figures/{label}-{len(student):04}.svg'
                 put(archive, 'student/' + image, figure_svg(q['figure']))
             item, answer = question_rows(q, p['topic_grade'], p['title'], image, '')
             student.append(item)
@@ -133,6 +151,8 @@ def write_pairs(archive, pages):
         table(archive, entry('student/' + name + '.csv'), student)
         table(archive, entry('teacher/' + name + '.csv'), teacher)
     table(archive, entry('teacher/原页与选练.csv'), guides)
+    if web:
+        table(archive, entry('teacher/网页与选练.csv'), sections)
 
 
 def build(directory, output):
@@ -146,7 +166,8 @@ def build(directory, output):
                 for path in sorted((directory / 'pep-check').glob('*')):
                     if path.name in ('README.md', 'checklist.csv'):
                         put(archive, path.relative_to(directory).as_posix(), path.read_bytes())
-                write_pairs(archive, pages)
+                web = directory / 'web.json'
+                write_pairs(archive, pages, read(web) if web.is_file() else None)
                 if (directory / 'math-web.json').is_file():
                     write_math_web(archive, read(directory / 'math-web.json'))
         except BaseException:

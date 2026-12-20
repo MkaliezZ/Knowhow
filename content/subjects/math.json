@@ -340228,6 +340228,120 @@
       "unlocks": "math.use-repeated-simulation-runs-to-check-an-enumerated-probability",
       "strength": "helpful",
       "reason": "把预报概率和多日结果比较时要统一事件和分母。复核模拟同样要说明每次试验怎样算成功、共做多少次及如何重现。"
+    },
+    {
+      "prerequisite": "math.choose-a-block-face-to-stamp-a-shape",
+      "unlocks": "math.compare-rectangles-by-square-corners-and-different-side-lengths",
+      "strength": "helpful",
+      "reason": "换一面印出的平面图形可能不同。先用纸角比一比四个角，再把相邻两边对齐比较长短。"
+    },
+    {
+      "prerequisite": "math.pep1a-desk-corner",
+      "unlocks": "math.complete-a-number-grid-that-increases-by-one-in-two-directions",
+      "strength": "helpful",
+      "reason": "在方格里找位置要看清上下和左右，填数时还要分开检查每个方向的数怎样变。"
+    },
+    {
+      "prerequisite": "math.pep1a-take-twice",
+      "unlocks": "math.count-a-final-partial-trip-when-every-item-must-be-moved",
+      "strength": "helpful",
+      "reason": "把每次运走的件数分开记，再看是否还有物品没运走。最后一趟没有装满也要记一次。"
+    },
+    {
+      "prerequisite": "math.pep1a-fill-pair",
+      "unlocks": "math.find-unordered-pairs-of-book-prices-that-match-an-exact-total",
+      "strength": "helpful",
+      "reason": "先算剩下多少钱，再用找数字搭档的方法配书。把同一对书换个顺序仍只算一对。"
+    },
+    {
+      "prerequisite": "math.pep1a-bounded-card",
+      "unlocks": "math.integer-between-two-known-bounds",
+      "strength": "helpful",
+      "reason": "把两张已知卡片当成两道关口，要同时比小的数大、比大的数小。"
+    },
+    {
+      "prerequisite": "math.pep1a-model-five",
+      "unlocks": "math.locate-equal-sums-on-an-addition-table-by-trading-one-between-addends",
+      "strength": "helpful",
+      "reason": "把同一堆物品分成两部分，挪动一件时一边多一件，另一边就少一件。加法表中也能找到这样的两格。"
+    },
+    {
+      "prerequisite": "math.pep1a-next-ten",
+      "unlocks": "math.pep1a-nine-near",
+      "strength": "helpful",
+      "reason": "从 9 再添 1 就到 10。拿 10 加同一个数作比较时，要记得把多算的 1 去掉。"
+    },
+    {
+      "prerequisite": "math.pep1a-sports-groups",
+      "unlocks": "math.pep1a-parts-order",
+      "strength": "helpful",
+      "reason": "清点两队合起来的人数时，先数哪一队都要做到每人只数一次。"
+    },
+    {
+      "prerequisite": "math.pep1a-object-shape",
+      "unlocks": "math.pep1a-sort-shapes",
+      "strength": "helpful",
+      "reason": "按形状分清每个物品属于哪一栏，合并记录时只取问题点到的类别。"
+    },
+    {
+      "prerequisite": "math.pep1a-ten-part",
+      "unlocks": "math.pep1a-swap-large",
+      "strength": "helpful",
+      "reason": "先看哪个数只差一点就凑成十。交换加数后，可以从另一个数中分出刚好需要的部分。"
+    },
+    {
+      "prerequisite": "math.pep1b-add-back",
+      "unlocks": "math.pep1a-ten-inverse",
+      "strength": "helpful",
+      "reason": "把凑十的两个数轮流盖住，就能分别用减法找到缺的那一个数。"
+    },
+    {
+      "prerequisite": "math.pep1a-chase-leftover",
+      "unlocks": "math.pep1b-equal-diff",
+      "strength": "helpful",
+      "reason": "把两排物品一一配对，两排同时添一个就多了一对，没配上的数量不变。"
+    },
+    {
+      "prerequisite": "math.pep1a-card-order",
+      "unlocks": "math.pep1b-match-row",
+      "strength": "helpful",
+      "reason": "比较数量先找同一类，再用较大的数减较小的数。不能把不同类别的数误当成一对。"
+    },
+    {
+      "prerequisite": "math.pep1a-dot-trail",
+      "unlocks": "math.pep1b-near-ten",
+      "strength": "helpful",
+      "reason": "沿顺序补齐漏掉的数，再数到两边整十数各要走几步。起点不用算作一步。"
+    },
+    {
+      "prerequisite": "math.pep1a-zero-place",
+      "unlocks": "math.pep1b-swap-cards",
+      "strength": "helpful",
+      "reason": "十位和个位表示的数量不同。交换数字卡后先看十位还能不能表示至少一个十。"
+    },
+    {
+      "prerequisite": "math.pep1a-countdown",
+      "unlocks": "math.sh54-1b-adjacent-integers",
+      "strength": "helpful",
+      "reason": "顺数和倒数都可以检查有没有跳过一个数。从同一个数各走一步就找到它两边的邻数。"
+    },
+    {
+      "prerequisite": "math.keep-one-bundle-while-changing-loose-blocks",
+      "unlocks": "math.sh54-1b-hundred-grid-count",
+      "strength": "helpful",
+      "reason": "把百格图里每满一行看作一整条十块，再把不满一行的散格加上。"
+    },
+    {
+      "prerequisite": "math.pep1b-backtrack",
+      "unlocks": "math.sh54-1b-subtraction-column",
+      "strength": "helpful",
+      "reason": "在减法表中补出得数后，沿相反方向用加法退回去核对，能发现错填的格。"
+    },
+    {
+      "prerequisite": "math.pep1a-compare-total",
+      "unlocks": "math.use-nearby-allowed-sums-to-spot-an-impossible-teen-addition-record",
+      "strength": "helpful",
+      "reason": "检查一个和能否出现时，先用两边允许取的最大数相加，再把得数和目标比较。"
     }
   ],
   "questions": [

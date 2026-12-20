@@ -1,5 +1,7 @@
 # 外研版五四学制六年级英语下册逐页对照
 
+Unit 2 第 18 页是单元导入。查找器材问题时先读第 20 页的问句，再对照第 21 页的回答。得分区域为自编迁移题设置的条件。
+
 本册由程晓堂主编，教育科学出版社与外语教学与研究出版社 2025 年 1 月出版，2026 年 1 月重印，ISBN 978-7-5191-4269-8。五个教学单元在印刷第 2–81 页，总复习在第 82–87 页。主来源的图号为印刷页加六。第 50、63、77 页的重印本单页暂不可读，教材栏目按平台同名早期文件的同印刷页定位，并用重印本范围与顺序核对栏目。 [重印本平台入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=99cfbf74-fae2-cbd7-a2fb-5939f99646d5&catalogType=tchMaterial&subCatalog=tchMaterial) · [书目页与 ISBN](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/2.jpg) · [范围与顺序上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/6.jpg) · [范围与顺序下](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/7.jpg) · [早期平台文件](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=befa8908-a56e-4e2e-9fc7-7e69e6f50ea3&catalogType=tchMaterial&subCatalog=tchMaterial)
 
 选择「初中」「六年级」「外研版初中英语（五四学制·新教材）」「六年级下册」及对应栏目，可筛选 107 处入口。各入口都提供基础题与迁移题，关联 41 个知识点、110 道原创诊断题与 26 段原创配音。教材范围另含资源页、课文注释、单元词表、专名、A–Z 词表和语音附录。书后逐项词汇另有 746 个入口，合计关联 795 道唯一诊断题。 [录音来源及脚本](../audio/AUDIO-SOURCES.md#外研版五四学制六年级英语下册诊断音频)
@@ -33,7 +35,7 @@
 | 单元导入 · 体育活动的场地与规则 | 从英文运动常见问题中找到器材、场地和规则 | [第 18 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/24.jpg) |
 | Get ready · 球类、项目和器材 | 从英文运动常见问题中找到器材、场地和规则 | [第 19 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/25.jpg) |
 | Read to learn · 从常见问题找到对应条目 | 从英文运动常见问题中找到器材、场地和规则 | [第 20 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/26.jpg) |
-| Read to learn · 阅读运动参与及得分条件 | 从英文运动常见问题中找到器材、场地和规则 | [第 21 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/27.jpg) |
+| Read to learn · 阅读运动器材、场地及参与条件 | 从英文运动常见问题中找到器材、场地和规则 | [第 21 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/27.jpg) |
 | Language in action 1 · 比较级和比较对象 | 利用比较级比较两个对象 | [第 22 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/28.jpg) |
 | Language in action 1 · 按共同指标比较 | 利用比较级比较两个对象 | [第 23 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/29.jpg) |
 | Listen up · 从谈话提取运动经历和结果 | 听懂运动访谈里的目标并给出针对性的支持（可播放录音） | [第 24 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/30.jpg) |
