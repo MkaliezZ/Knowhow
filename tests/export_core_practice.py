@@ -142,6 +142,19 @@ def listening_index(archive, content, questions, topics, recordings):
     table(archive, 'teacher/英语听力.csv', [rows[0], *sorted(rows[1:], key=lambda r: (r[1], r[2], r[0]))])
 
 
+def question_rows(item, grade, title, image, audio):
+    key = item['topic']
+    opts = item.get('options', [])
+    caption = item['figure']['caption'] if image else ''
+    task = [item['id'], key, grade, TYPES[item['type']],
+            '迁移' if item.get('transfer') else '基础',
+            '是' if item.get('textbook_only') else '否', item['prompt'],
+            *opts, *([''] * (4-len(opts))), item.get('unit', ''),
+            caption, image, audio, '']
+    solution = [item['id'], key, title, *answer(item), item['hint'], item['feedback']]
+    return task, solution
+
+
 def table(archive, path, rows):
     buf = io.StringIO(newline='')
     writer = csv.writer(buf)
@@ -189,7 +202,7 @@ def build(content, path):
                                                          q.get('transfer', False), q['id'])):
                 key = item['topic']
                 _, grade, title = topics[key]
-                audio = image = caption = ''
+                audio = image = ''
                 if item.get('audio'):
                     name = item['audio']
                     if Path(name).name != name or not name.endswith('.wav'):
@@ -201,15 +214,10 @@ def build(content, path):
                 if item.get('figure'):
                     figures += 1
                     image = f'figures/{figures:05}.svg'
-                    caption = item['figure']['caption']
                     archive.writestr('student/' + image, figure_svg(item['figure']))
-                opts = item.get('options', [])
-                student.append([item['id'], key, grade, TYPES[item['type']],
-                                '迁移' if item.get('transfer') else '基础',
-                                '是' if item.get('textbook_only') else '否', item['prompt'],
-                                *opts, *([''] * (4-len(opts))), item.get('unit', ''),
-                                caption, image, audio, ''])
-                teacher.append([item['id'], key, title, *answer(item), item['hint'], item['feedback']])
+                task, solution = question_rows(item, grade, title, image, audio)
+                student.append(task)
+                teacher.append(solution)
             table(archive, f'student/{subject}.csv', student)
             table(archive, f'teacher/{subject}.csv', teacher)
             summary.append([subject, len({q['topic'] for q in questions}), len(questions),

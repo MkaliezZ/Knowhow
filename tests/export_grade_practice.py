@@ -1,0 +1,190 @@
+"""Build Grades 1–9 math and English worksheets, keys and teacher review guides."""
+import argparse
+from collections import defaultdict
+import hashlib
+from pathlib import Path
+import re
+import subprocess
+from urllib.parse import quote
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
+
+from export_core_practice import KEY, SHEET, figure_svg, question_rows, table
+from grade_nine_routes import CONTENT, HEADER, collect, read
+
+
+def entry(name):
+    info = ZipInfo(name)
+    info.create_system = 3
+    info.external_attr = 0o100644 << 16
+    info.compress_type = ZIP_DEFLATED
+    return info
+
+
+def audio_files(commit):
+    if not commit:
+        return {}
+    if not re.fullmatch('[0-9a-f]{40}', commit):
+        raise ValueError('Expected the full Git commit for linked recordings')
+    tree = subprocess.check_output(['git', 'ls-tree', '-z', commit + ':content/audio'], cwd=CONTENT.parent)
+    return {name: meta.split()[-1] for meta, name in (
+        line.split('\t', 1) for line in tree.decode().split('\0') if line)}
+
+
+def recording(archive, folder, name, number, commit, files):
+    if Path(name).name != name or not name.endswith('.wav'):
+        raise ValueError(name)
+    data = (CONTENT / 'audio' / name).read_bytes()
+    if commit:
+        blob = hashlib.sha1(f'blob {len(data)}\0'.encode() + data).hexdigest()
+        if files.get(name) != blob:
+            raise ValueError(f'Audio differs from {commit}: {name}')
+        return f'https://raw.githubusercontent.com/MkaliezZ/Knowhow/{commit}/content/audio/{quote(name)}'
+    path = f'audio/{number:04}.wav'
+    archive.writestr(entry(folder + path), data)
+    return path
+
+
+def materials(groups):
+    wanted = {qid for rows in groups.values() for row in rows for qid in row[6:8] + row[11:13]}
+    questions, topics, links, levels = {}, {}, {}, {}
+    editions = defaultdict(list)
+    for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
+        pack = read(path)
+        for q in pack['questions']:
+            if q['id'] in wanted:
+                if q['id'] in questions or q.get('preview'):
+                    raise ValueError(q['id'])
+                questions[q['id']] = q
+        for t in pack['topics']:
+            topics[t['id']] = t['title']
+            levels[t['id']] = (t['subject'], t['grade'])
+            for e in t.get('editions', []):
+                if e.get('grade', t['grade']) != t['grade']:
+                    continue
+                for qid in e.get('diagnostic_questions', []):
+                    if qid in wanted:
+                        editions[qid].append([qid, t['id'], t['grade'], e['name'], e['volume'],
+                                               e['unit'], e['location'], e.get('reference', ''), e.get('reader', '')])
+        for link in pack['links']:
+            if link['reason'].strip():
+                links.setdefault(frozenset((link['prerequisite'], link['unlocks'])), link['reason'])
+    if questions.keys() != wanted:
+        raise ValueError(f'Missing questions: {wanted - questions.keys()}')
+    return questions, topics, links, editions, levels
+
+
+def write_english_cards(z, data):
+    """Keep the self-contained sixth-grade tasks separate from textbook evidence."""
+    _, titles, links, _, levels = data
+    cards = read('practice/english-six-lower-activities.json')
+    follow = read('practice/english-six-lower-transfer.json')
+    tasks = {item['topic']: item for item in follow}
+    if len(tasks) != len(follow) or len(cards) != len(tasks):
+        raise ValueError('Expected one transfer task per English card')
+    student = [['编号', '英语材料', '课堂任务', '我的回答', '跨科任务', '我的迁移回答']]
+    teacher = [['编号', '英语知识点', '课堂示例', '观察要点', '关联学科', '关联知识点', '关联理由',
+                '跨科示例', '核答要点', '使用说明']]
+    for number, card in enumerate(cards, 1):
+        key = card['topic']
+        task = tasks.pop(key)
+        peer = task['peer']
+        subject, grade = levels[peer]
+        if levels[key][0] != '英语' or subject == '英语' or grade > 6:
+            raise ValueError(key)
+        code = f'EN6B-{number:02d}'
+        note = '本卡为原创任务，接受等义表达。'
+        if levels[key][1] > 6:
+            note += '仅用本卡所给词库，不调用高年级题。'
+        student.append([code, card['material'], card['prompt'], '', task['prompt'], ''])
+        teacher.append([code, titles[key], card['model'], card['rubric'], subject, titles[peer],
+                        links[frozenset((key, peer))], task['model'], task['rubric'], note])
+    table(z, entry('grade-6/英语/student/原创任务.csv'), student)
+    table(z, entry('grade-6/英语/teacher/原创任务参考.csv'), teacher)
+
+
+def write_group(z, grade, subject, rows, data, activities, commit, files):
+    questions, titles, links, editions, _ = data
+    folder = f'grade-{grade}/{subject}/'
+    student, teacher = [SHEET], [KEY]
+    guide = [HEADER + ['同科知识点', '同科关联理由', '跨科路径名称', '逐步关联理由',
+                       '课堂任务', '观察要点', '再次观察']]
+    sources = [['题号', '知识点编号', '主年级', '版本', '册次', '单元', '教材位置', '参考来源', '阅读入口']]
+    audio = {}
+    figures = observed = 0
+    for row in rows:
+        key, peer = row[2], row[8]
+        chain = row[9].split(' → ')
+        reasons = [links[frozenset(pair)] for pair in zip(chain, chain[1:])]
+        activity = activities.get(key, {})
+        observed += bool(activity)
+        guide.append(row + [titles[peer], links[frozenset((key, peer))],
+                            ' → '.join(titles[k] for k in chain), ' / '.join(reasons),
+                            *(activity.get(k, '') for k in ('action', 'observable', 'recheck'))])
+        seen = set()
+        for i, qid in enumerate(row[6:8] + row[11:13]):
+            item = questions[qid]
+            if (item['topic'] != key or bool(item.get('transfer')) != bool(i % 2)
+                    or (i >= 2 and item.get('textbook_only'))):
+                raise ValueError(qid)
+            if qid in seen:
+                continue
+            seen.add(qid)
+            if item.get('textbook_only') and not editions[qid]:
+                raise ValueError(f'No matching edition in Grade {grade}: {qid}')
+            sources.extend(editions[qid])
+            image = sound = ''
+            if fig := item.get('figure'):
+                figures += 1
+                image = f'figures/{figures:04}.svg'
+                z.writestr(entry(folder + 'student/' + image), figure_svg(fig))
+            if name := item.get('audio'):
+                if name not in audio:
+                    audio[name] = recording(z, folder + 'student/', name, len(audio) + 1, commit, files)
+                sound = audio[name]
+            task, solution = question_rows(item, grade, row[3], image, sound)
+            student.append(task)
+            teacher.append(solution)
+    table(z, entry(folder + 'student/题目.csv'), student)
+    table(z, entry(folder + 'teacher/答案.csv'), teacher)
+    table(z, entry(folder + 'teacher/选练.csv'), guide)
+    table(z, entry(folder + 'teacher/教材.csv'), sources)
+    return [grade, subject, len(rows), len(student) - 1, figures, len(audio), observed]
+
+
+def build(output, commit=None):
+    files = audio_files(commit)
+    groups = defaultdict(list)
+    for row in collect():
+        groups[row[1], row[0]].append(row)
+    data = materials(groups)
+    activities = {t['topic']: t for t in read('practice/english-preparatory-topics.json')}
+    summary = [['年级', '学科', '知识点', '去重题数', '配图', '录音', '课堂观察']]
+    with output.open('xb') as stream:
+        try:
+            with ZipFile(stream, 'w') as z:
+                for (grade, subject), rows in sorted(groups.items()):
+                    summary.append(write_group(z, grade, subject, rows, data, activities, commit, files))
+                write_english_cards(z, data)
+                table(z, entry('summary.csv'), summary)
+                media = '录音列链接到 GitHub，需要联网播放。' if commit else '录音列指向 student 目录下的 WAV 文件。'
+                z.writestr(entry('README.txt'), (
+                    '解压后按年级和学科选择目录。CSV 请按文本导入，公式符号前的保护性单引号可略去。\n'
+                    '学生只需 student 目录。配图路径相对题目表。' + media + '\n'
+                    '教师按选练表的知识点和题号选择基础题与迁移题，再到答案表核对。教材表只列在该年级明确关联题号的版本。教材专项题请按对应教材使用，'
+                    '不限教材时选“普通基础题”和“普通迁移题”两列。相同题号只收录一次。\n'
+                    '六年级英语另有原创任务与教师参考，独立于教材原页题和题量统计。\n'
+                    '跨科箭头表示查阅顺序。预备级英语需另做课堂活动，课前作答不能代替课堂观察。\n'
+                ).encode('utf-8-sig'))
+        except BaseException:
+            stream.close()
+            output.unlink(missing_ok=True)
+            raise
+    print(sum(len(rows) for rows in groups.values()), len(data[0]), len(groups))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('output', type=Path)
+    parser.add_argument('--audio-commit', help='Use GitHub links to recordings at this full commit instead of embedding WAV files')
+    args = parser.parse_args()
+    build(args.output, args.audio_commit)

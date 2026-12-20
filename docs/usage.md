@@ -2,9 +2,20 @@
 
 [返回首页](../README.md)
 
+<a id="grades-1-9"></a>
+## 一至九年级数学与英语分年级题包
+
+解压[题包](../handoff/R685/Knowhow-R685-grades-1-9.zip)，先选 grade-1 到 grade-9，再选数学或英语。按文本导入 CSV。只把 student 目录发给学生。题目表的配图相对该目录存放，录音列指向 GitHub。需要离线使用时，在仓库根目录运行以下命令，输出路径须为新文件。
+
+```sh
+python3 tests/export_grade_practice.py grades-offline.zip
+```
+
+teacher 目录的选练表按知识点列出课标或课堂活动、基础题与迁移题、同科关联和跨科查阅路径。教材表只列同年级、有明确题号的版本和出处。若未限定教材，取“普通基础题”和“普通迁移题”两列。按题号在答案表查提示、正解和解析。跨科路径按查阅顺序列出，不能据此推定教学先后。一、二年级英语还要看课堂任务、观察要点和再次观察三列。六年级英语另含 20 组原创课堂和跨科任务，按编号对照教师参考，单独使用，不计教材原页覆盖。
+
 ## 本地运行
 
-最新进度见 [R684 高中物理、化学、生物学、地理与图册原图预核](../handoff/R684/README.md) 和 [R683 开发交接](../handoff/R683/README.md)。Windows Codex 接手可从仓库根目录读取交接包，内含 Windows 运行指引、验收基线和接手提示词。[R648 Windows 指引](../handoff/R648/README.md)
+最新进度见 [R684 高中物理、化学、生物学、地理与图册原图预核](../handoff/R684/README.md) 和 [R685 高中物理与化学开发交接](../handoff/R685/README.md)。Windows Codex 接手可从仓库根目录读取交接包，内含 Windows 运行指引、验收基线和接手提示词。[R648 Windows 指引](../handoff/R648/README.md)
 
 安装 Rust 和 Cargo 后，在仓库根目录运行。首次构建需要下载锁定的依赖。
 

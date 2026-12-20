@@ -4689,7 +4689,7 @@
     },
     {
       "section": "必修 · 内容要求2.1 元素与物质（第 14–15 页）",
-      "outcome": "用分类树和交叉分类核对物质的归属。用分散质粒子尺度区分溶液、胶体和浊液。按元素去向和反应证据筛选物质转化路径。",
+      "outcome": "用分类树和交叉分类核对物质的归属。用分散质粒子尺度区分溶液、胶体和浊液。按元素去向和反应证据筛选物质转化路径。为一组常见物质选择分类依据并说明同一物质可以按不同标准归类。按物质分类树区分单质、化合物和混合物。",
       "topics": [
         "chemistry.classify-dispersions-by-dispersed-particle-size-and-observation-scale",
         "chemistry.interpret-a-visible-scattered-beam-with-an-optical-blank-and-clean-surfaces",
@@ -4706,7 +4706,9 @@
         "chemistry.alumina-two-criteria",
         "chemistry.audit-the-evidence-column-of-an-organic-change-table-with-complete-and-incomplete-records",
         "chemistry.pep-organic-derivative-scope",
-        "chemistry.pep-organic-sweetener-axes"
+        "chemistry.pep-organic-sweetener-axes",
+        "chemistry.two-classification-axes",
+        "chemistry.substance-tree-first-fork"
       ],
       "questions": [
         "chemistry.organize-a-tree-and-a-cross-classification-with-a-defined-criterion-for-each.q1",
@@ -4747,7 +4749,11 @@
         "chemistry.pep-organic-derivative-scope.pep-organic-page-guide-p53-basic",
         "chemistry.pep-organic-derivative-scope.pep-organic-page-guide-p53-transfer",
         "chemistry.pep-organic-sweetener-axes.pep-organic-page-guide-p107-basic",
-        "chemistry.pep-organic-sweetener-axes.pep-organic-page-guide-p107-transfer"
+        "chemistry.pep-organic-sweetener-axes.pep-organic-page-guide-p107-transfer",
+        "chemistry.two-classification-axes.r685.basic",
+        "chemistry.two-classification-axes.r685.transfer",
+        "chemistry.substance-tree-first-fork.r685.basic",
+        "chemistry.substance-tree-first-fork.r685.transfer"
       ],
       "evidence_sources": [
         "moe-chemistry-2025",
@@ -4850,7 +4856,7 @@
     },
     {
       "section": "必修 · 内容要求2.4 金属及其化合物（第 15 页）",
-      "outcome": "用不同转化记录辨认碳酸钠和碳酸氢钠。按电子账追踪铁单质、亚铁和铁离子的相互转化。用参照显色和独立转换记录识别 Fe³⁺。",
+      "outcome": "用不同转化记录辨认碳酸钠和碳酸氢钠。按电子账追踪铁单质、亚铁和铁离子的相互转化。用参照显色和独立转换记录识别 Fe³⁺。由金属在不同条件下的变化对比反应产物和现象。",
       "topics": [
         "chemistry.distinguish-carbonate-and-bicarbonate-using-comparative-transformation-records",
         "chemistry.distinguish-common-iron-oxides-by-formula-average-charge-and-phase-evidence",
@@ -4861,7 +4867,8 @@
         "chemistry.track-iron-species-through-ferrous-and-ferric-conversion-with-electron-accounting",
         "chemistry.carbonate-label",
         "chemistry.iron-charge-steps",
-        "chemistry.iron-species-scope"
+        "chemistry.iron-species-scope",
+        "chemistry.sodium-conditions-evidence"
       ],
       "questions": [
         "chemistry.distinguish-carbonate-and-bicarbonate-using-comparative-transformation-records.q1",
@@ -4895,7 +4902,9 @@
         "chemistry.iron-charge-steps.pep-required-one-r342-p77-basic",
         "chemistry.iron-charge-steps.pep-required-one-r342-p77-transfer",
         "chemistry.iron-species-scope.luke-structure-r336-p80-basic",
-        "chemistry.iron-species-scope.luke-structure-r336-p80-transfer"
+        "chemistry.iron-species-scope.luke-structure-r336-p80-transfer",
+        "chemistry.sodium-conditions-evidence.r685.basic",
+        "chemistry.sodium-conditions-evidence.r685.transfer"
       ]
     },
     {
@@ -5175,7 +5184,7 @@
     },
     {
       "section": "必修 · 内容要求3.1 原子结构与元素周期律（第 18 页）",
-      "outcome": "用同位素组成解释相对原子质量为什么常见小数。由电子层数和常见最外层计数推断周期与主族。用给定证据比较同周期元素的金属性与非金属性。",
+      "outcome": "用同位素组成解释相对原子质量为什么常见小数。由电子层数和常见最外层计数推断周期与主族。用给定证据比较同周期元素的金属性与非金属性。从微粒表读出质子和中子的电荷并由质量数推算中子数。",
       "topics": [
         "chemistry.compare-alkali-metal-patterns-using-valence-shell-and-matched-rate-evidence",
         "chemistry.compare-main-group-atomic-radius-trends-by-holding-period-or-group-fixed",
@@ -5196,7 +5205,8 @@
         "chemistry.suj-neutral",
         "chemistry.suj-outside",
         "chemistry.sstp-structure-folio-2",
-        "chemistry.sstp-structure-folio-24"
+        "chemistry.sstp-structure-folio-24",
+        "chemistry.isotope-neutron-account"
       ],
       "questions": [
         "chemistry.explain-why-tabulated-relative-atomic-mass-can-differ-from-isotope-mass-numbers.q1",
@@ -5253,7 +5263,9 @@
         "chemistry.sstp-structure-folio-2.sstp-structure-page-2-transfer",
         "chemistry.sstp-structure-folio-24.sstp-structure-page-24-basic",
         "chemistry.sstp-structure-folio-24.sstp-structure-page-24-transfer",
-        "chemistry.derive-simple-cation-electron-configurations-by-removing-outer-electrons-from-the-neutral-atom.q1"
+        "chemistry.derive-simple-cation-electron-configurations-by-removing-outer-electrons-from-the-neutral-atom.q1",
+        "chemistry.isotope-neutron-account.r685.basic",
+        "chemistry.isotope-neutron-account.r685.transfer"
       ],
       "evidence_sources": [
         "chemistry-sstp-structure-page-practice",
@@ -5321,14 +5333,15 @@
     },
     {
       "section": "必修 · 内容要求3.3 化学反应的限度和快慢（第 18 页）",
-      "outcome": "用指定物质的浓度变化和时间窗求平均反应速率。从配对数据辨认浓度、温度和接触面积对速率的影响。由正逆速率与组成稳定辨认可逆反应的动态平衡。",
+      "outcome": "用指定物质的浓度变化和时间窗求平均反应速率。从配对数据辨认浓度、温度和接触面积对速率的影响。由正逆速率与组成稳定辨认可逆反应的动态平衡。从浓度随时间的变化计算平均反应速率并标明单位。",
       "topics": [
         "chemistry.compute-average-reaction-rate-from-a-specified-species-and-time-window",
         "chemistry.distinguish-dynamic-equilibrium-from-a-stopped-reaction-using-rates-and-composition",
         "chemistry.distinguish-improving-reaction-speed-from-improving-final-conversion",
         "chemistry.relate-rates-for-different-species-by-the-balanced-coefficients-under-one-volume",
         "chemistry.separate-concentration-temperature-and-surface-area-effects-in-rate-data",
-        "chemistry.rate-shared-scale"
+        "chemistry.rate-shared-scale",
+        "chemistry.rate-window-units"
       ],
       "questions": [
         "chemistry.compute-average-reaction-rate-from-a-specified-species-and-time-window.q1",
@@ -5353,7 +5366,9 @@
         "chemistry.distinguish-improving-reaction-speed-from-improving-final-conversion.q4",
         "chemistry.distinguish-improving-reaction-speed-from-improving-final-conversion.chapter-review-transfer",
         "chemistry.rate-shared-scale.sujiao-principles-r314-p40-basic",
-        "chemistry.rate-shared-scale.sujiao-principles-r314-p40-transfer"
+        "chemistry.rate-shared-scale.sujiao-principles-r314-p40-transfer",
+        "chemistry.rate-window-units.r685.basic",
+        "chemistry.rate-window-units.r685.transfer"
       ]
     },
     {
@@ -6169,7 +6184,7 @@
     },
     {
       "section": "选择性必修1 化学反应原理 · 内容要求1.1 体系与能量（第 27 页）",
-      "outcome": "选定反应体系边界后分别记热、功和内能变化。",
+      "outcome": "选定反应体系边界后分别记热、功和内能变化。比较等质量的冰、水和水蒸气在物态变化过程中的内能变化。",
       "topics": [
         "chemistry.interpret-chemical-system-energy-by-fixing-the-boundary-and-identifying-heat-and-work",
         "chemistry.reconcile-nested-energy-totals-with-a-shared-boundary-transfer",
@@ -6179,7 +6194,8 @@
         "chemistry.calorimeter-two-capacities",
         "chemistry.energy-use-ratio",
         "chemistry.pep-principles-boundary-sign",
-        "chemistry.pep-principles-curve-duration"
+        "chemistry.pep-principles-curve-duration",
+        "chemistry.phase-internal-energy"
       ],
       "questions": [
         "chemistry.interpret-chemical-system-energy-by-fixing-the-boundary-and-identifying-heat-and-work.q1",
@@ -6201,7 +6217,9 @@
         "chemistry.pep-principles-boundary-sign.pep-principles-page-guide-p3-basic",
         "chemistry.pep-principles-boundary-sign.pep-principles-page-guide-p3-transfer",
         "chemistry.pep-principles-curve-duration.pep-principles-page-guide-p116-basic",
-        "chemistry.pep-principles-curve-duration.pep-principles-page-guide-p116-transfer"
+        "chemistry.pep-principles-curve-duration.pep-principles-page-guide-p116-transfer",
+        "chemistry.phase-internal-energy.r685.basic",
+        "chemistry.phase-internal-energy.r685.transfer"
       ],
       "evidence_sources": [
         "moe-chemistry-2025",
@@ -6210,7 +6228,7 @@
     },
     {
       "section": "选择性必修1 化学反应原理 · 内容要求1.2 化学反应与热能（第 28 页）",
-      "outcome": "用规定的温压和符号解读反应焓变。随热化学方程式的倍乘和反向改写焓变。用盖斯定律组合反应式并逐项消去相同物态的粒子。",
+      "outcome": "用规定的温压和符号解读反应焓变。随热化学方程式的倍乘和反向改写焓变。用盖斯定律组合反应式并逐项消去相同物态的粒子。对照不同酸碱组合的离子反应判断中和放热量相近的条件。",
       "topics": [
         "chemistry.compare-combustion-enthalpies-with-complete-products-and-common-mass-or-mole-basis",
         "chemistry.derive-a-target-enthalpy-by-canceling-matched-species-with-hess-law",
@@ -6223,7 +6241,8 @@
         "chemistry.adjust-a-reported-enthalpy-for-a-different-final-phase",
         "chemistry.reconcile-a-molar-enthalpy-record-with-its-named-product-basis",
         "chemistry.check-both-state-endpoints-before-comparing-enthalpy-paths",
-        "chemistry.estimate-a-paper-models-energy-from-the-amount-actually-transformed"
+        "chemistry.estimate-a-paper-models-energy-from-the-amount-actually-transformed",
+        "chemistry.neutral-heat-basis"
       ],
       "questions": [
         "chemistry.interpret-the-sign-and-reference-conditions-of-reaction-enthalpy-at-constant-pressure.q1",
@@ -6261,7 +6280,9 @@
         "chemistry.check-both-state-endpoints-before-comparing-enthalpy-paths.pep1-r208-p14-basic",
         "chemistry.check-both-state-endpoints-before-comparing-enthalpy-paths.pep1-r208-p14-transfer",
         "chemistry.estimate-a-paper-models-energy-from-the-amount-actually-transformed.sujiao-principles-r314-p14-basic",
-        "chemistry.estimate-a-paper-models-energy-from-the-amount-actually-transformed.sujiao-principles-r314-p14-transfer"
+        "chemistry.estimate-a-paper-models-energy-from-the-amount-actually-transformed.sujiao-principles-r314-p14-transfer",
+        "chemistry.neutral-heat-basis.r685.basic",
+        "chemistry.neutral-heat-basis.r685.transfer"
       ],
       "evidence_sources": [
         "moe-chemistry-2025",
@@ -8817,11 +8838,12 @@
     },
     {
       "section": "选择性必修3 有机化学基础 · 内容要求2.4 有机化合物性质和转化的应用（第 47 页）",
-      "outcome": "用逐步收率和统一产物口径评价纸面有机路线。用选择透过和通量评价高分子膜的任务表现。",
+      "outcome": "用逐步收率和统一产物口径评价纸面有机路线。用选择透过和通量评价高分子膜的任务表现。根据有机化学与其他学科的关系图举出一个交叉研究领域。",
       "topics": [
         "chemistry.compare-functional-polymer-membranes-by-selective-transport-and-throughput-with-like-test-boundaries",
         "chemistry.compare-multistep-organic-route-yield-and-material-impact-with-a-common-product-basis",
-        "chemistry.yield-chain"
+        "chemistry.yield-chain",
+        "chemistry.organic-materials-interface"
       ],
       "questions": [
         "chemistry.compare-multistep-organic-route-yield-and-material-impact-with-a-common-product-basis.q1",
@@ -8830,7 +8852,9 @@
         "chemistry.compare-functional-polymer-membranes-by-selective-transport-and-throughput-with-like-test-boundaries.q3",
         "chemistry.compare-multistep-organic-route-yield-and-material-impact-with-a-common-product-basis.q2",
         "chemistry.yield-chain.luke-organic-r337-p121-basic",
-        "chemistry.yield-chain.luke-organic-r337-p121-transfer"
+        "chemistry.yield-chain.luke-organic-r337-p121-transfer",
+        "chemistry.organic-materials-interface.r685.basic",
+        "chemistry.organic-materials-interface.r685.transfer"
       ]
     },
     {
@@ -9099,13 +9123,14 @@
     },
     {
       "section": "选择性必修3 有机化学基础 · 内容要求3.3 合成高分子（第 49 页）",
-      "outcome": "从链段可动性和网络证据区分热塑性与热固性。用拉伸和卸载数据解释橡胶链段取向与回弹。用链取向和同口径拉伸数据比较合成纤维。",
+      "outcome": "从链段可动性和网络证据区分热塑性与热固性。用拉伸和卸载数据解释橡胶链段取向与回弹。用链取向和同口径拉伸数据比较合成纤维。从生活用品的用途说明合成纤维等有机材料的性能要求。",
       "topics": [
         "chemistry.attribute-directional-fiber-strength-to-chain-alignment-with-controlled-dimensional-and-loading-evidence",
         "chemistry.compare-functional-polymer-membranes-by-selective-transport-and-throughput-with-like-test-boundaries",
         "chemistry.compare-thermoplastics-and-thermosets-with-chain-mobility-network-connectivity-and-reheating-records",
         "chemistry.use-controlled-stretch-and-release-data-to-relate-rubber-elastic-recovery-to-crosslinking",
-        "chemistry.fiber-origin-regenerated-versus-polymerized"
+        "chemistry.fiber-origin-regenerated-versus-polymerized",
+        "chemistry.synthetic-fiber-service"
       ],
       "questions": [
         "chemistry.compare-thermoplastics-and-thermosets-with-chain-mobility-network-connectivity-and-reheating-records.q1",
@@ -9125,7 +9150,9 @@
         "chemistry.compare-functional-polymer-membranes-by-selective-transport-and-throughput-with-like-test-boundaries.q2",
         "chemistry.compare-functional-polymer-membranes-by-selective-transport-and-throughput-with-like-test-boundaries.q4",
         "chemistry.fiber-origin-regenerated-versus-polymerized.basic",
-        "chemistry.fiber-origin-regenerated-versus-polymerized.transfer"
+        "chemistry.fiber-origin-regenerated-versus-polymerized.transfer",
+        "chemistry.synthetic-fiber-service.r685.basic",
+        "chemistry.synthetic-fiber-service.r685.transfer"
       ]
     },
     {

@@ -1,5 +1,9 @@
 # 化学课程标准、教材和诊断题
 
+## R685 · 高中化学多版本选练
+
+[逐册对照](../../handoff/R685/README.md)收录必修 5 条、选择性必修 4 条。按[高中课标](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf)印刷第 14–15、18、27–28、47、49 页核对物质分类、钠的性质、原子结构、反应速率、内能、反应热和有机材料。苏教版选择性必修 3 的[目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ea2d167f-30e3-4c4b-9376-aa1c7be5929c.t/zh-CN/1772437767075/transcode/image/6.jpg)标明第一单元自第 2 页起，按[单元首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ea2d167f-30e3-4c4b-9376-aa1c7be5929c.t/zh-CN/1772437767075/transcode/image/9.jpg)的生活用品任务选练。
+
 ## R681 · 九年级化学
 
 [逐册对照](../../handoff/R681/README.md)收录普通初中 6 条、五四学制初中 2 条。沪教版下册按分散物和静置现象分类，科学粤教版上册区分颜色记录和酸碱性判断，鲁教版五四学制全一册对照各杯初温与末温。实验操作另行评价。

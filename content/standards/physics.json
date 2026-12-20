@@ -6446,7 +6446,7 @@
   "moe-senior-physics-2025": [
     {
       "section": "必修1 · 1.1.1 近代实验方法的形成（印刷第10页）",
-      "outcome": "说明计时与操作条件怎样促进近代力学采用测量、数学预测及检验，并能从实验记录判断一项主张能否被再次检验。",
+      "outcome": "说明计时与操作条件怎样促进近代力学采用测量、数学预测及检验，并能从实验记录判断一项主张能否被再次检验。从空间站和蒸汽机实例说明物理学研究与技术发展的联系。",
       "topics": [
         "physics.compare-controls-and-idealization-in-evidence-about-falling-bodies",
         "physics.test-rival-motion-claims-with-timed-comparisons",
@@ -6461,7 +6461,8 @@
         "physics.turn-mechanics-project-into-a-checkable-prediction",
         "physics.distinguish-building-and-testing-a-physical-law",
         "physics.compare-independent-observations-of-a-weak-signal",
-        "physics.yue-required-two-model-proof"
+        "physics.yue-required-two-model-proof",
+        "physics.instruments-and-theory"
       ],
       "questions": [
         "physics.compare-controls-and-idealization-in-evidence-about-falling-bodies.q4",
@@ -6491,17 +6492,21 @@
         "physics.compare-independent-observations-of-a-weak-signal.pep-required-one-r331-p122-basic",
         "physics.compare-independent-observations-of-a-weak-signal.pep-required-one-r331-p122-transfer",
         "physics.yue-required-two-model-proof.yue-required-two-page-guide-p72-basic",
-        "physics.yue-required-two-model-proof.yue-required-two-page-guide-p72-transfer"
+        "physics.yue-required-two-model-proof.yue-required-two-page-guide-p72-transfer",
+        "physics.instruments-and-theory.r685.basic",
+        "physics.instruments-and-theory.r685.transfer"
       ]
     },
     {
       "section": "必修1 · 1.1.2 质点模型的建立与取舍（印刷第10页）",
-      "outcome": "明确所研究的运动量与测量精度，比较物体自身尺度和研究尺度，说明忽略形状或转动会损失哪些信息。",
+      "outcome": "明确所研究的运动量与测量精度，比较物体自身尺度和研究尺度，说明忽略形状或转动会损失哪些信息。从橡皮擦下落的例子判断研究运动时可以忽略哪些因素。根据物理学史材料比较粒子物理学和天体物理学研究的尺度。",
       "topics": [
         "physics.choose-a-particle-model-by-comparing-object-size-and-the-quantity-to-be-predicted",
         "physics.distinguish-apparent-orbit-from-observing-frame",
         "physics.yue-required-one-length-bias",
-        "physics.yue-required-one-orbit-size"
+        "physics.yue-required-one-orbit-size",
+        "physics.falling-eraser-model",
+        "physics.scale-and-probe"
       ],
       "questions": [
         "physics.choose-a-particle-model-by-comparing-object-size-and-the-quantity-to-be-predicted.q1",
@@ -6511,12 +6516,16 @@
         "physics.yue-required-one-length-bias.yue-required-one-page-guide-p2-basic",
         "physics.yue-required-one-length-bias.yue-required-one-page-guide-p2-transfer",
         "physics.yue-required-one-orbit-size.yue-required-one-page-guide-p3-basic",
-        "physics.yue-required-one-orbit-size.yue-required-one-page-guide-p3-transfer"
+        "physics.yue-required-one-orbit-size.yue-required-one-page-guide-p3-transfer",
+        "physics.falling-eraser-model.r685.basic",
+        "physics.falling-eraser-model.r685.transfer",
+        "physics.scale-and-probe.r685.basic",
+        "physics.scale-and-probe.r685.transfer"
       ]
     },
     {
       "section": "必修1 · 1.1.3 位移、速度、加速度与匀变速直线运动（印刷第11页）",
-      "outcome": "用同一坐标、时段及方向说明位移、速度和加速度，用等时取样、图像和方程描述匀变速运动，解释缩短时间窗估计瞬时速度的依据。",
+      "outcome": "用同一坐标、时段及方向说明位移、速度和加速度，用等时取样、图像和方程描述匀变速运动，解释缩短时间窗估计瞬时速度的依据。结合运动照片说明描述运动前为何要先选定参考系。",
       "topics": [
         "physics.acceleration-direction",
         "physics.choose-a-time-free-kinematic-relation-and-resolve-velocity-sign-with-context",
@@ -6582,7 +6591,8 @@
         "physics.yue-it-systems-round-trip",
         "physics.yue-it-systems-itinerary-weighting",
         "physics.yue-it-systems-parcel-update",
-        "physics.trace-first-term-locations-in-physics-index"
+        "physics.trace-first-term-locations-in-physics-index",
+        "physics.platform-camera-frame"
       ],
       "questions": [
         "physics.compare-signed-displacement-and-path-length-after-a-direction-change.q1",
@@ -6764,7 +6774,9 @@
         "physics.trace-first-term-locations-in-physics-index.pep-required-one-r331-p125-basic",
         "physics.trace-first-term-locations-in-physics-index.pep-required-one-r331-p125-transfer",
         "physics.free-fall-model-conditions.q3",
-        "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point.paired-concept-6"
+        "physics.verify-which-synchronous-orbits-actually-stay-above-the-same-ground-point.paired-concept-6",
+        "physics.platform-camera-frame.r685.basic",
+        "physics.platform-camera-frame.r685.transfer"
       ]
     },
     {
@@ -7345,7 +7357,7 @@
     },
     {
       "section": "必修2 · 2.1.2 动能定理（印刷第13—14页）",
-      "outcome": "在同一参考系计算动能，按起止状态的动能差核算各力的总功，用于解释阻力或驱动力引起的运动变化。",
+      "outcome": "在同一参考系计算动能，按起止状态的动能差核算各力的总功，用于解释阻力或驱动力引起的运动变化。在气垫导轨示意图中定位速度测量装置并说明动能定理的验证思路。",
       "topics": [
         "physics.compare-kinetic-energies-by-mass-and-speed-squared-in-the-same-frame",
         "physics.use-cumulative-net-work-to-check-intermediate-accessible-states-and-a-turning-point",
@@ -7368,7 +7380,8 @@
         "physics.sh2-net",
         "physics.sh2-solve",
         "physics.sh2-brake",
-        "physics.sh2-terms"
+        "physics.sh2-terms",
+        "physics.gate-work-test"
       ],
       "questions": [
         "physics.work-net-kinetic.q1",
@@ -7419,7 +7432,9 @@
         "physics.sh2-brake.sh-required-two-r355-p86-transfer",
         "physics.sh2-terms.sh-required-two-r355-p116-basic",
         "physics.sh2-terms.sh-required-two-r355-p116-transfer",
-        "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation.paired-concept-17"
+        "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation.paired-concept-17",
+        "physics.gate-work-test.r685.basic",
+        "physics.gate-work-test.r685.transfer"
       ],
       "evidence_sources": [
         "moe-senior-physics-2025",
@@ -7588,7 +7603,7 @@
     },
     {
       "section": "必修2 · 2.2.1 曲线运动的方向与条件（印刷第14页）",
-      "outcome": "根据运动轨迹的切线和经过顺序判断速度方向，用合力和速度方向的关系解释轨迹为何弯曲。",
+      "outcome": "根据运动轨迹的切线和经过顺序判断速度方向，用合力和速度方向的关系解释轨迹为何弯曲。在汽车转弯轨迹上按运动先后判断各点的速度方向。",
       "topics": [
         "physics.calculate-the-total-acceleration-from-radial-and-tangential-components-on-a-circle",
         "physics.justify-the-tangential-restoring-component-of-gravity-in-a-small-angle-pendulum",
@@ -7618,7 +7633,8 @@
         "physics.sh2-boat",
         "physics.sh2-drift",
         "physics.sh2-speed",
-        "physics.sh2-index"
+        "physics.sh2-index",
+        "physics.bend-tangent-order"
       ],
       "questions": [
         "physics.read-instantaneous-velocity-from-a-spatial-trajectory-tangent.q1",
@@ -7683,7 +7699,9 @@
         "physics.sh2-speed.sh-required-two-r355-p10-transfer",
         "physics.sh2-index.sh-required-two-r355-p117-basic",
         "physics.sh2-index.sh-required-two-r355-p117-transfer",
-        "physics.justify-the-tangential-restoring-component-of-gravity-in-a-small-angle-pendulum.paired-concept-19"
+        "physics.justify-the-tangential-restoring-component-of-gravity-in-a-small-angle-pendulum.paired-concept-19",
+        "physics.bend-tangent-order.r685.basic",
+        "physics.bend-tangent-order.r685.transfer"
       ],
       "evidence_sources": [
         "moe-senior-physics-2025",
@@ -8489,7 +8507,7 @@
     },
     {
       "section": "必修3 · 3.1.1 静电现象与电荷守恒（印刷第17页）",
-      "outcome": "对比摩擦和感应过程中电子的转移或重新分布，说明选定系统的净电荷如何变化。",
+      "outcome": "对比摩擦和感应过程中电子的转移或重新分布，说明选定系统的净电荷如何变化。根据带电体靠近验电器时金属箔的变化解释静电感应。通过摩擦起电前后的电荷转移解释电荷守恒。按靠近、分开和移走带电体的顺序解释导体两端的感应起电。",
       "topics": [
         "physics.distinguish-charge-separation-by-induction-from-net-charging-through-ground",
         "physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair",
@@ -8500,7 +8518,10 @@
         "physics.explain-neutral-object-attraction-with-position-dependent-polarization",
         "physics.separate-a-latent-charge-pattern-from-its-visible-material-image",
         "physics.sphere-charge-remainder",
-        "physics.sphere-balance-backtrack"
+        "physics.sphere-balance-backtrack",
+        "physics.leaf-induction-cycle",
+        "physics.rubbing-charge-ledger",
+        "physics.induction-separate-order"
       ],
       "questions": [
         "physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair.q1",
@@ -8528,7 +8549,13 @@
         "physics.sphere-charge-remainder.pep-required-three-r336-p10-basic",
         "physics.sphere-charge-remainder.pep-required-three-r336-p10-transfer",
         "physics.sphere-balance-backtrack.luke-required-three-r338-p7-basic",
-        "physics.sphere-balance-backtrack.luke-required-three-r338-p7-transfer"
+        "physics.sphere-balance-backtrack.luke-required-three-r338-p7-transfer",
+        "physics.leaf-induction-cycle.r685.basic",
+        "physics.leaf-induction-cycle.r685.transfer",
+        "physics.rubbing-charge-ledger.r685.basic",
+        "physics.rubbing-charge-ledger.r685.transfer",
+        "physics.induction-separate-order.r685.basic",
+        "physics.induction-separate-order.r685.transfer"
       ],
       "evidence_sources": [
         "moe-senior-physics-2025",
@@ -9503,7 +9530,7 @@
     },
     {
       "section": "选择性必修1 · 1.1.1 动量、冲量与系统边界（第 23 页）",
-      "outcome": "按力作用的时间追踪动量改变，从系统所受外冲量检验动量守恒，并用碰撞测量解释守恒条件。",
+      "outcome": "按力作用的时间追踪动量改变，从系统所受外冲量检验动量守恒，并用碰撞测量解释守恒条件。从汽车速度时间图读取两个时刻的速度并求动量变化。比较落地时屈膝和直腿两种情况的缓冲时间与平均作用力。区分恒力冲量的方向和力随时间图线下的面积。在恒力作用的直线运动中将合力冲量与动量变化对应。",
       "topics": [
         "physics.compare-equal-momentum-states-for-unequal-masses-with-different-kinetic-energy",
         "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation",
@@ -9523,7 +9550,11 @@
         "physics.carriages-successive-attachment",
         "physics.modular-mass-accounting",
         "physics.coasting-distance-after-separation",
-        "physics.linear-force-impulse-halved"
+        "physics.linear-force-impulse-halved",
+        "physics.cart-velocity-plot",
+        "physics.landing-support-time",
+        "physics.force-signed-strip",
+        "physics.signed-thrust-update"
       ],
       "questions": [
         "physics.compute-signed-impulse-from-piecewise-force-versus-time-and-check-cancellation.q1",
@@ -9582,7 +9613,15 @@
         "physics.coasting-distance-after-separation.pep-elective-one-r320-p28-basic",
         "physics.coasting-distance-after-separation.pep-elective-one-r320-p28-transfer",
         "physics.linear-force-impulse-halved.pep-elective-one-r320-p30-basic",
-        "physics.linear-force-impulse-halved.pep-elective-one-r320-p30-transfer"
+        "physics.linear-force-impulse-halved.pep-elective-one-r320-p30-transfer",
+        "physics.cart-velocity-plot.r685.basic",
+        "physics.cart-velocity-plot.r685.transfer",
+        "physics.landing-support-time.r685.basic",
+        "physics.landing-support-time.r685.transfer",
+        "physics.force-signed-strip.r685.basic",
+        "physics.force-signed-strip.r685.transfer",
+        "physics.signed-thrust-update.r685.basic",
+        "physics.signed-thrust-update.r685.transfer"
       ]
     },
     {
@@ -10119,14 +10158,19 @@
     },
     {
       "section": "选择性必修2 · 2.1.1 安培力（第 27 页）",
-      "outcome": "从通电导线的方向、长度和磁场判断受力，解释线圈受力在装置中的表现。",
+      "outcome": "从通电导线的方向、长度和磁场判断受力，解释线圈受力在装置中的表现。根据导线方向和磁场方向判断安培力大小公式的适用条件。用天平重新平衡时的砝码质量推断导线所受安培力。从电流天平的图和表中区分改变的量与保持不变的量。对照电流和磁场各自反向时的记录判断安培力方向。对照磁场分解图判断导线与磁场夹角改变时安培力的变化。",
       "topics": [
         "physics.compute-ampere-force-with-the-field-current-angle-and-active-length",
         "physics.test-ampere-force-using-baseline-subtracted-balance-deflections",
         "physics.use-ampere-force-direction-and-lever-arms-to-explain-a-coil-torque",
         "physics.coil-action-evidence",
         "physics.rod-support-balance",
-        "physics.frame-force-windows"
+        "physics.frame-force-windows",
+        "physics.full-ampere-condition",
+        "physics.current-balance-mass",
+        "physics.balance-control-pair",
+        "physics.ampere-double-reversal",
+        "physics.perpendicular-field-part"
       ],
       "questions": [
         "physics.compute-ampere-force-with-the-field-current-angle-and-active-length.q1",
@@ -10147,7 +10191,17 @@
         "physics.rod-support-balance.pep-elective-two-r323-p22-basic",
         "physics.rod-support-balance.pep-elective-two-r323-p22-transfer",
         "physics.frame-force-windows.pep-elective-two-r323-p47-basic",
-        "physics.frame-force-windows.pep-elective-two-r323-p47-transfer"
+        "physics.frame-force-windows.pep-elective-two-r323-p47-transfer",
+        "physics.full-ampere-condition.r685.basic",
+        "physics.full-ampere-condition.r685.transfer",
+        "physics.current-balance-mass.r685.basic",
+        "physics.current-balance-mass.r685.transfer",
+        "physics.balance-control-pair.r685.basic",
+        "physics.balance-control-pair.r685.transfer",
+        "physics.ampere-double-reversal.r685.basic",
+        "physics.ampere-double-reversal.r685.transfer",
+        "physics.perpendicular-field-part.r685.basic",
+        "physics.perpendicular-field-part.r685.transfer"
       ]
     },
     {
@@ -10635,7 +10689,7 @@
     },
     {
       "section": "选择性必修3 · 3.1.1 分子动理论与油膜估测（第 31 页）",
-      "outcome": "用物质结构证据理解分子模型，以纯油酸体积和稳定的单分子层面积估算长度尺度。",
+      "outcome": "用物质结构证据理解分子模型，以纯油酸体积和稳定的单分子层面积估算长度尺度。从空气体积和单位体积的分子数估算一次呼吸涉及的分子数。根据分子直径与摩尔体积估算阿伏加德罗常量的数量级。根据水分子和氧分子直径的估计值比较长度数量级。由油膜面积与油的体积估算分子直径并判断读图误差的影响。",
       "topics": [
         "physics.compute-oil-film-molecular-scale-from-solute-fraction-drop-volume-and-film-area",
         "physics.infer-attractive-and-repulsive-net-molecular-forces-from-relative-distance-and-equilibrium",
@@ -10644,7 +10698,11 @@
         "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation",
         "physics.test-molecular-kinetic-assumptions-against-particle-observations",
         "physics.surface-atom-scale",
-        "physics.film-grid-boundary"
+        "physics.film-grid-boundary",
+        "physics.breath-volume-count",
+        "physics.molecular-cell-estimate",
+        "physics.diameter-unit-scale",
+        "physics.film-area-bias"
       ],
       "questions": [
         "physics.infer-attractive-and-repulsive-net-molecular-forces-from-relative-distance-and-equilibrium.q1",
@@ -10667,12 +10725,20 @@
         "physics.surface-atom-scale.pep-selective-three-r337-p2-transfer",
         "physics.film-grid-boundary.pep-selective-three-r337-p8-basic",
         "physics.film-grid-boundary.pep-selective-three-r337-p8-transfer",
-        "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation.paired-concept-32"
+        "physics.use-intermolecular-potential-curves-to-read-equilibrium-and-energy-change-during-separation.paired-concept-32",
+        "physics.breath-volume-count.r685.basic",
+        "physics.breath-volume-count.r685.transfer",
+        "physics.molecular-cell-estimate.r685.basic",
+        "physics.molecular-cell-estimate.r685.transfer",
+        "physics.diameter-unit-scale.r685.basic",
+        "physics.diameter-unit-scale.r685.transfer",
+        "physics.film-area-bias.r685.basic",
+        "physics.film-area-bias.r685.transfer"
       ]
     },
     {
       "section": "选择性必修3 · 3.1.2 扩散、布朗运动和速率分布（第 31 页）",
-      "outcome": "区分可见颗粒轨迹与分子的热运动，读出速率区间对应的比例及其随温度的变化。",
+      "outcome": "区分可见颗粒轨迹与分子的热运动，读出速率区间对应的比例及其随温度的变化。用悬浮颗粒的布朗运动说明液体分子运动的无规则性。",
       "topics": [
         "physics.compare-same-gas-speed-distributions-at-different-temperatures-without-assuming-every-particle-speeds-up",
         "physics.compare-two-way-molecular-exchange-with-net-diffusion",
@@ -10681,7 +10747,8 @@
         "physics.distinguish-single-random-outcomes-from-reproducible-ensemble-distributions",
         "physics.scent-motion-evidence",
         "physics.molecular-index-search",
-        "physics.coin-count-pooling"
+        "physics.coin-count-pooling",
+        "physics.random-drift-traces"
       ],
       "questions": [
         "physics.distinguish-brownian-particle-motion-from-directly-observing-molecules-and-drift.q1",
@@ -10707,7 +10774,9 @@
         "physics.molecular-index-search.pep-selective-three-r337-p136-basic",
         "physics.molecular-index-search.pep-selective-three-r337-p136-transfer",
         "physics.coin-count-pooling.pep-selective-three-r337-p17-basic",
-        "physics.coin-count-pooling.pep-selective-three-r337-p17-transfer"
+        "physics.coin-count-pooling.pep-selective-three-r337-p17-transfer",
+        "physics.random-drift-traces.r685.basic",
+        "physics.random-drift-traces.r685.transfer"
       ]
     },
     {
