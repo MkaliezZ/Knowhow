@@ -262244,6 +262244,138 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.retain-the-unit-after-extracting-an-entire-term",
+      "title": "提公因式时保留整项提出后留下的 1",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "因式分解",
+      "section": "数与代数 · 数与式",
+      "goal": "用分配律还原各项，判断括号内是否漏写 1 或 −1。",
+      "explanation": "提出的因式恰好等于某一项时，该项写成公因式乘 1。若它与公因式互为相反数，就乘 −1。展开检查时原式中的每一项都应出现。",
+      "source": "moe-math-2025",
+      "aliases": [
+        "整项提出",
+        "漏写常数项"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第十七章 因式分解 · 原页延伸",
+          "chapter": "第十七章 因式分解 · 原页延伸 · 第125页 · 提公因式时保留整项提出后留下的 1",
+          "location": "印刷第 125 页 · 提公因式示例中的整项与余因数。题目为原创选练。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/132.jpg",
+          "diagnostic_questions": [
+            "math.retain-the-unit-after-extracting-an-entire-term.basic",
+            "math.retain-the-unit-after-extracting-an-entire-term.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.locate-copy-errors-in-neighbour-sum-rows",
+      "title": "根据杨辉三角的相邻两行定位抄录错误",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "乘法公式",
+      "section": "数与代数 · 数与式",
+      "goal": "在给定两端为 1、内项取上行相邻两数之和的条件下校对表格。",
+      "explanation": "逐个对齐上行的相邻数与下行的内项。若上行一个内项抄错，用它算出的两个邻和都会受影响。这里仅用给定规则验算。",
+      "source": "moe-math-2025",
+      "aliases": [
+        "邻和纠错",
+        "杨辉三角校验"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第十六章 整式的乘法 · 原页延伸",
+          "chapter": "第十六章 整式的乘法 · 原页延伸 · 第118页 · 根据杨辉三角的相邻两行定位抄录错误",
+          "location": "印刷第 118 页 · 阅读与思考中杨辉三角相邻两行的关系。题目为原创选练。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/125.jpg",
+          "diagnostic_questions": [
+            "math.locate-copy-errors-in-neighbour-sum-rows.basic",
+            "math.locate-copy-errors-in-neighbour-sum-rows.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.unfold-only-the-exposed-surfaces-of-two-joined-cones",
+      "title": "把两个共底圆锥的外表面展开成扇形",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "弧长和扇形面积",
+      "section": "图形与几何 · 圆",
+      "goal": "由两个圆锥底面完全重合的模型确定外皮形状和用料。",
+      "explanation": "把两块侧面分别沿母线剪开，得到两个扇形。扇形半径是各自的母线长，弧长都等于公共底圆的周长。接合处的圆面藏在内部。",
+      "source": "moe-math-2025",
+      "aliases": [
+        "双圆锥展开图",
+        "公共底面"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第二十九章 圆 · 原页延伸",
+          "chapter": "第二十九章 圆 · 原页延伸 · 第139页 · 把两个共底圆锥的外表面展开成扇形",
+          "location": "印刷第 139 页 · 绕斜边旋转得到的两个共底圆锥及外表面。题目为原创选练。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=937a48c1-de81-4cc6-91b2-617cd859de4b&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/146.jpg",
+          "diagnostic_questions": [
+            "math.unfold-only-the-exposed-surfaces-of-two-joined-cones.basic",
+            "math.unfold-only-the-exposed-surfaces-of-two-joined-cones.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.reverse-a-parabolic-reflector-model-under-stated-conditions",
+      "title": "用光路可逆检验抛物面反射器的光源位置",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "实际问题与二次函数",
+      "section": "数与代数 · 二次函数",
+      "goal": "在给定理想反射规则下，从接收平行光的示意推断发出平行光时的光源位置。",
+      "explanation": "按给定模型，平行于轴的入射光反射后经过焦点。沿原路倒走，从焦点发出的光经镜面反射后平行于轴。只知道光源在轴上还不足以作此判断。",
+      "source": "moe-math-2025",
+      "aliases": [
+        "平行光束",
+        "焦点与光源"
+      ],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第二十六章 二次函数 · 原页延伸",
+          "chapter": "第二十六章 二次函数 · 原页延伸 · 第57页 · 用光路可逆检验抛物面反射器的光源位置",
+          "location": "印刷第 57 页 · 抛物线应用示意中的会聚点与平行光方向。题目为原创选练。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=937a48c1-de81-4cc6-91b2-617cd859de4b&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/64.jpg",
+          "diagnostic_questions": [
+            "math.reverse-a-parabolic-reflector-model-under-stated-conditions.basic",
+            "math.reverse-a-parabolic-reflector-model-under-stated-conditions.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -339196,6 +339328,126 @@
       "unlocks": "math.sampling-without-replacement",
       "strength": "helpful",
       "reason": "按顺序记录抽取、放回和再次抽取的动作，未交代是否放回时不能自行补写。"
+    },
+    {
+      "prerequisite": "geography.earth-rotation-longitude-local-solar-noon",
+      "unlocks": "math.solar-noon-midpoint-as-symmetric-daylight-model",
+      "strength": "helpful",
+      "reason": "比较日出日落的中间时刻要说明计时基准与地点，同一时区内的不同经度也会影响当地太阳正午。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-calibrate",
+      "unlocks": "math.calibrate-nonuniform-water-height-marks-against-time",
+      "strength": "helpful",
+      "reason": "密度计刻度与计时容器的水位刻度都要用实际读数校准，等间隔标值不必对应等间距刻线。"
+    },
+    {
+      "prerequisite": "physics.scalars-speed",
+      "unlocks": "math.compare-opposite-corner-surface-paths-on-three-two-face-box-nets",
+      "strength": "helpful",
+      "reason": "路径展开求得的是长度，只有在速度条件相同时，比较长度才能直接比较所需时间。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-octave",
+      "unlocks": "math.construct-a-common-multiplicative-step-for-equal-temperament",
+      "strength": "helpful",
+      "reason": "将一组声音按相同频率倍率排列时，用乘方核对连续多步后的频率，不能把相邻频率差当常数。"
+    },
+    {
+      "prerequisite": "physics.sk8u-virtual-trace",
+      "unlocks": "math.shortest-single-boundary-contact-from-same-side-by-reflection",
+      "strength": "helpful",
+      "reason": "把折线路径一端反射到另一侧便于比较长度，作图用的延长线和镜后虚线都不代表物体实际走过。"
+    },
+    {
+      "prerequisite": "geography.pep-seven-upper-map-tools",
+      "unlocks": "math.combine-multiple-bearing-legs-by-adding-signed-horizontal-components",
+      "strength": "helpful",
+      "reason": "以北向和比例尺为基准把每一段路线标到图上，再比较路程与首末位置的直线距离。"
+    },
+    {
+      "prerequisite": "physics.pinhole-map-ray-endpoints-to-the-limited-receiving-screen",
+      "unlocks": "math.compare-central-projection-scales-at-two-depths",
+      "strength": "helpful",
+      "reason": "小孔成像和点光源投影都可沿经过固定点的直线追踪边缘，在平行截面间比较像宽和实宽。"
+    },
+    {
+      "prerequisite": "geography.read-ground-angle-on-the-local-tangent-before-explaining-a-latitude-pattern",
+      "unlocks": "math.compute-hinged-rectangle-projected-area-with-cosine",
+      "strength": "helpful",
+      "reason": "当光线平行时，受光面倾斜也会改变投影大小。核对旋转轴可以确定哪一方向仍保持原长。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-average",
+      "unlocks": "math.infer-a-feasible-symmetric-ramp-duration-from-an-idealized-rail-distance",
+      "strength": "helpful",
+      "reason": "总路程必须包括两端的加减速段，先区分运行与停靠时间，再用总路程和对应时长验算。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-uniform",
+      "unlocks": "math.separate-timetable-observations-from-distance-estimates-in-a-rail-report",
+      "strength": "helpful",
+      "reason": "同一路线的时间记录只能确定历时，要将它换算成路程，还需检查各段速度或匀速假设。"
+    },
+    {
+      "prerequisite": "chinese.match-caption-table-and-scope",
+      "unlocks": "math.test-diagonal-reflection-axes-of-a-reciprocal-graph-by-substitution",
+      "strength": "helpful",
+      "reason": "在表中对换两列数值后，逐对核对原图点和新图点，检查坐标交换是否保留乘积。"
+    },
+    {
+      "prerequisite": "geography.compare-map-coverage-and-detail-at-equal-paper-width",
+      "unlocks": "math.translate-uniform-grid-position-selection-to-cell-count-and-area",
+      "strength": "helpful",
+      "reason": "图幅不变时，比较区域占图面比例要用同一尺度的面积。用方格估计概率时也要检查每格是否等大。"
+    },
+    {
+      "prerequisite": "math.factor-common-term",
+      "unlocks": "math.retain-the-unit-after-extracting-an-entire-term",
+      "strength": "helpful",
+      "reason": "找到各项共有的因式后，逐项检查剩下的因数，特别留意符号。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.retain-the-unit-after-extracting-an-entire-term",
+      "strength": "helpful",
+      "reason": "同一比例尺下把各段图长相加再换算，只有一个单位长的路段也要计入。"
+    },
+    {
+      "prerequisite": "math.read-yanghui-triangle-coefficients-for-small-binomial-powers",
+      "unlocks": "math.locate-copy-errors-in-neighbour-sum-rows",
+      "strength": "helpful",
+      "reason": "读出一行的系数后，借相邻两数之和检查下一行是否抄对。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.locate-copy-errors-in-neighbour-sum-rows",
+      "strength": "helpful",
+      "reason": "把“第几行的哪两个数相加”写进说明，读者才能依据表格复核更正。"
+    },
+    {
+      "prerequisite": "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides",
+      "unlocks": "math.unfold-only-the-exposed-surfaces-of-two-joined-cones",
+      "strength": "helpful",
+      "reason": "先用旋转轴判断是否得到两个共底圆锥，再用外部可见的面确定展开图。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-stone",
+      "unlocks": "math.unfold-only-the-exposed-surfaces-of-two-joined-cones",
+      "strength": "helpful",
+      "reason": "薄壳估料先找实际覆盖的表面，再考虑厚度与密度，把接合面计入会高估质量。"
+    },
+    {
+      "prerequisite": "math.separate-a-parabolic-profile-from-its-optical-focus-in-a-supplied-diagram",
+      "unlocks": "math.reverse-a-parabolic-reflector-model-under-stated-conditions",
+      "strength": "helpful",
+      "reason": "分清曲线顶点和焦点后，再交换入射与出射方向检查模型条件。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-reverse",
+      "unlocks": "math.reverse-a-parabolic-reflector-model-under-stated-conditions",
+      "strength": "helpful",
+      "reason": "反射光路可以反向重走，反向推断时还要保持镜面和原来经过的点不变。"
     }
   ],
   "questions": [
@@ -832348,6 +832600,126 @@
       "correct": 0,
       "hint": "第一次取出红球后，还剩几个红球和几个球？",
       "feedback": "第一次取红球的概率是 2/3。在此条件下第二次是 1/2，所以两次都为红球的概率为 2/3×1/2＝1/3。"
+    },
+    {
+      "id": "math.retain-the-unit-after-extracting-an-entire-term.basic",
+      "topic": "math.retain-the-unit-after-extracting-an-entire-term",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "6x²＋3x 提出 3x，哪一个积能还原原式？",
+      "options": [
+        "3x(2x＋1)",
+        "3x(2x＋3x)",
+        "3x(2x)"
+      ],
+      "correct": 0,
+      "hint": "把 3x 乘回括号中的最后一项。",
+      "feedback": "3x·1 才能还原末项 3x。只写 2x 会丢掉末项。"
+    },
+    {
+      "id": "math.retain-the-unit-after-extracting-an-entire-term.transfer",
+      "topic": "math.retain-the-unit-after-extracting-an-entire-term",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一张地图上原路线长 4a 厘米，改道后缩短 1 厘米。图上每厘米表示 b 千米。实际路程 4ab−b 提出 b 后应写成什么？",
+      "options": [
+        "b(4a−1)",
+        "b(4a＋1)",
+        "b(4a−b)"
+      ],
+      "correct": 0,
+      "hint": "减少的那段恰好是一个 b。",
+      "feedback": "改道后图长为 4a−1 厘米，乘 b 得 b(4a−1)。括号中减 b 会使实际路程少算 b² 而非 b。"
+    },
+    {
+      "id": "math.locate-copy-errors-in-neighbour-sum-rows.basic",
+      "topic": "math.locate-copy-errors-in-neighbour-sum-rows",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "上一行是 1、4、6、4、1。按两端写 1、内项取上行相邻两数之和的规则，下一行抄成了 1、5、10、9、5、1。哪一处要改？",
+      "options": [
+        "第 3 个数改成 9",
+        "第 5 个数改成 6",
+        "第 4 个数改成 10"
+      ],
+      "correct": 2,
+      "hint": "第 4 个数看上行第 3、4 个数。",
+      "feedback": "6＋4＝10。另一个 10 来自 4＋6，两处都应是 10。"
+    },
+    {
+      "id": "math.locate-copy-errors-in-neighbour-sum-rows.transfer",
+      "topic": "math.locate-copy-errors-in-neighbour-sum-rows",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "按邻和规则做数字墙。正确的上行是 1、5、10、10、5、1，有人把第 3 个数错抄成 11，再按邻和算下一行，两端仍填 1。下行哪些数会偏大？",
+      "options": [
+        "第 2、3 个数各大 1",
+        "第 3、4 个数各大 1",
+        "只有第 3 个数大 1"
+      ],
+      "correct": 1,
+      "hint": "把 11 分别与左邻、右邻配对。",
+      "feedback": "左边的 5＋11 和右边的 11＋10 分别填在下行第 3、4 位，两个和都多 1。"
+    },
+    {
+      "id": "math.unfold-only-the-exposed-surfaces-of-two-joined-cones.basic",
+      "topic": "math.unfold-only-the-exposed-surfaces-of-two-joined-cones",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "直角三角形绕斜边旋转一周得到两个共底圆锥。沿各自一条母线剪开外皮，忽略接缝，得到哪些平面图形？",
+      "options": [
+        "一个扇形和一个圆",
+        "两个扇形和两个圆",
+        "两个弧长相等的扇形"
+      ],
+      "correct": 2,
+      "hint": "想象从模型外面能摸到哪些面。",
+      "feedback": "公共底面在内部，两个侧面展开后的弧都绕同一个底圆一周。"
+    },
+    {
+      "id": "math.unfold-only-the-exposed-surfaces-of-two-joined-cones.transfer",
+      "topic": "math.unfold-only-the-exposed-surfaces-of-two-joined-cones",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "做一盏双锥形灯，两锥底面完全贴合，公共底圆半径 3 cm，母线长分别为 5 cm、7 cm。按扇形面积等于弧长乘半径的一半算，外皮净用料是多少？",
+      "options": [
+        "72π cm²",
+        "36π cm²",
+        "45π cm²"
+      ],
+      "correct": 1,
+      "hint": "每个扇形的弧长都是 6π cm。",
+      "feedback": "两个扇形的面积和为 6π×(5＋7)÷2＝36π 平方厘米。增加一个底圆会多算 9π 平方厘米。"
+    },
+    {
+      "id": "math.reverse-a-parabolic-reflector-model-under-stated-conditions.basic",
+      "topic": "math.reverse-a-parabolic-reflector-model-under-stated-conditions",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "理想反射器中，平行于轴的光经镜面后都经过 F。光路可逆。要使反射光平行于轴，点光源应放在哪里？",
+      "options": [
+        "轴上任意一点",
+        "镜面的顶点",
+        "F 点"
+      ],
+      "correct": 2,
+      "hint": "倒着追踪两条经过 F 的光线。",
+      "feedback": "两条光路反向都从 F 出发，碰到镜面后沿原来的平行方向返回。"
+    },
+    {
+      "id": "math.reverse-a-parabolic-reflector-model-under-stated-conditions.transfer",
+      "topic": "math.reverse-a-parabolic-reflector-model-under-stated-conditions",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "调灯时记录写着“光源在轴上，所以反射光一定平行于轴”。模型只给出平行光反射后交于 F 且光路可逆。还要核对什么？",
+      "options": [
+        "发光点是否恰好与 F 重合",
+        "灯罩开口是否大于灯泡",
+        "发光点离顶点是否足够远"
+      ],
+      "correct": 0,
+      "hint": "轴上有许多点，倒走的光路经过哪一个？",
+      "feedback": "模型支持把光源放在共同交点 F。只说明在轴上，不能确认光线会沿已知路径返回。"
     }
   ]
 }

@@ -177972,6 +177972,18 @@
       "unlocks": "english.biography-relative-year",
       "strength": "helpful",
       "reason": "按时间连接词确定下一件事的起点。"
+    },
+    {
+      "prerequisite": "chinese.extra-reading-limit",
+      "unlocks": "english.future-there-will-be-count-with-conditions",
+      "strength": "helpful",
+      "reason": "转述学校规划时保留开放新楼这一前提，不能把有条件的预测写成已经确定的事实。"
+    },
+    {
+      "prerequisite": "chinese.label-a-text-based-inference-and-an-invented-continuation-separately",
+      "unlocks": "english.separate-observed-body-language-from-inferred-intent",
+      "strength": "helpful",
+      "reason": "先把能看到的动作记作证据，再用后续发言修正推断，不给人物补上无依据的想法。"
     }
   ],
   "questions": [

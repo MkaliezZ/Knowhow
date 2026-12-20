@@ -320736,6 +320736,12 @@
       "unlocks": "english.two-classmates-visible-comparison",
       "strength": "helpful",
       "reason": "选择能直接支持比较结论的图中细节。"
+    },
+    {
+      "prerequisite": "chinese.polite-request-and-clarify",
+      "unlocks": "english.where-is-where-are-check-object-number-and-position",
+      "strength": "helpful",
+      "reason": "找东西时先说清找的是谁的哪件物品，再听回答补问位置，核对单复数和指向。"
     }
   ],
   "questions": [
@@ -427115,9 +427121,9 @@
     {
       "id": "english.hear-a-written-consonant-with-no-separate-sound.shanghai54-g7-lower-appendix-sound-silent-d-basic",
       "topic": "english.hear-a-written-consonant-with-no-separate-sound",
-      "prompt": "听 Wednesday 和 handful，哪一个所写的 第一个 d 或 n 后的 d 不对应一个单独的辅音？",
-      "hint": "对照两个单词在指定位置发出的音。",
-      "feedback": "Wednesday 的第一个 d 不另发音，后面 day 的 d 有音。本组用含 /d/ 的同拼写形式作对照。",
+      "prompt": "听录音，对照音标拼读 Wednesday /ˈwenzdeɪ/ 和 handful /ˈhændfʊl/。比较 Wednesday 的第一个 d 和 handful 中的 d，哪个词里指定的 d 没有单独读出？",
+      "hint": "把 Wednesday 的两个 d 分开看，音标中的 /d/ 在哪里？",
+      "feedback": "Wednesday 中的 /d/ 在 /z/ 之后，对应 day 的 d。第一个 d 不另发音。handful 中的 /n/ 之后有 /d/。",
       "type": "choice",
       "options": [
         "两项都读出独立辅音",
@@ -427130,9 +427136,9 @@
     {
       "id": "english.hear-a-written-consonant-with-no-separate-sound.shanghai54-g7-lower-appendix-sound-silent-d-transfer",
       "topic": "english.hear-a-written-consonant-with-no-separate-sound",
-      "prompt": "校对新版词卡。录音中的 handsome 和 handbook 里，哪一个所写的 第一个 d 或 n 后的 d 不另发音？",
-      "hint": "重听对应位置，保留拼写并核对实际读音。",
-      "feedback": "Wednesday 的第一个 d 不另发音，后面 day 的 d 有音。本组用含 /d/ 的同拼写形式作对照。",
+      "prompt": "校对有声词卡。听录音，对照 handsome /ˈhænsəm/ 和 handbook /ˈhændbʊk/ 的音标拼读，哪个词中紧跟在 n 后的 d 没有单独读出？",
+      "hint": "从 /n/ 继续往后读，看接下来是 /s/ 还是 /d/。",
+      "feedback": "handsome 的 /n/ 后直接接 /s/，书写时仍保留 d。handbook 的 /n/ 与 /b/ 之间有 /d/。",
       "type": "choice",
       "options": [
         "handsome",

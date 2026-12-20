@@ -78,6 +78,46 @@ def shared_rows(evidence, basic, transfer):
     return sorted(evidence.get(basic, set()) & evidence.get(transfer, set()))
 
 
+def curriculum_entries():
+    """Resolve the printed page of each entry in the two revised compulsory standards."""
+    english = read('standards/english-inventory.json')['en-comp-2025']
+    sources = read('curriculum.json')['sources']
+    entries = {}
+    for subject, (file, source) in SOURCES.items():
+        pdf = english['reference'] if subject == '英语' else sources[source]['url']
+        rows = read(f'standards/{file}.json')[source]
+        if subject == '英语':
+            rows += [r for r in english['items'] if r['section'].startswith('预备级 表21 ')]
+        for row in rows:
+            section = row['section']
+            if 'printed_pages' in row:
+                first = row['printed_pages'][0]
+            elif 'printed_page' in row:
+                first = row['printed_page']
+            else:
+                # Math and the English appendix word lists carry page numbers in the heading.
+                match = re.search(r'第 *(\d+)(?:–\d+)? *页', section)
+                if not match:
+                    raise ValueError(f'No printed page for {section}')
+                first = int(match[1])
+            # Both pinned PDFs have three leaves before printed page 1.
+            # Use one PDF per subject even where an entry cites another copy of this edition.
+            reference = f'{pdf}#page={first + 3}'
+            if (subject, section) in entries or not row.get('reference', reference).endswith(
+                    f'#page={first + 3}'):
+                raise ValueError(f'Ambiguous entry or mismatched page for {section}')
+            entries[subject, section] = [row['outcome'], first, reference]
+    return entries
+
+
+def curriculum_guide(subject, standards, entries, activities):
+    yield ['知识点编号', '知识点', '对应方式', '课标或活动条目', '考查内容（项目概括）',
+           '起始印刷页', '课标原文', '登记基础题或课前题', '登记迁移题或课前题', '课堂观察要点']
+    for key, title, _, _, kind, section, basic, transfer in standards[1:]:
+        observation = activities[key]['observable'] if kind == '预备级课堂观察' else ''
+        yield [key, title, kind, section, *entries[subject, section], basic, transfer, observation]
+
+
 def page_pair(topic, questions, row, evidence=None):
     """Choose both modes from one placement. Never borrow a later grade's exercise."""
     grade = topic['grade']
@@ -202,7 +242,7 @@ def write_performance_tasks(z, groups):
         table(z, entry(folder + 'teacher/课堂活动参考.csv'), teacher)
 
 
-def write_group(z, grade, subject, rows, data, activities, commit, files, page_pairs=None):
+def write_group(z, grade, subject, rows, data, activities, commit, files, page_pairs=None, entries=None):
     questions, titles, links, editions, _ = data
     folder = f'grade-{grade}/{subject}/'
     student, teacher = [SHEET], [KEY]
@@ -271,6 +311,8 @@ def write_group(z, grade, subject, rows, data, activities, commit, files, page_p
     if page_pairs is not None:
         table(z, entry(folder + 'teacher/同页选练.csv'), pages)
         table(z, entry(folder + 'teacher/同页课标.csv'), standards)
+        table(z, entry(folder + 'teacher/课标查阅.csv'),
+              curriculum_guide(subject, standards, entries, activities))
     return [grade, subject, len(rows), len(student) - 1, figures, len(audio), observed]
 
 
@@ -280,6 +322,7 @@ def build(output, commit=None, *, include_pages=False):
     for row in collect():
         groups[row[1], row[0]].append(row)
     page_pairs = {} if include_pages else None
+    entries = curriculum_entries() if include_pages else None
     data = materials(groups, page_pairs)
     activities = {t['topic']: t for t in read('practice/english-preparatory-topics.json')}
     summary = [['年级', '学科', '知识点', '去重题数', '配图', '录音', '课堂观察']]
@@ -287,7 +330,8 @@ def build(output, commit=None, *, include_pages=False):
         try:
             with ZipFile(stream, 'w') as z:
                 for (grade, subject), rows in sorted(groups.items()):
-                    summary.append(write_group(z, grade, subject, rows, data, activities, commit, files, page_pairs))
+                    summary.append(write_group(z, grade, subject, rows, data, activities, commit, files,
+                                               page_pairs, entries))
                 write_english_cards(z, data)
                 write_performance_tasks(z, groups)
                 table(z, entry('summary.csv'), summary)
@@ -297,6 +341,7 @@ def build(output, commit=None, *, include_pages=False):
                     '在本地服务按选练年级、版本、册次和栏目选题。栏目下如有多题，按表中题号查指定题。\n'
                     '先看资料类型和用途。低年级复习沿用所列年级的题组。课标资料与补充资料单独标明。\n'
                     '同页课标表核对教材两题是否在同一条课标下登记。标为“另用登记题组”时，按最后两列题号查课标题。\n'
+                    '课标查阅表按同页课标表的顺序列出考查内容概括、起始印刷页和原文链接。概括适用于整条，单题可能只涉及其中一项。\n'
                     '预备级课堂观察的最后两列是课前题，课堂任务及观察要点见选练表。\n'
                 ) if include_pages else ''
                 z.writestr(entry('README.txt'), (
