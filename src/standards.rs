@@ -8256,6 +8256,7 @@ fn check_senior_vocabulary_pages(graph: &Catalog, requirements: &[Requirement]) 
 // A topic's original source stays intact when a later textbook supplies a question pair.
 fn paired_page_source(standard: &str, origin: &str) -> bool {
     match standard {
+        "moe-arts-2025" => origin == "primary-arts-pep-visual-books",
         "moe-junior-history-2025" => matches!(
             origin,
             "pep-54-world-history-second-2019-platform"
@@ -10426,6 +10427,27 @@ mod tests {
             }
         }
         assert_eq!(check_subject(&graph, "艺术", input).unwrap(), rows.len());
+
+        let mut unpaired: serde_json::Value = serde_json::from_str(input).unwrap();
+        let transfer = "arts.plan-a-museum-route-from-an-art-viewing-question.r689.transfer";
+        let evidence = unpaired["moe-arts-2025"]
+            .as_array_mut()
+            .unwrap()
+            .iter_mut()
+            .find(|row| {
+                row["questions"]
+                    .as_array()
+                    .unwrap()
+                    .iter()
+                    .any(|q| q == transfer)
+            })
+            .unwrap();
+        evidence["questions"]
+            .as_array_mut()
+            .unwrap()
+            .retain(|q| q != transfer);
+        let error = check_subject(&graph, "艺术", &unpaired.to_string()).unwrap_err();
+        assert!(error.to_string().contains("需要同年级同页"));
 
         let mut changed: serde_json::Value = serde_json::from_str(input).unwrap();
         changed["moe-arts-2025"][0]["stage"] = 2.into();

@@ -1,0 +1,227 @@
+[
+  {
+    "topic": "math.ratio-allocation",
+    "title": "按给定的比拆分总量",
+    "grade": 6,
+    "name": "Math Is Fun（拓展读物）",
+    "volume": "Ratios",
+    "chapter": "Ratio Sharing · The 3-Step Method · 按总份数分配并界定额外数量",
+    "reference": "https://www.mathsisfun.com/numbers/ratio-share.html",
+    "questions": [
+      "math.ratio-allocation.q3",
+      "math.ratio-allocation.q4"
+    ],
+    "sha256": "48a3879af1cf060228d68396dc17b67e58bef2621529ab4979c194fb5fb6662c",
+    "review": "先把比的各项相加，求出每份的量，再按份数求各部分。迁移题的两张赠票在分配结束后另加。"
+  },
+  {
+    "topic": "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment",
+    "title": "用样本矩匹配理论矩估计一个分布参数",
+    "grade": 12,
+    "name": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+    "volume": "STAT 415 · Introduction to Mathematical Statistics",
+    "chapter": "3.2 Method of Moments · 从样本均值建立矩估计",
+    "reference": "https://online.stat.psu.edu/stat415/Lesson03#method-of-moments",
+    "questions": [
+      "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.r128-institution-section-basic",
+      "math.elective-estimate-an-unknown-distribution-parameter-by-equating-a-population-moment-with-a-sample-moment.q3"
+    ],
+    "sha256": "40998fcd43e40975ed665e207d20365a0518c1ef9685c886896b8c9a905b9648",
+    "review": "用样本原点矩匹配模型原点矩。二阶原点矩先平方再求平均。"
+  },
+  {
+    "topic": "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed",
+    "title": "固定样本结果，用似然比较不同参数对观测的支持",
+    "grade": 12,
+    "name": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+    "volume": "STAT 415 · Introduction to Mathematical Statistics",
+    "chapter": "4.1 The Basic Idea · 固定观察再比较候选参数",
+    "reference": "https://online.stat.psu.edu/stat415/Lesson04#the-basic-idea",
+    "questions": [
+      "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.r128-institution-section-basic",
+      "math.elective-compare-likelihoods-of-candidate-parameters-by-holding-observed-data-fixed.q3"
+    ],
+    "sha256": "c51ffe547c6af17e016d5daa3d4e04d0cf78ef0f12a28b5ba78d1821883bafff",
+    "review": "固定观测后比较候选参数。连乘前要先核对独立性条件。"
+  },
+  {
+    "topic": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+    "title": "按抽样设计和未知标准差选取均值 t 检验的基本形式",
+    "grade": 12,
+    "name": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+    "volume": "STAT 200 · Elementary Statistics",
+    "chapter": "STAT 200 8.2–8.3 单样本与配对均值 · 原节选练 · 先保留同对象配对，再对差值做均值检验",
+    "reference": "https://online.stat.psu.edu/stat200/Lesson08#one-sample-mean",
+    "questions": [
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-paired-basic",
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-paired-transfer"
+    ],
+    "sha256": "358c14fe919c6654e95ed61158226d53c9abb2684eaf049fbc6e28946b28596b",
+    "review": "同一个人有两条记录时，先作差再按单样本均值计算。"
+  },
+  {
+    "topic": "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence",
+    "title": "用类别的期望频数构造拟合优度统计量",
+    "grade": 12,
+    "name": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+    "volume": "STAT 200 · Elementary Statistics",
+    "chapter": "STAT 200 11.2–11.3 拟合优度与独立性 · 原节选练 · 用假设比例生成期望数，区分一个变量和两个变量",
+    "reference": "https://online.stat.psu.edu/stat200/Lesson11#goodness-of-fit-test",
+    "questions": [
+      "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.r227-stat200-fit-basic",
+      "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.r227-stat200-fit-transfer"
+    ],
+    "sha256": "6f172195c96f0469a4d24db3dd7f958d75ec9b20854edbe7a15be25c52d81863",
+    "review": "一种分类与给定分布比较用拟合优度，两种分类的列联表另查独立性。"
+  },
+  {
+    "topic": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed",
+    "title": "解释双自变量回归系数时固定另一变量并检查数据范围",
+    "grade": 12,
+    "name": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+    "volume": "STAT 501 · Regression Methods",
+    "chapter": "STAT 501 5.3 多元线性回归模型 · 原节选练 · 把固定另一项的预测增量与残差分开",
+    "reference": "https://online.stat.psu.edu/stat501/Lesson05#interpretation-of-the-model-parameters",
+    "questions": [
+      "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.r227-stat501-held-fixed-basic",
+      "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.r227-stat501-held-fixed-transfer"
+    ],
+    "sha256": "c7eb1ac675fffa3493ca7644a47f8a36e96fa53d301d2f8191c7ac4ca82edec6",
+    "review": "解释某个回归系数时保持其他解释量不变，预测值与观测值之差要注意符号。"
+  },
+  {
+    "topic": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+    "title": "用距离分配样本并用组均值更新聚类中心",
+    "grade": 12,
+    "name": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+    "volume": "STAT 505 · Applied Multivariate Statistical Analysis",
+    "chapter": "STAT 505 14.7 K 均值 · 原节选练 · 用当前点距改派样本并更新两组中心",
+    "reference": "https://online.stat.psu.edu/stat505/Lesson14#k-means-procedure",
+    "questions": [
+      "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.r227-stat505-kmeans-basic",
+      "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.r227-stat505-kmeans-transfer"
+    ],
+    "sha256": "3a22c863e3f0ce9987e7d5e439b609edc12b6ca03cd024acd331ce104d4a0a11",
+    "review": "先按距离分组，再按本组成员更新中心。成员改变后要重算。"
+  },
+  {
+    "topic": "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows",
+    "title": "用行列含义写出总产出、内部消耗和最终需求的关系",
+    "grade": 12,
+    "name": "代尔夫特理工大学公开课程 · 选修拓展",
+    "volume": "Roelof Koekoek · Linear Algebra",
+    "chapter": "投入产出模型 · 从矩阵一行计算部门最终需求",
+    "reference": "https://tudelft.roelofkoekoek.nl/teaching/linalg/matrices/applications.html",
+    "questions": [
+      "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows.q1",
+      "math.elective-balance-total-output-between-intermediate-consumption-and-external-demand-with-matrix-rows.modelread-flow-transfer"
+    ],
+    "sha256": "9ce7dcc9e4eb750ee47de713fa24f2b043d08ff648fff1154bfcab3f9e103c7f",
+    "review": "按部门核对投入产出表的行列约定，从总产出中减去部门间的中间需求。"
+  },
+  {
+    "topic": "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design",
+    "title": "用分母、不答记录和调查对象限定报告结论",
+    "grade": 12,
+    "name": "加拿大统计局调查方法指南 · 选修拓展",
+    "volume": "Questions to ask about surveys",
+    "chapter": "调查读数 · 按有效作答者和抽样框限定百分比",
+    "reference": "https://www.statcan.gc.ca/en/customized-products-services/custom-surveys/questions-to-ask",
+    "questions": [
+      "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.q1",
+      "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.bnu-survey-p152-transfer"
+    ],
+    "sha256": "11996b365b44f6fdb435a7cc7cac0a57f03c9969734279612009d59c4d8b59a7",
+    "review": "核对抽样对象和有效回答人数。未回答者不自动算作否定回答。"
+  },
+  {
+    "topic": "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry",
+    "title": "用画面上收束的深度边定位灭点并判断投影的量度限制",
+    "grade": 12,
+    "name": "英国国家美术馆藏品阅读资料 · 选修拓展",
+    "volume": "Paintings · Glossary",
+    "chapter": "英国国家美术馆词条 Linear perspective · 原节选练 · 用深度线的画面交点区分投影和实物尺寸",
+    "reference": "https://www.nationalgallery.org.uk/paintings/glossary/linear-perspective",
+    "questions": [
+      "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry.r227-gallery-perspective-basic",
+      "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry.r227-gallery-perspective-transfer"
+    ],
+    "sha256": "b52a377dd2b250f9df5da76ec822966b737b3d1107db41849c0f2b3d70507c35",
+    "review": "在画面中延长深度线找消失点。画面长度不能直接当作实际长度。"
+  },
+  {
+    "topic": "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass",
+    "title": "用质量的一阶矩除以总质量求非均匀杆的重心",
+    "grade": 12,
+    "name": "内布拉斯加大学微积分（选修拓展）",
+    "volume": "Calculus",
+    "chapter": "6.4.4 连续质量分布的质心 · 原节选练 · 判断区段越重时质心会向哪边移动",
+    "reference": "https://mathbooks.unl.edu/Calculus/sec-6-4-mass.html#sec-6-4-mass-7-7",
+    "questions": [
+      "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.r227-unl-center-basic",
+      "math.elective-compute-a-nonuniform-rods-center-by-dividing-the-first-moment-by-its-mass.r227-unl-center-transfer"
+    ],
+    "sha256": "cab855e694eac5d3c2bd19d019540b0a66b5b1846f506d32695b02ebce713d14",
+    "review": "用一阶矩除以总质量，两段均匀细杆可分别取中点再按质量加权。"
+  },
+  {
+    "topic": "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns",
+    "title": "对两列解释量中心化，利用正交条件分别估计最小二乘斜率",
+    "grade": 12,
+    "name": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+    "volume": "STAT 501 · Regression Methods",
+    "chapter": "STAT 501 12.2 不相关预测量 · 原节选练 · 逐列核对正交时单变量与联合模型的斜率",
+    "reference": "https://online.stat.psu.edu/stat501/Lesson12#uncorrelated-predictors",
+    "questions": [
+      "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.r227-stat462-orthogonal-basic",
+      "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.r227-stat462-orthogonal-transfer"
+    ],
+    "sha256": "b1402efb2bf355263f31b07450699ab05e538cb2b3a61e393fe190212a824314",
+    "review": "两列中心化且内积为零时比较单变量与联合拟合。近似不相关时不能直接套用相等结论。"
+  },
+  {
+    "topic": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage",
+    "title": "用指定的簇间距离逐次合并，并读出层次聚类的分组",
+    "grade": 12,
+    "name": "宾夕法尼亚州立大学公开课程 · 选修拓展",
+    "volume": "STAT 505 · Applied Multivariate Statistical Analysis",
+    "chapter": "STAT 505 14.3–14.4 凝聚型层次聚类 · 原节选练 · 核对单链接、全链接和截断高度的分组",
+    "reference": "https://online.stat.psu.edu/stat505/Lesson14#agglomerative-hierarchical-clustering",
+    "questions": [
+      "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.r227-stat505-hierarchy-basic",
+      "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.r227-stat505-hierarchy-transfer"
+    ],
+    "sha256": "3a22c863e3f0ce9987e7d5e439b609edc12b6ca03cd024acd331ce104d4a0a11",
+    "review": "合并后用最近点或最远点重算簇间距离，读树状图时还要看切分高度。"
+  },
+  {
+    "topic": "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents",
+    "title": "把不同律制的频率比换为音分来比较五度",
+    "grade": 12,
+    "name": "赫尔辛基艺术大学西贝柳斯学院音乐声学教材 · 选修拓展",
+    "volume": "Basics of Acoustics",
+    "chapter": "音分与五度 · 用频率比比较不同起音",
+    "reference": "https://web.uniarts.fi/akustiikka/index3cef.html?id=38&la=en#cent",
+    "questions": [
+      "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents.q1",
+      "math.elective-compare-tunings-by-the-log-frequency-ratio-in-cents.q2"
+    ],
+    "sha256": "6f2473c6a83617963f50f88b088a65f929b4fba7a320eee658505ec440a47433",
+    "review": "比较音程使用频率比。两音同时按同一倍数移调后，比值不变。"
+  },
+  {
+    "topic": "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias",
+    "title": "用预测试发现一题两问与回答选项的空缺",
+    "grade": 12,
+    "name": "皮尤研究中心调查方法指南 · 选修拓展",
+    "volume": "Writing Survey Questions",
+    "chapter": "Pew 题目开发与措辞 · 原节选练 · 用试填反馈拆开双重问题并补全选项",
+    "reference": "https://www.pewresearch.org/writing-survey-questions/#question-wording",
+    "questions": [
+      "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias.r227-pew-survey-basic",
+      "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias.r227-pew-survey-transfer"
+    ],
+    "sha256": "8fd8e1f3f3eaf8f57393039901f5d443d837782a7abf240343664368f29a630e",
+    "review": "请试填者分开回答两个判断，再检查选项能否覆盖所有可能且互不重叠。"
+  }
+]

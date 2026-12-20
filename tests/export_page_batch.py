@@ -1,0 +1,163 @@
+"""Export a reviewed textbook supplement, including subjects outside the nine core subjects."""
+import argparse
+from collections import defaultdict
+import json
+from pathlib import Path
+from zipfile import ZipFile
+
+from export_core_practice import KEY, SHEET, figure_svg, question_rows, table
+from export_grade_practice import entry
+from export_handoff import put
+
+CONTENT = Path(__file__).resolve().parents[1] / 'content'
+
+
+def read(path):
+    return json.loads(path.read_bytes())
+
+
+def reviewed_pairs(pages):
+    keys = {p[k] for p in pages for k in ('topic', 'same', 'cross')}
+    topics, questions, edges = {}, {}, {}
+    ids = {qid for p in pages for qid in p['questions']}
+    if not pages or len(ids) != 2 * len(pages):
+        raise ValueError('Expected distinct pairs')
+    for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
+        data = read(path)
+        topics.update((t['id'], t) for t in data['topics'] if t['id'] in keys)
+        questions.update((q['id'], q) for q in data['questions'] if q['id'] in ids)
+        for edge in data['links']:
+            a, b = edge['prerequisite'], edge['unlocks']
+            if a in keys and b in keys and edge['reason'].strip():
+                edges[a, b] = edge['reason']
+    standards = {}
+    for name in sorted({p['pack'] for p in pages}):
+        if Path(name).name != name:
+            raise ValueError(name)
+        for source, rows in read(CONTENT / 'standards' / f'{name}.json').items():
+            for row in rows:
+                standards[source, row['section']] = row
+    for p in pages:
+        key, grade = p['topic'], p['grade']
+        topic = topics[key]
+        if topic['grade'] != p['topic_grade'] or any(topic[f] != p[f] for f in ('subject', 'title')):
+            raise ValueError(f'Wrong main grade or topic for {key}')
+        placement, = [e for e in topic['editions'] if e.get('diagnostic_questions') == p['questions']
+                      and all(e.get(k) == p[k] for k in ('name', 'volume', 'unit', 'chapter', 'reference'))]
+        span = placement.get('grade_range') or [placement.get('grade', topic['grade'])] * 2
+        if (span != (p.get('grade_range') or [grade, grade]) or not span[0] <= grade <= span[1]
+                or placement['location'] != p['location']):
+            raise ValueError(f'Wrong teaching grade or location for {key}')
+        evidence = standards.get((p['standard'], p['section']))
+        if evidence:
+            if key not in evidence['topics'] or not set(p['questions']) <= set(evidence['questions']):
+                raise ValueError(f'Missing question evidence for {key}')
+            if (not p['standard_pages'] or evidence.get('reference', p['standard_reference']) != p['standard_reference']
+                    or evidence.get('printed_pages', p['standard_pages']) != p['standard_pages']):
+                raise ValueError(f'Wrong standard reference for {key}')
+        elif (p['standard'] != 'senior-technology-engineering-2025-commentary'
+              or not p.get('standard_status') or p['standard_pages']):
+            raise ValueError(f'Unverified curriculum citation for {key}')
+        peers = []
+        for role in ('same', 'cross'):
+            peer = p[role]
+            ref = topics[peer]
+            if (ref['subject'] == topic['subject']) != (role == 'same') or ref['grade'] > span[0]:
+                raise ValueError(f'Unsuitable {role} peer for {key}')
+            reason = edges.get((peer, key)) or edges[key, peer]
+            peers.extend([ref['subject'], ref['title'], peer, reason])
+        pair = [questions[q] for q in p['questions']]
+        for i, question in enumerate(pair):
+            if (question['topic'] != key or bool(question.get('transfer')) != bool(i)
+                    or not question.get('textbook_only') or question.get('preview') or question.get('audio')):
+                raise ValueError(f'Invalid or unsupported item {question["id"]}')
+        label = str(span[0]) if span[0] == span[1] else f'{span[0]}–{span[1]}'
+        yield p, pair, [
+            key, topic['title'], topic['subject'], topic['grade'], label, p['name'], p['volume'],
+            p['unit'], p['chapter'], p['printed'], p['reference'], p['observation'], *p['questions'],
+            '课标题证' if evidence else '解读主题，正式条款待核', p['section'],
+            '、'.join(map(str, p['standard_pages'])), p['standard_reference'],
+            p.get('standard_status') or p.get('standard_check', ''), *peers, p.get('classroom_observation', ''),
+        ]
+
+
+def write_math_web(archive, web):
+    ids = {qid for r in web for qid in r['questions']}
+    pack = read(CONTENT / 'subjects/math.json')
+    bank = {q['id']: q for q in pack['questions'] if q['id'] in ids}
+    topics = {t['id']: t for t in pack['topics']}
+    guides = [['主年级', '知识点编号', '知识点', '资料', '栏目', '网页定位', '网址', '基础题', '迁移题', '选练提示']]
+    groups = defaultdict(lambda: ([SHEET], [KEY]))
+    for r in web:
+        key = r['topic']
+        topic = topics[key]
+        if (r['grade'] != topic['grade'] or r['title'] != topic['title'] or not any(
+                all(e.get(k) == r[k] for k in ('name', 'volume', 'chapter', 'reference'))
+                and e.get('diagnostic_questions') == r['questions'] for e in topic['editions'])):
+            raise ValueError(f'Wrong web placement for {key}')
+        guides.append([r['grade'], key, r['title'], r['name'], r['volume'], r['chapter'],
+                       r['reference'], *r['questions'], r['review']])
+        student, teacher = groups[r['grade']]
+        for transfer, qid in zip((False, True), r['questions'], strict=True):
+            q = bank[qid]
+            if (q['topic'] != key or bool(q.get('transfer')) != transfer
+                    or q.get('preview') or q.get('audio') or q.get('figure')):
+                raise ValueError(qid)
+            task, answer = question_rows(q, r['grade'], r['title'], '', '')
+            student.append(task)
+            teacher.append(answer)
+    for grade, (student, teacher) in sorted(groups.items()):
+        table(archive, entry(f'student/数学拓展-{grade}年级.csv'), student)
+        table(archive, entry(f'teacher/数学拓展-{grade}年级.csv'), teacher)
+    table(archive, entry('teacher/数学网页与选练.csv'), guides)
+
+
+def write_pairs(archive, pages):
+    guides = [['知识点编号', '知识点', '学科', '主年级', '教材选练年级', '版本', '册次', '单元',
+               '栏目', '印刷页', '原页', '原页与选练的关系', '基础题', '迁移题', '对应方式', '条目或主题',
+               '课标印刷页', '课标或解读链接', '核查说明', '原学科', '同科知识点', '同科编号', '同科理由',
+               '关联学科', '跨科知识点', '跨科编号', '跨科理由', '课堂观察']]
+    groups = defaultdict(lambda: ([SHEET], [KEY]))
+    for p, pair, guide in reviewed_pairs(pages):
+        student, teacher = groups[p['subject']]
+        guides.append(guide)
+        for q in pair:
+            image = ''
+            if q.get('figure'):
+                image = f'figures/{p["subject"]}-{len(student):04}.svg'
+                put(archive, 'student/' + image, figure_svg(q['figure']))
+            item, answer = question_rows(q, p['topic_grade'], p['title'], image, '')
+            student.append(item)
+            teacher.append(answer)
+    for name, (student, teacher) in sorted(groups.items()):
+        table(archive, entry('student/' + name + '.csv'), student)
+        table(archive, entry('teacher/' + name + '.csv'), teacher)
+    table(archive, entry('teacher/原页与选练.csv'), guides)
+
+
+def build(directory, output):
+    pages = read(directory / 'pages.json')
+    with output.open('xb') as stream:
+        try:
+            with ZipFile(stream, 'w') as archive:
+                for path in [*sorted(directory.glob('*.json')), directory / 'README.md', directory / 'verify.py',
+                             CONTENT.parent / 'LICENSE', CONTENT.parent / 'NOTICE.md']:
+                    put(archive, path.name, path.read_bytes())
+                for path in sorted((directory / 'pep-check').glob('*')):
+                    if path.name in ('README.md', 'checklist.csv'):
+                        put(archive, path.relative_to(directory).as_posix(), path.read_bytes())
+                write_pairs(archive, pages)
+                if (directory / 'math-web.json').is_file():
+                    write_math_web(archive, read(directory / 'math-web.json'))
+        except BaseException:
+            stream.close()
+            output.unlink(missing_ok=True)
+            raise
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('directory', type=Path)
+    parser.add_argument('output', type=Path)
+    args = parser.parse_args()
+    build(args.directory, args.output)

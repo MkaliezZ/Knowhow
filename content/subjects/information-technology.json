@@ -3209,6 +3209,21 @@
           "unit": "第六单元 在线学习探究",
           "chapter": "第21课 分享学习资源",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=49a4c813-aff1-d54d-bb2a-159702e17437&catalogType=tchMaterial&subCatalog=tchMaterial"
+        },
+        {
+          "name": "义务教育信息科技教学指南（国家平台）",
+          "volume": "四年级全一册 · 数据与编码",
+          "grade": 4,
+          "band": "小学",
+          "unit": "第四单元 数据管理与安全",
+          "chapter": "第20课 保护数据小妙招 · 第79页 · 换工具后核查备份的资料",
+          "location": "教学指南印刷第 79 页（平台阅读第 80 页）。学习活动1列出定期备份数据。用另一种工具打开副本并核对每一行是本题的迁移情境。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9cdc503a-f4d8-b2ec-9190-7ec56268b89f.t/zh-CN/1795595214899/transcode/image/80.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=9cdc503a-f4d8-b2ec-9190-7ec56268b89f&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "it.test-data-portability-before-retiring-a-tool.r689.basic",
+            "it.test-data-portability-before-retiring-a-tool.r689.transfer"
+          ]
         }
       ]
     },
@@ -6036,6 +6051,21 @@
           "unit": "第六单元 物联网安全",
           "chapter": "第30课 系统安全需升级",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=167cf7ca-4827-0c39-aa65-e338569f9e46&catalogType=tchMaterial&subCatalog=tchMaterial"
+        },
+        {
+          "name": "义务教育信息科技教学指南（国家平台）",
+          "volume": "七年级全一册 · 互联网应用与创新",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六单元 共同守护互联网",
+          "chapter": "第27课 个人信息防泄露 · 第129页 · 辨认本人确认和安全求助",
+          "location": "教学指南印刷第 129 页（平台阅读第 130 页）。图27.1区分提交联系信息与本人确认。本题用虚构的校园平台辨认两种核验依据，求助情境为原创延伸。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/9f79d7fb-82f2-1c40-371b-60e5b62c13b6.t/zh-CN/1795595529219/transcode/image/130.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=9f79d7fb-82f2-1c40-371b-60e5b62c13b6&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "it.distinguish-independent-login-factors.r689.basic",
+            "it.distinguish-independent-login-factors.r689.transfer"
+          ]
         }
       ]
     },
@@ -19360,6 +19390,30 @@
       "unlocks": "math.prob-compare-all-required-success-with-at-least-one-sufficient-success-in-reliability",
       "strength": "helpful",
       "reason": "先识别路径之间的串接和备选关系才能选择交集或对立事件，通信兼容性则决定模型是否适用。"
+    },
+    {
+      "prerequisite": "it.structure-collected-observations-as-comparable-rows",
+      "unlocks": "it.test-data-portability-before-retiring-a-tool",
+      "strength": "helpful",
+      "reason": "导出前先说明每列记录什么、单位是什么。换工具后还要凭这些说明逐行复核。"
+    },
+    {
+      "prerequisite": "math.audit-category-labels-against-each-object-when-all-totals-match",
+      "unlocks": "it.test-data-portability-before-retiring-a-tool",
+      "strength": "helpful",
+      "reason": "各类件数相同也可能把两件物品的标签换错。导入备份后要逐件核对名称与类别。"
+    },
+    {
+      "prerequisite": "it.maintain-account-registration-and-recovery",
+      "unlocks": "it.distinguish-independent-login-factors",
+      "strength": "helpful",
+      "reason": "先认清联系渠道是否属于本人，才能分析设备确认提供了什么依据，联系渠道失效时应向谁求助。"
+    },
+    {
+      "prerequisite": "civics.private-info",
+      "unlocks": "it.distinguish-independent-login-factors",
+      "strength": "helpful",
+      "reason": "向老师求助时只说明遇到的问题，分清哪些情况可以谈、哪些个人凭据不能交给同伴。"
     }
   ],
   "questions": [
@@ -32288,6 +32342,70 @@
       "hint": "不要把不同卡的两栏拼在一起。",
       "feedback": "甲缺匹配，乙缺在场确认，仅丙同时具备两项肯定结果。",
       "transfer": true
+    },
+    {
+      "id": "it.test-data-portability-before-retiring-a-tool.r689.basic",
+      "topic": "it.test-data-portability-before-retiring-a-tool",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "班级用工具甲登记图书。每周备份一次，下周起要用工具乙继续登记。哪次检查最能说明备份可接着用？",
+      "options": [
+        "核对两个工具的图标和文件名",
+        "用乙打开备份，对照原书号和书名，再在测试副本中试加一本书",
+        "只把甲的书目首页拍下来，放进乙的文件夹"
+      ],
+      "correct": 1,
+      "hint": "既要看原来的记录，还要能继续登记。",
+      "feedback": "用乙打开副本、查对书号和书名，再尝试新增记录，才能检验换工具后的使用情况。图片只能留作查看。"
+    },
+    {
+      "id": "it.test-data-portability-before-retiring-a-tool.r689.transfer",
+      "topic": "it.test-data-portability-before-retiring-a-tool",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "原表写着“红盒放尺子，蓝盒放铅笔”。换工具读备份时，表里成了“红盒放铅笔，蓝盒放尺子”。两边都记了两盒，下一步怎么办？",
+      "options": [
+        "把新表的两个盒名按颜色排好就算通过",
+        "保留原表，查清哪一列与盒名错配，重新导入并逐盒核对",
+        "盒数相同就删掉原表"
+      ],
+      "correct": 1,
+      "hint": "拿一只盒子作比较，看看对应的物品相不相同。",
+      "feedback": "总数相同并不能证明物品仍在原来的盒子里。保留原表，检查对应关系，重新导入后再对照。"
+    },
+    {
+      "id": "it.distinguish-independent-login-factors.r689.basic",
+      "topic": "it.distinguish-independent-login-factors",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "模拟活动平台已有账号名称和个人口令。哪项还能单独说明本人持有事先登记的设备？",
+      "options": [
+        "由本人在已登记的设备上确认本次操作",
+        "写出公开展示的社团昵称",
+        "再填一次刚才的口令"
+      ],
+      "correct": 0,
+      "hint": "想想哪一步需要本人拿着那台设备。",
+      "feedback": "口令和本人持有的设备提供不同的核验依据。重复填写口令没有增加一种依据，昵称也可能公开。"
+    },
+    {
+      "id": "it.distinguish-independent-login-factors.r689.transfer",
+      "topic": "it.distinguish-independent-login-factors",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "小晴本人登记的确认设备已停用。有人自称能帮忙，请她把口令发到同学群。为了保护个人信息并恢复使用，她应怎样做？",
+      "options": [
+        "把口令发到群里，请大家一起试",
+        "只向老师说明设备已停用，按学校公布的正式途径核验本人身份",
+        "先把自己的确认方式改成陌生人提供的联系方式"
+      ],
+      "correct": 1,
+      "hint": "求助时谁可以知道问题，谁也不需要知道口令？",
+      "feedback": "学校公布的途径可以在核验身份后处理设备变更。说明故障即可，口令应由本人保管。"
     }
   ]
 }

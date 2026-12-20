@@ -250,7 +250,8 @@
         "science.sensory-observation-tool-match",
         "science.sort-properties-rule",
         "science.surface-roughness-same-contact",
-        "science.count-equal-tiles-to-measure-length"
+        "science.count-equal-tiles-to-measure-length",
+        "science.count-individuals-on-branch-photo"
       ],
       "questions": [
         "science.sensory-observation-tool-match.q1",
@@ -260,7 +261,9 @@
         "science.sort-properties-rule.q1",
         "science.sort-properties-rule.q2",
         "science.count-equal-tiles-to-measure-length.xk-ruler-gaps",
-        "science.count-equal-tiles-to-measure-length.q2"
+        "science.count-equal-tiles-to-measure-length.q2",
+        "science.count-individuals-on-branch-photo.r689.basic",
+        "science.count-individuals-on-branch-photo.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118741897.webp",
       "stage_goal": "S1-P2",
@@ -1138,7 +1141,9 @@
       "topics": [
         "science.dissolving-speed-fair-comparison",
         "science.insulation-sound-box-controlled",
-        "science.seed-germination-needs"
+        "science.seed-germination-needs",
+        "science.seedling-bend-light-direction-control",
+        "science.seed-orientation-root-downward"
       ],
       "questions": [
         "science.seed-germination-needs.q1",
@@ -1146,7 +1151,11 @@
         "science.dissolving-speed-fair-comparison.q1",
         "science.dissolving-speed-fair-comparison.q2",
         "science.insulation-sound-box-controlled.q1",
-        "science.insulation-sound-box-controlled.q2"
+        "science.insulation-sound-box-controlled.q2",
+        "science.seedling-bend-light-direction-control.r689.basic",
+        "science.seedling-bend-light-direction-control.r689.transfer",
+        "science.seed-orientation-root-downward.r689.basic",
+        "science.seed-orientation-root-downward.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118762894.webp",
       "stage_goal": "S2-P1",
@@ -2074,7 +2083,9 @@
       ],
       "questions": [
         "science.shape-change-material-evidence.z-2025-01",
-        "science.shape-change-material-evidence.z-2025-02"
+        "science.shape-change-material-evidence.z-2025-02",
+        "science.shape-change-material-evidence.r689.basic",
+        "science.shape-change-material-evidence.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119046306.webp"
     },
@@ -2155,7 +2166,9 @@
         "science.sound-spreading-around-source.q1",
         "science.sound-spreading-around-source.q2",
         "science.string-telephone-taut-path.q1",
-        "science.string-telephone-taut-path.q2"
+        "science.string-telephone-taut-path.q2",
+        "science.string-telephone-taut-path.r689.basic",
+        "science.string-telephone-taut-path.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119132056.webp",
       "evidence_sources": [
@@ -2665,7 +2678,9 @@
         "science.pond-clouding-light-ecosystem-cause-check.q1",
         "science.pond-clouding-light-ecosystem-cause-check.q2",
         "science.seismic-wave-surface-model.hubei6l-p23-basic",
-        "science.seismic-wave-surface-model.q4"
+        "science.seismic-wave-surface-model.q4",
+        "science.quake-same-source-different-site-shaking.r689.basic",
+        "science.quake-same-source-different-site-shaking.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118664044.webp",
       "stage_goal": "S3-V3",
@@ -2706,11 +2721,15 @@
     },
     {
       "section": "第三学段 · 印刷第10页 · 学段目标：科学思维（1）",
-      "outcome": "分析模型的构成、结构与边界，用箭头和条件解释过程或循环，并说明模型可用与不可推断的部分。",
+      "outcome": "分析模型的构成、结构与边界，用箭头和条件解释过程或循环，并说明模型可用与不可推断的部分。依据给定的方向和位置关系解读镜像、飞行受力、夜空视线与信号往返模型。",
       "topics": [
         "science.connected-water-cycle-route",
         "science.earth-interior-layers-model",
-        "science.ecosystem-model-inputs-borders"
+        "science.ecosystem-model-inputs-borders",
+        "science.mirror-image-depth-symmetric-model",
+        "science.seasonal-night-sky-direction-relative-sun",
+        "science.flight-diagram-air-forces-identify",
+        "science.mars-signal-delay-round-trip"
       ],
       "questions": [
         "science.connected-water-cycle-route.q1",
@@ -2718,13 +2737,26 @@
         "science.ecosystem-model-inputs-borders.q1",
         "science.ecosystem-model-inputs-borders.q2",
         "science.earth-interior-layers-model.q1",
-        "science.earth-interior-layers-model.q2"
+        "science.earth-interior-layers-model.q2",
+        "science.connected-water-cycle-route.r689.basic",
+        "science.connected-water-cycle-route.r689.transfer",
+        "science.mirror-image-depth-symmetric-model.r689.basic",
+        "science.mirror-image-depth-symmetric-model.r689.transfer",
+        "science.seasonal-night-sky-direction-relative-sun.r689.basic",
+        "science.seasonal-night-sky-direction-relative-sun.r689.transfer",
+        "science.flight-diagram-air-forces-identify.r689.basic",
+        "science.flight-diagram-air-forces-identify.r689.transfer",
+        "science.mars-signal-delay-round-trip.r689.basic",
+        "science.mars-signal-delay-round-trip.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118726682.webp",
       "stage_goal": "S3-T1",
       "evidence_sources": [
         "moe-science-2025",
-        "ncet-primary-science-experiments-2023"
+        "ncet-primary-science-experiments-2023",
+        "moe-science-curriculum-2022",
+        "nasa-flight-forces-basic",
+        "nasa-mars-signal-delay"
       ]
     },
     {
@@ -2803,7 +2835,11 @@
         "science.compare-sliding-friction-after-changing-load-on-one-surface.sj5u-p040-basic",
         "science.compare-sliding-friction-after-changing-load-on-one-surface.sj5u-p040-transfer",
         "science.separate-effects-of-mass-and-volume-in-floating-model-balls.sj5u-p045-basic",
-        "science.separate-effects-of-mass-and-volume-in-floating-model-balls.sj5u-p045-transfer"
+        "science.separate-effects-of-mass-and-volume-in-floating-model-balls.sj5u-p045-transfer",
+        "science.runoff-ground-cover-compare.r689.basic",
+        "science.runoff-ground-cover-compare.r689.transfer",
+        "science.preselect-grid-to-reduce-location-bias.r689.basic",
+        "science.preselect-grid-to-reduce-location-bias.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118762894.webp",
       "stage_goal": "S3-P1",
@@ -2814,12 +2850,15 @@
     },
     {
       "section": "第三学段 · 印刷第12页 · 学段目标：探究实践（2）",
-      "outcome": "用观察、测量或有出处的资料建立数据表和过程图，用同一口径比较变化，说明与假设是否一致。",
+      "outcome": "用观察、测量或有出处的资料建立数据表和过程图，用同一口径比较变化，说明与假设是否一致。读现成显微观察记录时，对照图注和视野编号，区分看不清与确实没有。",
       "topics": [
         "science.data-zero-missing-record-meaning",
         "science.fossil-environment-evidence",
         "science.growth-bar-claim-control",
-        "science.solar-noon-season-same-rod"
+        "science.solar-noon-season-same-rod",
+        "science.read-daylight-hours-from-log",
+        "science.leak-rate-water-conservation-model",
+        "science.microscope-use-and-water-microbe-observation"
       ],
       "questions": [
         "science.solar-noon-season-same-rod.q1",
@@ -2829,13 +2868,20 @@
         "science.growth-bar-claim-control.z-stage-goal-01",
         "science.data-zero-missing-record-meaning.q1",
         "science.data-zero-missing-record-meaning.q2",
-        "science.fossil-environment-evidence.q2"
+        "science.fossil-environment-evidence.q2",
+        "science.read-daylight-hours-from-log.r689.basic",
+        "science.read-daylight-hours-from-log.r689.transfer",
+        "science.leak-rate-water-conservation-model.r689.basic",
+        "science.leak-rate-water-conservation-model.r689.transfer",
+        "science.microscope-use-and-water-microbe-observation.r689.basic",
+        "science.microscope-use-and-water-microbe-observation.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118762894.webp",
       "stage_goal": "S3-P2",
       "evidence_sources": [
         "moe-science-2025",
-        "ncet-primary-science-experiments-2023"
+        "ncet-primary-science-experiments-2023",
+        "pep-hubei-science-grade5-upper-2024"
       ]
     },
     {
@@ -2864,7 +2910,8 @@
         "science.compare-invention-inspiration-with-test",
         "science.force-meter-unit-zero-reading",
         "science.prototype-before-after-same-test",
-        "science.stable-support-footprint-lean"
+        "science.stable-support-footprint-lean",
+        "science.rocket-design-test-and-improve"
       ],
       "questions": [
         "science.force-meter-unit-zero-reading.q1",
@@ -2874,13 +2921,16 @@
         "science.stable-support-footprint-lean.q1",
         "science.stable-support-footprint-lean.q2",
         "science.compare-invention-inspiration-with-test.z-2025-01",
-        "science.compare-invention-inspiration-with-test.z-2025-02"
+        "science.compare-invention-inspiration-with-test.z-2025-02",
+        "science.rocket-design-test-and-improve.r689.basic",
+        "science.rocket-design-test-and-improve.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118775201.webp",
       "stage_goal": "S3-P4",
       "evidence_sources": [
         "moe-science-2025",
-        "ncet-primary-science-experiments-2023"
+        "ncet-primary-science-experiments-2023",
+        "pep-hubei-science-grade6-lower-2019"
       ]
     },
     {
@@ -2909,7 +2959,9 @@
         "science.repeated-trials-unusual-reading.q2",
         "science.venus-mercury-atmosphere-temperature-evidence.q1",
         "science.venus-mercury-atmosphere-temperature-evidence.q2",
-        "science.runoff-ground-cover-compare.z-stage-goal-01"
+        "science.runoff-ground-cover-compare.z-stage-goal-01",
+        "science.venus-mercury-atmosphere-temperature-evidence.r689.basic",
+        "science.venus-mercury-atmosphere-temperature-evidence.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118811782.webp",
       "stage_goal": "S3-A1",
@@ -2997,7 +3049,9 @@
       ],
       "questions": [
         "science.solar-noon-season-same-rod.q1",
-        "science.solar-noon-season-same-rod.q2"
+        "science.solar-noon-season-same-rod.q2",
+        "science.solar-noon-season-same-rod.r689.basic",
+        "science.solar-noon-season-same-rod.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120235347.webp",
       "evidence_sources": [
@@ -3132,7 +3186,9 @@
         "science.sediment-deposition-current-model.q1",
         "science.sediment-deposition-current-model.q2",
         "science.runoff-ground-cover-compare.q1",
-        "science.runoff-ground-cover-compare.q2"
+        "science.runoff-ground-cover-compare.q2",
+        "science.river-bend-inner-outer-bank-evidence.r689.basic",
+        "science.river-bend-inner-outer-bank-evidence.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120318558.webp",
       "evidence_sources": [
@@ -3225,7 +3281,9 @@
         "science.hazard-map-route-exposure.q1",
         "science.hazard-map-route-exposure.q2",
         "science.quake-same-source-different-site-shaking.q1",
-        "science.quake-same-source-different-site-shaking.q2"
+        "science.quake-same-source-different-site-shaking.q2",
+        "science.hazard-map-route-exposure.r689.basic",
+        "science.hazard-map-route-exposure.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120399977.webp",
       "evidence_sources": [
@@ -3273,16 +3331,26 @@
       "section": "第三学段 · 印刷第50页 · 生命系统的构成层次：从给定生活记录举例说明酵母、霉菌和某些病毒分别与制作食物、食物变质或疾病有关",
       "outcome": "从给定生活记录举例说明酵母、霉菌和某些病毒分别与制作食物、食物变质或疾病有关。",
       "topics": [
-        "science.microbes-roles-from-known-examples"
+        "science.microbes-roles-from-known-examples",
+        "science.food-fermentation-microbes",
+        "science.infectious-disease-three-links",
+        "science.food-spoilage-factors-and-preservation"
       ],
       "questions": [
         "science.microbes-roles-from-known-examples.q1",
         "science.microbes-roles-from-known-examples.q2",
-        "science.microbes-roles-from-known-examples.z-2025-01"
+        "science.microbes-roles-from-known-examples.z-2025-01",
+        "science.food-fermentation-microbes.r689.basic",
+        "science.food-fermentation-microbes.r689.transfer",
+        "science.infectious-disease-three-links.r689.basic",
+        "science.infectious-disease-three-links.r689.transfer",
+        "science.food-spoilage-factors-and-preservation.r689.basic",
+        "science.food-spoilage-factors-and-preservation.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119395429.webp",
       "evidence_sources": [
-        "moe-science-curriculum-2022"
+        "moe-science-curriculum-2022",
+        "pep-hubei-science-grade5-upper-2024"
       ]
     },
     {
@@ -3667,7 +3735,9 @@
         "science.force-meter-unit-zero-reading.q1",
         "science.force-meter-unit-zero-reading.q2",
         "science.force-meter-unit-zero-reading.sj5u-p038-basic",
-        "science.force-meter-unit-zero-reading.q4"
+        "science.force-meter-unit-zero-reading.q4",
+        "science.push-changes-speed-matched-span.r689.basic",
+        "science.push-changes-speed-matched-span.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119132056.webp",
       "evidence_sources": [
@@ -3902,7 +3972,9 @@
       ],
       "questions": [
         "science.operation-throughput-bottleneck-queues.q1",
-        "science.operation-throughput-bottleneck-queues.q2"
+        "science.operation-throughput-bottleneck-queues.q2",
+        "science.operation-throughput-bottleneck-queues.r689.basic",
+        "science.operation-throughput-bottleneck-queues.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120491027.webp",
       "evidence_sources": [
@@ -3945,17 +4017,24 @@
     },
     {
       "section": "第三学段 · 印刷第103页 · 工程设计与物化：用示意图或对照说明设计因素与现象的关系",
-      "outcome": "用示意图或对照说明设计因素与现象的关系，明确同伴可核对哪一部分。",
+      "outcome": "用示意图或对照说明设计因素与现象的关系，明确同伴可核对哪一部分。用水位读数说明动作后的再次测量如何检验控制效果。",
       "topics": [
         "science.compare-invention-inspiration-with-test",
-        "science.prototype-before-after-same-test"
+        "science.prototype-before-after-same-test",
+        "science.feedback-check-target-level-loop"
       ],
       "questions": [
         "science.compare-invention-inspiration-with-test.z-2025-02",
         "science.prototype-before-after-same-test.q1",
-        "science.prototype-before-after-same-test.q2"
+        "science.prototype-before-after-same-test.q2",
+        "science.feedback-check-target-level-loop.r689.basic",
+        "science.feedback-check-target-level-loop.r689.transfer"
       ],
-      "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120818846.webp"
+      "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120818846.webp",
+      "evidence_sources": [
+        "moe-science-2025",
+        "moe-science-curriculum-2022"
+      ]
     },
     {
       "section": "第三学段 · 印刷第103页 · 工程设计与物化：比较多方案是否满足共同的限制和验收条件",
@@ -4729,7 +4808,9 @@
         "science.sketch-location-assembly-annotation.q1",
         "science.sketch-location-assembly-annotation.q2",
         "science.paper-parts-layout-motion-clearance.q1",
-        "science.paper-parts-layout-motion-clearance.q2"
+        "science.paper-parts-layout-motion-clearance.q2",
+        "science.paper-parts-layout-motion-clearance.r689.basic",
+        "science.paper-parts-layout-motion-clearance.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120831232.webp",
       "evidence_sources": [
@@ -4862,7 +4943,8 @@
         "science.adjust-a-guided-science-learning-plan",
         "science.insulation-sound-box-controlled",
         "science.enumerate-all-distinct-contact-pairs-in-a-classroom-box",
-        "science.use-a-dried-paper-comparison-to-distinguish-oil-and-water-marks"
+        "science.use-a-dried-paper-comparison-to-distinguish-oil-and-water-marks",
+        "science.paired-food-sensory-clue-combine"
       ],
       "questions": [
         "science.insulation-sound-box-controlled.q1",
@@ -4872,7 +4954,9 @@
         "science.enumerate-all-distinct-contact-pairs-in-a-classroom-box.r43-a47-basic",
         "science.enumerate-all-distinct-contact-pairs-in-a-classroom-box.r43-a47-transfer",
         "science.use-a-dried-paper-comparison-to-distinguish-oil-and-water-marks.r43-a60-basic",
-        "science.use-a-dried-paper-comparison-to-distinguish-oil-and-water-marks.r43-a60-transfer"
+        "science.use-a-dried-paper-comparison-to-distinguish-oil-and-water-marks.r43-a60-transfer",
+        "science.paired-food-sensory-clue-combine.r689.basic",
+        "science.paired-food-sensory-clue-combine.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120974483.webp",
       "evidence_sources": [
@@ -5601,7 +5685,9 @@
       ],
       "questions": [
         "science.junior-hazard-exposure.v1-01",
-        "science.junior-hazard-exposure.v1-02"
+        "science.junior-hazard-exposure.v1-02",
+        "science.junior-hazard-exposure.r689.basic",
+        "science.junior-hazard-exposure.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120399977.webp"
     },
@@ -6230,7 +6316,9 @@
       ],
       "questions": [
         "science.household-hazards-identify-prevent-and-report.z-s4-life03-01",
-        "science.household-hazards-identify-prevent-and-report.z-s4-life03-02"
+        "science.household-hazards-identify-prevent-and-report.z-s4-life03-02",
+        "science.household-hazards-identify-prevent-and-report.r689.basic",
+        "science.household-hazards-identify-prevent-and-report.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119802836.webp"
     },
@@ -6686,7 +6774,9 @@
       ],
       "questions": [
         "science.audit-metal-recycling-material-balances.q1",
-        "science.audit-metal-recycling-material-balances.q2"
+        "science.audit-metal-recycling-material-balances.q2",
+        "science.audit-metal-recycling-material-balances.r689.basic",
+        "science.audit-metal-recycling-material-balances.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118921880.webp"
     },
@@ -6742,7 +6832,9 @@
       "questions": [
         "science.compare-organic-material-uses-and-life-cycle-evidence.q1",
         "science.compare-organic-material-uses-and-life-cycle-evidence.q2",
-        "science.compare-organic-material-uses-and-life-cycle-evidence.q3"
+        "science.compare-organic-material-uses-and-life-cycle-evidence.q3",
+        "science.compare-organic-material-uses-and-life-cycle-evidence.r689.basic",
+        "science.compare-organic-material-uses-and-life-cycle-evidence.r689.transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118936952.webp"
     },

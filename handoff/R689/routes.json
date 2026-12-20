@@ -1,0 +1,2218 @@
+[
+  {
+    "topic": "math.bnu-two-upper-broken-ruler",
+    "peer": "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram",
+    "cross": false,
+    "prerequisite": "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram",
+    "unlocks": "math.bnu-two-upper-broken-ruler",
+    "reason": "量长度要数走过多少个相同的小格。把刻度线当格子数，会把起点也当成走过的一步。",
+    "lookup": [
+      "math.bnu-two-upper-broken-ruler",
+      "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram",
+      "chinese.infer-familiar-word-from-nearby-actions"
+    ],
+    "grade": 2,
+    "title": "不从零起量时数两个刻度间的格",
+    "peer_title": "按图中约定换算跬与步并说明所数的单位",
+    "destination": "从生活动作和前后句子理解陌生词"
+  },
+  {
+    "topic": "math.bnu-two-upper-split-square",
+    "peer": "math.order-fact-cards-by-factor",
+    "cross": false,
+    "prerequisite": "math.order-fact-cards-by-factor",
+    "unlocks": "math.bnu-two-upper-split-square",
+    "reason": "先用固定一个乘数的口诀表找较小的两个积，再把分成两段的几组接起来算。",
+    "lookup": [
+      "math.bnu-two-upper-split-square",
+      "math.order-fact-cards-by-factor",
+      "chinese.pinyin-capitals-and-alphabet-order"
+    ],
+    "grade": 2,
+    "title": "拆成两段算七八九的乘积",
+    "peer_title": "把口诀卡按一个乘数排好再补缺项",
+    "destination": "按汉语拼音字母表配对大小写并找顺序"
+  },
+  {
+    "topic": "math.column-addition-carry-cascades",
+    "peer": "math.bnu-two-lower-carry-column",
+    "cross": false,
+    "prerequisite": "math.bnu-two-lower-carry-column",
+    "unlocks": "math.column-addition-carry-cascades",
+    "reason": "个位满十送到十位的 1 也要参加十位求和，漏掉它可能连百位都会算错。",
+    "lookup": [
+      "math.column-addition-carry-cascades",
+      "math.bnu-two-lower-carry-column",
+      "civics.compare-two-dated-views-of-home"
+    ],
+    "grade": 2,
+    "title": "在竖式里把个位进位计入下一次进位",
+    "peer_title": "用两次进位合计同一时期的种数",
+    "destination": "用有时间和地点的记录认识家乡变化"
+  },
+  {
+    "topic": "math.compare-two-arrays-same-total",
+    "peer": "math.category-switch-criterion-same-set",
+    "cross": false,
+    "prerequisite": "math.category-switch-criterion-same-set",
+    "unlocks": "math.compare-two-arrays-same-total",
+    "reason": "改变每行放几个只会改变排法。像重新分类后核对总数一样，先确认没有增加或取走香包。",
+    "lookup": [
+      "math.compare-two-arrays-same-total",
+      "math.category-switch-criterion-same-set",
+      "chinese.compare-radical-forms-that-share-a-meaning-clue"
+    ],
+    "grade": 2,
+    "title": "比较两次排法时保持香包总数不变",
+    "peer_title": "改变分类标准后重新归类并核对总数",
+    "destination": "判断偏旁换了样子是否仍提示同一义类"
+  },
+  {
+    "topic": "math.count-complete-nine-petal-flowers",
+    "peer": "civics.track-keep-going",
+    "cross": true,
+    "prerequisite": "civics.track-keep-going",
+    "unlocks": "math.count-complete-nine-petal-flowers",
+    "reason": "花瓣图和每周打卡表都能记录坚持的天数。先辨认一格表示哪一天，再把完整的组和零散的天数相加。",
+    "lookup": [
+      "math.count-complete-nine-petal-flowers",
+      "civics.track-keep-going"
+    ],
+    "grade": 2,
+    "title": "从已涂的整朵和零散花瓣求天数",
+    "peer_title": "看一周的实际记录说自己坚持了几天",
+    "destination": "看一周的实际记录说自己坚持了几天"
+  },
+  {
+    "topic": "math.length-transfer-marked-strip",
+    "peer": "math.bnu-two-upper-stick-check",
+    "cross": false,
+    "prerequisite": "math.bnu-two-upper-stick-check",
+    "unlocks": "math.length-transfer-marked-strip",
+    "reason": "用纸带代替两件物品直接比较时，把标记的一端对齐起点，保持同一段纸带不变。",
+    "lookup": [
+      "math.length-transfer-marked-strip",
+      "math.bnu-two-upper-stick-check",
+      "chinese.whose-legs-are-longest"
+    ],
+    "grade": 2,
+    "title": "用纸带上的同一段长度在两处比较",
+    "peer_title": "用同一条起点线比较长短",
+    "destination": "结合个头读懂童话里不同的深浅感受"
+  },
+  {
+    "topic": "math.measure-a-length-by-counting-whole-intervals-between-nonzero-ruler-marks",
+    "peer": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+    "cross": true,
+    "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+    "unlocks": "math.measure-a-length-by-counting-whole-intervals-between-nonzero-ruler-marks",
+    "reason": "读刻度先说明起点在哪里。起点改变，终点读数也会改变，所以只报终点读数不能说明物品多长。",
+    "lookup": [
+      "math.measure-a-length-by-counting-whole-intervals-between-nonzero-ruler-marks",
+      "chinese.report-a-direction-method-with-a-reference-and-a-condition"
+    ],
+    "grade": 2,
+    "title": "尺的起点不在零刻度时，用两端刻度差读长度",
+    "peer_title": "在方位说明里交代参照和适用条件",
+    "destination": "在方位说明里交代参照和适用条件"
+  },
+  {
+    "topic": "math.pep2b-hundred-band",
+    "peer": "math.pep2b-round-sum",
+    "cross": false,
+    "prerequisite": "math.pep2b-round-sum",
+    "unlocks": "math.pep2b-hundred-band",
+    "reason": "把整百数看成几个百，先求离目标还差几个整百，再判断多出的零头使差落在哪两个整百数之间。",
+    "lookup": [
+      "math.pep2b-hundred-band",
+      "math.pep2b-round-sum",
+      "chinese.classifier-object-fit"
+    ],
+    "grade": 2,
+    "title": "从几百多推断还差几百多",
+    "peer_title": "把整百整千的加减转成相同单位的个数",
+    "destination": "用常用量词清楚表达数了什么"
+  },
+  {
+    "topic": "math.pep2b-progress-check",
+    "peer": "chinese.tell-missing-incomplete-and-incorrect-records-apart",
+    "cross": true,
+    "prerequisite": "chinese.tell-missing-incomplete-and-incorrect-records-apart",
+    "unlocks": "math.pep2b-progress-check",
+    "reason": "订正练习记录时先区分漏记和算错，核对原题与分步算式后再说明真正要改的步骤。",
+    "lookup": [
+      "math.pep2b-progress-check",
+      "chinese.tell-missing-incomplete-and-incorrect-records-apart"
+    ],
+    "grade": 2,
+    "title": "用可核对的练习记录判断哪一步还要改进",
+    "peer_title": "分清旧记录漏记、缺项和错记",
+    "destination": "分清旧记录漏记、缺项和错记"
+  },
+  {
+    "topic": "math.sh54-2a-check-shopping-list-against-limit",
+    "peer": "math.bnu-two-upper-full-nests",
+    "cross": false,
+    "prerequisite": "math.bnu-two-upper-full-nests",
+    "unlocks": "math.sh54-2a-check-shopping-list-against-limit",
+    "reason": "整张清单的总限额和每份限额用途不同。先逐项算花费，再复核所有项目的合计。",
+    "lookup": [
+      "math.sh54-2a-check-shopping-list-against-limit",
+      "math.bnu-two-upper-full-nests",
+      "civics.choose-a-contribution-the-class-needs"
+    ],
+    "grade": 2,
+    "title": "在限额内按清单先计划再核账",
+    "peer_title": "从每份限额倒推需要准备几份",
+    "destination": "从班级的实际需要选择分工"
+  },
+  {
+    "topic": "math.fraction-of-whole-complement-to-one",
+    "peer": "math.pep3a-equal-share",
+    "cross": false,
+    "prerequisite": "math.pep3a-equal-share",
+    "unlocks": "math.fraction-of-whole-complement-to-one",
+    "reason": "先认清整体分成了几等份，才能把整个一写成份数相加的形式，扣掉已用的份数。",
+    "lookup": [
+      "math.fraction-of-whole-complement-to-one",
+      "math.pep3a-equal-share",
+      "chinese.compare-advice-by-checking-whose-conditions-match-the-problem"
+    ],
+    "grade": 3,
+    "title": "把整个一用同分母的全部份数表示并求剩余",
+    "peer_title": "先辨认平均分再说每块是多少",
+    "destination": "先核对条件再判断哪条建议适合自己"
+  },
+  {
+    "topic": "math.mass-container-difference-net",
+    "peer": "math.pep3a-known-stages",
+    "cross": false,
+    "prerequisite": "math.pep3a-known-stages",
+    "unlocks": "math.mass-container-difference-net",
+    "reason": "已知装好后的合计质量和容器质量，可以像用全程减去已知一段那样还原另一部分。",
+    "lookup": [
+      "math.mass-container-difference-net",
+      "math.pep3a-known-stages",
+      "civics.compare-life-before-and-after-by-a-common-measure"
+    ],
+    "grade": 3,
+    "title": "用装好后的总质量减去空容器质量",
+    "peer_title": "把前后两段的合计拆回未知的一段",
+    "destination": "用同类记录比较生活条件的变化"
+  },
+  {
+    "topic": "math.pep3a-exchange-total",
+    "peer": "math.explain-and-check-a-math-result",
+    "cross": false,
+    "prerequisite": "math.explain-and-check-a-math-result",
+    "unlocks": "math.pep3a-exchange-total",
+    "reason": "用另一种算法复核时，先把括号内外等值的部分对应起来，确保换掉一段算式没有改变总值。",
+    "lookup": [
+      "math.pep3a-exchange-total",
+      "math.explain-and-check-a-math-result",
+      "civics.compare-progress-and-learn-a-method"
+    ],
+    "grade": 3,
+    "title": "用等量替换检查含括号的算式",
+    "peer_title": "用可检查的算式说清自己怎样验算",
+    "destination": "从具体变化和同伴的方法看进步"
+  },
+  {
+    "topic": "math.pep3b-decimal-limit",
+    "peer": "math.pep3a-enough-bound",
+    "cross": false,
+    "prerequisite": "math.pep3a-enough-bound",
+    "unlocks": "math.pep3b-decimal-limit",
+    "reason": "核对预算和核对标注的限制都要先读清上限，再判断恰好相等是否允许。",
+    "lookup": [
+      "math.pep3b-decimal-limit",
+      "math.pep3a-enough-bound",
+      "chinese.compare-advice-by-checking-whose-conditions-match-the-problem"
+    ],
+    "grade": 3,
+    "title": "依据小数标注的上限判断是否超出",
+    "peer_title": "用人数的上限判断预算是否够用",
+    "destination": "先核对条件再判断哪条建议适合自己"
+  },
+  {
+    "topic": "math.pep3b-equal-cover",
+    "peer": "math.match-same-product-different-facts",
+    "cross": false,
+    "prerequisite": "math.match-same-product-different-facts",
+    "unlocks": "math.pep3b-equal-cover",
+    "reason": "让相同数量的方格排出不同的长方形，对应多组乘积相同的口诀，长宽可以变化。",
+    "lookup": [
+      "math.pep3b-equal-cover",
+      "math.match-same-product-different-facts",
+      "chinese.sort-character-cards-by-one-feature"
+    ],
+    "grade": 3,
+    "title": "用不同的长宽组合表示同一面积",
+    "peer_title": "用不同口诀找相同的积",
+    "destination": "按一个看得见的字形特点整理字卡"
+  },
+  {
+    "topic": "math.pep3b-overlap-poles",
+    "peer": "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut",
+    "cross": false,
+    "prerequisite": "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut",
+    "unlocks": "math.pep3b-overlap-poles",
+    "reason": "先标出共同的一段再确定去掉几次。接长时重叠段要保留一次，拼图求外周长时内部接缝两侧都要去掉。",
+    "lookup": [
+      "math.pep3b-overlap-poles",
+      "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut",
+      "civics.negotiate-a-neighborly-use-of-space"
+    ],
+    "grade": 3,
+    "title": "把接长时重复算的那段长度减去一次",
+    "peer_title": "先去掉共同切线，再比较两块图形的周长",
+    "destination": "与邻居商量共享空间的时间和位置"
+  },
+  {
+    "topic": "math.pep3b-pivot",
+    "peer": "math.bnu-three-lower-shape-choice",
+    "cross": false,
+    "prerequisite": "math.bnu-three-lower-shape-choice",
+    "unlocks": "math.pep3b-pivot",
+    "reason": "看箭头时还要追踪一个不动的点，核对其余点是否绕它转过了角度。",
+    "lookup": [
+      "math.pep3b-pivot",
+      "math.bnu-three-lower-shape-choice",
+      "chinese.shape-starts-a-daydream"
+    ],
+    "grade": 3,
+    "title": "根据固定点和运动轨迹辨认旋转",
+    "peer_title": "根据箭头方向选用平移或旋转",
+    "destination": "由数字的形状读懂一次奇妙的联想"
+  },
+  {
+    "topic": "math.sh54-3a-carry-hundreds-into-thousands",
+    "peer": "math.pep1b-hundred",
+    "cross": false,
+    "prerequisite": "math.pep1b-hundred",
+    "unlocks": "math.sh54-3a-carry-hundreds-into-thousands",
+    "reason": "用十个十换成一个百的办法继续推，百位满十也要向左一位换成一个千。",
+    "lookup": [
+      "math.sh54-3a-carry-hundreds-into-thousands",
+      "math.pep1b-hundred",
+      "chinese.read-a-number-and-classifier-with-its-noun"
+    ],
+    "grade": 3,
+    "title": "把百位乘出的十个百进成一千",
+    "peer_title": "把十个十换成一个百",
+    "destination": "在短语里用合适量词说具体事物"
+  },
+  {
+    "topic": "math.sh54-3a-hold-one-factor-and-scale-the-other",
+    "peer": "math.order-fact-cards-by-factor",
+    "cross": false,
+    "prerequisite": "math.order-fact-cards-by-factor",
+    "unlocks": "math.sh54-3a-hold-one-factor-and-scale-the-other",
+    "reason": "先把一个乘数相同的算式放在一起，另一乘数每增加一，乘积就多出一组。",
+    "lookup": [
+      "math.sh54-3a-hold-one-factor-and-scale-the-other",
+      "math.order-fact-cards-by-factor",
+      "chinese.pinyin-capitals-and-alphabet-order"
+    ],
+    "grade": 3,
+    "title": "固定一个乘数比较成组算式的积",
+    "peer_title": "把口诀卡按一个乘数排好再补缺项",
+    "destination": "按汉语拼音字母表配对大小写并找顺序"
+  },
+  {
+    "topic": "math.weigh-a-counted-batch-before-estimating-one-light-object",
+    "peer": "math.keep-total-in-pack-share",
+    "cross": false,
+    "prerequisite": "math.keep-total-in-pack-share",
+    "unlocks": "math.weigh-a-counted-batch-before-estimating-one-light-object",
+    "reason": "多件同样物品一起称，先去掉包装再按件数平均分，商表示估计的单件质量。",
+    "lookup": [
+      "math.weigh-a-counted-batch-before-estimating-one-light-object",
+      "math.keep-total-in-pack-share",
+      "civics.share-a-material-with-a-fair-turn"
+    ],
+    "grade": 3,
+    "title": "合称多个轻小物品，再估计单件质量",
+    "peer_title": "把几盒物品合在一起再平均分",
+    "destination": "商量共享材料的轮次与分工"
+  },
+  {
+    "topic": "math.account-for-both-gained-and-avoided-lost-points-in-a-score-swap",
+    "peer": "math.jj4a-reflect",
+    "cross": false,
+    "prerequisite": "math.jj4a-reflect",
+    "unlocks": "math.account-for-both-gained-and-avoided-lost-points-in-a-score-swap",
+    "reason": "调整一道题的得分时，要同时取消原扣分和加上答对的分数。用答对与答错的题数重新计分可以复核。",
+    "lookup": [
+      "math.account-for-both-gained-and-avoided-lost-points-in-a-score-swap",
+      "math.jj4a-reflect",
+      "civics.convert-one-unmet-habit-into-an-action-with-a-checkable-follow-up"
+    ],
+    "grade": 4,
+    "title": "用一次答错改答对的分差还原答题数",
+    "peer_title": "用另一种算法复核一次计算并说明改进计划",
+    "destination": "把还没做到的一项改成能回看完成情况的计划"
+  },
+  {
+    "topic": "math.bnu-four-lower-flat-solid",
+    "peer": "math.solid-flat-face-outline-trace",
+    "cross": false,
+    "prerequisite": "math.solid-flat-face-outline-trace",
+    "unlocks": "math.bnu-four-lower-flat-solid",
+    "reason": "描下盒子一个面的边界来辨认平面图形，再换到观察整只盒子，区分所指的对象。",
+    "lookup": [
+      "math.bnu-four-lower-flat-solid",
+      "math.solid-flat-face-outline-trace",
+      "chinese.read-an-animal-feature-in-a-poem-and-check-the-picture"
+    ],
+    "grade": 4,
+    "title": "依据观察对象区分平面图形与立体",
+    "peer_title": "用描下的边界辨认立体物品上的平面",
+    "destination": "从诗句里的形状词找到图上的线索"
+  },
+  {
+    "topic": "math.bnu-four-lower-grid-field",
+    "peer": "math.pep3b-unit-square",
+    "cross": false,
+    "prerequisite": "math.pep3b-unit-square",
+    "unlocks": "math.bnu-four-lower-grid-field",
+    "reason": "将每边十分的方格图看成一百小格，两个方向各取十分之几，交叠区域就能用百分之几表示。",
+    "lookup": [
+      "math.bnu-four-lower-grid-field",
+      "math.pep3b-unit-square",
+      "chinese.copy-character-proportion-grid"
+    ],
+    "grade": 4,
+    "title": "用方格面积解释两位小数的积",
+    "peer_title": "用横竖各十格解释相邻面积单位相差一百倍",
+    "destination": "用田字格观察部件的大小和占位"
+  },
+  {
+    "topic": "math.bnu-four-lower-third-angle",
+    "peer": "math.classify-a-triangle-after-reconstructing-its-covered-angle",
+    "cross": false,
+    "prerequisite": "math.classify-a-triangle-after-reconstructing-its-covered-angle",
+    "unlocks": "math.bnu-four-lower-third-angle",
+    "reason": "先补出未知角，再按最大角判断三角形的类别，不能只看图上已经标出的角。",
+    "lookup": [
+      "math.bnu-four-lower-third-angle",
+      "math.classify-a-triangle-after-reconstructing-its-covered-angle",
+      "english.pep4-vegetable-log-group-by-one-stated-shape-feature"
+    ],
+    "grade": 4,
+    "title": "根据两角确定第三角类别",
+    "peer_title": "先补出被遮住的内角再按最大角判断三角形",
+    "destination": "按印刷歌谣的形状线索分栏记蔬菜"
+  },
+  {
+    "topic": "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group",
+    "peer": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "cross": true,
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group",
+    "reason": "分组资料只说明各范围内的人数。门槛在组内时，要把能确定的人数与可能达到的人数分别说清。",
+    "lookup": [
+      "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group",
+      "chinese.report-an-amount-with-its-unit-range-and-referent"
+    ],
+    "grade": 4,
+    "title": "门槛落在分组内部时，先写最低与最高可能人数",
+    "peer_title": "介绍事物的数字时明确对象、单位与范围",
+    "destination": "介绍事物的数字时明确对象、单位与范围"
+  },
+  {
+    "topic": "math.check-integer-feasibility-in-a-two-type-total-with-endpoint-and-step",
+    "peer": "math.fill-second-bin-from-total",
+    "cross": false,
+    "prerequisite": "math.fill-second-bin-from-total",
+    "unlocks": "math.check-integer-feasibility-in-a-two-type-total-with-endpoint-and-step",
+    "reason": "已知总数时多分一个给一类，另一类就少一个。结合每件的差额检查总量是否落在允许的步长上。",
+    "lookup": [
+      "math.check-integer-feasibility-in-a-two-type-total-with-endpoint-and-step",
+      "math.fill-second-bin-from-total",
+      "chinese.classify-animal-name-cards-by-an-explained-feature"
+    ],
+    "grade": 4,
+    "title": "用总量界限与固定步长检验两类计数是否可行",
+    "peer_title": "用总数补上两类表中空着的数量",
+    "destination": "按一个说得清的特点整理动物名称卡"
+  },
+  {
+    "topic": "math.choose-a-product-pair-and-regroup-without-losing-a-factor",
+    "peer": "math.match-same-product-different-facts",
+    "cross": false,
+    "prerequisite": "math.match-same-product-different-facts",
+    "unlocks": "math.choose-a-product-pair-and-regroup-without-losing-a-factor",
+    "reason": "用不同乘法组合得到同样的积，先挑能凑成整十或整百的两个因数，另一个因数仍要乘回去。",
+    "lookup": [
+      "math.choose-a-product-pair-and-regroup-without-losing-a-factor",
+      "math.match-same-product-different-facts",
+      "chinese.sort-character-cards-by-one-feature"
+    ],
+    "grade": 4,
+    "title": "在连乘中先找能凑整的一对因数",
+    "peer_title": "用不同口诀找相同的积",
+    "destination": "按一个看得见的字形特点整理字卡"
+  },
+  {
+    "topic": "math.compare-the-share-of-a-fixed-selection-in-different-collections",
+    "peer": "math.pep3a-collection-part",
+    "cross": false,
+    "prerequisite": "math.pep3a-collection-part",
+    "unlocks": "math.compare-the-share-of-a-fixed-selection-in-different-collections",
+    "reason": "确认一组物品里有几件才知道单位一的大小，取出同样多的物品，占不同整体的份额可以不同。",
+    "lookup": [
+      "math.compare-the-share-of-a-fixed-selection-in-different-collections",
+      "math.pep3a-collection-part",
+      "chinese.write-a-book-sorting-label-with-a-checkable-count"
+    ],
+    "grade": 4,
+    "title": "固定取出的数量再比较不同总数中的占比",
+    "peer_title": "把一组物品看成整体再平均分",
+    "destination": "给图书角分组写标签并核对数量"
+  },
+  {
+    "topic": "math.estimate-large-stack-by-block-thickness",
+    "peer": "math.pep4a-stack",
+    "cross": false,
+    "prerequisite": "math.pep4a-stack",
+    "unlocks": "math.estimate-large-stack-by-block-thickness",
+    "reason": "一叠纸的张数和受压条件保持不变时，可用叠数乘每叠厚度估计总厚度。",
+    "lookup": [
+      "math.estimate-large-stack-by-block-thickness",
+      "math.pep4a-stack",
+      "civics.estimate-repeated-leftovers-with-conditions"
+    ],
+    "grade": 4,
+    "title": "由一叠纸的厚度推算多叠的总厚度",
+    "peer_title": "从一摞纸的厚度按相同条件推算更多张的高度",
+    "destination": "写清零星浪费累积起来的估算条件"
+  },
+  {
+    "topic": "math.jj4a-bn-big-level",
+    "peer": "math.pep4a-highest",
+    "cross": false,
+    "prerequisite": "math.pep4a-highest",
+    "unlocks": "math.jj4a-bn-big-level",
+    "reason": "先把数分级，再将最高一个非零数字对到相应数位，亿级也用同样方法。",
+    "lookup": [
+      "math.jj4a-bn-big-level",
+      "math.pep4a-highest",
+      "civics.read-ethnic-distribution-count-with-its-scope"
+    ],
+    "grade": 4,
+    "title": "将数位表向左扩展到亿级并标出最高位",
+    "peer_title": "根据整数位数确定最高位",
+    "destination": "读懂分布统计数的对象和范围"
+  },
+  {
+    "topic": "math.jj4a-bn-ten-trade",
+    "peer": "math.pep4a-expand",
+    "cross": false,
+    "prerequisite": "math.pep4a-expand",
+    "unlocks": "math.jj4a-bn-ten-trade",
+    "reason": "按数位拆出有几个计数单位，再把每十个低一级单位换成一个高一级单位。",
+    "lookup": [
+      "math.jj4a-bn-ten-trade",
+      "math.pep4a-expand",
+      "chinese.connect-a-chinese-number-word-to-its-use"
+    ],
+    "grade": 4,
+    "title": "用相邻计数单位满十进一完成连续换算",
+    "peer_title": "根据计数单位分解还原含零的多位数",
+    "destination": "把汉字数词和数物、编号区分开"
+  },
+  {
+    "topic": "math.jj4a-bn-zero-bridge",
+    "peer": "math.pep4a-billion-read",
+    "cross": false,
+    "prerequisite": "math.pep4a-billion-read",
+    "unlocks": "math.jj4a-bn-zero-bridge",
+    "reason": "先判断万级是空缺还是只有一部分数位为零，再决定连接个级时是否需要读零。",
+    "lookup": [
+      "math.jj4a-bn-zero-bridge",
+      "math.pep4a-billion-read",
+      "chinese.connect-a-chinese-number-word-to-its-use"
+    ],
+    "grade": 4,
+    "title": "用分级读法判断万级和个级之间是否补读零",
+    "peer_title": "亿级与个级之间的万级全空时正确读写",
+    "destination": "把汉字数词和数物、编号区分开"
+  },
+  {
+    "topic": "math.jj4a-check-remainder",
+    "peer": "math.pep3b-verify-residue",
+    "cross": false,
+    "prerequisite": "math.pep3b-verify-residue",
+    "unlocks": "math.jj4a-check-remainder",
+    "reason": "余数要和原除数、原被除数一起验算。把原除数乘商再加所报余数，看能否还原原数。",
+    "lookup": [
+      "math.jj4a-check-remainder",
+      "math.pep3b-verify-residue",
+      "civics.finish-a-task-with-a-last-check"
+    ],
+    "grade": 4,
+    "title": "用原除数乘商检查简算后的余数",
+    "peer_title": "用乘法与剩余量共同验算有余数的除法",
+    "destination": "做完任务后核对有没有遗漏"
+  },
+  {
+    "topic": "math.jj4a-missing-factor",
+    "peer": "math.recover-a-nonzero-divisor-using-dividend-and-quotient",
+    "cross": false,
+    "prerequisite": "math.recover-a-nonzero-divisor-using-dividend-and-quotient",
+    "unlocks": "math.jj4a-missing-factor",
+    "reason": "从被除数与商反求除数，再比较被除数改变前后，保持商不变需要怎样调整除数。",
+    "lookup": [
+      "math.jj4a-missing-factor",
+      "math.recover-a-nonzero-divisor-using-dividend-and-quotient",
+      "english.number-label-or-quantity-in-context"
+    ],
+    "grade": 4,
+    "title": "由被除数的变化反推除数应怎样改变",
+    "peer_title": "用被除数和商找除数",
+    "destination": "从英语提示区分编号与实际数量"
+  },
+  {
+    "topic": "math.jj4a-pa-copy-start",
+    "peer": "math.jj4a-pa-triangle-border",
+    "cross": false,
+    "prerequisite": "math.jj4a-pa-triangle-border",
+    "unlocks": "math.jj4a-pa-copy-start",
+    "reason": "给三角旗量滚边时三条边可以首尾相接量一次，起点不在零处要先扣除起始刻度。",
+    "lookup": [
+      "math.jj4a-pa-copy-start",
+      "math.jj4a-pa-triangle-border",
+      "chinese.five-four-two-upper-bridge-parade"
+    ],
+    "grade": 4,
+    "title": "把三条边接到同一直线上时认准起止刻度",
+    "peer_title": "用三边合计和剩余长度核对三角旗的滚边",
+    "destination": "用队和面分别数过桥的人和旗"
+  },
+  {
+    "topic": "math.jj4a-pa-mean-change",
+    "peer": "math.pep3b-daily-diff",
+    "cross": false,
+    "prerequisite": "math.pep3b-daily-diff",
+    "unlocks": "math.jj4a-pa-mean-change",
+    "reason": "把每天的量合计后按天数平均，新加入一天要同时更新总量和天数。",
+    "lookup": [
+      "math.jj4a-pa-mean-change",
+      "math.pep3b-daily-diff",
+      "civics.keep-the-denominator-and-reported-period-when-sharing-a-civic-technology-result"
+    ],
+    "grade": 4,
+    "title": "加入一天记录后重算日平均量",
+    "peer_title": "先换成平均每天的数量再求差",
+    "destination": "转述公共服务统计时保留时间、范围和不同指标"
+  },
+  {
+    "topic": "math.jj4a-poly-brace",
+    "peer": "math.pep4b-rods",
+    "cross": false,
+    "prerequisite": "math.pep4b-rods",
+    "unlocks": "math.jj4a-poly-brace",
+    "reason": "斜撑将方框分成两个三角形，三条边长度固定会限制顶点的位置，方框就不易歪斜。",
+    "lookup": [
+      "math.jj4a-poly-brace",
+      "math.pep4b-rods",
+      "chinese.distinguish-observation-and-conjecture-in-notes"
+    ],
+    "grade": 4,
+    "title": "用增加一根斜撑解释方框加固后的变化",
+    "peer_title": "用两条短边的和筛选能围成三角形的小棒",
+    "destination": "把观察到的现象和还有待查的猜想分开记录"
+  },
+  {
+    "topic": "math.jj4a-poly-hinge",
+    "peer": "math.pep3b-rectangle-perimeter",
+    "cross": false,
+    "prerequisite": "math.pep3b-rectangle-perimeter",
+    "unlocks": "math.jj4a-poly-hinge",
+    "reason": "改变活动框的角度后，四条边仍是原来的四根杆。逐段相加能检验周长是否保持不变。",
+    "lookup": [
+      "math.jj4a-poly-hinge",
+      "math.pep3b-rectangle-perimeter",
+      "chinese.organize-a-landscape-paragraph-around-one-viewing-route"
+    ],
+    "grade": 4,
+    "title": "从活动框的变化中找到保持不变的量",
+    "peer_title": "用两组相等的对边求长方形周长",
+    "destination": "按一条可追踪的观察路线安排景物段落"
+  },
+  {
+    "topic": "math.jj4a-poly-legs",
+    "peer": "math.jj4a-poly-check",
+    "cross": false,
+    "prerequisite": "math.jj4a-poly-check",
+    "unlocks": "math.jj4a-poly-legs",
+    "reason": "按边和角两类条件分别查验图形。两腰等长能判等腰，是否有直角还要另外检查。",
+    "lookup": [
+      "math.jj4a-poly-legs",
+      "math.jj4a-poly-check",
+      "chinese.retell-a-scientific-change-with-its-evidence-and-qualifiers"
+    ],
+    "grade": 4,
+    "title": "先认底和腰再检查直角与等长关系",
+    "peer_title": "同时用边长和直角检查方形物品",
+    "destination": "按证据与限定条件复述科学变化"
+  },
+  {
+    "topic": "math.jj4a-poly-straight",
+    "peer": "math.bnu-four-lower-straight-sum",
+    "cross": false,
+    "prerequisite": "math.bnu-four-lower-straight-sum",
+    "unlocks": "math.jj4a-poly-straight",
+    "reason": "把三角形三个角的顶点重合，沿平角拼放已知两角，剩下部分就是缺少的角。",
+    "lookup": [
+      "math.jj4a-poly-straight",
+      "math.bnu-four-lower-straight-sum",
+      "chinese.select-a-visible-scene-detail-to-support-an-artwork-caption"
+    ],
+    "grade": 4,
+    "title": "把三个角拼成平角后找缺少的度数",
+    "peer_title": "把三个顶角拼在一起验证内角和",
+    "destination": "从画作细节选证据写说明"
+  },
+  {
+    "topic": "math.pep4a-angle-tools",
+    "peer": "math.jj4a-clock-bearing",
+    "cross": false,
+    "prerequisite": "math.jj4a-clock-bearing",
+    "unlocks": "math.pep4a-angle-tools",
+    "reason": "用钟面上一刻钟的转角作直角参照，先判断大于还是小于直角，再排除量角器上错误的一圈刻度。",
+    "lookup": [
+      "math.pep4a-angle-tools",
+      "math.jj4a-clock-bearing",
+      "chinese.follow-a-character-through-specified-locations-on-a-story-map"
+    ],
+    "grade": 4,
+    "title": "先判断角的范围再选择量角工具的刻度",
+    "peer_title": "把钟面方向换成相对转角",
+    "destination": "用路线图标出故事里角色经过的几个地方"
+  },
+  {
+    "topic": "math.pep4a-check-calc",
+    "peer": "math.pep3a-estimate-check",
+    "cross": false,
+    "prerequisite": "math.pep3a-estimate-check",
+    "unlocks": "math.pep4a-check-calc",
+    "reason": "先用接近的整十数估计乘积，若显示结果相差一个数量级，回查输入的因数是否漏位。",
+    "lookup": [
+      "math.pep4a-check-calc",
+      "math.pep3a-estimate-check",
+      "civics.ask-which-new-record-can-distinguish-two-accounts-of-the-same-observation"
+    ],
+    "grade": 4,
+    "title": "用积的大致范围发现计算器输入漏位",
+    "peer_title": "用接近的整十数检查乘积的范围",
+    "destination": "发现一种现象有两种解释时，找能分辨它们的记录"
+  },
+  {
+    "topic": "math.pep4b-area",
+    "peer": "math.pep3b-unit-square",
+    "cross": false,
+    "prerequisite": "math.pep3b-unit-square",
+    "unlocks": "math.pep4b-area",
+    "reason": "长度单位变小时只数一行，面积单位变小时要同时数行和列，据此判断换算小数点移动几位。",
+    "lookup": [
+      "math.pep4b-area",
+      "math.pep3b-unit-square",
+      "chinese.copy-character-proportion-grid"
+    ],
+    "grade": 4,
+    "title": "区别按长度进率和按面积进率换算小数",
+    "peer_title": "用横竖各十格解释相邻面积单位相差一百倍",
+    "destination": "用田字格观察部件的大小和占位"
+  },
+  {
+    "topic": "math.relate-a-litre-to-millilitres-by-counting-equal-pours",
+    "peer": "math.classify-a-historical-unit-by-the-quantity-measured",
+    "cross": false,
+    "prerequisite": "math.classify-a-historical-unit-by-the-quantity-measured",
+    "unlocks": "math.relate-a-litre-to-millilitres-by-counting-equal-pours",
+    "reason": "换算前确认量的是容器能装多少，再按等量分倒的次数核对升和毫升之间的进率。",
+    "lookup": [
+      "math.relate-a-litre-to-millilitres-by-counting-equal-pours",
+      "math.classify-a-historical-unit-by-the-quantity-measured",
+      "chinese.read-an-old-object-name-with-a-poems-note"
+    ],
+    "grade": 4,
+    "title": "从等量分倒解释升和毫升的换算",
+    "peer_title": "按所量的对象给古计量单位分类",
+    "destination": "用诗下注释还原诗中物件的具体意思"
+  },
+  {
+    "topic": "math.average-a-yearly-total-by-twelve-and-separate-mean-from-observed-months",
+    "peer": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "cross": true,
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.average-a-yearly-total-by-twelve-and-separate-mean-from-observed-months",
+    "reason": "报告降水数据要说明地点、时间范围与单位，全年总量除以十二得到月平均值，不能当作某个月的实测值。",
+    "lookup": [
+      "math.average-a-yearly-total-by-twelve-and-separate-mean-from-observed-months",
+      "chinese.report-an-amount-with-its-unit-range-and-referent"
+    ],
+    "grade": 5,
+    "title": "把全年降水量换成月均值并读清统计范围",
+    "peer_title": "介绍事物的数字时明确对象、单位与范围",
+    "destination": "介绍事物的数字时明确对象、单位与范围"
+  },
+  {
+    "topic": "math.bnu-five-lower-cube-skin",
+    "peer": "math.bnu-five-lower-table-skin",
+    "cross": false,
+    "prerequisite": "math.bnu-five-lower-table-skin",
+    "unlocks": "math.bnu-five-lower-cube-skin",
+    "reason": "按接触关系扣掉看不见的面，再乘每个单位面的面积，最后标明面积单位。",
+    "lookup": [
+      "math.bnu-five-lower-cube-skin",
+      "math.bnu-five-lower-table-skin",
+      "chinese.choose-evidence-to-settle-a-classroom-proposal"
+    ],
+    "grade": 5,
+    "title": "把露在外面的小面数换成实际面积",
+    "peer_title": "用接触关系统计积木堆外露的单位面",
+    "destination": "为解决班级问题选取资料，再向小组说明建议"
+  },
+  {
+    "topic": "math.bnu-five-lower-inverse-number",
+    "peer": "math.bnu-five-lower-short-product",
+    "cross": false,
+    "prerequisite": "math.bnu-five-lower-short-product",
+    "unlocks": "math.bnu-five-lower-inverse-number",
+    "reason": "检查两个分数的积是否为一，可以先约去分子与分母的公因数，再看最终分子、分母是否相等且非零。",
+    "lookup": [
+      "math.bnu-five-lower-inverse-number",
+      "math.bnu-five-lower-short-product",
+      "civics.estimate-repeated-leftovers-with-conditions"
+    ],
+    "grade": 5,
+    "title": "用乘积恰为一验证倒数关系",
+    "peer_title": "在分数乘整数前找能同时缩小的因数",
+    "destination": "写清零星浪费累积起来的估算条件"
+  },
+  {
+    "topic": "math.bnu-five-lower-scale-one",
+    "peer": "math.bnu-five-lower-portion-table",
+    "cross": false,
+    "prerequisite": "math.bnu-five-lower-portion-table",
+    "unlocks": "math.bnu-five-lower-scale-one",
+    "reason": "由总量计算一个比例对应的量时，把比例同一比较，先判断结果应比原量大还是小。",
+    "lookup": [
+      "math.bnu-five-lower-scale-one",
+      "math.bnu-five-lower-portion-table",
+      "chinese.match-caption-table-and-scope"
+    ],
+    "grade": 5,
+    "title": "依据乘数和一的关系判断结果变化",
+    "peer_title": "对照各月总量和对应比例计算部分量",
+    "destination": "在图注和表格之间核对同一项观察"
+  },
+  {
+    "topic": "math.bnu-five-upper-common-compare",
+    "peer": "math.bnu-five-upper-factors-direction",
+    "cross": false,
+    "prerequisite": "math.bnu-five-upper-factors-direction",
+    "unlocks": "math.bnu-five-upper-common-compare",
+    "reason": "用能整齐排列的行数找因数，用同样大小的队伍反复增加找倍数，再比较两张表的公共项。",
+    "lookup": [
+      "math.bnu-five-upper-common-compare",
+      "math.bnu-five-upper-factors-direction",
+      "chinese.anchor-the-build-up-of-a-group-scene-in-one-main-figure-and-nearby-roles"
+    ],
+    "grade": 5,
+    "title": "在两张数表中辨认最大公因数与最小公倍数",
+    "peer_title": "用队形中的行数和列数辨别因数与倍数",
+    "destination": "先定位图文中的守门员，再记场上与场边的人"
+  },
+  {
+    "topic": "math.check-whether-a-previous-random-draw-changes-the-next-conditions",
+    "peer": "civics.ask-which-new-record-can-distinguish-two-accounts-of-the-same-observation",
+    "cross": true,
+    "prerequisite": "civics.ask-which-new-record-can-distinguish-two-accounts-of-the-same-observation",
+    "unlocks": "math.check-whether-a-previous-random-draw-changes-the-next-conditions",
+    "reason": "判断一次结果是否会影响下一次，要记录取出后有没有放回，把两种解释放在不同条件下核对。",
+    "lookup": [
+      "math.check-whether-a-previous-random-draw-changes-the-next-conditions",
+      "civics.ask-which-new-record-can-distinguish-two-accounts-of-the-same-observation"
+    ],
+    "grade": 5,
+    "title": "先核对试验条件是否改变，再判断上次结果怎样影响下次",
+    "peer_title": "发现一种现象有两种解释时，找能分辨它们的记录",
+    "destination": "发现一种现象有两种解释时，找能分辨它们的记录"
+  },
+  {
+    "topic": "math.pep5a-average-jump",
+    "peer": "math.data-missing-excluded-valid-denominator",
+    "cross": false,
+    "prerequisite": "math.data-missing-excluded-valid-denominator",
+    "unlocks": "math.pep5a-average-jump",
+    "reason": "用总距离除以有效次数，缺测的一次不能一面漏掉距离一面又计入次数。",
+    "lookup": [
+      "math.pep5a-average-jump",
+      "math.data-missing-excluded-valid-denominator",
+      "chinese.report-reading-method-results-only-for-the-recorded-readers"
+    ],
+    "grade": 5,
+    "title": "由连续多次的总距离求每次平均距离",
+    "peer_title": "在有漏记的数据中用有效记录数作平均值的分母",
+    "destination": "从读书经验写结果时说清有哪些人的记录支持"
+  },
+  {
+    "topic": "math.pep5a-corner-cut",
+    "peer": "math.pep3b-same-side",
+    "cross": false,
+    "prerequisite": "math.pep3b-same-side",
+    "unlocks": "math.pep5a-corner-cut",
+    "reason": "从正方形边长得到两条半边的长度，求出被剪三角形的面积，再从原面积中扣掉。",
+    "lookup": [
+      "math.pep5a-corner-cut",
+      "math.pep3b-same-side",
+      "civics.introduce-a-campus-corner-with-location-and-shared-use"
+    ],
+    "grade": 5,
+    "title": "剪去正方形两边中点间的角后求余下面积",
+    "peer_title": "区分正方形边长与周长面积的对应关系",
+    "destination": "用位置和大家的活动介绍校园一角"
+  },
+  {
+    "topic": "math.pep5a-equal-area",
+    "peer": "math.pep4a-opposite",
+    "cross": false,
+    "prerequisite": "math.pep4a-opposite",
+    "unlocks": "math.pep5a-equal-area",
+    "reason": "找到平行四边形一组对边，平行线间的距离也是同底三角形的高，可以用来比较面积。",
+    "lookup": [
+      "math.pep5a-equal-area",
+      "math.pep4a-opposite",
+      "chinese.check-scenic-description-against-a-supporting-map"
+    ],
+    "grade": 5,
+    "title": "按同底同高关系比较平行四边形和三角形的面积",
+    "peer_title": "按顶点顺序找平行四边形的对边和对角",
+    "destination": "用附图中的位置和方向核对景物说明"
+  },
+  {
+    "topic": "math.pep5a-wall-tiles",
+    "peer": "math.estimate-floor-area-and-free-region",
+    "cross": false,
+    "prerequisite": "math.estimate-floor-area-and-free-region",
+    "unlocks": "math.pep5a-wall-tiles",
+    "reason": "估计铺地或贴墙用料时，先从整块面积中扣除无需铺贴的部分，再按单位面积用量换算。",
+    "lookup": [
+      "math.pep5a-wall-tiles",
+      "math.estimate-floor-area-and-free-region",
+      "civics.negotiate-a-neighborly-use-of-space"
+    ],
+    "grade": 5,
+    "title": "扣除墙上空缺后按单位面积估算用砖量",
+    "peer_title": "由地面长宽估算面积并扣除占用部分",
+    "destination": "与邻居商量共享空间的时间和位置"
+  },
+  {
+    "topic": "math.remaining-after-categories",
+    "peer": "math.bnu-five-lower-portion-table",
+    "cross": false,
+    "prerequisite": "math.bnu-five-lower-portion-table",
+    "unlocks": "math.remaining-after-categories",
+    "reason": "把分类占比都对应到同一总量，已列项目互不重叠时，才能用百分之百减去合计占比。",
+    "lookup": [
+      "math.remaining-after-categories",
+      "math.bnu-five-lower-portion-table",
+      "chinese.match-caption-table-and-scope"
+    ],
+    "grade": 5,
+    "title": "从分类占比表求未列出的部分",
+    "peer_title": "对照各月总量和对应比例计算部分量",
+    "destination": "在图注和表格之间核对同一项观察"
+  },
+  {
+    "topic": "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region",
+    "peer": "math.estimate-floor-area-and-free-region",
+    "cross": false,
+    "prerequisite": "math.estimate-floor-area-and-free-region",
+    "unlocks": "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region",
+    "reason": "把不计入的区域看成占用部分，核实完全落在梯形内部后再从总面积扣除。",
+    "lookup": [
+      "math.subtract-an-enclosed-feature-from-a-given-trapezoid-region",
+      "math.estimate-floor-area-and-free-region",
+      "civics.negotiate-a-neighborly-use-of-space"
+    ],
+    "grade": 5,
+    "title": "先算整块梯形，再扣掉内部不计入的区域",
+    "peer_title": "由地面长宽估算面积并扣除占用部分",
+    "destination": "与邻居商量共享空间的时间和位置"
+  },
+  {
+    "topic": "math.temperature-window-overlap",
+    "peer": "math.bnu-four-lower-compare-trend",
+    "cross": false,
+    "prerequisite": "math.bnu-four-lower-compare-trend",
+    "unlocks": "math.temperature-window-overlap",
+    "reason": "同时查看两条气温折线时，先对准同一个月的横坐标，再分别检查两地的温度条件。",
+    "lookup": [
+      "math.temperature-window-overlap",
+      "math.bnu-four-lower-compare-trend",
+      "chinese.goose-running-rhythm"
+    ],
+    "grade": 5,
+    "title": "对照两地气温曲线找同时符合条件的月份",
+    "peer_title": "比较相同时间段的折线变化",
+    "destination": "从反复出现的叫声和动作体会追赶的紧迫"
+  },
+  {
+    "topic": "english.hear-get-and-me-vowels-in-words-with-e",
+    "peer": "english.verify-ee-and-ea-words-with-their-heard-vowels",
+    "cross": false,
+    "prerequisite": "english.verify-ee-and-ea-words-with-their-heard-vowels",
+    "unlocks": "english.hear-get-and-me-vowels-in-words-with-e",
+    "reason": "先听元音再看拼写，比较 get 和 me 里的 e，再用相同方法辨认 ee、ea 的实际读音。",
+    "lookup": [
+      "english.hear-get-and-me-vowels-in-words-with-e",
+      "english.verify-ee-and-ea-words-with-their-heard-vowels",
+      "chinese.use-a-color-key-to-avoid-double-counting-known-characters"
+    ],
+    "grade": 6,
+    "title": "用听到的元音区分 get 和 me 一类 e 熟词",
+    "peer_title": "用听到的元音核对 ee、ea 熟词的两个读音组",
+    "destination": "按识字表的颜色说明分清新字和新读音"
+  },
+  {
+    "topic": "math.bnu-six-lower-reduce-pair",
+    "peer": "math.map-graphic-scale-resize-with-drawing",
+    "cross": false,
+    "prerequisite": "math.map-graphic-scale-resize-with-drawing",
+    "unlocks": "math.bnu-six-lower-reduce-pair",
+    "reason": "地图连续复印时图上对应线段随图一起缩放，后一轮的比例要乘在前一轮得到的长度上。",
+    "lookup": [
+      "math.bnu-six-lower-reduce-pair",
+      "math.map-graphic-scale-resize-with-drawing",
+      "english.map-scale-label-versus-unscaled-picture-in-english"
+    ],
+    "grade": 6,
+    "title": "依次缩放图形的对应边",
+    "peer_title": "用与地图同步缩放的线段比例尺校读复印图",
+    "destination": "辨认英文地图上的比例尺与非按比例示意"
+  },
+  {
+    "topic": "math.bnu-six-upper-annual-rate",
+    "peer": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "cross": true,
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.bnu-six-upper-annual-rate",
+    "reason": "转述存款条件时写清利率按年还是按月、期限是多少年，把数字和时间单位一起保留才能计算。",
+    "lookup": [
+      "math.bnu-six-upper-annual-rate",
+      "chinese.report-an-amount-with-its-unit-range-and-referent"
+    ],
+    "grade": 6,
+    "title": "读题设年利率并核对单利计算中的年数",
+    "peer_title": "介绍事物的数字时明确对象、单位与范围",
+    "destination": "介绍事物的数字时明确对象、单位与范围"
+  },
+  {
+    "topic": "math.bnu-six-upper-plate-fraction",
+    "peer": "math.bnu-six-upper-evidence-change",
+    "cross": false,
+    "prerequisite": "math.bnu-six-upper-evidence-change",
+    "unlocks": "math.bnu-six-upper-plate-fraction",
+    "reason": "核实食谱改进是否符合给定比例，先将各类食物按质量归到相应栏，再与餐盘总质量核对。",
+    "lookup": [
+      "math.bnu-six-upper-plate-fraction",
+      "math.bnu-six-upper-evidence-change",
+      "chinese.narrow-an-overstated-central-claim-when-a-candidate-detail-is-a-counterexample"
+    ],
+    "grade": 6,
+    "title": "从餐盘质量比例审查分项数据",
+    "peer_title": "用食谱前后数据核实改进说明",
+    "destination": "遇到不相合的材料时，把中心意思改到证据支持的范围"
+  },
+  {
+    "topic": "math.bnu-six-upper-seat-count",
+    "peer": "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut",
+    "cross": false,
+    "prerequisite": "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut",
+    "unlocks": "math.bnu-six-upper-seat-count",
+    "reason": "两块物体相接时共同边可能在两个算式中各算了一次。把接缝在图上描出，检查各式实际保留了几次。",
+    "lookup": [
+      "math.bnu-six-upper-seat-count",
+      "math.compare-cut-piece-perimeters-by-cancelling-the-common-cut",
+      "civics.negotiate-a-neighborly-use-of-space"
+    ],
+    "grade": 6,
+    "title": "对照两种式子检查相邻处有没有重复计算",
+    "peer_title": "先去掉共同切线，再比较两块图形的周长",
+    "destination": "与邻居商量共享空间的时间和位置"
+  },
+  {
+    "topic": "math.compare-count-times-arm-length-on-a-balanced-beam-with-equal-weights",
+    "peer": "math.bnu-five-upper-factor-pairs",
+    "cross": false,
+    "prerequisite": "math.bnu-five-upper-factor-pairs",
+    "unlocks": "math.compare-count-times-arm-length-on-a-balanced-beam-with-equal-weights",
+    "reason": "把棋子个数和到支点的格数写成一对因数，在相同乘积下寻找能平衡的整数搭配。",
+    "lookup": [
+      "math.compare-count-times-arm-length-on-a-balanced-beam-with-equal-weights",
+      "math.bnu-five-upper-factor-pairs",
+      "chinese.game-turns"
+    ],
+    "grade": 6,
+    "title": "用等重棋子的个数与力臂格数检验横杆平衡",
+    "peer_title": "按从小到大的顺序成对找因数并处理平方数",
+    "destination": "数清伙伴，轮流讲故事和跳绳"
+  },
+  {
+    "topic": "math.distinguish-shifter-combinations-from-distinct-tooth-ratios",
+    "peer": "math.pep3a-pair-list",
+    "cross": false,
+    "prerequisite": "math.pep3a-pair-list",
+    "unlocks": "math.distinguish-shifter-combinations-from-distinct-tooth-ratios",
+    "reason": "先固定一个主动齿轮逐个配从动轮，列完允许的搭配后还要约分，把传动比相同的合并。",
+    "lookup": [
+      "math.distinguish-shifter-combinations-from-distinct-tooth-ratios",
+      "math.pep3a-pair-list",
+      "civics.finish-a-task-with-a-last-check"
+    ],
+    "grade": 6,
+    "title": "区分可选齿轮组合数与不同传动比的个数",
+    "peer_title": "固定一件上装逐件搭配下装",
+    "destination": "做完任务后核对有没有遗漏"
+  },
+  {
+    "topic": "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units",
+    "peer": "math.pep6a-restore-base",
+    "cross": false,
+    "prerequisite": "math.pep6a-restore-base",
+    "unlocks": "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units",
+    "reason": "把利息看作在本金上增加的部分。单利模型中期末总额除以一加上累计增长率，可以反求本金。",
+    "lookup": [
+      "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units",
+      "math.pep6a-restore-base",
+      "chinese.compare-before-and-after-scenes-using-matching-observations"
+    ],
+    "grade": 6,
+    "title": "在单利模型中对齐年利率与期限，区分利息和本息",
+    "peer_title": "已知增长后的数量和增长率反求原量",
+    "destination": "按相同项目比较一处景物前后的变化"
+  },
+  {
+    "topic": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+    "peer": "math.ratio-value-after-unit-conversion",
+    "cross": false,
+    "prerequisite": "math.ratio-value-after-unit-conversion",
+    "unlocks": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+    "reason": "在齿数比中固定前后项所指，分别算出各组的比值。车轮周长相同时，再按相同踏数比较行程。",
+    "lookup": [
+      "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+      "math.ratio-value-after-unit-conversion",
+      "chinese.spoken-summary-retain-terms"
+    ],
+    "grade": 6,
+    "title": "比较允许配对的齿数比，选出相同踏数下行程最远的一组",
+    "peer_title": "把同类量换成同一单位再求比值",
+    "destination": "转述时保留原指令中的限制条件"
+  },
+  {
+    "topic": "math.normalize-percent-per-mille-and-per-ten-thousand-to-the-same-denominator",
+    "peer": "math.reverse-percent-comparison-base",
+    "cross": false,
+    "prerequisite": "math.reverse-percent-comparison-base",
+    "unlocks": "math.normalize-percent-per-mille-and-per-ten-thousand-to-the-same-denominator",
+    "reason": "将百分率、千分率和万分率换到同一分母之前，先核对每个比率的基准量。交换比较对象也会改变分母。",
+    "lookup": [
+      "math.normalize-percent-per-mille-and-per-ten-thousand-to-the-same-denominator",
+      "math.reverse-percent-comparison-base",
+      "chinese.speed-link"
+    ],
+    "grade": 6,
+    "title": "统一分母比较百分率、千分率和万分率",
+    "peer_title": "交换比较对象后重选百分比的基准量",
+    "destination": "顺着表示倍数的词找准比较对象"
+  },
+  {
+    "topic": "math.pep6b-balance-product",
+    "peer": "math.bnu-four-lower-restore-dot",
+    "cross": false,
+    "prerequisite": "math.bnu-four-lower-restore-dot",
+    "unlocks": "math.pep6b-balance-product",
+    "reason": "一侧加挂砝码时，若质量扩大为原来的几倍，保持该侧乘积不变所需的格数就缩为原来的几分之一。",
+    "lookup": [
+      "math.pep6b-balance-product",
+      "math.bnu-four-lower-restore-dot",
+      "civics.budget-for-need-before-promotion"
+    ],
+    "grade": 6,
+    "title": "用两侧质量与格数的乘积检查平衡",
+    "peer_title": "通过两个因数扩大倍数还原积",
+    "destination": "按需要和预算比较促销选项"
+  },
+  {
+    "topic": "math.pep6b-lighting-days",
+    "peer": "math.jj4a-fixed-total",
+    "cross": false,
+    "prerequisite": "math.jj4a-fixed-total",
+    "unlocks": "math.pep6b-lighting-days",
+    "reason": "将总电量和每天用电量看成总量与每天消耗量，求商后再判断余电能否支持完整一天。",
+    "lookup": [
+      "math.pep6b-lighting-days",
+      "math.jj4a-fixed-total",
+      "civics.convert-one-unmet-habit-into-an-action-with-a-checkable-follow-up"
+    ],
+    "grade": 6,
+    "title": "由可用总电量倒推照明天数",
+    "peer_title": "总量固定时按新速度重算所需天数",
+    "destination": "把还没做到的一项改成能回看完成情况的计划"
+  },
+  {
+    "topic": "math.pep6b-project-days",
+    "peer": "math.jj4a-fixed-total",
+    "cross": false,
+    "prerequisite": "math.jj4a-fixed-total",
+    "unlocks": "math.pep6b-project-days",
+    "reason": "固定总工时，先算每天全队可完成多少工时，再用总工时除以每天的工时，核对人数与天数。",
+    "lookup": [
+      "math.pep6b-project-days",
+      "math.jj4a-fixed-total",
+      "civics.convert-one-unmet-habit-into-an-action-with-a-checkable-follow-up"
+    ],
+    "grade": 6,
+    "title": "保持总工时不变重新排工期",
+    "peer_title": "总量固定时按新速度重算所需天数",
+    "destination": "把还没做到的一项改成能回看完成情况的计划"
+  },
+  {
+    "topic": "math.pep6b-ratio-equation",
+    "peer": "math.ratio-value-after-unit-conversion",
+    "cross": false,
+    "prerequisite": "math.ratio-value-after-unit-conversion",
+    "unlocks": "math.pep6b-ratio-equation",
+    "reason": "一个比能求出一个比值。只有确认两个比的比值相等，才可以在两个比之间写等号。",
+    "lookup": [
+      "math.pep6b-ratio-equation",
+      "math.ratio-value-after-unit-conversion",
+      "chinese.spoken-summary-retain-terms"
+    ],
+    "grade": 6,
+    "title": "区分一个比与表示两个比相等的式子",
+    "peer_title": "把同类量换成同一单位再求比值",
+    "destination": "转述时保留原指令中的限制条件"
+  },
+  {
+    "topic": "math.pep6b-tile-count",
+    "peer": "math.estimate-floor-area-and-free-region",
+    "cross": false,
+    "prerequisite": "math.estimate-floor-area-and-free-region",
+    "unlocks": "math.pep6b-tile-count",
+    "reason": "先扣掉不铺砖的部分，固定实际要铺的面积，再比较改变每块砖的面积会怎样影响块数。",
+    "lookup": [
+      "math.pep6b-tile-count",
+      "math.estimate-floor-area-and-free-region",
+      "civics.negotiate-a-neighborly-use-of-space"
+    ],
+    "grade": 6,
+    "title": "用固定地面面积比较整砖用量",
+    "peer_title": "由地面长宽估算面积并扣除占用部分",
+    "destination": "与邻居商量共享空间的时间和位置"
+  },
+  {
+    "topic": "math.bnu-seven-upper-circuit",
+    "peer": "math.signed-addition-net",
+    "cross": false,
+    "prerequisite": "math.signed-addition-net",
+    "unlocks": "math.bnu-seven-upper-circuit",
+    "reason": "规定沿跑道一个方向为正，分别记下两人的有向速度。计算相对速度时，同向取速度差，反向的两个速度相减会得到大小之和。",
+    "lookup": [
+      "math.bnu-seven-upper-circuit",
+      "math.signed-addition-net",
+      "history.era-and-century-chronology-without-year-zero"
+    ],
+    "grade": 7,
+    "title": "根据跑道方向选择速度和或速度差",
+    "peer_title": "用反向量的抵消求有理数之和",
+    "destination": "在公元纪年中比较跨公元前后的年代"
+  },
+  {
+    "topic": "math.bnu-seven-upper-clear",
+    "peer": "math.bnu-seven-upper-split",
+    "cross": false,
+    "prerequisite": "math.bnu-seven-upper-split",
+    "unlocks": "math.bnu-seven-upper-clear",
+    "reason": "等式两边同乘公分母时，把分配律用到每一项上。没有分母的整数项也必须乘同一个数。",
+    "lookup": [
+      "math.bnu-seven-upper-clear",
+      "math.bnu-seven-upper-split",
+      "civics.budget-for-need-before-promotion"
+    ],
+    "grade": 7,
+    "title": "去分母时同步处理整数项",
+    "peer_title": "用分配律约去分母",
+    "destination": "按需要和预算比较促销选项"
+  },
+  {
+    "topic": "math.bnu-seven-upper-game",
+    "peer": "math.bnu-three-upper-card-use",
+    "cross": false,
+    "prerequisite": "math.bnu-three-upper-card-use",
+    "unlocks": "math.bnu-seven-upper-game",
+    "reason": "做凑数游戏时先对照原卡片，逐张划去已经用过的数字，再验算得数，防止靠漏用或重用卡片凑对。",
+    "lookup": [
+      "math.bnu-seven-upper-game",
+      "math.bnu-three-upper-card-use",
+      "chinese.read-and-follow-a-kept-order-in-a-spoken-task"
+    ],
+    "grade": 7,
+    "title": "按卡片使用次数检查凑数算式",
+    "peer_title": "检查点数游戏有没有漏用数字",
+    "destination": "先听齐两步指令，再按顺序做"
+  },
+  {
+    "topic": "math.bnu-seven-upper-measure",
+    "peer": "math.jj4a-clock-bearing",
+    "cross": false,
+    "prerequisite": "math.jj4a-clock-bearing",
+    "unlocks": "math.bnu-seven-upper-measure",
+    "reason": "先用钟面转过的常见角估测开口大小，再在量角器两列互补读数中检查哪一个合适。",
+    "lookup": [
+      "math.bnu-seven-upper-measure",
+      "math.jj4a-clock-bearing",
+      "chinese.follow-a-character-through-specified-locations-on-a-story-map"
+    ],
+    "grade": 7,
+    "title": "用估测结果检查量角器读数",
+    "peer_title": "把钟面方向换成相对转角",
+    "destination": "用路线图标出故事里角色经过的几个地方"
+  },
+  {
+    "topic": "math.bnu-seven-upper-numerator",
+    "peer": "math.bnu-seven-upper-minus",
+    "cross": false,
+    "prerequisite": "math.bnu-seven-upper-minus",
+    "unlocks": "math.bnu-seven-upper-numerator",
+    "reason": "分数前有减号时，带两项的分子要先用括号保留为一个整体，再让负号作用于括号内的每一项。",
+    "lookup": [
+      "math.bnu-seven-upper-numerator",
+      "math.bnu-seven-upper-minus",
+      "civics.budget-for-need-before-promotion"
+    ],
+    "grade": 7,
+    "title": "给含两项的分子补括号",
+    "peer_title": "将括号前的负号分配到每一项",
+    "destination": "按需要和预算比较促销选项"
+  },
+  {
+    "topic": "math.bnu-seven-upper-priority",
+    "peer": "math.pep3a-tree-order",
+    "cross": false,
+    "prerequisite": "math.pep3a-tree-order",
+    "unlocks": "math.bnu-seven-upper-priority",
+    "reason": "先看括号圈住了哪些量，再判断乘方作用的底数，包括底数前的负号是否也在括号里。",
+    "lookup": [
+      "math.bnu-seven-upper-priority",
+      "math.pep3a-tree-order",
+      "chinese.extract-an-item-from-an-observed-list-with-its-category"
+    ],
+    "grade": 7,
+    "title": "确定乘方与括号的先后",
+    "peer_title": "先找括号再看括号外的运算",
+    "destination": "给生活词卡按实际用途分组并检查"
+  },
+  {
+    "topic": "math.bnu-seven-upper-section",
+    "peer": "math.solid-flat-face-outline-trace",
+    "cross": false,
+    "prerequisite": "math.solid-flat-face-outline-trace",
+    "unlocks": "math.bnu-seven-upper-section",
+    "reason": "立体的表面可以描出平面图形，切开的新面也有平面边界。沿同一个切面顺次找与各棱相交的点。",
+    "lookup": [
+      "math.bnu-seven-upper-section",
+      "math.solid-flat-face-outline-trace",
+      "chinese.read-an-animal-feature-in-a-poem-and-check-the-picture"
+    ],
+    "grade": 7,
+    "title": "用截平面与棱的交点辨认截面",
+    "peer_title": "用描下的边界辨认立体物品上的平面",
+    "destination": "从诗句里的形状词找到图上的线索"
+  },
+  {
+    "topic": "math.choose-addition-or-subtraction-from-signed-coefficients",
+    "peer": "math.bnu-seven-upper-minus",
+    "cross": false,
+    "prerequisite": "math.bnu-seven-upper-minus",
+    "unlocks": "math.choose-addition-or-subtraction-from-signed-coefficients",
+    "reason": "用一个式子减去另一个式子时，减号必须作用于后一式的每项，才能判断相应未知量的系数是否抵消。",
+    "lookup": [
+      "math.choose-addition-or-subtraction-from-signed-coefficients",
+      "math.bnu-seven-upper-minus",
+      "civics.budget-for-need-before-promotion"
+    ],
+    "grade": 7,
+    "title": "根据系数的符号选择相加或相减",
+    "peer_title": "将括号前的负号分配到每一项",
+    "destination": "按需要和预算比较促销选项"
+  },
+  {
+    "topic": "math.compare-a-number-with-its-double-by-cases",
+    "peer": "math.keep-the-reference-when-reading-signed-measures",
+    "cross": false,
+    "prerequisite": "math.keep-the-reference-when-reading-signed-measures",
+    "unlocks": "math.compare-a-number-with-its-double-by-cases",
+    "reason": "以零作界。正温度加倍后在数轴上向右，负温度加倍后向左，零加倍仍在原处。",
+    "lookup": [
+      "math.compare-a-number-with-its-double-by-cases",
+      "math.keep-the-reference-when-reading-signed-measures",
+      "chinese.follow-changing-reference-in-a-chain-of-comparisons"
+    ],
+    "grade": 7,
+    "title": "按正负和零分类比较一个数与它的两倍",
+    "peer_title": "根据零点读出温度和海拔的正负",
+    "destination": "追踪连续比较中每一次变化的参照对象"
+  },
+  {
+    "topic": "math.coordinate-parameter-from-quadrant-or-axis",
+    "peer": "geography.latitude-longitude-labels",
+    "cross": true,
+    "prerequisite": "geography.latitude-longitude-labels",
+    "unlocks": "math.coordinate-parameter-from-quadrant-or-axis",
+    "reason": "经纬位置要同时交代两条基准线的哪一侧。写坐标约束时同样要分别判断两轴方向，恰在轴上的点另列。",
+    "lookup": [
+      "math.coordinate-parameter-from-quadrant-or-axis",
+      "geography.latitude-longitude-labels"
+    ],
+    "grade": 7,
+    "title": "把象限或轴上的位置条件写成坐标参数约束",
+    "peer_title": "用经纬度辨认位置和半球",
+    "destination": "用经纬度辨认位置和半球"
+  },
+  {
+    "topic": "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count",
+    "peer": "math.two-linear-measurements-with-fixed-baseline-and-unit-step",
+    "cross": false,
+    "prerequisite": "math.two-linear-measurements-with-fixed-baseline-and-unit-step",
+    "unlocks": "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count",
+    "reason": "在两次活动记录里先消去相同的准备用时，再把总时长的差除以次数之差，得到每次共同用时。",
+    "lookup": [
+      "math.infer-common-session-duration-by-comparing-rows-with-one-unchanged-group-count",
+      "math.two-linear-measurements-with-fixed-baseline-and-unit-step",
+      "geography.infer-missing-contour-levels-from-an-equal-vertical-interval"
+    ],
+    "grade": 7,
+    "title": "用两行活动记录找出每次的共同用时",
+    "peer_title": "从两次读数同时反求固定基准和每单位变化",
+    "destination": "按固定竖直等高距补等高线并说明水平间距变化"
+  },
+  {
+    "topic": "math.recover-a-positive-measure-from-a-square-law",
+    "peer": "math.bnu-five-upper-factor-pairs",
+    "cross": false,
+    "prerequisite": "math.bnu-five-upper-factor-pairs",
+    "unlocks": "math.recover-a-positive-measure-from-a-square-law",
+    "reason": "用面积反求正方形边长时，先找平方等于给定数的值，再用实际长度为正筛选结果。",
+    "lookup": [
+      "math.recover-a-positive-measure-from-a-square-law",
+      "math.bnu-five-upper-factor-pairs",
+      "chinese.game-turns"
+    ],
+    "grade": 7,
+    "title": "根据实际量的取值范围选择平方关系的解",
+    "peer_title": "按从小到大的顺序成对找因数并处理平方数",
+    "destination": "数清伙伴，轮流讲故事和跳绳"
+  },
+  {
+    "topic": "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+    "peer": "math.reverse-bearing-parallel-meridians",
+    "cross": false,
+    "prerequisite": "math.reverse-bearing-parallel-meridians",
+    "unlocks": "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+    "reason": "作出两条平行的参照线，用同位角或内错角把第一次反弹的角度转到另一侧，再比较出射方向。",
+    "lookup": [
+      "math.restore-ray-direction-after-two-reflections-between-parallel-walls",
+      "math.reverse-bearing-parallel-meridians",
+      "geography.register-two-night-sky-observations-against-a-fixed-horizon"
+    ],
+    "grade": 7,
+    "title": "用平行边上的两次反弹恢复原来的方向",
+    "peer_title": "用平行的南北参考线反求相反方位",
+    "destination": "把两次星空记录对准同一地平线和方位标记"
+  },
+  {
+    "topic": "math.restore-shifted-unknown-after-taking-both-roots",
+    "peer": "math.pep4b-flow",
+    "cross": false,
+    "prerequisite": "math.pep4b-flow",
+    "unlocks": "math.restore-shifted-unknown-after-taking-both-roots",
+    "reason": "借运算流程图辨认哪一整段的结果被平方。还原时先保留可能的两个符号，再分别倒推前面的运算。",
+    "lookup": [
+      "math.restore-shifted-unknown-after-taking-both-roots",
+      "math.pep4b-flow",
+      "chinese.turn-a-completed-flowchart-into-a-short-oral-account-with-one-stage-per-step"
+    ],
+    "grade": 7,
+    "title": "整体开平方后分别还原未知数",
+    "peer_title": "从计算流程的两条支路写出含括号的综合算式",
+    "destination": "从已完成的流程图逐格说出活动的经过"
+  },
+  {
+    "topic": "math.scale-whole-equations-to-eliminate-a-variable",
+    "peer": "math.bnu-seven-upper-split",
+    "cross": false,
+    "prerequisite": "math.bnu-seven-upper-split",
+    "unlocks": "math.scale-whole-equations-to-eliminate-a-variable",
+    "reason": "把方程每一项都乘同一个非零数可以清除分母，也可以将一个未知量的系数调成便于消去的形式。",
+    "lookup": [
+      "math.scale-whole-equations-to-eliminate-a-variable",
+      "math.bnu-seven-upper-split",
+      "civics.budget-for-need-before-promotion"
+    ],
+    "grade": 7,
+    "title": "同乘合适的倍数再加减消元",
+    "peer_title": "用分配律约去分母",
+    "destination": "按需要和预算比较促销选项"
+  },
+  {
+    "topic": "math.solve-balance-arm-with-fixed-span",
+    "peer": "math.bnu-five-lower-equal-bundles",
+    "cross": false,
+    "prerequisite": "math.bnu-five-lower-equal-bundles",
+    "unlocks": "math.solve-balance-arm-with-fixed-span",
+    "reason": "把两侧到支点的距离记成两个量，它们的和是挂点间距。结合平衡条件列出的倍数关系求其中一段。",
+    "lookup": [
+      "math.solve-balance-arm-with-fixed-span",
+      "math.bnu-five-lower-equal-bundles",
+      "biology.compound-microscope-total-magnification"
+    ],
+    "grade": 7,
+    "title": "由两侧挂点间距求平衡时的支点位置",
+    "peer_title": "用总量和倍数关系写出两种数量的方程",
+    "destination": "由目镜和物镜的倍率求总放大倍数"
+  },
+  {
+    "topic": "math.solve-for-base-year-in-multiple-year-total",
+    "peer": "math.bnu-seven-upper-increase",
+    "cross": false,
+    "prerequisite": "math.bnu-seven-upper-increase",
+    "unlocks": "math.solve-for-base-year-in-multiple-year-total",
+    "reason": "先把每年数量都改写成首年数量的倍数，再让这些倍数之和对应各年的总量。",
+    "lookup": [
+      "math.solve-for-base-year-in-multiple-year-total",
+      "math.bnu-seven-upper-increase",
+      "geography.service-share"
+    ],
+    "grade": 7,
+    "title": "由分年数量的倍数和总量反求第一年数量",
+    "peer_title": "用原量的倍数表示增长后的量",
+    "destination": "读北京产业构成表时区别占比变化和总量变化"
+  },
+  {
+    "topic": "math.solve-three-pairwise-totals-by-counting-each-twice",
+    "peer": "math.pep3a-join-dots",
+    "cross": false,
+    "prerequisite": "math.pep3a-join-dots",
+    "unlocks": "math.solve-three-pairwise-totals-by-counting-each-twice",
+    "reason": "将每一对量对应到连接两点的一条线段，数一个点连出几条线，就知道它在所有两两之和里出现了几次。",
+    "lookup": [
+      "math.solve-three-pairwise-totals-by-counting-each-twice",
+      "math.pep3a-join-dots",
+      "civics.finish-a-task-with-a-last-check"
+    ],
+    "grade": 7,
+    "title": "合并两两之和时核对每个量出现的次数",
+    "peer_title": "逐个增加点来数不重复的连线",
+    "destination": "做完任务后核对有没有遗漏"
+  },
+  {
+    "topic": "math.bnu-eight-lower-common-den",
+    "peer": "math.fraction-common-denominator",
+    "cross": false,
+    "prerequisite": "math.fraction-common-denominator",
+    "unlocks": "math.bnu-eight-lower-common-den",
+    "reason": "数的通分先找相同大小的份。分式通分也先定公分母，逐个核对原分母还缺哪些因式，再把分子分母同乘。",
+    "lookup": [
+      "math.bnu-eight-lower-common-den",
+      "math.fraction-common-denominator",
+      "chinese.spoken-summary-retain-terms"
+    ],
+    "grade": 8,
+    "title": "选择通分时需补的乘数",
+    "peer_title": "用通分统一份的大小",
+    "destination": "转述时保留原指令中的限制条件"
+  },
+  {
+    "topic": "math.bnu-eight-lower-compare",
+    "peer": "math.triangle-interior-angle-sum-missing-angle",
+    "cross": false,
+    "prerequisite": "math.triangle-interior-angle-sum-missing-angle",
+    "unlocks": "math.bnu-eight-lower-compare",
+    "reason": "把内点与顶点相连，在两个三角形中分别写出内角和。对照两式，找出内点移动时相互补偿的角。",
+    "lookup": [
+      "math.bnu-eight-lower-compare",
+      "math.triangle-interior-angle-sum-missing-angle",
+      "chinese.write-reproducible-instructions-with-checkable-results"
+    ],
+    "grade": 8,
+    "title": "用两组内角和解释内点夹角的变化",
+    "peer_title": "用三个内角拼成平角解释内角和为180度并求缺角",
+    "destination": "写出可按顺序试做并能自查结果的说明"
+  },
+  {
+    "topic": "math.bnu-eight-lower-complete",
+    "peer": "math.bnu-eight-lower-diff",
+    "cross": false,
+    "prerequisite": "math.bnu-eight-lower-diff",
+    "unlocks": "math.bnu-eight-lower-complete",
+    "reason": "平方差分解完应是两个因式相乘。检查最后一步的最外层运算，若还在作和或差就要继续检验。",
+    "lookup": [
+      "math.bnu-eight-lower-complete",
+      "math.bnu-eight-lower-diff",
+      "physics.calculate-pressure-using-normal-force-and-actual-contact-area"
+    ],
+    "grade": 8,
+    "title": "巡查变形末步是否仍是和或差",
+    "peer_title": "分解两项平方差并检查符号",
+    "destination": "用垂直接触力和实际受力面积求压强"
+  },
+  {
+    "topic": "math.bnu-eight-lower-extract",
+    "peer": "math.uncover-the-two-cross-products-in-a-binomial-square",
+    "cross": false,
+    "prerequisite": "math.uncover-the-two-cross-products-in-a-binomial-square",
+    "unlocks": "math.bnu-eight-lower-extract",
+    "reason": "提去公因式后，再查看括号中的中间项能否拆成两个相同的交叉乘积，确认是否还能用完全平方公式。",
+    "lookup": [
+      "math.bnu-eight-lower-extract",
+      "math.uncover-the-two-cross-products-in-a-binomial-square",
+      "physics.estimate-deep-water-force-from-patch"
+    ],
+    "grade": 8,
+    "title": "先去公因式再识别完全平方",
+    "peer_title": "由两个交叉乘积解释完全平方的中间项",
+    "destination": "在同一深度由小块面积上的压力估算整块压力"
+  },
+  {
+    "topic": "math.bnu-eight-lower-grouped",
+    "peer": "math.bnu-seven-upper-minus",
+    "cross": false,
+    "prerequisite": "math.bnu-seven-upper-minus",
+    "unlocks": "math.bnu-eight-lower-grouped",
+    "reason": "从反向二项式提出负号时括号内两项都要变号，这样才能把两个括号写成同一个公共因式。",
+    "lookup": [
+      "math.bnu-eight-lower-grouped",
+      "math.bnu-seven-upper-minus",
+      "civics.budget-for-need-before-promotion"
+    ],
+    "grade": 8,
+    "title": "把反向的二项式统一成公共括号",
+    "peer_title": "将括号前的负号分配到每一项",
+    "destination": "按需要和预算比较促销选项"
+  },
+  {
+    "topic": "math.bnu-eight-lower-middle",
+    "peer": "math.uncover-the-two-cross-products-in-a-binomial-square",
+    "cross": false,
+    "prerequisite": "math.uncover-the-two-cross-products-in-a-binomial-square",
+    "unlocks": "math.bnu-eight-lower-middle",
+    "reason": "展开两个相同的二项式时会得到两项交叉乘积。核对它们的和，可以排除漏掉系数二的错误。",
+    "lookup": [
+      "math.bnu-eight-lower-middle",
+      "math.uncover-the-two-cross-products-in-a-binomial-square",
+      "physics.estimate-deep-water-force-from-patch"
+    ],
+    "grade": 8,
+    "title": "验明完全平方中间项的倍数",
+    "peer_title": "由两个交叉乘积解释完全平方的中间项",
+    "destination": "在同一深度由小块面积上的压力估算整块压力"
+  },
+  {
+    "topic": "math.bnu-eight-lower-outer",
+    "peer": "math.bnu-eight-lower-draw",
+    "cross": false,
+    "prerequisite": "math.bnu-eight-lower-draw",
+    "unlocks": "math.bnu-eight-lower-outer",
+    "reason": "过已有顶点作平行线来补出新的交点，再利用平行线保留的角逐一检查扩展图形中的等边三角形。",
+    "lookup": [
+      "math.bnu-eight-lower-outer",
+      "math.bnu-eight-lower-draw",
+      "chinese.write-reproducible-instructions-with-checkable-results"
+    ],
+    "grade": 8,
+    "title": "用三条平行线扩展等边图形",
+    "peer_title": "过两邻边端点作平行线补全图形",
+    "destination": "写出可按顺序试做并能自查结果的说明"
+  },
+  {
+    "topic": "math.bnu-eight-lower-ratio",
+    "peer": "math.triangle-angle-multiples",
+    "cross": false,
+    "prerequisite": "math.triangle-angle-multiples",
+    "unlocks": "math.bnu-eight-lower-ratio",
+    "reason": "先按比例把三角形内角和分成相同的角度份数，份数最多的角就是最大角。",
+    "lookup": [
+      "math.bnu-eight-lower-ratio",
+      "math.triangle-angle-multiples",
+      "chinese.spoken-summary-retain-terms"
+    ],
+    "grade": 8,
+    "title": "由角度比求三角形中的最大角",
+    "peer_title": "把三角形的三个内角按倍数分配",
+    "destination": "转述时保留原指令中的限制条件"
+  },
+  {
+    "topic": "math.bnu-eight-lower-regular",
+    "peer": "math.bnu-seven-upper-regular",
+    "cross": false,
+    "prerequisite": "math.bnu-seven-upper-regular",
+    "unlocks": "math.bnu-eight-lower-regular",
+    "reason": "根据内角反求边数前，要确认题目说明了正多边形，不能把任意多边形的一个内角当作全部角的大小。",
+    "lookup": [
+      "math.bnu-eight-lower-regular",
+      "math.bnu-seven-upper-regular",
+      "chinese.advice-condition"
+    ],
+    "grade": 8,
+    "title": "用每个内角的度数反推正多边形",
+    "peer_title": "同时检查边长与角度判断正多边形",
+    "destination": "从条件词读出采纳意见的标准"
+  },
+  {
+    "topic": "math.bnu-eight-lower-simplify",
+    "peer": "math.keep-the-sign-when-exchanging-rational-addends",
+    "cross": false,
+    "prerequisite": "math.keep-the-sign-when-exchanging-rational-addends",
+    "unlocks": "math.bnu-eight-lower-simplify",
+    "reason": "合并同类项前若交换加数的顺序，符号也应跟着移动。先化简再代入时能少算几次带符号的乘法。",
+    "lookup": [
+      "math.bnu-eight-lower-simplify",
+      "math.keep-the-sign-when-exchanging-rational-addends",
+      "geography.gded7-upper-dailytemp"
+    ],
+    "grade": 8,
+    "title": "先化简再代入数值求和",
+    "peer_title": "交换加数位置时保留每一项的符号",
+    "destination": "读日气温曲线的峰谷差"
+  },
+  {
+    "topic": "math.bnu-eight-lower-sixty",
+    "peer": "math.bnu-eight-lower-split",
+    "cross": false,
+    "prerequisite": "math.bnu-eight-lower-split",
+    "unlocks": "math.bnu-eight-lower-sixty",
+    "reason": "将六十度角分别当作顶角和底角，利用等腰三角形两个底角相等，检查两种情况下其余两角的度数。",
+    "lookup": [
+      "math.bnu-eight-lower-sixty",
+      "math.bnu-eight-lower-split",
+      "chinese.identify-a-local-exception-that-limits-a-general-explanation"
+    ],
+    "grade": 8,
+    "title": "判定有一个六十度角的等腰三角形",
+    "peer_title": "对给定角的两种身份分类",
+    "destination": "读出通常关系、例外条件和例证各说什么"
+  },
+  {
+    "topic": "math.bnu-eight-lower-transversal",
+    "peer": "math.bnu-eight-lower-center-turn",
+    "cross": false,
+    "prerequisite": "math.bnu-eight-lower-center-turn",
+    "unlocks": "math.bnu-eight-lower-transversal",
+    "reason": "从中心将一端旋转半周，若另一端正好与它对应，就能说明中心将这条截线平分。",
+    "lookup": [
+      "math.bnu-eight-lower-transversal",
+      "math.bnu-eight-lower-center-turn",
+      "english.apply-clockwise-cardinal-order-with-a-labelled-start"
+    ],
+    "grade": 8,
+    "title": "过中心的截线被中心平分",
+    "peer_title": "绕两条对角线的交点旋转半周",
+    "destination": "在印有指向标的英文地图上按顺时针顺序核对方位"
+  },
+  {
+    "topic": "math.bnu-eight-lower-zero-test",
+    "peer": "math.separate-equation-solutions-from-feasible-answers",
+    "cross": false,
+    "prerequisite": "math.separate-equation-solutions-from-feasible-answers",
+    "unlocks": "math.bnu-eight-lower-zero-test",
+    "reason": "代入使分子等于零的候选值后还要回到原分母检查。分母为零的值必须排除，这和验分式方程的增根用的是同一条件。",
+    "lookup": [
+      "math.bnu-eight-lower-zero-test",
+      "math.separate-equation-solutions-from-feasible-answers",
+      "geography.separate-a-rail-lines-design-speed-from-a-whole-trip-average"
+    ],
+    "grade": 8,
+    "title": "同时检查分子为零和分母非零",
+    "peer_title": "先检验分式方程的根再核查实际条件",
+    "destination": "用线路长度和实际耗时区分高铁设计时速与行程平均速度"
+  },
+  {
+    "topic": "math.bnu-eight-upper-align",
+    "peer": "math.common-multiples-bounded",
+    "cross": false,
+    "prerequisite": "math.common-multiples-bounded",
+    "unlocks": "math.bnu-eight-upper-align",
+    "reason": "在两个系数绝对值的公倍数中选较小的一个，分别求出整条方程应乘的数，减少消元的计算量。",
+    "lookup": [
+      "math.bnu-eight-upper-align",
+      "math.common-multiples-bounded",
+      "chinese.calendar-example"
+    ],
+    "grade": 8,
+    "title": "用公倍数配齐消元系数",
+    "peer_title": "在给定范围内列全两个数的正公倍数",
+    "destination": "用历法中的天数核实说明材料的例子"
+  },
+  {
+    "topic": "math.bnu-eight-upper-choose",
+    "peer": "math.system-common-solution-verify-every-row",
+    "cross": false,
+    "prerequisite": "math.system-common-solution-verify-every-row",
+    "unlocks": "math.bnu-eight-upper-choose",
+    "reason": "列式时要让每个等式对应一项实际条件，消元后再将同一组数分别代回原式，两个条件都必须成立。",
+    "lookup": [
+      "math.bnu-eight-upper-choose",
+      "math.system-common-solution-verify-every-row",
+      "chinese.screen-candidates-by-required-conditions-without-treating-a-pass-as-proof"
+    ],
+    "grade": 8,
+    "title": "比较列式与消元的不同任务",
+    "peer_title": "逐式代入判定一组数是不是整个方程组的解",
+    "destination": "按必需条件筛选，并保留待查对象"
+  },
+  {
+    "topic": "math.bnu-eight-upper-identify",
+    "peer": "math.interpret-a-two-equation-system-as-the-intersection-of-graphs",
+    "cross": false,
+    "prerequisite": "math.interpret-a-two-equation-system-as-the-intersection-of-graphs",
+    "unlocks": "math.bnu-eight-upper-identify",
+    "reason": "先整理每个方程，确认两个未知量均只以一次项出现，再把方程对应的直线放在同一坐标系里考查公共解。",
+    "lookup": [
+      "math.bnu-eight-upper-identify",
+      "math.interpret-a-two-equation-system-as-the-intersection-of-graphs",
+      "physics.scalars-speed"
+    ],
+    "grade": 8,
+    "title": "整理后辨认两个一次未知量",
+    "peer_title": "用两条方程图线的交点坐标解释同一组解",
+    "destination": "用路程与时间求平均速度"
+  },
+  {
+    "topic": "math.bnu-eight-upper-isolate",
+    "peer": "math.system-common-solution-verify-every-row",
+    "cross": false,
+    "prerequisite": "math.system-common-solution-verify-every-row",
+    "unlocks": "math.bnu-eight-upper-isolate",
+    "reason": "从系数为一的项表示出一个未知量，代入另一式求值。最后仍要代回两式核对是否为共同解。",
+    "lookup": [
+      "math.bnu-eight-upper-isolate",
+      "math.system-common-solution-verify-every-row",
+      "chinese.screen-candidates-by-required-conditions-without-treating-a-pass-as-proof"
+    ],
+    "grade": 8,
+    "title": "从系数为一的项开始代入",
+    "peer_title": "逐式代入判定一组数是不是整个方程组的解",
+    "destination": "按必需条件筛选，并保留待查对象"
+  },
+  {
+    "topic": "math.bnu-eight-upper-method",
+    "peer": "math.system-common-solution-verify-every-row",
+    "cross": false,
+    "prerequisite": "math.system-common-solution-verify-every-row",
+    "unlocks": "math.bnu-eight-upper-method",
+    "reason": "比较两式系数后选择代入或加减，变换步骤可以不同，得到的数对都要同时满足两条原方程。",
+    "lookup": [
+      "math.bnu-eight-upper-method",
+      "math.system-common-solution-verify-every-row",
+      "chinese.screen-candidates-by-required-conditions-without-treating-a-pass-as-proof"
+    ],
+    "grade": 8,
+    "title": "根据系数特征选择省步解法",
+    "peer_title": "逐式代入判定一组数是不是整个方程组的解",
+    "destination": "按必需条件筛选，并保留待查对象"
+  },
+  {
+    "topic": "math.count-triangulations-by-the-unique-triangle-on-a-chosen-polygon-edge",
+    "peer": "math.jj4a-pa-polygon-sum",
+    "cross": false,
+    "prerequisite": "math.jj4a-pa-polygon-sum",
+    "unlocks": "math.count-triangulations-by-the-unique-triangle-on-a-chosen-polygon-edge",
+    "reason": "不同剖法得到的三角形个数相同，不能拿三角形个数当方案数。先固定一边，再按贴边三角形的第三个顶点分类。",
+    "lookup": [
+      "math.count-triangulations-by-the-unique-triangle-on-a-chosen-polygon-edge",
+      "math.jj4a-pa-polygon-sum",
+      "chinese.connect-a-riddle-narrators-forms-to-the-conditions-in-the-text"
+    ],
+    "grade": 8,
+    "title": "固定一条边，按贴着它的三角形分类清点凸多边形的不同剖法",
+    "peer_title": "由分成的三角形个数反求多边形边数",
+    "destination": "用形态和出现条件解开自述谜语"
+  },
+  {
+    "topic": "math.use-parentheses-and-operations-order-in-mixed-rational-expressions",
+    "peer": "math.simplify-mixed-power-expression-from-innermost-structure",
+    "cross": false,
+    "prerequisite": "math.simplify-mixed-power-expression-from-innermost-structure",
+    "unlocks": "math.use-parentheses-and-operations-order-in-mixed-rational-expressions",
+    "reason": "先按括号层次标出能先算的部分。处理完括号里的和差，才依次进行外层乘除和加减。",
+    "lookup": [
+      "math.use-parentheses-and-operations-order-in-mixed-rational-expressions",
+      "math.simplify-mixed-power-expression-from-innermost-structure",
+      "physics.jiaoke8-upper-micro"
+    ],
+    "grade": 8,
+    "title": "先化简括号中的和差，再做乘除与最后加减",
+    "peer_title": "按括号层级安排混合幂运算并给每一步选对法则",
+    "destination": "把显微镜两级放大合并成总倍率"
+  },
+  {
+    "topic": "math.allow-repeat-labels-when-simulating-a-within-batch-collision",
+    "peer": "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules",
+    "cross": false,
+    "prerequisite": "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules",
+    "unlocks": "math.allow-repeat-labels-when-simulating-a-within-batch-collision",
+    "reason": "如果不同物品带着相同标签，逐个物品抽取与先选标签的机会可能不同。模拟记录中要保留每次抽到的标签。",
+    "lookup": [
+      "math.allow-repeat-labels-when-simulating-a-within-batch-collision",
+      "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules",
+      "geography.gded8-upper-parks"
+    ],
+    "grade": 9,
+    "title": "模拟组内重号时保留重复标签",
+    "peer_title": "核对先等可能选容器与把物品混在一起抽的差别",
+    "destination": "从高新区分布图区分园区数与企业数"
+  },
+  {
+    "topic": "math.build-a-fair-random-assignment-by-rejecting-leftover-outcomes",
+    "peer": "math.compare-trial-protocols-before-selecting-the-more-likely-strategy",
+    "cross": false,
+    "prerequisite": "math.compare-trial-protocols-before-selecting-the-more-likely-strategy",
+    "unlocks": "math.build-a-fair-random-assignment-by-rejecting-leftover-outcomes",
+    "reason": "比较两种随机装置时先列出一次完整试验的所有等可能结果，再看分配给每个人的结果数是否相同。",
+    "lookup": [
+      "math.build-a-fair-random-assignment-by-rejecting-leftover-outcomes",
+      "math.compare-trial-protocols-before-selecting-the-more-likely-strategy",
+      "chemistry.atomic-number-protons"
+    ],
+    "grade": 9,
+    "title": "让随机装置等份分配给人数不能整除的情况",
+    "peer_title": "对照两种随机规则的完整试验后选择目标机会更大的一种",
+    "destination": "用质子数识别元素"
+  },
+  {
+    "topic": "math.check-overdetermined-right-triangle-measurements-against-an-independent-reconstructed-ratio",
+    "peer": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+    "cross": true,
+    "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+    "unlocks": "math.check-overdetermined-right-triangle-measurements-against-an-independent-reconstructed-ratio",
+    "reason": "用另一项实测距离检查由角度算出的长度时，先核对单位与读数，区分正常测量偏差和模型明显不合。",
+    "lookup": [
+      "math.check-overdetermined-right-triangle-measurements-against-an-independent-reconstructed-ratio",
+      "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error"
+    ],
+    "grade": 9,
+    "title": "用独立于已选输入的角或边检查直角模型是否自洽",
+    "peer_title": "区分测量误差、读数波动和可纠正的操作错误",
+    "destination": "区分测量误差、读数波动和可纠正的操作错误"
+  },
+  {
+    "topic": "math.count-overlap-of-rhombi-and-rectangles",
+    "peer": "math.classify-a-triangle-by-both-sides-and-angles",
+    "cross": false,
+    "prerequisite": "math.classify-a-triangle-by-both-sides-and-angles",
+    "unlocks": "math.count-overlap-of-rhombi-and-rectangles",
+    "reason": "一个三角形按角和按边各有一种分类。相同地，正方形同时符合矩形和菱形的定义，合计两类时只算一次。",
+    "lookup": [
+      "math.count-overlap-of-rhombi-and-rectangles",
+      "math.classify-a-triangle-by-both-sides-and-angles",
+      "physics.jiaoke8-upper-cloud"
+    ],
+    "grade": 9,
+    "title": "在矩形和菱形的交集中只数一次正方形",
+    "peer_title": "分别按边和角给同一个三角形分类",
+    "destination": "按分类标准区分云的高度与形态"
+  },
+  {
+    "topic": "math.derive-a-regular-hexagon-vertex-height-from-its-circumradius",
+    "peer": "math.grid-mixed-units",
+    "cross": false,
+    "prerequisite": "math.grid-mixed-units",
+    "unlocks": "math.derive-a-regular-hexagon-vertex-height-from-its-circumradius",
+    "reason": "先按坐标轴的刻度把外接圆半径换成图上长度，再利用正六边形的对称性检查各个顶点坐标。",
+    "lookup": [
+      "math.derive-a-regular-hexagon-vertex-height-from-its-circumradius",
+      "math.grid-mixed-units",
+      "chinese.information-table-summary"
+    ],
+    "grade": 9,
+    "title": "由外接圆半径推算正六边形顶点的坐标",
+    "peer_title": "按两轴各自的单位写出格点坐标",
+    "destination": "把表格证据转述成准确结论"
+  },
+  {
+    "topic": "math.determine-whether-given-right-triangle-data-fix-the-shape-and-scale",
+    "peer": "math.bnu-eight-lower-missing",
+    "cross": false,
+    "prerequisite": "math.bnu-eight-lower-missing",
+    "unlocks": "math.determine-whether-given-right-triangle-data-fix-the-shape-and-scale",
+    "reason": "只知道一些边和角时，要确认给定条件是否足以判定直角三角形全等，还要排除边长为零或无法构成三角形的情况。",
+    "lookup": [
+      "math.determine-whether-given-right-triangle-data-fix-the-shape-and-scale",
+      "math.bnu-eight-lower-missing",
+      "chinese.spot-a-missing-condition-before-using-a-written-clue"
+    ],
+    "grade": 9,
+    "title": "判断给定角边数据能否唯一确定非退化直角三角形",
+    "peer_title": "识别直角三角形全等判断中的歧义",
+    "destination": "发现摘抄的线索少了哪个限定条件"
+  },
+  {
+    "topic": "math.distinguish-a-rotor-pattern-period-from-a-marked-blade-period",
+    "peer": "physics.time-a-pendulum-by-counting-complete-returns-to-the-same-state",
+    "cross": true,
+    "prerequisite": "physics.time-a-pendulum-by-counting-complete-returns-to-the-same-state",
+    "unlocks": "math.distinguish-a-rotor-pattern-period-from-a-marked-blade-period",
+    "reason": "给一片叶片作记号。像观察摆回到同一位置且同向运动那样，检查被标记的对象是否真的回到初态。",
+    "lookup": [
+      "math.distinguish-a-rotor-pattern-period-from-a-marked-blade-period",
+      "physics.time-a-pendulum-by-counting-complete-returns-to-the-same-state"
+    ],
+    "grade": 9,
+    "title": "区分叶轮图案重合与指定叶片回到原位",
+    "peer_title": "用同一方向的返回事件数准摆的完整周期",
+    "destination": "用同一方向的返回事件数准摆的完整周期"
+  },
+  {
+    "topic": "math.distinguish-diagonal-and-midline-mirrors",
+    "peer": "math.bnu-eight-upper-mirror",
+    "cross": false,
+    "prerequisite": "math.bnu-eight-upper-mirror",
+    "unlocks": "math.distinguish-diagonal-and-midline-mirrors",
+    "reason": "把折痕当作候选对称轴，检查两组顶点的位置能否分别对应，排除只有一对点重合的折法。",
+    "lookup": [
+      "math.distinguish-diagonal-and-midline-mirrors",
+      "math.bnu-eight-upper-mirror",
+      "physics.jiaoke8-upper-mirror-distance"
+    ],
+    "grade": 9,
+    "title": "比较特殊四边形沿对角线和对边中点连线的折叠结果",
+    "peer_title": "用两组对应点检验对称轴",
+    "destination": "用物像等距关系求物与像之间的间隔"
+  },
+  {
+    "topic": "math.find-the-peak-of-a-discrete-route-load-by-balancing-the-two-stop-counts",
+    "peer": "math.solar-noon-midpoint-as-symmetric-daylight-model",
+    "cross": false,
+    "prerequisite": "math.solar-noon-midpoint-as-symmetric-daylight-model",
+    "unlocks": "math.find-the-peak-of-a-discrete-route-load-by-balancing-the-two-stop-counts",
+    "reason": "先找首末两站编号的中点，按对称性检查两侧候选。中点落在相邻站之间时，要比较这两站的结果再判断是否并列。",
+    "lookup": [
+      "math.find-the-peak-of-a-discrete-route-load-by-balancing-the-two-stop-counts",
+      "math.solar-noon-midpoint-as-symmetric-daylight-model",
+      "geography.earth-rotation-longitude-local-solar-noon"
+    ],
+    "grade": 9,
+    "title": "用配方或相邻差比较中间候选，并区分奇数站与偶数站的并列情况",
+    "peer_title": "用时间中点建立关于太阳正午的近似对称模型",
+    "destination": "用自转方向和经度解释地方太阳时先后"
+  },
+  {
+    "topic": "math.measure-how-a-fixed-change-alters-success-frequency-in-a-controlled-comparison",
+    "peer": "physics.check-the-one-changing-condition-before-attributing-a-shadow-length-difference",
+    "cross": true,
+    "prerequisite": "physics.check-the-one-changing-condition-before-attributing-a-shadow-length-difference",
+    "unlocks": "math.measure-how-a-fixed-change-alters-success-frequency-in-a-controlled-comparison",
+    "reason": "比较两种设置的试验频率时只改变待研究的条件，和比较两组影长记录一样，其他影响结果的条件应保持一致。",
+    "lookup": [
+      "math.measure-how-a-fixed-change-alters-success-frequency-in-a-controlled-comparison",
+      "physics.check-the-one-changing-condition-before-attributing-a-shadow-length-difference"
+    ],
+    "grade": 9,
+    "title": "按控制条件的试验比较两种设置的目标频率",
+    "peer_title": "对照影长记录时找出唯一变化的条件",
+    "destination": "对照影长记录时找出唯一变化的条件"
+  },
+  {
+    "topic": "math.minimize-equal-peak-cube-stacks-with-shared-witnesses",
+    "peer": "math.bnu-four-upper-layer-plan",
+    "cross": false,
+    "prerequisite": "math.bnu-four-upper-layer-plan",
+    "unlocks": "math.minimize-equal-peak-cube-stacks-with-shared-witnesses",
+    "reason": "逐层画出哪些位置必须有方块。行与列的最高要求若能落在同一位置，就不用为它们各堆一次。",
+    "lookup": [
+      "math.minimize-equal-peak-cube-stacks-with-shared-witnesses",
+      "math.bnu-four-upper-layer-plan",
+      "chinese.five-four-two-upper-specific-details"
+    ],
+    "grade": 9,
+    "title": "让同一高堆兼顾行峰和列峰以求最少方块数",
+    "peer_title": "用逐层格子图判断方块数量和支撑位置",
+    "destination": "给句子添上能从图里核对的样子"
+  },
+  {
+    "topic": "math.pep9b-old-lettering",
+    "peer": "math.compare-the-order-of-a-reflection-and-a-translation-in-a-pattern-recipe",
+    "cross": false,
+    "prerequisite": "math.compare-the-order-of-a-reflection-and-a-translation-in-a-pattern-recipe",
+    "unlocks": "math.pep9b-old-lettering",
+    "reason": "判断两个变换是否得到同一图案要跟踪指定顶点。检查位似时还须用其余顶点检验连线和距离比，不能只看外形。",
+    "lookup": [
+      "math.pep9b-old-lettering",
+      "math.compare-the-order-of-a-reflection-and-a-translation-in-a-pattern-recipe",
+      "physics.mirror-virtual-image"
+    ],
+    "grade": 9,
+    "title": "检查立体字前后轮廓的对应点是否共用位似中心",
+    "peer_title": "用一个明确的对应点验证图案变换次序是否可交换",
+    "destination": "用对称关系确定平面镜像"
+  },
+  {
+    "topic": "math.pep9b-old-minute",
+    "peer": "math.bnu-seven-upper-calculator",
+    "cross": false,
+    "prerequisite": "math.bnu-seven-upper-calculator",
+    "unlocks": "math.pep9b-old-minute",
+    "reason": "输入计算器前把角分除以六十再加到度数上，按半度等于三十分等简明关系复核输入值。",
+    "lookup": [
+      "math.pep9b-old-minute",
+      "math.bnu-seven-upper-calculator",
+      "chinese.advice-condition"
+    ],
+    "grade": 9,
+    "title": "把度分制的锐角正确输入十进制度数计算器",
+    "peer_title": "利用简算检查计算器输入",
+    "destination": "从条件词读出采纳意见的标准"
+  },
+  {
+    "topic": "math.pep9b-old-slider",
+    "peer": "math.bnu-eight-lower-vertical",
+    "cross": false,
+    "prerequisite": "math.bnu-eight-lower-vertical",
+    "unlocks": "math.pep9b-old-slider",
+    "reason": "固定横坐标时，点只能在同一条竖线上移动。比较改变参数前后的纵坐标，判断图上点向上还是向下。",
+    "lookup": [
+      "math.pep9b-old-slider",
+      "math.bnu-eight-lower-vertical",
+      "physics.suke8-lower-vertical"
+    ],
+    "grade": 9,
+    "title": "固定横坐标检验参数滑动时图上点的移动方向",
+    "peer_title": "根据纵坐标变化复原竖直平移",
+    "destination": "用悬线与物边的相对方向判断竖直"
+  },
+  {
+    "topic": "math.preserve-wire-length-while-reshaping-a-square-into-a-sector",
+    "peer": "math.pep6a-fence-opening",
+    "cross": false,
+    "prerequisite": "math.pep6a-fence-opening",
+    "unlocks": "math.preserve-wire-length-while-reshaping-a-square-into-a-sector",
+    "reason": "计算圆形围栏时要扣除开口，铁丝围扇形时也要先扣掉两段半径，剩下的长度才对应圆弧。",
+    "lookup": [
+      "math.preserve-wire-length-while-reshaping-a-square-into-a-sector",
+      "math.pep6a-fence-opening",
+      "civics.explain-whom-a-public-order-arrangement-protects"
+    ],
+    "grade": 9,
+    "title": "用铁丝总长守恒求改弯后扇形的弧长与面积",
+    "peer_title": "根据开口占用的弧长核算圆形围栏用料",
+    "destination": "解释公共场所的秩序安排保护了谁"
+  },
+  {
+    "topic": "math.prove-a-regular-polygon-remains-regular-when-its-side-midpoints-are-joined",
+    "peer": "math.check-regular-polygon-similarity-by-side-count",
+    "cross": false,
+    "prerequisite": "math.check-regular-polygon-similarity-by-side-count",
+    "unlocks": "math.prove-a-regular-polygon-remains-regular-when-its-side-midpoints-are-joined",
+    "reason": "正多边形的边中点顺次相连后，先核对边数与对应次序，再利用各中点到中心等距和相邻圆心角相等检验正则性。",
+    "lookup": [
+      "math.prove-a-regular-polygon-remains-regular-when-its-side-midpoints-are-joined",
+      "math.check-regular-polygon-similarity-by-side-count",
+      "chinese.explain-a-material-to-claim-connection-and-check-exceptions"
+    ],
+    "grade": 9,
+    "title": "从原边对应与到中心等距推断边中点图形的正则性",
+    "peer_title": "用边数限定正多边形相似的范围",
+    "destination": "说明论据如何支持结论，并检查例外和替代解释"
+  },
+  {
+    "topic": "math.recover-a-circular-arcs-radius-from-three-grid-points",
+    "peer": "math.bnu-eight-lower-bank",
+    "cross": false,
+    "prerequisite": "math.bnu-eight-lower-bank",
+    "unlocks": "math.recover-a-circular-arcs-radius-from-three-grid-points",
+    "reason": "所求圆心到三个格点距离相等，选两对点分别作中垂线，交点给出同时满足两组等距条件的位置。",
+    "lookup": [
+      "math.recover-a-circular-arcs-radius-from-three-grid-points",
+      "math.bnu-eight-lower-bank",
+      "geography.transport-terrain-response"
+    ],
+    "grade": 9,
+    "title": "用三个格点恢复残缺圆弧的圆心和半径",
+    "peer_title": "在河岸找与两地等距的位置",
+    "destination": "结合地形障碍解释交通工程的选址和作用"
+  },
+  {
+    "topic": "math.separate-center-angle-circumradius-and-apothem-in-a-regular-polygon",
+    "peer": "math.bnu-eight-lower-build",
+    "cross": false,
+    "prerequisite": "math.bnu-eight-lower-build",
+    "unlocks": "math.separate-center-angle-circumradius-and-apothem-in-a-regular-polygon",
+    "reason": "从正多边形中心向一条边的中点连线，利用等腰三角形的底边中垂线区分边心距、半边长和外接圆半径。",
+    "lookup": [
+      "math.separate-center-angle-circumradius-and-apothem-in-a-regular-polygon",
+      "math.bnu-eight-lower-build",
+      "chinese.shorten-a-technical-account-without-dropping-verifiable-conditions"
+    ],
+    "grade": 9,
+    "title": "从中心画向相邻顶点和边中点的三类辅助量并读正确长度",
+    "peer_title": "在底边中垂线上按高度取点",
+    "destination": "精简说明文字时保留可验证的条件和次序"
+  },
+  {
+    "topic": "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal",
+    "peer": "math.bnu-eight-lower-origin",
+    "cross": false,
+    "prerequisite": "math.bnu-eight-lower-origin",
+    "unlocks": "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal",
+    "reason": "关于原点对称的两点横、纵坐标分别互为相反数。由此核对底边全长和底边两侧三角形的高。",
+    "lookup": [
+      "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal",
+      "math.bnu-eight-lower-origin",
+      "physics.jiaoke8-upper-pinhole"
+    ],
+    "grade": 9,
+    "title": "以坐标轴上的对角线为底，求两对关于原点对称的点围成的面积",
+    "peer_title": "关于原点作中心对称图形",
+    "destination": "沿穿过针孔的光线判断成像方向"
+  },
+  {
+    "topic": "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points",
+    "peer": "math.express-a-wrapping-letter-shift-with-a-piecewise-rule",
+    "cross": false,
+    "prerequisite": "math.express-a-wrapping-letter-shift-with-a-piecewise-rule",
+    "unlocks": "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points",
+    "reason": "用字母或数字依次标出圆周点，移动越过最后一个编号就绕回开头。把首次回到起点的步数与总点数比较。",
+    "lookup": [
+      "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points",
+      "math.express-a-wrapping-letter-shift-with-a-piecewise-rule",
+      "english.fj6b-index-p78"
+    ],
+    "grade": 9,
+    "title": "用循环编号逐步追踪回到起点的时刻，检查是否一次访问全部圆周点",
+    "peer_title": "用字母编号表示循环移位并检查越界",
+    "destination": "用第二个字母排定查词顺序"
+  },
+  {
+    "topic": "math.use-repeated-simulation-runs-to-check-an-enumerated-probability",
+    "peer": "math.compare-forecast-probability-with-relative-occurrences-over-many-comparable-cases",
+    "cross": false,
+    "prerequisite": "math.compare-forecast-probability-with-relative-occurrences-over-many-comparable-cases",
+    "unlocks": "math.use-repeated-simulation-runs-to-check-an-enumerated-probability",
+    "reason": "把预报概率和多日结果比较时要统一事件和分母。复核模拟同样要说明每次试验怎样算成功、共做多少次及如何重现。",
+    "lookup": [
+      "math.use-repeated-simulation-runs-to-check-an-enumerated-probability",
+      "math.compare-forecast-probability-with-relative-occurrences-over-many-comparable-cases",
+      "geography.weather-climate"
+    ],
+    "grade": 9,
+    "title": "用可复现的重复模拟校核已经列举的理论概率",
+    "peer_title": "把同概率等级的天气预报与多日观测结果对照",
+    "destination": "区分短期天气和长期气候"
+  }
+]

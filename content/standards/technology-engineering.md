@@ -4,13 +4,32 @@
 
 | 依据与范围 | 知识点 | 基础题 | 迁移题 |
 | --- | ---: | ---: | ---: |
-| 2020 年修订版必修《技术与设计 1》，9 条编号内容要求和 1 项模块学业要求 | 9 | 13 | 13 |
+| 2020 年修订版必修《技术与设计 1》，9 条编号内容要求和 1 项模块学业要求 | 9 | 18 | 18 |
 | 2020 年修订版必修《技术与设计 2》，10 条编号内容要求和 1 项模块学业要求 | 12 | 21 | 19 |
-| 2020 年修订版选择性必修技术与工程系列，26 条编号内容要求和 3 项学业要求 | 30 | 30 | 30 |
-| 2025 年修订组解读明确列出的 10 项内容主题，待查正式原件编号、页码和模块归属 | 10 | 10 | 10 |
-| 合计 | 61 | 74 | 72 |
+| 2020 年修订版选择性必修技术与工程系列，26 条编号内容要求和 3 项学业要求 | 30 | 37 | 34 |
+| 2025 年修订组解读明确列出的 10 项内容主题，待查正式原件编号、页码和模块归属 | 10 | 13 | 13 |
+| 合计 | 61 | 89 | 84 |
 
-全科 61 个知识点有 157 道诊断题。电子控制与机器人两册各有 10 项同页练习，可从教材章节进入。电子控制练习依据输入、处理与输出判断控制过程，机器人练习通过传感读数和动作记录核对控制规则。两册补齐后，全科 38 个在库点已有同页基础和迁移题。 [两册逐页练习](../textbooks/technology-engineering-pep-electronic-and-robot-practice.md)
+全科 61 个在库知识点共有 173 道诊断题，每个点都能按同一教材页选到基础题和迁移题。上表按知识点原归属统计，2025 年修订组解读中的主题另列。课堂操作、制图和实际交付须另行观察。
+
+## R689 · 补充 8 组教材原页选练
+
+人教版《技术与设计1》和《电子控制技术》共增加 16 道原创选练题、8 条同科关联和 8 条跨科关联。国家平台仅标注高中年级，必修按高一、选择性必修按高二设置入口，实际开课以学校为准。两册的印刷页码加 7 即平台图序。
+
+| 册次 | 教材原页 | 核对内容 | 课标证据 |
+| --- | --- | --- | --- |
+| 必修 技术与设计1 | [第 3 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/10.jpg) | 把产品用途改写成可核查的任务 | [2020 年修订版内容要求（1）](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=19) |
+| 必修 技术与设计1 | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/18.jpg) | 比较照明维护与耗电变化 | [2020 年修订版内容要求（2）](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=19) |
+| 必修 技术与设计1 | [第 22 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/29.jpg) | 以机场周边生境改造为背景，比较工程前后及对照区记录 | 修订组解读主题，正式条款待核 |
+| 必修 技术与设计1 | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/71.jpg) | 从投射方向核对视图及共有尺寸 | [2020 年修订版内容要求（7）](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=20) |
+| 必修 技术与设计1 | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/126.jpg) | 核对平板轮廓、槽口与逐件公差 | [2020 年修订版内容要求（6）](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=20) |
+| 必修 技术与设计1 | [第 155 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/162.jpg) | 区分性能证据、图样来源和使用许可 | [2020 年修订版内容要求（9）](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=20) |
+| 选择性必修1 电子控制技术 | [第 55 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/62.jpg) | 由传感器重复性及偏差迁移到灌溉测量与样点代表性 | 修订组解读主题，正式条款待核 |
+| 选择性必修1 电子控制技术 | [第 87 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/94.jpg) | 按平台特点及题设的恢复、维修和供电要求选型 | 修订组解读主题，正式条款待核 |
+
+《电子控制技术》第 55 页说明传感器特性。根区取样、比较用水量和判断远端供水是高三知识点的原创迁移任务，可由高二教材入口查阅。第 87 页介绍微控制器平台，维修时限和功耗数据由题目给出。《技术与设计1》第 22 页的工程案例引出成效评价，练习使用自拟数据。以上三组保留课程修订组解读的主题登记，正式课标编号、页码与模块归属仍待核实。
+
+[人教版电子控制技术与机器人选练](../textbooks/technology-engineering-pep-electronic-and-robot-practice.md)另列两册原有的各 10 项活动。
 
 ## 2020 年修订版必修原页对照
 
@@ -29,9 +48,9 @@ PDF 页序比印刷页大 8。条款编号、印刷页码及逐题归属见机�
 | 技术与设计 2 | （8）至（10），16 页 | 控制方式、反馈与干扰、控制试验 |
 | 技术与设计 2 | 学业要求，18 页 | 以图样、样机与测试证据解释对系统的改善 |
 
-已有 5 个点可在国家中小学智慧教育平台按人教版《技术与设计 2》筛选。该书 2021 年 7 月第 1 版，ISBN 978-7-107-35822-7。原页定位为印刷第 9、13、19、99、104 页，其 PDF 页序比印刷页大 7。题目采用另写的场景和数据。[教材版权页](https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=3) · [教材目录](https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=6)
+首批 5 个点可在国家中小学智慧教育平台按人教版《技术与设计 2》筛选。该书 2021 年 7 月第 1 版，ISBN 978-7-107-35822-7。原页定位为印刷第 9、13、19、99、104 页，其 PDF 页序比印刷页大 7。题目采用另写的场景和数据。[教材版权页](https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=3) · [教材目录](https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf#page=6)
 
-人教版《技术与设计2》第一章已经按当前国家平台学生书逐页接入。15项活动涉及8个知识点，含6个原有点与2个新增点。学科合计61点、146道诊断题，40点有教材原页，其中8点能在同一页选到独立基础题、迁移题，余53点待配。同一活动从原小节名与具体目标各进入一次，统计只计一次。[第一章逐页练习索引](../textbooks/technology-engineering-pep-design-2.md)
+人教版《技术与设计2》第一章已经按当前国家平台学生书逐页接入。15项活动涉及8个知识点，含6个原有点与2个新增点。同一活动从原小节名与具体目标各进入一次，统计只计一次。[第一章逐页练习索引](../textbooks/technology-engineering-pep-design-2.md)
 
 ## 2020 年修订版选择性必修原页对照
 
@@ -39,9 +58,9 @@ PDF 页序比印刷页大 8。条款编号、印刷页码及逐题归属见机�
 
 | 模块 | 内容要求 | 模块学业要求 | 知识点与题目 |
 | --- | --- | --- | --- |
-| 工程设计基础 | （1）至（7），印刷第 27–28 页 | 第 30 页 | 10 点、20 题。[课标原页](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=35) · [人教版选择性必修 3 目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/6.jpg) |
-| 电子控制技术 | （1）至（10），印刷第 30–31 页 | 第 33 页 | 10 点、20 题。[课标原页](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=38) · [人教版选择性必修 1 目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/6.jpg) |
-| 机器人设计与制作 | （1）至（9），印刷第 34–35 页 | 第 36 页 | 10 点、20 题。[课标原页](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=42) · [人教版选择性必修 2 目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/6.jpg) |
+| 工程设计基础 | （1）至（7），印刷第 27–28 页 | 第 30 页 | 10 点。[课标原页](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=35) · [人教版选择性必修 3 目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f89ada7a-09df-4892-aaf4-37e016cf0192.t/zh-CN/1772437727055/transcode/image/6.jpg) |
+| 电子控制技术 | （1）至（10），印刷第 30–31 页 | 第 33 页 | 10 点。[课标原页](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=38) · [人教版选择性必修 1 目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/6.jpg) |
+| 机器人设计与制作 | （1）至（9），印刷第 34–35 页 | 第 36 页 | 10 点。[课标原页](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=42) · [人教版选择性必修 2 目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf362a15-46a3-47c4-8392-69f1059bc193.t/zh-CN/1772437731938/transcode/image/6.jpg) |
 
 30 个新知识点均能按对应的人教版册次与单元或章节筛选。定位源于目录与实际正文，三个版本的阅读器页序均比正文印刷页大 7。教材标注表示原页有相应方法，诊断题的场景、数据、波形图和解释由 Knowhow 独立编写。三册的建议筛选年级为高二，实际开课安排由学校确定。
 
