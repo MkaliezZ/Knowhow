@@ -4,7 +4,7 @@
 
 ## 本地运行
 
-最新进度见 [R679 九年级原图预核](../handoff/R679/README.md) 和 [R678 开发交接](../handoff/R678/README.md)。Windows Codex 接手可从仓库根目录读取交接包，内含 Windows 运行指引、验收基线和接手提示词。[R648 Windows 指引](../handoff/R648/README.md)
+最新进度见 [R679 九年级原图预核](../handoff/R679/README.md) 和 [R680 开发交接](../handoff/R680/README.md)。Windows Codex 接手可从仓库根目录读取交接包，内含 Windows 运行指引、验收基线和接手提示词。[R648 Windows 指引](../handoff/R648/README.md)
 
 安装 Rust 和 Cargo 后，在仓库根目录运行。首次构建需要下载锁定的依赖。
 

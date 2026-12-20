@@ -260579,6 +260579,576 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.judges-trim-denominator",
+      "title": "去掉最高分和最低分后重算平均分",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "去掉最高分和最低分后重算平均分",
+      "section": "去掉最高分和最低分后重算平均分",
+      "goal": "能根据评委评分比较全部得分和去掉最高、最低分后的平均数。",
+      "explanation": "先各删一次最高分与最低分，再用余下总分除以余下的个数。并列最高时也只删一次。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "冀教版数学（平台教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "根据评委评分比较全部得分和去掉最高、最低分后的平均数",
+          "chapter": "根据评委评分比较全部得分和去掉最高、最低分后的平均数 · 去掉最高分和最低分后重算平均分",
+          "location": "印刷第 5 页（国家平台第 10 图，本册原图）。根据评委评分比较全部得分和去掉最高、最低分后的平均数。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f7ccb251-568c-4fe5-8242-3f59766478b2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f7ccb251-568c-4fe5-8242-3f59766478b2.t/zh-CN/1787023651684/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.judges-trim-denominator.r680.basic",
+            "math.judges-trim-denominator.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.circle-line-clearance",
+      "title": "由垂距判断直线穿过圆周的次数",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "由垂距判断直线穿过圆周的次数",
+      "section": "由垂距判断直线穿过圆周的次数",
+      "goal": "能根据圆心到直线的距离与半径的大小关系判断直线和圆的位置关系。",
+      "explanation": "把圆心到直线的垂线段长度记作d。与半径r比较，d小于、等于、大于r分别对应两个、一个、零个交点。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "冀教版数学（平台教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "根据圆心到直线的距离与半径的大小关系判断直线和圆的位置关系",
+          "chapter": "根据圆心到直线的距离与半径的大小关系判断直线和圆的位置关系 · 由垂距判断直线穿过圆周的次数",
+          "location": "印刷第 6 页（国家平台第 10 图，本册原图）。根据圆心到直线的距离与半径的大小关系判断直线和圆的位置关系。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2a1bc249-b83e-4e51-919e-53e6d0e2be2e&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2a1bc249-b83e-4e51-919e-53e6d0e2be2e.t/zh-CN/1737863683556/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.circle-line-clearance.r680.basic",
+            "math.circle-line-clearance.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.map-pair-order",
+      "title": "保持两幅地图的对应线段比次序",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "保持两幅地图的对应线段比次序",
+      "section": "保持两幅地图的对应线段比次序",
+      "goal": "能比较两幅地图上对应线段的长度比。",
+      "explanation": "每幅地图内部的比例尺固定，两图的比例尺可以不同。比较同一段路在两图中的长度时，先统一单位，再固定两图的先后顺序。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版数学（平台教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "比较两幅地图上对应线段的长度比",
+          "chapter": "比较两幅地图上对应线段的长度比 · 保持两幅地图的对应线段比次序",
+          "location": "印刷第 2 页（国家平台第 11 图，本册原图）。比较两幅地图上对应线段的长度比。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=71a82bac-0c70-4d53-9e8f-22be536415f0&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/71a82bac-0c70-4d53-9e8f-22be536415f0.t/zh-CN/1787023656380/transcode/image/11.jpg",
+          "diagnostic_questions": [
+            "math.map-pair-order.r680.basic",
+            "math.map-pair-order.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.triangle-common-shift",
+      "title": "用一个顶点的位移校验整个三角形",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "用一个顶点的位移校验整个三角形",
+      "section": "用一个顶点的位移校验整个三角形",
+      "goal": "能按指定方向和距离平移三角形的三个顶点。",
+      "explanation": "从一个点的横纵坐标变化读出平移量，再将同样的两个变化量用于其余顶点。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版数学（平台教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "按指定方向和距离平移三角形的三个顶点",
+          "chapter": "按指定方向和距离平移三角形的三个顶点 · 用一个顶点的位移校验整个三角形",
+          "location": "印刷第 3 页（国家平台第 10 图，本册原图）。按指定方向和距离平移三角形的三个顶点。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a5dccbc8-37c5-4183-9180-2e833e37ccd1&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5dccbc8-37c5-4183-9180-2e833e37ccd1.t/zh-CN/1737863678529/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.triangle-common-shift.r680.basic",
+            "math.triangle-common-shift.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.angle-leg-switch",
+      "title": "切换参照锐角时重新认对边与邻边",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "切换参照锐角时重新认对边与邻边",
+      "section": "切换参照锐角时重新认对边与邻边",
+      "goal": "能对同一个锐角区分正弦和余弦所用的直角边。",
+      "explanation": "两个锐角共用斜边。换成另一个锐角时，原来的对边成为邻边，因此一个角的正弦等于另一个角的余弦。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北师大版数学（平台教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "对同一个锐角区分正弦和余弦所用的直角边",
+          "chapter": "对同一个锐角区分正弦和余弦所用的直角边 · 切换参照锐角时重新认对边与邻边",
+          "location": "印刷第 5 页（国家平台第 10 图，本册原图）。对同一个锐角区分正弦和余弦所用的直角边。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=fafe7c85-616a-4932-94d3-d6287b346e6b&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/fafe7c85-616a-4932-94d3-d6287b346e6b.t/zh-CN/1737863681213/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.angle-leg-switch.r680.basic",
+            "math.angle-leg-switch.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.radical-input-output",
+      "title": "分开检查被开方数和根式值的符号",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "分开检查被开方数和根式值的符号",
+      "section": "分开检查被开方数和根式值的符号",
+      "goal": "能从算术平方根的意义判断二次根式的被开方数和结果的符号。",
+      "explanation": "在实数范围内，算术平方根要求被开方数非负，所得的值也非负。根号外的负号要在开方后处理。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "华东师大版数学（平台教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "从算术平方根的意义判断二次根式的被开方数和结果的符号",
+          "chapter": "从算术平方根的意义判断二次根式的被开方数和结果的符号 · 分开检查被开方数和根式值的符号",
+          "location": "印刷第 2 页（国家平台第 11 图，本册原图）。从算术平方根的意义判断二次根式的被开方数和结果的符号。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f7531c8-7330-4e66-9634-e0a2c57ed74a&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5f7531c8-7330-4e66-9634-e0a2c57ed74a.t/zh-CN/1787023653198/transcode/image/11.jpg",
+          "diagnostic_questions": [
+            "math.radical-input-output.r680.basic",
+            "math.radical-input-output.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.price-cut-product",
+      "title": "同步调整降价后的单件利润和销量",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "同步调整降价后的单件利润和销量",
+      "section": "同步调整降价后的单件利润和销量",
+      "goal": "能用商品降价后的单件利润和销售量表示总利润并整理成二次函数。",
+      "explanation": "总利润等于单件利润乘销量。每降价一元，单件利润减少一元，销量按题设增加，两项都随降价额改变。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "华东师大版数学（平台教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "用商品降价后的单件利润和销售量表示总利润并整理成二次函数",
+          "chapter": "用商品降价后的单件利润和销售量表示总利润并整理成二次函数 · 同步调整降价后的单件利润和销量",
+          "location": "印刷第 3 页（国家平台第 10 图，本册原图）。用商品降价后的单件利润和销售量表示总利润并整理成二次函数。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=61d015f5-5998-45fa-b114-73aff2e0ed68&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/61d015f5-5998-45fa-b114-73aff2e0ed68.t/zh-CN/1772437532493/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.price-cut-product.r680.basic",
+            "math.price-cut-product.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.launch-height-terms",
+      "title": "从高度模型区分初始高度和二次项",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "从高度模型区分初始高度和二次项",
+      "section": "从高度模型区分初始高度和二次项",
+      "goal": "能从排球高度随时间变化的关系式中识别二次项和常数项。",
+      "explanation": "时间取零时，含时间的项都为零，常数项给出初始高度。整理式子时保留二次项系数的符号。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪科技版数学（平台教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "从排球高度随时间变化的关系式中识别二次项和常数项",
+          "chapter": "从排球高度随时间变化的关系式中识别二次项和常数项 · 从高度模型区分初始高度和二次项",
+          "location": "印刷第 3 页（国家平台第 10 图，本册原图）。从排球高度随时间变化的关系式中识别二次项和常数项。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5fa8b6e0-1828-40e8-8fe2-c54570d091aa&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5fa8b6e0-1828-40e8-8fe2-c54570d091aa.t/zh-CN/1787023654028/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.launch-height-terms.r680.basic",
+            "math.launch-height-terms.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.half-turn-midpoint",
+      "title": "用公共中点补全半转后的对应点",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "用公共中点补全半转后的对应点",
+      "section": "用公共中点补全半转后的对应点",
+      "goal": "能按作旋转图形的方法确定中心对称图形的对应点。",
+      "explanation": "绕中心转过180°后，原来的点与像点在中心的两侧且距离相等。每对对应点的中点必须相同。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪科技版数学（平台教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "按作旋转图形的方法确定中心对称图形的对应点",
+          "chapter": "按作旋转图形的方法确定中心对称图形的对应点 · 用公共中点补全半转后的对应点",
+          "location": "印刷第 5 页（国家平台第 10 图，本册原图）。按作旋转图形的方法确定中心对称图形的对应点。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cb01fcab-f57d-472f-aa22-e7d126dc4dda&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cb01fcab-f57d-472f-aa22-e7d126dc4dda.t/zh-CN/1688378267855/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.half-turn-midpoint.r680.basic",
+            "math.half-turn-midpoint.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.parabola-point-constraints",
+      "title": "用纵轴交点和成对输入确定抛物线系数",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "用纵轴交点和成对输入确定抛物线系数",
+      "section": "用纵轴交点和成对输入确定抛物线系数",
+      "goal": "能将抛物线经过的点代入一般式确定待定系数。",
+      "explanation": "横坐标为0的点直接给出常数项。横坐标互为相反数的两点代入后，相减能消去常数项和二次项。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "浙教版数学（平台教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "将抛物线经过的点代入一般式确定待定系数",
+          "chapter": "将抛物线经过的点代入一般式确定待定系数 · 用纵轴交点和成对输入确定抛物线系数",
+          "location": "印刷第 8 页（国家平台第 10 图，本册原图）。将抛物线经过的点代入一般式确定待定系数。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d1b3cecc-ba9f-4f84-aa97-a00135861540&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d1b3cecc-ba9f-4f84-aa97-a00135861540.t/zh-CN/1787023650083/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.parabola-point-constraints.r680.basic",
+            "math.parabola-point-constraints.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.altitude-thirty-ratio",
+      "title": "从等边三角形的高还原三十度角的边比",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "从等边三角形的高还原三十度角的边比",
+      "section": "从等边三角形的高还原三十度角的边比",
+      "goal": "能利用等边三角形的高推导三十度角的三角函数值。",
+      "explanation": "等边三角形的一条高平分底边和顶角。所得直角三角形中，30°角的对边是原边长的一半，邻边可用勾股定理求出。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "浙教版数学（平台教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "利用等边三角形的高推导三十度角的三角函数值",
+          "chapter": "利用等边三角形的高推导三十度角的三角函数值 · 从等边三角形的高还原三十度角的边比",
+          "location": "印刷第 7 页（国家平台第 10 图，本册原图）。利用等边三角形的高推导三十度角的三角函数值。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2abe914-2b4d-4e58-a5d2-e2e07db9ec2b&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f2abe914-2b4d-4e58-a5d2-e2e07db9ec2b.t/zh-CN/1737863695210/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.altitude-thirty-ratio.r680.basic",
+            "math.altitude-thirty-ratio.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.proportion-consistent-inversion",
+      "title": "用交叉乘积检验比例变形",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "用交叉乘积检验比例变形",
+      "section": "用交叉乘积检验比例变形",
+      "goal": "能从已知比例式判断变形后的等式是否成立。",
+      "explanation": "比例式两端同时取倒数或交换两个内项时，要核对新的分母非零，再检查交叉乘积是否仍然相等。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "湘教版数学（平台教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "从已知比例式判断变形后的等式是否成立",
+          "chapter": "从已知比例式判断变形后的等式是否成立 · 用交叉乘积检验比例变形",
+          "location": "印刷第 3 页（国家平台第 10 图，本册原图）。从已知比例式判断变形后的等式是否成立。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5a35ea46-f828-44f6-aafb-571cf9a81faa&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a35ea46-f828-44f6-aafb-571cf9a81faa.t/zh-CN/1787023650845/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.proportion-consistent-inversion.r680.basic",
+            "math.proportion-consistent-inversion.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.cutout-square-count",
+      "title": "从裁去的正方形个数确定面积二次项",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "从裁去的正方形个数确定面积二次项",
+      "section": "从裁去的正方形个数确定面积二次项",
+      "goal": "能从木板裁切后的面积关系中识别二次函数。",
+      "explanation": "每个边长为x的正方形面积为x²。互不重叠时按个数相加，从整板面积中扣除，保留减号。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "湘教版数学（平台教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "从木板裁切后的面积关系中识别二次函数",
+          "chapter": "从木板裁切后的面积关系中识别二次函数 · 从裁去的正方形个数确定面积二次项",
+          "location": "印刷第 3 页（国家平台第 10 图，本册原图）。从木板裁切后的面积关系中识别二次函数。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=72ac1a9f-f1ee-4a50-b83d-facd15b8088a&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/72ac1a9f-f1ee-4a50-b83d-facd15b8088a.t/zh-CN/1772437525793/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.cutout-square-count.r680.basic",
+            "math.cutout-square-count.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.wall-fence-equation",
+      "title": "沿墙围地时按实际用网的边列方程",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "沿墙围地时按实际用网的边列方程",
+      "section": "沿墙围地时按实际用网的边列方程",
+      "goal": "能将围栏面积问题中的长度关系写成一元二次方程。",
+      "explanation": "墙作一边时，围网只覆盖对边和两条垂墙边。设未知数前先标清哪些边重复出现，再用面积检查候选长度。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "苏科版数学（平台教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "将围栏面积问题中的长度关系写成一元二次方程",
+          "chapter": "将围栏面积问题中的长度关系写成一元二次方程 · 沿墙围地时按实际用网的边列方程",
+          "location": "印刷第 4 页（国家平台第 11 图，本册原图）。将围栏面积问题中的长度关系写成一元二次方程。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=bd633723-cfca-47c7-bea3-7496e1648a91&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/11.jpg",
+          "diagnostic_questions": [
+            "math.wall-fence-equation.r680.basic",
+            "math.wall-fence-equation.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.full-perimeter-area",
+      "title": "从围栏总周长中取出一组邻边的和",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "从围栏总周长中取出一组邻边的和",
+      "section": "从围栏总周长中取出一组邻边的和",
+      "goal": "能用固定周长表示矩形围栏的面积与一边长的关系。",
+      "explanation": "四边都围时，一长一宽之和等于总周长的一半。面积等于相邻两边长的乘积，两个长度都要大于零。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "苏科版数学（平台教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "用固定周长表示矩形围栏的面积与一边长的关系",
+          "chapter": "用固定周长表示矩形围栏的面积与一边长的关系 · 从围栏总周长中取出一组邻边的和",
+          "location": "印刷第 6 页（国家平台第 11 图，本册原图）。用固定周长表示矩形围栏的面积与一边长的关系。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33f1be2a-c063-4669-ba44-341c2b17a091&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f1be2a-c063-4669-ba44-341c2b17a091.t/zh-CN/1688378050463/transcode/image/11.jpg",
+          "diagnostic_questions": [
+            "math.full-perimeter-area.r680.basic",
+            "math.full-perimeter-area.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.equation-degree-cancellation",
+      "title": "先消去等式两边相同的二次项再判次数",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "先消去等式两边相同的二次项再判次数",
+      "section": "先消去等式两边相同的二次项再判次数",
+      "goal": "能整理矩形面积方程并比较各方程的次数。",
+      "explanation": "把等式化到右边为零的形式，合并同类项后检查最高次项。两边原来都含平方也可能化为一次方程。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版数学（平台教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "整理矩形面积方程并比较各方程的次数",
+          "chapter": "整理矩形面积方程并比较各方程的次数 · 先消去等式两边相同的二次项再判次数",
+          "location": "印刷第 3 页（国家平台第 10 图，本册原图）。整理矩形面积方程并比较各方程的次数。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5812b053-8927-4be0-a10c-124697c0f921&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5812b053-8927-4be0-a10c-124697c0f921.t/zh-CN/1787023654835/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.equation-degree-cancellation.r680.basic",
+            "math.equation-degree-cancellation.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.falling-table-window",
+      "title": "用落地时刻截取高度表的有效区间",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "用落地时刻截取高度表的有效区间",
+      "section": "用落地时刻截取高度表的有效区间",
+      "goal": "能结合下落高度表说明二次函数自变量的实际范围。",
+      "explanation": "从释放到首次落地，时间非负且高度非负。公式能算出的落地后数值不能当成本次下落的实际高度。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版数学（平台教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "结合下落高度表说明二次函数自变量的实际范围",
+          "chapter": "结合下落高度表说明二次函数自变量的实际范围 · 用落地时刻截取高度表的有效区间",
+          "location": "印刷第 5 页（国家平台第 10 图，本册原图）。结合下落高度表说明二次函数自变量的实际范围。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e9e556bb-62d6-4a3e-a5cb-71ff81c4d126&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e9e556bb-62d6-4a3e-a5cb-71ff81c4d126.t/zh-CN/1772437539789/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.falling-table-window.r680.basic",
+            "math.falling-table-window.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.ladder-rise-run",
+      "title": "用升高量和水平距离的比比较梯子的倾角",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "用升高量和水平距离的比比较梯子的倾角",
+      "section": "用升高量和水平距离的比比较梯子的倾角",
+      "goal": "能比较梯子倾斜程度与升高量和水平距离之比的关系。",
+      "explanation": "梯子与地面夹角的正切等于竖直高度除以水平距离。单位统一后，在锐角范围内，比值越大，梯子越陡。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁教版数学（五四学制，平台教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "比较梯子倾斜程度与升高量和水平距离之比的关系",
+          "chapter": "比较梯子倾斜程度与升高量和水平距离之比的关系 · 用升高量和水平距离的比比较梯子的倾角",
+          "location": "印刷第 3 页（国家平台第 10 图，本册原图）。比较梯子倾斜程度与升高量和水平距离之比的关系。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e44ca345-a4f5-48b7-b5c5-28e4e740afc0&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e44ca345-a4f5-48b7-b5c5-28e4e740afc0.t/zh-CN/1787020591347/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.ladder-rise-run.r680.basic",
+            "math.ladder-rise-run.r680.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.radius-boundary-test",
+      "title": "从直径还原边界距离再判断点的位置",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "从直径还原边界距离再判断点的位置",
+      "section": "从直径还原边界距离再判断点的位置",
+      "goal": "能通过点到圆心的距离与半径的比较判断点和圆的位置关系。",
+      "explanation": "从圆心到圆周的距离为半径。给出直径时先取一半，再比较点到圆心的距离。圆周上的点要单独判断。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁教版数学（五四学制，平台教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "通过点到圆心的距离与半径的比较判断点和圆的位置关系",
+          "chapter": "通过点到圆心的距离与半径的比较判断点和圆的位置关系 · 从直径还原边界距离再判断点的位置",
+          "location": "印刷第 3 页（国家平台第 10 图，本册原图）。通过点到圆心的距离与半径的比较判断点和圆的位置关系。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ecae8feb-5133-4e90-844a-99b0148e4e80&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ecae8feb-5133-4e90-844a-99b0148e4e80.t/zh-CN/1772437046786/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "math.radius-boundary-test.r680.basic",
+            "math.radius-boundary-test.r680.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -336895,6 +337465,234 @@
       "unlocks": "math.rhombus-diagonal-half-pair",
       "strength": "helpful",
       "reason": "辨认“各自平分”所指的两组线段。"
+    },
+    {
+      "prerequisite": "math.mean-and-outlier",
+      "unlocks": "math.judges-trim-denominator",
+      "strength": "helpful",
+      "reason": "用极端值对均值的影响解释计分规则。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.judges-trim-denominator",
+      "strength": "helpful",
+      "reason": "从规则中读出“各一次”限定的数量。"
+    },
+    {
+      "prerequisite": "math.classify-a-line-and-circle-by-the-number-of-common-points",
+      "unlocks": "math.circle-line-clearance",
+      "strength": "helpful",
+      "reason": "将交点个数与位置关系相互核对。"
+    },
+    {
+      "prerequisite": "chinese.spoken-summary-retain-terms",
+      "unlocks": "math.circle-line-clearance",
+      "strength": "helpful",
+      "reason": "识别距离描述中的垂直条件。"
+    },
+    {
+      "prerequisite": "math.map-graphic-scale-resize-with-drawing",
+      "unlocks": "math.map-pair-order",
+      "strength": "helpful",
+      "reason": "用地图缩放后的长度变化核对比例。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.map-pair-order",
+      "strength": "helpful",
+      "reason": "按图名和路段名称配对数据。"
+    },
+    {
+      "prerequisite": "math.translation-vector-grid",
+      "unlocks": "math.triangle-common-shift",
+      "strength": "helpful",
+      "reason": "把各点移动的方向与格数写成坐标变化。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.triangle-common-shift",
+      "strength": "helpful",
+      "reason": "逐一核对顶点和对应点的名称。"
+    },
+    {
+      "prerequisite": "math.read-the-sine-of-an-acute-angle-as-opposite-leg-over-hypotenuse",
+      "unlocks": "math.angle-leg-switch",
+      "strength": "helpful",
+      "reason": "从指定角的对边与斜边之比出发。"
+    },
+    {
+      "prerequisite": "chinese.paragraph-central-sentence",
+      "unlocks": "math.angle-leg-switch",
+      "strength": "helpful",
+      "reason": "先明确角的名称，再说明边的角色。"
+    },
+    {
+      "prerequisite": "math.principal-square-root",
+      "unlocks": "math.radical-input-output",
+      "strength": "helpful",
+      "reason": "区分求算术平方根和求平方方程的解。"
+    },
+    {
+      "prerequisite": "chinese.spoken-summary-retain-terms",
+      "unlocks": "math.radical-input-output",
+      "strength": "helpful",
+      "reason": "分辨符号所限定的范围。"
+    },
+    {
+      "prerequisite": "math.linear-profit-model-margin-based-on-cost",
+      "unlocks": "math.price-cut-product",
+      "strength": "helpful",
+      "reason": "从售价扣除成本算单件利润。"
+    },
+    {
+      "prerequisite": "chinese.spoken-summary-retain-terms",
+      "unlocks": "math.price-cut-product",
+      "strength": "helpful",
+      "reason": "区分每件减少的金额和总共增加的件数。"
+    },
+    {
+      "prerequisite": "math.recognize-a-quadratic-function-after-simplifying-the-output-rule",
+      "unlocks": "math.launch-height-terms",
+      "strength": "helpful",
+      "reason": "将表达式化成一般式识别最高次项。"
+    },
+    {
+      "prerequisite": "chinese.paragraph-central-sentence",
+      "unlocks": "math.launch-height-terms",
+      "strength": "helpful",
+      "reason": "用起算时刻解释初始高度。"
+    },
+    {
+      "prerequisite": "math.prove-that-a-line-through-a-half-turn-center-bisects-area",
+      "unlocks": "math.half-turn-midpoint",
+      "strength": "helpful",
+      "reason": "把半转后的区域对应落实到顶点。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.half-turn-midpoint",
+      "strength": "helpful",
+      "reason": "按相同顺序记录两组点的坐标。"
+    },
+    {
+      "prerequisite": "math.evaluate-algebraic-expression-with-signed-input",
+      "unlocks": "math.parabola-point-constraints",
+      "strength": "helpful",
+      "reason": "代入负数时保留平方的括号。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.parabola-point-constraints",
+      "strength": "helpful",
+      "reason": "按横纵坐标对应抄写每组条件。"
+    },
+    {
+      "prerequisite": "math.prove-equilateral-from-equal-angles-or-isosceles-with-one-sixty",
+      "unlocks": "math.altitude-thirty-ratio",
+      "strength": "helpful",
+      "reason": "从等边三角形三个角相等确定半角。"
+    },
+    {
+      "prerequisite": "chinese.paragraph-central-sentence",
+      "unlocks": "math.altitude-thirty-ratio",
+      "strength": "helpful",
+      "reason": "区分整条底边与一半底边。"
+    },
+    {
+      "prerequisite": "math.proportion-equal-ratios-find-missing-term",
+      "unlocks": "math.proportion-consistent-inversion",
+      "strength": "helpful",
+      "reason": "把两个相等的比写成乘积等式。"
+    },
+    {
+      "prerequisite": "chinese.spoken-summary-retain-terms",
+      "unlocks": "math.proportion-consistent-inversion",
+      "strength": "helpful",
+      "reason": "检查变形对两侧是否同时生效。"
+    },
+    {
+      "prerequisite": "math.recognize-a-quadratic-function-after-simplifying-the-output-rule",
+      "unlocks": "math.cutout-square-count",
+      "strength": "helpful",
+      "reason": "检查化简后是否仍有非零二次项。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.cutout-square-count",
+      "strength": "helpful",
+      "reason": "把每个角各裁一块还原成总块数。"
+    },
+    {
+      "prerequisite": "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule",
+      "unlocks": "math.wall-fence-equation",
+      "strength": "helpful",
+      "reason": "先用围网总长表示另一条边。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.wall-fence-equation",
+      "strength": "helpful",
+      "reason": "把沿墙和垂墙两种方向分开描述。"
+    },
+    {
+      "prerequisite": "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule",
+      "unlocks": "math.full-perimeter-area",
+      "strength": "helpful",
+      "reason": "用一个变量表示两条相邻边。"
+    },
+    {
+      "prerequisite": "chinese.spoken-summary-retain-terms",
+      "unlocks": "math.full-perimeter-area",
+      "strength": "helpful",
+      "reason": "区别四周都围和利用墙面的限制。"
+    },
+    {
+      "prerequisite": "math.recognize-a-quadratic-equation-after-collecting-terms",
+      "unlocks": "math.equation-degree-cancellation",
+      "strength": "helpful",
+      "reason": "按整理后的最高次项判断方程类型。"
+    },
+    {
+      "prerequisite": "chinese.spoken-summary-retain-terms",
+      "unlocks": "math.equation-degree-cancellation",
+      "strength": "helpful",
+      "reason": "分清原来的写法与整理后的结论。"
+    },
+    {
+      "prerequisite": "math.locate-peak-time-and-height-of-a-bounded-trajectory-model",
+      "unlocks": "math.falling-table-window",
+      "strength": "helpful",
+      "reason": "用实际时段限制高度模型。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.falling-table-window",
+      "strength": "helpful",
+      "reason": "把起点与终点同表中的时刻对齐。"
+    },
+    {
+      "prerequisite": "math.ratio-value-after-unit-conversion",
+      "unlocks": "math.ladder-rise-run",
+      "strength": "helpful",
+      "reason": "统一两个长度的单位再比较比值。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.ladder-rise-run",
+      "strength": "helpful",
+      "reason": "按竖直和水平两个方向整理数据。"
+    },
+    {
+      "prerequisite": "math.use-two-radii-to-recover-a-diameter",
+      "unlocks": "math.radius-boundary-test",
+      "strength": "helpful",
+      "reason": "用直径与半径的二倍关系确定比较标准。"
+    },
+    {
+      "prerequisite": "chinese.spoken-summary-retain-terms",
+      "unlocks": "math.radius-boundary-test",
+      "strength": "helpful",
+      "reason": "区分内部、边界和外部三个位置词。"
     }
   ],
   "questions": [
@@ -822192,6 +822990,802 @@
       "correct": 1,
       "hint": "找出同在一条对角线上的两段。",
       "feedback": "AO与OC相等，BO与OD相等，两条对角线互相垂直但未必等长。"
+    },
+    {
+      "id": "math.judges-trim-denominator.r680.basic",
+      "topic": "math.judges-trim-denominator",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "五位评委打出6、8、8、8、10分。全部取平均与去掉一个最高分、一个最低分再取平均，结果如何？",
+      "options": [
+        "都是8分",
+        "先8分，后4.8分",
+        "先8分，后6分"
+      ],
+      "correct": 0,
+      "hint": "第二次还剩几位评委的分数？",
+      "feedback": "全部40分除以5，余下24分除以3，结果相同。"
+    },
+    {
+      "id": "math.judges-trim-denominator.r680.transfer",
+      "topic": "math.judges-trim-denominator",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "六个评分为5、7、8、9、10、10。去掉一个最高分、一个最低分，余下平均分是多少？",
+      "options": [
+        "8分",
+        "8.5分",
+        "9.25分"
+      ],
+      "correct": 1,
+      "hint": "并列最高的10分只去掉一个。",
+      "feedback": "保留7、8、9、10，合计34分，除以4得8.5分。"
+    },
+    {
+      "id": "math.circle-line-clearance.r680.basic",
+      "topic": "math.circle-line-clearance",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "圆半径为5，圆心到直线的距离为4。直线与圆周有几个交点？",
+      "options": [
+        "2个",
+        "1个",
+        "0个"
+      ],
+      "correct": 0,
+      "hint": "比较垂距与半径。",
+      "feedback": "垂距小于半径，直线穿过圆内部，与圆周有两个交点。"
+    },
+    {
+      "id": "math.circle-line-clearance.r680.transfer",
+      "topic": "math.circle-line-clearance",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一条无限长直路的中心线距圆形场地中心12米。场地保持圆心不变，半径从10米扩大到12米。中心线和场地边界怎样变化？",
+      "options": [
+        "从相离到相切",
+        "从相离到相交",
+        "从相交到相切"
+      ],
+      "correct": 0,
+      "hint": "变化的是半径。",
+      "feedback": "起初垂距大于半径，扩建后两者相等，恰有一个公共点。"
+    },
+    {
+      "id": "math.map-pair-order.r680.basic",
+      "topic": "math.map-pair-order",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "同一段路在甲图长6厘米，在乙图长4厘米。另一段路在甲图长9厘米，在乙图长多少？两图内部比例尺各自固定。",
+      "options": [
+        "6厘米",
+        "13.5厘米",
+        "7厘米"
+      ],
+      "correct": 0,
+      "hint": "两段路的甲图长度与乙图长度之比相等。",
+      "feedback": "甲比乙为3比2，9×2÷3＝6。"
+    },
+    {
+      "id": "math.map-pair-order.r680.transfer",
+      "topic": "math.map-pair-order",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲图上AB长45毫米，乙图上AB长3厘米。乙图上CD长8厘米，按同样的缩放关系，甲图上CD长多少厘米？",
+      "options": [
+        "16/3厘米",
+        "12厘米",
+        "120厘米"
+      ],
+      "correct": 1,
+      "hint": "先将45毫米换成厘米，再看要求哪幅图。",
+      "feedback": "甲图长度是乙图的4.5÷3＝1.5倍，故为12厘米。"
+    },
+    {
+      "id": "math.triangle-common-shift.r680.basic",
+      "topic": "math.triangle-common-shift",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "三角形向右平移3格、向下平移2格。每格1个单位，顶点B(−1，4)移到哪里？",
+      "options": [
+        "(2，2)",
+        "(2，6)",
+        "(−4，2)"
+      ],
+      "correct": 0,
+      "hint": "向右增大横坐标，向下减小纵坐标。",
+      "feedback": "横坐标−1＋3＝2，纵坐标4−2＝2。"
+    },
+    {
+      "id": "math.triangle-common-shift.r680.transfer",
+      "topic": "math.triangle-common-shift",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "平移使A(1，−1)移到(−1，2)。B(3，0)、C(0，4)应分别移到哪里？",
+      "options": [
+        "(1，3)、(−2，7)",
+        "(5，−3)、(2，1)",
+        "(1，3)、(2，7)"
+      ],
+      "correct": 0,
+      "hint": "先由A求出两个坐标的改变量。",
+      "feedback": "每个点都向左移2、向上移3，不能只改变一个顶点的方向。"
+    },
+    {
+      "id": "math.angle-leg-switch.r680.basic",
+      "topic": "math.angle-leg-switch",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "直角三角形ABC中，∠C＝90°，AC＝4，BC＝3，AB＝5。sin A和cos A依次是多少？",
+      "options": [
+        "3/4、4/3",
+        "4/5、3/5",
+        "3/5、4/5"
+      ],
+      "correct": 2,
+      "hint": "两式的分母都是斜边长。",
+      "feedback": "对∠A而言，BC是对边，AC是邻边。"
+    },
+    {
+      "id": "math.angle-leg-switch.r680.transfer",
+      "topic": "math.angle-leg-switch",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "坡面与水平面的夹角为α，坡面与竖直方向的锐角为β。已知sin α＝5/13，cos β是多少？",
+      "options": [
+        "5/13",
+        "12/13",
+        "5/12"
+      ],
+      "correct": 0,
+      "hint": "坡面、水平线和竖直线围成直角三角形。",
+      "feedback": "竖直边既是α的对边，也是β的邻边，斜边相同。"
+    },
+    {
+      "id": "math.radical-input-output.r680.basic",
+      "topic": "math.radical-input-output",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "在实数范围内，√(x−4)有意义的条件是什么？",
+      "options": [
+        "x≥4",
+        "x＞4",
+        "x≤4"
+      ],
+      "correct": 0,
+      "hint": "零有算术平方根。",
+      "feedback": "x−4≥0，等号成立时根式值是0。"
+    },
+    {
+      "id": "math.radical-input-output.r680.transfer",
+      "topic": "math.radical-input-output",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "某同学说“根式前面有负号，所以−√(9−x)在x＝5时无意义”。怎样判断？",
+      "options": [
+        "有意义，值为−2",
+        "有意义，值为2",
+        "无意义，因为−4不能开平方"
+      ],
+      "correct": 0,
+      "hint": "先看根号内的数。",
+      "feedback": "9−5＝4，算术平方根是2，外面的负号使结果为−2。"
+    },
+    {
+      "id": "math.price-cut-product.r680.basic",
+      "topic": "math.price-cut-product",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "每件原赚8元，每天卖30件。每件降价x元后每天多卖2x件，成本不变。日利润是多少元？",
+      "options": [
+        "8(30＋2x)",
+        "(8−x)30",
+        "(8−x)(30＋2x)"
+      ],
+      "correct": 2,
+      "hint": "写出降价后每件赚多少。",
+      "feedback": "每件赚8−x元，每天销售30＋2x件，两者相乘。"
+    },
+    {
+      "id": "math.price-cut-product.r680.transfer",
+      "topic": "math.price-cut-product",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "每件售价25元、成本15元，原来每天卖40件。每降1元每天多卖5件。降x元后日利润展开为哪一式？",
+      "options": [
+        "−5x²＋85x＋1000",
+        "−5x²＋10x＋400",
+        "5x²＋10x＋400"
+      ],
+      "correct": 1,
+      "hint": "先求降价前的单件利润。",
+      "feedback": "(10−x)(40＋5x)展开后一次项为50x−40x，二次项为−5x²。"
+    },
+    {
+      "id": "math.launch-height-terms.r680.basic",
+      "topic": "math.launch-height-terms",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "排球高度h＝−5t²＋8t＋2，t为击球后秒数，h的单位为米。二次项和击球时高度分别是什么？",
+      "options": [
+        "−5t²，2米",
+        "8t，2米",
+        "5t²，8米"
+      ],
+      "correct": 0,
+      "hint": "将t＝0代入，再找含t²的项。",
+      "feedback": "二次项带负号，击球时只有常数项留下。"
+    },
+    {
+      "id": "math.launch-height-terms.r680.transfer",
+      "topic": "math.launch-height-terms",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "球离手后高度为h＝1.5＋t(12−5t)。同学把12当成离手高度。怎样更正？",
+      "options": [
+        "离手高度为12米，二次项系数为−5",
+        "离手高度为1.5米，二次项系数为−5",
+        "离手高度为1.5米，二次项系数为5"
+      ],
+      "correct": 1,
+      "hint": "乘开括号再检查t＝0。",
+      "feedback": "h＝−5t²＋12t＋1.5，12是一次项系数。"
+    },
+    {
+      "id": "math.half-turn-midpoint.r680.basic",
+      "topic": "math.half-turn-midpoint",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "点P(2，1)绕O(0，0)旋转180°得到哪个点？",
+      "options": [
+        "(2，−1)",
+        "(−2，1)",
+        "(−2，−1)"
+      ],
+      "correct": 2,
+      "hint": "O平分连接两点的线段。",
+      "feedback": "横纵两个方向都要反向且距离保持不变。"
+    },
+    {
+      "id": "math.half-turn-midpoint.r680.transfer",
+      "topic": "math.half-turn-midpoint",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "图案中A(1，2)与A′(5，4)关于同一中心对称。B(4，1)对应的B′在哪里？",
+      "options": [
+        "(−4，−1)",
+        "(5，2)",
+        "(2，5)"
+      ],
+      "correct": 2,
+      "hint": "先求A和A′的中点。",
+      "feedback": "中心为(3，3)，B在中心右1下2，B′就在左1上2。"
+    },
+    {
+      "id": "math.parabola-point-constraints.r680.basic",
+      "topic": "math.parabola-point-constraints",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "抛物线y＝2x²＋bx＋c经过(0，3)和(1，7)。b、c依次是多少？",
+      "options": [
+        "2、3",
+        "5、3",
+        "3、2"
+      ],
+      "correct": 0,
+      "hint": "先代入横坐标为0的点。",
+      "feedback": "c＝3，再由2＋b＋3＝7得b＝2。"
+    },
+    {
+      "id": "math.parabola-point-constraints.r680.transfer",
+      "topic": "math.parabola-point-constraints",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "抛物线y＝ax²＋bx＋c经过(2，13)和(−2，5)。不求a和c，怎样确定b？",
+      "options": [
+        "两式相加得4b＝18，b＝4.5",
+        "两式相减得4b＝8，b＝2",
+        "两式相减得2b＝8，b＝4"
+      ],
+      "correct": 1,
+      "hint": "代入2与−2后，哪两项相同？",
+      "feedback": "两个一次项分别是2b和−2b，相减为4b，对应纵坐标差为8。"
+    },
+    {
+      "id": "math.altitude-thirty-ratio.r680.basic",
+      "topic": "math.altitude-thirty-ratio",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "等边三角形ABC边长为8，AD是BC边上的高。sin∠BAD等于哪一个比？",
+      "options": [
+        "AD/AB＝4√3/8",
+        "BD/AB＝4/8",
+        "BD/AD＝4/(4√3)"
+      ],
+      "correct": 1,
+      "hint": "在直角三角形ABD里找∠BAD的对边。",
+      "feedback": "∠BAD＝30°，对边BD是底边的一半，斜边为AB。",
+      "figure": {
+        "width": 360,
+        "height": 190,
+        "caption": "等边三角形ABC，D在BC上，AD垂直BC，边长为8。",
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              180,
+              25
+            ],
+            "to": [
+              100,
+              164
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              25
+            ],
+            "to": [
+              260,
+              164
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              100,
+              164
+            ],
+            "to": [
+              260,
+              164
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              25
+            ],
+            "to": [
+              180,
+              164
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              154
+            ],
+            "to": [
+              190,
+              154
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              190,
+              154
+            ],
+            "to": [
+              190,
+              164
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              175,
+              18
+            ],
+            "text": "A"
+          },
+          {
+            "type": "label",
+            "at": [
+              83,
+              170
+            ],
+            "text": "B"
+          },
+          {
+            "type": "label",
+            "at": [
+              267,
+              170
+            ],
+            "text": "C"
+          },
+          {
+            "type": "label",
+            "at": [
+              175,
+              183
+            ],
+            "text": "D"
+          },
+          {
+            "type": "label",
+            "at": [
+              109,
+              91
+            ],
+            "text": "8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math.altitude-thirty-ratio.r680.transfer",
+      "topic": "math.altitude-thirty-ratio",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "等边三角形边长改为12，仍从顶点向底边作高。怎样用高求cos 30°？",
+      "options": [
+        "高为6√3，除以12得√3/2",
+        "高为6√3，用6除以高得√3/3",
+        "高为6，除以12得1/2"
+      ],
+      "correct": 0,
+      "hint": "用边长的平方减去半条底边长的平方。",
+      "feedback": "高的平方为144−36＝108，高是30°角的邻边，斜边长12。",
+      "figure": {
+        "width": 360,
+        "height": 190,
+        "caption": "等边三角形ABC，D在BC上，AD垂直BC，边长为12。",
+        "marks": [
+          {
+            "type": "line",
+            "from": [
+              180,
+              25
+            ],
+            "to": [
+              100,
+              164
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              25
+            ],
+            "to": [
+              260,
+              164
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              100,
+              164
+            ],
+            "to": [
+              260,
+              164
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              25
+            ],
+            "to": [
+              180,
+              164
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              180,
+              154
+            ],
+            "to": [
+              190,
+              154
+            ]
+          },
+          {
+            "type": "line",
+            "from": [
+              190,
+              154
+            ],
+            "to": [
+              190,
+              164
+            ]
+          },
+          {
+            "type": "label",
+            "at": [
+              175,
+              18
+            ],
+            "text": "A"
+          },
+          {
+            "type": "label",
+            "at": [
+              83,
+              170
+            ],
+            "text": "B"
+          },
+          {
+            "type": "label",
+            "at": [
+              267,
+              170
+            ],
+            "text": "C"
+          },
+          {
+            "type": "label",
+            "at": [
+              175,
+              183
+            ],
+            "text": "D"
+          },
+          {
+            "type": "label",
+            "at": [
+              109,
+              91
+            ],
+            "text": "12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math.proportion-consistent-inversion.r680.basic",
+      "topic": "math.proportion-consistent-inversion",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "正数a、b、c、d满足a/b＝c/d。哪个乘积等式一定成立？",
+      "options": [
+        "ab＝cd",
+        "ac＝bd",
+        "ad＝bc"
+      ],
+      "correct": 2,
+      "hint": "用两个分母的乘积乘等式两边。",
+      "feedback": "左边化成ad，右边化成bc。"
+    },
+    {
+      "id": "math.proportion-consistent-inversion.r680.transfer",
+      "topic": "math.proportion-consistent-inversion",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "红、蓝两幅图的长宽比分别是x/y和6/5，且两比相等。哪种改写一定正确？",
+      "options": [
+        "x/6＝y/5",
+        "x/5＝y/6",
+        "y/x＝6/5"
+      ],
+      "correct": 0,
+      "hint": "原式等价于5x＝6y。",
+      "feedback": "x/6＝y/5的交叉乘积仍是5x与6y，其余两式都交换了比例的一侧。"
+    },
+    {
+      "id": "math.cutout-square-count.r680.basic",
+      "topic": "math.cutout-square-count",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一块长20厘米、宽12厘米的木板，四角各裁掉一个边长为x厘米的小正方形，0＜x＜6。剩余面积是多少平方厘米？",
+      "options": [
+        "240−4x",
+        "240−4x²",
+        "240−(4x)²"
+      ],
+      "correct": 1,
+      "hint": "先算一块的面积。",
+      "feedback": "四块共4x²平方厘米，整板面积为240平方厘米。"
+    },
+    {
+      "id": "math.cutout-square-count.r680.transfer",
+      "topic": "math.cutout-square-count",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一块面积为300平方厘米的板上挖去三个互不重叠、边长为2x厘米的正方形。剩余面积关于x的二次项是什么？",
+      "options": [
+        "−36x²",
+        "−6x²",
+        "−12x²"
+      ],
+      "correct": 2,
+      "hint": "先将2x整体平方。",
+      "feedback": "每块面积4x²，三块共12x²，挖去用负号。"
+    },
+    {
+      "id": "math.wall-fence-equation.r680.basic",
+      "topic": "math.wall-fence-equation",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "用20米网靠直墙围成矩形，墙足够长。垂墙边长x米，面积为48平方米。方程是哪一个？",
+      "options": [
+        "x(20−2x)＝48",
+        "x(20−x)＝48",
+        "x(10−x)＝48"
+      ],
+      "correct": 0,
+      "hint": "两条垂墙边都需要网。",
+      "feedback": "两条垂墙边共用2x米，余下20−2x米为平行墙的网长。"
+    },
+    {
+      "id": "math.wall-fence-equation.r680.transfer",
+      "topic": "math.wall-fence-equation",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "用24米网沿墙围成矩形，中间再加一道垂墙的网把它分成两栏。垂墙边长4米能否围出总面积48平方米？",
+      "options": [
+        "能，平行墙的网长12米",
+        "不能，平行墙的网长8米",
+        "不能，平行墙的网长16米"
+      ],
+      "correct": 0,
+      "hint": "隔栏也用同一批网。",
+      "feedback": "三段垂墙网共12米，余下12米，矩形面积4×12＝48平方米。"
+    },
+    {
+      "id": "math.full-perimeter-area.r680.basic",
+      "topic": "math.full-perimeter-area",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "16米围栏全部用来围矩形四边。一边长x米，面积S是多少平方米？",
+      "options": [
+        "S＝x(16−2x)",
+        "S＝x(8−x)",
+        "S＝x(16−x)"
+      ],
+      "correct": 1,
+      "hint": "周长包含两组长和宽。",
+      "feedback": "邻边之和为8米，另一边长8−x米。"
+    },
+    {
+      "id": "math.full-perimeter-area.r680.transfer",
+      "topic": "math.full-perimeter-area",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "四边围成的矩形用网总长从16米增加到22米，一边仍为x米，0＜x＜8。面积增加多少平方米？",
+      "options": [
+        "9",
+        "6x",
+        "3x"
+      ],
+      "correct": 2,
+      "hint": "比较两次的半周长。",
+      "feedback": "另一边从8−x增加到11−x，增加3米，面积增加3x平方米。"
+    },
+    {
+      "id": "math.equation-degree-cancellation.r680.basic",
+      "topic": "math.equation-degree-cancellation",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "矩形面积满足x(x＋3)＝28。移项展开后得到什么方程？",
+      "options": [
+        "x²＋3x−28＝0，是二次方程",
+        "x²＋3−28＝0，是二次方程",
+        "4x−28＝0，是一次方程"
+      ],
+      "correct": 0,
+      "hint": "括号里的两项都乘x。",
+      "feedback": "展开得x²＋3x，移项后仍有二次项。"
+    },
+    {
+      "id": "math.equation-degree-cancellation.r680.transfer",
+      "topic": "math.equation-degree-cancellation",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两块地的面积关系给出(x＋2)(x＋3)＝x²＋26。整理后是什么方程？",
+      "options": [
+        "5x−26＝0",
+        "2x²＋5x−20＝0",
+        "5x−20＝0"
+      ],
+      "correct": 2,
+      "hint": "先把左边展开，再消去相同项。",
+      "feedback": "左边为x²＋5x＋6，消去两侧的x²后只剩一次项和常数项。"
+    },
+    {
+      "id": "math.falling-table-window.r680.basic",
+      "topic": "math.falling-table-window",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "下落记录中，时刻0、1、2、3秒对应高度45、40、25、0米。物体首次落地即停止记录。适用时间范围是什么？",
+      "options": [
+        "0≤t≤45",
+        "0＜t＜3",
+        "0≤t≤3"
+      ],
+      "correct": 2,
+      "hint": "查看哪一列高度为零。",
+      "feedback": "起始时刻和刚落地时刻都有记录，故两端都包括。"
+    },
+    {
+      "id": "math.falling-table-window.r680.transfer",
+      "topic": "math.falling-table-window",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "另一次下落满足h＝80−5t²，落地即结束。表格自动填出第5秒高度为−45米，怎样处理？",
+      "options": [
+        "第4秒已落地，删去第5秒的记录",
+        "把−45改为45米",
+        "第5秒仍在下落，保留−45米"
+      ],
+      "correct": 0,
+      "hint": "先找高度为零的非负时刻。",
+      "feedback": "t＝4时高度为零。第5秒超出模型的适用时段。"
+    },
+    {
+      "id": "math.ladder-rise-run.r680.basic",
+      "topic": "math.ladder-rise-run",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "梯脚距墙3米，梯顶离地4米。梯子与水平地面夹角的正切是多少？",
+      "options": [
+        "4/5",
+        "4/3",
+        "3/4"
+      ],
+      "correct": 1,
+      "hint": "分母是水平距离。",
+      "feedback": "对边为4米，邻边为3米，斜边不参与这个比。"
+    },
+    {
+      "id": "math.ladder-rise-run.r680.transfer",
+      "topic": "math.ladder-rise-run",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲梯升高240厘米、水平跨距2米，乙梯升高3米、水平跨距2.5米。哪架更陡？",
+      "options": [
+        "甲梯更陡",
+        "乙梯更陡",
+        "一样陡"
+      ],
+      "correct": 2,
+      "hint": "把240厘米换成米再取比。",
+      "feedback": "2.4÷2＝1.2，3÷2.5＝1.2，两梯的倾角相同。"
+    },
+    {
+      "id": "math.radius-boundary-test.r680.basic",
+      "topic": "math.radius-boundary-test",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "圆的直径为14厘米，点P距圆心8厘米。P在哪里？",
+      "options": [
+        "圆外",
+        "圆内",
+        "圆上"
+      ],
+      "correct": 0,
+      "hint": "要与半径比较。",
+      "feedback": "半径7厘米，8＞7，点在圆外。"
+    },
+    {
+      "id": "math.radius-boundary-test.r680.transfer",
+      "topic": "math.radius-boundary-test",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "圆形区域直径从12米扩大到18米，圆心不变。距圆心9米的标记位置如何变化？",
+      "options": [
+        "从圆外变到圆上",
+        "从圆外变到圆内",
+        "从圆上变到圆内"
+      ],
+      "correct": 0,
+      "hint": "分别求出原半径和新半径。",
+      "feedback": "9大于原半径6，等于新半径9，因此标记恰在新边界上。"
     }
   ]
 }
