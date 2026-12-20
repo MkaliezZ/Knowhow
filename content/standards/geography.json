@@ -5566,7 +5566,7 @@
   "moe-senior-geography-2025": [
     {
       "section": "高中必修 · 地理1 · 1.1",
-      "outcome": "读天体系统和观测材料，说明地球的宇宙位置、表面环境条件，以及太阳辐射和活动的影响。",
+      "outcome": "读天体系统和观测材料，说明地球的宇宙位置、表面环境条件，以及太阳辐射和活动的影响。用层级图比较地月系、太阳系和银河系的包含关系。对照星云、流星和彗星图识别不同天体或天文现象。用示意图和分布图区分太阳辐射的能量传递与空间差异。由示意图识别太阳辐射影响地表和人类活动的不同途径。按空间尺度将地球所在的天体系统与右侧图像配对。对照太阳大气结构图和地表太阳辐射分布图区分两种图示的对象。",
       "questions": [
         "geography.celestial-systems-scale-and-orbital-evidence.q1",
         "geography.celestial-systems-scale-and-orbital-evidence.q2",
@@ -5592,7 +5592,19 @@
         "geography.pep-g1-solar-enduse.pep-required-one-r358-p9-basic",
         "geography.pep-g1-solar-enduse.pep-required-one-r358-p9-transfer",
         "geography.pep-g1-glossary-sky.pep-required-one-r358-p122-basic",
-        "geography.pep-g1-glossary-sky.pep-required-one-r358-p122-transfer"
+        "geography.pep-g1-glossary-sky.pep-required-one-r358-p122-transfer",
+        "geography.nested-systems.r686.basic",
+        "geography.nested-systems.r686.transfer",
+        "geography.sky-object-event.r686.basic",
+        "geography.sky-object-event.r686.transfer",
+        "geography.radiation-map-question.r686.basic",
+        "geography.radiation-map-question.r686.transfer",
+        "geography.sunlight-energy-route.r686.basic",
+        "geography.sunlight-energy-route.r686.transfer",
+        "geography.cosmic-photo-scale.r686.basic",
+        "geography.cosmic-photo-scale.r686.transfer",
+        "geography.sun-layer-or-flux.r686.basic",
+        "geography.sun-layer-or-flux.r686.transfer"
       ],
       "topics": [
         "geography.celestial-systems-scale-and-orbital-evidence",
@@ -5604,12 +5616,18 @@
         "geography.pep-g1-home",
         "geography.pep-g1-galaxy",
         "geography.pep-g1-solar-enduse",
-        "geography.pep-g1-glossary-sky"
+        "geography.pep-g1-glossary-sky",
+        "geography.nested-systems",
+        "geography.sky-object-event",
+        "geography.radiation-map-question",
+        "geography.sunlight-energy-route",
+        "geography.cosmic-photo-scale",
+        "geography.sun-layer-or-flux"
       ]
     },
     {
       "section": "高中必修 · 地理1 · 1.2",
-      "outcome": "从图上辨认内部层界、岩石圈与外部圈层，用地震波信息验证对物质分层的解释。",
+      "outcome": "从图上辨认内部层界、岩石圈与外部圈层，用地震波信息验证对物质分层的解释。将自然地理环境组成图与人类活动示意图中的要素相联系。",
       "questions": [
         "geography.earth-seismic-wave-layers-and-rheology.q1",
         "geography.earth-seismic-wave-layers-and-rheology.q2",
@@ -5620,13 +5638,16 @@
         "geography.pep-g1-outer-shells.pep-required-one-r358-p23-basic",
         "geography.pep-g1-outer-shells.pep-required-one-r358-p23-transfer",
         "geography.pep-g1-landscape.pep-required-one-r358-p24-basic",
-        "geography.pep-g1-landscape.pep-required-one-r358-p24-transfer"
+        "geography.pep-g1-landscape.pep-required-one-r358-p24-transfer",
+        "geography.spheres-and-use.r686.basic",
+        "geography.spheres-and-use.r686.transfer"
       ],
       "topics": [
         "geography.earth-seismic-wave-layers-and-rheology",
         "geography.pep-g1-arrival",
         "geography.pep-g1-outer-shells",
-        "geography.pep-g1-landscape"
+        "geography.pep-g1-landscape",
+        "geography.spheres-and-use"
       ]
     },
     {
@@ -5999,7 +6020,7 @@
     },
     {
       "section": "高中必修 · 地理1 · 1.12",
-      "outcome": "在洪水识别、变化核验和选址问题中，选择成像、定位、图层叠加或空间网络分析并检查误差。",
+      "outcome": "在洪水识别、变化核验和选址问题中，选择成像、定位、图层叠加或空间网络分析并检查误差。读地理信息系统图层叠加示意图区分道路、建筑和绿化等数据。",
       "questions": [
         "geography.geospatial-tools-rs-gnss-gis-roles-and-limits.q1",
         "geography.geospatial-tools-rs-gnss-gis-roles-and-limits.q2",
@@ -6019,7 +6040,9 @@
         "geography.pep-g1-position.pep-required-one-r358-p116-basic",
         "geography.pep-g1-position.pep-required-one-r358-p116-transfer",
         "geography.pep-g1-depot.pep-required-one-r358-p121-basic",
-        "geography.pep-g1-depot.pep-required-one-r358-p121-transfer"
+        "geography.pep-g1-depot.pep-required-one-r358-p121-transfer",
+        "geography.layer-intersection.r686.basic",
+        "geography.layer-intersection.r686.transfer"
       ],
       "topics": [
         "geography.flood-mapping-multi-date-observation-and-error-checks",
@@ -6028,12 +6051,13 @@
         "geography.read-a-station-alert-with-its-query-time-and-local-threshold",
         "geography.pep-g1-remote",
         "geography.pep-g1-position",
-        "geography.pep-g1-depot"
+        "geography.pep-g1-depot",
+        "geography.layer-intersection"
       ]
     },
     {
       "section": "高中必修 · 地理2 · 2.1",
-      "outcome": "利用人口图、迁移流量和资源收支描述人口分布与迁移，分析自然经济驱动，区分承载上限与人口合理容量。",
+      "outcome": "利用人口图、迁移流量和资源收支描述人口分布与迁移，分析自然经济驱动，区分承载上限与人口合理容量。用世界人口稠密区资料区分人口总量、人口密度和统计年份。结合海拔分组表比较不同大洲人口密度随海拔的变化。叠合黑龙江、吉林人口密度与黑土分布图讨论土壤条件的影响。由世界人口纬度分布图与北美洲年降水量图比较人口分布的空间差异。对照四川省地形与人口分布图辨认人口较密集的地区。比较世界人口密度图与人口超过一亿的国家分布图的图例和统计对象。将世界人口分布图与分纬度统计图对应并辨认人口集中的纬度带。比较中国城市分布与气候区图、北京市地形与人口分布图的空间联系。",
       "questions": [
         "geography.population-distribution-density-and-aggregation.q1",
         "geography.population-distribution-density-and-aggregation.q2",
@@ -6088,7 +6112,23 @@
         "geography.land-water-map-comparison.pep-required-two-r325-p110-transfer",
         "geography.bilingual-human-geography.pep-required-two-r325-p123-basic",
         "geography.bilingual-human-geography.pep-required-two-r325-p123-transfer",
-        "geography.migrant-household-mobility-and-service-access.q3"
+        "geography.migrant-household-mobility-and-service-access.q3",
+        "geography.density-year-basis.r686.basic",
+        "geography.density-year-basis.r686.transfer",
+        "geography.elevation-density-exception.r686.basic",
+        "geography.elevation-density-exception.r686.transfer",
+        "geography.black-soil-overlay.r686.basic",
+        "geography.black-soil-overlay.r686.transfer",
+        "geography.latitude-rainfall-evidence.r686.basic",
+        "geography.latitude-rainfall-evidence.r686.transfer",
+        "geography.sichuan-relief-density.r686.basic",
+        "geography.sichuan-relief-density.r686.transfer",
+        "geography.density-symbols-total.r686.basic",
+        "geography.density-symbols-total.r686.transfer",
+        "geography.latitude-band-totals.r686.basic",
+        "geography.latitude-band-totals.r686.transfer",
+        "geography.compare-scales-population.r686.basic",
+        "geography.compare-scales-population.r686.transfer"
       ],
       "topics": [
         "geography.migrant-household-mobility-and-service-access",
@@ -6111,7 +6151,15 @@
         "geography.population-questions-scale",
         "geography.migration-two-places",
         "geography.land-water-map-comparison",
-        "geography.bilingual-human-geography"
+        "geography.bilingual-human-geography",
+        "geography.density-year-basis",
+        "geography.elevation-density-exception",
+        "geography.black-soil-overlay",
+        "geography.latitude-rainfall-evidence",
+        "geography.sichuan-relief-density",
+        "geography.density-symbols-total",
+        "geography.latitude-band-totals",
+        "geography.compare-scales-population"
       ]
     },
     {
@@ -6193,7 +6241,7 @@
     },
     {
       "section": "高中必修 · 地理2 · 2.4",
-      "outcome": "使用同口径数据比较城镇化水平与进程，结合中心外围变化、公共服务和环境资料说明影响。",
+      "outcome": "使用同口径数据比较城镇化水平与进程，结合中心外围变化、公共服务和环境资料说明影响。比较各洲城镇人口比例并区分调查年份和预测年份。",
       "questions": [
         "geography.urbanization-rate-decomposition-and-boundary.q1",
         "geography.urbanization-rate-decomposition-and-boundary.q2",
@@ -6206,13 +6254,16 @@
         "geography.urban-growth-factor.pep-required-two-r325-p34-basic",
         "geography.urban-growth-factor.pep-required-two-r325-p34-transfer",
         "geography.britain-town-threshold.pep-required-two-r325-p36-basic",
-        "geography.britain-town-threshold.pep-required-two-r325-p36-transfer"
+        "geography.britain-town-threshold.pep-required-two-r325-p36-transfer",
+        "geography.urban-share-forecast.r686.basic",
+        "geography.urban-share-forecast.r686.transfer"
       ],
       "topics": [
         "geography.urbanization-rate-decomposition-and-boundary",
         "geography.urbanization-trajectories-spatial-shifts-and-impacts",
         "geography.urban-growth-factor",
-        "geography.britain-town-threshold"
+        "geography.britain-town-threshold",
+        "geography.urban-share-forecast"
       ]
     },
     {
@@ -6512,7 +6563,7 @@
     },
     {
       "section": "高中选择性必修1 · 自然地理基础 · 1.1",
-      "outcome": "从地球自转、公转分析时刻、日期、昼长、太阳高度和地转偏向。",
+      "outcome": "从地球自转、公转分析时刻、日期、昼长、太阳高度和地转偏向。对照纬线示意图比较不同纬度的自转线速度和角速度。用公转轨道示意图辨认近日点与远日点及对应月份。根据地球自转和公转示意图区分恒星日与太阳日。依据地球自转偏向示意图判断南北半球水平运动物体的偏转方向。用昼夜半球图与时区图区分昼夜交替和地方时差异。对照南北极上空俯视图判断地球自转方向。结合自转特征表和北极星附近星辰的运动轨迹解释自转现象。对照偏向示意图和河岸图辨认运动方向、偏转方向与河岸位置。",
       "questions": [
         "geography.earth-rotation-sidereal-versus-solar-day.q1",
         "geography.earth-rotation-sidereal-versus-solar-day.q2",
@@ -6548,7 +6599,23 @@
         "geography.recover-polar-circle-from-tropic-latitude.pep-selective-one-r330-p13-basic",
         "geography.recover-polar-circle-from-tropic-latitude.pep-selective-one-r330-p13-transfer",
         "geography.measure-solar-term-intervals-on-a-circle.pep-selective-one-r330-p14-basic",
-        "geography.measure-solar-term-intervals-on-a-circle.pep-selective-one-r330-p14-transfer"
+        "geography.measure-solar-term-intervals-on-a-circle.pep-selective-one-r330-p14-transfer",
+        "geography.parallel-speed.r686.basic",
+        "geography.parallel-speed.r686.transfer",
+        "geography.apsis-season.r686.basic",
+        "geography.apsis-season.r686.transfer",
+        "geography.solar-sidereal-day.r686.basic",
+        "geography.solar-sidereal-day.r686.transfer",
+        "geography.hemisphere-relative-turn.r686.basic",
+        "geography.hemisphere-relative-turn.r686.transfer",
+        "geography.daylight-zone-clock.r686.basic",
+        "geography.daylight-zone-clock.r686.transfer",
+        "geography.polar-view-rotation.r686.basic",
+        "geography.polar-view-rotation.r686.transfer",
+        "geography.polar-star-trail.r686.basic",
+        "geography.polar-star-trail.r686.transfer",
+        "geography.bank-relative-flow.r686.basic",
+        "geography.bank-relative-flow.r686.transfer"
       ],
       "topics": [
         "geography.earth-orbit-speed-and-axis-model",
@@ -6562,7 +6629,15 @@
         "geography.compare-calendar-year-to-tropical-year",
         "geography.compare-noon-altitude-at-fixed-latitude",
         "geography.recover-polar-circle-from-tropic-latitude",
-        "geography.measure-solar-term-intervals-on-a-circle"
+        "geography.measure-solar-term-intervals-on-a-circle",
+        "geography.parallel-speed",
+        "geography.apsis-season",
+        "geography.solar-sidereal-day",
+        "geography.hemisphere-relative-turn",
+        "geography.daylight-zone-clock",
+        "geography.polar-view-rotation",
+        "geography.polar-star-trail",
+        "geography.bank-relative-flow"
       ]
     },
     {
@@ -6690,7 +6765,7 @@
     },
     {
       "section": "高中选择性必修1 · 自然地理基础 · 1.4",
-      "outcome": "从锋面、高低压和连续天气图识别天气系统，结合温压风和降水记录解释过境及局地差异。",
+      "outcome": "从锋面、高低压和连续天气图识别天气系统，结合温压风和降水记录解释过境及局地差异。对照南北半球气旋图识别水平运动偏向及其方向差异。",
       "questions": [
         "geography.front-types-boundary-motion-and-station-sequences.q1",
         "geography.front-types-boundary-motion-and-station-sequences.q2",
@@ -6715,7 +6790,9 @@
         "geography.classify-tropical-cyclone-near-centre-wind.pep-selective-one-r330-p45-basic",
         "geography.classify-tropical-cyclone-near-centre-wind.pep-selective-one-r330-p45-transfer",
         "geography.distinguish-english-front-and-ocean-current.pep-selective-one-r330-p95-basic",
-        "geography.distinguish-english-front-and-ocean-current.pep-selective-one-r330-p95-transfer"
+        "geography.distinguish-english-front-and-ocean-current.pep-selective-one-r330-p95-transfer",
+        "geography.cyclone-inflow.r686.basic",
+        "geography.cyclone-inflow.r686.transfer"
       ],
       "topics": [
         "geography.front-types-boundary-motion-and-station-sequences",
@@ -6726,7 +6803,8 @@
         "geography.compare-pressure-change-per-distance-in-weather-map",
         "geography.separate-satellite-snapshot-and-weather-forecast",
         "geography.classify-tropical-cyclone-near-centre-wind",
-        "geography.distinguish-english-front-and-ocean-current"
+        "geography.distinguish-english-front-and-ocean-current",
+        "geography.cyclone-inflow"
       ]
     },
     {
@@ -6968,7 +7046,7 @@
     },
     {
       "section": "高中选择性必修2 · 区域发展 · 2.1",
-      "outcome": "按实际用途区分自然特征、功能网络和行政管理划分的区域，说明过渡带、阈值和尺度如何改变边界表达。",
+      "outcome": "按实际用途区分自然特征、功能网络和行政管理划分的区域，说明过渡带、阈值和尺度如何改变边界表达。结合318国道沿线地图和景观照片辨认跨越的不同区域。按图例说明我国自然区域的划分依据和主要范围。对照全国、山东省和夏津县地图识别区域的层次性。区分中国四大地理区域与干湿区两幅图采用的划分标准。对照东南亚和中国三大自然区图比较区域尺度与划分角度。结合两类区域图说明不同目的如何影响区域划分。",
       "questions": [
         "geography.region-types-purpose-homogeneity-network-and-administration.q1",
         "geography.region-types-purpose-homogeneity-network-and-administration.q2",
@@ -6987,7 +7065,19 @@
         "geography.compare-old-regions-modern-borders.pep-selective-two-r334-p6-basic",
         "geography.compare-old-regions-modern-borders.pep-selective-two-r334-p6-transfer",
         "geography.regional-scale-index.pep-selective-two-r334-p91-basic",
-        "geography.regional-scale-index.pep-selective-two-r334-p91-transfer"
+        "geography.regional-scale-index.pep-selective-two-r334-p91-transfer",
+        "geography.highway-region-transect.r686.basic",
+        "geography.highway-region-transect.r686.transfer",
+        "geography.china-natural-regions.r686.basic",
+        "geography.china-natural-regions.r686.transfer",
+        "geography.county-province-nesting.r686.basic",
+        "geography.county-province-nesting.r686.transfer",
+        "geography.four-regions-moisture.r686.basic",
+        "geography.four-regions-moisture.r686.transfer",
+        "geography.regional-angle-scale.r686.basic",
+        "geography.regional-angle-scale.r686.transfer",
+        "geography.planning-purpose-regions.r686.basic",
+        "geography.planning-purpose-regions.r686.transfer"
       ],
       "topics": [
         "geography.region-boundaries-gradients-and-scale-change",
@@ -6996,12 +7086,18 @@
         "geography.functional-map-scope",
         "geography.dialect-map-sampling",
         "geography.compare-old-regions-modern-borders",
-        "geography.regional-scale-index"
+        "geography.regional-scale-index",
+        "geography.highway-region-transect",
+        "geography.china-natural-regions",
+        "geography.county-province-nesting",
+        "geography.four-regions-moisture",
+        "geography.regional-angle-scale",
+        "geography.planning-purpose-regions"
       ]
     },
     {
       "section": "高中选择性必修2 · 区域发展 · 2.2",
-      "outcome": "借内部作用链、对外流量和可比地区资料分析区域异同，核验资源、技术与市场条件能否支持同样的发展方式。",
+      "outcome": "借内部作用链、对外流量和可比地区资料分析区域异同，核验资源、技术与市场条件能否支持同样的发展方式。用不同时期的城区图比较同一区域内部空间格局的变化。",
       "questions": [
         "geography.regional-integrity-water-land-and-livelihood-cascades.q1",
         "geography.regional-integrity-water-land-and-livelihood-cascades.q2",
@@ -7033,7 +7129,9 @@
         "geography.resource-feedback-capacity.pep-selective-two-r334-p17-basic",
         "geography.resource-feedback-capacity.pep-selective-two-r334-p17-transfer",
         "geography.mutual-regional-flows.pep-selective-two-r334-p59-basic",
-        "geography.mutual-regional-flows.pep-selective-two-r334-p59-transfer"
+        "geography.mutual-regional-flows.pep-selective-two-r334-p59-transfer",
+        "geography.city-map-time-control.r686.basic",
+        "geography.city-map-time-control.r686.transfer"
       ],
       "topics": [
         "geography.land-resource-quality-season-availability-and-comparative-fit",
@@ -7045,7 +7143,8 @@
         "geography.pair-resource-endowment-with-demand-to-test-regional-complementarity",
         "geography.region-inside-outside-evidence",
         "geography.resource-feedback-capacity",
-        "geography.mutual-regional-flows"
+        "geography.mutual-regional-flows",
+        "geography.city-map-time-control"
       ]
     },
     {
@@ -7132,7 +7231,7 @@
     },
     {
       "section": "高中选择性必修2 · 区域发展 · 2.5",
-      "outcome": "以阜新等城市解释资源枯竭、就业依赖及生态约束，比较接续产业、原有技能再利用和矿区修复的成效。",
+      "outcome": "以阜新等城市解释资源枯竭、就业依赖及生态约束，比较接续产业、原有技能再利用和矿区修复的成效。从中国资源枯竭型城市分布图提取统计年份及区域分布特点。",
       "questions": [
         "geography.resource-city-depletion-versus-market-cycle-and-exposure.q1",
         "geography.resource-city-depletion-versus-market-cycle-and-exposure.q2",
@@ -7151,7 +7250,9 @@
         "geography.use-policy-dates-and-industry-records-to-distinguish-kitakyushu-transition-phases.pep-senior-regional-resources-p36-basic",
         "geography.use-policy-dates-and-industry-records-to-distinguish-kitakyushu-transition-phases.pep-senior-regional-resources-p36-transfer",
         "geography.coal-jobs-chain.pep-selective-two-r334-p33-basic",
-        "geography.coal-jobs-chain.pep-selective-two-r334-p33-transfer"
+        "geography.coal-jobs-chain.pep-selective-two-r334-p33-transfer",
+        "geography.depleted-city-year.r686.basic",
+        "geography.depleted-city-year.r686.transfer"
       ],
       "topics": [
         "geography.fuxin-transition-skills-site-rehabilitation-and-outcomes",
@@ -7159,7 +7260,8 @@
         "geography.resource-city-depletion-versus-market-cycle-and-exposure",
         "geography.match-new-industries-to-distinct-local-assets-in-jiaozuo",
         "geography.use-policy-dates-and-industry-records-to-distinguish-kitakyushu-transition-phases",
-        "geography.coal-jobs-chain"
+        "geography.coal-jobs-chain",
+        "geography.depleted-city-year"
       ]
     },
     {
@@ -7365,7 +7467,7 @@
     },
     {
       "section": "高中选择性必修3 · 资源、环境与国家安全 · 3.1",
-      "outcome": "从可利用数量、补给、质量和空间错配判断自然资源与人类活动的关系。",
+      "outcome": "从可利用数量、补给、质量和空间错配判断自然资源与人类活动的关系。按水资源表区分咸水、淡水总量与较易利用的淡水。将东亚、东南亚与南亚的地形、降水和水稻种植面积分布图按区域对照。用不同范围的水资源图表比较水资源总量与空间分布。对照自然资源分类图和更新周期表解释可再生资源的利用限制。",
       "questions": [
         "geography.usable-freshwater-quantity-quality-and-distance.q1",
         "geography.usable-freshwater-quantity-quality-and-distance.q2",
@@ -7448,7 +7550,15 @@
         "geography.hunan-s3-changing-uses.hunan-s3-p6-basic",
         "geography.hunan-s3-changing-uses.hunan-s3-p6-transfer",
         "geography.map-bilingual-resource-and-environment-terms-to-a-specific-data-column.pep-selective-three-r306-p116-basic",
-        "geography.map-bilingual-resource-and-environment-terms-to-a-specific-data-column.pep-selective-three-r306-p116-transfer"
+        "geography.map-bilingual-resource-and-environment-terms-to-a-specific-data-column.pep-selective-three-r306-p116-transfer",
+        "geography.accessible-freshwater.r686.basic",
+        "geography.accessible-freshwater.r686.transfer",
+        "geography.rice-resource-match.r686.basic",
+        "geography.rice-resource-match.r686.transfer",
+        "geography.water-scope-share.r686.basic",
+        "geography.water-scope-share.r686.transfer",
+        "geography.renewable-time-limit.r686.basic",
+        "geography.renewable-time-limit.r686.transfer"
       ],
       "topics": [
         "geography.china-energy-security-regional-mix-and-quality-of-supply",
@@ -7488,7 +7598,11 @@
         "geography.compare-lawn-water-at-equal-service",
         "geography.energy-share-vs-tonnage",
         "geography.hunan-s3-changing-uses",
-        "geography.map-bilingual-resource-and-environment-terms-to-a-specific-data-column"
+        "geography.map-bilingual-resource-and-environment-terms-to-a-specific-data-column",
+        "geography.accessible-freshwater",
+        "geography.rice-resource-match",
+        "geography.water-scope-share",
+        "geography.renewable-time-limit"
       ],
       "evidence_sources": [
         "geography-hunan-selective3-resources-environment",
@@ -7497,7 +7611,7 @@
     },
     {
       "section": "高中选择性必修3 · 资源、环境与国家安全 · 3.2",
-      "outcome": "辨认我国锂矿的主要资源类型和空间分布，用开发约束、交付能力与回收记录解释材料利用。",
+      "outcome": "辨认我国锂矿的主要资源类型和空间分布，用开发约束、交付能力与回收记录解释材料利用。将矿产资源储量、世界位次与人均占有量分栏比较。",
       "questions": [
         "geography.china-lithium-resource-types-belt-and-development-stage.q1",
         "geography.china-lithium-resource-types-belt-and-development-stage.q2",
@@ -7508,12 +7622,15 @@
         "geography.battery-lithium-recycling-lead-time-and-primary-supply.q3",
         "geography.battery-lithium-recycling-lead-time-and-primary-supply.q4",
         "geography.reconcile-domestic-crude-production-with-import-dependence.q1",
-        "geography.reconcile-domestic-crude-production-with-import-dependence.q2"
+        "geography.reconcile-domestic-crude-production-with-import-dependence.q2",
+        "geography.mineral-rank-denominator.r686.basic",
+        "geography.mineral-rank-denominator.r686.transfer"
       ],
       "topics": [
         "geography.battery-lithium-recycling-lead-time-and-primary-supply",
         "geography.china-lithium-resource-types-belt-and-development-stage",
-        "geography.reconcile-domestic-crude-production-with-import-dependence"
+        "geography.reconcile-domestic-crude-production-with-import-dependence",
+        "geography.mineral-rank-denominator"
       ]
     },
     {
@@ -7706,7 +7823,7 @@
     },
     {
       "section": "高中选择性必修3 · 资源、环境与国家安全 · 3.6",
-      "outcome": "根据大熊猫国家公园和保护地前后对照，说明保护栖息地、维持连通性与生态安全的关系。",
+      "outcome": "根据大熊猫国家公园和保护地前后对照，说明保护栖息地、维持连通性与生态安全的关系。对照示意图把自然环境服务类型与人类福祉的具体需求配对。",
       "questions": [
         "geography.protected-area-network-core-buffer-and-ecological-processes.q1",
         "geography.protected-area-network-core-buffer-and-ecological-processes.q2",
@@ -7762,7 +7879,9 @@
         "geography.regional-evidence-reserve-dates.reserve-security-p93-basic",
         "geography.regional-evidence-reserve-dates.reserve-security-p93-transfer",
         "geography.regional-evidence-reserve-edge.reserve-security-p98-basic",
-        "geography.regional-evidence-reserve-edge.reserve-security-p98-transfer"
+        "geography.regional-evidence-reserve-edge.reserve-security-p98-transfer",
+        "geography.ecosystem-beneficiaries.r686.basic",
+        "geography.ecosystem-beneficiaries.r686.transfer"
       ],
       "topics": [
         "geography.giant-panda-park-cross-region-corridor-evidence",
@@ -7785,7 +7904,8 @@
         "geography.hunan-s3-source-headwaters",
         "geography.hunan-s3-porpoise-habitat",
         "geography.regional-evidence-reserve-dates",
-        "geography.regional-evidence-reserve-edge"
+        "geography.regional-evidence-reserve-edge",
+        "geography.ecosystem-beneficiaries"
       ],
       "evidence_sources": [
         "geography-hunan-selective3-resources-environment",

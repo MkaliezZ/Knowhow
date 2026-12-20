@@ -9,6 +9,7 @@ from urllib.parse import quote
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from export_core_practice import KEY, SHEET, figure_svg, question_rows, table
+from page_reference import has_page
 from grade_nine_routes import CONTENT, HEADER, collect, read
 
 
@@ -44,30 +45,84 @@ def recording(archive, folder, name, number, commit, files):
     return path
 
 
-def materials(groups):
-    wanted = {qid for rows in groups.values() for row in rows for qid in row[6:8] + row[11:13]}
+def senior(entry):
+    return entry.get('band') == '高中' or '高中' in entry['name']
+
+
+def source_type(entry):
+    name = entry['name']
+    if '课程标准' in name or '课标补充' in name:
+        return '课标资料'
+    if '拓展' in name or '补充' in name or '版' not in name:
+        return '补充资料'
+    return '教材'
+
+
+def page_pair(topic, questions, row):
+    """Choose both modes from one placement. Never borrow a later grade's exercise."""
+    grade = topic['grade']
+    included = set(row[6:8] + row[11:13])
+    candidates = []
+    for entry in topic['editions']:
+        level = entry.get('grade', grade)
+        if not 1 <= level <= grade or senior(entry) or not has_page(entry):
+            continue
+        pair = {}
+        for qid in entry.get('diagnostic_questions', []):
+            question = questions.get(qid)
+            if not question or question.get('preview') or question['topic'] != topic['id']:
+                continue
+            mode = question.get('transfer', False)
+            if mode not in pair or (qid in included and pair[mode] not in included):
+                pair[mode] = qid
+        if len(pair) != 2:
+            continue
+        ids = [pair[False], pair[True]]
+        kind = source_type(entry)
+        # Prefer a textbook over other material, then the nearest eligible grade.
+        rank = (kind != '教材', grade - level, kind == '补充资料',
+                len(set(ids) - included), ids != row[6:8], ids != row[11:13])
+        candidates.append((rank, entry, ids))
+    if not candidates:
+        raise ValueError(f"No page pair at or below Grade {grade}: {topic['id']}")
+    _, entry, ids = min(candidates, key=lambda item: item[0])
+    return entry, ids
+
+
+def materials(groups, page_pairs=None):
+    routes = {r[2]: r for rows in groups.values() for r in rows}
+    wanted = {qid for row in routes.values() for qid in row[6:8] + row[11:13]}
+    placements = {}
     questions, topics, links, levels = {}, {}, {}, {}
     editions = defaultdict(list)
     for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
         pack = read(path)
         for q in pack['questions']:
-            if q['id'] in wanted:
+            if q['id'] in wanted or (page_pairs is not None and q['topic'] in routes and not q.get('preview')):
                 if q['id'] in questions or q.get('preview'):
                     raise ValueError(q['id'])
                 questions[q['id']] = q
         for t in pack['topics']:
             topics[t['id']] = t['title']
             levels[t['id']] = (t['subject'], t['grade'])
-            for e in t.get('editions', []):
-                if e.get('grade', t['grade']) != t['grade']:
-                    continue
-                for qid in e.get('diagnostic_questions', []):
-                    if qid in wanted:
-                        editions[qid].append([qid, t['id'], t['grade'], e['name'], e['volume'],
-                                               e['unit'], e['location'], e.get('reference', ''), e.get('reader', '')])
+            if t['id'] in routes:
+                placements[t['id']] = t
         for link in pack['links']:
             if link['reason'].strip():
                 links.setdefault(frozenset((link['prerequisite'], link['unlocks'])), link['reason'])
+    for key, topic in placements.items():
+        grade = topic['grade']
+        if page_pairs is not None:
+            page_pairs[key] = page_pair(topic, questions, routes[key])
+            wanted.update(page_pairs[key][1])
+        for e in topic.get('editions', []):
+            if e.get('grade', grade) != grade or (page_pairs is not None and senior(e)):
+                continue
+            for qid in e.get('diagnostic_questions', []):
+                if qid in wanted:
+                    editions[qid].append([qid, key, grade, e['name'], e['volume'], e['unit'],
+                                          e['location'], e.get('reference', ''), e.get('reader', '')])
+    questions = {k: q for k, q in questions.items() if k in wanted}
     if questions.keys() != wanted:
         raise ValueError(f'Missing questions: {wanted - questions.keys()}')
     return questions, topics, links, editions, levels
@@ -102,13 +157,15 @@ def write_english_cards(z, data):
     table(z, entry('grade-6/英语/teacher/原创任务参考.csv'), teacher)
 
 
-def write_group(z, grade, subject, rows, data, activities, commit, files):
+def write_group(z, grade, subject, rows, data, activities, commit, files, page_pairs=None):
     questions, titles, links, editions, _ = data
     folder = f'grade-{grade}/{subject}/'
     student, teacher = [SHEET], [KEY]
     guide = [HEADER + ['同科知识点', '同科关联理由', '跨科路径名称', '逐步关联理由',
                        '课堂任务', '观察要点', '再次观察']]
     sources = [['题号', '知识点编号', '主年级', '版本', '册次', '单元', '教材位置', '参考来源', '阅读入口']]
+    pages = [['知识点编号', '知识点', '主年级', '选练年级', '用途', '资料类型', '版本', '册次',
+              '单元', '栏目', '位置', '原页', '阅读入口', '基础题', '迁移题']]
     audio = {}
     figures = observed = 0
     for row in rows:
@@ -121,15 +178,24 @@ def write_group(z, grade, subject, rows, data, activities, commit, files):
                             ' → '.join(titles[k] for k in chain), ' / '.join(reasons),
                             *(activity.get(k, '') for k in ('action', 'observable', 'recheck'))])
         seen = set()
-        for i, qid in enumerate(row[6:8] + row[11:13]):
+        ids = row[6:8] + row[11:13]
+        if page_pairs is not None:
+            e, pair = page_pairs[key]
+            level = e.get('grade', grade)
+            pages.append([key, row[3], grade, level, '同年级' if level == grade else '低年级复习',
+                          source_type(e), e['name'], e['volume'], e['unit'], e['chapter'],
+                          e['location'], e['reference'], e.get('reader', ''), *pair])
+            ids += pair
+        for i, qid in enumerate(ids):
             item = questions[qid]
             if (item['topic'] != key or bool(item.get('transfer')) != bool(i % 2)
-                    or (i >= 2 and item.get('textbook_only'))):
+                    or (2 <= i < 4 and item.get('textbook_only'))):
                 raise ValueError(qid)
             if qid in seen:
                 continue
             seen.add(qid)
-            if item.get('textbook_only') and not editions[qid]:
+            if item.get('textbook_only') and not editions[qid] and not (
+                    page_pairs is not None and qid in page_pairs[key][1]):
                 raise ValueError(f'No matching edition in Grade {grade}: {qid}')
             sources.extend(editions[qid])
             image = sound = ''
@@ -148,30 +214,39 @@ def write_group(z, grade, subject, rows, data, activities, commit, files):
     table(z, entry(folder + 'teacher/答案.csv'), teacher)
     table(z, entry(folder + 'teacher/选练.csv'), guide)
     table(z, entry(folder + 'teacher/教材.csv'), sources)
+    if page_pairs is not None:
+        table(z, entry(folder + 'teacher/同页选练.csv'), pages)
     return [grade, subject, len(rows), len(student) - 1, figures, len(audio), observed]
 
 
-def build(output, commit=None):
+def build(output, commit=None, *, include_pages=False):
     files = audio_files(commit)
     groups = defaultdict(list)
     for row in collect():
         groups[row[1], row[0]].append(row)
-    data = materials(groups)
+    page_pairs = {} if include_pages else None
+    data = materials(groups, page_pairs)
     activities = {t['topic']: t for t in read('practice/english-preparatory-topics.json')}
     summary = [['年级', '学科', '知识点', '去重题数', '配图', '录音', '课堂观察']]
     with output.open('xb') as stream:
         try:
             with ZipFile(stream, 'w') as z:
                 for (grade, subject), rows in sorted(groups.items()):
-                    summary.append(write_group(z, grade, subject, rows, data, activities, commit, files))
+                    summary.append(write_group(z, grade, subject, rows, data, activities, commit, files, page_pairs))
                 write_english_cards(z, data)
                 table(z, entry('summary.csv'), summary)
                 media = '录音列链接到 GitHub，需要联网播放。' if commit else '录音列指向 student 目录下的 WAV 文件。'
+                pages_note = (
+                    '同页选练表的两道题指向同一条原页记录。优先使用教材，其次使用课标或补充资料。按题号查题目表与答案表。\n'
+                    '在本地服务按选练年级、版本、册次和栏目选题。栏目下如有多题，按表中题号查指定题。\n'
+                    '先看资料类型和用途。低年级复习沿用所列年级的题组。课标资料与补充资料单独标明。\n'
+                    '同页题组与选练表中的课标题组可能不同，课标对应以选练表所列题号为准。\n'
+                ) if include_pages else ''
                 z.writestr(entry('README.txt'), (
                     '解压后按年级和学科选择目录。CSV 请按文本导入，公式符号前的保护性单引号可略去。\n'
                     '学生只需 student 目录。配图路径相对题目表。' + media + '\n'
                     '教师按选练表的知识点和题号选择基础题与迁移题，再到答案表核对。教材表只列在该年级明确关联题号的版本。教材专项题请按对应教材使用，'
-                    '不限教材时选“普通基础题”和“普通迁移题”两列。相同题号只收录一次。\n'
+                    '不限教材时选“普通基础题”和“普通迁移题”两列。相同题号只收录一次。\n' + pages_note +
                     '六年级英语另有原创任务与教师参考，独立于教材原页题和题量统计。\n'
                     '跨科箭头表示查阅顺序。预备级英语需另做课堂活动，课前作答不能代替课堂观察。\n'
                 ).encode('utf-8-sig'))
@@ -186,5 +261,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path)
     parser.add_argument('--audio-commit', help='Use GitHub links to recordings at this full commit instead of embedding WAV files')
+    parser.add_argument('--page-pairs', action='store_true', help='Add a pair from one page placement per topic')
     args = parser.parse_args()
-    build(args.output, args.audio_commit)
+    build(args.output, args.audio_commit, include_pages=args.page_pairs)

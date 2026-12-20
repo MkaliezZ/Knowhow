@@ -1,5 +1,11 @@
 # 初高中生物学
 
+## R686 · 高中生物学 20 册选练
+
+[逐册对照](../../handoff/R686/README.md)按[普通高中课标 2025 年修订版](https://www.scmlzx.cn/news/202511/497838942620618752.html)的课程目标、内容要求、学业要求或科学思维表现核对。鹿群折线图要求先读某年数量，再比较相邻年份净增量。涉及科学发现史的题组侧重观察事实与解释的区分。
+
+[章首页码复核](../textbooks/biology-senior-chapter-openings.md)确认三册第一章起页。北师大版选择性必修 3 改用[第 36 图](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/dff90ad3-175f-4c7d-acd4-1a7edb8becf7.t/zh-CN/1787023665187/transcode/image/36.jpg)可见的印刷第 31 页，保留原章首页码待核。
+
 ## R685 · 高中生物学章首
 
 [同册目录复核](../textbooks/biology-senior-chapter-openings.md)确认沪科技版两册和浙科版一册的第一章起页。北师大版一册目录只列节起页，章首页码仍待核。四条均未计入本批配题数。
