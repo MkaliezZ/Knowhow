@@ -1,4 +1,4 @@
-"""Export grade-limited review paths and paired evidence for math and English through Grade 9."""
+"""Export math and English evidence and review paths for Grades 1–9 or senior high school."""
 import argparse
 from collections import Counter, defaultdict, deque
 import csv
@@ -10,6 +10,7 @@ from pathlib import Path
 CONTENT = Path(__file__).resolve().parents[1] / 'content'
 CORE = set('语文 数学 英语 物理 化学 生物 历史 地理 道德与法治'.split())
 SOURCES = {'数学': ('math', 'moe-math-2025'), '英语': ('english', 'en-comp-2025')}
+SENIOR = {'数学': ('math', 'moe-senior-math-2025'), '英语': ('english', 'en-senior-2025')}
 HEADER = ['学科', '年级', '知识点编号', '知识点', '对应方式', '课标条目', '基础题', '迁移题',
           '同科编号', '跨科查阅路径', '目标学科', '普通基础题', '普通迁移题']
 
@@ -35,11 +36,16 @@ def review_paths(eligible, same, cross):
     return paths
 
 
-def evidence(questions, topics):
+def evidence(questions, topics, *, senior=False):
     result = {}
-    for name, (file, source) in SOURCES.items():
+    sources = SENIOR if senior else SOURCES
+    for name, (file, source) in sources.items():
         for row in read(f'standards/{file}.json')[source]:
-            listed = set(row['topics'])
+            # Appendix 4 teaching cases register question IDs directly.
+            if source == 'en-senior-2025' and row['section'].startswith('附录 4 · ') and 'topics' not in row:
+                listed = {questions[q][0] for q in row['questions']}
+            else:
+                listed = set(row['topics'])
             pairs = defaultdict(dict)
             for qid in row['questions']:
                 if qid not in questions:
@@ -56,6 +62,8 @@ def evidence(questions, topics):
                 if key not in result or bound < result[key][0]:
                     result[key] = (bound, '含教材专项题' if bound else '普通题组', row['section'],
                                    pair[False][1], pair[True][1])
+    if senior:
+        return result
     prep = read('standards/english-inventory.json')['en-comp-2025']['items']
     sections = {r['section'] for r in prep if r['section'].startswith('预备级 表21 ')}
     for row in read('practice/english-preparatory-topics.json'):
@@ -70,13 +78,14 @@ def evidence(questions, topics):
     return result
 
 
-def collect():
+def collect(*, senior=False):
+    grades = range(10, 13) if senior else range(1, 10)
     topics, questions, links = {}, {}, []
     ordinary = defaultdict(dict)
     for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
         data = read(path)
         for t in data['topics']:
-            if t['subject'] in CORE and 1 <= t['grade'] <= 9:
+            if t['subject'] in CORE and 1 <= t['grade'] <= grades[-1]:
                 topics[t['id']] = t
         for q in data['questions']:
             if q.get('preview'):
@@ -93,8 +102,8 @@ def collect():
         group = same if topics[a]['subject'] == topics[b]['subject'] else cross
         group[a].add(b)
         group[b].add(a)
-    mapped = evidence(questions, topics)
-    for grade in range(1, 10):
+    mapped = evidence(questions, topics, senior=senior)
+    for grade in grades:
         eligible = {k for k, t in topics.items() if t['grade'] <= grade and len(ordinary[k]) == 2}
         paths = review_paths(eligible, same, cross)
         for key, t in sorted(topics.items()):
@@ -111,9 +120,10 @@ def collect():
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--senior', action='store_true', help='Export Grades 10–12 instead of Grades 1–9')
     parser.add_argument('output', type=Path)
     args = parser.parse_args()
-    rows = list(collect())
+    rows = list(collect(senior=args.senior))
     buffer = io.StringIO(newline='')
     writer = csv.writer(buffer)
     writer.writerow(HEADER)
