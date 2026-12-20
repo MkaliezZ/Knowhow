@@ -80406,6 +80406,66 @@
           ]
         }
       ]
+    },
+    {
+      "id": "chemistry.bubbles-evidence",
+      "title": "辨别气泡能否证明生成了新物质",
+      "subject": "化学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "辨别气泡能否证明生成了新物质",
+      "section": "辨别气泡能否证明生成了新物质",
+      "goal": "能从水沸腾的观察记录区分状态改变与生成新物质。",
+      "explanation": "气泡表示有气体出现。判断化学变化要比较变化前后的物质种类，仅凭气泡不能认定生成新物质。",
+      "source": "moe-chemistry-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪科技版化学（五四学制，平台教材）",
+          "volume": "八年级全一册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "从水沸腾的观察记录区分状态改变与生成新物质",
+          "chapter": "从水沸腾的观察记录区分状态改变与生成新物质 · 辨别气泡能否证明生成了新物质",
+          "location": "印刷第 3 页（国家平台第 10 图，本册原图）。从水沸腾的观察记录区分状态改变与生成新物质。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ee731f50-1aea-cfe4-cfa1-df95c7b4fab0&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ee731f50-1aea-cfe4-cfa1-df95c7b4fab0.t/zh-CN/1787020598329/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "chemistry.bubbles-evidence.r678.basic",
+            "chemistry.bubbles-evidence.r678.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemistry.material-service-fit",
+      "title": "把日常用品的用途与材料性质配对",
+      "subject": "化学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "把日常用品的用途与材料性质配对",
+      "section": "把日常用品的用途与材料性质配对",
+      "goal": "能结合服装与交通工具实例把材料用途对应到生活领域。",
+      "explanation": "把用途换成可比较的性能要求。相同体积下密度小的材料质量较小，衣料的吸水能力则要查相应的性能记录。",
+      "source": "moe-chemistry-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "鲁教版化学（五四学制，平台教材）",
+          "volume": "八年级全一册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "结合服装与交通工具实例把材料用途对应到生活领域",
+          "chapter": "结合服装与交通工具实例把材料用途对应到生活领域 · 把日常用品的用途与材料性质配对",
+          "location": "印刷第 3 页（国家平台第 10 图，本册原图）。结合服装与交通工具实例把材料用途对应到生活领域。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f21039d7-8d9e-4fd8-9c47-d420c3017231&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f21039d7-8d9e-4fd8-9c47-d420c3017231.t/zh-CN/1787020598061/transcode/image/10.jpg",
+          "diagnostic_questions": [
+            "chemistry.material-service-fit.r678.basic",
+            "chemistry.material-service-fit.r678.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -101954,6 +102014,30 @@
       "unlocks": "chemistry.distinguish-density-and-solubility-columns-on-a-gas-data-sheet",
       "strength": "helpful",
       "reason": "把条件图中的“未记录”和“已排除”用于物性表。密度一栏有数据而溶解情况留空时，不能把空格读作不溶。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-missing-condition-records-from-known-absence",
+      "unlocks": "chemistry.bubbles-evidence",
+      "strength": "helpful",
+      "reason": "区分没有记录产物种类与确认生成新物质。"
+    },
+    {
+      "prerequisite": "chinese.spoken-summary-retain-terms",
+      "unlocks": "chemistry.bubbles-evidence",
+      "strength": "helpful",
+      "reason": "保留证据不足时的判断范围。"
+    },
+    {
+      "prerequisite": "chemistry.distinguish-density-and-solubility-columns-on-a-gas-data-sheet",
+      "unlocks": "chemistry.material-service-fit",
+      "strength": "helpful",
+      "reason": "分栏读取密度与其他性质，避免用一项代替另一项。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "chemistry.material-service-fit",
+      "strength": "helpful",
+      "reason": "从性能表中只选与需求有关的列。"
     }
   ],
   "questions": [
@@ -198440,6 +198524,66 @@
       "hint": "检查晶胞能否代表总体材料。",
       "feedback": "晶胞密度描述理想晶体。孔隙增加总体积却几乎不增加质量，会使样品体密度偏低。",
       "transfer": false
+    },
+    {
+      "id": "chemistry.bubbles-evidence.r678.basic",
+      "topic": "chemistry.bubbles-evidence",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "水沸腾后成为水蒸气，冷却又得到水。这里发生了什么？",
+      "options": [
+        "水变成另一种物质",
+        "水分解成两种气体",
+        "水的状态改变"
+      ],
+      "correct": 2,
+      "hint": "水蒸气与液态水的物质种类相同吗？",
+      "feedback": "液态水与水蒸气都是水，物态改变没有生成新物质。"
+    },
+    {
+      "id": "chemistry.bubbles-evidence.r678.transfer",
+      "topic": "chemistry.bubbles-evidence",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一份记录只写“液体中有气泡”。要判断是否发生化学变化，最应补充什么？",
+      "options": [
+        "气泡在照片中占几格",
+        "记录表的纸张颜色",
+        "气体的成分以及变化前是否已有这种物质"
+      ],
+      "correct": 2,
+      "hint": "比较变化前后的物质种类。",
+      "feedback": "原来溶解的气体也可能逸出，核实产物身份才有助于判断。"
+    },
+    {
+      "id": "chemistry.material-service-fit.r678.basic",
+      "topic": "chemistry.material-service-fit",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "挑选吸汗运动衫的面料，最有用的是哪项记录？",
+      "options": [
+        "标签上的文字大小",
+        "同等条件下单位面积布料吸收的水量",
+        "布料的花纹数量"
+      ],
+      "correct": 1,
+      "hint": "把吸汗要求换成可测的性质。",
+      "feedback": "同条件同面积下的吸水量可用于比较吸水能力。"
+    },
+    {
+      "id": "chemistry.material-service-fit.r678.transfer",
+      "topic": "chemistry.material-service-fit",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两种材料均满足车身强度要求，制成的部件体积相同。甲的密度比乙小。若只考虑减轻质量，怎样选？",
+      "options": [
+        "选甲，同体积下质量较小",
+        "选乙，密度大就更轻",
+        "两者质量必定相同"
+      ],
+      "correct": 0,
+      "hint": "质量等于密度乘体积。",
+      "feedback": "体积相同，质量随密度减小而减小。"
     }
   ]
 }

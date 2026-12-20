@@ -1,5 +1,9 @@
 # 化学课程标准、教材和诊断题
 
+## R678 · 八年级化学
+
+[逐册对照](../../handoff/R678/README.md)收录2 条五四学制教材记录。辨别气泡能否证明生成新物质，把用品的用途与材料性质配对。
+
 鲁科版高中化学选必2第1章新设17组原页选练，覆盖分立谱线、能级与电子排布、周期表分区及性质数据。 [按原页选练](../textbooks/chemistry-senior-luke-selective-two-atomic-evidence.md)
 
 高一化学第三章新增 10 组原页题，练习按物性表判物态、根据材料报告识别证据范围、比较强度和延展性及分清层状材料。 [金属材料原页题](../textbooks/chemistry-senior-pep-required-first.md#金属材料的性质与证据选练)
