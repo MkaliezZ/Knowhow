@@ -1142,8 +1142,8 @@
         "science.dissolving-speed-fair-comparison",
         "science.insulation-sound-box-controlled",
         "science.seed-germination-needs",
-        "science.seedling-bend-light-direction-control",
-        "science.seed-orientation-root-downward"
+        "science.seed-orientation-root-downward",
+        "science.seedling-bend-light-direction-control"
       ],
       "questions": [
         "science.seed-germination-needs.q1",
@@ -1155,7 +1155,11 @@
         "science.seedling-bend-light-direction-control.r689.basic",
         "science.seedling-bend-light-direction-control.r689.transfer",
         "science.seed-orientation-root-downward.r689.basic",
-        "science.seed-orientation-root-downward.r689.transfer"
+        "science.seed-orientation-root-downward.r689.transfer",
+        "science.seed-germination-needs.r698-p15-basic",
+        "science.seed-germination-needs.r698-p15-transfer",
+        "science.seed-orientation-root-downward.r698-p14-basic",
+        "science.seed-orientation-root-downward.r698-p14-transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118762894.webp",
       "stage_goal": "S2-P1",
@@ -1625,7 +1629,9 @@
         "science.habitat-conditions-use-evidence-not-guess.z-2025-01",
         "science.habitat-conditions-use-evidence-not-guess.z-2025-04",
         "science.seedling-bend-light-direction-control.q1",
-        "science.seedling-bend-light-direction-control.q2"
+        "science.seedling-bend-light-direction-control.q2",
+        "science.plant-wilt-recovery-evidence.r698-p17-basic",
+        "science.plant-wilt-recovery-evidence.r698-p17-transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119388357.webp",
       "evidence_sources": [
@@ -1680,6 +1686,7 @@
         "science.fruit-origin-follow-flower-part",
         "science.leaf-arrangement-light-access",
         "science.roots-water-uptake-blank-control",
+        "science.stem-dye-channel-location",
         "science.stem-support-load-without-roots"
       ],
       "questions": [
@@ -1691,7 +1698,11 @@
         "science.leaf-arrangement-light-access.q2",
         "science.fruit-origin-follow-flower-part.q1",
         "science.fruit-origin-follow-flower-part.q2",
-        "science.stem-support-load-without-roots.r43-b22-basic"
+        "science.stem-support-load-without-roots.r43-b22-basic",
+        "science.stem-dye-channel-location.r698-p19-basic",
+        "science.stem-dye-channel-location.r698-p19-transfer",
+        "science.stem-support-load-without-roots.r698-p18-basic",
+        "science.stem-support-load-without-roots.r698-p18-transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119563637.webp",
       "evidence_sources": [
@@ -1859,7 +1870,9 @@
         "science.read-temperature-scale.q2",
         "science.balance-compare-identical-volume.q1",
         "science.balance-compare-identical-volume.q2",
-        "science.balance-compare-identical-volume.sj5u-p044-basic"
+        "science.balance-compare-identical-volume.sj5u-p044-basic",
+        "science.ruler-offset-endpoint-length.r698-p53-basic",
+        "science.ruler-offset-endpoint-length.r698-p53-transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118909676.webp",
       "evidence_sources": [
@@ -2007,6 +2020,7 @@
       "section": "第二学段 · 印刷第29页 · 物质的变化与化学反应：比较固体、液体和气体的形状与体积",
       "outcome": "比较固体、液体和气体的形状与体积；用水平参照判断静止液面。",
       "topics": [
+        "science.air-compress-syringe-trapped",
         "science.resting-water-surface-level",
         "science.sealed-air-mass-comparison",
         "science.solid-liquid-gas-shape-volume"
@@ -2019,11 +2033,16 @@
         "science.sealed-air-mass-comparison.q1",
         "science.sealed-air-mass-comparison.q2",
         "science.resting-water-surface-level.r43-a27-basic",
-        "science.resting-water-surface-level.q4"
+        "science.resting-water-surface-level.q4",
+        "science.air-compress-syringe-trapped.r698-p33-basic",
+        "science.air-compress-syringe-trapped.r698-p33-transfer",
+        "science.solid-liquid-gas-shape-volume.r698-p34-basic",
+        "science.solid-liquid-gas-shape-volume.r698-p34-transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119046306.webp",
       "evidence_sources": [
-        "ncet-primary-science-experiments-2023"
+        "ncet-primary-science-experiments-2023",
+        "moe-science-2025"
       ]
     },
     {
@@ -3207,7 +3226,9 @@
         "science.mineral-scratch-resistant-evidence.q1",
         "science.mineral-scratch-resistant-evidence.q2",
         "science.rock-formation-process-evidence.q1",
-        "science.rock-formation-process-evidence.q2"
+        "science.rock-formation-process-evidence.q2",
+        "science.mineral-scratch-resistant-evidence.r698-p10-basic",
+        "science.mineral-scratch-resistant-evidence.r698-p10-transfer"
       ],
       "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120318558.webp",
       "evidence_sources": [

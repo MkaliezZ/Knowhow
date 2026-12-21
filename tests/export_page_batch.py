@@ -214,7 +214,7 @@ def write_review_activities(archive, lessons, pages):
             raise ValueError(code)
         student.append([code, p['subject'], p['grade'], task['mode'], task['prompt'], ''])
         teacher.append([code, key, source['title'], task['teacher'], task['model'], target['subject'],
-                        target['grade'], peer, target['title'], reasons[peer, key], p['section'],
+                        target['grade'], peer, target['title'], reasons.get((peer, key)) or reasons[key, peer], p['section'],
                         *p['questions'], same, prior['title'], reasons.get((same, key)) or reasons[key, same],
                         p['name'], p['volume'], p['printed'], p['reference'], p['observation'],
                         p['standard_start'], p['standard_reference'], p['route_section'], *p['route_questions']])
@@ -250,7 +250,10 @@ def build(directory, output):
                     for note in sorted(directory.glob('*.md')):
                         if note.name != 'README.md':
                             put(archive, note.name, note.read_bytes())
+                    review_file = directory / 'review.json'
                     reviewed = unit if isinstance(unit, list) else []
+                    if review_file.is_file():
+                        reviewed = read(review_file)
                     write_review_activities(archive, read(directory / 'lessons.json'), reviewed + additions)
                     write_pairs(archive, additions + read(directory / 'others.json'))
                 elif (directory / 'lessons.json').exists():

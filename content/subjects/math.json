@@ -179561,7 +179561,7 @@
           "band": "初中",
           "unit": "章首、习题与实践 · 平行线、实数、坐标与数据分析",
           "chapter": "12.2.1扇形图、条形图和折线图 · 第161页 · 用同一批数据核对条形图人数和扇形图占比",
-          "location": "印刷第 161 页（国家平台第 168 图）。两张图来自同一个总体时，同一类别的人数除以总人数应与对应扇区所标的比例一致。先确认两张图的分类名称和总人数相同。",
+          "location": "印刷第 161 页（国家平台第 168 图）。表 12.2-2 与条形图列出 10、38、7、5 人，共 60 人。按人数复算，38 人与 5 人分别占 63.3% 和 8.3%（四舍五入到一位小数），与图 12.2-3 标注的 66.6% 和 8.6% 不同。练习数据另设。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/168.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -263696,6 +263696,426 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.distinguish-journey-bounds-from-attainable-times",
+      "title": "区分路线用时的上下界和可选路线实际对应的时长",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第四章 一元一次不等式和一元一次不等式组",
+      "section": "4.5 一元一次不等式组及其解法 · 思考与交流",
+      "goal": "能由路程上下界列出两个不等式求用时范围，再查明范围内的指定用时是否有可选路线对应。",
+      "explanation": "用平均速度乘行程时间表示路程。由路程下限和上限得到两个不等式，取公共部分。若只有几条指定路线，还要把给定时间换回路程，核对可选清单。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第四章 一元一次不等式和一元一次不等式组",
+          "chapter": "4.5 一元一次不等式组及其解法 · 思考与交流 · 第16页 · 核对路线用时的界限和可达值",
+          "location": "印刷第 16 页 · 国家平台第28图。第16页从京津间几条可选路线的距离范围和给定平均速度列出两个不等式。练习另列完整路线清单，检查范围内的值是否都能达到。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/28.jpg",
+          "diagnostic_questions": [
+            "math.distinguish-journey-bounds-from-attainable-times.q1",
+            "math.distinguish-journey-bounds-from-attainable-times.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.plan-additional-plantings-against-a-net-absorption-target",
+      "title": "按同一时期的净吸收缺口求最少补植量",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "综合与实践 设计绿化方案",
+      "section": "问题3、4 · 绿化方案与光合作用",
+      "goal": "能用同一时期的目标量、已有净吸收量和每株新增净吸收量列不等式，求非负整数解的最小值。",
+      "explanation": "先核对各项数据的时段和单位。如果目标已经达到，最少补植数为零。否则用缺口除以每株在该期间的新增净吸收量，有余数就多算一株。这里只评价给定的简化模型。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "综合与实践 设计绿化方案",
+          "chapter": "问题3、4 · 绿化方案与光合作用 · 第26页 · 先核算已有净吸收量再定补植数",
+          "location": "印刷第 26 页 · 国家平台第38图。第26页要求用不等式确定绿化方案并联系植物光合作用解释。练习使用虚拟净吸收量，限定同一时期和同一目标，未给实地植物指定固定吸收系数。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/38.jpg",
+          "diagnostic_questions": [
+            "math.plan-additional-plantings-against-a-net-absorption-target.q1",
+            "math.plan-additional-plantings-against-a-net-absorption-target.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.account-for-each-new-chain-in-a-stick-figure-system",
+      "title": "按独立排数修正用棒总数再求两类图形的个数",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第五章 二元一次方程组",
+      "section": "5.6 二元一次方程组的应用 · 例4",
+      "goal": "能根据每排首个图形和后续图形的用棒差异，结合图形总数与用棒总数求出两类图形的个数。",
+      "explanation": "每排只摆一种图形，每个后续图形与前一个只共用一条边。独立一排的正方形有 x 个时要 3x＋1 根，正六边形有 y 个时要 5y＋1 根。分成几排就有几次起始时多用的一根。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第五章 二元一次方程组",
+          "chapter": "5.6 二元一次方程组的应用 · 例4 · 第48页 · 分清两类图形的数量和独立排数",
+          "location": "印刷第 48 页 · 国家平台第60图。第48页图5－4与表5－3分别计算一排正方形和一排正六边形的用棒数。练习增加独立排数，研究重新起排带来的数量变化。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/60.jpg",
+          "diagnostic_questions": [
+            "math.account-for-each-new-chain-in-a-stick-figure-system.q1",
+            "math.account-for-each-new-chain-in-a-stick-figure-system.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.check-room-upgrades-by-preserving-beds-and-room-count",
+      "title": "在住满且房间数固定时成对换房比较费用",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第五章 二元一次方程组",
+      "section": "拓展 · 住宿方案",
+      "goal": "能在平均每间住两人且每间住满时，用一间单人房配一间三人房替换两间双人房，比较可行方案的费用。",
+      "explanation": "以每间住两人为基准，单人房少住一人，三人房多住一人。设单人房有 x 间，三人房有 y 间。总人数恰为房间数的两倍时，y－x＝0，这两类房要一一配对。每换一对，人数和房间数都不变，费用变化由两组房价的差决定。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第五章 二元一次方程组",
+          "chapter": "拓展 · 住宿方案 · 第51页 · 保持床位和房间数不变地成对换房",
+          "location": "印刷第 51 页 · 国家平台第63图。第51页页首拓展给出可用房间数、三种房型和每晚房价，要求比较住满时的费用。练习取平均每间恰住两人的情形，通过配对处理。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/63.jpg",
+          "diagnostic_questions": [
+            "math.check-room-upgrades-by-preserving-beds-and-room-count.q1",
+            "math.check-room-upgrades-by-preserving-beds-and-room-count.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.reconstruct-a-missing-cross-product-in-a-grid",
+      "title": "用一次项的系数差定位乘法表中漏掉的交叉项",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第六章 整式的运算",
+      "section": "6.3 整式的乘法 · 图6－3和例6",
+      "goal": "能从正确乘积与一份漏算记录的一次项系数差，确定两个一次式相乘时漏掉的乘积。",
+      "explanation": "把第一个括号的两项写在行首，第二个括号的两项写在列首。两格交叉项合成一次项。已知只漏了一格时，用正确系数减去记录中的系数，保留差的符号，再回表找对应的一格。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六章 整式的运算",
+          "chapter": "6.3 整式的乘法 · 图6－3和例6 · 第75页 · 从一次项差额回查漏乘的格子",
+          "location": "印刷第 75 页 · 国家平台第87图。第75页图6－3以分块说明多项式乘法，例6逐项展开再合并同类项。练习保留行列标记，由系数差反查漏项。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/87.jpg",
+          "diagnostic_questions": [
+            "math.reconstruct-a-missing-cross-product-in-a-grid.q1",
+            "math.reconstruct-a-missing-cross-product-in-a-grid.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.prove-the-digit-sum-test-by-removing-place-value-groups",
+      "title": "用原数与各位数字和的差解释被 3 整除的规则",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第六章 整式的运算",
+      "section": "拓展 · 第3题（1）",
+      "goal": "能把十进制数按位展开，说明它与各位数字和相差 3 的整数倍，并据此判断换位后的整除性。",
+      "explanation": "以三位数为例，百、十、个位依次为 a、b、c，原数为 100a＋10b＋c。减去 a＋b＋c 后得到 99a＋9b，是 3 的倍数。添上千位 d 时，差里只多出 999d，结论仍成立。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第六章 整式的运算",
+          "chapter": "拓展 · 第3题（1） · 第96页 · 拆开十进制数位说明整除规律",
+          "location": "印刷第 96 页 · 国家平台第108图。第96页拓展第3题以两位数的按位表达为提示，要求说明四位数的各位数字和能被3整除时原数能否被3整除。练习从差的构成解释规律。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/108.jpg",
+          "diagnostic_questions": [
+            "math.prove-the-digit-sum-test-by-removing-place-value-groups.q1",
+            "math.prove-the-digit-sum-test-by-removing-place-value-groups.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.audit-two-sign-reversals-in-an-inequality-argument",
+      "title": "识别两次漏改不等号却恰好得到正确结论的推理",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第七章 概念、命题与证明",
+      "section": "7.5 类比 · 思考与交流",
+      "goal": "能逐行核对乘除负数时不等号的方向，指出两步错误如何让最后的解集碰巧正确。",
+      "explanation": "不等式的每一步都应与上一步有相同解集。去掉负分母和把负系数化成 1 时各要反向一次。若两次都漏掉，最终方向可能碰巧一致，但中途的式子已经排除了原来的解。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第七章 概念、命题与证明",
+          "chapter": "7.5 类比 · 思考与交流 · 第114页 · 逐行检查类比解法",
+          "location": "印刷第 114 页 · 国家平台第126图。第114页并列一个方程和一个含负分母不等式的解法，要求检查照搬方程步骤的做法。练习追问如何用中间式检出两次错误。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/126.jpg",
+          "diagnostic_questions": [
+            "math.audit-two-sign-reversals-in-an-inequality-argument.q1",
+            "math.audit-two-sign-reversals-in-an-inequality-argument.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.route-a-parallel-line-proof-through-a-third-angle",
+      "title": "借共同参照角补出能判定平行的内错角关系",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第七章 概念、命题与证明",
+      "section": "7.8 简单几何图形及其推理 · 练习2",
+      "goal": "能从与同一个参照角相等或互补的条件推出内错角相等，分清推理中用来过渡的角和真正用于判定的角。",
+      "explanation": "先找出两条待判直线被同一条截线截出的内错角。若它们都等于第三个角，或都与第三个角互补，就能推出它们相等。最后使用内错角相等判定平行，参照角可以不在这对内错角中。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第七章 概念、命题与证明",
+          "chapter": "7.8 简单几何图形及其推理 · 练习2 · 第128页 · 用第三个角衔接平行判据",
+          "location": "印刷第 128 页 · 国家平台第140图。第128页练习第2题给出两个角各与第三个角相等的条件，要求证明两条直线平行。练习改变辅助角的位置和等量来源。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/140.jpg",
+          "diagnostic_questions": [
+            "math.route-a-parallel-line-proof-through-a-third-angle.q1",
+            "math.route-a-parallel-line-proof-through-a-third-angle.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.normalize-reversed-binomial-powers-before-factoring",
+      "title": "按指数奇偶统一相反括号的方向再提公因式",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第八章 因式分解",
+      "section": "8.2 提公因式法 · 例2（2）",
+      "goal": "能先判断相反的两个括号在乘方后是否仍互为相反数，再统一底数、提出公因式。",
+      "explanation": "把 b－a 写成－(a－b)。如果括号的指数是偶数，负号成对抵消。如果指数是奇数，还要留下一个负号。先处理这个符号，再看共同的括号最少出现了几次。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第八章 因式分解",
+          "chapter": "8.2 提公因式法 · 例2（2） · 第151页 · 比较相反括号的奇次幂和偶次幂",
+          "location": "印刷第 151 页 · 国家平台第163图。第151页例2（2）将两种相反顺序的差写成同一底数再提取公因式。练习分别让要调换方向的底数带偶数次和奇数次幂。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/163.jpg",
+          "diagnostic_questions": [
+            "math.normalize-reversed-binomial-powers-before-factoring.q1",
+            "math.normalize-reversed-binomial-powers-before-factoring.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.recover-neighbouring-odd-squares-from-their-gap",
+      "title": "利用平方差的两个因数找回一对连续正奇数",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第八章 因式分解",
+      "section": "8.3 公式法 · 例6",
+      "goal": "能把连续正奇数的平方差分解为固定的差与两数的和，求出中间偶数并核验给定差值是否可行。",
+      "explanation": "设中间偶数为 m，两个奇数就是 m－1 和 m＋1。大数的平方减小数的平方等于 2×2m＝4m。给定平方差，先除以 4，再检查所得是否为正偶数。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第八章 因式分解",
+          "chapter": "8.3 公式法 · 例6 · 第157页 · 由平方差倒推相邻奇数",
+          "location": "印刷第 157 页 · 国家平台第169图。第157页例6从连续奇数平方差能否被8整除出发，用平方差公式作一般说明。练习改为从差值恢复这对数，或解释为何无法恢复。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/169.jpg",
+          "diagnostic_questions": [
+            "math.recover-neighbouring-odd-squares-from-their-gap.q1",
+            "math.recover-neighbouring-odd-squares-from-their-gap.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.align-four-tail-digits-in-a-complementary-product",
+      "title": "前段相同且末两位相加得一百时为积保留四位尾数",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第八章 因式分解",
+      "section": "阅读理解 爱因斯坦的速算",
+      "goal": "能检查两个整数能否写成相同的整百数分别加上两段和为 100 的尾数，解释乘积低位为何必须占四位。",
+      "explanation": "把两数写成 100a＋b 和 100a＋c，其中 b、c 是从 1 到 99 的整数。若 b＋c＝100，展开后得 10000a(a＋1)＋bc。低位乘积 bc 小于 10000，书写时不足四位要在前面补零。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第八章 因式分解",
+          "chapter": "阅读理解 爱因斯坦的速算 · 第160页 · 用十进制展开检验速算格式",
+          "location": "印刷第 160 页 · 国家平台第172图。第160页“爱因斯坦的速算”把两个数的前段与末两位分开，用展开式说明速算理由。练习突出尾积不足四位的写法和适用条件。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/172.jpg",
+          "diagnostic_questions": [
+            "math.align-four-tail-digits-in-a-complementary-product.q1",
+            "math.align-four-tail-digits-in-a-complementary-product.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.detect-a-total-row-counted-as-a-pie-sector",
+      "title": "从扇形图中识别误当作一类的合计行并恢复占比",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第九章 数据的收集与描述",
+      "section": "9.4 用计算机绘制统计图 · 图9－4、图9－5",
+      "goal": "能查出作图时把合计行再次选入数据区的错误，解释为什么该扇区恰占一半，并还原各类百分比。",
+      "explanation": "各类别互不重叠且覆盖全部记录时，分类数值的和就是总量。若原分类都在，又多选了一行合计，软件使用的分母会变成原来的两倍。此时合计行占一半，其余每项的真实比例都是误图显示值的两倍。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第九章 数据的收集与描述",
+          "chapter": "9.4 用计算机绘制统计图 · 图9－4、图9－5 · 第172页 · 核对图表数据区域是否包含合计行",
+          "location": "印刷第 172 页 · 国家平台第184图。第172页从分类图书数据选择作图区域，生成扇形图并设置标签。练习在原有分类区域下增设合计行，判断误选会造成什么变化。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/184.jpg",
+          "diagnostic_questions": [
+            "math.detect-a-total-row-counted-as-a-pie-sector.q1",
+            "math.detect-a-total-row-counted-as-a-pie-sector.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.weight-sampled-group-means-by-represented-populations",
+      "title": "用各组代表的总体规模给样本均值加权",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第九章 数据的收集与描述",
+      "section": "9.5 平均数 · 例1",
+      "goal": "能区分实际抽到的条数与这些记录代表的总体数，按各组真实规模估计全体平均水平。",
+      "explanation": "先假设各组样本能代表各自的总体。每组样本均值乘该组总体数量，估计这一组的总量。各组总量的估计值相加，再除以全部个体数。本题按各组总体规模计算权重。实际抽到的条数用来计算本组样本均值，不能直接顶替各组总体数。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第九章 数据的收集与描述",
+          "chapter": "9.5 平均数 · 例1 · 第179页 · 按每组代表的总户数加权",
+          "location": "印刷第 179 页 · 国家平台第191图。第179页例1给出四个社区的样本平均袋数及各社区户数，要求估计全街道平均每户袋数。练习另给抽样户数，辨明计算目标所需的权重。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/191.jpg",
+          "diagnostic_questions": [
+            "math.weight-sampled-group-means-by-represented-populations.q1",
+            "math.weight-sampled-group-means-by-represented-populations.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.distinguish-a-shared-peak-day-from-household-maxima",
+      "title": "逐日合计找出共同用电高峰并核查各户峰值能否相加",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "综合与实践 家庭用电情况调查",
+      "section": "任务2 · 表ZH－2",
+      "goal": "能把各户同一天的数据相加后确定总量最高的日期，解释不同日期的各户最高值为何不能直接合成同一天的记录。",
+      "explanation": "家庭记录按行，日期按列。每户最高值所在的日期可能不同，要先沿每一列求同日合计，再比较各列。只有各户都在同一天达到各自最高值时，这些最高值之和才等于某天的总量。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "综合与实践 家庭用电情况调查",
+          "chapter": "任务2 · 表ZH－2 · 第193页 · 比较不同家庭和同一日的用电峰值",
+          "location": "印刷第 193 页 · 国家平台第205图。第193页任务2按家庭和星期记录每日用电，要求查找用电高峰。练习用虚构的短期记录，对比先取各户最高值与先按日期求合计两种做法。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=15468d18-8f0e-499a-9c36-7fbfe1020c45&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/15468d18-8f0e-499a-9c36-7fbfe1020c45.t/zh-CN/1750322094252/transcode/image/205.jpg",
+          "diagnostic_questions": [
+            "math.distinguish-a-shared-peak-day-from-household-maxima.q1",
+            "math.distinguish-a-shared-peak-day-from-household-maxima.q2"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -347212,6 +347632,174 @@
       "unlocks": "math.locate-a-new-modal-interval-after-pairwise-bin-merges",
       "strength": "helpful",
       "reason": "报道“人数最多的区间”时，同时说明统计对象、期间和分组宽度。若组距变化后最高柱换了位置，原来的标题也要跟着改。"
+    },
+    {
+      "prerequisite": "math.two-sided-inequality-match-bounds-and-endpoint-inclusion",
+      "unlocks": "math.distinguish-journey-bounds-from-attainable-times",
+      "strength": "helpful",
+      "reason": "双边不等式说明允许的上下界。把实际路线的用时逐一标在区间上，可以看出区间中还有没有路线对应的点。"
+    },
+    {
+      "prerequisite": "geography.check-a-fictional-campus-route-against-required-stops-before-comparing-distance",
+      "unlocks": "math.distinguish-journey-bounds-from-attainable-times",
+      "strength": "helpful",
+      "reason": "地理读图时先筛掉封闭路段和不经过指定地点的路线，再把可用路线的实际路程与时间条件核对。"
+    },
+    {
+      "prerequisite": "math.inequality-integer-endpoint",
+      "unlocks": "math.plan-additional-plantings-against-a-net-absorption-target",
+      "strength": "helpful",
+      "reason": "由不等式得到补植数量的下界后，还要选满足要求的最小非负整数。树木株数不能取小数，也不能因已有富余而写成负数。"
+    },
+    {
+      "prerequisite": "biology.co2-plants",
+      "unlocks": "math.plan-additional-plantings-against-a-net-absorption-target",
+      "strength": "helpful",
+      "reason": "光合作用吸收二氧化碳，呼吸作用释放二氧化碳。区分两者后，才能判断表中给的是总吸收还是已扣除释放的净量。"
+    },
+    {
+      "prerequisite": "math.count-sticks-in-a-triangle-chain-by-tracking-the-first-piece-and-shared-edges",
+      "unlocks": "math.account-for-each-new-chain-in-a-stick-figure-system",
+      "strength": "helpful",
+      "reason": "由第一块和每新增一块分别需要几根，可以算出一条链的总数。把各条链分开计算才能确定方程中的常数项。"
+    },
+    {
+      "prerequisite": "english.count-each-group-versus-total-in-scene-description",
+      "unlocks": "math.account-for-each-new-chain-in-a-stick-figure-system",
+      "strength": "helpful",
+      "reason": "英语示意图中的 rows、in each row 和 in all 分别交代排数、每排数量与总数。先确定有几排，才能数清要补几根起始棒。"
+    },
+    {
+      "prerequisite": "math.derive-system-from-count-total-and-weighted-total",
+      "unlocks": "math.check-room-upgrades-by-preserving-beds-and-room-count",
+      "strength": "helpful",
+      "reason": "对照房间总数和床位总数两条等量关系，可以验证替换前后是否仍符合人数和房间数要求。"
+    },
+    {
+      "prerequisite": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+      "unlocks": "math.check-room-upgrades-by-preserving-beds-and-room-count",
+      "strength": "helpful",
+      "reason": "英文报价单中的 per room 和 per person 决定金额乘房间数还是人数。统一到每晚每间的费用，才能比较两间双人房与一对单人房、三人房。"
+    },
+    {
+      "prerequisite": "math.combine-like-terms-same-variables-and-exponents",
+      "unlocks": "math.reconstruct-a-missing-cross-product-in-a-grid",
+      "strength": "helpful",
+      "reason": "先认出哪些乘积同为一次项，把带符号的系数合并，才能由一次项的差额查明哪一项被漏掉。"
+    },
+    {
+      "prerequisite": "chinese.turn-a-process-text-into-a-verifiable-demonstration",
+      "unlocks": "math.reconstruct-a-missing-cross-product-in-a-grid",
+      "strength": "helpful",
+      "reason": "将操作说明转画成有行、列标题的表格，在交叉格标注来自哪两个因式的哪一项，别人可以据图复核漏算位置。"
+    },
+    {
+      "prerequisite": "math.digit-sum-divisibility-three",
+      "unlocks": "math.prove-the-digit-sum-test-by-removing-place-value-groups",
+      "strength": "helpful",
+      "reason": "先用各位数字和检查能否被 3 整除，再回到十进制各数位，说明这个判断对一类数都成立的理由。"
+    },
+    {
+      "prerequisite": "history.decode-rod-numerals-by-alternating-position-and-preserving-a-gap",
+      "unlocks": "math.prove-the-digit-sum-test-by-removing-place-value-groups",
+      "strength": "helpful",
+      "reason": "算筹表中空着的数位也要留在原位。按千、百、十、个位恢复原数，才能准确写出按位展开式并与数字和作比较。"
+    },
+    {
+      "prerequisite": "math.linear-inequality-sign",
+      "unlocks": "math.audit-two-sign-reversals-in-an-inequality-argument",
+      "strength": "helpful",
+      "reason": "每次乘除都判断所用数的正负，就可以定位具体哪一步破坏了解集，即使两次失误的结果恰巧互相抵消。"
+    },
+    {
+      "prerequisite": "chinese.evidence-before-verdict",
+      "unlocks": "math.audit-two-sign-reversals-in-an-inequality-argument",
+      "strength": "helpful",
+      "reason": "看到末尾答案相同只能形成初步判断。找出一个满足原式却不满足中间式的值，才有足够证据指出推理哪一行出了问题。"
+    },
+    {
+      "prerequisite": "math.parallel-criteria-angle-evidence-implies-lines",
+      "unlocks": "math.route-a-parallel-line-proof-through-a-third-angle",
+      "strength": "helpful",
+      "reason": "选定截线和一对位置正确的内错角后，再检查现有等角关系能否传到这两个角上，避免把任意相等的角用作平行判据。"
+    },
+    {
+      "prerequisite": "chinese.use-a-consistent-reading-mark-key-to-retrieve-annotations",
+      "unlocks": "math.route-a-parallel-line-proof-through-a-third-angle",
+      "strength": "helpful",
+      "reason": "阅读证明时用统一圈点符号标出已知关系和待证关系。把参照角的两次出现连起来，可以回查哪条已知条件补足了证明。"
+    },
+    {
+      "prerequisite": "math.exponent-base-parentheses",
+      "unlocks": "math.normalize-reversed-binomial-powers-before-factoring",
+      "strength": "helpful",
+      "reason": "先确认负号在乘方的底数里，再数负号相乘的次数，就能判断调换括号两项时是否应给整项变号。"
+    },
+    {
+      "prerequisite": "chinese.shorten-a-technical-account-without-dropping-verifiable-conditions",
+      "unlocks": "math.normalize-reversed-binomial-powers-before-factoring",
+      "strength": "helpful",
+      "reason": "把运算规则缩写成提示语时，仍要保留“调换了哪个括号”和“这个括号的指数是奇还是偶”，再按处理符号、提取公因式的顺序写。"
+    },
+    {
+      "prerequisite": "math.number-pattern-consecutive-and-parity-symbols",
+      "unlocks": "math.recover-neighbouring-odd-squares-from-their-gap",
+      "strength": "helpful",
+      "reason": "用同一个偶数表示两侧相邻奇数，就能同时写出它们的和与差，再用这两个量的乘积反推中间偶数。"
+    },
+    {
+      "prerequisite": "chinese.choose-evidence-and-media-for-a-science-sharing-event",
+      "unlocks": "math.recover-neighbouring-odd-squares-from-their-gap",
+      "strength": "helpful",
+      "reason": "交流规律时要为听众选好证据。列一对例子可以演示找数步骤，写出一般的乘积关系才能解释某些差值不可能出现。"
+    },
+    {
+      "prerequisite": "math.positional-numerals-base-and-place-value",
+      "unlocks": "math.align-four-tail-digits-in-a-complementary-product",
+      "strength": "helpful",
+      "reason": "按十进制权重展开数，能看出乘 10000 就是把高位部分向左移四位。低位前面的零占有数位，不能随意省去。"
+    },
+    {
+      "prerequisite": "english.large-number-scale-in-english-records",
+      "unlocks": "math.align-four-tail-digits-in-a-complementary-product",
+      "strength": "helpful",
+      "reason": "英文数词用 thousand 划分数量级。速算中低位保留四位，读英文时则要按三位一组重新辨认千和百万，才能核准计算记录。"
+    },
+    {
+      "prerequisite": "math.frequency-and-relative-frequency-with-known-denominators",
+      "unlocks": "math.detect-a-total-row-counted-as-a-pie-sector",
+      "strength": "helpful",
+      "reason": "把各项频数相加并核对总条数，可以发现作图范围中的合计行已经把原有数据重计了一遍，所有份额都要重算。"
+    },
+    {
+      "prerequisite": "english.yilin-seven-upper-distinct-budget-share",
+      "unlocks": "math.detect-a-total-row-counted-as-a-pie-sector",
+      "strength": "helpful",
+      "reason": "核对英文家庭预算图先辨别 Total 和具体支出项目，再把各项金额与预算总额比，避免把 Total 当成另一种支出。"
+    },
+    {
+      "prerequisite": "math.estimate-bag-use-from-household-averages",
+      "unlocks": "math.weight-sampled-group-means-by-represented-populations",
+      "strength": "helpful",
+      "reason": "从一个样本均值估计对应总体总量，再分别还原几个群体的总量并合并，就能避免把规模不同的群体等量看待。"
+    },
+    {
+      "prerequisite": "biology.germination-vigor-sample-rate",
+      "unlocks": "math.weight-sampled-group-means-by-represented-populations",
+      "strength": "helpful",
+      "reason": "一批种子的抽样结果首先描述这一批。联合估计多批的总体表现时，先按批次核对抽样范围，再按各批原有数量计算。"
+    },
+    {
+      "prerequisite": "math.two-time-series-common-axes-comparison",
+      "unlocks": "math.distinguish-a-shared-peak-day-from-household-maxima",
+      "strength": "helpful",
+      "reason": "把两组记录放在相同的时间刻度上，就能按同一天一一对齐，再计算每一天的合计，避免错把不同日期的数据相加。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.distinguish-a-shared-peak-day-from-household-maxima",
+      "strength": "helpful",
+      "reason": "把统计表改写成一句调查结论时，保留家庭范围、日期和统计量，读者才能从原表查回对应的一列数据。"
     }
   ],
   "questions": [
@@ -842586,6 +843174,426 @@
       "correct": 1,
       "hint": "先检查新图的三根柱合计是否为原来六组的总人数。",
       "feedback": "三组依次有 12、13、14 人，合计 39 人。20 至不足 30 分钟组最多，有 14 人。原来的 11 人只是一根窄柱的频数。"
+    },
+    {
+      "id": "math.distinguish-journey-bounds-from-attainable-times.q1",
+      "topic": "math.distinguish-journey-bounds-from-attainable-times",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "两地间只有 60、75、90 千米三条路线，平均速度均为每小时 30 千米。由 60≤30t≤90 得 2≤t≤3，t 的单位是小时。下列哪项正确？",
+      "options": [
+        "范围内每个时长都能选到",
+        "2.2 在范围内，但没有路线用时恰为 2.2 小时",
+        "2.5 在范围内，但没有路线用时恰为 2.5 小时"
+      ],
+      "correct": 1,
+      "hint": "将给出的时长乘 30，与三条路线的里程逐一核对。",
+      "feedback": "2.2 小时对应 66 千米，清单没有这条路线。2.5 小时对应 75 千米。上下界只说明用时不会超出这个范围。"
+    },
+    {
+      "id": "math.distinguish-journey-bounds-from-attainable-times.q2",
+      "topic": "math.distinguish-journey-bounds-from-attainable-times",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "三条游览路线长 4、6、9 千米。要求用时至少 1 小时且不足 3 小时，平均速度为每小时 3 千米。若再开通一条 7.5 千米路线，符合要求的可选时长新增哪一个？",
+      "options": [
+        "1.5 小时",
+        "3 小时",
+        "2.5 小时"
+      ],
+      "correct": 2,
+      "hint": "先求 1≤t＜3 对应的路程范围，再核对新路线。",
+      "feedback": "符合要求的路程满足 3≤3t＜9。新路线满足限制，用时 7.5÷3＝2.5 小时。1.5 小时没有对应路线，3 小时恰好在范围之外。"
+    },
+    {
+      "id": "math.plan-additional-plantings-against-a-net-absorption-target.q1",
+      "topic": "math.plan-additional-plantings-against-a-net-absorption-target",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "在纸上模型中，本月净吸收目标为 50 千克，已有植被可净吸收 33 千克。每增加一株模型植物，本月净吸收量增加 4 千克。最少增加几株？",
+      "options": [
+        "4 株",
+        "13 株",
+        "5 株"
+      ],
+      "correct": 2,
+      "hint": "先扣除已有植被承担的部分，再检查按整株补足。",
+      "feedback": "设增加 x 株，33＋4x≥50，得 x≥4.25。4 株只够 49 千克，5 株能达到 53 千克，最少 5 株。"
+    },
+    {
+      "id": "math.plan-additional-plantings-against-a-net-absorption-target.q2",
+      "topic": "math.plan-additional-plantings-against-a-net-absorption-target",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "模型中甲、乙两地每月各需净吸收至少 32 千克，两地分别考核。甲现有 35 千克，乙现有 26 千克，每补一株当月增加 2 千克。两地最少共需补几株？",
+      "options": [
+        "3 株",
+        "2 株",
+        "1 株"
+      ],
+      "correct": 0,
+      "hint": "分别计算两地的缺口，甲的富余能不能算在乙的记录中？",
+      "feedback": "甲已达标，最少补 0 株。乙要满足 26＋2x≥32，最少补 3 株。分别考核时不能用甲的富余抵扣乙的缺口。"
+    },
+    {
+      "id": "math.account-for-each-new-chain-in-a-stick-figure-system.q1",
+      "topic": "math.account-for-each-new-chain-in-a-stick-figure-system",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "用小棒摆出一排正方形和一排正六边形，每排相邻两个图形只共用一条边，两排分开。共 10 个图形，用 40 根小棒。正六边形有几个？",
+      "options": [
+        "4 个",
+        "5 个",
+        "6 个"
+      ],
+      "correct": 0,
+      "hint": "若正方形有 x 个、正六边形有 y 个，用棒数是 3x＋5y 再加几根？",
+      "feedback": "x＋y＝10，3x＋5y＋2＝40。第二式减去第一式的 3 倍再整理得 2y＝8，故有 4 个正六边形。"
+    },
+    {
+      "id": "math.account-for-each-new-chain-in-a-stick-figure-system.q2",
+      "topic": "math.account-for-each-new-chain-in-a-stick-figure-system",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "把 12 个图形排成互不相连的 3 排，其中两排正方形、一排正六边形。每排内相邻两个图形只共用一条边，三排一共用了 49 根小棒。正方形共有几个？",
+      "options": [
+        "6 个",
+        "7 个",
+        "8 个"
+      ],
+      "correct": 1,
+      "hint": "两排正方形分别起头，正六边形另起一排。",
+      "feedback": "设正方形 x 个，正六边形 y 个，则 x＋y＝12，3x＋5y＋3＝49。消去 x 得 2y＝10，所以 y＝5，x＝7。"
+    },
+    {
+      "id": "math.check-room-upgrades-by-preserving-beds-and-room-count.q1",
+      "topic": "math.check-room-upgrades-by-preserving-beds-and-room-count",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "8 人住满 4 间房，一晚每间单人房 90 元、双人房 150 元、三人房 190 元。把两间双人房改成一间单人房和一间三人房，住满时的总房费怎样变？",
+      "options": [
+        "增加 20 元",
+        "减少 40 元",
+        "减少 20 元"
+      ],
+      "correct": 2,
+      "hint": "先核对两种安排都住 4 人，再比较这两间房的价钱。",
+      "feedback": "两间双人房要 300 元，一间单人房与一间三人房共 280 元。房间数和人数不变，这次替换省 20 元。"
+    },
+    {
+      "id": "math.check-room-upgrades-by-preserving-beds-and-room-count.q2",
+      "topic": "math.check-room-upgrades-by-preserving-beds-and-room-count",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "12 人恰好住满 6 间房。单、双、三人房每晚每间分别为 80、145、180 元。三人房只有 2 间，另外两类房足够。住一晚最低多少钱？",
+      "options": [
+        "780 元",
+        "810 元",
+        "840 元"
+      ],
+      "correct": 1,
+      "hint": "把全住双人房作为起点，每换一对省多少钱？最多能换几对？",
+      "feedback": "6 间双人房共 870 元。单人房须与三人房配对，每对省 2×145－80－180＝30 元，最多换两对。最低为 870－60＝810 元，用三类房各 2 间。"
+    },
+    {
+      "id": "math.reconstruct-a-missing-cross-product-in-a-grid.q1",
+      "topic": "math.reconstruct-a-missing-cross-product-in-a-grid",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "把 (2x＋3)(x＋4) 的四个乘积填进表中，小青漏抄了一格，得到 2x²＋8x＋12。漏掉的是哪一格？",
+      "options": [
+        "3 乘 x",
+        "2x 乘 4",
+        "3 乘 4"
+      ],
+      "correct": 0,
+      "hint": "正确的一次项由哪两格合成？",
+      "feedback": "两格分别是 8x 和 3x，正确系数是 11。记录只剩 8，少了 3，因此漏抄的是 3 乘 x。"
+    },
+    {
+      "id": "math.reconstruct-a-missing-cross-product-in-a-grid.q2",
+      "topic": "math.reconstruct-a-missing-cross-product-in-a-grid",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一张乘法表对应 (3x－2)(2x＋5)。合计时只漏了一格，结果为 6x²＋15x－10。应补入哪一项，才能恢复原乘积？",
+      "options": [
+        "4x",
+        "－15x",
+        "－4x"
+      ],
+      "correct": 2,
+      "hint": "漏掉负项，记录中的一次项系数可能反而变大。",
+      "feedback": "应有的一次项是 15x－4x＝11x。用应有项减记录项，得 11x－15x＝－4x，它来自－2 乘 2x。"
+    },
+    {
+      "id": "math.prove-the-digit-sum-test-by-removing-place-value-groups.q1",
+      "topic": "math.prove-the-digit-sum-test-by-removing-place-value-groups",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "三位数的百位、十位、个位数字分别为 a、b、c。原数减去各位数字之和，哪一式既表示这个差，又直接说明它是 3 的倍数？",
+      "options": [
+        "3(33a＋3b＋c)",
+        "3(33a＋3b)",
+        "3(30a＋3b)"
+      ],
+      "correct": 1,
+      "hint": "把每个数位上的数字从它对应的数值中各减一次。",
+      "feedback": "差为 (100－1)a＋(10－1)b＋(1－1)c＝99a＋9b＝3(33a＋3b)，个位项恰好消去。"
+    },
+    {
+      "id": "math.prove-the-digit-sum-test-by-removing-place-value-groups.q2",
+      "topic": "math.prove-the-digit-sum-test-by-removing-place-value-groups",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "用 0、2、4、5 各一次排成四位数，首位不能是 0。能否只靠调整顺序排出 3 的倍数？",
+      "options": [
+        "不能，所有排列与 11 的差都是 3 的倍数",
+        "能，把 0 放在个位即可",
+        "能，把最大的数字放在千位即可"
+      ],
+      "correct": 0,
+      "hint": "给四个数位分别写成数字乘 1000、100、10、1，再减去数字和。",
+      "feedback": "数字和始终为 11，原数减去 11 后各项系数分别为 999、99、9、0，均为 3 的倍数。11 除以 3 余 2，所有合法排列也都余 2。"
+    },
+    {
+      "id": "math.audit-two-sign-reversals-in-an-inequality-argument.q1",
+      "topic": "math.audit-two-sign-reversals-in-an-inequality-argument",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "小川写“(－2x＋6)÷(－2)＞0，所以－2x＋6＞0，所以 x＞3”。怎样评价？",
+      "options": [
+        "两步都正确",
+        "只有最后一步错，正确答案是 x＜3",
+        "两步都漏了反向，最后的解集碰巧正确"
+      ],
+      "correct": 2,
+      "hint": "先把两边乘－2，再考虑把 x 的系数化成 1。",
+      "feedback": "第一步应得－2x＋6＜0，随后－2x＜－6，再除以－2 得 x＞3。小川两次都没有改方向。"
+    },
+    {
+      "id": "math.audit-two-sign-reversals-in-an-inequality-argument.q2",
+      "topic": "math.audit-two-sign-reversals-in-an-inequality-argument",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "有人写“(8－4x)÷(－2)≤0，所以 8－4x≤0，所以 x≤2”。哪个数满足原式和最后一句，却不满足中间式，可用来指出推理有错？",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "correct": 0,
+      "hint": "分界点代入后两边都可能取等号，试一试分界点的两侧。",
+      "feedback": "取 x＝1，原式左边是－2，满足原式和 x≤2。中间式变成 4≤0，显然错误。取 2 时三式都成立，取 3 时原式不成立。"
+    },
+    {
+      "id": "math.route-a-parallel-line-proof-through-a-third-angle.q1",
+      "topic": "math.route-a-parallel-line-proof-through-a-third-angle",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "直线 a、b 被直线 c 所截，∠1、∠2 是一对内错角。另有 ∠3，已知 ∠1＝∠3，∠2＝∠3。推出 a∥b 时应直接使用哪条关系？",
+      "options": [
+        "∠1＝∠3，因为任意两个等角都能判平行",
+        "∠1＝∠2，因为它们是一对内错角",
+        "∠1＋∠2＝180°，因为等角一定互补"
+      ],
+      "correct": 1,
+      "hint": "先找出题中注明位置的那一对角。",
+      "feedback": "由两个角都等于 ∠3 得 ∠1＝∠2。题目已经指明 ∠1、∠2 是内错角，故 a∥b。没有给出 ∠3 与截线的位置关系。"
+    },
+    {
+      "id": "math.route-a-parallel-line-proof-through-a-third-angle.q2",
+      "topic": "math.route-a-parallel-line-proof-through-a-third-angle",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两条直线被同一条直线所截，α、β 是一对内错角。已知 α＋γ＝180°，且 β 与 γ 互补。能得到什么结论？",
+      "options": [
+        "α、β 一定互补，两直线平行",
+        "必须知道 γ 的度数才能判断",
+        "α、β 都等于 180°－γ，两直线平行"
+      ],
+      "correct": 2,
+      "hint": "把 β 与 γ 互补也写成等式。",
+      "feedback": "由 α＝180°－γ，β＝180°－γ 得 α＝β。这对内错角相等，不必知道 γ 的具体度数就能判定平行。"
+    },
+    {
+      "id": "math.normalize-reversed-binomial-powers-before-factoring.q1",
+      "topic": "math.normalize-reversed-binomial-powers-before-factoring",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "将 3(a－b)³＋2(b－a)² 分解因式，哪项正确？",
+      "options": [
+        "(a－b)²[3(a－b)＋2]",
+        "(a－b)²[3(a－b)－2]",
+        "(a－b)²[3＋2(a－b)]"
+      ],
+      "correct": 0,
+      "hint": "需要改写的是带平方的括号。",
+      "feedback": "(b－a)²＝(a－b)²，第二项仍是正号。提出 (a－b)² 后，第一项剩 3(a－b)，第二项剩 2。"
+    },
+    {
+      "id": "math.normalize-reversed-binomial-powers-before-factoring.q2",
+      "topic": "math.normalize-reversed-binomial-powers-before-factoring",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "规定统一用 x－y 作底数。4(x－y)²＋(y－x)³ 提出 (x－y)² 后，括号中应留下什么？",
+      "options": [
+        "4＋(x－y)",
+        "4－(x－y)",
+        "4－(x－y)²"
+      ],
+      "correct": 1,
+      "hint": "这一次调换的是立方的底数。",
+      "feedback": "(y－x)³＝－(x－y)³，提取平方因式后还剩一个带负号的 x－y，故余下 4－(x－y)。"
+    },
+    {
+      "id": "math.recover-neighbouring-odd-squares-from-their-gap.q1",
+      "topic": "math.recover-neighbouring-odd-squares-from-their-gap",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "两个连续正奇数中，大数的平方比小数的平方多 56。这两个奇数是哪一对？",
+      "options": [
+        "27 和 29",
+        "13 和 15",
+        "11 和 13"
+      ],
+      "correct": 1,
+      "hint": "两数相差 2，因此两数的和是 56 的一半。",
+      "feedback": "两数之和为 28，中间偶数为 14。它的两侧是 13 和 15，且 15²－13²＝56。"
+    },
+    {
+      "id": "math.recover-neighbouring-odd-squares-from-their-gap.q2",
+      "topic": "math.recover-neighbouring-odd-squares-from-their-gap",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "能找出两个连续正奇数，使大数的平方比小数的平方多 44 吗？",
+      "options": [
+        "不能，44÷4＝11，不是偶数",
+        "能，两个数是 10 和 12",
+        "能，两个数是 21 和 23"
+      ],
+      "correct": 0,
+      "hint": "先由平方差找中间数，再检查两端的奇偶性。",
+      "feedback": "中间数只能是 44÷4＝11。由此得到 10 和 12，它们都是偶数，不合要求。21 与 23 的平方差为 88。"
+    },
+    {
+      "id": "math.align-four-tail-digits-in-a-complementary-product.q1",
+      "topic": "math.align-four-tail-digits-in-a-complementary-product",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "计算 203×297，已知 3＋97＝100，高位部分为 2×3＝6，低位乘积为 291。哪一个是正确结果？",
+      "options": [
+        "6291",
+        "600291",
+        "60291"
+      ],
+      "correct": 2,
+      "hint": "高位部分要乘 10000，低位要占四位。",
+      "feedback": "203×297＝10000×2×3＋3×97＝60000＋291＝60291，低位写作 0291。"
+    },
+    {
+      "id": "math.align-four-tail-digits-in-a-complementary-product.q2",
+      "topic": "math.align-four-tail-digits-in-a-complementary-product",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "有同学把 1201×1299 写成 15699。他已算出 12×13＝156，1×99＝99。怎样改正？",
+      "options": [
+        "高位乘 1000 再加 99，得 156099",
+        "高位乘 10000 再加 99，得 1560099",
+        "两数的末两位不能相加到 100，不能用此法"
+      ],
+      "correct": 1,
+      "hint": "1201 的末两位写作 01，它和 99 相加是多少？",
+      "feedback": "两数都以 12 个百为底，1＋99＝100。低位要写作 0099，结果为 156×10000＋99＝1560099。"
+    },
+    {
+      "id": "math.detect-a-total-row-counted-as-a-pie-sector.q1",
+      "topic": "math.detect-a-total-row-counted-as-a-pie-sector",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "图书角有文学书 30 本、科普书 20 本、其他书 10 本。作扇形图时误把“合计 60 本”也选成一类，软件按四行之和算占比。文学书会显示多少？",
+      "options": [
+        "25%",
+        "50%",
+        "30%"
+      ],
+      "correct": 0,
+      "hint": "分母加上最后一行后，软件共读入多少本？",
+      "feedback": "原来共 60 本，重复计入合计后，分母变成 120。文学书显示 30÷120＝25%，实际占 50%。"
+    },
+    {
+      "id": "math.detect-a-total-row-counted-as-a-pie-sector.q2",
+      "topic": "math.detect-a-total-row-counted-as-a-pie-sector",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "某扇形图已确认把所有互不重叠的分类和一行合计都选了进去。合计扇区为 50%，交通扇区准确显示为 12%。删去合计行后，交通扇区的圆心角是多少？",
+      "options": [
+        "43.2°",
+        "24°",
+        "86.4°"
+      ],
+      "correct": 2,
+      "hint": "先求交通的真实占比，再乘一周的度数。",
+      "feedback": "交通在真实总额中占 12%÷50%＝24%，所以角度为 360°×24%＝86.4°。43.2° 是误图中的角度。"
+    },
+    {
+      "id": "math.weight-sampled-group-means-by-represented-populations.q1",
+      "topic": "math.weight-sampled-group-means-by-represented-populations",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "甲区有 100 户，乙区有 300 户。各随机抽取 10 户，测得平均每户每周可回收纸张分别为 2 千克和 4 千克。按样本均值估计两区合起来平均每户每周有多少千克？",
+      "options": [
+        "3 千克",
+        "3.5 千克",
+        "2.5 千克"
+      ],
+      "correct": 1,
+      "hint": "甲、乙两区样本各有 10 户，但它们代表的户数一样多吗？",
+      "feedback": "甲估计 2×100＝200 千克，乙估计 4×300＝1200 千克。两区共 400 户，估计平均每户 1400÷400＝3.5 千克。"
+    },
+    {
+      "id": "math.weight-sampled-group-means-by-represented-populations.q2",
+      "topic": "math.weight-sampled-group-means-by-represented-populations",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "校内甲楼有 60 间教室，乙楼有 40 间。随机抽查甲楼 6 间、乙楼 12 间，平均每间图书分别有 30 本、45 本。要估计这两栋楼全部教室平均每间有多少本，哪项正确？",
+      "options": [
+        "40 本，按抽查间数 6 和 12 加权",
+        "37.5 本，按两栋楼等权计算",
+        "36 本，按教室总数 60 和 40 加权"
+      ],
+      "correct": 2,
+      "hint": "先分别估计两栋楼的图书总数。",
+      "feedback": "估计共有 60×30＋40×45＝3600 本，分属 100 间教室，平均 36 本。按 6 和 12 加权得到的是被抽查教室的平均数。"
+    },
+    {
+      "id": "math.distinguish-a-shared-peak-day-from-household-maxima.q1",
+      "topic": "math.distinguish-a-shared-peak-day-from-household-maxima",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "连续三天，甲户用电依次为 9、7、4 千瓦时，乙户依次为 2、6、8 千瓦时。两户哪一天合计用电最多？",
+      "options": [
+        "第 1 天，17 千瓦时",
+        "第 3 天，12 千瓦时",
+        "第 2 天，13 千瓦时"
+      ],
+      "correct": 2,
+      "hint": "先把相同日期的两个数相加。",
+      "feedback": "三天合计分别为 11、13、12 千瓦时。9 和 8 来自不同日期，17 千瓦时不能当作某一天的合计。"
+    },
+    {
+      "id": "math.distinguish-a-shared-peak-day-from-household-maxima.q2",
+      "topic": "math.distinguish-a-shared-peak-day-from-household-maxima",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "四天用电记录中，甲户每天依次为 5、8、8、6 千瓦时，乙户依次为 7、6、9、9 千瓦时。能否把两户各自的最高值相加，作为四天中最高的单日合计？",
+      "options": [
+        "能，第 3 天两户同时取到最高值",
+        "不能，只要任一户有并列最高就不行",
+        "能，第 4 天两户都取到最高值"
+      ],
+      "correct": 0,
+      "hint": "分别列出两户所有达到最高值的日期，看有没有共同的一天。",
+      "feedback": "甲的最高值在第 2、3 天，乙的在第 3、4 天。第 3 天同时达到各自最高值，合计 8＋9＝17 千瓦时，其他三天都不能更高。"
     }
   ]
 }

@@ -11031,7 +11031,8 @@
         "math.bnu-seven-upper-restore",
         "math.bnu-seven-upper-inner",
         "math.bnu-seven-upper-degree",
-        "math.decompose-two-side-strips-to-check-a-rectangle-expansion"
+        "math.decompose-two-side-strips-to-check-a-rectangle-expansion",
+        "math.reconstruct-a-missing-cross-product-in-a-grid"
       ],
       "questions": [
         "math.polynomial-membership-variable-in-denominator-or-power.q1",
@@ -11129,7 +11130,9 @@
         "math.real-operations-exact-cancellation-before-rounding.paired-model-14",
         "math.distribute-a-signed-monomial-across-all-terms.q3",
         "math.factor-monic-quadratic-by-pairing-integer-sum-and-product.q3",
-        "math.insert-parentheses-with-signed-groups-before-using-product-formula.q1"
+        "math.insert-parentheses-with-signed-groups-before-using-product-formula.q1",
+        "math.reconstruct-a-missing-cross-product-in-a-grid.q1",
+        "math.reconstruct-a-missing-cross-product-in-a-grid.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11270,7 +11273,9 @@
         "math.factorization-two-checks",
         "math.difference-square-match-signs",
         "math.factor-a-shared-measurement-unit-to-compare-two-quantities",
-        "math.retain-the-unit-after-extracting-an-entire-term"
+        "math.retain-the-unit-after-extracting-an-entire-term",
+        "math.normalize-reversed-binomial-powers-before-factoring",
+        "math.recover-neighbouring-odd-squares-from-their-gap"
       ],
       "questions": [
         "math.factor-common-term.q1",
@@ -11365,7 +11370,11 @@
         "math.pull-an-identical-polynomial-factor-out-of-several-terms.q1",
         "math.square-difference-factorization.q2",
         "math.retain-the-unit-after-extracting-an-entire-term.basic",
-        "math.retain-the-unit-after-extracting-an-entire-term.transfer"
+        "math.retain-the-unit-after-extracting-an-entire-term.transfer",
+        "math.normalize-reversed-binomial-powers-before-factoring.q1",
+        "math.normalize-reversed-binomial-powers-before-factoring.q2",
+        "math.recover-neighbouring-odd-squares-from-their-gap.q1",
+        "math.recover-neighbouring-odd-squares-from-their-gap.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11584,7 +11593,9 @@
         "math.bnu-seven-upper-induction",
         "math.bnu-seven-upper-odds",
         "math.bnu-seven-upper-border",
-        "math.read-a-lower-bound-for-pi-from-a-truncated-positive-series"
+        "math.read-a-lower-bound-for-pi-from-a-truncated-positive-series",
+        "math.prove-the-digit-sum-test-by-removing-place-value-groups",
+        "math.align-four-tail-digits-in-a-complementary-product"
       ],
       "questions": [
         "math.use-factorization-to-prove-integer-divisibility-without-enumeration.q1",
@@ -11632,7 +11643,11 @@
         "math.read-a-lower-bound-for-pi-from-a-truncated-positive-series.pep-nine-upper-chapter-review-p167-basic",
         "math.read-a-lower-bound-for-pi-from-a-truncated-positive-series.pep-nine-upper-chapter-review-p167-transfer",
         "math.factor-a-shared-measurement-unit-to-compare-two-quantities.paired-model-20",
-        "math.linear-combination-target-without-solving-all-variables.q3"
+        "math.linear-combination-target-without-solving-all-variables.q3",
+        "math.prove-the-digit-sum-test-by-removing-place-value-groups.q1",
+        "math.prove-the-digit-sum-test-by-removing-place-value-groups.q2",
+        "math.align-four-tail-digits-in-a-complementary-product.q1",
+        "math.align-four-tail-digits-in-a-complementary-product.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12033,7 +12048,8 @@
         "math.bnu-eight-upper-density",
         "math.bnu-eight-upper-baggage",
         "math.bnu-eight-upper-rods",
-        "math.bnu-eight-upper-refine"
+        "math.bnu-eight-upper-refine",
+        "math.account-for-each-new-chain-in-a-stick-figure-system"
       ],
       "questions": [
         "math.system-elimination.q1",
@@ -12132,7 +12148,9 @@
         "math.derive-system-from-count-total-and-weighted-total.paired-model-27",
         "math.rate-pair-from-opposite-and-same-direction-laps.paired-model-28",
         "math.equivalent-system-replace-one-row-and-recover.q3",
-        "math.substitution-isolate-variable-with-unit-coefficient.q3"
+        "math.substitution-isolate-variable-with-unit-coefficient.q3",
+        "math.account-for-each-new-chain-in-a-stick-figure-system.q1",
+        "math.account-for-each-new-chain-in-a-stick-figure-system.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12348,7 +12366,8 @@
         "math.choose-higher-volume-from-equal-profit-roots",
         "math.separate-equation-solutions-from-feasible-answers",
         "math.bnu-eight-upper-tickets",
-        "math.check-intersections-and-width-constraints-in-path-grids"
+        "math.check-intersections-and-width-constraints-in-path-grids",
+        "math.check-room-upgrades-by-preserving-beds-and-room-count"
       ],
       "questions": [
         "math.equation-solution-feasibility-units-and-discrete-count.q1",
@@ -12409,7 +12428,9 @@
         "math.derive-a-quadratic-model-for-a-uniform-width-border.paired-model-34",
         "math.translate-an-increasing-row-stack-into-a-triangular-total-model.paired-model-35",
         "math.check-intersections-and-width-constraints-in-path-grids.q1",
-        "math.check-intersections-and-width-constraints-in-path-grids.q2"
+        "math.check-intersections-and-width-constraints-in-path-grids.q2",
+        "math.check-room-upgrades-by-preserving-beds-and-room-count.q1",
+        "math.check-room-upgrades-by-preserving-beds-and-room-count.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12438,7 +12459,8 @@
         "math.bnu-eight-lower-ordered",
         "math.bnu-eight-lower-labels",
         "math.bnu-eight-lower-changes",
-        "math.upper-bound-speed-sign"
+        "math.upper-bound-speed-sign",
+        "math.audit-two-sign-reversals-in-an-inequality-argument"
       ],
       "questions": [
         "math.model-linear-threshold-with-fixed-part-and-unit-change.q1",
@@ -12490,7 +12512,9 @@
         "math.bnu-eight-lower-changes.r340-p75-basic",
         "math.bnu-eight-lower-changes.r340-p75-transfer",
         "math.upper-bound-speed-sign.r670.basic",
-        "math.upper-bound-speed-sign.r670.transfer"
+        "math.upper-bound-speed-sign.r670.transfer",
+        "math.audit-two-sign-reversals-in-an-inequality-argument.q1",
+        "math.audit-two-sign-reversals-in-an-inequality-argument.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12518,7 +12542,8 @@
         "math.bnu-eight-lower-overlap",
         "math.bnu-eight-lower-bounds",
         "math.bnu-eight-lower-weaker",
-        "math.bnu-eight-lower-recover"
+        "math.bnu-eight-lower-recover",
+        "math.distinguish-journey-bounds-from-attainable-times"
       ],
       "questions": [
         "math.solve-linear-inequality-with-variables-on-both-sides.q1",
@@ -12574,7 +12599,9 @@
         "math.bnu-eight-lower-recover.r340-p78-basic",
         "math.bnu-eight-lower-recover.r340-p78-transfer",
         "math.inequality-constant-true-false-after-variables-cancel.q3",
-        "math.test-inequality-solution-and-distinguish-from-whole-set.q1"
+        "math.test-inequality-solution-and-distinguish-from-whole-set.q1",
+        "math.distinguish-journey-bounds-from-attainable-times.q1",
+        "math.distinguish-journey-bounds-from-attainable-times.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12600,7 +12627,8 @@
         "math.bnu-eight-lower-tourist",
         "math.bnu-eight-lower-flags",
         "math.bnu-eight-lower-thickness",
-        "math.bnu-eight-lower-cargo"
+        "math.bnu-eight-lower-cargo",
+        "math.plan-additional-plantings-against-a-net-absorption-target"
       ],
       "questions": [
         "math.model-linear-threshold-with-fixed-part-and-unit-change.q1",
@@ -12642,7 +12670,9 @@
         "math.bnu-eight-lower-thickness.r340-p73-transfer",
         "math.bnu-eight-lower-cargo.r340-p74-basic",
         "math.bnu-eight-lower-cargo.r340-p74-transfer",
-        "math.report-certified-decimal-precision-from-an-interval-for-pi.paired-model-36"
+        "math.report-certified-decimal-precision-from-an-interval-for-pi.paired-model-36",
+        "math.plan-additional-plantings-against-a-net-absorption-target.q1",
+        "math.plan-additional-plantings-against-a-net-absorption-target.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14380,7 +14410,8 @@
         "math.bnu-eight-upper-alternate-test",
         "math.bnu-eight-upper-supplementary-test",
         "math.bnu-eight-upper-half-angle-lines",
-        "math.bnu-eight-lower-parallel-test"
+        "math.bnu-eight-lower-parallel-test",
+        "math.route-a-parallel-line-proof-through-a-third-angle"
       ],
       "questions": [
         "math.derive-parallel-angle-relations-by-local-pair-substitution.q1",
@@ -14398,7 +14429,9 @@
         "math.bnu-eight-upper-half-angle-lines.r339-p198-transfer",
         "math.bnu-eight-lower-parallel-test.r340-p165-basic",
         "math.bnu-eight-lower-parallel-test.r340-p165-transfer",
-        "math.derive-parallel-angle-relations-by-local-pair-substitution.q3"
+        "math.derive-parallel-angle-relations-by-local-pair-substitution.q3",
+        "math.route-a-parallel-line-proof-through-a-third-angle.q1",
+        "math.route-a-parallel-line-proof-through-a-third-angle.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18784,7 +18817,8 @@
         "math.bnu-seven-upper-f-survey-review",
         "math.detect-identifier-collisions-before-combining-anonymous-class-measurements",
         "math.bnu-eight-upper-team-centres",
-        "math.bnu-eight-upper-software-range"
+        "math.bnu-eight-upper-software-range",
+        "math.distinguish-a-shared-peak-day-from-household-maxima"
       ],
       "questions": [
         "math.survey-neutral-question-and-specified-reference-window.q1",
@@ -18851,7 +18885,9 @@
         "math.daylight-keep-city-date-and-clock-convention-consistent.q1",
         "math.daylight-keep-city-date-and-clock-convention-consistent.q3",
         "math.keep-distinct-data-views-when-summary-input-has-blanks-or-duplicates.q3",
-        "math.normalize-repeat-attempts-to-a-common-observation-rule.q3"
+        "math.normalize-repeat-attempts-to-a-common-observation-rule.q3",
+        "math.distinguish-a-shared-peak-day-from-household-maxima.q1",
+        "math.distinguish-a-shared-peak-day-from-household-maxima.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18874,7 +18910,8 @@
         "math.bnu-seven-upper-f-angle-back",
         "math.bnu-seven-upper-f-rounding",
         "math.bnu-seven-upper-f-sector-split",
-        "math.bnu-seven-upper-f-slice-total"
+        "math.bnu-seven-upper-f-slice-total",
+        "math.detect-a-total-row-counted-as-a-pie-sector"
       ],
       "questions": [
         "math.recover-total-and-missing-category-from-linked-charts.q1",
@@ -18913,7 +18950,9 @@
         "math.bnu-seven-upper-f-sector-split.r350-p188-transfer",
         "math.bnu-seven-upper-f-slice-total.r350-p194-basic",
         "math.bnu-seven-upper-f-slice-total.r350-p194-transfer",
-        "math.audit-bar-chart-visual-proportion-and-display-context.q1"
+        "math.audit-bar-chart-visual-proportion-and-display-context.q1",
+        "math.detect-a-total-row-counted-as-a-pie-sector.q1",
+        "math.detect-a-total-row-counted-as-a-pie-sector.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18957,7 +18996,8 @@
         "math.bnu-eight-upper-shoe-mode",
         "math.bnu-eight-lower-waste",
         "math.judges-trim-denominator",
-        "math.disprove-a-universal-limit-with-an-unchanged-mean"
+        "math.disprove-a-universal-limit-with-an-unchanged-mean",
+        "math.weight-sampled-group-means-by-represented-populations"
       ],
       "questions": [
         "math.weighted-average-frequency.q1",
@@ -19054,7 +19094,9 @@
         "math.recover-a-missing-component-in-a-weighted-average.q1",
         "math.recover-a-missing-component-in-a-weighted-average.q3",
         "math.disprove-a-universal-limit-with-an-unchanged-mean.q1",
-        "math.disprove-a-universal-limit-with-an-unchanged-mean.q2"
+        "math.disprove-a-universal-limit-with-an-unchanged-mean.q2",
+        "math.weight-sampled-group-means-by-represented-populations.q1",
+        "math.weight-sampled-group-means-by-represented-populations.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
