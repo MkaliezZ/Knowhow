@@ -98,7 +98,11 @@ class GradeNineMathEnglish(unittest.TestCase):
                 available = {t['subject'] for t in neighbors for e in t['editions']
                              if '五四' in e['name'] and e.get('grade', t['grade']) <= p['grade']
                              and len(e.get('diagnostic_questions', [])) == 2}
-                self.assertEqual(available, {topics[p['topic']]['subject'], '语文'})
+                expected = {topics[p['topic']]['subject'], '语文'}
+                if p['topic'] == 'math.radius-boundary-test':
+                    # MA9-L10 adds an English measurement task with its own five-four pair.
+                    expected.add('英语')
+                self.assertEqual(available, expected)
 
     def test_illustrations_and_page_identity(self):
         groups = {}

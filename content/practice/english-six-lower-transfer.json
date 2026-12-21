@@ -38,7 +38,7 @@
     "topic": "english.graduation-reflect-on-one-skill-and-evidence",
     "peer": "civics.compare-two-matched-practice-records-before-claiming-progress",
     "prompt": "同伴说你六月的发音一定更好了。用英语说出记录能证明的变化，再提出一种核查发音的方法。",
-    "model": "In June I used only three key words. We can listen to recordings of the same words from both months.",
+    "model": "I used fewer notes in June than in September. If we have recordings from both months, we can listen to the same words and compare.",
     "rubric": "说出提示方式变化，提出可比较的发音证据。"
   },
   {
@@ -79,16 +79,16 @@
   {
     "topic": "english.structure-a-short-english-talk-around-a-question-evidence-and-action",
     "peer": "math.sh54-3a-restore-total-from-three-parts",
-    "prompt": "上周三个小组共节约了材料中所写的张数。前两组分别节约 8 张和 7 张。列式求第三组节约的张数，用英语报告。",
-    "model": "20 − 8 − 7 = 5. Group Three saved five sheets last week.",
+    "prompt": "上周三个小组共节约了材料中所写的张数。前两组分别节约 8 张和 7 张。列式求第三组节约的张数，用加法核对总数，再用英语报告。",
+    "model": "20 − 8 − 7 = 5. 8 + 7 + 5 = 20. Group Three saved five sheets last week.",
     "rubric": "三组相加等于20，英文说明组别、数量和时间。"
   },
   {
     "topic": "english.test-a-small-invention-compare-evidence-and-claim",
     "peer": "math.random-repeated-results-data-tendency-limits",
-    "prompt": "改写 B always holds more coins. 说出本次相差多少枚，并提出下一次如何公平复测。",
-    "model": "B held two more coins in this test. Test both bridges again with the same kind of coins.",
-    "rubric": "差值正确，限定本次结果并说明相同测试条件。"
+    "prompt": "改写 B always holds more coins. 说出本次相差多少枚，并用英语建议下一轮怎样控制硬币种类和摆放位置。",
+    "model": "B held two more coins in this test. Use the same kind of coins again and put them in the middle of each bridge.",
+    "rubric": "保留本次两枚的差距，说明两桥应使用同种硬币、放在相同位置，避免把一次结果推广到每次。"
   },
   {
     "topic": "english.then-now-compare-same-indicator-with-dated-records",
@@ -120,10 +120,10 @@
   },
   {
     "topic": "english.use-an-english-screen-rule-to-protect-personal-information",
-    "peer": "civics.private-info",
-    "prompt": "同伴建议直接把原图发到公共网页。用英文说明先处理什么信息，以及作业应保存在哪里。",
-    "model": "Remove the phone number. Save the drawing in Class Work. Do not post the original online.",
-    "rubric": "保护电话号码，明确保存位置，避免公开原图。"
+    "peer": "civics.distinguish-displayable-project-details-from-private-details-on-a-draft",
+    "prompt": "同伴想把原图直接发到公共网页。用英文说明原图为何不能发、怎样处理号码、改好的作业应保存在哪里。",
+    "model": "Do not post the original online. It shows a phone number. Remove the number and save the drawing in Class Work.",
+    "rubric": "区分可保留的画和应去掉的个人资料。说明原图不能公开的原因，保存位置正确。"
   },
   {
     "topic": "english.write-a-greeting-card-fit-occasion-and-reader",

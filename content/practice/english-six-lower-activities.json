@@ -16,16 +16,16 @@
   {
     "topic": "english.cross-check-person-action-and-time-in-two-english-sources",
     "material": "Diary: On May 6, Lin drew the map. / Notice: On May 8, Lan showed the map.",
-    "prompt": "同学说 Lan drew the map on May 8. 用两句英语订正，分别说清谁在何时做了什么。",
+    "prompt": "草稿把两项记录合成了 Lan drew the map on May 8. 只用有记录的事实改成两句英语，分别说清谁在何时做了什么。",
     "model": "Lin drew the map on May 6. Lan showed it on May 8.",
     "rubric": "区分 Lin 与 Lan，没有把制作和展示合成一件事。"
   },
   {
     "topic": "english.event-host-give-cue-and-hand-over-clearly",
-    "material": "Now: Ben finishes a song. Next: Mei tells a story.",
+    "material": "Now: Ben finishes a song. Idea: Tom could dance next. Final plan: Mei tells a story next.",
     "prompt": "你是主持人。先感谢刚结束的表演者，再介绍下一位并给她出场信号。",
     "model": "Thank you, Ben! Next, Mei will tell us a story. Mei, please come on stage.",
-    "rubric": "点名准确，说明节目，下一位听得出何时行动。"
+    "rubric": "感谢前一位，下一位的姓名和节目准确，并给出明确的出场信号。"
   },
   {
     "topic": "english.festival-feature-compare-one-shared-dimension",
@@ -36,9 +36,9 @@
   },
   {
     "topic": "english.graduation-reflect-on-one-skill-and-evidence",
-    "material": "September: I read my whole talk. June: I spoke with three key words.",
+    "material": "September 2025: I read my whole talk. June 2026: I spoke using only three key words.",
     "prompt": "用英语写出一项进步、一条证据和下次准备做的事。",
-    "model": "I can speak with fewer notes. In June I used only three key words. Next time I will look at the audience more.",
+    "model": "I can speak with fewer notes. In September I read my whole talk, but in June I used only three key words. Next time I will look at the audience more.",
     "rubric": "证据来自记录，下一步可执行，没有把计划当成绩。"
   },
   {
@@ -52,40 +52,40 @@
     "topic": "english.old-new-technology-compare-what-a-task-can-do",
     "material": "Letter: words and a photo, three days. Phone call: voice, right away.",
     "prompt": "按这份记录，用英语说明急需听到声音和需要收到照片时各选什么，解释原因。",
-    "model": "I would call to hear a voice now. I would send the photo by letter. It takes three days.",
+    "model": "I would call because I can hear a voice right away. I would send a letter because I can put a photo in it. It takes three days.",
     "rubric": "只按给定记录比较信息形式与耗时。"
   },
   {
     "topic": "english.read-short-play-speaker-stage-directions-and-cue",
     "material": "Jo: Ready? [Jo opens the box.] Kai: A kite!",
     "prompt": "两人分角色演出这段英语短剧。指出方括号里的内容要怎样表现，Kai 何时接话。",
-    "model": "Jo says “Ready?” and opens the box. Kai then says “A kite!”",
+    "model": "Jo says “Ready?” and opens the box without reading the words in brackets aloud. When the box is open, Kai says “A kite!”",
     "rubric": "说话人和顺序正确，动作提示用表演完成。"
   },
   {
     "topic": "english.revise-an-english-poster-sentence-and-recheck-the-source",
     "material": "Source: On Tuesday, Bo planted four trees. Draft: Bo helped. Feedback: What did Bo do? When?",
-    "prompt": "根据反馈把草稿改成一句有事实依据的英文海报文案，指出新增信息的出处。",
-    "model": "Bo planted four trees on Tuesday.",
-    "rubric": "行动、数量和时间均能在来源卡上找到。"
+    "prompt": "按反馈把草稿改成一句英文海报文案。另写一条核对说明，指出新增信息的出处。",
+    "model": "Bo planted four trees on Tuesday. 新增的行动、数量和时间都见 Source 卡。",
+    "rubric": "海报只有一句，行动、数量和时间准确。说明中将新增事实归于来源卡，反馈只提出了问题。"
   },
   {
     "topic": "english.story-resolve-conflict-from-two-perspectives",
-    "material": "Ava needs a quiet room to read. Max needs a room to practise a song. The music room is free.",
-    "prompt": "用英文分别复述两人的需要，再提出能兼顾双方的安排。",
-    "model": "Ava needs quiet to read. Max needs to sing. Max can use the music room while Ava reads here.",
-    "rubric": "说清双方需要，办法解决冲突且没有虚构第三间房。"
+    "material": "Ava needs quiet to read. Max promised to be quiet in the reading room. He needs to practise a song now. The music room is free.",
+    "prompt": "用英语复述两人的需要，再提出既能解决困难又能让 Max 遵守承诺的安排。",
+    "model": "Ava needs quiet to read. Max needs to practise his song. Max can sing in the music room while Ava reads in the reading room.",
+    "rubric": "说清安静阅读和练歌的需要，安排能让 Max 遵守在阅览室保持安静的承诺。"
   },
   {
     "topic": "english.structure-a-short-english-talk-around-a-question-evidence-and-action",
     "material": "Question: How can we save paper? Our class used both sides and saved 20 sheets last week.",
-    "prompt": "用三句英语回答问题、引用证据并说明你下一步的行动。",
+    "prompt": "同桌问材料中的问题。用三句英语口头回答，提出做法、引用证据并说明下一步的行动。",
     "model": "We can use both sides. Our class saved 20 sheets last week. I will use both sides of my notebook pages.",
     "rubric": "数字和时段准确，建议与证据一致。"
   },
   {
     "topic": "english.test-a-small-invention-compare-evidence-and-claim",
-    "material": "Paper bridge test: A held 4 coins. B held 6 coins. One test each.",
+    "material": "Paper bridge test: A held 4 coins. B held 6 coins. One test each. We used the same kind of coins.",
     "prompt": "用英语写一句本次比较结果，再回应“B always holds more.”",
     "model": "B held two more coins in this test. We need more tests before we say “always”.",
     "rubric": "只说明本次相差两枚，不把一次结果推广到每次。"
@@ -115,12 +115,12 @@
     "topic": "english.tradition-description-separate-story-and-practice",
     "material": "Story: A bird brought the first seed. Family diary: We planted seeds on Sunday. Town notice: A seed fair takes place every spring.",
     "prompt": "分别用英语转述故事、家庭经历和当代活动，用开头词标明出处。",
-    "model": "The story says a bird brought the first seed. We planted seeds on Sunday. The notice says there is a fair every spring.",
-    "rubric": "没有把传说当作亲历，也没有将一次经历说成普遍习俗。"
+    "model": "The story says a bird brought the first seed. Our family diary says we planted seeds on Sunday. The town notice says there is a seed fair every spring.",
+    "rubric": "三句分别指明故事、家庭日记和小镇通知。没有把传说当作亲历，也没有将一次经历说成普遍习俗。"
   },
   {
     "topic": "english.use-an-english-screen-rule-to-protect-personal-information",
-    "material": "Computer room: Save your drawing in Class Work. Do not post phone numbers. A drawing shows a phone number.",
+    "material": "Computer room: Remove phone numbers before saving your work. Save your drawing in Class Work. Do not post phone numbers. Your drawing shows a phone number.",
     "prompt": "用两句英语告诉同伴先去掉什么，再把作品保存在哪里。",
     "model": "Remove the phone number. Save the drawing in Class Work.",
     "rubric": "同时满足保护信息和保存作品两条要求。"
@@ -134,9 +134,9 @@
   },
   {
     "topic": "english.write-a-thank-you-mention-a-specific-action",
-    "material": "Leo showed you how to read a bus map. You found the right stop.",
+    "material": "You are Pat. Leo showed you how to read a bus map. You found the right stop.",
     "prompt": "给 Leo 写一张英文感谢短笺，提到他做的事以及给你的帮助，末尾署名。",
-    "model": "Dear Leo, thank you for showing me how to read the bus map. I found the right stop. From, Pat.",
+    "model": "Dear Leo, thank you for showing me how to read the bus map. I found the right stop. / From Pat",
     "rubric": "对象明确，感谢具体行动，结果与题设一致，有署名。"
   }
 ]

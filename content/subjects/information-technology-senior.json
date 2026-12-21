@@ -5145,6 +5145,21 @@
             "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.q1",
             "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.q2"
           ]
+        },
+        {
+          "name": "清华大学出版社创客教育读本",
+          "volume": "App Inventor 安卓手机应用开发简易入门",
+          "reader": "https://www.tup.tsinghua.edu.cn/booksCenter/book_06704901.html",
+          "grade": 12,
+          "band": "高中",
+          "unit": "第一章 App Inventor 的前世今生",
+          "chapter": "第三节 · 1.3.4 连接调试 · 图 1-3-4、图 1-3-5 · 第8页 · 从已知状态重放操作",
+          "location": "印刷第 8 页 · PDF 第 8 页。图 1-3-5 把连接模拟器与无线连接、USB 连接真机列为不同测试路径。复位后的点击顺序、撤销记录与真机成像检查是原创验收任务。",
+          "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/067049-01.pdf#page=8",
+          "diagnostic_questions": [
+            "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r694.basic",
+            "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r694.transfer"
+          ]
         }
       ]
     },
@@ -6920,6 +6935,21 @@
             "it.senior-edit-and-restore-paired-collections-in-mobile-storage.q1",
             "it.senior-edit-and-restore-paired-collections-in-mobile-storage.q2"
           ]
+        },
+        {
+          "name": "Lyra Logan 教材配套练习解答册（境外补充）",
+          "volume": "Learn to Program with App Inventor · “On Your Own” Solutions",
+          "reader": "https://www.programwithappinventor.org/book-updates-and-downloads",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Chapter 5 · Beat the Bus",
+          "chapter": "On Your Own · Possible Solutions · Exercise 1 · 第9页 · 让地点与地址保持同序",
+          "location": "印刷第 9 页 · PDF 第 10 页。练习解答用地点选择器的 SelectionIndex 在地址表中取出同序地址。删除两表同一项、写回本地并在重开时复核，按 Mobile CSP 3.9.2 的双表维护方法迁移。",
+          "reference": "https://www.programwithappinventor.org/_files/ugd/9823ab_6bf1078848c54ccfb9b8903d3c2ed144.pdf#page=10",
+          "diagnostic_questions": [
+            "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r694.basic",
+            "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r694.transfer"
+          ]
         }
       ]
     },
@@ -7008,6 +7038,21 @@
           "diagnostic_questions": [
             "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.q1",
             "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.q2"
+          ]
+        },
+        {
+          "name": "Lyra Logan 教材配套练习解答册（境外补充）",
+          "volume": "Learn to Program with App Inventor · “On Your Own” Solutions",
+          "reader": "https://www.programwithappinventor.org/book-updates-and-downloads",
+          "grade": 12,
+          "band": "高中",
+          "unit": "Chapter 8 · Virtual Shades",
+          "chapter": "On Your Own · Possible Solutions · Exercises 1–2 · 第17页 · 区分发起操作和结果返回",
+          "location": "印刷第 17 页 · PDF 第 18 页。练习 1 按选中序号取颜色，练习 2 把发起识别的 GetText 与接收结果的 AfterGettingText 分开。网络读回、选项标记及请求序号是迁移条件。",
+          "reference": "https://www.programwithappinventor.org/_files/ugd/9823ab_6bf1078848c54ccfb9b8903d3c2ed144.pdf#page=18",
+          "diagnostic_questions": [
+            "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r694.basic",
+            "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r694.transfer"
           ]
         }
       ]
@@ -15207,6 +15252,102 @@
       "correct": 0,
       "hint": "找出退出的分支里新增的那项选择。",
       "feedback": "只撤销乙暂选的2号。甲仍在1号，清空全部会破坏上层选择，保留2号则会误排除后续安排。"
+    },
+    {
+      "id": "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r694.basic",
+      "topic": "it.senior-edit-and-restore-paired-collections-in-mobile-storage",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "校园导览应用从本地读出地点表［画室，琴房，剧场］和对应地址表［东楼，南楼，西楼］。地点选择器沿用该顺序，序号从 1 开始。选中“琴房”后，怎样让提示框显示配对地址？",
+      "options": [
+        "按选中序号 2 读取地址表第二项“南楼”",
+        "把序号 2 当成要跳过的项数，读取“西楼”",
+        "用序号 2 再读地点表，显示“琴房”"
+      ],
+      "correct": 0,
+      "hint": "两张表中同一位置的两项描述同一地点。",
+      "feedback": "选择器给出位置，提示框需要地址。用这个位置查询地址表即可读出南楼，跳过两项会误取第三个地址。"
+    },
+    {
+      "id": "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r694.transfer",
+      "topic": "it.senior-edit-and-restore-paired-collections-in-mobile-storage",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "器材应用的本地库按同一顺序保存器材［笛 F1，鼓 D2，鼓 D1］和柜号［6，4，9］。界面按维修优先级把“鼓 D2”排到首行，原库顺序未变。撤下首行器材后，哪项保存与复查能证明其余器材仍配对？",
+      "options": [
+        "按显示位置删两表的第一项，写回两表，重开后检查各有两项",
+        "按编号 D2 找到原表第二项，两表同删该项并分别写回，重开后核对 F1 配 6、D1 配 9",
+        "从器材表删除 D2，只写回器材表，重开后核对两件器材的编号"
+      ],
+      "correct": 1,
+      "hint": "先按唯一编号找到原表位置，重开后还要看从本地读出的每一对。",
+      "feedback": "D2 在显示首行，却在原表第二项，对应柜号 4。同步删除并写回两表后逐对重读，能查出误删 F1 或让 D1 错配柜号 4 的问题。"
+    },
+    {
+      "id": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r694.basic",
+      "topic": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "画板按下“口述”后调用 GetText，识别完成时才触发 AfterGettingText(result)。扩展功能要求把本轮成功识别的文字发给课堂服务器。上一轮的文字仍在画板上，应在哪一步取本轮文字？",
+      "options": [
+        "按下按钮时，直接读画板上的旧文字",
+        "调用 GetText 后，等固定一秒再读旧文本框",
+        "等本轮 AfterGettingText 触发且结果有效，再取它的 result 发送"
+      ],
+      "correct": 2,
+      "hint": "区分开始识别与真正拿到本轮结果的时点。",
+      "feedback": "按钮点击只能说明开始识别。本轮有效文字随完成事件返回，固定等待时长无法保证识别已完成。发到课堂服务器是新增功能。"
+    },
+    {
+      "id": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r694.transfer",
+      "topic": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "手机给当前选中的画笔查询云端配色，只显示当前画笔最后一次请求的结果。先后发出“细笔 21”“粗笔 22”“细笔 23”。现选细笔，回执按“细笔 23 青色、细笔 21 红色、粗笔 22 黑色”到达。应如何刷新？",
+      "options": [
+        "收到细笔 23 时显示青色，后两条均不改动",
+        "凡是细笔的结果都显示，最后变成红色",
+        "每次都采用最后到达的颜色，先青再红再黑"
+      ],
+      "correct": 0,
+      "hint": "按每条回执核对当前画笔和该笔最新一次请求号。",
+      "feedback": "粗笔 22 属于另一对象。细笔 21 虽属当前画笔，但早于 23 发出。只有细笔 23 同时满足两个条件，最后仍应是青色。"
+    },
+    {
+      "id": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r694.basic",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "机房电脑已安装配套模拟器，手边没有手机。原型约定首次打开显示“未选”，按“蓝队”后显示“已选蓝队”。哪条记录能复查这次交互？",
+      "options": [
+        "用 USB 连接手机，记录能否找到设备",
+        "连接模拟器，重置后记下“未选”，按“蓝队”再核对“已选蓝队”",
+        "将项目保存到云端，查看文件名是否正确"
+      ],
+      "correct": 1,
+      "hint": "先核对可用设备，再看记录中能否还原一次状态变化。",
+      "feedback": "模拟器可以在没有手机的条件下检验按钮与文字的联动。先记录初始状态，再核对点击后的结果，别人才能按相同路径重试。"
+    },
+    {
+      "id": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r694.transfer",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "展品登记原型允许更换照片，取消更换应保留原图。模拟器能注入样图，不能模拟真实镜头的暗光表现。哪项验收既能复现取消操作，又清楚交代了证据范围？",
+      "options": [
+        "只测确认换图一次，就把取消换图也记为通过",
+        "装入甲图后预览乙图并取消，若回到甲图，就判定真机暗光拍摄也合格",
+        "重置后确认甲图，再选乙图并取消，核对预览和保存结果均为甲图，暗光拍摄另用真机测"
+      ],
+      "correct": 2,
+      "hint": "把取消前后的应用状态与镜头的实体表现分开。",
+      "feedback": "先建立已保存的甲图，再执行选择和取消，才能核对取消后是否误换原图。模拟器中的样图只能检验程序行为，镜头表现还需实拍。"
     }
   ]
 }

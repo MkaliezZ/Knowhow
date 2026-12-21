@@ -166,6 +166,21 @@ def write_pairs(archive, pages, web=None):
         table(archive, entry('teacher/网页与选练.csv'), sections)
 
 
+def write_companion_tasks(archive, lessons):
+    student = [['编号', '版本', '册次', '活动方式', '任务', '我的回答']]
+    teacher = [['编号', '知识点编号', '教师准备', '参考回答', '关联学科', '关联年级', '关联知识点',
+                '关联理由', '同册起始页', '起始页课标', '基础题', '迁移题', '同册补充页基础题', '同册补充页迁移题']]
+    for lesson in lessons:
+        book = lesson['textbook']
+        for task in (lesson, lesson['related']):
+            student.append([task['id'], book['name'], book['volume'], task['mode'], task['prompt'], ''])
+            teacher.append([task['id'], task['topic'], task['teacher'], task['model'], task['peer_subject'],
+                            task['peer_grade'], task['peer_title'], task['reason'], book['reference'],
+                            lesson['section'], *book['diagnostic_questions'], *lesson['related']['questions']])
+    table(archive, entry('student/九下数学关联练习.csv'), student)
+    table(archive, entry('teacher/九下数学关联练习参考.csv'), teacher)
+
+
 def build(directory, output):
     pages_file = directory / 'pages.json'
     unit_file = directory / 'english.json'
@@ -183,6 +198,11 @@ def build(directory, output):
                 for path in sorted((directory / 'pep-check').glob('*')):
                     if path.name in ('README.md', 'checklist.csv'):
                         put(archive, path.relative_to(directory).as_posix(), path.read_bytes())
+                if (directory / 'lessons.json').exists():
+                    for name in ('pe.md', 'it.md', 'pep-check/SOURCE.md', 'pep-check/teacher.csv',
+                                 'pep-check/review.json', 'pep-check/sources.json', 'pep-check/excluded.json'):
+                        put(archive, name, (directory / name).read_bytes())
+                    write_companion_tasks(archive, read(directory / 'lessons.json'))
                 if has_unit:
                     write_english_unit(archive, unit)
                 web = directory / 'web.json'
