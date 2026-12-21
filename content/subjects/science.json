@@ -13343,6 +13343,21 @@
             "science.diagram-flowchart-decision.original-records-grade-5-p62-basic",
             "science.diagram-flowchart-decision.original-records-grade-5-p62-transfer"
           ]
+        },
+        {
+          "name": "义务教育信息科技教学指南（国家平台）",
+          "volume": "五年级全一册 · 身边的算法",
+          "location": "印刷第37页（国家平台第38图）。指南以购票为例，用菱形和两条箭头表示条件分支。右栏提示改用互补条件再画流程。纸塔、遮光盒的验收要求均为原创题设。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/38.jpg",
+          "grade": 5,
+          "unit": "第二单元 算法结构与描述",
+          "chapter": "第6课 判断选择用分支 · 印刷第37页 · 验收条件的两个出口",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=4830d3da-e4cb-4538-74b5-2ecf95cde234&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "小学",
+          "diagnostic_questions": [
+            "science.diagram-flowchart-decision.r713-reading-basic",
+            "science.diagram-flowchart-decision.r713-reading-transfer"
+          ]
         }
       ]
     },
@@ -13715,6 +13730,21 @@
           "diagnostic_questions": [
             "science.data-zero-missing-record-meaning.original-records-grade-3-p12-basic",
             "science.data-zero-missing-record-meaning.original-records-grade-3-p12-transfer"
+          ]
+        },
+        {
+          "name": "京津冀城市群生态环境变化国家野外科学观测研究站（数据说明）",
+          "volume": "2015–2023年京津冀国家野外站（中国科学院北京城市生态系统研究站）气象数据集",
+          "grade": 5,
+          "location": "印刷第8页（PDF文件第8页）。表3的降雨量记录规则提及微量降水，要求全天缺测时日合计仍记为缺测，有有效记录时按有效记录合计。题中的站点、时段和零值均为原创情境。",
+          "reference": "https://files.sciengine.com/pdfs/2096-2223/B9AD0519AC8447F6B5381DA6278148D7.pdf#page=8",
+          "chapter": "表3 气象监测数据质量控制方法 · 印刷第8页 · 实测为零、微量与缺测",
+          "unit": "观测资料补充 · 降雨量记录",
+          "reader": "https://files.sciengine.com/pdfs/2096-2223/B9AD0519AC8447F6B5381DA6278148D7.pdf",
+          "band": "小学",
+          "diagnostic_questions": [
+            "science.data-zero-missing-record-meaning.r713-reading-basic",
+            "science.data-zero-missing-record-meaning.r713-reading-transfer"
           ]
         }
       ]
@@ -17903,6 +17933,21 @@
           "diagnostic_questions": [
             "science.pond-clouding-light-ecosystem-cause-check.original-records-grade-5-p54-basic",
             "science.pond-clouding-light-ecosystem-cause-check.original-records-grade-5-p54-transfer"
+          ]
+        },
+        {
+          "name": "美国环境保护署 EPA（补充阅读）",
+          "volume": "Water Quality Parameter Factsheet · Turbidity",
+          "grade": 6,
+          "location": "印刷第1页（PDF文件第1页）。资料说明悬浮颗粒增多可减少透入水下的光，影响沉水植物利用光。池塘日期、深度和亮度读数为原创题设。",
+          "reference": "https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_turbidity.pdf#page=1",
+          "chapter": "Turbidity · 印刷第1页 · 用对照记录解释沉水植物的光照条件",
+          "unit": "水质原理补充 · 水下光照",
+          "reader": "https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_turbidity.pdf",
+          "band": "小学",
+          "diagnostic_questions": [
+            "science.pond-clouding-light-ecosystem-cause-check.r713-reading-basic",
+            "science.pond-clouding-light-ecosystem-cause-check.r713-reading-transfer"
           ]
         }
       ]
@@ -51285,6 +51330,42 @@
       "unlocks": "science.distinguish-animal-contact-from-detection-evidence",
       "strength": "helpful",
       "reason": "指出同伴推断与记录的差距，再约定回看哪段画面，有助于复查解释。"
+    },
+    {
+      "prerequisite": "science.prototype-before-after-same-test",
+      "unlocks": "science.diagram-flowchart-decision",
+      "strength": "helpful",
+      "reason": "按同一测试方法比较改动前后的表现，流程才能凭同一个门槛决定是否通过。"
+    },
+    {
+      "prerequisite": "math.classify-integer-measurements-on-the-boundaries-of-bands",
+      "unlocks": "science.diagram-flowchart-decision",
+      "strength": "helpful",
+      "reason": "按是、否出口各试走一次，检查边界值是否会被送到错误的动作。"
+    },
+    {
+      "prerequisite": "science.bib-number-object-record-check",
+      "unlocks": "science.data-zero-missing-record-meaning",
+      "strength": "helpful",
+      "reason": "先将编号与原始记录对应，才知道零来自有效读数还是某条记录未取得。"
+    },
+    {
+      "prerequisite": "it.filter-records-by-field-conditions",
+      "unlocks": "science.data-zero-missing-record-meaning",
+      "strength": "helpful",
+      "reason": "筛出有有效观测的日期时保留真零，排除全天缺测。"
+    },
+    {
+      "prerequisite": "science.leaf-arrangement-light-access",
+      "unlocks": "science.pond-clouding-light-ecosystem-cause-check",
+      "strength": "helpful",
+      "reason": "从叶片能否得到光转向水中颗粒遮挡光，解释沉水植物生活条件的变化。"
+    },
+    {
+      "prerequisite": "math.multiple-bar-chart-legend-group-compare",
+      "unlocks": "science.pond-clouding-light-ecosystem-cause-check",
+      "strength": "helpful",
+      "reason": "利用图例区分水面与水下两组光照读数，再从水面光照相同的日期里选择对照。"
     }
   ],
   "questions": [
@@ -112896,6 +112977,102 @@
       "textbook_only": true,
       "hint": "水的路线和鱼发现障碍物的过程是同一条记录吗？",
       "feedback": "水经过鳃是接触证据。回看鱼对障碍物的反应可以补充行为证据，仍不能单独确定靠哪个部位感知。"
+    },
+    {
+      "id": "science.diagram-flowchart-decision.r713-reading-basic",
+      "topic": "science.diagram-flowchart-decision",
+      "transfer": false,
+      "textbook_only": true,
+      "type": "choice",
+      "prompt": "纸塔验收要求在规定风力下站立至少30秒。判断框写着“站立时间少于30秒吗？”甲塔坚持了29秒，乙塔正好30秒。箭头该怎样连接？",
+      "options": [
+        "是→通过，否→改进",
+        "是→改进，否→通过",
+        "是→改进，否→也改进"
+      ],
+      "correct": 1,
+      "hint": "先判断甲、乙各走哪一条路，再比较它们是否达标。",
+      "feedback": "甲少于30秒，沿“是”去改进。乙正好30秒，沿“否”通过验收。"
+    },
+    {
+      "id": "science.diagram-flowchart-decision.r713-reading-transfer",
+      "topic": "science.diagram-flowchart-decision",
+      "transfer": true,
+      "textbook_only": true,
+      "type": "choice",
+      "prompt": "按相同方法验收遮光盒。盒内亮度不超过8格就通过，否则要加遮光层再测。现在把判断框从“不超过8格吗？”改成“超过8格吗？”。怎样接箭头才能保持原规则？",
+      "options": [
+        "是→通过，否→再测",
+        "是→再测，否→也再测",
+        "是→加遮光层再测，否→通过"
+      ],
+      "correct": 2,
+      "hint": "分别试走7格、8格、9格，核查哪些结果该保持不变。",
+      "feedback": "改写后9格走“是”，需要改进。7格和8格都走“否”，应通过。"
+    },
+    {
+      "id": "science.data-zero-missing-record-meaning.r713-reading-basic",
+      "topic": "science.data-zero-missing-record-meaning",
+      "transfer": false,
+      "textbook_only": true,
+      "type": "choice",
+      "prompt": "测站甲的记录完整，降雨量为0毫米。乙注明有微量降水，少到无法给出准确数值。丙全天缺测。给三个测站的日卡贴标签，哪张可以标为“实测为零”？",
+      "options": [
+        "只有甲",
+        "甲和乙",
+        "甲和丙"
+      ],
+      "correct": 0,
+      "hint": "逐张看有无观测，再看观测结果是否明确为零。",
+      "feedback": "甲是明确的零。乙有微量降水，丙全天缺测，都不能填成实测的零。"
+    },
+    {
+      "id": "science.data-zero-missing-record-meaning.r713-reading-transfer",
+      "topic": "science.data-zero-missing-record-meaning",
+      "transfer": true,
+      "textbook_only": true,
+      "type": "choice",
+      "prompt": "把一天分成四个时段，日合计只把有效读数相加，全天没有有效读数才记缺测。甲站四个时段分别为0毫米、缺测、2毫米、0毫米，乙站四个时段全缺测。哪条汇总准确？",
+      "options": [
+        "甲2毫米，确认全天只下了2毫米；乙0毫米",
+        "甲记缺测，乙也记缺测",
+        "甲2毫米，注明缺一段；乙记缺测"
+      ],
+      "correct": 2,
+      "hint": "分别检查两站是否有有效读数，以及是否覆盖全天。",
+      "feedback": "甲的有效数合计2毫米，漏测的一段仍未知。乙没有有效读数，不能以零代替。"
+    },
+    {
+      "id": "science.pond-clouding-light-ecosystem-cause-check.r713-reading-basic",
+      "topic": "science.pond-clouding-light-ecosystem-cause-check",
+      "transfer": false,
+      "textbook_only": true,
+      "type": "choice",
+      "prompt": "雨后池塘里悬浮的颗粒增多，水变浑了。雨前雨后水面亮度相近，同一深度的光照读数却降低了。对叶片位于这个深度的沉水植物，哪种解释有记录支持？",
+      "options": [
+        "雨后水面照明变暗是唯一原因",
+        "到达叶片的光可能减少了",
+        "沉水植物数量已经减少"
+      ],
+      "correct": 1,
+      "hint": "从水面向下追踪光到达叶片的路径。",
+      "feedback": "悬浮颗粒可使向下透过的光减少，记录支持叶片可获得的光变少，没有给出植物数量变化。"
+    },
+    {
+      "id": "science.pond-clouding-light-ecosystem-cause-check.r713-reading-transfer",
+      "topic": "science.pond-clouding-light-ecosystem-cause-check",
+      "transfer": true,
+      "textbook_only": true,
+      "type": "choice",
+      "prompt": "同一池塘同一位置的光照图用白条表示水面、蓝条表示水下20厘米处的读数，数越大越亮。按白、蓝的顺序，甲日清水为90、60，乙日浑水为60、36，丙日浑水为90、32。比较清浑与水下光照的关系，用哪两天最合适？",
+      "options": [
+        "甲、丙，水面读数相同",
+        "甲、乙，水下读数不同",
+        "乙、丙，两天的水都浑"
+      ],
+      "correct": 0,
+      "hint": "先看白条是否一样长，再找清浑不同的两天。",
+      "feedback": "甲、丙两天的水面光照和测量深度相同，水较浑时水下读数较小。乙日水面也更暗。"
     }
   ]
 }

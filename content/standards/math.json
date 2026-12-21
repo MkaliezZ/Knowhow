@@ -14444,7 +14444,9 @@
         "math.launch-height-terms",
         "math.cutout-square-count",
         "math.full-perimeter-area",
-        "math.quadratic-interior-uneven-borders"
+        "math.quadratic-interior-uneven-borders",
+        "math.quadratic-uniform-strip",
+        "math.cutout-domain"
       ],
       "questions": [
         "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule.q1",
@@ -14501,7 +14503,11 @@
         "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule.r694-c-xn30-basic",
         "math.translate-two-co-varying-lengths-into-a-quadratic-area-rule.r694-c-xn30-transfer",
         "math.quadratic-interior-uneven-borders.q1",
-        "math.quadratic-interior-uneven-borders.q2"
+        "math.quadratic-interior-uneven-borders.q2",
+        "math.quadratic-uniform-strip.q1",
+        "math.quadratic-uniform-strip.q2",
+        "math.cutout-domain.q1",
+        "math.cutout-domain.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14534,7 +14540,11 @@
         "math.use-an-equal-height-pair-to-audit-a-quadratic-table",
         "math.transfer-parabola-table-columns",
         "math.quadratic-b-change-fixed-crossing",
-        "math.recover-peak-from-two-axis-distances"
+        "math.recover-peak-from-two-axis-distances",
+        "math.quadratic-level-width",
+        "math.vertex-translation-cancel",
+        "math.vertex-consistency",
+        "math.arch-level-origin"
       ],
       "questions": [
         "math.plot-the-base-parabola-using-symmetric-sample-pairs.q1",
@@ -14616,7 +14626,15 @@
         "math.quadratic-b-change-fixed-crossing.q1",
         "math.quadratic-b-change-fixed-crossing.q2",
         "math.recover-peak-from-two-axis-distances.q1",
-        "math.recover-peak-from-two-axis-distances.q2"
+        "math.recover-peak-from-two-axis-distances.q2",
+        "math.quadratic-level-width.q1",
+        "math.quadratic-level-width.q2",
+        "math.vertex-translation-cancel.q1",
+        "math.vertex-translation-cancel.q2",
+        "math.vertex-consistency.q1",
+        "math.vertex-consistency.q2",
+        "math.arch-level-origin.q1",
+        "math.arch-level-origin.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14641,7 +14659,8 @@
         "math.model-three-sided-enclosures-with-a-wall-and-check-both-layouts",
         "math.use-the-difference-of-two-rectangle-areas-to-explain-the-midpoint-maximum",
         "math.sh54-9a-feasible-peak",
-        "math.perpendicular-motion-minimum-separation"
+        "math.perpendicular-motion-minimum-separation",
+        "math.quadratic-boundary-floor"
       ],
       "questions": [
         "math.quadratic-vertex.q1",
@@ -14691,7 +14710,9 @@
         "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain.r694-c-qd51-basic",
         "math.compare-the-vertex-and-endpoints-for-extrema-on-a-closed-domain.r694-c-qd51-transfer",
         "math.perpendicular-motion-minimum-separation.q1",
-        "math.perpendicular-motion-minimum-separation.q2"
+        "math.perpendicular-motion-minimum-separation.q2",
+        "math.quadratic-boundary-floor.q1",
+        "math.quadratic-boundary-floor.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14712,7 +14733,8 @@
         "math.recognize-a-quadratic-function-after-simplifying-the-output-rule",
         "math.read-quadratic-sign-through-two-crossings",
         "math.choose-fountain-radius-by-nonnegative-intercept",
-        "math.restrict-height-crossings-by-window"
+        "math.restrict-height-crossings-by-window",
+        "math.bracket-decimal-grid"
       ],
       "questions": [
         "math.match-the-discriminant-to-crossing-touching-or-missing-the-x-axis.q1",
@@ -14756,7 +14778,9 @@
         "math.match-the-discriminant-to-crossing-touching-or-missing-the-x-axis.r694-c-xn24-basic",
         "math.match-the-discriminant-to-crossing-touching-or-missing-the-x-axis.r694-c-xn24-transfer",
         "math.restrict-height-crossings-by-window.q1",
-        "math.restrict-height-crossings-by-window.q2"
+        "math.restrict-height-crossings-by-window.q2",
+        "math.bracket-decimal-grid.q1",
+        "math.bracket-decimal-grid.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14777,7 +14801,8 @@
         "math.bnu-six-lower-inverse-test",
         "math.pep9b-old-recover",
         "math.pep9b-old-remaining",
-        "math.pep9b-old-no-common"
+        "math.pep9b-old-no-common",
+        "math.reading-replan"
       ],
       "questions": [
         "math.inverse-proportion-invariant-product.q1",
@@ -14810,7 +14835,9 @@
         "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area.paired-model-49",
         "math.fit-an-inverse-model-by-averaging-measured-products-and-checking-residuals.q3",
         "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area.q1",
-        "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area.q3"
+        "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area.q3",
+        "math.reading-replan.q1",
+        "math.reading-replan.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14834,7 +14861,8 @@
         "math.test-diagonal-reflection-axes-of-a-reciprocal-graph-by-substitution",
         "math.bound-a-reciprocal-coefficient-by-a-point-in-a-given-quadrant",
         "math.pep9b-old-slider",
-        "math.pep9b-old-branch"
+        "math.pep9b-old-branch",
+        "math.reciprocal-halving"
       ],
       "questions": [
         "math.plot-positive-reciprocal-by-tabulation.q1",
@@ -14884,7 +14912,9 @@
         "math.test-diagonal-reflection-axes-of-a-reciprocal-graph-by-substitution.q1",
         "math.test-diagonal-reflection-axes-of-a-reciprocal-graph-by-substitution.q3",
         "math.connect-the-sign-of-a-reciprocal-constant-to-its-occupied-quadrants.r694-c-qd19-basic",
-        "math.connect-the-sign-of-a-reciprocal-constant-to-its-occupied-quadrants.r694-c-qd19-transfer"
+        "math.connect-the-sign-of-a-reciprocal-constant-to-its-occupied-quadrants.r694-c-qd19-transfer",
+        "math.reciprocal-halving.q1",
+        "math.reciprocal-halving.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14904,7 +14934,8 @@
         "math.infer-fluid-density-from-an-idealized-floats-submerged-depth",
         "math.compare-the-time-saved-by-equal-speed-increments-over-a-fixed-distance",
         "math.pep9b-old-fixed-area",
-        "math.reserve-stop-time-under-a-speed-cap"
+        "math.reserve-stop-time-under-a-speed-cap",
+        "math.reciprocal-ammeter"
       ],
       "questions": [
         "math.check-the-force-displacement-scope-of-an-inverse-work-model.q1",
@@ -14940,7 +14971,9 @@
         "math.model-simulated-electric-power-as-inversely-proportional-to-resistance-at-fixed-voltage.q1",
         "math.model-simulated-electric-power-as-inversely-proportional-to-resistance-at-fixed-voltage.q3",
         "math.reserve-stop-time-under-a-speed-cap.q1",
-        "math.reserve-stop-time-under-a-speed-cap.q2"
+        "math.reserve-stop-time-under-a-speed-cap.q2",
+        "math.reciprocal-ammeter.q1",
+        "math.reciprocal-ammeter.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17152,7 +17185,8 @@
         "math.equal-radius-transfer-auxiliary-circle",
         "math.radius-boundary-test",
         "math.build-a-reuleaux-triangle-and-derive-its-perimeter-from-three-arcs",
-        "math.overlapping-central-arc"
+        "math.overlapping-central-arc",
+        "math.circle-reach-range"
       ],
       "questions": [
         "math.distinguish-a-chord-from-its-line-and-test-when-it-is-a-diameter.q1",
@@ -17220,7 +17254,9 @@
         "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector.q1",
         "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector.q3",
         "math.overlapping-central-arc.q1",
-        "math.overlapping-central-arc.q2"
+        "math.overlapping-central-arc.q2",
+        "math.circle-reach-range.q1",
+        "math.circle-reach-range.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17238,7 +17274,8 @@
         "math.match-end-segments-where-one-line-cuts-two-concentric-circles",
         "math.compare-chord-lengths-with-their-center-distances-in-a-fixed-circle",
         "math.compute-time-inside-a-circular-zone-from-a-straight-chord",
-        "math.paired-chord-clearance"
+        "math.paired-chord-clearance",
+        "math.chord-height-check"
       ],
       "questions": [
         "math.apply-the-perpendicular-diameter-theorem-to-a-chord-and-both-its-arcs.q1",
@@ -17268,7 +17305,9 @@
         "math.compute-time-inside-a-circular-zone-from-a-straight-chord.pep-nine-upper-chapter-review-p133-transfer",
         "math.match-end-segments-where-one-line-cuts-two-concentric-circles.q3",
         "math.paired-chord-clearance.q1",
-        "math.paired-chord-clearance.q2"
+        "math.paired-chord-clearance.q2",
+        "math.chord-height-check.q1",
+        "math.chord-height-check.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17294,7 +17333,9 @@
         "math.compare-the-altitude-and-the-geometric-mean-of-the-two-hypotenuse-segments",
         "math.distinguish-two-bisector-loci-on-opposite-semicircles",
         "math.diameter-right-angle-arc-split",
-        "math.cyclic-angle-equality-test"
+        "math.cyclic-angle-equality-test",
+        "math.chord-cross-circle",
+        "math.cyclic-angle-report"
       ],
       "questions": [
         "math.prove-the-on-a-side-case-of-the-inscribed-angle-theorem.q1",
@@ -17356,7 +17397,11 @@
         "math.diameter-right-angle-arc-split.q1",
         "math.diameter-right-angle-arc-split.q2",
         "math.cyclic-angle-equality-test.q1",
-        "math.cyclic-angle-equality-test.q2"
+        "math.cyclic-angle-equality-test.q2",
+        "math.chord-cross-circle.q1",
+        "math.chord-cross-circle.q2",
+        "math.cyclic-angle-report.q1",
+        "math.cyclic-angle-report.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17375,7 +17420,8 @@
         "math.derive-inradius-from-triangle-area-and-semiperimeter",
         "math.derive-the-inradius-of-a-right-triangle-from-the-tangent-square-at-its-right-vertex",
         "math.justify-the-largest-inside-triangle-circle-using-a-distance-weighted-area-bound",
-        "math.bnu-eight-lower-roads"
+        "math.bnu-eight-lower-roads",
+        "math.incircle-offset-card"
       ],
       "questions": [
         "math.distinguish-incenter-and-circumcenter-by-equidistance-target-and-construction.q1",
@@ -17413,7 +17459,9 @@
         "math.justify-the-largest-inside-triangle-circle-using-a-distance-weighted-area-bound.q1",
         "math.justify-the-largest-inside-triangle-circle-using-a-distance-weighted-area-bound.q3",
         "math.derive-inradius-from-triangle-area-and-semiperimeter.r694-a-hk-p44-basic",
-        "math.derive-inradius-from-triangle-area-and-semiperimeter.r694-a-hk-p44-transfer"
+        "math.derive-inradius-from-triangle-area-and-semiperimeter.r694-a-hk-p44-transfer",
+        "math.incircle-offset-card.q1",
+        "math.incircle-offset-card.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17438,7 +17486,9 @@
         "math.distinguish-a-tangent-test-from-the-perpendicular-radius-property",
         "math.circle-line-clearance",
         "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle",
-        "math.locate-both-tangencies-across-a-perpendicular-traverse"
+        "math.locate-both-tangencies-across-a-perpendicular-traverse",
+        "math.parallel-rays-circle",
+        "math.tangent-square-fallacy"
       ],
       "questions": [
         "math.classify-a-line-and-circle-by-the-number-of-common-points.q1",
@@ -17488,7 +17538,11 @@
         "math.classify-a-line-and-circle-by-the-number-of-common-points.r694-b-zje-p34-basic",
         "math.classify-a-line-and-circle-by-the-number-of-common-points.r694-b-zje-p34-transfer",
         "math.locate-both-tangencies-across-a-perpendicular-traverse.q1",
-        "math.locate-both-tangencies-across-a-perpendicular-traverse.q2"
+        "math.locate-both-tangencies-across-a-perpendicular-traverse.q2",
+        "math.parallel-rays-circle.q1",
+        "math.parallel-rays-circle.q2",
+        "math.tangent-square-fallacy.q1",
+        "math.tangent-square-fallacy.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17507,7 +17561,8 @@
         "math.locate-the-center-of-a-circular-paper-disk-with-two-right-angle-placements",
         "math.derive-an-inscribed-equilateral-triangle-or-dodecagon-from-six-division-points",
         "math.recover-a-circular-arcs-radius-from-three-grid-points",
-        "math.rim-repair-sample-points"
+        "math.rim-repair-sample-points",
+        "math.collinear-third"
       ],
       "questions": [
         "math.construct-the-circumcircle-from-intersections-of-two-bisectors.q1",
@@ -17537,7 +17592,9 @@
         "math.locate-the-center-of-a-circular-paper-disk-with-two-right-angle-placements.paired-geometry-17",
         "math.prove-three-collinear-points-cannot-lie-on-one-circle.q3",
         "math.rim-repair-sample-points.q1",
-        "math.rim-repair-sample-points.q2"
+        "math.rim-repair-sample-points.q2",
+        "math.collinear-third.q1",
+        "math.collinear-third.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17619,7 +17676,9 @@
         "math.build-a-reuleaux-triangle-and-derive-its-perimeter-from-three-arcs",
         "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides",
         "math.infer-circumference-from-arc-angle",
-        "math.curve-travel-turn"
+        "math.curve-travel-turn",
+        "math.arc-stop-time",
+        "math.sector-pads"
       ],
       "questions": [
         "math.derive-the-degree-formula-for-arc-length-from-equal-angle-parts.q1",
@@ -17669,7 +17728,11 @@
         "math.compute-annular-sector-area-and-boundary-with-two-radii-and-one-angle.r694-c-xn80-basic",
         "math.compute-annular-sector-area-and-boundary-with-two-radii-and-one-angle.r694-c-xn80-transfer",
         "math.curve-travel-turn.q1",
-        "math.curve-travel-turn.q2"
+        "math.curve-travel-turn.q2",
+        "math.arc-stop-time.q1",
+        "math.arc-stop-time.q2",
+        "math.sector-pads.q1",
+        "math.sector-pads.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17702,7 +17765,8 @@
         "math.calculate-clearance-for-a-centered-disc-in-a-polygonal-frame",
         "math.feasible-regular-corner-band",
         "math.mosaic-interior-edge-inventory",
-        "math.fold-triangle-vertex-bound"
+        "math.fold-triangle-vertex-bound",
+        "math.polygon-mark-skip"
       ],
       "questions": [
         "math.test-both-equal-sides-and-equal-angles-before-calling-a-polygon-regular.q1",
@@ -17774,7 +17838,9 @@
         "math.mosaic-interior-edge-inventory.q1",
         "math.mosaic-interior-edge-inventory.q2",
         "math.fold-triangle-vertex-bound.q1",
-        "math.fold-triangle-vertex-bound.q2"
+        "math.fold-triangle-vertex-bound.q2",
+        "math.polygon-mark-skip.q1",
+        "math.polygon-mark-skip.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18546,7 +18612,9 @@
         "math.proportion-consistent-inversion",
         "math.derive-the-golden-rectangle-ratio-from-removing-a-square-and-preserving-shape",
         "math.enlarged-map-original-denominator",
-        "math.golden-probe-reflection"
+        "math.golden-probe-reflection",
+        "math.fourth-map-segment",
+        "math.golden-complement-angle"
       ],
       "questions": [
         "math.compare-segment-lengths-as-a-unit-normalized-directed-order-ratio.q1",
@@ -18604,7 +18672,11 @@
         "math.enlarged-map-original-denominator.q1",
         "math.enlarged-map-original-denominator.q2",
         "math.golden-probe-reflection.q1",
-        "math.golden-probe-reflection.q2"
+        "math.golden-probe-reflection.q2",
+        "math.fourth-map-segment.q1",
+        "math.fourth-map-segment.q2",
+        "math.golden-complement-angle.q1",
+        "math.golden-complement-angle.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18629,7 +18701,9 @@
         "math.pep9b-old-congruent",
         "math.trace-a-reordered-middle-triangle-in-two-similarities",
         "math.shared-side-correspondence-switch",
-        "math.folded-sheet-even-pair"
+        "math.folded-sheet-even-pair",
+        "math.polygon-corner-cut",
+        "math.snowflake-wire"
       ],
       "questions": [
         "math.test-both-corresponding-angles-and-one-uniform-side-scale-for-polygon-similarity.q1",
@@ -18665,7 +18739,11 @@
         "math.shared-side-correspondence-switch.q1",
         "math.shared-side-correspondence-switch.q2",
         "math.folded-sheet-even-pair.q1",
-        "math.folded-sheet-even-pair.q2"
+        "math.folded-sheet-even-pair.q2",
+        "math.polygon-corner-cut.q1",
+        "math.polygon-corner-cut.q2",
+        "math.snowflake-wire.q1",
+        "math.snowflake-wire.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18681,7 +18759,8 @@
         "math.derive-side-division-and-nested-whole-ratios-from-a-parallel-segment-inside-a-triangle",
         "math.match-extended-triangle-sections-by-choosing-the-correct-rays-and-corresponding-bases",
         "math.pep9b-old-sliding",
-        "math.parallel-unequal-gap-recovery"
+        "math.parallel-unequal-gap-recovery",
+        "math.intercept-scale-offset"
       ],
       "questions": [
         "math.match-segments-between-the-same-parallel-lines-on-two-transversals.q1",
@@ -18705,7 +18784,9 @@
         "math.derive-side-division-and-nested-whole-ratios-from-a-parallel-segment-inside-a-triangle.r694-b-sk-p54-basic",
         "math.derive-side-division-and-nested-whole-ratios-from-a-parallel-segment-inside-a-triangle.r694-b-sk-p54-transfer",
         "math.parallel-unequal-gap-recovery.q1",
-        "math.parallel-unequal-gap-recovery.q2"
+        "math.parallel-unequal-gap-recovery.q2",
+        "math.intercept-scale-offset.q1",
+        "math.intercept-scale-offset.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18730,7 +18811,10 @@
         "math.choose-similarity-rule-by-known-data",
         "math.count-similar-triangle-pairs-in-parallel-stack",
         "math.pep9b-old-included",
-        "math.right-angle-match-evidence"
+        "math.right-angle-match-evidence",
+        "math.aa-exterior-angle",
+        "math.sas-hidden-choice",
+        "math.sss-middle"
       ],
       "questions": [
         "math.establish-triangle-similarity-from-two-matched-angle-pairs.q1",
@@ -18774,7 +18858,13 @@
         "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle.q3",
         "math.pair-the-crossing-diagonal-triangles-in-a-trapezoid-and-propagate-the-base-ratio.q3",
         "math.right-angle-match-evidence.q1",
-        "math.right-angle-match-evidence.q2"
+        "math.right-angle-match-evidence.q2",
+        "math.aa-exterior-angle.q1",
+        "math.aa-exterior-angle.q2",
+        "math.sas-hidden-choice.q1",
+        "math.sas-hidden-choice.q2",
+        "math.sss-middle.q1",
+        "math.sss-middle.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18794,7 +18884,8 @@
         "math.track-the-piece-count-and-total-boundary-length-of-a-snowflake-iteration",
         "math.convert-bisector-ratio-to-area-and-altitude",
         "math.successive-parallel-band-area",
-        "math.snowflake-added-triangle-area"
+        "math.snowflake-added-triangle-area",
+        "math.similar-contact-pressure"
       ],
       "questions": [
         "math.scale-corresponding-triangle-medians-altitudes-and-angle-bisectors-as-linear-distances.q1",
@@ -18830,7 +18921,9 @@
         "math.successive-parallel-band-area.q1",
         "math.successive-parallel-band-area.q2",
         "math.snowflake-added-triangle-area.q1",
-        "math.snowflake-added-triangle-area.q2"
+        "math.snowflake-added-triangle-area.q2",
+        "math.similar-contact-pressure.q1",
+        "math.similar-contact-pressure.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18850,7 +18943,8 @@
         "math.recover-a-dilation-center-from-one-coordinate-pair-when-the-signed-factor-is-known",
         "math.infer-homothety-area-from-one-correspondence",
         "math.pep9b-old-lettering",
-        "math.opposite-homothety-gap"
+        "math.opposite-homothety-gap",
+        "math.point-lamp-screen"
       ],
       "questions": [
         "math.recognize-a-homothety-by-a-common-center-and-one-signed-multiplier.q1",
@@ -18885,7 +18979,9 @@
         "math.dilate-coordinates-around-a-nonorigin-center-by-scaling-relative-offsets.q3",
         "math.distinguish-translation-identity-and-finite-center-dilation-from-corresponding-point-lines.q1",
         "math.opposite-homothety-gap.q1",
-        "math.opposite-homothety-gap.q2"
+        "math.opposite-homothety-gap.q2",
+        "math.point-lamp-screen.q1",
+        "math.point-lamp-screen.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18910,7 +19006,8 @@
         "math.pep9b-old-inset",
         "math.pep9b-old-sight",
         "math.place-a-pinhole-when-object-and-screen-are-fixed",
-        "math.broken-shadow-vertical-restoration"
+        "math.broken-shadow-vertical-restoration",
+        "math.shadow-gap"
       ],
       "questions": [
         "math.infer-an-objects-height-from-simultaneous-shadows-on-a-common-level-plane.q1",
@@ -18958,7 +19055,9 @@
         "math.place-a-pinhole-when-object-and-screen-are-fixed.q1",
         "math.place-a-pinhole-when-object-and-screen-are-fixed.q2",
         "math.broken-shadow-vertical-restoration.q1",
-        "math.broken-shadow-vertical-restoration.q2"
+        "math.broken-shadow-vertical-restoration.q2",
+        "math.shadow-gap.q1",
+        "math.shadow-gap.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -18986,7 +19085,11 @@
         "math.pep9b-old-terms",
         "math.angle-leg-switch",
         "math.altitude-thirty-ratio",
-        "math.ladder-rise-run"
+        "math.ladder-rise-run",
+        "math.sine-stair-repeat",
+        "math.tangent-unlabelled",
+        "math.lamp-arm-height",
+        "math.folded-gate-gap"
       ],
       "questions": [
         "math.prove-that-acute-angle-side-quotients-stay-fixed-across-similar-right-triangles.q1",
@@ -19054,7 +19157,15 @@
         "math.read-the-tangent-of-an-acute-angle-as-opposite-leg-over-adjacent-leg.r694-b-bnu-p3-basic",
         "math.read-the-tangent-of-an-acute-angle-as-opposite-leg-over-adjacent-leg.r694-b-bnu-p3-transfer",
         "math.identify-an-acute-special-angle-from-an-exact-ratio-with-the-function-name-fixed.r694-b-bnu-p8-basic",
-        "math.identify-an-acute-special-angle-from-an-exact-ratio-with-the-function-name-fixed.r694-b-bnu-p8-transfer"
+        "math.identify-an-acute-special-angle-from-an-exact-ratio-with-the-function-name-fixed.r694-b-bnu-p8-transfer",
+        "math.sine-stair-repeat.q1",
+        "math.sine-stair-repeat.q2",
+        "math.tangent-unlabelled.q1",
+        "math.tangent-unlabelled.q2",
+        "math.lamp-arm-height.q1",
+        "math.lamp-arm-height.q2",
+        "math.folded-gate-gap.q1",
+        "math.folded-gate-gap.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -19071,7 +19182,8 @@
         "math.convert-a-percent-grade-to-an-inclination-in-degrees-and-check-the-reference",
         "math.recover-a-quadrant-correct-bearing-from-two-signed-map-offsets",
         "math.pep9b-old-minute",
-        "math.carry-minutes-after-recovering-an-acute-angle"
+        "math.carry-minutes-after-recovering-an-acute-angle",
+        "math.trig-round-last"
       ],
       "questions": [
         "math.use-degree-mode-to-evaluate-an-acute-angle-trig-value-and-round-only-the-result.q1",
@@ -19097,7 +19209,9 @@
         "math.invert-an-acute-trigonometric-ratio-with-the-correct-function-and-angle-domain.r694-b-sk-p107-basic",
         "math.invert-an-acute-trigonometric-ratio-with-the-correct-function-and-angle-domain.r694-b-sk-p107-transfer",
         "math.carry-minutes-after-recovering-an-acute-angle.q1",
-        "math.carry-minutes-after-recovering-an-acute-angle.q2"
+        "math.carry-minutes-after-recovering-an-acute-angle.q2",
+        "math.trig-round-last.q1",
+        "math.trig-round-last.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -19131,7 +19245,10 @@
         "math.pep9b-old-lean",
         "math.pep9b-old-baseline",
         "math.recover-a-trapezoid-bank-width-from-different-slope-data",
-        "math.correct-a-height-measurement-using-the-top-projection"
+        "math.correct-a-height-measurement-using-the-top-projection",
+        "math.roof-half-span",
+        "math.lake-gap-baseline",
+        "math.grade-map-step"
       ],
       "questions": [
         "math.choose-a-trigonometric-ratio-that-uses-the-known-and-requested-sides-directly.q1",
@@ -19223,7 +19340,13 @@
         "math.recover-a-trapezoid-bank-width-from-different-slope-data.q1",
         "math.recover-a-trapezoid-bank-width-from-different-slope-data.q2",
         "math.correct-a-height-measurement-using-the-top-projection.q1",
-        "math.correct-a-height-measurement-using-the-top-projection.q2"
+        "math.correct-a-height-measurement-using-the-top-projection.q2",
+        "math.roof-half-span.q1",
+        "math.roof-half-span.q2",
+        "math.lake-gap-baseline.q1",
+        "math.lake-gap-baseline.q2",
+        "math.grade-map-step.q1",
+        "math.grade-map-step.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -21276,7 +21399,8 @@
         "math.same-perimeter-tile-coverage",
         "math.redundant-plumb-lines-on-plate",
         "math.pulse-window-before-recovery",
-        "math.pinhole-frame-capture"
+        "math.pinhole-frame-capture",
+        "math.shadow-replicate"
       ],
       "questions": [
         "math.locate-thin-plate-center-by-two-plumb-lines-and-check.q1",
@@ -21334,7 +21458,9 @@
         "math.pulse-window-before-recovery.q1",
         "math.pulse-window-before-recovery.q2",
         "math.pinhole-frame-capture.q1",
-        "math.pinhole-frame-capture.q2"
+        "math.pinhole-frame-capture.q2",
+        "math.shadow-replicate.q1",
+        "math.shadow-replicate.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -21381,7 +21507,8 @@
         "math.compare-best-viewing-angles-on-the-two-sides-of-an-oblique-route",
         "math.construct-the-best-sight-point-on-a-line-crossing-a-goal-extension-by-a-length-product",
         "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle",
-        "math.correct-lane-staggers-for-unequal-measurement-offsets"
+        "math.correct-lane-staggers-for-unequal-measurement-offsets",
+        "math.track-common-start-bias"
       ],
       "questions": [
         "math.encode-a-single-melody-as-a-step-graph-with-rests.q1",
@@ -21510,7 +21637,9 @@
         "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle.q1",
         "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle.q3",
         "math.correct-lane-staggers-for-unequal-measurement-offsets.q1",
-        "math.correct-lane-staggers-for-unequal-measurement-offsets.q2"
+        "math.correct-lane-staggers-for-unequal-measurement-offsets.q2",
+        "math.track-common-start-bias.q1",
+        "math.track-common-start-bias.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",

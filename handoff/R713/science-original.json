@@ -1,0 +1,409 @@
+[
+  {
+    "topic": "science.diagram-flowchart-decision",
+    "title": "用流程图表达检测条件和两种后续动作",
+    "grade": 5,
+    "editions": [
+      {
+        "name": "人教/鄂教版（2017课标）",
+        "grade": 5,
+        "volume": "五年级下册",
+        "location": "印刷第62页。工程任务流程图。小学科学学生书用带箭头的流程图表达设计、测试与改进的顺序，题中的判断分支另见同年级信息科技指南。",
+        "reference": "https://jks-ai.bdfz.net/pdf/74252724-0655-41e5-80c0-8d7387eb6fad#page=65",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc",
+        "unit": "第五单元 制作省力装置",
+        "chapter": "单元回顾"
+      },
+      {
+        "name": "义务教育信息科技教学指南（国家平台）",
+        "volume": "五年级全一册 · 身边的算法",
+        "location": "跨学科佐证·国家信息科技教学指南。第6课 判断选择用分支 · 第35–39页。用条件的真、假选择后续动作。",
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/4830d3da-e4cb-4538-74b5-2ecf95cde234.t/zh-CN/1795595391597/transcode/image/36.jpg",
+        "grade": 5,
+        "unit": "第二单元 算法结构与描述",
+        "chapter": "第6课 判断选择用分支",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=4830d3da-e4cb-4538-74b5-2ecf95cde234&catalogType=tchMaterial&subCatalog=tchMaterial"
+      },
+      {
+        "name": "人教/鄂教版（2017课标）",
+        "volume": "五年级下册",
+        "grade": 5,
+        "band": "小学",
+        "unit": "科学原页选练 · 读图与核对记录",
+        "chapter": "读图与核对记录 · 第62页 · 让测试结果决定下一步",
+        "location": "印刷第 62 页（国家平台第 65 图）。根据工程设计的测试、改进和展示环节，补画有两种出口的流程。",
+        "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/74252724-0655-41e5-80c0-8d7387eb6fad.t/zh-CN/1772437175770/transcode/image/65.jpg",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=74252724-0655-41e5-80c0-8d7387eb6fad&catalogType=tchMaterial&subCatalog=dzjc",
+        "diagnostic_questions": [
+          "science.diagram-flowchart-decision.original-records-grade-5-p62-basic",
+          "science.diagram-flowchart-decision.original-records-grade-5-p62-transfer"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "science.diagram-flowchart-decision.q1",
+        "topic": "science.diagram-flowchart-decision",
+        "prompt": "标签流程写着“长度至少20厘米？是→装盒，否→返工。”一条恰好20厘米的纸带到达判断框，要去哪？",
+        "hint": "“至少”包括界线本身。",
+        "feedback": "20厘米满足“至少20厘米”，应走“是”分支。",
+        "transfer": false,
+        "type": "choice",
+        "options": [
+          "装盒",
+          "返工",
+          "停在判断框没有分支"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "science.diagram-flowchart-decision.q2",
+        "topic": "science.diagram-flowchart-decision",
+        "prompt": "收纳流程写了“零件干燥吗？是→收纳。”湿零件来了，却没有规定如何处理。这张流程图漏掉了什么？",
+        "hint": "每种可能结果都应有可到达的下一步。",
+        "feedback": "湿零件使判断为“否”，流程须有这一分支才能继续执行。",
+        "transfer": true,
+        "type": "choice",
+        "options": [
+          "测长度的单位",
+          "把收纳改成彩色手写",
+          "“否”的后续步骤，例如先晾干再检查"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "science.diagram-flowchart-decision.q3",
+        "topic": "science.diagram-flowchart-decision",
+        "prompt": "检测纸桥的流程要求在施加固定负载后测量下沉量，再以3毫米为合格上限。哪个顺序正确？",
+        "hint": "判断所需数据必须在此前获得。",
+        "feedback": "先在规定条件下取得量值，才能把它送入判断分支。",
+        "transfer": false,
+        "type": "choice",
+        "options": [
+          "加载、测量下沉、判断是否不超过3毫米",
+          "判断是否不超过3毫米、提交结果、再找桥",
+          "直接看桥颜色并宣布是否合格"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "science.diagram-flowchart-decision.q4",
+        "topic": "science.diagram-flowchart-decision",
+        "prompt": "布袋检查规定起始宽度必须大于12厘米，缝边还要完整。怎样写出可以把合格品送入装箱的流程？",
+        "hint": "两项都满足，且宽度条件用的是“大于”。",
+        "feedback": "宽度刚好12厘米不通过，缝边破开也不通过，分支需覆盖这两种情况。",
+        "transfer": true,
+        "type": "choice",
+        "options": [
+          "只要宽度达到12厘米就装箱",
+          "先判断宽度是否大于12厘米，若是再查缝边，只在两项通过时装箱",
+          "只检查缝边，宽度由别人猜"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "science.diagram-flowchart-decision.original-records-grade-5-p62-basic",
+        "topic": "science.diagram-flowchart-decision",
+        "transfer": false,
+        "textbook_only": true,
+        "type": "choice",
+        "prompt": "模型桥要能承受10个砝码才合格。在“测试承重”之后，哪句话能让流程分出合格和不合格两条路？",
+        "options": [
+          "桥是什么颜色",
+          "先画设计图",
+          "展示成品",
+          "能否承受10个砝码"
+        ],
+        "correct": 3,
+        "feedback": "用承重要求作判断条件，达标和未达标才有明确的去向。",
+        "hint": "找能按目标回答“是”或“否”的问题。"
+      },
+      {
+        "id": "science.diagram-flowchart-decision.original-records-grade-5-p62-transfer",
+        "topic": "science.diagram-flowchart-decision",
+        "transfer": true,
+        "textbook_only": true,
+        "type": "choice",
+        "prompt": "小车目标是直行至少2米。实测1.8米，流程写着“达标就展示，否则改进再测”。小车应走哪条路线？",
+        "options": [
+          "直接展示",
+          "改进后回到直行测试",
+          "把记录改成2米",
+          "删去判断步骤"
+        ],
+        "correct": 1,
+        "feedback": "1.8米小于2米，调整小车后还要用同一标准再测。",
+        "hint": "“至少”包含2米，也包含大于2米的距离。"
+      }
+    ]
+  },
+  {
+    "topic": "science.data-zero-missing-record-meaning",
+    "title": "在观察表中区分确实观察到零和缺少记录",
+    "grade": 5,
+    "editions": [
+      {
+        "name": "教科版（2022课标）",
+        "grade": 3,
+        "volume": "三年级上册",
+        "location": "印刷第12、13、20页。制作雨量器和整理天气观测记录。原页有雨量器零刻度，要求按日记录实测结果。缺测如何标记另见观测站资料。",
+        "reference": "https://jks-ai.bdfz.net/pdf/c8959f5d-8cb6-4624-aebc-df78b612b332#page=19",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c8959f5d-8cb6-4624-aebc-df78b612b332&catalogType=tchMaterial&subCatalog=dzjc",
+        "unit": "第一单元 天气",
+        "chapter": "第4课 测量降水量、第7课 天气预报"
+      },
+      {
+        "name": "京津冀城市群生态环境变化国家野外科学观测研究站（数据说明）",
+        "volume": "2015–2023年京津冀国家野外站（中国科学院北京城市生态系统研究站）气象数据集",
+        "grade": 5,
+        "location": "观测资料补充。第7、8页表3列正常降水量、微量、全天缺测时的处理。题中给明确的零观测和空格，合计时分别解释。",
+        "reference": "https://files.sciengine.com/pdfs/2096-2223/B9AD0519AC8447F6B5381DA6278148D7.pdf#page=8",
+        "chapter": "表3 气象监测数据质量控制方法"
+      },
+      {
+        "name": "教科版（2022课标）",
+        "volume": "三年级上册",
+        "grade": 3,
+        "band": "小学",
+        "unit": "科学原页选练 · 读图与核对记录",
+        "chapter": "读图与核对记录 · 第12页 · 雨量表里的空白",
+        "location": "印刷第 12 页（国家平台第 19 图）。读模拟降水量记录表，区分测量结果为零与没有读数。",
+        "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c8959f5d-8cb6-4624-aebc-df78b612b332.t/zh-CN/1787020644899/transcode/image/19.jpg",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c8959f5d-8cb6-4624-aebc-df78b612b332&catalogType=tchMaterial&subCatalog=dzjc",
+        "diagnostic_questions": [
+          "science.data-zero-missing-record-meaning.original-records-grade-3-p12-basic",
+          "science.data-zero-missing-record-meaning.original-records-grade-3-p12-transfer"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "science.data-zero-missing-record-meaning.q1",
+        "topic": "science.data-zero-missing-record-meaning",
+        "prompt": "一组按计划观察20分钟，没有看到瓢虫。另一组当天因为下雨取消观察。这两格如何记？",
+        "hint": "哪组实际完成了观察？",
+        "feedback": "零值对应完成观察但没找到；停做没有留下这个数量的证据。",
+        "transfer": false,
+        "type": "choice",
+        "options": [
+          "第一组记0，第二组记缺测并注明未观察",
+          "两组都写0",
+          "两组都填1"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "science.data-zero-missing-record-meaning.q2",
+        "topic": "science.data-zero-missing-record-meaning",
+        "prompt": "同一地点连续四次观察记录为0只、2只、缺测、4只。按有效记录计算每次看到的平均只数，填数字。",
+        "hint": "零计作观察次数，缺测不计入，分母是多少？",
+        "feedback": "有效记录有3次，总数是6只，故平均为2只。",
+        "transfer": true,
+        "type": "number",
+        "value": 2.0,
+        "unit": "只",
+        "tolerance": 0
+      },
+      {
+        "id": "science.data-zero-missing-record-meaning.q3",
+        "topic": "science.data-zero-missing-record-meaning",
+        "prompt": "雨量杯翻倒时，小组无法知道那一小时的雨量。哪条报告准确？",
+        "hint": "装置故障改变了看到的结果。",
+        "feedback": "仪器无法保留该时段的雨量，记录故障比猜读数更准确。",
+        "transfer": false,
+        "type": "choice",
+        "options": [
+          "该小时有缺测；不能由这个瓶子判断是否为零",
+          "雨量是0，因为最后没看到水",
+          "必定下雨很多，因为杯子倒了"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "science.data-zero-missing-record-meaning.q4",
+        "topic": "science.data-zero-missing-record-meaning",
+        "prompt": "图表要展示每日发现的花苞数，有一日没有巡查。折线会让人以为那天真的测过，怎样处理？",
+        "hint": "让读者看懂实际观测和空档。",
+        "feedback": "缺测用空位和说明表达；插入实测点会制造当日有读数的印象。",
+        "transfer": true,
+        "type": "choice",
+        "options": [
+          "把前一天数值复制过去",
+          "把那天的点按零画在轴上",
+          "将该日期标为缺测并在相邻点之间断开折线"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "science.data-zero-missing-record-meaning.original-records-grade-3-p12-basic",
+        "topic": "science.data-zero-missing-record-meaning",
+        "transfer": false,
+        "textbook_only": true,
+        "type": "choice",
+        "prompt": "雨量表中周一写“0毫米”，周二写“没有观察”。哪天能确认测得雨量为零？",
+        "options": [
+          "周二",
+          "两天都能",
+          "两天都不能",
+          "周一"
+        ],
+        "correct": 3,
+        "feedback": "周一有零读数，周二没有测量，雨量还不知道。",
+        "hint": "先看哪天真的读了数。"
+      },
+      {
+        "id": "science.data-zero-missing-record-meaning.original-records-grade-3-p12-transfer",
+        "topic": "science.data-zero-missing-record-meaning",
+        "transfer": true,
+        "textbook_only": true,
+        "type": "choice",
+        "prompt": "三次模拟降雨的记录是5毫米、漏记、3毫米。小红说三次总共8毫米。怎样评价？",
+        "options": [
+          "正确，漏记就是零",
+          "8毫米是两次有记录的合计，三次总量还不能确定",
+          "总共一定是9毫米",
+          "漏记时其余两次也不能读"
+        ],
+        "correct": 1,
+        "feedback": "5加3得到已知的8毫米，漏记的数值未知。",
+        "hint": "没有记录的那次是否可能有雨？"
+      }
+    ]
+  },
+  {
+    "topic": "science.pond-clouding-light-ecosystem-cause-check",
+    "title": "用池塘记录检查水体变浑与水下光照的关系",
+    "grade": 6,
+    "editions": [
+      {
+        "name": "教科版（2017课标）",
+        "grade": 5,
+        "volume": "五年级下册",
+        "location": "印刷第54、55页。分析一个实际的环境问题。从城中湖生态变化记录辨认多种影响因素。悬浮物散射光的机制另见水质资料。",
+        "reference": "https://jks-ai.bdfz.net/pdf/9a2bcf38-3f8e-4835-9466-341207f7d02c#page=60",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9a2bcf38-3f8e-4835-9466-341207f7d02c&catalogType=tchMaterial&subCatalog=dzjc",
+        "unit": "第三单元 环境与我们",
+        "chapter": "第7课 分析一个实际的环境问题"
+      },
+      {
+        "name": "美国环境保护署 EPA（补充阅读）",
+        "volume": "Water Quality Parameter Factsheet · Turbidity",
+        "grade": 6,
+        "location": "水质原理补充，第1页。悬浮颗粒影响透光，从而影响水生植物利用的光；题给观察记录只用于判断时序与伴随变化。",
+        "reference": "https://www.epa.gov/system/files/documents/2021-07/parameter-factsheet_turbidity.pdf#page=1",
+        "chapter": "Turbidity"
+      },
+      {
+        "name": "教科版（2017课标）",
+        "volume": "五年级下册",
+        "grade": 5,
+        "band": "小学",
+        "unit": "科学原页选练 · 读图与核对记录",
+        "chapter": "读图与核对记录 · 第54页 · 湖水变浑与水下光照",
+        "location": "印刷第 54 页（国家平台第 60 图）。从城中湖的环境变化材料，转到水的清澈程度与水下光照记录。",
+        "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9a2bcf38-3f8e-4835-9466-341207f7d02c.t/zh-CN/1737863651218/transcode/image/60.jpg",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9a2bcf38-3f8e-4835-9466-341207f7d02c&catalogType=tchMaterial&subCatalog=dzjc",
+        "diagnostic_questions": [
+          "science.pond-clouding-light-ecosystem-cause-check.original-records-grade-5-p54-basic",
+          "science.pond-clouding-light-ecosystem-cause-check.original-records-grade-5-p54-transfer"
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "science.pond-clouding-light-ecosystem-cause-check.q1",
+        "topic": "science.pond-clouding-light-ecosystem-cause-check",
+        "prompt": "在同一深度，水更浑的时候测到的光更弱，水面照明相近。能据此说什么？",
+        "hint": "深度与水面光照已给出。",
+        "feedback": "对比支持水体状态变化可能影响透入的光。",
+        "transfer": false,
+        "type": "choice",
+        "options": [
+          "池塘天然完全不含任何东西",
+          "本次较浑条件与水下读数较低相符",
+          "已凭亮度认出所有悬浮颗粒成分"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "science.pond-clouding-light-ecosystem-cause-check.q2",
+        "topic": "science.pond-clouding-light-ecosystem-cause-check",
+        "prompt": "下雨后水浑浊，当时天也更阴。想确定有多少变化与水变浑有关，较好的资料是什么？",
+        "hint": "两种光照条件不能混在一起。",
+        "feedback": "入口光相同，所测读数差才更能联系到水体透光变化。",
+        "transfer": true,
+        "type": "choice",
+        "options": [
+          "照明与深度相同而水透明程度不同的对照记录",
+          "只比较晴天岸上读数和雨天水底读数",
+          "只记当天雨停的时间"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "science.pond-clouding-light-ecosystem-cause-check.q3",
+        "topic": "science.pond-clouding-light-ecosystem-cause-check",
+        "prompt": "记录说“水下光较弱”，谁最直接用到这条信息？",
+        "hint": "找会依赖该处光的生物。",
+        "feedback": "水下植物能利用光，光的变化可能影响它们。",
+        "transfer": false,
+        "type": "choice",
+        "options": [
+          "需要光照的水下绿色植物",
+          "岸边完全不同地点的影子",
+          "潜水图纸的页码"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "science.pond-clouding-light-ecosystem-cause-check.q4",
+        "topic": "science.pond-clouding-light-ecosystem-cause-check",
+        "prompt": "报告按同一深度监测了几天，里面同时发现浑浊和某种植物变少。还可能需要哪类资料？",
+        "hint": "两件事同时出现不自动证明唯一原因。",
+        "feedback": "植物还受其他条件影响，比较证据越有针对性，解释越稳妥。",
+        "transfer": true,
+        "type": "choice",
+        "options": [
+          "更多同光照设置和其他环境条件的记录，检查植物变化是否也有其他原因",
+          "只寻找符合猜想的当天照片",
+          "立刻断言变少只由浑浊引起"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "science.pond-clouding-light-ecosystem-cause-check.original-records-grade-5-p54-basic",
+        "topic": "science.pond-clouding-light-ecosystem-cause-check",
+        "transfer": false,
+        "textbook_only": true,
+        "type": "choice",
+        "prompt": "同一地点、同一深度、水面光照相近。湖水清时水下照度是80，浑时是35，单位相同。记录直接显示什么？",
+        "options": [
+          "浑时水下更亮",
+          "浑时测到的水下光照较弱",
+          "两次光照相同",
+          "水变浑一定只因下雨"
+        ],
+        "correct": 1,
+        "feedback": "35小于80，记录支持浑时水下光照较弱，没有说明水为什么变浑。",
+        "hint": "比较同一深度的两个数。"
+      },
+      {
+        "id": "science.pond-clouding-light-ecosystem-cause-check.original-records-grade-5-p54-transfer",
+        "topic": "science.pond-clouding-light-ecosystem-cause-check",
+        "transfer": true,
+        "textbook_only": true,
+        "type": "choice",
+        "prompt": "甲在晴天浅水处记录清水照度，乙在阴天深水处记录浑水照度。要比较浑浊程度与水下光照的关系，应优先补哪种记录？",
+        "options": [
+          "不同水深的湖底颜色",
+          "两地游客数量",
+          "两天的风向名称",
+          "水面光照相近、同一水深下清水和浑水的照度"
+        ],
+        "correct": 3,
+        "feedback": "控制水面光照与水深，才更容易判断水的浑浊程度与读数的关系。",
+        "hint": "光照起点和经过的水深都会影响结果。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,290 @@
+"""Replay R713 Grade 9 selections and science scopes against a temporary API database."""
+import argparse
+from collections import Counter, defaultdict
+from pathlib import Path
+from urllib.parse import urlencode
+
+from check_r689_sessions import serve
+from check_r692_sessions import ROOT, answer, chapters, exercise, read
+
+BATCH = ROOT / 'handoff/R713'
+SCIENCE = '科学'
+PEP = {'人教版（旧版）', '人教版（2022课标）'}
+
+
+def content():
+    topics, bank = {}, {}
+    for name in ('curriculum', 'subjects/math', 'subjects/english-junior-grade9', 'subjects/science'):
+        data = read(ROOT / f'content/{name}.json')
+        for rows, target in ((data['topics'], topics), (data['questions'], bank)):
+            for row in rows:
+                if row['id'] in target:
+                    raise ValueError(f'Duplicate ID: {row["id"]}')
+                target[row['id']] = row
+    return topics, bank
+
+
+def selection(entry, topic):
+    return dict(entry, topic=topic['id'], subject=topic['subject'], topic_grade=topic['grade'],
+                questions=entry['diagnostic_questions'])
+
+
+def grade_nine(topics):
+    new = read(BATCH / 'new.json')
+    review = read(BATCH / 'review.json')
+    audit = read(BATCH / 'audit.json')
+    for group, series, math, english in [(new, 'F', 43, 41), (review, 'G', 32, 32)]:
+        expected = {f'{code}9-{series}{n:02d}': subject
+                    for code, subject, count in [('MA', '数学', math), ('EN', '英语', english)]
+                    for n in range(1, count + 1)}
+        if len(group) != len(expected) or {p['activity']: p['subject'] for p in group} != expected:
+            raise ValueError('Incomplete or duplicate Grade 9 selections')
+        for p in group:
+            if (p['grade'] != 9 or p['topic_grade'] != 9 or p['band'] != '初中'
+                    or p['questions'] != p['route_questions'] or p['section'] != p['route_section']):
+                raise ValueError(f'Wrong grade, evidence or question pair for {p["topic"]}')
+    tasks = {p['activity']: p for p in review}
+    third = {*range(1, 13), *range(14, 18), 19, 21, 22, 26, 31, 32}
+    for n in range(1, 33):
+        p = tasks[f'MA9-G{n:02d}']
+        if ((n in third) != p['questions'][1].endswith('.q3')
+                or (n in third and p['questions'][0] != p['topic'] + '.q1')):
+            raise ValueError(f'Unexpected third question assignment for {p["topic"]}')
+    first, second = tasks['MA9-G21'], tasks['MA9-G28']
+    if (first['printed'] != 135 or first['reference'] != second['reference']
+            or first['chapter'] == second['chapter'] or len({p['reference'] for p in review}) != 63):
+        raise ValueError('The two page 135 tasks must remain separately selectable')
+    if (Counter(p['subject'] for p in audit) != {'数学': 13, '英语': 1}
+            or len({p['reference'] for p in audit}) != 14):
+        raise ValueError('Missing original Grade 9 placements')
+    original = []
+    for p in audit:
+        key = p['topic']
+        topic = topics[key]
+        entry, = [e for e in topic['editions'] if e.get('diagnostic_questions') == p['questions']
+                  and all(e.get(k) == p[k] for k in ('name', 'volume', 'grade', 'reference'))]
+        if (topic['subject'] != p['subject'] or topic['grade'] != 9 or entry['grade'] != 9
+                or entry['band'] != '初中' or entry['volume'] != '九年级上册'
+                or entry['name'] != ('北京版数学（平台教材）' if p['subject'] == '数学' else '北师大版英语（平台教材）')):
+            raise ValueError(f'Wrong Grade 9 textbook for {key}')
+        suffixes = ('.q1', '.q2')
+        if key in {'math.map-pair-order', 'english.news-channel-reason'}:
+            suffixes = ('.r680.basic', '.r680.transfer')
+        if (p['questions'] != [key + suffix for suffix in suffixes]
+                or not any(r['questions'] == p['questions'] and r['section'] == p['section']
+                           for r in p['pair_evidence'])):
+            raise ValueError(f'Missing original question evidence for {key}')
+        original.append(selection(entry, topic))
+
+    # A shared pair may point to different volumes, grade systems, or an
+    # appendix. Use the actual chapter in each entry rather than copying labels.
+    mirrors = []
+    math = {tasks[f'MA9-G{n:02d}']['topic']: n for n in (1, 2, 4, 7, 8, 10, 11, 13, 17, 21, 28, 32)}
+    english = {tasks['EN9-G09']['topic']: {'54.jpg', '113.jpg', '16.jpg'},
+               tasks['EN9-G10']['topic']: {'31.jpg', '32.jpg', '38.jpg'}}
+    for p in new + review + original:
+        key = p['topic']
+        topic = topics[key]
+        entries = [e for e in topic['editions'] if e.get('diagnostic_questions') == p['questions']]
+        selected, = [e for e in entries if all(e.get(k) == p[k] for k in
+                     ('name', 'grade', 'volume', 'chapter', 'reference'))]
+        if any(e.get('grade', topic['grade']) != 9 or e.get('grade_range') for e in entries):
+            raise ValueError(f'Wrong selection grade for {key}')
+        if key in math:
+            old_volume = '九年级下册' if math[key] == 1 else '九年级上册'
+            if (len(entries) != 2 or {e['name'] for e in entries} != PEP
+                    or any(e['volume'] != (old_volume if e['name'] == '人教版（旧版）' else '九年级上册')
+                           for e in entries)):
+                raise ValueError(f'Wrong PEP alternate edition for {key}')
+        elif key in english:
+            if (len(entries) != 3 or {e['reference'].rsplit('/', 1)[-1] for e in entries} != english[key]
+                    or len({e['chapter'] for e in entries}) != 3):
+                raise ValueError(f'Wrong shared English chapter for {key}')
+        elif len(entries) != 1:
+            raise ValueError(f'Unexpected other placement of {key}')
+        mirrors.extend(selection(e, topic) for e in entries if e is not selected)
+    if len(mirrors) != 16 or len({p['topic'] for p in new + review + original}) != 162:
+        raise ValueError('Missing Grade 9 topics or mirrors')
+    return new + review + original + mirrors
+
+
+def science_pages(topics, bank):
+    pages = read(BATCH / 'others.json')
+    changes = read(BATCH / 'changes.json')
+    original = read(BATCH / 'science-original.json')
+    if (len(original) != 3 or {t['topic'] for t in original} != {p['topic'] for p in pages}
+            or sum(len(t['editions']) for t in original) != 9
+            or sum(len(t['questions']) for t in original) != 18):
+        raise ValueError('Incomplete science baseline')
+    for t in original:
+        topic = topics[t['topic']]
+        if (topic['grade'] != t['grade'] or any(e not in topic['editions'] for e in t['editions'])
+                or any(q != bank[q['id']] for q in t['questions'])):
+            raise ValueError(f'Changed original science content for {t["topic"]}')
+    current = {(c['topic'], c['current']['reference']): c for c in changes}
+    if (len(pages) != 3 or len(changes) != 3 or len(current) != 3 or len({p['topic'] for p in pages}) != 3
+            or len({(p['name'], p['volume']) for p in pages}) != 3
+            or Counter((p['grade'], p['topic_grade']) for p in pages) != {(5, 5): 2, (6, 6): 1}):
+        raise ValueError('Missing science selections or teaching grades')
+    for p in pages:
+        key = p['topic']
+        c = current[key, p['reference']]
+        e = c['current']
+        if (p['subject'] != SCIENCE or c['action'] != 'append' or e not in topics[key]['editions']
+                or any(e[k] != p[k] for k in ('grade', 'name', 'volume', 'chapter', 'unit', 'location'))
+                or c['previous'].get('grade', topics[key]['grade']) != p['grade'] or p['topic_grade'] != topics[key]['grade']
+                or e.get('grade_range') or p.get('grade_range') or c['section'] != p['section']
+                or p['standard_action'] != 'register' or c['standard_action'] != 'register'
+                or any(pair != p['questions'] for pair in
+                       (e['diagnostic_questions'], c['standard_questions'], p['standard_questions']))
+                or p['band'] != '小学' or not p['classroom_observation']):
+            raise ValueError(f'Wrong science page, grade or question evidence for {key}')
+    return pages
+
+
+def selections(topics, bank):
+    pages = grade_nine(topics) + science_pages(topics, bank)
+    if (len(pages) != 181 or len({p['topic'] for p in pages}) != 165
+            or len({(p['name'], p['volume'], p['chapter']) for p in pages}) != 181
+            or len({tuple(p['questions']) for p in pages}) != 165):
+        raise ValueError('Missing or ambiguous textbook placement')
+    selected = {}
+    for p in pages:
+        if len(p['questions']) != 2:
+            raise ValueError(f'Expected one pair for {p["chapter"]}')
+        for i, qid in enumerate(p['questions']):
+            q = bank[qid]
+            if (q['topic'] != p['topic'] or q.get('preview') or bool(q.get('transfer')) != bool(i)
+                    or (p['subject'] == SCIENCE and not q.get('textbook_only'))
+                    or (p.get('activity', '').startswith('EN9-G')
+                        and bool(q.get('textbook_only')) != (int(p['activity'][-2:]) in {7, *range(11, 26)}))
+                    or (p.get('activity', '').startswith(('MA9-F', 'EN9-F'))
+                        and (q.get('textbook_only') or q.get('audio')))):
+                raise ValueError(f'Wrong topic, visibility or pair order for {qid}')
+            selected[qid] = q
+    if len(selected) != 330 or sum(bool(q.get('audio')) for q in selected.values()) != 0:
+        raise ValueError('Wrong number of questions or listening prompts')
+    return pages, selected
+
+
+def exclusions(api, scope, primary=()):
+    grade = scope['grade']
+    checks = {2, 3} if grade == 1 else {10, 11} if grade == 12 else {grade - 1, grade + 1}
+    checks.update(set(primary) - {grade})
+    for other in sorted(checks):
+        result = api('topics?' + urlencode(dict(scope, grade=other)))
+        if result['total'] or result['items']:
+            raise ValueError(f'Unexpected grade {other} for {scope}')
+    return len(checks)
+
+
+def old_chapters(topics):
+    previous = [(c['topic'], c['previous']) for c in read(BATCH / 'changes.json')]
+    deferred = read(BATCH / 'deferred.json')
+    if (any(e.get('diagnostic_questions') for _, e in previous)
+            or sum(bool(d['edition'].get('diagnostic_questions')) for d in deferred) != 0):
+        raise ValueError('Unexpected pair in an old science edition')
+    previous.extend((d['topic'], d['edition']) for d in deferred)
+    if (len(previous), len(deferred), len({k for k, _ in previous})) != (63, 60, 60):
+        raise ValueError('Missing original or deferred science scopes')
+    scopes = set()
+    for key, e in previous:
+        if e not in topics[key]['editions']:
+            raise ValueError(f'Original chapter changed for {key}')
+        scopes.add((e.get('grade', topics[key]['grade']), e['name'], e['volume'],
+                    e.get('chapter', e.get('unit', topics[key]['unit']))))
+    members = defaultdict(set)
+    exact = set()
+    assigned = defaultdict(set)
+    for key, topic in topics.items():
+        if topic['subject'] != SCIENCE:
+            continue
+        for e in topic['editions']:
+            grade = e.get('grade', topic['grade'])
+            # Search accepts either a unit or chapter. Only an exact chapter
+            # binds its own question IDs in Session::start_in_scope.
+            for label in {e.get('unit', topic['unit']), e.get('chapter')}:
+                group = grade, e['name'], e['volume'], label
+                if group not in scopes:
+                    continue
+                members[group].add(key)
+                if label == e.get('chapter'):
+                    exact.add((group, key))
+                    if e.get('diagnostic_questions'):
+                        assigned[group, key].update(e['diagnostic_questions'])
+    if (len(scopes) != 57 or members.keys() != scopes or len(exact) != 37
+            or Counter(g[0] for g, keys in members.items() for _ in keys) !=
+            {1: 10, 2: 14, 3: 21, 4: 21, 5: 11, 6: 19, 8: 2, 12: 1}
+            or Counter(map(len, assigned.values())) != {2: 17}):
+        raise ValueError('Unexpected science chapter membership or bound pairs')
+    return members, assigned
+
+
+def check_old_science(api, learner, topics, bank):
+    members, assigned = old_chapters(topics)
+    base = f'learners/{learner}/diagnoses'
+    total = excluded = 0
+    for group, expected in members.items():
+        grade, name, volume, chapter = group
+        scope = dict(subject=SCIENCE, grade=grade, edition=name, volume=volume, unit=chapter)
+        excluded += exclusions(api, scope, {topics[k]['grade'] for k in expected})
+        result = api('topics?' + urlencode(scope) + '&limit=200')
+        if result['total'] != len(expected) or {t['id'] for t in result['items']} != expected:
+            raise ValueError(f'Wrong original science chapter membership: {scope}')
+        count = 2 * len(expected)
+        session = api(base, scope=scope, budget=max(8, count))
+        url = base + '/' + session['id']
+        seen = Counter()
+        for i in range(count):
+            item = session['next']
+            if not item or api(url) != session or session['report']['answered'] != i:
+                raise ValueError(f'Failed to resume original chapter {scope}')
+            key = item['topic']
+            q = bank[item['id']]
+            choices = assigned.get((group, key))
+            if (key not in expected or q['topic'] != key or q.get('preview') or seen[key] >= 2
+                    or (q['id'] not in choices if choices else q.get('textbook_only'))
+                    or bool(q.get('transfer')) != bool(seen[key])
+                    or any(item.get(k) != q.get(k) for k in ('prompt', 'hint', 'type', 'options', 'unit', 'audio'))):
+                raise ValueError(f'Unexpected question in original chapter {scope}: {item["id"]}')
+            result = api(url + '/answer', question=q['id'], answer=answer(q))
+            correction = result['correction']
+            if (correction['question'] != q['id'] or not correction['correct']
+                    or correction['feedback'] != q['feedback']):
+                raise ValueError(f'Incorrect grading in {scope}: {q["id"]}')
+            session = result['session']
+            seen[key] += 1
+        report = session['report']
+        if (session['next'] or api(url) != session or report['answered'] != count or set(report['focus']) != expected
+                or any(seen[k] != 2 or report['topics'][k] != 'demonstrated' for k in expected)):
+            raise ValueError(f'Incomplete original chapter: {scope}')
+        total += len(expected)
+    if total != 99 or excluded != 126:
+        raise ValueError('Incomplete original science coverage')
+    print(f'R713 original science: {len(members)} scopes, {total} selections, '
+          f'{2 * total} answers and resumptions, {excluded} grade exclusions')
+
+
+def main(executable):
+    topics, bank = content()
+    pages, selected = selections(topics, bank)
+    counts = Counter()
+    excluded = 0
+    with serve(executable) as api:
+        learner = api('learners', nickname='R713 九年级数英和科学选练核验')['id']
+        for (subject, grade, name, volume, chapter), pairs in chapters(api, pages, selected).items():
+            scope = dict(subject=subject, grade=grade, edition=name, volume=volume, unit=chapter)
+            excluded += exclusions(api, scope)
+            exercise(api, learner, scope, pairs, selected)
+            counts[subject] += len(pairs)
+        check_old_science(api, learner, topics, bank)
+    if counts != {'数学': 100, '英语': 78, SCIENCE: 3} or excluded != 362:
+        raise ValueError(f'Incomplete selections or grade exclusions: {dict(counts)}, {excluded}')
+    print(f'R713 OK: {len(pages)} placements, {len(selected) // 2} pairs, {counts.total()} selections, '
+          f'{2 * counts.total()} answers and resumptions, {excluded} grade exclusions')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('executable', type=Path)
+    main(parser.parse_args().executable.resolve())
