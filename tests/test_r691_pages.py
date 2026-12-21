@@ -23,6 +23,11 @@ class ClassroomEvidence(unittest.TestCase):
         data = read(ROOT / 'content/subjects/math.json')
         edges = {(e['prerequisite'], e['unlocks']): e['reason'] for e in data['links']}
         topics = {t['id']: t for t in data['topics']}
+        # R709 expanded three page descriptions. Trace each edit back to the
+        # original worksheet and require every other edition field to match.
+        edits = {(c['topic'], c['previous']['reference']): c
+                 for c in read(ROOT / 'handoff/R709/corrections.json')}
+        corrected = set()
         self.assertEqual(Counter(t['grade'] for t in tasks), {2: 48, 3: 49})
         self.assertEqual(sum(t['peer_subject'] != t['subject'] for t in tasks), 7)
         for t in tasks:
@@ -31,10 +36,23 @@ class ClassroomEvidence(unittest.TestCase):
                     self.assertEqual(t[k], value)
                 self.assertEqual(edges[t['prerequisite'], t['unlocks']], t['reason'])
                 p = t['textbook']
+                location = p['location']
+                edit = edits.get((t['topic'], p['reference']))
+                if edit:
+                    before, after = edit['previous'], edit['current']
+                    for field in ('name', 'volume', 'unit', 'chapter', 'location'):
+                        self.assertEqual(before[field], p[field])
+                    self.assertEqual(before['diagnostic_questions'], p['questions'])
+                    self.assertNotEqual(before['location'], after['location'])
+                    self.assertEqual(after, dict(before, location=after['location']))
+                    self.assertIn(after, topics[t['topic']]['editions'])
+                    location = after['location']
+                    corrected.add(t['id'])
                 self.assertTrue(any(e.get('reference') == p['reference']
-                                    and e['location'] == p['location']
+                                    and e['location'] == location
                                     and e.get('diagnostic_questions') == p['questions']
                                     for e in topics[t['topic']]['editions']))
+        self.assertEqual(corrected, {'MA3-R23', 'MA3-R32', 'MA3-R38'})
         preface, = [t['textbook'] for t in tasks if t['textbook']['printed'] is None]
         self.assertIn('草莓', preface['location'])
         self.assertEqual(preface['leaf'], 3)

@@ -1,0 +1,49 @@
+{
+  "edition": {
+    "name": "北京版（2022课标）",
+    "volume": "三年级下册",
+    "grade": 3,
+    "band": "小学",
+    "unit": "笔算乘法 · 两位数乘两位数",
+    "chapter": "笔算乘法 · 两位数乘两位数 · 按十位和个位分别求部分积并对齐相加",
+    "location": "印刷第 4 页（国家平台第 10 图，本册原图）。计算十四乘十二，解释第二个部分积的起笔位置。",
+    "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=18d9a56e-8dfe-4770-b058-2350d303a20b&catalogType=tchMaterial&subCatalog=dzjc",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/18d9a56e-8dfe-4770-b058-2350d303a20b.t/zh-CN/1772437374467/transcode/image/10.jpg",
+    "diagnostic_questions": [
+      "math.partial-products-two-digit-place-value.r657.basic",
+      "math.partial-products-two-digit-place-value.r657.transfer"
+    ]
+  },
+  "questions": [
+    {
+      "id": "math.partial-products-two-digit-place-value.r657.basic",
+      "topic": "math.partial-products-two-digit-place-value",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "算23×12，先算23×2。再用12十位上的1去乘23，得到的实际数值是多少？",
+      "options": [
+        "23",
+        "46",
+        "230"
+      ],
+      "correct": 2,
+      "hint": "十位上的1表示几个十？",
+      "feedback": "十位上的1表示10，23×10是230，所以第二个部分积从十位写起。"
+    },
+    {
+      "id": "math.partial-products-two-digit-place-value.r657.transfer",
+      "topic": "math.partial-products-two-digit-place-value",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "每排有14把椅子，一共13排。小松写成14×3＋14。第二项怎样改才能算全？",
+      "options": [
+        "改成14×10",
+        "改成14×1",
+        "改成14×3"
+      ],
+      "correct": 0,
+      "hint": "算完3排，还剩多少排？",
+      "feedback": "13排分成3排和10排。第二项要算10排的椅子，共140把。"
+    }
+  ]
+}

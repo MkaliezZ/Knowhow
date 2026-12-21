@@ -5747,7 +5747,12 @@
         "math.preserve-a-fraction-when-moving-coloured-parts",
         "math.decimal-shaded-whole",
         "math.decimal-price-comparison-pair",
-        "math.shared-purchase-change-gap"
+        "math.shared-purchase-change-gap",
+        "math.occupied-tray-fraction",
+        "math.ruler-offset-fraction",
+        "math.disjoint-club-fractions",
+        "math.emptied-cup-top-ups",
+        "math.glass-interval-fractions"
       ],
       "questions": [
         "math.decimal-tenths-hundredths-same-unit.q1",
@@ -5909,7 +5914,17 @@
         "math.decimal-price-comparison-pair.q1",
         "math.decimal-price-comparison-pair.q2",
         "math.shared-purchase-change-gap.q1",
-        "math.shared-purchase-change-gap.q2"
+        "math.shared-purchase-change-gap.q2",
+        "math.occupied-tray-fraction.q1",
+        "math.occupied-tray-fraction.q2",
+        "math.ruler-offset-fraction.q1",
+        "math.ruler-offset-fraction.q2",
+        "math.disjoint-club-fractions.q1",
+        "math.disjoint-club-fractions.q2",
+        "math.emptied-cup-top-ups.q1",
+        "math.emptied-cup-top-ups.q2",
+        "math.glass-interval-fractions.q1",
+        "math.glass-interval-fractions.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5935,7 +5950,10 @@
         "math.product-target-partly-made",
         "math.zero-per-group-or-no-group",
         "math.remaining-puzzle-shifts",
-        "math.fare-base-included"
+        "math.fare-base-included",
+        "math.included-team-role",
+        "math.row-versus-group-growth",
+        "math.album-reserved-page"
       ],
       "questions": [
         "math.mixed-operations-priority-and-parentheses.q3",
@@ -5994,7 +6012,13 @@
         "math.remaining-puzzle-shifts.q1",
         "math.remaining-puzzle-shifts.q2",
         "math.fare-base-included.q1",
-        "math.fare-base-included.q2"
+        "math.fare-base-included.q2",
+        "math.included-team-role.q1",
+        "math.included-team-role.q2",
+        "math.row-versus-group-growth.q1",
+        "math.row-versus-group-growth.q2",
+        "math.album-reserved-page.q1",
+        "math.album-reserved-page.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6166,7 +6190,9 @@
         "math.jj4a-bn-hundred-million",
         "math.character-count-time-limit",
         "math.near-multiple-reading-days",
-        "math.rounded-seat-upper-check"
+        "math.rounded-seat-upper-check",
+        "math.sample-days-estimate",
+        "math.text-row-empty-slots"
       ],
       "questions": [
         "math.relative-budget-estimate-bound-safe.q1",
@@ -6234,7 +6260,11 @@
         "math.near-multiple-reading-days.q1",
         "math.near-multiple-reading-days.q2",
         "math.rounded-seat-upper-check.q1",
-        "math.rounded-seat-upper-check.q2"
+        "math.rounded-seat-upper-check.q2",
+        "math.sample-days-estimate.q1",
+        "math.sample-days-estimate.q2",
+        "math.text-row-empty-slots.q1",
+        "math.text-row-empty-slots.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6320,7 +6350,9 @@
         "math.compare-speed-two-links",
         "math.voucher-complete-thresholds",
         "math.returned-change-new-quantity",
-        "math.travel-deadline-check"
+        "math.travel-deadline-check",
+        "math.coil-full-turns",
+        "math.round-trips-plus-one"
       ],
       "questions": [
         "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total.q1",
@@ -6417,7 +6449,11 @@
         "math.returned-change-new-quantity.q1",
         "math.returned-change-new-quantity.q2",
         "math.travel-deadline-check.q1",
-        "math.travel-deadline-check.q2"
+        "math.travel-deadline-check.q2",
+        "math.coil-full-turns.q1",
+        "math.coil-full-turns.q2",
+        "math.round-trips-plus-one.q1",
+        "math.round-trips-plus-one.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6477,7 +6513,9 @@
         "math.full-packs-versus-all-contained",
         "math.bottleneck-mixed-kits",
         "math.clothing-pairs-filter",
-        "math.waiting-overflow-tail"
+        "math.waiting-overflow-tail",
+        "math.event-id-collision",
+        "math.hollow-dot-growth"
       ],
       "questions": [
         "math.division-remainder.q1",
@@ -6545,7 +6583,11 @@
         "math.clothing-pairs-filter.q1",
         "math.clothing-pairs-filter.q2",
         "math.waiting-overflow-tail.q1",
-        "math.waiting-overflow-tail.q2"
+        "math.waiting-overflow-tail.q2",
+        "math.event-id-collision.q1",
+        "math.event-id-collision.q2",
+        "math.hollow-dot-growth.q1",
+        "math.hollow-dot-growth.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6574,7 +6616,9 @@
         "math.pair-a-selected-parallelogram-or-trapezoid-base-with-the-corresponding-perpendicular-height",
         "math.identify-equal-segments-from-compass-marks",
         "math.perpendicular-foot-point",
-        "math.parallel-guide-edge"
+        "math.parallel-guide-edge",
+        "math.ray-name-anchor",
+        "math.compare-without-resizing"
       ],
       "questions": [
         "math.segment-ray-line.q1",
@@ -6637,7 +6681,11 @@
         "math.perpendicular-foot-point.q1",
         "math.perpendicular-foot-point.q2",
         "math.parallel-guide-edge.q1",
-        "math.parallel-guide-edge.q2"
+        "math.parallel-guide-edge.q2",
+        "math.ray-name-anchor.q1",
+        "math.ray-name-anchor.q2",
+        "math.compare-without-resizing.q1",
+        "math.compare-without-resizing.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6777,7 +6825,9 @@
         "math.mixed-length-rank-ties",
         "math.track-full-kilometres-after-laps",
         "math.decimetre-borrow-from-metre",
-        "math.same-unit-estimate-correction"
+        "math.same-unit-estimate-correction",
+        "math.panel-unequal-tiles",
+        "math.irregular-area-bounds"
       ],
       "questions": [
         "math.length-mm-dm-km-scale-selection.q1",
@@ -6837,7 +6887,11 @@
         "math.decimetre-borrow-from-metre.q1",
         "math.decimetre-borrow-from-metre.q2",
         "math.same-unit-estimate-correction.q1",
-        "math.same-unit-estimate-correction.q2"
+        "math.same-unit-estimate-correction.q2",
+        "math.panel-unequal-tiles.q1",
+        "math.panel-unequal-tiles.q2",
+        "math.irregular-area-bounds.q1",
+        "math.irregular-area-bounds.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6945,7 +6999,10 @@
         "math.jj4a-pa-trace",
         "math.pair-partial-grid-cells-for-exact-area",
         "math.compare-fenced-areas-along-a-limited-wall",
-        "math.enlarge-square-cover-with-equal-overhangs"
+        "math.enlarge-square-cover-with-equal-overhangs",
+        "math.tracing-start-mark",
+        "math.largest-square-left-perimeter",
+        "math.corner-tile-count-once"
       ],
       "questions": [
         "math.perimeter-boundary.q1",
@@ -7026,7 +7083,13 @@
         "math.compare-fenced-areas-along-a-limited-wall.q1",
         "math.compare-fenced-areas-along-a-limited-wall.q2",
         "math.enlarge-square-cover-with-equal-overhangs.q1",
-        "math.enlarge-square-cover-with-equal-overhangs.q2"
+        "math.enlarge-square-cover-with-equal-overhangs.q2",
+        "math.tracing-start-mark.q1",
+        "math.tracing-start-mark.q2",
+        "math.largest-square-left-perimeter.q1",
+        "math.largest-square-left-perimeter.q2",
+        "math.corner-tile-count-once.q1",
+        "math.corner-tile-count-once.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7602,7 +7665,8 @@
         "math.opening-hours-twin-clock",
         "math.overnight-finish-by-midnight",
         "math.fixed-break-schedule-repair",
-        "math.shichen-date-change"
+        "math.shichen-date-change",
+        "math.month-repeat-skips"
       ],
       "questions": [
         "math.clock-convert-twelve-to-twentyfour-context.q1",
@@ -7662,7 +7726,9 @@
         "math.fixed-break-schedule-repair.q1",
         "math.fixed-break-schedule-repair.q2",
         "math.shichen-date-change.q1",
-        "math.shichen-date-change.q2"
+        "math.shichen-date-change.q2",
+        "math.month-repeat-skips.q1",
+        "math.month-repeat-skips.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7683,7 +7749,8 @@
         "math.pep3a-weight-anchor",
         "math.bnu-three-lower-ton-ref",
         "math.bnu-three-lower-mass-caption",
-        "math.compare-weight-estimates-by-distance"
+        "math.compare-weight-estimates-by-distance",
+        "math.mixed-packets-kilogram"
       ],
       "questions": [
         "math.mass-g-kg-tonne-choose-convert.q1",
@@ -7718,7 +7785,9 @@
         "math.bnu-three-lower-mass-caption.bnu-three-lower-page-guide-p47-transfer",
         "math.mass-container-difference-net.three-upper-basic",
         "math.compare-weight-estimates-by-distance.q1",
-        "math.compare-weight-estimates-by-distance.q2"
+        "math.compare-weight-estimates-by-distance.q2",
+        "math.mixed-packets-kilogram.q1",
+        "math.mixed-packets-kilogram.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -21763,7 +21832,9 @@
         "math.jj4a-two-stage",
         "math.jj4a-digits-by-bound",
         "math.jj4a-leading-digit",
-        "math.bnu-four-upper-pixel-place"
+        "math.bnu-four-upper-pixel-place",
+        "math.lattice-digit-carry",
+        "math.product-digit-boundary"
       ],
       "questions": [
         "math.exchange-a-remainder-in-a-higher-place-for-ten-times-as-many-next-place-units.q1",
@@ -21847,7 +21918,11 @@
         "math.partial-products-two-digit-place-value.r384-ma-p15-basic",
         "math.partial-products-two-digit-place-value.r384-ma-p15-transfer",
         "math.partial-products-two-digit-place-value.r657.basic",
-        "math.partial-products-two-digit-place-value.r657.transfer"
+        "math.partial-products-two-digit-place-value.r657.transfer",
+        "math.lattice-digit-carry.q1",
+        "math.lattice-digit-carry.q2",
+        "math.product-digit-boundary.q1",
+        "math.product-digit-boundary.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -21870,7 +21945,8 @@
         "math.pep4b-path",
         "math.pep4b-regroup-dec",
         "math.pep4b-bill",
-        "math.pep4b-compare-dec"
+        "math.pep4b-compare-dec",
+        "math.unequal-wholes-single-share"
       ],
       "questions": [
         "math.decimal-tenths-hundredths-same-unit.q1",
@@ -21898,7 +21974,9 @@
         "math.pep4b-bill.pep-four-lower-chapter-review-p77-basic",
         "math.pep4b-bill.pep-four-lower-chapter-review-p77-transfer",
         "math.pep4b-compare-dec.pep-four-lower-chapter-review-p78-basic",
-        "math.pep4b-compare-dec.pep-four-lower-chapter-review-p78-transfer"
+        "math.pep4b-compare-dec.pep-four-lower-chapter-review-p78-transfer",
+        "math.unequal-wholes-single-share.q1",
+        "math.unequal-wholes-single-share.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22047,7 +22125,8 @@
         "math.reconstruct-a-starting-balance-from-later-deposits-and-spending",
         "math.combine-a-sequence-of-calculations-by-replacing-intermediate-results",
         "math.pep4b-menu",
-        "math.jj4a-return-cost"
+        "math.jj4a-return-cost",
+        "math.regroup-spare-sticks"
       ],
       "questions": [
         "math.mixed-operations-priority-and-parentheses.q3",
@@ -22079,7 +22158,9 @@
         "math.pep4b-menu.pep-four-lower-chapter-review-p97-basic",
         "math.pep4b-menu.pep-four-lower-chapter-review-p97-transfer",
         "math.jj4a-return-cost.jijiao-four-upper-chapter-review-p43-basic",
-        "math.jj4a-return-cost.jijiao-four-upper-chapter-review-p43-transfer"
+        "math.jj4a-return-cost.jijiao-four-upper-chapter-review-p43-transfer",
+        "math.regroup-spare-sticks.q1",
+        "math.regroup-spare-sticks.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22120,7 +22201,8 @@
         "math.jj4a-equal-money",
         "math.bnu-four-upper-meeting-rate",
         "math.bnu-four-upper-span-timing",
-        "math.bnu-four-upper-closest-time"
+        "math.bnu-four-upper-closest-time",
+        "math.scale-between-unmatched-groups"
       ],
       "questions": [
         "math.price-quantity-total-cost-role.q1",
@@ -22184,7 +22266,9 @@
         "math.bnu-four-upper-span-timing.bnu-four-upper-page-guide-p100-basic",
         "math.bnu-four-upper-span-timing.bnu-four-upper-page-guide-p100-transfer",
         "math.bnu-four-upper-closest-time.bnu-four-upper-page-guide-p102-basic",
-        "math.bnu-four-upper-closest-time.bnu-four-upper-page-guide-p102-transfer"
+        "math.bnu-four-upper-closest-time.bnu-four-upper-page-guide-p102-transfer",
+        "math.scale-between-unmatched-groups.q1",
+        "math.scale-between-unmatched-groups.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22214,16 +22298,20 @@
       "outcome": "在给定材料中辨别直线类对象并比较线段长短。",
       "topics": [
         "math.segment-ray-line",
-        "math.distance-two-points-shortest-straight-segment"
+        "math.distance-two-points-shortest-straight-segment",
+        "math.segments-at-given-gap"
       ],
       "questions": [
         "math.segment-ray-line.q1",
         "math.segment-ray-line.q7",
         "math.distance-two-points-shortest-straight-segment.q1",
-        "math.distance-two-points-shortest-straight-segment.q4"
+        "math.distance-two-points-shortest-straight-segment.q4",
+        "math.segments-at-given-gap.q1",
+        "math.segments-at-given-gap.q2"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -22306,7 +22394,8 @@
         "math.jj4a-poly-channel",
         "math.jj4a-poly-legs",
         "math.jj4a-poly-special",
-        "math.jj4a-poly-groups"
+        "math.jj4a-poly-groups",
+        "math.covered-rectangle-proof"
       ],
       "questions": [
         "math.quadrilateral-classes-by-parallel-pairs.q1",
@@ -22348,7 +22437,9 @@
         "math.jj4a-poly-special.jijiao-four-upper-chapter-review-p62-basic",
         "math.jj4a-poly-special.jijiao-four-upper-chapter-review-p62-transfer",
         "math.jj4a-poly-groups.jijiao-four-upper-chapter-review-p63-basic",
-        "math.jj4a-poly-groups.jijiao-four-upper-chapter-review-p63-transfer"
+        "math.jj4a-poly-groups.jijiao-four-upper-chapter-review-p63-transfer",
+        "math.covered-rectangle-proof.q1",
+        "math.covered-rectangle-proof.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22406,7 +22497,8 @@
         "math.pep3b-unit-square",
         "math.distinguish-linear-and-square-unit-steps",
         "math.compare-decimetre-tile-and-card",
-        "math.pep4b-area"
+        "math.pep4b-area",
+        "math.tile-convert-before-cover"
       ],
       "questions": [
         "math.convert-area-units.q3",
@@ -22420,7 +22512,9 @@
         "math.compare-decimetre-tile-and-card.sujiao-four-upper-chapter-review-p117-basic",
         "math.compare-decimetre-tile-and-card.sujiao-four-upper-chapter-review-p117-transfer",
         "math.pep4b-area.pep-four-lower-chapter-review-p47-basic",
-        "math.pep4b-area.pep-four-lower-chapter-review-p47-transfer"
+        "math.pep4b-area.pep-four-lower-chapter-review-p47-transfer",
+        "math.tile-convert-before-cover.q1",
+        "math.tile-convert-before-cover.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22448,7 +22542,8 @@
         "math.jj4a-pa-grid-edge",
         "math.jj4a-pa-common-border",
         "math.jj4a-pa-three-sides",
-        "math.jj4a-wire"
+        "math.jj4a-wire",
+        "math.triangle-end-gap"
       ],
       "questions": [
         "math.perimeter-boundary.q1",
@@ -22486,7 +22581,9 @@
         "math.jj4a-pa-three-sides.jijiao-four-upper-chapter-review-p95-basic",
         "math.jj4a-pa-three-sides.jijiao-four-upper-chapter-review-p95-transfer",
         "math.jj4a-wire.jijiao-four-upper-chapter-review-p114-basic",
-        "math.jj4a-wire.jijiao-four-upper-chapter-review-p114-transfer"
+        "math.jj4a-wire.jijiao-four-upper-chapter-review-p114-transfer",
+        "math.triangle-end-gap.q1",
+        "math.triangle-end-gap.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22507,7 +22604,9 @@
         "math.distinguish-centimetre-and-square-centimetre",
         "math.select-metric-for-a-lawn-task",
         "math.apply-count-per-square-metre-to-rectangles",
-        "math.jj4a-review-sort"
+        "math.jj4a-review-sort",
+        "math.tile-rearranged-shared-side",
+        "math.stepped-roof-outline"
       ],
       "questions": [
         "math.perimeter-area-separate-under-fixed-boundary.q1",
@@ -22531,7 +22630,11 @@
         "math.apply-count-per-square-metre-to-rectangles.sujiao-four-upper-chapter-review-p113-basic",
         "math.apply-count-per-square-metre-to-rectangles.sujiao-four-upper-chapter-review-p113-transfer",
         "math.jj4a-review-sort.jijiao-four-upper-chapter-review-p108-basic",
-        "math.jj4a-review-sort.jijiao-four-upper-chapter-review-p108-transfer"
+        "math.jj4a-review-sort.jijiao-four-upper-chapter-review-p108-transfer",
+        "math.tile-rearranged-shared-side.q1",
+        "math.tile-rearranged-shared-side.q2",
+        "math.stepped-roof-outline.q1",
+        "math.stepped-roof-outline.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22640,7 +22743,8 @@
         "math.clock-convert-twelve-to-twentyfour-context",
         "math.infer-a-solstice-from-comparable-noon-shadow-records",
         "math.gnomon-marker-ruler",
-        "math.shadow-comparable-log"
+        "math.shadow-comparable-log",
+        "math.calendar-extra-row"
       ],
       "questions": [
         "math.clock-convert-twelve-to-twentyfour-context.q1",
@@ -22650,7 +22754,9 @@
         "math.gnomon-marker-ruler.q1",
         "math.gnomon-marker-ruler.q2",
         "math.shadow-comparable-log.q1",
-        "math.shadow-comparable-log.q2"
+        "math.shadow-comparable-log.q2",
+        "math.calendar-extra-row.q1",
+        "math.calendar-extra-row.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22661,14 +22767,18 @@
       "section": "第二学段 · 综合与实践 · 综合与实践学业要求 · 通过等量替换解释称重方案 · 印刷第47页",
       "outcome": "在给定材料中通过等量替换解释称重方案。",
       "topics": [
-        "math.equal-quantity-replacement-weigh-in-parts"
+        "math.equal-quantity-replacement-weigh-in-parts",
+        "math.same-boat-extra-load"
       ],
       "questions": [
         "math.equal-quantity-replacement-weigh-in-parts.q1",
-        "math.equal-quantity-replacement-weigh-in-parts.q5"
+        "math.equal-quantity-replacement-weigh-in-parts.q5",
+        "math.same-boat-extra-load.q1",
+        "math.same-boat-extra-load.q2"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
