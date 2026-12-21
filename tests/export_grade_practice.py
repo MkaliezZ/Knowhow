@@ -10,6 +10,7 @@ from urllib.parse import quote
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from export_core_practice import KEY, SHEET, figure_svg, question_rows, table
+from grade_stage import stage_guide
 from page_reference import has_page
 from grade_nine_routes import CONTENT, HEADER, SOURCES, collect, read
 
@@ -351,7 +352,7 @@ def write_review_tasks(z, groups, data):
         table(z, entry(folder + 'teacher/关联练习参考.csv'), teacher)
 
 
-def write_group(z, grade, subject, rows, data, activities, commit, files, page_pairs=None, entries=None):
+def write_group(z, grade, subject, rows, data, activities, commit, files, page_pairs=None, entries=None, notes=None):
     questions, titles, links, editions, _ = data
     folder = f'grade-{grade}/{subject}/'
     student, teacher = [SHEET], [KEY]
@@ -428,6 +429,8 @@ def write_group(z, grade, subject, rows, data, activities, commit, files, page_p
     if page_pairs is not None:
         table(z, entry(folder + 'teacher/同页选练.csv'), pages)
         table(z, entry(folder + 'teacher/同页课标.csv'), standards)
+        table(z, entry(folder + 'teacher/年级与学段.csv'),
+              stage_guide(rows, pages, standards, entries, notes))
         table(z, entry(folder + 'teacher/课标查阅.csv'),
               curriculum_guide(subject, standards, entries, activities))
     return [grade, subject, len(rows), len(student) - 1, figures, len(audio), observed]
@@ -440,6 +443,7 @@ def build(output, commit=None, *, include_pages=False):
         groups[row[1], row[0]].append(row)
     page_pairs = {} if include_pages else None
     entries = curriculum_entries() if include_pages else None
+    notes = read('practice/math-stage-notes.json') if include_pages else None
     data = materials(groups, page_pairs)
     activities = {t['topic']: t for t in read('practice/english-preparatory-topics.json')}
     cues = read('practice/english-preparatory-cues.json')
@@ -455,7 +459,7 @@ def build(output, commit=None, *, include_pages=False):
             with ZipFile(stream, 'w') as z:
                 for (grade, subject), rows in sorted(groups.items()):
                     summary.append(write_group(z, grade, subject, rows, data, activities, commit, files,
-                                               page_pairs, entries))
+                                               page_pairs, entries, notes))
                 write_english_cards(z, data)
                 write_edition_practice(z, data, entries if entries is not None else curriculum_entries())
                 write_performance_tasks(z, groups)
@@ -466,6 +470,7 @@ def build(output, commit=None, *, include_pages=False):
                     '同页选练表的两道题指向同一条原页记录。优先使用教材，其次使用课标或补充资料。按题号查题目表与答案表。\n'
                     '在本地服务按选练年级、版本、册次和栏目选题。栏目下如有多题，按表中题号查指定题。\n'
                     '先看资料类型和用途。低年级复习沿用所列年级的题组。课标资料与补充资料单独标明。\n'
+                    '年级与学段表对照同页选练和选练两组题。分条查阅时分别看两处课标原文。学段按六三学制对照，五四教材另有说明，教学建议供选练参考。\n'
                     '同页课标表核对教材两题是否在同一条课标下登记。标为“另用登记题组”时，按最后两列题号查课标题。\n'
                     '课标查阅表按同页课标表的顺序列出考查内容概括、起始印刷页和原文链接。概括适用于整条，单题可能只涉及其中一项。\n'
                     '预备级课堂观察的最后两列是课前题，课堂任务及观察要点见选练表。\n'

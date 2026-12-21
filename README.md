@@ -15,17 +15,19 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R714
+## 当前进度 · R715
 
 九科图谱收录 **27,316 个知识点**、**155,124 道诊断题**和 **55,160 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、476 道诊断题。
 
 五四学制道德与法治一上 16 课、三下 12 课和五下 12 课均可按原页选练。平台目录中，一至九年级数学的 175 条记录和三至九年级英语的 378 条记录均已关联原页题组。七年级地理 20 条、地理图册 18 条和生物学 18 条记录均已配题。八年级全部 134 条目录记录均有原页题组。九年级全部 79 条目录记录均有原页题组。数学和英语一至九年级的 9,483 个在库知识点均可查到课标条目或预备级课堂活动、题组和年级适用的关联路径。已登记的九科知识点都有基础题、迁移题、同科关联和跨科路径。
 
-[一至九年级数学与英语分年级题包](handoff/R714/Knowhow-R714-grades-1-9.zip)收录 **23,127 道去重题**，按年级和学科分成 18 组。两科 **9,483 个在库知识点**均可在教师版“同页选练”表中查到同年级教材原页及配套的基础题、迁移题。“同页课标”表中，9,401 组的基础题和迁移题登记在同一课标条目下，82 组一、二年级英语配预备级课堂观察任务。“课标查阅”表列出各条考查内容、起始印刷页和原文链接。三至九年级英语配有 23 组课堂活动，六年级另附 20 组原创课堂和跨科任务。下载版录音需联网，也可[生成含录音的离线版](docs/usage.md#grades-1-9)。
+[一至九年级数学与英语分年级题包](handoff/R715/Knowhow-R715-grades-1-9.zip)收录 **23,127 道去重题**，按年级和学科分成 18 组。两科 **9,483 个在库知识点**均可在教师版“同页选练”表中查到同年级教材原页及配套的基础题、迁移题。“同页课标”表中，9,401 组的基础题和迁移题登记在同一课标条目下，82 组一、二年级英语配预备级课堂观察任务。“课标查阅”表列出各条考查内容、起始印刷页和原文链接。三至九年级英语配有 23 组课堂活动，六年级另附 20 组原创课堂和跨科任务。下载版录音需联网，也可[生成含录音的离线版](docs/usage.md#grades-1-9)。
 
-[六年级跨版选练](handoff/R714/README.md)新增 **20 组英语和 1 组数学课堂练习**。每组配基础题、迁移题和教师核答要点，共 42 道自编题，另计于课堂练习。教师表列出所用版本、印刷页、课标对照、同科和跨科关联。EN6X-15 用词库辅助学生按时间复述，EN6X-18 让学生区分保存作品与公开个人信息。
+[教师补充包](handoff/R715/Knowhow-R715-handoff.zip)新增 **18 张“年级与学段”表**。打开各年级各科的 `teacher/年级与学段.csv`，可并排查看“同页选练”和“选练”的题号与课标原文。235 个知识点的两组题对应不同条目，筛选“分条查阅”即可分别核对。
 
-[下载六年级补充包](handoff/R714/Knowhow-R714-handoff.zip)。MA6X-01 中，50 个面包先留 5 个给帮手，剩余按 2∶3 分给 A、B 两组。A 组已领了自己份额中的 6 个，还应领几个？
+[教学建议](handoff/R715/README.md)逐点说明 57 个数学点如何安排后段体验、前段复习或五四学制衔接。例如六年级反比例题可先用总量不变解释 120 本书由 12 人均分时每人得 10 本，函数表达式留待后学。英语另标出 47 个涉及加号选学的知识点和 9 个涉及仅要求理解的语法项目的知识点。
+
+[R714](handoff/R714/README.md)新增[六年级跨版选练](handoff/R714/Knowhow-R714-handoff.zip)，包括 20 组英语、1 组数学，共 42 道课堂题。本版保留全部练习，独立于诊断题计数。
 
 一至九年级数英仍有 [20 处新版 PEP 六下英语](handoff/R712/pep.md)和 [1 处数学网页拓展](handoff/R711/ratio.md)缺指定版本的印刷页。上述练习均提供六年级其他教材的选用页，原有 21 处登记保持待核。
 
@@ -89,7 +91,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
-- [交接说明](handoff/R714/README.md) · [下载交接 ZIP](handoff/R714/Knowhow-R714-handoff.zip) · [核验脚本](handoff/R714/verify.py) · [跨版选练题目与出处](content/practice/grade-six-edition-practice.json) · [R713 数英关联练习](handoff/R713/lessons.json)
+- [交接说明](handoff/R715/README.md) · [下载交接 ZIP](handoff/R715/Knowhow-R715-handoff.zip) · [核验脚本](handoff/R715/verify.py) · [数学分学段教学建议](content/practice/math-stage-notes.json) · [跨版选练题目与出处](content/practice/grade-six-edition-practice.json) · [R713 数英关联练习](handoff/R713/lessons.json)
 - [一至九年级数学与英语选练索引 ZIP](handoff/R713/Knowhow-R713-grade-routes.zip) · [高中数学与英语选练索引 ZIP](handoff/R713/Knowhow-R713-senior-routes.zip) · [生成脚本](tests/grade_nine_routes.py)
 - [R688 数学与英语课标题证核对](handoff/R688/README.md) · [R687 一至九年级同年级教材选练](handoff/R687/README.md) · [R686 高中生物学与地理](handoff/R686/README.md) · [R685 高中物理与化学](handoff/R685/README.md) · [R684 原图预核](handoff/R684/README.md) · [下载预核 ZIP](handoff/R684/Knowhow-R684-handoff.zip) · [逐册清单](handoff/R684/review.json)
 - [知识点与题目](content/subjects/) · [教材索引](content/textbooks/) · [课标与覆盖记录](content/standards/STATUS.md) · [历次更新](https://github.com/MkaliezZ/Knowhow/blob/212265dec123b6372db0630a0e755917a7ce8a50/README.md)
