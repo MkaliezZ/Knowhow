@@ -232,6 +232,73 @@ def write_english_cards(z, data):
     table(z, entry('grade-6/英语/teacher/原创任务参考.csv'), teacher)
 
 
+def edition_practice(cards, originals, data, entries):
+    """Resolve the Grade 6 classroom links without placing these tasks in the scored bank."""
+    _, titles, links, _, levels = data
+    topics = {f'EN6X-{n:02d}': c['topic'] for n, c in enumerate(originals, 1)}
+    topics['MA6X-01'] = 'math.ratio-allocation'
+    if len(originals) != 20 or len(cards) != len(topics) or {c['id'] for c in cards} != topics.keys():
+        raise ValueError('Expected the 20 English tasks and one ratio task')
+    prompts = set()
+    for card in sorted(cards, key=lambda c: c['id']):
+        code, key, page = card['id'], card['topic'], card['page']
+        subject = '英语' if code.startswith('EN') else '数学'
+        grade = {'EN6X-15': 7, 'EN6X-18': 5}.get(code, 6)
+        if (topics[code] != key or levels[key] != (subject, grade) or card['topic_grade'] != grade
+                or card['grade'] != 6 or page['volume'] not in ('六年级上册', '六年级下册')
+                or (page['edition'] == '人教版 PEP（三年级起点·新教材）' and page['volume'] == '六年级下册')
+                or page['printed'] < 1 or not re.fullmatch('[a-f0-9]{64}', page['sha256'])
+                or not page['reference'].startswith('https://') or not page['reader'].startswith('https://')
+                or ('review_reference' in card) != (code == 'EN6X-18')
+                or ('web_reference' in card) != (code == 'MA6X-01')):
+            raise ValueError(f'Invalid Grade 6 classroom source: {code}')
+        section = card['section']
+        if not section.startswith('二级 ' if subject == '英语' else '第三学段 '):
+            raise ValueError(f'Invalid curriculum level: {code}')
+        outcome, printed, reference = entries[subject, section]
+        neighbours = []
+        for relation in ('same', 'cross'):
+            peer = card[relation]
+            name, level = levels[peer]
+            reason = links.get(frozenset((key, peer)))
+            if (not reason or (name == subject) != (relation == 'same')
+                    or not 1 <= level <= 6 or key == peer):
+                raise ValueError(f'Invalid {relation} link: {code}')
+            neighbours.extend([name, level, peer, titles[peer], reason])
+        for field in ('basic', 'transfer'):
+            prompt = card[field].strip()
+            if not prompt or prompt in prompts or not card[field + '_model'].strip():
+                raise ValueError(f'Missing or repeated classroom question: {code}')
+            prompts.add(prompt)
+        if not card['observation'].strip() or not card['rubric'].strip():
+            raise ValueError(f'Missing teacher notes: {code}')
+        student = [code, card['basic'], '', card['transfer'], '']
+        teacher = [code, card['basic_model'], card['transfer_model'], card['rubric'], key,
+                   titles[key], grade, card['grade'], page['edition'], page['volume'], page['printed'],
+                   page['reference'], page['reader'], card['observation'], card.get('review_reference', ''),
+                   card.get('web_reference', ''), section, outcome, printed, reference, *neighbours]
+        yield subject, student, teacher
+
+
+def write_edition_practice(z, data, entries):
+    rows = list(edition_practice(read('practice/grade-six-edition-practice.json'),
+                                 read('practice/english-six-lower-activities.json'), data, entries))
+    for subject in ('英语', '数学'):
+        folder = f'grade-6/{subject}/'
+        student = [['编号', '基础题', '我的回答', '迁移题', '我的迁移回答']]
+        teacher = [['编号', '基础参考', '迁移参考', '核答要点', '知识点编号', '知识点', '主年级', '活动年级',
+                    '选用版本', '册次', '教材印刷页', '教材原页', '阅读入口', '取材与改编', '复习页', '网页拓展',
+                    '课标对照', '考查内容（项目概括）', '课标起始印刷页', '课标原文',
+                    '本学科', '同科年级', '同科编号', '同科知识点', '同科关联理由',
+                    '关联学科', '跨科年级', '跨科编号', '跨科知识点', '跨科关联理由']]
+        for name, task, key in rows:
+            if name == subject:
+                student.append(task)
+                teacher.append(key)
+        table(z, entry(folder + 'student/跨版选练.csv'), student)
+        table(z, entry(folder + 'teacher/跨版选练参考.csv'), teacher)
+
+
 def write_performance_tasks(z, groups):
     """Keep classroom work and teacher-only listening cues out of the scored question pool."""
     by_grade = defaultdict(list)
@@ -390,6 +457,7 @@ def build(output, commit=None, *, include_pages=False):
                     summary.append(write_group(z, grade, subject, rows, data, activities, commit, files,
                                                page_pairs, entries))
                 write_english_cards(z, data)
+                write_edition_practice(z, data, entries if entries is not None else curriculum_entries())
                 write_performance_tasks(z, groups)
                 write_review_tasks(z, groups, data)
                 table(z, entry('summary.csv'), summary)
@@ -408,6 +476,7 @@ def build(output, commit=None, *, include_pages=False):
                     '教师按选练表的知识点和题号选择基础题与迁移题，再到答案表核对。教材表只列在该年级明确关联题号的版本。教材专项题请按对应教材使用，'
                     '不限教材时选“普通基础题”和“普通迁移题”两列。相同题号只收录一次。\n' + pages_note +
                     '三至九年级英语课堂活动按编号查教师参考。课标登记题号供另行选练，课堂任务接受等义表达。\n'
+                    '六年级数英另附跨版选练与教师参考。按选用版本查原页，课堂题为自编，不计入诊断题量。英语 EN6X 与 EN6B 按同号搭配。\n'
                     '六年级英语另有原创任务与教师参考。两类活动均独立于教材原页题和题量统计。\n'
                     '一至九年级数学和三至九年级英语另附关联练习。听辨任务请教师按参考表朗读。活动按编号查阅，不计入诊断题数。\n'
                     '一、二年级英语请先读预备级观察记录中的首次用语，记录第一次观察，再变换情境复查。记录实际表现和提示，未观察到的项目留空。\n'
