@@ -98,7 +98,8 @@ def main(executable):
         paired = counts["with_page_anchored_practice"]
         other[name] = [topics, counts["with_page_reference"], paired, topics - paired]
     check_counts(table(lines, "| 学科 | 在库知识点 | 已有原页定位 |"), other)
-    other_pending = sum(counts[-1] for counts in other.values())
+    other_total = sum(counts[0] for counts in other.values())
+    other_paired = sum(counts[2] for counts in other.values())
     for document, topic_unit, question_unit in [
         ("README.md", "个知识点", "道诊断题"),
         ("README.en.md", "topics", "diagnostic questions"),
@@ -106,9 +107,10 @@ def main(executable):
         for unit, count in zip((topic_unit, question_unit), priority["合计"][:2]):
             check_summary_count(document, rf"\*\*([\d,]+) {unit}\*\*", count)
     for document in ("docs/usage.md", "content/standards/STATUS.md", "handoff/windows/PROMPT.md"):
-        check_summary_count(document, r"其余八门普通学科(?:还|另)?有 ([\d,]+) 个在库点待配", other_pending)
-    check_summary_count("handoff/windows/PROMPT.md", r"其中艺术有 ([\d,]+) 个", other["艺术"][-1])
-    check_summary_count("handoff/windows/PROMPT.md", r"科学有 ([\d,]+) 个", other["科学"][-1])
+        check_summary_count(document, r"其余八门普通学科的 ([\d,]+) 个在库点中", other_total)
+        check_summary_count(document, r"其余八门普通学科的 [\d,]+ 个在库点中，([\d,]+) 个已有同页题组", other_paired)
+    for name in ("艺术", "科学", "信息科技", "体育与健康"):
+        check_summary_count("handoff/windows/PROMPT.md", rf"{name} ([\d,]+) 个已配对", other[name][2])
     science = coverage["科学"]
     science_doc = "content/standards/science.md"
     status_doc = "content/standards/STATUS.md"

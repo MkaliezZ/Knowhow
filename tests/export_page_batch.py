@@ -244,11 +244,14 @@ def build(directory, output):
                         put(archive, path.relative_to(directory).as_posix(), path.read_bytes())
                 if new_file.is_file():
                     additions = read(new_file)
-                    for name in ('pep-check/SOURCE.md', 'pep-check/excluded.json'):
-                        put(archive, name, (directory / name).read_bytes())
-                    for note in sorted(directory.glob('pe-*.md')):
-                        put(archive, note.name, note.read_bytes())
-                    write_review_activities(archive, read(directory / 'lessons.json'), unit + additions)
+                    if (directory / 'pep-check').is_dir():
+                        for name in ('pep-check/SOURCE.md', 'pep-check/excluded.json'):
+                            put(archive, name, (directory / name).read_bytes())
+                    for note in sorted(directory.glob('*.md')):
+                        if note.name != 'README.md':
+                            put(archive, note.name, note.read_bytes())
+                    reviewed = unit if isinstance(unit, list) else []
+                    write_review_activities(archive, read(directory / 'lessons.json'), reviewed + additions)
                     write_pairs(archive, additions + read(directory / 'others.json'))
                 elif (directory / 'lessons.json').exists():
                     for name in ('pe.md', 'it.md', 'pep-check/SOURCE.md', 'pep-check/teacher.csv',
