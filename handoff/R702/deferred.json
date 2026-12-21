@@ -1,0 +1,85 @@
+[
+  {
+    "topic": "it.encrypted-file-and-key-separation",
+    "title": "区分文件加密与改名，并分别保管密钥",
+    "topic_grade": 7,
+    "grade": 8,
+    "edition": {
+      "name": "义务教育信息科技教学指南（国家平台）",
+      "volume": "八年级全一册 · 物联网实践与探索",
+      "location": "第28课 安全防范讲策略 · 第144–146页",
+      "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/145.jpg",
+      "grade": 8,
+      "unit": "第六单元 物联网安全",
+      "chapter": "第28课 安全防范讲策略",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=167cf7ca-4827-0c39-aa65-e338569f9e46&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "additional_editions": [
+      {
+        "name": "义务教育信息科技教学指南（国家平台）",
+        "volume": "八年级全一册 · 物联网实践与探索",
+        "location": "第30课 系统安全需升级 · 第151–154页",
+        "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/152.jpg",
+        "grade": 8,
+        "unit": "第六单元 物联网安全",
+        "chapter": "第30课 系统安全需升级",
+        "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=167cf7ca-4827-0c39-aa65-e338569f9e46&catalogType=tchMaterial&subCatalog=tchMaterial"
+      }
+    ],
+    "checked": [
+      {
+        "printed": 144,
+        "slide": 145,
+        "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/145.jpg",
+        "sha256": "497348bf375e67ee06d5c5d89dbddfdcc2b1d3a54e8e70f6b8380f23291166be"
+      },
+      {
+        "printed": 145,
+        "slide": 146,
+        "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/146.jpg",
+        "sha256": "4191361d17c22734c5b025032a3a67f82e77555fc9ee409faaf6ffa804a4a9bd"
+      },
+      {
+        "printed": 146,
+        "slide": 147,
+        "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/147.jpg",
+        "sha256": "b890c9b7e9796b3d0d17f3241dcfc20a38cdb56847e0c3569ff82840e076944e"
+      },
+      {
+        "printed": 151,
+        "slide": 152,
+        "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/152.jpg",
+        "sha256": "b5a7fb844541a7de2d29fc523939435311adcb2b2b0baa77cbb196fc33d7e3fe"
+      },
+      {
+        "printed": 152,
+        "slide": 153,
+        "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/153.jpg",
+        "sha256": "5be02d011855afc7b81a0e082de41ae8b1f26554fd141dc43a14321c3a96974d"
+      },
+      {
+        "printed": 153,
+        "slide": 154,
+        "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/154.jpg",
+        "sha256": "4b867bf2c7e212873f588b5a55ca764d128aa84c3c81b948f9042f66334f8259"
+      },
+      {
+        "printed": 154,
+        "slide": 155,
+        "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/155.jpg",
+        "sha256": "f02afc7b5c3c8b3ac54a94a558f4b67da9d0b7e3f3e9fe86d4e7ca1ded66469e"
+      }
+    ],
+    "reason": "第28课列出传输保护、备份及访问控制，第30课讨论身份验证与传输安全。两处都没有说明加密文件与其解密凭据应分开保管或交接。保留两项原有入口，不把传输保护等同于文件管理。",
+    "standard": "moe-information-technology-2025",
+    "section": "第四学段 · 互联网应用与创新 · 内容要求（6） · 印刷第35页",
+    "standard_pages": [
+      35
+    ],
+    "standard_reference": "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603180409032.pdf#page=38",
+    "standard_sha256": null,
+    "standard_prior_sha256": "bf3eebf2fea614b2a6f80d1e284862cec0230547fdc3bd9080f3aa251d269914",
+    "standard_check": "按仓库既有课标逐项核验记录复查条款、印刷页与原件摘要。本次课标原站返回403，未重新下载课标PDF。",
+    "standard_status": "仅核对既有条款范围，未给这两个课次增加同页题。"
+  }
+]

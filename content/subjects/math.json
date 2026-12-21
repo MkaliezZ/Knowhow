@@ -38108,7 +38108,7 @@
           "band": "初中",
           "unit": "第十一章 不等式与不等式组",
           "chapter": "第十一章 不等式与不等式组 · 第145页 · 把固定量与按单位变化的量合并后设置阈值",
-          "location": "印刷第 145 页 · 先扣除固定项再求可行数量。",
+          "location": "印刷第 145 页 · 练习第7题从载重上限中扣除两名工人的质量，再确定最多可装几箱货物。练习把固定量与按件累加的量分开计算。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/152.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -241031,7 +241031,7 @@
           "band": "初中",
           "unit": "第二章 有理数及其运算 · 原页研读",
           "chapter": "有理数的加减运算 · 第44页 · 根据终值和变化量反求初值",
-          "location": "印刷第 44 页 · 国家平台第51图。已知某次升降后的结果，可以把变化倒过来想。升高多少就退回多少，降低则反向加回。",
+          "location": "印刷第 44 页 · 国家平台第51图。第4题按表中每日涨跌倒推原数值。练习另给升降记录，逆向核对初始值。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8376191d-2d32-4c68-aba9-2f6c9dbfdf4a.t/zh-CN/1787023106034/transcode/image/51.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8376191d-2d32-4c68-aba9-2f6c9dbfdf4a&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -244541,7 +244541,7 @@
           "band": "初中",
           "unit": "第五章 一元一次方程 · 原页研读",
           "chapter": "一元一次方程的应用 · 第152页 · 根据跑道方向选择速度和或速度差",
-          "location": "印刷第 152 页 · 国家平台第159图。环形跑道同点同时起步，反向首次相遇时两人共跑一圈，同向首次追及时快者比慢者多跑一圈。",
+          "location": "印刷第 152 页 · 国家平台第159图。承接第151页例3，一人先跑1分钟，另一人再同向追及或反向相遇。选练改为同点同时出发，按一圈比较两人的路程和或路程差。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8376191d-2d32-4c68-aba9-2f6c9dbfdf4a.t/zh-CN/1787023106034/transcode/image/159.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8376191d-2d32-4c68-aba9-2f6c9dbfdf4a&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -266153,6 +266153,636 @@
           "diagnostic_questions": [
             "math.rainfall-forecast-scope.q1",
             "math.rainfall-forecast-scope.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.fraction-decimal-single-tick",
+      "title": "在细分数轴上识别分数签与小数签重合的位置",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第一章 有理数",
+      "section": "1.2 用数轴上的点表示有理数",
+      "goal": "能把分数和小数按同一个单位放回数轴，数清不同点的位置。",
+      "explanation": "先看每小格代表多少，再从原点按符号选方向。两张数签表示同一个数时只占一个位置，比较时也要保留负号。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第一章 有理数",
+          "chapter": "1.2 用数轴上的点表示有理数 · 第6页 · 合并同一位置上的不同数签",
+          "location": "印刷第 6 页（国家平台第 15 图，本册原图）。图1-2并列标出整数、分数和负小数，练习2要求描点。题组增加了同一点使用两种数签的情形。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/15.jpg",
+          "diagnostic_questions": [
+            "math.fraction-decimal-single-tick.q1",
+            "math.fraction-decimal-single-tick.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.absolute-legs-versus-endpoint",
+      "title": "分清每段变化的绝对值之和与总变化的绝对值",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第一章 有理数",
+      "section": "1.3 相反数和绝对值",
+      "goal": "能判断折返时先取绝对值和先合计的结果分别说明什么。",
+      "explanation": "一段行走的带号记录去掉方向后得到这段的长度。逐段取绝对值再相加得到路程，先合计再取绝对值得到直线上起点和终点之间的距离。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第一章 有理数",
+          "chapter": "1.3 相反数和绝对值 · 第11页 · 比较逐段距离和终点距离",
+          "location": "印刷第 11 页（国家平台第 20 图，本册原图）。本页讨论何时只考虑数的绝对值，并在例2计算含绝对值的和差。题组用两段变化区分取绝对值的时机。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/20.jpg",
+          "diagnostic_questions": [
+            "math.absolute-legs-versus-endpoint.q1",
+            "math.absolute-legs-versus-endpoint.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.remove-erroneous-signed-entry",
+      "title": "先减去已计入的带号错项再补入正确记录",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第一章 有理数",
+      "section": "1.5 有理数的减法",
+      "goal": "能根据错误合计和订正说明恢复正确结果。",
+      "explanation": "撤回一项要减去原先计入的数。撤回负数相当于增加同样大小的正数。更正一项时，还要把正确的数计入一次。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第一章 有理数",
+          "chapter": "1.5 有理数的减法 · 第22页 · 在带号合计中撤回错项",
+          "location": "印刷第 22 页（国家平台第 31 图，本册原图）。本页用加法与减法的关系解释减去一个数等于加上它的相反数，例1含减负数。题组把该法则用于撤销和更正。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/31.jpg",
+          "diagnostic_questions": [
+            "math.remove-erroneous-signed-entry.q1",
+            "math.remove-erroneous-signed-entry.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.enclose-signed-tail-for-subtraction",
+      "title": "给一串加减项添上前带减号的括号",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第一章 有理数",
+      "section": "1.6 有理数的加减法混合运算",
+      "goal": "能把指定的连续几项合写为一个减数并用去括号复核。",
+      "explanation": "保持前面的减号，把要圈进括号的每一项改成它的相反数。再展开一次，应当逐项还原原式。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第一章 有理数",
+          "chapter": "1.6 有理数的加减法混合运算 · 第28页 · 把末尾几项合为一个减数",
+          "location": "印刷第 28 页（国家平台第 37 图，本册原图）。本页给出减去一组数的去括号规则并用例3、例4演示。题组反过来根据展开式还原括号。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/37.jpg",
+          "diagnostic_questions": [
+            "math.enclose-signed-tail-for-subtraction.q1",
+            "math.enclose-signed-tail-for-subtraction.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.successive-percent-growth-powers",
+      "title": "以每一期的新总量为基数解释增长因子的平方",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第一章 有理数",
+      "section": "1.9 有理数的乘方",
+      "goal": "能区分连续两次按当期数量增长与两次都按初始数量增加。",
+      "explanation": "每期增长率为r时，一期后是原来的1＋r倍。第二期在这个结果上再乘1＋r，初始量共乘了两次同一个因子。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第一章 有理数",
+          "chapter": "1.9 有理数的乘方 · 第44页 · 用平方记录连续两次同率增长",
+          "location": "印刷第 44 页（国家平台第 53 图，本册原图）。本页第（1）问把连续两年的同率增长写为增长因子的平方。题组只考两期模型，不使用带星号的第（2）问。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/53.jpg",
+          "diagnostic_questions": [
+            "math.successive-percent-growth-powers.q1",
+            "math.successive-percent-growth-powers.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.scientific-count-unit-rebase",
+      "title": "从原单位换到更小单位后规范科学记数法的系数",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第一章 有理数",
+      "section": "1.11 数的近似和科学记数法",
+      "goal": "能把换算倍数计入数值，并在原数小于1或大于10时重新核定指数。",
+      "explanation": "换到较小单位，数值变大。先按进率换算，再把数写成大于或等于1且小于10的数乘10的整数次幂。进率的指数未必就是答案的指数。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第一章 有理数",
+          "chapter": "1.11 数的近似和科学记数法 · 第51页 · 换单位后重新确定科学记数法的指数",
+          "location": "印刷第 51 页（国家平台第 60 图，本册原图）。本页上部练习2（2）给出米和纳米的进率，要求换算后用科学记数法表示。题组沿用先换单位再规范数值的步骤。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/60.jpg",
+          "diagnostic_questions": [
+            "math.scientific-count-unit-rebase.q1",
+            "math.scientific-count-unit-rebase.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.bundle-baseline-in-fold-model",
+      "title": "从整叠实测厚度推算单张纸对折后的理想厚度",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "综合与实践",
+      "section": "一张纸对折42次，能到达月球吗？",
+      "goal": "能把用于测厚的纸张数与单张对折后形成的层数分开，并说明预测的前提。",
+      "explanation": "用一叠相同纸的厚度除以张数，估算单张厚度。假设对折后各层紧贴、厚度不变，再乘对折形成的层数。整叠纸只用于测量。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "综合与实践",
+          "chapter": "一张纸对折42次，能到达月球吗？ · 第62页 · 分清测厚样本与对折层数",
+          "location": "印刷第 62 页（国家平台第 71 图，本册原图）。本页表ZH-1分列对折次数、倍数与厚度，问题3要求建立模型，承接第61页的测厚方案。题组用小次数检验模型，明确不要求实折42次。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/71.jpg",
+          "diagnostic_questions": [
+            "math.bundle-baseline-in-fold-model.q1",
+            "math.bundle-baseline-in-fold-model.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.plus-minus-offset-around-base",
+      "title": "判断基准数加上与减去同一字母时哪边更大",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第二章 一元一次方程",
+      "section": "2.1 用字母表示数",
+      "goal": "能结合字母是正数、负数还是零，比较同一基准数加减该字母的结果。",
+      "explanation": "加上a和减去a相当于分别加上a及其相反数。当a为负数，加上它会变小，减去它反而变大。a为零时两式相等。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第二章 一元一次方程",
+          "chapter": "2.1 用字母表示数 · 第66页 · 按字母的符号比较加减同一偏移量的结果",
+          "location": "印刷第 66 页（国家平台第 75 图，本册原图）。本页思考−a是否一定是负数，练习3比较3＋a与3−a。题组变换基准值并加入由大小关系判断符号的任务。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/75.jpg",
+          "diagnostic_questions": [
+            "math.plus-minus-offset-around-base.q1",
+            "math.plus-minus-offset-around-base.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.distinguish-one-extra-per-group",
+      "title": "分辨每组各加一份和全部合起来只加一份",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第二章 一元一次方程",
+      "section": "2.1 用字母表示数",
+      "goal": "能根据数量出现的次数，解释乘法外的加项和括号内的加项分别指什么。",
+      "explanation": "读式子时先找到重复的整体。3a＋b表示有三份a和一份b，3（a＋b）表示每份a都配一份b，b也要数三次。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第二章 一元一次方程",
+          "chapter": "2.1 用字母表示数 · 第68页 · 反读乘积外的一个加项",
+          "location": "印刷第 68 页（国家平台第 77 图，本册原图）。本页例4要求用语言解释式子，随后讨论3a＋b可以表示哪些实际量。题组以两种发放办法比较加项的作用范围。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/77.jpg",
+          "diagnostic_questions": [
+            "math.distinguish-one-extra-per-group.q1",
+            "math.distinguish-one-extra-per-group.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.identify-constant-by-zeroing-all",
+      "title": "让全部字母取零来核对多项式的带号常数项",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第二章 一元一次方程",
+      "section": "2.2 整式",
+      "goal": "能以字母是否出现在一项中辨认常数项，并用全部字母取零验证。",
+      "explanation": "把多项式中的字母全部换成零，含字母的项就都变成零。剩下的数是常数部分的和。只把一个字母换成零时，别的字母项可能仍有贡献。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第二章 一元一次方程",
+          "chapter": "2.2 整式 · 第71页 · 用零代入检查常数项",
+          "location": "印刷第 71 页（国家平台第 80 图，本册原图）。本页介绍多项式的项和常数项，并举例说明单项式的系数。题组增加全部字母取零的自检方法。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/80.jpg",
+          "diagnostic_questions": [
+            "math.identify-constant-by-zeroing-all.q1",
+            "math.identify-constant-by-zeroing-all.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.multiplication-by-zero-erases-equation",
+      "title": "区分等式同乘零后仍成立与能否保留原方程的解",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第二章 一元一次方程",
+      "section": "2.4 等式的基本性质",
+      "goal": "能举例说明等式两边同乘零后原来的等式信息会丢失。",
+      "explanation": "相等的两个数同乘零仍相等。但若把方程两边都乘零，所得的0＝0对任意数都成立，无法从中找回原来的限制。要能除回去，乘数须非零。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第二章 一元一次方程",
+          "chapter": "2.4 等式的基本性质 · 第78页 · 检查同乘一个数之后能否还原",
+          "location": "印刷第 78 页（国家平台第 87 图，本册原图）。本页归纳等式两边同乘同一个数仍相等，并说明除数不能为零。题组检查同乘零后能否反向还原。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/87.jpg",
+          "diagnostic_questions": [
+            "math.multiplication-by-zero-erases-equation.q1",
+            "math.multiplication-by-zero-erases-equation.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.normalize-decimal-denominators-locally",
+      "title": "分清分数内部的同倍放大与方程两边同时去分母",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第二章 一元一次方程",
+      "section": "2.5 一元一次方程",
+      "goal": "能对不同的小数分母分别选倍率，使分子和分母同时放大，再解原方程。",
+      "explanation": "把一个分数的分子和分母同乘一个非零数，其值不变，式中其他项保持原样。接着若要乘公倍数去分母，才需要让方程两边每一项都乘上这个数。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第二章 一元一次方程",
+          "chapter": "2.5 一元一次方程 · 第90页 · 先把各分母中的小数化为整数",
+          "location": "印刷第 90 页（国家平台第 99 图，本册原图）。本页例4先将两个分数的分子、分母分别乘10，再用公倍数去分母。题组增加一位小数与两位小数分母并存的情形。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/99.jpg",
+          "diagnostic_questions": [
+            "math.normalize-decimal-denominators-locally.q1",
+            "math.normalize-decimal-denominators-locally.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.uneven-removals-remainder-multiple",
+      "title": "用同一个未知数区分调出量相差几份与剩余量成几倍",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第二章 一元一次方程",
+      "section": "2.6 列方程解实际问题",
+      "goal": "能根据调出数量的差写出两组剩余量，再按剩余量的倍数关系列方程。",
+      "explanation": "若甲调出x个，比乙多调出d个，乙就调出x−d个。两组剩余量分别用各自的原数减去调出量。读清谁的剩余量较多，再给另一组剩余量整体乘倍数。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第二章 一元一次方程",
+          "chapter": "2.6 列方程解实际问题 · 第96页 · 按抽调量的差和剩余量的倍数列式",
+          "location": "印刷第 96 页（国家平台第 105 图，本册原图）。本页表2-4分列两班的抽调人数和剩余人数，依据剩余人数的倍数关系列方程。题组改变两组初值及调出方向。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/105.jpg",
+          "diagnostic_questions": [
+            "math.uneven-removals-remainder-multiple.q1",
+            "math.uneven-removals-remainder-multiple.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.separating-motion-initial-gap",
+      "title": "从背向而行后的间距中分离原有间隔和新增路程",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第二章 一元一次方程",
+      "section": "2.6 列方程解实际问题",
+      "goal": "能在一条直线上辨认两个不同起点，按两人背向而行时的间距列方程。",
+      "explanation": "背向而行时，两个人的路程都使间距增加。最后的间距等于最初两点的距离加上两人各走的路程。先在图中标清出发位置，才不会把起点当成同一点。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第二章 一元一次方程",
+          "chapter": "2.6 列方程解实际问题 · 第103页 · 背向运动时保留出发前的间隔",
+          "location": "印刷第 103 页（国家平台第 112 图，本册原图）。本页练习2由两村相距的里程和两人背向行走的速度求经过时间。题组包括反过来根据间距恢复初始路段。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/112.jpg",
+          "diagnostic_questions": [
+            "math.separating-motion-initial-gap.q1",
+            "math.separating-motion-initial-gap.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.total-uncut-fold-length",
+      "title": "按各面的连接方式计算纸盒展开图的折痕总长",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第三章 简单的几何图形",
+      "section": "3.2 某些简单立体图形的展开图",
+      "goal": "能从长方体尺寸和各面连接方式，找出展开图内要压折痕的公共边并按边长合计。",
+      "explanation": "只统计相邻两块面仍连在一起的公共边，每道折痕算一次。先找与正面四边相连的面，再看剩下的一块面沿哪条边接上。外轮廓的剪切边不计。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第三章 简单的几何图形",
+          "chapter": "3.2 某些简单立体图形的展开图 · 第113页 · 量出长方体纸盒展开图中保留的折痕",
+          "location": "印刷第 113 页（国家平台第 122 图，本册原图）。图3-5中顶面、底面、左面和右面接在正面四周，背面接在底面下方。题组添加尺寸，并比较背面改接另一条边的影响。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/122.jpg",
+          "diagnostic_questions": [
+            "math.total-uncut-fold-length.q1",
+            "math.total-uncut-fold-length.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.rectangular-solid-third-view-dimensions",
+      "title": "用各视图共有的边长核对长方体的三个方向",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第三章 简单的几何图形",
+      "section": "3.3 从不同方向观察立体图形",
+      "goal": "能利用长方体正面、上面和左面的共同尺寸补出或查错第三幅图。",
+      "explanation": "长方体正放，从正面看到宽和高，从上面看到宽和前后深度，从左面看到深度和高。同一尺寸在两个方向中出现。先对齐方向，再核对每一对共有的尺寸。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第三章 简单的几何图形",
+          "chapter": "3.3 从不同方向观察立体图形 · 第115页 · 由长方体两个方向的轮廓补第三个",
+          "location": "印刷第 115 页（国家平台第 124 图，本册原图）。本页图3-12对照三个观察方向，探索1要求想象图3-13中长方体的三幅图。题组添加尺寸和误记的视图。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/124.jpg",
+          "diagnostic_questions": [
+            "math.rectangular-solid-third-view-dimensions.q1",
+            "math.rectangular-solid-third-view-dimensions.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.monotone-staircase-segment-sums",
+      "title": "按水平和竖直方向合计阶梯路线并识别折返的增量",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第三章 简单的几何图形",
+      "section": "3.5 直线、射线、线段",
+      "goal": "能用同向线段相加解释两条转弯次数不同的路线为什么可能等长，并算出一次折返的额外长度。",
+      "explanation": "把所有向右的部分接在一起，把所有向下的部分接在一起。只要不折返，两组长度就分别等于起终点间的水平和竖直间隔。若中途向左退了一段，还得向右补回同样长的一段。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第三章 简单的几何图形",
+          "chapter": "3.5 直线、射线、线段 · 第123页 · 把阶梯形折线的同向线段拼合",
+          "location": "印刷第 123 页（国家平台第 132 图，本册原图）。探索1的图3-30让学生比较两段折线和阶梯形折线的长度。题组在同向拼合后加入一次反向移动。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/132.jpg",
+          "diagnostic_questions": [
+            "math.monotone-staircase-segment-sums.q1",
+            "math.monotone-staircase-segment-sums.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.degree-borrow-across-empty-minutes",
+      "title": "从整度连续借出角分和角秒再求角差",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第三章 简单的几何图形",
+      "section": "3.7 角的度量与换算",
+      "goal": "能从整度借出1度，再从借来的60分中换出60秒，正确处理空着的分位。",
+      "explanation": "整度写成度、分、秒时，分位和秒位都是零。先用1度换60分，再从中取1分换60秒，分位就只剩59。算完可加回减去的角检查。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第三章 简单的几何图形",
+          "chapter": "3.7 角的度量与换算 · 第130页 · 减去含角秒的度数时连续借位",
+          "location": "印刷第 130 页（国家平台第 139 图，本册原图）。本页例2（2）从整度中减去含分、秒的角，展示连续借位。题组通过剩余角和两次方向读数检验这种写法。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/139.jpg",
+          "diagnostic_questions": [
+            "math.degree-borrow-across-empty-minutes.q1",
+            "math.degree-borrow-across-empty-minutes.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.overpass-lines-not-parallel",
+      "title": "区分俯视图上交叉与空间中两直线真正相交",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第三章 简单的几何图形",
+      "section": "3.9 两条直线的位置关系",
+      "goal": "能用是否处于同一平面、是否有公共点判断不同高度的两条水平直线的位置关系。",
+      "explanation": "俯视图可能把不同高度的点画到同一个位置。若两条水平直线高度不同，俯视时方向不同并交叉，它们既没有公共点，也不平行。只看不相交这一个条件不能判平行。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第三章 简单的几何图形",
+          "chapter": "3.9 两条直线的位置关系 · 第134页 · 核实不同高度的两条直路是否平行",
+          "location": "印刷第 134 页（国家平台第 143 图，本册原图）。本页以立交桥引出共面问题，再用图3-44的长方体讨论不相交的直线是否一定共面。题组给出高度与方向记录，考查平行的前提。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/143.jpg",
+          "diagnostic_questions": [
+            "math.overpass-lines-not-parallel.q1",
+            "math.overpass-lines-not-parallel.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.perpendicular-foot-outside-segment",
+      "title": "垂足落在延长线上时找准点到直线的距离",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第三章 简单的几何图形",
+      "section": "习题3-4",
+      "goal": "能区分点到直线的距离与到图中线段端点的距离，必要时先延长线段再作垂线。",
+      "explanation": "直线向两端延伸。先沿线段方向延长到足以作垂线的位置，再从指定点作垂线。点与垂足之间的长度就是所求距离，垂足可以在线段外。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第三章 简单的几何图形",
+          "chapter": "习题3-4 · 第139页 · 延长边后量点到所在直线的距离",
+          "location": "印刷第 139 页（国家平台第 148 图，本册原图）。本页下部习题3-4巩固第4题要求量点A到BC边所在直线的距离，图中垂足位于C外。题组改用给定的垂直关系和读数。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/148.jpg",
+          "diagnostic_questions": [
+            "math.perpendicular-foot-outside-segment.q1",
+            "math.perpendicular-foot-outside-segment.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.geometry-field-roles-overlap",
+      "title": "按岗位数与不同人数核验几何观察项目的分工",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "综合与实践",
+      "section": "生活中的几何图形",
+      "goal": "能把观察项目的岗位清单转成分工表，按兼任情况核对人数，检查每项记录是否有人负责。",
+      "explanation": "按岗位数相加得到的是分工总人次。若每人承担一个或两个岗位，承担两个岗位的人各多算一次。还要按照片和图注逐项核验任务是否有人完成。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（平台教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "综合与实践",
+          "chapter": "生活中的几何图形 · 第145页 · 检查几何照片采集小组的兼任分工",
+          "location": "印刷第 145 页（国家平台第 154 图，本册原图）。本页环节二安排负责人、记录员和拍摄员，允许兼任，环节三要求照片与几何原理相对应。题组另设每人最多两个岗位的条件，用名单检验方案。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=79ff9e95-34e6-4c37-8294-a2a7e1619eb9&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/79ff9e95-34e6-4c37-8294-a2a7e1619eb9.t/zh-CN/1787023109297/transcode/image/154.jpg",
+          "diagnostic_questions": [
+            "math.geometry-field-roles-overlap.q1",
+            "math.geometry-field-roles-overlap.q2"
           ]
         }
       ]
@@ -350656,6 +351286,258 @@
       "unlocks": "math.rainfall-forecast-scope",
       "strength": "helpful",
       "reason": "读英语预报时对准地点、上午或下午的时段，再根据可能性选择备用活动，能避免把别处预报套在这里。"
+    },
+    {
+      "prerequisite": "math.number-line-orientation-origin-unit-scale",
+      "unlocks": "math.fraction-decimal-single-tick",
+      "strength": "helpful",
+      "reason": "先确定原点、正方向和单位长度，才能判断改写数签后点是否移动。"
+    },
+    {
+      "prerequisite": "geography.latitude-longitude-labels",
+      "unlocks": "math.fraction-decimal-single-tick",
+      "strength": "helpful",
+      "reason": "在同一经线截取的纬度刻度上，把南北纬换成带号数，可以核对不同格式的地点标记。"
+    },
+    {
+      "prerequisite": "math.absolute-value-distance-origin-and-two-possible-points",
+      "unlocks": "math.absolute-legs-versus-endpoint",
+      "strength": "helpful",
+      "reason": "绝对值表示到原点的距离，把每段的起点暂作原点就能解释该段记录的大小。"
+    },
+    {
+      "prerequisite": "english.weather-series-describe-change-over-given-interval",
+      "unlocks": "math.absolute-legs-versus-endpoint",
+      "strength": "helpful",
+      "reason": "用三次英语天气记录分辨先升后降，可以说明温度累计变化的幅度为何不同于首尾温差。"
+    },
+    {
+      "prerequisite": "math.signed-subtraction-add-opposite-of-subtrahend",
+      "unlocks": "math.remove-erroneous-signed-entry",
+      "strength": "helpful",
+      "reason": "把减法化为加相反数，能解释为何撤回扣分时分数会上升。"
+    },
+    {
+      "prerequisite": "english.shopping-list-update-keep-confirmed-items-and-changes",
+      "unlocks": "math.remove-erroneous-signed-entry",
+      "strength": "helpful",
+      "reason": "英语购物记录常包含原单、改动和实购三种信息，找出真正入账的增减项才知道应撤回哪一笔。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-reorder",
+      "unlocks": "math.enclose-signed-tail-for-subtraction",
+      "strength": "helpful",
+      "reason": "连减可以写成带号数的和，先分清各项的符号再处理整个减数。"
+    },
+    {
+      "prerequisite": "chinese.shorten-a-technical-account-without-dropping-verifiable-conditions",
+      "unlocks": "math.enclose-signed-tail-for-subtraction",
+      "strength": "helpful",
+      "reason": "精简多步操作说明时要保留增减次序和适用范围，可用展开后的各项检查改写是否漏掉返还或补扣。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-powers",
+      "unlocks": "math.successive-percent-growth-powers",
+      "strength": "helpful",
+      "reason": "根据重复乘法数出相同因子的个数，才能给整个增长因子加上正确的指数。"
+    },
+    {
+      "prerequisite": "biology.observation-note-versus-claim",
+      "unlocks": "math.successive-percent-growth-powers",
+      "strength": "helpful",
+      "reason": "观察实测数量与模型预测的差别，可以分清实际变化、对下期的推测和对变化原因的猜想。"
+    },
+    {
+      "prerequisite": "math.scientific-notation-normalized",
+      "unlocks": "math.scientific-count-unit-rebase",
+      "strength": "helpful",
+      "reason": "规范科学记数法的系数范围可以检查换算后的指数是否还需调整。"
+    },
+    {
+      "prerequisite": "english.large-number-scale-in-english-records",
+      "unlocks": "math.scientific-count-unit-rebase",
+      "strength": "helpful",
+      "reason": "英语大数中的 thousand、million 各有固定倍率，先核对计数单位，才能把记录转成以个为单位的科学记数法。"
+    },
+    {
+      "prerequisite": "math.small-length-stack-divide-per-layer",
+      "unlocks": "math.bundle-baseline-in-fold-model",
+      "strength": "helpful",
+      "reason": "多张叠测得到的是单层平均厚度，先还原单层再放大才能避免把样本总厚度当成起点。"
+    },
+    {
+      "prerequisite": "chinese.turn-a-process-text-into-a-verifiable-demonstration",
+      "unlocks": "math.bundle-baseline-in-fold-model",
+      "strength": "helpful",
+      "reason": "把操作说明转成带标签的示意图，能让同伴检查测厚时有多少张纸、对折时拿了几张纸。"
+    },
+    {
+      "prerequisite": "math.opposite-number-symmetry-and-nested-sign",
+      "unlocks": "math.plus-minus-offset-around-base",
+      "strength": "helpful",
+      "reason": "先找出字母所表示的数的相反数，就能画出从同一基准向两侧变化的位置。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "math.plus-minus-offset-around-base",
+      "strength": "helpful",
+      "reason": "以同一海拔作基准，区分两个测点的带号偏移与两地的相对高度，可以检验比较方向。"
+    },
+    {
+      "prerequisite": "math.verbal-to-algebra-comparison-order-and-grouping",
+      "unlocks": "math.distinguish-one-extra-per-group",
+      "strength": "helpful",
+      "reason": "先把语言里需要整体重复的量放入括号，才能从式子反查一份额外用量出现几次。"
+    },
+    {
+      "prerequisite": "english.count-each-group-versus-total-in-scene-description",
+      "unlocks": "math.distinguish-one-extra-per-group",
+      "strength": "helpful",
+      "reason": "英语场景图中的 each 和 in all 分别提示每组和总数，需据此决定附加量是否也要重复。"
+    },
+    {
+      "prerequisite": "math.monomial-read-coefficient-and-total-degree",
+      "unlocks": "math.identify-constant-by-zeroing-all",
+      "strength": "helpful",
+      "reason": "先看清单项式中数字与字母的乘积，才能分辨单独出现的常数与含字母项的系数。"
+    },
+    {
+      "prerequisite": "english.match-quoted-unit-prices-to-quantities-in-a-checkout-dialogue",
+      "unlocks": "math.identify-constant-by-zeroing-all",
+      "strength": "helpful",
+      "reason": "从英文结账对话中找出按件计价和每单固定费用，可解释为什么把件数设为零后还保留一个常数。"
+    },
+    {
+      "prerequisite": "math.linear-balance",
+      "unlocks": "math.multiplication-by-zero-erases-equation",
+      "strength": "helpful",
+      "reason": "同解变形要求前后方程的解一致，可用一个只满足新等式的值检验是否多出了解。"
+    },
+    {
+      "prerequisite": "chinese.sort-language-samples-and-plan-a-targeted-check",
+      "unlocks": "math.multiplication-by-zero-erases-equation",
+      "strength": "helpful",
+      "reason": "找出说明中可能让读者把单向结论误读为双向的语句，再用反例检验补写的条件。"
+    },
+    {
+      "prerequisite": "math.clear-constant-denominators-multiply-every-equation-term",
+      "unlocks": "math.normalize-decimal-denominators-locally",
+      "strength": "helpful",
+      "reason": "已会按公倍数给等式每项同乘一个数，再与单个分数的等值改写比较，就能查出误乘的整数项。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.normalize-decimal-denominators-locally",
+      "strength": "helpful",
+      "reason": "地图上按固定图距划分路段时，把图长和每段图距同时改用更小单位，段数不变，便于检查比例尺换算。"
+    },
+    {
+      "prerequisite": "math.equation-word-model-choose-unknown-and-translate-equality",
+      "unlocks": "math.uneven-removals-remainder-multiple",
+      "strength": "helpful",
+      "reason": "用同一个字母表示相关的两个调出量，能把原数、调出量和剩余量放进同一个方程。"
+    },
+    {
+      "prerequisite": "english.compare-school-accounts-by-shared-fields-and-scope",
+      "unlocks": "math.uneven-removals-remainder-multiple",
+      "strength": "helpful",
+      "reason": "读英文校园记录时需对齐 before、sent 和 left 等字段，避免把调出数量之差当成剩余数量之差。"
+    },
+    {
+      "prerequisite": "math.linear-model-meeting-and-catching-up-same-clock",
+      "unlocks": "math.separating-motion-initial-gap",
+      "strength": "helpful",
+      "reason": "用共同计时起点表示两段路程，再检查出发时已有的距离，能分清间距增加和间距减小。"
+    },
+    {
+      "prerequisite": "geography.match-regional-scene-notes-to-the-labeled-intervals-of-a-transect",
+      "unlocks": "math.separating-motion-initial-gap",
+      "strength": "helpful",
+      "reason": "给剖面线上的景观按行进顺序分段，有助于从实地记录里找回两个标志点原有的间隔。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-cuts",
+      "unlocks": "math.total-uncut-fold-length",
+      "strength": "helpful",
+      "reason": "清点保留的连接棱后，还要沿各面找出公共边的实际长度，不能把每条折痕当作等长。"
+    },
+    {
+      "prerequisite": "english.procedure-sequence-dependencies",
+      "unlocks": "math.total-uncut-fold-length",
+      "strength": "helpful",
+      "reason": "英文纸盒制作指令中的先后词和连接条件能帮助读者确定最后一块面接在哪条边上。"
+    },
+    {
+      "prerequisite": "math.separate-a-solid-face-from-its-two-dimensional-view-outline",
+      "unlocks": "math.rectangular-solid-third-view-dimensions",
+      "strength": "helpful",
+      "reason": "分清物体的面与观察轮廓，再从每个方向确认哪些边长在轮廓上可见。"
+    },
+    {
+      "prerequisite": "history.mark-excavated-parts-and-inferred-parts-in-an-archaeological-reconstruction",
+      "unlocks": "math.rectangular-solid-third-view-dimensions",
+      "strength": "helpful",
+      "reason": "文物残件的实测记录与复原假设要分开标出，依照长方体假设补出的视图只能作为推定结果。"
+    },
+    {
+      "prerequisite": "math.segment-length-addition-difference-requires-point-order",
+      "unlocks": "math.monotone-staircase-segment-sums",
+      "strength": "helpful",
+      "reason": "线段可以按首尾相接的次序合计，遇到向反方向折返的部分，要把经过的长度和两端的间隔分开。"
+    },
+    {
+      "prerequisite": "english.landmark-turn-verify-destination-after-route-update",
+      "unlocks": "math.monotone-staircase-segment-sums",
+      "strength": "helpful",
+      "reason": "核对英语改道说明中的地标、方向和入口，能辨认绕行路线里哪些路段抵消了前进距离。"
+    },
+    {
+      "prerequisite": "math.angle-degrees-minutes-seconds-sixty-conversion",
+      "unlocks": "math.degree-borrow-across-empty-minutes",
+      "strength": "helpful",
+      "reason": "先掌握度、分、秒之间的六十进制关系，才能解释借出角秒后分位为何不能仍写60。"
+    },
+    {
+      "prerequisite": "geography.pair-event-coordinates-before-comparing-proximity-on-a-regional-plate-map",
+      "unlocks": "math.degree-borrow-across-empty-minutes",
+      "strength": "helpful",
+      "reason": "在经纬度记录中先核对方向与两项坐标，再对同侧经度作差，可以定位标注中的借位错误。"
+    },
+    {
+      "prerequisite": "math.identify-parallel-edges-from-a-cuboid-corner",
+      "unlocks": "math.overpass-lines-not-parallel",
+      "strength": "helpful",
+      "reason": "长方体模型中可以先按方向找出平行棱，再从其他棱中寻找不相交却方向不同的一对。"
+    },
+    {
+      "prerequisite": "geography.choose-map-layer-scale-for-task",
+      "unlocks": "math.overpass-lines-not-parallel",
+      "strength": "helpful",
+      "reason": "选择标有桥面层次和通道的地图能核对同一平面位置处两条道路的高度及实际连接情况。"
+    },
+    {
+      "prerequisite": "math.perpendicular-intersection-four-right-angles-from-one",
+      "unlocks": "math.perpendicular-foot-outside-segment",
+      "strength": "helpful",
+      "reason": "先检查连线是否与目标直线成直角，才能在端点连线和垂线段中选出正确读数。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.perpendicular-foot-outside-segment",
+      "strength": "helpful",
+      "reason": "地图比例尺只能换算选定线段的实长，先量到道路所在直线的垂线段才能算出垂直距离。"
+    },
+    {
+      "prerequisite": "math.count-distinct-pupils-from-two-overlapping-class-lists",
+      "unlocks": "math.geometry-field-roles-overlap",
+      "strength": "helpful",
+      "reason": "从两份名单扣除重叠的人，可以解释把所有岗位直接相加为何高估组员数。"
+    },
+    {
+      "prerequisite": "civics.match-different-contributions-to-one-shared-vision",
+      "unlocks": "math.geometry-field-roles-overlap",
+      "strength": "helpful",
+      "reason": "以完成可复查的几何图集为共同目标，检查谁负责拍摄、谁保留地点和原理，能发现仅看总人数遗漏的任务。"
     }
   ],
   "questions": [
@@ -848490,6 +849372,636 @@
       "correct": 2,
       "hint": "两个时段相同长度，比较预报的可能性即可。",
       "feedback": "75%比25%大，下午降水的可能性更大。不能由此断定下雨时长或具体结果。"
+    },
+    {
+      "id": "math.fraction-decimal-single-tick.q1",
+      "topic": "math.fraction-decimal-single-tick",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "数轴上每格表示0.25，原点左边第3格已贴了−0.75。哪张数签也该贴在这里？",
+      "options": [
+        "3/4",
+        "−3/4",
+        "−1/4"
+      ],
+      "correct": 1,
+      "hint": "先数出向左走了几个四分之一。",
+      "feedback": "向左3格对应−3/4，恰好等于−0.75。"
+    },
+    {
+      "id": "math.fraction-decimal-single-tick.q2",
+      "topic": "math.fraction-decimal-single-tick",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "给一条向右为正的数轴贴上−1.5、−3/2、−0.5、1/2四张卡。不同的位置有几个，最左点有哪些卡？",
+      "options": [
+        "4个，只有−3/2",
+        "2个，−1.5和−3/2",
+        "3个，−1.5和−3/2"
+      ],
+      "correct": 2,
+      "hint": "小数化成分母为2的分数，再核对方向。",
+      "feedback": "−1.5和−3/2重合且最小。−0.5和1/2分居原点两侧，另占两个位置。"
+    },
+    {
+      "id": "math.absolute-legs-versus-endpoint.q1",
+      "topic": "math.absolute-legs-versus-endpoint",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "沿直线先走＋7米，再走−4米。走过的路程和终点离起点的距离分别是多少？",
+      "options": [
+        "3米、3米",
+        "11米、11米",
+        "11米、3米"
+      ],
+      "correct": 2,
+      "hint": "分别计算每段有多长，再看最终到了哪里。",
+      "feedback": "两段共走7＋4＝11米，终点相对起点为＋3米，距离为3米。"
+    },
+    {
+      "id": "math.absolute-legs-versus-endpoint.q2",
+      "topic": "math.absolute-legs-versus-endpoint",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲、乙从同一位置沿直线行走。甲的两段记录为−6米、＋2米，乙为−3米、−1米。哪项判断正确？",
+      "options": [
+        "终点相同，甲多走4米",
+        "路程相同，乙离起点较远",
+        "终点相同，甲多走2米"
+      ],
+      "correct": 0,
+      "hint": "比较带号和与逐段长度和。",
+      "feedback": "两人的带号和都是−4米，甲走了8米，乙走了4米。甲折返的2米使总路程多出4米。"
+    },
+    {
+      "id": "math.remove-erroneous-signed-entry.q1",
+      "topic": "math.remove-erroneous-signed-entry",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "积分表的合计为−2分，已多算了一笔−5分。删去这笔后为多少分？",
+      "options": [
+        "＋3分",
+        "−7分",
+        "＋5分"
+      ],
+      "correct": 0,
+      "hint": "从合计中减掉多算的带号数。",
+      "feedback": "−2−（−5）＝−2＋5＝3，删除扣分记录使合计增加。"
+    },
+    {
+      "id": "math.remove-erroneous-signed-entry.q2",
+      "topic": "math.remove-erroneous-signed-entry",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "仓库日变动合计为＋9箱。其中一笔入库4箱被记成了出库4箱，其余正确。改正后当天净变动是多少？",
+      "options": [
+        "＋13箱",
+        "＋17箱",
+        "＋9箱"
+      ],
+      "correct": 1,
+      "hint": "先撤去−4，再计入＋4。",
+      "feedback": "9−（−4）＋4＝17。只加4箱会漏掉更正的第二步。"
+    },
+    {
+      "id": "math.enclose-signed-tail-for-subtraction.q1",
+      "topic": "math.enclose-signed-tail-for-subtraction",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "把14−8＋3−2写成14减去一个括号，括号里应填什么？",
+      "options": [
+        "8＋3−2",
+        "8−3−2",
+        "8−3＋2"
+      ],
+      "correct": 2,
+      "hint": "试着把括号前的减号分给每一项。",
+      "feedback": "14−（8−3＋2）展开为14−8＋3−2。括号里的末项应为正。"
+    },
+    {
+      "id": "math.enclose-signed-tail-for-subtraction.q2",
+      "topic": "math.enclose-signed-tail-for-subtraction",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "水箱原有30升，按顺序放出9升、加回1.5升、再放出2升。若只从30升中减一次，怎样写？",
+      "options": [
+        "30−（9＋1.5＋2）",
+        "30−（9−1.5＋2）",
+        "30−（9−1.5−2）"
+      ],
+      "correct": 1,
+      "hint": "先写出这三步合在一起净放出多少升。",
+      "feedback": "加回的水抵消一部分放出量，末次放出使净放出量增加。净放出9.5升，剩20.5升。"
+    },
+    {
+      "id": "math.successive-percent-growth-powers.q1",
+      "topic": "math.successive-percent-growth-powers",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一张图片初始宽200毫米，连续两次把宽度增加到调整前的110%。最后宽度的算式是哪一个？",
+      "options": [
+        "200×（1＋10%）²",
+        "200×（1＋2×10%）",
+        "200×（10%）²"
+      ],
+      "correct": 0,
+      "hint": "第二次调整以第一次调整后的宽度为准。",
+      "feedback": "每次乘1.1，两次共乘1.1²，得到242毫米。"
+    },
+    {
+      "id": "math.successive-percent-growth-powers.q2",
+      "topic": "math.successive-percent-growth-powers",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两个展区最初各有100张照片。甲连续两周各比上一周增加20%，乙每周增加最初数量的20%。两周后怎样？",
+      "options": [
+        "两区一样多",
+        "甲比乙多20张",
+        "甲比乙多4张"
+      ],
+      "correct": 2,
+      "hint": "分别列出第二周甲、乙增加的张数。",
+      "feedback": "甲两周后有100×1.2²＝144张，乙有100＋20＋20＝140张，两者相差4张。"
+    },
+    {
+      "id": "math.scientific-count-unit-rebase.q1",
+      "topic": "math.scientific-count-unit-rebase",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "1米＝10⁹纳米，0.042米用科学记数法表示是多少纳米？",
+      "options": [
+        "4.2×10⁹纳米",
+        "4.2×10⁷纳米",
+        "4.2×10⁸纳米"
+      ],
+      "correct": 1,
+      "hint": "先算0.042乘十亿得到的整数。",
+      "feedback": "0.042米等于42000000纳米，首位4在千万位，写成4.2×10⁷纳米。"
+    },
+    {
+      "id": "math.scientific-count-unit-rebase.q2",
+      "topic": "math.scientific-count-unit-rebase",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一份报告写着36.5万册。改用“册”为单位，哪项数值正确且符合科学记数法的规范？",
+      "options": [
+        "3.65×10⁵册",
+        "36.5×10⁴册",
+        "3.65×10⁴册"
+      ],
+      "correct": 0,
+      "hint": "万表示一万个，系数也要检查。",
+      "feedback": "36.5万＝365000。36.5×10⁴数值相等，但系数达到10以上，改成3.65×10⁵才符合要求。"
+    },
+    {
+      "id": "math.bundle-baseline-in-fold-model.q1",
+      "topic": "math.bundle-baseline-in-fold-model",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "同种纸50张叠厚5毫米。取其中1张对折3次，假设层层紧贴且单层厚度不变，理想厚度是多少？",
+      "options": [
+        "40毫米",
+        "0.3毫米",
+        "0.8毫米"
+      ],
+      "correct": 2,
+      "hint": "先算单张厚度，三次对折得到多少层？",
+      "feedback": "每张5÷50＝0.1毫米，3次对折成8层，厚0.1×8＝0.8毫米。"
+    },
+    {
+      "id": "math.bundle-baseline-in-fold-model.q2",
+      "topic": "math.bundle-baseline-in-fold-model",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲纸80张共8毫米，乙纸40张共6毫米。取甲纸1张对折4次，乙纸1张对折3次。忽略空隙和压缩，哪种折后更厚？",
+      "options": [
+        "甲厚0.4毫米",
+        "乙厚0.4毫米",
+        "一样厚"
+      ],
+      "correct": 0,
+      "hint": "分别比较单张厚度和层数，不能只比较纸叠。",
+      "feedback": "甲为0.1×16＝1.6毫米，乙为0.15×8＝1.2毫米，甲厚0.4毫米。"
+    },
+    {
+      "id": "math.plus-minus-offset-around-base.q1",
+      "topic": "math.plus-minus-offset-around-base",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "已知a是负数，怎样比较−2＋a和−2−a？",
+      "options": [
+        "−2＋a较大",
+        "−2＋a较小",
+        "两式相等"
+      ],
+      "correct": 1,
+      "hint": "基准数为负数也可以往左右两侧移动。",
+      "feedback": "从−2加上负数会向左移动，减去这个负数会向右移动，前者较小。"
+    },
+    {
+      "id": "math.plus-minus-offset-around-base.q2",
+      "topic": "math.plus-minus-offset-around-base",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲、乙两台秤给同一包物品的读数分别为500＋d克、500−d克。甲比乙读得轻，d可能是多少？",
+      "options": [
+        "0",
+        "0.2",
+        "−0.2"
+      ],
+      "correct": 2,
+      "hint": "哪种符号能使甲的读数小于500且乙的大于500？",
+      "feedback": "d取−0.2时两台秤分别读499.8克和500.2克。取0会相等，取正数时甲读得更重。"
+    },
+    {
+      "id": "math.distinguish-one-extra-per-group.q1",
+      "topic": "math.distinguish-one-extra-per-group",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "4个班各领a支笔，另有b支供全校共用。哪一个式子表示领用和共用的笔的总数？",
+      "options": [
+        "4a＋b",
+        "4（a＋b）",
+        "a＋4b"
+      ],
+      "correct": 0,
+      "hint": "共用的笔要数几次？",
+      "feedback": "4个班共领4a支，另外的b支只计一次。"
+    },
+    {
+      "id": "math.distinguish-one-extra-per-group.q2",
+      "topic": "math.distinguish-one-extra-per-group",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "原来5桌每桌放x张普通卡和2张提示卡。后来普通卡不变，改为5桌合用2张提示卡。卡片总数减少多少？",
+      "options": [
+        "10张",
+        "8张",
+        "2张"
+      ],
+      "correct": 1,
+      "hint": "比较5（x＋2）和5x＋2的常数部分。",
+      "feedback": "原有提示卡5×2＝10张，现有2张，普通卡总数都是5x张，所以少8张。"
+    },
+    {
+      "id": "math.identify-constant-by-zeroing-all.q1",
+      "topic": "math.identify-constant-by-zeroing-all",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "多项式7x²−5＋3y的常数项是哪一个？",
+      "options": [
+        "7",
+        "−5",
+        "3"
+      ],
+      "correct": 1,
+      "hint": "把x和y都换成0，注意保留前面的符号。",
+      "feedback": "含x、y的两项都变成0，留下−5。7和3是系数。"
+    },
+    {
+      "id": "math.identify-constant-by-zeroing-all.q2",
+      "topic": "math.identify-constant-by-zeroing-all",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "小南把x＝0、y＝2代入4x−3y＋8，得到2，认定常数项是2。怎样复核？",
+      "options": [
+        "再令y＝0且保持x＝0，得到8",
+        "保留y＝2，因为结果不含字母",
+        "只令y＝0且取x＝1，得到12"
+      ],
+      "correct": 0,
+      "hint": "消去含字母项需要哪些值都为零？",
+      "feedback": "结果2含有−3×2的贡献。令x、y同时为零才会只剩常数项8。"
+    },
+    {
+      "id": "math.multiplication-by-zero-erases-equation.q1",
+      "topic": "math.multiplication-by-zero-erases-equation",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "把方程x＋3＝8两边都乘0，得到0＝0。关于x＝1，哪句话正确？",
+      "options": [
+        "两个式子都满足",
+        "两个式子都不满足",
+        "满足新等式，不满足原方程"
+      ],
+      "correct": 2,
+      "hint": "把1分别代回前后两个式子。",
+      "feedback": "1＋3不等于8，但两边同乘0后都为0。新等式不能代替原方程求解。"
+    },
+    {
+      "id": "math.multiplication-by-zero-erases-equation.q2",
+      "topic": "math.multiplication-by-zero-erases-equation",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "记录员把一条方程两边都乘同一个数后只保存结果。哪份记录一定可以还原原方程？",
+      "options": [
+        "乘0后得到0＝0",
+        "乘−2后得到−4x＝−12",
+        "乘数不详，只知结果是0＝0"
+      ],
+      "correct": 1,
+      "hint": "还原时能否除以记录下的乘数？",
+      "feedback": "两边同除−2能还原为2x＝6。乘零时不同方程都能变成0＝0，无法仅凭结果还原。"
+    },
+    {
+      "id": "math.normalize-decimal-denominators-locally.q1",
+      "topic": "math.normalize-decimal-denominators-locally",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "只把方程（x＋0.3）÷0.5＋2＝8中的除数化成整数，哪行与原式等值？",
+      "options": [
+        "（10x＋3）÷5＋2＝8",
+        "（x＋3）÷5＋2＝8",
+        "（10x＋3）÷5＋20＝80"
+      ],
+      "correct": 0,
+      "hint": "只改写除法这一项，检查整个被除数。",
+      "feedback": "被除数和除数同乘10，商不变。其他项中的2和8都保持原值。"
+    },
+    {
+      "id": "math.normalize-decimal-denominators-locally.q2",
+      "topic": "math.normalize-decimal-denominators-locally",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一根长x米的绳和另一根长0.3米的绳分别剪成0.5米、0.05米的小段，正好共剪出10段。x是多少？",
+      "options": [
+        "0.2",
+        "3.5",
+        "2"
+      ],
+      "correct": 2,
+      "hint": "把x÷0.5与0.3÷0.05分别改写成分母为整数的商。",
+      "feedback": "10x÷5＋30÷5＝10，得2x＋6＝10，解得x＝2。两根绳分别剪出4段和6段。"
+    },
+    {
+      "id": "math.uneven-removals-remainder-multiple.q1",
+      "topic": "math.uneven-removals-remainder-multiple",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "甲箱有36本书，乙箱有21本。甲取出x本，比乙多取3本。取出后甲剩下的本数是乙的2倍。怎样列式？",
+      "options": [
+        "36−x＝2［21−（x＋3）］",
+        "36−x＝2［21−（x−3）］",
+        "36−x＝2（21−x）＋3"
+      ],
+      "correct": 1,
+      "hint": "先表示乙取走的量，再用21减去它。",
+      "feedback": "乙取x−3本，余21−（x−3）本。倍数要乘乙剩下的全部，代入x＝12可得24＝2×12。"
+    },
+    {
+      "id": "math.uneven-removals-remainder-multiple.q2",
+      "topic": "math.uneven-removals-remainder-multiple",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲组原有40枚徽章，乙组有26枚。乙比甲多送出2枚，送出后甲的余量是乙的2倍。乙送出了几枚？",
+      "options": [
+        "8枚",
+        "14枚",
+        "10枚"
+      ],
+      "correct": 2,
+      "hint": "若甲送出x枚，乙剩26−（x＋2）枚。",
+      "feedback": "40−x＝2（24−x），得x＝8。这是甲的送出量，乙送出了8＋2＝10枚，核验32＝2×16。"
+    },
+    {
+      "id": "math.separating-motion-initial-gap.q1",
+      "topic": "math.separating-motion-initial-gap",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "甲、乙两地相距8千米。两人从两地同时沿同一直线背向匀速步行，每小时分别走3和4千米。几小时后相距29千米？",
+      "options": [
+        "4小时",
+        "7小时",
+        "3小时"
+      ],
+      "correct": 2,
+      "hint": "新增的距离是多少？",
+      "feedback": "设经过x小时，有8＋3x＋4x＝29，解得x＝3。"
+    },
+    {
+      "id": "math.separating-motion-initial-gap.q2",
+      "topic": "math.separating-motion-initial-gap",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两辆车从同一条笔直公路上的两个站同时背向行驶，每分钟分别前进400米和600米。5分钟后两车相距6.2千米。两个站原来相距多远？",
+      "options": [
+        "1.2千米",
+        "5.2千米",
+        "11.2千米"
+      ],
+      "correct": 0,
+      "hint": "先把5分钟新增的间距换成千米。",
+      "feedback": "新增（400＋600）×5＝5000米，即5千米。设原间距为x千米，则x＋5＝6.2，得x＝1.2。"
+    },
+    {
+      "id": "math.total-uncut-fold-length.q1",
+      "topic": "math.total-uncut-fold-length",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "正面宽8厘米、高5厘米的长方体纸盒展开后，四周各接一个面，背面再接在底面的8厘米长的边上。只算面与面之间的折痕，总长多少？",
+      "options": [
+        "34厘米",
+        "26厘米",
+        "68厘米"
+      ],
+      "correct": 0,
+      "hint": "先合计正面四边，再找第五道折痕。",
+      "feedback": "正面四边共2×（8＋5）＝26厘米，另加8厘米，共34厘米。"
+    },
+    {
+      "id": "math.total-uncut-fold-length.q2",
+      "topic": "math.total-uncut-fold-length",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "长方体盒的正面宽12厘米、高7厘米，四周各接一个面。只将背面从底面的12厘米边改接到右面的7厘米边，保持其余折痕不变。总折痕长度怎样变化？",
+      "options": [
+        "增加5厘米",
+        "减少5厘米",
+        "不变"
+      ],
+      "correct": 1,
+      "hint": "只比较被替换的那一道折痕。",
+      "feedback": "正面四条连接边未动。背面的连接边从12厘米变为7厘米，总长减少12−7＝5厘米。"
+    },
+    {
+      "id": "math.rectangular-solid-third-view-dimensions.q1",
+      "topic": "math.rectangular-solid-third-view-dimensions",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一个正放的长方体从正面看宽9厘米、高6厘米，从上面看宽9厘米、前后深4厘米。从左面看，水平长和竖直高分别是多少？",
+      "options": [
+        "9厘米、6厘米",
+        "4厘米、6厘米",
+        "4厘米、9厘米"
+      ],
+      "correct": 1,
+      "hint": "从左面看，前后方向变成画面中的哪个方向？",
+      "feedback": "左面图的水平长表示深度4厘米，高度与正面图相同，为6厘米。"
+    },
+    {
+      "id": "math.rectangular-solid-third-view-dimensions.q2",
+      "topic": "math.rectangular-solid-third-view-dimensions",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "正放的长方体展柜记录为正面宽80厘米、高50厘米，左面水平长30厘米、高50厘米。若把上面图标成左右80厘米、前后50厘米，该怎样订正？",
+      "options": [
+        "保留80厘米，把50厘米改为30厘米",
+        "把80厘米改为30厘米，保留50厘米",
+        "尺寸都正确"
+      ],
+      "correct": 0,
+      "hint": "上面图中哪个尺寸也出现在左面图的水平方向？",
+      "feedback": "左右宽度取正面图的80厘米，前后深度取左面图的30厘米。50厘米是竖直高度。"
+    },
+    {
+      "id": "math.monotone-staircase-segment-sums.q1",
+      "topic": "math.monotone-staircase-segment-sums",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "从A到B只往东、往南走。B在A以东9米、以南6米。中间走成阶梯形，转弯5次，共走多远？",
+      "options": [
+        "超过15米",
+        "少于15米",
+        "15米"
+      ],
+      "correct": 2,
+      "hint": "把所有向东和向南的线段分别拼起来。",
+      "feedback": "向东共9米，向南共6米，合计15米。没有反向路段，转弯不改变这两组总长。"
+    },
+    {
+      "id": "math.monotone-staircase-segment-sums.q2",
+      "topic": "math.monotone-staircase-segment-sums",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "出口在起点以东20米、以北8米。新路线全由东西或南北向线段组成，途中向西退了3米，其余都向东或向北。比只向东、向北的路线多走多少？",
+      "options": [
+        "6米",
+        "3米",
+        "0米"
+      ],
+      "correct": 0,
+      "hint": "向西退过的距离还需要怎样补回来？",
+      "feedback": "要向东走23米才能抵回向西的3米。总长23＋3＋8＝34米，比20＋8多6米。"
+    },
+    {
+      "id": "math.degree-borrow-across-empty-minutes.q1",
+      "topic": "math.degree-borrow-across-empty-minutes",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "算40°−12°14′25″时，要把40°改写成哪一项才方便逐位相减？",
+      "options": [
+        "39°59′60″",
+        "39°60′60″",
+        "39°59′100″"
+      ],
+      "correct": 0,
+      "hint": "1度先换成60分，拿出其中1分换成秒。",
+      "feedback": "39°59′60″正好是40°，若写39°60′60″就额外多了1分。"
+    },
+    {
+      "id": "math.degree-borrow-across-empty-minutes.q2",
+      "topic": "math.degree-borrow-across-empty-minutes",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两条观察线从同一基准射线起向同一侧分别转过65°和43°38′47″。两条观察线间的小角是多少？",
+      "options": [
+        "21°22′13″",
+        "21°21′13″",
+        "22°21′13″"
+      ],
+      "correct": 1,
+      "hint": "把65°写成64°加若干分、秒。",
+      "feedback": "64°59′60″−43°38′47″＝21°21′13″。加回较小的读数正好得到65°。"
+    },
+    {
+      "id": "math.overpass-lines-not-parallel.q1",
+      "topic": "math.overpass-lines-not-parallel",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一条水平直路在桥面上东西延伸，另一条在桥下南北延伸，全程高度不同。把它们看成直线，位置关系怎样？",
+      "options": [
+        "相交成直角",
+        "不相交，也不平行",
+        "互相平行"
+      ],
+      "correct": 1,
+      "hint": "先找空间中有没有同一个点，再看方向。",
+      "feedback": "俯视图虽有交叉，两线高度不同使它们没有公共点。两线方向也不同，所以不平行。"
+    },
+    {
+      "id": "math.overpass-lines-not-parallel.q2",
+      "topic": "math.overpass-lines-not-parallel",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "展厅两根水平直杆在正上方看呈十字形。要判定它们所在的直线在空间中是否相交，哪条补充信息足够？",
+      "options": [
+        "两杆都是蓝色",
+        "两杆长度相等",
+        "两杆中心线离水平地面分别为2米和3米"
+      ],
+      "correct": 2,
+      "hint": "俯视图中重合的两个位置还缺什么信息？",
+      "feedback": "高度记录表明交叉处上下相差1米，中心线不相交。颜色和长度无法确定交叉处是否为同一点。"
+    },
+    {
+      "id": "math.perpendicular-foot-outside-segment.q1",
+      "topic": "math.perpendicular-foot-outside-segment",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "B、C、H依次在同一直线上，AH垂直于BH，AH＝4厘米，AC＝5厘米。A到直线BC的距离是多少？",
+      "options": [
+        "4厘米",
+        "5厘米",
+        "无法确定，因为H在线段BC外"
+      ],
+      "correct": 0,
+      "hint": "检查H是否在直线BC上。",
+      "feedback": "H在BC的延长线上，也属于直线BC。垂线段AH的长为4厘米。"
+    },
+    {
+      "id": "math.perpendicular-foot-outside-segment.q2",
+      "topic": "math.perpendicular-foot-outside-segment",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "图中直路的一段标为MN。亭子P到端点N的图距为2.5厘米，向MN所在直线作垂线，垂足在N外，垂线段长2厘米。图上1厘米代表30米。亭子到该直线的实际距离是多少？",
+      "options": [
+        "75米",
+        "15米",
+        "60米"
+      ],
+      "correct": 2,
+      "hint": "题目问到直线的距离，先挑对图上读数。",
+      "feedback": "垂足在线段外不影响点到直线的距离，按垂线段换算为2×30＝60米。"
+    },
+    {
+      "id": "math.geometry-field-roles-overlap.q1",
+      "topic": "math.geometry-field-roles-overlap",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "小组设负责人1名、记录员2名、拍摄员2名。负责人兼任一名记录员，其余各人只做一项工作。组里共有几人？",
+      "options": [
+        "5人",
+        "3人",
+        "4人"
+      ],
+      "correct": 2,
+      "hint": "负责人在岗位名单上出现了几次？",
+      "feedback": "共1＋2＋2＝5个岗位，负责人出现两次，实际为5−1＝4人。"
+    },
+    {
+      "id": "math.geometry-field-roles-overlap.q2",
+      "topic": "math.geometry-field-roles-overlap",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "4名同学分担负责人1名、记录员2名、拍摄员3名，每人至少担任一种、最多两种职务，同类岗位由不同人担任。要分完岗位，有几人必须身兼两职？",
+      "options": [
+        "1人",
+        "2人",
+        "3人"
+      ],
+      "correct": 1,
+      "hint": "先让每人各领一个岗位，看看还差几个。",
+      "feedback": "岗位共6个，4人各担任一个后还差2个，因此恰有2人兼任。例如甲负责兼拍摄，乙记录兼拍摄，丙记录，丁拍摄。"
     }
   ]
 }
