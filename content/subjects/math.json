@@ -193826,7 +193826,7 @@
           "band": "小学",
           "unit": "按页探究与复习 · 负数、柱锥、比例与总复习",
           "chapter": "图形的放大与缩小 · 第57页 · 检验两条对应边是否按同一比缩放",
-          "location": "教材第 57 页（国家平台第 62 图）。检查长方形缩放时，先比新旧两条长，再比新旧两条宽。两个比值相同才能保持长宽形状。",
+          "location": "教材第 57 页（国家平台第 62 图）。照片展示放大与缩小，第58页例4按2∶1放大方格图形。练习另给数据，分别核对长和宽的倍数。",
           "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/62.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -193841,7 +193841,7 @@
           "band": "小学",
           "unit": "按页探究与复习 · 负数、柱锥、比例与总复习",
           "chapter": "图形的放大与缩小 · 第57页 · 检验两条对应边是否按同一比缩放",
-          "location": "教材第 57 页（国家平台第 62 图）。检查长方形缩放时，先比新旧两条长，再比新旧两条宽。两个比值相同才能保持长宽形状。",
+          "location": "教材第 57 页（国家平台第 62 图）。照片展示放大与缩小，第58页例4按2∶1放大方格图形。练习另给数据，分别核对长和宽的倍数。",
           "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/62.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -194666,7 +194666,7 @@
           "band": "小学",
           "unit": "按页探究与复习 · 负数、柱锥、比例与总复习",
           "chapter": "有趣的平衡 · 第108页 · 用两侧质量与格数的乘积检查平衡",
-          "location": "教材第 108 页（国家平台第 113 图）。在横杆本身已平衡、格距相同的简化模型中，比较两侧所挂质量与离支点格数的乘积。质量加倍时，要让距离减半才能维持原效果。",
+          "location": "教材第 108 页（国家平台第 113 图）。本页要求改变棋子数和悬挂位置以保持平衡。第109页记录格数、棋子数及其乘积，练习按等重棋子和等距刻度计算。",
           "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/113.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -194681,7 +194681,7 @@
           "band": "小学",
           "unit": "按页探究与复习 · 负数、柱锥、比例与总复习",
           "chapter": "有趣的平衡 · 第108页 · 用两侧质量与格数的乘积检查平衡",
-          "location": "教材第 108 页（国家平台第 113 图）。在横杆本身已平衡、格距相同的简化模型中，比较两侧所挂质量与离支点格数的乘积。质量加倍时，要让距离减半才能维持原效果。",
+          "location": "教材第 108 页（国家平台第 113 图）。本页要求改变棋子数和悬挂位置以保持平衡。第109页记录格数、棋子数及其乘积，练习按等重棋子和等距刻度计算。",
           "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8e650f4c-e616-4699-ac0a-4911b22e2f2e.t/zh-CN/1772437371296/transcode/image/113.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8e650f4c-e616-4699-ac0a-4911b22e2f2e&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -265553,6 +265553,606 @@
           "diagnostic_questions": [
             "math.square-face-missing-edge.q1",
             "math.square-face-missing-edge.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.cylinder-net-join-check",
+      "title": "从扣除粘贴余量后的围长检查圆片能否配套",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "圆柱和圆锥",
+      "section": "练习二",
+      "goal": "能根据展开纸条围成圆柱时实际围一圈的长度，选择合适的底面圆片。",
+      "explanation": "先认准哪条边将围成一圈。接头有重叠，就用这条边的长减去重叠长度，再与圆片直径乘圆周率所得的周长比较。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "圆柱和圆锥",
+          "chapter": "练习二 · 第6页 · 核对展开图中圆片与侧面尺寸",
+          "location": "印刷第 6 页（国家平台第 11 图，本册原图）。第1题依据长方形和两个圆的尺寸判断能否组成圆柱展开图。练习加上接头重叠的条件，检查买来的圆片是否合适。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/11.jpg",
+          "diagnostic_questions": [
+            "math.cylinder-net-join-check.q1",
+            "math.cylinder-net-join-check.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.half-cylinder-roof-ends",
+      "title": "区分半圆柱棚的弧形顶面和两个端面",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "圆柱和圆锥",
+      "section": "练习二",
+      "goal": "能按是否封住棚的两端，算出半圆柱形棚需要覆盖的面积。",
+      "explanation": "沿棚长把拱顶摊平，得到一条边为半圆弧长、另一条边为棚长的长方形。若两端也封住，两块半圆形合起来正好是一个圆，不计贴地面。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "圆柱和圆锥",
+          "chapter": "练习二 · 第7页 · 覆盖横截面为半圆的蔬菜大棚",
+          "location": "印刷第 7 页（国家平台第 12 图，本册原图）。第11题从棚长和半圆形横截面的直径估算覆盖材料。练习明确开口范围，比较只盖拱顶与连两端一起盖的用料。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/12.jpg",
+          "diagnostic_questions": [
+            "math.half-cylinder-roof-ends.q1",
+            "math.half-cylinder-roof-ends.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.hollow-cylinder-wall-volume",
+      "title": "用外径和单侧壁厚求直管的材料体积",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "圆柱和圆锥",
+      "section": "试一试",
+      "goal": "能先求内半径，再用圆环面积乘管长算出空心直管所用材料的体积。",
+      "explanation": "管壁沿圆周厚度相同。外半径减一次壁厚得到内半径，外直径则要减两次壁厚才得到内直径。把截面中空的圆扣掉，剩下的圆环面积乘管长就是材料体积。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "圆柱和圆锥",
+          "chapter": "试一试 · 第10页 · 从内外两个圆柱的体积求管材体积",
+          "location": "印刷第 10 页（国家平台第 15 图，本册原图）。试一试给出钢管的内外直径和长度，提示用大圆柱减去小圆柱。练习改给单侧管壁厚度，区分空腔和管材。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/15.jpg",
+          "diagnostic_questions": [
+            "math.hollow-cylinder-wall-volume.q1",
+            "math.hollow-cylinder-wall-volume.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.cylinder-share-comparison",
+      "title": "按各自份数比较圆柱和长方体中的每份水量",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "圆柱和圆锥",
+      "section": "第12题",
+      "goal": "能先用各自的底面积和水深求出水量，再按分配份数比较每份的多少。",
+      "explanation": "两种直筒容器都能用内部底面积乘水深求水量。总水量较多时，若要分的份数也更多，还要分别除以各自的份数才知道每份谁多。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "圆柱和圆锥",
+          "chapter": "第12题 · 第12页 · 比较不同水箱中的平均活动空间",
+          "location": "印刷第 12 页（国家平台第 17 图，本册原图）。第12题给出长方体、圆柱形水箱的水深和不同的鱼数，比较平均活动空间。练习改为平均分水，不以题图给出饲养建议。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/17.jpg",
+          "diagnostic_questions": [
+            "math.cylinder-share-comparison.q1",
+            "math.cylinder-share-comparison.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.rotating-triangle-volume",
+      "title": "比较同一直角三角形绕两条直角边旋转的体积",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "圆柱和圆锥",
+      "section": "第3题",
+      "goal": "能分别认出两种旋转中的高和半径，用圆锥体积比较旋转形成的两个立体。",
+      "explanation": "绕哪条直角边旋转，这条边就是圆锥的高，另一条直角边是底面半径。换轴后两者对调，底面积中的半径要乘两次。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "圆柱和圆锥",
+          "chapter": "第3题 · 第14页 · 换一条直角边作轴旋转",
+          "location": "印刷第 14 页（国家平台第 19 图，本册原图）。第3题让同一直角三角形分别绕两条直角边所在的直线转一周，观察扫出的立体。练习继续求两个圆锥体积并比较。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/19.jpg",
+          "diagnostic_questions": [
+            "math.rotating-triangle-volume.q1",
+            "math.rotating-triangle-volume.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.cone-cup-batch",
+      "title": "按圆锥内腔容量核对能灌满的杯数和余量",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "圆柱和圆锥",
+      "section": "练一练",
+      "goal": "能根据圆锥形内腔的尺寸求每杯容量，再核对一壶水最多能倒满几杯。",
+      "explanation": "确认杯内从尖端到杯口是完整圆锥，用杯口内半径算圆面积，乘垂直深度后除以3。把立方厘米换成毫升，再看总水量中有几个完整的单杯容量。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "圆柱和圆锥",
+          "chapter": "练一练 · 第16页 · 按圆锥形杯的口径和深度求容量",
+          "location": "印刷第 16 页（国家平台第 21 图，本册原图）。第1题求圆锥形容器的容量。练习按题设的理想内腔计算能装满的杯数，区分模型容量和实测容量。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/21.jpg",
+          "diagnostic_questions": [
+            "math.cone-cup-batch.q1",
+            "math.cone-cup-batch.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.common-water-mix-compare",
+      "title": "把水量换成一样多再比较每杯的糖水配比",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "比和比例",
+      "section": "试一试",
+      "goal": "能把不同杯中的糖和水按原配比换算到同样的水量，找出配比相同的两杯。",
+      "explanation": "只用同一种糖和水，糖都已溶解。把每杯的糖和水同时扩大或缩小相同倍数，使水量一样多。此时糖量相同就表示糖与水的比相同。比较时要分清水和配好后的糖水。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "比和比例",
+          "chapter": "试一试 · 第22页 · 比较不同杯糖水的甜度",
+          "location": "印刷第 22 页（国家平台第 27 图，本册原图）。试一试列出五杯糖和水的质量，判断哪杯最甜及哪些同样甜。练习有时只给糖和糖水总质量，需要先还原水量。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/27.jpg",
+          "diagnostic_questions": [
+            "math.common-water-mix-compare.q1",
+            "math.common-water-mix-compare.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.reserve-then-ratio",
+      "title": "先分清预留的公共部分再按人数分配余量",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "比和比例",
+      "section": "2. 比的应用",
+      "goal": "能从总任务中分出不参加按比分配的部分，再按人数分配其余任务并核对总数。",
+      "explanation": "先圈出由大家共同承担或预留的任务，只把其余部分按人数比拆分。检查时将各组的数量和预留数一起加回去，还要核对两组之比。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "比和比例",
+          "chapter": "2. 比的应用 · 第25页 · 按人数分配植树任务",
+          "location": "印刷第 25 页（国家平台第 30 图，本册原图）。页首按两班的人数分配植树任务，比较平均分与按人数分。练习另设公共任务或由分配结果倒查预留数。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/30.jpg",
+          "diagnostic_questions": [
+            "math.reserve-then-ratio.q1",
+            "math.reserve-then-ratio.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.crop-to-aspect-ratio",
+      "title": "固定一边裁剪另一边使画幅达到指定长宽比",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "比和比例",
+      "section": "3. 比例的意义",
+      "goal": "能从候选尺寸中选出符合原图长宽比的画幅，计算需要裁掉的宽度。",
+      "explanation": "保持长和宽的次序，先将原图的长宽比化简。用保留边对应的份数算出一份是多少，再乘另一边的份数。最后与原材料比较，检查能否只靠裁剪得到。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "比和比例",
+          "chapter": "3. 比例的意义 · 第27页 · 比较长宽不同的长方形是否同形",
+          "location": "印刷第 27 页（国家平台第 32 图，本册原图）。例1比较三面尺寸不同的国旗的长宽比，说明两个比相等。练习改用普通画纸，固定一边后求另一边的目标尺寸。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/32.jpg",
+          "diagnostic_questions": [
+            "math.crop-to-aspect-ratio.q1",
+            "math.crop-to-aspect-ratio.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compare-two-map-scales",
+      "title": "把不同地图上的线段还原到同一实地尺度再比较",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "比和比例",
+      "section": "练习八",
+      "goal": "能在两张比例尺不同的地图上分别换算长度，判断图上更短的路线是否实际也更短。",
+      "explanation": "先给每张图写明1厘米代表多少米，再用本图量得的长度乘本图对应的实际长度。把两个结果换成相同单位后才可比较。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "比和比例",
+          "chapter": "练习八 · 第34页 · 用比例尺换算图上距离和实际距离",
+          "location": "印刷第 34 页（国家平台第 39 图，本册原图）。练习八第2、3题分别按数字比例尺和线段比例尺求实际距离。练习把两张图提供的信息放在一起比较。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/39.jpg",
+          "diagnostic_questions": [
+            "math.compare-two-map-scales.q1",
+            "math.compare-two-map-scales.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.odometer-direct-proportion",
+      "title": "扣除起始里程表示数后判断路程和时间的关系",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "比和比例",
+      "section": "例2",
+      "goal": "能把里程表累计读数换成本次行驶路程，再用路程与时间的比值检验匀速记录。",
+      "explanation": "本次行程开始时，里程表可能已有读数。每次都减去出发时的读数，才是这次已行路程。对照从出发起经过的非零时间，检查路程除以时间是否相同。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "比和比例",
+          "chapter": "例2 · 第37页 · 按时间与本次行驶路程核对速度",
+          "location": "印刷第 37 页（国家平台第 42 图，本册原图）。例2列出汽车行驶时间和对应路程，用商不变说明正比例。练习给出带起始读数的里程表，要求先恢复本次路程。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/42.jpg",
+          "diagnostic_questions": [
+            "math.odometer-direct-proportion.q1",
+            "math.odometer-direct-proportion.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.regroup-after-duty-change",
+      "title": "重新排队前先核实还在队伍里的人数",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "比和比例",
+      "section": "例2",
+      "goal": "能在有人离队或入队时更新总数，重新安排每行人数或检验排法。",
+      "explanation": "先用原行数乘原来每行人数，再扣除离队人数、加上新入队人数。只有参加排队的总人数没变，前后两个乘积才应相同。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "比和比例",
+          "chapter": "例2 · 第43页 · 改变每行人数和行数后检验总人数",
+          "location": "印刷第 43 页（国家平台第 48 图，本册原图）。例2将同一班同学由两行改排四行，并用人数不变进行检验。练习改变参加排队的人数，要求重新核实乘积。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/48.jpg",
+          "diagnostic_questions": [
+            "math.regroup-after-duty-change.q1",
+            "math.regroup-after-duty-change.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.overlap-as-ratio-unit",
+      "title": "把重叠区域看作一份从覆盖面积求两张纸的面积",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "比和比例",
+      "section": "思考题",
+      "goal": "能把同一块重叠区域同时当作两张纸的计量单位，求出覆盖总面积包含的份数。",
+      "explanation": "重叠处若分别占两张纸的几分之一，两张纸就分别相当于分母所示的份数。合在桌上时重叠处只算一次，覆盖份数比两张纸各自的份数之和少1。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "比和比例",
+          "chapter": "思考题 · 第46页 · 由同一重叠部分求两图形的面积比",
+          "location": "印刷第 46 页（国家平台第 51 图，本册原图）。思考题给出两长方形重叠处各占本图形的几分之一和覆盖面积，先求面积比，再求各自面积。练习改用小整数并核对覆盖总量。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/51.jpg",
+          "diagnostic_questions": [
+            "math.overlap-as-ratio-unit.q1",
+            "math.overlap-as-ratio-unit.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.campus-map-reference-switch",
+      "title": "把从校门测得的位置改成以旗杆为起点再标图",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "绘制校园平面图",
+      "section": "汇总测量结果",
+      "goal": "能将同一直线上的测量记录换到校园图约定的观察点，写出新方向和缩短后的图上距离。",
+      "explanation": "先找到校门、旗杆、目标三处的先后顺序。若校门是原起点，用两条同方向距离的差求目标距旗杆多远，再看目标在旗杆哪一侧。画图时从旗杆标志起量。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "绘制校园平面图",
+          "chapter": "汇总测量结果 · 第50页 · 以旗杆为观察点核对各处位置",
+          "location": "印刷第 50 页（国家平台第 55 图，本册原图）。第2、3步讨论测量方案并将旗杆列为观察点，第4步选比例尺画图。练习先改正从另一起点量得的记录，再按比例尺定位。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/55.jpg",
+          "diagnostic_questions": [
+            "math.campus-map-reference-switch.q1",
+            "math.campus-map-reference-switch.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.width-ratio-rounding",
+      "title": "按短边与长边之比核对接近0.618的记录",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "数学百花园",
+      "section": "黄金比",
+      "goal": "能按同一顺序求宽与长的比值，区分保留三位小数后的记录和未经舍入的比值。",
+      "explanation": "把较短的一边作为宽，较长的一边作为长，用宽除以长。按要求四舍五入到小数点后三位。两个比值舍入后相同，实际比值仍可能不同。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "数学百花园",
+          "chapter": "黄金比 · 第51页 · 测长方形的宽与长并保留三位小数",
+          "location": "印刷第 51 页（国家平台第 56 图，本册原图）。长方形“选美”活动要求测量宽和长，填写宽与长的比值并保留三位小数。练习把0.618用作比较用的近似值，不以它判定个人审美。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/56.jpg",
+          "diagnostic_questions": [
+            "math.width-ratio-rounding.q1",
+            "math.width-ratio-rounding.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.signed-route-missing-leg",
+      "title": "借零点和带符号的位置补出缺失的一段行走记录",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "总复习",
+      "section": "练习十一",
+      "goal": "能在带方向的刻度图上确定前后两个位置，补出中间那段应向哪边走多远。",
+      "explanation": "先把东西方向、零点和每格长度标清楚。两个位置分处零点两侧时，走过零点的那一段分成两截来数。方向由前一个位置指向后一个位置。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "总复习",
+          "chapter": "练习十一 · 第54页 · 根据蜗牛的位置和方向还原行程",
+          "location": "印刷第 54 页（国家平台第 59 图，本册原图）。第4题以蜗牛的起点为0，向东为正，按刻度说明位置变化。练习给出前后两次记录，补写其间一段直行的方向和长度。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/59.jpg",
+          "diagnostic_questions": [
+            "math.signed-route-missing-leg.q1",
+            "math.signed-route-missing-leg.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.variable-purchase-swap",
+      "title": "把换购前后两种用品的件数变化写进含字母的总价",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "总复习",
+      "section": "方程",
+      "goal": "能用两个单价字母表示清单换购前后的总价，并算出多付或少付的金额。",
+      "explanation": "先把每个单价字母固定给相应的商品。换购时一类减少几件，另一类就增加几件。重新列出两项金额后求和，也可用每件差价乘换购数量来检验。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "总复习",
+          "chapter": "方程 · 第63页 · 用两种体育用品的单价表示总价",
+          "location": "印刷第 63 页（国家平台第 68 图，本册原图）。问题1给出篮球、足球的数量和字母单价，要求表示相关数量并代入计算。练习保持总件数不变，检查调换品类后的式子和价差。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/68.jpg",
+          "diagnostic_questions": [
+            "math.variable-purchase-swap.q1",
+            "math.variable-purchase-swap.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.isosceles-cut-rectangle-ratio",
+      "title": "把等腰三角形底高比改成拼成长方形的边长比",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "总复习",
+      "section": "第9题",
+      "goal": "能在沿底边上的高剪开等腰三角形后，用半底和高还原拼成长方形的两条边。",
+      "explanation": "等腰三角形底边上的高把底平分。剪开的两个直角三角形沿斜边拼成长方形，一边是原底边的一半，另一边是原高。已知长方形周长时，先求这两边的和。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "总复习",
+          "chapter": "第9题 · 第85页 · 沿底边上的高剪拼等腰三角形",
+          "location": "印刷第 85 页（国家平台第 90 图，本册原图）。第9题沿等腰三角形底边上的高剪开再拼成长方形，由底高比和长方形周长求面积。练习另设比例并核对剪拼前后的尺寸。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/90.jpg",
+          "diagnostic_questions": [
+            "math.isosceles-cut-rectangle-ratio.q1",
+            "math.isosceles-cut-rectangle-ratio.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.chart-purpose-change",
+      "title": "提问改变时把同一组分类记录改画成合适的统计图",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "总复习",
+      "section": "问题4",
+      "goal": "能根据问题决定保留分类数、按时间求合计，还是改算组成份额，再选择相应的图。",
+      "explanation": "同一张表可以回答不同的问题。比较各类数量时保留分类，观察按年变化时先核对每年的总数，表示某一年内部的组成时要用这一年作整体。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "总复习",
+          "chapter": "问题4 · 第94页 · 为校园调查数据选图",
+          "location": "印刷第 94 页（国家平台第 99 图，本册原图）。校园统计活动给出树木种类、球类喜好、逐年购书三张表，讨论适合的图表。练习把年份和类别放到一张表里，随问题改变整理方式。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/99.jpg",
+          "diagnostic_questions": [
+            "math.chart-purpose-change.q1",
+            "math.chart-purpose-change.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.rainfall-forecast-scope",
+      "title": "把降水可能性的大小同降水时长和必然结果分开",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "unit": "总复习",
+      "section": "可能性",
+      "goal": "能在天气预报中辨认降水可能性，按同一地点与时段比较预报，并说明它不能确定什么。",
+      "explanation": "先确认预报对应的地点和时段。降水概率较高说明在这个时段更有可能出现降水。只凭概率不能说肯定下雨，也不能把百分数直接换算成下雨的小时数。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "总复习",
+          "chapter": "可能性 · 第97页 · 读降水概率并说明判断",
+          "location": "印刷第 97 页（国家平台第 102 图，本册原图）。回顾与整理用明天降水概率80%的预报说明两种结果都有可能。练习增加具体时段，辨析“可能下雨”和“会下多久”。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=876be786-adea-4f7e-9245-beb1774b84b6&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/876be786-adea-4f7e-9245-beb1774b84b6.t/zh-CN/1737863403684/transcode/image/102.jpg",
+          "diagnostic_questions": [
+            "math.rainfall-forecast-scope.q1",
+            "math.rainfall-forecast-scope.q2"
           ]
         }
       ]
@@ -349816,6 +350416,246 @@
       "unlocks": "math.square-face-missing-edge",
       "strength": "helpful",
       "reason": "在英文房间介绍中把家具数量与某个柜子的形状特征分开，能辨认究竟哪个柜子有正方形面。"
+    },
+    {
+      "prerequisite": "math.pep6b-rolling-edge",
+      "unlocks": "math.cylinder-net-join-check",
+      "strength": "helpful",
+      "reason": "确定纸条沿哪个方向围合后，才知道要从哪条边上扣除重叠长度。"
+    },
+    {
+      "prerequisite": "civics.check-product-labels-against-a-specific-buying-need",
+      "unlocks": "math.cylinder-net-join-check",
+      "strength": "helpful",
+      "reason": "按制作要求逐项检查材料标签上的长度、直径及接头余量，能避免把侧面纸的全长当作成品周长。"
+    },
+    {
+      "prerequisite": "math.stadium-track-straights-and-two-semicircles",
+      "unlocks": "math.half-cylinder-roof-ends",
+      "strength": "helpful",
+      "reason": "将两段等半径的半圆弧合成整圆周长，可反过来帮助确定单个拱顶摊开后的宽度。"
+    },
+    {
+      "prerequisite": "chinese.choose-expository-methods-that-make-a-feature-clear",
+      "unlocks": "math.half-cylinder-roof-ends",
+      "strength": "helpful",
+      "reason": "用分解图说明拱顶和端面分别摊成什么形状，能让读者看清材料清单中的每一项。"
+    },
+    {
+      "prerequisite": "math.ring-area-subtract-inner-circle-radius-squared",
+      "unlocks": "math.hollow-cylinder-wall-volume",
+      "strength": "helpful",
+      "reason": "用外圆面积减内圆面积求圆环面积，正好给出每单位长度的直管中有多少材料。"
+    },
+    {
+      "prerequisite": "english.material-objects-adjective-properties-and-suitable-use",
+      "unlocks": "math.hollow-cylinder-wall-volume",
+      "strength": "helpful",
+      "reason": "英语介绍用made of指出管壁的材料，可以把计算对象具体限定为实心部分，并说明材料特性与用途。"
+    },
+    {
+      "prerequisite": "math.cylinder-volume-base-area-times-height",
+      "unlocks": "math.cylinder-share-comparison",
+      "strength": "helpful",
+      "reason": "把圆柱看成同样大小的圆层相叠，可以用底面积和实际水深求出参与分配的总水量。"
+    },
+    {
+      "prerequisite": "chinese.narrow-an-overstated-central-claim-when-a-candidate-detail-is-a-counterexample",
+      "unlocks": "math.cylinder-share-comparison",
+      "strength": "helpful",
+      "reason": "检查支持结论的材料是否同时交代水量和份数，能把笼统的“更多”改成有依据的比较。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-turn-face",
+      "unlocks": "math.rotating-triangle-volume",
+      "strength": "helpful",
+      "reason": "辨认旋转轴和离轴最远点，能在换轴后正确找到圆锥的高和底面半径。"
+    },
+    {
+      "prerequisite": "english.comparison-adjective-than",
+      "unlocks": "math.rotating-triangle-volume",
+      "strength": "helpful",
+      "reason": "用英语比较级分别描述哪个圆锥更高、哪个体积更大，可以避免把两种比较混为一谈。"
+    },
+    {
+      "prerequisite": "math.cone-volume-equal-base-height-third-cylinder",
+      "unlocks": "math.cone-cup-batch",
+      "strength": "helpful",
+      "reason": "等底等高圆柱容积的三分之一给出单杯容量，可以用它反查满杯数。"
+    },
+    {
+      "prerequisite": "civics.tell-a-model-display-from-a-dated-technology-use-record",
+      "unlocks": "math.cone-cup-batch",
+      "strength": "helpful",
+      "reason": "分开模型计算和实物测试的证据，能说明图纸上的理论容量是否足以证明现场使用效果。"
+    },
+    {
+      "prerequisite": "math.bnu-six-lower-share-pack",
+      "unlocks": "math.common-water-mix-compare",
+      "strength": "helpful",
+      "reason": "用原配比反推指定水量对应的糖量，就能把几杯糖水放在相同条件下比较。"
+    },
+    {
+      "prerequisite": "english.energy-use-record-compare-like-for-like",
+      "unlocks": "math.common-water-mix-compare",
+      "strength": "helpful",
+      "reason": "读英语用能记录时先把相同工作条件下的服务量调到一样多，再比较资源消耗，与按相同水量比较糖量的做法相通。"
+    },
+    {
+      "prerequisite": "math.ratio-allocation",
+      "unlocks": "math.reserve-then-ratio",
+      "strength": "helpful",
+      "reason": "掌握按给定比拆分总量的方法后，关键是找准这一轮参与分配的数量。"
+    },
+    {
+      "prerequisite": "civics.transparent-decision-before-announcing-result",
+      "unlocks": "math.reserve-then-ratio",
+      "strength": "helpful",
+      "reason": "把公共部分和按人数分配的规则一并公开，再听取意见，可以让同学用同一份数据检查分配是否照规则执行。"
+    },
+    {
+      "prerequisite": "math.pep6b-scale-edges",
+      "unlocks": "math.crop-to-aspect-ratio",
+      "strength": "helpful",
+      "reason": "核对两条对应边是否按同一倍数缩放，能检验裁出的画幅是否保持原图形状。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-future-technology-scenario-with-users-and-limits",
+      "unlocks": "math.crop-to-aspect-ratio",
+      "strength": "helpful",
+      "reason": "写设计说明时交代使用对象和材料限制，能让读者判断保持比例的方案是否真的能制作。"
+    },
+    {
+      "prerequisite": "math.pep6b-unified-map",
+      "unlocks": "math.compare-two-map-scales",
+      "strength": "helpful",
+      "reason": "能统一图上与实际长度的单位，才能将数字比例尺和线段比例尺读成同一种表达。"
+    },
+    {
+      "prerequisite": "english.map-scale-label-versus-unscaled-picture-in-english",
+      "unlocks": "math.compare-two-map-scales",
+      "strength": "helpful",
+      "reason": "辨认英语图例中的比例说明和不按比例绘制的提示，能排除没有测距依据的图上长度。"
+    },
+    {
+      "prerequisite": "math.direct-proportion-invariant-quotient",
+      "unlocks": "math.odometer-direct-proportion",
+      "strength": "helpful",
+      "reason": "用比值不变判断正比例，要求比的两项描述同一段行程，不能把过去累计里程算进去。"
+    },
+    {
+      "prerequisite": "chinese.match-caption-table-and-scope",
+      "unlocks": "math.odometer-direct-proportion",
+      "strength": "helpful",
+      "reason": "对照表头和图注中的时间起点及数量名称，可以发现把里程表示数错写成这次路程的问题。"
+    },
+    {
+      "prerequisite": "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows",
+      "unlocks": "math.regroup-after-duty-change",
+      "strength": "helpful",
+      "reason": "用相同乘积核对两种排法之前，需要检查总人数不变的条件是否成立。"
+    },
+    {
+      "prerequisite": "civics.route-a-class-request-using-a-duty-chart",
+      "unlocks": "math.regroup-after-duty-change",
+      "strength": "helpful",
+      "reason": "根据分工表找对负责签到和负责排队的小组，能把人数变动交给能核实和调整的人。"
+    },
+    {
+      "prerequisite": "math.bnu-five-upper-overlap-once",
+      "unlocks": "math.overlap-as-ratio-unit",
+      "strength": "helpful",
+      "reason": "合计两张画片所盖面积时扣去一次重叠，可以从面积计算推广到以这块重叠为一份的计数。"
+    },
+    {
+      "prerequisite": "chinese.explain-why-a-substitute-quantity-solves-a-described-problem",
+      "unlocks": "math.overlap-as-ratio-unit",
+      "strength": "helpful",
+      "reason": "从文字中找出两种说法指的是同一块面积，才能用它替代两张纸各自的一份并说明换算的根据。"
+    },
+    {
+      "prerequisite": "math.campus-map-control-points-check-consistency",
+      "unlocks": "math.campus-map-reference-switch",
+      "strength": "helpful",
+      "reason": "保留独立的校门测量记录，可用它复核换到旗杆为起点后的方向和距离。"
+    },
+    {
+      "prerequisite": "chinese.museum-route-check",
+      "unlocks": "math.campus-map-reference-switch",
+      "strength": "helpful",
+      "reason": "读开放区域图时区分位置和通行条件，可以在校园讲解稿中写准地标，同时指出还需查证的路线信息。"
+    },
+    {
+      "prerequisite": "math.choose-decimal-rounded-precision-with-place-value-evidence",
+      "unlocks": "math.width-ratio-rounding",
+      "strength": "helpful",
+      "reason": "根据第四位小数判断第三位是否进一，才能把测得的比值按相同精度记录。"
+    },
+    {
+      "prerequisite": "chinese.keep-a-proposed-explanation-separate-from-reported-facts",
+      "unlocks": "math.width-ratio-rounding",
+      "strength": "helpful",
+      "reason": "把测量和计算得到的数据同个人感受分开，能避免把某次调查的偏好写成对所有人的结论。"
+    },
+    {
+      "prerequisite": "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route",
+      "unlocks": "math.signed-route-missing-leg",
+      "strength": "helpful",
+      "reason": "区分终点标记和实际走过的路程，有助于从两个带符号的位置恢复缺失路段。"
+    },
+    {
+      "prerequisite": "chinese.rail-direction-switch",
+      "unlocks": "math.signed-route-missing-leg",
+      "strength": "helpful",
+      "reason": "读路线说明时区分谁从哪里出发、谁接着往前走，可以找准前后两次记录的顺序并还原方向。"
+    },
+    {
+      "prerequisite": "math.formula-assign-values-and-check-units",
+      "unlocks": "math.variable-purchase-swap",
+      "strength": "helpful",
+      "reason": "把字母对应到原来指定的单价，能避免换购时把价格和数量一起换错。"
+    },
+    {
+      "prerequisite": "english.spending-plan-protect-needed-cost-and-reserve",
+      "unlocks": "math.variable-purchase-swap",
+      "strength": "helpful",
+      "reason": "先从英语消费计划中扣出必留金额，才能判断改过数量的采购清单会不会超支。"
+    },
+    {
+      "prerequisite": "math.pep6b-shared-base",
+      "unlocks": "math.isosceles-cut-rectangle-ratio",
+      "strength": "helpful",
+      "reason": "三角形面积等于底乘高的一半，改用半底乘高恰好得到拼成长方形的面积，可用来复核剪拼。"
+    },
+    {
+      "prerequisite": "chinese.match-each-explanation-arrow-with-the-verb-that-justifies-it",
+      "unlocks": "math.isosceles-cut-rectangle-ratio",
+      "strength": "helpful",
+      "reason": "给过程图标明沿哪条线剪、用哪条边拼，能说明拼后哪条长度变成原来的一半。"
+    },
+    {
+      "prerequisite": "math.data-choose-bar-line-pie-by-question",
+      "unlocks": "math.chart-purpose-change",
+      "strength": "helpful",
+      "reason": "熟悉条形图、折线图和扇形图各自能说明什么，才能按新问题选择需要汇总或保留的栏目。"
+    },
+    {
+      "prerequisite": "civics.public-child-service-check",
+      "unlocks": "math.chart-purpose-change",
+      "strength": "helpful",
+      "reason": "检查公共服务成效时要先找儿童实际使用记录，分清统计的是投入还是使用情况，再用图回答对应的问题。"
+    },
+    {
+      "prerequisite": "math.random-repeated-results-data-tendency-limits",
+      "unlocks": "math.rainfall-forecast-scope",
+      "strength": "helpful",
+      "reason": "多次观察的结果能帮助判断机会大小，却不能把下一次的结果说成必然，这也适用于解读降水预报。"
+    },
+    {
+      "prerequisite": "english.check-which-outdoor-plan-an-english-forecast-changes",
+      "unlocks": "math.rainfall-forecast-scope",
+      "strength": "helpful",
+      "reason": "读英语预报时对准地点、上午或下午的时段，再根据可能性选择备用活动，能避免把别处预报套在这里。"
     }
   ],
   "questions": [
@@ -847050,6 +847890,606 @@
       "correct": 2,
       "hint": "先比较4×4×6和4×6×6，再计算符合条件的表面积。",
       "feedback": "两种体积是96和144立方厘米，选4、6、6厘米。表面积是2×（24＋24＋36）＝168平方厘米。"
+    },
+    {
+      "id": "math.cylinder-net-join-check.q1",
+      "topic": "math.cylinder-net-join-check",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一条长19.84厘米的纸沿长边围一圈，接头重叠1厘米。按π取3.14，配套的底面圆片直径应是多少？",
+      "options": [
+        "3厘米",
+        "6厘米",
+        "6.32厘米"
+      ],
+      "correct": 1,
+      "hint": "实际绕一圈只用了纸条长的一部分。",
+      "feedback": "实际周长19.84－1＝18.84厘米，直径18.84÷3.14＝6厘米。"
+    },
+    {
+      "id": "math.cylinder-net-join-check.q2",
+      "topic": "math.cylinder-net-join-check",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "圆纸罐底面直径8厘米。现有一张27厘米长的侧面纸，沿长边围一圈，接头必须恰好重叠1.5厘米。按π取3.14，纸的长度应怎样调整？",
+      "options": [
+        "剪短1.88厘米",
+        "接长0.38厘米",
+        "剪短0.38厘米"
+      ],
+      "correct": 2,
+      "hint": "先求整圈长度，再加规定的接头长度。",
+      "feedback": "需要8×3.14＋1.5＝26.62厘米，27－26.62＝0.38厘米，应剪短这部分。"
+    },
+    {
+      "id": "math.half-cylinder-roof-ends.q1",
+      "topic": "math.half-cylinder-roof-ends",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "半圆柱形棚长6米，横截面直径4米。只盖弧形顶面，两端不封，不计接缝。π取3.14，需要多少平方米材料？",
+      "options": [
+        "75.36平方米",
+        "61.68平方米",
+        "37.68平方米"
+      ],
+      "correct": 2,
+      "hint": "拱顶展开的宽是一段半圆弧的长。",
+      "feedback": "半圆弧长4×3.14÷2＝6.28米，拱顶面积6.28×6＝37.68平方米。"
+    },
+    {
+      "id": "math.half-cylinder-roof-ends.q2",
+      "topic": "math.half-cylinder-roof-ends",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "半圆柱形棚长5米，横截面半径2米。两端都封，连同弧形顶面一起盖，不计地面及接缝。π取3.14，共需多少平方米？",
+      "options": [
+        "43.96平方米",
+        "31.4平方米",
+        "56.52平方米"
+      ],
+      "correct": 0,
+      "hint": "两端合起来是几个半径2米的圆？",
+      "feedback": "顶面为3.14×2×5＝31.4平方米，两端合计3.14×2×2＝12.56平方米，共43.96平方米。"
+    },
+    {
+      "id": "math.hollow-cylinder-wall-volume.q1",
+      "topic": "math.hollow-cylinder-wall-volume",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一根两端敞开的直管外直径10厘米，壁厚1厘米，长10厘米。π取3.14，管壁所用材料体积是多少？",
+      "options": [
+        "282.6立方厘米",
+        "31.4立方厘米",
+        "502.4立方厘米"
+      ],
+      "correct": 0,
+      "hint": "外半径为5厘米，内半径还要小1厘米。",
+      "feedback": "圆环面积3.14×（5×5－4×4）＝28.26平方厘米，乘10得282.6立方厘米。"
+    },
+    {
+      "id": "math.hollow-cylinder-wall-volume.q2",
+      "topic": "math.hollow-cylinder-wall-volume",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一段直管外径8厘米、壁厚1厘米，长度20厘米。有人把内径写成7厘米。按π取3.14，正确的内径和管壁体积是哪组？",
+      "options": [
+        "7厘米，235.5立方厘米",
+        "6厘米，439.6立方厘米",
+        "6厘米，565.2立方厘米"
+      ],
+      "correct": 1,
+      "hint": "从管的一边穿过圆心到另一边，会经过几层壁？",
+      "feedback": "内径8－2＝6厘米。外、内半径分别为4、3厘米，管壁体积3.14×（16－9）×20＝439.6立方厘米。565.2立方厘米是空腔体积。"
+    },
+    {
+      "id": "math.cylinder-share-comparison.q1",
+      "topic": "math.cylinder-share-comparison",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "圆柱形水桶内底面积30平方分米，水深4分米，平均给6组浇花。每组有多少升水？",
+      "options": [
+        "5升",
+        "120升",
+        "20升"
+      ],
+      "correct": 2,
+      "hint": "先算桶中共有多少立方分米的水。",
+      "feedback": "30×4＝120立方分米，即120升。每组分120÷6＝20升。"
+    },
+    {
+      "id": "math.cylinder-share-comparison.q2",
+      "topic": "math.cylinder-share-comparison",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲箱内长6分米、宽5分米，水深4分米，平均分给6组。乙圆柱桶内底面积24平方分米，水深6分米，平均分给8组。每组得到的水量谁多？",
+      "options": [
+        "乙每组多24升",
+        "甲每组多2升",
+        "乙每组多2升"
+      ],
+      "correct": 1,
+      "hint": "比较的对象是每一组分到的水量。",
+      "feedback": "甲每组6×5×4÷6＝20升，乙每组24×6÷8＝18升。乙的总水量较多，甲每组却多2升。"
+    },
+    {
+      "id": "math.rotating-triangle-volume.q1",
+      "topic": "math.rotating-triangle-volume",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "直角三角形的两条直角边长3厘米和4厘米，绕4厘米的直角边所在直线旋转一周。π取3.14，圆锥体积是多少？",
+      "options": [
+        "37.68立方厘米",
+        "50.24立方厘米",
+        "113.04立方厘米"
+      ],
+      "correct": 0,
+      "hint": "高为4厘米，半径为3厘米。",
+      "feedback": "圆锥体积3.14×3×3×4÷3＝37.68立方厘米。"
+    },
+    {
+      "id": "math.rotating-triangle-volume.q2",
+      "topic": "math.rotating-triangle-volume",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "同一直角三角形的直角边长3厘米和6厘米。甲绕3厘米的直角边转一周，乙绕6厘米的直角边转一周。两圆锥的体积怎样比较？",
+      "options": [
+        "乙是甲的2倍",
+        "两者相等",
+        "甲是乙的2倍"
+      ],
+      "correct": 2,
+      "hint": "比较半径×半径×高，两个式子中的π和除以3都相同。",
+      "feedback": "甲的半径6、高3，乙的半径3、高6。6×6×3＝108，3×3×6＝54，所以甲的体积是乙的2倍。"
+    },
+    {
+      "id": "math.cone-cup-batch.q1",
+      "topic": "math.cone-cup-batch",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "圆锥杯的杯口内直径6厘米，内部垂直深度10厘米。π取3.14，每杯最多能盛多少毫升？",
+      "options": [
+        "282.6毫升",
+        "94.2毫升",
+        "31.4毫升"
+      ],
+      "correct": 1,
+      "hint": "1立方厘米等于1毫升，记得求的是圆锥容量。",
+      "feedback": "内半径6÷2＝3厘米，容量3.14×3×3×10÷3＝94.2立方厘米，即94.2毫升。"
+    },
+    {
+      "id": "math.cone-cup-batch.q2",
+      "topic": "math.cone-cup-batch",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一壶有330毫升水。每只杯子的内腔是底面积24平方厘米、高9厘米的圆锥。不洒出，最多能倒满几杯，还剩多少水？",
+      "options": [
+        "4杯，42毫升",
+        "5杯，0毫升",
+        "1杯，114毫升"
+      ],
+      "correct": 0,
+      "hint": "先求每杯的毫升数，再检验多倒一杯够不够。",
+      "feedback": "一杯24×9÷3＝72毫升。4杯用288毫升，5杯要360毫升，所以可倒满4杯，余330－288＝42毫升。"
+    },
+    {
+      "id": "math.common-water-mix-compare.q1",
+      "topic": "math.common-water-mix-compare",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "甲杯用6克糖和30克水，乙杯用9克糖和45克水。按各自的配比改用90克水，各要多少克糖？",
+      "options": [
+        "甲18克，乙27克",
+        "甲12克，乙18克",
+        "两杯都要18克"
+      ],
+      "correct": 2,
+      "hint": "甲的水量变成3倍，乙的水量变成几倍？",
+      "feedback": "甲用6×3＝18克，乙用9×2＝18克。按同样的水量比较，两杯的配比一致。"
+    },
+    {
+      "id": "math.common-water-mix-compare.q2",
+      "topic": "math.common-water-mix-compare",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲杯由8克糖和32克水配成。乙杯糖水共60克，其中糖12克。两杯只含同一种糖和水，哪杯糖与水的比值大？",
+      "options": [
+        "一样大",
+        "甲杯",
+        "乙杯"
+      ],
+      "correct": 0,
+      "hint": "先从乙杯糖水总质量中扣除糖的质量。",
+      "feedback": "乙杯水量60－12＝48克。甲的糖与水是8∶32，乙是12∶48，都能化成1∶4。"
+    },
+    {
+      "id": "math.reserve-then-ratio.q1",
+      "topic": "math.reserve-then-ratio",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "60张绘画纸中先留10张给全班合作，剩下的按甲乙两组人数比2∶3分。甲组得几张？",
+      "options": [
+        "24张",
+        "20张",
+        "30张"
+      ],
+      "correct": 1,
+      "hint": "先从60张中扣除不参加分配的纸。",
+      "feedback": "50张分成5份，每份10张，甲组得2份，共20张。"
+    },
+    {
+      "id": "math.reserve-then-ratio.q2",
+      "topic": "math.reserve-then-ratio",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一批90株花苗先留一部分布置校门，其余按人数比3∶5分给两班。第一班拿到30株。校门留了几株？",
+      "options": [
+        "40株",
+        "60株",
+        "10株"
+      ],
+      "correct": 2,
+      "hint": "30株对应3份，求出两班合计的8份。",
+      "feedback": "每份30÷3＝10株，两班合计10×8＝80株，校门留90－80＝10株。"
+    },
+    {
+      "id": "math.crop-to-aspect-ratio.q1",
+      "topic": "math.crop-to-aspect-ratio",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "原图长宽比为3∶2。一张长24厘米、宽18厘米的画纸要保留长边尺寸，只缩短宽边。应把宽裁成多少厘米？",
+      "options": [
+        "16厘米",
+        "12厘米",
+        "18厘米"
+      ],
+      "correct": 0,
+      "hint": "24厘米对应3份。",
+      "feedback": "每份24÷3＝8厘米，宽为8×2＝16厘米，未超过原宽。"
+    },
+    {
+      "id": "math.crop-to-aspect-ratio.q2",
+      "topic": "math.crop-to-aspect-ratio",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "长32厘米、宽18厘米的照片要裁成长宽比4∶3，保持宽18厘米不变，沿长的方向左右各裁去相同宽度。每侧裁去多少厘米？",
+      "options": [
+        "8厘米",
+        "4厘米",
+        "2厘米"
+      ],
+      "correct": 1,
+      "hint": "先求裁后总长，左右两侧平分减少的长度。",
+      "feedback": "目标长18÷3×4＝24厘米，长共减少8厘米，左右各裁4厘米。"
+    },
+    {
+      "id": "math.compare-two-map-scales.q1",
+      "topic": "math.compare-two-map-scales",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "甲图比例尺1∶10000，甲路长4厘米。乙图比例尺1∶20000，乙路长3厘米。实地哪条路更长，长多少米？",
+      "options": [
+        "甲路长100米",
+        "乙路长200米",
+        "乙路长20米"
+      ],
+      "correct": 1,
+      "hint": "甲图1厘米代表100米，乙图呢？",
+      "feedback": "甲路实际400米，乙路实际600米。乙图上的线段较短，实地却长200米。"
+    },
+    {
+      "id": "math.compare-two-map-scales.q2",
+      "topic": "math.compare-two-map-scales",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一条步道在甲图上长6厘米，图例注明每2厘米代表300米。乙图比例尺为1∶30000，同一条步道应画多长？",
+      "options": [
+        "3厘米",
+        "6厘米",
+        "9厘米"
+      ],
+      "correct": 0,
+      "hint": "先按甲图求实长，再看乙图每厘米代表几米。",
+      "feedback": "在甲图上6厘米是3段，实长900米。乙图1厘米代表300米，所以画900÷300＝3厘米。"
+    },
+    {
+      "id": "math.odometer-direct-proportion.q1",
+      "topic": "math.odometer-direct-proportion",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "车出发时里程表显示320千米，1小时后显示380千米，2小时后显示440千米。本次路程与经过时间的两组比值是多少？",
+      "options": [
+        "每小时380千米和220千米",
+        "每小时60千米和120千米",
+        "都是每小时60千米"
+      ],
+      "correct": 2,
+      "hint": "先分别减去出发时的320千米。",
+      "feedback": "本次路程分别为60和120千米，60÷1与120÷2都等于60。"
+    },
+    {
+      "id": "math.odometer-direct-proportion.q2",
+      "topic": "math.odometer-direct-proportion",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一辆车全程匀速。出发时里程表显示150千米，2小时后显示240千米。若3小时后有人登记为360千米，应改成多少千米？",
+      "options": [
+        "135千米",
+        "285千米",
+        "360千米"
+      ],
+      "correct": 1,
+      "hint": "用本次前两小时的路程求速度。最后别忘记填里程表示数。",
+      "feedback": "每小时走（240－150）÷2＝45千米，3小时走135千米，表上应是150＋135＝285千米。"
+    },
+    {
+      "id": "math.regroup-after-duty-change.q1",
+      "topic": "math.regroup-after-duty-change",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "原有3行同学，每行12人。4人去发器材，其余同学平均排成4行。现在每行几人？",
+      "options": [
+        "8人",
+        "9人",
+        "10人"
+      ],
+      "correct": 0,
+      "hint": "先求还需要排队的人数。",
+      "feedback": "原来3×12＝36人，离队4人后剩32人，32÷4＝8人。"
+    },
+    {
+      "id": "math.regroup-after-duty-change.q2",
+      "topic": "math.regroup-after-duty-change",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "原有5行，每行8人。另有4人加入，随后有2人去做记录。有人建议改排6行，每行7人。哪项判断正确？",
+      "options": [
+        "少2人",
+        "多2人",
+        "正好排完"
+      ],
+      "correct": 2,
+      "hint": "分别算出现在排队的人数与建议排法容纳的人数。",
+      "feedback": "现在有5×8＋4－2＝42人，6×7＝42人，建议可行。"
+    },
+    {
+      "id": "math.overlap-as-ratio-unit.q1",
+      "topic": "math.overlap-as-ratio-unit",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "两张纸的重叠部分占甲纸的1/4、乙纸的1/3。把重叠部分看成1份，两张纸合起来盖住桌面的面积有几份？",
+      "options": [
+        "7份",
+        "6份",
+        "5份"
+      ],
+      "correct": 1,
+      "hint": "先找甲和乙各有几份，再检查同一块算了几次。",
+      "feedback": "甲纸4份，乙纸3份，其中1份重合，所以桌面被盖住4＋3－1＝6份。"
+    },
+    {
+      "id": "math.overlap-as-ratio-unit.q2",
+      "topic": "math.overlap-as-ratio-unit",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两张长方形卡片重叠放在桌上，共盖住80平方厘米。重叠部分占甲的1/5、乙的1/4。甲卡片面积是多少？",
+      "options": [
+        "40平方厘米",
+        "45平方厘米",
+        "50平方厘米"
+      ],
+      "correct": 2,
+      "hint": "甲5份，乙4份，覆盖面积相当于几份？",
+      "feedback": "80平方厘米对应5＋4－1＝8份，每份10平方厘米。甲有5份，面积50平方厘米。"
+    },
+    {
+      "id": "math.campus-map-reference-switch.q1",
+      "topic": "math.campus-map-reference-switch",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "校门、旗杆、礼堂在同一条南北直线上。旗杆在校门北面20米，礼堂在校门北面65米。以旗杆为起点，图上1厘米代表10米，礼堂应标在哪里？",
+      "options": [
+        "向北6.5厘米",
+        "向北8.5厘米",
+        "向北4.5厘米"
+      ],
+      "correct": 2,
+      "hint": "两次实测都从同一校门向北量。",
+      "feedback": "礼堂比旗杆更靠北65－20＝45米，从旗杆向北画45÷10＝4.5厘米。"
+    },
+    {
+      "id": "math.campus-map-reference-switch.q2",
+      "topic": "math.campus-map-reference-switch",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "从校门沿同一条直路向东量，阅览室在30米处，旗杆在75米处。校园图比例尺1∶500，图稿把阅览室标在旗杆以东6厘米。应改成什么位置？",
+      "options": [
+        "旗杆以西9厘米",
+        "旗杆以东9厘米",
+        "旗杆以西6厘米"
+      ],
+      "correct": 0,
+      "hint": "先按距离确定谁在西边，再换算图上长度。",
+      "feedback": "阅览室在旗杆西边，距离75－30＝45米。图上1厘米表示5米，应从旗杆向西量9厘米。"
+    },
+    {
+      "id": "math.width-ratio-rounding.q1",
+      "topic": "math.width-ratio-rounding",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "长方形卡片较短的边是21厘米，较长的边是34厘米。用短边除以长边，结果保留三位小数是多少？",
+      "options": [
+        "0.618",
+        "0.617",
+        "1.619"
+      ],
+      "correct": 0,
+      "hint": "先确认除法的顺序，再看商的第四位小数。",
+      "feedback": "21÷34＝0.617647…，第四位是6，第三位进一，得到0.618。"
+    },
+    {
+      "id": "math.width-ratio-rounding.q2",
+      "topic": "math.width-ratio-rounding",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两块板宽与长的比值分别是0.6178和0.6182。记录表只保留三位小数。哪项描述准确？",
+      "options": [
+        "记录不同，原比值相同",
+        "都记为0.618，原比值不同",
+        "都记为0.618，所以原比值相同"
+      ],
+      "correct": 1,
+      "hint": "把两个数分别舍入，再回看原记录。",
+      "feedback": "0.6178向上取到0.618，0.6182舍去末位也得0.618，原比值相差0.0004。"
+    },
+    {
+      "id": "math.signed-route-missing-leg.q1",
+      "topic": "math.signed-route-missing-leg",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "直线上向东为正，每格1米。从标着＋3米的位置沿直线走到－2米的位置，中途不折返。走了怎样的一段？",
+      "options": [
+        "向西2米",
+        "向西5米",
+        "向东5米"
+      ],
+      "correct": 1,
+      "hint": "先走到0点，再走到0点西边。",
+      "feedback": "从东侧3米处向西走3米到0点，再向西走2米，共向西5米。"
+    },
+    {
+      "id": "math.signed-route-missing-leg.q2",
+      "topic": "math.signed-route-missing-leg",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "以小桥为0，向东为正。小安从－4米处向东走了一段，再向西走2米，最后在＋3米处。第一段向东走了多远？",
+      "options": [
+        "9米",
+        "7米",
+        "5米"
+      ],
+      "correct": 0,
+      "hint": "先从最后的位置倒着找向西走2米之前的位置。",
+      "feedback": "向西走前在＋5米处。从桥西4米到桥东5米，向东走4＋5＝9米。"
+    },
+    {
+      "id": "math.variable-purchase-swap.q1",
+      "topic": "math.variable-purchase-swap",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "排球每个a元，足球每个b元。原买6个排球和3个足球，现把其中2个排球改成足球。新的总价用哪个式子表示？",
+      "options": [
+        "6a＋3b",
+        "8a＋b",
+        "4a＋5b"
+      ],
+      "correct": 2,
+      "hint": "分别写下换购后的排球和足球个数。",
+      "feedback": "排球6－2＝4个，足球3＋2＝5个，所以总价是4a＋5b元。"
+    },
+    {
+      "id": "math.variable-purchase-swap.q2",
+      "topic": "math.variable-purchase-swap",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "原计划买5本画册和4本练习本，单价分别为a元和b元。把其中3本画册换成练习本。若a＝12，b＝7，新清单比原来怎样变化？",
+      "options": [
+        "少付15元",
+        "多付15元",
+        "少付5元"
+      ],
+      "correct": 0,
+      "hint": "新清单为2a＋7b。比较两次总价，或想每换一本省多少。",
+      "feedback": "原价5×12＋4×7＝88元，新价2×12＋7×7＝73元，少付15元。"
+    },
+    {
+      "id": "math.isosceles-cut-rectangle-ratio.q1",
+      "topic": "math.isosceles-cut-rectangle-ratio",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "等腰三角形底长18厘米，底边上的高为7厘米。沿这条高剪开，把两个直角三角形沿斜边拼成长方形。长方形相邻两边长多少？",
+      "options": [
+        "9厘米和7厘米",
+        "18厘米和7厘米",
+        "9厘米和3.5厘米"
+      ],
+      "correct": 0,
+      "hint": "这条高把底边分成了怎样的两段？",
+      "feedback": "底边分成18÷2＝9厘米的两段，高仍为7厘米，拼成长方形的边是9厘米与7厘米。"
+    },
+    {
+      "id": "math.isosceles-cut-rectangle-ratio.q2",
+      "topic": "math.isosceles-cut-rectangle-ratio",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "等腰三角形底和底边上的高之比为10∶3。沿高剪开，所得两块沿斜边拼成长方形，周长为48厘米。面积是多少？",
+      "options": [
+        "270平方厘米",
+        "135平方厘米",
+        "120平方厘米"
+      ],
+      "correct": 1,
+      "hint": "长方形相邻两边之比为5∶3，它们的和是周长的一半。",
+      "feedback": "相邻两边的和为24厘米，每份24÷（5＋3）＝3厘米。两边为15厘米和9厘米，面积135平方厘米。"
+    },
+    {
+      "id": "math.chart-purpose-change.q1",
+      "topic": "math.chart-purpose-change",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "三年中每年新购故事书和科普书的本数依次为（30，20）、（25，35）、（40，30）。只想看两类合计本数逐年怎样变化，怎样整理和画图？",
+      "options": [
+        "用30、25、40画一条折线",
+        "用50、60、70画一条折线",
+        "用三年的故事书合计画一个扇形"
+      ],
+      "correct": 1,
+      "hint": "每个年份要合并哪两个数？",
+      "feedback": "各年两类分别合计50、60、70本，按年份依次描点连线就能显示合计变化。"
+    },
+    {
+      "id": "math.chart-purpose-change.q2",
+      "topic": "math.chart-purpose-change",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "上年故事书、科普书各购50本、30本，今年各购60本、40本。原图是两年购书总数折线图。现改问“今年两类书各占今年总数的多少”，用哪种新图合适？",
+      "options": [
+        "按80和100画两根总数直条",
+        "把两年共180本作为今年扇形图的整体",
+        "按60%和40%画扇形图"
+      ],
+      "correct": 2,
+      "hint": "问题限定哪个年份？要比较变化还是组成？",
+      "feedback": "只取今年的60本和40本，共100本，分别占60%和40%。用一个圆表示今年总数即可画出组成。"
+    },
+    {
+      "id": "math.rainfall-forecast-scope.q1",
+      "topic": "math.rainfall-forecast-scope",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "气象台预报本镇明天上午的降水概率为80%。哪句话符合预报？",
+      "options": [
+        "下雨的可能性较大，也可能不下",
+        "一定下雨",
+        "上午有80%的时间在下雨"
+      ],
+      "correct": 0,
+      "hint": "预报说的是发生降水的可能性。",
+      "feedback": "80%表示出现降水的可能性较大，并没有保证一定发生，也没有给出持续时间。"
+    },
+    {
+      "id": "math.rainfall-forecast-scope.q2",
+      "topic": "math.rainfall-forecast-scope",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "同一地点今天有两个4小时的预报时段。上午降水概率25%，下午75%。只看这两条预报，能作出什么判断？",
+      "options": [
+        "上午必下1小时，下午必下3小时",
+        "上午一定不下，下午一定下",
+        "下午出现降水的可能性更大"
+      ],
+      "correct": 2,
+      "hint": "两个时段相同长度，比较预报的可能性即可。",
+      "feedback": "75%比25%大，下午降水的可能性更大。不能由此断定下雨时长或具体结果。"
     }
   ]
 }

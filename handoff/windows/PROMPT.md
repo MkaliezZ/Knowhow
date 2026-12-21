@@ -1,6 +1,6 @@
 # 复制给 Windows Codex
 
-> 当前接手请先读 [R700 开发交接](../R700/README.md)、[最新进度](../R700/state.json)、[R699 开发交接](../R699/README.md)、[R698 开发交接](../R698/README.md)、[R697 开发交接](../R697/README.md)、[R696 开发交接](../R696/README.md)、[R695 开发交接](../R695/README.md)、[R694 开发交接](../R694/README.md)、[R693 开发交接](../R693/README.md)、[R692 开发交接](../R692/README.md)、[R691 开发交接](../R691/README.md)、[R691 进度](../R691/state.json)、[R690 开发交接](../R690/README.md)、[R689 开发交接](../R689/README.md)、[六下英语待核清单](../R689/pep-check/README.md)、[R688 开发交接](../R688/README.md)、[428 组教材题课标核对](../R688/alignment.json)、[数学与英语原页及课标对照](../R688/pages.json)、[进度清单](../R688/state.json) 和 [R686 高中生物学、地理与图册](../R686/README.md)。继续核查其余学科。下文早期批次的范围和本目录 state.json 保留为历史记录。
+> 当前接手请先读 [R701 开发交接](../R701/README.md)、[最新进度](../R701/state.json)、[R700 开发交接](../R700/README.md)、[R699 开发交接](../R699/README.md)、[R698 开发交接](../R698/README.md)、[R697 开发交接](../R697/README.md)、[R696 开发交接](../R696/README.md)、[R695 开发交接](../R695/README.md)、[R694 开发交接](../R694/README.md)、[R693 开发交接](../R693/README.md)、[R692 开发交接](../R692/README.md)、[R691 开发交接](../R691/README.md)、[R691 进度](../R691/state.json)、[R690 开发交接](../R690/README.md)、[R689 开发交接](../R689/README.md)、[六下英语待核清单](../R689/pep-check/README.md)、[R688 开发交接](../R688/README.md)、[428 组教材题课标核对](../R688/alignment.json)、[数学与英语原页及课标对照](../R688/pages.json)、[进度清单](../R688/state.json) 和 [R686 高中生物学、地理与图册](../R686/README.md)。继续核查其余学科。下文早期批次的范围和本目录 state.json 保留为历史记录。
 
 
 R420 交付限九科，其他学科暂缓。先核对当前分支的覆盖表与测试结果。以下按批次记录既有工作。
@@ -99,7 +99,7 @@ R420 交付限九科，其他学科暂缓。先核对当前分支的覆盖表与
 
 在仓库根目录运行 `.\target\release\jenny-knowledge.exe coverage --by-volume 英语`，可逐个版本和册次查看仍缺本册题组的知识点 ID。替换学科名即可核对其他科目。更新逐科统计后运行 `python tests/check_coverage_tables.py target/release/jenny-knowledge.exe`，核对 23 个领域的总表、17 科按册统计的缺口，以及语数英各学段的知识点、诊断题和直接关联课标的点数。 [各版本和分册还缺哪些题组](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
-九门优先学科已登记的 26,477 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 90 个缺口。其余八门普通学科的 2,505 个在库点中，2,505 个已有同页题组。其中艺术 609 个已配对，科学 711 个已配对，信息科技 371 个已配对，体育与健康 510 个已配对。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
+九门优先学科已登记的 26,517 个知识点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 90 个缺口。其余八门普通学科的 2,505 个在库点中，2,505 个已有同页题组。其中艺术 609 个已配对，科学 711 个已配对，信息科技 371 个已配对，体育与健康 510 个已配对。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#下一批教材与课标资料)
 
 英语、物理、生物、道德与法治增加 433 个选练入口。英语读职业对话，区分同伴的猜测和本人想做的工作。物理比较光和声音的传播条件，判断哪种信号可以穿过真空。生物学从投篮动作出发，解释氧怎样到达正在运动的肌肉。道德与法治改写一则虚构的保护故事，判断哪些做法值得介绍、哪些个人信息应当隐去。新增 405 个知识点、866 道诊断题和 810 条图谱关系，其中 405 条跨学科。 [闽教版英语六年级下册（三年级起点）](../../content/textbooks/english-fujian-six-lower-page-practice.md) · [教科版物理八年级上册](../../content/textbooks/physics-jiaoke-eight-upper-page-practice.md) · [北师大版生物学七年级下册](../../content/textbooks/biology-bnu-seven-lower-page-practice.md) · [统编版道德与法治六年级下册（五四学制）](../../content/textbooks/civics-five-four-six-lower-page-guide.md)
 

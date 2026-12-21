@@ -3,6 +3,8 @@ from pathlib import Path
 import unittest
 from urllib.parse import parse_qs, urlsplit
 
+from historical_editions import historical_edition
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -34,7 +36,7 @@ class GradeSixEnglish(unittest.TestCase):
                     self.assertEqual(p[field], '六年级' + value if field == 'volume' else value)
                 t = self.topics[p['topic']]
                 self.assertEqual((t['grade'], t['band'], t['subject']), (p['grade'], '小学', p['subject']))
-                entry, = [e for e in t['editions'] if e['reference'] == p['reference']]
+                entry = historical_edition(self.topics, p)
                 self.assertEqual(parse_qs(urlsplit(entry['reader']).query)['contentId'], [p['book']])
                 self.assertEqual('五四' in entry['name'], '五•四' in p['stage'])
                 for field in ('name', 'volume', 'grade'):

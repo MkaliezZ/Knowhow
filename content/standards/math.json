@@ -8168,7 +8168,8 @@
         "math.pep5a-table-seats",
         "math.pep5a-row-rule",
         "math.bnu-five-upper-frog-count",
-        "math.bnu-six-upper-seat-count"
+        "math.bnu-six-upper-seat-count",
+        "math.variable-purchase-swap"
       ],
       "questions": [
         "math.literal-formula-express-varying-quantity.q1",
@@ -8203,7 +8204,9 @@
         "math.formula-assign-values-and-check-units.q1",
         "math.formula-assign-values-and-check-units.q3",
         "math.linear-count-schedule-offset-start.q3",
-        "math.number-pattern-consecutive-and-parity-symbols.q1"
+        "math.number-pattern-consecutive-and-parity-symbols.q1",
+        "math.variable-purchase-swap.q1",
+        "math.variable-purchase-swap.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8224,7 +8227,12 @@
         "math.bnu-six-upper-stride-ratio",
         "math.bnu-six-upper-ratio-meaning",
         "math.bnu-six-upper-rhythm-ratio",
-        "math.ratio-value-after-unit-conversion"
+        "math.ratio-value-after-unit-conversion",
+        "math.common-water-mix-compare",
+        "math.reserve-then-ratio",
+        "math.crop-to-aspect-ratio",
+        "math.overlap-as-ratio-unit",
+        "math.width-ratio-rounding"
       ],
       "questions": [
         "math.ratio-order-normalize-units-simplify.q1",
@@ -8261,7 +8269,17 @@
         "math.ratio-value-after-unit-conversion.r664.basic",
         "math.ratio-value-after-unit-conversion.r664.transfer",
         "math.ratio-batch-limiting-material-and-feasible-scale.r687.basic",
-        "math.ratio-batch-limiting-material-and-feasible-scale.r687.transfer"
+        "math.ratio-batch-limiting-material-and-feasible-scale.r687.transfer",
+        "math.common-water-mix-compare.q1",
+        "math.common-water-mix-compare.q2",
+        "math.reserve-then-ratio.q1",
+        "math.reserve-then-ratio.q2",
+        "math.crop-to-aspect-ratio.q1",
+        "math.crop-to-aspect-ratio.q2",
+        "math.overlap-as-ratio-unit.q1",
+        "math.overlap-as-ratio-unit.q2",
+        "math.width-ratio-rounding.q1",
+        "math.width-ratio-rounding.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8276,7 +8294,8 @@
         "math.direct-proportion-graph-origin-constant-slope",
         "math.linear-count-schedule-offset-start",
         "math.pep6b-power-table",
-        "math.pep6b-shadow-height"
+        "math.pep6b-shadow-height",
+        "math.odometer-direct-proportion"
       ],
       "questions": [
         "math.direct-proportion-invariant-quotient.q1",
@@ -8294,7 +8313,9 @@
         "math.pep6b-power-table.pep-six-lower-chapter-review-p47-transfer",
         "math.pep6b-shadow-height.pep-six-lower-chapter-review-p48-basic",
         "math.pep6b-shadow-height.pep-six-lower-chapter-review-p48-transfer",
-        "math.linear-count-schedule-offset-start.paired-model-7"
+        "math.linear-count-schedule-offset-start.paired-model-7",
+        "math.odometer-direct-proportion.q1",
+        "math.odometer-direct-proportion.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8348,7 +8369,8 @@
         "math.pep6a-joint-trip",
         "math.pep6a-operation-map",
         "math.compute-distance-for-decimal-hours",
-        "math.pep6a-land-factor"
+        "math.pep6a-land-factor",
+        "math.regroup-after-duty-change"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
@@ -8467,7 +8489,9 @@
         "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn.q1",
         "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn.q4",
         "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q1",
-        "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q3"
+        "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q3",
+        "math.regroup-after-duty-change.q1",
+        "math.regroup-after-duty-change.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8752,7 +8776,8 @@
         "math.bnu-five-upper-restore-height",
         "math.bnu-five-upper-half-strip",
         "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
-        "math.pep6b-shared-base"
+        "math.pep6b-shared-base",
+        "math.isosceles-cut-rectangle-ratio"
       ],
       "questions": [
         "math.parallelogram-area-cut-move-base-height.q1",
@@ -8810,7 +8835,9 @@
         "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing.r181-circle-transfer",
         "math.pep6b-shared-base.pep-six-lower-chapter-review-p89-basic",
         "math.pep6b-shared-base.pep-six-lower-chapter-review-p89-transfer",
-        "math.area-decomposition.q1"
+        "math.area-decomposition.q1",
+        "math.isosceles-cut-rectangle-ratio.q1",
+        "math.isosceles-cut-rectangle-ratio.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8923,7 +8950,13 @@
         "math.cuboid-label-band",
         "math.package-grid-layout",
         "math.added-cube-hidden-contact",
-        "math.square-face-missing-edge"
+        "math.square-face-missing-edge",
+        "math.cylinder-net-join-check",
+        "math.half-cylinder-roof-ends",
+        "math.hollow-cylinder-wall-volume",
+        "math.cylinder-share-comparison",
+        "math.rotating-triangle-volume",
+        "math.cone-cup-batch"
       ],
       "questions": [
         "math.rectangular-prism-net-opposite.q1",
@@ -9067,7 +9100,19 @@
         "math.added-cube-hidden-contact.q1",
         "math.added-cube-hidden-contact.q2",
         "math.square-face-missing-edge.q1",
-        "math.square-face-missing-edge.q2"
+        "math.square-face-missing-edge.q2",
+        "math.cylinder-net-join-check.q1",
+        "math.cylinder-net-join-check.q2",
+        "math.half-cylinder-roof-ends.q1",
+        "math.half-cylinder-roof-ends.q2",
+        "math.hollow-cylinder-wall-volume.q1",
+        "math.hollow-cylinder-wall-volume.q2",
+        "math.cylinder-share-comparison.q1",
+        "math.cylinder-share-comparison.q2",
+        "math.rotating-triangle-volume.q1",
+        "math.rotating-triangle-volume.q2",
+        "math.cone-cup-batch.q1",
+        "math.cone-cup-batch.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9238,7 +9283,8 @@
         "math.pep6a-check-scale",
         "math.bnu-six-lower-reduce-pair",
         "math.bnu-six-lower-scale-area",
-        "math.bnu-six-lower-route-sum"
+        "math.bnu-six-lower-route-sum",
+        "math.compare-two-map-scales"
       ],
       "questions": [
         "math.map-drawing-select-scale-to-fit-paper.q1",
@@ -9275,7 +9321,9 @@
         "math.bnu-six-lower-scale-area.bnu-six-lower-page-guide-p25-basic",
         "math.bnu-six-lower-scale-area.bnu-six-lower-page-guide-p25-transfer",
         "math.bnu-six-lower-route-sum.bnu-six-lower-page-guide-p27-basic",
-        "math.bnu-six-lower-route-sum.bnu-six-lower-page-guide-p27-transfer"
+        "math.bnu-six-lower-route-sum.bnu-six-lower-page-guide-p27-transfer",
+        "math.compare-two-map-scales.q1",
+        "math.compare-two-map-scales.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9423,7 +9471,8 @@
         "math.temperature-window-overlap",
         "math.daily-line-total",
         "math.line-axis-break-scale",
-        "math.line-tie-vs-overtake"
+        "math.line-tie-vs-overtake",
+        "math.chart-purpose-change"
       ],
       "questions": [
         "math.line-chart-change-rate.q1",
@@ -9454,7 +9503,9 @@
         "math.line-axis-break-scale.q1",
         "math.line-axis-break-scale.q2",
         "math.line-tie-vs-overtake.q1",
-        "math.line-tie-vs-overtake.q2"
+        "math.line-tie-vs-overtake.q2",
+        "math.chart-purpose-change.q1",
+        "math.chart-purpose-change.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9655,7 +9706,8 @@
         "math.bnu-five-upper-die-fairness",
         "math.bnu-five-upper-cap-evidence",
         "math.bnu-five-upper-draw-inference",
-        "math.spinner-split-sector"
+        "math.spinner-split-sector",
+        "math.rainfall-forecast-scope"
       ],
       "questions": [
         "math.random-likelihood-equal-items-count-not-promised.q1",
@@ -9685,7 +9737,9 @@
         "math.spinner-color-likelihood-by-total-angle.r687.transfer",
         "math.compare-a-target-chance-across-different-sized-equal-item-collections-by-using-a-common-total.q1",
         "math.spinner-split-sector.q1",
-        "math.spinner-split-sector.q2"
+        "math.spinner-split-sector.q2",
+        "math.rainfall-forecast-scope.q1",
+        "math.rainfall-forecast-scope.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9702,7 +9756,8 @@
         "math.pep6b-negative-compare",
         "math.pep6b-cold-range",
         "math.pep6b-weather-span",
-        "math.keep-the-reference-when-reading-signed-measures"
+        "math.keep-the-reference-when-reading-signed-measures",
+        "math.signed-route-missing-leg"
       ],
       "questions": [
         "math.negative-quantity-baseline-and-sign-convention.q1",
@@ -9725,7 +9780,9 @@
         "math.pep6b-weather-span.pep-six-lower-chapter-review-p73-basic",
         "math.pep6b-weather-span.pep-six-lower-chapter-review-p73-transfer",
         "math.keep-the-reference-when-reading-signed-measures.r661.basic",
-        "math.keep-the-reference-when-reading-signed-measures.r661.transfer"
+        "math.keep-the-reference-when-reading-signed-measures.r661.transfer",
+        "math.signed-route-missing-leg.q1",
+        "math.signed-route-missing-leg.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9738,7 +9795,8 @@
       "topics": [
         "math.map-drawing-select-scale-to-fit-paper",
         "math.bearing-from-reference-and-measured-distance",
-        "math.campus-map-control-points-check-consistency"
+        "math.campus-map-control-points-check-consistency",
+        "math.campus-map-reference-switch"
       ],
       "questions": [
         "math.map-drawing-select-scale-to-fit-paper.q1",
@@ -9748,10 +9806,13 @@
         "math.campus-map-control-points-check-consistency.q1",
         "math.campus-map-control-points-check-consistency.q2",
         "math.campus-map-control-points-check-consistency.q3",
-        "math.campus-map-control-points-check-consistency.q4"
+        "math.campus-map-control-points-check-consistency.q4",
+        "math.campus-map-reference-switch.q1",
+        "math.campus-map-reference-switch.q2"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
