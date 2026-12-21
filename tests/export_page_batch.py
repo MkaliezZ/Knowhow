@@ -77,7 +77,7 @@ def reviewed_pairs(pages):
         pair = [questions[q] for q in p['questions']]
         for i, question in enumerate(pair):
             if (question['topic'] != key or bool(question.get('transfer')) != bool(i)
-                    or (not web and not question.get('textbook_only'))
+                    or (not web and bool(question.get('textbook_only')) != (p.get('scope') != '普通'))
                     or question.get('preview') or question.get('audio')):
                 raise ValueError(f'Invalid or unsupported item {question["id"]}')
         label = str(span[0]) if span[0] == span[1] else f'{span[0]}–{span[1]}'
@@ -181,13 +181,57 @@ def write_companion_tasks(archive, lessons):
     table(archive, entry('teacher/九下数学关联练习参考.csv'), teacher)
 
 
+def write_review_activities(archive, lessons, pages):
+    """Pair the activity with its textbook questions, even when the general route differs."""
+    by_id = {p['activity']: p for p in pages}
+    if len(by_id) != len(pages):
+        raise ValueError('Repeated activity ID')
+    tasks = {t['id']: t for t in read(CONTENT / 'practice/grade-review-tasks.json')}
+    keys = {p[k] for p in pages for k in ('topic', 'cross', 'same')}
+    topics, reasons = {}, {}
+    for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
+        data = read(path)
+        topics.update((t['id'], t) for t in data['topics'] if t['id'] in keys)
+        for edge in data['links']:
+            a, b = edge['prerequisite'], edge['unlocks']
+            if a in keys and b in keys:
+                reasons[a, b] = edge['reason']
+    student = [['编号', '学科', '年级', '活动方式', '任务', '我的回答']]
+    teacher = [['编号', '知识点编号', '知识点', '教师准备', '参考回答', '关联学科', '关联年级',
+                '关联编号', '关联知识点', '关联理由', '同页课标条目', '同页基础题', '同页迁移题',
+                '同科编号', '同科知识点', '同科理由', '教材', '册次', '印刷页', '教材链接',
+                '原页与练习的关系', '同页课标起始页', '同页课标链接', '选练索引课标', '索引基础题', '索引迁移题']]
+    for task in lessons:
+        code = task['id']
+        p = by_id.pop(code)
+        key, peer, same = p['topic'], p['cross'], p['same']
+        source, target, prior = topics[key], topics[peer], topics[same]
+        if (task != tasks[code] or (key, peer) != (task['topic'], task['peer'])
+                or (source['subject'], source['grade']) != (p['subject'], p['grade'])
+                or (task['subject'], task['grade']) != (p['subject'], p['grade'])
+                or target['subject'] == p['subject'] or prior['subject'] != p['subject']
+                or max(target['grade'], prior['grade']) > p['grade']):
+            raise ValueError(code)
+        student.append([code, p['subject'], p['grade'], task['mode'], task['prompt'], ''])
+        teacher.append([code, key, source['title'], task['teacher'], task['model'], target['subject'],
+                        target['grade'], peer, target['title'], reasons[peer, key], p['section'],
+                        *p['questions'], same, prior['title'], reasons.get((same, key)) or reasons[key, same],
+                        p['name'], p['volume'], p['printed'], p['reference'], p['observation'],
+                        p['standard_start'], p['standard_reference'], p['route_section'], *p['route_questions']])
+    if by_id:
+        raise ValueError('Missing classroom activities')
+    table(archive, entry('student/数英关联练习.csv'), student)
+    table(archive, entry('teacher/数英关联练习参考.csv'), teacher)
+
+
 def build(directory, output):
     pages_file = directory / 'pages.json'
     unit_file = directory / 'english.json'
     unit = read(unit_file) if unit_file.is_file() else None
     # Older handoffs store a list of preparatory observations here.
     has_unit = isinstance(unit, dict) and unit.get('activities') and unit.get('pages')
-    if not pages_file.is_file() and not has_unit:
+    new_file = directory / 'new.json'
+    if not pages_file.is_file() and not has_unit and not new_file.is_file():
         raise ValueError('Expected textbook pages or an English unit')
     with output.open('xb') as stream:
         try:
@@ -198,7 +242,15 @@ def build(directory, output):
                 for path in sorted((directory / 'pep-check').glob('*')):
                     if path.name in ('README.md', 'checklist.csv'):
                         put(archive, path.relative_to(directory).as_posix(), path.read_bytes())
-                if (directory / 'lessons.json').exists():
+                if new_file.is_file():
+                    additions = read(new_file)
+                    for name in ('pep-check/SOURCE.md', 'pep-check/excluded.json'):
+                        put(archive, name, (directory / name).read_bytes())
+                    for note in sorted(directory.glob('pe-*.md')):
+                        put(archive, note.name, note.read_bytes())
+                    write_review_activities(archive, read(directory / 'lessons.json'), unit + additions)
+                    write_pairs(archive, additions + read(directory / 'others.json'))
+                elif (directory / 'lessons.json').exists():
                     for name in ('pe.md', 'it.md', 'pep-check/SOURCE.md', 'pep-check/teacher.csv',
                                  'pep-check/review.json', 'pep-check/sources.json', 'pep-check/excluded.json'):
                         put(archive, name, (directory / name).read_bytes())

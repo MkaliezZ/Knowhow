@@ -36732,7 +36732,7 @@
           "band": "初中",
           "unit": "Drama 2 The Necklace",
           "chapter": "Drama 2 · Act 1 Scene 2 · 从邀请到找借用办法",
-          "location": "印刷第 66 页 · Drama 2 · Act 1 Scene 2 · 从邀请到找借用办法",
+          "location": "印刷第 66 页 · 第一幕第二场从晚餐对话开始，下一页（第67页）接写邀请、礼服和借首饰的打算。配题另拟情境，保留事件的因果顺序。",
           "reader": "https://www.sohu.com/a/1090222739_122740674",
           "reference": "https://q9.itc.cn/q_70/images01/20261020/8c5fa84b0a9544eaa097cca51cc29010.jpeg",
           "diagnostic_questions": [
@@ -77096,6 +77096,66 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.check-alternating-line-lengths-by-pronounced-syllables",
+      "title": "根据音标核对英语诗行的音节数和长短交替",
+      "subject": "英语",
+      "grade": 9,
+      "band": "初中",
+      "unit": "Unit 5 Open to New Beginnings",
+      "section": "语言知识 · 语音与节奏",
+      "goal": "根据音标核对英语诗行的音节数和长短交替，并说明判断依据。",
+      "explanation": "先按发音数每个词的音节。一个双元音只占一个音节，重音标记也不另占音节。把每行音节数按原先次序写下来，再检查长短是否交替。",
+      "source": "en-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Unit 5 Open to New Beginnings",
+          "chapter": "Unit 5 · Reading Plus · Poem 2 · 按读音复核诗行的音节数",
+          "location": "印刷第 58 页 · Poem 2 用海风与岸的意象写追梦。第 59 页活动 2 第 9、10 项引导核对各行音节数。练习另写诗行并给出生词音标。",
+          "reference": "https://q3.itc.cn/q_70/images01/20261020/e1710a25831c467d88bdc2d2d55d0fd5.jpeg",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.check-alternating-line-lengths-by-pronounced-syllables.q1",
+            "english.check-alternating-line-lengths-by-pronounced-syllables.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.track-a-stage-prop-by-its-actual-handover",
+      "title": "按英语剧本的舞台提示追踪道具从谁手里交到谁手里",
+      "subject": "英语",
+      "grade": 9,
+      "band": "初中",
+      "unit": "Drama 2 The Necklace",
+      "section": "语言技能 · 戏剧阅读",
+      "goal": "按英语剧本的舞台提示追踪道具从谁手里交到谁手里，并说明判断依据。",
+      "explanation": "圈出舞台提示中实际发生的动作，分别标出动作的人、物品和接手的人。取出物品时，容器可能仍在原处。台词里的愿望、承诺和打算不能直接写进本场交接记录。",
+      "source": "en-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级下册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "Drama 2 The Necklace",
+          "chapter": "Drama 2 · Act 1 Scene 2（续） · 交接的道具与台词提到的物品",
+          "location": "印刷第 67 页 · 舞台提示明确有人从公文包里取出信封并交给对方。本页谈到首饰和礼服，排练时应按已写出的动作列道具。练习另编。",
+          "reference": "https://q7.itc.cn/q_70/images01/20261020/3f9d53ad64d34426bc41dc2b051b520f.jpeg",
+          "reader": "https://www.sohu.com/a/1090222739_122740674",
+          "diagnostic_questions": [
+            "english.track-a-stage-prop-by-its-actual-handover.q1",
+            "english.track-a-stage-prop-by-its-actual-handover.q2"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -84022,6 +84082,30 @@
       "unlocks": "english.weigh-a-materials-useful-service-and-environmental-cost",
       "strength": "helpful",
       "reason": "先说明具体用途下塑料制品的便利，再对照英文材料里的处理条件，判断哪些物品适合继续用。"
+    },
+    {
+      "prerequisite": "english.count-spoken-syllables-by-vowel-nuclei",
+      "unlocks": "english.check-alternating-line-lengths-by-pronounced-syllables",
+      "strength": "helpful",
+      "reason": "先在单词内按元音音核分音节，再按诗行把各词音节相加。分行、押韵与单词个数都不能替代实际读音。"
+    },
+    {
+      "prerequisite": "math.read-time-order-beyond-mean-and-variance",
+      "unlocks": "english.check-alternating-line-lengths-by-pronounced-syllables",
+      "strength": "helpful",
+      "reason": "两首小诗可以各有两个六音节行和两个八音节行，均值和方差都相同。只有按行号保留原顺序，才能看出长短是否交替。"
+    },
+    {
+      "prerequisite": "english.good-read-contrast-a-characters-spoken-claim-with-the-stage-direction",
+      "unlocks": "english.track-a-stage-prop-by-its-actual-handover",
+      "strength": "helpful",
+      "reason": "先用括号中的动作核对台词，再逐项记下每次实际交接。尤其要查清代词指向哪件物品。"
+    },
+    {
+      "prerequisite": "chinese.translate-dramatic-intention-into-performable-stage-directions",
+      "unlocks": "english.track-a-stage-prop-by-its-actual-handover",
+      "strength": "helpful",
+      "reason": "排练提示要让演员按顺序做出动作。对照英文提示写中文调度时，保留物品、交出者和接收者，不能把下一场的打算提前演出来。"
     }
   ],
   "questions": [
@@ -155897,6 +155981,66 @@
       "correct": 1,
       "hint": "看改写后句首还保留了哪一组人。",
       "feedback": "两句都保留了读旧地图很难这一评价。改写后 it 占主语位置，谁这样认为没有明说。"
+    },
+    {
+      "id": "english.check-alternating-line-lengths-by-pronounced-syllables.q1",
+      "topic": "english.check-alternating-line-lengths-by-pronounced-syllables",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "为朗读卡标出这行诗的音节数。“A quiet boat sails home.” 按 quiet /ˈkwaɪ.ət/ 读，不省音，其他词各读一个音节。这一行有几个音节？",
+      "options": [
+        "5 个，按空格分出的词计数",
+        "6 个，quiet 占两个音节",
+        "7 个，quiet 中的 /aɪ/ 算两个音节"
+      ],
+      "correct": 1,
+      "hint": "音标中的点把两个音节分开。看清 /aɪ/ 是不是一个双元音。",
+      "feedback": "A、boat、sails、home 各一个音节，quiet 读两个。合计 1＋2＋1＋1＋1＝6。双元音 /aɪ/ 不拆开计数。"
+    },
+    {
+      "id": "english.check-alternating-line-lengths-by-pronounced-syllables.q2",
+      "topic": "english.check-alternating-line-lengths-by-pronounced-syllables",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "四行诗的音节数要按 8、6、8、6 排列。前三行已经合格。末行是 “The ___ lights our way.” 这里 our 读 /ɑː/，空外每词各一音节。按所给音标，哪一项能补出所需节奏？",
+      "options": [
+        "lantern /ˈlæn.tən/",
+        "moon /muːn/",
+        "butterfly /ˈbʌt.ə.flaɪ/"
+      ],
+      "correct": 0,
+      "hint": "末行要求 6 个音节。先扣掉 The、lights、our 和 way。",
+      "feedback": "空外共 4 个音节，需补两个。lantern 有两个音节。moon 只补一个，butterfly 补三个，末行会分别变成 5 或 7 个音节。"
+    },
+    {
+      "id": "english.track-a-stage-prop-by-its-actual-handover.q1",
+      "topic": "english.track-a-stage-prop-by-its-actual-handover",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "读剧本片段。May says, “I can lend you my bike tomorrow.” [May takes a map out of her bag and hands it to Joe.] 道具员应记录本场哪次交接？",
+      "options": [
+        "May 将自行车交给 Joe",
+        "May 将包交给 Joe",
+        "May 将地图交给 Joe"
+      ],
+      "correct": 2,
+      "hint": "看 takes … out of … 取出了什么。hands it 中的 it 指这件物品。",
+      "feedback": "舞台提示写 May 从包里取出地图交给 Joe。包是容器，自行车是谈到明天才可能借的物品。"
+    },
+    {
+      "id": "english.track-a-stage-prop-by-its-actual-handover.q2",
+      "topic": "english.track-a-stage-prop-by-its-actual-handover",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "读排练记录。[Sam gives Jo a drum.] Jo says, “I will bring a bell next time.” [Jo passes the drum to Ali. Ali puts it on the bench.] 本场结束时，哪条记录便于下一场准确接戏？",
+      "options": [
+        "鼓在长凳上，铃只在台词里提过",
+        "鼓仍在 Jo 手里，铃在长凳上",
+        "鼓仍在 Ali 手里，铃交给了 Sam"
+      ],
+      "correct": 0,
+      "hint": "沿着 gives、passes 和 puts 依次更新鼓的位置，再看 next time 指哪一次。",
+      "feedback": "鼓从 Sam 传到 Jo，又到 Ali 手里，最后放到长凳上。Jo 谈到下次带铃，这段没有交铃的动作。"
     }
   ]
 }

@@ -5452,6 +5452,23 @@ mod tests {
                     .split_once(" 页")
                     .unwrap();
                 let page = page.parse::<u8>().unwrap();
+                if matches!(page, 58 | 67) {
+                    let (expected, image) = match page {
+                        58 => (
+                            "english.check-alternating-line-lengths-by-pronounced-syllables",
+                            "https://q3.itc.cn/q_70/images01/20261020/e1710a25831c467d88bdc2d2d55d0fd5.jpeg",
+                        ),
+                        67 => (
+                            "english.track-a-stage-prop-by-its-actual-handover",
+                            "https://q7.itc.cn/q_70/images01/20261020/3f9d53ad64d34426bc41dc2b051b520f.jpeg",
+                        ),
+                        _ => unreachable!(),
+                    };
+                    assert_eq!(topic.id, expected);
+                    assert_eq!(reference, image);
+                    assert_eq!(*basic, format!("{expected}.q1"));
+                    assert_eq!(*transfer, format!("{expected}.q2"));
+                }
                 let (sample_chapter, original_location) = original_grade_nine_entry(topic, scope);
                 let supplement = format!("印刷第 {page} 页，2024 年审定本公开书影。");
                 assert!(
@@ -5490,7 +5507,7 @@ mod tests {
                 }
             }
         }
-        assert!((1..=50).all(|page| pages.contains(&page)));
+        assert!((1..=64).chain(66..=73).all(|page| pages.contains(&page)));
         assert_eq!(
             drama_scenes,
             BTreeMap::from([
@@ -5502,6 +5519,7 @@ mod tests {
                 (("Drama 1", "Act 3"), 63),
                 (("Drama 2", "Act 1 Scene 1"), 66),
                 (("Drama 2", "Act 1 Scene 2"), 66),
+                (("Drama 2", "Act 1 Scene 2（续）"), 67),
                 (("Drama 2", "Act 1 Scene 3"), 68),
                 (("Drama 2", "Act 2 Scene 1"), 69),
                 (("Drama 2", "Act 2 Scene 2"), 70),
@@ -5510,7 +5528,7 @@ mod tests {
                 (("Drama 2", "Act 3 Scene 2"), 72),
             ])
         );
-        assert_eq!(printed, 135);
+        assert_eq!(printed, 137);
         assert_eq!(supplemental, 21);
         assert_eq!(
             supplemental_pages,

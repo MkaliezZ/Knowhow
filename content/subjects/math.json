@@ -231415,8 +231415,8 @@
           "grade": 8,
           "band": "初中",
           "unit": "第六章 数据的分析 · 原页研读",
-          "chapter": "平均数与方差 · 第152页 · 用月均温序列分开年温差与逐月离散程度",
-          "location": "印刷第 152 页 · 国家平台第161图。气温曲线的最高值减最低值得到温差，比较各月围绕全年均值的波动则需用到其余月份。",
+          "chapter": "平均数与方差 · 第152页 · 从日内气温变化迁移到逐月记录",
+          "location": "印刷第 152 页 · 国家平台第161图。图6-5 比较 A、B 两地一天内各时刻的气温及其平均数和方差。练习改用月均温，比较年温差与逐月离散程度。",
           "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/85ac3198-7050-441c-a614-493ea53e8d4a.t/zh-CN/1787023107022/transcode/image/161.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=85ac3198-7050-441c-a614-493ea53e8d4a&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -231445,8 +231445,8 @@
           "grade": 8,
           "band": "初中",
           "unit": "第六章 数据的分析 · 原页研读",
-          "chapter": "平均数与方差 · 第153页 · 按选拔目标区分突破高度和稳定达标",
-          "location": "印刷第 153 页 · 国家平台第162图。对同一组试跳记录，追求曾达到的最大高度与关注达标次数可能给出不同人选。",
+          "chapter": "平均数与方差 · 第153页 · 按选拔目标比较历史成绩",
+          "location": "印刷第 153 页 · 国家平台第162图。接上页的跳远选拔，比较夺冠与破纪录两个目标。练习换成跳高，按规定高度重新核对达标记录。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/85ac3198-7050-441c-a614-493ea53e8d4a.t/zh-CN/1787023107022/transcode/image/162.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=85ac3198-7050-441c-a614-493ea53e8d4a&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -231535,8 +231535,8 @@
           "grade": 8,
           "band": "初中",
           "unit": "第六章 数据的分析 · 原页研读",
-          "chapter": "平均数与方差 · 第156页 · 在幼苗均高相同时用方差辨别整齐程度",
-          "location": "印刷第 156 页 · 国家平台第165图。两批幼苗在相同生长期测量，平均高度相同时可用方差比较高度是否整齐，不能据此断定收成。",
+          "chapter": "习题6.1 · 第156页 · 从比较作物高度到比较整齐程度",
+          "location": "印刷第 156 页 · 国家平台第165图。第2题给出两组各十株作物的高度，询问哪种作物长得高一些。练习改为平均高度相同的两批幼苗，比较高度的离散程度。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/85ac3198-7050-441c-a614-493ea53e8d4a.t/zh-CN/1787023107022/transcode/image/165.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=85ac3198-7050-441c-a614-493ea53e8d4a&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -263063,6 +263063,66 @@
           "diagnostic_questions": [
             "math.reverse-a-parabolic-reflector-model-under-stated-conditions.basic",
             "math.reverse-a-parabolic-reflector-model-under-stated-conditions.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.read-time-order-beyond-mean-and-variance",
+      "title": "用时序图检查均值与方差都保留不了的先后变化",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第六章 数据的分析 · 原页研读",
+      "section": "平均数与方差",
+      "goal": "用时序图检查均值与方差都保留不了的先后变化，并说明判断依据。",
+      "explanation": "把同一组观测值重新排列，数值总和与离差平方和不变，折线的走向却可能改变。要解释变化过程，需保留每个观测值的时间。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北师大版（2022课标）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六章 数据的分析 · 原页研读",
+          "chapter": "平均数与方差 · 图6-5 · 第152页 · 变换次序后哪些信息还能保留",
+          "location": "印刷第 152 页 · 国家平台第161图。图6-5 展示两地一天内的气温变化，要求对照图形特征、平均数和方差。练习另设同一组数的不同排列。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/85ac3198-7050-441c-a614-493ea53e8d4a.t/zh-CN/1787023107022/transcode/image/161.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=85ac3198-7050-441c-a614-493ea53e8d4a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.read-time-order-beyond-mean-and-variance.q1",
+            "math.read-time-order-beyond-mean-and-variance.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.disprove-a-universal-limit-with-an-unchanged-mean",
+      "title": "构造平均数不变的反例，检验每个读数都不超过上限的说法",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第六章 数据的分析 · 原页研读",
+      "section": "平均数与方差",
+      "goal": "构造平均数不变的反例，检验每个读数都不超过上限的说法，并说明判断依据。",
+      "explanation": "平均数和记录数能确定总量。只要没有额外限制，就可以把一项增加的量从另一项扣除，保持平均数不变。要保证每项合格还需检查最大值或逐项记录。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北师大版（2022课标）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六章 数据的分析 · 原页研读",
+          "chapter": "习题6.1 · 第6题 · 第156页 · 用反例检验逐项上限",
+          "location": "印刷第 156 页 · 国家平台第165图。第6题要求判断平均水深能否保证安全。练习用离线测量记录和包装限重讨论平均数与逐项上限，数据由题目另给。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/85ac3198-7050-441c-a614-493ea53e8d4a.t/zh-CN/1787023107022/transcode/image/165.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=85ac3198-7050-441c-a614-493ea53e8d4a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.disprove-a-universal-limit-with-an-unchanged-mean.q1",
+            "math.disprove-a-universal-limit-with-an-unchanged-mean.q2"
           ]
         }
       ]
@@ -346330,6 +346390,30 @@
       "unlocks": "math.distinguish-diagonal-and-midline-mirrors",
       "strength": "helpful",
       "reason": "把折纸说明缩成一句话时仍要说清图形的条件、折痕经过哪里和哪些点应重合。省去矩形的长宽关系会把正方形的结论误用到所有矩形。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-climate-range",
+      "unlocks": "math.read-time-order-beyond-mean-and-variance",
+      "strength": "helpful",
+      "reason": "在读图比较均值和离散程度后，按时间重新连点。即使这些统计量都相同，也要单独核对上升、下降出现的先后。"
+    },
+    {
+      "prerequisite": "english.read-celsius-and-minus-sign-in-an-english-weather-record",
+      "unlocks": "math.read-time-order-beyond-mean-and-variance",
+      "strength": "helpful",
+      "reason": "从英文天气记录抄录温度时保留时刻、正负号和单位，才能把读数依次放回折线。只排序数值会丢掉升温与降温的区别。"
+    },
+    {
+      "prerequisite": "math.mean-reconstruct-total-and-missing-entry",
+      "unlocks": "math.disprove-a-universal-limit-with-an-unchanged-mean",
+      "strength": "helpful",
+      "reason": "先用记录数乘平均数确定允许的总和，再找一个超过上限的读数并调节其他项。总和不变就能检验全称判断。"
+    },
+    {
+      "prerequisite": "english.organize-a-safety-leaflet-by-condition-and-audience",
+      "unlocks": "math.disprove-a-universal-limit-with-an-unchanged-mean",
+      "strength": "helpful",
+      "reason": "读英文安全卡时先识别 every 和 if 给出的逐项要求，再检查平均值能否证明所有位置都满足相应条件。"
     }
   ],
   "questions": [
@@ -841074,6 +841158,66 @@
       "correct": 0,
       "hint": "转动时固定边长度不变，留意与它垂直的另一条边的投影长度。",
       "feedback": "平放时投影与原板全等。倾斜 40° 时另一条边的投影缩短但仍有长度，面积变小且大于零。直立时投影只剩一条线段，面积为零。"
+    },
+    {
+      "id": "math.read-time-order-beyond-mean-and-variance.q1",
+      "topic": "math.read-time-order-beyond-mean-and-variance",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "四次等间隔气温观测，甲地依次为 16、18、20、22 ℃，乙地依次为 22、20、18、16 ℃。用全部四次读数计算。下面哪一项成立？",
+      "options": [
+        "同均值、同方差，甲逐次升高而乙逐次降低",
+        "同均值，乙的方差更大，因为乙连续降温",
+        "同方差，甲的均值更大，因为末次更高"
+      ],
+      "correct": 0,
+      "hint": "将两地全部读数分别从小到大排列，再看原来的时间顺序。",
+      "feedback": "两组均值都为 19 ℃，方差均为 (9＋1＋1＋9)÷4＝5 ℃²。离差平方和与次序无关，但原记录反映的升降方向相反。"
+    },
+    {
+      "id": "math.read-time-order-beyond-mean-and-variance.q2",
+      "topic": "math.read-time-order-beyond-mean-and-variance",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一条生产线连续四次测到的长度为 8、12、8、12 毫米。表格软件只留下均值 10 毫米、方差 4 平方毫米。要说明光凭这两项不能还原“长短交替”，哪份按时间记录的数据能作反例？",
+      "options": [
+        "10、10、10、10",
+        "7、7、13、13",
+        "8、8、12、12"
+      ],
+      "correct": 2,
+      "hint": "要保留两个统计量，同时破坏交替出现的次序。",
+      "feedback": "8、8、12、12 的均值也是 10，四个离差的平方都为 4，却是先两个短值再两个长值。其余两项的方差分别为 0 和 9。"
+    },
+    {
+      "id": "math.disprove-a-universal-limit-with-an-unchanged-mean.q1",
+      "topic": "math.disprove-a-universal-limit-with-an-unchanged-mean",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "水池模型的三个测点平均深度是 12 cm。有人断定这三个点都不深于 15 cm。哪组模拟读数既符合平均值又能反驳这句话？",
+      "options": [
+        "10、12、14 cm",
+        "8、11、17 cm",
+        "8、13、18 cm"
+      ],
+      "correct": 1,
+      "hint": "先检查总和是否为 36，再找大于 15 的读数。",
+      "feedback": "8＋11＋17＝36，其中 17＞15。第一组未超限，第三组平均值是 13 cm。真实水域安全不能只凭平均水深判断。"
+    },
+    {
+      "id": "math.disprove-a-universal-limit-with-an-unchanged-mean.q2",
+      "topic": "math.disprove-a-universal-limit-with-an-unchanged-mean",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "包装机连续装四袋，平均每袋 500 g。验收卡写着“Check every bag. Set it aside if it is over 505 g.” 只凭平均数，该怎样报告？",
+      "options": [
+        "可全部放行，因为平均数比上限低 5 g",
+        "至少一袋要另放，因为均值不能保证全部合格",
+        "还要查看单袋记录，四袋可能全合格也可能有超限"
+      ],
+      "correct": 2,
+      "hint": "比较四袋各 500 g 和从一袋移 6 g 到另一袋。",
+      "feedback": "四袋各 500 g 时都不超限。494、500、500、506 g 的总和也为 2,000 g，最后一袋却要另放。不能从平均数断定哪种情况发生。"
     }
   ]
 }
