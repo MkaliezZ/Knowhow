@@ -2,6 +2,10 @@
 
 [简体中文](README.md) · English
 
+> **R715 · Grades 1–9 Math and English** · [Latest release](https://github.com/MkaliezZ/Knowhow/releases/latest)
+>
+> [Download worksheets with offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9-offline.zip) · [Download worksheets with online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9.zip) · [Teacher supplement](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-handoff.zip) · [SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R715/SHA256SUMS.txt)
+
 Knowhow links K–12 topics to textbook references and diagnostic questions. Teachers can choose a grade and volume, check basic understanding, then use transfer questions to see how learners apply an idea in a new setting.
 
 ## Run locally

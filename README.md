@@ -2,6 +2,10 @@
 
 简体中文 · [English](README.en.md)
 
+> **R715 · 一至九年级数学与英语**　[最新 Release](https://github.com/MkaliezZ/Knowhow/releases/latest)
+>
+> [下载完整题包（含离线录音）](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9-offline.zip) · [下载完整题包（在线录音）](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9.zip) · [教师补充包](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-handoff.zip) · [SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R715/SHA256SUMS.txt)
+
 Knowhow 把中小学知识点、教材页码和诊断题连成一张图。教师可以按年级和册次选题，用基础题检查理解，再用迁移题观察学生能否把方法用到新情境。
 
 ## 本地运行
