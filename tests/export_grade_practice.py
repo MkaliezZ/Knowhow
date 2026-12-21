@@ -118,7 +118,7 @@ def curriculum_guide(subject, standards, entries, activities):
         yield [key, title, kind, section, *entries[subject, section], basic, transfer, observation]
 
 
-def page_pair(topic, questions, row, evidence=None, preferred=None):
+def page_pair(topic, questions, row, evidence=None, preferred=None, reviewed=None):
     """Choose both modes from one placement. Never borrow a later grade's exercise."""
     grade = topic['grade']
     included = set(row[6:8] + row[11:13])
@@ -139,13 +139,19 @@ def page_pair(topic, questions, row, evidence=None, preferred=None):
         for basic, transfer in product(modes[False], modes[True]):
             ids = [basic, transfer]
             linked = evidence is not None and shared_rows(evidence, basic, transfer)
+            # Prefer a separately reviewed exercise to reusing the ordinary pair.
+            # It must still pass the grade, source and shared-outcome ranking.
+            selected = reviewed and entry.get('reference') == reviewed['reference'] and ids == reviewed['questions']
             rank = (kind != '教材', grade - level, kind == '补充资料', not linked,
-                    len(set(ids) - included), ids != row[6:8], ids != row[11:13],
+                    bool(reviewed and not selected), len(set(ids) - included), ids != row[6:8], ids != row[11:13],
                     bool(preferred and entry.get('reference') != preferred))
             candidates.append((rank, entry, ids))
     if not candidates:
         raise ValueError(f"No page pair at or below Grade {grade}: {topic['id']}")
     _, entry, ids = min(candidates, key=lambda item: item[0])
+    if reviewed and (entry.get('reference') != reviewed['reference'] or ids != reviewed['questions']
+                     or not shared_rows(evidence, *ids)):
+        raise ValueError(f"Invalid reviewed question pair: {topic['id']}")
     if preferred and entry.get('reference') != preferred:
         raise ValueError(f"Reviewed placement no longer matches: {topic['id']}")
     return entry, ids
@@ -174,11 +180,14 @@ def materials(groups, page_pairs=None):
                 links.setdefault(frozenset((link['prerequisite'], link['unlocks'])), link['reason'])
     preferred = {t['topic']: t['preferred_reference'] for t in read('practice/grade-review-tasks.json')
                  if 'preferred_reference' in t} if page_pairs is not None else {}
+    reviewed = read('practice/grade-page-pairs.json') if page_pairs is not None else {}
+    if not reviewed.keys() <= routes.keys():
+        raise ValueError('Reviewed pair outside grade routes')
     evidence = standard_rows(questions, routes) if page_pairs is not None else None
     for key, topic in placements.items():
         grade = topic['grade']
         if page_pairs is not None:
-            edition, pair = page_pair(topic, questions, routes[key], evidence, preferred.get(key))
+            edition, pair = page_pair(topic, questions, routes[key], evidence, preferred.get(key), reviewed.get(key))
             page_pairs[key] = edition, pair, shared_rows(evidence, *pair)
             wanted.update(pair)
         for e in topic.get('editions', []):
@@ -400,7 +409,7 @@ def build(output, commit=None, *, include_pages=False):
                     '不限教材时选“普通基础题”和“普通迁移题”两列。相同题号只收录一次。\n' + pages_note +
                     '三至九年级英语课堂活动按编号查教师参考。课标登记题号供另行选练，课堂任务接受等义表达。\n'
                     '六年级英语另有原创任务与教师参考。两类活动均独立于教材原页题和题量统计。\n'
-                    '一至六年级数学和三至九年级英语另附关联练习。听辨任务请教师按参考表朗读。活动按编号查阅，不计入诊断题数。\n'
+                    '一至九年级数学和三至九年级英语另附关联练习。听辨任务请教师按参考表朗读。活动按编号查阅，不计入诊断题数。\n'
                     '一、二年级英语请先读预备级观察记录中的首次用语，记录第一次观察，再变换情境复查。记录实际表现和提示，未观察到的项目留空。\n'
                     '跨科箭头表示查阅顺序。预备级英语需另做课堂活动，课前作答不能代替课堂观察。\n'
                 ).encode('utf-8-sig'))

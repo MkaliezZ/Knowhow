@@ -1,6 +1,6 @@
 # 复制给 Windows Codex
 
-> 当前接手请先读 [R692 开发交接](../R692/README.md)、[最新进度](../R692/state.json)、[下一批待核](../R692/pending.json)、[R691 开发交接](../R691/README.md)、[R691 进度](../R691/state.json)、[R690 开发交接](../R690/README.md)、[R689 开发交接](../R689/README.md)、[六下英语待核清单](../R689/pep-check/README.md)、[R688 开发交接](../R688/README.md)、[428 组教材题课标核对](../R688/alignment.json)、[数学与英语原页及课标对照](../R688/pages.json)、[进度清单](../R688/state.json) 和 [R686 高中生物学、地理与图册](../R686/README.md)。继续核查其余学科。下文早期批次的范围和本目录 state.json 保留为历史记录。
+> 当前接手请先读 [R693 开发交接](../R693/README.md)、[最新进度](../R693/state.json)、[下一批待核](../R693/pending.json)、[R692 开发交接](../R692/README.md)、[R691 开发交接](../R691/README.md)、[R691 进度](../R691/state.json)、[R690 开发交接](../R690/README.md)、[R689 开发交接](../R689/README.md)、[六下英语待核清单](../R689/pep-check/README.md)、[R688 开发交接](../R688/README.md)、[428 组教材题课标核对](../R688/alignment.json)、[数学与英语原页及课标对照](../R688/pages.json)、[进度清单](../R688/state.json) 和 [R686 高中生物学、地理与图册](../R686/README.md)。继续核查其余学科。下文早期批次的范围和本目录 state.json 保留为历史记录。
 
 
 R420 交付限九科，其他学科暂缓。先核对当前分支的覆盖表与测试结果。以下按批次记录既有工作。

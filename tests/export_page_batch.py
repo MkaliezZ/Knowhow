@@ -167,7 +167,13 @@ def write_pairs(archive, pages, web=None):
 
 
 def build(directory, output):
-    pages = read(directory / 'pages.json')
+    pages_file = directory / 'pages.json'
+    unit_file = directory / 'english.json'
+    unit = read(unit_file) if unit_file.is_file() else None
+    # Older handoffs store a list of preparatory observations here.
+    has_unit = isinstance(unit, dict) and unit.get('activities') and unit.get('pages')
+    if not pages_file.is_file() and not has_unit:
+        raise ValueError('Expected textbook pages or an English unit')
     with output.open('xb') as stream:
         try:
             with ZipFile(stream, 'w') as archive:
@@ -177,14 +183,11 @@ def build(directory, output):
                 for path in sorted((directory / 'pep-check').glob('*')):
                     if path.name in ('README.md', 'checklist.csv'):
                         put(archive, path.relative_to(directory).as_posix(), path.read_bytes())
-                unit = directory / 'english.json'
-                if unit.is_file():
-                    english = read(unit)
-                    # Older handoffs store a list of preparatory observations here.
-                    if isinstance(english, dict) and 'activities' in english:
-                        write_english_unit(archive, english)
+                if has_unit:
+                    write_english_unit(archive, unit)
                 web = directory / 'web.json'
-                write_pairs(archive, pages, read(web) if web.is_file() else None)
+                if pages_file.is_file() or web.is_file():
+                    write_pairs(archive, read(pages_file), read(web) if web.is_file() else None)
                 if (directory / 'math-web.json').is_file():
                     write_math_web(archive, read(directory / 'math-web.json'))
         except BaseException:
