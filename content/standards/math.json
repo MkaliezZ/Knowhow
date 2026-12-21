@@ -5752,7 +5752,13 @@
         "math.ruler-offset-fraction",
         "math.disjoint-club-fractions",
         "math.emptied-cup-top-ups",
-        "math.glass-interval-fractions"
+        "math.glass-interval-fractions",
+        "math.hundred-grid-intersection",
+        "math.decimal-label-zero",
+        "math.price-total-or-gap",
+        "math.opposite-homes-distance",
+        "math.pole-exposed-parts",
+        "math.frame-perimeter-shortage"
       ],
       "questions": [
         "math.decimal-tenths-hundredths-same-unit.q1",
@@ -5924,7 +5930,19 @@
         "math.emptied-cup-top-ups.q1",
         "math.emptied-cup-top-ups.q2",
         "math.glass-interval-fractions.q1",
-        "math.glass-interval-fractions.q2"
+        "math.glass-interval-fractions.q2",
+        "math.hundred-grid-intersection.q1",
+        "math.hundred-grid-intersection.q2",
+        "math.decimal-label-zero.q1",
+        "math.decimal-label-zero.q2",
+        "math.price-total-or-gap.q1",
+        "math.price-total-or-gap.q2",
+        "math.opposite-homes-distance.q1",
+        "math.opposite-homes-distance.q2",
+        "math.pole-exposed-parts.q1",
+        "math.pole-exposed-parts.q2",
+        "math.frame-perimeter-shortage.q1",
+        "math.frame-perimeter-shortage.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5953,7 +5971,8 @@
         "math.fare-base-included",
         "math.included-team-role",
         "math.row-versus-group-growth",
-        "math.album-reserved-page"
+        "math.album-reserved-page",
+        "math.queue-rank-span"
       ],
       "questions": [
         "math.mixed-operations-priority-and-parentheses.q3",
@@ -6018,7 +6037,9 @@
         "math.row-versus-group-growth.q1",
         "math.row-versus-group-growth.q2",
         "math.album-reserved-page.q1",
-        "math.album-reserved-page.q2"
+        "math.album-reserved-page.q2",
+        "math.queue-rank-span.q1",
+        "math.queue-rank-span.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6125,7 +6146,9 @@
         "math.jj4a-bn-code-capacity",
         "math.bnu-four-upper-tally-record",
         "math.bnu-four-upper-code-prefix",
-        "math.bnu-four-upper-code-padding"
+        "math.bnu-four-upper-code-padding",
+        "math.decimal-caption-target",
+        "math.ten-thousand-description"
       ],
       "questions": [
         "math.structured-code-read-fields-preserve-width.q1",
@@ -6153,7 +6176,11 @@
         "math.bnu-four-upper-code-padding.bnu-four-upper-page-guide-p22-basic",
         "math.bnu-four-upper-code-padding.bnu-four-upper-page-guide-p22-transfer",
         "math.design-fixed-width-record-identifiers-that-distinguish-all-items-within-a-room.q1",
-        "math.structured-code-read-fields-preserve-width.q2"
+        "math.structured-code-read-fields-preserve-width.q2",
+        "math.decimal-caption-target.q1",
+        "math.decimal-caption-target.q2",
+        "math.ten-thousand-description.q1",
+        "math.ten-thousand-description.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6192,7 +6219,8 @@
         "math.near-multiple-reading-days",
         "math.rounded-seat-upper-check",
         "math.sample-days-estimate",
-        "math.text-row-empty-slots"
+        "math.text-row-empty-slots",
+        "math.decimal-budget-bounds"
       ],
       "questions": [
         "math.relative-budget-estimate-bound-safe.q1",
@@ -6264,7 +6292,9 @@
         "math.sample-days-estimate.q1",
         "math.sample-days-estimate.q2",
         "math.text-row-empty-slots.q1",
-        "math.text-row-empty-slots.q2"
+        "math.text-row-empty-slots.q2",
+        "math.decimal-budget-bounds.q1",
+        "math.decimal-budget-bounds.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6352,7 +6382,12 @@
         "math.returned-change-new-quantity",
         "math.travel-deadline-check",
         "math.coil-full-turns",
-        "math.round-trips-plus-one"
+        "math.round-trips-plus-one",
+        "math.coin-batch-mass",
+        "math.two-team-pauses",
+        "math.delayed-start-gap",
+        "math.itinerary-change-only",
+        "math.shared-route-finish-gap"
       ],
       "questions": [
         "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total.q1",
@@ -6453,7 +6488,17 @@
         "math.coil-full-turns.q1",
         "math.coil-full-turns.q2",
         "math.round-trips-plus-one.q1",
-        "math.round-trips-plus-one.q2"
+        "math.round-trips-plus-one.q2",
+        "math.coin-batch-mass.q1",
+        "math.coin-batch-mass.q2",
+        "math.two-team-pauses.q1",
+        "math.two-team-pauses.q2",
+        "math.delayed-start-gap.q1",
+        "math.delayed-start-gap.q2",
+        "math.itinerary-change-only.q1",
+        "math.itinerary-change-only.q2",
+        "math.shared-route-finish-gap.q1",
+        "math.shared-route-finish-gap.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6515,7 +6560,9 @@
         "math.clothing-pairs-filter",
         "math.waiting-overflow-tail",
         "math.event-id-collision",
-        "math.hollow-dot-growth"
+        "math.hollow-dot-growth",
+        "math.divide-several-strips",
+        "math.unlabeled-box-allocations"
       ],
       "questions": [
         "math.division-remainder.q1",
@@ -6587,7 +6634,11 @@
         "math.event-id-collision.q1",
         "math.event-id-collision.q2",
         "math.hollow-dot-growth.q1",
-        "math.hollow-dot-growth.q2"
+        "math.hollow-dot-growth.q2",
+        "math.divide-several-strips.q1",
+        "math.divide-several-strips.q2",
+        "math.unlabeled-box-allocations.q1",
+        "math.unlabeled-box-allocations.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6618,7 +6669,9 @@
         "math.perpendicular-foot-point",
         "math.parallel-guide-edge",
         "math.ray-name-anchor",
-        "math.compare-without-resizing"
+        "math.compare-without-resizing",
+        "math.perpendicular-through-mark",
+        "math.nearest-permitted-point"
       ],
       "questions": [
         "math.segment-ray-line.q1",
@@ -6685,7 +6738,11 @@
         "math.ray-name-anchor.q1",
         "math.ray-name-anchor.q2",
         "math.compare-without-resizing.q1",
-        "math.compare-without-resizing.q2"
+        "math.compare-without-resizing.q2",
+        "math.perpendicular-through-mark.q1",
+        "math.perpendicular-through-mark.q2",
+        "math.nearest-permitted-point.q1",
+        "math.nearest-permitted-point.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7117,7 +7174,9 @@
         "math.bnu-four-upper-binary-view",
         "math.top-view-spare-block",
         "math.mug-handle-faces-observer",
-        "math.passing-object-photo-order"
+        "math.passing-object-photo-order",
+        "math.single-view-ambiguity",
+        "math.hidden-extra-cube"
       ],
       "questions": [
         "math.recognize-object-view-front-top-side.q1",
@@ -7161,7 +7220,11 @@
         "math.mug-handle-faces-observer.q1",
         "math.mug-handle-faces-observer.q2",
         "math.passing-object-photo-order.q1",
-        "math.passing-object-photo-order.q2"
+        "math.passing-object-photo-order.q2",
+        "math.single-view-ambiguity.q1",
+        "math.single-view-ambiguity.q2",
+        "math.hidden-extra-cube.q1",
+        "math.hidden-extra-cube.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7235,7 +7298,8 @@
         "math.newspaper-border-pair",
         "math.motion-parts-separate",
         "math.mirror-pose-one-change",
-        "math.repeated-border-missing-shift"
+        "math.repeated-border-missing-shift",
+        "math.mirror-seam"
       ],
       "questions": [
         "math.classify-transform-by-correspondence-and-orientation.q1",
@@ -7269,7 +7333,9 @@
         "math.mirror-pose-one-change.q1",
         "math.mirror-pose-one-change.q2",
         "math.repeated-border-missing-shift.q1",
-        "math.repeated-border-missing-shift.q2"
+        "math.repeated-border-missing-shift.q2",
+        "math.mirror-seam.q1",
+        "math.mirror-seam.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7294,7 +7360,11 @@
         "math.pep4b-staircase",
         "math.bnu-four-upper-lane-parallels",
         "math.bnu-four-upper-roll-face",
-        "math.translated-strip-overlap"
+        "math.translated-strip-overlap",
+        "math.reverse-two-shifts",
+        "math.quarter-turn-fixed-check",
+        "math.mirror-half-span",
+        "math.border-step-count"
       ],
       "questions": [
         "math.translation-vector-grid.q1",
@@ -7339,7 +7409,15 @@
         "math.rotate-on-grid-center-direction-quarter-turn.r687.basic",
         "math.rotate-on-grid-center-direction-quarter-turn.r687.transfer",
         "math.translated-strip-overlap.q1",
-        "math.translated-strip-overlap.q2"
+        "math.translated-strip-overlap.q2",
+        "math.reverse-two-shifts.q1",
+        "math.reverse-two-shifts.q2",
+        "math.quarter-turn-fixed-check.q1",
+        "math.quarter-turn-fixed-check.q2",
+        "math.mirror-half-span.q1",
+        "math.mirror-half-span.q2",
+        "math.border-step-count.q1",
+        "math.border-step-count.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7402,7 +7480,8 @@
         "math.total-disjoint-age-groups-in-a-table",
         "math.other-category-boundary",
         "math.club-favourite-vs-membership",
-        "math.single-day-mass-projection"
+        "math.single-day-mass-projection",
+        "math.repeated-column-change"
       ],
       "questions": [
         "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals.q1",
@@ -7433,7 +7512,9 @@
         "math.club-favourite-vs-membership.q1",
         "math.club-favourite-vs-membership.q2",
         "math.single-day-mass-projection.q1",
-        "math.single-day-mass-projection.q2"
+        "math.single-day-mass-projection.q2",
+        "math.repeated-column-change.q1",
+        "math.repeated-column-change.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7539,7 +7620,10 @@
         "math.jj4a-pa-mean-member",
         "math.jj4a-pa-stock",
         "math.average-a-yearly-total-by-twelve-and-separate-mean-from-observed-months",
-        "math.mean-and-outlier"
+        "math.mean-and-outlier",
+        "math.corrected-score-mean",
+        "math.average-target-count",
+        "math.mean-per-person-per-group"
       ],
       "questions": [
         "math.mean-by-equal-sharing-redistribution.q1",
@@ -7569,7 +7653,13 @@
         "math.average-a-yearly-total-by-twelve-and-separate-mean-from-observed-months.r134-g5-page-basic",
         "math.average-a-yearly-total-by-twelve-and-separate-mean-from-observed-months.r134-g5-page-transfer",
         "math.mean-and-outlier.r390-ma5-p37-basic",
-        "math.mean-and-outlier.r390-ma5-p37-transfer"
+        "math.mean-and-outlier.r390-ma5-p37-transfer",
+        "math.corrected-score-mean.q1",
+        "math.corrected-score-mean.q2",
+        "math.average-target-count.q1",
+        "math.average-target-count.q2",
+        "math.mean-per-person-per-group.q1",
+        "math.mean-per-person-per-group.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -21946,7 +22036,12 @@
         "math.pep4b-regroup-dec",
         "math.pep4b-bill",
         "math.pep4b-compare-dec",
-        "math.unequal-wholes-single-share"
+        "math.unequal-wholes-single-share",
+        "math.decimal-second-sheet",
+        "math.decimal-rank-insertion",
+        "math.nutrient-equal-base",
+        "math.decimal-missing-window",
+        "math.decimal-audit-missing"
       ],
       "questions": [
         "math.decimal-tenths-hundredths-same-unit.q1",
@@ -21976,7 +22071,17 @@
         "math.pep4b-compare-dec.pep-four-lower-chapter-review-p78-basic",
         "math.pep4b-compare-dec.pep-four-lower-chapter-review-p78-transfer",
         "math.unequal-wholes-single-share.q1",
-        "math.unequal-wholes-single-share.q2"
+        "math.unequal-wholes-single-share.q2",
+        "math.decimal-second-sheet.q1",
+        "math.decimal-second-sheet.q2",
+        "math.decimal-rank-insertion.q1",
+        "math.decimal-rank-insertion.q2",
+        "math.nutrient-equal-base.q1",
+        "math.nutrient-equal-base.q2",
+        "math.decimal-missing-window.q1",
+        "math.decimal-missing-window.q2",
+        "math.decimal-audit-missing.q1",
+        "math.decimal-audit-missing.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22299,7 +22404,8 @@
       "topics": [
         "math.segment-ray-line",
         "math.distance-two-points-shortest-straight-segment",
-        "math.segments-at-given-gap"
+        "math.segments-at-given-gap",
+        "math.perpendicular-pairs-in-frame"
       ],
       "questions": [
         "math.segment-ray-line.q1",
@@ -22307,7 +22413,9 @@
         "math.distance-two-points-shortest-straight-segment.q1",
         "math.distance-two-points-shortest-straight-segment.q4",
         "math.segments-at-given-gap.q1",
-        "math.segments-at-given-gap.q2"
+        "math.segments-at-given-gap.q2",
+        "math.perpendicular-pairs-in-frame.q1",
+        "math.perpendicular-pairs-in-frame.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",

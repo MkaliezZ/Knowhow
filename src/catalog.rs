@@ -4753,6 +4753,22 @@ mod tests {
                         };
                         assert!(expected.iter().any(|(name, _)| *name == lesson));
                         let (label, title) = activity.split_once(" · ").unwrap();
+                        // A printed-page supplement keeps the original lesson selector.
+                        let label = if let Some(printed) = label.strip_prefix("印刷") {
+                            assert!(
+                                topic.editions.iter().any(|original| {
+                                    original.name == place.name
+                                        && original.volume == place.volume
+                                        && original.unit == place.unit
+                                        && original.chapter.as_deref() == Some(lesson)
+                                        && original.diagnostic_questions.is_empty()
+                                }),
+                                "{volume} {chapter} 缺少原课入口"
+                            );
+                            printed
+                        } else {
+                            label
+                        };
                         let page: usize = label
                             .strip_prefix('第')
                             .and_then(|n| n.strip_suffix('页'))
