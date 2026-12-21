@@ -5194,6 +5194,68 @@ mod tests {
         assert_eq!(recordings.len(), 14);
     }
 
+    // Printed headings were corrected against the book. The independent transcript still
+    // uses the old labels. Match a correction only on the exact page and ordered pair.
+    #[derive(Deserialize)]
+    struct GradeNineCorrection {
+        topic: String,
+        printed: u8,
+        reference: String,
+        questions: [String; 2],
+        chapter: String,
+        location: String,
+        previous_chapter: String,
+        previous_location: String,
+    }
+
+    fn grade_nine_corrections() -> &'static [GradeNineCorrection] {
+        static CORRECTIONS: std::sync::OnceLock<Vec<GradeNineCorrection>> =
+            std::sync::OnceLock::new();
+        CORRECTIONS.get_or_init(|| {
+            serde_json::from_str(include_str!("../handoff/R693/corrections.json")).unwrap()
+        })
+    }
+
+    fn original_grade_nine_entry<'a>(topic: &Topic, entry: &'a Edition) -> (&'a str, &'a str) {
+        let chapter = entry.chapter.as_deref().unwrap();
+        let correction = grade_nine_corrections().iter().find(|c| {
+            c.topic == topic.id
+                && c.chapter == chapter
+                && Some(c.reference.as_str()) == entry.reference.as_deref()
+                && c.questions.as_slice() == entry.diagnostic_questions
+        });
+        if let Some(c) = correction {
+            assert_eq!(c.location, entry.location);
+            (&c.previous_chapter, &c.previous_location)
+        } else {
+            (chapter, &entry.location)
+        }
+    }
+
+    #[test]
+    fn pep_grade_nine_lower_corrections_preserve_page_and_exact_pair() {
+        let graph = shared_catalog();
+        let mut corrected = BTreeSet::new();
+        for c in grade_nine_corrections() {
+            let topic = &graph.topics[&c.topic];
+            let mut matches = topic.editions.iter().filter(|e| {
+                e.name == "人教版初中英语（新教材）"
+                    && e.volume == "九年级下册"
+                    && e.grade == Some(9)
+                    && e.chapter.as_deref() == Some(&c.chapter)
+            });
+            let entry = matches.next().expect("校订后的栏目须可独立选练");
+            assert!(matches.next().is_none());
+            assert_eq!(entry.reference.as_deref(), Some(c.reference.as_str()));
+            assert_eq!(entry.diagnostic_questions, c.questions);
+            assert_eq!(entry.location, c.location);
+            let prefix = format!("印刷第 {} 页", c.printed);
+            assert!(c.previous_location.starts_with(&prefix) && c.location.starts_with(&prefix));
+            assert!(corrected.insert(&c.questions));
+        }
+        assert_eq!(corrected.len(), 26);
+    }
+
     #[test]
     fn pep_grade_nine_lower_keeps_public_sample_scopes_and_question_pairs() {
         let graph = shared_catalog();
@@ -5268,8 +5330,8 @@ mod tests {
                             record.name == "人教版初中英语（新教材）"
                                 && record.volume == scope.volume
                                 && record.grade == scope.grade
-                                && record.chapter.as_deref() == Some(original_chapter)
                                 && record.reference.as_deref() == Some(reference)
+                                && original_grade_nine_entry(topic, record).0 == original_chapter
                                 && record
                                     .location
                                     .starts_with(&format!("印刷第 {printed_page} 页"))
@@ -5390,7 +5452,13 @@ mod tests {
                     .split_once(" 页")
                     .unwrap();
                 let page = page.parse::<u8>().unwrap();
-                if description.starts_with("，2024 年审定本公开书影。") {
+                let (sample_chapter, original_location) = original_grade_nine_entry(topic, scope);
+                let supplement = format!("印刷第 {page} 页，2024 年审定本公开书影。");
+                assert!(
+                    description.starts_with(" · ")
+                        || description.starts_with("，2024 年审定本公开书影。")
+                );
+                if original_location.starts_with(&supplement) {
                     supplemental += 1;
                     supplemental_pages.insert(page);
                 } else {
@@ -5408,7 +5476,7 @@ mod tests {
                 if let Some(previous) = topic.editions.iter().find(|other| {
                     other.name == "人教版初中英语（九下公开样本）"
                         && other.volume == scope.volume
-                        && other.chapter == scope.chapter
+                        && other.chapter.as_deref() == Some(sample_chapter)
                 }) {
                     reused += 1;
                     assert_eq!(scope.diagnostic_questions, previous.diagnostic_questions);
