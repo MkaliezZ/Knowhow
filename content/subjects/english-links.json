@@ -22117,6 +22117,102 @@
       "unlocks": "english.tell-an-english-menu-suggestion-from-the-dish-the-customer-accepts",
       "strength": "helpful",
       "reason": "点餐时先确认哪些选择已经得到同意，再把份数和总价条件放在一起。没有被确认的备选菜不能计入固定费用。"
+    },
+    {
+      "prerequisite": "math.remove-one-high-and-one-low-score-without-dropping-all-ties",
+      "unlocks": "english.hear-a-rule-debate-and-preserve-the-exception",
+      "strength": "helpful",
+      "reason": "英文规则中的 one 和 all 会改变保留的评分个数。先复述遇到并列分数怎么办，再核对求平均数时用的分母。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-sales-dispersion",
+      "unlocks": "english.hear-teen-and-tens-in-english-quantities",
+      "strength": "helpful",
+      "reason": "先核准月报中的十几和整十，再比较销量和波动。一个听错的数字可能同时改变合计和稳定性判断。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-chart",
+      "unlocks": "english.interpret-overlap-without-claiming-matched-starts-and-ends",
+      "strength": "helpful",
+      "reason": "在时间图上判断是否同时发生要看横轴。两次读到同一高度，不能据此认定两个动作同时发生。"
+    },
+    {
+      "prerequisite": "math.model-a-fixed-trip-after-a-speed-change-at-a-known-time",
+      "unlocks": "english.leave-and-relay-an-english-phone-message-with-confirmed-fields",
+      "strength": "helpful",
+      "reason": "途中变速会影响到达时间。转告变更时要保留已经走完的路段，并标明哪些安排仍需对方确认。"
+    },
+    {
+      "prerequisite": "math.recover-usage-from-a-progressive-bill-by-comparing-the-charge-at-the-breakpoint",
+      "unlocks": "english.pep8-communicate-keep-an-invitation-offer-conditional-until-accepted",
+      "strength": "helpful",
+      "reason": "费用承诺只在相应条件成立时有效。读邀请信要看客人是否出席，读账单要看哪部分用量超过门槛。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-wheel",
+      "unlocks": "english.predict-then-verify-a-detail-in-an-english-event-listening-task",
+      "strength": "helpful",
+      "reason": "进场时间和离地高度都可以用数字表示。听通知先辨认单位，读图再按时间找高度，才能避免把预测值当成现场记录。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-restore",
+      "unlocks": "english.reconstruct-a-trip-email-from-completed-stops",
+      "strength": "helpful",
+      "reason": "旅行广告列计划，邮件写实际经历。计算每天的累计路程也要分清行前计划和实测记录，确认变化量是否符合原来的规律。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-round-recovery",
+      "unlocks": "english.restore-who-did-what-when-two-families-say-we",
+      "strength": "helpful",
+      "reason": "采访中的 we 随说话人变化。把个人发言归还到对应的小组后，才能按轮次汇总成绩，避免重复计算。"
+    },
+    {
+      "prerequisite": "math.reflection-preserves-length-angle-and-area-but-reverses-order",
+      "unlocks": "english.sh8-comics-read-visible-and-audible-evidence-from-opposite-sides-of-a-screen",
+      "strength": "helpful",
+      "reason": "同一幅图从幕布两侧看，左右关系可能相反。用英语说明观察位置，再用轴对称说明哪些信息会改变。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-bird",
+      "unlocks": "english.sh8-heritage-keep-material-tool-and-craft-action-separate-in-a-profile",
+      "strength": "helpful",
+      "reason": "向别人介绍一块可拼接的纸砖时，除材料和工具外，还要准确说明小片移动的方向及距离，别人才能照着复原。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-break",
+      "unlocks": "english.she-eight-lower-distinct-charity-purpose",
+      "strength": "helpful",
+      "reason": "招募海报写明义卖想帮助谁，预算表还要说明何时收入能覆盖成本。把义卖收入全部写成捐款会误导读者。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-lower-pattern",
+      "unlocks": "english.she-eight-lower-distinct-craft-caption",
+      "strength": "helpful",
+      "reason": "工艺品标签要让读者知道图案是怎样重复的。确定基本单元和变换后，才能说清是平移、翻转还是旋转。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-lifetime-midpoint",
+      "unlocks": "english.she-eight-lower-distinct-display-board",
+      "strength": "helpful",
+      "reason": "展板把已有测试与未来目标分栏。分组数据只能支持估计值，不能把估计写成每件产品的保证，更不能把研发目标写成实测结果。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-software-range",
+      "unlocks": "english.weigh-a-digital-choice-with-one-benefit-and-one-limit",
+      "strength": "helpful",
+      "reason": "电子表格可以节省计算时间，但不能替人判断哪些数属于原始记录。介绍工具时要同时说明便利和需要人工核查的环节。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-shoe-mode",
+      "unlocks": "english.weigh-fashion-explanations-with-evidence-and-setting",
+      "strength": "helpful",
+      "reason": "展示鞋样、实际销量和穿着原因来自不同资料。按销量确定最常售出的尺码时，也应区分能观察到的记录和推测。"
+    },
+    {
+      "prerequisite": "math.bnu-eight-upper-sales-share",
+      "unlocks": "english.yilin-eight-upper-distinct-fraction-whole",
+      "strength": "helpful",
+      "reason": "写占比句时要说清整体。按售出件数画的扇形图和按收入画的扇形图即使百分数相同，也可能给出不同的平均单价。"
     }
   ],
   "questions": []

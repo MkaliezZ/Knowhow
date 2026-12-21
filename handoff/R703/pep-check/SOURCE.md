@@ -1,0 +1,28 @@
+# PEP（三年级起点）六下英语同页核查
+
+本轮新增学生教材原页 **0 项**。2024 年审定本同页选练仍为 14/34，EN6B-01 至 EN6B-20 保留原创课堂活动。复查[公开样本](https://www.yeyulingfeng.com/a/1392731.html)的六下图片链接，仍与前次的 10 张一致。复算本地原图摘要并核对[封面](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252319780.webp)、[目录](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252335073.webp)和[末张正文](https://img.bim99.cn/img/10333/2026-11-21/10333_17952252494335.webp)。第 7 页写的是英雄事迹与思维导图，缺 EN6B-03 所需的两份带日期记录。未见本册版权页，出版年、版次、印次和书号继续留空。审定年和试教时间均不能用于推算出版时间。
+
+## 两套教材与目标本有五个相同起页
+
+[国家平台目录版本](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json)返回 HTTP 200，版本仍为 493379552。复算 R690 四个目录分片摘要后，按标题检出含“英语”“六年级”“下”的 25 条记录。普通小学三年级起点 16 条、北京版一年级起点 1 条、初中五四学制 7 条、盲校实验教材 1 条。前两类合计 17 条，与上次“小学、英语、六年级、下册”精确标签检索一致。其中人教版为 [2013 年审定本](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1417c7bc-52d9-4c4d-92fd-796a92a6d275.t/zh-CN/1772437794166/transcode/image/1.jpg)。
+
+盲校教材的学科标签写作“英语（三年级起点）”，不在上述 17 条内。[封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c0e974d-5d01-9c1d-c990-af2e12164f01.t/zh-CN/1772436926447/transcode/image/1.jpg)标有 2021 年审定、三年级起点、六年级下册和人民教育出版社，[编写页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c0e974d-5d01-9c1d-c990-af2e12164f01.t/zh-CN/1772436926447/transcode/image/3.jpg)列吴欣主编。[目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c0e974d-5d01-9c1d-c990-af2e12164f01.t/zh-CN/1772436926447/transcode/image/5.jpg)的四个单元与复习起页都与目标本相同。另一本容易混淆的是吴欣主编的 [2024 年审定六上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/1.jpg)。下表第一列采用目标本目录，后两列链接均可核对实际页脚。
+
+| 目标本目录起页及栏目 | 盲校六下 | 吴欣主编六上 |
+| --- | --- | --- |
+| 2 · Happy together | [How tall are you?](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c0e974d-5d01-9c1d-c990-af2e12164f01.t/zh-CN/1772436926447/transcode/image/7.jpg) | [Amazing places](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/7.jpg) |
+| 14 · Our traditions | [How was your weekend?](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c0e974d-5d01-9c1d-c990-af2e12164f01.t/zh-CN/1772436926447/transcode/image/19.jpg) | [Getting together](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/19.jpg) |
+| 26 · Then and now | [Where did you go?](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c0e974d-5d01-9c1d-c990-af2e12164f01.t/zh-CN/1772436926447/transcode/image/31.jpg) | [Healthy life](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/31.jpg) |
+| 38 · Great inventions | [Life is changing!](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c0e974d-5d01-9c1d-c990-af2e12164f01.t/zh-CN/1772436926447/transcode/image/43.jpg) | [Managing money well](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/43.jpg) |
+| 50 · Graduation week | [Mike had a good time!](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c0e974d-5d01-9c1d-c990-af2e12164f01.t/zh-CN/1772436926447/transcode/image/55.jpg) | [Exploring space](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/55.jpg) |
+
+盲校教材的[第 68 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c0e974d-5d01-9c1d-c990-af2e12164f01.t/zh-CN/1772436926447/transcode/image/73.jpg)开始附录三 Short plays and stories，[第 69 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8c0e974d-5d01-9c1d-c990-af2e12164f01.t/zh-CN/1772436926447/transcode/image/74.jpg)是三只小猪故事的续页。即使页码与短剧体裁相符，也不能拿来补目标本附录五的 EN6B-09。人教社[六上配套资源](https://www.pep.com.cn/zslth/yyptzy/xypep/6s/)的第二单元 Getting together 与上表六上第 14 页相符。
+
+## 主题相似的其他教材
+
+- [人教大同版六上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/05e7f636-ec84-f69e-2c40-dcfdfc8f4f9f.t/zh-CN/1786675957271/transcode/image/1.jpg)的[版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/05e7f636-ec84-f69e-2c40-dcfdfc8f4f9f.t/zh-CN/1786675957271/transcode/image/3.jpg)列张晓红主编，2026 年 8 月第 1 版、第 1 次印刷，ISBN 978-7-5233-0039-8。该册[第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/05e7f636-ec84-f69e-2c40-dcfdfc8f4f9f.t/zh-CN/1786675957271/transcode/image/56.jpg)有感谢报告失物的短笺，[第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/05e7f636-ec84-f69e-2c40-dcfdfc8f4f9f.t/zh-CN/1786675957271/transcode/image/81.jpg)、[第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/05e7f636-ec84-f69e-2c40-dcfdfc8f4f9f.t/zh-CN/1786675957271/transcode/image/82.jpg)与[第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/05e7f636-ec84-f69e-2c40-dcfdfc8f4f9f.t/zh-CN/1786675957271/transcode/image/83.jpg)有三个节庆的介绍和同一维度比较表。它们不补 EN6B-20 和 EN6B-05，版权数据也仅属于这册六上样本。
+- [苗兴伟主编六上目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1bdff68f-4558-272a-ef0c-bd2b9558f6a5.t/zh-CN/1787125365012/transcode/image/6.jpg)中的 Celebration days、Heroes 和[北京版一年级起点六下](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f559402-173b-4e30-8dd9-34c180ef9409.t/zh-CN/1772437829938/transcode/image/1.jpg)的[升学单元](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f559402-173b-4e30-8dd9-34c180ef9409.t/zh-CN/1772437829938/transcode/image/5.jpg)不能用作目标本节庆、英雄、毕业活动的页证。
+
+[人教社教材电子版](https://www.pep.com.cn/jcdzb/)本轮跳转至系统维护公告，最终 HTTP 200。[教育部修订目录旧链接](https://www.moe.gov.cn/srcsite/a26/s8001/202408/W020240805496325238752.pdf)返回 HTTP 404。教材目录、宣传样例、教师用书、活动册及音频均不能单独证明学生教材任务所在页。后续需要核对同一审定本的封面或版权页、栏目、页脚和任务正文。
+
+[核查记录](excluded.json)保留 3 张目标本样本的既有摘要，以及本次核过的 32 张其他教材页图和 1 个人教社资源页。

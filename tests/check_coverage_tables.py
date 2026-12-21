@@ -50,6 +50,28 @@ def check_subject_totals(lines, report):
     check_counts({name: [r[0], r[1], r[3]] for name, r in rows.items()}, expected)
     sums = [sum(int(r[i].replace(",", "")) for r in rows.values()) for i in range(4)]
     check_counts({"合计": [cell.strip("*") for cell in total]}, {"合计": sums})
+    return sums[2]
+
+
+def check_catalog_summary(report, registered_2025):
+    status = "content/standards/STATUS.md"
+    check_summary_count(status, r"([\d,]+) 个知识点均配有至少一道基础题和一道迁移题", report["diagnostic_ready"])
+    check_summary_count(status, r"([\d,]+) 项学前与幼小衔接目标提供自然活动观察", report["observation_ready"])
+
+    # The table counts 2025 sources. The catalog also counts the earlier editions
+    # and the 37 integrated activities, without counting their themes a second time.
+    def count(filename, source):
+        path = ROOT / "content" / "standards" / f"{filename}.json"
+        return len(json.loads(path.read_bytes())[source])
+
+    subtotal = (registered_2025 + count("math", "moe-math-2022")
+                + count("technology-engineering", "moe-senior-general-technology-2020")
+                + count("integrated-practice", "activities")
+                + count("russian-compulsory", "ru-compulsory-2022"))
+    arts = count("arts-senior", "moe-senior-arts-2020")
+    check_summary_count(status, r"课标、课程方案及示例共 ([\d,]+) 项", subtotal + arts)
+    check_summary_count(status, r"除高中艺术 2020 年修订本 ([\d,]+) 项外", arts)
+    check_summary_count(status, r"项外，其余 ([\d,]+) 项包括义务教育数学", subtotal)
 
 
 def check_volume_table(lines, executable):
@@ -78,7 +100,8 @@ def main(executable):
     ))
     coverage = report["subject_coverage"]
     lines = (ROOT / "content/standards/STATUS.md").read_text(encoding="utf-8").splitlines()
-    check_subject_totals(lines, report)
+    registered_2025 = check_subject_totals(lines, report)
+    check_catalog_summary(report, registered_2025)
     check_volume_table(lines, executable)
     priority = {}
     for name in PRIORITY:

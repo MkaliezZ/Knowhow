@@ -10468,7 +10468,8 @@
         "math.bnu-eight-upper-root",
         "math.bnu-eight-upper-nested",
         "math.bnu-eight-upper-pair",
-        "math.radical-input-output"
+        "math.radical-input-output",
+        "math.nested-arithmetic-square-root"
       ],
       "questions": [
         "math.principal-square-root.q1",
@@ -10531,7 +10532,9 @@
         "math.recover-lengths-from-area-when-dimensions-share-a-ratio-factor.q1",
         "math.recover-lengths-from-area-when-dimensions-share-a-ratio-factor.q3",
         "math.use-the-zero-sum-of-nonnegative-radicals-and-squares.q1",
-        "math.use-the-zero-sum-of-nonnegative-radicals-and-squares.q3"
+        "math.use-the-zero-sum-of-nonnegative-radicals-and-squares.q3",
+        "math.nested-arithmetic-square-root.q1",
+        "math.nested-arithmetic-square-root.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10550,7 +10553,8 @@
         "math.bnu-eight-upper-scale",
         "math.bnu-eight-upper-mix",
         "math.bnu-eight-upper-locker",
-        "math.square-root-pair-versus-length"
+        "math.square-root-pair-versus-length",
+        "math.cube-cavity-wall-from-volume"
       ],
       "questions": [
         "math.principal-square-root.q1",
@@ -10573,7 +10577,9 @@
         "math.bnu-eight-upper-locker.r339-p40-basic",
         "math.bnu-eight-upper-locker.r339-p40-transfer",
         "math.square-root-pair-versus-length.r676.basic",
-        "math.square-root-pair-versus-length.r676.transfer"
+        "math.square-root-pair-versus-length.r676.transfer",
+        "math.cube-cavity-wall-from-volume.q1",
+        "math.cube-cavity-wall-from-volume.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10588,7 +10594,8 @@
         "math.cube-root-bounds-with-negative-endpoints",
         "math.bound-a-radical-sum-or-difference-using-directed-endpoint-arithmetic",
         "math.bnu-eight-upper-narrow",
-        "math.bnu-eight-upper-check"
+        "math.bnu-eight-upper-check",
+        "math.nearest-root-midpoint-square"
       ],
       "questions": [
         "math.sqrt-bounds-by-squaring-positive-endpoints.q1",
@@ -10606,7 +10613,9 @@
         "math.bnu-eight-upper-narrow.r339-p26-transfer",
         "math.bnu-eight-upper-check.r339-p37-basic",
         "math.bnu-eight-upper-check.r339-p37-transfer",
-        "math.bound-a-radical-sum-or-difference-using-directed-endpoint-arithmetic.q1"
+        "math.bound-a-radical-sum-or-difference-using-directed-endpoint-arithmetic.q1",
+        "math.nearest-root-midpoint-square.q1",
+        "math.nearest-root-midpoint-square.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10623,7 +10632,8 @@
         "math.report-certified-decimal-precision-from-an-interval-for-pi",
         "math.bnu-seven-upper-mountain",
         "math.bnu-seven-upper-rounding",
-        "math.bnu-eight-upper-rounding"
+        "math.bnu-eight-upper-rounding",
+        "math.nearby-roots-same-rounded-display"
       ],
       "questions": [
         "math.root-calculator-input-and-round-at-end.q1",
@@ -10644,7 +10654,9 @@
         "math.bnu-eight-upper-rounding.r339-p28-basic",
         "math.bnu-eight-upper-rounding.r339-p28-transfer",
         "math.report-certified-decimal-precision-from-an-interval-for-pi.q1",
-        "math.report-certified-decimal-precision-from-an-interval-for-pi.q3"
+        "math.report-certified-decimal-precision-from-an-interval-for-pi.q3",
+        "math.nearby-roots-same-rounded-display.q1",
+        "math.nearby-roots-same-rounded-display.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10686,7 +10698,10 @@
         "math.bnu-eight-upper-combine",
         "math.bnu-eight-upper-estimate",
         "math.bnu-eight-upper-heron",
-        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation"
+        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation",
+        "math.squared-deviation-loses-direction",
+        "math.square-difference-under-radical",
+        "math.recover-radical-gap-after-reduction"
       ],
       "questions": [
         "math.audit-simplest-quadratic-radical-form-with-both-radicand-checks.q1",
@@ -10793,7 +10808,13 @@
         "math.extract-a-variable-square-factor-with-its-absolute-value.q3",
         "math.real-operations-exact-cancellation-before-rounding.q1",
         "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation.q1",
-        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation.q3"
+        "math.verify-initial-terms-of-a-two-radical-sequence-by-exact-cancellation.q3",
+        "math.squared-deviation-loses-direction.q1",
+        "math.squared-deviation-loses-direction.q2",
+        "math.square-difference-under-radical.q1",
+        "math.square-difference-under-radical.q2",
+        "math.recover-radical-gap-after-reduction.q1",
+        "math.recover-radical-gap-after-reduction.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11625,7 +11646,12 @@
         "math.cancelled-hole-check",
         "math.rectangle-width-variable-denominator",
         "math.divide-each-polynomial-term-by-the-same-nonzero-monomial",
-        "math.divide-monomials-by-coefficient-and-variable-factors"
+        "math.divide-monomials-by-coefficient-and-variable-factors",
+        "math.distinguish-area-ratio-from-share",
+        "math.recover-expansion-and-lost-input",
+        "math.square-fraction-for-area-scale",
+        "math.reversed-denominators-difference-squares",
+        "math.compare-mixture-by-sugar-water-ratio"
       ],
       "questions": [
         "math.recognize-rational-expression-by-variable-in-polynomial-denominator.q1",
@@ -11761,7 +11787,17 @@
         "math.simplify-rational-expression-before-substituting-to-avoid-redundant-calculation.q1",
         "math.telescope-adjacent-reciprocal-differences-and-check-finite-remainder.q1",
         "math.telescope-adjacent-reciprocal-differences-and-check-finite-remainder.q3",
-        "math.use-parentheses-and-operations-order-in-mixed-rational-expressions.q1"
+        "math.use-parentheses-and-operations-order-in-mixed-rational-expressions.q1",
+        "math.distinguish-area-ratio-from-share.q1",
+        "math.distinguish-area-ratio-from-share.q2",
+        "math.recover-expansion-and-lost-input.q1",
+        "math.recover-expansion-and-lost-input.q2",
+        "math.square-fraction-for-area-scale.q1",
+        "math.square-fraction-for-area-scale.q2",
+        "math.reversed-denominators-difference-squares.q1",
+        "math.reversed-denominators-difference-squares.q2",
+        "math.compare-mixture-by-sugar-water-ratio.q1",
+        "math.compare-mixture-by-sugar-water-ratio.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -12110,7 +12146,8 @@
         "math.bnu-eight-lower-clear",
         "math.bnu-eight-lower-current",
         "math.multiplication-by-zero-erases-equation",
-        "math.normalize-decimal-denominators-locally"
+        "math.normalize-decimal-denominators-locally",
+        "math.equal-batch-different-prices"
       ],
       "questions": [
         "math.linear-balance.q4",
@@ -12208,7 +12245,9 @@
         "math.multiplication-by-zero-erases-equation.q1",
         "math.multiplication-by-zero-erases-equation.q2",
         "math.normalize-decimal-denominators-locally.q1",
-        "math.normalize-decimal-denominators-locally.q2"
+        "math.normalize-decimal-denominators-locally.q2",
+        "math.equal-batch-different-prices.q1",
+        "math.equal-batch-different-prices.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14793,7 +14832,9 @@
         "math.distinguish-an-attained-straight-view-angle-from-a-limit-when-a-route-crosses-the-goal-interior",
         "math.classify-a-triangle-by-both-sides-and-angles",
         "math.bnu-eight-lower-altitude",
-        "math.triangle-shared-apex-count"
+        "math.triangle-shared-apex-count",
+        "math.noncollinear-triangle-from-row",
+        "math.altitude-concurrence-location"
       ],
       "questions": [
         "math.triangle-name-opposite-side-and-angle-from-vertex.q1",
@@ -14827,7 +14868,11 @@
         "math.bnu-eight-lower-altitude.r340-p37-transfer",
         "math.distinguish-an-attained-straight-view-angle-from-a-limit-when-a-route-crosses-the-goal-interior.paired-geometry-3",
         "math.triangle-shared-apex-count.r676.basic",
-        "math.triangle-shared-apex-count.r676.transfer"
+        "math.triangle-shared-apex-count.r676.transfer",
+        "math.noncollinear-triangle-from-row.q1",
+        "math.noncollinear-triangle-from-row.q2",
+        "math.altitude-concurrence-location.q1",
+        "math.altitude-concurrence-location.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14856,7 +14901,8 @@
         "math.bnu-eight-lower-ratio",
         "math.bnu-eight-lower-compare",
         "math.bnu-eight-lower-crossing",
-        "math.triangle-angle-multiples"
+        "math.triangle-angle-multiples",
+        "math.split-exterior-by-angle-difference"
       ],
       "questions": [
         "math.triangle-angle-sum-prove-by-parallel-through-vertex.q1",
@@ -14906,7 +14952,9 @@
         "math.triangle-angle-multiples.r670.basic",
         "math.triangle-angle-multiples.r670.transfer",
         "math.compare-triangle-sides-and-opposite-angles-within-one-triangle.q1",
-        "math.compare-triangle-sides-and-opposite-angles-within-one-triangle.q3"
+        "math.compare-triangle-sides-and-opposite-angles-within-one-triangle.q3",
+        "math.split-exterior-by-angle-difference.q1",
+        "math.split-exterior-by-angle-difference.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14977,7 +15025,8 @@
         "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas",
         "math.restore-template-from-intact-corners",
         "math.compare-two-indirect-span-estimates",
-        "math.remove-the-same-overlapping-angle-from-two-congruent-corner-angles"
+        "math.remove-the-same-overlapping-angle-from-two-congruent-corner-angles",
+        "math.translated-congruent-base-overlap"
       ],
       "questions": [
         "math.triangle-congruence-check-rigid-superposition-with-size.q1",
@@ -15021,7 +15070,9 @@
         "math.dynamic-geometry-test-congruence-while-preserving-given-constraints.paired-geometry-5",
         "math.prove-perpendicular-diagonals-force-a-parallelogram-to-be-a-rhombus-via-sas.paired-geometry-6",
         "math.congruence-obtain-missing-hypothesis-from-midpoint-or-vertical-angle.q3",
-        "math.measure-inaccessible-segment-by-constructed-congruent-copy.q1"
+        "math.measure-inaccessible-segment-by-constructed-congruent-copy.q1",
+        "math.translated-congruent-base-overlap.q1",
+        "math.translated-congruent-base-overlap.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15074,7 +15125,8 @@
       "topics": [
         "math.prove-congruence-by-sss-from-three-matched-lengths",
         "math.prove-triangle-congruence-from-two-matching-sides-and-a-median-to-one-of-them",
-        "math.prove-kite-diagonal-bisects-a-vertex-angle-by-sss"
+        "math.prove-kite-diagonal-bisects-a-vertex-angle-by-sss",
+        "math.sss-extend-overlap-on-baseline"
       ],
       "questions": [
         "math.prove-congruence-by-sss-from-three-matched-lengths.q1",
@@ -15084,7 +15136,9 @@
         "math.prove-triangle-congruence-from-two-matching-sides-and-a-median-to-one-of-them.pep-g8u-p60-basic",
         "math.prove-triangle-congruence-from-two-matching-sides-and-a-median-to-one-of-them.pep-g8u-p60-transfer",
         "math.prove-kite-diagonal-bisects-a-vertex-angle-by-sss.pep-eight-upper-chapter-review-p53-basic",
-        "math.prove-kite-diagonal-bisects-a-vertex-angle-by-sss.pep-eight-upper-chapter-review-p53-transfer"
+        "math.prove-kite-diagonal-bisects-a-vertex-angle-by-sss.pep-eight-upper-chapter-review-p53-transfer",
+        "math.sss-extend-overlap-on-baseline.q1",
+        "math.sss-extend-overlap-on-baseline.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15169,7 +15223,8 @@
         "math.bnu-eight-lower-bisector",
         "math.bnu-eight-lower-converse-mid",
         "math.bnu-eight-lower-build",
-        "math.bnu-eight-lower-bank"
+        "math.bnu-eight-lower-bank",
+        "math.identify-equidistant-line-through-two-checks"
       ],
       "questions": [
         "math.prove-perpendicular-bisector-point-equidistant-from-endpoints.q1",
@@ -15194,7 +15249,9 @@
         "math.bnu-eight-lower-bank.r340-p38-basic",
         "math.bnu-eight-lower-bank.r340-p38-transfer",
         "math.convert-reflection-folding-to-an-equal-distance-right-triangle-equation.q1",
-        "math.convert-reflection-folding-to-an-equal-distance-right-triangle-equation.q3"
+        "math.convert-reflection-folding-to-an-equal-distance-right-triangle-equation.q3",
+        "math.identify-equidistant-line-through-two-checks.q1",
+        "math.identify-equidistant-line-through-two-checks.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15223,7 +15280,8 @@
         "math.bnu-eight-lower-split",
         "math.bnu-eight-lower-outer",
         "math.bnu-eight-lower-medians",
-        "math.bnu-eight-lower-cases"
+        "math.bnu-eight-lower-cases",
+        "math.nested-isosceles-equal-angle-strips"
       ],
       "questions": [
         "math.isosceles-triangle-equal-base-angles-by-congruent-halves.q1",
@@ -15283,7 +15341,9 @@
         "math.bnu-eight-lower-medians.r340-p46-transfer",
         "math.bnu-eight-lower-cases.r340-p53-basic",
         "math.bnu-eight-lower-cases.r340-p53-transfer",
-        "math.recover-isosceles-sides-from-two-cevian-conditions.q1"
+        "math.recover-isosceles-sides-from-two-cevian-conditions.q1",
+        "math.nested-isosceles-equal-angle-strips.q1",
+        "math.nested-isosceles-equal-angle-strips.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15411,7 +15471,9 @@
         "math.bnu-eight-lower-longest",
         "math.bnu-eight-lower-squares",
         "math.bnu-eight-lower-unique",
-        "math.encode-equally-spaced-right-triangle-sides-with-a-quadratic-equation"
+        "math.encode-equally-spaced-right-triangle-sides-with-a-quadratic-equation",
+        "math.equilateral-height-area-cutout",
+        "math.outer-square-perimeters-right-angle"
       ],
       "questions": [
         "math.prove-pythagoras-from-one-square-and-four-congruent-right-triangles.q1",
@@ -15644,7 +15706,11 @@
         "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle.q1",
         "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle.q3",
         "math.encode-equally-spaced-right-triangle-sides-with-a-quadratic-equation.q1",
-        "math.encode-equally-spaced-right-triangle-sides-with-a-quadratic-equation.q3"
+        "math.encode-equally-spaced-right-triangle-sides-with-a-quadratic-equation.q3",
+        "math.equilateral-height-area-cutout.q1",
+        "math.equilateral-height-area-cutout.q2",
+        "math.outer-square-perimeters-right-angle.q1",
+        "math.outer-square-perimeters-right-angle.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15661,7 +15727,8 @@
         "math.bnu-eight-lower-compass",
         "math.bnu-eight-lower-ladder",
         "math.bnu-eight-lower-missing",
-        "math.bnu-eight-lower-feet"
+        "math.bnu-eight-lower-feet",
+        "math.equal-altitudes-hypotenuse-legs"
       ],
       "questions": [
         "math.right-triangle-congruence-match-hypotenuse-and-one-leg.q1",
@@ -15681,7 +15748,9 @@
         "math.bnu-eight-lower-missing.r340-p32-basic",
         "math.bnu-eight-lower-missing.r340-p32-transfer",
         "math.bnu-eight-lower-feet.r340-p44-basic",
-        "math.bnu-eight-lower-feet.r340-p44-transfer"
+        "math.bnu-eight-lower-feet.r340-p44-transfer",
+        "math.equal-altitudes-hypotenuse-legs.q1",
+        "math.equal-altitudes-hypotenuse-legs.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -16891,7 +16960,8 @@
         "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof",
         "math.bnu-eight-upper-if-then",
         "math.bnu-eight-lower-truth",
-        "math.bnu-eight-lower-reflect"
+        "math.bnu-eight-lower-reflect",
+        "math.converse-maintain-quantifier"
       ],
       "questions": [
         "math.converse-swap-hypothesis-conclusion-test-counterexample.q1",
@@ -16904,7 +16974,9 @@
         "math.bnu-eight-lower-reflect.r340-p47-basic",
         "math.bnu-eight-lower-reflect.r340-p47-transfer",
         "math.distinguish-a-recorded-pythagorean-example-from-a-general-proposition-and-proof.paired-geometry-23",
-        "math.converse-swap-hypothesis-conclusion-test-counterexample.q3"
+        "math.converse-swap-hypothesis-conclusion-test-counterexample.q3",
+        "math.converse-maintain-quantifier.q1",
+        "math.converse-maintain-quantifier.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -17132,7 +17204,8 @@
         "math.reflect-polygon-coordinates-across-x-or-y-axis",
         "math.reflect-around-offset-horizontal-or-vertical-line-by-midpoint",
         "math.reflect-across-coordinate-diagonals-by-coordinate-swap",
-        "math.complete-a-symmetric-letter-by-matching-stroke-endpoints"
+        "math.complete-a-symmetric-letter-by-matching-stroke-endpoints",
+        "math.mirror-triangle-moving-vertices"
       ],
       "questions": [
         "math.construct-reflected-point-by-foot-and-equal-extension.q1",
@@ -17156,7 +17229,9 @@
         "math.reflect-across-coordinate-diagonals-by-coordinate-swap.q3",
         "math.reflect-across-coordinate-diagonals-by-coordinate-swap.q4",
         "math.complete-a-symmetric-letter-by-matching-stroke-endpoints.pep-eight-upper-chapter-review-p88-basic",
-        "math.complete-a-symmetric-letter-by-matching-stroke-endpoints.pep-eight-upper-chapter-review-p88-transfer"
+        "math.complete-a-symmetric-letter-by-matching-stroke-endpoints.pep-eight-upper-chapter-review-p88-transfer",
+        "math.mirror-triangle-moving-vertices.q1",
+        "math.mirror-triangle-moving-vertices.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -19914,7 +19989,10 @@
         "math.allow-repeat-labels-when-simulating-a-within-batch-collision",
         "math.compare-leaf-probabilities-in-a-tree-with-unequal-depths",
         "math.distinguish-any-match-from-designated-pair",
-        "math.compare-switching-after-informed-reveal"
+        "math.compare-switching-after-informed-reveal",
+        "math.guarantee-one-by-exhaustion",
+        "math.equal-chance-overlapping-events",
+        "math.eligible-days-restricted-calendar"
       ],
       "questions": [
         "math.encode-a-random-event-as-a-set-of-basic-outcomes.q1",
@@ -20069,7 +20147,13 @@
         "math.give-each-stage-in-an-ordered-random-result-a-fixed-role.r694-a-lu-p69-basic",
         "math.give-each-stage-in-an-ordered-random-result-a-fixed-role.r694-a-lu-p69-transfer",
         "math.complete-and-audit-a-two-stage-outcome-grid.r694-c-qd113-basic",
-        "math.complete-and-audit-a-two-stage-outcome-grid.r694-c-qd113-transfer"
+        "math.complete-and-audit-a-two-stage-outcome-grid.r694-c-qd113-transfer",
+        "math.guarantee-one-by-exhaustion.q1",
+        "math.guarantee-one-by-exhaustion.q2",
+        "math.equal-chance-overlapping-events.q1",
+        "math.equal-chance-overlapping-events.q2",
+        "math.eligible-days-restricted-calendar.q1",
+        "math.eligible-days-restricted-calendar.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -20286,7 +20370,9 @@
         "math.verify-sunset-switching-by-location-and-date",
         "math.derive-diagonal-pixel-density-using-a-fixed-resolution-and-a-length-unit",
         "math.bundle-baseline-in-fold-model",
-        "math.geometry-field-roles-overlap"
+        "math.geometry-field-roles-overlap",
+        "math.same-perimeter-tile-coverage",
+        "math.redundant-plumb-lines-on-plate"
       ],
       "questions": [
         "math.locate-thin-plate-center-by-two-plumb-lines-and-check.q1",
@@ -20336,7 +20422,11 @@
         "math.bundle-baseline-in-fold-model.q1",
         "math.bundle-baseline-in-fold-model.q2",
         "math.geometry-field-roles-overlap.q1",
-        "math.geometry-field-roles-overlap.q2"
+        "math.geometry-field-roles-overlap.q2",
+        "math.same-perimeter-tile-coverage.q1",
+        "math.same-perimeter-tile-coverage.q2",
+        "math.redundant-plumb-lines-on-plate.q1",
+        "math.redundant-plumb-lines-on-plate.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
