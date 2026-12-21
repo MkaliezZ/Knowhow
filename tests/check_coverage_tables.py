@@ -94,6 +94,38 @@ def check_summary_count(document, pattern, expected):
         raise ValueError(f"{document} 的覆盖摘要计数为 {values}，应为 {expected}")
 
 
+def check_relations(lines, report, topics, links):
+    """Count distinct endpoints in each subject and both directions of each link."""
+    same, cross, core = set(), set(), set()
+    cross_count = 0
+    for first, second in links:
+        a, b = topics[first][0], topics[second][0]
+        if a == b:
+            same.update((first, second))
+        else:
+            cross_count += 1
+            cross.update((first, second))
+            if a in PRIORITY and b in PRIORITY:
+                core.update((first, second))
+    if (len(links), cross_count) != (report["links"], report["cross_subject_links"]):
+        raise ValueError("当前关联条数与发布版不一致")
+
+    counts = [Counter(topics[k][0] for k in keys) for keys in (topics, same, cross)]
+    header = "| 学科 | 在库知识点 | 有同科关系 | 有直接跨科关系 |"
+    split = lines.index("## 其余八门普通学科的图谱关系")
+    priority = {s: [column[s] for column in counts] for s in PRIORITY}
+    priority["合计"] = [sum(column) for column in zip(*priority.values())]
+    check_counts(table(lines[:split], header), priority)
+    other = [s.removeprefix("高中") for s in OTHER]
+    check_counts(table(lines[split:], header), {s: [column[s] for column in counts] for s in other})
+    status = "content/standards/STATUS.md"
+    check_summary_count(status, r"限定在九科内，([\d,]+) 个知识点直接连接另一科", len(core))
+    check_summary_count(status, r"计入库内其他学科后，直接跨科的知识点有 ([\d,]+) 个", priority["合计"][2])
+    check_summary_count(status, r"全库有 ([\d,]+) 条有向关系", len(links))
+    check_summary_count(status, r"包括 ([\d,]+) 条学科内关系与", len(links) - cross_count)
+    check_summary_count(status, r"条学科内关系与 ([\d,]+) 条跨学科关系", cross_count)
+
+
 def main(executable):
     report = json.loads(subprocess.check_output(
         [str(executable.resolve()), "coverage", "--enforce"], cwd=ROOT
@@ -153,11 +185,14 @@ def main(executable):
     stages = table(lines, "| 学科 | 小学知识点／诊断题 |")
     topic_stages = {}
     question_topics = {}
+    links = []
     content = ROOT / "content"
     for path in [content / "curriculum.json", *sorted((content / "subjects").glob("*.json"))]:
         pack = json.loads(path.read_bytes())
         topic_stages.update({t["id"]: (t["subject"], t["band"]) for t in pack["topics"]})
         question_topics.update({q["id"]: q["topic"] for q in pack["questions"] if not q.get("preview")})
+        links.extend((e["prerequisite"], e["unlocks"]) for e in pack["links"])
+    check_relations(lines, report, topic_stages, links)
     topics_by_stage = Counter(topic_stages.values())
     questions_by_stage = Counter(topic_stages[topic] for topic in question_topics.values())
     for name, filename, compulsory, senior in [
@@ -178,7 +213,7 @@ def main(executable):
                        len(direct), coverage[name]["topics"]])
         values = [value for cell in stages[name] for value in cell.split("／")]
         check_counts({name: values}, {name: counts})
-    print("全科总表、十七科分册缺口、九科与其他八科覆盖统计、语数英学段与课标题证均与当前数据一致。")
+    print("全科总表、十七科分册缺口、同科与跨科关联、九科与其他八科覆盖统计、语数英学段与课标题证均与当前数据一致。")
 
 
 if __name__ == "__main__":

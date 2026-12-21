@@ -43,7 +43,7 @@
 | 33 | [40](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c20827e-c705-d730-8b0c-ce7402aeb905.t/zh-CN/1786675955086/transcode/image/40.jpg) | 27.5 二次函数的简单应用 · 第33页 · 由三次高度记录确定轨迹 | 从三个不同的输入输出关系确定二次式或发现退化 |
 | 34 | [41](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c20827e-c705-d730-8b0c-ce7402aeb905.t/zh-CN/1786675955086/transcode/image/41.jpg) | 27.5 二次函数的简单应用 · 第34页 · 限制水平距离后判断实际高度 | 在闭区间上寻找真正可取的最大值和最小值 |
 | 35 | [42](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c20827e-c705-d730-8b0c-ce7402aeb905.t/zh-CN/1786675955086/transcode/image/42.jpg) | 27.5 二次函数的简单应用 · 第35页 · 把单件利润与销量相乘 | 先从售价扣成本，再乘随价格变化的数量 |
-| 36 | [43](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c20827e-c705-d730-8b0c-ce7402aeb905.t/zh-CN/1786675955086/transcode/image/43.jpg) | 27.5 二次函数的简单应用 · 第36页 · 把坐标原点取在拱轴下方 | 用可行输入与顶点的距离量化峰值损失 |
+| 36 | [43](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c20827e-c705-d730-8b0c-ce7402aeb905.t/zh-CN/1786675955086/transcode/image/43.jpg) | 27.5 二次函数的简单应用 · 第36页 · 求喷泉水流的最高点和落点 | 用可行输入与顶点的距离量化峰值损失 |
 | 37 | [44](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c20827e-c705-d730-8b0c-ce7402aeb905.t/zh-CN/1786675955086/transcode/image/44.jpg) | 习题27.5 · 第37页 · 在实际限制内选择最佳工作点 | 在闭区间上寻找真正可取的最大值和最小值 |
 | 38 | [45](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c20827e-c705-d730-8b0c-ce7402aeb905.t/zh-CN/1786675955086/transcode/image/45.jpg) | 内容提要 · 第38页 · 概括一般式与顶点式中的最值 | 由顶点式读二次函数极值 |
 | 39 | [46](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1c20827e-c705-d730-8b0c-ce7402aeb905.t/zh-CN/1786675955086/transcode/image/46.jpg) | 内容提要 · 第39页 · 联结判别式、根数和横轴交点 | 把二次方程的根数解释成抛物线与横轴的相交、相切或不相交 |
