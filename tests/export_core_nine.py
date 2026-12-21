@@ -293,8 +293,11 @@ def politics_reading(table):
             raise ValueError(f'Duplicate politics reading: {key} / {volume}')
         seen.add((key, volume))
         entries = topic['editions']
+        # A later page-specific diagnosis can share the reading's URL. Keep the
+        # original reading location and require exactly one matching entry.
         book, = [e for e in entries if e['volume'] == volume and
-                 e.get('reference') == row['reference'] and has_page(e)]
+                 e.get('reference') == row['reference'] and has_page(e)
+                 and not e.get('diagnostic_questions')]
         sources = [e for e in entries if e.get('reference') == row['support']
                    and e.get('diagnostic_questions') and has_page(e)]
         if not sources or len({e['location'] for e in sources}) != 1:
