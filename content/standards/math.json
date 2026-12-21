@@ -5524,7 +5524,17 @@
         "math.internal-zero-receives-carry",
         "math.nearly-hundred-shortfall",
         "math.division-left-tens-ones",
-        "math.quotient-digit-switch"
+        "math.quotient-digit-switch",
+        "math.seat-count-fixed-or-temporary",
+        "math.repeated-digit-contribution-sum",
+        "math.zero-card-smallest-leading",
+        "math.large-target-equal-distance",
+        "math.quotient-extra-zero",
+        "math.split-two-digit-divisor",
+        "math.strict-fit-equality",
+        "math.doubled-both-factors",
+        "math.quotient-share-or-scale",
+        "math.two-symbol-carry-groups"
       ],
       "questions": [
         "math.large-integers-four-digit-groups.q1",
@@ -5644,7 +5654,27 @@
         "math.division-left-tens-ones.q1",
         "math.division-left-tens-ones.q2",
         "math.quotient-digit-switch.q1",
-        "math.quotient-digit-switch.q2"
+        "math.quotient-digit-switch.q2",
+        "math.seat-count-fixed-or-temporary.q1",
+        "math.seat-count-fixed-or-temporary.q2",
+        "math.repeated-digit-contribution-sum.q1",
+        "math.repeated-digit-contribution-sum.q2",
+        "math.zero-card-smallest-leading.q1",
+        "math.zero-card-smallest-leading.q2",
+        "math.large-target-equal-distance.q1",
+        "math.large-target-equal-distance.q2",
+        "math.quotient-extra-zero.q1",
+        "math.quotient-extra-zero.q2",
+        "math.split-two-digit-divisor.q1",
+        "math.split-two-digit-divisor.q2",
+        "math.strict-fit-equality.q1",
+        "math.strict-fit-equality.q2",
+        "math.doubled-both-factors.q1",
+        "math.doubled-both-factors.q2",
+        "math.quotient-share-or-scale.q1",
+        "math.quotient-share-or-scale.q2",
+        "math.two-symbol-carry-groups.q1",
+        "math.two-symbol-carry-groups.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5903,7 +5933,9 @@
         "math.recover-an-unchanged-factor-from-a-counting-error",
         "math.sum-gap-equalize",
         "math.product-target-partly-made",
-        "math.zero-per-group-or-no-group"
+        "math.zero-per-group-or-no-group",
+        "math.remaining-puzzle-shifts",
+        "math.fare-base-included"
       ],
       "questions": [
         "math.mixed-operations-priority-and-parentheses.q3",
@@ -5958,7 +5990,11 @@
         "math.product-target-partly-made.q1",
         "math.product-target-partly-made.q2",
         "math.zero-per-group-or-no-group.q1",
-        "math.zero-per-group-or-no-group.q2"
+        "math.zero-per-group-or-no-group.q2",
+        "math.remaining-puzzle-shifts.q1",
+        "math.remaining-puzzle-shifts.q2",
+        "math.fare-base-included.q1",
+        "math.fare-base-included.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5985,7 +6021,11 @@
         "math.bnu-four-upper-scale-pair",
         "math.bnu-four-upper-area-law",
         "math.bnu-four-upper-beat-repeat",
-        "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once"
+        "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once",
+        "math.swapped-or-redistributed",
+        "math.area-extension-label-match",
+        "math.unmarked-single-factor",
+        "math.crate-price-not-piece"
       ],
       "questions": [
         "math.associate-and-reorder-with-one-operation.q1",
@@ -6033,7 +6073,15 @@
         "math.bnu-four-upper-beat-repeat.bnu-four-upper-page-guide-p76-basic",
         "math.bnu-four-upper-beat-repeat.bnu-four-upper-page-guide-p76-transfer",
         "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once.four-upper-basic",
-        "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once.q3"
+        "math.repair-a-rounded-factor-product-by-adjusting-every-copy-exactly-once.q3",
+        "math.swapped-or-redistributed.q1",
+        "math.swapped-or-redistributed.q2",
+        "math.area-extension-label-match.q1",
+        "math.area-extension-label-match.q2",
+        "math.unmarked-single-factor.q1",
+        "math.unmarked-single-factor.q2",
+        "math.crate-price-not-piece.q1",
+        "math.crate-price-not-piece.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6201,7 +6249,8 @@
         "math.calculator-pattern-test-more-than-examples",
         "math.correct-a-single-calculator-entry",
         "math.jj4a-bn-key-pattern",
-        "math.jj4a-bn-input-check"
+        "math.jj4a-bn-input-check",
+        "math.calculator-swap-columns"
       ],
       "questions": [
         "math.calculator-clear-check-estimate-input.q3",
@@ -6217,7 +6266,9 @@
         "math.jj4a-bn-key-pattern.jijiao-four-upper-chapter-review-p83-basic",
         "math.jj4a-bn-key-pattern.jijiao-four-upper-chapter-review-p83-transfer",
         "math.jj4a-bn-input-check.jijiao-four-upper-chapter-review-p84-basic",
-        "math.jj4a-bn-input-check.jijiao-four-upper-chapter-review-p84-transfer"
+        "math.jj4a-bn-input-check.jijiao-four-upper-chapter-review-p84-transfer",
+        "math.calculator-swap-columns.q1",
+        "math.calculator-swap-columns.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6263,7 +6314,13 @@
         "math.combine-multiple-and-one-set",
         "math.many-items-price-gap",
         "math.chained-more-less-net",
-        "math.school-route-midday-return"
+        "math.school-route-midday-return",
+        "math.whole-bus-price-comparison",
+        "math.bundle-price-count-units",
+        "math.compare-speed-two-links",
+        "math.voucher-complete-thresholds",
+        "math.returned-change-new-quantity",
+        "math.travel-deadline-check"
       ],
       "questions": [
         "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total.q1",
@@ -6348,7 +6405,19 @@
         "math.chained-more-less-net.q1",
         "math.chained-more-less-net.q2",
         "math.school-route-midday-return.q1",
-        "math.school-route-midday-return.q2"
+        "math.school-route-midday-return.q2",
+        "math.whole-bus-price-comparison.q1",
+        "math.whole-bus-price-comparison.q2",
+        "math.bundle-price-count-units.q1",
+        "math.bundle-price-count-units.q2",
+        "math.compare-speed-two-links.q1",
+        "math.compare-speed-two-links.q2",
+        "math.voucher-complete-thresholds.q1",
+        "math.voucher-complete-thresholds.q2",
+        "math.returned-change-new-quantity.q1",
+        "math.returned-change-new-quantity.q2",
+        "math.travel-deadline-check.q1",
+        "math.travel-deadline-check.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6407,7 +6476,8 @@
         "math.cycle-window-count",
         "math.full-packs-versus-all-contained",
         "math.bottleneck-mixed-kits",
-        "math.clothing-pairs-filter"
+        "math.clothing-pairs-filter",
+        "math.waiting-overflow-tail"
       ],
       "questions": [
         "math.division-remainder.q1",
@@ -6473,7 +6543,9 @@
         "math.bottleneck-mixed-kits.q1",
         "math.bottleneck-mixed-kits.q2",
         "math.clothing-pairs-filter.q1",
-        "math.clothing-pairs-filter.q2"
+        "math.clothing-pairs-filter.q2",
+        "math.waiting-overflow-tail.q1",
+        "math.waiting-overflow-tail.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6598,7 +6670,11 @@
         "math.bnu-four-lower-corner-pack",
         "math.joint-origin-angle-check",
         "math.moving-angle-threshold",
-        "math.twin-clock-angle-type"
+        "math.twin-clock-angle-type",
+        "math.protractor-check-other-ray",
+        "math.half-right-angle-description",
+        "math.elapsed-clock-hand-turn",
+        "math.crossed-lines-recover-four"
       ],
       "questions": [
         "math.angle-size-opening-rays-length-irrelevant.q1",
@@ -6662,7 +6738,15 @@
         "math.moving-angle-threshold.q1",
         "math.moving-angle-threshold.q2",
         "math.twin-clock-angle-type.q1",
-        "math.twin-clock-angle-type.q2"
+        "math.twin-clock-angle-type.q2",
+        "math.protractor-check-other-ray.q1",
+        "math.protractor-check-other-ray.q2",
+        "math.half-right-angle-description.q1",
+        "math.half-right-angle-description.q2",
+        "math.elapsed-clock-hand-turn.q1",
+        "math.elapsed-clock-hand-turn.q2",
+        "math.crossed-lines-recover-four.q1",
+        "math.crossed-lines-recover-four.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7253,7 +7337,9 @@
         "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group",
         "math.combine-class-headcounts-with-unknown-row",
         "math.total-disjoint-age-groups-in-a-table",
-        "math.other-category-boundary"
+        "math.other-category-boundary",
+        "math.club-favourite-vs-membership",
+        "math.single-day-mass-projection"
       ],
       "questions": [
         "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals.q1",
@@ -7280,7 +7366,11 @@
         "math.total-disjoint-age-groups-in-a-table.sujiao-four-upper-chapter-review-p110-basic",
         "math.total-disjoint-age-groups-in-a-table.sujiao-four-upper-chapter-review-p110-transfer",
         "math.other-category-boundary.q1",
-        "math.other-category-boundary.q2"
+        "math.other-category-boundary.q2",
+        "math.club-favourite-vs-membership.q1",
+        "math.club-favourite-vs-membership.q2",
+        "math.single-day-mass-projection.q1",
+        "math.single-day-mass-projection.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7299,7 +7389,9 @@
         "math.choose-a-grid-step-that-fits-the-largest-bar-with-exact-grid-tops",
         "math.read-a-horizontal-bar-between-numbered-marks-by-its-small-intervals",
         "math.bnu-four-upper-table-bars",
-        "math.bnu-four-lower-chart-scale"
+        "math.bnu-four-lower-chart-scale",
+        "math.rescale-odd-bar",
+        "math.compare-long-bar-labels"
       ],
       "questions": [
         "math.draw-bar-chart-axes-scale-and-width.q1",
@@ -7322,7 +7414,11 @@
         "math.bnu-four-upper-table-bars.bnu-four-upper-page-guide-p96-basic",
         "math.bnu-four-upper-table-bars.bnu-four-upper-page-guide-p96-transfer",
         "math.bnu-four-lower-chart-scale.bnu-four-lower-page-guide-p87-basic",
-        "math.bnu-four-lower-chart-scale.bnu-four-lower-page-guide-p87-transfer"
+        "math.bnu-four-lower-chart-scale.bnu-four-lower-page-guide-p87-transfer",
+        "math.rescale-odd-bar.q1",
+        "math.rescale-odd-bar.q2",
+        "math.compare-long-bar-labels.q1",
+        "math.compare-long-bar-labels.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7642,7 +7738,10 @@
         "math.check-the-circular-order-of-an-eight-direction-dial",
         "math.pep4a-map-origin",
         "math.pep4a-route-replay",
-        "math.jj4a-compass"
+        "math.jj4a-compass",
+        "math.treasure-ambiguous-near-far",
+        "math.treasure-two-origin-clues",
+        "math.clock-direction-opposite-view"
       ],
       "questions": [
         "math.relative-directions-eight-point-between-cardinals.q1",
@@ -7670,7 +7769,13 @@
         "math.pep4a-route-replay.pep-four-upper-chapter-review-p106-basic",
         "math.pep4a-route-replay.pep-four-upper-chapter-review-p106-transfer",
         "math.jj4a-compass.jijiao-four-upper-chapter-review-p119-basic",
-        "math.jj4a-compass.jijiao-four-upper-chapter-review-p119-transfer"
+        "math.jj4a-compass.jijiao-four-upper-chapter-review-p119-transfer",
+        "math.treasure-ambiguous-near-far.q1",
+        "math.treasure-ambiguous-near-far.q2",
+        "math.treasure-two-origin-clues.q1",
+        "math.treasure-two-origin-clues.q2",
+        "math.clock-direction-opposite-view.q1",
+        "math.clock-direction-opposite-view.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -21365,7 +21470,8 @@
         "math.jj4a-bn-big-level",
         "math.jj4a-bn-ten-trade",
         "math.jj4a-bn-repeat-digit",
-        "math.jj4a-bn-counting-tools"
+        "math.jj4a-bn-counting-tools",
+        "math.ten-thousand-whole-laps"
       ],
       "questions": [
         "math.large-integers-four-digit-groups.q1",
@@ -21397,7 +21503,9 @@
         "math.jj4a-bn-repeat-digit.jijiao-four-upper-chapter-review-p78-basic",
         "math.jj4a-bn-repeat-digit.jijiao-four-upper-chapter-review-p78-transfer",
         "math.jj4a-bn-counting-tools.jijiao-four-upper-chapter-review-p82-basic",
-        "math.jj4a-bn-counting-tools.jijiao-four-upper-chapter-review-p82-transfer"
+        "math.jj4a-bn-counting-tools.jijiao-four-upper-chapter-review-p82-transfer",
+        "math.ten-thousand-whole-laps.q1",
+        "math.ten-thousand-whole-laps.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22321,13 +22429,19 @@
       "outcome": "在给定材料中根据历法与同刻日影解释日期和季节。",
       "topics": [
         "math.clock-convert-twelve-to-twentyfour-context",
-        "math.infer-a-solstice-from-comparable-noon-shadow-records"
+        "math.infer-a-solstice-from-comparable-noon-shadow-records",
+        "math.gnomon-marker-ruler",
+        "math.shadow-comparable-log"
       ],
       "questions": [
         "math.clock-convert-twelve-to-twentyfour-context.q1",
         "math.clock-convert-twelve-to-twentyfour-context.q4",
         "math.infer-a-solstice-from-comparable-noon-shadow-records.q1",
-        "math.infer-a-solstice-from-comparable-noon-shadow-records.q2"
+        "math.infer-a-solstice-from-comparable-noon-shadow-records.q2",
+        "math.gnomon-marker-ruler.q1",
+        "math.gnomon-marker-ruler.q2",
+        "math.shadow-comparable-log.q1",
+        "math.shadow-comparable-log.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
