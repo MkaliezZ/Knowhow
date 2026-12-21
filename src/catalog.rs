@@ -2800,6 +2800,58 @@ mod tests {
                 ("第2课 谁的植物长得好", None, None),
             ),
         ]);
+        // These topics gained their first placement in the volume. A separate
+        // topic already supplies the pair under the unqualified lesson title.
+        let mut first_placements = BTreeMap::from([
+            (
+                (
+                    "science.monitor-a-self-directed-science-learning-plan",
+                    "六年级下册",
+                    46,
+                ),
+                "第11课 人类探索宇宙的历程",
+            ),
+            (
+                (
+                    "science.sketch-location-assembly-annotation",
+                    "四年级下册",
+                    59,
+                ),
+                "第18课 制作日晷",
+            ),
+            (
+                ("science.joint-reinforcement-holds-load", "四年级下册", 61),
+                "第18课 制作日晷",
+            ),
+            (
+                ("science.runoff-ground-cover-compare", "六年级上册", 55),
+                "第12课 流水对地表形态的影响",
+            ),
+            (
+                (
+                    "science.sediment-deposition-current-model",
+                    "六年级上册",
+                    56,
+                ),
+                "第12课 流水对地表形态的影响",
+            ),
+            (
+                ("science.hazard-map-route-exposure", "六年级上册", 57),
+                "第12课 流水对地表形态的影响",
+            ),
+            (
+                (
+                    "science.environment-sign-action-reason-test",
+                    "六年级上册",
+                    79,
+                ),
+                "第16课 资源的循环利用",
+            ),
+            (
+                ("science.seed-germination-needs", "四年级上册", 5),
+                "第1课 植物的种子",
+            ),
+        ]);
         for (grade, volume, resource, lessons, offset) in [
             (
                 1,
@@ -2952,8 +3004,10 @@ mod tests {
                             );
                         }
                     }
-                    let original = new_lessons.remove(&(topic.id.as_str(), volume, page));
-                    if let Some((expected, _, _)) = original {
+                    let key = (topic.id.as_str(), volume, page);
+                    let original = new_lessons.remove(&key);
+                    let first = first_placements.remove(&key);
+                    if let Some(expected) = first.or(original.map(|(lesson, _, _)| lesson)) {
                         assert!(scoped_placement);
                         assert_eq!(lesson, expected);
                         let filter = Filter {
@@ -2976,31 +3030,48 @@ mod tests {
                             "{volume} {lesson} 缺少原课名下的题组"
                         );
                     }
-                    assert!(
-                        topic.editions.iter().any(|old| {
-                            if old.name != entry.name
-                                || old.volume != volume
-                                || old.grade != Some(grade)
-                            {
-                                return false;
-                            }
-                            if let Some((_, unit, chapter)) = original {
-                                return old.unit.as_deref() == unit
-                                    && old.chapter.as_deref() == chapter
-                                    && old.diagnostic_questions.is_empty();
-                            }
-                            if scoped_placement {
-                                return old.unit == entry.unit
-                                    && old.chapter != entry.chapter
-                                    && !old.diagnostic_questions.contains(basic)
-                                    && !old.diagnostic_questions.contains(transfer);
-                            }
-                            old.chapter.as_deref() == Some(lesson)
-                                && old.diagnostic_questions.contains(basic)
-                                && old.diagnostic_questions.contains(transfer)
-                        }),
-                        "{volume} {lesson} 缺少对应的原有课名或单元入口"
-                    );
+                    if first.is_some() {
+                        assert!(original.is_none());
+                        assert_eq!(
+                            topic
+                                .editions
+                                .iter()
+                                .filter(|other| {
+                                    other.name == entry.name
+                                        && other.volume == volume
+                                        && other.grade == Some(grade)
+                                })
+                                .count(),
+                            1,
+                            "{volume} {lesson} 应为该知识点在此册的首次登记"
+                        );
+                    } else {
+                        assert!(
+                            topic.editions.iter().any(|old| {
+                                if old.name != entry.name
+                                    || old.volume != volume
+                                    || old.grade != Some(grade)
+                                {
+                                    return false;
+                                }
+                                if let Some((_, unit, chapter)) = original {
+                                    return old.unit.as_deref() == unit
+                                        && old.chapter.as_deref() == chapter
+                                        && old.diagnostic_questions.is_empty();
+                                }
+                                if scoped_placement {
+                                    return old.unit == entry.unit
+                                        && old.chapter != entry.chapter
+                                        && !old.diagnostic_questions.contains(basic)
+                                        && !old.diagnostic_questions.contains(transfer);
+                                }
+                                old.chapter.as_deref() == Some(lesson)
+                                    && old.diagnostic_questions.contains(basic)
+                                    && old.diagnostic_questions.contains(transfer)
+                            }),
+                            "{volume} {lesson} 缺少对应的原有课名或单元入口"
+                        );
+                    }
                     numbered_lessons.insert(number);
                 }
             }
@@ -3009,6 +3080,10 @@ mod tests {
                 "{volume} 缺少已定位的课次"
             );
         }
+        assert!(
+            first_placements.is_empty(),
+            "缺少首次登记 {first_placements:?}"
+        );
         assert!(new_lessons.is_empty(), "缺少跨单元补配题 {new_lessons:?}");
     }
 

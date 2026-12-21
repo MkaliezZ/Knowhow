@@ -8114,7 +8114,12 @@
         "math.opposite-factor-shifts",
         "math.decimal-board-seam",
         "math.shared-reduction-per-item",
-        "math.recurring-prefix-digit"
+        "math.recurring-prefix-digit",
+        "math.fraction-active-minutes",
+        "math.second-cut-inside-strip",
+        "math.fractional-product-between",
+        "math.reciprocal-order-pivot",
+        "math.subdivide-for-sharing"
       ],
       "questions": [
         "math.fraction-common-denominator.q1",
@@ -8280,7 +8285,17 @@
         "math.shared-reduction-per-item.q1",
         "math.shared-reduction-per-item.q2",
         "math.recurring-prefix-digit.q1",
-        "math.recurring-prefix-digit.q2"
+        "math.recurring-prefix-digit.q2",
+        "math.fraction-active-minutes.q1",
+        "math.fraction-active-minutes.q2",
+        "math.second-cut-inside-strip.q1",
+        "math.second-cut-inside-strip.q2",
+        "math.fractional-product-between.q1",
+        "math.fractional-product-between.q2",
+        "math.reciprocal-order-pivot.q1",
+        "math.reciprocal-order-pivot.q2",
+        "math.subdivide-for-sharing.q1",
+        "math.subdivide-for-sharing.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8407,7 +8422,8 @@
         "math.reverse-number-trick",
         "math.separate-single-double-price",
         "math.separate-table-rows",
-        "math.nesting-stack-first-height"
+        "math.nesting-stack-first-height",
+        "math.spiral-neighbor-check"
       ],
       "questions": [
         "math.literal-formula-express-varying-quantity.q1",
@@ -8452,7 +8468,9 @@
         "math.separate-table-rows.q1",
         "math.separate-table-rows.q2",
         "math.nesting-stack-first-height.q1",
-        "math.nesting-stack-first-height.q2"
+        "math.nesting-stack-first-height.q2",
+        "math.spiral-neighbor-check.q1",
+        "math.spiral-neighbor-check.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8624,7 +8642,15 @@
         "math.decimal-hour-average-recheck",
         "math.restore-decimal-factor-base",
         "math.mean-over-date-boundary",
-        "math.impossible-leg-count"
+        "math.impossible-leg-count",
+        "math.intermediate-benchmark",
+        "math.sleep-whole-clock",
+        "math.fraction-time-common-window",
+        "math.remaining-capacity-parts",
+        "math.separate-fixed-and-share",
+        "math.compare-work-bases",
+        "math.term-deadline-screen",
+        "math.chain-join-difference"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
@@ -8761,7 +8787,23 @@
         "math.mean-over-date-boundary.q1",
         "math.mean-over-date-boundary.q2",
         "math.impossible-leg-count.q1",
-        "math.impossible-leg-count.q2"
+        "math.impossible-leg-count.q2",
+        "math.intermediate-benchmark.q1",
+        "math.intermediate-benchmark.q2",
+        "math.sleep-whole-clock.q1",
+        "math.sleep-whole-clock.q2",
+        "math.fraction-time-common-window.q1",
+        "math.fraction-time-common-window.q2",
+        "math.remaining-capacity-parts.q1",
+        "math.remaining-capacity-parts.q2",
+        "math.separate-fixed-and-share.q1",
+        "math.separate-fixed-and-share.q2",
+        "math.compare-work-bases.q1",
+        "math.compare-work-bases.q2",
+        "math.term-deadline-screen.q1",
+        "math.term-deadline-screen.q2",
+        "math.chain-join-difference.q1",
+        "math.chain-join-difference.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8906,7 +8948,13 @@
         "math.bnu-six-upper-rim-increment",
         "math.bnu-six-upper-mirror-fit",
         "math.use-two-radii-to-recover-a-diameter",
-        "math.include-the-diameter-when-the-perimeter-is-the-closed-boundary-of-a-semicircular-piece"
+        "math.include-the-diameter-when-the-perimeter-is-the-closed-boundary-of-a-semicircular-piece",
+        "math.row-of-equal-discs",
+        "math.broken-semicircle-route",
+        "math.wrapped-multiple-turns",
+        "math.rejoined-boundary",
+        "math.ring-span-reading",
+        "math.swinging-arm-trace"
       ],
       "questions": [
         "math.construct-circle-fixed-center-radius.q2",
@@ -9019,7 +9067,19 @@
         "math.use-two-radii-to-recover-a-diameter.r661.transfer",
         "math.include-the-diameter-when-the-perimeter-is-the-closed-boundary-of-a-semicircular-piece.q1",
         "math.include-the-diameter-when-the-perimeter-is-the-closed-boundary-of-a-semicircular-piece.q3",
-        "math.work-out-a-starting-offset-that-equalizes-track-distances-for-a-given-finish.q3"
+        "math.work-out-a-starting-offset-that-equalizes-track-distances-for-a-given-finish.q3",
+        "math.row-of-equal-discs.q1",
+        "math.row-of-equal-discs.q2",
+        "math.broken-semicircle-route.q1",
+        "math.broken-semicircle-route.q2",
+        "math.wrapped-multiple-turns.q1",
+        "math.wrapped-multiple-turns.q2",
+        "math.rejoined-boundary.q1",
+        "math.rejoined-boundary.q2",
+        "math.ring-span-reading.q1",
+        "math.ring-span-reading.q2",
+        "math.swinging-arm-trace.q1",
+        "math.swinging-arm-trace.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9497,7 +9557,8 @@
         "math.pep6a-angle-base",
         "math.pep6a-move-origin",
         "math.pep6a-locate-data",
-        "math.pep6a-flip-view"
+        "math.pep6a-flip-view",
+        "math.bearing-dual-description"
       ],
       "questions": [
         "math.bearing-from-reference-and-measured-distance.q1",
@@ -9517,7 +9578,9 @@
         "math.pep6a-locate-data.pep-six-upper-chapter-review-p10-basic",
         "math.pep6a-locate-data.pep-six-upper-chapter-review-p10-transfer",
         "math.pep6a-flip-view.pep-six-upper-chapter-review-p12-basic",
-        "math.pep6a-flip-view.pep-six-upper-chapter-review-p12-transfer"
+        "math.pep6a-flip-view.pep-six-upper-chapter-review-p12-transfer",
+        "math.bearing-dual-description.q1",
+        "math.bearing-dual-description.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9787,7 +9850,8 @@
         "math.daily-line-total",
         "math.line-axis-break-scale",
         "math.line-tie-vs-overtake",
-        "math.chart-purpose-change"
+        "math.chart-purpose-change",
+        "math.sector-smaller-whole"
       ],
       "questions": [
         "math.line-chart-change-rate.q1",
@@ -9820,7 +9884,9 @@
         "math.line-tie-vs-overtake.q1",
         "math.line-tie-vs-overtake.q2",
         "math.chart-purpose-change.q1",
-        "math.chart-purpose-change.q2"
+        "math.chart-purpose-change.q2",
+        "math.sector-smaller-whole.q1",
+        "math.sector-smaller-whole.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9878,7 +9944,15 @@
         "math.bnu-six-upper-term-total",
         "math.bnu-six-upper-receipt-choice",
         "math.category-share-from-bar-counts",
-        "math.reverse-percent-comparison-base"
+        "math.reverse-percent-comparison-base",
+        "math.single-shot-evidence",
+        "math.label-local-percent",
+        "math.discount-phrase-owner",
+        "math.compare-rounded-rates",
+        "math.distinguish-fewer-last-year",
+        "math.round-trip-rate-base",
+        "math.infer-annual-interest",
+        "math.threshold-before-or-after"
       ],
       "questions": [
         "math.pie-chart-share-total.q1",
@@ -9952,7 +10026,23 @@
         "math.category-share-from-bar-counts.r664.transfer",
         "math.reverse-percent-comparison-base.r664.basic",
         "math.reverse-percent-comparison-base.r664.transfer",
-        "math.pie-chart-rounded-labels-sum-and-precision.pep-six-lower-96-basic"
+        "math.pie-chart-rounded-labels-sum-and-precision.pep-six-lower-96-basic",
+        "math.single-shot-evidence.q1",
+        "math.single-shot-evidence.q2",
+        "math.label-local-percent.q1",
+        "math.label-local-percent.q2",
+        "math.discount-phrase-owner.q1",
+        "math.discount-phrase-owner.q2",
+        "math.compare-rounded-rates.q1",
+        "math.compare-rounded-rates.q2",
+        "math.distinguish-fewer-last-year.q1",
+        "math.distinguish-fewer-last-year.q2",
+        "math.round-trip-rate-base.q1",
+        "math.round-trip-rate-base.q2",
+        "math.infer-annual-interest.q1",
+        "math.infer-annual-interest.q2",
+        "math.threshold-before-or-after.q1",
+        "math.threshold-before-or-after.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9966,7 +10056,9 @@
         "math.data-choose-bar-line-pie-by-question",
         "math.weighted-proportions-pool-parts-and-denominators",
         "math.line-chart-short-prediction-validate-with-new-observation",
-        "math.bnu-six-upper-nested-age"
+        "math.bnu-six-upper-nested-age",
+        "math.hypothetical-return-threshold",
+        "math.pie-even-if-hundred"
       ],
       "questions": [
         "math.data-choose-bar-line-pie-by-question.q3",
@@ -9978,10 +10070,15 @@
         "math.line-chart-short-prediction-validate-with-new-observation.q2",
         "math.line-chart-short-prediction-validate-with-new-observation.q3",
         "math.bnu-six-upper-nested-age.bnu-six-upper-page-guide-p92-basic",
-        "math.bnu-six-upper-nested-age.bnu-six-upper-page-guide-p92-transfer"
+        "math.bnu-six-upper-nested-age.bnu-six-upper-page-guide-p92-transfer",
+        "math.hypothetical-return-threshold.q1",
+        "math.hypothetical-return-threshold.q2",
+        "math.pie-even-if-hundred.q1",
+        "math.pie-even-if-hundred.q2"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -10139,7 +10236,8 @@
         "math.pep6a-lane-start",
         "math.pep6a-track-survey",
         "math.pep6a-fixtures",
-        "math.count-matches-in-a-single-round-robin"
+        "math.count-matches-in-a-single-round-robin",
+        "math.score-choice-before-trial"
       ],
       "questions": [
         "math.sports-team-points-and-tie-break-by-priority.q1",
@@ -10159,7 +10257,9 @@
         "math.count-matches-in-a-single-round-robin.r661.basic",
         "math.count-matches-in-a-single-round-robin.r661.transfer",
         "math.sports-team-points-and-tie-break-by-priority.r687.basic",
-        "math.sports-team-points-and-tie-break-by-priority.r687.transfer"
+        "math.sports-team-points-and-tie-break-by-priority.r687.transfer",
+        "math.score-choice-before-trial.q1",
+        "math.score-choice-before-trial.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10174,7 +10274,8 @@
         "math.meal-plan-check-multiple-given-constraints",
         "math.bnu-six-upper-meal-total",
         "math.bnu-six-upper-plate-record",
-        "math.bnu-six-upper-plate-check"
+        "math.bnu-six-upper-plate-check",
+        "math.serving-order-reversal"
       ],
       "questions": [
         "math.meal-mass-and-nutrient-percentage-denominator.q1",
@@ -10192,10 +10293,13 @@
         "math.bnu-six-upper-plate-check.bnu-six-upper-page-guide-p104-basic",
         "math.bnu-six-upper-plate-check.bnu-six-upper-page-guide-p104-transfer",
         "math.meal-plan-check-multiple-given-constraints.r687.basic",
-        "math.meal-plan-check-multiple-given-constraints.r687.transfer"
+        "math.meal-plan-check-multiple-given-constraints.r687.transfer",
+        "math.serving-order-reversal.q1",
+        "math.serving-order-reversal.q2"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -22745,7 +22849,8 @@
         "math.fraction-sum-mixed-decimal-choose-exact-notation",
         "math.subtract-fraction-bracket",
         "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions",
-        "math.recover-group-average-residual"
+        "math.recover-group-average-residual",
+        "math.common-and-extra-portions"
       ],
       "questions": [
         "math.fraction-common-denominator.q1",
@@ -22759,7 +22864,9 @@
         "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions.pep-g6u-p38-basic",
         "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions.pep-g6u-p38-transfer",
         "math.recover-group-average-residual.q1",
-        "math.recover-group-average-residual.q2"
+        "math.recover-group-average-residual.q2",
+        "math.common-and-extra-portions.q1",
+        "math.common-and-extra-portions.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -23137,28 +23244,36 @@
       "section": "第三学段 · 图形与几何 · 图形的位置与运动学业要求 · 用参照点、方向和距离确定位置 · 印刷第34页",
       "outcome": "在给定材料中用参照点、方向和距离确定位置。",
       "topics": [
-        "math.bearing-from-reference-and-measured-distance"
+        "math.bearing-from-reference-and-measured-distance",
+        "math.grid-reverse-steps"
       ],
       "questions": [
         "math.bearing-from-reference-and-measured-distance.q1",
-        "math.bearing-from-reference-and-measured-distance.q3"
+        "math.bearing-from-reference-and-measured-distance.q3",
+        "math.grid-reverse-steps.q1",
+        "math.grid-reverse-steps.q2"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
       "section": "第三学段 · 图形与几何 · 图形的位置与运动学业要求 · 按有序数对在方格中定位 · 印刷第34页",
       "outcome": "在给定材料中按有序数对在方格中定位。",
       "topics": [
-        "math.ordered-pair-grid-column-row-natural-position"
+        "math.ordered-pair-grid-column-row-natural-position",
+        "math.seat-count-back"
       ],
       "questions": [
         "math.ordered-pair-grid-column-row-natural-position.q1",
-        "math.ordered-pair-grid-column-row-natural-position.q2"
+        "math.ordered-pair-grid-column-row-natural-position.q2",
+        "math.seat-count-back.q1",
+        "math.seat-count-back.q2"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
@@ -23302,13 +23417,16 @@
       "outcome": "在给定材料中按问题选择合适的统计图并解释数据。",
       "topics": [
         "math.data-choose-bar-line-pie-by-question",
-        "math.bar-or-line-purpose"
+        "math.bar-or-line-purpose",
+        "math.separate-average-from-share"
       ],
       "questions": [
         "math.data-choose-bar-line-pie-by-question.q3",
         "math.data-choose-bar-line-pie-by-question.q2",
         "math.bar-or-line-purpose.pep-five-lower-chapter-review-p111-basic",
-        "math.bar-or-line-purpose.pep-five-lower-chapter-review-p111-transfer"
+        "math.bar-or-line-purpose.pep-five-lower-chapter-review-p111-transfer",
+        "math.separate-average-from-share.q1",
+        "math.separate-average-from-share.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -23412,7 +23530,8 @@
         "math.sports-success-rate-compare-different-attempts",
         "math.pep6b-finish-order",
         "math.pep6a-sport-query",
-        "math.bnu-six-upper-target-rate"
+        "math.bnu-six-upper-target-rate",
+        "math.tied-cutoff-rule"
       ],
       "questions": [
         "math.sports-team-points-and-tie-break-by-priority.q1",
@@ -23424,7 +23543,9 @@
         "math.pep6a-sport-query.pep-six-upper-chapter-review-p74-basic",
         "math.pep6a-sport-query.pep-six-upper-chapter-review-p74-transfer",
         "math.bnu-six-upper-target-rate.bnu-six-upper-page-guide-p75-basic",
-        "math.bnu-six-upper-target-rate.bnu-six-upper-page-guide-p75-transfer"
+        "math.bnu-six-upper-target-rate.bnu-six-upper-page-guide-p75-transfer",
+        "math.tied-cutoff-rule.q1",
+        "math.tied-cutoff-rule.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -23438,7 +23559,8 @@
         "math.meal-mass-and-nutrient-percentage-denominator",
         "math.meal-plan-check-multiple-given-constraints",
         "math.bnu-six-upper-plate-fraction",
-        "math.bnu-six-upper-evidence-change"
+        "math.bnu-six-upper-evidence-change",
+        "math.lunch-response-bases"
       ],
       "questions": [
         "math.meal-mass-and-nutrient-percentage-denominator.q1",
@@ -23448,10 +23570,13 @@
         "math.bnu-six-upper-plate-fraction.bnu-six-upper-page-guide-p105-basic",
         "math.bnu-six-upper-plate-fraction.bnu-six-upper-page-guide-p105-transfer",
         "math.bnu-six-upper-evidence-change.bnu-six-upper-page-guide-p107-basic",
-        "math.bnu-six-upper-evidence-change.bnu-six-upper-page-guide-p107-transfer"
+        "math.bnu-six-upper-evidence-change.bnu-six-upper-page-guide-p107-transfer",
+        "math.lunch-response-bases.q1",
+        "math.lunch-response-bases.q2"
       ],
       "evidence_sources": [
-        "moe-math-2022"
+        "moe-math-2022",
+        "moe-math-2025"
       ]
     },
     {
