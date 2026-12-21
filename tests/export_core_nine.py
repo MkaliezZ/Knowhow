@@ -2,7 +2,7 @@
 import collections, json, pathlib, re
 P = pathlib.Path
 import itertools, sys, csv, io, zipfile
-from page_reference import has_page
+from page_reference import has_page, page_numbers
 from core_prompt_check import check_templates, check_text_key
 root = P(sys.argv[1]) / 'content'
 names = '语文 数学 英语 物理 化学 生物 历史 地理 道德与法治'.split()
@@ -757,21 +757,10 @@ def five_four_routes(table, selected):
             if basis:
                 local_grades[code] = basis
             choices[k].append((code, ref))
-            # Keep printed, PDF and preview numbering independent. Never infer an offset.
-            pages = re.match(r'印刷第\s*([1-9]\d*)\s*页（PDF\s*第\s*([1-9]\d*)\s*页(?:，国家平台第\s*([1-9]\d*)\s*图)?）',
-                             e.get('location') or '')
-            printed = preview = ''
-            if pages:
-                printed, pdf, preview = pages.groups('')
-                if not e['reference'].endswith('#page=' + pdf):
-                    raise ValueError(f'PDF page conflicts with location: {k}')
-            elif match := (re.search(r'（国家平台第 ([1-9]\d*) 图(?:，本册原图)?）', e.get('location') or '')
-                           or re.search(r' · 国家平台第 ([1-9]\d*) 图', e.get('location') or '')):
-                preview = match[1]
-                if not e['reference'].endswith('/image/' + preview + '.jpg'):
-                    raise ValueError(f'Preview number conflicts with location: {k}')
-                if page := re.match(r'印刷第 ([1-9]\d*) 页', e['location']):
-                    printed = page[1]
+            try:
+                printed, preview = page_numbers(e)
+            except ValueError as err:
+                raise ValueError(f'{err}: {k}') from err
             index.append([code, topic['subject'], *ref[1:3], ref[0], e.get('unit', ''), e['chapter'],
                           printed, preview, k, topic['title'], topic['grade'], *ref[-2:],
                           e['reference'], e.get('reader', ''), ''])
@@ -1998,7 +1987,8 @@ with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED) as z:
         'shortcuts.csv 仅列可借用通用选练缩短的跨科分支，从原起点出发。'
         'general-review.csv 按步骤列主路径借用通用练习的原因。选练来源是记录号时可回查对应登记页，'
         '通用选练需另核版本。册次年级用于选题，不修改主年级。逆向查阅的理由保留原方向。'
-        '按学科和题号查配套练习包。edition- 开头的记录按学科文件登记，页码见 steps.csv 位置列。'
+        '按学科和题号查配套练习包。edition- 开头的记录按学科文件登记。印刷页保留原有页段，'
+        '平台图序按明确标注或平台原图链接填写。两列分别读取，空栏请核对 steps.csv 位置列。'
         '册名明确写出年级时按册名补读年级。历史按高格庄中心初级中学的用书方案，涉及历史的路径也受此限制，详见 history-schedule.csv。'
         'chapters.csv 把章节指向同册页段内已有题组，不表示逐页配题。review.csv 列出尚未定位的缺项。'
         '仅覆盖已登记位置，未逐页重读，未重算图片哈希。').encode('utf-8-sig'))
