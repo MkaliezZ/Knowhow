@@ -8109,7 +8109,12 @@
         "math.decimal-long-division-place-wise-by-integer",
         "math.fraction-table-residual-column",
         "math.fraction-plan-excess",
-        "math.halving-sum-complement"
+        "math.halving-sum-complement",
+        "math.cents-part-carries",
+        "math.opposite-factor-shifts",
+        "math.decimal-board-seam",
+        "math.shared-reduction-per-item",
+        "math.recurring-prefix-digit"
       ],
       "questions": [
         "math.fraction-common-denominator.q1",
@@ -8265,7 +8270,17 @@
         "math.fraction-plan-excess.q1",
         "math.fraction-plan-excess.q2",
         "math.halving-sum-complement.q1",
-        "math.halving-sum-complement.q2"
+        "math.halving-sum-complement.q2",
+        "math.cents-part-carries.q1",
+        "math.cents-part-carries.q2",
+        "math.opposite-factor-shifts.q1",
+        "math.opposite-factor-shifts.q2",
+        "math.decimal-board-seam.q1",
+        "math.decimal-board-seam.q2",
+        "math.shared-reduction-per-item.q1",
+        "math.shared-reduction-per-item.q2",
+        "math.recurring-prefix-digit.q1",
+        "math.recurring-prefix-digit.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8282,7 +8297,8 @@
         "math.bnu-four-lower-equation-badge",
         "math.bnu-five-upper-pans-strip",
         "math.pep6b-substitute-blocks",
-        "math.preserve-balance-by-equal-additions"
+        "math.preserve-balance-by-equal-additions",
+        "math.undo-equal-scaling"
       ],
       "questions": [
         "math.equal-operation-on-both-sides-one-step.q1",
@@ -8302,7 +8318,9 @@
         "math.pep6b-substitute-blocks.pep-six-lower-chapter-review-p101-basic",
         "math.pep6b-substitute-blocks.pep-six-lower-chapter-review-p101-transfer",
         "math.preserve-balance-by-equal-additions.r659.basic",
-        "math.preserve-balance-by-equal-additions.r659.transfer"
+        "math.preserve-balance-by-equal-additions.r659.transfer",
+        "math.undo-equal-scaling.q1",
+        "math.undo-equal-scaling.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8324,7 +8342,8 @@
         "math.bnu-five-upper-footprint-change",
         "math.bnu-five-upper-leaf-sample",
         "math.bnu-five-upper-leaf-report",
-        "math.bound-a-circle-area-with-full-and-boundary-grid-cells"
+        "math.bound-a-circle-area-with-full-and-boundary-grid-cells",
+        "math.budget-residual-upper-expense"
       ],
       "questions": [
         "math.estimate-large-count-by-representative-units.q2",
@@ -8359,7 +8378,9 @@
         "math.bound-a-circle-area-with-full-and-boundary-grid-cells.pep-g6u-p60-basic",
         "math.bound-a-circle-area-with-full-and-boundary-grid-cells.pep-g6u-p60-transfer",
         "math.estimate-large-count-by-representative-units.r687.basic",
-        "math.estimate-large-count-by-representative-units.r687.transfer"
+        "math.estimate-large-count-by-representative-units.r687.transfer",
+        "math.budget-residual-upper-expense.q1",
+        "math.budget-residual-upper-expense.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8382,7 +8403,11 @@
         "math.pep5a-row-rule",
         "math.bnu-five-upper-frog-count",
         "math.bnu-six-upper-seat-count",
-        "math.variable-purchase-swap"
+        "math.variable-purchase-swap",
+        "math.reverse-number-trick",
+        "math.separate-single-double-price",
+        "math.separate-table-rows",
+        "math.nesting-stack-first-height"
       ],
       "questions": [
         "math.literal-formula-express-varying-quantity.q1",
@@ -8419,7 +8444,15 @@
         "math.linear-count-schedule-offset-start.q3",
         "math.number-pattern-consecutive-and-parity-symbols.q1",
         "math.variable-purchase-swap.q1",
-        "math.variable-purchase-swap.q2"
+        "math.variable-purchase-swap.q2",
+        "math.reverse-number-trick.q1",
+        "math.reverse-number-trick.q2",
+        "math.separate-single-double-price.q1",
+        "math.separate-single-double-price.q2",
+        "math.separate-table-rows.q1",
+        "math.separate-table-rows.q2",
+        "math.nesting-stack-first-height.q1",
+        "math.nesting-stack-first-height.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8583,7 +8616,15 @@
         "math.pep6a-operation-map",
         "math.compute-distance-for-decimal-hours",
         "math.pep6a-land-factor",
-        "math.regroup-after-duty-change"
+        "math.regroup-after-duty-change",
+        "math.price-per-same-weight",
+        "math.payment-third-decimal",
+        "math.decimal-times-more-total",
+        "math.included-photo-copies",
+        "math.decimal-hour-average-recheck",
+        "math.restore-decimal-factor-base",
+        "math.mean-over-date-boundary",
+        "math.impossible-leg-count"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
@@ -8704,7 +8745,23 @@
         "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q1",
         "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows.q3",
         "math.regroup-after-duty-change.q1",
-        "math.regroup-after-duty-change.q2"
+        "math.regroup-after-duty-change.q2",
+        "math.price-per-same-weight.q1",
+        "math.price-per-same-weight.q2",
+        "math.payment-third-decimal.q1",
+        "math.payment-third-decimal.q2",
+        "math.decimal-times-more-total.q1",
+        "math.decimal-times-more-total.q2",
+        "math.included-photo-copies.q1",
+        "math.included-photo-copies.q2",
+        "math.decimal-hour-average-recheck.q1",
+        "math.decimal-hour-average-recheck.q2",
+        "math.restore-decimal-factor-base.q1",
+        "math.restore-decimal-factor-base.q2",
+        "math.mean-over-date-boundary.q1",
+        "math.mean-over-date-boundary.q2",
+        "math.impossible-leg-count.q1",
+        "math.impossible-leg-count.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8735,7 +8792,9 @@
         "math.bnu-five-upper-corner-gap",
         "math.bnu-five-upper-arc-span",
         "math.bnu-five-upper-quad-fullturn",
-        "math.bnu-five-upper-shards-match"
+        "math.bnu-five-upper-shards-match",
+        "math.smallest-stick-extension",
+        "math.triangle-angle-log-correction"
       ],
       "questions": [
         "math.triangle-inequality-check.q1",
@@ -8789,7 +8848,11 @@
         "math.triangle-inequality-check.r687.basic",
         "math.triangle-inequality-check.r687.transfer",
         "math.triangle-interior-angle-sum-missing-angle.r687.basic",
-        "math.triangle-interior-angle-sum-missing-angle.r687.transfer"
+        "math.triangle-interior-angle-sum-missing-angle.r687.transfer",
+        "math.smallest-stick-extension.q1",
+        "math.smallest-stick-extension.q2",
+        "math.triangle-angle-log-correction.q1",
+        "math.triangle-angle-log-correction.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8990,7 +9053,15 @@
         "math.bnu-five-upper-half-strip",
         "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
         "math.pep6b-shared-base",
-        "math.isosceles-cut-rectangle-ratio"
+        "math.isosceles-cut-rectangle-ratio",
+        "math.frame-drop-area",
+        "math.pair-base-height-check",
+        "math.triangle-extra-base-strip",
+        "math.trapezoid-height-role-swap",
+        "math.partial-grid-area-bounds",
+        "math.triangular-notch-shared-base",
+        "math.campus-zones-hectare",
+        "math.mu-rounded-unit-discrepancy"
       ],
       "questions": [
         "math.parallelogram-area-cut-move-base-height.q1",
@@ -9050,7 +9121,23 @@
         "math.pep6b-shared-base.pep-six-lower-chapter-review-p89-transfer",
         "math.area-decomposition.q1",
         "math.isosceles-cut-rectangle-ratio.q1",
-        "math.isosceles-cut-rectangle-ratio.q2"
+        "math.isosceles-cut-rectangle-ratio.q2",
+        "math.frame-drop-area.q1",
+        "math.frame-drop-area.q2",
+        "math.pair-base-height-check.q1",
+        "math.pair-base-height-check.q2",
+        "math.triangle-extra-base-strip.q1",
+        "math.triangle-extra-base-strip.q2",
+        "math.trapezoid-height-role-swap.q1",
+        "math.trapezoid-height-role-swap.q2",
+        "math.partial-grid-area-bounds.q1",
+        "math.partial-grid-area-bounds.q2",
+        "math.triangular-notch-shared-base.q1",
+        "math.triangular-notch-shared-base.q2",
+        "math.campus-zones-hectare.q1",
+        "math.campus-zones-hectare.q2",
+        "math.mu-rounded-unit-discrepancy.q1",
+        "math.mu-rounded-unit-discrepancy.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9602,7 +9689,8 @@
         "math.track-direction-and-length-of-a-grid-segment-after-a-quarter-turn",
         "math.tiling-check-local-angle-completion",
         "math.bnu-five-upper-tiled-junction",
-        "math.pep6a-motif-centres"
+        "math.pep6a-motif-centres",
+        "math.two-tile-stride"
       ],
       "questions": [
         "math.compose-repeat-pattern-by-local-transform-rules.q1",
@@ -9624,7 +9712,9 @@
         "math.compose-repeat-pattern-by-local-transform-rules.r687.basic",
         "math.compose-repeat-pattern-by-local-transform-rules.r687.transfer",
         "math.tiling-check-local-angle-completion.q1",
-        "math.tiling-check-local-angle-completion.q3"
+        "math.tiling-check-local-angle-completion.q3",
+        "math.two-tile-stride.q1",
+        "math.two-tile-stride.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9640,7 +9730,11 @@
         "math.compare-estimates-from-consistent-units-and-windows",
         "math.survey-nonresponse-bound-full-group-share",
         "math.distinguish-a-rank-cutoff-from-the-share-meeting-a-tied-score",
-        "math.survey-zero-unreported"
+        "math.survey-zero-unreported",
+        "math.pair-daily-times",
+        "math.count-events-separately",
+        "math.subgroup-size-mean",
+        "math.broken-axis-bar-difference"
       ],
       "questions": [
         "math.line-chart-between-observations-unknown.q1",
@@ -9663,7 +9757,15 @@
         "math.data-missing-excluded-valid-denominator.r687.transfer",
         "math.survey-nonresponse-bound-full-group-share.q3",
         "math.survey-zero-unreported.q1",
-        "math.survey-zero-unreported.q2"
+        "math.survey-zero-unreported.q2",
+        "math.pair-daily-times.q1",
+        "math.pair-daily-times.q2",
+        "math.count-events-separately.q1",
+        "math.count-events-separately.q2",
+        "math.subgroup-size-mean.q1",
+        "math.subgroup-size-mean.q2",
+        "math.broken-axis-bar-difference.q1",
+        "math.broken-axis-bar-difference.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10105,7 +10207,8 @@
         "math.track-a-water-inventory-with-sequential-uses-and-a-capacity-limit",
         "math.pep6b-water-price",
         "math.pep6b-travel-survey",
-        "math.estimate-water-loss-from-timed-samples"
+        "math.estimate-water-loss-from-timed-samples",
+        "math.stop-idle-flow"
       ],
       "questions": [
         "math.per-person-water-availability-normalize-place-time.q1",
@@ -10128,7 +10231,9 @@
         "math.pep6b-travel-survey.pep-six-lower-chapter-review-p104-basic",
         "math.pep6b-travel-survey.pep-six-lower-chapter-review-p104-transfer",
         "math.estimate-water-loss-from-timed-samples.r664.basic",
-        "math.estimate-water-loss-from-timed-samples.r664.transfer"
+        "math.estimate-water-loss-from-timed-samples.r664.transfer",
+        "math.stop-idle-flow.q1",
+        "math.stop-idle-flow.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22639,7 +22744,8 @@
         "math.decimal-multiply-scale",
         "math.fraction-sum-mixed-decimal-choose-exact-notation",
         "math.subtract-fraction-bracket",
-        "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions"
+        "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions",
+        "math.recover-group-average-residual"
       ],
       "questions": [
         "math.fraction-common-denominator.q1",
@@ -22651,7 +22757,9 @@
         "math.subtract-fraction-bracket.pep-five-lower-chapter-review-p100-basic",
         "math.subtract-fraction-bracket.pep-five-lower-chapter-review-p100-transfer",
         "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions.pep-g6u-p38-basic",
-        "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions.pep-g6u-p38-transfer"
+        "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions.pep-g6u-p38-transfer",
+        "math.recover-group-average-residual.q1",
+        "math.recover-group-average-residual.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22737,7 +22845,8 @@
         "math.pep5a-change-story",
         "math.pep5a-letter-roles",
         "math.bnu-five-upper-echo-trip",
-        "math.bnu-six-upper-exposed-blocks"
+        "math.bnu-six-upper-exposed-blocks",
+        "math.audit-number-box"
       ],
       "questions": [
         "math.literal-formula-express-varying-quantity.q1",
@@ -22763,7 +22872,9 @@
         "math.bnu-five-upper-echo-trip.bnu-five-upper-page-guide-p53-basic",
         "math.bnu-five-upper-echo-trip.bnu-five-upper-page-guide-p53-transfer",
         "math.bnu-six-upper-exposed-blocks.bnu-six-upper-page-guide-p37-basic",
-        "math.bnu-six-upper-exposed-blocks.bnu-six-upper-page-guide-p37-transfer"
+        "math.bnu-six-upper-exposed-blocks.bnu-six-upper-page-guide-p37-transfer",
+        "math.audit-number-box.q1",
+        "math.audit-number-box.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22833,7 +22944,8 @@
         "math.reverse-quantity-formula-by-meaning",
         "math.round-decimal-quotient-for-purpose",
         "math.infer-a-parcel-weight-interval-from-a-round-up-charge",
-        "math.pep5a-taxi-round"
+        "math.pep5a-taxi-round",
+        "math.floor-first-ceil-next"
       ],
       "questions": [
         "math.reverse-quantity-formula-by-meaning.q2",
@@ -22843,7 +22955,9 @@
         "math.infer-a-parcel-weight-interval-from-a-round-up-charge.r138-pep-five-p34-basic",
         "math.infer-a-parcel-weight-interval-from-a-round-up-charge.r138-pep-five-p34-transfer",
         "math.pep5a-taxi-round.pep-five-upper-chapter-review-p20-basic",
-        "math.pep5a-taxi-round.pep-five-upper-chapter-review-p20-transfer"
+        "math.pep5a-taxi-round.pep-five-upper-chapter-review-p20-transfer",
+        "math.floor-first-ceil-next.q1",
+        "math.floor-first-ceil-next.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -23129,7 +23243,8 @@
       "topics": [
         "math.compare-estimates-from-consistent-units-and-windows",
         "math.draw-line-chart-by-time-and-point-value",
-        "math.pep6a-matched-years"
+        "math.pep6a-matched-years",
+        "math.paired-legend-reversal"
       ],
       "questions": [
         "math.compare-estimates-from-consistent-units-and-windows.q1",
@@ -23137,7 +23252,9 @@
         "math.draw-line-chart-by-time-and-point-value.q1",
         "math.draw-line-chart-by-time-and-point-value.q3",
         "math.pep6a-matched-years.pep-six-upper-chapter-review-p115-basic",
-        "math.pep6a-matched-years.pep-six-upper-chapter-review-p115-transfer"
+        "math.pep6a-matched-years.pep-six-upper-chapter-review-p115-transfer",
+        "math.paired-legend-reversal.q1",
+        "math.paired-legend-reversal.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -23345,7 +23462,8 @@
         "math.experimental-rate-measure-water-saving-matched-exposure",
         "math.pep6a-water-share",
         "math.pep6a-water-poster",
-        "math.bnu-six-upper-poster-claim"
+        "math.bnu-six-upper-poster-claim",
+        "math.water-plan-matched-window"
       ],
       "questions": [
         "math.per-person-water-availability-normalize-place-time.q1",
@@ -23357,7 +23475,9 @@
         "math.pep6a-water-poster.pep-six-upper-chapter-review-p105-basic",
         "math.pep6a-water-poster.pep-six-upper-chapter-review-p105-transfer",
         "math.bnu-six-upper-poster-claim.bnu-six-upper-page-guide-p115-basic",
-        "math.bnu-six-upper-poster-claim.bnu-six-upper-page-guide-p115-transfer"
+        "math.bnu-six-upper-poster-claim.bnu-six-upper-page-guide-p115-transfer",
+        "math.water-plan-matched-window.q1",
+        "math.water-plan-matched-window.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",

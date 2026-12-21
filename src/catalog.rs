@@ -2775,6 +2775,31 @@ mod tests {
     #[test]
     fn primary_science_lessons_keep_their_reviewed_pairs_under_the_original_lesson_filter() {
         let graph = shared_catalog();
+        // These topics originally had only an unpaired entry in another unit
+        // or at book level. Keep that entry and verify the actual printed lesson
+        // independently against the book's original chapter selector.
+        let mut new_lessons = BTreeMap::from([
+            (
+                ("science.water-absorbs-versus-sits-on-top", "一年级上册", 4),
+                (
+                    "第1课 “钓鱼”游戏",
+                    Some("第四单元 使用工具"),
+                    Some("第12课 制作杯垫"),
+                ),
+            ),
+            (
+                ("science.look-from-other-side-hidden-part", "一年级下册", 4),
+                (
+                    "第1课 前后左右",
+                    Some("第四单元 制作收纳用具"),
+                    Some("第10课 收纳物品"),
+                ),
+            ),
+            (
+                ("science.plant-life-sequence-dated-record", "二年级上册", 7),
+                ("第2课 谁的植物长得好", None, None),
+            ),
+        ]);
         for (grade, volume, resource, lessons, offset) in [
             (
                 1,
@@ -2927,6 +2952,30 @@ mod tests {
                             );
                         }
                     }
+                    let original = new_lessons.remove(&(topic.id.as_str(), volume, page));
+                    if let Some((expected, _, _)) = original {
+                        assert!(scoped_placement);
+                        assert_eq!(lesson, expected);
+                        let filter = Filter {
+                            subject: Some(topic.subject.clone()),
+                            grade: Some(grade),
+                            edition: Some(entry.name.clone()),
+                            volume: Some(volume.to_owned()),
+                            unit: Some(lesson.to_owned()),
+                            ..Default::default()
+                        };
+                        assert!(
+                            graph.search(&filter).iter().any(|anchor| {
+                                anchor.editions.iter().any(|old| {
+                                    filter.matches_edition(anchor, old)
+                                        && old.unit == entry.unit
+                                        && old.chapter.as_deref() == Some(lesson)
+                                        && old.diagnostic_questions.len() == 2
+                                })
+                            }),
+                            "{volume} {lesson} 缺少原课名下的题组"
+                        );
+                    }
                     assert!(
                         topic.editions.iter().any(|old| {
                             if old.name != entry.name
@@ -2934,6 +2983,11 @@ mod tests {
                                 || old.grade != Some(grade)
                             {
                                 return false;
+                            }
+                            if let Some((_, unit, chapter)) = original {
+                                return old.unit.as_deref() == unit
+                                    && old.chapter.as_deref() == chapter
+                                    && old.diagnostic_questions.is_empty();
                             }
                             if scoped_placement {
                                 return old.unit == entry.unit
@@ -2955,6 +3009,7 @@ mod tests {
                 "{volume} 缺少已定位的课次"
             );
         }
+        assert!(new_lessons.is_empty(), "缺少跨单元补配题 {new_lessons:?}");
     }
 
     #[test]

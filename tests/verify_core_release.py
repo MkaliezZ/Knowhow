@@ -39,13 +39,13 @@ def verify_routes(path, graph, bank, senior=False, alignments=None):
     with ZipFile(path) as z:
         index = list(table(z, 'grade-routes'))
     topics = {r[0]: r for r in table(graph, 'topics')}
-    lo, hi, count = (10, 12, 3066) if senior else (1, 9, 8971)
+    lo, hi, count = (10, 12, 3066) if senior else (1, 9, 9041)
     selected = {k for k, r in topics.items() if r[1] in ('数学', '英语') and lo <= int(r[2]) <= hi}
     require(len(index) == len(selected) == count and {r[2] for r in index} == selected, 'index')
     types = {('数学', '普通题组'): 1940, ('数学', '含教材专项题'): 12,
              ('英语', '普通题组'): 1097, ('英语', '含教材专项题'): 17} if senior else {
-        ('数学', '普通题组'): 3818, ('数学', '含教材专项题'): 159,
-        ('英语', '普通题组'): 4062, ('英语', '含教材专项题'): 850, ('英语', '课堂观察及课前题'): 82}
+        ('数学', '普通题组'): 3858, ('数学', '含教材专项题'): 159,
+        ('英语', '普通题组'): 4092, ('英语', '含教材专项题'): 850, ('英语', '课堂观察及课前题'): 82}
     require(Counter((r[0], r[4]) for r in index) == types, 'pair types')
     edges = {(a, b) for a, b, *_, reason in table(graph, 'relations') if reason.strip()}
     adjacent = edges | {(b, a) for a, b in edges}
@@ -100,7 +100,7 @@ def verify_grades(path, manifest, routes, records, activities):
     """Check the linked or offline worksheets against the current manifests."""
     catalog = {task['id']: task for task in activities}
     seen = set()
-    require(len(catalog) == len(activities) == 1762, 'review task count')
+    require(len(catalog) == len(activities) == 1864, 'review task count')
     selected = {p['topic']: p for p in manifest + records}
     activity_topics = {p['topic'] for p in records if p['subject'] == '英语'}
     task_pairs = {}
@@ -223,10 +223,10 @@ def verify_grades(path, manifest, routes, records, activities):
             observed += tasks
             require([len(guide), len(sheets), len(figures), len(sounds), tasks] == list(map(int, counts)), prefix)
         require(media == {n for n in z.namelist() if n.endswith(('.svg', '.wav'))}, 'media')
-    require((len(topics), len(questions), observed, scoped) == (8971, 22103, 82, 2202), 'Grades 1–9 totals')
+    require((len(topics), len(questions), observed, scoped) == (9041, 22243, 82, 2202), 'Grades 1–9 totals')
     require(not selected and counts_by_match == {
-        ('数学', '教材两题同条登记'): 3977,
-        ('英语', '教材两题同条登记'): 4912,
+        ('数学', '教材两题同条登记'): 4017,
+        ('英语', '教材两题同条登记'): 4942,
         ('英语', '预备级课堂观察'): 82}, counts_by_match)
     require(len(placements) == 2 * len(topics), 'grade placements')
     require(len(activity_ids) == len(activity_topics) == 23 and performance == task_pairs,
@@ -265,9 +265,11 @@ def verify_placements(graph, pages, total):
     audited.extend(p for p in read(HANDOFF / 'R705/review.json') if '五四' in p['name'])
     require(len(audited) == 42, 'R705 five-four review pages')
     audited.extend(p for p in read(HANDOFF / 'R706/review.json') if '五四' in p['name'])
+    require(len(audited) == 45, 'R706 five-four review pages')
+    audited.extend(p for p in read(HANDOFF / 'R707/review.json') if '五四' in p['name'])
     # An introduction and a body page can share the same two questions.
     expected = {(*p['questions'], p['reference']): p for p in audited}
-    require(len(expected) == len(audited) == 45, 'five-four review pages')
+    require(len(expected) == len(audited) == 46, 'five-four review pages')
     for r in rows(graph, 'placements'):
         require(r[0] not in placements, r[0])
         placements[r[0]] = r
@@ -360,23 +362,23 @@ def reviewed_pages(release):
 
 
 def verify_beijing(release, routes, activities):
-    """Replay the two Beijing releases against their respective grade indexes."""
-    third = release.name == 'R705'
-    grade = 3 if third else 4
-    baseline = HANDOFF / ('R704' if third else 'R705')
+    """Replay each Beijing release against its own grade index."""
+    grade, prior, volume, count, previous_size, lengths_expected, edits = {
+        'R705': (3, 'R704', '三年级上册', 36, 8837, (2120, 1819, 4584, 380), (3, 2)),
+        'R706': (4, 'R705', '四年级上册', 38, 8903, (2175, 1802, 4630, 364), (3, 5)),
+        'R707': (5, 'R706', '五年级上册', 40, 8971, (2231, 1786, 4677, 347), (2, 2)),
+    }[release.name]
+    baseline = HANDOFF / prior
     with ZipFile(baseline / f'Knowhow-{baseline.name}-grade-routes.zip') as z:
         old = {r[2]: r for r in table(z, 'grade-routes')}
     with ZipFile(routes) as z:
         index = {r[2]: r for r in table(z, 'grade-routes')}
-    volume = '三年级上册' if third else '四年级上册'
-    english_book = '北京版小学英语（2022课标）' if third else '北京版小学英语（平台教材）'
-    count = 36 if third else 38
-    lengths_expected = ((2120, 1819, 4584, 380) if third else (2175, 1802, 4630, 364))
+    english_book = '北京版小学英语（2022课标）' if grade == 3 else '北京版小学英语（平台教材）'
     new, joint = read(release / 'new.json'), read(release / 'review.json')
     require(Counter((p['subject'], p['name'], p['volume']) for p in new) == {
         ('数学', '北京版（2022课标）', volume): count,
         ('英语', english_book, volume): 30}, 'Beijing editions')
-    require(len(old) == (8837 if third else 8903) and old.keys() <= index.keys()
+    require(len(old) == previous_size and old.keys() <= index.keys()
             and index.keys() - old.keys() == {p['topic'] for p in new}, f'{release.name} new topics')
     require(Counter((r[0], r[9].count(' → ')) for r in index.values()) == {
         ('数学', 1): lengths_expected[0], ('数学', 2): lengths_expected[1],
@@ -390,8 +392,11 @@ def verify_beijing(release, routes, activities):
             require(lengths == (2, 1), key)
             shortened.add(key)
     # One further topic per release reaches a newly introduced lesson directly.
-    extra, peer = (('english.follow-a-body-part-and-action-in-an-english-direction', 'math.mirror-pose-one-change')
-                   if third else ('math.pep4b-menu', 'english.beijing-four-upper-match-each-order-to-a-menu-column'))
+    extra, peer = {
+        'R705': ('english.follow-a-body-part-and-action-in-an-english-direction', 'math.mirror-pose-one-change'),
+        'R706': ('math.pep4b-menu', 'english.beijing-four-upper-match-each-order-to-a-menu-column'),
+        'R707': ('english.read-habit-advice-distinguish-tip-and-sign-rule', 'math.undo-equal-scaling'),
+    }[release.name]
     require(index[extra][9] == extra + ' → ' + peer, extra)
     require(shortened == {p['topic'] for p in joint} | {extra}, f'{release.name} shorter paths')
 
@@ -425,8 +430,8 @@ def verify_beijing(release, routes, activities):
     reviewed = {p['topic']: p for p in joint}
     fixes = read(release / 'corrections.json')
     fields = ('name', 'volume', 'unit', 'chapter', 'location', 'reference', 'reader')
-    require(len({c['topic'] for c in fixes}) == (5 if third else 8) and
-            Counter(reviewed[c['topic']]['subject'] for c in fixes) == {'数学': 3, '英语': 2 if third else 5}, f'{release.name} corrections')
+    require(len({c['topic'] for c in fixes}) == len(fixes) == sum(edits) and
+            Counter(reviewed[c['topic']]['subject'] for c in fixes) == {'数学': edits[0], '英语': edits[1]}, f'{release.name} corrections')
     for change in fixes:
         key = change['topic']
         before, after = change['previous'], change['current']
@@ -437,23 +442,23 @@ def verify_beijing(release, routes, activities):
 
 
 def verify(path, practice_path, routes, grades, senior):
-    release = HANDOFF / 'R706'
+    release = HANDOFF / 'R707'
     prior = HANDOFF / 'R695'
     state = read(release / 'state.json')
     batches = (prior, HANDOFF / 'R696', HANDOFF / 'R697', HANDOFF / 'R698', HANDOFF / 'R699',
-               HANDOFF / 'R700', HANDOFF / 'R701', HANDOFF / 'R702', HANDOFF / 'R703', HANDOFF / 'R704', HANDOFF / 'R705', release)
+               HANDOFF / 'R700', HANDOFF / 'R701', HANDOFF / 'R702', HANDOFF / 'R703', HANDOFF / 'R704', HANDOFF / 'R705', HANDOFF / 'R706', release)
     additions = [p for batch in batches for p in read(batch / 'new.json')]
     reviews = read(prior / 'english.json') + read(HANDOFF / 'R697/english.json')
     for batch, grade, count in [(HANDOFF / 'R698', 7, 12), (HANDOFF / 'R699', 9, 15),
                                 (HANDOFF / 'R700', 5, 12), (HANDOFF / 'R701', 6, 12), (HANDOFF / 'R702', 7, 12),
-                                (HANDOFF / 'R703', 8, 16), (HANDOFF / 'R704', 9, 16), (HANDOFF / 'R705', 3, 16), (release, 4, 16)]:
+                                (HANDOFF / 'R703', 8, 16), (HANDOFF / 'R704', 9, 16), (HANDOFF / 'R705', 3, 16), (HANDOFF / 'R706', 4, 16), (release, 5, 16)]:
         joint = read(batch / 'review.json')
         require(Counter((p['subject'], p['grade']) for p in joint) ==
                 {('数学', grade): count, ('英语', grade): count}, f'Grade {grade} reviews')
         reviews.extend(joint)
     activities = read(HANDOFF.parent / 'content/practice/grade-review-tasks.json')
-    third = HANDOFF / 'R705'
-    verify_beijing(third, third / 'Knowhow-R705-grade-routes.zip', activities)
+    for previous in ('R705', 'R706'):
+        verify_beijing(HANDOFF / previous, HANDOFF / previous / f'Knowhow-{previous}-grade-routes.zip', activities)
     verify_beijing(release, routes, activities)
     current = [p for p in read(HANDOFF / 'R694/pages.json') if p['subject'] == '数学']
     require(len(current) == 46, 'R694 math pages')
