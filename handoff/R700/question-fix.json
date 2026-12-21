@@ -1,0 +1,33 @@
+{
+  "previous": {
+    "id": "math.cuboid-edge-lengths-by-parallel-groups.q1",
+    "topic": "math.cuboid-edge-lengths-by-parallel-groups",
+    "prompt": "一个长方体不含正方体。从同一个顶点伸出的三条棱表示什么？",
+    "transfer": false,
+    "hint": "想象纸盒的一个角，边向三个不同方向伸出。",
+    "feedback": "同一顶点共有长、宽、高方向的一条棱，三个方向两两垂直。",
+    "type": "choice",
+    "options": [
+      "长方体三个互相垂直的尺度",
+      "三个平行而且同长的尺度",
+      "其中两条一定在同一条直线上"
+    ],
+    "correct": 0
+  },
+  "current": {
+    "id": "math.cuboid-edge-lengths-by-parallel-groups.q1",
+    "topic": "math.cuboid-edge-lengths-by-parallel-groups",
+    "prompt": "观察一个长方体纸盒。从同一个顶点伸出的三条棱表示什么？",
+    "transfer": false,
+    "hint": "想象纸盒的一个角，边向三个不同方向伸出。",
+    "feedback": "同一顶点共有长、宽、高方向的一条棱，三个方向两两垂直。",
+    "type": "choice",
+    "options": [
+      "长方体三个互相垂直的尺度",
+      "三个平行而且同长的尺度",
+      "其中两条一定在同一条直线上"
+    ],
+    "correct": 0
+  },
+  "reason": "正方体是特殊的长方体。移除原题里可能被误解为排除这种包含关系的开场句。"
+}

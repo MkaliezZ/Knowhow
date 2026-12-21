@@ -21901,6 +21901,78 @@
       "unlocks": "english.travel-statement-separates-arrangement-from-prediction",
       "strength": "helpful",
       "reason": "查清图线基于已定行程还是假设速度，能帮助学生在英文旅行信息中分开已安排的行动和对未来的推测。"
+    },
+    {
+      "prerequisite": "math.literal-formula-express-varying-quantity",
+      "unlocks": "english.ask-the-price-of-one-item-or-a-group",
+      "strength": "helpful",
+      "reason": "问一支笔和几支笔的价格时，先分清固定的单价和跟数量一起变的总价，才能在英文问答中说清价签代表什么。"
+    },
+    {
+      "prerequisite": "math.bar-or-line-purpose",
+      "unlocks": "english.compare-place-descriptions-by-the-same-feature",
+      "strength": "helpful",
+      "reason": "先找到两个城市都提供的同一项资料，才能确定英文图注比较什么，再决定按城市对比还是展示年份变化。"
+    },
+    {
+      "prerequisite": "math.common-multiple",
+      "unlocks": "english.expand-or-contract-when-is-in-a-singular-event-question",
+      "strength": "helpful",
+      "reason": "把“下一次共同活动”看作一个日期，用两组间隔找到日期后，英语问句的主语仍是一次共同活动。"
+    },
+    {
+      "prerequisite": "math.solve-a-linked-table-seating-model-and-check-whole-table-counts",
+      "unlocks": "english.jieli5a-rev-check-a-club-members-name-day-and-choice-in-the-same-survey-row",
+      "strength": "helpful",
+      "reason": "英文报名表按同一行核对星期和社团，算出同场人数后才能按拼桌规律确定桌数。"
+    },
+    {
+      "prerequisite": "math.divisor-set-overlap",
+      "unlocks": "english.jieli5a-rev-report-a-shared-hobby-without-assuming-the-same-school-subject",
+      "strength": "helpful",
+      "reason": "填英语朋友卡和找公因数都要核对两份清单，把两边都出现的内容放在中间，并保留各自独有的信息。"
+    },
+    {
+      "prerequisite": "math.find-a-minimum-and-test-hidden-depth-from-one-cube-silhouette",
+      "unlocks": "english.jieli5a-rev2-explain-why-two-story-characters-can-report-different-perspectives",
+      "strength": "helpful",
+      "reason": "用英语说清观察者和观察位置，就能解释同一物体为什么会有不同描述，也能提醒读图者不要从一个方向断定全部情况。"
+    },
+    {
+      "prerequisite": "math.convert-celsius-and-fahrenheit-with-a-scale-and-offset-and-compare-temperature-changes",
+      "unlocks": "english.read-celsius-and-fahrenheit-labels-in-english",
+      "strength": "helpful",
+      "reason": "英文天气卡只写数字会让两种温标混淆。先保留单位，再用换算关系判断两条记录能否描述同一温度。"
+    },
+    {
+      "prerequisite": "math.compare-lines-same-time",
+      "unlocks": "english.read-city-direction-and-climate-as-separate-fields",
+      "strength": "helpful",
+      "reason": "比较两地气候或两条折线都要先检查时间是否相同。一个城市的冬季不能直接拿来和另一个城市的夏季比较。"
+    },
+    {
+      "prerequisite": "math.compare-two-part-cost-plans-with-fixed-charge",
+      "unlocks": "english.suggest-a-specific-alternative-with-why-not",
+      "strength": "helpful",
+      "reason": "弄清每个方案的固定费用和另收费项目，才能用英文提出符合预算的替代建议。"
+    },
+    {
+      "prerequisite": "math.complete-a-half-pattern-and-check-its-translated-copy",
+      "unlocks": "english.write-and-hand-over-an-english-birthday-card",
+      "strength": "helpful",
+      "reason": "卡片图案可以翻折或平移，给收卡人的英文称呼和署名则要保持正常阅读方向。先给各部分分区，便于分别检查。"
+    },
+    {
+      "prerequisite": "math.pep5a-slide-vector",
+      "unlocks": "english.yilin-5l-after-the-stop",
+      "strength": "helpful",
+      "reason": "在方格图上给每一段路选定同一个行人标记，才能核对英文指路中的步数和转向，避免把行人的右侧当成图纸的右侧。"
+    },
+    {
+      "prerequisite": "math.match-a-numbered-dot-panel-to-its-doubled-triangular-array",
+      "unlocks": "english.yilin-5l-repeat-cast",
+      "strength": "helpful",
+      "reason": "重复的角色或数字每次出现都占一个位置。把第几次和出现的内容分开记录，也能分清第几幅图与图中有多少枚棋子。"
     }
   ],
   "questions": []

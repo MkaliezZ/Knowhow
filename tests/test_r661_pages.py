@@ -6,6 +6,8 @@ import unittest
 from urllib.parse import parse_qs, urlsplit
 from zipfile import ZipFile
 
+from historical_editions import historical_edition
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -51,7 +53,7 @@ class GradeFiveMath(unittest.TestCase):
             with self.subTest(book=p['book']):
                 topic = self.topics[p['topic']]
                 self.assertEqual(topic['grade'], 5)
-                entry, = [v for v in topic['editions'] if v['reference'] == p['reference']]
+                entry = historical_edition(self.topics, p)
                 for k in ('grade', 'volume', 'name'):
                     self.assertEqual(entry[k], p[k])
                 self.assertEqual('五四' in entry['name'], '五•四' in p['stage'])

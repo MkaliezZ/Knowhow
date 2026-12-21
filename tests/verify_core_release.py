@@ -39,13 +39,13 @@ def verify_routes(path, graph, bank, senior=False, alignments=None):
     with ZipFile(path) as z:
         index = list(table(z, 'grade-routes'))
     topics = {r[0]: r for r in table(graph, 'topics')}
-    lo, hi, count = (10, 12, 3066) if senior else (1, 9, 8572)
+    lo, hi, count = (10, 12, 3066) if senior else (1, 9, 8644)
     selected = {k for k, r in topics.items() if r[1] in ('数学', '英语') and lo <= int(r[2]) <= hi}
     require(len(index) == len(selected) == count and {r[2] for r in index} == selected, 'index')
     types = {('数学', '普通题组'): 1940, ('数学', '含教材专项题'): 12,
              ('英语', '普通题组'): 1097, ('英语', '含教材专项题'): 17} if senior else {
-        ('数学', '普通题组'): 3605, ('数学', '含教材专项题'): 159,
-        ('英语', '普通题组'): 3876, ('英语', '含教材专项题'): 850, ('英语', '课堂观察及课前题'): 82}
+        ('数学', '普通题组'): 3641, ('数学', '含教材专项题'): 159,
+        ('英语', '普通题组'): 3912, ('英语', '含教材专项题'): 850, ('英语', '课堂观察及课前题'): 82}
     require(Counter((r[0], r[4]) for r in index) == types, 'pair types')
     edges = {(a, b) for a, b, *_, reason in table(graph, 'relations') if reason.strip()}
     adjacent = edges | {(b, a) for a, b in edges}
@@ -100,7 +100,7 @@ def verify_grades(path, manifest, routes, records, activities):
     """Check the linked or offline worksheets against the current manifests."""
     catalog = {task['id']: task for task in activities}
     seen = set()
-    require(len(catalog) == len(activities) == 1163, 'review task count')
+    require(len(catalog) == len(activities) == 1259, 'review task count')
     selected = {p['topic']: p for p in manifest + records}
     activity_topics = {p['topic'] for p in records if p['subject'] == '英语'}
     task_pairs = {}
@@ -223,10 +223,10 @@ def verify_grades(path, manifest, routes, records, activities):
             observed += tasks
             require([len(guide), len(sheets), len(figures), len(sounds), tasks] == list(map(int, counts)), prefix)
         require(media == {n for n in z.namelist() if n.endswith(('.svg', '.wav'))}, 'media')
-    require((len(topics), len(questions), observed, scoped) == (8572, 21305, 82, 2202), 'Grades 1–9 totals')
+    require((len(topics), len(questions), observed, scoped) == (8644, 21449, 82, 2202), 'Grades 1–9 totals')
     require(not selected and counts_by_match == {
-        ('数学', '教材两题同条登记'): 3764,
-        ('英语', '教材两题同条登记'): 4726,
+        ('数学', '教材两题同条登记'): 3800,
+        ('英语', '教材两题同条登记'): 4762,
         ('英语', '预备级课堂观察'): 82}, counts_by_match)
     require(len(placements) == 2 * len(topics), 'grade placements')
     require(len(activity_ids) == len(activity_topics) == 23 and performance == task_pairs,
@@ -316,13 +316,13 @@ def verify_sources(graph, pages, grade_pages):
 
 
 def verify(path, practice_path, routes, grades, senior):
-    release = HANDOFF / 'R699'
+    release = HANDOFF / 'R700'
     prior = HANDOFF / 'R695'
     state = read(release / 'state.json')
-    batches = (prior, HANDOFF / 'R696', HANDOFF / 'R697', HANDOFF / 'R698', release)
+    batches = (prior, HANDOFF / 'R696', HANDOFF / 'R697', HANDOFF / 'R698', HANDOFF / 'R699', release)
     additions = [p for batch in batches for p in read(batch / 'new.json')]
     reviews = read(prior / 'english.json') + read(HANDOFF / 'R697/english.json')
-    for batch, grade, count in [(HANDOFF / 'R698', 7, 12), (release, 9, 15)]:
+    for batch, grade, count in [(HANDOFF / 'R698', 7, 12), (HANDOFF / 'R699', 9, 15), (release, 5, 12)]:
         joint = read(batch / 'review.json')
         require(Counter((p['subject'], p['grade']) for p in joint) ==
                 {('数学', grade): count, ('英语', grade): count}, f'Grade {grade} reviews')
@@ -344,7 +344,9 @@ def verify(path, practice_path, routes, grades, senior):
             grade = '一二三四五六七八九'[p['grade'] - 1] + '年级'
             require(book[1] == p['subject'] and book[2].startswith(p['band']), p['book'])
             require(book[4] == grade and grade + book[5] == p['volume'], p['book'])
-        verify_sources(graph, BASE['reviewed']() + previous + current + additions + reviews, grade_pages)
+        extra = [p for p in read(release / 'others.json') if p['subject'] == '英语']
+        require(len(extra) == 4, 'Grade 4 English textbook-only pairs')
+        verify_sources(graph, BASE['reviewed']() + previous + current + additions + reviews + extra, grade_pages)
         verify_placements(graph, current, state['five_four_placements'])
         BASE['practice'](practice, previous + current + additions)
         verify_routes(routes, graph, practice, alignments=alignments)
