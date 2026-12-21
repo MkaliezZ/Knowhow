@@ -1,0 +1,1190 @@
+[
+  {
+    "topic": "it.senior-form-dp-states-and-reuse-subresults",
+    "previous": {
+      "name": "Antti Laaksonen 信息学奥赛拓展读本",
+      "volume": "Competitive Programmer’s Handbook（作者公开版，2018年7月，面向IOI与ICPC选手）",
+      "unit": "7 Dynamic programming",
+      "chapter": "Knapsack problems",
+      "location": "印刷第73页（高中信息学奥赛拓展读本正文），压缩成一维后按重量从大到小更新，保留上一轮的可达状态，并说明这一思路可推广至每种重量下的最大价值。",
+      "reference": "https://cses.fi/book/book.pdf#page=83",
+      "reader": "https://cses.fi/book/book.pdf"
+    },
+    "current": {
+      "name": "Antti Laaksonen 信息学奥赛拓展读本",
+      "volume": "Competitive Programmer’s Handbook（作者公开版，2018年7月，面向IOI与ICPC选手）",
+      "unit": "7 Dynamic programming",
+      "chapter": "Knapsack problems · 印刷第73页 · 核对每件只选一次的更新顺序",
+      "location": "印刷第73页（PDF文件第83页）。本页把可达总量按物品逐轮递推，再给出从大到小更新的一维表示。",
+      "reference": "https://cses.fi/book/book.pdf#page=83",
+      "reader": "https://cses.fi/book/book.pdf",
+      "grade": 12,
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-form-dp-states-and-reuse-subresults.r712-b0-f83-basic",
+        "it.senior-form-dp-states-and-reuse-subresults.r712-b0-f83-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选修模块 1 算法初步 · 内容要求 1.5 · 印刷第33页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-form-dp-states-and-reuse-subresults.r712-b0-f83-basic",
+      "it.senior-form-dp-states-and-reuse-subresults.r712-b0-f83-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-validate-a-discovered-association-before-using-it-for-decisions",
+    "previous": {
+      "name": "人教B版普通高中数学",
+      "volume": "必修 第二册",
+      "unit": "第五章 统计与概率",
+      "chapter": "5.1.4 用样本估计总体",
+      "grade": 10,
+      "location": "跨学科佐证。印刷第82页根据两层样本的个数和平均值求合并平均值。题目把成功记作1、未成功记作0，将同一加权关系用于分层率，并用自定的相同权重复核排序（正文）",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/02011dad-8881-4a85-8476-8aeb69e6eb54.t/zh-CN/1787023170606/transcode/image/89.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=02011dad-8881-4a85-8476-8aeb69e6eb54&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "人教B版普通高中数学",
+      "volume": "必修 第二册",
+      "unit": "第五章 统计与概率",
+      "chapter": "5.1.4 用样本估计总体 · 印刷第82页 · 合并分组数据时核对人数",
+      "grade": 10,
+      "location": "印刷第82页（PDF文件第89页）。人教B版数学推导两个样本均值按人数合并的关系。成功记1、其余记0及统一构成均为题设。",
+      "reference": "https://jks-ai.bdfz.net/pdf/02011dad-8881-4a85-8476-8aeb69e6eb54#page=89",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=02011dad-8881-4a85-8476-8aeb69e6eb54&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-validate-a-discovered-association-before-using-it-for-decisions.r712-b3-f89-basic",
+        "it.senior-validate-a-discovered-association-before-using-it-for-decisions.r712-b3-f89-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 3 数据管理与分析 · 内容要求 3.8 · 印刷第23页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-validate-a-discovered-association-before-using-it-for-decisions.r712-b3-f89-basic",
+      "it.senior-validate-a-discovered-association-before-using-it-for-decisions.r712-b3-f89-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-check-mobile-privacy-across-permission-storage-and-export",
+    "previous": {
+      "name": "人教中图版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "grade": 10,
+      "unit": "第4章 信息安全与社会责任",
+      "chapter": "4.1 信息安全风险和防范",
+      "location": "跨册佐证。印刷第126页列出手机应用索取的地理位置等权限，指导按用途决定是否开启相关功能。此页支撑题中的采集授权检查（正文）",
+      "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ddecd339-a9fa-4d3c-8da5-ffc396808be3.t/zh-CN/1756191743314/transcode/image/133.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ddecd339-a9fa-4d3c-8da5-ffc396808be3&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "人教中图版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "grade": 10,
+      "unit": "第4章 信息安全与社会责任",
+      "chapter": "4.1 信息安全风险和防范 · 印刷第126页 · 从授权检查到离线副本",
+      "location": "印刷第126页（PDF文件第133页）。正文提示按用途看通讯录和定位权限，后文引入个人数据备份。离线表和导出列为题设。",
+      "reference": "https://jks-ai.bdfz.net/pdf/ddecd339-a9fa-4d3c-8da5-ffc396808be3#page=133",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ddecd339-a9fa-4d3c-8da5-ffc396808be3&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-check-mobile-privacy-across-permission-storage-and-export.r712-b4-f133-basic",
+        "it.senior-check-mobile-privacy-across-permission-storage-and-export.r712-b4-f133-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选修模块 2 移动应用设计 · 内容要求 2.8 · 印刷第35页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-check-mobile-privacy-across-permission-storage-and-export.r712-b4-f133-basic",
+      "it.senior-check-mobile-privacy-across-permission-storage-and-export.r712-b4-f133-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-separate-mobile-device-capability-from-platform-support",
+    "previous": {
+      "name": "人教中图版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "unit": "第4章 信息安全与社会责任",
+      "chapter": "4.1 信息安全风险和防范",
+      "grade": 10,
+      "location": "跨册佐证。印刷第126页，安装手机应用时检查通讯录和定位的权限请求，按需开启定位或蓝牙功能。可分别核查应用权限与设备功能开关；题中计步接口及跨平台输入扩展需另测（正文）",
+      "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ddecd339-a9fa-4d3c-8da5-ffc396808be3.t/zh-CN/1756191743314/transcode/image/133.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ddecd339-a9fa-4d3c-8da5-ffc396808be3&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "人教中图版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "unit": "第4章 信息安全与社会责任",
+      "chapter": "4.1 信息安全风险和防范 · 印刷第126页 · 区分设备功能和使用许可",
+      "grade": 10,
+      "location": "印刷第126页（PDF文件第133页）。正文要求按需开启定位、蓝牙并留意安装授权。模拟设备支持表由题目给出。",
+      "reference": "https://jks-ai.bdfz.net/pdf/ddecd339-a9fa-4d3c-8da5-ffc396808be3#page=133",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ddecd339-a9fa-4d3c-8da5-ffc396808be3&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-separate-mobile-device-capability-from-platform-support.r712-b4-f133-basic",
+        "it.senior-separate-mobile-device-capability-from-platform-support.r712-b4-f133-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选修模块 2 移动应用设计 · 内容要求 2.2 · 印刷第34页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-separate-mobile-device-capability-from-platform-support.r712-b4-f133-basic",
+      "it.senior-separate-mobile-device-capability-from-platform-support.r712-b4-f133-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-follow-object-identities-from-identification-to-sensing",
+    "previous": {
+      "name": "人教中图版普通高中信息技术",
+      "volume": "选择性必修3 数据管理与分析",
+      "unit": "第2章 需求分析与数据采集",
+      "chapter": "2.3.3 数据清洗",
+      "grade": 11,
+      "location": "印刷第58页，两台检测设备分别形成带采样时刻的记录，需按来源和观测时间对齐；第59页展示合并结果。换绑时按观测时刻归属是题内迁移（正文）",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/05b33d09-5d68-4c50-aa42-1ca795b585f2.t/zh-CN/1787023148280/transcode/image/65.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=05b33d09-5d68-4c50-aa42-1ca795b585f2&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "人教中图版普通高中信息技术",
+      "volume": "选择性必修3 数据管理与分析",
+      "unit": "第2章 需求分析与数据采集",
+      "chapter": "2.3.3 数据清洗 · 印刷第58页 · 先对设备与时刻再合并",
+      "grade": 11,
+      "location": "印刷第58页（PDF文件第65页）。两台设备分别记录温湿度和颗粒物，采集时刻不完全一致。题设另给出测点与设备的对应时段。",
+      "reference": "https://jks-ai.bdfz.net/pdf/05b33d09-5d68-4c50-aa42-1ca795b585f2#page=65",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=05b33d09-5d68-4c50-aa42-1ca795b585f2&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-follow-object-identities-from-identification-to-sensing.r712-b5-f65-basic",
+        "it.senior-follow-object-identities-from-identification-to-sensing.r712-b5-f65-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 2 网络基础 · 内容要求 2.7 · 印刷第20页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-follow-object-identities-from-identification-to-sensing.r712-b5-f65-basic",
+      "it.senior-follow-object-identities-from-identification-to-sensing.r712-b5-f65-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-verify-an-open-framework-module-from-input-to-human-handoff",
+    "previous": {
+      "name": "人教中图版普通高中信息技术",
+      "volume": "选择性必修4 人工智能初步",
+      "grade": 11,
+      "unit": "2.5 神经网络与深度学习",
+      "chapter": "2.5.3 深度学习及软硬件平台",
+      "location": "印刷第81页，按不同手势登记标签编码、统一输入图像尺寸和方向，再评价模型输出；对齐界面类别顺序和低分人工复核为诊断迁移（正文）",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/58d5f5fa-737b-48e6-b7f3-ebeb1799cf81.t/zh-CN/1756191740062/transcode/image/88.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=58d5f5fa-737b-48e6-b7f3-ebeb1799cf81&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "人教中图版普通高中信息技术",
+      "volume": "选择性必修4 人工智能初步",
+      "grade": 11,
+      "unit": "2.5 神经网络与深度学习",
+      "chapter": "2.5.3 深度学习及软硬件平台 · 印刷第81页 · 核对手势识别的类别表",
+      "location": "印刷第81页（PDF文件第88页）。项目要求确定手势标签、统一图像尺寸与方向并评价分类结果。界面顺序及人工复核条件由题设给出。",
+      "reference": "https://jks-ai.bdfz.net/pdf/58d5f5fa-737b-48e6-b7f3-ebeb1799cf81#page=88",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=58d5f5fa-737b-48e6-b7f3-ebeb1799cf81&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-verify-an-open-framework-module-from-input-to-human-handoff.r712-b6-f88-basic",
+        "it.senior-verify-an-open-framework-module-from-input-to-human-handoff.r712-b6-f88-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 4 人工智能初步 · 内容要求 4.5 · 印刷第26页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-verify-an-open-framework-module-from-input-to-human-handoff.r712-b6-f88-basic",
+      "it.senior-verify-an-open-framework-module-from-input-to-human-handoff.r712-b6-f88-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-implement-a-stateful-output-module-with-separate-thresholds",
+    "previous": {
+      "name": "人教版普通高中通用技术",
+      "volume": "选择性必修1 电子控制技术",
+      "unit": "第四章 电子控制系统",
+      "chapter": "第3节 闭环电子控制系统设计",
+      "grade": 11,
+      "location": "跨学科佐证。印刷第90页图4-26，低于下限接通、高于上限断开，两项均未触发的分支跳过输出修改。题目给出的端点取等及亮灯方向按题内约定（正文）",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/97.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "人教版普通高中通用技术",
+      "volume": "选择性必修1 电子控制技术",
+      "unit": "第四章 电子控制系统",
+      "chapter": "第3节 闭环电子控制系统设计 · 印刷第90页 · 保留两个温度边界之间的状态",
+      "grade": 11,
+      "location": "印刷第90页（PDF文件第97页）。通用技术图4-26中低于下限接通、高于上限断开，中间分支不修改原输出。只读虚构状态表。",
+      "reference": "https://jks-ai.bdfz.net/pdf/983a74e8-e3a3-476c-8924-22d772d9ddf8#page=97",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=983a74e8-e3a3-476c-8924-22d772d9ddf8&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-implement-a-stateful-output-module-with-separate-thresholds.r712-b7-f97-basic",
+        "it.senior-implement-a-stateful-output-module-with-separate-thresholds.r712-b7-f97-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 6 开源硬件项目设计 · 内容要求 6.6 · 印刷第30页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-implement-a-stateful-output-module-with-separate-thresholds.r712-b7-f97-basic",
+      "it.senior-implement-a-stateful-output-module-with-separate-thresholds.r712-b7-f97-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-combine-divide-and-conquer-subproblems",
+    "previous": {
+      "name": "吴邦一高中程序设计选修参考讲义（台北市立景美女中公开）",
+      "volume": "AP325 从APCS实作题检测三级到五级（v1.3，2021年）",
+      "grade": 11,
+      "unit": "第5章 分治算法",
+      "chapter": "P-5-2 最大连续子数组（分治）",
+      "location": "印刷第147—148页（高中选修参考讲义正文），列出完全在左、完全在右、跨中点三种情形；跨中点时，组合左半最大后缀与右半最大前缀。",
+      "reference": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf#page=158",
+      "reader": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf"
+    },
+    "current": {
+      "name": "吴邦一高中程序设计选修参考讲义（台北市立景美女中公开）",
+      "volume": "AP325 从APCS实作题检测三级到五级（v1.3，2021年）",
+      "grade": 11,
+      "unit": "第5章 分治算法",
+      "chapter": "P-5-2 最大连续子数组（分治） · 印刷第147页 · 合并左右两段的连续和",
+      "location": "印刷第147页（PDF文件第158页）。选修参考讲义将最大连续和分成全左、全右和跨界三类，跨界要取左后缀和右前缀。",
+      "reference": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf#page=158",
+      "reader": "https://jmj.cmgsh.tp.edu.tw/files/AP325_v1.3.pdf",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-combine-divide-and-conquer-subproblems.r712-b9-f158-basic",
+        "it.senior-combine-divide-and-conquer-subproblems.r712-b9-f158-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选修模块 1 算法初步 · 内容要求 1.5 · 印刷第33页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-combine-divide-and-conquer-subproblems.r712-b9-f158-basic",
+      "it.senior-combine-divide-and-conquer-subproblems.r712-b9-f158-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-audit-the-denominator-and-coverage-of-a-data-report",
+    "previous": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "必修1 数据与计算",
+      "location": "印刷第30页起（目录）",
+      "grade": 10,
+      "unit": "第二单元 数据处理与应用",
+      "chapter": "项目三 调查中学生移动学习现状",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ace1b038-475b-4852-aecc-0ae8f2bd1b8f.t/zh-CN/1772437672031/transcode/image/6.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ace1b038-475b-4852-aecc-0ae8f2bd1b8f&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "必修1 数据与计算",
+      "location": "印刷第31页（PDF文件第38页）。项目三按调查目的和对象明确移动学习调查需收集的数据，再加工形成报告。",
+      "grade": 10,
+      "unit": "第二单元 数据处理与应用",
+      "chapter": "项目三 调查中学生移动学习现状 · 印刷第31页 · 从调查问题确定数据需求",
+      "reference": "https://jks-ai.bdfz.net/pdf/ace1b038-475b-4852-aecc-0ae8f2bd1b8f#page=38",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ace1b038-475b-4852-aecc-0ae8f2bd1b8f&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-audit-the-denominator-and-coverage-of-a-data-report.r712-b10-f38-basic",
+        "it.senior-audit-the-denominator-and-coverage-of-a-data-report.r712-b10-f38-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "必修模块 1 数据与计算 · 内容要求 1.2 · 印刷第12页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-audit-the-denominator-and-coverage-of-a-data-report.r712-b10-f38-basic",
+      "it.senior-audit-the-denominator-and-coverage-of-a-data-report.r712-b10-f38-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-decode-binary-fields-with-a-shared-format",
+    "previous": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "必修1 数据与计算",
+      "location": "目录第1页，项目二第2项数值数据和文本数据的编码",
+      "grade": 10,
+      "unit": "第一单元 数据与信息",
+      "chapter": "项目二 探究计算机中的数据表示",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ace1b038-475b-4852-aecc-0ae8f2bd1b8f.t/zh-CN/1772437672031/transcode/image/6.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ace1b038-475b-4852-aecc-0ae8f2bd1b8f&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "必修1 数据与计算",
+      "location": "印刷第15页（PDF文件第22页）。项目二对照二进制位串与正负数的表示。题设四位格式是另拟的缩小模型。",
+      "grade": 10,
+      "unit": "第一单元 数据与信息",
+      "chapter": "项目二 探究计算机中的数据表示 · 印刷第15页 · 按字段解释二进制数值",
+      "reference": "https://jks-ai.bdfz.net/pdf/ace1b038-475b-4852-aecc-0ae8f2bd1b8f#page=22",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ace1b038-475b-4852-aecc-0ae8f2bd1b8f&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-decode-binary-fields-with-a-shared-format.r712-b10-f22-basic",
+        "it.senior-decode-binary-fields-with-a-shared-format.r712-b10-f22-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "必修模块 1 数据与计算 · 内容要求 1.1 · 印刷第12页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-decode-binary-fields-with-a-shared-format.r712-b10-f22-basic",
+      "it.senior-decode-binary-fields-with-a-shared-format.r712-b10-f22-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-translate-and-check-a-bounded-algorithm",
+    "previous": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "必修1 数据与计算",
+      "location": "印刷第73页讲算法描述，第74页讲控制结构（目录）",
+      "grade": 10,
+      "unit": "第三单元 算法和程序设计",
+      "chapter": "项目五 描述洗衣机的洗衣流程",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ace1b038-475b-4852-aecc-0ae8f2bd1b8f.t/zh-CN/1772437672031/transcode/image/7.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ace1b038-475b-4852-aecc-0ae8f2bd1b8f&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "必修1 数据与计算",
+      "location": "印刷第73页（PDF文件第80页）。图3-4及旁列伪代码将计数初值、条件、循环体和结束提示对应。题设另换计数。",
+      "grade": 10,
+      "unit": "第三单元 算法和程序设计",
+      "chapter": "项目五 描述洗衣机的洗衣流程 · 印刷第73页 · 核对循环条件和出口",
+      "reference": "https://jks-ai.bdfz.net/pdf/ace1b038-475b-4852-aecc-0ae8f2bd1b8f#page=80",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ace1b038-475b-4852-aecc-0ae8f2bd1b8f&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-translate-and-check-a-bounded-algorithm.r712-b10-f80-basic",
+        "it.senior-translate-and-check-a-bounded-algorithm.r712-b10-f80-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "必修模块 1 数据与计算 · 内容要求 1.4 · 印刷第12页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-translate-and-check-a-bounded-algorithm.r712-b10-f80-basic",
+      "it.senior-translate-and-check-a-bounded-algorithm.r712-b10-f80-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-match-system-protections-to-specific-loss-scenarios",
+    "previous": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "location": "印刷第111页起（目录）",
+      "grade": 10,
+      "unit": "第四单元 做合格的数字公民",
+      "chapter": "项目九 研究网络订票系统安全问题",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a1f197c-c148-4d49-a12c-75d2777171ad.t/zh-CN/1772437677736/transcode/image/7.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8a1f197c-c148-4d49-a12c-75d2777171ad&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "location": "印刷第116页（PDF文件第123页）。活动9.3从多个要素分析风险，活动9.4提出为重要数据备份。题设只检查纸面方案，不操作实际系统。",
+      "grade": 10,
+      "unit": "第四单元 做合格的数字公民",
+      "chapter": "项目九 研究网络订票系统安全问题 · 印刷第116页 · 按损失场景选择保护措施",
+      "reference": "https://jks-ai.bdfz.net/pdf/8a1f197c-c148-4d49-a12c-75d2777171ad#page=123",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8a1f197c-c148-4d49-a12c-75d2777171ad&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-match-system-protections-to-specific-loss-scenarios.r712-b11-f123-basic",
+        "it.senior-match-system-protections-to-specific-loss-scenarios.r712-b11-f123-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "必修模块 2 信息系统与社会 · 内容要求 2.8 · 印刷第15页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-match-system-protections-to-specific-loss-scenarios.r712-b11-f123-basic",
+      "it.senior-match-system-protections-to-specific-loss-scenarios.r712-b11-f123-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-separate-a-generated-command-from-confirmed-system-state",
+    "previous": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修4 人工智能初步",
+      "grade": 11,
+      "unit": "第二单元 理解人工智能技术的思想与方法",
+      "chapter": "项目四 让智能车与用户对话——探究语音交互技术",
+      "location": "印刷第46—47页，图2-33与表2-2把用户请求解析为操作和未指定的字段，对话模块询问偏好，再按用户补充的条件更新指令（正文）",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/752f8cd6-ca7e-402a-8f86-8c2186914b37.t/zh-CN/1772437674397/transcode/image/53.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=752f8cd6-ca7e-402a-8f86-8c2186914b37&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修4 人工智能初步",
+      "grade": 11,
+      "unit": "第二单元 理解人工智能技术的思想与方法",
+      "chapter": "项目四 让智能车与用户对话——探究语音交互技术 · 印刷第46页 · 查明语音请求处理到哪一步",
+      "location": "印刷第46页（PDF文件第53页）。表2-2及图2-33呈现识别、理解、对话决策和追问。后页结合历史对话补全偏好。实际业务回执由题目另设。",
+      "reference": "https://jks-ai.bdfz.net/pdf/752f8cd6-ca7e-402a-8f86-8c2186914b37#page=53",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=752f8cd6-ca7e-402a-8f86-8c2186914b37&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-separate-a-generated-command-from-confirmed-system-state.r712-b14-f53-basic",
+        "it.senior-separate-a-generated-command-from-confirmed-system-state.r712-b14-f53-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "必修模块 2 信息系统与社会 · 内容要求 2.6 · 印刷第15页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-separate-a-generated-command-from-confirmed-system-state.r712-b14-f53-basic",
+      "it.senior-separate-a-generated-command-from-confirmed-system-state.r712-b14-f53-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-rebuild-a-3d-feature-from-constructive-operations",
+    "previous": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修5 三维设计与创意",
+      "location": "印刷第18页起讲基本体建模（目录）",
+      "grade": 11,
+      "unit": "第二单元 三维图形的创建与优化",
+      "chapter": "项目二 创建马克杯模型",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e76340f-034a-40a9-8e3a-c14d68e8f3b5.t/zh-CN/1772437673680/transcode/image/6.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e76340f-034a-40a9-8e3a-c14d68e8f3b5&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修5 三维设计与创意",
+      "location": "印刷第20页（PDF文件第27页）。图2-5对照并集、差集和交集，前页说明如何把马克杯分解为若干基本部件。",
+      "grade": 11,
+      "unit": "第二单元 三维图形的创建与优化",
+      "chapter": "项目二 创建马克杯模型 · 印刷第20页 · 先辨认实体再决定相减方向",
+      "reference": "https://jks-ai.bdfz.net/pdf/2e76340f-034a-40a9-8e3a-c14d68e8f3b5#page=27",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e76340f-034a-40a9-8e3a-c14d68e8f3b5&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-rebuild-a-3d-feature-from-constructive-operations.r712-b15-f27-basic",
+        "it.senior-rebuild-a-3d-feature-from-constructive-operations.r712-b15-f27-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 5 三维设计与创意 · 内容要求 5.3 · 印刷第27页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-rebuild-a-3d-feature-from-constructive-operations.r712-b15-f27-basic",
+      "it.senior-rebuild-a-3d-feature-from-constructive-operations.r712-b15-f27-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-support-a-3d-work-critique-with-visible-design-evidence",
+    "previous": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修5 三维设计与创意",
+      "location": "印刷第87页起讲三维动画作品评价鉴赏（目录）",
+      "grade": 11,
+      "unit": "第三单元 三维动画的设计与创意",
+      "chapter": "项目七 发布评价三维动画作品",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e76340f-034a-40a9-8e3a-c14d68e8f3b5.t/zh-CN/1772437673680/transcode/image/7.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e76340f-034a-40a9-8e3a-c14d68e8f3b5&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修5 三维设计与创意",
+      "location": "印刷第87页（PDF文件第94页）。图3-27从思想性、艺术性、技术性和创造性评价三维动画，题中镜头为自拟。",
+      "grade": 11,
+      "unit": "第三单元 三维动画的设计与创意",
+      "chapter": "项目七 发布评价三维动画作品 · 印刷第87页 · 用镜头变化说明动画创意",
+      "reference": "https://jks-ai.bdfz.net/pdf/2e76340f-034a-40a9-8e3a-c14d68e8f3b5#page=94",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e76340f-034a-40a9-8e3a-c14d68e8f3b5&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-support-a-3d-work-critique-with-visible-design-evidence.r712-b15-f94-basic",
+        "it.senior-support-a-3d-work-critique-with-visible-design-evidence.r712-b15-f94-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 5 三维设计与创意 · 内容要求 5.7 · 印刷第28页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-support-a-3d-work-critique-with-visible-design-evidence.r712-b15-f94-basic",
+      "it.senior-support-a-3d-work-critique-with-visible-design-evidence.r712-b15-f94-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-weigh-evidence-for-a-3d-design-trend",
+    "previous": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修5 三维设计与创意",
+      "location": "印刷第6页起讲三维设计对社会的影响（目录）",
+      "grade": 11,
+      "unit": "第一单元 身边的三维设计",
+      "chapter": "项目一 探究身边的三维设计及相关技术",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2e76340f-034a-40a9-8e3a-c14d68e8f3b5.t/zh-CN/1772437673680/transcode/image/6.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e76340f-034a-40a9-8e3a-c14d68e8f3b5&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修5 三维设计与创意",
+      "location": "印刷第6页（PDF文件第13页）。项目一举出飞机数字化设计等应用，要求调查三维设计对工作与生活的影响。",
+      "grade": 11,
+      "unit": "第一单元 身边的三维设计",
+      "chapter": "项目一 探究身边的三维设计及相关技术 · 印刷第6页 · 从应用实例到发展判断",
+      "reference": "https://jks-ai.bdfz.net/pdf/2e76340f-034a-40a9-8e3a-c14d68e8f3b5#page=13",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e76340f-034a-40a9-8e3a-c14d68e8f3b5&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-weigh-evidence-for-a-3d-design-trend.r712-b15-f13-basic",
+        "it.senior-weigh-evidence-for-a-3d-design-trend.r712-b15-f13-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 5 三维设计与创意 · 内容要求 5.1 · 印刷第27页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-weigh-evidence-for-a-3d-design-trend.r712-b15-f13-basic",
+      "it.senior-weigh-evidence-for-a-3d-design-trend.r712-b15-f13-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-judge-whether-an-open-hardware-change-is-reproducible",
+    "previous": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修6 开源硬件项目设计",
+      "location": "印刷第2页起讲开源硬件的特征和价值（目录）",
+      "grade": 11,
+      "unit": "第一单元 开源硬件与信息技术创新",
+      "chapter": "项目一 探究开源硬件作品",
+      "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a7c6605b-4247-4562-9506-7e30022b488e.t/zh-CN/1772098923593/transcode/image/6.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a7c6605b-4247-4562-9506-7e30022b488e&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修6 开源硬件项目设计",
+      "location": "印刷第3页（PDF文件第10页）。正文列出设计图、开发软件、文档、材料清单等公开资料，图1-2说明社区改进。版本编号为题设。",
+      "grade": 11,
+      "unit": "第一单元 开源硬件与信息技术创新",
+      "chapter": "项目一 探究开源硬件作品 · 印刷第3页 · 核对改作能否复现",
+      "reference": "https://jks-ai.bdfz.net/pdf/a7c6605b-4247-4562-9506-7e30022b488e#page=10",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a7c6605b-4247-4562-9506-7e30022b488e&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-judge-whether-an-open-hardware-change-is-reproducible.r712-b16-f10-basic",
+        "it.senior-judge-whether-an-open-hardware-change-is-reproducible.r712-b16-f10-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 6 开源硬件项目设计 · 内容要求 6.1 · 印刷第30页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-judge-whether-an-open-hardware-change-is-reproducible.r712-b16-f10-basic",
+      "it.senior-judge-whether-an-open-hardware-change-is-reproducible.r712-b16-f10-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-trace-an-open-hardware-prototype-from-need-to-acceptance",
+    "previous": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修6 开源硬件项目设计",
+      "location": "印刷第16页起设计解决方案，第20页起实现方案（目录）",
+      "grade": 11,
+      "unit": "第一单元 开源硬件与信息技术创新",
+      "chapter": "项目二 设计制作交通信号灯",
+      "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a7c6605b-4247-4562-9506-7e30022b488e.t/zh-CN/1772098923593/transcode/image/6.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a7c6605b-4247-4562-9506-7e30022b488e&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "沪科教版普通高中信息技术",
+      "volume": "选择性必修6 开源硬件项目设计",
+      "location": "印刷第16页（PDF文件第23页）。图1-17列处理和红绿灯输出，同项目图1-24给出交替保持的流程。只评纸面模拟结果。",
+      "grade": 11,
+      "unit": "第一单元 开源硬件与信息技术创新",
+      "chapter": "项目二 设计制作交通信号灯 · 印刷第16页 · 把信号灯需求转成验收记录",
+      "reference": "https://jks-ai.bdfz.net/pdf/a7c6605b-4247-4562-9506-7e30022b488e#page=23",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a7c6605b-4247-4562-9506-7e30022b488e&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-trace-an-open-hardware-prototype-from-need-to-acceptance.r712-b16-f23-basic",
+        "it.senior-trace-an-open-hardware-prototype-from-need-to-acceptance.r712-b16-f23-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 6 开源硬件项目设计 · 内容要求 6.2 · 印刷第30页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-trace-an-open-hardware-prototype-from-need-to-acceptance.r712-b16-f23-basic",
+      "it.senior-trace-an-open-hardware-prototype-from-need-to-acceptance.r712-b16-f23-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-turn-an-ai-use-agreement-into-auditable-deployment-limits",
+    "previous": {
+      "name": "浙教版普通高中信息技术",
+      "volume": "选择性必修4 人工智能初步",
+      "location": "印刷第163页（正文及思考与练习），提出人工干预，并要求把伦理要求写成可执行的规则。匿名计数、字幕纠错和回到人工服务均为题设的具体条件",
+      "grade": 11,
+      "unit": "第五章 智能之基：伦理与安全",
+      "chapter": "5.2 人工智能伦理",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/82627814-edb3-45f1-903c-74f37897ad6e.t/zh-CN/1787023143234/transcode/image/169.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=82627814-edb3-45f1-903c-74f37897ad6e&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "浙教版普通高中信息技术",
+      "volume": "选择性必修4 人工智能初步",
+      "location": "印刷第163页（PDF文件第169页）。思考与练习提出人工干预和可执行的道德准则。模拟复核与暂停条件由题目规定。",
+      "grade": 11,
+      "unit": "第五章 智能之基：伦理与安全",
+      "chapter": "5.2 人工智能伦理 · 印刷第163页 · 将伦理要求写成可检验的规则",
+      "reference": "https://jks-ai.bdfz.net/pdf/82627814-edb3-45f1-903c-74f37897ad6e#page=169",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=82627814-edb3-45f1-903c-74f37897ad6e&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-turn-an-ai-use-agreement-into-auditable-deployment-limits.r712-b17-f169-basic",
+        "it.senior-turn-an-ai-use-agreement-into-auditable-deployment-limits.r712-b17-f169-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 4 人工智能初步 · 内容要求 4.7 · 印刷第26页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-turn-an-ai-use-agreement-into-auditable-deployment-limits.r712-b17-f169-basic",
+      "it.senior-turn-an-ai-use-agreement-into-auditable-deployment-limits.r712-b17-f169-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-separate-device-startup-from-repeated-sampling",
+    "previous": {
+      "name": "浙教版普通高中信息技术",
+      "volume": "选择性必修6 开源硬件项目设计",
+      "location": "印刷第56页（正文），比较循环外的准备工作与循环内反复执行的输出、等待步骤",
+      "grade": 11,
+      "unit": "第三章 开源硬件项目的开发基础",
+      "chapter": "3.2 开源硬件编程基础",
+      "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a2942853-6d5e-44d2-92c7-8e14064b4be8.t/zh-CN/1688378208746/transcode/image/62.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a2942853-6d5e-44d2-92c7-8e14064b4be8&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "浙教版普通高中信息技术",
+      "volume": "选择性必修6 开源硬件项目设计",
+      "location": "印刷第56页（PDF文件第62页）。例1在进入循环前引入所需功能，循环内重复输出和等待。采样和计数是纸面迁移。",
+      "grade": 11,
+      "unit": "第三章 开源硬件项目的开发基础",
+      "chapter": "3.2 开源硬件编程基础 · 印刷第56页 · 分开启动准备与循环动作",
+      "reference": "https://jks-ai.bdfz.net/pdf/a2942853-6d5e-44d2-92c7-8e14064b4be8#page=62",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a2942853-6d5e-44d2-92c7-8e14064b4be8&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-separate-device-startup-from-repeated-sampling.r712-b18-f62-basic",
+        "it.senior-separate-device-startup-from-repeated-sampling.r712-b18-f62-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 6 开源硬件项目设计 · 内容要求 6.6 · 印刷第30页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-separate-device-startup-from-repeated-sampling.r712-b18-f62-basic",
+      "it.senior-separate-device-startup-from-repeated-sampling.r712-b18-f62-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-choose-evidence-model-adaptation-or-decoding-for-a-generation-failure",
+    "previous": {
+      "name": "清华大学出版社高中补充读本",
+      "volume": "人工智能通识（高中版）",
+      "unit": "第1单元 人工智能概述",
+      "chapter": "1.8 人工智能发展史（2）",
+      "location": "印刷第54页，文本语料用于预训练，角色、字数和主题在本次生成请求中指定；实时材料核查与解码参数实验为题目迁移（正文）",
+      "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/111561-01.pdf#page=54",
+      "reader": "https://www.tup.tsinghua.edu.cn/booksCenter/book_11156101.html"
+    },
+    "current": {
+      "name": "清华大学出版社高中补充读本",
+      "volume": "人工智能通识（高中版）",
+      "unit": "第1单元 人工智能概述",
+      "chapter": "1.8 人工智能发展史（2） · 印刷第54页 · 分辨预训练和本次生成要求",
+      "location": "印刷第54页（PDF文件第54页）。本页介绍文本预训练，另举在提示中指定角色、字数和主题的例子。资料核对和参数实验为题设。",
+      "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/111561-01.pdf#page=54",
+      "reader": "https://www.tup.tsinghua.edu.cn/booksCenter/book_11156101.html",
+      "grade": 11,
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-choose-evidence-model-adaptation-or-decoding-for-a-generation-failure.r712-b19-f54-basic",
+        "it.senior-choose-evidence-model-adaptation-or-decoding-for-a-generation-failure.r712-b19-f54-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 4 人工智能初步 · 内容要求 4.4 · 印刷第25–26页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-choose-evidence-model-adaptation-or-decoding-for-a-generation-failure.r712-b19-f54-basic",
+      "it.senior-choose-evidence-model-adaptation-or-decoding-for-a-generation-failure.r712-b19-f54-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-choose-local-network-roles-and-check-an-authorized-service",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "location": "印刷第78页起（目录）",
+      "grade": 10,
+      "unit": "3.3 组建小型无线网络",
+      "chapter": "3.3.2 无线网络的设备功能与选型",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/427544e3-c3cf-429d-a7c8-ec5b9870c60d.t/zh-CN/1754905524908/transcode/image/7.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=427544e3-c3cf-429d-a7c8-ec5b9870c60d&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "location": "印刷第78页（PDF文件第87页）。本页说明无线网卡用于终端接入，次页比较路由器与交换机。服务验收为题中模拟。",
+      "grade": 10,
+      "unit": "3.3 组建小型无线网络",
+      "chapter": "3.3.2 无线网络的设备功能与选型 · 印刷第78页 · 根据角色选择小型网络设备",
+      "reference": "https://jks-ai.bdfz.net/pdf/427544e3-c3cf-429d-a7c8-ec5b9870c60d#page=87",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=427544e3-c3cf-429d-a7c8-ec5b9870c60d&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-choose-local-network-roles-and-check-an-authorized-service.r712-b20-f87-basic",
+        "it.senior-choose-local-network-roles-and-check-an-authorized-service.r712-b20-f87-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "必修模块 2 信息系统与社会 · 内容要求 2.3 · 印刷第15页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-choose-local-network-roles-and-check-an-authorized-service.r712-b20-f87-basic",
+      "it.senior-choose-local-network-roles-and-check-an-authorized-service.r712-b20-f87-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-derive-system-output-from-validated-business-events",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "location": "印刷第40页起（目录）",
+      "grade": 10,
+      "unit": "2.2 信息系统的功能",
+      "chapter": "2.2.2 信息系统的处理功能",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/427544e3-c3cf-429d-a7c8-ec5b9870c60d.t/zh-CN/1754905524908/transcode/image/7.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=427544e3-c3cf-429d-a7c8-ec5b9870c60d&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "location": "印刷第40页（PDF文件第49页）。信息系统的处理功能包括查询、计算和综合等。模拟订单编号和处理规则由题设给出。",
+      "grade": 10,
+      "unit": "2.2 信息系统的功能",
+      "chapter": "2.2.2 信息系统的处理功能 · 印刷第40页 · 按业务事件核对处理结果",
+      "reference": "https://jks-ai.bdfz.net/pdf/427544e3-c3cf-429d-a7c8-ec5b9870c60d#page=49",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=427544e3-c3cf-429d-a7c8-ec5b9870c60d&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-derive-system-output-from-validated-business-events.r712-b20-f49-basic",
+        "it.senior-derive-system-output-from-validated-business-events.r712-b20-f49-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "必修模块 2 信息系统与社会 · 内容要求 2.2 · 印刷第15页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-derive-system-output-from-validated-business-events.r712-b20-f49-basic",
+      "it.senior-derive-system-output-from-validated-business-events.r712-b20-f49-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-test-public-service-access-across-entry-channels",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "grade": 10,
+      "unit": "第一章 走进信息社会",
+      "chapter": "1.1 信息社会及其特征",
+      "location": "印刷第9页（正文），从城乡和不同群体看信息服务的可获得性。考查迁移到定位无手机人群的办理障碍",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/427544e3-c3cf-429d-a7c8-ec5b9870c60d.t/zh-CN/1754905524908/transcode/image/18.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=427544e3-c3cf-429d-a7c8-ec5b9870c60d&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "grade": 10,
+      "unit": "第一章 走进信息社会",
+      "chapter": "1.1 信息社会及其特征 · 印刷第9页 · 检验不同群体能否完成同一服务",
+      "location": "印刷第9页（PDF文件第18页）。网络社会段讨论缩小数字鸿沟与提高城乡、不同群体的协同程度。服务任务为虚构。",
+      "reference": "https://jks-ai.bdfz.net/pdf/427544e3-c3cf-429d-a7c8-ec5b9870c60d#page=18",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=427544e3-c3cf-429d-a7c8-ec5b9870c60d&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-test-public-service-access-across-entry-channels.r712-b20-f18-basic",
+        "it.senior-test-public-service-access-across-entry-channels.r712-b20-f18-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "必修模块 2 信息系统与社会 · 内容要求 2.5 · 印刷第15页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-test-public-service-access-across-entry-channels.r712-b20-f18-basic",
+      "it.senior-test-public-service-access-across-entry-channels.r712-b20-f18-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-trace-data-and-responsibility-across-a-platform-service",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "location": "印刷第33页起（目录）",
+      "grade": 10,
+      "unit": "第二章 信息系统的组成与功能",
+      "chapter": "2.1.1 分析典型信息系统",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/427544e3-c3cf-429d-a7c8-ec5b9870c60d.t/zh-CN/1754905524908/transcode/image/6.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=427544e3-c3cf-429d-a7c8-ec5b9870c60d&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "必修2 信息系统与社会",
+      "location": "印刷第33页（PDF文件第42页）。分析典型信息系统从查询车票和订票体验引入，课堂改用完全虚构的展览预约记录。",
+      "grade": 10,
+      "unit": "第二章 信息系统的组成与功能",
+      "chapter": "2.1.1 分析典型信息系统 · 印刷第33页 · 沿同一订单解释系统协作",
+      "reference": "https://jks-ai.bdfz.net/pdf/427544e3-c3cf-429d-a7c8-ec5b9870c60d#page=42",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=427544e3-c3cf-429d-a7c8-ec5b9870c60d&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-trace-data-and-responsibility-across-a-platform-service.r712-b20-f42-basic",
+        "it.senior-trace-data-and-responsibility-across-a-platform-service.r712-b20-f42-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "必修模块 2 信息系统与社会 · 内容要求 2.1 · 印刷第15页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-trace-data-and-responsibility-across-a-platform-service.r712-b20-f42-basic",
+      "it.senior-trace-data-and-responsibility-across-a-platform-service.r712-b20-f42-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-deduce-cut-links-from-a-physical-network-layout",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修2 网络基础",
+      "location": "印刷第14页，拓扑图与总线中断的影响（正文）",
+      "grade": 11,
+      "unit": "1.1 认识计算机网络",
+      "chapter": "1.1.4 计算机网络的拓扑结构",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/73d77674-3313-490c-a1ab-b6c764000e0e.t/zh-CN/1754905524084/transcode/image/23.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=73d77674-3313-490c-a1ab-b6c764000e0e&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修2 网络基础",
+      "location": "印刷第15页（PDF文件第24页）。本页对比星形、树形等连接结构，前页介绍拓扑图。只在纸面模型讨论线路意外中断。",
+      "grade": 11,
+      "unit": "1.1 认识计算机网络",
+      "chapter": "1.1.4 计算机网络的拓扑结构 · 印刷第15页 · 沿星形和树形图核对连通范围",
+      "reference": "https://jks-ai.bdfz.net/pdf/73d77674-3313-490c-a1ab-b6c764000e0e#page=24",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=73d77674-3313-490c-a1ab-b6c764000e0e&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-deduce-cut-links-from-a-physical-network-layout.r712-b21-f24-basic",
+        "it.senior-deduce-cut-links-from-a-physical-network-layout.r712-b21-f24-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 2 网络基础 · 内容要求 2.2 · 印刷第20页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-deduce-cut-links-from-a-physical-network-layout.r712-b21-f24-basic",
+      "it.senior-deduce-cut-links-from-a-physical-network-layout.r712-b21-f24-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-match-network-security-controls-to-scope-and-data-state",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修2 网络基础",
+      "location": "印刷第86页起，同页列出数据、终端设备加密（目录）",
+      "grade": 11,
+      "unit": "第四章 网络信息安全",
+      "chapter": "4.3.1 防火墙的原理与作用",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/73d77674-3313-490c-a1ab-b6c764000e0e.t/zh-CN/1754905524084/transcode/image/8.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=73d77674-3313-490c-a1ab-b6c764000e0e&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修2 网络基础",
+      "location": "印刷第86页（PDF文件第95页）。正文介绍防火墙对网络进出信息流的控制，同时提及重要文件的数据保护。题目只读防护方案。",
+      "grade": 11,
+      "unit": "第四章 网络信息安全",
+      "chapter": "4.3.1 防火墙的原理与作用 · 印刷第86页 · 区分边界流量和本地副本",
+      "reference": "https://jks-ai.bdfz.net/pdf/73d77674-3313-490c-a1ab-b6c764000e0e#page=95",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=73d77674-3313-490c-a1ab-b6c764000e0e&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-match-network-security-controls-to-scope-and-data-state.r712-b21-f95-basic",
+        "it.senior-match-network-security-controls-to-scope-and-data-state.r712-b21-f95-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 2 网络基础 · 内容要求 2.6 · 印刷第20页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-match-network-security-controls-to-scope-and-data-state.r712-b21-f95-basic",
+      "it.senior-match-network-security-controls-to-scope-and-data-state.r712-b21-f95-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-select-a-transmission-medium-under-path-constraints",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修2 网络基础",
+      "location": "印刷第20页，网络环境与传输介质选择（正文）",
+      "grade": 11,
+      "unit": "1.3 网络的传输介质和基本设备",
+      "chapter": "1.3.1 网络的传输介质",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/73d77674-3313-490c-a1ab-b6c764000e0e.t/zh-CN/1754905524084/transcode/image/29.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=73d77674-3313-490c-a1ab-b6c764000e0e&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修2 网络基础",
+      "location": "印刷第22页（PDF文件第31页）。本页介绍光纤的光信号传输和无线介质，前两页说明双绞线与同轴电缆。性能上限取自题设。",
+      "grade": 11,
+      "unit": "1.3 网络的传输介质和基本设备",
+      "chapter": "1.3.1 网络的传输介质 · 印刷第22页 · 结合路径要求选择传输介质",
+      "reference": "https://jks-ai.bdfz.net/pdf/73d77674-3313-490c-a1ab-b6c764000e0e#page=31",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=73d77674-3313-490c-a1ab-b6c764000e0e&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-select-a-transmission-medium-under-path-constraints.r712-b21-f31-basic",
+        "it.senior-select-a-transmission-medium-under-path-constraints.r712-b21-f31-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 2 网络基础 · 内容要求 2.2 · 印刷第20页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-select-a-transmission-medium-under-path-constraints.r712-b21-f31-basic",
+      "it.senior-select-a-transmission-medium-under-path-constraints.r712-b21-f31-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-separate-a-proximity-event-from-continuous-networked-service",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修2 网络基础",
+      "location": "印刷第118页起（目录）",
+      "grade": 11,
+      "unit": "5.2 识别技术与短距离通信技术",
+      "chapter": "5.2.2 短距离无线通信技术及其应用",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/73d77674-3313-490c-a1ab-b6c764000e0e.t/zh-CN/1754905524084/transcode/image/9.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=73d77674-3313-490c-a1ab-b6c764000e0e&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修2 网络基础",
+      "location": "印刷第118页（PDF文件第127页）。正文从蓝牙到NFC介绍短距离通信及近距离识别、数据交换。库存服务为题设。",
+      "grade": 11,
+      "unit": "5.2 识别技术与短距离通信技术",
+      "chapter": "5.2.2 短距离无线通信技术及其应用 · 印刷第118页 · 区分近场识读和远端更新",
+      "reference": "https://jks-ai.bdfz.net/pdf/73d77674-3313-490c-a1ab-b6c764000e0e#page=127",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=73d77674-3313-490c-a1ab-b6c764000e0e&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-separate-a-proximity-event-from-continuous-networked-service.r712-b21-f127-basic",
+        "it.senior-separate-a-proximity-event-from-continuous-networked-service.r712-b21-f127-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 2 网络基础 · 内容要求 2.8 · 印刷第20–21页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-separate-a-proximity-event-from-continuous-networked-service.r712-b21-f127-basic",
+      "it.senior-separate-a-proximity-event-from-continuous-networked-service.r712-b21-f127-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-separate-host-configuration-from-shared-service-state",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修2 网络基础",
+      "location": "印刷第45页起，同章第40页讲IP地址查询及检测（目录）",
+      "grade": 11,
+      "unit": "第二章 通信网络的组建与维护",
+      "chapter": "2.4 常见的网络故障及排除",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/73d77674-3313-490c-a1ab-b6c764000e0e.t/zh-CN/1754905524084/transcode/image/7.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=73d77674-3313-490c-a1ab-b6c764000e0e&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修2 网络基础",
+      "location": "印刷第45页（PDF文件第54页）。常见故障一节提示检查本机地址和名称解析等配置。仅比较教师给定的虚拟状态表。",
+      "grade": 11,
+      "unit": "第二章 通信网络的组建与维护",
+      "chapter": "2.4 常见的网络故障及排除 · 印刷第45页 · 按影响范围定位服务异常",
+      "reference": "https://jks-ai.bdfz.net/pdf/73d77674-3313-490c-a1ab-b6c764000e0e#page=54",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=73d77674-3313-490c-a1ab-b6c764000e0e&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-separate-host-configuration-from-shared-service-state.r712-b21-f54-basic",
+        "it.senior-separate-host-configuration-from-shared-service-state.r712-b21-f54-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 2 网络基础 · 内容要求 2.4 · 印刷第20页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-separate-host-configuration-from-shared-service-state.r712-b21-f54-basic",
+      "it.senior-separate-host-configuration-from-shared-service-state.r712-b21-f54-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-turn-an-ai-use-agreement-into-auditable-deployment-limits",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修4 人工智能初步",
+      "location": "印刷第113页起（目录）",
+      "grade": 11,
+      "unit": "5.3 人工智能社会化应用的规范与法规",
+      "chapter": "5.3.1 人工智能应用的道德规范和行为守则",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/0e91ba88-beee-487b-b7da-c563a095daad.t/zh-CN/1688377942404/transcode/image/9.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0e91ba88-beee-487b-b7da-c563a095daad&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修4 人工智能初步",
+      "location": "印刷第113页（PDF文件第122页）。本页引入人工智能应用的伦理约束和行为守则。题设以志愿服务场景检验知情选择。",
+      "grade": 11,
+      "unit": "5.3 人工智能社会化应用的规范与法规",
+      "chapter": "5.3.1 人工智能应用的道德规范和行为守则 · 印刷第113页 · 把行为守则落实到人工处理",
+      "reference": "https://jks-ai.bdfz.net/pdf/0e91ba88-beee-487b-b7da-c563a095daad#page=122",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0e91ba88-beee-487b-b7da-c563a095daad&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-turn-an-ai-use-agreement-into-auditable-deployment-limits.r712-b22-f122-basic",
+        "it.senior-turn-an-ai-use-agreement-into-auditable-deployment-limits.r712-b22-f122-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 4 人工智能初步 · 内容要求 4.7 · 印刷第26页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-turn-an-ai-use-agreement-into-auditable-deployment-limits.r712-b22-f122-basic",
+      "it.senior-turn-an-ai-use-agreement-into-auditable-deployment-limits.r712-b22-f122-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-rebuild-a-3d-feature-from-constructive-operations",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修5 三维设计与创意",
+      "location": "印刷第64页起（目录）",
+      "grade": 11,
+      "unit": "3.3 三维模型的设计方法",
+      "chapter": "3.3.3 复合对象建模法",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c520b3d8-46db-43b5-947d-abb2f931acec.t/zh-CN/1688378260189/transcode/image/8.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c520b3d8-46db-43b5-947d-abb2f931acec&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修5 三维设计与创意",
+      "location": "印刷第64页（PDF文件第73页）。复合对象建模法介绍将多个简单对象组合后形成复杂模型。孔位、分层与去料条件为题设。",
+      "grade": 11,
+      "unit": "3.3 三维模型的设计方法",
+      "chapter": "3.3.3 复合对象建模法 · 印刷第64页 · 检查复合模型的连接和空腔",
+      "reference": "https://jks-ai.bdfz.net/pdf/c520b3d8-46db-43b5-947d-abb2f931acec#page=73",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c520b3d8-46db-43b5-947d-abb2f931acec&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-rebuild-a-3d-feature-from-constructive-operations.r712-b23-f73-basic",
+        "it.senior-rebuild-a-3d-feature-from-constructive-operations.r712-b23-f73-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 5 三维设计与创意 · 内容要求 5.3 · 印刷第27页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-rebuild-a-3d-feature-from-constructive-operations.r712-b23-f73-basic",
+      "it.senior-rebuild-a-3d-feature-from-constructive-operations.r712-b23-f73-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-apply-sharing-terms-across-platform-audiences",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修6 开源硬件项目设计",
+      "location": "印刷第135页（正文），审查派生项目代码包遗漏原作者许可信息的案例。考查迁移到核验发布出口和下载成品",
+      "grade": 11,
+      "unit": "第五章 知识分享与知识产权",
+      "chapter": "5.2.2 常见的开源许可证",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5e526aef-38db-4da6-b21a-89daa1ab0e4a.t/zh-CN/1688378112924/transcode/image/144.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5e526aef-38db-4da6-b21a-89daa1ab0e4a&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修6 开源硬件项目设计",
+      "location": "印刷第135页（PDF文件第144页）。“消失的证书”案例和实践任务要求检查原作者信息及许可说明。题设另给不同素材的发布范围。",
+      "grade": 11,
+      "unit": "第五章 知识分享与知识产权",
+      "chapter": "5.2.2 常见的开源许可证 · 印刷第135页 · 按渠道检查发布副本",
+      "reference": "https://jks-ai.bdfz.net/pdf/5e526aef-38db-4da6-b21a-89daa1ab0e4a#page=144",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5e526aef-38db-4da6-b21a-89daa1ab0e4a&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-apply-sharing-terms-across-platform-audiences.r712-b24-f144-basic",
+        "it.senior-apply-sharing-terms-across-platform-audiences.r712-b24-f144-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "必修模块 2 信息系统与社会 · 内容要求 2.7 · 印刷第15页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-apply-sharing-terms-across-platform-audiences.r712-b24-f144-basic",
+      "it.senior-apply-sharing-terms-across-platform-audiences.r712-b24-f144-transfer"
+    ]
+  },
+  {
+    "topic": "it.senior-publish-an-open-hardware-revision-with-a-traceable-design-package",
+    "previous": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修6 开源硬件项目设计",
+      "location": "印刷第131页起（目录）",
+      "grade": 11,
+      "unit": "5.2 开放源代码与知识产权",
+      "chapter": "5.2.2 常见的开源许可证",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5e526aef-38db-4da6-b21a-89daa1ab0e4a.t/zh-CN/1688378112924/transcode/image/9.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5e526aef-38db-4da6-b21a-89daa1ab0e4a&catalogType=tchMaterial&subCatalog=tchMaterial"
+    },
+    "current": {
+      "name": "粤教版普通高中信息技术",
+      "volume": "选择性必修6 开源硬件项目设计",
+      "location": "印刷第131页（PDF文件第140页）。本节说明公开源代码仍须遵守许可并尊重知识产权。同节实践要求整理改作信息与许可材料。",
+      "grade": 11,
+      "unit": "5.2 开放源代码与知识产权",
+      "chapter": "5.2.2 常见的开源许可证 · 印刷第131页 · 让接手者找到许可与改动",
+      "reference": "https://jks-ai.bdfz.net/pdf/5e526aef-38db-4da6-b21a-89daa1ab0e4a#page=140",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5e526aef-38db-4da6-b21a-89daa1ab0e4a&catalogType=tchMaterial&subCatalog=tchMaterial",
+      "band": "高中",
+      "diagnostic_questions": [
+        "it.senior-publish-an-open-hardware-revision-with-a-traceable-design-package.r712-b24-f140-basic",
+        "it.senior-publish-an-open-hardware-revision-with-a-traceable-design-package.r712-b24-f140-transfer"
+      ]
+    },
+    "action": "append",
+    "section": "选择性必修模块 6 开源硬件项目设计 · 内容要求 6.8 · 印刷第30页",
+    "standard_action": "register",
+    "standard_questions": [
+      "it.senior-publish-an-open-hardware-revision-with-a-traceable-design-package.r712-b24-f140-basic",
+      "it.senior-publish-an-open-hardware-revision-with-a-traceable-design-package.r712-b24-f140-transfer"
+    ]
+  }
+]

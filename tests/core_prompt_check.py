@@ -1,6 +1,23 @@
-"""Catch numeric-only variants before writing either nine-subject archive."""
+"""Check question templates and answer keys against the catalog rules."""
 import re
 import unicodedata
+
+
+def normalize_answer(text):
+    # Rust lowercases each character individually after compatibility normalization.
+    text = unicodedata.normalize('NFKC', text)
+    return ''.join(c.lower() for c in text if not c.isspace()).replace('−', '-')
+
+
+def check_choice_key(question):
+    if question['type'] != 'choice':
+        return
+    options = question['options']
+    names = {normalize_answer(text) for text in options}
+    correct = question['correct']
+    if (len(options) < 2 or len(names) != len(options) or '' in names
+            or type(correct) is not int or not 0 <= correct < len(options)):
+        raise ValueError(f"Invalid choice key: {question['id']}")
 
 
 def check_text_key(question):
@@ -24,8 +41,7 @@ def check_templates(questions):
     # Mirror normalize_answer and the per-topic template check in src/catalog.rs.
     seen = {}
     for topic, qid, prompt in questions:
-        text = unicodedata.normalize('NFKC', prompt)
-        normalized = ''.join(c.lower() for c in text if not c.isspace()).replace('−', '-')
+        normalized = normalize_answer(prompt)
         key = topic, re.sub('[0-9]+', '#', normalized)
         if key in seen:
             raise ValueError(f'Numeric-only question variant in {topic}: {seen[key]} and {qid}')

@@ -11,7 +11,7 @@ import re
 import wave
 from xml.etree import ElementTree as ET
 import zipfile
-from core_prompt_check import check_templates, check_text_key
+from core_prompt_check import check_choice_key, check_templates, check_text_key
 
 SUBJECTS = '语文 数学 英语 物理 化学 生物 历史 地理 道德与法治'.split()
 TYPES = {'choice': '单选', 'number': '数值', 'text': '短答'}
@@ -143,6 +143,7 @@ def listening_index(archive, content, questions, topics, recordings):
 
 
 def question_rows(item, grade, title, image, audio):
+    check_choice_key(item)
     key = item['topic']
     opts = item.get('options', [])
     caption = item['figure']['caption'] if image else ''
