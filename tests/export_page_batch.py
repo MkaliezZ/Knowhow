@@ -23,6 +23,7 @@ def reviewed_pairs(pages):
     ids = {qid for p in pages for qid in p['questions']}
     if not pages or len(ids) != 2 * len(pages):
         raise ValueError('Expected distinct pairs')
+    ids.update(qid for p in pages for qid in p.get('standard_questions', []))
     for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
         data = read(path)
         topics.update((t['id'], t) for t in data['topics'] if t['id'] in keys)
@@ -53,8 +54,25 @@ def reviewed_pairs(pages):
                 or placement['location'] != p['location']):
             raise ValueError(f'Wrong teaching grade or location for {key}')
         evidence = standards.get((p['standard'], p['section']))
+        mode = '课标题证' if evidence else '解读主题，正式条款待核'
         if evidence:
-            if key not in evidence['topics'] or not set(p['questions']) <= set(evidence['questions']):
+            registered = p.get('standard_questions', p['questions'])
+            # A worksheet for a different grade may keep the original topic's
+            # evidence. Show both pairs to teachers without registering the new
+            # exercise as proof of an outcome from another grade.
+            action = p.get('standard_action', 'register')
+            if action in ('retain', 'register_prior_pair'):
+                if (topic['grade'] == grade or len(registered) != 2
+                        or set(registered) & set(p['questions'])
+                        or not any(e.get('diagnostic_questions') == registered for e in topic['editions'])
+                        or any(q not in questions or questions[q]['topic'] != key or questions[q].get('preview')
+                               or bool(questions[q].get('transfer')) != bool(i)
+                               for i, q in enumerate(registered))):
+                    raise ValueError(f'Invalid cross-grade evidence for {key}')
+                mode = '跨年级选练，沿用原知识点的课标题证 ' + '、'.join(registered)
+            elif action != 'register' or registered != p['questions']:
+                raise ValueError(f'Invalid question evidence for {key}')
+            if key not in evidence['topics'] or not set(registered) <= set(evidence['questions']):
                 raise ValueError(f'Missing question evidence for {key}')
             if (not p['standard_pages'] or evidence.get('reference', p['standard_reference']) != p['standard_reference']
                     or evidence.get('printed_pages', p['standard_pages']) != p['standard_pages']):
@@ -85,7 +103,7 @@ def reviewed_pairs(pages):
             key, topic['title'], topic['subject'], topic['grade'], label, p['name'], p['volume'],
             p['unit'], p['chapter'], p['subsection'] if web else p['printed'],
             p['reference'], p['observation'], *p['questions'],
-            '课标题证' if evidence else '解读主题，正式条款待核', p['section'],
+            mode, p['section'],
             '、'.join(map(str, p['standard_pages'])), p['standard_reference'],
             p.get('standard_status') or p.get('standard_check', ''), *peers, p.get('classroom_observation', ''),
         ]

@@ -19239,7 +19239,7 @@
           "grade": 3,
           "unit": "年、月、日的秘密",
           "chapter": "年、月、日的秘密 · 第81页 · 在24小时记法中按午夜拆分跨日用时",
-          "location": "印刷第 81 页 · 以午夜作为相邻两天的分界，计算跨日的一段用时。",
+          "location": "印刷第 81 页 · 国家平台第86图。第81页把一天按0至24时表示，图中以午夜分开两天，第82页用24时记法记录活动和时长。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8666a8bd-a0e7-49aa-ba07-bf419ceead24.t/zh-CN/1772437368975/transcode/image/86.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8666a8bd-a0e7-49aa-ba07-bf419ceead24&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -20466,7 +20466,7 @@
           "grade": 3,
           "unit": "观察物体",
           "chapter": "观察物体 · 第1页 · 根据观察方向辨认方块组合的正视、俯视和侧视形状",
-          "location": "印刷第 1 页 · 换到正面、侧面和上面看立体物体，核对各位置看见的轮廓。",
+          "location": "印刷第 1 页 · 国家平台第6图。第1页从不同方向观察玩具熊猫和长方体盒子，要求说明各幅图分别从哪里看到。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33c8d495-9862-4e19-aab9-61d2af08608a.t/zh-CN/1787023027022/transcode/image/6.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33c8d495-9862-4e19-aab9-61d2af08608a&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -133690,7 +133690,7 @@
           "grade": 3,
           "unit": "数据的收集与整理",
           "chapter": "数据的收集与整理 · 第66页 · 判断分类合计后还能回答哪些关于原记录的问题",
-          "location": "印刷第 66 页 · 比较春游统计表与原始记录各自能回答的问题。",
+          "location": "印刷第 66 页 · 国家平台第71图。第66页把第65页的调查记录填成分类统计表，另有根据路口车辆记录填表的任务。",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8666a8bd-a0e7-49aa-ba07-bf419ceead24.t/zh-CN/1772437368975/transcode/image/71.jpg",
           "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8666a8bd-a0e7-49aa-ba07-bf419ceead24&catalogType=tchMaterial&subCatalog=dzjc",
           "diagnostic_questions": [
@@ -268646,6 +268646,1086 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.product-target-partly-made",
+      "title": "把成串任务和散件进度换成同一种单位求缺口",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "一、多位数乘一位数",
+      "section": "口算乘法",
+      "goal": "能先用每串个数和串数求目标个数，再扣去已经做好的散件。",
+      "explanation": "先看每一份有几个、共要几份。把两数相乘得到总个数，已完成的也按个数计算。把已做的和还缺的相加，可以查回原来的目标。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "一、多位数乘一位数",
+          "chapter": "口算乘法 · 第3页 · 从整串总量扣去已做的个数",
+          "location": "印刷第 3 页（国家平台第 8 图，本册原图）。第3页练一练第4题用计划的串数、每串纸鹤数和已经做好的纸鹤数求还需做多少。新题区分整份和散件两种进度。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/8.jpg",
+          "diagnostic_questions": [
+            "math.product-target-partly-made.q1",
+            "math.product-target-partly-made.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.character-count-time-limit",
+      "title": "按每分钟可录入的字数检查限时任务能否完成",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "一、多位数乘一位数",
+      "section": "笔算乘法",
+      "goal": "能先看清字数是否含标点，求规定时间内最多可录多少个字符，再作比较。",
+      "explanation": "每分钟最多录入的个数乘分钟数，得到总共最多能录入的个数。若每个标点也占一个位置，就要把汉字和标点都算在内。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "一、多位数乘一位数",
+          "chapter": "笔算乘法 · 第6页 · 按统计口径检查能否录完",
+          "location": "印刷第 6 页（国家平台第 11 图，本册原图）。第6页第6题用每分钟可录入的汉字数判断能否在两分钟内录完一首诗。新题给出计数规则和确切上限。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/11.jpg",
+          "diagnostic_questions": [
+            "math.character-count-time-limit.q1",
+            "math.character-count-time-limit.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compare-capacity-two-layouts",
+      "title": "比较每组大小和组数都不同的两种安排能容纳多少人",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "一、多位数乘一位数",
+      "section": "笔算乘法",
+      "goal": "能把两种安排各自的每组人数与组数配对，比较两个总人数并检查是否够用。",
+      "explanation": "每组人数较多，组数可能反而少。把两种方案各自能容纳的人数算完，再与需要的人数比较。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "一、多位数乘一位数",
+          "chapter": "笔算乘法 · 第10页 · 同时看车辆数和每车人数",
+          "location": "印刷第 10 页（国家平台第 15 图，本册原图）。第10页第7题比较两种车辆组合能乘坐的人数。新题用各自的可坐人数比较不同排座方案。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/15.jpg",
+          "diagnostic_questions": [
+            "math.compare-capacity-two-layouts.q1",
+            "math.compare-capacity-two-layouts.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.zero-per-group-or-no-group",
+      "title": "从盘子和物品分清加零与乘零",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "一、多位数乘一位数",
+      "section": "笔算乘法",
+      "goal": "能区分每份都是零和在原有数量上没有增加，选用相应的算式。",
+      "explanation": "几个空盘里物品总数是零，因为每盘放了零个。原来有几个又添零个，总数还是原来的几个。先说清数的是盘还是盘里的物品。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "一、多位数乘一位数",
+          "chapter": "笔算乘法 · 第11页 · 比较空盘和没有新添",
+          "location": "印刷第 11 页（国家平台第 16 图，本册原图）。第11页从每盘桃子数的变化认识零乘任何数的结果，并对比加零。练习用两种记录解释零。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/16.jpg",
+          "diagnostic_questions": [
+            "math.zero-per-group-or-no-group.q1",
+            "math.zero-per-group-or-no-group.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.internal-zero-receives-carry",
+      "title": "判断三位数十位为零时积的十位会写几",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "一、多位数乘一位数",
+      "section": "笔算乘法",
+      "goal": "能看个位相乘是否满十，确定十位乘零后还要不要加进位。",
+      "explanation": "当被乘数十位是零时，十位上的乘积是零。个位相乘如果得到几十几，就要把其中的几个十送到十位，不能照抄被乘数中间的零。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "一、多位数乘一位数",
+          "chapter": "笔算乘法 · 第12页 · 比较个位进位前后的十位",
+          "location": "印刷第 12 页（国家平台第 17 图，本册原图）。第12页比较104×2的十位与203×3、207×4等练习。新题让学生先判断十位，再核查积。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/17.jpg",
+          "diagnostic_questions": [
+            "math.internal-zero-receives-carry.q1",
+            "math.internal-zero-receives-carry.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.nearly-hundred-shortfall",
+      "title": "把每份九十九先按一百算再按份数补回差额",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "一、多位数乘一位数",
+      "section": "整理与复习",
+      "goal": "能说清每份多算了几个，据此从整百的积中减去所有多算的个数。",
+      "explanation": "把每份99看作100，每份多算1，有几份就多算几个。若每份是98，就要每份扣2，扣的总数也跟着份数变。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "一、多位数乘一位数",
+          "chapter": "整理与复习 · 第17页 · 从每份少一看积的变化",
+          "location": "印刷第 17 页（国家平台第 22 图，本册原图）。第17页第9题从99连续乘不同一位数中观察规律。新题追查把每份凑到100后共多算多少。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/22.jpg",
+          "diagnostic_questions": [
+            "math.nearly-hundred-shortfall.q1",
+            "math.nearly-hundred-shortfall.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.mug-handle-faces-observer",
+      "title": "用杯把挡住杯身还是被挡住确定观察位置",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "二、观察物体（一）",
+      "section": "观察带把的杯子",
+      "goal": "能分清从杯把这一边和从相反一边平视同一只杯子时看到的不同画面。",
+      "explanation": "不透明的杯子放在桌上不动。正对杯把平视，能看见把手在杯身前面。到桌子对面再看，杯身会挡住同样高的把手。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "二、观察物体（一）",
+          "chapter": "观察带把的杯子 · 第18页 · 转到杯把正对面",
+          "location": "印刷第 18 页（国家平台第 23 图，本册原图）。第18页试一试第1题提供杯子俯视图和不同方向的图。练习用把手是否被杯身挡住来确定位置。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/23.jpg",
+          "diagnostic_questions": [
+            "math.mug-handle-faces-observer.q1",
+            "math.mug-handle-faces-observer.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.passing-object-photo-order",
+      "title": "按迎面、经过和远离排好固定位置拍到的照片",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "二、观察物体（一）",
+      "section": "动脑筋",
+      "goal": "能在观察者不动、物体直行不掉头的条件下，依据正面、侧面、背面的变化还原照片次序。",
+      "explanation": "物体沿直线从远处向观察者所在位置驶来，从旁边经过后继续远离。面向来车方向先看到前部，经过身旁时看到侧面，离开后看到后部。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "二、观察物体（一）",
+          "chapter": "动脑筋 · 第19页 · 按经过观察者的过程排照片",
+          "location": "印刷第 19 页（国家平台第 24 图，本册原图）。第19页动脑筋要求给在路边拍到的跑步照片按时间排序。新题借助玩具车上的标记说明观察方向的变化。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/24.jpg",
+          "diagnostic_questions": [
+            "math.passing-object-photo-order.q1",
+            "math.passing-object-photo-order.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.track-full-kilometres-after-laps",
+      "title": "把多圈路程写成几千米还多几米",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "三、认识千米、分米和毫米",
+      "section": "认识千米",
+      "goal": "能先合计走过的完整圈数，再从总米数中找出几个整千米和剩余米数。",
+      "explanation": "用一圈的米数乘圈数，另走的路再加上。每满1000米写成1千米，不足1000米的部分仍用米表示。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "三、认识千米、分米和毫米",
+          "chapter": "认识千米 · 第21页 · 记录超过整千米的路程",
+          "location": "印刷第 21 页（国家平台第 26 图，本册原图）。第21页试一试按400米一圈求跑3圈的总米数，改用千米和米记录。练习加入整圈后的短路段。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/26.jpg",
+          "diagnostic_questions": [
+            "math.track-full-kilometres-after-laps.q1",
+            "math.track-full-kilometres-after-laps.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.decimetre-borrow-from-metre",
+      "title": "用整段分米和末尾厘米核对两种长度记录",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "三、认识千米、分米和毫米",
+      "section": "认识分米和毫米",
+      "goal": "能根据10厘米为1分米，把连续量出的几段和余下部分合写或拆开记录。",
+      "explanation": "每量满10厘米记1分米，最后不足10厘米的部分另记。先把所有整分米换成厘米，才能检查总长度是否一致。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "三、认识千米、分米和毫米",
+          "chapter": "认识分米和毫米 · 第22页 · 用分米分段量物品",
+          "location": "印刷第 22 页（国家平台第 27 图，本册原图）。第22页用尺子示出1分米，并要求用分米、厘米记录数学书的长。新题让学生核对两份记录有无漏记末段。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/27.jpg",
+          "diagnostic_questions": [
+            "math.decimetre-borrow-from-metre.q1",
+            "math.decimetre-borrow-from-metre.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.same-unit-estimate-correction",
+      "title": "把估计的整厘米和实测的厘米毫米作比较",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "三、认识千米、分米和毫米",
+      "section": "练习",
+      "goal": "能把整厘米估计值和带毫米的实测长度都化成毫米，判断估长或估短了多少。",
+      "explanation": "先用10毫米换1厘米的关系把记录换成相同单位。估计的数大就估长了，估计的数小就估短了。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "三、认识千米、分米和毫米",
+          "chapter": "练习 · 第24页 · 核对估计值和测量值",
+          "location": "印刷第 24 页（国家平台第 29 图，本册原图）。第24页第2题要求先估计橡皮等物品的长度再测量。新题追查估计比实测多或少几毫米。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/29.jpg",
+          "diagnostic_questions": [
+            "math.same-unit-estimate-correction.q1",
+            "math.same-unit-estimate-correction.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.near-multiple-reading-days",
+      "title": "用整十天的阅读量核对估算天数够不够",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "四、多位数除以一位数",
+      "section": "口算除法",
+      "goal": "能用便于除的附近页数估计阅读天数，再检查按这个天数能否读完。",
+      "explanation": "把总页数看成附近便于平均分的数来估。要确定某天能否读完，还得用每天最多读的页数乘天数，与实际总页数比较。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "四、多位数除以一位数",
+          "chapter": "口算除法 · 第27页 · 先估几天再查能否读完",
+          "location": "印刷第 27 页（国家平台第 32 图，本册原图）。第27页试一试第2题按总页数和每天读的页数估计读完所需天数。新题核查估得的天数是不是够用。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/32.jpg",
+          "diagnostic_questions": [
+            "math.near-multiple-reading-days.q1",
+            "math.near-multiple-reading-days.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.division-left-tens-ones",
+      "title": "说清两位数除法第二次分的数从哪里来",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "四、多位数除以一位数",
+      "section": "笔算除法",
+      "goal": "能从原有的个位数和十位分剩的整十数，确定接下来要分多少个一。",
+      "explanation": "先分整十，每个分剩的十都拆成10个一，再和原来个位上的几个一放在一起继续分。不要把拆开的十当成一个一。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "四、多位数除以一位数",
+          "chapter": "笔算除法 · 第29页 · 把分剩的十和原有的一个个合起来",
+          "location": "印刷第 29 页（国家平台第 34 图，本册原图）。第29页用52÷2示出将剩下的1个十和2个一合并再分。新题考查余下两个十时要合成几个一。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/34.jpg",
+          "diagnostic_questions": [
+            "math.division-left-tens-ones.q1",
+            "math.division-left-tens-ones.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.full-packs-versus-all-contained",
+      "title": "用同一个除法结果回答满袋数和用袋数",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "四、多位数除以一位数",
+      "section": "笔算除法",
+      "goal": "能根据问题问装满几袋还是至少要几袋，解释剩下的物品如何处理。",
+      "explanation": "有剩余时，能装满的袋数就是商。若每件物品都要装起来，余下的虽然不足一袋，也要另用一袋。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "四、多位数除以一位数",
+          "chapter": "笔算除法 · 第36页 · 比较装满与全部装下",
+          "location": "印刷第 36 页（国家平台第 41 图，本册原图）。第36页练一练第4题对比粽子能装满几袋和一共要多少袋。新题固定每袋个数，只改变问法。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/41.jpg",
+          "diagnostic_questions": [
+            "math.full-packs-versus-all-contained.q1",
+            "math.full-packs-versus-all-contained.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.quotient-digit-switch",
+      "title": "通过百位上的分界数找出商从两位变三位的位置",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "四、多位数除以一位数",
+      "section": "练习五",
+      "goal": "能找出三位数除以一位数时，商刚达到100所需的最小被除数。",
+      "explanation": "只要被除数的百位够每份分到1个百，商就有三位。用100乘除数找到这条分界线，比分界线小1时商只有两位。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "四、多位数除以一位数",
+          "chapter": "练习五 · 第37页 · 比较同一除数下的商",
+          "location": "印刷第 37 页（国家平台第 42 图，本册原图）。第37页第3题先判断商的位数再计算。新题请学生找出相邻被除数中商的位数改变的位置。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/42.jpg",
+          "diagnostic_questions": [
+            "math.quotient-digit-switch.q1",
+            "math.quotient-digit-switch.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.container-label-operation",
+      "title": "把同一个数分别当成物品数和整盒数选择乘除法",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "四、多位数除以一位数",
+      "section": "笔算除法",
+      "goal": "能从数量后面的单位辨别已知总件数还是已知盒数，选用除法或乘法。",
+      "explanation": "每盒件数固定时，从物品总数找满盒数用除法，从盒数求所需物品数用乘法。先在数字后圈出量词，再决定怎样算。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "四、多位数除以一位数",
+          "chapter": "笔算除法 · 第40页 · 看清数字说的是支数还是筒数",
+          "location": "印刷第 40 页（国家平台第 45 图，本册原图）。第40页第2题把612分别作为羽毛球个数和筒数，提问整筒数与球数。新题用不同量词帮助识别算式。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/45.jpg",
+          "diagnostic_questions": [
+            "math.container-label-operation.q1",
+            "math.container-label-operation.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.bottleneck-mixed-kits",
+      "title": "把每种材料能做的份数分别算出再决定最多配几套",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "四、多位数除以一位数",
+      "section": "配花束",
+      "goal": "能分别求不同材料各够几套，知道每套都要用齐的情况下，套数受最少的一项限制。",
+      "explanation": "每种材料的总数分别除以每套需要的个数。余下不足一套的部分不另算。每套都要配齐，能做的套数不能超过其中任何一项。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "四、多位数除以一位数",
+          "chapter": "配花束 · 第47页 · 从每种花可配的束数找限制",
+          "location": "印刷第 47 页（国家平台第 52 图，本册原图）。第47页第18题按不同花的库存和每束用量求最多可配几束。新题改用纸制材料并检查补料后哪种先不够用。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/52.jpg",
+          "diagnostic_questions": [
+            "math.bottleneck-mixed-kits.q1",
+            "math.bottleneck-mixed-kits.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.motion-parts-separate",
+      "title": "分别判断一件物品上不同部分的运动方式",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "五、图形的运动（一）",
+      "section": "平移和旋转",
+      "goal": "能指明观察的部件，分别辨认沿直线移动和绕固定点转动的现象。",
+      "explanation": "先说要看的是哪一部分。一个物品上可能既有直着滑动的部件，又有绕固定点转动的部件。只说整个物品的名字，往往不能确定运动方式。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "五、图形的运动（一）",
+          "chapter": "平移和旋转 · 第49页 · 说清同一物品的哪个部分在动",
+          "location": "印刷第 49 页（国家平台第 54 图，本册原图）。第49页用抽屉、推拉窗、钟表指针等区分平移和旋转。练习把两种运动放在同一物品上辨认。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/54.jpg",
+          "diagnostic_questions": [
+            "math.motion-parts-separate.q1",
+            "math.motion-parts-separate.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.mirror-pose-one-change",
+      "title": "保持身体一侧不动找出另一侧该怎样调整",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "五、图形的运动（一）",
+      "section": "轴对称",
+      "goal": "能以正面图中身体中间的竖线为准，确定怎样改变一侧动作使两边对折能重合。",
+      "explanation": "先看两边手臂的方向，再看举起的高度。设想把图从正中对折，一边朝外的动作应当和另一边朝外的动作重合。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "五、图形的运动（一）",
+          "chapter": "轴对称 · 第52页 · 补全对称动作",
+          "location": "印刷第 52 页（国家平台第 57 图，本册原图）。第52页练一练第1题观察动作是否对称。练习设定一边不动，推断应当调整的另一边。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/57.jpg",
+          "diagnostic_questions": [
+            "math.mirror-pose-one-change.q1",
+            "math.mirror-pose-one-change.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.repeated-border-missing-shift",
+      "title": "根据同一标记的间隔和朝向补回平移图案",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "五、图形的运动（一）",
+      "section": "欣赏与设计",
+      "goal": "能在等距平移的花边中选定同一标记，找出缺少的图案应放的位置和朝向。",
+      "explanation": "看相邻两幅图中同一处标记移动了几格。每次朝同一方向移同样多格，图案的朝向也应保持不变。补图后再检查它到后一幅图的间隔。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "五、图形的运动（一）",
+          "chapter": "欣赏与设计 · 第53页 · 补回连续图案里的缺图",
+          "location": "印刷第 53 页（国家平台第 58 图，本册原图）。第53页展示成排的箭头和小树等图案，鼓励设计花纹。练习给出重复平移的格数，要求补齐花边。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/58.jpg",
+          "diagnostic_questions": [
+            "math.repeated-border-missing-shift.q1",
+            "math.repeated-border-missing-shift.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.opening-hours-twin-clock",
+      "title": "用营业时段区分相同钟面的两个时刻",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "综合实践活动 做聪明的时间管理者",
+      "section": "认识24时记时法",
+      "goal": "能把上午和晚上的同一钟面读成两个不同的时刻，再判断是否落在开放时间内。",
+      "explanation": "一天中时针要转两圈。把时间牌和要比较的时刻都写成24时记时法，再看先后。早上8时和晚上8时在牌上分别写成8:00和20:00。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "综合实践活动 做聪明的时间管理者",
+          "chapter": "认识24时记时法 · 第56页 · 读营业时间牌",
+          "location": "印刷第 56 页（国家平台第 61 图，本册原图）。第56页将上午9时和晚上9时对应到9时和21时，并出示营业时间。新题用两种同样的钟面核对开放时段。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/61.jpg",
+          "diagnostic_questions": [
+            "math.opening-hours-twin-clock.q1",
+            "math.opening-hours-twin-clock.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.overnight-finish-by-midnight",
+      "title": "用午夜分段从过夜总时长反推开始或结束时刻",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "综合实践活动 做聪明的时间管理者",
+      "section": "活动二 记录时间",
+      "goal": "能把跨夜的一段时间分在午夜前后，求缺少的起始或结束时刻。",
+      "explanation": "当天24时就是第二天0时。先算出午夜一边已经过了几小时，再用总时长减去这段，得到另一边的时长。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "综合实践活动 做聪明的时间管理者",
+          "chapter": "活动二 记录时间 · 第58页 · 跨午夜记录时长",
+          "location": "印刷第 58 页（国家平台第 63 图，本册原图）。第58页把睡眠时间分成21时到24时和0时到7时两段。新题反过来给总时长，求另一端时刻。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/63.jpg",
+          "diagnostic_questions": [
+            "math.overnight-finish-by-midnight.q1",
+            "math.overnight-finish-by-midnight.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.fixed-break-schedule-repair",
+      "title": "用24时记时法给不能拆开的活动安排完整空档",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "综合实践活动 做聪明的时间管理者",
+      "section": "活动三 规划时间",
+      "goal": "能保留固定活动和休息时间，判断哪段空档能放下推迟的完整任务。",
+      "explanation": "先在时间表上标出已经安排好的时段，再把每段空闲的开始与结束写出来。两段分开的空闲时间不能合起来当成一整段。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "综合实践活动 做聪明的时间管理者",
+          "chapter": "活动三 规划时间 · 第59页 · 为延迟的任务重新找时段",
+          "location": "印刷第 59 页（国家平台第 64 图，本册原图）。第59页要求用24时记时法制订周末一天的计划。新题根据变化调整可挪动的任务。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/64.jpg",
+          "diagnostic_questions": [
+            "math.fixed-break-schedule-repair.q1",
+            "math.fixed-break-schedule-repair.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.shichen-date-change",
+      "title": "用两个日期标明跨午夜的同一个时辰",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "综合实践活动 做聪明的时间管理者",
+      "section": "万花筒",
+      "goal": "能借助给定的时辰表，把同一个子时中的两个时刻分别写到相邻两天。",
+      "explanation": "按表中约定，子时从23时到次日1时。23时多写在前一天，过了午夜的0时多写在后一天。两个时刻在同一时辰，日期却能不同。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "综合实践活动 做聪明的时间管理者",
+          "chapter": "万花筒 · 第60页 · 读跨日的子时",
+          "location": "印刷第 60 页（国家平台第 65 图，本册原图）。第60页列出十二时辰与24时记时法的对应关系。练习只按所给表处理子时跨日，不作古代历法推断。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/65.jpg",
+          "diagnostic_questions": [
+            "math.shichen-date-change.q1",
+            "math.shichen-date-change.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.rounded-seat-upper-check",
+      "title": "用各组人数的上限判断座位一定够还是还要细算",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "六、认识常见的数量关系（一）",
+      "section": "判断座位够不够",
+      "goal": "能根据往大处估的合计数和座位数，分清可以确定够坐与暂时不能确定两种情况。",
+      "explanation": "把每组人数往大处估，得到的数不会比实际总人数少。如果这样算座位还够，实际一定够。如果这样算不够，先把各组人数加准确再判断。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "六、认识常见的数量关系（一）",
+          "chapter": "判断座位够不够 · 第63页 · 把各组人数向大处估",
+          "location": "印刷第 63 页（国家平台第 68 图，本册原图）。第63页第3题根据各年级人数估计剧场座位是否足够。新题要求说明往大处估能支持什么结论。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/68.jpg",
+          "diagnostic_questions": [
+            "math.rounded-seat-upper-check.q1",
+            "math.rounded-seat-upper-check.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.combine-multiple-and-one-set",
+      "title": "用多一份的办法核对两个成倍数量的总和",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "六、认识常见的数量关系（一）",
+      "section": "合并两车的数量",
+      "goal": "能用一份和几份画出两种数量，比较求其中一种和求两种合计的份数。",
+      "explanation": "一种数量作一份，另一种是它的几倍，就有几份。合在一起还要把原来的一份算入，不能只写几倍量。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "六、认识常见的数量关系（一）",
+          "chapter": "合并两车的数量 · 第67页 · 把一倍量也计入总份数",
+          "location": "印刷第 67 页（国家平台第 72 图，本册原图）。第67页用线段图对比6＋6×5和6×（5＋1）。新题区分表示大数的部分与表示合计的全部份数。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/72.jpg",
+          "diagnostic_questions": [
+            "math.combine-multiple-and-one-set.q1",
+            "math.combine-multiple-and-one-set.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.many-items-price-gap",
+      "title": "从每件贵几元推算同样件数多付几元",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "六、认识常见的数量关系（一）",
+      "section": "比较球的单价",
+      "goal": "能在件数相同的两种购物方案中，直接用每件的价差求总价差。",
+      "explanation": "每买一件就多付一次差价。两种商品买同样多件时，把每件的价差乘件数即可。若件数不同，先分别求总价。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "六、认识常见的数量关系（一）",
+          "chapter": "比较球的单价 · 第69页 · 按件数累计价差",
+          "location": "印刷第 69 页（国家平台第 74 图，本册原图）。第69页比较两种球的单价并用两种算法计算买4个小足球的总价。新题追查每件多付的一部分。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/74.jpg",
+          "diagnostic_questions": [
+            "math.many-items-price-gap.q1",
+            "math.many-items-price-gap.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.chained-more-less-net",
+      "title": "把先多后少的两段差合起来比较首尾",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "六、认识常见的数量关系（一）",
+      "section": "整理与复习",
+      "goal": "能根据中间一个物体的长度关系，判断最后一个比第一个长还是短，差多少。",
+      "explanation": "从第一段出发，第二段多出的部分先加上。第三段比第二段少，就从增加后的长度中减掉。比较首尾时也可以先把多与少相互抵掉。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "六、认识常见的数量关系（一）",
+          "chapter": "整理与复习 · 第75页 · 沿三条线段读两次比较",
+          "location": "印刷第 75 页（国家平台第 80 图，本册原图）。第75页第8题的图标出三根木料之间两段长度差。新题既求末段长度，也比较它与第一段的差。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/80.jpg",
+          "diagnostic_questions": [
+            "math.chained-more-less-net.q1",
+            "math.chained-more-less-net.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.joint-origin-angle-check",
+      "title": "用共同顶点检查两条直边是否画成一个角",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "七、角的初步认识",
+      "section": "找身边的角",
+      "goal": "能找出角的顶点，检查画出的两条直边是否从同一点向不同方向伸出。",
+      "explanation": "在纸上先点一个点，再用直尺从这里向不同方向画两条直边。如果第二条从别处开始，两条边没有相接，就要先补好共同顶点。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "七、角的初步认识",
+          "chapter": "找身边的角 · 第76页 · 从同一个顶点画两条边",
+          "location": "印刷第 76 页（国家平台第 81 图，本册原图）。第76页从实物抽出角的顶点和两条边，展示分步画角。新题检查两条边是否真正相接。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/81.jpg",
+          "diagnostic_questions": [
+            "math.joint-origin-angle-check.q1",
+            "math.joint-origin-angle-check.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.moving-angle-threshold",
+      "title": "判断逐渐张开的活动角什么时候改变类别",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "七、角的初步认识",
+      "section": "做一做 活动角",
+      "goal": "能用直角作参照，说明活动角从锐角到钝角中间要经过什么状态。",
+      "explanation": "固定一边，慢慢把另一边向外转。张口比直角小时是锐角，刚好重合时是直角，再张开一些且没有拉成直线时是钝角。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "七、角的初步认识",
+          "chapter": "做一做 活动角 · 第78页 · 追踪张开过程",
+          "location": "印刷第 78 页（国家平台第 83 图，本册原图）。第78页用三角板辨别锐角、直角、钝角，再用活动角观察张开变化。新题按动作追踪角的类别。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/83.jpg",
+          "diagnostic_questions": [
+            "math.moving-angle-threshold.q1",
+            "math.moving-angle-threshold.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.regroup-after-data-correction",
+      "title": "按更正前后的分段调整两组数量并检查总数",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "八、数据整理",
+      "section": "分段整理",
+      "goal": "能判断改正一个数据后它是否换组，必要时从原组减一并向新组加一。",
+      "explanation": "先查旧数和新数各落在哪一段。若换组，原组减一、新组加一。若在同一段，两组个数都不改。改一个数不会增加记录总条数。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "八、数据整理",
+          "chapter": "分段整理 · 第81页 · 更正一条记录",
+          "location": "印刷第 81 页（国家平台第 86 图，本册原图）。第81页把原始数据按相邻的数值段分组。新题只用纸条长度，检查记录更正对分组的影响。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/86.jpg",
+          "diagnostic_questions": [
+            "math.regroup-after-data-correction.q1",
+            "math.regroup-after-data-correction.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.other-category-boundary",
+      "title": "从单选调查中判断其他一栏能说明什么",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "八、数据整理",
+      "section": "调查和交流",
+      "goal": "能区分“其他”一栏的人数和其中某一项的人数，在写建议时不过度解释合计数。",
+      "explanation": "每人只选一项时，各栏相加可得到参加人数。“其他”可能装着几种不同选项，若要知道其中某一项有多少人，应补看原始记录。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "八、数据整理",
+          "chapter": "调查和交流 · 第83页 · 解释其他一栏",
+          "location": "印刷第 83 页（国家平台第 88 图，本册原图）。第83页调查最喜欢的蔬菜、课外活动、电视节目，多张表设有其他一栏。新题检查合并后能否直接比较单项。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/88.jpg",
+          "diagnostic_questions": [
+            "math.other-category-boundary.q1",
+            "math.other-category-boundary.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.clothing-pairs-filter",
+      "title": "从完整搭配表中删去含指定衣物的所有组合",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "九、数学百花园",
+      "section": "合理搭配",
+      "goal": "能先按顺序列出一件上衣和一条裤子的所有组合，再删去不符合条件的组合。",
+      "explanation": "固定一件上衣，把能配的裤子逐一列出，再换下一件。一件上衣不能用时，要删去含它的每一套，不是只删一套。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "九、数学百花园",
+          "chapter": "合理搭配 · 第84页 · 删掉不适合的搭配",
+          "location": "印刷第 84 页（国家平台第 89 图，本册原图）。第84页用连线与符号表示上衣和裤子的搭配。练习加入衣物临时不能使用的条件。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/89.jpg",
+          "diagnostic_questions": [
+            "math.clothing-pairs-filter.q1",
+            "math.clothing-pairs-filter.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.historical-unit-chain",
+      "title": "按同一张旧制表把步换成尺再按条长分段",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "九、数学百花园",
+      "section": "排鱼求数",
+      "goal": "能按题中给出的旧制关系逐步统一单位，再判断首尾相接的短段能排几条。",
+      "explanation": "这里的“步”是题中约定的长度单位。按表先换成尺，若每段长用寸表示，还要再把尺换成寸。不能拿某个人实际迈的一步来代替。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "九、数学百花园",
+          "chapter": "排鱼求数 · 第85页 · 按古题所给单位换算",
+          "location": "印刷第 85 页（国家平台第 90 图，本册原图）。第85页列出明代常用长度单位的换算关系，并按鱼首尾相接的总长求条数。新题缩小数量，只沿用表中步、尺和寸的关系。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/90.jpg",
+          "diagnostic_questions": [
+            "math.historical-unit-chain.q1",
+            "math.historical-unit-chain.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.twin-clock-angle-type",
+      "title": "比较早晚同一钟面的时刻写法与两针夹角",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "十、总复习",
+      "section": "角的初步认识",
+      "goal": "能把晚上的整时时刻化为钟面读数，并说明早晚时刻不同，两针形成的较小角却可以相同。",
+      "explanation": "把晚间时刻换成钟面上的数字，看分针和时针之间较小的张口。相隔12小时的两个整时，钟针位置相同，所成的角也相同。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "十、总复习",
+          "chapter": "角的初步认识 · 第90页 · 读同一个钟面上的角",
+          "location": "印刷第 90 页（国家平台第 95 图，本册原图）。第90页第20题把钟面上的角与下午、晚上的24时记时法放在一起。练习用两个不同时间核对同一幅钟面。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/95.jpg",
+          "diagnostic_questions": [
+            "math.twin-clock-angle-type.q1",
+            "math.twin-clock-angle-type.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.school-route-midday-return",
+      "title": "根据午间是否回家调整全天单程数并换算总路程",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "unit": "十、总复习",
+      "section": "问题与思考",
+      "goal": "能列出一天内家和学校之间每一段行程，按实际单程数算路程，再用千米和米表示。",
+      "explanation": "早上去、放学回是一来一回。若中午还回家再返校，就要另加两次单程。先排好行程，再乘每段长度并换单位。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北京版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "十、总复习",
+          "chapter": "问题与思考 · 第94页 · 按午间去向调整往返次数",
+          "location": "印刷第 94 页（国家平台第 99 图，本册原图）。第94页第11题根据到校路程和中午回家吃饭计算每天行程。新题比较两种午间安排并换算千米和米。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=09bc5d13-3b26-4448-a0ba-d95ea8b893a8&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/09bc5d13-3b26-4448-a0ba-d95ea8b893a8.t/zh-CN/1787023030613/transcode/image/99.jpg",
+          "diagnostic_questions": [
+            "math.school-route-midday-return.q1",
+            "math.school-route-midday-return.q2"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -354142,6 +355222,438 @@
       "unlocks": "math.pinhole-frame-capture",
       "strength": "helpful",
       "reason": "经过针孔的光线把上端投向屏的下方，判断哪端会被截去需要考虑成像方向。"
+    },
+    {
+      "prerequisite": "math.subtraction-complement",
+      "unlocks": "math.product-target-partly-made",
+      "strength": "helpful",
+      "reason": "从总数减去已有数求缺口前，先把总任务换成散件数。"
+    },
+    {
+      "prerequisite": "chinese.write-a-book-sorting-label-with-a-checkable-count",
+      "unlocks": "math.product-target-partly-made",
+      "strength": "helpful",
+      "reason": "给图书角贴标签时，标签上的册数要和分架记录对得上，不能把架数当册数。"
+    },
+    {
+      "prerequisite": "math.partial-products-two-digit-place-value",
+      "unlocks": "math.character-count-time-limit",
+      "strength": "helpful",
+      "reason": "把两位数按十和一分别乘，再合并，求出限时内的总数。"
+    },
+    {
+      "prerequisite": "chinese.sentence-ending-communicative-purpose",
+      "unlocks": "math.character-count-time-limit",
+      "strength": "helpful",
+      "reason": "按句子意思补上问号、句号等标点后，再按题给规则核对标点所占的格数。"
+    },
+    {
+      "prerequisite": "math.equal-groups-multiplication",
+      "unlocks": "math.compare-capacity-two-layouts",
+      "strength": "helpful",
+      "reason": "把每种安排看成相同数量的若干组，能避免把第一种的组数配上第二种的每组人数。"
+    },
+    {
+      "prerequisite": "civics.choose-a-contribution-the-class-needs",
+      "unlocks": "math.compare-capacity-two-layouts",
+      "strength": "helpful",
+      "reason": "班级分工应回应具体需要，先认清实际要接待几人，才能选座位并分配核对工作。"
+    },
+    {
+      "prerequisite": "math.choose-operation-by-question",
+      "unlocks": "math.zero-per-group-or-no-group",
+      "strength": "helpful",
+      "reason": "按问题选择相加或相乘，要看是在原有数量上添东西，还是把相同数量的一份合起来。"
+    },
+    {
+      "prerequisite": "civics.school-life-careful-report",
+      "unlocks": "math.zero-per-group-or-no-group",
+      "strength": "helpful",
+      "reason": "明确观察到没有和没有看清的区别，才知道记录中的零能否作为已知数量参加计算。"
+    },
+    {
+      "prerequisite": "math.bnu-three-lower-zeros-place",
+      "unlocks": "math.internal-zero-receives-carry",
+      "strength": "helpful",
+      "reason": "知道十位上的零表示没有整十，还要检查个位相乘后是否产生新的十。"
+    },
+    {
+      "prerequisite": "civics.record-the-missing-evidence-and-assign-a-team-recheck-before-a-public-exhibit-claim",
+      "unlocks": "math.internal-zero-receives-carry",
+      "strength": "helpful",
+      "reason": "展览说明中的总数要先按每套件数复核，再由负责文字的同伴更正说明。"
+    },
+    {
+      "prerequisite": "math.multiplication-fact-from-neighboring-group",
+      "unlocks": "math.nearly-hundred-shortfall",
+      "strength": "helpful",
+      "reason": "用多一份或少一份求相邻乘积，可以交换两个因数的位置来看每组多算的一份。"
+    },
+    {
+      "prerequisite": "chinese.simple-project-record-and-share",
+      "unlocks": "math.nearly-hundred-shortfall",
+      "strength": "helpful",
+      "reason": "把小组发现整理成可交流的记录，需要说清每份差多少、共有几份和怎样修正。"
+    },
+    {
+      "prerequisite": "math.match-opposite-observer-views-by-reversing-left-and-right",
+      "unlocks": "math.mug-handle-faces-observer",
+      "strength": "helpful",
+      "reason": "换到物体对面后观察方向改变，原来靠近自己的部分可能被挡住。"
+    },
+    {
+      "prerequisite": "chinese.find-an-example-that-shows-why-two-viewpoints-differ",
+      "unlocks": "math.mug-handle-faces-observer",
+      "strength": "helpful",
+      "reason": "在描述两种观察结果时先说观察者站在哪里，才能解释看见的细节为何不同。"
+    },
+    {
+      "prerequisite": "math.bnu-three-upper-car-view",
+      "unlocks": "math.passing-object-photo-order",
+      "strength": "helpful",
+      "reason": "识别车头和车尾的不同标记，才能判断物体在靠近还是离开。"
+    },
+    {
+      "prerequisite": "chinese.connect-several-picture-panels-through-a-shared-detail",
+      "unlocks": "math.passing-object-photo-order",
+      "strength": "helpful",
+      "reason": "连接连续画面要找到前后不变的线索，再说明发生变化的细节。"
+    },
+    {
+      "prerequisite": "math.pep3a-track-km",
+      "unlocks": "math.track-full-kilometres-after-laps",
+      "strength": "helpful",
+      "reason": "凑够1000米是一千米，走完一千米后还有的路不能省略。"
+    },
+    {
+      "prerequisite": "civics.calculate-attendance-time-using-the-recorded-day-count-and-keep-activities-distinct",
+      "unlocks": "math.track-full-kilometres-after-laps",
+      "strength": "helpful",
+      "reason": "统计校园活动时只算实际参加的天数和走过的路段，不能把计划当成完成记录。"
+    },
+    {
+      "prerequisite": "math.meter-centimeter-length-unit-exchange",
+      "unlocks": "math.decimetre-borrow-from-metre",
+      "strength": "helpful",
+      "reason": "把米和厘米换成同一单位的办法，也能用来核对分米和厘米的记录。"
+    },
+    {
+      "prerequisite": "english.borrow-learning-item-and-respond",
+      "unlocks": "math.decimetre-borrow-from-metre",
+      "strength": "helpful",
+      "reason": "借用学习用品时说明所需物品和长度，可避免因单位不同借错尺子。"
+    },
+    {
+      "prerequisite": "math.pep3a-ruler-fine",
+      "unlocks": "math.same-unit-estimate-correction",
+      "strength": "helpful",
+      "reason": "能把末尾小格读成毫米，就能把整厘米后不足一厘米的部分算入实测长度。"
+    },
+    {
+      "prerequisite": "chinese.ask-for-a-specific-explanation-and-recap-what-to-try",
+      "unlocks": "math.same-unit-estimate-correction",
+      "strength": "helpful",
+      "reason": "礼貌请教时指出自己卡在单位不同这一步，再复述统一单位的做法，有助于同伴查错。"
+    },
+    {
+      "prerequisite": "math.derive-the-comparison-base-when-the-known-count-is-several-times-it",
+      "unlocks": "math.near-multiple-reading-days",
+      "strength": "helpful",
+      "reason": "把总量按每天一份来分，能看出估计天数是怎样得到的。"
+    },
+    {
+      "prerequisite": "chinese.keep-a-short-observation-time-and-its-count-together",
+      "unlocks": "math.near-multiple-reading-days",
+      "strength": "helpful",
+      "reason": "记录单位时间内完成的数量时要写清时间和任务，才能用来检查计划。"
+    },
+    {
+      "prerequisite": "math.addition-regroup-ten",
+      "unlocks": "math.division-left-tens-ones",
+      "strength": "helpful",
+      "reason": "认识十个一组成一个十，反过来就能把分剩的十换成同样多的散件。"
+    },
+    {
+      "prerequisite": "chinese.read-and-follow-a-kept-order-in-a-spoken-task",
+      "unlocks": "math.division-left-tens-ones",
+      "strength": "helpful",
+      "reason": "听清两步操作中先分整捆再拆余捆的顺序，有助于按步骤核对第二次分的数量。"
+    },
+    {
+      "prerequisite": "math.division-remainder",
+      "unlocks": "math.full-packs-versus-all-contained",
+      "strength": "helpful",
+      "reason": "余数表示未装进满袋的个数，只有先看清问题，才能决定是否还需要一袋。"
+    },
+    {
+      "prerequisite": "civics.spot-an-unscored-case-while-testing-a-class-rule-card",
+      "unlocks": "math.full-packs-versus-all-contained",
+      "strength": "helpful",
+      "reason": "试读班级收纳规则时要查清未满一袋的物品如何放，防止执行时丢下散件。"
+    },
+    {
+      "prerequisite": "math.locate-the-first-quotient-digit-after-an-insufficient-leading-place",
+      "unlocks": "math.quotient-digit-switch",
+      "strength": "helpful",
+      "reason": "最高位不够分时要合看前两位，这正好说明商从哪一位开始写。"
+    },
+    {
+      "prerequisite": "english.number-label-or-quantity-in-context",
+      "unlocks": "math.quotient-digit-switch",
+      "strength": "helpful",
+      "reason": "题签里的编号不能当物品个数，读对英文数量提示才能判断真正的被除数。"
+    },
+    {
+      "prerequisite": "math.distinguish-terms-by-story",
+      "unlocks": "math.container-label-operation",
+      "strength": "helpful",
+      "reason": "读懂除法里的总数和份数，有助于解释为什么换了量词就要换运算。"
+    },
+    {
+      "prerequisite": "english.age-question-versus-count-question",
+      "unlocks": "math.container-label-operation",
+      "strength": "helpful",
+      "reason": "英语问句中的物品名称和数量单位能帮助区分问几盒与问几支。"
+    },
+    {
+      "prerequisite": "math.division-leftover-smaller-group",
+      "unlocks": "math.bottleneck-mixed-kits",
+      "strength": "helpful",
+      "reason": "先用余数小于除数核对每种材料的整份数，再比较哪种先用完。"
+    },
+    {
+      "prerequisite": "civics.share-a-material-with-a-fair-turn",
+      "unlocks": "math.bottleneck-mixed-kits",
+      "strength": "helpful",
+      "reason": "商量共享材料的分配和分工时，需要先算清能给几个小组配齐用品。"
+    },
+    {
+      "prerequisite": "math.pep3b-pivot",
+      "unlocks": "math.motion-parts-separate",
+      "strength": "helpful",
+      "reason": "找出不动的中心和绕着它转动的部分，可以从几个动作中辨认旋转。"
+    },
+    {
+      "prerequisite": "civics.separate-a-facility-observation-from-a-use-suggestion",
+      "unlocks": "math.motion-parts-separate",
+      "strength": "helpful",
+      "reason": "记录公共设施时把看见的动作和使用建议分开，先准确说明哪个部件怎样动。"
+    },
+    {
+      "prerequisite": "math.pep3b-mirror-line",
+      "unlocks": "math.mirror-pose-one-change",
+      "strength": "helpful",
+      "reason": "把两边想象成对折后的图形，能检查自己补出的动作是否合适。"
+    },
+    {
+      "prerequisite": "english.follow-a-body-part-and-action-in-an-english-direction",
+      "unlocks": "math.mirror-pose-one-change",
+      "strength": "helpful",
+      "reason": "听英语身体动作口令时要同时认出身体部位和动作，才能在纸偶图上补对另一边。"
+    },
+    {
+      "prerequisite": "math.pep3b-translate",
+      "unlocks": "math.repeated-border-missing-shift",
+      "strength": "helpful",
+      "reason": "平移时图上各点向同一方向移动相同距离，选箭头尖或树干都能跟踪。"
+    },
+    {
+      "prerequisite": "english.colour-key-read-map-symbol",
+      "unlocks": "math.repeated-border-missing-shift",
+      "strength": "helpful",
+      "reason": "从英语图例中辨清标记所代表的部位，能避免把图案左端和右端混作同一个参照。"
+    },
+    {
+      "prerequisite": "math.pep2b-day-part",
+      "unlocks": "math.opening-hours-twin-clock",
+      "strength": "helpful",
+      "reason": "从早晚分清同一钟面指的是一天中的哪一次，才能对照时间牌。"
+    },
+    {
+      "prerequisite": "english.tell-daily-routine-by-period",
+      "unlocks": "math.opening-hours-twin-clock",
+      "strength": "helpful",
+      "reason": "听出英语中的morning或evening能帮助把同一钟点放到正确时段。"
+    },
+    {
+      "prerequisite": "math.elapsed-time-clock",
+      "unlocks": "math.overnight-finish-by-midnight",
+      "strength": "helpful",
+      "reason": "在时间线上数经过的小时数，可以把同一办法用于午夜两边。"
+    },
+    {
+      "prerequisite": "civics.plan-routine-backward-from-bedtime",
+      "unlocks": "math.overnight-finish-by-midnight",
+      "strength": "helpful",
+      "reason": "用过夜时长核对约定的作息表，能发现起床或入睡时刻有没有写错。"
+    },
+    {
+      "prerequisite": "math.pep2b-time-book",
+      "unlocks": "math.fixed-break-schedule-repair",
+      "strength": "helpful",
+      "reason": "按时刻先后整理记录，可以看出两件固定活动之间有多长空档。"
+    },
+    {
+      "prerequisite": "civics.repair-a-time-plan-after-a-delay-while-keeping-required-work-and-rest",
+      "unlocks": "math.fixed-break-schedule-repair",
+      "strength": "helpful",
+      "reason": "计划临时改变时要保留约定的活动和休息，给可移动的任务找新位置。"
+    },
+    {
+      "prerequisite": "math.clock-convert-twelve-to-twentyfour-context",
+      "unlocks": "math.shichen-date-change",
+      "strength": "helpful",
+      "reason": "把晚上和凌晨写成24时记时法后，还要在跨过午夜时更新日期。"
+    },
+    {
+      "prerequisite": "chinese.place-zodiac-name-cards-in-a-repeating-order",
+      "unlocks": "math.shichen-date-change",
+      "strength": "helpful",
+      "reason": "利用生肖次序整理时辰卡，能看出子鼠、丑牛等名称对应的先后。"
+    },
+    {
+      "prerequisite": "math.pep2b-close-hundred",
+      "unlocks": "math.rounded-seat-upper-check",
+      "strength": "helpful",
+      "reason": "找出比原数大的整百数，有助于看清估计总数与实际总数的大小关系。"
+    },
+    {
+      "prerequisite": "civics.shared-space-rules",
+      "unlocks": "math.rounded-seat-upper-check",
+      "strength": "helpful",
+      "reason": "公共场所每人一座的规则要照顾所有人，安排前需核实最可能坐不下的情况。"
+    },
+    {
+      "prerequisite": "math.pep2b-combined",
+      "unlocks": "math.combine-multiple-and-one-set",
+      "strength": "helpful",
+      "reason": "分步求几倍量再加上一份，可以用总份数检查是否少算一份。"
+    },
+    {
+      "prerequisite": "chinese.use-a-pair-of-lines-to-describe-a-whole-scene",
+      "unlocks": "math.combine-multiple-and-one-set",
+      "strength": "helpful",
+      "reason": "把数量短语放在对应的事物前面，有助于说清哪一种占一份，哪些要合计。"
+    },
+    {
+      "prerequisite": "math.price-quantity-total-cost-role",
+      "unlocks": "math.many-items-price-gap",
+      "strength": "helpful",
+      "reason": "把两种单价分别乘相同件数，能看出每件多付的钱也要重复相同次数。"
+    },
+    {
+      "prerequisite": "civics.state-a-disagreement-with-a-reason-and-a-request",
+      "unlocks": "math.many-items-price-gap",
+      "strength": "helpful",
+      "reason": "讨论班级采购时用总价差说明理由，才能提出有根据的不同意见。"
+    },
+    {
+      "prerequisite": "math.pep1a-chain-reverse",
+      "unlocks": "math.chained-more-less-net",
+      "strength": "helpful",
+      "reason": "加上又减去同样多的部分会相互抵消，从而只需比较两次改变的差。"
+    },
+    {
+      "prerequisite": "chinese.match-a-paired-word-to-its-situation",
+      "unlocks": "math.chained-more-less-net",
+      "strength": "helpful",
+      "reason": "读懂“比谁长”和“比谁短”这对相反说法，才能判断每次沿哪个方向调整。"
+    },
+    {
+      "prerequisite": "math.square-recognition-preserve-sides-corners",
+      "unlocks": "math.joint-origin-angle-check",
+      "strength": "helpful",
+      "reason": "辨认转过方向的方角时，先找两条边相接的地方，再观察它们的方向。"
+    },
+    {
+      "prerequisite": "chinese.use-a-sample-handwritten-stroke-to-check-direction",
+      "unlocks": "math.joint-origin-angle-check",
+      "strength": "helpful",
+      "reason": "说清笔画从哪儿起、朝哪儿写，能帮助同伴照着说明找到两条边的共同起点。"
+    },
+    {
+      "prerequisite": "math.find-a-right-acute-or-obtuse-angle-by-overlaying-a-reference-corner",
+      "unlocks": "math.moving-angle-threshold",
+      "strength": "helpful",
+      "reason": "对齐顶点和一条边，才能比较转动的另一边在直角边的哪一侧。"
+    },
+    {
+      "prerequisite": "chinese.hear-what-an-action-modifier-changes-in-a-sentence",
+      "unlocks": "math.moving-angle-threshold",
+      "strength": "helpful",
+      "reason": "“慢慢张开”“停在正好重合处”等动作细节决定了要判断的是哪个时刻。"
+    },
+    {
+      "prerequisite": "math.classify-integer-measurements-on-the-boundaries-of-bands",
+      "unlocks": "math.regroup-after-data-correction",
+      "strength": "helpful",
+      "reason": "把边界上的数放对组，才能知道改正的这条记录有没有越过分界。"
+    },
+    {
+      "prerequisite": "civics.keep-campus-observations-and-each-groups-views-in-separate-columns",
+      "unlocks": "math.regroup-after-data-correction",
+      "strength": "helpful",
+      "reason": "校园调查先区分实测记录和个人看法，只有确认过的实测改动才应进入数据表。"
+    },
+    {
+      "prerequisite": "math.one-choice-survey-total-versus-marks",
+      "unlocks": "math.other-category-boundary",
+      "strength": "helpful",
+      "reason": "先确认每人只记一次，才可把各栏数相加得到人数。"
+    },
+    {
+      "prerequisite": "chinese.summarize-a-class-discussion-as-advice-for-the-person-who-will-act",
+      "unlocks": "math.other-category-boundary",
+      "strength": "helpful",
+      "reason": "给接收人写调查建议时要区分已知和仍要补问的内容。"
+    },
+    {
+      "prerequisite": "math.pep3a-pair-list",
+      "unlocks": "math.clothing-pairs-filter",
+      "strength": "helpful",
+      "reason": "固定一件上衣逐一配裤子，可以找到含同一件上衣的全部搭配。"
+    },
+    {
+      "prerequisite": "civics.clothes-for-occasion",
+      "unlocks": "math.clothing-pairs-filter",
+      "strength": "helpful",
+      "reason": "按天气和活动选衣物时，明确哪些不能穿，才知道该删哪些组合。"
+    },
+    {
+      "prerequisite": "math.translate-between-single-foot-advances-and-paired-steps-in-a-labeled-diagram",
+      "unlocks": "math.historical-unit-chain",
+      "strength": "helpful",
+      "reason": "弄清题目中一步代表的长度，才能正确使用给出的换算表。"
+    },
+    {
+      "prerequisite": "chinese.confirm-dictionary-sense-with-context",
+      "unlocks": "math.historical-unit-chain",
+      "strength": "helpful",
+      "reason": "根据上下文辨别“步”在古题中是长度单位，避免把它读作操作步骤。"
+    },
+    {
+      "prerequisite": "math.angle-size-opening-rays-length-irrelevant",
+      "unlocks": "math.twin-clock-angle-type",
+      "strength": "helpful",
+      "reason": "依据张开程度比较角，能说明时刻的数字变大不会使同一幅图上的角变大。"
+    },
+    {
+      "prerequisite": "english.read-a-parallel-daily-schedule-by-person-and-period",
+      "unlocks": "math.twin-clock-angle-type",
+      "strength": "helpful",
+      "reason": "读双人作息表时需把人物和早晚分清，再按钟面比较针的位置。"
+    },
+    {
+      "prerequisite": "math.pep3a-round-trip",
+      "unlocks": "math.school-route-midday-return",
+      "strength": "helpful",
+      "reason": "把一次往返看成两段单程，能解释取消中午往返后为何少了两段路。"
+    },
+    {
+      "prerequisite": "chinese.follow-a-character-through-specified-locations-on-a-story-map",
+      "unlocks": "math.school-route-midday-return",
+      "strength": "helpful",
+      "reason": "依次标明角色到过的地点，可以防止漏掉从家再次回到学校的行程。"
     }
   ],
   "questions": [
@@ -854466,6 +855978,1086 @@
       "correct": 1,
       "hint": "上端经过孔后投向下方，分别比较两端投影距离。",
       "feedback": "上端像在下方4厘米，下端像在上方2厘米，因此只有上端的像超过屏下边1厘米。"
+    },
+    {
+      "id": "math.product-target-partly-made.q1",
+      "topic": "math.product-target-partly-made",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "计划做5串彩旗，每串20面。已经做了68面，还缺多少面？",
+      "options": [
+        "48面",
+        "32面",
+        "12面"
+      ],
+      "correct": 1,
+      "hint": "先算5串应有几面。",
+      "feedback": "20×5＝100，100−68＝32，还缺32面。"
+    },
+    {
+      "id": "math.product-target-partly-made.q2",
+      "topic": "math.product-target-partly-made",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "要装6袋卡片，每袋30张。已装满4袋，另有12张散卡，还需补几张？",
+      "options": [
+        "60张",
+        "168张",
+        "48张"
+      ],
+      "correct": 2,
+      "hint": "还没装满的两袋里可以放进散卡。",
+      "feedback": "两袋共需60张，扣去12张，需补48张。"
+    },
+    {
+      "id": "math.character-count-time-limit.q1",
+      "topic": "math.character-count-time-limit",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "小兰每分钟最多录入23个汉字。只录汉字，3分钟最多可录几个？",
+      "options": [
+        "29个",
+        "63个",
+        "69个"
+      ],
+      "correct": 2,
+      "hint": "每分钟的23个都要算上。",
+      "feedback": "20×3＝60，3×3＝9，合起来是69个。"
+    },
+    {
+      "id": "math.character-count-time-limit.q2",
+      "topic": "math.character-count-time-limit",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一段话有62个汉字、5个标点，每个各占一格。每分钟最多填22格，3分钟能填完吗？",
+      "options": [
+        "不能，至少还差1格",
+        "能，还多4格",
+        "不能，至少还差5格"
+      ],
+      "correct": 0,
+      "hint": "先数全部需要填的格子。",
+      "feedback": "共需62＋5＝67格，3分钟最多填22×3＝66格，至少差1格。"
+    },
+    {
+      "id": "math.compare-capacity-two-layouts.q1",
+      "topic": "math.compare-capacity-two-layouts",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "甲区4排，每排13个座位。乙区6排，每排9个座位。哪个区座位多，多几个？",
+      "options": [
+        "乙区多2个",
+        "甲区多4个",
+        "甲区多2个"
+      ],
+      "correct": 0,
+      "hint": "分别算出两区的总数。",
+      "feedback": "甲有52个，乙有54个，乙多2个。"
+    },
+    {
+      "id": "math.compare-capacity-two-layouts.q2",
+      "topic": "math.compare-capacity-two-layouts",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "65人要在同一区坐下。东区3排，每排21座，西区5排，每排13座。哪个区坐得下？",
+      "options": [
+        "只有东区",
+        "只有西区",
+        "两区都行"
+      ],
+      "correct": 1,
+      "hint": "总座位数等于人数时也够用。",
+      "feedback": "东区有63座，少2座。西区有65座，刚好够。"
+    },
+    {
+      "id": "math.zero-per-group-or-no-group.q1",
+      "topic": "math.zero-per-group-or-no-group",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "4个盘子里每盘都放了0块饼干。按每盘块数乘盘数，算式是哪一个？",
+      "options": [
+        "4＋0＝4",
+        "4×1＝4",
+        "0×4＝0"
+      ],
+      "correct": 2,
+      "hint": "要数的是饼干。",
+      "feedback": "每盘0块，4个盘子共有0×4＝0块。"
+    },
+    {
+      "id": "math.zero-per-group-or-no-group.q2",
+      "topic": "math.zero-per-group-or-no-group",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "小禾已有6颗珠子，又打开3个空盒。她说“3个盒里有0颗，所以我现在也有0颗”。哪儿错了？",
+      "options": [
+        "3个空盒应算成3颗",
+        "原有的6颗还在，应算6＋0",
+        "要把原有的6颗乘0"
+      ],
+      "correct": 1,
+      "hint": "新得到几颗和一共有几颗是两个问题。",
+      "feedback": "新得到0×3＝0颗，加上原有的6颗，现在仍有6颗。"
+    },
+    {
+      "id": "math.internal-zero-receives-carry.q1",
+      "topic": "math.internal-zero-receives-carry",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "算206×4，积的十位上写几？",
+      "options": [
+        "2",
+        "0",
+        "4"
+      ],
+      "correct": 0,
+      "hint": "个位的24里有几个十？",
+      "feedback": "6×4＝24，向十位进2。0×4＋2＝2。"
+    },
+    {
+      "id": "math.internal-zero-receives-carry.q2",
+      "topic": "math.internal-zero-receives-carry",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "每套图片有103张。小明说“无论拿2套还是4套，总张数的十位都是0”。怎样判断？",
+      "options": [
+        "2套是206张，4套是402张，两次十位都是0",
+        "2套是216张，4套是412张，两次十位都不是0",
+        "2套是206张，4套是412张，只有2套时十位是0"
+      ],
+      "correct": 2,
+      "hint": "分别看看3乘2和3乘4是否满十。",
+      "feedback": "3×2不满十，3×4满十要进1，所以积的十位会不同。"
+    },
+    {
+      "id": "math.nearly-hundred-shortfall.q1",
+      "topic": "math.nearly-hundred-shortfall",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "把99×7先算成100×7，接下来应该怎样做？",
+      "options": [
+        "减1",
+        "减7",
+        "加7"
+      ],
+      "correct": 1,
+      "hint": "七份里每份都多算了1。",
+      "feedback": "每份多算1，七份共多算7，700−7＝693。"
+    },
+    {
+      "id": "math.nearly-hundred-shortfall.q2",
+      "topic": "math.nearly-hundred-shortfall",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "6本相册每本有98页。按每本100页算，再修正，实际共有多少页？",
+      "options": [
+        "588页",
+        "598页",
+        "594页"
+      ],
+      "correct": 0,
+      "hint": "每本多算了2页。",
+      "feedback": "6本共多算12页，600−12＝588页。"
+    },
+    {
+      "id": "math.mug-handle-faces-observer.q1",
+      "topic": "math.mug-handle-faces-observer",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "不透明圆杯的把手正对小雨，不高出杯口。她平视时，把手在哪儿？",
+      "options": [
+        "被杯身完全挡住",
+        "在杯身左边",
+        "在杯身前面"
+      ],
+      "correct": 2,
+      "hint": "沿着小雨的视线先碰到什么？",
+      "feedback": "她正对把手，先看见把手，杯身在后面。"
+    },
+    {
+      "id": "math.mug-handle-faces-observer.q2",
+      "topic": "math.mug-handle-faces-observer",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "不透明圆杯放在方桌中央，把手朝东，不高出杯口。把手很窄，从正西方平视时会被挡住。小亮在东边，小兰在西边。两人互换位置后谁看不见把手？",
+      "options": [
+        "小亮",
+        "小兰",
+        "两人都看不见"
+      ],
+      "correct": 0,
+      "hint": "交换后谁站在西边？",
+      "feedback": "杯子没有动，小亮换到西边，杯身正好挡住把手。"
+    },
+    {
+      "id": "math.passing-object-photo-order.q1",
+      "topic": "math.passing-object-photo-order",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "同学坐在玩具跑道边，车从远处迎面驶来，从他身旁经过后继续向前。记录了车头、侧面、车尾三张图，哪张排在中间？",
+      "options": [
+        "车头",
+        "侧面",
+        "车尾"
+      ],
+      "correct": 1,
+      "hint": "想想车刚好在身旁时能看到哪里。",
+      "feedback": "车头先靠近，侧面经过身旁，最后看到车尾。"
+    },
+    {
+      "id": "math.passing-object-photo-order.q2",
+      "topic": "math.passing-object-photo-order",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "玩具车不停、不掉头地从小华旁边直行经过。①车尾贴星，②车头贴圆，③侧面有窗。按从驶来到驶离的顺序，三张照片怎么排？",
+      "options": [
+        "①③②",
+        "③②①",
+        "②③①"
+      ],
+      "correct": 2,
+      "hint": "先找迎面驶来时拍到的标记。",
+      "feedback": "迎面先见圆形车头标记，经过时见车窗，驶离时见车尾星星。"
+    },
+    {
+      "id": "math.track-full-kilometres-after-laps.q1",
+      "topic": "math.track-full-kilometres-after-laps",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "每圈300米，走完5圈，一共走了多远？",
+      "options": [
+        "1千米500米",
+        "1千米50米",
+        "5千米300米"
+      ],
+      "correct": 0,
+      "hint": "先求5个300米。",
+      "feedback": "300×5＝1500，1500米＝1千米500米。"
+    },
+    {
+      "id": "math.track-full-kilometres-after-laps.q2",
+      "topic": "math.track-full-kilometres-after-laps",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "每圈400米，走完5圈后又走80米，记录应怎样写？",
+      "options": [
+        "2千米800米",
+        "2千米80米",
+        "1千米480米"
+      ],
+      "correct": 1,
+      "hint": "五圈恰好是几个1000米？",
+      "feedback": "400×5＝2000，另走80米，共2千米80米。"
+    },
+    {
+      "id": "math.decimetre-borrow-from-metre.q1",
+      "topic": "math.decimetre-borrow-from-metre",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "纸条长38厘米，量满几分米后还剩几厘米？",
+      "options": [
+        "3分米5厘米",
+        "3分米8厘米",
+        "8分米3厘米"
+      ],
+      "correct": 1,
+      "hint": "每10厘米圈成一段。",
+      "feedback": "38厘米里有3个10厘米，还余8厘米。"
+    },
+    {
+      "id": "math.decimetre-borrow-from-metre.q2",
+      "topic": "math.decimetre-borrow-from-metre",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "丝带长6分米2厘米。小明只写了52厘米，他少记了多少？",
+      "options": [
+        "1分米",
+        "1厘米",
+        "2分米"
+      ],
+      "correct": 0,
+      "hint": "先把两次记录都读成厘米。",
+      "feedback": "6分米2厘米是62厘米，少记10厘米，就是1分米。"
+    },
+    {
+      "id": "math.same-unit-estimate-correction.q1",
+      "topic": "math.same-unit-estimate-correction",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一块橡皮估计长5厘米，实测长4厘米7毫米。估得怎样？",
+      "options": [
+        "估短3毫米",
+        "估长7毫米",
+        "估长3毫米"
+      ],
+      "correct": 2,
+      "hint": "5厘米就是50毫米。",
+      "feedback": "实测47毫米，50−47＝3，估长3毫米。"
+    },
+    {
+      "id": "math.same-unit-estimate-correction.q2",
+      "topic": "math.same-unit-estimate-correction",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两人估铅笔长，小安估12厘米，小北估13厘米。实测12厘米6毫米。谁估得更接近，差多少？",
+      "options": [
+        "小安，差4毫米",
+        "小北，差4毫米",
+        "小北，差6毫米"
+      ],
+      "correct": 1,
+      "hint": "把三个长度都写成毫米。",
+      "feedback": "实测126毫米，离120毫米差6毫米，离130毫米差4毫米，小北更接近。"
+    },
+    {
+      "id": "math.near-multiple-reading-days.q1",
+      "topic": "math.near-multiple-reading-days",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一本书有121页，每天最多读6页。把121看成120来估，大约要读几天？",
+      "options": [
+        "20天",
+        "12天",
+        "6天"
+      ],
+      "correct": 0,
+      "hint": "想6乘几十等于120。",
+      "feedback": "120÷6＝20，粗估约20天。实际读完还要核对多出的1页。"
+    },
+    {
+      "id": "math.near-multiple-reading-days.q2",
+      "topic": "math.near-multiple-reading-days",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一本书有162页，每天最多读8页。小华估计20天读完，这样安排够吗？",
+      "options": [
+        "够，162接近160",
+        "不够，还差8页",
+        "不够，20天最多读160页"
+      ],
+      "correct": 2,
+      "hint": "要判断够不够，用估出的天数乘8。",
+      "feedback": "8×20＝160，比162少2页，20天不够。"
+    },
+    {
+      "id": "math.division-left-tens-ones.q1",
+      "topic": "math.division-left-tens-ones",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "74根小棒，每10根一捆，平均分给3人。先分整捆，每人2捆。接下来要分多少根散棒？",
+      "options": [
+        "4根",
+        "14根",
+        "5根"
+      ],
+      "correct": 1,
+      "hint": "还剩几捆没分？",
+      "feedback": "分去6捆，余1捆和4根，共14根。"
+    },
+    {
+      "id": "math.division-left-tens-ones.q2",
+      "topic": "math.division-left-tens-ones",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "把89支笔平均分给3组。先把8个十里的6个十分掉，第二次应分多少个一？",
+      "options": [
+        "11个",
+        "9个",
+        "29个"
+      ],
+      "correct": 2,
+      "hint": "余下2个十能拆成多少个一？",
+      "feedback": "2个十是20个一，再加原来的9个一，共29个一。"
+    },
+    {
+      "id": "math.full-packs-versus-all-contained.q1",
+      "topic": "math.full-packs-versus-all-contained",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "每袋最多装6枚章，86枚章能装满几袋？",
+      "options": [
+        "15袋",
+        "13袋",
+        "14袋"
+      ],
+      "correct": 2,
+      "hint": "没有装满的那一袋算不算？",
+      "feedback": "86÷6＝14余2，装满14袋，余2枚。"
+    },
+    {
+      "id": "math.full-packs-versus-all-contained.q2",
+      "topic": "math.full-packs-versus-all-contained",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "94张卡，每袋最多放8张。小雨只带了能装满的袋数。若全部装下，还少几袋？",
+      "options": [
+        "1袋",
+        "6袋",
+        "8袋"
+      ],
+      "correct": 0,
+      "hint": "余下的卡能否放进同一个新袋？",
+      "feedback": "94÷8＝11余6。11个满袋外还需1个袋子放余下的6张。"
+    },
+    {
+      "id": "math.quotient-digit-switch.q1",
+      "topic": "math.quotient-digit-switch",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "三位数除以5，商是100时，被除数最小是多少？",
+      "options": [
+        "500",
+        "499",
+        "505"
+      ],
+      "correct": 0,
+      "hint": "每份刚好100，一共5份。",
+      "feedback": "100×5＝500，499还不够分成五个100。"
+    },
+    {
+      "id": "math.quotient-digit-switch.q2",
+      "topic": "math.quotient-digit-switch",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "把399、400、401分别除以4，哪两个数得到的商都有三位？",
+      "options": [
+        "399和400",
+        "400和401",
+        "399和401"
+      ],
+      "correct": 1,
+      "hint": "找出商刚到100的分界数。",
+      "feedback": "4×100＝400。399除以4的商是99，400和401除以4的商都是100。"
+    },
+    {
+      "id": "math.container-label-operation.q1",
+      "topic": "math.container-label-operation",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "每盒装4支笔。要把124支笔全装好，需要几个盒？",
+      "options": [
+        "496个",
+        "31个",
+        "120个"
+      ],
+      "correct": 1,
+      "hint": "124说的是笔数。",
+      "feedback": "124÷4＝31，正好装31盒。"
+    },
+    {
+      "id": "math.container-label-operation.q2",
+      "topic": "math.container-label-operation",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一筒可放6个球。原记录是“有120个球”，现改为“有120筒球，筒筒装满”。改后共有几个球？",
+      "options": [
+        "720个",
+        "20个",
+        "126个"
+      ],
+      "correct": 0,
+      "hint": "120现在表示什么？",
+      "feedback": "现在有120个满筒，每筒6个，120×6＝720。"
+    },
+    {
+      "id": "math.bottleneck-mixed-kits.q1",
+      "topic": "math.bottleneck-mixed-kits",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "每套要3张红纸、2张蓝纸。现有红纸21张、蓝纸18张，最多配几套？",
+      "options": [
+        "9套",
+        "16套",
+        "7套"
+      ],
+      "correct": 2,
+      "hint": "两种纸分别够几套？",
+      "feedback": "红纸够7套，蓝纸够9套。每套都需要红纸，只能配7套。"
+    },
+    {
+      "id": "math.bottleneck-mixed-kits.q2",
+      "topic": "math.bottleneck-mixed-kits",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "每套要4颗圆珠、3颗方珠。原有圆珠32颗、方珠21颗。再添6颗方珠后，最多配几套？",
+      "options": [
+        "8套",
+        "9套",
+        "7套"
+      ],
+      "correct": 0,
+      "hint": "补货后重新核对两种珠子的份数。",
+      "feedback": "方珠现有27颗，够9套。圆珠只够8套，所以最多8套。"
+    },
+    {
+      "id": "math.motion-parts-separate.q1",
+      "topic": "math.motion-parts-separate",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "抽屉水平向外滑出，停下后，抽屉上的圆把手绕中心转动。两次运动依次是什么？",
+      "options": [
+        "平移、旋转",
+        "旋转、平移",
+        "都是平移"
+      ],
+      "correct": 0,
+      "hint": "先观察抽屉，再观察把手。",
+      "feedback": "抽屉直着滑出是平移，把手绕中心转是旋转。"
+    },
+    {
+      "id": "math.motion-parts-separate.q2",
+      "topic": "math.motion-parts-separate",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "玩具小屋有两扇门。左门绕固定门轴打开，右门沿直轨向旁边滑开。哪句介绍准确？",
+      "options": [
+        "两扇门都是旋转",
+        "左门旋转，右门平移",
+        "左门平移，右门旋转"
+      ],
+      "correct": 1,
+      "hint": "两扇门的打开方法一样吗？",
+      "feedback": "左门绕轴转动，右门只沿轨道直着移动。"
+    },
+    {
+      "id": "math.mirror-pose-one-change.q1",
+      "topic": "math.mirror-pose-one-change",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "纸偶正面图的两臂一样长，左臂向左平伸。要让两臂左右对称，右臂怎样摆？",
+      "options": [
+        "向正上方伸",
+        "向右平伸",
+        "贴身垂下"
+      ],
+      "correct": 1,
+      "hint": "把图沿身体中线对折。",
+      "feedback": "向左平伸的一臂折过来应当向右平伸。"
+    },
+    {
+      "id": "math.mirror-pose-one-change.q2",
+      "topic": "math.mirror-pose-one-change",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "纸偶两臂一样长，左臂向左上斜伸，右臂向右下斜伸。保持右臂不动，怎样改成左右对称？",
+      "options": [
+        "左臂向左平伸",
+        "两臂都不用改",
+        "左臂向左下斜伸，与右臂同样倾斜"
+      ],
+      "correct": 2,
+      "hint": "对折后两只手应在相同高度。",
+      "feedback": "右臂向下斜伸，左臂也要以同样的斜度向外、向下伸。"
+    },
+    {
+      "id": "math.repeated-border-missing-shift.q1",
+      "topic": "math.repeated-border-missing-shift",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一排向右的箭头每次向右平移3格。前三个箭头尖在第2、5、8格。第四个箭头怎样摆？",
+      "options": [
+        "尖在第11格，向右",
+        "尖在第11格，向左",
+        "尖在第10格，向右"
+      ],
+      "correct": 0,
+      "hint": "既要看格数，也要看方向。",
+      "feedback": "8＋3＝11，平移不改变朝向。"
+    },
+    {
+      "id": "math.repeated-border-missing-shift.q2",
+      "topic": "math.repeated-border-missing-shift",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "小树图样每次向右平移同样多格。树干依次在第1、5、空缺、13格，树尖都朝上。补哪棵？",
+      "options": [
+        "树干在第9格，树尖朝下",
+        "树干在第8格，树尖朝上",
+        "树干在第9格，树尖朝上"
+      ],
+      "correct": 2,
+      "hint": "从5到13中间还有一棵。",
+      "feedback": "每次右移4格，5＋4＝9，9＋4＝13。树尖始终朝上。"
+    },
+    {
+      "id": "math.opening-hours-twin-clock.q1",
+      "topic": "math.opening-hours-twin-clock",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "阅览室每天9:00到21:00开放。小光早上8时到，小禾晚上8时到。谁到时开放？",
+      "options": [
+        "小光",
+        "两人都是",
+        "小禾"
+      ],
+      "correct": 2,
+      "hint": "晚上8时是20时。",
+      "feedback": "8时还没开门，20时在开放时段内。"
+    },
+    {
+      "id": "math.opening-hours-twin-clock.q2",
+      "topic": "math.opening-hours-twin-clock",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "展馆每天上午8时开，下午5时关。哪张卡同时写对了关门时刻和下午4时能否入馆？",
+      "options": [
+        "5:00关，不能入馆",
+        "17:00关，能入馆",
+        "17:00关，不能入馆"
+      ],
+      "correct": 1,
+      "hint": "把下午的两个时刻都写成24时记时法。",
+      "feedback": "下午5时是17时，下午4时是16时，16时还在开放。"
+    },
+    {
+      "id": "math.overnight-finish-by-midnight.q1",
+      "topic": "math.overnight-finish-by-midnight",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一盏灯从21时起亮8小时，第二天几时熄灭？",
+      "options": [
+        "8时",
+        "5时",
+        "3时"
+      ],
+      "correct": 1,
+      "hint": "先算到午夜亮了几小时。",
+      "feedback": "21时到24时有3小时，余5小时，从0时算到5时。"
+    },
+    {
+      "id": "math.overnight-finish-by-midnight.q2",
+      "topic": "math.overnight-finish-by-midnight",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "展柜灯连续亮了9小时，第二天早上6时熄灭。前一天几时开灯？",
+      "options": [
+        "21时",
+        "15时",
+        "23时"
+      ],
+      "correct": 0,
+      "hint": "第二天0时到6时占了多少小时？",
+      "feedback": "午夜后亮6小时，午夜前亮3小时。24−3＝21，前一天21时开灯。"
+    },
+    {
+      "id": "math.fixed-break-schedule-repair.q1",
+      "topic": "math.fixed-break-schedule-repair",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "下午要连续看书30分钟。空闲时段为14:10到14:30、15:00到15:35。哪段放得下？",
+      "options": [
+        "第二段",
+        "第一段",
+        "两段都不行"
+      ],
+      "correct": 0,
+      "hint": "分别算两段的时长。",
+      "feedback": "第一段20分钟，第二段35分钟，只有第二段够。"
+    },
+    {
+      "id": "math.fixed-break-schedule-repair.q2",
+      "topic": "math.fixed-break-schedule-repair",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "做手工要连续40分钟，原定16:00开始。材料16:20才到，16:50至17:10必须休息，18:00前结束。最早几点能开始？",
+      "options": [
+        "16:20",
+        "16:50",
+        "17:10"
+      ],
+      "correct": 2,
+      "hint": "材料到了到休息前有多久？",
+      "feedback": "16:20到16:50只有30分钟。休息后17:10开始，17:50结束。"
+    },
+    {
+      "id": "math.shichen-date-change.q1",
+      "topic": "math.shichen-date-change",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "表中子时从23时到次日1时。星期一23:30所在的子时，到哪一天的1时结束？",
+      "options": [
+        "星期一",
+        "星期三",
+        "星期二"
+      ],
+      "correct": 2,
+      "hint": "一次子时跨过一个午夜。",
+      "feedback": "过了星期一24时就是星期二0时，到星期二1时结束。"
+    },
+    {
+      "id": "math.shichen-date-change.q2",
+      "topic": "math.shichen-date-change",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "故事卡写着“星期五23:20敲第一声，50分钟后再敲”。按子时从23时到次日1时的约定，第二声是什么时候？",
+      "options": [
+        "星期五0:10，仍在子时",
+        "星期六0:10，仍在子时",
+        "星期六1:10，已过子时"
+      ],
+      "correct": 1,
+      "hint": "先数到星期五24时还差多久。",
+      "feedback": "先过40分钟到午夜，余10分钟，第二声在星期六0:10，仍为子时。"
+    },
+    {
+      "id": "math.rounded-seat-upper-check.q1",
+      "topic": "math.rounded-seat-upper-check",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "三组人数各不超过100人。剧场有300个空座，每人一座。能确定什么？",
+      "options": [
+        "一定够坐",
+        "一定少座位",
+        "无法判断是否够坐"
+      ],
+      "correct": 0,
+      "hint": "最多一共有几人？",
+      "feedback": "最多有100×3＝300人，300个座位一定够。"
+    },
+    {
+      "id": "math.rounded-seat-upper-check.q2",
+      "topic": "math.rounded-seat-upper-check",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两队各有94人和95人，空座190个。小刚把每队都看成100人，断定座位不够。实际怎样？",
+      "options": [
+        "不够，少10座",
+        "够，还余1座",
+        "刚好坐满"
+      ],
+      "correct": 1,
+      "hint": "往大处估超过座位数后要细算。",
+      "feedback": "实际94＋95＝189人，190个座位还余1个。"
+    },
+    {
+      "id": "math.combine-multiple-and-one-set.q1",
+      "topic": "math.combine-multiple-and-one-set",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "红花8朵，黄花朵数是红花的4倍。把红花看作1份，两种花共有几份？",
+      "options": [
+        "4份",
+        "8份",
+        "5份"
+      ],
+      "correct": 2,
+      "hint": "别忘了作比较的红花。",
+      "feedback": "黄花占4份，红花占1份，共5份。"
+    },
+    {
+      "id": "math.combine-multiple-and-one-set.q2",
+      "topic": "math.combine-multiple-and-one-set",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "小车装16箱，大车装的箱数是小车的3倍。求两车合计，小新写16×3。怎样改可以一步算出总数？",
+      "options": [
+        "16×4",
+        "16×2",
+        "16＋3"
+      ],
+      "correct": 0,
+      "hint": "大车装3份，小车还有1份。",
+      "feedback": "两车共4份，每份16箱，16×4＝64箱。"
+    },
+    {
+      "id": "math.many-items-price-gap.q1",
+      "topic": "math.many-items-price-gap",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一本厚本子比薄本子贵3元。各买5本，厚本子一共贵多少元？",
+      "options": [
+        "8元",
+        "15元",
+        "3元"
+      ],
+      "correct": 1,
+      "hint": "每本的3元要算几次？",
+      "feedback": "5本各贵3元，共贵3×5＝15元。"
+    },
+    {
+      "id": "math.many-items-price-gap.q2",
+      "topic": "math.many-items-price-gap",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "甲笔每支8元，乙笔每支6元。有人用2×4算买4支甲笔比买3支乙笔多花的钱。实际多花多少？",
+      "options": [
+        "8元",
+        "6元",
+        "14元"
+      ],
+      "correct": 2,
+      "hint": "先看两种笔的支数是否一样。",
+      "feedback": "两种笔买的支数不同。甲笔花32元，乙笔花18元，相差14元。"
+    },
+    {
+      "id": "math.chained-more-less-net.q1",
+      "topic": "math.chained-more-less-net",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "红绳60厘米，蓝绳比红绳长12厘米，绿绳比蓝绳短7厘米。绿绳多长？",
+      "options": [
+        "79厘米",
+        "65厘米",
+        "55厘米"
+      ],
+      "correct": 1,
+      "hint": "从红绳开始，先加再减。",
+      "feedback": "60＋12−7＝65，绿绳长65厘米。"
+    },
+    {
+      "id": "math.chained-more-less-net.q2",
+      "topic": "math.chained-more-less-net",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "乙纸带比甲纸带长18厘米，丙比乙短25厘米。只看甲和丙，哪句对？",
+      "options": [
+        "丙比甲短7厘米",
+        "丙比甲长7厘米",
+        "丙比甲短43厘米"
+      ],
+      "correct": 0,
+      "hint": "少去的25厘米先抵掉多出的18厘米。",
+      "feedback": "25−18＝7，抵掉多出的18厘米后还要短7厘米。"
+    },
+    {
+      "id": "math.joint-origin-angle-check.q1",
+      "topic": "math.joint-origin-angle-check",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "从点甲向右画了一条直边。接下来怎样能和它组成一个角？",
+      "options": [
+        "从甲向上再画一条直边",
+        "在远处另点一个点",
+        "把原边向右描一遍"
+      ],
+      "correct": 0,
+      "hint": "角要有两条边和一个共同顶点。",
+      "feedback": "从甲向上画，两个方向不同且起点都是甲，符合要求。"
+    },
+    {
+      "id": "math.joint-origin-angle-check.q2",
+      "topic": "math.joint-origin-angle-check",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "两根笔直的小棒分别朝上和朝右摆，靠近的两端之间有空隙。怎样只动一根就摆出角？",
+      "options": [
+        "把两根之间的空隙再拉大",
+        "把一根完全叠在另一根上",
+        "保持朝向，让靠近的两个端点碰在一起"
+      ],
+      "correct": 2,
+      "hint": "怎样让两个端点成为同一个顶点？",
+      "feedback": "把两端对齐且保留原来两个方向，才摆出角。"
+    },
+    {
+      "id": "math.moving-angle-threshold.q1",
+      "topic": "math.moving-angle-threshold",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "活动角从比直角小慢慢张到比直角大，中间一定经过什么角？",
+      "options": [
+        "一直是锐角",
+        "一直是钝角",
+        "直角"
+      ],
+      "correct": 2,
+      "hint": "想象另一边慢慢碰到三角板直角的另一边。",
+      "feedback": "由小变大的过程中会有和直角一样大的时刻。"
+    },
+    {
+      "id": "math.moving-angle-threshold.q2",
+      "topic": "math.moving-angle-threshold",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "活动角开始是钝角，慢慢合小，刚好和三角板的直角重合就停下。此时叫什么角？",
+      "options": [
+        "锐角",
+        "直角",
+        "钝角"
+      ],
+      "correct": 1,
+      "hint": "注意“刚好”和“停下”。",
+      "feedback": "两条边刚好和直角的两条边重合，还没有合到比直角小。"
+    },
+    {
+      "id": "math.regroup-after-data-correction.q1",
+      "topic": "math.regroup-after-data-correction",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "纸条按11到15厘米、16到20厘米分两组。把一条记录从15厘米改正为16厘米，哪组会多1条？",
+      "options": [
+        "第一组",
+        "第二组",
+        "两组都多1条"
+      ],
+      "correct": 1,
+      "hint": "15和16各在哪一段？",
+      "feedback": "15在第一组，16在第二组。第一组少1条，第二组多1条。"
+    },
+    {
+      "id": "math.regroup-after-data-correction.q2",
+      "topic": "math.regroup-after-data-correction",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "集章卡按1到5枚、6到10枚分组，分别有7张和9张。发现一张卡的8枚误记成了7枚，改正后两组各多少张？",
+      "options": [
+        "6张和10张",
+        "8张和8张",
+        "7张和9张"
+      ],
+      "correct": 2,
+      "hint": "7枚与8枚是否分在同一组？",
+      "feedback": "两个数都在6到10枚这一组，因此两组张数不变。"
+    },
+    {
+      "id": "math.other-category-boundary.q1",
+      "topic": "math.other-category-boundary",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "每人只选一项活动。唱歌7人，舞蹈6人，其他4人。共有几人参加调查？",
+      "options": [
+        "17人",
+        "13人",
+        "4人"
+      ],
+      "correct": 0,
+      "hint": "其他一栏也计入总数。",
+      "feedback": "7＋6＋4＝17，全表共17人。"
+    },
+    {
+      "id": "math.other-category-boundary.q2",
+      "topic": "math.other-category-boundary",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "每人只选最喜欢的一种蔬菜。黄瓜8人，西红柿7人，其他10人。能断定有10人最喜欢萝卜吗？",
+      "options": [
+        "能，其他就是萝卜",
+        "不能，要看其他一栏中选萝卜的记录",
+        "不能，因为选萝卜的肯定少于7人"
+      ],
+      "correct": 1,
+      "hint": "其他一栏可能有几种菜？",
+      "feedback": "10人可能选择了不同的菜，不能直接得到选萝卜的人数。"
+    },
+    {
+      "id": "math.clothing-pairs-filter.q1",
+      "topic": "math.clothing-pairs-filter",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "两件不同上衣和三条不同裤子各选一件搭配。一件上衣湿了不能穿，会少几套搭配？",
+      "options": [
+        "1套",
+        "2套",
+        "3套"
+      ],
+      "correct": 2,
+      "hint": "湿的上衣原来能配几条裤子？",
+      "feedback": "每件上衣都能配3条裤子，少一件上衣就少3种。"
+    },
+    {
+      "id": "math.clothing-pairs-filter.q2",
+      "topic": "math.clothing-pairs-filter",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "3件不同上衣、3条不同裤子。拿走1件上衣和1条裤子，余下的各取一件，还能配出几种不同的穿法？",
+      "options": [
+        "3种",
+        "4种",
+        "7种"
+      ],
+      "correct": 1,
+      "hint": "先分别数清剩下几件。",
+      "feedback": "还剩2件上衣和2条裤子，每件上衣有2种搭法，共4种。"
+    },
+    {
+      "id": "math.historical-unit-chain.q1",
+      "topic": "math.historical-unit-chain",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "按题中旧制，1步＝5尺，1尺＝10寸。2步合多少寸？",
+      "options": [
+        "100寸",
+        "10寸",
+        "20寸"
+      ],
+      "correct": 0,
+      "hint": "先换尺，再换寸。",
+      "feedback": "2步是10尺，10尺是100寸。"
+    },
+    {
+      "id": "math.historical-unit-chain.q2",
+      "topic": "math.historical-unit-chain",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "按同一张旧制表，1步＝5尺，1尺＝10寸。一排纸鱼首尾相接，无空隙无重叠，全长3步，每条长5寸。共有几条？",
+      "options": [
+        "3条",
+        "15条",
+        "30条"
+      ],
+      "correct": 2,
+      "hint": "把3步换成寸，才能按每5寸分一条。",
+      "feedback": "3步＝15尺＝150寸，150÷5＝30，共30条。"
+    },
+    {
+      "id": "math.twin-clock-angle-type.q1",
+      "topic": "math.twin-clock-angle-type",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "9时和21时，普通12小时钟面上的两针形成的较小角怎样？",
+      "options": [
+        "一个直角，一个钝角",
+        "都是直角",
+        "都是锐角"
+      ],
+      "correct": 1,
+      "hint": "两个时刻时针分别指向几？",
+      "feedback": "两个时刻时针都指9，分针指12，夹角均为直角。"
+    },
+    {
+      "id": "math.twin-clock-angle-type.q2",
+      "topic": "math.twin-clock-angle-type",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "一个钟面分针指12，时针指2，表示下午。选出正确的24时记时法和较小角的种类。",
+      "options": [
+        "14:00，锐角",
+        "2:00，锐角",
+        "14:00，钝角"
+      ],
+      "correct": 0,
+      "hint": "先看早晚，再与3时的直角比。",
+      "feedback": "下午2时是14:00。12到2的张口比12到3小，是锐角。"
+    },
+    {
+      "id": "math.school-route-midday-return.q1",
+      "topic": "math.school-route-midday-return",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "家到学校单程450米，早上上学，中午回家吃饭再返校，放学回家。全天共走多远？",
+      "options": [
+        "900米",
+        "1千米350米",
+        "1千米800米"
+      ],
+      "correct": 2,
+      "hint": "依次写出家、校、家、校、家。",
+      "feedback": "有4段路，450×4＝1800米，合1千米800米。"
+    },
+    {
+      "id": "math.school-route-midday-return.q2",
+      "topic": "math.school-route-midday-return",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "家校单程620米，来回同路。小宁原先中午回家再返校，今天改在学校午餐，其余行程不变。今天少走多远？",
+      "options": [
+        "620米",
+        "1千米240米",
+        "2千米480米"
+      ],
+      "correct": 1,
+      "hint": "今天少了哪两个方向的路？",
+      "feedback": "少一次从校到家和一次从家到校，620×2＝1240米。"
     }
   ]
 }

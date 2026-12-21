@@ -5520,7 +5520,11 @@
         "math.jj4a-bn-round-window",
         "math.jj4a-bn-empty-level",
         "math.jj4a-bn-equivalent-units",
-        "math.jj4a-bn-two-scales"
+        "math.jj4a-bn-two-scales",
+        "math.internal-zero-receives-carry",
+        "math.nearly-hundred-shortfall",
+        "math.division-left-tens-ones",
+        "math.quotient-digit-switch"
       ],
       "questions": [
         "math.large-integers-four-digit-groups.q1",
@@ -5632,7 +5636,15 @@
         "math.multiplying-tens-bundles-interpret-shift.q1",
         "math.multiplying-tens-bundles-interpret-shift.q2",
         "math.integer-division-trial-quotient-bounds.pep-printed-78-basic",
-        "math.integer-division-trial-quotient-bounds.pep-printed-78-transfer"
+        "math.integer-division-trial-quotient-bounds.pep-printed-78-transfer",
+        "math.internal-zero-receives-carry.q1",
+        "math.internal-zero-receives-carry.q2",
+        "math.nearly-hundred-shortfall.q1",
+        "math.nearly-hundred-shortfall.q2",
+        "math.division-left-tens-ones.q1",
+        "math.division-left-tens-ones.q2",
+        "math.quotient-digit-switch.q1",
+        "math.quotient-digit-switch.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5889,7 +5901,9 @@
         "math.bnu-three-upper-add-three-carry",
         "math.bnu-three-upper-growth-gap",
         "math.recover-an-unchanged-factor-from-a-counting-error",
-        "math.sum-gap-equalize"
+        "math.sum-gap-equalize",
+        "math.product-target-partly-made",
+        "math.zero-per-group-or-no-group"
       ],
       "questions": [
         "math.mixed-operations-priority-and-parentheses.q3",
@@ -5940,7 +5954,11 @@
         "math.recover-an-unchanged-factor-from-a-counting-error.q1",
         "math.recover-an-unchanged-factor-from-a-counting-error.q2",
         "math.sum-gap-equalize.q1",
-        "math.sum-gap-equalize.q2"
+        "math.sum-gap-equalize.q2",
+        "math.product-target-partly-made.q1",
+        "math.product-target-partly-made.q2",
+        "math.zero-per-group-or-no-group.q1",
+        "math.zero-per-group-or-no-group.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6097,7 +6115,10 @@
         "math.estimate-reading-volume-from-daily-time",
         "math.pep4a-stack",
         "math.pep4a-check-calc",
-        "math.jj4a-bn-hundred-million"
+        "math.jj4a-bn-hundred-million",
+        "math.character-count-time-limit",
+        "math.near-multiple-reading-days",
+        "math.rounded-seat-upper-check"
       ],
       "questions": [
         "math.relative-budget-estimate-bound-safe.q1",
@@ -6159,7 +6180,13 @@
         "math.pep4a-check-calc.pep-four-upper-chapter-review-p56-transfer",
         "math.jj4a-bn-hundred-million.jijiao-four-upper-chapter-review-p86-basic",
         "math.jj4a-bn-hundred-million.jijiao-four-upper-chapter-review-p86-transfer",
-        "math.estimate-decimal-sum-or-difference-with-one-sided-tenths-bounds.q3"
+        "math.estimate-decimal-sum-or-difference-with-one-sided-tenths-bounds.q3",
+        "math.character-count-time-limit.q1",
+        "math.character-count-time-limit.q2",
+        "math.near-multiple-reading-days.q1",
+        "math.near-multiple-reading-days.q2",
+        "math.rounded-seat-upper-check.q1",
+        "math.rounded-seat-upper-check.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6230,7 +6257,13 @@
         "math.bnu-four-upper-tile-product",
         "math.recover-unit-price-from-total-range",
         "math.meeting-point-location",
-        "math.person-vehicle-bill"
+        "math.person-vehicle-bill",
+        "math.compare-capacity-two-layouts",
+        "math.container-label-operation",
+        "math.combine-multiple-and-one-set",
+        "math.many-items-price-gap",
+        "math.chained-more-less-net",
+        "math.school-route-midday-return"
       ],
       "questions": [
         "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total.q1",
@@ -6303,7 +6336,19 @@
         "math.meeting-point-location.q1",
         "math.meeting-point-location.q2",
         "math.person-vehicle-bill.q1",
-        "math.person-vehicle-bill.q2"
+        "math.person-vehicle-bill.q2",
+        "math.compare-capacity-two-layouts.q1",
+        "math.compare-capacity-two-layouts.q2",
+        "math.container-label-operation.q1",
+        "math.container-label-operation.q2",
+        "math.combine-multiple-and-one-set.q1",
+        "math.combine-multiple-and-one-set.q2",
+        "math.many-items-price-gap.q1",
+        "math.many-items-price-gap.q2",
+        "math.chained-more-less-net.q1",
+        "math.chained-more-less-net.q2",
+        "math.school-route-midday-return.q1",
+        "math.school-route-midday-return.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6359,7 +6404,10 @@
         "math.jj4a-album-select",
         "math.bnu-four-upper-face-repeat",
         "math.circular-gap-infill",
-        "math.cycle-window-count"
+        "math.cycle-window-count",
+        "math.full-packs-versus-all-contained",
+        "math.bottleneck-mixed-kits",
+        "math.clothing-pairs-filter"
       ],
       "questions": [
         "math.division-remainder.q1",
@@ -6419,7 +6467,13 @@
         "math.circular-gap-infill.q1",
         "math.circular-gap-infill.q2",
         "math.cycle-window-count.q1",
-        "math.cycle-window-count.q2"
+        "math.cycle-window-count.q2",
+        "math.full-packs-versus-all-contained.q1",
+        "math.full-packs-versus-all-contained.q2",
+        "math.bottleneck-mixed-kits.q1",
+        "math.bottleneck-mixed-kits.q2",
+        "math.clothing-pairs-filter.q1",
+        "math.clothing-pairs-filter.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6541,7 +6595,10 @@
         "math.jj4a-tools",
         "math.jj4a-poly-puzzle",
         "math.bnu-four-upper-angle-repeat",
-        "math.bnu-four-lower-corner-pack"
+        "math.bnu-four-lower-corner-pack",
+        "math.joint-origin-angle-check",
+        "math.moving-angle-threshold",
+        "math.twin-clock-angle-type"
       ],
       "questions": [
         "math.angle-size-opening-rays-length-irrelevant.q1",
@@ -6599,7 +6656,13 @@
         "math.bnu-four-upper-angle-repeat.bnu-four-upper-page-guide-p31-transfer",
         "math.bnu-four-lower-corner-pack.bnu-four-lower-page-guide-p77-basic",
         "math.bnu-four-lower-corner-pack.bnu-four-lower-page-guide-p77-transfer",
-        "math.use-a-half-or-full-turn-as-a-complement-to-a-directional-rotation.q1"
+        "math.use-a-half-or-full-turn-as-a-complement-to-a-directional-rotation.q1",
+        "math.joint-origin-angle-check.q1",
+        "math.joint-origin-angle-check.q2",
+        "math.moving-angle-threshold.q1",
+        "math.moving-angle-threshold.q2",
+        "math.twin-clock-angle-type.q1",
+        "math.twin-clock-angle-type.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6627,7 +6690,10 @@
         "math.estimate-floor-area-and-free-region",
         "math.choose-between-length-and-area-methods",
         "math.read-length-in-decimetres-and-centimetres",
-        "math.mixed-length-rank-ties"
+        "math.mixed-length-rank-ties",
+        "math.track-full-kilometres-after-laps",
+        "math.decimetre-borrow-from-metre",
+        "math.same-unit-estimate-correction"
       ],
       "questions": [
         "math.length-mm-dm-km-scale-selection.q1",
@@ -6681,7 +6747,13 @@
         "math.convert-area-units.sujiao-four-upper-chapter-review-p35-basic",
         "math.convert-area-units.sujiao-four-upper-chapter-review-p35-transfer",
         "math.mixed-length-rank-ties.q1",
-        "math.mixed-length-rank-ties.q2"
+        "math.mixed-length-rank-ties.q2",
+        "math.track-full-kilometres-after-laps.q1",
+        "math.track-full-kilometres-after-laps.q2",
+        "math.decimetre-borrow-from-metre.q1",
+        "math.decimetre-borrow-from-metre.q2",
+        "math.same-unit-estimate-correction.q1",
+        "math.same-unit-estimate-correction.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6896,7 +6968,9 @@
         "math.bnu-four-upper-photo-order",
         "math.bnu-four-upper-camera-path",
         "math.bnu-four-upper-binary-view",
-        "math.top-view-spare-block"
+        "math.top-view-spare-block",
+        "math.mug-handle-faces-observer",
+        "math.passing-object-photo-order"
       ],
       "questions": [
         "math.recognize-object-view-front-top-side.q1",
@@ -6936,7 +7010,11 @@
         "math.bnu-four-upper-binary-view.bnu-four-upper-page-guide-p81-basic",
         "math.bnu-four-upper-binary-view.bnu-four-upper-page-guide-p81-transfer",
         "math.top-view-spare-block.q1",
-        "math.top-view-spare-block.q2"
+        "math.top-view-spare-block.q2",
+        "math.mug-handle-faces-observer.q1",
+        "math.mug-handle-faces-observer.q2",
+        "math.passing-object-photo-order.q1",
+        "math.passing-object-photo-order.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7007,7 +7085,10 @@
         "math.bnu-three-lower-mirror-test",
         "math.pep4a-crease",
         "math.square-badge-axis",
-        "math.newspaper-border-pair"
+        "math.newspaper-border-pair",
+        "math.motion-parts-separate",
+        "math.mirror-pose-one-change",
+        "math.repeated-border-missing-shift"
       ],
       "questions": [
         "math.classify-transform-by-correspondence-and-orientation.q1",
@@ -7035,7 +7116,13 @@
         "math.square-badge-axis.q1",
         "math.square-badge-axis.q2",
         "math.newspaper-border-pair.q1",
-        "math.newspaper-border-pair.q2"
+        "math.newspaper-border-pair.q2",
+        "math.motion-parts-separate.q1",
+        "math.motion-parts-separate.q2",
+        "math.mirror-pose-one-change.q1",
+        "math.mirror-pose-one-change.q2",
+        "math.repeated-border-missing-shift.q1",
+        "math.repeated-border-missing-shift.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7121,7 +7208,8 @@
         "math.scaled-pictograph-use-key-interval",
         "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total",
         "math.classify-integer-measurements-on-the-boundaries-of-bands",
-        "math.survey-choice-unit"
+        "math.survey-choice-unit",
+        "math.regroup-after-data-correction"
       ],
       "questions": [
         "math.collect-data-select-method-match-question.q1",
@@ -7141,7 +7229,9 @@
         "math.classify-integer-measurements-on-the-boundaries-of-bands.transfer",
         "math.frequency-table-category.q3",
         "math.survey-choice-unit.q1",
-        "math.survey-choice-unit.q2"
+        "math.survey-choice-unit.q2",
+        "math.regroup-after-data-correction.q1",
+        "math.regroup-after-data-correction.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7162,7 +7252,8 @@
         "math.pep3b-group-limits",
         "math.bound-a-count-when-a-threshold-falls-inside-a-reported-bar-group",
         "math.combine-class-headcounts-with-unknown-row",
-        "math.total-disjoint-age-groups-in-a-table"
+        "math.total-disjoint-age-groups-in-a-table",
+        "math.other-category-boundary"
       ],
       "questions": [
         "math.identify-what-a-category-tally-can-no-longer-reveal-about-order-or-individuals.q1",
@@ -7187,7 +7278,9 @@
         "math.combine-class-headcounts-with-unknown-row.sujiao-four-upper-chapter-review-p57-basic",
         "math.combine-class-headcounts-with-unknown-row.sujiao-four-upper-chapter-review-p57-transfer",
         "math.total-disjoint-age-groups-in-a-table.sujiao-four-upper-chapter-review-p110-basic",
-        "math.total-disjoint-age-groups-in-a-table.sujiao-four-upper-chapter-review-p110-transfer"
+        "math.total-disjoint-age-groups-in-a-table.sujiao-four-upper-chapter-review-p110-transfer",
+        "math.other-category-boundary.q1",
+        "math.other-category-boundary.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7409,7 +7502,11 @@
         "math.bnu-three-upper-month-count",
         "math.bnu-three-upper-annual-shift",
         "math.calendar-words-in-a-verse",
-        "math.sort-calendar-records-into-quarters"
+        "math.sort-calendar-records-into-quarters",
+        "math.opening-hours-twin-clock",
+        "math.overnight-finish-by-midnight",
+        "math.fixed-break-schedule-repair",
+        "math.shichen-date-change"
       ],
       "questions": [
         "math.clock-convert-twelve-to-twentyfour-context.q1",
@@ -7461,7 +7558,15 @@
         "math.calendar-words-in-a-verse.r657.basic",
         "math.calendar-words-in-a-verse.r657.transfer",
         "math.sort-calendar-records-into-quarters.q1",
-        "math.sort-calendar-records-into-quarters.q2"
+        "math.sort-calendar-records-into-quarters.q2",
+        "math.opening-hours-twin-clock.q1",
+        "math.opening-hours-twin-clock.q2",
+        "math.overnight-finish-by-midnight.q1",
+        "math.overnight-finish-by-midnight.q2",
+        "math.fixed-break-schedule-repair.q1",
+        "math.fixed-break-schedule-repair.q2",
+        "math.shichen-date-change.q1",
+        "math.shichen-date-change.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7585,7 +7690,8 @@
         "math.find-several-parts-of-a-jin-under-different-liang-standards",
         "math.separate-a-literal-quantity-in-an-idiom-from-a-measurement",
         "math.spot-a-missing-rate-in-a-historical-measure-conversion",
-        "math.pair-an-instrument-and-unit-with-a-display-measurement"
+        "math.pair-an-instrument-and-unit-with-a-display-measurement",
+        "math.historical-unit-chain"
       ],
       "questions": [
         "math.measure-one-surface-with-nonoverlapping-units-and-detect-double-coverage.q2",
@@ -7609,7 +7715,9 @@
         "math.spot-a-missing-rate-in-a-historical-measure-conversion.sh4u-measures-p56-basic",
         "math.spot-a-missing-rate-in-a-historical-measure-conversion.sh4u-measures-p56-transfer",
         "math.pair-an-instrument-and-unit-with-a-display-measurement.sh4u-measures-p57-basic",
-        "math.pair-an-instrument-and-unit-with-a-display-measurement.sh4u-measures-p57-transfer"
+        "math.pair-an-instrument-and-unit-with-a-display-measurement.sh4u-measures-p57-transfer",
+        "math.historical-unit-chain.q1",
+        "math.historical-unit-chain.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
