@@ -173,28 +173,42 @@ impl Session {
         budget: usize,
         question_seed: Option<u64>,
     ) -> Result<Self> {
-        let topics = graph.search(scope);
-        let focus = topics.iter().map(|node| node.id.clone()).collect();
+        let mut focus = Vec::new();
         let mut chapter_questions = BTreeMap::new();
-        if let Some(chapter) = scope
-            .unit
-            .as_deref()
-            .filter(|_| scope.edition.is_some() || scope.volume.is_some())
-        {
-            for topic in topics {
-                let ids: BTreeSet<_> = topic
-                    .editions
-                    .iter()
-                    .filter(|edition| {
-                        edition.chapter.as_deref() == Some(chapter)
-                            && scope.matches_edition(topic, edition)
-                    })
-                    .flat_map(|edition| edition.diagnostic_questions.iter().cloned())
-                    .collect();
-                if !ids.is_empty() {
+        let by_book = scope.edition.is_some() || scope.volume.is_some();
+        for topic in graph.search(scope) {
+            if by_book {
+                let matching = topic.editions.iter().filter(|entry| {
+                    scope.matches_edition(topic, entry)
+                        && scope.unit.as_deref().is_none_or(|unit| {
+                            entry.chapter.as_deref() == Some(unit)
+                                || entry.unit.as_deref().unwrap_or(&topic.unit) == unit
+                        })
+                });
+                // A younger class may encounter this topic before its ordinary bank is suitable.
+                // A book or unit selection must keep that book's exercises, even without a chapter.
+                let earlier = matches!(topic.subject.as_str(), "数学" | "英语")
+                    && matching.clone().all(|entry| {
+                        let last = entry.grade_range.map(|range| range[1]);
+                        scope.grade.or(last).or(entry.grade).unwrap_or(topic.grade) < topic.grade
+                    });
+                let exact = scope.unit.is_some()
+                    && matching.clone().any(|entry| {
+                        entry.chapter == scope.unit && !entry.diagnostic_questions.is_empty()
+                    });
+                if earlier || exact {
+                    let ids: BTreeSet<_> = matching
+                        .filter(|entry| !exact || entry.chapter == scope.unit)
+                        .flat_map(|entry| entry.diagnostic_questions.iter().cloned())
+                        .collect();
+                    if ids.is_empty() {
+                        // This placement is only a reference. Do not substitute a later grade.
+                        continue;
+                    }
                     chapter_questions.insert(topic.id.clone(), ids);
                 }
             }
+            focus.push(topic.id.clone());
         }
         Self::start_with_questions(graph, focus, budget, question_seed, chapter_questions)
     }
@@ -704,6 +718,47 @@ mod tests {
         }
         let topic_only = Session::start(&graph, vec![shared_topic.into()], 2, None).unwrap();
         assert!(topic_only.chapter_questions.is_empty());
+    }
+
+    #[test]
+    fn first_grade_book_and_unit_do_not_fall_back_to_later_place_value_questions() {
+        let graph = Catalog::embedded().unwrap();
+        let topic = "math.place-value";
+        let mut scope = Filter {
+            subject: Some("数学".into()),
+            edition: Some("人教版（2022课标）".into()),
+            volume: Some("一年级下册".into()),
+            ..Filter::default()
+        };
+        for unit in [
+            None,
+            Some("100以内数的认识"),
+            Some("100以内数的认识 · 第26页 · 用计数单位拆解整数"),
+        ] {
+            scope.unit = unit.map(str::to_owned);
+            let session = Session::start_in_scope(&graph, &scope, 20, Some(7)).unwrap();
+            let allowed = &session.chapter_questions[topic];
+            assert_eq!(allowed.len(), 2);
+            assert!(
+                allowed
+                    .iter()
+                    .all(|id| id.starts_with("math.place-value.r716-g1-p26-"))
+            );
+            assert_eq!(
+                session.question_id(&graph, topic),
+                Some("math.place-value.r716-g1-p26-basic")
+            );
+        }
+        scope.unit = Some("复习与关联".into());
+        assert!(graph.search(&scope).iter().any(|t| t.id == topic));
+        if let Ok(session) = Session::start_in_scope(&graph, &scope, 20, None) {
+            assert!(!session.focus.iter().any(|id| id == topic));
+        }
+        scope.volume = Some("二年级下册".into());
+        scope.unit = None;
+        let regular = Session::start_in_scope(&graph, &scope, 20, None).unwrap();
+        assert!(regular.focus.iter().any(|id| id == topic));
+        assert!(!regular.chapter_questions.contains_key(topic));
     }
 
     #[test]

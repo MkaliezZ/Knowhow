@@ -1,0 +1,240 @@
+[
+  {
+    "id": "EN2L-01",
+    "topic": "english.starting-line-g2l-use-the-new-board-square-before-asking-about-a-game",
+    "basic": {
+      "prompt": "听口令走棋。停下后，用英语问同伴会不会做新格里的动作。",
+      "script": "Move one step. Ask your friend.",
+      "model": "Can you swim? 或意思相同的问句。",
+      "teacher": "把棋子放在踢球图上，下一格是游泳图。先示范走一格，不示范问句。"
+    },
+    "transfer": {
+      "prompt": "这次先听清要走几格。走完再问同伴会不会做图上的动作，等他回答。",
+      "script": "Move two steps. Ask your friend.",
+      "model": "问 Can you ride a bike? 同伴按实际情况回答 Yes 或 No。",
+      "teacher": "重新从起点出发，第一格画风筝，第二格画骑车。请同伴先等对方发问。"
+    },
+    "rubric": "分别记录是否走到正确格、是否按停下的格子换动作词。走错时先帮学生把棋子摆正，再听他怎样问。"
+  },
+  {
+    "id": "EN2L-02",
+    "topic": "english.starting-line-g2l-choose-weather-or-season-talk-from-the-type-of-square",
+    "basic": {
+      "prompt": "翻一张图卡。听到轮到你时，用英语向同伴问天气。",
+      "script": "Turn over a card. Your turn!",
+      "model": "可问 What’s the weather like? 同伴可以答 It’s raining. 或 It’s rainy.",
+      "teacher": "准备一张背面朝上的雨云图。先用空白卡示范翻牌，轮到学生时再读。"
+    },
+    "transfer": {
+      "prompt": "这回连续翻两张卡。遇到季节景色就问同伴最喜欢哪个季节，遇到天气图标就问天气。",
+      "script": "Pick a card. Ask your friend. Now pick another one.",
+      "model": "先问 What’s your favourite season? 再问 What’s the weather like? 接受同义问句。",
+      "teacher": "上面放秋天落叶的风景图，下面放太阳图标。每翻一张让学生问完再继续。"
+    },
+    "rubric": "看学生能否随卡片类别更换问题。只说出图中季节或天气的名称，单独记为能认图。"
+  },
+  {
+    "id": "EN2L-03",
+    "topic": "english.starting-line-g2l-keep-the-current-time-with-its-own-comic-panel",
+    "basic": {
+      "prompt": "听两段问答。每段结束后，给老师指的那幅图放一张时刻卡。",
+      "script": "What time is it? It’s seven o’clock. What time is it? It’s ten o’clock.",
+      "model": "书包图放 7:00，操场图放 10:00。可以指卡，由老师代放。",
+      "teacher": "准备书包图、操场图和 7:00、10:00、11:00 三张卡。先指书包图读第一段，再指操场图读第二段。"
+    },
+    "transfer": {
+      "prompt": "两幅图的位置换了。再听一遍新的对话，把时刻卡放到对应图下。",
+      "script": "What time is it? It’s eight thirty. What time is it? It’s eight ten.",
+      "model": "右边的桥边图放 8:30，左边的校门图放 8:10。",
+      "teacher": "左放校门图，右放桥边图。备 8:00、8:10、8:30 三张卡。这次先指右图再指左图，问答之间稍停。"
+    },
+    "rubric": "两幅图分别记结果。观察学生能否把重复问句后不同的答语放回各自画面，即使老师改变指图顺序。"
+  },
+  {
+    "id": "EN2L-04",
+    "topic": "english.starting-line-g2l-read-the-hour-and-minute-words-in-their-own-places",
+    "basic": {
+      "prompt": "听报时，把纸钟拨到听到的时刻。",
+      "script": "It’s eleven twenty.",
+      "model": "拨到 11:20，长针指 4，短针在 11 和 12 之间、靠近 11。",
+      "teacher": "准备一只数字清晰、长短针联动的纸钟。开始时拨到十二点整。"
+    },
+    "transfer": {
+      "prompt": "听两次报时。每听完一次，就把纸钟拨好，举给老师看。",
+      "script": "It’s ten forty. Now it’s twelve ten.",
+      "model": "先拨 10:40，长针指 8，短针在 10 和 11 之间。再拨 12:10，长针指 2，短针刚过 12。",
+      "teacher": "准备联动纸钟，等第一次拨好再读第二句。若拨针困难，可给 10:40、12:10、10:10 三张数字卡供指认。"
+    },
+    "rubric": "分别看小时和分钟是否听对。能选对数字卡但拨错针时，分开记录英语听辨和拨钟表现。"
+  },
+  {
+    "id": "EN2L-05",
+    "topic": "english.starting-line-g2l-check-short-and-long-clock-hands-before-the-english-reply",
+    "basic": {
+      "prompt": "听老师的问题，看钟面，用英语报时。",
+      "script": "What time is it?",
+      "model": "可答 It’s four o’clock. 或 Four.",
+      "teacher": "出示四点整的钟面，长针指 12，短针指 4。遮住数字时间标签。"
+    },
+    "transfer": {
+      "prompt": "两只钟的长针指向相同。听老师提问，看他指哪只钟，分别用英语报时。",
+      "script": "What time is it here? And here?",
+      "model": "依次答 Seven thirty. 和 Six thirty. 接受符合两只钟面的其他英语说法。",
+      "teacher": "左钟为 6:30，右钟为 7:30。两只分针都指 6，时针各在相邻数字中间。先指右钟，等回答后再指左钟。"
+    },
+    "rubric": "观察能否看图独立说出小时和分钟。只指对钟面和能用英语报时分开记，简短回答与完整句均可。"
+  },
+  {
+    "id": "EN2L-06",
+    "topic": "english.starting-line-g2l-distinguish-teen-minute-words-from-tens-in-a-printed-time",
+    "basic": {
+      "prompt": "听两个数。听到一个就指一张数字卡。",
+      "script": "Fifteen. Fifty.",
+      "model": "先指 15，再指 50。",
+      "teacher": "打乱 15、50、5 三张卡。读完第一个数停一下，等学生指认再读第二个。"
+    },
+    "transfer": {
+      "prompt": "听两次报时。每次找出与老师说的一样的数字钟卡。",
+      "script": "It’s three forty. It’s three fourteen.",
+      "model": "先选 3:40，再选 3:14。",
+      "teacher": "摆出 3:14、3:40、3:04 三张卡。两次之间重新排卡，用自然语速读，不额外拉长词尾。"
+    },
+    "rubric": "记录两次选择顺序和是否需要重读。特别留意学生听到相同小时后，能否区分分钟数里的 teen 和 ty。"
+  },
+  {
+    "id": "EN2L-07",
+    "topic": "english.starting-line-g2l-replace-the-old-reply-after-the-paper-clock-is-reset",
+    "basic": {
+      "prompt": "你是报时员。听到问题，看搭档手里的纸钟，用英语告诉他现在几点。",
+      "script": "What time is it now?",
+      "model": "可答 It’s five ten. 或 Five ten.",
+      "teacher": "给搭档一只可拨动的纸钟，请他先拨到 5:10，面向报时员举好。"
+    },
+    "transfer": {
+      "prompt": "搭档每次拨好纸钟，听老师发问，报出这一次的新时刻。",
+      "script": "What time is it now? And now?",
+      "model": "先报 Five thirty. 再报 Six thirty. 接受相符的完整句。",
+      "teacher": "从 5:10 开始，搭档先改为 5:30，再改为 6:30。每次拨好后问一次，让学生先说完再换。"
+    },
+    "rubric": "看学生能否更新报时，第一次换分钟，第二次换小时。若沿用前一个答案，记录哪一次需要提示再看钟面。"
+  },
+  {
+    "id": "EN2L-08",
+    "topic": "english.starting-line-g2l-give-the-clock-answer-to-the-player-who-holds-that-role",
+    "basic": {
+      "prompt": "两人戴好角色牌。听老师宣布开始，拿问号牌的人问时间，拿钟牌的人看钟回答。",
+      "script": "Ready? Let’s play!",
+      "model": "问号牌一方问 What time is it? 钟牌一方答 It’s two o’clock. 或 Two.",
+      "teacher": "甲拿问号牌，乙拿钟牌。只给乙看两点整的钟面。读完后等两人自己完成对话。"
+    },
+    "transfer": {
+      "prompt": "听到口令后交换角色牌，按新角色完成另一轮问答。",
+      "script": "Switch roles. Let’s play again!",
+      "model": "乙问 What time is it? 甲答 It’s two twenty. 或 Two twenty.",
+      "teacher": "请两人互换角色牌，只给新报时者看 2:20 的钟面。若需要，先用手势示意交换。"
+    },
+    "rubric": "看两人是否各问过一次、答过一次。分别记录换角色后能否轮流开口和答语是否符合新钟面。"
+  },
+  {
+    "id": "EN2L-09",
+    "topic": "english.starting-line-g2l-match-m-through-p-capitals-with-lowercase-at-word-start",
+    "basic": {
+      "prompt": "听一个词，指出对应的图片，再把大写字母和小写字母配成一对放在图下。",
+      "script": "Milk.",
+      "model": "指牛奶图，配出 M 和 m。",
+      "teacher": "摆牛奶图、铅笔图，分别摆开 M、P 和 m、p 四张字母卡。让学生移动卡片即可。"
+    },
+    "transfer": {
+      "prompt": "听到一个词，就找相应的图和大写提示卡，再选出小写字母，补到单词开头。",
+      "script": "Orange. Nine.",
+      "model": "先在橙子图下配 O 和 o，补成 orange。再在数字九图下配 N 和 n，补成 nine。",
+      "teacher": "提供配图的 _ine、_range、_encil 纸条，大写 N、O、P 和小写 n、o、p 卡。分两次读，第一项完成后再读第二项。"
+    },
+    "rubric": "听词认图、选大写和补小写分开记。允许指认或贴卡，学生无需独立拼写整个单词。"
+  },
+  {
+    "id": "EN2L-10",
+    "topic": "english.starting-line-g2l-match-a-replacement-clock-face-to-the-same-time",
+    "basic": {
+      "prompt": "听老师报时，在桌上的钟面中选一张，贴进空钟壳。",
+      "script": "It’s six thirty.",
+      "model": "选 6:30，长针指 6，短针在 6 和 7 之间。",
+      "teacher": "准备一个空钟壳和 6:00、6:30、7:30 三张可替换的钟面。钟面上只画指针和刻度数字。"
+    },
+    "transfer": {
+      "prompt": "听报时，给所有显示这个时刻的钟贴上小星星。",
+      "script": "It’s nine twenty. Find the clocks.",
+      "model": "给圆形和方形的两只 9:20 钟都贴星，留下 9:00 和 8:20。",
+      "teacher": "准备四只钟，圆形为 9:20 和 9:00，方形为 8:20 和 9:20。打乱位置，备足贴纸。"
+    },
+    "rubric": "分别记录能否找到目标时刻、能否跨外形找全。只选一只时，问还有没有，不指向任何钟。"
+  },
+  {
+    "id": "EN2L-11",
+    "topic": "english.starting-line-g2l-use-two-clock-times-to-order-the-story-pictures",
+    "basic": {
+      "prompt": "听一段小故事。给两张活动图配上时刻卡，再把先发生的图放到前面。",
+      "script": "At eight, I draw. At nine, I swim.",
+      "model": "画画图配 8:00，游泳图配 9:00，画画在前。",
+      "teacher": "将游泳图和画画图并排摆放。备 8:00、9:00 两张卡。可配画画和游泳的动作。"
+    },
+    "transfer": {
+      "prompt": "这次两个活动都在同一个小时里。听故事，给图配时间，再按先后排好。",
+      "script": "At ten ten, I fly a kite. At ten thirty, I play football.",
+      "model": "放风筝图配 10:10，在前。踢球图配 10:30，在后。",
+      "teacher": "打乱踢球和放风筝两张图，提供 10:30、10:20、10:10 三张卡。动作只提示活动，不指卡片。"
+    },
+    "rubric": "先核对图与时间是否配对，再看画格顺序。只把卡片从早到晚排好，还要观察能否找到对应的活动。"
+  },
+  {
+    "id": "EN2L-12",
+    "topic": "english.starting-line-g2l-keep-two-different-ending-replies-with-their-speakers",
+    "basic": {
+      "prompt": "看两只手偶赛跑。听完它们的话，把迟到图标和奖杯分别交给说这句话的手偶。",
+      "script": "Oh, I’m late! I win!",
+      "model": "迟到图标给小熊，奖杯给小鸭。",
+      "teacher": "小熊在左，小鸭在右。预先说明闹钟图标表示迟到，奖杯表示获胜。举起小熊读第一句，再举小鸭读第二句。"
+    },
+    "transfer": {
+      "prompt": "手偶换了位置，又比了一次。听清这一次谁说了什么，再分图标。",
+      "script": "I win! Oh, I’m late!",
+      "model": "奖杯给小熊，迟到图标给小鸭。",
+      "teacher": "让小鸭在左、小熊在右。先举右边的小熊说第一句，再举左边的小鸭说第二句。学生交付图标前把两只手偶移到桌子中间。"
+    },
+    "rubric": "看学生能否把话配给当次说话的角色。再换位置时沿用同一角色的原话，检查是否只记住左右。"
+  },
+  {
+    "id": "EN2L-13",
+    "topic": "english.starting-line-g2l-distinguish-checking-a-clock-from-asking-about-everyday-time",
+    "basic": {
+      "prompt": "扮演图卡上的小朋友。听清每个问题，用钟面或作息卡里的时间回答。",
+      "script": "What time is it now? When do you get up every day?",
+      "model": "先答 It’s eight o’clock. 再答 At six. 或 I get up at six.",
+      "teacher": "给角色一张六点起床的作息图，墙钟显示八点整。两个问题分开读。"
+    },
+    "transfer": {
+      "prompt": "换一张角色卡。先回答搭档，再交换身份，用英语向他问同样的两件事。",
+      "script": "When do you have breakfast? What time is it now?",
+      "model": "先答 At seven. 和 It’s nine thirty. 换角色后分别问早餐时间和现在的时刻，接受同义问句。",
+      "teacher": "早餐图标 7:00，纸钟显示 9:30。教师先扮演搭档分两次读问句，换角色后按同一张图和钟作答。"
+    },
+    "rubric": "观察换问序后能否分清日常作息和当前时刻。能选对时间、能说出时间和能主动提问分别记录。"
+  },
+  {
+    "id": "EN2L-14",
+    "topic": "english.starting-line-g2l-report-the-times-really-listed-on-a-printed-chant-card",
+    "basic": {
+      "prompt": "听老师读一遍短歌谣。再和老师一起念，按听到的顺序举起时刻卡。",
+      "script": "Eight o’clock, wave to me. Eight twenty, clap with me.",
+      "model": "与老师合念，依次举 8:00、8:20。8:10 不举。",
+      "teacher": "将两句自编短歌谣分别写成两行，备 8:00、8:10、8:20 三张卡。先有节奏地读一遍，再带学生合念。"
+    },
+    "transfer": {
+      "prompt": "听一首新的短歌谣。第二遍轮到你补上时间，一边念一边指卡。",
+      "script": "Nine ten, touch your nose. Nine thirty, touch your toes.",
+      "model": "按顺序接念 Nine ten 和 Nine thirty，指向 9:10、9:30。9:20 不出现。",
+      "teacher": "备 9:30、9:10、9:20 三张时刻卡。把两句自编歌谣写成两行，先完整念一次，第二遍在每行开头停顿，请学生接念时间。"
+    },
+    "rubric": "记下学生是否能跟念或接念两个时刻，以及是否自行加了中间时刻。只指对卡片时，单独记录听辨表现。"
+  }
+]

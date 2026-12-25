@@ -4189,5 +4189,55 @@
       "hint": "留空处填写句子所要求的转述或过去对应形式。",
       "feedback": "表示过去的义务时，本句用 had to。"
     }
+  ],
+  "math.pep1b-regroup.pep-one-lower-chapter-review-p30-transfer": [
+    {
+      "id": "math.pep1b-regroup.pep-one-lower-chapter-review-p30-transfer",
+      "topic": "math.pep1b-regroup",
+      "transfer": true,
+      "hint": "先从12个一里找出一个十。",
+      "type": "number",
+      "prompt": "小月把6个十和12个一记成了612。她实际数到多少？",
+      "value": 72,
+      "tolerance": 0,
+      "unit": "",
+      "feedback": "6个十再加1个十是7个十，另有2个一，是72。"
+    }
+  ],
+  "math.separate-tens-and-ones-to-explain-adding-or-subtracting-a-whole-ten.q2": [
+    {
+      "id": "math.separate-tens-and-ones-to-explain-adding-or-subtracting-a-whole-ten.q2",
+      "topic": "math.separate-tens-and-ones-to-explain-adding-or-subtracting-a-whole-ten",
+      "prompt": "算48＋30时，哪一种口算说明正确？",
+      "hint": "30指的是3个十。",
+      "feedback": "只增加整十，十位从4变为7，个位保留8。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "8个一加3个一，得到51",
+        "把48末尾再写一个0，得到480",
+        "4个十加3个十，8个一不变，得到78",
+        "4个十加3个一，得到51"
+      ],
+      "correct": 2
+    }
+  ],
+  "math.use-nearby-allowed-sums-to-spot-an-impossible-teen-addition-record.q3": [
+    {
+      "id": "math.use-nearby-allowed-sums-to-spot-an-impossible-teen-addition-record.q3",
+      "topic": "math.use-nearby-allowed-sums-to-spot-an-impossible-teen-addition-record",
+      "prompt": "盒里只有两堆，每堆可以是6、7或8块。怎样用最少和最多检查报告的总数？",
+      "hint": "两堆的上限和下限分别要一起使用。",
+      "feedback": "每堆最少6，所以合计最少12；每堆最多8，所以合计最多16。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "最少14，最多28",
+        "最少0，最多20",
+        "最少12，最多16",
+        "最少6，最多8"
+      ],
+      "correct": 2
+    }
   ]
 }

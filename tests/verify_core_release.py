@@ -508,6 +508,53 @@ def verify_politics(graph, release):
     require(shared == 5, 'shared politics page references')
 
 
+def verify_grade_changes(previous, routes, grades):
+    """Keep the historic Beijing checks on R713 and audit the subsequent route changes."""
+    with ZipFile(previous) as old, ZipFile(routes) as new, ZipFile(grades) as worksheets:
+        before = {r[2]: r for r in table(old, 'grade-routes')}
+        after = {r[2]: r for r in table(new, 'grade-routes')}
+        require(before.keys() == after.keys(), 'unexpected change in grade topics')
+        if before == after and not any(n.endswith('/分册补充题.csv') for n in worksheets.namelist()):
+            return
+        expected = {p['topic'] for p in read(HANDOFF / 'R716/math.json')
+                    if p['grade'] == 1 and before[p['topic']][9].count(' → ') == 2}
+        changes, shortened = set(), set()
+        for key, r in after.items():
+            prior = before[key]
+            require(r[:9] + r[11:] == prior[:9] + prior[11:], key)
+            if r[9] != prior[9]:
+                changes.add(key)
+                old_steps, steps = (row[9].count(' → ') for row in (prior, r))
+                require(1 <= steps <= old_steps <= 2, key)
+                if steps < old_steps:
+                    shortened.add(key)
+        require(len(changes) == 18 and shortened == expected and len(expected) == 6, 'R716 paths')
+        require(Counter((r[0], r[9].count(' → ')) for r in after.values()) ==
+                {('数学', 1): 2583, ('数学', 2): 1668, ('英语', 1): 4997, ('英语', 2): 235}, 'R716 steps')
+        ids = {q[0] for name in worksheets.namelist() if name.endswith('/student/题目.csv')
+               for q in table(worksheets, name[:-4])}
+        for grade, count in [(1, 14), (6, 2)]:
+            root = f'grade-{grade}/数学/'
+            tasks = list(table(worksheets, root + 'student/分册补充题'))
+            answers = list(table(worksheets, root + 'teacher/分册补充答案'))
+            pages = list(table(worksheets, root + 'teacher/分册补充出处'))
+            require(len(tasks) == len(answers) == count == len(pages) * 2, root)
+            for n, (task, answer) in enumerate(zip(tasks, answers, strict=True)):
+                qid = task[1]
+                page = pages[n // 2]
+                require(qid not in ids and qid == page[14 + n % 2] == answer[0], qid)
+                require(task[0] == page[3] == str(grade) and task[2] == page[0] == answer[1], qid)
+                require(task[5] == ('基础', '迁移')[n % 2] and all(answer[-2:]), qid)
+                ids.add(qid)
+        require(len(ids) == 23143, 'R716 distinct questions')
+        tasks = list(table(worksheets, 'grade-2/英语/student/听说任务'))
+        answers = list(table(worksheets, 'grade-2/英语/teacher/听说任务参考'))
+        require(len(tasks) == len(answers) == 28, 'R716 listening tasks')
+        for n, (task, answer) in enumerate(zip(tasks, answers, strict=True)):
+            require(task[:2] == answer[:2] == [f'EN2L-{n // 2 + 1:02d}', ('基础', '迁移')[n % 2]]
+                    and all(answer[2:6]) and answer[3] not in task[2], task[0])
+
+
 def verify(path, practice_path, routes, grades, senior):
     release = HANDOFF / 'R713'
     prior = HANDOFF / 'R695'
@@ -526,7 +573,9 @@ def verify(path, practice_path, routes, grades, senior):
     activities = read(HANDOFF.parent / 'content/practice/grade-review-tasks.json')
     for previous in ('R705', 'R706', 'R707', 'R708', 'R709', 'R710', 'R711', 'R712'):
         verify_beijing(HANDOFF / previous, HANDOFF / previous / f'Knowhow-{previous}-grade-routes.zip', activities)
-    verify_beijing(release, routes, activities)
+    previous_routes = release / 'Knowhow-R713-grade-routes.zip'
+    verify_beijing(release, previous_routes, activities)
+    verify_grade_changes(previous_routes, routes, grades)
     current = [p for p in read(HANDOFF / 'R694/pages.json') if p['subject'] == '数学']
     require(len(current) == 46, 'R694 math pages')
     previous = read(HANDOFF / 'R688/pages.json')
