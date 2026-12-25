@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knowhow · 教师备课与课堂观察</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:#152f35;background:#f1f5f3;--green:#105d55;--line:#c2d3cd;--dim:#435e60;accent-color:var(--green)}
+body{max-width:1080px;margin:auto;padding:22px clamp(12px,3vw,32px) 48px}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:#813a0c}
+:focus-visible{outline:3px solid #bc700d;outline-offset:3px}
+h1{font-size:clamp(1.5rem,5vw,2.1rem);line-height:1.3;margin:16px 0 6px}
+h2{font-size:1.27rem;margin:8px 0 4px}
+h3{margin:8px 0 4px;font-size:1.05rem;color:var(--green)}
+p{margin:4px 0 8px}
+small,header p,.muted,output,.top{font-size:.9rem;color:var(--dim)}
+.top,.meta,.row,nav,.controls,.export,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px}
+.top,.controls,.export,.actions{justify-content:space-between}
+.top{font-weight:650;color:var(--green);letter-spacing:.04em}
+.export{margin:16px 0;background:#e1eee7;padding:14px 16px;border-radius:8px}
+.export p{margin:2px 0}
+form{display:grid;grid-template-columns:1fr 1fr 2.75fr auto;gap:12px;align-items:end}
+label{display:grid;gap:4px;font-size:.9rem;font-weight:650;min-width:0}
+select,input,button,textarea{color:inherit;font:inherit;font-weight:400;font-size:1rem;min-width:0;min-height:42px;border-radius:6px;border:1px solid #829e99;padding:8px 10px;background:white}
+button{font-weight:600;font-size:.93rem;color:var(--green);cursor:pointer}
+button:disabled{opacity:.55;cursor:default}
+button:enabled:hover{background:#e9f4ee;border-color:var(--green)}
+#download{background:var(--green);color:white}
+#download:enabled:hover{background:#0a4942}
+.controls{border-bottom:2px solid var(--green);padding:14px 0 12px;scroll-margin-top:10px}
+nav{font-size:.92rem;font-variant-numeric:tabular-nums;gap:8px}
+#bottom{justify-content:center}
+article{border:1px solid var(--line);border-radius:10px;background:white;margin:18px 0;padding:clamp(14px,3vw,26px);overflow-wrap:anywhere;scroll-margin-top:10px}
+article:target{border-color:var(--green);box-shadow:inset 4px 0 var(--green)}
+.meta{font-size:.92rem;font-weight:600;color:var(--green)}
+.meta b{background:var(--green);color:white;border-radius:4px;padding:2px 8px}
+.meta span:last-child{margin-left:auto}
+.source,.ref{font-size:.91rem;color:var(--dim)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+section{padding:14px 16px;border-radius:7px;background:#f4f7f5;display:flex;flex-direction:column}
+section h3{margin-top:0}
+section small{margin-left:.5em;font-weight:400}
+section label{margin-top:auto;padding-top:10px}
+textarea{resize:vertical;width:100%;min-height:76px;line-height:1.5}
+section p,.paper,li{white-space:pre-wrap}
+.paper{display:none}
+details{padding:10px 0;border-top:1px solid var(--line)}
+summary{font-weight:650;color:var(--green);cursor:pointer}
+details p{font-size:.94rem}
+audio{max-width:100%;width:320px}
+ol{list-style-type:upper-alpha;margin:4px 0 8px;padding-left:1.9em}
+.actions{border-top:1px solid var(--line);padding-top:12px}
+#empty{text-align:center;padding:20px 0}
+[hidden]{display:none!important}
+@media(max-width:760px){
+  form{grid-template-columns:1fr 1fr}
+  .search,form button{grid-column:1/-1}
+  .pair{grid-template-columns:1fr}
+  h2{font-size:1.14rem}
+  .controls nav{width:100%;justify-content:space-between}
+  button{padding:7px 9px}
+  section{padding:12px}
+}
+@page{size:A4;margin:14mm}
+@media print{
+  :root{background:white;color:#111;font-size:10.5pt;line-height:1.42}
+  body{padding:0}
+  header,form,.controls,.actions,nav,textarea,button,audio,.online{display:none!important}
+  body.single article:not(.chosen){display:none}
+  article,article:target{margin:0;padding:0;border:0;box-shadow:none}
+  article+article{break-before:page}
+  body.single article.chosen{break-before:auto}
+  .meta b{background:white;color:#111;padding:0}
+  h2,h3,summary{break-after:avoid}
+  section{background:white;border:1px solid #bbb;break-inside:avoid;display:block}
+  p{break-inside:avoid}
+  .paper{display:block;min-height:2em;border-bottom:1px solid #999;font-weight:400}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><a href="../index.html">← 返回目录</a><span>KNOWHOW  /  教师用</span></div>
+<h1>备课与课堂观察</h1>
+<p>先看本组课堂任务，再按需展开教材、课标、关联与原题。教材和课标原文需联网查阅。</p>
+<div class="export">
+<div><strong id="saved" aria-live="polite">已记录 0 组</strong>
+<p>记录只留在当前页面，刷新或关闭前请导出。导出包含所有已填写的组，不受筛选限制。</p></div>
+<button type="button" id="download" disabled>导出观察记录 CSV</button>
+</div>
+</header>
+<form id="filters" role="search" autocomplete="off">
+<label>选练年级<select id="grade"><option value="">全部年级</option></select></label>
+<label>学科<select id="subject"><option value="">全部学科</option></select></label>
+<label class="search">搜索备课内容<input id="query" type="search" placeholder="组号、栏目、知识点、题号或关键词"></label>
+<button id="reset" type="button">清空筛选</button>
+</form>
+<div class="controls" id="controls">
+<output id="count" aria-live="polite"></output>
+<nav aria-label="翻页">
+<button id="prev">上一页</button><span id="position"></span><button id="next">下一页</button>
+</nav>
+</div>
+<main id="results"></main>
+<p id="empty" hidden>没有匹配的备课组。请缩短关键词或清空筛选。</p>
+<nav id="bottom" aria-label="页末翻页">
+<button id="back">上一页</button><span id="number"></span><button id="more">下一页</button>
+</nav>
+<noscript>请在浏览器中启用 JavaScript 以查看备课内容。</noscript>
+<script id="data" type="application/json"><!--data--></script>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const {rows} = JSON.parse(get('data').textContent);
+const records = new Map();
+let changed = false;
+function tag(name, text, style) {
+  const node = document.createElement(name);
+  if (text != null) node.textContent = text;
+  if (style) node.className = style;
+  return node;
+}
+function link(title, url) {
+  const a = tag('a',title);
+  if (!/^(?:https?:\/\/|\.\.\/(?:student\/|(?:english|math)-[1-9]\.html#))/i.test(url || '')) return tag('span',title);
+  a.href = url;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  return a;
+}
+function field(label, value) {
+  const p = tag('p');
+  p.append(tag('strong',label+'　'),value);
+  return p;
+}
+function details(title) {
+  const d = tag('details');
+  d.append(tag('summary',title));
+  return d;
+}
+function observation(r,q) {
+  const label = tag('label',q.mode+'观察记录');
+  const input = tag('textarea');
+  input.setAttribute('autocomplete','off');
+  input.rows = 2;
+  input.maxLength = 500;
+  input.placeholder = '记录实际反应、所需提示或下一步';
+  input.value = records.get(r.id)?.[q.mode] || '';
+  const paper = tag('span',input.value,'paper');
+  input.oninput = () => {
+    const notes = records.get(r.id) || {'基础':'','迁移':''};
+    paper.textContent = notes[q.mode] = input.value;
+    if (notes['基础'].trim() || notes['迁移'].trim()) records.set(r.id,notes);
+    else records.delete(r.id);
+    changed = records.size > 0;
+    updateStatus();
+  };
+  label.append(input,paper);
+  return label;
+}
+function question(r,q,original) {
+  const block = tag('section'), title = tag('h3',q.mode + (original?'原题':'任务'));
+  title.append(tag('small',q.id+' · '+q.type));
+  block.append(title,tag('p',q.prompt));
+  if (q.options.length) {
+    const list = tag('ol');
+    q.options.forEach(item => list.append(tag('li',item)));
+    block.append(list);
+  }
+  if (q.audio) {
+    const audio = tag('audio');
+    audio.controls = true;
+    audio.preload = 'none';
+    audio.src = '../student/' + q.audio;
+    audio.setAttribute('aria-label',q.mode+'录音');
+    block.append(audio,tag('small','录音文件　'+q.audio));
+  }
+  block.append(field(original?'原题答案':q.type==='口头或动作'?'参考反应':'参考答案',q.answer),field(original?'解析':'观察与反馈',q.feedback));
+  if (original) {
+    block.append(field('题库题号',q.bankId),
+      field('原题登记',q.registered.length ? q.registered.join('、') : '本题未直接登记课标条目。'));
+  } else {
+    block.append(observation(r,q));
+  }
+  return block;
+}
+function related(label, [id,title,grade,subject,reason,basic,transfer]) {
+  const part = tag('div');
+  part.append(field(label,subject+' · '+grade+' 年级 · '+title),tag('p',reason),
+    tag('p','知识点　'+id,'muted'),tag('p','基础　'+basic+'　　迁移　'+transfer,'muted'));
+  return part;
+}
+function card(r) {
+  const box = tag('article'), meta = tag('div',null,'meta');
+  box.id = r.id;
+  meta.append(tag('b',r.id),tag('span',r.grade+' 年级 · '+r.subject),tag('span',r.kind));
+  const source = [r.edition,r.volume,r.unit,r.chapter,r.printed?'教材第 '+r.printed+' 页':''].filter(Boolean);
+  const pair = tag('div',null,'pair');
+  for (const q of r.questions) pair.append(question(r,q,false));
+  box.append(meta,tag('h2',r.lesson),tag('p',source.join(' · '),'source'),field('观察要点',r.focus),pair);
+  const standards = details('备课参考 · '+r.section);
+  standards.append(tag('p','本条用于安排课堂任务。下方原题各自的登记情况请展开原题查看。','muted'),
+    field('学习内容',r.outcome),field('使用建议',r.usage+'　'+r.hint),field('学制',r.school),
+    link('查阅课标原文 · 印刷第 '+r.standardPage+' 页',r.standardUrl));
+  const paths = details('教材与关联 · '+r.anchorTitle);
+  const sources = tag('div',null,'row');
+  sources.append(link('教材来源',r.reference));
+  for (const [label,url] of r.extra || []) sources.append(link(label,url));
+  paths.append(field('教材位置',r.location),sources,
+    field('原题知识点',r.title+' · 主年级 '+r.main+' 年级 · '+r.topic),
+    field('课堂关联起点',r.anchorTitle+' · '+r.anchor),
+    related('同科关联',r.same),related('跨科关联',r.cross));
+  const originals = details('核对原题与课标登记 · '+r.bank.length+' 题');
+  const bank = tag('div',null,'pair');
+  for (const q of r.bank) bank.append(question(r,q,true));
+  originals.append(bank);
+  const actions = tag('div',null,'actions');
+  const print = tag('button','打印本组');
+  print.onclick = () => printOne(box);
+  const index = (r.subject==='英语'?'english':'math') + '-' + r.grade + '.html#' + encodeURIComponent(r.id);
+  actions.append(link('查本条教材记录 ↗','../'+index),link('查看学生练习 ↗','../student/练习.html#'+encodeURIComponent(r.id)),print);
+  box.append(standards,paths,originals,actions);
+  return box;
+}
+function printOne(box) {
+  const hidden = [...box.querySelectorAll('details:not([open])')];
+  hidden.forEach(d => d.open = true);
+  document.body.classList.add('single');
+  box.classList.add('chosen');
+  window.addEventListener('afterprint',() => {
+    hidden.forEach(d => d.open = false);
+    box.classList.remove('chosen');
+    document.body.classList.remove('single');
+  },{once:true});
+  window.print();
+}
+function updateStatus() {
+  get('download').disabled = !records.size;
+  get('saved').textContent = '已记录 '+records.size+' 组'+(changed?' · 记得导出':records.size?' · 已请求下载，请核对文件':'');
+}
+function csvCell(value) {
+  let text = String(value);
+  // Quoting alone does not stop spreadsheet formula interpretation.
+  if (/^[\t\r\n]|^[\s\u0000-\u001f]*[=+\-@＝＋－＠]/.test(text)) text = "'" + text;
+  return '"' + text.replace(/"/g,'""') + '"';
+}
+function exportNotes() {
+  const cells = [['组号','年级','学科','版本','册次','栏目','课堂任务','基础观察','迁移观察']];
+  for (const r of rows) {
+    const notes = records.get(r.id);
+    if (notes) cells.push([r.id,r.grade,r.subject,r.edition,r.volume,r.chapter,r.lesson,notes['基础'],notes['迁移']]);
+  }
+  const csv = cells.map(line => line.map(csvCell).join(',')).join('\r\n');
+  const url = URL.createObjectURL(new Blob(['\uFEFF',csv,'\r\n'],{type:'text/csv;charset=utf-8'}));
+  const a = tag('a');
+  a.href = url;
+  a.download = 'Knowhow-R728-课堂观察.csv';
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url),30000);
+  changed = false;
+  updateStatus();
+}
+get('download').onclick = exportNotes;
+window.addEventListener('beforeunload', e => {
+  if (changed) { e.preventDefault(); e.returnValue = ''; }
+});
+
+const grade = get('grade'), subject = get('subject'), query = get('query'), size = 5;
+const norm = value => String(value).normalize('NFKC').toLowerCase();
+const words = rows.map(r => norm([r.id,r.edition,r.volume,r.unit,r.chapter,r.printed,r.location,
+  r.main,r.title,r.topic,r.lesson,r.focus,r.anchor,r.anchorTitle,r.kind,r.section,r.outcome,r.usage,r.hint,
+  r.school,...r.same,...r.cross,...[...r.questions,...r.bank].flatMap(q =>
+    [q.id,q.bankId,q.prompt,q.answer,q.feedback,...q.options,...q.registered])].join('\n')));
+for (const n of [...new Set(rows.map(r => r.grade))].sort((a,b) => a-b))
+  grade.add(new Option(n+' 年级',n));
+for (const name of new Set(rows.map(r => r.subject))) subject.add(new Option(name,name));
+let current = 1, matches = [];
+function render(page,scroll=false) {
+  const pages = Math.max(1,Math.ceil(matches.length/size));
+  current = Math.min(pages,Math.max(1,page));
+  const start = (current-1)*size;
+  const items = matches.slice(start,start+size);
+  get('results').replaceChildren(...items.map(card));
+  get('count').textContent = '匹配 '+matches.length+' 组，共 '+rows.length+' 组';
+  get('empty').hidden = !!matches.length;
+  get('bottom').hidden = pages === 1;
+  get('prev').disabled = get('back').disabled = current===1;
+  get('next').disabled = get('more').disabled = current===pages;
+  get('position').textContent = get('number').textContent = '第 '+current+' / '+pages+' 页';
+  if (scroll) get('controls').scrollIntoView?.({block:'start'});
+}
+function filter() {
+  const terms = norm(query.value).replace(/^#/,'').trim().split(/\s+/);
+  const year = Number(grade.value), course = subject.value;
+  matches = rows.filter((r,i) => (!year || r.grade === year) && (!course || r.subject === course)
+    && terms.every(s => /^[me][1-9]-\d{4,5}$/.test(s) ? r.id.toLowerCase()===s : words[i].includes(s)));
+  render(1);
+}
+function locate() {
+  const id = location.hash.slice(1).toUpperCase();
+  grade.value = subject.value = '';
+  query.value = rows.some(r => r.id===id) ? id : '';
+  filter();
+}
+get('prev').onclick = get('back').onclick = () => render(current-1,true);
+get('next').onclick = get('more').onclick = () => render(current+1,true);
+get('filters').onsubmit = e => { e.preventDefault(); filter(); };
+grade.onchange = subject.onchange = query.oninput = filter;
+get('reset').onclick = () => { grade.value = subject.value = query.value = ''; filter(); };
+window.addEventListener('hashchange',locate);
+locate();
+</script>
+</body>
+</html>

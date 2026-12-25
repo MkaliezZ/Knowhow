@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knowhow · 按年级查教材页</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:#163638;background:#f3f6f4}
+body{max-width:920px;margin:auto;padding:32px clamp(14px,4vw,34px) 40px}
+header small{font-weight:750;color:#075d53;letter-spacing:.1em}
+h1{font-size:clamp(1.6rem,5vw,2.35rem);margin:4px 0}
+p{margin:4px 0 12px;color:#45615f}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+section{background:#fff;border:1px solid #c5d5ce;border-radius:12px;padding:14px;min-width:0}
+h2{font-size:1.07rem;margin:0 0 9px}
+a{display:flex;align-items:center;justify-content:space-between;gap:5px;border-top:1px solid #dfe9e4;color:#075d53;text-decoration:none;min-height:44px;font-weight:650}
+a:hover{color:#803c08;background:#f4f8f6}
+a:focus-visible{outline:3px solid #c17114;outline-offset:2px}
+span{font-size:.86rem;font-weight:500;font-variant-numeric:tabular-nums}
+footer{border-top:1px solid #c5d5ce;padding-top:15px;font-size:.91rem}
+@media(max-width:670px){main{grid-template-columns:1fr 1fr}}
+@media(max-width:405px){main{grid-template-columns:1fr;gap:8px}section{padding:9px 14px}h2{margin-bottom:2px}}
+</style>
+</head>
+<body>
+<header>
+<small>KNOWHOW　/　R728</small>
+<h1>按年级查教材页</h1>
+<p>选择学科，再按教材版本、册次和栏目查找练习。也可以搜索题号，反查教材页与同科、跨科复习点。</p>
+</header>
+<section>
+<h2>课堂与复习 · 140 组</h2>
+<a href="teacher/备课.html">教师备课与观察记录 <span>查原页、课标与答案 →</span></a>
+<a href="student/练习.html">课堂任务与原题 <span>听录音、选题与打印 →</span></a>
+</section>
+<main><!--grades--></main>
+<footer>
+<h2>怎样备课</h2>
+<p>先确认教材年级和学制，再查看题组的实际出处。同一知识点可在不同年级出现。同一印刷页可能有多组题，表中数字按适用年级和选练记录计数。</p>
+<p>目录可以离线使用。要查看教材或课标原文，请联网打开相应链接。要答题，请先启动本机学习服务，再打开知识点，按版本、册次、页码和栏目选择“按此页练习”。</p>
+<p>英语一、二年级以课堂活动和观察为主。按组号可直接查课堂观察或备课参考。原题的课标登记逐题列出。</p>
+</footer>
+</body>
+</html>

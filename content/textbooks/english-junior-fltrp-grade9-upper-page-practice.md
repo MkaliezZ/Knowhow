@@ -179,6 +179,6 @@
 | [第 130 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/136.jpg) | 从英语从句功能辨别一次事件发生的时间和原因 |
 | [第 131 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/137.jpg) | 按英语时间连接词判断动作持续、重合或立即开始 |
 | [第 132 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/138.jpg) | 在英语 so that 和 so ... that 中区分预期用途和实际结果 |
-| [第 133 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/139.jpg) | 在英语定语从句里根据主宾位置判断关系词能否省略 |
+| [第 133 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/139.jpg) | 辨认关系词的指代及 that 作宾语时的省略。完整的省略条件见[第 134 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/140.jpg)。先读懂从句限定的人或事物，省略判断供选练 |
 | [第 136 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/142.jpg) | 按英语后缀表给人物名词、性质名词与方式副词分类 |
 | [第 137 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c8772f1-c624-51e1-215d-f0a35f4b5820.t/zh-CN/1786433760476/transcode/image/143.jpg) | 比较英语相同拼写在不同句位的名词与动词用法 |

@@ -19,6 +19,11 @@ PACK = HERE / 'Knowhow-R727-pages.zip'
 TEMPLATE = (HERE / 'pages.html.in').read_text(encoding='utf-8')
 COUNTS = {'数学': 7467, '英语': 53711}
 BOOKS = ('人教版（2011课标）', '人教版（旧版）')
+R728_SLOTS = {
+    'E9-6017': 7, 'E9-6034': 8, 'E9-6570': 7, 'E9-8263': 4, 'E9-9090': 9,
+    'E9-9104': 23, 'E9-9105': 24, 'E9-9110': 29, 'E9-9138': 62,
+    'E9-10174': 10, 'E9-10197': 3, 'E9-10341': 2, 'E9-10370': 1, 'E9-10380': 1,
+}
 
 
 def placement(grade, key, book, questions, band):
@@ -35,6 +40,13 @@ class PageIndex(unittest.TestCase):
         cls.aliases = [(r['target'], r['current']) for r in read(HERE.parent / 'R726/math.json')
                        if r['current']['name'] == BOOKS[0]]
         cls.variants = {}
+        # R728 corrected two descriptive fields on 14 English pages. Some
+        # entries share a URL, so identify each by topic and edition index.
+        changes = read(HERE.parent / 'R728/changes.json')
+        if {code: r['index'] for code, r in changes.items()} != R728_SLOTS:
+            raise AssertionError('Unexpected R728 correction list or edition indices')
+        pending = {(r['topic'], r['index']): code for code, r in changes.items()}
+        cls.restored = {}
         for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
             data = read(path)
             for edge in data['links']:
@@ -54,7 +66,19 @@ class PageIndex(unittest.TestCase):
                     continue
                 if any(k == key for k, _ in cls.aliases):
                     cls.variants[key] = topic['editions']
-                for book in topic['editions']:
+                for index, book in enumerate(topic['editions']):
+                    if code := pending.pop((key, index), None):
+                        change = changes[code]
+                        before, after = change['before'], change['after']
+                        if (subject != '英语' or book.get('grade') != 9 or book['volume'] != '九年级上册'
+                                or set(before) != {'chapter', 'location'} or before.keys() != after.keys()
+                                or any(book[field] != after[field] or before[field] == after[field] for field in before)
+                                or book['reference'] != change['reference']
+                                or change['evidence'][0]['reference'] != book['reference']):
+                            raise AssertionError(f'R728 catalog correction does not match {code}: {key}[{index}]')
+                        book = dict(book, **before)
+                        cls.restored[code] = placement(9, key, book, book['diagnostic_questions'],
+                                                       book.get('band', '初中'))
                     grade = book.get('grade', main)
                     lo, hi = book.get('grade_range', (grade, grade))
                     for year in range(max(1, lo), min(9, hi) + 1):
@@ -67,6 +91,8 @@ class PageIndex(unittest.TestCase):
                         else:
                             band = book.get('band', '小学' if year <= 6 else '初中')
                             cls.expected[placement(year, key, book, book['diagnostic_questions'], band)] += 1
+        if cls.restored.keys() != changes.keys():
+            raise AssertionError(f'Missing or duplicate R728 placements: {changes.keys() - cls.restored.keys()}')
         cls.direct = standard_rows(cls.bank, cls.topics)
         cls.outcomes = curriculum_entries()
 
@@ -151,6 +177,8 @@ class PageIndex(unittest.TestCase):
                         self.assertEqual(row['printed'], page_numbers(row)[0], code)
                         ids = row['basic'] + row['transfer']
                         record = placement(grade, key, row, ids, row['band'])
+                        if code in self.restored:
+                            self.assertEqual(record, self.restored[code], code)
                         self.assertGreater(remaining[record], 0, (code, record))
                         remaining[record] -= 1
                         for group, unit, chapter in row.get('headings', []):

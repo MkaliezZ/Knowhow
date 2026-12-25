@@ -25,6 +25,8 @@
 
 ## Unit 2 People and their jobs
 
+第 29 页第 3 题配对句子的前后两部分，第 4 题从木匠故事找关系从句。第 127 页结合送货人和借来的书说明从句的位置与所指。教师可用同一例句引导学生辨认谁做了什么。在线题中判断关系词能否省略的部分供延伸选练。
+
 第 32 页从科研选址、产品制造和玻璃吹制谈工匠精神。先请学生各找一个能说明人物做事态度的动作，再比较两则原创短文中人物如何利用反馈改进设计。[九年级练习与追问](../../handoff/R720/nine.md)
 
 | 教材栏目 | 在线任务 | 印刷页 |
@@ -39,7 +41,7 @@
 | C · Detailed reading · 给工作介绍选择可回查的引文 | 在人物介绍中准确引用并说明言行之间的联系 | [第 26 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/33.jpg) |
 | C · Word study · 从词根和后缀推测职业词 | 把词根、前缀和当前语境合用来推测陌生词 | [第 27 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/34.jpg) |
 | C · Grammar in use · who、which 与 that | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 28 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/35.jpg) |
-| C · Practise · 检查定语从句关系词能否省略 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/36.jpg) |
+| C · Practise · 把句子前后两部分配对 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/36.jpg) |
 | D · Writing · 用具体经历支持职业选择 | 在英语毕业演讲中用一段经历连起收获与未来行动 | [第 30 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/37.jpg) |
 | Discovery · 从作品记录认识职业贡献 | 在人物介绍中准确引用并说明言行之间的联系 | [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/39.jpg) |
 | Discovery · Read and think · 从行动看品质 | 比较两则英语人物短文中支持同一品质的不同做法 | [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/39.jpg) |
@@ -232,7 +234,7 @@
 | U1 区分感官系动词后的形容词与动作后的副词 | 用动词需要的成分辨认英语简单句的主干 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/133.jpg) |
 | U2 用紧跟先行词的定语从句限定人或事物 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/134.jpg) |
 | U2 按人或物选 who、which 或 that | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/134.jpg) |
-| U2 辨认关系词作主语或宾语，决定能否省略 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/134.jpg) |
+| U2 辨认送货人与书在从句中的角色 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/134.jpg) |
 | U3 根据所缺信息选疑问词并加 to | 用疑问词加不定式简洁表达待查信息 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/135.jpg) |
 | U3 构成 whether to，区别完整 if 或 why 从句 | 用疑问词加不定式简洁表达待查信息 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/135.jpg) |
 | U3 辨认疑问词加不定式的语法位置和标题用法 | 用疑问词加不定式简洁表达待查信息 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/135.jpg) · [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/136.jpg) |
@@ -261,7 +263,7 @@
 | Word study support · 从词尾核对职业词 | 把词根、前缀和当前语境合用来推测陌生词 | [第 121 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/128.jpg) |
 | My learning notes · 确认预约与待查地点 | 用上下文辨认英语口语中委婉的婉拒、建议和请求 | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/132.jpg) |
 | Grammar file · 系动词连接主语与表语 | 用动词需要的成分辨认英语简单句的主干 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/133.jpg) |
-| Grammar file · 关系词的位置和省略条件 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/134.jpg) |
+| Grammar file · 关系从句的位置与所指 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 127 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/134.jpg) |
 | Grammar file · 疑问词加动词不定式 | 用疑问词加不定式简洁表达待查信息 | [第 128 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/135.jpg) |
 | Grammar file · 一般现在时的被动语态 | 用被动语态区分现行流程、试验结果和待执行任务 | [第 129 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/136.jpg) |
 | Grammar file · 一般过去时的被动语态 | 用被动结构把接受动作的对象放在句首 | [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/137.jpg) |
