@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · English
 
-> **R715 · Grades 1–9 Math and English** · [Latest release](https://github.com/MkaliezZ/Knowhow/releases/latest)
+> **Release R715 · Grades 1–9 Math and English** · [Latest release](https://github.com/MkaliezZ/Knowhow/releases/latest)
 >
 > [Download worksheets with offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9-offline.zip) · [Download worksheets with online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9.zip) · [Teacher supplement](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-handoff.zip) · [SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R715/SHA256SUMS.txt)
 

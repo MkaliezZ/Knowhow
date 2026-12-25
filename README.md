@@ -2,7 +2,7 @@
 
 简体中文 · [English](README.en.md)
 
-> **R715 · 一至九年级数学与英语**　[最新 Release](https://github.com/MkaliezZ/Knowhow/releases/latest)
+> **正式版 R715 · 一至九年级数学与英语**　[最新 Release](https://github.com/MkaliezZ/Knowhow/releases/latest)
 >
 > [下载完整题包（含离线录音）](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9-offline.zip) · [下载完整题包（在线录音）](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9.zip) · [教师补充包](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-handoff.zip) · [SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R715/SHA256SUMS.txt)
 
