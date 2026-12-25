@@ -1,0 +1,356 @@
+[
+  {
+    "prerequisite": "math.simple-random-sample-draw-distinct-ids-from-full-frame",
+    "unlocks": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person",
+    "strength": "helpful",
+    "reason": "先从学生全名单给每人一个编号，再检查活动登记中的每一行是否恰好对应一个不同的学生。"
+  },
+  {
+    "prerequisite": "it.distinguish-an-account-identifier-from-a-display-name",
+    "unlocks": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person",
+    "strength": "helpful",
+    "reason": "同一个学号可能出现在两个活动中，同一个姓名也可能对应两个学号。按标识合并记录才能既消除重复又保留同名者。"
+  },
+  {
+    "prerequisite": "math.frequency-table-category",
+    "unlocks": "math.test-if-two-separate-counts-determine-a-joint-category",
+    "strength": "helpful",
+    "reason": "每双鞋按尺码只记一次，按颜色也只记一次。两张表各自的合计都对，仍要查有没有保留同一双鞋的两项特征。"
+  },
+  {
+    "prerequisite": "chinese.information-table-summary",
+    "unlocks": "math.test-if-two-separate-counts-determine-a-joint-category",
+    "strength": "helpful",
+    "reason": "转述进货表时把“蓝鞋有几双”和“大码鞋有几双”分别说明，核对原表是否还支持“大码蓝鞋有几双”。"
+  },
+  {
+    "prerequisite": "math.bnu-seven-upper-slice",
+    "unlocks": "math.locate-pie-boundaries-from-a-shared-starting-ray",
+    "strength": "helpful",
+    "reason": "先把一类的份额换成圆心角，再按作图顺序把已画过的各个圆心角相加，找出从起始半径量到的位置。"
+  },
+  {
+    "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+    "unlocks": "math.locate-pie-boundaries-from-a-shared-starting-ray",
+    "strength": "helpful",
+    "reason": "写给同伴的作图指令要交代从哪条半径起量、顺时针还是逆时针。只报一个角度，可能把分界线画到另一边。"
+  },
+  {
+    "prerequisite": "math.pie-chart-rounded-labels-sum-and-precision",
+    "unlocks": "math.compute-pie-angles-before-rounding-a-percent-label",
+    "strength": "helpful",
+    "reason": "先识别图上的百分比已经取了近似值。再回到原始计数，分别按百分比和角度要求取近似值。"
+  },
+  {
+    "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+    "unlocks": "math.compute-pie-angles-before-rounding-a-percent-label",
+    "strength": "helpful",
+    "reason": "图注中保留“约占”可以提醒读者，印在扇形上的一位小数百分比可能与原始份额不同，重算角度应查原表。"
+  },
+  {
+    "prerequisite": "math.sports-success-rate-compare-different-attempts",
+    "unlocks": "math.distinguish-shooter-share-from-share-of-baskets",
+    "strength": "helpful",
+    "reason": "先区分尝试次数和命中次数，再看每个命中次数对应几个人，避免把全部出手数当作全部进球数。"
+  },
+  {
+    "prerequisite": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+    "unlocks": "math.distinguish-shooter-share-from-share-of-baskets",
+    "strength": "helpful",
+    "reason": "读英文训练简报时分别圈出人数、每人投篮次数和命中次数。解释进球贡献时要合计各组的命中数。"
+  },
+  {
+    "prerequisite": "math.percent-original-price",
+    "unlocks": "math.recover-a-subcategory-from-two-levels-of-sales-charts",
+    "strength": "helpful",
+    "reason": "每读到一个百分数先圈出它对应的整体。第二次计算要用第一次求出的部门销售额，不能再用全店销售额。"
+  },
+  {
+    "prerequisite": "english.fltrp-wusi-seven-lower-distinct-leaflet-facts",
+    "unlocks": "math.recover-a-subcategory-from-two-levels-of-sales-charts",
+    "strength": "helpful",
+    "reason": "读英文资料里的多层比例时，给每项比例补写“占谁的”。将同样的标记用在全店、部门和分区的数据旁。"
+  },
+  {
+    "prerequisite": "math.bnu-seven-upper-f-bin-sum",
+    "unlocks": "math.regroup-histogram-columns-to-draw-service-category-sectors",
+    "strength": "helpful",
+    "reason": "先把同一档包含的相邻几组频数相加，再让合计人数对应同一块扇形。新档占了几根柱子不能直接当作人数占比。"
+  },
+  {
+    "prerequisite": "it.map-a-measured-range-to-output-levels",
+    "unlocks": "math.regroup-histogram-columns-to-draw-service-category-sectors",
+    "strength": "helpful",
+    "reason": "将等待时长按规则分档时，先写清等于界线值的记录送入哪一档，再检查图上每根柱子是否恰好归入一档。"
+  },
+  {
+    "prerequisite": "math.multiple-bar-chart-legend-group-compare",
+    "unlocks": "math.choose-data-series-direction-for-grouped-survey-bars",
+    "strength": "helpful",
+    "reason": "读图时先从横轴找柱簇，再凭图例找柱子。制图时可以反过来，先确定希望并排比较的两组，再安排图例。"
+  },
+  {
+    "prerequisite": "english.fltrp-seven-lower-distinct-leisure-chart",
+    "unlocks": "math.choose-data-series-direction-for-grouped-survey-bars",
+    "strength": "helpful",
+    "reason": "报告英语休闲活动调查时先确定说的是哪一班、哪项活动，再去图上找相同的类别和图例，避免把另一个班的数据读进来。"
+  },
+  {
+    "prerequisite": "english.family-name-and-given-name-check-fields-and-order",
+    "unlocks": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person",
+    "reason": "核对中英文名册时先按姓名字段和学号确认身份，避免把同一个人的两种写法当成两次抽签机会。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.read-world-surface-share-and-keep-the-denominator",
+    "unlocks": "math.regroup-histogram-columns-to-draw-service-category-sectors",
+    "reason": "把各时间段合并后再说明占比，像读英文海陆比例一样先核对分母是否覆盖全体。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.jieli4-vocab-distinguish-tell-as-an-action-and-story-as-the-content",
+    "unlocks": "english.fltrp54-six-lower-discover-action-and-discovery-result",
+    "reason": "先在 tell a story 中圈出动作词，再找出表示发现动作的词和指这次发现的名词。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.infer-familiar-word-from-nearby-actions",
+    "unlocks": "english.fltrp54-six-lower-discover-action-and-discovery-result",
+    "reason": "联系前文中人物做的事，说明下文说的“这次发现”具体指什么。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.beijing-four-upper-new-year-goal-more-than",
+    "unlocks": "english.fltrp54-six-lower-match-dug-out-to-the-count",
+    "reason": "沿用 more than 不含相等值的读法，再核对超过这个数的究竟是哪一项。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "math.compare-multidigit-leading",
+    "unlocks": "english.fltrp54-six-lower-match-dug-out-to-the-count",
+    "reason": "先按动作选对数字，再比较位数和各数位，判断是否严格超过所给的数。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.use-illustrated-dictionary-find-context-sense",
+    "unlocks": "english.fltrp54-six-lower-host-at-home-and-on-air",
+    "reason": "先列出可选义项，再用节目开场、提问和迎客等具体动作筛选。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.confirm-dictionary-sense-with-context",
+    "unlocks": "english.fltrp54-six-lower-host-at-home-and-on-air",
+    "reason": "把候选词义分别代回原句，检查它是否同时符合人物的动作和所在场合。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.money-choose-save-spend-cost-pay-roles",
+    "unlocks": "english.fltrp54-six-lower-report-a-price-after-a-purchase",
+    "reason": "先确认用物品作主语说明价格，再把价格放回一问一答的过去经历中。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "math.price-quantity-total-cost-role",
+    "unlocks": "english.fltrp54-six-lower-report-a-price-after-a-purchase",
+    "reason": "把收据上的每件价格和件数对应起来，避免把单价当成几件东西的总价。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.record-an-english-oral-history-interview-with-source-and-permission",
+    "unlocks": "english.fltrp54-six-lower-plan-interview-tasks-by-stage",
+    "reason": "给访谈记录加上时间安排，先征求许可，再选择现场记录和事后核对的时机。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.write-reproducible-instructions-with-checkable-results",
+    "unlocks": "english.fltrp54-six-lower-plan-interview-tasks-by-stage",
+    "reason": "把操作说明中的先后条件用在采访安排上，让同伴能照着三栏逐项完成。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.locate-the-english-noun-qualified-by-an-attribute",
+    "unlocks": "english.pep9-read-the-missing-role-in-a-relative-clause",
+    "reason": "先找被限定的名词，才能把它还原到小句中检查动作关系。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.retell-character-voice",
+    "unlocks": "english.pep9-read-the-missing-role-in-a-relative-clause",
+    "reason": "改换叙述角度时也要保留谁帮助谁，避免把行动者和接受者颠倒。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.archaeology-description-compare-hypotheses-and-needed-evidence",
+    "unlocks": "english.pep9-revise-a-guess-when-a-label-is-found",
+    "reason": "先比较器物的几种用途假说，才能判断哪条线索足以改口。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.fact-opinion-language-evidence",
+    "unlocks": "english.pep9-revise-a-guess-when-a-label-is-found",
+    "reason": "把可核实的编号与讲解员的猜想分开，再判断语气有多肯定。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.obligation-prohibition-and-no-obligation-in-rules",
+    "unlocks": "english.pep9-distinguish-an-impossible-guess-from-a-ban",
+    "reason": "复习规则中的禁止含义，再看陈述事实时同一个否定形式有什么变化。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.compare-a-narrative-words-sense-and-emotional-register-in-context",
+    "unlocks": "english.pep9-distinguish-an-impossible-guess-from-a-ban",
+    "reason": "对照话语对象和前后句，用情境辨别同一词语的不同用法。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.art-description-separate-visual-feature-interpretation-and-attribution",
+    "unlocks": "english.pep9-infer-an-art-writers-purpose-from-the-ending",
+    "reason": "先分清展品事实和个人解读，再用作者的看法判断写作目的。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.paragraph-central-sentence",
+    "unlocks": "english.pep9-infer-an-art-writers-purpose-from-the-ending",
+    "reason": "用两处细节检验概括是否能解释整段，防止只摘取开头的地点。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.conversation-register-and-role-evidence",
+    "unlocks": "english.fl54-nine-recover-the-verb-behind-an-english-check",
+    "reason": "把对话中的人物与发言角色对齐，再用问尾核对刚才的事情。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.retell-character-voice",
+    "unlocks": "english.fl54-nine-recover-the-verb-behind-an-english-check",
+    "reason": "换成代词转述时，人物和原来的行动不能对调。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.use-dialogue-context-to-identify-indirect-intention",
+    "unlocks": "english.fl54-nine-tell-a-vote-from-a-request-for-confirmation",
+    "reason": "根据上一轮讨论进度确认说话人想让别人同意什么。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "math.statistics-context-scope-bounded-claim",
+    "unlocks": "english.fl54-nine-tell-a-vote-from-a-request-for-confirmation",
+    "reason": "一人的提议和全班的投票统计能支持不同范围的结论。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.infer-a-presenters-stance-from-observable-details",
+    "unlocks": "english.fl54-nine-keep-an-interpretation-of-a-photo-tentative",
+    "reason": "先选可观察的表情或动作，再推想感受。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.concrete-detail-show-feeling",
+    "unlocks": "english.fl54-nine-keep-an-interpretation-of-a-photo-tentative",
+    "reason": "把具体动作写清，让读者知道情绪判断依据什么。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.hobby-advice-use-reader-constraint-and-own-experience",
+    "unlocks": "english.fl54-nine-match-a-feeling-to-the-action-in-a-weekly-plan",
+    "reason": "先确认同伴自己说出的偏好和限制，再选择能实行的安排。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.compare-advice-by-checking-whose-conditions-match-the-problem",
+    "unlocks": "english.fl54-nine-match-a-feeling-to-the-action-in-a-weekly-plan",
+    "reason": "把建议的适用条件逐项对照这位同伴的情况。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.home-chore-handoff-confirm-owner-and-checkpoint",
+    "unlocks": "english.fl54-nine-select-both-duration-and-deadline-in-advice",
+    "reason": "把每件事需要的时间同检查进度的时间点分栏记录。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "math.inequality-integer-endpoint",
+    "unlocks": "english.fl54-nine-select-both-duration-and-deadline-in-advice",
+    "reason": "从截止时刻向前倒推用时，检查最晚开始的时刻是否还能取到。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.write-an-english-check-in-email-with-a-concrete-offer",
+    "unlocks": "english.fl54-nine-track-a-reply-across-the-greeting-and-signature",
+    "reason": "写信前确认帮助由谁提出、将提供给谁，再决定用 I 还是 you。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.retell-character-voice",
+    "unlocks": "english.fl54-nine-track-a-reply-across-the-greeting-and-signature",
+    "reason": "转述另一封信时先换回人物姓名，避免把两位写信人的想法互换。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.hobby-advice-use-reader-constraint-and-own-experience",
+    "unlocks": "english.fl54-nine-revise-a-reply-to-say-what-to-do-and-avoid",
+    "reason": "借用判断建议是否符合读者实际条件的方法来筛选修改内容。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.explain-a-proofreading-edit-by-its-effect-on-the-reader",
+    "unlocks": "english.fl54-nine-revise-a-reply-to-say-what-to-do-and-avoid",
+    "reason": "解释一次增删给读者带来什么实际帮助，判断修改是否有效。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.keep-a-teenage-talk-claim-within-the-speakers-evidence",
+    "unlocks": "english.fl54-nine-correct-a-claim-about-a-school-programme",
+    "reason": "复用辨认主张边界的方法，核对学校新闻中的数量词和结果。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "math.statistics-context-scope-bounded-claim",
+    "unlocks": "english.fl54-nine-correct-a-claim-about-a-school-programme",
+    "reason": "把观察范围限定在记录实际覆盖的群体，不能从少数班级推及全校。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.adapt-two-environmental-texts-to-a-local-condition",
+    "unlocks": "english.fl54-nine-adapt-a-reading-tip-to-a-classmates-constraints",
+    "reason": "把不同材料中的条件放在一起检查，找出能落实建议的条件。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.compare-advice-by-checking-whose-conditions-match-the-problem",
+    "unlocks": "english.fl54-nine-adapt-a-reading-tip-to-a-classmates-constraints",
+    "reason": "读建议时先问适用于谁，再把做法同实际困难逐条比较。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.biography-select-turning-point-and-contribution-evidence",
+    "unlocks": "english.sh54-nine-match-a-craft-claim-to-specific-work-in-two-profiles",
+    "reason": "从人物简介中筛出能证明贡献的行动，再比较这些行动体现的共同品质。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.replace-a-vague-adjective-with-two-observed-details",
+    "unlocks": "english.sh54-nine-match-a-craft-claim-to-specific-work-in-two-profiles",
+    "reason": "把认真一类抽象评价换成读者可以逐项核查的行动。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.use-a-past-form-or-did-to-talk-about-completed-events",
+    "unlocks": "english.fltrp54-six-lower-discover-action-and-discovery-result",
+    "reason": "根据 yesterday 确定日志中的动作已经发生。复习 did 后的动词原形，再比较 discovered 和名词 discovery 在句中的位置。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.fltrp-wusi-six-upper-distinct-shopping-list",
+    "unlocks": "english.fltrp54-six-lower-match-dug-out-to-the-count",
+    "reason": "购物时把已有和还缺的数量分栏。读发现记录时也要把数字与动作配对，再分清找到的总数和其中挖出的件数。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "math.integer-parts-conserve-total",
+    "unlocks": "english.fltrp54-six-lower-match-dug-out-to-the-count",
+    "reason": "找到的 23 枚贝壳中有 18 枚是挖出的，其余在沙面上。把两部分合回去，检查有没有把挖出的贝壳重复计算。",
+    "strength": "helpful"
+  }
+]

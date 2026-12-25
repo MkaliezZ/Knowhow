@@ -5190,6 +5190,7 @@ mod tests {
     fn supplementary_pairs_keep_their_own_scope_without_claiming_textbook_pages() {
         let graph = shared_catalog();
         let mut pairs = BTreeSet::new();
+        let mut unit_aliases = 0;
         let mut references = BTreeSet::new();
         let mut questions = BTreeSet::new();
         let mut subjects = BTreeMap::new();
@@ -5236,6 +5237,31 @@ mod tests {
                     }));
                     continue;
                 }
+                // R720 exposes the existing original pair through the unit selector.
+                // It has no verified print page and must not count as another pair.
+                if e.unit.as_deref() == Some("Unit 3 Then and now") {
+                    assert_eq!(topic.id, "english.timeline-past");
+                    assert_eq!(e.name, "人教版 PEP（三年级起点·新教材）");
+                    assert_eq!(e.volume, "六年级下册");
+                    assert_eq!(e.grade, Some(6));
+                    assert!(e.location.contains("指定版正文待核"));
+                    assert_eq!(
+                        e.diagnostic_questions,
+                        [
+                            "english.timeline-past.supplement-386-12-basic",
+                            "english.timeline-past.supplement-386-12-transfer",
+                        ]
+                    );
+                    assert!(topic.editions.iter().any(|original| {
+                        original.name == e.name
+                            && original.volume == e.volume
+                            && original.grade == e.grade
+                            && original.location.starts_with("原创拓展")
+                            && original.diagnostic_questions == e.diagnostic_questions
+                    }));
+                    unit_aliases += 1;
+                    continue;
+                }
                 assert!(e.location.starts_with("原创拓展"));
                 assert!(e.chapter.as_ref().unwrap().contains("原创拓展"));
                 assert!(pairs.insert((&topic.id, &e.name, &e.volume)));
@@ -5259,6 +5285,7 @@ mod tests {
         );
         assert_eq!(references, BTreeSet::from(["19", "22", "32"]));
         assert_eq!(questions.len(), 72);
+        assert_eq!(unit_aliases, 1);
     }
 
     #[test]
@@ -5535,6 +5562,7 @@ mod tests {
     fn pep_grade_nine_lower_printed_pages_resolve_the_same_sample_questions() {
         let graph = shared_catalog();
         let mut pages = BTreeSet::new();
+        let mut grade_nine_pairs = BTreeMap::new();
         let mut supplemental_pages = BTreeSet::new();
         let mut drama_scenes = BTreeMap::new();
         let mut printed = 0;
@@ -5626,6 +5654,12 @@ mod tests {
                     supplemental_pages.insert(page);
                 } else {
                     assert!(description.starts_with(" · "));
+                    if topic.id.starts_with("english.pep9-") && basic.ends_with(".basic") {
+                        assert_eq!(topic.grade, 9);
+                        assert_eq!(*basic, format!("{}.basic", topic.id));
+                        assert_eq!(*transfer, format!("{}.transfer", topic.id));
+                        assert!(grade_nine_pairs.insert(page, topic.id.as_str()).is_none());
+                    }
                     printed += 1;
                 }
                 pages.insert(page);
@@ -5674,7 +5708,21 @@ mod tests {
                 (("Drama 2", "Act 3 Scene 2"), 72),
             ])
         );
-        assert_eq!(printed, 137);
+        assert_eq!(
+            grade_nine_pairs,
+            BTreeMap::from([
+                (15, "english.pep9-revise-a-guess-when-a-label-is-found"),
+                (
+                    27,
+                    "english.pep9-infer-an-art-writers-purpose-from-the-ending"
+                ),
+                (
+                    82,
+                    "english.pep9-distinguish-an-impossible-guess-from-a-ban"
+                ),
+            ])
+        );
+        assert_eq!(printed, 137 + grade_nine_pairs.len());
         assert_eq!(supplemental, 21);
         assert_eq!(
             supplemental_pages,

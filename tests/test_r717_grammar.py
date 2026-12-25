@@ -32,8 +32,16 @@ class GrammarReview(unittest.TestCase):
         sections = [i for i in inventory['items'] if i.get('comprehension_only')]
         self.assertEqual(len(sections), 6)
         self.assertEqual(RECORD['printed'], [138, 139, 140, 141, 142])
+        # R720 added a subject/object reading pair to the fifth entry. Keep the
+        # original R717 review counts separate and check the two new items too.
+        extra_topic = 'english.pep9-read-the-missing-role-in-a-relative-clause'
+        extra = [extra_topic + suffix for suffix in ('.basic', '.transfer')]
+        self.assertEqual(sections[4]['section'], '附录 4 第 142 页 · 三（七）3 限定性关系从句')
         self.assertEqual([len(self.sections[s['section']]['questions']) for s in sections],
-                         [2, 23, 34, 10, 57, 22])
+                         [2, 23, 34, 10, 57 + len(extra), 22])
+        self.assertTrue(set(extra) <= set(self.sections[sections[4]['section']]['questions']))
+        self.assertEqual([bool(self.questions[q].get('transfer')) for q in extra], [False, True])
+        self.assertTrue(all(self.questions[q]['topic'] == extra_topic for q in extra))
         ids = Counter()
         for item in sections:
             entry = self.sections[item['section']]
@@ -44,6 +52,8 @@ class GrammarReview(unittest.TestCase):
                 self.assertIn(question['topic'], entry['topics'])
                 self.assertEqual(question['type'], 'choice', qid)
                 ids[qid] += 1
+        for qid in extra:
+            self.assertEqual(ids.pop(qid), 1)
         self.assertEqual((len(ids), sum(ids.values())), (RECORD['reviewed_items'], RECORD['registrations']))
         self.assertEqual([k for k, v in ids.items() if v > 1],
                          ['english.nonfinite-ing-ed-recognize-role-in-context.z-appendix4-label'])

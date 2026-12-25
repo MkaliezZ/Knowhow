@@ -2,7 +2,7 @@
 
 本册由程晓堂主编，教育科学出版社与外语教学与研究出版社 2026 年 7 月出版，ISBN 978-7-5191-5067-9。平台图号为本册印刷页加六。六个单元及两轮复习使用印刷第 2–109 页，后有资源页、课文注释、扩展阅读和附录词表。 [国家智慧教育平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed902c9b-1f3a-9106-f610-a2a16e2cd73f&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权与 ISBN](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/2.jpg) · [范围与顺序上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/6.jpg) · [范围与顺序下](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/7.jpg)
 
-选择「外研版初中英语（五四学制·新教材）」和「九年级全一册」后，可逐项筛选 135 处教材栏目和 463 个附录入口。全册关联 73 个知识点、612 道唯一诊断题，各入口均配有基础和迁移题。教材范围以原页为准，题面和新配音由 Knowhow 独立编写。 [配音脚本和制作说明](../audio/AUDIO-SOURCES.md#外研版五四学制九年级英语全一册录音)
+选择「外研版初中英语（五四学制·新教材）」和「九年级全一册」后，可逐项筛选 703 处入口，含正文、复习等 240 处及书后单元词汇、专名和 A–Z 索引 463 处。下表列出其中 145 处教材栏目，另见 [95 处原页专练](english-junior-fltrp-wusi-grade9-page-practice.md)。全册关联 170 个知识点、822 道去重诊断题，各入口均配有基础和迁移题。教材范围以原页为准，题面和新配音由 Knowhow 独立编写。 [配音脚本和制作说明](../audio/AUDIO-SOURCES.md#外研版五四学制九年级英语全一册录音)
 
 ## Unit 1 High flyers
 
@@ -58,6 +58,7 @@
 | Read to learn · 解释行程里的障碍和应对 | 按读者和用途改写同一英语事件并保留事实边界 | [第 37 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/43.jpg) |
 | Language in action 1 · 原因和实际后果 | 按读者和用途改写同一英语事件并保留事实边界 | [第 38 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/44.jpg) |
 | Language in action 1 · 核对理由与行动 | 按读者和用途改写同一英语事件并保留事实边界 | [第 39 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/45.jpg) |
+| Unit 3 · No limits · 登山记录中的困难和行动 | 从英语探险日记梳理困难、应对、进度和未确定结果 | [第 39 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/45.jpg) |
 | Listen up · 运动访谈的目标和实际练习 | 从英语训练访谈中用同一口径核对进步（可播放录音） | [第 40 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/46.jpg) |
 | Pronunciation · 句子重读 | 按英语句重音和上下文判断具体更正哪一项（可播放录音） | [第 40 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/46.jpg) |
 | Language in action 2 · 让步状语从句 | 在成长经历中用 although、until 和 so that 表明正确关系 | [第 41 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/47.jpg) |
@@ -81,7 +82,7 @@
 | Put it together · 比较主句和条件信息 | 按分句的独立性辨认简单句、并列句和复合句 | [第 54 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/60.jpg) |
 | Put it together · 按训练事实复述运动经历 | 从英语训练访谈中用同一口径核对进步（可播放录音） | [第 55 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/61.jpg) |
 
-## Unit 4 Wonderful nature
+## Unit 4 Wonderful world
 
 | 栏目 | 使用的知识点 | 印刷页 |
 | --- | --- | --- |
@@ -94,7 +95,9 @@
 | Listen up · 分开导览事实和主观评价 | 听英语自然导览时分开测量记录与讲者的意见（可播放录音） | [第 62 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/68.jpg) |
 | Pronunciation · 辅音接下一词元音 | 连读常见英语短语中辅音接元音的两词（可播放录音） | [第 62 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/68.jpg) |
 | Language in action 2 · 附加疑问核对已有信息 | 按肯否与主语配合附加疑问句并辨别确认意图 | [第 63 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/69.jpg) |
+| Language in action 2 活动 1–2 · 行程核实 | 从英语附加问句辨认前句的时间和主语 | [第 63 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/69.jpg) |
 | Language in action 2 · 按助动词回应确认 | 按肯否与主语配合附加疑问句并辨别确认意图 | [第 64 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/70.jpg) |
+| Language in action 2 活动 3–5 · 景点推荐与投票 | 区分英语讨论中征求认同与报告表决结果 | [第 64 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/70.jpg) |
 | Speak out · 给访客说明地点和可核信息 | 用地图及说明卡写有依据的英语景观导览 | [第 65 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/71.jpg) |
 | Write now · 用可复查的材料说明地点 | 用地图及说明卡写有依据的英语景观导览 | [第 66 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/72.jpg) |
 | Write now · 给读者保留方位与限制 | 用地图及说明卡写有依据的英语景观导览 | [第 67 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/73.jpg) |
@@ -127,23 +130,31 @@
 
 ## Unit 6 Keep calm!
 
+第 88 页原图中女孩睁着眼戴耳机。新题另设闭眼的摄影场景，按题面所给信息作答。第 94 页原活动引导学生列出任务并考虑轻重缓急，具体截止时间和耗时来自原创文字便条，不能据此填写教材听力的空格。
+
 | 栏目 | 使用的知识点 | 印刷页 |
 | --- | --- | --- |
 | 单元导入 · 理解受阻时怎样求助 | 按英语建议信读者的限制选择可行做法和回顾方式（可播放录音） | [第 88 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/94.jpg) |
+| Start it! · 照片与感受 | 用英语区分照片里能看到的动作和推想的感受 | [第 88 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/94.jpg) |
 | Get ready · 把感受和真实限制联系起来 | 按英语建议信读者的限制选择可行做法和回顾方式 | [第 89 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/95.jpg) |
+| Get ready 活动 2–4 · 本周计划 | 用英语把感受、触发条件和一周计划对应起来 | [第 89 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/95.jpg) |
 | Read to learn · 读学习挑战的自评 | 从英语学习反馈辨认错因并选择针对性策略 | [第 90 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/96.jpg) |
 | Read to learn · 用新一次练习核对进步 | 从英语学习反馈辨认错因并选择针对性策略 | [第 91 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/97.jpg) |
 | Language in action 1 · 动名词和不定式 | 在英语初中常用动词后选择 -ing 或不定式 | [第 92 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/98.jpg) |
 | Language in action 1 · 用动词形式表明动作先后 | 在英语初中常用动词后选择 -ing 或不定式 | [第 93 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/99.jpg) |
 | Listen up · 按截止时间给出建议 | 按英语建议信读者的限制选择可行做法和回顾方式（可播放录音） | [第 94 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/100.jpg) |
+| Listen up 活动 1、3–4 · 另编文字便条 | 从英语任务清单中摘记截止时间和所需时长 | [第 94 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/100.jpg) |
 | Pronunciation · 句子节奏 | 按范读突出实词并连贯读轻读的连接部分（可播放录音） | [第 94 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/100.jpg) |
 | Language in action 2 · 问主语还是问宾语 | 用英语问清动作执行者或对象 | [第 95 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/101.jpg) |
 | Language in action 2 · 在新语境里改写问题 | 用英语问清动作执行者或对象 | [第 96 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/102.jpg) |
 | Speak out · 提出能一起执行的家庭请求 | 在家庭对话中听出具体例子和委婉请求 | [第 97 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/103.jpg) |
 | Write now · 按邮件中的真实困难给建议 | 按英语建议信读者的限制选择可行做法和回顾方式 | [第 98 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/104.jpg) |
+| Write now 活动 2 · 来信与回信 | 用英文邮件的称呼与落款核对谁向谁求助 | [第 98 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/104.jpg) |
 | Write now · 约定检查办法的时点 | 按英语建议信读者的限制选择可行做法和回顾方式 | [第 99 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/105.jpg) |
+| Write now 活动 5–7 · 检查建议是否完整 | 修改英语建议信时补齐可做的事和应避免的事 | [第 99 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/105.jpg) |
 | About our world · 区分学校活动和实际支持 | 从英语学习反馈辨认错因并选择针对性策略 | [第 100 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/106.jpg) |
 | About our world · 用例子核对建议适用范围 | 按英语建议信读者的限制选择可行做法和回顾方式 | [第 101 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/107.jpg) |
+| About our world 活动 3 · 核对报道 | 核对英文报道中活动的参加范围和目的 | [第 101 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/107.jpg) |
 | Wrap up · 动词形式和问句复习 | 用英语问清动作执行者或对象 | [第 102 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/108.jpg) |
 | Learn to learn · 按任务依赖安排作业 | 用英语计划表串起目标、前置任务和备用方案 | [第 103 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/109.jpg) |
 
@@ -179,6 +190,7 @@
 | Extra reading · 地下引水的去处和作用 | 用英语沿分水路径解释水利设施的作用 | [第 134 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/140.jpg) |
 | Extra reading · 英语访问路线里的具体线索 | 用地图及说明卡写有依据的英语景观导览 | [第 136 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/142.jpg) |
 | Extra reading · 评价一项建议的适用范围 | 按英语建议信读者的限制选择可行做法和回顾方式 | [第 138 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/144.jpg) |
+| Extra reading · Unit 6 · 落实建议 | 把英文短文中的一般建议改成同伴可采用的小步骤 | [第 138 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/144.jpg) |
 | Proper nouns · 人物姓名与飞行器名称 | 在双语索引中区分人物、地点、活动和作品题名 | [第 150 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/156.jpg) |
 | Proper nouns · 国家与地区名称 | 用层级与别名核对英文地图索引 | [第 152 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/158.jpg) |
 | Proper nouns · 飞行器的英文题名 | 在双语索引中区分人物、地点、活动和作品题名 | [第 152 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ed902c9b-1f3a-9106-f610-a2a16e2cd73f.t/zh-CN/1787794353669/transcode/image/158.jpg) |
@@ -188,7 +200,7 @@
 
 学生可绘制发明时间轴并在每个日期旁注明来源，用地图解释水利模型的水如何分流，把展品复原依据和补做部分写入展签，或向寄宿家庭发一封确认实际到达时间的邮件。小组可用新录音和同伴复述观察连读与停顿，用两次同一口径的训练记录核对改进。
 
-附加疑问句沿用已有语法知识点，通过九年级本册入口练习。
+第 63、64 页保留原有附加疑问句练习。新题先核对时间和主语，再判断发言人是在征求认同，还是要核实票数。[九年级课堂追问](../../handoff/R720/nine.md)还提供第六单元感受、计划和回信等练习。
 
 ## 单元词汇、专名和 A–Z 索引
 

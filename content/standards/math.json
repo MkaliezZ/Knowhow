@@ -20327,7 +20327,8 @@
         "math.survey-proportional-allocation-and-random-selection-within-groups",
         "math.bnu-seven-upper-f-full-count",
         "math.bnu-seven-upper-f-cost",
-        "math.survey-missing-person"
+        "math.survey-missing-person",
+        "math.audit-equal-draw-chances-when-list-rows-repeat-a-person"
       ],
       "questions": [
         "math.choose-census-or-sample-by-cost-risk-and-purpose.q2",
@@ -20362,7 +20363,9 @@
         "math.mark-remix-resample-estimate-closed-population-count.q3",
         "math.survey-proportional-allocation-and-random-selection-within-groups.q1",
         "math.survey-proportional-allocation-and-random-selection-within-groups.q3",
-        "math.survey-response-interval-options-no-overlap-no-gaps.q1"
+        "math.survey-response-interval-options-no-overlap-no-gaps.q1",
+        "math.audit-equal-draw-chances-when-list-rows-repeat-a-person.q1",
+        "math.audit-equal-draw-chances-when-list-rows-repeat-a-person.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -20396,7 +20399,9 @@
         "math.detect-identifier-collisions-before-combining-anonymous-class-measurements",
         "math.bnu-eight-upper-team-centres",
         "math.bnu-eight-upper-software-range",
-        "math.distinguish-a-shared-peak-day-from-household-maxima"
+        "math.distinguish-a-shared-peak-day-from-household-maxima",
+        "math.test-if-two-separate-counts-determine-a-joint-category",
+        "math.distinguish-shooter-share-from-share-of-baskets"
       ],
       "questions": [
         "math.survey-neutral-question-and-specified-reference-window.q1",
@@ -20465,7 +20470,11 @@
         "math.keep-distinct-data-views-when-summary-input-has-blanks-or-duplicates.q3",
         "math.normalize-repeat-attempts-to-a-common-observation-rule.q3",
         "math.distinguish-a-shared-peak-day-from-household-maxima.q1",
-        "math.distinguish-a-shared-peak-day-from-household-maxima.q2"
+        "math.distinguish-a-shared-peak-day-from-household-maxima.q2",
+        "math.test-if-two-separate-counts-determine-a-joint-category.q1",
+        "math.test-if-two-separate-counts-determine-a-joint-category.q2",
+        "math.distinguish-shooter-share-from-share-of-baskets.q1",
+        "math.distinguish-shooter-share-from-share-of-baskets.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -20489,7 +20498,10 @@
         "math.bnu-seven-upper-f-rounding",
         "math.bnu-seven-upper-f-sector-split",
         "math.bnu-seven-upper-f-slice-total",
-        "math.detect-a-total-row-counted-as-a-pie-sector"
+        "math.detect-a-total-row-counted-as-a-pie-sector",
+        "math.locate-pie-boundaries-from-a-shared-starting-ray",
+        "math.compute-pie-angles-before-rounding-a-percent-label",
+        "math.choose-data-series-direction-for-grouped-survey-bars"
       ],
       "questions": [
         "math.recover-total-and-missing-category-from-linked-charts.q1",
@@ -20530,7 +20542,13 @@
         "math.bnu-seven-upper-f-slice-total.r350-p194-transfer",
         "math.audit-bar-chart-visual-proportion-and-display-context.q1",
         "math.detect-a-total-row-counted-as-a-pie-sector.q1",
-        "math.detect-a-total-row-counted-as-a-pie-sector.q2"
+        "math.detect-a-total-row-counted-as-a-pie-sector.q2",
+        "math.locate-pie-boundaries-from-a-shared-starting-ray.q1",
+        "math.locate-pie-boundaries-from-a-shared-starting-ray.q2",
+        "math.compute-pie-angles-before-rounding-a-percent-label.q1",
+        "math.compute-pie-angles-before-rounding-a-percent-label.q2",
+        "math.choose-data-series-direction-for-grouped-survey-bars.q1",
+        "math.choose-data-series-direction-for-grouped-survey-bars.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -20840,7 +20858,8 @@
         "math.bnu-seven-upper-f-two-charts",
         "math.bnu-seven-upper-f-boundary",
         "math.bnu-seven-upper-f-hist-tail",
-        "math.locate-a-new-modal-interval-after-pairwise-bin-merges"
+        "math.locate-a-new-modal-interval-after-pairwise-bin-merges",
+        "math.regroup-histogram-columns-to-draw-service-category-sectors"
       ],
       "questions": [
         "math.build-binned-frequency-table-and-reconcile-row-counts.q1",
@@ -20904,7 +20923,9 @@
         "math.find-aggregate-publication-details-that-can-expose-single-records.q1",
         "math.find-aggregate-publication-details-that-can-expose-single-records.q3",
         "math.locate-a-new-modal-interval-after-pairwise-bin-merges.q1",
-        "math.locate-a-new-modal-interval-after-pairwise-bin-merges.q2"
+        "math.locate-a-new-modal-interval-after-pairwise-bin-merges.q2",
+        "math.regroup-histogram-columns-to-draw-service-category-sectors.q1",
+        "math.regroup-histogram-columns-to-draw-service-category-sectors.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -21078,7 +21099,8 @@
         "math.bnu-eight-upper-round-recovery",
         "math.bnu-eight-upper-sales-dispersion",
         "math.bnu-eight-upper-summer-window",
-        "math.separate-a-fixed-reference-threshold-from-a-sample-quantile"
+        "math.separate-a-fixed-reference-threshold-from-a-sample-quantile",
+        "math.recover-a-subcategory-from-two-levels-of-sales-charts"
       ],
       "questions": [
         "math.group-location-observations-only-with-a-comparable-time-window.q1",
@@ -21130,7 +21152,9 @@
         "math.compare-a-live-data-summary-with-a-fixed-snapshot-cutoff.q3",
         "math.read-a-paired-scatterplot-when-lower-time-means-faster.q1",
         "math.separate-a-fixed-reference-threshold-from-a-sample-quantile.q1",
-        "math.separate-a-fixed-reference-threshold-from-a-sample-quantile.q3"
+        "math.separate-a-fixed-reference-threshold-from-a-sample-quantile.q3",
+        "math.recover-a-subcategory-from-two-levels-of-sales-charts.q1",
+        "math.recover-a-subcategory-from-two-levels-of-sales-charts.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",

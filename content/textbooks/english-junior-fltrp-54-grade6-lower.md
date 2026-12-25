@@ -4,7 +4,7 @@ Unit 2 第 18 页是单元导入。查找器材问题时先读第 20 页的问�
 
 本册由程晓堂主编，教育科学出版社与外语教学与研究出版社 2025 年 1 月出版，2026 年 1 月重印，ISBN 978-7-5191-4269-8。五个教学单元在印刷第 2–81 页，总复习在第 82–87 页。主来源的图号为印刷页加六。第 50、63、77 页的重印本单页暂不可读，教材栏目按平台同名早期文件的同印刷页定位，并用重印本范围与顺序核对栏目。 [重印本平台入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=99cfbf74-fae2-cbd7-a2fb-5939f99646d5&catalogType=tchMaterial&subCatalog=tchMaterial) · [书目页与 ISBN](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/2.jpg) · [范围与顺序上](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/6.jpg) · [范围与顺序下](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/7.jpg) · [早期平台文件](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=befa8908-a56e-4e2e-9fc7-7e69e6f50ea3&catalogType=tchMaterial&subCatalog=tchMaterial)
 
-选择「初中」「六年级」「外研版初中英语（五四学制·新教材）」「六年级下册」及对应栏目，可筛选 107 处入口。各入口都提供基础题与迁移题，关联 41 个知识点、110 道原创诊断题与 26 段原创配音。教材范围另含资源页、课文注释、单元词表、专名、A–Z 词表和语音附录。书后逐项词汇另有 746 个入口，合计关联 795 道唯一诊断题。 [录音来源及脚本](../audio/AUDIO-SOURCES.md#外研版五四学制六年级英语下册诊断音频)
+选择「初中」「六年级」「外研版初中英语（五四学制·新教材）」「六年级下册」及对应栏目。下表选列 112 处入口。按本册全部登记统计，除逐项词汇外的 185 处入口关联 106 个知识点、240 道原创诊断题与 26 段原创配音，涵盖正文、复习、资源页、课文注释及语音附录等。书后逐项词汇另有 746 处入口。全册合计 931 处入口，去重后关联 169 个知识点、1,035 道诊断题。 [录音来源及脚本](../audio/AUDIO-SOURCES.md#外研版五四学制六年级英语下册诊断音频)
 
 ## Unit 1 What’s your style?
 
@@ -75,6 +75,8 @@ Unit 2 第 18 页是单元导入。查找器材问题时先读第 20 页的问�
 
 ## Unit 4 Lost and found
 
+[本单元五组文字练习、答案及课堂追问](../../handoff/R720/six.md)可在没有配套录音时使用。第 56 页活动 3 第 4 条的数量需要听访谈核实，Knowhow 的原创配音采用了其他情境。
+
 | 栏目 | 使用的知识点 | 印刷页 |
 | --- | --- | --- |
 | 单元导入 · 观察失物并说明寻找办法 | 写清英语失物记录中的辨认线索和最后所见 | [第 50 页，平台早期文件](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b9217f1-0aeb-4498-afb1-679fbd8d98f7.t/zh-CN/1752335342799/transcode/image/55.jpg) |
@@ -83,14 +85,19 @@ Unit 2 第 18 页是单元导入。查找器材问题时先读第 20 页的问�
 | Read to learn · 区分可见遗迹和复原想象 | 在博物馆英文展签中区分原件、复制件和示意模型 | [第 53 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/59.jpg) |
 | Language in action 1 · 过去时一般疑问句 | 在英语过去时问答中按 did 的位置选动词形式 | [第 54 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/60.jpg) |
 | Language in action 1 · 按已知动作提问与短答 | 在英语过去时问答中按 did 的位置选动词形式 | [第 55 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/61.jpg) |
+| Language in action 1 · 活动 3 三星堆对话 | 用 discover 说发现的动作，用 discovery 指这次发现 | [第 55 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/61.jpg) |
 | Listen up · 听访谈中的发现与日期 | 在英语口述访谈中记录来源并核对使用许可（可播放录音） | [第 56 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/62.jpg) |
+| Listen up · 活动 3 第 4 条的数量条件 | 核对英语记录中找到的总数和挖出的件数 | [第 56 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/62.jpg) |
 | Pronunciation · can 在请求与肯定短答中的读法 | 听辨 can 在英语问句和短答中的轻重读法（可播放录音） | [第 56 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/62.jpg) |
 | Language in action 2 · 用疑问词询问过去的信息 | 在英语过去时问答中按 did 的位置选动词形式 | [第 57 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/63.jpg) |
+| Language in action 2 · 活动 2 第 3 小题的访谈角色 | 从场景辨认 host 指节目主持人还是待客的主人 | [第 57 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/63.jpg) |
 | Language in action 2 · 用过去时追问缺少的细节 | 在英语过去时问答中按 did 的位置选动词形式 | [第 58 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/64.jpg) |
+| Language in action 2 · 活动 3 和 4 的价格问答 | 用 cost 询问和报告过去买东西的价钱 | [第 58 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/64.jpg) |
 | Speak out · 失物问答及物品特征 | 写清英语失物记录中的辨认线索和最后所见 | [第 59 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/65.jpg) |
 | Write now · 从故事找关键事情 | 按英语小故事中的新线索更新物品所在位置 | [第 60 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/66.jpg) |
 | Write now · 用时间和动作排出故事顺序 | 按英语小故事中的新线索更新物品所在位置 | [第 61 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/67.jpg) |
 | Project · 访谈中分开原话与待核内容 | 在英语口述访谈中记录来源并核对使用许可（可播放录音） | [第 62 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/68.jpg) |
+| Project · 采访建议分类 | 按英语提示把采访任务分到访前、访中和访后 | [第 62 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/68.jpg) |
 | Project · 选择访谈问法并登记使用许可 | 根据英语职业访谈的回答提出具体开放式追问、在英语口述访谈中记录来源并核对使用许可 | [第 63 页，平台早期文件](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3b9217f1-0aeb-4498-afb1-679fbd8d98f7.t/zh-CN/1752335342799/transcode/image/68.jpg) |
 | Wrap up · 地点表达及过去时问句复习 | 在英语校园图中随观察位置核对方位参照、在英语过去时问答中按 did 的位置选动词形式 | [第 64 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/70.jpg) |
 | Learn to learn · 根据同伴意见补齐叙事 | 按英语小故事中的新线索更新物品所在位置 | [第 65 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/99cfbf74-fae2-cbd7-a2fb-5939f99646d5.t/zh-CN/1772117953626/transcode/image/71.jpg) |
@@ -165,4 +172,4 @@ Unit 2 第 18 页是单元导入。查找器材问题时先读第 20 页的问�
 | 专名 | 114–116 | 56 | `词项 · Swiss Alps` 区分山地区域和国家 |
 | A–Z | 117–127 | 345 | `字母表 · trainer` 核对商店场景中的运动鞋 |
 
-本批使用 424 道新编题与 371 道已有题，合计 795 道唯一诊断题。本册在正文介绍常见动词过去式用法，书后第 104–127 页收录词表、专名和索引，第 128–132 页为语音指南。词表的原页与定位覆盖 2026 年重印本。 [附录逐项原页索引](english-junior-fltrp-54-grade6-lower-vocabulary.json)
+附录首批使用 424 道新编题与 371 道已有题。[R718 词表练习](../../handoff/R718/words.md)调整部分词项的题组后，附录仍关联 795 道不同的诊断题。本册在正文介绍常见动词过去式用法，书后第 104–127 页收录词表、专名和索引，第 128–132 页为语音指南。词表的原页与定位覆盖 2026 年重印本。 [附录逐项原页索引](english-junior-fltrp-54-grade6-lower-vocabulary.json)

@@ -279611,6 +279611,246 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person",
+      "title": "逐人核对抽签名单中每个人获得的机会",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第7章 数据的收集、整理与描述",
+      "section": "7.1 数据的收集",
+      "goal": "能发现抽签表中同一人占了多行造成的机会差异，并按同一人的唯一编号整理抽取名单。",
+      "explanation": "把名单上的每一行看成一张签。即使每张签被抽到的机会相同，一个人若占了两张签，另一个人只有一张，抽一张时前者被选中的机会就是后者的两倍。调查对象是人时，应先按唯一编号检查重复和遗漏，保留同名的不同人。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第7章 数据的收集、整理与描述",
+          "chapter": "7.1 数据的收集 · 第5页 · 思考与交流 · 一人多行对抽签的影响",
+          "location": "印刷第 5 页（国家平台第 12 图）。原页讨论全校学生阅读名著的调查方式，并提出从全校学籍号中随机抽取。选练把报名表与学生名单作比较，只抽一人。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=67602aeb-e6d9-40ee-a3c6-428ef2818da2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67602aeb-e6d9-40ee-a3c6-428ef2818da2.t/zh-CN/1772437538289/transcode/image/12.jpg",
+          "diagnostic_questions": [
+            "math.audit-equal-draw-chances-when-list-rows-repeat-a-person.q1",
+            "math.audit-equal-draw-chances-when-list-rows-repeat-a-person.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.test-if-two-separate-counts-determine-a-joint-category",
+      "title": "检验两份分类汇总能否确定同时符合两项的数量",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第7章 数据的收集、整理与描述",
+      "section": "7.2 数据的整理",
+      "goal": "能用两种都符合汇总数的分配说明，仅有两项分类的各自总数时，可能无法确定两项同时成立的个数。",
+      "explanation": "同一批物品可以按尺码分，也可以按颜色分。若两张表各只保留一项特征的合计，就可能丢失哪种颜色对应哪种尺码的信息。试排两种方案，保持各行与各列的合计不变。若目标格的数量变了，它就不能由已知合计唯一确定。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第7章 数据的收集、整理与描述",
+          "chapter": "7.2 数据的整理 · 第7页 · 思考与交流 · 商品的尺码和颜色",
+          "location": "印刷第 7 页（国家平台第 14 图）。原页按尺码划记运动鞋销量，并追问还可按哪些特征整理。选练分别按尺码和颜色统计，核对两种信息是否仍然配对。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=67602aeb-e6d9-40ee-a3c6-428ef2818da2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67602aeb-e6d9-40ee-a3c6-428ef2818da2.t/zh-CN/1772437538289/transcode/image/14.jpg",
+          "diagnostic_questions": [
+            "math.test-if-two-separate-counts-determine-a-joint-category.q1",
+            "math.test-if-two-separate-counts-determine-a-joint-category.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.locate-pie-boundaries-from-a-shared-starting-ray",
+      "title": "从同一条起始半径标出各扇形的分界线",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第7章 数据的收集、整理与描述",
+      "section": "7.3 数据的描述",
+      "goal": "能区分单个扇形的圆心角与从统一起始半径量到分界线的累计转角。",
+      "explanation": "从一条固定半径开始，依次沿同一方向画各类扇形。一类的圆心角只对应这一类的份额。从最初的起始半径量到某类的终边，要合计此前各类和这一类的份额，再乘 360°。顺序变化时，原来的终边位置可能改变。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第7章 数据的收集、整理与描述",
+          "chapter": "7.3 数据的描述 · 第11页 · 图 7.3-2 · 扇形的作图次序",
+          "location": "印刷第 11 页（国家平台第 18 图）。原页根据特长调查的百分比逐项求圆心角，按类别画扇形并标注。选练指定同一条起始半径和转动方向，定位连续两类的终边。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=67602aeb-e6d9-40ee-a3c6-428ef2818da2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67602aeb-e6d9-40ee-a3c6-428ef2818da2.t/zh-CN/1772437538289/transcode/image/18.jpg",
+          "diagnostic_questions": [
+            "math.locate-pie-boundaries-from-a-shared-starting-ray.q1",
+            "math.locate-pie-boundaries-from-a-shared-starting-ray.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compute-pie-angles-before-rounding-a-percent-label",
+      "title": "从原始数量分别求扇形图的百分比标签和圆心角",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第7章 数据的收集、整理与描述",
+      "section": "7.3 数据的描述",
+      "goal": "能按题目要求分别求百分比和圆心角，避免用已经四舍五入的标签继续计算而改变角度的取整结果。",
+      "explanation": "设一类的原始数量与总量的比为该类份额。标注百分比和绘制圆心角时都从这个原始比值出发，分别按所需精度取近似值。先把百分比取近似值再乘 360°，结果可能跨过取整的分界。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第7章 数据的收集、整理与描述",
+          "chapter": "7.3 数据的描述 · 第12页 · 例 1 · 两种精度分别取近似值",
+          "location": "印刷第 12 页（国家平台第 19 图）。原页按地类原始面积制作扇形统计图，百分比精确到 0.1%，圆心角精确到 1°。选练用小样本对照两种计算次序。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=67602aeb-e6d9-40ee-a3c6-428ef2818da2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67602aeb-e6d9-40ee-a3c6-428ef2818da2.t/zh-CN/1772437538289/transcode/image/19.jpg",
+          "diagnostic_questions": [
+            "math.compute-pie-angles-before-rounding-a-percent-label.q1",
+            "math.compute-pie-angles-before-rounding-a-percent-label.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.distinguish-shooter-share-from-share-of-baskets",
+      "title": "从命中次数统计图分别求人数占比和进球数占比",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第7章 数据的收集、整理与描述",
+      "section": "7.3 数据的描述",
+      "goal": "能区分按命中次数分组的条形图中的人数和进球总数，选对所求占比的分子、分母。",
+      "explanation": "横轴标每人命中几次，纵轴标有几人取得这一成绩。一根柱子的高度表示人数，把每人命中次数乘以人数才得到这组进球总数。要比较一组人占参赛人数的份额，就合计人数。要比较他们投进的球占全部进球的份额，就合计进球数。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第7章 数据的收集、整理与描述",
+          "chapter": "7.3 数据的描述 · 第19页 · 习题 7.3 第 1 题 · 投篮命中次数统计图",
+          "location": "印刷第 19 页（国家平台第 26 图）。原页按每名学生的命中次数绘制条形图，要求统计参赛人数和达到指定成绩的人数占比。选练再把统计对象换成进球数。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=67602aeb-e6d9-40ee-a3c6-428ef2818da2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67602aeb-e6d9-40ee-a3c6-428ef2818da2.t/zh-CN/1772437538289/transcode/image/26.jpg",
+          "diagnostic_questions": [
+            "math.distinguish-shooter-share-from-share-of-baskets.q1",
+            "math.distinguish-shooter-share-from-share-of-baskets.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.recover-a-subcategory-from-two-levels-of-sales-charts",
+      "title": "联读总额表和两层占比图求分区销售额",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第7章 数据的收集、整理与描述",
+      "section": "7.3 数据的描述",
+      "goal": "能指出两张占比图各自的整体，把部门占比和部门内分区占比依次用于同一个月份的销售额。",
+      "explanation": "一张图说部门占全店多少，另一张图说某区占该部门多少。先按月份从表里找到全店销售额，乘第一个比例得到部门销售额。再以部门销售额为整体乘第二个比例，才能得到分区销售额。每次换月都要核对总额和两个比例。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第7章 数据的收集、整理与描述",
+          "chapter": "7.3 数据的描述 · 第20页 · 习题 7.3 第 4 题 · 月总额、部门占比和分区占比",
+          "location": "印刷第 20 页（国家平台第 27 图）。原页给出各月总销售额、服装部占全店的比例及某月各区占服装部的比例，要求由图表还原销售额。选练比较两个月的同一区域。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=67602aeb-e6d9-40ee-a3c6-428ef2818da2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67602aeb-e6d9-40ee-a3c6-428ef2818da2.t/zh-CN/1772437538289/transcode/image/27.jpg",
+          "diagnostic_questions": [
+            "math.recover-a-subcategory-from-two-levels-of-sales-charts.q1",
+            "math.recover-a-subcategory-from-two-levels-of-sales-charts.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.regroup-histogram-columns-to-draw-service-category-sectors",
+      "title": "按分档规则合并直方图的柱子并画出对应扇形",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第7章 数据的收集、整理与描述",
+      "section": "7.3 数据的描述",
+      "goal": "能按给定时长界线重新合并频数直方图中的相邻组，并由合并后的人数求扇形圆心角。",
+      "explanation": "在等组距的频数直方图上先标出新档次的起止时刻。界线落在原有组界上时，合计这一档覆盖的各柱频数，再除以总人数、乘 360°。重新分档时按跨过的整柱转移人数，总人数保持不变。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第7章 数据的收集、整理与描述",
+          "chapter": "7.3 数据的描述 · 第21页 · 习题 7.3 第 6 题 · 等待时长改分服务档次",
+          "location": "印刷第 21 页（国家平台第 28 图）。原页从银行等候时间的频数直方图读人数，按给定时长分档并改画扇形统计图。选练给出等组距柱高，再改变一条分档界线。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=67602aeb-e6d9-40ee-a3c6-428ef2818da2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67602aeb-e6d9-40ee-a3c6-428ef2818da2.t/zh-CN/1772437538289/transcode/image/28.jpg",
+          "diagnostic_questions": [
+            "math.regroup-histogram-columns-to-draw-service-category-sectors.q1",
+            "math.regroup-histogram-columns-to-draw-service-category-sectors.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.choose-data-series-direction-for-grouped-survey-bars",
+      "title": "按比较任务确定分组条形图的横轴类别和图例系列",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "unit": "第7章 数据的收集、整理与描述",
+      "section": "7.3 数据的描述",
+      "goal": "能根据比较任务判断哪些表头应当用作横轴类别，哪些应当用作图例，并在交换行列后核对同一格数据。",
+      "explanation": "把横轴上的一个类别想成一簇柱子，把同一簇中的不同颜色看成图例中的不同系列。若希望逐项比较两个班，可让项目名排在横轴、班名列在图例。若改成每班一簇，就互换两类名称在图中的位置。换的是组织方式，同一班同一项目对应的人数不变。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第7章 数据的收集、整理与描述",
+          "chapter": "7.3 数据的描述 · 第22页 · 信息技术应用 · 由同一张表生成分组条形图",
+          "location": "印刷第 22 页（国家平台第 29 图）。原页用电子表格将冰雪运动喜爱程度的分组人数绘成统计图，图 7.3-10 以喜爱程度分组并列出不同系列。选练改换比较目标，追踪表中的一格。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=67602aeb-e6d9-40ee-a3c6-428ef2818da2&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67602aeb-e6d9-40ee-a3c6-428ef2818da2.t/zh-CN/1772437538289/transcode/image/29.jpg",
+          "diagnostic_questions": [
+            "math.choose-data-series-direction-for-grouped-survey-bars.q1",
+            "math.choose-data-series-direction-for-grouped-survey-bars.q2"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -370093,6 +370333,114 @@
       "unlocks": "math.bnu-seven-upper-powersign",
       "strength": "helpful",
       "reason": "以初始转向为正，每经过一处啮合就反向一次。比较五次和六次反向后与初始方向的关系，解释负数奇次幂和偶次幂的符号。"
+    },
+    {
+      "prerequisite": "math.simple-random-sample-draw-distinct-ids-from-full-frame",
+      "unlocks": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person",
+      "strength": "helpful",
+      "reason": "先从学生全名单给每人一个编号，再检查活动登记中的每一行是否恰好对应一个不同的学生。"
+    },
+    {
+      "prerequisite": "it.distinguish-an-account-identifier-from-a-display-name",
+      "unlocks": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person",
+      "strength": "helpful",
+      "reason": "同一个学号可能出现在两个活动中，同一个姓名也可能对应两个学号。按标识合并记录才能既消除重复又保留同名者。"
+    },
+    {
+      "prerequisite": "math.frequency-table-category",
+      "unlocks": "math.test-if-two-separate-counts-determine-a-joint-category",
+      "strength": "helpful",
+      "reason": "每双鞋按尺码只记一次，按颜色也只记一次。两张表各自的合计都对，仍要查有没有保留同一双鞋的两项特征。"
+    },
+    {
+      "prerequisite": "chinese.information-table-summary",
+      "unlocks": "math.test-if-two-separate-counts-determine-a-joint-category",
+      "strength": "helpful",
+      "reason": "转述进货表时把“蓝鞋有几双”和“大码鞋有几双”分别说明，核对原表是否还支持“大码蓝鞋有几双”。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-slice",
+      "unlocks": "math.locate-pie-boundaries-from-a-shared-starting-ray",
+      "strength": "helpful",
+      "reason": "先把一类的份额换成圆心角，再按作图顺序把已画过的各个圆心角相加，找出从起始半径量到的位置。"
+    },
+    {
+      "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+      "unlocks": "math.locate-pie-boundaries-from-a-shared-starting-ray",
+      "strength": "helpful",
+      "reason": "写给同伴的作图指令要交代从哪条半径起量、顺时针还是逆时针。只报一个角度，可能把分界线画到另一边。"
+    },
+    {
+      "prerequisite": "math.pie-chart-rounded-labels-sum-and-precision",
+      "unlocks": "math.compute-pie-angles-before-rounding-a-percent-label",
+      "strength": "helpful",
+      "reason": "先识别图上的百分比已经取了近似值。再回到原始计数，分别按百分比和角度要求取近似值。"
+    },
+    {
+      "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+      "unlocks": "math.compute-pie-angles-before-rounding-a-percent-label",
+      "strength": "helpful",
+      "reason": "图注中保留“约占”可以提醒读者，印在扇形上的一位小数百分比可能与原始份额不同，重算角度应查原表。"
+    },
+    {
+      "prerequisite": "math.sports-success-rate-compare-different-attempts",
+      "unlocks": "math.distinguish-shooter-share-from-share-of-baskets",
+      "strength": "helpful",
+      "reason": "先区分尝试次数和命中次数，再看每个命中次数对应几个人，避免把全部出手数当作全部进球数。"
+    },
+    {
+      "prerequisite": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "unlocks": "math.distinguish-shooter-share-from-share-of-baskets",
+      "strength": "helpful",
+      "reason": "读英文训练简报时分别圈出人数、每人投篮次数和命中次数。解释进球贡献时要合计各组的命中数。"
+    },
+    {
+      "prerequisite": "math.percent-original-price",
+      "unlocks": "math.recover-a-subcategory-from-two-levels-of-sales-charts",
+      "strength": "helpful",
+      "reason": "每读到一个百分数先圈出它对应的整体。第二次计算要用第一次求出的部门销售额，不能再用全店销售额。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-leaflet-facts",
+      "unlocks": "math.recover-a-subcategory-from-two-levels-of-sales-charts",
+      "strength": "helpful",
+      "reason": "读英文资料里的多层比例时，给每项比例补写“占谁的”。将同样的标记用在全店、部门和分区的数据旁。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-f-bin-sum",
+      "unlocks": "math.regroup-histogram-columns-to-draw-service-category-sectors",
+      "strength": "helpful",
+      "reason": "先把同一档包含的相邻几组频数相加，再让合计人数对应同一块扇形。新档占了几根柱子不能直接当作人数占比。"
+    },
+    {
+      "prerequisite": "it.map-a-measured-range-to-output-levels",
+      "unlocks": "math.regroup-histogram-columns-to-draw-service-category-sectors",
+      "strength": "helpful",
+      "reason": "将等待时长按规则分档时，先写清等于界线值的记录送入哪一档，再检查图上每根柱子是否恰好归入一档。"
+    },
+    {
+      "prerequisite": "math.multiple-bar-chart-legend-group-compare",
+      "unlocks": "math.choose-data-series-direction-for-grouped-survey-bars",
+      "strength": "helpful",
+      "reason": "读图时先从横轴找柱簇，再凭图例找柱子。制图时可以反过来，先确定希望并排比较的两组，再安排图例。"
+    },
+    {
+      "prerequisite": "english.fltrp-seven-lower-distinct-leisure-chart",
+      "unlocks": "math.choose-data-series-direction-for-grouped-survey-bars",
+      "strength": "helpful",
+      "reason": "报告英语休闲活动调查时先确定说的是哪一班、哪项活动，再去图上找相同的类别和图例，避免把另一个班的数据读进来。"
+    },
+    {
+      "prerequisite": "english.family-name-and-given-name-check-fields-and-order",
+      "unlocks": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person",
+      "reason": "核对中英文名册时先按姓名字段和学号确认身份，避免把同一个人的两种写法当成两次抽签机会。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.read-world-surface-share-and-keep-the-denominator",
+      "unlocks": "math.regroup-histogram-columns-to-draw-service-category-sectors",
+      "reason": "把各时间段合并后再说明占比，像读英文海陆比例一样先核对分母是否覆盖全体。",
+      "strength": "helpful"
     }
   ],
   "questions": [
@@ -882381,6 +882729,246 @@
       "correct": 0,
       "hint": "换菜时，星数和格数都要先减去原来那道菜的，再加上新菜的。",
       "feedback": "星数是 14−5＋3＝12，刚好够。格数是 7−2＋4＝9，比规定的 8 格多了 1 格，所以这份搭配不符合要求。"
+    },
+    {
+      "id": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person.q1",
+      "topic": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "调查社团成员的阅读习惯。小安报了两项活动，小禾只报了一项。每报一项就有一张写着本人学号的签，所有签混匀后等可能抽一张。小安被抽中的机会是小禾的几倍？",
+      "options": [
+        "1 倍",
+        "2 倍",
+        "3 倍"
+      ],
+      "correct": 1,
+      "hint": "数一数有几张签能抽到小安，又有几张能抽到小禾。",
+      "feedback": "小安有两张签，小禾有一张。每张签的机会相同，小安被抽中的机会是小禾的 2 倍。"
+    },
+    {
+      "id": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person.q2",
+      "topic": "math.audit-equal-draw-chances-when-list-rows-repeat-a-person",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "全体报名者的记录中，同一学号可能出现多行，也有两名同学姓名相同但学号不同。每人只有一个学号。怎样整理后等可能抽一行，才能让每个报名者机会相同？",
+      "options": [
+        "每个学号保留一行",
+        "每个姓名保留一行",
+        "保留全部报名记录"
+      ],
+      "correct": 0,
+      "hint": "一个学号和一个姓名，哪一个能唯一确定一个人？",
+      "feedback": "每个学号保留一行，重复报名者只占一行，同名的不同学生各占一行，每个人都有同样的机会。"
+    },
+    {
+      "id": "math.test-if-two-separate-counts-determine-a-joint-category.q1",
+      "topic": "math.test-if-two-separate-counts-determine-a-joint-category",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "一批鞋只分大码和小码，颜色只有蓝、白。要直接查出大码蓝鞋的双数，哪张表够用？",
+      "options": [
+        "只列两种尺码的总双数",
+        "只列两种颜色的总双数",
+        "每种尺码下再分蓝、白列出双数"
+      ],
+      "correct": 2,
+      "hint": "看同一格能否同时指定尺码和颜色。",
+      "feedback": "在按尺码分行、颜色分列的表里，找大码这一行与蓝色这一列的交叉格就能直接读出。"
+    },
+    {
+      "id": "math.test-if-two-separate-counts-determine-a-joint-category.q2",
+      "topic": "math.test-if-two-separate-counts-determine-a-joint-category",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "6 双鞋中大码 3 双、小码 3 双，蓝色 2 双、白色 4 双。小青说大码蓝鞋恰好 1 双。哪两种安排都符合总数，又能说明小青的结论不一定成立？",
+      "options": [
+        "蓝鞋都放大码，或都放小码，其余放白鞋",
+        "大码放 3 双蓝鞋，或小码放 3 双蓝鞋",
+        "大码和小码都各放 2 双蓝鞋"
+      ],
+      "correct": 0,
+      "hint": "先分配两双蓝鞋，再看四双白鞋能否填满余下的位置。",
+      "feedback": "两双蓝鞋都放大码时，大码蓝鞋有 2 双。都放小码时，大码蓝鞋有 0 双。两种安排的尺码总数与颜色总数都符合条件。"
+    },
+    {
+      "id": "math.locate-pie-boundaries-from-a-shared-starting-ray.q1",
+      "topic": "math.locate-pie-boundaries-from-a-shared-starting-ray",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "画扇形统计图，从向上的半径起顺时针依次画甲、乙、丙三类。甲占 20%，乙占 15%。从最初的半径顺时针量到乙的终边，应转多少度？",
+      "options": [
+        "54°",
+        "72°",
+        "126°"
+      ],
+      "correct": 2,
+      "hint": "走到乙的终边时，已经走过哪几类？",
+      "feedback": "走过甲、乙两类，共占 35%。从最初的半径量起应转 360°×35%＝126°。54°只是乙本身的圆心角。"
+    },
+    {
+      "id": "math.locate-pie-boundaries-from-a-shared-starting-ray.q2",
+      "topic": "math.locate-pie-boundaries-from-a-shared-starting-ray",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "从同一条固定半径起顺时针画扇形图。第一类占 25%，第二类画完时从最初的半径量起已转了 162°。第二类占总体的百分之几？",
+      "options": [
+        "20%",
+        "45%",
+        "70%"
+      ],
+      "correct": 0,
+      "hint": "先算前两类合起来占多少，再扣去第一类。",
+      "feedback": "162°÷360°＝45%，这是前两类的总占比。第二类占 45%−25%＝20%。"
+    },
+    {
+      "id": "math.compute-pie-angles-before-rounding-a-percent-label.q1",
+      "topic": "math.compute-pie-angles-before-rounding-a-percent-label",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "48 份选票中有 5 份选甲，标签写“约占 10.4%”。按原始票数计算，甲的圆心角四舍五入到整度是多少？",
+      "options": [
+        "37°",
+        "38°",
+        "36°"
+      ],
+      "correct": 1,
+      "hint": "先算每票对应多少度，再乘 5。",
+      "feedback": "360°÷48×5＝37.5°，四舍五入到整度为 38°。用近似标签 10.4% 会得到 37.44°，取整后少了 1°。"
+    },
+    {
+      "id": "math.compute-pie-angles-before-rounding-a-percent-label.q2",
+      "topic": "math.compute-pie-angles-before-rounding-a-percent-label",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "75 本书中有 8 本科普书。标签按四舍五入写成 10.7%。小禾用 360°×10.7% 算得 38.52°，取整为 39°。按原始本数算并四舍五入到整度，该怎样改？",
+      "options": [
+        "保留 39°，标签有一位小数就足够",
+        "改为 37°，两次取近似值就减去 2°",
+        "改为 38°，原始本数算得 38.4°"
+      ],
+      "correct": 2,
+      "hint": "比较 360°÷75×8 与用标签得到的角度。",
+      "feedback": "360°÷75×8＝38.4°，取整得 38°。标签把原来的份额略微调高了，角度因此越过 38.5°。"
+    },
+    {
+      "id": "math.distinguish-shooter-share-from-share-of-baskets.q1",
+      "topic": "math.distinguish-shooter-share-from-share-of-baskets",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "每人投篮 5 次，条形图横轴是每人命中次数，纵轴是人数。“命中 3 次”的柱高为 4 人。这组共投进多少球？",
+      "options": [
+        "7 球",
+        "12 球",
+        "20 球"
+      ],
+      "correct": 1,
+      "hint": "每个取得这项成绩的人都投进了 3 球。",
+      "feedback": "这组共 4 人，每人进 3 球，合计 3×4＝12 球。5×4 算出的是这组出手次数。"
+    },
+    {
+      "id": "math.distinguish-shooter-share-from-share-of-baskets.q2",
+      "topic": "math.distinguish-shooter-share-from-share-of-baskets",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "六人每人投篮 5 次。4 人各进 1 球，2 人各进 4 球。各进 4 球的两人投进的球，占六人全部进球的几分之几？",
+      "options": [
+        "1/3",
+        "4/15",
+        "2/3"
+      ],
+      "correct": 2,
+      "hint": "先把两组的进球数分别算出来。分母要用全部进球数。",
+      "feedback": "这两人共进 2×4＝8 球，其他四人共进 4 球。进球占比为 8÷（8＋4）＝2/3，人数占比才是 2÷6＝1/3。"
+    },
+    {
+      "id": "math.recover-a-subcategory-from-two-levels-of-sales-charts.q1",
+      "topic": "math.recover-a-subcategory-from-two-levels-of-sales-charts",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "某月书店销售额为 12 万元。读物部占全店的 40%，其中科普区占读物部的 25%。科普区该月销售额是多少万元？",
+      "options": [
+        "1.2 万元",
+        "3 万元",
+        "4.8 万元"
+      ],
+      "correct": 0,
+      "hint": "先求读物部的销售额。",
+      "feedback": "读物部销售额为 12×40%＝4.8 万元，科普区销售额为 4.8×25%＝1.2 万元。"
+    },
+    {
+      "id": "math.recover-a-subcategory-from-two-levels-of-sales-charts.q2",
+      "topic": "math.recover-a-subcategory-from-two-levels-of-sales-charts",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "商店上月销售额 10 万元，文具部占全店 40%，笔类占文具部 30%。本月全店销售额 15 万元，文具部占全店 30%，笔类占文具部 20%。笔类销售额怎样变化？",
+      "options": [
+        "增加 0.5 万元",
+        "减少 0.3 万元",
+        "减少 1 万元"
+      ],
+      "correct": 1,
+      "hint": "把每个月的总额和两项比例写在同一行，再逐行算。",
+      "feedback": "上月笔类销售额为 10×40%×30%＝1.2 万元，本月为 15×30%×20%＝0.9 万元，减少 0.3 万元。"
+    },
+    {
+      "id": "math.regroup-histogram-columns-to-draw-service-category-sectors.q1",
+      "topic": "math.regroup-histogram-columns-to-draw-service-category-sectors",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "借书等候时间按 0 到不足 5、5 到不足 10、10 到不足 15、15 到不足 20 分钟分组。频数直方图四根柱的高度依次是 6、10、16、8 人。等待不足 10 分钟的人在扇形图中应占多少度？",
+      "options": [
+        "90°",
+        "180°",
+        "144°"
+      ],
+      "correct": 2,
+      "hint": "不足 10 分钟对应前两根柱，用这两根的总人数除以全体人数。",
+      "feedback": "前两组共 6＋10＝16 人，全体共 40 人，圆心角是 360°×16÷40＝144°。"
+    },
+    {
+      "id": "math.regroup-histogram-columns-to-draw-service-category-sectors.q2",
+      "topic": "math.regroup-histogram-columns-to-draw-service-category-sectors",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "50 人的等候时间每 5 分钟分一组，组界上的人归入从该时刻开始的组。10 到不足 15 分钟的柱高为 8 人。“等候较短”从不足 10 分钟改为不足 15 分钟，扇形图中这一档的圆心角增大多少度？",
+      "options": [
+        "57.6°",
+        "8°",
+        "72°"
+      ],
+      "correct": 0,
+      "hint": "只看新转入这一档的人占全体的份额。",
+      "feedback": "新转入的 8 人占全体的 8/50，圆心角增加 360°×8÷50＝57.6°，原来不足 10 分钟的人仍在本档。"
+    },
+    {
+      "id": "math.choose-data-series-direction-for-grouped-survey-bars.q1",
+      "topic": "math.choose-data-series-direction-for-grouped-survey-bars",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "调查表每行是一个班，每列是一种课外活动，格中填报名人数。要让每种活动下都有甲班和乙班两根并排的柱，横轴类别和图例分别该用什么？",
+      "options": [
+        "横轴用班名，图例用活动名",
+        "横轴用活动名，图例用班名",
+        "横轴用活动名，图例用报名人数"
+      ],
+      "correct": 1,
+      "hint": "一簇柱子应当对应一种活动，颜色用来区分什么？",
+      "feedback": "横轴列活动名，每项活动下并排放两根柱，用图例颜色区分甲、乙两班。报名人数决定柱高。"
+    },
+    {
+      "id": "math.choose-data-series-direction-for-grouped-survey-bars.q2",
+      "topic": "math.choose-data-series-direction-for-grouped-survey-bars",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "原图横轴为阅读、绘画、运动，图例是甲班、乙班。阅读这一簇中乙班的柱高为 18 人。把图改成每班一簇、三种活动并排后，这个 18 应出现在哪里？",
+      "options": [
+        "甲班这一簇的阅读柱",
+        "乙班这一簇的运动柱",
+        "乙班这一簇的阅读柱"
+      ],
+      "correct": 2,
+      "hint": "把班名和活动名写成一对。交换行列时这两个标签都不能丢。",
+      "feedback": "18 对应乙班和阅读。交换后应找到乙班这一簇，再按阅读的图例找柱，高度仍为 18 人。"
     }
   ]
 }

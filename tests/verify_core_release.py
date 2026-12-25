@@ -321,7 +321,10 @@ def verify_placements(graph, pages, total, shanghai, changes=()):
     require(counts == {(True, True): 20914 + added, (True, False): 1292,
                        (False, True): 11, (False, False): 28}, 'five-four page and image fields')
     branches = set()
+    local_peers = {(p['topic'], branch): p[field] for p in revised
+                   for field, branch in (('five_four_same', '同科'), ('five_four_cross', '跨科')) if field in p}
     for r in rows(graph, 'steps'):
+        require(r[11] in placements, f'No five-four source for {r[4]} → {r[7]} ({r[2]})')
         start, source = placements[r[0]], placements[r[11]]
         require(r[1] == start[4] and int(r[12]) <= int(r[1]), r[0])
         require(r[7] == source[9] and r[17:19] == source[12:14], r[0])
@@ -329,10 +332,13 @@ def verify_placements(graph, pages, total, shanghai, changes=()):
             require(r[0] == r[11], r[0])
         if r[2] == '同科':
             require(r[8] == start[1] and r[7] != start[9], r[0])
+        if r[3] == '1' and (start[9], r[2]) in local_peers:
+            require(r[7] == local_peers.pop((start[9], r[2])), r[0])
         if r[2] != '跨科' or r[8] != start[1]:
             branches.add((r[0], r[2]))
     require(branches == {(code, branch) for code in placements
                          for branch in ('起点', '同科', '跨科')}, 'incomplete routes')
+    require(not local_peers, 'missing five-four peer')
     require(not any(rows(graph, 'general-review')), 'fallback')
 
 
@@ -360,7 +366,7 @@ def review_edges(graph, pages):
     return edges
 
 
-def verify_sources(graph, pages, grade_pages, reviewed=()):
+def verify_sources(graph, pages, grade_pages, reviewed=(), new_pages=()):
     all_pages = pages + list(reviewed)
     expected = {(q, p['reference'], p['name'], p['unit'], p['chapter']): p
                 for p in all_pages for q in p['questions']}
@@ -398,9 +404,24 @@ def verify_sources(graph, pages, grade_pages, reviewed=()):
     require(seen == expected.keys() and not corrections, 'missing practice sources')
     require(not grade_pages, f'Unmatched grade pages: {list(grade_pages)[:2]}')
     keys = {p['topic'] for p in all_pages}
-    edges = {(a, b) for a, b, *_, reason in table(graph, 'relations') if (a in keys or b in keys) and reason.strip()}
-    if reviewed:
-        edges.update(review_edges(graph, reviewed))
+    edges = set()
+    new_keys = {p['topic'] for p in new_pages}
+    published = Counter()
+    for a, b, *_, reason in table(graph, 'relations'):
+        if (a in keys or b in keys) and reason.strip():
+            edges.add((a, b))
+        if a in new_keys or b in new_keys:
+            published[a, b, reason] += 1
+    if new_keys:
+        declared = Counter((e['prerequisite'], e['unlocks'], e['reason'])
+                           for e in read(HANDOFF / 'R720/links.json')
+                           if not e['prerequisite'].startswith('it.'))
+        counts = {p['topic']: 2 + ('five_four_same' in p) + ('five_four_cross' in p) for p in new_pages}
+        require(published == declared and len(published) == 57
+                and Counter(b for a, b, _ in published) == counts,
+                'R720 same-subject and cross-subject links')
+    if reviewed or new_pages:
+        edges.update(review_edges(graph, [*reviewed, *new_pages]))
     sections = {(r[0], r[4]): (r[1], r[2]) for r in table(graph, 'outcomes') if r[4] in keys}
     evidence = {(topic, q, *sections[uid, topic]) for uid, topic, q, _ in table(graph, 'outcome-questions')
                 if topic in keys}
@@ -649,16 +670,36 @@ def verify_grade_changes(previous, routes, grades, previous_grades):
 def textbook_sources(p):
     """Expand publication aliases and check print-page to platform-image offsets."""
     names = p['editions'] if 'editions' in p else [p['edition']]
-    book = p['reference'].split('/assets/')[1].split('.t/')[0]
     math = p['subject'] == '数学'
-    if math:
-        offset = 7 if '五四' in names[0] else 5
+    publication = (names[0], p['volume'])
+    if publication == ('人教版初中英语（新教材）', '九年级下册'):
+        # These three pages were checked against a public reprint, not platform images.
+        url = urlsplit(p['reference'])
+        require(url.scheme == 'https' and url.hostname in ('q7.itc.cn', 'q2.itc.cn', 'q0.itc.cn')
+                and url.path.startswith('/q_70/images01/20261020/') and url.path.endswith('.jpeg')
+                and p['printed'] in (15, 27, 82), p['topic'])
+        reader = 'https://www.sohu.com/a/1090222739_122740674'
+        leaf = None
     else:
-        offset = {'六年级下册': 7, '六年级上册': 9, '八年级上册': 1}[p['volume']]
-    leaf = p['printed'] + offset
-    require(p['reference'].endswith(f'/image/{leaf}.jpg'), p['topic'])
-    reader = ('https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId='
-              + book + '&catalogType=tchMaterial&subCatalog=' + ('dzjc' if math else 'tchMaterial'))
+        book = p['reference'].split('/assets/')[1].split('.t/')[0]
+        offsets = {
+            ('青岛版（平台教材）', '七年级下册'): 7,
+            ('人教版初中英语（新教材）', '九年级上册'): 9,
+            ('外研版初中英语（五四学制·新教材）', '六年级下册'): 6,
+            ('外研版初中英语（五四学制·新教材）', '九年级全一册'): 6,
+            ('沪教版初中英语（五四学制·新教材）', '九年级上册'): 7,
+        }
+        if publication in offsets:
+            offset = offsets[publication]
+        elif math:
+            offset = 7 if '五四' in names[0] else 5
+        else:
+            offset = {'六年级下册': 7, '六年级上册': 9, '八年级上册': 1}[p['volume']]
+        leaf = p['printed'] + offset
+        require(p['reference'].endswith(f'/image/{leaf}.jpg'), p['topic'])
+        subcatalog = 'dzjc' if math or names[0] == '人教版初中英语（新教材）' else 'tchMaterial'
+        reader = ('https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId='
+                  + book + '&catalogType=tchMaterial&subCatalog=' + subcatalog)
     return [dict(p, name=name, reader=reader, leaf=leaf, questions=p['diagnostic_questions'],
                  topic_grade=p.get('topic_grade', p['grade']), standard='moe-math-2025' if math else 'en-comp-2025')
             for name in names]
@@ -667,17 +708,26 @@ def textbook_sources(p):
 def verify_changes(version, previous, routes, grades, previous_grades):
     """Compare consecutive route and worksheet packages, including linked and offline audio."""
     batch = HANDOFF / version
-    new = read(batch / 'math.json') + read(batch / 'english.json')
-    pairs = read(batch / 'pairs.json')
+    files = ('math', 'six', 'nine') if version == 'R720' else ('math', 'english')
+    new = [p for name in files for p in read(batch / f'{name}.json')]
+    pairs = [] if version == 'R720' else read(batch / 'pairs.json')
     added = {p['topic'] for p in new}
-    old_main, old_extra, old_topics = {'R718': (23143, 72, 9491), 'R719': (23167, 84, 9503)}[version]
+    old_main, old_extra, old_topics = {
+        'R718': (23143, 72, 9491), 'R719': (23167, 84, 9503), 'R720': (23193, 100, 9516),
+    }[version]
     if version == 'R718':
         require(Counter(p['subject'] for p in new) == {'数学': 4, '英语': 8} and len(pairs) == 6,
                 'R718 manifests')
-    else:
+    elif version == 'R719':
         require(Counter((p['subject'], p['grade']) for p in new) ==
                 {('数学', 3): 2, ('数学', 5): 3, ('英语', 6): 3, ('英语', 8): 5}
                 and len(pairs) == 8, 'R719 manifests')
+    else:
+        require(Counter((p['subject'], p['grade']) for p in new) ==
+                {('数学', 7): 8, ('英语', 6): 5, ('英语', 9): 14}
+                and sum('五四' in p['edition'] for p in new) == 15
+                and len({q for p in new for q in p['diagnostic_questions']}) == 54,
+                'R720 manifests')
     require(len(added) == len(new) and all(p['subject'] == '数学' and p['grade'] < p['topic_grade']
                                             for p in pairs), version + ' grade-specific pairs')
     with ZipFile(previous) as old, ZipFile(routes) as current:
@@ -687,6 +737,7 @@ def verify_changes(version, previous, routes, grades, previous_grades):
             and after.keys() - before.keys() == added, version + ' grade topics')
     peers = paths = 0
     shortened = set()
+    changed_routes = set()
     for key, prior in before.items():
         row = after[key]
         if version == 'R719' and key == 'math.two-time-series-common-axes-comparison':
@@ -696,6 +747,14 @@ def verify_changes(version, previous, routes, grades, previous_grades):
         require(row[:8] + row[11:] == prior[:8] + prior[11:], key)
         peers += row[8] != prior[8]
         paths += row[9] != prior[9]
+        if version == 'R720':
+            if row[8] != prior[8]:
+                require(row[8] in added, key)
+            if row[9] != prior[9]:
+                require(added.intersection(row[9].split(' → ')), key)
+                changed_routes.add(key)
+            else:
+                require(row[10] == prior[10], key)
         steps = row[9].count(' → ')
         require(1 <= steps <= prior[9].count(' → '), key)
         if steps < prior[9].count(' → '):
@@ -706,12 +765,28 @@ def verify_changes(version, previous, routes, grades, previous_grades):
             'math.carbon-footprint-convert-activity-with-matching-factor-units'}, 'R718 routes')
         require(Counter((r[0], r[9].count(' → ')) for r in after.values()) ==
                 {('数学', 1): 2599, ('数学', 2): 1662, ('英语', 1): 5007, ('英语', 2): 235}, 'R718 steps')
+    elif version == 'R719':
+        require((peers, paths, len(shortened)) == (1, 60, 13), 'R719 routes')
+        require(Counter((r[0], r[9].count(' → ')) for r in after.values()) ==
+                {('数学', 1): 2617, ('数学', 2): 1649, ('英语', 1): 5015, ('英语', 2): 235}, 'R719 steps')
+    else:
+        require((peers, paths) == (6, 2) and not shortened and changed_routes == {
+            'english.fltrp-seven-lower-distinct-leisure-chart',
+            'math.simple-random-sample-draw-distinct-ids-from-full-frame'}, 'R720 routes')
+        require(Counter((r[0], r[9].count(' → ')) for r in after.values()) ==
+                {('数学', 1): 2625, ('数学', 2): 1649, ('英语', 1): 5034, ('英语', 2): 235}, 'R720 steps')
+        # Two review activities point to IT. The nine-subject ZIP has a separate English link.
+        route_links = {e['unlocks']: e['prerequisite'] for e in read(batch / 'links.json')
+                       if e['unlocks'].startswith('math.') and e['prerequisite'].startswith('english.')
+                       and e['reason'].strip()}
     for p in new:
         key, ids = p['topic'], p['diagnostic_questions']
         row = after[key]
         # The grade index considers both general and five-four direct neighbours.
         same = min(p['same'], p.get('five_four_same', p['same']))
         cross = min(p['cross'], p.get('five_four_cross', p['cross']))
+        if version == 'R720' and cross.startswith('it.'):
+            cross = route_links[key]
         require(row[:10] == [p['subject'], str(p['grade']), key, p['title'], '普通题组',
                              p['section'], *ids, same, key + ' → ' + cross]
                 and row[11:] == ids, key)
@@ -795,6 +870,26 @@ def verify_senior_changes(senior):
                 and prior[9].split(' → ')[:-1] == row[9].split(' → ')[:-1], key)
 
 
+def verify_r720_senior(previous, senior):
+    """Only the review destinations of three mathematics topics change in R720."""
+    with ZipFile(previous) as old, ZipFile(senior) as current:
+        before = {r[2]: r for r in table(old, 'grade-routes')}
+        after = {r[2]: r for r in table(current, 'grade-routes')}
+    key = 'math.round-a-continuous-threshold-time-to-the-first-valid-integer-period'
+    start = key + ' → math.inequality-integer-endpoint → '
+    require(before[key][9] == start + 'english.sflep-seven-upper-apply-quantity-limits-to-interview-bingo', key)
+    before[key][9] = start + 'english.fl54-nine-select-both-duration-and-deadline-in-advice'
+    for key in ('math.pepa2-serial-tail',
+                'math.stat-distinguish-equal-inclusion-chances-from-equal-chances-for-complete-samples'):
+        start = key + ' → math.simple-random-sample-draw-distinct-ids-from-full-frame → '
+        prior = 'math.distinguish-simple-random-selection-from-guaranteed-balance-in-one-realized-sample'
+        require(before[key][9:11] == [start + prior + ' → biology.jishao-r357-finite-trials', '生物'], key)
+        before[key][9:11] = [
+            start + 'math.audit-equal-draw-chances-when-list-rows-repeat-a-person → '
+            'english.family-name-and-given-name-check-fields-and-order', '英语']
+    require(before == after and len(after) == 3066, 'R720 senior routes')
+
+
 def verify(path, practice_path, routes, grades, senior):
     release = HANDOFF / 'R713'
     prior = HANDOFF / 'R695'
@@ -822,22 +917,31 @@ def verify(path, practice_path, routes, grades, senior):
     routes_717 = HANDOFF / 'R717/Knowhow-R717-grade-routes.zip'
     grades_717 = HANDOFF / 'R717/Knowhow-R717-grades-1-9.zip'
     verify_grade_changes(previous_routes_716, routes_717, grades_717, previous_grades)
-    # The offline package may be renamed. Identify the baseline by its route inventory.
+    # The offline package may be renamed. Replay each earlier release from its own archives.
     with ZipFile(routes) as z:
-        baseline = sum(1 for _ in table(z, 'grade-routes')) == 9503
-    routes_718 = routes if baseline else HANDOFF / 'R718/Knowhow-R718-grade-routes.zip'
-    grades_718 = grades if baseline else HANDOFF / 'R718/Knowhow-R718-grades-1-9.zip'
+        count = sum(1 for _ in table(z, 'grade-routes'))
+    require(count in (9503, 9516, 9543), f'Unsupported grade-route inventory: {count}')
+    routes_718 = routes if count == 9503 else HANDOFF / 'R718/Knowhow-R718-grade-routes.zip'
+    grades_718 = grades if count == 9503 else HANDOFF / 'R718/Knowhow-R718-grades-1-9.zip'
     recent, worksheets, _ = verify_changes('R718', routes_717, routes_718, grades_718, grades_717)
-    changes, added, reviewed = [], [], []
-    if not baseline:
-        verify_senior_changes(senior)
-        changes, worksheets, added = verify_changes('R719', routes_718, routes, grades, grades_718)
+    changes, added, reviewed, new_pages = [], [], [], []
+    if count >= 9516:
+        routes_719 = routes if count == 9516 else HANDOFF / 'R719/Knowhow-R719-grade-routes.zip'
+        grades_719 = grades if count == 9516 else HANDOFF / 'R719/Knowhow-R719-grades-1-9.zip'
+        senior_719 = senior if count == 9516 else HANDOFF / 'R719/Knowhow-R719-senior-routes.zip'
+        verify_senior_changes(senior_719)
+        changes, worksheets, added = verify_changes('R719', routes_718, routes_719, grades_719, grades_718)
         audit = read(HANDOFF / 'R719/audit.json')
         revised = [p for p in audit if p['action'] == '改题']
         require(len(audit) == 74 and revised == read(HANDOFF / 'R719/pairs.json')
                 and len({q for p in audit for q in p['diagnostic_questions']}) == 148
                 and sum(len(p['editions']) for p in audit) == 87, 'R719 reviewed math pages')
         reviewed = [entry for p in audit if p['action'] != '改题' for entry in textbook_sources(p)]
+        if count == 9543:
+            verify_r720_senior(senior_719, senior)
+            new_pages, worksheets, latest = verify_changes('R720', routes_719, routes, grades, grades_719)
+            changes.extend(new_pages)
+            added.extend(latest)
     current = [p for p in read(HANDOFF / 'R694/pages.json') if p['subject'] == '数学']
     require(len(current) == 46, 'R694 math pages')
     previous = read(HANDOFF / 'R688/pages.json')
@@ -859,7 +963,7 @@ def verify(path, practice_path, routes, grades, senior):
         extra = [p for p in read(HANDOFF / 'R700/others.json') if p['subject'] == '英语']
         require(len(extra) == 4, 'Grade 4 English textbook-only pairs')
         verify_sources(graph, records + previous + current + additions + reviews + extra + recent + changes,
-                       grade_pages, reviewed)
+                       grade_pages, reviewed, new_pages)
         verify_placements(graph, current, state['five_four_placements'],
                           [p for p in recent if p['subject'] == '英语'], changes + reviewed)
         BASE['practice'](practice, previous + current + additions)

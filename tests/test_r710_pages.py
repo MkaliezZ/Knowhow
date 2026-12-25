@@ -483,8 +483,16 @@ class PageReview(unittest.TestCase):
             self.assertEqual(p['new_questions'], [])
             entries = self.pep_six[p['topic']]
             self.assertEqual(len(entries), p['existing_registrations'])
-            self.assertEqual([e['diagnostic_questions'] for e in entries if e.get('diagnostic_questions')],
-                             p['existing_pairs'])
+            pairs = [e['diagnostic_questions'] for e in entries if e.get('diagnostic_questions')]
+            if p['topic'] == 'english.timeline-past':
+                # Unit 3 reuses the existing exercise without claiming a printed page.
+                unit, = [e for e in entries if e.get('chapter', '').startswith('Unit 3 · 单元拓展')]
+                self.assertIn('指定版正文待核', unit['location'])
+                self.assertNotIn(unit['reference'], samples)
+                self.assertEqual([unit['diagnostic_questions']], p['existing_pairs'])
+                self.assertEqual(pairs, p['existing_pairs'] * 2)
+            else:
+                self.assertEqual(pairs, p['existing_pairs'])
 
     def test_original_pairs_and_thirteen_location_corrections(self):
         self.assertEqual(Counter(p['subject'] for p in self.audit), {'数学': 17, '英语': 17})

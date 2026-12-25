@@ -2,7 +2,7 @@
 
 上海教育出版社出版。国家中小学智慧教育平台书目注明按 2022 年版课标修订，于 2026 年 8 月 27 日上架。诊断题对照义务教育英语 2025 年修订课标。教材图号为印刷页码加 7，题干和听力脚本为 Knowhow 独立编写。 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1dcc5207-c993-09a4-09a8-079686747f38&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/1dcc5207-c993-09a4-09a8-079686747f38.json) · [出版页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/3.jpg) · [目录](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/5.jpg)
 
-筛选「英语」「初中」「九年级」「沪教版初中英语（五四学制·新教材）」「九年级上册」再选择栏目。六个单元、文化角、文学角及已核附录共登记 746 个练习入口，关联 117 个知识点、978 道唯一诊断题和 39 段录音。每处均有基础题与迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语九年级上册诊断音频)
+筛选「英语」「初中」「九年级」「沪教版初中英语（五四学制·新教材）」「九年级上册」再选择栏目。六个单元、文化角、文学角及已核附录共登记 810 个练习入口，关联 181 个知识点、1,106 道去重诊断题和 39 段录音。下表选列各栏目的学习任务，另见[原页专练](english-junior-shanghai-wusi-grade9-upper-page-practice.md)。每处均有基础题与迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语九年级上册诊断音频)
 
 ## Unit 1 Teenage life
 
@@ -25,6 +25,8 @@
 
 ## Unit 2 People and their jobs
 
+第 32 页从科研选址、产品制造和玻璃吹制谈工匠精神。先请学生各找一个能说明人物做事态度的动作，再比较两则原创短文中人物如何利用反馈改进设计。[九年级练习与追问](../../handoff/R720/nine.md)
+
 | 教材栏目 | 在线任务 | 印刷页 |
 | --- | --- | --- |
 | Getting started · 用行动和理由描述一份职业 | 根据说话人的措辞判断态度并找到支持的细节 | [第 19 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/26.jpg) |
@@ -40,6 +42,7 @@
 | C · Practise · 检查定语从句关系词能否省略 | 用关系词在限制性定语从句中判断何时可以省略关系词 | [第 29 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/36.jpg) |
 | D · Writing · 用具体经历支持职业选择 | 在英语毕业演讲中用一段经历连起收获与未来行动 | [第 30 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/37.jpg) |
 | Discovery · 从作品记录认识职业贡献 | 在人物介绍中准确引用并说明言行之间的联系 | [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/39.jpg) |
+| Discovery · Read and think · 从行动看品质 | 比较两则英语人物短文中支持同一品质的不同做法 | [第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/39.jpg) |
 | Project · 制作保留岗位条件与实际工作的海报 | 把英语岗位要求与候选人的证据和时间配对 | [第 33 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1dcc5207-c993-09a4-09a8-079686747f38.t/zh-CN/1786675956828/transcode/image/40.jpg) |
 
 ## Unit 3 Travellers’ tales

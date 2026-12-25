@@ -1,0 +1,102 @@
+{
+  "pending_catalog": 0,
+  "pending_textbook_references": 21,
+  "catalog_version": 1779292744,
+  "active_records": {
+    "数学": 175,
+    "英语": 377
+  },
+  "retained_historical_english_records": 1,
+  "baseline": "3cc0112b3cc442b171e8ca130025b7f4d456e0ce",
+  "next_batch": "R721",
+  "topics": 27376,
+  "questions": 155329,
+  "links": 55387,
+  "all_subjects": {
+    "topics": 43449,
+    "questions": 192572,
+    "links": 81106
+  },
+  "grade_1_9_topics": 9543,
+  "grade_1_9_questions": 23347,
+  "grade_1_9_pages": {
+    "same_grade_textbooks": 9543,
+    "prior_grade_textbooks": 0,
+    "standards": 0
+  },
+  "grade_1_9_evidence": {
+    "both_questions_same_outcome": 9461,
+    "separate_pair": 0,
+    "preparatory": 82
+  },
+  "grade_1_9_steps": {
+    "1": 7659,
+    "2": 1884
+  },
+  "main_questions": 23247,
+  "math_supplement_questions": 88,
+  "english_supplement_questions": 12,
+  "new_topics": 27,
+  "new_questions": 54,
+  "new_links": {
+    "same": 29,
+    "cross": 30
+  },
+  "teaching_pack_pairs": 50,
+  "teaching_pack_shared_questions": 71,
+  "math": {
+    "new_topics": 8
+  },
+  "revised_questions": 0,
+  "english": {
+    "new_topics": 19,
+    "grade_six": 5,
+    "grade_nine": 14,
+    "bridges": 28,
+    "restored_placements": 29,
+    "reused_pairs": 23,
+    "aligned_pairs": 9,
+    "added_curriculum_question_ids": 17
+  },
+  "archives": {
+    "Knowhow-R720-grade-routes.zip": "c7db9ffa77dff544446944758bce79b57a48f12bbc0e14f6d4c8ea677e042ea2",
+    "Knowhow-R720-grades-1-9.zip": "87c93c0f10b2ae341bbf024a138e373e2773bb7e80f274cf25d0f0a9f52bc981",
+    "Knowhow-R720-senior-routes.zip": "486d0eec03b80924259939d773bec90c3e20f685ace2062d465dcbe979215247"
+  },
+  "sha256": {
+    "README.md": "eeca0ac10b84e6c22e125148f94230d810b8a395bffd04d8d91a45b1996a907e",
+    "alignment.json": "d65571f08720c36ea9550a04d0b9f35b78fc9b9d147f8f07f1b91bd9fa54a659",
+    "bridge.json": "772f992ba255b8af953e1fd589c73a3ad328f1e1e3dc9a406b01835738e912c0",
+    "links.json": "7189d8f02a1f8439a58e9768c94c0827b5d244f46ca4a8b020f3c836753ffb59",
+    "math.json": "4da725f50125d33ef60985f2d8d94abce5b8adb1cf1e0a0bcf612ac91396d11d",
+    "math.md": "2a2aad99514cd2ed05035cc9a6db28d53147a47fe51af05bbdcac47171d95649",
+    "nine.json": "cfcca0505ad46dc47e9cc107a09e71c10ab88fb84ca414984f043137ce909556",
+    "nine.md": "570e56bd69742bc0dd25adaa23f988e5be9b810e546f2d5209d99defcd2d99ba",
+    "placements.json": "2f70ba0663d6d7f0b73a96ce11bb7b0f434ca05c72649c803bf5ac1ba4116717",
+    "placements.md": "2dd7104462dc33db069c75a8de7ae7279e5e949d10710eff1e48aa1b63f023c0",
+    "six.json": "99a073498f002e8bd20bc7d7c494770e64fd1e9800dc37f0977bb58dfd8e12de",
+    "six.md": "30698575818f9ee9aaa3af8116a0714e45ddb3f6873439c87db8fd1fe2045565",
+    "student/录音/P03-1.wav": "d1e0332a9d9bfbc345a3814203272c688961743c29a7e32fa0bf69cab8598ded",
+    "student/录音/P03-2.wav": "a88562a60dfa97d299dc5af1b70a5b63aacab066fb2123494a19d74dac679755",
+    "student/录音/P04-1.wav": "53f87635ac452f195d7cde3739813d3c574e6ae1501a5c835ad1cc03d33fa627",
+    "student/录音/P04-2.wav": "33d32415b2e3fafbb3b0ecfec959dbcab7d2b33b35c3d933f3c93cb8487532a7",
+    "student/录音/P05-1.wav": "50bbdb4a39435e89b723b4b2c582ca99410065cca41c8ac861ccfd5d6823ac8f",
+    "student/录音/P05-2.wav": "e5e6460c4e16fdb7d17f47ad668104bf9a162b7dbd2fbb4bdb5d8439f272bbf3",
+    "student/录音/P06-2.wav": "492fc6f8c6fff66e5bb29ce6a05ee97dd3327e4fc8156c33e38c4fea8c710092",
+    "student/录音/P10-1.wav": "bf4bdfb42ecf1e826c8c0db380852d978311e4f1ec9ef758a5b4e0e822934c5d",
+    "student/录音/P10-2.wav": "652f94533b50fb89b29d614f4e3226eca10f313e4df7c084c8ca6e4f8cf9ecca",
+    "student/录音/P14-1.wav": "6311755b37478230d40badd24a77faa54eab31e263fffb033f87947071229a7d",
+    "student/录音/P14-2.wav": "38deee120d2d35a11fcf02111067df1bd582492f39a53b50a42b6c5ecf4b0355",
+    "student/录音/P15-1.wav": "bfd87ea6de894240cc7d8588af46d38c33fb035eb40ad01811c287f43e1af4cc",
+    "student/录音/P15-2.wav": "dcf24e4339a06c56e5a32302429714affd66967feb873ac03749863b9a77d824",
+    "student/录音/P16-1.wav": "03e7784259f574dd1a545069af9da77936de295737ba825d7c059b18a3664cfd",
+    "student/录音/P16-2.wav": "161fc0196ad6f374d6605b9355f59f5c496664daaf9cffbe73466ed1078d147b",
+    "student/练习.html": "0c3c493b12c3570e19f35cb6b4dd6573a162af72d87c8fe588839404487dae6e",
+    "student/题目.csv": "da6720a0202be76552639bab5050acc7dfac15155c24ced479d552c729136266",
+    "teacher/年级对照.csv": "91a518ad8fe125733bca14d0ece19007de324ffdd3e2e4e3983ad6ebc0444868",
+    "teacher/提前选练.csv": "cd0ba8f7aa568b691306c3d06206587f3f8e0b04e0bf0e4c236fc01e76d321ac",
+    "teacher/教学索引.csv": "981640caf02f376fd4416e04eac4103b0d0f53199699f0c49f4b6f35f028a5c9",
+    "teacher/答案.csv": "6744c5037eaf150fca39d69a1a9b23c655cd1f35f075a51f5da02fcf381634fd",
+    "verify.py": "5d3f3b7a5f4a1c18178b3032ac65d46a41e93790b8ec2f015a8ffcb0ac097f39"
+  }
+}

@@ -2,7 +2,7 @@
 
 已核智慧教育平台新版原页。八个正式单元占印刷第 1–80 页，延伸阅读在第 81–93 页，听力原稿在第 94–103 页。附录从第 104 页起。平台图片号比印刷页码多 9。项目和带星号的延伸阅读为选学任务。
 
-全册有 1,227 个原页选练栏目，关联 137 个知识点和 1,435 道去重诊断题。题证对应 2025 年修订版义务教育英语课标。
+全册登记 1,316 处教材定位，其中 1,252 处可在原页选练基础题和迁移题，关联 162 个知识点和 1,485 道去重诊断题。原页选练含 1,228 处国家平台教材图片定位和 [24 处同版 PDF 原页专练](english-junior-pep-nine-upper-page-practice.md)。题证对应 2025 年修订版义务教育英语课标。
 
 在学习页选择英语、九年级、人教版初中英语（新教材）与九年级上册，再选择下表中的栏目。口语交流、成篇写作和完整演出需要按学生实际作品与表现取证。
 
@@ -158,6 +158,8 @@
 
 ## Unit 7 Feel the Rhythm
 
+第 65 页先让学生圈出被修饰的名词，再标出关系从句中的动作和人物。九年级先检查学生能否读懂人物关系。关系词省略和独立造句可作选练。[同页练习与追问](../../handoff/R720/nine.md)
+
 | 栏目 | 学习任务 | 课堂取证 | 来源 |
 | --- | --- | --- | --- |
 | Unit 7 · 单元开篇 · 为场合选择音乐 | 从配器、速度或力度选一项特点支持本次选择。 | — | [第 61 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/70.jpg) |
@@ -166,6 +168,7 @@
 | Unit 7 · Section A 对话与复述 · 谈不同场合的音乐 | 给同一个活动两种可行选项，说清各自理由和条件。 | 换用同伴的观察或记录角色完成信息差会话，再对照原记录核对至少一个细节。 | [第 64 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/73.jpg) |
 | Unit 7 · Section A 加练 · 排练安排中的专注与更正 | 从停顿、重复与表达修正中提取最后的安排。 | — | [第 64 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/73.jpg) |
 | Unit 7 · Grammar Focus · that、which、who 的限制性定语从句 | 用关系词指明人物或事物，按句法位置判断能否省略。 | — | [第 65 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/74.jpg) |
+| Unit 7 · Grammar Focus 4a–4c · 关系从句中的人物 | 读英语关系从句时分辨谁做了动作、谁接受动作 | 请分别指出谁道谢、谁接受道谢，再核对谁邀请了谁。 | [第 65 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/74.jpg) |
 | Unit 7 · Section B 阅读 · 音乐家小传 | 按生平变化、作品或文化资料核对音乐家的个人贡献。 | — | [第 66 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/75.jpg) |
 | Unit 7 · Section B 听读 · 听读音乐人物资料 | 听懂时间和文献线索，保留贡献能被证实的范围。 | — | [第 66 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/75.jpg) |
 | Unit 7 · Section B 阅读整理 · 音乐家小传 | 给原书图表或段落标注依据后再完成总结。按生平变化、作品或文化资料核对音乐家的个人贡献。 | 完成当页的表、导图或复述，标出一条直接支持判断的原文线索。 | [第 67 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/76.jpg) |
@@ -241,7 +244,7 @@
 
 ## 补充原页选练
 
-「人教版初中英语（新教材） → 九年级上册」中登记的 137 个知识点均有本册的原页基础题和迁移题。下表列出本轮新增的 18 个选练入口。 第 34 页有突出关键词的提示，第 65 页通过音乐例句辨认关系从句。第 72 页的体育活动可引出英文训练简报，出手与命中数据由练习提供。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc)
+下表保留此前补充的 18 个选练入口。该批完成时，九年级上册登记的 137 个知识点均已配有本册的原页基础题和迁移题。第 34 页有突出关键词的提示，第 65 页通过音乐例句辨认关系从句。第 72 页的体育活动可引出英文训练简报，出手与命中数据由练习提供。 [国家平台教材入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7055a895-2dbd-8b3d-4988-6c357fe5dae1&catalogType=tchMaterial&subCatalog=dzjc)
 
 | 印刷页 | 知识点 | 练习内容 |
 | --- | --- | --- |

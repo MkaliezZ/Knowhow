@@ -46,12 +46,13 @@ class EditionPractice(unittest.TestCase):
 
     def test_live_export_matches_published_work(self):
         self.assertEqual(self.cards, read(HERE / 'cards.json'))
-        # R718 appended the new exercises' goals to the project summaries.
+        # R718 and R720 appended the new exercises' goals to the project summaries.
         # Reconstruct the earlier text without changing the live export or the archive.
         entries = copy.deepcopy(self.entries)
         goals = {t['id']: t['goal'] for t in read('subjects/english-primary.json')['topics']}
         sections = {card['section'] for card in self.cards}
-        for page in reversed(read(HERE.parent / 'R718/english.json')):
+        additions = read(HERE.parent / 'R718/english.json') + read(HERE.parent / 'R720/six.json')
+        for page in reversed(additions):
             if page['section'] in sections:
                 entry = entries['英语', page['section']]
                 goal = goals[page['topic']]
