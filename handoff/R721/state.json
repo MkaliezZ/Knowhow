@@ -1,0 +1,95 @@
+{
+  "pending_catalog": 0,
+  "pending_textbook_references": 21,
+  "catalog_version": 1779292744,
+  "active_records": {
+    "数学": 175,
+    "英语": 377
+  },
+  "retained_historical_english_records": 1,
+  "baseline": "424fc45fe64fc1dbc74bc19cd21c05f4fa8c4673",
+  "next_batch": "R722",
+  "topics": 27388,
+  "questions": 155451,
+  "links": 55414,
+  "all_subjects": {
+    "topics": 43461,
+    "questions": 192694,
+    "links": 81133
+  },
+  "grade_1_9_topics": 9555,
+  "grade_1_9_questions": 23471,
+  "grade_1_9_pages": {
+    "same_grade_textbooks": 9555,
+    "prior_grade_textbooks": 0,
+    "standards": 0
+  },
+  "grade_1_9_evidence": {
+    "both_questions_same_outcome": 9473,
+    "separate_pair": 0,
+    "preparatory": 82
+  },
+  "grade_1_9_steps": {
+    "1": 7673,
+    "2": 1882
+  },
+  "main_questions": 23271,
+  "math_supplement_questions": 90,
+  "english_supplement_questions": 110,
+  "new_topics": 12,
+  "new_questions": 122,
+  "new_links": {
+    "same": 13,
+    "cross": 14
+  },
+  "teaching_pack_pairs": 195,
+  "teaching_pack_shared_questions": 132,
+  "math": {
+    "new_topics": 12,
+    "new_questions": 24,
+    "reviewed_placements": 137,
+    "reviewed_pairs": 134,
+    "aligned_pairs": 129,
+    "added_curriculum_question_ids": 255
+  },
+  "revised_questions": 15,
+  "english": {
+    "new_topics": 0,
+    "new_questions": 98,
+    "restored_placements": 87,
+    "new_pairs": 49,
+    "additional_headings": 10,
+    "remaining_without_same_page_match": 440
+  },
+  "archives": {
+    "Knowhow-R721-grade-routes.zip": "3c6eed73dfc0c7e3e87bebacc1be5673bf1aaa73326b26a261ec31934f2a0380",
+    "Knowhow-R721-grades-1-9.zip": "9bb2832366d17eafe0ca2e2ff9988e4184c3b5b2ae16bfe2add9e7ad2cbf4daa",
+    "Knowhow-R721-senior-routes.zip": "bd441a1f2904f73ea656aab6fa333aae833fd5375b38f95e8ad907bc9aaa2155"
+  },
+  "sha256": {
+    "README.md": "f712a40314c761fd68a8ac2fa14a40293f30cbf88ecb3dc4f00609a8f6d95501",
+    "english.json": "901a8ed73ac1980f98421f959a7a2290d28fe050153f8e76eb3fe9aa2d279230",
+    "english.md": "32e3c94a9983c6e792a2e854787458c84213ca492bd4964976cdc97475cf9366",
+    "links.json": "eefeda723d8393a8db2398ecbf1e0ec7c94eeaf30e144b348cf85e0ab9e44cc7",
+    "math-review.json": "a7eaabe9c11f1966d7fe60bc9a5d3bf12708d4e427f2e1464d41aebe99337b0f",
+    "math-review.md": "d9bc110c08341fac520fedccdd2b08c8610851a16ffc74408651aa1d840e3544",
+    "math.json": "3b7c614b60a751812f0ba3f765d993be8fb38c852791331b7902ece82972a8a3",
+    "math.md": "b283b86e07091432dcb70244d9438b17721ff7918a6910dacaafe5d0b4e551ce",
+    "pep3.json": "766dc272b29363f3003d139992b74effcf68a46d30563efadf1bc3835c8cc82f",
+    "pep3.md": "ddcc95802186201111c92253c39276a3e9294e78ed1a31e9145309df45011ea5",
+    "pep46.json": "c729be7feac72efa73300e934f754827919b1dd82537b58e5b1f8dcd493ab395",
+    "pep46.md": "8151d4d325ea0e7b8aa9a6a72b20e46e77927b7c5dc505b507685df49b7b35cb",
+    "primary.json": "370caaa52ac9a94062e6472adf700e09538edd6198b89c1f572d84d9e228055e",
+    "student/练习.html": "a1d787a7310600a8cea978623b7335e935a09a48afebb7405825fac19d6b7a2e",
+    "student/配图/M118-1.svg": "c5e4a7d9ab16d17c433ca663b40fe5125a16b26eadd222a0e77469de2f8e8fdc",
+    "student/配图/M120-1.svg": "b9b9f16a756a4f142a17cb02010994a3417b93f249d3ab08bcd29fd7277e920b",
+    "student/配图/M122-1.svg": "f677c9bfa7329ef9a397bd7d53dc95157c011f4178a8905951e49ed2361c843b",
+    "student/题目.csv": "5fd4715f5df0b3d1d1693b1d25b8594ad5725231ddfc6014e93a17c68d8ecce0",
+    "teacher/教学索引.csv": "3f5ca88aec525d4edd3776ddeacb6897d371d50ccac4792d3348be860d86616a",
+    "teacher/数学分册.csv": "828c63d04a8c7d91490627a28ac5b555e737e10c69f545a49bc62bef7b18cfc6",
+    "teacher/答案.csv": "07fa1361c2fb6a862214bb2e55c404b38f9e7ca409fa320493572b8638ba90c7",
+    "teacher/英语栏目.csv": "9ea4c67750fed59e4bb5b1d4452d0bed05c31206fb6c03f392288a23dedb5513",
+    "three.json": "71da62015e834a44b55dd3be330623444b0454262bcf76a66e2b203495097fb3",
+    "verify.py": "5a841f1415ac0915704cbaceb848be54ca6aeba64b3606b6bc6d3cf5be55b374"
+  }
+}

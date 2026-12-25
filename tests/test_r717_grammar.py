@@ -32,16 +32,25 @@ class GrammarReview(unittest.TestCase):
         sections = [i for i in inventory['items'] if i.get('comprehension_only')]
         self.assertEqual(len(sections), 6)
         self.assertEqual(RECORD['printed'], [138, 139, 140, 141, 142])
-        # R720 added a subject/object reading pair to the fifth entry. Keep the
-        # original R717 review counts separate and check the two new items too.
-        extra_topic = 'english.pep9-read-the-missing-role-in-a-relative-clause'
-        extra = [extra_topic + suffix for suffix in ('.basic', '.transfer')]
+        # Keep the R717 baseline separate from later textbook-only reading pairs.
+        extra = []
+        later = {
+            2: ('english.nonfinite-ing-ed-recognize-role-in-context', '.p65-book-16-'),
+            3: ('english.nonfinite-ing-ed-recognize-role-in-context', '.p94-book-17-'),
+            4: ('english.pep9-read-the-missing-role-in-a-relative-clause', '.'),
+        }
         self.assertEqual(sections[4]['section'], '附录 4 第 142 页 · 三（七）3 限定性关系从句')
-        self.assertEqual([len(self.sections[s['section']]['questions']) for s in sections],
-                         [2, 23, 34, 10, 57 + len(extra), 22])
-        self.assertTrue(set(extra) <= set(self.sections[sections[4]['section']]['questions']))
-        self.assertEqual([bool(self.questions[q].get('transfer')) for q in extra], [False, True])
-        self.assertTrue(all(self.questions[q]['topic'] == extra_topic for q in extra))
+        for i, count in enumerate([2, 23, 34, 10, 57, 22]):
+            questions = self.sections[sections[i]['section']]['questions']
+            if i in later:
+                topic, suffix = later[i]
+                pair = [topic + suffix + name for name in ('basic', 'transfer')]
+                self.assertTrue(set(pair) <= set(questions))
+                self.assertEqual([bool(self.questions[q].get('transfer')) for q in pair], [False, True])
+                self.assertTrue(all(self.questions[q]['topic'] == topic for q in pair))
+                count += len(pair)
+                extra.extend(pair)
+            self.assertEqual(len(questions), count)
         ids = Counter()
         for item in sections:
             entry = self.sections[item['section']]

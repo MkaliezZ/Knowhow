@@ -7660,7 +7660,12 @@
           "location": "第107页 · 从图象与实例初识每个输入唯一对应输出",
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/114.jpg",
           "grade": 8,
-          "unit": "第二十二章 函数"
+          "unit": "第二十二章 函数",
+          "chapter": "22.2 函数的表示",
+          "diagnostic_questions": [
+            "math.function-as-unique-output.q1",
+            "math.function-as-unique-output.q2"
+          ]
         },
         {
           "name": "人教A版",
@@ -8953,7 +8958,11 @@
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/176.jpg",
           "grade": 8,
           "unit": "数据的离散程度",
-          "chapter": "第二十四章 数据的分析"
+          "chapter": "第二十四章 数据的分析",
+          "diagnostic_questions": [
+            "math.variance-scale-measure.q1",
+            "math.variance-scale-measure.q2"
+          ]
         },
         {
           "name": "人教A版",
@@ -279851,6 +279860,362 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.test-a-curve-by-a-vertical-slice",
+      "title": "用同一条竖线上的不同交点否定函数关系",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第二十二章 函数",
+      "section": "习题22.2 第2题",
+      "goal": "用同一条竖线上的不同交点否定函数关系。",
+      "explanation": "固定一个允许的横坐标，看竖线与图象有几个不同交点。只要一次找到两个纵坐标，就足以否定唯一性。一个横坐标只查到一个交点，不能替别的横坐标作保证。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第二十二章 函数",
+          "chapter": "习题22.2 第2题 · 第107页 · 用同一条竖线上的不同交点否定函数关系",
+          "location": "印刷第 107 页。在四条曲线中辨认 y 是否为 x 的函数。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/114.jpg",
+          "diagnostic_questions": [
+            "math.test-a-curve-by-a-vertical-slice.q1",
+            "math.test-a-curve-by-a-vertical-slice.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compare-mean-squared-deviation-with-unequal-counts",
+      "title": "数据个数不同时用平均离差平方比较波动",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "数据的离散程度",
+      "section": "24.2 数据的离散程度",
+      "goal": "数据个数不同时用平均离差平方比较波动。",
+      "explanation": "先按各组自己的平均数求离差。把每个离差平方后相加，用本组数据个数作分母。只有平方和没有记录个数时，不能直接比较方差。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "数据的离散程度",
+          "chapter": "24.2 数据的离散程度 · 第169页 · 数据个数不同时用平均离差平方比较波动",
+          "location": "印刷第 169 页。从离差正负抵消转向离差平方和，再除以记录总数得到方差。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/176.jpg",
+          "diagnostic_questions": [
+            "math.compare-mean-squared-deviation-with-unequal-counts.q1",
+            "math.compare-mean-squared-deviation-with-unequal-counts.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.verify-a-quadratic-distance-rule-with-a-later-row",
+      "title": "用未参与列式的时刻复查二次路程公式",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第二十二章 二次函数",
+      "section": "22.3 实际问题与二次函数",
+      "goal": "用未参与列式的时刻复查二次路程公式。",
+      "explanation": "先圈出列式已经使用的记录。再把另一时刻代入公式，和相同时刻的累计路程逐项比较。吻合只能说明这些点支持模型。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（旧版）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第二十二章 二次函数",
+          "chapter": "22.3 实际问题与二次函数 · 第53页 · 用未参与列式的时刻复查二次路程公式",
+          "location": "印刷第 53 页。滑行时间和路程表先提供定系数的点，再用另外两行检验公式。",
+          "reference": "https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@de89447d696c521cb3873d3224a387271a697323/%E5%88%9D%E4%B8%AD/%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E4%B9%9D%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E6%95%B0%E5%AD%A6%E4%B9%9D%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=60",
+          "diagnostic_questions": [
+            "math.verify-a-quadratic-distance-rule-with-a-later-row.q1",
+            "math.verify-a-quadratic-distance-rule-with-a-later-row.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.compare-distances-on-a-constructed-perpendicular-bisector",
+      "title": "在中垂线与竖线的交点区分两条等长线段和一段垂距",
+      "subject": "数学",
+      "grade": 9,
+      "band": "初中",
+      "unit": "第二十二章 二次函数",
+      "section": "数学活动 2",
+      "goal": "在中垂线与竖线的交点区分两条等长线段和一段垂距。",
+      "explanation": "先从 P 在 AM 的垂直平分线上推出 PA＝PM，再用 M 是垂足解释 PM 表示 P 到横轴的距离。两个结论分别依靠不同条件。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（旧版）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "band": "初中",
+          "unit": "第二十二章 二次函数",
+          "chapter": "数学活动 2 · 第54页 · 在中垂线与竖线的交点区分两条等长线段和一段垂距",
+          "location": "印刷第 54 页。在横轴上取 M，作 AM 的垂直平分线，与过 M 的竖线交于 P。",
+          "reference": "https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@de89447d696c521cb3873d3224a387271a697323/%E5%88%9D%E4%B8%AD/%E6%95%B0%E5%AD%A6/%E4%BA%BA%E6%95%99%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E4%B9%9D%E5%B9%B4%E7%BA%A7/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E6%95%B0%E5%AD%A6%E4%B9%9D%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=61",
+          "diagnostic_questions": [
+            "math.compare-distances-on-a-constructed-perpendicular-bisector.q1",
+            "math.compare-distances-on-a-constructed-perpendicular-bisector.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.track-what-stays-fixed-in-a-folding-rhombus",
+      "title": "跟踪伸缩架张合时边、角和两条对角线的变化",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第8章 四边形",
+      "section": "8.1 四边形",
+      "goal": "跟踪伸缩架张合时边、角和两条对角线的变化。",
+      "explanation": "忽略杆的形变，先给四根杆标上固定长度。张合时只让接头转动，观察框的宽和高。框的四边都没有换，周长不变，原来的角度和对角线长可以改变。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第8章 四边形",
+          "chapter": "8.1 四边形 · 第4页 · 跟踪伸缩架张合时边、角和两条对角线的变化",
+          "location": "印刷第 4 页。按图 8.1-4 观察铰接木架张开与收拢的过程。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1784b949-fbff-41aa-b6bc-e0bb0799d37f.t/zh-CN/1772437541306/transcode/image/11.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1784b949-fbff-41aa-b6bc-e0bb0799d37f&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.track-what-stays-fixed-in-a-folding-rhombus.q1",
+            "math.track-what-stays-fixed-in-a-folding-rhombus.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.reconstruct-a-damaged-trapezoid-from-its-base-angles",
+      "title": "用梯形两底的平行关系复原残片上的缺角",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第8章 四边形",
+      "section": "8.1 四边形",
+      "goal": "用梯形两底的平行关系复原残片上的缺角。",
+      "explanation": "沿每条腰找两个内角，它们是两条平行线的同旁内角。先标出所在的腰再求补角，防止按对角或按同一底边误配。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第8章 四边形",
+          "chapter": "8.1 四边形 · 第5页 · 用梯形两底的平行关系复原残片上的缺角",
+          "location": "印刷第 5 页。练习 2 由残片保留的两个角和上下底的位置还原另两个内角。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1784b949-fbff-41aa-b6bc-e0bb0799d37f.t/zh-CN/1772437541306/transcode/image/12.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1784b949-fbff-41aa-b6bc-e0bb0799d37f&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.reconstruct-a-damaged-trapezoid-from-its-base-angles.q1",
+            "math.reconstruct-a-damaged-trapezoid-from-its-base-angles.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths",
+      "title": "按对角线交点拆段比较两条对角线之和与两条对边之和",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第8章 四边形",
+      "section": "习题8.1 第1题",
+      "goal": "按对角线交点拆段比较两条对角线之和与两条对边之和。",
+      "explanation": "在凸四边形内标交点 O。要和哪一对边比较，就在以那两条边为底的两个三角形中分别用三角形两边之和大于第三边，再把四条短段接回两条对角线。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第8章 四边形",
+          "chapter": "习题8.1 第1题 · 第6页 · 按对角线交点拆段比较两条对角线之和与两条对边之和",
+          "location": "印刷第 6 页。第 1 题要求比较 AC＋BD 和 AB＋CD 并说明理由。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1784b949-fbff-41aa-b6bc-e0bb0799d37f.t/zh-CN/1772437541306/transcode/image/13.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1784b949-fbff-41aa-b6bc-e0bb0799d37f&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths.q1",
+            "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.recover-equal-remainders-for-opposite-corner-triangles",
+      "title": "从平行四边形对边上扣去等长段，补齐两角处的全等条件",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第8章 四边形",
+      "section": "8.2 平行四边形 例1",
+      "goal": "从平行四边形对边上扣去等长段，补齐两角处的全等条件。",
+      "explanation": "围绕两个相等的对角找夹边。若已知的是远离角顶点的那段，就用等长的整边减去相等小段，再检查相等的角是不是夹角。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第8章 四边形",
+          "chapter": "8.2 平行四边形 例1 · 第8页 · 从平行四边形对边上扣去等长段，补齐两角处的全等条件",
+          "location": "印刷第 8 页。例 1 从两组对边上的点构造角部三角形，先把已知小段换成需要的余段。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1784b949-fbff-41aa-b6bc-e0bb0799d37f.t/zh-CN/1772437541306/transcode/image/15.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1784b949-fbff-41aa-b6bc-e0bb0799d37f&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.recover-equal-remainders-for-opposite-corner-triangles.q1",
+            "math.recover-equal-remainders-for-opposite-corner-triangles.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.recover-a-central-cut-from-one-half-and-the-perimeter",
+      "title": "由中心截线的平分关系还原整段并核对局部周长",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第8章 四边形",
+      "section": "8.2 平行四边形 例3与练习",
+      "goal": "由中心截线的平分关系还原整段并核对局部周长。",
+      "explanation": "先写清端点，再区分整条对角线、过中心的截线以及三角形实际取用的半段。相对的两边平行，结合相等的半对角线可证中心两侧的截段等长。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第8章 四边形",
+          "chapter": "8.2 平行四边形 例3与练习 · 第10页 · 由中心截线的平分关系还原整段并核对局部周长",
+          "location": "印刷第 10 页。例 3 研究过中心的截线。练习 1 只取两条对角线的一半算三角形周长。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1784b949-fbff-41aa-b6bc-e0bb0799d37f.t/zh-CN/1772437541306/transcode/image/17.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1784b949-fbff-41aa-b6bc-e0bb0799d37f&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.recover-a-central-cut-from-one-half-and-the-perimeter.q1",
+            "math.recover-a-central-cut-from-one-half-and-the-perimeter.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.match-opposite-remainders-to-prove-a-new-parallelogram",
+      "title": "在平行四边形对边上同向截取等长段，判定新四边形",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第8章 四边形",
+      "section": "8.2 平行四边形 例4",
+      "goal": "在平行四边形对边上同向截取等长段，判定新四边形。",
+      "explanation": "按新四边形的顶点顺序圈出一组对边。先用原图确认平行，再用等量相减或给出的分点证明这同一组等长。不能把一组对边平行和另一组对边等长合用。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第8章 四边形",
+          "chapter": "8.2 平行四边形 例4 · 第12页 · 在平行四边形对边上同向截取等长段，判定新四边形",
+          "location": "印刷第 12 页。例 4 用一组对边平行且相等判定内接的四边形。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1784b949-fbff-41aa-b6bc-e0bb0799d37f.t/zh-CN/1772437541306/transcode/image/19.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1784b949-fbff-41aa-b6bc-e0bb0799d37f&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.match-opposite-remainders-to-prove-a-new-parallelogram.q1",
+            "math.match-opposite-remainders-to-prove-a-new-parallelogram.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.find-a-common-third-side-in-two-midsegment-triangles",
+      "title": "找出两个三角形共用的第三边，比较两条中位线",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第8章 四边形",
+      "section": "8.2 平行四边形 例6",
+      "goal": "找出两个三角形共用的第三边，比较两条中位线。",
+      "explanation": "把每对中点放回所属的三角形，找出没有中点的那一边。若两次找到同一边，两段都平行于它且都是它的一半。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第8章 四边形",
+          "chapter": "8.2 平行四边形 例6 · 第17页 · 找出两个三角形共用的第三边，比较两条中位线",
+          "location": "印刷第 17 页。例 6 在两个不同三角形里各取一条中位线，用同一条边比较它们。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1784b949-fbff-41aa-b6bc-e0bb0799d37f.t/zh-CN/1772437541306/transcode/image/24.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1784b949-fbff-41aa-b6bc-e0bb0799d37f&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.find-a-common-third-side-in-two-midsegment-triangles.q1",
+            "math.find-a-common-third-side-in-two-midsegment-triangles.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.use-the-sixty-degree-central-angle-in-a-rectangle",
+      "title": "利用矩形中心的六十度角从一条边反求对角线",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "unit": "第8章 四边形",
+      "section": "8.3 特殊的平行四边形 例1",
+      "goal": "利用矩形中心的六十度角从一条边反求对角线。",
+      "explanation": "矩形的两条对角线等长又互相平分，所以中心到四个顶点的距离相等。若某条边对着 60° 的中心角，相应三角形为等边三角形，该边恰等于半条对角线。",
+      "source": "moe-math-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "青岛版（平台教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第8章 四边形",
+          "chapter": "8.3 特殊的平行四边形 例1 · 第22页 · 利用矩形中心的六十度角从一条边反求对角线",
+          "location": "印刷第 22 页。例 1 先把相邻的中心角换成 60°，再用等边三角形求整条对角线。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1784b949-fbff-41aa-b6bc-e0bb0799d37f.t/zh-CN/1772437541306/transcode/image/29.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1784b949-fbff-41aa-b6bc-e0bb0799d37f&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.use-the-sixty-degree-central-angle-in-a-rectangle.q1",
+            "math.use-the-sixty-degree-central-angle-in-a-rectangle.q2"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -370441,6 +370806,162 @@
       "unlocks": "math.regroup-histogram-columns-to-draw-service-category-sectors",
       "reason": "把各时间段合并后再说明占比，像读英文海陆比例一样先核对分母是否覆盖全体。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "math.fixed-coordinate-describes-parallel-line-locus",
+      "unlocks": "math.test-a-curve-by-a-vertical-slice",
+      "strength": "helpful",
+      "reason": "把 x 固定为一个数，所有可能的对应点就在同一条竖线上。"
+    },
+    {
+      "prerequisite": "physics.pool-distance-and-time-when-the-same-motion-trial-is-divided-into-segments",
+      "unlocks": "math.test-a-curve-by-a-vertical-slice",
+      "strength": "helpful",
+      "reason": "读取一趟行程的累计路程图时，一个时刻只能有一个累计读数。相同路程却可能持续一段时间。"
+    },
+    {
+      "prerequisite": "math.calculate-a-sum-of-squared-deviations-from-the-correct-center",
+      "unlocks": "math.compare-mean-squared-deviation-with-unequal-counts",
+      "strength": "helpful",
+      "reason": "逐个算出离差平方和后，还需核对每组有多少条记录。"
+    },
+    {
+      "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+      "unlocks": "math.compare-mean-squared-deviation-with-unequal-counts",
+      "strength": "helpful",
+      "reason": "比较两轮重复读数的波动时，先核对重复次数，避免把记录较多造成的总和增加当成单次变化大。"
+    },
+    {
+      "prerequisite": "math.model-distance-before-a-stop-from-linearly-decreasing-speed",
+      "unlocks": "math.verify-a-quadratic-distance-rule-with-a-later-row",
+      "strength": "helpful",
+      "reason": "先界定运动规则适用的时间段，再选该段中没有参与求系数的数据核查。"
+    },
+    {
+      "prerequisite": "physics.pool-distance-and-time-when-the-same-motion-trial-is-divided-into-segments",
+      "unlocks": "math.verify-a-quadratic-distance-rule-with-a-later-row",
+      "strength": "helpful",
+      "reason": "实测表可能记累计路程，也可能记每一段的路程。验证之前要把起点和计时方式统一。"
+    },
+    {
+      "prerequisite": "math.prove-perpendicular-bisector-point-equidistant-from-endpoints",
+      "unlocks": "math.compare-distances-on-a-constructed-perpendicular-bisector",
+      "strength": "helpful",
+      "reason": "把 P 放回 AM 的垂直平分线上，先确认它到哪两个端点等距。"
+    },
+    {
+      "prerequisite": "physics.sk8u-mirror-record",
+      "unlocks": "math.compare-distances-on-a-constructed-perpendicular-bisector",
+      "strength": "helpful",
+      "reason": "平面镜实验先沿法线量物距、像距，再检查对应点是否等距。作图时也要核对哪段垂直、哪两段由中垂线保证相等。"
+    },
+    {
+      "prerequisite": "math.compare-distances-on-a-constructed-perpendicular-bisector",
+      "unlocks": "math.conic-translate-equal-distance-to-a-focus-and-a-directrix-into-the-parabola-definition",
+      "strength": "helpful",
+      "reason": "先用垂直平分线性质证明 PA＝PM，再把 PM 认作点到直线的距离，就能理解后续的等距轨迹。"
+    },
+    {
+      "prerequisite": "math.triangle-rigidity-under-fixed-side-lengths-and-diagonal-bracing",
+      "unlocks": "math.track-what-stays-fixed-in-a-folding-rhombus",
+      "strength": "helpful",
+      "reason": "铰接四边形可以改变形状。添一条定长斜撑后，两个三角形同时限制它的活动。"
+    },
+    {
+      "prerequisite": "physics.reason-about-elastic-potential-energy-only-from-recoverable-deformation",
+      "unlocks": "math.track-what-stays-fixed-in-a-folding-rhombus",
+      "strength": "helpful",
+      "reason": "伸缩架靠关节转动扩大跨度，弹性材料可以靠自身伸长。先辨认究竟哪段长度发生改变。"
+    },
+    {
+      "prerequisite": "math.derive-opposite-angle-equality-and-adjacent-supplementarity-in-parallelograms",
+      "unlocks": "math.reconstruct-a-damaged-trapezoid-from-its-base-angles",
+      "strength": "helpful",
+      "reason": "从平行四边形求角中取出一组平行线的推理，只使用梯形中已经确认平行的两底。"
+    },
+    {
+      "prerequisite": "chinese.exposition-structure-relationship",
+      "unlocks": "math.reconstruct-a-damaged-trapezoid-from-its-base-angles",
+      "strength": "helpful",
+      "reason": "读修复记录先还原残存边的位置关系，再按边界顺序给顶点标名，避免左右两端互换。"
+    },
+    {
+      "prerequisite": "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities",
+      "unlocks": "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths",
+      "strength": "helpful",
+      "reason": "先把两条对角线拆成四段，再选择两条互不相邻的边，使每段只在一个三角形中出现。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths",
+      "strength": "helpful",
+      "reason": "地图上比较经过同一中转点的两条折线与两段直达线时，用同一比例尺还原各段，大小关系保持。"
+    },
+    {
+      "prerequisite": "math.prove-opposite-sides-equal-in-a-parallelogram-using-a-diagonal-and-asa",
+      "unlocks": "math.recover-equal-remainders-for-opposite-corner-triangles",
+      "strength": "helpful",
+      "reason": "先证明平行四边形的对边相等，再用整边减去等长的已知段，给角部证明补上所需的一边。"
+    },
+    {
+      "prerequisite": "chinese.exposition-structure-relationship",
+      "unlocks": "math.recover-equal-remainders-for-opposite-corner-triangles",
+      "strength": "helpful",
+      "reason": "逐句对应“从哪一端量”和“留下哪一段”，将条件转写为位置一致的两条减法式。"
+    },
+    {
+      "prerequisite": "math.prove-a-central-chord-through-a-parallelogram-diagonal-intersection-is-bisected",
+      "unlocks": "math.recover-a-central-cut-from-one-half-and-the-perimeter",
+      "strength": "helpful",
+      "reason": "先证明过中心的截线被平分，再把已知半段换成整段，或按局部周长反求半段。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.recover-a-central-cut-from-one-half-and-the-perimeter",
+      "strength": "helpful",
+      "reason": "按比例尺还原图上长度前，先判断量到的是整条路还是从中点到端点的一半。"
+    },
+    {
+      "prerequisite": "math.prove-a-parallelogram-from-the-same-opposite-pair-being-parallel-and-equal",
+      "unlocks": "math.match-opposite-remainders-to-prove-a-new-parallelogram",
+      "strength": "helpful",
+      "reason": "原定理需要同一组对边平行又等长。分点题须先从整边中算出能作为新对边的两段。"
+    },
+    {
+      "prerequisite": "geography.campus-mapping-drainage-and-access-layout",
+      "unlocks": "math.match-opposite-remainders-to-prove-a-new-parallelogram",
+      "strength": "helpful",
+      "reason": "比较平行校道上两个入口的位置，要先说清测量起点和方向，再判断两段道路能否围出平行四边形。"
+    },
+    {
+      "prerequisite": "math.identify-a-triangle-midsegment-by-two-side-midpoints-and-distinguish-medians",
+      "unlocks": "math.find-a-common-third-side-in-two-midsegment-triangles",
+      "strength": "helpful",
+      "reason": "先核对两点是否分别是同一个三角形两边的中点，再转到第二个三角形寻找共同第三边。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.find-a-common-third-side-in-two-midsegment-triangles",
+      "strength": "helpful",
+      "reason": "在同一张地图上，用两处不同的测量三角形估计同一段距离，换算前先统一中位线与底边的倍数关系。"
+    },
+    {
+      "prerequisite": "math.certify-a-square-from-bisecting-equal-perpendicular-diagonals-and-test-missing-conditions",
+      "unlocks": "math.use-the-sixty-degree-central-angle-in-a-rectangle",
+      "strength": "helpful",
+      "reason": "先把平分和等长合起来得到四条半对角线等长，才能用中心角判断小三角形。"
+    },
+    {
+      "prerequisite": "chinese.exposition-structure-relationship",
+      "unlocks": "math.use-the-sixty-degree-central-angle-in-a-rectangle",
+      "strength": "helpful",
+      "reason": "把“相邻中心角互补”“半对角线等长”和“整段加倍”按依赖关系排序，可以检查说明中的跳步。"
+    },
+    {
+      "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+      "unlocks": "math.interpret-signed-deviations-and-their-zero-sum",
+      "strength": "helpful",
+      "reason": "读海拔先找海平面这个基准，读偏差则先找题设的平均值。正负都要相对于指定基准来解释。"
     }
   ],
   "questions": [
@@ -690796,7 +691317,7 @@
     },
     {
       "type": "choice",
-      "prompt": "袋中要有12枚同样大小的棋子。希望摸到青色的机会为1/4，余下都为白色。青、白各应放几枚？",
+      "prompt": "袋中放 12 枚棋子，每枚被摸到的机会相同。希望摸到青色的概率为 1/4，余下都为白色。青、白各应放几枚？",
       "options": [
         "1枚、11枚",
         "4枚、8枚",
@@ -690888,7 +691409,7 @@
       ],
       "correct": 0,
       "hint": "三个不同的标签并不能说明它们的出现机制对称。",
-      "feedback": "先用可比的试验记录估计频率。只有另有等可能机制时才能直接按三个名称均分。",
+      "feedback": "用甲出现的次数除以总次数得到频率，再用同条件下大量记录的频率估计概率。只有三种结果等可能时才能直接按名称均分。",
       "id": "math.audit-equiprobability-from-the-randomization-mechanism.bnu7l-probability-p80-transfer",
       "topic": "math.audit-equiprobability-from-the-randomization-mechanism",
       "transfer": true,
@@ -695213,7 +695734,7 @@
       "options": [
         "a 的指数应为 2",
         "b 的指数应为 6",
-        "平方后的首个因式为正，乘上后面的负因式应带负号",
+        "第一组平方得 a⁴b²，再乘 −b³，结果的系数应为 −1",
         "两部分都要平方，所以最后为正"
       ],
       "correct": 2,
@@ -695413,7 +695934,7 @@
       "type": "choice",
       "transfer": true,
       "textbook_only": true,
-      "prompt": "已知 (kx²＋x−1)(3x²−2) 的最高次项是 −12x⁴。常数 k 是多少？",
+      "prompt": "已知 (kx²＋x−1)(3x−2) 的最高次项是 −12x³。常数 k 是多少？",
       "options": [
         "−4",
         "−12",
@@ -695421,8 +695942,8 @@
         "−6"
       ],
       "correct": 0,
-      "hint": "四次项只可能来自两个二次项相乘。",
-      "feedback": "四次项系数为 3k，由 3k＝−12 得 k＝−4。"
+      "hint": "三次项只可能来自二次项与一次项相乘。",
+      "feedback": "三次项系数为 3k，由 3k＝−12 得 k＝−4。"
     },
     {
       "id": "math.square-difference-factorization.bnu7l-polynomial-p18-basic",
@@ -696263,7 +696784,7 @@
       "type": "choice",
       "transfer": true,
       "textbook_only": true,
-      "prompt": "三角形标牌的底边标作 PQ，顶点为 R，两腰不与底边等长。已知 PR 长 18 厘米，PQ 长 22 厘米，周长是多少？",
+      "prompt": "一块等腰三角形标牌的底边是 PQ，顶角在 R，两腰与底边不等长。已知 PR 长 18 厘米，PQ 长 22 厘米，周长是多少？",
       "options": [
         "62 厘米",
         "58 厘米",
@@ -738742,7 +739263,7 @@
       "transfer": true,
       "hint": "总路程除以每秒路程。",
       "type": "number",
-      "prompt": "同种信号走过6×10⁷千米用了多少秒？",
+      "prompt": "信号以每秒 3×10⁵ 千米的速度匀速传播，走过 6×10⁷ 千米用了多少秒？",
       "value": 200,
       "tolerance": 0,
       "unit": "",
@@ -739011,7 +739532,7 @@
       "transfer": false,
       "hint": "最后一项与除式相同。",
       "type": "number",
-      "prompt": "当x不为0，(12x³−8x²＋4x)÷4x所得多项式的常数项是多少？",
+      "prompt": "当 x 不为 0 时，(12x³−8x²＋4x)÷(4x) 所得多项式的常数项是多少？",
       "value": 1,
       "tolerance": 0,
       "unit": "",
@@ -739714,7 +740235,7 @@
       "transfer": true,
       "hint": "先算每一份对应的圆心角。",
       "type": "number",
-      "prompt": "转盘上蓝、黄、白三色的概率比应为2比3比4。白色区域比蓝色多多少度？",
+      "prompt": "转盘指针停在各个方向的机会相同。蓝、黄、白三色的概率比为 2 比 3 比 4，白色区域的圆心角比蓝色区域的大多少度？",
       "value": 80,
       "tolerance": 0,
       "unit": "",
@@ -739966,7 +740487,7 @@
       "transfer": true,
       "hint": "先借对顶角确定一个锐角。",
       "type": "number",
-      "prompt": "上题中其中一个交点处的锐角为38°，另一个三角形中不在交点的锐角是多少度？",
+      "prompt": "两个直角三角形在同一交点处的锐角互为对顶角。第一个三角形在交点处的锐角是 38°，第二个三角形的另一个锐角是多少度？",
       "value": 52,
       "tolerance": 0,
       "unit": "",
@@ -739996,7 +740517,7 @@
       "transfer": true,
       "hint": "全等以后哪两条边对应？",
       "type": "number",
-      "prompt": "保持上述条件，若AC＝2x＋3、BD＝17，求x。",
+      "prompt": "线段 AB 与 CD 交于 O，且 O 是两条线段的中点。已知 AC＝2x＋3，BD＝17，求 x。",
       "value": 7,
       "tolerance": 0,
       "unit": "",
@@ -740084,7 +740605,7 @@
       "transfer": true,
       "hint": "先求整条对应边。",
       "type": "number",
-      "prompt": "若在草地上把对应边DE分成17.5米和8.5米两段，隔水距离AB是多少米？",
+      "prompt": "测量员已知 △ABC≌△DEF。草地上的 DE 被分成 17.5 米和 8.5 米两段，隔水距离 AB 是多少米？",
       "value": 26,
       "tolerance": 0,
       "unit": "",
@@ -740226,7 +740747,7 @@
       "transfer": true,
       "hint": "两条垂线段分别对应。",
       "type": "number",
-      "prompt": "沿用这个全等关系，若CA＝3x−2、DB＝10，x是多少？",
+      "prompt": "已知 △CAG≌△DBG，CA＝3x−2，DB＝10。求 x。",
       "value": 4,
       "tolerance": 0,
       "unit": "",
@@ -740310,7 +740831,7 @@
       "transfer": true,
       "hint": "对称轴若存在，至少有哪两条边等长？",
       "type": "number",
-      "prompt": "取其中一枚不等边三角形单独印在纸上。这个三角形自身有几条对称轴？",
+      "prompt": "一枚图标的外轮廓是三边互不相等的三角形。这个三角形自身有几条对称轴？",
       "value": 0,
       "tolerance": 0,
       "unit": "",
@@ -740450,7 +740971,7 @@
       "transfer": true,
       "hint": "看底边上的中线。",
       "type": "number",
-      "prompt": "同一等腰三角形底边长18厘米，顶角平分线与底边交于D。D到任一底边端点的距离是多少厘米？",
+      "prompt": "等腰三角形的底边长 18 厘米，顶角平分线与底边交于 D。D 到任一底边端点的距离是多少厘米？",
       "value": 9,
       "tolerance": 0,
       "unit": "",
@@ -740676,7 +741197,7 @@
       "transfer": true,
       "hint": "问经过几天，而非一共记录几天。",
       "type": "number",
-      "prompt": "同一周最早一次与最后一次日均温为16℃的日期相距几天？",
+      "prompt": "周一至周日的日均温依次为 16、18、17、18、19、18、16℃。最早一次与最后一次日均温为 16℃ 的日期相距几天？",
       "value": 6,
       "tolerance": 0,
       "unit": "",
@@ -882969,6 +883490,366 @@
       "correct": 2,
       "hint": "把班名和活动名写成一对。交换行列时这两个标签都不能丢。",
       "feedback": "18 对应乙班和阅读。交换后应找到乙班这一簇，再按阅读的图例找柱，高度仍为 18 人。"
+    },
+    {
+      "id": "math.test-a-curve-by-a-vertical-slice.q1",
+      "topic": "math.test-a-curve-by-a-vertical-slice",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "某条曲线上有 A(2，1)、B(2，5)。若横坐标表示输入，哪个判断有充分依据？",
+      "options": [
+        "两个点都在第一象限，所以 y 是 x 的函数。",
+        "输入 2 有两个不同的输出，y 不是 x 的函数。",
+        "纵坐标不同，所以还不能判断。"
+      ],
+      "correct": 1,
+      "hint": "分别写下 A、B 的横坐标，再数对应的纵坐标。",
+      "feedback": "竖线 x＝2 至少有两个不同交点，输出 1 和 5 同时对应输入 2，已经违背唯一性。"
+    },
+    {
+      "id": "math.test-a-curve-by-a-vertical-slice.q2",
+      "topic": "math.test-a-curve-by-a-vertical-slice",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "小车在第 3 到第 5 分钟一直停车。图象是一条从左至右延伸的折线，每条竖线在记录时段内都恰好与折线交于一点。停车时段是一条水平线段。累计路程是时间的函数吗？",
+      "options": [
+        "不是，水平线与图象有多个交点。",
+        "是，不同时刻可以对应相同路程。",
+        "不是，停车时路程不变。"
+      ],
+      "correct": 1,
+      "hint": "竖线固定时间，水平线固定路程。题目以哪个量为输入？",
+      "feedback": "每个时刻只对应一个路程。停车使多个时刻共用一个读数，并未给同一时刻两个路程。"
+    },
+    {
+      "id": "math.compare-mean-squared-deviation-with-unequal-counts.q1",
+      "topic": "math.compare-mean-squared-deviation-with-unequal-counts",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "甲有 4 个数，离差平方和是 12。乙有 8 个数，离差平方和是 16。按课本方差公式，哪组波动更小？",
+      "options": [
+        "甲组，平方和只有 12。",
+        "两组相同，离差相加都等于 0。",
+        "乙组，方差为 2。"
+      ],
+      "correct": 2,
+      "hint": "每组分别用平方和除以自己的数据个数。",
+      "feedback": "甲的方差是 12÷4＝3，乙是 16÷8＝2。正负离差相加为零不能说明波动一样。"
+    },
+    {
+      "id": "math.compare-mean-squared-deviation-with-unequal-counts.q2",
+      "topic": "math.compare-mean-squared-deviation-with-unequal-counts",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一组 5 次测量的离差平方和是 20。整理时每条数据都被完整抄了两遍，表中共有 10 条。按这 10 条计算的方差是多少？",
+      "options": [
+        "2",
+        "8",
+        "4"
+      ],
+      "correct": 2,
+      "hint": "每个数的出现次数都加倍，先想平均数是否会变。",
+      "feedback": "平均数不变，每个离差平方出现两次，平方和变为 40。40÷10＝4。重复抄写没有增加独立测量的次数。"
+    },
+    {
+      "id": "math.verify-a-quadratic-distance-rule-with-a-later-row.q1",
+      "topic": "math.verify-a-quadratic-distance-rule-with-a-later-row",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "在 0 至 4 秒内，用前 3 行记录得到候选式 s＝2t²＋t。第 4 行为 t＝3 秒、累计路程 21 米。复查结果如何？",
+      "options": [
+        "算得 21 米，该行吻合。",
+        "算得 15 米，该行不吻合。",
+        "算得 39 米，该行不吻合。"
+      ],
+      "correct": 0,
+      "hint": "先算 3 的平方，再乘 2。",
+      "feedback": "s＝2×9＋3＝21。新记录和候选式在第 3 秒末的读数相同。"
+    },
+    {
+      "id": "math.verify-a-quadratic-distance-rule-with-a-later-row.q2",
+      "topic": "math.verify-a-quadratic-distance-rule-with-a-later-row",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两个候选路程公式为 s＝t²＋2t 和 s＝2t²＋t，单位为米和秒。它们在 0、1 秒都与记录相符。新读数为 2 秒末累计 8 米。哪种判断成立？",
+      "options": [
+        "这行支持第二个式子，排除第一个。",
+        "前两行相同，两个式子一定都通过。",
+        "这行支持第一个式子，排除第二个。"
+      ],
+      "correct": 2,
+      "hint": "把同一个新时刻分别代入两个式子。",
+      "feedback": "第一个值为 4＋4＝8，第二个为 8＋2＝10。新记录可以区分两个候选式，但不能证明其他时刻都符合。"
+    },
+    {
+      "id": "math.compare-distances-on-a-constructed-perpendicular-bisector.q1",
+      "topic": "math.compare-distances-on-a-constructed-perpendicular-bisector",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "M 在横轴上，P 在 AM 的垂直平分线上，且 PM 垂直横轴。已知 PA＝5。P 到横轴的距离是多少？",
+      "options": [
+        "5",
+        "2.5",
+        "10"
+      ],
+      "correct": 0,
+      "hint": "哪一段等于 PA？哪一段是到横轴的垂线段？",
+      "feedback": "由中垂线性质得 PM＝PA＝5。M 在横轴上且 PM 垂直横轴，所以 PM 的长就是所求距离。"
+    },
+    {
+      "id": "math.compare-distances-on-a-constructed-perpendicular-bisector.q2",
+      "topic": "math.compare-distances-on-a-constructed-perpendicular-bisector",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "画图时 P 仍在 AM 的垂直平分线上，M 仍在横轴上，P 在横轴上方，但 PM 改为斜线段。哪句话仍然成立？",
+      "options": [
+        "PA＝PM，所以 PM 就是点到横轴的距离。",
+        "PA＝PM，但 PM 大于 P 到横轴的距离。",
+        "PM 不再竖直，因此 PA 不可能等于 PM。"
+      ],
+      "correct": 1,
+      "hint": "把“到两端点等距”和“沿垂线量距离”分开检查。",
+      "feedback": "等距由中垂线保证。斜线段长大于从 P 到横轴的垂线段长，不能代替垂距。"
+    },
+    {
+      "id": "math.track-what-stays-fixed-in-a-folding-rhombus.q1",
+      "topic": "math.track-what-stays-fixed-in-a-folding-rhombus",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "四根各长 12 厘米的硬杆首尾用可转动接头连成菱形框。缓慢把框拉宽，哪一个量一定不变？",
+      "options": [
+        "左右两端的距离",
+        "四边的总长",
+        "上端的内角"
+      ],
+      "correct": 1,
+      "hint": "区分硬杆本身与两个不相邻接头之间的距离。",
+      "feedback": "始终是这四根杆，周长保持 48 厘米。左右两端不相邻，间距会随张合改变。"
+    },
+    {
+      "id": "math.track-what-stays-fixed-in-a-folding-rhombus.q2",
+      "topic": "math.track-what-stays-fixed-in-a-folding-rhombus",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "一个菱形伸缩架的水平和竖直对角线原来分别长 12 厘米和 16 厘米。杆长不变，水平对角线后来变为 16 厘米。竖直对角线变为多少？",
+      "options": [
+        "12 厘米",
+        "16 厘米",
+        "20 厘米"
+      ],
+      "correct": 0,
+      "hint": "菱形对角线互相垂直平分，把每条长度先减半。",
+      "feedback": "原来半对角线为 6 和 8，杆长为 10。后来水平半长为 8，竖直半长为 6，整条为 12 厘米。"
+    },
+    {
+      "id": "math.reconstruct-a-damaged-trapezoid-from-its-base-angles.q1",
+      "topic": "math.reconstruct-a-damaged-trapezoid-from-its-base-angles",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "梯形 ABCD 的顶点按边界顺序排列，AD∥BC，∠A＝112°，∠D＝95°。∠B 是多少？",
+      "options": [
+        "85°",
+        "112°",
+        "68°"
+      ],
+      "correct": 2,
+      "hint": "经过 A 和 B 的是哪一条腰？",
+      "feedback": "AB 截两条平行底边，∠A＋∠B＝180°，所以 ∠B＝68°。85° 对应另一条腰。"
+    },
+    {
+      "id": "math.reconstruct-a-damaged-trapezoid-from-its-base-angles.q2",
+      "topic": "math.reconstruct-a-damaged-trapezoid-from-its-base-angles",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "修复记录写着“四边形 PQRS 中 PQ∥RS”。残片上 ∠P＝76°、∠Q＝104°，修复者据此说它恰好只有一组对边平行。怎样检查这份记录？",
+      "options": [
+        "两角互补还会推出 PS∥QR，与“只有一组”矛盾。",
+        "两角不同，所以另两边一定不平行。",
+        "只要两角之和小于 360°，记录就没有矛盾。"
+      ],
+      "correct": 0,
+      "hint": "把 PQ 看作截线，看它两端的内角。",
+      "feedback": "76°＋104°＝180°，由同旁内角互补可判 PS∥QR。连同 PQ∥RS 已有两组对边平行，需要重新核对图形类别或读数。"
+    },
+    {
+      "id": "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths.q1",
+      "topic": "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "凸四边形 ABCD 的对角线 AC、BD 交于 O。已有 AO＋BO＞AB，配上哪条式子相加能得到 AC＋BD＞AB＋CD？",
+      "options": [
+        "CO＋DO＞CD",
+        "AO＋DO＞AD",
+        "BO＋CO＞BC"
+      ],
+      "correct": 0,
+      "hint": "检查第一条式子还没有用到哪两段。",
+      "feedback": "余下 CO、DO 在三角形 COD 中相加大于 CD。四段相加恰等于 AC＋BD。"
+    },
+    {
+      "id": "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths.q2",
+      "topic": "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "凸四边形的两条对角线总长是 22。已知一条边 AD＝9，和它相对的边 BC 的长必满足哪项？",
+      "options": [
+        "BC＝13",
+        "BC＜13",
+        "BC＞13"
+      ],
+      "correct": 1,
+      "hint": "把交点到 A、D 的两段合用，再看另外两段。",
+      "feedback": "分别在 AOD、BOC 两个三角形中用两边和大于第三边，得到 22＞AD＋BC。代入 AD＝9 得 BC＜13。"
+    },
+    {
+      "id": "math.recover-equal-remainders-for-opposite-corner-triangles.q1",
+      "topic": "math.recover-equal-remainders-for-opposite-corner-triangles",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "平行四边形 ABCD 中，E 在 AB 上，F 在 CD 上。BE＝DF＝3，AB＝11。AE 和 CF 各长多少？",
+      "options": [
+        "都为 3",
+        "都为 8",
+        "AE 为 8，CF 为 3"
+      ],
+      "correct": 1,
+      "hint": "先从 CD 标出 DF，再找 CF。",
+      "feedback": "AB＝CD＝11。两条整边分别减去 BE、DF，余下 AE、CF 都长 8。"
+    },
+    {
+      "id": "math.recover-equal-remainders-for-opposite-corner-triangles.q2",
+      "topic": "math.recover-equal-remainders-for-opposite-corner-triangles",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "平行四边形 ABCD 中，E、F、G、H 分别在 AB、CD、AD、CB 内部，BE＝DF，AG＝CH。要证 EG＝FH，哪组条件可以直接判两个角部三角形全等？",
+      "options": [
+        "AE＝CF，AG＝CH，∠EAG＝∠FCH",
+        "BE＝DF，AG＝CH，∠EAG＝∠FCH",
+        "AE＝CF，AG＝CH，∠AEG＝∠CFH 已知"
+      ],
+      "correct": 0,
+      "hint": "写出三角形 AEG 与 CFH 实际包含的两条夹边。",
+      "feedback": "整边减等长段得 AE＝CF。平行四边形的 A、C 两角相等，配合 AG＝CH 可用边角边。BE 和 DF 不在这两个小三角形内。"
+    },
+    {
+      "id": "math.recover-a-central-cut-from-one-half-and-the-perimeter.q1",
+      "topic": "math.recover-a-central-cut-from-one-half-and-the-perimeter",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "平行四边形 ABCD 的对角线交于 O。过 O 的直线分别交 AD、BC 于 E、F。OE＝4.5 厘米，EF 是多少？",
+      "options": [
+        "4.5 厘米",
+        "2.25 厘米",
+        "9 厘米"
+      ],
+      "correct": 2,
+      "hint": "绕 O 转半周时，AD 会落到哪一边？",
+      "feedback": "平行四边形绕中心 O 转半周后 E 与 F 重合，OE＝OF。EF 是两段之和，即 9 厘米。"
+    },
+    {
+      "id": "math.recover-a-central-cut-from-one-half-and-the-perimeter.q2",
+      "topic": "math.recover-a-central-cut-from-one-half-and-the-perimeter",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "平行四边形 ABCD 中，对角线交于 O。三角形 AOB 的周长为 24，AB＝10，AC＝12。BD 是多少？",
+      "options": [
+        "8",
+        "16",
+        "4"
+      ],
+      "correct": 1,
+      "hint": "先扣 AB 和半条 AC，最后判断剩下的是 OB 还是 BD。",
+      "feedback": "AO＝6，OB＝24－10－6＝8。对角线互相平分，BD＝2OB＝16。"
+    },
+    {
+      "id": "math.match-opposite-remainders-to-prove-a-new-parallelogram.q1",
+      "topic": "math.match-opposite-remainders-to-prove-a-new-parallelogram",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "平行四边形 ABCD 中 E 在 AD 上，F 在 BC 上，AE＝CF。用一组对边平行且相等判定 EBFD 时应比较谁？",
+      "options": [
+        "ED 和 BF",
+        "AE 和 CF",
+        "EB 和 BF"
+      ],
+      "correct": 0,
+      "hint": "先按 E、B、F、D 的顺序描一遍边界。",
+      "feedback": "ED 与 BF 是新图形的一对对边，分别在平行的 AD 与 BC 上。由 AD＝BC 及 AE＝CF 得 ED＝BF。"
+    },
+    {
+      "id": "math.match-opposite-remainders-to-prove-a-new-parallelogram.q2",
+      "topic": "math.match-opposite-remainders-to-prove-a-new-parallelogram",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两条平行等长的线段 AD、BC 均从左往右标记，长 15。E 在 AD 上距 A 为 4。要让 EBFD 成为平行四边形，应从左端 B 向右量多远放 F？",
+      "options": [
+        "4",
+        "7.5",
+        "11"
+      ],
+      "correct": 2,
+      "hint": "对应 ED 的是从 B 出发的哪一段？",
+      "feedback": "ED＝15－4＝11。要与 ED 平行且等长，BF 就应为 11，余下 FC 才是 4。"
+    },
+    {
+      "id": "math.find-a-common-third-side-in-two-midsegment-triangles.q1",
+      "topic": "math.find-a-common-third-side-in-two-midsegment-triangles",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "三角形 ABC 与 DBC 共用 BC。E、F 分别是 AB、AC 的中点，G、H 分别是 DB、DC 的中点。BC＝18。EF 和 GH 各长多少？",
+      "options": [
+        "都是 18",
+        "都是 9",
+        "无法判断，需知道 AD"
+      ],
+      "correct": 1,
+      "hint": "每对中点所对的第三边是哪一边？",
+      "feedback": "两对中点都对应 BC。由三角形中位线定理，EF＝GH＝BC÷2＝9。"
+    },
+    {
+      "id": "math.find-a-common-third-side-in-two-midsegment-triangles.q2",
+      "topic": "math.find-a-common-third-side-in-two-midsegment-triangles",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "四边形 ABCD 中，E、F、G、H 依次是 BC、AD、AC、BD 的中点。比较 EH 和 GF，哪条线段可同时作两次中位线推理的第三边？",
+      "options": [
+        "AB",
+        "AC",
+        "CD"
+      ],
+      "correct": 2,
+      "hint": "分别写出含 E、H 的三角形和含 G、F 的三角形。",
+      "feedback": "E、H 在三角形 BCD 的两边上，G、F 在三角形 ACD 的两边上。两次未取中点的边都是 CD。"
+    },
+    {
+      "id": "math.use-the-sixty-degree-central-angle-in-a-rectangle.q1",
+      "topic": "math.use-the-sixty-degree-central-angle-in-a-rectangle",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "矩形 ABCD 的两条对角线交于 O，∠AOB＝60°，AB＝7。AC 的长是多少？",
+      "options": [
+        "7",
+        "3.5",
+        "14"
+      ],
+      "correct": 2,
+      "hint": "比较 OA 和 OB，再从 60° 判断三角形 AOB。",
+      "feedback": "OA＝OB，顶角 60°，所以三角形 AOB 是等边三角形。OA＝7，AC＝14。"
+    },
+    {
+      "id": "math.use-the-sixty-degree-central-angle-in-a-rectangle.q2",
+      "topic": "math.use-the-sixty-degree-central-angle-in-a-rectangle",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "矩形 ABCD 的对角线交于 O，∠BOC＝120°，BD＝18。哪条边必长 9？",
+      "options": [
+        "AB",
+        "BC",
+        "AD"
+      ],
+      "correct": 0,
+      "hint": "OA 和 OC 在哪一条直线上？哪一条边对着 60°？",
+      "feedback": "∠AOB＝180°－120°＝60°，且 OA＝OB＝9，所以 AB＝9。BC 对着的是 120°。"
     }
   ]
 }

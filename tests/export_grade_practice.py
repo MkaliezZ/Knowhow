@@ -11,7 +11,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from export_core_practice import KEY, SHEET, figure_svg, question_rows, table
 from grade_stage import stage_guide
-from page_reference import has_page
+from page_reference import has_page, page_numbers
 from grade_nine_routes import CONTENT, HEADER, SOURCES, collect, read
 
 
@@ -169,6 +169,26 @@ def volume_page(item, topic, questions, evidence):
                    for i, q in enumerate(ids))
             or item['section'] not in {section for _, section in shared_rows(evidence, *ids)}):
         raise ValueError(f'Invalid grade-specific question pair for {key}')
+    if item.get('aliases'):
+        # Two headings can describe one activity. Export its primary heading
+        # after verifying that each alternate label points to the same sheet.
+        def canonical(page):
+            return re.sub(r'^https://r[1-3]-ndr[.]ykt[.]cbern[.]com[.]cn/', 'https://r1-ndr.ykt.cbern.com.cn/',
+                          page['reference'])
+
+        primary, = [p for p in pages if p['chapter'] == item['chapter']]
+        aliases = [p for p in pages if p is not primary]
+        if sorted(p['chapter'] for p in aliases) != sorted(item['aliases']):
+            raise ValueError(f'Unexpected headings for {key}')
+        for other in aliases:
+            for field in ('name', 'volume', 'unit', 'band', 'grade', 'reader'):
+                if primary.get(field) != other.get(field):
+                    raise ValueError(f'Different textbook for {key}')
+            # A short label may name only the opening page of a spread.
+            first = page_numbers(primary)[0].split('–')[0]
+            if not first or first != page_numbers(other)[0].split('–')[0] or canonical(primary) != canonical(other):
+                raise ValueError(f'Different source pages for {key}')
+        return primary
     names = [page['name'] for page in pages]
     if len(set(names)) != len(names) or any(dict(page, name=names[0]) != pages[0] for page in pages):
         raise ValueError(f'Ambiguous textbook page for {key}')

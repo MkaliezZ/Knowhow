@@ -132,6 +132,11 @@ class CatalogReview(unittest.TestCase):
     def test_original_links_and_pairs(self):
         urls, question_ids, topics, topic_grades = set(), set(), set(), Counter()
         pairs = 0
+        # One formerly empty Grade 7 word-list entry now has its own R721 pair.
+        page, = [p for p in json.loads((ROOT / 'handoff/R721/english.json').read_bytes())
+                 if REMOVED in p['reference']]
+        self.assertEqual((page['printed'], page['grade'], page['topic_grade']), ('109', 7, 4))
+        added = []
         for subject in ('english-primary', 'english-junior-grade7'):
             doc = json.loads((ROOT / 'content/subjects' / (subject + '.json')).read_bytes())
             for topic in doc['topics']:
@@ -144,9 +149,18 @@ class CatalogReview(unittest.TestCase):
                     ids = row.get('diagnostic_questions', [])
                     if ids:
                         self.assertEqual(len(ids), 2)
+                        if (topic['id'], row['reference'], row.get('chapter')) == (
+                                page['topic'], page['reference'], page['chapter']):
+                            self.assertEqual(ids, page['diagnostic_questions'])
+                            added.extend(ids)
+                            continue
                         pairs += 1
                         question_ids.update(ids)
                         topics.add(topic['id'])
+        self.assertEqual(len(set(added)), 2)
+        self.assertEqual(added, page['diagnostic_questions'])
+        self.assertTrue(question_ids.isdisjoint(added))
+        self.assertIn(page['topic'], topics)
         stats = DATA['grade7']
         self.assertEqual((sum(topic_grades.values()), pairs, len(topics), len(question_ids)),
                          (stats['placements'], stats['with_pair'], stats['topics'], stats['distinct_questions']))

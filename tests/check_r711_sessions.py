@@ -86,6 +86,16 @@ def grade_five(topics):
         key = p['topic']
         entries = [e for e in topics[key]['editions'] if e.get('diagnostic_questions') == p['questions']]
         selected, = [e for e in entries if e['name'] == p['name'] and e['reference'] == p['reference']]
+        if p.get('activity') == 'EN5-G14':
+            # R721 also lets students start this two-page reading on the left page.
+            reading, = [r for r in read(BATCH.parent / 'R721/pep46.json')['restored']
+                        if r['topic'] == key]
+            start = dict(reading['original'], diagnostic_questions=p['questions'])
+            if (len(entries) != 2 or start not in entries or selected != reading['matched']
+                    or not start['reference'].endswith('/77.jpg')
+                    or not selected['reference'].endswith('/78.jpg')):
+                raise ValueError(f'Wrong two-page source for {key}')
+            continue
         if key not in aliases | {EDGES}:
             if len(entries) != 1:
                 raise ValueError(f'Unexpected other placement of {key}')

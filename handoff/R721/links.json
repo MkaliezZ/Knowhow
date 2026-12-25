@@ -1,0 +1,164 @@
+[
+  {
+    "prerequisite": "chinese.restore-sentence-core",
+    "unlocks": "english.nonfinite-ing-ed-recognize-role-in-context",
+    "strength": "helpful",
+    "reason": "先提取句子主干，再看英语中的 -ing 词组能否整体充当主语，或 -ed 词组是否只在说明前面的名词。"
+  },
+  {
+    "prerequisite": "math.fixed-coordinate-describes-parallel-line-locus",
+    "unlocks": "math.test-a-curve-by-a-vertical-slice",
+    "strength": "helpful",
+    "reason": "把 x 固定为一个数，所有可能的对应点就在同一条竖线上。"
+  },
+  {
+    "prerequisite": "physics.pool-distance-and-time-when-the-same-motion-trial-is-divided-into-segments",
+    "unlocks": "math.test-a-curve-by-a-vertical-slice",
+    "strength": "helpful",
+    "reason": "读取一趟行程的累计路程图时，一个时刻只能有一个累计读数。相同路程却可能持续一段时间。"
+  },
+  {
+    "prerequisite": "math.calculate-a-sum-of-squared-deviations-from-the-correct-center",
+    "unlocks": "math.compare-mean-squared-deviation-with-unequal-counts",
+    "strength": "helpful",
+    "reason": "逐个算出离差平方和后，还需核对每组有多少条记录。"
+  },
+  {
+    "prerequisite": "physics.separate-instrument-resolution-and-repeat-variation-from-a-correctable-procedure-error",
+    "unlocks": "math.compare-mean-squared-deviation-with-unequal-counts",
+    "strength": "helpful",
+    "reason": "比较两轮重复读数的波动时，先核对重复次数，避免把记录较多造成的总和增加当成单次变化大。"
+  },
+  {
+    "prerequisite": "math.model-distance-before-a-stop-from-linearly-decreasing-speed",
+    "unlocks": "math.verify-a-quadratic-distance-rule-with-a-later-row",
+    "strength": "helpful",
+    "reason": "先界定运动规则适用的时间段，再选该段中没有参与求系数的数据核查。"
+  },
+  {
+    "prerequisite": "physics.pool-distance-and-time-when-the-same-motion-trial-is-divided-into-segments",
+    "unlocks": "math.verify-a-quadratic-distance-rule-with-a-later-row",
+    "strength": "helpful",
+    "reason": "实测表可能记累计路程，也可能记每一段的路程。验证之前要把起点和计时方式统一。"
+  },
+  {
+    "prerequisite": "math.prove-perpendicular-bisector-point-equidistant-from-endpoints",
+    "unlocks": "math.compare-distances-on-a-constructed-perpendicular-bisector",
+    "strength": "helpful",
+    "reason": "把 P 放回 AM 的垂直平分线上，先确认它到哪两个端点等距。"
+  },
+  {
+    "prerequisite": "physics.sk8u-mirror-record",
+    "unlocks": "math.compare-distances-on-a-constructed-perpendicular-bisector",
+    "strength": "helpful",
+    "reason": "平面镜实验先沿法线量物距、像距，再检查对应点是否等距。作图时也要核对哪段垂直、哪两段由中垂线保证相等。"
+  },
+  {
+    "prerequisite": "math.compare-distances-on-a-constructed-perpendicular-bisector",
+    "unlocks": "math.conic-translate-equal-distance-to-a-focus-and-a-directrix-into-the-parabola-definition",
+    "strength": "helpful",
+    "reason": "先用垂直平分线性质证明 PA＝PM，再把 PM 认作点到直线的距离，就能理解后续的等距轨迹。"
+  },
+  {
+    "prerequisite": "math.triangle-rigidity-under-fixed-side-lengths-and-diagonal-bracing",
+    "unlocks": "math.track-what-stays-fixed-in-a-folding-rhombus",
+    "strength": "helpful",
+    "reason": "铰接四边形可以改变形状。添一条定长斜撑后，两个三角形同时限制它的活动。"
+  },
+  {
+    "prerequisite": "physics.reason-about-elastic-potential-energy-only-from-recoverable-deformation",
+    "unlocks": "math.track-what-stays-fixed-in-a-folding-rhombus",
+    "strength": "helpful",
+    "reason": "伸缩架靠关节转动扩大跨度，弹性材料可以靠自身伸长。先辨认究竟哪段长度发生改变。"
+  },
+  {
+    "prerequisite": "math.derive-opposite-angle-equality-and-adjacent-supplementarity-in-parallelograms",
+    "unlocks": "math.reconstruct-a-damaged-trapezoid-from-its-base-angles",
+    "strength": "helpful",
+    "reason": "从平行四边形求角中取出一组平行线的推理，只使用梯形中已经确认平行的两底。"
+  },
+  {
+    "prerequisite": "chinese.exposition-structure-relationship",
+    "unlocks": "math.reconstruct-a-damaged-trapezoid-from-its-base-angles",
+    "strength": "helpful",
+    "reason": "读修复记录先还原残存边的位置关系，再按边界顺序给顶点标名，避免左右两端互换。"
+  },
+  {
+    "prerequisite": "math.bound-a-convex-quadrilateral-diagonal-sum-using-triangle-inequalities",
+    "unlocks": "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths",
+    "strength": "helpful",
+    "reason": "先把两条对角线拆成四段，再选择两条互不相邻的边，使每段只在一个三角形中出现。"
+  },
+  {
+    "prerequisite": "geography.map-scale",
+    "unlocks": "math.bound-a-pair-of-opposite-sides-by-the-crossing-paths",
+    "strength": "helpful",
+    "reason": "地图上比较经过同一中转点的两条折线与两段直达线时，用同一比例尺还原各段，大小关系保持。"
+  },
+  {
+    "prerequisite": "math.prove-opposite-sides-equal-in-a-parallelogram-using-a-diagonal-and-asa",
+    "unlocks": "math.recover-equal-remainders-for-opposite-corner-triangles",
+    "strength": "helpful",
+    "reason": "先证明平行四边形的对边相等，再用整边减去等长的已知段，给角部证明补上所需的一边。"
+  },
+  {
+    "prerequisite": "chinese.exposition-structure-relationship",
+    "unlocks": "math.recover-equal-remainders-for-opposite-corner-triangles",
+    "strength": "helpful",
+    "reason": "逐句对应“从哪一端量”和“留下哪一段”，将条件转写为位置一致的两条减法式。"
+  },
+  {
+    "prerequisite": "math.prove-a-central-chord-through-a-parallelogram-diagonal-intersection-is-bisected",
+    "unlocks": "math.recover-a-central-cut-from-one-half-and-the-perimeter",
+    "strength": "helpful",
+    "reason": "先证明过中心的截线被平分，再把已知半段换成整段，或按局部周长反求半段。"
+  },
+  {
+    "prerequisite": "geography.map-scale",
+    "unlocks": "math.recover-a-central-cut-from-one-half-and-the-perimeter",
+    "strength": "helpful",
+    "reason": "按比例尺还原图上长度前，先判断量到的是整条路还是从中点到端点的一半。"
+  },
+  {
+    "prerequisite": "math.prove-a-parallelogram-from-the-same-opposite-pair-being-parallel-and-equal",
+    "unlocks": "math.match-opposite-remainders-to-prove-a-new-parallelogram",
+    "strength": "helpful",
+    "reason": "原定理需要同一组对边平行又等长。分点题须先从整边中算出能作为新对边的两段。"
+  },
+  {
+    "prerequisite": "geography.campus-mapping-drainage-and-access-layout",
+    "unlocks": "math.match-opposite-remainders-to-prove-a-new-parallelogram",
+    "strength": "helpful",
+    "reason": "比较平行校道上两个入口的位置，要先说清测量起点和方向，再判断两段道路能否围出平行四边形。"
+  },
+  {
+    "prerequisite": "math.identify-a-triangle-midsegment-by-two-side-midpoints-and-distinguish-medians",
+    "unlocks": "math.find-a-common-third-side-in-two-midsegment-triangles",
+    "strength": "helpful",
+    "reason": "先核对两点是否分别是同一个三角形两边的中点，再转到第二个三角形寻找共同第三边。"
+  },
+  {
+    "prerequisite": "geography.map-scale",
+    "unlocks": "math.find-a-common-third-side-in-two-midsegment-triangles",
+    "strength": "helpful",
+    "reason": "在同一张地图上，用两处不同的测量三角形估计同一段距离，换算前先统一中位线与底边的倍数关系。"
+  },
+  {
+    "prerequisite": "math.certify-a-square-from-bisecting-equal-perpendicular-diagonals-and-test-missing-conditions",
+    "unlocks": "math.use-the-sixty-degree-central-angle-in-a-rectangle",
+    "strength": "helpful",
+    "reason": "先把平分和等长合起来得到四条半对角线等长，才能用中心角判断小三角形。"
+  },
+  {
+    "prerequisite": "chinese.exposition-structure-relationship",
+    "unlocks": "math.use-the-sixty-degree-central-angle-in-a-rectangle",
+    "strength": "helpful",
+    "reason": "把“相邻中心角互补”“半对角线等长”和“整段加倍”按依赖关系排序，可以检查说明中的跳步。"
+  },
+  {
+    "prerequisite": "geography.relative-elevation-from-common-sea-level-datum",
+    "unlocks": "math.interpret-signed-deviations-and-their-zero-sum",
+    "strength": "helpful",
+    "reason": "读海拔先找海平面这个基准，读偏差则先找题设的平均值。正负都要相对于指定基准来解释。"
+  }
+]
