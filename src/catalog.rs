@@ -2651,6 +2651,14 @@ mod tests {
                 6 => ("按页探究与复习 · 负数、柱锥、比例与总复习", 7..=115, 62),
                 _ => unreachable!(),
             };
+            let asset = image_root
+                .split_once("/assets/")
+                .unwrap()
+                .1
+                .split_once(".t/")
+                .unwrap()
+                .0;
+            let pdf_root = format!("https://jks-ai.bdfz.net/pdf/{asset}#page=");
             let mut review_images = std::collections::BTreeSet::new();
             let mut registered_topics = 0;
             for topic in graph.topics.values().filter(|t| t.subject == "数学") {
@@ -2669,11 +2677,7 @@ mod tests {
                         assert_eq!(entry.grade, Some(grade));
                         let review = entry.unit.as_deref() == Some(review_unit);
                         let reference = entry.reference.as_deref().unwrap();
-                        // The two sections on operation laws also have a PDF for the
-                        // same book. Both catalog names must expose the same pairs.
-                        let pdf = reference.strip_prefix(
-                            "https://jks-ai.bdfz.net/pdf/aa00ab9d-b343-4542-b16d-9c3900b3444b#page=",
-                        );
+                        let pdf = reference.strip_prefix(&pdf_root);
                         let image: u16 = if let Some(number) = pdf {
                             number.parse().unwrap()
                         } else {
@@ -2697,14 +2701,29 @@ mod tests {
                             filename.strip_suffix(".jpg").unwrap().parse().unwrap()
                         };
                         if pdf.is_some() {
-                            assert_eq!(grade, 4);
-                            let (unit, pages) = match image {
-                                22 => ("加法运算律", "17–18"),
-                                31 => ("乘法运算律", "26"),
-                                _ => panic!("未核实的运算律页码 {image}"),
+                            let (unit, chapter, prefix) = match (grade, image) {
+                                (4, 22) => ("加法运算律", "第三单元 运算律", "印刷第17–18页。"),
+                                (4, 31) => {
+                                    ("乘法运算律", "第三单元 运算律 · 第26页", "印刷第26页。")
+                                }
+                                (4, 17) => {
+                                    ("四则运算", "解决问题", "印刷第12页（PDF文件第17页）。")
+                                }
+                                (4, 93) => (
+                                    "平均数与条形统计图",
+                                    "平均数",
+                                    "印刷第88页（PDF文件第93页）。",
+                                ),
+                                (5, 35) => (
+                                    "长方体和正方体",
+                                    "长方体的体积",
+                                    "印刷第30页（PDF文件第35页）。",
+                                ),
+                                _ => panic!("未核实的教材页码 {volume} {image}"),
                             };
                             assert_eq!(entry.unit.as_deref(), Some(unit));
-                            assert!(entry.location.starts_with(&format!("印刷第{pages}页。")));
+                            assert_eq!(entry.chapter.as_deref(), Some(chapter));
+                            assert!(entry.location.starts_with(prefix));
                         } else if review {
                             assert!(images.contains(&image));
                             let page = image - 5;

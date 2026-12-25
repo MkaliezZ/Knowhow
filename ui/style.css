@@ -143,3 +143,15 @@ summary { cursor: pointer; padding: 9px 0; font-weight: 650; }
   margin: 0 auto;
   padding: 0.5rem 0 1.5rem;
 }
+
+.page-picker {
+  margin: 16px 0;
+  padding: 16px;
+  background: var(--tint);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.page-picker h3 { font-size: 1rem; margin: 0 0 10px; }
+.page-picker label { display: block; margin-bottom: 10px; }
+.page-picker select { min-width: 0; text-overflow: ellipsis; }
+.page-picker button:disabled { cursor: not-allowed; }

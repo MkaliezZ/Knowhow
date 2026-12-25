@@ -125,6 +125,34 @@ fn grades(topic: &Topic, entry: &Edition) -> [u8; 2] {
         .unwrap_or([entry.grade.unwrap_or(topic.grade); 2])
 }
 
+/// Exact selections come from the current catalog. The question IDs are a
+/// consistency check for stale pages, never a client-defined question pool.
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+pub(crate) struct PageSelection {
+    topic: String,
+    grade: u8,
+    edition: String,
+    volume: String,
+    unit: String,
+    chapter: String,
+    reference: String,
+    diagnostic_questions: Vec<String>,
+}
+
+pub(crate) fn practice_pages(topic: &Topic) -> impl Iterator<Item = (usize, &Edition)> {
+    let eligible =
+        matches!(topic.subject.as_str(), "数学" | "英语") && (1..=9).contains(&topic.grade);
+    topic.editions.iter().enumerate().filter(move |(_, page)| {
+        eligible
+            && grades(topic, page)[0] <= 9
+            && page.unit.is_some()
+            && page.chapter.is_some()
+            && !page.diagnostic_questions.is_empty()
+            && page.has_page_reference()
+    })
+}
+
 fn book_grade(topic: &Topic, entries: &[&Edition]) -> Option<u8> {
     let [first, _] = grades(topic, entries.first()?);
     entries
@@ -273,6 +301,40 @@ impl Session {
             budget,
             question_seed,
             BTreeMap::new(),
+            BTreeMap::new(),
+        )
+    }
+
+    pub(crate) fn start_on_page(
+        graph: &Catalog,
+        choice: PageSelection,
+        budget: usize,
+        question_seed: Option<u64>,
+    ) -> Result<Self> {
+        let topic = graph
+            .topics
+            .get(&choice.topic)
+            .context("请选择有效的知识点")?;
+        ensure!((1..=9).contains(&choice.grade), "请选择一至九年级的教材");
+        let (_, page) = practice_pages(topic)
+            .find(|(_, page)| {
+                let [first, last] = grades(topic, page);
+                (first..=last).contains(&choice.grade)
+                    && page.name == choice.edition
+                    && page.volume == choice.volume
+                    && page.unit.as_ref() == Some(&choice.unit)
+                    && page.chapter.as_ref() == Some(&choice.chapter)
+                    && page.reference.as_ref() == Some(&choice.reference)
+                    && page.diagnostic_questions == choice.diagnostic_questions
+            })
+            .context("未找到这一页的配套题组，请刷新知识点后重新选页")?;
+        let questions = page.diagnostic_questions.iter().cloned().collect();
+        Self::start_with_questions(
+            graph,
+            vec![topic.id.clone()],
+            budget,
+            question_seed,
+            BTreeMap::from([(topic.id.clone(), questions)]),
             BTreeMap::new(),
         )
     }
@@ -847,6 +909,49 @@ mod tests {
             } => (value + tolerance + 1.0).to_string(),
         };
         assert!(!submit(session, graph, &answer, false).correct);
+    }
+
+    #[test]
+    fn page_practice_only_draws_from_the_selected_record() {
+        let graph = Catalog::embedded().unwrap();
+        let mut counts = BTreeMap::new();
+        for topic in graph.topics.values() {
+            for (_, page) in practice_pages(topic) {
+                assert!(matches!(topic.subject.as_str(), "数学" | "英语"));
+                assert!(topic.grade <= 9 && page.has_page_reference());
+                let [low, high] = grades(topic, page);
+                for grade in low..=high.min(9) {
+                    let choice = PageSelection {
+                        topic: topic.id.clone(),
+                        grade,
+                        edition: page.name.clone(),
+                        volume: page.volume.clone(),
+                        unit: page.unit.clone().unwrap(),
+                        chapter: page.chapter.clone().unwrap(),
+                        reference: page.reference.clone().unwrap(),
+                        diagnostic_questions: page.diagnostic_questions.clone(),
+                    };
+                    let mut session = Session::start_on_page(&graph, choice, 2, Some(4)).unwrap();
+                    assert_eq!(session.focus, [topic.id.as_str()]);
+                    let ids = &session.chapter_questions[&topic.id];
+                    assert_eq!(ids, &page.diagnostic_questions.iter().cloned().collect());
+                    let first = session.next(&graph).unwrap();
+                    assert!(!first.transfer && ids.contains(&first.id));
+                    submit_incorrect(&mut session, &graph);
+                    let second = session.next(&graph).unwrap();
+                    assert!(second.transfer && page.diagnostic_questions.contains(&second.id));
+                    *counts
+                        .entry((topic.subject.as_str(), grade))
+                        .or_insert(0u32) += 1;
+                }
+            }
+        }
+        for subject in ["数学", "英语"] {
+            for grade in 1..=9 {
+                assert!(counts[&(subject, grade)] > 0);
+            }
+        }
+        eprintln!("Grade-expanded practice records {:?}", counts);
     }
 
     #[test]

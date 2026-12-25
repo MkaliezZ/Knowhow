@@ -137,6 +137,79 @@ async function search(append = false) {
   if (!result.total) topics.append(element('p', '当前库中没有匹配的知识点。'));
 }
 
+// Short chapter titles can recur on different pages. Keep each registered
+// placement intact instead of sending the chapter back as a text filter.
+function pagePicker(topic, indices) {
+  const scope = filterValues();
+  const groups = new Map();
+  for (const index of indices) {
+    const entry = topic.editions[index];
+    const year = entry.grade ?? topic.grade;
+    const [low, high] = entry.grade_range ?? [year, year];
+    for (let grade = low; grade <= Math.min(9, high); grade++) {
+      const band = entry.band ?? (grade <= 6 ? '小学' : '初中');
+      if ((scope.grade && Number(scope.grade) !== grade) || (scope.band && scope.band !== band)
+        || (scope.edition && scope.edition !== entry.name) || (scope.volume && scope.volume !== entry.volume)) continue;
+      const label = [grade + ' 年级', band, entry.name, entry.volume].join(' · ');
+      if (!groups.has(label)) groups.set(label, []);
+      groups.get(label).push({ entry, grade });
+    }
+  }
+  if (!groups.size) return null;
+
+  const box = element('section', undefined, 'page-picker');
+  const book = element('select');
+  const page = element('select');
+  const title = element('label', '选练年级和教材');
+  const place = element('label', '本册可练栏目');
+  title.append(book);
+  place.append(page);
+  const note = element('p', undefined, 'meta');
+  note.setAttribute('aria-live', 'polite');
+  const start = button('按此页练习', () => {
+    const { entry, grade } = groups.get(book.value)[Number(page.value)];
+    showStart({ page: {
+      topic: topic.id, grade, edition: entry.name, volume: entry.volume, unit: entry.unit,
+      chapter: entry.chapter, reference: entry.reference, diagnostic_questions: entry.diagnostic_questions,
+    } }, entry.location);
+  }, 'primary');
+  const prompts = () => {
+    start.disabled = !page.value;
+    note.replaceChildren();
+    if (!page.value) {
+      note.textContent = '同名栏目可能跨页。请按页码和学习任务选一组。';
+      return;
+    }
+    const { entry } = groups.get(book.value)[Number(page.value)];
+    const source = element('a', '核对原页');
+    source.href = entry.reference;
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    note.append(entry.location, '　', source);
+  };
+  const populate = () => {
+    const rows = groups.get(book.value);
+    page.replaceChildren();
+    if (rows.length > 1) {
+      const hint = element('option', '请选择栏目和页码');
+      hint.value = '';
+      page.append(hint);
+    }
+    rows.forEach(({entry}, i) => {
+      const option = element('option', [entry.chapter, entry.location].join(' · '));
+      option.value = String(i);
+      page.append(option);
+    });
+    prompts();
+  };
+  for (const key of groups.keys()) book.append(element('option', key));
+  book.addEventListener('change', populate);
+  page.addEventListener('change', prompts);
+  populate();
+  box.append(element('h3', '按教材页练习'), title, place, note, start);
+  return box;
+}
+
 async function select(id, updateHash = true) {
   const request = ++detailSerial;
   const result = await api('/api/topics/' + encodeURIComponent(id));
@@ -158,6 +231,10 @@ async function select(id, updateHash = true) {
   url.referrerPolicy = 'no-referrer';
   citation.append(url, ` · ${topic.section}`);
   detail.append(citation);
+  if (result.practice_pages?.length) {
+    const picker = pagePicker(topic, result.practice_pages);
+    if (picker) detail.append(picker);
+  }
   for (const edition of topic.editions) {
     const label = [edition.name, edition.band, edition.volume, edition.location].filter(Boolean).join(' · ');
     const location = element('p', edition.reference ? undefined : label, 'source');
@@ -346,11 +423,13 @@ function remember(profile) {
   localStorage.setItem(knownProfilesKey, JSON.stringify([...knownProfiles]));
 }
 
-function showStart(config = {}) {
+function showStart(config = {}, location = '') {
+  const page = config.page;
+  const single = config.topic || page;
   switchView('practice');
   const quiz = byId('quiz');
   const scope = filterValues();
-  if (!config.topic && (scope.band === '学前' || scope.subject === '学前发展与幼小衔接')) {
+  if (!single && (scope.band === '学前' || scope.subject === '学前发展与幼小衔接')) {
     quiz.replaceChildren(element('p', '当前范围提供日常活动观察。请打开目录中的目标查看活动与支持方法。'),
       button('返回目录', () => switchView('library')));
     return;
@@ -360,7 +439,8 @@ function showStart(config = {}) {
   budget.type = 'number'; budget.min = 2; budget.max = 100; budget.value = 16;
   const budgetLabel = element('label', '最多答几题');
   budgetLabel.append(budget);
-  actions.append(budgetLabel);
+  if (page) budget.value = 2;
+  else actions.append(budgetLabel);
   let nickname;
   if (!learner) {
     nickname = element('input');
@@ -374,13 +454,14 @@ function showStart(config = {}) {
     if (!learner) {
       remember(await api('/api/learners', { nickname: nickname.value }));
     }
-    session = await api(diagnosePath(), { ...(config.topic ? config : { scope: {
+    session = await api(diagnosePath(), { ...(single ? config : { scope: {
       ...scope, ...(scope.grade ? { grade: Number(scope.grade) } : {}),
     } }), budget: Number(budget.value) });
     renderQuiz();
   }, 'primary'));
-  quiz.replaceChildren(element('h2', config.topic ? selectedTopic?.title : '按目录筛选的范围测评'),
-    element('p', config.topic ? '先做当前知识点的题。答题结果可能引导你检查先修知识。' :
+  quiz.replaceChildren(element('h2', single ? selectedTopic?.title : '按目录筛选的范围测评'),
+    element('p', page ? [page.grade + ' 年级', page.edition, page.volume, page.chapter, location,
+      '只从所选页抽取一道基础题和一道迁移题。'].join(' · ') : config.topic ? '先做当前知识点的题。答题结果可能引导你检查先修知识。' :
       (Object.values(scope).join(' · ') || '当前库的全部学科'), 'meta'), actions);
 }
 

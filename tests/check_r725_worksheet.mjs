@@ -41,6 +41,47 @@ function check(name, count, revision = "R725") {
   }
   const {rows} = JSON.parse(data);
   assert.equal(lookup('').length, rows.length);
+  if (revision === 'R727') {
+    assert.equal(rows.length, count);
+    const {new: classroom, bank} = controls;
+    const published = JSON.parse(data).questions;
+    function visible(id, codes, mode) {
+      const card = cards.children.find(c => c.id === id);
+      assert.ok(card);
+      const blocks = card.children.filter(c => c.tag === 'section');
+      assert.equal(blocks.length, codes.length);
+      for (const [i, code] of codes.entries()) {
+        assert.equal(blocks[i].children[1].children[0].textContent, published[code].prompt);
+      }
+      sheet.checked = true;
+      sheet.events.change();
+      assert.equal(print.textContent, '打印 ' + cards.children[0].id + ' ' + mode + ' 答题纸');
+    }
+    for (const row of rows) {
+      assert.deepEqual(lookup(row.id.toLowerCase()), [row.id]);
+      classroom.onclick();
+      visible(row.id, row.questions, '课堂');
+      bank.onclick();
+      visible(row.id, row.bank, '复习');
+      for (const id of row.questions) {
+        assert.deepEqual(lookup(id), [row.id]);
+        visible(row.id, row.questions, '课堂');
+      }
+      for (const id of row.bank) {
+        assert.deepEqual(lookup(id), rows.filter(r => r.bank.includes(id)).map(r => r.id));
+        visible(row.id, row.bank, '复习');
+      }
+    }
+    assert.deepEqual(lookup('Ｐ０２５６'), ['P0256']);
+    assert.ok(lookup('加几个十').includes('M0184'));
+    assert.equal(lookup('xx-no-matches').length, 0);
+    assert.equal(print.disabled, true);
+    lookup('');
+    next.onclick();
+    assert.equal(vm.runInContext('current', context), 2);
+    console.log('R727 OK ·', count, 'groups, search, mode switching, paging and printable answer sheets');
+    return;
+  }
   const lessons = rows.filter(r => r.kind.endsWith('课堂题'));
   assert.equal(lessons.length, count);
   for (const group of lessons) {
@@ -75,7 +116,9 @@ function check(name, count, revision = "R725") {
   console.log(name, rows.length, 'groups,', lessons.length, 'lesson pairs OK');
 }
 
-if (process.argv[3] === 'R726') {
+if (process.argv[3] === 'R727') {
+  check('handoff', 163, 'R727');
+} else if (process.argv[3] === 'R726') {
   check('handoff', 22, 'R726');
 } else {
   check('math', 10);

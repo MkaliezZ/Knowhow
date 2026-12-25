@@ -1,5 +1,5 @@
 use crate::catalog::{AnswerKey, Catalog, Filter};
-use crate::diagnosis::{Session, Submission, VisibleQuestion};
+use crate::diagnosis::{PageSelection, Session, Submission, VisibleQuestion, practice_pages};
 use anyhow::{Context, Result, ensure};
 use axum::extract::{Path, Query, State};
 use axum::http::{HeaderMap, StatusCode, Uri, header};
@@ -1193,9 +1193,11 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
             sample
         })
         .collect();
-    Ok(Json(
-        json!({"topic": topic, "source": app.graph.sources[&topic.source], "sample_questions": samples}),
-    ))
+    let pages: Vec<_> = practice_pages(topic).map(|(index, _)| index).collect();
+    Ok(Json(json!({
+        "topic": topic, "source": app.graph.sources[&topic.source],
+        "sample_questions": samples, "practice_pages": pages,
+    })))
 }
 
 #[derive(Deserialize)]
@@ -1314,6 +1316,7 @@ async fn learner(State(app): State<App>, Path(id): Path<Uuid>) -> Api {
 struct Start {
     topic: Option<String>,
     scope: Option<Filter>,
+    page: Option<PageSelection>,
     budget: Option<usize>,
 }
 
@@ -1321,10 +1324,15 @@ async fn start(State(app): State<App>, Path(learner): Path<Uuid>, Json(input): J
     let id = Uuid::new_v4();
     let budget = input.budget.unwrap_or(16);
     let seed = Some(id.as_u128() as u64);
-    let session = match (input.topic, input.scope) {
-        (Some(topic), None) => Session::start(&app.graph, vec![topic], budget, seed),
-        (None, Some(scope)) => Session::start_in_scope(&app.graph, &scope, budget, seed),
-        _ => return Err(ApiError::invalid("请选择单个知识点或一个筛选范围")),
+    let session = match (input.topic, input.scope, input.page) {
+        (Some(topic), None, None) => Session::start(&app.graph, vec![topic], budget, seed),
+        (None, Some(scope), None) => Session::start_in_scope(&app.graph, &scope, budget, seed),
+        (None, None, Some(page)) => Session::start_on_page(&app.graph, page, budget, seed),
+        _ => {
+            return Err(ApiError::invalid(
+                "请选择单个知识点、一页教材或一个筛选范围",
+            ));
+        }
     }
     .map_err(|e| ApiError::invalid(e.to_string()))?;
     let body = serde_json::to_string(&session).map_err(ApiError::unavailable)?;

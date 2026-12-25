@@ -33,12 +33,18 @@ try {
       { name: '测试版', volume: '下册', location: '第 3 页', reader: '/part.pdf#page=3', reference: '/part.pdf#page=3' },
       { name: '展陈资料', volume: '馆藏记录', location: '名单说明', reference: '/archive' },
     ] };
+  const title = { unit: '第一章', chapter: '数轴', diagnostic_questions: ['a', 'b'] };
+  Object.assign(topic.editions[0], title);
+  Object.assign(topic.editions[1], title, { grade_range: [6, 7], band: '初中' });
+  topic.editions.push({ ...topic.editions[0], location: '第 9 页',
+    reference: '/book.pdf#page=9', diagnostic_questions: ['c', 'd'] });
   const facets = gate();
+  let submitted;
   const detail = gate();
   const detailRead = gate();
   let detailRequests = 0;
   let holdDetail = false;
-  window.fetch = async path => {
+  window.fetch = async (path, options) => {
     const url = new URL(path, location.href);
     let data;
     if (url.pathname === '/api/coverage') {
@@ -51,7 +57,10 @@ try {
     } else if (url.pathname === '/api/topics/test.one') {
       detailRequests++;
       if (holdDetail) await detail.pending;
-      data = { topic, source: { label: '测试资料', url: '/' }, sample_questions: [] };
+      data = { topic, practice_pages: [0, 1, 3], source: { label: '测试资料', url: '/' }, sample_questions: [] };
+    } else if (url.pathname === '/api/learners/probe/diagnoses') {
+      submitted = JSON.parse(options.body);
+      return {ok: false, json: async () => ({error: '测试完成'})};
     } else if (url.pathname === '/api/topics/test.one/graph') {
       data = { nodes: [topic], links: [] };
     } else {
@@ -90,6 +99,34 @@ try {
   await new Promise(resolve => setTimeout(resolve, 0));
   check(!find('#practice').hidden, '迟到的知识点详情覆盖了练习页');
   check(find('#notice').hidden, find('#notice').textContent);
+  // Pick the second of two identically titled pages. Do not create a persistent profile.
+  holdDetail = false;
+  await select(topic.id);
+  const [book, page] = document.querySelectorAll('.page-picker select');
+  const practice = find('.page-picker button');
+  check(book.options.length === 3 && page.options.length === 3 && practice.disabled,
+    '同名栏目未要求选页，或跨年级记录未按年级展开');
+  book.selectedIndex = 1;
+  book.dispatchEvent(new Event('change'));
+  check(book.value.includes('6 年级 · 初中') && !practice.disabled &&
+    find('.page-picker a').getAttribute('href') === '/part.pdf#page=3', '学制或册次不符');
+  book.selectedIndex = 0;
+  book.dispatchEvent(new Event('change'));
+  check(practice.disabled && !find('.page-picker a'), '另一册的选项泄漏');
+  page.selectedIndex = 2;
+  page.dispatchEvent(new Event('change'));
+  check(!practice.disabled && find('.page-picker a').getAttribute('href') === '/book.pdf#page=9',
+    '原页选择不正确');
+  learner = 'probe';
+  practice.click();
+  check(!find('#practice').hidden && find('#quiz').textContent.includes('第 9 页'), '诊断页未显示所选位置');
+  find('#quiz button.primary').click();
+  await until(() => submitted, '未提交选页诊断');
+  check(submitted.budget === 2 && submitted.page.grade === 7 && submitted.page.topic === 'test.one'
+    && submitted.page.diagnostic_questions.join() === 'c,d' && submitted.page.reference === '/book.pdf#page=9'
+    && !submitted.scope && !submitted.topic, '未按所选教材页提交诊断');
+  await until(() => find('#notice').textContent === '测试完成', '未显示选页错误');
+  find('#notice').hidden = true;
   status.textContent = '通过';
 } catch (error) {
   status.textContent = '失败：' + error.message;

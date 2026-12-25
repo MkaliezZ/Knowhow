@@ -93,8 +93,16 @@ def records():
         if isinstance(suffix, str):
             suffix = (suffix + '-basic', suffix + '-transfer')
         prior = [old + '.' + part for part in suffix]
-        row, = [e for e in topic['editions'] if e.get('chapter') == chapter and e.get('unit') == unit
+        rows = [e for e in topic['editions'] if e.get('chapter') == chapter and e.get('unit') == unit
                 and e.get('grade', topic['grade']) == grade]
+        # R727 restored a second catalog name on three PEP PDFs. Exercise
+        # both scopes and require identical references, grades and question IDs.
+        if chapter in ('解决问题', '平均数', '长方体的体积'):
+            row, mirror = sorted(rows, key=lambda e: e['name'])
+            if row['name'] != '人教版（2011课标）' or mirror != dict(row, name='人教版（旧版）'):
+                raise ValueError(f'Unexpected alias for {key}')
+        else:
+            row, = rows
         pair = row['diagnostic_questions']
         if (topics[old]['grade'] != main or topic['grade'] != (grade if chapter in MOVED else main)
                 or row.get('band', '小学') != '小学' or len(pair) != 2
@@ -134,7 +142,8 @@ def records():
                 preserved.append((key, dict(scope, unit=original['chapter']), pair))
             elif pair != prior:
                 raise ValueError(f'Changed earlier pair for {chapter}')
-        cases.append((key, row, scope, main, pair, broad))
+        for entry in rows:
+            cases.append((key, entry, dict(scope, edition=entry['name']), main, pair, broad))
     controls = []
     for key, grade, main, edition, volume, selector, kind in CONTROLS:
         topic = topics[key]

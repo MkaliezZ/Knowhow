@@ -69,13 +69,24 @@ class VolumeAudit(unittest.TestCase):
                     self.assertNotIn(signature, claims)
                     claims[signature] = tuple(r['questions']), r['section']
 
-        # Roll back only the recorded R726 page changes in this R725 snapshot.
-        # Two old math headings moved to a different topic. The English
-        # additions kept the original unit and appended a dedicated heading.
         books = {k: list(t['editions']) for k, t in self.topics.items()}
         for subject, count in (('math', 9), ('english', 4)):
             edits = read(BATCH.parent / 'R726' / f'{subject}.json')
             self.assertEqual(len(edits), count)
+            # R727 appended an old-edition alias for each R726 PEP 2011
+            # PDF. Verify the complete entry, including its question IDs,
+            # before undoing any R726 move (notably index 430).
+            if subject == 'math':
+                aliases = [e for e in edits if e['current']['name'] == '人教版（2011课标）']
+                self.assertCountEqual([e['index'] for e in aliases], [410, 430, 445])
+                for edit in aliases:
+                    pages = books[edit['target']]
+                    alias = dict(edit['current'], name='人教版（旧版）')
+                    self.assertEqual(pages[-1], alias, edit['index'])
+                    self.assertEqual(pages.count(alias), 1, edit['index'])
+                    pages.pop()
+            # Two old math headings moved to a different topic. The English
+            # additions kept the original unit and appended a dedicated heading.
             for edit in reversed(edits):
                 pages = books[edit['target']]
                 self.assertEqual(pages.pop(edit['target_n']), edit['current'])
