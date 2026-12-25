@@ -6,19 +6,21 @@
 
 八年级下册 · [学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b33b5100-d1f9-427e-a9d6-03336612895a&catalogType=tchMaterial&subCatalog=tchMaterial) · [版权页 ISBN 978-7-5753-1020-8](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772166188152/transcode/image/3.jpg) · [目录左页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772437835273/transcode/image/5.jpg) · [目录右页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b33b5100-d1f9-427e-a9d6-03336612895a.t/zh-CN/1772166188152/transcode/image/6.jpg)
 
-在学习页选择英语、八年级、译林版初中英语（新教材）和相应册次，再选择具体栏目。同一能力可用于正文、复习和作品准备，栏目按同册可选的不同名称统计，原课名和具体选练名可进入同一题组。知识点和题号分别去重。
+在学习页选择英语、八年级、译林版初中英语（新教材）和相应册次，再选择具体栏目。下表汇总同一版本名和册次下的全册登记。各单元表选列教学任务，另有原页专练和研习入口。同一能力可用于正文、复习和作品准备，原课名和具体选练名可进入同一题组。
 
-| 册次 | 可独立筛选的栏目 | 关联知识点 | 唯一诊断题 |
-| --- | ---: | ---: | ---: |
-| 八年级上册 | 140 | 53 | 232 |
-| 八年级下册 | 124 | 36 | 208 |
-| 两册去重合计 | 264 | 76 | 334 |
+| 册次 | 登记条数 | 其中直接配题 | 配题栏目数 | 关联知识点 | 唯一诊断题 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 八年级上册 | 292 | 285 | 256 | 169 | 464 |
+| 八年级下册 | 290 | 280 | 246 | 148 | 452 |
+| 两册合计 | 582 | 565 | 502 | 303 | 810 |
+
+同册同名的配题栏目只计一次。八上有 7 条、八下有 10 条记录只标出处，未直接指定题号。八上另一个上架版本的第 6 页与本版共用题组，已计入八上登记总数。知识点和题号在每册及两册合计时分别去重。
 
 16 个单元、4 个项目与 48 个 Workbook 栏目均有基础题和迁移题。八上 8 个 Word power 栏目分别练习词缀或构词。首次逐册登记时新增 6 个知识点、216 道原创题和 46 段配音，其中 41 个栏目可抽到两类有声题。为 46 条现行课标要求补充题证，8 道题可直接输入词形或短句。学生的真实交流、成篇写作和作品评估按下表留课堂证据。一般词表目前有主题词、构词和部分专名诊断，仍需逐词核对。
 
 不定式和被动结构按义教课标附录的建议年级登记，同时保留译林版八年级教材的筛选入口。这样可按实际用书练习，在九年级按课标复习。原书材料保留页码与链接，题干、例子和听力脚本独立编写。
 
-新增 18 条关系，其中 11 条跨学科，并复用 3 条已经登记的跨学科关系。数学的统计口径用于核对英文校情简报的分母，自然课的日地月遮挡模型用于读英语科普，地理课的海拔基准用于听记英文山地高度。依据端点题证和建议年级逐条核过。
+首次逐册登记时新增 18 条关系，其中 11 条跨学科，并复用 3 条已经登记的跨学科关系。数学的统计口径用于核对英文校情简报的分母，自然课的日地月遮挡模型用于读英语科普，地理课的海拔基准用于听记英文山地高度。依据端点题证和建议年级逐条核过。
 
 [课标逐项核对](../standards/english.md) · [录音脚本](../audio/AUDIO-SOURCES.md#译林版初中英语八年级诊断录音)
 
@@ -133,19 +135,28 @@
 
 ### Unit 6 · Seasons
 
+**页码订正**　押韵题保留第 80–83 页的 Reading 入口，另一个入口从第 91 页改到第 82 页练习 A。第 91 页上半页是自评与互评，下半页的 Further study 要求调查一个节气并分享发现。
+
+R719 在下表新增 5 个知识点、10 道题。每个知识点都关联一个英语知识点和一个其他学科的知识点。节气调查可结合数学核对调查范围，其他四项可结合语文练习读诗、判断说话意图和列提纲。
+
 | 栏目 | 在线任务 | 课堂证据 | 印刷页 |
 | --- | --- | --- | --- |
 | Unit 6 · 单元开篇 | 以诗行、节气、观察和预报分别理解季节 | — | [第 78 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/79.jpg) |
 | Unit 6 · Welcome to the unit | 用熟悉词根、常见后缀和句中位置检验一个新词的可能词义。 | — | [第 79 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/80.jpg) |
 | Unit 6 · Reading | 以诗行、节气、观察和预报分别理解季节 | — | [第 80 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/81.jpg)–[第 83 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/84.jpg) |
+| Unit 6 · Reading | 根据两组英语诗句的细节读出季节转换。 | 标出前后两节中同一景物的变化，说明判断季节的依据。 | [第 80 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/81.jpg) |
+| Unit 6 · Reading A | 凭音标找出英文四行诗中相互押韵的两组行尾。 | 两人轮读行尾词，分别标出两组韵脚对应的行号。 | [第 82 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/83.jpg) |
 | Unit 6 · Grammar · Verbs and sentence structures (I) | 区分单靠动词即可成立的句子、系表关系、动作对象、两个宾语及说明宾语的成分。 | — | [第 84 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/85.jpg)–[第 85 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/86.jpg) |
 | Unit 6 · Word power · The suffix -y | 用熟悉词根、常见后缀和句中位置检验一个新词的可能词义。 | — | [第 86 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/87.jpg) |
 | Unit 6 · Integration · A1 阅读 | 辨认节气英文名称、活动类型和给定年份的公历日期，用表格核对节气名称相同而日期可以不同的例子。 | — | [第 87 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/88.jpg) |
 | Unit 6 · Integration · A2 听辨与记录 | 读 may、likely 和题目给出的地点时段，用一句话保留预测的口径和不确定性。 | — | [第 88 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/89.jpg) |
 | Unit 6 · Integration · 交流 | 按时间读三个已测值，在指定时段报告上升、下降或不变，区分整段趋势与其中一段变化。 | 朗读短诗并写一段季节经历，给一项观察加日期或地点限制 | [第 89 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/90.jpg) |
+| Unit 6 · Integration C | 从天气电话对话辨别提议和已接受的帮助。 | 改写接听者的答复，再写电话记录，区分约定和待确认的安排。 | [第 89 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/90.jpg) |
 | Unit 6 · Integration · 表达与写作 | 按时间读三个已测值，在指定时段报告上升、下降或不变，区分整段趋势与其中一段变化。 | 保留独立初稿和依具体反馈修改的版本。朗读短诗并写一段季节经历，给一项观察加日期或地点限制 | [第 90 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/91.jpg) |
+| Unit 6 · Integration D2–D3 | 给英文季节短文的景物、活动和感受分段。 | 用 park 各写一句景物描写和活动描述，交给同伴分类。 | [第 90 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/91.jpg) |
 | Unit 6 · Assessment · 自评与互评 | 选择两项答题或作品表现解释自评，写下下一次可复核的做法。 | 记录一条同伴反馈及你据此作的改动。 | [第 91 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/92.jpg) |
 | Unit 6 · Further study · 延伸查阅 | 用同主题新材料验证一项阅读发现。 | 记录资料出处和一项仍待查证的问题。 | [第 91 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/92.jpg) |
+| Unit 6 · Further study | 给英文节气调查结论保留地点和年份范围。 | 指出比较两个村同一年农事安排还缺哪份记录，写出调查问题。 | [第 91 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/92.jpg) |
 | Unit 6 · Workbook A · Different seasons, different activities | 用熟悉词根、常见后缀和句中位置检验一个新词的可能词义。 | — | [第 137 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/138.jpg) |
 | Unit 6 · Workbook B · Weather in different cities | 读 may、likely 和题目给出的地点时段，用一句话保留预测的口径和不确定性。 | — | [第 138 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/139.jpg) |
 | Unit 6 · Workbook C · Feel the season here | 按时间读三个已测值，在指定时段报告上升、下降或不变，区分整段趋势与其中一段变化。 | — | [第 139 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec138881-112c-779f-2fdf-c744667107d3.t/zh-CN/1787711148584/transcode/image/140.jpg) |
@@ -391,7 +402,7 @@
 
 ## 验收
 
-实际 Rust 服务完成 2,606 次符合预期的 HTTP 请求。全部 247 个栏目均可检索和作答。320 道不同题均实际判分，216 道新题逐题核对错因反馈。46 段录音核对 PCM 内容、有效字节区间和越界处理。从前置、后续两端查询 42 次，并核对两端课标来源与基础及迁移题。2 个旧版 SQLite 会话可在新版续答，2 个新会话通过重启续答。格式、69 项 Rust 测试、Clippy、课标检查与覆盖门槛均通过。
+首次逐册验收时，实际 Rust 服务完成 2,606 次符合预期的 HTTP 请求。当时的 247 个栏目均可检索和作答。320 道不同题均实际判分，216 道新题逐题核对错因反馈。46 段录音核对 PCM 内容、有效字节区间和越界处理。从前置、后续两端查询 42 次，并核对两端课标来源与基础及迁移题。2 个旧版 SQLite 会话可在新版续答，2 个新会话通过重启续答。格式、69 项 Rust 测试、Clippy、课标检查与覆盖门槛均通过。
 
 ## 原页补充选练
 

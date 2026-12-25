@@ -1,0 +1,246 @@
+[
+  {
+    "index": 2,
+    "printed": 5,
+    "evidence": "第 2 题给出六座小房子，门和屋顶的朝向、位置不同，要求找出平移后可以重合的图案。下方用风车和直升机引出旋转。",
+    "fit": "原答案“都向右 3 格”和“缺口反向不能靠平移得到”正确。原解析用了位移、反射等术语。改题只要求跟踪屋顶与门的位置，判断朝向改变后还能否直接平移重合。",
+    "action": "改题",
+    "guide": "在透明纸上描一座房子，标出门边和屋顶尖。只许推纸，不能转纸、翻纸，再检查两个标记是否都能对上。",
+    "topic": "math.translation-vector-grid",
+    "title": "在方格图上用相同位移平移图形",
+    "subject": "数学",
+    "grade": 3,
+    "topic_grade": 4,
+    "editions": [
+      "人教版（2022课标）"
+    ],
+    "volume": "三年级下册",
+    "unit": "生活中的运动现象",
+    "chapter": "生活中的运动现象 · 第5页 · 在方格图上用相同位移平移图形",
+    "location": "印刷第 5 页 · 从能借平移重合的小房子找出对应点的共同方向和距离。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8666a8bd-a0e7-49aa-ba07-bf419ceead24.t/zh-CN/1772437368975/transcode/image/10.jpg",
+    "sha256": "af07209ce728eaacbf37c7feb6ed12aad23f023076ce83d82af64141a8c380e3",
+    "section": "第二学段 · 图形与几何 · 内容要求 2. 图形的位置与运动（2） · 印刷第30页",
+    "proof": "三年级跟着屋顶和门把手数格，再看屋顶朝向和门的位置能否对上。只需移动纸片观察，无须作平移图。",
+    "diagnostic_questions": [
+      "math.translation-vector-grid.r719-g3-p5-basic",
+      "math.translation-vector-grid.r719-g3-p5-transfer"
+    ],
+    "same": "math.pep3b-translate",
+    "cross": "chinese.keep-the-board-reference-when-describing-direction"
+  },
+  {
+    "index": 6,
+    "printed": 25,
+    "evidence": "练习六第 1 题给长方体及其展开图，要求标出相对的面和棱长。第 2 题让学生把六个带字的方格围成正方体后找相对面。",
+    "fit": "原基础题仅说木盒，只有补上长方体条件才能确定背面也是 9 厘米乘 4 厘米。原迁移题共棱两面不能相对，结论正确。改题明确盒形，并用展开图的连接关系排除四个邻面。",
+    "action": "改题",
+    "guide": "先把底面涂色，在和它直接相接的四面各打一个点。折起后检查没有标点的另一面在哪里。",
+    "topic": "math.rectangular-prism-net-opposite",
+    "title": "在长方体展开面中识别相对面",
+    "subject": "数学",
+    "grade": 5,
+    "topic_grade": 6,
+    "editions": [
+      "人教版（旧版）",
+      "人教版（2011课标）"
+    ],
+    "volume": "五年级下册",
+    "unit": "长方体和正方体",
+    "chapter": "长方体和正方体 · 第25页 · 在长方体展开面中识别相对面",
+    "location": "印刷第 25 页 · 沿棱想象把纸面折起，核对相对面的大小以及共边两面的位置。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/30.jpg",
+    "sha256": "e02e53574806d0f75520bef925616f2d0e3688d3a01b0eadd2a851227274a273",
+    "section": "第三学段 · 图形与几何 · 内容要求 1. 图形的认识与测量（5） · 印刷第32–33页",
+    "proof": "五年级先用长方体相对面的形状和大小判断背面，再想象沿棱折起正方体展开图，确定底面的对面。",
+    "diagnostic_questions": [
+      "math.rectangular-prism-net-opposite.r719-g5-p25-basic",
+      "math.rectangular-prism-net-opposite.r719-g5-p25-transfer"
+    ],
+    "same": "math.net-folding-overlap-versus-six-squares",
+    "cross": "english.pep-three-lower-distinct-location-roles"
+  },
+  {
+    "index": 26,
+    "printed": 51,
+    "evidence": "“设计图案”比较广缎上连续平移的纹样和铜镜上由旋转排成的四山纹，再请学生用图形运动设计花边。",
+    "fit": "原基础题能按上、右交替选出右，但只续排方向，未检查图形如何运动。原迁移题整对平移可保持相对位置，与五下第 87 页共用题号。改用织带平移和绕中心转四分之一圈，突出本页的两种设计。",
+    "action": "改题",
+    "guide": "先用一枚有方向的印章在纸带上连续向右印，再绕一个固定点每次转四分之一圈印一次。比较两组印记的朝向。",
+    "topic": "math.compose-repeat-pattern-by-local-transform-rules",
+    "title": "用同一基本形状和可重复的变换规则延续图案",
+    "subject": "数学",
+    "grade": 5,
+    "topic_grade": 6,
+    "editions": [
+      "人教版（2022课标）"
+    ],
+    "volume": "五年级上册",
+    "unit": "图形的运动",
+    "chapter": "图形的运动 · 第51页 · 用同一基本形状和可重复的变换规则延续图案",
+    "location": "印刷第 51 页 · 比较铜镜纹样和织物的重复图形，用相同变换延续一个基本图案。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/56.jpg",
+    "sha256": "efbc529f279a8bf6fe63047cb7bf73780d09620e8b4569560420fdfedb1314ce",
+    "section": "第三学段 · 图形与几何 · 内容要求 2. 图形的位置与运动（5） · 印刷第33页",
+    "proof": "五年级观察花边的重复平移和徽章的绕心旋转，分别判断图案朝向以及位置怎样改变。只需解释图案。",
+    "diagnostic_questions": [
+      "math.compose-repeat-pattern-by-local-transform-rules.r719-g5-p51-basic",
+      "math.compose-repeat-pattern-by-local-transform-rules.r719-g5-p51-transfer"
+    ],
+    "same": "math.rotate-on-grid-center-direction-quarter-turn",
+    "cross": "chinese.choose-a-rhyme-to-read-from-a-collection"
+  },
+  {
+    "index": 38,
+    "printed": 30,
+    "evidence": "上半页给出长方体与正方体的体积公式，例 1 要求计算两只保温箱的体积，图上标有 6、5、4 分米和棱长 5 分米。",
+    "fit": "原题每条棱变成两倍时体积变成八倍，缩小盒子内尺寸后容积为 6 立方厘米，数值正确。此页讲体积，迁移题另需懂容积和内尺寸。改用两块实心模型，按改变后的三条尺寸直接计算。",
+    "action": "改题",
+    "guide": "把长、宽、高各列成一栏，先填变化后的三项再相乘。用单位小方块摆两层，检查只改一条边和三条边都改有什么不同。",
+    "topic": "math.three-dimensional-uniform-scale-volume-factor",
+    "title": "把长宽高的同倍率变化分别计入体积",
+    "subject": "数学",
+    "grade": 5,
+    "topic_grade": 6,
+    "editions": [
+      "人教版（旧版）",
+      "人教版（2011课标）"
+    ],
+    "volume": "五年级下册",
+    "unit": "长方体和正方体",
+    "chapter": "长方体和正方体 · 第30页 · 把长宽高的同倍率变化分别计入体积",
+    "location": "印刷第 30 页 · 从长、宽、高相乘的体积式追踪同倍率改变尺寸后各个因数的变化。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/35.jpg",
+    "sha256": "39ad635b1f84874550d3a415909d16e647b05c58fa77a00363f509b1e181637d",
+    "section": "第三学段 · 图形与几何 · 内容要求 1. 图形的认识与测量（5） · 印刷第32–33页",
+    "proof": "五年级先按每层块数和层数求体积，再把长、宽、高分别减半后相乘。只算具体模型，无须归纳一般倍数关系。",
+    "diagnostic_questions": [
+      "math.three-dimensional-uniform-scale-volume-factor.r719-g5-p30-basic",
+      "math.three-dimensional-uniform-scale-volume-factor.r719-g5-p30-transfer"
+    ],
+    "same": "math.cuboid-layered-volume",
+    "cross": "chinese.report-an-amount-with-its-unit-range-and-referent"
+  },
+  {
+    "index": 42,
+    "printed": 98,
+    "evidence": "从学校提供的菜品中选三种不同的菜，按题给的热量最低要求和脂肪最高限量筛选组合，随后统计全班最喜欢的六种搭配。",
+    "fit": "旧题用 A、B 和“上界”“下界”表达条件，且换菜后只问一项。改用模拟菜单的两列数据，先核对等于规定值是否合格，再分别减去旧菜、加上新菜，判断两项要求能否同时满足。",
+    "action": "改题",
+    "guide": "给两列分别写上“至少”和“最多”。先用刚好达到规定值的一行示范。换菜后逐列重算，要求学生指明未通过的那一列。",
+    "topic": "math.meal-plan-check-multiple-given-constraints",
+    "title": "在给定练习约束下同时核查一份午餐的多个指标",
+    "subject": "数学",
+    "grade": 4,
+    "topic_grade": 6,
+    "editions": [
+      "人教版（旧版）",
+      "人教版（2011课标）"
+    ],
+    "volume": "四年级下册",
+    "unit": "营养午餐",
+    "chapter": "营养午餐 · 第98页 · 在给定练习约束下同时核查一份午餐的多个指标",
+    "location": "印刷第 98 页 · 将课堂菜单按题给条件逐项筛选，核对替换一道菜后各项是否仍达标。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/103.jpg",
+    "sha256": "89fb76cc982143e85e4e7adb4ddbe3bdc75b84695beaa3d7ba59fe4b732def63",
+    "section": "第三学段 · 综合与实践 · 项目学习 1 营养午餐 · 印刷第50页",
+    "proof": "四年级按两项限制筛选配餐组合，换菜后再逐项核查。只体验第三学段营养午餐项目中的数据比较，无须制定真实食谱。",
+    "diagnostic_questions": [
+      "math.meal-plan-check-multiple-given-constraints.r719-g4-p98-basic",
+      "math.meal-plan-check-multiple-given-constraints.r719-g4-p98-transfer"
+    ],
+    "same": "math.compare-feasible-lesson-menus-by-a-stated-objective-and-report-ties",
+    "cross": "english.menu-meal-label-and-choice"
+  },
+  {
+    "index": 51,
+    "printed": 34,
+    "evidence": "例 5 练习除以负整数、负分数以及 0 除以负分数。页面明示除数非零，并通过乘倒数和符号判断解释计算。",
+    "fit": "五四六上已学乘法验算和商的符号。原题 0÷（−9）得 0，迁移题两商 −4、−2 对应第四项，反馈误指第一项。修订后先辨认非零除数，再比较两个商，解析直接写出算式。",
+    "action": "改题",
+    "guide": "先给每个除数画圈，划去除数为 0 的算式。余下的逐个判断商的符号，算出后乘回除数验证。",
+    "topic": "math.signed-quotient-inverse-and-zero-divisor-limit",
+    "title": "按逆乘法判断有理数商的符号和零限制",
+    "subject": "数学",
+    "grade": 6,
+    "topic_grade": 7,
+    "editions": [
+      "沪教版（五四学制，2022课标）"
+    ],
+    "volume": "六年级上册",
+    "unit": "第1章 有理数",
+    "chapter": "1.3 有理数的乘法与除法 · 第34页 · 区分零作被除数和除数",
+    "location": "印刷第 34 页（国家平台第 41 图）。区分零作被除数和除数。",
+    "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/84695cf7-446d-1d28-3285-6b42d31003e6.t/zh-CN/1787020592065/transcode/image/41.jpg",
+    "sha256": "f697bca25677c7de32cb3f7253debbb5c9ee09938c8e25f9441b895b619ab4e8",
+    "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（1）有理数④ · 印刷第54页",
+    "proof": "五四制初中六上区分零作被除数和除数的情形，再按两数的符号筛选负商。只考查有理数除法的条件和符号。",
+    "diagnostic_questions": [
+      "math.signed-quotient-inverse-and-zero-divisor-limit.r388-ma-p34-basic",
+      "math.signed-quotient-inverse-and-zero-divisor-limit.r388-ma-p34-transfer"
+    ],
+    "same": "math.use-the-inverse-product-to-explain-zero-dividend-and-impossible-zero-divisor",
+    "cross": "chinese.screen-candidates-by-required-conditions-without-treating-a-pass-as-proof"
+  },
+  {
+    "index": 58,
+    "printed": 63,
+    "evidence": "练习十五第 1 题给出三个三角形，各标一条底，要求画出对应的高。中间的直角三角形把斜边标作底。",
+    "fit": "旧基础题说题图标出横边，既未附图，也与原页所标的斜边不符。修订后先确定斜边对面的顶点并作垂线，再换一条直角边为底。只需识别垂直关系，不涉及钝角三角形的外部作高。",
+    "action": "改题",
+    "guide": "让学生把三角尺的一条直角边贴住指定底，移动到另一条直角边通过对面顶点。再换底，看看高是否也随之改变。",
+    "topic": "math.triangle-altitude-perpendicular-to-full-opposite-support-line",
+    "title": "向对边所在直线作高并识别钝角时的外部垂足",
+    "subject": "数学",
+    "grade": 4,
+    "topic_grade": 8,
+    "editions": [
+      "人教版（旧版）",
+      "人教版（2011课标）"
+    ],
+    "volume": "四年级下册",
+    "unit": "三角形",
+    "chapter": "三角形 · 第63页 · 向对边所在直线作高并识别钝角时的外部垂足",
+    "location": "印刷第 63 页 · 给定底边后确认对顶点与垂直方向，辨认直角边也可能是高。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/68.jpg",
+    "sha256": "582fcc03906613f43f4e85b859f5c6fc10e0fb4a86511281459b42c092571a78",
+    "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（3）三角形① · 印刷第64页",
+    "proof": "旧版四下先从直角顶点向斜边作垂线，再改选直角边为底辨认现成的高。只为第四学段认识三角形的高作铺垫，无须处理外部垂足。",
+    "diagnostic_questions": [
+      "math.triangle-altitude-perpendicular-to-full-opposite-support-line.four-lower-63-basic",
+      "math.triangle-altitude-perpendicular-to-full-opposite-support-line.four-lower-63-transfer"
+    ],
+    "same": "math.perpendicular-distance-from-point-to-line",
+    "cross": "chinese.check-scenic-description-against-a-supporting-map"
+  },
+  {
+    "index": 82,
+    "printed": 26,
+    "evidence": "习题1.2第5题续问已知差或和求未知数，包括减去−7.8后得到−0.8。第6题用正数记盈利、负数记亏损，汇总一周七天的记录。",
+    "fit": "原基础题用−2减−7求出5。原迁移题意在用−5减去已知两项的和−2得到−3，但“销售记录”未解释负值，全天是否只有所列三笔也不明确。改题后由差3和减数−8求原数−5，再由三笔盈亏合计−7元求出第二笔−4元，无需列方程。",
+    "action": "改题",
+    "guide": "先将未知的一项留空，算出其余各项的合计，再由总数扣去已知合计。把求得的带号数放回原记录验算。",
+    "topic": "math.bnu-seven-upper-recover",
+    "title": "根据终值和变化量反求初值",
+    "subject": "数学",
+    "grade": 6,
+    "topic_grade": 7,
+    "editions": [
+      "沪教版（五四学制，2022课标）"
+    ],
+    "volume": "六年级上册",
+    "unit": "第1章 有理数",
+    "chapter": "1.2 有理数的加法与减法 · 第26页 · 根据差或和倒求起点",
+    "location": "印刷第 26 页（国家平台第 33 图）。根据差或和倒求起点。",
+    "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/84695cf7-446d-1d28-3285-6b42d31003e6.t/zh-CN/1787020592065/transcode/image/33.jpg",
+    "sha256": "eb89497a0f4fe9882bb41c719033a70d8f5d5344110a66190a8d44e67d1d93d9",
+    "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（1）有理数⑤ · 印刷第54页",
+    "proof": "五四制初中六上先由差和减数还原被减数，再从总盈亏中扣除已知两笔记录，反求另一笔。只用加减互逆。",
+    "diagnostic_questions": [
+      "math.bnu-seven-upper-recover.r388-ma-p26-basic",
+      "math.bnu-seven-upper-recover.r388-ma-p26-transfer"
+    ],
+    "same": "math.reconstruct-a-starting-balance-from-later-deposits-and-spending",
+    "cross": "english.nature-survey-zero-versus-no-record"
+  }
+]

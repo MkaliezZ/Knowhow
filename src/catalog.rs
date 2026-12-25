@@ -6070,13 +6070,13 @@ mod tests {
     fn shanghai_grade_six_study_appendices_cover_each_printed_page() {
         let graph = shared_catalog();
         let groups: [(&str, u16, &[usize]); 4] = [
-            ("Notes", 107, &[5, 6, 6, 4]),
+            ("Notes", 107, &[6, 6, 6, 4]),
             ("Word study support", 113, &[1, 1, 2, 2]),
             ("My learning notes", 117, &[6, 4]),
             (
                 "Grammar file",
                 119,
-                &[2, 3, 3, 2, 3, 2, 2, 3, 2, 1, 2, 1, 2, 2, 2],
+                &[2, 3, 3, 2, 3, 2, 2, 3, 2, 1, 2, 1, 3, 3, 2],
             ),
         ];
         for (group, first, expected) in groups {

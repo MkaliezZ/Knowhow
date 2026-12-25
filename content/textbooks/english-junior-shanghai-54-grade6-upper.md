@@ -4,7 +4,9 @@
 
 [国家平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=060066ae-cd3b-d133-02c2-e34685671790&catalogType=tchMaterial&subCatalog=tchMaterial) · [版本记录](https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/060066ae-cd3b-d133-02c2-e34685671790.json) · [出版信息](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/3.jpg) · [目录一](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/7.jpg) · [目录二](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/8.jpg) · [目录三](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/9.jpg) · [目录四](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/10.jpg)
 
-选择「英语」「初中」「六年级」「沪教版初中英语（五四学制·新教材）」「六年级上册」即可按栏目选练。全册已登记 863 个入口、166 个知识点、1,174 道唯一诊断题和 92 段原创录音。每个入口包含基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语六年级上册诊断音频)
+选择「英语」「初中」「六年级」「沪教版初中英语（五四学制·新教材）」「六年级上册」即可按栏目选练。同一版本名和册次下共登记 902 条教材记录，按栏目名去重后有 901 个可练栏目，关联 203 个知识点、1,250 道不同的诊断题和 92 段原创录音。每条记录都配有基础题和迁移题。 [录音脚本](../audio/AUDIO-SOURCES.md#沪教版五四学制英语六年级上册诊断音频)
+
+本页选列主要栏目。上方链接所指的教材有 900 条记录，其中 866 条直接链接平台原图，34 条原页专练链接同册 PDF。另有两条记录来自其他上架版本，共用 Starter 第 2 页的同一组题，按栏目名只计一次。
 
 ## Starter
 
@@ -134,11 +136,15 @@
 | 文学角 · 从第一人称故事分辨人物与叙述者 | [第 102 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/111.jpg) |
 | 文学角 · 从剧本动作和对白推断人物意图 | [第 104 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/113.jpg) |
 | 文学角 · 按行末声音核对押韵 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/115.jpg) |
-| 文学角 · 用诗中意外对比解释幽默 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
+| 文学角 · 用诗中意外对比解释幽默 | [第 106 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/115.jpg) |
+
+**页码订正**　幽默题的出处从第 107 页改为第 106 页。请在同一首诗里找出夸张的上学方式，再对照结尾的日常行动解释笑点。第 107 页开始是 Notes。
 
 ## 注释、语法和学习笔记
 
-第 107–110 页的 21 条编号注释、第 113–118 页的 16 个词汇整理及学习笔记栏目、第 119–133 页的 32 个语法项目，均可单独选练。69 个入口关联 138 道唯一题。128 道独立新编，其余 10 道沿用原入口。教材中的反意疑问句纳入六上复习，课标按现行高中英语附录 3 的对应条目登记。
+第 107–110 页的 21 条编号注释、第 113–118 页的 16 个词汇整理及学习笔记栏目、第 119–133 页的 32 个语法项目，均可单独选练。首次登记的 69 个入口关联 138 道不同的题，其中 128 道独立新编，10 道沿用原入口。R719 在 Starter 注释 3 和 Unit 6 语法表增设 3 个知识点、6 道题。下面四张表共列出 72 个入口、144 道不同的题。
+
+**六上选练**　新增的三组题对应义教英语课标二级表 13 语用知识第 2、3 条。学生根据门牌和行程表核对信息，再按提议或请求确定分工，无须自行构造问尾。原有反意疑问句结构题仍按高中英语附录 3 登记，可供拓展复习。
 
 [语音附录听辨](#sound-file-语音附录)另设 33 个独立入口。
 
@@ -149,6 +155,7 @@
 | Starter 1 | 用 Try me 接受一项挑战 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
 | Starter 2 | 区分词中的 e 与字母组合 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
 | Starter 3 | 用简短问尾核实已有判断 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
+| Starter 3 | 核对英语问尾前的判断并给出正确信息 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
 | Starter 4 | 根据熟悉程度选开场称呼 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
 | Unit 1.1 | 辨认 work 指劳动还是劳动成果 | [第 107 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg) |
 | Unit 1.2 | 让数字和单位准确修饰课间 | [第 108 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/117.jpg) |
@@ -226,7 +233,9 @@
 | Unit 5 | 按方式、时间、地点和原因选择问法 | [第 130 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/139.jpg) |
 | Unit 5 | 用 how 询问距离、时长、频率及数量 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/140.jpg) |
 | Unit 6 | 按信息核对需要选反意问句 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/140.jpg)、[第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/141.jpg) |
+| Unit 6 | 辨明英语出行核实中的否定并用完整句澄清 | [第 131 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/140.jpg) |
 | Unit 6 | 区分共同建议与给对方的指令问尾 | [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/141.jpg) |
+| Unit 6 | 按英语提议和请求的行动人安排分工 | [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/141.jpg) |
 | Unit 6 | 按主语构成 be going to 的肯否和问句 | [第 132 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/141.jpg)、[第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/142.jpg) |
 | Unit 6 | 从语境区分安排、意图与预测 | [第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/142.jpg) |
 | Unit 6 | 在书面记录中还原口语 gonna | [第 133 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/142.jpg) |

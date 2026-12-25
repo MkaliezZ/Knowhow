@@ -292202,6 +292202,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.sh54-six-respond-to-a-check-with-a-correction",
+      "title": "核对英语问尾前的判断并给出正确信息",
+      "subject": "英语",
+      "grade": 6,
+      "band": "初中",
+      "unit": "附录",
+      "section": "Notes",
+      "goal": "依据手边的记录回应核实信息的问话，必要时更正细节。",
+      "explanation": "先把问尾遮住，看对方认定的是哪件事。再查手里的记录，一致就确认，不一致就说清要改的那一项。",
+      "source": "en-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版初中英语（五四学制·新教材）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "初中",
+          "unit": "附录",
+          "chapter": "附录 · Notes · 核对英语问尾前的判断并给出正确信息",
+          "location": "印刷第 107 页 · Notes · Starter 注释 3 用简短问尾请对方核实已有的判断。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/116.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=060066ae-cd3b-d133-02c2-e34685671790&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.sh54-six-respond-to-a-check-with-a-correction.basic",
+            "english.sh54-six-respond-to-a-check-with-a-correction.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.sh54-six-correct-a-negative-travel-check",
+      "title": "辨明英语出行核实中的否定并用完整句澄清",
+      "subject": "英语",
+      "grade": 6,
+      "band": "初中",
+      "unit": "附录",
+      "section": "Grammar file",
+      "goal": "用完整的肯定句或否定句澄清对方对出行安排的判断。",
+      "explanation": "别人以为某个班次不停靠或旅客不参加时，先用记录核实，再补上完整一句说明实际安排。只看最后的问尾容易漏掉原来的否定。",
+      "source": "en-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版初中英语（五四学制·新教材）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "初中",
+          "unit": "附录",
+          "chapter": "附录 · Grammar file · 辨明英语出行核实中的否定并用完整句澄清",
+          "location": "印刷第 131 页 · Grammar file · 出行例句把带否定的陈述和简短的肯定问尾放在同一行。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/140.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=060066ae-cd3b-d133-02c2-e34685671790&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.sh54-six-correct-a-negative-travel-check.basic",
+            "english.sh54-six-correct-a-negative-travel-check.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.sh54-six-respond-to-a-shared-proposal-or-request",
+      "title": "按英语提议和请求的行动人安排分工",
+      "subject": "英语",
+      "grade": 6,
+      "band": "初中",
+      "unit": "附录",
+      "section": "Grammar file",
+      "goal": "根据行动人回应共同提议或给个人的请求。",
+      "explanation": "先找谁发出提议，再圈出谁应该行动。一起做时回应中可以保留双方，单独请听者做时要说明自己愿意承担什么。",
+      "source": "en-comp-2025",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版初中英语（五四学制·新教材）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "初中",
+          "unit": "附录",
+          "chapter": "附录 · Grammar file · 按英语提议和请求的行动人安排分工",
+          "location": "印刷第 132 页 · Grammar file · 表格并列了邀请一起行动的说法和请听者行动的说法。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/060066ae-cd3b-d133-02c2-e34685671790.t/zh-CN/1787711148392/transcode/image/141.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=060066ae-cd3b-d133-02c2-e34685671790&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.sh54-six-respond-to-a-shared-proposal-or-request.basic",
+            "english.sh54-six-respond-to-a-shared-proposal-or-request.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -313654,6 +313744,42 @@
       "unlocks": "english.shanghai6-life-dates-versus-event-date",
       "strength": "helpful",
       "reason": "给人物资料做时间线时，保留有原文依据的事迹年份，缺失的日期另列待查。"
+    },
+    {
+      "prerequisite": "english.confirm-a-guessed-object-and-supply-a-correction",
+      "unlocks": "english.sh54-six-respond-to-a-check-with-a-correction",
+      "reason": "把猜物时的简短纠正用到问路和找教室，指出原判断中需要改的一项。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.track-an-envelope-based-guess-and-the-story-clues-that-keep-it-open",
+      "unlocks": "english.sh54-six-respond-to-a-check-with-a-correction",
+      "reason": "把猜测和能验证它的线索分开，找到告示上支持更正的那个词。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.future-plan-time-and-confirmed-conditions",
+      "unlocks": "english.sh54-six-correct-a-negative-travel-check",
+      "reason": "先把计划中已经确认的班次写下来，再用它检验对方的否定猜测。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+      "unlocks": "english.sh54-six-correct-a-negative-travel-check",
+      "reason": "转述时要保留改变原意的限制词。在出行记录中，漏掉 not 会把停靠说成不停靠。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-six-upper-distinct-sharing",
+      "unlocks": "english.sh54-six-respond-to-a-shared-proposal-or-request",
+      "reason": "用分享物品时找伙伴的方法，确定共同提议包含哪两个人。",
+      "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.lead-a-stage-adaptation-discussion-by-recording-each-view-and-a-shared-decision",
+      "unlocks": "english.sh54-six-respond-to-a-shared-proposal-or-request",
+      "reason": "先记下谁提议，再将大家一起做的事和个人负责的事分栏。",
+      "strength": "helpful"
     }
   ],
   "questions": [
@@ -655687,6 +655813,96 @@
         "2001"
       ],
       "correct": 0
+    },
+    {
+      "id": "english.sh54-six-respond-to-a-check-with-a-correction.basic",
+      "topic": "english.sh54-six-respond-to-a-check-with-a-correction",
+      "prompt": "你和新同学在图书馆门口。门牌写着 Library。他问 “This is the music room, isn’t it?” 哪句既答复又说清这里是什么地方？",
+      "hint": "找出门牌与同学猜测不同的地方。",
+      "feedback": "门牌写的是图书馆。先否定原判断，再说明这里是图书馆。",
+      "type": "choice",
+      "options": [
+        "Yes, it is.",
+        "No. It’s the library.",
+        "No. I like music."
+      ],
+      "correct": 1,
+      "transfer": false
+    },
+    {
+      "id": "english.sh54-six-respond-to-a-check-with-a-correction.transfer",
+      "topic": "english.sh54-six-respond-to-a-check-with-a-correction",
+      "prompt": "纸条写着 “Art club — Tuesday, Room 8”。同伴问 “The club meets in Room 8 on Thursday, doesn’t it?” 怎样只改说错的那项？",
+      "hint": "日期和房间号分别对一次。",
+      "feedback": "Room 8 与纸条相符。要把 Thursday 改成 Tuesday，房间号不变。",
+      "type": "choice",
+      "options": [
+        "Yes. Room 8 on Thursday.",
+        "No. Room 9 on Tuesday.",
+        "No. Room 8 on Tuesday."
+      ],
+      "correct": 2,
+      "transfer": true
+    },
+    {
+      "id": "english.sh54-six-correct-a-negative-travel-check.basic",
+      "topic": "english.sh54-six-correct-a-negative-travel-check",
+      "prompt": "站牌列出 “Bus 2 stops here”。有人问 “Bus 2 doesn’t stop here, does it?” 哪句答复符合站牌？",
+      "hint": "站牌的 stops 说明这辆车停不停？",
+      "feedback": "站牌确认停靠。用 Yes, it stops here. 澄清对方以为不停的判断。",
+      "type": "choice",
+      "options": [
+        "Yes, it stops here.",
+        "No, it doesn’t stop here.",
+        "Bus 2 is blue."
+      ],
+      "correct": 0,
+      "transfer": false
+    },
+    {
+      "id": "english.sh54-six-correct-a-negative-travel-check.transfer",
+      "topic": "english.sh54-six-correct-a-negative-travel-check",
+      "prompt": "行程表写着 “Mia — by train”。有人问 “Mia isn’t flying, is she?” 哪句既回应问题又给出表上的方式？",
+      "hint": "把 flying 和表中出行方式先对照。",
+      "feedback": "Mia 搭火车，所以不坐飞机。后半句须保留 by train。",
+      "type": "choice",
+      "options": [
+        "Yes, she is flying.",
+        "No, she isn’t. She’s going by train.",
+        "No, she isn’t. She’s going by bus."
+      ],
+      "correct": 1,
+      "transfer": true
+    },
+    {
+      "id": "english.sh54-six-respond-to-a-shared-proposal-or-request.basic",
+      "topic": "english.sh54-six-respond-to-a-shared-proposal-or-request",
+      "prompt": "Lily 对你说 “Let’s move the desk together, shall we?” 你同意照她的意思做。怎样回答？",
+      "hint": "看 together 包括谁。",
+      "feedback": "两个人一人抬一端保留了共同搬桌子的意思。",
+      "type": "choice",
+      "options": [
+        "OK. You move it alone.",
+        "OK. I’ll ask Tom to do it alone.",
+        "OK. You take one end and I’ll take the other."
+      ],
+      "correct": 2,
+      "transfer": false
+    },
+    {
+      "id": "english.sh54-six-respond-to-a-shared-proposal-or-request.transfer",
+      "topic": "english.sh54-six-respond-to-a-shared-proposal-or-request",
+      "prompt": "排练时队长对你说 “Let’s sing first, shall we? Then close the window, will you?” 你接受安排。分工表上该怎样记？",
+      "hint": "分别找第一句的 we 和第二句的 you。",
+      "feedback": "第一句邀请两人一起唱，第二句请听者关窗。两项行动的承担者不同。",
+      "type": "choice",
+      "options": [
+        "我和队长先唱，然后我关窗。",
+        "我先独唱，然后队长关窗。",
+        "队长先独唱，然后我们一起关窗。"
+      ],
+      "correct": 0,
+      "transfer": true
     }
   ]
 }

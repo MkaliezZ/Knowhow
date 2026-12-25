@@ -1,0 +1,548 @@
+[
+  {
+    "prerequisite": "math.split-or-complete-a-composite-rectangular-region-to-account-for-all-its-area",
+    "unlocks": "math.square-path-corner-strips",
+    "strength": "helpful",
+    "reason": "把组合图形分成互不重叠的长方形，先检查四个角各算了一次，再把四条直路的面积平均分。"
+  },
+  {
+    "prerequisite": "chinese.locate-a-place-from-a-written-profile-and-one-map-clue",
+    "unlocks": "math.square-path-corner-strips",
+    "strength": "helpful",
+    "reason": "把“花坛外面一圈”和“四个角”对到平面图，在图上给花坛和小路分别做标记，弄清已知的面积属于哪一部分。"
+  },
+  {
+    "prerequisite": "math.price-quantity-total-cost-role",
+    "unlocks": "math.billing-period-use-before-unit-price",
+    "strength": "helpful",
+    "reason": "总费用和每吨价格之间还缺一个数量。先找出账单覆盖的总吨数，再按总价除以数量还原单价。"
+  },
+  {
+    "prerequisite": "english.distinguish-an-english-group-price-from-the-price-for-one",
+    "unlocks": "math.billing-period-use-before-unit-price",
+    "strength": "helpful",
+    "reason": "读英文价签时分清整组多少钱和一件多少钱。把这两种问法换到账单上，分清几个月的总费用与每吨价格。"
+  },
+  {
+    "prerequisite": "math.fraction-to-decimal-divide-and-powers-of-ten",
+    "unlocks": "math.rounded-fraction-order-tie",
+    "strength": "helpful",
+    "reason": "把分数的分子除以分母，检查取近似值时舍去了哪些数字，再判断显示相同的两项能否并列。"
+  },
+  {
+    "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+    "unlocks": "math.rounded-fraction-order-tie",
+    "strength": "helpful",
+    "reason": "读记录时保留“约”字。转述“约为 0.33 米”时若漏了这个字，就可能把近似相同误说成准确相等。"
+  },
+  {
+    "prerequisite": "math.bnu-four-lower-compare-trend",
+    "unlocks": "math.line-endpoints-versus-every-year",
+    "strength": "helpful",
+    "reason": "沿时间轴读相邻两点的升降，再对照首尾。要判断每年都增加，需要逐段检查所有相邻年份。"
+  },
+  {
+    "prerequisite": "chinese.observation-note-change-fixed-point",
+    "unlocks": "math.line-endpoints-versus-every-year",
+    "strength": "helpful",
+    "reason": "按日期依次记录同一对象的变化。写总结前回看每一条记录，找出能检验“每年都”这一说法的具体年份。"
+  },
+  {
+    "prerequisite": "math.random-likelihood-equal-items-count-not-promised",
+    "unlocks": "math.cube-face-colour-assignments",
+    "strength": "helpful",
+    "reason": "把六个面看成机会相同的六种结果。数出红面和蓝面各有多少，比较机会大小，再检查是否仍有可能出现蓝面。"
+  },
+  {
+    "prerequisite": "english.colour-sort-pictograph-in-english",
+    "unlocks": "math.cube-face-colour-assignments",
+    "strength": "helpful",
+    "reason": "把六个面的颜色按 red、blue 分两栏记录，读出每一栏的数量，再检查两栏合起来是否为六个面。"
+  },
+  {
+    "prerequisite": "english.confirm-a-guessed-object-and-supply-a-correction",
+    "unlocks": "english.sh54-six-respond-to-a-check-with-a-correction",
+    "reason": "把猜物时的简短纠正用到问路和找教室，指出原判断中需要改的一项。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.track-an-envelope-based-guess-and-the-story-clues-that-keep-it-open",
+    "unlocks": "english.sh54-six-respond-to-a-check-with-a-correction",
+    "reason": "把猜测和能验证它的线索分开，找到告示上支持更正的那个词。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.future-plan-time-and-confirmed-conditions",
+    "unlocks": "english.sh54-six-correct-a-negative-travel-check",
+    "reason": "先把计划中已经确认的班次写下来，再用它检验对方的否定猜测。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+    "unlocks": "english.sh54-six-correct-a-negative-travel-check",
+    "reason": "转述时要保留改变原意的限制词。在出行记录中，漏掉 not 会把停靠说成不停靠。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.fltrp-wusi-six-upper-distinct-sharing",
+    "unlocks": "english.sh54-six-respond-to-a-shared-proposal-or-request",
+    "reason": "用分享物品时找伙伴的方法，确定共同提议包含哪两个人。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.lead-a-stage-adaptation-discussion-by-recording-each-view-and-a-shared-decision",
+    "unlocks": "english.sh54-six-respond-to-a-shared-proposal-or-request",
+    "reason": "先记下谁提议，再将大家一起做的事和个人负责的事分栏。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.fltrp-eight-upper-distinct-season-clue",
+    "unlocks": "english.yl-eight-contrast-seasonal-signals-in-two-stanzas",
+    "reason": "在故事中先找异常的季节线索，再比较诗里同一地点前后两幅画面的差别。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.explain-a-poems-repeated-images-through-its-context",
+    "unlocks": "english.yl-eight-contrast-seasonal-signals-in-two-stanzas",
+    "reason": "像读反复出现的诗歌意象一样，先固定观察对象，再找动作发生的变化。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.match-end-rhyme-by-sound-and-preserve-an-english-poem-s-meaning",
+    "unlocks": "english.yl-eight-compare-end-rimes-across-four-lines",
+    "reason": "由一个押韵词扩展到四个行尾，先标出声音相同的词，再整段试读。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.cadence-by-clause-length",
+    "unlocks": "english.yl-eight-compare-end-rimes-across-four-lines",
+    "reason": "朗读时先听停顿和节奏，再读每行最后一个词，区别节奏相似与收尾声音相同。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.renai8l-separate-discussion-suggestions-from-roles-accepted-in-a-class-programme",
+    "unlocks": "english.yl-eight-tell-an-offer-from-an-accepted-arrangement",
+    "reason": "先在活动分工中区分提议和认领，再回到电话里查对方有没有接受帮助。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.check-a-speakers-intention-with-words-and-context",
+    "unlocks": "english.yl-eight-tell-an-offer-from-an-accepted-arrangement",
+    "reason": "把表示感谢的话和紧接着的解释连读，判断说话人是接受还是婉拒。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.plan-an-english-health-reflection-from-habit-records",
+    "unlocks": "english.yl-eight-separate-a-season-view-from-a-season-activity",
+    "reason": "按提纲归拢同一类信息。一句话即使出现季节词，也要看它主要描绘景色还是讲述活动。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "chinese.outline-imagined-changes-from-one-known-local-feature",
+    "unlocks": "english.yl-eight-separate-a-season-view-from-a-season-activity",
+    "reason": "先列出各段要点，再把写到同一地方却承担不同作用的句子分别归入提纲。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "english.explain-a-seasonal-practice-from-local-observations",
+    "unlocks": "english.yl-eight-limit-solar-term-claims-to-observed-years",
+    "reason": "先说清本地做法的观察依据，再检验结论的地点和年份有没有超过这些依据。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "math.survey-neutral-question-and-specified-reference-window",
+    "unlocks": "english.yl-eight-limit-solar-term-claims-to-observed-years",
+    "reason": "像设计调查问题一样明确时间和对象。用两个年份和一个地点的记录，只回答相应范围内的问题。",
+    "strength": "helpful"
+  },
+  {
+    "prerequisite": "math.pep3b-translate",
+    "unlocks": "math.translation-vector-grid",
+    "strength": "helpful",
+    "reason": "把屋顶尖和门把手都标出来，逐个核对它们是否向同一方向移动了相同格数。"
+  },
+  {
+    "prerequisite": "chinese.keep-the-board-reference-when-describing-direction",
+    "unlocks": "math.translation-vector-grid",
+    "strength": "helpful",
+    "reason": "正对纸面说明门在屋身左边还是右边。只平移房子时，门相对屋身的位置不会交换。"
+  },
+  {
+    "prerequisite": "english.pep-three-lower-distinct-location-roles",
+    "unlocks": "math.rectangular-prism-net-opposite",
+    "strength": "helpful",
+    "reason": "说清以底面为参照时哪个面在上方，先排除四个与底面共棱的侧面，再判断哪个面正好相对。"
+  },
+  {
+    "prerequisite": "chinese.screen-candidates-by-required-conditions-without-treating-a-pass-as-proof",
+    "unlocks": "math.signed-quotient-inverse-and-zero-divisor-limit",
+    "strength": "helpful",
+    "reason": "先剔除除数为零的算式。通过这一关的算式仍需逐个检查商的符号，不能把有意义直接当成商为负。"
+  },
+  {
+    "prerequisite": "chinese.check-scenic-description-against-a-supporting-map",
+    "unlocks": "math.triangle-altitude-perpendicular-to-full-opposite-support-line",
+    "strength": "helpful",
+    "reason": "对照题中的边名找准图上指定的底，指明它对面的顶点，再核查高是否从该点出发且垂直于底。"
+  },
+  {
+    "prerequisite": "math.reconstruct-a-starting-balance-from-later-deposits-and-spending",
+    "unlocks": "math.bnu-seven-upper-recover",
+    "strength": "helpful",
+    "reason": "从合计的盈亏依次撤去已知交易，每撤去一笔都用相反的变化，找出第二笔后按顺序重算总额。"
+  },
+  {
+    "prerequisite": "english.nature-survey-zero-versus-no-record",
+    "unlocks": "math.bnu-seven-upper-recover",
+    "strength": "helpful",
+    "reason": "把没有填数的第二笔标为待查，不能直接记作零。用全天合计和另外两笔记录还原这笔盈亏。"
+  },
+  {
+    "prerequisite": "chinese.design-record-columns-for-a-shared-inquiry-question",
+    "unlocks": "math.convert-area-units",
+    "strength": "helpful",
+    "reason": "比较两张纸前，分栏记录原面积、原单位和统一成平方厘米后的数值，避免把6000和1直接作比较。"
+  },
+  {
+    "prerequisite": "chinese.spot-a-missing-condition-before-using-a-written-clue",
+    "unlocks": "math.triangle-inequality-check",
+    "strength": "helpful",
+    "reason": "转述围三角形的条件时保留“严格大于”。如果把它写成“不小于”，就会把两根短棒之和恰等于最长棒的情形也算进去。"
+  },
+  {
+    "prerequisite": "english.price-versus-count-read-shop-card",
+    "unlocks": "math.relative-budget-estimate-bound-safe",
+    "strength": "helpful",
+    "reason": "在英文价签旁标出单件价和所需件数。估算能否买下四件时只调高单价，件数仍按四件算。"
+  },
+  {
+    "prerequisite": "chinese.distinguish-observation-and-conjecture-in-notes",
+    "unlocks": "math.mean-by-equal-sharing-redistribution",
+    "strength": "helpful",
+    "reason": "把电表读出的全家用电总量和算出的人均值分开写。只有总量记录，不能据此断言每个人实际用电都相同。"
+  },
+  {
+    "prerequisite": "chinese.chronological-connectors",
+    "unlocks": "math.copy-a-segment-using-fixed-compass-opening",
+    "strength": "helpful",
+    "reason": "用“先、再、最后”说出量取原线段、保持开口移到新起点、画弧定终点的顺序，说明途中开口改变时要从哪一步重做。"
+  },
+  {
+    "prerequisite": "science.count-equal-tiles-to-measure-length",
+    "unlocks": "math.area-unit-scale-choose-square-measure",
+    "strength": "helpful",
+    "reason": "把小方块首尾接起来量地板一边，再一排排铺满地板量面积。对照两次量的对象，检查该记米还是平方米。"
+  },
+  {
+    "prerequisite": "math.pep3b-transform-picture",
+    "unlocks": "math.classify-transform-by-correspondence-and-orientation",
+    "strength": "helpful",
+    "reason": "在箭头和旗子上各标一个有方向的记号。向右平移四格时记号朝向不变，绕图钉转四分之一圈时朝向改变。"
+  },
+  {
+    "prerequisite": "it.match-crop-rotate-or-brighten-to-a-photo-problem",
+    "unlocks": "math.classify-transform-by-correspondence-and-orientation",
+    "strength": "helpful",
+    "reason": "试着把一张小旗照片在画布上向右拖动，再绕固定点转四分之一圈。对照旗尖的朝向说明哪次操作能纠正照片歪斜。"
+  },
+  {
+    "prerequisite": "chinese.retell-a-scientific-change-with-its-evidence-and-qualifiers",
+    "unlocks": "math.triangle-interior-angle-sum-missing-angle",
+    "strength": "helpful",
+    "reason": "复述拼角实验时交代三个顶点重合、相邻角不重叠也不留缝。缺少这些条件，拼出的外边就不能准确显示三角形内角和。"
+  },
+  {
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.construct-circle-fixed-center-radius",
+    "strength": "helpful",
+    "reason": "先说清图上标的厘米数指半径还是直径。图上写着直径10厘米，记录圆规开口时应另写半径5厘米。"
+  },
+  {
+    "prerequisite": "math.price-quantity-total-cost-role",
+    "unlocks": "math.compare-two-part-cost-plans-with-fixed-charge",
+    "strength": "helpful",
+    "reason": "单价乘件数只算商品本身的总价。按次收取的送货费每单另加一次，不能先并入单价再乘件数。"
+  },
+  {
+    "prerequisite": "english.distinguish-an-english-group-price-from-the-price-for-one",
+    "unlocks": "math.compare-two-part-cost-plans-with-fixed-charge",
+    "strength": "helpful",
+    "reason": "把报价单中只收一次的费用和每件的价格分开标注。比较买5件与买12件时，只有按件收取的那一项随件数变化。"
+  },
+  {
+    "prerequisite": "chinese.observation-note-change-fixed-point",
+    "unlocks": "math.two-time-series-common-axes-comparison",
+    "strength": "helpful",
+    "reason": "按日期并排记录两店的数据。写周二的比较时用当天的18升与23升，写增长量时才把各店周二的数据与周一相减。"
+  },
+  {
+    "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+    "unlocks": "math.sports-team-points-and-tie-break-by-priority",
+    "strength": "helpful",
+    "reason": "把排名步骤写成条件分支。先比总分，只有总分相同才比指定轮次，若该轮仍相同就按赛题规定处理并列。"
+  },
+  {
+    "prerequisite": "english.shanghai6-below-zero-temperature",
+    "unlocks": "math.rational-integers-fractions-and-zero",
+    "strength": "helpful",
+    "reason": "把英文温度记录中的零下1.25度读成带负号的小数，再改写成整数之比。改写后仍要保留零下的方向。"
+  },
+  {
+    "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+    "unlocks": "math.number-line-orientation-origin-unit-scale",
+    "strength": "helpful",
+    "reason": "描述数轴上某点的位置时，先交代原点、正方向和每格代表的数。规定向西为正时，车站东侧的位置就应用负数表示。"
+  },
+  {
+    "prerequisite": "english.shanghai6-below-zero-temperature",
+    "unlocks": "math.opposite-number-symmetry-and-nested-sign",
+    "strength": "helpful",
+    "reason": "在温度计上标出英文记录中零下1.5度和零上1.5度的位置。两点到零刻度的距离相同，跨过零刻度的间距要把两段相加。"
+  },
+  {
+    "prerequisite": "english.jieli5a-appendix-keep-the-reference-place-of-far-away-explicit",
+    "unlocks": "math.absolute-value-distance-origin-and-two-possible-points",
+    "strength": "helpful",
+    "reason": "读到小车离站台3.6千米，先指出距离的参照点是站台。只知道离站台多远，尚不能确定小车在原点的哪一侧。"
+  },
+  {
+    "prerequisite": "science.gear-mesh-direction-sequence",
+    "unlocks": "math.signed-product-magnitude-and-negative-factor-parity",
+    "strength": "helpful",
+    "reason": "相邻齿轮每啮合一次就反转一次方向。用反转次数模拟非零乘积中的负因数个数，两次反转恢复原方向，再单独计算积的大小。"
+  },
+  {
+    "prerequisite": "it.order-subtasks-by-what-each-step-needs",
+    "unlocks": "math.signed-mixed-orders-powers-and-left-association",
+    "strength": "helpful",
+    "reason": "给混合算式画出计算顺序。括号内的和算出后才能平方，平方值又是下一步的除数，接下来的乘除按从左到右进行。"
+  },
+  {
+    "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+    "unlocks": "math.construct-segment-sum-difference-with-compass",
+    "strength": "helpful",
+    "reason": "让同伴按口述接量第二段，必须说出从第一段终点P起、沿原射线方向、保持原开口，才能让两段首尾相接。"
+  },
+  {
+    "prerequisite": "chinese.check-scenic-description-against-a-supporting-map",
+    "unlocks": "math.angle-name-middle-letter-and-context-for-single-vertex",
+    "strength": "helpful",
+    "reason": "把图中的三条射线当成从路口P出发的三条路，核对说明指定的是哪两条路。写角名时把共同起点P放在中间。"
+  },
+  {
+    "prerequisite": "chinese.use-at-least-and-about-to-keep-two-different-number-claims-separate",
+    "unlocks": "math.prove-a-guaranteed-occupancy-from-the-most-even-possible-allocation",
+    "strength": "helpful",
+    "reason": "“至少”表达无论怎样分都能达到的下限。把七张卡分成3、2、2张，三个袋子都不到四张，就能推翻“必有一袋至少四张”。"
+  },
+  {
+    "prerequisite": "arts.align-paired-parts-on-a-folded-paper-model",
+    "unlocks": "math.find-the-center-of-a-paper-circle-by-two-distinct-diameter-folds",
+    "strength": "helpful",
+    "reason": "每次折圆纸都检查两半边缘是否完全重合。展开后换个方向再折，才会出现两条不同的折痕供寻找交点。"
+  },
+  {
+    "prerequisite": "chinese.preserve-qualifiers-when-restating-an-observation",
+    "unlocks": "math.compare-equal-numerator-fractions-by-the-size-of-one-share",
+    "strength": "helpful",
+    "reason": "转述比较结果时保留“两张纸同样大”或“两条跑道同长”。有了共同的整体，才能从每份的大小比较取相同份数的实际量。"
+  },
+  {
+    "prerequisite": "it.combine-switch-conditions-and-or-not",
+    "unlocks": "math.classify-nonpositive-and-nonnegative-numbers-including-zero",
+    "strength": "helpful",
+    "reason": "把“非负”写成“正数或零”，再把零输入分类规则，检查它会被分进哪一组，避免漏收或重复。"
+  },
+  {
+    "prerequisite": "math.swapped-or-redistributed",
+    "unlocks": "math.pair-complementary-rational-addends-before-summing",
+    "strength": "helpful",
+    "reason": "交换加数位置时让符号跟着数移动，先把互为相反数的两项放在一起，或把同分母且能凑成一的两项放在一起。"
+  },
+  {
+    "prerequisite": "english.allowance-ledger-distinguish-balance-from-flow",
+    "unlocks": "math.pair-complementary-rational-addends-before-summing",
+    "strength": "helpful",
+    "reason": "把一笔支出17元和一笔收入17元从流水中圈出来，说明两笔怎样抵消，再合计其余变化，避免把余额也当成一笔收入。"
+  },
+  {
+    "prerequisite": "chinese.distinguish-observation-and-conjecture-in-notes",
+    "unlocks": "math.extend-a-product-table-past-zero-by-fixed-differences",
+    "strength": "helpful",
+    "reason": "在乘积表里标出已经给出的数，圈出相邻乘积的固定差，再换一种标记写推测值，说明推测时用了哪条规律。"
+  },
+  {
+    "prerequisite": "math.sh54-6a-opposite-span",
+    "unlocks": "math.bnu-seven-upper-opposite",
+    "strength": "helpful",
+    "reason": "在原点两侧标出相距相等的两个相反数，每取一次相反数就换到另一点，记录连续三次交换后的落点。"
+  },
+  {
+    "prerequisite": "science.gear-mesh-direction-sequence",
+    "unlocks": "math.bnu-seven-upper-opposite",
+    "strength": "helpful",
+    "reason": "相邻齿轮的转向相反。沿四个齿轮数清三次换向，再用正负号记录连续取三次相反数的过程。"
+  },
+  {
+    "prerequisite": "english.map-scale-label-versus-unscaled-picture-in-english",
+    "unlocks": "math.bnu-seven-upper-ticks",
+    "strength": "helpful",
+    "reason": "读英文比例尺时先看标注的实际距离对应几个等长间隔。用同样的方法从数轴两端的数值和间隔数求出每格表示的量。"
+  },
+  {
+    "prerequisite": "math.keep-the-reference-when-reading-signed-measures",
+    "unlocks": "math.bnu-seven-upper-compare",
+    "strength": "helpful",
+    "reason": "在同一零点左侧标出两个负数，沿正方向读数，离零更近的负数更大。比较不同写法时先换成同一种刻度。"
+  },
+  {
+    "prerequisite": "english.shanghai6-below-zero-temperature",
+    "unlocks": "math.bnu-seven-upper-compare",
+    "strength": "helpful",
+    "reason": "读出两条英文气温记录中的零下5度与零下2度，放到向右为正的温度数轴上，说明哪一条温度更高。"
+  },
+  {
+    "prerequisite": "english.allowance-ledger-distinguish-balance-from-flow",
+    "unlocks": "math.bnu-seven-upper-scores",
+    "strength": "helpful",
+    "reason": "在英文收支表中给每笔收入和支出分别标上正负号。逐组合计净变化，避免只看收入更大的那一笔就判断谁净赚得多。"
+  },
+  {
+    "prerequisite": "math.pep6a-sign-income",
+    "unlocks": "math.bnu-seven-upper-match",
+    "strength": "helpful",
+    "reason": "把负13与正8解释为支出13元和收入8元。先比较哪一笔金额大，再说出抵消后的余额变化是正还是负。"
+  },
+  {
+    "prerequisite": "english.pep-six-upper-original-balance-after-plan",
+    "unlocks": "math.bnu-seven-upper-match",
+    "strength": "helpful",
+    "reason": "读一份英文预算，把收入2.7元与计划支出2.4元分别标为正负，用抵消后剩余的数判断余额增加还是减少。"
+  },
+  {
+    "prerequisite": "math.swapped-or-redistributed",
+    "unlocks": "math.bnu-seven-upper-groups",
+    "strength": "helpful",
+    "reason": "先检查交换后每个加数和它的符号是否仍然完整。把正4移到负14后面就能先凑成负10，原来的正25要保留。"
+  },
+  {
+    "prerequisite": "english.allowance-ledger-distinguish-balance-from-flow",
+    "unlocks": "math.bnu-seven-upper-groups",
+    "strength": "helpful",
+    "reason": "从英文流水中圈出两笔收入6.8元和3.2元，先把它们合计成10元，再扣除支出13元，检查净变化是否与按原顺序计算一致。"
+  },
+  {
+    "prerequisite": "english.read-celsius-and-fahrenheit-labels-in-english",
+    "unlocks": "math.bnu-seven-upper-cold",
+    "strength": "helpful",
+    "reason": "先读英文天气表的温度单位。最高和最低温都以摄氏度记录时，才可直接用8减去负5，求出这天的摄氏温差。"
+  },
+  {
+    "prerequisite": "math.combine-successive-subtractions-by-tracking-the-removed-total",
+    "unlocks": "math.bnu-seven-upper-reorder",
+    "strength": "helpful",
+    "reason": "在连减中分别圈出每次减去的完整数。减去负数时要加上它的相反数，改写后逐项核对原式中的正负号。"
+  },
+  {
+    "prerequisite": "english.allowance-ledger-distinguish-balance-from-flow",
+    "unlocks": "math.bnu-seven-upper-reorder",
+    "strength": "helpful",
+    "reason": "把英文账本中一笔支出5元记为负5。撤销这一笔要从原合计中减去负5，余额因而增加5元。"
+  },
+  {
+    "prerequisite": "math.pep6a-sign-income",
+    "unlocks": "math.bnu-seven-upper-ledger",
+    "strength": "helpful",
+    "reason": "先把每项变化都改写成带符号的加数，再像汇总收入和支出一样分组。减去负1.2后，正1.2应归入正数组。"
+  },
+  {
+    "prerequisite": "english.allowance-ledger-distinguish-balance-from-flow",
+    "unlocks": "math.bnu-seven-upper-ledger",
+    "strength": "helpful",
+    "reason": "将四笔流水分别放进英文账本的收入栏和支出栏。核对每一笔只出现一次，再用两栏合计求净变化。"
+  },
+  {
+    "prerequisite": "chinese.observation-note-change-fixed-point",
+    "unlocks": "math.bnu-seven-upper-levelgraph",
+    "strength": "helpful",
+    "reason": "连续记水位时固定同一零点，把起初高度和此后每次的升降分栏。两次各下降0.45米要分别入表，再写最后的相对高度。"
+  },
+  {
+    "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+    "unlocks": "math.bnu-seven-upper-separation",
+    "strength": "helpful",
+    "reason": "先说清上方和下方都以同一水面为准，再把两个标志记为正7和负4。描述间距时只报两者相差的长度。"
+  },
+  {
+    "prerequisite": "math.equal-groups-multiplication",
+    "unlocks": "math.bnu-seven-upper-ratechange",
+    "strength": "helpful",
+    "reason": "每天的变化都是负3，连续六天就是六个负3相加。写成乘法得到总变化后，若求最后读数还要加上初始值。"
+  },
+  {
+    "prerequisite": "it.trace-order-of-updates",
+    "unlocks": "math.bnu-seven-upper-ratechange",
+    "strength": "helpful",
+    "reason": "设读数初值为7.5，每小时把当前读数减去1.2并写回，记录四轮更新，用最后一行与乘法算出的结果对照。"
+  },
+  {
+    "prerequisite": "math.odd-even-pairing",
+    "unlocks": "math.bnu-seven-upper-product",
+    "strength": "helpful",
+    "reason": "先把已知的两个负因数配成一对。总积仍为负时，未配对的负因数来自哪一项？再检查只反转该项符号的影响。"
+  },
+  {
+    "prerequisite": "it.identify-signal-in-rule-action-out",
+    "unlocks": "math.bnu-seven-upper-product",
+    "strength": "helpful",
+    "reason": "把未知因数的符号看作输入，乘以负数看作一次反向，积的符号是输出。按已知输出逐步反推最初的符号。"
+  },
+  {
+    "prerequisite": "math.odd-even-pairing",
+    "unlocks": "math.bnu-seven-upper-parity",
+    "strength": "helpful",
+    "reason": "先找有没有零因数。只有在各因数都非零时，才把负因数两两配对，根据是否剩下一个判断积的正负。"
+  },
+  {
+    "prerequisite": "chinese.choose-repeated-or-condensed-phrasing-for-an-effect",
+    "unlocks": "math.bnu-seven-upper-split",
+    "strength": "helpful",
+    "reason": "把“每一项都乘24”展开成逐项重复的三句话，每句保留原分数的符号。对照三句话检查展开式有没有漏乘或漏写负号。"
+  },
+  {
+    "prerequisite": "it.test-controller-with-recorded-input-sequence",
+    "unlocks": "math.bnu-seven-upper-divide",
+    "strength": "helpful",
+    "reason": "保留原被除数作为核对值，把求得的商和除数送入乘法步骤。输出应回到原被除数，若符号不同就回查负号。"
+  },
+  {
+    "prerequisite": "chinese.write-reproducible-instructions-with-checkable-results",
+    "unlocks": "math.bnu-seven-upper-reciprocal",
+    "strength": "helpful",
+    "reason": "给同伴写改写算式的步骤。保留第一个数，只把每个除号改成乘号并把对应的除数换成倒数，再核对原有乘法没有被改动。"
+  },
+  {
+    "prerequisite": "math.pep3b-bracket-first",
+    "unlocks": "math.bnu-seven-upper-brackets",
+    "strength": "helpful",
+    "reason": "用笔圈出参与乘方的整个底数。括号包住负号时，负号随底数一起重复相乘；负号在乘方外面时，先算幂再取相反数。"
+  },
+  {
+    "prerequisite": "chinese.compare-list-delimiters-with-clause-boundaries",
+    "unlocks": "math.bnu-seven-upper-brackets",
+    "strength": "helpful",
+    "reason": "给语句断句时要看标点划定的范围。朗读两个平方算式时也要说清是“负四的平方”还是“四的平方的相反数”。"
+  },
+  {
+    "prerequisite": "math.odd-even-pairing",
+    "unlocks": "math.bnu-seven-upper-powersign",
+    "strength": "helpful",
+    "reason": "把负数的幂写成相同负因数连乘，再将负因数两个一组配对。比较五个和六个因数时能否恰好配完。"
+  },
+  {
+    "prerequisite": "science.gear-mesh-direction-sequence",
+    "unlocks": "math.bnu-seven-upper-powersign",
+    "strength": "helpful",
+    "reason": "以初始转向为正，每经过一处啮合就反向一次。比较五次和六次反向后与初始方向的关系，解释负数奇次幂和偶次幂的符号。"
+  }
+]

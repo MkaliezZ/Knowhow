@@ -5799,7 +5799,8 @@
         "math.opposite-homes-distance",
         "math.pole-exposed-parts",
         "math.frame-perimeter-shortage",
-        "math.compare-item-prices-across-shops-before-adding-when-split-purchases-are-allowed"
+        "math.compare-item-prices-across-shops-before-adding-when-split-purchases-are-allowed",
+        "math.compare-equal-numerator-fractions-by-the-size-of-one-share"
       ],
       "questions": [
         "math.decimal-tenths-hundredths-same-unit.q1",
@@ -5989,7 +5990,9 @@
         "math.decimal-place-alignment.r717-g3-p90-basic",
         "math.decimal-place-alignment.r717-g3-p90-transfer",
         "math.decimal-comparison-first-differing-place.r717-g3-p89-basic",
-        "math.decimal-comparison-first-differing-place.r717-g3-p89-transfer"
+        "math.decimal-comparison-first-differing-place.r717-g3-p89-transfer",
+        "math.compare-equal-numerator-fractions-by-the-size-of-one-share.sh4u-fractions-p63-basic",
+        "math.compare-equal-numerator-fractions-by-the-size-of-one-share.sh4u-fractions-p63-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6086,7 +6089,8 @@
         "math.album-reserved-page.q1",
         "math.album-reserved-page.q2",
         "math.queue-rank-span.q1",
-        "math.queue-rank-span.q2"
+        "math.queue-rank-span.q2",
+        "math.mixed-operations-priority-and-parentheses.q1"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6437,7 +6441,8 @@
         "math.two-team-pauses",
         "math.delayed-start-gap",
         "math.itinerary-change-only",
-        "math.shared-route-finish-gap"
+        "math.shared-route-finish-gap",
+        "math.billing-period-use-before-unit-price"
       ],
       "questions": [
         "math.audit-a-two-way-count-table-by-summing-both-margins-to-the-same-total.q1",
@@ -6548,7 +6553,9 @@
         "math.itinerary-change-only.q1",
         "math.itinerary-change-only.q2",
         "math.shared-route-finish-gap.q1",
-        "math.shared-route-finish-gap.q2"
+        "math.shared-route-finish-gap.q2",
+        "math.billing-period-use-before-unit-price.q1",
+        "math.billing-period-use-before-unit-price.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6612,7 +6619,8 @@
         "math.event-id-collision",
         "math.hollow-dot-growth",
         "math.divide-several-strips",
-        "math.unlabeled-box-allocations"
+        "math.unlabeled-box-allocations",
+        "math.prove-a-guaranteed-occupancy-from-the-most-even-possible-allocation"
       ],
       "questions": [
         "math.division-remainder.q1",
@@ -6688,7 +6696,9 @@
         "math.divide-several-strips.q1",
         "math.divide-several-strips.q2",
         "math.unlabeled-box-allocations.q1",
-        "math.unlabeled-box-allocations.q2"
+        "math.unlabeled-box-allocations.q2",
+        "math.prove-a-guaranteed-occupancy-from-the-most-even-possible-allocation.sh4u-review-p103-basic",
+        "math.prove-a-guaranteed-occupancy-from-the-most-even-possible-allocation.sh4u-review-p103-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6721,7 +6731,8 @@
         "math.ray-name-anchor",
         "math.compare-without-resizing",
         "math.perpendicular-through-mark",
-        "math.nearest-permitted-point"
+        "math.nearest-permitted-point",
+        "math.construct-segment-sum-difference-with-compass"
       ],
       "questions": [
         "math.segment-ray-line.q1",
@@ -6792,7 +6803,9 @@
         "math.perpendicular-through-mark.q1",
         "math.perpendicular-through-mark.q2",
         "math.nearest-permitted-point.q1",
-        "math.nearest-permitted-point.q2"
+        "math.nearest-permitted-point.q2",
+        "math.construct-segment-sum-difference-with-compass.sh4u-lines-p101-basic",
+        "math.construct-segment-sum-difference-with-compass.sh4u-lines-p101-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6831,7 +6844,8 @@
         "math.elapsed-clock-hand-turn",
         "math.crossed-lines-recover-four",
         "math.adjacent-angle-add-subtract-check-inner-ray",
-        "math.measure-outside-arc-by-full-turn"
+        "math.measure-outside-arc-by-full-turn",
+        "math.angle-name-middle-letter-and-context-for-single-vertex"
       ],
       "questions": [
         "math.angle-size-opening-rays-length-irrelevant.q1",
@@ -6907,7 +6921,9 @@
         "math.adjacent-angle-add-subtract-check-inner-ray.r718-g4-p34-basic",
         "math.adjacent-angle-add-subtract-check-inner-ray.r718-g4-p34-transfer",
         "math.measure-outside-arc-by-full-turn.q1",
-        "math.measure-outside-arc-by-full-turn.q2"
+        "math.measure-outside-arc-by-full-turn.q2",
+        "math.angle-name-middle-letter-and-context-for-single-vertex.sh4u-lines-p85-basic",
+        "math.angle-name-middle-letter-and-context-for-single-vertex.sh4u-lines-p85-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7115,7 +7131,8 @@
         "math.enlarge-square-cover-with-equal-overhangs",
         "math.tracing-start-mark",
         "math.largest-square-left-perimeter",
-        "math.corner-tile-count-once"
+        "math.corner-tile-count-once",
+        "math.square-path-corner-strips"
       ],
       "questions": [
         "math.perimeter-boundary.q1",
@@ -7204,7 +7221,12 @@
         "math.corner-tile-count-once.q1",
         "math.corner-tile-count-once.q2",
         "math.estimate-grid-area-whole-partial-squares.r718-g3-p55-basic",
-        "math.estimate-grid-area-whole-partial-squares.r718-g3-p55-transfer"
+        "math.estimate-grid-area-whole-partial-squares.r718-g3-p55-transfer",
+        "math.square-path-corner-strips.q1",
+        "math.square-path-corner-strips.q2",
+        "math.rectangle-area-unit-squares-rows-columns.q2",
+        "math.cut-edge-replacement-exterior-length.q1",
+        "math.cut-edge-replacement-exterior-length.q3"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7282,7 +7304,8 @@
         "math.single-view-ambiguity.q1",
         "math.single-view-ambiguity.q2",
         "math.hidden-extra-cube.q1",
-        "math.hidden-extra-cube.q2"
+        "math.hidden-extra-cube.q2",
+        "math.compare-aligned-front-and-side-heights-in-a-single-row-block-layout.three-upper-basic"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7477,7 +7500,9 @@
         "math.border-step-count.q1",
         "math.border-step-count.q2",
         "math.rotate-on-grid-center-direction-quarter-turn.r717-g3-p6-basic",
-        "math.rotate-on-grid-center-direction-quarter-turn.r717-g3-p6-transfer"
+        "math.rotate-on-grid-center-direction-quarter-turn.r717-g3-p6-transfer",
+        "math.translation-vector-grid.r719-g3-p5-basic",
+        "math.translation-vector-grid.r719-g3-p5-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8199,7 +8224,8 @@
         "math.compare-two-common-grids",
         "math.fraction-decimal-dual-ticks",
         "math.tangram-area-not-pieces",
-        "math.fraction-sum-mixed-decimal-choose-exact-notation"
+        "math.fraction-sum-mixed-decimal-choose-exact-notation",
+        "math.rounded-fraction-order-tie"
       ],
       "questions": [
         "math.fraction-number-line-distance.q1",
@@ -8283,7 +8309,9 @@
         "math.tangram-area-not-pieces.q1",
         "math.tangram-area-not-pieces.q2",
         "math.fraction-sum-mixed-decimal-choose-exact-notation.r717-g5-p77-basic",
-        "math.fraction-sum-mixed-decimal-choose-exact-notation.r717-g5-p77-transfer"
+        "math.fraction-sum-mixed-decimal-choose-exact-notation.r717-g5-p77-transfer",
+        "math.rounded-fraction-order-tie.q1",
+        "math.rounded-fraction-order-tie.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8585,7 +8613,9 @@
         "math.fraction-subtraction-blanks.q1",
         "math.fraction-subtraction-blanks.q2",
         "math.mixed-operations-one-benchmark.q1",
-        "math.mixed-operations-one-benchmark.q2"
+        "math.mixed-operations-one-benchmark.q2",
+        "math.division-by-fraction-predict-result-relative-to-input.r390-ma5-p17-basic",
+        "math.division-by-fraction-predict-result-relative-to-input.r390-ma5-p17-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9246,7 +9276,11 @@
         "math.triangle-angle-log-correction.q1",
         "math.triangle-angle-log-correction.q2",
         "math.triangle-hidden-angles.q1",
-        "math.triangle-hidden-angles.q2"
+        "math.triangle-hidden-angles.q2",
+        "math.triangle-inequality-check.sh4u-lines-p97-basic",
+        "math.triangle-inequality-check.sh4u-lines-p97-transfer",
+        "math.triangle-interior-angle-sum-missing-angle.sh4u-lines-p91-basic",
+        "math.triangle-interior-angle-sum-missing-angle.sh4u-lines-p91-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9431,7 +9465,11 @@
         "math.ring-span-reading.q1",
         "math.ring-span-reading.q2",
         "math.swinging-arm-trace.q1",
-        "math.swinging-arm-trace.q2"
+        "math.swinging-arm-trace.q2",
+        "math.construct-circle-fixed-center-radius.sh4u-lines-p84-basic",
+        "math.construct-circle-fixed-center-radius.sh4u-lines-p84-transfer",
+        "math.find-the-center-of-a-paper-circle-by-two-distinct-diameter-folds.sh4u-lines-p82-basic",
+        "math.find-the-center-of-a-paper-circle-by-two-distinct-diameter-folds.sh4u-lines-p82-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -9890,7 +9928,11 @@
         "math.cylinder-carving-waste.q1",
         "math.cylinder-carving-waste.q2",
         "math.two-frames-stock.q1",
-        "math.two-frames-stock.q2"
+        "math.two-frames-stock.q2",
+        "math.rectangular-prism-net-opposite.r719-g5-p25-basic",
+        "math.rectangular-prism-net-opposite.r719-g5-p25-transfer",
+        "math.three-dimensional-uniform-scale-volume-factor.r719-g5-p30-basic",
+        "math.three-dimensional-uniform-scale-volume-factor.r719-g5-p30-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10213,7 +10255,10 @@
         "math.tiling-check-local-angle-completion.q1",
         "math.tiling-check-local-angle-completion.q3",
         "math.two-tile-stride.q1",
-        "math.two-tile-stride.q2"
+        "math.two-tile-stride.q2",
+        "math.compose-repeat-pattern-by-local-transform-rules.r719-g5-p51-basic",
+        "math.compose-repeat-pattern-by-local-transform-rules.r719-g5-p51-transfer",
+        "math.compose-repeat-pattern-by-local-transform-rules.five-lower-basic"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10296,7 +10341,9 @@
         "math.line-drop-year-end",
         "math.parallel-lines-gap-trend",
         "math.bars-to-line-copy-check",
-        "math.sector-label-swap"
+        "math.sector-label-swap",
+        "math.line-endpoints-versus-every-year",
+        "math.two-time-series-common-axes-comparison"
       ],
       "questions": [
         "math.line-chart-change-rate.q1",
@@ -10343,7 +10390,14 @@
         "math.bars-to-line-copy-check.q1",
         "math.bars-to-line-copy-check.q2",
         "math.sector-label-swap.q1",
-        "math.sector-label-swap.q2"
+        "math.sector-label-swap.q2",
+        "math.line-endpoints-versus-every-year.q1",
+        "math.line-endpoints-versus-every-year.q2",
+        "math.two-time-series-common-axes-comparison.q1",
+        "math.two-time-series-common-axes-comparison.q4",
+        "math.two-time-series-common-axes-comparison.r687.basic",
+        "math.two-time-series-common-axes-comparison.r687.transfer",
+        "math.two-time-series-common-axes-comparison.q3"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10589,7 +10643,8 @@
         "math.fair-draw-replay",
         "math.same-favourable-count",
         "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules",
-        "math.two-marked-coins-match-or-differ"
+        "math.two-marked-coins-match-or-differ",
+        "math.cube-face-colour-assignments"
       ],
       "questions": [
         "math.random-likelihood-equal-items-count-not-promised.q1",
@@ -10631,7 +10686,9 @@
         "math.spinner-color-likelihood-by-total-angle.r718-g5-p113-basic",
         "math.spinner-color-likelihood-by-total-angle.r718-g5-p113-transfer",
         "math.two-marked-coins-match-or-differ.q1",
-        "math.two-marked-coins-match-or-differ.q2"
+        "math.two-marked-coins-match-or-differ.q2",
+        "math.cube-face-colour-assignments.q1",
+        "math.cube-face-colour-assignments.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10745,7 +10802,9 @@
         "math.sports-team-points-and-tie-break-by-priority.r687.basic",
         "math.sports-team-points-and-tie-break-by-priority.r687.transfer",
         "math.score-choice-before-trial.q1",
-        "math.score-choice-before-trial.q2"
+        "math.score-choice-before-trial.q2",
+        "math.sports-team-points-and-tie-break-by-priority.method-application-basic",
+        "math.sports-team-points-and-tie-break-by-priority.method-application-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10781,7 +10840,9 @@
         "math.meal-plan-check-multiple-given-constraints.r687.basic",
         "math.meal-plan-check-multiple-given-constraints.r687.transfer",
         "math.serving-order-reversal.q1",
-        "math.serving-order-reversal.q2"
+        "math.serving-order-reversal.q2",
+        "math.meal-plan-check-multiple-given-constraints.r719-g4-p98-basic",
+        "math.meal-plan-check-multiple-given-constraints.r719-g4-p98-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10857,7 +10918,8 @@
         "math.share-cake-whole-and-person-count",
         "math.signed-position-from-origin",
         "math.signed-cash-flow-vs-balance",
-        "math.fraction-decimal-single-tick"
+        "math.fraction-decimal-single-tick",
+        "math.bnu-seven-upper-ticks"
       ],
       "questions": [
         "math.signed-tolerance-around-target-and-accepted-range.q1",
@@ -10914,7 +10976,19 @@
         "math.integer-axis.q1",
         "math.integer-axis.q2",
         "math.fraction-decimal-single-tick.q1",
-        "math.fraction-decimal-single-tick.q2"
+        "math.fraction-decimal-single-tick.q2",
+        "math.rational-integers-fractions-and-zero.r388-ma-p4-basic",
+        "math.rational-integers-fractions-and-zero.r388-ma-p4-transfer",
+        "math.number-line-orientation-origin-unit-scale.r388-ma-p6-basic",
+        "math.number-line-orientation-origin-unit-scale.r388-ma-p6-transfer",
+        "math.classify-nonpositive-and-nonnegative-numbers-including-zero.r388-ma-p5-basic",
+        "math.classify-nonpositive-and-nonnegative-numbers-including-zero.r388-ma-p5-transfer",
+        "math.bnu-seven-upper-ticks.r388-ma-p7-basic",
+        "math.bnu-seven-upper-ticks.r388-ma-p7-transfer",
+        "math.bnu-seven-upper-compare.r388-ma-p12-basic",
+        "math.bnu-seven-upper-compare.r388-ma-p12-transfer",
+        "math.bnu-seven-upper-sequence.r388-ma-p14-basic",
+        "math.bnu-seven-upper-sequence.r388-ma-p14-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10949,7 +11023,13 @@
         "math.bnu-seven-upper-separation.r350-p48-basic",
         "math.bnu-seven-upper-separation.r350-p48-transfer",
         "math.absolute-legs-versus-endpoint.q1",
-        "math.absolute-legs-versus-endpoint.q2"
+        "math.absolute-legs-versus-endpoint.q2",
+        "math.opposite-number-symmetry-and-nested-sign.r388-ma-p8-basic",
+        "math.opposite-number-symmetry-and-nested-sign.r388-ma-p8-transfer",
+        "math.absolute-value-distance-origin-and-two-possible-points.r388-ma-p10-basic",
+        "math.absolute-value-distance-origin-and-two-possible-points.r388-ma-p10-transfer",
+        "math.bnu-seven-upper-opposite.r388-ma-p9-basic",
+        "math.bnu-seven-upper-opposite.r388-ma-p9-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11009,7 +11089,15 @@
         "math.construct-a-common-multiplicative-step-for-equal-temperament.q1",
         "math.construct-a-common-multiplicative-step-for-equal-temperament.q3",
         "math.successive-percent-growth-powers.q1",
-        "math.successive-percent-growth-powers.q2"
+        "math.successive-percent-growth-powers.q2",
+        "math.bnu-seven-upper-powers.r388-ma-p38-basic",
+        "math.bnu-seven-upper-powers.r388-ma-p38-transfer",
+        "math.bnu-seven-upper-brackets.r388-ma-p40-basic",
+        "math.bnu-seven-upper-brackets.r388-ma-p40-transfer",
+        "math.bnu-seven-upper-powersign.r388-ma-p39-basic",
+        "math.bnu-seven-upper-powersign.r388-ma-p39-transfer",
+        "math.bnu-seven-upper-half.r388-ma-p41-basic",
+        "math.bnu-seven-upper-half.r388-ma-p41-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11142,7 +11230,35 @@
         "math.remove-erroneous-signed-entry.q1",
         "math.remove-erroneous-signed-entry.q2",
         "math.enclose-signed-tail-for-subtraction.q1",
-        "math.enclose-signed-tail-for-subtraction.q2"
+        "math.enclose-signed-tail-for-subtraction.q2",
+        "math.signed-product-magnitude-and-negative-factor-parity.r388-ma-p28-basic",
+        "math.signed-product-magnitude-and-negative-factor-parity.r388-ma-p28-transfer",
+        "math.signed-quotient-inverse-and-zero-divisor-limit.r388-ma-p34-basic",
+        "math.signed-quotient-inverse-and-zero-divisor-limit.r388-ma-p34-transfer",
+        "math.signed-mixed-orders-powers-and-left-association.r388-ma-p42-basic",
+        "math.signed-mixed-orders-powers-and-left-association.r388-ma-p42-transfer",
+        "math.pair-complementary-rational-addends-before-summing.r388-ma-p20-basic",
+        "math.pair-complementary-rational-addends-before-summing.r388-ma-p20-transfer",
+        "math.extend-a-product-table-past-zero-by-fixed-differences.r388-ma-p27-basic",
+        "math.extend-a-product-table-past-zero-by-fixed-differences.r388-ma-p27-transfer",
+        "math.bnu-seven-upper-match.r388-ma-p17-basic",
+        "math.bnu-seven-upper-match.r388-ma-p17-transfer",
+        "math.bnu-seven-upper-groups.r388-ma-p19-basic",
+        "math.bnu-seven-upper-groups.r388-ma-p19-transfer",
+        "math.bnu-seven-upper-reorder.r388-ma-p23-basic",
+        "math.bnu-seven-upper-reorder.r388-ma-p23-transfer",
+        "math.bnu-seven-upper-ledger.r388-ma-p25-basic",
+        "math.bnu-seven-upper-ledger.r388-ma-p25-transfer",
+        "math.bnu-seven-upper-product.r388-ma-p32-basic",
+        "math.bnu-seven-upper-product.r388-ma-p32-transfer",
+        "math.bnu-seven-upper-parity.r388-ma-p30-basic",
+        "math.bnu-seven-upper-parity.r388-ma-p30-transfer",
+        "math.bnu-seven-upper-split.r388-ma-p31-basic",
+        "math.bnu-seven-upper-split.r388-ma-p31-transfer",
+        "math.bnu-seven-upper-divide.r388-ma-p36-basic",
+        "math.bnu-seven-upper-divide.r388-ma-p36-transfer",
+        "math.bnu-seven-upper-reciprocal.r388-ma-p35-basic",
+        "math.bnu-seven-upper-reciprocal.r388-ma-p35-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -11173,7 +11289,9 @@
         "math.bnu-seven-upper-ratechange",
         "math.bnu-seven-upper-reference",
         "math.bnu-seven-upper-net",
-        "math.bnu-seven-upper-timezone"
+        "math.bnu-seven-upper-timezone",
+        "math.bnu-seven-upper-walk",
+        "math.bnu-seven-upper-separation"
       ],
       "questions": [
         "math.derive-an-unknown-starting-value-by-working-back-from-a-signed-final-value.q1",
@@ -11225,7 +11343,21 @@
         "math.bnu-seven-upper-net.r350-p74-basic",
         "math.bnu-seven-upper-net.r350-p74-transfer",
         "math.bnu-seven-upper-timezone.r350-p75-basic",
-        "math.bnu-seven-upper-timezone.r350-p75-transfer"
+        "math.bnu-seven-upper-timezone.r350-p75-transfer",
+        "math.bnu-seven-upper-scores.r388-ma-p16-basic",
+        "math.bnu-seven-upper-scores.r388-ma-p16-transfer",
+        "math.bnu-seven-upper-walk.r388-ma-p18-basic",
+        "math.bnu-seven-upper-walk.r388-ma-p18-transfer",
+        "math.bnu-seven-upper-cold.r388-ma-p22-basic",
+        "math.bnu-seven-upper-cold.r388-ma-p22-transfer",
+        "math.bnu-seven-upper-levelgraph.r388-ma-p21-basic",
+        "math.bnu-seven-upper-levelgraph.r388-ma-p21-transfer",
+        "math.bnu-seven-upper-recover.r388-ma-p26-basic",
+        "math.bnu-seven-upper-recover.r388-ma-p26-transfer",
+        "math.bnu-seven-upper-separation.r388-ma-p24-basic",
+        "math.bnu-seven-upper-separation.r388-ma-p24-transfer",
+        "math.bnu-seven-upper-ratechange.r388-ma-p29-basic",
+        "math.bnu-seven-upper-ratechange.r388-ma-p29-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -15833,7 +15965,9 @@
         "math.noncollinear-triangle-from-row.q1",
         "math.noncollinear-triangle-from-row.q2",
         "math.altitude-concurrence-location.q1",
-        "math.altitude-concurrence-location.q2"
+        "math.altitude-concurrence-location.q2",
+        "math.triangle-altitude-perpendicular-to-full-opposite-support-line.four-lower-63-basic",
+        "math.triangle-altitude-perpendicular-to-full-opposite-support-line.four-lower-63-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
