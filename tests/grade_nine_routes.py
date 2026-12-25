@@ -38,11 +38,12 @@ def review_paths(eligible, same, cross):
 
 def evidence(questions, topics, *, senior=False):
     result = {}
-    # A pair registered for an earlier book must not replace the main grade's exercises.
+    # Keep earlier-grade and explicitly supplementary pairs out of the main route.
     supplements = set()
     if not senior:
         for item in read('practice/volume-pairs.json'):
-            if item['topic'] in topics and item['grade'] < topics[item['topic']]['grade']:
+            if item['topic'] in topics and (item.get('supplement_only')
+                                            or item['grade'] < topics[item['topic']]['grade']):
                 supplements.update((qid, item['section']) for qid in item['diagnostic_questions'])
     sources = SENIOR if senior else SOURCES
     for name, (file, source) in sources.items():

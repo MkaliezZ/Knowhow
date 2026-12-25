@@ -1,0 +1,194 @@
+[
+  {
+    "prerequisite": "math.read-count-table-intersection",
+    "unlocks": "english.distinguish-having-a-pet-or-object-from-liking-it",
+    "strength": "helpful",
+    "reason": "调查宠物时，一行对应一个人，分列记录 have 和 like，防止把喜欢的动物当成养过的动物。"
+  },
+  {
+    "prerequisite": "chinese.thanks-before-a-different-answer",
+    "unlocks": "english.guest-host-offer-thank-boundary",
+    "strength": "helpful",
+    "reason": "做客时先听致谢后面的决定，再判断对方是否接受邀请，不能只凭 Thank you 下结论。"
+  },
+  {
+    "prerequisite": "chinese.ask-a-polite-follow-up-about-the-part-an-answer-leaves-unclear",
+    "unlocks": "english.origin-question-and-speaker",
+    "strength": "helpful",
+    "reason": "先记清刚才是谁回答，再用带 from 的问句追问来源，把地点写在对应的人名旁。"
+  },
+  {
+    "prerequisite": "chinese.follow-a-nature-sketchs-shift-from-present-activity-to-a-later-observation",
+    "unlocks": "english.tell-a-habit-from-an-action-happening-now",
+    "strength": "helpful",
+    "reason": "读动作描写时圈出时间词，再比较 now 和 every day 分别指向眼前的活动还是日常习惯。"
+  },
+  {
+    "prerequisite": "chinese.separate-the-first-use-of-a-material-from-a-later-improvement-in-a-text-timeline",
+    "unlocks": "english.habit-today-action-contrast",
+    "strength": "helpful",
+    "reason": "比较两段记录先找时间标记，再根据 usually 和 right now 说明惯常做法和此刻动作的差别。"
+  },
+  {
+    "prerequisite": "chinese.distinguish-observation-and-conjecture-in-notes",
+    "unlocks": "english.separate-a-space-observation-from-an-unsupported-inference",
+    "strength": "helpful",
+    "reason": "把火星资料中的观测记录与可能的解释分栏，再检查英文推测句有没有被误写成已经证实的事实。"
+  },
+  {
+    "prerequisite": "math.use-fixed-ten-column-grid-to-find-adjacent-number-patterns",
+    "unlocks": "math.additive-growth-constant-increment",
+    "strength": "helpful",
+    "reason": "在百数表上先固定横移或竖移的方向，再逐次比较相邻格的数，找出每次增加的数。"
+  },
+  {
+    "prerequisite": "chinese.connect-a-chinese-number-word-to-its-use",
+    "unlocks": "math.additive-growth-constant-increment",
+    "strength": "helpful",
+    "reason": "先分清编号和数量。沿百数表的一列向下走一格，格里的数增加十，走过的格数却只有一。"
+  },
+  {
+    "prerequisite": "chinese.write-a-book-sorting-label-with-a-checkable-count",
+    "unlocks": "math.integer-division-trial-quotient-bounds",
+    "strength": "helpful",
+    "reason": "给图书角按架分书时，用每架册数乘试出的架数，检查是否超出总数或还能装满一架。"
+  },
+  {
+    "prerequisite": "chinese.write-a-book-sorting-label-with-a-checkable-count",
+    "unlocks": "math.division-scale-both-integers-invariant",
+    "strength": "helpful",
+    "reason": "把图书总量和每架容量同时从册换成捆，再看可装满的架数是否改变。"
+  },
+  {
+    "prerequisite": "chinese.write-a-book-sorting-label-with-a-checkable-count",
+    "unlocks": "math.division-remainder-scaling-justify-back",
+    "strength": "helpful",
+    "reason": "按捆分书后给余书写标签，先把剩下的捆数还原成册数，才能与原来的总册数核对。"
+  },
+  {
+    "prerequisite": "it.split-control-system-at-function-interfaces",
+    "unlocks": "math.evaluate-expression-by-substituting-known-group",
+    "strength": "helpful",
+    "reason": "把一段程序作为模块调用时先看输出量。代数式中也可以把已知结果的括号看作一个整体。"
+  },
+  {
+    "prerequisite": "biology.test-whether-scales-are-necessary-using-a-labelled-fish-example",
+    "unlocks": "math.expression-identity-vs-agreement-at-one-value",
+    "strength": "helpful",
+    "reason": "找到一个不符合描述的实例即可否定普遍判断。检验恒等式也能用一个不相等的代入结果排除错误猜想。"
+  },
+  {
+    "prerequisite": "geography.compare-rail-and-sea-freight-with-matched-cargo-and-two-clearly-stated-metrics",
+    "unlocks": "math.linear-price-plan-break-even-at-equal-total",
+    "strength": "helpful",
+    "reason": "为同一批货物比较两种运费，分清固定费用和单位运费，再用总费用相等求分界运量。"
+  },
+  {
+    "prerequisite": "arts.test-join-and-support-in-a-built-sculpture",
+    "unlocks": "math.prism-edge-count-by-base-correspondence",
+    "strength": "helpful",
+    "reason": "搭建棱柱骨架时把两圈底边与连接上下两圈的支撑杆分开数，可逐类核对材料清单。"
+  },
+  {
+    "prerequisite": "geography.map-orientation-arrow",
+    "unlocks": "math.angle-copy-by-equal-radius-and-endpoint-gap",
+    "strength": "helpful",
+    "reason": "在另一张图上复现道路与指北方向的夹角，先定指北射线，再用尺规复制原角并核对左右朝向。"
+  },
+  {
+    "prerequisite": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+    "unlocks": "math.construct-perpendicular-through-point-by-intercept-bisector",
+    "strength": "helpful",
+    "reason": "在校园图上从边界上的指定点作垂线，可以沿正确方向量出长方形绿地的宽。"
+  },
+  {
+    "prerequisite": "math.simple-random-sample-draw-distinct-ids-from-full-frame",
+    "unlocks": "biology.germination-vigor-sample-rate",
+    "strength": "helpful",
+    "reason": "从同批种子抽取发芽试样时，给每粒种子相同的入样机会，并避免重复抽中同一粒。"
+  },
+  {
+    "prerequisite": "biology.variation-distribution-and-environment-comparison",
+    "unlocks": "math.select-the-least-within-group-score-instead-of-the-largest-gap",
+    "strength": "helpful",
+    "reason": "比较生物性状的分组结果时，检查组内数据是否集中，也要看组间是否重叠，不能只比较中心值。"
+  },
+  {
+    "prerequisite": "arts.read-form-and-use-in-buildings-from-different-communities",
+    "unlocks": "math.locate-both-golden-section-candidates-on-a-line-segment",
+    "strength": "helpful",
+    "reason": "在建筑立面草图上给出分段比例，按同一全长定位分割点，再比较两幅图的比例关系。"
+  },
+  {
+    "prerequisite": "arts.notice-how-the-shape-of-a-daily-object-helps-its-use",
+    "unlocks": "math.design-a-golden-proportion-opening-inside-a-frame-with-uniform-margins",
+    "strength": "helpful",
+    "reason": "为物品加等宽边框后，分别核对原图和外框的长宽比，判断设计能否保持指定比例。"
+  },
+  {
+    "prerequisite": "english.pep-three-upper-numeral-forms",
+    "unlocks": "math.identify-an-operation-law-in-a-letter-equality",
+    "strength": "helpful",
+    "reason": "用英语说明两种算法得到同一个数时，先对齐两边的数量，再判断是交换位置、改变分组还是使用分配律。"
+  },
+  {
+    "prerequisite": "arts.compare-formal-choices-and-give-evidence-for-an-art-critique",
+    "unlocks": "math.complete-a-half-pattern-and-check-its-translated-copy",
+    "strength": "helpful",
+    "reason": "在方格纸上用对称补全纹样，再平移一个副本，逐点检查重复单元的轮廓和间隔。"
+  },
+  {
+    "prerequisite": "arts.set-a-half-contour-on-the-fold-for-a-joined-paper-cut",
+    "unlocks": "math.cut-edge-replacement-exterior-length",
+    "strength": "helpful",
+    "reason": "展开剪纸后沿外缘指认保留、去掉和新露出的线段。留在图形内部的折痕不计入周长。"
+  },
+  {
+    "prerequisite": "it.enumerate-count-pairs-under-a-fixed-total",
+    "unlocks": "math.linear-transfer-between-groups-preserve-total",
+    "strength": "helpful",
+    "reason": "两站之间调配人数时，在表格中逐行减少甲站人数并增加乙站人数，再用固定总数核对各行。"
+  },
+  {
+    "prerequisite": "math.compare-two-affine-plans-over-usage-ranges",
+    "unlocks": "geography.compare-water-use-before-and-after-a-plan-on-the-same-billing-basis",
+    "strength": "helpful",
+    "reason": "按同一用水量分别计算两种方案的账单，标明固定费和按量费，再判断各在哪个用量范围更省钱。"
+  },
+  {
+    "prerequisite": "civics.schedule-tasks-around-fixed-times-and-rest",
+    "unlocks": "english.time-for-noun-time-to-action",
+    "strength": "helpful",
+    "reason": "先把起床、早餐和上课写入固定作息，再分别用 time to 加动作、time for 加餐名或课名，检查提醒是否对应原时段。"
+  },
+  {
+    "prerequisite": "chinese.select-a-few-distinguishing-clues-for-a-guess-who-portrait",
+    "unlocks": "english.describe-person-feature-preference-or-observed-habit",
+    "strength": "helpful",
+    "reason": "人物猜谜要找能区别同学的线索。制作英文相册时，把长相、喜好和反复出现的行为分开写，避免只凭一项爱好推断性格。"
+  },
+  {
+    "prerequisite": "chinese.explain-a-vivid-line-with-the-exact-word-that-changes-the-imagined-scene",
+    "unlocks": "english.adapt-model-sentence-to-changed-picture",
+    "strength": "helpful",
+    "reason": "先指出画面里改变的是哪个动作，再保留原句框架，换入能描述新动作的英语词语。"
+  },
+  {
+    "prerequisite": "arts.make-a-season-or-animal-colour-palette-from-observation",
+    "unlocks": "english.colour-noun-label-correct-object",
+    "strength": "helpful",
+    "reason": "先从画面中找出物品和它的颜色，再检查英文标签是否把这个颜色写在对应的物品名前。"
+  },
+  {
+    "prerequisite": "pe.choose-a-class-exercise-for-a-specific-practice-goal",
+    "unlocks": "english.sports-activity-name-and-action-phrase",
+    "strength": "helpful",
+    "reason": "选择自己感兴趣的运动后，用英文说清参加的项目与相应动作，核对球类活动和游泳的不同表达。"
+  },
+  {
+    "prerequisite": "civics.global-classroom-landscapes",
+    "unlocks": "english.landscape-english-clues-country-and-feature",
+    "strength": "helpful",
+    "reason": "介绍世界自然景观时先选能体现当地特点的线索，再核对英文地名卡里的国家与景观是否配对。"
+  }
+]

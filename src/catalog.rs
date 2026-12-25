@@ -2669,25 +2669,43 @@ mod tests {
                         assert_eq!(entry.grade, Some(grade));
                         let review = entry.unit.as_deref() == Some(review_unit);
                         let reference = entry.reference.as_deref().unwrap();
-                        // The review guides use three mirrors of the same dated textbook asset.
-                        let filename = if review {
-                            let path = image_root
-                                .strip_prefix("https://r1-ndr.ykt.cbern.com.cn/")
-                                .unwrap();
-                            [
-                                "https://r1-ndr.ykt.cbern.com.cn/",
-                                "https://r2-ndr.ykt.cbern.com.cn/",
-                                "https://r3-ndr.ykt.cbern.com.cn/",
-                            ]
-                            .into_iter()
-                            .find_map(|host| reference.strip_prefix(host))
-                            .and_then(|asset| asset.strip_prefix(path))
+                        // The two sections on operation laws also have a PDF for the
+                        // same book. Both catalog names must expose the same pairs.
+                        let pdf = reference.strip_prefix(
+                            "https://jks-ai.bdfz.net/pdf/aa00ab9d-b343-4542-b16d-9c3900b3444b#page=",
+                        );
+                        let image: u16 = if let Some(number) = pdf {
+                            number.parse().unwrap()
                         } else {
-                            reference.strip_prefix(image_root)
-                        }
-                        .expect("教材资源、版本或图片地址不匹配");
-                        let image: u16 = filename.strip_suffix(".jpg").unwrap().parse().unwrap();
-                        if review {
+                            // The review guides use three mirrors of the same dated textbook asset.
+                            let filename = if review {
+                                let path = image_root
+                                    .strip_prefix("https://r1-ndr.ykt.cbern.com.cn/")
+                                    .unwrap();
+                                [
+                                    "https://r1-ndr.ykt.cbern.com.cn/",
+                                    "https://r2-ndr.ykt.cbern.com.cn/",
+                                    "https://r3-ndr.ykt.cbern.com.cn/",
+                                ]
+                                .into_iter()
+                                .find_map(|host| reference.strip_prefix(host))
+                                .and_then(|asset| asset.strip_prefix(path))
+                            } else {
+                                reference.strip_prefix(image_root)
+                            }
+                            .expect("教材资源、版本或图片地址不匹配");
+                            filename.strip_suffix(".jpg").unwrap().parse().unwrap()
+                        };
+                        if pdf.is_some() {
+                            assert_eq!(grade, 4);
+                            let (unit, pages) = match image {
+                                22 => ("加法运算律", "17–18"),
+                                31 => ("乘法运算律", "26"),
+                                _ => panic!("未核实的运算律页码 {image}"),
+                            };
+                            assert_eq!(entry.unit.as_deref(), Some(unit));
+                            assert!(entry.location.starts_with(&format!("印刷第{pages}页。")));
+                        } else if review {
                             assert!(images.contains(&image));
                             let page = image - 5;
                             assert!(entry.location.starts_with(&format!(

@@ -9813,11 +9813,39 @@ mod tests {
         assert_eq!(evidence.observation_only, 0);
 
         let topic = "english.match-spoken-letter-names-to-written-symbols";
+        // PEP 3A pp. 77 and 91 practise written order and case. They must not
+        // count as recordings for the letter-name inventory in Appendix 2.
+        let register: BTreeMap<String, Vec<Requirement>> =
+            serde_json::from_str(include_str!("../content/standards/english.json")).unwrap();
+        let mut written = BTreeSet::new();
+        for (suffix, transfer, answer) in [
+            ("r722-g3-p077-056-basic", false, "c"),
+            ("r722-g3-p077-056-transfer", true, "K、m"),
+            ("r722-g3-p091-060-basic", false, "Yy"),
+            ("r722-g3-p091-060-transfer", true, "R P Q"),
+        ] {
+            let id = format!("{topic}.{suffix}");
+            let question = &graph.questions[&id];
+            assert_eq!(question.topic, topic);
+            assert_eq!(question.transfer, transfer);
+            assert!(question.textbook_only && question.audio.is_none());
+            let AnswerKey::Choice { options, correct } = &question.key else {
+                panic!("expected written letter choice: {id}");
+            };
+            assert_eq!(options[*correct], answer);
+            let sections: Vec<_> = register[source]
+                .iter()
+                .filter(|row| row.questions.contains(&id))
+                .map(|row| row.section.as_str())
+                .collect();
+            assert_eq!(sections, ["一级 表9 语音知识 1"]);
+            written.insert(id);
+        }
         let mut heard = Vec::new();
         let mut clips = BTreeSet::new();
         for id in graph.questions_for(topic) {
             let question = &graph.questions[id];
-            if question.transfer {
+            if question.transfer || written.contains(id) {
                 continue;
             }
             let audio = question.audio.as_deref().expect("letter names need audio");
@@ -10180,7 +10208,8 @@ mod tests {
             ("总复习 · 中外地点比较", 75, false),
             ("总复习 · 节气与节日英文书信", 76, false),
             ("总复习 · 听问路与规则", 76, true),
-            ("总复习 · Roll and say", 77, false),
+            // The practice combines words from the board with the tour plan below it.
+            ("总复习 · Roll and say 与家乡行程口述", 77, false),
             ("Revision · Plan a tour of your hometown", 77, false),
             ("附录 3 · Vocabulary", 85, false),
             ("附录 4 · Useful expressions（第 89 页）", 89, false),
@@ -10335,9 +10364,17 @@ mod tests {
                 }
                 verify(&format!("C · Project · {project}"), start + 9, false);
             }
-            for (unit, (words, expressions)) in
-                (1..).zip([(80, 86), (80, 86), (81, 86), (81, 87), (82, 87), (82, 87)])
-            {
+            // Unit 4 continues on p.87 in the first volume. In the second volume
+            // all its shopping expressions are on p.86, before Unit 5 starts.
+            let unit4_expressions = if upper { 87 } else { 86 };
+            for (unit, (words, expressions)) in (1..).zip([
+                (80, 86),
+                (80, 86),
+                (81, 86),
+                (81, unit4_expressions),
+                (82, 87),
+                (82, 87),
+            ]) {
                 verify(
                     &format!("附录 2 · Unit {unit} · Words in each unit"),
                     words,

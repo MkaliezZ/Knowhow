@@ -119,7 +119,7 @@ def curriculum_guide(subject, standards, entries, activities):
         yield [key, title, kind, section, *entries[subject, section], basic, transfer, observation]
 
 
-def page_pair(topic, questions, row, evidence=None, preferred=None, reviewed=None):
+def page_pair(topic, questions, row, evidence=None, preferred=None, reviewed=None, excluded=()):
     """Choose both modes from one placement. Never borrow a later grade's exercise."""
     grade = topic['grade']
     included = set(row[6:8] + row[11:13])
@@ -130,6 +130,8 @@ def page_pair(topic, questions, row, evidence=None, preferred=None, reviewed=Non
             continue
         modes = {False: [], True: []}
         for qid in entry.get('diagnostic_questions', []):
+            if qid in excluded:
+                continue
             question = questions.get(qid)
             if not question or question.get('preview') or question['topic'] != topic['id']:
                 continue
@@ -142,7 +144,9 @@ def page_pair(topic, questions, row, evidence=None, preferred=None, reviewed=Non
             linked = evidence is not None and shared_rows(evidence, basic, transfer)
             # Prefer a separately reviewed exercise to reusing the ordinary pair.
             # It must still pass the grade, source and shared-outcome ranking.
-            selected = reviewed and entry.get('reference') == reviewed['reference'] and ids == reviewed['questions']
+            selected = (reviewed and entry.get('reference') == reviewed['reference']
+                        and ids == reviewed['questions']
+                        and ('chapter' not in reviewed or entry.get('chapter') == reviewed['chapter']))
             rank = (kind != '教材', grade - level, kind == '补充资料', not linked,
                     bool(reviewed and not selected), len(set(ids) - included), ids != row[6:8], ids != row[11:13],
                     bool(preferred and entry.get('reference') != preferred))
@@ -151,6 +155,7 @@ def page_pair(topic, questions, row, evidence=None, preferred=None, reviewed=Non
         raise ValueError(f"No page pair at or below Grade {grade}: {topic['id']}")
     _, entry, ids = min(candidates, key=lambda item: item[0])
     if reviewed and (entry.get('reference') != reviewed['reference'] or ids != reviewed['questions']
+                     or ('chapter' in reviewed and entry.get('chapter') != reviewed['chapter'])
                      or not shared_rows(evidence, *ids)):
         raise ValueError(f"Invalid reviewed question pair: {topic['id']}")
     if preferred and entry.get('reference') != preferred:
@@ -182,7 +187,8 @@ def volume_page(item, topic, questions, evidence):
             raise ValueError(f'Unexpected headings for {key}')
         for other in aliases:
             for field in ('name', 'volume', 'unit', 'band', 'grade', 'reader'):
-                if primary.get(field) != other.get(field):
+                default = ('小学' if grade <= 6 else '初中') if field == 'band' else None
+                if primary.get(field, default) != other.get(field, default):
                     raise ValueError(f'Different textbook for {key}')
             # A short label may name only the opening page of a spread.
             first = page_numbers(primary)[0].split('–')[0]
@@ -225,10 +231,12 @@ def materials(groups, page_pairs=None, volume_pairs=None):
     if not reviewed.keys() <= routes.keys():
         raise ValueError('Reviewed pair outside grade routes')
     evidence = standard_rows(questions, routes) if page_pairs is not None else None
+    excluded = {q for item in supplement if item.get('supplement_only') for q in item['diagnostic_questions']}
     for key, topic in placements.items():
         grade = topic['grade']
         if page_pairs is not None:
-            edition, pair = page_pair(topic, questions, routes[key], evidence, preferred.get(key), reviewed.get(key))
+            edition, pair = page_pair(topic, questions, routes[key], evidence, preferred.get(key),
+                                      reviewed.get(key), excluded)
             page_pairs[key] = edition, pair, shared_rows(evidence, *pair)
             wanted.update(pair)
         for e in topic.get('editions', []):
@@ -583,7 +591,7 @@ def build(output, commit=None, *, include_pages=False):
                 table(z, entry('summary.csv'), summary)
                 media = '录音列链接到 GitHub，需要联网播放。' if commit else '录音列指向 student 目录下的 WAV 文件。'
                 pages_note = (
-                    '一至六年级、九年级数学和四年级英语另有分册补充题，按选练年级使用，在教师目录查答案与出处。补充题单列，不计入主表汇总。\n'
+                    '数学和英语的分册补充题按选练年级使用，在教师目录查答案与出处。补充题单列，不计入主表汇总。\n'
                     '二年级英语听说任务由教师朗读，按编号和练习栏查对应脚本。学生只看任务，教师记录实际表现。\n'
                     '同页选练表的两道题指向同一条原页记录。优先使用教材，其次使用课标或补充资料。按题号查题目表与答案表。\n'
                     '在本地服务按选练年级、版本、册次和栏目选题。栏目下如有多题，按表中题号查指定题。\n'

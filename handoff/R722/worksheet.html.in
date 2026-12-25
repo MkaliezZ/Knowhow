@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knowhow · 数学与英语分册练习</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; color:#152f35; background:#f1f5f3; font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif }
+header, main { max-width:860px; padding:0 20px; margin:auto }
+header { padding-top:30px }
+header small { color:#1b645d; font-weight:700; letter-spacing:.08em }
+h1 { font-size:clamp(1.48rem,5vw,2.1rem); margin:.2em 0 }
+form { display:flex; flex-wrap:wrap; align-items:end; gap:10px; margin:18px 0 }
+label { display:grid; gap:4px; flex:1; font-size:.875rem; font-weight:600 }
+select, button, input { border-radius:6px; border:1px solid #839d99; color:inherit; padding:9px; font:inherit; background:white; height:44px }
+select { width:100%; min-width:9rem }
+input { max-width:100%; width:100%; min-width:8rem }
+button { background:#105d55; color:white; border:1px solid #105d55; cursor:pointer; font-size:.95rem }
+button:disabled { opacity:.55; cursor:default }
+button[type=reset] { color:#105d55; background:white }
+output { color:#415f60; font-size:.92rem }
+article { border:1px solid #d2ddd9; border-radius:10px; margin:18px 0 28px; background:white; padding:clamp(16px,4vw,36px); overflow-wrap:anywhere }
+h2 { font-size:1.1rem; margin:0 0 .9rem; display:flex; align-items:center; flex-wrap:wrap; gap:10px; padding-bottom:12px; border-bottom:2px solid #235e5a }
+h2 b { color:white; background:#105d55; border-radius:4px; padding:1px 10px; font-variant-numeric:tabular-nums }
+h2 small { margin-left:auto; font-size:.87rem; font-weight:400 }
+h3 { margin:1.3rem 0 .45rem; font-size:1rem; color:#105d55 }
+p { margin:5px 0 12px }
+ol { padding-left:2em; margin:.6em 0; list-style-type:upper-alpha }
+li { padding-left:.25em; margin:.22rem 0 }
+li::marker { font-weight:700; color:#105d55 }
+figure { margin:6px auto; text-align:center; font-size:.86rem }
+figure svg { max-width:100%; max-height:170px; height:auto }
+.answer { padding-top:10px; border-top:1px solid #c2d3cd; font-size:.95em }
+footer { margin-top:2em; border-bottom:1px solid #c2d3cd; padding-bottom:2.4em; color:#516267; font-size:.88em }
+@media screen and (max-width:690px) {
+  form { display:grid; grid-template-columns:1fr 1fr }
+  label { grid-column:1/-1; min-width:0 }
+  h2 { gap:6px; font-size:1rem }
+  h2 small { width:100%; margin-top:6px }
+}
+@page { size:A4; margin:16mm 18mm }
+@media print {
+  body { background:white; color:black; font-size:12pt; line-height:1.6 }
+  header { display:none }
+  main { max-width:none; padding:0 }
+  article { margin:0; border:0; padding:0; break-before:page }
+  article:first-child { break-before:auto }
+  section { break-inside:avoid }
+  h2 b { color:#105d55; border:1px solid; background:none }
+}
+</style>
+<header>
+<small>KNOWHOW　/　R722</small>
+<h1>数学与英语分册练习</h1>
+<p>每组先做基础题，再做迁移题。请在纸上写下练习号和答案。可按册次、题组或练习号筛选后打印。</p>
+<form>
+<label>年级和册次<select id="volume"><option value="">全部册次</option><!--volumes--></select></label>
+<label>练习号<input id="code" placeholder="例如 E004 或 M20" autocomplete="off"></label>
+<label>题组<select id="kind"><option value="">全部题组</option><option value="E">英语新题</option><option value="M">数学分册练习</option></select></label>
+<button type="reset">全部显示</button><button type="button" id="print">打印选中练习</button>
+</form>
+<output aria-live="polite">共 450 组，每组 2 题</output>
+</header>
+<main><!--cards--></main>
+<script>
+const volume = document.querySelector('#volume'), code = document.querySelector('#code');
+const kind = document.querySelector('#kind');
+const printButton = document.querySelector('#print'), form = document.querySelector('form');
+function selectCards() {
+  let count = 0;
+  const prefix = code.value.trim().toUpperCase().replace(/-[12]$/, '');
+  const exact = document.getElementById(prefix)?.tagName === 'ARTICLE';
+  for (const item of document.querySelectorAll('article')) {
+    const matches = item.id.startsWith(kind.value);
+    item.hidden = !matches || (volume.value && item.dataset.book !== volume.value) || (exact ? item.id !== prefix : !item.id.startsWith(prefix));
+    if (!item.hidden) count++;
+  }
+  document.querySelector('output').textContent = count ? '已选 ' + count + ' 组，共 ' + 2*count + ' 题' : '没有匹配的练习。请检查册次、题组和练习号。';
+  printButton.disabled = !count;
+}
+form.addEventListener('input', selectCards);
+form.addEventListener('submit', event => {event.preventDefault(); selectCards()});
+form.addEventListener('reset', () => setTimeout(selectCards));
+printButton.addEventListener('click', () => window.print());
+selectCards();
+</script>
+</html>

@@ -2802,7 +2802,11 @@
           "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/128.jpg",
           "unit": "一次函数的图象和性质",
           "grade": 8,
-          "chapter": "第二十三章 一次函数"
+          "chapter": "第二十三章 一次函数",
+          "diagnostic_questions": [
+            "math.slope-as-rate.r722-g8-p121-001-basic",
+            "math.slope-as-rate.r722-g8-p121-001-transfer"
+          ]
         },
         {
           "name": "人教版（2022课标）",
@@ -9174,6 +9178,38 @@
         "Leo washing the cups every day."
       ],
       "correct": 1
+    },
+    {
+      "id": "math.slope-as-rate.r722-g8-p121-001-basic",
+      "topic": "math.slope-as-rate",
+      "type": "choice",
+      "prompt": "在同一坐标系里，甲为 y＝2x＋3，乙为 y＝−2x＋3。横坐标从 4 增到 5，两条直线上的纵坐标分别怎样变？",
+      "options": [
+        "甲增加 2，乙减少 2",
+        "都增加 3",
+        "甲减少 2，乙增加 2"
+      ],
+      "correct": 0,
+      "hint": "把两式中的 x 都增加 1，比较新旧函数值。",
+      "feedback": "甲的变化量为 2×1，乙为 −2×1。常数 3 在作差时抵消。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "math.slope-as-rate.r722-g8-p121-001-transfer",
+      "topic": "math.slope-as-rate",
+      "type": "choice",
+      "prompt": "直线甲上两点是 (1, 8)、(4, 2)，直线乙上两点是 (0, 6)、(2, 3)。按同样的横轴和纵轴刻度，向右走时哪条下降得更快？",
+      "options": [
+        "甲，每向右 1 个单位下降 2 个单位",
+        "乙，因为第二个点更靠左",
+        "一样快，都是下降直线"
+      ],
+      "correct": 0,
+      "hint": "用纵坐标的减少量除以横坐标增加量。",
+      "feedback": "甲每向右 1 个单位下降 6÷3＝2 个单位，乙下降 3÷2＝1.5 个单位，所以甲更快。",
+      "transfer": true,
+      "textbook_only": true
     }
   ]
 }

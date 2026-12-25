@@ -35,9 +35,12 @@ class TeachingPack(unittest.TestCase):
                             self.assertIn(href, z.namelist())
 
     def test_only_equivalent_page_aliases_are_accepted(self):
-        items = [r for r in read('practice/volume-pairs.json') if r.get('aliases')]
-        self.assertEqual(Counter(r['subject'] for r in items), {'英语': 10, '数学': 1})
         pages = read(RECORD / 'three.json')
+        # Later volumes can add their own aliases. Scope this snapshot to its recorded pairs.
+        pairs = {tuple(p['diagnostic_questions']) for p in pages + read(RECORD / 'math-review.json')}
+        items = [r for r in read('practice/volume-pairs.json')
+                 if r.get('aliases') and tuple(r['diagnostic_questions']) in pairs]
+        self.assertEqual(Counter(r['subject'] for r in items), {'英语': 10, '数学': 1})
         for p in pages:
             item, = [r for r in items if r['diagnostic_questions'] == p['diagnostic_questions']]
             primary, alternate = p['current'], p['aliases'][0]['current']
