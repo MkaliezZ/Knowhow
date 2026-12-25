@@ -1,0 +1,410 @@
+{
+  "date_utc": "2026-12-25",
+  "catalog": {
+    "version": 1779292744,
+    "sources": [
+      {
+        "file": "version",
+        "url": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json",
+        "status": 200,
+        "sha256": "640e4e0199c70e95758c644f908689f4fabd2503de8826e9e06a8c29cfd1a1d8"
+      },
+      {
+        "file": "part_100.json",
+        "url": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_100.json",
+        "status": 200,
+        "sha256": "6bb8ad20d8bb35afd745d3729056df94cfd6782dc50890aba02968d181811fee"
+      },
+      {
+        "file": "part_101.json",
+        "url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_101.json",
+        "status": 200,
+        "sha256": "02c8edc209037c01187830364d0efcbe4057955e6fff04d9ff377e3f6045e7b3"
+      },
+      {
+        "file": "part_102.json",
+        "url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_102.json",
+        "status": 200,
+        "sha256": "758711003ea59b9b9fa6fe3c1936c685fc3172f8f2d1b8c923ad3b041e000e37"
+      },
+      {
+        "file": "part_103.json",
+        "url": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_103.json",
+        "status": 200,
+        "sha256": "7c917706cb3bce502075d78b5b95441604fc7d6e2fc400c10aec42b4edb4e8ea"
+      }
+    ],
+    "records": 3563,
+    "grade6_lower_primary_english": 17,
+    "pep_grade6_lower": [
+      "1417c7bc-52d9-4c4d-92fd-796a92a6d275"
+    ]
+  },
+  "publisher": {
+    "pep-online": {
+      "file": "pep-online",
+      "url": "https://www.pep.com.cn/",
+      "status": 200,
+      "sha256": "59eb2b48e56c4faa9f3f1bb3b54396cd5a2dade5e5e3686e6f85ad3b731dac3b"
+    },
+    "jc-english": {
+      "url": "https://jc.pep.com.cn/?filed=%E5%B0%8F%E5%AD%A6&subject=%E8%8B%B1%E8%AF%AD",
+      "error": "本次 TLS 连接中断，未取得 HTTP 响应。"
+    },
+    "all": {
+      "file": "all",
+      "url": "https://www.pep.com.cn/zslth/yyptzy/",
+      "status": 200,
+      "sha256": "690469c616169bec317b4f8009c0feebcb532f2df82c014f250f353de656a102"
+    },
+    "publisher": {
+      "file": "publisher",
+      "url": "https://www.pep.com.cn/zslth/yyptzy/xypep/6x/",
+      "status": 200,
+      "sha256": "9cd1b7f74fab07f38484c3d5664ecdc0011cbfcd5aae88f41d9c19bc77641431",
+      "final": "https://www.pep.com.cn/404.html"
+    },
+    "pepcatalog": {
+      "file": "pepcatalog",
+      "url": "https://www.pep.com.cn/jcdzb/",
+      "status": 200,
+      "sha256": "6e2db61f42c9bf86eedf86299a882306080e0956d615585b1754366d66c1bb0e",
+      "final": "https://www.pep.com.cn/maintenance.html"
+    },
+    "pep-6a": {
+      "file": "pep-6a",
+      "url": "https://www.pep.com.cn/zslth/yyptzy/xypep/6s/",
+      "status": 200,
+      "sha256": "10cf275b6a8237eaaafca5f13953fb18a189516d92287922482e0ce21cde8e5e"
+    },
+    "pep-guide": {
+      "file": "pep-guide",
+      "url": "https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995564.html",
+      "status": 200,
+      "sha256": "44e58e1dadb398b34f97e7a6202bcd6f881144b61050222c4440bc947314ce89"
+    }
+  },
+  "target_sample": {
+    "source": {
+      "file": "example",
+      "url": "https://www.yeyulingfeng.com/a/1392731.html",
+      "status": 200,
+      "sha256": "1404809c763dc029b23dfbfc055ea4d591017b619c6d9c667667f1f43b3341b4"
+    },
+    "same_as_R712": {
+      "sample00.webp": "535d8ae4c75235934bd1b2a9f23c7a3106f6d2adad5e36244a822257ae3ca9d7",
+      "sample01.webp": "f6e90b996ead43e0599dc611435de03007063b4305032255c8dd1deb4b32ff3f",
+      "sample02.webp": "4438cad2b82f0275d5475cb307e217c9c388bfc71f383cb2863fdc2220ac7b63",
+      "sample03.webp": "867dbe36e1a8327780f1b1b6db5dd09bdbda79d1f6cb93e3c6bcc215c3831c84",
+      "sample04.webp": "9dabffda5931b21e8b3d58bdfe2308be0ce5f556dccfb03f6788f299bfb7290a",
+      "sample05.webp": "fa01ec44003389dee89ea0387d852b1c73c9fb1531d00f6cef18bb2857b79796",
+      "sample06.webp": "24d2df6c91585838497b09dd1c64c1aaf5aac81e0b74c01b519af0b0424d3458",
+      "sample07.webp": "71ef868774ca9e726968e904c7d69f72850363ae03bae816831c54a80b6a4497",
+      "sample08.webp": "7398a8626cc56687b45d992ccaed449d6af028998e973f05ea6da24f6bbb8f27",
+      "sample09.webp": "c230d3b0732b6d67697d1d8f1ca3a3b4167786b49e48c3f7d263f7e1c5292628"
+    },
+    "approval_year": 2024,
+    "printed_pages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "printed_7_note": "围绕榜样的行为完成思维导图。",
+    "other_leads": [
+      {
+        "file": "pep-6b-work",
+        "url": "https://www.yeyulingfeng.com/a/1571127.html",
+        "status": 200,
+        "sha256": "2ab764f200e477c906c5eeb5df582b0ec9e05cd3261c9b7c68856b252c8ff920",
+        "note": "教材配套学习工具说明书，六下列出新版四个教学单元，没有原书正文页。"
+      },
+      {
+        "file": "pep-6b-holiday",
+        "url": "https://www.yeyulingfeng.com/a/1533156.html",
+        "status": 200,
+        "sha256": "181f1b6e5a4221c633d6230eafb8626a5040c06a1b7947895693620628243355",
+        "note": "寒假班大纲，单元顺序不足以定位课文页。"
+      },
+      {
+        "file": "jiaoxi",
+        "url": "https://yyld.51jiaoxi.com/xx/liunianji/",
+        "status": 200,
+        "sha256": "0a241426edf7a1246dc4a952326ebc57b8931c41b9473e9ccea515781acdf050",
+        "note": "PEP 六下的第一单元为 How tall are you?，对应旧版。"
+      }
+    ]
+  },
+  "books": [
+    {
+      "id": "9e2878bf-964d-47fb-85ba-937cf61159a5",
+      "title": "（根据2022年版课程标准修订）义务教育教科书•英语 六年级上册",
+      "approval_year": 2024,
+      "cover": {
+        "file": "9e2878-1.jpg",
+        "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/1.jpg",
+        "status": 200,
+        "sha256": "1631505e57415586e2fc8bf250215a9b101e70217343c75ea4276ffbff957334"
+      },
+      "preview_slides": 49,
+      "cover_batch": "1787124863155",
+      "other_batch": "1756191652204",
+      "subject_refs_by_batch": {
+        "1787124863155": 487,
+        "jks-ai.bdfz.net": 50
+      },
+      "other_batch_slides": [
+        {
+          "slide": 5,
+          "printed": null,
+          "preview": {
+            "file": "9e2878-listed-5.jpg",
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1756191652204/transcode/image/5.jpg",
+            "status": 200,
+            "sha256": "1cd744fc545ddbc1660ddaefa68bc49d3dda16ff74e9456ddb912cd6587ccbe8",
+            "note": "第一单元问路，第二单元交通。"
+          },
+          "repository": {
+            "file": "6A-repo-5-0.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/5.jpg",
+            "status": 200,
+            "sha256": "73996b0d57f6c6fe5e393bff3cef89724ef4e1c6ac0f4036e1ac54270812cf35",
+            "note": "第一单元介绍名胜，第二单元相聚。"
+          }
+        },
+        {
+          "slide": 8,
+          "printed": 3,
+          "preview": {
+            "file": "9e2878-listed-8.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1756191652204/transcode/image/8.jpg",
+            "status": 200,
+            "sha256": "a38097e818bca74d904f832ed32967d56b0fbc4f4de2fee5e01083314aeec639",
+            "note": "询问到科学博物馆的路线。"
+          },
+          "repository": {
+            "file": "6A-repo-8-0.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/8.jpg",
+            "status": 200,
+            "sha256": "e779d9db792e619dfc5bcffd0dd62dcce3972c015bbccc67587a9bd0927017c6",
+            "note": "介绍一处名胜。"
+          }
+        },
+        {
+          "slide": 10,
+          "printed": 5,
+          "preview": {
+            "file": "9e2878-listed-10.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1756191652204/transcode/image/10.jpg",
+            "status": 200,
+            "sha256": "db72cb782ef4c2f1cf13320eaedea301cab5f1dd39a49da4aef94644c8b07d35",
+            "note": "城市设施及方位。"
+          },
+          "repository": {
+            "file": "6A-repo-10-0.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/10.jpg",
+            "status": 200,
+            "sha256": "15bf68307f0de726d4b29eb0193134988a9feffdbc93265392e2950279482ea2",
+            "note": "地标照片和假期行程。"
+          }
+        },
+        {
+          "slide": 25,
+          "printed": 20,
+          "preview": {
+            "file": "9e2878-listed-25.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1756191652204/transcode/image/25.jpg",
+            "status": 200,
+            "sha256": "660798e001142e9fa84c1c3a86574899178425d32c13d3b7eb7a28bd6c064741",
+            "note": "出行方式，辨认 come 和 go。"
+          },
+          "repository": {
+            "file": "6A-repo-25-0.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/25.jpg",
+            "status": 200,
+            "sha256": "0a5b66b87152c8a7cd85989e456c07a72bad49ff14fc5ee924184324a3d870ea",
+            "note": "端午节日记及龙舟赛通知。"
+          }
+        },
+        {
+          "slide": 26,
+          "printed": 21,
+          "preview": {
+            "file": "9e2878-listed-26.jpg",
+            "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1756191652204/transcode/image/26.jpg",
+            "status": 200,
+            "sha256": "f6a456972e9a853a61e92e4d49d656084d7cfcfb26b9cb2a3f09d4f20f85387a",
+            "note": "交通规则和用餐故事。"
+          },
+          "repository": {
+            "file": "6A-repo-26-0.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/26.jpg",
+            "status": 200,
+            "sha256": "5b4aeacd8582bc38e7801e1fe0072554bc3d354c985156790e90241c36ad8136",
+            "note": "龙舟赛前中后的活动顺序。"
+          }
+        },
+        {
+          "slide": 33,
+          "printed": 28,
+          "preview": {
+            "file": "9e2878-listed-33.jpg",
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1756191652204/transcode/image/33.jpg",
+            "status": 200,
+            "sha256": "a86ce60629985912fb4d6d1a5a146e147b0f496a8fe920d7b574ee1a791dafbb",
+            "note": "中秋节家庭计划。"
+          },
+          "repository": {
+            "file": "6A-repo-33-0.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/33.jpg",
+            "status": 200,
+            "sha256": "e18f974dfbc7066cce8477f1887d34035373da888eb55cdeffba04057429ec3f",
+            "note": "生病就医和身体感受。"
+          }
+        },
+        {
+          "slide": 34,
+          "printed": 29,
+          "preview": {
+            "file": "9e2878-listed-34.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1756191652204/transcode/image/34.jpg",
+            "status": 200,
+            "sha256": "d9a91b052435069d7f02c9e239c65e7dea94ad668baece589cbbfe5b1f5ef9eb",
+            "note": "整理中秋计划和练习发音。"
+          },
+          "repository": {
+            "file": "6A-repo-34-0.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/34.jpg",
+            "status": 200,
+            "sha256": "37bbd5672688a463de59582d7cf103cafa26d2353cbd0cb9e9fe1515ca52256f",
+            "note": "身体不适的表达。"
+          }
+        }
+      ],
+      "control": [
+        {
+          "file": "9e2878-7.jpg",
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/7.jpg",
+          "status": 200,
+          "sha256": "f61d1473d104cdd5837578220d813d94413d3a05618cf6913d28343edcac0119",
+          "printed": 2,
+          "note": "第一单元 Amazing places，与人教社六上资源和在库目录相符。"
+        }
+      ]
+    },
+    {
+      "id": "1417c7bc-52d9-4c4d-92fd-796a92a6d275",
+      "title": "义务教育教科书·英语（三年级起点）六年级下册",
+      "approval_year": 2013,
+      "cover": {
+        "file": "1417c7-1.jpg",
+        "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1417c7bc-52d9-4c4d-92fd-796a92a6d275.t/zh-CN/1772437794166/transcode/image/1.jpg",
+        "status": 200,
+        "sha256": "d1002d2844b507d8641fba89f402c64118348c4a6e35606a82d8b73707cdc3cf"
+      },
+      "preview_slides": 49,
+      "cover_batch": "1772437794166",
+      "other_batch": "1772099057146",
+      "subject_refs_by_batch": {
+        "1772437794166": 369
+      },
+      "other_batch_slides": [
+        {
+          "slide": 45,
+          "printed": 40,
+          "preview": {
+            "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1417c7bc-52d9-4c4d-92fd-796a92a6d275.t/zh-CN/1772099057146/transcode/image/45.jpg",
+            "status": 403,
+            "note": "本次返回 HTTP 403，无法判断图中内容。"
+          },
+          "repository": {
+            "file": "6B-repo-45-0.jpg",
+            "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1417c7bc-52d9-4c4d-92fd-796a92a6d275.t/zh-CN/1772437794166/transcode/image/45.jpg",
+            "status": 200,
+            "sha256": "34433c92e07a63a2b862a0cd416c3a64fc01fd29a483179eba9c1a42091c55bb",
+            "note": "印刷第 40 页，听辨并比较过去与现在。"
+          }
+        }
+      ],
+      "control": [
+        {
+          "file": "1417c7-5.jpg",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1417c7bc-52d9-4c4d-92fd-796a92a6d275.t/zh-CN/1772437794166/transcode/image/5.jpg",
+          "status": 200,
+          "sha256": "eb284267f157d945cbbccbfd3e176eb381b19612c9735d606839e33b7d3a70ad",
+          "printed": null,
+          "note": "目录中 Then and now 为第四单元，印刷第 32 页开始。"
+        },
+        {
+          "file": "1417c7-12.jpg",
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1417c7bc-52d9-4c4d-92fd-796a92a6d275.t/zh-CN/1772437794166/transcode/image/12.jpg",
+          "status": 200,
+          "sha256": "e8bda983234cb6c5bacbc57bc360997ece3f6605a60bbc4c390cf34fb408d653",
+          "printed": 7,
+          "note": "以鱼为例比较大小等，与新版六下第 7 页不同。"
+        },
+        {
+          "file": "1417c7-31.jpg",
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1417c7bc-52d9-4c4d-92fd-796a92a6d275.t/zh-CN/1772437794166/transcode/image/31.jpg",
+          "status": 200,
+          "sha256": "76a4f65a83e1017e1415021e6e0bf1b0cb1000cda432957274b1d61788c185ef",
+          "printed": 26,
+          "note": "讲三亚度假经历，不能对应新版第三单元 Then and now。"
+        }
+      ]
+    }
+  ],
+  "ratio_sharing": {
+    "source": {
+      "file": "ratio.html",
+      "url": "https://www.mathsisfun.com/numbers/ratio-share.html",
+      "status": 200,
+      "sha256": "48a3879af1cf060228d68396dc17b67e58bef2621529ab4979c194fb5fb6662c"
+    },
+    "canonical": "https://www.mathsisfun.com/numbers/ratio-share.html",
+    "type": [
+      "WebPage",
+      "LearningResource",
+      "Article"
+    ],
+    "author": "Rod Pierce",
+    "publisher": "Math Is Fun",
+    "anchors": [
+      "The 3-Step Method",
+      "Example: The Plaster Mix"
+    ],
+    "sources": [
+      {
+        "file": "ratio-2.html",
+        "url": "https://www.mathsisfun.com/ratio2.html",
+        "status": 200,
+        "sha256": "fc59fb4e837ecf3fcdd16b5cd13c93cabdf7b0399d660c436b8b284851c2541b"
+      },
+      {
+        "file": "ratio-style4.css",
+        "url": "https://www.mathsisfun.com/style4.css",
+        "status": 200,
+        "sha256": "a52d42d8238101765dcf9cba1e4d42ca7aef127d1af7d578c437a4db99a7be7b"
+      },
+      {
+        "file": "ratio-stylejs.css",
+        "url": "https://www.mathsisfun.com/stylejs.css",
+        "status": 200,
+        "sha256": "acb48eb064c0af0b0b2063b57966c45a5eb6c257b17e3cc4471ee9c61eeb4fd2"
+      },
+      {
+        "file": "ratio-worksheets.html",
+        "url": "https://www.mathsisfun.com/worksheets/index.html",
+        "status": 200,
+        "sha256": "5da89249e70f0742a8b625712f40a633caba717753eb105bb55ce79376f0c9a6"
+      }
+    ],
+    "note": "ratio2.html 是另一篇配比练习，链接回同一 HTML。文章未附 PDF，打印样式未定义印刷页号。未找到同版分页原件。"
+  },
+  "remaining": {
+    "PEP_2024_grade_6_lower": 20,
+    "ratio_sharing_web": 1
+  }
+}

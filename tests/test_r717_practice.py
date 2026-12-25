@@ -42,10 +42,14 @@ class BookPractice(unittest.TestCase):
         self.assertEqual(len(groups), 55)
         self.assertEqual(Counter(t['subject'] for t in self.new), {'数学': 6, '英语': 2})
         self.assertEqual(Counter(t['subject'] for t in self.pairs), {'数学': 22, '英语': 6})
-        supplement = read('practice/volume-pairs.json')
+        # R718 and later releases append worksheets after this historical selection.
+        supplement = read('practice/volume-pairs.json')[:36]
         self.assertEqual(len(supplement), 36)
-        for row, p in zip(supplement[8:], self.pairs, strict=True):
-            self.assertEqual(row, {k: p[k] for k in row})
+        first = read(RECORD.parent / 'R716' / 'math.json')
+        self.assertEqual(len(first), 8)
+        historical = [dict(p, subject='数学') for p in first] + self.pairs
+        fields = ('topic', 'grade', 'subject', 'section', 'diagnostic_questions', 'same', 'cross')
+        self.assertEqual(supplement, [{k: p[k] for k in fields} for p in historical])
         added = set()
         for p in self.new + self.pairs:
             grade, subject, key = p['grade'], p['subject'], p['topic']

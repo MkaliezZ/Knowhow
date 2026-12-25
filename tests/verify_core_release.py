@@ -34,18 +34,18 @@ def verify_activities(package, prefix, guide, grade, catalog, seen):
         require(1 <= int(key[6]) <= int(grade) and key[10:] == pairs[key[1]], code)
 
 
-def verify_routes(path, graph, bank, senior=False, alignments=None):
+def verify_routes(path, graph, bank, senior=False, alignments=None, worksheets=None):
     """Check both kinds of pairs, graph edges and review grade limits against the full exports."""
     with ZipFile(path) as z:
         index = list(table(z, 'grade-routes'))
     topics = {r[0]: r for r in table(graph, 'topics')}
-    lo, hi, count = (10, 12, 3066) if senior else (1, 9, 9491)
+    lo, hi, count = (10, 12, 3066) if senior else (1, 9, 9503)
     selected = {k for k, r in topics.items() if r[1] in ('数学', '英语') and lo <= int(r[2]) <= hi}
     require(len(index) == len(selected) == count and {r[2] for r in index} == selected, 'index')
     types = {('数学', '普通题组'): 1940, ('数学', '含教材专项题'): 12,
              ('英语', '普通题组'): 1097, ('英语', '含教材专项题'): 17} if senior else {
-        ('数学', '普通题组'): 4098, ('数学', '含教材专项题'): 159,
-        ('英语', '普通题组'): 4302, ('英语', '含教材专项题'): 850, ('英语', '课堂观察及课前题'): 82}
+        ('数学', '普通题组'): 4102, ('数学', '含教材专项题'): 159,
+        ('英语', '普通题组'): 4310, ('英语', '含教材专项题'): 850, ('英语', '课堂观察及课前题'): 82}
     require(Counter((r[0], r[4]) for r in index) == types, 'pair types')
     edges = {(a, b) for a, b, *_, reason in table(graph, 'relations') if reason.strip()}
     adjacent = edges | {(b, a) for a, b in edges}
@@ -59,6 +59,12 @@ def verify_routes(path, graph, bank, senior=False, alignments=None):
                             ('英语', 'en-senior-2025' if senior else 'en-comp-2025')]:
         student = {r[0]: r for r in table(bank, 'student/' + subject) if r[1] in selected}
         teacher = {r[0]: r for r in table(bank, 'teacher/' + subject) if r[1] in selected}
+        for qid, (root, task, key) in (worksheets or {}).items():
+            if not root.endswith('/' + subject + '/'):
+                continue
+            require(task == student[qid] and key == teacher[qid], qid)
+            require(key[3] in ('A', 'B', 'C', 'D') and key[4] == task[7 + 'ABCD'.index(key[3])]
+                    and key[4] and all(key[-2:]), qid)
         for row in index:
             if row[0] != subject:
                 continue
@@ -223,10 +229,10 @@ def verify_grades(path, manifest, routes, records, activities):
             observed += tasks
             require([len(guide), len(sheets), len(figures), len(sounds), tasks] == list(map(int, counts)), prefix)
         require(media == {n for n in z.namelist() if n.endswith(('.svg', '.wav'))}, 'media')
-    require((len(topics), len(questions), observed, scoped) == (9491, 23143, 82, 2202), 'Grades 1–9 totals')
+    require((len(topics), len(questions), observed, scoped) == (9503, 23167, 82, 2202), 'Grades 1–9 totals')
     require(not selected and counts_by_match == {
-        ('数学', '教材两题同条登记'): 4257,
-        ('英语', '教材两题同条登记'): 5152,
+        ('数学', '教材两题同条登记'): 4261,
+        ('英语', '教材两题同条登记'): 5160,
         ('英语', '预备级课堂观察'): 82}, counts_by_match)
     require(len(placements) == 2 * len(topics), 'grade placements')
     require(len(activity_ids) == len(activity_topics) == 23 and performance == task_pairs,
@@ -248,7 +254,7 @@ def conditional_page():
                 standard_reference='https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=144')
 
 
-def verify_placements(graph, pages, total):
+def verify_placements(graph, pages, total, shanghai):
     placements = {}
     audited = [p for p in pages if '五四' in p['name']]
     require(len(audited) == 4, 'R694 five-four pairs')
@@ -282,6 +288,10 @@ def verify_placements(graph, pages, total):
     # An introduction and a body page can share the same two questions.
     expected = {(*p['questions'], p['reference']): p for p in audited}
     require(len(expected) == len(audited) == 75, 'five-four review pages')
+    require(len(shanghai) == 8 and all(p['subject'] == '英语' and p['grade'] == 6
+                                      and '五四' in p['name'] for p in shanghai), 'R718 Shanghai')
+    expected.update({(*p['questions'], p['reference']): p for p in shanghai})
+    require(len(expected) == 83, 'R718 five-four review pages')
     for r in rows(graph, 'placements'):
         require(r[0] not in placements, r[0])
         placements[r[0]] = r
@@ -291,9 +301,9 @@ def verify_placements(graph, pages, total):
                                  p['chapter'], str(p['printed']), str(p['leaf']), p['topic'],
                                  p['title'], str(p['topic_grade'])], r[0])
             require(r[14:16] == [p['reference'], p['reader']], r[0])
-    require(not expected and len(placements) == total, 'five-four placement inventory')
+    require(not expected and len(placements) == total + len(shanghai), 'five-four placement inventory')
     counts = Counter((bool(r[7]), bool(r[8])) for r in placements.values())
-    require(counts == {(True, True): 20906, (True, False): 1292,
+    require(counts == {(True, True): 20914, (True, False): 1292,
                        (False, True): 11, (False, False): 28}, 'five-four page and image fields')
     branches = set()
     for r in rows(graph, 'steps'):
@@ -579,6 +589,110 @@ def verify_grade_changes(previous, routes, grades, previous_grades):
     check(batch / 'Knowhow-R717-handoff.zip', grades, previous_grades)
 
 
+def verify_r718_changes(previous, routes, grades, previous_grades):
+    """Check both grade packages independently of the R718 teaching pack."""
+    batch = HANDOFF / 'R718'
+    new = read(batch / 'math.json') + read(batch / 'english.json')
+    pairs = read(batch / 'pairs.json')
+    added = {p['topic'] for p in new}
+    require(len(added) == 12 and Counter(p['subject'] for p in new) == {'数学': 4, '英语': 8},
+            'R718 new topics')
+    require(len(pairs) == 6 and all(p['subject'] == '数学' and p['grade'] < p['topic_grade']
+                                    for p in pairs), 'R718 grade-specific pairs')
+    with ZipFile(previous) as old, ZipFile(routes) as current:
+        before = {r[2]: r for r in table(old, 'grade-routes')}
+        after = {r[2]: r for r in table(current, 'grade-routes')}
+    require(len(before) == 9491 and before.keys() <= after.keys()
+            and after.keys() - before.keys() == added, 'R718 grade topics')
+    peers = paths = 0
+    shortened = set()
+    for key, prior in before.items():
+        row = after[key]
+        require(row[:8] + row[11:] == prior[:8] + prior[11:], key)
+        peers += row[8] != prior[8]
+        paths += row[9] != prior[9]
+        steps = row[9].count(' → ')
+        require(1 <= steps <= prior[9].count(' → '), key)
+        if steps < prior[9].count(' → '):
+            shortened.add(key)
+    require((peers, paths) == (2, 18) and shortened == {
+        'math.adjacent-angle-add-subtract-check-inner-ray',
+        'math.carbon-footprint-convert-activity-with-matching-factor-units'}, 'R718 routes')
+    require(Counter((r[0], r[9].count(' → ')) for r in after.values()) ==
+            {('数学', 1): 2599, ('数学', 2): 1662, ('英语', 1): 5007, ('英语', 2): 235}, 'R718 steps')
+    for p in new:
+        key, ids = p['topic'], p['diagnostic_questions']
+        row = after[key]
+        # The grade index considers both general and five-four direct neighbours.
+        same = min(p['same'], p.get('five_four_same', p['same']))
+        cross = min(p['cross'], p.get('five_four_cross', p['cross']))
+        require(row[:10] == [p['subject'], str(p['grade']), key, p['title'], '普通题组',
+                             p['section'], *ids, same, key + ' → ' + cross]
+                and row[11:] == ids, key)
+
+    indexes = runpy.run_path(str(HANDOFF / 'R717/verify.py'))['indexes']
+    with ZipFile(previous_grades) as old, ZipFile(grades) as current:
+        earlier, previous_extra, original = indexes(old)
+        main, extra, pages = indexes(current)
+        supplements = [r for name in current.namelist() if name.endswith('/teacher/分册补充出处.csv')
+                       for r in table(current, name[:-4])]
+        books = Counter(tuple(r) for name in current.namelist() if name.endswith('/teacher/教材.csv')
+                        for r in table(current, name[:-4]) if r[1] in added)
+    require((len(earlier), len(previous_extra), len(original)) == (23143, 72, 9491), 'R717 inventory')
+    require((len(main), len(extra), len(pages)) == (23167, 84, 9503), 'R718 inventory')
+    require(previous_extra.items() <= extra.items() and original.items() <= pages.items(),
+            'R718 lost previous supplements or same-page pairs')
+    for qid, (root, task, answer) in earlier.items():
+        folder, current, key = main[qid]
+        # Offline and linked audio use different paths to the same listening task.
+        require(folder == root and answer == key and task[:-2] == current[:-2]
+                and bool(task[-2]) == bool(current[-2]) and not current[-1], qid)
+    require(main.keys() - earlier.keys() == {q for p in new for q in p['diagnostic_questions']},
+            'R718 grade worksheet additions')
+    require(extra.keys() - previous_extra.keys() == {q for p in pairs for q in p['diagnostic_questions']},
+            'R718 grade supplement additions')
+    extras = {tuple(r[14:16]): r for r in supplements}
+    require(len(extras) == len(supplements) == 42 and {q for ids in extras for q in ids} == extra.keys(),
+            'R718 supplement index')
+
+    sources, tasks = [], {}
+    for p in new + pairs:
+        key, subject, grade = p['topic'], p['subject'], str(p['grade'])
+        names = p['editions'] if 'editions' in p else [p['edition']]
+        ids, ref = p['diagnostic_questions'], p['reference']
+        book = ref.split('/assets/')[1].split('.t/')[0]
+        leaf = p['printed'] + (5 if subject == '数学' else 7)
+        require(ref.endswith(f'/image/{leaf}.jpg'), key)
+        reader = ('https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId='
+                  + book + '&catalogType=tchMaterial&subCatalog=' + ('dzjc' if subject == '数学' else 'tchMaterial'))
+        source = 'moe-math-2025' if subject == '数学' else 'en-comp-2025'
+        volume = [p['volume'], p['unit'], p['chapter'], p['location'], ref]
+        primary = str(p.get('topic_grade', grade))
+        require(after[key][1] == primary, key)
+        for name in names:
+            sources.append(dict(p, questions=ids, standard=source, name=name, reader=reader,
+                                topic_grade=int(primary), leaf=leaf))
+            if key in added:
+                for qid in ids:
+                    row = (qid, key, grade, name, p['volume'], p['unit'], p['location'], ref, reader)
+                    require(books.pop(row, 0) == 1, qid)
+        if key in added:
+            require(pages[key] == [key, p['title'], grade, grade, '同年级', '教材', names[0],
+                                   *volume, reader, *ids], key)
+        else:
+            r = extras[tuple(ids)]
+            require(r[:11] == [key, p['title'], primary, grade, '／'.join(names), *volume, p['section']]
+                    and r[11] and r[13].endswith(f'.pdf#page={int(r[12]) + 3}'), key)
+            for i, peer in [(16, p['same']), (20, p['cross'])]:
+                require(r[i] == peer and r[i+1] and 1 <= int(r[i+2]) <= int(grade) and r[i+3], peer)
+        for qid, mode in zip(ids, ('基础', '迁移'), strict=True):
+            root, task, answer = tasks[qid] = (main if key in added else extra)[qid]
+            require(root == f'grade-{grade}/{subject}/' and task[:5] == [qid, key, primary, '单选', mode]
+                    and task[6] and not task[-1] and answer[:3] == [qid, key, p['title']], qid)
+    require(not books and len(tasks) == 36, 'R718 textbook and question inventory')
+    return sources, tasks
+
+
 def verify(path, practice_path, routes, grades, senior):
     release = HANDOFF / 'R713'
     prior = HANDOFF / 'R695'
@@ -603,7 +717,10 @@ def verify(path, practice_path, routes, grades, senior):
     previous_grades = previous_batch / 'Knowhow-R716-grades-1-9.zip'
     previous_routes_716 = previous_batch / 'Knowhow-R716-grade-routes.zip'
     verify_r716_changes(previous_routes, previous_routes_716, previous_grades)
-    verify_grade_changes(previous_routes_716, routes, grades, previous_grades)
+    routes_717 = HANDOFF / 'R717/Knowhow-R717-grade-routes.zip'
+    grades_717 = HANDOFF / 'R717/Knowhow-R717-grades-1-9.zip'
+    verify_grade_changes(previous_routes_716, routes_717, grades_717, previous_grades)
+    recent, worksheets = verify_r718_changes(routes_717, routes, grades, grades_717)
     current = [p for p in read(HANDOFF / 'R694/pages.json') if p['subject'] == '数学']
     require(len(current) == 46, 'R694 math pages')
     previous = read(HANDOFF / 'R688/pages.json')
@@ -624,10 +741,11 @@ def verify(path, practice_path, routes, grades, senior):
             require(book[4] == grade and grade + book[5] == p['volume'], p['book'])
         extra = [p for p in read(HANDOFF / 'R700/others.json') if p['subject'] == '英语']
         require(len(extra) == 4, 'Grade 4 English textbook-only pairs')
-        verify_sources(graph, records + previous + current + additions + reviews + extra, grade_pages)
-        verify_placements(graph, current, state['five_four_placements'])
+        verify_sources(graph, records + previous + current + additions + reviews + extra + recent, grade_pages)
+        verify_placements(graph, current, state['five_four_placements'],
+                          [p for p in recent if p['subject'] == '英语'])
         BASE['practice'](practice, previous + current + additions)
-        verify_routes(routes, graph, practice, alignments=alignments)
+        verify_routes(routes, graph, practice, alignments=alignments, worksheets=worksheets)
         verify_routes(senior, graph, practice, senior=True)
     print('Core exports, five-four paths and grade worksheets OK')
 

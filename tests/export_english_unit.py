@@ -54,6 +54,12 @@ def placements(unit):
         yield dict(page, **other)
 
 
+def matches_outcome(saved, current):
+    """Archived guides can predate examples appended to a complete outcome."""
+    return bool(saved) and (saved == current or (
+        saved.endswith('。') and current.startswith(saved) and current.endswith('。')))
+
+
 def unit_questions(unit):
     grade, = {p['grade'] for p in unit['pages']}
     wanted = {qid for p in unit['pages'] for qid in p['questions']}
@@ -94,7 +100,8 @@ def unit_questions(unit):
         reference = ([evidence['outcome'], evidence['printed_pages'][0], evidence['reference']]
                      if extension else entries['英语', page['section']])
         if (key not in evidence['topics'] or not set(pair) <= set(evidence['questions'])
-                or reference != [page['outcome'], page['standard_start'], page['standard_reference']]):
+                or not matches_outcome(page['outcome'], reference[0])
+                or reference[1:] != [page['standard_start'], page['standard_reference']]):
             raise ValueError(f'Unverified curriculum entry for {key}')
         for transfer, qid, audio in zip((False, True), pair, page['audio'], strict=True):
             q = questions[qid]

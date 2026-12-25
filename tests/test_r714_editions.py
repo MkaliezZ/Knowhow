@@ -46,9 +46,20 @@ class EditionPractice(unittest.TestCase):
 
     def test_live_export_matches_published_work(self):
         self.assertEqual(self.cards, read(HERE / 'cards.json'))
+        # R718 appended the new exercises' goals to the project summaries.
+        # Reconstruct the earlier text without changing the live export or the archive.
+        entries = copy.deepcopy(self.entries)
+        goals = {t['id']: t['goal'] for t in read('subjects/english-primary.json')['topics']}
+        sections = {card['section'] for card in self.cards}
+        for page in reversed(read(HERE.parent / 'R718/english.json')):
+            if page['section'] in sections:
+                entry = entries['英语', page['section']]
+                goal = goals[page['topic']]
+                self.assertTrue(entry[0].endswith(goal))
+                entry[0] = entry[0].removesuffix(goal)
         output = io.BytesIO()
         with ZipFile(output, 'w') as z:
-            write_edition_practice(z, self.data, self.entries)
+            write_edition_practice(z, self.data, entries)
         with ZipFile(output) as z, ZipFile(BUNDLE) as released:
             self.assertEqual(set(z.namelist()), VERIFY['SHEETS'])
             for name in z.namelist():
