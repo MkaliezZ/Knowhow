@@ -2,7 +2,7 @@
 
 孙有中主编，外语教学与研究出版社，三年级起点。国家中小学智慧教育平台于 2026 年 3 月 2 日上架此书，书影编号为印刷页加 5。 [国家平台阅读器](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial) · [封面](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/1.jpg) · [目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/6.jpg)
 
-依据 2025 年修订义务教育英语课程标准第一级。已核对六个单元及三篇剧本中的 **78 个印刷页**和第 82–92 页词汇附录。共 **327 个选练入口、40 个关联知识点、20 项课标要求及 432 道原创诊断题**，配有 38 段听辨。111 个普通词项各有基础题和迁移题，分单元词表与 A–Z 共用题组。第 91 页的 10 个专名和第 92 页的 12 个剧本词项也可逐项练习。
+依据 2025 年修订义务教育英语课程标准第一级。已核对六个单元及三篇剧本中的 **78 个印刷页**和第 82–92 页词汇附录。共 **329 个选练入口、42 个关联知识点、20 项课标要求及 436 道原创诊断题**，配有 38 段听辨。111 个普通词项各有基础题和迁移题，分单元词表与 A–Z 共用题组。第 91 页的 10 个专名和第 92 页的 12 个剧本词项也可逐项练习。
 
 印刷第 3、12、26、29、57 页已核对同版整册 PDF 的可见页脚，并各配两道原创题。
 
@@ -133,11 +133,13 @@
 | 印刷页 | 可选练栏目 | 学习证据 |
 | --- | --- | --- |
 | [76](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/81.jpg) | Act it out · 从舞台提示区分台词和实际动作 | 读括号内的动作提示，分清人物说的和实际发生的事情。 |
+| [76](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/81.jpg) | Plays · Act it out · 按角色编号归还台词 | 对照角色名后的编号，在多行对话中找全同一位角色的台词。 |
 | [77](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/82.jpg) | Act it out · 从重复动作判断人物的解决办法 | 跟踪谁在模仿谁，以及第二次尝试怎样改变结果。 |
 | [78](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/83.jpg) | Act it out · 区分向别人声称与独处说出的本领 | 按听众是否在场，区分人物公开宣称和私下话语。 试演公开发言与独语，停演后分别问角色和观众各听见什么。 |
 | [79](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/84.jpg) | Act it out · 解释为何从合奏改为逐个演奏改变情节 | 比较前后表演规则，找出此前被掩盖的关键信息。 |
 | [80](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/85.jpg) | Act it out · 辨认角色的要求、承诺与暗示 | 将下命令、承诺作品和附带条件分别归到对应角色。 |
 | [81](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/86.jpg) | Act it out · 找出公开称赞与所见不一致之处 | 按角色私语和现场可见证据复核公开出声的话。 让观众对照独语、公开台词及可见动作，指出哪一处证据改变了判断。 |
+| [81](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/86.jpg) | Plays · Act it out · 从个人发言切换到齐说再换回个人 | 看发言标记，分清何时个人发言、何时全体齐说以及何时停下。 |
 
 ## 附录专名
 

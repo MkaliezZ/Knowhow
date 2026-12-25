@@ -4049,7 +4049,8 @@
         "math.sh54-2b-regroup-hundreds-as-tens",
         "math.sh54-2b-remove-one-place-value-counter",
         "math.sh54-2b-move-one-place-value-counter",
-        "math.sh54-2b-rebuild-four-digits-from-values"
+        "math.sh54-2b-rebuild-four-digits-from-values",
+        "math.pep2b-four-beads"
       ],
       "questions": [
         "math.place-value.q1",
@@ -4161,7 +4162,9 @@
         "math.place-value.r716-g1-p26-basic",
         "math.place-value.r716-g1-p26-transfer",
         "math.integer-scale-ten-to-next-unit.r716-g1-p28-basic",
-        "math.integer-scale-ten-to-next-unit.r716-g1-p28-transfer"
+        "math.integer-scale-ten-to-next-unit.r716-g1-p28-transfer",
+        "math.pep2b-four-beads.q1",
+        "math.pep2b-four-beads.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4185,7 +4188,8 @@
         "math.pep1a-bounded-card",
         "math.pep1a-compare-total",
         "math.sh54-1b-compare-digit-order",
-        "math.bnu-two-lower-height-order"
+        "math.bnu-two-lower-height-order",
+        "math.pep2b-comparison-box"
       ],
       "questions": [
         "math.comparison-symbol-smaller-side.q1",
@@ -4234,7 +4238,9 @@
         "math.equality-balance-both-expressions.pep-two-upper-chapter-review-p47-basic",
         "math.equality-balance-both-expressions.pep-two-upper-chapter-review-p47-transfer",
         "math.compare-multidigit-leading.r716-g1-p33-basic",
-        "math.compare-multidigit-leading.r716-g1-p33-transfer"
+        "math.compare-multidigit-leading.r716-g1-p33-transfer",
+        "math.pep2b-comparison-box.q1",
+        "math.pep2b-comparison-box.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4547,7 +4553,8 @@
         "math.sh54-2a-two-repeated-sums",
         "math.sh54-2b-relate-multiplication-and-division",
         "math.sh54-2b-pose-two-division-questions",
-        "math.sh54-2b-zero-divided-by-positive"
+        "math.sh54-2b-zero-divided-by-positive",
+        "math.pep2b-division-cards"
       ],
       "questions": [
         "math.multiplication-fact-from-neighboring-group.q1",
@@ -4640,7 +4647,9 @@
         "math.build-each-two-part-choice-by-matching-every-item-of-one-list-with-every-item-of-the-other.q3",
         "math.select-an-equal-group-plan-by-testing-two-limits-on-table-fact-candidates.pep-two-upper-35-basic",
         "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes.two-lower-focus-basic",
-        "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes.q3"
+        "math.use-an-unchanged-number-of-groups-to-derive-how-total-changes.q3",
+        "math.pep2b-division-cards.q1",
+        "math.pep2b-division-cards.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4673,7 +4682,8 @@
         "math.bnu-two-upper-paired-ticket",
         "math.bnu-two-lower-round-score",
         "math.bnu-two-lower-line-estimate",
-        "math.sequence-gap-count-vs-mark-count-endpoints"
+        "math.sequence-gap-count-vs-mark-count-endpoints",
+        "math.rounding-place-interval"
       ],
       "questions": [
         "math.addition-once-per-object.q1",
@@ -4741,7 +4751,11 @@
         "math.two-step-intermediate-quantity.two-lower-focus-basic",
         "math.sequence-gap-count-vs-mark-count-endpoints.one-lower-page-basic",
         "math.sequence-gap-count-vs-mark-count-endpoints.r716-g1-p11-transfer",
-        "math.two-step-intermediate-quantity.r716-g1-p73-transfer"
+        "math.two-step-intermediate-quantity.r716-g1-p73-transfer",
+        "math.rounding-place-interval.two-lower-focus-basic",
+        "math.rounding-place-interval.r717-g2-p59-transfer",
+        "math.rounding-place-interval.r717-g2-p59-extension-basic",
+        "math.rounding-place-interval.r717-g2-p59-extension-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -4772,7 +4786,10 @@
         "math.bnu-two-upper-full-nests",
         "math.bnu-two-upper-equal-product",
         "math.bnu-two-upper-seat-limit",
-        "math.bnu-two-lower-extra-boat"
+        "math.bnu-two-lower-extra-boat",
+        "math.price-quantity-total-cost-role",
+        "math.sequence-gap-count-vs-mark-count-endpoints",
+        "math.ratio-batch-limiting-material-and-feasible-scale"
       ],
       "questions": [
         "math.additive-comparison-reference-unknown.q1",
@@ -4827,7 +4844,15 @@
         "math.additive-comparison-reference-unknown.r382-ma-p18-basic",
         "math.additive-comparison-reference-unknown.r382-ma-p18-transfer",
         "math.shopping-change-and-receipt-balance.r382-ma-p21-basic",
-        "math.shopping-change-and-receipt-balance.r382-ma-p21-transfer"
+        "math.shopping-change-and-receipt-balance.r382-ma-p21-transfer",
+        "math.price-quantity-total-cost-role.r717-g2-p24-basic",
+        "math.price-quantity-total-cost-role.r717-g2-p24-transfer",
+        "math.price-quantity-total-cost-role.pep-two-upper-basic",
+        "math.price-quantity-total-cost-role.r717-g2-p26-transfer",
+        "math.sequence-gap-count-vs-mark-count-endpoints.pep-two-upper-basic",
+        "math.sequence-gap-count-vs-mark-count-endpoints.pep-two-upper-transfer",
+        "math.ratio-batch-limiting-material-and-feasible-scale.r717-g2-p20-basic",
+        "math.ratio-batch-limiting-material-and-feasible-scale.r717-g2-p20-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -5773,7 +5798,8 @@
         "math.price-total-or-gap",
         "math.opposite-homes-distance",
         "math.pole-exposed-parts",
-        "math.frame-perimeter-shortage"
+        "math.frame-perimeter-shortage",
+        "math.compare-item-prices-across-shops-before-adding-when-split-purchases-are-allowed"
       ],
       "questions": [
         "math.decimal-tenths-hundredths-same-unit.q1",
@@ -5957,7 +5983,13 @@
         "math.pole-exposed-parts.q1",
         "math.pole-exposed-parts.q2",
         "math.frame-perimeter-shortage.q1",
-        "math.frame-perimeter-shortage.q2"
+        "math.frame-perimeter-shortage.q2",
+        "math.compare-item-prices-across-shops-before-adding-when-split-purchases-are-allowed.q1",
+        "math.compare-item-prices-across-shops-before-adding-when-split-purchases-are-allowed.q2",
+        "math.decimal-place-alignment.r717-g3-p90-basic",
+        "math.decimal-place-alignment.r717-g3-p90-transfer",
+        "math.decimal-comparison-first-differing-place.r717-g3-p89-basic",
+        "math.decimal-comparison-first-differing-place.r717-g3-p89-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -6235,7 +6267,8 @@
         "math.rounded-seat-upper-check",
         "math.sample-days-estimate",
         "math.text-row-empty-slots",
-        "math.decimal-budget-bounds"
+        "math.decimal-budget-bounds",
+        "math.estimate-large-count-by-representative-units"
       ],
       "questions": [
         "math.relative-budget-estimate-bound-safe.q1",
@@ -6309,7 +6342,9 @@
         "math.text-row-empty-slots.q1",
         "math.text-row-empty-slots.q2",
         "math.decimal-budget-bounds.q1",
-        "math.decimal-budget-bounds.q2"
+        "math.decimal-budget-bounds.q2",
+        "math.estimate-large-count-by-representative-units.r717-g4-p26-basic",
+        "math.estimate-large-count-by-representative-units.r717-g4-p26-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7432,7 +7467,9 @@
         "math.mirror-half-span.q1",
         "math.mirror-half-span.q2",
         "math.border-step-count.q1",
-        "math.border-step-count.q2"
+        "math.border-step-count.q2",
+        "math.rotate-on-grid-center-direction-quarter-turn.r717-g3-p6-basic",
+        "math.rotate-on-grid-center-direction-quarter-turn.r717-g3-p6-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -7638,7 +7675,8 @@
         "math.mean-and-outlier",
         "math.corrected-score-mean",
         "math.average-target-count",
-        "math.mean-per-person-per-group"
+        "math.mean-per-person-per-group",
+        "math.data-missing-excluded-valid-denominator"
       ],
       "questions": [
         "math.mean-by-equal-sharing-redistribution.q1",
@@ -7674,7 +7712,9 @@
         "math.average-target-count.q1",
         "math.average-target-count.q2",
         "math.mean-per-person-per-group.q1",
-        "math.mean-per-person-per-group.q2"
+        "math.mean-per-person-per-group.q2",
+        "math.data-missing-excluded-valid-denominator.r717-g4-p88-basic",
+        "math.data-missing-excluded-valid-denominator.r717-g4-p88-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8145,7 +8185,8 @@
         "math.fraction-shown-equal-whole",
         "math.compare-two-common-grids",
         "math.fraction-decimal-dual-ticks",
-        "math.tangram-area-not-pieces"
+        "math.tangram-area-not-pieces",
+        "math.fraction-sum-mixed-decimal-choose-exact-notation"
       ],
       "questions": [
         "math.fraction-number-line-distance.q1",
@@ -8227,7 +8268,9 @@
         "math.fraction-decimal-dual-ticks.q1",
         "math.fraction-decimal-dual-ticks.q2",
         "math.tangram-area-not-pieces.q1",
-        "math.tangram-area-not-pieces.q2"
+        "math.tangram-area-not-pieces.q2",
+        "math.fraction-sum-mixed-decimal-choose-exact-notation.r717-g5-p77-basic",
+        "math.fraction-sum-mixed-decimal-choose-exact-notation.r717-g5-p77-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -8743,7 +8786,9 @@
         "math.ratio-three-group-share",
         "math.unit-rate-pair-mismatch",
         "math.model-height-support",
-        "math.golden-ratio-crop"
+        "math.golden-ratio-crop",
+        "math.share-the-distance-at-a-meeting-by-the-speed-ratio-after-checking-equal-times",
+        "math.distinguish-a-cuboid-corner-edge-sum-from-full-frame-length-before-ratio-sharing"
       ],
       "questions": [
         "math.ratio-order-normalize-units-simplify.q1",
@@ -8806,7 +8851,11 @@
         "math.golden-ratio-crop.q1",
         "math.golden-ratio-crop.q2",
         "math.ratio-allocation.r716-g6-p26-basic",
-        "math.ratio-allocation.r716-g6-p26-transfer"
+        "math.ratio-allocation.r716-g6-p26-transfer",
+        "math.share-the-distance-at-a-meeting-by-the-speed-ratio-after-checking-equal-times.q1",
+        "math.share-the-distance-at-a-meeting-by-the-speed-ratio-after-checking-equal-times.q2",
+        "math.distinguish-a-cuboid-corner-edge-sum-from-full-frame-length-before-ratio-sharing.q1",
+        "math.distinguish-a-cuboid-corner-edge-sum-from-full-frame-length-before-ratio-sharing.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -10516,7 +10565,8 @@
         "math.spinner-split-sector",
         "math.rainfall-forecast-scope",
         "math.fair-draw-replay",
-        "math.same-favourable-count"
+        "math.same-favourable-count",
+        "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules"
       ],
       "questions": [
         "math.random-likelihood-equal-items-count-not-promised.q1",
@@ -10552,7 +10602,9 @@
         "math.fair-draw-replay.q1",
         "math.fair-draw-replay.q2",
         "math.same-favourable-count.q1",
-        "math.same-favourable-count.q2"
+        "math.same-favourable-count.q2",
+        "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.r717-g5-p106-basic",
+        "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules.r717-g5-p106-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -14797,7 +14849,9 @@
         "math.restrict-height-crossings-by-window.q1",
         "math.restrict-height-crossings-by-window.q2",
         "math.bracket-decimal-grid.q1",
-        "math.bracket-decimal-grid.q2"
+        "math.bracket-decimal-grid.q2",
+        "math.read-quadratic-sign-through-two-crossings.r717-g9-p50-basic",
+        "math.read-quadratic-sign-through-two-crossings.r717-g9-p50-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -21851,7 +21905,8 @@
         "math.sh54-2a-remove-two-batches",
         "math.sh54-2a-combine-vehicles-then-subtract-category",
         "math.sh54-2a-follow-changing-references",
-        "math.sh54-2b-convert-pieces-to-packs-before-combining"
+        "math.sh54-2b-convert-pieces-to-packs-before-combining",
+        "math.mixed-operations-priority-and-parentheses"
       ],
       "questions": [
         "math.additive-comparison-reference-unknown.q1",
@@ -21917,7 +21972,9 @@
         "math.sh54-2a-follow-changing-references.r382-ma-p26-basic",
         "math.sh54-2a-follow-changing-references.r382-ma-p26-transfer",
         "math.sh54-2b-convert-pieces-to-packs-before-combining.r383-ma-p15-basic",
-        "math.sh54-2b-convert-pieces-to-packs-before-combining.r383-ma-p15-transfer"
+        "math.sh54-2b-convert-pieces-to-packs-before-combining.r383-ma-p15-transfer",
+        "math.mixed-operations-priority-and-parentheses.pep-two-upper-basic",
+        "math.mixed-operations-priority-and-parentheses.pep-two-upper-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -21938,7 +21995,11 @@
         "math.bnu-two-upper-division-label",
         "math.bnu-two-upper-quotient-unit",
         "math.sh54-2a-reverse-more-and-less",
-        "math.sh54-2b-name-quotient-and-remainder"
+        "math.sh54-2b-name-quotient-and-remainder",
+        "math.division-remainder",
+        "math.division-sharing-vs-grouping",
+        "math.price-quantity-total-cost-role",
+        "math.replace-two-successive-equal-partitions-with-one-combined-group-count"
       ],
       "questions": [
         "math.addition-once-per-object.q1",
@@ -21962,7 +22023,19 @@
         "math.sh54-2a-reverse-more-and-less.r382-ma-p15-basic",
         "math.sh54-2a-reverse-more-and-less.r382-ma-p15-transfer",
         "math.sh54-2b-name-quotient-and-remainder.r383-ma-p23-basic",
-        "math.sh54-2b-name-quotient-and-remainder.r383-ma-p23-transfer"
+        "math.sh54-2b-name-quotient-and-remainder.r383-ma-p23-transfer",
+        "math.division-remainder.r717-g2-p17-basic",
+        "math.division-remainder.r717-g2-p17-transfer",
+        "math.division-sharing-vs-grouping.r717-g2-p13-basic",
+        "math.division-sharing-vs-grouping.r717-g2-p13-transfer",
+        "math.division-sharing-vs-grouping.r717-g2-p45-basic",
+        "math.division-sharing-vs-grouping.r717-g2-p45-transfer",
+        "math.division-sharing-vs-grouping.pep-two-upper-chapter-review-p36-basic",
+        "math.division-sharing-vs-grouping.pep-two-upper-chapter-review-p36-transfer",
+        "math.price-quantity-total-cost-role.pep-two-upper-chapter-review-p92-basic",
+        "math.price-quantity-total-cost-role.pep-two-upper-chapter-review-p92-transfer",
+        "math.replace-two-successive-equal-partitions-with-one-combined-group-count.pep-two-upper-basic",
+        "math.replace-two-successive-equal-partitions-with-one-combined-group-count.pep-two-upper-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -22084,7 +22157,8 @@
         "math.pep1b-missing-card",
         "math.fill-second-bin-from-total",
         "math.bnu-two-lower-joined-birds",
-        "math.sh54-2b-classify-calculations-by-remainder"
+        "math.sh54-2b-classify-calculations-by-remainder",
+        "math.frequency-table-category"
       ],
       "questions": [
         "math.classification-two-level-count-check.q1",
@@ -22096,7 +22170,9 @@
         "math.bnu-two-lower-joined-birds.bnu-two-lower-page-guide-p64-basic",
         "math.bnu-two-lower-joined-birds.bnu-two-lower-page-guide-p64-transfer",
         "math.sh54-2b-classify-calculations-by-remainder.r383-ma-p26-basic",
-        "math.sh54-2b-classify-calculations-by-remainder.r383-ma-p26-transfer"
+        "math.sh54-2b-classify-calculations-by-remainder.r383-ma-p26-transfer",
+        "math.frequency-table-category.r717-g2-p7-basic",
+        "math.frequency-table-category.r717-g2-p7-transfer"
       ],
       "evidence_sources": [
         "moe-math-2022",

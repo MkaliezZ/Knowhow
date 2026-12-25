@@ -158,9 +158,29 @@ def page_pair(topic, questions, row, evidence=None, preferred=None, reviewed=Non
     return entry, ids
 
 
+def volume_page(item, topic, questions, evidence):
+    """Require one page and one registered pair, allowing two names for the same printing."""
+    key, grade, ids = item['topic'], item['grade'], item['diagnostic_questions']
+    pages = [e for e in topic['editions'] if e.get('grade', topic['grade']) == grade
+             and e.get('diagnostic_questions') == ids and has_page(e) and not senior(e)]
+    if (topic['subject'] != item['subject'] or not 1 <= grade <= 9 or not pages
+            or len(ids) != 2 or len(set(ids)) != 2
+            or any(questions[q]['topic'] != key or bool(questions[q].get('transfer')) != bool(i)
+                   for i, q in enumerate(ids))
+            or item['section'] not in {section for _, section in shared_rows(evidence, *ids)}):
+        raise ValueError(f'Invalid grade-specific question pair for {key}')
+    names = [page['name'] for page in pages]
+    if len(set(names)) != len(names) or any(dict(page, name=names[0]) != pages[0] for page in pages):
+        raise ValueError(f'Ambiguous textbook page for {key}')
+    return dict(pages[0], name='／'.join(names))
+
+
 def materials(groups, page_pairs=None, volume_pairs=None):
     routes = {r[2]: r for rows in groups.values() for r in rows}
     wanted = {qid for row in routes.values() for qid in row[6:8] + row[11:13]}
+    supplement = read('practice/volume-pairs.json') if volume_pairs is not None else []
+    if not {item['topic'] for item in supplement} <= routes.keys():
+        raise ValueError('Supplement outside grade routes')
     placements = {}
     questions, topics, links, levels = {}, {}, {}, {}
     editions = defaultdict(list)
@@ -198,19 +218,14 @@ def materials(groups, page_pairs=None, volume_pairs=None):
                 if qid in wanted:
                     editions[qid].append([qid, key, grade, e['name'], e['volume'], e['unit'],
                                           e['location'], e.get('reference', ''), e.get('reader', '')])
-    if volume_pairs is not None:
-        for item in read('practice/math-volume-pairs.json'):
-            key, grade, ids = item['topic'], item['grade'], item['diagnostic_questions']
-            topic = placements[key]
-            matching = [e for e in topic['editions'] if e.get('grade', topic['grade']) == grade
-                        and e.get('diagnostic_questions') == ids and has_page(e) and not senior(e)]
-            shared = shared_rows(evidence, *ids)
-            if (topic['subject'] != '数学' or not 1 <= grade <= 9 or len(matching) != 1 or not shared
-                    or any(questions[q]['topic'] != key or bool(questions[q].get('transfer')) != bool(i)
-                           for i, q in enumerate(ids))):
-                raise ValueError(f'Invalid grade-specific question pair for {key}')
-            volume_pairs.append((item, matching[0], shared[0][1]))
-            wanted.update(ids)
+    for item in supplement:
+        key = item['topic']
+        page = volume_page(item, placements[key], questions, evidence)
+        ids = item['diagnostic_questions']
+        if wanted.intersection(ids):
+            raise ValueError(f'Duplicate worksheet question for {key}')
+        volume_pairs.append((item, page, item['section']))
+        wanted.update(ids)
     questions = {k: q for k, q in questions.items() if k in wanted}
     if questions.keys() != wanted:
         raise ValueError(f'Missing questions: {wanted - questions.keys()}')
@@ -376,7 +391,8 @@ def write_volume_pairs(z, pairs, data, entries):
     seen = set()
     for item, page, section in pairs:
         grade, key = item['grade'], item['topic']
-        student, answers, sources = groups[grade]
+        subject = item['subject']
+        student, answers, sources = groups[grade, subject]
         ids = item['diagnostic_questions']
         for qid in ids:
             q = questions[qid]
@@ -389,15 +405,15 @@ def write_volume_pairs(z, pairs, data, entries):
         peers = []
         for kind in ('same', 'cross'):
             peer = item[kind]
-            subject, year = levels[peer]
-            if (subject == '数学') != (kind == 'same') or not 1 <= year <= grade:
+            peer_subject, year = levels[peer]
+            if (peer_subject == subject) != (kind == 'same') or not 1 <= year <= grade:
                 raise ValueError(f'Check {kind} link for {key}')
             peers.extend([peer, titles[peer], year, links[frozenset((key, peer))]])
         sources.append([key, titles[key], levels[key][1], grade, page['name'], page['volume'], page['unit'],
                         page['chapter'], page['location'], page['reference'], section,
-                        *entries['数学', section], *ids, *peers])
-    for grade, (student, answers, sources) in sorted(groups.items()):
-        root = f'grade-{grade}/数学/'
+                        *entries[subject, section], *ids, *peers])
+    for (grade, subject), (student, answers, sources) in sorted(groups.items()):
+        root = f'grade-{grade}/{subject}/'
         table(z, entry(root + 'student/分册补充题.csv'), student)
         table(z, entry(root + 'teacher/分册补充答案.csv'), answers)
         table(z, entry(root + 'teacher/分册补充出处.csv'), sources)
@@ -547,7 +563,7 @@ def build(output, commit=None, *, include_pages=False):
                 table(z, entry('summary.csv'), summary)
                 media = '录音列链接到 GitHub，需要联网播放。' if commit else '录音列指向 student 目录下的 WAV 文件。'
                 pages_note = (
-                    '一年级和六年级数学另有分册补充题，按选练年级使用，在教师目录查答案与出处。补充题单列，不计入主表汇总。\n'
+                    '一至六年级、九年级数学和四年级英语另有分册补充题，按选练年级使用，在教师目录查答案与出处。补充题单列，不计入主表汇总。\n'
                     '二年级英语听说任务由教师朗读，按编号和练习栏查对应脚本。学生只看任务，教师记录实际表现。\n'
                     '同页选练表的两道题指向同一条原页记录。优先使用教材，其次使用课标或补充资料。按题号查题目表与答案表。\n'
                     '在本地服务按选练年级、版本、册次和栏目选题。栏目下如有多题，按表中题号查指定题。\n'

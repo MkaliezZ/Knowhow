@@ -43,8 +43,9 @@ class TextbookPractice(unittest.TestCase):
             (1, 73): ['先算小林参加了几次', '科普书的本数'], (1, 79): ['20 枚', '付 3 枚'],
             (6, 26): ['24 张', '45 袋'],
         }
-        current = read('practice/math-volume-pairs.json')
-        self.assertEqual(current, [{k: p[k] for k in row} for row, p in zip(current, self.pages, strict=True)])
+        current = read('practice/volume-pairs.json')[:len(self.pages)]
+        self.assertEqual(current, [{k: dict(p, subject='数学')[k] for k in row}
+                                   for row, p in zip(current, self.pages, strict=True)])
         new = set()
         for p in self.pages:
             key, ids, grade = p['topic'], p['diagnostic_questions'], p['grade']

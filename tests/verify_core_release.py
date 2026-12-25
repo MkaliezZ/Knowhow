@@ -39,13 +39,13 @@ def verify_routes(path, graph, bank, senior=False, alignments=None):
     with ZipFile(path) as z:
         index = list(table(z, 'grade-routes'))
     topics = {r[0]: r for r in table(graph, 'topics')}
-    lo, hi, count = (10, 12, 3066) if senior else (1, 9, 9483)
+    lo, hi, count = (10, 12, 3066) if senior else (1, 9, 9491)
     selected = {k for k, r in topics.items() if r[1] in ('数学', '英语') and lo <= int(r[2]) <= hi}
     require(len(index) == len(selected) == count and {r[2] for r in index} == selected, 'index')
     types = {('数学', '普通题组'): 1940, ('数学', '含教材专项题'): 12,
              ('英语', '普通题组'): 1097, ('英语', '含教材专项题'): 17} if senior else {
-        ('数学', '普通题组'): 4092, ('数学', '含教材专项题'): 159,
-        ('英语', '普通题组'): 4300, ('英语', '含教材专项题'): 850, ('英语', '课堂观察及课前题'): 82}
+        ('数学', '普通题组'): 4098, ('数学', '含教材专项题'): 159,
+        ('英语', '普通题组'): 4302, ('英语', '含教材专项题'): 850, ('英语', '课堂观察及课前题'): 82}
     require(Counter((r[0], r[4]) for r in index) == types, 'pair types')
     edges = {(a, b) for a, b, *_, reason in table(graph, 'relations') if reason.strip()}
     adjacent = edges | {(b, a) for a, b in edges}
@@ -223,10 +223,10 @@ def verify_grades(path, manifest, routes, records, activities):
             observed += tasks
             require([len(guide), len(sheets), len(figures), len(sounds), tasks] == list(map(int, counts)), prefix)
         require(media == {n for n in z.namelist() if n.endswith(('.svg', '.wav'))}, 'media')
-    require((len(topics), len(questions), observed, scoped) == (9483, 23127, 82, 2202), 'Grades 1–9 totals')
+    require((len(topics), len(questions), observed, scoped) == (9491, 23143, 82, 2202), 'Grades 1–9 totals')
     require(not selected and counts_by_match == {
-        ('数学', '教材两题同条登记'): 4251,
-        ('英语', '教材两题同条登记'): 5150,
+        ('数学', '教材两题同条登记'): 4257,
+        ('英语', '教材两题同条登记'): 5152,
         ('英语', '预备级课堂观察'): 82}, counts_by_match)
     require(len(placements) == 2 * len(topics), 'grade placements')
     require(len(activity_ids) == len(activity_topics) == 23 and performance == task_pairs,
@@ -508,7 +508,7 @@ def verify_politics(graph, release):
     require(shared == 5, 'shared politics page references')
 
 
-def verify_grade_changes(previous, routes, grades):
+def verify_r716_changes(previous, routes, grades):
     """Keep the historic Beijing checks on R713 and audit the subsequent route changes."""
     with ZipFile(previous) as old, ZipFile(routes) as new, ZipFile(grades) as worksheets:
         before = {r[2]: r for r in table(old, 'grade-routes')}
@@ -555,6 +555,30 @@ def verify_grade_changes(previous, routes, grades):
                     and all(answer[2:6]) and answer[3] not in task[2], task[0])
 
 
+def verify_grade_changes(previous, routes, grades, previous_grades):
+    batch = HANDOFF / 'R717'
+    additions = {r['topic'] for r in read(batch / 'topics.json')}
+    with ZipFile(previous) as old, ZipFile(routes) as new:
+        before = {r[2]: r for r in table(old, 'grade-routes')}
+        after = {r[2]: r for r in table(new, 'grade-routes')}
+        require(len(additions) == 8 and after.keys() - before.keys() == additions, 'new topics')
+        require(before.keys() <= after.keys(), 'missing grade topics')
+        peers = paths = shorter = 0
+        for key, prior in before.items():
+            row = after[key]
+            require(row[:8] + row[11:] == prior[:8] + prior[11:], key)
+            peers += row[8] != prior[8]
+            paths += row[9] != prior[9]
+            steps = row[9].count(' → ')
+            require(1 <= steps <= prior[9].count(' → '), key)
+            shorter += steps < prior[9].count(' → ')
+        require((peers, paths, shorter) == (3, 30, 4), 'R717 paths')
+        require(Counter((r[0], r[9].count(' → ')) for r in after.values()) ==
+                {('数学', 1): 2593, ('数学', 2): 1664, ('英语', 1): 4999, ('英语', 2): 235}, 'R717 steps')
+    check = runpy.run_path(str(batch / 'verify.py'))['verify']
+    check(batch / 'Knowhow-R717-handoff.zip', grades, previous_grades)
+
+
 def verify(path, practice_path, routes, grades, senior):
     release = HANDOFF / 'R713'
     prior = HANDOFF / 'R695'
@@ -575,7 +599,11 @@ def verify(path, practice_path, routes, grades, senior):
         verify_beijing(HANDOFF / previous, HANDOFF / previous / f'Knowhow-{previous}-grade-routes.zip', activities)
     previous_routes = release / 'Knowhow-R713-grade-routes.zip'
     verify_beijing(release, previous_routes, activities)
-    verify_grade_changes(previous_routes, routes, grades)
+    previous_batch = HANDOFF / 'R716'
+    previous_grades = previous_batch / 'Knowhow-R716-grades-1-9.zip'
+    previous_routes_716 = previous_batch / 'Knowhow-R716-grade-routes.zip'
+    verify_r716_changes(previous_routes, previous_routes_716, previous_grades)
+    verify_grade_changes(previous_routes_716, routes, grades, previous_grades)
     current = [p for p in read(HANDOFF / 'R694/pages.json') if p['subject'] == '数学']
     require(len(current) == 46, 'R694 math pages')
     previous = read(HANDOFF / 'R688/pages.json')

@@ -2063,7 +2063,7 @@ const FLTRP_PRIMARY_GRADE4_LOWER: EnglishTextbookVolume = EnglishTextbookVolume 
         ("Unit 4 Plant life", (38, 49, 14)),
         ("Unit 5 School activities", (50, 61, 12)),
         ("Unit 6 Cool clothes", (62, 73, 13)),
-        ("Plays", (76, 81, 6)),
+        ("Plays", (76, 81, 8)),
         ("附录词汇", (82, 85, 111)),
         ("附录 A–Z", (86, 90, 111)),
         ("附录专名", (91, 91, 10)),

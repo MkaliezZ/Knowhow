@@ -192367,30 +192367,32 @@
     {
       "id": "english.institutional-abbreviation-first-mention-and-source.yilin8-unicef-basic",
       "topic": "english.institutional-abbreviation-first-mention-and-source",
-      "prompt": "机构当前英文全称为 the United Nations Children's Fund。填入它沿用的官方缩写，保留大小写。",
-      "hint": "只把现行英文名放在当前资料栏。",
-      "feedback": "UNICEF 现在的英文全称是 United Nations Children's Fund，仍沿用历史缩写。",
+      "prompt": "文章把 UN 和 UNICEF 分开介绍。资料卡写着 the United Nations Children's Fund (UNICEF)。正文再次提到这个儿童基金会，哪一个缩写指它？",
+      "hint": "看资料卡中全称后面的括号。",
+      "feedback": "UNICEF 指这个基金会，UN 指联合国。两者在文章中有不同的所指。",
       "transfer": false,
-      "type": "text",
-      "accepted": [
-        "UNICEF"
+      "type": "choice",
+      "options": [
+        "UN",
+        "UNICEF",
+        "WHO"
       ],
-      "case_sensitive": true
+      "correct": 1
     },
     {
       "id": "english.institutional-abbreviation-first-mention-and-source.yilin8-unicef-transfer",
       "topic": "english.institutional-abbreviation-first-mention-and-source",
-      "prompt": "校报时间线写“1953 年将全称缩短，缩写继续保留”。哪句适合放标题栏和历史栏？",
-      "hint": "全称沿革与今天缩写各自核对。",
-      "feedback": "1953 年后仍用 UNICEF。全文初次出现说明现名，历史栏可另记录过去的全称。",
+      "prompt": "资料甲署名 UNICEF，内容是给儿童提供清洁饮水。资料乙署名 UN，介绍联合国成立的经过。小方只摘录了甲中关于饮水的内容，哪条出处记录准确？",
+      "hint": "分别核对署名和摘录的内容。",
+      "feedback": "资料甲写的是儿童饮水，出处应保留 UNICEF。单写 UN 会把资料来源换成乙。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Use UNICEF in the headline. In the timeline, distinguish the current full name from the earlier one.",
-        "Replace UNICEF with UNCF everywhere because the name changed.",
-        "State that every public body with the same letters is the same organisation."
+        "UN — clean water for children",
+        "UNICEF — the history of the UN",
+        "UNICEF — clean water for children"
       ],
-      "correct": 0
+      "correct": 2
     },
     {
       "id": "english.book-report-separate-premise-evidence-and-reader-recommendation.yilin8-book-names-basic",
@@ -205059,15 +205061,15 @@
       "topic": "english.choose-ing-or-to-after-a-junior-english-verb",
       "transfer": false,
       "type": "choice",
-      "prompt": "The team enjoyed ___ old radio parts and decided ___ a safer case. Which pair fits?",
+      "prompt": "“The team enjoyed reusing old radio parts and decided to build a safer case.” 记录中，小组喜欢的是哪项活动？",
       "options": [
-        "to reuse · building",
-        "reuse · build",
-        "reusing · to build"
+        "给外壳做安全测试",
+        "再次使用旧收音机零件",
+        "决定购买新零件"
       ],
-      "correct": 2,
-      "hint": "检查 enjoy 和 decide 后面的补充动作各用什么形式。",
-      "feedback": "enjoy 后接 -ing，decide 后用 to-infinitive 表示作出的决定。"
+      "correct": 1,
+      "hint": "分别看 enjoyed 和 decided 后面说了什么。",
+      "feedback": "reusing old radio parts 说明喜欢做的事，to build a safer case 说明做出的决定。"
     },
     {
       "id": "english.choose-ing-or-to-after-a-junior-english-verb.fltrp8-upper-complement-transfer",
@@ -238808,17 +238810,17 @@
     {
       "id": "english.identify-which-detail-an-english-adverbial-adds-and-where-it-applies.jijiao8-appendix-grammar-adverbial-forms-transfer",
       "topic": "english.identify-which-detail-an-english-adverbial-adds-and-where-it-applies",
-      "prompt": "In “After the bell, Lin walked quietly to the desk to return the key,” why did Lin walk there?",
-      "hint": "看清主语、对象和信息范围，再核对所选表达在这一句里的作用。",
-      "feedback": "after 标时间，quietly 标方式，to return 给出目的。",
+      "prompt": "“Carrying the key, Lin walked to the desk to return it.” 这句怎样区分同时做的事和走向桌子的目的？",
+      "hint": "先找 Lin 走动时带着什么，再读 to return it。",
+      "feedback": "Carrying the key 交代林当时的动作，to return it 交代目的。句子没有说已经还完。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "After hearing the bell.",
-        "Quietly.",
-        "To return the key."
+        "林走向桌子时带着钥匙，目的是归还钥匙。",
+        "林走向桌子时已还钥匙，目的是领钥匙。",
+        "林带着桌子走，目的是开门。"
       ],
-      "correct": 2
+      "correct": 0
     },
     {
       "id": "english.distinguish-helping-ability-possibility-and-inference-with-modals.jijiao8-appendix-grammar-must-prohibition-basic",
@@ -238994,15 +238996,15 @@
     {
       "id": "english.locate-the-english-noun-qualified-by-an-attribute.jijiao8-appendix-grammar-attributive-after-basic",
       "topic": "english.locate-the-english-noun-qualified-by-an-attribute",
-      "prompt": "“Take the card on the top shelf.” Which object should you take?",
-      "hint": "看清主语、对象和信息范围，再核对所选表达在这一句里的作用。",
-      "feedback": "on the top shelf 在这里限定哪一张卡片。",
+      "prompt": "“Take the card that is on the top shelf.” 桌上和最上层架子上各有一张卡，应取什么？",
+      "hint": "想一想 that is on the top shelf 限定的是哪个名词。",
+      "feedback": "这段从句放在 card 后面，说明该取的是架子上的那张卡。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The top shelf itself.",
-        "Any card on any shelf.",
-        "The card on the top shelf."
+        "最上层架子本身",
+        "桌上的卡",
+        "最上层架子上的卡"
       ],
       "correct": 2
     },
@@ -239211,14 +239213,17 @@
     {
       "id": "english.institutional-abbreviation-first-mention-and-source.jijiao8-name-cctv-transfer",
       "topic": "english.institutional-abbreviation-first-mention-and-source",
-      "prompt": "节目档案的播出机构写了 China Central Television。给图注填该机构的常见英文缩写。",
-      "hint": "先核对名称指的是机构缩写，再按该字段写相符的英文。",
+      "prompt": "节目档案标注 “China Central Television (CCTV)”。另一张卡写着 “School TV Studio”。播出记录只写 CCTV，指哪一家？",
+      "hint": "用节目档案中的括号核对缩写。",
       "transfer": true,
-      "feedback": "“中国中央电视台”在这里对应 CCTV，应放入机构缩写字段，保留名称本身的范围。",
-      "type": "text",
-      "accepted": [
-        "CCTV"
-      ]
+      "feedback": "档案给出了 CCTV 对应的全称。学校演播室是另一家机构。",
+      "type": "choice",
+      "options": [
+        "China Central Television",
+        "School TV Studio",
+        "两家联合制作"
+      ],
+      "correct": 0
     },
     {
       "id": "english.build-an-english-festival-encyclopaedia-entry-from-sourced-fields.jijiao8-name-double-ninth-basic",
@@ -239706,14 +239711,17 @@
     {
       "id": "english.short-written-forms-and-contractions-in-context.jijiao8-name-qr-code-transfer",
       "topic": "english.short-written-forms-and-contractions-in-context",
-      "prompt": "报名告示在 Scan the ___ to open the form 留空。应填让手机相机识别的图形编码名称，而非网址或组织名。",
-      "hint": "先核对名称指的是技术用语，再按该字段写相符的英文。",
+      "prompt": "报名台上有一张带方形黑白图案的卡、一条网址和一个电话。告示写 “Scan the QR code to open the form.” 应该做什么？",
+      "hint": "把 scan 和它后面的词一起读。",
       "transfer": true,
-      "feedback": "“二维码”在这里对应 QR code，应放入技术用语字段，保留名称本身的范围。",
-      "type": "text",
-      "accepted": [
-        "QR code"
-      ]
+      "feedback": "QR code 指二维码，scan 提示用设备扫描。这里要扫图案。",
+      "type": "choice",
+      "options": [
+        "拨打电话",
+        "用相机扫卡上的二维码",
+        "照着网址逐字输入"
+      ],
+      "correct": 1
     },
     {
       "id": "english.institutional-abbreviation-first-mention-and-source.jijiao8-name-hoh-xil-station-basic",

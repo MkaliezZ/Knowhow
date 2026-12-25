@@ -1,0 +1,224 @@
+[
+  {
+    "prerequisite": "math.abacus-beads-active-rod-value",
+    "unlocks": "math.pep2b-four-beads",
+    "strength": "helpful",
+    "reason": "先按档分辨一颗上珠和一颗下珠的值，再检查给定的总珠数能否正好拨出目标数。"
+  },
+  {
+    "prerequisite": "chinese.picture-and-words-check",
+    "unlocks": "math.pep2b-four-beads",
+    "strength": "helpful",
+    "reason": "逐档对照算盘图和文字说明，检查文字中的“四颗”数的是珠子还是写出的数字。"
+  },
+  {
+    "prerequisite": "math.compare-multidigit-leading",
+    "unlocks": "math.pep2b-comparison-box",
+    "strength": "helpful",
+    "reason": "从高位找到第一个不同的数位。空格处如果恰好相同，还要继续比较低位。"
+  },
+  {
+    "prerequisite": "chinese.compare-advice-by-checking-whose-conditions-match-the-problem",
+    "unlocks": "math.pep2b-comparison-box",
+    "strength": "helpful",
+    "reason": "对照“所有填法”和“最小能填几”两种要求，检查同伴的建议是否遗漏与对方同位数字相同的填法。"
+  },
+  {
+    "prerequisite": "math.pep2b-quotient-check",
+    "unlocks": "math.pep2b-division-cards",
+    "strength": "helpful",
+    "reason": "把验证商和余数的两个条件用于排列数卡，能排除乘积正确但余数过大的摆法。"
+  },
+  {
+    "prerequisite": "chinese.read-and-follow-a-kept-order-in-a-spoken-task",
+    "unlocks": "math.pep2b-division-cards",
+    "strength": "helpful",
+    "reason": "听清指令中“只交换两张卡，别的卡不动”，按顺序操作，再读新算式检查两项条件。"
+  },
+  {
+    "prerequisite": "math.pep4b-compare-dec",
+    "unlocks": "math.compare-item-prices-across-shops-before-adding-when-split-purchases-are-allowed",
+    "strength": "helpful",
+    "reason": "按商品名称在两家价目表中找出可比的单价，先逐项比较，再根据购买条件确定怎样合计。"
+  },
+  {
+    "prerequisite": "english.pep-four-lower-original-contest-budget",
+    "unlocks": "math.compare-item-prices-across-shops-before-adding-when-split-purchases-are-allowed",
+    "strength": "helpful",
+    "reason": "读懂英文比赛服装清单中的每人预算和所需物品后，分别核算两店买齐一套的费用，判断哪些买法在预算内。"
+  },
+  {
+    "prerequisite": "math.split-speed-unknown",
+    "unlocks": "math.share-the-distance-at-a-meeting-by-the-speed-ratio-after-checking-equal-times",
+    "strength": "helpful",
+    "reason": "两车相向而行时，先确定哪段时间两车都在行驶。只有这段时间内合走的路程才能按两车速度比直接分配。"
+  },
+  {
+    "prerequisite": "english.beijing-six-upper-match-how-and-when-in-a-trip-interview",
+    "unlocks": "math.share-the-distance-at-a-meeting-by-the-speed-ratio-after-checking-equal-times",
+    "strength": "helpful",
+    "reason": "从英文行程采访中分别摘出两位出行者的出发时刻和交通方式，再核对他们到相遇时是否行驶了同样长的时间。"
+  },
+  {
+    "prerequisite": "math.cuboid-edge-lengths-by-parallel-groups",
+    "unlocks": "math.distinguish-a-cuboid-corner-edge-sum-from-full-frame-length-before-ratio-sharing",
+    "strength": "helpful",
+    "reason": "按三个方向把十二条棱分组，每个方向有四条一样长的棱。由此可将整框总长还原成长、宽、高各取一条的长度和。"
+  },
+  {
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.distinguish-a-cuboid-corner-edge-sum-from-full-frame-length-before-ratio-sharing",
+    "strength": "helpful",
+    "reason": "介绍制作材料时，要在长度数字旁说清测量范围。指一个顶点的三条棱还是整个框架的十二条棱，决定按比分配前要不要先除以 4。"
+  },
+  {
+    "prerequisite": "english.number-label-or-quantity-in-context",
+    "unlocks": "english.fltrp4-track-numbered-speakers-across-lines",
+    "strength": "helpful",
+    "reason": "先认出数字可以给对象编号，再把剧本中相同的角色名和编号合起来，逐句找出同一个说话人。"
+  },
+  {
+    "prerequisite": "chinese.attribute-proposals-and-replies-to-the-characters-who-say-them-in-a-scene",
+    "unlocks": "english.fltrp4-track-numbered-speakers-across-lines",
+    "strength": "helpful",
+    "reason": "在中文对话里逐句标明说话人，再读英文短剧，遇到同名角色时用编号核对台词归属。"
+  },
+  {
+    "prerequisite": "english.distinguish-dialogue-story-and-notice-purpose",
+    "unlocks": "english.fltrp4-switch-between-all-and-solo-lines",
+    "strength": "helpful",
+    "reason": "先从对话格式认出说话人标记的位置，再判断标记换成 All 时有哪些演员需要一起开口。"
+  },
+  {
+    "prerequisite": "chinese.plan-a-school-reading-performance-with-stage-cues",
+    "unlocks": "english.fltrp4-switch-between-all-and-solo-lines",
+    "strength": "helpful",
+    "reason": "为中文朗诵标清领读和齐读的位置，再根据英文短剧里的名字和 All 安排每次开口与停顿。"
+  },
+  {
+    "prerequisite": "chinese.rehearsal-changes-mind",
+    "unlocks": "english.read-an-english-story-goal-attempt-and-continuation",
+    "strength": "helpful",
+    "reason": "先比较排练前后人物想法的变化，再从英文故事中找出表演规则的改变，解释角色为什么改变打算。"
+  },
+  {
+    "prerequisite": "chinese.compare-as-you-read-a-question-and-its-answer",
+    "unlocks": "math.division-remainder",
+    "strength": "helpful",
+    "reason": "对照“能装满几盒”和“至少用几盒”两个问题，读答案时检查有没有漏掉最后一盒的散件。"
+  },
+  {
+    "prerequisite": "chinese.write-a-book-sorting-label-with-a-checkable-count",
+    "unlocks": "math.frequency-table-category",
+    "strength": "helpful",
+    "reason": "把每种书的票数写在书架标签上，再逐个对照圆点。分别检查类别和本数，防止把整列数字写错位置。"
+  },
+  {
+    "prerequisite": "math.pep2b-close-hundred",
+    "unlocks": "math.rounding-place-interval",
+    "strength": "helpful",
+    "reason": "先比较一个数和相邻整百数的距离，再说它大约是几百。"
+  },
+  {
+    "prerequisite": "chinese.distinguish-a-poetic-impression-of-scale-from-a-measured-amount",
+    "unlocks": "math.rounding-place-interval",
+    "strength": "helpful",
+    "reason": "把“大约七百本”与登记表的准确数量对照，辨别作者是在描述大概的量，还是在报告逐本清点的结果。"
+  },
+  {
+    "prerequisite": "chinese.classifier-object-fit",
+    "unlocks": "math.division-sharing-vs-grouping",
+    "strength": "helpful",
+    "reason": "给商补上合适的量词。先问是“每人几张”还是“能分给几人”，再给余数配上物品的量词。"
+  },
+  {
+    "prerequisite": "chinese.retell-short-story-event-chain",
+    "unlocks": "math.mixed-operations-priority-and-parentheses",
+    "strength": "helpful",
+    "reason": "按事情发生的顺序复述先摆好的几排椅子和后来撤走的椅子，再把每一步指向相应的算式。"
+  },
+  {
+    "prerequisite": "chinese.read-the-shelf-label",
+    "unlocks": "math.price-quantity-total-cost-role",
+    "strength": "helpful",
+    "reason": "先对准商品和价签，读出每件的价钱。说清一件商品和一包商品的区别，再判断应收或能买多少。"
+  },
+  {
+    "prerequisite": "math.division-leftover-smaller-group",
+    "unlocks": "math.ratio-batch-limiting-material-and-feasible-scale",
+    "strength": "helpful",
+    "reason": "先找一种材料能分成几个完整的组，再逐一检查另一种是否也能配齐。"
+  },
+  {
+    "prerequisite": "chinese.compare-advice-by-checking-whose-conditions-match-the-problem",
+    "unlocks": "math.ratio-batch-limiting-material-and-feasible-scale",
+    "strength": "helpful",
+    "reason": "读一份配料建议，逐项核对两种材料的数量。只满足其中一条时，说清还缺什么以及不能采纳的理由。"
+  },
+  {
+    "prerequisite": "chinese.retell-an-event-with-its-cause-actions-and-result",
+    "unlocks": "math.replace-two-successive-equal-partitions-with-one-combined-group-count",
+    "strength": "helpful",
+    "reason": "按先分到组、再分到人的过程复述分物经过，每讲一步就说清这一次得到的是每组数还是每人数。"
+  },
+  {
+    "prerequisite": "english.price-versus-count-read-shop-card",
+    "unlocks": "math.decimal-place-alignment",
+    "strength": "helpful",
+    "reason": "从英文价签上区分件数和单价，只把表示钱数的数字写进竖式。再按元和角对齐，求一件文具和另一样文具的价差。"
+  },
+  {
+    "prerequisite": "english.pep-three-lower-distinct-price-label",
+    "unlocks": "math.decimal-comparison-first-differing-place",
+    "strength": "helpful",
+    "reason": "比较英文水果摊上同一规格的两种水果时，先分清水果个数与标价，再把两张价签上的元数换成角数比较。"
+  },
+  {
+    "prerequisite": "math.pep3b-pivot",
+    "unlocks": "math.rotate-on-grid-center-direction-quarter-turn",
+    "strength": "helpful",
+    "reason": "看清哪个点固定不动后，再跟踪指针尖先后指向的数字，才能说清绕哪个中心向哪边转。"
+  },
+  {
+    "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+    "unlocks": "math.fraction-sum-mixed-decimal-choose-exact-notation",
+    "strength": "helpful",
+    "reason": "复述测量结果时，要保留“大约”这类词。把 1/3 米记为约 0.33 米时，若删去“约”，就会把近似值说成精确值。"
+  },
+  {
+    "prerequisite": "physics.celsius-zero-crossing",
+    "unlocks": "math.read-quadratic-sign-through-two-crossings",
+    "strength": "helpful",
+    "reason": "读一段温度随时间变化的抛物线图时，先找温度等于 0 ℃ 的时刻。判断哪段时间高于 0 ℃，要看曲线在横轴哪一侧，并排除交点。"
+  },
+  {
+    "prerequisite": "english.report-choices-with-the-right-group-and-count",
+    "unlocks": "math.data-missing-excluded-valid-denominator",
+    "strength": "helpful",
+    "reason": "按英文记录报告人数时，要说清是哪一组、哪些人有记录。只有对应记录的数量才能用作计算该组平均数的分母。"
+  },
+  {
+    "prerequisite": "math.bnu-three-lower-crowd-sample",
+    "unlocks": "math.estimate-large-count-by-representative-units",
+    "strength": "helpful",
+    "reason": "把大图分成大小相同的小块去估人数，和先称固定粒数的米再估一整袋一样，所选的小组都要能代表其余各组。"
+  },
+  {
+    "prerequisite": "chinese.use-at-least-and-about-to-keep-two-different-number-claims-separate",
+    "unlocks": "math.estimate-large-count-by-representative-units",
+    "strength": "helpful",
+    "reason": "用一小组的测量值推算总量，说明结果时要用“大约”。只有能保证总量不低于某个数时，才适合说“至少”。"
+  },
+  {
+    "prerequisite": "math.random-likelihood-equal-items-count-not-promised",
+    "unlocks": "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules",
+    "strength": "helpful",
+    "reason": "先在总数相同的两盒里比较绿球个数。换成先选盒的玩法后，确认哪些结果机会相同，才能判断数量比较是否还适用。"
+  },
+  {
+    "prerequisite": "civics.apply-fairness-and-trust-to-a-shared-decision",
+    "unlocks": "math.derive-weighted-category-selection-from-two-distinct-random-stage-rules",
+    "strength": "helpful",
+    "reason": "用抽球决定谁先发言时，先把规则说明白。比较先选单色盒与混合摸球两种玩法，判断哪一种给双方同样的机会。"
+  }
+]

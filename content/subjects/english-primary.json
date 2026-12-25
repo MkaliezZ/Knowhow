@@ -291657,6 +291657,72 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.fltrp4-track-numbered-speakers-across-lines",
+      "title": "按英文短剧角色名后的编号找全同一角色的台词",
+      "subject": "英语",
+      "grade": 4,
+      "band": "小学",
+      "unit": "Plays",
+      "section": "语言技能 · 阅读短剧",
+      "goal": "同类角色用同一个英文名称时，把名称和编号合起来看。即使发言顺序改变，也能找出属于同一角色的几句话。",
+      "explanation": "剧本里的 Bird 2 是二号小鸟。它可以最先开口，也可以隔几句再说话。每次都找完整的 Bird 2 标记，再读后面的台词。",
+      "source": "en-comp-2025",
+      "aliases": [
+        "角色编号",
+        "编号台词"
+      ],
+      "editions": [
+        {
+          "name": "外研版小学英语（三年级起点·新教材）",
+          "volume": "四年级下册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "Plays",
+          "chapter": "Plays · Act it out · 按角色编号归还台词",
+          "location": "印刷第 76 页（国家平台第 81 图）。第二场用 Monkey 后的不同数字标明说话者，另有单独标名的小猴。选练将角色换为小猫和小鸟，改变说话顺序。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/81.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.fltrp4-track-numbered-speakers-across-lines.basic",
+            "english.fltrp4-track-numbered-speakers-across-lines.transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english.fltrp4-switch-between-all-and-solo-lines",
+      "title": "在英文短剧中分清 All 齐说的台词和个人台词",
+      "subject": "英语",
+      "grade": 4,
+      "band": "小学",
+      "unit": "Plays",
+      "section": "语言技能 · 阅读短剧",
+      "goal": "根据每句前的角色标记，在单人发言和全体齐说之间切换。下一句只标一个名字时，其他人要停下来听。",
+      "explanation": "剧本把 All 写在说话人的位置，表示本场全体角色一起说这一句。下一句前若换成 Ben，就只有 Ben 继续说。排练时可以先圈出自己的名字，再圈出 All。",
+      "source": "en-comp-2025",
+      "aliases": [
+        "All 齐说",
+        "集体台词"
+      ],
+      "editions": [
+        {
+          "name": "外研版小学英语（三年级起点·新教材）",
+          "volume": "四年级下册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "Plays",
+          "chapter": "Plays · Act it out · 从个人发言切换到齐说再换回个人",
+          "location": "印刷第 81 页（国家平台第 86 图）。第四场在一位角色发言后标出 All 的共同回应，随后又换成单独的角色。选练用新的校园对话练习切换。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e7cf1b69-fa7b-19c5-6201-623f10c364b8.t/zh-CN/1772113323840/transcode/image/86.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e7cf1b69-fa7b-19c5-6201-623f10c364b8&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.fltrp4-switch-between-all-and-solo-lines.basic",
+            "english.fltrp4-switch-between-all-and-solo-lines.transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -312929,6 +312995,36 @@
       "unlocks": "english.beijing-six-lower-date-the-action-when-the-past-form-looks-the-same",
       "strength": "helpful",
       "reason": "借时间词把一贯动作和已经发生的事分开。"
+    },
+    {
+      "prerequisite": "english.number-label-or-quantity-in-context",
+      "unlocks": "english.fltrp4-track-numbered-speakers-across-lines",
+      "strength": "helpful",
+      "reason": "先认出数字可以给对象编号，再把剧本中相同的角色名和编号合起来，逐句找出同一个说话人。"
+    },
+    {
+      "prerequisite": "chinese.attribute-proposals-and-replies-to-the-characters-who-say-them-in-a-scene",
+      "unlocks": "english.fltrp4-track-numbered-speakers-across-lines",
+      "strength": "helpful",
+      "reason": "在中文对话里逐句标明说话人，再读英文短剧，遇到同名角色时用编号核对台词归属。"
+    },
+    {
+      "prerequisite": "english.distinguish-dialogue-story-and-notice-purpose",
+      "unlocks": "english.fltrp4-switch-between-all-and-solo-lines",
+      "strength": "helpful",
+      "reason": "先从对话格式认出说话人标记的位置，再判断标记换成 All 时有哪些演员需要一起开口。"
+    },
+    {
+      "prerequisite": "chinese.plan-a-school-reading-performance-with-stage-cues",
+      "unlocks": "english.fltrp4-switch-between-all-and-solo-lines",
+      "strength": "helpful",
+      "reason": "为中文朗诵标清领读和齐读的位置，再根据英文短剧里的名字和 All 安排每次开口与停顿。"
+    },
+    {
+      "prerequisite": "chinese.rehearsal-changes-mind",
+      "unlocks": "english.read-an-english-story-goal-attempt-and-continuation",
+      "strength": "helpful",
+      "reason": "先比较排练前后人物想法的变化，再从英文故事中找出表演规则的改变，解释角色为什么改变打算。"
     }
   ],
   "questions": [
@@ -508783,15 +508879,15 @@
     {
       "id": "english.read-short-play-speaker-stage-directions-and-cue.fltrp4-lower-p076-basic",
       "topic": "english.read-short-play-speaker-stage-directions-and-cue",
-      "prompt": "“Seller: I have hats to sell. (The seller rests under a tree.)” What does the action note show?",
-      "hint": "读括号内的动作提示，分清人物说的和实际发生的事情。",
-      "feedback": "括号中的舞台动作说明歇息，台词说明打算卖帽子。",
+      "prompt": "读小剧本。Ben 说 “I have a hat.” 接着写着 (Ben sits under a tree.) 说完这句，Ben 要做什么？",
+      "hint": "找括号里表示动作的词。",
+      "feedback": "括号里的 sits 表示坐下，under a tree 说明地点在树下。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The seller sells a tree.",
-        "The seller rests under a tree.",
-        "The seller tells the tree a price."
+        "把帽子挂在树上",
+        "坐到树下",
+        "站在树旁唱歌"
       ],
       "correct": 1,
       "textbook_only": true
@@ -508799,15 +508895,15 @@
     {
       "id": "english.read-short-play-speaker-stage-directions-and-cue.fltrp4-lower-p076-transfer",
       "topic": "english.read-short-play-speaker-stage-directions-and-cue",
-      "prompt": "“(The people sleep. The animals pick up the caps.)” A pupil wants to act the animals as sleeping. What should the director change?",
-      "hint": "读括号内的动作提示，分清人物说的和实际发生的事情。",
-      "feedback": "把两组角色与舞台动作按顺序对应起来。",
+      "prompt": "排练时，两个同学都躺下了。再看提示 (Tom sleeps. Lily picks up the hat.) 谁要改动作？",
+      "hint": "分两句看，谁在 sleeps 前，谁在 picks up 前？",
+      "feedback": "Tom 继续睡。Lily 后面是 picks up the hat，捡帽子的是她。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Have everyone sleep and leave out the caps.",
-        "Have the people sleep and the animals pick up the caps.",
-        "Have the animals sell caps before anyone moves."
+        "Tom 要起来捡帽子",
+        "Lily 要起来捡帽子",
+        "两人都要起来捡帽子"
       ],
       "correct": 1,
       "textbook_only": true
@@ -508815,45 +508911,45 @@
     {
       "id": "english.compare-two-attempts-in-an-english-fable.fltrp4-lower-p077-basic",
       "topic": "english.compare-two-attempts-in-an-english-fable",
-      "prompt": "“The visitor waves. The animals wave too.” What pattern does the scene show?",
-      "hint": "跟踪谁在模仿谁，以及第二次尝试怎样改变结果。",
-      "feedback": "too 提示两个角色接连做同一动作。",
+      "prompt": "读两句动作提示。Sam jumps. The monkeys jump too. 谁跟着谁做了同样的动作？",
+      "hint": "找出两句话中相同的动作。",
+      "feedback": "Sam 先跳，猴子也跳。too 表示它们也做了同样的动作。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The visitor copies what the animals say.",
-        "The animals copy the visitor’s movement.",
-        "The animals cannot see the visitor."
+        "Sam 跟着猴子跳",
+        "猴子跟着 Sam 跳",
+        "猴子跟着 Sam 坐下"
       ],
       "correct": 1
     },
     {
       "id": "english.compare-two-attempts-in-an-english-fable.fltrp4-lower-p077-transfer",
       "topic": "english.compare-two-attempts-in-an-english-fable",
-      "prompt": "A traveller sees animals copy every move. The animals hold his cloths. Which next action is most likely to make them let go in this play?",
-      "hint": "跟踪谁在模仿谁，以及第二次尝试怎样改变结果。",
-      "feedback": "用已经观察到的模仿规律可以解释主人公的新尝试。",
+      "prompt": "小猫总学米娅的动作。Mia sits. The cats sit too. 现在它们各拿着一个球。米娅想让小猫把球放进盒子，自己先做什么？",
+      "hint": "如果小猫照着做，球最后会在哪儿？",
+      "feedback": "小猫会模仿米娅。in the box 表示放进盒子里，先这样做才能让小猫跟着放。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Drop his own cloth where they can see him do it.",
-        "Tell them which cloth is the tallest.",
-        "Walk away with both hands hidden."
+        "Mia puts her ball in the box.",
+        "Mia puts her ball on the chair.",
+        "Mia holds her ball up."
       ],
       "correct": 0
     },
     {
       "id": "english.read-short-play-speaker-stage-directions-and-cue.fltrp4-lower-p078-basic",
       "topic": "english.read-short-play-speaker-stage-directions-and-cue",
-      "prompt": "“(To herself) I can’t play it. (To the judge) I can play it well.” Which line can the judge hear?",
-      "hint": "按听众是否在场，区分人物公开宣称和私下话语。",
-      "feedback": "to the judge 指向公开话轮，独语让观众知道另一个信息。",
+      "prompt": "读小剧本。Emma (to herself) “I can’t sing.” Emma (to Dad) “I can sing.” Emma 对爸爸说了哪一句？",
+      "hint": "先找到表示对爸爸说的提示。",
+      "feedback": "to herself 是自言自语。to Dad 后面的 I can sing. 才是她对爸爸说的话。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The judge said nothing.",
-        "I can’t play it.",
-        "I can play it well."
+        "I can’t sing.",
+        "Dad can sing.",
+        "I can sing."
       ],
       "correct": 2,
       "textbook_only": true
@@ -508861,15 +508957,15 @@
     {
       "id": "english.read-short-play-speaker-stage-directions-and-cue.fltrp4-lower-p078-transfer",
       "topic": "english.read-short-play-speaker-stage-directions-and-cue",
-      "prompt": "The audience heard “I cannot play this tune” during a monologue. The king arrives after it ends and hears “I am ready.” Who has the evidence to see the conflict?",
-      "hint": "按听众是否在场，区分人物公开宣称和私下话语。",
-      "feedback": "把角色的入场时点和听到的话逐项核对。",
+      "prompt": "观众从开场就在。Leo 独自说 “I can’t swim.” 老师进来后，他对老师说 “I can swim.” 谁听出了前后两句不一样？",
+      "hint": "老师是在哪一句之后进来的？",
+      "feedback": "观众先听见 can’t，后来又听见 can。老师进来时第一句已经说完了。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "The king has both clues; the audience heard only the second line.",
-        "The audience has both clues; the king heard only the second line.",
-        "Neither can hear any speech in a play."
+        "只有老师，老师听见了两句",
+        "观众听见两句，老师只听见后一句",
+        "观众和老师都只听见前一句"
       ],
       "correct": 1,
       "textbook_only": true
@@ -508877,45 +508973,45 @@
     {
       "id": "english.read-an-english-story-goal-attempt-and-continuation.fltrp4-lower-p079-basic",
       "topic": "english.read-an-english-story-goal-attempt-and-continuation",
-      "prompt": "“Everyone plays together one day. The next day, each player plays alone.” Which task changes?",
-      "hint": "比较前后表演规则，找出此前被掩盖的关键信息。",
-      "feedback": "alone 意味着不能再借集体声音掩盖某个人的表现。",
+      "prompt": "排练卡上写着 “Today we sing together. Tomorrow we sing one by one.” 明天要怎样唱？",
+      "hint": "比较 together 和 one by one。",
+      "feedback": "今天 together 是一起唱。明天 one by one 是一个接一个轮流唱。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "The players no longer use an instrument.",
-        "The audience writes the music.",
-        "The players must each be heard on their own."
+        "大家一起唱",
+        "全班只听一个人唱",
+        "大家一个接一个唱"
       ],
       "correct": 2
     },
     {
       "id": "english.read-an-english-story-goal-attempt-and-continuation.fltrp4-lower-p079-transfer",
       "topic": "english.read-an-english-story-goal-attempt-and-continuation",
-      "prompt": "In the first scene one player only moves as the others make sound. In the next he packs when told to play alone. Which explanation connects the scenes?",
-      "hint": "比较前后表演规则，找出此前被掩盖的关键信息。",
-      "feedback": "新规则使原来群体表演中隐藏的情况更容易被发现。",
+      "prompt": "合唱时，安只动嘴。她私下说 “I can’t sing this song.” 老师宣布 “Now sing one by one.” 安为什么着急了？",
+      "hint": "把安说的困难和新的演唱方式连起来。",
+      "feedback": "安说自己不会唱这首歌。one by one 要每个人轮流唱，轮到她时就没有别人和她一起唱了。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Packing means the king asked to see his clothes.",
-        "A solo would reveal that he did not play before.",
-        "Moving with other players proves he is the most skilled."
+        "她想一直和大家一起跳舞",
+        "轮到她时，大家会听出她不会唱这首歌",
+        "她以为大家要一起唱得更快"
       ],
       "correct": 1
     },
     {
       "id": "english.read-short-play-speaker-stage-directions-and-cue.fltrp4-lower-p080-basic",
       "topic": "english.read-short-play-speaker-stage-directions-and-cue",
-      "prompt": "“Mayor: Bring me a new coat. Tailor: I can make a special one.” Who gives the instruction?",
-      "hint": "将下命令、承诺作品和附带条件分别归到对应角色。",
-      "feedback": "Bring me 是市长说出的要求；裁缝接着给出承诺。",
+      "prompt": "商店短剧中，Amy 说 “Please make me a red hat.” Ben 说 “OK. I can make one.” 谁提出了什么要求？",
+      "hint": "找出带 Please 的那句，再看是谁说的。",
+      "feedback": "Amy 说的是 a red hat，想请 Ben 做红帽子。Ben 说 I can make one. 是答应她。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "the tailor",
-        "the audience",
-        "the mayor"
+        "Ben 请 Amy 做一顶红帽子",
+        "Amy 请 Ben 做一件红外套",
+        "Amy 请 Ben 做一顶红帽子"
       ],
       "correct": 2,
       "textbook_only": true
@@ -508923,15 +509019,15 @@
     {
       "id": "english.read-short-play-speaker-stage-directions-and-cue.fltrp4-lower-p080-transfer",
       "topic": "english.read-short-play-speaker-stage-directions-and-cue",
-      "prompt": "“A coat only brave people can see,” says a seller. What does the seller’s claim pressure the buyer to say?",
-      "hint": "将下命令、承诺作品和附带条件分别归到对应角色。",
-      "feedback": "附带条件暗示不敢承认没看见，台词的作用与验证事实不同。",
+      "prompt": "店主说 “Only clever children can see this star.” 乐乐什么也没看见，却很想让大家觉得他聪明。他最可能怎么说？",
+      "hint": "店主说什么样的孩子才能看见星星？",
+      "feedback": "店主把看见星星和聪明联系起来。乐乐想让别人觉得他聪明，就可能假装看见了。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "The buyer may feel pushed to say they can see the coat.",
-        "The buyer will always buy another coat later.",
-        "The buyer must describe its exact weight."
+        "I can see it!",
+        "I can’t see it.",
+        "Where is the star? I can’t find it."
       ],
       "correct": 0,
       "textbook_only": true
@@ -508939,15 +509035,15 @@
     {
       "id": "english.read-short-play-speaker-stage-directions-and-cue.fltrp4-lower-p081-basic",
       "topic": "english.read-short-play-speaker-stage-directions-and-cue",
-      "prompt": "“(Quietly) I cannot see a coat. (Loudly) It looks lovely.” Which line describes what the speaker sees?",
-      "hint": "按角色私语和现场可见证据复核公开出声的话。",
-      "feedback": "独语交代其所见，公开称赞不一定真实。",
+      "prompt": "看短剧提示。Mia (to herself) “I can’t see the flowers.” Mia (loudly) “What nice flowers!” 哪句说出了她实际看到的情况？",
+      "hint": "区分自言自语和大声说的话。",
+      "feedback": "Mia 私下说自己看不到花。她大声夸花漂亮，是另一句话。",
       "transfer": false,
       "type": "choice",
       "options": [
-        "I cannot see a coat.",
-        "It looks lovely.",
-        "Everyone sees a coat."
+        "I can’t see the flowers.",
+        "What nice flowers!",
+        "I can see two flowers."
       ],
       "correct": 0,
       "textbook_only": true
@@ -508955,15 +509051,15 @@
     {
       "id": "english.read-short-play-speaker-stage-directions-and-cue.fltrp4-lower-p081-transfer",
       "topic": "english.read-short-play-speaker-stage-directions-and-cue",
-      "prompt": "The crowd repeats a compliment. A child reports the visible fact and gives a reason for disagreeing. Which staging keeps that difference clear?",
-      "hint": "按角色私语和现场可见证据复核公开出声的话。",
-      "feedback": "保留集体赞同和一人核对所见之间的前后差异。",
+      "prompt": "台上的盒子是空的。大家齐声说 “What a nice toy!” 轮到小雨说出亲眼看到的情况。她该接哪句？",
+      "hint": "想一想空盒子里有没有玩具。",
+      "feedback": "大家在夸玩具，可盒子是空的。no toy 说明里面没有玩具，符合小雨看到的情况。",
       "transfer": true,
       "type": "choice",
       "options": [
-        "Have every character say exactly the same thing at once.",
-        "Remove the moment when the child speaks.",
-        "Let the crowd repeat the praise, then let one child state what can be seen."
+        "I like the toy, too.",
+        "The toy is red.",
+        "There is no toy in the box."
       ],
       "correct": 2,
       "textbook_only": true
@@ -654670,6 +654766,66 @@
       "correct": 2,
       "hint": "两个动作都要用过去式，但只有一个要换拼写。",
       "feedback": "put 拼写不变，take 要改成 took。"
+    },
+    {
+      "id": "english.fltrp4-track-numbered-speakers-across-lines.basic",
+      "topic": "english.fltrp4-track-numbered-speakers-across-lines",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "读角色卡。Cat 2 说 “I see a fish.” Cat 1 说 “I see a ball.” 你演 Cat 1，轮到你说哪一句？",
+      "options": [
+        "I see a fish.",
+        "I see a ball.",
+        "I see a cat."
+      ],
+      "correct": 1,
+      "hint": "先找 Cat 后面的数字，再找它后面的话。",
+      "feedback": "Cat 1 是第二个开口的角色。它看见的是球，所以读 I see a ball."
+    },
+    {
+      "id": "english.fltrp4-track-numbered-speakers-across-lines.transfer",
+      "topic": "english.fltrp4-track-numbered-speakers-across-lines",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "短剧有三句台词。① Bird 2 “Hello!” ② Bird 1 “Come here!” ③ Bird 2 “Look at my nest!” 演 Bird 2 的小雨要读哪几句？",
+      "options": [
+        "第①和第②句",
+        "只读第②句",
+        "第①和第③句"
+      ],
+      "correct": 2,
+      "hint": "句子前的序号和 Bird 后的编号各表示什么？",
+      "feedback": "第①和第③句都标着 Bird 2，虽然中间换了说话人，这两句都由小雨读。"
+    },
+    {
+      "id": "english.fltrp4-switch-between-all-and-solo-lines.basic",
+      "topic": "english.fltrp4-switch-between-all-and-solo-lines",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "台上只有 Amy 和 Ben。剧本上写着 Amy “One, two, three!” All “Go!” 哪些人要说 Go？",
+      "options": [
+        "Amy 和 Ben 一起说",
+        "只有 Amy 说",
+        "只有 Ben 说"
+      ],
+      "correct": 0,
+      "hint": "看 Go 前面写的是人名还是 All。",
+      "feedback": "All 在说话人的位置，这一场的两个人都要说 Go，刚才数数的 Amy 也参加。"
+    },
+    {
+      "id": "english.fltrp4-switch-between-all-and-solo-lines.transfer",
+      "topic": "english.fltrp4-switch-between-all-and-solo-lines",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "台上只有 Mia 和 Tom。剧本是 Mia “A red kite!” All “Wow!” Tom “Let’s play!” 你演 Mia，怎样读才对？",
+      "options": [
+        "三句都和 Tom 一起读",
+        "先独自读第一句，和 Tom 齐说第二句，第三句听 Tom 读",
+        "只读第一句，后两句都听 Tom 读"
+      ],
+      "correct": 1,
+      "hint": "逐句看看说话人的标记有没有变。",
+      "feedback": "Mia 先独自说。All 表示两人齐说 Wow! 接下来标的是 Tom，Mia 要停下来听。"
     }
   ]
 }
