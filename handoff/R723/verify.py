@@ -34,13 +34,16 @@ def safe(text):
     return "'" + text if text.lstrip().startswith(('=', '+', '@', '-')) else text
 
 
-def verify(pack=PACK, grades=None):
+def verify(pack=PACK, grades=None, *, root=HERE, revision='R723', bridges=0, references=485,
+           direct=5987, extra_check=None):
+    groups = 7676 + bridges
+    questions = 6389 + bridges * 2
     with ZipFile(pack) as z:
         raw = z.read('state.json')
         state = json.loads(raw)
-        check(state['revision'] == 'R723', 'Edition')
-        if (HERE / 'state.json').is_file():
-            check(raw == (HERE / 'state.json').read_bytes(), 'Manifest differs from checkout')
+        check(state['revision'] == revision, 'Edition')
+        if (root / 'state.json').is_file():
+            check(raw == (root / 'state.json').read_bytes(), 'Manifest differs from checkout')
         expected = state['sha256']
         check(len(z.namelist()) == len(expected) + 1 and set(z.namelist()) == set(expected) | {'state.json'},
               'Missing or duplicate archive member')
@@ -49,16 +52,16 @@ def verify(pack=PACK, grades=None):
         html = z.read('student/练习.html').decode()
         data = json.loads(html.split('<script id="data" type="application/json">', 1)[1].split('</script>', 1)[0])
         exercises = data['questions']
-        cards = unique([[r['id'], r] for r in data['rows']], 7676)
-        pages = unique(rows(z, 'teacher/分册选练'), 7676)
-        tasks = unique(rows(z, 'student/题目'), 6389)
-        answers = unique(rows(z, 'teacher/答案'), 6389)
-        evidence = unique(rows(z, 'teacher/逐题课标'), 6389)
-        refs = unique(rows(z, 'teacher/课标查阅'), 485)
-        notes = unique(rows(z, 'teacher/课堂提示'), 111)
+        cards = unique([[r['id'], r] for r in data['rows']], groups)
+        pages = unique(rows(z, 'teacher/分册选练'), groups)
+        tasks = unique(rows(z, 'student/题目'), questions)
+        answers = unique(rows(z, 'teacher/答案'), questions)
+        evidence = unique(rows(z, 'teacher/逐题课标'), questions)
+        refs = unique(rows(z, 'teacher/课标查阅'), references)
+        notes = unique(rows(z, 'teacher/课堂提示'), 111 + bridges)
         check(pages.keys() == cards.keys(), 'Group codes')
         check(answers.keys() == tasks.keys() == evidence.keys() == exercises.keys(), 'Exercise codes')
-        check(len({r[1] for r in tasks.values()}) == 6389, 'Question IDs')
+        check(len({r[1] for r in tasks.values()}) == questions, 'Question IDs')
         media = set()
         for code, row in tasks.items():
             q, a = exercises[code], answers[code]
@@ -99,6 +102,10 @@ def verify(pack=PACK, grades=None):
                 check(refs[p[19]][1:3] == [p[3], p[20]], group)
             else:
                 check(p[18] == '无义教条目' and int(p[14]) >= 10, group)
+            if p[1] == '适龄练习':
+                check(all(tasks[q][1].startswith(revision + '-') for q in pair)
+                      and p[18] == '课堂参考' and p[19] and not p[10] and p[15] == '否', group)
+                continue
             if p[1] == '课堂延伸':
                 check(all(tasks[q][1].startswith('R723-') for q in pair) and p[18] == '课堂参考', group)
                 continue
@@ -113,17 +120,20 @@ def verify(pack=PACK, grades=None):
                 check(len(pair) == 2 and common and p[10], group)
         check(used == tasks.keys(), 'Unreferenced exercises')
         check(early == {'数学': 283, '英语': 7289}, early)
-        check(labels == {'同条登记': 5987, '按知识点查阅': 1553, '无义教条目': 32}, labels)
+        check(labels == Counter({'同条登记': direct, '按知识点查阅': 7540 - direct, '无义教条目': 32}), labels)
         check(Counter(p[1] for p in pages.values()) ==
-              {'本批核对': 89, '提前选练': 7565, '课堂延伸': 22}, 'Group types')
-        check(sum(not p[10] for p in pages.values()) == 1 and not pages['E0087'][10], 'Original extension')
+              Counter({'本批核对': 89, '提前选练': 7565, '课堂延伸': 22, '适龄练习': bridges}), 'Group types')
+        check(sum(not p[10] for p in pages.values()) == 1 + bridges and not pages['E0087'][10], 'Original extension')
+        if extra_check:
+            extra_check(z, pages, tasks, refs)
     if grades:
         with ZipFile(grades) as z:
             ids = [r[0] for name in z.namelist() if name.endswith(('/答案.csv', '/分册补充答案.csv'))
                    for r in rows(z, name[:-4])]
             check(len(ids) == len(set(ids)) == 24321, 'Grade question IDs')
             check(len({r[1] for r in tasks.values()} & set(ids)) == 448, 'Shared questions')
-    print('R723 OK · 7,676 groups · 6,345 diagnostic questions · 44 classroom tasks · 195 recordings')
+    print(f'{revision} OK · {groups:,} groups · 6,345 diagnostic questions · '
+          f'{questions-6345} classroom tasks · 195 recordings')
 
 
 if __name__ == '__main__':

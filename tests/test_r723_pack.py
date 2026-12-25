@@ -47,6 +47,7 @@ class Pack(unittest.TestCase):
         self.assertEqual(len(prompts), 26)
 
     def test_answers_and_media_from_bank(self):
+        history = read('question-history.json')
         with ZipFile(VERIFY['PACK']) as z:
             tasks = {r[1]: r for r in ROWS(z, 'student/题目') if not r[1].startswith('R723-')}
             answers = {r[1]: r for r in ROWS(z, 'teacher/答案')}
@@ -57,6 +58,11 @@ class Pack(unittest.TestCase):
                     key = q['id']
                     if key not in tasks:
                         continue
+                    if key.startswith('english.rewrite-interview-as-third-person-profile.fltrp54-g6-upper-school-days-'):
+                        # R724 clarified the speaker and time frame. Check the text that shipped.
+                        old = history[key][0]
+                        self.assertEqual(q, dict(old, prompt=q['prompt'], hint=q['hint']))
+                        q = old
                     seen.add(key)
                     row = tasks[key]
                     self.assertEqual(row[7], safe(q['prompt']), key)

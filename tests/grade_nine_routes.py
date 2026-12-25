@@ -36,10 +36,16 @@ def review_paths(eligible, same, cross):
     return paths
 
 
+def early_evidence():
+    """These question/section combinations explain earlier placements only."""
+    return {(qid, section) for section, ids in read('practice/early-question-sections.json').items()
+            for qid in ids}
+
+
 def evidence(questions, topics, *, senior=False):
     result = {}
     # Keep earlier-grade and explicitly supplementary pairs out of the main route.
-    supplements = set()
+    supplements = set() if senior else early_evidence()
     if not senior:
         for item in read('practice/volume-pairs.json'):
             if item['topic'] in topics and (item.get('supplement_only')

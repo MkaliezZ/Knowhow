@@ -12,7 +12,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 from export_core_practice import KEY, SHEET, figure_svg, question_rows, table
 from grade_stage import stage_guide
 from page_reference import has_page, page_numbers
-from grade_nine_routes import CONTENT, HEADER, SOURCES, collect, read
+from grade_nine_routes import CONTENT, HEADER, SOURCES, collect, early_evidence, read
 
 
 def entry(name):
@@ -60,14 +60,14 @@ def source_type(entry):
     return '教材'
 
 
-def standard_rows(questions, routes):
+def standard_rows(questions, routes, *, exclude=()):
     """Index the exact outcome rows that name both the question and its topic."""
     evidence = defaultdict(set)
     for subject, (file, source) in SOURCES.items():
         for index, outcome in enumerate(read(f'standards/{file}.json')[source]):
             listed = set(outcome['topics'])
             for qid in outcome['questions']:
-                if qid not in questions:
+                if qid not in questions or (qid, outcome['section']) in exclude:
                     continue
                 key = questions[qid]['topic']
                 if key in listed and routes[key][0] == subject:
@@ -230,7 +230,7 @@ def materials(groups, page_pairs=None, volume_pairs=None):
     reviewed = read('practice/grade-page-pairs.json') if page_pairs is not None else {}
     if not reviewed.keys() <= routes.keys():
         raise ValueError('Reviewed pair outside grade routes')
-    evidence = standard_rows(questions, routes) if page_pairs is not None else None
+    evidence = standard_rows(questions, routes, exclude=early_evidence()) if page_pairs is not None else None
     excluded = {q for item in supplement if item.get('supplement_only') for q in item['diagnostic_questions']}
     for key, topic in placements.items():
         grade = topic['grade']

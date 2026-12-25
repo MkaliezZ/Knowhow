@@ -4882,5 +4882,39 @@
       "feedback": "neither … nor … 后紧邻谓语的是单数 teacher，both … and … 连接两人或两组时通常用复数。",
       "transfer": true
     }
+  ],
+  "english.rewrite-interview-as-third-person-profile.fltrp54-g6-upper-school-days-basic": [
+    {
+      "id": "english.rewrite-interview-as-third-person-profile.fltrp54-g6-upper-school-days-basic",
+      "topic": "english.rewrite-interview-as-third-person-profile",
+      "prompt": "某受访者说 I used to make a class newspaper with my friends. 报道应怎样转述？",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "Her readers all made a newspaper last week.",
+        "There is a newspaper in every classroom.",
+        "She says she used to make a class newspaper with friends."
+      ],
+      "correct": 2,
+      "hint": "先找与问题直接有关的一项线索，再回材料或整句核对。",
+      "feedback": "引用访谈时把第一人称换成对应的人物，保留原记录给出的频率和条件。"
+    }
+  ],
+  "english.rewrite-interview-as-third-person-profile.fltrp54-g6-upper-school-days-transfer": [
+    {
+      "id": "english.rewrite-interview-as-third-person-profile.fltrp54-g6-upper-school-days-transfer",
+      "topic": "english.rewrite-interview-as-third-person-profile",
+      "prompt": "采访笔记写 School club: drawing，frequency: once a month。怎样改成简短人称一致的介绍？",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "He says I met the club every day.",
+        "Everybody drew pictures after school.",
+        "He says his drawing club used to meet once a month."
+      ],
+      "correct": 2,
+      "hint": "先找与问题直接有关的一项线索，再回材料或整句核对。",
+      "feedback": "引用访谈时把第一人称换成对应的人物，保留原记录给出的频率和条件。"
+    }
   ]
 }

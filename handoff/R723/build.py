@@ -17,7 +17,6 @@ from grade_nine_routes import CONTENT, SOURCES
 from grade_stage import edition_note, english_use, reference_level
 from page_reference import page_numbers
 
-PACK = HERE / 'Knowhow-R723-handoff.zip'
 PREFIX = {'数学': 'M', '英语': 'E'}
 
 
@@ -113,7 +112,9 @@ def alignment(subject, grade, section):
     return 2, '跨学段查阅', '仅取本册涉及的步骤，不按另一学段考查全题。'
 
 
-def build():
+def build(*, output=HERE, revision='R723', baseline='d9e85f377c616efcb9a78a84236a7cefb3c7fffe',
+          supplement=None):
+    pack = output / f'Knowhow-{revision}-handoff.zip'
     topics, book, bank, ordinary, links = collect()
     selection = list(select(topics, book))
     ids = {q for _, _, page, _ in selection for q in page['diagnostic_questions']}
@@ -248,6 +249,8 @@ def build():
                               accepted=[task['answer']], hint='请说说自己的依据。', feedback=task['explanation']))
         code = add_row(k, page['grade'], page, '课堂延伸', tasks, r)
         notes.append([code, lesson['note'], '简答题可接受有依据的等义回答。'])
+    if supplement:
+        supplement(topics, pages, notes, files, add_row)
     for ref in sorted(used_refs):
         refs.append([ref, *reference[ref]])
     for name, data in [('student/题目', materials), ('teacher/答案', keys), ('teacher/分册选练', pages),
@@ -257,23 +260,23 @@ def build():
     data = json.dumps(dict(rows=cards, questions=exercises), ensure_ascii=False, separators=(',', ':'))
     layout = (HERE / 'worksheet.html.in').read_text(encoding='utf-8')
     valid(layout.count('<!--data-->') == 1, 'Worksheet template')
-    files['student/练习.html'] = layout.replace('<!--data-->', data.replace('<', r'\u003c')).encode()
-    files['使用说明.txt'] = (HERE / '使用说明.txt').read_bytes()
+    files['student/练习.html'] = layout.replace('R723', revision).replace('<!--data-->', data.replace('<', r'\u003c')).encode()
+    files['使用说明.txt'] = (output / '使用说明.txt').read_bytes()
     files['teacher/拓展选练.md'] = (HERE / 'extensions.md').read_bytes()
     counts = dict(groups=len(cards), diagnostics=diagnostic, classroom=len(codes)-diagnostic,
                   audio=sum(p.endswith('.wav') for p in files), figures=sum(p.endswith('.svg') for p in files),
                   references=len(refs)-1, early=early, alignment=totals)
-    manifest = dict(revision='R723', baseline='d9e85f377c616efcb9a78a84236a7cefb3c7fffe', counts=counts,
+    manifest = dict(revision=revision, baseline=baseline, counts=counts,
                     sha256={path: sha256(data).hexdigest() for path, data in sorted(files.items())},
                     archives={p.name: sha256(p.read_bytes()).hexdigest()
-                              for p in sorted(HERE.glob('*.zip')) if p != PACK})
+                              for p in sorted(output.glob('*.zip')) if p != pack})
     files['state.json'] = (json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode()
-    tmp = PACK.with_suffix('.tmp')
+    tmp = pack.with_suffix('.tmp')
     with ZipFile(tmp, 'w') as archive:
         for name, data in sorted(files.items()):
             archive.writestr(entry(name), data)
-    tmp.replace(PACK)
-    (HERE / 'state.json').write_bytes(files['state.json'])
+    tmp.replace(pack)
+    (output / 'state.json').write_bytes(files['state.json'])
     print(counts)
 
 

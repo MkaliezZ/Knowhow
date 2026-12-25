@@ -379215,7 +379215,7 @@
     {
       "id": "english.rewrite-interview-as-third-person-profile.fltrp54-g6-upper-school-days-basic",
       "topic": "english.rewrite-interview-as-third-person-profile",
-      "prompt": "某受访者说 I used to make a class newspaper with my friends. 报道应怎样转述？",
+      "prompt": "女生 Lin 回忆小学生活时说：“I used to make a class newspaper with my friends.” 报道应怎样转述？",
       "transfer": false,
       "type": "choice",
       "options": [
@@ -379224,13 +379224,13 @@
         "She says she used to make a class newspaper with friends."
       ],
       "correct": 2,
-      "hint": "先找与问题直接有关的一项线索，再回材料或整句核对。",
+      "hint": "把 I 换成指代 Lin 的人称代词，检查原句说的是习惯还是某一次活动。",
       "feedback": "引用访谈时把第一人称换成对应的人物，保留原记录给出的频率和条件。"
     },
     {
       "id": "english.rewrite-interview-as-third-person-profile.fltrp54-g6-upper-school-days-transfer",
       "topic": "english.rewrite-interview-as-third-person-profile",
-      "prompt": "采访笔记写 School club: drawing，frequency: once a month。怎样改成简短人称一致的介绍？",
+      "prompt": "一位男生回忆已经结束的小学社团活动。采访笔记写着“School club: drawing. Meetings: once a month.” 怎样用第三人称准确介绍他过去的活动？",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -379239,7 +379239,7 @@
         "He says his drawing club used to meet once a month."
       ],
       "correct": 2,
-      "hint": "先找与问题直接有关的一项线索，再回材料或整句核对。",
+      "hint": "先确定在转述谁的经历，再核对社团名称和活动频率。",
       "feedback": "引用访谈时把第一人称换成对应的人物，保留原记录给出的频率和条件。"
     },
     {

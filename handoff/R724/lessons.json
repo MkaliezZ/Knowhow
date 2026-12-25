@@ -1,0 +1,238 @@
+[
+  {
+    "groups": [
+      "M0045",
+      "M0046"
+    ],
+    "topic": "math.test-a-curve-by-a-vertical-slice",
+    "section": "第四学段 · 数与代数 · 内容要求 3. 函数（1）函数的概念① · 印刷第56页",
+    "note": "八下第107页习题22.2第2题依据曲线判断函数关系。先让学生用纸边竖着扫过自己画的折线，再交换输入与输出。追问同一条水平线穿过两点，能否直接否定纵坐标是横坐标的函数。",
+    "basic": {
+      "prompt": "在方格纸上依次用线段连接（0，1）、（2，5）、（4，1），不再添加其他线段。横坐标从0取到4。直线x＝1和x＝3分别在什么位置与折线相交？整个折线上的y是x的函数吗？请说明。",
+      "answer": "交点依次为（1，3）和（3，3）。y是x的函数。",
+      "explanation": "两处交点各在一段的中点。两段分别覆盖从0到2和从2到4的横坐标，只在公共端点相接。每个允许的x都只对应一个y，不同的x可以同样高。"
+    },
+    "transfer": {
+      "prompt": "地图上用x表示向东的距离、y表示向北的距离，单位都是米。一条小路由两段直路组成，从（0，0）走到（4，4），再转向西北走到（2，8）。只看这条路上的点。若用x确定y，在x＝3处会遇到什么问题？若改用y确定x，情况怎样？请解释。",
+      "answer": "x＝3时，路上有（3，3）和（3，6），所以y不是x的函数。改用y作输入，x是y的函数。",
+      "explanation": "第一段上x与y相等，第二段的中点为（3，6）。沿路向北的距离始终增加，从0到8每条水平线只经过一个路上的点，两段的接头也只算一个点。"
+    }
+  },
+  {
+    "groups": [
+      "M0047",
+      "M0048"
+    ],
+    "topic": "math.compare-mean-squared-deviation-with-unequal-counts",
+    "section": "第四学段 · 统计与概率 · 内容要求 1. 抽样与数据分析（5） · 印刷第74页",
+    "note": "八下第169页先看每个数偏离平均数多少，再把离差的平方取平均。请学生列出数据个数、离差平方和、方差三列，特别观察只看平方和会把哪一组误判为更稳定。",
+    "basic": {
+      "prompt": "甲、乙两台包装机试装糖果。甲装了2袋，质量为8、12克。乙装了5袋，质量为8、9、10、11、12克。每组的方差按各数与该组平均数之差的平方和除以该组袋数计算。哪组记录的质量波动更小？请写出比较过程。",
+      "answer": "两组平均数都是10克。甲的方差为8÷2＝4平方克，乙的方差为10÷5＝2平方克。这批记录中乙的波动更小。",
+      "explanation": "甲的离差平方为4、4，乙的为4、1、0、1、4。乙的平方和较大，但袋数也多，平均到每袋后反而较小。"
+    },
+    "transfer": {
+      "prompt": "甲组跑步用时为7、10、13秒，乙组为8、8、12、12秒。后来发现甲组漏记了两次用时，都是10秒。按每组离差平方和除以本组记录数求方差。补记前、后哪组用时波动更小？为什么补记会改变判断？",
+      "answer": "补记前甲为6平方秒、乙为4平方秒，乙波动更小。补记后甲为3.6平方秒、乙仍为4平方秒，甲波动更小。",
+      "explanation": "两组平均数原来都是10秒。甲组加入两个10后，平均数仍为10，离差平方和仍为18，但要从除以3改成除以5。乙组的离差平方和为16，始终除以4。"
+    }
+  },
+  {
+    "groups": [
+      "M0242"
+    ],
+    "topic": "math.verify-a-quadratic-distance-rule-with-a-later-row",
+    "section": "第四学段 · 数与代数 · 内容要求 3. 函数（3）二次函数① · 印刷第57页",
+    "note": "旧版九上第53页从滑行记录中选取几个时刻确定二次关系。让学生先圈出用来列式的数据，再用另一种颜色标出检验用的记录。复查和误差限是课堂补充，只说明给定时刻的结果。",
+    "basic": {
+      "prompt": "小球沿斜槽滚动。计时开始时和第1、2、3、4秒末的累计路程依次记为0、3、12、27、49厘米。小林根据前三个读数提出公式s＝3t²，t以秒计，s以厘米计。用未参与列式的两个读数检查公式，分别说明是否吻合、相差多少。",
+      "answer": "第3秒末预测27厘米，与记录相同。第4秒末预测48厘米，比记录少1厘米。",
+      "explanation": "列式用过第0、1、2秒的数据，另查第3、4秒。3×3²＝27，3×4²＝48。一次符合不能保证下一次也符合。"
+    },
+    "transfer": {
+      "prompt": "绘图笔沿直线移动。根据开始3秒内的读数，提出累计路程公式s＝2t²＋3t，t以秒计，s以厘米计。另测得第4秒末走了445毫米，第5秒末走了644毫米。验收要求这两个时刻预测值与实测值相差都不超过5毫米。公式通过了吗？请分别给出依据。",
+      "answer": "未通过。第4秒末预测440毫米，比实测少5毫米，符合要求。第5秒末预测650毫米，比实测多6毫米，超出要求。",
+      "explanation": "代入4和5分别得到44厘米与65厘米，换成毫米后再比较。相差恰好5毫米可以接受，但两个时刻都须合格。"
+    }
+  },
+  {
+    "groups": [
+      "M0243"
+    ],
+    "topic": "math.compare-distances-on-a-constructed-perpendicular-bisector",
+    "section": "第四学段 · 图形与几何 · 内容要求 1. 图形的性质（3）三角形⑩ · 印刷第65页",
+    "note": "旧版九上第54页活动2通过作中垂线得到等距关系。请学生把等长的两段用同色描出，再给点到直线的垂线段标上直角。追问什么时候这段垂线段也恰好是那两段等长线段中的一段。",
+    "basic": {
+      "prompt": "舞台前沿是一条直线，线上两盏灯A、B相距8米。先作线段AB的垂直平分线，交前沿于H。在这条垂直平分线上选取机位P，使PH＝3米。机位距两盏灯各多远？距舞台前沿多远？请说明计算依据。",
+      "answer": "PA＝PB＝5米。机位到舞台前沿的距离是3米。",
+      "explanation": "H是AB的中点，AH＝4米。PH垂直于AB，用勾股定理得PA²＝4²＋3²＝25。P在AB的垂直平分线上，PB与PA等长。到前沿的距离取垂线段PH的长度。"
+    },
+    "transfer": {
+      "prompt": "方格地图每格代表1米，横轴表示一条直路。水井A在（1，4），路标M在（9，0）。要在M的正北方选点P，使它到水井的距离等于到直路的距离。北方为纵轴正方向。应作哪两条直线来找P？请算出P的坐标并验算。",
+      "answer": "作过M且垂直于横轴的直线和线段AM的垂直平分线。交点P为（9，10），到水井和直路的距离都是10米。",
+      "explanation": "设P为（9，y），y大于0。M是垂足，PM＝y，所求条件是PA＝PM。由8²＋（y－4）²＝y²，解得y＝10。验算时PA²＝8²＋6²＝100，PM＝10，符合要求。"
+    }
+  },
+  {
+    "groups": [
+      "E7344"
+    ],
+    "topic": "english.inferring-pronoun-reference",
+    "section": "三级 表10 词汇知识 2",
+    "note": "人教九上第 65 页从同类对象中找出所指。先让学生把代词换成名词，再读限定信息。只要求辨认，不要求仿写从句。",
+    "basic": {
+      "prompt": "校乐团的清单写着 “Yun packed a flute and two drums. She put them beside the piano.” them 指什么？哪处数量线索能帮助判断？",
+      "answer": "指 two drums。them 表示复数，a flute 只有一支。",
+      "explanation": "把两种乐器分别代入第二句，只有两面鼓符合代词所提示的数量。"
+    },
+    "transfer": {
+      "prompt": "学校有两支合唱队。看排练记录 “The choir that sings in French practises on Monday. It meets in Room 4. The other choir meets in Room 9.” 请把 It 换成能区别两队的中文名称，并写出这支队伍的教室。",
+      "answer": "用法语演唱的合唱队，在 4 号教室。",
+      "explanation": "It 承接第一句里的合唱队。保留用法语演唱这一限制，才不会把另一支队伍的教室填进来。"
+    }
+  },
+  {
+    "groups": [
+      "E7345",
+      "E7346",
+      "E7347",
+      "E7348",
+      "E7349",
+      "E7350",
+      "E7351"
+    ],
+    "topic": "english.fltrp-eight-lower-distinct-modal-clues",
+    "section": "三级 表11 语法知识 1",
+    "note": "人教九下的公开样本与教材栏目分别保留。先用八年级已有的情态动词复习题区分可能和排除，再看九年级推断有多确定。",
+    "basic": {
+      "prompt": "校广播站只能在 A 室或 B 室录节目。两室都空着，地点还没定。用 might 或 can’t 补 “We ___ record in Room B.” 写出一个理由。",
+      "answer": "might。B 室可用，但还未确定选哪一间。",
+      "explanation": "两个地点都符合条件，现有信息只能支持一种可能。"
+    },
+    "transfer": {
+      "prompt": "校园灯谜赛要求找出唯一的红色信封。甲盒不透明，乙盒是空的，丙盒也不透明。分别用 might 或 can’t 补 “It ___ be in Box B. It ___ be in Box A.” 再说明为什么不能断定信封在甲盒。A、B、C 分别代表甲、乙、丙。",
+      "answer": "依次是 can’t、might。乙盒为空，甲和丙都有可能，尚未排除丙。",
+      "explanation": "空盒这一事实能排除乙盒。看不见甲盒里的东西，只说明尚不能排除甲盒。"
+    }
+  },
+  {
+    "groups": [
+      "E7352",
+      "E7353",
+      "E7354"
+    ],
+    "topic": "english.notice-scan-action-details",
+    "section": "二级 表8 语篇类型 4",
+    "note": "人教九下的艺术阅读涉及写作目的。先借五年级活动通知练习找读者和行动要求，再据此判断新增文字起什么作用。",
+    "basic": {
+      "prompt": "校园美术周海报写 “Print Club Open Day. New members, bring one plain cotton bag. We provide the ink.” 海报请谁自带什么？哪一样由社团提供？",
+      "answer": "新成员自带一个素色棉布袋，社团提供油墨。",
+      "explanation": "New members 点明读者，bring 引出自带物品，We provide 说明主办方准备的材料。"
+    },
+    "transfer": {
+      "prompt": "校刊原稿写 “Our class displayed twelve paper fans in the hall.” 编辑补上 “Visit us on Thursday and vote for one design.” 请写出新增的两项行动，并说明补写后多了什么目的。",
+      "answer": "请读者星期四来参观，并为一款设计投票。补写后增加了邀请读者参与的目的。",
+      "explanation": "原句只交代展出了什么。Visit 和 vote 直接向读者提出行动要求，原有的介绍作用仍保留。"
+    }
+  },
+  {
+    "groups": [
+      "E7355",
+      "E7356",
+      "E7357",
+      "E7358",
+      "E7359",
+      "E7360",
+      "E7361"
+    ],
+    "topic": "english.should-could-advice-and-available-option",
+    "section": "附录 4 第 138 页 · 一（二）5 情态动词",
+    "note": "外研五四制九年级 Unit 6 讨论受阻时怎样求助。先区分直接建议和可选办法，再核对它们是否符合求助者写明的条件。",
+    "basic": {
+      "prompt": "同伴说 “My slides are hard to read.” 你回复 “You should make the words larger. You could also use a darker colour.” 哪项是直接建议？哪项是附加选择？",
+      "answer": "直接建议是把字调大。附加选择是换用更深的颜色。",
+      "explanation": "should 给出较明确的建议，could also 补充另一种可以考虑的办法。"
+    },
+    "transfer": {
+      "prompt": "排练室五点关门。校剧社同学四点四十分才到校，想五点十分排练。请用 should 和 could 各写一句英文，先建议他把排练安排在关门前，再给出一个他能到场的具体开始时间。",
+      "answer": "示例为 You should practise before five. You could start at four forty-five.",
+      "explanation": "第一句回应关门时间，第二句给出可选时刻。第二句选用其他不早于四点四十分且早于五点的时刻也可。"
+    }
+  },
+  {
+    "groups": [
+      "E7362",
+      "E7363"
+    ],
+    "topic": "english.spoken-intonation-and-context-check-or-confirm",
+    "section": "三级 表9 语音知识 1",
+    "note": "外研五四制九年级第 63–64 页的核实活动可先读语调标记。箭头是题面线索，判断时还要看人物已经知道什么。",
+    "basic": {
+      "prompt": "学生没听清社团集合地点，重复道 “By the fountain? ↗” 老师看着地点表说 “By the fountain. ↘” 题中 ↗ 表示升调，↘ 表示降调。两人各在做什么？",
+      "answer": "学生在询问、核实地点。老师在确认地点是喷泉旁。",
+      "explanation": "学生没有听清，老师有地点表。两人用了相同的词，但结合语调和已知信息能判断用意不同。"
+    },
+    "transfer": {
+      "prompt": "校园义卖交接时，阿林不确定值班人，问 “Nora? ↗” 小何核对名单后答 “No, Dora. ↘” 小何是在附和还是纠正？交接单应写谁？请给出一句话中的证据。",
+      "answer": "小何在纠正，交接单应写 Dora。证据是 No, Dora.",
+      "explanation": "升调重复的是待核实的人名。回答中的 No 否定原猜测，随后给出核对后的姓名，不能只凭降调判断是否同意。"
+    }
+  },
+  {
+    "groups": [
+      "E7364",
+      "E7365",
+      "E7366"
+    ],
+    "topic": "english.do-does-question-auxiliary",
+    "section": "附录 4 第 140 页 · 三（一）2（1）一般疑问句",
+    "note": "沪教五四制六上先从五年级学过的 do、does 问句复习如何核实信息。读教材问尾时只追问确认的对象与事实，不统一要求写附加问句。",
+    "basic": {
+      "prompt": "校图书角的记录写 “Leo sorts the books on Fridays.” 要核实这件事，请把它改成可用 yes 或 no 回答的完整英文问句。",
+      "answer": "Does Leo sort the books on Fridays?",
+      "explanation": "Leo 是第三人称单数，问句用 Does，后面的 sorts 恢复为 sort。"
+    },
+    "transfer": {
+      "prompt": "值日表改成了两人一组。请把 “Does Mei water the plants on Monday?” 中的 Mei 换成 Mei and Bo，写出完整问句，并说明句首为什么要改。",
+      "answer": "Do Mei and Bo water the plants on Monday? 主语是两个人，句首改用 Do。",
+      "explanation": "先找要确认的对象。由一个人改成两个人时助动词随主语变化，water 保持原形。"
+    }
+  },
+  {
+    "groups": [
+      "E7367",
+      "E7368"
+    ],
+    "topic": "english.rhyme-from-vowel-and-ending",
+    "section": "一级 表20 认知策略 4",
+    "note": "译林八上 Unit 6 的诗歌朗读先借熟词按声音分组。题面给出读音，可直接借助音标比较，不要求背诵音标表。",
+    "basic": {
+      "prompt": "校园诗墙上有三张词卡，day /deɪ/、play /pleɪ/、desk /desk/。哪两个词押韵？写出共同的韵尾。",
+      "answer": "day 和 play 押韵，共同的韵尾是 /eɪ/。",
+      "explanation": "从元音向后比较，day 和 play 的起始辅音不同，但韵尾相同。"
+    },
+    "transfer": {
+      "prompt": "社团给秋日小诗补末词。“A leaf falls by the tree. / It lands beside my ___.” 图注说明叶子落在我的膝盖旁。已知 tree /triː/、knee /niː/、shoe /ʃuː/。写出缺词，并从画面和读音两方面说明。",
+      "answer": "填 knee，表示膝盖，与 tree 的韵尾都是 /iː/。",
+      "explanation": "先用图注核对物体，再比较读音。shoe 虽然也可放在 my 后面，但意思和韵尾都不符合。"
+    }
+  },
+  {
+    "groups": [
+      "E7369"
+    ],
+    "topic": "english.shanghai-wusi-nine-upper-distinct-craft",
+    "section": "三级 表14 文化知识 12",
+    "note": "沪教五四制九上第 32 页从工作记录理解工匠精神。先让学生标出能核实的动作，再讨论这些动作怎样体现对使用者负责。",
+    "basic": {
+      "prompt": "校展板旁写 “Lin tested the handle on each lunch box. One handle came off, so she fitted a new one and tested it again.” 抄出证明她更换后又做检查的英文短语，并说出检查对象。",
+      "answer": "tested it again。检查的是换上的新提手。",
+      "explanation": "fitted a new one 只说明完成更换。tested it again 才表明她对新提手进行了复查。"
+    },
+    "transfer": {
+      "prompt": "读两份校庆准备记录。“Jun corrected the visitor signs and walked the route to check each turn. / Kay repaired a loose wheel on the book cart and pushed the cart to check it.” 各写出一项复查行动，说出两人共同的做法及它怎样帮助使用者。",
+      "answer": "Jun 沿参观路线逐个核对转弯处，Kay 推动修好的书车检查车轮。两人都在改好后实际试用，帮助访客顺利找路、让搬书的人确认车轮是否好用。",
+      "explanation": "共同点应由两份记录中的动作支持。只写“认真”没有说明检查的方法或对使用者的作用。"
+    }
+  }
+]
