@@ -12,7 +12,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 from export_core_practice import KEY, SHEET, figure_svg, question_rows, table
 from grade_stage import stage_guide
 from page_reference import has_page, page_numbers
-from grade_nine_routes import CONTENT, HEADER, SOURCES, collect, early_evidence, read
+from grade_nine_routes import CONTENT, HEADER, SOURCES, collect, edition_evidence, read
 
 
 def entry(name):
@@ -230,7 +230,7 @@ def materials(groups, page_pairs=None, volume_pairs=None):
     reviewed = read('practice/grade-page-pairs.json') if page_pairs is not None else {}
     if not reviewed.keys() <= routes.keys():
         raise ValueError('Reviewed pair outside grade routes')
-    evidence = standard_rows(questions, routes, exclude=early_evidence()) if page_pairs is not None else None
+    evidence = standard_rows(questions, routes, exclude=edition_evidence()) if page_pairs is not None else None
     excluded = {q for item in supplement if item.get('supplement_only') for q in item['diagnostic_questions']}
     for key, topic in placements.items():
         grade = topic['grade']

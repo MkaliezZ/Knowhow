@@ -1,0 +1,363 @@
+[
+  {
+    "topic": "math.build-an-exact-payment-using-a-finite-wallet",
+    "grade": 1,
+    "n": 2,
+    "section": "第一学段 · 综合与实践 · 主题活动 2 欢乐购物街 · 印刷第43页",
+    "note": "人教版一下印刷第78页（第83图）把一张5元纸币和五枚1元硬币并排展示。让学生先用纸片演示等值换钱，再检验付款额，提醒不能只数张数。",
+    "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/83.jpg",
+    "sha256": "1ee4659e00ab7f260d823f6366b60e3adf455eebbfb0f31fd49c045b7cd21f12",
+    "basic": {
+      "prompt": "一盒彩泥卖7元。冬冬已经拿出1张5元纸币，想用1元硬币补足，不用找钱。还要拿几枚？",
+      "answer": "2枚。",
+      "explanation": "还缺7－5＝2元。每枚1元，两枚正好补足。"
+    },
+    "transfer": {
+      "prompt": "一本画册卖9元。小佳有2张5元纸币和6枚1元硬币。她想正好付清，不找钱。她应拿几张纸币和几枚硬币？为什么纸币不能多拿或少拿一张？",
+      "answer": "1张5元纸币和4枚1元硬币。两张纸币就超过9元，只用硬币又不够。",
+      "explanation": "两张纸币有10元，全部硬币只有6元，所以必须先拿一张5元纸币。9－5＝4，还要4枚1元硬币。"
+    }
+  },
+  {
+    "topic": "math.pair-row-and-column-divisions",
+    "grade": 2,
+    "n": 0,
+    "section": "第一学段 · 数与代数 · 内容要求 1. 数与运算（5） · 印刷第18页",
+    "note": "人教版二上印刷第40页（第45图）第6题展示两行五列与三行六列的点阵，要求平均分并写除法。可让学生用两种颜色分别圈完整行和完整列，轮流解释商的单位。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a.t/zh-CN/1787023026468/transcode/image/45.jpg",
+    "sha256": "a5741fbb2a24df6aefba0c2235f3ab2f271251c8aabd50b18a7ad04731f813de",
+    "basic": {
+      "prompt": "12个花盆摆成整齐的3行4列。每一行当成一组，一组有几个花盆？写一道除法算式。",
+      "answer": "12÷3＝4，一组4个。",
+      "explanation": "每一行是一组，共分成3组。12个平均分成3组，每组4个。"
+    },
+    "transfer": {
+      "prompt": "24枚棋子摆成整齐的4行6列。小乔按整行分组，小宁按整列分组。他们各自每组有几枚？谁的每组多，多几枚？",
+      "answer": "小乔每组6枚，小宁每组4枚。小乔的每组多2枚。",
+      "explanation": "按整行分有4组，24÷4＝6。按整列分有6组，24÷6＝4。两人每组相差6－4＝2枚。"
+    }
+  },
+  {
+    "topic": "math.bracket-a-primary-division-result-with-nearby-divisible-tens",
+    "grade": 3,
+    "n": 2,
+    "section": "第二学段 · 数与代数 · 内容要求 2. 数量关系（1） · 印刷第21页",
+    "note": "人教版三下印刷第14页（第19图）第9题将326÷4放在320÷4和360÷4之间估商，第10题比较不同年级每班捐书量。先请学生挑选能整除的参照数，再说上、下界各能保证什么。",
+    "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8666a8bd-a0e7-49aa-ba07-bf419ceead24.t/zh-CN/1772437368975/transcode/image/19.jpg",
+    "sha256": "278fc50f9c9dd26b7883768227e6091b40c0a0bd0f96e808d811f38373831b11",
+    "basic": {
+      "prompt": "把246张相片尽量平均放入4本相册，各本先放同样多的整张相片。利用240÷4和280÷4，说明每本能否至少放60张，能否都放满70张。",
+      "answer": "每本至少能放60张，不能每本都放满70张。",
+      "explanation": "4本各放60张要240张，各放70张要280张。246张够前一种分法，不够后一种。"
+    },
+    "transfer": {
+      "prompt": "甲组3人共折207只纸鹤，乙组4人共折272只。小静说乙组的总数多，平均每人折的也一定多。先算乙组平均每人折几只，再用这个数检查她说得对不对。",
+      "answer": "乙组平均每人68只。小静说得不对，甲组平均每人折得更多。",
+      "explanation": "272÷4＝68。按每人68只算，甲组3人只需折204只，实际折了207只，平均每人比乙组多1只。"
+    }
+  },
+  {
+    "topic": "math.rounding-place-interval",
+    "grade": 4,
+    "n": 5,
+    "section": "第二学段 · 数与代数 · 内容要求 2. 数量关系（1） · 印刷第21页",
+    "note": "苏教四上第 80 页用数线对照两个人口数与相邻整万数之间的中点。把中点附近相差 1 的两个数写在卡片上，先判断靠近哪一边，再反推某个近似数覆盖的整数范围。",
+    "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/07c75bda-7fff-4c4b-a271-9be638af37de.t/zh-CN/1787023628219/transcode/image/88.jpg",
+    "sha256": "63df5135e79cfb2ea5ec9beab39f9e6efc666fbdde9b1bbae1cbad9f256303b3",
+    "basic": {
+      "prompt": "图书馆上月有 124999 人次到访，本月有 125000 人次。按四舍五入法取到万位，各约为多少万人次？实际增加了多少人次？",
+      "answer": "上月约 12 万，本月约 13 万，实际只增加 1 人次。",
+      "explanation": "千位从 4 变成 5，跨过了进一的界限。近似数相差 1 万，原始记录却只相差 1。"
+    },
+    "transfer": {
+      "prompt": "展览 A、B 的参观人次取到万位后都写成约 18 万。按四舍五入法，两场实际参观人次最多能相差多少？写出两场可能的记录。",
+      "answer": "最多相差 9999 人次。例如 A 有 175000 人次，B 有 184999 人次。",
+      "explanation": "175000 正好进到 18 万，185000 已经进到 19 万。能写成约 18 万的整数从 175000 到 184999。"
+    }
+  },
+  {
+    "topic": "math.round-decimal-quotient-for-purpose",
+    "grade": 5,
+    "n": 3,
+    "section": "第三学段 · 数与代数 · 数与运算学业要求 · 按实际条件选用计算方法并解释取舍 · 印刷第25页",
+    "note": "沪教五上第 24 页把整瓶的数量和未装完的余量一起考虑，并在练习中区分装满与全部运走。让学生用同一个除法算式分别回答两个问题。",
+    "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0da7742-d5ca-f0b3-bff0-f056eaab024c.t/zh-CN/1786675955511/transcode/image/31.jpg",
+    "sha256": "ce2e9764095863c13650e735d01192c31ea834535e072826519ae573ff48bd37",
+    "basic": {
+      "prompt": "农场有 13.8 千克蜂蜜，每个罐子最多装 1.6 千克。能装满几个罐子？全部装完至少用几个罐子？",
+      "answer": "能装满 8 罐，全部装完至少用 9 罐。",
+      "explanation": "8 罐共装 12.8 千克，剩余 1 千克也需要一个罐子。先看要求的是满罐数还是所需总罐数。"
+    },
+    "transfer": {
+      "prompt": "两种颜料各有 3.2 升和 2.6 升，每瓶最多装 1.5 升，不同颜色不能混装。小满把总量相加后准备了 4 瓶，够吗？给出最少瓶数和一种装法。",
+      "answer": "不够。至少 5 瓶。第一种装 1.5、1.5、0.2 升，第二种装 1.5、1.1 升。",
+      "explanation": "分开装时，第一种至少用 3 瓶，第二种至少用 2 瓶。按总容量计算的 4 瓶忽略了颜色限制。"
+    }
+  },
+  {
+    "topic": "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit",
+    "grade": 6,
+    "n": 0,
+    "section": "第三学段 · 数与代数 · 内容要求 1. 数与运算（4） · 印刷第24页",
+    "note": "人教六上第 109 页应用提升第 1 题展示先统一分数单位、再比较份数的方法。让学生在同一条纸带上标出两段长度，并说明商所表示的量。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/845136d4-e27b-4e7e-b9a9-00cadf4f9e20.t/zh-CN/1787023028637/transcode/image/114.jpg",
+    "sha256": "2d3ac5ca0161c7695b35852c277e1fd886faeb18674667ce447f99bf2b2a6ac5",
+    "basic": {
+      "prompt": "一段绳长 7/8 米，另一段长 5/12 米。把两段都写成若干个 1/24 米，再算第一段的长度是第二段的几倍。",
+      "answer": "第一段有 21 份，第二段有 10 份，第一段长是第二段的 21/10 倍。",
+      "explanation": "7/8＝21/24，5/12＝10/24。因为每份都是 1/24 米，所以用 21 除以 10。"
+    },
+    "transfer": {
+      "prompt": "一卷缎带长 5/6 米，每件作品要用 1/4 米。小齐算出商是 10/3，就说做完 3 件后还剩 1/3 米。请用相同的分数单位检查这个说法。",
+      "answer": "可做 3 件，还剩 1/12 米。1/3 表示剩余部分相当于一件用量的三分之一。",
+      "explanation": "全卷有 10 个 1/12 米，每件用 3 个。做 3 件用去 9 个，只剩 1 个。商里的分数不能直接当成米数。"
+    }
+  },
+  {
+    "topic": "math.brackets-negative-factor",
+    "grade": 7,
+    "n": 2,
+    "section": "第四学段 · 数与代数 · 内容要求 1. 数与式（3）代数式⑤ · 印刷第55页",
+    "note": "人教七上第 100 页把括号前的符号和因数带进每一项，再合并同类项。先让学生标出常数项得到的新符号，再用一个便于心算的代入值检验。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/540ac93d-67fc-4353-9e49-1ef20d02b5a4.t/zh-CN/1787023107563/transcode/image/107.jpg",
+    "sha256": "429b488ece4314f45341dd667a888764d04e6769f6de03941be2b0a7f751cb39",
+    "basic": {
+      "prompt": "有人把 9−2(3x−4) 写成 9−6x−8。指出错误，给出正确结果，再用 x＝0 检查。",
+      "answer": "−2 乘 −4 应得 +8，正确结果是 17−6x。x＝0 时原式与正确结果都是 17，原错误结果是 1。",
+      "explanation": "把减去两倍的括号看成加上 −2 乘括号。两个乘积分别是 −6x 和 +8。"
+    },
+    "transfer": {
+      "prompt": "同一种零件原计划每盒装 a 件，调整后每盒少装 3 件。库房原有 8a 件，发出调整后的 5 盒，还剩多少件？与每盒仍装 a 件相比，多剩还是少剩多少？设 a 是大于 3 的整数。",
+      "answer": "还剩 3a＋15 件，比原计划多剩 15 件。",
+      "explanation": "调整后发出 5(a−3) 件，所以余量是 8a−5(a−3)＝3a＋15。每盒少发 3 件，库房中应多留 5×3 件。"
+    }
+  },
+  {
+    "topic": "math.find-all-admissible-inputs-for-a-target-output",
+    "grade": 8,
+    "n": 1,
+    "section": "第四学段 · 数与代数 · 内容要求 3. 函数（1）函数的概念② · 印刷第56页",
+    "note": "人教八下第 105 页用绿化面积、两地气温和往返路程的图像介绍函数表示。沿水平方向查找指定输出，既要看交点，也要留意整段重合。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e91a6f80-2a9a-4452-a47e-b9ec164156ff.t/zh-CN/1772437545298/transcode/image/112.jpg",
+    "sha256": "19d21e2d2af0f390072cde3085a289d0380b64719f7cac581b9da7c342c288db",
+    "basic": {
+      "prompt": "用线段顺次连接 (0, 0)、(2, 6)、(5, 6)、(7, 0) 表示水深随时间的变化，横轴为分钟，纵轴为厘米。水深为 3 厘米和 6 厘米的时间分别有哪些？",
+      "answer": "水深为 3 厘米时是第 1 分钟末和第 6 分钟末。水深为 6 厘米时是从第 2 分钟末到第 5 分钟末的所有时刻，含两端。",
+      "explanation": "与高度 3 对应的水平线有两个交点。高度 6 处有一整段水平线，端点之间的时刻也都符合要求。"
+    },
+    "transfer": {
+      "prompt": "一部升降机从地面出发，前 4 秒匀速升至 12 米，停 2 秒，再用 3 秒匀速降至地面。传感器只在每个整秒末记一次数。哪些记录会显示 8 米？实际经过 8 米高度几次？",
+      "answer": "只有第 7 秒末的记录是 8 米。实际经过两次，分别在 8/3 秒和 7 秒。",
+      "explanation": "上升速度为每秒 3 米，8/3 秒不是整秒。下降从第 6 秒末开始，每秒降 4 米，恰在第 7 秒末经过 8 米。图像的交点与离散记录要分清。"
+    }
+  },
+  {
+    "topic": "math.model-two-period-multiplicative-change-with-one-constant-rate",
+    "grade": 9,
+    "n": 1,
+    "section": "第四学段 · 数与代数 · 内容要求 3. 函数（3）二次函数① · 印刷第57页",
+    "note": "人教九上第 22 页探究 2 比较成本的平均下降额和下降率。用连续两次乘同一因子的模型比较两个起点不同的方案，检查解是否符合下降率的范围。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/937a48c1-de81-4cc6-91b2-617cd859de4b.t/zh-CN/1787023108162/transcode/image/29.jpg",
+    "sha256": "b19cec8e4aac19de432d0a7d442228515de29e13b5510b122cb2ce4a8bc1d0e8",
+    "basic": {
+      "prompt": "一种包装每箱成本从 80 元降到 64.8 元。假设连续两年每年的下降率相同，写出第二年末成本与年下降率 r 的关系式，再求 r。",
+      "answer": "80(1−r)²＝64.8，r＝10%。",
+      "explanation": "每年保留原成本的 1−r。两年后保留 0.81，故 1−r＝0.9。负的保留比例与成本情境不符。"
+    },
+    "transfer": {
+      "prompt": "甲车间每件耗料从 200 克降至 162 克，乙车间从 100 克降至 64 克。两次调整中，各车间自己的下降率都保持不变。哪家每次的下降率更大？有人比较总减少量后得出相反结论，为什么？",
+      "answer": "甲每次下降 10%，乙每次下降 20%，乙较大。甲总共少了 38 克，乙少了 36 克，起点不同，不能据此比较下降率。",
+      "explanation": "甲、乙最终与原量的比分别是 0.81 和 0.64，对应的单次保留率是 0.9 和 0.8。下降率等于 1 减去保留率。"
+    }
+  },
+  {
+    "topic": "math.similar-scale-area",
+    "grade": 9,
+    "n": 2,
+    "section": "第四学段 · 图形与几何 · 内容要求 2. 图形的变化（4）图形的相似⑤ · 印刷第68页",
+    "note": "北师大九上第 87 页随堂练习比较边长、周长和面积随缩放发生的变化。让学生在相似三角形上分别标注长度比和面积比，逆推时取正的相似比。",
+    "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/4f797247-0ec5-4a00-9ad5-9942d4ff32c6.t/zh-CN/1787023655612/transcode/image/94.jpg",
+    "sha256": "e9d5834d5e26b349473395d01bcbbb7d903b34c8424a748cb2b88f31542c01d1",
+    "basic": {
+      "prompt": "把三角形布标的每条边都放大为原来的 1.5 倍。原周长 36 厘米，面积 48 平方厘米。新布标的周长与面积各是多少？",
+      "answer": "周长 54 厘米，面积 108 平方厘米。",
+      "explanation": "周长按相似比 1.5 放大，面积按 1.5²＝2.25 放大。"
+    },
+    "transfer": {
+      "prompt": "一块三角形展板中，沿着与底边平行的线裁下靠近顶点的小三角形。小三角形面积占原展板的 16%，新切出的边长 18 厘米。原底边长多少？余下部分的面积占比是多少？",
+      "answer": "原底边长 45 厘米，余下部分占 84%。",
+      "explanation": "平行线保证小三角形与原三角形相似。相似比为 0.4，所以 18÷0.4＝45。面积份额直接用 100%−16% 得到。"
+    }
+  },
+  {
+    "topic": "english.pep-starting-line-g1l-choose-the-target-from-a-busy-classroom-picture",
+    "grade": 1,
+    "n": 0,
+    "section": "预备级 表21 说唱 6",
+    "note": "新起点一下印刷第6页 A 栏用教室里的水果和文具练习看图问位置。教师可口述下列情境，让学生用物品演示，再回答同伴。只观察能否找对物品并说出位置，不要求书写。",
+    "reference": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=10",
+    "sha256": "b0b00d5a868d717e334e5a560ad5fed37dc12e4b9c5f65942521825396d88b34",
+    "basic": {
+      "prompt": "老师说，球在椅子下面，书在椅子上面。小熊问 “Where is the ball?” 用英语说球的位置。",
+      "answer": "Under the chair.（也可说 It’s under the chair.）",
+      "explanation": "ball 指球，问的是球所在的下方。能说出 under the chair 即可。"
+    },
+    "transfer": {
+      "prompt": "美术桌上有一个盒子，红笔在盒子里，蓝笔在盒子上。小熊先问 “Where is the blue pen?” 随后改口问 “Where is the red pen?” 只回答最后的问题。",
+      "answer": "In the box.（也可说 It’s in the box.）",
+      "explanation": "改问的是红笔。它在盒子里面，所以用 in。可请同伴把笔放到相应位置复核。"
+    }
+  },
+  {
+    "topic": "english.starting-line-g2l-distinguish-checking-a-clock-from-asking-about-everyday-time",
+    "grade": 2,
+    "n": 0,
+    "section": "预备级 表21 玩演 2",
+    "note": "新起点二下印刷第52页 Revision 2 把钟面和作息图放在两条游戏路线上。教师读卡，一人扮演提问者，一人回答，然后互换角色。预备级只记录能否听懂并回应。",
+    "reference": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%EF%BC%88%E4%B8%BB%E7%BC%96%EF%BC%9A%E5%90%B4%E6%AC%A3%EF%BC%89/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%8B%B1%E8%AF%AD%EF%BC%88%E4%B8%80%E5%B9%B4%E7%BA%A7%E8%B5%B7%E7%82%B9%EF%BC%89%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=56",
+    "sha256": "1d5c94e7579d84e99114875f7e7c87225f065e1716300e4978ef178a8577c3ce",
+    "basic": {
+      "prompt": "晨晨每天七点吃早饭，现在是九点。他的朋友指着钟问 “What time is it?” 晨晨用英语怎么答？",
+      "answer": "It’s nine o’clock.（口答 Nine. 也可。）",
+      "explanation": "朋友问现在的钟点。七点是通常吃早饭的时间。"
+    },
+    "transfer": {
+      "prompt": "你每天八点读书。今天六点，同伴问 “When do you read every day?” 随后指钟问 “What time is it?” 按顺序用英语回答两次。",
+      "answer": "At eight. It’s six o’clock.（同义口答可。）",
+      "explanation": "第一问里的 every day 要找平常的读书时间，第二问指现在的钟点。"
+    }
+  },
+  {
+    "topic": "english.pep-three-lower-distinct-tools-learn",
+    "grade": 3,
+    "n": 2,
+    "section": "一级 表20 元认知策略 3",
+    "note": "鲁科五四三上印刷第39页上半部用文具拼小人，下半部标出文房四宝。让学生按任务挑选合适的用品，再说哪项条件决定选择。",
+    "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a309d2f-bd77-40ea-2407-86d2cb46c1c7.t/zh-CN/1756475801723/transcode/image/48.jpg",
+    "sha256": "15c90eab4bcdad959b39a69b409a10f40f9a6fc7180a5ea2abeda47f720b974c",
+    "basic": {
+      "prompt": "要给纸偶装一条能量长度的硬手臂。材料盒里有 ruler、paper、eraser。写出你要取的那件物品的英文名。",
+      "answer": "ruler",
+      "explanation": "ruler 是尺子，三样材料中能用刻度量长度的是尺子。"
+    },
+    "transfer": {
+      "prompt": "书写台有 brush（毛笔）和 paper（纸），缺少可蘸在笔上的墨。架上还有 inkstone（砚）、ink（墨）和一把尺子。请用英语补齐取物条 “We need ___.”",
+      "answer": "We need ink.（只填 ink 也可。）",
+      "explanation": "按任务找缺少的材料。ink 是墨，inkstone 是砚，两张标签不能互换。"
+    }
+  },
+  {
+    "topic": "english.pep-four-lower-original-weekend-plan-entry",
+    "grade": 4,
+    "n": 1,
+    "section": "一级 表15 表达性技能 6",
+    "note": "鲁科五四四上印刷第20页把两位孩子的周末安排分栏，并示范介绍喜欢的一天。以下另给文字日程和时刻，让同伴听完介绍后还原日程，不依据插图猜录音。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/47e3b1ab-f8f2-4ee1-9067-fc480c55b7bc.t/zh-CN/1754905672886/transcode/image/29.jpg",
+    "sha256": "5a7f7fb2025646e2aba62b63de56b5720e41b8b7cd678572c6fc4166c46f280c",
+    "basic": {
+      "prompt": "我的周末卡上写着 “Saturday · 9 a.m. · read books”。用 I 开头说一句英语，说明我每周几、几点、做什么。",
+      "answer": "I read books at nine on Saturday morning.（语序或写法不同，三项准确即可。）",
+      "explanation": "read books 说明活动，at nine 说明钟点，on Saturday morning 说明是哪一天的上午。"
+    },
+    "transfer": {
+      "prompt": "原计划周六上午十点画画，现改到周日下午三点，活动不变。用 I 开头写一句话告诉同伴新的安排。可用 draw pictures。",
+      "answer": "I draw pictures at three on Sunday afternoon.（同义表达可。）",
+      "explanation": "保留画画这个活动，把日期和时段同时更新，下午三点也可写成 3 p.m.。"
+    }
+  },
+  {
+    "topic": "english.pep5b11-dialog-p63",
+    "grade": 5,
+    "n": 1,
+    "section": "二级 表13 语用知识 3",
+    "note": "鲁科五四五下印刷第18页是公交车上的多轮交谈。提醒、接受提醒、让座和道谢由不同人物说出。请学生在新对话中先标出称呼，再分别扮演请求者和回应者。",
+    "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1391ae53-2733-4d84-b178-a3b8def79ffd.t/zh-CN/1772437784097/transcode/image/24.jpg",
+    "sha256": "f06a2d2444c5a2f7116642d335a5672f1139510e58d37b69f28a83eea2a2b387",
+    "basic": {
+      "prompt": "在阅览室，Jo 对 Kai 说 “Please close the door, Kai.” 旁边的 Amy 正在看书。谁应当回应？替他用一句英语表示愿意照做。",
+      "answer": "Kai。可答 Sure, I’ll close it.",
+      "explanation": "请求中的 Kai 是被叫到的人。表示同意并回应关门这一请求即可。"
+    },
+    "transfer": {
+      "prompt": "排练时 Lin 说 “Bo, please move the box.” Bo 搬好后，Ava 说 “Thank you, Bo.” 请按先后写出 Bo 对 Lin 的请求和对 Ava 的致谢各可以怎样回应。",
+      "answer": "对 Lin 可说 Of course. 对 Ava 可说 You’re welcome.（符合两次交际目的的其他答法也可。）",
+      "explanation": "第一轮接受请求，第二轮回应感谢。两次都由 Bo 接话，交际目的已经改变。"
+    }
+  },
+  {
+    "topic": "english.distinguish-english-career-roles-with-want-to-be-from-actions-with-want-to",
+    "grade": 6,
+    "n": 13,
+    "section": "二级 表11 语法知识 1",
+    "note": "接力六上印刷第11页 Ask and answer 让学生谈理想职业及个人本领。课堂上可先分出职业卡与动作卡，再用两种愿望句互相采访。",
+    "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5a69664c-525c-49c1-8e65-23c3c7c5f6fc.t/zh-CN/1786699319039/transcode/image/20.jpg",
+    "sha256": "5fa0a030fe29c1ab6ea75f5b2d393ec2d8e394edcdf583db19b4793341d5b08d",
+    "basic": {
+      "prompt": "我想成为一名厨师。用 cook 表示职业，补全 “I want to ___ a cook.” 只写空缺的词。",
+      "answer": "be",
+      "explanation": "a cook 表示职业身份，所以用 want to be a cook。"
+    },
+    "transfer": {
+      "prompt": "梦想墙有两格，一格写“想成为一名教师”，另一格写“想教孩子们画画”。用 a teacher 和 teach children to draw，各写一个 I want to 开头的句子。",
+      "answer": "I want to be a teacher. I want to teach children to draw.",
+      "explanation": "第一格说想成为什么人，需要 be 连接身份。第二格说想做什么，to 后直接用动作词 teach。"
+    }
+  },
+  {
+    "topic": "english.write-a-nature-protection-note-from-observed-evidence",
+    "grade": 7,
+    "n": 6,
+    "section": "三级 七年级 表17 表达性技能 6",
+    "note": "印刷第107页的宣传册项目先收集景点资料，再安排活动、开放时间等信息并展示。请同伴给每句建议划出资料依据，检查是否漏了地点或日期。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9dafb61c-5293-2faf-f0a1-59e20b43eaed.t/zh-CN/1787711148323/transcode/image/116.jpg",
+    "sha256": "0cc0dcd1c5a7572616739bf0babde305cbb60707c33ccfc2bd6ee0123ac2aa84",
+    "basic": {
+      "prompt": "河岸公园的本周公告写着 “North path open. South path closed to protect the birds.” 为英文宣传页写一条路线建议，说明本周应走哪条路和原因。",
+      "answer": "Use the north path this week. The south path is closed to protect the birds.",
+      "explanation": "保留本周这个时限，指出开放路线和另一条路关闭的原因。"
+    },
+    "transfer": {
+      "prompt": "观鸟小组只留下这条记录 “Saturday, 8 am, East Lake. We saw three ducks near the bridge.” 宣传页写成 “You can see ducks here every morning.” 请用一句英文改成有依据的观察记录，保留时间、地点和数量。",
+      "answer": "We saw three ducks near the bridge at East Lake at 8 am on Saturday.",
+      "explanation": "一次记录能说明当时的见闻，不能保证每天都有。写明观察点、时间和数量即可。"
+    }
+  },
+  {
+    "topic": "english.write-an-english-performance-review-with-a-checkable-detail",
+    "grade": 8,
+    "n": 16,
+    "section": "三级 八年级 表18 表达性技能 6",
+    "note": "印刷第13页的演出评论写作表先记演出名称、观看地点和好恶，再组织段落并自查。请学生把现场细节与自己的评价分别标出，让同伴判断两者是否相符。",
+    "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/1bdbefe3-2fdb-68fe-fc4f-88bd8522733c.t/zh-CN/1787795179803/transcode/image/19.jpg",
+    "sha256": "90639082a98b7b45010f143ab51dbc7d0a8683de03afc8e938c7b4568e70c5f7",
+    "basic": {
+      "prompt": "在学校礼堂看了短剧 The Kite。记录是 “In the last scene, the two sisters held the same kite and smiled.” 你喜欢这个结尾。用一两句英文评论，写出演出名和支持评价的动作。",
+      "answer": "I liked the ending of The Kite. The two sisters held the same kite and smiled.",
+      "explanation": "演出名说明评论对象，姐妹俩共持风筝、面带笑容是观众能够指出的舞台细节。"
+    },
+    "transfer": {
+      "prompt": "你坐在音乐厅后排观看 River Lights。笔记写着 “I could see the dancers clearly, but I missed the last two lines of the song.” 请把 “Nobody could hear the song.” 改成两句英文短评，保留座位、看得清的部分和没听清的部分。",
+      "answer": "From the back row, I could see the dancers clearly in River Lights. I missed the last two lines of the song.",
+      "explanation": "用自己的位置限定听感，保留最后两行这个范围，并写出看得清的内容。"
+    }
+  },
+  {
+    "topic": "english.keep-a-teenage-talk-claim-within-the-speakers-evidence",
+    "grade": 9,
+    "n": 12,
+    "section": "三级 九年级 表19 理解性技能 5",
+    "note": "本次核对印刷第128页。C1 列出三封家长邮件，每封都从孩子的具体经历写到顾虑和求助。请把原话分成已知情况、个人判断和所问问题，提醒同伴发信人的担心未必已经发生。",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/01b3ebf7-5e9a-471e-a5fe-beb76deb5207.t/zh-CN/1787281767504/transcode/image/129.jpg",
+    "sha256": "05f4fa47c4dec33bc5afcdc21197d06613e88ffc8fe21940aba1d3d78beeac9a",
+    "basic": {
+      "prompt": "读一封家长来信 “Nora stayed at the art club until six on Tuesday. I worry that she may miss dinner next time. How can we plan her club days?” 用英文各写一句，分别概括周二发生的事和家长的顾虑。",
+      "answer": "Nora stayed at the art club until six on Tuesday. Her parent worries that she may miss dinner next time.",
+      "explanation": "第一句是带时间的事实。第二句中的 may 表示担心未来的可能情况，信中没有说她已经错过晚餐。"
+    },
+    "transfer": {
+      "prompt": "两封邮件分别写道 “I like my son’s radio project. How can he find time to read as well?” 和 “My daughter reads every day. How can she meet other readers?” 编辑概括为 “Both parents want their children to read more.” 请用两句英文重写，分别说明两人想解决的问题。",
+      "answer": "The first parent wants help balancing the radio project and reading. The second parent wants to know how the daughter can meet other readers.",
+      "explanation": "两封信都提到阅读。第一封关注时间分配，第二封关注结识读友，不能合并为增加阅读量。"
+    }
+  }
+]

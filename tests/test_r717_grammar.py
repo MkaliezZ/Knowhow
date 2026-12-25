@@ -40,6 +40,8 @@ class GrammarReview(unittest.TestCase):
             4: ('english.pep9-read-the-missing-role-in-a-relative-clause', '.'),
         }
         self.assertEqual(sections[4]['section'], '附录 4 第 142 页 · 三（七）3 限定性关系从句')
+        # R725 distinguishes reading a supplied option from independently producing a form.
+        additions = read('practice/edition-question-sections.json')
         for i, count in enumerate([2, 23, 34, 10, 57, 22]):
             questions = self.sections[sections[i]['section']]['questions']
             if i in later:
@@ -50,6 +52,12 @@ class GrammarReview(unittest.TestCase):
                 self.assertTrue(all(self.questions[q]['topic'] == topic for q in pair))
                 count += len(pair)
                 extra.extend(pair)
+            new = additions.get(sections[i]['section'], [])
+            self.assertEqual(len(new), (0, 4, 8, 4, 6, 0)[i])
+            self.assertTrue(set(new).issubset(questions))
+            self.assertEqual(sum(bool(self.questions[q].get('transfer')) for q in new), len(new) // 2)
+            extra.extend(new)
+            count += len(new)
             self.assertEqual(len(questions), count)
         ids = Counter()
         for item in sections:

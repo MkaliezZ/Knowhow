@@ -4916,5 +4916,131 @@
       "hint": "先找与问题直接有关的一项线索，再回材料或整句核对。",
       "feedback": "引用访谈时把第一人称换成对应的人物，保留原记录给出的频率和条件。"
     }
+  ],
+  "english.relative-pronoun-role-and-omission-in-defining-clause.yilin9-upper-appendix-grammar-6-1-transfer": [
+    {
+      "id": "english.relative-pronoun-role-and-omission-in-defining-clause.yilin9-upper-appendix-grammar-6-1-transfer",
+      "topic": "english.relative-pronoun-role-and-omission-in-defining-clause",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "两份活动申请中只退回缺少签名的一份。",
+      "options": [
+        "Return both forms, which already have signatures.",
+        "Return the signature which lacks a form.",
+        "Return the form that lacks a signature."
+      ],
+      "correct": 2,
+      "hint": "找出从句修饰对象，再把关系词代回从句检验功能。",
+      "feedback": "限制性定语从句用来从同类对象中划出一组。",
+      "textbook_only": true
+    }
+  ],
+  "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-appendix-notes-5-5-transfer": [
+    {
+      "id": "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-appendix-notes-5-5-transfer",
+      "topic": "english.nonfinite-ing-ed-recognize-role-in-context",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "补写一个强调“叶片正在落下”的观测条目。",
+      "options": [
+        "We watched the fallen leaves on the ground.",
+        "We watched the leaves that had stopped moving.",
+        "We watched the falling leaves."
+      ],
+      "correct": 2,
+      "hint": "找到这一形式修饰或补充的对象，再判断动作、状态或句法位置。",
+      "feedback": "falling 表正在发生的动作；fallen 通常指已经落下的结果。",
+      "textbook_only": true
+    }
+  ],
+  "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-appendix-grammar-4-2-transfer": [
+    {
+      "id": "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-appendix-grammar-4-2-transfer",
+      "topic": "english.nonfinite-ing-ed-recognize-role-in-context",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "句中要表示风扇正在转，是当时听到的声音来源。",
+      "options": [
+        "We heard the fan turning behind the screen.",
+        "We heard the screen turn the fan off.",
+        "We moved to a different reading room."
+      ],
+      "correct": 0,
+      "hint": "找到这一形式修饰或补充的对象，再判断动作、状态或句法位置。",
+      "feedback": "在感官动词后 -ing 可补充宾语正发生的动作；在名词前也可修饰某个名词。",
+      "textbook_only": true
+    }
+  ],
+  "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-appendix-notes-7-7-transfer": [
+    {
+      "id": "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-appendix-notes-7-7-transfer",
+      "topic": "english.nonfinite-ing-ed-recognize-role-in-context",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "补写影片标签，要求分别标示“故事发生在港口”“依据真实日记”。",
+      "options": [
+        "A film set in a port, based on an actual diary.",
+        "A film set in a diary, based on a port ticket office.",
+        "A film about a diary sold after the port closed."
+      ],
+      "correct": 0,
+      "hint": "找到这一形式修饰或补充的对象，再判断动作、状态或句法位置。",
+      "feedback": "set in 说明故事发生的环境，based on 引出创作依据。",
+      "textbook_only": true
+    }
+  ],
+  "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-appendix-notes-8-1-transfer": [
+    {
+      "id": "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-appendix-notes-8-1-transfer",
+      "topic": "english.nonfinite-ing-ed-recognize-role-in-context",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "给人物加上“因等候而疲惫”这一状态。",
+      "options": [
+        "Nora sat on the bench, tired after the wait.",
+        "Nora sat on a tired bench after the wait.",
+        "The wait sat down with Nora."
+      ],
+      "correct": 0,
+      "hint": "找到这一形式修饰或补充的对象，再判断动作、状态或句法位置。",
+      "feedback": "后置形容词在这里补充人物当时的状态，结合主语和词义确认所指。",
+      "textbook_only": true
+    }
+  ],
+  "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-workbook-u4-a2-1-transfer": [
+    {
+      "id": "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-workbook-u4-a2-1-transfer",
+      "topic": "english.nonfinite-ing-ed-recognize-role-in-context",
+      "prompt": "把“浇水和测量都是活动”写成一个有 -ing 作主语的例句。",
+      "hint": "找出这个动词短语在句中担任的成分或描写的对象。",
+      "feedback": "-ing 短语可在主语位置指一项活动，也可用于动词或介词后。",
+      "transfer": true,
+      "textbook_only": true,
+      "type": "choice",
+      "options": [
+        "The stems are five minutes long.",
+        "The observer measured one stem yesterday.",
+        "Measuring the stems takes five minutes."
+      ],
+      "correct": 2
+    }
+  ],
+  "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-workbook-u4-a3-1-transfer": [
+    {
+      "id": "english.nonfinite-ing-ed-recognize-role-in-context.yilin9-upper-workbook-u4-a3-1-transfer",
+      "topic": "english.nonfinite-ing-ed-recognize-role-in-context",
+      "prompt": "改写实验记录，表达“保护过滤器有助于避免堵塞”。",
+      "hint": "找出这个动词短语在句中担任的成分或描写的对象。",
+      "feedback": "介词后需要名词性成分。-ing 短语也可作主语。",
+      "transfer": true,
+      "textbook_only": true,
+      "type": "choice",
+      "options": [
+        "Covering the filter helps. We are careful about keeping grit out.",
+        "Cover the filter are help. We’re careful about keep grit out.",
+        "Covered the filter helps. We are careful about to keep grit out."
+      ],
+      "correct": 0
+    }
   ]
 }

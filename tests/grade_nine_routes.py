@@ -42,10 +42,18 @@ def early_evidence():
             for qid in ids}
 
 
+def edition_evidence():
+    """Additional references within a volume do not select the main grade pair."""
+    return early_evidence() | {
+        (qid, section) for section, ids in read('practice/edition-question-sections.json').items()
+        for qid in ids
+    }
+
+
 def evidence(questions, topics, *, senior=False):
     result = {}
     # Keep earlier-grade and explicitly supplementary pairs out of the main route.
-    supplements = set() if senior else early_evidence()
+    supplements = set() if senior else edition_evidence()
     if not senior:
         for item in read('practice/volume-pairs.json'):
             if item['topic'] in topics and (item.get('supplement_only')
