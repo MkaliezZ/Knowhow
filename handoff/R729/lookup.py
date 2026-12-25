@@ -18,6 +18,7 @@ from lessons import collect, read, table, valid
 from locator import locate
 from export_grade_practice import curriculum_entries, entry
 from grade_stage import edition_note
+from archive_placements import before_r730
 from page_reference import has_page, page_numbers
 
 MARKER = b'<script id="data" type="application/json">'
@@ -155,6 +156,7 @@ def build_index():
             for grade in prior['grades'](book, topics[key][1]):
                 if topics[key][1] > 9 or not book.get('diagnostic_questions'):
                     continue
+                book = before_r730(key, idx, book)
                 row = live.pop(signature(key, grade, book))
                 old = previous.get((key, idx), book)
                 if matches := referrals.pop(signature(key, grade, old), None):

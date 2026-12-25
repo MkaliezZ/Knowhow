@@ -4,7 +4,7 @@
 
 塔脚所在的平地上，两人沿同一直线在塔的同一侧测塔顶仰角。两站相距15米，近站和远站的正切值为1.5和1。仪器都离地1.5米。塔有多高？
 
-人民教育出版社，义务教育教科书。国家平台图号比教材页序大 7。第 1 至 112 页可逐页独立选题。 [本册阅读入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ab188631-292c-455e-8082-e09a0ab4001c&catalogType=tchMaterial&subCatalog=dzjc) · [书名页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/2.jpg) · [目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/5.jpg)
+人民教育出版社，义务教育教科书。[R730 整册练习](../../handoff/R730/README.md)可按正文页序 1 至 112 逐页选题。本册国家平台图号比正文页序大 7。页序 1、23、60、86 对应平台图 8、30、67、93，均为没有印刷页脚的章首图。其余 108 页可核对印刷页码。 [本册阅读入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ab188631-292c-455e-8082-e09a0ab4001c&catalogType=tchMaterial&subCatalog=dzjc) · [书名页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/2.jpg) · [目录](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/5.jpg)
 
 | 正文页序／国家平台图号 | 教材栏目 | 选练任务 |
 | --- | --- | --- |

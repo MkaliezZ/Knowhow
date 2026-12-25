@@ -11,6 +11,7 @@ from zipfile import ZipFile
 from export_grade_practice import curriculum_entries, standard_rows
 from grade_nine_routes import CONTENT, read
 from grade_stage import edition_note, english_use, reference_level
+from archive_placements import before_r730
 from page_reference import has_page, page_numbers
 
 
@@ -72,6 +73,7 @@ class PageIndex(unittest.TestCase):
                 if any(k == key for k, _ in cls.aliases):
                     cls.variants[key] = topic['editions']
                 for index, book in enumerate(topic['editions']):
+                    book = before_r730(key, index, book)
                     if updated := promoted.pop((key, index), None):
                         if (not has_page(book) or subject != '英语'
                                 or any(book[k] != v for k, v in updated['after'].items())):

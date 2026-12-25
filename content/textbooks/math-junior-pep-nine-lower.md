@@ -1,14 +1,14 @@
 # 人教版九年级下册数学（旧版）逐页选练
 
-本册 140 个在库知识点均有同一原页下的基础题和迁移题，可从 75 个印刷页进入。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ab188631-292c-455e-8082-e09a0ab4001c&catalogType=tchMaterial&subCatalog=dzjc)
+下表收录先期核对的 140 个知识点，覆盖 74 张带页码的书页和 1 张章首图。合并[按页探究与复习](math-pep-nine-lower-legacy-chapter-review.md)后，[R730 整册包](../../handoff/R730/README.md)共 165 个知识点、177 个选练入口，覆盖正文 112 个页序。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ab188631-292c-455e-8082-e09a0ab4001c&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 9 页将两个反比例关系接起来，化简后仍要检查零能否作为输入。第 28 页用折后仍相似求纸张长宽比，第 36 页核对直角三角形中哪两条边对应。第 45 页分别追踪雪花边界的段数和段长，第 101 页从无底帐篷的用途判断哪些面需要用料。
 
 ## 第二十六章 反比例函数
 
-| 印刷页 | 知识点 | 学习任务 |
+| 教材位置 | 知识点 | 学习任务 |
 | --- | --- | --- |
-| [第 1 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/8.jpg) | 先用钟表时刻换算耗时范围，再按倒数关系给出速度界限 | 先由题给发车和到站时刻算历时，再用同一路程反推平均速度范围。 |
+| [章首页序 1 · 图 8](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/8.jpg) | 先用钟表时刻换算耗时范围，再按倒数关系给出速度界限 | 章首列车图没有印刷页脚。练习另给发车和到站时刻，先算历时，再按同一路程推算平均速度范围。 |
 | [第 2 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/9.jpg) | 把倒数式、幂式和乘积式互换并核对反比例函数的定义 | 将固定乘积写成倒数式，检查常数和自变量的非零条件。 |
 | [第 4 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/11.jpg) | 用非零坐标与数值变化解释曲线贴近两条坐标轴 | 从描点表继续取非零输入，观察函数值靠近零时曲线的位置。 |
 | [第 5 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/12.jpg) | 在同一支上判断 y 随 x 增减，并检查比较是否跨过零 | 先确定两点是否位于同一支，再使用图象的增减性质。 |
@@ -30,7 +30,7 @@
 
 ## 第二十七章 相似
 
-| 印刷页 | 知识点 | 学习任务 |
+| 教材位置 | 知识点 | 学习任务 |
 | --- | --- | --- |
 | [第 24 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/31.jpg) | 用统一线性倍率处理整图放大缩小与多次复制 | 从复印放大和缩小出发，把统一的长度倍率作用到各对应边。 |
 | [第 26 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/33.jpg) | 借助交叉乘积检验给定顺序的四条线段是否成比例 | 将四条给定线段按对应顺序排列，检验两个比的交叉乘积。 |
@@ -77,7 +77,7 @@
 
 ## 第二十八章 锐角三角函数
 
-| 印刷页 | 知识点 | 学习任务 |
+| 教材位置 | 知识点 | 学习任务 |
 | --- | --- | --- |
 | [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/69.jpg) | 用两角相似解释同一个锐角的三角比保持不变 | 利用锐角相等的直角三角形相似，说明同一锐角的边比保持不变。 |
 | [第 62 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/69.jpg) | 用正方形对角线分得的一对等腰直角三角形求 45° | 利用等腰直角三角形的勾股关系求 45° 对应的三角比。 |
@@ -122,7 +122,7 @@
 
 ## 第二十九章 投影与视图
 
-| 印刷页 | 知识点 | 学习任务 |
+| 教材位置 | 知识点 | 学习任务 |
 | --- | --- | --- |
 | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/94.jpg) | 找出一次投影的光线、承接面和对应点 | 在影子的形成图中辨认照射光线、物体与承接平面。 |
 | [第 87 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ab188631-292c-455e-8082-e09a0ab4001c.t/zh-CN/1772437544560/transcode/image/94.jpg) | 用两杆的高影比与影子方向核对平行光模型 | 从太阳光近似平行的条件出发，核对两根杆的高影比和同一时刻的影向。 |
