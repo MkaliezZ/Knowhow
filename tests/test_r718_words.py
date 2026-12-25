@@ -54,7 +54,8 @@ class VerbGlossaries(unittest.TestCase):
             else:
                 page = index['alphabetical_page']
             self.assertEqual(row['printed'], page)
-            self.assertEqual(e['reference'], inventory['pages'][str(page)])
+            # R729 uses the verified page image, previously only in the review.
+            self.assertEqual(row['image'], inventory['pages'][str(page)])
             self.assertIn(f'第 {page} 页', e['location'])
             self.assertEqual(e['chapter'], ('词项 · ' if is_list else '字母表 · ') + word)
             self.assertEqual(e.get('band', '初中'), '初中')
@@ -118,7 +119,8 @@ class VerbGlossaries(unittest.TestCase):
             e, word = row['edition'], row['word']
             self.assertEqual(topic['grade'], row['topic_grade'])
             self.assertLessEqual(topic['grade'], 7)
-            self.assertEqual(topic['editions'].count(e), 1)
+            live = dict(e, reference=row['image'])
+            self.assertEqual(topic['editions'].count(live), 1)
             ids = e['diagnostic_questions']
             self.assertEqual(len(ids), 2)
             unique.add(tuple(ids))

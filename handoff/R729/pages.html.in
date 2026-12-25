@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knowhow · 教材查页</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:#163638;background:#f3f6f4;--green:#075d53;--dim:#45615f;--line:#c5d5ce;accent-color:var(--green)}
+body{max-width:1080px;margin:auto;padding:16px clamp(12px,3vw,30px) 42px}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.21em}
+a:hover{color:#803c08}
+:focus-visible{outline:3px solid #c17114;outline-offset:3px}
+.crumb,.head,.tools,.line,.actions,nav{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+.crumb,.tools,.head{justify-content:space-between}
+.crumb{color:var(--green);font-weight:650;letter-spacing:.04em;font-size:.91rem}
+h1{font-size:clamp(1.55rem,4.8vw,2.1rem);line-height:1.3;margin:16px 0 6px}
+p{margin:4px 0}
+header p,output,.topic,footer,.muted{color:var(--dim);font-size:.9rem}
+header p{max-width:60em}
+form{display:grid;grid-template-columns:1.2fr 1fr 2fr auto;gap:10px 14px;align-items:end;margin:20px 0 10px}
+label{min-width:0;font-size:.9rem;font-weight:650}
+button,select,input{font:inherit;font-size:1rem;font-weight:400;min-height:42px;padding:7px 10px;border:1px solid #819d97;border-radius:6px;background:#fff;color:inherit;min-width:0}
+form select,form input{display:block;width:100%;margin-top:4px}
+button{font-size:.91rem;font-weight:600;color:var(--green);cursor:pointer}
+button:hover:enabled{background:#e4f1eb;border-color:var(--green)}
+input[type=checkbox]{vertical-align:middle;min-height:0}
+button:disabled{opacity:.5;cursor:default}
+.tools{padding:10px 0;border-bottom:2px solid var(--green);margin-bottom:14px}
+nav{gap:7px;font-size:.9rem;font-variant-numeric:tabular-nums}
+nav label{font-weight:400}
+#page{width:5em;padding:5px;text-align:center}
+#bottom{justify-content:center;margin-top:18px}
+article{overflow-wrap:anywhere;background:white;border:1px solid var(--line);border-radius:10px;margin:0 0 16px;padding:clamp(14px,2.7vw,24px)}
+.head{color:var(--green);font-size:.93rem}
+.head strong{font-size:1.03rem}
+.tag{padding:1px 8px;border-radius:4px;background:#e4f3eb;color:#09564c;font-weight:650}
+.tag.open{background:#fff1d4;color:#804111}
+h2{font-size:1.24rem;line-height:1.48;margin:10px 0 4px}
+.topic,code{font: .84rem/1.5 ui-monospace,"SFMono-Regular",Consolas,monospace;overflow-wrap:anywhere}
+.place{padding:10px 0 12px;border-bottom:1px solid var(--line)}
+.place p:first-child{font-weight:600}
+dl{display:grid;grid-template-columns:5.1rem minmax(0,1fr);gap:8px 15px;margin:14px 0 0;font-size:.94rem}
+dt{font-weight:600;color:var(--dim)}
+dd{margin:0}
+code{display:block;user-select:all}
+details summary{cursor:pointer;color:var(--green)}
+.actions{border-top:1px solid var(--line);padding-top:12px;margin-top:14px;font-size:.91rem}
+.actions button{margin-left:auto}
+#empty{text-align:center;padding:35px 10px}
+footer{text-align:center;margin-top:20px}
+[hidden]{display:none!important}
+@media(max-width:760px){
+  form{grid-template-columns:1fr 1fr}
+  label.search{grid-column:1/-1}
+  form button{grid-column:1/-1}
+  .tools nav{width:100%;justify-content:space-between}
+  h2{font-size:1.1rem}
+  dl{grid-template-columns:4.2em minmax(0,1fr);gap:8px}
+  .actions{gap:10px 14px}
+  #page{width:4em}
+  nav{gap:4px}
+}
+@media(max-width:370px){
+  nav button{padding:6px}
+  .tools nav{font-size:.84rem}
+  #page{width:3.5em}
+  .actions button{margin-left:0}
+}
+@page{size:A4;margin:15mm}
+@media print{
+  :root{background:#fff;color:#111;font-size:11pt}
+  body{padding:0;max-width:none}
+  .crumb,header p,form,#review-only,.tools,nav,footer,.actions,summary{display:none!important}
+  body.single article:not(.chosen){display:none}
+  h1{font-size:15pt;margin:0 0 6pt}
+  article{padding:10pt 0 0;border:none;border-top:1pt solid #333;border-radius:0;break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+  .tag{color:inherit!important;background:none!important;padding:0}
+  dd,dt,p{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="crumb"><a href="index.html">← 返回年级目录</a><span>Knowhow · 教材查页</span></div>
+<h1 id="title">教材查页</h1>
+<p>按版本、册次或关键词查找。输入“第8页”查书中页码，“图13”查平台图，“PDF 8”查文件页。无印刷页码时可试“页序1”或“附页1”。索引可离线使用，原页和课标链接需联网。</p>
+<p><a id="course" href="teacher/备课.html">教师备课与观察记录</a>　<a href="student/练习.html">打开课堂任务</a></p>
+<p>启动 R729 本地服务（端口 8799）后，点击练习链接可以直接选中题组。按栏目练习的记录没有固定教材页。旧栏目参照会同时列出原位置和实际练习出处。</p>
+</header>
+<form id="filters" role="search">
+<label>教材版本<select id="edition"></select></label>
+<label>册次<select id="volume"></select></label>
+<label class="search">搜索<input id="query" type="search" placeholder="知识点、编号、题号、页码或栏目" autocomplete="off"></label>
+<button type="button" id="clear">清空筛选</button>
+</form>
+<label>练习入口 <select id="mode">
+<option value="">全部入口</option><option value="page">按教材页</option><option value="section">按栏目</option>
+<option value="checked">本批核对的记录</option><option value="alternative">含旧栏目参照</option></select></label>
+<label id="review-only" hidden><input type="checkbox" id="only"> 只看有课堂任务的条目</label>
+<div class="tools" id="tools">
+<output id="count" aria-live="polite"></output>
+<nav aria-label="翻页">
+<button type="button" id="prev">上一页</button>
+<label>第 <input id="page" type="number" min="1" inputmode="numeric" value="1" aria-label="跳转到页码"> / <span id="pages">1</span> 页</label>
+<button type="button" id="next">下一页</button>
+</nav>
+</div>
+<main id="results" aria-label="教材条目"></main>
+<p id="empty" hidden>没有匹配的条目。可缩短关键词，或清空筛选后重试。</p>
+<nav id="bottom" aria-label="页末翻页">
+<button type="button" id="back">上一页</button><span id="position"></span><button type="button" id="more">下一页</button>
+</nav>
+<footer><a href="index.html">返回年级目录</a></footer>
+<noscript>请在浏览器中启用 JavaScript 以查询本地索引。</noscript>
+<script id="data" type="application/json"><!--data--></script>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const {subject,grade,rows} = JSON.parse(get('data').textContent);
+get('title').textContent = '一二三四五六七八九'[grade-1] + '年级' + subject + ' · 教材查页';
+document.title = get('title').textContent + ' | Knowhow';
+
+function make(tag, text, style) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (style) node.className = style;
+  return node;
+}
+function link(text, href) {
+  const a = make('a', text);
+  if (!/^https?:\/\//i.test(href || '')) return make('span',text);
+  a.href = href;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  return a;
+}
+function topic(id, text) {
+  return link(text, 'http://127.0.0.1:8799/#topic=' + encodeURIComponent(id));
+}
+function practice(r) {
+  // Match the complete placement, including question IDs, even when titles repeat.
+  const token = JSON.stringify([r.mode, grade, r.edition, r.volume, r.unit, r.chapter,
+    r.reference, r.location, [...r.basic,...r.transfer].sort()]);
+  const params = new URLSearchParams({topic:r.topic, pick:token});
+  return link(r.mode==='page' ? '按此页练习' : '按此栏练习', 'http://127.0.0.1:8799/#'+params);
+}
+function peer([id, text, year]) {
+  return topic(id, text + '（' + year + '年级）');
+}
+function printOne(card) {
+  const folded = [...card.querySelectorAll('details:not([open])')];
+  folded.forEach(d => d.open = true);
+  document.body.classList.add('single');
+  card.classList.add('chosen');
+  window.addEventListener('afterprint', () => {
+    document.body.classList.remove('single');
+    card.classList.remove('chosen');
+    folded.forEach(d => d.open = false);
+  }, {once:true});
+  window.print();
+}
+function card(r) {
+  const box = make('article');
+  const head = make('div',null,'head');
+  const book = make('div',null,'line');
+  book.append(make('strong',r.edition + ' · ' + r.volume));
+  if (r.mode==='section') book.append(make('span','按栏目 · 无固定原页','tag open'));
+  else if (r.printed) book.append(make('span',(r.pageKind || '印刷页') + ' ' + r.printed,'tag'));
+  else if (r.ordinal) book.append(make('span','页序 ' + r.ordinal,'tag open'));
+  else if (r.insert) book.append(make('span','附页 ' + r.insert,'tag open'));
+  else book.append(make('span','未标印刷页','tag open'));
+  if (r.image) book.append(make('span','平台图 ' + r.image,'tag'));
+  if (r.pdf) book.append(make('span','PDF 文件页 ' + r.pdf,'tag'));
+  head.append(book,make('span',r.id,'topic'));
+  const place = make('div',null,'place');
+  place.append(make('p',[r.unit,r.chapter].filter(Boolean).join(' · ')),make('p',r.location,'muted'));
+  if (r.kind) {
+    place.append(make('strong', r.kind), make('p',r.scope));
+    for (const [name, url] of r.checks || []) place.append(link(name,url),'　');
+  }
+  if (r.alternatives) {
+    const more = make('details');
+    more.append(make('summary','旧栏目参照 · '+r.alternatives.length+' 条'));
+    more.open = mode.value==='alternative' || r.alternatives.some(([code])=>norm(query.value).includes(norm(code)));
+    more.append(make('p','以下原入口没有单列题号。本卡的基础题和迁移题按上方实际位置选取。','muted'));
+    for (const [code,how,unit,chapter,location,ref] of r.alternatives) {
+      const p = make('p');
+      p.append(make('strong',code+' · '+how),'　',[unit,chapter,location].filter(Boolean).join(' · '));
+      if (ref) p.append('　',link('查原入口',ref));
+      more.append(p);
+    }
+    place.append(more);
+  }
+  const list = make('dl');
+  function field(label,...children) {
+    const item = make('dd');
+    item.append(...children);
+    list.append(make('dt',label),item);
+  }
+  field('年级',r.band + ' · 选练 ' + grade + ' 年级 · 知识点主年级 ' + r.main + ' 年级');
+  for (const [name, ids] of [['基础题号',r.basic],['迁移题号',r.transfer]]) {
+    const group = make(ids.length > 4 ? 'details' : 'div');
+    if (ids.length > 4) group.append(make('summary','查看 ' + ids.length + ' 道题号'));
+    for (const id of ids) group.append(make('code',id));
+    field(name,group);
+  }
+  field('课标',make('span',r.status,r.status==='同条登记'?'tag':'tag open'),' ',
+    link(r.section || (r.standardUrl ? '查阅课标' : ''),r.standardUrl),make('p',r.note,'muted'));
+  if (r.lesson) {
+    const guide = make('a','查看备课与答案');
+    guide.href = 'teacher/备课.html#' + r.id;
+    const tasks = make('a','打开课堂任务');
+    tasks.href = 'student/练习.html#' + r.id;
+    field('课堂',make('strong',r.lesson),make('p',r.focus),guide,'　',tasks);
+  }
+  field('同科关联',peer(r.same));
+  if (r.via) field('跨科关联','经 ',peer(r.via),' → ',peer(r.cross));
+  else field('跨科关联',peer(r.cross));
+  const actions = make('div',null,'actions');
+  const print = make('button','打印本条');
+  print.onclick = () => printOne(box);
+  actions.append(practice(r));
+  if (r.reference) actions.append(link(r.mode==='page'?'阅读原页':'查看资料',r.reference));
+  actions.append(topic(r.topic,'打开知识点'),print);
+  box.append(head,make('h2',r.title),make('p',r.topic,'topic'),place,list,actions);
+  return box;
+}
+
+const size = 10, edition = get('edition'), volume = get('volume'), query = get('query');
+const norm = s => s.normalize('NFKC').toLowerCase();
+const words = rows.map(r => norm([r.id,r.title,r.topic,r.edition,r.volume,r.unit,r.chapter,r.location,
+  r.section,r.lesson,r.focus,r.status,...r.basic,...r.transfer,r.kind,r.scope,...(r.alternatives || []).flatMap(a=>a.slice(0,5))].join('\n')));
+function byPage(r, number) {
+  return (norm(String(r.printed || '')).match(/\d+(?:\s*[-–—~至]\s*\d+)?/g) || []).some(span => {
+    const [start,end=start] = span.match(/\d+/g).map(Number);
+    return start <= number && number <= end;
+  });
+}
+function options(select, label, names) {
+  select.replaceChildren(new Option(label,''));
+  for (const name of new Set(names)) select.add(new Option(name,name));
+}
+const only = get('only'), mode = get('mode');
+get('review-only').hidden = !rows.some(row => row.lesson);
+let found = [], current = 1;
+function filter() {
+  const book = edition.value, part = volume.value;
+  const tokens = norm(query.value).trim().replace(/\s+/g,' ')
+    .replace(/pdf(?: *文件)? *页? *第? *(\d+) *页?/g,' pdf$1 ')
+    .replace(/(?:国家)?平台 *第? *(\d+) *图/g,' 图$1 ')
+    .replace(/(?:第 *(\d+) *图|(?:(?:国家)?平台 *)?图 *(\d+))/g,(_,a,b) => ' 图'+(a||b)+' ')
+    .replace(/(?:印刷页?|教材页?|词表页|旧印次书影页) *第? *(\d+) *页?/g,' 第$1页 ')
+    .replace(/(页序|附页) *(\d+)/g,' $1$2 ').replace(/第 *(\d+) *页/g,' 第$1页 ')
+    .match(/(?:unit|module|lesson|page|chapter) \d+\b|\S+/g) || [];
+  const tests = tokens.map(word => {
+    const locator = word.match(/^(图|pdf|页序|附页)(\d+)$/);
+    if (locator) {
+      const field = {图:'image',pdf:'pdf',页序:'ordinal',附页:'insert'}[locator[1]];
+      return r => r[field] === locator[2];
+    }
+    if (/^[mpj]\d{4}$/.test(word)) return r => r.alternatives?.some(a=>norm(a[0])===word);
+    if (/^[me][1-9]-\d{4,5}$/.test(word)) return r => r.id.toLowerCase() === word;
+    const page = word.match(/^第?(\d+)页?$/);
+    return page ? r => byPage(r,Number(page[1])) : (r,i) => words[i].includes(word);
+  });
+  const wanted = mode.value;
+  found = rows.filter((r,i) => (!only.checked || r.lesson)
+    && (!wanted || r.mode===wanted || (wanted==='checked' && r.kind) || (wanted==='alternative' && r.alternatives)) && (!book || book===r.edition)
+    && (!part || part===r.volume) && tests.every(test => test(r,i)));
+  render(1);
+}
+function updateBooks() {
+  const book = edition.value;
+  options(volume,'全部册次',rows.filter(r => !book || book===r.edition).map(r => r.volume));
+  filter();
+}
+function render(page,scroll=false) {
+  const pages = Math.max(1,Math.ceil(found.length/size));
+  current = Math.max(1,Math.min(pages,Math.trunc(page)||1));
+  const start = (current-1)*size, end = Math.min(start+size,found.length);
+  get('results').replaceChildren(...found.slice(start,end).map(card));
+  get('count').textContent = '匹配 ' + found.length + ' 条，共 ' + rows.length + ' 条'
+    + (found.length ? ' · 显示 ' + (start+1) + '–' + end : '');
+  get('empty').hidden = !!found.length;
+  get('page').max = pages;
+  get('page').value = current;
+  get('pages').textContent = pages;
+  get('position').textContent = '第 ' + current + ' / ' + pages + ' 页';
+  get('page').disabled = get('bottom').hidden = pages===1;
+  get('prev').disabled = get('back').disabled = current===1;
+  get('next').disabled = get('more').disabled = current===pages;
+  if (scroll) get('tools').scrollIntoView?.({block:'start'});
+}
+get('prev').onclick = get('back').onclick = () => render(current-1,true);
+get('next').onclick = get('more').onclick = () => render(current+1,true);
+get('page').onchange = () => render(get('page').value,true);
+get('page').onkeydown = e => { if (e.key==='Enter') get('page').blur(); };
+only.onchange = mode.onchange = filter;
+get('clear').onclick = () => { only.checked = false; mode.value = edition.value = query.value = ''; updateBooks(); };
+get('filters').onsubmit = e => { e.preventDefault(); filter(); };
+query.oninput = volume.onchange = filter;
+edition.onchange = updateBooks;
+function openRecord() {
+  const key = location.hash.slice(1);
+  if (!/^[ME][1-9]-\d{4,5}$/.test(key)) return;
+  mode.value = edition.value = '';
+  only.checked = false;
+  query.value = key;
+  updateBooks();
+}
+window.addEventListener('hashchange',openRecord);
+options(edition,'全部版本',rows.map(r => r.edition));
+updateBooks();
+openRecord();
+</script>
+</body>
+</html>

@@ -46,8 +46,14 @@ class EnglishAlignment(unittest.TestCase):
             cls.topics.update((t['id'], t) for t in data['topics'] if t['id'] in topics)
             cls.bank.update((q['id'], q) for q in data['questions'] if q['id'] in ids)
         cls.placements = defaultdict(set)
+        changes = {(r['topic'], r['index']): r for r in read(BATCH.parent/'R729/changes.json')}
         for topic, data in cls.topics.items():
-            for e in data['editions']:
+            for index, e in enumerate(data['editions']):
+                # Reconstruct the archived reader and questions only after verifying the live edit.
+                if revised := changes.get((topic, index)):
+                    if any(e[k] != v for k, v in revised['after'].items()):
+                        raise AssertionError((topic, index))
+                    e = dict(e, **revised['before'])
                 if e.get('diagnostic_questions'):
                     key = (topic, e.get('grade', data['grade']), e['volume'], e['name'],
                            e.get('chapter'), e['location'], e.get('reference'))

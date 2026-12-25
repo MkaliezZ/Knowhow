@@ -2,7 +2,7 @@
 
 孙有中主编，外语教学与研究出版社出版。国家中小学智慧教育平台于 2026 年 3 月上架六三学制修订本，平台标记为根据 2022 年版课程标准修订。章节能力在本库按现行义教英语课标登记。正文六个单元从印刷第 2 页开始，附录从第 98 页开始。国家平台图号为印刷页加五。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=80a9d47b-a6c9-36c5-cd53-ba5ac343f971&catalogType=tchMaterial&subCatalog=tchMaterial) · [范围和顺序前页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/5.jpg) · [后页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/6.jpg?original=1)
 
-本册有 140 处正文与附录活动栏目，书后另有 445 处词项和动词练习及 287 处 A–Z 入口。加入下列六个独立选练后，全册共有 878 个不同的单元／栏目选项、99 个知识点、969 道唯一诊断题和 32 段不同的配套录音。
+下表列出 140 个正文与附录活动栏目，书后另有 445 处词项和动词练习及 287 处 A–Z 入口。文末另列六个独立选练。按本版七下全册统计，当前登记 983 处教材定位，去重后有 976 个栏目名、193 个知识点、1,175 道诊断题和 32 段录音。同一栏目名可关联多个知识点。
 
 筛选英语、七年级、外研版初中英语（新教材）、七年级下册，即可选择单元或表内栏目。每栏都能练基础与迁移。成篇写作、真实对话和项目作品保留学生自己的过程记录。
 
@@ -66,7 +66,7 @@
 | Unit 3 · Developing ideas · 材料筛选与组织 | 比较食物的不同做法时分清观察和起源依据 | — | [46](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/51.jpg?original=1) |
 | Unit 3 · Developing ideas · 短文准备 | 比较食物的不同做法时分清观察和起源依据 | 独立完成一稿，听取同伴反馈后，改正一处证据、时序或表达，保存修改前后两稿。 | [47](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/52.jpg?original=1) |
 | Unit 3 · Presenting ideas · 食物分享日 | 比较食物的不同做法时分清观察和起源依据 | 由小组说明一种食物的两种做法。核对来源、食品卫生、过敏原告知及参加者同意。 | [48](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/53.jpg?original=1) |
-| Unit 3 · Reflection · 自评 | 核对口感描述和两类投票的证据 | 修改一处试讲稿，让同伴用改稿再说一次，核对意思是否更清楚。 | [49](https://www.ai2book.com/diandu/book/45689?p=110372) |
+| Unit 3 · Reflection · 自评 | 核对口感描述和两类投票的证据 | 修改一处试讲稿，让同伴用改稿再说一次，核对意思是否更清楚。 | [49](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_049_pid_110372/page.jpg?v=1789708893) |
 
 ## Unit 4 The art of having fun
 
@@ -154,8 +154,8 @@
 | Appendices · Language notes · Unit 6 | 把英语固定搭配和习语作为一个完整词条理解 | — | [116](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/121.jpg?original=1) |
 | Appendices · Guide to the language use · Unit 1 · 一般过去时 | 区分规则与不规则动词过去式 | — | [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/124.jpg?original=1) |
 | Appendices · Guide to the language use · Unit 1 · did 问答 | 在英语过去时问答中按 did 的位置选动词形式 | — | [119](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/124.jpg?original=1) |
-| Appendices · Guide to the language use · Unit 1 · 规则过去式拼写 | 按词尾规则写过去式并校对草稿 | — | [121](https://www.ai2book.com/diandu/book/45689?p=110739) |
-| Appendices · Guide to the language use · Unit 1 · did 与 didn’t 后的原形 | 在过去时问句与否定句的助动词后选原形 | — | [121](https://www.ai2book.com/diandu/book/45689?p=110739) |
+| Appendices · Guide to the language use · Unit 1 · 规则过去式拼写 | 按词尾规则写过去式并校对草稿 | — | [121](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_121_pid_110739/page.jpg?v=1789708896) |
+| Appendices · Guide to the language use · Unit 1 · did 与 didn’t 后的原形 | 在过去时问句与否定句的助动词后选原形 | — | [121](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_121_pid_110739/page.jpg?v=1789708896) |
 | Appendices · Guide to the language use · Unit 2 · 不定代词 | 在假期叙述中用不定代词交代人、物和范围 | — | [123](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/128.jpg?original=1) |
 | Appendices · Guide to the language use · Unit 2 · both 和 neither | 按 both、either 或不定代词核对英语主谓一致 | — | [123](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/128.jpg?original=1) |
 | Appendices · Guide to the language use · Unit 3 · 系动词和形容词 | 用动词需要的成分辨认英语简单句的主干 | — | [124](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/129.jpg?original=1) |
@@ -177,7 +177,7 @@
 | Appendices · Pronunciation guide · 辅音 | 辨听 /ʃ/、/ʒ/、/tʃ/ 与 /dʒ/ 的区别 | — | [151](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/156.jpg?original=1) |
 | Appendices · Irregular verbs · 第 152 页查阅与应用 | 区分规则与不规则动词过去式 | — | [152](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/157.jpg?original=1) |
 | Appendices · Irregular verbs · 第 153 页查阅与应用 | 区分规则与不规则动词过去式 | — | [153](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/158.jpg?original=1) |
-| Appendices · Irregular verbs · 第 154 页查阅与应用 | 根据句子的动作和时间选过去式 | — | [154](https://www.ai2book.com/diandu/book/45689?p=110783) |
+| Appendices · Irregular verbs · 第 154 页查阅与应用 | 根据句子的动作和时间选过去式 | — | [154](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_154_pid_110783/page.jpg?v=1789708900) |
 | Appendices · Irregular verbs · 第 155 页查阅与应用 | 区分规则与不规则动词过去式 | — | [155](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/160.jpg?original=1) |
 | Appendices · Irregular verbs · 第 156 页查阅与应用 | 区分规则与不规则动词过去式 | — | [156](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/161.jpg?original=1) |
 
@@ -185,11 +185,30 @@
 
 第 132–138 页按单元登记 287 个不同词项，重复出现的 wave、dream 和 record 各保留两个来源页。第 139–140 页另有 52 个人名、地名、作品和文化用词。第 141–148 页的 A–Z 索引覆盖全部 287 个单元词项，A–Z 与单元词表共用同一题组。可用「字母表 · waterfall」直接查到第 148 页对应词项。选择「附录词汇」查看该组知识点，用「词项 · the Yellow River」或「词项 · Huangdi Neijing」只练对应词项。专名填空练习完整名称和大小写。
 
-第 152–156 页的 106 个不规则动词均可按词作答，过去式逐项核对。选择「附录不规则动词」或「动词 · become」开始练习。第 154 页可练 laid 与 lay 的不同用法、learn 的并列拼法及过去义务 had to。read 的题组包含两段听辨录音，检查它在过去式中拼写相同、读音变化的特点。 [原页及词项索引](english-junior-fltrp-grade7-lower-vocabulary.json) · [第 154 页公开页图](https://www.ai2book.com/diandu/book/45689?p=110783)
+第 152–156 页的 106 个不规则动词均可按词作答，过去式逐项核对。选择「附录不规则动词」或「动词 · become」开始练习。第 154 页可练 laid 与 lay 的不同用法、learn 的并列拼法及过去义务 had to。read 的题组包含两段听辨录音，检查它在过去式中拼写相同、读音变化的特点。 [原页及词项索引](english-junior-fltrp-grade7-lower-vocabulary.json) · [第 154 页公开页图](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_154_pid_110783/page.jpg?v=1789708900)
+
+### 第 148 页和第 154 页怎么练
+
+第 148 页 A–Z 词表有 29 个选练入口。下列三项先按本册词义做[课堂题](../../handoff/R729/fltrp.json)，另一个义项保留在题库供拓展。表中页码指词表回指的正文页。
+
+| 词项 | 正文页及课堂任务 | 同词拓展 |
+| --- | --- | --- |
+| touch | 第 5 页，找出话语或贺卡让人感动的线索。 | 触碰实物 |
+| twin | 第 45 页，用家庭照片说明双胞胎关系。 | 成对的模型或塔 |
+| taste | 第 36、37 页，对照表示味道的名词和表示尝起来怎样的系动词。 | 主动尝味 |
+
+第 154 页仅列原形和过去式，设 24 个逐词入口和 1 个整页练习。R729 在 11 个逐词题组中各换入 1 道原创过去式题，另一题沿用。旧三态题保留在题库，本页不要求填写过去分词。
+
+| 更换的题型 | 原形与过去式 |
+| --- | --- |
+| 基础题 4 道 | lead → led、lose → lost、pay → paid、ride → rode |
+| 迁移题 7 道 | lay → laid、leave → left、lie（躺）→ lay、mean → meant、mistake → mistook、ring → rang、rise → rose |
+
+教学时可先问动作有没有直接作用的对象。把卡片放在桌上用 laid，卡片平放在桌上用 lay，再看句中表示过去的时间。
 
 ## 原页核对范围
 
-第二单元体育视频项目以第 33 页的展示活动定位。第五单元语法用第 72 页的应用活动和第 127–129 页附录核对。国家平台第 49、121、148、154 页的图像地址返回 403，使用点读宝的公开页图补齐。比对了两处的封面，以及印刷第 48、50、120、122、147、149、152、153、155 页的内容、版式和页码。 [第 49 页](https://www.ai2book.com/diandu/book/45689?p=110372) · [第 121 页](https://www.ai2book.com/diandu/book/45689?p=110739) · [第 148 页](https://www.ai2book.com/diandu/book/45689?p=110777) · [第 154 页](https://www.ai2book.com/diandu/book/45689?p=110783) [录音脚本和来源](../audio/AUDIO-SOURCES.md#外研版初中英语七年级下册诊断录音)
+第二单元体育视频项目以第 33 页的展示活动定位。第五单元语法用第 72 页的应用活动和第 127–129 页附录核对。原核查时国家平台第 49、121、148、154 页的图像地址返回 403，改用点读宝公开书影。R729 将这四页的 57 处旧阅读器链接改为原图直链，分别涉及 1、2、29、25 处。第 49 页分别评选食物和展示，反思时须分清两类结果。第 121 页先查规则动词拼写，再查 did 和 didn’t 后的动词原形。两处来源已比对封面，以及印刷第 48、50、120、122、147、149、152、153、155 页的内容、版式和页码。 [第 49 页](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_049_pid_110372/page.jpg?v=1789708893) · [第 121 页](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_121_pid_110739/page.jpg?v=1789708896) · [第 148 页](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_148_pid_110777/page.jpg?v=1789708898) · [第 154 页](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_154_pid_110783/page.jpg?v=1789708900) · [录音脚本和来源](../audio/AUDIO-SOURCES.md#外研版初中英语七年级下册诊断录音)
 
 ## 听调查、比较说话人和核对过去时
 
@@ -204,4 +223,4 @@
 | [43](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/transcode/image/48.jpg?original=1) | 用更正标记修复自己说错的一项事实 | Learning to learn 要求用 actually 或 in fact 引出事实修正；对话活动练习用正确事实回应。 |
 | [121](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_121_pid_110739/page.jpg?v=1789708896) | 把同一过去动作改为疑问或否定 | 语法附录对比陈述与否定句，并给出用 did 提问的两个句子；实义动词在 did 后回到原形。 |
 
-第121页采用公开点读页中显示的原图。第148页分类词汇与第154、156页动词形式表仍可查阅；单个词项保留原有练习。本次听力与问答均为原创，学生的真实讨论和口头表达由课堂记录。
+第121页采用公开点读页中显示的原图。第148页字母表与第154、156页动词形式表仍可查阅。第154页逐词练习调整见上表。本次听力与问答均为原创，学生的真实讨论和口头表达由课堂记录。

@@ -1160,8 +1160,14 @@ fn audit_fltrp_lower_grade_7(
                 "https://{host}-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80a9d47b-a6c9-36c5-cd53-ba5ac343f971.t/zh-CN/1772168805268/"
             ))) && reference.ends_with(&suffix);
         let matches = match page {
-            148 => reference == "https://www.ai2book.com/diandu/book/45689?p=110777",
-            154 => reference == "https://www.ai2book.com/diandu/book/45689?p=110783",
+            148 => {
+                reference
+                    == "https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_148_pid_110777/page.jpg?v=1789708898"
+            }
+            154 => {
+                reference
+                    == "https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45689/pages/page_154_pid_110783/page.jpg?v=1789708900"
+            }
             _ => official,
         };
         ensure!(matches, "外研版七下第 {page} 页的原图定位无效");

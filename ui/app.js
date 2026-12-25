@@ -139,8 +139,15 @@ async function search(append = false) {
 
 // Short chapter titles can recur on different pages. Keep each registered
 // placement intact instead of sending the chapter back as a text filter.
-function pagePicker(topic, indices) {
-  const scope = filterValues();
+function practiceKey(kind, entry, grade) {
+  return JSON.stringify([kind, grade, entry.name, entry.volume, entry.unit, entry.chapter,
+    entry.reference || '', entry.location, [...entry.diagnostic_questions].sort()]);
+}
+
+function pagePicker(topic, indices, kind, pick) {
+  const fixed = kind === 'page';
+  const scope = pick === null ? filterValues() : {};
+  let preselected;
   const groups = new Map();
   for (const index of indices) {
     const entry = topic.editions[index];
@@ -152,10 +159,14 @@ function pagePicker(topic, indices) {
         || (scope.edition && scope.edition !== entry.name) || (scope.volume && scope.volume !== entry.volume)) continue;
       const label = [grade + ' 年级', band, entry.name, entry.volume].join(' · ');
       if (!groups.has(label)) groups.set(label, []);
-      groups.get(label).push({ entry, grade });
+      const rows = groups.get(label);
+      if (pick !== null && practiceKey(kind, entry, grade) === pick) {
+        preselected = { label, index: rows.length };
+      }
+      rows.push({ entry, grade });
     }
   }
-  if (!groups.size) return null;
+  if (!groups.size || (pick !== null && !preselected)) return null;
 
   const box = element('section', undefined, 'page-picker');
   const book = element('select');
@@ -166,32 +177,36 @@ function pagePicker(topic, indices) {
   place.append(page);
   const note = element('p', undefined, 'meta');
   note.setAttribute('aria-live', 'polite');
-  const start = button('按此页练习', () => {
+  const start = button(fixed ? '按此页练习' : '按此栏练习', () => {
     const { entry, grade } = groups.get(book.value)[Number(page.value)];
-    showStart({ page: {
+    showStart({ [kind]: {
       topic: topic.id, grade, edition: entry.name, volume: entry.volume, unit: entry.unit,
-      chapter: entry.chapter, reference: entry.reference, diagnostic_questions: entry.diagnostic_questions,
+      chapter: entry.chapter, reference: entry.reference || '', diagnostic_questions: entry.diagnostic_questions,
     } }, entry.location);
   }, 'primary');
   const prompts = () => {
     start.disabled = !page.value;
     note.replaceChildren();
     if (!page.value) {
-      note.textContent = '同名栏目可能跨页。请按页码和学习任务选一组。';
+      note.textContent = fixed ? '同名栏目可能跨页。请按页码和学习任务选一组。'
+        : '这些题组没有可直达的固定教材页。请按栏目和任务选一组。';
       return;
     }
     const { entry } = groups.get(book.value)[Number(page.value)];
-    const source = element('a', '核对原页');
+    if (!fixed) note.append('按栏目选题，未绑定固定教材页。');
+    note.append(entry.location);
+    if (!entry.reference) return;
+    const source = element('a', fixed ? '核对原页' : '查看参考资料');
     source.href = entry.reference;
     source.target = '_blank';
     source.rel = 'noopener noreferrer';
-    note.append(entry.location, '　', source);
+    note.append('　', source);
   };
   const populate = () => {
     const rows = groups.get(book.value);
     page.replaceChildren();
     if (rows.length > 1) {
-      const hint = element('option', '请选择栏目和页码');
+      const hint = element('option', fixed ? '请选择栏目和页码' : '请选择栏目和任务');
       hint.value = '';
       page.append(hint);
     }
@@ -205,12 +220,17 @@ function pagePicker(topic, indices) {
   for (const key of groups.keys()) book.append(element('option', key));
   book.addEventListener('change', populate);
   page.addEventListener('change', prompts);
+  if (preselected) book.value = preselected.label;
   populate();
-  box.append(element('h3', '按教材页练习'), title, place, note, start);
+  if (preselected) {
+    page.value = String(preselected.index);
+    prompts();
+  }
+  box.append(element('h3', fixed ? '按教材页练习' : '按栏目练习'), title, place, note, start);
   return box;
 }
 
-async function select(id, updateHash = true) {
+async function select(id, updateHash = true, pick = null) {
   const request = ++detailSerial;
   const result = await api('/api/topics/' + encodeURIComponent(id));
   if (request !== detailSerial) return;
@@ -231,9 +251,18 @@ async function select(id, updateHash = true) {
   url.referrerPolicy = 'no-referrer';
   citation.append(url, ` · ${topic.section}`);
   detail.append(citation);
-  if (result.practice_pages?.length) {
-    const picker = pagePicker(topic, result.practice_pages);
-    if (picker) detail.append(picker);
+  let matched = false;
+  for (const [kind, indices] of [['page', result.practice_pages], ['section', result.practice_sections]]) {
+    if (!indices?.length) continue;
+    const picker = pagePicker(topic, indices, kind, pick);
+    if (picker) {
+      detail.append(picker);
+      matched = true;
+    }
+  }
+  if (pick !== null) {
+    if (!matched) detail.append(element('p', '这条练习链接与当前教材记录不符，请重新选择。', 'meta'));
+    detail.append(button('查看此知识点的其他练习', () => select(id)));
   }
   for (const edition of topic.editions) {
     const label = [edition.name, edition.band, edition.volume, edition.location].filter(Boolean).join(' · ');
@@ -424,7 +453,7 @@ function remember(profile) {
 }
 
 function showStart(config = {}, location = '') {
-  const page = config.page;
+  const page = config.page || config.section;
   const single = config.topic || page;
   switchView('practice');
   const quiz = byId('quiz');
@@ -461,7 +490,8 @@ function showStart(config = {}, location = '') {
   }, 'primary'));
   quiz.replaceChildren(element('h2', single ? selectedTopic?.title : '按目录筛选的范围测评'),
     element('p', page ? [page.grade + ' 年级', page.edition, page.volume, page.chapter, location,
-      '只从所选页抽取一道基础题和一道迁移题。'].join(' · ') : config.topic ? '先做当前知识点的题。答题结果可能引导你检查先修知识。' :
+      config.section ? '只从所选栏目抽取一道基础题和一道迁移题。此组未绑定固定教材页。'
+        : '只从所选页抽取一道基础题和一道迁移题。'].join(' · ') : config.topic ? '先做当前知识点的题。答题结果可能引导你检查先修知识。' :
       (Object.values(scope).join(' · ') || '当前库的全部学科'), 'meta'), actions);
 }
 
@@ -715,8 +745,9 @@ document.querySelector('[data-view=practice]').addEventListener('click', () => s
 document.querySelector('[data-view=history]').addEventListener('click', () => run(showHistory));
 
 async function openLinkedTopic() {
-  const target = new URLSearchParams(location.hash.slice(1)).get('topic');
-  if (target) await select(target, false);
+  const params = new URLSearchParams(location.hash.slice(1));
+  const target = params.get('topic');
+  if (target) await select(target, false, params.get('pick'));
 }
 window.addEventListener('hashchange', () => run(openLinkedTopic));
 

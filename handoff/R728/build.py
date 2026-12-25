@@ -22,7 +22,7 @@ def render(template, data):
     return template.replace('<!--data-->', payload).encode()
 
 
-def workbook(rows, files):
+def workbook(rows, files, *, supplemental_audio=None):
     student, questions = [], {}
     classroom = [['组号', '练习号', '选练年级', '学科', '课堂任务', '难度', '题干']]
     answers = [['组号', '练习号', '可接受的反应或参考答案', '观察要点或解析']]
@@ -33,7 +33,7 @@ def workbook(rows, files):
     registration = [['组号', '原题练习号', '题库题号', '模式', '直接登记的课标条目']]
     routes = [['组号', '课堂关联起点', '关联', '关联知识点编号', '标题', '主年级', '学科', '理由', '基础题号', '迁移题号']]
     audio = [['原题练习号', '题库题号', '录音路径（相对教师目录）', '文本依据', '听力原文', '录音SHA256']]
-    recordings = {}
+    recordings = dict(supplemental_audio or {})
     with (CONTENT/'audio/english-listening-notes.csv').open(encoding='utf-8') as stream:
         for _, digest, basis, text in list(csv.reader(stream))[1:]:
             recordings[digest] = basis, text

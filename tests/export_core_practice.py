@@ -72,7 +72,7 @@ def answer(item):
     raise ValueError(item['id'])
 
 
-def listening_index(archive, content, questions, topics, recordings):
+def listening_scripts(content):
     scripts = {}
     for line in (content / 'audio/AUDIO-SOURCES.md').read_text('utf-8').splitlines():
         if line.startswith('| ') and '.wav' in line:
@@ -91,7 +91,11 @@ def listening_index(archive, content, questions, topics, recordings):
         if name in scripts and scripts[name] != text.strip():
             raise ValueError(f'Conflicting scripts: {name}')
         scripts[name] = text.strip()
+    return scripts
 
+
+def listening_index(archive, content, questions, topics, recordings):
+    scripts = listening_scripts(content)
     notes = {}
     with (content / 'audio/english-listening-notes.csv').open(encoding='utf-8') as f:
         for name, digest, basis, text in list(csv.reader(f))[1:]:

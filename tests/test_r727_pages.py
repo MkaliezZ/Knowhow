@@ -46,6 +46,11 @@ class PageIndex(unittest.TestCase):
         if {code: r['index'] for code, r in changes.items()} != R728_SLOTS:
             raise AssertionError('Unexpected R728 correction list or edition indices')
         pending = {(r['topic'], r['index']): code for code, r in changes.items()}
+        # Verify the live image links before reconstructing the R727 index,
+        # which excluded these reader/collection URLs from its fixed pages.
+        promoted = {(r['topic'], r['index']): r for r in read(HERE.parent / 'R729/changes.json')}
+        if len(promoted) != 62:
+            raise AssertionError('Unexpected number of R729 images')
         cls.restored = {}
         for path in [CONTENT / 'curriculum.json', *sorted((CONTENT / 'subjects').glob('*.json'))]:
             data = read(path)
@@ -67,6 +72,13 @@ class PageIndex(unittest.TestCase):
                 if any(k == key for k, _ in cls.aliases):
                     cls.variants[key] = topic['editions']
                 for index, book in enumerate(topic['editions']):
+                    if updated := promoted.pop((key, index), None):
+                        if (not has_page(book) or subject != '英语'
+                                or any(book[k] != v for k, v in updated['after'].items())):
+                            raise AssertionError((key, index))
+                        book = dict(book, **updated['before'])
+                        if has_page(book):
+                            raise AssertionError('Already a fixed page in R727')
                     if code := pending.pop((key, index), None):
                         change = changes[code]
                         before, after = change['before'], change['after']
@@ -93,6 +105,8 @@ class PageIndex(unittest.TestCase):
                             cls.expected[placement(year, key, book, book['diagnostic_questions'], band)] += 1
         if cls.restored.keys() != changes.keys():
             raise AssertionError(f'Missing or duplicate R728 placements: {changes.keys() - cls.restored.keys()}')
+        if promoted:
+            raise AssertionError(promoted.keys())
         cls.direct = standard_rows(cls.bank, cls.topics)
         cls.outcomes = curriculum_entries()
 

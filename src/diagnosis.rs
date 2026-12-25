@@ -129,7 +129,7 @@ fn grades(topic: &Topic, entry: &Edition) -> [u8; 2] {
 /// consistency check for stale pages, never a client-defined question pool.
 #[derive(Deserialize)]
 #[serde(deny_unknown_fields)]
-pub(crate) struct PageSelection {
+pub(crate) struct PracticeSelection {
     topic: String,
     grade: u8,
     edition: String,
@@ -140,7 +140,18 @@ pub(crate) struct PageSelection {
     diagnostic_questions: Vec<String>,
 }
 
-pub(crate) fn practice_pages(topic: &Topic) -> impl Iterator<Item = (usize, &Edition)> {
+/// A section can refer to a public sample, reading platform or original exercise.
+/// It must never be presented as a fixed textbook page.
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub(crate) enum PracticeKind {
+    Page,
+    Section,
+}
+
+pub(crate) fn practice_entries(
+    topic: &Topic,
+    kind: PracticeKind,
+) -> impl Iterator<Item = (usize, &Edition)> {
     let eligible =
         matches!(topic.subject.as_str(), "数学" | "英语") && (1..=9).contains(&topic.grade);
     topic.editions.iter().enumerate().filter(move |(_, page)| {
@@ -149,7 +160,7 @@ pub(crate) fn practice_pages(topic: &Topic) -> impl Iterator<Item = (usize, &Edi
             && page.unit.is_some()
             && page.chapter.is_some()
             && !page.diagnostic_questions.is_empty()
-            && page.has_page_reference()
+            && page.has_page_reference() == (kind == PracticeKind::Page)
     })
 }
 
@@ -305,9 +316,10 @@ impl Session {
         )
     }
 
-    pub(crate) fn start_on_page(
+    pub(crate) fn start_at_entry(
         graph: &Catalog,
-        choice: PageSelection,
+        choice: PracticeSelection,
+        kind: PracticeKind,
         budget: usize,
         question_seed: Option<u64>,
     ) -> Result<Self> {
@@ -316,7 +328,7 @@ impl Session {
             .get(&choice.topic)
             .context("请选择有效的知识点")?;
         ensure!((1..=9).contains(&choice.grade), "请选择一至九年级的教材");
-        let (_, page) = practice_pages(topic)
+        let (_, page) = practice_entries(topic, kind)
             .find(|(_, page)| {
                 let [first, last] = grades(topic, page);
                 (first..=last).contains(&choice.grade)
@@ -324,10 +336,13 @@ impl Session {
                     && page.volume == choice.volume
                     && page.unit.as_ref() == Some(&choice.unit)
                     && page.chapter.as_ref() == Some(&choice.chapter)
-                    && page.reference.as_ref() == Some(&choice.reference)
+                    && page.reference.as_deref().unwrap_or_default() == choice.reference
                     && page.diagnostic_questions == choice.diagnostic_questions
             })
-            .context("未找到这一页的配套题组，请刷新知识点后重新选页")?;
+            .context(match kind {
+                PracticeKind::Page => "未找到这一页的配套题组，请刷新知识点后重新选页",
+                PracticeKind::Section => "未找到这一栏的配套题组，请刷新知识点后重新选栏",
+            })?;
         let questions = page.diagnostic_questions.iter().cloned().collect();
         Self::start_with_questions(
             graph,
@@ -916,12 +931,12 @@ mod tests {
         let graph = Catalog::embedded().unwrap();
         let mut counts = BTreeMap::new();
         for topic in graph.topics.values() {
-            for (_, page) in practice_pages(topic) {
+            for (_, page) in practice_entries(topic, PracticeKind::Page) {
                 assert!(matches!(topic.subject.as_str(), "数学" | "英语"));
                 assert!(topic.grade <= 9 && page.has_page_reference());
                 let [low, high] = grades(topic, page);
                 for grade in low..=high.min(9) {
-                    let choice = PageSelection {
+                    let choice = PracticeSelection {
                         topic: topic.id.clone(),
                         grade,
                         edition: page.name.clone(),
@@ -931,7 +946,9 @@ mod tests {
                         reference: page.reference.clone().unwrap(),
                         diagnostic_questions: page.diagnostic_questions.clone(),
                     };
-                    let mut session = Session::start_on_page(&graph, choice, 2, Some(4)).unwrap();
+                    let mut session =
+                        Session::start_at_entry(&graph, choice, PracticeKind::Page, 2, Some(4))
+                            .unwrap();
                     assert_eq!(session.focus, [topic.id.as_str()]);
                     let ids = &session.chapter_questions[&topic.id];
                     assert_eq!(ids, &page.diagnostic_questions.iter().cloned().collect());
@@ -952,6 +969,49 @@ mod tests {
             }
         }
         eprintln!("Grade-expanded practice records {:?}", counts);
+    }
+
+    #[test]
+    fn unpaged_sections_use_their_own_pairs_and_cannot_be_requested_as_pages() {
+        let graph = Catalog::embedded().unwrap();
+        let mut counts = BTreeMap::new();
+        let mut no_url = 0;
+        for topic in graph.topics.values() {
+            for (_, entry) in practice_entries(topic, PracticeKind::Section) {
+                assert!(!entry.has_page_reference() && topic.grade <= 9);
+                let [low, high] = grades(topic, entry);
+                for grade in low..=high.min(9) {
+                    let choice = || PracticeSelection {
+                        topic: topic.id.clone(),
+                        grade,
+                        edition: entry.name.clone(),
+                        volume: entry.volume.clone(),
+                        unit: entry.unit.clone().unwrap(),
+                        chapter: entry.chapter.clone().unwrap(),
+                        reference: entry.reference.clone().unwrap_or_default(),
+                        diagnostic_questions: entry.diagnostic_questions.clone(),
+                    };
+                    let create =
+                        |input, kind| Session::start_at_entry(&graph, input, kind, 2, Some(42));
+                    assert!(create(choice(), PracticeKind::Page).is_err());
+                    let mut stale = choice();
+                    stale.diagnostic_questions.pop();
+                    assert!(create(stale, PracticeKind::Section).is_err());
+                    let mut session = create(choice(), PracticeKind::Section).unwrap();
+                    for transfer in [false, true] {
+                        let q = session.next(&graph).unwrap();
+                        assert_eq!(q.transfer, transfer);
+                        assert!(entry.diagnostic_questions.contains(&q.id));
+                        submit_incorrect(&mut session, &graph);
+                    }
+                    assert!(session.next(&graph).is_none());
+                    *counts.entry(topic.subject.as_str()).or_insert(0) += 1;
+                    no_url += usize::from(entry.reference.is_none());
+                }
+            }
+        }
+        assert_eq!(counts, BTreeMap::from([("数学", 2), ("英语", 131)]));
+        assert_eq!(no_url, 13);
     }
 
     #[test]

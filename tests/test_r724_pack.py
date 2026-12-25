@@ -21,6 +21,10 @@ class Workbook(unittest.TestCase):
 
     def test_older_ids_and_additional_evidence(self):
         early = early_evidence()
+        # R729 adds 11 Grade 7 past-tense items, four also indexed by vocabulary.
+        later = {(q, section) for q, section in early if '.r729-g7-past-' in q}
+        self.assertEqual((len(later), len({q for q, _ in later})), (15, 11))
+        early -= later
         self.assertEqual(Counter(q.split('.')[0] for q, _ in early), {'math': 19, 'english': 1792})
         with ZipFile(BASE) as old, ZipFile(VERIFY['PACK']) as new:
             def evidence(z):

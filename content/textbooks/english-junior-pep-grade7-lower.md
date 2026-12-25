@@ -2,7 +2,9 @@
 
 核对国家中小学智慧教育平台上的人民教育出版社学生用书。八个正式单元为印刷第 1–64 页。Reading Plus 为第 65–73 页，听力原稿为第 74–82 页。平台图片序号比印刷页码多 9。
 
-下方逐页对照表的 107 处栏目关联 40 个不同知识点与 219 道去重诊断题。49 处栏目两类题均可播放录音，33 处还列有教师观察方法。各单元涵盖课内听说、语音、语法、读写、项目与 Reading Plus。印刷第 55、70、83 页使用国家平台阅读器定位，按原书页码查看。
+下方逐页表选列 107 个栏目名，其中 49 处栏目两类题均可播放录音，33 处还列有教师观察方法。各单元涵盖课内听说、语音、语法、读写、项目与 Reading Plus。按本版七下全册统计，当前登记 229 处教材定位，其中 198 处单列基础题与迁移题，另 31 处为单元定位。全册关联 119 个知识点、382 道去重诊断题和 52 段录音。
+
+R729 将印刷第 55、70、83 页的阅读器链接改为点读宝公开书影。第 55 页从农场出游流程图过渡到个人日记，第 70 页根据短文订正天气与心情的说法。第 83 页表 1 可直接查到 a、ay 的 /eɪ/ 例词，选练定位由第 83–85 页收窄到第 83 页。配套录音由项目独立制作。
 
 选择英语、七年级、人教版初中英语（新教材）和七年级下册，可用下表中的栏目名开始范围测评。每个栏目至少有一道基础题与一道迁移题。口头交谈、成篇写作、项目作品和逐音朗读继续依据学生本人完成的任务取证。
 
@@ -10,7 +12,7 @@
 
 ## 按原页补练
 
-本册登记的 69 个知识点均有本版同页基础题和迁移题。下表列出 19 项按原页补练。
+首批按原页补练时，登记的 69 个知识点均有本版同页基础题和迁移题。下表保留该批 19 项补练。
 
 | 教材栏目和印刷页 | 学习任务 |
 | --- | --- |
@@ -144,7 +146,7 @@
 | U6 · Section B · 阅读两地天气帖子 | 把帖子中的时段、地点、实况和可能性逐项对应。 | — | [第 46 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/55.jpg) |
 | U6 · Section B · 对照表与天气描述 | 从两个不同时点的实况写出准备对比的变化。 | 把两地两时段的实况写进一张表，录一条新播报，核对其改变信息。 | [第 47 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/56.jpg) |
 | U6 · Project · 播报现场天气 | 按实况、可能变化、地点和时段写成播报。 | 小组依据模拟观测卡现场播报。听者分别复述地点、时间与不确定信息。 | [第 48 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/57.jpg) |
-| U6 · Reading Plus · 天气和心情 | 阅读英语材料，用其中给出的情境解释天气与人的感受。 | — | [第 70 页](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f12c902-f141-4ae2-9dcb-e2c504a7783b&catalogType=tchMaterial&subCatalog=dzjc) |
+| U6 · Reading Plus · 天气和心情 | 阅读英语材料，用其中给出的情境解释天气与人的感受。 | — | [第 70 页](https://www.ai2book.com/media/media/%E4%BA%BA%E6%95%99%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45690/pages/page_070_pid_110922/page.jpg?v=1789708575) |
 
 ## Unit 7 A Day to Remember
 
@@ -157,7 +159,7 @@
 | U7 · Section A · 重述一次参观 | 从对话核对参观过程，并说清信息来自哪里。 | 任选一次参观，用先后线索和一个信息来源复述，听者可以提出核实问题。 | [第 52 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/61.jpg) |
 | U7 · Grammar Focus · 一般过去时和 did 问答 | 从时间表达选过去时，区分过去式和 did 后的动词原形。 | — | [第 53 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/62.jpg) |
 | U7 · Section B · 阅读出游日记 | 从日记中找关键事件和活动顺序，分辨事后感受。 | — | [第 54 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/63.jpg) |
-| U7 · Section B · 流程图与写日记 | 从活动流程图选择证据，记录实际顺序和一项感受。 | 独立写一则日记并核对是否把事件按时间组织，是否把感想与所见分清。 | [第 55 页](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f12c902-f141-4ae2-9dcb-e2c504a7783b&catalogType=tchMaterial&subCatalog=dzjc) |
+| U7 · Section B · 流程图与写日记 | 从活动流程图选择证据，记录实际顺序和一项感受。 | 独立写一则日记并核对是否把事件按时间组织，是否把感想与所见分清。 | [第 55 页](https://www.ai2book.com/media/media/%E4%BA%BA%E6%95%99%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45690/pages/page_055_pid_110543/page.jpg?v=1789708574) |
 | U7 · Project · 接龙讲难忘的一天 | 继续故事时沿已知时间线和人物行动往下讲。 | 每人添加一句。交接前复述一个已有线索，避免前后关系冲突。 | [第 56 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/65.jpg) |
 | U7 · Reading Plus · 日食观察日记 | 读观察过程，区分实际看到、别人报告和事后推断。 | — | [第 71 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/80.jpg) |
 
@@ -188,7 +190,7 @@
 | Listening Scripts · Unit 6 Rain or Shine | 按教材听力原稿找到对应单元。播放原创短段后，逐项核对关键事实、时间或表达。 | — | [第 79 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/88.jpg)–[第 80 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/89.jpg) |
 | Listening Scripts · Unit 7 A Day to Remember | 按教材听力原稿找到对应单元。播放原创短段后，逐项核对关键事实、时间或表达。 | — | [第 80 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/89.jpg)–[第 81 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/90.jpg) |
 | Listening Scripts · Unit 8 Once upon a Time | 按教材听力原稿找到对应单元。播放原创短段后，逐项核对关键事实、时间或表达。 | — | [第 81 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/90.jpg)–[第 82 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/91.jpg) |
-| 语音附录 · 元音拼写与读音 | 在附录表中按音标核对 a、e、i、o、u 及相应字母组合。 | — | [第 83–85 页](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f12c902-f141-4ae2-9dcb-e2c504a7783b&catalogType=tchMaterial&subCatalog=dzjc) |
+| 语音附录 · 元音拼写与读音 | 从表 1 的 a 和 ay 例词辨认 /eɪ/，再比较 al、aw 的读音。 | — | [第 83 页](https://www.ai2book.com/media/media/%E4%BA%BA%E6%95%99%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC_45690/pages/page_083_pid_111168/page.jpg?v=1789708575) |
 | 语音附录 · 辅音组和句中轻读 | 在拼读表查辅音，再用范读核对常见连接词的弱读。 | — | [第 86 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/95.jpg) |
 | 语音附录 · 同化及节奏 | 从范读还原同化音对应的两个词，复习句中节奏。 | 用教师或出版社配套示范练习附录中的同化与节奏。 | [第 87 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/96.jpg) |
 | 语法附录 · 名词、代词与数量 | 查可数与不可数或可独立使用的物主代词，结合句子确认用法。 | — | [第 88 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/97.jpg)–[第 90 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/99.jpg) |

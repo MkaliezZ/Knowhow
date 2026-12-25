@@ -2,7 +2,7 @@
 
 本册为国家中小学智慧教育平台的外研版六三学制八年级下册，教材标记根据 2022 年版课程标准修订。题证按现行义务教育英语课程标准登记。平台图号为印刷页加五。 [国家平台学生用书](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e97b46fe-ed57-9d08-5533-60ff4bb437ae&catalogType=tchMaterial&subCatalog=tchMaterial) · [教材封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/1.jpg) · [范围与顺序上](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/5.jpg) · [范围与顺序下](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/6.jpg)
 
-筛选英语、八年级、外研版初中英语（新教材）、八年级下册，可按六个单元、附录或指定栏目练习。正文和附录活动可按 152 处定位检索，其中首批新编 80 道题、26 道带录音。全册关联 47 个知识点和 808 道唯一诊断题。朗读、访谈、课内写作、汇报和公益计划等过程性目标可按末列取证。
+筛选英语、八年级、外研版初中英语（新教材）、八年级下册，可按六个单元、附录或指定栏目练习。正文和附录活动可按 152 处定位检索，其中首批新编 80 道题、26 道带录音。按本版八下全册统计，当前登记 828 处教材定位，关联 148 个知识点、1,012 道去重诊断题和 27 段录音。朗读、访谈、课内写作、汇报和公益计划等过程性目标可按末列取证。
 
 ## Unit 1 Career talks
 
@@ -109,8 +109,8 @@
 | Unit 5 · Developing ideas · 听力主旨 | 听英语自然导览时分开测量记录与讲者的意见（听力） | [第 73 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/78.jpg) | — |
 | Unit 5 · Developing ideas · Pronunciation | 听英语主要重音并核对同形词用法和复合词边界（听力） | [第 73 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/78.jpg) | 辨音后用另一组词和同伴核对读法。 |
 | Unit 5 · Developing ideas · 听力细节 | 听英语自然导览时分开测量记录与讲者的意见（听力） | [第 74 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/79.jpg) | — |
-| Unit 5 · Developing ideas · 情境交流 | 用英语为自然现象提出可检验的解释并保留不确定性 | [第 75 页公开页图](https://www.ai2book.com/diandu/book/45833?p=121874) | 更换一项场景条件，再用英语说明自己依据的信息。 |
-| Unit 5 · Learning to learn · 按证据标明可能性 | 用情态词保留不确定性，并找出可比较的条件 | [第 75 页公开页图](https://www.ai2book.com/diandu/book/45833?p=121874) | 将英语推测写成一句可检验的假设，检查验证方法有没有混入第二个变量。 |
+| Unit 5 · Developing ideas · 情境交流 | 用英语为自然现象提出可检验的解释并保留不确定性 | [第 75 页公开页图](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC2026%E6%98%A5_45833/pages/page_075_pid_121874/page.jpg?v=1789708835) | 更换一项场景条件，再用英语说明自己依据的信息。 |
+| Unit 5 · Learning to learn · 按证据标明可能性 | 用情态词保留不确定性，并找出可比较的条件 | [第 75 页公开页图](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC2026%E6%98%A5_45833/pages/page_075_pid_121874/page.jpg?v=1789708835) | 将英语推测写成一句可检验的假设，检查验证方法有没有混入第二个变量。 |
 | Unit 5 · Developing ideas · Reading for writing | 从英语小传选出转折经历与可证实的贡献 | [第 76 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/81.jpg) | — |
 | Unit 5 · Developing ideas · 写作线索 | 从英语小传选出转折经历与可证实的贡献 | [第 77 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/82.jpg) | — |
 | Unit 5 · Developing ideas · 核对写作材料 | 从英语小传选出转折经历与可证实的贡献 | [第 78 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e97b46fe-ed57-9d08-5533-60ff4bb437ae.t/zh-CN/1772113325439/transcode/image/83.jpg) | — |
@@ -195,7 +195,9 @@
 
 学生可从二十四节气记录解释本地实践的实际条件，也可以先看吐鲁番坎儿井的输水剖面，再用英语说明地下渠道的作用与来水约束。 [联合国教科文组织二十四节气决定](https://ich.unesco.org/en/Decisions/11.COM/10.b.6) · [吐鲁番坎儿井资料](https://whc.unesco.org/en/tentativelists/5347/)
 
-印刷第 75 页的情境交流和学习策略均有独立题组。国家平台第 75 页的图像地址返回 403，采用点读宝的公开页图，并比对了国家平台封面与第 74、76 页的内容、版式和页码。 [第 75 页公开页图](https://www.ai2book.com/diandu/book/45833?p=121874)
+印刷第 75 页有两组独立选练。活动 4 让同伴讨论一种尚未解开的自然现象，Learning to learn 提示用 could、may、might 等表达可能性。[课堂题](../../handoff/R729/fltrp.json) E8-12893 和 E8-12894 先让学生提出一种可能的解释，再说怎样观察才能核实。验证方法属于课堂拓展，活动 3 的听力表格仍须配合原录音。
+
+原核查时国家平台第 75 页的图像地址返回 403，采用点读宝公开书影，已比对国家平台封面及第 74、76 页的内容、版式和页码。R729 将本页两处阅读器定位改为原图直链。 [第 75 页公开页图](https://www.ai2book.com/media/media/%E5%A4%96%E7%A0%94%E7%89%88%E8%8B%B1%E8%AF%AD%E8%AF%BE%E6%9C%AC2026%E6%98%A5_45833/pages/page_075_pid_121874/page.jpg?v=1789708835)
 
 
 ### 书后词汇与专名逐项练习
