@@ -1,0 +1,528 @@
+[
+  {
+    "id": 11,
+    "file": "content/subjects/math.json",
+    "grade": 1,
+    "topic_grade": 2,
+    "title": "用计数单位拆解整数",
+    "topic": "math.place-value",
+    "index": 1,
+    "original": {
+      "name": "人教版（2022课标）",
+      "volume": "一年级下册",
+      "location": "第83页 · 复习与关联",
+      "unit": "复习与关联",
+      "grade": 1,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/88.jpg"
+    },
+    "reason": "no_same_page",
+    "donor_indices": [
+      4
+    ],
+    "scope": {
+      "unit": "复习与关联",
+      "scope_indices": [],
+      "mode": "skipped",
+      "grade": 1,
+      "band": "小学"
+    },
+    "lesson": {
+      "id": 11,
+      "topic": "math.place-value",
+      "note": "一年级下册第 83 页用成捆和散放的小棒、数位表表示 25，并从 99 再添 1。练习换了数量，先说每个数字表示多少，再处理满十换捆。",
+      "basic": {
+        "prompt": "小棒每 10 根扎一捆。桌上有 4 捆和 7 根散棒。共有多少根？十位上的数字表示多少根？",
+        "answer": "共 47 根，十位上的 4 表示 40 根。",
+        "explanation": "一捆是一个十。4 捆是 4 个十，再加 7 个一，就是 47。"
+      },
+      "transfer": {
+        "prompt": "袋中有 5 捆小棒和 9 根散棒，每捆 10 根。又放进 1 根，把够 10 根的散棒扎成新的一捆。现在有几捆、几根散棒？这个数的个位为什么写 0？",
+        "answer": "有 6 捆，散棒 0 根。共 60 根，没有剩下的单根，所以个位写 0。",
+        "explanation": "9 根和新放入的 1 根正好凑成 1 捆。现在有 6 个十、0 个一。"
+      }
+    },
+    "sha256": "8026dbdcef929ba9db421db45f7681fcb123b7ac696844995ce0903d0befb573",
+    "section": "第一学段 · 数与代数 · 内容要求 1. 数与运算（1） · 印刷第18页",
+    "current": {
+      "name": "人教版（2022课标）",
+      "volume": "一年级下册",
+      "location": "第83页 · 复习与关联",
+      "unit": "复习与关联",
+      "grade": 1,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/88.jpg",
+      "chapter": "复习与关联",
+      "diagnostic_questions": [
+        "math.place-value.r723-unit-11-basic",
+        "math.place-value.r723-unit-11-transfer"
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "file": "content/subjects/math.json",
+    "grade": 1,
+    "topic_grade": 2,
+    "title": "把十个一重新组合成一个十",
+    "topic": "math.addition-regroup-ten",
+    "index": 1,
+    "original": {
+      "name": "人教版（2022课标）",
+      "volume": "一年级下册",
+      "location": "第83页 · 复习与关联",
+      "unit": "复习与关联",
+      "grade": 1,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/88.jpg"
+    },
+    "reason": "no_same_page",
+    "donor_indices": [
+      4
+    ],
+    "scope": {
+      "unit": "复习与关联",
+      "scope_indices": [],
+      "mode": "skipped",
+      "grade": 1,
+      "band": "小学"
+    },
+    "lesson": {
+      "id": 50,
+      "topic": "math.addition-regroup-ten",
+      "note": "一年级下册第 83 页将 46 加 35 的竖式与小棒图并列，图中把个位的十根散棒合成一捆。练习要求解释进位的来源。",
+      "basic": {
+        "prompt": "算 27＋15 时，个位的 7 个一和 5 个一合起来有几个一？把其中 10 个一换成 1 个十后，个位写几，十位要多算几个十？",
+        "answer": "合起来是 12 个一。个位写 2，十位多算 1 个十。",
+        "explanation": "12 个一能换成 1 个十和 2 个一。进到十位的 1 表示新凑出的一个十。"
+      },
+      "transfer": {
+        "prompt": "一班收集了 38 张卡，二班收集了 24 张。小雨算出个位写 2，又把 3 个十和 2 个十相加，得到 52 张。她漏算了什么？请改正并说明。",
+        "answer": "漏算了 8＋4 凑出的 1 个十。两班共 62 张。",
+        "explanation": "8＋4 是 12，留下 2 个一，另有 1 个十。十位合计 3＋2＋1＝6，组成 62。"
+      }
+    },
+    "sha256": "8026dbdcef929ba9db421db45f7681fcb123b7ac696844995ce0903d0befb573",
+    "section": "第一学段 · 数与代数 · 内容要求 1. 数与运算（4） · 印刷第18页",
+    "current": {
+      "name": "人教版（2022课标）",
+      "volume": "一年级下册",
+      "location": "第83页 · 复习与关联",
+      "unit": "复习与关联",
+      "grade": 1,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/88.jpg",
+      "chapter": "复习与关联",
+      "diagnostic_questions": [
+        "math.addition-regroup-ten.r723-unit-50-basic",
+        "math.addition-regroup-ten.r723-unit-50-transfer"
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "file": "content/subjects/math.json",
+    "grade": 1,
+    "topic_grade": 2,
+    "title": "在不够减处退一位再分解",
+    "topic": "math.integer-carry-borrow",
+    "index": 1,
+    "original": {
+      "name": "人教版（2022课标）",
+      "volume": "一年级下册",
+      "location": "第83页 · 复习与关联",
+      "unit": "复习与关联",
+      "grade": 1,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/88.jpg"
+    },
+    "reason": "no_same_page",
+    "donor_indices": [
+      3
+    ],
+    "scope": {
+      "unit": "复习与关联",
+      "scope_indices": [],
+      "mode": "skipped",
+      "grade": 1,
+      "band": "小学"
+    },
+    "lesson": {
+      "id": 54,
+      "topic": "math.integer-carry-borrow",
+      "note": "一年级下册第 83 页用拆开一捆小棒说明 34 减 18 的退位过程。这里先说清拆捆后十位和个位怎样变，再用这种方法解决取物问题。",
+      "basic": {
+        "prompt": "算 43－18，个位的 3 不够减 8。把 43 里的 1 个十拆成 10 个一后，43 变成几个十和几个一？再算出差。",
+        "answer": "变成 3 个十和 13 个一，差是 25。",
+        "explanation": "拆开 1 个十后，十位剩 3 个十。13 个一减 8 个一剩 5 个一，3 个十减 1 个十剩 2 个十。"
+      },
+      "transfer": {
+        "prompt": "每盒装满 10 支笔。原有 6 满盒和 2 支散笔，要送出 27 支。只打开 1 盒，怎样拿出这些笔？最后还剩多少支？",
+        "answer": "先打开 1 盒，得到 5 满盒和 12 支散笔。送出 2 满盒和 7 支散笔，还剩 35 支。",
+        "explanation": "2 支散笔不够拿 7 支，打开 1 盒就多了 10 支散笔。送出后剩 3 满盒和 5 支散笔。"
+      }
+    },
+    "sha256": "8026dbdcef929ba9db421db45f7681fcb123b7ac696844995ce0903d0befb573",
+    "section": "第一学段 · 数与代数 · 内容要求 1. 数与运算（4） · 印刷第18页",
+    "current": {
+      "name": "人教版（2022课标）",
+      "volume": "一年级下册",
+      "location": "第83页 · 复习与关联",
+      "unit": "复习与关联",
+      "grade": 1,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/88.jpg",
+      "chapter": "复习与关联",
+      "diagnostic_questions": [
+        "math.integer-carry-borrow.r723-unit-54-basic",
+        "math.integer-carry-borrow.r723-unit-54-transfer"
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "file": "content/subjects/math.json",
+    "grade": 2,
+    "topic_grade": 3,
+    "title": "区分等分除和包含除中的未知量",
+    "topic": "math.division-sharing-vs-grouping",
+    "index": 2,
+    "original": {
+      "name": "人教版（2022课标）",
+      "volume": "二年级下册",
+      "location": "第24页 · 数量间的乘除关系",
+      "unit": "数量间的乘除关系",
+      "grade": 2,
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1897b18-b302-4e8d-9fd4-40915c4b05c2.t/zh-CN/1772437368178/transcode/image/29.jpg"
+    },
+    "reason": "no_same_page",
+    "donor_indices": [
+      6
+    ],
+    "scope": {
+      "unit": "数量间的乘除关系",
+      "scope_indices": [],
+      "mode": "skipped",
+      "grade": 2,
+      "band": "小学"
+    },
+    "lesson": {
+      "id": 89,
+      "topic": "math.division-sharing-vs-grouping",
+      "note": "二年级下册第 24 页把按盒求每盒杯数和按单价求可买个数并列。练习保留两种不同的未知量，要求在答案中写清单位。",
+      "basic": {
+        "prompt": "有 24 颗珠子，平均放进 6 个小袋。求的是每袋几颗，还是能装几袋？请列式并写出答案。",
+        "answer": "求每袋几颗。24÷6＝4，每袋 4 颗。",
+        "explanation": "已知总数和袋数，把珠子平均分成 6 份，商表示每份的珠子数。"
+      },
+      "transfer": {
+        "prompt": "甲把 20 朵纸花平均分给 5 人。乙把另外 20 朵纸花每 5 朵扎成一束，全部扎完。两人都写了 20÷5＝4。算式中的 5 和 4 在两种做法里各表示什么？",
+        "answer": "甲的 5 是人数，4 是每人得到的花朵数。乙的 5 是每束的花朵数，4 是扎成的束数。",
+        "explanation": "甲知道分几份，要求每份有多少。乙知道每份有多少，要求能分几份。相同的商要按问题写单位。"
+      }
+    },
+    "sha256": "1c5389426cc481f4416ef9c885a7339eaf8b50cf8beec43ab0ded50603580750",
+    "section": "第一学段 · 数与代数 · 数量关系学业要求 · 说清计算结果所指的量 · 印刷第19页",
+    "current": {
+      "name": "人教版（2022课标）",
+      "volume": "二年级下册",
+      "location": "第24页 · 数量间的乘除关系",
+      "unit": "数量间的乘除关系",
+      "grade": 2,
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1897b18-b302-4e8d-9fd4-40915c4b05c2.t/zh-CN/1772437368178/transcode/image/29.jpg",
+      "chapter": "数量间的乘除关系",
+      "diagnostic_questions": [
+        "math.division-sharing-vs-grouping.r723-unit-89-basic",
+        "math.division-sharing-vs-grouping.r723-unit-89-transfer"
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "file": "content/subjects/math.json",
+    "grade": 2,
+    "topic_grade": 3,
+    "title": "区分等分除和包含除中的未知量",
+    "topic": "math.division-sharing-vs-grouping",
+    "index": 3,
+    "original": {
+      "name": "人教版（2022课标）",
+      "volume": "二年级下册",
+      "location": "第83页 · 数学连环画",
+      "unit": "数学连环画",
+      "grade": 2,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1897b18-b302-4e8d-9fd4-40915c4b05c2.t/zh-CN/1772437368178/transcode/image/88.jpg"
+    },
+    "reason": "no_same_page",
+    "donor_indices": [
+      6
+    ],
+    "scope": {
+      "unit": "数学连环画",
+      "scope_indices": [],
+      "mode": "skipped",
+      "grade": 2,
+      "band": "小学"
+    },
+    "lesson": {
+      "id": 90,
+      "topic": "math.division-sharing-vs-grouping",
+      "note": "二年级下册第 83 页的连环画用一批罐头和每天吃的数量求够吃的整天数，再追问两天的用量。练习用新故事对照按每天用量分组与按天数平分。",
+      "basic": {
+        "prompt": "故事第一格画了 14 张彩纸。第二格写着每天做手工要用 4 张。第三格要写“够用几个整天，还剩几张”。请写出这一格的算式和结论。",
+        "answer": "14÷4＝3（天）……2（张）。够用 3 个整天，还剩 2 张。",
+        "explanation": "每 4 张是一整天的用量。3 天用去 12 张，余下的 2 张不够再用一整天。"
+      },
+      "transfer": {
+        "prompt": "小兔带了 18 根胡萝卜。故事甲写“每天吃 3 根，能吃几天？”故事乙写“平均分成 3 天吃完，每天吃几根？”请给两段故事各写一句结尾，说明为什么两个 6 的单位不同。",
+        "answer": "甲能吃 6 天，乙每天吃 6 根。甲求天数，乙求每天吃的根数。",
+        "explanation": "两题都是 18÷3＝6。甲的 3 是每天的根数，乙的 3 是天数，所以商所表示的量也不同。"
+      }
+    },
+    "sha256": "3b3a69b5befadacc18d3919152cd3873fdf374ae7e5ce0026c2a26082e084c7b",
+    "section": "第一学段 · 数与代数 · 数量关系学业要求 · 说清计算结果所指的量 · 印刷第19页",
+    "current": {
+      "name": "人教版（2022课标）",
+      "volume": "二年级下册",
+      "location": "第83页 · 数学连环画",
+      "unit": "数学连环画",
+      "grade": 2,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1897b18-b302-4e8d-9fd4-40915c4b05c2.t/zh-CN/1772437368178/transcode/image/88.jpg",
+      "chapter": "数学连环画",
+      "diagnostic_questions": [
+        "math.division-sharing-vs-grouping.r723-unit-90-basic",
+        "math.division-sharing-vs-grouping.r723-unit-90-transfer"
+      ]
+    }
+  },
+  {
+    "id": 133,
+    "file": "content/subjects/math.json",
+    "grade": 1,
+    "topic_grade": 2,
+    "title": "用相反的运算核对加法和减法",
+    "topic": "math.check-subtraction-using-inverse-addition",
+    "index": 0,
+    "original": {
+      "name": "人教版（2022课标）",
+      "volume": "一年级下册",
+      "location": "第8页 · 20以内的退位减法",
+      "unit": "20以内的退位减法",
+      "grade": 1,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/13.jpg"
+    },
+    "reason": "no_same_page",
+    "donor_indices": [
+      2
+    ],
+    "scope": {
+      "unit": "20以内的退位减法",
+      "scope_indices": [],
+      "mode": "skipped",
+      "grade": 1,
+      "band": "小学"
+    },
+    "lesson": {
+      "id": 133,
+      "topic": "math.check-subtraction-using-inverse-addition",
+      "note": "一年级下册第 8 页是退位减法单元的气球、风车和金鱼情境图。以下数量、买卖过程和用加法验算的要求都是课堂延伸，原图没有列出这些验算题。",
+      "basic": {
+        "prompt": "摊上原有 13 只气球，卖出 6 只，还剩几只？请把剩下的和卖出的合起来，检查是否与原有只数相同。",
+        "answer": "13－6＝7，还剩 7 只。7＋6＝13，与原有只数相同。",
+        "explanation": "把剩下的 7 只和卖出的 6 只合起来，正好还原原来的 13 只。"
+      },
+      "transfer": {
+        "prompt": "摊主原有 15 个风车，卖出 8 个。记事本写“还剩 6 个”。先用一道加法说明这条记录对不对，再写出正确的剩余个数和检查算式。",
+        "answer": "6＋8＝14，和原有的 15 个对不上。应剩 7 个，7＋8＝15。",
+        "explanation": "卖出和剩下的总数应等于原有数。原记录合起来少 1 个，所以要把剩下的数量改成 7 个。"
+      }
+    },
+    "sha256": "90dbdf82ae11e78dea81d17d78c3d2097b7e63cc32ee59166b90b3a36513b12e",
+    "section": "第一学段 · 数与代数 · 内容要求 1. 数与运算（3） · 印刷第18页",
+    "current": {
+      "name": "人教版（2022课标）",
+      "volume": "一年级下册",
+      "location": "第8页 · 20以内的退位减法，借气球和风车情境延伸练习加法验算。",
+      "unit": "20以内的退位减法",
+      "grade": 1,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/13.jpg",
+      "chapter": "20以内的退位减法",
+      "diagnostic_questions": [
+        "math.check-subtraction-using-inverse-addition.r723-unit-133-basic",
+        "math.check-subtraction-using-inverse-addition.r723-unit-133-transfer"
+      ]
+    }
+  },
+  {
+    "id": 225,
+    "file": "content/subjects/math.json",
+    "grade": 3,
+    "topic_grade": 4,
+    "title": "看乘除与括号确定混合算式先算哪一组",
+    "topic": "math.mixed-operations-priority-and-parentheses",
+    "index": 4,
+    "original": {
+      "name": "人教版（2022课标）",
+      "volume": "三年级上册",
+      "location": "第92页起 · 复习与关联",
+      "unit": "复习与关联",
+      "grade": 3,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33c8d495-9862-4e19-aab9-61d2af08608a.t/zh-CN/1787023027022/transcode/image/97.jpg"
+    },
+    "reason": "no_same_page",
+    "donor_indices": [
+      6
+    ],
+    "scope": {
+      "unit": "复习与关联",
+      "scope_indices": [],
+      "mode": "skipped",
+      "grade": 3,
+      "band": "小学"
+    },
+    "lesson": {
+      "id": 225,
+      "topic": "math.mixed-operations-priority-and-parentheses",
+      "note": "三年级上册第 92 页的复习图列出从左往右、先乘除后加减、先算括号内三类顺序。题中换用新算式，要求解释第一步。",
+      "basic": {
+        "prompt": "计算 28－4×5 和（28－4）×5。请分别写出先算哪一步，再写出结果。",
+        "answer": "28－4×5 先算 4×5，结果是 8。（28－4）×5 先算 28－4，结果是 120。",
+        "explanation": "没有括号时先算乘法，28－20＝8。有括号时先算括号内的减法，24×5＝120。"
+      },
+      "transfer": {
+        "prompt": "老师原有 18 支铅笔，又买来 12 支，把全部铅笔平均分给 6 个小组。小东列成 18＋12÷6。只添一对括号把它改对，再说明原算式为什么不合题意。",
+        "answer": "应为（18＋12）÷6＝5，每组 5 支。原算式只把新买的 12 支平均分了。",
+        "explanation": "题目说分的是全部铅笔，先合计成 30 支，再平均分成 6 份。括号把求总数这一步放在前面。"
+      }
+    },
+    "sha256": "cee2a39246f91390c35a5b2200d136e938c1e023648b87687b097e42b7a4a3e7",
+    "section": "第二学段 · 数与代数 · 数与运算学业要求 · 解释运算的次序及运算间关系 · 印刷第22页",
+    "current": {
+      "name": "人教版（2022课标）",
+      "volume": "三年级上册",
+      "location": "第92页起 · 复习与关联",
+      "unit": "复习与关联",
+      "grade": 3,
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33c8d495-9862-4e19-aab9-61d2af08608a.t/zh-CN/1787023027022/transcode/image/97.jpg",
+      "chapter": "复习与关联",
+      "diagnostic_questions": [
+        "math.mixed-operations-priority-and-parentheses.r723-unit-225-basic",
+        "math.mixed-operations-priority-and-parentheses.r723-unit-225-transfer"
+      ]
+    }
+  },
+  {
+    "id": 259,
+    "file": "content/subjects/math.json",
+    "grade": 3,
+    "topic_grade": 4,
+    "title": "用同周长的不同长宽检验面积会不会相同",
+    "topic": "math.perimeter-area-separate-under-fixed-boundary",
+    "index": 0,
+    "original": {
+      "name": "人教版（2022课标）",
+      "volume": "三年级下册",
+      "location": "第45页 · 比较相同面积的拼法的周长",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8666a8bd-a0e7-49aa-ba07-bf419ceead24.t/zh-CN/1772437368975/transcode/image/50.jpg",
+      "grade": 3,
+      "unit": "长方形和正方形"
+    },
+    "reason": "no_same_page",
+    "donor_indices": [
+      1
+    ],
+    "scope": {
+      "unit": "长方形和正方形",
+      "scope_indices": [],
+      "mode": "skipped",
+      "grade": 3,
+      "band": "小学"
+    },
+    "lesson": {
+      "id": 259,
+      "topic": "math.minimize-the-perimeter-of-an-array-with-a-fixed-number-of-square-units",
+      "note": "三年级下册第 45 页用 16 张同样大的正方形纸片拼成长方形或正方形，比较周长。按原页改用固定纸片数的知识点，不把条件倒换为固定周长。",
+      "basic": {
+        "prompt": "用 12 张边长 1 厘米的正方形纸片，排成没有空隙、不重叠的长方形。甲排 2 行，每行 6 张。乙排 3 行，每行 4 张。谁的周长短？短多少厘米？",
+        "answer": "甲的周长 16 厘米，乙的周长 14 厘米。乙短 2 厘米。",
+        "explanation": "甲的长和宽是 6 厘米、2 厘米，周长为（6＋2）×2。乙的长和宽是 4 厘米、3 厘米，周长为（4＋3）×2。"
+      },
+      "transfer": {
+        "prompt": "用 24 张边长 1 厘米的正方形纸片，全部铺成一个长方形，不重叠也不留空。转个方向算同一种排法。请列出所有整行整列的排法，说明哪一种最省围边材料。",
+        "answer": "行数和每行张数可以是 1 和 24、2 和 12、3 和 8、4 和 6。排 4 行、每行 6 张最省，周长是 20 厘米。",
+        "explanation": "依次算出各排法的周长为 50、28、22、20 厘米。5 不能整除 24，行数达到 6 时会重复前面旋转后的排法。"
+      }
+    },
+    "sha256": "39dadde37ead77933ef6a2d6bd75ba856270c71c970792247e54651be4e97faf",
+    "section": "第二学段 · 图形与几何 · 内容要求 1. 图形的认识与测量（5） · 印刷第29页",
+    "current": {
+      "name": "人教版（2022课标）",
+      "volume": "三年级下册",
+      "grade": 3,
+      "band": "小学",
+      "unit": "长方形和正方形",
+      "chapter": "长方形和正方形 · 第45页 · 在小正方形数量固定时比较矩形排法的周长",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8666a8bd-a0e7-49aa-ba07-bf419ceead24&catalogType=tchMaterial&subCatalog=dzjc",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8666a8bd-a0e7-49aa-ba07-bf419ceead24.t/zh-CN/1772437368975/transcode/image/50.jpg",
+      "location": "印刷第45页（国家平台文件第50页）。本页固定小正方形纸片数，比较不同长方形或正方形的周长，并追问改变纸片数后的发现。",
+      "diagnostic_questions": [
+        "math.minimize-the-perimeter-of-an-array-with-a-fixed-number-of-square-units.pep-g3l-p45-basic",
+        "math.minimize-the-perimeter-of-an-array-with-a-fixed-number-of-square-units.pep-g3l-p45-transfer"
+      ]
+    }
+  },
+  {
+    "id": 369,
+    "file": "content/subjects/math.json",
+    "grade": 5,
+    "topic_grade": 6,
+    "title": "在含小数和分数的算式里选用能保持精确的写法",
+    "topic": "math.fraction-sum-mixed-decimal-choose-exact-notation",
+    "index": 1,
+    "original": {
+      "name": "人教版（旧版）",
+      "volume": "五年级下册",
+      "location": "第89页起 · 分数的加法和减法",
+      "unit": "分数的加法和减法",
+      "grade": 5,
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/94.jpg"
+    },
+    "reason": "no_same_page",
+    "donor_indices": [
+      3
+    ],
+    "scope": {
+      "unit": "分数的加法和减法",
+      "scope_indices": [],
+      "mode": "skipped",
+      "grade": 5,
+      "band": "小学"
+    },
+    "lesson": {
+      "id": 369,
+      "topic": "math.fraction-same-denominator-add-subtract-units",
+      "note": "五年级下册第 89 页把同一张饼的 3/8 和 1/8 合起来，用分数单位解释只加分子，再把结果约成最简分数。按本页改用同分母分数加减知识点，不要求小数与分数混算。",
+      "basic": {
+        "prompt": "同一张纸被平均分成 10 份。用其中的 3/10 做花，另用 1/10 做叶子。共用了这张纸的几分之几？说出两部分的分数单位，再把答案写成最简分数。",
+        "answer": "两部分的分数单位都是 1/10。共用 3/10＋1/10＝4/10＝2/5。",
+        "explanation": "3 个十分之一加 1 个十分之一是 4 个十分之一，分数单位没有变化。把 4/10 的分子分母都除以 2 得 2/5。"
+      },
+      "transfer": {
+        "prompt": "一根彩带先剪下全长的 5/12，再剪下全长的 3/12。有人把两次剪下的部分写成 8/24。请解释哪里算错了，并求剩下的彩带占全长的几分之几。",
+        "answer": "两次都是按同一根彩带的 1/12 计数，分母不能相加。共剪去 8/12，即 2/3，还剩 4/12，即 1/3。",
+        "explanation": "把全长看成 12 个十二分之一，先后剪去 5 个和 3 个，剩 12－5－3＝4 个。4/12 约分后得到 1/3。"
+      }
+    },
+    "sha256": "0fa12ebd4c00a383ece15aa04bc159a7cc9e5e23d355c6b83df05b53dfdeb7ba",
+    "section": "第三学段 · 数与代数 · 内容要求 1. 数与运算（4） · 印刷第24页",
+    "current": {
+      "name": "人教版（旧版）",
+      "volume": "五年级下册",
+      "band": "小学",
+      "grade": 5,
+      "unit": "分数的加法和减法",
+      "chapter": "分数的加法和减法 · 第89页 · 以同一种分数单位加减份数并检查整体",
+      "location": "印刷第 89 页 · 先确认分数单位相同，再加减分子，并用原整体检查余量。",
+      "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/94.jpg",
+      "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=83339b94-2b33-4a9b-ba0e-026b4fdd4f0e&catalogType=tchMaterial&subCatalog=dzjc",
+      "diagnostic_questions": [
+        "math.fraction-same-denominator-add-subtract-units.q1",
+        "math.fraction-same-denominator-add-subtract-units.q2"
+      ]
+    }
+  }
+]

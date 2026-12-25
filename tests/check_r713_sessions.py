@@ -82,10 +82,25 @@ def grade_nine(topics):
     math = {tasks[f'MA9-G{n:02d}']['topic']: n for n in (1, 2, 4, 7, 8, 10, 11, 13, 17, 21, 28, 32)}
     english = {tasks['EN9-G09']['topic']: {'54.jpg', '113.jpg', '16.jpg'},
                tasks['EN9-G10']['topic']: {'31.jpg', '32.jpg', '38.jpg'}}
+    # R723 assigned EN9-G09's pair to an existing short heading on the same page.
+    # Verify the live addition before replaying the three original R713 selectors.
+    passive = 'english.passive-focus-and-agent'
+    change, = [r for r in read(BATCH.parent / 'R723/english.json') if r['topic'] == passive]
+    old, current, donor = (change[k] for k in ('original', 'current', 'donor'))
+    live = topics[passive]['editions']
+    if (tasks['EN9-G09']['topic'] != passive or old['chapter'] != 'Grammar Focus'
+            or 'diagnostic_questions' in old or old in live or live.count(current) != 1 or live.count(donor) != 1
+            or current != dict(old, location=current['location'], diagnostic_questions=tasks['EN9-G09']['questions'])
+            or any(current[k] != donor[k] for k in ('name', 'volume', 'grade', 'unit', 'reference', 'diagnostic_questions'))
+            or donor['chapter'] != tasks['EN9-G09']['chapter'] or not current['reference'].endswith('/54.jpg')):
+        raise ValueError('Invalid R723 Grade 9 Grammar Focus heading')
     for p in new + review + original:
         key = p['topic']
         topic = topics[key]
-        entries = [e for e in topic['editions'] if e.get('diagnostic_questions') == p['questions']]
+        editions = topic['editions']
+        if key == passive:
+            editions = [old if e == current else e for e in editions]
+        entries = [e for e in editions if e.get('diagnostic_questions') == p['questions']]
         selected, = [e for e in entries if all(e.get(k) == p[k] for k in
                      ('name', 'grade', 'volume', 'chapter', 'reference'))]
         if any(e.get('grade', topic['grade']) != 9 or e.get('grade_range') for e in entries):

@@ -136,6 +136,12 @@ class CatalogReview(unittest.TestCase):
         page, = [p for p in json.loads((ROOT / 'handoff/R721/english.json').read_bytes())
                  if REMOVED in p['reference']]
         self.assertEqual((page['printed'], page['grade'], page['topic_grade']), ('109', 7, 4))
+        # R723 restored two headings on the original pages. Their questions
+        # were already present under other headings in the R716 inventory.
+        restored = {r['topic']: r for r in json.loads((ROOT / 'handoff/R723/english.json').read_bytes())
+                    if REMOVED in r['original']['reference']}
+        self.assertEqual({r['index'] for r in restored.values()}, {10111, 39781})
+        reused = set()
         added = []
         for subject in ('english-primary', 'english-junior-grade7'):
             doc = json.loads((ROOT / 'content/subjects' / (subject + '.json')).read_bytes())
@@ -149,6 +155,13 @@ class CatalogReview(unittest.TestCase):
                     ids = row.get('diagnostic_questions', [])
                     if ids:
                         self.assertEqual(len(ids), 2)
+                        record = restored.get(topic['id'])
+                        if record and row == record['current']:
+                            self.assertNotIn('diagnostic_questions', record['original'])
+                            self.assertEqual(ids, record['donor']['diagnostic_questions'])
+                            reused.update(ids)
+                            del restored[topic['id']]
+                            continue
                         if (topic['id'], row['reference'], row.get('chapter')) == (
                                 page['topic'], page['reference'], page['chapter']):
                             self.assertEqual(ids, page['diagnostic_questions'])
@@ -157,6 +170,9 @@ class CatalogReview(unittest.TestCase):
                         pairs += 1
                         question_ids.update(ids)
                         topics.add(topic['id'])
+        self.assertFalse(restored)
+        self.assertEqual(len(reused), 4)
+        self.assertTrue(reused <= question_ids)
         self.assertEqual(len(set(added)), 2)
         self.assertEqual(added, page['diagnostic_questions'])
         self.assertTrue(question_ids.isdisjoint(added))

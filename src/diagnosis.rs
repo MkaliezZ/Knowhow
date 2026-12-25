@@ -722,7 +722,7 @@ mod tests {
 
     #[test]
     fn first_grade_book_and_unit_do_not_fall_back_to_later_place_value_questions() {
-        let graph = Catalog::embedded().unwrap();
+        let mut graph = Catalog::embedded().unwrap();
         let topic = "math.place-value";
         let mut scope = Filter {
             subject: Some("数学".into()),
@@ -730,25 +730,41 @@ mod tests {
             volume: Some("一年级下册".into()),
             ..Filter::default()
         };
-        for unit in [
-            None,
-            Some("100以内数的认识"),
-            Some("100以内数的认识 · 第26页 · 用计数单位拆解整数"),
+        let first = "math.place-value.r716-g1-p26";
+        let review = "math.place-value.r723-unit-11";
+        for (unit, pairs) in [
+            (None, vec![first, review]),
+            (Some("100以内数的认识"), vec![first]),
+            (
+                Some("100以内数的认识 · 第26页 · 用计数单位拆解整数"),
+                vec![first],
+            ),
+            (Some("复习与关联"), vec![review]),
         ] {
             scope.unit = unit.map(str::to_owned);
             let session = Session::start_in_scope(&graph, &scope, 20, Some(7)).unwrap();
-            let allowed = &session.chapter_questions[topic];
-            assert_eq!(allowed.len(), 2);
-            assert!(
-                allowed
-                    .iter()
-                    .all(|id| id.starts_with("math.place-value.r716-g1-p26-"))
-            );
-            assert_eq!(
-                session.question_id(&graph, topic),
-                Some("math.place-value.r716-g1-p26-basic")
-            );
+            let expected: BTreeSet<_> = pairs
+                .iter()
+                .flat_map(|id| [format!("{id}-basic"), format!("{id}-transfer")])
+                .collect();
+            assert_eq!(session.chapter_questions[topic], expected);
+            let chosen = session.question_id(&graph, topic).unwrap();
+            assert!(expected.contains(chosen) && chosen.ends_with("-basic"));
         }
+        // Simulate a reference-only unit, as this review was before R723.
+        let entry = graph
+            .topics
+            .get_mut(topic)
+            .unwrap()
+            .editions
+            .iter_mut()
+            .find(|e| {
+                e.diagnostic_questions
+                    .iter()
+                    .any(|id| id.starts_with(review))
+            })
+            .unwrap();
+        entry.diagnostic_questions.clear();
         scope.unit = Some("复习与关联".into());
         assert!(graph.search(&scope).iter().any(|t| t.id == topic));
         if let Ok(session) = Session::start_in_scope(&graph, &scope, 20, None) {

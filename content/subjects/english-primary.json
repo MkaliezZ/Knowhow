@@ -16533,7 +16533,11 @@
           "chapter": "Grammar Focus",
           "location": "印刷第55页。八年级复习计划和安排。用 be going to 询问对方已有的周末计划，并商量能否同去。",
           "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/64.jpg",
-          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc"
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5700edda-c4c1-11ea-29c4-8fe2c1ca7beb&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.be-going-to-plans.q1",
+            "english.be-going-to-plans.q2"
+          ]
         },
         {
           "name": "人教版 PEP（三年级起点·新教材）",
@@ -82913,7 +82917,11 @@
           "chapter": "Section A · Pronunciation",
           "location": "印刷第29页。跨学段佐证。同一范读音栏列出 her、girl、turn，将重读 er、ir、ur 三组拼写并列示范。（学生用书正文）",
           "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/38.jpg",
-          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=33f98190-ed21-f303-9657-d29d792f27a9&contentType=assets_document&subCatalog=tchMaterial"
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?catalogType=tchMaterial&contentId=33f98190-ed21-f303-9657-d29d792f27a9&contentType=assets_document&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.shared-r-coloured-vowel-different-spellings.pep4-lower-ir-ur-listening-basic",
+            "english.shared-r-coloured-vowel-different-spellings.pep4-lower-ir-ur-listening-transfer"
+          ]
         },
         {
           "name": "人教版初中英语（新教材）",
@@ -130172,9 +130180,13 @@
           "volume": "Poorvi · Grade 6",
           "unit": "Unit 1 Fables and Folk Tales",
           "chapter": "The Raven and the Fox",
-          "location": "印刷第14页（正文，2026–27重印）。学生从乌鸦张嘴、食物掉落和狐狸的言行中判断所学教训。库中乌鸦取水等情境另行设计。",
+          "location": "印刷第14页（正文，2026–27重印）。从乌鸦开口、食物掉落和狐狸的话中找出故事的教训。迁移题改用龟兔赛跑。",
           "reference": "https://ncert.nic.in/textbook/pdf/fepr101.pdf#page=14",
-          "reader": "https://ncert.nic.in/textbook/pdf/fepr101.pdf#page=1"
+          "reader": "https://ncert.nic.in/textbook/pdf/fepr101.pdf#page=1",
+          "diagnostic_questions": [
+            "english.fable-infer-lesson-from-action-and-result.r122-ncert-poorvi-unit1-14-basic",
+            "english.fable-infer-lesson-from-action-and-result.q4"
+          ]
         },
         {
           "name": "人教版 PEP（三年级起点·新教材）",
@@ -140435,7 +140447,11 @@
           "chapter": "Cartoon time · Happy Double Ninth Festival",
           "location": "印刷第46页，点明重阳节在农历九月初九，另列人们关心老人的活动，区分节名、日期和行为。",
           "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/32d2e60a-be5a-4c1c-92d6-8b99e00f6db3.t/zh-CN/1787282514003/transcode/image/47.jpg",
-          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=32d2e60a-be5a-4c1c-92d6-8b99e00f6db3&catalogType=tchMaterial&subCatalog=tchMaterial"
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=32d2e60a-be5a-4c1c-92d6-8b99e00f6db3&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.holiday-names-versus-events-in-english-calendars.r112-yilin6u-p046-calendar-basic",
+            "english.holiday-names-versus-events-in-english-calendars.r112-yilin6u-p046-calendar-transfer"
+          ]
         },
         {
           "name": "人教版 PEP（三年级起点·新教材）",
@@ -316488,6 +316504,858 @@
       "unlocks": "english.landscape-english-clues-country-and-feature",
       "strength": "helpful",
       "reason": "介绍世界自然景观时先选能体现当地特点的线索，再核对英文地名卡里的国家与景观是否配对。"
+    },
+    {
+      "prerequisite": "chinese.resolve-short-classical-references-by-the-role-in-the-event",
+      "unlocks": "english.inferring-pronoun-reference",
+      "strength": "helpful",
+      "reason": "遇到英文代词，先像读文言短句那样列出在场人物，把各个名字代回动作位置，排除角色不合的解释。"
+    },
+    {
+      "prerequisite": "chinese.retell-a-story-with-voice-and-a-listening-goal",
+      "unlocks": "english.discourse-signal-contrast",
+      "strength": "helpful",
+      "reason": "给故事情节转向处标出停顿，再把英文 but 前后的看法分开读，说明后一句改变了什么判断。"
+    },
+    {
+      "prerequisite": "chinese.renewed-persuasion",
+      "unlocks": "english.quantifier-some-any-offer",
+      "strength": "helpful",
+      "reason": "同一句问话可以是查问，也可以是邀请。先辨认说话人的用意，再想递食物时的问句为何常用 some。"
+    },
+    {
+      "prerequisite": "chinese.choose-a-character-by-sense-after-lookup",
+      "unlocks": "english.spell-name-and-check-confusable-letter-sequence",
+      "strength": "helpful",
+      "reason": "听到近音字时先核对原词。听写英语姓名也要把存疑的字母指出来，按位置复述并请对方确认。"
+    },
+    {
+      "prerequisite": "civics.private-info",
+      "unlocks": "english.profile-match-public-fields-to-situation",
+      "strength": "helpful",
+      "reason": "把资料分为可给全班看和只给老师看两栏，写英文展示卡时只从前一栏选择与活动有关的信息。"
+    },
+    {
+      "prerequisite": "english.pep4-family-record-two-peoples-different-views-about-one-rule",
+      "unlocks": "english.different-subject-opinions-preserve-qualification-and-speaker",
+      "strength": "helpful",
+      "reason": "沿用家庭规则讨论中的分人记录法，将每名同学对课程的看法记在本人名下，再补上 but 后的保留意见。"
+    },
+    {
+      "prerequisite": "chinese.preserve-qualifiers-when-restating-an-observation",
+      "unlocks": "english.different-subject-opinions-preserve-qualification-and-speaker",
+      "strength": "helpful",
+      "reason": "复述观察结果时不能丢掉时段或范围。整理课程评价也要保留有时、某一类作业等限制，避免写成一贯如此。"
+    },
+    {
+      "prerequisite": "english.beijing-four-lower-support-a-club-choice-with-interest-and-skill",
+      "unlocks": "english.club-application-support-a-claim-with-specific-experience",
+      "strength": "helpful",
+      "reason": "从所报社团的一项实际要求出发，先说自己能做什么，再选出亲自做过的一件事来支持这项能力。"
+    },
+    {
+      "prerequisite": "chinese.five-four-four-upper-reading-gist",
+      "unlocks": "english.present-simple-verb-agree-with-head-in-schedule-sentence",
+      "strength": "helpful",
+      "reason": "先把长句缩成主要人物和关键动作，再回到英文原句，区分主语与修饰语中的名词，按真正的主语选动词。"
+    },
+    {
+      "prerequisite": "english.sports-result-report-shared-place-and-respect",
+      "unlocks": "english.english-sports-report-distinguish-attempts-hits-and-rate",
+      "strength": "helpful",
+      "reason": "先从赛事简报找准运动员和项目，再把同一人的出手数和命中数放在一行，避免用另一场的次数计算命中率。"
+    },
+    {
+      "prerequisite": "english.use-a-few-and-a-little-for-small-food-quantities",
+      "unlocks": "english.little-few-and-a-little-a-few-in-food-context",
+      "strength": "helpful",
+      "reason": "先按可数与否选 few 或 little，再看说话人是强调几乎没有，还是仍有一些，据此决定是否加 a。"
+    },
+    {
+      "prerequisite": "math.pep2b-time-book",
+      "unlocks": "english.live-update-distinguish-current-view-from-earlier-clip",
+      "strength": "helpful",
+      "reason": "先把片段中的时刻按先后排好，再与正在直播的时间对照，避免把后来插播的早期画面当作现场。"
+    },
+    {
+      "prerequisite": "chinese.record-source-and-interpretation-when-comparing-a-fable-told-in-two-collections",
+      "unlocks": "english.compare-two-fable-actions-and-lessons-using-evidence",
+      "strength": "helpful",
+      "reason": "将两则故事分别记成做法和后果两栏，再逐一核对哪条启示在两篇英文材料里都找得到依据。"
+    },
+    {
+      "prerequisite": "chinese.give-a-storyteller-feedback-by-naming-one-remembered-turn-and-one-unclear-link",
+      "unlocks": "english.hear-which-english-words-are-contracted",
+      "strength": "helpful",
+      "reason": "把听清的主语复述一遍，再针对连在一起的短音追问并核对完整说法，避免漏掉英语缩约形式中的动词。"
+    },
+    {
+      "prerequisite": "english.use-a-past-form-or-did-to-talk-about-completed-events",
+      "unlocks": "english.past-tense-form-after-did-in-a-story",
+      "strength": "helpful",
+      "reason": "先从简短活动问答中找出帮助表达过去的 did，再读故事里的长问句，检查后面的实义动词有没有误用过去式。"
+    },
+    {
+      "prerequisite": "chinese.service-in-the-smallest-of-actions",
+      "unlocks": "english.relate-school-advice-to-a-specific-problem",
+      "strength": "helpful",
+      "reason": "把建议落实到课间或小组活动中的一件事，再从英文故事指出人物的哪个动作说明这条建议有用。"
+    },
+    {
+      "prerequisite": "chinese.counterweight-in-two-columns",
+      "unlocks": "english.hear-a-school-problem-and-a-matching-plan",
+      "strength": "helpful",
+      "reason": "读困境与有利条件时要看两者能否对应。听入学谈话时也要核对新生准备采用的办法究竟解决哪项困难。"
+    },
+    {
+      "prerequisite": "chinese.link-an-action-in-a-story-to-the-people-it-helped",
+      "unlocks": "english.state-a-family-support-action-and-its-result",
+      "strength": "helpful",
+      "reason": "先说清故事里谁做了什么、帮助了谁，再从英语家庭叙述中找出这项帮助给当事人带来的变化。"
+    },
+    {
+      "prerequisite": "english.festival-feature-compare-one-shared-dimension",
+      "unlocks": "english.compare-celebrations-with-a-shared-criterion",
+      "strength": "helpful",
+      "reason": "把两份节庆说明都按食物、活动或时间分栏，只在同一栏中组织英语比较句。"
+    },
+    {
+      "prerequisite": "civics.spring-festival-shared",
+      "unlocks": "english.compare-celebrations-with-a-shared-criterion",
+      "strength": "helpful",
+      "reason": "各地庆祝同一节日的方法可能不同。先核实节日和地点，再选择同一种活动来说明两地做法的异同。"
+    },
+    {
+      "prerequisite": "chinese.compare-literary-and-factual-descriptions-of-the-same-object",
+      "unlocks": "english.hear-fact-and-opinion-in-a-festival-plan",
+      "strength": "helpful",
+      "reason": "把材料中能查到的时间、地点和带感受的描述分开。听节日方案时也要将日程与说话人的好恶分栏。"
+    },
+    {
+      "prerequisite": "english.trace-a-change-of-mind-in-a-short-chores-story",
+      "unlocks": "english.infer-animal-story-view-from-action-and-context",
+      "strength": "helpful",
+      "reason": "先用人物行动的变化说明态度，再读动物故事，联系角色做出某个动作时遇到的处境推断它的看法。"
+    },
+    {
+      "prerequisite": "chinese.infer-a-character-s-unspoken-thought-from-conversation",
+      "unlocks": "english.infer-animal-story-view-from-action-and-context",
+      "strength": "helpful",
+      "reason": "给人物没说出口的想法找对话或神态证据，读英文动物故事时也要指出支持判断的具体动作。"
+    },
+    {
+      "prerequisite": "english.place-names-and-demonyms-by-role",
+      "unlocks": "english.distinguish-field-for-english-names-places-and-titles",
+      "strength": "helpful",
+      "reason": "先看资料栏需要地名还是人物名称，再查双语索引。遇到同名条目时继续核对它指的是人、活动还是作品。"
+    },
+    {
+      "prerequisite": "math.nearest-permitted-point",
+      "unlocks": "english.compare-school-journeys-by-route-and-barrier",
+      "strength": "helpful",
+      "reason": "先在路线图中划去不准通行的路段，再比较英语校园报道中的上学路线，区分距离短与实际能走。"
+    },
+    {
+      "prerequisite": "english.follow-an-english-colour-cue-and-its-action",
+      "unlocks": "english.record-an-english-smart-device-trigger-and-observed-action",
+      "strength": "helpful",
+      "reason": "从颜色信号和对应动作的配对入手，读设备说明时依次指出什么情况触发、发出什么信号、最后观察到什么。"
+    },
+    {
+      "prerequisite": "english.hear-a-show-order-and-match-speaker-language-and-act",
+      "unlocks": "english.identify-a-music-recording-from-english-version-clues",
+      "strength": "helpful",
+      "reason": "先按节目介绍把表演者和节目名配成一组，碰到同名曲目时再核对演奏者或乐器，确定录音版本。"
+    },
+    {
+      "prerequisite": "english.beijing-five-lower-tell-a-year-a-decade-and-a-duration-apart",
+      "unlocks": "english.present-perfect-unfinished",
+      "strength": "helpful",
+      "reason": "先分开人物小传中的起始年份和持续时长，再看英文时间状语有没有把这段状态延续到现在。"
+    },
+    {
+      "prerequisite": "english.sports-safety-instructions-match-people-and-sequence",
+      "unlocks": "english.conditional-first-outcome",
+      "strength": "helpful",
+      "reason": "用运动任务卡找出允许开始的条件，再把尚未确定的条件放入 if 分句，另说满足条件后会做什么。"
+    },
+    {
+      "prerequisite": "chinese.two-actions-at-the-same-time",
+      "unlocks": "english.past-progressive-background",
+      "strength": "helpful",
+      "reason": "先把同一时刻发生的两个动作并排说清，再到英语故事里区分当时正在做的事和中途发生的事。"
+    },
+    {
+      "prerequisite": "math.budget-residual-upper-expense",
+      "unlocks": "english.degree-too-enough-threshold",
+      "strength": "helpful",
+      "reason": "围绕至少需要多少和目前有多少做比较，再判断英文中应说明数量够用，还是因某项限制而做不了。"
+    },
+    {
+      "prerequisite": "english.beijing-four-upper-same-weather-new-feeling",
+      "unlocks": "english.reason-result-connector",
+      "strength": "helpful",
+      "reason": "从天气不变而喜好改变的故事找出真正原因。读英文因果句时先标原因和结果，再按连接词引出的内容选词。"
+    },
+    {
+      "prerequisite": "english.beijing-five-lower-compare-two-seed-travel-captions-without-saying-all",
+      "unlocks": "english.indefinite-compounds-reference-and-scope",
+      "strength": "helpful",
+      "reason": "先看 some 限定了哪些对象，再读假期记录中的不定代词，核对它指人还是物、涉及部分还是全部。"
+    },
+    {
+      "prerequisite": "english.animal-body-part-and-action",
+      "unlocks": "english.explain-two-way-nature-relationship-from-text",
+      "strength": "helpful",
+      "reason": "辨清动物的身体部位和动作后，读两种生物的说明时分别列出各自做了什么、对另一方产生什么影响。"
+    },
+    {
+      "prerequisite": "english.she54-six-upper-distinct-recipe-card-fields",
+      "unlocks": "english.recipe-track-mixture-through-state-changes",
+      "strength": "helpful",
+      "reason": "把食材和操作按步骤排好，每次混合后替换原来的对象名，再核对下一步 it 所指的混合物。"
+    },
+    {
+      "prerequisite": "english.fj6b-job-p36",
+      "unlocks": "english.conversation-register-and-role-evidence",
+      "strength": "helpful",
+      "reason": "从称呼辨别家人和职业身份，再结合问候方式与请求的措辞，判断英语对话双方可能是什么关系。"
+    },
+    {
+      "prerequisite": "math.uniform-speed-distance-time-roles",
+      "unlocks": "english.adverb-comparative-link-to-action-and-degree",
+      "strength": "helpful",
+      "reason": "固定相同路程比较两人的用时，先确定谁跑得更快，再把英语比较词放到表示跑步的动词旁。"
+    },
+    {
+      "prerequisite": "chinese.letter-note-provide-missing-reader-detail",
+      "unlocks": "english.infinitive-purpose-versus-requested-action",
+      "strength": "helpful",
+      "reason": "先看一则留言要求对方做什么、为什么要做，再从英语爱好介绍中区分被要求完成的动作和做事的目的。"
+    },
+    {
+      "prerequisite": "english.beijing-six-lower-answer-a-nurse-with-the-symptom-asked-about",
+      "unlocks": "english.health-dialogue-report-onset-change-and-source",
+      "strength": "helpful",
+      "reason": "从问诊卡上选出说清自身状况的句子，再给这句话补上最早出现的时间和此后观察到的变化。"
+    },
+    {
+      "prerequisite": "chinese.give-advice-with-a-specific-alternative-and-considerate-tone",
+      "unlocks": "english.should-could-advice-and-available-option",
+      "strength": "helpful",
+      "reason": "劝告同伴时要兼顾对方感受和选择余地。用英语给建议前，先分清是直接推荐用 should，还是给一种可选做法用 could。"
+    },
+    {
+      "prerequisite": "english.group-conversation-keep-proposal-and-agreement-separate",
+      "unlocks": "english.conversation-attitude-change-compare-before-and-after-evidence",
+      "strength": "helpful",
+      "reason": "在讨论记录中找出最初的提议、反对和最后的决定，再核对说前后两句话的是否为同一个人。"
+    },
+    {
+      "prerequisite": "english.beijing-five-lower-complete-city-notes-for-places-route-and-things-to-do",
+      "unlocks": "english.nature-visitor-description-match-feature-and-evidence",
+      "strength": "helpful",
+      "reason": "先按城市图标出路线和沿途景点，再给英语导览中的每条位置或特色说明找一处地图或资料卡依据。"
+    },
+    {
+      "prerequisite": "english.then-now-compare-same-indicator-with-dated-records",
+      "unlocks": "english.incident-timeline-integrate-alert-and-observation-sources",
+      "strength": "helpful",
+      "reason": "沿用按日期记录同一地点变化的做法，将警示发布时间与亲眼见到事件的时间分别标明，然后再排序。"
+    },
+    {
+      "prerequisite": "english.public-notice-update-keep-confirmed-fields",
+      "unlocks": "english.local-event-news-brief-preserve-location-and-status",
+      "strength": "helpful",
+      "reason": "读两版公告时先核对哪些安排确有更新，再为校园播报挑出受影响的人群、当前变更和下次通知时间。"
+    },
+    {
+      "prerequisite": "english.read-chapter-summaries-link-clue-across-sections",
+      "unlocks": "english.book-report-separate-premise-evidence-and-reader-recommendation",
+      "strength": "helpful",
+      "reason": "从分节故事中找出开头的难题和关键转折，写读书报告时把故事事实与自己的推荐理由分开陈述。"
+    },
+    {
+      "prerequisite": "english.report-choices-with-the-right-group-and-count",
+      "unlocks": "english.volunteer-report-distinguish-direct-output-and-reported-impact",
+      "strength": "helpful",
+      "reason": "先说明调查中是哪组人作了怎样的回答，再写服务简报，区分实际完成的件数和受访者评价的效果。"
+    },
+    {
+      "prerequisite": "civics.choose-a-contribution-the-class-needs",
+      "unlocks": "english.volunteer-application-email-link-availability-to-a-needed-task",
+      "strength": "helpful",
+      "reason": "先把服务岗位要做的事情列出来，再写英文报名邮件，说明能承担的任务、到场时间和还需确认的事项。"
+    },
+    {
+      "prerequisite": "english.beijing-five-lower-distinguish-plant-as-an-action-or-a-living-thing",
+      "unlocks": "english.word-formation-suffix-and-context-fit",
+      "strength": "helpful",
+      "reason": "用 plant 在句中表示动作或事物的例子练习判断词性，再结合陌生词的词尾和它所在的位置推测含义。"
+    },
+    {
+      "prerequisite": "english.beijing-six-upper-ask-for-a-distinguishing-clue-in-a-quiz",
+      "unlocks": "english.implied-story-meaning-check-two-independent-clues",
+      "strength": "helpful",
+      "reason": "像做人物猜谜一样先列出第一条线索允许的解释，再用后文的另一条线索排除冲突的理解。"
+    },
+    {
+      "prerequisite": "english.revise-an-english-poster-sentence-and-recheck-the-source",
+      "unlocks": "english.revise-application-email-using-feedback-and-format",
+      "strength": "helpful",
+      "reason": "先把读者指出的问题与原材料逐项对照，改英语邮件时保留可核的事实，再检查主题行和称呼是否符合来信目的。"
+    },
+    {
+      "prerequisite": "english.structure-a-short-english-talk-around-a-question-evidence-and-action",
+      "unlocks": "english.volunteer-speech-claim-evidence-and-next-step",
+      "strength": "helpful",
+      "reason": "从听众要弄清的一个问题出发，选能支撑回答的材料，最后把结论落到听众下一步可以做的事。"
+    },
+    {
+      "prerequisite": "chinese.mark-emphasis-and-pause-to-deliver-a-reasoned-short-speech",
+      "unlocks": "english.volunteer-speech-claim-evidence-and-next-step",
+      "strength": "helpful",
+      "reason": "试讲时用停顿将主张、依据和行动建议分开。请听众复述第二段，检查他们听到的是证据还是重复的口号。"
+    },
+    {
+      "prerequisite": "english.beijing-six-lower-date-the-action-when-the-past-form-looks-the-same",
+      "unlocks": "english.irregular-verb-forms-in-three-positions",
+      "strength": "helpful",
+      "reason": "先在动词表里找原形和过去式同形的词，再看句中助动词或时间提示，用位置确定该查哪一列。"
+    },
+    {
+      "prerequisite": "chinese.tell-missing-incomplete-and-incorrect-records-apart",
+      "unlocks": "english.modal-verb-past-correspondence-and-no-participle",
+      "strength": "helpful",
+      "reason": "查表时先区分漏写和本来没有的项目。遇到情态动词分词栏的空格，也要核对表注再决定能不能填。"
+    },
+    {
+      "prerequisite": "chinese.pick-the-object-that-belongs-to-each-verb-in-an-animal-caption",
+      "unlocks": "english.simple-sentence-core-and-verb-complements",
+      "strength": "helpful",
+      "reason": "把动作发出者和动作指向的人分别标出来，再看英文动词后还要不要补上接受动作的对象才能说完整。"
+    },
+    {
+      "prerequisite": "english.beijing-five-upper-keep-the-capital-and-the-featured-city-apart",
+      "unlocks": "english.read-a-country-profile-across-language-geography-and-dated-change",
+      "strength": "helpful",
+      "reason": "先核对应填首都还是另一座城市，再将同篇国家材料中的语言信息和有年份的社会变化分别整理。"
+    },
+    {
+      "prerequisite": "chinese.organize-reading-excerpts-for-reuse",
+      "unlocks": "english.read-a-country-profile-across-language-geography-and-dated-change",
+      "strength": "helpful",
+      "reason": "借用语文资料分类保存的方法，为一份英语国家介绍中的位置、语言和社会变化分别建栏，年份跟着事件走。"
+    },
+    {
+      "prerequisite": "chinese.compare-what-a-repeated-notice-adds",
+      "unlocks": "english.leave-and-relay-an-english-phone-message-with-confirmed-fields",
+      "strength": "helpful",
+      "reason": "听后一次通知时标出新增或改动的内容。记英文电话也只更新明确改过的约定，保留未变的物品和负责人。"
+    },
+    {
+      "prerequisite": "chinese.formal-notice-required-fields",
+      "unlocks": "english.write-a-formal-invitation-with-event-and-response-details",
+      "strength": "helpful",
+      "reason": "用通知的对象、事项、时间和地点逐项检查英文邀请函，再补充来宾怎样回复和最迟何时确认。"
+    },
+    {
+      "prerequisite": "chinese.sentence-verb-object-fit",
+      "unlocks": "english.choose-ing-or-to-after-a-junior-english-verb",
+      "strength": "helpful",
+      "reason": "先找出支配后面动作的主要动词，再核对英语中的惯用搭配，判断应接动词的 -ing 形式还是不定式。"
+    },
+    {
+      "prerequisite": "english.beijing-six-lower-report-the-action-after-the-guess",
+      "unlocks": "english.keep-statement-word-order-inside-an-english-object-question",
+      "strength": "helpful",
+      "reason": "将直接发问和报告所问内容分开读，保留特殊疑问词，再按陈述时的主语和动词顺序整理从句。"
+    },
+    {
+      "prerequisite": "chinese.punctuation-quotation",
+      "unlocks": "english.retell-a-statement-with-speaker-time-and-pronoun-reference",
+      "strength": "helpful",
+      "reason": "先给引语标注谁在何时说话，再从转述者的时间点检查人称和 yesterday 等词的指向是否改变。"
+    },
+    {
+      "prerequisite": "english.procedure-sequence-dependencies",
+      "unlocks": "english.keep-parallel-actions-in-an-english-proposal",
+      "strength": "helpful",
+      "reason": "把各项建议按先后条件排好，逐条圈出可执行的动作，再用结构一致的动词短语写成说明。"
+    },
+    {
+      "prerequisite": "chinese.observation-note-change-fixed-point",
+      "unlocks": "english.compare-matched-community-views-by-location-and-date",
+      "strength": "helpful",
+      "reason": "先核对两张图是否记录同一观察对象和位置，再比较社区今昔，避免把取景范围改变当成建筑消失。"
+    },
+    {
+      "prerequisite": "english.shanghai6-ago-and-calendar-year",
+      "unlocks": "english.present-perfect-past-anchor",
+      "strength": "helpful",
+      "reason": "分开事件发生的年份和到现在相隔的时间，再读英文句子，判断它是在回顾已经结束的往事还是强调当前联系。"
+    },
+    {
+      "prerequisite": "chinese.separate-the-first-use-of-a-material-from-a-later-improvement-in-a-text-timeline",
+      "unlocks": "english.present-perfect-past-anchor",
+      "strength": "helpful",
+      "reason": "在叙述中圈出标明先前和后来的时间词，再从英文语境找出事情是否已经结束、结果是否仍与现在相关。"
+    },
+    {
+      "prerequisite": "english.preserve-conditions-and-uncertainty-in-an-english-environment-claim",
+      "unlocks": "english.second-conditional-hypothesis",
+      "strength": "helpful",
+      "reason": "先指出预测中哪项条件尚未满足，再比较英语句子是在说真有可能发生的事，还是暂时离开现实作设想。"
+    },
+    {
+      "prerequisite": "chinese.five-four-grid-r360-if-clue",
+      "unlocks": "english.second-conditional-hypothesis",
+      "strength": "helpful",
+      "reason": "把倘若引出的情境与文中已知事实分栏，为英语第二条件句补一条现实背景，说明假设和现实相差在哪里。"
+    },
+    {
+      "prerequisite": "chinese.preserve-event-roles-when-changing-sentence-focus",
+      "unlocks": "english.passive-focus-and-agent",
+      "strength": "helpful",
+      "reason": "先用把字句、被字句检查人物角色不变，再改英文句子，把承受动作的对象移到句首，保留动作本身。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-routine-by-saying-when-and-where-to-do-it",
+      "unlocks": "english.used-to-affirm-negative-and-question-for-past-pattern",
+      "strength": "helpful",
+      "reason": "把习惯落实到经常做的一项具体活动，再核对以前和现在是否相同，避免把一次旧经历写成 used to。"
+    },
+    {
+      "prerequisite": "english.describe-an-action-without-labeling-a-person",
+      "unlocks": "english.it-adjective-of-evaluates-person-for-evaluates-task",
+      "strength": "helpful",
+      "reason": "先分辨材料在评价人的做法还是说明事情的难易，再选择用 of 评价人物或用 for 指出任务涉及的人。"
+    },
+    {
+      "prerequisite": "english.try-two-english-practice-methods-with-matched-checks",
+      "unlocks": "english.study-strategy-match-error-type-and-check-with-new-example",
+      "strength": "helpful",
+      "reason": "从同类练习中挑两道只改一处策略，比较哪种方法能纠正反馈指出的问题，再确定下一次怎样练。"
+    },
+    {
+      "prerequisite": "chinese.activity-plan-summary-keep-status",
+      "unlocks": "english.study-strategy-match-error-type-and-check-with-new-example",
+      "strength": "helpful",
+      "reason": "把原本打算如何完成、实际哪里出错和下次具体怎样改分开记录，用这三项检查英语学习反馈有没有落实。"
+    },
+    {
+      "prerequisite": "english.team-work-handoff-after-verification",
+      "unlocks": "english.space-mission-sequence-read-operation-status-and-next-question",
+      "strength": "helpful",
+      "reason": "沿用工作交接时的已完成和待处理两栏，读英语流程图时先找到当前一步的责任人，再沿箭头找下一个动作。"
+    },
+    {
+      "prerequisite": "english.beijing-four-upper-read-repeated-feeling-lines",
+      "unlocks": "english.lyric-repetition-and-word-choice-support-a-reading",
+      "strength": "helpful",
+      "reason": "先找出英语诗中重复的句式，再比较每次替换的词语，说明这些变化怎样支持对情绪的理解。"
+    },
+    {
+      "prerequisite": "english.verb-be-agreement",
+      "unlocks": "english.subject-agreement-with-both-either-and-indefinite-pronouns",
+      "strength": "helpful",
+      "reason": "先看主语实际表示一个还是多个，再比较 both 和 either 作主语的句子，检查动词形式是否相配。"
+    },
+    {
+      "prerequisite": "chinese.choose-one-action-and-one-background-detail-for-a-photo-memory-paragraph",
+      "unlocks": "english.paired-place-images-match-viewpoint-and-caption-time",
+      "strength": "helpful",
+      "reason": "先找出照片里的人物动作与环境背景，再对照英文图注，确认拍摄时间与位置。视角或日期不同，能支持的变化判断也不同。"
+    },
+    {
+      "prerequisite": "english.beijing-six-lower-respond-to-a-request-with-a-delay-and-a-promise",
+      "unlocks": "english.use-dialogue-context-to-identify-indirect-intention",
+      "strength": "helpful",
+      "reason": "先听清对方是拒绝当前借用还是另约时间，再看类似问句是在婉拒、提办法还是请听者做一件事。"
+    },
+    {
+      "prerequisite": "english.use-illustrated-dictionary-find-context-sense",
+      "unlocks": "english.infer-derived-word-by-root-prefix-and-local-evidence",
+      "strength": "helpful",
+      "reason": "先从词典找出熟悉词根的基本义，试着加上前缀带来的变化，再将猜测代入完整句子检验。"
+    },
+    {
+      "prerequisite": "english.discourse-signal-contrast",
+      "unlocks": "english.sentence-structure-count-independent-and-dependent-clauses",
+      "strength": "helpful",
+      "reason": "找到 but 等连接词后，检查它前后连的是两个词组还是各有主语和谓语的分句，再判断能否各自独立。"
+    },
+    {
+      "prerequisite": "chinese.connect-a-local-custom-or-role-model-to-a-documented-action",
+      "unlocks": "english.cultural-term-gloss-fit-reader-and-known-detail",
+      "strength": "helpful",
+      "reason": "先用一件物品和一项可见的活动说明习俗，再写给不熟悉它的英文读者，检查是否交代了名称以外的含义。"
+    },
+    {
+      "prerequisite": "english.fltrp-wusi-seven-lower-distinct-embedded-question",
+      "unlocks": "english.adjunct-clause-versus-embedded-content-edit-for-meaning",
+      "strength": "helpful",
+      "reason": "先识别能够回答知道什么、说明什么的从句，再比较环保材料中只交代何时发生、在何种条件下发生的部分。"
+    },
+    {
+      "prerequisite": "english.classify-reduce-reuse-and-recycle-by-the-action-in-a-short-guide",
+      "unlocks": "english.waste-reduction-report-distinguish-prevention-reuse-and-recycling",
+      "strength": "helpful",
+      "reason": "从具体动作出发，追问物品是从一开始就少用了、继续以原物使用，还是经过处理变成了新材料。"
+    },
+    {
+      "prerequisite": "chinese.preview-paragraphs-and-select-rereading",
+      "unlocks": "english.choose-skimming-scanning-or-close-reading-to-answer-a-goal",
+      "strength": "helpful",
+      "reason": "先说清要找大意、特定日期还是理由，再决定扫读各段、定位关键词或回到一段英文逐句细读。"
+    },
+    {
+      "prerequisite": "english.club-poster-choose-readable-format-for-audience",
+      "unlocks": "english.adapt-a-real-event-for-reader-purpose-and-evidence",
+      "strength": "helpful",
+      "reason": "根据海报读者决定标题和行动提示。把同一件事改写成英文简讯时，可以换重点，但人物、时间和结果须一致。"
+    },
+    {
+      "prerequisite": "chinese.edit-observation-draft-for-reader",
+      "unlocks": "english.adapt-a-real-event-for-reader-purpose-and-evidence",
+      "strength": "helpful",
+      "reason": "针对读者不明白之处补充解释，完成英文改写后再回查原文，删掉为了吸引读者而添入的无据细节。"
+    },
+    {
+      "prerequisite": "chinese.a-memory-has-an-earshot",
+      "unlocks": "english.drama-track-audience-knowledge-and-character-knowledge",
+      "strength": "helpful",
+      "reason": "先问每位叙述者当时在哪里、能看见什么。读英文剧本时再比较观众见到的情节和各角色实际知道的消息。"
+    },
+    {
+      "prerequisite": "english.museum-note-pair-observation-and-label-evidence",
+      "unlocks": "english.selective-notes-citation-for-biography-or-artifact-report",
+      "strength": "helpful",
+      "reason": "区分自己看到的特征和展签提供的说法后，为传记或器物报告记下资料名与具体位置，便于回查。"
+    },
+    {
+      "prerequisite": "english.beijing-six-lower-date-the-action-when-the-past-form-looks-the-same",
+      "unlocks": "english.irregular-verb-variants-by-inflection-slot",
+      "strength": "helpful",
+      "reason": "从表中原形和过去式恰好同形的例子入手，按列标题判断两个写法是同一栏的变体，还是不同栏的词形。"
+    },
+    {
+      "prerequisite": "english.travel-option-tradeoff-time-cost-and-change",
+      "unlocks": "english.budget-english-study-time-around-an-actual-deadline",
+      "strength": "helpful",
+      "reason": "先按旅程中的时长限制筛掉放不下的任务，再给英语练习预留检查、休息时间，核对剩余时段是否够用。"
+    },
+    {
+      "prerequisite": "english.beijing-six-upper-choose-a-learning-tool-by-the-missing-step",
+      "unlocks": "english.match-online-and-print-english-resources-to-a-question",
+      "strength": "helpful",
+      "reason": "把待解决的问题说具体，再比较纸词典和在线工具各有什么功能。例如查读音时，先看是否需要听示范。"
+    },
+    {
+      "prerequisite": "english.check-your-paraphrase-to-repair-group-misunderstanding",
+      "unlocks": "english.use-peer-teach-back-to-check-english-understanding",
+      "strength": "helpful",
+      "reason": "同伴讲完方法后，先用自己的英语复述关键一步，再请对方指出哪里听错或漏掉，以此判断是否真听懂。"
+    },
+    {
+      "prerequisite": "chinese.give-a-storyteller-feedback-by-naming-one-remembered-turn-and-one-unclear-link",
+      "unlocks": "english.use-a-real-english-exchange-to-resolve-an-information-gap",
+      "strength": "helpful",
+      "reason": "从已经听懂的一处开始回应，再就缺少的时间、地点或做法追问一句，让英语交流有明确的信息目标。"
+    },
+    {
+      "prerequisite": "english.sh8-appendix-present-passive-procedure-and-agent-credit",
+      "unlocks": "english.future-passive-keep-scheduled-action-pending",
+      "strength": "helpful",
+      "reason": "先从流程句中找出接受动作的对象，再把说明改成尚未执行的安排，在过去分词前保留 will be。"
+    },
+    {
+      "prerequisite": "chinese.synonym-register-intensity",
+      "unlocks": "english.degree-result-so-or-such-with-a-that-clause",
+      "strength": "helpful",
+      "reason": "先比较描述词表示的程度，再找出英语句中程度高到产生什么结果，检查 so 或 such 后接的词组结构。"
+    },
+    {
+      "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+      "unlocks": "english.compare-an-english-condition-with-a-stated-reason",
+      "strength": "helpful",
+      "reason": "画出行动前要检查的条件和不同分支，再把已经发生的原因单列，分别用 if 和 because 引出。"
+    },
+    {
+      "prerequisite": "english.sh54-six-respond-to-a-shared-proposal-or-request",
+      "unlocks": "english.english-wh-questions-distinguish-subject-from-object",
+      "strength": "helpful",
+      "reason": "从提议中找出谁来做、为谁做，再决定英语疑问词替代的是执行动作的人，还是动作涉及的对象。"
+    },
+    {
+      "prerequisite": "english.she54-six-lower-distinct-survey-layers",
+      "unlocks": "english.compare-building-proposals-by-use-and-site-constraints",
+      "strength": "helpful",
+      "reason": "把社区现有场地条件和期待的用途分开，再核对两份英语设计中哪些要求真正得到满足。"
+    },
+    {
+      "prerequisite": "english.read-celsius-and-fahrenheit-labels-in-english",
+      "unlocks": "english.read-a-signed-english-decimal-with-its-measurement-unit",
+      "strength": "helpful",
+      "reason": "从转录气温时保留数值和单位的习惯出发，抄写英文测量数据时另查正负号、小数点及末位数字。"
+    },
+    {
+      "prerequisite": "math.bundle-price-count-units",
+      "unlocks": "english.countable-food-quantity",
+      "strength": "helpful",
+      "reason": "从价签看出商品按瓶售卖还是按重量计价，再读英语问题，区分问几瓶用 how many，问多少水用 how much。"
+    },
+    {
+      "prerequisite": "english.farm-observation-chart-keep-conditions",
+      "unlocks": "english.comparison-adjective-than",
+      "strength": "helpful",
+      "reason": "先检查两份观察记录量的是不是同一种特征，单位是否相同，再说明哪个更高或更长，避免把高度和长度混比。"
+    },
+    {
+      "prerequisite": "english.switch-from-one-animal-to-a-group",
+      "unlocks": "english.regular-plural-word-endings",
+      "strength": "helpful",
+      "reason": "看动物是单只还是多只，确认要用复数后再检查名词结尾，决定是在原词后加 s 还是按规则改写。"
+    },
+    {
+      "prerequisite": "english.beijing-three-upper-follow-who-a-dog-can-find",
+      "unlocks": "english.object-pronoun-after-verb",
+      "strength": "helpful",
+      "reason": "先从故事动作中找出受到帮助的人，再看代词落在动词或介词后面时需要哪种宾格形式。"
+    },
+    {
+      "prerequisite": "english.beijing-five-lower-preserve-one-of-and-the-place-boundary-in-a-city-caption",
+      "unlocks": "english.superlative-comparison-group",
+      "strength": "helpful",
+      "reason": "从 one of 后面找出完整的比较范围，再判断最高级所说的对象是否属于该范围，并保留必要的地点限定。"
+    },
+    {
+      "prerequisite": "english.beijing-three-upper-keep-two-colours-on-one-creature",
+      "unlocks": "english.and-or-choice-instructions",
+      "strength": "helpful",
+      "reason": "给同一只动物保留两种颜色时，and 两边都要画出来。换成 or 并说明只选一种时，再看该留下哪一种。"
+    },
+    {
+      "prerequisite": "math.sh54-3a-test-four-right-angles-and-equal-sides",
+      "unlocks": "english.and-or-choice-instructions",
+      "strength": "helpful",
+      "reason": "判断正方形时要同时检查四个角和四条边。读英文 and 也要逐一检查各项，遇到 or 再辨明有哪些选择。"
+    },
+    {
+      "prerequisite": "english.clock-time-with-schedule-use",
+      "unlocks": "english.notice-scan-action-details",
+      "strength": "helpful",
+      "reason": "在活动卡上先说清想查的是几点开始还是哪项排在前面，再去看时刻或比较顺序。"
+    },
+    {
+      "prerequisite": "chinese.preview-paragraphs-and-select-rereading",
+      "unlocks": "english.notice-scan-action-details",
+      "strength": "helpful",
+      "reason": "先用自己的话说出要解决的问题，再从英语活动海报中寻找含有地点、时间或参加办法的相应部分。"
+    },
+    {
+      "prerequisite": "english.toy-story-track-object-and-action",
+      "unlocks": "english.give-landmark-route-in-order",
+      "strength": "helpful",
+      "reason": "顺着故事中物品换过的位置整理先后，再写路线，把每一步经过的参照物按实际出现次序说出来。"
+    },
+    {
+      "prerequisite": "english.match-an-english-school-sign-to-a-place-and-activity",
+      "unlocks": "english.rule-applies-place-time-check",
+      "strength": "helpful",
+      "reason": "从校园标牌找出在哪里可以做哪件事，再读英文规则的时间限制，判断此刻能否照做。"
+    },
+    {
+      "prerequisite": "civics.varied-market-record",
+      "unlocks": "english.farm-match-source-and-product",
+      "strength": "helpful",
+      "reason": "给菜篮里的食物分组时逐样点名，再用英语农场标签查清它来自哪种作物或动物，避免把产物和来源倒置。"
+    },
+    {
+      "prerequisite": "english.pep-three-upper-tree-arrows",
+      "unlocks": "english.follow-food-route-from-source-to-table",
+      "strength": "helpful",
+      "reason": "从果树图中沿箭头找到产物，再把同样的读图方法用于英语食物材料，顺着原料、加工、供应讲清过程。"
+    },
+    {
+      "prerequisite": "english.choose-an-english-activity-with-a-small-speaking-role",
+      "unlocks": "english.volunteer-role-match-skill-and-time",
+      "strength": "helpful",
+      "reason": "先说清自己能担任哪个角色，再替同伴挑任务，逐一检查本领是否合用、约定时间是否有空。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-teamwork-saying-with-a-specific-task-that-needs-contributions",
+      "unlocks": "english.volunteer-role-match-skill-and-time",
+      "strength": "helpful",
+      "reason": "把多人合作的任务拆成几件必须完成的小事，再读英文同伴卡，说明每个人能在什么时间负责哪一件。"
+    },
+    {
+      "prerequisite": "english.beijing-three-lower-decline-an-invitation-with-one-conflict",
+      "unlocks": "english.weekend-suggest-common-time-window",
+      "strength": "helpful",
+      "reason": "用周末安排排除已经撞期的邀请，再用同样方法检查对方的安排，只留下彼此都有空的时段。"
+    },
+    {
+      "prerequisite": "english.match-an-english-school-sign-to-a-place-and-activity",
+      "unlocks": "english.street-map-match-mode-to-marked-space",
+      "strength": "helpful",
+      "reason": "先把英语校园标牌与允许的活动配对，再在街道路标中分清供人走、供车骑和让乘客等车的地方。"
+    },
+    {
+      "prerequisite": "civics.separate-island-landforms-from-regional-produce",
+      "unlocks": "english.landscape-english-clues-country-and-feature",
+      "strength": "helpful",
+      "reason": "先将地形特征和气候、物产分开，再核对英文卡片中的国家和具体地貌是否属于同一个地点。"
+    },
+    {
+      "prerequisite": "chinese.paraphrase-classmate-and-ask-for-a-reason",
+      "unlocks": "english.check-your-paraphrase-to-repair-group-misunderstanding",
+      "strength": "helpful",
+      "reason": "听完同学的意见先用自己的话复述，再请对方确认可能理解不同的那一点，英语对话也按此顺序进行。"
+    },
+    {
+      "prerequisite": "chinese.matching-lunar-milestones",
+      "unlocks": "english.space-biography-timeline-person-and-contribution",
+      "strength": "helpful",
+      "reason": "从探月故事中分清各自的成就，再按年份将英文航天记录中的人名、任务与实际完成的事情对在一起。"
+    },
+    {
+      "prerequisite": "chinese.treat-an-artifacts-opening-description-as-a-clue-to-a-later-story-not-an-explanation-of-every-event",
+      "unlocks": "english.exhibit-caption-tell-object-from-replica",
+      "strength": "helpful",
+      "reason": "先分开展品本身能看见的内容和说明牌补充的信息，再查英语展签有没有明确标注复制或示意，不能只凭外形判断。"
+    },
+    {
+      "prerequisite": "english.beijing-five-lower-describe-only-visible-parts-in-a-plant-sketch",
+      "unlocks": "english.museum-note-pair-observation-and-label-evidence",
+      "strength": "helpful",
+      "reason": "先用英语写下画面里确实可见的部位，再核对展签补充的年代、名称等资料，给两种信息分别标明来源。"
+    },
+    {
+      "prerequisite": "english.travel-option-tradeoff-time-cost-and-change",
+      "unlocks": "english.old-new-technology-compare-what-a-task-can-do",
+      "strength": "helpful",
+      "reason": "把比较路线时逐栏读时长和换乘条件的方法用于两种通信方式，分开核对传送所需时间和能够传递的信息。"
+    },
+    {
+      "prerequisite": "english.beijing-five-lower-separate-plant-stage-and-need-in-a-chart",
+      "unlocks": "english.test-a-small-invention-compare-evidence-and-claim",
+      "strength": "helpful",
+      "reason": "先把试验中具备的条件和实际发生的变化分开，再读英文发明记录，判断新说法是否扩大到未测试的情况。"
+    },
+    {
+      "prerequisite": "english.beijing-four-upper-ingredients-versus-steps",
+      "unlocks": "english.event-host-give-cue-and-hand-over-clearly",
+      "strength": "helpful",
+      "reason": "借助顺序词排好各项出场动作，再给英文主持提示卡添上下一位的姓名和应当开始的动作。"
+    },
+    {
+      "prerequisite": "english.feelings-speaker-text-clue",
+      "unlocks": "english.fable-infer-lesson-from-action-and-result",
+      "strength": "helpful",
+      "reason": "先从角色的话语和行动理解其感受，再看这些行动带来什么后果，用具体情节解释寓言的道理。"
+    },
+    {
+      "prerequisite": "english.picture-caption-matching",
+      "unlocks": "english.art-label-identify-creator-work-and-form",
+      "strength": "helpful",
+      "reason": "核对英语图注写的是谁画了什么，再给展签的作者、作品名称和表现形式分别找对应信息。"
+    },
+    {
+      "prerequisite": "english.beijing-three-lower-join-weather-and-clothing-by-place",
+      "unlocks": "english.clothing-layers-match-weather-and-action-lexicon",
+      "strength": "helpful",
+      "reason": "先从同一人物的天气卡和穿着中找出联系，再判断眼下要防寒、防雨还是遮阳，按用途挑选衣物。"
+    },
+    {
+      "prerequisite": "english.beijing-five-lower-group-examples-under-their-main-uses",
+      "unlocks": "english.material-objects-adjective-properties-and-suitable-use",
+      "strength": "helpful",
+      "reason": "把例子归到相应的用途说明后，再说物件的哪一部分用什么制成，讲清该材料的特点为什么适合这个用途。"
+    },
+    {
+      "prerequisite": "chinese.use-a-poem-note-to-place-a-name-without-adding-a-new-poetic-scene",
+      "unlocks": "english.place-names-and-demonyms-by-role",
+      "strength": "helpful",
+      "reason": "从地名注释辨认指地方的词，再读英语资料卡，分清地点栏应填的地名和人物栏中称呼当地人的词形。"
+    },
+    {
+      "prerequisite": "english.describe-an-action-without-labeling-a-person",
+      "unlocks": "english.attribute-an-online-review-to-its-writer-and-separate-it-from-the-page-rating",
+      "strength": "helpful",
+      "reason": "先分清一个人的具体经历与他作出的评价，再把署名评论和页面显示的整体分数分开记录。"
+    },
+    {
+      "prerequisite": "english.demonstrative-distance-number",
+      "unlocks": "english.read-common-irregular-noun-plurals-on-labels",
+      "strength": "helpful",
+      "reason": "从 this 和 these 的选择看出所说的是一个还是多个，再核对名词有没有专门的复数形式，避免只在词尾加 s。"
+    },
+    {
+      "prerequisite": "english.beijing-four-lower-sort-festival-poster-notes-by-their-question",
+      "unlocks": "english.read-lantern-festival-date-customs-and-local-plans",
+      "strength": "helpful",
+      "reason": "沿用节日海报的栏目，把元宵节日期、常见习俗和本次活动安排分开，避免把一场活动的时间当成节日日期。"
+    },
+    {
+      "prerequisite": "english.do-does-question-auxiliary",
+      "unlocks": "english.use-a-past-form-or-did-to-talk-about-completed-events",
+      "strength": "helpful",
+      "reason": "先看 do 或 does 提问时动词怎样保留原形，再将活动移到过去，比较 did 问句和肯定回答中的动词形式。"
+    },
+    {
+      "prerequisite": "english.feelings-speaker-text-clue",
+      "unlocks": "english.separate-event-facts-from-a-speakers-reaction",
+      "strength": "helpful",
+      "reason": "从人物话语和动作找出感受的线索，再用活动通知检查什么是已公布的安排、什么是日记作者的感想。"
+    },
+    {
+      "prerequisite": "english.follow-an-english-plan-to-keep-give-or-reuse-items",
+      "unlocks": "english.classify-reduce-reuse-and-recycle-by-the-action-in-a-short-guide",
+      "strength": "helpful",
+      "reason": "看清旧物是留下继续用、转送还是改变用途，再区分英语材料中的少用、再利用和加工回收。"
+    },
+    {
+      "prerequisite": "english.beijing-five-lower-match-a-study-strategy-to-a-specific-difficulty",
+      "unlocks": "english.write-a-future-self-letter-with-a-checkable-next-step",
+      "strength": "helpful",
+      "reason": "先写下学习中遇到的困难和试过的办法，再在给未来自己的信中约好何时检查、看哪项表现判断进步。"
+    },
+    {
+      "prerequisite": "chinese.match-caption-table-and-scope",
+      "unlocks": "english.tell-an-english-country-name-from-a-person-s-stated-languages",
+      "strength": "helpful",
+      "reason": "先在图注与表格中核准记录的是同一人，再分别找国名和所说的语言，不能从一项直接填出另一项。"
+    },
+    {
+      "prerequisite": "english.beijing-five-upper-verify-each-person-country-and-sport",
+      "unlocks": "english.cross-check-person-action-and-time-in-two-english-sources",
+      "strength": "helpful",
+      "reason": "将人物和两条资料线索配成一行，再从另一份英文记录核对行动发生的时间，防止把同名人物的事混在一起。"
+    },
+    {
+      "prerequisite": "english.beijing-four-lower-read-room-floor-and-meeting-time-on-one-poster",
+      "unlocks": "english.revise-an-english-poster-sentence-and-recheck-the-source",
+      "strength": "helpful",
+      "reason": "按楼层、房号和时段逐项读原海报，再依反馈修改容易误读的一句，改完逐栏核对数字没有换位。"
+    },
+    {
+      "prerequisite": "chinese.pinyin-initial-final-split",
+      "unlocks": "english.hear-get-and-me-vowels-in-words-with-e",
+      "strength": "helpful",
+      "reason": "先在熟悉的音节中听出声母后面的声音，再听两组英语熟词，专门比较元音，不照搬拼音字母的读法。"
+    },
+    {
+      "prerequisite": "english.price-versus-count-read-shop-card",
+      "unlocks": "english.read-currency-labels-with-unit-and-country",
+      "strength": "helpful",
+      "reason": "先分开英文价签上表示件数和价格的数字，再读钱币图签，把票面数值和货币单位配对，并核对发行国。"
+    },
+    {
+      "prerequisite": "english.do-does-question-auxiliary",
+      "unlocks": "english.question-tag-auxiliary-polarity-and-reference",
+      "strength": "helpful",
+      "reason": "先从陈述句找准主语并判断应用 do 还是 does，再读附加问句，检查助动词、人称和肯否是否配合。"
     }
   ],
   "questions": [

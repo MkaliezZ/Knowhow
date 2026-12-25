@@ -97,8 +97,15 @@ class BookPractice(unittest.TestCase):
         earlier = [(t['id'], tuple(e['diagnostic_questions'])) for t in math['topics'] if t['grade'] > 2
                    for e in t['editions'] if e.get('grade') == 2 and e.get('diagnostic_questions')]
         selected = [p for p in self.pairs if p['grade'] == 2]
-        self.assertEqual(len(earlier), 14)
-        self.assertCountEqual(earlier, [(r['topic'], tuple(r['diagnostic_questions'])) for r in selected])
+        # R723 added two independent units on division in the same second-grade book.
+        # Match their exact pairs so each of the 14 historical entries is still required.
+        self.assertEqual(len(selected), 14)
+        key = 'math.division-sharing-vs-grouping'
+        additions = [(key, (f'{key}.r723-unit-{i}-basic', f'{key}.r723-unit-{i}-transfer'))
+                     for i in (89, 90)]
+        self.assertEqual(len(earlier), 16)
+        self.assertCountEqual(earlier, [(r['topic'], tuple(r['diagnostic_questions'])) for r in selected]
+                              + additions)
         for p in selected:
             for qid in p['diagnostic_questions']:
                 q = self.questions[qid]

@@ -360,8 +360,10 @@ def review_edges(graph, pages, declared=None):
     """Check placement-grade limits even for neighbours outside the nine-subject ZIP."""
     subjects = HANDOFF.parent / 'content/subjects'
     levels = {r[0]: (r[1], int(r[2])) for r in table(graph, 'topics')}
-    external = {}
-    external_links = []
+    # Some non-core topics (including science.read-temperature-scale) live in the base file.
+    base = read(subjects.parent / 'curriculum.json')
+    external = {t['id']: (t['subject'], t['grade']) for t in base['topics'] if t['subject'] == '科学'}
+    external_links = list(base['links'])
     for name in ('arts', 'information-technology', 'science', 'labor', 'physical-education'):
         data = read(subjects / f'{name}.json')
         external_links.extend(data['links'])
@@ -379,7 +381,6 @@ def review_edges(graph, pages, declared=None):
             require(1 <= grade <= p['grade'] and (subject == p['subject']) == (kind == 'same'), key)
     banks = ['math'] + (['english-primary', 'english-links'] if any(
         p['cross'] in external and p['subject'] == '英语' for p in pages) else [])
-    external_links.extend(read(subjects.parent / 'curriculum.json')['links'])
     for bank in banks:
         external_links.extend(read(subjects / f'{bank}.json')['links'])
     edges = set()
@@ -395,12 +396,12 @@ def review_edges(graph, pages, declared=None):
     return edges
 
 
-def verify_sources(graph, pages, grade_pages, reviewed=(), new_pages=(), latest=(), columns=()):
+def verify_sources(graph, pages, grade_pages, reviewed=(), new_pages=(), latest=(), columns=(), updates=()):
     all_pages = pages + list(reviewed) + list(columns)
     # M37 and M38 have separate source rows for both names of the same printing.
     all_pages.extend(dict(p, name=name) for p in columns for name in p['editions'][1:])
     expected = {(q, p['reference'], p['name'], p['unit'], p['chapter']): p
-                for p in all_pages for q in p['questions']}
+                for p in [*all_pages, *updates] for q in p['questions']}
     corrections = {}
     if reviewed:
         sources = {(p['volume'], p['printed']): p for p in read(HANDOFF / 'R719/sources.json')}
@@ -441,7 +442,7 @@ def verify_sources(graph, pages, grade_pages, reviewed=(), new_pages=(), latest=
     require(seen == expected.keys() and not corrections, 'missing practice sources')
     require(not registrations, f'Missing R721 registered pages: {list(registrations)[:2]}')
     require(not grade_pages, f'Unmatched grade pages: {list(grade_pages)[:2]}')
-    keys = {p['topic'] for p in all_pages}
+    keys = {p['topic'] for p in [*all_pages, *updates]}
     edges = set()
     new_keys = {p['topic'] for p in new_pages}
     recent_links = Counter((e['prerequisite'], e['unlocks'], e['reason'])
@@ -450,7 +451,11 @@ def verify_sources(graph, pages, grade_pages, reviewed=(), new_pages=(), latest=
         require(len(recent_links) == 27 and all(reason.strip() for _, _, reason in recent_links), 'R721 links')
     additions = Counter((e['prerequisite'], e['unlocks'], e['reason'])
                         for e in read(HANDOFF / 'R722/links.json')) if columns else Counter()
-    require(all(a != b and reason.strip() and n == 1 for (a, b, reason), n in additions.items()), 'R722 links')
+    if updates:
+        additions.update((e['prerequisite'], e['unlocks'], e['reason'])
+                         for e in read(HANDOFF / 'R723/links.json'))
+    require(all(a != b and reason.strip() and n == 1 for (a, b, reason), n in additions.items()),
+            'Duplicate or empty review relation')
     published = Counter()
     for a, b, *_, reason in table(graph, 'relations'):
         if (a in keys or b in keys) and reason.strip():
@@ -470,13 +475,15 @@ def verify_sources(graph, pages, grade_pages, reviewed=(), new_pages=(), latest=
         require(published == declared and len(published) == 57
                 and Counter(b for a, b, _ in published) == counts,
                 'R720 same-subject and cross-subject links')
-    if reviewed or new_pages or columns:
-        edges.update(review_edges(graph, [*reviewed, *new_pages, *latest, *columns], additions))
-    require(not any(additions.values()), 'R722 missing or duplicated link')
+    # R723 also reuses existing pairs outside the grade supplements. Those have no assigned peers.
+    supplements = [p for p in updates if 'same' in p]
+    if reviewed or new_pages or columns or updates:
+        edges.update(review_edges(graph, [*reviewed, *new_pages, *latest, *columns, *supplements], additions))
+    require(not any(additions.values()), 'Missing or duplicated review relation')
     sections = {(r[0], r[4]): (r[1], r[2]) for r in table(graph, 'outcomes') if r[4] in keys}
     evidence = {(topic, q, *sections[uid, topic]) for uid, topic, q, _ in table(graph, 'outcome-questions')
                 if topic in keys}
-    for p in all_pages:
+    for p in [*all_pages, *supplements]:
         k = p['topic']
         if 'prior_section' in p:
             if 'new_cross' in p:
@@ -488,6 +495,13 @@ def verify_sources(graph, pages, grade_pages, reviewed=(), new_pages=(), latest=
                 require((peer, k) in edges or ('location' in p and (k, peer) in edges), (k, peer))
         for q in p['questions']:
             require((k, q, p['standard'], p['section']) in evidence, q)
+    if updates:
+        registered = defaultdict(set)
+        for topic, qid, source, section in evidence:
+            registered[topic, qid, source].add(section)
+        for p in updates:
+            common = set.intersection(*(registered[p['topic'], q, p['standard']] for q in p['questions']))
+            require(common and ('section' not in p or p['section'] in common), p['topic'])
 
 
 def reviewed_pages(release):
@@ -1087,45 +1101,55 @@ def supplement_index(package):
             for r in table(package, name[:-4])]
 
 
+def compare_supplement_release(version, old, routes, grades, senior, edges, expected):
+    """Review links may change, while existing practice and answers must stay unchanged."""
+    for archive, name, count in ((routes, 'grade', 9555), (senior, 'senior', 3066)):
+        with ZipFile(old / f'Knowhow-{old.name}-{name}-routes.zip') as base, ZipFile(archive) as new:
+            prior = {r[2]: r for r in table(base, 'grade-routes')}
+            current = list(table(new, 'grade-routes'))
+        require(len(current) == len(prior) == count and {r[2] for r in current} == prior.keys(), name)
+        changed = same = cross = shorter = 0
+        for row in current:
+            key = row[2]
+            before = prior[key]
+            require(row[:8] + row[11:] == before[:8] + before[11:], key)
+            changed += row != before
+            if row[8] != before[8]:
+                require(frozenset((key, row[8])) in edges, key)
+                same += 1
+            if row[9:11] != before[9:11]:
+                path = row[9].split(' → ')
+                previous = before[9].count(' → ')
+                require(path[0] == key and 1 <= len(path) - 1 <= previous
+                        and any(frozenset(pair) in edges for pair in zip(path, path[1:])), key)
+                cross += 1
+                shorter += len(path) - 1 < previous
+        require((changed, same, cross, shorter) == expected[name], f'{version} changed {name} routes')
+
+    indexes = runpy.run_path(str(HANDOFF / 'R717/verify.py'))['indexes']
+    with ZipFile(old / f'Knowhow-{old.name}-grades-1-9.zip') as base, ZipFile(grades) as new:
+        original, previous, pages = indexes(base)
+        main, extra, current = indexes(new)
+        sources = supplement_index(new)
+        require(Counter(map(tuple, supplement_index(base))) <= Counter(map(tuple, sources)),
+                f'{version} changed an earlier supplement source')
+    require(main.keys() == original.keys() and pages == current and previous.items() <= extra.items(),
+            f'{version} changed the main selection, an earlier supplement or a same-page pair')
+    for qid, (root, task, answer) in original.items():
+        folder, sheet, solution = main[qid]
+        require(root == folder and answer == solution and task[:-2] == sheet[:-2]
+                and bool(task[-2]) == bool(sheet[-2]) and not sheet[-1], qid)
+    return main, extra, previous, sources
+
+
 def verify_r722_changes(routes, grades, senior):
     """Keep the R721 selections. Count each added pair once but retain every textbook heading."""
     batch, old = HANDOFF / 'R722', HANDOFF / 'R721'
     edges = {frozenset((e['prerequisite'], e['unlocks'])) for e in read(batch / 'links.json')}
     require(len(edges) == 32 and sum(a.partition('.')[0] == b.partition('.')[0] for a, b in edges) == 1,
             'R722 new edges')
-    for archive, name, count in ((routes, 'grade', 9555), (senior, 'senior', 3066)):
-        with ZipFile(old / f'Knowhow-R721-{name}-routes.zip') as base, ZipFile(archive) as new:
-            prior = {r[2]: r for r in table(base, 'grade-routes')}
-            current = list(table(new, 'grade-routes'))
-        require(len(current) == len(prior) == count and {r[2] for r in current} == prior.keys(), name)
-        changed = shorter = 0
-        for row in current:
-            key = row[2]
-            before = prior[key]
-            require(row[:9] + row[11:] == before[:9] + before[11:], key)
-            if row[9:11] != before[9:11]:
-                path = row[9].split(' → ')
-                require(path[0] == key and 1 <= len(path) - 1 <= before[9].count(' → ')
-                        and any(frozenset(pair) in edges for pair in zip(path, path[1:])), key)
-                changed += 1
-                shorter += len(path) - 1 < before[9].count(' → ')
-        require((changed, shorter) == ((36, 18) if name == 'grade' else (3, 2)),
-                f'R722 changed {name} routes')
-
-    indexes = runpy.run_path(str(HANDOFF / 'R717/verify.py'))['indexes']
-    with ZipFile(old / 'Knowhow-R721-grades-1-9.zip') as base, ZipFile(grades) as new:
-        original, previous, pages = indexes(base)
-        main, extra, current = indexes(new)
-        sources = supplement_index(new)
-        require(Counter(map(tuple, supplement_index(base))) <= Counter(map(tuple, sources)),
-                'R722 changed an earlier supplement source')
-    require(main.keys() == original.keys() and pages == current and previous.items() <= extra.items(),
-            'R722 changed the main selection, an earlier supplement or a same-page pair')
-    for qid, (root, task, answer) in original.items():
-        folder, sheet, solution = main[qid]
-        require(root == folder and answer == solution and task[:-2] == sheet[:-2]
-                and bool(task[-2]) == bool(sheet[-2]) and not sheet[-1], qid)
-
+    main, extra, previous, sources = compare_supplement_release(
+        'R722', old, routes, grades, senior, edges, {'grade': (36, 0, 36, 18), 'senior': (3, 0, 3, 2)})
     columns, groups = [], defaultdict(list)
     aliases = {36: ('新增', '加法运算律', '17–18', 22), 37: ('复用', '乘法运算律', '26', 31)}
     for file, subject, source in [('english', '英语', 'en-comp-2025'), ('math', '数学', 'moe-math-2025')]:
@@ -1163,6 +1187,11 @@ def verify_r722_changes(routes, grades, senior):
     require(len(additions) == 836 and additions == extra.keys() - previous.keys()
             and len(sources) == len(by_ids) == 518 and {q for ids in by_ids for q in ids} == extra.keys(),
             'R722 supplement index')
+    verify_new_supplements(groups, by_ids, extra)
+    return columns, main | extra
+
+
+def verify_new_supplements(groups, by_ids, extra):
     for ids, records in groups.items():
         r = by_ids[ids]
         # The grade pack picks one heading. The core export must report every heading.
@@ -1179,7 +1208,78 @@ def verify_r722_changes(routes, grades, senior):
                     and all(task[6:10]) and len(set(task[7:10])) == 3 and not any(task[10:])
                     and answer[:3] == [qid, key, p['title']] and answer[3] in ('A', 'B', 'C')
                     and answer[4] == task[7 + 'ABC'.index(answer[3])] and all(answer[-2:]), qid)
-    return columns, main | extra
+
+
+def verify_r723_changes(routes, grades, senior):
+    """Only review paths and seven new math supplements may change in the grade packs."""
+    batch, old = HANDOFF / 'R723', HANDOFF / 'R722'
+    links = read(batch / 'links.json')
+    edges = {frozenset((e['prerequisite'], e['unlocks'])) for e in links}
+    require(len(edges) == len(links) == 266 and all(e['strength'] == 'helpful' for e in links), 'R723 edges')
+    main, extra, previous, sources = compare_supplement_release(
+        'R723', old, routes, grades, senior, edges, {'grade': (150, 48, 109, 36), 'senior': (23, 1, 22, 6)})
+    pairs = [p for p in read(HANDOFF.parent / 'content/practice/volume-pairs.json')
+             if any('.r723-unit-' in q for q in p['diagnostic_questions'])]
+    by_ids = {tuple(r[14:16]): r for r in sources}
+    added = {q for p in pairs for q in p['diagnostic_questions']}
+    require(len(pairs) == 7 and len(added) == 14 and added == extra.keys() - previous.keys()
+            and len(sources) == len(by_ids) == 525 and {q for ids in by_ids for q in ids} == extra.keys(),
+            'R723 supplement index')
+    groups = {}
+    math = read(batch / 'math.json')
+    for p in pairs:
+        ids = tuple(p['diagnostic_questions'])
+        record, = [x for x in math if x['current']['diagnostic_questions'] == list(ids)]
+        entry = record['current']
+        require(p['subject'] == '数学' and p['supplement_only'] and p['chapter'] == entry['chapter']
+                and p['topic'] == record['topic'] == record['lesson']['topic']
+                and p['grade'] == record['grade'] == entry['grade'] < record['topic_grade']
+                and p['section'] == record['section'], p['topic'])
+        groups[ids] = [dict(record, **entry, subject='数学', questions=ids, editions=[entry['name']],
+                            same=p['same'], cross=p['cross'], standard='moe-math-2025', reader='')]
+    verify_new_supplements(groups, by_ids, extra)
+    return [records[0] for records in groups.values()], main | extra
+
+
+def r723_sources(graph, supplements):
+    """Two corrected math topics and eighty English headings reuse existing questions."""
+    batch = HANDOFF / 'R723'
+    english, math, align = (read(batch / name) for name in ('english.json', 'math.json', 'align.json'))
+    records = {p['index']: p for p in english}
+    require(len(english) == len(records) == 80 and len({p['topic'] for p in english}) == 68
+            and len({tuple(p['current']['diagnostic_questions']) for p in english}) == 70,
+            'R723 English headings')
+    sections = {p['index']: p['section'] for p in align}
+    require(len(align) == len(sections) == 28 and len(set(sections.values())) == 20
+            and len({(p['section'], q) for p in align for q in p['missing']}) == 35, 'R723 alignment')
+    for p in align:
+        entry = records[p['index']]
+        require(p['topic'] == entry['topic'] and p['diagnostic_questions'] == entry['current']['diagnostic_questions']
+                and p['missing'] and set(p['missing']) <= set(p['diagnostic_questions']), p['index'])
+    topics = {r[0]: r[1:4] for r in table(graph, 'topics')}
+    corrected = [p for p in math if p['topic'] != p['lesson']['topic']]
+    require(len(math) == 9 and {p['id'] for p in corrected} == {259, 369}, 'R723 math corrections')
+    updates = list(supplements)
+    for p in english + corrected:
+        entry = p['current']
+        key = p.get('lesson', p)['topic']
+        subject, year, title = topics[key]
+        ids = entry['diagnostic_questions']
+        require(len(set(ids)) == len(ids) == 2 and 1 <= entry['grade'] <= 9, key)
+        item = dict(entry, current=entry, subject=subject, topic=key, topic_grade=int(year), title=title,
+                    reader=entry.get('reader', ''), questions=ids)
+        if 'lesson' in p:
+            require(subject == '数学', key)
+            item.update(standard='moe-math-2025', section=p['section'])
+        else:
+            require(subject == '英语' and ids == p['donor']['diagnostic_questions'], key)
+            item['standard'] = 'en-comp-2025'
+            if p['index'] in sections:
+                item['section'] = sections[p['index']]
+        updates.append(item)
+    require(len(updates) == 89 and len({(q, p['reference'], p['name'], p['unit'], p['chapter'])
+                                      for p in updates for q in p['questions']}) == 178, 'R723 sources')
+    return updates
 
 
 def verify(path, practice_path, routes, grades, senior):
@@ -1216,7 +1316,7 @@ def verify(path, practice_path, routes, grades, senior):
     routes_718 = routes if count == 9503 else HANDOFF / 'R718/Knowhow-R718-grade-routes.zip'
     grades_718 = grades if count == 9503 else HANDOFF / 'R718/Knowhow-R718-grades-1-9.zip'
     recent, worksheets, _ = verify_changes('R718', routes_717, routes_718, grades_718, grades_717)
-    changes, added, reviewed, new_pages, latest, columns = [], [], [], [], [], []
+    changes, added, reviewed, new_pages, latest, columns, supplements = [], [], [], [], [], [], []
     if count >= 9516:
         routes_719 = routes if count == 9516 else HANDOFF / 'R719/Knowhow-R719-grade-routes.zip'
         grades_719 = grades if count == 9516 else HANDOFF / 'R719/Knowhow-R719-grades-1-9.zip'
@@ -1238,10 +1338,10 @@ def verify(path, practice_path, routes, grades, senior):
             changes.extend(new_pages)
             added.extend(batch)
             if count == 9555:
-                # R722 added only textbook pairs. Filenames and route counts cannot identify this batch.
+                # R722 and R723 added only textbook pairs. Route counts cannot identify these batches.
                 with ZipFile(grades) as z:
                     size = len(supplement_index(z))
-                require(size in (100, 518), 'Unsupported supplement inventory')
+                require(size in (100, 518, 525), 'Unsupported supplement inventory')
                 routes_721 = routes if size == 100 else HANDOFF / 'R721/Knowhow-R721-grade-routes.zip'
                 grades_721 = grades if size == 100 else HANDOFF / 'R721/Knowhow-R721-grades-1-9.zip'
                 senior_721 = senior if size == 100 else HANDOFF / 'R721/Knowhow-R721-senior-routes.zip'
@@ -1249,7 +1349,13 @@ def verify(path, practice_path, routes, grades, senior):
                 latest, worksheets, batch = verify_changes('R721', routes_720, routes_721, grades_721, grades_720)
                 changes.extend(latest)
                 added.extend(batch)
-                if size == 518:
+                if size == 525:
+                    prior_722 = HANDOFF / 'R722'
+                    columns, _ = verify_r722_changes(prior_722 / 'Knowhow-R722-grade-routes.zip',
+                                                     prior_722 / 'Knowhow-R722-grades-1-9.zip',
+                                                     prior_722 / 'Knowhow-R722-senior-routes.zip')
+                    supplements, worksheets = verify_r723_changes(routes, grades, senior)
+                elif size == 518:
                     columns, worksheets = verify_r722_changes(routes, grades, senior)
     current = [p for p in read(HANDOFF / 'R694/pages.json') if p['subject'] == '数学']
     require(len(current) == 46, 'R694 math pages')
@@ -1273,8 +1379,9 @@ def verify(path, practice_path, routes, grades, senior):
         require(len(extra) == 4, 'Grade 4 English textbook-only pairs')
         if latest:
             verify_r721_revisions(practice, worksheets)
+        updates = r723_sources(graph, supplements) if supplements else []
         verify_sources(graph, records + previous + current + additions + reviews + extra + recent + changes,
-                       grade_pages, reviewed, new_pages, latest, columns)
+                       grade_pages, reviewed, new_pages, latest, columns, updates)
         verify_placements(graph, current, state['five_four_placements'],
                           [p for p in recent if p['subject'] == '英语'], changes + reviewed)
         BASE['practice'](practice, previous + current + additions)

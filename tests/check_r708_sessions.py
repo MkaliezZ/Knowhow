@@ -13,10 +13,27 @@ TRIP = 'english.jieli6b-role-p47'
 GREETING = 'english.address-the-speaker-in-a-morning-greeting'
 ORGANIC = 'science.compare-organic-material-uses-and-life-cycle-evidence'
 WATER = 'science.water-downhill-route'
+FESTIVAL = 'english.holiday-names-versus-events-in-english-calendars'
 
 
 def span(p):
     return tuple(p.get('grade_range', [p['grade'], p['grade']]))
+
+
+def historical_editions(topic, page):
+    """Verify the R723 companion heading before replaying the R708 calendar selection."""
+    live = topic['editions']
+    if page['topic'] != FESTIVAL:
+        return live
+    change, = [r for r in read(BATCH.parent / 'R723/english.json') if r['topic'] == FESTIVAL]
+    old, current, donor = (change[k] for k in ('original', 'current', 'donor'))
+    if (donor != read(BATCH / 'yilin-calendar.json')['edition'] or change['sha256'] != page['sha256']
+            or old['chapter'] != 'Cartoon time · Happy Double Ninth Festival'
+            or 'diagnostic_questions' in old or old in live or live.count(current) != 1 or live.count(donor) != 1
+            or current != dict(old, diagnostic_questions=page['questions'])
+            or any(current[k] != donor[k] for k in ('name', 'volume', 'grade', 'unit', 'reference', 'diagnostic_questions'))):
+        raise ValueError('Invalid R723 Grade 6 Cartoon time heading')
+    return [old if e == current else e for e in live]
 
 
 def historical_pages(audit):
@@ -30,7 +47,7 @@ def historical_pages(audit):
         raise ValueError('Missing original math or English topics')
     for p in audit:
         topic = topics[p['topic']]
-        entry, = [e for e in topic['editions'] if e.get('diagnostic_questions') == p['questions']
+        entry, = [e for e in historical_editions(topic, p) if e.get('diagnostic_questions') == p['questions']
                   and all(e.get(k) == p[k] for k in ('name', 'volume', 'grade', 'reference'))]
         if p['grade'] != 6 or topic['grade'] != 6 or topic['subject'] != p['subject']:
             raise ValueError(p['reference'])

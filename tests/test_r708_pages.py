@@ -10,6 +10,7 @@ import unittest
 from unittest.mock import patch
 from zipfile import ZipFile
 
+from check_r708_sessions import FESTIVAL, historical_editions
 from export_grade_practice import curriculum_entries
 from export_page_batch import read, reviewed_pairs
 
@@ -21,7 +22,6 @@ TRIP = 'english.jieli6b-role-p47'
 GREETING = 'english.address-the-speaker-in-a-morning-greeting'
 ORGANIC = 'science.compare-organic-material-uses-and-life-cycle-evidence'
 WATER = 'science.water-downhill-route'
-FESTIVAL = 'english.holiday-names-versus-events-in-english-calendars'
 SCIENCE = 'moe-science-2025'
 
 
@@ -441,7 +441,7 @@ class PageReview(unittest.TestCase):
             fields = ('name', 'volume', 'grade', 'reference')
             if 'activity' in p:
                 fields += ('unit', 'chapter', 'location')
-            entry, = [e for e in topic['editions'] if all(e.get(f) == p[f] for f in fields)
+            entry, = [e for e in historical_editions(topic, p) if all(e.get(f) == p[f] for f in fields)
                       and e.get('diagnostic_questions') == p['questions']]
             for i, qid in enumerate(p['questions']):
                 q = self.questions[qid]
