@@ -736,6 +736,19 @@
             "english.short-vowel-decoding.pep6-lower-2013-sound-short-a-basic",
             "english.short-vowel-decoding.pep6-lower-2013-sound-short-a-transfer"
           ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "三年级下册",
+          "location": "印刷第30页（国家平台第35图）。学生用书 Unit 3 Tools and senses for learning 对照 i 与 i-e。原单元入口沿用配套音频目录名 Learning better。本组用纸面读音卡找短元音，不作听力判断。",
+          "grade": 3,
+          "unit": "Unit 3 Learning better",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/35.jpg",
+          "chapter": "Unit 3 · 第30页 · A · Let’s spell · 短元音 i 的读音卡",
+          "diagnostic_questions": [
+            "english.short-vowel-decoding.r726-g3-basic",
+            "english.short-vowel-decoding.r726-g3-transfer"
+          ]
         }
       ]
     },
@@ -119533,6 +119546,19 @@
           "diagnostic_questions": [
             "english.group-conversation-keep-proposal-and-agreement-separate.jieli-six-upper-p44-basic",
             "english.group-conversation-keep-proposal-and-agreement-separate.jieli-six-upper-p44-transfer"
+          ]
+        },
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "unit": "Unit 2 Getting together",
+          "location": "印刷第16页（国家平台第21图）。节日对话先回顾中秋活动，再谈以后能否一起过节。选练另设同伴聚会，跟踪被否决的提议和最后接受的邀请。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/21.jpg",
+          "chapter": "Unit 2 · 第16页 · A · Let’s talk · 分清上次活动和下次邀请",
+          "diagnostic_questions": [
+            "english.group-conversation-keep-proposal-and-agreement-separate.r726-g6-basic",
+            "english.group-conversation-keep-proposal-and-agreement-separate.r726-g6-transfer"
           ]
         }
       ]
@@ -673675,6 +673701,68 @@
       "correct": 0,
       "hint": "先找谁负责核对成绩，再想谁被公布。",
       "feedback": "裁判核对时间并宣布获胜者。通知、比赛都不能当作执行核对动作的人。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.short-vowel-decoding.r726-g3-basic",
+      "topic": "english.short-vowel-decoding",
+      "type": "choice",
+      "prompt": "纸面词卡用 /ɪ/ 标出短音，如 pig /pɪɡ/。哪张新卡和 pig 中的 i 读音相同？",
+      "options": [
+        "pie /paɪ/",
+        "dig /dɪɡ/",
+        "dog /dɒɡ/"
+      ],
+      "correct": 1,
+      "hint": "先找 pig 中间标出的短音，再看每张卡的读音。",
+      "feedback": "dig 的中间音也是 /ɪ/。pie 的元音是 /aɪ/，dog 的元音是 /ɒ/。",
+      "textbook_only": true
+    },
+    {
+      "id": "english.short-vowel-decoding.r726-g3-transfer",
+      "topic": "english.short-vowel-decoding",
+      "type": "choice",
+      "prompt": "整理拼读卡，要把带短音 /ɪ/ 的词都放进红袋。卡上写着 pin /pɪn/、pine /paɪn/、win /wɪn/。哪份清单放得正好？",
+      "options": [
+        "pin 和 pine",
+        "pine 和 win",
+        "pin 和 win"
+      ],
+      "correct": 2,
+      "hint": "核对每个词中间的读音。字母看起来相像时也要看读音。",
+      "feedback": "pin 和 win 都有 /ɪ/。pine 中有 /aɪ/，不能因为开头三个字母和 pin 相同就放在一起。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.group-conversation-keep-proposal-and-agreement-separate.r726-g6-basic",
+      "topic": "english.group-conversation-keep-proposal-and-agreement-separate",
+      "type": "choice",
+      "prompt": "Li: We played cards last Friday. Shall we do that again? Jo: No, let’s make paper stars this time. Li: Good idea! 两人这次说定做什么？",
+      "options": [
+        "Make paper stars.",
+        "Play cards.",
+        "Buy some stars."
+      ],
+      "correct": 0,
+      "hint": "先把上周做过的事放在一边，再找哪项建议得到肯定。",
+      "feedback": "纸牌是上周的活动。Jo 不想重复，提议做纸星星，Li 表示赞同。",
+      "textbook_only": true
+    },
+    {
+      "id": "english.group-conversation-keep-proposal-and-agreement-separate.r726-g6-transfer",
+      "topic": "english.group-conversation-keep-proposal-and-agreement-separate",
+      "type": "choice",
+      "prompt": "Nia: Can you join us for lunch on Sunday? Tao: I have a class then. How about Sunday afternoon? Nia: Fine. Let’s meet at three by the lake. Tao: See you there! 哪一条可以写进两人的约定卡？",
+      "options": [
+        "Sunday at lunch, by the lake.",
+        "Sunday at three in the afternoon, by the lake.",
+        "Sunday at three in the afternoon, in class."
+      ],
+      "correct": 1,
+      "hint": "想一想 then 指哪个时段，最后的 there 指哪里。",
+      "feedback": "午餐时 Tao 有课。双方同意星期日下午三点在湖边见，上课地点不在约定中。",
       "transfer": true,
       "textbook_only": true
     }

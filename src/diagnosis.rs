@@ -1,6 +1,7 @@
 use crate::catalog::{
-    AnswerKey, Catalog, Figure, Filter, Link, MAX_TYPED_ANSWER_CHARS, Question,
-    RETIRED_WH_INFINITIVE_TOPIC, WH_INFINITIVE_TOPIC, normalize_answer, normalize_short_text,
+    AnswerKey, Catalog, Edition, Figure, Filter, Link, MAX_TYPED_ANSWER_CHARS, Question,
+    RETIRED_WH_INFINITIVE_TOPIC, Topic, WH_INFINITIVE_TOPIC, normalize_answer,
+    normalize_short_text,
 };
 use anyhow::{Context, Result, ensure};
 use serde::{Deserialize, Serialize};
@@ -46,6 +47,9 @@ pub struct Session {
     question_seed: Option<u64>,
     #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
     chapter_questions: BTreeMap<String, BTreeSet<String>>,
+    // Unlike a chapter lock, an age limit does not disable prerequisite probes.
+    #[serde(default, skip_serializing_if = "BTreeMap::is_empty")]
+    grade_questions: BTreeMap<String, BTreeSet<String>>,
     #[serde(default)]
     presented_question: Option<String>,
     // Sessions saved before revisions were tracked displayed revision zero.
@@ -115,6 +119,105 @@ pub struct Report {
     pub budget: usize,
 }
 
+fn grades(topic: &Topic, entry: &Edition) -> [u8; 2] {
+    entry
+        .grade_range
+        .unwrap_or([entry.grade.unwrap_or(topic.grade); 2])
+}
+
+fn book_grade(topic: &Topic, entries: &[&Edition]) -> Option<u8> {
+    let [first, _] = grades(topic, entries.first()?);
+    entries
+        .iter()
+        .all(|e| grades(topic, e) == [first, first])
+        .then_some(first)
+}
+
+// None leaves the ordinary pool (and its seeded ordering) untouched. An empty
+// set means no complete age-appropriate pair is available for this topic.
+fn grade_pool(
+    graph: &Catalog,
+    topic: &Topic,
+    grade: u8,
+    book: Option<&[&Edition]>,
+) -> Option<BTreeSet<String>> {
+    if !(1..=9).contains(&grade) || !matches!(topic.subject.as_str(), "数学" | "英语") {
+        return None;
+    }
+    let mut later = BTreeSet::new();
+    for entry in &topic.editions {
+        if grades(topic, entry)[0] > grade {
+            later.extend(entry.diagnostic_questions.iter().map(String::as_str));
+        }
+    }
+    if later.is_empty() {
+        return None;
+    }
+    // One placement at this grade or earlier is enough, even if the same
+    // exercise is also cited by a later book. Unplaced exercises stay available.
+    for entry in &topic.editions {
+        if grades(topic, entry)[0] <= grade {
+            for id in &entry.diagnostic_questions {
+                later.remove(id.as_str());
+            }
+        }
+    }
+    let mut allowed = BTreeSet::new();
+    let mut missing = [true; 2];
+    let mut restricted = false;
+    for id in graph.questions_for(&topic.id) {
+        let q = &graph.questions[id];
+        if q.preview || q.textbook_only {
+            continue;
+        }
+        if later.contains(id.as_str()) {
+            restricted = true;
+        } else {
+            missing[usize::from(q.transfer)] = false;
+            allowed.insert(id.clone());
+        }
+    }
+    if !restricted {
+        return None;
+    }
+    if missing.contains(&true) {
+        // Prefer the requested unit. A reference-only unit can draw on this
+        // topic's other pages in the same edition and volume, never a different book.
+        let mut candidates: Vec<_> = topic
+            .editions
+            .iter()
+            .filter(|entry| {
+                let [lo, hi] = grades(topic, entry);
+                (lo..=hi).contains(&grade)
+                    && !entry.diagnostic_questions.is_empty()
+                    && book.is_none_or(|pages| {
+                        pages
+                            .iter()
+                            .any(|p| p.name == entry.name && p.volume == entry.volume)
+                    })
+            })
+            .collect();
+        if let Some(pages) = book {
+            if pages.iter().any(|p| !p.diagnostic_questions.is_empty()) {
+                candidates = pages.to_vec();
+            }
+        }
+        let mut found = [false; 2];
+        for id in candidates.iter().flat_map(|p| &p.diagnostic_questions) {
+            let q = &graph.questions[id];
+            let mode = usize::from(q.transfer);
+            if missing[mode] && !q.preview && q.topic == topic.id {
+                allowed.insert(id.clone());
+                found[mode] = true;
+            }
+        }
+        if (0..2).any(|mode| missing[mode] && !found[mode]) {
+            allowed.clear();
+        }
+    }
+    Some(allowed)
+}
+
 impl Session {
     pub(crate) fn restore(body: &str) -> serde_json::Result<Self> {
         let mut session: Self = serde_json::from_str(body)?;
@@ -164,7 +267,14 @@ impl Session {
             .into_iter()
             .map(|id| Catalog::canonical_topic_id(&id).to_owned())
             .collect();
-        Self::start_with_questions(graph, focus, budget, question_seed, BTreeMap::new())
+        Self::start_with_questions(
+            graph,
+            focus,
+            budget,
+            question_seed,
+            BTreeMap::new(),
+            BTreeMap::new(),
+        )
     }
 
     pub(crate) fn start_in_scope(
@@ -175,29 +285,37 @@ impl Session {
     ) -> Result<Self> {
         let mut focus = Vec::new();
         let mut chapter_questions = BTreeMap::new();
+        let mut grade_questions = BTreeMap::new();
+        let mut probes = Vec::new();
         let by_book = scope.edition.is_some() || scope.volume.is_some();
         for topic in graph.search(scope) {
-            if by_book {
-                let matching = topic.editions.iter().filter(|entry| {
-                    scope.matches_edition(topic, entry)
+            let matching: Vec<_> = topic
+                .editions
+                .iter()
+                .filter(|entry| {
+                    by_book
+                        && scope.matches_edition(topic, entry)
                         && scope.unit.as_deref().is_none_or(|unit| {
                             entry.chapter.as_deref() == Some(unit)
                                 || entry.unit.as_deref().unwrap_or(&topic.unit) == unit
                         })
-                });
+                })
+                .collect();
+            if by_book {
                 // A younger class may encounter this topic before its ordinary bank is suitable.
                 // A book or unit selection must keep that book's exercises, even without a chapter.
                 let earlier = matches!(topic.subject.as_str(), "数学" | "英语")
-                    && matching.clone().all(|entry| {
+                    && matching.iter().all(|entry| {
                         let last = entry.grade_range.map(|range| range[1]);
                         scope.grade.or(last).or(entry.grade).unwrap_or(topic.grade) < topic.grade
                     });
                 let exact = scope.unit.is_some()
-                    && matching.clone().any(|entry| {
+                    && matching.iter().any(|entry| {
                         entry.chapter == scope.unit && !entry.diagnostic_questions.is_empty()
                     });
                 if earlier || exact {
                     let ids: BTreeSet<_> = matching
+                        .iter()
                         .filter(|entry| !exact || entry.chapter == scope.unit)
                         .flat_map(|entry| entry.diagnostic_questions.iter().cloned())
                         .collect();
@@ -206,11 +324,68 @@ impl Session {
                         continue;
                     }
                     chapter_questions.insert(topic.id.clone(), ids);
+                    focus.push(topic.id.clone());
+                    continue;
+                }
+            }
+            if let Some(grade) = scope.grade.or_else(|| book_grade(topic, &matching)) {
+                if let Some(allowed) =
+                    grade_pool(graph, topic, grade, by_book.then_some(&matching[..]))
+                {
+                    if allowed.is_empty() {
+                        continue;
+                    }
+                    grade_questions.insert(topic.id.clone(), allowed);
+                }
+                if (1..=9).contains(&grade) && !topic.is_observation_only() {
+                    probes.push((grade, topic.id.as_str()));
                 }
             }
             focus.push(topic.id.clone());
         }
-        Self::start_with_questions(graph, focus, budget, question_seed, chapter_questions)
+        // Unmastered topics can lead to probes outside the search results.
+        // As in answer(), a chapter lock prevents any out-of-scope probes.
+        if chapter_questions.is_empty() && !probes.is_empty() {
+            let mut seen: BTreeSet<_> = focus.iter().map(String::as_str).collect();
+            // Walk the youngest roots first when several books share a prerequisite.
+            probes.sort_unstable_by_key(|&(grade, _)| std::cmp::Reverse(grade));
+            while let Some((grade, id)) = probes.pop() {
+                for before in graph.required(id) {
+                    let topic = &graph.topics[before];
+                    if !seen.insert(topic.id.as_str()) {
+                        continue;
+                    }
+                    let pages: Vec<_> = topic
+                        .editions
+                        .iter()
+                        .filter(|entry| by_book && scope.matches_edition(topic, entry))
+                        .filter(|entry| {
+                            let [lo, hi] = grades(topic, entry);
+                            (lo..=hi).contains(&grade)
+                        })
+                        .collect();
+                    if let Some(allowed) =
+                        grade_pool(graph, topic, grade, by_book.then_some(&pages[..]))
+                    {
+                        // Empty sets prevent falling back to an unfiltered older bank.
+                        let blocked = allowed.is_empty();
+                        grade_questions.insert(topic.id.clone(), allowed);
+                        if blocked {
+                            continue;
+                        }
+                    }
+                    probes.push((grade, topic.id.as_str()));
+                }
+            }
+        }
+        Self::start_with_questions(
+            graph,
+            focus,
+            budget,
+            question_seed,
+            chapter_questions,
+            grade_questions,
+        )
     }
 
     fn start_with_questions(
@@ -219,6 +394,7 @@ impl Session {
         budget: usize,
         question_seed: Option<u64>,
         chapter_questions: BTreeMap<String, BTreeSet<String>>,
+        grade_questions: BTreeMap<String, BTreeSet<String>>,
     ) -> Result<Self> {
         ensure!(
             !focus.is_empty() && focus.iter().all(|id| graph.topics.contains_key(id)),
@@ -261,6 +437,7 @@ impl Session {
             budget,
             question_seed,
             chapter_questions,
+            grade_questions,
             presented_question: None,
             presented_revision: 0,
         };
@@ -270,7 +447,10 @@ impl Session {
 
     fn question_id<'a>(&self, graph: &'a Catalog, topic: &str) -> Option<&'a str> {
         let prefer_transfer = self.evidence.contains_key(topic);
-        let chapter = self.chapter_questions.get(topic);
+        let chapter = self
+            .chapter_questions
+            .get(topic)
+            .or_else(|| self.grade_questions.get(topic));
         graph
             .questions_for(topic)
             .iter()
@@ -616,7 +796,8 @@ mod tests {
         let topic = graph.questions[id].topic.clone();
         let selected = BTreeMap::from([(topic.clone(), BTreeSet::from([id.to_owned()]))]);
         let mut fresh =
-            Session::start_with_questions(&graph, vec![topic], 2, None, selected).unwrap();
+            Session::start_with_questions(&graph, vec![topic], 2, None, selected, BTreeMap::new())
+                .unwrap();
         assert_eq!(fresh.next(&graph).unwrap().id, id);
         let mut saved = serde_json::to_value(&fresh).unwrap();
         saved.as_object_mut().unwrap().remove("presented_revision");
@@ -666,6 +847,122 @@ mod tests {
             } => (value + tolerance + 1.0).to_string(),
         };
         assert!(!submit(session, graph, &answer, false).correct);
+    }
+
+    #[test]
+    fn grade_scoped_ordinary_questions_exclude_only_later_placements() {
+        let graph = Catalog::embedded().unwrap();
+        for (key, dependent, grade, volume, suffixes) in [
+            (
+                "math.literal-formula-express-varying-quantity",
+                "math.formula-assign-values-and-check-units",
+                Some(5),
+                None,
+                &["q1", "q2", "q3"][..],
+            ),
+            (
+                "math.triangle-inequality-check",
+                "math.triangle-third-side-open-interval-and-whole-lengths",
+                None,
+                Some("八年级上册"),
+                &["q1", "q2", "q3", "q4", "q5", "q6"][..],
+            ),
+        ] {
+            let scope = Filter {
+                q: graph.topics[key].title.clone(),
+                grade,
+                volume: volume.map(str::to_owned),
+                ..Filter::default()
+            };
+            let expected: BTreeSet<_> = suffixes.iter().map(|s| format!("{key}.{s}")).collect();
+            for seed in [1, 17, 93] {
+                let mut session = Session::start_in_scope(&graph, &scope, 2, Some(seed)).unwrap();
+                assert!(session.chapter_questions.is_empty());
+                assert_eq!(session.grade_questions[key], expected);
+                let first = session.next(&graph).unwrap();
+                assert!(expected.contains(&first.id) && !first.transfer);
+                submit_incorrect(&mut session, &graph);
+                let saved = serde_json::to_string(&session).unwrap();
+                let restored = Session::restore(&saved).unwrap();
+                let second = restored.next(&graph).unwrap();
+                assert!(expected.contains(&second.id) && second.transfer);
+                assert_eq!(restored.grade_questions, session.grade_questions);
+                assert_eq!(session.next(&graph).unwrap().id, second.id);
+            }
+            let narrow = Filter {
+                q: graph.topics[dependent].title.clone(),
+                grade,
+                volume: volume.map(str::to_owned),
+                ..Filter::default()
+            };
+            let mut session = Session::start_in_scope(&graph, &narrow, 4, Some(42)).unwrap();
+            assert_eq!(session.focus, [dependent]);
+            assert_eq!(session.grade_questions[key], expected);
+            submit_incorrect(&mut session, &graph);
+            let saved = serde_json::to_string(&session).unwrap();
+            let mut resumed = Session::restore(&saved).unwrap();
+            for transfer in [false, true] {
+                submit_incorrect(&mut resumed, &graph);
+                let probe = resumed.next(&graph).unwrap();
+                assert!(expected.contains(&probe.id));
+                assert_eq!(probe.transfer, transfer);
+            }
+            let free = Filter {
+                q: scope.q,
+                ..Filter::default()
+            };
+            let session = Session::start_in_scope(&graph, &free, 2, None).unwrap();
+            assert!(session.grade_questions.is_empty());
+        }
+    }
+
+    #[test]
+    fn grade_fallback_uses_the_selected_book_and_unit_only() {
+        let graph = Catalog::embedded().unwrap();
+        for (key, grade, volume, unit, prefix) in [
+            (
+                "english.match-a-cultural-activity-to-its-stated-clue",
+                3,
+                "三年级下册",
+                "Unit 4 What’s your hobby?",
+                "fltrp3-lower-p049",
+            ),
+            (
+                "math.rotate-on-grid-center-direction-quarter-turn",
+                4,
+                "四年级上册",
+                "角的度量",
+                "r687.basic",
+            ),
+        ] {
+            let t = &graph.topics[key];
+            let entry = t
+                .editions
+                .iter()
+                .find(|e| {
+                    e.volume == volume
+                        && e.unit.as_deref() == Some(unit)
+                        && !e.diagnostic_questions.is_empty()
+                })
+                .unwrap();
+            let scope = Filter {
+                q: t.title.clone(),
+                grade: Some(grade),
+                edition: Some(entry.name.clone()),
+                volume: Some(volume.to_owned()),
+                unit: Some(unit.to_owned()),
+                ..Filter::default()
+            };
+            let mut session = Session::start_in_scope(&graph, &scope, 2, Some(72)).unwrap();
+            assert!(session.chapter_questions.is_empty());
+            let expected: BTreeSet<_> = entry.diagnostic_questions.iter().cloned().collect();
+            assert_eq!(session.grade_questions[key], expected);
+            assert!(session.next(&graph).unwrap().id.contains(prefix));
+            assert!(!session.next(&graph).unwrap().transfer);
+            submit_incorrect(&mut session, &graph);
+            assert!(session.next(&graph).unwrap().transfer);
+            assert!(expected.contains(&session.next(&graph).unwrap().id));
+        }
     }
 
     #[test]

@@ -13578,6 +13578,19 @@
             "english.passive-time-and-modal-separate-test-plan-and-capability.fltrp-wusi-nine-distinct-p61-basic",
             "english.passive-time-and-modal-separate-test-plan-and-capability.fltrp-wusi-nine-distinct-p61-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "九年级上册",
+          "grade": 9,
+          "unit": "Unit 5 Power of Ideas",
+          "location": "印刷第46页（国家平台第55图）。造纸说明文按先后描述材料曾经受到的处理。选练用新试验记录，按时间与受事核对已完成步骤，区别常规工序和后续计划。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/55.jpg",
+          "chapter": "Unit 5 · 第46页 · Section B · 1b · 追踪过去试验中材料受到的处理",
+          "diagnostic_questions": [
+            "english.passive-time-and-modal-separate-test-plan-and-capability.r726-g9-basic",
+            "english.passive-time-and-modal-separate-test-plan-and-capability.r726-g9-transfer"
+          ]
         }
       ]
     },
@@ -163139,6 +163152,37 @@
       "correct": 2,
       "hint": "哪条证据能说明孩子具备继续记录的能力？",
       "feedback": "教会读刻度和写日期，使孩子能够接手这份记录。封面和地点都不能说明他如何培养后继者。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.passive-time-and-modal-separate-test-plan-and-capability.r726-g9-basic",
+      "topic": "english.passive-time-and-modal-separate-test-plan-and-capability",
+      "type": "choice",
+      "prompt": "实验卡 “Yesterday: We pressed the wet leaves between two boards.” 改写成以树叶开头的报告，哪句保留了已完成的处理和时间？",
+      "options": [
+        "The wet leaves are pressed between two boards every day.",
+        "The wet leaves were pressed between two boards yesterday.",
+        "The wet leaves will be pressed between two boards tomorrow."
+      ],
+      "correct": 1,
+      "hint": "以复数 leaves 作主语，看看记录里哪一天已经做了这件事。",
+      "feedback": "yesterday 表示过去，树叶是受到按压的对象，复数用 were pressed。其他两项分别表示惯例与未来。",
+      "textbook_only": true
+    },
+    {
+      "id": "english.passive-time-and-modal-separate-test-plan-and-capability.r726-g9-transfer",
+      "topic": "english.passive-time-and-modal-separate-test-plan-and-capability",
+      "type": "choice",
+      "prompt": "卡片记录 “Every week we wash the trays. On Monday we filled two trays with sand. Next Friday we will weigh the sand.” 今天是周三。哪条被动句只报告本周一已完成的操作，且保留数量？",
+      "options": [
+        "Two trays were weighed on Monday.",
+        "Two trays are filled with sand every Monday.",
+        "Two trays were filled with sand on Monday."
+      ],
+      "correct": 2,
+      "hint": "用 On Monday 定位事件，区分清洗、装入和称重三个动作。",
+      "feedback": "周一已把沙装进两个托盘，用 were filled with sand。称重是将来的安排，每周清洗也不代表每周一都装沙。",
       "transfer": true,
       "textbook_only": true
     }

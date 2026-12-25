@@ -69,11 +69,31 @@ class VolumeAudit(unittest.TestCase):
                     self.assertNotIn(signature, claims)
                     claims[signature] = tuple(r['questions']), r['section']
 
+        # Roll back only the recorded R726 page changes in this R725 snapshot.
+        # Two old math headings moved to a different topic. The English
+        # additions kept the original unit and appended a dedicated heading.
+        books = {k: list(t['editions']) for k, t in self.topics.items()}
+        for subject, count in (('math', 9), ('english', 4)):
+            edits = read(BATCH.parent / 'R726' / f'{subject}.json')
+            self.assertEqual(len(edits), count)
+            for edit in reversed(edits):
+                pages = books[edit['target']]
+                self.assertEqual(pages.pop(edit['target_n']), edit['current'])
+                original = books[edit['topic']]
+                if subject == 'math':
+                    original.insert(edit['n'], edit['original'])
+                else:
+                    self.assertEqual(original[edit['n']], edit['original'])
+        mental = 'math.mental-round-ten-compensate-add-subtract'
+        page = books[mental][2]
+        self.assertEqual(page['diagnostic_questions'], [mental+'.one-lower-page-basic', mental+'.r726-p9-transfer'])
+        books[mental][2] = dict(page, diagnostic_questions=[mental+'.one-lower-page-basic', mental+'.q2'])
+
         index, workbook = Counter(), defaultdict(Counter)
         unassigned = 0
         for key, t in self.topics.items():
             main = t['grade']
-            for n, e in enumerate(t['editions']):
+            for n, e in enumerate(books[key]):
                 level = e.get('grade', main)
                 lo, hi = e.get('grade_range', (level, level))
                 grades = range(max(1, lo), min(9, hi) + 1)

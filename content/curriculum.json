@@ -1640,6 +1640,19 @@
             "english.timeline-past.supplement-386-12-basic",
             "english.timeline-past.supplement-386-12-transfer"
           ]
+        },
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "unit": "Unit 8 Once upon a Time",
+          "location": "印刷第61页（国家平台第70图）。3b 对照常做的事和过去某次发生的事，3c 在故事中补动词。题目要求按时间切换叙述，不把平常的习惯误写成已结束的事件。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/70.jpg",
+          "chapter": "Unit 8 · 第61页 · Grammar Focus · 区分讲故事的习惯和某次经历",
+          "diagnostic_questions": [
+            "english.timeline-past.r726-g7-basic",
+            "english.timeline-past.r726-g7-transfer"
+          ]
         }
       ]
     },
@@ -9208,6 +9221,37 @@
       "correct": 0,
       "hint": "用纵坐标的减少量除以横坐标增加量。",
       "feedback": "甲每向右 1 个单位下降 6÷3＝2 个单位，乙下降 3÷2＝1.5 个单位，所以甲更快。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.timeline-past.r726-g7-basic",
+      "topic": "english.timeline-past",
+      "type": "choice",
+      "prompt": "校刊把句子分为“通常如此”和“发生过一次”。哪句能放进“上周六的故事”栏？",
+      "options": [
+        "Mona reads stories every Saturday.",
+        "Mona is reading a story now.",
+        "Mona read a story to her cousin last Saturday."
+      ],
+      "correct": 2,
+      "hint": "同时核对动词和时间。哪个短语指明已经过去的那个星期六？",
+      "feedback": "last Saturday 指过去的某一天。read 在这里是过去式，写法与原形相同。另两句讲每周的习惯和眼前的动作。",
+      "textbook_only": true
+    },
+    {
+      "id": "english.timeline-past.r726-g7-transfer",
+      "topic": "english.timeline-past",
+      "type": "choice",
+      "prompt": "故事旁白先说通常的情形，再讲昨夜的意外。补全 “A little fox usually ___ under the tree. Last night it ___ a light and ___ away.”",
+      "options": [
+        "sleeps, saw, ran",
+        "slept, sees, runs",
+        "sleeps, saw, runs"
+      ],
+      "correct": 0,
+      "hint": "时间提示 Last night 对后面两个动作都有效。",
+      "feedback": "usually 后写小狐狸平日的习惯，用 sleeps。昨夜看见灯光、跑开是连续发生的两个过去动作，用 saw 和 ran。",
       "transfer": true,
       "textbook_only": true
     }

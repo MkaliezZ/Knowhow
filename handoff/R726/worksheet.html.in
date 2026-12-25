@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knowhow · 数学与英语分册练习</title>
+<style>
+* { box-sizing:border-box }
+:root { color:#152f35; background:#f1f5f3; font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif; accent-color:#105d55 }
+body { max-width:920px; margin:auto; padding:26px clamp(12px,3vw,30px) 48px }
+header small { color:#1b645d; font-weight:700; letter-spacing:.08em }
+h1 { font-size:clamp(1.45rem,5vw,2.1rem); margin:.15em 0 }
+p { margin:4px 0 10px }
+form { display:grid; grid-template-columns:1fr 1fr 2fr 1.5fr; gap:10px 12px; margin:16px 0 12px }
+label { font-size:.9rem; font-weight:600; min-width:0 }
+select,button,input { font:inherit; color:inherit; border:1px solid #829e99; border-radius:6px; background:white; min-width:0 }
+select,input:not([type=checkbox],[type=radio]) { width:100%; height:44px; padding:8px; font-size:1rem }
+form label { display:grid; gap:3px }
+button { min-height:44px; padding:6px 14px; font-weight:600; font-size:.93rem; color:#105d55; cursor:pointer }
+button:disabled { color:#607572; background:#e9f0ed; opacity:.72; cursor:default }
+button:enabled:hover { border-color:#105d55; background:#eff9f6 }
+button:focus-visible,input:focus-visible,select:focus-visible { outline:3px solid #ce811a; outline-offset:2px }
+input[type=checkbox],input[type=radio] { margin:0; width:18px; height:18px; flex:none }
+.search { grid-column:1 / 4 }
+form button { align-self:end }
+output { display:block; color:#415f60; font-size:.91rem }
+.controls,nav,.toggle { display:flex; align-items:center; gap:8px }
+.controls { flex-wrap:wrap; border-bottom:1px solid #c2d3cd; padding:10px 0 12px; background:#f1f5f3 }
+nav { font-size:.92rem; font-variant-numeric:tabular-nums }
+nav label { display:flex; align-items:center; gap:5px; font-weight:400 }
+#page { width:4.4em; padding:5px; text-align:center }
+.toggle { min-height:44px; cursor:pointer }
+.controls .toggle { margin-left:auto }
+#print:enabled { background:#105d55; color:white; border-color:#105d55 }
+#print:enabled:hover { background:#0a4942 }
+article { margin:18px 0; border:1px solid #c2d3cd; border-radius:10px; background:white; padding:clamp(14px,4vw,32px); overflow-wrap:anywhere }
+article.selected { border-color:#1b7166; box-shadow:inset 4px 0 #1b7166 }
+.meta { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; color:#275d57; font-size:.9rem }
+.meta b { background:#105d55; border-radius:4px; color:white; padding:2px 9px; font-variant-numeric:tabular-nums; font-size:1rem }
+.meta label { margin-left:auto }
+h2 { margin:8px 0 6px; font-size:1.15rem; line-height:1.5 }
+.source { font-size:.9rem; color:#486362; padding-bottom:12px; border-bottom:2px solid #235e5a }
+h3 { margin:1.1rem 0 .4rem; font-size:1rem; color:#105d55 }
+h3 small { font-weight:400; padding-left:.5rem; color:#486362 }
+.prompt,li,figcaption { white-space:pre-wrap }
+ol { margin:.6em 0; padding-left:2em; list-style-type:upper-alpha }
+li { padding-left:.25em; margin:.24em 0 }
+li::marker { font-weight:700; color:#105d55 }
+figure { margin:8px 0; text-align:center; font-size:.92rem }
+img { display:block; height:auto; max-width:100%; max-height:340px; margin:6px auto; object-fit:contain }
+audio { display:block; width:100%; max-width:400px; margin:10px 0 }
+.recording { font-size:.9rem; color:#415f60 }
+.recording a { color:inherit }
+.answer { font-size:.95rem; padding:8px 0; display:flex; flex-wrap:wrap; align-items:flex-end; gap:6px }
+.line { border-bottom:1px solid #72918c; flex:1; min-width:32px; min-height:1.5em }
+.answer.long .line { flex-basis:100%; min-height:2.2em }
+.sheet .material { display:none }
+.sheet section { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 12px }
+.sheet .answer { flex:1 0 40% }
+footer { display:flex; flex-wrap:wrap; gap:10px 28px; padding:18px 0 6px; border-top:1px solid #c2d3cd; margin-top:18px; color:#49615f; font-size:.9rem }
+footer span { flex:1 0 9em; border-bottom:1px solid #90a9a3 }
+#bottom { justify-content:center; margin-top:16px }
+[hidden] { display:none!important }
+@media screen and (min-height:550px) {
+  .controls { position:sticky; top:0; z-index:1 }
+  article { scroll-margin-top:140px }
+}
+@media screen and (max-width:750px) {
+  form { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .search { grid-column:1/-1 }
+  form button { grid-column:1/-1 }
+  .controls { justify-content:space-between }
+  nav { width:100%; justify-content:space-between; gap:4px }
+  .controls .toggle { margin-left:0 }
+  button { padding:6px 10px }
+  h2 { font-size:1.04rem }
+  .meta { gap:6px 9px }
+}
+@media screen and (max-width:375px) {
+  #page { width:3.6em }
+  nav label { gap:3px }
+  button { padding:6px 7px; font-size:.88rem }
+}
+@page { size:A4; margin:16mm 17mm }
+@media print {
+  :root { background:white; color:black; font-size:12pt; line-height:1.55 }
+  body { max-width:none; padding:0 }
+  header,.controls,nav,.meta label,article:not(.selected),audio,.recording a { display:none }
+  article.selected { margin:0; padding:0; border:none; box-shadow:none }
+  .meta b { color:#105d55; border:1px solid; background:none }
+  .meta,h2,.source,h3 { break-after:avoid }
+  section,figure,li,footer { break-inside:avoid }
+  img { max-height:85mm }
+  .sheet section { display:block }
+  .sheet h3 { margin:.75em 0 0; font-size:.93rem }
+  .sheet .answer { padding:1px 0 4px }
+}
+</style>
+</head>
+<body>
+<header>
+  <small>KNOWHOW　/　R726</small>
+  <h1>数学与英语分册练习</h1>
+  <p>按教材找练习，或直接搜索组号。请在纸上作答，写清组号和题号。含录音的题请保留解压后的文件夹，在本页播放。</p>
+  <form id="filters">
+    <label>年级<select id="grade"><option value="">全部年级</option></select></label>
+    <label>学科<select id="subject"><option value="">全部学科</option></select></label>
+    <label>版本<select id="edition"><option value="">全部版本</option></select></label>
+    <label>册次<select id="volume"><option value="">全部册次</option></select></label>
+    <label class="search">搜索<input id="search" type="search" autocomplete="off" placeholder="组号、练习号、知识点或教材栏目"></label>
+    <button type="reset">清空筛选</button>
+  </form>
+  <output id="status" aria-live="polite"></output>
+</header>
+<div class="controls" id="controls">
+  <nav aria-label="题组分页">
+    <button id="prev">上一页</button>
+    <label>第<input id="page" type="number" min="1" inputmode="numeric" aria-label="跳到第几页"><span id="total"></span></label>
+    <button id="next">下一页</button>
+  </nav>
+  <label class="toggle"><input id="sheet" type="checkbox">只看答题纸</label>
+  <button id="print">打印选中组</button>
+</div>
+<main id="cards"></main>
+<nav id="bottom" aria-label="页末翻页" hidden>
+  <button id="back">上一页</button>
+  <button id="top">回到筛选</button>
+  <button id="more">下一页</button>
+</nav>
+<noscript>请使用支持 JavaScript 的浏览器打开本地练习文件。</noscript>
+<script id="data" type="application/json"><!--data--></script>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const {rows, questions} = JSON.parse(get('data').textContent);
+const cards = get('cards'), search = get('search'), page = get('page');
+const printButton = get('print'), sheet = get('sheet');
+const filters = ['grade', 'subject', 'edition', 'volume'].map(get);
+const normalize = s => String(s).normalize('NFKC').toLowerCase().replace(/\s+/g, '');
+const searchText = new Map(rows.map(r => [r.id, normalize([
+  r.id, r.unit, r.chapter, r.source, r.title, r.selectedUnit, r.kind, r.edition, r.volume, ...r.questions
+].join('|'))]));
+const size = 4;
+let results = [], current = 1, pages = 1;
+
+function add(parent, tag, text, name) {
+  const element = document.createElement(tag);
+  if (text !== undefined) element.textContent = text;
+  if (name) element.className = name;
+  parent.appendChild(element);
+  return element;
+}
+
+function showTask(parent, id, index) {
+  const q = questions[id], task = add(parent, 'section');
+  const title = add(task, 'h3', (index + 1) + '. ' + id);
+  add(title, 'small', q.mode + ' · ' + q.type);
+  const material = add(task, 'div', undefined, 'material');
+  add(material, 'p', q.prompt, 'prompt');
+  if (q.figure || q.caption) {
+    const figure = add(material, 'figure');
+    if (q.figure) {
+      const image = add(figure, 'img');
+      image.alt = id + ' 配图';
+      image.src = q.figure;
+    }
+    if (q.caption) add(figure, 'figcaption', q.caption);
+  }
+  if (q.audio) {
+    const recording = add(material, 'div', '本题配有录音。', 'recording');
+    const audio = add(recording, 'audio');
+    audio.controls = true;
+    audio.preload = 'none';
+    audio.setAttribute('aria-label', id + ' 录音');
+    audio.src = q.audio;
+    const link = add(recording, 'a', '单独打开录音');
+    link.href = q.audio;
+    link.target = '_blank';
+    link.rel = 'noopener';
+  }
+  if (q.options.length) {
+    const list = add(material, 'ol');
+    for (const option of q.options) add(list, 'li', option);
+  }
+  const box = add(task, 'div', undefined, q.type === '短答' ? 'answer long' : 'answer');
+  add(box, 'span', q.type === '单选' ? '选项' : '作答');
+  add(box, 'span', undefined, 'line');
+  if (q.unit) add(box, 'span', q.unit);
+  if (q.type === '短答') add(box, 'span', undefined, 'line');
+}
+
+function selectGroup(id) {
+  for (const item of cards.children) item.classList.toggle('selected', item.id === id);
+  printButton.textContent = '打印 ' + id + (sheet.checked ? ' 答题纸' : ' 练习');
+}
+
+function showGroup(row, first) {
+  const item = add(cards, 'article');
+  item.id = row.id;
+  const meta = add(item, 'div', undefined, 'meta');
+  add(meta, 'b', row.id);
+  add(meta, 'span', row.grade + ' 年级 · ' + row.subject);
+  add(meta, 'span', row.kind + ' · ' + row.questions.length + ' 题');
+  const label = add(meta, 'label', undefined, 'toggle');
+  const radio = add(label, 'input');
+  radio.type = 'radio';
+  radio.name = 'group';
+  radio.value = row.id;
+  radio.checked = first;
+  radio.setAttribute('aria-label', '选择打印 ' + row.id);
+  radio.addEventListener('change', () => selectGroup(row.id));
+  add(label, 'span', '选作打印组');
+  add(item, 'h2', row.chapter || row.unit);
+  const parts = [row.edition, row.volume];
+  if (row.selectedUnit && !row.chapter.includes(row.selectedUnit)) parts.push(row.selectedUnit);
+  if (row.kind.endsWith('参照')) parts.push('原入口 ' + (row.source || row.unit));
+  if (row.kind === '高中拓展') parts.push('本年级建议选 T' + row.id);
+  if (row.kind.endsWith('课堂题')) parts.push('配套组 ' + row.id.slice(1));
+  add(item, 'p', parts.join(' · '), 'source');
+  row.questions.forEach((id, index) => showTask(item, id, index));
+  const footer = add(item, 'footer');
+  for (const name of ['姓名', '日期']) add(footer, 'span', name);
+}
+
+function pauseAudio() {
+  for (const player of cards.querySelectorAll('audio')) player.pause();
+}
+
+function render(n, move = false) {
+  pauseAudio();
+  cards.replaceChildren();
+  const count = results.length;
+  pages = Math.max(1, Math.ceil(count / size));
+  current = Math.min(pages, Math.max(1, Math.trunc(n) || 1));
+  const start = (current - 1) * size;
+  const view = results.slice(start, start + size);
+  get('status').textContent = count
+    ? '共 ' + count + ' 组，显示第 ' + (start + 1) + '–' + (start + view.length) + ' 组。每次打印一组。'
+    : '没有匹配的练习。请检查筛选条件或清空筛选。';
+  get('controls').hidden = !count;
+  get('bottom').hidden = pages < 2;
+  printButton.disabled = !count;
+  page.value = current;
+  page.max = pages;
+  get('total').textContent = '/ ' + pages + ' 页';
+  get('prev').disabled = get('back').disabled = current === 1;
+  get('next').disabled = get('more').disabled = current === pages;
+  view.forEach((row, i) => showGroup(row, i === 0));
+  if (count) selectGroup(view[0].id);
+  if (move) get('status').scrollIntoView({block:'start'});
+}
+
+function filterRows(changed = -1) {
+  let matching = rows;
+  filters.forEach((control, i) => {
+    if (i > changed) {
+      const values = [...new Set(matching.map(r => r[control.id]))];
+      if (control.id === 'grade') values.sort((a,b) => a-b);
+      else values.sort((a,b) => a.localeCompare(b, 'zh-CN', {numeric:true}));
+      control.options.length = 1;
+      for (const value of values) {
+        const option = add(control, 'option', value + (i === 0 ? ' 年级' : ''));
+        option.value = value;
+      }
+    }
+    if (control.value) matching = matching.filter(r => String(r[control.id]) === control.value);
+  });
+  const words = search.value.trim().split(/\s+/).map(normalize);
+  results = matching.filter(r => words.every(w => {
+    if (/^[mpj]\d{4}$/.test(w)) return normalize(r.id) === w || normalize(r.id) === 't' + w;
+    if (/^t[mpj]\d{4}$/.test(w)) return normalize(r.id) === w;
+    if (/^q[mpj]\d{4}$/.test(w)) return r.questions.includes(w.toUpperCase());
+    return searchText.get(r.id).includes(w);
+  }));
+  render(1);
+}
+
+filters.forEach((control, index) => control.addEventListener('change', () => filterRows(index)));
+search.addEventListener('input', () => filterRows(filters.length));
+get('filters').addEventListener('submit', event => event.preventDefault());
+get('filters').addEventListener('reset', event => {
+  event.preventDefault();
+  search.value = '';
+  filterRows();
+});
+page.addEventListener('change', () => render(Number(page.value), true));
+page.addEventListener('keydown', event => { if (event.key === 'Enter') page.blur(); });
+get('prev').onclick = get('back').onclick = () => render(current - 1, true);
+get('next').onclick = get('more').onclick = () => render(current + 1, true);
+get('top').onclick = () => { window.scrollTo(0, 0); filters[0].focus(); };
+sheet.addEventListener('change', () => {
+  if (sheet.checked) pauseAudio();
+  cards.classList.toggle('sheet', sheet.checked);
+  selectGroup(cards.querySelector('input:checked').value);
+});
+cards.addEventListener('play', event => {
+  for (const player of cards.querySelectorAll('audio')) if (player !== event.target) player.pause();
+}, true);
+printButton.onclick = () => { if (results.length) window.print(); };
+filterRows();
+</script>
+</body>
+</html>

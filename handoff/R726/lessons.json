@@ -1,0 +1,382 @@
+[
+  {
+    "topic": "math.equality-balance-both-expressions",
+    "grade": 1,
+    "n": 0,
+    "section": "第一学段 · 数与代数 · 内容要求 1. 数与运算（2） · 印刷第18页",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/27.jpg",
+    "sha256": "225e138e556d1d51cc4c668ad6f16f0b2677fa322eb81df77cefba8bcda30d49",
+    "note": "人教版（2022课标）一年级下册印刷第22页（平台第27图）。第5题将几道得数相等的算式成组放置，用叶片遮住部分数字。先算看得清的一边，再用小棒补齐另一边。左右交换后再读一次等式。",
+    "basic": {
+      "prompt": "两辆玩具车装的积木一样多。红车装了8块黄积木和4块蓝积木，绿车装了7块黄积木和一些蓝积木。绿车装了几块蓝积木？",
+      "answer": "5块。",
+      "explanation": "红车共装8＋4＝12块。绿车也装12块，12－7＝5。把5填回去，7＋5也等于12。"
+    },
+    "transfer": {
+      "prompt": "游戏规则是让等号两边的数一样大。小苗把“15－7＝□＋3”里的空格填成8。她填对了吗？请换成合适的数，再说说怎样检查。",
+      "answer": "没有填对，空格应填5。",
+      "explanation": "15－7＝8，右边要把空格里的数再加3。填8会得到11。填5后，5＋3正好是8。"
+    }
+  },
+  {
+    "topic": "math.mental-round-ten-compensate-add-subtract",
+    "grade": 1,
+    "n": 0,
+    "section": "第一学段 · 数与代数 · 内容要求 1. 数与运算（4） · 印刷第18页",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/14.jpg",
+    "sha256": "b7bc2cfaa01d93a2069bb86ba11a988d3881a91bc3a77e2ecd51fd8607bd452f",
+    "note": "人教版（2022课标）一年级下册印刷第9页（平台第14图）。例1从15个气球送走9个出发，给出拆9、破十和想加算减的思路。用十个一排的小棒演示，临时多移走一根时，怎样保持真正拿走的仍是九根？",
+    "basic": {
+      "prompt": "盒里有14支粉笔，老师要取走9支。她先拿出了整整10支，接着该拿出还是放回几支？最后盒里有几支？",
+      "answer": "放回1支，最后盒里有5支。",
+      "explanation": "拿出10支后盒里还有4支。比要拿的多拿了1支，放回1支就有4＋1＝5支。"
+    },
+    "transfer": {
+      "prompt": "小诚有18张动物卡，要给同学9张。他说：“先算18－10＝8，再减1，还剩7张。”哪一步要改？怎样用加法证明你的答案？",
+      "answer": "把再减1改成加1。还剩9张，9＋9＝18。",
+      "explanation": "先减10已经多减了1，补回这1张才是减9的结果。留下的9张与送出的9张正好合成原有的18张。"
+    }
+  },
+  {
+    "topic": "math.ratio-batch-limiting-material-and-feasible-scale",
+    "grade": 2,
+    "n": 0,
+    "section": "第一学段 · 数与代数 · 内容要求 2. 数量关系（1） · 印刷第19页",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1897b18-b302-4e8d-9fd4-40915c4b05c2.t/zh-CN/1772437368178/transcode/image/25.jpg",
+    "sha256": "20c29a7261c02276b7322e81adec8df9138f7c55b5715d6a8361e9f8847a4be3",
+    "note": "人教版（2022课标）二年级下册印刷第20页（平台第25图）。第7题用梨、苹果和桃搭配两种拼盘，每次取两种水果，求最多能配的整份数。分别圈出两种材料各能装满几份，再问再做一份会少什么。",
+    "basic": {
+      "prompt": "做一枚花朵胸针要4片花瓣和1颗扣子。小组有18片花瓣、6颗扣子，最多能做几枚完整的胸针？还剩多少片花瓣和多少颗扣子？",
+      "answer": "最多做4枚，还剩2片花瓣和2颗扣子。",
+      "explanation": "18片花瓣够分成4组，每组4片，余2片。6颗扣子够用。做完4枚还剩6－4＝2颗扣子，不够再做一枚的是花瓣。"
+    },
+    "transfer": {
+      "prompt": "布置展台，每组摆3张照片和2块说明牌。现有19张照片、9块说明牌。小敏说再拿1张照片就够摆5组。她说得对吗？最少再拿什么才能摆5组？",
+      "answer": "不对，最少再拿1块说明牌。",
+      "explanation": "摆5组要15张照片和10块说明牌。照片已经够，说明牌少1块。只增加照片不能补上缺少的说明牌。"
+    }
+  },
+  {
+    "topic": "math.compare-historical-measures-by-the-standard-behind-the-unit",
+    "grade": 3,
+    "n": 3,
+    "section": "第二学段 · 综合与实践 · 主题活动 4 度量衡的故事 · 印刷第46页",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33c8d495-9862-4e19-aab9-61d2af08608a.t/zh-CN/1787023027022/transcode/image/42.jpg",
+    "sha256": "430477840631d05ca4145e2add431e6a75430a7885af6cd7ab2b5b749a508ccd",
+    "note": "人教版（2022课标）三年级上册印刷第37页（平台第42图）。小讲堂列出公斤、斤、两、克间的换算与杆秤图。下一页有“半斤八两”供追问旧制。先由本页现行换算核对单位，再对照第38页成语。迁移题已经提供两种换算约定。",
+    "basic": {
+      "prompt": "摊位的换算牌写着1公斤＝2斤，1斤＝500克。小慧买了1公斤梨和1斤苹果，合起来是几斤、多少克？",
+      "answer": "3斤，共1500克。",
+      "explanation": "1公斤梨就是2斤，加上1斤苹果是3斤。3个500克合起来是1500克。"
+    },
+    "transfer": {
+      "prompt": "旧秤说明上写1斤分成16两，新秤说明上写1斤分成10两。按这两种分法，各自的半斤是多少两？“半斤八两”符合哪一种分法？",
+      "answer": "旧秤半斤是8两，新秤半斤是5两。“半斤八两”符合旧秤的分法。",
+      "explanation": "把各自一斤的两数平分，16÷2＝8，10÷2＝5。读“几两”前要先看一斤按多少两分。"
+    }
+  },
+  {
+    "topic": "math.data-missing-excluded-valid-denominator",
+    "grade": 4,
+    "n": 0,
+    "section": "第二学段 · 统计与概率 · 内容要求 1. 数据的收集、整理与表达（5） · 印刷第38页",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/93.jpg",
+    "sha256": "ba9b805e29306ca8f900e0b49ecdbebc3c292d65bf10f39c806dc02a9cb4f5f0",
+    "note": "人教版（2011课标）四年级下册印刷第88页（平台第93图）。例2对照两组踢毽成绩，分别用5人和4人的总数除以各组人数。请学生圈出有成绩的格子，先区分真实的零和未填的空格，再说所得平均数能代表谁。",
+    "basic": {
+      "prompt": "三位同学各投了10次篮，投中次数分别是6次、0次和9次。第二位确实一次也没投中。三人平均每人投中几次？为什么不能除以2？",
+      "answer": "平均每人投中5次。0次也是一次有效的个人成绩，应除以3。",
+      "explanation": "三人的总成绩是6＋0＋9＝15次。15÷3＝5次。只除以2算出的是投中过的两人的平均数。"
+    },
+    "transfer": {
+      "prompt": "四名同学参加跳远比赛，每人只跳一次，记录单上有三个成绩，分别是140厘米、155厘米和155厘米，第四人的成绩漏记。老师先写了“平均150厘米”。这句话怎样改才准确？若补回第四人的成绩130厘米，四人平均跳了多少厘米？",
+      "answer": "可改为“已记录成绩的三人平均跳了150厘米”。补记后四人平均跳了145厘米。",
+      "explanation": "三项合计450厘米，450÷3＝150厘米。未记录的成绩不能按0算。补回130厘米后，共580厘米，580÷4＝145厘米。"
+    }
+  },
+  {
+    "topic": "math.find-when-a-group-ticket-costs-less-as-the-child-to-adult-mix-changes",
+    "grade": 4,
+    "n": 1,
+    "section": "第二学段 · 学段目标 · 用数量关系解释实际答案 · 印刷第13页",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/17.jpg",
+    "sha256": "d538d84e139321730adf6ca6edd828ae130c25d776f04d13c2cdec36150ba2be",
+    "note": "人教版（2011课标）四年级下册印刷第12页（平台第17图）。第5题比较成人、儿童分价和满10人可选的统一团体价，人数构成发生变化时重新计价。先把可以购买的票种列全，再改变同一队伍的成人与儿童人数。团体价是否适用要单独判断。",
+    "basic": {
+      "prompt": "剧场成人票每张42元，儿童票每张18元。满8人还可以全队改买每人30元的团体票。5名成人和3名儿童一起去，分别买成人票与儿童票、全队买团体票各要多少钱？哪种能省多少元？",
+      "answer": "分开买共264元，团体票共240元。买团体票省24元。",
+      "explanation": "共8人，符合团体票条件。分开买是42×5＋18×3＝264元，团体价是30×8＝240元。"
+    },
+    "transfer": {
+      "prompt": "植物园的成人票每张36元、儿童票每张12元。满12人可选择全队每人24元的团体票。原有6名成人、5名儿童，后来又来1名儿童。后来能选的最省钱买法有哪些？如果这12人中有1名成人换成1名儿童，哪种更便宜？",
+      "answer": "后来两种买法都是288元，都最省钱。换人后分开买只需264元，比团体票省24元。",
+      "explanation": "加入后恰有12人，6名成人和6名儿童各买对应票共36×6＋12×6＝288元。换人后5名成人和7名儿童分开买共36×5＋12×7＝264元，团体价仍为288元。"
+    }
+  },
+  {
+    "topic": "math.random-repeated-results-data-tendency-limits",
+    "grade": 5,
+    "n": 7,
+    "section": "第三学段 · 统计与概率 · 随机现象发生的可能性学业要求 · 列举可能结果并利用记录描述随机现象 · 印刷第40页",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/106.jpg",
+    "sha256": "5c2b2ae8602ac9ccee835fed725696f0632fbd9116b37e79ea1a1b2cac5dbe65",
+    "note": "人教版（2022课标）五年级上册印刷第101页（平台第106图）。例3在相同条件下重复放回摸球，汇总八组摸得红球123次、黄球37次。做一做追问35次与36次能否断定盒内球数。注意区分印刷第101页的单盒放回试验与印刷第106页的双盒比较。让学生用“可能”表述推测，再解释证据的限度。",
+    "basic": {
+      "prompt": "袋里只有橙色和白色两种球，除颜色外完全相同。每次摇匀，闭眼任摸一球，记下颜色后放回。80次中有63次摸到橙球、17次摸到白球。你推测袋里哪种球可能多些？袋里一定有63个橙球吗？",
+      "answer": "橙球可能多些。不能确定有63个橙球。",
+      "explanation": "橙球出现的次数明显多于白球。摸出后放回，同一个球可以重复被摸到，记录的是次数。"
+    },
+    "transfer": {
+      "prompt": "一个不透明盒里有大小、质地相同的蓝球和紫球。每次充分摇匀，随机摸出一球，记下颜色再放回。前50次蓝球26次、紫球24次，后50次蓝球23次、紫球27次。合起来各有多少次？小齐断定盒里紫球比蓝球多2个，你同意吗？",
+      "answer": "蓝球49次，紫球51次。不同意，不能由此断定紫球多2个。",
+      "explanation": "蓝球共26＋23＝49次，紫球共24＋27＝51次。两轮中次数较多的颜色不同，合计也很接近。相差两次可能来自随机波动，不能确定盒里两种球的个数差。"
+    }
+  },
+  {
+    "topic": "math.spinner-color-likelihood-by-total-angle",
+    "grade": 5,
+    "n": 0,
+    "section": "第三学段 · 统计与概率 · 内容要求 2. 随机现象发生的可能性（2） · 印刷第40页",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/118.jpg",
+    "sha256": "2b65d5accbc4c2df57acdccca014412168d33d5448bffde373e952529023e5a4",
+    "note": "人教版（2022课标）五年级上册印刷第113页（平台第118图）。第8题有两个各分成8个等格的转盘，比较不同颜色被指到的机会。先数每种颜色共有几格，再按游戏规则合并属于同一方的颜色。",
+    "basic": {
+      "prompt": "一个转盘平均分成12格，指针停在每格的机会相同。紫色占3格，橙色占5格，剩下的是绿色。指针最有可能停在哪种颜色？停在哪种颜色上的可能性最小？",
+      "answer": "最可能停在橙色，停在紫色的可能性最小。",
+      "explanation": "绿色有12－3－5＝4格。等格机会相同，5格橙色最多，3格紫色最少。"
+    },
+    "transfer": {
+      "prompt": "转盘有10个等大的格子，每格被指到的机会一样大。红色4格、黄色3格、蓝色2格、白色1格。小夏选红色，再选一种颜色归自己。其余两种颜色归小冬。转一次，指针停在谁的颜色上谁赢。小夏还应选哪种颜色才能让双方赢的机会相同？",
+      "answer": "小夏应再选白色。两人各有5格。",
+      "explanation": "小夏已有4格红色，要和小冬各占一半，还差1格。选白色恰好凑足5格，小冬的黄色和蓝色合起来也有5格。"
+    }
+  },
+  {
+    "topic": "math.three-dimensional-uniform-scale-volume-factor",
+    "grade": 5,
+    "n": 0,
+    "section": "第三学段 · 图形与几何 · 内容要求 1. 图形的认识与测量（5） · 印刷第32–33页",
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/83339b94-2b33-4a9b-ba0e-026b4fdd4f0e.t/zh-CN/1772437370495/transcode/image/35.jpg",
+    "sha256": "39ad635b1f84874550d3a415909d16e647b05c58fa77a00363f509b1e181637d",
+    "note": "人教版（2011课标）五年级下册印刷第30页（平台第35图）。页上用长、宽、高相乘表示体积，归纳正方体体积公式，例1计算两个保温箱的体积。让学生先把变化后的三个尺寸都写出来，再算体积。避免把长度变化直接当成体积变化。",
+    "basic": {
+      "prompt": "一个实心长方体橡皮章长6厘米、宽3厘米、高2厘米。再做一个长和宽不变、高变为原来2倍的印章。两个印章的体积分别是多少立方厘米？",
+      "answer": "原章36立方厘米，新章72立方厘米。",
+      "explanation": "原章体积是6×3×2＝36立方厘米，新章的高是4厘米，体积是6×3×4＝72立方厘米。"
+    },
+    "transfer": {
+      "prompt": "美术组试做了一个长4厘米、宽2厘米、高1厘米的实心长方体蜡模。正式作品把长、宽、高分别改成原来的3倍。将20个试做的蜡模全部熔化，够制作一件正式作品吗？若不够，还差多少立方厘米的蜡？不计损耗。",
+      "answer": "不够，还差56立方厘米的蜡。",
+      "explanation": "每个试作品体积是4×2×1＝8立方厘米，20个共有160立方厘米。正式作品三个尺寸是12厘米、6厘米和3厘米，体积是216立方厘米。216－160＝56。"
+    }
+  },
+  {
+    "topic": "english.short-vowel-decoding",
+    "n": 1,
+    "grade": 3,
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/35.jpg",
+    "sha256": "a7cc06dcfa65f9b8dff97d074865fa51c683031d3849d472c121202b3bc69392",
+    "section": "一级 表9 语音知识 3",
+    "note": "印刷第30页（国家平台第35图）。学生用书 Unit 3 的拼读栏把 i 与 i-e 成对比较。沿用配套音频目录的单元入口，课堂只看给出的读音卡，先找短音再试读。判断依据是不同读音，不以字母个数代替。",
+    "basic": {
+      "prompt": "读音卡写着 kit /kɪt/ 和 kite /kaɪt/。短音 /ɪ/ 在哪个词里？写出这个词。",
+      "answer": "kit",
+      "explanation": "kit 中间的元音是 /ɪ/。kite 中间的元音是 /aɪ/。"
+    },
+    "transfer": {
+      "prompt": "小老师把 rid /rɪd/、ride /raɪd/、lid /lɪd/ 都放进了短音 /ɪ/ 组。请写出要拿走的词，并指出留下的两个词里相同的元音。",
+      "answer": "拿走 ride。留下的 rid 和 lid 都有 /ɪ/。",
+      "explanation": "ride 的读音中有 /aɪ/。保留 rid 和 lid，开头辅音不同不影响这次分组。"
+    }
+  },
+  {
+    "topic": "english.chores-rotation-match-who-when",
+    "n": 0,
+    "grade": 4,
+    "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/14.jpg",
+    "sha256": "bfc03a433c0bd99f90c2675d35772b38cf3067d241e13a6db410b45fe0e3db98",
+    "section": "一级 表5 人与自我 5",
+    "note": "印刷第9页（国家平台第14图）。Unit 1 的亲子留言先提到母亲的工作，再列孩子能做的家务。这里另加轮值时间，练习分清会做、负责和已完成。核对时请给人名与任务连线。",
+    "basic": {
+      "prompt": "留言 “I’m Jo. I can cook and wash cups. Today Dad cooks. I wash cups after dinner.” 只填今天的分工，晚饭后谁洗杯子？用英文写出人名和任务。",
+      "answer": "Jo — wash cups after dinner.",
+      "explanation": "Jo 会做两件事，今天做饭的是 Dad。after dinner 限定了洗杯子的时间。"
+    },
+    "transfer": {
+      "prompt": "家务卡原写 “Saturday morning: Wen feeds the cat. Saturday evening: Yu feeds the cat.” 现在 Yu 留言 “I’m away in the evening. Dad will feed the cat for me.” 请写出更新后的早、晚两条英文分工，不添加未说明的任务。",
+      "answer": "Saturday morning: Wen feeds the cat. Saturday evening: Dad feeds the cat.",
+      "explanation": "只改晚上的负责人，早上仍由 Wen 喂猫。保留相应时段和行动即可。"
+    }
+  },
+  {
+    "topic": "english.spatial-preposition-static",
+    "n": 0,
+    "grade": 4,
+    "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/be6e00c8-0068-8453-927f-646f6f753a5a.t/zh-CN/1787124972912/transcode/image/34.jpg",
+    "sha256": "b767150d4688939fa2bac271691665154dca37a363477e5ebce0d6503ac283d8",
+    "section": "一级 表15 理解性技能 3",
+    "note": "印刷第29页（国家平台第34图）。Unit 3 的社区图标出了公园、医院、商店和车站，学生选择设施贴到图上再介绍。新题给出文字位置，学生可摆三张地名卡，换一个参照物再核实。",
+    "basic": {
+      "prompt": "社区卡 “The shop is between the park and the hospital.” 现在左边是公园，右边是医院。中间空格要贴哪张英文标签？",
+      "answer": "shop",
+      "explanation": "between 提示商店在公园和医院之间。已知两侧的地点，就能确定中间。"
+    },
+    "transfer": {
+      "prompt": "旧图从左到右是 park、shop、hospital。新版把 shop 与 hospital 交换，park 不动。用 between 写一句英语说明新版中间的设施和它两边的地标。",
+      "answer": "The hospital is between the park and the shop.",
+      "explanation": "交换后顺序为 park、hospital、shop。两侧地名先后可换，中间必须是 hospital。"
+    }
+  },
+  {
+    "topic": "english.habit-today-action-contrast",
+    "n": 0,
+    "grade": 5,
+    "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9f1cda77-2dc7-442b-82f1-97243f7ec39d.t/zh-CN/1787124796455/transcode/image/38.jpg",
+    "sha256": "2b4057fba8d090d7050cc10196877474072f5e7c58cb9b2d9ae69b953b53ef10",
+    "section": "二级 表11 语法知识 1",
+    "note": "印刷第33页（国家平台第38图）。Unit 3 的两封课后活动留言按工作日和周末整理习惯。这里加入一条现场消息，对照惯常安排与正在做的事。只把题内明确表示习惯的消息写进常规栏。",
+    "basic": {
+      "prompt": "Kai 的两条留言是 “I usually paint after school.” 和 “I am reading a comic now.” 给他的常规活动表填一条英文短语，再指出哪个词告诉你这是习惯。",
+      "answer": "paint after school。依据是 usually。",
+      "explanation": "usually 表示平常。now 对应此刻的活动，不能只依据这一刻改变常规表。"
+    },
+    "transfer": {
+      "prompt": "Mei 平常周五放学后跳舞，此刻却在帮忙摆椅子。用 dance 和 put out chairs 补完整句 “Mei usually ___ after school on Fridays, but now she ___.”",
+      "answer": "Mei usually dances after school on Fridays, but now she is putting out chairs.",
+      "explanation": "usually 提示一般现在时，Mei 后用 dances。now 提示正在进行，后半句用 is putting out chairs。"
+    }
+  },
+  {
+    "topic": "english.group-conversation-keep-proposal-and-agreement-separate",
+    "n": 0,
+    "grade": 6,
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/21.jpg",
+    "sha256": "7c768f22eb8ed84d27c5e17378b229d1d193d9ae208a90c19ecf9fa3c2408d44",
+    "section": "二级 表8 语篇类型 1",
+    "note": "印刷第16页（国家平台第21图）。Unit 2 的对话把过去的过节经历和以后能否加入分开。让两位同学读新对话，给已经发生、收到邀请、双方确认的内容分别作记号。",
+    "basic": {
+      "prompt": "Ivy: We made fruit tea last year. Can I come to your picnic this year? Ray: Yes, please come! 用中文写出去年做过的事和今年已经得到的答复。",
+      "answer": "去年做过水果茶。今年 Ray 同意 Ivy 来参加野餐。",
+      "explanation": "last year 引出已发生的事，Yes 是对今年能否加入的回答。没有说今年仍做水果茶。"
+    },
+    "transfer": {
+      "prompt": "Ari: Shall we make a big card for Teacher’s Day? Shu: We made one last year. How about a short play? Ari: Good! I can write it. Shu: I can act. 请写一句英文给老师，说明今年商定的活动和两人的分工。",
+      "answer": "This year Ari will write a short play for Teacher’s Day and Shu will act in it.",
+      "explanation": "卡片属于去年的经历。Ari 同意短剧提议并负责写，Shu 负责表演。保留分工和活动的等义回答均可。"
+    }
+  },
+  {
+    "topic": "english.space-biography-timeline-person-and-contribution",
+    "n": 0,
+    "grade": 6,
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/9e2878bf-964d-47fb-85ba-937cf61159a5.t/zh-CN/1787124863155/transcode/image/61.jpg",
+    "sha256": "bcbac05430c7a33a364f2337de2699e8314ce755e895b865510a06d5381f6899",
+    "section": "二级 表6 人与社会 5",
+    "note": "印刷第56页（国家平台第61图）。Unit 5 的阅读材料介绍航天员在太空种植、授课与锻炼。题内另设模拟任务日志，按人名与完成情况检查报道，不把虚构记录当成真实航天史。",
+    "basic": {
+      "prompt": "模拟任务日志写 “09:00 Tao watered the plants. 10:00 Jia answered questions from a class.” 谁在十点做了什么？用一句英语回答。",
+      "answer": "Jia answered questions from a class at ten.",
+      "explanation": "先找十点的记录，再保留 Jia 和回答问题两项信息。不要把 Tao 的种植任务写给 Jia。"
+    },
+    "transfer": {
+      "prompt": "模拟记录 “Monday: Luo took photos of the plants. Tuesday: An sent the photos to a school. Wednesday: plan to give a lesson.” 现在是周二晚上。请用英语写两条已经完成的工作，标明日期和执行者。",
+      "answer": "Monday: Luo took photos of the plants. Tuesday: An sent the photos to a school.",
+      "explanation": "两次行动的执行者不同。周三授课还只是计划，记录中也没有写出谁负责。"
+    }
+  },
+  {
+    "topic": "english.past-regular-vs-irregular",
+    "n": 0,
+    "grade": 7,
+    "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/62.jpg",
+    "sha256": "1e97958ecbbd0502a0ebb351cec95c708ee11d0b3b5413a32ca68b4e8f4dc105",
+    "section": "附录 4 第 141 页 · 三（三）2 一般过去时",
+    "note": "印刷第53页（国家平台第62图）。Unit 7 的 3a–3d 从时间短语和动词形式读出过去事件，再转述经历。让同伴检查规则变化和不规则变化是否都保留过去时间。",
+    "basic": {
+      "prompt": "昨天的参观日志写 “We ___ (visit) the garden and ___ (see) a blue bird.” 依次写两个空的过去式。",
+      "answer": "visited, saw",
+      "explanation": "visit 按规则加 -ed，see 的过去式是 saw。两件事都发生在昨天。"
+    },
+    "transfer": {
+      "prompt": "展览志愿者的昨日记录是 “open the hall at nine / bring three chairs at ten”。用 We 开头写一句英文报告，保留两个时刻。",
+      "answer": "We opened the hall at nine and brought three chairs at ten yesterday.",
+      "explanation": "opened 是规则变化，bring 变为 brought。还应核对开门在九点、搬椅子在十点。"
+    }
+  },
+  {
+    "topic": "english.timeline-past",
+    "n": 4,
+    "grade": 7,
+    "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/70.jpg",
+    "sha256": "b41597e65e34b9eaba723a2c3ddef6da76ca0af0681228c886d3a0ce49f53285",
+    "section": "附录 4 第 141 页 · 三（三）2 一般过去时",
+    "note": "印刷第61页（国家平台第70图）。Unit 8 的 3b 区分通常的情况与过去的故事，3c 把动作连成一段，3d 再分享故事。这里用两张事件卡口头讲述，核对是否倒置了两个时间。",
+    "basic": {
+      "prompt": "故事卡写 “Yesterday at noon: a rabbit finds a red box.” 从 Yesterday at noon 开始，把卡片写成一句已经发生的事。",
+      "answer": "Yesterday at noon, a rabbit found a red box.",
+      "explanation": "时间指向昨天，find 改为 found。保留中午、兔子和红盒子。"
+    },
+    "transfer": {
+      "prompt": "两张故事卡顺序被打乱了。乙卡写 “That evening: the girl returns the key.” 甲卡写 “Yesterday morning: the girl finds a key by the gate.” 请按先后用两句英文叙述。",
+      "answer": "Yesterday morning, the girl found a key by the gate. That evening, she returned it.",
+      "explanation": "先在早晨发现钥匙，再在当天晚上归还。两个动作都属于过去，第二句可用 it 指钥匙。"
+    }
+  },
+  {
+    "topic": "english.comparative-survey-report-preserve-group-base",
+    "n": 0,
+    "grade": 8,
+    "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/39.jpg",
+    "sha256": "33ce7892ddb0c7171270afbb357c59b67bd8c078cfd3c52b1102a9c82eec938f",
+    "section": "三级 八年级 表18 理解性技能 8",
+    "note": "印刷第30页（国家平台第39图）。Unit 3 的成长表把个人回答和同伴意见并列。这里另设小组汇总数据，先读清谁在评价谁，再说明分母。学生不必把同伴判断当作客观测量。",
+    "basic": {
+      "prompt": "一张成长调查表列出 “Group A: 12 students. 9 say they read faster. 6 partners agree about those 9 students.” 报告中“自评读得更快”的人数是多少，占全组几分之几？",
+      "answer": "9 人，占 9/12，即 3/4。",
+      "explanation": "9 来自本人自评，总人数是 12。6 是同伴认可的人数，不能替代自评人数。"
+    },
+    "transfer": {
+      "prompt": "On the growth chart, 8 of 10 pupils in Red and 12 of 20 pupils in Blue say they plan their time better. 用英语写一条组间比较，说明哪组自评改善的比例更高，保留两组人数依据。",
+      "answer": "A larger share of Red pupils reported better planning, with 8 of 10 in Red compared with 12 of 20 in Blue.",
+      "explanation": "红组为 80%，蓝组为 60%。答案必须限定为自评，不能因为蓝组人数多就说比例更高。"
+    }
+  },
+  {
+    "topic": "english.conversation-register-and-role-evidence",
+    "n": 0,
+    "grade": 8,
+    "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/5700edda-c4c1-11ea-29c4-8fe2c1ca7beb.t/zh-CN/1787125771023/transcode/image/88.jpg",
+    "sha256": "b4699fee625f7fd01a079167f90614760c965792b8ae49ca678a69fe1e0f3690",
+    "section": "三级 表13 语用知识 2",
+    "note": "印刷第79页（国家平台第88图）。Unit 8 的正式邀请信有称呼、邀请目的和期待回复的结尾，后续要求改写给另一类读者。让学生用称呼和具体请求判断双方角色，不凭一个礼貌词猜身份。",
+    "basic": {
+      "prompt": "学校科学社写道 “Dear Dr Chen, would you give a talk about the night sky at our school?” 收信人是被邀请发言还是被邀请旁听？从英文中摘出支持判断的短语。",
+      "answer": "被邀请发言。依据是 give a talk。",
+      "explanation": "Dr Chen 是称呼，give a talk 表明来信希望收信人担任讲者。称呼本身不能确定任务。"
+    },
+    "transfer": {
+      "prompt": "邀请信由学校科学社发出。原句是 “Dear Dr Chen, could you give a talk on Friday?” 现在改请学生家长在周五来听这场报告。请将称呼和请求改写成一句合适的英文邀请。",
+      "answer": "Dear parents, would you like to come to the talk on Friday?",
+      "explanation": "读者改为家长，动作用 attend、come to 或 listen to 等，保留周五。不能仍请家长作报告。"
+    }
+  },
+  {
+    "topic": "english.passive-time-and-modal-separate-test-plan-and-capability",
+    "n": 0,
+    "grade": 9,
+    "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7055a895-2dbd-8b3d-4988-6c357fe5dae1.t/zh-CN/1787125865626/transcode/image/55.jpg",
+    "sha256": "67488333de14ab0c10b6156db4f9c08673b907777e837bb2f4feb29126b71556",
+    "section": "附录 4 第 141 页 · 三（四）2 一般过去时的被动语态",
+    "note": "印刷第46页（国家平台第55图）。Unit 5 Section B 的 1b 用过去的动作讲述造纸试验，依次描述材料受到的处理。题内另设纸艺实验，核对时让学生标出时间、受事和动作，区分做过的步骤与计划。",
+    "basic": {
+      "prompt": "实验日志记下 “Yesterday the team folded a sheet of paper into a boat.” 给纸船照片配一句英语图注，用 A sheet of paper 开头，保留时间与结果。",
+      "answer": "A sheet of paper was folded into a boat yesterday.",
+      "explanation": "一张纸是接受动作的对象。yesterday 要求用 was folded，into a boat 补出结果。"
+    },
+    "transfer": {
+      "prompt": "纸艺工作室的便签写 “We usually cut paper by hand. Last Friday we used a machine to cut six stars. We plan to paint them next week.” 只写已完成的那次试验，用 Six stars 开头，保留方法和日期。",
+      "answer": "Six stars were cut by machine last Friday.",
+      "explanation": "Six stars 是复数，过去的被动形式为 were cut。通常手工裁剪和下周涂色都不属于上周五的试验。"
+    }
+  }
+]

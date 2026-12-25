@@ -77,7 +77,15 @@ class CatalogReview(unittest.TestCase):
                 self.assertIn('2013年审定教材' if book is LOWER else '新教材', e['name'])
                 url = e['reference']
                 batches[url.split('/zh-CN/')[1].split('/')[0] if '/zh-CN/' in url else url.split('/')[2]] += 1
-            self.assertEqual(batches, book['subject_refs_by_batch'])
+            expected = Counter(book['subject_refs_by_batch'])
+            if book is UPPER:
+                # R726 adds the invitation dialogue on printed page 16.
+                item, = [r for r in read('handoff/R726/english.json') if r['grade'] == 6]
+                self.assertTrue(item['reference'].endswith(
+                    f"/{book['id']}.t/zh-CN/{book['cover_batch']}/transcode/image/21.jpg"))
+                self.assertIn(item['current'], entries)
+                expected[book['cover_batch']] += 1
+            self.assertEqual(batches, expected)
             self.assertNotIn(book['other_batch'], batches)
             rows = book['other_batch_slides']
             self.assertEqual({x['slide']: x['printed'] for x in rows}, pages)

@@ -103,7 +103,12 @@ class BookPractice(unittest.TestCase):
         key = 'math.division-sharing-vs-grouping'
         additions = [(key, (f'{key}.r723-unit-{i}-basic', f'{key}.r723-unit-{i}-transfer'))
                      for i in (89, 90)]
-        self.assertEqual(len(earlier), 16)
+        # The short fruit-platter heading now keeps the original basic task
+        # but asks a new transfer question about replenishing one material.
+        batch = 'math.ratio-batch-limiting-material-and-feasible-scale'
+        regular, = [p for p in selected if p['topic'] == batch]
+        additions.append((batch, (regular['diagnostic_questions'][0], batch+'.r726-p20-transfer')))
+        self.assertEqual(len(earlier), 17)
         self.assertCountEqual(earlier, [(r['topic'], tuple(r['diagnostic_questions'])) for r in selected]
                               + additions)
         for p in selected:
