@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分册选练 · Knowhow R732</title>
+<style>
+:root{--ink:#182f36;--quiet:#475e64;--paper:#fffefa;--accent:#006358;--rule:#cedbd8;--soft:#e2f2ec}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f1;color:var(--ink);font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+header,main{max-width:1170px;margin:auto;padding:20px 24px}
+header{padding-bottom:0}
+.top,.row,.controls,nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.top{justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:14px}
+.brand{font:bold 22px Georgia,serif;letter-spacing:-.6px}
+.tag,.meta,small{color:var(--quiet);font-size:14px}
+.tag{font-weight:600;letter-spacing:1px}
+h1,h2,h3,p,ol{margin:0}
+h1{font-size:26px;letter-spacing:1px;margin:18px 0 3px}
+h2{font-size:22px;line-height:1.5;margin:8px 0}
+h3{font-size:17px}
+p+p{margin-top:6px}
+a{color:var(--accent);text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit;max-width:100%;background:white;border:1px solid #9eb3af;border-radius:7px;padding:8px 11px;min-width:0}
+button,select,summary{cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #c8801c;outline-offset:2px}
+button:not(:disabled):hover{border-color:var(--accent);background:var(--soft);color:var(--ink)}
+button[aria-pressed=true],button.primary{background:var(--accent);border-color:var(--accent);color:white}
+.filters{display:grid;grid-template-columns:112px 112px minmax(140px,1fr) minmax(180px,1.5fr) auto;gap:10px;align-items:end;margin-top:18px}
+.filters label{display:grid;gap:4px;min-width:0}
+label span{font-weight:550;font-size:14px}
+main{display:grid;grid-template-columns:300px minmax(0,1fr);align-items:start;gap:18px}
+aside,article{border:1px solid var(--rule);border-radius:14px;background:var(--paper);min-width:0}
+aside{padding:14px}
+#list{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;margin:10px 0}
+#list button{text-align:left;line-height:1.5;border-color:transparent;background:none;font-size:15px}
+#list button[aria-current=true]{border-color:#82afa3;background:var(--soft);color:#064d44}
+#list button:hover{border-color:#82afa3}
+#list small{display:block;color:var(--accent);font-size:13px;font-weight:650}
+nav{justify-content:space-between;font-size:14px}
+article{padding:24px}
+.marker{color:#80501d;background:#fff2d9;font-size:14px;padding:3px 9px;border-radius:6px}
+.position{font-size:15px;color:var(--accent);margin-top:5px}
+.code{font:650 16px ui-monospace,monospace;color:var(--accent)}
+.controls{margin-top:18px;padding:14px 0;border-block:1px solid var(--rule);font-size:15px}
+.end{margin-left:auto}
+.question{padding:21px 0;border-bottom:1px solid var(--rule)}
+.question p{white-space:pre-wrap;font-size:18px;margin-top:8px}
+ol{list-style:upper-alpha;padding:8px 0 0 28px}
+img{display:block;width:auto;max-width:100%;max-height:320px;margin:10px auto}
+audio{display:block;width:100%;max-width:440px;margin-top:12px}
+.line{height:32px;border-bottom:1px solid #99afa9}
+details{margin-top:15px;border-radius:8px;background:#eef4ef;padding:12px 16px}
+summary{font-weight:650;color:var(--accent)}
+details>*+*{margin-top:8px}
+details p,.question details p{font-size:15px;white-space:normal}
+.note{font-size:15px;border-left:3px solid #cb9246;padding:3px 0 3px 12px;margin:16px 0}
+.advice{border-left:3px solid var(--accent);padding:4px 12px}
+#no{padding:30px 0}
+[hidden]{display:none!important}
+@media(max-width:810px){
+ header,main{padding:13px}
+ .filters{grid-template-columns:1fr 1fr}
+ .filters label:nth-child(3),.filters label:nth-child(4){grid-column:1/-1}
+ .filters button{grid-column:2}
+ main{grid-template-columns:minmax(0,1fr);gap:12px}
+ #list{max-height:167px;overflow:auto}
+ article{padding:16px}
+ h1{font-size:23px}h2{font-size:20px}
+}
+@page{size:A4;margin:16mm}
+@media print{
+ header,aside,.controls,.note,details,audio,.hidePrint{display:none!important}
+ body{background:white;color:black;font-size:11pt}
+ main{display:block;padding:0}
+ article{padding:0;border:none}
+ h2{font-size:15pt}
+ .question{break-inside:avoid}
+ .position,.code{color:black}
+ .question p{font-size:12pt}
+ img{max-height:52mm}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div class="brand">Knowhow　<span class="tag">R732</span></div><b id="role"></b></div>
+ <h1>数学与英语 · 分册选练</h1>
+ <p id="intro" class="meta"></p>
+ <p class="meta" id="hint">精确查印刷页可输入“第25页”，查平台图号或文件页可输入“图30”或“PDF 62”。</p>
+ <div class="filters">
+  <label><span>年级</span><select id="grade"><option value="">全部</option></select></label>
+  <label><span>学科</span><select id="subject"><option value="">全部</option><option>数学</option><option>英语</option></select></label>
+  <label><span>单元</span><select id="unit"></select></label>
+  <label><span id="searchLabel">选练号、旧号、页码、题号或题面</span><input id="search" type="search" placeholder="输入编号、位置或关键词" autocomplete="off" aria-describedby="hint"></label>
+  <button id="reset">清空</button>
+ </div>
+</header>
+<main>
+ <aside>
+  <output id="count" aria-live="polite"></output>
+  <div id="list"></div>
+  <nav aria-label="题组分页">
+   <button id="prev">上一页</button><span id="where"></span><button id="next">下一页</button>
+  </nav>
+ </aside>
+ <article id="card" tabindex="-1"></article>
+</main>
+<script id="data" type="application/json"><!--data--></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {rows,questions,solutions}=JSON.parse($('data').textContent);
+const teacher=!!solutions, prefix=teacher?'student/':'', size=8;
+const modes={classroom:'课堂任务',bank:'题库练习'};
+const selectGrade=$('grade'), subject=$('subject'), unit=$('unit'), query=$('search'), card=$('card');
+$('role').textContent=teacher?'教师版 · 备课与核对':'学生版 · 练习与打印';
+$('intro').textContent=teacher?'按选练年级查找。展开关联可查看先备或拓展方向。打印时隐藏答案、解析与备课资料。':'先选年级和学科，再选单元。每组可切换课堂任务和题库练习，可单独打印答题纸。';
+if(teacher)$('searchLabel').textContent='选练号、旧号、页码、题号、题库号或题面';
+for(const grade of [...new Set(rows.map(r=>r.grade))].sort((a,b)=>a-b))selectGrade.add(new Option(grade+' 年级',String(grade)));
+let found=[], current, offset=0, mode, sheet=false;
+const norm=s=>String(s).normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const qids=r=>[...r.classroom,...r.bank];
+const codes=new Map(), numbers=new Map(), texts=new Map();
+for(const r of rows){
+ const cards=new Map();
+ for(const name of Object.keys(modes)){
+  for(const i of r[name]){
+   cards.set(norm(i),name);
+   if(teacher&&solutions[i].bankId)cards.set(norm(solutions[i].bankId),name);
+  }
+ }
+ codes.set(r.id,cards);
+ numbers.set(r.id,new Set([r.id,r.pick,r.alias].filter(Boolean).map(norm)));
+ texts.set(r.id,norm([r.subject,r.title,r.unit,r.volume,r.edition,r.chapter,r.kind,r.place,
+   ...qids(r).map(i=>questions[i].prompt),...(teacher?[r.origin,r.location,r.section]:[])].join(' ')));
+}
+function keywords(){
+ // Keep file numbers and print numbers as separate search fields, including when spaces are pasted.
+ return query.value.normalize('NFKC').toLowerCase().trim()
+  .replace(/pdf\s*(?:文件)?\s*第?\s*(\d+)\s*页/g,'pdf$1')
+  .replace(/(?:印刷)?第\s*(\d+)\s*页/g,'第$1页').replace(/(图|pdf)\s*(\d+)/g,'$1$2')
+  .split(/\s+/).filter(Boolean);
+}
+function matches(r,key){
+ const print=key.match(/^第(\d+)页$/), image=key.match(/^图(\d+)$/), pdf=key.match(/^pdf(\d+)$/);
+ if(print)return r.printed===print[1];
+ if(image)return r.image===image[1];
+ if(pdf)return r.pdf===pdf[1];
+ if(numbers.get(r.id).has(key)||codes.get(r.id).has(key))return true;
+ if(/^(?:[jmp]\d{4}|[me]\d-\d+)$/.test(key))return false;
+ return texts.get(r.id).includes(key);
+}
+function el(parent,tag,value,cls){
+ const a=document.createElement(tag);
+ if(value!==undefined)a.textContent=value;
+ if(cls)a.className=cls;
+ parent.append(a);return a;
+}
+function button(parent,label,fn,cls){
+ const b=el(parent,'button',label,cls);b.onclick=fn;return b;
+}
+function link(parent,text,url){
+ if(!/^(https:\/\/|http:\/\/127\.0\.0\.1:8799\/#|student\/)/.test(url))throw Error('链接格式错误');
+ const a=el(parent,'a',text);a.href=url;a.rel='noopener noreferrer';a.target='_blank';return a;
+}
+function more(node,label,open=false){
+ const box=el(node,'details');el(box,'summary',label);box.open=open;return box;
+}
+function guide(r){
+ const actions=el(card,'div',undefined,'row hidePrint');
+ link(actions,'学生练习 ↗','student/练习.html#'+r.id+'/'+mode);
+ const params=new URLSearchParams({topic:r.topic,pick:JSON.stringify(r.token)});
+ link(actions,'本机题库选练 ↗','http://127.0.0.1:8799/#'+params);
+ const d=more(card,'教材出处与课标',true);
+ if(r.alias&&r.origin){
+  const from=el(d,'p','旧入口 '+r.alias+'　'+r.origin+'　');
+  if(r.original)link(from,'查旧入口',r.original);
+ }
+ const target=el(d,'p','选题处　'+r.location+'　');
+ if(r.reference)link(target,'查原件',r.reference);
+ if(r.evidence.length){
+   const proof=el(d,'p',undefined,'row');
+   for(const [label,title,url]of r.evidence)link(proof,label+' · '+title,url);
+ }
+ const standard=el(d,'p',r.status+'　');
+ link(standard,r.section+(r.number?'（课标第 '+r.number+' 页）':''),r.standardUrl);
+ el(d,'p',r.outcome);el(d,'p',r.note);
+ el(d,'p','知识点主年级 '+r.main+'　·　选练年级 '+r.grade+'　·　'+r.school,'meta');
+ if(r.advice)el(d,'p','使用建议　'+r.advice,'advice');
+ const routes=more(card,'同科与跨科关联');
+ for(const p of r.paths){
+   const line=el(routes,'p',p.label+'　'+(p.via?'经“'+p.via+'”到 ':''));
+   link(line,p.name+'（'+p.subject+' '+p.grade+' 年级）','http://127.0.0.1:8799/#topic='+encodeURIComponent(p.key));
+   el(routes,'p',p.first+(p.second?' '+p.second:''));
+   el(routes,'p',p.pair.join('　·　'),'meta');
+ }
+}
+function showQuestion(n,i){
+ const q=questions[n], box=el(card,'section',undefined,'question');
+ el(box,'h3',(i+1)+'　'+q.mode+'　'+n);
+ if(!sheet){
+  el(box,'p',q.prompt);
+  if(q.figure){const img=el(box,'img');img.src=prefix+q.figure;img.alt=q.caption||n+' 配图'}
+  if(q.caption)el(box,'small',q.caption);
+  if(q.audio){
+    const sound=el(box,'audio');sound.controls=true;sound.preload='none';sound.src=prefix+q.audio;
+    sound.setAttribute('aria-label',n+' 录音');el(box,'small','听录音作答。');
+  }
+  if(q.options.length){const ol=el(box,'ol');for(const x of q.options)el(ol,'li',x)}
+ }
+ el(box,'div',undefined,'line');
+ if(q.type==='短答')el(box,'div',undefined,'line');
+ if(q.unit)el(box,'small','单位　'+q.unit);
+ if(teacher){
+  const s=solutions[n], answer=more(box,'参考答案与解析');
+  el(answer,'p',s.answer);el(answer,'p',s.feedback);
+  if(s.transcript)el(answer,'p','录音原文　'+s.transcript);
+  if(s.bankId)el(answer,'p',s.bankId+'　'+(s.sections.join('　')||'未单独登记'),'meta');
+ }
+}
+function display(){
+ for(const audio of card.querySelectorAll('audio'))audio.pause();
+ card.replaceChildren();
+ if(!current){el(card,'p','没有匹配的题组。请核对组号或清空筛选。').id='no';return}
+ const r=current;
+ const line=el(card,'div',undefined,'row');
+ el(line,'span',r.id,'code');
+ if(r.alias)el(line,'span','旧号 '+r.alias,'meta');
+ el(line,'span',r.kind,'marker');
+ el(card,'h2',r.title);
+ el(card,'p',r.grade+' 年级'+r.subject+'　·　'+r.edition+'　·　'+r.volume,'meta');
+ el(card,'p',r.chapter,'meta');
+ el(card,'p',r.place,'position');
+ const ctl=el(card,'div',undefined,'controls');
+ for(const [key,label] of Object.entries(modes)){
+  if(!r[key].length)continue;
+  const b=button(ctl,label,()=>choose(r,key));b.id=key;b.setAttribute('aria-pressed',String(key===mode));
+ }
+ const check=el(ctl,'label',undefined,'row end'), input=el(check,'input');
+ input.type='checkbox';input.id='sheet';input.checked=sheet;check.append('答题纸');
+ input.onchange=()=>{sheet=input.checked;display();$('sheet').focus({preventScroll:true})};
+ button(ctl,'打印本组',()=>window.print(),'primary').id='print';
+ if(teacher)guide(r);
+ if(mode==='classroom'&&teacher)el(card,'p','观察重点　'+r.focus,'note');
+ el(card,'p',modes[mode]+(sheet?' · 答题纸':'')+'　　姓名 ______________','meta');
+ r[mode].forEach(showQuestion);
+}
+function listing(){
+ $('count').textContent=found.length+' 组';
+ const list=$('list');list.replaceChildren();
+ for(const r of found.slice(offset,offset+size)){
+  const b=button(list,undefined,()=>{choose(r);if(matchMedia('(max-width:810px)').matches)card.focus()});
+  b.setAttribute('aria-current',String(current===r));
+  el(b,'small',r.id+'　'+r.grade+' 年级'+r.subject+(r.alias?'　'+r.alias:''));
+  b.append(r.title);
+ }
+ $('where').textContent=(found.length?offset/size+1:0)+' / '+Math.ceil(found.length/size);
+ $('prev').disabled=offset===0;$('next').disabled=offset+size>=found.length;
+}
+function choose(r,which,hash=true){
+ current=r;
+ if(r){
+  mode=Object.hasOwn(modes,which)&&r[which].length?which:r.classroom.length?'classroom':'bank';
+  offset=Math.floor(found.indexOf(r)/size)*size;
+ }else offset=0;
+ listing();display();
+ if(hash){try{history.replaceState(null,'','#'+(r?r.id+'/'+mode:''))}catch{}}
+}
+function inScope(r){
+ return (!selectGrade.value||String(r.grade)===selectGrade.value)&&(!subject.value||r.subject===subject.value);
+}
+function filter(resetUnits=false,fromLink=false){
+ const scoped=rows.filter(inScope);
+ if(resetUnits){
+  unit.replaceChildren(new Option('全部单元',''));
+  for(const name of new Set(scoped.map(r=>r.unit)))unit.add(new Option(name,name));
+ }
+ const keys=keywords();
+ found=scoped.filter(r=>(!unit.value||r.unit===unit.value)&&keys.every(k=>matches(r,k)));
+ if(fromLink&&location.hash.length>1){
+  const [code,which,extra]=location.hash.slice(1).split('/');
+  const r=found.find(x=>numbers.get(x.id).has(norm(code)));
+  if(!r||extra!==undefined||(which&&(!Object.hasOwn(modes,which)||!r[which].length))){found=[];choose(null,null,false);return}
+  choose(r,which,false);return;
+ }
+ const chosen=found[0];
+ const wanted=chosen&&keys.map(k=>codes.get(chosen.id).get(k)).find(Boolean);
+ choose(chosen,wanted);
+}
+function reset(fromLink=false){
+ query.value=selectGrade.value=subject.value='';sheet=false;filter(true,fromLink);
+}
+selectGrade.onchange=subject.onchange=()=>filter(true);
+unit.onchange=query.oninput=()=>filter();
+$('reset').onclick=()=>reset();
+$('prev').onclick=()=>choose(found[Math.max(0,offset-size)]);
+$('next').onclick=()=>choose(found[offset+size]);
+window.addEventListener('hashchange',()=>reset(true));
+reset(true);
+</script>
+</body>
+</html>
