@@ -563,7 +563,14 @@ def build(output, commit=None, *, include_pages=False):
         groups[row[1], row[0]].append(row)
     page_pairs = {} if include_pages else None
     entries = curriculum_entries() if include_pages else None
-    notes = read('practice/math-stage-notes.json') if include_pages else None
+    notes = None
+    if include_pages:
+        # The first guidance file is also embedded verbatim in the R715 release.
+        notes = read('practice/math-stage-notes.json')
+        additions = read('practice/math-stage-additions.json')
+        if notes.keys() & additions.keys():
+            raise ValueError('Duplicate cross-stage guidance')
+        notes.update(additions)
     volume_pairs = [] if include_pages else None
     data = materials(groups, page_pairs, volume_pairs)
     activities = {t['topic']: t for t in read('practice/english-preparatory-topics.json')}

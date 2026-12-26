@@ -1,4 +1,4 @@
-"""Exercise the 85 Shanghai five-four Grade 6 pages against a restartable SQLite service."""
+"""Exercise the Shanghai five-four Grade 6 pages against a restartable SQLite service."""
 import argparse
 from collections import Counter
 from contextlib import nullcontext
@@ -18,17 +18,23 @@ from page_reference import has_page, page_numbers
 
 
 BATCH = ROOT / 'handoff/R735'
+TERMS = {
+    'R735': ('六年级下册', 85, 81, ['H003'], 4, {3: 1, 5: 4, 6: 58, 7: 22}),
+    'R736': ('六年级上册', 147, 144, [f'A{n:03d}' for n in range(1, 43)], 5, {3: 6, 4: 8, 5: 7, 6: 21, 7: 105}),
+}
 EDITION = '沪教版（五四学制，2022课标）'
 
 
-def records():
-    lessons = read(BATCH / 'lessons.json')
-    sources = read(BATCH / 'sources.json')
+def records(revision='R735'):
+    volume, size, count, existing, new, expected_grades = TERMS[revision]
+    batch = BATCH.parent / revision
+    lessons = read(batch / 'lessons.json')
+    sources = read(batch / 'sources.json')
     keys = {r['topic'] for r in lessons}
-    if (len(lessons) != 85 or len(keys) != 81 or len({(r['topic'], r['index']) for r in lessons}) != 85
-            or [r['code'] for r in lessons if not r['added']] != ['H003']
-            or sum(r['new'] for r in lessons) != 4):
-        raise ValueError('Unexpected R735 placement inventory')
+    if (len(lessons) != size or len(keys) != count or len({(r['topic'], r['index']) for r in lessons}) != size
+            or [r['code'] for r in lessons if not r['added']] != existing
+            or sum(r['new'] for r in lessons) != new):
+        raise ValueError(f'Unexpected {revision} placement inventory')
 
     topics, bank = {}, {}
     for path in ('curriculum.json', 'subjects/math.json'):
@@ -42,22 +48,25 @@ def records():
         topic = topics[key]
         book = topic['editions'][index]
         source = sources[book['reference']]
+        printed = source['printed']
+        if printed is None and (code != 'A001' or '无页脚章首页' not in book['location']):
+            raise ValueError(f'{code}: unexpected unnumbered page')
         if (code in inputs or book != row['edition'] or topic['subject'] != '数学'
-                or (book['name'], book['volume'], book['band'], book['grade']) != (EDITION, '六年级下册', '初中', 6)
-                or not has_page(book) or page_numbers(book) != (str(source['printed']), str(source['image']))
-                or int(code[1:4]) != source['printed']):
+                or (book['name'], book['volume'], book['band'], book['grade']) != (EDITION, volume, '初中', 6)
+                or not has_page(book) or page_numbers(book) != (str(printed or ''), str(source['image']))
+                or int(code[1:4]) != (printed or source['sequence'])):
             raise ValueError(f'{code}: incorrect textbook page')
         grades[topic['grade']] += 1
         choice = selection(key, 6, book)
         ids = choice['diagnostic_questions']
-        scoped = row['added'] and not row['new']
+        scoped = not row['new'] and code not in {'H003', 'A011', 'A015', 'A037'}
         if (len(set(ids)) != 2 or seen.intersection(ids)
                 or [(bank[q]['topic'], bool(bank[q].get('transfer')), bool(bank[q].get('textbook_only')))
                     for q in ids] != [(key, False, scoped), (key, True, scoped)]):
             raise ValueError(f'{code}: wrong basic/transfer pair or scope')
         seen.update(ids)
         inputs[code] = choice, index, book
-    if grades != {3: 1, 5: 4, 6: 58, 7: 22} or len(seen) != 170:
+    if grades != expected_grades or len(seen) != 2*size:
         raise ValueError(f'Incomplete review or early practice coverage: {grades}')
     return inputs, bank
 
@@ -94,14 +103,15 @@ def open_page(api, base, code, choice, index, book, bank, transfers):
     return paused
 
 
-def run(executable):
-    inputs, bank = records()
+def run(executable, revision='R735'):
+    inputs, bank = records(revision)
+    count = len(inputs)
     transfers = {page['diagnostic_questions'][1] for page, _, _ in inputs.values()}
     sessions = {}
     with tempfile.TemporaryDirectory() as directory, patch('check_r689_sessions.tempfile') as storage:
         storage.TemporaryDirectory.side_effect = lambda: nullcontext(directory)
         with serve(executable) as api:
-            owner = api('learners', nickname='R735 沪教五四制六下')['id']
+            owner = api('learners', nickname=revision+' 沪教五四制'+TERMS[revision][0])['id']
             base = f'learners/{owner}/diagnoses'
             for code, (choice, index, book) in inputs.items():
                 paused = open_page(api, base, code, choice, index, book, bank, transfers)
@@ -122,11 +132,13 @@ def run(executable):
                     raise ValueError(f'{code}: invalid report after restart')
                 answers.add(paused['next']['id'])
         saved(directory, sessions)
-    print('R735 OK · 85 pages, 680 invalid selections and 85 out-of-turn answers rejected, '
-          '85 saved pools and resumptions, 170 graded answers')
+    print(f'{revision} OK · {count} sets, {8*count} invalid selections and {count} out-of-turn answers rejected, '
+          f'{count} saved pools and resumptions, {2*count} graded answers')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('executable', type=Path)
-    run(parser.parse_args().executable.resolve())
+    parser.add_argument('revision', choices=TERMS, nargs='?', default='R735')
+    args = parser.parse_args()
+    run(args.executable.resolve(), args.revision)

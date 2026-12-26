@@ -23,17 +23,27 @@ def before_r730(key, index, book):
 
 # New pages are appended in the live catalog. Validate the exact edition and
 # question IDs before returning the earlier view used by the frozen indexes.
-R735 = {}
-for item in json.loads((Path(__file__).resolve().parents[1] / 'handoff/R735/lessons.json').read_bytes()):
-    if item['added']:
-        R735.setdefault(item['topic'], {})[item['index']] = item['edition']
+def appended_pages(*revisions):
+    pages = {}
+    root = Path(__file__).resolve().parents[1] / 'handoff'
+    for revision in revisions:
+        for item in json.loads((root / revision / 'lessons.json').read_bytes()):
+            if item['added']:
+                added = pages.setdefault(item['topic'], {})
+                if item['index'] in added:
+                    raise ValueError(f"Overlapping edition index for {item['topic']}")
+                added[item['index']] = item['edition']
+    return pages
+
+
+ADDITIONS = appended_pages('R735', 'R736')
 
 
 def before_r735(key, editions):
-    additions = R735.get(key)
+    additions = ADDITIONS.get(key)
     if not additions:
         return editions
     start = len(editions) - len(additions)
     if start < 0 or any(additions.get(i) != book for i, book in enumerate(editions[start:], start)):
-        raise ValueError(f'Unexpected R735 placement for {key}')
+        raise ValueError(f'Unexpected placement after R734 for {key}')
     return editions[:start]

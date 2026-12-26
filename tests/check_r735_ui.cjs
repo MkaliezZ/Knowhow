@@ -1,20 +1,29 @@
 'use strict';
-// NODE_PATH="$PWD/target/R727/main/check-ui/node_modules" node tests/check_r735_ui.cjs
+// NODE_PATH="$PWD/target/R727/main/check-ui/node_modules" node tests/check_r735_ui.cjs [R736]
 const assert = require('node:assert/strict');
 const {execFileSync} = require('node:child_process');
 const {readFileSync} = require('node:fs');
 const path = require('node:path');
 const {JSDOM} = require('jsdom');
 
-const cwd = path.resolve(__dirname, '../handoff/R735');
+const revision = process.argv[2] ?? 'R735';
+assert(['R735','R736'].includes(revision), 'Expected R735 or R736');
+const upper = revision==='R736';
+const cwd = path.resolve(__dirname, '../handoff', revision);
+const groups = upper?147:85;
+const shared = upper?'A149':'H133';
+const sample = upper?'A120':'H120';
 const teacher = 'index.html', student = 'student/数学.html';
 const files = JSON.parse(execFileSync('python3.13', ['-B', '-c', `
 import json, zipfile
-with zipfile.ZipFile('Knowhow-R735-handoff.zip') as z:
+with zipfile.ZipFile('Knowhow-${revision}-handoff.zip') as z:
     print(json.dumps({k:z.read(k).decode() for k in ('index.html','student/数学.html')}, ensure_ascii=False))
 `], {cwd, encoding:'utf8', maxBuffer:8*1024*1024}));
 const lessons = JSON.parse(readFileSync(path.join(cwd,'lessons.json'),'utf8'));
-const template = readFileSync(path.join(cwd,'workbook.html.in'),'utf8').split('<!--data-->');
+const original = readFileSync(path.resolve(__dirname,'../handoff/R735/workbook.html.in'),'utf8');
+const template = (upper ? original.replaceAll('六年级下册','六年级上册')
+                                  .replaceAll('六下','六上').replaceAll('R735','R736')
+                                  .replace('如 133、H120、转速','如 149、A054、算筹') : original).split('<!--data-->');
 assert.equal(template.length, 2);
 function payload(file) {
   const [head,tail] = template, html = files[file];
@@ -26,12 +35,23 @@ function payload(file) {
 const {rows, questions, solutions} = payload(teacher);
 const publicRows = rows.map(({id,page,unit,title,note,pair,links})=>({id,page,unit,title,note,pair,links}));
 assert.deepEqual(payload(student), {rows:publicRows, questions});
-assert.equal(rows.length,85);
-assert.equal(new Set(rows.map(r=>r.page)).size,84);
+assert.equal(rows.length,groups);
+assert.equal(new Set(rows.map(r=>r.page)).size,groups-1);
 assert.deepEqual(rows.map(r=>r.id),lessons.map(l=>l.code));
 const byId = new Map(rows.map(r=>[r.id,r]));
-assert.equal(byId.size,85);
-assert.equal(Object.keys(questions).length,424);
+assert.equal(byId.size,groups);
+if (upper) {
+  const state = JSON.parse(readFileSync(path.join(cwd,'state.json'),'utf8'));
+  assert.equal(state.revision,revision);
+  assert.equal(state.groups,groups);
+  assert.equal(state.pages,groups-1);
+  assert.equal(state.questions,Object.keys(questions).length);
+  assert.equal(state.main,new Set(rows.flatMap(r=>r.pair)).size);
+  assert.equal(state.review,new Set(rows.flatMap(r=>r.links.flatMap(link=>link.pair))).size);
+  assert.equal(state.paths,groups*2);
+} else {
+  assert.equal(Object.keys(questions).length,424);
+}
 for (const q of Object.values(questions)) {
   assert.deepEqual(Object.keys(q).sort(),['audio','caption','figure','mode','options','prompt','type','unit']);
 }
@@ -41,6 +61,13 @@ for (const [index,r] of rows.entries()) {
   assert.equal(r.topic,l.topic);
   assert.equal(r.section,l.section);
   assert.equal(r.note==='选学，不作考试要求',l.optional);
+  if (upper) {
+    assert.equal(l.optional,false);
+    assert.equal(b.volume,'六年级上册');
+    assert.equal(r.page,Number(r.id.slice(1,4)));
+    assert.equal(r.image,r.page+7);
+    assert.equal(r.note,r.grade>6?'本册提前选练':r.grade<6?'复习前面年级的内容':'本册练习');
+  }
   assert.equal(r.unit,b.unit);
   assert.equal(r.reference,b.reference);
   assert.equal(r.location,b.location);
@@ -63,16 +90,31 @@ for (const [index,r] of rows.entries()) {
 }
 assert.deepEqual(used,new Set(Object.keys(questions)));
 assert.deepEqual(used,new Set(Object.keys(solutions)));
-assert.equal(byId.get('H120').note,'选学，不作考试要求');
-assert.match(byId.get('H120').unit,/三元一次方程组/);
-assert.match(byId.get('H129').title,/惰轮/);
-assert.deepEqual(byId.get('H129').token[8],['math.single-idler-rotation-and-final-speed.q1',
-                                        'math.single-idler-rotation-and-final-speed.q2']);
-assert.equal(byId.get('H133A').reference,byId.get('H133B').reference);
-assert.notEqual(byId.get('H133A').topic,byId.get('H133B').topic);
+if (upper) {
+  assert.equal(byId.get('A001').page,1);
+  assert.match(byId.get('A001').location,/无页脚章首页/);
+  assert.equal(byId.get('A120').grade,7);
+  assert.equal(byId.get('A120').note,'本册提前选练');
+  assert.match(byId.get('A120').title,/两次取中点/);
+  for (const [id,key] of [
+    ['A054','math.follow-signed-calculation-loop-until-strict-cutoff'],
+    ['A145','math.aggregate-meal-log-by-category-and-measured-portion']
+  ]) {
+    assert.equal(byId.get(id).topic,key);
+    assert.deepEqual(byId.get(id).token[8],[key+'.q1',key+'.q2']);
+  }
+} else {
+  assert.equal(byId.get('H120').note,'选学，不作考试要求');
+  assert.match(byId.get('H120').unit,/三元一次方程组/);
+  assert.match(byId.get('H129').title,/惰轮/);
+  assert.deepEqual(byId.get('H129').token[8],['math.single-idler-rotation-and-final-speed.q1',
+                                            'math.single-idler-rotation-and-final-speed.q2']);
+}
+assert.equal(byId.get(shared+'A').reference,byId.get(shared+'B').reference);
+assert.notEqual(byId.get(shared+'A').topic,byId.get(shared+'B').topic);
 
 function exercise(file) {
-  const staff = file===teacher, base = 'file:///R735/';
+  const staff = file===teacher, base = 'file:///'+revision+'/';
   const dom = new JSDOM(files[file],{url:base+file, runScripts:'outside-only'});
   const w = dom.window, doc = w.document, get = id=>doc.getElementById(id);
   const all = sel=>Array.from(doc.querySelectorAll(sel));
@@ -88,7 +130,7 @@ function exercise(file) {
   }
   function count(ids) {
     assert.deepEqual(errors,[]);
-    assert.equal(get('count').textContent,ids.length+' / 85 组');
+    assert.equal(get('count').textContent,ids.length+' / '+groups+' 组');
     assert.deepEqual(all('#list button').map(b=>b.dataset.code),ids);
   }
   function card(r,mode=0) {
@@ -137,28 +179,30 @@ function exercise(file) {
   }
   const ids = rows.map(r=>r.id);
   count(ids);
-  filter('search','133');
-  count(['H133A','H133B']);
-  card(byId.get('H133A'));
+  filter('search',shared.slice(1));
+  count([shared+'A',shared+'B']);
+  card(byId.get(shared+'A'));
   all('#list button')[1].click();
-  card(byId.get('H133B'));
-  filter('unit',byId.get('H120').unit);
+  card(byId.get(shared+'B'));
+  filter('unit',byId.get(sample).unit);
   count([]);
   assert.match(get('card').textContent,/没有匹配/);
   assert.equal(all('#card .question,#card a').length,0);
   get('reset').click();
   count(ids);
   card(rows[0]);
-  filter('search','h129');
-  count(['H129']);
-  card(byId.get('H129'));
+  for (const id of upper?['A001','A054','A145']:['H129']) {
+    filter('search',id.toLowerCase());
+    count([id]);
+    card(byId.get(id));
+  }
   filter('search','120');
-  count(['H120']);
-  card(byId.get('H120'));
-  dom.reconfigure({url:base+file+'#H133B/2'});
+  count([sample]);
+  card(byId.get(sample));
+  dom.reconfigure({url:base+file+'#'+shared+'B/2'});
   w.dispatchEvent(new w.HashChangeEvent('hashchange'));
   count(ids);
-  card(byId.get('H133B'),2);
+  card(byId.get(shared+'B'),2);
   for (const [i,button] of all('#list button').entries()) {
     button.click();
     card(rows[i]);
@@ -173,4 +217,4 @@ function exercise(file) {
 }
 exercise(teacher);
 exercise(student);
-console.log('R735 offline UI OK — 85 groups, 170 review paths, 424 questions, teacher and student');
+console.log(`${revision} offline UI OK — ${groups} groups, ${groups*2} review paths, ${used.size} questions, teacher and student`);

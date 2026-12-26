@@ -1015,6 +1015,21 @@
             "math.linear-balance.q1",
             "math.linear-balance.q2"
           ]
+        },
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "六年级上册",
+          "grade": 6,
+          "band": "初中",
+          "unit": "3.2 一元一次方程及其解法",
+          "chapter": "3.2 一元一次方程及其解法 · 第88页 · 同解变形求一元一次方程",
+          "location": "印刷第 88 页（国家平台第 95 图）。例 2 的续解先同减常数，再同除未知数的系数，并处理了未知数系数为 −1 的情形。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/84695cf7-446d-1d28-3285-6b42d31003e6.t/zh-CN/1787020592065/transcode/image/95.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=84695cf7-446d-1d28-3285-6b42d31003e6&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.linear-balance.r736-p088-basic",
+            "math.linear-balance.r736-p088-transfer"
+          ]
         }
       ]
     },
@@ -9299,6 +9314,38 @@
       "correct": 2,
       "hint": "先求应保留的圆环周长。",
       "feedback": "要保留的弧长是14×3.14＝43.96厘米，因此剪去50－43.96＝6.04厘米。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "math.linear-balance.r736-p088-basic",
+      "topic": "math.linear-balance",
+      "type": "choice",
+      "prompt": "解方程 12−x＝19，x 等于多少？",
+      "options": [
+        "−7",
+        "7",
+        "31"
+      ],
+      "correct": 0,
+      "hint": "先求出 −x，再还原 x。",
+      "feedback": "两边同减 12，得 −x＝7。两边同除以 −1，得 x＝−7。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "math.linear-balance.r736-p088-transfer",
+      "topic": "math.linear-balance",
+      "type": "choice",
+      "prompt": "一台装置把输入数先乘 −3，再加 8，输出 −10。输入数是多少？",
+      "options": [
+        "−6",
+        "6",
+        "2"
+      ],
+      "correct": 1,
+      "hint": "用 x 表示输入数，逆着两次运算还原。",
+      "feedback": "由 −3x＋8＝−10 得 −3x＝−18，所以 x＝6。代回得 −18＋8＝−10。",
       "transfer": true,
       "textbook_only": true
     }

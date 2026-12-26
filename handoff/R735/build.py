@@ -67,8 +67,8 @@ def earlier_reviews():
     return table(rows)
 
 
-def workbook():
-    topics, books, bank, ordinary, links = LIB['collect']()
+def math_workbook(folder, size, template, data=None):
+    topics, books, bank, ordinary, links = data or LIB['collect']()
     sections = LIB['curriculum_entries']()
     direct = LIB['prior']['common_sections'](bank)
     files = {}
@@ -76,12 +76,12 @@ def workbook():
         notes = {r['文件']: (r['SHA256'], r['文本']) for r in csv.DictReader(stream)}
     original, questions, answers, sheets, keys, clips = LIB['question_pack'](
         files, {}, bank, topics, direct, transcripts=notes)
-    source = read(HERE / 'sources.json')
+    source = read(folder / 'sources.json')
     cards, public, main, review = [], [], set(), set()
     paths = [['组号', '路径', '学科', '主年级', '复习点编号', '复习点', '经由', '关联理由', '第二步', '基础题', '迁移题']]
     catalog = [['组号', '印刷页', '图号', '单元', '知识点', '编号', '教材年级', '主年级', '使用建议',
                 '课标条目', '目标', '课标印刷页', '课标原页', '教材原页', '原图 SHA-256', '定位', '基础题', '迁移题']]
-    for row in read(HERE / 'lessons.json'):
+    for row in read(folder / 'lessons.json'):
         code, key, sec = row['code'], row['topic'], row['section']
         book = books[key][row['index']]
         valid(book == row['edition'], code)
@@ -101,7 +101,7 @@ def workbook():
 
         pair = dict(topic=key, same=peer(same), via=peer(via), cross=peer(cross))
         extra = LIB['related'](code, pair, 6, topics, links, ordinary, paths)
-        card = dict(id=code, page=page['printed'], unit=book['unit'], title=title, note=note,
+        card = dict(id=code, page=page['printed'] or page['sequence'], unit=book['unit'], title=title, note=note,
                     pair=list(map(original, ids)), links=[])
         for p in extra:
             review.update(p['pair'])
@@ -114,24 +114,29 @@ def workbook():
         public.append(card)
         catalog.append([code, page['printed'], page['image'], book['unit'], title, key, 6, grade, note, sec,
                         outcome, number, url, book['reference'], page['sha256'], book['location'], *ids])
-    valid(len(cards) == 85 and len(main) == 170 and len(paths) == 171, '题组或复习路径缺失')
-    template = (HERE / 'workbook.html.in').read_text(encoding='utf-8')
+    valid(len(cards) == size and len(main) == 2*size and len(paths) == 2*size+1, '题组或复习路径缺失')
     files['index.html'] = LIB['render'](template, dict(rows=cards, questions=questions, solutions=answers))
     files['student/数学.html'] = LIB['render'](template, dict(rows=public, questions=questions))
     for name, rows in [('student/数学题', sheets), ('teacher/答案解析', keys), ('teacher/录音', clips),
                        ('teacher/教材与课标', catalog), ('teacher/关联练习', paths)]:
         files[name + '.csv'] = table(rows)
+    files['teacher/原件索引.json'] = (folder / 'sources.json').read_bytes()
+    return files, dict(groups=len(cards), pages=len({p['page'] for p in cards}), main=len(main), review=len(review),
+                questions=len(questions), recordings=len({p[2] for p in clips[1:]}), paths=len(paths)-1,
+                grades=Counter(p['grade'] for p in cards), topics=len({p['topic'] for p in cards}))
+
+
+def workbook():
+    template = (HERE / 'workbook.html.in').read_text(encoding='utf-8')
+    files, counts = math_workbook(HERE, 85, template)
     english = (HERE / 'reading.md').read_text(encoding='utf-8')
     files['student/英语阅读.md'] = english.split('## 教师页')[0].rstrip().encode() + b'\n'
     files['teacher/英语阅读与评分.md'] = english.encode()
     files['teacher/访谈核查.md'] = (HERE / 'note.md').read_bytes()
     files['teacher/备课参考复核.csv'] = earlier_reviews()
-    files['teacher/原件索引.json'] = (HERE / 'sources.json').read_bytes()
     files['使用说明.txt'] = (HERE / '使用说明.txt').read_bytes()
     LIB['archive'](files, PACK)
-    return dict(groups=len(cards), pages=len({p['page'] for p in cards}), main=len(main), review=len(review),
-                questions=len(questions), recordings=len({p[2] for p in clips[1:]}), paths=len(paths)-1,
-                grades=Counter(p['grade'] for p in cards), topics=len({p['topic'] for p in cards}))
+    return counts
 
 
 def build():

@@ -1,0 +1,710 @@
+[
+  {
+    "prerequisite": "math.jj4a-bn-counting-tools",
+    "unlocks": "math.decode-colour-and-place-in-signed-counting-rods",
+    "strength": "helpful",
+    "reason": "先按数位说明每一根筹表示多少，再补充颜色表示的方向。"
+  },
+  {
+    "prerequisite": "english.colour-key-read-map-symbol",
+    "unlocks": "math.decode-colour-and-place-in-signed-counting-rods",
+    "strength": "helpful",
+    "reason": "先在英文图例中读出每种颜色的含义。换到第二份算筹表时也重新核对图例，避免沿用上一张表的约定。"
+  },
+  {
+    "prerequisite": "math.find-the-first-bounce-below-a-threshold-with-a-fixed-retained-fraction",
+    "unlocks": "math.follow-signed-calculation-loop-until-strict-cutoff",
+    "strength": "helpful",
+    "reason": "像逐次检查反弹高度那样，把每轮的输出写在表中，指出首次严格超过或低于界限的位置。"
+  },
+  {
+    "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+    "unlocks": "math.follow-signed-calculation-loop-until-strict-cutoff",
+    "strength": "helpful",
+    "reason": "把“满足则输出，否则继续”写成两条分支。沿返回箭头复述一次，指出新输入来自哪一格。"
+  },
+  {
+    "prerequisite": "math.bnu-six-upper-meal-total",
+    "unlocks": "math.aggregate-meal-log-by-category-and-measured-portion",
+    "strength": "helpful",
+    "reason": "用同一份食物的实际质量核对分项，检查合并各餐时有没有漏项或重算。"
+  },
+  {
+    "prerequisite": "chinese.match-caption-table-and-scope",
+    "unlocks": "math.aggregate-meal-log-by-category-and-measured-portion",
+    "strength": "helpful",
+    "reason": "根据表头和表注找到单位和每份大小，再把一条汇总记录追溯到原表的餐次。"
+  },
+  {
+    "prerequisite": "math.person-vehicle-bill",
+    "unlocks": "math.select-least-cost-transport-under-time-limit",
+    "strength": "helpful",
+    "reason": "把每人收费和每车收费分开，按全组人数和车辆容量核对各个可行方案的总价。"
+  },
+  {
+    "prerequisite": "english.beijing-six-lower-distinguish-journey-time-from-stay-length",
+    "unlocks": "math.select-least-cost-transport-under-time-limit",
+    "strength": "helpful",
+    "reason": "从英文行程中先标出路上用时，避免把游览时长也算进单程交通时间。"
+  },
+  {
+    "prerequisite": "math.select-least-cost-transport-under-time-limit",
+    "unlocks": "math.test-itinerary-deadline-and-spending-per-person",
+    "strength": "helpful",
+    "reason": "先确定返程可用的时间和每种方式的花费，再加上已发生的个人费用，判断全天计划能否执行。"
+  },
+  {
+    "prerequisite": "english.spending-plan-protect-needed-cost-and-reserve",
+    "unlocks": "math.test-itinerary-deadline-and-spending-per-person",
+    "strength": "helpful",
+    "reason": "把英文预算表中已花和还需支付的金额分栏记录，给返程留足经费后再选择行程。"
+  },
+  {
+    "prerequisite": "math.mixed-operations-priority-and-parentheses",
+    "unlocks": "math.enclose-signed-tail-for-subtraction",
+    "strength": "helpful",
+    "reason": "先在正数算式里比较连续减两项和减去两项之和，再逐项检查前面带减号的括号。"
+  },
+  {
+    "prerequisite": "chinese.compare-list-delimiters-with-clause-boundaries",
+    "unlocks": "math.enclose-signed-tail-for-subtraction",
+    "strength": "helpful",
+    "reason": "像标出一句话中并列成分的范围一样圈出减号后作为整体的部分，先说清减去的是哪几项。"
+  },
+  {
+    "prerequisite": "math.identify-square-product-duplicate",
+    "unlocks": "math.exponent-base-parentheses",
+    "strength": "helpful",
+    "reason": "把平方写成两个相同因数相乘，逐个圈定因数，辨认负号是否随底数重复出现。"
+  },
+  {
+    "prerequisite": "chinese.verify-a-sign-correction-before-sharing-it",
+    "unlocks": "math.exponent-base-parentheses",
+    "strength": "helpful",
+    "reason": "在修订标点时先核对前后语义。给算式补括号也要读出改动前后的底数，核对是否改变原意。"
+  },
+  {
+    "prerequisite": "english.follow-an-english-craft-card-and-check-operation-order",
+    "unlocks": "math.bnu-seven-upper-priority",
+    "strength": "helpful",
+    "reason": "用 first、next、finally 逐步复述算式的计算顺序，先说明括号范围再写每一步的结果。"
+  },
+  {
+    "prerequisite": "math.pep6a-sign-income",
+    "unlocks": "math.bnu-seven-upper-net",
+    "strength": "helpful",
+    "reason": "先标明增加的钱与花掉的钱各记什么符号，再把净变化加到起始金额上。"
+  },
+  {
+    "prerequisite": "math.choose-a-product-pair-and-regroup-without-losing-a-factor",
+    "unlocks": "math.positive-integer-power-repeated-factor-vs-count",
+    "strength": "helpful",
+    "reason": "给连乘式里的每个因数编号，再读指数所表示的个数，检查缩写时是否漏了相同的因数。"
+  },
+  {
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.positive-integer-power-repeated-factor-vs-count",
+    "strength": "helpful",
+    "reason": "在口头解释中说清两个数字各指什么，哪一个是重复相乘的数，哪一个是因数的个数。"
+  },
+  {
+    "prerequisite": "math.negative-quantity-baseline-and-sign-convention",
+    "unlocks": "math.distinguish-a-sequence-of-changes-from-its-final-value",
+    "strength": "helpful",
+    "reason": "逐日说明水位是与前一天比较还是与固定刻度比较，再把各日的变化相加。"
+  },
+  {
+    "prerequisite": "english.allowance-ledger-distinguish-balance-from-flow",
+    "unlocks": "math.distinguish-a-sequence-of-changes-from-its-final-value",
+    "strength": "helpful",
+    "reason": "把英文账本中的收支与余额分别对照水位变化和水位读数，解释为什么还需要知道第一天的起始读数。"
+  },
+  {
+    "prerequisite": "math.pep6a-sign-income",
+    "unlocks": "math.signed-subtraction-add-opposite-of-subtrahend",
+    "strength": "helpful",
+    "reason": "通过撤销一笔已标为负的费用，说明为什么减去一笔支出会使余额增加。"
+  },
+  {
+    "prerequisite": "chinese.compare-translations-on-meaning-and-expression",
+    "unlocks": "math.signed-subtraction-add-opposite-of-subtrahend",
+    "strength": "helpful",
+    "reason": "把材料中关于从零减去负数的说法改写成今天的算式，再代入数值核对改写前后的意思是否一致。"
+  },
+  {
+    "prerequisite": "math.category-switch-criterion-same-set",
+    "unlocks": "math.bnu-seven-upper-rings",
+    "strength": "helpful",
+    "reason": "对同一列数先按是否为整数分类，再按是否为负分类。对照两次分类，找出同时属于两组的数。"
+  },
+  {
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.compare-estimates-from-consistent-units-and-windows",
+    "strength": "helpful",
+    "reason": "汇报用量时把每天或每周与克数一起说清楚，先核对观察时长再判断两份记录是否相符。"
+  },
+  {
+    "prerequisite": "chinese.antonym-in-context",
+    "unlocks": "math.sh54-6a-opposite-span",
+    "strength": "helpful",
+    "reason": "先说清语境中一对相反状态，再用数轴上的相反方向和到零点的相同距离检查原数。"
+  },
+  {
+    "prerequisite": "chinese.compare-before-and-after-scenes-using-matching-observations",
+    "unlocks": "math.bnu-seven-upper-growth",
+    "strength": "helpful",
+    "reason": "前后两幅都按颜色和位置描述灯点，给保持不变的部分画圈。写第n幅总数时，这部分只计一次。"
+  },
+  {
+    "prerequisite": "chinese.spoken-summary-retain-terms",
+    "unlocks": "math.verbal-to-algebra-comparison-order-and-grouping",
+    "strength": "helpful",
+    "reason": "同桌复述“取两数之和的一半”，听者圈出“和”与“一半”。把要平分的整段数量括起来，再检查复述有没有改变运算对象。"
+  },
+  {
+    "prerequisite": "math.split-or-complete-a-composite-rectangular-region-to-account-for-all-its-area",
+    "unlocks": "math.bnu-seven-upper-surround",
+    "strength": "helpful",
+    "reason": "先把挖去的纸片放回原位，写出补齐后的面积。再扣掉整块窗口面积，检查四角有没有被重复计算。"
+  },
+  {
+    "prerequisite": "english.beijing-six-lower-separate-the-shape-of-a-lost-item-from-its-picture",
+    "unlocks": "math.bnu-seven-upper-surround",
+    "strength": "helpful",
+    "reason": "用英语分别说出卡片外形和中央窗口的形状，给两处轮廓标上各自的边长。写面积差时，里外两组尺寸各用一次。"
+  },
+  {
+    "prerequisite": "math.audit-number-box",
+    "unlocks": "math.bnu-seven-upper-feed",
+    "strength": "helpful",
+    "reason": "对照输入和中间结果，先检查减去的数是否固定，再查中间结果到输出的那一步，定位从哪一列开始算错。"
+  },
+  {
+    "prerequisite": "chinese.write-reproducible-instructions-with-checkable-results",
+    "unlocks": "math.bnu-seven-upper-feed",
+    "strength": "helpful",
+    "reason": "给数字机写两步操作说明，每步都留一个可核对的结果。让同桌照做，用中间数检查是否颠倒了顺序。"
+  },
+  {
+    "prerequisite": "english.shanghai6-below-zero-temperature",
+    "unlocks": "math.evaluate-algebraic-expression-with-signed-input",
+    "strength": "helpful",
+    "reason": "把 three degrees below zero 记成−3，再把这个读数填入含平方的式子。用括号圈住整个读数，检查负号是否一起代入。"
+  },
+  {
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.formula-assign-values-and-check-units",
+    "strength": "helpful",
+    "reason": "先口述方孔的边长、孔数和纸板面积，逐项配上单位。把毫米换成厘米再求平方，最后核对结果说的是哪块面积。"
+  },
+  {
+    "prerequisite": "english.she54-six-lower-distinct-pronoun-repair",
+    "unlocks": "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence",
+    "strength": "helpful",
+    "reason": "读英文小故事时用箭头把代词连回同一人物。再把式子中两处s都连到展板边长，尺寸改变时沿箭头逐处更新。"
+  },
+  {
+    "prerequisite": "math.pep5a-implicit-product",
+    "unlocks": "math.monomial-read-coefficient-and-total-degree",
+    "strength": "helpful",
+    "reason": "先把a还原成1×a，再把−a还原成（−1）×a。读出乘号前带符号的数，检查省写后系数有没有漏掉。"
+  },
+  {
+    "prerequisite": "english.jieli5a-jobs-infer-the-full-job-question-behind-what-about-your-mother",
+    "unlocks": "math.monomial-read-coefficient-and-total-degree",
+    "strength": "helpful",
+    "reason": "从上一问补全 What about …? 省略的成分，再练习给字母项补回省写的数字因数。把−x读成负一乘x，核对符号。"
+  },
+  {
+    "prerequisite": "math.sh54-2b-convert-pieces-to-packs-before-combining",
+    "unlocks": "math.stock-change-by-package-size",
+    "strength": "helpful",
+    "reason": "用整包栏和散张栏记录进出，整包数乘每包张数后再加散张。每包张数未知时保留字母，避免把包数与张数直接相加。"
+  },
+  {
+    "prerequisite": "math.multiplication-distribution",
+    "unlocks": "math.combine-like-terms-same-variables-and-exponents",
+    "strength": "helpful",
+    "reason": "把3份同价商品与1份同价商品的费用写成3x＋1x。用分配律合成（3＋1）x，说明为什么只加系数。"
+  },
+  {
+    "prerequisite": "english.jieli6a-convert-short-replies-into-a-room-inventory",
+    "unlocks": "math.combine-like-terms-same-variables-and-exponents",
+    "strength": "helpful",
+    "reason": "读两间教室的英文物品清单，按物品名合计数量。用x、y分别表示两种物品的单价，再按物品种类合计费用，避免合并不同字母的项。"
+  },
+  {
+    "prerequisite": "math.category-switch-criterion-same-set",
+    "unlocks": "math.bnu-seven-upper-terms",
+    "strength": "helpful",
+    "reason": "把项卡先按正负、再按所含字母分组，对比两次的结果。找一次式中的同类项时按字母分组，常数另放一组。"
+  },
+  {
+    "prerequisite": "math.combine-successive-subtractions-by-tracking-the-removed-total",
+    "unlocks": "math.bnu-seven-upper-minus",
+    "strength": "helpful",
+    "reason": "用一笔支出分两次扣款说明减去一个和要逐项减。再把第二笔改成退款，解释减去差时为何要加回后一项。"
+  },
+  {
+    "prerequisite": "math.bnu-five-upper-pans-strip",
+    "unlocks": "math.bnu-seven-upper-restore",
+    "strength": "helpful",
+    "reason": "从两盘中各拿走同样重的砝码，比较两盘质量差。再把两张打印单上相同的装订费划去，检查费用差是否改变。"
+  },
+  {
+    "prerequisite": "english.beijing-five-lower-tell-money-off-from-the-new-price-at-checkout",
+    "unlocks": "math.bnu-seven-upper-restore",
+    "strength": "helpful",
+    "reason": "在英文价签上标出原价、减免额和实付额。让两份订单享受相同的立减优惠，比较付款差时说明哪两项恰好抵消。"
+  },
+  {
+    "prerequisite": "math.pep6b-regroup-product",
+    "unlocks": "math.brackets-negative-factor",
+    "strength": "helpful",
+    "reason": "回看怎样把一个数与和的积拆成两个乘积。再让括号前的数带上负号，逐项标出乘积的符号后合写。"
+  },
+  {
+    "prerequisite": "english.jieli5b-combined-always-and-every-in-a-complete-checklist",
+    "unlocks": "math.brackets-negative-factor",
+    "strength": "helpful",
+    "reason": "读 Take two from every box，逐箱核对是否都取走两件。再把括号里的项逐一勾选，检查负因数有没有漏乘第二项。"
+  },
+  {
+    "prerequisite": "chinese.organize-a-landscape-paragraph-around-one-viewing-route",
+    "unlocks": "math.bnu-seven-upper-inner",
+    "strength": "helpful",
+    "reason": "从画板左上角出发，顺时针口述沿外沿走一圈的路线。按叙述顺序写出各段长度，排除不经过的内部接缝。"
+  },
+  {
+    "prerequisite": "english.pep5b11-ordinal-p44",
+    "unlocks": "math.number-pattern-consecutive-and-parity-symbols",
+    "strength": "helpful",
+    "reason": "区分 four 和 fourth，给四个连续奇数标上位置。以第二个数为基准，数清走到第四个跨了几步，再按每步相差2列式。"
+  },
+  {
+    "prerequisite": "chinese.separate-an-observation-from-what-it-cannot-yet-establish",
+    "unlocks": "math.prove-the-digit-sum-test-by-removing-place-value-groups",
+    "strength": "helpful",
+    "reason": "先写出用几个三位数检验得到的发现，再问哪些数还没检验。把原数与数字和的差按位展开，补上适用于任意三位数的理由。"
+  },
+  {
+    "prerequisite": "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence",
+    "unlocks": "math.determine-which-inputs-remain-after-terms-cancel-in-a-polynomial",
+    "strength": "helpful",
+    "reason": "给同一字母的每一处代入相同的数，核对一正一负两项的和。再保留字母看抵消后的式子，判断还需要哪些数值。"
+  },
+  {
+    "prerequisite": "english.beijing-six-lower-leave-an-age-unknown-when-only-class-is-given",
+    "unlocks": "math.determine-which-inputs-remain-after-terms-cancel-in-a-polynomial",
+    "strength": "helpful",
+    "reason": "读英文自述，指出班级信息能否确定年龄。再看缺少字母数值的算式，先化简再说明还缺哪一项必要信息，避免猜数。"
+  },
+  {
+    "prerequisite": "math.uniform-speed-distance-time-roles",
+    "unlocks": "math.separate-still-water-and-current-contributions-for-two-equal-travel-times",
+    "strength": "helpful",
+    "reason": "先按水流方向写出顺水与逆水的实际速度，再把分钟换成小时。两段都用速度乘时间，最后按问题求和或求差。"
+  },
+  {
+    "prerequisite": "english.beijing-six-lower-compare-speeds-in-the-right-direction",
+    "unlocks": "math.separate-still-water-and-current-contributions-for-two-equal-travel-times",
+    "strength": "helpful",
+    "reason": "用 faster than 说清顺水与逆水哪种更快。把较快的速度写在减号前，再乘相同的行驶时间，解释多走的路程。"
+  },
+  {
+    "prerequisite": "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence",
+    "unlocks": "math.equation-meaning-and-verification-by-substitution",
+    "strength": "helpful",
+    "reason": "把等号两边出现的同一字母都换成候选数，负数代入时加括号。分别求出两边的值才能判断它是不是解。"
+  },
+  {
+    "prerequisite": "chinese.sequence-a-scientific-discovery-by-claim-and-check",
+    "unlocks": "math.equation-meaning-and-verification-by-substitution",
+    "strength": "helpful",
+    "reason": "按“提出猜想、动手验证、写出结论”整理蜡烛问题。猜测某一时刻等长后，还要写出那一刻两支蜡烛的长度作证。"
+  },
+  {
+    "prerequisite": "chinese.compare-before-and-after-scenes-using-matching-observations",
+    "unlocks": "math.bnu-seven-upper-balance",
+    "strength": "helpful",
+    "reason": "按同一观察项目记录前后变化。把天平的左盘、右盘各列一栏，分别记下取走和放回的质量，再比较净变化。"
+  },
+  {
+    "prerequisite": "english.ask-the-price-of-one-item-or-a-group",
+    "unlocks": "math.bnu-seven-upper-divideboth",
+    "strength": "helpful",
+    "reason": "先辨清 How much are these bags? 问的是这几袋的总价，How much is one bag? 问的是单价。同价时把总价和袋数一起除以袋数，就还原到一袋。"
+  },
+  {
+    "prerequisite": "chinese.screen-candidates-by-required-conditions-without-treating-a-pass-as-proof",
+    "unlocks": "math.linear-equation-one-variable-first-degree-after-simplify",
+    "strength": "helpful",
+    "reason": "把定义拆成检查单。只有一个未知数还不能定论，再核对化简后是否留下非零的一次项、是否还含更高次项。"
+  },
+  {
+    "prerequisite": "chinese.write-reproducible-instructions-with-checkable-results",
+    "unlocks": "math.linear-balance",
+    "strength": "helpful",
+    "reason": "把运算装置写成别人能照做的步骤。倒过来写出还原输入数的操作，再请同伴按正向步骤检查能否得到原输出。"
+  },
+  {
+    "prerequisite": "math.equal-operation-on-both-sides-one-step",
+    "unlocks": "math.bnu-seven-upper-transpose",
+    "strength": "helpful",
+    "reason": "移项前先在等号两边写出同一个加减操作。一边恰好抵消，另一边保留新添的项，就能看清符号为什么改变。"
+  },
+  {
+    "prerequisite": "chinese.read-and-follow-a-kept-order-in-a-spoken-task",
+    "unlocks": "math.bnu-seven-upper-transpose",
+    "strength": "helpful",
+    "reason": "请同伴按口令依次做“两边同时减去未知项、两边同时减去常数”。每步读回等式，核对只执行了当前指令。"
+  },
+  {
+    "prerequisite": "math.multiplication-distribution",
+    "unlocks": "math.bnu-seven-upper-collect",
+    "strength": "helpful",
+    "reason": "先把 9 份与 4 份的差写成 (9−4) 份，再把每份换成 x。反用分配律就能合并移到同一边的同类项。"
+  },
+  {
+    "prerequisite": "math.pep6b-regroup-product",
+    "unlocks": "math.bnu-seven-upper-expand",
+    "strength": "helpful",
+    "reason": "把负系数暂时当成一个完整的乘数，按分配律画出它乘向括号内各项的箭头，再逐项确定正负号。"
+  },
+  {
+    "prerequisite": "english.jieli5b-combined-always-and-every-in-a-complete-checklist",
+    "unlocks": "math.bnu-seven-upper-expand",
+    "strength": "helpful",
+    "reason": "读 every box 时逐盒打勾，确认没有漏掉任何一个。说明 −3(x−2) 的展开时，用同一张检查单核对 x 和 −2 是否都乘过 −3。"
+  },
+  {
+    "prerequisite": "math.parentheses-fraction-sign",
+    "unlocks": "math.bnu-seven-upper-minus",
+    "strength": "helpful",
+    "reason": "把“先减后加”写成减去一个差，再反向展开检查。减去整个 x−6 时，第二项的负号也要随括号前的减号改变。"
+  },
+  {
+    "prerequisite": "english.make-an-english-shopping-plan-that-fits-needs-and-budget",
+    "unlocks": "math.clear-constant-denominators-multiply-every-equation-term",
+    "strength": "helpful",
+    "reason": "给一人份的英文采购单逐行标数量。按十二人份放大时，整件、半份等都要乘十二。对照这个清单检查去分母时是否漏乘某一项。"
+  },
+  {
+    "prerequisite": "math.division-scale-both-integers-invariant",
+    "unlocks": "math.normalize-decimal-denominators-locally",
+    "strength": "helpful",
+    "reason": "把分数看成除法，先给被除数和除数都乘 10，再确认商不变。由此解释改写一个小数分母时，方程其余项为什么不必跟着放大。"
+  },
+  {
+    "prerequisite": "english.read-currency-labels-with-unit-and-country",
+    "unlocks": "math.normalize-decimal-denominators-locally",
+    "strength": "helpful",
+    "reason": "读价格标签先核对货币单位。比如把 1.2 元与 0.4 元都换成角，两个数同步放大，倍数仍是 3。由此检查分子分母是否同倍改写。"
+  },
+  {
+    "prerequisite": "math.pep4b-flow",
+    "unlocks": "math.bnu-seven-upper-numerator",
+    "strength": "helpful",
+    "reason": "先画出“算出两项的和或差，再除以一个数”这条计算支路。去掉除法后，原来作为输入的整个分子仍应放在一起。"
+  },
+  {
+    "prerequisite": "english.read-meaning-groups-to-link-time-place-and-action",
+    "unlocks": "math.bnu-seven-upper-numerator",
+    "strength": "helpful",
+    "reason": "按意群读 “twice the sum of x and four”，先把 the sum of x and four 圈成一个整体。写成 2(x＋4)，检查去分母时 4 有没有随 x 一起乘 2。"
+  },
+  {
+    "prerequisite": "math.bnu-five-upper-common-compare",
+    "unlocks": "math.bnu-seven-upper-clear",
+    "strength": "helpful",
+    "reason": "先分别列两个分母的倍数，选出最小的共同倍数。把它写在等式的每一项前，连没有分母的整数也核对一次。"
+  },
+  {
+    "prerequisite": "chinese.tell-missing-incomplete-and-incorrect-records-apart",
+    "unlocks": "math.bnu-seven-upper-clear",
+    "strength": "helpful",
+    "reason": "把解题草稿和原方程逐项对照，分别标出漏写的项、写出但没有乘的整数项、乘错的项，再只改需要改的地方。"
+  },
+  {
+    "prerequisite": "chinese.follow-changing-reference-in-a-chain-of-comparisons",
+    "unlocks": "math.fraction-known-part-recover-referent-whole",
+    "strength": "helpful",
+    "reason": "重读“比原来每小时多装订原来的六分之一”，把两个“原来”都指向改进前的装订量，就能确定已知的新数量占原来的几分之几。"
+  },
+  {
+    "prerequisite": "math.combine-unit-task-rates-by-shared-time",
+    "unlocks": "math.bnu-seven-upper-teamwork",
+    "strength": "helpful",
+    "reason": "先把每个人单独完成的时长换成一小时内完成的份额。只有两人同时工作的时段才把两份效率相加。"
+  },
+  {
+    "prerequisite": "english.listen-to-revised-quantity-and-total-in-an-english-purchase",
+    "unlocks": "math.equation-solution-feasibility-units-and-discrete-count",
+    "strength": "helpful",
+    "reason": "从购物对话中分栏记录实际件数、合计与付出的钱，改口后保留最终数字。用付出的钱减找零核对合计，再看算得的本数能否整买。"
+  },
+  {
+    "prerequisite": "english.map-scale-label-versus-unscaled-picture-in-english",
+    "unlocks": "math.bnu-seven-upper-perimeters",
+    "strength": "helpful",
+    "reason": "看示意图时先找是否标有 not to scale。比较同一根绳子的两种围法时，依据标出的总长和边长关系算面积，不凭图上的宽窄判断。"
+  },
+  {
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.equation-word-model-choose-unknown-and-translate-equality",
+    "strength": "helpful",
+    "reason": "把“全长的五分之二”和“多 18 米”分别标出参照对象与单位。这样既能看出分数乘哪个总量，也知道哪一段要再加 18 米。"
+  },
+  {
+    "prerequisite": "english.beijing-five-upper-put-the-late-mentioned-start-first",
+    "unlocks": "math.linear-model-meeting-and-catching-up-same-clock",
+    "strength": "helpful",
+    "reason": "先把行程说明里补说的先行时间放回时间轴。以后出发者起步为共同计时起点，分开列出甲先走的路程和两人随后合走的路程。"
+  },
+  {
+    "prerequisite": "math.delayed-start-gap",
+    "unlocks": "math.bnu-seven-upper-catch",
+    "strength": "helpful",
+    "reason": "分两段画出慢者先走的距离和后来每分钟缩短的距离。追上时剩余间隔为零，正好能用速度差反求追及时间。"
+  },
+  {
+    "prerequisite": "english.read-a-parallel-daily-schedule-by-person-and-period",
+    "unlocks": "math.bnu-seven-upper-catch",
+    "strength": "helpful",
+    "reason": "按人物分两行，分别标上出发和追上的时刻。两人终点时刻相同，较早出发的人用时更长，先行时间正是两行用时之差。"
+  },
+  {
+    "prerequisite": "math.bnu-five-lower-loop-meet",
+    "unlocks": "math.bnu-seven-upper-circuit",
+    "strength": "helpful",
+    "reason": "先画出反向出发到第一次相遇时两段合成的一圈，再把方向改为相同，比较快者何时比慢者多走整整一圈。"
+  },
+  {
+    "prerequisite": "english.community-directions-cross-past-across-and-along",
+    "unlocks": "math.bnu-seven-upper-circuit",
+    "strength": "helpful",
+    "reason": "把 along the track 画成沿跑道的箭头，避免画成横穿场地的捷径。再看两支箭头是同向还是反向，决定用速度差还是速度和。"
+  },
+  {
+    "prerequisite": "math.price-per-same-weight",
+    "unlocks": "math.bnu-seven-upper-twoextras",
+    "strength": "helpful",
+    "reason": "先复习相同数量下总价差等于每份差乘份数。合购时每人多交的钱乘人数，正好等于两次结余之差，可以倒求人数。"
+  },
+  {
+    "prerequisite": "math.undo-equal-scaling",
+    "unlocks": "math.multiplication-by-zero-erases-equation",
+    "strength": "helpful",
+    "reason": "比较两边同乘 0 和同乘 2 的结果，分别尝试除回去。由此区分等式仍成立和原方程的解没有改变这两件事。"
+  },
+  {
+    "prerequisite": "chinese.a-claim-with-its-limits",
+    "unlocks": "math.multiplication-by-zero-erases-equation",
+    "strength": "helpful",
+    "reason": "概括等式性质时把“除数不为零”一起保留。再用两边同乘零的例子说明，如果删掉限制，哪一步反向推理会失效。"
+  },
+  {
+    "prerequisite": "chinese.write-an-invention-idea-through-a-need-and-labeled-parts",
+    "unlocks": "math.bnu-seven-upper-averagebase",
+    "strength": "helpful",
+    "reason": "给梯形展板的制作说明配一张标注图，写清两条平行边和高，再把“下底比上底长”的差标在对应位置，避免把高算进两底之和。"
+  },
+  {
+    "prerequisite": "math.formula-assign-values-and-check-units",
+    "unlocks": "math.bnu-seven-upper-root",
+    "strength": "helpful",
+    "reason": "代入前标明每个字母代表的量。两个方程同解时，把第一个方程求出的值代入第二个方程的同一字母，留下待求的另一个量。"
+  },
+  {
+    "prerequisite": "chinese.choose-medium-for-observation-evidence",
+    "unlocks": "math.abstract-point-straight-line-plane-from-measured-object",
+    "strength": "helpful",
+    "reason": "复习观察记录的图文选择，先说清只记落点还是要呈现移动过程。前者用一个点即可，后者要画出笔尖走过的轨迹。"
+  },
+  {
+    "prerequisite": "math.bnu-two-upper-stick-check",
+    "unlocks": "math.bnu-seven-upper-comparelines",
+    "strength": "helpful",
+    "reason": "让两根纸条先沿同一方向摆放，再把左端推到同一条起点线上。用右端的先后检验线段叠合后的长短判断。"
+  },
+  {
+    "prerequisite": "english.energy-use-record-compare-like-for-like",
+    "unlocks": "math.bnu-seven-upper-comparelines",
+    "strength": "helpful",
+    "reason": "在英文用能记录中先统一比较条件，再迁移到比长度。两支杆起点不同，必须把起点对齐后才可直接比较右端位置。"
+  },
+  {
+    "prerequisite": "chinese.storm-words",
+    "unlocks": "math.test-visual-length-illusions-by-endpoint-readings",
+    "strength": "helpful",
+    "reason": "把“看起来更长”和“量得更长”分栏写下，仿照用实测资料核对想象的读法，以端点刻度差检验视觉判断。"
+  },
+  {
+    "prerequisite": "english.pep-four-upper-original-overlap",
+    "unlocks": "math.bnu-seven-upper-segment",
+    "strength": "helpful",
+    "reason": "画两个交叠圈，把两位朋友共有的英文爱好放在中间。再把两段覆盖范围各涂一种颜色，找出相加时会多算一次的部分。"
+  },
+  {
+    "prerequisite": "math.measure-a-length-by-counting-whole-intervals-between-nonzero-ruler-marks",
+    "unlocks": "math.midpoint-both-between-and-equal-segments",
+    "strength": "helpful",
+    "reason": "用非零刻度尺先求两端读数差，取差的一半后加回起点读数，再核对这个位置到两端的距离。"
+  },
+  {
+    "prerequisite": "chinese.spoken-summary-retain-terms",
+    "unlocks": "math.midpoint-both-between-and-equal-segments",
+    "strength": "helpful",
+    "reason": "转述中点的条件时，必须保留“在线段上”和“到两端等距”。让同伴指出省去其中一项后还可能误选哪些点。"
+  },
+  {
+    "prerequisite": "math.replace-two-successive-equal-partitions-with-one-combined-group-count",
+    "unlocks": "math.trace-two-nested-midpoints-back-to-the-original-length-and-reference",
+    "strength": "helpful",
+    "reason": "用连续两次等分的分组图表示先平分全程、再平分其中一段。标清第二次平分的范围，反推整段含多少个小段。"
+  },
+  {
+    "prerequisite": "chinese.follow-changing-reference-in-a-chain-of-comparisons",
+    "unlocks": "math.trace-two-nested-midpoints-back-to-the-original-length-and-reference",
+    "strength": "helpful",
+    "reason": "在连续比较的句子中逐次圈出参照对象。照此读“取AB的中点，再取AM的中点”，就能看清第二次所指的整段已经改变。"
+  },
+  {
+    "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+    "unlocks": "math.segment-length-addition-difference-requires-point-order",
+    "strength": "helpful",
+    "reason": "复习方位说明时先说出参照点。以B为参照，把“同在一侧”和“分居两侧”分别画出来，再决定两段长度相加还是相减。"
+  },
+  {
+    "prerequisite": "english.beijing-four-lower-separate-the-way-to-turn-from-the-side-of-the-shop",
+    "unlocks": "math.angle-sort-by-quarter-half-turn",
+    "strength": "helpful",
+    "reason": "用英文路线中的转弯动作和到达后的位置练习区分过程与结果，再让指针转一周，说明回到原方向时实际累积的转角。"
+  },
+  {
+    "prerequisite": "english.jieli4-time-preserve-the-minute-place-when-reading-a-digital-clock-in-english",
+    "unlocks": "math.angle-degrees-minutes-seconds-sixty-conversion",
+    "strength": "helpful",
+    "reason": "读英语数字钟时保留分钟位，借此检查角度记录中的空位。将20°0′5″逐位读出，解释中间写0为何不会把角秒误作角分。"
+  },
+  {
+    "prerequisite": "math.find-a-right-acute-or-obtuse-angle-by-overlaying-a-reference-corner",
+    "unlocks": "math.bnu-seven-upper-overlap",
+    "strength": "helpful",
+    "reason": "沿用比较一个角与直角的叠放方法，让两个角顶点、起边重合，再把开口放到同一侧，从另一边的位置判断大小。"
+  },
+  {
+    "prerequisite": "chinese.write-reproducible-instructions-with-checkable-results",
+    "unlocks": "math.bnu-seven-upper-overlap",
+    "strength": "helpful",
+    "reason": "让同伴照一段操作说明叠放两张纸角。若开口落在起边两侧，就补上翻折步骤，并用边的位置检查是否已能直接比较。"
+  },
+  {
+    "prerequisite": "chinese.read-and-follow-a-kept-order-in-a-spoken-task",
+    "unlocks": "math.draw-angle-set-square-compound-part",
+    "strength": "helpful",
+    "reason": "先听全“顶点重合，再把两个角放到公共边两侧”两步要求，依次摆好三角尺。改变第二步，观察相加的角何时变成相减。"
+  },
+  {
+    "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+    "unlocks": "math.draw-angle-mark-terminal-ray",
+    "strength": "helpful",
+    "reason": "把作角流程写成带条件的步骤。起边朝左就从左端的零读起，朝右则从右端的零读起，最后沿标记点画出终边。"
+  },
+  {
+    "prerequisite": "math.fraction-unit",
+    "unlocks": "math.bnu-seven-upper-bisection",
+    "strength": "helpful",
+    "reason": "用一张纸条表示整体，把二分之一落实到两份相等。换成纸角后再看平分的是角的大小，不能用两边画出的长度作判断。"
+  },
+  {
+    "prerequisite": "chinese.test-which-feature-a-reading-analogy-actually-illustrates",
+    "unlocks": "math.bnu-seven-upper-bisection",
+    "strength": "helpful",
+    "reason": "先说清类比双方共享的特点，再类比线段的中点和角的平分线。共同点是把整体平分，检验对象分别是长度和角度。"
+  },
+  {
+    "prerequisite": "math.bnu-four-upper-angle-repeat",
+    "unlocks": "math.angle-bisector-both-interior-and-two-equal-angles",
+    "strength": "helpful",
+    "reason": "用同一个小角作单位，从内部射线向两侧分别量。两边恰好能放下同样多个单位角时，可据此核对平分结果。"
+  },
+  {
+    "prerequisite": "chinese.retell-a-scientific-change-with-its-evidence-and-qualifiers",
+    "unlocks": "math.angle-bisector-both-interior-and-two-equal-angles",
+    "strength": "helpful",
+    "reason": "复述角平分线的判断时保留条件和证据。先指出射线在角内，再给出两个小角相等的依据，避免仅凭图形看似对称下结论。"
+  },
+  {
+    "prerequisite": "chinese.write-a-book-sorting-label-with-a-checkable-count",
+    "unlocks": "math.list-distinct-angles-from-labelled-rays-that-share-one-vertex",
+    "strength": "helpful",
+    "reason": "借用图书分组贴签再核对数量的办法，给每条射线标好字母。按第一条边分组列出角名，划去边相同、顺序相反的重复项。"
+  },
+  {
+    "prerequisite": "chinese.spot-a-missing-condition-before-using-a-written-clue",
+    "unlocks": "math.complement-supplement-identify-by-total-not-position",
+    "strength": "helpful",
+    "reason": "核查摘抄时圈出遗漏的限定条件。把互余、互补的定义并排抄写，分别补齐“和为90°”与“和为180°”，再判断给出的角对。"
+  },
+  {
+    "prerequisite": "english.friend-profile-both-only-compare",
+    "unlocks": "math.equal-complements-and-supplements-by-shared-total",
+    "strength": "helpful",
+    "reason": "复习用 both 和 only 比较共同点与差异，分别标记两组角是否都以180°为总量、所减的角是否相等，再判断能否推得余下两角相等。"
+  },
+  {
+    "prerequisite": "math.read-a-ray-name-with-its-endpoint-first",
+    "unlocks": "math.bnu-seven-upper-vertex",
+    "strength": "helpful",
+    "reason": "先把射线名称的首字母圈出来。两条射线的起点相同时，就能据此找准角的顶点，并核对三字母角名的中间字母。"
+  },
+  {
+    "prerequisite": "chinese.check-scenic-description-against-a-supporting-map",
+    "unlocks": "math.bnu-seven-upper-vertex",
+    "strength": "helpful",
+    "reason": "按照读景物附图时逐个核对位置的方法，先找两根支杆的连接点，再沿各杆向外读字母，检查说明中的射线起点是否写反。"
+  },
+  {
+    "prerequisite": "math.time-units-minute-second-event-size",
+    "unlocks": "math.bnu-seven-upper-minutes",
+    "strength": "helpful",
+    "reason": "用时、分、秒的两级六十进制关系复习连续换算，再写出角度的1°＝60′、1′＝60″，把各项化为角秒后核对和差。"
+  },
+  {
+    "prerequisite": "english.starting-line-g2l-read-the-hour-and-minute-words-in-their-own-places",
+    "unlocks": "math.bnu-seven-upper-minutes",
+    "strength": "helpful",
+    "reason": "先把英文报时中的小时数与分钟数填入不同栏，再把角度记录排成度、分、秒三栏。加减时同一单位对齐，进位写入左邻栏。"
+  },
+  {
+    "prerequisite": "chinese.follow-a-character-through-specified-locations-on-a-story-map",
+    "unlocks": "math.distance-two-points-shortest-straight-segment",
+    "strength": "helpful",
+    "reason": "按故事路线图标出出发地、途经地和终点，再单独连接首尾两点。将角色走过的每段与直达线段对照，解释折返使路程增加多少。"
+  },
+  {
+    "prerequisite": "math.compare-without-resizing",
+    "unlocks": "math.bnu-seven-upper-midpoint",
+    "strength": "helpful",
+    "reason": "用圆规取候选点到一端的距离，开口不变，转向另一端核对。再检查候选点是否就在要平分的那条线段上。"
+  },
+  {
+    "prerequisite": "english.jieli5a-appendix-keep-the-reference-place-of-far-away-explicit",
+    "unlocks": "math.bnu-seven-upper-midpoint",
+    "strength": "helpful",
+    "reason": "复习使用 far away 时先指出相对哪个地点。把“候车亭距甲站”和“候车亭距乙站”分开标记，比较到指定两站的距离才能检验中点。"
+  },
+  {
+    "prerequisite": "math.bnu-two-lower-regroup-zero",
+    "unlocks": "math.degree-borrow-across-empty-minutes",
+    "strength": "helpful",
+    "reason": "回顾中间数位为零时连续退位的记录方法。改算角度差时，每借一级换60个低一级单位，把1°拆为59′60″后逐位相减。"
+  },
+  {
+    "prerequisite": "english.read-a-countdown-against-a-deadline",
+    "unlocks": "math.degree-borrow-across-empty-minutes",
+    "strength": "helpful",
+    "reason": "从英文时钟任务中计算距离整点还剩几分钟，重现借1小时换60分钟的过程。迁到整度角减法，再从60角分中借1角分换60角秒。"
+  }
+]
