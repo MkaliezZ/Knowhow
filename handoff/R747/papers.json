@@ -1,0 +1,97 @@
+[
+  {
+    "id": "V055",
+    "topic": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+    "kind": "index",
+    "doi": "10.1111/gcb.17408",
+    "questions": [
+      "geography.climate-warming-ecosystem-phenology-range-and-controls.r230-paper-basic",
+      "geography.climate-warming-ecosystem-phenology-range-and-controls.r230-paper-transfer"
+    ],
+    "reason": "Global Change Biology 30(7)，e17408，共14页。USGS 的 docAbstract 可核两种空间维度的高低两端覆盖率为8%，支持原基础题。原迁移题可作为抽样覆盖变更的独立课堂应用。新增样线和共同区间比较均由题设引入。刊方首页索引可定位摘要，未取得版面；配套数据不能代作印刷原页。",
+    "boundary": "刊方公开的 Data Availability 将下列四个 Figshare DOI 列为研究支持数据。作者分物种表有1319行，304行的纬度两端标记同为NA，不能用这张表的总行数当作摘要研究的全部物种数，也不依此重算8%。",
+    "sources": [
+      {
+        "url": "https://pubs.usgs.gov/pubs-services/publication/70256048",
+        "sha256": "389bac2f7237031b99866f78d375bc32d481a84a5138dcbc6af73c2fd5c32c0a",
+        "locator": "USGS 70256048 · title、doi、docAbstract、productDescription 和 links"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1111/gcb.17408",
+        "sha256": "828fab8e627f3f4a9e0bf0e27d7590fc04e7a7ff8ed0b9dc61c4a6a1294046f1",
+        "locator": "Crossref · message.article-number e17408"
+      },
+      {
+        "url": "https://api.openalex.org/works/https://doi.org/10.1111/gcb.17408",
+        "sha256": "da9782a8ea6ef6883a1e39ecfede2518445baecd10e2d8ed67bbb9912f9fb056",
+        "locator": "OpenAlex · locations 仅列刊方 DOI 与 PubMed，未列开放 PDF"
+      },
+      {
+        "url": "https://bgc.yale.edu/publications",
+        "sha256": "35b0af7464cb23de1dd4a506997b0c5a3b7a5f5ad30c15ffffb49e2cbd92b7e6",
+        "locator": "耶鲁大学 BGC · 2024 年条目只给 DOI"
+      },
+      {
+        "url": "https://api.figshare.com/v2/articles/23722038",
+        "sha256": "9a4997a4ebe62e4311701947e59117780bf3a0c4b943a5fdcb880499397c1ad3",
+        "locator": "Evan Parker · Species Results · description、files 与作者 ORCID 0000-0002-6282-0771"
+      },
+      {
+        "url": "https://ndownloader.figshare.com/files/41648157",
+        "sha256": "ab2e958bb4cd8e3f717024a7bc4a7da6d4b67d8fb96fdd49aa1d5315dd1d8862",
+        "locator": "results_table.csv · difference_min_elev、difference_max_elev、leading_cov_lat、trailing_cov_lat。行号32的纬度标记为Y、Y，两个海拔差异为0。"
+      },
+      {
+        "url": "https://api.figshare.com/v2/articles/22044812",
+        "sha256": "daa33b434e7a2e7fac58a9a37f9f995fcb3252b41f22046ed9cb108060992684",
+        "locator": "Evan Parker · Study Area Polygons · 研究区域多边形说明"
+      },
+      {
+        "url": "https://api.figshare.com/v2/articles/23692011",
+        "sha256": "115f2a11e4e7e85d4b360936d4b5b65649c4c0982132ce0cf3fa6a59b512bebb",
+        "locator": "Evan Parker · Deviation Test Results · 偏差检验说明"
+      },
+      {
+        "url": "https://api.figshare.com/v2/articles/26122111",
+        "sha256": "769526a15b202b83823d84fd5a0004b50fde88166294a536dfad399fa64cc0db",
+        "locator": "Evan Parker · Species Studied Geography · 研究范围的经纬度及海拔说明"
+      }
+    ],
+    "index": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.17408",
+    "data_dois": [
+      "10.6084/m9.figshare.23722038",
+      "10.6084/m9.figshare.22044812",
+      "10.6084/m9.figshare.23692011",
+      "10.6084/m9.figshare.26122111"
+    ]
+  },
+  {
+    "id": "V132",
+    "topic": "biology.ecology-functional-redundancy-and-compensation-limits",
+    "kind": "index",
+    "doi": "10.1002/ecy.1460",
+    "questions": [
+      "biology.ecology-functional-redundancy-and-compensation-limits.r234-functional-compensation-basic",
+      "biology.ecology-functional-redundancy-and-compensation-limits.r234-functional-compensation-transfer"
+    ],
+    "reason": "作者摘要比较两类优势功能群同时缺失和仍保留其中一类时的多个指标。原基础题可依此比较，迁移题将指标分别比较，二者均明确是课堂假设。不能把100、95、51或94、55写成论文实测值。Ecology 97(9) 的页段2293–2302为著录，未见可核印刷页。",
+    "boundary": "机构库著录为投稿版本，未提供可公开核对的出版版全文。",
+    "sources": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A27859077&resultType=core&format=json",
+        "sha256": "61a54f6ecc83d142917b69985dbb7e5dc9de4db112ea002c8ce6403968d01311",
+        "locator": "Europe PMC PMID 27859077 · abstractText、pageInfo、isOpenAccess、inPMC 和 fullTextUrlList"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1002/ecy.1460",
+        "sha256": "5225d6be0a18124225f54381f0a65bb662085d1d52bed59cbceff2081e19b7ab",
+        "locator": "Crossref · message.page、title 和 DOI"
+      },
+      {
+        "url": "https://api.openalex.org/works/https://doi.org/10.1002/ecy.1460",
+        "sha256": "c634acdd094a29bb3bea9da405bd1c1c44f27b8a72639d9489dec05fbcabcfa0",
+        "locator": "OpenAlex W2363321137 · locations 中 311030/43158 的 version 为 submittedVersion、is_published 为 false、pdf_url 为空"
+      }
+    ]
+  }
+]

@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支的 [R746 核查表](../R746/review.csv)保留 R740 的 227 个编号。R745 已配 9 组，本次新增 6 组，余 [212 处](../R746/remaining.json)。按[交接说明](../R746/README.md)检查原页题组、建议复习年级和服务重启续答。数学、英语主库未变。
+> 主分支先读 [R747 科学教材与课标对照](../R747/README.md)。31 组练习已有共同条款，原课标入口仍单列。核查 5 组教材补正、V162 的学段定位及 31 组重启续答。运行 `python -B handoff/R747/build.py` 和 `python -B tests/check_r747_sessions.py target/release/jenny-knowledge.exe`。
+>
+> [R746 核查表](../R746/review.csv)保留 R740 的 227 个编号。R745 已配 9 组，R746 新增 6 组，余 [212 处](../R746/remaining.json)。按[交接说明](../R746/README.md)检查原页题组、建议复习年级和服务重启续答。数学、英语主库未变。
 >
 > 当前正式版为 [R744](https://github.com/MkaliezZ/Knowhow/releases/tag/R744)。先读 [R744 交接说明](../R744/README.md)、[年级统计](../R744/grades.csv)与[校验结果](../R744/state.json)。正式包覆盖一至九年级数学和英语，其他学科在正式包中用于跨科复习。开发版另有分册练习，须区分教材年级、知识点主年级和课标学段。
 >

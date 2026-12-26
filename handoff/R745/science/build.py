@@ -53,6 +53,31 @@ def question(q):
 <p class="answer"><b>答案 {answer}</b>　{escape(q["feedback"])}</p></section>'''
 
 
+def restore_r745(topics, standards, selections):
+    """Undo only the verified R747 edits in memory when rebuilding this snapshot."""
+    changes = HERE.parents[1] / "R747"
+    old = {r["id"]: r for r in selections}
+    for edit in load(changes / "placements.json"):
+        row = old[edit["id"]]
+        original = row["edition"]
+        assert edit["topic"] == row["topic"] and edit["questions"] == original["diagnostic_questions"]
+        assert all(original[k] == v for k, v in edit["before"].items())
+        current = {**original, **edit["after"]}
+        books = topics[row["topic"]]["editions"]
+        assert books.count(current) == 1, edit["id"]
+        books[books.index(current)] = original
+    for edit in load(changes / "mappings.json"):
+        row = old[edit["id"]]
+        assert row["section"] is None and row["topic"] == edit["topic"]
+        assert row["edition"]["diagnostic_questions"] == edit["questions"]
+        clause, = [c for c in standards[edit["standard"]] if c["section"] == edit["section"]]
+        assert edit["topic"] in clause["topics"] and edit["add"]
+        for q in edit["add"]:
+            assert clause["questions"].count(q) == 1 and q in edit["questions"]
+            clause["questions"].remove(q)
+        assert edit["already"] == [q for q in edit["questions"] if q in clause["questions"]]
+
+
 def render():
     data = load(ROOT / "content/subjects/science.json")
     topics = {t["id"]: t for t in data["topics"]}
@@ -61,6 +86,7 @@ def render():
     original = {r["id"]: r for r in load(HERE.parent.parent / "R740/remaining.json")}
     selections = load(HERE / "alternates.json")
     assert [r["id"] for r in selections] == [f"V{i}" for i in range(147, 178)]
+    restore_r745(topics, standards, selections)
     rows, figures, missing, used = [], [], [], set()
     same_grade = 0
     for row in selections:

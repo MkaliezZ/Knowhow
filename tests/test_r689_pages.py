@@ -7,6 +7,7 @@ import runpy
 import unittest
 from zipfile import ZipFile
 
+from check_r689_sessions import V169, current_pages
 from export_page_batch import read, reviewed_pairs
 from export_core_practice import question_rows
 
@@ -32,8 +33,13 @@ class ReviewedPractice(unittest.TestCase):
             sheets = {folder: {r[0]: r for s in {p['subject'] for p in pages}
                                for r in VERIFY['rows'](z, f'{folder}/{s}')}
                       for folder in ('student', 'teacher')}
-            for (page, pair, row), actual in zip(reviewed_pairs(pages), guide, strict=True):
+            current = current_pages(pages)
+            for (page, pair, row), actual, old in zip(reviewed_pairs(current), guide, pages, strict=True):
                 key = page['topic']
+                if key == V169:
+                    # The lesson picker uses page 31. The published guide must retain page 30.
+                    self.assertEqual(row[8:12], [page['chapter'], 31, page['reference'], page['location']])
+                    row[8:12] = [old['chapter'], 30, old['reference'], old['observation']]
                 self.assertEqual(list(map(str, row)), actual, key)
                 for q in pair:
                     task, answer = question_rows(q, page['topic_grade'], page['title'], '', '')

@@ -1,0 +1,54 @@
+{
+  "id": "V188",
+  "title": "从观察月相到解释月光",
+  "topic": "science.moon-reflected-light",
+  "topic_grade": 5,
+  "grade": 5,
+  "use": "教师独立选练。二下记录月相，五上再解释为什么能看见月亮。保留 V188 二下的待核状态。",
+  "textbook_source": {
+    "name": "人教/鄂教版（2017课标）",
+    "volume": "五年级上册",
+    "unit": "第四单元 光",
+    "chapter": "单元回顾",
+    "cover": "人民教育出版社、湖北教育出版社。封面标2019年审核通过，PDF第2、3页扉页和版权页核对册别，未见具体印次。",
+    "printed": 56,
+    "pdf": 59,
+    "url": "https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=59",
+    "sha256": "76582b1405d11d0af5d49625bd35677cf24ed3cad51f09cb543a18e147a5d162",
+    "locator": "左下页脚56，概念图下方第一段。月球本身不发光，人能看见它是因为它反射太阳光。同段说明光进入眼睛才会看见物体。",
+    "boundary": "同册第12课第46页提出月球是不是光源，第13课第51页解释反射光入眼。第56页把两点连起来。白球和手电是题内模型，书上本页没有这组实验。"
+  },
+  "standard": "moe-science-2025",
+  "section": "第三学段 · 印刷第36页 · 物质的运动与相互作用：在反射光路及观察位置中指出哪些光线进入眼睛",
+  "outcome": "在反射光路及观察位置中指出哪些光线进入眼睛。",
+  "standard_source": {
+    "name": "义务教育科学课程标准日常修订版（2022年版2025年修订）",
+    "url": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119132056.webp",
+    "sha256": "d29022233bd8eb99e968ca1b1af7b78d3568e2c5ce44679b855794fa2d946e1f",
+    "printed": 36,
+    "locator": "第三学段（5—6年级）内容要求3.3④，光源的光或物体的反射光进入眼睛才可见。",
+    "boundary": "同页第二学段3.3⑩要求辨认月光来自反射。五年级进一步说明光从哪里来、经哪里进入眼睛。"
+  },
+  "questions": [
+    "science.moon-reflected-light.supplement-01",
+    "science.moon-reflected-light.q2"
+  ],
+  "registered": [
+    "science.moon-reflected-light.supplement-01"
+  ],
+  "registration_note": "两题均为主库普通题。基础题已登记在本条，迁移题作课堂类比，未在本条登记。该组合不计入五上教材已挂题或两题共同登记。",
+  "basic_reason": "选C。太阳发光，月面反射其中一部分光进入眼睛。白天看到月面也不能说明月球自己发光。",
+  "transfer_reason": "选B。先把手电、白球、观察者对应到太阳、月球和人眼。撤去唯一照明后，白球失去可反射的灯光，会变得难以看见。",
+  "activity": "请学生先说出太阳、月面、人眼的顺序，再用手电和白球的题设解释，关掉灯后光路在哪里中断。能同时指出发光者和反射者，并说明光要进入眼睛，才算解释完整。",
+  "grade_note": "二年级不要求推断月光路径。五年级用本册第56页讲反射光入眼，六下的月食和挡板题留给六下。",
+  "original": {
+    "name": "人教/鄂教版（2017课标）",
+    "volume": "二年级下册",
+    "grade": 2,
+    "printed": 23,
+    "pdf": 25,
+    "url": "https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=25",
+    "sha256": "3e189ad9bd45f031828c5429ca5c19dedd39ef9ff0cce6b9439073f2f339d40c",
+    "locator": "第二单元回顾，第23页将太阳发光发热与月相分列。第17—19页侧重记录、辨认月相，不能据此得出月光的来源。"
+  }
+}

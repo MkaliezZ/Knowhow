@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>科学 · 教材原页与配套课标 | Knowhow R747</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f5ef;color:#183935;font:16px/1.65 system-ui,sans-serif}
+main{width:min(1180px,94%);margin:2rem auto}
+h1,h2,h3,p{margin:.35rem 0}h1{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.25}
+h2{font-size:1.13rem;line-height:1.4}h3{font-size:1rem;color:#1a655a}
+a{color:#005d68;text-underline-offset:3px;text-decoration-thickness:1px}a:hover{color:#9d421d}
+small,code,header span{display:block;font-size:.875rem;color:#485f5b;overflow-wrap:anywhere}
+code{font-size:.8rem}
+nav,header{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}
+nav{margin:1.2rem 0;padding:1rem;background:#16443f;color:white;border-radius:.5rem}
+input,select,button{font:inherit;padding:.36rem .6rem;border:1px solid #94afac;background:white;color:#153834;border-radius:.25rem}
+input{width:14rem;max-width:100%;flex:auto}
+button,summary{cursor:pointer;font-weight:600}button:hover{background:#e7f4eb}
+button:disabled{opacity:.55}output{font-variant-numeric:tabular-nums}
+article{background:white;border:1px solid #cbd8d1;border-top:3px solid #256854;border-radius:.4rem;padding:.9rem 1rem;margin:1rem 0;scroll-margin-top:1rem}
+article:target{outline:3px solid #b97b24}
+header{padding-bottom:.6rem;border-bottom:1px solid #d7e2dc}
+header span{margin-left:auto}header a{font-weight:700;font-variant-numeric:tabular-nums}
+.sources,.pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem;padding:.5rem 0}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sources h3{font-size:.9rem;letter-spacing:.04em}
+summary,.scope{padding:.5rem .7rem;color:#125349;background:#edf5f0}
+.answer,.note{color:#763913;background:#fff6e7;padding:.6rem}
+svg{max-width:100%;max-height:17rem;display:block;margin:auto;stroke:currentColor;stroke-width:1.6;fill:none}
+svg text,svg circle{stroke:none;fill:currentColor}svg text{font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:790px){
+ .sources,.pair{grid-template-columns:1fr;gap:.2rem}header span{margin-left:0}nav input{width:100%}
+}
+@media print{
+ @page{margin:12mm}body{font-size:10pt;color:black;background:white}
+ nav,.intro,[hidden]{display:none!important}main{margin:0;width:auto}article{break-before:page;border:none;padding:0}
+ article.first{break-before:auto}header,.sources section,.pair>div,svg{break-inside:avoid}
+ a{color:black}h1{font-size:14pt}h2{font-size:12pt}small,code,header span{font-size:9pt}
+ .sources,.pair{display:grid;gap:1rem}.sources{grid-template-columns:repeat(3,1fr)}.pair{grid-template-columns:1fr 1fr}
+ summary{display:none}svg{max-height:11rem}article:target{outline:0}
+}
+</style>
+<main>
+<div class="intro">
+<small>KNOWHOW　/　R747　/　教师用表</small>
+<h1>科学 · 教材原页与配套课标</h1>
+<p>先按手里的教材找课，再看两道题分别考什么。原课标入口单独列出，可能用于其他年级。建议复习年级取教材和知识点中较高的年级。</p>
+<small>本表含答案。题目、示意图和核对说明均可离线阅读，打开原件需联网。课标采用 2022 年版 2025 年修订本，另附 2022 年版对照。</small>
+<p>补充选练　<a href="moon.html">五上第 56 页 · 为什么能看见月亮</a>（单列，未计入下表）</p>
+</div>
+<nav hidden aria-label="按教材或复习年级筛选">
+<label>教材 <select id="year"><option value="">全部年级</option></select></label>
+<label>建议复习 <select id="review"><option value="">全部年级</option></select></label>
+<input type="search" id="term" placeholder="组号、教材、知识点或题号" aria-label="搜索">
+<button id="clear">重置</button><button id="open">展开题目</button><button id="print">打印所选</button>
+<output aria-live="polite" id="count"></output>
+</nav>
+<p hidden id="empty">没有匹配的题组。可重置年级或缩短关键词。</p>
+<!--ROWS-->
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const rows = [...document.querySelectorAll('article')];
+const year = byId('year'), review = byId('review'), term = byId('term');
+for(const row of rows) row.dataset.review = Math.max(row.dataset.year, row.dataset.main);
+for(const select of [year, review]){
+  for(const n of [...new Set(rows.map(row=>row.dataset[select.id]))].sort()){
+    select.add(new Option(n+' 年级',n));
+  }
+}
+function visible(){return rows.filter(row=>!row.hidden)}
+function status(){
+  const chosen=visible(), n=chosen.length;
+  byId('count').textContent=n+' 组 · '+(n*2)+' 题';
+  byId('open').disabled=byId('print').disabled=!n;
+  byId('empty').hidden=!!n;
+  byId('open').textContent=n && chosen.every(row=>row.querySelector('details').open)?'收起题目':'展开题目';
+}
+function filter(){
+  const q=term.value.trim().toLowerCase();
+  for(const row of rows){
+    row.hidden=!!((year.value && row.dataset.year!==year.value) ||
+      (review.value && row.dataset.review!==review.value) || !row.textContent.toLowerCase().includes(q));
+    row.classList.remove('first');
+  }
+  visible()[0]?.classList.add('first');
+  status();
+}
+function clearAll(){year.value=review.value=term.value='';filter()}
+function expand(open){for(const row of visible()) row.querySelector('details').open=open;status()}
+function jump(){
+  const row=rows.find(row=>row.id===location.hash.slice(1));
+  if(!row)return;
+  if(row.hidden)clearAll();
+  row.querySelector('details').open=true;
+  row.scrollIntoView();
+}
+for(const row of rows){
+  row.querySelector('details').ontoggle=status;
+  row.querySelector('header a').onclick=()=>{row.querySelector('details').open=true};
+}
+year.onchange=review.onchange=term.oninput=filter;
+byId('clear').onclick=clearAll;
+byId('open').onclick=()=>expand(visible().some(row=>!row.querySelector('details').open));
+byId('print').onclick=()=>{expand(true);window.print()};
+window.addEventListener('hashchange',jump);
+document.querySelector('nav').hidden=false;
+filter();jump();
+</script>
+</html>

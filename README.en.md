@@ -19,15 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R746 (development)
+## Current status · R747 (development)
 
 The core graph contains **27,434 topics**, **156,882 diagnostic questions** and **57,664 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 500 diagnostic questions.
+
+**R747 science textbook and curriculum references** · [Download the offline teacher guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R747/Knowhow-R747-handoff.zip) · [Guide](handoff/R747/README.md) · [Page index](handoff/R747/review.csv)
+
+We checked **39 printed pages in 16 science textbooks** and corrected or expanded five sets of page references. All 31 pairs (62 questions) now have a curriculum entry shared by both questions in each pair. Extract the archive and open `index.html`. Search for `V169` to find the Grade 3 activity on changes in shape on page 31. For `V162`, compare environmental conditions on page 49 of the standards with structure and function on page 59.
+
+The guide lists the [original curriculum references](handoff/R747/standards.json) separately from textbook pages. [212 source-specific entries](handoff/R746/remaining.json) remain open. The [21 in Grades 1–9 math and English](handoff/R743/editions.md) include 20 activities in the new Grade 6 PEP English book and one math web page. Both question banks and the R744 release are unchanged.
 
 **R746 page-based practice by review grade** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R746/Knowhow-R746-handoff.zip) · [Guide](handoff/R746/README.md) · [Review table](handoff/R746/review.csv)
 
 Three science pages and three senior politics readings now have **six pairs of exercises**, adding 12 diagnostic questions. Extract the archive and open `student/index.html`. Choose Grade 5 under “建议复习年级” (suggested review grade) to compare the path of a bouncing ball in a Grade 3 book and the conditions for measuring light through aligned holes in a Grade 5 book.
 
-The [nine R745 pairs](handoff/R745/README.md) remain available separately. The two workbooks cover 15 of the original 227 entries. [212 still need evidence](handoff/R746/remaining.json), including 20 activities in the new Grade 6 PEP English book and one math web page. Both question banks and the R744 release are unchanged.
+The [nine R745 pairs](handoff/R745/README.md) remain available separately. The two workbooks cover 15 of the original 227 entries.
 
 In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. Catalog snapshot 1779292744 links exercises to textbook pages for all 175 active math records in Grades 1–9 and 377 active English records in Grades 3–9. One historical English record is also retained. All 20 Grade 7 geography records, 18 atlases and 18 biology records now have page-linked exercises. All 134 Grade 8 catalog records have page-linked exercises. All 79 Grade 9 catalog records now have page-linked exercises. The Grades 1–9 index lists standards or preparatory classroom activities, question pairs and grade-appropriate links for all 9,601 registered math and English topics. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path.
 
@@ -283,6 +289,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R747 handoff](handoff/R747/README.md) · [Offline science teacher guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R747/Knowhow-R747-handoff.zip) · [Page index](handoff/R747/review.csv)
 - [R746 handoff](handoff/R746/README.md) · [Offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R746/Knowhow-R746-handoff.zip) · [Review table](handoff/R746/review.csv)
 - [R745 handoff](handoff/R745/README.md) · [Offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R745/Knowhow-R745-handoff.zip) · [Review table](handoff/R745/review.csv)
 - [R744 handoff](handoff/R744/README.md) · [Workbook](handoff/R744/Knowhow-R744-handoff.zip) · [Grade counts](handoff/R744/grades.csv) · [Verification data](handoff/R744/state.json)

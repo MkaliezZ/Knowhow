@@ -19,6 +19,35 @@ def current_tide_entry(topic, entry):
     return entry
 
 
+SCIENCE_CORRECTION, = json.loads(
+    (Path(__file__).resolve().parents[1] / 'handoff/R747/corrections.json').read_bytes())
+
+
+def before_r747_science(topic):
+    """Recover only the V162 unit and locator, keeping every other placement intact."""
+    edit = SCIENCE_CORRECTION
+    if (edit['id'], edit['topic'], edit['name'], edit['volume']) != (
+            'V162', 'science.habitat-conditions-use-evidence-not-guess',
+            'Knowhow 义教科学课标补充', '三至四年级'):
+        raise ValueError('Unexpected R747 science correction')
+    if topic['id'] != edit['topic']:
+        return topic
+    before, after = edit['before'], edit['after']
+    if (set(before) != {'unit', 'location', 'reference'} or set(after) != {*before, 'reader'}
+            or after['reader'] != before['reference'] or topic['grade'] != 4
+            or edit['topic_before'] != {'unit': before['unit'], 'section': before['location']}
+            or edit['topic_after'] != {'unit': after['unit'], 'section': after['location'].removesuffix('（课标对照）')}
+            or any(topic[k] != v for k, v in edit['topic_after'].items())):
+        raise ValueError('Unexpected R747 science topic or reader')
+    books = list(topic['editions'])
+    i, = [i for i, e in enumerate(books) if (e['name'], e['volume']) == (edit['name'], edit['volume'])]
+    identity = dict(name=edit['name'], volume=edit['volume'], grade=4)
+    if books[i] != {**identity, **after}:
+        raise ValueError('Unexpected R747 science placement')
+    books[i] = {**identity, **before}
+    return dict(topic, editions=books, **edit['topic_before'])
+
+
 CHANGE = json.loads((Path(__file__).resolve().parents[1] / 'handoff/R730/changes.json').read_bytes())['M1136']
 EIGHT = json.loads((Path(__file__).resolve().parents[1] / 'handoff/R733/changes.json').read_bytes())
 

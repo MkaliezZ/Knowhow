@@ -8,7 +8,7 @@ from pathlib import Path
 import unittest
 from zipfile import ZipFile
 
-from archive_placements import current_tide_entry
+from archive_placements import SCIENCE_CORRECTION, before_r747_science, current_tide_entry
 from export_core_practice import safe
 from page_reference import has_page
 
@@ -116,7 +116,8 @@ class VolumeReview(unittest.TestCase):
         self.assertEqual(sum(r['grade'] > r['end'] for r in self.pages), 20)
         self.assertEqual(sum(r['grade'] < r['year'] for r in self.pages), 23)
         correction, = source('corrections')
-        old = next(r for r in json.loads((HERE.parent/'R713/deferred.json').read_bytes())
+        deferred = json.loads((HERE.parent/'R713/deferred.json').read_bytes())
+        old = next(r for r in deferred
                    if r['topic'] == correction['topic'] and r['edition']['name'] == correction['edition'])
         proof = {r['reference']: r['sha256'] for r in old['checked']}
         for key, digest in [('reference', 'sha256'), ('original', 'original_sha256')]:
@@ -126,7 +127,17 @@ class VolumeReview(unittest.TestCase):
             topic = self.topics[k]
             self.assertEqual(row['grade'], topic['grade'])
             pair = self.ids(k, row['pair'])
-            if row['id'] == 'V205':
+            if row['id'] == 'V162':
+                # R739 kept the locator but not the unit. Check both against R713.
+                self.assertEqual(k, SCIENCE_CORRECTION['topic'])
+                topic = before_r747_science(topic)
+                original, = [r['edition'] for r in deferred if r['topic'] == k
+                             and (r['edition']['name'], r['edition']['volume']) == (row['edition'], row['volume'])]
+                self.assertEqual(topic['editions'].count(original), 1)
+                self.assertEqual((topic['unit'], topic['section']), (original['unit'], original['location']))
+                self.assertEqual((row['reference'], row['location']), (original['reference'], original['location']))
+                location = original
+            elif row['id'] == 'V205':
                 self.assertEqual((row['reference'], row['location']),
                                  (correction['reference'], correction['location']))
                 self.assertEqual(row['topic'], correction['topic'])

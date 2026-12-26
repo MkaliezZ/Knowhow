@@ -4,7 +4,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlencode
 
-from archive_placements import current_tide_entry
+from archive_placements import SCIENCE_CORRECTION, before_r747_science, current_tide_entry
 from check_r689_sessions import serve
 from check_r692_sessions import ROOT, answer, chapters, exercise, read
 
@@ -194,7 +194,15 @@ def exclusions(api, scope, primary=()):
     return len(checks)
 
 
+def science_unit(which):
+    edit = SCIENCE_CORRECTION
+    return 4, edit['name'], edit['volume'], edit[which]['unit']
+
+
 def old_chapters(topics):
+    # Validate the original 57 scopes before applying the single R747 merge.
+    key = SCIENCE_CORRECTION['topic']
+    topics = {**topics, key: before_r747_science(topics[key])}
     previous = [(c['topic'], c['previous']) for c in read(BATCH / 'changes.json')]
     deferred = read(BATCH / 'deferred.json')
     if (any(e.get('diagnostic_questions') for _, e in previous)
@@ -228,18 +236,35 @@ def old_chapters(topics):
                     exact.add((group, key))
                     if e.get('diagnostic_questions'):
                         assigned[group, key].update(e['diagnostic_questions'])
-    if (len(scopes) != 57 or members.keys() != scopes or len(exact) != 37
+    if (len(scopes) != 57 or len({s[1:3] for s in scopes}) != 24
+            or members.keys() != scopes or len(exact) != 37
             or Counter(g[0] for g, keys in members.items() for _ in keys) !=
             {1: 10, 2: 14, 3: 21, 4: 21, 5: 11, 6: 19, 8: 2, 12: 1}
             or Counter(map(len, assigned.values())) != {2: 17}):
         raise ValueError('Unexpected science chapter membership or bound pairs')
+    old, new = science_unit('before'), science_unit('after')
+    if (members.get(old) != {SCIENCE_CORRECTION['topic']}
+            or members.get(new) != {'science.common-animal-groups-and-chinese-examples',
+                                    'science.early-human-organs-route-and-care'}
+            or any(group in (old, new) for group, _ in exact)):
+        raise ValueError('Unexpected R713 membership of the two R747 units')
+    members[new].update(members.pop(old))
+    if len(members) != 56 or len(members[new]) != 3:
+        raise ValueError('Unexpected number of live science scopes after R747')
     return members, assigned
 
 
 def check_old_science(api, learner, topics, bank):
     members, assigned = old_chapters(topics)
     base = f'learners/{learner}/diagnoses'
-    total = excluded = 0
+    # The former single-topic unit must no longer resolve, even in Grade 4.
+    grade, name, volume, chapter = science_unit('before')
+    retired = dict(subject=SCIENCE, grade=grade, edition=name, volume=volume, unit=chapter)
+    result = api('topics?' + urlencode(retired))
+    if result['total'] or result['items']:
+        raise ValueError(f'Obsolete R713 science unit still selectable: {retired}')
+    excluded = exclusions(api, retired)
+    total = 0
     for group, expected in members.items():
         grade, name, volume, chapter = group
         scope = dict(subject=SCIENCE, grade=grade, edition=name, volume=volume, unit=chapter)
@@ -277,7 +302,7 @@ def check_old_science(api, learner, topics, bank):
         total += len(expected)
     if total != 99 or excluded != 126:
         raise ValueError('Incomplete original science coverage')
-    print(f'R713 original science: {len(members)} scopes, {total} selections, '
+    print(f'R713 science: 57 archived scopes, {len(members)} live scopes, {total} selections, '
           f'{2 * total} answers and resumptions, {excluded} grade exclusions')
 
 
