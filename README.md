@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R751（开发版）
+## 当前进度 · R752（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,910 道诊断题**和 **57,669 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、508 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,914 道诊断题**和 **57,669 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、508 道诊断题。
+
+**R752 高中地理与信息技术资料核查**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R752/Knowhow-R752-handoff.zip) · [使用说明](handoff/R752/README.md) · [逐组核查表](handoff/R752/review.csv)
+
+**高三地理新增 2 组、4 道题**，另选 6 道地理和生物题复习。解压后打开 `index.html`，搜 `V051`，比较降水、农田根区和河道流量的恢复时间。搜 `V056`，按站号配对溶解氧饱和度的高低值，再用生物题解释昼夜变化。给学生只发 `student` 文件夹。
+
+另核对[信息技术 5 处活动](handoff/R752/mobile.json)，教师可按原书小节、任务和源稿行号定位。两份地理报告的页码各归其来源。[指定来源待核 200 处](handoff/R751/remaining.json)，其中 37 处已有另册练习。数学和英语的 21 处保留，两科题库及 R744 正式版未改。
 
 **R751 高中生物、化学与地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R751/Knowhow-R751-handoff.zip) · [使用说明](handoff/R751/README.md) · [逐组核查表](handoff/R751/review.csv)
 
@@ -313,6 +319,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R752 交接说明](handoff/R752/README.md) · [高中地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R752/Knowhow-R752-handoff.zip) · [逐组核查表](handoff/R752/review.csv)
 - [R751 交接说明](handoff/R751/README.md) · [高中生物、化学与地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R751/Knowhow-R751-handoff.zip) · [逐组核查表](handoff/R751/review.csv)
 - [R750 交接说明](handoff/R750/README.md) · [小学科学与高中地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R750/Knowhow-R750-handoff.zip) · [逐组核查表](handoff/R750/review.csv)
 - [R749 交接说明](handoff/R749/README.md) · [科学、地理与思想政治离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R749/Knowhow-R749-handoff.zip) · [逐组核查表](handoff/R749/review.csv)

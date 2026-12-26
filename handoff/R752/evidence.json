@@ -1,0 +1,71 @@
+[
+  {
+    "id": "V051",
+    "subject": "地理",
+    "topic": "geography.drought-meteorological-agricultural-hydrological-lags",
+    "topic_grade": 12,
+    "kind": "web",
+    "counts_as_target_page": false,
+    "original": {
+      "url": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+      "sha256": "30dbd7f2b72d73989106f53d13768cb8344e76f449a76afc0619b33405521ec6",
+      "locator": "#types-of-drought · Types of Drought 导言和五类图卡，无 PDF 链接或印刷页号。",
+      "printed": null,
+      "pdf": null
+    },
+    "same_text": {
+      "title": "The state of Colorado’s climate",
+      "author": "Russ S. Schumacher, Colorado Climate Center, Colorado State University",
+      "date": "2024-08",
+      "source": {
+        "url": "https://content.leg.colorado.gov/sites/default/files/images/state_of_colorados_climate_0.pdf#page=37",
+        "sha256": "26ea60b63347d13c32f914e7f57d38d4bf2c4d95388f1c01be0244baa80bdefc",
+        "locator": "PDF 1 标题与报告人。PDF 37 的 Types of Drought 截图和右下 Drought Basics 链接，页脚仅署 Colorado Climate Center。",
+        "printed": null,
+        "pdf": 37
+      },
+      "comparison": "原网页提取 #types-of-drought，从栏目标题到生态干旱定义结束，去除 HTML 标签、解实体、连续空白归一为单个空格、去首尾空白。逐项目视对照州议会报告第37文件页截图，标题、导言、五类名称和定义一致。摘要哈希仅对网页该段 UTF-8 无尾换行计算。",
+      "characters": 489,
+      "text_sha256": "df90cabc84161cdb05de16cd46959899fb3031b122c3bc9617373deefb83c27b",
+      "boundary": "此为州议会公开讲稿中引用的网页栏目截图。文件页37可定位截图，网页无印刷页号。未核到原站发布的同版分页本。"
+    },
+    "alternate": {
+      "title": "Drought and Outdoor Recreation: Impacts, Adaptation Strategies, and Information Gaps in the Intermountain West",
+      "authors": "Noelle Crowley, Carly Doolittle, Joshua King, Rebecca Mace, Jonah Seifer",
+      "date": "2019-12-12",
+      "credit": "科罗拉多大学环境硕士项目报告，由 NIDIS 人员提供指导支持，Drought.gov 托管。",
+      "source": {
+        "url": "https://www.drought.gov/sites/default/files/2020-09/drought-and-outdoor-recreation-report-9-16-20.pdf#page=7",
+        "sha256": "d7ea2d5080702079bd28740e7cd2336059de64a36018e1896e337b5883ce4493",
+        "locator": "PDF 1 封面与日期，PDF 2 目录。印刷第6页右下页脚，Literature Review 下 Drought Types and Impacts 第二段。",
+        "printed": 6,
+        "pdf": 7
+      },
+      "scope": "以异常少雨识别气象干旱。以土壤含水量低并伴植物水分胁迫识别农业干旱。以河流流量低、水库水位低或湿地退缩识别水文干旱。报告还比较了三类情形的典型持续时间。",
+      "boundary": "持续时间不同不能推算固定滞后期。发生或恢复的先后与具体数值须由题设记录确定。印刷第6页仅属于该报告，不能回填原网页。"
+    }
+  },
+  {
+    "id": "V056",
+    "same_edition_printed": false,
+    "original": "https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+    "archive": {
+      "url": "https://web.archive.org/web/20260207191210/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+      "sha256": "733c7455017ff551c738ea65010009db5a8e9445f5ee0cc0d8fd37550cfb66ea",
+      "locator": "同一存档网址本次响应摘要与旧摘要不同，旧摘要保留。Overview列2000至2003、2005至2010水年共94站、每次连续3至6日。站表可查01398000 Neshanic River at Reaville，2003年7月14日。",
+      "printed": null,
+      "pdf": null
+    },
+    "alternate": {
+      "url": "https://pubs.usgs.gov/wdr/WDR-NJ-03-3/pdf/section_1.pdf#page=30",
+      "sha256": "d7df225d8f93b2fb62f41e665f91eab8ee6bfab88b151e6b80cdcbf157ca1726",
+      "name": "U.S. Geological Survey",
+      "volume": "Water Resources Data—New Jersey, Water Year 2003, Volume 3",
+      "chapter": "Ambient Stream Monitoring Network Reconnaissance Study",
+      "printed": 18,
+      "pdf": 30,
+      "locator": "左上页码18。标题下首段列2003水年12站、7至9月中每站连续3日，季度巡测通常在8时至14时。第二段列01398000站溶解氧饱和度的高低值，分别为201%和53%。原页注明图13为统计汇总，图25—26、32—39、43—44为各站逐小时变化图，均不在第18页。"
+    },
+    "limit": "年卷只涵盖该调查的一部分，不能把12站等同于网页所述跨水年94站。最高与最低值按原文分别对照两个站号序列，不是mg/L浓度或某个具体时刻的读数。此页是调查结果文字摘要，未展示逐小时曲线或极值发生时刻，不能推出站点必在特定时间达到最低值。"
+  }
+]

@@ -24857,6 +24857,21 @@
             "geography.drought-meteorological-agricultural-hydrological-lags.r227-drought-basic",
             "geography.drought-meteorological-agricultural-hydrological-lags.r227-drought-transfer"
           ]
+        },
+        {
+          "name": "科罗拉多大学（专题阅读）",
+          "volume": "Drought and Outdoor Recreation: Impacts, Adaptation Strategies, and Information Gaps in the Intermountain West",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "干旱类型与影响 · 印刷第6页 · 降水、土壤和河川的记录",
+          "location": "印刷第6页（PDF文件第7页）。同一气候异常可通过不同过程影响植物和河川。报告描述典型情形，不能用来推定每个流域的固定滞后期。题中比较记录由课堂另设。",
+          "reference": "https://www.drought.gov/sites/default/files/2020-09/drought-and-outdoor-recreation-report-9-16-20.pdf#page=7",
+          "reader": "https://www.drought.gov/sites/default/files/2020-09/drought-and-outdoor-recreation-report-9-16-20.pdf",
+          "diagnostic_questions": [
+            "geography.drought-meteorological-agricultural-hydrological-lags.r752-p6-basic",
+            "geography.drought-meteorological-agricultural-hydrological-lags.r752-p6-transfer"
+          ]
         }
       ]
     },
@@ -26390,6 +26405,21 @@
           "diagnostic_questions": [
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-basic",
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-transfer"
+          ]
+        },
+        {
+          "name": "美国地质调查局（水资源年报）",
+          "volume": "Water Resources Data—New Jersey, Water Year 2003, Volume 3",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "河流连续监测调查 · 印刷第18页 · 溶解氧饱和度与观测时段",
+          "location": "印刷第18页（PDF文件第30页）。2003水年调查12站，各连续观测3日。页上分两组站号列出高低值，未给出各极值的时刻。页码只用于这一水年，不能代表跨水年94站网页的页码。",
+          "reference": "https://pubs.usgs.gov/wdr/WDR-NJ-03-3/pdf/section_1.pdf#page=30",
+          "reader": "https://pubs.usgs.gov/wdr/WDR-NJ-03-3/pdf/section_1.pdf",
+          "diagnostic_questions": [
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r752-p18-basic",
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r752-p18-transfer"
           ]
         }
       ]
@@ -252526,6 +252556,74 @@
       "correct": 0,
       "hint": "分别看清按户还是按人统计，再分辨需求推算和实际发放记录。",
       "feedback": "联合评估按户记录受影响农户，家庭经济分析按人推算可能新增的援助需求。两项都没有记录实际领到援助的户数或人数，不能据此统计已获援者。"
+    },
+    {
+      "id": "geography.drought-meteorological-agricultural-hydrological-lags.r752-p6-basic",
+      "topic": "geography.drought-meteorological-agricultural-hydrological-lags",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "同一地区有三条记录。甲为一季降水显著少于常年，乙为农田根区失水且作物出现水分胁迫，丙为河流流量和水库水位长期偏低。依次最直接反映哪三类干旱？",
+      "options": [
+        "水文、农业、气象",
+        "农业、气象、水文",
+        "气象、农业、水文",
+        "气象、水文、农业"
+      ],
+      "correct": 2,
+      "hint": "看三条记录分别测量了天气、作物生长条件还是地表水系统。",
+      "feedback": "甲记录降水，乙记录土壤水分与作物反应，丙记录流量和库水位。同一地区可以同时有三类表现。"
+    },
+    {
+      "id": "geography.drought-meteorological-agricultural-hydrological-lags.r752-p6-transfer",
+      "topic": "geography.drought-meteorological-agricultural-hydrological-lags",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "一份虚构的流域记录显示，五月降水、根区含水量和河流流量均偏低。六月降水恢复常年水平，根区仍干、作物萎蔫，流量仍低。七月根区水分恢复、作物不再萎蔫，流量仍低。哪项符合记录？",
+      "options": [
+        "七月农田缺水的迹象缓解，河流低流量仍在持续",
+        "六月降水转常时，作物缺水也已同步缓解",
+        "七月仍有低流量，说明六月的降水记录必定有误",
+        "该地可以据此确定每次农业干旱都比降水晚一个月恢复"
+      ],
+      "correct": 0,
+      "hint": "按同一月份逐列核对，不要用一个指标替代其余指标。",
+      "feedback": "七月根区和作物的记录好转，而流量仍低。不同过程的恢复速度可以不同，单次记录不能确定固定的时差。"
+    },
+    {
+      "id": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r752-p18-basic",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "USGS 年报按站号依次列出溶解氧饱和度。最高值表为01398000、01400500、01403300站，分别为201%、150%、130%。最低值表为01367770、01398000、01443250站，分别为47%、53%、10%。01398000站应怎样摘录？",
+      "options": [
+        "最高201%，最低47%",
+        "最高150%，最低53%",
+        "最高201 mg/L，最低53 mg/L",
+        "最高201%，最低53%"
+      ],
+      "correct": 3,
+      "hint": "分别查找两串站号中的同一站，再检查单位。",
+      "feedback": "该站在最高值表排第一，在最低值表排第二。两项均为饱和度百分数，不能把百分数直接写成浓度。"
+    },
+    {
+      "id": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r752-p18-transfer",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "年报说明季度采样通常在8时至14时进行，夏季专项调查为每站连续监测3日。某班想了解有水生植物的河段在夜间是否出现低溶解氧。哪种安排能直接检验这个问题？",
+      "options": [
+        "只在正午加密采样，把正午最低读数代作夜间最低值",
+        "在同一站连续记录多个昼夜，按时刻比较溶解氧并同步记水温",
+        "以邻站上午的饱和度替代本站夜间的浓度",
+        "只看本站三日的最大值和最小值，把最小值都标在午夜"
+      ],
+      "correct": 1,
+      "hint": "目标是确认低值出现的时段，记录必须覆盖夜间并带有时刻。",
+      "feedback": "夜间光合作用供氧减少，呼吸仍消耗氧。水温、水流等也会影响读数。连续记录可检验夜间是否出现低值，仅凭极值无法确定发生时刻或唯一原因。"
     }
   ]
 }

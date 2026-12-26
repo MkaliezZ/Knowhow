@@ -2,6 +2,10 @@
 
 [返回首页](../README.md)
 
+## R752 地理观测与信息技术活动
+
+解压[离线包](../handoff/R752/Knowhow-R752-handoff.zip)，在教师页 `index.html` 搜 `V056`，先对齐两个站号序列，再打开本组复习卷，按跨科筛选生物题。教师另可从 `teacher/mobile.csv` 按任务名称查看信息技术网页和对应源稿。[资料出处与核对步骤](../handoff/R752/README.md)
+
 ## R751 高中理科选练
 
 解压[离线练习包](../handoff/R751/Knowhow-R751-handoff.zip)，在教师页 `index.html` 搜索 `V132`，核对原刊摘要和课标，再用题设数据比较两个功能指标。选 `V031` 可从化学流程转到地理用水复习。学生只需 `student` 文件夹，主练和复习分开打印。[核查与复现说明](../handoff/R751/README.md)

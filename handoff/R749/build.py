@@ -72,7 +72,7 @@ def teacher_files(pages, bank, *, comparisons=None):
 
     def record(code, role, evidence):
         for s in evidence:
-            sources.append([code, role, s['locator'], s.get('printed'), s.get('pdf'),
+            sources.append([code, s.get('source_role', role), s['locator'], s.get('printed'), s.get('pdf'),
                             s.get('image'), s['url'], s['sha256']])
 
     for p in pages:

@@ -1,0 +1,97 @@
+{
+  "scope": "同版为 MobileCSP/MobileCSP 的 RST 教材，采用 Sphinx。未在该版查到 PreTeXt 教材或官方带页印本，仅补网页活动定位。目录、步骤、练习题号均不作印刷页。",
+  "commit": "a2a17347b9619df8728594b17bb83af2a78a7d1e",
+  "tree_url": "https://api.github.com/repos/MobileCSP/MobileCSP/git/trees/a2a17347b9619df8728594b17bb83af2a78a7d1e?recursive=1",
+  "tree_sha256": "519344aa7a0b0da5bca83d593dac60441c0084af197b488bde8e3a5346d19beb",
+  "entries": 1150,
+  "pdfs": [
+    "_static/assets/img/AP CSP Reference Sheet compressed.pdf",
+    "_static/assets/img/ap-computer-science-principles-exam-reference-sheet.pdf"
+  ],
+  "ptx": [],
+  "releases_url": "https://api.github.com/repos/MobileCSP/MobileCSP/releases",
+  "releases_sha256": "2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
+  "releases": [],
+  "public": [
+    "https://www.mobilecsp.org/curriculum/materials",
+    "https://www.mobilecsp.org/curriculum/mobile-csp-formats",
+    "https://runestone.academy/ns/books/index"
+  ],
+  "rows": [
+    {
+      "id": "V012",
+      "reference": "https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html",
+      "kind": "web",
+      "reason": "选中序号同时用于地点名和坐标两表的删除，再把两表写回 TinyDB。按设备标识重配是迁移情境。已核课程源稿，行号仅供网页定位，未见同版印刷页。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst",
+          "sha256": "fef0edf205f92c780ade082728b7cd562742812628ac7d886afa6032f1364cbf",
+          "locator": "3.9.2 · Enhancements 第2项 Delete Locations，源稿第121–129行",
+          "printed": null,
+          "pdf": null
+        }
+      ]
+    },
+    {
+      "id": "V013",
+      "reference": "https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.html",
+      "kind": "web",
+      "reason": "原节区分请求与完成事件，并示例按标签更新显示。给连续请求编号并忽略迟到结果是题设。已核课程源稿，行号仅供网页定位，未见同版印刷页。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.rst",
+          "sha256": "c1e666654e0c0f58253a7e440dcc7f9de166f6e138b185b7e33e1e9e6458544a",
+          "locator": "7.6.2 · Exercises and Enhancements 第3项 Build a Teacher Version 用 DataChanged，源稿第93、130–145行。另核自检题 mcsp-7-6-3 第227–242行说明异步回传及 GotValue",
+          "printed": null,
+          "pdf": null
+        }
+      ]
+    },
+    {
+      "id": "V014",
+      "reference": "https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Data-Map-App.html",
+      "kind": "web",
+      "reason": "点击地图要素后按对象请求，在 GotText 事件中取 weather 下的 main。空值检查在同节的表格着色任务。已核课程源稿，行号仅供网页定位，未见同版印刷页。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Data-Map-App.rst",
+          "sha256": "4c6f76b3ca7ce14ee58740944e4ca7b783e0b51043b0c5631b46da7626f8fc74",
+          "locator": "7.5.2 · Projects/Enhancements 第4项 Weather API，源稿第99–126行，附图 lookupinpairs.png。另见第1项第102行",
+          "printed": null,
+          "pdf": null
+        }
+      ]
+    },
+    {
+      "id": "V015",
+      "reference": "https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html",
+      "kind": "web",
+      "reason": "重启后读回已保存地点，正文比较变量与持久存储，练习说明同名标签覆盖旧值。已核课程源稿，行号仅供网页定位，未见同版印刷页。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst",
+          "sha256": "fef0edf205f92c780ade082728b7cd562742812628ac7d886afa6032f1364cbf",
+          "locator": "3.9.1 · 第2项目标 Data Persistence 和 3.9.2 · What is TinyDb?，第49–51、101–103行。另见 Activity 3.9.4.5（mcsp-3-9-5）第264–274行",
+          "printed": null,
+          "pdf": null
+        }
+      ]
+    },
+    {
+      "id": "V016",
+      "reference": "https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+      "kind": "web",
+      "reason": "示例从模拟器启动到观察欢迎界面、声音和点击反应，可核对操作路径。实际振感不能靠该段验收。已核课程源稿，行号仅供网页定位，未见同版印刷页。",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+          "sha256": "b12e73db5e8f5d90c03d09d621119cf7527502b94d64e26da0eb73ba05ea046c",
+          "locator": "1.4.2 · Running the App on the Emulator 第1–3步，源稿第92–100行。另见 Troubleshooting 第102–106行",
+          "printed": null,
+          "pdf": null
+        }
+      ]
+    }
+  ]
+}

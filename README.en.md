@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R751 (development)
+## Current status · R752 (development)
 
-The core graph contains **27,434 topics**, **156,910 diagnostic questions** and **57,669 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 508 diagnostic questions.
+The core graph contains **27,434 topics**, **156,914 diagnostic questions** and **57,669 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 508 diagnostic questions.
+
+**R752 senior geography and computing source checks** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R752/Knowhow-R752-handoff.zip) · [Guide](handoff/R752/README.md) · [Pair index](handoff/R752/review.csv)
+
+**Two Grade 12 geography pairs add four questions**. Six existing geography and biology questions form the review. Unzip the workbook and open `index.html`. Search for `V051` to compare rainfall, root-zone moisture and river flow during drought recovery. In `V056`, match oxygen saturation extremes by station ID and use the biology review to explain daily changes. Share only the `student` folder with students.
+
+[Five computing activities](handoff/R752/mobile.json) now have section, task and source-line references. The geography page numbers belong to the two reports. [200 original source entries remain open](handoff/R751/remaining.json), including 37 with alternate practice. The 21 pending math and English entries, both banks and release R744 are unchanged.
 
 **R751 senior biology, chemistry and geography** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R751/Knowhow-R751-handoff.zip) · [Guide](handoff/R751/README.md) · [Pair index](handoff/R751/review.csv)
 
@@ -313,6 +319,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R752 handoff](handoff/R752/README.md) · [Offline senior geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R752/Knowhow-R752-handoff.zip) · [Pair index](handoff/R752/review.csv)
 - [R751 handoff](handoff/R751/README.md) · [Offline senior biology, chemistry and geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R751/Knowhow-R751-handoff.zip) · [Pair index](handoff/R751/review.csv)
 - [R750 handoff](handoff/R750/README.md) · [Offline primary science and senior geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R750/Knowhow-R750-handoff.zip) · [Pair index](handoff/R750/review.csv)
 - [R749 handoff](handoff/R749/README.md) · [Offline science, geography and senior politics workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R749/Knowhow-R749-handoff.zip) · [Pair index](handoff/R749/review.csv)
