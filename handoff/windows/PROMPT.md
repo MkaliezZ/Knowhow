@@ -1,6 +1,6 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R756 交接说明](../R756/README.md)。运行 `python -B handoff/R756/routes.py --check`、`python -B handoff/R756/build.py` 和 `python -B tests/check_r756_sessions.py target/release/jenny-knowledge.exe`。本轮补登 17 处另册练习。继续按 [194 处清单](../R754/remaining.json)核查指定来源，参考[原件对照](../R756/source-check.csv)。
+> 主分支先读 [R757 交接说明](../R757/README.md)。运行 `python -B handoff/R757/routes.py --check`、`python -B handoff/R757/build.py` 和 `python -B tests/check_r757_sessions.py target/release/jenny-knowledge.exe`。本轮补登 31 处另册练习。继续按 [194 处清单](../R754/remaining.json)核查指定来源，参考[原件对照](../R757/source-check.csv)。
 
 > [R755 交接说明](../R755/README.md)。运行 `python -B handoff/R755/routes.py --check`、`python -B handoff/R755/build.py` 和 `python -B tests/check_r755_sessions.py target/release/jenny-knowledge.exe`。本轮 10 组用另册，继续按 [194 处清单](../R754/remaining.json)核查指定原件。
 
@@ -207,7 +207,7 @@ R420 交付限九科，其他学科暂缓。先核对当前分支的覆盖表与
 
 R743 全库有 43,507 个知识点和发展目标、194,171 道诊断题，含 16 道展示例题共 194,187 道。83,506 条关联中，同科 52,620 条、跨科 30,886 条。
 
-九门优先学科有 27,434 个知识点、156,940 道诊断题，两端均在九科内的关联有 57,670 条。每个在库点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 81 个缺口。其余八门普通学科的 2,505 个在库点中，2,505 个已有同页题组。其中艺术 609 个已配对，科学 711 个已配对，信息科技 371 个已配对，体育与健康 510 个已配对。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
+九门优先学科有 27,434 个知识点、156,950 道诊断题，两端均在九科内的关联有 57,670 条。每个在库点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 81 个缺口。其余八门普通学科的 2,505 个在库点中，2,505 个已有同页题组。其中艺术 609 个已配对，科学 711 个已配对，信息科技 371 个已配对，体育与健康 510 个已配对。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
 英语、物理、生物、道德与法治增加 433 个选练入口。英语读职业对话，区分同伴的猜测和本人想做的工作。物理比较光和声音的传播条件，判断哪种信号可以穿过真空。生物学从投篮动作出发，解释氧怎样到达正在运动的肌肉。道德与法治改写一则虚构的保护故事，判断哪些做法值得介绍、哪些个人信息应当隐去。新增 405 个知识点、866 道诊断题和 810 条图谱关系，其中 405 条跨学科。 [闽教版英语六年级下册（三年级起点）](../../content/textbooks/english-fujian-six-lower-page-practice.md) · [教科版物理八年级上册](../../content/textbooks/physics-jiaoke-eight-upper-page-practice.md) · [北师大版生物学七年级下册](../../content/textbooks/biology-bnu-seven-lower-page-practice.md) · [统编版道德与法治六年级下册（五四学制）](../../content/textbooks/civics-five-four-six-lower-page-guide.md)
 

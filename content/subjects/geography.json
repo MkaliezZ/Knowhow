@@ -23003,6 +23003,21 @@
             "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r227-seamount-alt-basic",
             "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r227-seamount-alt-transfer"
           ]
+        },
+        {
+          "name": "美国国家海洋和大气管理局 NOAA（航次正式报告）",
+          "volume": "Windows to the Deep 2019 · EX1903 第二航段报告",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修2 海洋地理",
+          "chapter": "航次报告第35页 · 按观测区核对海底起伏、下潜和标本记录",
+          "location": "印刷第35页（PDF第35页）。布莱克海台中部的测绘和两次下潜见第一条黑圆点。下一条单列保护区四次下潜，页下另列航段标本数。平均数是课堂假设。",
+          "reference": "https://repository.library.noaa.gov/view/noaa/22906/noaa_22906_DS1.pdf#page=35",
+          "reader": "https://repository.library.noaa.gov/view/noaa/22906",
+          "diagnostic_questions": [
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r757-p35-basic",
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r757-p35-transfer"
+          ]
         }
       ]
     },
@@ -253163,6 +253178,38 @@
       "correct": 0,
       "hint": "先找齐两处地点，再核对照片的日期、尺度和记录方式。",
       "feedback": "两处都有可比影像，才能比较地表覆盖。注明地点、日期和存档来源，保留了事后复查的依据，结论限于影像所示范围。"
+    },
+    {
+      "id": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r757-p35-basic",
+      "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "航次报告先记下布莱克海台中部测出的丘状地形，又写到两次潜器下潜看到了活珊瑚。若把潜器影像从证据中撤掉，只留海底起伏图，还能直接说明什么？",
+      "options": [
+        "海台上每个隆起都有活珊瑚",
+        "调查区内哪些位置出现了隆起",
+        "隆起处的活珊瑚覆盖率"
+      ],
+      "correct": 1,
+      "hint": "先问起伏图上的高低表示什么。",
+      "feedback": "起伏图可以标出隆起的位置。是否有活珊瑚要靠现场观察，覆盖率还需要明确观察范围和计量方法。"
+    },
+    {
+      "id": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r757-p35-transfer",
+      "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "同页写到某保护区有4次下潜，另列本航段取得166件生物标本和12件地质标本。一位同学把178除以4，写成该保护区每次下潜平均取得的标本数。复核时最先要补哪项记录？",
+      "options": [
+        "这艘船在保护区外测绘的海底总面积",
+        "两类标本各自使用的保存容器数量",
+        "这4次下潜各自取得的标本件数"
+      ],
+      "correct": 2,
+      "hint": "检查总件数和下潜次数是否来自同一批记录。",
+      "feedback": "178件按航段汇总，4次只对应其中一个保护区。先按下潜编号核出该区4次的件数，才能用它们的合计数求平均。"
     }
   ]
 }

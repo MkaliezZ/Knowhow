@@ -4889,6 +4889,21 @@
             "it.senior-evaluate-a-polynomial-by-horner-steps.r690.basic",
             "it.senior-evaluate-a-polynomial-by-horner-steps.r690.transfer"
           ]
+        },
+        {
+          "name": "清华大学出版社（高三信息技术拓展阅读）",
+          "volume": "数值分析（第5版）· 第1章样章",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 算法初步",
+          "chapter": "秦九韶算法 · 印刷第13页 · 逐轮核对乘加结果",
+          "location": "印刷第13页（PDF文件第13页）。第1.4.1节式（4.1）给出初值和从高次到常数项的逐步递推。题中系数与输入另设。",
+          "reference": "https://www.tup.tsinghua.edu.cn/upload/books/yz/025731-06.pdf#page=13",
+          "reader": "https://www.tup.tsinghua.edu.cn/booksCenter/book_02573106.html",
+          "diagnostic_questions": [
+            "it.senior-evaluate-a-polynomial-by-horner-steps.r757-p13-basic",
+            "it.senior-evaluate-a-polynomial-by-horner-steps.r757-p13-transfer"
+          ]
         }
       ]
     },
@@ -5263,6 +5278,21 @@
             "it.senior-form-dp-states-and-reuse-subresults.r712-b0-f83-basic",
             "it.senior-form-dp-states-and-reuse-subresults.r712-b0-f83-transfer"
           ]
+        },
+        {
+          "name": "普林斯顿大学课程讲义（高三信息技术拓展阅读）",
+          "volume": "Dynamic Programming · CS423",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 算法初步",
+          "chapter": "背包问题 · 印刷第20页 · 容量不足与分支比较",
+          "location": "印刷第20页（PDF文件第20页）。背包问题的递推式从没有物品时的零值开始。当前物品过重就沿用上一行，否则比较不选与选入它的两种结果。",
+          "reference": "https://www.cs.princeton.edu/~wayne/cs423/lectures/dynamic-programming.pdf#page=20",
+          "reader": "https://www.cs.princeton.edu/~wayne/cs423/lectures/dynamic-programming.pdf",
+          "diagnostic_questions": [
+            "it.senior-form-dp-states-and-reuse-subresults.r757-p20-basic",
+            "it.senior-form-dp-states-and-reuse-subresults.r757-p20-transfer"
+          ]
         }
       ]
     },
@@ -5310,6 +5340,21 @@
           "diagnostic_questions": [
             "it.senior-restore-backtracking-state-after-a-branch.r690.basic",
             "it.senior-restore-backtracking-state-after-a-branch.r690.transfer"
+          ]
+        },
+        {
+          "name": "斯坦福大学课程讲义（高三信息技术拓展阅读）",
+          "volume": "CS106B · Exhaustive recursion and backtracking（讲义19）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 算法初步",
+          "chapter": "逐列放置皇后 · 印刷第6页 · 失败回退与成功返回",
+          "location": "印刷第6页（PDF文件第6页）。Solve 先检查候选格，放置后搜索下一列。找到完整解就返回成功，后续搜索无解才撤销当前放置，继续试下一行。",
+          "reference": "https://see.stanford.edu/materials/icspacs106b/H19-RecBacktrackExamples.pdf#page=6",
+          "reader": "https://see.stanford.edu/materials/icspacs106b/H19-RecBacktrackExamples.pdf",
+          "diagnostic_questions": [
+            "it.senior-restore-backtracking-state-after-a-branch.r757-p6-basic",
+            "it.senior-restore-backtracking-state-after-a-branch.r757-p6-transfer"
           ]
         }
       ]
@@ -17648,6 +17693,102 @@
       "correct": 1,
       "hint": "检查两段各 7 步的动作分别涉及哪几个盘。",
       "feedback": "两个子任务各搬上面三个盘，都没有移动最下面的第四个盘。两段之间还要单独移动一次底盘，合计 7＋1＋7＝15 步。"
+    },
+    {
+      "id": "it.senior-evaluate-a-polynomial-by-horner-steps.r757-p13-basic",
+      "topic": "it.senior-evaluate-a-polynomial-by-horner-steps",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "程序计算多项式 x³－4x²＋2x＋3。先令 s＝1，再按顺序取系数－4、2、3，每次把 s 更新为 s 乘 x 再加当前系数。输入 x＝3，三次更新后记录的 s 依次是什么？",
+      "options": [
+        "－1、1、6",
+        "－1、－1、0",
+        "－1、－3、－9"
+      ],
+      "correct": 1,
+      "hint": "初值不算一次更新。每一轮都从刚写下的数开始。",
+      "feedback": "第一轮1乘3再减4得－1。第二轮用－1乘3再加2，仍为－1。第三轮用－1乘3再加3，结果为0。"
+    },
+    {
+      "id": "it.senior-evaluate-a-polynomial-by-horner-steps.r757-p13-transfer",
+      "topic": "it.senior-evaluate-a-polynomial-by-horner-steps",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "用秦九韶算法核对 2x³－x＋4 在 x＝－2 时的值。程序从2开始，随后读入－1、4，每读一个系数就用上轮结果乘－2再加它，最后得到14。要保留这条更新规则，怎样改才能算对原式？",
+      "options": [
+        "随后读入－1、0、4，结果为－16",
+        "随后读入－1、4、0，结果为－28",
+        "随后读入0、－1、4，结果为－10"
+      ],
+      "correct": 2,
+      "hint": "把三次、二次、一次和常数这四个位置逐一对齐。",
+      "feedback": "二次项系数是0，省去它就少乘了一次输入。完整的四个记录依次为2、－4、7、－10。"
+    },
+    {
+      "id": "it.senior-form-dp-states-and-reuse-subresults.r757-p20-basic",
+      "topic": "it.senior-form-dp-states-and-reuse-subresults",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "节目单按顺序考虑节目，每个最多选一次，可以留出空余时间。表中第 i 行记录只考虑前 i 个节目时不超时的最高总分。限时3分钟，首个节目需4分钟、得9分。第0行和第1行在3分钟这一列分别填什么？",
+      "options": [
+        "0、0",
+        "0、9",
+        "3、3"
+      ],
+      "correct": 0,
+      "hint": "第0行还没有节目可选。第1行要先检查能否完整排入。",
+      "feedback": "没有节目时得0分。首个节目超过3分钟上限，不能选入，所以第1行沿用第0行的0分。"
+    },
+    {
+      "id": "it.senior-form-dp-states-and-reuse-subresults.r757-p20-transfer",
+      "topic": "it.senior-form-dp-states-and-reuse-subresults",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "活动排程允许留空，每项活动最多一次。旧表中限时8分钟时最高得16分，限时5分钟时最高得9分。现在多一项需3分钟、得6分的活动。小组把8分钟一格改成了15分。复核时应怎样处理？",
+      "options": [
+        "保留15分，因为新增活动能排进8分钟",
+        "改为16分，因为不选新活动的旧方案得分更高",
+        "改为22分，直接在原来8分钟的最高分上加6分"
+      ],
+      "correct": 1,
+      "hint": "新增一项可选活动后，原先的排程是否仍然可行？",
+      "feedback": "选新活动后只剩5分钟，最多9加6得15分。不选仍有16分。两者取较大值，所以这个格子保持16分。"
+    },
+    {
+      "id": "it.senior-restore-backtracking-state-after-a-branch.r757-p6-basic",
+      "topic": "it.senior-restore-backtracking-state-after-a-branch",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "在四行四列棋盘上逐列放皇后，每列从第1行向下试。同行或同一斜线不能有两个皇后。第1列已放在第1行，第2列试放第3行后，第3列无一格可放。程序退回第2列，下一步应怎样做？",
+      "options": [
+        "保留两个皇后，直接跳过第3列",
+        "撤掉两个皇后，立即改试第1列第2行",
+        "保留第1列，撤掉第2列的皇后，再检查第2列第4行"
+      ],
+      "correct": 2,
+      "hint": "退回的这一列还有没有检查过的行？",
+      "feedback": "第2列第3行的尝试未能继续。退回时先清除这一格的标记，第1列仍保留，第2列还有第4行可试。"
+    },
+    {
+      "id": "it.senior-restore-backtracking-state-after-a-branch.r757-p6-transfer",
+      "topic": "it.senior-restore-backtracking-state-after-a-branch",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "用回溯给甲、乙、丙各排一个不同的值班日，找到第一份完整排班就停止，并直接显示当前表。现有甲周一、乙周二、丙周三，已满足全部要求。程序却在每次返回时都先擦掉本层记录，再检查是否成功，最后只显示空表。应怎样修改？",
+      "options": [
+        "每次返回都保留本层记录，即使后续排不下也不擦除",
+        "先检查结果，成功就保留记录并返回，失败才撤销本层记录并继续尝试",
+        "每次返回先清空整张表，只补回最后一人的日期"
+      ],
+      "correct": 1,
+      "hint": "想一想显示结果时，程序要从哪里读取三个人的日期。",
+      "feedback": "题设只用当前表保存排班。找到完整方案后，各层应保留记录并返回。只有后续失败时才需要撤销当前选择，给别的方案让出位置。"
     }
   ]
 }
