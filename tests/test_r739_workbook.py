@@ -8,6 +8,7 @@ from pathlib import Path
 import unittest
 from zipfile import ZipFile
 
+from archive_placements import current_tide_entry
 from export_core_practice import safe
 from page_reference import has_page
 
@@ -131,7 +132,15 @@ class VolumeReview(unittest.TestCase):
                 self.assertEqual(row['topic'], correction['topic'])
                 self.assertTrue(row['reference'].endswith('/59.jpg'))
                 self.assertIn('印刷页待核', row['location'])
-                location = old['edition']
+                self.assertEqual(old['edition']['reference'], correction['original'])
+                location = current_tide_entry(k, old['edition'])
+                self.assertEqual((location['reference'], location['location']),
+                                 (row['reference'], row['location']))
+                self.assertEqual(topic['editions'].count(location), 1)
+            elif row['id'] == 'V206':
+                location = current_tide_entry(k, dict(row, name=row['edition']))
+                self.assertEqual(location['reference'], row['reference'])
+                self.assertIn('站号329，B段记录编号3292', location['location'])
             else:
                 location = row
             eds = [e for e in topic['editions'] if (e['name'], e['volume']) == (row['edition'], row['volume'])

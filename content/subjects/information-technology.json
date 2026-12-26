@@ -6275,6 +6275,21 @@
             "it.encrypted-file-and-key-separation.ykt7-p121-basic",
             "it.encrypted-file-and-key-separation.ykt7-p121-transfer"
           ]
+        },
+        {
+          "name": "义务教育信息科技教学指南（国家平台）",
+          "volume": "八年级全一册 · 物联网实践与探索",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第六单元 物联网安全",
+          "chapter": "第28课 安全防范讲策略 · 第145页 · 分清收到文件和获准还原内容",
+          "location": "印刷第145页（国家平台第146图）。教师教学指南28.2第2项讲发送端将原始数据加密为密文、接收端解密还原，指出即使他人取得密文，保护内容仍以对方无法解密为条件。题目另设改名、纸面转交和凭据使用规则，借此判断谁能还原数据。原页未列文件与凭据分别交接的操作规程。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=167cf7ca-4827-0c39-aa65-e338569f9e46&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/167cf7ca-4827-0c39-aa65-e338569f9e46.t/zh-CN/1795595578182/transcode/image/146.jpg",
+          "diagnostic_questions": [
+            "it.encrypted-file-and-key-separation.ykt8-p145-basic",
+            "it.encrypted-file-and-key-separation.ykt8-p145-transfer"
+          ]
         }
       ]
     },
@@ -33214,6 +33229,38 @@
       "correct": 0,
       "hint": "要检查的是漏填，除了表格版本，还有哪些条件应尽量相同？",
       "feedback": "让两组在相近条件下处理同一任务，直接统计漏填费用的人数。只问喜好不能检验漏填，额外提醒也会影响结果。"
+    },
+    {
+      "id": "it.encrypted-file-and-key-separation.ykt8-p145-basic",
+      "topic": "it.encrypted-file-and-key-separation",
+      "prompt": "校门感应器要向值班室发送一份进出记录。甲方案只把文件改名为“已加密”，乙方案先用学校的加密工具把记录变为密文。哪份传出的文件需要在接收端解密才能读到原记录？",
+      "hint": "看发送前改变的是文件名还是记录内容。",
+      "feedback": "乙方案传出的是密文，接收端要解密才能还原记录。甲方案只改了名字，文件里的记录仍能直接读。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "只有甲方案的文件",
+        "只有乙方案的文件",
+        "两份文件都需要解密"
+      ],
+      "correct": 1,
+      "textbook_only": true
+    },
+    {
+      "id": "it.encrypted-file-and-key-separation.ykt8-p145-transfer",
+      "topic": "it.encrypted-file-and-key-separation",
+      "prompt": "纸面模拟中，甲站要请乙站代转一份加密的设备日志，只有丙站获准读原文。拿到密文和配套凭据才能还原日志。乙、丙起初都没有凭据。哪种安排让丙站能读原文，同时让乙站只能代转？",
+      "hint": "沿着每条路线，分别列出乙站和丙站能拿到的东西。",
+      "feedback": "乙站只经手密文，不能还原内容。丙站收到密文，又单独收到凭据，才具备还原条件。让乙站先后代转两样东西，即使分两次，也会让它具备还原条件。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "乙站先代转密文，随后再代转配套凭据",
+        "乙站只代转密文，凭据一直留在甲站",
+        "乙站只代转密文，甲站另将凭据直接交给核实过身份的丙站"
+      ],
+      "correct": 2,
+      "textbook_only": true
     }
   ]
 }

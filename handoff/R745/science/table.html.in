@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科学教师选练表 · R745</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:1rem;max-width:78rem;font:16px/1.6 system-ui,sans-serif;color:#152d40}
+h1{font-size:1.65rem;margin:.2rem 0}
+p,h3{margin:.45rem 0}
+h3,b,a{color:#00645d}
+a{text-underline-offset:.2em}
+small,code{display:block;color:#455b6b;font-weight:400;overflow-wrap:anywhere}
+small{margin:.25rem 0}
+code{font-size:.82rem}
+nav{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;background:#edf5f6;padding:.85rem;margin:1rem 0}
+select,input,button{border:1px solid #8298a4;border-radius:.3rem;background:white;color:inherit;padding:.45rem;font:inherit}
+input{max-width:100%;width:14rem}
+button,summary{cursor:pointer}
+button:hover,summary:hover{color:#00453c;background:#e5f6ed}
+table{border-collapse:collapse;width:100%;text-align:left;table-layout:fixed}
+thead{background:#143e51;color:white}
+th,td{padding:.7rem;vertical-align:top;overflow-wrap:anywhere}
+th:first-child{width:29%}
+th:nth-child(2){width:39%}
+tbody{border-bottom:2px solid #bacdd2;scroll-margin-top:.8rem}
+tbody:target{outline:2px solid #167258}
+tbody tr+tr td{padding-top:0}
+summary{font-weight:650;padding:.4rem .6rem;background:#f0f5f6}
+summary span{font-weight:400;font-size:.94rem}
+.no{color:#97430e}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+section{min-width:0;padding:.4rem .75rem}
+ol{margin:.25rem 0;padding-left:1.8rem}
+.answer{padding:.5rem .75rem;background:#edf7f1}
+svg{width:100%;max-width:22rem;display:block;margin:auto}
+path,rect{stroke:#134665;stroke-width:2;stroke-linecap:round;fill:none}
+text,circle{fill:#123b54;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:760px){
+ thead{display:none}table,tbody,tr,td,th{display:block;width:100%!important}
+ th,td{padding:.4rem}tbody{padding:.6rem 0}.pair{grid-template-columns:1fr}
+}
+@media print{
+ body{padding:0;font-size:10pt}nav{display:none}a{color:inherit;text-decoration:none}
+ thead{background:none;color:inherit}tbody,section{break-inside:avoid}summary{list-style:none}
+}
+</style>
+<header>
+<h1>科学教师选练表 <small>R745 · 一至六年级 · 31 组 62 题</small></h1>
+<p>按教材年级选课，展开每组查看基础题、迁移题、配图和答案。23 组与知识点主年级相同，8 组可借低年级教材复习。</p>
+<p>原课标对照与教材出处分列。25 组在同一课标条款下登记了两道题，6 组未共同登记。教材页码只适用于列出的版本。外部原页需联网。</p>
+</header>
+<nav aria-label="筛选及打印" hidden>
+<label>教材年级 <select id="year"><option value="">全部</option>
+<option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<label>课标 <select id="shared"><option value="">全部</option><option value="yes">共同登记</option><option value="no">未共同登记</option></select></label>
+<input type="search" id="term" placeholder="组号、题号或关键词" aria-label="组号、题号或关键词">
+<button id="clear">重置</button><button id="open">展开所选</button><button id="close">收起所选</button>
+<button id="print">打印所选</button><output id="count" aria-live="polite"></output>
+</nav>
+<table aria-label="科学教材及题组">
+<thead><tr><th scope="col">知识点与年级</th><th scope="col">教材与印刷页</th><th scope="col">两题共同课标</th></tr></thead>
+<!--ROWS-->
+</table>
+<script>
+const byId = id => document.getElementById(id);
+const rows = [...document.querySelectorAll('tbody')];
+const year = byId('year'), shared = byId('shared'), term = byId('term');
+function filter() {
+  const query = term.value.trim().toLowerCase();
+  let n = 0;
+  for (const row of rows) {
+    row.hidden = (year.value && row.dataset.year !== year.value)
+      || (shared.value && row.dataset.shared !== shared.value)
+      || !row.textContent.toLowerCase().includes(query);
+    if (!row.hidden) n++;
+  }
+  byId('count').textContent = n + ' 组 · ' + (2*n) + ' 题';
+  byId('print').disabled = !n;
+}
+function reset() {
+  year.value = shared.value = term.value = '';
+  filter();
+}
+function expand(open) {
+  for (const row of rows) if (!row.hidden) row.querySelector('details').open = open;
+}
+function follow() {
+  const row = rows.find(item => item.id === location.hash.slice(1));
+  if (!row) return;
+  if (row.hidden) reset();
+  row.querySelector('details').open = true;
+  row.scrollIntoView();
+}
+year.onchange = shared.onchange = term.oninput = filter;
+byId('clear').onclick = reset;
+byId('open').onclick = () => expand(true);
+byId('close').onclick = () => expand(false);
+byId('print').onclick = () => { expand(true); window.print(); };
+window.addEventListener('hashchange', follow);
+for (const row of rows) row.querySelector('th a').onclick = () => { row.querySelector('details').open = true; };
+document.querySelector('nav').hidden = false;
+filter();
+follow();
+</script>
+</html>

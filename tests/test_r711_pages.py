@@ -78,7 +78,12 @@ class PageReview(unittest.TestCase):
     def test_cross_readings_keep_their_unassigned_entry(self):
         tasks = read(ROOT / 'content/practice/politics-cross-reading.json')
         self.assertEqual(len(tasks), 18)
+        # R745 also pairs the lift discussion on p. 40. Check its new
+        # placement independently while preserving all five R711 matches.
+        lift, = [p for p in read(ROOT / 'handoff/R745/pages.json') if p['id'] == 'V099']
+        self.assertEqual(lift['printed'], 40)
         shared = 0
+        added = 0
         for row in tasks:
             entries = self.topics[row['topic']]['editions']
             on_page = [e for e in entries if e['volume'] == row['volume'] and
@@ -86,11 +91,18 @@ class PageReview(unittest.TestCase):
             original, = [e for e in on_page if not e.get('diagnostic_questions')]
             self.assertTrue(original['location'])
             if len(on_page) > 1:
-                shared += 1
                 self.assertEqual(len(on_page), 2)
+                if (row['topic'], row['reference']) == (lift['topic'], lift['reference']):
+                    paired, = [e for e in on_page if e.get('diagnostic_questions')]
+                    self.assertEqual(paired['chapter'], lift['chapter'])
+                    self.assertEqual(paired['diagnostic_questions'], lift['questions'])
+                    added += 1
+                    continue
+                shared += 1
                 self.assertTrue(any(p['topic'] == row['topic'] and p['reference'] == row['reference']
                                     for p in self.other))
         self.assertEqual(shared, 5)
+        self.assertEqual(added, 1)
 
     def test_politics_earlier_grade_requires_a_bridge_and_an_original(self):
         check = VERIFY['politics_check']

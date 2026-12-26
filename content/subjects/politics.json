@@ -121,6 +121,21 @@
             "politics.externality-cost-incidence.r740-imf-p38-basic",
             "politics.externality-cost-incidence.r740-imf-p38-transfer"
           ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "选择性必修2 法律与生活",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第一单元 民事权利与义务",
+          "chapter": "综合探究 · 加装电梯给谁带来便利和负担 · 第40页",
+          "location": "印刷第40页（PDF第45页）。探究二对照加装电梯的便利、费用与采光和噪声顾虑。复习如何找出决定之外受影响的人。投标计分、施工时段及住户未参与合同为题设，教材未给损失定价或补偿标准。",
+          "reference": "https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=45",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.externality-cost-incidence.r745-p40-basic",
+            "politics.externality-cost-incidence.r745-p40-transfer"
+          ]
         }
       ]
     },
@@ -6318,6 +6333,21 @@
             "politics.kant-hegel-feuerbach-questions-and-texts.r711-n1-f17-basic",
             "politics.kant-hegel-feuerbach-questions-and-texts.r711-n1-f17-transfer"
           ]
+        },
+        {
+          "name": "康德《纯粹理性批判》（Stanford课程原文摘选，英译）",
+          "volume": "第二版导言",
+          "grade": 12,
+          "band": "高中",
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "第二版导言第一节 · B1 · 第41页",
+          "location": "印刷第41页（PDF第63页）。课程节选的 P 041 标记、导言标题和第二版首段与 Norman Kemp Smith 英译本（Macmillan，1929 年）书影相合。读上栏，区分认识从经验开始与认识的全部来源。下栏属于第一版。",
+          "reference": "https://aakashl.com/wp-content/uploads/2024/07/kant-first-critique-kemp-smith.pdf#page=63",
+          "reader": "https://web.stanford.edu/class/history34q/readings/Kant/CritiquePreface.html",
+          "diagnostic_questions": [
+            "politics.kant-hegel-feuerbach-questions-and-texts.reader-kant-19-basic",
+            "politics.kant-hegel-feuerbach-questions-and-texts.reader-kant-19-transfer"
+          ]
         }
       ]
     },
@@ -6380,6 +6410,21 @@
           "diagnostic_questions": [
             "politics.marx-feuerbach-sensuous-social-practice.pep-b4-u1-p13-basic",
             "politics.marx-feuerbach-sensuous-social-practice.pep-b4-u1-p13-transfer"
+          ]
+        },
+        {
+          "name": "马克思《关于费尔巴哈的提纲》（W. Lough英译，莫斯科进步出版社1969年版）",
+          "volume": "《马克思恩格斯选集》英文本卷一",
+          "grade": 12,
+          "band": "高中",
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "《关于费尔巴哈的提纲》第一、二条 · 第13页",
+          "location": "印刷第13页（PDF第10页）。进步出版社三卷本第一卷，1969 年首印，实查 1973 年第二印。篇首页未排页码，目录列第13页，紧随页标14。第一条对照直观和感性活动，第二条讨论实践检验。1976 年第三印同为印刷第13页，在另一文件第14页。译名据网页，书影未单署译者。网页与书影有措辞差异，按书影设问。",
+          "reference": "https://www.marxists.org/archive/marx/works/sw/progress-publishers/sw-v1.pdf#page=10",
+          "reader": "https://www.marxists.org/archive/marx/works/1845/theses/theses.htm",
+          "diagnostic_questions": [
+            "politics.marx-feuerbach-sensuous-social-practice.course-o3-4-4-basic",
+            "politics.marx-feuerbach-sensuous-social-practice.course-o3-4-4-transfer"
           ]
         }
       ]
@@ -16928,6 +16973,38 @@
       "correct": 0,
       "hint": "先从检测结果推算需要几台，再给每台加上检修费。",
       "feedback": "两台二手机合计花费2×（300＋40）＝680元，一台新机650元。二手机单价虽低，本例在同样放映场次下多花30元。"
+    },
+    {
+      "id": "politics.externality-cost-incidence.r745-p40-basic",
+      "topic": "politics.externality-cost-incidence",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "居民楼准备加装电梯。部分住户盼着出门更方便，楼旁另一栋楼的住户没有参与签约，却担心施工的噪声。要检查安装报价有没有漏算旁人受到的影响，应先核实哪一项？",
+      "options": [
+        "签约住户预计能节省多少上下楼时间",
+        "邻楼住户在哪些时段会被施工声打扰，报价是否考虑了这部分影响",
+        "施工单位购买电梯设备所付的货款"
+      ],
+      "correct": 1,
+      "hint": "先分清谁参与签约，再找可能承担影响的其他人。",
+      "feedback": "邻楼住户不参与签约，也可能承受噪声。需要核实影响是否发生及是否已计入报价。节省时间是使用者的收益，货款属于安装方支出。"
+    },
+    {
+      "id": "politics.externality-cost-incidence.r745-p40-transfer",
+      "topic": "politics.externality-cost-incidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "另一小区的两份电梯施工方案质量和工期相同。甲的报价较低，但夜间作业会打扰附近居民。乙的报价稍高，全部在白天施工。原来只按报价选方案。哪种修改能让夜间扰民的影响进入选择过程？",
+      "options": [
+        "把报价换算成每户分摊额，仍按金额最低选",
+        "在公告中写明两种作业时段，仍只按报价选",
+        "把受扰户数和夜间作业时长纳入评分，受扰越严重扣分越多，再和报价一起比较"
+      ],
+      "correct": 2,
+      "hint": "判断居民受影响的程度会不会改变方案排序。",
+      "feedback": "把夜间影响计入评分后，减少扰民也会提高方案得分。换算金额或仅公布时段，不会改变只看报价的规则。没有具体权重，不能断言哪一份中选。"
     }
   ]
 }

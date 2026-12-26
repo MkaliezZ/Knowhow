@@ -2,6 +2,23 @@
 from pathlib import Path
 import json
 
+TIDE_CORRECTIONS = {
+    row['id']: row for row in json.loads(
+        (Path(__file__).resolve().parents[1] / 'handoff/R745/corrections.json').read_bytes())
+}
+
+
+def current_tide_entry(topic, entry):
+    """Apply only the two documented locator corrections to frozen science entries."""
+    for row in TIDE_CORRECTIONS.values():
+        if (topic, entry['name'], entry['volume']) != (row['topic'], row['name'], row['volume']):
+            continue
+        if any(entry[field] != value for field, value in row['before'].items()):
+            raise ValueError(f"Incorrect original locator for {row['id']}")
+        return {**entry, **row['after']}
+    return entry
+
+
 CHANGE = json.loads((Path(__file__).resolve().parents[1] / 'handoff/R730/changes.json').read_bytes())['M1136']
 EIGHT = json.loads((Path(__file__).resolve().parents[1] / 'handoff/R733/changes.json').read_bytes())
 

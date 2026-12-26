@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlencode
 
+from archive_placements import current_tide_entry
 from check_r689_sessions import serve
 from check_r692_sessions import ROOT, answer, chapters, exercise, read
 
@@ -199,7 +200,7 @@ def old_chapters(topics):
     if (any(e.get('diagnostic_questions') for _, e in previous)
             or sum(bool(d['edition'].get('diagnostic_questions')) for d in deferred) != 0):
         raise ValueError('Unexpected pair in an old science edition')
-    previous.extend((d['topic'], d['edition']) for d in deferred)
+    previous.extend((d['topic'], current_tide_entry(d['topic'], d['edition'])) for d in deferred)
     if (len(previous), len(deferred), len({k for k, _ in previous})) != (63, 60, 60):
         raise ValueError('Missing original or deferred science scopes')
     scopes = set()

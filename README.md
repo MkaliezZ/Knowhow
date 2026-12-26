@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R744（正式版）
+## 当前进度 · R745（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,882 道诊断题**和 **57,664 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、492 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,882 道诊断题**和 **57,664 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、494 道诊断题。
+
+**R745 分册原页核查与选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R745/Knowhow-R745-handoff.zip) · [使用说明](handoff/R745/README.md) · [逐项核查表](handoff/R745/review.csv)
+
+科学、信息科技、生物、思想政治和艺术共补齐 **9 处同版原页题组**。18 道题中，12 道新增，6 道沿用原题。解压后打开 `student/index.html`，选 `V203`，看菜豆萌发的六个阶段能否证明种子换个方向摆放也会得到同样的结果。教师可用组号查答案和课标，另有 [31 组科学选练](handoff/R745/science/README.md)和[潮位观测练习](handoff/R745/tides/README.md)。
+
+[全库仍待核 218 处](handoff/R745/remaining.json)，其中一至九年级数学与英语的 21 处包括新版 PEP 六下 20 处和数学网页 1 处。此次只复查这两科的来源，题库和 R744 正式版保持不变。
 
 五四学制道德与法治一上 16 课、三下 12 课和五下 12 课均可按原页选练。平台目录快照 1779292744 中，一至九年级数学 175 条、三至九年级英语 377 条在用记录均已关联原页题组。另保留 1 条历史英语记录。七年级地理 20 条、地理图册 18 条和生物学 18 条记录均已配题。八年级全部 134 条目录记录均有原页题组。九年级全部 79 条目录记录均有原页题组。数学和英语一至九年级的 9,601 个在库知识点均可查到课标条目或预备级课堂活动、题组和年级适用的关联路径。已登记的九科知识点都有基础题、迁移题、同科关联和跨科路径。
 
@@ -63,7 +69,7 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 解压后打开 `index.html`。输入组号后点击“跨科追问”。用 `M082` 练习按百分比和百分点分别改写校刊标题。用 `E001` 读懂无风时的供电预案，算出营灯能亮几个整晚。给学生分发整个 `student` 文件夹，让他们打开其中的 `练习.html`。在 R741 归档版中，教师可用“全年级复习题号”查询一至九年级两科的 9,586 个知识点，其中 **8,165 个可直接跨科复习**，1,421 个先复习一个同科知识点。
 
-“分册选练”另列 21 组、84 道题，可对照原选题和有印刷页依据的其他版本题组。20 组对应同一知识点，`V241` 只迁移授权范围判断。[227 处原册页证](handoff/R740/remaining.json)仍待核实，异版页码单独保留。
+“分册选练”另列 21 组、84 道题，可对照原选题和有印刷页依据的其他版本题组。20 组对应同一知识点，`V241` 只迁移授权范围判断。当时的 [227 处原册页证](handoff/R740/remaining.json)待核实，异版页码单独保留。
 
 **R740 按页选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R740/Knowhow-R740-handoff.zip) · [使用说明](handoff/R740/README.md) · [分年级统计](handoff/R740/grades.csv) · [校验值](handoff/R740/state.json)
 
@@ -71,7 +77,7 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 解压后打开 `index.html`。输入 `P005`，比较两张比例尺不同的图上怎样计算绿地占比。输入 `P006`，读懂游记中的推荐语和入场须知中的要求。学生只需接收 `student` 文件夹。在 R740 归档版中，教师可点“全年级复习题号”查询一至九年级数学和英语的 9,586 个知识点，其中 **8,051 个可直接跨科复习**，1,535 个先复习一个同科知识点。
 
-R739 的 243 处分册记录中，16 处已补齐同版原页题组，另为 2017 年专题汇编单独配题。[仍待核实同版页证的 227 处](handoff/R740/notes.md)含英语 20 处、数学 15 处。信息科技两项已有教材原页，课标暂按转录核对，原 PDF 仍待复核。教师包的“分册课标选练”表保留原题号，并为全部 227 处列出共同登记在同一条课标下的基础题和迁移题。
+R739 的 243 处分册记录中，16 处已补齐同版原页题组，另为 2017 年专题汇编单独配题。[R740 归档时待核的 227 处](handoff/R740/notes.md)含英语 20 处、数学 15 处。信息科技两项已有教材原页，课标暂按转录核对，原 PDF 仍待复核。教师包的“分册课标选练”表保留原题号，并为全部 227 处列出共同登记在同一条课标下的基础题和迁移题。
 
 **R739 分册选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R739/Knowhow-R739-handoff.zip) · [使用说明](handoff/R739/README.md) · [题量与校验值](handoff/R739/state.json)
 
@@ -277,6 +283,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R745 交接说明](handoff/R745/README.md) · [分册离线练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R745/Knowhow-R745-handoff.zip) · [核查表](handoff/R745/review.csv)
 - [R744 交接说明](handoff/R744/README.md) · [师生网页选练](handoff/R744/Knowhow-R744-handoff.zip) · [分年级统计](handoff/R744/grades.csv) · [核对记录](handoff/R744/state.json)
 - [R743 交接说明](handoff/R743/README.md) · [数学与英语离线跨科选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R743/Knowhow-R743-handoff.zip) · [分年级统计](handoff/R743/grades.csv)
 - [R742 交接说明](handoff/R742/README.md) · [一、二年级离线练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R742/Knowhow-R742-handoff.zip) · [分年级统计](handoff/R742/grades.csv)

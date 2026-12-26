@@ -1,18 +1,21 @@
 # 普通高中思想政治七册学生用书原页选练
 
-七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。另外，《经济与社会》和《当代国际政治与经济》各有一项综合探究，《法律与生活》另补一项综合探究。以下 110 个入口各有一道基础题和一道迁移题。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
+七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。按“统编版普通高中思想政治”登记，七册共有 146 条带题组的记录。同一组题从原课名和页内任务进入时只计一次，按基础题和迁移题的题号去重共 143 组。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
+
+表中“首批活动”保留最初 110 个入口的统计，含《哲学与文化》第 13、18 页两项另以“人教版普通高中思想政治（必修支撑页）”登记的活动。后三列按当前统编版登记统计，末列按册次和知识点去重，同一知识点在不同册次分别计数。
 
 本页按印刷页码编排。电子书文件页序比印刷页大 5，例如《法律与生活》印刷第 97 页对应文件第 102 页。课堂案例的设问和选项由本库编写。 [课标要求与题证](../standards/politics.md) · [财经、法律与哲学专题原页](politics-senior-source-readings.md)
 
-| 册次 | 编号课次 | 原页活动 |
-| --- | ---: | ---: |
-| [必修1 中国特色社会主义](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c7c07640-970b-4def-814a-0f77eba4a2d9&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 6 |
-| [必修2 经济与社会](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 11 |
-| [必修3 政治与法治](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=507cf8b4-327e-41ad-9f6d-babb59f5eef1&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 |
-| [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 20 |
-| [选择性必修1 当代国际政治与经济](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9cee6cbd-4ce9-43a2-b884-895dafd832af&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 |
-| [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 20 |
-| [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 25 |
+| 册次 | 编号课次 | 首批活动 | 配题记录 | 不同题组 | 已配题知识点／登记知识点 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [必修1 中国特色社会主义](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c7c07640-970b-4def-814a-0f77eba4a2d9&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 6 | 6 | 6 | 6/6 |
+| [必修2 经济与社会](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 11 | 33 | 31 | 30/36 |
+| [必修3 政治与法治](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=507cf8b4-327e-41ad-9f6d-babb59f5eef1&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 | 25 | 25 | 25/26 |
+| [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 20 | 18 | 18 | 18/18 |
+| [选择性必修1 当代国际政治与经济](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9cee6cbd-4ce9-43a2-b884-895dafd832af&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 | 14 | 14 | 14/14 |
+| [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 20 | 25 | 24 | 24/25 |
+| [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 25 | 25 | 25 | 25/25 |
+| **合计** | **58** | **110** | **146** | **143** | **142/150** |
 
 ## 必修1 中国特色社会主义
 
@@ -34,13 +37,31 @@
 | 第一课 我国的生产资料所有制 | [第 4 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=9) | 分别核对生产资料归属、分配方式和生产安排 |
 | 第一课 我国的生产资料所有制 | [第 9 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=14) | 区分企业的出资构成与企业间的购销关系 |
 | 第二课 我国的社会主义市场经济体制 | [第 15 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=20) | 沿图示分别判断供给和需求变化对价格的压力 |
+| 第二课 我国的社会主义市场经济体制 | [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/20.jpg) | 按有限投入辨认做出选择时放弃的最佳可行方案 |
+| 第二课 我国的社会主义市场经济体制 | [第 15 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=20) | 联系价格信号和资源限制，核算放弃另一订单的收益 |
 | 第二课 我国的社会主义市场经济体制 | [第 16 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=21) | 用独立的供给和需求记录检验同一涨价现象的解释 |
 | 第二课 我国的社会主义市场经济体制 | [第 19 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=24) | 从消费是否相互排斥和能否排除付费者以外的人辨认公共物品 |
+| 第二课 我国的社会主义市场经济体制 | [第 20 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=25) | 找出交易之外的得失，再结合第 23 页判断公共措施的作用 |
 | 第二课 我国的社会主义市场经济体制 | [第 23 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=28) | 以使用者的需要检验公共服务效果 |
 | 第二课 我国的社会主义市场经济体制 | [第 24 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=29) | 按主体辨认经营者的市场响应和政府宏观调控 |
+| 第二课 我国的社会主义市场经济体制 | [第 24 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=29) | 固定消费组合和数量，区分单项价格变化与组合总价变化 |
+| 第二课 我国的社会主义市场经济体制 | [第 24 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=29) | 把财政收入、预算安排和实际支出分别列账 |
 | 第二课 我国的社会主义市场经济体制 | [第 25 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=30) | 按实施主体及措施区分货币政策与商业银行信贷 |
+| 综合探究 构建高水平社会主义市场经济体制 | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/33.jpg) | 用履约与公开记录核查企业诚信 |
 | 第三课 我国的经济发展 | [第 32 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=37) | 对照教材家乡调查，用同口径指标解释发展质量 |
+| 第三课 我国的经济发展 | [第 36 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=41) | 用使用次数与维护资料比较消费选择 |
+| 第三课 我国的经济发展 | [第 39 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/44.jpg) | 追踪生产方式变化对投入配置的影响 |
+| 第三课 我国的经济发展 | [第 40 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/45.jpg) | 用积压和缺货记录识别供给结构问题 |
+| 第三课 我国的经济发展 | [第 41 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/46.jpg) | 按同一产品跟踪乡村三类产业衔接 |
+| 第四课 我国的个人收入分配与社会保障 | [第 44 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/49.jpg) | 先识别收款方再分类分配记录 |
+| 第四课 我国的个人收入分配与社会保障 | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/51.jpg) | 按收入来源区分劳动、经营、财产和转移 |
 | 第四课 我国的个人收入分配与社会保障 | [第 48 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=53) | 依照收入来源区分劳动报酬与社会转移支付 |
+| 第四课 我国的个人收入分配与社会保障 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/54.jpg) | 用付款来由识别志愿公益安排 |
+| 第四课 我国的个人收入分配与社会保障 | [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/56.jpg) | 用筹资和用途辨别同一风险下的两类保障 |
+| 第四课 我国的个人收入分配与社会保障 | [第 52 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/57.jpg) | 按支持目的分开基本救助与福利服务 |
+| 第四课 我国的个人收入分配与社会保障 | [第 52 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=57) | 用后续就业与岗位需求评价培训效果 |
+| 第四课 我国的个人收入分配与社会保障 | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/58.jpg) | 在时间轴上区分覆盖扩大与制度整合 |
+| 第四课 我国的个人收入分配与社会保障 | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/59.jpg) | 用连续期间的资金来源与支出承诺检验保障的可持续性 |
 | 综合探究 践行社会责任 促进社会进步 | [第 57 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=62) | 从制造业职工的操作和技术改进记录辨认劳动贡献 |
 
 ## 必修3 政治与法治
@@ -61,6 +82,7 @@
 | 第八课 法治中国建设 | [第 91 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=96) | 从公开标准和办事记录分析程序监督 |
 | 第九课 全面推进依法治国的基本要求 | [第 97 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=102) | 按行为和主体区分立法、执法、司法与守法 |
 | 第九课 全面推进依法治国的基本要求 | [第 104 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=109) | 从程序公正与结果公正分析当事人的参与机会 |
+| 第九课 全面推进依法治国的基本要求 | [第 105 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=110) | 区分审判机关、法官任职条件与审判职责 |
 
 ## 必修4 哲学与文化
 
@@ -124,6 +146,7 @@
 | 第三课 订约履约诚信为本 | [第 23 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=28) | 从协议当事人及格式条款约束理解合同生效的边界 |
 | 第三课 订约履约诚信为本 | [第 24 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=29) | 沿买卖双方往来区分询价、明确要约与承诺 |
 | 第四课 侵权责任与权利界限 | [第 33 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=38) | 从行为、损害和因果关系辨明需要的证据 |
+| 第一单元 综合探究 · 探究二 | [第 40 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=45) | 从加装电梯的便利、费用及采光和噪声顾虑辨认合同之外受影响的人 |
 | 第五课 在和睦家庭中成长 | [第 44 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=49) | 依亲属关系和给付方向区分赡养与抚养 |
 | 第六课 珍惜婚姻关系 | [第 51 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=56) | 以依法登记的记录判断婚姻关系成立的依据 |
 | 第七课 做个明白的劳动者 | [第 62 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=67) | 对照劳动合同条款核对报酬及履行材料 |
@@ -133,13 +156,17 @@
 | 第九课 纠纷的多元解决方式 | [第 87 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=92) | 按被诉行为区分民事、行政和刑事诉讼 |
 | 第十课 诉讼实现公平正义 | [第 89 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=94) | 用可能影响公正审理的情形理解回避制度 |
 | 第十课 诉讼实现公平正义 | [第 89 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=94) | 按辩护职责区分当事方意见和法院裁判 |
+| 第十课 诉讼实现公平正义 | [第 89 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=94) | 按案件类型与帮助对象区分诉讼代理人和辩护人 |
+| 第十课 诉讼实现公平正义 | [第 89 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=94) | 对照委托范围辨认代理词中谁在为谁发言 |
 | 第十课 诉讼实现公平正义 | [第 90 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=95) | 区分法律援助的申请和案件的实体结果 |
 | 第十课 诉讼实现公平正义 | [第 90 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=95) | 从法律援助事例分析法律服务如何帮助当事人参与程序 |
 | 第十课 诉讼实现公平正义 | [第 93 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=98) | 按庭审流程区分事实调查、辩论和裁判 |
 | 第十课 诉讼实现公平正义 | [第 93 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=98) | 对照相关链接区分宣读起诉书和作出判决 |
 | 第十课 诉讼实现公平正义 | [第 97 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=102) | 核对行政机关对被诉行政行为承担的举证责任 |
-
+| 综合探究 感受司法公正 | [第 98 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=103) | 在模拟法庭中区分法院机构与法官的审判职责 |
 | 综合探究 感受司法公正 | [第 99 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199.t/zh-CN/1664451235049/transcode/image/104.jpg) | 用质证记录与裁判理由评析模拟庭审 |
+
+R745 的第 40 页两题借本册案例复习必修2《经济与社会》内容要求 1.3。施工时段和住户是否签约由题面另给。书页没有给出损失定价或补偿标准。
 
 第99页原图为国家平台同册第104张书影，保留旧第88页登记与第十课入口。这里训练课堂庭审记录的证据与说理分析，沿用两道已有题；不要求学生处理真实诉讼，也不把教材引述条号当作当前法律适用意见。
 
@@ -186,7 +213,7 @@
 
 第48页按同品同质的记录，分别算每小时产量和每件劳动时间。统一单位后两者互为倒数；总产量更多，不一定每劳动小时的产量也更多。数学中的倒数检验帮助核对两个数值和单位。题目不据生产率替个人计算工资或作经济建议。[第48页原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/53.jpg)
 
-本次新增2个知识点、4道教材专属选择题和2个原课名入口，实际独立活动为2项。《必修2 经济与社会》已登记23→25、同册已配11→13，原12个未配保持；道德与法治原5处缺口也维持。课堂讨论须保留学生自己的时间线、计算与解释，选择题不替代调查或实践验收。
+该批次新增 2 个知识点、4 道教材专属选择题和 2 个原课名入口，实际独立活动为 2 项。《必修2 经济与社会》当时登记数从 23 增至 25，同册配题数从 11 增至 13，仍有 12 处待配。道德与法治当时另有 5 处待配。课堂讨论须保留学生自己的时间线、计算与解释，选择题不替代调查或实践验收。
 
 ## 必修3社区公共事务与法治记录原页选练
 

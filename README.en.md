@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R744 (release)
+## Current status · R745 (development)
 
-The core graph contains **27,434 topics**, **156,882 diagnostic questions** and **57,664 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 492 diagnostic questions.
+The core graph contains **27,434 topics**, **156,882 diagnostic questions** and **57,664 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 494 diagnostic questions.
+
+**R745 practice by textbook page** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R745/Knowhow-R745-handoff.zip) · [Guide](handoff/R745/README.md) · [Review table](handoff/R745/review.csv)
+
+**Nine entries now have a pair of questions tied to a page in the listed edition** across science, information technology, biology, senior politics and arts. Twelve questions are new and six reuse existing items. Extract the archive, open `student/index.html` and choose `V203`. Can six stages of bean germination show what happens if the seed starts in a different position? Teachers can look up answers and standards by ID, explore [31 other science pairs](handoff/R745/science/README.md) and use [hourly tide observations](handoff/R745/tides/README.md).
+
+[218 entries still need evidence](handoff/R745/remaining.json). These include the same 21 entries in Grades 1–9 math and English, covering 20 activities in the new Grade 6 PEP English book and one math web page. The source review left the math and English question banks and the R744 release unchanged.
 
 In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. Catalog snapshot 1779292744 links exercises to textbook pages for all 175 active math records in Grades 1–9 and 377 active English records in Grades 3–9. One historical English record is also retained. All 20 Grade 7 geography records, 18 atlases and 18 biology records now have page-linked exercises. All 134 Grade 8 catalog records have page-linked exercises. All 79 Grade 9 catalog records now have page-linked exercises. The Grades 1–9 index lists standards or preparatory classroom activities, question pairs and grade-appropriate links for all 9,601 registered math and English topics. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path.
 
@@ -63,7 +69,7 @@ All **370 math topics and 744 English topics in Grade 6** now link directly to r
 
 Extract the archive and open `index.html`. After entering each code, select “跨科追问” (cross-subject prompt). Try `M082` to rewrite a school headline using percentages and percentage points, or `E001` to read a backup power plan and calculate how many full nights a battery can run the camp lights. Share the entire `student` folder with learners and ask them to open `练习.html`. In the R741 archive, teachers can use “全年级复习题号” to look up all 9,586 math and English topics in Grades 1–9. **8,165 link directly to another subject** and 1,421 go through a topic in the same subject.
 
-“分册选练” offers 21 additional sets with 84 questions. Switch between “原选题” (original selections) and “异版题” (exercises linked to printed pages in other editions). Twenty sets cover the same topic. `V241` focuses on the scope of permission. Page references for [227 original records](handoff/R740/remaining.json) remain unverified. The workbook lists pages from other editions separately.
+“分册选练” offers 21 additional sets with 84 questions. Switch between “原选题” (original selections) and “异版题” (exercises linked to printed pages in other editions). Twenty sets cover the same topic. `V241` focuses on the scope of permission. At that point [227 original records](handoff/R740/remaining.json) still lacked page evidence. The workbook lists pages from other editions separately.
 
 **R740 Practice by textbook page** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R740/Knowhow-R740-handoff.zip) · [Instructions](handoff/R740/README.md) · [Grade totals](handoff/R740/grades.csv) · [Checksums](handoff/R740/state.json)
 
@@ -71,7 +77,7 @@ This update adds five Grade 6 math topics, three Grade 6 English topics and one 
 
 Extract the workbook and open `index.html`. Try `P005` to compare area shares on maps drawn to different scales, or `P006` to distinguish a travel recommendation from an entry requirement. Share only the `student` folder with learners. In the R740 archive, select “全年级复习题号” to look up all 9,586 math and English topics in Grades 1–9. **8,051 have a direct cross-subject review** and 1,535 start with a topic in the same subject.
 
-The new page evidence resolves 16 of the 243 entries flagged in R739. A separate 2017 print collection has its own exercises. [227 entries still need evidence from the matching volume](handoff/R740/notes.md), including 20 in English and 15 in math. Two information technology entries rely on a curriculum transcription pending access to the original PDF. The teacher table “分册课标选练” keeps the original IDs and lists a basic and a transfer question under one curriculum entry for each of the 227 records.
+The new page evidence resolves 16 of the 243 entries flagged in R739. A separate 2017 print collection has its own exercises. [227 entries needed evidence from the matching volume at R740](handoff/R740/notes.md), including 20 in English and 15 in math. Two information technology entries rely on a curriculum transcription pending access to the original PDF. The teacher table “分册课标选练” keeps the original IDs and lists a basic and a transfer question under one curriculum entry for each of the 227 records.
 
 **R739 Practice by volume** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R739/Knowhow-R739-handoff.zip) · [Instructions](handoff/R739/README.md) · [Counts and checksum](handoff/R739/state.json)
 
@@ -277,6 +283,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R745 handoff](handoff/R745/README.md) · [Offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R745/Knowhow-R745-handoff.zip) · [Review table](handoff/R745/review.csv)
 - [R744 handoff](handoff/R744/README.md) · [Workbook](handoff/R744/Knowhow-R744-handoff.zip) · [Grade counts](handoff/R744/grades.csv) · [Verification data](handoff/R744/state.json)
 - [R743 handoff](handoff/R743/README.md) · [Offline cross-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R743/Knowhow-R743-handoff.zip) · [Grade counts](handoff/R743/grades.csv)
 - [R742 handoff](handoff/R742/README.md) · [Grades 1 and 2 offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R742/Knowhow-R742-handoff.zip) · [Grade counts](handoff/R742/grades.csv)
