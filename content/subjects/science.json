@@ -17862,6 +17862,21 @@
             "science.ephemeral-tide-repeat-record.original-records-grade-6-p84-basic",
             "science.ephemeral-tide-repeat-record.original-records-grade-6-p84-transfer"
           ]
+        },
+        {
+          "name": "香港大学出版社（科学拓展阅读）",
+          "volume": "風雲可測 – 香港天文台與社會的變遷",
+          "grade": 6,
+          "band": "小学",
+          "unit": "地球与宇宙",
+          "chapter": "第4章 城市的现代化 · 印刷第255页 · 图4.10 对读实测潮位与理论潮位，比较低谷间隔",
+          "location": "印刷第255页（第4章PDF文件第12页）。图4.10对读2001年7月5至6日的实测潮位与无风暴潮时的理论潮位。实测线在台风期间有连续起伏。三次明显低谷约在5日4时、5日18时和6日5时，按小时估读，不能据此推定固定间隔。图注没有指明单一站名。此书另作六年级读图材料，不补人教版图2.28页码。",
+          "reference": "https://www.hko.gov.hk/en/publica/gen_pub/files/WeatheringTheStorm-4.pdf#page=12",
+          "reader": "https://www.hko.gov.hk/en/publica/gen_pub/files/WeatheringTheStorm-4.pdf",
+          "diagnostic_questions": [
+            "science.ephemeral-tide-repeat-record.r753-p255-basic",
+            "science.ephemeral-tide-repeat-record.r753-p255-transfer"
+          ]
         }
       ]
     },
@@ -114847,6 +114862,40 @@
       "correct": 0,
       "hint": "留意裁书签以前，哪一份先变成了纸浆。",
       "feedback": "第一份从旧纸浆重新成了纸。剪下小鱼和折纸条都还在用原来那张纸，只是形状变了。"
+    },
+    {
+      "id": "science.ephemeral-tide-repeat-record.r753-p255-basic",
+      "topic": "science.ephemeral-tide-repeat-record",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "香港天文台提供的潮位图上，蓝线是实测潮位，另一条线表示假如没有风暴潮时的潮位。2001年7月6日清晨，蓝线先降后升，上午10时达到约3.6米。哪条记录符合图意？",
+      "options": [
+        "清晨过后潮位回升，10时实测潮位约为3.6米",
+        "清晨过后潮位回升，10时两条线相差约3.6米",
+        "清晨过后潮位回升，清晨到10时共涨了约3.6米",
+        "清晨过后潮位回升，10时无风暴潮的理论潮位约为3.6米"
+      ],
+      "correct": 0,
+      "hint": "先认清哪条线记录了实际情况，再分清一个时刻的读数和两个读数的差。",
+      "feedback": "蓝线在清晨出现低谷后回升。3.6米是10时的实测潮位。求这段时间涨了多少要减去清晨的读数，比较两条线也要取同一时刻的两个读数相减。"
+    },
+    {
+      "id": "science.ephemeral-tide-repeat-record.r753-p255-transfer",
+      "topic": "science.ephemeral-tide-repeat-record",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "沿同一条实测潮位曲线读出三次明显低谷，约在7月5日4时、5日18时和6日5时。小明猜每两次相邻低谷都恰好隔12小时。用这三个估读时刻检验，哪项判断合适？",
+      "options": [
+        "两段都约隔12小时，足以证明每次都恰好隔12小时",
+        "前一段约隔14小时，后一段约隔13小时，两段都比12小时长",
+        "前一段约隔14小时，后一段约隔11小时，不支持每次都恰好隔12小时",
+        "前一段约隔14小时，后一段约隔5小时，跨过午夜只算第二天"
+      ],
+      "correct": 2,
+      "hint": "相邻两次低谷要分两段算。跨过午夜的一段，先算到24时再接着算。",
+      "feedback": "5日4时到18时约14小时。18时到午夜约6小时，再到6日5时约5小时，合计约11小时。图中能看到反复涨落，但这两段的估读结果不支持固定为12小时。"
     }
   ]
 }

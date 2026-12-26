@@ -81,10 +81,11 @@ fromHash();
 def exercise(code, index, question):
     if question['type'] == 'number':
         label = ('01　基础题', '02　迁移题')[index]
-        return (f'<fieldset><legend><span class="kind">{label}</span>{escape(question["prompt"])}</legend>'
+        html = (f'<fieldset><legend><span class="kind">{label}</span>{escape(question["prompt"])}</legend>'
                 f'<label class="number">填数<input type="number" name="{code}-{index}" step="any" '
                 f'inputmode="decimal"><span>{escape(question["unit"])}</span></label></fieldset>')
-    html = STUDENT['_exercise'](code, index, question)
+    else:
+        html = STUDENT['_exercise'](code, index, question)
     if question.get('figure'):
         # Inline HTML already gives SVG its namespace. Keep the accessible title.
         svg = figure_svg(question['figure']).decode().replace(' xmlns="http://www.w3.org/2000/svg"', '', 1)

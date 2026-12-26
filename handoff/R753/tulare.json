@@ -1,0 +1,55 @@
+{
+  "id": "V053",
+  "topic": "geography.tulare-lake-landsat-date-match-and-flood-interpretation",
+  "grade": 12,
+  "checked": "2026-12-26",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "article": {
+    "url": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
+    "sha256": "329a6c3b87bf3acaeccaa56e797c5c872d251e32e38679846125d2392b4b0119",
+    "locator": "NASA Earth Observatory 第一组双图及首段图像说明。网页第 1540 行分别说明两图的观测日、卫星、传感器与假彩色。网页第二组为 Aqua 的 MODIS 时间序列。",
+    "section_sha256": "c27971429e8730f7154bab88975e70c5722b003d432e8c10708727a7ce970e31",
+    "section_extract": "本次响应的 HTML 第 1540 行原字节，含段落标签，不含行尾。整页摘要与 R751 不同，两期观测日期、卫星及传感器仍见此段。"
+  },
+  "observations": [
+    {
+      "date": "2023-02-01",
+      "platform": "LANDSAT_9",
+      "instrument_in_caption": "OLI-2",
+      "nasa_figure": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli2_2023032_lrg.jpg",
+      "wrs_path": "042",
+      "wrs_row": "035",
+      "scene_id": "LC90420352023032LGN01",
+      "utc": "2023-02-01T18:34:35.471701Z",
+      "product": "LC09_L2SP_042035_20230201_20230311_02_T1_SR",
+      "source": {
+        "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr/items/LC09_L2SP_042035_20230201_20230311_02_T1_SR",
+        "sha256": "8301f568e0394b15f0db4fd97ebbc524dd883d5f0c1179600b9ce0a99c69feda",
+        "printed": null,
+        "pdf": null
+      }
+    },
+    {
+      "date": "2023-04-30",
+      "platform": "LANDSAT_8",
+      "instrument_in_caption": "OLI",
+      "nasa_figure": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli_2023120_lrg.jpg",
+      "wrs_path": "042",
+      "wrs_row": "035",
+      "scene_id": "LC80420352023120LGN00",
+      "utc": "2023-04-30T18:33:35.744289Z",
+      "product": "LC08_L2SP_042035_20230430_20230509_02_T1_SR",
+      "source": {
+        "url": "https://landsatlook.usgs.gov/stac-server/collections/landsat-c2l2-sr/items/LC08_L2SP_042035_20230430_20230509_02_T1_SR",
+        "sha256": "8ec77e7949e583309924fee45f6f460df34bd064957ddc0b09860e40b7085fe0",
+        "printed": null,
+        "pdf": null
+      }
+    }
+  ],
+  "method": "在 USGS Landsat Collection 2 Level-2 Surface Reflectance 目录按两日 UTC 检索。湖盆内取样范围为西经 119.76° 至 119.72°、北纬 36.02° 至 36.06°。两个日期各返回一景，轨道号和行号相同。用单景元数据的观测时间与卫星编号对照 NASA 说明。",
+  "limit": "影像产品号来自同区域同日的 USGS 目录。NASA 未在图注中给出制图产品号或具体处理流程，不能据此认定使用的就是这两个处理版本。时间是场景元数据时间，不能当成图中某一点的精确过境时刻。原网页没有固定印刷页。",
+  "previous_response_sha256": "c97f223295cfacc48e5e23791501a5afa241830d86b0364a49c0e80e3b136187"
+}

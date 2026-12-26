@@ -19,21 +19,27 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R752 (development)
+## Current status · R753 (development)
 
-The core graph contains **27,434 topics**, **156,914 diagnostic questions** and **57,669 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 508 diagnostic questions.
+The core graph contains **27,434 topics**, **156,924 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 508 diagnostic questions.
+
+**R753 primary science and senior geography** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R753/Knowhow-R753-handoff.zip) · [Guide](handoff/R753/README.md) · [Pair index](handoff/R753/review.csv)
+
+**Six pairs add 12 questions**. Grade 6 science students read tide graphs. Grade 12 geography students use a star chart, compare navigation systems and check field records. A separate review draws 22 existing questions into six same-subject and five cross-subject pairs. Open `index.html` and search for `V205` to compare intervals between low points. Share only the `student` folder with students.
+
+Teachers can open `tide.html` to switch between 13 and 73 [hourly observations from Quarry Bay](handoff/R753/README.md#潮位互动图) and explore what a short record can show. Two new links connect subjects. All six pairs use alternate publications. [200 original source entries remain open](handoff/R751/remaining.json), including 43 with alternate practice. [The 21 math and English entries](handoff/R753/priority.json) remain open. Both banks and release R744 are unchanged.
 
 **R752 senior geography and computing source checks** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R752/Knowhow-R752-handoff.zip) · [Guide](handoff/R752/README.md) · [Pair index](handoff/R752/review.csv)
 
 **Two Grade 12 geography pairs add four questions**. Six existing geography and biology questions form the review. Unzip the workbook and open `index.html`. Search for `V051` to compare rainfall, root-zone moisture and river flow during drought recovery. In `V056`, match oxygen saturation extremes by station ID and use the biology review to explain daily changes. Share only the `student` folder with students.
 
-[Five computing activities](handoff/R752/mobile.json) now have section, task and source-line references. The geography page numbers belong to the two reports. [200 original source entries remain open](handoff/R751/remaining.json), including 37 with alternate practice. The 21 pending math and English entries, both banks and release R744 are unchanged.
+[Five computing activities](handoff/R752/mobile.json) now have section, task and source-line references. The geography page numbers belong to the two reports. [200 original source entries were open at R752](handoff/R751/remaining.json), including 37 with alternate practice. The 21 pending math and English entries, both banks and release R744 are unchanged.
 
 **R751 senior biology, chemistry and geography** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R751/Knowhow-R751-handoff.zip) · [Guide](handoff/R751/README.md) · [Pair index](handoff/R751/review.csv)
 
 **Five pairs cover ten questions**. Grade 11 biology reuses two questions. Grade 12 chemistry adds six and geography adds two. A separate review draws on 20 existing questions in five same-subject and five cross-subject pairs. Unzip the workbook, open `index.html` and search for `V031`. Decide whether recycled feed counts as a fresh input, then check the geography review for double counting of reused water. Share only the `student` folder with students.
 
-We verified [V132](handoff/R751/evidence.json) on journal page 2293 and mapped both biology questions to the curriculum. Four pairs use alternate publications. Two new links connect geography to chemistry. [200 original source entries remain open](handoff/R751/remaining.json), including 35 with alternate practice and the 21 pending entries for Grades 1–9 math and English. Both banks and release R744 are unchanged.
+We verified [V132](handoff/R751/evidence.json) on journal page 2293 and mapped both biology questions to the curriculum. Four pairs use alternate publications. Two new links connect geography to chemistry. [200 original source entries were open at R751](handoff/R751/remaining.json), including 35 with alternate practice and the 21 pending entries for Grades 1–9 math and English. Both banks and release R744 are unchanged.
 
 **R750 primary science and senior geography** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R750/Knowhow-R750-handoff.zip) · [Guide](handoff/R750/README.md) · [Pair index](handoff/R750/review.csv)
 
@@ -319,6 +325,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R753 handoff](handoff/R753/README.md) · [Offline primary science and senior geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R753/Knowhow-R753-handoff.zip) · [Pair index](handoff/R753/review.csv)
 - [R752 handoff](handoff/R752/README.md) · [Offline senior geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R752/Knowhow-R752-handoff.zip) · [Pair index](handoff/R752/review.csv)
 - [R751 handoff](handoff/R751/README.md) · [Offline senior biology, chemistry and geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R751/Knowhow-R751-handoff.zip) · [Pair index](handoff/R751/review.csv)
 - [R750 handoff](handoff/R750/README.md) · [Offline primary science and senior geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R750/Knowhow-R750-handoff.zip) · [Pair index](handoff/R750/review.csv)

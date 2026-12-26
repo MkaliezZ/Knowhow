@@ -1,0 +1,371 @@
+[
+  {
+    "id": "V037",
+    "topic": "geography.polaris-direction-and-latitude-with-horizon-correction",
+    "questions": [
+      "geography.polaris-direction-and-latitude-with-horizon-correction.r753-p18-basic",
+      "geography.polaris-direction-and-latitude-with-horizon-correction.r753-p18-transfer"
+    ],
+    "review_grade": 12,
+    "same": {
+      "topic": "geography.night-sky-chart-time-place-and-facing",
+      "title": "用地点、日期和朝向校准星图",
+      "subject": "地理",
+      "topic_grade": 12,
+      "grade": 12,
+      "end_grade": 12,
+      "name": "人教版普通高中课程标准实验教科书（2005年版）",
+      "volume": "选修1 宇宙与地球",
+      "chapter": "第一章第一节 天体和星空 · 第14页 · 用地点、日期和朝向校准星图",
+      "reference": "https://www.dljs.net/uploads/allimg/rjxx1/14.jpg",
+      "location": "印刷第 14 页 · 对准活动星图上的观测日期、时刻和地平方位，比较不同纬度窗口看到的天空。",
+      "printed": 14,
+      "standard": "moe-senior-geography-2025",
+      "section": "高中选修1 · 天文学基础 · 1.1",
+      "standard_reference": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%887%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "questions": [
+        "geography.night-sky-chart-time-place-and-facing.q1",
+        "geography.night-sky-chart-time-place-and-facing.q3"
+      ],
+      "link": {
+        "prerequisite": "geography.night-sky-chart-time-place-and-facing",
+        "unlocks": "geography.polaris-direction-and-latitude-with-horizon-correction",
+        "strength": "required",
+        "reason": "先认识地平与方位，才能把指星方向投影至地平以取北向。"
+      },
+      "figures": []
+    },
+    "cross": {
+      "topic": "science.read-planisphere-date-time-and-facing-direction",
+      "title": "按观测日期、时刻和朝向使用活动星图",
+      "subject": "科学",
+      "topic_grade": 6,
+      "grade": 6,
+      "end_grade": 6,
+      "name": "人教/鄂教版（2017课标）",
+      "volume": "六年级下册",
+      "chapter": "第10课 认识星空 · 同时校对活动星图的日期、观测时刻和方位（第42页）",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/93aeceec-7684-462b-93d0-4dc12fd4c515.t/zh-CN/1772437176531/transcode/image/45.jpg",
+      "location": "印刷第42页（教材平台第45图）。活动星图的说明依次要求对准日期和时刻，再面对实际观测方向持图，对照窗口中的星空。",
+      "printed": 42,
+      "standard": "moe-science-2025",
+      "section": "第三学段 · 印刷第73页 · 宇宙中的地球：在星图上认出星群图案、图上方位及北极星方向",
+      "standard_reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120235347.webp",
+      "questions": [
+        "science.read-planisphere-date-time-and-facing-direction.hubei6l-p42-basic",
+        "science.read-planisphere-date-time-and-facing-direction.hubei6l-p42-transfer"
+      ],
+      "link": {
+        "prerequisite": "science.read-planisphere-date-time-and-facing-direction",
+        "unlocks": "geography.polaris-direction-and-latitude-with-horizon-correction",
+        "strength": "helpful",
+        "reason": "从对照星图必须核对日期、时刻和朝向，过渡到夜空查北向并用当地地平线改正北极星的高度读数。"
+      },
+      "figures": []
+    }
+  },
+  {
+    "id": "V050",
+    "topic": "geography.gnss-constellations-receiver-and-positioning-timing-services",
+    "questions": [
+      "geography.gnss-constellations-receiver-and-positioning-timing-services.r753-p48-basic",
+      "geography.gnss-constellations-receiver-and-positioning-timing-services.r753-p48-transfer"
+    ],
+    "review_grade": 12,
+    "same": {
+      "topic": "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock",
+      "title": "用传播时间与几何关系解释 GNSS 求位置",
+      "subject": "地理",
+      "topic_grade": 12,
+      "grade": 12,
+      "end_grade": 12,
+      "name": "人教版（2003课标实验教材·历史版本）",
+      "volume": "选修7 地理信息技术应用",
+      "chapter": "第四章第一节 什么是GPS · 第48页 · 用传播时间与几何关系解释 GNSS 求位置",
+      "reference": "https://www.dljs.net/uploads/allimg/rjxx7/48.jpg",
+      "location": "印刷第 48 页 · 读卫星发射和地面接收信号的测距示意，用课堂给定的传播时间与钟差条件理解定位。",
+      "printed": 48,
+      "standard": "moe-senior-geography-2025",
+      "section": "高中选修8 · 地理信息技术应用 · 8.9",
+      "standard_reference": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%887%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "questions": [
+        "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock.q1",
+        "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock.q3"
+      ],
+      "link": {
+        "prerequisite": "geography.gnss-constellations-receiver-and-positioning-timing-services",
+        "unlocks": "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock",
+        "strength": "required",
+        "reason": "知道系统与接收机提供时空服务后，学习一组信号怎样约束用户位置。"
+      },
+      "figures": [
+        "geography.gnss-signal-flight-time-pseudorange-and-receiver-clock.q3"
+      ]
+    },
+    "cross": {
+      "topic": "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link",
+      "title": "用有源、无源和隔离对照检验电磁波能量或信号的传递",
+      "subject": "物理",
+      "topic_grade": 11,
+      "grade": 12,
+      "end_grade": 12,
+      "name": "人教版（2017课标）",
+      "volume": "选择性必修第二册",
+      "chapter": "第四章 电磁振荡与电磁波 · 电磁场与电磁波 · 用有源、无源和隔离对照检验电磁波能量或信号的传递",
+      "reference": "https://jks-ai.bdfz.net/pdf/2ee7d7fa-1920-4d37-a179-91d5fd59b8c1#page=83",
+      "location": "印刷第 78 页 · 第四章 电磁振荡与电磁波第 2 节 · 用有源、无源和隔离对照检验电磁波能量或信号的传递",
+      "printed": 78,
+      "standard": "moe-senior-physics-2025",
+      "section": "必修3 · 3.3.4 电磁波的实验证据及电磁场（印刷第19页）",
+      "standard_reference": "https://www.enjoyphysics.cn/Article3616",
+      "questions": [
+        "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link.q1",
+        "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link.q3"
+      ],
+      "link": {
+        "prerequisite": "physics.infer-electromagnetic-wave-transfer-from-emitter-receiver-controls-without-a-material-link",
+        "unlocks": "geography.gnss-constellations-receiver-and-positioning-timing-services",
+        "strength": "helpful",
+        "reason": "从发射端、传播路径和接收端解释卫星定位。接收机在开阔处收到导航信号，不等于它已经通过移动网络下载了地图。"
+      },
+      "figures": []
+    }
+  },
+  {
+    "id": "V058",
+    "topic": "geography.landscape-transect-match-slope-cover-drainage-and-use",
+    "questions": [
+      "geography.landscape-transect-match-slope-cover-drainage-and-use.r753-p33-basic",
+      "geography.landscape-transect-match-slope-cover-drainage-and-use.r753-p33-transfer"
+    ],
+    "review_grade": 12,
+    "same": {
+      "topic": "geography.latitudinal-zonation-heat-gradient-and-matched-transects",
+      "title": "用纬向样带检验自然带随热量的分异",
+      "subject": "地理",
+      "topic_grade": 11,
+      "grade": 11,
+      "end_grade": 11,
+      "name": "人教版（普通高中）",
+      "volume": "选择性必修1 自然地理基础",
+      "chapter": "第五章 自然环境的整体性与差异性 · 第二节 自然环境的地域差异性 · 用纬向样带检验自然带随热量的分异",
+      "reference": "https://jks-ai.bdfz.net/pdf/373d48bd-c1b4-4edd-b148-628713692ba3#page=92",
+      "location": "印刷第 87 页 · 第五章 自然环境的整体性与差异性 · 第二节 自然环境的地域差异性 · 用纬向样带检验自然带随热量的分异",
+      "printed": 87,
+      "standard": "moe-senior-geography-2025",
+      "section": "高中选择性必修1 · 自然地理基础 · 1.9",
+      "standard_reference": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%887%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "questions": [
+        "geography.latitudinal-zonation-heat-gradient-and-matched-transects.q1",
+        "geography.latitudinal-zonation-heat-gradient-and-matched-transects.q3"
+      ],
+      "link": {
+        "prerequisite": "geography.latitudinal-zonation-heat-gradient-and-matched-transects",
+        "unlocks": "geography.landscape-transect-match-slope-cover-drainage-and-use",
+        "strength": "helpful",
+        "reason": "先用纬向样带图读出观测梯度，再把沙丘表的坡度、其他环境量和植被记录按同站同刻配对。"
+      },
+      "figures": []
+    },
+    "cross": {
+      "topic": "biology.ecology-quadrat-random-placement-boundary-and-strata",
+      "title": "用随机样方、边界规则和分层权重减少密度偏差",
+      "subject": "生物",
+      "topic_grade": 11,
+      "grade": 11,
+      "end_grade": 11,
+      "name": "人教版",
+      "volume": "选择性必修2 生物与环境",
+      "chapter": "第1 章 种群及其动态 · 第5页 · 用随机样方、边界规则和分层权重减少密度偏差",
+      "reference": "https://jks-ai.bdfz.net/pdf/825baab7-f0ea-4a90-9b4a-513f338e2484#page=14",
+      "location": "印刷第 5 页 · 从样方调查读取抽样位置与计数边界。",
+      "printed": 5,
+      "standard": "moe-senior-biology-2025",
+      "section": "课程目标 · 科学探究（第 7 页）",
+      "standard_reference": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=10",
+      "questions": [
+        "biology.ecology-quadrat-random-placement-boundary-and-strata.q1",
+        "biology.ecology-quadrat-random-placement-boundary-and-strata.q3"
+      ],
+      "link": {
+        "prerequisite": "biology.ecology-quadrat-random-placement-boundary-and-strata",
+        "unlocks": "geography.landscape-transect-match-slope-cover-drainage-and-use",
+        "strength": "helpful",
+        "reason": "样方范围和布点方式决定覆盖率的观测单位，跨站对照应保留这些条件。"
+      },
+      "figures": [
+        "biology.ecology-quadrat-random-placement-boundary-and-strata.q3"
+      ]
+    }
+  },
+  {
+    "id": "V059",
+    "topic": "geography.geomorphic-form-measurement-width-height-repeat-and-error",
+    "questions": [
+      "geography.geomorphic-form-measurement-width-height-repeat-and-error.r753-p30-basic",
+      "geography.geomorphic-form-measurement-width-height-repeat-and-error.r753-p30-transfer"
+    ],
+    "review_grade": 12,
+    "same": {
+      "topic": "geography.field-profile-chainage-elevation-and-vertical-exaggeration",
+      "title": "用观测点横距和高程绘制景观剖面",
+      "subject": "地理",
+      "topic_grade": 12,
+      "grade": 12,
+      "end_grade": 12,
+      "name": "北佐治亚大学出版社（高中地理选修拓展）",
+      "volume": "Laboratory Manual for Introductory Geology（地质学入门实验手册）",
+      "chapter": "等高线与剖面 · 将沿线位置与高程画在同一剖面",
+      "reference": "https://web.ung.edu/media/university-press/Laboratory%20Manual%20for%20Introductory%20Geology%20Updated%20061620.pdf#page=55",
+      "location": "印刷第 51 页 · 图 3.6",
+      "printed": 51,
+      "standard": "moe-senior-geography-2025",
+      "section": "高中选修9 · 地理野外实习 · 9.4",
+      "standard_reference": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%887%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "questions": [
+        "geography.field-profile-chainage-elevation-and-vertical-exaggeration.ung-profile-stations-basic",
+        "geography.field-profile-chainage-elevation-and-vertical-exaggeration.ung-profile-stations-transfer"
+      ],
+      "link": {
+        "prerequisite": "geography.field-profile-chainage-elevation-and-vertical-exaggeration",
+        "unlocks": "geography.geomorphic-form-measurement-width-height-repeat-and-error",
+        "strength": "required",
+        "reason": "使用统一剖面与基准把宽度和高差落实到可复核读数。"
+      },
+      "figures": [
+        "geography.field-profile-chainage-elevation-and-vertical-exaggeration.ung-profile-stations-basic"
+      ]
+    },
+    "cross": {
+      "topic": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
+      "title": "按量程、分度值和形状选长度测量工具",
+      "subject": "物理",
+      "topic_grade": 8,
+      "grade": 8,
+      "end_grade": 8,
+      "name": "人教版（2022课标）",
+      "volume": "八年级上册",
+      "chapter": "第一章 机械运动 · 第1节 长度和时间的测量 · 按量程、分度值和形状选长度测量工具",
+      "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/19.jpg",
+      "location": "印刷第 12 页 · 比较量程与分度值，并结合被测物体的形状选用工具。",
+      "printed": 12,
+      "standard": "moe-physics-2025",
+      "section": "运动和相互作用 · 机械运动和力 · 2.2.1 测量、估测长度和时间（印刷第15页）",
+      "standard_reference": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/694506ca7abb7/1766131402_5026_48431.pdf#page=18",
+      "questions": [
+        "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape.q1",
+        "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape.q3"
+      ],
+      "link": {
+        "prerequisite": "physics.pick-a-length-measuring-tool-by-checking-range-resolution-and-surface-shape",
+        "unlocks": "geography.geomorphic-form-measurement-width-height-repeat-and-error",
+        "strength": "helpful",
+        "reason": "沿鼓丘剖面量宽度前，先根据预计跨度和记录精度选择测量工具，再固定测线和端点，才便于比较各次结果。"
+      },
+      "figures": []
+    }
+  },
+  {
+    "id": "V060",
+    "topic": "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers",
+    "questions": [
+      "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r753-p9-basic",
+      "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r753-p9-transfer"
+    ],
+    "review_grade": 12,
+    "same": {
+      "topic": "geography.select-viewing-distance-and-angle-for-landform-evidence",
+      "title": "为看清峰群轮廓或岩壁细部选择视点",
+      "subject": "地理",
+      "topic_grade": 12,
+      "grade": 12,
+      "end_grade": 12,
+      "name": "人教版（普通高中课程标准实验教科书）",
+      "volume": "选修3 旅游地理（历史版）",
+      "chapter": "第三章第二节 旅游景观欣赏的方法 · 第35页 · 为看清峰群轮廓或岩壁细部选择视点",
+      "reference": "https://www.dljs.net/uploads/allimg/rjxx3/35.jpg",
+      "location": "印刷第 35 页 · 根据观察对象的尺度和遮挡条件，解释为什么改变距离、俯仰或方位。",
+      "printed": 35,
+      "standard": "moe-senior-geography-2025",
+      "section": "高中必修 · 地理1 · 1.4",
+      "standard_reference": "https://www.scmlzx.net/uploadfile/2025/1110/%EF%BC%887%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.pdf",
+      "questions": [
+        "geography.select-viewing-distance-and-angle-for-landform-evidence.tourism-35-basic",
+        "geography.select-viewing-distance-and-angle-for-landform-evidence.tourism-35-transfer"
+      ],
+      "link": {
+        "prerequisite": "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers",
+        "unlocks": "geography.select-viewing-distance-and-angle-for-landform-evidence",
+        "strength": "helpful",
+        "reason": "标注视点、比例和前后层次，有助于判断速写包含了整段谷形还是一侧岩壁。"
+      },
+      "figures": []
+    },
+    "cross": {
+      "topic": "science.look-from-other-side-hidden-part",
+      "title": "换一个观察位置发现被挡住的部件",
+      "subject": "科学",
+      "topic_grade": 1,
+      "grade": 1,
+      "end_grade": 1,
+      "name": "人教/鄂教版（2017课标）",
+      "volume": "一年级上册",
+      "chapter": "第2课 袋子里面有什么 · 印刷第8页 · 补看被挡住的部分再核对",
+      "reference": "https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%B8%80%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=11",
+      "location": "印刷第8页（PDF文件第11页）。原页请学生打开袋子核对观察结果，图中有水果和球。题中另设遮挡照片，练习指出还需要看哪一面。",
+      "printed": 8,
+      "standard": "moe-science-2025",
+      "section": "第一学段 · 印刷第9–10页 · 学段目标：科学思维",
+      "standard_reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118713643.webp",
+      "questions": [
+        "science.look-from-other-side-hidden-part.r699-p8-basic",
+        "science.look-from-other-side-hidden-part.r699-p8-transfer"
+      ],
+      "link": {
+        "prerequisite": "science.look-from-other-side-hidden-part",
+        "unlocks": "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers",
+        "strength": "helpful",
+        "reason": "根据不同视点的信息发现遮挡，并区分可见与待补记录。"
+      },
+      "figures": []
+    }
+  },
+  {
+    "id": "V205",
+    "topic": "science.ephemeral-tide-repeat-record",
+    "questions": [
+      "science.ephemeral-tide-repeat-record.r753-p255-basic",
+      "science.ephemeral-tide-repeat-record.r753-p255-transfer"
+    ],
+    "review_grade": 6,
+    "same": {
+      "topic": "science.weather-time-location-record",
+      "title": "在天气观察中同时标明时间、地点和可见现象",
+      "subject": "科学",
+      "topic_grade": 2,
+      "grade": 2,
+      "end_grade": 2,
+      "name": "人教/鄂教版（2017课标）",
+      "volume": "二年级下册",
+      "chapter": "第1课 各种各样的天气 · 印刷第5页 · 给天气符号找到正确的日期、地点和时段",
+      "reference": "https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C.pdf#page=7",
+      "location": "印刷第5页（PDF文件第7页）。原页给出天气符号与一周天气记录示例。题中增加地点和早午记录，练习为同一次观察填写对应格。",
+      "printed": 5,
+      "standard": "moe-science-2025",
+      "section": "第一学段 · 印刷第11页 · 学段目标：探究实践（3）",
+      "standard_reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118741897.webp",
+      "questions": [
+        "science.weather-time-location-record.r700-p5-basic",
+        "science.weather-time-location-record.r700-p5-transfer"
+      ],
+      "link": {
+        "prerequisite": "science.weather-time-location-record",
+        "unlocks": "science.ephemeral-tide-repeat-record",
+        "reason": "先用地点和时刻解释为什么两份现场记录会不同，再从同一潮位站的多时刻记录判断持续涨落和一阵波浪的区别。",
+        "strength": "helpful"
+      },
+      "figures": []
+    },
+    "cross": null
+  }
+]

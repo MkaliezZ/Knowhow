@@ -1,0 +1,102 @@
+{
+  "checked": "2026-12-26",
+  "scope": "V109、V224–V243",
+  "counts_as_original_page": false,
+  "confirmed_activities": [],
+  "reason": "21 处均保持原状。未取得 2024 年审定六下学生用书可独立核实所需活动的新增正文或版权页。V109 仍是未见固定分页的 Ratio Sharing 原站文章。",
+  "new_exclusions": [
+    {
+      "kind": "index",
+      "sources": [
+        {
+          "url": "https://tiyuanshe.com/textbook/hanjia-yuxi/",
+          "sha256": "e626733a910648c10c6605e74eaf5faac7732463f9f63105da0f499395fc667b",
+          "locator": "第 65 行是吴欣主编 PEP 人教版六年级英语分类。第 69 行常见问题第 2 问说明采用现有 2026 版，后续随官方更新。",
+          "printed": null,
+          "pdf": null
+        }
+      ],
+      "reason": "2027 寒假是专题时间，分类未给审定标识、学生用书印刷页及活动正文，无法据此判断已公开修订版六下。"
+    },
+    {
+      "kind": "index",
+      "sources": [
+        {
+          "url": "https://www.niefanxi.com/xxjc/2412.html",
+          "sha256": "46d3083cd80ea936b7c1bc6a1465e20e15a29eced811f4deca065ccea3af07b0",
+          "locator": "第 9 行标题、24 行 og:image 及第 285 行吴欣主编的 PEP 六年级下册书名。",
+          "printed": null,
+          "pdf": null
+        },
+        {
+          "url": "https://www.niefanxi.com/uploads/20261022/bde0411cc10df5b8b2ac81f4ee5dcd1d.jpg",
+          "sha256": "699012b0c198f18323e4b28f5c026b5328d9990f4c4e54faa6e3cd82aee434c5",
+          "locator": "书影封面左上方为教育部审定 2013，中间为三年级起点英语六年级下册。",
+          "printed": null,
+          "pdf": null
+        }
+      ],
+      "reason": "展示的是旧版封面，不能确认 2024 年审定本。未据预览推断其他文件内容。"
+    }
+  ],
+  "rechecked": [
+    {
+      "base": "handoff/R749/priority.json",
+      "sources": {
+        "C0": {
+          "url": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json",
+          "sha256": "640e4e0199c70e95758c644f908689f4fabd2503de8826e9e06a8c29cfd1a1d8"
+        },
+        "C1": {
+          "url": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_100.json",
+          "sha256": "6bb8ad20d8bb35afd745d3729056df94cfd6782dc50890aba02968d181811fee"
+        },
+        "C2": {
+          "url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_101.json",
+          "sha256": "02c8edc209037c01187830364d0efcbe4057955e6fff04d9ff377e3f6045e7b3"
+        },
+        "C3": {
+          "url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_102.json",
+          "sha256": "758711003ea59b9b9fa6fe3c1936c685fc3172f8f2d1b8c923ad3b041e000e37"
+        },
+        "C4": {
+          "url": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_103.json",
+          "sha256": "7c917706cb3bce502075d78b5b95441604fc7d6e2fc400c10aec42b4edb4e8ea"
+        },
+        "M1": {
+          "url": "https://www.mathsisfun.com/numbers/ratio-share.html",
+          "sha256": "48a3879af1cf060228d68396dc17b67e58bef2621529ab4979c194fb5fb6662c"
+        },
+        "S0": {
+          "url": "https://www.yeyulingfeng.com/a/1392731.html",
+          "sha256": "1404809c763dc029b23dfbfc055ea4d591017b619c6d9c667667f1f43b3341b4"
+        }
+      },
+      "reason": "重取目录版本 1779292744 和 4 个分片、数学原文、英语公开样本入口，均逐项符合原摘要。"
+    },
+    {
+      "base": "handoff/R732/pep.md",
+      "sources": [
+        {
+          "url": "https://img.bim99.cn/img/10333/2026-11-30/10333_17960089004372.webp",
+          "sha256": "f0384598bfdfed2f4c2dd43a7d8147da020f3601aee4d132b448417130a72c84",
+          "locator": "2024 年审定六下封面。",
+          "printed": null,
+          "pdf": null
+        },
+        {
+          "url": "https://img.bim99.cn/img/10333/2026-11-30/10333_17960089362797.webp",
+          "sha256": "13bc5fd9fc1c3ebcccc41fa04bf8f86c40e4bfcec54c13e0a20da19b26b8e561",
+          "locator": "四单元起页 2、14、26、38，总复习起页 50，附录短剧起页 69。",
+          "printed": null,
+          "pdf": null
+        }
+      ],
+      "reason": "第二组书影 SHA-256 均符合 R732，目录不作为活动原页。"
+    }
+  ],
+  "publisher": {
+    "url": "https://www.pep.com.cn/zslth/yyptzy/",
+    "locator": "人教社英语教材数字配套资源。浏览器可见第一组从三上至六上共七册，未列六下。未取得可重算摘要的网页响应。"
+  }
+}

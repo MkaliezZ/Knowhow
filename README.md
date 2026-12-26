@@ -19,21 +19,27 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R752（开发版）
+## 当前进度 · R753（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,914 道诊断题**和 **57,669 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、508 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,924 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、508 道诊断题。
+
+**R753 小学科学与高中地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R753/Knowhow-R753-handoff.zip) · [使用说明](handoff/R753/README.md) · [逐组核查表](handoff/R753/review.csv)
+
+**6 组、12 道新题**。六年级科学读潮位曲线，高三地理用星图辨北、核对卫星导航系统和野外记录。复习卷另选 22 道已有题，同科 6 组、跨科 5 组。解压后打开 `index.html`，搜 `V205` 比较相邻低谷的间隔。给学生只发 `student` 文件夹。
+
+教师可打开 `tide.html`，在[鲗鱼涌实测记录](handoff/R753/README.md#潮位互动图)的 13 个和 73 个整点间切换，检验短时观测能否说明涨落周期。新增 2 条跨科关联。6 组练习按各自资料登记，[指定来源仍待核 200 处](handoff/R751/remaining.json)，其中 43 处有另册练习。[数学与英语 21 处复核结果](handoff/R753/priority.json)另列，两科题库及 R744 正式版未改。
 
 **R752 高中地理与信息技术资料核查**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R752/Knowhow-R752-handoff.zip) · [使用说明](handoff/R752/README.md) · [逐组核查表](handoff/R752/review.csv)
 
 **高三地理新增 2 组、4 道题**，另选 6 道地理和生物题复习。解压后打开 `index.html`，搜 `V051`，比较降水、农田根区和河道流量的恢复时间。搜 `V056`，按站号配对溶解氧饱和度的高低值，再用生物题解释昼夜变化。给学生只发 `student` 文件夹。
 
-另核对[信息技术 5 处活动](handoff/R752/mobile.json)，教师可按原书小节、任务和源稿行号定位。两份地理报告的页码各归其来源。[指定来源待核 200 处](handoff/R751/remaining.json)，其中 37 处已有另册练习。数学和英语的 21 处保留，两科题库及 R744 正式版未改。
+另核对[信息技术 5 处活动](handoff/R752/mobile.json)，教师可按原书小节、任务和源稿行号定位。两份地理报告的页码各归其来源。[R752 时指定来源待核 200 处](handoff/R751/remaining.json)，其中 37 处已有另册练习。数学和英语的 21 处保留，两科题库及 R744 正式版未改。
 
 **R751 高中生物、化学与地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R751/Knowhow-R751-handoff.zip) · [使用说明](handoff/R751/README.md) · [逐组核查表](handoff/R751/review.csv)
 
 **5 组主练共 10 题**。高二生物沿用 2 道题，高三化学和地理分别新增 6 题和 2 题。另选 20 道已有题组成复习卷，同科和跨科各 5 组。解压后打开 `index.html`，搜 `V031`，先判断回流原料能否算作新投入，再用地理复习题检查回用水有没有重复计算。给学生只发 `student` 文件夹。
 
-生物 [V132](handoff/R751/evidence.json) 核到原刊第 2293 页，两道原题补登课标。另 4 组使用其他出版物，新增 2 条地理到化学的关联。[指定来源尚待核 200 处](handoff/R751/remaining.json)，其中 35 处已有另册练习。一至九年级数学和英语的 21 处仍在清单内，两科题库及 R744 正式版未改。
+生物 [V132](handoff/R751/evidence.json) 核到原刊第 2293 页，两道原题补登课标。另 4 组使用其他出版物，新增 2 条地理到化学的关联。[R751 时指定来源待核 200 处](handoff/R751/remaining.json)，其中 35 处已有另册练习。一至九年级数学和英语的 21 处仍在清单内，两科题库及 R744 正式版未改。
 
 **R750 小学科学与高中地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R750/Knowhow-R750-handoff.zip) · [使用说明](handoff/R750/README.md) · [逐组核查表](handoff/R750/review.csv)
 
@@ -319,6 +325,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R753 交接说明](handoff/R753/README.md) · [小学科学与高中地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R753/Knowhow-R753-handoff.zip) · [逐组核查表](handoff/R753/review.csv)
 - [R752 交接说明](handoff/R752/README.md) · [高中地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R752/Knowhow-R752-handoff.zip) · [逐组核查表](handoff/R752/review.csv)
 - [R751 交接说明](handoff/R751/README.md) · [高中生物、化学与地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R751/Knowhow-R751-handoff.zip) · [逐组核查表](handoff/R751/review.csv)
 - [R750 交接说明](handoff/R750/README.md) · [小学科学与高中地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R750/Knowhow-R750-handoff.zip) · [逐组核查表](handoff/R750/review.csv)
