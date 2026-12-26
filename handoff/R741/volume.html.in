@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R741 · 六年级分册选练 · Knowhow</title>
+<style>
+:root{--ink:#182f36;--quiet:#475e64;--paper:#fffefa;--accent:#006358;--rule:#cedbd8;--soft:#e2f2ec}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f1;color:var(--ink);font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+header,main{max-width:1240px;margin:auto;padding:20px 24px}
+header{padding-bottom:0}
+.top,.row,.controls,nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.top{justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:14px}
+.brand{font:bold 22px Georgia,serif;letter-spacing:-.6px}
+.tag,.meta,small{color:var(--quiet);font-size:14px}
+.tag{font-weight:600;letter-spacing:1px}
+h1,h2,h3,p,ol{margin:0}
+h1{font-size:26px;letter-spacing:1px;margin:18px 0 3px}
+h2{font-size:22px;line-height:1.5;margin:8px 0}
+h3{font-size:17px}
+p+p{margin-top:6px}
+a{color:var(--accent);text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit;max-width:100%;background:white;border:1px solid #9eb3af;border-radius:7px;padding:8px 11px;min-width:0}
+button,select,summary{cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #c8801c;outline-offset:2px}
+button:not(:disabled):hover{border-color:var(--accent);background:var(--soft);color:var(--ink)}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}
+.filters{display:grid;grid-template-columns:150px 180px minmax(200px,1fr) auto;gap:10px;align-items:end;margin-top:18px}
+.filters label{display:grid;gap:4px;min-width:0}
+label span{font-weight:550;font-size:14px}
+main{display:grid;grid-template-columns:318px minmax(0,1fr);align-items:start;gap:18px}
+aside,article{border:1px solid var(--rule);border-radius:14px;background:var(--paper);min-width:0}
+aside{padding:14px}
+#list{max-height:66vh;overflow:auto;display:grid;gap:5px;margin:10px 0}
+#list button{width:100%;overflow-wrap:anywhere;text-align:left;line-height:1.5;border-color:transparent;background:none;font-size:15px}
+#list button[aria-current=true]{border-color:#82afa3;background:var(--soft);color:#064d44}
+#list button:hover{border-color:#82afa3}
+#list small{display:block;color:var(--accent);font-size:13px;font-weight:650}
+nav{justify-content:space-between;font-size:14px}
+article{padding:24px}
+.code{font:650 16px ui-monospace,monospace;color:var(--accent)}
+.controls{margin-top:18px;padding:14px 0;border-block:1px solid var(--rule);font-size:15px}
+.controls button:last-child{margin-left:auto}
+#intro,.modeLabel{font-size:15px}
+#edition,#origin{font-size:14px;margin-top:6px}
+.folio{display:inline-block;background:var(--soft);border-radius:6px;color:#165448;padding:3px 9px;font-size:14px}
+#sources a{display:inline-block;margin-right:15px}
+#sources p,#guide{white-space:pre-wrap}
+#sources .links{margin-top:12px;border-top:1px solid var(--rule);padding-top:10px}
+#guide{font-size:15px;margin-top:15px;border-left:3px solid var(--accent);padding:4px 12px}
+#list span{display:block}
+#list .book{margin-top:3px;color:var(--quiet);font-size:13px}
+.modeLabel{display:none}
+.folio.pending{color:#805013;background:#fff0d6}
+#guide.caution{border-color:#b37321;background:#fff5df}
+.question{padding:21px 0;border-bottom:1px solid var(--rule)}
+.question p{white-space:pre-wrap;font-size:18px;margin-top:8px}
+ol{list-style:upper-alpha;padding:8px 0 0 28px}
+img{display:block;width:auto;max-width:100%;max-height:320px;margin:10px auto}
+audio{display:block;width:100%;max-width:440px;margin-top:12px}
+.line{height:32px;border-bottom:1px solid #99afa9}
+details{margin-top:15px;border-radius:8px;background:#eef4ef;padding:12px 16px}
+summary{font-weight:650;color:var(--accent)}
+details>*+*{margin-top:8px}
+details p,.question details p{font-size:15px;white-space:normal}
+[hidden]{display:none!important}
+@media(max-width:900px){
+ header,main{padding:13px}
+ .filters{grid-template-columns:1fr 1fr}
+ .filters label:last-of-type,.filters button{grid-column:1/-1}
+ main{grid-template-columns:minmax(0,1fr);gap:12px}
+ #list{max-height:153px;overflow:auto}
+ article{padding:16px}
+ h1{font-size:23px}h2{font-size:20px}
+}
+@media(max-width:550px){
+ .controls{display:grid;grid-template-columns:1fr 1fr}
+ .controls button{height:100%;margin:0!important}
+ .controls button:last-child{border-color:var(--accent);grid-column:1/-1}
+}
+@media(max-width:410px){.filters{grid-template-columns:1fr}}
+@page{size:A4;margin:16mm}
+@media print{
+ header,aside,.controls,details,audio{display:none!important}
+ body{background:white;color:black;font-size:11pt}
+ main{display:block;padding:0}
+ article{padding:0;border:none}
+ .modeLabel{display:block;font-weight:700}
+ .folio,.folio.pending,.code,.meta{color:black;background:none;padding:0}
+ h2{font-size:15pt}
+ .question{break-inside:avoid;padding:10px 0}
+ .question p{font-size:12pt}
+ img{max-height:54mm}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <span class="brand">Knowhow</span>
+  <a id="back">返回练习首页</a>
+  <span class="tag" id="role"></span>
+ </div>
+ <h1>R741 · 六年级分册选练</h1>
+ <p class="meta" id="intro"></p>
+ <div class="filters">
+  <label><span>学科</span><select id="subject"><option value="">全部学科</option></select></label>
+  <label><span>两组题的关系</span><select id="relation">
+   <option value="">全部关系</option><option value="same">同一知识点</option><option value="skill">相近能力</option>
+  </select></label>
+  <label><span>组号、知识点、版本、异版页码或练习号</span><input id="search" type="search" placeholder="如 V109、海报、北京版"></label>
+  <button id="reset">清空筛选</button>
+ </div>
+</header>
+<main>
+ <aside>
+  <p id="count" role="status"></p>
+  <div id="list" aria-label="匹配的分册选练"></div>
+ </aside>
+ <article id="card" aria-label="当前练习"></article>
+</main>
+<script id="data" type="application/json"><!--data--></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {rows,questions,solutions}=JSON.parse($('data').textContent);
+const teacher=!!solutions, prefix=teacher?'../student/':'', card=$('card'), list=$('list');
+const modes=['原选题','异版题'];
+function el(parent,tag,text,cls){
+ const node=document.createElement(tag);
+ if(text!=null)node.textContent=text;
+ if(cls)node.className=cls;
+ parent.append(node);
+ return node;
+}
+function link(parent,title,url){
+ const a=el(parent,'a',title);
+ a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+}
+function info(parent,title){
+ const node=el(parent,'details');el(node,'summary',title);return node;
+}
+function relation(row){return row.sameTopic?'同一知识点':'相近能力'}
+function folio(row){return '异版印刷第 '+row.printed+' 页'}
+function original(row){return row.id==='V109'?'网页练习 · 无印刷页码':'项目练习 · 原版页码待核'}
+$('back').href=teacher?'../index.html':'练习.html';
+$('role').textContent=teacher?'教师用书':'学生练习';
+$('intro').textContent=rows.length+' 组。先做原选题，再切换到异版题，比较两次用到的方法。每次各有一道基础题和一道迁移题。印刷页码仅对应异版教材。'+
+ (teacher?'展开查看选题依据和答案。打印时自动隐藏解析和链接。':'可打印当前两题，在纸上作答。');
+for(const subject of new Set(rows.map(r=>r.subject)))el($('subject'),'option',subject);
+function renderSources(row,mode){
+ const d=info(card,'选题依据、异版课标与资料');d.id='sources';
+ el(d,'p','原知识点　'+row.title+' · '+row.topic);
+ el(d,'p','原登记　'+row.edition+' · '+row.volume+' · '+original(row));
+ el(d,'p','异版知识点　'+row.peerTitle+' · '+row.peer);
+ el(d,'p','异版教材　'+row.peerEdition+' · '+row.peerVolume+' · '+row.location);
+ el(d,'p','选题理由　'+row.reason);
+ el(d,'p','异版题课标条目　'+row.section);
+ el(d,'p','异版题学习目标　'+row.outcome);
+ const refs=el(d,'div',null,'links');
+ if(/^https?:\/\//i.test(row.originalReference))link(refs,'原登记资料 ↗',row.originalReference);
+ else el(refs,'p','原登记未附网址。','meta');
+ link(refs,row.printed.includes('–')?'异版教材起始页 ↗':'异版教材原页 ↗',row.reference);
+ link(refs,'学生练习 ↗',prefix+'分册选练.html#'+row.id+'/'+mode);
+}
+function renderQuestion(id){
+ const q=questions[id], box=el(card,'section',null,'question');
+ el(box,'h3',q.mode+'　'+id);
+ el(box,'p',q.prompt);
+ if(q.figure){
+  const img=el(box,'img');img.src=prefix+q.figure;img.alt=q.caption||'配图 '+id;
+ }
+ if(q.caption)el(box,'small',q.caption);
+ if(q.audio){
+  const audio=el(box,'audio');audio.controls=true;audio.preload='none';audio.src=prefix+q.audio;
+  audio.setAttribute('aria-label',id+' 录音');
+ }
+ if(q.options.length){
+  const list=el(box,'ol');for(const x of q.options)el(list,'li',x);
+ }
+ el(box,'div',null,'line');
+ if(q.unit)el(box,'small','单位　'+q.unit);
+ if(teacher){
+  const d=info(box,'查看答案与解析'), s=solutions[id];
+  el(d,'p',s.answer);el(d,'p',s.feedback);
+  if(s.transcript)el(d,'p','录音原文　'+s.transcript);
+  el(d,'p',[s.bankId,...s.sections].join('　'),'meta');
+ }
+}
+function show(row,mode=0){
+ for(const audio of card.querySelectorAll('audio'))audio.pause();
+ card.replaceChildren();
+ for(const b of list.children)b.setAttribute('aria-current',String(b.dataset.code===row?.id));
+ if(!row){el(card,'p','没有匹配的题组。请调整条件或清空筛选。');return}
+ const other=mode===1;
+ const head=el(card,'div',null,'row');
+ el(head,'span',row.id,'code');
+ el(head,'span',row.subject+' · '+row.grade+' 年级选练','meta');
+ el(head,'span',other?folio(row):original(row),other?'folio':'folio pending');
+ el(card,'p',other?row.peerEdition+' · '+row.peerVolume:row.edition+' · '+row.volume,'meta').id='edition';
+ el(card,'h2',other?row.peerTitle:row.title);
+ el(card,'p',relation(row)+' · '+(other?'原选题　'+row.title:'异版题　'+row.peerTitle),'meta').id='origin';
+ const guide=el(card,'div',null,row.sameTopic&&row.peerGrade<=row.grade?'':'caution');
+ guide.id='guide';
+ if(!row.sameTopic)el(guide,'p','两组题对应不同知识点，可比较处理信息时用到的相近能力。');
+ if(row.peerGrade>row.grade)el(guide,'p','拓展练习 · 请在教师指导下选做。');
+ el(guide,'p',row.gradeNote);
+ el(card,'p',modes[mode],'modeLabel');
+ const bar=el(card,'nav',null,'controls');
+ bar.setAttribute('aria-label','练习方式与打印');
+ modes.forEach((label,i)=>{
+  const b=el(bar,'button',label);
+  b.setAttribute('aria-pressed',String(mode===i));
+  b.onclick=()=>{show(row,i);card.querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+ });
+ el(bar,'button','打印当前练习').onclick=()=>window.print();
+ if(teacher)renderSources(row,mode);
+ (other?row.other:row.pair).forEach(renderQuestion);
+}
+function display(hits,selected=hits[0],mode=0){
+ $('count').textContent=hits.length+' / '+rows.length+' 组';
+ list.replaceChildren();
+ for(const row of hits){
+  const b=el(list,'button');b.dataset.code=row.id;
+  el(b,'small',row.id+' · '+row.subject+' · '+relation(row));
+  el(b,'span',row.title);
+  el(b,'span','异版　'+row.peerEdition+' · '+row.peerVolume,'book');
+  b.onclick=()=>show(row);
+ }
+ show(selected,mode);
+ const active=list.querySelector('[aria-current=true]');
+ list.scrollTop=active?active.offsetTop-list.firstElementChild.offsetTop:0;
+}
+const searchable=new Map(rows.map(r=>[r,[r.id,r.title,r.peerTitle,r.edition,r.volume,r.peerEdition,r.peerVolume,
+ folio(r),...r.pair,...r.other].map(x=>x.toLowerCase())]));
+function filter(){
+ const q=$('search').value.trim().toLowerCase(), subject=$('subject').value, rel=$('relation').value;
+ display(rows.filter(r=>(!subject||r.subject===subject)&&(!rel||r.sameTopic===(rel==='same'))&&
+  (!q||searchable.get(r).some(value=>value.includes(q)))));
+}
+function clear(){
+ $('subject').value=$('relation').value=$('search').value='';
+}
+function openHash(){
+ const [id,m]=location.hash.slice(1).split('/');
+ const row=rows.find(r=>r.id===id);
+ clear();display(rows,row,row&&m==='1'?1:0);
+}
+$('subject').onchange=$('relation').onchange=$('search').oninput=filter;
+$('reset').onclick=()=>{clear();filter()};
+window.addEventListener('hashchange',openHash);
+openHash();
+</script>
+</body>
+</html>

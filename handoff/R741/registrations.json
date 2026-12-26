@@ -1,0 +1,321 @@
+[
+  {
+    "id": "V112",
+    "topic": "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design",
+    "grade": 12,
+    "index": 3,
+    "standard": "moe-senior-math-2025",
+    "standard_reference": "https://qn1-next.xuetangonline.com/17853001792031.pdf#page=70",
+    "standard_pages": [
+      67
+    ],
+    "standard_pdf_pages": [
+      70
+    ],
+    "standard_sha256": "f520c1645c88819af0b190192e4b2fc49bbba7da156a82f04adec56c6131c3e1",
+    "section": "选修C类 · 社会调查与数据分析 5（印刷第67页）",
+    "questions": [
+      "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.bnu-survey-p152-transfer"
+    ],
+    "pair": [
+      "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.q1",
+      "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.bnu-survey-p152-transfer"
+    ],
+    "reference": "https://www.statcan.gc.ca/en/customized-products-services/custom-surveys/questions-to-ask",
+    "location": "原网页依次审查应答率、调查对象和名录覆盖。练习从题给人数重建分母，并把结论限于有证据的作答者。",
+    "chapter": "调查读数 · 按有效作答者和抽样框限定百分比",
+    "usage": "十二年级选修，分别标记发出数、回收数、该题有效数。要求在改写调查结论时说明哪些人未被覆盖。",
+    "reason": {
+      "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.q1": "150 份回收中有 30 份漏答，72÷120 得有效回答者中步行者占 60%，核对报告的分母。",
+      "math.elective-write-a-survey-conclusion-whose-claims-can-be-traced-to-denominators-nonresponse-and-design.bnu-survey-p152-transfer": "名录只含持证人，800 人中仅 200 人应答。报告应把 150÷200 得到的 75% 限于应答者，并交代未回收和名录外人群，直接考查报告中的适用范围。"
+    }
+  },
+  {
+    "id": "V113",
+    "topic": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+    "grade": 12,
+    "index": 4,
+    "standard": "moe-senior-math-2025",
+    "standard_reference": "https://qn1-next.xuetangonline.com/17853001792031.pdf#page=58",
+    "standard_pages": [
+      55
+    ],
+    "standard_pdf_pages": [
+      58
+    ],
+    "standard_sha256": "f520c1645c88819af0b190192e4b2fc49bbba7da156a82f04adec56c6131c3e1",
+    "section": "选修A类 · 概率与统计 4(2)（印刷第55页）",
+    "questions": [
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-paired-basic",
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-paired-transfer"
+    ],
+    "pair": [
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-paired-basic",
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-paired-transfer"
+    ],
+    "reference": "https://online.stat.psu.edu/stat200/Lesson08#one-sample-mean",
+    "location": "机构原网页。第 8.2 节在总体标准差未知时以样本标准差构成标准误，第 8.3 节将匹配观测转换成逐对差值后应用单样本均值方法。",
+    "chapter": "STAT 200 8.2–8.3 单样本与配对均值 · 原节选练 · 先保留同对象配对，再对差值做均值检验",
+    "usage": "十二年级选修，先确认观测是否配对，再检查差值的分布条件。以配对差值作单样本均值检验，勿把原始两列视作独立样本。",
+    "reason": {
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-paired-basic": "同一个人提供甲乙两个用时，保留行对应关系并作乙减甲，把平均变化转为差值总体的均值检验。此题只问整理步骤。",
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-paired-transfer": "25 对差值近似正态，以差值样本标准差 5 估计标准误为 1，t＝2.4，直接应用正态总体均值检验。"
+    }
+  },
+  {
+    "id": "V113",
+    "topic": "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null",
+    "grade": 12,
+    "index": 5,
+    "standard": "moe-senior-math-2025",
+    "standard_reference": "https://qn1-next.xuetangonline.com/17853001792031.pdf#page=58",
+    "standard_pages": [
+      55
+    ],
+    "standard_pdf_pages": [
+      58
+    ],
+    "standard_sha256": "f520c1645c88819af0b190192e4b2fc49bbba7da156a82f04adec56c6131c3e1",
+    "section": "选修A类 · 概率与统计 4(2)（印刷第55页）",
+    "questions": [
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-independent-basic",
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-independent-transfer"
+    ],
+    "pair": [
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-independent-basic",
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-independent-transfer"
+    ],
+    "reference": "https://online.stat.psu.edu/stat200/Lesson09#two-independent-means",
+    "location": "机构原网页。原节比较独立两组的样本均值，并在未采用合并方差时将两组的样本方差各除以自己的样本量后相加开方。",
+    "chapter": "STAT 200 9.2 两个独立均值 · 原节选练 · 分清独立两组与配对样本的标准误",
+    "usage": "十二年级选修，与同一人两次测量的情形分开。先确认组间独立、方差未知且未假定齐性，解释使用样本方差的理由。",
+    "reason": {
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-independent-basic": "两批各 36 人且无逐一配对，比较平均用时差应选独立两样本非合并方差 t 方法。仅辨别设计和方法，不据此推断总体服从正态分布。",
+      "math.elective-choose-a-t-test-for-a-means-question-by-checking-unknown-spread-sampling-design-and-distance-from-the-null.r227-stat200-independent-transfer": "在两组独立且近似正态的条件下，用各自样本量计算均值差的标准误 √5，得到 t≈2.24，考查两个总体均值的比较。"
+    }
+  },
+  {
+    "id": "V114",
+    "topic": "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence",
+    "grade": 12,
+    "index": 2,
+    "standard": "moe-senior-math-2025",
+    "standard_reference": "https://qn1-next.xuetangonline.com/17853001792031.pdf#page=58",
+    "standard_pages": [
+      55
+    ],
+    "standard_pdf_pages": [
+      58
+    ],
+    "standard_sha256": "f520c1645c88819af0b190192e4b2fc49bbba7da156a82f04adec56c6131c3e1",
+    "section": "选修A类 · 概率与统计 4(3)（印刷第55页）",
+    "questions": [
+      "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.r227-stat200-fit-basic",
+      "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.r227-stat200-fit-transfer"
+    ],
+    "pair": [
+      "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.r227-stat200-fit-basic",
+      "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.r227-stat200-fit-transfer"
+    ],
+    "reference": "https://online.stat.psu.edu/stat200/Lesson11#goodness-of-fit-test",
+    "location": "机构原网页。原节要求观测按一个分类变量且每项只归一类。各类别的期望数由原假设给出，观察数与期望数的平方差按期望数加权。下一节以双向列联表检查两个变量是否独立。",
+    "chapter": "STAT 200 11.2–11.3 拟合优度与独立性 · 原节选练 · 用假设比例生成期望数，区分一个变量和两个变量",
+    "usage": "十二年级选修，先核对每条记录只归入一类，再区分检验给定分布与检验两个分类变量是否关联。",
+    "reason": {
+      "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.r227-stat200-fit-basic": "从给定比例算出期望计数 40、20、20，再累加加权平方偏差得 1.6，直接构造拟合优度统计量。",
+      "math.elective-compute-a-goodness-of-fit-statistic-from-expected-category-counts-and-separate-it-from-independence.r227-stat200-fit-transfer": "单个分类变量的分布与给定比例相比较才适用拟合优度检验。交叉表考察另一种检验，作为辨别适用范围的对照。"
+    }
+  },
+  {
+    "id": "V117",
+    "topic": "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns",
+    "grade": 12,
+    "index": 4,
+    "standard": "moe-senior-math-2025",
+    "standard_reference": "https://qn1-next.xuetangonline.com/17853001792031.pdf#page=59",
+    "standard_pages": [
+      56
+    ],
+    "standard_pdf_pages": [
+      59
+    ],
+    "standard_sha256": "f520c1645c88819af0b190192e4b2fc49bbba7da156a82f04adec56c6131c3e1",
+    "section": "选修A类 · 概率与统计 5(2)（印刷第56页）",
+    "questions": [
+      "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.r227-stat462-orthogonal-basic",
+      "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.r227-stat462-orthogonal-transfer"
+    ],
+    "pair": [
+      "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.r227-stat462-orthogonal-basic",
+      "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.r227-stat462-orthogonal-transfer"
+    ],
+    "reference": "https://online.stat.psu.edu/stat501/Lesson12#uncorrelated-predictors",
+    "location": "机构原网页。原节对比完全不相关预测量在单项回归与联合回归中的系数，并将完全不相关和接近不相关分开说明。",
+    "chapter": "STAT 501 12.2 不相关预测量 · 原节选练 · 逐列核对正交时单变量与联合模型的斜率",
+    "usage": "十二年级选修，已学最小二乘法后，固定同一批样本、响应量和截距设置，检查中心化后两列的交叉项。",
+    "reason": {
+      "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.r227-stat462-orthogonal-basic": "两个非零中心化列内积为零，最小二乘的斜率方程分离，联合估计第一列斜率仍为 −1.5。",
+      "math.elective-estimate-two-regression-slopes-by-centering-and-using-orthogonal-predictor-columns.r227-stat462-orthogonal-transfer": "标准化内积为 0.12 时，斜率方程的交叉项不为零，不能保证单项拟合给出联合估计，考查分开估计的适用条件。"
+    }
+  },
+  {
+    "id": "V118",
+    "topic": "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed",
+    "grade": 12,
+    "index": 3,
+    "standard": "moe-senior-math-2025",
+    "standard_reference": "https://qn1-next.xuetangonline.com/17853001792031.pdf#page=59",
+    "standard_pages": [
+      56
+    ],
+    "standard_pdf_pages": [
+      59
+    ],
+    "standard_sha256": "f520c1645c88819af0b190192e4b2fc49bbba7da156a82f04adec56c6131c3e1",
+    "section": "选修A类 · 概率与统计 5(3)（印刷第56页）",
+    "questions": [
+      "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.r227-stat501-held-fixed-basic",
+      "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.r227-stat501-held-fixed-transfer"
+    ],
+    "pair": [
+      "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.r227-stat501-held-fixed-basic",
+      "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.r227-stat501-held-fixed-transfer"
+    ],
+    "reference": "https://online.stat.psu.edu/stat501/Lesson05#interpretation-of-the-model-parameters",
+    "location": "机构原网页。参数解释段把其他预测量固定时一项变化引起的拟合均值变化与实测值减预测值的残差放在同节说明。",
+    "chapter": "STAT 501 5.3 多元线性回归模型 · 原节选练 · 把固定另一项的预测增量与残差分开",
+    "usage": "十二年级选修，用同一个回归式区分系数与残差。结论只描述拟合关系，数据范围和因果解释可另作追问。",
+    "reason": {
+      "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.r227-stat501-held-fixed-basic": "固定 x，仅让 z 增加 1，拟合用时减少 3 分钟，利用二元回归模型解释条件变化。",
+      "math.elective-read-a-two-predictor-regression-coefficient-by-holding-the-other-predictor-fixed.r227-stat501-held-fixed-transfer": "将一行已观测输入代入二元回归式得拟合值 22，再用 25 减 22 求残差 3 分钟，考查模型在实际记录上的应用。"
+    }
+  },
+  {
+    "id": "V119",
+    "topic": "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales",
+    "grade": 12,
+    "index": 3,
+    "standard": "moe-senior-math-2025",
+    "standard_reference": "https://qn1-next.xuetangonline.com/17853001792031.pdf#page=64",
+    "standard_pages": [
+      61
+    ],
+    "standard_pdf_pages": [
+      64
+    ],
+    "standard_sha256": "f520c1645c88819af0b190192e4b2fc49bbba7da156a82f04adec56c6131c3e1",
+    "section": "选修B类 · 应用统计 6(2)（印刷第61页）",
+    "questions": [
+      "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.r227-stat505-kmeans-basic",
+      "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.r227-stat505-kmeans-transfer"
+    ],
+    "pair": [
+      "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.r227-stat505-kmeans-basic",
+      "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.r227-stat505-kmeans-transfer"
+    ],
+    "reference": "https://online.stat.psu.edu/stat505/Lesson14#k-means-procedure",
+    "location": "机构原网页。原节按最近质心给样本分组，逐项改派时同时重算接收该点与失去该点的两个簇的坐标均值。",
+    "chapter": "STAT 505 14.7 K 均值 · 原节选练 · 用当前点距改派样本并更新两组中心",
+    "usage": "十二年级选修，保持坐标尺度一致，明确按最近中心分配并在改派后立即更新两组均值。",
+    "reason": {
+      "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.r227-stat505-kmeans-basic": "点到两个中心的平方距离为 13、17，按较小值分到第一组，考查中心聚类的分配步骤。",
+      "math.elective-assign-and-update-centroids-to-cluster-unlabeled-observations-on-comparable-scales.r227-stat505-kmeans-transfer": "P 到旧中心的平方距离为 100/9 和 5，应改派至 H。重新求两组均值为 (1,1) 和 (19/3,10/3)，考查完整的一次更新。"
+    }
+  },
+  {
+    "id": "V120",
+    "topic": "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage",
+    "grade": 12,
+    "index": 3,
+    "standard": "moe-senior-math-2025",
+    "standard_reference": "https://qn1-next.xuetangonline.com/17853001792031.pdf#page=64",
+    "standard_pages": [
+      61
+    ],
+    "standard_pdf_pages": [
+      64
+    ],
+    "standard_sha256": "f520c1645c88819af0b190192e4b2fc49bbba7da156a82f04adec56c6131c3e1",
+    "section": "选修B类 · 应用统计 6(2)（印刷第61页）",
+    "questions": [
+      "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.r227-stat505-hierarchy-basic",
+      "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.r227-stat505-hierarchy-transfer"
+    ],
+    "pair": [
+      "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.r227-stat505-hierarchy-basic",
+      "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.r227-stat505-hierarchy-transfer"
+    ],
+    "reference": "https://online.stat.psu.edu/stat505/Lesson14#agglomerative-hierarchical-clustering",
+    "location": "机构原网页。原节从单点组成的簇出发，每一步合并按所选定义距离最小的一对。单链接取跨簇最小点距，全链接取最大点距。紧邻的同章算例按逐步合并高度展示分组变化。",
+    "chapter": "STAT 505 14.3–14.4 凝聚型层次聚类 · 原节选练 · 核对单链接、全链接和截断高度的分组",
+    "usage": "十二年级选修，明确给出簇间距离的定义，再用同一截止高度比较两种联结规则。",
+    "reason": {
+      "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.r227-stat505-hierarchy-basic": "合并 A、B 后，跨簇距离为 6 和 4，全链接取最大值 6，考查层次聚类的方法。",
+      "math.elective-merge-the-nearest-cluster-pair-and-update-distances-under-a-specified-linkage.r227-stat505-hierarchy-transfer": "截止高度为 5，单链接允许在高度 4 继续合并，全链接的高度 6 超界，分别剩 1 组和 2 组。"
+    }
+  },
+  {
+    "id": "V121",
+    "topic": "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias",
+    "grade": 12,
+    "index": 3,
+    "standard": "moe-senior-math-2025",
+    "standard_reference": "https://qn1-next.xuetangonline.com/17853001792031.pdf#page=69",
+    "standard_pages": [
+      66
+    ],
+    "standard_pdf_pages": [
+      69
+    ],
+    "standard_sha256": "f520c1645c88819af0b190192e4b2fc49bbba7da156a82f04adec56c6131c3e1",
+    "section": "选修C类 · 社会调查与数据分析 2(3)（印刷第66页）",
+    "questions": [
+      "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias.r227-pew-survey-basic",
+      "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias.r227-pew-survey-transfer"
+    ],
+    "pair": [
+      "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias.r227-pew-survey-basic",
+      "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias.r227-pew-survey-transfer"
+    ],
+    "reference": "https://www.pewresearch.org/writing-survey-questions/#question-wording",
+    "location": "机构原网页。发布方先介绍问卷预测试的用途，措辞节要求一题一个判断，并对闭合选项说明不遗漏合理情况和避免重叠。",
+    "chapter": "Pew 题目开发与措辞 · 原节选练 · 用试填反馈拆开双重问题并补全选项",
+    "usage": "十二年级选修，先请同学试答，再用边界值复查答案选项是否重叠或遗漏。",
+    "reason": {
+      "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias.r227-pew-survey-basic": "试答者能找到表格却觉得填写耗时，说明原题混合两种判断，需拆成两题后继续试填，考查问卷措辞设计。",
+      "math.elective-pilot-a-questionnaire-to-detect-double-barrels-and-response-bias.r227-pew-survey-transfer": "从 0 起核查借阅次数分组，0、1–2、3–4、5 及以上覆盖全部非负整数且互不重叠，考查问卷的选项设计。"
+    }
+  },
+  {
+    "id": "V122",
+    "topic": "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry",
+    "grade": 12,
+    "index": 2,
+    "standard": "moe-senior-math-2025",
+    "standard_reference": "https://qn1-next.xuetangonline.com/17853001792031.pdf#page=73",
+    "standard_pages": [
+      70
+    ],
+    "standard_pdf_pages": [
+      73
+    ],
+    "standard_sha256": "f520c1645c88819af0b190192e4b2fc49bbba7da156a82f04adec56c6131c3e1",
+    "section": "选修D类 · 美术中的数学 1（印刷第70页）",
+    "questions": [
+      "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry.r227-gallery-perspective-basic",
+      "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry.r227-gallery-perspective-transfer"
+    ],
+    "pair": [
+      "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry.r227-gallery-perspective-basic",
+      "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry.r227-gallery-perspective-transfer"
+    ],
+    "reference": "https://www.nationalgallery.org.uk/paintings/glossary/linear-perspective",
+    "location": "机构原网页。词表原条目说明一组向深处延伸的平行线在图面上汇聚到地平线同一点。练习用自编坐标和投影读图场景检验同方向的收束。",
+    "chapter": "英国国家美术馆词条 Linear perspective · 原节选练 · 用深度线的画面交点区分投影和实物尺寸",
+    "usage": "十二年级选修，明确画面深度边的方向，区分图面交点和空间位置，再讨论能否直接量出实际长度比。",
+    "reason": {
+      "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry.r227-gallery-perspective-basic": "联立两条图面直线得交点 (4,2)，将交点解释为同方向深度边的灭点，考查绘画透视。",
+      "math.elective-locate-a-vanishing-point-from-parallel-depth-lines-and-distinguish-image-geometry-from-world-geometry.r227-gallery-perspective-transfer": "图面长 12 毫米和 8 毫米不能直接推出实物比为 3∶2，需补充深度、尺度信息，考查透视缩短对量度的影响。"
+    }
+  }
+]

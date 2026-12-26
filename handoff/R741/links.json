@@ -1,0 +1,686 @@
+[
+  {
+    "prerequisite": "english.beijing-five-lower-tell-money-off-from-the-new-price-at-checkout",
+    "unlocks": "math.apply-a-given-tax-rate-to-the-specified-assessment-base",
+    "strength": "helpful",
+    "reason": "先读懂账单中的减免与应付金额，再按给定规则圈出应计的部分，避免把小计或免计部分也当成计税基数。"
+  },
+  {
+    "prerequisite": "english.pep-three-lower-distinct-sell-two",
+    "unlocks": "math.bnu-six-lower-direct-test",
+    "strength": "helpful",
+    "reason": "英语摊位记录把件数同总价配在一起。核对不同笔交易中每件的价钱是否相同，就能检验这两种量能否按正比例推算。"
+  },
+  {
+    "prerequisite": "chinese.keep-exact-counts-and-approximate-sizes-when-writing-a-guide",
+    "unlocks": "math.bnu-six-lower-disk-stack",
+    "strength": "helpful",
+    "reason": "分层制作说明里要保留每层厚度、片数和摆放方式，才能从等厚圆片的叠放读出柱高和总体积。"
+  },
+  {
+    "prerequisite": "english.pep-six-upper-original-model-action",
+    "unlocks": "math.bnu-six-lower-flower-turn",
+    "strength": "helpful",
+    "reason": "从英文指令分清绕自身中心转动和沿圆周移动，才能把一次转印的转角对应到整圈的等份数。"
+  },
+  {
+    "prerequisite": "english.pep-four-lower-original-contest-budget",
+    "unlocks": "math.bnu-six-lower-inverse-test",
+    "strength": "helpful",
+    "reason": "英文预算表同时出现总额、人数和每人限额。先看哪个量固定，再用人数与每人份额的乘积核对。"
+  },
+  {
+    "prerequisite": "english.jieli5b-review-colour-a-board-square-only-after-the-stated-success-condition",
+    "unlocks": "math.bnu-six-lower-percent-shade",
+    "strength": "helpful",
+    "reason": "根据英文任务要求决定哪些格子可涂色，再把合格格数与全部等大格数比较，得到完成百分比。"
+  },
+  {
+    "prerequisite": "chinese.match-caption-table-and-scope",
+    "unlocks": "math.bnu-six-lower-ratio-unit",
+    "strength": "helpful",
+    "reason": "从图注和观察表中找出同一对象、同一次测量的两个数，再逐行检查比值，能发现把不同记录拼在一起的错误。"
+  },
+  {
+    "prerequisite": "chinese.speed-link",
+    "unlocks": "math.bnu-six-lower-reduce-pair",
+    "strength": "helpful",
+    "reason": "圈出说明中每次“原来的几倍”究竟以哪一幅图作参照，才知道连续缩放时应接着用哪个边长。"
+  },
+  {
+    "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+    "unlocks": "math.bnu-six-lower-ring-split",
+    "strength": "helpful",
+    "reason": "纸环接合前是否扭转会改变剪开后的结果。把共同步骤与条件分支写清，才能让读者按相同条件复做并比较。"
+  },
+  {
+    "prerequisite": "chinese.keep-a-bridges-total-length-width-and-arch-span-on-the-right-measurement-lines",
+    "unlocks": "math.bnu-six-lower-scale-area",
+    "strength": "helpful",
+    "reason": "写长宽数据时要交代对应对象。把原图和新图的长、宽分别对齐，才能从两个方向的变化推断面积倍率。"
+  },
+  {
+    "prerequisite": "chinese.check-scenic-description-against-a-supporting-map",
+    "unlocks": "math.bnu-six-lower-slice-axis",
+    "strength": "helpful",
+    "reason": "把说明里的方位词对回附图，先确定切面与底面的位置关系，再判断截面形状和尺寸。"
+  },
+  {
+    "prerequisite": "english.pep-six-upper-original-model-action",
+    "unlocks": "math.bnu-six-lower-turn-face",
+    "strength": "helpful",
+    "reason": "英语转动说明中固定的边决定旋转轴。找准不动的边，再量出最远点到轴的距离，才能确定扫出的圆柱有多粗。"
+  },
+  {
+    "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+    "unlocks": "math.bnu-six-upper-circle-strips",
+    "strength": "helpful",
+    "reason": "剪拼前后用料面积保持不变，拼成的形状只接近长方形。转述计算结果时需要分清哪个量是估计值。"
+  },
+  {
+    "prerequisite": "english.jieli5b-direct-over-and-fence-in-a-paper-model-caption",
+    "unlocks": "math.bnu-six-upper-disk-mask",
+    "strength": "helpful",
+    "reason": "读纸模说明先辨认边栏和所盖住的区域，才能分别选用边界长度和圆面面积来估算两种材料。"
+  },
+  {
+    "prerequisite": "civics.line-up-the-same-field-and-unit-in-product-label-comparisons",
+    "unlocks": "math.bnu-six-upper-match-disc",
+    "strength": "helpful",
+    "reason": "货签比较要先核对字段与单位。圆桌标半径、桌垫标直径时，需要换成同一种尺寸再判断能否贴合。"
+  },
+  {
+    "prerequisite": "english.luke4a-match-students-to-both-season-and-activity-in-a-class-poll",
+    "unlocks": "math.bnu-six-upper-mirror-fit",
+    "strength": "helpful",
+    "reason": "英语调查表要让两项条件在同一行成立。给圆片补图也要逐块核对到圆心的距离和花纹的接续方向。"
+  },
+  {
+    "prerequisite": "civics.line-up-the-same-field-and-unit-in-product-label-comparisons",
+    "unlocks": "math.bnu-six-upper-plate-check",
+    "strength": "helpful",
+    "reason": "核对不同食物的记录先统一标签上的单位和计量基准，才能把同一类别的重量正确相加。"
+  },
+  {
+    "prerequisite": "english.food-name-does-not-fix-ingredient-list",
+    "unlocks": "math.bnu-six-upper-plate-fraction",
+    "strength": "helpful",
+    "reason": "同名餐品的配料可能不同。先按实际配料记录取数，再以该份的总质量为分母，检查分项比例。"
+  },
+  {
+    "prerequisite": "english.pep-three-lower-distinct-sandwich-list",
+    "unlocks": "math.bnu-six-upper-plate-record",
+    "strength": "helpful",
+    "reason": "从英文材料单辨认每项原料，再按共同类别合并，能把菜名数、原料名数和原料类别数区分开。"
+  },
+  {
+    "prerequisite": "civics.area-and-population-table",
+    "unlocks": "math.bnu-six-upper-ratio-meaning",
+    "strength": "helpful",
+    "reason": "人口与土地面积分列在不同栏中。用“每人”还是“每平方米”来说明场地，会改变作除数的量及结果单位。"
+  },
+  {
+    "prerequisite": "english.jieli5b-hobby-correct-a-survey-cell-by-reading-the-name-row-and-hobby-column",
+    "unlocks": "math.bnu-six-upper-replay-board",
+    "strength": "helpful",
+    "reason": "英语调查表靠行名和列名确定唯一一个格子。复原棋局也要保持坐标顺序，避免把同一落点抄到两个位置。"
+  },
+  {
+    "prerequisite": "civics.compare-waste-records-over-equal-periods",
+    "unlocks": "math.bnu-six-upper-rhythm-ratio",
+    "strength": "helpful",
+    "reason": "比较调查用时要先换成相同时间单位，再把两个时长的比化为最简整数比，避免把分钟数直接与秒数相比。"
+  },
+  {
+    "prerequisite": "english.jieli5b-direct-over-and-fence-in-a-paper-model-caption",
+    "unlocks": "math.bnu-six-upper-rim-increment",
+    "strength": "helpful",
+    "reason": "围栏的外移量是新旧半径之差。把英文说明中的 around 落到整圈边界上，就能分清增加的围栏长度与新增地面面积。"
+  },
+  {
+    "prerequisite": "chinese.five-four-four-upper-reading-total-note",
+    "unlocks": "math.bnu-six-upper-seat-count",
+    "strength": "helpful",
+    "reason": "读表时先辨别哪些数已经包括在合计里。对照两种排队算法时，同样要检查相邻两组是否把交界处重复算了。"
+  },
+  {
+    "prerequisite": "chinese.find-an-example-that-shows-why-two-viewpoints-differ",
+    "unlocks": "math.bnu-six-upper-shadow-solids",
+    "strength": "helpful",
+    "reason": "从不同位置观察同一个物体，看到的轮廓可能不同。给观察记录配图时，要先确定视线和圆柱底面的关系。"
+  },
+  {
+    "prerequisite": "english.fltrp-wusi-six-lower-distinct-ball-comparison",
+    "unlocks": "math.bnu-six-upper-shift-base",
+    "strength": "helpful",
+    "reason": "英文比较句用 than 后的对象作参照。计算体积增减的分率时，也要把被比较的基准量放到分母上。"
+  },
+  {
+    "prerequisite": "english.beijing-four-lower-keep-jump-count-apart-from-the-event-length",
+    "unlocks": "math.bnu-six-upper-stride-ratio",
+    "strength": "helpful",
+    "reason": "运动记录里的时长与次数不能混用。先按栏目找到步数与路程，才能估算一步走多远，再用时间核对步频。"
+  },
+  {
+    "prerequisite": "english.jieli5a-weekend-aggregate-a-survey-without-losing-two-entries-for-one-person",
+    "unlocks": "math.bnu-six-upper-target-rate",
+    "strength": "helpful",
+    "reason": "在英语调查里同一人可能多次参与。统计投中率时，应让命中次数与尝试总次数对应，不能用参与人数作分母。"
+  },
+  {
+    "prerequisite": "english.allowance-ledger-distinguish-balance-from-flow",
+    "unlocks": "math.bnu-six-upper-term-total",
+    "strength": "helpful",
+    "reason": "把账本中的新增收入和结存余额分开，就能区分到期增加的利息与取回的本息合计。"
+  },
+  {
+    "prerequisite": "english.jieli5b-room-distinguish-changing-a-location-from-changing-the-number",
+    "unlocks": "math.bnu-six-upper-wheel-height",
+    "strength": "helpful",
+    "reason": "在英文观察记录中分开追踪不同物件的位置。纸轮转动时，轮心与偏离轮心的标记点到地面的高度变化不同。"
+  },
+  {
+    "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+    "unlocks": "math.bound-a-circle-area-with-full-and-boundary-grid-cells",
+    "strength": "helpful",
+    "reason": "概括测量报告时要保留上限、下限和估计值的区别。圆边经过的方格只覆盖一部分，不能按整格写成精确结果。"
+  },
+  {
+    "prerequisite": "english.countable-food-quantity",
+    "unlocks": "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number",
+    "strength": "helpful",
+    "reason": "读英语问题时先判断要数的是不可拆开的物品还是可分割的量。对整件物品按分数选取时，结果必须是整数。"
+  },
+  {
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.circumference",
+    "strength": "helpful",
+    "reason": "用列数字的方法介绍圆形展品时，给直径和沿边一周的长度分别标上部位与单位，近似计算还要保留约数。"
+  },
+  {
+    "prerequisite": "english.it-for-time-conditions-and-distance",
+    "unlocks": "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn",
+    "strength": "helpful",
+    "reason": "把脚踏圈数换成地面上的行程后，用英语回答两处标志相距多远，避免把车轮转数写成距离。"
+  },
+  {
+    "prerequisite": "chinese.retell-a-scientific-change-with-its-evidence-and-qualifiers",
+    "unlocks": "math.combine-liquid-and-air-cylindrical-sections-after-inverting-a-bottle",
+    "strength": "helpful",
+    "reason": "复述倒瓶观察时，要说明哪次量的是水柱，哪次量的是空气柱，并保留能把两段都看成直筒的条件。"
+  },
+  {
+    "prerequisite": "chinese.speed-link",
+    "unlocks": "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions",
+    "strength": "helpful",
+    "reason": "读“变为原来的几倍”时先确定各自的起点，再把连续乘除折成一个倍率，才能分清倍率相同与结果相等。"
+  },
+  {
+    "prerequisite": "chinese.write-a-small-test-with-observations-separated-from-explanation",
+    "unlocks": "math.cone-volume-equal-base-height-third-cylinder",
+    "strength": "helpful",
+    "reason": "小实验报告要把比较条件、每次记录和结论连起来，读者才能看出三次装满说明的是哪两个容器的容积关系。"
+  },
+  {
+    "prerequisite": "chinese.keep-exact-counts-and-approximate-sizes-when-writing-a-guide",
+    "unlocks": "math.cylinder-cut-parallel-to-base-surface-change",
+    "strength": "helpful",
+    "reason": "制作说明里的段数、切面位置和涂色范围都会影响备料。改写时要把每处分开的两个新面都交代清楚。"
+  },
+  {
+    "prerequisite": "civics.consumer-choice-effects",
+    "unlocks": "math.cylinder-net-surface",
+    "strength": "helpful",
+    "reason": "采购包装纸先确认哪些面确实要覆盖，再按展开面积选规格，能直接看出哪种买法浪费较少。"
+  },
+  {
+    "prerequisite": "chinese.choose-expository-methods-that-make-a-feature-clear",
+    "unlocks": "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square",
+    "strength": "helpful",
+    "reason": "说明圆内外两个正方形的面积差时，用图解配合数字比较，让读者辨认同一条直径分别对应哪一条线段。"
+  },
+  {
+    "prerequisite": "chinese.match-caption-table-and-scope",
+    "unlocks": "math.direct-proportion-graph-origin-constant-slope",
+    "strength": "helpful",
+    "reason": "把记录表转成点图时，先核对同一时段、同一地点和两轴单位，再检查每个点是否落在同一条过原点的直线上。"
+  },
+  {
+    "prerequisite": "english.beijing-five-upper-count-bags-separately-from-kinds",
+    "unlocks": "math.distinguish-shifter-combinations-from-distinct-tooth-ratios",
+    "strength": "helpful",
+    "reason": "英语活动报告会分列收集的袋数与物品类别数。记录齿轮试配时，也要让组合总数和去重后的比值种数各占一栏。"
+  },
+  {
+    "prerequisite": "english.allowance-ledger-distinguish-balance-from-flow",
+    "unlocks": "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units",
+    "strength": "helpful",
+    "reason": "英语账本把期初余额、本期增加额和期末余额分栏。读单利题时对应核对本金、利息和本息，避免把本金再记作收入。"
+  },
+  {
+    "prerequisite": "english.jieli5b-combined-vegetable-and-a-bottle-of-on-a-shopping-list",
+    "unlocks": "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit",
+    "strength": "helpful",
+    "reason": "读英文饮品清单时，先看每瓶多少升，再把总量和单瓶量化为同一种分数单位，才能将升数换成瓶数。"
+  },
+  {
+    "prerequisite": "english.shanghai6-percentage-scope-in-a-green-plan",
+    "unlocks": "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
+    "strength": "helpful",
+    "reason": "英文百分数后所接的对象决定以哪块面积为整体，同一片旋转扫过的圆面在不同场地中所占的份额会改变。"
+  },
+  {
+    "prerequisite": "english.follow-an-english-craft-card-and-check-operation-order",
+    "unlocks": "math.find-the-center-of-a-paper-circle-by-two-distinct-diameter-folds",
+    "strength": "helpful",
+    "reason": "纸艺步骤卡中的 before 提醒读者何时检查边缘。先让圆边完全重合，才可以把折痕作为寻找圆心的直径。"
+  },
+  {
+    "prerequisite": "chinese.turn-an-operation-effect-and-a-failure-clue-into-a-check",
+    "unlocks": "math.fraction-division-inverse-multiplication-operator",
+    "strength": "helpful",
+    "reason": "把除法写成操作检查卡，列出应翻转哪个数，再用乘回后应恢复的数值定位错误，读者就能自己纠正。"
+  },
+  {
+    "prerequisite": "english.jieli5a-fruit-read-numbered-action-cards-and-restore-a-missing-step",
+    "unlocks": "math.fraction-division-units",
+    "strength": "helpful",
+    "reason": "补全英文纸带制作流程时，依据上一步留下的刻度判断下一步怎样分组，区分整段数量与余下的小格。"
+  },
+  {
+    "prerequisite": "civics.budget-for-need-before-promotion",
+    "unlocks": "math.fraction-operation-estimate-by-size",
+    "strength": "helpful",
+    "reason": "先判断折扣对应的分数比1大还是小，再结合预算与实际需要判断促销方案，避免把买得更多误当成花得更少。"
+  },
+  {
+    "prerequisite": "english.comparison-adjective-than",
+    "unlocks": "math.grid-scale-shape-sides-and-area-factor",
+    "strength": "helpful",
+    "reason": "用 than 描述哪张图更宽或更高时，要把比较对象放对位置，再核对长和宽是否按同一倍数变化。"
+  },
+  {
+    "prerequisite": "chinese.screen-candidates-by-required-conditions-without-treating-a-pass-as-proof",
+    "unlocks": "math.identify-exclusive-partners-from-complementary-attendance-records",
+    "strength": "helpful",
+    "reason": "筛选人员名单时，对每个人逐项核对必需条件，分别标出已经排除、还要补问和符合全部条件的对象。"
+  },
+  {
+    "prerequisite": "civics.choose-a-contribution-the-class-needs",
+    "unlocks": "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows",
+    "strength": "helpful",
+    "reason": "班级分工既要照顾实际工作量，又要把每人负担说清楚。总量不变且平均分完时，可以用乘积反查新方案。"
+  },
+  {
+    "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+    "unlocks": "math.identify-radius-and-height-from-the-chosen-rotation-axis-of-a-rectangle",
+    "strength": "helpful",
+    "reason": "描述旋转模型时要交代参照的边，说明哪条边固定、另一条边怎样转。单说“竖起来转”会让听者得到不同的圆柱。"
+  },
+  {
+    "prerequisite": "english.community-directions-cross-past-across-and-along",
+    "unlocks": "math.include-the-diameter-when-the-perimeter-is-the-closed-boundary-of-a-semicircular-piece",
+    "strength": "helpful",
+    "reason": "英文路线中 along the arc 指沿弧行走，across the field 还要结合起终点识别直线路段，才能算全封闭路线。"
+  },
+  {
+    "prerequisite": "english.fltrp-wusi-six-lower-distinct-sports-range",
+    "unlocks": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+    "strength": "helpful",
+    "reason": "英文提问涉及两辆车时用 farther，涉及全组时用 farthest。先按允许的齿轮组合计算相同踏数下的路程，再给出对应判断。"
+  },
+  {
+    "prerequisite": "chinese.turn-map-symbols-and-notes-into-listener-directions",
+    "unlocks": "math.measure-a-taut-loop-around-an-array-of-equal-round-cans",
+    "strength": "helpful",
+    "reason": "把捆扎图转述给看不到图的人时，交代每排罐数、直段的起止位置和四角弧线的走向，避免把凹处也算进外圈。"
+  },
+  {
+    "prerequisite": "english.jieli6b-tool-p9",
+    "unlocks": "math.measure-cylinder-and-cone-heights-perpendicular-to-the-base",
+    "strength": "helpful",
+    "reason": "用英语说明作图工具时，把 with 后面的工具与所需的作图动作对应。标高要检查直角，沿斜边量长度不能代替这一步。"
+  },
+  {
+    "prerequisite": "chinese.check-a-quantified-claim-against-time-indicator-and-scope",
+    "unlocks": "math.normalize-percent-per-mille-and-per-ten-thousand-to-the-same-denominator",
+    "strength": "helpful",
+    "reason": "读有百分率和千分率的报道，先看同一时期、同一指标的统计范围，再统一分母，防止把比例高写成总数多。"
+  },
+  {
+    "prerequisite": "chinese.check-scenic-description-against-a-supporting-map",
+    "unlocks": "math.ordered-pair-grid-column-row-natural-position",
+    "strength": "helpful",
+    "reason": "把方位说明放回方格地图，先确认列、行各往哪边增大，再用数对定位，同时指出地图没有交代的通行条件。"
+  },
+  {
+    "prerequisite": "english.jieli5a-rev2-follow-a-board-game-rule-before-answering-the-next-printed-task",
+    "unlocks": "math.pep6a-five-line",
+    "strength": "helpful",
+    "reason": "先读懂棋盘格上的英文轮次指令，分清暂停一轮和跳过一格，再按相邻棋格的数对变化补全路线。"
+  },
+  {
+    "prerequisite": "english.meal-portion-choose-enough-without-waste",
+    "unlocks": "math.pep6a-integer-bridge",
+    "strength": "helpful",
+    "reason": "根据英语供餐说明确认总量和分享人数，再将人数写成分母为1的分数，用每人份额反查是否刚好分完。"
+  },
+  {
+    "prerequisite": "chinese.spoken-summary-retain-terms",
+    "unlocks": "math.pep6a-join-fractions",
+    "strength": "helpful",
+    "reason": "转述分配规则时，保留“其中”所指的那一部分，才能区分第二个分率针对总量还是已选部分，并用两种算法相互核对。"
+  },
+  {
+    "prerequisite": "civics.combine-different-classmate-strengths-with-a-shared-handoff",
+    "unlocks": "math.pep6a-joint-trip",
+    "strength": "helpful",
+    "reason": "安排合作任务时，先看两组各自能完成多少，再约定怎样算一轮和怎样交接，避免让运量不同的队伍平均承担件数。"
+  },
+  {
+    "prerequisite": "chinese.five-four-four-upper-reading-total-note",
+    "unlocks": "math.pep6a-land-factor",
+    "strength": "helpful",
+    "reason": "读分块用地表时先辨认合计行，把各块土地等分后取相同份数，再用合计面积核对，防止把总数当作另一块地。"
+  },
+  {
+    "prerequisite": "civics.fivefour4-class-separate-shared-preparation-and-fair-competition",
+    "unlocks": "math.pep6a-lane-start",
+    "strength": "helpful",
+    "reason": "各队能一起丈量跑道，比赛时仍须按同一实跑距离比较成绩。外道的前伸量能说明公平起点为什么可以错开。"
+  },
+  {
+    "prerequisite": "english.imperative-instructions",
+    "unlocks": "math.pep6a-motif-centres",
+    "strength": "helpful",
+    "reason": "画重复圆纹时，英语祈使句中的动作词和否定词分别说明圆规要移动哪一处、保持哪一项不变。"
+  },
+  {
+    "prerequisite": "chinese.keep-exact-counts-and-approximate-sizes-when-writing-a-guide",
+    "unlocks": "math.pep6a-radius-recover",
+    "strength": "helpful",
+    "reason": "把一圈饰带的长度换成圆规开口，再把件数、约数和安装位置一并写入制作指南，同伴才能复现圆牌。"
+  },
+  {
+    "prerequisite": "civics.budget-for-need-before-promotion",
+    "unlocks": "math.pep6a-repeated-base",
+    "strength": "helpful",
+    "reason": "同样写着分期优惠，按原价减和按剩余价减会产生不同的实付额，核清每一步基数才能按预算选择。"
+  },
+  {
+    "prerequisite": "chinese.speed-link",
+    "unlocks": "math.pep6a-scale-circle",
+    "strength": "helpful",
+    "reason": "同一句说明中的半径、周长和面积各有比较对象，先补出“谁是谁的几倍”，才能判断倍数是否沿用了错误的量。"
+  },
+  {
+    "prerequisite": "civics.share-a-material-with-a-fair-turn",
+    "unlocks": "math.pep6a-split-farm",
+    "strength": "helpful",
+    "reason": "共享种植园时，先算清每组分到的面积，再协商共同工具的使用顺序和交接人，才能把均分方案落实到劳动分工。"
+  },
+  {
+    "prerequisite": "chinese.show-an-observed-process-with-steps-and-a-branch",
+    "unlocks": "math.pep6b-circumference-cone",
+    "strength": "helpful",
+    "reason": "用条件分支写体积计算流程，可以说明拿到周长和拿到半径时，哪一步只在一种情况下需要。"
+  },
+  {
+    "prerequisite": "chinese.turn-an-operation-effect-and-a-failure-clue-into-a-check",
+    "unlocks": "math.pep6b-cone-height",
+    "strength": "helpful",
+    "reason": "量圆锥的高时，指南需要写清标尺的方向和测量起点，错把斜边当作高便能通过动作检查发现。"
+  },
+  {
+    "prerequisite": "english.beijing-four-lower-restore-a-missing-middle-in-illustrated-instructions",
+    "unlocks": "math.pep6b-cylinder-conserve",
+    "strength": "helpful",
+    "reason": "英文步骤卡中材料总量未变，前后的形状与尺寸共同限制了遗漏的操作，能用底面积和高复核补写的步骤。"
+  },
+  {
+    "prerequisite": "english.recipe-scale-each-ingredient-by-same-factor",
+    "unlocks": "math.pep6b-product-check",
+    "strength": "helpful",
+    "reason": "读英文食谱时要让份数与原料量按相同顺序对应。用内外项积可以逐项发现有哪种用量没有随份数调整。"
+  },
+  {
+    "prerequisite": "english.yilin-6u-box-speaks",
+    "unlocks": "math.pep6b-recast-volume",
+    "strength": "helpful",
+    "reason": "读懂旧物是直接换用途还是加工成新材料，才能确定体积守恒模型中应追踪的量是材料本身，而非容器所围的空间。"
+  },
+  {
+    "prerequisite": "english.follow-an-english-craft-card-and-check-operation-order",
+    "unlocks": "math.pep6b-rolling-edge",
+    "strength": "helpful",
+    "reason": "纸艺步骤中，先找出要对齐的两条边，再判断卷成后哪条边沿筒身、哪条绕一周，最后按英文提示安排检验时点。"
+  },
+  {
+    "prerequisite": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "unlocks": "math.pep6b-scale-area",
+    "strength": "helpful",
+    "reason": "把放大前后的尺寸写进展品说明时，边长与面积分别用长度和面积单位，才能看出两个倍数表达的是不同指标。"
+  },
+  {
+    "prerequisite": "chinese.axis-order-check",
+    "unlocks": "math.pep6b-stacked-volume",
+    "strength": "helpful",
+    "reason": "按自下而上的空间顺序介绍塔形模型时，圆柱塔身与圆锥塔顶的分界也给出了分段计算体积的位置。"
+  },
+  {
+    "prerequisite": "chinese.explain-why-a-substitute-quantity-solves-a-described-problem",
+    "unlocks": "math.pep6b-substitute-blocks",
+    "strength": "helpful",
+    "reason": "叙述等量替代时，要交代为何不能直接测量，以及哪条证据能保证换成小物件后总量不变。"
+  },
+  {
+    "prerequisite": "civics.compare-online-orders-with-deadline",
+    "unlocks": "math.pep6b-tile-count",
+    "strength": "helpful",
+    "reason": "按时到货和总支出都要进入采购表。固定地面面积后先算每种砖需要多少整块，才能把单价换成可比较的总价。"
+  },
+  {
+    "prerequisite": "chinese.daily-output-trend",
+    "unlocks": "math.pep6b-wall-volume",
+    "strength": "helpful",
+    "reason": "工程简报中的“当日新增”和“截至当日”分别记录增量和累计量，用每米墙体需要的材料体积可以核对进度。"
+  },
+  {
+    "prerequisite": "chinese.check-a-quantified-claim-against-time-indicator-and-scope",
+    "unlocks": "math.percent-rate-change-vs-point-difference",
+    "strength": "helpful",
+    "reason": "给统计简报核对数字时，要先读出同一指标的对象与起止时间，再判断标题写的是百分点差还是相对于原率的增幅。"
+  },
+  {
+    "prerequisite": "chinese.follow-changing-reference-in-a-chain-of-comparisons",
+    "unlocks": "math.percent-successive-changes-update-base",
+    "strength": "helpful",
+    "reason": "连续两句比较中，“比上周”会随叙述时间改变所指。逐句圈出参照对象，可以正确更新百分数的基准。"
+  },
+  {
+    "prerequisite": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+    "unlocks": "math.pie-chart-rounded-labels-sum-and-precision",
+    "strength": "helpful",
+    "reason": "转述扇形统计图时保留“约”字，读者才能分清经过舍入的标签与精确人数所占的份额。"
+  },
+  {
+    "prerequisite": "english.jieli5b-room-distinguish-changing-a-location-from-changing-the-number",
+    "unlocks": "math.preserve-remaining-area-when-moving-a-fully-contained-circular-hole",
+    "strength": "helpful",
+    "reason": "比较两幅图时，把孔的位置、数量和大小分栏记录。只有位置改变时，扣除的圆孔面积也应保持不变。"
+  },
+  {
+    "prerequisite": "english.fltrp-wusi-six-upper-distinct-shopping-list",
+    "unlocks": "math.proportion-equal-ratios-find-missing-term",
+    "strength": "helpful",
+    "reason": "先按食谱中两种材料的固定比求出所需量，再读懂 have got 指现有量，才能算清还差多少。"
+  },
+  {
+    "prerequisite": "english.fltrp-wusi-six-lower-distinct-ball-comparison",
+    "unlocks": "math.radius-diameter",
+    "strength": "helpful",
+    "reason": "英文器材卡里 than 前后的比较对象要使用同一种尺度。先把半径换为直径，再核对哪个球的直径更大。"
+  },
+  {
+    "prerequisite": "chinese.five-four-four-upper-reading-total-note",
+    "unlocks": "math.ratio-total-vs-difference-recover-unit",
+    "strength": "helpful",
+    "reason": "表尾的累计数可能跨页。先从本页文字找出两组的相差量，再按份数差还原每组数量，避免把累计数误当本页合计。"
+  },
+  {
+    "prerequisite": "chinese.spoken-summary-retain-terms",
+    "unlocks": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region",
+    "strength": "helpful",
+    "reason": "转述铺设要求时，单侧宽度和只铺外圈这两个限制都要保留，遗漏任一个都会改变半径或面积的计算。"
+  },
+  {
+    "prerequisite": "english.report-an-upcycled-objects-original-materials-parts-and-use",
+    "unlocks": "math.ring-area-subtract-inner-circle-radius-squared",
+    "strength": "helpful",
+    "reason": "介绍旧物作品时，指出旧纸板做的是相框边，才能把纸板用量对应到外圆扣去内窗后的圆环。"
+  },
+  {
+    "prerequisite": "civics.global-classroom-land-share",
+    "unlocks": "math.sector-center-angle-fraction-and-arc",
+    "strength": "helpful",
+    "reason": "用同一圆表示地球表面的海陆份额，圆心角和弧长都能反映面积占比。还需区分陆地范围和实际适居范围。"
+  },
+  {
+    "prerequisite": "english.it-for-time-conditions-and-distance",
+    "unlocks": "math.stadium-track-straights-and-two-semicircles",
+    "strength": "helpful",
+    "reason": "回答英文路程问句时要说清沿哪条线走。将两段等半径半圆合成整圆后加上直段，得到的是绕场一周的距离。"
+  },
+  {
+    "prerequisite": "chinese.qualify-surname-report-claims-by-source-date-and-population",
+    "unlocks": "math.survey-nonresponse-bound-full-group-share",
+    "strength": "helpful",
+    "reason": "班级姓氏报告要注明年份和调查对象。把漏答者分别按全不符合或全部符合计入，可以说明本次资料容许的范围。"
+  },
+  {
+    "prerequisite": "civics.save-water-by-matching-use-to-need",
+    "unlocks": "math.track-a-water-inventory-with-sequential-uses-and-a-capacity-limit",
+    "strength": "helpful",
+    "reason": "判断接水时哪里产生浪费，需要按发生顺序核对桶中水量。知道哪一次超过容量，才能提出可执行的节水办法。"
+  },
+  {
+    "prerequisite": "chinese.check-an-itinerary-against-map-labels-and-opening-conditions",
+    "unlocks": "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction",
+    "strength": "helpful",
+    "reason": "读图规划参观路线时，先排除未开放的通道，再按每个路段的方向选用横格或纵格对应的距离。"
+  },
+  {
+    "prerequisite": "english.beijing-five-lower-recover-the-northern-and-southern-ends-of-a-route",
+    "unlocks": "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route",
+    "strength": "helpful",
+    "reason": "从英语路线说明恢复地标顺序后，用同一零点标出起终位置，区分带方向的净变化和经过各段的总长。"
+  },
+  {
+    "prerequisite": "math.pep6b-lighting-days",
+    "unlocks": "english.energy-source-output-conditions-and-response",
+    "strength": "helpful",
+    "reason": "读发电计划先找出天气对发电量的影响，再用可用总电量除以每晚耗电量，判断何时需要备用电源。"
+  },
+  {
+    "prerequisite": "chinese.phonetic-semantic-components",
+    "unlocks": "english.fj6b-sound-p69",
+    "strength": "helpful",
+    "reason": "读形声字时，声旁可以提示读音，还要逐字核对。给同以 wh 开头的词配音时，也要检查每个词的开头实际怎么读。"
+  },
+  {
+    "prerequisite": "chinese.select-a-few-distinguishing-clues-for-a-guess-who-portrait",
+    "unlocks": "english.jieli6b-look-p1",
+    "strength": "helpful",
+    "reason": "写人物猜谜要找能区分同伴的特征。听英文找人时也要筛掉人人都有的特征，保留今天能看见的那一项。"
+  },
+  {
+    "prerequisite": "math.bnu-two-lower-cell-logic",
+    "unlocks": "english.jieli6b-look-p2",
+    "strength": "helpful",
+    "reason": "在位置表里把已被否定的格子划掉，再把回答中保留下来的颜色与各格逐一核对，能避免听到一个颜色就选错位置。"
+  },
+  {
+    "prerequisite": "chinese.five-four-two-upper-wind-frame",
+    "unlocks": "english.jieli6b-look-p27",
+    "strength": "helpful",
+    "reason": "对照风吹前后的两幅图时，先找同一人和同一物件，再用现在进行时分别描述两幅图中的动作。"
+  },
+  {
+    "prerequisite": "chinese.hat-shoes-and-grain",
+    "unlocks": "english.jieli6b-look-p29",
+    "strength": "helpful",
+    "reason": "中文里要先看物件在身体哪个部位，才能选“戴”或“拿”。英文图注中的 wear 和 hold 也要跟着物件的位置选。"
+  },
+  {
+    "prerequisite": "chinese.identify-a-syllable-by-its-final-vowel-and-coda",
+    "unlocks": "english.jieli6b-sound-p12",
+    "strength": "helpful",
+    "reason": "辨读相近韵母时要把字母看到末尾。读英语词卡也可以先标出末尾的字母组合，再核对它们发出的声音。"
+  },
+  {
+    "prerequisite": "chinese.sort-spelling-errors-by-evidence-and-choose-a-check",
+    "unlocks": "english.jieli6b-sound-p36",
+    "strength": "helpful",
+    "reason": "订正只凭声音写错的字时要回看词义。英文听写中，遇到不发音的词首字母，也要靠句意选出正确拼写。"
+  },
+  {
+    "prerequisite": "chinese.sort-character-cards-by-one-feature",
+    "unlocks": "english.jieli6b-sound-p42",
+    "strength": "helpful",
+    "reason": "整理字卡时先说清要看哪个位置。分 sp 和 st 卡时把前两个字母连起来读，可以用第二个辅音检验分组。"
+  },
+  {
+    "prerequisite": "math.category-switch-criterion-same-set",
+    "unlocks": "english.jieli6b-sound-p48",
+    "strength": "helpful",
+    "reason": "同一包词卡可以按开头读音或字母数分类。换规则后保留全部卡片，能查出误按词长分音组的情况。"
+  },
+  {
+    "prerequisite": "chinese.pinyin-initial-final-split",
+    "unlocks": "english.jieli6b-sound-p6",
+    "strength": "helpful",
+    "reason": "把音节开头和后面的声音分开听，可以判断哪部分变了。比较英语 ch 和 sh 时，保留相同的后半段，开头的差别更清楚。"
+  },
+  {
+    "prerequisite": "chinese.verify-a-sign-correction-before-sharing-it",
+    "unlocks": "english.match-apostrophe-position-to-one-or-more-owners",
+    "strength": "helpful",
+    "reason": "校对公共标牌先弄清标牌指向谁，再看符号放得是否合适。英文所有格中的撇号位置会影响读者对所属者人数的判断。"
+  },
+  {
+    "prerequisite": "math.read-count-table-intersection",
+    "unlocks": "english.pep-six-upper-original-research-columns",
+    "strength": "helpful",
+    "reason": "查表要同时确定行和列。整理英语天体资料时，先按天体名称找行，再依研究问题选列，就能把同一个数字填到正确的地方。"
+  },
+  {
+    "prerequisite": "chinese.classify-a-reading-event-checklist-by-what-each-item-helps-the-volunteer-do",
+    "unlocks": "english.pep-six-upper-original-tool-result",
+    "strength": "helpful",
+    "reason": "筹备交流会时按任务选择设备，先列出每一步要做什么。读英文科普卡时也能用动作词核对工具的用途。"
+  },
+  {
+    "prerequisite": "chinese.comfort-someone-by-acknowledging-a-specific-feeling",
+    "unlocks": "english.place-sentence-stress-to-voice-insistence-or-relief",
+    "strength": "helpful",
+    "reason": "安慰同伴前先听清对方担心的事情，再把能解除顾虑的词读得突出。这样同一句英语也能回应两种不同的担心。"
+  },
+  {
+    "prerequisite": "math.bnu-two-lower-view-label",
+    "unlocks": "english.read-the-view-from-earth-or-space-in-an-english-caption",
+    "strength": "helpful",
+    "reason": "从不同位置观察盒子时，先辨认看得见的面。读英语观测记录时，也要从表示位置的短语判断画面是从哪里看到的。"
+  },
+  {
+    "prerequisite": "chinese.a-verb-for-each-ball",
+    "unlocks": "english.she54-six-upper-distinct-sports-verb",
+    "strength": "helpful",
+    "reason": "中文的“拍球”和“踢球”靠动词区分动作。给运动图写英文时，先认出项目，再按常见搭配选动词。"
+  },
+  {
+    "prerequisite": "civics.respect-and-practice",
+    "unlocks": "english.trace-a-change-of-mind-in-a-short-chores-story",
+    "strength": "helpful",
+    "reason": "会做一种家务和主动分担家务是两回事。读英语故事时，可以用人物前后的话和行动分别找出这两种证据。"
+  }
+]

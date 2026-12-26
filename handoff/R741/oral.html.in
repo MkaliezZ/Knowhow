@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一年级数学口头练习 · @@MODE@@ · Knowhow R741</title>
+<style>
+*{box-sizing:border-box}
+:root{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:#18342e;background:#f5f5ec}
+body{margin:0 auto;max-width:1120px;padding:32px clamp(12px,3vw,36px)}
+header{max-width:48em}
+header small{font-weight:700;color:#735326;letter-spacing:.05em}
+h1{font-size:clamp(25px,5vw,38px);line-height:1.3;margin:12px 0}
+header p{line-height:1.8}
+nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 0 20px}
+button,input,select{font:inherit;border:1px solid #879d91;border-radius:8px;
+ padding:10px 12px;max-width:100%;min-width:0;color:inherit;background:white}
+input{flex:1;min-width:9em}
+button{cursor:pointer;font-weight:bold}
+button:last-of-type{color:white;background:#175447}
+button:hover{box-shadow:0 0 0 2px #857330}
+output{font-size:15px;white-space:nowrap}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:18px;align-items:start}
+article{padding:clamp(16px,2vw,26px);background:#fff;border:1px solid #d2ded6;border-radius:14px;
+ font-size:19px;line-height:1.85;overflow-wrap:anywhere}
+.meta{font-size:14px;color:#455f56}
+.meta strong{display:inline-block;padding:1px 10px;background:#d6ece3;color:#144e42;border-radius:5px;
+ margin-right:10px;letter-spacing:.04em}
+h2{font-size:17px;line-height:1.6;color:#49635c;margin:12px 0 0}
+p{margin:12px 0}
+b{color:#8d410f;margin-right:.6em;font-size:.88em;white-space:nowrap}
+details{background:#f5f8f2;border-radius:8px;padding:10px 15px;font-size:16px}
+summary{cursor:pointer;font-weight:650;color:#175447}
+footer{margin-top:14px;font-size:14px;color:#46665c}
+footer p{margin:4px 0 0}
+a{display:block;color:#165f65;text-underline-offset:3px}
+[hidden]{display:none!important}
+@media print{
+ :root{color:black;background:white}
+ body{padding:0}
+ nav,header p,details:not([open]),summary{display:none}
+ h1{font-size:19pt}
+ main{display:block}
+ article{break-inside:avoid;border:0;border-radius:0;border-top:1px solid #999;padding:10pt 0;font-size:14pt}
+ h2,article p{margin:4pt 0}
+ footer,details{font-size:11pt;padding:0}
+ a{text-decoration:none}
+}
+</style>
+<header>
+<small>KNOWHOW　/　R741　·　@@MODE@@</small>
+<h1>一年级数学口头练习</h1>
+<p>@@INTRO@@</p>
+</header>
+<nav aria-label="选题与打印">
+<select id="book" aria-label="教材册次"><option value="">全部册次</option>@@OPTIONS@@</select>
+<input id="query" type="search" aria-label="组号或关键词" placeholder="试试 A001 或“小棒”">
+<button id="reset">重置</button>
+@@ANSWERS@@
+<button id="print">打印选中题组</button>
+<output aria-live="polite"></output>
+</nav>
+<p id="none" hidden>没有匹配的题组，请更换关键词或重置筛选。</p>
+<main>
+@@CARDS@@
+</main>
+<script>
+const book=document.querySelector('#book'), query=document.querySelector('#query');
+const cards=Array.from(document.querySelectorAll('article'));
+const explain=document.querySelector('#explain');
+function selectCards(){
+ const word=query.value.trim().toLowerCase();
+ let count=0;
+ for(const card of cards){
+  card.hidden=!!(book.value && card.dataset.book!==book.value) ||
+   !card.textContent.toLowerCase().includes(word);
+  if(!card.hidden)count++;
+ }
+ document.querySelector('output').textContent=count+' / '+cards.length+' 组';
+ document.querySelector('#none').hidden=count!==0;
+ document.querySelector('#print').disabled=!count;
+ if(explain)explain.disabled=!count;
+}
+book.onchange=query.oninput=selectCards;
+function answers(on){
+ document.querySelectorAll('details').forEach(elem=>elem.open=on);
+ if(explain){
+  explain.textContent=on?'收起答案':'展开答案';
+  explain.setAttribute('aria-pressed',String(on));
+ }
+}
+if(explain)explain.onclick=()=>answers(explain.getAttribute('aria-pressed')!=='true');
+document.querySelector('#reset').onclick=()=>{book.value='';query.value='';answers(false);selectCards()};
+document.querySelector('#print').onclick=()=>window.print();
+selectCards();
+</script>
+</html>

@@ -1,0 +1,686 @@
+{
+  "M001": {
+    "topic": "math.apply-a-given-tax-rate-to-the-specified-assessment-base",
+    "peer": "english.beijing-five-lower-tell-money-off-from-the-new-price-at-checkout",
+    "activity": "模拟账单写着 “Price ¥250. Save ¥50. Delivery ¥10.” 题设只对优惠后的商品价计收 4%，运费免计。写出基数和税额。",
+    "rubric": "Save 表示少付 50 元。基数为 250−50＝200 元，税额为 200×4%＝8 元，运费不参与计算。"
+  },
+  "M002": {
+    "topic": "math.bnu-six-lower-direct-test",
+    "peer": "english.pep-three-lower-distinct-sell-two",
+    "activity": "摊位写着 “Three sandwiches for ¥18. Five for ¥30.” 两笔记录符合固定单价吗？若按这个单价继续卖，七个多少钱？",
+    "rubric": "两笔的单价分别是 18÷3 和 30÷5，都是每个 6 元，符合固定单价。七个要 42 元。"
+  },
+  "M003": {
+    "topic": "math.bnu-six-lower-disk-stack",
+    "peer": "chinese.keep-exact-counts-and-approximate-sizes-when-writing-a-guide",
+    "activity": "制作卡只剩“将底面积为 30 平方厘米的 12 片同样的圆片叠齐”。若要算体积还需补哪项尺寸？补上“每片厚 2 毫米”后算一算。",
+    "rubric": "还要知道每片的厚度。每片厚 0.2 厘米，叠齐后高 2.4 厘米，体积为 30×2.4＝72 立方厘米。"
+  },
+  "M004": {
+    "topic": "math.bnu-six-lower-flower-turn",
+    "peer": "english.pep-six-upper-original-model-action",
+    "activity": "印章上只有一片花瓣。说明写着 “Turn the stamp about its centre. Make eight petals.” 要在同一花心周围均匀印出八瓣，每次转几度？",
+    "rubric": "about its centre 表明中心不动。整圈 360° 平分为八份，每次转 45°，第九次会回到第一瓣。"
+  },
+  "M005": {
+    "topic": "math.bnu-six-lower-inverse-test",
+    "peer": "english.pep-four-lower-original-contest-budget",
+    "activity": "合唱团卡片写着 “Total budget ¥360. Equal shares.” 原有 12 人，后来有 15 人。每人限额如何变化？两项数值为何成反比例？",
+    "rubric": "总额固定，每人限额从 30 元降至 24 元。12×30＝15×24＝360，人数与每人限额的乘积不变。"
+  },
+  "M006": {
+    "topic": "math.bnu-six-lower-percent-shade",
+    "peer": "english.jieli5b-review-colour-a-board-square-only-after-the-stated-success-condition",
+    "activity": "记录卡有 20 个等大格子，要求 “Colour a box only if both tasks are done.” 12 天两项都做了，5 天只做一项，3 天都没做。涂色占多少？",
+    "rubric": "both 要求两项都完成。只涂 12 格，涂色占 12÷20＝60%，不能把只完成一项的 5 天也算进去。"
+  },
+  "M007": {
+    "topic": "math.bnu-six-lower-ratio-unit",
+    "peer": "chinese.match-caption-table-and-scope",
+    "activity": "图注说每株苗的图高都按实高的 3 倍绘制。记录按“实高、图高”列出甲（4，12）、乙（6，15）、丙（7，21），单位相同。应核实哪一行？",
+    "rubric": "乙行。甲、丙的图高除以实高都得 3，乙为 2.5。若实高 6 正确，图高应为 18。"
+  },
+  "M008": {
+    "topic": "math.bnu-six-lower-reduce-pair",
+    "peer": "chinese.speed-link",
+    "activity": "原画宽 12 厘米。甲说“先放大到两倍，再缩到新图宽度的三分之一”，乙把“新图”写成“原画”。两种说法最后相差多少厘米？",
+    "rubric": "甲以放大后的 24 厘米为基准，得到 8 厘米。乙以 12 厘米为基准，得到 4 厘米，相差 4 厘米。"
+  },
+  "M009": {
+    "topic": "math.bnu-six-lower-ring-split",
+    "peer": "chinese.show-an-observed-process-with-steps-and-a-branch",
+    "activity": "实验记录为“甲不扭，剪后两环。乙扭半圈，剪后一环”。两条纸带都长 30 厘米，均沿中线剪一周，不计接缝。哪次得到一个约 60 厘米的环？给记录补上判断依据。",
+    "rubric": "乙。扭半圈后接合，中线两旁原来各长 30 厘米的两部分连为一个长环，约 60 厘米。甲得到两个各约 30 厘米的环。"
+  },
+  "M010": {
+    "topic": "math.bnu-six-lower-scale-area",
+    "peer": "chinese.keep-a-bridges-total-length-width-and-arch-span-on-the-right-measurement-lines",
+    "activity": "展牌原图长 6 格、宽 4 格，复制图长 18 格、宽 12 格。同学写“图放大到 3 倍，所以占格数也变为 3 倍”。请把这句话改准确。",
+    "rubric": "长、宽都变为原来的 3 倍，面积变为原来的 9 倍。原图占 24 格，复制图占 216 格。"
+  },
+  "M011": {
+    "topic": "math.bnu-six-lower-slice-axis",
+    "peer": "chinese.check-scenic-description-against-a-supporting-map",
+    "activity": "说明图标注圆柱直径 6 厘米、高 10 厘米。甲注“平行底面切开”，乙注“经过两个底面圆心切开”。哪幅图应配一个面积为 60 平方厘米的长方形？",
+    "rubric": "配乙图。过两底面圆心的切面得到长方形，长和宽分别是 10 厘米、6 厘米。甲图得到圆。"
+  },
+  "M012": {
+    "topic": "math.bnu-six-lower-turn-face",
+    "peer": "english.pep-six-upper-original-model-action",
+    "activity": "一面 9 厘米乘 3 厘米的长方形小旗旁写着 “Keep the long side still. Turn the flag around it.” 转满一周扫出的圆柱高和底面直径各是多少？",
+    "rubric": "固定长边，所以高 9 厘米。短边长 3 厘米，是半径，底面直径为 6 厘米。"
+  },
+  "M013": {
+    "topic": "math.bnu-six-upper-circle-strips",
+    "peer": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+    "activity": "把圆剪成许多等扇形，交错拼成近似长方形，量得长约 12.6 厘米、宽约 4 厘米。把“圆面积正好是 50.4 平方厘米”改准确，解释理由。",
+    "rubric": "应说圆面积约为 50.4 平方厘米。12.6×4＝50.4，剪拼没有改变面积，但形状和量得的长宽都只是近似。"
+  },
+  "M014": {
+    "topic": "math.bnu-six-upper-disk-mask",
+    "peer": "english.jieli5b-direct-over-and-fence-in-a-paper-model-caption",
+    "activity": "纸模写着 “Paint the round floor. Put a fence around it.” 圆形地面半径为 4 厘米。只问涂色面积，应该用哪个数据怎样算？π 取 3.14。",
+    "rubric": "涂色的是圆面，面积为 3.14×4²＝50.24 平方厘米。fence 对应外缘，围栏长度不能当作面积。"
+  },
+  "M015": {
+    "topic": "math.bnu-six-upper-match-disc",
+    "peer": "civics.line-up-the-same-field-and-unit-in-product-label-comparisons",
+    "activity": "圆桌半径 0.6 米，要求桌垫平铺后边缘与桌边完全重合。货签甲“直径 60 厘米”、乙“直径 120 厘米”、丙“半径 120 厘米”。选哪款？说明比较口径。",
+    "rubric": "选乙。桌面半径为 60 厘米，直径为 120 厘米。若统一比较直径，甲偏小，丙偏大。"
+  },
+  "M016": {
+    "topic": "math.bnu-six-upper-mirror-fit",
+    "peer": "english.luke4a-match-students-to-both-season-and-activity-in-a-class-poll",
+    "activity": "修复卡写着 “Radius 8 cm. Blue stripe at the top.” 甲半径 8 厘米、蓝条在右，乙直径 16 厘米、蓝条在上，丙直径 8 厘米、蓝条在上。保持卡片方向，哪块合适？",
+    "rubric": "选乙。直径 16 厘米对应半径 8 厘米，蓝条又在上方。甲方向不符，丙半径只有 4 厘米。"
+  },
+  "M017": {
+    "topic": "math.bnu-six-upper-plate-check",
+    "peer": "civics.line-up-the-same-field-and-unit-in-product-label-comparisons",
+    "activity": "班级做分类展板。两个袋子都列在谷物栏，甲标净重 0.35 千克，乙标每包 80 克、共 3 包。展板把两袋合记为 430 克。怎样更正？",
+    "rubric": "甲为 350 克，乙的 80 克是每包重量，3 包共 240 克。谷物栏合计应为 590 克，原表漏算两包。"
+  },
+  "M018": {
+    "topic": "math.bnu-six-upper-plate-fraction",
+    "peer": "english.food-name-does-not-fix-ingredient-list",
+    "activity": "两盒都叫 “Fruit Mix”。甲共 200 克，苹果 80 克；乙共 250 克，苹果 90 克。标签都写“苹果占 40%”，哪张应改？",
+    "rubric": "乙应改成 36%。甲为 80÷200＝40%，乙为 90÷250＝36%。名称相同不能说明配比相同。"
+  },
+  "M019": {
+    "topic": "math.bnu-six-upper-plate-record",
+    "peer": "english.pep-three-lower-distinct-sandwich-list",
+    "activity": "菜单有 “egg sandwich” 和 “tomato sandwich”。原料单只有 bread、egg、tomato。按面包类、蛋类、蔬菜类归类，菜名数和原料类别数各是多少？",
+    "rubric": "两道菜，三类原料。bread 在两道菜中都出现，归类时只计一次，另有 egg 和 tomato。"
+  },
+  "M020": {
+    "topic": "math.bnu-six-upper-ratio-meaning",
+    "peer": "civics.area-and-population-table",
+    "activity": "场地表写着“使用者 80 人，场地 200 平方米”。有同学把“人均 2.5 平方米”改成“每平方米 2.5 人”。请用表中数字改正。",
+    "rubric": "人均面积是 200÷80＝2.5 平方米。每平方米人数应为 80÷200＝0.4 人，两种说法的分母不同。"
+  },
+  "M021": {
+    "topic": "math.bnu-six-upper-replay-board",
+    "peer": "english.jieli5b-hobby-correct-a-survey-cell-by-reading-the-name-row-and-hobby-column",
+    "activity": "方格的列从左到右、行从下到上编号。记录写 “Column 3, row 5. Then move two columns right.” 按先列后行写出起点与终点，并纠正把终点记成（5，3）的错误。",
+    "rubric": "起点为（3，5），右移两列只改列数，终点为（5，5）。（5，3）还把行数改小了。"
+  },
+  "M022": {
+    "topic": "math.bnu-six-upper-rhythm-ratio",
+    "peer": "civics.compare-waste-records-over-equal-periods",
+    "activity": "两队在同一地点轮流做调查。甲队用时四分之三分钟，乙队用时 30 秒。记录员写成 0.75∶30，怎样改成最简整数比？",
+    "rubric": "四分之三分钟是 45 秒，应写成 45∶30＝3∶2。比的先后仍按甲、乙排列。"
+  },
+  "M023": {
+    "topic": "math.bnu-six-upper-rim-increment",
+    "peer": "english.jieli5b-direct-over-and-fence-in-a-paper-model-caption",
+    "activity": "两个圆形模型的围栏分别标有 “Move the fence 1 cm out all around.” 两个圆原半径分别为 4 厘米和 10 厘米。各需加长多少？π 取 3.14。",
+    "rubric": "半径都增加 1 厘米，周长都增加 2×3.14×1＝6.28 厘米，原半径的差别不影响增加量。"
+  },
+  "M024": {
+    "topic": "math.bnu-six-upper-seat-count",
+    "peer": "chinese.five-four-four-upper-reading-total-note",
+    "activity": "志愿者把 5 段相连的展架分段登记，每段两端各有一根立柱，相邻两段共用交界处的一根。表尾写 10 根。请列两种算式说明实际需要几根。",
+    "rubric": "按段先算再减重复，5×2−4＝6。也可先放一根，此后每段增加一根，1＋5＝6。表尾重复算了 4 根。"
+  },
+  "M025": {
+    "topic": "math.bnu-six-upper-shadow-solids",
+    "peer": "chinese.find-an-example-that-shows-why-two-viewpoints-differ",
+    "activity": "一只直圆柱罐竖放，直径 7 厘米，高 12 厘米。甲画圆，乙画宽 7 厘米、高 12 厘米的长方形。两人分别是正上方还是正前方平视？按正投影判断。",
+    "rubric": "甲从正上方看见圆形底面，乙从正前方平视，轮廓宽等于直径，高等于罐高。两幅图都可能正确。"
+  },
+  "M026": {
+    "topic": "math.bnu-six-upper-shift-base",
+    "peer": "english.fltrp-wusi-six-lower-distinct-ball-comparison",
+    "activity": "体积卡写着 “A is smaller than B.” A 为 80 毫升，B 为 100 毫升。A 比 B 少百分之几？交换比较方向后，B 比 A 多百分之几？",
+    "rubric": "差为 20 毫升。A 比 B 少 20÷100＝20%。反过来以 A 为基准，B 比 A 多 20÷80＝25%。"
+  },
+  "M027": {
+    "topic": "math.bnu-six-upper-stride-ratio",
+    "peer": "english.beijing-four-lower-keep-jump-count-apart-from-the-event-length",
+    "activity": "英语活动记录写着 “Time 25 s. Steps 40. Distance 28 m.” 有人把 28÷25 当成步长。写出正确算式，并解释原算式的含义。",
+    "rubric": "步长用距离除以步数，28÷40＝0.7 米。28÷25＝1.12，表示每秒平均走 1.12 米。"
+  },
+  "M028": {
+    "topic": "math.bnu-six-upper-target-rate",
+    "peer": "english.jieli5a-weekend-aggregate-a-survey-without-losing-two-entries-for-one-person",
+    "activity": "记录卡写着 “Players 6. Attempts 30. Hits 21.” 算出全队的命中率。若要知道有几人投中过，仅凭这张卡能回答吗？",
+    "rubric": "命中率为 21÷30＝70%。卡上没有分人列出投中次数，不能确定有几人投中过。"
+  },
+  "M029": {
+    "topic": "math.bnu-six-upper-term-total",
+    "peer": "english.allowance-ledger-distinguish-balance-from-flow",
+    "activity": "一张虚构储蓄记录写着 “Opening balance ¥800. Interest ¥24. No other changes.” 小明把本期利息填成 824 元。请分别写出利息和到期余额。",
+    "rubric": "Interest 一栏是新增利息 24 元。起初有 800 元，期间没有其他变动，到期余额为 824 元。"
+  },
+  "M030": {
+    "topic": "math.bnu-six-upper-wheel-height",
+    "peer": "english.jieli5b-room-distinguish-changing-a-location-from-changing-the-number",
+    "activity": "直径 14 厘米的圆轮沿水平桌面滚动，A 点在轮心，B 点距轮心 3 厘米。将 “The height stays the same.” 贴给哪个点？另一个点最高和最低相差多少？",
+    "rubric": "A 点高度始终为 7 厘米。B 点最高 10 厘米、最低 4 厘米，相差 6 厘米。"
+  },
+  "M031": {
+    "topic": "math.bound-a-circle-area-with-full-and-boundary-grid-cells",
+    "peer": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+    "activity": "用每格 1 平方厘米的方格纸盖住一个圆，圆内有 60 个整格，另有 20 格只盖住一部分。把“圆面积就是 70 平方厘米”改成有依据的两句话。",
+    "rubric": "面积大于 60 平方厘米且小于 80 平方厘米。若把每个边界格按半格估计，面积约为 70 平方厘米。"
+  },
+  "M032": {
+    "topic": "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number",
+    "peer": "english.countable-food-quantity",
+    "activity": "把 “How many notebooks?” 和 “How much ribbon?” 配到 18 本本子和 18 米彩带上。若各取总量的四分之一，本子不拆、彩带可剪，哪项可行？",
+    "rubric": "How many 问本数，How much 问彩带用量。18 的四分之一是 4.5，不能取 4.5 本完整的本子，可以剪 4.5 米彩带。"
+  },
+  "M033": {
+    "topic": "math.circumference",
+    "peer": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "activity": "展签草稿写“圆鼓鼓面直径40厘米，边缘一圈125.6”。取圆周率为3.14，怎样补成一句让读者分清两种长度和精确程度的话？",
+    "rubric": "圆鼓鼓面直径40厘米，沿鼓面边缘一周约125.6厘米。写出40×3.14的结果、单位及“约”字。"
+  },
+  "M034": {
+    "topic": "math.combine-gear-tooth-ratio-and-wheel-circumference-to-model-travel-per-pedal-turn",
+    "peer": "english.it-for-time-conditions-and-distance",
+    "activity": "纸面模型中前盘42齿、后轮链轮14齿，车轮周长1.6米，无打滑。踏板转5圈恰从标志A到B。回答“How far is it from A to B?”并写出推算。",
+    "rubric": "踏板每转一圈车轮转3圈，5×3×1.6＝24米。可答“It is 24 metres from A to B.”"
+  },
+  "M035": {
+    "topic": "math.combine-liquid-and-air-cylindrical-sections-after-inverting-a-bottle",
+    "peer": "chinese.retell-a-scientific-change-with-its-evidence-and-qualifiers",
+    "activity": "密封瓶上部收窄，直筒段内横截面积为25平方厘米。正放时水柱高8厘米，倒放时空气柱高4厘米，两柱均在直筒段内。小报写“两次水量相加得容量”。怎样改写并给出容量？",
+    "rubric": "正放算水量25×8，倒放算空余容积25×4。两段都处在等截面直筒内，合计300立方厘米，即300毫升。"
+  },
+  "M036": {
+    "topic": "math.compare-outputs-after-the-same-sequence-of-fraction-multiplications-and-divisions",
+    "peer": "chinese.speed-link",
+    "activity": "甲有18米布，乙有30米布，各自先乘3/5再除以9/10。稿件说“都变为原来的2/3，所以现在一样长”。哪些词句能保留？请订正其余部分。",
+    "rubric": "保留“都变为原来的2/3”，因为3/5÷9/10＝2/3。甲有12米、乙有20米，起点不同，结果不等。"
+  },
+  "M037": {
+    "topic": "math.cone-volume-equal-base-height-third-cylinder",
+    "peer": "chinese.write-a-small-test-with-observations-separated-from-explanation",
+    "activity": "等底等高的圆锥杯和圆柱杯做模拟倒水实验，每次装满锥杯再倒入柱杯，无损耗。柱杯内累计水量依次是40、80、120毫升，第三次恰满。写一句含条件、记录和结论的报告。",
+    "rubric": "等底等高时，圆锥杯每次装40毫升，倒3次正好装满120毫升的圆柱杯，本次记录支持锥杯容积是柱杯的1/3。"
+  },
+  "M038": {
+    "topic": "math.cylinder-cut-parallel-to-base-surface-change",
+    "peer": "chinese.keep-exact-counts-and-approximate-sizes-when-writing-a-guide",
+    "activity": "圆柱模型底面积是9平方厘米。说明要用3个平行于底面的截面把它分成4段，只给新面涂色。助手写成“给4个底面涂色”。请改成可照做的一句话，并算涂色面积。",
+    "rubric": "沿3处平行底面的切口把4段分开，每处两侧的新面都涂色，原有两底不涂。共6个新面，面积54平方厘米。"
+  },
+  "M039": {
+    "topic": "math.cylinder-net-surface",
+    "peer": "civics.consumer-choice-effects",
+    "activity": "圆柱笔筒只包外侧，底面周长24厘米，高9厘米。两张包装纸分别为24厘米×10厘米和26厘米×9厘米，均允许裁剪，不搭接。哪张够用且余料更少？少多少？",
+    "rubric": "侧面展开需24厘米×9厘米，两张均可。第一张余24平方厘米，第二张余18平方厘米，选第二张少浪费6平方厘米。"
+  },
+  "M040": {
+    "topic": "math.derive-the-half-area-of-a-square-inscribed-in-a-circle-within-a-square",
+    "peer": "chinese.choose-expository-methods-that-make-a-feature-clear",
+    "activity": "直径12厘米的圆与外面正方形的四边相切，里面正方形的四个顶点在圆上。有人说“两方形都用12厘米，所以一样大”。给示意图加两条标注和一句面积比较，怎样写？",
+    "rubric": "外方边长12厘米，内方对角线12厘米。外方面积144平方厘米，内方沿对角线分成两个底12、高6的三角形，合计72平方厘米，恰为外方的一半。"
+  },
+  "M041": {
+    "topic": "math.direct-proportion-graph-origin-constant-slope",
+    "peer": "chinese.match-caption-table-and-scope",
+    "activity": "甲池从空池开始匀速进水。表中2分钟有6升、4分钟有12升。旁图横轴为分钟、纵轴为升，却把乙池4分钟10升的点混入甲池。请说出甲池应画的三个点和改图理由。",
+    "rubric": "画（0，0）、（2，6）、（4，12），每分钟进水3升。乙池的（4，10）属于另一地点，也不在甲池过原点的直线上，应移出。"
+  },
+  "M042": {
+    "topic": "math.distinguish-shifter-combinations-from-distinct-tooth-ratios",
+    "peer": "english.beijing-five-upper-count-bags-separately-from-kinds",
+    "activity": "社团登记前轮20齿或40齿，后轮8齿或16齿，全部可以配对。表头为 Pairs 和 Different ratios，传动比按前轮齿数除以后轮齿数。两栏各填几？指出重复的一组比。",
+    "rubric": "Pairs 填4，Different ratios 填3。20∶8和40∶16的比值同为2.5，另外两个比值是1.25和5。"
+  },
+  "M043": {
+    "topic": "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units",
+    "peer": "english.allowance-ledger-distinguish-balance-from-flow",
+    "activity": "模拟账本 Opening balance 为600元，模型按年利率4%算单利，9个月间没有其他收支。Interest 与 Closing balance 两栏分别写多少？怎样把月份换成年？",
+    "rubric": "9个月是9/12年，Interest 为600×4%×9/12＝18元，Closing balance 为618元。"
+  },
+  "M044": {
+    "topic": "math.divide-fractions-by-expressing-both-in-the-same-fractional-unit",
+    "peer": "english.jieli5b-combined-vegetable-and-a-bottle-of-on-a-shopping-list",
+    "activity": "英文配发单写“Juice, 9/10 L in all. Each bottle holds 3/20 L.”不留余量能装几满瓶？用分母20说明算法，并补全“___ bottles of juice”。",
+    "rubric": "9/10升是18个1/20升，每瓶装3个1/20升，18÷3＝6。填 six，合起来是 six bottles of juice。"
+  },
+  "M045": {
+    "topic": "math.express-a-swept-disk-area-in-units-of-a-reference-field-without-inferring-packing",
+    "peer": "english.shanghai6-percentage-scope-in-a-green-plan",
+    "activity": "平面图上喷头向四周旋转，能覆盖半径10米的整圆。花园628平方米，全校1256平方米，该圆全在花园内。取圆周率3.14，分别补“___% of the garden”和“___% of the school grounds”。",
+    "rubric": "覆盖面积314平方米。以花园为整体填50，以全校为整体填25，两者用的是同一块圆面。"
+  },
+  "M046": {
+    "topic": "math.find-the-center-of-a-paper-circle-by-two-distinct-diameter-folds",
+    "peer": "english.follow-an-english-craft-card-and-check-operation-order",
+    "activity": "纸艺卡写“Match the edges before you press. Open the circle. Fold again in a different direction.”同学沿原折痕又压了一次。漏了哪项要求？怎样标出圆心？",
+    "rubric": "第二次要换方向，每次压折前都让两边圆弧重合。展开后取两条不同直径的交点，重复同一折痕不能定出唯一圆心。"
+  },
+  "M047": {
+    "topic": "math.fraction-division-inverse-multiplication-operator",
+    "peer": "chinese.turn-an-operation-effect-and-a-failure-clue-into-a-check",
+    "activity": "检查卡写“算3/5÷9/10，先把3/5翻成5/3，再乘9/10，得3/2”。请替换错误步骤，补上一个能发现本次错误的乘回检查。",
+    "rubric": "应翻转除数9/10，算3/5×10/9＝2/3。检查2/3×9/10＝3/5，原结果3/2乘回得27/20，不能恢复被除数。"
+  },
+  "M048": {
+    "topic": "math.fraction-division-units",
+    "peer": "english.jieli5a-fruit-read-numbered-action-cards-and-restore-a-missing-step",
+    "activity": "步骤卡先写“Mark every 1/8 metre.”末尾写“Keep the short piece.”纸带长7/8米，每段要3/8米。用中文补出中间怎样按格分段，再写出完整段数和剩余长度。",
+    "rubric": "每3格分成一段，7格能分出2个完整段，还余1格，即1/8米。余格只相当于所需一段的1/3。"
+  },
+  "M049": {
+    "topic": "math.fraction-operation-estimate-by-size",
+    "peer": "civics.budget-for-need-before-promotion",
+    "activity": "班级只需一盒彩笔，预算35元。原价40元，甲店单盒按原价4/5出售，乙店两盒合计按一盒原价的6/5出售。先说两个总价与40元比怎样，再选方案。",
+    "rubric": "4/5小于1，甲店低于40元，实付32元。6/5大于1，乙店超过40元，实付48元。选甲店，数量合适且未超预算。"
+  },
+  "M050": {
+    "topic": "math.grid-scale-shape-sides-and-area-factor",
+    "peer": "english.comparison-adjective-than",
+    "activity": "方格图 A 宽4格、高3格，B 宽12格、高9格。说明牌写“A is wider than B.”请纠正英文，再解释为什么 B 的面积并非 A 的3倍。",
+    "rubric": "可写“B is wider than A.”宽和高都变为3倍，面积由12平方格增至108平方格，是原来的9倍。"
+  },
+  "M051": {
+    "topic": "math.identify-exclusive-partners-from-complementary-attendance-records",
+    "peer": "chinese.screen-candidates-by-required-conditions-without-treating-a-pass-as-proof",
+    "activity": "每组两人，每场每组恰有一人出席。小安三场为到、缺、到。其余同学中仅列三份候选记录。甲为缺、到、到，乙为缺、到、未记，丙为缺、到、缺。分别写出可排除、待查和完全符合记录的人，能否立即认定同组者？",
+    "rubric": "甲第三场与小安同时在场，应排除。乙第三场待查，丙三场都互补。乙也可能符合，暂不能唯一认定。"
+  },
+  "M052": {
+    "topic": "math.identify-inverse-proportion-by-a-fixed-product-in-comparable-rows",
+    "peer": "civics.choose-a-contribution-the-class-needs",
+    "activity": "班级有72张书签待装袋，人人分到相同张数。原来6人分，现在想让每人只装8张。需要几人？若当天再加印18张，还能把这两批方案当同一组反比例数据吗？",
+    "rubric": "原来6人各12张，改成9人各8张，两次乘积都是72。加印后总量为90，不能与原方案合用同一非零乘积。"
+  },
+  "M053": {
+    "topic": "math.identify-radius-and-height-from-the-chosen-rotation-axis-of-a-rectangle",
+    "peer": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+    "activity": "一张长9厘米、宽4厘米的长方形纸片，讲解员说“竖着一条边转一周”。补写两种不同的固定边说明，并分别报出所得圆柱的高和半径。",
+    "rubric": "固定9厘米的边作轴转一周，高9厘米、半径4厘米。固定4厘米的边作轴转一周，高4厘米、半径9厘米。"
+  },
+  "M054": {
+    "topic": "math.include-the-diameter-when-the-perimeter-is-the-closed-boundary-of-a-semicircular-piece",
+    "peer": "english.community-directions-cross-past-across-and-along",
+    "activity": "半圆场地直径20米。指令“Walk along the arc from A to B. Go straight across the field from B back to A.”中 A、B 是直径两端。取圆周率3.14，去程和往返各多少米？",
+    "rubric": "去程沿半圆弧走31.4米。返程沿直径走20米，合计51.4米，不能把弧长计算两次。"
+  },
+  "M055": {
+    "topic": "math.maximize-travel-over-allowed-chainring-sprocket-pairs",
+    "peer": "english.fltrp-wusi-six-lower-distinct-sports-range",
+    "activity": "三辆模型车轮周长都是2米，均无打滑，仅可用 A 车36∶18、B 车45∶15、C 车40∶10这三组前后齿数。各踏4圈。A、B 谁走得更远？三辆车中谁走得最远？分别用 farther、farthest 回答。",
+    "rubric": "A 车16米，B 车24米，C 车32米。可答“Car B goes farther than Car A.”和“Car C goes farthest.”"
+  },
+  "M056": {
+    "topic": "math.measure-a-taut-loop-around-an-array-of-equal-round-cans",
+    "peer": "chinese.turn-map-symbols-and-notes-into-listener-directions",
+    "activity": "八个直径5厘米的圆罐排成两排，每排四个，两排对齐，横竖相邻的罐子相切。细绳水平拉紧绕外圈一次，不计接头。取圆周率3.14。向看不到图的同学说清哪几段相加，并报出总长。",
+    "rubric": "上下两直段各跨3个直径，左右两直段各跨1个直径，直段共40厘米。四角各为四分之一圆弧，合成一周15.7厘米，共55.7厘米。"
+  },
+  "M057": {
+    "topic": "math.measure-cylinder-and-cone-heights-perpendicular-to-the-base",
+    "peer": "english.jieli6b-tool-p9",
+    "activity": "圆锥正视图中，顶点到底边中点的垂线长8厘米，斜边长10厘米。工具有三角尺和圆规。补全“Draw the height with ___.”并指出应标哪条线，依据是什么？",
+    "rubric": "填 a set square，选三角尺。标8厘米的垂线，三角尺的直角可核对它与底边垂直，10厘米是斜边。"
+  },
+  "M058": {
+    "topic": "math.normalize-percent-per-mille-and-per-ten-thousand-to-the-same-denominator",
+    "peer": "chinese.check-a-quantified-claim-against-time-indicator-and-scope",
+    "activity": "同一周甲馆图书修补率为0.6%，乙馆为5‰，两馆藏书总量未给。报道说“甲馆每万册多修补10册，实际修补本数也一定更多”。请逐项核实。",
+    "rubric": "甲为万分之60，乙为万分之50。按每万册比较确实多10册，但两馆总量未知，不能断言甲馆实际修补本数更多。"
+  },
+  "M059": {
+    "topic": "math.ordered-pair-grid-column-row-natural-position",
+    "peer": "chinese.check-scenic-description-against-a-supporting-map",
+    "activity": "展馆图先列后行，向东列数变大，向北行数变大。入口在（2，3），书屋比入口向东4格、向北2格。讲解词写“书屋在（5，6），从入口可以直穿花坛到达”。哪些地方要改？",
+    "rubric": "书屋在（6，5），原文颠倒了行列。方位图只给位置，没给花坛通道信息，不能保证可以直穿。"
+  },
+  "M060": {
+    "topic": "math.pep6a-five-line",
+    "peer": "english.jieli5a-rev2-follow-a-board-game-rule-before-answering-the-next-printed-task",
+    "activity": "棋路先列后行，连续格为（2，2）、（3，3）、空格、（5，5）。第三格写“Miss a turn.”，规则是到格后下一轮停走，再下一轮前进一格。写出空格和停走那轮结束时的位置。",
+    "rubric": "两个数每次各增1，空格为（4，4）。暂停的一轮仍在（4，4），恢复行走后才到（5，5）。"
+  },
+  "M061": {
+    "topic": "math.pep6a-integer-bridge",
+    "peer": "english.meal-portion-choose-enough-without-waste",
+    "activity": "午餐卡写“Share 3/4 litre of milk equally among 6 pupils.”有人把算式改成3/4×6。将6写成分数，说明应乘什么，并核对六人合计量。",
+    "rubric": "6＝6/1，除以6应乘1/6，每人得1/8升。六人共6/8升，即3/4升，正好分完。"
+  },
+  "M062": {
+    "topic": "math.pep6a-join-fractions",
+    "peer": "chinese.spoken-summary-retain-terms",
+    "activity": "通知写“从160张作品中选5/8参展，其中2/5放在门厅”。同学转述为“全部作品的2/5放门厅”。保留关键限制词改写通知，再用两种算法求门厅张数。",
+    "rubric": "应说“参展作品的2/5放门厅”。先算160×5/8＝100，再算100×2/5＝40张。也可先算5/8×2/5＝1/4，再算160×1/4＝40张。"
+  },
+  "M063": {
+    "topic": "math.pep6a-joint-trip",
+    "peer": "civics.combine-different-classmate-strengths-with-a-shared-handoff",
+    "activity": "两组用小推车转运90本书，两车载量各自固定。甲单独运恰好满载5趟，乙单独运恰好满载10趟。合运时前几轮两车都满载。两车同时各跑一趟算一轮。三轮后还剩多少本？怎样安排最后一趟才不让两组都出车？",
+    "rubric": "甲每趟18本，乙9本，每轮运3/10，共27本。三轮运81本，余9本。乙车最后单独满载运完即可，甲车单独运9本也可。"
+  },
+  "M064": {
+    "topic": "math.pep6a-land-factor",
+    "peer": "chinese.five-four-four-upper-reading-total-note",
+    "activity": "苗圃记录三行“东区15公顷、西区25公顷、合计40公顷”。各区都把土地等分为5份，取其中3份种花。两区各种花多少公顷？为什么不能把表中三行都乘3/5后相加？",
+    "rubric": "东区每份3公顷，取3份是9公顷。西区每份5公顷，取3份是15公顷。两区共24公顷，等于40×3/5，合计行再加一次会重复计算。"
+  },
+  "M065": {
+    "topic": "math.pep6a-lane-start",
+    "peer": "civics.fivefour4-class-separate-shared-preparation-and-fair-competition",
+    "activity": "两队合画跑道，直道等长，两个半圆的外道测量半径比内道大 1.5 米。分道跑一圈共用终点，取 π≈3.14。外队提议起点前移 10 米。共同准备时能合作做什么？比赛时应把前移量改为多少才公平？",
+    "rubric": "可共同量半径、画终点线。外道两段弯道共多 2×3.14×1.5＝9.42 米，应前移 9.42 米。前移 10 米会让外队少跑 0.58 米。"
+  },
+  "M066": {
+    "topic": "math.pep6a-motif-centres",
+    "peer": "english.imperative-instructions",
+    "activity": "英语画卡要求每个圆的半径都是 2 厘米，圆心沿直线依次相隔 3 厘米。给下一步补词并写出前三个圆的首尾圆心距离。用 Move 或 Change 补全“___ the centre 3 cm to the right. Don’t ___ the radius.”",
+    "rubric": "填 Move、change。移动圆心，圆规开口仍为 2 厘米。三处圆心之间有两个间隔，首尾相距 6 厘米。"
+  },
+  "M067": {
+    "topic": "math.pep6a-radius-recover",
+    "peer": "chinese.keep-exact-counts-and-approximate-sizes-when-writing-a-guide",
+    "activity": "制作笔记写着“圆牌两个，装在盒盖两端。每个边上恰好贴一圈约 43.96 厘米长的饰带”。取 π≈3.14，不计接头。改写成一句可照做的指南，把开口数值写进去，保留原来的估计语气。",
+    "rubric": "示例为“把圆规开口调到约 7 厘米，画出两个圆牌，沿边各贴一圈饰带后分装在盒盖两端”。一圈约 43.96 厘米，开口约为 43.96÷6.28＝7 厘米。"
+  },
+  "M068": {
+    "topic": "math.pep6a-repeated-base",
+    "peer": "civics.budget-for-need-before-promotion",
+    "activity": "班级要买一套标价 250 元的拼图，预算 202 元。甲店连续两次各减原价的 10%，乙店每次减当时标价的 10%，共减两次。没有其他费用。能选哪家？有人说两家都打八折，怎样用账单回应？",
+    "rubric": "甲店两次各减 25 元，实付 200 元。乙店第一次后为 225 元，第二次再减 22.50 元，实付 202.50 元。只有甲店符合预算，乙店第二次的基数已改变。"
+  },
+  "M069": {
+    "topic": "math.pep6a-scale-circle",
+    "peer": "chinese.speed-link",
+    "activity": "校徽设计稿把圆底的半径从 3 厘米改成 12 厘米。解说词写“放大后周长和面积都是原来的四倍”。请分两句改写，每句说清谁和谁比，并用算式说明。",
+    "rubric": "新圆周长是原圆周长的 4 倍，因为 12÷3＝4。新圆面积是原圆面积的 16 倍，因为半径平方之比为 4×4＝16。"
+  },
+  "M070": {
+    "topic": "math.pep6a-split-farm",
+    "peer": "civics.share-a-material-with-a-fair-turn",
+    "activity": "四个小组平分一块 5/6 公顷的试验田，只有一把量地用的卷尺。每组应量出多大面积？写一条能让各组都轮到的约定，说明谁负责交接。",
+    "rubric": "每组分得 5/6÷4＝5/24 公顷。可约定按甲乙丙丁顺序各量一块，由本组记录员核完面积后把卷尺交给下一组，最后交回工具箱。"
+  },
+  "M071": {
+    "topic": "math.pep6b-circumference-cone",
+    "peer": "chinese.show-an-observed-process-with-steps-and-a-branch",
+    "activity": "两张直圆锥模型卡都写高 9 厘米，甲写底面周长 12.56 厘米，乙写底面半径 2 厘米。取 π≈3.14。写出一条两卡通用的计算流程，标明乙卡可以跳过哪一步，并算出体积。",
+    "rubric": "若给周长，先除以 2π 得半径 2 厘米。若直接给半径，跳过这步。接着算底面积 3.14×2²＝12.56 平方厘米，再乘 9 除以 3，两者都是 37.68 立方厘米。"
+  },
+  "M072": {
+    "topic": "math.pep6b-cone-height",
+    "peer": "chinese.turn-an-operation-effect-and-a-failure-clue-into-a-check",
+    "activity": "纸模型是直圆锥，顶点到底面圆心的线段长 8 厘米，沿侧面到圆周的直线段长 10 厘米。同伴按“从尖顶量到底”读出 10 厘米。请给指南补一条能查出错误的操作提示，并写出应记录的高度。",
+    "rubric": "可写“看尺是否沿侧面倾斜，若是，改沿顶点到底面圆心的垂线量”。高必须垂直于底面，记录 8 厘米，10 厘米是斜长。"
+  },
+  "M073": {
+    "topic": "math.pep6b-cylinder-conserve",
+    "peer": "english.beijing-four-lower-restore-a-missing-middle-in-illustrated-instructions",
+    "activity": "步骤卡写着“Start with 157 cm³ of clay. ___ Check that the cylinder is 2 cm high.”把全部黏土做成一个实心圆柱，体积不变，取 π≈3.14。中间应填“Make a cylinder with a radius of 5 cm.”还是“Make a cylinder with a diameter of 5 cm.”？请用计算检验。",
+    "rubric": "选 radius of 5 cm。底面积为 3.14×5²＝78.5 平方厘米，高为 157÷78.5＝2 厘米。直径若为 5 厘米，高会是 8 厘米。"
+  },
+  "M074": {
+    "topic": "math.pep6b-product-check",
+    "peer": "english.recipe-scale-each-ingredient-by-same-factor",
+    "activity": "配方写“Serves 4. Use 60 g of oats and 100 ml of milk.”做 6 份时，抄录表写 90 g 燕麦和 140 ml 牛奶。请用内外项积检查两行，再用英文写出要改的那一项。",
+    "rubric": "4×90＝6×60，燕麦一行正确。4×140≠6×100，牛奶应为 150 毫升。可改为“Use 150 ml of milk.”"
+  },
+  "M075": {
+    "topic": "math.pep6b-recast-volume",
+    "peer": "english.yilin-6u-box-speaks",
+    "activity": "展签甲写“I am an old box. Now I hold pens.”乙写“I was a box. I became paper pulp and then new card.”哪项属于材料再生？用简化模型表示这项变化，若 96 立方厘米的纸质材料无损等体积改成 8 块相同实心卡板，每块体积多少？",
+    "rubric": "乙把旧盒制成纸浆再成卡板，属于材料再生。甲直接用旧盒装笔。按题设等体积模型，每块材料为 96÷8＝12 立方厘米，不能用盒内空间代替材料体积。"
+  },
+  "M076": {
+    "topic": "math.pep6b-rolling-edge",
+    "peer": "english.follow-an-english-craft-card-and-check-operation-order",
+    "activity": "一张 28 厘米×9 厘米的纸，提示为“First bring the two long edges together. Check the height before you tape them.”两边刚好相接，不重叠。应在什么时候检查？应看到多高的纸筒，底面周长是多少？",
+    "rubric": "先让两条 28 厘米的长边相接，贴胶带前检查。接缝沿高，筒高 28 厘米，另一边围成底面，周长 9 厘米。"
+  },
+  "M077": {
+    "topic": "math.pep6b-scale-area",
+    "peer": "chinese.report-an-amount-with-its-unit-range-and-referent",
+    "activity": "方形徽章的样稿边长 4 厘米，展板图边长 20 厘米。草稿写“从 4 变成 20，放大了 5 倍”。请改成一条同时介绍两幅图的边长与面积的说明，写全单位并说清面积倍数。",
+    "rubric": "样稿边长 4 厘米，面积 16 平方厘米。展板图边长 20 厘米，面积 400 平方厘米。新边长是原来的 5 倍，新面积是原来的 25 倍。"
+  },
+  "M078": {
+    "topic": "math.pep6b-stacked-volume",
+    "peer": "chinese.axis-order-check",
+    "activity": "模型说明写“从下向上看，先是尖顶，再是直筒塔身”。实物下方是 7 厘米高的圆柱，上方是 6 厘米高的同底圆锥，底面积均为 15 平方厘米。按指定方向改写说明，顺次报出两段体积和总体积。",
+    "rubric": "从下向上先是圆柱塔身，体积为 15×7＝105 立方厘米，再是圆锥尖顶，体积为 15×6÷3＝30 立方厘米。合计 135 立方厘米。"
+  },
+  "M079": {
+    "topic": "math.pep6b-substitute-blocks",
+    "peer": "chinese.explain-why-a-substitute-quantity-solves-a-described-problem",
+    "activity": "故事里整箱货超过小秤量程。天平一端放一只方包，另一端放两只同样重的圆包，天平平衡。记录又说两只这种方包和一只圆包共重 55 千克。请复述替换依据并算出一只方包的质量。",
+    "rubric": "整箱不能直接上小秤，天平平衡说明一只方包可换成两只圆包。原组合相当于五只圆包，每只 55÷5＝11 千克，所以一只方包重 22 千克。"
+  },
+  "M080": {
+    "topic": "math.pep6b-tile-count",
+    "peer": "civics.compare-online-orders-with-deadline",
+    "activity": "活动室地面长 6 米、宽 3 米，需在周四结束前收齐砖。甲店方砖边长 0.5 米，每块 4 元，周三到。乙店边长 1 米，每块 15 元，周五到。整铺且不计砖缝，哪家能按时供货？列出两家的块数和总价再说明。",
+    "rubric": "甲店需 18÷0.25＝72 块，共 288 元，周三到。乙店需 18 块，共 270 元，周五到。乙店便宜 18 元但晚到，应选甲店。"
+  },
+  "M081": {
+    "topic": "math.pep6b-wall-volume",
+    "peer": "chinese.daily-output-trend",
+    "activity": "简报写“截至周一已完成 12 米，周二又用去 3 立方米材料”。实心模型墙高 1.5 米、厚 0.25 米，不计损耗。有人改为“周二修了 20 米”，哪处不准确？请改写这句话。",
+    "rubric": "每米墙需 1.5×0.25＝0.375 立方米，周二新增 3÷0.375＝8 米。应写“周二修了 8 米，截至周二共完成 20 米”，20 米是累计长度。"
+  },
+  "M082": {
+    "topic": "math.percent-rate-change-vs-point-difference",
+    "peer": "chinese.check-a-quantified-claim-against-time-indicator-and-scope",
+    "activity": "校刊表格注明“本校六年级图书借阅参与率，三月 50%，四月 60%”。标题写“全校四月借阅人数增长 10%”。请用两种数字说法改写标题，保留能核实的对象、指标和时间。",
+    "rubric": "可写“本校六年级四月借阅参与率比三月提高 10 个百分点”，也可写“本校六年级四月借阅参与率比三月增长 20%”。相对增幅为 10%÷50%，表中没有全校借阅人数。"
+  },
+  "M083": {
+    "topic": "math.percent-successive-changes-update-base",
+    "peer": "chinese.follow-changing-reference-in-a-chain-of-comparisons",
+    "activity": "校园简讯写“第一周收集 80 枚书签，第二周比上周多 25%，第三周比上周少 20%”。两处“上周”各指哪周？请按数量给三周排序并说明能否把两个百分数直接相减。",
+    "rubric": "两处分别指第一周和第二周。第二周有 80×1.25＝100 枚，第三周有 100×0.8＝80 枚。第二周最多，第一、三周相等。两次比较的基数不同，不能直接相减。"
+  },
+  "M084": {
+    "topic": "math.pie-chart-rounded-labels-sum-and-precision",
+    "peer": "chinese.preserve-an-approximation-marker-when-rewording-a-rate-comparison",
+    "activity": "24 人各投一票，三项分别得 4、4、16 票。图中标为 17%、17%、67%。有人据此写“票数比总人数多了 1%”。请用一句话修正，并解释标签相加为什么得到 101%。",
+    "rubric": "可写“三项得票率分别约为 17%、17%、67%，共计 24 票”。两个 1/6 和一个 2/3 都单独四舍五入，标签和为 101%，精确份额之和仍为 100%。"
+  },
+  "M085": {
+    "topic": "math.preserve-remaining-area-when-moving-a-fully-contained-circular-hole",
+    "peer": "english.jieli5b-room-distinguish-changing-a-location-from-changing-the-number",
+    "activity": "两张半径 7 厘米的圆牌各有一个半径 2 厘米的完整圆孔，第二张孔心比第一张向左移了 3 厘米。英文记录原为“Position: centre. Number of holes: one.”若原孔居中，第二张应怎样改？取 π≈3.14，两张剩余面积各是多少？",
+    "rubric": "写“Position: 3 cm left of centre. Number of holes: one.”只改位置。孔未越界，每张都剩 3.14×(49−4)＝141.3 平方厘米。"
+  },
+  "M086": {
+    "topic": "math.proportion-equal-ratios-find-missing-term",
+    "peer": "english.fltrp-wusi-six-upper-distinct-shopping-list",
+    "activity": "点心卡写“Use 2 cups of oats for every 7 cups of flour.”同伴说“We need 21 cups of flour. We’ve got 4 cups of oats.”若保持原配比，先列比例求应有多少杯燕麦，再用英文告诉他还差多少杯。",
+    "rubric": "设需 x 杯燕麦，2∶7＝x∶21，解得 x＝6。现有 4 杯，还差 2 杯。可答“We need two more cups of oats.”"
+  },
+  "M087": {
+    "topic": "math.radius-diameter",
+    "peer": "english.fltrp-wusi-six-lower-distinct-ball-comparison",
+    "activity": "两张运动器材卡分别写“Ball A: radius 11 cm”和“Ball B: diameter 20 cm”。有人写“Ball B is bigger than Ball A.”请改正英文句子，并说明两球直径相差多少。",
+    "rubric": "应写“Ball A is bigger than Ball B.”甲球直径 2×11＝22 厘米，乙球直径 20 厘米，相差 2 厘米。"
+  },
+  "M088": {
+    "topic": "math.ratio-total-vs-difference-recover-unit",
+    "peer": "chinese.five-four-four-upper-reading-total-note",
+    "activity": "集章册第二页写“本页只贴红章和蓝章，两者之比为 7∶4，红章比蓝章多 12 枚”。页脚写“前两页累计 80 枚”。能否把 80 枚按 7∶4 分？第二页有几枚红章，第一页共有几枚章？",
+    "rubric": "80 枚包含两页，不能用作第二页总数。相差 3 份是 12 枚，每份 4 枚，第二页红章 28 枚、蓝章 16 枚。第一页共 80−44＝36 枚。"
+  },
+  "M089": {
+    "topic": "math.recover-an-outer-radius-from-a-uniform-border-and-choose-the-requested-region",
+    "peer": "chinese.spoken-summary-retain-terms",
+    "activity": "原话是“圆形花坛直径 8 米，向外四周各铺 1 米宽的路，只报铺路面积”。转述成“算直径 9 米的圆面积”会出什么错？请改成一句简短指令并给出算式，取 π≈3.14。",
+    "rubric": "可改为“花坛半径 4 米，向外铺 1 米宽，只算环形路面”。外半径为 5 米，外直径为 10 米。面积为 3.14×(5²−4²)＝28.26 平方米。"
+  },
+  "M090": {
+    "topic": "math.ring-area-subtract-inner-circle-radius-squared",
+    "peer": "english.report-an-upcycled-objects-original-materials-parts-and-use",
+    "activity": "旧纸板做圆形相框边，外半径 10 厘米，中间展示照片的圆窗半径 7 厘米。用一句英文说明旧材料做成了哪个部件和用途，再算保留在框边的纸板面积，取 π≈3.14。",
+    "rubric": "可写“I used old cardboard to make a round frame for my photo.”圆窗没有纸板，框边面积为 3.14×(100−49)＝160.14 平方厘米。"
+  },
+  "M091": {
+    "topic": "math.sector-center-angle-fraction-and-arc",
+    "peer": "civics.global-classroom-land-share",
+    "activity": "简化资料把地表海洋与陆地面积之比写成 7∶3。用圆周长 60 厘米的扇形统计图表示，陆地扇形的圆心角和所对弧长分别是多少？能否说图中陆地对应的全部区域都宜居？",
+    "rubric": "陆地占 3/10，圆心角为 108°，所对弧长为 18 厘米。海陆图只比较面积，无法说明各地气候和地形，不能推断全部适宜居住。"
+  },
+  "M092": {
+    "topic": "math.stadium-track-straights-and-two-semicircles",
+    "peer": "english.it-for-time-conditions-and-distance",
+    "activity": "校园环线上两段直道各 68.6 米，两个半圆弯道半径均为 10 米。取 π≈3.14。访客问“How far is it around the track?”请列出弯道合计长度的算式，并用 It 开头写出完整答句。",
+    "rubric": "两段半圆合计 2×3.14×10＝62.8 米，加两段直道 137.2 米，共 200 米。可答“It is 200 metres around the track.”"
+  },
+  "M093": {
+    "topic": "math.survey-nonresponse-bound-full-group-share",
+    "peer": "chinese.qualify-surname-report-claims-by-source-date-and-population",
+    "activity": "一份虚构的 2025 年六年级一班姓氏调查中，全班 50 人，45 人填写，9 人填“林”。小报告写“全校有 20% 的人姓林”。请改写为能由记录支持的结论，并给出全班比例的最小值和最大值。",
+    "rubric": "2025 年六年级一班 45 名填写者中有 9 人姓林，占 20%。未填的 5 人可能全不姓林或全姓林，全班比例为 9/50 至 14/50，即 18% 至 28%，不能推广到全校。"
+  },
+  "M094": {
+    "topic": "math.track-a-water-inventory-with-sequential-uses-and-a-capacity-limit",
+    "peer": "civics.save-water-by-matching-use-to-need",
+    "activity": "容量 12 升的桶原有 8 升水，先接入 7 升，再取走 5 升浇花。问这时桶中剩多少水，哪一步浪费了多少水？若仍需接入 7 升，调换哪两步就能避免浪费？",
+    "rubric": "先接入会超过容量 3 升，溢出后桶内有 12 升，浇花后剩 7 升。先取 5 升浇花再接 7 升，桶内共 10 升，不会溢出。"
+  },
+  "M095": {
+    "topic": "math.translate-differences-of-grid-indexes-into-physical-distances-using-the-scale-of-each-direction",
+    "peer": "chinese.check-an-itinerary-against-map-labels-and-opening-conditions",
+    "activity": "参观图上东为右、北为上，向东每格 25 米，向北每格 40 米。入口在 (1,2)，钟楼在 (4,2)，展厅在 (4,4)。图例注明上午只开放入口到钟楼、钟楼到展厅两段直路。请给上午到访者写一条从入口到展厅的方向指引，附两段距离及合计。",
+    "rubric": "先向东走 3 格，即 75 米到钟楼，再向北走 2 格，即 80 米到展厅。按上午开放的两段直路走，共 155 米。"
+  },
+  "M096": {
+    "topic": "math.use-a-shared-zero-to-distinguish-signed-endpoint-change-from-the-total-distance-of-a-route",
+    "peer": "english.beijing-five-lower-recover-the-northern-and-southern-ends-of-a-route",
+    "activity": "地标都在一条东西向直路上。英文指引写“From the gate, walk to the hall. Then go back to the shop.”以东为正，校门、礼堂、小店的位置分别是 −20、＋50、＋10 米。按行走顺序写出三个英文地标，并分别求位置变化与总路程。",
+    "rubric": "gate → hall → shop。位置变化为 10−(−20)＝＋30 米，即向东 30 米。先走 70 米再折返 40 米，总路程为 110 米。"
+  },
+  "E001": {
+    "topic": "english.energy-source-output-conditions-and-response",
+    "peer": "math.pep6b-lighting-days",
+    "activity": "营地计划写着 “We will build a small wind farm. If there is no wind, we will use the battery.” 连续无风时，充满的电池可供 18 度电，营灯每晚用 4 度。哪句说明应对办法？电池能撑过几个完整的夜晚？",
+    "rubric": "If there is no wind, we will use the battery. 说明无风就用电池。18÷4 得 4 余 2，能照明 4 个整晚，第 5 晚还缺 2 度电。"
+  },
+  "E002": {
+    "topic": "english.fj6b-sound-p69",
+    "peer": "chinese.phonetic-semantic-components",
+    "activity": "“清、晴”都有“青”，声调却不同。小宁把 wh 卡全放进 /w/ 音盒。请按课本读法把 whale、whose、wheel、who 分成两组，指出他漏掉了哪种读法。",
+    "rubric": "whale 和 wheel 以 /w/ 起音，whose 和 who 以 /h/ 起音。他只看了相同的字母，漏掉了 /h/ 这一组。"
+  },
+  "E003": {
+    "topic": "english.jieli6b-look-p1",
+    "peer": "chinese.select-a-few-distinguishing-clues-for-a-guess-who-portrait",
+    "activity": "球场旁三人都穿队服。甲戴白帽，乙系黄围巾，丙系蓝围巾。听到 “Sam often wears a yellow scarf. He’s wearing a blue one today.” 该找谁？把能让新同学认出他的线索写成一句英语。",
+    "rubric": "找丙。可写 Sam is wearing a blue scarf today. 三人都穿队服，黄围巾是平时的习惯，今天的蓝围巾才能帮忙定位。"
+  },
+  "E004": {
+    "topic": "english.jieli6b-look-p2",
+    "peer": "math.bnu-two-lower-cell-logic",
+    "activity": "衣架从左到右挂着纯白、蓝白相间、纯蓝三件外套。失主回答 “No, there’s no white on it. It’s all blue.” 画三个格子，划掉不可能的位置，再用英语告诉他外套在哪里。",
+    "rubric": "左、中两件都有白色，划掉前两格，保留右格。可说 Your coat is on the right. 回答排除了所有带白色的外套。"
+  },
+  "E005": {
+    "topic": "english.jieli6b-look-p27",
+    "peer": "chinese.five-four-two-upper-wind-frame",
+    "activity": "风来了。第一幅图里 May 穿红外套，手握一顶帽子。第二幅里她仍穿红外套，正追着被风吹走的帽子。请用两个含 is 的英语句子给两幅图配文，另指出一处没变的细节。",
+    "rubric": "可写 In the first picture, May is holding a hat. In the second picture, she is running after it. 她两次都穿着红外套。"
+  },
+  "E006": {
+    "topic": "english.jieli6b-look-p29",
+    "peer": "chinese.hat-shoes-and-grain",
+    "activity": "演出结束后，乐乐把手套摘下来捏在手里，头上还戴着纸皇冠。图注写 “Lele is wearing gloves and holding a paper crown.” 请改正两个动作词，并说出各自的图像依据。",
+    "rubric": "Lele is holding gloves and wearing a paper crown. 手套已经摘下，拿在手里用 holding。皇冠还戴在头上用 wearing。"
+  },
+  "E007": {
+    "topic": "english.jieli6b-sound-p12",
+    "peer": "chinese.identify-a-syllable-by-its-final-vowel-and-coda",
+    "activity": "同桌把三张词卡的末尾遮住了。揭开后读到 patch、badge、hatch。分别圈出最后三个字母，按词尾的声音分组。哪两张可以放进同一个音盒？",
+    "rubric": "patch、hatch 都以 tch 收尾，末音是 /tʃ/，可同放。badge 末尾是 dge，读 /dʒ/，另放一盒。"
+  },
+  "E008": {
+    "topic": "english.jieli6b-sound-p36",
+    "peer": "chinese.sort-spelling-errors-by-evidence-and-choose-a-check",
+    "activity": "听写本上有两处同音误写。“I can tie a not.” “Please rite your name.” 词库有 knot、not、write、right。改正两处并圈出正确单词开头没有读出来的字母。",
+    "rubric": "应写 I can tie a knot. 和 Please write your name. 系的是结，knot 的 k 不发音。写名字用 write，w 不发音。"
+  },
+  "E009": {
+    "topic": "english.jieli6b-sound-p42",
+    "peer": "chinese.sort-character-cards-by-one-feature",
+    "activity": "袋里有 spoon、stone、spot、step 四张卡。把卡片按开头两个辅音分成两排，再给新卡 stop 找位置。只按第一个字母分为什么不够？",
+    "rubric": "spoon、spot 以 /sp/ 起音，stone、step 以 /st/ 起音，stop 进第二排。第一音都是 /s/，还得听后面的 /p/ 或 /t/。"
+  },
+  "E010": {
+    "topic": "english.jieli6b-sound-p48",
+    "peer": "math.category-switch-criterion-same-set",
+    "activity": "词卡有 photo、phrase、queen、quiz。先按词首 ph、qu 的实际读音放入两盒，再把恰好五个字母的卡挑出来。第二次挑到的两张原来同盒吗？两次分类各有几张卡？",
+    "rubric": "photo、phrase 的 ph 读 /f/，queen、quiz 的 qu 读 /kw/，两盒各 2 张。五个字母的是 photo 和 queen，原来分属两盒。另 2 张长度不同，总数仍是 4。"
+  },
+  "E011": {
+    "topic": "english.jieli6b-sound-p6",
+    "peer": "chinese.pinyin-initial-final-split",
+    "activity": "食堂的英文牌写着 chip，校报却印成 ship。把两个词分别读一遍，说明哪个部分相同，哪个部分变了。再从 chin、shin 中给 chip 找一个起始音相同的伙伴。",
+    "rubric": "chip 和 ship 后半段都读 /ɪp/。开头的 ch 读 /tʃ/，sh 读 /ʃ/。chin 与 chip 的起始音相同。"
+  },
+  "E012": {
+    "topic": "english.match-apostrophe-position-to-one-or-more-owners",
+    "peer": "chinese.verify-a-sign-correction-before-sharing-it",
+    "activity": "校剧场有三处标签。一个演员的包写作 actors’ bag，多位演员共用的房间写作 actor’s room，孩子们的座位写作 childrens’ seats。请逐一改正，并说说为什么不能一律把撇号放在 s 后面。",
+    "rubric": "应写 actor’s bag、actors’ room、children’s seats。单数 actor 后加 ’s，复数 actors 已以 s 结尾，只加撇号。children 已是复数，末尾没有 s，仍加 ’s。"
+  },
+  "E013": {
+    "topic": "english.pep-six-upper-original-research-columns",
+    "peer": "math.read-count-table-intersection",
+    "activity": "记录表按 Earth 和 Mars 分两行，列名为 Moons 和 Earth days in a year。资料卡写 “Earth has one moon. Mars has two moons. A year on Mars is about 687 Earth days.” 要回答 How many moons does Mars have? 应在哪格填什么？另一个数字 687 填在哪格？",
+    "rubric": "Mars 行与 Moons 列相交处填 2。687 填在 Mars 行与 Earth days in a year 列相交处，表示火星一年的地球日数。"
+  },
+  "E014": {
+    "topic": "english.pep-six-upper-original-tool-result",
+    "peer": "chinese.classify-a-reading-event-checklist-by-what-each-item-helps-the-volunteer-do",
+    "activity": "天文分享会先要观察月面，再把拍好的月面照片放大展示在墙上。工具卡写 “A telescope helps us see the Moon up close. A projector shows a picture on a wall.” 请按顺序写出两件设备的英文名，并各抄一个支持选择的短语。",
+    "rubric": "先用 telescope，依据是 see the Moon up close。再用 projector，依据是 shows a picture on a wall。观察月面和展示照片是两个不同任务。"
+  },
+  "E015": {
+    "topic": "english.place-sentence-stress-to-voice-insistence-or-relief",
+    "peer": "chinese.comfort-someone-by-acknowledging-a-specific-feeling",
+    "activity": "同伴甲担心演出服还没备好，乙担心只有别人的服装备好了。你要分别对他们说 “Your costume is ready.” 各选一个词重读，用大写标出，并说明理由。",
+    "rubric": "对甲可说 Your costume is READY. 强调已经备好。对乙可说 YOUR costume is ready. 强调备好的是对方的那一套，让他知道自己没有被漏掉。"
+  },
+  "E016": {
+    "topic": "english.read-the-view-from-earth-or-space-in-an-english-caption",
+    "peer": "math.bnu-two-lower-view-label",
+    "activity": "航天馆的地球模型上有一座方盒房，屋顶画星星，正面画月亮。甲说 “From the ground, I can see the front of the house.” 乙从模拟太空舱看模型，说 “From directly above, I can see the roof.” 谁能看到星星？把两人的位置短语分别配给正视图和俯视图。",
+    "rubric": "乙看到屋顶的星星。正视图对应 from the ground，甲在地面看正面。俯视图对应 from directly above，乙从正上方看屋顶。"
+  },
+  "E017": {
+    "topic": "english.she54-six-upper-distinct-sports-verb",
+    "peer": "chinese.a-verb-for-each-ball",
+    "activity": "体育角三张图分别是踢足球、骑车健身和做早操。把 play、go、do 各用一次，给 football、cycling、morning exercises 配好动词。第一张图能直接把中文的“踢”译作 kick 来表示参加这个项目吗？",
+    "rubric": "应写 play football、go cycling、do morning exercises。kick a ball 表示踢一下球的动作，介绍参加足球运动通常说 play football。"
+  },
+  "E018": {
+    "topic": "english.trace-a-change-of-mind-in-a-short-chores-story",
+    "peer": "civics.respect-and-practice",
+    "activity": "“I know how to fold towels, but I want to play,” said Ben. He saw Dad carrying two heavy bags. “I’ll do the towels,” he said and folded them all. 哪句话说明 Ben 早就会做？哪件事让他改变主意？用最后的行动说明他真的分担了家务。",
+    "rubric": "I know how to fold towels 说明他本来就会。看见爸爸提着两个重袋子后，他主动提出叠毛巾，随后把毛巾全叠好了。最后的行动证实他愿意分担。"
+  }
+}

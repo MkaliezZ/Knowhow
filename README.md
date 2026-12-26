@@ -19,19 +19,33 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R740（开发版）
+## 当前进度 · R741（开发版）
 
-九科图谱收录 **27,419 个知识点**、**156,852 道诊断题**和 **56,099 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、492 道诊断题。
+九科图谱收录 **27,419 个知识点**、**156,852 道诊断题**和 **56,213 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、492 道诊断题。
 
 五四学制道德与法治一上 16 课、三下 12 课和五下 12 课均可按原页选练。平台目录快照 1779292744 中，一至九年级数学 175 条、三至九年级英语 377 条在用记录均已关联原页题组。另保留 1 条历史英语记录。七年级地理 20 条、地理图册 18 条和生物学 18 条记录均已配题。八年级全部 134 条目录记录均有原页题组。九年级全部 79 条目录记录均有原页题组。数学和英语一至九年级的 9,586 个在库知识点均可查到课标条目或预备级课堂活动、题组和年级适用的关联路径。已登记的九科知识点都有基础题、迁移题、同科关联和跨科路径。
 
-[一至九年级数学与英语分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R740/Knowhow-R740-grades-1-9.zip)共 **24,383 道去重题**，其中主表 23,333 道，分册补充题 1,050 道，按年级和学科分成 18 组。两科 **9,586 个在库知识点**均可在教师版“同页选练”表中查到同年级教材原页及配套的基础题、迁移题。“同页课标”表中，9,504 组的基础题和迁移题登记在同一课标条目下，82 组一、二年级英语配预备级课堂观察任务。“课标查阅”表列出各条考查内容、起始印刷页和原文链接。三至九年级英语配有 23 组课堂活动，六年级另附 20 组原创课堂和跨科任务。下载版录音需联网，也可[生成含录音的离线版](docs/usage.md#grades-1-9)。
+[一至九年级数学与英语分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R741/Knowhow-R741-grades-1-9.zip)共 **24,383 道去重题**，其中主表 23,333 道，分册补充题 1,050 道，按年级和学科分成 18 组。两科 **9,586 个在库知识点**均可在教师版“同页选练”表中查到同年级教材原页及配套的基础题、迁移题。“同页课标”表中，9,504 组的基础题和迁移题登记在同一课标条目下，82 组一、二年级英语配预备级课堂观察任务。“课标查阅”表列出各条考查内容、起始印刷页和原文链接。三至九年级英语配有 23 组课堂活动，六年级另附 20 组原创课堂和跨科任务。下载版录音需联网，也可[生成含录音的离线版](docs/usage.md#grades-1-9)。
+
+一年级口头练习包和六年级跨科练习包都含有 `index.html`，请分别解压到不同文件夹。
+
+**R741 一年级数学口头练习**　[下载师生题卡](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R741/Knowhow-R741-grade-1-oral.zip) · [题目与参考答案](handoff/R741/oral.csv)
+
+66 组原创口头练习共 132 题。每组先做一道基础题，再换个情境试一试。解压后打开 `index.html`，输入 `A001` 让孩子用手中的钱币凑出指定金额，再判断能否刚好付清车票。教师可展开答案和观察点，在 `teacher/课标与复习题号.csv` 查题号。打印无答案题卡请打开 `student/口头练习.html`。
+
+**R741 六年级数学与英语跨科练习**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R741/Knowhow-R741-handoff.zip) · [使用说明](handoff/R741/README.md) · [分年级统计](handoff/R741/grades.csv) · [校验值](handoff/R741/state.json)
+
+六年级 **370 个数学知识点和 744 个英语知识点**现在都能直接找到跨科复习题。本次补齐 114 条关联，配套 96 组数学练习和 18 组英语练习。每组含本课、同科和跨科各一对基础题与迁移题，另有一道原创课堂追问和评分依据。主包共 558 道去重题，另有 114 道追问。
+
+解压后打开 `index.html`。输入组号后点击“跨科追问”。用 `M082` 练习按百分比和百分点分别改写校刊标题。用 `E001` 读懂无风时的供电预案，算出营灯能亮几个整晚。给学生分发整个 `student` 文件夹，让他们打开其中的 `练习.html`。教师可用“全年级复习题号”查询一至九年级两科的 9,586 个知识点，其中 **8,165 个可直接跨科复习**，1,421 个先复习一个同科知识点。
+
+“分册选练”另列 21 组、84 道题，可对照原选题和有印刷页依据的其他版本题组。20 组对应同一知识点，`V241` 只迁移授权范围判断。[227 处原册页证](handoff/R740/remaining.json)仍待核实，异版页码单独保留。
 
 **R740 按页选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R740/Knowhow-R740-handoff.zip) · [使用说明](handoff/R740/README.md) · [分年级统计](handoff/R740/grades.csv) · [校验值](handoff/R740/state.json)
 
 新增六年级数学 5 个知识点、六年级英语 3 个、七年级英语 1 个。练习包共 26 组，覆盖 6 科、19 条课标，含 52 道新题和 98 道去重复习题。图谱新增同科关联 9 条、跨科关联 14 条。
 
-解压后打开 `index.html`。输入 `P005`，比较两张比例尺不同的图上怎样计算绿地占比。输入 `P006`，读懂游记中的推荐语和入场须知中的要求。学生只需接收 `student` 文件夹。教师可点“全年级复习题号”查询一至九年级数学和英语的 9,586 个知识点，其中 **8,051 个可直接跨科复习**，1,535 个先复习一个同科知识点。
+解压后打开 `index.html`。输入 `P005`，比较两张比例尺不同的图上怎样计算绿地占比。输入 `P006`，读懂游记中的推荐语和入场须知中的要求。学生只需接收 `student` 文件夹。在 R740 归档版中，教师可点“全年级复习题号”查询一至九年级数学和英语的 9,586 个知识点，其中 **8,051 个可直接跨科复习**，1,535 个先复习一个同科知识点。
 
 R739 的 243 处分册记录中，16 处已补齐同版原页题组，另为 2017 年专题汇编单独配题。[仍待核实同版页证的 227 处](handoff/R740/notes.md)含英语 20 处、数学 15 处。信息科技两项已有教材原页，课标暂按转录核对，原 PDF 仍待复核。教师包的“分册课标选练”表保留原题号，并为全部 227 处列出共同登记在同一条课标下的基础题和迁移题。
 
@@ -239,6 +253,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R741 交接说明](handoff/R741/README.md) · [一年级口头练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R741/Knowhow-R741-grade-1-oral.zip) · [六年级跨科练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R741/Knowhow-R741-handoff.zip) · [分年级统计](handoff/R741/grades.csv)
 - [R740 交接说明](handoff/R740/README.md) · [按页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R740/Knowhow-R740-handoff.zip) · [分册待核清单](handoff/R740/remaining.json)
 - [R739 交接说明](handoff/R739/README.md) · [分册选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R739/Knowhow-R739-handoff.zip) · [课标补登记录](handoff/R739/registrations.json)
 - [R738 交接说明](handoff/R738/README.md) · [九年级跨科练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R738/Knowhow-R738-handoff.zip) · [一至九年级分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R738/Knowhow-R738-grades-1-9.zip)
