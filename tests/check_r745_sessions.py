@@ -31,7 +31,10 @@ R746 = {'V068': (106, 10, 10), 'V097': (104, 10, 12), 'V102': (3, 11, 11),
 R761 = {'V091': ('思想政治', 57), 'V092': ('思想政治', 8), 'V094': ('思想政治', 46),
         'V133': ('生物', 82), 'V189': ('科学', 25), 'V194': ('科学', 45),
         'V195': ('科学', 3), 'V201': ('科学', 34)}
-CURRENT_GAPS = 186
+R762 = {'V181': ('科学', 23), 'V186': ('科学', 45), 'V188': ('科学', 13),
+        'V191': ('科学', 19), 'V199': ('科学', 66), 'V200': ('科学', 84),
+        'V218': ('艺术', 56), 'V219': ('艺术', 96), 'V221': ('艺术', 76)}
+CURRENT_GAPS = 177
 
 
 def partition():
@@ -67,9 +70,9 @@ def partition_books(release, old):
     batch = ROOT / 'handoff' / release
     pages = read(batch / 'pages.json')
     alt_file = batch / 'alternates.json'
-    if release == 'R761':
+    if release in ('R761', 'R762'):
         if alt_file.exists():
-            raise ValueError('R761 has no alternate volumes')
+            raise ValueError(f'{release} has no alternate volumes')
         alternates = []
     else:
         alternates = read(alt_file)
@@ -83,10 +86,18 @@ def partition_books(release, old):
             or remaining != [r for r in old if r['id'] not in resolved]):
         raise ValueError(f'{release} must remove exactly the original-book placements')
     if release == 'R761' and (
-            len(old) != 194 or len(prior) != 194 or len(remaining) != CURRENT_GAPS
+            len(old) != 194 or len(prior) != 194 or len(remaining) != 186
             or {r['id']: (r['subject'], r['printed']) for r in pages} != R761
             or any(prior[code]['kind'] != 'partial' for code in resolved)):
         raise ValueError('R761 must close only eight partial placements from the R754 snapshot')
+    if release == 'R762' and (
+            len(old) != 186 or len(prior) != 186 or len(remaining) != CURRENT_GAPS
+            or {r['id']: (r['subject'], r['printed']) for r in pages} != R762
+            or any(prior[code]['kind'] != 'partial' for code in resolved)
+            or any(row['new'] is not True or row['questions'] != [
+                f"{row['topic']}.r762-p{row['printed']}-{mode}" for mode in ('basic', 'transfer')
+            ] for row in pages)):
+        raise ValueError('R762 must close nine partial placements with new original-book pairs')
     for row in pages + alternates:
         code = row['id']
         before = prior[code]
@@ -121,10 +132,11 @@ def check_coverage(executable, extra_books=()):
             or {r['id'] for r in later} != {'V136', 'V137', 'V138', 'V139', 'V178', 'V179'}
             or {r['id'] for r in other} != {'V021', 'V026', 'V028'}):
         raise ValueError('Unexpected R754 original or alternate book')
-    _, closed, _, remaining = partition_books('R761', r754)
+    _, closed, _, r761 = partition_books('R761', r754)
+    _, latest, _, remaining = partition_books('R762', r761)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
-    count = 218 - len(R746) - len(original) - len(new_pages) - len(resolved) - len(later) - len(closed)
+    count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, latest)))
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -140,7 +152,7 @@ def check_coverage(executable, extra_books=()):
     if len(pages) != 9 or {row['id'] for row in pages} != PRINTED.keys():
         raise ValueError('Expected the nine resolved R745 placements')
     for row in (pages + additions + original + alternate + new_pages + new_alternates
-                + resolved + alternates + later + other + closed + list(extra_books)):
+                + resolved + alternates + later + other + closed + latest + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']

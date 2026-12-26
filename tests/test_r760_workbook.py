@@ -11,6 +11,8 @@ import re
 import unittest
 from zipfile import ZipFile
 
+from r761_placements import additions
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R760'
@@ -189,20 +191,20 @@ class Workbook(unittest.TestCase):
         self.assertEqual(science.keys(), live.keys())
         # Reconcile the entire catalog, including the new mappings absent in R760.
         added = {}
-        for page in json.loads((HERE.parent / 'R761/pages.json').read_bytes()):
+        releases = ('R761', 'R762')
+        for page in (p for release in releases for p in additions(release).values()):
             if page['subject'] != '科学':
                 continue
             self.assertEqual(page['standard'], 'moe-science-2025')
             section, key = page['section'], page['topic']
             self.assertIn(key, live[section]['topics'])
-            self.assertEqual(page['questions'], [f"{key}.r761-p{page['printed']}-{mode}"
-                                                 for mode in ('basic', 'transfer')])
             for transfer, qid in enumerate(page['questions']):
                 self.assertNotIn(qid, added)
                 q = self.bank[qid]
                 self.assertEqual((q['topic'], bool(q.get('transfer'))), (key, bool(transfer)))
                 added[qid] = section
-        self.assertCountEqual(added, (q for q in self.bank if '.r761-' in q and q.startswith('science.')))
+        self.assertCountEqual(added, (q for q in self.bank if q.startswith('science.')
+                                      and any(f'.{release.lower()}-' in q for release in releases)))
         self.assertCountEqual(added.items(), ((q, s) for s, c in live.items()
                                               for q in c['questions'] if q in added))
         self.assertEqual(science, {s: [q for q in c['questions'] if q not in added]

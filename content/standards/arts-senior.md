@@ -1,12 +1,26 @@
 # 普通高中艺术必修诊断与教材定位
 
-R745 在沪教版补入两组原页题。必修1《艺术与生活》[第 33 页](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E6%B2%AA%E6%95%99%E7%89%88-%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE1%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E7%94%9F%E6%B4%BB.pdf#page=38)借《雅典学院》的构图说明透视与纵深，跨模块对应《艺术与科学》3.5。必修2《艺术与文化》上册[第 46 页](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E6%B2%AA%E6%95%99%E7%89%88-%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8A%E5%86%8C%EF%BC%89.pdf#page=51)介绍诸葛八卦村布局与八卦图式的联系，对应《艺术与文化》2.3。判断雨水流向还需要高程或排水资料。两条要求见[2020 年修订本](https://www.moe.gov.cn/srcsite/A26/s8001/202006/W020200603315372317586.zip)印刷第 17、14 页。沪教版仍有 4 册共 5 处待核。
+## R762 · 用不同视点和时点核对判断
+
+[三组沪教版练习](../../handoff/R762/review.csv)共 6 题，知识点主年级为高二，高二、高三均可按册选练。下表的课标页取自[教育部压缩包](https://www.moe.gov.cn/srcsite/A26/s8001/202006/W020200603315372317586.zip)内的《普通高中艺术课程标准（2017 年版 2020 年修订）》。V218 用必修课作品复习选择性必修的造型要求。
+
+| 组号 | 教材与印刷页 | 看原图和读题时要区分什么 | 课标条款与印刷页 |
+| --- | --- | --- | --- |
+| V218 | [必修 2《艺术与文化》下册第 56 页](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E6%B2%AA%E6%95%99%E7%89%88-%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8B%E5%86%8C%EF%BC%89.pdf#page=61) | 先看《吻之门》两侧门柱的圆纹和竖线。保持灯位和视点不变，互换题给的两块试件，判断反光遮线与表面处理还是与摆放位置有关。照片不能确定原作加工工艺。 | 美术创意实践 4.3，第 20 页 |
+| V219 | [选择性必修 1《美术创意实践》第 96 页](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E6%B2%AA%E6%95%99%E7%89%88-%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE1%20%E7%BE%8E%E6%9C%AF%E5%88%9B%E6%84%8F%E5%AE%9E%E8%B7%B5.pdf#page=101) | 对照《波嘉尼小姐》的三幅视图，看侧面哪些轮廓被遮住。迁移题另给托腮模型的观察记录，判断透视缩短时手臂各处怎样连接。 | 美术创意实践 4.3，第 20 页 |
+| V221 | [选择性必修 4《戏剧创编与表演》第 76 页](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E6%B2%AA%E6%95%99%E7%89%88-%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E9%80%89%E6%8B%A9%E6%80%A7%E5%BF%85%E4%BF%AE4%20%E6%88%8F%E5%89%A7%E5%88%9B%E7%BC%96%E4%B8%8E%E8%A1%A8%E6%BC%94.pdf#page=81) | “武林高手”要求停住 3 秒再动。结合题设中的重音时刻和观众记录，判断重音落在定格还是再动时。 | 戏剧创编与表演 7.1，第 27 页 |
+
+沪教版还缺[两处原册题组](../../handoff/R762/remaining.json)。V217 要核声腔、锣鼓与身段如何配合转场，V220 要核同一场演出中伴奏和首字的进入时点。
+
+## 前期选练与课标依据
+
+R745 在沪教版补入两组原页题。必修1《艺术与生活》[第 33 页](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E6%B2%AA%E6%95%99%E7%89%88-%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE1%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E7%94%9F%E6%B4%BB.pdf#page=38)借《雅典学院》的构图说明透视与纵深，跨模块对应《艺术与科学》3.5。必修2《艺术与文化》上册[第 46 页](https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/e2b3f62213c77bb8c33c5be355f97625ea1b8b61/%E9%AB%98%E4%B8%AD/%E8%89%BA%E6%9C%AF/%E6%B2%AA%E6%95%99%E7%89%88-%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E8%89%BA%E6%9C%AF%E5%BF%85%E4%BF%AE2%20%E8%89%BA%E6%9C%AF%E4%B8%8E%E6%96%87%E5%8C%96%EF%BC%88%E4%B8%8A%E5%86%8C%EF%BC%89.pdf#page=51)介绍诸葛八卦村布局与八卦图式的联系，对应《艺术与文化》2.3。判断雨水流向还需要高程或排水资料。两条要求见[2020 年修订本](https://www.moe.gov.cn/srcsite/A26/s8001/202006/W020200603315372317586.zip)印刷第 17、14 页。R745 归档时，沪教版有 4 册共 5 处待核。
 
 [R740 人教版壁画练习](../../handoff/R740/pages.json)采用印刷第 86 页，面向十一至十二年级。按画面中的人物、动作和空间关系说明判断依据。
 
 R739 将[七组题](../../handoff/R739/arts.json)登记到 2020 年修订本的六条内容要求。高一沿用三组既有题，高二在粤教版、人教版的原页上新增四组共 8 道题，分别考查雕塑质感、人物速写、戏曲起唱和表演分段。沪教版当时有[七处原页](../../handoff/R709/deferred.json)待核实。
 
-高中综合艺术现有 265 个知识点、1,262 道诊断题。[课标条款](arts-senior.json)直接引用其中 141 个知识点和 366 道题。另有[独立开设的艺术课程](arts-senior-standalone.md)48 个知识点、103 道题。
+高中综合艺术现有 265 个知识点、1,268 道诊断题。[课标条款](arts-senior.json)直接引用其中 141 个知识点和 372 道题。另有[独立开设的艺术课程](arts-senior-standalone.md)48 个知识点、103 道题。
 
 R710 核查[沪教、粤教、人教三版十二册](../../handoff/R710/arts.md)，为 51 个高中知识点补充 64 组基础题和迁移题，其中 14 组适用十至十二年级，50 组适用十一至十二年级。每组单列教材正文页、观察建议和课标要求。另见[原课与题组](../../handoff/R710/arts-original.json)、[跨学段待查](../../handoff/R710/age-boundary.json)。
 

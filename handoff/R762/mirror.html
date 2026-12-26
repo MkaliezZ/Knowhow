@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>鼻尖的像在哪里？ · Knowhow R762</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:54rem;padding:1.2rem;color:#113546;background:#f5f8f8;font:1rem/1.6 system-ui,sans-serif}
+nav,.actions,.controls{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+nav{font-size:.92rem;border-bottom:3px solid #0a726c;padding-bottom:.8rem}
+main{margin:1rem auto}h1{font-size:clamp(1.45rem,4vw,2rem);margin:.3rem 0}
+a{color:#04645d}p{margin:.6rem 0}small{color:#435e6e}
+button,select{color:inherit;background:white;border:1px solid #8aa8b2;min-height:44px;font:inherit;border-radius:.4rem;padding:.4rem .9rem;cursor:pointer}
+button:hover:enabled,select:hover{border-color:#106058}
+:focus-visible{outline:3px solid #cb6600;outline-offset:3px}
+button:disabled{opacity:.52;cursor:default}
+#check{background:#085e5a;color:white}select{padding:.35rem .6rem;margin-left:.4rem}
+section{background:white;padding:1rem;border:1px solid #c8dce2;border-radius:.75rem}
+.chart{margin:1.2rem 0;padding:0 .45rem}
+.labels{display:flex;justify-content:space-between;font-size:.88rem;font-weight:650}
+.board{position:relative;aspect-ratio:2/1;width:100%;margin:.4rem 0 1.4rem}
+svg{position:absolute;width:100%;height:100%;overflow:visible}
+#dots button{display:grid;place-content:center;position:absolute;transform:translate(-50%,-50%);min-height:0;width:9.8%;height:19.6%;padding:0;border:none;background:none}
+#dots button:before{content:"";border:2px solid #536c7d;background:white;border-radius:100%;width:clamp(.52rem,2.1vw,.92rem);aspect-ratio:1}
+#dots button:hover:before{border-color:#a35000;background:#ffe9bc}
+#dots button[aria-pressed=true]:before{background:#90400b;border-color:#90400b;outline:3px solid #f9d6ae;outline-offset:2px}
+#dots button.correct:before{outline:3px solid #056a64;outline-offset:2px}
+#dots button:focus-visible{outline-offset:-2px}
+#message{padding:.75rem;background:#e9f3f1;border-left:4px solid #08746b}
+#guide[hidden]{display:none}
+@media(max-width:520px){body{padding:.72rem}section{padding:.7rem}.controls{gap:.4rem;font-size:.93rem}button{padding:.35rem .7rem}}
+@media print{body{background:white;color:black}nav,.actions,select,small,.controls{display:none}section{break-inside:avoid}*{print-color-adjust:exact}#dots button{display:grid}}
+</style>
+<nav><a href="index.html#V191">返回教师卷 · V191</a><span>Knowhow　/　科学　/　五年级</span></nav>
+<main>
+<h1>鼻尖的像在哪里？</h1>
+<p>从上往下看，蓝色圆点代表女孩的鼻尖，竖线代表平面镜。选一个空心点标出像的位置，再核对。换个位置，看看你的方法是否仍然适用。</p>
+<section aria-label="平面镜俯视图">
+<div class="controls">
+<label>鼻尖离镜面<select id="distance"><option value="1">1 格</option><option value="2">2 格</option><option value="3" selected>3 格</option><option value="4">4 格</option></select></label>
+<label>从上往下<select id="row"><option value="1">第 1 行</option><option value="2">第 2 行</option><option value="3" selected>第 3 行</option><option value="4">第 4 行</option><option value="5">第 5 行</option></select></label>
+</div>
+<div class="chart">
+<div class="labels"><span>镜前 · 物点</span><span>镜面</span><span>镜后 · 像点</span></div>
+<div class="board">
+<svg viewBox="0 0 1000 500" aria-hidden="true">
+<defs><pattern id="grid" width="100" height="100" x="0" y="50" patternUnits="userSpaceOnUse">
+<path d="M0 100V0H100" stroke="#aac4cc" stroke-width="3" fill="none"/></pattern></defs>
+<rect width="500" height="500" fill="#f1f7fc"/>
+<rect x="500" width="500" height="500" fill="#f2f9f6"/>
+<rect width="1000" height="500" fill="url(#grid)"/>
+<path d="M500 0V500" stroke="#0a5a57" stroke-width="10"/>
+<g id="guide" hidden stroke="#01655e" stroke-width="5" fill="none">
+<line id="normal" stroke-dasharray="12 9"/><path id="square"/>
+</g>
+<circle id="point" r="17" fill="#155da3"/>
+</svg>
+<div id="dots" role="group" aria-label="选择镜后的像点"></div>
+</div>
+</div>
+<p id="position"></p>
+<div class="actions"><button id="near">靠近 1 格</button><button id="reset">复位</button><button id="check" disabled>核对像点</button></div>
+<p role="status" id="message"></p>
+</section>
+<p>试一试。鼻尖沿垂直于镜面的方向靠近 1 格，像点沿哪条线移动？鼻尖和像点之间的距离变了几格？</p>
+<small>方格和位置由课堂另设。<a href="https://huggingface.co/datasets/RainPPR/china-textbook-2021-hf/resolve/16a3ac956f503d473ecd5d8fc53ce2a6b07402e0/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=22">五年级上册印刷第 19 页</a>的照片用于辨认女孩和镜中的自己。照片中没有距离刻度。</small>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const distance = el('distance'), row = el('row'), dots = el('dots'), message = el('message');
+let chosen;
+function place(x, y) {
+  dots.querySelectorAll('button').forEach(b => {
+    b.classList.remove('correct');
+    b.setAttribute('aria-pressed', String(b === chosen));
+  });
+  el('guide').setAttribute('hidden', '');
+  el('check').disabled = !chosen;
+  message.textContent = chosen ? '已选镜后第' + x + '格，第' + y + '行。可以核对，也可以改选。'
+    : '先在右侧选一个像点。';
+}
+for (let y = 1; y <= 5; y++) {
+  for (let x = 1; x <= 4; x++) {
+    const b = document.createElement('button');
+    b.dataset.x = x;
+    b.dataset.y = y;
+    b.style.left = (50 + 10 * x) + '%';
+    b.style.top = (20 * y - 10) + '%';
+    b.setAttribute('aria-label', '镜后第' + x + '格，第' + y + '行');
+    b.onclick = () => { chosen = b; place(x, y); };
+    dots.append(b);
+  }
+}
+function move() {
+  const d = +distance.value, y = +row.value;
+  el('point').setAttribute('cx', 500 - 100 * d);
+  el('point').setAttribute('cy', 100 * y - 50);
+  el('near').disabled = d === 1;
+  el('position').textContent = '鼻尖在镜前第' + d + '格，从上往下第' + y + '行。';
+  chosen = null;
+  place();
+}
+distance.onchange = row.onchange = move;
+el('near').onclick = () => { distance.value = +distance.value - 1; move(); };
+el('reset').onclick = () => { distance.value = row.value = '3'; move(); };
+el('check').onclick = () => {
+  const d = +distance.value, y = +row.value, cy = y * 100 - 50;
+  if (+chosen.dataset.y !== y || +chosen.dataset.x !== d) {
+    message.textContent = +chosen.dataset.y !== y
+      ? '再试一次。从鼻尖画一条线，垂直穿过镜面，检查你选的点在哪一行。'
+      : '已经在同一条横线上了。再数一数，镜面两侧的格数是否相等？';
+    return;
+  }
+  chosen.classList.add('correct');
+  el('normal').setAttribute('x1', 500 - d * 100);
+  el('normal').setAttribute('x2', 500 + d * 100);
+  el('normal').setAttribute('y1', cy);
+  el('normal').setAttribute('y2', cy);
+  el('square').setAttribute('d', 'M500 ' + (cy - 25) + 'h25v25');
+  el('guide').removeAttribute('hidden');
+  message.textContent = '选对了。两点都在第' + y + '行，到镜面的垂直距离各是' + d + '格，两点相距' + 2 * d + '格。虚线表示位置关系。';
+};
+move();
+</script>
+</html>

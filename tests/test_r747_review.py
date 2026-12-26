@@ -10,7 +10,7 @@ import unittest
 from urllib.parse import urlparse
 from zipfile import ZipFile
 
-from r761_placements import additions as r761_additions
+from r761_placements import additions
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R747'
@@ -121,13 +121,14 @@ class ScienceReview(unittest.TestCase):
         for qid in new:
             del current[qid]
 
-        # Each R761 pair was added to one existing clause.
-        later = {q: row['section'] for row in r761_additions().values()
-                 if row['subject'] == '科学' for q in row['questions']}
-        self.assertCountEqual([(q, c['section']) for c in self.standards for q in c['questions']
-                               if '.r761-' in q], later.items())
-        for qid in later:
-            del current[qid]
+        # Each later same-volume pair was added to exactly one existing clause.
+        for release in ('R761', 'R762'):
+            later = {q: row['section'] for row in additions(release).values()
+                     if row['subject'] == '科学' for q in row['questions']}
+            self.assertCountEqual([(q, c['section']) for c in self.standards for q in c['questions']
+                                   if f'.{release.lower()}-' in q], later.items())
+            for qid in later:
+                del current[qid]
 
         # Two *existing* questions gained a second clause. Retain the R747 count.
         plan, = [r for r in read('../R760/reuse.json') if r['id'] == 'V159']

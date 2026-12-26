@@ -110,4 +110,4 @@
 | 第19课 设计制作建筑模型 | [94 / 99](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/514a37c8-107a-42b4-a4e7-b385debef4f2.t/zh-CN/1787020652656/transcode/image/99.jpg) | 把想达到的效果与必须遵守的限制写成可检验要求 |
 | 第19课 设计制作建筑模型 | [95 / 100](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/514a37c8-107a-42b4-a4e7-b385debef4f2.t/zh-CN/1787020652656/transcode/image/100.jpg) | 用相同测试条件判断修改是否达到预期 |
 
-本册现登记 65 个知识点，64 个已配同页基础题和迁移题。[R758 核查表](../../handoff/R758/review.csv)中仅 V199 待配，印刷第 65–66 页可追踪食物经过的消化器官，要比较平滑内壁和带褶内壁的接触面积，还需外形和长度相同的两种管道模型。
+本册登记的 65 个知识点均已配同页基础题和迁移题。[V199](../../handoff/R762/pages.json) 选用[第 13 课《消化器官》第 66 页（PDF 第 71 页）](https://jks-ai.bdfz.net/pdf/514a37c8-107a-42b4-a4e7-b385debef4f2#page=71)，建议六年级复习。两个简易模型中盘曲的线表示小肠的走向。[R758 核查表](../../handoff/R758/review.csv)指出原图未展示内壁。比较平滑与带褶内壁的接触面积时，等长、等粗的管段和展开后数方格的方法均由题目另给。

@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R761 交接说明](../R761/README.md)。运行 `python -B handoff/R761/build.py` 和 `python -B tests/check_r761_sessions.py target/release/jenny-knowledge.exe`。按[教材对照表](../R761/review.csv)查 8 处同册原页及课标，按[186 处清单](../R761/remaining.json)继续核查。英语和数学保持不变。
+> 主分支先读 [R762 交接说明](../R762/README.md)。运行 `python -B handoff/R762/build.py` 和 `python -B tests/check_r762_sessions.py target/release/jenny-knowledge.exe`。按[教材对照表](../R762/review.csv)查 9 组练习和年级，按[177 处清单](../R762/remaining.json)继续核查。英语和数学保持不变。
+
+> [R761 交接说明](../R761/README.md)。运行 `python -B handoff/R761/build.py` 和 `python -B tests/check_r761_sessions.py target/release/jenny-knowledge.exe`。按[教材对照表](../R761/review.csv)查 8 处同册原页及课标，按[186 处清单](../R761/remaining.json)继续核查。英语和数学保持不变。
 
 > [R755 交接说明](../R755/README.md)。运行 `python -B handoff/R755/routes.py --check`、`python -B handoff/R755/build.py` 和 `python -B tests/check_r755_sessions.py target/release/jenny-knowledge.exe`。本轮 10 组用另册，继续按 [194 处清单](../R754/remaining.json)核查指定原件。
 

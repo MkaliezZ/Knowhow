@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R761（开发版）
+## 当前进度 · R762（开发版）
 
 九科图谱收录 **27,434 个知识点**、**156,962 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、522 道诊断题。
+
+**R762 科学与艺术读图选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R762/Knowhow-R762-handoff.zip) · [使用说明](handoff/R762/README.md) · [教材对照表](handoff/R762/review.csv) · [待核清单](handoff/R762/remaining.csv)
+
+**9 组同册练习，18 道新题**。小学科学 6 组涉及盐沙分离、小船、月牙、镜像、消化器官模型和斜面实验。高中艺术 3 组讨论雕塑细节、不同视角和动作节奏。对照表列出印刷页、PDF 页、课标与题设，另附 4 个经 SHA-256 核对的同版备用链接。[待核记录](handoff/R762/remaining.json)从 186 处降至 177 处，其中理科 97 处。英语和数学未改动。
+
+解压后打开 `index.html`，按建议复习年级选五年级，可看到 4 组科学题。打开 `mirror.html`，先标出鼻尖的像，再点“靠近 1 格”，比较两点到镜面的距离。给学生只发 `student` 文件夹。
 
 **R761 同册原页选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip) · [使用说明](handoff/R761/README.md) · [教材对照表](handoff/R761/review.csv) · [待核清单](handoff/R761/remaining.csv)
 
@@ -373,6 +379,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R762 交接说明](handoff/R762/README.md) · [科学与艺术读图选练包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R762/Knowhow-R762-handoff.zip)
 - [R761 交接说明](handoff/R761/README.md) · [同册原页选练包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip)
 - [R760 交接说明](handoff/R760/README.md) · [科学分年级选练与跨科对读包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R760/Knowhow-R760-handoff.zip) · [教材对照表](handoff/R760/review.csv) · [地理原件核查](handoff/R760/geography.csv)
 - [R759 交接说明](handoff/R759/README.md) · [理科课标检索与对读练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [原件核查表](handoff/R759/review.csv) · [课标页码表](handoff/R759/standards.csv)

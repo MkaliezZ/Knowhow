@@ -25,8 +25,10 @@ def restore_science(clauses, archived):
     """Undo only the exact section/question registrations added after the requested pack."""
     if archived is not True and archived != 'R760':
         raise ValueError('Unknown curriculum archive')
-    pages = json.loads((HERE.parent / 'R761/pages.json').read_bytes())
-    additions = [p for p in pages if p['standard'] == SCIENCE]
+    additions = []
+    for release in ('R762', 'R761'):
+        pages = json.loads((HERE.parent / release / 'pages.json').read_bytes())
+        additions.extend(p for p in pages if p['standard'] == SCIENCE)
     if archived is True:  # R759 predates both the R760 pairs and V159's second mapping.
         additions.extend(json.loads((HERE.parent / 'R760/pages.json').read_bytes()))
         reuse = json.loads((HERE.parent / 'R760/reuse.json').read_bytes())

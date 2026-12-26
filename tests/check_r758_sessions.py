@@ -91,8 +91,8 @@ def check_science(api, rows):
         code, key, ix, book = row['id'], row['topic'], row['index'], row['after']
         detail = api('topics/' + key)
         topic = detail['topic']
-        # Four books gained a separate, indexed R761 exercise. Validate it before
-        # checking that the original R758 reference is still unique and unpaired.
+        # Validate the separate R761 and R762 exercise entries before checking
+        # that the original R758 reference is still unique and unpaired.
         same_book = [e for e in before_r761(code, topic)
                      if (e['name'], e['volume']) == (book['name'], book['volume'])]
         if ((topic['id'], topic['subject'], topic['grade'], topic['title']) !=

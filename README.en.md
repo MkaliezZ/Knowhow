@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R761 (development)
+## Current status · R762 (development)
 
 The core graph contains **27,434 topics**, **156,962 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 522 diagnostic questions.
+
+**R762 reading diagrams in science and the arts** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R762/Knowhow-R762-handoff.zip) · [Guide](handoff/R762/README.md) · [Textbook page index](handoff/R762/review.csv) · [Open references](handoff/R762/remaining.csv)
+
+**Nine pairs, 18 new questions**. Six elementary science pairs cover salt and sand, model boats, a crescent Moon, mirror images, digestive models and ramps. Three upper secondary arts pairs explore surface details, viewpoint and timing. The index lists printed and PDF pages, curriculum requirements and conditions added for each exercise. Four fallback links point to copies with matching SHA-256 hashes. [Open references](handoff/R762/remaining.json) fell from 186 to 177, including 97 in science, geography, computing, biology and chemistry. English and mathematics are unchanged.
+
+Extract the ZIP and open `index.html`. Choose Grade 5 in the review filter for four science pairs. In `mirror.html`, predict where the image of a nose will appear. Move the point one square closer and compare both distances to the mirror. Share just the `student` folder with learners.
 
 **R761 practice from the registered textbook editions** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip) · [Guide](handoff/R761/README.md) · [Page index](handoff/R761/review.csv) · [Open items](handoff/R761/remaining.csv)
 
@@ -373,6 +379,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R762 handoff](handoff/R762/README.md) · [Science and arts workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R762/Knowhow-R762-handoff.zip)
 - [R761 handoff](handoff/R761/README.md) · [Original-edition workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip)
 - [R760 handoff](handoff/R760/README.md) · [Science and cross-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R760/Knowhow-R760-handoff.zip) · [Textbook page index](handoff/R760/review.csv) · [Geography sources](handoff/R760/geography.csv)
 - [R759 handoff](handoff/R759/README.md) · [Curriculum lookup and practice workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [Source review](handoff/R759/review.csv) · [Curriculum page index](handoff/R759/standards.csv)
