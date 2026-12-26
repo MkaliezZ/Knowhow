@@ -12,6 +12,7 @@ from zipfile import ZipFile
 
 from export_grade_practice import curriculum_entries
 from export_page_batch import read, reviewed_pairs
+from archive_placements import current_science_reference
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / 'content'
@@ -305,7 +306,9 @@ class PageReview(unittest.TestCase):
                          {'science.floating-object-shape'})
         for item in deferred:
             entry = item['edition']
-            self.assertIn(entry, self.topics[item['topic']]['editions'])
+            current = current_science_reference(item['topic'], entry)
+            self.assertIn(current, self.topics[item['topic']]['editions'])
+            self.assertNotIn('diagnostic_questions', current)
             self.assertNotIn('diagnostic_questions', entry)
             self.assertTrue(item['reason'].strip() and item['standard_status'].strip() and item['checked'])
             # A catalog entry may remain unpaired even when a different edition has practice.

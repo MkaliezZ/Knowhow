@@ -2,6 +2,10 @@
 
 [返回首页](../README.md)
 
+## R758 核对登记材料与练习来源
+
+解压[离线包](../handoff/R758/Knowhow-R758-handoff.zip)，在 `index.html` 搜索 V181。先读三上教材第 24 页，再看教师教学设计中的筛网示例，最后打开另册练习。筛选年级以配题教材为准。搜 V182 或 V199 可查到同一组。G01 单列图 6.23 下方的南沙群岛文字。学生单独打开 `student/index.html` 作答，教师用 `teacher/answers.csv` 核对。详见[核查表](../handoff/R758/review.csv)。
+
 ## R757 五科选练与小学科学合册
 
 解压[离线练习包](../handoff/R757/Knowhow-R757-handoff.zip)，打开 `index.html` 查 31 组主练，或打开 `science.html` 查小学科学合册。在主练页同时选教材三年级和建议复习四年级，可查看模型、运动物体、分类回收、材料来源四组。给学生单独分发 `student` 文件夹。

@@ -13,6 +13,7 @@ from zipfile import ZipFile
 from check_r708_sessions import FESTIVAL, historical_editions
 from export_grade_practice import curriculum_entries
 from export_page_batch import read, reviewed_pairs
+from archive_placements import current_science_reference
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / 'content'
@@ -359,7 +360,9 @@ class PageReview(unittest.TestCase):
             entry = d['edition']
             topic = self.topics[d['topic']]
             self.assertEqual((topic['grade'], entry.get('grade', topic['grade'])), (d['topic_grade'], d['grade']))
-            self.assertIn(entry, topic['editions'])
+            current = current_science_reference(d['topic'], entry)
+            self.assertIn(current, topic['editions'])
+            self.assertNotIn('diagnostic_questions', current)
             self.assertTrue(d['reason'].strip() and d['standard_status'].strip() and d['checked'])
             self.assertNotIn('diagnostic_questions', entry)
             delta, _ = editions[entry['name'], entry['volume']]

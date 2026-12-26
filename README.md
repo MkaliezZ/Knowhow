@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R757（开发版）
+## 当前进度 · R758（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,950 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、516 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,952 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、516 道诊断题。
+
+**R758 科学、信息科技与地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [使用说明](handoff/R758/README.md) · [原件核查表](handoff/R758/review.csv) · [小学科学页码](handoff/R758/science.json)
+
+**29 组、58 道题**。逐页核对小学科学 11 册的 20 页正文，更新 15 条教材记录。地理新增 2 道深海钻探题，按图 6.23 及下方文字修正 2 道读图题，补上 6 道题的课标对应。信息技术两册的 [10 条索书记录](handoff/R758/information-technology.json)涉及 11 个项目，正文页仍待核。
+
+解压后打开 `index.html` 对读登记材料和配题出处，给学生只发 `student` 文件夹。V182 和 V199 共用一组练习。已核到的科学正文只能解释部分内容，练习另取有依据的教材或读物。[指定来源仍有 194 处待核](handoff/R754/remaining.json)。本轮未改英语和数学。
 
 **R757 科学、信息科技、生物、地理与历史**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R757/Knowhow-R757-handoff.zip) · [使用说明](handoff/R757/README.md) · [原件对照](handoff/R757/source-check.csv) · [小学科学合册索引](handoff/R757/science-index.csv)
 
@@ -349,6 +355,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R758 交接说明](handoff/R758/README.md) · [科学、信息科技与地理练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [原件核查表](handoff/R758/review.csv)
 - [R757 交接说明](handoff/R757/README.md) · [五科离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R757/Knowhow-R757-handoff.zip) · [逐组核查](handoff/R757/review.csv) · [选修课标原页](handoff/R757/standards.csv)
 - [R756 交接说明](handoff/R756/README.md) · [科学、地理与思想政治练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R756/Knowhow-R756-handoff.zip) · [逐组核查表](handoff/R756/review.csv)
 - [R755 交接说明](handoff/R755/README.md) · [五科离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R755/Knowhow-R755-handoff.zip) · [原件对照](handoff/R755/source-check.csv)

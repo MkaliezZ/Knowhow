@@ -4,7 +4,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlencode
 
-from archive_placements import SCIENCE_CORRECTION, before_r747_science, current_tide_entry
+from archive_placements import (SCIENCE_CORRECTION, before_r747_science, current_science_reference,
+                                current_tide_entry)
 from check_r689_sessions import serve
 from check_r692_sessions import ROOT, answer, chapters, exercise, read
 
@@ -199,18 +200,7 @@ def science_unit(which):
     return 4, edit['name'], edit['volume'], edit[which]['unit']
 
 
-def old_chapters(topics):
-    # Validate the original 57 scopes before applying the single R747 merge.
-    key = SCIENCE_CORRECTION['topic']
-    topics = {**topics, key: before_r747_science(topics[key])}
-    previous = [(c['topic'], c['previous']) for c in read(BATCH / 'changes.json')]
-    deferred = read(BATCH / 'deferred.json')
-    if (any(e.get('diagnostic_questions') for _, e in previous)
-            or sum(bool(d['edition'].get('diagnostic_questions')) for d in deferred) != 0):
-        raise ValueError('Unexpected pair in an old science edition')
-    previous.extend((d['topic'], current_tide_entry(d['topic'], d['edition'])) for d in deferred)
-    if (len(previous), len(deferred), len({k for k, _ in previous})) != (63, 60, 60):
-        raise ValueError('Missing original or deferred science scopes')
+def science_members(topics, previous):
     scopes = set()
     for key, e in previous:
         if e not in topics[key]['editions']:
@@ -236,6 +226,38 @@ def old_chapters(topics):
                     exact.add((group, key))
                     if e.get('diagnostic_questions'):
                         assigned[group, key].update(e['diagnostic_questions'])
+    return scopes, members, exact, assigned
+
+
+def old_chapters(topics):
+    live = topics
+    # Validate the original 57 scopes before applying the single R747 merge.
+    key = SCIENCE_CORRECTION['topic']
+    topics = {**topics, key: before_r747_science(topics[key])}
+    previous = [(c['topic'], c['previous']) for c in read(BATCH / 'changes.json')]
+    deferred = read(BATCH / 'deferred.json')
+    if (any(e.get('diagnostic_questions') for _, e in previous)
+            or sum(bool(d['edition'].get('diagnostic_questions')) for d in deferred) != 0):
+        raise ValueError('Unexpected pair in an old science edition')
+    previous.extend((d['topic'], current_tide_entry(d['topic'], d['edition'])) for d in deferred)
+    if (len(previous), len(deferred), len({k for k, _ in previous})) != (63, 60, 60):
+        raise ValueError('Missing original or deferred science scopes')
+    # R758 points 15 previously deferred records at actual pages. Reconstruct
+    # their old labels for the archive counts, then test the live selectors.
+    current = [(k, current_science_reference(k, e)) for k, e in previous]
+    corrections = 0
+    for (k, original), (_, revised) in zip(previous, current, strict=True):
+        if original == revised:
+            continue
+        books = topics[k]['editions'].copy()
+        if books.count(revised) != 1 or revised.get('diagnostic_questions'):
+            raise ValueError('Unexpected R758 book or pair for ' + k)
+        books[books.index(revised)] = original
+        topics[k] = dict(topics[k], editions=books)
+        corrections += 1
+    if corrections != 15:
+        raise ValueError('Incomplete R758 replacements')
+    scopes, members, exact, assigned = science_members(topics, previous)
     if (len(scopes) != 57 or len({s[1:3] for s in scopes}) != 24
             or members.keys() != scopes or len(exact) != 37
             or Counter(g[0] for g, keys in members.items() for _ in keys) !=
@@ -251,6 +273,16 @@ def old_chapters(topics):
     members[new].update(members.pop(old))
     if len(members) != 56 or len(members[new]) != 3:
         raise ValueError('Unexpected number of live science scopes after R747')
+    current = [(k, dict(e, **SCIENCE_CORRECTION['after'])
+                if k == SCIENCE_CORRECTION['topic'] and e.get('unit') == old[-1] else e)
+               for k, e in current]
+    scopes, members, exact, assigned = science_members(live, current)
+    if (len(scopes) != 57 or len({s[1:3] for s in scopes}) != 24
+            or members.keys() != scopes or len(exact) != 48
+            or Counter(g[0] for g, keys in members.items() for _ in keys) !=
+            {1: 10, 2: 13, 3: 20, 4: 21, 5: 15, 6: 19, 8: 2, 12: 1}
+            or Counter(map(len, assigned.values())) != {2: 18}):
+        raise ValueError('Unexpected science chapter membership after R758')
     return members, assigned
 
 
@@ -300,7 +332,7 @@ def check_old_science(api, learner, topics, bank):
                 or any(seen[k] != 2 or report['topics'][k] != 'demonstrated' for k in expected)):
             raise ValueError(f'Incomplete original chapter: {scope}')
         total += len(expected)
-    if total != 99 or excluded != 126:
+    if total != 101 or excluded != 129:
         raise ValueError('Incomplete original science coverage')
     print(f'R713 science: 57 archived scopes, {len(members)} live scopes, {total} selections, '
           f'{2 * total} answers and resumptions, {excluded} grade exclusions')

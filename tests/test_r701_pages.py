@@ -7,6 +7,7 @@ import unittest
 from zipfile import ZipFile
 
 from export_page_batch import read, reviewed_pairs
+from archive_placements import current_science_reference
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R701'
@@ -76,7 +77,9 @@ class PageReview(unittest.TestCase):
         for p in pending:
             book = p['edition']
             self.assertTrue(p['checked'] and p['reason'])
-            self.assertIn(book, topics[p['topic']]['editions'])
+            current = current_science_reference(p['topic'], book)
+            self.assertIn(current, topics[p['topic']]['editions'])
+            self.assertNotIn('diagnostic_questions', current)
             self.assertNotIn('diagnostic_questions', book)
 
     def test_reciprocal_tasks_use_one_shared_graph_link(self):

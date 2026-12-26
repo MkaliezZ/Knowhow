@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-26",
+  "status": "index",
+  "new_original_pages": 0,
+  "scope": "两册共十项仍待核对正文。可查书目、封面和目录，未取得同版页脚与正文同框的材料。目录起页仅用于索书。书号斜线后文字按出版社原样单列，不作馆藏索书号。网页摘要只对应本次访问。",
+  "books": [
+    {
+      "publisher": "上海科技教育出版社",
+      "title": "信息技术 选修1 算法初步",
+      "chief_editor": "郑骏",
+      "isbn": "978-7-5428-7825-0",
+      "isbn13": "9787542878250",
+      "listing_suffix": "G·4626",
+      "publication": "2022年9月",
+      "edition": null,
+      "printing": null,
+      "source": {
+        "url": "https://www.sste.com/index.php/books1/2979.html",
+        "locator": "书名下书目栏及图书目录。版次、印次未填。",
+        "sha256": "73520fa32a95d3c2ee3433f69e06447f2b843d654c252868315a5671a60a8bea",
+        "printed": null,
+        "pdf": null
+      },
+      "projects": [
+        {
+          "id": "V020",
+          "topic": "it.senior-bound-time-and-auxiliary-space",
+          "unit": "第四单元",
+          "project": "项目十二、十三",
+          "description": "排序耗时与查重存储",
+          "catalog_start": null,
+          "printed": null,
+          "pdf": null,
+          "request": "需对照两处正文，分别核对输入规模、操作次数和辅助存储的统计口径。"
+        },
+        {
+          "id": "V021",
+          "topic": "it.senior-check-a-greedy-choice-against-an-optimum",
+          "unit": "第三单元",
+          "project": "项目七",
+          "description": "钱币支付",
+          "catalog_start": null,
+          "printed": null,
+          "pdf": null,
+          "request": "核对贪心选择的规则、适用条件及最优性判断。"
+        },
+        {
+          "id": "V022",
+          "topic": "it.senior-combine-divide-and-conquer-subproblems",
+          "unit": "第三单元",
+          "project": "项目八",
+          "description": "识别假币与兔子问题",
+          "catalog_start": null,
+          "printed": null,
+          "pdf": null,
+          "request": "核对文中实际采用的子问题划分、终止和合并步骤。"
+        },
+        {
+          "id": "V023",
+          "topic": "it.senior-evaluate-a-polynomial-by-horner-steps",
+          "unit": "第一单元",
+          "project": "项目三",
+          "description": "秦九韶算法",
+          "catalog_start": null,
+          "printed": null,
+          "pdf": null,
+          "request": "核对系数的读取次序、起始值与逐步乘加的示例。"
+        },
+        {
+          "id": "V024",
+          "topic": "it.senior-form-dp-states-and-reuse-subresults",
+          "unit": "第三单元",
+          "project": "项目九",
+          "description": "爬楼梯与购物篮",
+          "catalog_start": null,
+          "printed": null,
+          "pdf": null,
+          "request": "核对状态说明、初值与复用前一阶段结果的递推过程。"
+        },
+        {
+          "id": "V025",
+          "topic": "it.senior-restore-backtracking-state-after-a-branch",
+          "unit": "第三单元",
+          "project": "项目十",
+          "description": "四皇后",
+          "catalog_start": null,
+          "printed": null,
+          "pdf": null,
+          "request": "核对分支约束和返回后撤销本层选择的过程。"
+        },
+        {
+          "id": "V026",
+          "topic": "it.senior-trace-binary-tree-visits",
+          "unit": "第二单元",
+          "project": "项目五",
+          "description": "文件系统和表达式二叉树",
+          "catalog_start": null,
+          "printed": null,
+          "pdf": null,
+          "request": "核对示例树图与节点访问次序。"
+        }
+      ]
+    },
+    {
+      "publisher": "上海科技教育出版社",
+      "title": "信息技术 选修2 移动应用设计",
+      "chief_editor": "郑骏",
+      "isbn": "978-7-5428-7141-1",
+      "isbn13": "9787542871411",
+      "listing_suffix": "G·4176",
+      "publication": "2020年10月",
+      "edition": null,
+      "printing": null,
+      "source": {
+        "url": "https://www.sste.com/books1/2388.html",
+        "locator": "书名下书目栏及图书目录。版次、印次未填。",
+        "sha256": "0a0ef48c9a91178b66ce85d9f02aa2554330117c9805e542d8ee57b363f7c2fe",
+        "printed": null,
+        "pdf": null
+      },
+      "projects": [
+        {
+          "id": "V027",
+          "topic": "it.senior-check-mobile-privacy-across-permission-storage-and-export",
+          "unit": "第四单元",
+          "project": "项目七",
+          "description": "移动购物",
+          "catalog_start": 106,
+          "printed": null,
+          "pdf": null,
+          "request": "核对权限、保存、导出环节各自涉及的风险及防控措施。"
+        },
+        {
+          "id": "V028",
+          "topic": "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use",
+          "unit": "第一单元",
+          "project": "项目一",
+          "description": "体验移动生活",
+          "catalog_start": 2,
+          "printed": null,
+          "pdf": null,
+          "request": "核对特定使用场所下办理流程的前后变化。"
+        },
+        {
+          "id": "V029",
+          "topic": "it.senior-round-trip-mobile-records-through-a-local-storage-api",
+          "unit": "第三单元",
+          "project": "项目六",
+          "description": "移动应用数据存取",
+          "catalog_start": 81,
+          "printed": null,
+          "pdf": null,
+          "request": "核对本地记录存取及重开后核对结果的实例。"
+        }
+      ]
+    }
+  ],
+  "request": {
+    "source": {
+      "url": "https://www.sste.com/index.php/Tsub2.html?materials=2&orderway=desc",
+      "locator": "教材专区 → 高中 → 信息技术 → 服务合作，书目中列选修1与选修2。",
+      "sha256": "3adca8d1b110dddca5d9ed500dac9584fe24e30a8d6e3da7e08539700051578d",
+      "printed": null,
+      "pdf": null
+    },
+    "editorial": {
+      "phone": "021-64704112",
+      "email": "kj_jishu@126.com"
+    },
+    "distribution": {
+      "phone": "021-64704878"
+    },
+    "general": {
+      "source": {
+        "url": "https://www.sste.com/p/contact.html",
+        "locator": "联系我们，官网电子邮箱及页底联系方式。",
+        "sha256": "a863bdc60c7e07314bab997ff4a0af7011ab9ad1f5f01955d640347243e3e277",
+        "printed": null,
+        "pdf": null
+      },
+      "phone": "021-53203393",
+      "email": "market1@sste.com"
+    },
+    "steps": "可凭 ISBN 和出版年月向发行中心询问纸本或授权查阅途径，向教材编写组核对项目位置。查阅时须核封面、扉页、含版次印次的版权页及对应正文完整页脚，跨页内容连同上下文核实。未致电或发信，库存及渠道有效性未确认。"
+  },
+  "libraries": [
+    {
+      "name": "上海师范大学图书馆教材中心",
+      "source": {
+        "url": "https://lib.shnu.edu.cn/_t763/a7/71/c26069a698225/page.psp",
+        "locator": "教材中心简介及资源 → 馆藏目录。",
+        "sha256": "858f351ff0e79fe205db416654a2c1a1ca16572a065ebde209718685255dd49f",
+        "printed": null,
+        "pdf": null
+      },
+      "lookup": "https://findshnu.libsp.cn/#/Home",
+      "scope": "奉贤校区图书馆六楼信息共享空间设教材中心。未核实两册馆藏、借阅条件或正文。"
+    },
+    {
+      "name": "上海图书馆",
+      "lookup": "https://vufind.library.sh.cn/",
+      "scope": "两次 ISBN 检索均转验证页，未继续，不判断馆藏。"
+    },
+    {
+      "name": "WorldCat",
+      "lookup": [
+        "https://search.worldcat.org/search?q=bn%3A9787542878250",
+        "https://search.worldcat.org/search?q=bn%3A9787542871411"
+      ],
+      "scope": "仅取得依赖脚本的检索框架，未确认馆藏。"
+    }
+  ]
+}

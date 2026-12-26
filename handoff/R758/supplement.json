@@ -1,0 +1,116 @@
+{
+  "chemistry": [
+    {
+      "ids": [
+        "V030"
+      ],
+      "url": "https://guides.library.utoronto.ca/chm395/evaluate-sources",
+      "sha256": "8b47999037813040d3057055ef1108f347a647bd71b1a7c43de0ab0c4b1eb0cf",
+      "printed": null,
+      "pdf": null,
+      "locator": "多伦多大学 CHM395 · Evaluating Sources · Print Page",
+      "limit": "打印链接调用 window.print()，浏览器分页随纸型和字号改变。"
+    },
+    {
+      "ids": [
+        "V031",
+        "V032"
+      ],
+      "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+      "sha256": "ad1ae8f270376610124b4e5170fc1dc53309803d69fe646605e9bfe5a99fe736",
+      "printed": null,
+      "pdf": null,
+      "locator": "LearnChemE · Recycle Mass Balances · Screencasts",
+      "limit": "两项共用该页的转化率讲解和回流示例。未从页面所附的订阅和嵌入链接找到同文出版物。"
+    },
+    {
+      "ids": [
+        "V033"
+      ],
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+      "sha256": "5cc10204c6dda1c5d6e500c82585e66f340fadb67ed39ed54f4b7f2404714105",
+      "printed": null,
+      "pdf": null,
+      "locator": "美国能源信息署 Today in Energy · 储能装置的功率、能量与时长",
+      "limit": "网站使用打印样式，不能据浏览器生成的页码定位出版物。",
+      "print_stylesheet": {
+        "url": "https://www.eia.gov/todayinenergy/styles/tie-print-styles.css",
+        "sha256": "c6d909c8af7e8eb3d500d05ffb36a33e133eff74e31dfed1d533f0abce3e4265"
+      }
+    }
+  ],
+  "geography": {
+    "id": "V055",
+    "doi": "10.1111/gcb.17408",
+    "title": "Insufficient and biased representation of species geographic responses to climate change",
+    "printed": null,
+    "pdf": null,
+    "official_page_seen": false,
+    "checked": [
+      {
+        "url": "https://pubs.usgs.gov/pubs-services/publication/70256048",
+        "sha256": "389bac2f7237031b99866f78d375bc32d481a84a5138dcbc6af73c2fd5c32c0a",
+        "locator": "USGS 70256048，IP-159269。productDescription 列 e17408、共14页。links 仅有 DOI 入口和缩略图。"
+      },
+      {
+        "url": "https://pubs.usgs.gov/publication/70256048",
+        "sha256": "11ff953e73305e21fd96bc173fb789481232621577c4acafd7f41c3a05873d6e",
+        "locator": "USGS 70256048 的摘要和引文。"
+      },
+      {
+        "url": "https://api.crossref.org/works/10.1111/gcb.17408",
+        "sha256": "828fab8e627f3f4a9e0bf0e27d7590fc04e7a7ff8ed0b9dc61c4a6a1294046f1",
+        "locator": "作者机构、刊名及 DOI。link 的用途为 similarity-checking，不作开放存档依据。"
+      },
+      {
+        "url": "https://jetzlab.yale.edu/publications",
+        "sha256": "2844a3fd6f009c40d30373904cae52a397e126c95d712e37d3b052fcf53840ec",
+        "locator": "耶鲁大学 Jetz Lab 2024 年 Parker 等人条目，题名只连向 Wiley DOI 入口。"
+      },
+      {
+        "url": "https://bgc.yale.edu/publications",
+        "sha256": "35b0af7464cb23de1dd4a506997b0c5a3b7a5f5ad30c15ffffb49e2cbd92b7e6",
+        "locator": "耶鲁大学 Center for Biodiversity and Global Change 目录中四处重复条目都只列 DOI 链接。"
+      },
+      {
+        "url": "https://www.oliverlab.org/publications.html",
+        "sha256": "276d6136a206bdd0b27975fead39a5fd0f5eaf1d22924d182c97ffbd1c82dc4d",
+        "locator": "作者 Ruth Y. Oliver 实验室 2024 年条目，只列引文，无下载链接。"
+      }
+    ],
+    "reason": "作者和机构公开目录只核实题名、篇号和页数。未取得 Wiley 排版原件，不据此认定印刷页。",
+    "limit": "只取得摘要与出版信息。14 是文章总页数，分布边缘覆盖率所在页仍待查期刊原件。"
+  },
+  "biology": {
+    "id": "V133",
+    "title": "选择性必修1 稳态与调节",
+    "edition": "浙江科学技术出版社，2021年1月第1版，2026年7月第11次印刷，ISBN 978-7-5341-8680-6",
+    "sha256": "393f858abb5fb50b5eaa429d067b2ee027c057196bbea017d629b105f43f7b21",
+    "reference": "https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=90",
+    "pages": 131,
+    "matches_pdf": {
+      "单克隆": [],
+      "单抗": [],
+      "克隆抗体": [],
+      "抗体": [
+        81,
+        82,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        102
+      ],
+      "参照": [],
+      "阴性": [],
+      "阳性": []
+    },
+    "locator": "目录为文件第8页。第四章免疫调节自印刷第69页起，第三节自第79页起，第四节自第88页起。第90文件页左下为印刷第82页，图4-10“抗体的特异性”。",
+    "printed": 82,
+    "pdf": 90,
+    "limit": "图4-10支持抗体特异性。检索本次文件可提取文字未见题目需要的单克隆抗体与参照结果，图片中未被提取的文字未计入检索。"
+  }
+}

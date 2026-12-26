@@ -19,6 +19,21 @@ def current_tide_entry(topic, entry):
     return entry
 
 
+SCIENCE_REFERENCES = json.loads(
+    (Path(__file__).resolve().parents[1] / 'handoff/R758/science.json').read_bytes())
+
+
+def current_science_reference(topic, archived):
+    """Resolve only exact R758 replacements. Keep other historical entries intact."""
+    for row in SCIENCE_REFERENCES:
+        if row['topic'] == topic and row['before'] == archived:
+            after = row['after']
+            if any(after.get(k) != archived.get(k) for k in ('name', 'volume', 'grade')):
+                raise ValueError('Changed book for ' + row['id'])
+            return after
+    return archived
+
+
 SCIENCE_CORRECTION, = json.loads(
     (Path(__file__).resolve().parents[1] / 'handoff/R747/corrections.json').read_bytes())
 

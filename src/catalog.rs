@@ -3223,7 +3223,7 @@ mod tests {
     }
 
     #[test]
-    fn historical_geography_electives_offer_printed_page_practice_in_every_section() {
+    fn historical_geography_electives_offer_page_practice_in_every_section() {
         let graph = shared_catalog();
         let cosmos = [
             (2, "第一章第一节 天体和星空"),
@@ -3420,7 +3420,14 @@ mod tests {
                         .unwrap();
                     assert_eq!(entry.unit.as_deref(), Some(*section));
                     assert_eq!(entry.grade, Some(12));
-                    assert!(entry.location.starts_with(&format!("印刷第 {page} 页")));
+                    // These two scans have a file sequence number but no printed folio.
+                    if volume == "选修2 海洋地理" && matches!(page, 8 | 84) {
+                        assert!(entry.location.starts_with(&format!(
+                            "电子书影第{page}页（按文件编号定位，未见印刷页脚）。"
+                        )));
+                    } else {
+                        assert!(entry.location.starts_with(&format!("印刷第 {page} 页")));
+                    }
                     assert!(entry.has_page_reference());
                     let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
                         panic!("原页题组应有基础和迁移两题 {}", topic.id);
