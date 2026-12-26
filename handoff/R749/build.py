@@ -26,7 +26,7 @@ def selections(*, originals=None, alternatives=None, paths=None):
     routes = {r['id']: r for r in paths}
     ids = {key for p in pages for key in p['questions']}
     bank, topics, standards = {}, {}, {}
-    for subject in ('science', 'geography', 'politics'):
+    for subject in sorted({p['topic'].partition('.')[0] for p in pages}):
         data = read(CONTENT / 'subjects' / f'{subject}.json')
         topics.update({t['id']: t for t in data['topics']})
         bank.update({q['id']: q for q in data['questions'] if q['id'] in ids})
@@ -37,7 +37,9 @@ def selections(*, originals=None, alternatives=None, paths=None):
         p['role'] = ('专题阅读' if p in originals else '另册教材' if p['subject'] == '科学'
                      else '另册科普读物' if p['subject'] == '地理' else '另版专题阅读')
         t = topics[p['topic']]
-        placement, = [e for e in t['editions'] if e.get('diagnostic_questions') == p['questions']]
+        # The same questions can be registered against an abstract and its journal page.
+        placement, = [e for e in t['editions'] if e.get('diagnostic_questions') == p['questions']
+                      and e.get('reference') == p['reference']]
         clause, = [s for s in standards[p['standard']] if s['section'] == p['section']]
         if (t['grade'] != p['topic_grade'] or t['title'] != p['title']
                 or any(placement[k] != p[k] for k in ('name', 'volume', 'grade', 'chapter', 'reference', 'reader'))

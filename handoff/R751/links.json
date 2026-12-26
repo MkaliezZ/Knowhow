@@ -1,0 +1,14 @@
+[
+  {
+    "prerequisite": "geography.regional-demand-reuse-and-ecological-flow-plan",
+    "unlocks": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+    "strength": "helpful",
+    "reason": "区域用水表中的回用水不能再次算作新取水。读循环流程图时，同样要先区分新投入与内部回流，再选取转化率的分母。"
+  },
+  {
+    "prerequisite": "geography.basin-allocation-upstream-downstream-seasonal-water-account",
+    "unlocks": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+    "strength": "helpful",
+    "reason": "先圈定流域分段，按边界辨认取水和回水，再把同一方法用于追踪物料跨越反应和分离环节的方向。"
+  }
+]

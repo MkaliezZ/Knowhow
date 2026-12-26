@@ -136,8 +136,8 @@ def select(group, side, topics, questions, links, standards, urls):
                 figures=[qid for qid in ids if questions[qid].get('figure')])
 
 
-def build(rows):
-    expected = {group for group, _ in PICKS} | {'V194', 'V195'}
+def build(rows, *, unpaired=('V194', 'V195')):
+    expected = {group for group, _ in PICKS} | set(unpaired)
     if len(rows) != len(expected) or {r['id'] for r in rows} != expected:
         raise ValueError('Unexpected R749 groups')
     bank = load_bank(rows)

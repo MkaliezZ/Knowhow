@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R750 交接说明](../R750/README.md)。运行 `python -B handoff/R750/routes.py --check`、`python -B handoff/R750/build.py` 和 `python -B tests/check_r750_sessions.py target/release/jenny-knowledge.exe`。14 组另册题和 24 组复习分卷，新增 28 题、7 条跨科关联，给 2 道原题补登课标。指定来源仍按 [201 处清单](../R749/remaining.json)核对。
+> 主分支先读 [R751 交接说明](../R751/README.md)。运行 `python -B handoff/R751/routes.py --check`、`python -B handoff/R751/build.py` 和 `python -B tests/check_r751_sessions.py target/release/jenny-knowledge.exe`。生物 V132 已核原刊，化学、地理 4 组另册练习仍保留原登记。后续从 [200 处清单](../R751/remaining.json)继续。
+
+> [R750 交接说明](../R750/README.md)。运行 `python -B handoff/R750/routes.py --check`、`python -B handoff/R750/build.py` 和 `python -B tests/check_r750_sessions.py target/release/jenny-knowledge.exe`。14 组另册题和 24 组复习分卷，新增 28 题、7 条跨科关联，给 2 道原题补登课标。当时指定来源按 [201 处清单](../R749/remaining.json)核对。
 
 > [R749 交接说明](../R749/README.md)。运行 `python -B handoff/R749/routes.py --check`、`python -B handoff/R749/build.py` 和 `python -B tests/check_r749_sessions.py target/release/jenny-knowledge.exe`。科学、地理和高中思想政治新增 24 题。指定来源补齐 3 处专题阅读，9 组另册选练保留原登记。[待核清单](../R749/remaining.json)还有 201 处，数学、英语题库未变。
 
@@ -195,7 +197,7 @@ R420 交付限九科，其他学科暂缓。先核对当前分支的覆盖表与
 
 R743 全库有 43,507 个知识点和发展目标、194,171 道诊断题，含 16 道展示例题共 194,187 道。83,506 条关联中，同科 52,620 条、跨科 30,886 条。
 
-九门优先学科有 27,434 个知识点、156,888 道诊断题，两端均在九科内的关联有 57,664 条。每个在库点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 86 个缺口。其余八门普通学科的 2,505 个在库点中，2,505 个已有同页题组。其中艺术 609 个已配对，科学 711 个已配对，信息科技 371 个已配对，体育与健康 510 个已配对。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
+九门优先学科有 27,434 个知识点、156,910 道诊断题，两端均在九科内的关联有 57,669 条。每个在库点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 85 个缺口。其余八门普通学科的 2,505 个在库点中，2,505 个已有同页题组。其中艺术 609 个已配对，科学 711 个已配对，信息科技 371 个已配对，体育与健康 510 个已配对。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
 英语、物理、生物、道德与法治增加 433 个选练入口。英语读职业对话，区分同伴的猜测和本人想做的工作。物理比较光和声音的传播条件，判断哪种信号可以穿过真空。生物学从投篮动作出发，解释氧怎样到达正在运动的肌肉。道德与法治改写一则虚构的保护故事，判断哪些做法值得介绍、哪些个人信息应当隐去。新增 405 个知识点、866 道诊断题和 810 条图谱关系，其中 405 条跨学科。 [闽教版英语六年级下册（三年级起点）](../../content/textbooks/english-fujian-six-lower-page-practice.md) · [教科版物理八年级上册](../../content/textbooks/physics-jiaoke-eight-upper-page-practice.md) · [北师大版生物学七年级下册](../../content/textbooks/biology-bnu-seven-lower-page-practice.md) · [统编版道德与法治六年级下册（五四学制）](../../content/textbooks/civics-five-four-six-lower-page-guide.md)
 

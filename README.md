@@ -19,15 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R750（开发版）
+## 当前进度 · R751（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,902 道诊断题**和 **57,667 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、508 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,910 道诊断题**和 **57,669 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、508 道诊断题。
+
+**R751 高中生物、化学与地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R751/Knowhow-R751-handoff.zip) · [使用说明](handoff/R751/README.md) · [逐组核查表](handoff/R751/review.csv)
+
+**5 组主练共 10 题**。高二生物沿用 2 道题，高三化学和地理分别新增 6 题和 2 题。另选 20 道已有题组成复习卷，同科和跨科各 5 组。解压后打开 `index.html`，搜 `V031`，先判断回流原料能否算作新投入，再用地理复习题检查回用水有没有重复计算。给学生只发 `student` 文件夹。
+
+生物 [V132](handoff/R751/evidence.json) 核到原刊第 2293 页，两道原题补登课标。另 4 组使用其他出版物，新增 2 条地理到化学的关联。[指定来源尚待核 200 处](handoff/R751/remaining.json)，其中 35 处已有另册练习。一至九年级数学和英语的 21 处仍在清单内，两科题库及 R744 正式版未改。
 
 **R750 小学科学与高中地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R750/Knowhow-R750-handoff.zip) · [使用说明](handoff/R750/README.md) · [逐组核查表](handoff/R750/review.csv)
 
 **14 组、28 道新题**。科学 18 题，地理 10 题。另有 48 道在库题组成复习卷，含 11 组同科、13 组跨科练习。解压后打开 `index.html`，搜 `V044` 看全国用水结构，再从复习卷选化学题，检查各项水量有没有重复计算。给学生只发 `student` 文件夹，主练和复习均可离线筛选、打印。
 
-新增 7 条跨科关联，给 2 道已有的雨量读数题补登课标。[教师对读](handoff/R750/README.md#教师对读)另有 8 道口头题，练习比较试采数据、测绘范围和不同网站的同一报道。本次用其他册次、报告和论文配题，页码各归其来源。[指定来源仍待核 201 处](handoff/R749/remaining.json)，包含一至九年级数学和英语的 21 处。两科题库与 R744 正式版保持不变。
+新增 7 条跨科关联，给 2 道已有的雨量读数题补登课标。[教师对读](handoff/R750/README.md#教师对读)另有 8 道口头题，练习比较试采数据、测绘范围和不同网站的同一报道。本次用其他册次、报告和论文配题，页码各归其来源。[R750 时指定来源待核 201 处](handoff/R749/remaining.json)，包含一至九年级数学和英语的 21 处。两科题库与 R744 正式版保持不变。
 
 **R749 科学、地理与思想政治**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R749/Knowhow-R749-handoff.zip) · [使用说明](handoff/R749/README.md) · [逐组核查表](handoff/R749/review.csv)
 
@@ -307,6 +313,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R751 交接说明](handoff/R751/README.md) · [高中生物、化学与地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R751/Knowhow-R751-handoff.zip) · [逐组核查表](handoff/R751/review.csv)
 - [R750 交接说明](handoff/R750/README.md) · [小学科学与高中地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R750/Knowhow-R750-handoff.zip) · [逐组核查表](handoff/R750/review.csv)
 - [R749 交接说明](handoff/R749/README.md) · [科学、地理与思想政治离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R749/Knowhow-R749-handoff.zip) · [逐组核查表](handoff/R749/review.csv)
 - [R748 交接说明](handoff/R748/README.md) · [科学、物理与生物离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R748/Knowhow-R748-handoff.zip) · [逐组核查表](handoff/R748/review.csv)

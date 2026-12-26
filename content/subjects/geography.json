@@ -25067,6 +25067,21 @@
             "geography.migratory-insect-crop-damage-area-and-verification.r234-fao-basic",
             "geography.migratory-insect-crop-damage-area-and-verification.r234-fao-transfer"
           ]
+        },
+        {
+          "name": "联合国粮食及农业组织（专题阅读）",
+          "volume": "Greater Horn of Africa and Yemen – Desert locust crisis appeal, January–December 2020",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "Forecast scenario · Greater Horn of Africa · 印刷第10页 · 埃塞俄比亚蝗灾的受影响面积、谷物损失与援助需求",
+          "location": "印刷第10页（PDF文件第16页）。FAO转述截至2020年4月埃塞俄比亚蝗灾联合评估，按地类列受影响面积，按吨列谷物损失。其后的新增紧急粮食援助需求人数为推算值。此页与Locust Watch旧问答分列。",
+          "reference": "https://www.fao.org/fileadmin/user_upload/emergencies/docs/Greater%20Horn%20of%20Africa%20and%20Yemen%20%20Desert%20locust%20crisis%20appeal%20%20May%202020.pdf#page=16",
+          "reader": "https://www.fao.org/fileadmin/user_upload/emergencies/docs/Greater%20Horn%20of%20Africa%20and%20Yemen%20%20Desert%20locust%20crisis%20appeal%20%20May%202020.pdf",
+          "diagnostic_questions": [
+            "geography.migratory-insect-crop-damage-area-and-verification.r751-p10-basic",
+            "geography.migratory-insect-crop-damage-area-and-verification.r751-p10-transfer"
+          ]
         }
       ]
     },
@@ -252477,6 +252492,40 @@
       "feedback": "两个总数的比值没有保留每座城市的发生日期和间隔。不同城市和不同季节的分布都可能不均匀，查日期需要逐城逐日记录。",
       "textbook_only": true,
       "transfer": true
+    },
+    {
+      "id": "geography.migratory-insect-crop-damage-area-and-verification.r751-p10-basic",
+      "topic": "geography.migratory-insect-crop-damage-area-and-verification",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "FAO转述埃塞俄比亚截至2020年4月的蝗灾评估。受影响的耕地为197163公顷，牧场为1350000公顷，谷物损失为356286吨。哪条图注能同时说明受影响范围和粮食损失？",
+      "options": [
+        "牧场受影响面积较大，谷物总产量为356286吨",
+        "耕地受影响面积较大，谷物损失量为356286吨",
+        "牧场受影响面积较大，谷物损失量为356286吨",
+        "牧场受影响面积较大，牧草损失量为356286吨"
+      ],
+      "correct": 2,
+      "hint": "先比较同用公顷记录的两种地类，再读清吨数所指的对象和统计项目。",
+      "feedback": "1350000公顷大于197163公顷，受影响面积较大的是牧场。356286吨记录谷物损失，材料没有给出谷物总产量或牧草损失量。"
+    },
+    {
+      "id": "geography.migratory-insect-crop-damage-area-and-verification.r751-p10-transfer",
+      "topic": "geography.migratory-insect-crop-damage-area-and-verification",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "2020年4月，埃塞俄比亚蝗灾联合评估列出受影响农户806400户。FAO另引家庭经济分析，估计可能新增976381人需要紧急粮食援助。为这两项数据制作课堂图卡，哪组标签最准确？",
+      "options": [
+        "受影响农户806400户，预计需紧急粮食援助的人数新增976381人",
+        "受影响农户806400户，已领取紧急粮食援助的人数新增976381人",
+        "已获援农户806400户，预计需紧急粮食援助的人数新增976381人",
+        "受影响人口806400人，预计需紧急粮食援助的家庭新增976381户"
+      ],
+      "correct": 0,
+      "hint": "分别看清按户还是按人统计，再分辨需求推算和实际发放记录。",
+      "feedback": "联合评估按户记录受影响农户，家庭经济分析按人推算可能新增的援助需求。两项都没有记录实际领到援助的户数或人数，不能据此统计已获援者。"
     }
   ]
 }

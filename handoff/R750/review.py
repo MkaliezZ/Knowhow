@@ -140,12 +140,13 @@ def worksheet(groups, cards):
 </html>"""
 
 
-def documents():
-    groups = read(HERE / 'routes.json')
+def documents(groups=None, *, edition='R750', group_count=14, question_count=48):
+    if groups is None:
+        groups = read(HERE / 'routes.json')
     ids = [qid for g in groups for side in ('same', 'cross') if g[side] for qid in g[side]['questions']]
     needed = set(ids)
     primary = {qid for g in groups for qid in g['questions']}
-    if len(groups) != 14 or len(ids) != 48 or len(needed) != 48 or primary & needed:
+    if len(groups) != group_count or len(ids) != question_count or len(needed) != question_count or primary & needed:
         raise ValueError('Duplicate or missing R750 review questions')
     bank = {}
     for subject in sorted({key.partition('.')[0] for key in needed}):
@@ -160,7 +161,7 @@ def documents():
             if not peer:
                 continue
             pair = [bank[qid] for qid in peer['questions']]
-            if ([q['transfer'] for q in pair] != [False, True]
+            if ([q.get('transfer', False) for q in pair] != [False, True]
                     or any(q['topic'] != peer['topic'] or q['type'] not in ('choice', 'number') for q in pair)
                     or [q['id'] for q in pair if q.get('figure')] != peer['figures']):
                 raise ValueError(f"Invalid R750 review pair for {g['id']} {side}")
@@ -177,5 +178,5 @@ def documents():
                                 peer['topic_grade'], peer['grade'], peer['name'], peer['volume'],
                                 peer['chapter'], peer['printed'], peer['reference'], peer['section'],
                                 peer['standard_reference']])
-    return {'student/review.html': worksheet(groups, '\n'.join(cards)).encode(),
+    return {'student/review.html': worksheet(groups, '\n'.join(cards)).replace('R750', edition).encode(),
             'teacher/review-answers.csv': sheet(answers)}
