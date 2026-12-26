@@ -19,13 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R738（开发版）
+## 当前进度 · R739（开发版）
 
-九科图谱收录 **27,410 个知识点**、**156,824 道诊断题**和 **56,072 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、476 道诊断题。
+九科图谱收录 **27,410 个知识点**、**156,834 道诊断题**和 **56,081 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、480 道诊断题。
 
 五四学制道德与法治一上 16 课、三下 12 课和五下 12 课均可按原页选练。平台目录快照 1779292744 中，一至九年级数学 175 条、三至九年级英语 377 条在用记录均已关联原页题组。另保留 1 条历史英语记录。七年级地理 20 条、地理图册 18 条和生物学 18 条记录均已配题。八年级全部 134 条目录记录均有原页题组。九年级全部 79 条目录记录均有原页题组。数学和英语一至九年级的 9,577 个在库知识点均可查到课标条目或预备级课堂活动、题组和年级适用的关联路径。已登记的九科知识点都有基础题、迁移题、同科关联和跨科路径。
 
 [一至九年级数学与英语分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R738/Knowhow-R738-grades-1-9.zip)共 **24,365 道去重题**，其中主表 23,315 道，分册补充题 1,050 道，按年级和学科分成 18 组。两科 **9,577 个在库知识点**均可在教师版“同页选练”表中查到同年级教材原页及配套的基础题、迁移题。“同页课标”表中，9,495 组的基础题和迁移题登记在同一课标条目下，82 组一、二年级英语配预备级课堂观察任务。“课标查阅”表列出各条考查内容、起始印刷页和原文链接。三至九年级英语配有 23 组课堂活动，六年级另附 20 组原创课堂和跨科任务。下载版录音需联网，也可[生成含录音的离线版](docs/usage.md#grades-1-9)。
+
+**R739 分册选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R739/Knowhow-R739-handoff.zip) · [使用说明](handoff/R739/README.md) · [题量与校验值](handoff/R739/state.json)
+
+11 门学科的 135 个版本与册次组合中，有 **243 处仍待核实同版同页题组**，涉及 220 个知识点。其中英语 20 处、数学 15 处。现有 93 处可用本章登记题，150 处另选同一知识点的练习。
+
+解压后打开 `index.html`，搜索 `V238` 可试做六年级英语按时间排列过去事件的题组。这个知识点的主年级是七年级，页面另列六年级教材的使用依据。每组可做本课基础题和迁移题，再选同科、跨科各一组复习。39 组另设“课标对照题”，可查看共同登记在一条课标下的另一对题。给学生只需发送 `student` 文件夹。
+
+本次新增 22 道题、70 条关联，在已有 35 条课标下补登 91 个题号。离线包去重后共 1,273 道题、39 张图、6 段音频。
 
 **R738 九年级跨科练习**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R738/Knowhow-R738-handoff.zip) · [使用说明](handoff/R738/README.md) · [题量与校验值](handoff/R738/state.json)
 
@@ -223,6 +231,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R739 交接说明](handoff/R739/README.md) · [分册选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R739/Knowhow-R739-handoff.zip) · [课标补登记录](handoff/R739/registrations.json)
 - [R738 交接说明](handoff/R738/README.md) · [九年级跨科练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R738/Knowhow-R738-handoff.zip) · [一至九年级分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R738/Knowhow-R738-grades-1-9.zip)
 - [R737 交接说明](handoff/R737/README.md) · [数学与英语 58 组选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R737/Knowhow-R737-handoff.zip) · [一至九年级分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R737/Knowhow-R737-grades-1-9.zip)
 - [R736 交接说明](handoff/R736/README.md) · [沪教数学六上与八、九年级英语阅读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R736/Knowhow-R736-handoff.zip) · [一至九年级分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R736/Knowhow-R736-grades-1-9.zip)

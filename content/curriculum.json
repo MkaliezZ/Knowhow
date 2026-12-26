@@ -2497,6 +2497,21 @@
             "politics.opportunity-cost.pep-b2-r200-p15-basic",
             "politics.opportunity-cost.pep-b2-r200-p15-transfer"
           ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "必修2 经济与社会",
+          "band": "高中",
+          "grade": 10,
+          "unit": "第二课 我国的社会主义市场经济体制",
+          "chapter": "充分发挥市场在资源配置中的决定性作用 · 印刷第15页 · 辨认市场信号和有限资源的取舍",
+          "location": "印刷第15页（PDF第20页）。正文说明有限投入如何在产品之间分配，页末图示呈现价格与产量的联系。题设另给订单、备选方案和公共管理条件。",
+          "reference": "https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=20",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.opportunity-cost.r739-b2-p15-basic",
+            "politics.opportunity-cost.r739-b2-p15-transfer"
+          ]
         }
       ]
     },
@@ -9348,6 +9363,38 @@
       "feedback": "由 −3x＋8＝−10 得 −3x＝−18，所以 x＝6。代回得 −18＋8＝−10。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "politics.opportunity-cost.r739-b2-p15-basic",
+      "topic": "politics.opportunity-cost",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "某厂一条生产线当天只能做一种产品。纸盒的市场收购价上涨后，工厂选择做纸盒，预计净收益900元。另一可行方案是做纸袋，预计净收益700元。政府未下达生产任务。哪项同时说清了资源为何转向纸盒，以及选择纸盒放弃的最佳可行收益？",
+      "options": [
+        "市场价格引导生产，放弃纸袋方案的700元净收益",
+        "政府直接指定产品，放弃纸袋方案的700元净收益",
+        "市场价格引导生产，放弃纸盒方案的900元净收益"
+      ],
+      "correct": 0,
+      "hint": "先查谁作出具体生产选择，再找没有被选中的可行方案。",
+      "feedback": "收购价变化是市场信号，由工厂自己调整生产。纸盒的900元是所选方案的预期收益，放弃的是纸袋方案的700元。"
+    },
+    {
+      "id": "politics.opportunity-cost.r739-b2-p15-transfer",
+      "topic": "politics.opportunity-cost",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "当地主管部门给定某厂本周用水上限为10吨。三份订单只能整单选一份，甲需8吨、净收益600元，乙需9吨、净收益500元，丙需12吨、净收益800元。工厂依据订单收益选甲。怎样说明各方作用和这次选择的机会成本？",
+      "options": [
+        "政府指定工厂接甲，放弃的收益为500元",
+        "政府限定用水，工厂按订单收益选择，放弃的收益为800元",
+        "政府限定用水，工厂按订单收益选择，放弃的收益为500元"
+      ],
+      "correct": 2,
+      "hint": "一笔订单能否作为机会成本，要先看它在给定限制下能否完成。",
+      "feedback": "上限划定了可行范围，具体订单仍由工厂比较。丙超过上限，不能作为备选。选甲时放弃的是乙的500元净收益。"
     }
   ]
 }

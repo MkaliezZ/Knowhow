@@ -29698,6 +29698,19 @@
             "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.learncheme-r227-streams-basic",
             "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.learncheme-r227-streams-transfer"
           ]
+        },
+        {
+          "name": "科罗拉多大学工程课程（选修拓展）",
+          "volume": "LearnChemE",
+          "grade": 12,
+          "chapter": "Recycle Mass Balances · 新料、外排与回流",
+          "unit": "单程与全流程转化率",
+          "location": "Recycle Mass Balances: Screencasts · 首段物料流程文字题",
+          "reference": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+          "diagnostic_questions": [
+            "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-basic",
+            "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-transfer"
+          ]
         }
       ]
     },
@@ -29787,6 +29800,19 @@
           "diagnostic_questions": [
             "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.learncheme-r227-boundaries-basic",
             "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.learncheme-r227-boundaries-transfer"
+          ]
+        },
+        {
+          "name": "科罗拉多大学工程课程（选修拓展）",
+          "volume": "LearnChemE",
+          "grade": 12,
+          "chapter": "Recycle Mass Balances · 单程与全流程转化率辨析",
+          "unit": "单程与全流程转化率",
+          "location": "Recycle Mass Balances: Screencasts · Important Equations",
+          "reference": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+          "diagnostic_questions": [
+            "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-basic",
+            "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-transfer"
           ]
         }
       ]
@@ -31744,6 +31770,21 @@
             "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.q1",
             "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r114-eia-2018-compare-two-limits-transfer"
           ]
+        },
+        {
+          "name": "美国能源信息署（选修拓展）",
+          "volume": "Batteries perform many different functions on the power grid",
+          "grade": 12,
+          "band": "高中",
+          "unit": "容量、功率与时长",
+          "chapter": "电网储能 · 从网页的功率、能量和时长说明核对两个条件 · 分时负荷与储能选择",
+          "location": "2018-01-08 · Power capacity or rating / Energy capacity 两项及紧接的时长段落",
+          "reference": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+          "reader": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+          "diagnostic_questions": [
+            "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-basic",
+            "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-transfer"
+          ]
         }
       ]
     },
@@ -32933,6 +32974,19 @@
           "diagnostic_questions": [
             "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.q2",
             "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.q4"
+          ]
+        },
+        {
+          "name": "多伦多大学化学研究阅读指南（选修拓展）",
+          "volume": "CHM395: Research Project in Chemistry",
+          "grade": 12,
+          "chapter": "评价来源 · 原始测量和独立验证",
+          "unit": "Evaluating Sources",
+          "location": "Evaluating Information Sources · Who wrote the source? / What data, methods, and conclusions does the source contain?",
+          "reference": "https://guides.library.utoronto.ca/chm395/evaluate-sources",
+          "diagnostic_questions": [
+            "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r739-web-chm395-basic",
+            "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r739-web-chm395-transfer"
           ]
         }
       ]
@@ -199808,6 +199862,134 @@
       "correct": 0,
       "hint": "两种离子按 1∶1 结合，先找较少的一种。",
       "feedback": "只能生成 0.020 mol 水，放热约为 57×0.020＝1.14 kJ。过量氢离子不计入生成量。"
+    },
+    {
+      "id": "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r739-web-chm395-basic",
+      "topic": "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication",
+      "prompt": "一篇化学综述把多篇论文的溶解度换成统一单位后绘图。要判断图中某个点是在什么温度下测得的，哪一步最可靠？",
+      "options": [
+        "用相邻两个数据点的温度平均值代替",
+        "按图注查到对应原论文，核对数据表和测量条件",
+        "沿用同篇综述中另一种物质的测量温度"
+      ],
+      "correct": 1,
+      "hint": "先区分整理数据的作者和实际测量数据的作者。",
+      "feedback": "统一单位方便比较，不能补出未标注的测量温度。要沿引文查找这一数据点所属的实验和条件。",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r739-web-chm395-transfer",
+      "topic": "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication",
+      "prompt": "甲组论文报告，在规定光照下，某材料比对照失色慢。乙组用甲组原始照片换算法复算，丙组另取同规格样品和对照，在相同条件下重新测量，也得到相同趋势。哪份点评准确？",
+      "options": [
+        "乙、丙都独立取得了新样品的测量数据",
+        "丙组的结果证明该材料在任何光照下都更耐久",
+        "乙组复核了分析方法，丙组提供了同条件下的独立测量"
+      ],
+      "correct": 2,
+      "hint": "核对谁取得了新的实验记录，再看改变光照后有没有数据。",
+      "feedback": "复算旧照片可检查分析方法。丙组另取样品重测才增加独立实验数据，两组均未检验不同光照条件。",
+      "transfer": true,
+      "type": "choice",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-basic",
+      "topic": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+      "prompt": "稳态模拟中，每小时有新料 A 35 mol、回流 A 15 mol 混合后进入唯一的反应器，其中 21 mol A 发生转化。按单程、全流程的顺序，两种转化率各是多少？",
+      "options": [
+        "42%、60%",
+        "60%、42%",
+        "42%、42%"
+      ],
+      "correct": 0,
+      "hint": "同一小时内，哪些 A 进入了反应器，哪些 A 刚从系统外进入？",
+      "feedback": "反应器共接收 50 mol A，单程转化率为 21÷50＝42%。全流程只计外来新料，转化率为 21÷35＝60%。",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-transfer",
+      "topic": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+      "prompt": "一套稳态流程只有一个反应器，其进料由新料和回流料组成。A 的新料流量为 48 mol/h，全流程转化率为 75%，反应器单程转化率为 50%。A 只在反应器中转化。回流中 A 的流量是多少？",
+      "options": [
+        "12 mol/h",
+        "24 mol/h",
+        "72 mol/h"
+      ],
+      "correct": 1,
+      "hint": "先算每小时转化了多少 A，再由单程转化率倒推反应器入口总量。",
+      "feedback": "每小时有 48×75%＝36 mol A 转化。反应器入口为 36÷50%＝72 mol/h，扣除新料后回流为 72－48＝24 mol/h。",
+      "transfer": true,
+      "type": "choice",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-basic",
+      "topic": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+      "prompt": "模拟流程中，甲使部分 A 转为 B；乙把甲送来的 A、B 混合物分成纯 B 和纯 A 两股；丙把纯 A 分成两股，一股外排，另一股送回甲的入口。哪段标注准确？",
+      "options": [
+        "甲只把已有的 A 和 B 分开",
+        "丙使 A 发生了第二次化学反应",
+        "乙分离两种物质，丙分流后有一股 A 循环使用"
+      ],
+      "correct": 2,
+      "hint": "检查每个单元前后物质的种类是否改变，再看出口去向。",
+      "feedback": "甲生成新物质 B，乙将原有两种物质分开。丙只把同一种物质分到两条路径，返回入口的一股构成回流。",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-transfer",
+      "topic": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+      "prompt": "某稳态流程的新料与回流均为纯 A，混合后每小时共 16 mol 进入反应器，只发生 A → B，物质的量之比为 1∶1。下游分离器每小时送出全部 10 mol B，其余物料仅含 A，其中 2 mol 外排，剩下的返回入口。标出回流箭头和新料箭头时，每小时分别应填多少 A？",
+      "options": [
+        "回流 4 mol，新料 12 mol",
+        "回流 6 mol，新料 10 mol",
+        "回流 2 mol，新料 14 mol"
+      ],
+      "correct": 0,
+      "hint": "先沿反应和分离路径找剩余 A，再扣掉实际离开系统的部分。",
+      "feedback": "生成 10 mol B 消耗 10 mol A，剩余 6 mol A。外排 2 mol 后回流 4 mol。入口合计 16 mol，所以还需新料 12 mol。",
+      "transfer": true,
+      "type": "choice",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-basic",
+      "topic": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration",
+      "prompt": "两套充满电的电池按各自最大持续功率放电都能维持 4 h。甲的最大持续功率为 2 kW，乙为 3 kW。按该工况，哪项比较正确？",
+      "options": [
+        "两套供电时间相同，可交付电能也相同",
+        "甲能交付 8 kWh，乙能交付 12 kWh",
+        "甲能交付 12 kWh，乙能交付 8 kWh"
+      ],
+      "correct": 1,
+      "hint": "时长相同，比较每小时能输出多少电能。",
+      "feedback": "在恒定功率下，电能等于功率乘时间。甲为 2×4＝8 kWh，乙为 3×4＝12 kWh。",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true
+    },
+    {
+      "id": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-transfer",
+      "topic": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration",
+      "prompt": "电池需先输出 3 kW 持续 1.5 h，再输出 1 kW 持续 2.5 h，中途不充电。三套电池均充满，给出的数据依次为最大持续输出功率和该工况下可交付的总电能。哪套能完成任务？",
+      "options": [
+        "甲，2.5 kW、8 kWh",
+        "乙，3.5 kW、6.5 kWh",
+        "丙，3 kW、7.5 kWh"
+      ],
+      "correct": 2,
+      "hint": "逐段计算用电量并求和，再单独比较最大负荷。",
+      "feedback": "两段共需 3×1.5＋1×2.5＝7 kWh，最高负荷为 3 kW。甲达不到第一段功率，乙的总电能不足。丙两项都满足。",
+      "transfer": true,
+      "type": "choice",
+      "textbook_only": true
     }
   ]
 }

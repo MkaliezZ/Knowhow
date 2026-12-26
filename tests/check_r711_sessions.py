@@ -209,8 +209,13 @@ def old_chapters(topics):
                     exact.add((group, key))
                     if e.get('diagnostic_questions'):
                         assigned[group, key].update(e['diagnostic_questions'])
+    # R739 adds one topic via the Grade 10 unit, not via an exact legacy chapter.
+    extra = ((10, '统编版普通高中思想政治', '必修2 经济与社会', '第二课 我国的社会主义市场经济体制'),
+             'politics.externality-cost-incidence')
+    if (extra[1] not in members.get(extra[0], set()) or extra in exact or extra in assigned):
+        raise ValueError('The additional R739 topic must match the unit only')
     if (len(scopes) != 49 or members.keys() != scopes or len(exact) != 80
-            or Counter(g[0] for g, keys in members.items() for _ in keys) != {10: 28, 11: 34, 12: 21}
+            or Counter(g[0] for g, keys in members.items() for _ in keys) != {10: 29, 11: 34, 12: 21}
             or Counter(map(len, assigned.values())) != {2: 2}):
         raise ValueError('Unexpected politics chapter membership or bound pairs')
     return members, assigned
@@ -255,7 +260,7 @@ def check_old_politics(api, learner, topics, bank):
                 or any(seen[k] != 2 or report['topics'][k] != 'demonstrated' for k in expected)):
             raise ValueError(f'Incomplete original chapter: {scope}')
         total += len(expected)
-    if total != 83 or excluded != 98:
+    if total != 84 or excluded != 98:
         raise ValueError('Incomplete original politics coverage')
     print(f'R711 original politics: {len(members)} chapters, {total} selections, '
           f'{2 * total} answers and resumptions, {excluded} grade exclusions')

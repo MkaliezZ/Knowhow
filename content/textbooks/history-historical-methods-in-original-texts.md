@@ -16,7 +16,7 @@
 | [罗格斯大学历史系（选修写作读物）](https://history.rutgers.edu/academics/undergraduate/writing-historical-essays)：Thesis and Evidence；3. First Draft；Practical Notes | 让脚注可回查，并按反例收窄论点 | 指南把脚注与读者核查证据相连，并说明反证出现时要重新考虑论点。基础题补出处，迁移题根据不一致的工坊记录修订论断。 |
 | [康科迪亚大学历史系（选修写作读物）](https://www.concordia.ca/artsci/history/student-life/undergraduate-advising/writing-guide.html)：Primary and secondary sources；Sample footnote references | 写明所用版本和页码，并校正引用的时间范围 | 资料小节要求直接处理不利于论点的证据；脚注示例给出作者、书名、出版信息和页码。题组分别补足影印本定位，修订把两个月资料误作单月数据的引用与结论。 |
 
-罗格斯指南署名 Matt Matsuda 和 John Gillis；康科迪亚指南由该校历史系网页发布。原网页未明示各自的出版日期，文中示例文献的年份不当作指南版次。
+罗格斯指南正文署名 Matt Matsuda 和 John Gillis，康科迪亚指南由该校历史系发布。罗格斯网页元数据列有发布与修改日期，未给出指南印刷版次。文中示例的卷期和页码只用于演示引注。
 
 课堂仍须另收学生的独立论文、脚注和修订记录，检查同学是否真的找回所引材料、反例是否写入结论。选择题通过不能代替这些写作证据。
 

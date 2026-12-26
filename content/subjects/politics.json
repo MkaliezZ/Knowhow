@@ -91,6 +91,21 @@
             "politics.externality-cost-incidence.q1",
             "politics.externality-cost-incidence.q2"
           ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "必修2 经济与社会",
+          "band": "高中",
+          "grade": 10,
+          "unit": "第二课 我国的社会主义市场经济体制",
+          "chapter": "充分发挥市场在资源配置中的决定性作用 · 印刷第20页 · 从交易之外的得失判断市场调节的局限",
+          "location": "印刷第20页（PDF第25页）。正文讨论经营者追求自身利益时可能损害公共利益，以及单靠市场调节的局限。第23页（PDF第28页）补充监管、环境政策和公共服务。题中经营情境与措施另设。",
+          "reference": "https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=25",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.externality-cost-incidence.r739-b2-p20-basic",
+            "politics.externality-cost-incidence.r739-b2-p20-transfer"
+          ]
         }
       ]
     },
@@ -9343,6 +9358,96 @@
       "unlocks": "politics.lu-wang-heart-principle-and-knowing-acting",
       "strength": "helpful",
       "reason": "根据作者、文体和所在篇次解释原典的论题，避免后人概括替代出处。"
+    },
+    {
+      "prerequisite": "politics.compare-unsold-stock-with-an-unmet-product-need",
+      "unlocks": "politics.compare-output-revenue-cost-and-profit",
+      "strength": "helpful",
+      "reason": "从库存表找出当期生产却尚未售出的产品，按实际销量计算销售收入，再扣除对应成本求利润。"
+    },
+    {
+      "prerequisite": "politics.opportunity-cost",
+      "unlocks": "politics.compare-simulated-risk-liquidity-and-time",
+      "strength": "helpful",
+      "reason": "比较两种模拟方案时，先查用钱当天能否取回资金，再找出选择其中一种时放弃的最佳可行用途。"
+    },
+    {
+      "prerequisite": "math.distinguish-simple-interest-from-maturity-value-with-consistent-time-units",
+      "unlocks": "politics.compare-simulated-risk-liquidity-and-time",
+      "strength": "helpful",
+      "reason": "把两份按单利计息的模拟方案换到同一持有期限，分别算出利息，再核对提前退出能否拿到这笔收益。"
+    },
+    {
+      "prerequisite": "chemistry.beijing-nine-upper-bj-trade",
+      "unlocks": "politics.externality-cost-incidence",
+      "strength": "helpful",
+      "reason": "把企业节省的处理费和排放给下游居民增加的净水费分列，辨认谁获得收益、谁承担额外成本。"
+    },
+    {
+      "prerequisite": "chinese.judge-an-analogy-by-relevant-similarity-and-differences",
+      "unlocks": "politics.french-materialism-human-in-nature",
+      "strength": "helpful",
+      "reason": "读拉美特利的人机类比时，先找身体与机器在哪些方面可比，再判断这些相似处能否证明某项具体生理机制。"
+    },
+    {
+      "prerequisite": "civics.apply-the-same-rule-to-the-same-relevant-circumstances",
+      "unlocks": "politics.hanfei-public-standard-versus-favor",
+      "strength": "helpful",
+      "reason": "用《有度》中绳墨衡量曲直的比喻，说明在条件相同的案例中为何不能因为当事人是熟人就改变评判尺度。"
+    },
+    {
+      "prerequisite": "chinese.compare-values",
+      "unlocks": "politics.locke-descartes-origin-and-certainty",
+      "strength": "helpful",
+      "reason": "并读两篇论说时先标出各自的关键词，分清洛克追问观念从哪里来，笛卡尔追问什么判断经得起怀疑。"
+    },
+    {
+      "prerequisite": "politics.read-ownership-and-cooperation",
+      "unlocks": "politics.match-financing-instrument-and-claim",
+      "strength": "helpful",
+      "reason": "查出资记录和股权登记，区分取得股东权益的出资与只约定还本付息的借款。"
+    },
+    {
+      "prerequisite": "math.bnu-six-upper-term-total",
+      "unlocks": "politics.match-financing-instrument-and-claim",
+      "strength": "helpful",
+      "reason": "按题设把到期一次还本付息的债券兑付额拆成本金与利息，再检查股票凭据是否也承诺这两笔款项。"
+    },
+    {
+      "prerequisite": "history.match-bretton-woods-photo-and-imf-charter-to-claims",
+      "unlocks": "politics.match-international-body-and-mandate",
+      "strength": "helpful",
+      "reason": "查《国际货币基金协定》中的宗旨条款，判断稳定汇兑是否属于该组织的目标，再说明会场照片能证实什么。"
+    },
+    {
+      "prerequisite": "english.money-choose-save-spend-cost-pay-roles",
+      "unlocks": "politics.read-money-functions-in-transactions",
+      "strength": "helpful",
+      "reason": "对照商品作主语的 cost 和买家作主语的 pay，区分价签上标出的金额与买家收货时实际支付的金额。"
+    },
+    {
+      "prerequisite": "politics.classify-household-receipts-by-their-origin",
+      "unlocks": "politics.separate-cashflow-and-accounting-result",
+      "strength": "helpful",
+      "reason": "核算家庭小店的经营净收入时，用当期确认的销售收入扣除相应成本，另记赊销货款实际到账的月份。"
+    },
+    {
+      "prerequisite": "math.signed-cash-flow-vs-balance",
+      "unlocks": "politics.separate-cashflow-and-accounting-result",
+      "strength": "helpful",
+      "reason": "用正负数逐笔登记实际收付款并更新余额，再核对当期已经确认但尚未收款的销售会影响哪张表。"
+    },
+    {
+      "prerequisite": "chinese.revise-an-argument-by-testing-a-fair-objection",
+      "unlocks": "politics.socrates-plato-aristotle-definitions-and-forms",
+      "strength": "helpful",
+      "reason": "把亚里士多德的异议对准具体推理，检查把理念称为范本是否已经解释了个别事物如何具有相应性质。"
+    },
+    {
+      "prerequisite": "history.survey-upper-neo-confucian-li-across-natural-and-social-examples",
+      "unlocks": "politics.zhuxi-inquire-on-affairs-and-extend-knowledge",
+      "strength": "helpful",
+      "reason": "对照二程与朱熹讨论自然和人伦的例子，说明朱熹补传中所说的穷理可以从哪些具体事物入手。"
     }
   ],
   "questions": [
@@ -16556,6 +16661,38 @@
       "correct": 0,
       "hint": "同一思想传统不意味着作者和命题相同。",
       "feedback": "本信直接讨论心与理，不能代替对另一作者知行论述的查证。"
+    },
+    {
+      "id": "politics.externality-cost-incidence.r739-b2-p20-basic",
+      "topic": "politics.externality-cost-incidence",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "一家装卸站把作业改到夜间以节省费用，货主也享受了较低运价。附近居民没有参与交易，却因噪声反复受扰，运价里没有计入这种损失。哪项能解释只看成交价的局限，并提出有针对性的公共措施？",
+      "options": [
+        "居民睡眠受扰是货主的直接费用，公布货主付款记录即可反映该损失",
+        "居民承担了交易外的成本，主管部门可核查夜间噪声并督促采取降噪措施",
+        "运价下降已反映所有人的得失，公共部门只需统计货运量"
+      ],
+      "correct": 1,
+      "hint": "谁受到影响却没有参与报价？什么措施直接涉及这种影响？",
+      "feedback": "站方和货主按自身收支交易，居民的睡眠损失未进入运价。核查噪声并推动降噪能针对这项影响。"
+    },
+    {
+      "id": "politics.externality-cost-incidence.r739-b2-p20-transfer",
+      "topic": "politics.externality-cost-incidence",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "果园只按自家收益决定是否维护防风林。维护还会减轻邻村农田的风害，邻村没有为此付费。若公共部门想让维护决策也考虑这部分效果，哪项分析与措施最匹配？",
+      "options": [
+        "邻村少受风害是果园已经收取的收入，公布果园销售额即可",
+        "邻村没有付费，说明没有获得收益，公共部门只需核对果品价格",
+        "邻村得到未计价的收益，可核实防护范围并组织受益各方协商共担维护费用"
+      ],
+      "correct": 2,
+      "hint": "核对防风效果惠及谁，再看这些收益是否进入果园自己的收入。",
+      "feedback": "邻村减轻风害也获得了好处，但这项收益没有进入果园账目。核实受益范围并促成共担，有助于维护决策考虑更广的得失。"
     }
   ]
 }

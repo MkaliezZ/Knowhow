@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320"
+     role="img" aria-labelledby="title desc">
+  <title id="title">小水车、接水槽和储水盒</title>
+  <desc id="desc">左侧的水车下端浸在水池里。上方的水斗倾斜，斗口对着接水槽的一端。槽的另一端在右方储水盒的上面。</desc>
+  <rect width="600" height="320" fill="#fff"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- The pool and the wheel share the same ground level as the receiving box. -->
+    <path d="M12 302H586" stroke="#64716c" stroke-width="3"/>
+    <path d="M24 253H288V299H24Z" fill="#d5eff5"/>
+    <g fill="none" stroke="#493e31">
+      <circle cx="153" cy="161" r="95" stroke-width="13"/>
+      <circle cx="153" cy="161" r="95" stroke="#e6cc96" stroke-width="7"/>
+      <path stroke-width="8" d="M153 66V256M58 161H248M86 94L220 228M86 228L220 94"/>
+      <path stroke="#e6cc96" stroke-width="3" d="M153 66V256M58 161H248M86 94L220 228M86 228L220 94"/>
+    </g>
+    <g fill="#fae8bc" stroke="#493e31" stroke-width="3.5">
+      <path d="M98 270L145 158H161L208 270H191L153 186L115 270Z"/>
+      <circle cx="153" cy="161" r="17"/>
+      <circle cx="153" cy="161" r="6" fill="#493e31"/>
+    </g>
+
+    <!-- The upper bucket tips over the lip of the channel. -->
+    <g fill="#f9dda0" stroke="#493e31" stroke-width="3.5">
+      <path d="M151 23L202 59L166 83L131 59Z"/>
+      <path d="M54 67L105 63L103 99L68 102Z"/>
+      <path d="M22 132L75 136L65 173L30 171Z"/>
+      <path d="M48 206L99 214L87 248L53 242Z"/>
+      <path d="M127 244H179L172 281H134Z"/>
+      <path d="M204 243L241 211L261 239L233 263Z"/>
+      <path d="M240 187L232 139L271 139L277 171Z"/>
+    </g>
+    <g stroke="#165d78" stroke-width="2.7" fill="#a4dced">
+      <path d="M64 79L96 76L95 88L70 90Z"/>
+      <path d="M33 145L64 147L61 158L35 157Z"/>
+      <path d="M59 221L88 225L84 235L60 231Z"/>
+      <path d="M149 37Q167 57 197 56Q219 55 237 106L226 105Q211 66 193 66L169 70L142 53Z"/>
+    </g>
+
+    <path d="M23 256Q40 248 57 256T91 256T125 256T159 256T193 256T227 256T261 256T289 256
+             V296H23Z" fill="#d5eff5"/>
+    <path d="M23 256Q40 248 57 256T91 256T125 256T159 256T193 256T227 256T261 256T289 256"
+          fill="none" stroke="#165d78" stroke-width="3.5"/>
+    <path d="M22 247V300H289V247" fill="none" stroke="#243b41" stroke-width="5"/>
+    <path d="M41 278H70M84 269H100M207 272H233M247 285H268"
+          fill="none" stroke="#165d78" stroke-width="3"/>
+
+    <g stroke="#493e31" stroke-width="3.5" fill="#f9dda0">
+      <path d="M346 161V300H361V166ZM456 193V300H471V198Z"/>
+      <path d="M214 95L506 188L500 207L208 114Z"/>
+    </g>
+    <path d="M227 98L505 187Q532 196 532 254" stroke="#165d78" stroke-width="11" fill="none"/>
+    <path d="M227 98L505 187Q532 196 532 254" stroke="#a4dced" stroke-width="6" fill="none"/>
+    <path d="M212 91L506 185" stroke="#493e31" stroke-width="3" fill="none"/>
+    <path d="M209 106L502 199" stroke="#493e31" stroke-width="3" fill="none"/>
+
+    <path d="M428 244Q443 235 458 244T488 244T518 244T548 244T579 244V298H428Z"
+          fill="#d5eff5"/>
+    <path d="M428 244Q443 235 458 244T488 244T518 244T548 244T579 244"
+          stroke="#165d78" stroke-width="3.5" fill="none"/>
+    <path d="M425 226V300H580V226M418 226H433M572 226H587"
+          fill="none" stroke="#243b41" stroke-width="5"/>
+
+    <g fill="none" stroke="#314349" stroke-width="2.5">
+      <path d="M92 31H112L140 44M384 87V109L361 138"/>
+    </g>
+    <g fill="#182f36" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif"
+       font-size="26" font-weight="600" text-anchor="middle">
+      <text x="53" y="41">水斗</text>
+      <text x="384" y="74">接水槽</text>
+      <text x="153" y="290">水池</text>
+      <text x="502" y="281">储水盒</text>
+    </g>
+  </g>
+</svg>

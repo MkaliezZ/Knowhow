@@ -9452,6 +9452,18 @@
       "unlocks": "it.senior-publish-an-open-hardware-revision-with-a-traceable-design-package",
       "strength": "helpful",
       "reason": "编辑作品集时区分作者与整理者，可迁移到保留原作者和注明改动。"
+    },
+    {
+      "prerequisite": "math.bnu-seven-upper-powers",
+      "unlocks": "it.senior-bound-time-and-auxiliary-space",
+      "strength": "helpful",
+      "reason": "把输入规模连续翻倍，分别记录操作次数和额外存储量的变化，避免把两列的倍数规律混为一谈。"
+    },
+    {
+      "prerequisite": "math.construct-a-branching-tree-with-stage-dependent-options",
+      "unlocks": "it.senior-trace-binary-tree-visits",
+      "strength": "helpful",
+      "reason": "画出树状图的每个分支，再依规定给节点标出访问顺序，能区分节点在树中的位置和访问的先后。"
     }
   ],
   "questions": [

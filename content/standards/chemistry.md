@@ -1,5 +1,9 @@
 # 化学课程标准、教材和诊断题
 
+## R739 · 高三选修网页练习
+
+[四组新题](../../handoff/R739/pairs.json)共 8 道，分别练习追查原始实验数据、区分单程与全流程转化率、核对回流路径、按分时负荷选择储能设备。[课标题号登记](../../handoff/R739/registrations.json)还补入 1 道已有的储能迁移题。三份网页资料均未标印刷页，四处仍列在分册待配清单中。
+
 ## R685 · 高中化学多版本选练
 
 [逐册对照](../../handoff/R685/README.md)收录必修 5 条、选择性必修 4 条。按[高中课标](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf)印刷第 14–15、18、27–28、47、49 页核对物质分类、钠的性质、原子结构、反应速率、内能、反应热和有机材料。苏教版选择性必修 3 的[目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ea2d167f-30e3-4c4b-9376-aa1c7be5929c.t/zh-CN/1772437767075/transcode/image/6.jpg)标明第一单元自第 2 页起，按[单元首页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ea2d167f-30e3-4c4b-9376-aa1c7be5929c.t/zh-CN/1772437767075/transcode/image/9.jpg)的生活用品任务选练。
@@ -54,7 +58,7 @@
 
 九下化学登记的 101 个知识点已全部配齐本册原页题组。第40–42页的5组练习围绕表9-1和两幅纵轴刻度不同的溶解度曲线，学生可以检查描点、估读未测温度并比较相同温区的增量。第 114 页既有按题给条件换算成分含量的练习，也有对照同月份二氧化硫监测记录、核查变化原因的练习。 [九下化学逐页选练](../textbooks/chemistry-junior-pep-nine-lower.md)
 
-九年级与普通高中现有 581 个知识点、2,062 道诊断题。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
+初高中化学共 1,804 个知识点、5,946 道诊断题。按题号去重，4,503 道直接对应课标条款，另有 1,443 道用于练习与拓展。每项书面要求都列出可独立作答的基础题和迁移题。[按学段查题号](chemistry.json) · [实验及项目现场记录](../practice/chemistry-experiments.md) · [高中五册目录及逐节选练](../textbooks/chemistry-senior-pep.md) · [20 个章末整理题组](../textbooks/chemistry-senior-pep.md#五册章末整理与提升) · [五册实验与附录选练](../textbooks/chemistry-senior-pep.md#实验活动与书末资料)
 
 鲁科版高中化学选必2第2章第三、四节新增 17 组原页选练，覆盖离子极化、配位模型、导电与导热的证据、分子间作用及氢键结构。第 62 页原题继续可选。 [按原页选练](../textbooks/chemistry-senior-luke-selective-two-particle-interactions-evidence.md)
 

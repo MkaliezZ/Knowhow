@@ -57868,6 +57868,19 @@
             "history.historical-paper-footnotes-and-adverse-evidence-revision.r175-rael-p17-place-source-note-basic",
             "history.historical-paper-footnotes-and-adverse-evidence-revision.r175-rael-p17-place-source-note-transfer"
           ]
+        },
+        {
+          "name": "罗格斯大学历史系（选修写作读物）",
+          "volume": "历史论文写作指南",
+          "grade": 12,
+          "unit": "史学入门",
+          "chapter": "论点、证据与不同解释 · 引注定位与反证",
+          "location": "官方网页第1节论点与证据首段、第2节初稿写作要点第1条、第3节实用说明末段的期刊引注示例。未见编号页。",
+          "reference": "https://history.rutgers.edu/academics/undergraduate/writing-historical-essays",
+          "diagnostic_questions": [
+            "history.historical-paper-footnotes-and-adverse-evidence-revision.r739-rutgers-journal-basic",
+            "history.historical-paper-footnotes-and-adverse-evidence-revision.r739-rutgers-order-transfer"
+          ]
         }
       ]
     },
@@ -227367,6 +227380,38 @@
         "只比较两次开幕式的时长"
       ],
       "correct": 0
+    },
+    {
+      "id": "history.historical-paper-footnotes-and-adverse-evidence-revision.r739-rutgers-journal-basic",
+      "topic": "history.historical-paper-footnotes-and-adverse-evidence-revision",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "虚构资料《河港月刊》各期均从第1页编起。周禾《渡运调查》连载于1934年第2卷第3、4期。第3期第16页谈票价，第4期第16页列夜船班次。论文要引用夜船班次，哪条脚注能让同学准确找到原文？",
+      "options": [
+        "周禾《渡运调查》，《河港月刊》1934年第2卷，第16页",
+        "周禾《渡运调查》，《河港月刊》1934年第2卷第4期，第16页",
+        "周禾《渡运调查》，《河港月刊》1934年第2卷第3期，第16页"
+      ],
+      "correct": 1,
+      "hint": "卷号和页码相同时，哪项信息能区分连载的两部分？",
+      "feedback": "两期都有第16页。省略期号会留下两个可能位置，第3期对应票价。指明第4期第16页才能找回夜船班次。",
+      "textbook_only": true
+    },
+    {
+      "id": "history.historical-paper-footnotes-and-adverse-evidence-revision.r739-rutgers-order-transfer",
+      "topic": "history.historical-paper-footnotes-and-adverse-evidence-revision",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "虚构县邮局《第八号通告》第2条要求全县12家代办所从6月1日起延时营业。《首日检查表》仅存第6页，记甲、乙两家已延时，丙仍按旧时刻关门，其余9家情况不详。草稿称“全县首日都已延时”。怎样修订并作注？",
+      "options": [
+        "据通告第2条认定全县均已延时，在注释中列出检查表第6页，视丙的记录为笔误",
+        "据检查表第6页认定全县仅两家延时，另注通告第2条，说明其余十家都未执行",
+        "据通告第2条说明全县的要求，据检查表第6页说明甲乙已执行、丙未执行，其余九家待查"
+      ],
+      "correct": 2,
+      "hint": "通告能证明哪些要求？检查表又能证明哪些实际情况？",
+      "feedback": "通告说明要求，检查表记录三家的执行情况。丙的记录足以推翻“全部执行”。另九家的情况未知，不能断定全县只有两家执行。分别注明两份材料的位置，读者才可回查。",
+      "textbook_only": true
     }
   ]
 }
