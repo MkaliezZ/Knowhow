@@ -1,0 +1,76 @@
+{
+  "topic": "english.use-an-english-screen-rule-to-protect-personal-information",
+  "title": "读英语电脑室规则时区分要保存的作品与应保护的信息",
+  "topic_grade": 5,
+  "source": "沪教版初中英语（五四学制·新教材） · 六年级上册",
+  "grade": 6,
+  "band": "初中",
+  "unit": "Unit 1 School life",
+  "section": "D4 Write · Posting online",
+  "url": "https://jks-ai.bdfz.net/pdf/060066ae-cd3b-d133-02c2-e34685671790#page=32",
+  "sha256": "d4e6aad29654e03a8a53aa020c7fc44c4dd7c960a5a20887ac1e6baf19bb2844",
+  "page": 23,
+  "pdf": 32,
+  "standard": "二级 表16 理解性技能 1",
+  "standard_id": "en-comp-2025",
+  "standard_reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=29",
+  "standard_page": 26,
+  "standard_pdf": 29,
+  "standard_sha256": "a08998470dd3c81bce1d05d3be34d0a5421cd10822c0f8917839bc92d0b1e4c9",
+  "stage_reference": "https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=16",
+  "stage_pages": [
+    13,
+    14
+  ],
+  "standard_scope": "二级表16理解性技能第1项是人教 PEP 五下对照题的登记条目。沪教五四学制六上两题仅作跨年级衔接，按学情选做，未新增正式课标登记。",
+  "basis": "课本第23页要求写校园生活回帖，提醒发帖时保护姓名、学校和家庭信息，并安排在小组内分享。两道题均为原创。保存草稿、另发副本和仅向本组发送是迁移题另给的课堂条件。",
+  "registered": false,
+  "counts_as_target_page": false,
+  "comparison": [
+    "english.use-an-english-screen-rule-to-protect-personal-information.r721-g5b-p5-basic",
+    "english.use-an-english-screen-rule-to-protect-personal-information.r721-g5b-p5-transfer"
+  ],
+  "comparison_source": {
+    "source": "人教版 PEP（三年级起点·新教材） · 五年级下册",
+    "grade": 5,
+    "band": "小学",
+    "url": "https://p.20190723.xyz/file/r2:r2_1789022712885_2t7h85.pdf#page=11",
+    "page": 5,
+    "pdf": 11,
+    "sha256": "8ba74e9172ab8584d4e4eadfdca79d5eb70d161cc763bdc2955119130951d1e6",
+    "basis": "电脑室规则分别要求保存作品和保密个人口令。"
+  },
+  "questions": [
+    {
+      "id": "english.use-an-english-screen-rule-to-protect-personal-information.r744-she54-g6a-p23-basic",
+      "topic": "english.use-an-english-screen-rule-to-protect-personal-information",
+      "type": "choice",
+      "prompt": "校园论坛的发帖要求是 “Say what you do after lunch. Leave out your name and your school’s name.” 下面哪条回帖既写清午饭后的活动，又符合要求？",
+      "options": [
+        "I read after lunch at Lake School.",
+        "I read in the library after lunch.",
+        "I’m Jo. I read after lunch."
+      ],
+      "correct": 1,
+      "transfer": false,
+      "hint": "圈出要介绍的活动，再看 leave out 后面列出了哪两类信息。",
+      "feedback": "第二条说明午饭后在图书馆读书，没有给出姓名或校名。第一条写了校名，第三条写了姓名。"
+    },
+    {
+      "id": "english.use-an-english-screen-rule-to-protect-personal-information.r744-she54-g6a-p23-transfer",
+      "topic": "english.use-an-english-screen-rule-to-protect-personal-information",
+      "type": "choice",
+      "prompt": "虚构草稿写着 “I play chess after school. My dad works at Lake School.” 老师要求 “Save your draft. Share a copy only with your group. Keep family details out of the copy.” 怎样处理才符合全部要求？",
+      "options": [
+        "保存草稿，把两句都复制到小组回帖里。",
+        "保存草稿，只把第一句发到全校论坛。",
+        "保存草稿，只把第一句复制给本组。",
+        "只把第一句复制给本组，不保存草稿。"
+      ],
+      "correct": 2,
+      "transfer": true,
+      "hint": "draft 指草稿，copy 指副本。分别核对要保存什么、发给谁和副本中要删去什么。",
+      "feedback": "第一句介绍自己的活动，第二句透露家人的工作地点。保存草稿，只向本组分享第一句的副本，才同时符合保存、接收范围和信息取舍三项要求。"
+    }
+  ]
+}

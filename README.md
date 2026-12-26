@@ -2,9 +2,9 @@
 
 简体中文 · [English](README.en.md)
 
-> **正式版 R715 · 一至九年级数学与英语**　[最新 Release](https://github.com/MkaliezZ/Knowhow/releases/latest)
+> **正式版 R744 · 一至九年级数学与英语**　[最新 Release](https://github.com/MkaliezZ/Knowhow/releases/latest)
 >
-> [下载完整题包（含离线录音）](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9-offline.zip) · [下载完整题包（在线录音）](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9.zip) · [教师补充包](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-handoff.zip) · [SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R715/SHA256SUMS.txt)
+> 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt)
 
 Knowhow 把中小学知识点、教材页码和诊断题连成一张图。教师可以按年级和册次选题，用基础题检查理解，再用迁移题观察学生能否把方法用到新情境。
 
@@ -19,13 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R743（开发版）
+## 当前进度 · R744（正式版）
 
 九科图谱收录 **27,434 个知识点**、**156,882 道诊断题**和 **57,664 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、492 道诊断题。
 
 五四学制道德与法治一上 16 课、三下 12 课和五下 12 课均可按原页选练。平台目录快照 1779292744 中，一至九年级数学 175 条、三至九年级英语 377 条在用记录均已关联原页题组。另保留 1 条历史英语记录。七年级地理 20 条、地理图册 18 条和生物学 18 条记录均已配题。八年级全部 134 条目录记录均有原页题组。九年级全部 79 条目录记录均有原页题组。数学和英语一至九年级的 9,601 个在库知识点均可查到课标条目或预备级课堂活动、题组和年级适用的关联路径。已登记的九科知识点都有基础题、迁移题、同科关联和跨科路径。
 
-[一至九年级数学与英语分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R743/Knowhow-R743-grades-1-9.zip)共 **24,413 道去重题**，其中主表 23,363 道，分册补充题 1,050 道，按年级和学科分成 18 组。两科 **9,601 个在库知识点**均可在教师版“同页选练”表中查到同年级教材原页及配套的基础题、迁移题。“同页课标”表中，9,519 组的基础题和迁移题登记在同一课标条目下，82 组一、二年级英语配预备级课堂观察任务。“课标查阅”表列出各条考查内容、起始印刷页和原文链接。三至九年级英语配有 23 组课堂活动，六年级另附 20 组原创课堂和跨科任务。下载版录音需联网，也可[生成含录音的离线版](docs/usage.md#grades-1-9)。
+[一至九年级数学与英语分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R744/Knowhow-R744-grades-1-9.zip)共 **24,413 道去重题**，其中主表 23,363 道，分册补充题 1,050 道，按年级和学科分成 18 组。两科 **9,601 个在库知识点**均可在教师版“同页选练”表中查到同年级教材原页及配套的基础题、迁移题。“同页课标”表中，9,519 组的基础题和迁移题登记在同一课标条目下，82 组一、二年级英语配预备级课堂观察任务。“课标查阅”表列出各条考查内容、起始印刷页和原文链接。三至九年级英语配有 23 组课堂活动，六年级另附 20 组原创课堂和跨科任务。下载版录音需联网，也可[生成含录音的离线版](docs/usage.md#grades-1-9)。
+
+**R744 一至九年级师生选练**　[下载离线网页包](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [使用说明](handoff/R744/README.md) · [分年级统计](handoff/R744/grades.csv) · [核对记录](handoff/R744/state.json)
+
+解压后打开 `index.html`。以四年级英语 `E4-0001` 为例，先根据秋景卡的文字描述选英文图注，再点“跨科复习”，为两条校园路线选择合适的记录方式。给学生分发整个 `student` 文件夹，打开其中的 `练习.html`。教师版可查资料原页、课标、教学建议和答案。
+
+网页包收录 **9,601 组本课练习**，每组都有同科、跨科复习，各配基础题与迁移题。全包共 **23,646 道去重题**，另有 98 道原创关联追问。在“数学与英语”中搜索“追问”即可查看。复习题已按年级重选，涉及 1,290 个复习点。其他学科中有 184 个复习点的两道题未在同一课标条目下登记，教师版注明了可供参考的知识点条目。
+
+“英语听力”可按年级选用 **793 道听力题**，对应 785 份录音。[20 道题的文字已修订](handoff/R744/listening.json)。另有 [21 处指定资料](handoff/R743/editions.md)仍缺印刷页依据，单列在“六年级异版选练”。其中 [V241](handoff/R744/privacy.md) 可对照五下和六上的发帖隐私任务。
 
 **R743 数学与英语跨科选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R743/Knowhow-R743-handoff.zip) · [使用说明](handoff/R743/README.md) · [分年级统计](handoff/R743/grades.csv)
 
@@ -33,7 +41,7 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 解压后打开 `index.html`，输入 `N0002`，试着在总本数不变的条件下调整采购清单，再核对总价。输入 `N0008`，用英语词组索引查找“放风筝”所在的页码。给学生分发整个 `student` 文件夹，让他们打开其中的 `练习.html`。各版练习包请分别解压。
 
-[本次分册复核](handoff/R743/editions.md)发现，一至九年级两科仍有 21 处缺少对应版本的印刷页依据。可先用[六年级异版选练](handoff/R741/README.md)，所用版本和出处单独标注。
+[R743 分册复核](handoff/R743/editions.md)发现，一至九年级两科仍有 21 处缺少对应版本的印刷页依据。可先用[六年级异版选练](handoff/R741/README.md)，所用版本和出处单独标注。
 
 **R742 一、二年级数学与英语**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R742/Knowhow-R742-handoff.zip) · [使用说明](handoff/R742/README.md) · [分年级统计](handoff/R742/grades.csv)
 
@@ -269,6 +277,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R744 交接说明](handoff/R744/README.md) · [师生网页选练](handoff/R744/Knowhow-R744-handoff.zip) · [分年级统计](handoff/R744/grades.csv) · [核对记录](handoff/R744/state.json)
 - [R743 交接说明](handoff/R743/README.md) · [数学与英语离线跨科选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R743/Knowhow-R743-handoff.zip) · [分年级统计](handoff/R743/grades.csv)
 - [R742 交接说明](handoff/R742/README.md) · [一、二年级离线练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R742/Knowhow-R742-handoff.zip) · [分年级统计](handoff/R742/grades.csv)
 - [R741 交接说明](handoff/R741/README.md) · [一年级口头练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R741/Knowhow-R741-grade-1-oral.zip) · [六年级跨科练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R741/Knowhow-R741-handoff.zip) · [分年级统计](handoff/R741/grades.csv)

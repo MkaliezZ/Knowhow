@@ -5,6 +5,7 @@ import runpy
 import unittest
 from zipfile import ZipFile
 
+from archive_placements import before_r744_listening
 from export_core_practice import answer, safe
 from grade_nine_routes import CONTENT, read
 
@@ -63,6 +64,7 @@ class Pack(unittest.TestCase):
                         old = history[key][0]
                         self.assertEqual(q, dict(old, prompt=q['prompt'], hint=q['hint']))
                         q = old
+                    q = before_r744_listening(q)
                     seen.add(key)
                     row = tasks[key]
                     self.assertEqual(row[7], safe(q['prompt']), key)

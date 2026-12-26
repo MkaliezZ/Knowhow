@@ -341280,14 +341280,14 @@
       "id": "english.use-a-past-form-or-did-to-talk-about-completed-events.festival-past-yes-basic",
       "topic": "english.use-a-past-form-or-did-to-talk-about-completed-events",
       "type": "choice",
-      "prompt": "听两人谈昨天的活动。最后提问中，哪句是邀请对方核实已经完成的动作？",
+      "prompt": "听两人谈昨天的活动。哪句话和最后一个问题一样，询问对方昨天是否画了卡片？",
       "options": [
         "Did you paint a card?",
         "Do you usually paint cards?",
         "Will you paint a card?"
       ],
       "correct": 0,
-      "hint": "听 Did 后面的动作，留意正在问已经结束的一天。",
+      "hint": "注意问句开头的 Did 和后面的动词原形。",
       "feedback": "Did you paint a card? 问昨天是否画过卡片。did 后配 paint 原形。",
       "transfer": false,
       "audio": "english-pep6-upper-festival-past-yes-basic.wav"
@@ -341296,15 +341296,15 @@
       "id": "english.use-a-past-form-or-did-to-talk-about-completed-events.festival-past-transfer",
       "topic": "english.use-a-past-form-or-did-to-talk-about-completed-events",
       "type": "choice",
-      "prompt": "听节日对话。哪一对问答准确转述 Nina 昨晚做过的事？",
+      "prompt": "听节日对话。哪一对问答准确转述了 Nina 在冬季聚会上做过的事？",
       "options": [
         "Did Nina sang? Yes, she does.",
         "Does Nina make a paper star? Yes, she made.",
         "Did Nina sing with her cousins? Yes, she did."
       ],
       "correct": 2,
-      "hint": "确认哪个动作来自昨晚，检查 did 后的词形。",
-      "feedback": "她昨晚与表亲唱歌。Did 提问用 sing，简答保留 did。",
+      "hint": "先确认 Nina 在聚会上做了什么，再检查 did 后的词形。",
+      "feedback": "Nina 说她在冬季聚会上和表亲一起唱了歌。用 Did 提问时动词用 sing，肯定简答用 Yes, she did.",
       "transfer": true,
       "audio": "english-pep6-upper-festival-past-transfer.wav"
     },
@@ -344574,15 +344574,15 @@
       "id": "english.weather-forecast-versus-weather-report.pep4-upper-forecast-or-observation-transfer",
       "topic": "english.weather-forecast-versus-weather-report",
       "type": "choice",
-      "prompt": "听两处公园的天气。哪条记录写的是今天已观测到的同一地点？",
+      "prompt": "听两处公园的天气。哪条记录写对了同一座公园现在的天气和明天可能的变化？",
       "options": [
         "Rain is falling in West Park now.",
         "The rain in North Park is tomorrow’s forecast for West Park.",
-        "West Park is dry now. Rain is expected there tomorrow."
+        "West Park is dry now. It may rain there tomorrow."
       ],
       "correct": 2,
       "hint": "把公园名与 now、tomorrow 对照。",
-      "feedback": "West Park 现在还干燥，明天才预报下雨。North Park 是另一地点。",
+      "feedback": "West Park 现在干燥，明天可能下雨。现在正在下雨的是 North Park。",
       "transfer": true,
       "audio": "english-pep4-upper-forecast-or-observation-transfer.wav"
     },
@@ -345036,7 +345036,7 @@
       "id": "english.adjective-links-property-to-the-right-noun.pep4-lower-farm-feature-match-basic",
       "topic": "english.adjective-links-property-to-the-right-noun",
       "type": "choice",
-      "prompt": "听菜篮介绍。哪些蔬菜被说成 “small and green”？",
+      "prompt": "听菜篮介绍。哪种蔬菜个头小，颜色是绿色的？",
       "options": [
         "The tomatoes.",
         "The peas.",
@@ -345790,7 +345790,7 @@
       "id": "english.last-sound-final-consonant-match.pep3-upper-x-z-word-endings-basic",
       "topic": "english.last-sound-final-consonant-match",
       "type": "choice",
-      "prompt": "听 box 和 buzz。哪两个字母依次写出两个词末的 /ks/ 和 /z/？",
+      "prompt": "听 box 和 buzz。两个词分别以 /ks/ 和 /z/ 收尾，按顺序选出各词的最后一个字母。",
       "options": [
         "z / x",
         "x / x",
@@ -360121,7 +360121,7 @@
     {
       "id": "english.hear-present-and-plural-s-endings-by-the-last-sound.fltrp54-g6-upper-s-sound-transfer",
       "topic": "english.hear-present-and-plural-s-endings-by-the-last-sound",
-      "prompt": "听六个词。哪组两个动词的末尾都发带声的 z 音？",
+      "prompt": "听六个动词。哪组的两个词都在词干后直接加 /z/ 音，不多读一个音节？",
       "transfer": true,
       "audio": "english-fltrp54-g6-upper-s-sound-transfer.wav",
       "type": "choice",
@@ -360132,7 +360132,7 @@
       ],
       "correct": 0,
       "hint": "可重听录音。先想要核对哪一项词音、人物、地点或安排，再按听到的信息选择。",
-      "feedback": "尾音取决于词干末音。先听是否多一拍，再区分清音与浊音。"
+      "feedback": "plays 和 reads 末尾直接读 /z/。looks 和 stops 的词尾读 /s/。washes 和 teaches 的词尾读 /ɪz/，多一个音节。"
     },
     {
       "id": "english.do-does-question-auxiliary.fltrp54-g6-upper-do-basic",
@@ -465761,7 +465761,7 @@
     {
       "id": "english.hear-shared-vowel-in-air-and-chair.fltrp5-lower-p032-transfer",
       "topic": "english.hear-shared-vowel-in-air-and-chair",
-      "prompt": "听新的三个词。哪两个词的末尾读音相同？",
+      "prompt": "听四个词。哪两个词的韵母相同，能放在同一个押韵组？",
       "type": "choice",
       "options": [
         "bear 和 beer",
@@ -465770,7 +465770,7 @@
       ],
       "correct": 2,
       "hint": "先听整段或整组词，再回听能区分两个选项的一处信息。",
-      "feedback": "听 chair、pair、bear 等词，按实际韵母归组。 本题答案是 bear 和 care",
+      "feedback": "bear 和 care 押韵。beer 和 car 的元音都与 bear 不同。",
       "transfer": true,
       "audio": "english-primary-fltrp5-lower-p032-transfer.wav"
     },

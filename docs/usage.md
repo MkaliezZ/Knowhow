@@ -5,17 +5,25 @@
 <a id="grades-1-9"></a>
 ## 一至九年级数学与英语分年级题包
 
-解压 [R743 分年级题包](../handoff/R743/Knowhow-R743-grades-1-9.zip)，先选 grade-1 到 grade-9，再选数学或英语。按文本导入 CSV。只把 student 目录发给学生。题目表的配图相对该目录存放，录音列指向 GitHub。需要离线使用时，在仓库根目录运行以下命令，输出路径须为新文件。示例使用 Python 3.13，Python 3.9 及更早版本不支持脚本中的严格配对检查。
+解压 [R744 分年级题包](../handoff/R744/Knowhow-R744-grades-1-9.zip)，先选 grade-1 到 grade-9，再选数学或英语。按文本导入 CSV。只把 student 目录发给学生。题目表的配图相对该目录存放，录音列指向 GitHub。需要离线使用时，在仓库根目录运行以下命令，输出路径须为新文件。示例使用 Python 3.13，Python 3.9 及更早版本不支持脚本中的严格配对检查。
 
 ```sh
 python3.13 tests/export_grade_practice.py grades-offline.zip --page-pairs
 ```
 
-需要正式发布版时，可下载 [R715 离线录音版](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9-offline.zip)或[在线录音版](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9.zip)。R743 开发版的分年级题包有 23,363 道主表题和 1,050 道分册补充题，共 24,413 道。下文按批次列出各版练习的使用方法。
+需要正式发布版时，可下载 [R744 离线录音版](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip)或[在线录音版](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)。R743 开发版的分年级题包有 23,363 道主表题和 1,050 道分册补充题，共 24,413 道。下文按批次列出各版练习的使用方法。
 
 在 teacher 目录打开“同页选练”，按知识点、版本和册次查找同年级教材。每行的两个题号都指向同一条原页记录。在 student 的“题目”中用题号找题，在 teacher 的“答案”中查解析。例如，九年级数学“不放回”选用北师大版九上第 177 页，栏目为“两次抽取的结果 · 第177页 · 识别不放回时后续可选结果的变化”。六年级英语用到沪教版五四学制初中六下，按年级归入 grade-6。
 
 打开当前题包中的 `teacher/年级与学段.csv`，在“条目比较”列筛选“分条查阅”。9,601 个知识点中有 235 个需要分别查阅同页题和选练题的课标条目。先按所用题组查“同页用途”或“选练用途”，再打开相应课标原文。六三参考学段用于对照，五四教材按“教材学制说明”选练。英语“级别加号选学”供学有余力的学生选做，附录 4 的加号仅要求理解。课堂用法见[分科示例](../handoff/R715/README.md)。
+
+### 一至九年级数学与英语网页选练（R744）
+
+[离线录音版](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip)和[在线录音版](../handoff/R744/Knowhow-R744-handoff.zip)任选其一，完整解压。教师打开 `index.html`，学生只接收整个 `student` 文件夹，打开其中的 `练习.html`。页顶标明录音版本。外部教材和课标链接均需联网。
+
+按年级、学科和跨科复习学科筛选。教师告诉学生组号，例如 `E6-0493`。先做本课的基础题与迁移题，再做下方的原创追问，判断地图能否按比例量距。搜索“追问”可找出全部 98 组。选择同科或跨科复习时，题目和教学建议随目标知识点切换。打印只保留当前练习，答案、教学提示和可能透露答案的标题均隐藏。
+
+“英语听力”按年级查 793 题，教师另可按题库原题号查询。六年级异版选练 `V241` 的课标链接只在“五下对照”显示。查看[出处和适用范围](../handoff/R744/README.md)。
 
 ### 数学与英语跨科选练（R743）
 
@@ -264,7 +272,7 @@ python3.13 tests/export_grade_practice.py grades-offline.zip --page-pairs
 
 **最新进度与往期选练**
 
-[R743 分年级核对表](../handoff/R743/grades.csv)覆盖一至九年级数学与英语的 9,601 个在库知识点。每个知识点都有同科和跨科直接关联，教师可在“全年级复习题号”按年级、学科或跨科学科查询。
+[R744 分年级核对表](../handoff/R744/grades.csv)覆盖一至九年级数学与英语的 9,601 个在库知识点。每个知识点都有同科和跨科直接关联，教师可在 R744 网页包按年级、学科或跨科学科查询。
 
 归档的 [R742 分年级核对表](../handoff/R742/grades.csv)中，一、二年级数学 437 个、英语 82 个知识点都可直接跨科复习。一至九年级合计 8,363 个可直接跨科复习，另有 1,228 个需先复习同科知识点。一、二年级练习包精选 280 组，含 560 道本页题、476 道复习题，另有数学追问 198 项和英语课堂观察 82 项。
 

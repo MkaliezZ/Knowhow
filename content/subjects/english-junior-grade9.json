@@ -94732,15 +94732,15 @@
     {
       "id": "english.interpret-a-public-saying-in-the-setting-of-a-life.pep9-upper-connect-an-admired-persons-words-to-their-actions-basic",
       "topic": "english.interpret-a-public-saying-in-the-setting-of-a-life",
-      "prompt": "听家庭讨论。发言人为什么理解一句关于耐心的话？",
-      "hint": "把一句话放回说话者做过的事。",
+      "prompt": "听一段转述。哪件事体现了实验室志愿者所说的耐心？",
+      "hint": "先听志愿者怎样解释耐心，再听她遇到模糊标签后做了什么。",
       "feedback": "复查同一份样本体现了对耐心的理解。",
       "transfer": false,
       "type": "choice",
       "options": [
         "The class finished early without checking.",
         "A teacher stopped all study.",
-        "The speaker checked the same sample again instead of guessing."
+        "The volunteer checked the same sample again when a label was unclear."
       ],
       "correct": 2,
       "audio": "english-pep9-upper-connect-an-admired-persons-words-to-their-actions-basic.wav"
@@ -97631,7 +97631,7 @@
     {
       "id": "english.spoken-story-infer-next-event-from-clues-and-causal-chain.yilin9-upper-role-audio-basic",
       "topic": "english.spoken-story-infer-next-event-from-clues-and-causal-chain",
-      "prompt": "听人物经历。根据他发现的问题和约好的尝试，最可能接下来做什么？",
+      "prompt": "听模型试验的故事。根据支撑杆出的问题和小组约好的安排，接下来最可能做什么？",
       "hint": "把失败原因与答应找的替换物联系起来。",
       "feedback": "原杆裂开，伙伴可借更坚固的杆，因此下一步最有线索的是更换并复试。",
       "transfer": false,
@@ -104571,7 +104571,7 @@
       "topic": "english.hear-a-function-word-stressed-to-correct-a-relation",
       "transfer": false,
       "type": "choice",
-      "prompt": "听两句话，第二句更正的是哪一项？",
+      "prompt": "听问句和后面的更正。说话人纠正的是哪一项信息？",
       "options": [
         "Where to place the bag.",
         "The colour of the bag.",
@@ -106487,7 +106487,7 @@
       "type": "choice",
       "prompt": "听讨论。同伴要给新访客转述活动结果，选一句区分已记录内容和讲者建议的英文。",
       "hint": "找已发生的动作与 should 或 suggest 所说的下一步。",
-      "feedback": "已知有十二名社团成员回应；先拿其他小组做检验是建议。",
+      "feedback": "社团收到了十二名学生的反馈。先让其他小组试试缩短讨论时间，是讲者提出的建议。",
       "options": [
         "The club heard from twelve pupils. The speaker suggests testing shorter meetings with other groups first.",
         "All pupils at the school have asked for shorter meetings.",
@@ -130339,7 +130339,7 @@
       "feedback": "停下来识别术语时听后面的说明。复述时要保留实例归属和它怎样支持偏好。 录音：I enjoy watching plays, said Lin. In one scene an actor paused before a reply. That changed how I understood the next line.",
       "type": "choice",
       "options": [
-        "An actor’s pause changed how the next line sounded.",
+        "An actor’s pause changed how Lin understood the next line.",
         "The theatre ticket had a larger number.",
         "The poster was printed on thicker paper."
       ],

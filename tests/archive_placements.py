@@ -115,3 +115,18 @@ def before_r735(key, editions):
     if start < 0 or any(additions.get(i) != book for i, book in enumerate(editions[start:], start)):
         raise ValueError(f'Unexpected placement after R734 for {key}')
     return editions[:start]
+
+
+LISTENING_744 = json.loads((Path(__file__).resolve().parents[1]/'handoff/R744/listening.json').read_bytes())
+
+
+def before_r744_listening(question):
+    """Validate the recorded edit, then recover the exact wording in frozen worksheets."""
+    edit = LISTENING_744.get(question['id'])
+    if not edit:
+        return question
+    if (edit['before'].keys() != edit['after'].keys()
+            or edit['audio'] != 'content/audio/' + question['audio']
+            or any(question[k] != v for k, v in edit['after'].items())):
+        raise ValueError(f"Unexpected listening revision for {question['id']}")
+    return {**question, **edit['before']}

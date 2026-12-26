@@ -330174,7 +330174,7 @@
     {
       "id": "english.count-each-group-versus-total-in-scene-description.pep7-upper-starter-count-animals-in-two-places-transfer",
       "topic": "english.count-each-group-versus-total-in-scene-description",
-      "prompt": "听农场记录。维修后的两处栏舍一共有几只山羊？",
+      "prompt": "听农场记录。两只山羊离开南栏后，南北两处栏舍现在一共有几只山羊？",
       "type": "choice",
       "options": [
         "Six.",
@@ -342131,7 +342131,7 @@
       "topic": "english.prepare-and-hear-an-animal-worker-sequence",
       "transfer": false,
       "type": "choice",
-      "prompt": "主题是搜寻训练。听录音后，选出铃响后、交给队员前发生的事。",
+      "prompt": "听搜寻训练的录音。铃响后、训练员捡起手套前，狗做了什么？",
       "options": [
         "狗找到手套后叫了一声。",
         "训练员先捡起手套，再吹哨。",
@@ -345819,7 +345819,7 @@
       "topic": "english.hear-a-nature-description-and-interrupt-for-clarification",
       "transfer": true,
       "type": "choice",
-      "prompt": "听导览员一句话。哪一条插话能核实尚未说清的测量条件？",
+      "prompt": "听导览员比较两张瀑布照片。哪一句插话能核实尚未说清的拍摄条件？",
       "options": [
         "“不用解释了，这个肯定较高。”",
         "“打扰一下，可以先核对两张照片分别在哪拍的吗？”",
@@ -386655,12 +386655,12 @@
       "transfer": true,
       "type": "choice",
       "options": [
-        "新预告改到星期二 18:15，主题不变",
+        "新预告改到星期二六点一刻，主题不变",
         "节目改成听电影评论，时间仍是星期一",
-        "节目改到星期二 19:15，主题不变"
+        "节目改到星期二七点一刻，主题不变"
       ],
       "correct": 0,
-      "hint": "留意 previously、instead 和 still 附近的信息。",
+      "hint": "先听原定的星期，再留意 instead 和 still 前后的信息。",
       "feedback": "更正的是星期和时刻，从星期一改到星期二六点一刻。节目仍谈纸偶的制作。",
       "audio": "english-fltrp54-g7-upper-radio-transfer.wav"
     },
@@ -394476,7 +394476,7 @@
     {
       "id": "english.recognize-used-to-across-a-spoken-word-boundary.fltrp54-g7-lower-used-to-sound-transfer",
       "topic": "english.recognize-used-to-across-a-spoken-word-boundary",
-      "prompt": "把录音中有关小时候骑车的原问句从下列选项里找出，保留 did 后的词形。",
+      "prompt": "听关于过去上学方式的问句。哪项准确写出了原问句，保留了 did 后的正确词形？",
       "transfer": true,
       "type": "choice",
       "options": [

@@ -2,9 +2,9 @@
 
 [简体中文](README.md) · English
 
-> **Release R715 · Grades 1–9 Math and English** · [Latest release](https://github.com/MkaliezZ/Knowhow/releases/latest)
+> **Release R744 · Grades 1–9 Math and English** · [Latest release](https://github.com/MkaliezZ/Knowhow/releases/latest)
 >
-> [Download worksheets with offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9-offline.zip) · [Download worksheets with online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9.zip) · [Teacher supplement](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-handoff.zip) · [SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R715/SHA256SUMS.txt)
+> Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt)
 
 Knowhow links K–12 topics to textbook references and diagnostic questions. Teachers can choose a grade and volume, check basic understanding, then use transfer questions to see how learners apply an idea in a new setting.
 
@@ -19,13 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R743 (in development)
+## Current status · R744 (release)
 
 The core graph contains **27,434 topics**, **156,882 diagnostic questions** and **57,664 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 492 diagnostic questions.
 
 In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. Catalog snapshot 1779292744 links exercises to textbook pages for all 175 active math records in Grades 1–9 and 377 active English records in Grades 3–9. One historical English record is also retained. All 20 Grade 7 geography records, 18 atlases and 18 biology records now have page-linked exercises. All 134 Grade 8 catalog records have page-linked exercises. All 79 Grade 9 catalog records now have page-linked exercises. The Grades 1–9 index lists standards or preparatory classroom activities, question pairs and grade-appropriate links for all 9,601 registered math and English topics. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path.
 
-The [Grades 1–9 math and English worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R743/Knowhow-R743-grades-1-9.zip) contain **24,413 distinct questions** across 18 grade and subject folders, with 23,363 in the main sheets and 1,050 in textbook supplements. For each of the **9,601 registered topics**, `teacher/同页选练.csv` pairs a basic question with a transfer question based on the same page of a textbook for that grade. `teacher/同页课标.csv` links both questions to the same curriculum entry for 9,519 pairs. The remaining 82 use preparatory classroom observations in Grades 1 and 2 English. `teacher/课标查阅.csv` includes a summary of each entry, the first printed page and a link to the curriculum PDF. Grades 3–9 English include 23 classroom activities. Grade 6 also includes 20 original tasks with cross-subject activities. Recordings require an internet connection in this download. You can also [build an offline copy with audio](docs/usage.md#grades-1-9).
+The [Grades 1–9 math and English worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R744/Knowhow-R744-grades-1-9.zip) contain **24,413 distinct questions** across 18 grade and subject folders, with 23,363 in the main sheets and 1,050 in textbook supplements. For each of the **9,601 registered topics**, `teacher/同页选练.csv` pairs a basic question with a transfer question based on the same page of a textbook for that grade. `teacher/同页课标.csv` links both questions to the same curriculum entry for 9,519 pairs. The remaining 82 use preparatory classroom observations in Grades 1 and 2 English. `teacher/课标查阅.csv` includes a summary of each entry, the first printed page and a link to the curriculum PDF. Grades 3–9 English include 23 classroom activities. Grade 6 also includes 20 original tasks with cross-subject activities. Recordings require an internet connection in this download. You can also [build an offline copy with audio](docs/usage.md#grades-1-9).
+
+**R744 workbook for Grades 1–9** · [Download with offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Guide in Chinese](handoff/R744/README.md) · [Grade counts](handoff/R744/grades.csv) · [Verification data](handoff/R744/state.json)
+
+Extract the ZIP and open `index.html`. Try Grade 4 English group `E4-0001`. Choose an English caption from a description of an autumn scene. Then select “跨科复习” to decide how to document two routes through the school. Share the entire `student` folder with learners. They open `练习.html`. The teacher view includes sources, curriculum references, teaching notes and answers.
+
+Each of the **9,601 lesson groups** has a basic and a transfer question for the lesson, same-subject review and cross-subject review. The workbook contains **23,646 distinct questions** plus 98 original follow-ups. Search for “追问” in the first tab to find them. The grade review changed the question pairs for 1,290 review topics. For 184 topics in other subjects, the teacher view identifies a topic-level curriculum reference because the two questions do not share a registered clause.
+
+The listening tab offers **793 English questions** using 785 recordings. [Twenty items have revised wording](handoff/R744/listening.json). The Grade 6 tab covers [21 entries awaiting printed-page evidence](handoff/R743/editions.md) with separately identified alternatives. [V241](handoff/R744/privacy.md) compares two approaches to protecting personal information in Grades 5 and 6.
 
 **R743 cross-subject math and English practice** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R743/Knowhow-R743-handoff.zip) · [Guide in Chinese](handoff/R743/README.md) · [Grade counts](handoff/R743/grades.csv)
 
@@ -33,7 +41,7 @@ All **9,601 registered math and English topics in Grades 1–9** now link direct
 
 Extract the ZIP into its own folder and open `index.html`. In `N0002`, revise a stationery order while keeping the number of notebooks fixed, then check the cost. In `N0008`, find the right page for “fly a kite” in a phrase index. Share the entire `student` folder with learners and have them open `练习.html`.
 
-The [edition review](handoff/R743/editions.md) identified 21 entries in these two subjects through Grade 9 that lack a verified printed page for the specific edition. The [Grade 6 alternatives](handoff/R741/README.md) identify the editions and sources they use.
+The [R743 edition review](handoff/R743/editions.md) identified 21 entries in these two subjects through Grade 9 that lack a verified printed page for the specific edition. The [Grade 6 alternatives](handoff/R741/README.md) identify the editions and sources they use.
 
 **R742 Grades 1 and 2 math and English** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R742/Knowhow-R742-handoff.zip) · [Guide in Chinese](handoff/R742/README.md) · [Grade counts](handoff/R742/grades.csv)
 
@@ -269,6 +277,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R744 handoff](handoff/R744/README.md) · [Workbook](handoff/R744/Knowhow-R744-handoff.zip) · [Grade counts](handoff/R744/grades.csv) · [Verification data](handoff/R744/state.json)
 - [R743 handoff](handoff/R743/README.md) · [Offline cross-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R743/Knowhow-R743-handoff.zip) · [Grade counts](handoff/R743/grades.csv)
 - [R742 handoff](handoff/R742/README.md) · [Grades 1 and 2 offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R742/Knowhow-R742-handoff.zip) · [Grade counts](handoff/R742/grades.csv)
 - [R741 handoff](handoff/R741/README.md) · [Grade 1 oral practice](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R741/Knowhow-R741-grade-1-oral.zip) · [Grade 6 cross-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R741/Knowhow-R741-handoff.zip) · [Grade counts](handoff/R741/grades.csv)

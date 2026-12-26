@@ -1,0 +1,79 @@
+:root{--ink:#1c3339;--pine:#006657;--muted:#526a6c;--paper:#fffefa;--line:#d5dfdb;--wash:#e4f3ed;--rust:#944923}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f1;color:var(--ink);font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+header,main{max-width:1216px;margin:auto;padding:15px 24px}
+header{padding-bottom:0}
+.mast,.bar,nav,.tabs,.byline{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.bar{justify-content:space-between}
+.mast{border-bottom:1px solid var(--line);margin-bottom:17px;padding-bottom:12px;gap:16px}
+.mast strong{font:700 26px Georgia,serif;letter-spacing:-1px}
+.mast span,.mast small,small,.note,label{font-size:14px;color:var(--muted)}
+.mast small{margin-left:auto}
+button,input,select{font:inherit;color:inherit;background:var(--paper);padding:7px 12px;border:1px solid #a3b9b5;border-radius:7px;max-width:100%}
+label{display:block}
+select,input{display:block;width:100%;margin-top:3px;color:var(--ink);font-size:16px}
+button,select,summary{cursor:pointer}
+button:hover:not(:disabled),summary:hover{color:var(--pine);background:var(--wash)}
+button[aria-pressed=true],button[aria-pressed=true]:hover:not(:disabled){color:white;background:var(--pine);border-color:var(--pine)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #be651a;outline-offset:2px}
+main{display:grid;grid-template-columns:308px minmax(0,1fr);gap:28px;align-items:start;padding-bottom:56px}
+aside{font-size:15px}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0 0 10px}
+.wide{grid-column:1/-1}
+#reset{background:none;border:0;padding:4px 0;color:var(--pine);font-size:14px}
+#list{border-top:1px solid var(--line);margin-top:6px;max-height:55vh;overflow:auto}
+#list button{border:none;border-bottom:1px solid var(--line);display:block;width:100%;background:none;border-radius:0;text-align:left;padding:10px 11px;line-height:1.5}
+#list small{display:block;margin-bottom:3px;font-size:13px;font-variant-numeric:tabular-nums}
+#list button[aria-current=true]{background:#dcefe6;box-shadow:inset 4px 0 var(--pine);color:#064d43;font-weight:650}
+.pages{margin-top:13px}
+article{border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:26px 30px}
+h1,h2,h3,p,ol,ul{margin:0}
+.byline{color:var(--pine);font-weight:650;font-size:14px;letter-spacing:.5px}
+h1{font-size:25px;line-height:1.45;margin:7px 0 16px}
+.tabs{padding-bottom:4px}
+.tabs button{font-size:15px}
+h2{font-size:20px;line-height:1.5;margin:16px 0 4px}
+h3{font-size:15px;color:var(--rust);letter-spacing:1.5px;margin-bottom:9px}
+.exercise,.activity{border-top:1px solid var(--line);margin-top:18px;padding-top:17px;font-size:18px}
+.exercise>p,.exercise li,.activity>p{white-space:pre-line}
+ol{padding-left:1.7em;margin-top:9px}
+li{padding-left:4px;margin-top:6px}
+ol li::marker{color:var(--pine);font-weight:650}
+.line{height:40px;border-bottom:1px solid #9fb3ae}
+details{background:#edf4ef;padding:11px 15px;margin-top:13px;border-radius:8px;font-size:15px}
+summary{font-weight:660;color:var(--pine)}
+details>*+*{margin-top:7px}
+a{color:var(--pine);text-underline-offset:3px}
+details a+a{margin-left:14px}
+.scope{font-size:15px;color:#78421b;background:#fcf1df;padding:10px 14px;margin-top:11px;border-radius:5px}
+.note{margin-top:7px}
+img{display:block;max-width:100%;max-height:330px;object-fit:contain;margin:12px auto}
+audio{width:100%;max-width:440px;display:block;margin:12px 0}
+[hidden]{display:none!important}
+@media(max-width:800px){
+  header,main{padding:12px 14px}
+  header{padding-bottom:0}
+  main{grid-template-columns:minmax(0,1fr);gap:15px}
+  .filters{display:flex;flex-wrap:wrap}
+  .filters label{flex:1 0 100px}
+  .filters label:last-child{flex:1 0 100%}
+  .mast{gap:10px}
+  .mast strong{font-size:22px}
+  .mast span,.mast small{font-size:12px}
+  #list{max-height:135px}
+  article{padding:16px}
+  h1{font-size:22px}
+  header button,.tabs button{font-size:14px;padding:7px}
+  .tools{display:none}
+}
+@page{size:A4;margin:16mm}
+@media print{
+  header,aside,details,button,audio,.note,.tabs,h1,h2,.scope{display:none!important}
+  body,article{background:white;color:#111}
+  main,article{display:block;padding:0;border:none}
+  h1{font-size:15pt}
+  h2{font-size:14pt}
+  h1,h2,h3{break-after:avoid}
+  .exercise,.activity{break-inside:avoid;font-size:14pt}
+}

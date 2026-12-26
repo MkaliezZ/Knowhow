@@ -10,6 +10,7 @@ import tempfile
 from unittest.mock import patch
 from zipfile import ZipFile
 
+from archive_placements import before_r744_listening
 from check_r689_sessions import serve
 from check_r692_sessions import ROOT, read
 from check_r728_sessions import submit
@@ -88,7 +89,7 @@ def records():
     for code, (page, card) in groups.items():
         for ref in card['bank']:
             item, answer = data['questions'][ref], data['solutions'][ref]
-            q = bank[answer['bankId']]
+            q = before_r744_listening(bank[answer['bankId']])
             if (q['topic'] != page['topic'] or bool(q.get('transfer')) != (item['mode'] == '迁移')
                     or item['prompt'] != q['prompt'] or item['options'] != q.get('options', [])
                     or answer['feedback'] != q['feedback']):

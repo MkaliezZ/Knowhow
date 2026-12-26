@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一至九年级数学与英语 · Knowhow <!--mode-->版</title>
+<link rel="stylesheet" href="STUDENT/practice.css">
+</head>
+<body>
+<header>
+  <div class="mast"><strong>Knowhow</strong><span>一至九年级　/　<!--mode-->版</span><small id="edition">R744</small></div>
+  <div class="bar">
+    <nav aria-label="选练类型" id="groups">
+      <button value="core" aria-pressed="true">数学与英语</button><button value="listen">英语听力</button><button value="alt">六年级异版选练</button>
+    </nav>
+    <span class="tools"><button id="print">打印当前练习</button></span>
+  </div>
+</header>
+<main>
+  <aside aria-label="选择知识点">
+    <div class="filters">
+      <label>年级<select id="year"><option value="">全部年级</option></select></label>
+      <label>学科<select id="subject"><option value="">两科</option><option>数学</option><option>英语</option></select></label>
+      <label class="wide" id="peerFilter">跨科复习<select id="peer"><option value="">全部学科</option></select></label>
+      <label class="wide">查找练习<input id="query" type="search" placeholder="组号或知识点" autocomplete="off"></label>
+    </div>
+    <div class="bar"><small id="result" role="status"></small><button id="reset">清除筛选</button></div>
+    <div id="list"></div>
+    <div class="bar pages"><button id="prev">上一页</button><small id="page"></small><button id="next">下一页</button></div>
+  </aside>
+  <article aria-live="polite" id="lesson">
+    <p id="prompt">正在打开练习。如果内容未显示，请先解压整个文件夹，保留目录结构。</p>
+  </article>
+</main>
+<script src="STUDENT/data.js"></script>
+<script src="STUDENT/media.js"></script>
+<!--teacher-->
+<script src="STUDENT/practice.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+{
+  "E3-0001": {
+    "topic": "english.adapt-model-sentence-to-changed-picture",
+    "prompt": "图上有一张长方形红卡、一张正方形蓝卡和一张圆形黄卡。范句是 Please take the red card. 现在要拿走所有长方形卡。哪两张要拿？照范句再为另一张卡说一句。",
+    "answer": "拿红卡和蓝卡。正方形的四个角也是直角，属于长方形。把颜色词换成 blue，说 Please take the blue card."
+  },
+  "E3-0003": {
+    "topic": "english.age-question-versus-count-question",
+    "prompt": "Ben 8 岁，有 3 盒铅笔，每盒 4 支。请依次回答三个问题，带上单位。How old is Ben? How many boxes? How many pencils in all? 如果只知道总支数和盒数，平均每盒几支怎么算？",
+    "answer": "依次是 Eight years old. Three boxes. Twelve pencils. How old 问年龄，How many 后的名词说明数盒还是数支。3 × 4 = 12，平均每盒 12 ÷ 3 = 4 支。"
+  },
+  "E3-0004": {
+    "topic": "english.alphabet-match-upper-and-lower",
+    "prompt": "标牌上的大写 H 由左右两根一样长的竖线和正中间的横线组成。给它配小写卡 h 还是 n？把这个大写字形沿正中的竖线对折，两边能重合吗？",
+    "answer": "配 h，它和 H 是同一个字母。大写 H 左右两竖互相重合，横线的两半也重合。判断对折要看指定的字形。"
+  },
+  "E3-0005": {
+    "topic": "english.alphabetical-first-difference",
+    "prompt": "词卡按字母表顺序排，大小写不影响先后。小架上依次有 Bag 和 box。把 bat 放在哪里？说出它与 Bag 比到第几个字母才分出先后。",
+    "answer": "放在 Bag 和 box 之间。Bag 和 bat 前两个字母相同，第三个字母 g 在 t 前。bat 的第二个字母 a 又在 box 的 o 前。"
+  },
+  "E3-0006": {
+    "topic": "english.animal-body-part-and-action",
+    "prompt": "玩具卡写 A hen has two legs. A rabbit has four legs. A rabbit can hop. 原来有 3 只玩具鸡，把其中一只换成卡片上说会跳的动物。用英语说它有几条腿、会做什么，再算现在共有几条腿。",
+    "answer": "可说 A rabbit has four legs. It can hop. 一只鸡换成一只兔，多了 2 条腿。现在有 2 只鸡和 1 只兔，共 2 + 2 + 4 = 8 条腿。"
+  },
+  "E3-0012": {
+    "topic": "english.ask-repeat-specific-missing-detail",
+    "prompt": "同伴说 My name is Kim. Meet me in Room … 后面没听清。你已经记下名字，只缺房间号。选 name 或 room number 补问 Can you say the ___ again, please?",
+    "answer": "填 room number。已经听清 Kim，缺的是房间号。也可问 Could you repeat the room number, please?"
+  },
+  "E3-0091": {
+    "topic": "english.classroom-item-description-kinds-and-useful-action",
+    "prompt": "工具篮有 pencil、scissors、pencil case 和 toy car。先画一条线，再沿线剪纸，最后把铅笔收好。按使用顺序说出三件用品的英文名，哪样放回玩具箱？",
+    "answer": "依次用 pencil 画线、scissors 剪纸、pencil case 收铅笔。toy car 是玩具，放回玩具箱。"
+  },
+  "E3-0114": {
+    "topic": "english.festival-name-and-activity-english-card",
+    "prompt": "两张节日卡的标题是 Dragon Boat Festival 和 Spring Festival。小林写 I watch the dragon boat race. My dad is in the race. 应贴在哪张卡下？谁在看，谁在参赛？",
+    "answer": "贴在 Dragon Boat Festival 下。赛龙舟是端午节活动。watch 说明小林是观众，in the race 说明爸爸参赛。"
+  },
+  "E3-0121": {
+    "topic": "english.garden-sign-symbol-and-action",
+    "prompt": "花园长 6 米、宽 4 米，一条长边靠墙，不装围栏。对面长边有 1 米宽的门，标牌写着“Keep the gate clear.”，旁边画着行人通过大门的箭头。其余边都要围。门口能装围栏吗？共要几米？",
+    "answer": "门口要留出通道，clear 和箭头都提示不要挡住大门。靠墙的一边不用围，另三边留出门宽后需 4 + 4 + 6 − 1 = 13 米。"
+  },
+  "E3-0122": {
+    "topic": "english.give-simple-preference-reason-with-because",
+    "prompt": "阅读角两本书，一本讲小熊，另一本讲火车。Lily 说 I love bears. 她想挑第一本。请把 I like this book 和 it is about bears 用 because 连成一句，替她说清理由。",
+    "answer": "I like this book because it is about bears. 前半句说喜欢这本书，because 后面说书里有她喜欢的小熊。"
+  },
+  "E3-0123": {
+    "topic": "english.greeting-versus-leave-taking",
+    "prompt": "早上第一次见到新同桌，他说 Nice to meet you. 放学分开时，他说 See you tomorrow. 你手上的两张回应卡是 See you! 和 Nice to meet you, too. 哪张先用？哪张留到放学？",
+    "answer": "早上先用 Nice to meet you, too. 回应初次见面，too 表示我也一样。放学用 See you! 道别。"
+  },
+  "E3-0135": {
+    "topic": "english.match-a-cultural-activity-to-its-stated-clue",
+    "prompt": "文化角有 Go（围棋）、Tai Chi（太极）、Peking Opera（京剧）三张英文名牌。介绍甲写 We move slowly. No board. 乙写 We sing on stage. 丙写 We play with black and white stones. 请按甲乙丙贴名牌。",
+    "answer": "依次是 Tai Chi、Peking Opera、Go。看慢动作、舞台演唱、黑白棋子这三条线索来配对。"
+  },
+  "E3-0148": {
+    "topic": "english.name-card-respect-preferred-form",
+    "prompt": "两位来客各写了一张名片。第一张是 Sam Li，Call me Sam. 第二张是 Sam Wu，Call me Sunny. 你要给第二位送卡，名单上查哪个全名？见面时用 Hello 开头怎么打招呼？",
+    "answer": "查 Sam Wu，问候可说 Hello, Sunny! 两人都叫 Sam，先用全名找对人，再按第二位本人提供的称呼问好。"
+  },
+  "E3-0289": {
+    "topic": "english.recognize-the-ordered-letters-that-build-a-word",
+    "prompt": "小车的英文词卡被折成两段，左边是 tr，右边是 uck。按从左到右的顺序拼出完整单词，再说出表示中间短元音的字母排在第几位。",
+    "answer": "拼成 truck，字母顺序是 t、r、u、c、k。表示短元音的 u 排第三，不能把右半段先读。"
+  },
+  "E3-0293": {
+    "topic": "english.sense-verbs-see-look-hear-listen-for-task",
+    "prompt": "英语观察卡有 look at、see、listen to、hear。先按指令看树，再说看见一只鸟。接着按指令听鸟叫，再说听见了声音。四个空怎样填？___ the tree. I can ___ a bird. ___ the bird. I can ___ it.",
+    "answer": "依次填 Look at、see、Listen to、hear。两条指令请人主动看、听，两个 I can 句报告看见或听见的结果。"
+  },
+  "E3-0297": {
+    "topic": "english.short-vowel-decoding",
+    "prompt": "把 bag 末尾的 g 换成 t，其他字母不变。拼读新词，再从 cat 和 cut 里找一个与它中间元音相同的词。",
+    "answer": "新词是 bat，读 /bæt/。选 cat。改了末辅音，短音 a 仍读 /æ/，cut 中间的音不同。"
+  },
+  "E3-0303": {
+    "topic": "english.thank-apology-response",
+    "prompt": "你送生日卡，朋友说 Thank you! 后来他不小心碰掉你的铅笔，说 Sorry! 你想表示没关系。请把 It’s OK. 和 You’re welcome. 分别用在合适的地方。",
+    "answer": "先说 You’re welcome. 回应感谢，再说 It’s OK. 回应道歉，表示不介意。"
+  },
+  "E3-0308": {
+    "topic": "english.verb-be-agreement",
+    "prompt": "机器人点名，请从 am、is、are 里选词。小乐先说 I ___ here. 她指着一位同伴说 Ben ___ here. 再加上另一人说 Ben and Jo ___ here. 哪个空要随人数变化？",
+    "answer": "依次填 am、is、are。I 用 am，Ben 一个人用 is，第三句说两个人，改用 are。"
+  },
+  "E3-0309": {
+    "topic": "english.whose-object-match-owner-label",
+    "prompt": "玩具桌旁，老师先问 May，Is this your kite? May 说 No. 老师再问 Tom 同样的问题，Tom 说 Yes. 老师转向你问 Whose kite is it? 请用名字回答。",
+    "answer": "It’s Tom’s kite. 或 It’s Tom’s. 第二次回答 Yes 的是 Tom。Whose 问物主，Tom’s 表示汤姆的。"
+  },
+  "E4-0002": {
+    "topic": "english.adjective-links-property-to-the-right-noun",
+    "prompt": "果园的两个筐都装苹果，左筐的苹果小而红，右筐的大而绿。订单写 We need large green apples. 应搬哪一筐？把订单改成要左筐的苹果，只替换两个形容词。",
+    "answer": "搬右筐。large 和 green 都修饰 apples。改要左筐可写 We need small red apples."
+  },
+  "E4-0087": {
+    "topic": "english.chores-rotation-match-who-when",
+    "prompt": "家务表写 Monday — Pat — wash the cups，Tuesday — Jo — wash the cups。Jo 又说 I can help Pat on Monday. 星期一谁负责、谁帮忙？星期二的负责人要改吗？",
+    "answer": "星期一 Pat 负责洗杯子，Jo 帮忙。星期二仍由 Jo 负责。help Pat on Monday 只增加了星期一的帮手。"
+  },
+  "E4-0089": {
+    "topic": "english.clothing-layers-match-weather-and-action-lexicon",
+    "prompt": "衣物卡写 warm coat、raincoat、sun hat。出门提醒是 It is cold and rainy. Wear two layers. 选两件一起穿，哪件穿在外面挡雨？用英语说出两件衣物的名称。",
+    "answer": "选 warm coat 和 raincoat。前者保暖，raincoat 穿在外面挡雨。sun hat 的用途是遮阳。"
+  },
+  "E4-0109": {
+    "topic": "english.facility-choose-by-service-and-opening",
+    "prompt": "周六下午 3 点要借书。公告写 School library — borrow books, 1–2 p.m. / Reading club — read here only, 2–5 p.m. / Town library — borrow books, 2–4 p.m. 应去哪儿？说明另外两处为何不合适。",
+    "answer": "去 Town library。下午 3 点在开放时段内，并且可以借书。School library 已结束开放，Reading club 只能在里面读。"
+  },
+  "E4-0110": {
+    "topic": "english.family-before-after-routine-sequence",
+    "prompt": "家里的约定贴纸写 Wash your hands before dinner. Read after dinner. 只用 wash hands、read 和 dinner 三张卡排顺序。若晚饭刚结束，下一张该翻哪张？",
+    "answer": "顺序是 wash hands → dinner → read。before 表示在吃饭前，after 表示在吃饭后。现在该翻 read。"
+  },
+  "E4-0115": {
+    "topic": "english.follow-food-route-from-source-to-table",
+    "prompt": "苹果汁的三张英文记录被打乱了。甲是 We serve the juice at lunch. 乙是 We get 8 kg of apples from the farm. 丙是 We make 5 kg of juice from the apples. 按先后排好。要记录每 8 千克原料能做出多少成品，哪两个数分别填原料和成品栏？",
+    "answer": "乙、丙、甲。先从农场取苹果，再加工成果汁，最后供应午餐。原料是 8 千克苹果，成品是 5 千克果汁。from the apples 点明加工用的原料。"
+  },
+  "E4-0128": {
+    "topic": "english.indefinite-article-first-sound",
+    "prompt": "两块展签分别写 ___ orange 和 ___ yellow orange，意思是一只橙子和一只黄色的橙子。用 a、an 补好。为什么都说橙子，冠词却不同？",
+    "answer": "填 an orange 和 a yellow orange。看紧跟冠词的词，orange 以元音开头，yellow 开头的 /j/ 是辅音。"
+  },
+  "E4-0222": {
+    "topic": "english.modal-can-ability",
+    "prompt": "角色卡写 Pia can swim. She can’t skate. 活动区今天只开放泳池。请用 can 和 can’t 各说一句，说明她会做和不会做的事，再选今天可参加的活动。",
+    "answer": "Pia can swim. She can’t skate. can 和 can’t 后都用动词原形。她会游泳，泳池也开放，选游泳。"
+  },
+  "E4-0355": {
+    "topic": "english.possessive-before-noun",
+    "prompt": "收拾行李时，Leo 指着蓝帽子说 This is ___ cap. The red one is not ___. 两个空分别用 my 还是 mine？听完能确定红帽子属于 Mia 吗？",
+    "answer": "填 my、mine。cap 前用 my，第二空独立表示我的帽子，用 mine。只知道红帽子不属于 Leo，不能认定是 Mia 的。"
+  },
+  "E4-0381": {
+    "topic": "english.school-time-point-and-duration",
+    "prompt": "两人做书签。英文记录写 Ana starts at 3:10. She rests for 5 minutes from 3:20. Bo starts at 3:25. 两人当天都做到下午 3:35，除这次休息外一直在做。谁先开始？各实际做了几分钟？",
+    "answer": "Ana 先开始。at 3:10 是时刻，for 5 minutes 是休息时长。Ana 先做 10 分钟，休息后又做 10 分钟，共 20 分钟。Bo 从 3:25 做到 3:35，共 10 分钟。"
+  },
+  "E4-0390": {
+    "topic": "english.shopping-find-size-colour-stock",
+    "prompt": "你说 My blue coat is too long. I need a short blue coat, size S. 商品卡有甲 short blue, S, sold out，乙 short red, S, in stock，丙 short blue, S, in stock。哪件现在能买又符合要求？",
+    "answer": "选丙。需要短款、蓝色、S 码，还要有货。甲标明 sold out，乙是红色，只有丙四项都满足。"
+  },
+  "E4-0391": {
+    "topic": "english.silent-e-vowel-pattern",
+    "prompt": "给 cap 加一个不发音的词尾 e，得到哪个词？再读 cake 和 cat，把新词和中间元音相同的那个词放成一组。",
+    "answer": "得到 cape，和 cake 同组。这两个词里结尾 e 不发音，a 读 /eɪ/。cap 和 cat 中的 a 读 /æ/。"
+  },
+  "E4-0408": {
+    "topic": "english.weather-activity-reason-and-update",
+    "prompt": "上午的英语活动卡写 Fly kites in the park. 有了新消息 It’s raining now. The hall is open. 小组约定雨天在大厅画画。请从 draw in the hall、fly kites in the park 里选一项，用 because 说出改动理由。",
+    "answer": "可说 Let’s draw in the hall because it’s raining now. 根据最新的 raining 改到室内，不能沿用早上的户外安排。"
+  },
+  "E4-0411": {
+    "topic": "english.wh-question-purpose",
+    "prompt": "英语表格有年龄、身高和集合地点三栏。三句回答是“I’m ten.”“I’m 1.4 metres tall.”“At the gate.” 用 How old、How tall、Where 分别开头，问出对应的问题。",
+    "answer": "可问 How old are you? How tall are you? Where do we meet? 年龄问 How old，身高问 How tall，metres 是长度单位，地点问 Where。"
+  },
+  "E5-0009": {
+    "topic": "english.assign-an-english-team-role-from-confirmed-abilities",
+    "prompt": "英语展台三点需要一人画图、一人讲解。May 说 I can draw. I’m free at three. Kai 说 I can explain the map at three. Lee 说 I can do both, but I’m free after four. 用两句英语分工，说明为什么这次没选 Lee。",
+    "answer": "可说 May can draw. Kai can explain the map. 两人都在三点有空，也明确说了所需能力。Lee 虽然都会，但四点以后才有空。"
+  },
+  "E5-0099": {
+    "topic": "english.clock-calendar-preposition",
+    "prompt": "两个小组 5 月 1 日一起活动。此后甲组每 2 天一次，乙组每 3 天一次，活动都在上午 9 点开始。下一次同日是哪天？用 in、on、at 和正确日期补通知。Our next meeting is ___ May. We meet ___ May ___ ___ 9 a.m.",
+    "answer": "下一次是 5 月 7 日。甲组在 3、5、7 日活动，乙组在 4、7 日活动。可填 Our next meeting is in May. We meet on May 7 at 9 a.m. 月份前用 in，日期前用 on，时刻前用 at。"
+  },
+  "E5-0109": {
+    "topic": "english.countable-food-quantity",
+    "prompt": "饮水桶里有 1 升水，有足够的空瓶，每瓶能装 250 毫升。用 How much 或 How many 补问句并回答。___ water is there? ___ bottles can we fill? 只数装满的瓶子。",
+    "answer": "How much water is there? One litre. How many bottles can we fill? Four bottles. water 问总量，用 How much。bottles 可以逐个数，用 How many。1 升是 1000 毫升，1000 ÷ 250 = 4。"
+  },
+  "E5-0121": {
+    "topic": "english.environment-sign-action-and-purpose",
+    "prompt": "池边英文牌写 Don’t drop litter. Keep the pond clean. 旁边有垃圾桶。把第一句改成以 Put 开头的正面做法，再用 to 连上保护目标。能由这块牌子断定水池已经干净了吗？",
+    "answer": "可写 Put litter in the bin to keep the pond clean. 前面说怎么做，to 后面说目的。牌子提出要求，没有提供已经变干净的证据。"
+  },
+  "E5-0133": {
+    "topic": "english.future-plan-time-and-confirmed-conditions",
+    "prompt": "出游留言写 We will visit the lake on Saturday. The bus is booked. We don’t know the meeting time yet. 用 will 告诉同伴周六去哪儿，再用一个英语问题核实还没确定的事。",
+    "answer": "可说 We will visit the lake on Saturday. 再问 What time will we meet? 地点和日期已经明确，车也订好了，尚未确定的是集合时间。"
+  },
+  "E5-0151": {
+    "topic": "english.imperative-instructions",
+    "prompt": "给摆卡游戏写两句英语指令。先把 0 放在个位，再把 2 放在十位。可用 put、in the ones place 和 in the tens place。照指令得到哪个两位数？它是 5 的倍数吗？如果两步把 0 和 2 放反，还算两位数吗？",
+    "answer": "Put 0 in the ones place. Put 2 in the tens place. 两句都用动词原形 Put 开头。得到 20，个位是 0，它是 5 的倍数。放反写成 02，只表示 2，不能作两位数。"
+  }
+}

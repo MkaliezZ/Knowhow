@@ -6,6 +6,7 @@ import re
 import unittest
 from zipfile import ZipFile
 
+from archive_placements import before_r744_listening
 from export_core_practice import question_rows, safe
 from export_grade_practice import curriculum_entries
 from grade_nine_routes import CONTENT, read
@@ -200,7 +201,7 @@ class EnglishAlignment(unittest.TestCase):
             for code in sorted(codes):
                 with self.subTest(code=code):
                     original, key = self.tasks[code], self.answers[code]
-                    q = self.bank[key['题号']]
+                    q = before_r744_listening(self.bank[key['题号']])
                     if q['id'] in amended:
                         before, = [v for v in history[q['id']] if v['prompt'] == original['题干']]
                         self.assertNotEqual(before['prompt'], q['prompt'])

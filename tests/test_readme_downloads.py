@@ -21,7 +21,7 @@ class ReadmeDownloads(unittest.TestCase):
         self.assertEqual(len(tags), 1)
         tag = tags.pop()
         files = [f'Knowhow-{tag}-{name}.zip' for name in
-                 ('grades-1-9-offline', 'grades-1-9', 'handoff')]
+                 ('grades-1-9-offline', 'grades-1-9', 'handoff-offline', 'handoff')]
         files.append('SHA256SUMS.txt')
         self.assertCountEqual(notices[0], [RELEASES + 'latest'] +
                               [f'{RELEASES}download/{tag}/{name}' for name in files])

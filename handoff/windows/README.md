@@ -1,6 +1,6 @@
 # Windows Codex 开发交接
 
-> 当前接手请先读 [R648 开发交接](../R648/README.md) 和 [进度清单](../R648/state.json)。下文及本目录 state.json 保留为旧版记录。
+> 当前接手请先读 [R744 开发交接](../R744/README.md)、[进度清单](../R744/state.json)和[接手提示](PROMPT.md)。下文及本目录 state.json 保留为旧版记录。
 
 
 ## 无头 Edge 测试

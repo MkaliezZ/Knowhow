@@ -1,0 +1,362 @@
+{
+  "english.last-sound-final-consonant-match.pep3-upper-x-z-word-endings-basic": {
+    "grade": 3,
+    "before": {
+      "prompt": "听 box 和 buzz。哪两个字母依次写出两个词末的 /ks/ 和 /z/？"
+    },
+    "after": {
+      "prompt": "听 box 和 buzz。两个词分别以 /ks/ 和 /z/ 收尾，按顺序选出各词的最后一个字母。"
+    },
+    "reason": "buzz 的 /z/ 由 zz 表示，选项只列单个字母，明确要求选最后一个字母。",
+    "transcript": "Box. / Buzz.",
+    "audio": "content/audio/english-pep3-upper-x-z-word-endings-basic.wav",
+    "sha256": "4645c38fe5ef138798df12a69b6193dd6ee2d8119fba7196581424bd60a49743",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.adjective-links-property-to-the-right-noun.pep4-lower-farm-feature-match-basic": {
+    "grade": 4,
+    "before": {
+      "prompt": "听菜篮介绍。哪些蔬菜被说成 “small and green”？"
+    },
+    "after": {
+      "prompt": "听菜篮介绍。哪种蔬菜个头小，颜色是绿色的？"
+    },
+    "reason": "原话是 small green peas，去掉并未原样出现的引用。",
+    "transcript": "The small green peas are in this bowl. The red tomatoes are on the tray.",
+    "audio": "content/audio/english-pep4-lower-farm-feature-match-basic.wav",
+    "sha256": "e088e687d65db6a9593c391db9f09583707720c5ee6c8b8861417c85c82d10a2",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.weather-forecast-versus-weather-report.pep4-upper-forecast-or-observation-transfer": {
+    "grade": 4,
+    "before": {
+      "prompt": "听两处公园的天气。哪条记录写的是今天已观测到的同一地点？",
+      "options": [
+        "Rain is falling in West Park now.",
+        "The rain in North Park is tomorrow’s forecast for West Park.",
+        "West Park is dry now. Rain is expected there tomorrow."
+      ],
+      "feedback": "West Park 现在还干燥，明天才预报下雨。North Park 是另一地点。"
+    },
+    "after": {
+      "prompt": "听两处公园的天气。哪条记录写对了同一座公园现在的天气和明天可能的变化？",
+      "options": [
+        "Rain is falling in West Park now.",
+        "The rain in North Park is tomorrow’s forecast for West Park.",
+        "West Park is dry now. It may rain there tomorrow."
+      ],
+      "feedback": "West Park 现在干燥，明天可能下雨。现在正在下雨的是 North Park。"
+    },
+    "reason": "记录要同时区分实况和预报，may 保留可能性。",
+    "transcript": "West Park is dry now. It may rain there tomorrow. / It is raining in North Park now.",
+    "audio": "content/audio/english-pep4-upper-forecast-or-observation-transfer.wav",
+    "sha256": "acaac8f7793ec5ff382f396e7cae8fd838e6f35cdf1bbfbadd0c1a92848bb865",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-shared-vowel-in-air-and-chair.fltrp5-lower-p032-transfer": {
+    "grade": 5,
+    "before": {
+      "prompt": "听新的三个词。哪两个词的末尾读音相同？",
+      "feedback": "听 chair、pair、bear 等词，按实际韵母归组。 本题答案是 bear 和 care"
+    },
+    "after": {
+      "prompt": "听四个词。哪两个词的韵母相同，能放在同一个押韵组？",
+      "feedback": "bear 和 care 押韵。beer 和 car 的元音都与 bear 不同。"
+    },
+    "reason": "录音依次读出 bear、care、beer、car，共四个词。",
+    "transcript": "Bear. Care. Beer. Car.",
+    "audio": "content/audio/english-primary-fltrp5-lower-p032-transfer.wav",
+    "sha256": "5a9250d818c30043118e5b8ea3c282252a205c5ffd4ffa499e5e7d7e8bfe3344",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-present-and-plural-s-endings-by-the-last-sound.fltrp54-g6-upper-s-sound-transfer": {
+    "grade": 6,
+    "before": {
+      "prompt": "听六个词。哪组两个动词的末尾都发带声的 z 音？",
+      "feedback": "尾音取决于词干末音。先听是否多一拍，再区分清音与浊音。"
+    },
+    "after": {
+      "prompt": "听六个动词。哪组的两个词都在词干后直接加 /z/ 音，不多读一个音节？",
+      "feedback": "plays 和 reads 末尾直接读 /z/。looks 和 stops 的词尾读 /s/。washes 和 teaches 的词尾读 /ɪz/，多一个音节。"
+    },
+    "reason": "washes 和 teaches 的末音也是 /z/，需要区分词尾是否多一个音节。",
+    "transcript": "Looks. Stops. Plays. Reads. Washes. Teaches.",
+    "audio": "content/audio/english-fltrp54-g6-upper-s-sound-transfer.wav",
+    "sha256": "a503d5c12334102e2e15c6dda617378e3562f2e8f02d14a711d762cea7a2dbde",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.use-a-past-form-or-did-to-talk-about-completed-events.festival-past-yes-basic": {
+    "grade": 6,
+    "before": {
+      "prompt": "听两人谈昨天的活动。最后提问中，哪句是邀请对方核实已经完成的动作？",
+      "hint": "听 Did 后面的动作，留意正在问已经结束的一天。"
+    },
+    "after": {
+      "prompt": "听两人谈昨天的活动。哪句话和最后一个问题一样，询问对方昨天是否画了卡片？",
+      "hint": "注意问句开头的 Did 和后面的动词原形。"
+    },
+    "reason": "回答者明确否认画了卡片，问题在核实是否发生。",
+    "transcript": "How was the school art day yesterday, Kim? / It was fun. I made a paper flower. / Did you paint a card, too? / No, I didn't. I took some photos.",
+    "audio": "content/audio/english-pep6-upper-festival-past-yes-basic.wav",
+    "sha256": "ef449fbe57765535bdb6bd4224989a1a4188e731a4f34b2f4d78dd655807054b",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.use-a-past-form-or-did-to-talk-about-completed-events.festival-past-transfer": {
+    "grade": 6,
+    "before": {
+      "prompt": "听节日对话。哪一对问答准确转述 Nina 昨晚做过的事？",
+      "hint": "确认哪个动作来自昨晚，检查 did 后的词形。",
+      "feedback": "她昨晚与表亲唱歌。Did 提问用 sing，简答保留 did。"
+    },
+    "after": {
+      "prompt": "听节日对话。哪一对问答准确转述了 Nina 在冬季聚会上做过的事？",
+      "hint": "先确认 Nina 在聚会上做了什么，再检查 did 后的词形。",
+      "feedback": "Nina 说她在冬季聚会上和表亲一起唱了歌。用 Did 提问时动词用 sing，肯定简答用 Yes, she did."
+    },
+    "reason": "录音只说明冬季聚会，未给出昨晚这一时间。",
+    "transcript": "What did you do at the winter party, Nina? / I sang with my cousins. My brother made a paper star. / Did you both take photos? / No, just my brother did.",
+    "audio": "content/audio/english-pep6-upper-festival-past-transfer.wav",
+    "sha256": "c8857cb83baf4d6c55dd1751076698ea413e242a859dd2661c60595361982395",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.count-each-group-versus-total-in-scene-description.pep7-upper-starter-count-animals-in-two-places-transfer": {
+    "grade": 7,
+    "before": {
+      "prompt": "听农场记录。维修后的两处栏舍一共有几只山羊？"
+    },
+    "after": {
+      "prompt": "听农场记录。两只山羊离开南栏后，南北两处栏舍现在一共有几只山羊？"
+    },
+    "reason": "南栏的山羊有两只离开，录音未说栏舍维修。",
+    "transcript": "The north pen has four goats. There were seven in the south pen before lunch. ／ Two moved out. There are five in the south pen now.",
+    "audio": "content/audio/english-pep7-upper-starter-count-animals-in-two-places-transfer.wav",
+    "sha256": "9a1567d594f955921373c6af990f8d6b636348d2ee01b1453f49f2d725cae067",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-a-nature-description-and-interrupt-for-clarification.fltrp7-lower-hear-a-nature-description-and-interrupt-for-clarification-transfer": {
+    "grade": 7,
+    "before": {
+      "prompt": "听导览员一句话。哪一条插话能核实尚未说清的测量条件？"
+    },
+    "after": {
+      "prompt": "听导览员比较两张瀑布照片。哪一句插话能核实尚未说清的拍摄条件？"
+    },
+    "reason": "导览员作了两句说明，未提供测量数据。",
+    "transcript": "Today this waterfall looks higher than the small one in the forest. The two photos were taken on different days, and I'm not sure where the cameras stood.",
+    "audio": "content/audio/english-fltrp7-lower-hear-a-nature-description-and-interrupt-for-clarification-transfer.wav",
+    "sha256": "15e6b2e4f6714eb078e196a7127bf4cf1c1746eb0fc554ff2359d9e5f3e3bbb0",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-an-event-preview-and-apply-a-schedule-correction.fltrp54-g7-upper-radio-transfer": {
+    "grade": 7,
+    "before": {
+      "options": [
+        "新预告改到星期二 18:15，主题不变",
+        "节目改成听电影评论，时间仍是星期一",
+        "节目改到星期二 19:15，主题不变"
+      ],
+      "hint": "留意 previously、instead 和 still 附近的信息。"
+    },
+    "after": {
+      "options": [
+        "新预告改到星期二六点一刻，主题不变",
+        "节目改成听电影评论，时间仍是星期一",
+        "节目改到星期二七点一刻，主题不变"
+      ],
+      "hint": "先听原定的星期，再留意 instead 和 still 前后的信息。"
+    },
+    "reason": "更正只说 six fifteen，未说明上午或下午，也未说 previously。",
+    "transcript": "A quick change to our listings. The puppet-making programme was due on Monday. It will be on Tuesday at six fifteen instead. We're still meeting the same puppet maker.",
+    "audio": "content/audio/english-fltrp54-g7-upper-radio-transfer.wav",
+    "sha256": "671aaeb60e6e098944d465107a816745292670fbe79bbf600544a142a3c21445",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.prepare-and-hear-an-animal-worker-sequence.fltrp7-upper-prepare-and-hear-an-animal-worker-sequence-basic": {
+    "grade": 7,
+    "before": {
+      "prompt": "主题是搜寻训练。听录音后，选出铃响后、交给队员前发生的事。"
+    },
+    "after": {
+      "prompt": "听搜寻训练的录音。铃响后、训练员捡起手套前，狗做了什么？"
+    },
+    "reason": "训练员亲自捡起手套，录音没有把手套交给队员的情节。",
+    "transcript": "At the bell the dog searches the field. When it finds a hidden glove, it barks once. Then a trainer comes over and picks up the glove.",
+    "audio": "content/audio/english-fltrp7-prepare-and-hear-an-animal-worker-sequence-basic.wav",
+    "sha256": "af145baa2a558446fecd0c57cb4bf3d516765c89a77599b9499a1f575467ae6d",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.recognize-used-to-across-a-spoken-word-boundary.fltrp54-g7-lower-used-to-sound-transfer": {
+    "grade": 7,
+    "before": {
+      "prompt": "把录音中有关小时候骑车的原问句从下列选项里找出，保留 did 后的词形。"
+    },
+    "after": {
+      "prompt": "听关于过去上学方式的问句。哪项准确写出了原问句，保留了 did 后的正确词形？"
+    },
+    "reason": "录音问过去是否骑车上学，没有限定小时候。",
+    "transcript": "Did you use to ride a bike to school?",
+    "audio": "content/audio/english-fltrp54-g7-lower-used-to-sound-transfer.wav",
+    "sha256": "b14f4ad6e1f2fe0b7f2b078d5f16dd04013891028dc078bdbcf7f1b4cff390f7",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-a-concern-and-offer-support-with-a-choice.fltrp8-upper-support-basic": {
+    "grade": 8,
+    "before": {
+      "options": [
+        "他认为自己没带书",
+        "他已经答应负责搬椅子",
+        "他不想在嘈杂房间里读给全班听"
+      ],
+      "feedback": "Noah 知道内容，但担心房间太吵，声音可能被听不见。 录音原文：Noah, could you read the guide to the class? Well... I know it, but the room gets so loud. I'm worried they won't hear me clearly."
+    },
+    "after": {
+      "options": [
+        "他认为自己没带书",
+        "他已经答应负责搬椅子",
+        "他担心房间太吵，全班同学听不清他的朗读"
+      ],
+      "feedback": "Noah 知道要读的内容，但担心房间太吵，同学听不清他的声音。 录音原文：Noah, could you read the guide to the class? Well... I know it, but the room gets so loud. I'm worried they won't hear me clearly."
+    },
+    "reason": "说话人担心别人听不清，未说自己不愿意朗读。",
+    "transcript": "Noah, could you read the guide to the class? Well... I know it, but the room gets so loud. I'm worried they won't hear me clearly.",
+    "audio": "content/audio/english-fltrp8-upper-support-basic.wav",
+    "sha256": "717259c206135cbeb07951df9c33a2345b63081746dc899f13f188e92720c409",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.home-chore-handoff-confirm-owner-and-checkpoint.pep8-upper-hear-the-actual-chore-handoff-transfer": {
+    "grade": 8,
+    "before": {
+      "options": [
+        "Check with Ren at six about the hallway only.",
+        "Check with Ren after seven, after Ren moves the box and Sam puts out clean towels.",
+        "Check with Sam before six, before the box is moved."
+      ]
+    },
+    "after": {
+      "options": [
+        "Check with Ren at six about the hallway only.",
+        "Look for Ren's message at seven, after Ren moves the box and Sam puts out clean towels.",
+        "Check with Sam before six, before the box is moved."
+      ]
+    },
+    "reason": "约定在七点发消息，原选项写成七点以后。",
+    "transcript": "Sam, I'll move the box out at six. Could you put clean towels in the guest room after that? ／ Sure, Ren. ／ I'll message you at seven, when both jobs are done.",
+    "audio": "content/audio/english-pep8-upper-hear-the-actual-chore-handoff-transfer.wav",
+    "sha256": "87c6fd2dc7c147e1162b750d7d4577d3ab6002aa25d35457da9198116069bf2f",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.infer-next-programme-topic-from-an-english-rhetorical-introduction.fltrp8-lower-preview-basic": {
+    "grade": 8,
+    "before": {
+      "prompt": "听节目前瞻。主持人开头问谁维护图书车，随后说下一期将采访哪类工作者？",
+      "options": [
+        "设计食堂菜单的人",
+        "维修运动馆座椅的人",
+        "让流动图书馆按时到达的人"
+      ]
+    },
+    "after": {
+      "prompt": "听节目前瞻。主持人开头问谁让流动图书车准时到达。下一期将采访哪类工作者？",
+      "options": [
+        "设计食堂菜单的人",
+        "维修运动馆座椅的人",
+        "研究地图、协调图书车停靠安排的人"
+      ]
+    },
+    "reason": "开场问的是谁让图书车准时到达，没有询问车辆维护。",
+    "transcript": "Who keeps the library van on time? Next week we'll meet the people who study maps and coordinate its stops. We'll hear what they do before the van sets off and what happens when a route changes.",
+    "audio": "content/audio/english-fltrp8-lower-preview-basic.wav",
+    "sha256": "8c227d6fd70950bfc2e885368c17b377edff145861f8e64b1b89ebefd12a94c1",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.compare-art-form-and-production-claims-from-english-descriptions.jijiao9-upper-arts-favourite-listen-basic": {
+    "grade": 9,
+    "before": {
+      "options": [
+        "An actor’s pause changed how the next line sounded.",
+        "The theatre ticket had a larger number.",
+        "The poster was printed on thicker paper."
+      ]
+    },
+    "after": {
+      "options": [
+        "An actor’s pause changed how Lin understood the next line.",
+        "The theatre ticket had a larger number.",
+        "The poster was printed on thicker paper."
+      ]
+    },
+    "reason": "讲者谈的是自己对台词的理解发生变化。",
+    "transcript": "I enjoy watching plays, said Lin. In one scene an actor paused before a reply. That changed how I understood the next line.",
+    "audio": "content/audio/english-jijiao9-upper-arts-favourite-listen-basic.wav",
+    "sha256": "e8d29d3791114806d99b723751d422cc4362a4ce7f71b2a70b4fd058c0224241",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-a-function-word-stressed-to-correct-a-relation.fltrp9-upper-phon6-basic": {
+    "grade": 9,
+    "before": {
+      "prompt": "听两句话，第二句更正的是哪一项？"
+    },
+    "after": {
+      "prompt": "听问句和后面的更正。说话人纠正的是哪一项信息？"
+    },
+    "reason": "录音由问句、简短更正和完整指令三部分组成。",
+    "transcript": "Did you say beside the table? Under the table. Put the bag under, not beside it.",
+    "audio": "content/audio/english-fltrp9-upper-phon6-basic.wav",
+    "sha256": "7d9ade45c2e8c9ba834502a2450d492a6a0fd871ef532be2b328b318b364ae2c",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.interpret-a-public-saying-in-the-setting-of-a-life.pep9-upper-connect-an-admired-persons-words-to-their-actions-basic": {
+    "grade": 9,
+    "before": {
+      "prompt": "听家庭讨论。发言人为什么理解一句关于耐心的话？",
+      "options": [
+        "The class finished early without checking.",
+        "A teacher stopped all study.",
+        "The speaker checked the same sample again instead of guessing."
+      ],
+      "hint": "把一句话放回说话者做过的事。"
+    },
+    "after": {
+      "prompt": "听一段转述。哪件事体现了实验室志愿者所说的耐心？",
+      "options": [
+        "The class finished early without checking.",
+        "A teacher stopped all study.",
+        "The volunteer checked the same sample again when a label was unclear."
+      ],
+      "hint": "先听志愿者怎样解释耐心，再听她遇到模糊标签后做了什么。"
+    },
+    "reason": "回去复查样本的是志愿者，发言人在转述她的行为。",
+    "transcript": "Our lab volunteer said patience means checking one thing carefully. ／ When a label was unclear she returned to the same sample to check it.",
+    "audio": "content/audio/english-pep9-upper-connect-an-admired-persons-words-to-their-actions-basic.wav",
+    "sha256": "964a31b9cabcabfaff9f79ca5c04f3495e4ddca92d67df7803b448f3045553c5",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.keep-a-teenage-talk-claim-within-the-speakers-evidence.shanghai54-g9-upper-teen-hear-transfer": {
+    "grade": 9,
+    "before": {
+      "feedback": "已知有十二名社团成员回应；先拿其他小组做检验是建议。"
+    },
+    "after": {
+      "feedback": "社团收到了十二名学生的反馈。先让其他小组试试缩短讨论时间，是讲者提出的建议。"
+    },
+    "reason": "录音明确说收到十二名学生的反馈，未说明他们全是社团成员。",
+    "transcript": "Our club heard from twelve pupils. A few preferred shorter planning meetings. I suggest we test the timing with other groups before proposing a school-wide change.",
+    "audio": "content/audio/english-shanghai54-g9-upper-teen-hear-transfer.wav",
+    "sha256": "f0b950b29a08edc7488da32fea1a883cd330d96537a267c000b50a467f1a4ff8",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.spoken-story-infer-next-event-from-clues-and-causal-chain.yilin9-upper-role-audio-basic": {
+    "grade": 9,
+    "before": {
+      "prompt": "听人物经历。根据他发现的问题和约好的尝试，最可能接下来做什么？"
+    },
+    "after": {
+      "prompt": "听模型试验的故事。根据支撑杆出的问题和小组约好的安排，接下来最可能做什么？"
+    },
+    "reason": "录音用 her 指代故事人物，题面却写成他。",
+    "transcript": "The model fell because a support rod cracked. Her partner offered a stronger rod and the team signed up for a second test tomorrow.",
+    "audio": "content/audio/english-yilin9-upper-role-audio-basic.wav",
+    "sha256": "ee266cd801a19519e669582c352f610b1169117fa086ac4e999fdcadc3431271",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  }
+}
