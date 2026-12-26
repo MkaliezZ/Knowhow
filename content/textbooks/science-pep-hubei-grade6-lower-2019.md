@@ -8,6 +8,16 @@
 
 **读表：**「主活动」指已找到对应主要环节的基础与迁移题；「部分」指已有子目标或通用方法证据，还缺专用题。`知识点ID.题号后缀` 为完整题号；按原题号可以核查相应题目。实作列写应留存的作品、读数或观察记录，待学生实际完成后核验。
 
+## R761 选练更新
+
+本册登记的 **44 个知识点**均已配同页基础题和迁移题。两项各有两组不同练习，合计 46 组、92 题。
+
+| 单元与原课 | 印刷页／PDF 页 | [选练活动 V195](../../handoff/R761/pages.json) | 基础题与迁移题 |
+| --- | --- | --- | --- |
+| 第一单元 生物与环境 · 第1课 生物的栖息地 | [3／6](https://jks-ai.bdfz.net/pdf/93aeceec-7684-462b-93d0-4dc12fd4c515#page=6) | 按池塘图预先选格并记录位置 | `science.preselect-grid-to-reduce-location-bias.r761-p3-basic`<br>`science.preselect-grid-to-reduce-location-bias.r761-p3-transfer` |
+
+本组用六年级下册的池塘图，复习五年级的取样方法。第 3 页画有蛙、荷叶、水下的鱼和水草。等大方格由题目加设。先按同一规则选格，再记录网格起点、方向、格子大小和所选格号，方便他人复查。结论只适用于这幅图，不能用来估计真实池塘的生物数量。
+
 ## 第一单元 生物与环境
 
 [单元首页（第 2 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=93aeceec-7684-462b-93d0-4dc12fd4c515&catalogType=tchMaterial&subCatalog=dzjc&page=5) · [单元回顾（第 13 页）](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=93aeceec-7684-462b-93d0-4dc12fd4c515&catalogType=tchMaterial&subCatalog=dzjc&page=16)。用第 1–3 课的栖息地、动物适应和生态系统题复习；提交生态瓶记录、蚯蚓实验、动物适应资料和生物多样性保护建议。
@@ -73,7 +83,7 @@
 
 原表登记的 40 个知识点中有 31 个配到本册原页，新增活动星图和地动仪史料两个知识点后，当时共 42 个知识点，其中 33 个能按页选练。当时另有 9 个登记点需要其他证据，例如火星双向通信的时间线、水星和金星的温度与大气记录，以及同一河弯两岸跨时期的照片。教材第 16 页的三张照片按河流上、中、下游比较，第 37 页的表格记录行星直径和日距。
 
-本册现登记 44 个知识点，43 个已配同页基础题和迁移题。[R758 核查表](../../handoff/R758/review.csv)中仅 V195 待配，印刷第 10–11 页以草原和红树林为例介绍生态系统，缺少取样格的位置、大小和复测方法。
+[R758 核查表](../../handoff/R758/review.csv)中待配的 V195 已在第 1 课补入。第 3 课第 10–11 页仍用于读草原和红树林生态系统，教材未在这两页给出取样网格。
 
 ## 实作核验记录
 

@@ -6,6 +6,8 @@ import os
 from pathlib import Path
 import unittest
 
+from r761_placements import before_r761
+
 
 ROOT = Path(__file__).resolve().parents[1]
 PACK = ROOT / 'handoff/R758'
@@ -72,7 +74,7 @@ class R758Sources(unittest.TestCase):
             for code, row in wanted.items():
                 with self.subTest(code=code):
                     topic, = [t for t in topics if t['id'] == row['topic']]
-                    matches = [e for e in topic['editions'] if e.get('reference') == row['reference']]
+                    matches = [e for e in before_r761(code, topic) if e.get('reference') == row['reference']]
                     self.assertTrue(matches)
                     for book in matches:
                         self.assertEqual((book['name'], book['volume']), (row['edition'], row['volume']))

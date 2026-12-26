@@ -1,6 +1,6 @@
 # 普通高中思想政治七册学生用书原页选练
 
-七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。七册共有 147 条配题记录。同册的原课名和页内任务若指向同一组题，只计一次，各册合计 144 组。《政治与法治》第 104 页和《法律与生活》第 99 页共用一组题，跨册按题号去重后为 143 组。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
+七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。七册共有 150 条配题记录。同册的原课名和页内任务若指向同一组题，只计一次，各册合计 147 组。《政治与法治》第 104 页和《法律与生活》第 99 页共用一组题，跨册按题号去重后为 146 组。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
 
 表中“首批活动”保留最初 110 个入口的统计，含《哲学与文化》第 13、18 页两项另以“人教版普通高中思想政治（必修支撑页）”登记的活动。后三列按当前统编版登记统计，末列按册次和知识点去重，同一知识点在不同册次分别计数。
 
@@ -11,13 +11,13 @@ R746 只在七册索引中新增 V097。同期的全国人大常委会公报和�
 | 册次 | 编号课次 | 首批活动 | 配题记录 | 册内去重题组 | 已配题知识点／登记知识点 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [必修1 中国特色社会主义](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c7c07640-970b-4def-814a-0f77eba4a2d9&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 6 | 6 | 6 | 6/6 |
-| [必修2 经济与社会](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 11 | 33 | 31 | 30/36 |
+| [必修2 经济与社会](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 11 | 36 | 34 | 33/36 |
 | [必修3 政治与法治](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=507cf8b4-327e-41ad-9f6d-babb59f5eef1&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 | 26 | 26 | 26/26 |
 | [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 20 | 18 | 18 | 18/18 |
 | [选择性必修1 当代国际政治与经济](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9cee6cbd-4ce9-43a2-b884-895dafd832af&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 | 14 | 14 | 14/14 |
 | [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 20 | 25 | 24 | 24/25 |
 | [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 25 | 25 | 25 | 25/25 |
-| **合计** | **58** | **110** | **147** | **144** | **143/150** |
+| **合计** | **58** | **110** | **150** | **147** | **146/150** |
 
 ## 必修1 中国特色社会主义
 
@@ -32,11 +32,14 @@ R746 只在七册索引中新增 V097。同期的全国人大常委会公报和�
 
 ## 必修2 经济与社会
 
+[同册原页选练](../../handoff/R761/README.md)中，第 8、46、57 页的三组新题使用高一教材，供高三选修《财经与生活》复习。企业案例中的统计范围、家庭成员的收入来源及问卷调查对象来自教材，凭据摘要与问卷金额由题目另给。
+
 [高一《经济与社会》取舍与信用记录选练](politics-senior-economy-records.md)
 
 | 课次或栏目 | 原页 | 练习所用的方法 |
 | --- | --- | --- |
 | 第一课 我国的生产资料所有制 | [第 4 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=9) | 分别核对生产资料归属、分配方式和生产安排 |
+| 第一课 我国的生产资料所有制 | [第 8 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=13) | 区分增加值、利润总额和特定产业的年度营收 |
 | 第一课 我国的生产资料所有制 | [第 9 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=14) | 区分企业的出资构成与企业间的购销关系 |
 | 第二课 我国的社会主义市场经济体制 | [第 15 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=20) | 沿图示分别判断供给和需求变化对价格的压力 |
 | 第二课 我国的社会主义市场经济体制 | [第 15 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/20.jpg) | 按有限投入辨认做出选择时放弃的最佳可行方案 |
@@ -57,6 +60,7 @@ R746 只在七册索引中新增 V097。同期的全国人大常委会公报和�
 | 第三课 我国的经济发展 | [第 41 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/46.jpg) | 按同一产品跟踪乡村三类产业衔接 |
 | 第四课 我国的个人收入分配与社会保障 | [第 44 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/49.jpg) | 先识别收款方再分类分配记录 |
 | 第四课 我国的个人收入分配与社会保障 | [第 46 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/51.jpg) | 按收入来源区分劳动、经营、财产和转移 |
+| 第四课 我国的个人收入分配与社会保障 | [第 46 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=51) | 根据小吕家的股票分红和国债收益区分凭据 |
 | 第四课 我国的个人收入分配与社会保障 | [第 48 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=53) | 依照收入来源区分劳动报酬与社会转移支付 |
 | 第四课 我国的个人收入分配与社会保障 | [第 49 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/54.jpg) | 用付款来由识别志愿公益安排 |
 | 第四课 我国的个人收入分配与社会保障 | [第 51 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/56.jpg) | 用筹资和用途辨别同一风险下的两类保障 |
@@ -65,6 +69,7 @@ R746 只在七册索引中新增 V097。同期的全国人大常委会公报和�
 | 第四课 我国的个人收入分配与社会保障 | [第 53 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/58.jpg) | 在时间轴上区分覆盖扩大与制度整合 |
 | 第四课 我国的个人收入分配与社会保障 | [第 54 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/59.jpg) | 用连续期间的资金来源与支出承诺检验保障的可持续性 |
 | 综合探究 践行社会责任 促进社会进步 | [第 57 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=62) | 从制造业职工的操作和技术改进记录辨认劳动贡献 |
+| 综合探究 践行社会责任 促进社会进步 | [第 57 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=62) | 把同一月份的食品支出与同一调查对象的消费总支出配对 |
 
 ## 必修3 政治与法治
 

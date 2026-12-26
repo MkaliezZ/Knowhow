@@ -10,6 +10,8 @@ import unittest
 from urllib.parse import urlparse
 from zipfile import ZipFile
 
+from r761_placements import additions as r761_additions
+
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R747'
 BUILD = runpy.run_path(str(HERE / 'build.py'))
@@ -117,6 +119,14 @@ class ScienceReview(unittest.TestCase):
         self.assertCountEqual([(q, c['section']) for c in self.standards for q in c['questions']
                                if '.r760-' in q], new.items())
         for qid in new:
+            del current[qid]
+
+        # Each R761 pair was added to one existing clause.
+        later = {q: row['section'] for row in r761_additions().values()
+                 if row['subject'] == '科学' for q in row['questions']}
+        self.assertCountEqual([(q, c['section']) for c in self.standards for q in c['questions']
+                               if '.r761-' in q], later.items())
+        for qid in later:
             del current[qid]
 
         # Two *existing* questions gained a second clause. Retain the R747 count.

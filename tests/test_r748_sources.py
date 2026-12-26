@@ -5,6 +5,7 @@ from pathlib import Path
 import unittest
 
 from page_reference import has_page
+from r761_placements import before_r761
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,7 +63,7 @@ class SourceReviews(unittest.TestCase):
             for key in ('subject', 'edition', 'volume', 'kind'):
                 self.assertEqual(row[key], original[key])
         topic = topics[row['topic']]
-        books = [e for e in topic['editions']
+        books = [e for e in before_r761(code, topic)
                  if (e['name'], e['volume']) == (original['edition'], original['volume'])]
         self.assertTrue(books, code)
         anchored = [e for e in books if e.get('diagnostic_questions') and has_page(e)]

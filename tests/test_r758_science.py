@@ -8,6 +8,7 @@ import unittest
 from urllib.parse import parse_qs, urlsplit
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r761
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -80,7 +81,7 @@ class ScienceR758(unittest.TestCase):
                 index, contents, unit, lesson, *_ = LESSONS[code]
                 self.assertEqual((row['index'], row['contents_pdf'], book['unit'], book['chapter']),
                                  (index, contents, unit, lesson))
-                matches = [(i, e) for i, e in enumerate(topic['editions'])
+                matches = [(i, e) for i, e in enumerate(before_r761(code, topic))
                            if (e['name'], e['volume']) == (book['name'], book['volume'])]
                 self.assertEqual(matches, [(index, book)])
                 self.assertNotIn('diagnostic_questions', book)

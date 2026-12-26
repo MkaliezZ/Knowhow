@@ -185,7 +185,28 @@ class Workbook(unittest.TestCase):
         table = rows(self.files['standards.csv'])
         self.assertEqual(len(table), 929)
         science = {r['课标条目']: r['题目编号'].split('|') for r in table if r['课标编号'] == 'moe-science-2025'}
-        self.assertEqual(science, {c['section']: c['questions'] for c in self.standards['moe-science-2025']})
+        live = {c['section']: c for c in self.standards['moe-science-2025']}
+        self.assertEqual(science.keys(), live.keys())
+        # Reconcile the entire catalog, including the new mappings absent in R760.
+        added = {}
+        for page in json.loads((HERE.parent / 'R761/pages.json').read_bytes()):
+            if page['subject'] != '科学':
+                continue
+            self.assertEqual(page['standard'], 'moe-science-2025')
+            section, key = page['section'], page['topic']
+            self.assertIn(key, live[section]['topics'])
+            self.assertEqual(page['questions'], [f"{key}.r761-p{page['printed']}-{mode}"
+                                                 for mode in ('basic', 'transfer')])
+            for transfer, qid in enumerate(page['questions']):
+                self.assertNotIn(qid, added)
+                q = self.bank[qid]
+                self.assertEqual((q['topic'], bool(q.get('transfer'))), (key, bool(transfer)))
+                added[qid] = section
+        self.assertCountEqual(added, (q for q in self.bank if '.r761-' in q and q.startswith('science.')))
+        self.assertCountEqual(added.items(), ((q, s) for s, c in live.items()
+                                              for q in c['questions'] if q in added))
+        self.assertEqual(science, {s: [q for q in c['questions'] if q not in added]
+                                   for s, c in live.items()})
 
 
 if __name__ == '__main__':

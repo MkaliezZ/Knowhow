@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>先选格，再观察 · 六年级科学 V195</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:53rem;padding:1rem;color:#14383d;background:#f5f8f5;font:1rem/1.6 system-ui,sans-serif}
+main{border-top:4px solid #14705b;margin-top:1rem}h1{margin:.55rem 0;font-size:1.65rem}h2{font-size:1.16rem}
+a{color:#065947}p{margin:.6rem 0}nav,.actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:space-between}
+button{cursor:pointer;color:#133d39;background:white;min-height:44px;font:inherit;border:1px solid #83a59c;border-radius:.4rem;padding:.4rem .65rem}
+button:disabled{opacity:.52;cursor:default}button:focus-visible{outline:3px solid #c06900;outline-offset:2px}
+#cells,.bands{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;text-align:center}
+.bands b{grid-column:span 2;padding:.2rem 0;background:#dceee8}.bands{margin:1rem 0 .3rem}
+#cells button{height:4rem;padding:0;line-height:1.35;font-variant-numeric:tabular-nums}
+#cells [aria-pressed=true],#reveal{background:#11594f;color:white}
+#cells span{display:block;font-size:1.15em;font-weight:700}
+#cells .rich{box-shadow:inset 0 0 0 3px #c57016}
+#plan,#result{background:white;padding:.65rem;border-left:4px solid #14705b;overflow-wrap:anywhere}
+aside{font-size:.92rem}output{display:block}#result[hidden]{display:none}
+@media print{@page{size:A4;margin:14mm}body{font-size:11pt;background:white;padding:0}nav,.actions{display:none}
+ #cells button{border:1px solid #555;color:black;background:white}#cells [aria-pressed=true]{border:3px solid #111}
+ #cells .rich{outline:1px dashed black;outline-offset:-5px}main{border-top:none}#plan,#result{border:1px solid #555}}
+</style>
+<nav><a href="index.html#V195">← 教师页</a><span>Knowhow R761　·　六年级科学　·　V195</span></nav>
+<main>
+<h1>先选格，再观察</h1>
+<p>池塘图里的植物分布均匀吗？试着让另一组只看你的记录，就能找到相同的位置。</p>
+<p>从左上角开始，向右编号 1–6，向下编号 A–D。把图分成大小相同的 24 格，先在左、中、右各选两格，再揭开每格的植物标记数。可以手选，也可以套用示例方案。</p>
+<div class="actions">
+<button id="preset">示例方案</button><button id="reveal" disabled>揭开记录</button>
+<button id="reset">重新选择</button><button id="print">打印当前页</button>
+</div>
+<div class="bands"><b>左区</b><b>中区</b><b>右区</b></div>
+<div id="cells" role="group" aria-label="池塘取样格"></div>
+<p id="plan" aria-live="polite"></p>
+<output id="result" hidden></output>
+<noscript>请启用浏览器的 JavaScript 后在本机使用本活动。</noscript>
+<aside>
+<h2>记录能说明什么</h2>
+<p>每个标记只记入一格。比较所选六格、全图和标记最多的六格时，都换算成每格平均数。记录格号能让别人复查，选中的六格仍可能与全图不同。</p>
+<p>原图出处为人教/鄂教版科学六年级下册<a href="https://jks-ai.bdfz.net/pdf/93aeceec-7684-462b-93d0-4dc12fd4c515#page=6">第 3 页池塘图</a>。本活动的网格、标记数量和分区方法由课堂另设，不能据此估计真实池塘的植物总量。</p>
+</aside></main>
+<script>
+'use strict';
+const counts = [0,0,0,0,5,6, 2,1,0,0,7,8, 4,0,1,0,2,4, 3,1,2,1,3,2];
+const richest = counts.map((_,i)=>i).sort((a,b)=>counts[b]-counts[a] || a-b).slice(0,6);
+const byId = id=>document.getElementById(id);
+const code = i=>'ABCD'[Math.floor(i/6)] + (1+i%6);
+const zone = i=>Math.floor(i%6/2);
+const selected = new Set();
+const inZone = z=>[...selected].filter(i=>zone(i)===z).length;
+let shown = false;
+const buttons = counts.map((_,i)=>{
+  const b = document.createElement('button');
+  b.onclick=()=>{
+    if(shown)return;
+    if(selected.has(i))selected.delete(i);
+    else if(inZone(zone(i))<2)selected.add(i);
+    update();
+  };
+  byId('cells').appendChild(b);
+  return b;
+});
+function update(){
+  const ready = selected.size===6;
+  buttons.forEach((b,i)=>{
+    const chosen=selected.has(i);
+    b.textContent=(chosen?'✓':'')+code(i);
+    b.setAttribute('aria-pressed',String(chosen));
+    b.disabled=!shown && !chosen && inZone(zone(i))===2;
+    b.setAttribute('aria-disabled',String(shown || b.disabled));
+    b.classList.toggle('rich',shown && richest.includes(i));
+    if(shown){
+      const n=document.createElement('span');
+      n.textContent=counts[i];
+      b.appendChild(n);
+    }
+  });
+  const list=[...selected].sort((a,b)=>a-b);
+  byId('plan').textContent='左、中、右已选 '+[0,1,2].map(inZone).join('、')+' 格。'+
+     (list.length?'格号 '+list.map(code).join('、')+'。':'')+
+     (shown?'已锁定。':ready?'可揭开记录。':'再点已选格可取消。');
+  byId('preset').disabled=shown;
+  byId('reveal').disabled=!ready || shown;
+  byId('result').hidden=!shown;
+  const mean=ids=>(ids.reduce((s,i)=>s+counts[i],0)/ids.length).toFixed(2);
+  byId('result').textContent=shown?'每格平均标记数（保留两位小数）　所选六格 '+mean(list)+
+    '，全图 '+mean([...counts.keys()])+'，事后挑最多的六格 '+mean(richest)+
+    '。带勾的是预选格，橙框是事后选出的六格。只挑最密的地方会把全图的平均数估高。':'';
+}
+byId('preset').onclick=()=>{selected.clear();[0,2,4,19,21,23].forEach(i=>selected.add(i));update()};
+byId('reveal').onclick=()=>{if(selected.size===6){shown=true;update()}};
+byId('reset').onclick=()=>{shown=false;selected.clear();update()};
+byId('print').onclick=()=>window.print();
+update();
+</script>
+</html>

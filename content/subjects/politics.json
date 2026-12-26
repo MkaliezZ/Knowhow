@@ -4082,6 +4082,21 @@
             "politics.compare-household-budget-shares.reader-hk-expense-5-basic",
             "politics.compare-household-budget-shares.course-o1-2-1-transfer"
           ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "必修2 经济与社会",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第二单元 经济发展与社会进步",
+          "chapter": "综合探究 践行社会责任 促进社会进步 · 印刷第57页 · 在家庭和个人两种问卷中选对总支出",
+          "location": "印刷第57页（PDF第62页）。页上方建议开展家庭消费和个人消费问卷调查，并比较消费行为。采用原页的两种调查对象。问卷栏目和金额为课堂设例，按高三选修模块要求复习。",
+          "reference": "https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=62",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.compare-household-budget-shares.r761-p57-basic",
+            "politics.compare-household-budget-shares.r761-p57-transfer"
+          ]
         }
       ]
     },
@@ -4283,6 +4298,21 @@
             "politics.match-financing-instrument-and-claim.course-o1-3-1-basic",
             "politics.match-financing-instrument-and-claim.course-o1-3-1-transfer"
           ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "必修2 经济与社会",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第二单元 经济发展与社会进步",
+          "chapter": "第四课 我国的个人收入分配 · 印刷第46页 · 从小吕家的股票分红和国债收益区分权利依据",
+          "location": "印刷第46页（PDF第51页）。上方家庭案例分列小吕妈妈的工资、所持公司股票的分红，以及银行存款和国债的收益。原页列举收入来源。迁移题另列持股和约定偿付的凭据摘要，不据收益金额推断权利。",
+          "reference": "https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=51",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.match-financing-instrument-and-claim.r761-p46-basic",
+            "politics.match-financing-instrument-and-claim.r761-p46-transfer"
+          ]
         }
       ]
     },
@@ -4441,6 +4471,21 @@
           "diagnostic_questions": [
             "politics.compare-output-revenue-cost-and-profit.course-o1-4-1-basic",
             "politics.compare-output-revenue-cost-and-profit.course-o1-4-1-transfer"
+          ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "必修2 经济与社会",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第一单元 生产资料所有制与经济体制",
+          "chapter": "第一课 坚持“两个毫不动摇” · 印刷第8页 · 辨别企业增加值、利润与分行业营收的统计范围",
+          "location": "印刷第8页（PDF第13页）。上方材料将“十四五”期间中央企业的增加值和利润总额分别列出，另列2025年中央企业战略性新兴产业营收。三项数据的指标、对象和期间不完全相同。收入减成本的简化算法由题目限定，不能用三项实数倒算成本。",
+          "reference": "https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=13",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.compare-output-revenue-cost-and-profit.r761-p8-basic",
+            "politics.compare-output-revenue-cost-and-profit.r761-p8-transfer"
           ]
         }
       ]
@@ -17522,6 +17567,102 @@
       "correct": 1,
       "hint": "把估价单和最后双方交出的物品分开看。",
       "feedback": "估价时用元作共同的计价单位。实际交付的是画册和毛笔，货币没有在这笔交换中充当媒介。"
+    },
+    {
+      "id": "politics.compare-household-budget-shares.r761-p57-basic",
+      "topic": "politics.compare-household-budget-shares",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "按课本建议，班级分别做家庭消费和个人消费两种问卷。小林要统计“上月全家食品支出占全家消费总支出的比例”。已有上月全家的食品支出，应从哪张问卷再取哪一项？",
+      "options": [
+        "个人卷中小林上月的消费总支出。",
+        "家庭卷中全家上月的消费总支出。",
+        "家庭卷中全家去年的食品支出。"
+      ],
+      "correct": 1,
+      "hint": "核对两个金额指的是谁、哪段时间。",
+      "feedback": "分子是上月全家的食品支出，分母也要取同月、同一家庭的全部消费支出。"
+    },
+    {
+      "id": "politics.compare-household-budget-shares.r761-p57-transfer",
+      "topic": "politics.compare-household-budget-shares",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "汇总两类问卷时，家庭卷显示某家上月食品支出1200元、消费总支出6000元。个人卷显示该家一名成员上月食品支出300元、消费总支出1000元。如何比较这两份记录？",
+      "options": [
+        "这名成员占30%，全家占20%，个人占比高10个百分点。",
+        "个人食品支出除以全家消费总支出得5%，这就是个人的食品支出占比。",
+        "全家食品支出金额较大，因此全家的食品支出占比更高。"
+      ],
+      "correct": 0,
+      "hint": "两份问卷先各算各的占比，再比较。",
+      "feedback": "家庭卷为1200÷6000，个人卷为300÷1000。两份记录的调查对象不同，个人支出金额较小，占比却更高。"
+    },
+    {
+      "id": "politics.compare-output-revenue-cost-and-profit.r761-p8-basic",
+      "topic": "politics.compare-output-revenue-cost-and-profit",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "材料列出“十四五”期间中央企业增加值51.3万亿元、利润总额12.7万亿元，另列2025年中央企业战略性新兴产业营收超过12万亿元。填“十四五期间中央企业利润总额”一栏，应选哪一项？",
+      "options": [
+        "51.3万亿元。",
+        "2025年的超过12万亿元。",
+        "12.7万亿元。"
+      ],
+      "correct": 2,
+      "hint": "先圈出统计时期，再找与表头相同的指标。",
+      "feedback": "12.7万亿元对应的是这一期间的利润总额。51.3万亿元是增加值，另一项是特定年份、特定产业的营收。"
+    },
+    {
+      "id": "politics.compare-output-revenue-cost-and-profit.r761-p8-transfer",
+      "topic": "politics.compare-output-revenue-cost-and-profit",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂简表规定“利润＝营收－成本”。一组同学想把材料中的2025年中央企业战略性新兴产业营收，减去整个“十四五”期间全部中央企业的利润总额，求该产业2025年的成本。怎样改才合理？",
+      "options": [
+        "改用同期全部中央企业的增加值减去利润总额。",
+        "另取该产业2025年同一统计范围的准确营收和利润，再按简表求差。",
+        "把五年利润平均分成五份，直接取一份作为该产业的全年利润。"
+      ],
+      "correct": 1,
+      "hint": "检查两个数是否覆盖同一批企业的同一类业务和同一期间。",
+      "feedback": "一个数只涉及特定产业的一年，另一个数覆盖全部中央企业的五年。“超过”也没有给出准确金额，原数据不能直接相减。"
+    },
+    {
+      "id": "politics.match-financing-instrument-and-claim.r761-p46-basic",
+      "topic": "politics.match-financing-instrument-and-claim",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "小吕的妈妈在公司任职，领取工资，持有这家公司的股票并分得红利。家庭账本上还记有国债收益。哪项记录直接体现了她在该公司的股东身份？",
+      "options": [
+        "因持有该公司股票而分得红利。",
+        "每月按岗位领取工资。",
+        "家庭持有国债取得收益。"
+      ],
+      "correct": 0,
+      "hint": "先找哪一项明确写了与这家公司的持股关系。",
+      "feedback": "工资来自任职，国债收益对应另一种凭据。直接说明她持有该公司股份的是股票分红记录。"
+    },
+    {
+      "id": "politics.match-financing-instrument-and-claim.r761-p46-transfer",
+      "topic": "politics.match-financing-instrument-and-claim",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "整理小吕家案例的证券记录时，课堂另给两张摘要。甲写“持有公司股份，可按分配方案分红”，乙写“持有国债，按约定付息并到期还本”。如果两笔到账金额恰好一样，怎样登记？",
+      "options": [
+        "都记为持有该公司股份，因为到账金额一样。",
+        "都记为到期收回本金，因为都有收入。",
+        "甲归入股东权益，乙归入债权，金额相同不改变凭据内容。"
+      ],
+      "correct": 2,
+      "hint": "找出一张摘要里持有的股份和另一张摘要里的偿付约定。",
+      "feedback": "股票记录的是持股关系，国债摘要写明了还本付息的约定。相等的到账金额没有改变两种权利的来源。"
     }
   ]
 }

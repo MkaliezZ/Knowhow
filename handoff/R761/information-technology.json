@@ -1,0 +1,62 @@
+{
+  "scope": "V020–V029，仅列R758书目之外核实的入口及其局限。哈希仅对应本次取得的文件，动态网页可能变化。",
+  "date": "2026-12-26",
+  "new_original_pages": 0,
+  "sources": [
+    {
+      "url": "https://www.sste.com/index.php/resources_1/2728.html",
+      "locator": "出版社配套资源的本地下载按钮，指向下一条中转页面。",
+      "sha256": "13523730d3200c4e8830399199b7a1184f184bc4bbd64e14cacc18f9ff10ce6b"
+    },
+    {
+      "url": "https://www.sste.com/download/2021/07/gpxz/main.html",
+      "locator": "网页自动跳转到 http://sstecxm.sste.com/，实际落到 HTTPS 页面。",
+      "sha256": "3e7ea9d931c0ae3f1abeb657cc027544e012a72ffb36d92fd6ae2e546955c6b7"
+    },
+    {
+      "url": "https://sstecxm.sste.com/",
+      "locator": "高中信息技术配套资源下载。要求输入下载码，到此停止，未确认含哪一册或是否含原页。",
+      "sha256": "2cda2a551f48c8ea881f27f7b16c9318612ee86d32a971c40845f9f09b47bcb5"
+    },
+    {
+      "url": "https://weidian.com/item.html?itemID=6482223616",
+      "locator": "选修1出版书目链接到的商品页。商品主图见下一条，未据此取得正文。",
+      "sha256": "bad169d8519faf1e8c277676022f1b3b31533b9fe4e3b3e99423798959eca550"
+    },
+    {
+      "url": "https://si.geilicdn.com/pcitem1315622030-7eda0000018961a389710a22d246-unadjust_561_750.png",
+      "locator": "封面可读选修1、算法初步和出版社，不显示正文或印次。",
+      "sha256": "7eb08edcaa8e2ae04baf12bc63070da689f8316fb00ead5d58a92d2d7aee6f0e"
+    },
+    {
+      "url": "https://res.huijiaoyun.com/examResListPage.html?periodId=pg&subjectId=jcsub21",
+      "locator": "试卷筛选项可见两个同名选修名称。筛选项本身不能证明收录了该版书页。",
+      "sha256": "ac671f6aa658eb3133a22dd83907c95b5bc758b71a154d707e79fa775c850b9e"
+    },
+    {
+      "url": "https://res.huijiaoyun.com/teachResListPage.html?periodId=pg&subjectId=jcsub21&editionId=11f87db4c8f5415b917fda443ae33d98",
+      "locator": "备课沪科教版2019册次选择只见两册必修和六册选择性必修。",
+      "sha256": "00ccc07bb00d267a0d4fdbaf54f616de38616c291cb9f3c8117d1c72d6fa1857"
+    },
+    {
+      "url": "https://res.huijiaoyun.com/teachResListPage.html?periodId=pg&subjectId=jcsub21&editionId=EDI2394&volumeId=Bb110",
+      "locator": "另一版本选修1的第2章为程序设计基础，与指定本第二单元二叉树不符。",
+      "sha256": "484d4208cd3559c6149f2e29b68e64cb0174d8fbf7c91aacfc3dfee2b7ac2aff"
+    },
+    {
+      "url": "https://res.huijiaoyun.com/teachResListPage.html?periodId=pg&subjectId=jcsub21&editionId=EDI2394&volumeId=Bb111",
+      "locator": "另一版本选修2的第1章讲多媒体技术，后续为图像与声音，不能作为移动应用设计的正文。",
+      "sha256": "010a06d3ee4bcc2eefa6379c3d389714c10837d447f467777a572c5069f533f6"
+    },
+    {
+      "url": "https://www.cnblogs.com/BobHuang/p/15164900.html",
+      "locator": "2021年同名个人目录第二章为几个简单算法，与指定本第二单元不符。",
+      "sha256": "2b34a9f3fc6cba0d55bc0e16564e87449daf16ddf3c526ca7f5071fe8e3c5ae4"
+    },
+    {
+      "url": "https://whty-msmx-public-source-1256736654-cdn.huijiaoyun.com/652900/uploads/studio/ue/2024/09/05/66d89331b4857/1725469489_7393_84044.pdf",
+      "locator": "五版高中信息技术教材介绍，文件第18页列沪科版必修模块。它是介绍材料，不能据此登记选修正文页。",
+      "sha256": "8807a22cc7fd24ae41eeb989b2124ef8069033fdadc24c76ea04a9ba934892f5"
+    }
+  ]
+}

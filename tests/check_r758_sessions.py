@@ -13,7 +13,8 @@ from check_r728_sessions import submit
 from check_r729_sessions import reject
 from check_r731_sessions import saved
 from check_r740_sessions import start
-from check_r745_sessions import check_coverage
+from check_r745_sessions import CURRENT_GAPS, check_coverage
+from r761_placements import before_r761
 from test_r758_geography import DIAOYU, NANSHA, SECTION, STANDARD, WHITE_PAPER
 
 
@@ -90,7 +91,10 @@ def check_science(api, rows):
         code, key, ix, book = row['id'], row['topic'], row['index'], row['after']
         detail = api('topics/' + key)
         topic = detail['topic']
-        same_book = [e for e in topic['editions'] if (e['name'], e['volume']) == (book['name'], book['volume'])]
+        # Four books gained a separate, indexed R761 exercise. Validate it before
+        # checking that the original R758 reference is still unique and unpaired.
+        same_book = [e for e in before_r761(code, topic)
+                     if (e['name'], e['volume']) == (book['name'], book['volume'])]
         if ((topic['id'], topic['subject'], topic['grade'], topic['title']) !=
                 (key, '科学', row['topic_grade'], row['title']) or topic['editions'][ix] != book
                 or same_book != [book] or ix in detail['practice_pages'] or ix in detail['practice_sections']):
@@ -108,8 +112,8 @@ def check_science(api, rows):
 def run(executable):
     rows, cases, bank = records()
     gaps = check_coverage(executable)
-    if gaps != 194:
-        raise ValueError(f'Expected 194 volume gaps, found {gaps}')
+    if gaps != CURRENT_GAPS:
+        raise ValueError(f'Expected {CURRENT_GAPS} volume gaps, found {gaps}')
     sessions = {}
     with tempfile.TemporaryDirectory() as directory, patch('check_r689_sessions.tempfile') as storage:
         storage.TemporaryDirectory.side_effect = lambda: nullcontext(directory)

@@ -19,33 +19,39 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R760 (development)
+## Current status · R761 (development)
 
-The core graph contains **27,434 topics**, **156,960 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 516 diagnostic questions.
+The core graph contains **27,434 topics**, **156,962 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 522 diagnostic questions.
+
+**R761 practice from the registered textbook editions** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip) · [Guide](handoff/R761/README.md) · [Page index](handoff/R761/review.csv) · [Open items](handoff/R761/remaining.csv)
+
+**Eight entries now have 16 new questions** across science (four pairs), biology (one) and senior politics (three). The index separates printed pages, PDF pages, curriculum requirements and classroom examples. [Open references](handoff/R761/remaining.json) fell from 194 to 186, including 103 across science, geography, computing, biology and chemistry. English and mathematics are unchanged.
+
+Extract the ZIP and open `index.html`. Filter by Grade 6 review to see all four science pairs. In `pond.html`, choose two cells in each of three areas before revealing the simulated counts. Compare the sample mean with the full grid. Share only the `student` folder with learners.
 
 **R760 science practice by grade and cross-subject reading** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R760/Knowhow-R760-handoff.zip) · [Guide](handoff/R760/README.md) · [Textbook page index](handoff/R760/review.csv) · [Geography sources](handoff/R760/geography.csv)
 
 **35 pairs, 70 questions**. This update adds 22 science questions, one link within science and three cross-subject links. Of 31 supplementary science entries, 28 have science textbook exercises at the registered grade. Wheel and axle, pinhole images and recycling use physics or civics exercises at the same grade. A separate Grade 9 extension covers wheel-and-axle equilibrium on printed page 14.
 
-Extract the ZIP and open `index.html`. Search for V161 to compare breathing and digestion in two editions of a Grade 4 textbook. Share only the `student` folder with learners. Open `tide.html` to explore 73 hourly readings checked against both the [Quarry Bay annual archive and hourly table](handoff/R760/tide.json). The workbook also reviews nine geography web sources and [a research abstract](handoff/R760/article.json). Curriculum pages, cross-subject exercises and other editions are listed separately. [194 original references still need verification](handoff/R754/remaining.json). English and mathematics are unchanged.
+Extract the ZIP and open `index.html`. Search for V161 to compare breathing and digestion in two editions of a Grade 4 textbook. Share only the `student` folder with learners. Open `tide.html` to explore 73 hourly readings checked against both the [Quarry Bay annual archive and hourly table](handoff/R760/tide.json). The workbook also reviews nine geography web sources and [a research abstract](handoff/R760/article.json). Curriculum pages, cross-subject exercises and other editions are listed separately. [194 original references were open at that point](handoff/R754/remaining.json). English and mathematics are unchanged.
 
 **R759 science curriculum lookup and source-based practice** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [Guide](handoff/R759/README.md) · [Source review](handoff/R759/review.csv) · [Curriculum page index](handoff/R759/standards.csv)
 
 **18 pairs, 36 questions**. Four new biology questions and four new geography questions join 28 existing ones. Students compare how two monthly reports measure water and air quality and examine which samples a WHO report covers. Five computing links now open the relevant course activities. Teachers can also consult a [tide chart and a library record](handoff/R759/tide.json).
 
-After extracting the ZIP, open `standards.html` to search **929 curriculum entries** by keyword, printed page or PDF page across lower and upper secondary geography, upper secondary information technology and compulsory science. This update adds printed page fields to 855 entries. For entries that span pages, both pages are linked. Open `index.html` to compare the registered web sources with the publications used for practice. Share only the `student` folder with learners. [194 original references still need verification](handoff/R754/remaining.json). English and mathematics are unchanged.
+After extracting the ZIP, open `standards.html` to search **929 curriculum entries** by keyword, printed page or PDF page across lower and upper secondary geography, upper secondary information technology and compulsory science. This update adds printed page fields to 855 entries. For entries that span pages, both pages are linked. Open `index.html` to compare the registered web sources with the publications used for practice. Share only the `student` folder with learners. [194 original references were open at that point](handoff/R754/remaining.json). English and mathematics are unchanged.
 
 **R758 science, computing and geography** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [Guide](handoff/R758/README.md) · [Source checks](handoff/R758/review.csv) · [Primary science pages](handoff/R758/science.json)
 
 **29 pairs, 58 questions**. We checked 20 pages across 11 primary science books and updated 15 references. Geography adds two questions on deep-sea drilling, corrects two questions about Figure 6.23 and the text below it, and links six questions to curriculum requirements. The [computing guide](handoff/R758/information-technology.json) lists ten references covering eleven projects across two books. Their printed pages still need verification.
 
-Unzip and open `index.html` to compare the requested source with the one used for practice. Share only the `student` folder with learners. V182 and V199 share a pair. The science pages support part of each topic, so the exercises use other verified sources. [194 original references remain open](handoff/R754/remaining.json). English and mathematics are unchanged.
+Unzip and open `index.html` to compare the requested source with the one used for practice. Share only the `student` folder with learners. V182 and V199 share a pair. The science pages support part of each topic, so the exercises use other verified sources. [194 original references were open at that point](handoff/R754/remaining.json). English and mathematics are unchanged.
 
 **R757 science, computing, biology, geography and history** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R757/Knowhow-R757-handoff.zip) · [Guide](handoff/R757/README.md) · [Source comparison](handoff/R757/source-check.csv) · [Primary science index](handoff/R757/science-index.csv)
 
 **31 pairs cover 62 questions**. Biology adds eight questions, computing six and geography two. The other 46 come from the existing bank. The review sheet adds 68 questions in 22 same-subject and 12 cross-subject pairs. This update adds page references for 45 of the 48 curriculum entries in [five senior geography and computing electives](handoff/R757/standards.csv). All 48 now link to the relevant pages.
 
-Extract the archive and open `index.html` to filter by grade. The grade 1–6 collection in `science.html` covers all 31 entries from V147 to V177, including 13 pairs from this workbook. Share only the `student` folder with students. Of the [194 original entries still open](handoff/R754/remaining.json), **102 now have alternate practice**. The math and English banks and release R744 are unchanged.
+Extract the archive and open `index.html` to filter by grade. The grade 1–6 collection in `science.html` covers all 31 entries from V147 to V177, including 13 pairs from this workbook. Share only the `student` folder with students. Of the [194 original entries open at R757](handoff/R754/remaining.json), **102 now have alternate practice**. The math and English banks and release R744 are unchanged.
 
 **R756 science, geography and senior politics** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R756/Knowhow-R756-handoff.zip) · [Guide](handoff/R756/README.md) · [Source comparison](handoff/R756/source-check.csv) · [Science teaching notes](handoff/R756/science.csv)
 
@@ -367,6 +373,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R761 handoff](handoff/R761/README.md) · [Original-edition workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip)
 - [R760 handoff](handoff/R760/README.md) · [Science and cross-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R760/Knowhow-R760-handoff.zip) · [Textbook page index](handoff/R760/review.csv) · [Geography sources](handoff/R760/geography.csv)
 - [R759 handoff](handoff/R759/README.md) · [Curriculum lookup and practice workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [Source review](handoff/R759/review.csv) · [Curriculum page index](handoff/R759/standards.csv)
 - [R758 handoff](handoff/R758/README.md) · [Science, computing and geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [Source checks](handoff/R758/review.csv)

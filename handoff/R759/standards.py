@@ -21,6 +21,28 @@ HEADER = ('课标编号', '课标', '学段', '课标条目', '学习目标', '�
           '首页链接', '末页链接', '知识点数', '题目数', '知识点编号', '题目编号')
 
 
+def restore_science(clauses, archived):
+    """Undo only the exact section/question registrations added after the requested pack."""
+    if archived is not True and archived != 'R760':
+        raise ValueError('Unknown curriculum archive')
+    pages = json.loads((HERE.parent / 'R761/pages.json').read_bytes())
+    additions = [p for p in pages if p['standard'] == SCIENCE]
+    if archived is True:  # R759 predates both the R760 pairs and V159's second mapping.
+        additions.extend(json.loads((HERE.parent / 'R760/pages.json').read_bytes()))
+        reuse = json.loads((HERE.parent / 'R760/reuse.json').read_bytes())
+        v159, = [p for p in reuse if p['id'] == 'V159']
+        additions.append(v159)
+    index = {c['section']: c for c in clauses}
+    for page in additions:
+        clause = index[page['section']]
+        pair = page['questions']
+        if (page['topic'] not in clause['topics'] or len(set(pair)) != 2 or len(pair) != 2
+                or any(clause['questions'].count(q) != 1 for q in pair)):
+            raise ValueError('Invalid science registration for ' + page['id'])
+        for q in pair:
+            clause['questions'].remove(q)
+
+
 def records(*, archived=False):
     proof = json.loads((HERE / 'standard-summary.json').read_bytes())
     images = {p['printed']: p['url'] for p in proof['pages']}
@@ -30,6 +52,8 @@ def records(*, archived=False):
         clauses = json.loads((CATALOG / (stem + '.json')).read_bytes())[code]
         if len(clauses) != expected:
             raise ValueError(f'{code}: expected {expected} clauses')
+        if archived and code == SCIENCE:
+            restore_science(clauses, archived)
         for clause in sorted(clauses, key=lambda c: c['printed_pages'][0]):
             pages, first = clause['printed_pages'], clause['reference']
             heading = clause['section']
@@ -52,12 +76,6 @@ def records(*, archived=False):
                 end_pdf = start_pdf + pages[-1] - pages[0]
                 last = f'{base}#page={end_pdf}'
             topics, questions = clause['topics'], clause['questions']
-            if archived and code == SCIENCE:
-                # Recreate the R759 question lists. R760 added 22 questions
-                # and also linked an existing pair to a second requirement.
-                questions = [q for q in questions if '.r760-' not in q and not (
-                    heading == '第二学段 · 印刷第12页 · 学段目标：探究实践（5）'
-                    and q.startswith('science.adjust-a-guided-science-learning-plan.original-records-grade-4-p57-'))]
             yield (code, label, level, heading, clause['outcome'], pages[0], pages[-1],
                    start_pdf, end_pdf, first, last, len(topics), len(questions),
                    '|'.join(topics), '|'.join(questions))

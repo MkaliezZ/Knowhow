@@ -185,7 +185,7 @@ def tide():
 
 
 def documents():
-    files = workbook() | geography() | SEARCH['files']()
+    files = workbook() | geography() | SEARCH['files'](archived='R760')
     files['tide.html'] = tide()
     files['standards.html'] = files['standards.html'].replace(b'R759', b'R760')
     for stem in EVIDENCE:

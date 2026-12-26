@@ -19,33 +19,39 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R760（开发版）
+## 当前进度 · R761（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,960 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、516 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,962 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、522 道诊断题。
+
+**R761 同册原页选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip) · [使用说明](handoff/R761/README.md) · [教材对照表](handoff/R761/review.csv) · [待核清单](handoff/R761/remaining.csv)
+
+**8 处原登记配齐 16 道新题**。科学 4 组、生物 1 组、思想政治 3 组，逐一列出教材印刷页、PDF 页、课标和题目另给的条件。[待核记录](handoff/R761/remaining.json)由 194 处降至 186 处，其中理科 103 处。英语和数学未改动。
+
+解压后打开 `index.html`，选“建议复习年级”六年级查看四组科学题。打开 `pond.html`，先在池塘网格左、中、右各选两格，再比较预选六格和整幅图的平均数。课堂数据另设。给学生只发 `student` 文件夹。
 
 **R760 科学分年级选练与跨科对读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R760/Knowhow-R760-handoff.zip) · [使用说明](handoff/R760/README.md) · [教材对照表](handoff/R760/review.csv) · [地理原件核查](handoff/R760/geography.csv)
 
 **35 组、70 道题**。新增 22 道科学题，补入 1 条同科和 3 条跨科关联。31 处科学课标补充记录中，28 处配有登记年级的科学教材练习，轮轴、小孔成像和材料回收另配同年级的物理或道德与法治题。九年级轮轴拓展题依据华东师大版第 14 页。
 
-解压后打开 `index.html`。搜 V161 可对照教科版四上两版教材中的呼吸和消化路线。学生只需 `student` 文件夹。教师可打开 `tide.html`，对照[鲗鱼涌站年度归档与逐时总表](handoff/R760/tide.json)核查 73 个潮位读数。另核查 9 处地理网页及[一篇论文的作者摘要](handoff/R760/article.json)。课标页、跨科教材页和另版资料均分开记录，[指定来源仍有 194 处待核](handoff/R754/remaining.json)。本轮未改英语和数学。
+解压后打开 `index.html`。搜 V161 可对照教科版四上两版教材中的呼吸和消化路线。学生只需 `student` 文件夹。教师可打开 `tide.html`，对照[鲗鱼涌站年度归档与逐时总表](handoff/R760/tide.json)核查 73 个潮位读数。另核查 9 处地理网页及[一篇论文的作者摘要](handoff/R760/article.json)。课标页、跨科教材页和另版资料均分开记录，[当时有 194 处指定来源待核](handoff/R754/remaining.json)。本轮未改英语和数学。
 
 **R759 理科课标检索与对读练习**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [使用说明](handoff/R759/README.md) · [原件核查表](handoff/R759/review.csv) · [课标页码表](handoff/R759/standards.csv)
 
 **18 组、36 道题**。生物和地理各新增 4 题，另选 28 道已有题。可用生态环境部两份月报比较水质断面和空气质量的统计口径，或用世卫组织报告讨论样本范围。信息技术的 5 个入口已直达课程活动。另附[实测潮位图和馆藏记录](handoff/R759/tide.json)，供教师对读。
 
-解压后打开 `standards.html`，可按关键词、印刷页或 PDF 页检索初高中地理、高中信息技术和义务教育科学的 **929 条课标**。本轮补录 855 条印刷页码，跨页条款列出首尾两页。`index.html` 分列原登记网页和配题资料，给学生只发 `student` 文件夹。[指定来源仍有 194 处待核](handoff/R754/remaining.json)。本轮未改英语和数学。
+解压后打开 `standards.html`，可按关键词、印刷页或 PDF 页检索初高中地理、高中信息技术和义务教育科学的 **929 条课标**。本轮补录 855 条印刷页码，跨页条款列出首尾两页。`index.html` 分列原登记网页和配题资料，给学生只发 `student` 文件夹。[当时有 194 处指定来源待核](handoff/R754/remaining.json)。本轮未改英语和数学。
 
 **R758 科学、信息科技与地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [使用说明](handoff/R758/README.md) · [原件核查表](handoff/R758/review.csv) · [小学科学页码](handoff/R758/science.json)
 
 **29 组、58 道题**。逐页核对小学科学 11 册的 20 页正文，更新 15 条教材记录。地理新增 2 道深海钻探题，按图 6.23 及下方文字修正 2 道读图题，补上 6 道题的课标对应。信息技术两册的 [10 条索书记录](handoff/R758/information-technology.json)涉及 11 个项目，正文页仍待核。
 
-解压后打开 `index.html` 对读登记材料和配题出处，给学生只发 `student` 文件夹。V182 和 V199 共用一组练习。已核到的科学正文只能解释部分内容，练习另取有依据的教材或读物。[指定来源仍有 194 处待核](handoff/R754/remaining.json)。本轮未改英语和数学。
+解压后打开 `index.html` 对读登记材料和配题出处，给学生只发 `student` 文件夹。V182 和 V199 共用一组练习。已核到的科学正文只能解释部分内容，练习另取有依据的教材或读物。[当时有 194 处指定来源待核](handoff/R754/remaining.json)。本轮未改英语和数学。
 
 **R757 科学、信息科技、生物、地理与历史**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R757/Knowhow-R757-handoff.zip) · [使用说明](handoff/R757/README.md) · [原件对照](handoff/R757/source-check.csv) · [小学科学合册索引](handoff/R757/science-index.csv)
 
 **31 组主练，62 道题**。生物新增 8 题，信息科技新增 6 题，地理新增 2 题，另选 46 道已有题。复习卷有 68 题，同科 22 组、跨科 12 组。高中地理与信息科技的 [5 个选修模块](handoff/R757/standards.csv)共 48 条课标，本轮补上 45 条原页定位。
 
-解压后打开 `index.html` 按年级选练，或打开 `science.html` 查一至六年级科学。合册收齐 V147–V177 对应的教材练习，含本轮 13 组。给学生只发 `student` 文件夹。[指定来源仍有 194 处待核](handoff/R754/remaining.json)，其中 **102 处已有另册练习**。数学、英语题库及 R744 正式版未改动。
+解压后打开 `index.html` 按年级选练，或打开 `science.html` 查一至六年级科学。合册收齐 V147–V177 对应的教材练习，含本轮 13 组。给学生只发 `student` 文件夹。[当时有 194 处指定来源待核](handoff/R754/remaining.json)，其中 **102 处已有另册练习**。数学、英语题库及 R744 正式版未改动。
 
 **R756 科学、地理与思想政治**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R756/Knowhow-R756-handoff.zip) · [使用说明](handoff/R756/README.md) · [原件对照](handoff/R756/source-check.csv) · [科学课堂提问](handoff/R756/science.csv)
 
@@ -367,6 +373,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R761 交接说明](handoff/R761/README.md) · [同册原页选练包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip)
 - [R760 交接说明](handoff/R760/README.md) · [科学分年级选练与跨科对读包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R760/Knowhow-R760-handoff.zip) · [教材对照表](handoff/R760/review.csv) · [地理原件核查](handoff/R760/geography.csv)
 - [R759 交接说明](handoff/R759/README.md) · [理科课标检索与对读练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [原件核查表](handoff/R759/review.csv) · [课标页码表](handoff/R759/standards.csv)
 - [R758 交接说明](handoff/R758/README.md) · [科学、信息科技与地理练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [原件核查表](handoff/R758/review.csv)

@@ -9,6 +9,7 @@ from pathlib import Path
 from runpy import run_path
 import subprocess
 import unittest
+from zipfile import ZipFile
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,6 +52,17 @@ class StandardSearchR759(unittest.TestCase):
         cls.files = cls.build()
         cls.html = cls.files['standards.html'].decode()
         cls.csv = list(csv.DictReader(io.StringIO(cls.files['standards.csv'].decode('utf-8-sig'))))
+
+    def test_archive_modes_keep_exact_files(self):
+        for release, mode in [('R759', True), ('R760', 'R760')]:
+            with self.subTest(release=release), ZipFile(
+                    HERE.parent / release / f'Knowhow-{release}-handoff.zip') as z:
+                files = self.build(archived=mode)
+                html = files['standards.html'].replace(b'R759', release.encode())
+                self.assertEqual(html, z.read('standards.html'))
+                self.assertEqual(files['standards.csv'], z.read('standards.csv'))
+                if release == 'R759':
+                    self.assertEqual(files['standards.csv'], (HERE / 'standards.csv').read_bytes())
 
     def test_all_links_and_counts_against_catalog(self):
         self.assertEqual(self.files.keys(), {'standards.html', 'standards.csv'})

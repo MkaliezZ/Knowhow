@@ -11,7 +11,7 @@ from check_r718_sessions import exclude
 from check_r728_sessions import submit
 from check_r731_sessions import saved
 from check_r740_sessions import start
-from check_r745_sessions import ROOT, check_coverage, page_records, read
+from check_r745_sessions import CURRENT_GAPS, ROOT, check_coverage, page_records, read
 from page_reference import has_page
 
 
@@ -119,8 +119,8 @@ def check_paper(api, topic, paper, gap):
 def run(executable):
     rows, cases, bank, mobile, pending = records()
     gaps = check_coverage(executable, rows)
-    if gaps != 194:
-        raise ValueError(f'Expected 194 original volume gaps, found {gaps}')
+    if gaps != CURRENT_GAPS:
+        raise ValueError(f'Expected {CURRENT_GAPS} original volume gaps, found {gaps}')
     sessions = {}
     with tempfile.TemporaryDirectory() as directory, patch('check_r689_sessions.tempfile') as storage:
         storage.TemporaryDirectory.side_effect = lambda: nullcontext(directory)

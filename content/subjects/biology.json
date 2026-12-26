@@ -31251,6 +31251,21 @@
             "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.supplement-386-23-basic",
             "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.supplement-386-23-transfer"
           ]
+        },
+        {
+          "name": "浙科版",
+          "volume": "选择性必修1 稳态与调节",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第四章 免疫调节",
+          "chapter": "第三节 人体通过特异性免疫对抗病原体 · 印刷第82页 · 从图4-10的不同结合位置辨认特异性证据",
+          "location": "印刷第82页（PDF第90页）。图4-10将抗体A、B、C画在同一病原体的不同位置，三种结合端的形状不同。原图未标示单克隆抗体或阴阳参照。两题把图中不同形状转为纸面配对卡，卡片标记为题设，不作真实检测结论。",
+          "reference": "https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=90",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.r761-p82-basic",
+            "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.r761-p82-transfer"
+          ]
         }
       ]
     },
@@ -221176,6 +221191,38 @@
       "correct": 1,
       "hint": "先核对两份材料是否拥有不同的原始来源。",
       "feedback": "同一报道可以有多种载体。要说明具体个人的经历，还需与该人有关的档案或证言。"
+    },
+    {
+      "id": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.r761-p82-basic",
+      "topic": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "图4-10中，抗体A、B、C分别与同一病原体上的不同部位匹配。纸面模型只保留与A结合端相同的一种卡片，用来代表一种单克隆抗体。哪张记录表最能表现图中的特异性？",
+      "options": [
+        "A对应的形状标“匹配”，另两种形状均标“不匹配”。",
+        "三种形状同在一个病原体上，因此全部标“匹配”。",
+        "只比较三种卡片的颜色，颜色相同都标“匹配”。"
+      ],
+      "correct": 0,
+      "hint": "比较图中三个结合端与各自接触部位的形状。",
+      "feedback": "同在一个病原体上不等于结合部位相同。只保留一种结合端时，匹配记录应当区分目标形状和其他形状。"
+    },
+    {
+      "id": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control.r761-p82-transfer",
+      "topic": "biology.biotech-monoclonal-antibody-binding-specificity-and-assay-control",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "根据图4-10另做了一张纸面判读表。约定A对应的形状作阳性参照，B对应的不同形状作阴性参照。表中阳性、阴性和待判卡都被盖上“匹配”章。能用这个章认定待判卡属于A型吗？",
+      "options": [
+        "能，只要阳性参照盖了章，其他标记都不用看。",
+        "不能，因为待判卡一定属于B型。",
+        "不能，连本应不匹配的参照也盖了章，印章无法区分两种形状。"
+      ],
+      "correct": 2,
+      "hint": "先看本来应当与A区别开的那一栏。",
+      "feedback": "图中A和B的结合位置有别，表中两种参照的记录却相同。单凭这个章，既无法认定待判卡是A型，也不能判它是B型。"
     }
   ]
 }

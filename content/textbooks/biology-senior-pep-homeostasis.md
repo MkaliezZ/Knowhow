@@ -114,5 +114,6 @@
 | [第 64 页，联读传送途径、反应速度和作用时间](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2.t/zh-CN/1787291654950/transcode/image/72.jpg) | 表3-1把反射弧、体液运输同反应速度、作用范围和持续时间并列。面对一个记录，可以先查信号怎样到达目标，再解读快慢等线索。 |
 | [第 66 页，分开评价运动表现数据和长期健康主张](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2.t/zh-CN/1787291654950/transcode/image/74.jpg) | 本页讨论体育赛事中滥用激素类物质的风险，并提示甄别资料来源。成绩、身体内调节与长期健康属于不同的评价项目。练习只审读宣传中提供的证据。 |
 | [第 67 页，分开读取室温、皮肤温度和身体温度](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2.t/zh-CN/1787291654950/transcode/image/75.jpg) | 教材同图标明室内、身体、皮肤三种温度。室温从18℃升至28℃的阶段，皮肤温度随之上升，身体温度保持相对稳定。图线没有分别测量所有产热与散热渠道。 |
+| [第 82 页，从图 4-10 识别不同结合位置](https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=90) | 同一病原体上标出 A、B、C 三种抗体的不同结合位置。练习另用纸卡演示如何判断标记能否区分不同形状。原图没有单克隆抗体的检测结果或阴阳参照。 |
 
 2021年1月第1版，2026年7月第11次印刷。 [本册国家平台入口](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2&catalogType=tchMaterial&subCatalog=dzjc)

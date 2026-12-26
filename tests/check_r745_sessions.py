@@ -27,6 +27,11 @@ ORDINARY = {'V082', 'V107'}
 # Exact additions since the 218-gap snapshot. Printed page, book grade, topic grade.
 R746 = {'V068': (106, 10, 10), 'V097': (104, 10, 12), 'V102': (3, 11, 11),
         'V184': (51, 3, 5), 'V185': (44, 2, 4), 'V190': (47, 5, 4)}
+# R761 revisits eight partial placements in the original volumes.
+R761 = {'V091': ('思想政治', 57), 'V092': ('思想政治', 8), 'V094': ('思想政治', 46),
+        'V133': ('生物', 82), 'V189': ('科学', 25), 'V194': ('科学', 45),
+        'V195': ('科学', 3), 'V201': ('科学', 34)}
+CURRENT_GAPS = 186
 
 
 def partition():
@@ -61,14 +66,27 @@ def partition_books(release, old):
     prior = {r['id']: r for r in old}
     batch = ROOT / 'handoff' / release
     pages = read(batch / 'pages.json')
-    alternates = read(batch / 'alternates.json')
+    alt_file = batch / 'alternates.json'
+    if release == 'R761':
+        if alt_file.exists():
+            raise ValueError('R761 has no alternate volumes')
+        alternates = []
+    else:
+        alternates = read(alt_file)
+        if not alternates:
+            raise ValueError(f'{release} is missing alternate volumes')
     remaining = read(batch / 'remaining.json')
     resolved = {r['id'] for r in pages}
     other = {r['id'] for r in alternates}
     if (len(resolved) != len(pages) or len(other) != len(alternates) or resolved & other
-            or not resolved or not other or not (resolved | other) <= prior.keys()
+            or not resolved or not (resolved | other) <= prior.keys()
             or remaining != [r for r in old if r['id'] not in resolved]):
         raise ValueError(f'{release} must remove exactly the original-book placements')
+    if release == 'R761' and (
+            len(old) != 194 or len(prior) != 194 or len(remaining) != CURRENT_GAPS
+            or {r['id']: (r['subject'], r['printed']) for r in pages} != R761
+            or any(prior[code]['kind'] != 'partial' for code in resolved)):
+        raise ValueError('R761 must close only eight partial placements from the R754 snapshot')
     for row in pages + alternates:
         code = row['id']
         before = prior[code]
@@ -98,13 +116,15 @@ def check_coverage(executable, extra_books=()):
         raise ValueError('R751 must close only the original V132 placement')
     # R754 resolves two science placements and four glossary entries.
     # The computing pairs use other volumes and stay in the queue.
-    _, later, other, remaining = partition_books('R754', r751)
-    if (len(r751) != 200 or {r['id'] for r in later} != {'V136', 'V137', 'V138', 'V139', 'V178', 'V179'}
+    _, later, other, r754 = partition_books('R754', r751)
+    if (len(r751) != 200 or len(r754) != 194
+            or {r['id'] for r in later} != {'V136', 'V137', 'V138', 'V139', 'V178', 'V179'}
             or {r['id'] for r in other} != {'V021', 'V026', 'V028'}):
         raise ValueError('Unexpected R754 original or alternate book')
+    _, closed, _, remaining = partition_books('R761', r754)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
-    count = 218 - len(R746) - len(original) - len(new_pages) - len(resolved) - len(later)
+    count = 218 - len(R746) - len(original) - len(new_pages) - len(resolved) - len(later) - len(closed)
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -120,7 +140,7 @@ def check_coverage(executable, extra_books=()):
     if len(pages) != 9 or {row['id'] for row in pages} != PRINTED.keys():
         raise ValueError('Expected the nine resolved R745 placements')
     for row in (pages + additions + original + alternate + new_pages + new_alternates
-                + resolved + alternates + later + other + list(extra_books)):
+                + resolved + alternates + later + other + closed + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']
