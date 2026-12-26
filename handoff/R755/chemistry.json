@@ -1,0 +1,180 @@
+[
+  {
+    "id": "V031",
+    "subject": "化学",
+    "topic": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+    "title": "用单程和全流程两套分母读循环利用率",
+    "grade": 12,
+    "kind": "web",
+    "counts_as_target_page": false,
+    "original": {
+      "edition": "科罗拉多大学工程课程（选修拓展）",
+      "volume": "LearnChemE",
+      "questions": [
+        "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-basic",
+        "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-transfer"
+      ],
+      "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+      "sha256": "14de47ad08525b9c188360a02b15b3f2d3e8fe03c0d845fb037b7c54c83435f9",
+      "printed": null,
+      "pdf": null,
+      "locator": "讲解页下方的 Important Equations 分列全流程转化率和反应器单程转化率。前者用新料，后者用混合后的反应器进料作分母。"
+    },
+    "comparison": {
+      "checked": "2026-12-26",
+      "baseline": "R748/chemistry.json",
+      "normalized_text_sha256": "7eff34d718f278a3098f7d3af32d629251171885988160614a3176c123c12fea",
+      "method": "移除脚本、样式及标签，解码字符实体，将相邻空白合并为一个空格，去除首尾空白，按 UTF-8 计算 SHA-256。网页文件摘要变化，处理后的全文摘要与 R748 一致。"
+    },
+    "standard": "moe-senior-chemistry-2025",
+    "section": "选修系列1 实验化学 · 内容建议主题3 化工生产过程模拟实验（第 53 页）",
+    "sources": [
+      {
+        "url": "https://learncheme.com/course-overview/material-and-energy-balances-resources/",
+        "sha256": "1049e8610884ce0136b80bbc42d98dc8c76f055fdd6f1c5777647294ffc464b5",
+        "printed": null,
+        "pdf": null,
+        "locator": "Material and Energy Balances Resources 的 Course package 一栏注明，OneNote 课堂笔记和考试资料仅供教师使用。只核对公开说明。"
+      },
+      {
+        "url": "https://learncheme.com/quiz-yourself/meb-modules-by-textbook/",
+        "sha256": "325cb61f917a35f1b4a3ca76573a3696631f394ddba06ff59f0d47e600ed6f53",
+        "printed": null,
+        "pdf": null,
+        "locator": "按 Felder 与 Rousseau 第三版编排的自学模块索引，第 4 章列有 Recycle Mass Balances，链接指向模块导读。"
+      }
+    ],
+    "boundary": "公开索引给出教材章节与自学模块的对应关系，未提供讲解页的同版分页稿。未访问教师专用资料。课本章号和视频时间都不能作为该网页的印刷页码。"
+  },
+  {
+    "id": "V032",
+    "subject": "化学",
+    "topic": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+    "title": "沿流程图辨认反应、分离和循环物流的角色",
+    "grade": 12,
+    "kind": "web",
+    "counts_as_target_page": false,
+    "original": {
+      "edition": "科罗拉多大学工程课程（选修拓展）",
+      "volume": "LearnChemE",
+      "questions": [
+        "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-basic",
+        "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-transfer"
+      ],
+      "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+      "sha256": "14de47ad08525b9c188360a02b15b3f2d3e8fe03c0d845fb037b7c54c83435f9",
+      "printed": null,
+      "pdf": null,
+      "locator": "讲解页标题下的第一道文字题写明新料与回流混合，反应器出口送入分离段，部分物料再返回入口。"
+    },
+    "comparison": {
+      "checked": "2026-12-26",
+      "baseline": "R748/chemistry.json",
+      "normalized_text_sha256": "7eff34d718f278a3098f7d3af32d629251171885988160614a3176c123c12fea",
+      "method": "移除脚本、样式及标签，解码字符实体，将相邻空白合并为一个空格，去除首尾空白，按 UTF-8 计算 SHA-256。网页文件摘要变化，处理后的全文摘要与 R748 一致。"
+    },
+    "standard": "moe-senior-chemistry-2025",
+    "section": "选修系列1 实验化学 · 内容建议主题3 化工生产过程模拟实验（第 53 页）",
+    "sources": [
+      {
+        "url": "https://learncheme.com/course-overview/material-and-energy-balances-resources/",
+        "sha256": "1049e8610884ce0136b80bbc42d98dc8c76f055fdd6f1c5777647294ffc464b5",
+        "printed": null,
+        "pdf": null,
+        "locator": "Material and Energy Balances Resources 的 Course package 一栏注明，OneNote 课堂笔记和考试资料仅供教师使用。只核对公开说明。"
+      },
+      {
+        "url": "https://learncheme.com/quiz-yourself/meb-modules-by-textbook/",
+        "sha256": "325cb61f917a35f1b4a3ca76573a3696631f394ddba06ff59f0d47e600ed6f53",
+        "printed": null,
+        "pdf": null,
+        "locator": "按 Felder 与 Rousseau 第三版编排的自学模块索引，第 4 章列有 Recycle Mass Balances，链接指向模块导读。"
+      }
+    ],
+    "boundary": "公开索引给出教材章节与自学模块的对应关系，未提供讲解页的同版分页稿。未访问教师专用资料。课本章号和视频时间都不能作为该网页的印刷页码。"
+  },
+  {
+    "id": "V033",
+    "subject": "化学",
+    "topic": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration",
+    "title": "用最大输出功率和有效储能量判断储能任务是否匹配",
+    "grade": 12,
+    "kind": "web",
+    "counts_as_target_page": false,
+    "original": {
+      "edition": "美国能源信息署（选修拓展）",
+      "volume": "Batteries perform many different functions on the power grid",
+      "questions": [
+        "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-basic",
+        "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-transfer"
+      ],
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+      "sha256": "1474219f92497e531b7317a895b8ce09219a39637f3523b3a3e125a7a616d12b",
+      "printed": null,
+      "pdf": null,
+      "locator": "2018 年 1 月 8 日 Today in Energy，署名 April Lee。容量定义后的时长段举例，2 MWh 除以 1 MW 得 2 小时。"
+    },
+    "comparison": {
+      "checked": "2026-12-26",
+      "baseline": "R748/chemistry.json",
+      "normalized_text_sha256": "99189c96f52ac5c04f7c0a10941f8b2de5b2bf0b17afa0f9c2b71aa853553932",
+      "method": "移除脚本、样式及标签，解码字符实体，将相邻空白合并为一个空格，去除首尾空白，按 UTF-8 计算 SHA-256。网页文件摘要变化，处理后的全文摘要与 R748 一致。"
+    },
+    "standard": "moe-senior-chemistry-2025",
+    "section": "选修系列3 发展中的化学科学 · 内容建议主题2 作为交叉学科的化学（第 59–60 页）",
+    "alternate": {
+      "publisher": "美国能源信息署（EIA）",
+      "volume": "Battery Storage in the United States: An Update on Market Trends",
+      "published": "2020-07-15",
+      "table": 1,
+      "sample_years": [
+        2013,
+        2017
+      ],
+      "group": "长时组",
+      "criterion": "铭牌时长大于 2.0 小时",
+      "systems": 16,
+      "mean_energy_MWh": "23.5",
+      "mean_power_MW": "6.0",
+      "mean_duration_h": "4.2",
+      "significant_figures": 2
+    },
+    "sources": [
+      {
+        "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/archive/2020/",
+        "sha256": "72e760f5088e5d8c077eecc81062543d87b38e9eff1d53276e0c3e40b30c4c08",
+        "printed": null,
+        "pdf": null,
+        "locator": "EIA 的 2020 年归档页列报告题名、发布日期和 Full report 链接。"
+      },
+      {
+        "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage.pdf#page=18",
+        "sha256": "ccb226e19eb01cbf995ee45c9a74e2503e3c1afe35fbb14508d4254ea4859c62",
+        "printed": 17,
+        "pdf": 18,
+        "locator": "Battery Storage Costs 下的 Cost Background 以铭牌能量除以铭牌功率定义单套系统的铭牌时长。表 1 最右列为长时组，依次读有成本记录的系统数和三个均值。数据来自 EIA-860。"
+      },
+      {
+        "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage.pdf#page=9",
+        "sha256": "ccb226e19eb01cbf995ee45c9a74e2503e3c1afe35fbb14508d4254ea4859c62",
+        "printed": 8,
+        "pdf": 9,
+        "locator": "Introduction 区分功率、储能量和时长的单位。"
+      },
+      {
+        "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage.pdf#page=13",
+        "sha256": "ccb226e19eb01cbf995ee45c9a74e2503e3c1afe35fbb14508d4254ea4859c62",
+        "printed": 12,
+        "pdf": 13,
+        "locator": "图 4 的 2018 年区域资料以最大放电功率为分母，缺失时才代用铭牌功率。该图和表 1 的统计口径有别。"
+      }
+    ],
+    "items": [
+      {
+        "prompt": "美国能源信息署 2020 年报告表 1 统计了 2013–2017 年在美国安装且有成本记录的大型电池储能系统。铭牌时长超过 2.0 小时的长时组有 16 套，平均铭牌能量为 23.5 MWh，平均铭牌功率为 6.0 MW，平均铭牌时长为 4.2 小时。用前两个均值相除，按两位有效数字取值。结果能代替表中的平均时长吗？",
+        "answer": "23.5 MWh ÷ 6.0 MW ≈ 3.9 小时，保留两位有效数字。不能据此把 4.2 小时改成 3.9 小时。每套系统的铭牌时长等于自身的铭牌能量除以铭牌功率。先分别求时长再取平均，每套权重相同。对同一组未取整的数据，均值之比等于总能量除以总功率，相当于按功率加权的平均时长。两种平均可以不同。"
+      }
+    ],
+    "boundary": "这是同机构另一本报告的教师读表题。表中均值已经取整，不能据此恢复每套系统的数据或保证实际供电时长。只对照表 1 长时组，不套用图 4 的分母。报告的印刷第 17 页不能标给 2018 年 1 月的新闻网页。"
+  }
+]

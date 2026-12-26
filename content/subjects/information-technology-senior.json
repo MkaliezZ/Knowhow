@@ -5175,6 +5175,21 @@
             "it.senior-combine-divide-and-conquer-subproblems.r712-b9-f158-basic",
             "it.senior-combine-divide-and-conquer-subproblems.r712-b9-f158-transfer"
           ]
+        },
+        {
+          "name": "人教中图版普通高中信息技术",
+          "volume": "选择性必修1 数据与数据结构",
+          "grade": 11,
+          "unit": "第4章 算法与数据结构",
+          "chapter": "4.3.2 递归法的应用 · 印刷第131页 · 用底盘移动衔接两个子任务",
+          "location": "印刷第131页（国家中小学智慧教育平台图138）。书中用汉诺塔把一个搬移任务分成两个规模较小的同类任务，中间单独移动底盘。两题检查三段动作能否衔接及合并时有没有遗漏动作。柱名、盘数和计数记录由题目另设。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8cac5778-82b9-4e9d-b6ed-c488da9d230b.t/zh-CN/1787291662557/transcode/image/138.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8cac5778-82b9-4e9d-b6ed-c488da9d230b&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-combine-divide-and-conquer-subproblems.r755-p131-basic",
+            "it.senior-combine-divide-and-conquer-subproblems.r755-p131-transfer"
+          ]
         }
       ]
     },
@@ -5344,6 +5359,21 @@
           "diagnostic_questions": [
             "it.senior-bound-time-and-auxiliary-space.q1",
             "it.senior-bound-time-and-auxiliary-space.sste-sd-p118-transfer"
+          ]
+        },
+        {
+          "name": "人教中图版普通高中信息技术",
+          "volume": "选择性必修1 数据与数据结构",
+          "grade": 11,
+          "unit": "第4章 算法与数据结构",
+          "chapter": "4.1.3 算法分析 · 印刷第112页 · 分别估算操作量与额外存储",
+          "location": "印刷第112页（国家中小学智慧教育平台图119）。本页区分运行时间和存储空间，表4.1.2列出常见的时间复杂度。题目另设两份统计方案和分半查找记录，只计原始输入之外的额外存储，按题设单位成本估算。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8cac5778-82b9-4e9d-b6ed-c488da9d230b.t/zh-CN/1787291662557/transcode/image/119.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8cac5778-82b9-4e9d-b6ed-c488da9d230b&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-bound-time-and-auxiliary-space.r755-p112-basic",
+            "it.senior-bound-time-and-auxiliary-space.r755-p112-transfer"
           ]
         }
       ]
@@ -5944,6 +5974,21 @@
           "diagnostic_questions": [
             "it.senior-check-mobile-privacy-across-permission-storage-and-export.r712-b4-f133-basic",
             "it.senior-check-mobile-privacy-across-permission-storage-and-export.r712-b4-f133-transfer"
+          ]
+        },
+        {
+          "name": "华东师大版普通高中信息技术",
+          "volume": "必修2 信息系统与社会",
+          "grade": 10,
+          "unit": "第四章 我与信息社会",
+          "chapter": "第二节 了解信息系统的风险与防范措施 · 印刷第131页 · 按使用者与操作核验访问权限",
+          "location": "印刷第131页（国家中小学智慧教育平台图140）。教材区分不同用户能执行的操作，并要求验证社交软件的访问控制。题目另设手机端作品册的浏览、下载和离线副本记录，分别核验在线权限与已保存文件，不预设任何真实应用的默认行为。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3c15ae63-4744-4983-afbd-1fd4f43ddc73.t/zh-CN/1772437685721/transcode/image/140.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3c15ae63-4744-4983-afbd-1fd4f43ddc73&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-check-mobile-privacy-across-permission-storage-and-export.r755-p131-basic",
+            "it.senior-check-mobile-privacy-across-permission-storage-and-export.r755-p131-transfer"
           ]
         }
       ]
@@ -17507,6 +17552,102 @@
       "correct": 1,
       "hint": "分别检查各组是否还要到登记台，再单独统计领取环节。",
       "feedback": "只有订单直达的 30 人省去登记台一站。手机选书后还要换票的 12 人仍须到场。领书台共接待 30＋12＋6＝48 人。"
+    },
+    {
+      "id": "it.senior-check-mobile-privacy-across-permission-storage-and-export.r755-p131-basic",
+      "topic": "it.senior-check-mobile-privacy-across-permission-storage-and-export",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "手机作品册用虚构资料测试。要求组员能在线查看但不能下载，访客不能查看。下列哪份测试记录能同时证明这三项要求在本次测试中都满足？",
+      "options": [
+        "组员能查看且下载被拒，访客查看被拒",
+        "组员能查看且能下载，访客查看被拒",
+        "组员能查看且下载被拒，访客也能查看"
+      ],
+      "correct": 0,
+      "hint": "分别检查组员的两种操作和访客的一种操作。",
+      "feedback": "组员查看应成功，下载应被拒。访客查看也应被拒。只限制下载或只拦住访客都没有满足全部要求。"
+    },
+    {
+      "id": "it.senior-check-mobile-privacy-across-permission-storage-and-export.r755-p131-transfer",
+      "topic": "it.senior-check-mobile-privacy-across-permission-storage-and-export",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "测试手机昨天获准下载一份含模拟姓名的名单。今天管理员取消了下载权限，重新下载被拒，但旧文件断网时仍能打开。现要求交出的文件不含姓名，哪项处理和判断最合适？",
+      "options": [
+        "下载被拒说明旧文件中的姓名已清除，可以直接转发",
+        "旧文件能打开说明限制下载没有生效，只需重新设置在线权限",
+        "新下载已被拦住。把旧副本去掉姓名后另存，核对后只交新文件"
+      ],
+      "correct": 2,
+      "hint": "区分重新从服务端获取文件和读取手机里已有的副本。",
+      "feedback": "重新下载被拒只说明本次下载受限。断网仍能打开的是旧副本。交付时另存不含姓名的版本，核查实际交出的文件，避免错发旧副本。"
+    },
+    {
+      "id": "it.senior-bound-time-and-auxiliary-space.r755-p112-basic",
+      "topic": "it.senior-bound-time-and-auxiliary-space",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "两种方案都能正确汇总 n 条记录。甲用 3n²＋5n 次基本操作，额外用 4 个存储格。乙用 8n＋2 次基本操作，额外用 n＋1 个存储格。每次操作耗时相同。随 n 增大，哪项比较正确？",
+      "options": [
+        "甲的时间和辅助空间都增长得更快",
+        "甲的时间增长得更快，乙的辅助空间增长得更快",
+        "乙的时间和辅助空间都增长得更快"
+      ],
+      "correct": 1,
+      "hint": "把操作次数和存储格数分开，分别找出增长最快的项。",
+      "feedback": "甲的操作次数按平方增长，乙按线性增长。甲只用固定的 4 格，乙需要的额外存储随 n 线性增长。"
+    },
+    {
+      "id": "it.senior-bound-time-and-auxiliary-space.r755-p112-transfer",
+      "topic": "it.senior-bound-time-and-auxiliary-space",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "在有序名册中查找编号。候选人数 n 是 2 的幂，每轮恰好减半，剩 1 人时停止。每轮耗时相同，并新存 1 个等长记录格，直到结束才统一释放。其余变量数量固定。时间和辅助空间分别按什么量级增长？",
+      "options": [
+        "时间按对数增长，辅助空间不变",
+        "时间按线性增长，辅助空间按对数增长",
+        "时间和辅助空间都按对数增长"
+      ],
+      "correct": 2,
+      "hint": "从 8 人和 16 人开始各试一次，记录停止前的轮数和同时保留的格数。",
+      "feedback": "从 n 人减到 1 人要进行 log₂n 轮。每轮用时固定，所有记录格又同时保留，所以耗时和额外存储都按对数增长。"
+    },
+    {
+      "id": "it.senior-combine-divide-and-conquer-subproblems.r755-p131-basic",
+      "topic": "it.senior-combine-divide-and-conquer-subproblems",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": false,
+      "prompt": "甲柱上叠着三个大小不同的圆盘，上小下大，乙、丙两柱是空的。要把盘全移到丙柱，每次只移一个顶盘，大盘不能压小盘。第一段已将两个小盘移到乙柱，最后一段要将它们从乙柱移到丙柱。两段之间该补哪一步？",
+      "options": [
+        "把甲柱底盘移到丙柱",
+        "把甲柱底盘移到乙柱",
+        "把乙柱顶盘移回甲柱"
+      ],
+      "correct": 0,
+      "hint": "先列出第一段完成时三根柱上分别有哪些盘。",
+      "feedback": "两个小盘已经在乙柱，甲柱只剩底盘，丙柱空着。先把底盘放到丙柱，才能把两个小盘叠到它上面。"
+    },
+    {
+      "id": "it.senior-combine-divide-and-conquer-subproblems.r755-p131-transfer",
+      "topic": "it.senior-combine-divide-and-conquer-subproblems",
+      "type": "choice",
+      "textbook_only": true,
+      "transfer": true,
+      "prompt": "机器人用三根柱搬盘，每次只移一个顶盘，大盘不能压小盘。搬 1 个盘要 1 步。搬更多盘时，先把上层盘移到辅助柱，再把底盘移到目标柱，最后把上层盘移到目标柱。已知按此方法搬 3 个盘要 7 步。有人说搬 4 个盘要 14 步，判断正确的是哪项？",
+      "options": [
+        "正确，两个搬 3 个盘的任务共 14 步",
+        "不正确，还要单独搬一次底盘，共 15 步",
+        "不正确，两个子任务都要另搬一次底盘，共 16 步"
+      ],
+      "correct": 1,
+      "hint": "检查两段各 7 步的动作分别涉及哪几个盘。",
+      "feedback": "两个子任务各搬上面三个盘，都没有移动最下面的第四个盘。两段之间还要单独移动一次底盘，合计 7＋1＋7＝15 步。"
     }
   ]
 }

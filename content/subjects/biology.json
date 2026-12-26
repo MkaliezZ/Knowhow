@@ -19533,6 +19533,21 @@
             "biology.inheritance-screening-versus-confirmation-and-base-rate.pep-inheritance-r334-p94-basic",
             "biology.inheritance-screening-versus-confirmation-and-base-rate.pep-inheritance-r334-p94-transfer"
           ]
+        },
+        {
+          "name": "英格兰公共卫生署（为英国 NHS 编制的公众读本）",
+          "volume": "NHS breast screening: Helping you decide · February 2021",
+          "grade": 10,
+          "unit": "匿名统计资料阅读",
+          "chapter": "Breast screening results · 印刷第3页 · 辨别复查人数与后续确认人数",
+          "location": "印刷第3页（PDF文件第3页）。该页举例说明每100人中约4人被请回复查，其中1人获后续确认。基础题辨别人数的包含关系，迁移题另设两组匿名计数。只读这份历史读本的统计示例，不推断个人情况或提供医学建议。第3页属于英国读本，不给美国国家癌症研究所网页补页码。",
+          "reference": "https://phescreening.blog.gov.uk/wp-content/uploads/sites/152/2021/02/BSP01-plain-text-A4-PDF-Feb-2021.pdf#page=3",
+          "reader": "https://phescreening.blog.gov.uk/wp-content/uploads/sites/152/2021/02/BSP01-plain-text-A4-PDF-Feb-2021.pdf",
+          "band": "高中",
+          "diagnostic_questions": [
+            "biology.inheritance-screening-versus-confirmation-and-base-rate.r755-p3-basic",
+            "biology.inheritance-screening-versus-confirmation-and-base-rate.r755-p3-transfer"
+          ]
         }
       ]
     },
@@ -220832,6 +220847,38 @@
       "correct": 2,
       "hint": "把材料性质、接触条件和观察结果分成三栏。",
       "feedback": "接触记录说明两个情景有差别。要报告实际结果，还缺对色迹的观察记录。"
+    },
+    {
+      "id": "biology.inheritance-screening-versus-confirmation-and-base-rate.r755-p3-basic",
+      "topic": "biology.inheritance-screening-versus-confirmation-and-base-rate",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一份公众读本用100人作例子，约96人无须进一步检查，约4人被请回复查。复查的4人中有1人后来获确认。按示例中的整数，怎样画分组图才不漏人、不重复计数？",
+      "options": [
+        "先分成96人和4人，再从4人中标出获确认的1人",
+        "先分成96人和4人，再从96人中标出获确认的1人",
+        "把96人、4人和获确认的1人画成三组互不重叠的人"
+      ],
+      "correct": 0,
+      "hint": "看“4人中有1人”里的“中”字，再找出互不重叠的两组。",
+      "feedback": "96人和4人已合成100人。获确认的1人属于复查组，不能再加。读本中的约数是统计示例，不能直接套到其他人群。"
+    },
+    {
+      "id": "biology.inheritance-screening-versus-confirmation-and-base-rate.r755-p3-transfer",
+      "topic": "biology.inheritance-screening-versus-confirmation-and-base-rate",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "两张虚构匿名表记录同一项筛查。甲表共200人，20人复查，其中4人获确认。乙表共100人，10人复查，其中3人获确认。只比较复查者中获确认的比例，哪项正确？",
+      "options": [
+        "甲表更高，因为甲表有4人获确认，乙表只有3人",
+        "乙表更高，甲表为20%，乙表为30%",
+        "两表一样高，因为两表的复查人数都占各自总人数的10%"
+      ],
+      "correct": 1,
+      "hint": "先圈出题目限定的那一组人，再确定两张表各自的分母。",
+      "feedback": "分母取各表的复查人数。甲表为4÷20＝20%，乙表为3÷10＝30%。只看确认人数或复查人数占总人数的比例，都没有回答这个问题。"
     }
   ]
 }

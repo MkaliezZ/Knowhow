@@ -27972,6 +27972,21 @@
             "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-basic",
             "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-transfer"
           ]
+        },
+        {
+          "name": "Atmospheric Chemistry and Physics（高三地理专题阅读）",
+          "volume": "Temporally resolved sectoral and regional contributions to air pollution in Beijing: informing short-term emission controls",
+          "grade": 12,
+          "unit": "选修4 环境保护",
+          "chapter": "北京颗粒物模拟 · 印刷第4475页 · 比较来源和时间",
+          "location": "印刷第4475页（PDF文件第5页）。图4比较2014年10月至11月不同来源区域单日排放变化对北京的模拟影响。正文举出10月22日远邻、23日近邻和25日本地的排放与一次污染过程的联系。题目另设课堂观测卡。",
+          "reference": "https://acp.copernicus.org/articles/21/4471/2021/acp-21-4471-2021.pdf#page=5",
+          "reader": "https://acp.copernicus.org/articles/21/4471/2021/",
+          "band": "高中",
+          "diagnostic_questions": [
+            "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r755-p4475-basic",
+            "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r755-p4475-transfer"
+          ]
         }
       ]
     },
@@ -28028,6 +28043,21 @@
           "diagnostic_questions": [
             "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-basic",
             "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-transfer"
+          ]
+        },
+        {
+          "name": "Atmospheric Chemistry and Physics（高三地理专题阅读）",
+          "volume": "Temporally resolved sectoral and regional contributions to air pollution in Beijing: informing short-term emission controls",
+          "grade": 12,
+          "unit": "选修4 环境保护",
+          "chapter": "北京颗粒物模拟 · 印刷第4480页 · 固定条件比较治理情景",
+          "location": "印刷第4480页（PDF文件第10页）。正文比较2014年10月24日北京PM₂.₅日均浓度的模拟情景。交通排放削减60%，电力部门不变时浓度由343降至323，电力部门先减排20%时由327降至300，单位均为微克/立方米。四个值均为模型结果。",
+          "reference": "https://acp.copernicus.org/articles/21/4471/2021/acp-21-4471-2021.pdf#page=10",
+          "reader": "https://acp.copernicus.org/articles/21/4471/2021/",
+          "band": "高中",
+          "diagnostic_questions": [
+            "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r755-p4480-basic",
+            "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r755-p4480-transfer"
           ]
         }
       ]
@@ -252881,6 +252911,70 @@
       "correct": 1,
       "hint": "换了视向而没有换观察点，分别判断左右和远近。",
       "feedback": "东北方在朝北者的右前方、朝东者的左前方。站位不变，岛与山峰到观察者的距离顺序不变。"
+    },
+    {
+      "id": "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r755-p4475-basic",
+      "topic": "geography.china-winter-regional-smog-process-emissions-weather-and-transport",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "研究团队模拟2014年10月北京一次细颗粒物污染过程，关联到远邻地区10月22日、近邻地区23日和北京本地25日的排放。这三个日期标的是排放日。哪种读法有依据？",
+      "options": [
+        "三地监测站一定在各自的排放日测到了最高浓度",
+        "较早的外地排放和较晚的本地排放可能影响北京同一次污染过程",
+        "远邻排放日最早，所以远邻对北京的贡献一定最大"
+      ],
+      "correct": 1,
+      "hint": "先看日期旁边写的是排放还是监测。",
+      "feedback": "三个日期属于不同来源的排放。输送需要时间，较早的排放可能在后来影响北京。仅凭日期无法排列贡献大小，也无法确定各地监测峰值。"
+    },
+    {
+      "id": "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r755-p4475-transfer",
+      "topic": "geography.china-winter-regional-smog-process-emissions-weather-and-transport",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "同学想用课堂观测卡检查一次外地输送是否可能影响北京。北京站在25日傍晚浓度升高。哪种补充记录最有助于核对来向和时间先后？",
+      "options": [
+        "只补北京站25日全日的平均浓度",
+        "只补各地25日有多少辆车上路",
+        "补沿途各站此前几天至25日傍晚的逐时浓度，并把同时段的风向与风速对齐"
+      ],
+      "correct": 2,
+      "hint": "能否在同一条时间轴上看见来向、移动与先后？",
+      "feedback": "沿途站点的先后变化与风场可以互相核对。日均值会抹去时序，车流量也不能直接给出输送方向。这些线索还不能单独确定各来源的贡献。"
+    },
+    {
+      "id": "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r755-p4480-basic",
+      "topic": "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "模拟中，交通排放都从原水平减少60%。电力排放不变时，北京PM₂.₅日均浓度从343降至323。电力排放已减少20%时，从327降至300。单位都是微克/立方米。哪项比较保持了每组的电力条件？",
+      "options": [
+        "两组中的交通减排分别对应浓度下降20和27微克/立方米",
+        "第二组交通减排单独使浓度下降43微克/立方米",
+        "两组的交通排放降幅相同，浓度降幅也都应是60%"
+      ],
+      "correct": 0,
+      "hint": "在每组内分别用起点减去终点。",
+      "feedback": "第一组是343减323，第二组是327减300。跨组用343减300同时改变了交通和电力条件，不能把差值全算给交通。"
+    },
+    {
+      "id": "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r755-p4480-transfer",
+      "topic": "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "模型中，北京PM₂.₅日均浓度在基准情景为343，交通和电力排放分别减少60%和20%时为300，单位都是微克/立方米。有人据此在治理简报中称“现场已测得浓度下降43微克/立方米，全部来自交通限排”。哪种修订最合适？",
+      "options": [
+        "保留原句，两个数相减的结果确实是43",
+        "写成两部门共同减排情景与基准情景的模拟差值，另查执行记录和可比气象条件下的实测数据",
+        "把43改写为交通排放下降43%，就能表示现场成效"
+      ],
+      "correct": 1,
+      "hint": "核对这两个数怎样得到，以及两种情景有几项条件变化。",
+      "feedback": "343和300来自模拟，两个部门的排放条件都变了。核查实际执行与观测数据，才能进一步评价治理效果。浓度差与排放百分比也不能互换。"
     }
   ]
 }

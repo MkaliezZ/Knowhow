@@ -1,0 +1,55 @@
+{
+  "id": "V206",
+  "topic": "science.ephemeral-tide-repeat-record",
+  "kind": "data",
+  "counts_as_original": false,
+  "printed": null,
+  "pdf": null,
+  "source": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+  "projection_sha256": "603d4a675505500e9ea928b28dcbb250b67723cc1a48823c1d6985dbfc4e9528",
+  "comparison": "用 handoff/R753/tide.csv 前 13 条观测重建原表。每条按顺序补入同站查询的 uhslc_id、version、gloss_id、ssc_id、reference_datum 五列，重建扩展表。两表均含列名、单位和 13 行实测值，以英文逗号分隔，逐行以 LF 结尾。扩展表前四列的 SHA-256 与原登记一致。",
+  "identity": {
+    "station_name": "Quarry Bay",
+    "record_id": "3292",
+    "uhslc_id": "329",
+    "version": "B",
+    "gloss_id": "77",
+    "ssc_id": "quar",
+    "reference_datum": "station zero"
+  },
+  "begin": "2023-06-01T00:00:00Z",
+  "end": "2023-06-01T12:00:00Z",
+  "count": 13,
+  "unit": "millimeters",
+  "sources": [
+    {
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id,uhslc_id,version,gloss_id,ssc_id,reference_datum&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+      "sha256": "1ac718a92994ebd49b7c74ae76109227b2386220059dc47ffad90b0494e683c8",
+      "printed": null,
+      "pdf": null,
+      "locator": "扩展同一 ERDDAP 查询，最后五列依次为 UHSLC 站号、版本、GLOSS 编号、SSC 标识和参考零点，13 行均一致。"
+    },
+    {
+      "url": "https://uhslc.soest.hawaii.edu/erddap/info/global_hourly_rqds/index.csv",
+      "sha256": "bec1db499d3f38e76549d38a00691f2fa9bba632d5c042a303cc9542932393f4",
+      "printed": null,
+      "pdf": null,
+      "locator": "global_hourly_rqds 变量说明。sea_level 的 source 指现场潮位仪观测，单位毫米。reference_datum 是观测参考零点。"
+    },
+    {
+      "url": "https://www.bodc.ac.uk/resources/inventories/gloss_handbook/stations/77/",
+      "sha256": "f20d5778a72210af7ffa7e1a237fd027307b38140454e46884ece4f30c490dcf",
+      "printed": null,
+      "pdf": null,
+      "locator": "GLOSS 77 号站 Quarry Bay，PSMSL 编号 1674。Benchmark relationships 将 TGZ 记为 Admiralty chart datum。网页末尾标注 1997-12-04 更新。"
+    },
+    {
+      "url": "https://psmsl.org/data/obtaining/stations/1674.php",
+      "sha256": "4d73b1ed8e9efee39c5c50e08c3f538e6810f11733dfdf5ec90499dbda167d83",
+      "printed": null,
+      "pdf": null,
+      "locator": "PSMSL 1674 号站 Quarry Bay。Research Quality Data 指向 UHSLC 329 站的逐时及每日数据，链接锚点为 uh329a，仅用于核对站号。B 版由逐时查询的 version 字段确认。"
+    }
+  ],
+  "boundary": "原查询与扩展查询来自同一组实测记录，每个时刻只计一次。1997 年站表不能单独证明 2023 年 B 版发布序列已换算到海图基准。保留 station zero，不作跨基准水位换算。整点样本不能确定精确高潮时刻，也不能用于预报下一次涨潮。未找到这 13 行的对应印刷页。"
+}

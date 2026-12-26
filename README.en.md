@@ -19,15 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R754 (development)
+## Current status · R755 (development)
 
-The core graph contains **27,434 topics**, **156,924 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 508 diagnostic questions.
+The core graph contains **27,434 topics**, **156,932 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 508 diagnostic questions.
+
+**R755 science, computing, chemistry, biology and geography** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R755/Knowhow-R755-handoff.zip) · [Guide](handoff/R755/README.md) · [Pair index](handoff/R755/review.csv) · [Source comparison](handoff/R755/source-check.csv)
+
+**Ten pairs add 20 questions**. Primary students revise a boat sketch and trace the paths of air and water. Older students compare runtime and memory use, check file permissions, assess research evidence and interpret screening counts. A Beijing air quality model lets them test a claim about emission cuts. The review sheet reuses 20 questions in eight same-subject and two cross-subject pairs.
+
+Extract the archive and open `index.html`. Move the Tower of Hanoi disks one step at a time, or hold one sector’s emissions fixed while comparing the other. Share only the `student` folder with students. We rechecked 21 entries across these five subjects. All ten new pairs cite printed pages in other publications. Of the [194 original entries still open](handoff/R754/remaining.json), **54 now have alternate practice**. The math and English banks and release R744 are unchanged.
 
 **R754 primary science, senior biology and information technology** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R754/Knowhow-R754-handoff.zip) · [Guide](handoff/R754/README.md) · [Pair index](handoff/R754/review.csv)
 
 **Nine pairs cover 18 questions**. Primary students read a picture book about animals and follow a diagram of a pencil holder. Grade 11 students use four glossary entries to interpret evidence. Grade 12 students compare packing strategies, binary tree traversals and ordering systems. Science and computing add 10 questions. Eight existing biology questions now have page references and curriculum mappings. The review sheet draws 22 existing questions into seven same-subject and four cross-subject pairs.
 
-Open `index.html` after extraction. Teachers can try packing a knapsack in `choices.html` or compare morning and evening dissolved oxygen readings in `river.html`. Share only the `student` folder with students. **Six original pages were verified**. The three computing pairs use other volumes. [194 original source entries remain open](handoff/R754/remaining.json), including 44 with alternate practice. [The 21 math and English entries](handoff/R754/priority.csv) list the evidence still needed. Both banks and release R744 are unchanged.
+Open `index.html` after extraction. Teachers can try packing a knapsack in `choices.html` or compare morning and evening dissolved oxygen readings in `river.html`. Share only the `student` folder with students. **Six original pages were verified**. The three computing pairs use other volumes. At R754, [194 original entries were open](handoff/R754/remaining.json), including 44 with alternate practice. [The 21 math and English entries](handoff/R754/priority.csv) list the evidence still needed. Both banks and release R744 are unchanged.
 
 **R753 primary science and senior geography** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R753/Knowhow-R753-handoff.zip) · [Guide](handoff/R753/README.md) · [Pair index](handoff/R753/review.csv)
 
@@ -331,6 +337,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R755 handoff](handoff/R755/README.md) · [Five-subject offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R755/Knowhow-R755-handoff.zip) · [Source comparison](handoff/R755/source-check.csv)
 - [R754 handoff](handoff/R754/README.md) · [Offline science, biology and computing workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R754/Knowhow-R754-handoff.zip) · [Pair index](handoff/R754/review.csv)
 - [R753 handoff](handoff/R753/README.md) · [Offline primary science and senior geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R753/Knowhow-R753-handoff.zip) · [Pair index](handoff/R753/review.csv)
 - [R752 handoff](handoff/R752/README.md) · [Offline senior geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R752/Knowhow-R752-handoff.zip) · [Pair index](handoff/R752/review.csv)

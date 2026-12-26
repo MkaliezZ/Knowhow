@@ -33033,6 +33033,21 @@
             "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r739-web-chm395-basic",
             "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r739-web-chm395-transfer"
           ]
+        },
+        {
+          "name": "美国国家科学院、工程院和医学院（研究报告摘要）",
+          "volume": "Reproducibility and Replicability in Science · Consensus Study Report Highlights",
+          "grade": 12,
+          "unit": "化学研究文献阅读",
+          "chapter": "Reproducibility 与 Replicability · 印刷第2页 · 从数据来源判断证据能否独立",
+          "location": "印刷第2页（PDF文件第2页）。该页区分用原数据和原代码复算与用独立数据研究同一问题，提醒读者注意单次结果的解释范围。材料质量数据与论文评议情境为课堂另设。第2页属于该报告摘要，不能补作多伦多大学 CHM395 指南的页码。",
+          "reference": "https://nap.nationalacademies.org/resource/25303/R%26R.pdf#page=2",
+          "reader": "https://nap.nationalacademies.org/resource/25303/R%26R.pdf",
+          "band": "高中",
+          "diagnostic_questions": [
+            "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r755-p2-basic",
+            "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r755-p2-transfer"
+          ]
         }
       ]
     },
@@ -200143,6 +200158,38 @@
       "correct": 1,
       "hint": "列出运行时的功率要求，并把任务实际消耗和需要保留的电能分开记账。",
       "feedback": "任务耗电为 1.5×2＝3.0 MWh，加上备用共需至少 3.3 MWh。甲供完后没有备用，丙的功率不足。乙的持续功率符合要求，供完还余 0.3 MWh。"
+    },
+    {
+      "id": "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r755-p2-basic",
+      "topic": "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "某化学论文报告一批材料的平均质量为12.0克。编辑拿到作者的原始质量表和计算程序，按原条件复算也得12.0克。把这条结果写进评议表，哪种说法准确？",
+      "options": [
+        "已有两批独立样品的平均质量都为12.0克",
+        "同一批记录的平均值能复算出来，还缺独立数据的检验",
+        "编辑不属于作者团队，所以这次复算增加了一批独立数据"
+      ],
+      "correct": 1,
+      "hint": "把核对结果的人和产生原始记录的样品分开看。",
+      "feedback": "编辑用的是原表和原程序。12.0克能复算出来，但两次计算只用了一批记录。换了计算者不会增加一批实测数据。"
+    },
+    {
+      "id": "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r755-p2-transfer",
+      "topic": "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "一篇材料化学论文称，在规定条件下甲的熔点低于乙。另一个团队用独立取得的新数据研究同一问题，报告甲、乙熔点相同。只看这两篇报告，哪条点评最有依据？",
+      "options": [
+        "这一次结果不同，足以认定首篇报告的原始数据有误",
+        "新研究没有用原表，不能给首篇结论提供任何检验",
+        "独立研究这次未得到相同结论，还要核对条件和测量差异才能解释分歧"
+      ],
+      "correct": 2,
+      "hint": "先看第二篇是否提供了独立证据，再看这份证据能否直接说明分歧的原因。",
+      "feedback": "第二组数据独立，得到的相等关系与原报告的大小关系不同。一次不一致值得追查，现有材料还不能确定原因，也不足以断言首篇原始记录有错。"
     }
   ]
 }
