@@ -1,4 +1,4 @@
-"""Resolve the R733 workbook pages, check whole pools and resume one pair per learner and page."""
+"""Resolve an R733 or R734 workbook pages, check whole pools and resume one pair per learner and page."""
 import argparse
 from collections import Counter
 from contextlib import nullcontext
@@ -17,7 +17,6 @@ from check_r732_sessions import lookup
 
 
 BATCH = ROOT / 'handoff/R733'
-ARCHIVE = BATCH / 'Knowhow-R733-handoff.zip'
 EXPECTED = {'M1': 17, 'M2': 25, 'M3': 22, 'M4': 8, 'M5': 35, 'M6': 34, 'M7': 194, 'M8': 424, 'M9': 295,
             'E4': 26, 'E5': 42, 'E6': 26, 'E8': 1, 'E9': 5}
 OPENINGS = {'M8-0230': ('123', '130', 'M0731'), 'M8-0263': ('137', '144', 'M0751')}
@@ -72,8 +71,11 @@ def corrected(code, old, aliases, card, change):
     return dict(old, **after)
 
 
-def records():
-    data = workbook(ARCHIVE)
+def records(revision='R733'):
+    if revision not in ('R733', 'R734'):
+        raise ValueError(revision)
+    folder = BATCH.parent / revision
+    data = workbook(folder / f'Knowhow-{revision}-handoff.zip')
     pending = originals()
     changes = read(BATCH / 'changes.json')
     if changes.keys() != OPENINGS.keys():
@@ -86,6 +88,15 @@ def records():
         classroom.update(lessons)
     if len(classroom) != 395 or classroom.keys() != {k for k in pending if k.startswith(('M9-', 'E'))}:
         raise ValueError('Classroom supplements must cover grade-nine math and all English pages')
+
+    if revision == 'R734':
+        for suffix in ('1', '2', '3', '4', '5', '6', '7', '8a', '8b'):
+            batch = read(folder / f'math{suffix}.json')
+            if batch.keys() & classroom.keys() or any(not k.startswith('M'+suffix[0]+'-') for k in batch):
+                raise ValueError(f'{suffix}: invalid or repeated classroom ID')
+            classroom.update(batch)
+        if classroom.keys() != pending.keys():
+            raise ValueError('Missing lesson')
 
     keys = {row['topic'] for row, _ in pending.values()}
     bank, topics = {}, {}
@@ -143,13 +154,13 @@ def records():
     return inputs, bank, changes
 
 
-def run(executable):
-    inputs, bank, changes = records()
+def run(executable, revision='R733'):
+    inputs, bank, changes = records(revision)
     sessions = {}
     with tempfile.TemporaryDirectory() as directory, patch('check_r689_sessions.tempfile') as storage:
         storage.TemporaryDirectory.side_effect = lambda: nullcontext(directory)
         with serve(executable) as api:
-            profiles = {grade: api('learners', nickname=f'R733 {grade} 年级')['id'] for grade in range(1, 10)}
+            profiles = {grade: api('learners', nickname=f'{revision} {grade} 年级')['id'] for grade in range(1, 10)}
             if len(set(profiles.values())) != 9:
                 raise ValueError('Expected distinct grade profiles')
             for code, args in inputs.items():
@@ -182,7 +193,8 @@ def run(executable):
                     raise ValueError(f'{code}: incorrect completion after restart')
                 answers.add(paused['next']['id'])
         saved(directory, sessions)
-    print('R733 OK · 1154 pages, 1161 aliases, 395 classroom pairs, 9 grades, '
+    pairs = 1154 if revision == 'R734' else 395
+    print(f'{revision} OK · 1154 pages, 1161 aliases, {pairs} classroom pairs, 9 grades, '
           '6926 invalid selections rejected (including two obsolete chapter names), '
           '1154 stored pools and resumptions, 2308 graded answers')
 
@@ -190,4 +202,6 @@ def run(executable):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('executable', type=Path)
-    run(parser.parse_args().executable.resolve())
+    parser.add_argument('--revision', choices=('R733', 'R734'), default='R733')
+    args = parser.parse_args()
+    run(args.executable.resolve(), args.revision)

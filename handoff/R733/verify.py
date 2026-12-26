@@ -44,7 +44,7 @@ def span(url, pages, sources):
             yield target
 
 
-def contents(z, sources):
+def contents(z, sources, *, classroom_count=790):
     changes = json.loads((HERE/'changes.json').read_bytes())
     check(set(changes) == {'M8-0230', 'M8-0263'}, 'Chapter corrections')
     manifest = json.loads(z.read('sha256.json'))
@@ -54,11 +54,11 @@ def contents(z, sources):
     teacher, student = embedded(z, 'index.html'), embedded(z, 'student/练习.html')
     check(set(student) == {'rows', 'questions'} and teacher['questions'] == student['questions'], 'Student data')
     questions, answers = student['questions'], teacher['solutions']
-    check(questions.keys() == answers.keys() and len(questions) == 3088, 'Missing solutions')
+    check(questions.keys() == answers.keys() and len(questions) == 2298 + classroom_count, 'Missing solutions')
     check(len(teacher['rows']) == len(student['rows']) == 1154, 'Group totals')
     check(len({r['id'] for r in teacher['rows']}) == 1154, 'Duplicate ID')
-    tasks = worksheet(z, 'student/课堂题', 790, (1,))
-    keys = worksheet(z, 'teacher/课堂答案', 790, (1,))
+    tasks = worksheet(z, 'student/课堂题', classroom_count, (1,))
+    keys = worksheet(z, 'teacher/课堂答案', classroom_count, (1,))
     bank = worksheet(z, 'student/题库练习', 2298)
     solutions = worksheet(z, 'teacher/题库答案', 2298)
     recordings = worksheet(z, 'teacher/听力原文', 34)

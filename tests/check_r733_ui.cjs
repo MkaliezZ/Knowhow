@@ -6,14 +6,17 @@ const {readFileSync} = require('node:fs');
 const path = require('node:path');
 const {JSDOM} = require('jsdom');
 
-const cwd = path.resolve(__dirname, '../handoff/R733');
+const full = process.argv[2]==='R734';
+assert(!process.argv[2] || full, 'Expected no argument or R734');
+const revision=full?'R734':'R733';
+const cwd = path.resolve(__dirname, '../handoff/'+revision);
 const teacher = 'index.html', student = 'student/练习.html';
 const parts = readFileSync(path.join(cwd, 'workbook.html.in'), 'utf8').split('<!--data-->');
 assert.equal(parts.length, 2);
 const [head, tail] = parts;
 const files = JSON.parse(execFileSync('python3.13', ['-B', '-c', `
 import json, zipfile
-with zipfile.ZipFile('Knowhow-R733-handoff.zip') as z:
+with zipfile.ZipFile('Knowhow-${revision}-handoff.zip') as z:
     media = []
     for name in z.namelist():
         if name.startswith('student/') and name.endswith(('.wav', '.svg')):
@@ -37,14 +40,15 @@ const {rows, questions, solutions}=staff;
 const publicFields='id pick alias aliases grade subject title edition volume unit chapter place printed ordinal image pdf kind classroom bank'.split(' ');
 const chapterOpeners=new Map([['M8-0230',['123','130']],['M8-0263',['137','144']]]);
 const modes=['classroom','bank'];
-const hasTask=r=>r.subject==='英语'||r.grade===9;
+const earlier=r=>r.subject==='英语'||r.grade===9;
+const hasTask=r=>full||earlier(r);
 const defaultMode=r=>hasTask(r)?'classroom':'bank';
 assert.equal(rows.length,1154);
-assert.equal(rows.filter(hasTask).length,395);
+assert.equal(rows.filter(hasTask).length,full?1154:395);
 const aliases=rows.flatMap(r=>r.aliases);
 assert.equal(aliases.length,1161);
 assert.equal(new Set(aliases).size,1161);
-assert.equal(new Set(rows.flatMap(r=>r.classroom)).size,790);
+assert.equal(new Set(rows.flatMap(r=>r.classroom)).size,full?2308:790);
 assert.equal(rows.filter(r=>r.bank.length>2).length,7);
 assert.equal(Math.max(...rows.map(r=>r.bank.length)),49);
 assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
@@ -220,16 +224,45 @@ function exercise(name,base) {
   get('reset').click();
   count(rows);
   const tasks=rows.filter(hasTask);
-  change('tasks','classroom');
-  count(tasks);
+  if(full){
+    change('tasks','new');
+    const fresh=rows.filter(r=>!earlier(r));
+    assert.equal(fresh.length,759);
+    count(fresh);
+    change('grade','1');count(fresh.filter(r=>r.grade===1));
+    change('grade','');
+    change('subject','英语');count([]);
+    get('reset').click();
+    if(staffMode){
+      for(const [mode,filter,total] of [['early',r=>r.grade<r.main,7],['review',r=>r.grade>r.main,59],
+                                      ['match',r=>r.grade===r.main,1088]]){
+        change('tasks',mode);
+        const matching=rows.filter(filter);
+        assert.equal(matching.length,total);
+        count(matching);card(matching[0]);
+      }
+      get('reset').click();
+    }else assert.deepEqual(all('#tasks option').map(o=>o.value),['','new','prior']);
+    for(const id of ['M1-0026','M2-0136','M5-0168','M8-0230']){
+      const r=rows.find(x=>x.id===id);
+      change('search',r.classroom[1]);count([r]);card(r);
+      jump(id+'/bank');card(r,'bank');
+      jump(id+'/classroom');card(r,'classroom');
+    }
+    change('search',g.id+' '+questions[g.bank[0]].prompt);
+    count([g]);card(g,'bank');
+    get('reset').click();
+  }
+  change('tasks',full?'prior':'classroom');
+  count(rows.filter(earlier));
   change('subject','数学');
   count(rows.filter(r=>r.subject==='数学'&&r.grade===9));
   change('grade','7');
   count([]);
   change('tasks','');
   count(subset);
-  card(subset[0],'bank');
-  assert(!get('classroom'));
+  card(subset[0]);
+  assert.equal(!!get('classroom'),full);
   get('reset').click();
   for (const [field,label] of [['printed',p=>'第 '+p+' 页'],['ordinal',p=>'页序 '+p],['image',p=>'图 '+p],['pdf',p=>'PDF '+p]]) {
     // Exercise each distinct single-page search against the archived fields.
@@ -246,7 +279,7 @@ function exercise(name,base) {
     assert(r,code);
     for(const term of ['页序'+ordinal,'页序 '+ordinal,code+' 图 '+image,r.alias+' 页序 '+ordinal]){
       change('search',term);
-      count([r]);card(r,'bank');
+      count([r]);card(r);
     }
     for(const term of ['第'+ordinal+'页','印刷第 '+ordinal+' 页','图'+ordinal,'页序'+image]){
       change('search',code+' '+term);
@@ -279,8 +312,8 @@ function exercise(name,base) {
     card(alias,'bank');
   }
   jump(g.id);
-  card(g,'bank');
-  for(const bad of ['unknown',g.id+'/classroom',g.id+'/supplement',g.id+'/toString',g.id+'/bank/extra']){
+  card(g);
+  for(const bad of ['unknown',g.id+(full?'/invalid':'/classroom'),g.id+'/supplement',g.id+'/toString',g.id+'/bank/extra']){
     jump(bad);count([]);
   }
   const sound=rows.find(r=>r.bank.some(n=>questions[n].audio))||tasks[0];
@@ -343,6 +376,6 @@ function exercise(name,base) {
   w.close();
   console.log(base+name+' · '+rows.length+' groups, selectors, URLs, controls and print rules OK');
 }
-for(const base of ['https://book.invalid/R733/','file:///R733/']){
+for(const base of ['https://book.invalid/'+revision+'/','file:///'+revision+'/']){
   exercise(student,base);exercise(teacher,base);
 }
