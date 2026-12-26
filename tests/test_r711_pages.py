@@ -78,12 +78,14 @@ class PageReview(unittest.TestCase):
     def test_cross_readings_keep_their_unassigned_entry(self):
         tasks = read(ROOT / 'content/practice/politics-cross-reading.json')
         self.assertEqual(len(tasks), 18)
-        # R745 also pairs the lift discussion on p. 40. Check its new
-        # placement independently while preserving all five R711 matches.
-        lift, = [p for p in read(ROOT / 'handoff/R745/pages.json') if p['id'] == 'V099']
-        self.assertEqual(lift['printed'], 40)
+        # Check both later placements separately from the five R711 matches.
+        additions = {}
+        for revision, code, printed in [('R745', 'V099', 40), ('R746', 'V097', 104)]:
+            page, = [p for p in read(ROOT / f'handoff/{revision}/pages.json') if p['id'] == code]
+            self.assertEqual(page['printed'], printed)
+            additions[page['topic'], page['reference']] = page
         shared = 0
-        added = 0
+        matched = set()
         for row in tasks:
             entries = self.topics[row['topic']]['editions']
             on_page = [e for e in entries if e['volume'] == row['volume'] and
@@ -92,17 +94,20 @@ class PageReview(unittest.TestCase):
             self.assertTrue(original['location'])
             if len(on_page) > 1:
                 self.assertEqual(len(on_page), 2)
-                if (row['topic'], row['reference']) == (lift['topic'], lift['reference']):
+                key = row['topic'], row['reference']
+                if key in additions:
                     paired, = [e for e in on_page if e.get('diagnostic_questions')]
-                    self.assertEqual(paired['chapter'], lift['chapter'])
-                    self.assertEqual(paired['diagnostic_questions'], lift['questions'])
-                    added += 1
+                    self.assertEqual(paired['chapter'], additions[key]['chapter'])
+                    self.assertEqual(paired['diagnostic_questions'], additions[key]['questions'])
+                    self.assertNotIn(key, matched)
+                    matched.add(key)
                     continue
                 shared += 1
                 self.assertTrue(any(p['topic'] == row['topic'] and p['reference'] == row['reference']
                                     for p in self.other))
         self.assertEqual(shared, 5)
-        self.assertEqual(added, 1)
+        self.assertEqual(len(additions), 2)
+        self.assertEqual(matched, additions.keys())
 
     def test_politics_earlier_grade_requires_a_bridge_and_an_original(self):
         check = VERIFY['politics_check']

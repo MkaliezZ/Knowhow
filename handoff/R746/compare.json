@@ -1,0 +1,128 @@
+{
+  "id": "V065",
+  "topic": "politics.revolution-stage-and-social-system",
+  "grade": 10,
+  "topic_grade": 10,
+  "kind": "comparison",
+  "counts_as_textbook_page": false,
+  "original": {
+    "name": "中央纪委国家监委（专题阅读）",
+    "volume": "中国共产党一百年大事记",
+    "reference": "https://www.ccdi.gov.cn/special/jdybzn/yaowen_jdybn/202106/t20210628_244895.html",
+    "printed": null,
+    "pdf": null,
+    "sha256": null,
+    "access": "中央纪委国家监委网站的公开检索摘录标注来源为新华社。未直接取得原网页全文，无法核对整篇内容及文件摘要。"
+  },
+  "name": "人民日报海外版",
+  "volume": "2021年6月28日第11290号",
+  "publisher": "人民日报社",
+  "author": "中共中央党史和文献研究院",
+  "title": "中国共产党一百年大事记（1921年7月—2021年6月）之一",
+  "unit": "必修1 中国特色社会主义",
+  "chapter": "第11版 要闻 · 对读国家成立与社会主义改造的纪事",
+  "printed": 11,
+  "leaf": 1,
+  "reference": "https://paper.people.com.cn/rmrbhwb/images/2021-06/28/11/rmrbhwb2021062811.pdf#page=1",
+  "sha256": "47e5a64025d238b334e941ce49e60dda7d92ee7d4fbdd8e8accfd82d9474fe99",
+  "reason": "第11版接第10版的1949年纪事，起于3月23日，止于1958年11月2日至10日条。1949年的年份标题在第10版，1956年的年份标题在第11版。第11版的成立典礼、北京庆祝大会和中共八大三条可在同一版面对读。页码只属于这份报纸，中央纪委国家监委网站的原登记仍未分页。不同载体与另行出版的单行本不通用版次。",
+  "sources": [
+    {
+      "url": "https://paper.people.com.cn/rmrbhwb/images/2021-06/28/11/rmrbhwb2021062811.pdf#page=1",
+      "locator": "第11版要闻，第1栏10月1日记成立典礼，第4栏1956年1月15日记北京的合作化、公私合营及年底进展，第5栏9月15日至27日记中共八大判断。末有未完待续和新华社北京6月27日电。",
+      "sha256": "47e5a64025d238b334e941ce49e60dda7d92ee7d4fbdd8e8accfd82d9474fe99",
+      "printed": 11,
+      "pdf": 1
+    },
+    {
+      "url": "https://paper.people.com.cn/rmrbhwb/images/2021-06/28/01/rmrbhwb2021062801.pdf#page=1",
+      "locator": "报头为2021年6月28日星期一，人民日报社出版，第11290号，共12版。导读列本期大事记之一在第4、9、10、11版。",
+      "sha256": "fe0d1a6268e8a5a686ca813e47649ca9e9ede233f1f1fe9f12c7203cebc3f88b",
+      "printed": 1,
+      "pdf": 1
+    },
+    {
+      "url": "https://paper.people.com.cn/rmrbhwb/images/2021-06/28/04/rmrbhwb2021062804.pdf#page=1",
+      "locator": "首刊页题名、起讫年月、之一和作者署名，正文始于1840年以后。",
+      "sha256": "82221d31dc1236c5ef32cded79a177a92ea90fe661cff97e765adc4b92ab5a3d",
+      "printed": 4,
+      "pdf": 1
+    },
+    {
+      "url": "https://paper.people.com.cn/rmrbhwb/images/2021-06/28/09/rmrbhwb2021062809.pdf#page=1",
+      "locator": "第9版接第4版，续载大事记。",
+      "sha256": "2f33783952c00b4b6c58d8b03c5e341b9df8e37aef1fddc0f2a75b2c0f0c5521",
+      "printed": 9,
+      "pdf": 1
+    },
+    {
+      "url": "https://paper.people.com.cn/rmrbhwb/images/2021-06/28/10/rmrbhwb2021062810.pdf#page=1",
+      "locator": "第10版接第9版，第5栏列1949年及年初纪事，末转第11版。",
+      "sha256": "4031e967a38ca4b982727918f5031e4328d9dd484c287b3b07a98c40ba73c74e",
+      "printed": 10,
+      "pdf": 1
+    },
+    {
+      "url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+      "locator": "新华网2021年6月28日01:38:13，新华社北京6月27日电，署名中共中央党史和文献研究院。",
+      "sha256": "41375b5c6d0dc0a180d29e6170331aed2a75cd28082748d8e14b85d32b1528cd",
+      "printed": null,
+      "pdf": null
+    }
+  ],
+  "comparison_method": "按日期核对新华网原稿和第11版对应的三个段落。去除网页标签，解码实体，删除空白，将全角减号统一为破折号，再按 UTF-8 计算段落摘要。摘要只用于定位对读段落，不能当作中央纪委国家监委网页的校验值。",
+  "matches": [
+    {
+      "date": "1949年10月1日",
+      "length": 383,
+      "sha256": "f6c78b3794ee9e428e800077dca9cdb385e692cb919dbf6d2d8e441611cb641f",
+      "occurrences_on_page": 1
+    },
+    {
+      "date": "1956年1月15日",
+      "length": 94,
+      "sha256": "700cbf86d2e7a4737aa46bab907e177c8796d36d8a5992dd79e178e5b7a83108",
+      "occurrences_on_page": 1
+    },
+    {
+      "date": "1956年9月15日至27日",
+      "length": 315,
+      "sha256": "56d13dba62eb155bfefe172ab39efba3aeac8014480ca980ca544da343e416c7",
+      "occurrences_on_page": 1
+    }
+  ],
+  "standard": "moe-senior-politics-2025",
+  "section": "必修1 中国特色社会主义 · 内容要求 2.1",
+  "standard_source": {
+    "url": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=15",
+    "locator": "普通高中思想政治课程标准（2017年版2025年修订）印刷第12页，必修1内容要求2.1。教学提示续至印刷第13页。",
+    "sha256": "5c5f3aee70d449e1ea12d77a602a102583ba3c8cc6c994fb3294b42ab755b07a",
+    "printed": 12,
+    "pdf": 15
+  },
+  "standard_note": "在主年级十年级辨认建立人民政权与确立社会主义制度的史实。题组仅检验史料分期和证据范围，完整解释历史必然性仍需其他史料。",
+  "items": [
+    {
+      "prompt": "第11版有两条纪事都提到天安门广场。甲记1949年10月1日下午举行中央人民政府成立典礼。乙记1956年1月15日北京各界庆祝农业、手工业合作化和资本主义工商业全行业公私合营。两条纪事分别适合放在哪个展区？",
+      "options": [
+        "甲放在所有制改造，乙放在国家成立",
+        "甲放在国家成立，乙放在所有制改造",
+        "两条都放在国家成立，因为地点相同"
+      ],
+      "correct": 1,
+      "hint": "先看两次集会分别庆祝什么。",
+      "feedback": "甲记录新中国成立时的典礼，乙反映北京市生产资料所有制改造的进展。两次集会地点相同，所处阶段和庆祝内容不同。"
+    },
+    {
+      "prompt": "报纸在1956年1月15日条中先记北京的合作化和公私合营庆祝大会，又补记到年底的改造进展。9月中共八大条记载大会对社会主义制度已基本建立的判断。有人把1月15日标成全国改造完成日。怎样修订年表最合适？",
+      "options": [
+        "保留1月15日，把北京的庆祝大会改称全国改造完成大会",
+        "改用中共八大闭幕日，作为全国所有行业完成改造的确切日期",
+        "1月15日记北京的庆祝大会，9月记大会判断，把年底进展另列"
+      ],
+      "correct": 2,
+      "hint": "留意地点、会议日期和年底回顾各自限定了什么。",
+      "feedback": "地方庆祝大会有明确日期，中共八大给出的是对制度变化的判断。同条末尾的年底进展也不能倒填写成1月15日的全国结果。"
+    }
+  ]
+}

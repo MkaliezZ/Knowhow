@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from check_r689_sessions import serve
 from check_r692_sessions import ROOT, read
+from check_r718_sessions import exclude
 from check_r728_sessions import submit
 from check_r731_sessions import saved
 from check_r740_sessions import start
@@ -23,6 +24,30 @@ SUBJECTS = {
 PRINTED = {'V017': 145, 'V082': 41, 'V099': 40, 'V107': 13, 'V144': 1,
            'V202': 69, 'V203': 11, 'V215': 33, 'V216': 46}
 ORDINARY = {'V082', 'V107'}
+# Exact additions since the 218-gap snapshot. Printed page, book grade, topic grade.
+R746 = {'V068': (106, 10, 10), 'V097': (104, 10, 12), 'V102': (3, 11, 11),
+        'V184': (51, 3, 5), 'V185': (44, 2, 4), 'V190': (47, 5, 4)}
+
+
+def partition():
+    """Reconstruct the live gap set without rewriting any R745 record."""
+    old = read(ROOT / 'handoff/R745/remaining.json')
+    prior = {r['id']: r for r in old}
+    pages = read(ROOT / 'handoff/R746/pages.json')
+    current = read(ROOT / 'handoff/R746/remaining.json')
+    if (len(old) != 218 or len(prior) != 218
+            or len({(r['subject'], r['edition'], r['volume'], r['topic']) for r in old}) != 218
+            or len(pages) != len(R746) or {r['id'] for r in pages} != R746.keys()
+            or current != [r for r in old if r['id'] not in R746]):
+        raise ValueError('R746 must remove exactly the resolved placements from the 218 R745 gaps')
+    for row in pages:
+        code = row['id']
+        before = prior[code]
+        if (row['name'] != before['edition'] or any(row[f] != before[f] for f in ('subject', 'volume', 'topic'))
+                or (row['printed'], row['grade'], row['topic_grade']) != R746[code]
+                or row['end_grade'] != row['grade'] or row['new'] is not True):
+            raise ValueError(f'{code}: incorrect R746 placement or question origin')
+    return prior, pages, current
 
 
 def check_coverage(executable):
@@ -35,11 +60,11 @@ def check_coverage(executable):
             raise ValueError(f'Duplicate volume in CLI coverage: {book}')
         by_book[book] = row
         gaps.extend((*book, key) for key in row['missing_practice_topic_ids'])
-    remaining = read(ROOT / 'handoff/R745/remaining.json')
+    _, additions, remaining = partition()
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
-    if not len(remaining) == len(expected) == len(gaps) == len(actual) == 218 or actual != expected:
-        raise ValueError(f'Expected 218 distinct gaps, got {len(gaps)} CLI rows. '
+    if not len(remaining) == len(expected) == len(gaps) == len(actual) == 218 - len(R746) or actual != expected:
+        raise ValueError(f'Expected {218 - len(R746)} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
 
     # The science placement uses an unnumbered illustration. Geography has a
@@ -52,7 +77,7 @@ def check_coverage(executable):
     pages = read(ROOT / 'handoff/R745/pages.json')
     if len(pages) != 9 or {row['id'] for row in pages} != PRINTED.keys():
         raise ValueError('Expected the nine resolved R745 placements')
-    for row in pages:
+    for row in pages + additions:
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']
@@ -64,14 +89,20 @@ def check_coverage(executable):
 def records():
     pages = read(ROOT / 'handoff/R745/pages.json')
     prior = {r['id']: r for r in read(ROOT / 'handoff/R740/remaining.json')}
+    if any(row['topic_grade'] > row['grade'] for row in pages):
+        raise ValueError('Unexpected lower-grade R745 placement')
+    return page_records(pages, prior, PRINTED, SUBJECTS, ORDINARY, 13)
+
+
+def page_records(pages, prior, printed, subjects, ordinary, case_count):
     wanted = {qid for row in pages for qid in row['questions']}
-    if (len(pages) != 9 or {r['id'] for r in pages} != PRINTED.keys()
-            or {r['subject'] for r in pages} != SUBJECTS.keys()
-            or len({r['topic'] for r in pages}) != 9 or len(wanted) != 18):
-        raise ValueError('Expected nine R745 placements, five subjects and eighteen questions')
+    if (len(pages) != len(printed) or {r['id'] for r in pages} != printed.keys()
+            or {r['subject'] for r in pages} != subjects.keys()
+            or len({r['topic'] for r in pages}) != len(printed) or len(wanted) != 2 * len(printed)):
+        raise ValueError('Missing or repeated placements, topics, subjects or question pairs')
 
     bank, cases = {}, []
-    for subject, stem in SUBJECTS.items():
+    for subject, stem in subjects.items():
         group = [row for row in pages if row['subject'] == subject]
         keys = {row['topic'] for row in group}
         pack = read(ROOT / 'content/subjects' / (stem + '.json'))
@@ -88,20 +119,21 @@ def records():
             old, topic = prior[code], topics[key]
             if (old['topic'] != key or old['edition'] != row['name'] or old['volume'] != row['volume']
                     or old['subject'] != subject or topic['subject'] != subject
-                    or topic['grade'] != row['topic_grade']):
+                    or topic['grade'] != row['topic_grade'] or topic['title'] != row['title']):
                 raise ValueError(f'{code}: wrong subject, book, topic or topic grade')
             books = [b for b in topic['editions']
                      if all(b.get(f) == row[f] for f in ('name', 'volume', 'chapter', 'location', 'reference'))]
             if (len(books) != 1 or not has_page(books[0])
-                    or page_numbers(books[0])[0] != str(PRINTED[code])
+                    or topic['editions'].index(books[0]) != row['index'] or books[0]['unit'] != row['unit']
+                    or page_numbers(books[0])[0] != str(printed[code]) or row['printed'] != printed[code]
                     or books[0]['diagnostic_questions'] != pair):
                 raise ValueError(f'{code}: wrong printed page or chapter pool')
             book = books[0]
             lo, hi = book.get('grade_range', [book.get('grade')] * 2)
-            if not (1 <= topic['grade'] <= lo == row['grade'] <= hi <= 12):
+            if not (1 <= topic['grade'] <= 12 and 1 <= lo == row['grade'] <= hi == row['end_grade'] <= 12):
                 raise ValueError(f'{code}: invalid textbook grades')
             if (len(pair) != 2 or not set(pair) <= bank.keys()
-                    or any(bank[q]['topic'] != key or bool(bank[q].get('textbook_only')) != (code not in ORDINARY)
+                    or any(bank[q]['topic'] != key or bool(bank[q].get('textbook_only')) != (code not in ordinary)
                            for q in pair)
                     or [bool(bank[q].get('transfer')) for q in pair] != [False, True]):
                 raise ValueError(f'{code}: invalid basic and transfer questions')
@@ -109,22 +141,31 @@ def records():
                         and key in s['topics'] and set(pair) <= set(s['questions'])]
             if len(sections) != 1:
                 raise ValueError(f'{code}: pair not in the recorded curriculum section')
+            wrong = topic['grade'] if not lo <= topic['grade'] <= hi else lo - 1
             for grade in range(lo, hi + 1):
-                cases.append((dict(row, edition=book, title=topic['title']), grade, lo - 1))
-    if len(cases) != 13 or bank.keys() != wanted:
-        raise ValueError('Incomplete R745 grade or question coverage')
+                cases.append((dict(row, edition=book), grade, wrong))
+    if len(cases) != case_count or bank.keys() != wanted:
+        raise ValueError('Incomplete grade or question coverage')
     return cases, bank
 
 
 def run(executable):
     cases, bank = records()
+    exercise(executable, 'R745', cases, bank)
+
+
+def exercise(executable, release, cases, bank):
     gaps = check_coverage(executable)
     sessions = {}
     with tempfile.TemporaryDirectory() as directory, patch('check_r689_sessions.tempfile') as storage:
         storage.TemporaryDirectory.side_effect = lambda: nullcontext(directory)
         with serve(executable) as api:
-            owners = {s: api('learners', nickname='R745 ' + s)['id'] for s in SUBJECTS}
+            subjects = sorted({row['subject'] for row, _, _ in cases})
+            owners = {s: api('learners', nickname=release + ' ' + s)['id'] for s in subjects}
             for row, grade, wrong_grade in cases:
+                scope = dict(subject=row['subject'], grade=grade, edition=row['name'],
+                             volume=row['volume'], unit=row['chapter'])
+                exclude(api, scope, grade=wrong_grade)
                 # start checks chapter search, rejects stale scopes and out-of-turn
                 # answers, then submits the basic question and pauses at transfer.
                 result = start(api, owners[row['subject']], row, grade, wrong_grade, bank)
@@ -145,8 +186,9 @@ def run(executable):
                 answers.add(paused['next']['id'])
         saved(directory, sessions)
     if set().union(*(s[-1] for s in sessions.values())) != bank.keys():
-        raise ValueError('Some R745 chapter questions were never answered')
-    print(f'R745 OK · {gaps} volume gaps, {len(PRINTED)} placements, {len(sessions)} resumptions, '
+        raise ValueError(f'Some {release} chapter questions were never answered')
+    placements = len({row['id'] for row, _, _ in cases})
+    print(f'{release} OK · {gaps} volume gaps, {placements} placements, {len(sessions)} resumptions, '
           f'{2 * len(sessions)} graded answers, {len(bank)} distinct questions')
 
 

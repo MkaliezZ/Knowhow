@@ -1,5 +1,21 @@
 # 普通高中思想政治
 
+思想政治现有 **154 个知识点、500 道诊断题**。课标条目直接引用其中 114 个知识点、395 道题。154 个知识点均有同页基础题和迁移题。全科有 242 条配题记录，按基础题和迁移题的题号去重共 232 组。其中统编版七册学生用书有 147 条记录，跨册去重后共 143 组题，覆盖全部 58 个编号课次。 [七册学生用书逐页索引](../textbooks/politics-senior-pep.md) · [课标直接题证](politics.json)
+
+## R746 三组原页选练
+
+[本批三组思想政治题](../../handoff/R746/pages.json)共新增 6 道，分别取材于两份专题原文和一册学生用书。
+
+| 组号与来源 | 原页与课标 | 课堂任务 |
+| --- | --- | --- |
+| V068 全国人大常委会公报 | 2018 年宪法特刊[第 106 页](https://upload.wikimedia.org/wikipedia/commons/6/68/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E5%B8%B8%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A%E5%85%AC%E6%8A%A52018%E5%B9%B4%E7%89%B9%E5%88%8A.pdf#page=109)（PDF 第 109 页） · [必修3《政治与法治》1.1](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=21) | 高一对读宪法序言中的建国历程与题设的开国大典照片，分清历史回顾和镜头能记录的现场。 |
+| V097 统编版学生用书 | 必修3《政治与法治》[第 104 页](https://jks-ai.bdfz.net/pdf/507cf8b4-327e-41ad-9f6d-babb59f5eef1#page=109)（PDF 第 109 页） · [选修2《法官与律师》1.2](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=37) | 教材年级为高一，知识点主年级为高三。模拟法官私下听取一方新说明，比较双方了解和回应的机会。原页只支持判断程序是否平等，不据此认定法定回避事由或裁判结果。 |
+| V102 《联合国宪章》 | 1945 年签署本中文[第 3 页](https://treaties.un.org/doc/Publication/CTC/uncharter-all-lang.pdf#page=69)（PDF 第 69 页） · [选择性必修1《当代国际政治与经济》4.1](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=29) | 高二对读第一、二、四条，区分协调行动的宗旨与会员国主权平等原则，再辨认接纳新会员时安理会推荐、大会决定的分工。 |
+
+V068 采用 2018 年 3 月 11 日修正文本，特刊第 104 页列有修正沿革。镜像与[全国人大网公报原件](http://www.npc.gov.cn/zgrdw/wxzl/gongbao/site161/20180809/fc4dd4f775c81cd5f0f102.pdf#page=109)逐字节一致。V102 所用三条均未列入[联合国条约库修正清单](https://treaties.un.org/doc/source/titles/chinese.pdf#page=1)，可对读[现行中文全文](https://www.un.org/zh/about-us/un-charter/full-text)。
+
+## 历次选练与课标覆盖
+
 R745 补齐三处原页。选择性必修2《法律与生活》[第 40 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=45)的加装电梯案例用于复习[必修2《经济与社会》1.3](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=18)。两道新题让学生找出未参与合同却受施工影响的住户。投标规则和施工时段由题面给出。
 
 另两组沿用既有题，对应[选修3《历史上的哲学家》4.3、4.4](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=38)。康德《纯粹理性批判》[英译本第 41 页](https://aakashl.com/wp-content/uploads/2024/07/kant-first-critique-kemp-smith.pdf#page=63)上栏区分认识的起点和来源。马克思《关于费尔巴哈的提纲》[英译本篇首](https://www.marxists.org/archive/marx/works/sw/progress-publishers/sw-v1.pdf#page=10)第一、二条讨论实践。1973 年第二印的篇首页未印页码，第 13 页据目录和次页页码定位。
@@ -9,8 +25,6 @@ R745 补齐三处原页。选择性必修2《法律与生活》[第 40 页](http
 [R739 的两组新题](../../handoff/R739/politics.json)对应必修2《经济与社会》内容要求 1.3。第 15 页结合价格信号与资源限制，找出选择某个订单时放弃的最佳可行收益。第 20 页结合第 23 页，辨认交易之外的成本或收益，判断公共措施能回应哪一项影响。该批次累计有 375 道题对应课标。
 
 必修四册、选择性必修三册与课标列举的三个选修模块共99条编号内容要求。每条都配有基础题和新情境迁移题。另有四组综合材料，要求学生比较史料、识别数据中的混杂因素、梳理法律程序或评估公共方案。 [课标修订原书](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf) · [逐项教材与题证](politics.json)
-
-思想政治现有 **154 个知识点、494 道诊断题**。课标条目直接引用其中 114 个知识点、389 道题。154 个知识点均可从至少一处原页进入基础题和迁移题。全科共有 239 条带题组的原页记录，按两道题的题号去重共 229 组。其中“统编版普通高中思想政治”七册学生用书有 146 条记录、143 组题，涵盖全部 58 个编号课次。 [七册学生用书逐页索引](../textbooks/politics-senior-pep.md) · [课标直接题证](politics.json)
 
 [R711 原页核查](../../handoff/R711/politics.md)增加 45 组题，其中学生用书 9 组、国家法律法规数据库原文 34 组、政务指南与哲学原典各 1 组。对照[教材登记](../../handoff/R711/changes.json)可从同一页进入原有跨模块阅读或新增选练。7 组高三专题在较低年级只用于前置辨认，教师表列明当堂任务和对应课标。见[九处暂缓配题的依据](../../handoff/R711/deferred.json)。
 
