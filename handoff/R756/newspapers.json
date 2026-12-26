@@ -1,0 +1,35 @@
+[
+  {
+    "id": "V039",
+    "reference": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html",
+    "sha256": "eaeb772eb68289fba6ead76ad89dec4a4ced9de75be81d1b836d088f35ed2164",
+    "printed": null,
+    "counts_as_original_page": false,
+    "decision": "原始大事记另列早期勘查和第二轮30天数据。同题报道有起止日和产量，不能给大事记配报纸版号。"
+  },
+  {
+    "id": "V065",
+    "reference": "https://www.ccdi.gov.cn/special/jdybzn/yaowen_jdybn/202106/t20210628_244895.html",
+    "sha256": null,
+    "printed": null,
+    "counts_as_original_page": false,
+    "decision": "原链接本轮返回访问验证页，未取得正文。只使用报纸原版对读，未将验证页保存为原件。"
+  },
+  {
+    "id": "V074",
+    "reference": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285250.html",
+    "sha256": "a31917baacaf91da92da4cdd348dee3f3822a8cc07260156a8b201a93e1a4f94",
+    "printed": null,
+    "counts_as_original_page": false,
+    "decision": "选载与报纸单条核对一致，全文范围不同。第4版只标给报纸。",
+    "entry": {
+      "begin": "1978年12月18日至22日",
+      "end_before": "1978年12月23日",
+      "normalization": "按年题定位，保留日期和标点，删除空白字符后以 UTF-8 编码。只比较这一条。",
+      "characters": 273,
+      "sha256": "9849450a1cd7564fc07c0fde9c9ec111d4cf2b570f0df8cf3f4f728213e6af1c",
+      "start_literal": "12月18日－22日",
+      "stop_literal": "12月23日"
+    }
+  }
+]

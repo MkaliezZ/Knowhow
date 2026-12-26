@@ -19,15 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R755（开发版）
+## 当前进度 · R756（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,932 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、508 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,940 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、516 道诊断题。
+
+**R756 科学、地理与思想政治**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R756/Knowhow-R756-handoff.zip) · [使用说明](handoff/R756/README.md) · [原件对照](handoff/R756/source-check.csv) · [科学课堂提问](handoff/R756/science.csv)
+
+**17 组、34 道主练题**。小学科学看磁铁、土壤和光路，配 8 份课堂提问。高中地理读云图、试采报道和野外调查记录，思想政治对读报纸纪事、现金流量和货币案例。地理和思想政治各新增 8 题，其余 18 题沿用已有题目。复习卷另选 46 题，同科 15 组、跨科 8 组。
+
+解压后打开 `index.html`，点“演示针孔成像”调节屏距，或点“比较越冬鸟调查”查看调查范围怎样影响结论。给学生只发 `student` 文件夹。[指定来源仍有 194 处待核](handoff/R754/remaining.json)，其中 **71 处已有另册练习**。本轮未改数学、英语题库及 R744 正式版。
 
 **R755 科学、信息科技、化学、生物与地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R755/Knowhow-R755-handoff.zip) · [使用说明](handoff/R755/README.md) · [逐组核查表](handoff/R755/review.csv) · [原件对照](handoff/R755/source-check.csv)
 
 **10 组、20 道新题**。小学科学从小船草图读到改进记录，沿简图追踪空气和水的流向。高中学生比较算法用时和存储量，核对文件权限、论文数据和筛查人数，再用北京空气质量模拟结果判断减排效果。复习卷另选 20 道已有题，同科 8 组、跨科 2 组。
 
-解压后打开 `index.html`，点“演示汉诺塔”逐步搬盘，或点“比较北京减排情景”固定一个部门再比较另一个。给学生只发 `student` 文件夹。本轮复核这五科的 21 处登记，10 组新题的印刷页均来自另册资料。[指定来源待核 194 处](handoff/R754/remaining.json)，其中 **54 处已有另册练习**。数学、英语题库和 R744 正式版未改。
+解压后打开 `index.html`，点“演示汉诺塔”逐步搬盘，或点“比较北京减排情景”固定一个部门再比较另一个。给学生只发 `student` 文件夹。本轮复核这五科的 21 处登记，10 组新题的印刷页均来自另册资料。[R755 当时待核 194 处](handoff/R754/remaining.json)，其中 54 处已有另册练习。数学、英语题库和 R744 正式版未改。
 
 **R754 小学科学、高中生物与信息技术**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R754/Knowhow-R754-handoff.zip) · [使用说明](handoff/R754/README.md) · [逐组核查表](handoff/R754/review.csv)
 
@@ -337,6 +343,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R756 交接说明](handoff/R756/README.md) · [科学、地理与思想政治练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R756/Knowhow-R756-handoff.zip) · [逐组核查表](handoff/R756/review.csv)
 - [R755 交接说明](handoff/R755/README.md) · [五科离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R755/Knowhow-R755-handoff.zip) · [原件对照](handoff/R755/source-check.csv)
 - [R754 交接说明](handoff/R754/README.md) · [科学、生物与信息技术离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R754/Knowhow-R754-handoff.zip) · [逐组核查表](handoff/R754/review.csv)
 - [R753 交接说明](handoff/R753/README.md) · [小学科学与高中地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R753/Knowhow-R753-handoff.zip) · [逐组核查表](handoff/R753/review.csv)

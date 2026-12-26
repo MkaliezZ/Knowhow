@@ -1,6 +1,18 @@
 # 普通高中思想政治
 
-思想政治现有 **154 个知识点、508 道诊断题**。课标条目直接引用其中 114 个知识点、403 道题。154 个知识点均有同页基础题和迁移题。全科有 246 条配题记录，按基础题和迁移题的题号去重共 236 组。其中统编版七册学生用书有 147 条记录，跨册去重后共 143 组题，覆盖全部 58 个编号课次。 [七册学生用书逐页索引](../textbooks/politics-senior-pep.md) · [课标直接题证](politics.json)
+思想政治现有 **154 个知识点、516 道诊断题**。课标条目直接引用其中 114 个知识点、411 道题。154 个知识点均有同页基础题和迁移题。全科有 250 条配题记录，按基础题和迁移题的题号去重共 240 组。其中统编版七册学生用书有 147 条记录，跨册去重后共 143 组题，覆盖全部 58 个编号课次。 [七册学生用书逐页索引](../textbooks/politics-senior-pep.md) · [课标直接题证](politics.json)
+
+## R756 五组专题选练
+
+按组号查[资料与题号](../../handoff/R756/alternates.json)和[复习路线](../../handoff/R756/routes.json)。五组共 10 道题，V079 沿用 R740 两题，其余四组新增高一、高三各 4 道。按版本、册次和知识点去重，95 个册次或资料来源共登记 270 处，237 处有同页双题。[仍待核的 33 处](../../handoff/R754/remaining.json)分布在 26 个来源。以下页码仅用于表内刊物或读本，原登记网页保留各自的定位。
+
+| 组号与来源 | 年级与课标印刷页 | 课堂任务 |
+| --- | --- | --- |
+| V065 《人民日报海外版》2021 年 6 月 28 日[第 11 版](https://paper.people.com.cn/rmrbhwb/images/2021-06/28/11/rmrbhwb2021062811.pdf#page=1) | 高一 · 必修 1《中国特色社会主义》[第 12 页 2.1](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=15) | 对照 1949 年中央人民政府成立和 1956 年社会主义改造基本完成。再区分 1 月北京的活动和年底全国的进展。 |
+| V074 《人民日报海外版》2021 年 6 月 29 日[第 4 版](https://paper.people.com.cn/rmrbhwb/images/2021-06/29/04/rmrbhwb2021062904.pdf#page=1) | 高一 · 必修 1《中国特色社会主义》[第 13 页 2.3](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=16) | 找出 1978 年 12 月 18 日至 22 日条，用会议决策说明工作中心转移和改革开放的起点。分开标注同期工程动工的时间。 |
+| V078 IFRS 基金会中小企业准则第三版配套教育模块 7 [第 20 页](https://www.ifrs.org/content/dam/ifrs/supporting-implementation/smes/2025-modules/module-7.pdf#page=20) | 高三 · 选修 1《财经与生活》[第 34 页 3.3](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=37) | 将题中的收入和成本按确认月份列一行，实际收付款按到账和付出月份另列一行，核算差额。该模块与原登记的 IAS 7 简介分列。 |
+| V079 国际货币基金组织《金融与发展》2017 年专题汇编[第 38 页](https://www.imf.org/external/pubs/ft/fandd/basics/pdf/helbling-externalities.pdf#page=1)（PDF 第 1 页） | 高一 · 必修 2《经济与社会》[第 15 页 1.3](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=18) | 找出谁承担清扫成本、谁从新做法中受益，解释模拟收费和补助分别改变了谁的选择。 |
+| V081 圣路易斯联邦储备银行《Page One Economics》2013 年 3 月[第 4 页](https://fraser.stlouisfed.org/files/docs/publications/pageone/frbsl-pageone-201303-money-inflation.pdf#page=4) | 高三 · 选修 1《财经与生活》[第 33 页 1.1](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945054a3b52b/1766131018_2429_51743.pdf#page=36) | 对照标价、现金购货和以物易物，判断货币何时作为计价单位、何时充当交换媒介。术语表只用于这两项职能的辨认，延期清偿另练。 |
 
 ## R749 四组专题阅读
 
