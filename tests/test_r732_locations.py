@@ -11,6 +11,7 @@ import unittest
 from urllib.parse import urlsplit
 from zipfile import ZipFile
 
+from archive_placements import outcomes_before_r743
 from export_grade_practice import curriculum_entries, standard_rows
 from grade_nine_routes import CONTENT, read
 
@@ -63,7 +64,7 @@ class LocationWorkbook(unittest.TestCase):
                     cls.bank[q['id']] = q
                 if q['topic'] in targets:
                     cls.prompts.add(normalize(q['prompt']))
-        cls.entries = curriculum_entries()
+        cls.entries = outcomes_before_r743(curriculum_entries())
         selected = {k: q for k, q in cls.bank.items() if q['topic'] in targets}
         cls.registered = standard_rows(selected, {k: [cls.topics[k]['subject']] for k in targets})
 

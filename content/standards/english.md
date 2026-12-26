@@ -1,5 +1,25 @@
 # 英语课标和教材的逐项核对
 
+## R743 · 三、四、五、七、八年级英语跨科复习
+
+[数学与英语选练包](../../handoff/R743/Knowhow-R743-handoff.zip)为原有 189 个英语知识点补上直接跨科复习点，组号 E0001–E0189。[新增 N0006–N0010](../../handoff/R743/topics.json)各有一道基础题、一道迁移题、一条同科和一条跨科关联。三、四、五、七、八年级依次有 22、20、28、47、77 组。合计 194 组涉及 175 处教材位置、89 条课标，按[课标印刷页](../../handoff/R743/standards.json)去重为 26 页。
+
+本期英语主练涉及 65 道录音题。对照转写[修正 9 道题](../../handoff/R743/listening.json)，涉及题干 5 处、解析 3 处和选项措辞 1 组，题号及正确项序号保持不变。六年级下册的版本差异见[指定版本复核记录](../../handoff/R743/editions.md)。
+
+下表列出五组新题的教材和课标印刷页。基础题和迁移题登记在同一条目下。[跨科追问](../../handoff/R743/tasks.json)另由教师评阅，口头回应按实际表达和理由观察。
+
+| 组号 | 教材原页 | 课标条目 | 课堂核对方法 |
+|---|---|---|---|
+| N0006 | [人教 PEP 三下新教材第 12 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/17.jpg) | 一级 表15 表达性技能 1 · [第 25 页](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=28) | 结伴回答来处用 we，再单独回答自己的名字用 I。请学生指出哪一句代表两个人。 |
+| N0007 | [接力四下修订本第 32 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6a850434-e0b2-405b-9abe-6d9f7b2503dc.t/zh-CN/1772437802788/transcode/image/41.jpg) | 一级 表5 人与社会 1 · [第 14 页](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=17) | 把 there 对回新种草的地方，把 it 对回模型，分别说明提醒的对象与动作。 |
+| N0008 | [人教 PEP 五下 2011 课标版第 75 页](https://jks-ai.bdfz.net/pdf/c5180299-d288-46e2-a0df-9f04c94fd922#page=80) | 二级 表20 元认知策略 4 · [第 32 页](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=35) | 查 fly a kite 要看完整词组。活动中的示例索引只供练习，教材词汇表见左栏。 |
+| N0009 | [人教七下新教材第 12 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/21.jpg) | 三级 表7 人与自我 2 · [第 16 页](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=19) | 把阅览室和下午四点以后都写进安静提醒，检查同伴仅记下的泛泛要求遗漏了什么。 |
+| N0010 | [沪教五四制八下新教材第 87 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/94.jpg) | 三级 表7 人与社会 1 · [第 16 页](https://dfl.aku.edu.cn/__local/B/31/2B/86AB9C1C228B8511E819F5B9C2D_D2FD9F36_4F198AC.pdf#page=19) | 同伴表示不愿细说时，用简短英语表示愿意陪伴，给对方选择，避免追问隐私。 |
+
+[一至九年级英语](../../handoff/R743/grades.csv)共有 5,291 个在库知识点，均可直接跨科复习。其中 5,209 组同页两题登记在同一条正式课标下。一、二年级 82 组预备级保留[课堂观察](../../handoff/R742/README.md)，按听懂指令、动作和口头回应记录表现。含高中共 6,405 个知识点、67,765 道诊断题，6,323 个点可沿登记题号查回现行课标。
+
+[人教 PEP 六下新教材的 20 处](../../handoff/R732/pep.md)仍缺同版原页依据。V224–V243 按原编号保留，六年级可用 EN6X-01 至 EN6X-20 跨版选练。V238 的知识点主年级为七年级，V241 为五年级，选题时区分教材年级与知识点主年级。
+
 ## R688 · 三至九年级教材题与课标复核
 
 [核对清单](../../handoff/R688/alignment.json)中，23 组英语教材题沿用原题号，12 组与原登记题组对应同一条目，11 组另选条目。保留独立课堂活动和一、二年级 82 组预备级观察。七年级听辨题补入音标，明确指定 Wednesday 的第一个 d，迁移题另解释 handsome 和 handbook 的差异。按课标第 19 页三级语音知识第 5 条登记，录音不变。

@@ -1,0 +1,832 @@
+[
+  {
+    "code": "N0001",
+    "source": "M0073",
+    "topic": {
+      "id": "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain",
+      "title": "先求相差关系中的中间量，再按它的倍数比较",
+      "subject": "数学",
+      "grade": 3,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "复习与关联",
+      "section": "数量关系",
+      "goal": "把两条数量关系接起来，辨明第二步取谁的几倍，能用另一个算式代替中间量。",
+      "explanation": "在数量关系图里，先找出同时出现在两句话中的量。如果后一句用它作一份，就先用前一句算出这一份，再取相应的份数。把中间量替换成算式时要保留分组。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "三年级上册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "复习与关联",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33c8d495-9862-4e19-aab9-61d2af08608a.t/zh-CN/1787023027022/transcode/image/98.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33c8d495-9862-4e19-aab9-61d2af08608a&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "复习与关联 · 第93页 · 先求相差关系中的中间量，再按它的倍数比较",
+          "location": "印刷第 93 页（国家平台第 98 图）。数量关系图把相差问题和倍数问题接在一起。课堂任务让孩子给中间的一段标明对象和数量。",
+          "diagnostic_questions": [
+            "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain.q1",
+            "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain.q1",
+        "topic": "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "红盒有9颗珠子，蓝盒比红盒少2颗，黄盒是蓝盒的3倍。哪道算式求出黄盒的珠子数？",
+        "options": [
+          "9×3－2",
+          "(9－2)×3",
+          "9－2×3"
+        ],
+        "correct": 1,
+        "hint": "找出题中哪一盒的珠子数要用三次。",
+        "feedback": "蓝盒有9－2＝7颗。黄盒有3份这样的7颗，共21颗。"
+      },
+      {
+        "id": "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain.q2",
+        "topic": "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "丽丽有12枚邮票，明明比丽丽少4枚。东东的是明明的2倍。小禾有18枚。东东和小禾谁的多，多几枚？",
+        "options": [
+          "东东多6枚",
+          "东东多2枚",
+          "小禾多2枚"
+        ],
+        "correct": 2,
+        "hint": "先求明明的邮票数，再找东东的数量。",
+        "feedback": "明明有8枚，东东有16枚，小禾比东东多18－16＝2枚。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "math.pep3a-exchange-total",
+        "unlocks": "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain",
+        "strength": "helpful",
+        "reason": "能用等量算式替换一个数，便能把先求出的那一份换回表示它的差式。"
+      },
+      {
+        "prerequisite": "chinese.classifier-object-fit",
+        "unlocks": "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain",
+        "strength": "helpful",
+        "reason": "给每个数量补全对象和量词，能听出第二句里用谁的数量作一份。"
+      }
+    ],
+    "section": "第二学段 · 数与代数 · 数量关系学业要求 · 用等量替换解释比较结果 · 印刷第22页",
+    "activity": "甲折了11只纸船，乙比甲少3只，丙折的是乙的2倍。请给算式里的8和16各写一个含人物与量词的标签，再说出丙比甲多几只。",
+    "rubric": "8表示乙折的8只纸船，16表示丙折的16只。丙比甲多16－11＝5只。重点听是否把乙的8只作为一份。"
+  },
+  {
+    "code": "N0002",
+    "source": "M0186",
+    "topic": {
+      "id": "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace",
+      "title": "从两种都有的试排结果判断该往哪一边换",
+      "subject": "数学",
+      "grade": 4,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "数学广角：鸡兔同笼（选学）",
+      "section": "鸡兔同笼 · 用全按一种来算的差额求出需要替换的个数",
+      "goal": "比较试排总量和目标总量，保持总个数不变，决定替换方向与次数。",
+      "explanation": "先计算试排的总量。总量太小时，用每件贡献大的换掉贡献小的。总量太大时，反过来换。每次只替换一件，所以总件数不变。最后同时核对总件数和总量。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "四年级上册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "数学广角：鸡兔同笼（选学）",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/124.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=654e3d1e-c995-4340-81c5-abd7881d835b&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "数学广角：鸡兔同笼（选学） · 第119页 · 从两种都有的试排结果判断该往哪一边换",
+          "location": "印刷第 119 页（国家平台第 124 图）。表格下方的对话从4只鸡和4只兔开始，根据脚数的差调整两类的只数。以下练习采用其他物品和数值。",
+          "diagnostic_questions": [
+            "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace.q1",
+            "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace.q1",
+        "topic": "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "有10辆玩具车，先摆6辆两轮车、4辆四轮车，共28个轮子。要使轮子变为32个且车数不变，怎样换？",
+        "options": [
+          "用2辆四轮车换掉2辆两轮车",
+          "用4辆四轮车换掉4辆两轮车",
+          "用2辆两轮车换掉2辆四轮车"
+        ],
+        "correct": 0,
+        "hint": "现在需多4个轮子。一次换车增加几个轮子？",
+        "feedback": "每换一辆多2个轮子，要多4个就换2辆。换后4辆两轮车、6辆四轮车，仍有10辆。"
+      },
+      {
+        "id": "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace.q2",
+        "topic": "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "12个袋子，先摆7个每袋8颗和5个每袋5颗的糖果袋。想装成72颗，仍用这两种规格，分别要几袋？",
+        "options": [
+          "8颗装6袋，5颗装6袋",
+          "8颗装4袋，5颗装8袋",
+          "8颗装10袋，5颗装2袋"
+        ],
+        "correct": 1,
+        "hint": "算出试排有多少颗，判断总数需要上调还是下调。",
+        "feedback": "先有81颗，需减少9颗。把3个8颗装换成5颗装，得到4个8颗装和8个5颗装。32＋40＝72。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
+        "unlocks": "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace",
+        "strength": "helpful",
+        "reason": "全按一种起算能看出每换一件产生的差额，从混合试排开始还要判别差额的方向。"
+      },
+      {
+        "prerequisite": "chinese.five-four-four-upper-reading-total-note",
+        "unlocks": "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace",
+        "strength": "helpful",
+        "reason": "表中横列的件数合计与全部物品的金额合计含义不同，替换后需分别报告。"
+      }
+    ],
+    "section": "第二学段 · 数与代数 · 内容要求 2. 数量关系（4） · 印刷第21页",
+    "activity": "文具清单中3元本、5元本各5本，共40元。要求仍买10本但总价改为36元。请口述更新后两行的数量和金额，并报两个合计。",
+    "rubric": "用2本3元本换掉2本5元本。3元本7本共21元，5元本3本共15元。数量合计10本，金额合计36元。"
+  },
+  {
+    "code": "N0003",
+    "source": "M0434",
+    "topic": {
+      "id": "math.keep-on-axis-vertices-when-closing-a-mirrored-outline",
+      "title": "补画对称轮廓时保留轴上折点并按原顺序连线",
+      "subject": "数学",
+      "grade": 5,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "图形的运动",
+      "section": "练习十第6题 · 关于斜线的方格对称",
+      "goal": "区分要保留的轴上点和要补画的轴外点，按相邻关系补全对称折线。",
+      "explanation": "沿对称轴对折时，落在轴上的点不动。轴外的点在另一边各有一个对应点。补画折线要看原来谁和谁相连，不能仅按新点离轴的远近排序。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "五年级上册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "图形的运动",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/59.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d0d6252f-2233-4f66-9ac9-440638d56fec&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "图形的运动 · 第54页 · 补画对称轮廓时保留轴上折点并按原顺序连线",
+          "location": "印刷第 54 页（国家平台第 59 图）。第6题的两条斜向对称轴分别经过已有折线的端点。练习检查补点和连线是否都正确。",
+          "diagnostic_questions": [
+            "math.keep-on-axis-vertices-when-closing-a-mirrored-outline.q1",
+            "math.keep-on-axis-vertices-when-closing-a-mirrored-outline.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "math.keep-on-axis-vertices-when-closing-a-mirrored-outline.q1",
+        "topic": "math.keep-on-axis-vertices-when-closing-a-mirrored-outline",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "一条折线有5个不同的顶点，两个端点在对称轴上，其余3点都在轴的同一侧。补出另一半还需标几个新点？",
+        "options": [
+          "5个",
+          "3个",
+          "2个"
+        ],
+        "correct": 1,
+        "hint": "对折时哪些点仍在原位？",
+        "feedback": "轴上两端点不动，另外3点各补一个对应点，一共补3个。"
+      },
+      {
+        "id": "math.keep-on-axis-vertices-when-closing-a-mirrored-outline.q2",
+        "topic": "math.keep-on-axis-vertices-when-closing-a-mirrored-outline",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "折线按A、B、C、D依次连接，A、D在斜轴上，B、C在轴的同一侧。已找到对应点B′和C′。补画时从D出发先到哪一点，再怎样走？",
+        "options": [
+          "D到B′到C′到A",
+          "D到C′到B到A",
+          "D到C′到B′到A"
+        ],
+        "correct": 2,
+        "hint": "先看原折线上紧挨D的是谁。",
+        "feedback": "原来D连着C，从D倒着看依次是C、B、A。对应折线从D经C′和B′回到A。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "math.verify-a-grid-reflection-across-a-diagonal-by-checking-midpoints-and-perpendicularity",
+        "unlocks": "math.keep-on-axis-vertices-when-closing-a-mirrored-outline",
+        "strength": "helpful",
+        "reason": "逐点核对两侧等距之后，还要保留轴上的公共点和折线原有的连接次序。"
+      },
+      {
+        "prerequisite": "chinese.convert-several-suggestions-into-a-short-list-of-changes",
+        "unlocks": "math.keep-on-axis-vertices-when-closing-a-mirrored-outline",
+        "strength": "helpful",
+        "reason": "改写操作指南时说明保留哪些端点、补几个点、按什么顺序连接，才便于同伴照图复查。"
+      }
+    ],
+    "section": "第三学段 · 图形与几何 · 图形的位置与运动学业要求 · 按对称轴补全成对的点 · 印刷第34页",
+    "activity": "剪纸草图中从轴上的甲出发，依次连到轴外的乙、丙、丁，再到轴上的戊。有人写“另找五个点按高低连线”。请把这句说明改准确。",
+    "rubric": "甲、戊保留原位置。找乙、丙、丁的三个对应点，从甲出发按原次序连接三个新点，最后连到戊。按高低连接可能改变轮廓。"
+  },
+  {
+    "code": "N0004",
+    "source": "M0495",
+    "topic": {
+      "id": "math.move-the-square-origin-to-the-midpoint-of-an-edge",
+      "title": "把坐标原点从正方形顶点移到边的中点",
+      "subject": "数学",
+      "grade": 7,
+      "band": "初中",
+      "source": "moe-math-2022",
+      "unit": "第九章 平面直角坐标系",
+      "section": "图形与几何 · 图形与坐标",
+      "goal": "保持正方向和单位长度不变，以底边中点为新原点写出正方形的四个顶点坐标。",
+      "explanation": "在水平底边上把原点向右移半条边，每个顶点相对新原点的横坐标都减少半个边长，纵坐标不变。底边两端的横坐标互为相反数。上方两个顶点分别和下方两个顶点有相同的横坐标。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "第九章 平面直角坐标系",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/74.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81d65033-4cb1-4cf0-ae27-8c367c537c30&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "第九章 平面直角坐标系 · 第67页 · 把坐标原点从正方形顶点移到边的中点",
+          "location": "印刷第 67 页（国家平台第 74 图）。探究栏目先取底边左端为原点，又取底边中点为原点。比较两组坐标时要核对参照点是否相同。",
+          "diagnostic_questions": [
+            "math.move-the-square-origin-to-the-midpoint-of-an-edge.q1",
+            "math.move-the-square-origin-to-the-midpoint-of-an-edge.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "math.move-the-square-origin-to-the-midpoint-of-an-edge.q1",
+        "topic": "math.move-the-square-origin-to-the-midpoint-of-an-edge",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "正方形边长10，边与坐标轴平行，横轴向右，纵轴向上。底边中点是原点。左上角的坐标是什么？",
+        "options": [
+          "(－5,10)",
+          "(－10,10)",
+          "(5,10)"
+        ],
+        "correct": 0,
+        "hint": "从底边中点到左上角，向左走半条边，再向上走一条边。",
+        "feedback": "向左5个单位，向上10个单位，所以是(－5,10)。"
+      },
+      {
+        "id": "math.move-the-square-origin-to-the-midpoint-of-an-edge.q2",
+        "topic": "math.move-the-square-origin-to-the-midpoint-of-an-edge",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "正方形左下角原为(0,0)，右上角原为(12,12)。只把原点改到底边中点，图上一点原为(4,9)。新坐标应记作什么？",
+        "options": [
+          "(10,9)",
+          "(－2,9)",
+          "(－2,3)"
+        ],
+        "correct": 1,
+        "hint": "先找新原点在旧坐标中的位置。",
+        "feedback": "原点向右移6个单位，点的横坐标变为4－6＝－2。原点没上下移动，纵坐标仍为9。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "math.choose-square-coordinate-frame-through-vertices",
+        "unlocks": "math.move-the-square-origin-to-the-midpoint-of-an-edge",
+        "strength": "helpful",
+        "reason": "先会根据正方形的边选坐标轴，再保持轴向不变，比较同一图形在不同原点下的记录。"
+      },
+      {
+        "prerequisite": "geography.gded7-upper-green",
+        "unlocks": "math.move-the-square-origin-to-the-midpoint-of-an-edge",
+        "strength": "helpful",
+        "reason": "在校园植物图上换原点时，树的坐标会变，植株与各条边的实际位置不变。"
+      }
+    ],
+    "section": "第四学段 · 图形与几何 · 内容要求 3. 图形与坐标（1）图形的位置与坐标③ · 印刷第69页",
+    "activity": "边长20米的正方形花园北向上，原点从西南角改到南边中点，东、北为坐标轴正向，单位为米。原图两棵树为(3,5)、(17,5)。怎样改坐标并检查它们的实际间距？",
+    "rubric": "改为(－7,5)、(7,5)，两点横坐标都减10，纵坐标不变。实际间距仍为14米。"
+  },
+  {
+    "code": "N0005",
+    "source": "M0709",
+    "topic": {
+      "id": "math.recover-two-coefficients-from-specified-solution-pairs",
+      "title": "把两组已知解代回同一个方程来确定参数",
+      "subject": "数学",
+      "grade": 8,
+      "band": "初中",
+      "source": "moe-math-2025",
+      "unit": "第五章 二元一次方程组 · 原页研读",
+      "section": "回顾与思考·复习题",
+      "goal": "在含待定系数的二元一次方程中，区分已给定的两组解与需要求出的常数，用两条条件确定常数并验算。",
+      "explanation": "两组解要满足同一个方程，因此每代入一组数，就得到一条关于同一组参数的约束。只要两条约束能独立确定参数，就能联立求解。把结果代回两组原始数据，检查是否都成立。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北师大版（2022课标）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第五章 二元一次方程组 · 原页研读",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/85ac3198-7050-441c-a614-493ea53e8d4a.t/zh-CN/1787023107022/transcode/image/150.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=85ac3198-7050-441c-a614-493ea53e8d4a&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "第五章 二元一次方程组 · 原页研读 · 第141页 · 把两组已知解代回同一个方程来确定参数",
+          "location": "印刷第 141 页（国家平台第 150 图）。复习题第2题给出一个方程的两组解，要求找出未知参数。新题还让学生判断重复登记一组解是否有用。",
+          "diagnostic_questions": [
+            "math.recover-two-coefficients-from-specified-solution-pairs.q1",
+            "math.recover-two-coefficients-from-specified-solution-pairs.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "math.recover-two-coefficients-from-specified-solution-pairs.q1",
+        "topic": "math.recover-two-coefficients-from-specified-solution-pairs",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "已知(1,4)和(3,8)都是y＝ax＋b的解。要确定常数a、b，首先列出哪两条等式？",
+        "options": [
+          "4a＋b＝1，8a＋b＝3",
+          "a＋4b＝1，3a＋8b＝1",
+          "a＋b＝4，3a＋b＝8"
+        ],
+        "correct": 2,
+        "hint": "每个有序数对的前一个数代入x，后一个数代入y。",
+        "feedback": "第一组给出4＝a＋b，第二组给出8＝3a＋b。两式中的a、b相同。"
+      },
+      {
+        "id": "math.recover-two-coefficients-from-specified-solution-pairs.q2",
+        "topic": "math.recover-two-coefficients-from-specified-solution-pairs",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "已记下方程y＝ax＋b的一组解(2,7)。同桌把它抄了两遍。另知(5,16)也是解。哪种判断正确？",
+        "options": [
+          "重复抄写就能唯一确定a、b",
+          "使用两组不同的解，得到a＝3，b＝1",
+          "使用两组不同的解，得到a＝1，b＝5"
+        ],
+        "correct": 1,
+        "hint": "比较第二组与第一组的横、纵坐标各增加了多少。",
+        "feedback": "重复记录没有增加条件。由5a＋b＝16和2a＋b＝7得3a＝9，所以a＝3，b＝1。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "math.bnu-eight-upper-choose",
+        "unlocks": "math.recover-two-coefficients-from-specified-solution-pairs",
+        "strength": "helpful",
+        "reason": "掌握列式和消元各自的作用之后，可以先把给定解变成约束条件，再把参数作为新的未知量。"
+      },
+      {
+        "prerequisite": "chinese.information-table-summary",
+        "unlocks": "math.recover-two-coefficients-from-specified-solution-pairs",
+        "strength": "helpful",
+        "reason": "把两行测量记录译成同一个模型的两条条件，结论要同时解释两行数据。"
+      }
+    ],
+    "section": "第四学段 · 学段目标 · 回顾方法、条件和结论 · 印刷第15页",
+    "activity": "校刊列出两次租车记录，2小时18元、5小时36元。收费按固定起步费加每小时同一费用计算。用两行数据推算这两种费用，写一句带适用条件的结论。",
+    "rubric": "设每小时a元、起步费b元，2a＋b＝18，5a＋b＝36。得a＝6、b＝6。按题给收费方式，起步费6元，另收每小时6元，代入两行均相符。"
+  },
+  {
+    "code": "N0006",
+    "source": "E0009",
+    "topic": {
+      "id": "english.distinguish-a-group-origin-from-an-individual-introduction",
+      "title": "在结伴初次见面的英语对话中分清谁代表大家回答",
+      "subject": "英语",
+      "grade": 3,
+      "band": "小学",
+      "source": "english-pep-three-lower-distinct-practice",
+      "unit": "Unit 1 Meeting new people · 原页专练",
+      "section": "Unit 1 Meeting new people",
+      "goal": "按问候对象在个人介绍和代表一组人回答来处之间切换，保留问答双方的身份。",
+      "explanation": "同伴来自同一地方时，可以用We’re from ...代表大家回答。轮到说自己的名字时，用I’m ...。先看对方在问谁，再看问的是名字还是来自哪里。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版 PEP（三年级起点·新教材）",
+          "volume": "三年级下册",
+          "grade": 3,
+          "band": "小学",
+          "unit": "Unit 1 Meeting new people · 原页专练",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/67432bc9-6583-48f2-9a4e-0ea769fda248.t/zh-CN/1771985216880/transcode/image/17.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9eb54ff2-1c7b-4441-abff-c44b714a2302&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "Unit 1 Meeting new people · 原页专练 · 第12页 · 在结伴初次见面的英语对话中分清谁代表大家回答",
+          "location": "印刷第 12 页（国家平台第 17 图）。故事中的两个来访者一起回应来处问题，随后其中一位单独介绍自己。另编活动让小组交替扮演问候者和来访者。",
+          "diagnostic_questions": [
+            "english.distinguish-a-group-origin-from-an-individual-introduction.q1",
+            "english.distinguish-a-group-origin-from-an-individual-introduction.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "english.distinguish-a-group-origin-from-an-individual-introduction.q1",
+        "topic": "english.distinguish-a-group-origin-from-an-individual-introduction",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "你和Bo都来自中国。新朋友问你们两人“Where are you from?”你要代表两人回答，选哪一句？",
+        "options": [
+          "I’m Bo.",
+          "We’re from China.",
+          "He’s from China."
+        ],
+        "correct": 1,
+        "hint": "两个人都在回答范围内。",
+        "feedback": "We代表我和同伴。We’re from China.说明两人都来自中国。"
+      },
+      {
+        "id": "english.distinguish-a-group-origin-from-an-individual-introduction.q2",
+        "topic": "english.distinguish-a-group-origin-from-an-individual-introduction",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "你叫Lin，和Sam都来自上海。对方先指着你问“What’s your name?”再问你们两人从哪儿来。哪组回答最合适？",
+        "options": [
+          "I’m Lin. We’re from Shanghai.",
+          "We’re Lin. I’m from Shanghai.",
+          "I’m Sam. We’re from Shanghai."
+        ],
+        "correct": 0,
+        "hint": "第一问只问你，第二问把同伴也包括进来。",
+        "feedback": "先用I说自己的名字Lin，再用We介绍两人的共同来处。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "english.pep-three-lower-distinct-greeting-pair",
+        "unlocks": "english.distinguish-a-group-origin-from-an-individual-introduction",
+        "strength": "helpful",
+        "reason": "先把初次见面的问答配成对，再跟踪每一句是替自己还是替同行伙伴回答。"
+      },
+      {
+        "prerequisite": "civics.return-a-school-greeting",
+        "unlocks": "english.distinguish-a-group-origin-from-an-individual-introduction",
+        "strength": "helpful",
+        "reason": "看清打招呼的人面向谁，再选择由一人代表小组还是只介绍自己。"
+      }
+    ],
+    "section": "一级 表15 表达性技能 1",
+    "activity": "你和同伴都来自北京。小客人先问你们从哪儿来，再指着你问名字。请分两句用英语回答，向同伴解释哪句代表两个人。",
+    "rubric": "例如We’re from Beijing. I’m Lin. 第一句用we代表两人，第二句用I介绍自己。名字可自定。"
+  },
+  {
+    "code": "N0007",
+    "source": "E0029",
+    "topic": {
+      "id": "english.keep-the-place-and-the-object-apart-in-an-english-warning",
+      "title": "分清英语提醒里指物的 it 和指地点的 there",
+      "subject": "英语",
+      "grade": 4,
+      "band": "小学",
+      "source": "jieli-english-four-lower-revision-and-care-r275",
+      "unit": "Unit 5 Be careful!",
+      "section": "Part A · Look, listen and read",
+      "goal": "结合场景把禁止动作和它针对的物品或地点对应起来。",
+      "explanation": "指向一个具体物品时，it可代替前面提到的那个东西。说明在哪个地方不能做某事时，there表示那里。替换时把物品名或地点说回原句，看看意思是否通顺。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "接力版小学英语（2022课标修订）",
+          "volume": "四年级下册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "Unit 5 Be careful!",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6a850434-e0b2-405b-9abe-6d9f7b2503dc.t/zh-CN/1772437802788/transcode/image/41.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6a850434-e0b2-405b-9abe-6d9f7b2503dc&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "Unit 5 Be careful! · 第32页 · 分清英语提醒里指物的 it 和指地点的 there",
+          "location": "印刷第 32 页（国家平台第 41 图）。提醒语既有针对物品的动作，也有针对某处的活动限制。课堂题换用教室布置和花园标牌。",
+          "diagnostic_questions": [
+            "english.keep-the-place-and-the-object-apart-in-an-english-warning.q1",
+            "english.keep-the-place-and-the-object-apart-in-an-english-warning.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "english.keep-the-place-and-the-object-apart-in-an-english-warning.q1",
+        "topic": "english.keep-the-place-and-the-object-apart-in-an-english-warning",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "门边放着一辆玩具车。卡片写着“The car is new. Don’t move it.”这里的it指什么？",
+        "options": [
+          "玩具车",
+          "门边那一带",
+          "读卡片的人"
+        ],
+        "correct": 0,
+        "hint": "试把前句中的物品名放在move后面。",
+        "feedback": "move it是移动它，it代替前句中的the car。"
+      },
+      {
+        "id": "english.keep-the-place-and-the-object-apart-in-an-english-warning.q2",
+        "topic": "english.keep-the-place-and-the-object-apart-in-an-english-warning",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "同伴先指向展示区，再指向一幅画。要说“别在那里跑。别碰它。”哪一组填空正确？“Don’t run ___. Don’t touch ___.”",
+        "options": [
+          "it，there",
+          "it，it",
+          "there，it"
+        ],
+        "correct": 2,
+        "hint": "先说跑动的地点，再说触碰的物品。",
+        "feedback": "there指展示区，it代替那幅画。两句分别提醒地点和物品。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "english.jieli4-care-link-an-observed-condition-to-the-right-warning-and-referent",
+        "unlocks": "english.keep-the-place-and-the-object-apart-in-an-english-warning",
+        "strength": "helpful",
+        "reason": "能从前句确定it指哪件物品后，还要判断新的提醒限制的是物品还是地点。"
+      },
+      {
+        "prerequisite": "chinese.report-a-direction-method-with-a-reference-and-a-condition",
+        "unlocks": "english.keep-the-place-and-the-object-apart-in-an-english-warning",
+        "strength": "helpful",
+        "reason": "给同伴转述标牌时要把那里对应的地点说清楚，避免把一个区域的要求套到所有地方。"
+      }
+    ],
+    "section": "一级 表5 人与社会 1",
+    "activity": "花坛边的牌子写着“New grass. Don’t play there.”门口有个新模型，旁边写着“Don’t touch it.”请说清两条提醒各指哪里或什么东西。",
+    "rubric": "there指新种草的地方，不在那里玩。it指新模型，不碰模型。应分别说出地点、物品和动作。"
+  },
+  {
+    "code": "N0008",
+    "source": "E0052",
+    "topic": {
+      "id": "english.read-the-page-number-of-the-whole-phrase-in-a-glossary",
+      "title": "按完整英语词组查回课内页码",
+      "subject": "英语",
+      "grade": 5,
+      "band": "小学",
+      "source": "english-pep-five-lower-2011-page-practice",
+      "unit": "Appendix 3 Vocabulary · 原页专练",
+      "section": "Appendix 3 Vocabulary",
+      "goal": "在相邻词条中区分单个动词和含该动词的短语，按目标搭配读取印刷页码。",
+      "explanation": "先看首字母和后续字母，再把要查的几个词连起来读完。一个词和以这个词开头的词组可以分别列出，后面的页码也可能不同。回到原页时要再核对搭配是否相同。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版 PEP（三年级起点·2011年课标）",
+          "volume": "五年级下册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "Appendix 3 Vocabulary · 原页专练",
+          "reference": "https://jks-ai.bdfz.net/pdf/c5180299-d288-46e2-a0df-9f04c94fd922#page=80",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c5180299-d288-46e2-a0df-9f04c94fd922&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "Appendix 3 Vocabulary · 原页专练 · 第75页 · 按完整英语词组查回课内页码",
+          "location": "印刷第 75 页（PDF 文件第 80 页）。词汇表将单词与同一词开头的词组列为不同条目，右侧各有页码。练习使用另编的小词表和页码。",
+          "diagnostic_questions": [
+            "english.read-the-page-number-of-the-whole-phrase-in-a-glossary.q1",
+            "english.read-the-page-number-of-the-whole-phrase-in-a-glossary.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "english.read-the-page-number-of-the-whole-phrase-in-a-glossary.q1",
+        "topic": "english.read-the-page-number-of-the-whole-phrase-in-a-glossary",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "小词表写着play 8，play chess 17，play football 24。要找“下国际象棋”的课内例句，先翻哪一页？",
+        "options": [
+          "第8页",
+          "第17页",
+          "第24页"
+        ],
+        "correct": 1,
+        "hint": "找到play后继续看后面的词。",
+        "feedback": "play chess是完整词组，右侧对应第17页。"
+      },
+      {
+        "id": "english.read-the-page-number-of-the-whole-phrase-in-a-glossary.q2",
+        "topic": "english.read-the-page-number-of-the-whole-phrase-in-a-glossary",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "索引写着look 4，look at 11，look for 19。甲要找“看这幅画”，乙要找“寻找铅笔”。按甲、乙顺序应翻哪两页？",
+        "options": [
+          "第4页和第4页",
+          "第19页和第11页",
+          "第11页和第19页"
+        ],
+        "correct": 2,
+        "hint": "比较look at the picture和look for a pencil里的搭配。",
+        "feedback": "看某物用look at，寻找用look for。要分别按这两个完整搭配查页码。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "english.pep5b11-alpha-p75",
+        "unlocks": "english.read-the-page-number-of-the-whole-phrase-in-a-glossary",
+        "strength": "helpful",
+        "reason": "能按字母顺序找到目标附近的词条后，还需读完搭配，再取同一行的页码。"
+      },
+      {
+        "prerequisite": "chinese.cover-index-reading-strategy",
+        "unlocks": "english.read-the-page-number-of-the-whole-phrase-in-a-glossary",
+        "strength": "helpful",
+        "reason": "像查书后索引一样核对完整条目和页码，可避免只读到相同的开头就翻错页。"
+      }
+    ],
+    "section": "二级 表20 元认知策略 4",
+    "activity": "同伴想复习“放风筝”。小索引写着fly 6，fly a kite 28，fly home 41。他翻到第6页。请解释选页时漏看了什么，并说下一步怎么查。",
+    "rubric": "应看完整的fly a kite，先翻到第28页核对课文。只看fly会把单词页当成词组页。"
+  },
+  {
+    "code": "N0009",
+    "source": "E0083",
+    "topic": {
+      "id": "english.preserve-time-and-place-when-summarizing-an-english-school-rule",
+      "title": "把英语校规写成笔记时保留时段和地点",
+      "subject": "英语",
+      "grade": 7,
+      "band": "初中",
+      "source": "english-pep-seven-lower-distinct-practice",
+      "unit": "Unit 2 No Rules, No Order · 原页专练",
+      "section": "Unit 2 No Rules, No Order",
+      "goal": "将校规缩成行动要点，区分在特定场合的限制与全天、全校的限制。",
+      "explanation": "读到必须做或禁止做的事时，还要圈出时间和地点。把规则改写成笔记后，可以用一个不同的时间或地点检验是否扩大了原意。没有提到的情形还要另查说明。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "七年级下册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "Unit 2 No Rules, No Order · 原页专练",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5f301c2-717a-415b-93db-d4e5f3a1dd10.t/zh-CN/1771985158382/transcode/image/21.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=5f12c902-f141-4ae2-9dcb-e2c504a7783b&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "Unit 2 No Rules, No Order · 原页专练 · 第12页 · 把英语校规写成笔记时保留时段和地点",
+          "location": "印刷第 12 页（国家平台第 21 图）。第2b至2f活动从校规笔记到核对课堂情境，再讨论自己学校的要求。本组用另编的场地和时段限制练习精简笔记。",
+          "diagnostic_questions": [
+            "english.preserve-time-and-place-when-summarizing-an-english-school-rule.q1",
+            "english.preserve-time-and-place-when-summarizing-an-english-school-rule.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "english.preserve-time-and-place-when-summarizing-an-english-school-rule.q1",
+        "topic": "english.preserve-time-and-place-when-summarizing-an-english-school-rule",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "学校通知“Students must wear sports shoes in the gym.” 哪条笔记准确保留了原来的要求？",
+        "options": [
+          "上学全天必须穿运动鞋",
+          "在体育馆内可随意选鞋",
+          "在体育馆内必须穿运动鞋"
+        ],
+        "correct": 2,
+        "hint": "找出in the gym限制了什么。",
+        "feedback": "体育馆是适用地点。原句在这里要求穿运动鞋，没有把要求扩大到上学全天。"
+      },
+      {
+        "id": "english.preserve-time-and-place-when-summarizing-an-english-school-rule.q2",
+        "topic": "english.preserve-time-and-place-when-summarizing-an-english-school-rule",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "公告写“Use the music room only after class. No food in the room.” 哪个计划同时符合两条要求？",
+        "options": [
+          "课后进音乐室练琴，食物留在外面",
+          "上课时进音乐室练琴，不带食物",
+          "课后进音乐室，边练琴边吃点心"
+        ],
+        "correct": 0,
+        "hint": "把使用时段和房间内禁止的行为分两栏检查。",
+        "feedback": "第一项同时符合课后使用和室内不带食物的要求。另两项分别违反时段和食物限制。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "english.pep-seven-lower-distinct-rule-force",
+        "unlocks": "english.preserve-time-and-place-when-summarizing-an-english-school-rule",
+        "strength": "helpful",
+        "reason": "先区分允许、要求和禁止，再保留下这些规定生效的时间与地点。"
+      },
+      {
+        "prerequisite": "civics.rule-initiative",
+        "unlocks": "english.preserve-time-and-place-when-summarizing-an-english-school-rule",
+        "strength": "helpful",
+        "reason": "把遵守规则的意愿改成具体行动时，说明何时、在哪里、怎样做，才便于同伴核对。"
+      }
+    ],
+    "section": "三级 表7 人与自我 2",
+    "activity": "英文公告写“Keep quiet in the reading room after 4 p.m.” 同伴只记下“Be good.” 请写出一条更可操作的英文提醒，再指出原笔记漏了什么。",
+    "rubric": "例如After 4 p.m., be quiet in the reading room. 应说明下午四点后、在阅览室、保持安静三个要点。原笔记没有给出可核查的行动。"
+  },
+  {
+    "code": "N0010",
+    "source": "E0162",
+    "topic": {
+      "id": "english.check-if-a-friend-wants-listening-or-advice",
+      "title": "用英语先确认朋友需要倾听还是建议",
+      "subject": "英语",
+      "grade": 8,
+      "band": "初中",
+      "source": "english-she-eight-lower-distinct-practice",
+      "unit": "Unit 6 Friendship · 原页专练 · 原创迁移练习",
+      "section": "Unit 6 Friendship",
+      "goal": "根据求助者已经说出的愿望选择回应，分清愿意倾听、征询许可和直接替人作主。",
+      "explanation": "同伴说出烦恼，不一定在请求解决办法。若已说明只想有人听，先确认愿意听。若没有表明期待，可以问对方想聊一聊还是一起想办法。等对方同意，再提出具体建议。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版初中英语（五四学制·新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 6 Friendship · 原页专练 · 原创迁移练习",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/94.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a5e66ba2-d435-9e52-1dc4-0034467293d2&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "chapter": "Unit 6 Friendship · 原页专练 · 第87页 · 用英语先确认朋友需要倾听还是建议",
+          "location": "印刷第87页（国家平台第94图）。电话角色扮演呈现不同的友情困扰，页末安排同伴交流与安慰。原创迁移练习：根据求助者的表述，判断对方希望得到倾听还是建议。",
+          "diagnostic_questions": [
+            "english.check-if-a-friend-wants-listening-or-advice.q1",
+            "english.check-if-a-friend-wants-listening-or-advice.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "english.check-if-a-friend-wants-listening-or-advice.q1",
+        "topic": "english.check-if-a-friend-wants-listening-or-advice",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "电话中朋友说“I don’t need advice now. Could you just listen?” 哪一句最符合对方现在的需要？",
+        "options": [
+          "Of course. I’m listening.",
+          "Here are three things you must do.",
+          "Tell me your friend’s name first."
+        ],
+        "correct": 0,
+        "hint": "找出just listen表达的具体请求。",
+        "feedback": "第一句直接回应愿意倾听。朋友已说明暂时不需要建议，也没有表示想透露姓名。"
+      },
+      {
+        "id": "english.check-if-a-friend-wants-listening-or-advice.q2",
+        "topic": "english.check-if-a-friend-wants-listening-or-advice",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "伙伴说“I feel left out.” 他没有说希望你怎样帮助。哪一句能先弄清他需要怎样的支持？",
+        "options": [
+          "I’ll tell the whole class for you.",
+          "Would you like me to listen or help you think of ideas?",
+          "You must speak to them right now."
+        ],
+        "correct": 1,
+        "hint": "找一句让对方自己选择回应方式的话。",
+        "feedback": "第二句把倾听和一起想办法交给同伴选择。另两句都在未征求意见时替对方作了决定。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "english.she-eight-lower-distinct-advice-call",
+        "unlocks": "english.check-if-a-friend-wants-listening-or-advice",
+        "strength": "helpful",
+        "reason": "先把求助中的事情和感受说清楚，接听者才能进一步判断对方想得到哪种支持。"
+      },
+      {
+        "prerequisite": "civics.care-without-demand",
+        "unlocks": "english.check-if-a-friend-wants-listening-or-advice",
+        "strength": "helpful",
+        "reason": "尊重朋友的表达边界，需要根据其意愿决定是否追问细节或提出建议。"
+      }
+    ],
+    "section": "三级 表7 人与社会 1",
+    "activity": "同伴说“I’m upset about my friend. I don’t want to talk about the details.” 请用英语回应一句，既表示愿意陪伴，又不要求对方透露细节。说明你刻意避免了哪种追问。",
+    "rubric": "例如I’m here for you. We can sit together if you like. 不要求说出姓名或冲突经过。能回应感受、尊重不谈细节的意愿即可。"
+  }
+]

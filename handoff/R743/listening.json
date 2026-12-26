@@ -1,0 +1,127 @@
+{
+  "english.offer-help-specific-action-needs.pep4-lower-appendix-duty-and-help-transfer": {
+    "code": "E0036",
+    "before": {
+      "prompt": "听两位同学给出的值日信息，谁负责擦桌面，谁可以帮忙归位地垫？"
+    },
+    "after": {
+      "prompt": "听两位同学的值日安排。谁负责擦桌面，谁可以帮忙把地垫放回原处？"
+    },
+    "transcript": "Jun is on duty today. He will wipe the tables. I am Mei. I can put the floor mats back.",
+    "audio": "content/audio/english-pep4-lower-appendix-duty-and-help-transfer.wav",
+    "sha256": "20dc8ca00cb7405c8bd9b569754b98bd239eb7f76139d9b7facc9d89eb318628",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-ew-vowel-in-new-and-few.fltrp5-upper-p032-basic": {
+    "code": "E0045",
+    "before": {
+      "feedback": "按录音辨别本组 ew 熟词结尾和 now 的不同元音。 选项“new and few”保留了本题所需的信息。"
+    },
+    "after": {
+      "feedback": "new 和 few 末尾的元音都是 /uː/，how 末尾的元音是 /aʊ/。应选“new and few”。"
+    },
+    "transcript": "New. Few. How.",
+    "audio": "content/audio/english-primary-fltrp5-upper-p032-basic.wav",
+    "sha256": "a4e8e16a63b3abacbd6c13a63bc77b349c3fe4a2b77ba993438cf7f26edb3946",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-ew-vowel-in-new-and-few.fltrp5-upper-p032-transfer": {
+    "code": "E0045",
+    "before": {
+      "feedback": "按录音辨别本组 ew 熟词结尾和 now 的不同元音。 选项“grew and flew”保留了本题所需的信息。"
+    },
+    "after": {
+      "feedback": "grew 和 flew 都以 /uː/ 收尾，两个词押韵。cow 的词尾元音是 /aʊ/。应选“grew and flew”。"
+    },
+    "transcript": "Grew. Flew. Cow.",
+    "audio": "content/audio/english-primary-fltrp5-upper-p032-transfer.wav",
+    "sha256": "3ce67aedc4094abe41eea5a2817ef7f8342abd7d07fd300b09a36be5621ad1ec",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-have-to-and-have-got-consonant-contrast.fltrp54-g7-upper-have-transfer": {
+    "code": "E0072",
+    "before": {
+      "feedback": "第一句 have to 表必须，常见 /f/；第二句 have got 表拥有，have 词尾为 /v/。"
+    },
+    "after": {
+      "feedback": "第一句的 have to 表示必须，have 词尾常读 /f/。答语中的 have got 表示拥有，have 词尾读 /v/。"
+    },
+    "transcript": "You have to take a coat. That's fine. I have got a coat in my bag.",
+    "audio": "content/audio/english-fltrp54-g7-upper-have-transfer.wav",
+    "sha256": "90e3b69b8c29ce0a7ff871c3970a86e47fae4d4e64dd521806d45db2780c79ac",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.identify-onset-s-or-sh-in-a-venue-word.jijiao7-upper-route-s-listen-transfer": {
+    "code": "E0076",
+    "before": {
+      "prompt": "听一段问路。收信人应去哪一处？"
+    },
+    "after": {
+      "prompt": "听一段等候指引。听者应该在哪里等向导？"
+    },
+    "transcript": "Wait on one of the seats by the help desk. You can sit there until the guide arrives.",
+    "audio": "content/audio/english-jijiao7-upper-route-s-listen-transfer.wav",
+    "sha256": "dd44dd3c647d0230094599277ad41ed14036d56d161735dc33a74684fa9a8a04",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.match-an-animal-threat-to-a-supported-conservation-action.jijiao7-lower-wrap8-listen-threat-transfer": {
+    "code": "E0079",
+    "before": {
+      "options": [
+        "The speakers saw no lights and plan to increase the number of lamps there immediately.",
+        "The speakers are asking when the new bus station opens.",
+        "The speakers heard about bright path lights near a crossing and suggest asking staff to review the direction of the lights."
+      ]
+    },
+    "after": {
+      "options": [
+        "The pupils saw no lights and plan to increase the number of lamps there immediately.",
+        "The pupils are asking when the new bus station opens.",
+        "The pupils heard about bright path lights near a crossing and plan to ask staff to check the direction of the lights."
+      ]
+    },
+    "transcript": "The pupils heard there were bright path lights near a crossing used by animals. They plan to ask staff to look at the direction of the lights.",
+    "audio": "content/audio/english-jijiao7-lower-wrap8-listen-threat-transfer.wav",
+    "sha256": "7631071a8a72f17d1eaee9fe2bf3de41f6e187b3803e06580ceec445bcf01f4d",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-and-separate-a-new-school-fact-from-a-career-possibility.jijiao8-upper-new-subjects-listen-basic": {
+    "code": "E0124",
+    "before": {
+      "prompt": "听对话。哪项分别写对了本学期的新课和说话人的职业想法？"
+    },
+    "after": {
+      "prompt": "听 Nora 的自述。哪项分别写对了她本学期的新课和她考虑的职业？"
+    },
+    "transcript": "I’m Nora. Design is new for me this term. I like building models. I might become an engineer one day, but I haven’t made up my mind.",
+    "audio": "content/audio/english-jijiao8-upper-new-subjects-listen-basic.wav",
+    "sha256": "133b9cafa23514761452cd7fce01e5395026415d6a195df9c30076b004b5ddce",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-and-separate-a-new-school-fact-from-a-career-possibility.jijiao8-upper-new-subjects-listen-transfer": {
+    "code": "E0124",
+    "before": {
+      "prompt": "听对话，选择符合两位同学原话的笔记。"
+    },
+    "after": {
+      "prompt": "听 Tao 的介绍。哪份笔记准确记录了两位同学的情况？"
+    },
+    "transcript": "Tao speaking. I have started music technology this term. My friend Liv says she might work in radio later. She is still thinking about it.",
+    "audio": "content/audio/english-jijiao8-upper-new-subjects-listen-transfer.wav",
+    "sha256": "4ff7d80c332415f4e6ffee15bb87445a80a5a5d4d0dd9ea59463576a35cabb65",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  },
+  "english.hear-auxiliary-have-in-weak-and-strong-positions.fltrp54-g8-upper-have-sound-transfer": {
+    "code": "E0125",
+    "before": {
+      "prompt": "听两段新的问答。哪项配对符合录音中 have 的强弱位置？"
+    },
+    "after": {
+      "prompt": "听一组新的问答。哪项配对符合录音中 have 的强弱位置？"
+    },
+    "transcript": "Have you read the note? Yes, we have.",
+    "audio": "content/audio/english-fltrp54-g8-upper-have-sound-transfer.wav",
+    "sha256": "b9849cf79caafa2dbcb954f564159e81b4b0fcbf9de053a6bbf711fd6daa7141",
+    "source": "content/audio/AUDIO-SOURCES.md"
+  }
+}

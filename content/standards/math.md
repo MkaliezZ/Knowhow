@@ -1,5 +1,23 @@
 # 数学课标、教材与诊断题
 
+## R743 · 三、四、五、七、八年级数学跨科复习
+
+[数学与英语选练包](../../handoff/R743/Knowhow-R743-handoff.zip)保留 R742 的 1,039 组原数学题，按 M0001–M1039 编号，为每组补上直接跨科复习点。[新增 N0001–N0005](../../handoff/R743/topics.json)各有一道基础题、一道迁移题、一条同科和一条跨科关联。三、四、五、七、八年级依次有 118、205、114、215、392 组。合计 1,044 组涉及 926 处教材位置、197 条课标，按[课标印刷页](../../handoff/R743/standards.json)去重为 34 页。
+
+下表列出五组新题的教材和课标印刷页。每组的两道题库题按同一条目登记，另附[课堂追问与评分依据](../../handoff/R743/tasks.json)。
+
+| 组号 | 教材原页 | 课标条目 | 课堂核对方法 |
+|---|---|---|---|
+| N0001 | [人教三上第 93 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33c8d495-9862-4e19-aab9-61d2af08608a.t/zh-CN/1787023027022/transcode/image/98.jpg) | 第二学段 · 等量替换 · [第 22 页](https://tiesto-math.com/standard-2025.pdf#page=25) | 把 8 只和 16 只纸船分别标给乙和丙，再用丙的只数与甲的 11 只比较。 |
+| N0002 | [人教四上第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/654e3d1e-c995-4340-81c5-abd7881d835b.t/zh-CN/1787023027567/transcode/image/124.jpg) | 第二学段 · 数量关系（4） · [第 21 页](https://tiesto-math.com/standard-2025.pdf#page=24) | 保持文具总数 10 本，将两本 5 元本换成 3 元本，同时核对件数与金额。 |
+| N0003 | [人教五上第 54 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/d0d6252f-2233-4f66-9ac9-440638d56fec.t/zh-CN/1787023028106/transcode/image/59.jpg) | 第三学段 · 补全轴对称图形 · [第 34 页](https://tiesto-math.com/standard-2025.pdf#page=37) | 保留对称轴上的两个端点，按原顺序连接其余三个点的对应点。 |
+| N0004 | [人教七下第 67 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81d65033-4cb1-4cf0-ae27-8c367c537c30.t/zh-CN/1772437543699/transcode/image/74.jpg) | 第四学段 · 图形的位置与坐标 · [第 69 页](https://tiesto-math.com/standard-2025.pdf#page=72) | 原点从西南角向东移 10 米，两棵树的横坐标各减 10，纵坐标和两树间距不变。 |
+| N0005 | [北师大八上第 141 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/85ac3198-7050-441c-a614-493ea53e8d4a.t/zh-CN/1787023107022/transcode/image/150.jpg) | 第四学段 · 回顾方法、条件和结论 · [第 15 页](https://tiesto-math.com/standard-2025.pdf#page=18) | 用两次租车记录列出含相同参数的两个方程，说明固定起步费与每小时费用。 |
+
+[教材位置索引](../../handoff/R743/sources.json)中，M0076 和 M0325 为编者寄语，均按各自 PDF 文件第 3 页查找。M0603、M0740、M0746、M0753、M0972 按章首书影定位。七组印刷页均留空，目录推定页序只作线索。
+
+[一至九年级数学](../../handoff/R743/grades.csv)共有 4,310 个在库知识点，均可直接跨科复习。按指定版本核对仍有 [V109 比例分配网页](../../handoff/R711/ratio.md)缺同版印刷页，六年级可用跨版选练 MA6X-01。含高中共 6,262 个知识点、24,707 道诊断题，分学段数据见[全库核对表](STATUS.md#语文数学和英语分学段核对)。
+
 ## R742 · 一、二年级数学原页与跨科追问
 
 [一、二年级练习包](../../handoff/R742/Knowhow-R742-handoff.zip)在原有 193 个数学知识点上补入直接跨科关联，另[新增 5 个知识点](../../handoff/R742/topics.json)、10 道诊断题、5 条同科关联和 5 条跨科关联。教师可按组号在 `teacher/教材与课标.csv` 里查教材栏目、基础题和迁移题。198 道数学追问单独评阅。

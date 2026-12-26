@@ -7646,12 +7646,13 @@
     },
     {
       "section": "第二学段 · 数与代数 · 内容要求 2. 数量关系（4） · 印刷第21页",
-      "outcome": "在称量或替换情境中，用同一个经核实的中间量联系两个量，并说明据此判断相等的条件。",
+      "outcome": "在称量或替换情境中，用同一个经核实的中间量联系两个量，并说明据此判断相等的条件。从两种物品的试排结果出发，保持总件数不变，比较每次替换产生的差额。",
       "topics": [
         "math.equal-quantity-replacement-weigh-in-parts",
         "math.check-that-a-shared-displacement-mark-justifies-equal-replacement",
         "math.derive-the-number-of-replacements-from-an-all-one-type-baseline",
-        "math.match-groups-of-middle-objects-on-balances"
+        "math.match-groups-of-middle-objects-on-balances",
+        "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace"
       ],
       "questions": [
         "math.equal-quantity-replacement-weigh-in-parts.q1",
@@ -7661,7 +7662,9 @@
         "math.derive-the-number-of-replacements-from-an-all-one-type-baseline.basic",
         "math.derive-the-number-of-replacements-from-an-all-one-type-baseline.transfer",
         "math.match-groups-of-middle-objects-on-balances.q1",
-        "math.match-groups-of-middle-objects-on-balances.q2"
+        "math.match-groups-of-middle-objects-on-balances.q2",
+        "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace.q1",
+        "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -23786,13 +23789,16 @@
       "section": "第四学段 · 图形与几何 · 内容要求 3. 图形与坐标（1）图形的位置与坐标③ · 印刷第69页",
       "outcome": "为指定正方形选取便于描述的坐标系，用顶点坐标表达图形。",
       "topics": [
-        "math.choose-square-coordinate-frame-through-vertices"
+        "math.choose-square-coordinate-frame-through-vertices",
+        "math.move-the-square-origin-to-the-midpoint-of-an-edge"
       ],
       "questions": [
         "math.choose-square-coordinate-frame-through-vertices.q1",
         "math.choose-square-coordinate-frame-through-vertices.q3",
         "math.choose-square-coordinate-frame-through-vertices.q4",
-        "math.choose-square-coordinate-frame-through-vertices.q2"
+        "math.choose-square-coordinate-frame-through-vertices.q2",
+        "math.move-the-square-origin-to-the-midpoint-of-an-edge.q1",
+        "math.move-the-square-origin-to-the-midpoint-of-an-edge.q2"
       ],
       "evidence_sources": [
         "moe-math-2022"
@@ -27159,13 +27165,16 @@
       "outcome": "在给定材料中用等量替换解释比较结果。",
       "topics": [
         "math.equal-quantity-replacement-weigh-in-parts",
-        "math.pep3a-exchange-total"
+        "math.pep3a-exchange-total",
+        "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain"
       ],
       "questions": [
         "math.equal-quantity-replacement-weigh-in-parts.q1",
         "math.equal-quantity-replacement-weigh-in-parts.q5",
         "math.pep3a-exchange-total.pep-three-upper-chapter-review-p93-basic",
-        "math.pep3a-exchange-total.pep-three-upper-chapter-review-p93-transfer"
+        "math.pep3a-exchange-total.pep-three-upper-chapter-review-p93-transfer",
+        "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain.q1",
+        "math.keep-the-middle-quantity-in-a-difference-then-multiple-chain.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",
@@ -28484,7 +28493,8 @@
       "outcome": "按同垂线和等距离补全关键点，结合平移后图形解释如何复核图案。",
       "topics": [
         "math.complete-a-half-pattern-and-check-its-translated-copy",
-        "math.verify-a-grid-reflection-across-a-diagonal-by-checking-midpoints-and-perpendicularity"
+        "math.verify-a-grid-reflection-across-a-diagonal-by-checking-midpoints-and-perpendicularity",
+        "math.keep-on-axis-vertices-when-closing-a-mirrored-outline"
       ],
       "questions": [
         "math.complete-a-half-pattern-and-check-its-translated-copy.q1",
@@ -28492,7 +28502,9 @@
         "math.verify-a-grid-reflection-across-a-diagonal-by-checking-midpoints-and-perpendicularity.r140-pep-five-p54-basic",
         "math.verify-a-grid-reflection-across-a-diagonal-by-checking-midpoints-and-perpendicularity.r140-pep-five-p54-transfer",
         "math.complete-a-half-pattern-and-check-its-translated-copy.r722-g5-p039-040-basic",
-        "math.complete-a-half-pattern-and-check-its-translated-copy.r722-g5-p039-040-transfer"
+        "math.complete-a-half-pattern-and-check-its-translated-copy.r722-g5-p039-040-transfer",
+        "math.keep-on-axis-vertices-when-closing-a-mirrored-outline.q1",
+        "math.keep-on-axis-vertices-when-closing-a-mirrored-outline.q2"
       ],
       "evidence_sources": [
         "moe-math-2025"
@@ -29827,7 +29839,8 @@
         "math.equation-solution-feasibility-units-and-discrete-count",
         "math.encode-a-single-melody-as-a-step-graph-with-rests",
         "math.organize-methods-by-applicability-and-counterexample",
-        "math.bnu-eight-upper-choose"
+        "math.bnu-eight-upper-choose",
+        "math.recover-two-coefficients-from-specified-solution-pairs"
       ],
       "questions": [
         "math.equation-solution-feasibility-units-and-discrete-count.q1",
@@ -29837,7 +29850,9 @@
         "math.organize-methods-by-applicability-and-counterexample.bnu-nine-upper-chapter-review-p182-basic",
         "math.organize-methods-by-applicability-and-counterexample.bnu-nine-upper-chapter-review-p182-transfer",
         "math.bnu-eight-upper-choose.r339-p141-basic",
-        "math.bnu-eight-upper-choose.r339-p141-transfer"
+        "math.bnu-eight-upper-choose.r339-p141-transfer",
+        "math.recover-two-coefficients-from-specified-solution-pairs.q1",
+        "math.recover-two-coefficients-from-specified-solution-pairs.q2"
       ],
       "evidence_sources": [
         "moe-math-2022",

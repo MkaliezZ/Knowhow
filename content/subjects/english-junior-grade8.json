@@ -166056,6 +166056,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.check-if-a-friend-wants-listening-or-advice",
+      "title": "用英语先确认朋友需要倾听还是建议",
+      "subject": "英语",
+      "grade": 8,
+      "band": "初中",
+      "source": "english-she-eight-lower-distinct-practice",
+      "unit": "Unit 6 Friendship · 原页专练 · 原创迁移练习",
+      "section": "Unit 6 Friendship",
+      "goal": "根据求助者已经说出的愿望选择回应，分清愿意倾听、征询许可和直接替人作主。",
+      "explanation": "同伴说出烦恼，不一定在请求解决办法。若已说明只想有人听，先确认愿意听。若没有表明期待，可以问对方想聊一聊还是一起想办法。等对方同意，再提出具体建议。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "沪教版初中英语（五四学制·新教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Unit 6 Friendship · 原页专练 · 原创迁移练习",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/94.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a5e66ba2-d435-9e52-1dc4-0034467293d2&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "chapter": "Unit 6 Friendship · 原页专练 · 第87页 · 用英语先确认朋友需要倾听还是建议",
+          "location": "印刷第87页（国家平台第94图）。电话角色扮演呈现不同的友情困扰，页末安排同伴交流与安慰。原创迁移练习：根据求助者的表述，判断对方希望得到倾听还是建议。",
+          "diagnostic_questions": [
+            "english.check-if-a-friend-wants-listening-or-advice.q1",
+            "english.check-if-a-friend-wants-listening-or-advice.q2"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -178832,6 +178862,474 @@
       "unlocks": "english.yl-eight-limit-solar-term-claims-to-observed-years",
       "reason": "像设计调查问题一样明确时间和对象。用两个年份和一个地点的记录，只回答相应范围内的问题。",
       "strength": "helpful"
+    },
+    {
+      "prerequisite": "chinese.claim-evidence",
+      "unlocks": "english.good-read-check-an-english-causal-connector-against-the-story-chain",
+      "strength": "helpful",
+      "reason": "核对证据是否支持结论，可以判断情节之间能否用因果词连接。"
+    },
+    {
+      "prerequisite": "civics.pair-a-service-task-with-the-specific-person-and-commitment",
+      "unlocks": "english.good-read-contrast-a-characters-spoken-claim-with-the-stage-direction",
+      "strength": "helpful",
+      "reason": "把承诺人和交接结果逐项配对，能看出剧本里的台词是否兑现。"
+    },
+    {
+      "prerequisite": "chinese.evidence-before-verdict",
+      "unlocks": "english.good-read-distinguish-a-visible-reading-clue-from-an-unconfirmed-genre",
+      "strength": "helpful",
+      "reason": "区分线索与充分证据，能在英文图注中保留书类判断的不确定性。"
+    },
+    {
+      "prerequisite": "chinese.write-a-heritage-card-with-a-traceable-claim",
+      "unlocks": "english.good-read-distinguish-the-writer-of-a-book-from-a-reading-log-contributor",
+      "strength": "helpful",
+      "reason": "资料卡中的出处与登记人承担不同作用，能帮助核对英文日志的作者栏。"
+    },
+    {
+      "prerequisite": "chinese.develop-a-reading-response-from-one-specific-passage",
+      "unlocks": "english.good-read-keep-a-negative-outcome-and-a-positive-review-in-one-concession",
+      "strength": "helpful",
+      "reason": "用具体情节支持读后感，可以在让步句中同时保留失利和启发。"
+    },
+    {
+      "prerequisite": "chinese.classics-notes",
+      "unlocks": "english.good-read-keep-novel-events-out-of-a-readers-learning-column",
+      "strength": "helpful",
+      "reason": "分开记录书中事实和个人心得，可以避免把报告者的体会当作人物行动。"
+    },
+    {
+      "prerequisite": "chinese.recover-the-edition-layer-from-a-classic-adaptations-footnote",
+      "unlocks": "english.good-read-trace-the-direction-of-an-adaptation-credit",
+      "strength": "helpful",
+      "reason": "核对原著与改编件时按出处追溯，能判断based on指向哪个作品。"
+    },
+    {
+      "prerequisite": "civics.sort-premeeting-feedback-by-agenda-and-verify-its-basis",
+      "unlocks": "english.hear-a-team-update-and-note-a-check-before-the-next-step",
+      "strength": "helpful",
+      "reason": "会前把已确认的安排与待查事实分列，能从英语更新中抓住下一步。"
+    },
+    {
+      "prerequisite": "civics.volunteer-service-fit",
+      "unlocks": "english.hear-a-volunteer-appeal-and-check-the-requested-role",
+      "strength": "helpful",
+      "reason": "从服务对象的需要倒查岗位任务，能判断报名者是否符合条件。"
+    },
+    {
+      "prerequisite": "chinese.notice-what-is-light-in-a-spoken-mandarin-word",
+      "unlocks": "english.hear-an-unstressed-syllable-ending-in-l-or-n",
+      "strength": "helpful",
+      "reason": "把轻读音节从重读部分拆出来听，便于核对最后保留的辅音。"
+    },
+    {
+      "prerequisite": "civics.ground-a-career-wish-in-an-example-of-service",
+      "unlocks": "english.hear-and-separate-a-new-school-fact-from-a-career-possibility",
+      "strength": "helpful",
+      "reason": "把已作出的学习选择和向往的职业分开，能避免把兴趣说成决定。"
+    },
+    {
+      "prerequisite": "chinese.mark-emphasis-and-pause-to-deliver-a-reasoned-short-speech",
+      "unlocks": "english.hear-auxiliary-have-in-weak-and-strong-positions",
+      "strength": "helpful",
+      "reason": "根据重音判断说话人强调的内容，能辨认助动词在简答中的强读。"
+    },
+    {
+      "prerequisite": "physics.eight-upper-sound-interpret-high-and-low-language-using-the-physical-quantity-in-context",
+      "unlocks": "english.hear-continuation-and-completion-in-choices-and-lists",
+      "strength": "helpful",
+      "reason": "把音调升降和声音大小分开听，才能利用句末语调识别选择项。"
+    },
+    {
+      "prerequisite": "chinese.identify-a-local-exception-that-limits-a-general-explanation",
+      "unlocks": "english.if-routine-versus-single-future-action",
+      "strength": "helpful",
+      "reason": "读清规则通常适用的情形，可以区分反复发生和某一次将来的安排。"
+    },
+    {
+      "prerequisite": "civics.recognize-equal-respect-across-occupations",
+      "unlocks": "english.justify-an-english-view-about-a-job-with-a-reading-detail",
+      "strength": "helpful",
+      "reason": "从工作产生的实际帮助评价职业，能给英文看法找到具体依据。"
+    },
+    {
+      "prerequisite": "math.statistics-context-scope-bounded-claim",
+      "unlocks": "english.kepu8-lower-limit-a-conclusion-about-computers",
+      "strength": "helpful",
+      "reason": "先限定图表比较的对象和指标，能避免从两台电脑推出所有性能变化。"
+    },
+    {
+      "prerequisite": "civics.public-courtesy-and-promises",
+      "unlocks": "english.kepu8-lower-match-public-computer-notices-to-moments",
+      "strength": "helpful",
+      "reason": "明确共享资源的使用边界，能把英文隐私提示落实到离开电脑前的动作。"
+    },
+    {
+      "prerequisite": "chinese.silent-read-locate-detail",
+      "unlocks": "english.kepu8-lower-search-location-versus-object",
+      "strength": "helpful",
+      "reason": "带着“在哪儿找”和“找什么”两个问题定位词语，能分清搜索范围与目标。"
+    },
+    {
+      "prerequisite": "civics.keep-online-survey-duration-apart-from-use",
+      "unlocks": "english.kepu8-lower-select-online-services-by-action",
+      "strength": "helpful",
+      "reason": "将上网用途按实际动作分栏，能区分查找资料和把文件存到本机。"
+    },
+    {
+      "prerequisite": "physics.sk8u-bright-surfaces",
+      "unlocks": "english.label-celestial-objects-by-english-name-and-class",
+      "strength": "helpful",
+      "reason": "用自身发光或反射光的线索核对类别，可以把天体名称与英文类名配准。"
+    },
+    {
+      "prerequisite": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+      "unlocks": "english.pep-eight-lower-distinct-interview-reaction",
+      "strength": "helpful",
+      "reason": "根据亲历范围辨明采访材料的来源，能分清潜水员观察与听众评价。"
+    },
+    {
+      "prerequisite": "civics.check-independent-daily-tasks-against-a-family-record",
+      "unlocks": "english.pep8-check-who-did-a-task-without-help",
+      "strength": "helpful",
+      "reason": "查明有没有别人代做，能为使用by加反身代词说明独立完成提供依据。"
+    },
+    {
+      "prerequisite": "civics.choose-a-responsible-online-response",
+      "unlocks": "english.pep8-communicate-ask-for-clarification-before-reading-tone-into-text",
+      "strength": "helpful",
+      "reason": "先核对含糊消息再判断对方态度，可以避免因文字简短而误解同伴。"
+    },
+    {
+      "prerequisite": "chinese.interview-followup",
+      "unlocks": "english.pep8-communicate-build-a-new-question-from-a-specific-detail-heard",
+      "strength": "helpful",
+      "reason": "抓住采访对象已经提过的细节追问，可以引出能具体复述的经历。"
+    },
+    {
+      "prerequisite": "civics.pep-eight-upper-promise",
+      "unlocks": "english.pep8-communicate-distinguish-an-if-suggestion-from-a-speaker-promise",
+      "strength": "helpful",
+      "reason": "先辨明谁承担行动，再看承诺程度，可以避免把建议转述成保证。"
+    },
+    {
+      "prerequisite": "chinese.counterweight-in-two-columns",
+      "unlocks": "english.pep8-communicate-infer-the-reader-from-the-problem-in-the-opening",
+      "strength": "helpful",
+      "reason": "把建议能解决的问题和读者遇到的困难相配，能判断英文文章写给谁。"
+    },
+    {
+      "prerequisite": "chinese.select-a-medium-for-the-evidence-the-audience-must-inspect",
+      "unlocks": "english.pep8-communicate-match-a-channel-to-the-cue-the-reader-needs",
+      "strength": "helpful",
+      "reason": "按听者是要看动作还是要回查文字选择媒介，能用英语说明沟通目的。"
+    },
+    {
+      "prerequisite": "chinese.advice-condition",
+      "unlocks": "english.pep8-communicate-move-an-if-clause-without-changing-what-it-controls",
+      "strength": "helpful",
+      "reason": "紧跟条件词找出受限制的行动，可以在移动英文从句时保持承诺范围。"
+    },
+    {
+      "prerequisite": "chinese.confirm-dictionary-sense-with-context",
+      "unlocks": "english.pep8-communicate-read-make-up-as-reconciling-after-a-disagreement",
+      "strength": "helpful",
+      "reason": "把词典义项代回动词所带对象和前文分歧，能辨别短语的实际意思。"
+    },
+    {
+      "prerequisite": "civics.describe-a-problem-to-a-suitable-helper",
+      "unlocks": "english.pep8-distinguish-a-request-for-advice-from-the-reply",
+      "strength": "helpful",
+      "reason": "分清求助者的困难和回应者的办法，可以给英文对话标对角色。"
+    },
+    {
+      "prerequisite": "chinese.summarize-a-whole-book-through-its-main-turns",
+      "unlocks": "english.pep8-distinguish-an-interrupted-intention-from-a-completed-action",
+      "strength": "helpful",
+      "reason": "概括转折时保留中断原计划的原因，能防止把打算当成已发生的事。"
+    },
+    {
+      "prerequisite": "chinese.replace-a-vague-adjective-with-two-observed-details",
+      "unlocks": "english.pep8-interpret-less-as-absence-in-an-adjective",
+      "strength": "helpful",
+      "reason": "把笼统描述改成可见的缺失特征，能检验带less的形容词含义。"
+    },
+    {
+      "prerequisite": "civics.keep-a-campus-observation-separate-from-student-and-teacher-viewpoints",
+      "unlocks": "english.pep8-keep-the-reported-reason-with-its-speaker",
+      "strength": "helpful",
+      "reason": "按说话者分栏核对看法和原因，可以避免将同一次采访的回答串人。"
+    },
+    {
+      "prerequisite": "chinese.cut-synonymous-feeling-labels-while-keeping-the-revealing-action",
+      "unlocks": "english.pep8-mark-a-feeling-in-a-photo-as-an-inference",
+      "strength": "helpful",
+      "reason": "先留下可见动作再表达情绪判断，能把英语照片说明与推测分开。"
+    },
+    {
+      "prerequisite": "math.bnu-two-lower-match-delta",
+      "unlocks": "english.place-a-completed-event-before-a-by-the-time-reference",
+      "strength": "helpful",
+      "reason": "把开赛时刻和实际用时放到时间线上，能确定到场前已经完成的事。"
+    },
+    {
+      "prerequisite": "chinese.lost-cat-source",
+      "unlocks": "english.present-perfect-been-or-gone-for-a-visit",
+      "strength": "helpful",
+      "reason": "沿寻找记录追踪最近一次可靠消息，能区分往日经历和当前去向。"
+    },
+    {
+      "prerequisite": "chinese.keep-a-possible-later-retelling-inside-its-forecast-frame",
+      "unlocks": "english.preserve-probability-when-reporting-an-inferred-interview-setting",
+      "strength": "helpful",
+      "reason": "转述时保留推测词，能防止把可能的采访地点写成确定地点。"
+    },
+    {
+      "prerequisite": "chinese.keep-the-sender-recipient-and-carrier-separate",
+      "unlocks": "english.read-english-email-header-and-reply-to-the-original-sender",
+      "strength": "helpful",
+      "reason": "区分寄件人和收件人的动作，能在回信时正确交换英文邮件的两端。"
+    },
+    {
+      "prerequisite": "chinese.trace-where-a-familiar-food-comes-from-through-its-work-steps",
+      "unlocks": "english.recipe-track-mixture-through-state-changes",
+      "strength": "helpful",
+      "reason": "把制作步骤按加工对象接起来，能追踪指代混合物的英语代词。"
+    },
+    {
+      "prerequisite": "chinese.revise-a-draft-from-two-specific-reader-recalls-and-retest-the-center",
+      "unlocks": "english.repair-only-the-unsupported-field-in-a-story-statement",
+      "strength": "helpful",
+      "reason": "定位同伴指出的具体错误后只改相关词语，能保留故事里已经核实的事实。"
+    },
+    {
+      "prerequisite": "chinese.the-next-question-behind-the-glass",
+      "unlocks": "english.select-an-example-that-explains-a-question-led-investigation",
+      "strength": "helpful",
+      "reason": "把问题、寻找答案的动作和发现串起来，能解释英语事例中的探究过程。"
+    },
+    {
+      "prerequisite": "chinese.read-personal-evaluation-against-described-behaviour",
+      "unlocks": "english.sh8-appendix-for-of-evaluation-and-an-enough-threshold",
+      "strength": "helpful",
+      "reason": "用具体行动核对人物评价，能把做事的态度与完成任务的条件分开。"
+    },
+    {
+      "prerequisite": "chinese.assess-a-live-speech-with-separate-criteria-and-observations",
+      "unlocks": "english.sh8-body-keep-a-ballet-lecture-example-distinct-from-a-listeners-expectation",
+      "strength": "helpful",
+      "reason": "把演讲已给出的动作证据单独记下，可以避免将听前预想当成原话。"
+    },
+    {
+      "prerequisite": "chinese.compare-mother-portraits",
+      "unlocks": "english.sh8-body-match-a-cross-cultural-gesture-goal-to-two-comparable-situations",
+      "strength": "helpful",
+      "reason": "在相同情境下比较双方交际方式，才能把差异归到同一个观察角度。"
+    },
+    {
+      "prerequisite": "chinese.choose-evidence-and-media-for-a-science-sharing-event",
+      "unlocks": "english.sh8-comics-sort-a-favourite-a-making-step-and-a-historical-note-in-a-unit-web",
+      "strength": "helpful",
+      "reason": "按要回答的问题分组选材，能区分漫画偏好、制作过程和发展资料。"
+    },
+    {
+      "prerequisite": "chinese.geese-count-evidence",
+      "unlocks": "english.sh8-imagine-reinterpret-the-visitor-label-after-a-late-narrative-clue",
+      "strength": "helpful",
+      "reason": "用后来出现的细节修订初步猜想，可以重新判断故事中的来访者身份。"
+    },
+    {
+      "prerequisite": "chinese.apply-a-classical-gloss-only-to-the-word-in-its-own-context",
+      "unlocks": "english.sh8-wildlife-read-progress-as-tracked-movement-or-a-judgment-of-improvement",
+      "strength": "helpful",
+      "reason": "把不同解释放进具体句子核对，能看出progress表示向前移动还是水平提高。"
+    },
+    {
+      "prerequisite": "math.sh54-2a-reuse-a-reference-not-an-intermediate",
+      "unlocks": "english.sh8-wildlife-update-an-enough-statement-for-two-time-and-task-specific-thresholds",
+      "strength": "helpful",
+      "reason": "把每个达标条件放回对应时点和动作，能检验enough修饰的能力。"
+    },
+    {
+      "prerequisite": "civics.state-a-disagreement-with-a-reason-and-a-request",
+      "unlocks": "english.she-eight-lower-distinct-advice-call",
+      "strength": "helpful",
+      "reason": "说清发生的事、困扰与请求，可以把笼统的友情抱怨改成可回应的求助。"
+    },
+    {
+      "prerequisite": "civics.distinguish-writing-medium-and-reproduction",
+      "unlocks": "english.she-eight-lower-distinct-ancient-invention",
+      "strength": "helpful",
+      "reason": "把书写材料和复制技术的用途分开，能区分发明的直接功能与长期影响。"
+    },
+    {
+      "prerequisite": "civics.ground-a-career-wish-in-an-example-of-service",
+      "unlocks": "english.she-eight-lower-distinct-art-course",
+      "strength": "helpful",
+      "reason": "根据希望从事的具体工作选课程，可以核实英语职业名称与所学技能是否匹配。"
+    },
+    {
+      "prerequisite": "physics.motion-sound-light",
+      "unlocks": "english.she-eight-lower-distinct-art-medium",
+      "strength": "helpful",
+      "reason": "按接收的是声响还是可见图像分类，能辨明三种艺术各用什么呈现。"
+    },
+    {
+      "prerequisite": "chinese.select-a-visible-scene-detail-to-support-an-artwork-caption",
+      "unlocks": "english.she-eight-lower-distinct-artwork-detail",
+      "strength": "helpful",
+      "reason": "用画面里能指给别人看的细节写介绍，可以把描述和个人喜好分开。"
+    },
+    {
+      "prerequisite": "chinese.carriage-two-person-action",
+      "unlocks": "english.she-eight-lower-distinct-drama-scene",
+      "strength": "helpful",
+      "reason": "按场景提示和发话人分配动作，能把两次提议放回正确的戏剧场次。"
+    },
+    {
+      "prerequisite": "chinese.repair-a-process-paragraph-by-checking-sequence-words-against-an-existing-record",
+      "unlocks": "english.she-eight-lower-distinct-event-marker",
+      "strength": "helpful",
+      "reason": "顺着记录中的先后关系补入关键动作，可以把断开的英文新闻过程接起来。"
+    },
+    {
+      "prerequisite": "civics.help-with-respect",
+      "unlocks": "english.she-eight-lower-distinct-friendship-evidence",
+      "strength": "helpful",
+      "reason": "用对方实际需要和接受的帮助解释友谊，可以避免只给人物贴好朋友的标签。"
+    },
+    {
+      "prerequisite": "geography.gded8-upper-daqing",
+      "unlocks": "english.she-eight-lower-distinct-invention-discovery",
+      "strength": "helpful",
+      "reason": "区分资源原本存在和人们何时知道它，能判断何时用discover或invent。"
+    },
+    {
+      "prerequisite": "chinese.classify-direct-and-indirect-material-relative-to-the-writer",
+      "unlocks": "english.she-eight-lower-distinct-narrator-knowledge",
+      "strength": "helpful",
+      "reason": "按讲述者当时能亲历的范围取证，可以分清导读预告与第一人称所知。"
+    },
+    {
+      "prerequisite": "chinese.let-go-and-chase",
+      "unlocks": "english.she-eight-lower-distinct-return-gesture",
+      "strength": "helpful",
+      "reason": "追踪物品先后归谁所有，能区分英语里归还原物与另给回礼。"
+    },
+    {
+      "prerequisite": "civics.explain-how-a-technology-changed-a-task",
+      "unlocks": "english.she54-eight-upper-distinct-change-question",
+      "strength": "helpful",
+      "reason": "固定学习任务再比较技术带来的改变，能让英文回答准确回应比较对象。"
+    },
+    {
+      "prerequisite": "biology.observation-note-versus-claim",
+      "unlocks": "english.she54-eight-upper-distinct-curiosity-question",
+      "strength": "helpful",
+      "reason": "把可见的现场现象和待调查的猜想分开，可以提出能回到现场核实的问题。"
+    },
+    {
+      "prerequisite": "civics.shared-square-survey",
+      "unlocks": "english.she54-eight-upper-distinct-digital-impact",
+      "strength": "helpful",
+      "reason": "把技术改善服务的笼统印象改成可测指标，能形成可检验的英语调查问题。"
+    },
+    {
+      "prerequisite": "civics.weigh-the-benefit-and-access-barrier-of-a-public-technology",
+      "unlocks": "english.she54-eight-upper-distinct-service-map",
+      "strength": "helpful",
+      "reason": "从使用者遇到的困难反推设备要给什么信息，可以核对英文图中两条服务线。"
+    },
+    {
+      "prerequisite": "civics.learning-resource-result",
+      "unlocks": "english.she54-eight-upper-distinct-shared-lessons",
+      "strength": "helpful",
+      "reason": "区分获得网络课程和实际学会内容，可以控制英语因果结论的范围。"
+    },
+    {
+      "prerequisite": "chinese.steep-setting-effect",
+      "unlocks": "english.she54-eight-upper-distinct-shrinking-pool",
+      "strength": "helpful",
+      "reason": "圈出环境恶化的词语，能解释故事中节水和准备离开的先后原因。"
+    },
+    {
+      "prerequisite": "civics.separate-a-facility-observation-from-a-use-suggestion",
+      "unlocks": "english.sort-english-brochure-notes-under-cause-sign-or-action-headings",
+      "strength": "helpful",
+      "reason": "分开设施的可见状况和使用建议，再追查原因，能把英文材料归入三类。"
+    },
+    {
+      "prerequisite": "chinese.keep-vowel-order-and-rounding-signs-when-copying-pinyin",
+      "unlocks": "english.spell-a-derived-adjective-when-adding-a-suffix-changes-the-base",
+      "strength": "helpful",
+      "reason": "逐字核对相似拼写中的字母次序，能发现加形容词后缀时词干是否变化。"
+    },
+    {
+      "prerequisite": "chinese.alternative-explanation",
+      "unlocks": "english.state-a-nature-hypothesis-with-a-check-and-uncertainty",
+      "strength": "helpful",
+      "reason": "提出能排除另一种解释的观察办法，可以让英语猜想保持可检验性。"
+    },
+    {
+      "prerequisite": "chinese.use-a-shared-opening-and-parallel-examples-to-describe-one-scene-clearly",
+      "unlocks": "english.state-an-english-preference-with-two-parallel-choices",
+      "strength": "helpful",
+      "reason": "用结构平行的短语列出并比较学习活动，能使个人偏好表达明确。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-quiet",
+      "unlocks": "english.stop-object-from-doing-identify-prevented-outcome",
+      "strength": "helpful",
+      "reason": "看清降噪措施作用在传播的哪一步，能写准英语中受阻的动作。"
+    },
+    {
+      "prerequisite": "chinese.repeat-a-friends-reason-before-proposing-a-shared-plan",
+      "unlocks": "english.tell-a-reconciliation-story-through-both-sides-actions",
+      "strength": "helpful",
+      "reason": "先复述彼此的理由再商定行动，可以把和解经过写得完整可信。"
+    },
+    {
+      "prerequisite": "civics.daily-rule-and-interest",
+      "unlocks": "english.where-wherever-answer-where-an-action-applies",
+      "strength": "helpful",
+      "reason": "读标识先看适用地点，可以辨别英文规定限制的是某处还是所有符合条件的地方。"
+    },
+    {
+      "prerequisite": "chinese.assess-a-live-speech-with-separate-criteria-and-observations",
+      "unlocks": "english.write-an-english-performance-review-with-a-checkable-detail",
+      "strength": "helpful",
+      "reason": "把现场表现作为评论的证据，可以区分英语演出评价与空泛赞美。"
+    },
+    {
+      "prerequisite": "chinese.pinyin-alphabetical-dictionary",
+      "unlocks": "english.yilin-eight-lower-index-order",
+      "strength": "helpful",
+      "reason": "按音序查找时逐级缩小范围，有助于在相同首字母的英文词条中继续定位。"
+    },
+    {
+      "prerequisite": "chinese.homophone-word-selection",
+      "unlocks": "english.yilin-eight-lower-office-meaning",
+      "strength": "helpful",
+      "reason": "把备选含义放回句中看谁在做事、怎样做事，能辨清同形词的词义。"
+    },
+    {
+      "prerequisite": "civics.global-classroom-clean-loop",
+      "unlocks": "english.yilin-eight-lower-recycling-verbs",
+      "strength": "helpful",
+      "reason": "分清分拣、重新利用材料和用尽资源三个环节，能为英文环保说明选准动词。"
+    },
+    {
+      "prerequisite": "english.she-eight-lower-distinct-advice-call",
+      "unlocks": "english.check-if-a-friend-wants-listening-or-advice",
+      "strength": "helpful",
+      "reason": "先把求助中的事情和感受说清楚，接听者才能进一步判断对方想得到哪种支持。"
+    },
+    {
+      "prerequisite": "civics.care-without-demand",
+      "unlocks": "english.check-if-a-friend-wants-listening-or-advice",
+      "strength": "helpful",
+      "reason": "尊重朋友的表达边界，需要根据其意愿决定是否追问细节或提出建议。"
     }
   ],
   "questions": [
@@ -209901,7 +210399,7 @@
     {
       "id": "english.hear-auxiliary-have-in-weak-and-strong-positions.fltrp54-g8-upper-have-sound-transfer",
       "topic": "english.hear-auxiliary-have-in-weak-and-strong-positions",
-      "prompt": "听两段新的问答。哪项配对符合录音中 have 的强弱位置？",
+      "prompt": "听一组新的问答。哪项配对符合录音中 have 的强弱位置？",
       "transfer": true,
       "type": "choice",
       "options": [
@@ -232421,7 +232919,7 @@
       "id": "english.hear-and-separate-a-new-school-fact-from-a-career-possibility.jijiao8-upper-new-subjects-listen-basic",
       "topic": "english.hear-and-separate-a-new-school-fact-from-a-career-possibility",
       "type": "choice",
-      "prompt": "听对话。哪项分别写对了本学期的新课和说话人的职业想法？",
+      "prompt": "听 Nora 的自述。哪项分别写对了她本学期的新课和她考虑的职业？",
       "hint": "先听清人物、时间和行动，再核对哪一项已确认。",
       "feedback": "应选“Nora has a new design class and might become an engineer.”。设计课是本学期事实，might 表示未来想法。",
       "options": [
@@ -232437,7 +232935,7 @@
       "id": "english.hear-and-separate-a-new-school-fact-from-a-career-possibility.jijiao8-upper-new-subjects-listen-transfer",
       "topic": "english.hear-and-separate-a-new-school-fact-from-a-career-possibility",
       "type": "choice",
-      "prompt": "听对话，选择符合两位同学原话的笔记。",
+      "prompt": "听 Tao 的介绍。哪份笔记准确记录了两位同学的情况？",
       "hint": "先听清人物、时间和行动，再核对哪一项已确认。",
       "feedback": "应选“Tao started music technology. Liv is considering radio work.”。Tao 讲的是已发生的选课，Liv 说还在考虑广播工作。",
       "options": [
@@ -297964,6 +298462,36 @@
       "feedback": "can 后接表示看见的动词 see，风筝所在的地点是海面上方，所以后面是 the sea。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "english.check-if-a-friend-wants-listening-or-advice.q1",
+      "topic": "english.check-if-a-friend-wants-listening-or-advice",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "电话中朋友说“I don’t need advice now. Could you just listen?” 哪一句最符合对方现在的需要？",
+      "options": [
+        "Of course. I’m listening.",
+        "Here are three things you must do.",
+        "Tell me your friend’s name first."
+      ],
+      "correct": 0,
+      "hint": "找出just listen表达的具体请求。",
+      "feedback": "第一句直接回应愿意倾听。朋友已说明暂时不需要建议，也没有表示想透露姓名。"
+    },
+    {
+      "id": "english.check-if-a-friend-wants-listening-or-advice.q2",
+      "topic": "english.check-if-a-friend-wants-listening-or-advice",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "伙伴说“I feel left out.” 他没有说希望你怎样帮助。哪一句能先弄清他需要怎样的支持？",
+      "options": [
+        "I’ll tell the whole class for you.",
+        "Would you like me to listen or help you think of ideas?",
+        "You must speak to them right now."
+      ],
+      "correct": 1,
+      "hint": "找一句让对方自己选择回应方式的话。",
+      "feedback": "第二句把倾听和一起想办法交给同伴选择。另两句都在未征求意见时替对方作了决定。"
     }
   ]
 }

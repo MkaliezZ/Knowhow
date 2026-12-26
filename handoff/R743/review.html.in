@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R743 · 一至九年级复习查询 · Knowhow</title>
+<style>
+:root{--ink:#182f36;--quiet:#475e64;--paper:#fffefa;--accent:#006358;--rule:#cedbd8;--soft:#e2f2ec}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f1;color:var(--ink);font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+header,main{max-width:1170px;margin:auto;padding:20px 24px}
+header{padding-bottom:0}
+.top,.row,.controls,nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.top{justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:14px}
+.brand{font:bold 22px Georgia,serif;letter-spacing:-.6px}
+.tag,.meta,small{color:var(--quiet);font-size:14px}
+.tag{font-weight:600;letter-spacing:1px}
+h1,h2,h3,p,ol{margin:0}
+h1{font-size:26px;letter-spacing:1px;margin:18px 0 3px}
+h2{font-size:22px;line-height:1.5;margin:8px 0}
+h3{font-size:17px}
+p+p{margin-top:6px}
+a{color:var(--accent);text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit;max-width:100%;background:white;border:1px solid #9eb3af;border-radius:7px;padding:8px 11px;min-width:0}
+button,select,summary{cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #c8801c;outline-offset:2px}
+button:not(:disabled):hover{border-color:var(--accent);background:var(--soft);color:var(--ink)}
+button[aria-pressed=true],button.primary{background:var(--accent);border-color:var(--accent);color:white}
+.filters{display:grid;grid-template-columns:120px 120px 158px minmax(180px,1fr) auto;gap:10px;align-items:end;margin-top:18px}
+.filters label{display:grid;gap:4px;min-width:0}
+label span{font-weight:550;font-size:14px}
+main{display:grid;grid-template-columns:320px minmax(0,1fr);align-items:start;gap:18px}
+aside,article{border:1px solid var(--rule);border-radius:14px;background:var(--paper);min-width:0}
+aside{padding:14px}
+#list{max-height:66vh;overflow:auto;display:grid;gap:5px;margin:10px 0}
+#list button{text-align:left;line-height:1.5;border-color:transparent;background:none;font-size:15px}
+#list button[aria-current=true]{border-color:#82afa3;background:var(--soft);color:#064d44}
+#list button:hover{border-color:#82afa3}
+#list small{display:block;color:var(--accent);font-size:13px;font-weight:650}
+nav{justify-content:space-between;font-size:14px}
+article{padding:24px}
+.marker{color:#80501d;background:#fff2d9;font-size:14px;padding:3px 9px;border-radius:6px}
+#count{font-size:14px;font-weight:650;color:var(--accent)}
+#list{max-height:58vh}
+#pager{border-top:1px solid var(--rule);padding-top:12px;gap:5px}
+#pager button{padding:6px 10px}
+#heading{margin-top:6px}
+#card section{margin-top:18px;border-top:1px solid var(--rule);padding-top:16px}
+#card h3{margin:4px 0 6px}
+#card .kind{color:var(--accent);font-size:14px;font-weight:700}
+#card .local{font-size:14px;margin-left:auto}
+#card .source{margin:10px 0;gap:8px 18px;font-size:15px}
+#card .source a{min-width:0}
+#card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 12px;margin:10px 0 0;padding:10px 14px;border-radius:8px;background:#f0f5f1}
+#card dt{font-weight:650;color:var(--quiet);font-size:14px}
+#card dd{margin:0}
+#card code{font:14px/1.55 ui-monospace,monospace;user-select:all;-webkit-user-select:all}
+#card .route{border-left:3px solid #85b4a8;padding-left:14px}
+#card .route+.route{border-top:none;padding-top:0;margin-top:14px}
+#card .route .origin{font-size:14px;color:var(--quiet);margin:0 0 6px}
+#card .local-note{font-size:14px;color:var(--quiet);margin-top:16px}
+#card p:empty{display:none}
+@media(max-width:840px){
+ header,main{padding:13px}
+ .filters{grid-template-columns:1fr 1fr}
+ .filters label:nth-child(3),.filters label:nth-child(4),#reset{grid-column:1/-1}
+ main{grid-template-columns:minmax(0,1fr);gap:12px}
+ #list{max-height:182px}
+ article{padding:16px}
+ h1{font-size:23px}h2{font-size:20px}
+}
+@media print{
+ header,aside,.local,.local-note{display:none!important}
+ body{background:white;color:black;font-size:11pt}
+ main{display:block;padding:0}
+ article{padding:0;border:none}
+ section,dl{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <span class="brand">Knowhow</span>
+  <a id="back" href="../index.html">返回选练首页</a>
+  <a id="csv" href="全年级复习题号.csv" download>下载复习题号 CSV</a>
+ </div>
+ <h1>R743 · 一至九年级复习查询</h1>
+ <p class="meta">教师用书　·　可查本课同页题、同科复习和跨科复习。带组号的条目可打开本期选练。题号可离线查看，教材和课标原页需联网。使用本机链接前请启动 Knowhow 服务。</p>
+ <div class="filters">
+  <label><span>年级</span><select id="grade"><option value="">全部年级</option></select></label>
+  <label><span>学科</span><select id="subject"><option value="">全部学科</option></select></label>
+  <label><span>跨科学科</span><select id="route"><option value="">全部学科</option></select></label>
+  <label><span>组号、知识点、教材、课标或题号</span><input id="search" type="search" placeholder="如 N0001、E0056、正比例"></label>
+  <button id="reset">清空筛选</button>
+ </div>
+</header>
+<main>
+ <aside>
+  <p id="count" role="status"></p>
+  <div id="list" aria-label="知识点列表"></div>
+  <nav id="pager" aria-label="列表分页">
+   <button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button>
+  </nav>
+ </aside>
+ <article id="card" aria-label="教材与复习题号"></article>
+</main>
+<script id="data" type="application/json"><!--data--></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {rows}=JSON.parse($('data').textContent);
+const list=$('list'), card=$('card'), size=30, terms=new Map();
+let results=rows, page=0;
+function el(parent,tag,text,cls){
+ const node=document.createElement(tag);
+ if(text!=null)node.textContent=text;
+ if(cls)node.className=cls;
+ parent.append(node);return node;
+}
+function link(parent,title,url,cls){
+ const a=el(parent,'a',title,cls);
+ a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+}
+function local(parent,row){
+ link(parent,'本机知识点 ↗','http://127.0.0.1:8799/#'+new URLSearchParams({topic:row.key}),'local');
+}
+function label(row){return row.grade+' 年级 · '+row.subject}
+function routeText(row){return row.route.length===1?'直接关联':'经同科中转'}
+function pair(parent,ids){
+ const dl=el(parent,'dl');
+ for(const [i,id] of ids.entries()){
+  el(dl,'dt',i?'迁移题':'基础题');el(el(dl,'dd'),'code',id);
+ }
+}
+function peerCard(peer,role,from){
+ const box=el(card,'section',null,from?'route':'same');
+ const top=el(box,'div',null,'row');
+ el(top,'span',role,'kind');el(top,'small',label(peer));local(top,peer);
+ el(box,'h3',peer.title);
+ if(from)el(box,'p','从「'+from.title+'」出发','origin');
+ el(box,'p',peer.reason,'reason');pair(box,peer.ids);
+}
+function show(row){
+ card.replaceChildren();
+ for(const b of list.children)b.setAttribute('aria-current',String(b.dataset.key===row?.key));
+ if(!row){el(card,'p','没有匹配的知识点。请调整条件或清空筛选。');return}
+ const top=el(card,'div',null,'row');
+ el(top,'span',label(row),'kind');el(top,'span',routeText(row),'marker');local(top,row);
+ el(card,'h2',row.title).id='heading';
+ el(card,'p',row.book,'book');el(card,'p',row.location,'meta');
+ const refs=el(card,'div',null,'row source');
+ if(row.code){
+  link(refs,row.code+' 本页练习 ↗','../index.html#'+row.code+'/0');
+  link(refs,'跨科追问 ↗','../index.html#'+row.code+'/3');
+ }
+ link(refs,'教材原页 ↗',row.source);link(refs,row.section+' ↗',row.standardUrl);
+ el(card,'h3',row.section.startsWith('预备级 ')?'本课同页题 · 预备级课堂观察':'本课同页题');pair(card,row.ids);
+ const shared=row.route.length===2&&row.same.key===row.route[0].key;
+ peerCard(row.same,shared?'同科复习 · 跨科第 1 步':'同科复习');
+ row.route.forEach((peer,i)=>{
+  if(shared&&i===0)return;
+  const role=row.route.length===1?'跨科复习':i===0?'跨科第 1 步 · 同科中转':'跨科第 2 步 · 跨科复习';
+  peerCard(peer,role,i===0?row:row.route[i-1]);
+ });
+ el(card,'p','请先启动 Knowhow 服务（端口 8799）。本机链接打开主库知识点。主库按整页选题，可能与离线两题不同，请核对上方题号。','local-note');
+}
+function display(){
+ const pages=Math.ceil(results.length/size), begin=page*size;
+ const shown=results.slice(begin,begin+size);
+ $('count').textContent='匹配 '+results.length+' / '+rows.length+' 个知识点';
+ $('page').textContent=(pages?page+1:0)+' / '+pages+' 页';
+ $('prev').disabled=page===0;$('next').disabled=page+1>=pages;
+ list.replaceChildren();
+ for(const row of shown){
+  const b=el(list,'button');b.dataset.key=row.key;
+  el(b,'small',(row.code?row.code+' · ':'')+label(row)+' · '+routeText(row));el(b,'span',row.title);
+  b.onclick=()=>show(row);
+ }
+ list.scrollTop=0;show(shown[0]);
+}
+function searchable(row){
+ if(!terms.has(row.key)){
+  const values=[row.code||'',row.key,row.title,row.book,row.location,row.section,...row.ids];
+  for(const peer of [row.same,...row.route])values.push(peer.key,peer.title,...peer.ids);
+  terms.set(row.key,values.join('\n').toLowerCase());
+ }
+ return terms.get(row.key);
+}
+function filter(){
+ const g=Number($('grade').value), s=$('subject').value, n=$('route').value;
+ const q=$('search').value.trim().toLowerCase();
+ results=rows.filter(r=>(!g||r.grade===g)&&(!s||r.subject===s)&&(!n||r.route[0].subject===n)
+                         &&(!q||searchable(r).includes(q)));
+ page=0;display();
+}
+for(const g of [...new Set(rows.map(r=>r.grade))].sort((a,b)=>a-b))el($('grade'),'option',g+' 年级').value=g;
+for(const s of new Set(rows.map(r=>r.subject)))el($('subject'),'option',s);
+for(const s of new Set(rows.map(r=>r.route[0].subject)))el($('route'),'option',s);
+$('grade').onchange=$('subject').onchange=$('route').onchange=$('search').oninput=filter;
+$('reset').onclick=()=>{$('grade').value=$('subject').value=$('route').value=$('search').value='';filter()};
+$('prev').onclick=()=>{if(page>0){page--;display()}};
+$('next').onclick=()=>{if((page+1)*size<results.length){page++;display()}};
+display();
+</script>
+</body>
+</html>

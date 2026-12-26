@@ -3553,6 +3553,11 @@ mod tests {
                 "数学广角：鸡兔同笼（选学）",
                 119,
             ),
+            (
+                "math.start-from-a-mixed-trial-and-choose-which-kind-to-replace",
+                "数学广角：鸡兔同笼（选学）",
+                119,
+            ),
         ] {
             let entry = graph.topics[topic]
                 .editions

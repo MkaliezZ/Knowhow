@@ -1,4 +1,4 @@
-"""Recover exact earlier textbook records only for comparisons against frozen indexes."""
+"""Recover exact earlier textbook and curriculum records for comparisons with frozen indexes."""
 from pathlib import Path
 import json
 
@@ -44,6 +44,10 @@ R740_TOPICS = {
 OPENINGS = json.loads((Path(__file__).resolve().parents[1] / 'handoff/R737/changes.json').read_bytes())
 
 
+R743_TOPICS = {
+    item['topic']['id']: item['topic']
+    for item in json.loads((Path(__file__).resolve().parents[1]/'handoff/R743/topics.json').read_bytes())
+}
 R742_TOPICS = {
     item['topic']['id']: item['topic']
     for item in json.loads((Path(__file__).resolve().parents[1]/'handoff/R742/topics.json').read_bytes())
@@ -67,7 +71,23 @@ def restore_notes(key, editions, changes):
     return editions
 
 
+def outcomes_before_r743(entries):
+    """Validate the N0007 addition before comparing the five R731–R733 English lessons."""
+    key = ('英语', '一级 表5 人与社会 1')
+    goal, printed, url = entries[key]
+    original = ('从班规读出必须、可以和禁止的行动，核实当前地点和时段适用哪一条。'
+                '读懂家庭规则中的使用条件，选择符合要求的替代做法。')
+    addition = '读懂简短的英语提醒，分清所指的物品和地点。'
+    if goal != original + addition:
+        raise ValueError(f'Unexpected R743 curriculum revision for {key}')
+    return {**entries, key: [original, printed, url]}
+
+
 def before_r742(key, editions):
+    if key in R743_TOPICS:
+        if len(editions) != 1 or editions != R743_TOPICS[key]['editions']:
+            raise ValueError(f'Unexpected R743 placement for {key}')
+        return []
     if key in R742_TOPICS:
         if len(editions) != 1 or editions != R742_TOPICS[key]['editions']:
             raise ValueError(f'Unexpected R742 placement for {key}')
