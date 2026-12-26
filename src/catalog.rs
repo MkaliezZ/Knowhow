@@ -5250,7 +5250,7 @@ mod tests {
                 {
                     continue;
                 }
-                // R517 added separate source pages to three existing original pairs.
+                // R517 and R754 link existing pairs to verified pages without replacing their original entries.
                 if e.has_page_reference() {
                     let [basic, transfer] = e.diagnostic_questions.as_slice() else {
                         panic!("invalid supplementary reference for {}", topic.id);
@@ -5262,6 +5262,10 @@ mod tests {
                     let page = match number {
                         "19" => 50,
                         "22" => 31,
+                        "25" => 7,
+                        "26" => 4,
+                        "27" => 19,
+                        "28" => 9,
                         "32" => 3,
                         _ => panic!("unexpected page for {basic}"),
                     };
@@ -5330,7 +5334,10 @@ mod tests {
             subjects,
             BTreeMap::from([("数学", 1), ("英语", 13), ("生物", 22)])
         );
-        assert_eq!(references, BTreeSet::from(["19", "22", "32"]));
+        assert_eq!(
+            references,
+            BTreeSet::from(["19", "22", "25", "26", "27", "28", "32"])
+        );
         assert_eq!(questions.len(), 72);
         assert_eq!(unit_aliases, 1);
     }

@@ -1,0 +1,131 @@
+{
+  "checked": "2026-12-26",
+  "scope": "V136–V139",
+  "title": "Talking Glossary of Genomic and Genetic Terms",
+  "publisher": "National Human Genome Research Institute",
+  "imprint": "April 2022",
+  "pdf_created": "2022-05-09",
+  "pdf_modified": "2022-05-09",
+  "leaves": 26,
+  "edition_note": "第 26 叶封底印 April 2022，PDF 元数据创建和修改日期均为 2022-05-09。未以元数据推定出版月份，所核封面、封底和四个词条页未见数字版次或独立版权声明。",
+  "publication": [
+    {
+      "url": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf#page=1",
+      "sha256": "7b7d0f052141c1bdf5e088a708f5983df0de17763d6ec266f00b1efa66f784b3",
+      "locator": "首页有 NIH 及 National Human Genome Research Institute 标识、全题名和 genome.gov/tg，右下页脚 1。",
+      "printed": 1,
+      "pdf": 1
+    },
+    {
+      "url": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf#page=26",
+      "sha256": "7b7d0f052141c1bdf5e088a708f5983df0de17763d6ec266f00b1efa66f784b3",
+      "locator": "末叶列机构标识和 genome.gov/tg，底部标 April 2022，未印页码。",
+      "printed": null,
+      "pdf": 26
+    }
+  ],
+  "method": "网页取 Definition 标题下的首个英文定义段，解析 HTML 实体。PDF 取同名词头下至下一词头前的完整定义段。两端均仅去首尾空白，将连续空白替换为一个普通空格，再逐字符比较并对 UTF-8 字节计算 SHA-256。保留大小写、连字符、数字、标点和所有非空白字符，未做 Unicode 归一化。",
+  "boundary": "证明下列四项的词头和 Definition 与机构固定分页词典相同。PDF 印刷页码仅对应词典正文。网页本身无印刷页码，未核音频、讲解、附图及任何教学题的适配性。",
+  "items": [
+    {
+      "id": "V136",
+      "headword": "Electrophoresis",
+      "original": {
+        "url": "https://www.genome.gov/genetics-glossary/Electrophoresis",
+        "sha256": "308770f8a6df63195239e8223b8913772af817eeb6faa43188227e4deae0222d",
+        "locator": "第 1207 行 Definition 栏，第 1216 行英文定义。网页 SHA-256 与 R751 余表该原址一致。",
+        "printed": null,
+        "pdf": null
+      },
+      "source": {
+        "url": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf#page=7",
+        "sha256": "7b7d0f052141c1bdf5e088a708f5983df0de17763d6ec266f00b1efa66f784b3",
+        "locator": "E 栏首个词条 Electrophoresis，下一词头 Environmental Factors。右下页脚 7，同一行印 genome.gov/tg。",
+        "printed": 7,
+        "pdf": 7
+      },
+      "next_heading": "Environmental Factors",
+      "characters": 463,
+      "web_definition_sha256": "bc09628d8ed0ecdad041725e9690e143d8b515b01dd133e2ff9b0af8f7dca0e0",
+      "pdf_definition_sha256": "bc09628d8ed0ecdad041725e9690e143d8b515b01dd133e2ff9b0af8f7dca0e0",
+      "same_after_whitespace_normalization": true,
+      "punctuation_differences": 0,
+      "substantive_differences": 0
+    },
+    {
+      "id": "V137",
+      "headword": "Cloning",
+      "original": {
+        "url": "https://www.genome.gov/genetics-glossary/Cloning",
+        "sha256": "18bb87e3cb0dde1856a85bdbce7fa15ef8436f4ddceb86b05fc1c37823fb7bde",
+        "locator": "第 1207 行 Definition 栏，第 1216 行英文定义。网页 SHA-256 与 R751 余表该原址一致。",
+        "printed": null,
+        "pdf": null
+      },
+      "source": {
+        "url": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf#page=4",
+        "sha256": "7b7d0f052141c1bdf5e088a708f5983df0de17763d6ec266f00b1efa66f784b3",
+        "locator": "C 栏 Chromosome 之后 Cloning，下一词头 Codominance。左下页脚 4，同一行印 genome.gov/tg。",
+        "printed": 4,
+        "pdf": 4
+      },
+      "next_heading": "Codominance",
+      "characters": 299,
+      "web_definition_sha256": "1b3c999b5a6e1d6fbf7e09932ff8fa3e38016fbdc21eda863c2d951916086961",
+      "pdf_definition_sha256": "1b3c999b5a6e1d6fbf7e09932ff8fa3e38016fbdc21eda863c2d951916086961",
+      "same_after_whitespace_normalization": true,
+      "punctuation_differences": 0,
+      "substantive_differences": 0
+    },
+    {
+      "id": "V138",
+      "headword": "Phenotype",
+      "original": {
+        "url": "https://www.genome.gov/genetics-glossary/Phenotype",
+        "sha256": "233d9a8e42a4c5d44cdb0035907dd14ae2a494391f20a8c4225aa2ef185519c9",
+        "locator": "第 1207 行 Definition 栏，第 1216 行英文定义。网页 SHA-256 与 R751 余表该原址一致。",
+        "printed": null,
+        "pdf": null
+      },
+      "source": {
+        "url": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf#page=19",
+        "sha256": "7b7d0f052141c1bdf5e088a708f5983df0de17763d6ec266f00b1efa66f784b3",
+        "locator": "P 栏 Pharmacogenomics 之后 Phenotype，下一词头 Physical Map。右下页脚 19，同一行印 genome.gov/tg。",
+        "printed": 19,
+        "pdf": 19
+      },
+      "next_heading": "Physical Map",
+      "characters": 198,
+      "web_definition_sha256": "6f9bffdeb293a012296ea79410dd0cddaab327b0bde4b274a5961f949b894602",
+      "pdf_definition_sha256": "6f9bffdeb293a012296ea79410dd0cddaab327b0bde4b274a5961f949b894602",
+      "same_after_whitespace_normalization": true,
+      "punctuation_differences": 0,
+      "substantive_differences": 0
+    },
+    {
+      "id": "V139",
+      "headword": "Gamete",
+      "original": {
+        "url": "https://www.genome.gov/genetics-glossary/Gamete",
+        "sha256": "ff45491e604b84af9a2dea04b600f60355e860210a02cf4fcd40e8df6da472d7",
+        "locator": "第 1207 行 Definition 栏，第 1216 行英文定义。网页 SHA-256 与 R751 余表该原址一致。",
+        "printed": null,
+        "pdf": null
+      },
+      "source": {
+        "url": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf#page=9",
+        "sha256": "7b7d0f052141c1bdf5e088a708f5983df0de17763d6ec266f00b1efa66f784b3",
+        "locator": "G 栏首个词条 Gamete，下一词头 Gender。右下页脚 9，同一行印 genome.gov/tg。",
+        "printed": 9,
+        "pdf": 9
+      },
+      "next_heading": "Gender",
+      "characters": 313,
+      "web_definition_sha256": "42beafbb2a072cb5b7b0cd3d21a3603963820f63298491570ed226aedffea42e",
+      "pdf_definition_sha256": "42beafbb2a072cb5b7b0cd3d21a3603963820f63298491570ed226aedffea42e",
+      "same_after_whitespace_normalization": true,
+      "punctuation_differences": 0,
+      "substantive_differences": 0
+    }
+  ]
+}

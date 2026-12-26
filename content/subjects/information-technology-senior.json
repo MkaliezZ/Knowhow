@@ -4968,6 +4968,21 @@
             "it.senior-trace-binary-tree-visits.q1",
             "it.senior-trace-binary-tree-visits.q2"
           ]
+        },
+        {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选择性必修1 数据与数据结构",
+          "grade": 11,
+          "unit": "第四单元 二叉树",
+          "chapter": "项目七 探究计算机中算术表达式的计算 · 印刷第88页 · 从记录判断访问根的时机",
+          "location": "印刷第88页（国家中小学智慧教育平台图95）。知识链接列出先序、中序、后序和层次遍历，图4-11展示同一棵树的四种访问序列。两题分别要求依次访问节点和按原有规则交换整棵子树后重排记录。树形、节点和交换操作均为另设，不给选修1《算法初步》补记页码。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a9b4af5a-f005-479b-a5b2-ab2524954488.t/zh-CN/1772437676076/transcode/image/95.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a9b4af5a-f005-479b-a5b2-ab2524954488&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-trace-binary-tree-visits.r754-p88-basic",
+            "it.senior-trace-binary-tree-visits.r754-p88-transfer"
+          ]
         }
       ]
     },
@@ -5055,6 +5070,21 @@
           "diagnostic_questions": [
             "it.senior-check-a-greedy-choice-against-an-optimum.r690.basic",
             "it.senior-check-a-greedy-choice-against-an-optimum.r690.transfer"
+          ]
+        },
+        {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选择性必修1 数据与数据结构",
+          "grade": 11,
+          "unit": "第四单元 二叉树",
+          "chapter": "单元挑战 使用二叉树解简单背包问题 · 印刷第89页 · 用可行组合检验贪心选择",
+          "location": "印刷第89页（国家中小学智慧教育平台图96）。本页要求用二叉树列举满足限重的组合并比较总价值，图4-12示范放入或跳过。基础题沿用五件物品的数据和限重，迁移题把数值用于展品并另设8千克上限。最轻优先和单件得分最高优先均为题设，用书中的可行组合比较法检验这两种规则。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a9b4af5a-f005-479b-a5b2-ab2524954488.t/zh-CN/1772437676076/transcode/image/96.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a9b4af5a-f005-479b-a5b2-ab2524954488&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-check-a-greedy-choice-against-an-optimum.r754-p89-basic",
+            "it.senior-check-a-greedy-choice-against-an-optimum.r754-p89-transfer"
           ]
         }
       ]
@@ -5475,6 +5505,21 @@
           "diagnostic_questions": [
             "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r690.basic",
             "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r690.transfer"
+          ]
+        },
+        {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "必修2 信息系统与社会",
+          "grade": 10,
+          "unit": "第二单元 信息系统的硬件和软件",
+          "chapter": "项目三 分析电子点餐信息系统 · 印刷第37页 · 比较移动办理前后到访的地点",
+          "location": "印刷第37页（国家中小学智慧教育平台图44）。图2-5展示电子点餐、后厨做菜、传菜和收银等环节。活动3.1列出餐桌手机扫码和自动点餐机两种方式，任选一种体验。基础题另设两种方式都到收银台付款，对照顾客到访的地点，迁移题另设读书会领书记录，按实际到访地点比较两种流程。这里的页码仅属必修2。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8a1f197c-c148-4d49-a12c-75d2777171ad.t/zh-CN/1772437677736/transcode/image/44.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8a1f197c-c148-4d49-a12c-75d2777171ad&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r754-p37-basic",
+            "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r754-p37-transfer"
           ]
         }
       ]
@@ -17366,6 +17411,102 @@
       "correct": 2,
       "hint": "要让对方能重复哪一次检查？",
       "feedback": "资料与程序须对应，样例输入和预期结果让接手者能检验是否复现。"
+    },
+    {
+      "id": "it.senior-check-a-greedy-choice-against-an-optimum.r754-p89-basic",
+      "topic": "it.senior-check-a-greedy-choice-against-an-optimum",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "背包限重10千克，物品不可拆分，每件只能选一次。各件的重量和价值为甲3千克9元、乙2千克8元、丙4千克7元、丁7千克16元、戊6千克15元。每次都装入剩余物品中放得下的最轻一件，装后不换。这个办法能得到最高总价值吗？",
+      "options": [
+        "能，装乙、甲、丙共24元，件数最多就说明价值最高",
+        "不能，装乙、甲、丙共24元，改装甲、丁可得25元",
+        "不能，装乙、甲、丙共24元，改装丁、戊可得31元"
+      ],
+      "correct": 1,
+      "hint": "按规则列出实际装入的物品，再检查每个替代组合是否装得下。",
+      "feedback": "最轻优先依次装入乙、甲、丙，共9千克、24元。甲和丁合计10千克、25元，已是更好的可行方案。丁和戊合计13千克，超过上限。"
+    },
+    {
+      "id": "it.senior-check-a-greedy-choice-against-an-optimum.r754-p89-transfer",
+      "topic": "it.senior-check-a-greedy-choice-against-an-optimum",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "运输箱限重8千克。甲、乙、丙、丁、戊五件展品的重量依次是3、2、4、7、6千克，展示分依次是9、8、7、16、15分。每件至多装一次，不可拆分。有人建议每次选能放下的单件中得分最高的，放入后不换，直到装不下为止。哪组展品足以反驳这个办法总能得到最高总分的说法？",
+      "options": [
+        "甲和丙，共7千克、16分",
+        "甲和丁，共10千克、25分",
+        "乙和戊，共8千克、23分"
+      ],
+      "correct": 2,
+      "hint": "先判断按建议装入第一件后还能不能加装，再比较可行方案的总分。",
+      "feedback": "按建议先装丁，只剩1千克，无法再加装，得16分。甲和丙只能打平，甲和丁超重。乙和戊不超重且多得7分，一个这样的反例就足够。"
+    },
+    {
+      "id": "it.senior-trace-binary-tree-visits.r754-p88-basic",
+      "topic": "it.senior-trace-binary-tree-visits",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一棵二叉树的根是 K，左、右孩子分别是 A 和 B。A 的左、右孩子分别是 C 和 D，B 只有左孩子 E，其余节点都是叶子。按先序遍历，记录顺序是什么？",
+      "options": [
+        "K A B C D E",
+        "C A D K E B",
+        "K A C D B E"
+      ],
+      "correct": 2,
+      "hint": "想一想走到 A 时，应该先处理它所在的整棵子树，还是先去记录 B。",
+      "feedback": "先序遍历先记录根，再依次遍历左、右子树。记录 K 后，先完成 A C D，再处理 B E。把 B 紧接在 A 后面是按层记录。"
+    },
+    {
+      "id": "it.senior-trace-binary-tree-visits.r754-p88-transfer",
+      "topic": "it.senior-trace-binary-tree-visits",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "某索引树的根 T 有左孩子 M 和右孩子 N。M 的左、右孩子是 P 和 Q，N 只有左孩子 R。P、Q、R 都是叶子。系统用先序、中序、后序中的一种得到 P Q M R N T。现在只交换 T 下的两棵子树，子树内部不变。沿用同一种遍历，新记录是什么？",
+      "options": [
+        "R N P Q M T",
+        "R N T P M Q",
+        "R N Q P M T"
+      ],
+      "correct": 0,
+      "hint": "先从原记录中找出 T 的位置，再判断交换时哪几段会一起移动。",
+      "feedback": "T 在两棵子树之后，原记录是后序。交换后先记 R N，再记 P Q M，最后记 T。M 内部的 P 和 Q 没有互换。"
+    },
+    {
+      "id": "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r754-p37-basic",
+      "topic": "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "餐厅原来要求顾客离桌，去固定点餐机选菜下单。现在顾客可坐在桌边用手机扫码下单。两种方式都由厨房接单做菜、服务员送餐，顾客餐后去收银台付款。哪一项准确说明了顾客少走的路？",
+      "options": [
+        "免去了餐后去收银台的路",
+        "免去了去固定点餐机下单的路",
+        "免去了去厨房取餐的路"
+      ],
+      "correct": 1,
+      "hint": "把顾客本人原先要去的地点逐一列出，再与新流程对照。",
+      "feedback": "点餐从固定机器移到餐桌旁，顾客不用再为下单离桌。两种方式都保留了收银台付款，原先也由服务员送餐。"
+    },
+    {
+      "id": "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r754-p37-transfer",
+      "topic": "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "读书会原来要求每人先到登记台选书，再到领书台取书。试用手机选书后，30 人在座位上直接向领书台提交订单，凭手机取书，无须到登记台，12 人在手机上选好后还要到登记台换票，另 6 人仍到登记台选书。所有人都亲自到领书台取书。按实际到访地点统计，哪项判断成立？",
+      "options": [
+        "42 人省去登记台一站，48 人仍去领书台",
+        "30 人省去登记台一站，48 人仍去领书台",
+        "30 人省去登记台一站，18 人仍去领书台"
+      ],
+      "correct": 1,
+      "hint": "分别检查各组是否还要到登记台，再单独统计领取环节。",
+      "feedback": "只有订单直达的 30 人省去登记台一站。手机选书后还要换票的 12 人仍须到场。领书台共接待 30＋12＋6＝48 人。"
     }
   ]
 }

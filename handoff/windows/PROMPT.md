@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R753 交接说明](../R753/README.md)。运行 `python -B handoff/R753/build.py`、`python -B tests/check_r753_sessions.py target/release/jenny-knowledge.exe`。6 组另册练习与 1 份连续潮位记录分开。原资料仍按 [200 处清单](../R751/remaining.json)核查。
+> 主分支先读 [R754 交接说明](../R754/README.md)。运行 `python -B handoff/R754/build.py`、`python -B handoff/R754/check_glossary.py` 和 `python -B tests/check_r754_sessions.py target/release/jenny-knowledge.exe`。6 处原始资料配齐题组，另 3 组使用其他册次。继续按 [194 处清单](../R754/remaining.json)核查。
+
+> [R753 交接说明](../R753/README.md)。运行 `python -B handoff/R753/build.py`、`python -B tests/check_r753_sessions.py target/release/jenny-knowledge.exe`。6 组另册练习与 1 份连续潮位记录分开。原资料仍按 [200 处清单](../R751/remaining.json)核查。
 
 > [R752 交接说明](../R752/README.md)。运行 `python -B handoff/R752/build.py` 和 `python -B tests/check_r752_sessions.py target/release/jenny-knowledge.exe`。地理两份报告另册选练，信息技术活动按小节查。原登记继续按 [200 处清单](../R751/remaining.json)核查。
 

@@ -2,6 +2,14 @@
 import re
 
 
+def pack_stem(topic):
+    """Map review topic IDs to local file stems, including the two IT catalogs."""
+    prefix, _, name = topic.partition('.')
+    if prefix == 'it':
+        return 'information-technology-senior' if name.startswith('senior-') else 'information-technology'
+    return prefix
+
+
 def page_numbers(entry):
     """Return printed page and platform image number without assuming an offset."""
     location = entry.get('location') or ''

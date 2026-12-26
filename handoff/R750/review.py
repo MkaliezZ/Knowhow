@@ -9,6 +9,7 @@ BASE = run_path(str(HERE.parent / 'R745/build.py'))
 STUDENT = run_path(str(HERE.parent / 'R745/student.py'))
 read, sheet = BASE['read'], BASE['sheet']
 from export_core_practice import figure_svg
+from page_reference import pack_stem
 
 
 STYLE = STUDENT['STYLE'] + """
@@ -106,8 +107,10 @@ def card(group, side, relation, direction, peer, pair):
 </article>"""
 
 
-def worksheet(groups, cards):
-    options = STUDENT['_options'](g['id'] for g in groups)
+def worksheet(groups, cards, forms):
+    directions = '，'.join(text for kind, text in [('单选', '选择题每题选一项'), ('数值', '填数题只填数字')]
+                          if kind in forms)
+    options = STUDENT['_options'](g['id'] for g in groups if g['same'] or g['cross'])
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -121,7 +124,7 @@ def worksheet(groups, cards):
 <header>
 <div class="brand">KNOWHOW　/　R750<a href="index.html">← 返回主练</a></div>
 <h1>关联复习</h1>
-<p>按主练组号找题，再选同科或跨科。选择题每题选一项，填数题只填数字。打印时每组一页。</p>
+<p>按主练组号找题，再选同科或跨科。{directions}。打印时每组一页。</p>
 <div class="filters" role="group" aria-label="筛选、作答与打印">
 <label>主练组号<select id="group"><option value="">全部组号</option>{options}</select></label>
 <label>关联<select id="relation"><option value="">全部关联</option>
@@ -150,7 +153,7 @@ def documents(groups=None, *, edition='R750', group_count=14, question_count=48)
     if len(groups) != group_count or len(ids) != question_count or len(needed) != question_count or primary & needed:
         raise ValueError('Duplicate or missing R750 review questions')
     bank = {}
-    for subject in sorted({key.partition('.')[0] for key in needed}):
+    for subject in sorted({pack_stem(key) for key in needed}):
         for q in read(BASE['ROOT'] / 'content' / 'subjects' / f'{subject}.json')['questions']:
             if q['id'] in needed:
                 bank[q['id']] = q
@@ -179,5 +182,6 @@ def documents(groups=None, *, edition='R750', group_count=14, question_count=48)
                                 peer['topic_grade'], peer['grade'], peer['name'], peer['volume'],
                                 peer['chapter'], peer['printed'], peer['reference'], peer['section'],
                                 peer['standard_reference']])
-    return {'student/review.html': worksheet(groups, '\n'.join(cards)).replace('R750', edition).encode(),
+    student = worksheet(groups, '\n'.join(cards), {r[6] for r in answers[1:]})
+    return {'student/review.html': student.replace('R750', edition).encode(),
             'teacher/review-answers.csv': sheet(answers)}

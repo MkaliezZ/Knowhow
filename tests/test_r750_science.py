@@ -75,7 +75,15 @@ class ScienceAlternates(unittest.TestCase):
                 self.assertEqual(gap['topic'], row['topic'])
                 books = self.topics[gap['topic']]['editions']
                 self.assertNotEqual((gap['edition'], gap['volume']), (row['name'], row['volume']))
-                original, = [b for b in books if (b['name'], b['volume']) == (gap['edition'], gap['volume'])]
+                matches = [b for b in books if (b['name'], b['volume']) == (gap['edition'], gap['volume'])]
+                if code == 'V178':
+                    original, added = matches
+                    later, = [r for r in read('handoff/R754/pages.json') if r['id'] == code]
+                    self.assertEqual(added['reference'], later['reference'])
+                    self.assertEqual(added['diagnostic_questions'], later['questions'])
+                    self.assertTrue(set(row['questions']).isdisjoint(later['questions']))
+                else:
+                    original, = matches
                 self.assertEqual(original['reference'], gap['reference'])
                 self.assertFalse(original.get('diagnostic_questions'))
                 if code != 'V178':

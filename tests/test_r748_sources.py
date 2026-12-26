@@ -65,7 +65,17 @@ class SourceReviews(unittest.TestCase):
         books = [e for e in topic['editions']
                  if (e['name'], e['volume']) == (original['edition'], original['volume'])]
         self.assertTrue(books, code)
-        self.assertFalse(any(e.get('diagnostic_questions') and has_page(e) for e in books), code)
+        anchored = [e for e in books if e.get('diagnostic_questions') and has_page(e)]
+        if code in {'V178', 'V179'}:
+            # Only the later, independently reviewed pair may have closed this gap.
+            update, = [r for r in read(BATCH.parent / 'R754/pages.json') if r['id'] == code]
+            book, = anchored
+            self.assertEqual(book['reference'], update['reference'])
+            self.assertEqual(book['diagnostic_questions'], update['questions'])
+            self.assertTrue(any(b['reference'] == original['reference'] and not b.get('diagnostic_questions')
+                                for b in books), code)
+        else:
+            self.assertFalse(anchored, code)
         return original, books
 
     def check_web(self, source):

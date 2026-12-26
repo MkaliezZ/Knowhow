@@ -2,6 +2,12 @@
 
 [返回首页](../README.md)
 
+## R754 科学、生物与信息技术
+
+解压[离线练习包](../handoff/R754/Knowhow-R754-handoff.zip)，从 `index.html` 搜索组号。用 V179 看图找证据，用 V138 区分词典定义和观察记录，用 V021 比较两种背包装法。给学生只发 `student` 文件夹。复习页可从主练组号筛出同科或跨科题，V136 只提供主练。
+
+教师可打开 `choices.html` 试装背包、演示二叉树遍历，或打开 `river.html` 比较河流水质曲线的两种读数。查页码请用 [原件说明](../handoff/R754/README.md)和包内 `teacher/originals.csv`。数学和英语的 [21 处核查表](../handoff/R754/priority.csv)逐项列出仍缺的证据。
+
 ## R753 科学、地理与潮位互动图
 
 解压[离线练习包](../handoff/R753/Knowhow-R753-handoff.zip)后，教师在 `index.html` 选六年级，先用 V205 练习读图，再点“V206 潮位互动图”。也可以直接打开 `tide.html`，逐小时比较 UTC 与香港时间。图中可切换时间范围、查看局部高点、下载原始记录和打印。[课堂步骤与数据说明](../handoff/R753/README.md#潮位互动图)

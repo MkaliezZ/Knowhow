@@ -10,7 +10,7 @@ HERE = Path(__file__).resolve().parent
 CONTENT = HERE.parents[1] / 'content'
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(CONTENT.parent / 'tests'))
-from page_reference import has_page, page_numbers
+from page_reference import has_page, pack_stem, page_numbers
 
 
 # Reviewed neighbours only. Select a specific page, shared clause and both question
@@ -62,7 +62,7 @@ def load_bank(rows):
     """Read only the relevant subject packs, one at a time."""
     peers = {v[0] for v in PICKS.values()}
     needed = peers | {r['topic'] for r in rows}
-    packs = sorted({key.partition('.')[0] for key in needed})
+    packs = sorted({pack_stem(key) for key in needed})
     if {'math', 'english'} & set(packs):
         raise ValueError('Mathematics and English are outside R749 review routes')
     topics, questions, links, urls = {}, {}, {}, {}
@@ -110,10 +110,11 @@ def select(group, side, topics, questions, links, standards, urls):
     books = []
     for e in topic['editions']:
         lo, hi = e.get('grade_range', (e.get('grade'),) * 2)
+        guide = e['name'] == '义务教育信息科技教学指南（国家平台）'
         if (not lo or not lo <= hi <= limit or not set(ids) <= set(e.get('diagnostic_questions', []))
-                or not has_page(e) or ('版' not in e['name'] and not e['name'].startswith('统编'))):
+                or not has_page(e) or (not guide and '版' not in e['name'] and not e['name'].startswith('统编'))):
             continue
-        loc = re.sub(r'^(学生书|学生用书|教师用书|\d{4} 年审核通过 · )', '', e['location'])
+        loc = re.sub(r'^(学生书|学生用书|教师用书|教学指南|\d{4} 年审核通过 · )', '', e['location'])
         if page_numbers(dict(e, location=loc))[0] == str(page):
             books.append((e, lo, hi))
     # A shorter lesson filter can register the same pair on the same page.

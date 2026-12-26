@@ -93,12 +93,18 @@ def check_coverage(executable, extra_books=()):
     _, original, alternate, previous = partition_r748()
     _, new_pages, new_alternates, r749 = partition_books('R749', previous)
     # R750 added only alternate books. Its 201 original placements stayed open.
-    _, resolved, alternates, remaining = partition_books('R751', r749)
+    _, resolved, alternates, r751 = partition_books('R751', r749)
     if len(r749) != 201 or {r['id'] for r in resolved} != {'V132'}:
         raise ValueError('R751 must close only the original V132 placement')
+    # R754 resolves two science placements and four glossary entries.
+    # The computing pairs use other volumes and stay in the queue.
+    _, later, other, remaining = partition_books('R754', r751)
+    if (len(r751) != 200 or {r['id'] for r in later} != {'V136', 'V137', 'V138', 'V139', 'V178', 'V179'}
+            or {r['id'] for r in other} != {'V021', 'V026', 'V028'}):
+        raise ValueError('Unexpected R754 original or alternate book')
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
-    count = 218 - len(R746) - len(original) - len(new_pages) - len(resolved)
+    count = 218 - len(R746) - len(original) - len(new_pages) - len(resolved) - len(later)
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -114,7 +120,7 @@ def check_coverage(executable, extra_books=()):
     if len(pages) != 9 or {row['id'] for row in pages} != PRINTED.keys():
         raise ValueError('Expected the nine resolved R745 placements')
     for row in (pages + additions + original + alternate + new_pages + new_alternates
-                + resolved + alternates + list(extra_books)):
+                + resolved + alternates + later + other + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']

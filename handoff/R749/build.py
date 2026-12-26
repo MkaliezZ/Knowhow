@@ -11,6 +11,7 @@ PACK = HERE / 'Knowhow-R749-handoff.zip'
 PREV = HERE.parent / 'R748'
 WEB = run_path(str(PREV / 'build.py'))
 read, sheet = WEB['read'], WEB['sheet']
+from page_reference import pack_stem
 tables = run_path(str(HERE / 'tables.py'))['tables']
 
 
@@ -26,7 +27,7 @@ def selections(*, originals=None, alternatives=None, paths=None):
     routes = {r['id']: r for r in paths}
     ids = {key for p in pages for key in p['questions']}
     bank, topics, standards = {}, {}, {}
-    for subject in sorted({p['topic'].partition('.')[0] for p in pages}):
+    for subject in sorted({pack_stem(p['topic']) for p in pages}):
         data = read(CONTENT / 'subjects' / f'{subject}.json')
         topics.update({t['id']: t for t in data['topics']})
         bank.update({q['id']: q for q in data['questions'] if q['id'] in ids})
