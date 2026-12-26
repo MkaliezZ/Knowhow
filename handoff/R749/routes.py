@@ -127,6 +127,14 @@ def select(group, side, topics, questions, links, standards, urls):
     if not stage and (match := re.search(r'第([一二三四])学段', section)):
         stage = '一二三四'.index(match[1]) + 1
     ref = clause.get('reference') or urls.get(sid)
+    # R749–R757 share this exporter. Keep their whole-book links for
+    # clauses that only acquired a page link in R759.
+    if (sid == 'moe-junior-geography-2025'
+            or sid == 'moe-senior-geography-2025' and not section.startswith(
+                ('高中选修2 ·', '高中选修3 ·', '高中选修8 ·'))
+            or sid == 'moe-senior-information-technology-2025'
+            and section.startswith('选择性必修模块 1 数据与数据结构 ·')):
+        ref = urls.get(sid)
     if (not ref or ('senior' in sid) != (grade >= 10)
             or stage and stage != (min(4, (grade + 1) // 2) if grade < 10 else 5)):
         raise ValueError(f'{peer}: standard URL or stage mismatch')

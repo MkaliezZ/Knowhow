@@ -1,0 +1,222 @@
+{
+  "scope": "三份 PDF 共 413 条，另见科学 516 条原图记录。这里的新增只统计本次补齐页码的既有条款。",
+  "rows": 929,
+  "new": 855,
+  "spanning": 30,
+  "new_spanning": 26,
+  "science": "standard-summary.json",
+  "method": "从 1 开始计算文件页。所列条款的 PDF 文件页等于印刷页加 offset，链接打开首面。跨页条款的 printed_pages 同时保留起页、末页。摘要按完整文件计算，条目标识沿用题库。",
+  "pdfs": [
+    {
+      "standard": "moe-junior-geography-2025",
+      "title": "义务教育地理课程标准日常修订版（2022年版2025年修订）",
+      "url": "https://ncstatic.clewm.net/rsrc/2026/0929/16/999a631b17244b8d9df0ae4ccc1f141d.pdf",
+      "sha256": "ae4f7c34ee636745d8dec515b38d4d96037bf174f77c96cb584e0f55e5d27d7e",
+      "pdf_pages": 61,
+      "offset": 3,
+      "rows": 98,
+      "new": 98,
+      "spanning": 8,
+      "new_spanning": 8,
+      "distinct_pages": 25,
+      "method": "按扫描件页脚、主题、条目与活动编号核对。逐项区分学业要求、学业质量和附录活动。原登记网址本次请求返回 403，采用与 R667 存档摘要相同的同版 PDF。",
+      "spans": [
+        {
+          "section": "认识全球 · 地球的宇宙环境 · 学业要求（印刷第8–9页）",
+          "printed_pages": [
+            8,
+            9
+          ],
+          "new": true,
+          "locator": "主题一的学业要求从页末续到下一页的教学提示之前。"
+        },
+        {
+          "section": "认识中国 · 中国全貌第9项（印刷第16–17页）",
+          "printed_pages": [
+            16,
+            17
+          ],
+          "new": true,
+          "locator": "中国交通条目先谈线路分布，再谈高速交通的影响。"
+        },
+        {
+          "section": "学业质量 · 地球的宇宙环境和运动（印刷第31–32页）",
+          "printed_pages": [
+            31,
+            32
+          ],
+          "new": true,
+          "locator": "学业质量的第一组主题延续至下一页的第二组主题之前。"
+        },
+        {
+          "section": "附录1 · 活动示例1（印刷第49–50页）",
+          "printed_pages": [
+            49,
+            50
+          ],
+          "new": true,
+          "locator": "活动示例1的评价在示例2前结束。"
+        },
+        {
+          "section": "附录1 · 活动示例3（印刷第50–51页）",
+          "printed_pages": [
+            50,
+            51
+          ],
+          "new": true,
+          "locator": "活动示例3的线路设计从读图延续到成果与评价。"
+        },
+        {
+          "section": "附录1 · 活动示例6（印刷第52–53页）",
+          "printed_pages": [
+            52,
+            53
+          ],
+          "new": true,
+          "locator": "活动示例6的成果和评价续在示例7前。"
+        },
+        {
+          "section": "附录1 · 活动示例7（印刷第53–54页）",
+          "printed_pages": [
+            53,
+            54
+          ],
+          "new": true,
+          "locator": "活动示例7的地图名片评价接在下一页开头。"
+        },
+        {
+          "section": "附录1 · 活动示例9（印刷第54–55页）",
+          "printed_pages": [
+            54,
+            55
+          ],
+          "new": true,
+          "locator": "活动示例9的绘画设计延续至成果和评价。"
+        }
+      ],
+      "original_url": "https://fxzx.qpedu.cn/wcm.files/upload/CMSfxzx/202603/202603180324025.pdf"
+    },
+    {
+      "standard": "moe-senior-geography-2025",
+      "title": "普通高中地理课程标准日常修订版（2017年版2025年修订）",
+      "url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762763404306.pdf",
+      "sha256": "1f3df5aca5c8d55e8528c6496ab76a7c8c8546424b80402c1f62d2ee88f8df9e",
+      "pdf_pages": 60,
+      "offset": 3,
+      "rows": 171,
+      "new": 140,
+      "spanning": 3,
+      "new_spanning": 2,
+      "distinct_pages": 22,
+      "method": "先分必修、选择性必修、选修，再核模块和条款号。课程目标按编号，学业要求按模块内句序，学业质量按表1条号和续表核对。",
+      "spans": [
+        {
+          "section": "高中选修3 · 自然灾害与防治 · 3.10",
+          "printed_pages": [
+            20,
+            21
+          ],
+          "new": false,
+          "locator": "选修3的最后一条在下一页开头收句，随后进入教学提示。"
+        },
+        {
+          "section": "高中选修4 · 环境保护 · 4.7",
+          "printed_pages": [
+            21,
+            22
+          ],
+          "new": true,
+          "locator": "选修4第7条关于大气污染的末句续到下一页，第8条另起。"
+        },
+        {
+          "section": "高中地理 · 学业质量表1 · 2-2（第 29—30 页）",
+          "printed_pages": [
+            29,
+            30
+          ],
+          "new": true,
+          "locator": "学业质量表1的2-2在续表中写完，随后转入2-3。"
+        }
+      ]
+    },
+    {
+      "standard": "moe-senior-information-technology-2025",
+      "title": "普通高中信息科技课程标准日常修订版（2017年版2025年修订）",
+      "url": "https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945045625ea9/1766130774_1552_68070.pdf",
+      "sha256": "bcbc9c5d7e07b1941c52fd8280ea194fbf4d923700c2ddcd36906ebd9c453d73",
+      "pdf_pages": 64,
+      "offset": 3,
+      "rows": 144,
+      "new": 101,
+      "spanning": 7,
+      "new_spanning": 4,
+      "distinct_pages": 32,
+      "method": "沿用 R757 课标原件。按页脚、模块号及正文起止核对。学业质量按表2的条号核对，附录区分核心素养、水平与各水平内重排的项号。",
+      "spans": [
+        {
+          "section": "课程目标 · 目标要求 3 数字化协同创新 · 印刷第6–7页",
+          "printed_pages": [
+            6,
+            7
+          ],
+          "new": true,
+          "locator": "课程目标第3项的协同创新表述续至第4项之前。"
+        },
+        {
+          "section": "选择性必修模块 2 网络基础 · 内容要求 2.8 · 印刷第20–21页",
+          "printed_pages": [
+            20,
+            21
+          ],
+          "new": false,
+          "locator": "网络基础模块末项列举的物联网应用跨页。"
+        },
+        {
+          "section": "选择性必修模块 3 数据管理与分析 · 学业要求 · 印刷第24–25页",
+          "printed_pages": [
+            24,
+            25
+          ],
+          "new": true,
+          "locator": "数据管理与分析学业要求在人工智能初步模块前结束。"
+        },
+        {
+          "section": "选择性必修模块 4 人工智能初步 · 内容要求 4.4 · 印刷第25–26页",
+          "printed_pages": [
+            25,
+            26
+          ],
+          "new": false,
+          "locator": "人工智能初步模块第4条对模型的说明跨页。"
+        },
+        {
+          "section": "选择性必修模块 4 人工智能初步 · 学业要求 · 印刷第26–27页",
+          "printed_pages": [
+            26,
+            27
+          ],
+          "new": true,
+          "locator": "人工智能初步学业要求在三维设计与创意模块前结束。"
+        },
+        {
+          "section": "选修模块 2 移动应用设计 · 内容要求 2.3 · 印刷第34–35页",
+          "printed_pages": [
+            34,
+            35
+          ],
+          "new": false,
+          "locator": "移动应用设计第3条续至第4条之前。"
+        },
+        {
+          "section": "学业质量 · 水平 2 · 表2 2-1 · 印刷第38–39页",
+          "printed_pages": [
+            38,
+            39
+          ],
+          "new": true,
+          "locator": "学业质量表2的2-1在续表开头结束，随后列出2-2。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "scope": "V058–V061 原网页均未见同文印刷页。四组已有另册基础题和迁移题，另册页码只用于各自题组。",
+  "method": "原文摘要按 captured_url 返回的 HTML 计算。FSC 使用网页存档，本次整页摘要与先前不同。RGS 使用官网，摘要与 R753 相同。区段摘要按 UTF-8 原字节计算，包含起始标记，截止至结束标记之前。PDF 摘要覆盖完整文件，printed 仅记可见印刷页码。",
+  "checks": [
+    {
+      "id": "V058",
+      "topic": "geography.landscape-transect-match-slope-cover-drainage-and-use",
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://www.field-studies-council.org/resources/16-18-biology/succession./sand-dunes/method/#post-125120",
+        "captured_url": "https://web.archive.org/web/20251030133238/https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/#post-125120",
+        "printed": null,
+        "pdf": null,
+        "locator": "文章 post-125120 下的 Procedure，无独立小节锚点。登记地址在 succession 后有点号，存档规范地址无点号。",
+        "scope": "原文要求对齐样带上的观测地点和时段，并记录明显坡折点。存档内两处 PDF 链接指向 OPAL 土壤调查和机构安全政策。",
+        "questions": [
+          "geography.landscape-transect-match-slope-cover-drainage-and-use.r230-dunes-basic",
+          "geography.landscape-transect-match-slope-cover-drainage-and-use.r230-dunes-transfer"
+        ],
+        "sha256": "e9d9cfbbc10b7fc8508348630f46ed707dd10a74073bf46a5d4ac062d9c1e125",
+        "section_sha256": "622ca0a25b8d306882232b09a8bdb178866c02e3e8260ead5cf805e2e1fd2233",
+        "section_bytes": 1110,
+        "start_inclusive": "<h2 class=\"wp-block-heading\">Procedure</h2>",
+        "end_exclusive": "<h2 class=\"wp-block-heading\" id=\"veg\">",
+        "canonical": "https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/#post-125120"
+      },
+      "existing_alternate": {
+        "release": "R753",
+        "title": "A-level Geography 7037 · Teaching guide: Fieldwork",
+        "questions": [
+          "geography.landscape-transect-match-slope-cover-drainage-and-use.r753-p33-basic",
+          "geography.landscape-transect-match-slope-cover-drainage-and-use.r753-p33-transfer"
+        ],
+        "scope": "指南要求对照坡形、植被与小径。第一题反向起算后对应 70 米处。第二题同坡度两站盖度相差 30 个百分点，原因待核。数值均为题设。",
+        "url": "https://www.aqa.org.uk/files/resources.geography.AQA-7037-TG-F_PDF/321e34cfdabf67ffc6fb3ff6fb1accb2e3f7d8a5.pdf#page=33",
+        "sha256": "6367915e8bd6eed8b897b29f4c218a2ceedd062ef042ae662e2df728fe654419",
+        "pdf": 33,
+        "printed": 33,
+        "locator": "第 33 页右下角 33 of 48，沙丘样带剖面和统计图表。"
+      },
+      "section": "高中选修9 · 地理野外实习 · 9.4"
+    },
+    {
+      "id": "V059",
+      "topic": "geography.geomorphic-form-measurement-width-height-repeat-and-error",
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#cross",
+        "captured_url": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#cross",
+        "printed": null,
+        "pdf": null,
+        "locator": "3. Cross sections",
+        "scope": "按坡折点在直线剖面上分段，记录距离和坡角。档案中 PDF 链接仅指向页尾机构安全政策。",
+        "questions": [
+          "geography.geomorphic-form-measurement-width-height-repeat-and-error.r230-upland-cross-basic",
+          "geography.geomorphic-form-measurement-width-height-repeat-and-error.r230-upland-cross-transfer"
+        ],
+        "sha256": "1954c6b71a3eb4fe304324430a3c60c57dc362d16d06ded2c290473d7255fb49",
+        "section_sha256": "ce6f99905db0f0deb050d35e77d9a5841674f4a742bf2d0cc77908ee11681e2b",
+        "section_bytes": 3749,
+        "start_inclusive": "<h3 class=\"wp-block-heading\" id=\"cross\">",
+        "end_exclusive": "<h3 class=\"wp-block-heading\" id=\"mapping\">"
+      },
+      "existing_alternate": {
+        "release": "R753",
+        "title": "A-level Geography 7037 · Teaching guide: Fieldwork",
+        "questions": [
+          "geography.geomorphic-form-measurement-width-height-repeat-and-error.r753-p30-basic",
+          "geography.geomorphic-form-measurement-width-height-repeat-and-error.r753-p30-transfer"
+        ],
+        "scope": "指南区分长轴与最大宽度，并用剖面表示尺度。题设长宽比为 240÷80＝3。复测宽度为 95−15＝80 米，按题设基准计算相对高度为 114−102＝12 米。",
+        "url": "https://www.aqa.org.uk/files/resources.geography.AQA-7037-TG-F_PDF/321e34cfdabf67ffc6fb3ff6fb1accb2e3f7d8a5.pdf#page=30",
+        "sha256": "6367915e8bd6eed8b897b29f4c218a2ceedd062ef042ae662e2df728fe654419",
+        "pdf": 30,
+        "printed": 30,
+        "locator": "第 30 页右下角 30 of 48，鼓丘长轴和最宽处的测量及数据处理。"
+      },
+      "section": "高中选修9 · 地理野外实习 · 9.5"
+    },
+    {
+      "id": "V060",
+      "topic": "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers",
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#sketch",
+        "captured_url": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#sketch",
+        "printed": null,
+        "pdf": null,
+        "locator": "1. Field sketching 和 2. Photographs",
+        "scope": "素描和照片两节要求记录格网位置与方向，区分轮廓、描述与解释。档案中 PDF 链接仅指向页尾机构安全政策。",
+        "questions": [
+          "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r230-upland-sketch-basic",
+          "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r230-upland-sketch-transfer"
+        ],
+        "sha256": "1954c6b71a3eb4fe304324430a3c60c57dc362d16d06ded2c290473d7255fb49",
+        "section_sha256": "b5581bd944fe301bf945c55ef7674c98591fb2de9e67e8a753792632c33c48b9",
+        "section_bytes": 4247,
+        "start_inclusive": "<h3 class=\"wp-block-heading\" id=\"sketch\">",
+        "end_exclusive": "<h3 class=\"wp-block-heading\" id=\"cross\">"
+      },
+      "existing_alternate": {
+        "release": "R753",
+        "title": "A Regional Guide to Iowa Landforms",
+        "questions": [
+          "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r753-p9-basic",
+          "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r753-p9-transfer"
+        ],
+        "scope": "图注标出村北山脊、朝北和右前景。第二题另设东北方两处景物，朝北时在右，朝东时在左，远近顺序不变。",
+        "url": "https://igs.iihr.uiowa.edu/igs/publications/uploads/2015-12-17_15-12-01_es-3.pdf#page=15",
+        "sha256": "38da7ed819ef94739844e9e41bf8ef0bfbc5e984d4cfa1ee4e579ab6ef7320e8",
+        "pdf": 15,
+        "printed": 9,
+        "locator": "第 9 页右下角页码，图 5 及图注。"
+      },
+      "section": "高中选修9 · 地理野外实习 · 9.4"
+    },
+    {
+      "id": "V061",
+      "topic": "geography.field-visit-safety-briefing-stop-criteria-and-backup",
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://www.rgs.org/schools/fieldwork-in-schools/fieldwork-planning/fieldwork-planning-toolkit/preparation-checklist#richTextde3",
+        "captured_url": "https://www.rgs.org/schools/fieldwork-in-schools/fieldwork-planning/fieldwork-planning-toolkit/preparation-checklist#richTextde3",
+        "printed": null,
+        "pdf": null,
+        "locator": "正文区 richTextde3 下第 3 个小标题 In the week before the fieldwork，共 17 项。",
+        "scope": "活动前一周有天气复核、简报与文件分工，正文无同文 PDF 链接。",
+        "questions": [
+          "geography.field-visit-safety-briefing-stop-criteria-and-backup.r227-checklist-basic",
+          "geography.field-visit-safety-briefing-stop-criteria-and-backup.r227-checklist-transfer"
+        ],
+        "sha256": "b61094bfd2be11e28a7cb250e78fe831fdd9c6b9b7f661f41a72885af0c1b62d",
+        "section_sha256": "5efdf268d0e7913a237d756f22e50330f18c2d1c6db3928221f61d6e2a1741e9",
+        "section_bytes": 2337,
+        "start_inclusive": "<h3>In the week before the fieldwork</h3>",
+        "end_exclusive": "<h3>On the day of the fieldwork</h3>"
+      },
+      "existing_alternate": {
+        "release": "R756",
+        "title": "Lake District Risk Assessment",
+        "questions": [
+          "geography.field-visit-safety-briefing-stop-criteria-and-backup.r756-p2-basic",
+          "geography.field-visit-safety-briefing-stop-criteria-and-backup.r756-p2-transfer"
+        ],
+        "scope": "表头列出职责和问题处理要求，第 6 行列备用照片。第二题用同季、尺度相近且标明地点和日期的两地照片，供课堂判读。",
+        "url": "https://www.rgs.org/media/4cxlkeg2/lakedistrictriskassessment.pdf#page=2",
+        "sha256": "a02a23d5f0e99adff729172d0eea862481dff3c932ecf824535c688b8c968d6a",
+        "pdf": 2,
+        "printed": 2,
+        "locator": "下方居中页码 2，控制措施表头和第 6 行。"
+      },
+      "section": "高中选修9 · 地理野外实习 · 9.1"
+    }
+  ],
+  "related_only": [
+    {
+      "url": "https://www.field-studies-council.org/wp-content/uploads/2023/03/FSC-Digital-Hub-Web-Subscription-List-of-Contents.pdf#page=3",
+      "sha256": "fc8dc83119d1c95c4444a4408ef3ccc4309384f857e95955f532f5645e294d62",
+      "pdf": 3,
+      "printed": null,
+      "locator": "16–18 Biology 的 Sand Dune Ecology 列出 Succession 等讲义名称，未刊教材正文。",
+      "ids": [
+        "V058"
+      ]
+    },
+    {
+      "url": "https://www.field-studies-council.org/wp-content/uploads/2023/09/Biology-and-Environmental-Science-Hub_list-of-contents_v3.pdf#page=2",
+      "sha256": "233ae7f4024203573f61491456b1728b3849c2274f60dbc389ef05aecb1d135f",
+      "pdf": 2,
+      "printed": null,
+      "locator": "沙丘生态资源目录及资料类型，另有大数据与 GIS 模块，页脚为机构标志和网址。",
+      "ids": [
+        "V058"
+      ]
+    },
+    {
+      "url": "https://www.field-studies-council.org/wp-content/uploads/2023/09/Biology-and-Environmental-Science-Hub_list-of-contents_v3.pdf#page=3",
+      "sha256": "233ae7f4024203573f61491456b1728b3849c2274f60dbc389ef05aecb1d135f",
+      "pdf": 3,
+      "printed": null,
+      "locator": "虚拟野外课程目录列教师指导、先导活动、学生册和数据表，无法据此确认与原方法页同文。",
+      "ids": [
+        "V058"
+      ]
+    },
+    {
+      "url": "https://www.field-studies-council.org/wp-content/uploads/2025/09/1.-Enhancement-module_16-18-bio_big-data-and-GIS.pdf#page=2",
+      "sha256": "4a975aa3da2cc47131e56ebba0d2baaadc40a91be57898191698414c808c5d8f",
+      "pdf": 2,
+      "printed": null,
+      "locator": "Winterton Dunes 表1列四站资料，每站落针 400 次，裸地记录依次为161、25、6、0。没有坡折点、坡角或同一测线的距离，不能按表推回剖面。",
+      "ids": [
+        "V058"
+      ]
+    },
+    {
+      "url": "https://www.field-studies-council.org/wp-content/uploads/2023/09/Geography-Hub_list-of-contents_v3.pdf#page=3",
+      "sha256": "db24a3e325f31c11f52d810380599f3abedd55b554029cabc4d3ebc0177e1328",
+      "pdf": 3,
+      "printed": null,
+      "locator": "16–18 地理资源目录把剖面、素描与照片标注列在海岸主题下，冰川主题列冰川擦痕及冰碛物测量。",
+      "ids": [
+        "V059",
+        "V060"
+      ]
+    },
+    {
+      "url": "https://www.field-studies-council.org/wp-content/uploads/2025/09/Geography-16-18-Coasts-Worksheet-Beach-Profiling.pdf#page=1",
+      "sha256": "943059add7c60de2ef6c51b3db1b06b7ef1b5dfe6e5db791332d41ff108a86f4",
+      "pdf": 1,
+      "printed": null,
+      "locator": "海滩剖面示意图有直线分段、坡角和距离，对照方法相近，页脚无页码。",
+      "ids": [
+        "V059"
+      ]
+    },
+    {
+      "url": "https://www.field-studies-council.org/wp-content/uploads/2025/09/Geo-16-18-Coasts-Worksheet-Annotations-for-Field-Sketches-or-Photographs.pdf#page=1",
+      "sha256": "fab47e61ec8612e6eff6d70cc97e9e2237e3b9db85599c88e5482fbfcf915849",
+      "pdf": 1,
+      "printed": null,
+      "locator": "海堤素描及评分表第4档列方向和比例，所用海岸实例与高地网页不同。",
+      "ids": [
+        "V060"
+      ]
+    },
+    {
+      "url": "https://www.rgs.org/media/0hjh2eyg/rgs-ibg-spring-bulletin-2023.pdf#page=4",
+      "sha256": "c13e6660a00a770a5d9496009a0e170411fa93495e90c796e99b0bb7084ffa85",
+      "pdf": 4,
+      "printed": 5,
+      "locator": "RGS 会刊 2023 年春季号 PDF 第4页的右页，页脚5。Support for school fieldwork 介绍网站规划工具包，未刊活动前一周的清单。",
+      "ids": [
+        "V061"
+      ]
+    }
+  ],
+  "standard": "moe-senior-geography-2025"
+}

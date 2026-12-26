@@ -156,6 +156,8 @@ class ReviewEvidence(unittest.TestCase):
         self.assertEqual(labels, {'同年级': 2102, '较早': 10, '语文': 15, '历史': 1})
         self.assertEqual(sum(len(self.calls[k]) for k, p in peers.items() if p['year'] is None), 131)
         shared = Counter()
+        geography, = [s for s in read(ROOT / 'handoff/R759/standards.json')['pdfs']
+                      if s['standard'] == 'moe-junior-geography-2025']
         for subject, (name, source) in LIB['SUBJECTS'].items():
             by_key = defaultdict(list)
             for row in read(CONTENT / f'standards/{name}.json')[source]:
@@ -168,9 +170,18 @@ class ReviewEvidence(unittest.TestCase):
                     continue
                 clauses = [c for c in by_key[k] if 'stage' not in c or
                            c['stage'] == min(4, (grade + 1) // 2)]
-                cited = [c for c in clauses if c['section'] == p['section']
-                         and (c.get('reference') or domains[source]) == p['standardUrl']]
+                cited = [c for c in clauses if c['section'] == p['section']]
                 self.assertTrue(cited, k)
+                for clause in cited:
+                    if source == geography['standard']:
+                        # Check the whole-book citation in R744 and the later page in R759.
+                        self.assertEqual(p['standardUrl'], domains[source])
+                        self.assertEqual(domains[source], geography['original_url'])
+                        self.assertIn('按条目查课标全文', p['use'])
+                        leaf = clause['printed_pages'][0] + geography['offset']
+                        self.assertEqual(clause['reference'], geography['url'] + f'#page={leaf}')
+                    else:
+                        self.assertEqual(clause.get('reference') or domains[source], p['standardUrl'])
                 pair = set(p['ids'])
                 registered = any(pair <= set(c['questions']) for c in clauses)
                 self.assertIs(p['shared'], registered, k)

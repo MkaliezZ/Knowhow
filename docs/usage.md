@@ -2,6 +2,12 @@
 
 [返回首页](../README.md)
 
+## R759 检索课标和核对练习出处
+
+解压[离线包](../handoff/R759/Knowhow-R759-handoff.zip)，打开 `standards.html`。选择高中地理，搜索“环境保护”，输入印刷页 22。第 4.7 条从第 21 页延续到第 22 页，因此查任一页都能找到它。要按文件页检索，切换到 PDF 页。科学课标使用逐页书影，可按印刷页查。
+
+在 `index.html` 搜 V048，比较原通报和 12 月水质月报的统计范围。给学生单独分发 `student` 文件夹。教师可查[练习来源](../handoff/R759/review.csv)和[课标页码表](../handoff/R759/standards.csv)。核验交接包可运行 `python3 -B handoff/R759/build.py`。
+
 ## R758 核对登记材料与练习来源
 
 解压[离线包](../handoff/R758/Knowhow-R758-handoff.zip)，在 `index.html` 搜索 V181。先读三上教材第 24 页，再看教师教学设计中的筛网示例，最后打开另册练习。筛选年级以配题教材为准。搜 V182 或 V199 可查到同一组。G01 单列图 6.23 下方的南沙群岛文字。学生单独打开 `student/index.html` 作答，教师用 `teacher/answers.csv` 核对。详见[核查表](../handoff/R758/review.csv)。

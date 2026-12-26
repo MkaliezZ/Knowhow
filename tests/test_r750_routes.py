@@ -86,6 +86,10 @@ class R750Routes(unittest.TestCase):
         self.assertEqual(sum(p['link'] in new for p in self.pairs.values()), 6)
 
     def test_grade_page_direct_link_and_joint_clause(self):
+        # These two historical routes linked to the entire geography PDF.
+        # Verify both the exported source and the more precise live page.
+        geography = read(CONTENT / 'curriculum.json')['sources']['moe-senior-geography-2025']['url']
+        new_pages = {('V044', 'same'): 15, ('V049', 'same'): 22}
         self.assertEqual(Counter(side for _, side in self.pairs), {'same': 11, 'cross': 13})
         prior = 0
         for code, (year, same, cross) in PAGES.items():
@@ -121,7 +125,12 @@ class R750Routes(unittest.TestCase):
                                and ids <= set(c.get('questions', []))]
                     self.assertFalse(clause.get('preparation_only'))
                     self.assertTrue(peer['standard'].endswith('-2025'))
-                    if clause.get('reference'):
+                    if (code, side) in new_pages:
+                        page = new_pages[code, side]
+                        self.assertEqual(peer['standard_reference'], geography)
+                        self.assertEqual(clause['printed_pages'], [page])
+                        self.assertTrue(clause['reference'].endswith(f'#page={page + 3}'))
+                    elif clause.get('reference'):
                         self.assertEqual(peer['standard_reference'], clause['reference'])
         self.assertEqual(prior, 18)
 
@@ -166,6 +175,7 @@ class R750Routes(unittest.TestCase):
         clause, = [c for c in self.standards[row['standard']] if c['section'] == row['section']]
         self.assertEqual(clause['questions'][-4:], [topic + '.q1', topic + '.q2', *pair])
         before = dict(clause, questions=clause['questions'][:-2])
+        self.assertEqual(before.pop('printed_pages'), [79])  # structured in R759
         self.assertEqual(digest(before), '578495c4ff7396c971f01f427aed368dba4d1e2e986d442417d9f21b0d1d0dba')
         for key, depth in zip(pair, (19 - 7, 10 - 4 + 9), strict=True):
             question = self.bank[key]

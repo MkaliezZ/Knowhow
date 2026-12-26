@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R758（开发版）
+## 当前进度 · R759（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,952 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、516 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,960 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、516 道诊断题。
+
+**R759 理科课标检索与对读练习**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [使用说明](handoff/R759/README.md) · [原件核查表](handoff/R759/review.csv) · [课标页码表](handoff/R759/standards.csv)
+
+**18 组、36 道题**。生物和地理各新增 4 题，另选 28 道已有题。可用生态环境部两份月报比较水质断面和空气质量的统计口径，或用世卫组织报告讨论样本范围。信息技术的 5 个入口已直达课程活动。另附[实测潮位图和馆藏记录](handoff/R759/tide.json)，供教师对读。
+
+解压后打开 `standards.html`，可按关键词、印刷页或 PDF 页检索初高中地理、高中信息技术和义务教育科学的 **929 条课标**。本轮补录 855 条印刷页码，跨页条款列出首尾两页。`index.html` 分列原登记网页和配题资料，给学生只发 `student` 文件夹。[指定来源仍有 194 处待核](handoff/R754/remaining.json)。本轮未改英语和数学。
 
 **R758 科学、信息科技与地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [使用说明](handoff/R758/README.md) · [原件核查表](handoff/R758/review.csv) · [小学科学页码](handoff/R758/science.json)
 
@@ -355,6 +361,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R759 交接说明](handoff/R759/README.md) · [理科课标检索与对读练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [原件核查表](handoff/R759/review.csv) · [课标页码表](handoff/R759/standards.csv)
 - [R758 交接说明](handoff/R758/README.md) · [科学、信息科技与地理练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [原件核查表](handoff/R758/review.csv)
 - [R757 交接说明](handoff/R757/README.md) · [五科离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R757/Knowhow-R757-handoff.zip) · [逐组核查](handoff/R757/review.csv) · [选修课标原页](handoff/R757/standards.csv)
 - [R756 交接说明](handoff/R756/README.md) · [科学、地理与思想政治练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R756/Knowhow-R756-handoff.zip) · [逐组核查表](handoff/R756/review.csv)

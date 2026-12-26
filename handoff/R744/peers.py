@@ -145,6 +145,11 @@ def load_peers(keys=None):
         sections = _read(CONTENT / 'standards' / (name + '.json'))[source]
         if source == 'moe-physics-2025':
             _physics_before_r748(sections)
+        elif source == 'moe-junior-geography-2025':
+            # R744 linked to the whole book and labelled it accordingly.
+            # Page links for these geography peers arrived in R759.
+            for row in sections:
+                row.pop('reference', None)
         index, by_topic = defaultdict(set), defaultdict(list)
         for number, row in enumerate(sections):
             registered = set(row['topics'])

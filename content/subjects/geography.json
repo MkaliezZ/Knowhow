@@ -26929,6 +26929,21 @@
             "geography.china-surface-water-monitoring-groups-denominators-and-sites.r750-p35-basic",
             "geography.china-surface-water-monitoring-groups-denominators-and-sites.r750-p35-transfer"
           ]
+        },
+        {
+          "name": "生态环境部（月报）",
+          "volume": "2025年12月全国地表水水质月报",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "一、概况 · 印刷第1页 · 分清水质类别比例与分项超标个数",
+          "location": "印刷第1页（PDF文件第3页）。图1-1与下方“1 主要江河”分别给出全国地表水和主要江河的断面水质分布。图1-2按指标统计超标个数，未列断面明细。迁移题中40个重合断面是课堂假设。",
+          "reference": "https://www.mee.gov.cn/hjzl/shj/dbsszyb/202601/W020260130584424431431.pdf#page=3",
+          "reader": "https://www.mee.gov.cn/hjzl/shj/dbsszyb/202601/t20260130_1143298.shtml",
+          "diagnostic_questions": [
+            "geography.china-surface-water-monitoring-groups-denominators-and-sites.r759-water-basic",
+            "geography.china-surface-water-monitoring-groups-denominators-and-sites.r759-water-transfer"
+          ]
         }
       ]
     },
@@ -27948,6 +27963,21 @@
           "diagnostic_questions": [
             "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r750-p20-basic",
             "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r750-p20-transfer"
+          ]
+        },
+        {
+          "name": "生态环境部（月报）",
+          "volume": "2025年12月全国城市空气质量月报",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "三、重点区域空气质量 · 印刷第2页 · 京津冀及周边城市个数和污染天数比例",
+          "location": "印刷第2页（PDF文件第4页）。第（一）节给出京津冀及周边地区“2+36”城市的优良天数比例分组，以及该区域优良、重度及以上污染天数比例的同比变化。两题均用该区域数据。",
+          "reference": "https://www.mee.gov.cn/hjzl/dqhj/cskqzlzkyb/202601/W020260130583204381295.pdf#page=4",
+          "reader": "https://www.mee.gov.cn/hjzl/dqhj/cskqzlzkyb/202601/t20260130_1143297.shtml",
+          "diagnostic_questions": [
+            "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r759-air-basic",
+            "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r759-air-transfer"
           ]
         }
       ]
@@ -253242,6 +253272,74 @@
       "correct": 2,
       "hint": "想一想船驶过的地方是否处处都有钻孔。",
       "feedback": "航线记录船走过的路径。岩层记录只来自两个孔位，向其他区域推断还需增加样点。"
+    },
+    {
+      "id": "geography.china-surface-water-monitoring-groups-denominators-and-sites.r759-water-basic",
+      "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+      "type": "choice",
+      "prompt": "2025年12月，全国地表水Ⅰ、Ⅱ、Ⅲ类断面分别占15.2%、54.9%、21.9%，主要江河这三类断面分别占16.3%、56.7%、20.2%。按各自范围把Ⅰ至Ⅲ类合为优良，哪条图注正确？",
+      "options": [
+        "主要江河优良断面数比全国地表水多1.2%",
+        "全国地表水的优良断面比例高出1.2个百分点",
+        "主要江河的优良断面比例高出1.2个百分点",
+        "主要江河的优良水域面积占全国地表水面积的93.2%"
+      ],
+      "correct": 2,
+      "hint": "在每一组内先合计三个类别，再看两组的统计单位。",
+      "feedback": "全国地表水合计92.0%，主要江河合计93.2%，后者高1.2个百分点。各组分母是相应范围的断面数，未给绝对个数或水域面积。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "geography.china-surface-water-monitoring-groups-denominators-and-sites.r759-water-transfer",
+      "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+      "type": "choice",
+      "prompt": "12月月报分项列出化学需氧量超标132个、高锰酸盐指数超标87个。课堂假设每项按断面计数，其中40个断面两项都超标。若在地图上给至少一项超标的断面各标一个点，应标几个？",
+      "options": [
+        "139个",
+        "179个",
+        "219个",
+        "259个"
+      ],
+      "correct": 1,
+      "hint": "先想两个指标都超标的断面在两列合计中出现了几次。",
+      "feedback": "两列直接相加有219个记录，40个重合断面各多算一次。保留每个断面一个点，得132＋87－40＝179个。重合数由题设给出，不能从月报两根柱子直接读出。",
+      "textbook_only": true,
+      "transfer": true
+    },
+    {
+      "id": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r759-air-basic",
+      "topic": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+      "type": "choice",
+      "prompt": "2025年12月，京津冀及周边38城平均优良天数比例为65.6%。月报按各市优良天数比例分成三组，依次有7城、27城和4城，最后一组不足50%。要给地图注明“优良天数不足当月一半的城市占比”，应标多少？",
+      "options": [
+        "约10.5%",
+        "约12.9%",
+        "约34.4%",
+        "约65.6%"
+      ],
+      "correct": 0,
+      "hint": "图例统计的是城市。看清分子里的4指城市还是天数。",
+      "feedback": "符合条件的有4城，全部有7＋27＋4＝38城，4÷38约为10.5%。65.6%反映平均优良天数比例，不能当作城市占比。",
+      "textbook_only": true,
+      "transfer": false
+    },
+    {
+      "id": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r759-air-transfer",
+      "topic": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+      "type": "choice",
+      "prompt": "2025年12月，京津冀及周边“2+36”城市优良天数比例为65.6%，同比下降15.3个百分点。重度及以上污染天数比例为3.2%，同比上升2.9个百分点。若其余天数均为轻度或中度污染，两者合计占比与上年同月相比怎样变化？",
+      "options": [
+        "上升18.2个百分点",
+        "下降12.4个百分点",
+        "上升15.3个百分点",
+        "上升12.4个百分点"
+      ],
+      "correct": 3,
+      "hint": "优良、轻中度、重度及以上三组比例合计100%。优良少掉的份额中，有多少落在重度及以上一组？",
+      "feedback": "轻中度合计占比本月为100%－65.6%－3.2%＝31.2%。上年同月优良占80.9%，重度及以上占0.3%，轻中度合计18.8%。按公示数值相减上升12.4个百分点。",
+      "textbook_only": true,
+      "transfer": true
     }
   ]
 }

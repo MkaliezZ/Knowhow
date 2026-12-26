@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R758 (development)
+## Current status · R759 (development)
 
-The core graph contains **27,434 topics**, **156,952 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 516 diagnostic questions.
+The core graph contains **27,434 topics**, **156,960 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 516 diagnostic questions.
+
+**R759 science curriculum lookup and source-based practice** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [Guide](handoff/R759/README.md) · [Source review](handoff/R759/review.csv) · [Curriculum page index](handoff/R759/standards.csv)
+
+**18 pairs, 36 questions**. Four new biology questions and four new geography questions join 28 existing ones. Students compare how two monthly reports measure water and air quality and examine which samples a WHO report covers. Five computing links now open the relevant course activities. Teachers can also consult a [tide chart and a library record](handoff/R759/tide.json).
+
+After extracting the ZIP, open `standards.html` to search **929 curriculum entries** by keyword, printed page or PDF page across lower and upper secondary geography, upper secondary information technology and compulsory science. This update adds printed page fields to 855 entries. For entries that span pages, both pages are linked. Open `index.html` to compare the registered web sources with the publications used for practice. Share only the `student` folder with learners. [194 original references still need verification](handoff/R754/remaining.json). English and mathematics are unchanged.
 
 **R758 science, computing and geography** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [Guide](handoff/R758/README.md) · [Source checks](handoff/R758/review.csv) · [Primary science pages](handoff/R758/science.json)
 
@@ -355,6 +361,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R759 handoff](handoff/R759/README.md) · [Curriculum lookup and practice workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [Source review](handoff/R759/review.csv) · [Curriculum page index](handoff/R759/standards.csv)
 - [R758 handoff](handoff/R758/README.md) · [Science, computing and geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [Source checks](handoff/R758/review.csv)
 - [R757 handoff](handoff/R757/README.md) · [Five-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R757/Knowhow-R757-handoff.zip) · [Pair index](handoff/R757/review.csv) · [Elective standards](handoff/R757/standards.csv)
 - [R756 handoff](handoff/R756/README.md) · [Science, geography and senior politics workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R756/Knowhow-R756-handoff.zip) · [Pair index](handoff/R756/review.csv)
