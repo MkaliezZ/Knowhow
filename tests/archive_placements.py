@@ -19,3 +19,21 @@ def before_r730(key, index, book):
             or any(book[field] != value for field, value in CHANGE['after'].items())):
         raise ValueError('Unexpected revision of the Grade 9 train opener')
     return dict(book, **CHANGE['before'])
+
+
+# New pages are appended in the live catalog. Validate the exact edition and
+# question IDs before returning the earlier view used by the frozen indexes.
+R735 = {}
+for item in json.loads((Path(__file__).resolve().parents[1] / 'handoff/R735/lessons.json').read_bytes()):
+    if item['added']:
+        R735.setdefault(item['topic'], {})[item['index']] = item['edition']
+
+
+def before_r735(key, editions):
+    additions = R735.get(key)
+    if not additions:
+        return editions
+    start = len(editions) - len(additions)
+    if start < 0 or any(additions.get(i) != book for i, book in enumerate(editions[start:], start)):
+        raise ValueError(f'Unexpected R735 placement for {key}')
+    return editions[:start]

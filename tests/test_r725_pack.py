@@ -7,6 +7,7 @@ import json
 import unittest
 from zipfile import ZipFile
 
+from archive_placements import before_r735
 from grade_nine_routes import CONTENT, early_evidence, edition_evidence, evidence, read
 
 
@@ -69,7 +70,7 @@ class VolumeAudit(unittest.TestCase):
                     self.assertNotIn(signature, claims)
                     claims[signature] = tuple(r['questions']), r['section']
 
-        books = {k: list(t['editions']) for k, t in self.topics.items()}
+        books = {k: list(before_r735(k, t['editions'])) for k, t in self.topics.items()}
         for subject, count in (('math', 9), ('english', 4)):
             edits = read(BATCH.parent / 'R726' / f'{subject}.json')
             self.assertEqual(len(edits), count)

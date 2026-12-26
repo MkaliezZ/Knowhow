@@ -18,7 +18,7 @@ from lessons import collect, read, table, valid
 from locator import locate
 from export_grade_practice import curriculum_entries, entry
 from grade_stage import edition_note
-from archive_placements import before_r730
+from archive_placements import before_r730, before_r735
 from page_reference import has_page, page_numbers
 
 MARKER = b'<script id="data" type="application/json">'
@@ -101,6 +101,7 @@ def related():
 
 def build_index():
     topics, books, bank, ordinary, links = collect()
+    books = {k: before_r735(k, pages) for k, pages in books.items()}
     sources = read(HERE/'sources.json')
     detail, previous = historical(books, sources)
     outcomes = curriculum_entries()

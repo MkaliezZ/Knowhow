@@ -77,7 +77,7 @@ def render(template, data):
     return template.replace('<!--data-->', raw).encode()
 
 
-def question_pack(files, codes, bank, topics, direct):
+def question_pack(files, codes, bank, topics, direct, *, transcripts=None):
     scripts = listening_scripts(CONTENT)
     sheets = [['练习号', *SHEET]]
     keys = [['练习号', *KEY]]
@@ -104,6 +104,9 @@ def question_pack(files, codes, bank, topics, direct):
             audio = 'audio/'+digest[:16]+'.wav'
             files['student/'+audio] = clip
             text = scripts.get(name) or q['feedback'].partition('录音原文：')[2].strip()
+            if not text and transcripts and name in transcripts:
+                expected, text = transcripts[name]
+                valid(digest == expected, ('Transcript digest', name))
             valid(text, ('Recording', name, qid))
             media.append([short, qid, '../student/'+audio, text, digest])
         task, answer = question_rows(q, year, title, figure, audio)

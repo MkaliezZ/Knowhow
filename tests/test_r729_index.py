@@ -9,7 +9,7 @@ from zipfile import ZipFile
 
 from export_grade_practice import curriculum_entries, standard_rows
 from grade_nine_routes import CONTENT, read
-from archive_placements import before_r730
+from archive_placements import before_r730, before_r735
 from page_reference import has_page, page_numbers
 
 
@@ -113,7 +113,7 @@ class GradeIndex(unittest.TestCase):
                 cls.topics[key] = (subject, t['title'], main)
                 if subject not in SUBJECTS or main > 9:
                     continue
-                for index, p in enumerate(t['editions']):
+                for index, p in enumerate(before_r735(key, t['editions'])):
                     p = before_r730(key, index, p)
                     ids = p.get('diagnostic_questions', [])
                     edit = edits.pop((key, index), None)

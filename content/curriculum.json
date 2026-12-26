@@ -4402,6 +4402,21 @@
             "math.circumference.voice-1",
             "math.circumference.voice-2"
           ]
+        },
+        {
+          "name": "沪教版（五四学制，2022课标）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "初中",
+          "unit": "8.2 圆锥及其侧面展开图",
+          "chapter": "8.2 圆锥及其侧面展开图 · 第93页 · 圆的周长",
+          "location": "印刷第 93 页（国家平台第 100 图）。例1把圆锥侧面展开扇形的弧长与杯口周长配对。题中直接给出这一关系，复习圆周长与直径的换算。",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=3e205dcb-0b51-85c2-8b66-4b623ccc3988&catalogType=tchMaterial&subCatalog=dzjc",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3e205dcb-0b51-85c2-8b66-4b623ccc3988.t/zh-CN/1772437051110/transcode/image/100.jpg",
+          "diagnostic_questions": [
+            "math.circumference.r735-p093-basic",
+            "math.circumference.r735-p093-transfer"
+          ]
         }
       ]
     },
@@ -9252,6 +9267,38 @@
       "correct": 0,
       "hint": "时间提示 Last night 对后面两个动作都有效。",
       "feedback": "usually 后写小狐狸平日的习惯，用 sleeps。昨夜看见灯光、跑开是连续发生的两个过去动作，用 saw 和 ran。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "math.circumference.r735-p093-basic",
+      "topic": "math.circumference",
+      "type": "choice",
+      "prompt": "把一张扇形纸无重叠地卷成圆锥形纸套，弧长正好等于圆形开口的周长。若弧长为25.12厘米，取π＝3.14，开口直径是多少？",
+      "options": [
+        "4厘米",
+        "8厘米",
+        "16厘米"
+      ],
+      "correct": 1,
+      "hint": "用周长除以圆周率，得到的是直径。",
+      "feedback": "圆形开口的周长是25.12厘米，所以直径为25.12÷3.14＝8厘米。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "math.circumference.r735-p093-transfer",
+      "topic": "math.circumference",
+      "type": "choice",
+      "prompt": "要给直径14厘米的圆环配一个圆锥形罩，侧面纸样的弧必须恰好围满圆环一周。纸样原有弧长50厘米，剪去一小块扇形后再卷，不计接缝。取π＝3.14，应剪去多长的弧？",
+      "options": [
+        "28.02厘米",
+        "43.96厘米",
+        "6.04厘米"
+      ],
+      "correct": 2,
+      "hint": "先求应保留的圆环周长。",
+      "feedback": "要保留的弧长是14×3.14＝43.96厘米，因此剪去50－43.96＝6.04厘米。",
       "transfer": true,
       "textbook_only": true
     }
