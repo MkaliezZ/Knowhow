@@ -1,6 +1,6 @@
 # 人教版八年级上册数学逐页选练
 
-按数学、初中、八年级、人教版（2022课标）、八年级上册选择本册。190 个知识点共有 194 组基础题与迁移题，分布在 122 个印刷页。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc)
+按数学、初中、八年级、人教版（2022课标）、八年级上册选择本册。下表选取 190 个知识点的 194 组基础题与迁移题，分布在 120 个有印刷页码的页面和 2 张无页脚章首图。 [国家平台本册](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=81264e9e-22bc-4289-8389-13b40433b5ba&catalogType=tchMaterial&subCatalog=dzjc)
 
 第 19 页的多边形活动可以分别练一次剖分的三角形块数和不同剖法数。第 26 页用补回缺口的方法求匀质薄板重心，第 56 页用公共边的端点对应关系区分镜像和半转。第 134 页从因式代值后的数卡顺序反推缺项。
 
@@ -188,9 +188,11 @@
 
 ## 第十七章 因式分解
 
-| 印刷页 | 知识点 | 练习内容 |
+按[目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/7.jpg)定位章首页序 123。原图未印页码，前后页分别印有[第 122 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/129.jpg)和[第 124 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/131.jpg)。
+
+| 教材位置 | 知识点 | 练习内容 |
 | --- | --- | --- |
-| [第 123 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/130.jpg) | 判断等价变形是否已经写成整式因式的乘积 | 因式分解与整式乘法的关系。 |
+| [章首页序 123 · 图 130](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/130.jpg) | 判断等价变形是否已经写成整式因式的乘积 | 因式分解与整式乘法的关系。 |
 | [第 125 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/132.jpg) | 提取两种量的共同测量或换算因子来可靠比较 | 公因式 · 换算比较迁移。 |
 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/133.jpg) | 先对齐相反的两项括号再提取公因式 | 提出多项式公因式 · 相反形式迁移。 |
 | [第 126 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/133.jpg) | 将重复出现的整式括号作为一个整体提取公因式 | 把多项式看作公因式。 |
@@ -211,9 +213,11 @@
 
 ## 第十八章 分式
 
-| 印刷页 | 知识点 | 练习内容 |
+按[目录](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/7.jpg)定位章首页序 137。原图未印页码，前后页分别印有[第 136 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/143.jpg)和[第 138 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/145.jpg)。
+
+| 教材位置 | 知识点 | 练习内容 |
 | --- | --- | --- |
-| [第 137 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/144.jpg) | 把随数量变化的单位量表示为两个整式的商 | 用分式表达单位量。 |
+| [章首页序 137 · 图 144](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/144.jpg) | 把随数量变化的单位量表示为两个整式的商 | 用分式表达单位量。 |
 | [第 138 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/145.jpg) | 将符号商表示成两个整式的比并判断分式形式 | 分式与整式的判别。 |
 | [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/146.jpg) | 代入带号数或分数求分式的精确值 | 用给定数求分式的值。 |
 | [第 139 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/81264e9e-22bc-4289-8389-13b40433b5ba.t/zh-CN/1787023108645/transcode/image/146.jpg) | 先排除让分母为零的取值 | 分母为零的排除与原式取值。 |
