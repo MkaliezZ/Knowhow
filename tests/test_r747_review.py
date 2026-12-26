@@ -98,6 +98,36 @@ class ScienceReview(unittest.TestCase):
 
     def test_only_eleven_new_question_references(self):
         current = Counter(q for c in self.standards for q in c['questions'])
+        # R760 added eleven textbook pairs. Several share a V number or a clause.
+        pages = read('../R760/pages.json')
+        self.assertCountEqual([(r['id'], r['printed']) for r in pages], [
+            ('V147', 10), ('V157', 14), ('V161', 22), ('V161', 54), ('V162', 20),
+            ('V163', 70), ('V164', 31), ('V164', 55), ('V166', 7), ('V166', 63), ('V168', 59),
+        ])
+        new = {}
+        for row in pages:
+            self.assertEqual(row['standard'], 'moe-science-2025')
+            pair = [f"{row['topic']}.r760-p{row['printed']}-{mode}" for mode in ('basic', 'transfer')]
+            self.assertEqual(row['questions'], pair)
+            section, = [c for c in self.standards if c['section'] == row['section']]
+            self.assertIn(row['topic'], section['topics'])
+            for qid in pair:
+                new[qid] = row['section']
+        self.assertEqual(len(new), 22)
+        self.assertCountEqual([(q, c['section']) for c in self.standards for q in c['questions']
+                               if '.r760-' in q], new.items())
+        for qid in new:
+            del current[qid]
+
+        # Two *existing* questions gained a second clause. Retain the R747 count.
+        plan, = [r for r in read('../R760/reuse.json') if r['id'] == 'V159']
+        self.assertEqual(plan['section'], '第二学段 · 印刷第12页 · 学段目标：探究实践（5）')
+        self.assertEqual(plan['questions'], self.old['V159']['edition']['diagnostic_questions'])
+        for qid in plan['questions']:
+            self.assertCountEqual([c['section'] for c in self.standards for q in c['questions'] if q == qid],
+                                  [plan['section'], '第二学段 · 学业质量表2 · 探究计划、信息整理与反思（印刷第113页）'])
+            current[qid] -= 1
+
         # Compare R747 to its predecessor after accounting for later pairs.
         for batch in ('R748/pages', 'R748/alternates', 'R749/alternates',
                       'R750/alternates', 'R750/registration', 'R753/alternates', 'R754/pages',

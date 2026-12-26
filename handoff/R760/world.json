@@ -1,0 +1,251 @@
+{
+  "checked": "2026-12-26",
+  "scope": "五组高中地理选修题均可定位原网页正文。本轮未核到同一发布版本的印刷页。对照材料的页码、文件页和日期只用于其自身。",
+  "standard": "moe-senior-geography-2025",
+  "method": "url 保留题库登记地址，原节摘要取自 captured_url。GPS.gov 历史站及互联网档案馆存档均单独访问，并非原站自动跳转。下列资料取件未发生跨域重定向。SHA-256 按解压后的完整文件字节计算。区段从首个 start 起至随后首个 end 之前。paragraphs 为整数时只取前若干个完整 p 元素的内容并以空格连接。标签换为空格，解码 HTML 实体，连续空白归为一个空格，去除首尾空白，按 UTF-8 无尾换行核算。",
+  "checks": [
+    {
+      "id": "V036",
+      "topic": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+      "edition": "世界气象组织（选修拓展国际观测图谱）",
+      "volume": "International Cloud Atlas：Cumulus",
+      "kind": "web",
+      "status": "网页未见分页",
+      "grade": 12,
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+        "file": "V036.html",
+        "sha256": "f75372da78b6e05eefe8c1c0bc24d5e8db687b78d9818bd983559a358ea86a2b",
+        "locator": "世界气象组织《国际云图》2017 年英文版 §2.3.9.8。HTML 第 388–396 行为垂直发展，第 398–403 行为日变化，第 452 行标版次。",
+        "printed": null,
+        "pdf": null,
+        "captured_url": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+        "reader": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+        "questions": [
+          "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-basic",
+          "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-transfer"
+        ],
+        "scope": "陆地和开阔洋面的积云日变化强弱有别，沿岸还要看海陆风。稳定层可限制云体上长并使云顶展平。",
+        "excerpt": {
+          "start": "<p>The characteristics of Cumulus clouds",
+          "end": "<p>With regard to the illumination",
+          "paragraphs": null,
+          "characters": 2749,
+          "sha256": "742ad38ced6776421985f9f0e7a9b2f7f6f8ddb98e6c8c6035e4eb4a372139c1"
+        }
+      },
+      "boundary": "1956 年卷一可对照这两项现象，文字和编排与 2017 年网页有别。课堂序列未含探空记录，云顶展平不能单独证明当地稳定层的具体高度。",
+      "section": "高中选修9 · 地理野外实习 · 9.8",
+      "comparisons": [
+        {
+          "url": "https://cloudatlas.wmo.int/docs/ICA_1956-Vol_I_low_res.pdf#page=58",
+          "file": "1956.pdf",
+          "sha256": "34500c77867d7b79ea600ce945a5c5125f66552102a600acbee3717d8e05f122",
+          "locator": "PDF 第2页题名及年份。第一部分第三章第9节积云，第（5）项承上页。印刷第39页右上角见页码，前三段讲陆地、开阔洋面和沿岸，第4段讲稳定层与云顶扩展。",
+          "printed": 39,
+          "pdf": 58,
+          "title": "WMO · International Cloud Atlas · Volume I · 1956",
+          "role": "同机构旧版"
+        }
+      ]
+    },
+    {
+      "id": "V050",
+      "topic": "geography.gnss-constellations-receiver-and-positioning-timing-services",
+      "edition": "美国国家天基定位导航授时协调办公室（专题原始资料）",
+      "volume": "Other Global Navigation Satellite Systems",
+      "kind": "web",
+      "status": "网页未见分页",
+      "grade": 12,
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss#block-gps-content",
+        "file": "V050.html",
+        "sha256": "e13a2b89e034eb4c4de22dcc94c5e5522ab425ee1e55764180dc855d2445b3a2",
+        "locator": "GPS.gov · #block-gps-content · 定义及下方各星座。HTML 第 1403–1530 行。",
+        "printed": null,
+        "pdf": null,
+        "captured_url": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss#block-gps-content",
+        "reader": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss",
+        "questions": [
+          "geography.gnss-constellations-receiver-and-positioning-timing-services.r227-gnss-basic",
+          "geography.gnss-constellations-receiver-and-positioning-timing-services.r227-gnss-transfer"
+        ],
+        "scope": "GNSS 是提供定位、导航、授时服务的卫星星座的统称。北斗、Galileo 和 GLONASS 可分别核对运营归属。",
+        "excerpt": {
+          "start": "<p>Global navigation satellite system",
+          "end": "</article>",
+          "paragraphs": 9,
+          "characters": 1924,
+          "sha256": "f61a7028aa32986ea9a11df3c2e49a93b77611b997ee3d61475de8a25f612a9e"
+        }
+      },
+      "boundary": "前四段及北斗、GLONASS、IRNSS 段与旧站逐段相同。Galileo 与 QZSS 的时间、数量表述已改，旧站只用于对读。终端上的地图缓存和授时栏由题目另设。",
+      "section": "高中选修8 · 地理信息技术应用 · 8.9",
+      "comparisons": [
+        {
+          "url": "https://archive.gps.gov/systems/gnss/#intro",
+          "file": "gps-archive.html",
+          "sha256": "a0e5f7b6d73cb11e0b3ee21abc83be0eb0b177e9cdf1d1afffe405e3d0d45ca4",
+          "locator": "历史站 #intro 起，HTML 第 331–435 行，页末标最后修改于 2021-10-19。按两版先后各取 9 段，差异在第 6 和第 9 段。",
+          "printed": null,
+          "pdf": null,
+          "title": "GPS.gov · Other Global Navigation Satellite Systems (GNSS)",
+          "role": "同机构历史网页",
+          "excerpt": {
+            "start": "<p id=\"intro\">",
+            "end": "<li><a href=\"http://qzss.go.jp/en/\"",
+            "paragraphs": 9,
+            "characters": 2019,
+            "sha256": "0db01d44bfeeaec581ef46da8eb9ebda666a61bc7e8fa16104c1401479fbe19b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "V051",
+      "topic": "geography.drought-meteorological-agricultural-hydrological-lags",
+      "edition": "美国国家综合干旱信息系统（专题原始资料）",
+      "volume": "Drought Basics",
+      "kind": "web",
+      "status": "网页未见分页",
+      "grade": 12,
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+        "file": "V051.html",
+        "sha256": "30dbd7f2b72d73989106f53d13768cb8344e76f449a76afc0619b33405521ec6",
+        "locator": "美国国家综合干旱信息系统 · Drought Basics · #types-of-drought · 五类图卡。HTML 第 1413–1515 行。",
+        "printed": null,
+        "pdf": null,
+        "captured_url": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+        "reader": "https://www.drought.gov/what-is-drought/drought-basics",
+        "questions": [
+          "geography.drought-meteorological-agricultural-hydrological-lags.r227-drought-basic",
+          "geography.drought-meteorological-agricultural-hydrological-lags.r227-drought-transfer"
+        ],
+        "scope": "气象、水文、农业干旱分别关注偏干天气、供水下降及作物受影响。讲稿图卡的标题、导言、五类名称和定义与网页逐项一致。",
+        "excerpt": {
+          "start": "<div  id=\"types-of-drought\"",
+          "end": "<div  id=\"challenges-drought\"",
+          "paragraphs": null,
+          "characters": 489,
+          "sha256": "df90cabc84161cdb05de16cd46959899fb3031b122c3bc9617373deefb83c27b"
+        }
+      },
+      "boundary": "讲稿标号只定位引用图卡。图卡未给出固定的先后顺序或滞后月数。降水、根区及入库流量的变化月份来自课堂记录。",
+      "section": "高中选修3 · 自然灾害与防治 · 3.3",
+      "comparisons": [
+        {
+          "url": "https://www.plsgeo.unimore.it/wp-content/uploads/2023/04/15-03-23-Boccolari.pdf#page=13",
+          "file": "modena.pdf",
+          "sha256": "dc967172a39609ce6625fa437da4288aafc038c676b88421c9eecf459a19661e",
+          "locator": "摩德纳和雷焦艾米利亚大学，PDF 第1页署 M. Boccolari 和日期 2023-03-15。第13张左上红色签标 13，中央列五类图卡，左下署 www.drought.gov。",
+          "printed": 13,
+          "pdf": 13,
+          "title": "M. Boccolari · Eventi climatici estremi: la siccità",
+          "role": "带编号的引图讲稿"
+        },
+        {
+          "url": "https://cs3.mit.edu/node/file/118222#page=3",
+          "file": "mit.pdf",
+          "sha256": "7aee3a96d4f891e1669d1c74c6b340183526877c7527035bb6ab4ddbd803bc03",
+          "locator": "PDF 第1页列作者，文件第3页同一图卡另用红框标出农业干旱。未见独立页码。",
+          "printed": null,
+          "pdf": 3,
+          "title": "K. Strzepek 等 · Climate Change & Drought",
+          "role": "无页码的引图讲稿"
+        }
+      ]
+    },
+    {
+      "id": "V056",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "edition": "美国地质调查局（选修配套原始资料）",
+      "volume": "新泽西水科学中心水质连续监测",
+      "kind": "web",
+      "status": "网页未见分页",
+      "grade": 12,
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+        "file": "raw056.html",
+        "sha256": "d879435936859552dd35784b4debcde0ab0321dad3725d37af22117235af6302",
+        "locator": "USGS 新泽西水科学中心 · 2022-06-29 · #overview 前两段。HTML 第 1159–1188 行。",
+        "printed": null,
+        "pdf": null,
+        "captured_url": "https://web.archive.org/web/20260207191210id_/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+        "reader": "https://web.archive.org/web/20260207191210/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+        "questions": [
+          "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-basic",
+          "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-transfer"
+        ],
+        "scope": "研究在 2000–2003、2005–2010 水年间的 6–9 月，挑选河流处于基流状态的时段，在 94 站分次连续监测 3–6 天并逐小时记录。溶解氧质量浓度和饱和百分数分列。日间巡测可能漏掉夜间低值。",
+        "excerpt": {
+          "start": "id=\"overview\"",
+          "end": "In water year 2002,",
+          "paragraphs": 2,
+          "characters": 1379,
+          "sha256": "374e29b79ab1951d5634fb8cdc8367364be3eda3fb0c6680756338aaa6dc7b31"
+        }
+      },
+      "boundary": "原站直接取件返回 403。取 2026-02-07 19:12:10 UTC 同一网页存档的 id_ 正文，与带导航栏的回放页前两段相同。两份网页文件整体摘要不同。课堂数字为模拟读数，不能当作原站实测或全年的最低值。",
+      "section": "高中选修4 · 环境保护 · 4.1",
+      "comparisons": [
+        {
+          "url": "https://web.archive.org/web/20260207191210/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+          "file": "V056.html",
+          "sha256": "4bbf67221c24ee4078cac97c96d40a0c79d1c883f27603a1755570edba9068b1",
+          "locator": "与本项原节同一存档时刻，含存档站导航和链接改写。整页摘要可能随回放变化。",
+          "printed": null,
+          "pdf": null,
+          "title": "USGS · Diurnal variations · Overview",
+          "role": "存档回放",
+          "excerpt": {
+            "start": "id=\"overview\"",
+            "end": "In water year 2002,",
+            "paragraphs": 2,
+            "characters": 1379,
+            "sha256": "374e29b79ab1951d5634fb8cdc8367364be3eda3fb0c6680756338aaa6dc7b31"
+          }
+        }
+      ]
+    },
+    {
+      "id": "V057",
+      "topic": "geography.migratory-insect-crop-damage-area-and-verification",
+      "edition": "联合国粮食及农业组织（专题原始资料）",
+      "volume": "Locust Watch",
+      "kind": "web",
+      "status": "网页未见分页",
+      "grade": 12,
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://www.fao.org/locusts/faqs/en/#c729281",
+        "file": "old057.html",
+        "sha256": "00e3252e12c73cfa467144d34dd2069bbf03bc35b0e3c94a115f39535fa330e1",
+        "locator": "FAO · Locust Watch · #c729281 · What harm do locusts do? 同名问答首段。",
+        "printed": null,
+        "pdf": null,
+        "captured_url": "https://web.archive.org/web/20250913142957id_/https://www.fao.org/locusts/faqs/en/#c729281",
+        "reader": "https://web.archive.org/web/20250913142957id_/https://www.fao.org/locusts/faqs/en/#c729281",
+        "questions": [
+          "geography.migratory-insect-crop-damage-area-and-verification.r234-fao-basic",
+          "geography.migratory-insect-crop-damage-area-and-verification.r234-fao-transfer"
+        ],
+        "scope": "问答将牧民牲畜依赖的植被与食用作物、果树分别列举，支持按受食对象分栏。",
+        "excerpt": {
+          "start": "<h1>What harm do locusts do?</h1>",
+          "end": "</p>",
+          "paragraphs": null,
+          "characters": 584,
+          "sha256": "35a6a314308fe047636a82a27f9f47efdfbb2b85f07a9b91a70e63f29eb284ab"
+        }
+      },
+      "boundary": "旧网址直接取件返回 404。按 2025-09-13 14:29:57 UTC 固定存档核对。问答没有练习里的面积和地块边界，虫群出现范围不能充当已核实的受食面积。新站问答及第 501 期公报不替代原节。",
+      "section": "高中选修3 · 自然灾害与防治 · 3.4",
+      "comparisons": []
+    }
+  ]
+}

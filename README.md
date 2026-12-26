@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R759（开发版）
+## 当前进度 · R760（开发版）
 
 九科图谱收录 **27,434 个知识点**、**156,960 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、516 道诊断题。
+
+**R760 科学分年级选练与跨科对读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R760/Knowhow-R760-handoff.zip) · [使用说明](handoff/R760/README.md) · [教材对照表](handoff/R760/review.csv) · [地理原件核查](handoff/R760/geography.csv)
+
+**35 组、70 道题**。新增 22 道科学题，补入 1 条同科和 3 条跨科关联。31 处科学课标补充记录中，28 处配有登记年级的科学教材练习，轮轴、小孔成像和材料回收另配同年级的物理或道德与法治题。九年级轮轴拓展题依据华东师大版第 14 页。
+
+解压后打开 `index.html`。搜 V161 可对照教科版四上两版教材中的呼吸和消化路线。学生只需 `student` 文件夹。教师可打开 `tide.html`，对照[鲗鱼涌站年度归档与逐时总表](handoff/R760/tide.json)核查 73 个潮位读数。另核查 9 处地理网页及[一篇论文的作者摘要](handoff/R760/article.json)。课标页、跨科教材页和另版资料均分开记录，[指定来源仍有 194 处待核](handoff/R754/remaining.json)。本轮未改英语和数学。
 
 **R759 理科课标检索与对读练习**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [使用说明](handoff/R759/README.md) · [原件核查表](handoff/R759/review.csv) · [课标页码表](handoff/R759/standards.csv)
 
@@ -361,6 +367,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R760 交接说明](handoff/R760/README.md) · [科学分年级选练与跨科对读包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R760/Knowhow-R760-handoff.zip) · [教材对照表](handoff/R760/review.csv) · [地理原件核查](handoff/R760/geography.csv)
 - [R759 交接说明](handoff/R759/README.md) · [理科课标检索与对读练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R759/Knowhow-R759-handoff.zip) · [原件核查表](handoff/R759/review.csv) · [课标页码表](handoff/R759/standards.csv)
 - [R758 交接说明](handoff/R758/README.md) · [科学、信息科技与地理练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R758/Knowhow-R758-handoff.zip) · [原件核查表](handoff/R758/review.csv)
 - [R757 交接说明](handoff/R757/README.md) · [五科离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R757/Knowhow-R757-handoff.zip) · [逐组核查](handoff/R757/review.csv) · [选修课标原页](handoff/R757/standards.csv)

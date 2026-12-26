@@ -97,7 +97,7 @@ def workbook():
 
 def documents():
     files = workbook()
-    files.update(run_path(str(HERE / 'standards.py'))['files']())
+    files.update(run_path(str(HERE / 'standards.py'))['files'](archived=True))
     for stem in EVIDENCE:
         files[f'teacher/{stem}.json'] = (HERE / (stem + '.json')).read_bytes()
     return files

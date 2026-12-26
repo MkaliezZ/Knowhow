@@ -54,9 +54,21 @@ def question(q):
 
 
 def restore_r745(topics, standards, selections):
-    """Undo only the verified R747 edits in memory when rebuilding this snapshot."""
+    """Undo the verified changes to the original 31 pairs in reverse release order."""
     changes = HERE.parents[1] / "R747"
     old = {r["id"]: r for r in selections}
+    # R760 also registered the existing V159 pair on the learning-plan goal.
+    # Remove just those two references before reversing its R747 registration.
+    plan, = [r for r in load(HERE.parents[1] / "R760/reuse.json") if r["id"] == "V159"]
+    entry = old["V159"]
+    if (plan["topic"] != entry["topic"] or plan["questions"] != entry["edition"]["diagnostic_questions"]
+            or plan["section"] != "第二学段 · 印刷第12页 · 学段目标：探究实践（5）"):
+        raise ValueError("V159: unexpected R760 learning-plan mapping")
+    goal, = [c for c in standards["moe-science-2025"] if c["section"] == plan["section"]]
+    if plan["topic"] not in goal["topics"] or any(goal["questions"].count(q) != 1 for q in plan["questions"]):
+        raise ValueError("V159: missing or repeated R760 question references")
+    for q in plan["questions"]:
+        goal["questions"].remove(q)
     for edit in load(changes / "placements.json"):
         row = old[edit["id"]]
         original = row["edition"]
@@ -146,6 +158,6 @@ if __name__ == "__main__":
     page = render()
     if args.write:
         OUTPUT.write_bytes(page.encode("utf-8"))
-    elif OUTPUT.read_text(encoding="utf-8") != page:
+    elif OUTPUT.read_bytes() != page.encode("utf-8"):
         raise SystemExit("index.html differs from the validated bank. Review the inputs and run --write.")
     print("R745 science: 31 pairs, 62 questions, 25 shared clauses, 3 figures verified.")

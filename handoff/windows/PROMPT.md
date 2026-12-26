@@ -1,6 +1,6 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R759 交接说明](../R759/README.md)。运行 `python -B handoff/R759/build.py` 和 `python -B tests/check_r759_sessions.py target/release/jenny-knowledge.exe`。按[核查表](../R759/review.csv)对读原件与配题资料，按[课标页码表](../R759/standards.csv)查条款。继续查 [194 处指定来源](../R754/remaining.json)时，分开记录同版正文、另册和课标页码。
+> 主分支先读 [R760 交接说明](../R760/README.md)。运行 `python -B handoff/R760/build.py` 和 `python -B tests/check_r760_sessions.py target/release/jenny-knowledge.exe`。分开核对[科学课标与教材](../R760/review.csv)、[地理原网页与对读资料](../R760/geography.csv)。继续查 [194 处指定来源](../R754/remaining.json)时，区分登记年级、知识点主年级和教材年级。
 
 > [R755 交接说明](../R755/README.md)。运行 `python -B handoff/R755/routes.py --check`、`python -B handoff/R755/build.py` 和 `python -B tests/check_r755_sessions.py target/release/jenny-knowledge.exe`。本轮 10 组用另册，继续按 [194 处清单](../R754/remaining.json)核查指定原件。
 

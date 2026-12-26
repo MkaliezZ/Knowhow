@@ -21,7 +21,7 @@ HEADER = ('课标编号', '课标', '学段', '课标条目', '学习目标', '�
           '首页链接', '末页链接', '知识点数', '题目数', '知识点编号', '题目编号')
 
 
-def records():
+def records(*, archived=False):
     proof = json.loads((HERE / 'standard-summary.json').read_bytes())
     images = {p['printed']: p['url'] for p in proof['pages']}
     if proof['standard'] != SCIENCE or len(images) != 68:
@@ -52,6 +52,12 @@ def records():
                 end_pdf = start_pdf + pages[-1] - pages[0]
                 last = f'{base}#page={end_pdf}'
             topics, questions = clause['topics'], clause['questions']
+            if archived and code == SCIENCE:
+                # Recreate the R759 question lists. R760 added 22 questions
+                # and also linked an existing pair to a second requirement.
+                questions = [q for q in questions if '.r760-' not in q and not (
+                    heading == '第二学段 · 印刷第12页 · 学段目标：探究实践（5）'
+                    and q.startswith('science.adjust-a-guided-science-learning-plan.original-records-grade-4-p57-'))]
             yield (code, label, level, heading, clause['outcome'], pages[0], pages[-1],
                    start_pdf, end_pdf, first, last, len(topics), len(questions),
                    '|'.join(topics), '|'.join(questions))
@@ -75,12 +81,12 @@ def entry(row):
 <h2>{escape(heading)}</h2><p>{escape(goal)}</p></div><aside>{links}</aside></article>"""
 
 
-def files():
+def files(*, archived=False):
     out = io.StringIO(newline='')
     writer = csv.writer(out, lineterminator='\n')
     writer.writerow(HEADER)
     items = []
-    for row in records():
+    for row in records(archived=archived):
         writer.writerow(row)
         items.append(entry(row))
     options = ''.join(f'<option value="{code}">{label}（{count}）</option>'

@@ -1,0 +1,98 @@
+{
+  "id": "V206",
+  "topic": "science.ephemeral-tide-repeat-record",
+  "kind": "data",
+  "counts_as_original": false,
+  "printed": null,
+  "pdf": null,
+  "source": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+  "identity": {
+    "station_name": "Quarry Bay",
+    "record_id": "3292",
+    "uhslc_id": "329",
+    "version": "B",
+    "gloss_id": "77",
+    "ssc_id": "quar",
+    "reference_datum": "station zero",
+    "jasl": "329B",
+    "originator": "OHQUB"
+  },
+  "unit": "millimeters",
+  "time": "香港时间为 UTC 加 8 小时。逐时值取整点的一分钟平均。",
+  "begin": "2023-06-01T00:00:00Z",
+  "end": "2023-06-01T12:00:00Z",
+  "count": 13,
+  "projection_sha256": "603d4a675505500e9ea928b28dcbb250b67723cc1a48823c1d6985dbfc4e9528",
+  "extended": {
+    "path": "handoff/R753/tide.csv",
+    "begin": "2023-06-01T00:00:00Z",
+    "end": "2023-06-04T00:00:00Z",
+    "count": 73,
+    "sha256": "fa002cd50fc29808f9ccc312448cbac047da7169bd45d871a2e0d6cb5251947f"
+  },
+  "sources": [
+    {
+      "url": "https://uhslc.soest.hawaii.edu/data/rq.html#000329b",
+      "sha256": "210cd62244e35fe80fd3b2cb68a8be0980e3f9d6137479c614f176d4c28a3db3",
+      "locator": "Quarry Bay，329 站 b 段，GLOSS 077。研究质量逐时表、年度档和测站说明的共同入口。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "url": "https://uhslc.soest.hawaii.edu/rqds/pacific/hourly/h329b.zip",
+      "sha256": "d3d98724be6290a1a1a11a88ae30fbdbd2343ef65c16b76fccd8391b96259e5e",
+      "locator": "i329b23.dat 含首行表头，每个日期分两行，每行 12 个整点。第 304–305 行首 13 值对应原登记，第 304–310 行首 73 值对应扩展表。",
+      "printed": null,
+      "pdf": null,
+      "member": "i329b23.dat",
+      "member_sha256": "be0d6d8cf7692815349d8d8b474c7fda523efeae720ba90c9bd960e7425b0562",
+      "lines": [
+        304,
+        305
+      ],
+      "extended_lines": [
+        304,
+        310
+      ]
+    },
+    {
+      "url": "https://uhslc.soest.hawaii.edu/data/csv/rqds/pacific/hourly/h329b.csv",
+      "sha256": "b9677903cbe7fc7904dcb800ab8265790267d2b596623ffb4325890c262047cc",
+      "locator": "无表头，年、月、日、小时、潮位。第 327961–327973 行为原登记，第 327961–328033 行为扩展表。",
+      "printed": null,
+      "pdf": null,
+      "lines": [
+        327961,
+        327973
+      ],
+      "extended_lines": [
+        327961,
+        328033
+      ]
+    },
+    {
+      "url": "https://uhslc.soest.hawaii.edu/rqds/metadata_yaml/329Bmeta.yaml",
+      "sha256": "2252780923b110adbf699eddc36d7ae8f24f090f9de9e0a53fdfebce19c88c1c",
+      "locator": "JASL 329B 的 Location、Time_Details、Data_Source、Time_Interval 和 Reference_Level。香港天文台供数。329A 北角站与 329B 鰂魚涌站的高程基准未作同基准联测。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "url": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf#page=126",
+      "sha256": "650f61e7033d4104839e12dbc1798b2bc69ce6085772f99322e6d657c3003e8a",
+      "locator": "香港天文台《香港氣象及潮水觀測摘要》2023 年表 26(a) 鰂魚涌，末行六月 719 个小时、全年 8759 个小时。表注用香港时间和海图基准面以上米数。",
+      "printed": 126,
+      "pdf": 126
+    }
+  ],
+  "comparison": "年度档和逐时整表按时刻和毫米值逐项核对。重建原查询四列及单位行，逐行 LF 结尾。原登记 13 值和扩展 73 值均逐项相同，前 13 值包含在 73 值内。",
+  "missing": {
+    "utc": "2023-06-26T08:00:00Z",
+    "dat": 9999,
+    "csv": -32767,
+    "valid_june": 719,
+    "valid_year": 8759,
+    "note": "两档全年 8760 个时格仅此一格缺测，核查区间未受影响。站点说明的年度完整率 100% 不能用来推断逐时无缺测。"
+  },
+  "scope": "年度档、整表与查询是同源数据的三种载体。年报只支持观测时数及月度统计，不列本题逐时读数。不得将站零点直接视为海图基准面，也不能用年报页码代替逐时数据的原页。"
+}
