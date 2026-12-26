@@ -376023,6 +376023,1362 @@
       "unlocks": "math.degree-borrow-across-empty-minutes",
       "strength": "helpful",
       "reason": "从英文时钟任务中计算距离整点还剩几分钟，重现借1小时换60分钟的过程。迁到整度角减法，再从60角分中借1角分换60角秒。"
+    },
+    {
+      "prerequisite": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+      "unlocks": "math.align-the-three-similar-right-triangles-created-by-the-altitude-to-a-hypotenuse",
+      "strength": "helpful",
+      "reason": "把支点放在直角顶点，斜边所在直线当作力的作用线。斜边高就是力臂，小三角形的对应边能用来求这段垂距。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-partly-open-boundary-from-visible-layers",
+      "unlocks": "math.analyze-an-unattained-sight-angle-when-a-route-ends-at-a-goalpost",
+      "strength": "helpful",
+      "reason": "读园林描写时，门框遮住两侧景物，门洞两端的连线限定视角。沿规定路线靠近门框时，可以辨别描写中的极限是否真能达到。"
+    },
+    {
+      "prerequisite": "physics.mirror-virtual-image",
+      "unlocks": "math.apply-the-perpendicular-diameter-theorem-to-a-chord-and-both-its-arcs",
+      "strength": "helpful",
+      "reason": "镜面在俯视图上是物点和像点连线的垂直平分线，与过圆心且垂直弦的直径有相同的定位作用。"
+    },
+    {
+      "prerequisite": "geography.read-a-freshwater-slice-with-its-own-whole-before-converting",
+      "unlocks": "math.attach-branch-weights-before-comparing-unequal-tree-leaves",
+      "strength": "helpful",
+      "reason": "淡水构成图中的比例以淡水量为分母。按先选水体类别、再选子类的顺序标树枝，才能求出子类占全部水的份额。"
+    },
+    {
+      "prerequisite": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+      "unlocks": "math.bound-a-reciprocal-coefficient-by-a-point-in-a-given-quadrant",
+      "strength": "helpful",
+      "reason": "电流和电阻取正值，把测量点限制在第一象限。恒压时每组读数的乘积就是反比例系数，可用另一组电流条件复核。"
+    },
+    {
+      "prerequisite": "physics.validate-same-trial-reflection-angle-pairs-with-a-declared-tolerance",
+      "unlocks": "math.bound-an-acute-angle-from-the-rounding-interval-of-a-displayed-trigonometric-ratio",
+      "strength": "helpful",
+      "reason": "反射实验先把仪器显示的三角比还原为角度范围，再与同一次入射角对照，就能区分舍入带来的差值与真正超差。"
+    },
+    {
+      "prerequisite": "history.zu-chongzhi-pi-bounds",
+      "unlocks": "math.bound-pi-from-perimeters-of-inscribed-and-circumscribed-regular-polygons",
+      "strength": "helpful",
+      "reason": "用内接与外切多边形给出圆周长的两侧界限，除以直径即可读懂圆周率上下界的含义，也能评价古代测算精度。"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-square",
+      "unlocks": "math.bracket-a-quadratic-zero-with-opposite-signs-and-refine-its-interval",
+      "strength": "helpful",
+      "reason": "在时间和电阻固定时，发热量随电流的平方变化。以发热量减目标值作图，曲线与横轴的交点给出所需电流。"
+    },
+    {
+      "prerequisite": "civics.check-opportunity-and-procedure-for-fairness",
+      "unlocks": "math.build-a-fair-random-assignment-by-rejecting-leftover-outcomes",
+      "strength": "helpful",
+      "reason": "评议抽签规则要把机会均等变成可核对的份额。等分区数不能整除人数时，公开重抽条件可避免给某人额外机会。"
+    },
+    {
+      "prerequisite": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "unlocks": "math.build-a-quadratic-equation-from-given-roots-with-an-optional-scale",
+      "strength": "helpful",
+      "reason": "给定端电压随电流变化的关系，同一实际功率可对应两个工作点。用两个电流值构造二次方程还能检验电压与电流是否配对。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.calculate-chord-length-or-center-distance-from-the-right-half-chord-triangle",
+      "strength": "helpful",
+      "reason": "圆形公园内的直路是弦。先用圆心到直路的垂距求图上弦长，再按比例尺换算实地直线距离。"
+    },
+    {
+      "prerequisite": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "unlocks": "math.calculate-minor-and-major-circular-segment-areas-from-sector-minus-triangle",
+      "strength": "helpful",
+      "reason": "绿地被直路截成两块时，先辨明保留哪一侧，再将图上长度换成实长，用扇形扣去三角形计算弓形面积。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-average",
+      "unlocks": "math.calculate-simulated-rail-distance-from-speed-graph-triangles-and-rectangles",
+      "strength": "helpful",
+      "reason": "变速路段的路程可由速度与时间围出的图形面积还原。求全程平均速度时，要把静止区间也计入总时间。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-rotate",
+      "unlocks": "math.check-half-turn-symmetry-of-a-motif-including-holes-and-oriented-marks",
+      "strength": "helpful",
+      "reason": "地图旋转时，指向标与地物一起转。底图轮廓和孔位即使都能重合，箭头方向也可能使整张图失去中心对称性。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-perpendicular-arm",
+      "unlocks": "math.check-the-nondiameter-condition-when-reversing-the-perpendicular-chord-theorem",
+      "strength": "helpful",
+      "reason": "支点到力的作用线的垂距就是力臂。当作用线通过轮心时，弦中点与支点重合，无法用这两个点唯一确定垂线。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-climb-height",
+      "unlocks": "math.choose-a-trigonometric-ratio-that-uses-the-known-and-requested-sides-directly",
+      "strength": "helpful",
+      "reason": "斜梯长度是直角三角形的斜边，提升高度是倾角的对边。用正弦算出竖直高度，才可求克服重力做功的功率。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.choose-similarity-rule-by-known-data",
+      "strength": "helpful",
+      "reason": "平行阳光下竖杆和树的影端都由经过顶部的直线光路决定。两组直角三角形有相同的光线倾角，能用两角相等判定相似。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-radius-lever",
+      "unlocks": "math.circle-tangent-radius-perpendicular",
+      "strength": "helpful",
+      "reason": "理想定滑轮两侧的绳沿轮缘切线拉动，半径垂直于绳的作用线。这个切线条件说明两个力臂都等于轮半径。"
+    },
+    {
+      "prerequisite": "geography.city-services-coverage",
+      "unlocks": "math.classify-a-triangles-circumcenter-position-by-its-largest-angle",
+      "strength": "helpful",
+      "reason": "在平坦开阔地给三个居民点选等距服务站，垂直平分线的交点决定站址。三角形类型还能预判站址会不会落在三村围成的区域里。"
+    },
+    {
+      "prerequisite": "geography.xiang8-upper-preserve-market",
+      "unlocks": "math.classify-two-circles-using-their-center-distance-and-radius-thresholds",
+      "strength": "helpful",
+      "reason": "把配送速度和保鲜时间换成最大销售半径后，比较两个产地的距离与半径和、差，能判断两地是否共享一片市场。"
+    },
+    {
+      "prerequisite": "physics.reconcile-a-power-display-and-a-paired-voltage-current-record",
+      "unlocks": "math.combine-the-quadratic-condition-with-the-discriminant-when-a-parameter-varies",
+      "strength": "helpful",
+      "reason": "用同一时刻的端电压和电流复核功率表，会得到含参数的方程。先看它是否仍是二次方程，再判断一个功率读数能否对应两个工作点。"
+    },
+    {
+      "prerequisite": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+      "unlocks": "math.compare-acute-angle-size-using-the-order-of-sine-cosine-and-tangent",
+      "strength": "helpful",
+      "reason": "杆长固定时，作用力与杆的夹角改变，支点到作用线的垂距也跟着改变。把这段垂距作为对边，可比较锐角的三个三角比。"
+    },
+    {
+      "prerequisite": "chinese.explain-a-partly-open-boundary-from-visible-layers",
+      "unlocks": "math.compare-best-viewing-angles-on-the-two-sides-of-an-oblique-route",
+      "strength": "helpful",
+      "reason": "游记写从廊道两侧透过同一扇窗看景，观察点离交会处等远并不保证视角相同。反射其中一点后能比较谁更正对窗洞。"
+    },
+    {
+      "prerequisite": "biology.microscope-field",
+      "unlocks": "math.compare-chord-lengths-with-their-center-distances-in-a-fixed-circle",
+      "strength": "helpful",
+      "reason": "圆形显微视野里，直线状标本在视野内的部分可看作弦。同一倍率下可借弦长判断是否接近中央，换倍率后要重查视野直径。"
+    },
+    {
+      "prerequisite": "biology.cell-shape-not-size",
+      "unlocks": "math.compare-congruence-as-unit-similarity",
+      "strength": "helpful",
+      "reason": "两张生物形态图的轮廓相似只保证形状一致。只有同一标尺下对应长度的比为一，才可进一步说这两个轮廓全等。"
+    },
+    {
+      "prerequisite": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "unlocks": "math.compare-enclosed-areas-of-specified-regular-shapes-under-the-same-perimeter",
+      "strength": "helpful",
+      "reason": "支脚底面周长相同不表示受力面积相同。由周长算出各底面的尺寸再比较面积，才能判断同样压力下哪个方案压强较小。"
+    },
+    {
+      "prerequisite": "biology.compare-the-effect-of-light-on-germination-within-each-listed-species",
+      "unlocks": "math.compare-event-chances-on-a-common-zero-to-one-scale",
+      "strength": "helpful",
+      "reason": "不同批种子的发芽数据有分数、百分数和小数三种写法，统一到同一刻度后才能逐物种比较明暗条件。"
+    },
+    {
+      "prerequisite": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+      "unlocks": "math.compare-grid-and-staggered-boxes-using-both-footprint-dimensions-and-enclosed-height",
+      "strength": "helpful",
+      "reason": "同种薄片包箱时，质量由材料密度、厚度和六面总面积共同决定。比较齐排和错排要先确认箱内件数相同并计入上下盖。"
+    },
+    {
+      "prerequisite": "biology.crop-density-total",
+      "unlocks": "math.compare-nearest-feasible-integers-for-a-quadratic-optimum",
+      "strength": "helpful",
+      "reason": "种植密度只能取整时，单位面积产量最大的位置可能有两个。把总产量除以株数，还能区分哪一档的单株产量更高。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-height-benchmark",
+      "unlocks": "math.compare-parabolic-values-by-distance-from-the-symmetry-axis",
+      "strength": "helpful",
+      "reason": "以同一地面为高度零点，同一物体的重力势能只随高度变化。可利用抛物线两侧同高点，比较物体在不同时刻的重力势能。"
+    },
+    {
+      "prerequisite": "physics.mass-per-volume",
+      "unlocks": "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides",
+      "strength": "helpful",
+      "reason": "同一三角形绕不同边得到的实体体积不同。把双锥的两个体积都计入，再用质量除以体积，才能判断材料的密度是否相同。"
+    },
+    {
+      "prerequisite": "geography.compare-latitude-circle-lengths-by-distance-from-equator-not-by-hemisphere-letter",
+      "unlocks": "math.compare-the-altitude-and-the-geometric-mean-of-the-two-hypotenuse-segments",
+      "strength": "helpful",
+      "reason": "球形地球仪的经线剖面中，纬线圈半径是垂直地轴的半弦。用它与地轴两段长度的乘积关系，能解释南北对称的纬线圈为何等长。"
+    },
+    {
+      "prerequisite": "civics.check-opportunity-and-procedure-for-fairness",
+      "unlocks": "math.compare-win-shares-when-a-tied-round-is-replayed",
+      "strength": "helpful",
+      "reason": "平局重来会改变单轮获胜概率与最终分到名额的概率之间的关系。检验抽签是否公平，应比较两个人在有效结果中所占的份额。"
+    },
+    {
+      "prerequisite": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "unlocks": "math.complete-a-monic-quadratic-square-using-the-signed-half-coefficient",
+      "strength": "helpful",
+      "reason": "由地图得到绿地两边的实际长度后，可把已知面积写成首项系数为一的方程。配方时同步改变两边，才能保持原面积条件。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-pinhole",
+      "unlocks": "math.complete-a-reciprocal-graph-using-origin-symmetry-instead-of-axis-reflection",
+      "strength": "helpful",
+      "reason": "小孔两侧平行物面和屏到孔等距时，每个像点的两个平面坐标都变号。这个倒像关系也能解释反比例图线两支如何对应。"
+    },
+    {
+      "prerequisite": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "unlocks": "math.complete-the-square-while-preserving-a-quadratic-functions-output-scale",
+      "strength": "helpful",
+      "reason": "工作电压随电流改变时，实际功率是两者的乘积。配成顶点式时应保留二次项的倍率，否则会把最大功率也一并缩放。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-zoom",
+      "unlocks": "math.compose-and-invert-signed-dilations-that-share-a-center",
+      "strength": "helpful",
+      "reason": "电子地图两次缩放时，只有缩放中心相同，才能直接把位置相对这个中心的倍率相乘。比例尺恢复不代表画面位置也恢复。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-rotate",
+      "unlocks": "math.compose-and-undo-rotations-by-signed-angles-at-a-shared-center",
+      "strength": "helpful",
+      "reason": "地图和指北箭头一起转动时，每次转角都要保留方向。把两次转动合成后，可以对照最后的指北方向读出地物方位。"
+    },
+    {
+      "prerequisite": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+      "unlocks": "math.compute-a-sectors-total-boundary-length-including-both-radii",
+      "strength": "helpful",
+      "reason": "比较两段同材质、同粗细导线的电阻时，真正起作用的是整段导线长度。沿扇形边界布线必须把两条直边也计入。"
+    },
+    {
+      "prerequisite": "geography.choose-the-most-detailed-scale-that-fits-two-paper-dimensions",
+      "unlocks": "math.compute-the-bounding-rectangle-of-equal-length-staggered-cylinder-rows",
+      "strength": "helpful",
+      "reason": "错排列植的地块图要同时容纳树冠和两侧外伸部分。先算实际外框，再检查两条边在候选比例尺下能否都放进图纸。"
+    },
+    {
+      "prerequisite": "biology.rotated-letter",
+      "unlocks": "math.construct-a-centrally-symmetric-image-by-extending-through-the-center",
+      "strength": "helpful",
+      "reason": "半转检验显微镜倒像时，标记点、视野中心与像点共线，前后两段等长。这个作图条件能排除只翻转上下的画法。"
+    },
+    {
+      "prerequisite": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+      "unlocks": "math.construct-a-circumscribed-regular-polygon-from-tangents-at-equal-arc-points",
+      "strength": "helpful",
+      "reason": "用挡板卡住硬币时，接触处是切点，邻板延长线的交点才是外框顶点。沿圆周等分放板，可使相对两板间距等于直径。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-zoom",
+      "unlocks": "math.construct-a-polygon-dilation-by-scaling-each-vertex-from-one-fixed-center",
+      "strength": "helpful",
+      "reason": "地图以固定点放大，各地标要从同一中心沿原射线移动。对比缩放前后的图距，可以说明哪些距离改变、哪些不变。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.construct-a-triangles-incircle-with-two-angle-bisectors-and-a-perpendicular-radius",
+      "strength": "helpful",
+      "reason": "给三角形地块布置与三条边都相切的圆形花坛，要先作角平分线定位圆心，再量垂距并按比例尺求实地半径。"
+    },
+    {
+      "prerequisite": "biology.microscope-field",
+      "unlocks": "math.construct-an-inscribed-square-and-justify-the-minimum-disk-radius-from-its-diagonal",
+      "strength": "helpful",
+      "reason": "把目标移到显微视野中央后，能否在高倍下完整看见正方形区域取决于对角线。它决定了能覆盖四个顶点的最小圆形视野。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.construct-both-tangents-from-an-external-point-by-using-a-diameter-circle",
+      "strength": "helpful",
+      "reason": "点光源照向圆形挡板的平面模型时，两条擦边光线界定阴影范围。用直径圆找切点能准确画出这两条边界。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-perpendicular-arm",
+      "unlocks": "math.construct-orthographic-projection-by-perpendicular-feet",
+      "strength": "helpful",
+      "reason": "把支点正投影到力的作用线上，支点与投影点之间才是力臂。即使垂足不落在所画的力箭头上也要保留。"
+    },
+    {
+      "prerequisite": "geography.gded8-upper-tour",
+      "unlocks": "math.construct-the-best-sight-point-on-a-line-crossing-a-goal-extension-by-a-length-product",
+      "strength": "helpful",
+      "reason": "旅游手绘图若要标出直道上看两座塔的最佳站位，可用过双塔且与直道相切的参考圆定位，再按图尺标出步行距离。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.construct-the-circumcircle-from-intersections-of-two-bisectors",
+      "strength": "helpful",
+      "reason": "从三个不共线的测站确定等距观测点，可先用两条中垂线作外接圆，再用第三个站点核对实地距离。"
+    },
+    {
+      "prerequisite": "biology.germination-vigor-sample-rate",
+      "unlocks": "math.convert-an-estimated-probability-to-a-future-count-with-an-estimate-label",
+      "strength": "helpful",
+      "reason": "同批种子按统一标准得到的发芽频率可用于估计下一批的发芽数，抽样过程也说明了估计为何不能当作保证。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-daily",
+      "unlocks": "math.convert-clock-hand-time-to-an-oriented-rotation-angle",
+      "strength": "helpful",
+      "reason": "把时针、分针和地球自转都看作匀速转动时，先比较转一周的时间，才能把同一段计时换成不同的转角。"
+    },
+    {
+      "prerequisite": "biology.sex-chromosome-model-independent-events",
+      "unlocks": "math.count-at-least-one-hit-by-listing-the-all-miss-paths",
+      "strength": "helpful",
+      "reason": "独立的遗传组合模型下，每一轮出现某个符号的机会不受前一轮影响。用连续都没出现的路径能算出至少出现一次的概率。"
+    },
+    {
+      "prerequisite": "biology.bnu-seven-lower-folio-22",
+      "unlocks": "math.count-overlapping-qualifiers-once-in-an-event-union",
+      "strength": "helpful",
+      "reason": "饮食调查允许多选时，同时选择两项的同学属于交集。扣除重复人数后，还要用全部有效答卷作分母。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.count-tangents-through-a-fixed-point-inside-on-or-outside-a-circle",
+      "strength": "helpful",
+      "reason": "与圆形遮光物恰好相切的直线可作为阴影边界。先判断光源点相对圆的位置，才能知道可画几条不同的切线。"
+    },
+    {
+      "prerequisite": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+      "unlocks": "math.derive-a-cuboid-surface-equation-from-a-fixed-height-and-base-ratio",
+      "strength": "helpful",
+      "reason": "用质量和密度反推铝箔厚度时，须先按底边比例还原盒子的各面面积。遗漏上盖会让算出的厚度偏大。"
+    },
+    {
+      "prerequisite": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+      "unlocks": "math.derive-a-fixed-product-for-intercepts-of-a-moving-tangent-between-parallel-tangents",
+      "strength": "helpful",
+      "reason": "两块平行挡板夹住圆片，再加一块斜切挡板，可用切线截长乘积复核两平行板的净间距是否等于圆片直径。"
+    },
+    {
+      "prerequisite": "biology.inverted-microscope-slide-motion",
+      "unlocks": "math.derive-a-half-turn-image-in-coordinates-around-a-nonorigin-center",
+      "strength": "helpful",
+      "reason": "显微镜倒像模型用半转把玻片位置对应到视野位置。先用中点确定像点，再按像的偏移方向移动玻片，能把目标调回中心。"
+    },
+    {
+      "prerequisite": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "unlocks": "math.derive-a-regular-hexagon-vertex-height-from-its-circumradius",
+      "strength": "helpful",
+      "reason": "轮缘标记每转六分之一周会依次经过内接正六边形的顶点。用坐标确定停点后，还能分清轮缘弧长和两点直线距离。"
+    },
+    {
+      "prerequisite": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "unlocks": "math.derive-an-inscribed-equilateral-triangle-or-dodecagon-from-six-division-points",
+      "strength": "helpful",
+      "reason": "给转盘轮缘加等距标记时，已有六等分点可以直接支持三等分。要记录更短的转角，需要在原有弧段中间补点。"
+    },
+    {
+      "prerequisite": "geography.read-ground-angle-on-the-local-tangent-before-explaining-a-latitude-pattern",
+      "unlocks": "math.derive-and-check-the-acute-sine-cosine-square-sum-with-pythagoras",
+      "strength": "helpful",
+      "reason": "太阳光线可近似平行，但不同地点的地面方向不同。核对同一地点的太阳高度角时，不能把两地的正弦与余弦拼成一组。"
+    },
+    {
+      "prerequisite": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "unlocks": "math.derive-area-of-a-regular-polygon-from-perimeter-and-apothem",
+      "strength": "helpful",
+      "reason": "正多边形绿地可从中心分成一圈共高三角形。图上的周长与边心距都要按比例尺换成实长，面积才有正确的单位。"
+    },
+    {
+      "prerequisite": "physics.light-reflection-angle",
+      "unlocks": "math.derive-exact-thirty-and-sixty-degree-ratios-by-bisecting-an-equilateral-triangle",
+      "strength": "helpful",
+      "reason": "入射光线与反射光线围出 60° 时，法线把它平分。用等边三角形的高作这条角平分线，可以分清相对镜面和相对法线的两个角。"
+    },
+    {
+      "prerequisite": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+      "unlocks": "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle",
+      "strength": "helpful",
+      "reason": "在直角支架上，支点到斜边作用线的力臂等于斜边高。已知垂足分出的两段，就能同时核算力臂和支架边长。"
+    },
+    {
+      "prerequisite": "geography.distinguish-straight-map-distance-and-a-canal-route",
+      "unlocks": "math.derive-perimeter-scaling-by-summing-only-corresponding-boundary-edges",
+      "strength": "helpful",
+      "reason": "按比例尺量弯曲河道时，可把各段图长分别放大再相加。每段的倍率相同，所以总长度也乘同一倍率，但端点直线距离不能代替沿程距离。"
+    },
+    {
+      "prerequisite": "physics.set-a-plane-mirror-orientation-from-the-incident-and-required-outgoing-rays",
+      "unlocks": "math.derive-the-forty-five-degree-ratios-from-the-diagonal-of-a-square",
+      "strength": "helpful",
+      "reason": "要用平面镜把光线转过直角，可把指向光源的射线和反射射线看作正方形两邻边。过入射点的对角线给出法线方向。"
+    },
+    {
+      "prerequisite": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+      "unlocks": "math.derive-the-inradius-of-a-right-triangle-from-the-tangent-square-at-its-right-vertex",
+      "strength": "helpful",
+      "reason": "圆片与直角三角框三边相切时，从同一顶点引出的两段切线等长。由框边长度反推半径，可以校验平行挡板测得的直径。"
+    },
+    {
+      "prerequisite": "physics.reconcile-a-power-display-and-a-paired-voltage-current-record",
+      "unlocks": "math.derive-the-quadratic-formula-from-an-integer-scaled-square",
+      "strength": "helpful",
+      "reason": "功率表读数与模型中的电压、电流应当同时成立。把工作点方程化成完全平方，能找出所有可能配对并逐个核验。"
+    },
+    {
+      "prerequisite": "biology.crop-density-total",
+      "unlocks": "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle",
+      "strength": "helpful",
+      "reason": "将每株植物所需的空间近似为等圆时，错排改变行距和单位面积内的株数。判断收成是否提高还要看单株产量是否变化。"
+    },
+    {
+      "prerequisite": "biology.north-r358-drawing-scale",
+      "unlocks": "math.derive-two-margin-widths-for-a-centered-similar-inset-from-an-area-ratio",
+      "strength": "helpful",
+      "reason": "等比例缩小生物图时，面积比的平方根才是长度倍率。把缩图居中后，左右留白与上下留白应分别核算，防止图中结构被拉伸。"
+    },
+    {
+      "prerequisite": "geography.choose-the-most-detailed-scale-that-fits-two-paper-dimensions",
+      "unlocks": "math.design-a-golden-proportion-opening-inside-a-frame-with-uniform-margins",
+      "strength": "helpful",
+      "reason": "地图排版既要让内窗接近黄金长宽比，也要为两条实地边选用相同的比例尺。均匀留边会让长宽各减少两倍边宽。"
+    },
+    {
+      "prerequisite": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms",
+      "unlocks": "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit",
+      "strength": "helpful",
+      "reason": "相同时间刻度的声波图上，完整波形平移一次的距离对应一个周期。只看临近的两个高点，可能把同一周期内的两个峰混淆。"
+    },
+    {
+      "prerequisite": "biology.invertebrate-symmetry-body-plan-comparison",
+      "unlocks": "math.determine-axis-and-half-turn-symmetry-of-regular-polygons-from-vertex-parity",
+      "strength": "helpful",
+      "reason": "观察动物的辐射对称时，可用正多边形模型区分“多条对称轴”和“半转后重合”。二者描述的是不同的对称性质。"
+    },
+    {
+      "prerequisite": "physics.build-two-fair-experiments-to-separate-voltage-and-resistance-from-current",
+      "unlocks": "math.determine-when-a-proportional-line-meets-a-reciprocal-curve",
+      "strength": "helpful",
+      "reason": "固定电阻时，电流随电压正比例变化。把这条直线和恒功率要求对应的反比例曲线画在同一坐标系中，交点就是同时满足两项条件的工作点。"
+    },
+    {
+      "prerequisite": "biology.rotated-letter",
+      "unlocks": "math.determine-whether-a-line-is-fixed-or-parallel-under-a-half-turn",
+      "strength": "helpful",
+      "reason": "检验半转方向图时，经过视野中心的参考线会与原线重合，偏离中心的平行线则要移到对面。这可以检查倒像图的位置是否画对。"
+    },
+    {
+      "prerequisite": "physics.ramp-push-distance",
+      "unlocks": "math.determine-whether-given-right-triangle-data-fix-the-shape-and-scale",
+      "strength": "helpful",
+      "reason": "计算斜面推力做功需要真实的沿坡路程。先检验高度与斜边能否确定非退化直角三角形，可排除不可能的路程记录。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-zoom",
+      "unlocks": "math.dilate-coordinates-around-a-nonorigin-center-by-scaling-relative-offsets",
+      "strength": "helpful",
+      "reason": "地图缩放中心不在坐标原点时，要先算地标相对缩放中心的两个位移。按倍率改变位移后再加回中心坐标，才能保持选定位置固定。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-pinhole",
+      "unlocks": "math.distinguish-a-centrally-symmetric-figure-from-a-pair-related-by-a-half-turn",
+      "strength": "helpful",
+      "reason": "针孔两侧等距时，物与像的对应点关于孔心成对。要判断单个图案是否中心对称，还要看它半转后能否与自身重合。"
+    },
+    {
+      "prerequisite": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+      "unlocks": "math.distinguish-a-chord-from-its-line-and-test-when-it-is-a-diameter",
+      "strength": "helpful",
+      "reason": "圆片两侧平行挡板的间距给出直径。尺上两个圆周点之间的读数还要检查连线是否过圆心。"
+    },
+    {
+      "prerequisite": "physics.compare-motion-graph-steepness-only-on-the-same-distance-and-time-scales",
+      "unlocks": "math.distinguish-a-height-versus-time-graph-from-a-spatial-parabolic-path",
+      "strength": "helpful",
+      "reason": "路程图的格数要按各自的时间和路程单位还原，形状一样的抛物线未必表示相同的运动快慢。"
+    },
+    {
+      "prerequisite": "physics.distinguish-rolling-supports-from-separating-the-contact-surfaces",
+      "unlocks": "math.distinguish-constant-axle-height-from-constant-gap-in-a-rolling-model",
+      "strength": "helpful",
+      "reason": "滚子把相对滑动改成滚动。等宽条件约束的是两块支承板的距离，未必能固定滚子上某个标记的高度。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.distinguish-incenter-and-circumcenter-by-equidistance-target-and-construction",
+      "strength": "helpful",
+      "reason": "在地图上选等距站点，要先分清参照物是三个村庄还是三条直路，再用比例尺换算服务半径。"
+    },
+    {
+      "prerequisite": "english.review-an-english-wildlife-note-for-zero-missing-and-comparable-effort",
+      "unlocks": "math.distinguish-known-failures-from-unreadable-trial-records",
+      "strength": "helpful",
+      "reason": "英文观察表中的零记录和缺测对应不同的试验状态。混入缺测会改变频率的分母。"
+    },
+    {
+      "prerequisite": "geography.compare-map-coverage-and-detail-at-equal-paper-width",
+      "unlocks": "math.distinguish-translation-identity-and-finite-center-dilation-from-corresponding-point-lines",
+      "strength": "helpful",
+      "reason": "同幅地图改用较大比例尺会缩小覆盖范围。只把每个地标向同一方向移相等距离，则图距与比例尺都不变。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-daily",
+      "unlocks": "math.divide-a-circle-into-four-eight-or-sixteen-equal-arcs-by-angle-bisection",
+      "strength": "helpful",
+      "reason": "把一周自转近似看作匀速转过 360°，逐次平分地球仪赤道上的圆心角就能校准等时标记。"
+    },
+    {
+      "prerequisite": "biology.suke-r354-four-grid-equal-opportunities",
+      "unlocks": "math.encode-a-random-event-as-a-set-of-basic-outcomes",
+      "strength": "helpful",
+      "reason": "遗传棋盘格的等可能结果按格子区分。同一组合写法可能出现在不同格，事件要收齐所有符合条件的格子。"
+    },
+    {
+      "prerequisite": "geography.contour-slope",
+      "unlocks": "math.encode-equally-spaced-right-triangle-sides-with-a-quadratic-equation",
+      "strength": "helpful",
+      "reason": "坡面剖面上的高差、水平距离和坡长组成直角三角形。用勾股关系还原水平距离，才能在相同高差下比较坡度。"
+    },
+    {
+      "prerequisite": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+      "unlocks": "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count",
+      "strength": "helpful",
+      "reason": "把相同方砖平铺成满格长方形时，行列组合改变外形，实际接触面积却由块数决定。"
+    },
+    {
+      "prerequisite": "physics.convert-a-known-material-mass-into-area-at-a-specified-layer-thickness",
+      "unlocks": "math.enumerate-cylinder-packing-layers-and-keep-the-vertical-factor-distinct",
+      "strength": "helpful",
+      "reason": "封闭包装的六面总面积决定了匀厚材料的用量。枚举各层排法，再由材料质量、密度和厚度检验能否包完。"
+    },
+    {
+      "prerequisite": "biology.germination-vigor-sample-rate",
+      "unlocks": "math.enumerate-one-success-by-positions-in-three-trials",
+      "strength": "helpful",
+      "reason": "对同批种子采用相同观察期和萌发标准，能把每粒记录写成两类结果，再按萌发位置列出互不重复的路径。"
+    },
+    {
+      "prerequisite": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+      "unlocks": "math.establish-tangency-by-proving-the-right-angle-at-a-known-circle-point",
+      "strength": "helpful",
+      "reason": "转轴到力的作用线的垂距才是力臂。若能证作用线是轮缘切线，就能把力臂确定为半径。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.establish-triangle-similarity-from-two-matched-angle-pairs",
+      "strength": "helpful",
+      "reason": "平行光下两根竖杆的影子边界由同方向的直线确定。与水平地面形成的两个直角和两束光的相同倾角提供了两组对应等角。"
+    },
+    {
+      "prerequisite": "geography.global-land-water-area-from-equal-area-samples",
+      "unlocks": "math.estimate-pi-from-uniform-dots-in-an-inscribed-circle",
+      "strength": "helpful",
+      "reason": "用落点比例估面积，要求等面积区域被抽中的机会相同。这既影响海陆面积估算，也影响用内切圆估算圆周率。"
+    },
+    {
+      "prerequisite": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "unlocks": "math.evaluate-both-quadratic-formula-branches-with-signed-coefficients",
+      "strength": "helpful",
+      "reason": "若工作电压随电流变化，指定功率可能对应两个工作点。求根公式的两个分支都要回到电压与电流的乘积检验。"
+    },
+    {
+      "prerequisite": "chinese.confidence-counter",
+      "unlocks": "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle",
+      "strength": "helpful",
+      "reason": "要反驳“满足这组条件的位置唯一”，需找出两个都满足原条件而位置不同的实例，不能只说信息看起来少。"
+    },
+    {
+      "prerequisite": "physics.ohm-test-fixed-resistor",
+      "unlocks": "math.explain-why-both-reciprocal-branches-approach-axes-without-touching",
+      "strength": "helpful",
+      "reason": "固定电压时电流与电阻成反比。反比例曲线逼近坐标轴，不能把某次读数很小解释为电流或电阻恰为零。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-normal",
+      "unlocks": "math.extend-the-inscribed-angle-proof-by-adding-or-subtracting-angles-along-a-diameter",
+      "strength": "helpful",
+      "reason": "光线与镜面的夹角要先换成与法线的夹角。两条射线在法线同侧时取差，分居两侧时才取和。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-change",
+      "unlocks": "math.find-a-common-root-of-two-quadratic-equations-by-eliminating-the-squared-term",
+      "strength": "helpful",
+      "reason": "同一时刻满足两辆变速车各自的路程要求，要解两个条件的公共根。只令两条路程记录相等会遗漏规定的路程值。"
+    },
+    {
+      "prerequisite": "physics.kinetic-potential-tradeoff",
+      "unlocks": "math.find-a-parabola-axis-as-the-midpoint-of-two-distinct-zeros",
+      "strength": "helpful",
+      "reason": "在忽略阻力的竖直上抛模型里，抛物线两个落地高度零点的中点给出最高点时刻，此时重力势能最大。"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-square",
+      "unlocks": "math.find-a-positive-geometric-mean-between-two-segment-lengths",
+      "strength": "helpful",
+      "reason": "电阻和时间相同时电热与电流的平方成正比。让中间一组的电热介于两组之间并保持相同倍率，需要用正的比例中项。"
+    },
+    {
+      "prerequisite": "physics.eight-lower-test-the-rigid-bar-and-fixed-pivot-assumptions",
+      "unlocks": "math.find-nearest-and-farthest-path-lengths-from-a-point-to-a-circle",
+      "strength": "helpful",
+      "reason": "绕固定支点转动的硬棒端点与支点等距，轨迹是圆。端点到固定标志的极值能反查支点和棒长不变的模型是否可信。"
+    },
+    {
+      "prerequisite": "physics.compare-motion-graph-steepness-only-on-the-same-distance-and-time-scales",
+      "unlocks": "math.find-parabola-line-intersections-by-equating-their-output-rules",
+      "strength": "helpful",
+      "reason": "同向运动的路程图相交时，两车累计路程相等。把两图的纵坐标相减可判断何时追上，差的正负说明谁在前。"
+    },
+    {
+      "prerequisite": "physics.sk8u-water-lift",
+      "unlocks": "math.find-segment-orthographic-length-from-height-difference",
+      "strength": "helpful",
+      "reason": "斜管长度、提升高度和地图上的水平距离是同一个直角三角形的三条边，不能把输水距离直接当提升高度。"
+    },
+    {
+      "prerequisite": "physics.sound-reflection-delay",
+      "unlocks": "math.find-the-locus-and-count-of-circle-centers-through-two-given-points",
+      "strength": "helpful",
+      "reason": "两台测距仪到同一目标的回声用时相等，目标就在仪器连线的垂直平分线上。由往返时间求单程距离后，才能确定候选点数。"
+    },
+    {
+      "prerequisite": "physics.size-two-bearing-strips-from-a-pressure-limit-and-check-load-sharing",
+      "unlocks": "math.find-the-peak-of-a-discrete-route-load-by-balancing-the-two-stop-counts",
+      "strength": "helpful",
+      "reason": "每一段车厢载荷取决于此时还在车内的箱数。核算底板最小承压面积前，要取整数站号对应的最大箱数。"
+    },
+    {
+      "prerequisite": "physics.set-a-plane-mirror-orientation-from-the-incident-and-required-outgoing-rays",
+      "unlocks": "math.find-the-symmetry-axis-and-angle-bisectors-of-a-two-tangent-figure",
+      "strength": "helpful",
+      "reason": "从同一点引出的两条圆切线关于该点与圆心的连线对称。把切线当作入射和反射光路，就能由角平分线确定法线。"
+    },
+    {
+      "prerequisite": "geography.gded8-upper-model",
+      "unlocks": "math.find-visible-step-edges-within-an-outer-silhouette",
+      "strength": "helpful",
+      "reason": "阶梯地形模型从上方看只剩平面轮廓，标出高度突变的可见棱，才能区分不同高度的区域。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-sample",
+      "unlocks": "math.fix-a-reproducible-trial-protocol-before-collecting-frequency-data",
+      "strength": "helpful",
+      "reason": "调查总体决定从哪里抽样，事先约定抽取、记录和停止条件可防止调查者在结果恰好符合预期时收手。"
+    },
+    {
+      "prerequisite": "physics.select-a-common-reference-for-gravitational-potential-and-compare-mass-height",
+      "unlocks": "math.identify-a-return-time-separately-from-the-start-time-in-a-height-model",
+      "strength": "helpful",
+      "reason": "同一个物体采用同一零高度时，重力势能恢复到初值意味着高度回到起点。解二次方程要排除出发那一刻。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-gables",
+      "unlocks": "math.identify-right-triangle-side-roles-relative-to-a-selected-acute-angle",
+      "strength": "helpful",
+      "reason": "研究雪地民居的斜屋面时，坡角从水平线量起，确定了这个角才知道屋脊高差、水平跨度和坡面长度各是哪条边。"
+    },
+    {
+      "prerequisite": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "unlocks": "math.identify-the-intercepted-arc-of-an-inscribed-angle-without-its-vertex",
+      "strength": "helpful",
+      "reason": "同一轮缘两点之间有两段弧。先用圆周角的顶点排除其中一段，才能把剩下那段转角换成轮缘路程。"
+    },
+    {
+      "prerequisite": "physics.read-vertical-energy-cycle-at-turning-point",
+      "unlocks": "math.infer-the-symmetry-axis-from-quadratic-coefficients-and-back",
+      "strength": "helpful",
+      "reason": "竖直往返运动的转折时刻给出高度抛物线的对称轴。二次项系数已知时，可据此校准一次项系数。"
+    },
+    {
+      "prerequisite": "physics.sk8u-model-ray",
+      "unlocks": "math.intersection-height-of-crossed-segments",
+      "strength": "helpful",
+      "reason": "两束交叉的窄光可各沿直线追踪。把交点向地面作垂线，两边的相似三角形能独立给出交点高度。"
+    },
+    {
+      "prerequisite": "civics.check-opportunity-and-procedure-for-fairness",
+      "unlocks": "math.judge-a-turn-taking-rule-by-comparing-winning-outcome-shares",
+      "strength": "helpful",
+      "reason": "参与者都能掷骰子并不保证中奖机会相同。把公开规则落实到每一项等可能结果，才能核验机会是否均等。"
+    },
+    {
+      "prerequisite": "physics.trace-a-ray-through-the-optical-center-of-a-thin-lens",
+      "unlocks": "math.locate-a-homothety-center-with-two-pairs-and-verify-the-rest-of-the-correspondence",
+      "strength": "helpful",
+      "reason": "薄透镜的过光心光线可近似看成直线。找出两个物点及各自像点后，可由两条对应连线交点检验光心标记。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-fulcrum-motion",
+      "unlocks": "math.locate-a-rotation-center-from-intersecting-perpendicular-bisectors",
+      "strength": "helpful",
+      "reason": "绕固定支点转动时，杠杆上每个标记到支点的距离不变。两对位置的垂直平分线可联合定位支点。"
+    },
+    {
+      "prerequisite": "physics.read-density-from-mass-versus-volume-slope-and-distinguish-an-empty-container-offset",
+      "unlocks": "math.locate-both-axis-intercepts-of-a-quadratic-graph-with-the-correct-coordinate-zero",
+      "strength": "helpful",
+      "reason": "总质量与液体体积图中的纵截距是空容器质量。横截距若在负体积处，只是数学延长线上的点。"
+    },
+    {
+      "prerequisite": "physics.sk8u-ruler-edge",
+      "unlocks": "math.locate-both-golden-section-candidates-on-a-line-segment",
+      "strength": "helpful",
+      "reason": "在刻度尺上标黄金分割点，要把从线段端点量出的长度换成尺面读数。若没有指定长段靠哪端，还要保留两个位置。"
+    },
+    {
+      "prerequisite": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+      "unlocks": "math.locate-the-center-of-a-circular-paper-disk-with-two-right-angle-placements",
+      "strength": "helpful",
+      "reason": "直角尺靠圆周取得的弦可作直径，挡板间距也可测直径。前者重复摆放时还可用来确定圆心。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-daily",
+      "unlocks": "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector",
+      "strength": "helpful",
+      "reason": "地球仪匀速转动时，赤道上的等弧对应相同的转动时间。分弧得到的点仍在赤道圈上，不能用空间中弦的中点替代。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-scale",
+      "unlocks": "math.match-end-segments-where-one-line-cuts-two-concentric-circles",
+      "strength": "helpful",
+      "reason": "地图上直路穿过同心环带，两次通过环带的图距可由对称关系互相校验，再按比例尺还原实地里程。"
+    },
+    {
+      "prerequisite": "physics.sk8u-mohist-image",
+      "unlocks": "math.match-extended-triangle-sections-by-choosing-the-correct-rays-and-corresponding-bases",
+      "strength": "helpful",
+      "reason": "小孔两边的物和像落在两条平行线上，过孔的直线把对应点连在一起。相似关系中的边在孔的两侧，长度取正。"
+    },
+    {
+      "prerequisite": "geography.infer-missing-contour-levels-from-an-equal-vertical-interval",
+      "unlocks": "math.match-segments-between-the-same-parallel-lines-on-two-transversals",
+      "strength": "helpful",
+      "reason": "同一坡面上若等高线近似平行直线，分段间距在不同直测线上成比例。等高距相同时还能据此比较两段的陡缓。"
+    },
+    {
+      "prerequisite": "physics.straight-light-medium",
+      "unlocks": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle",
+      "strength": "helpful",
+      "reason": "均匀空气中从门框两端到观察点的光路可看成直线，视角就是两条光路的夹角。观察路线与参考圆相切时可检验最大视角。"
+    },
+    {
+      "prerequisite": "physics.mass-per-volume",
+      "unlocks": "math.maximize-cube-count-under-feasible-view-constraints",
+      "strength": "helpful",
+      "reason": "同种实心方块的体积和密度决定每块质量。由行列最高层数求出各格上限，就能估算整个模型的最大质量。"
+    },
+    {
+      "prerequisite": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "unlocks": "math.maximize-rectangle-on-triangle-base",
+      "strength": "helpful",
+      "reason": "在校园图中先用相似关系求三角形地块内可容纳的矩形宽度，再把图上最大面积按长度比例尺的平方换算。"
+    },
+    {
+      "prerequisite": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "unlocks": "math.measure-the-straight-displacement-of-a-point-after-a-quarter-turn",
+      "strength": "helpful",
+      "reason": "轮缘标记转过四分之一圈，实际经过的是圆弧，起止位置之间量到的却是直角三角形的斜边。"
+    },
+    {
+      "prerequisite": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+      "unlocks": "math.minimize-closed-box-area-among-single-layer-aligned-cylinder-factor-pairs",
+      "strength": "helpful",
+      "reason": "单层圆罐箱的底面积固定，行列数影响侧面积。由铝材的质量和密度可换算体积，再检验能否做出指定厚度的箱壁。"
+    },
+    {
+      "prerequisite": "chemistry.beijing9-lower-mass-volume",
+      "unlocks": "math.minimize-equal-peak-cube-stacks-with-shared-witnesses",
+      "strength": "helpful",
+      "reason": "积木投影给出每行和每列的最高堆，兼顾两种高度要求可减少方块数。块数确定后才能按同体积金属的密度比较质量。"
+    },
+    {
+      "prerequisite": "chemistry.compare-photovoltaic-installations-by-matched-output-period-and-area",
+      "unlocks": "math.model-three-sided-enclosures-with-a-wall-and-check-both-layouts",
+      "strength": "helpful",
+      "reason": "相同长度的三面围栏可围出不同面积。比较光伏阵列的发电表现，还要将同一时段的电量折算到单位面积。"
+    },
+    {
+      "prerequisite": "geography.xiang8-upper-journey-stages",
+      "unlocks": "math.name-minor-major-and-semicircular-arcs-with-the-needed-waypoint",
+      "strength": "helpful",
+      "reason": "环湖路线即使起点和终点相同，沿两个方向走也会经过不同地点。用中途站标明所走的弧才能核算行程时间。"
+    },
+    {
+      "prerequisite": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+      "unlocks": "math.normalize-the-leading-coefficient-before-completing-a-square",
+      "strength": "helpful",
+      "reason": "端电压随电流改变时，电功率是两个变量的乘积。把所得二次式先除以首项系数再配方，可以找出同一功率对应的工作点。"
+    },
+    {
+      "prerequisite": "biology.microscope-estimate-size-from-scale-bar",
+      "unlocks": "math.pep9b-old-chord",
+      "strength": "helpful",
+      "reason": "显微照片的标尺给出图上长度与实际长度之比。把圆形轮廓的半径和弦长按同一比例还原，半角正弦保持不变。"
+    },
+    {
+      "prerequisite": "physics.light-ray-occlusion",
+      "unlocks": "math.pep9b-old-cube",
+      "strength": "helpful",
+      "reason": "平行光垂直照到屏上时，挡光物的影子是正投影。绕竖直轴转动方块会改变投影宽度，高度仍等于棱长。"
+    },
+    {
+      "prerequisite": "physics.ohm-test-fixed-resistor",
+      "unlocks": "math.pep9b-old-slider",
+      "strength": "helpful",
+      "reason": "以电阻为横坐标、电流为纵坐标时，电压就是反比例式中的参数。固定电阻才能单独观察电压变化引起的纵向移动。"
+    },
+    {
+      "prerequisite": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+      "unlocks": "math.preserve-wire-length-while-reshaping-a-square-into-a-sector",
+      "strength": "helpful",
+      "reason": "同温下均匀导线改弯时，长度和横截面积并不因围成的面积改变。用周长守恒可同时检查扇形尺寸和电阻比较的条件。"
+    },
+    {
+      "prerequisite": "physics.distinguish-electric-work-from-resistive-heating-in-a-motor",
+      "unlocks": "math.preserve-zero-factor-roots-when-a-variable-expression-is-cancelled",
+      "strength": "helpful",
+      "reason": "电动机输入电能与线圈电热都含电流因子。检验二者何时相等，须保留电流为零时两项同时为零的情形。"
+    },
+    {
+      "prerequisite": "physics.distinguish-a-rotating-component-from-a-fixed-frame-of-reference",
+      "unlocks": "math.prove-a-regular-polygon-remains-regular-when-its-side-midpoints-are-joined",
+      "strength": "helpful",
+      "reason": "在电动机转子模型上给相邻棱边的中点涂标记，可用绕轴转动后的对应位置验证标记等距、等角，并借外壳辨认哪些部分在转。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-daily",
+      "unlocks": "math.prove-an-inscribed-polygon-regular-when-its-successive-arcs-are-equal",
+      "strength": "helpful",
+      "reason": "地球仪按等时间隔匀速转动时，赤道经过固定指针的点分出等弧。依次连接这些点可由等弦和等角检验刻度。"
+    },
+    {
+      "prerequisite": "chemistry.compare-scrap-metal-collection-value-using-accepted-mass-and-unit-price",
+      "unlocks": "math.prove-that-a-line-through-a-half-turn-center-bisects-area",
+      "strength": "helpful",
+      "reason": "匀厚同材质金属片的质量与面积成正比。过对称中心切开后两片等重，但回收金额还要看实际接收的质量。"
+    },
+    {
+      "prerequisite": "geography.construct-a-contour-by-matching-elevations-and-keeping-the-interval",
+      "unlocks": "math.prove-that-a-triangle-cross-section-is-parallel-from-matching-internal-side-ratios",
+      "strength": "helpful",
+      "reason": "在均匀斜坡的三角形测区内，沿两边按高差比例内插同高点。两段占各自全边的比例相等，就能检验等高线是否与底边平行。"
+    },
+    {
+      "prerequisite": "geography.contour-slope",
+      "unlocks": "math.prove-that-acute-angle-side-quotients-stay-fixed-across-similar-right-triangles",
+      "strength": "helpful",
+      "reason": "等高线图上用同一高差对应的水平距离比较陡缓，相当于比较坡角的正切。同一坡角对应的剖面三角形即使大小不同也相似。"
+    },
+    {
+      "prerequisite": "geography.distinguish-straight-map-distance-and-a-canal-route",
+      "unlocks": "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case",
+      "strength": "helpful",
+      "reason": "比例尺换算出的两点直线距离和沿河航程不是同一类长度。若两码头在同一圆周上，直线距离有直径上限，曲折航程却可以更长。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-pinhole",
+      "unlocks": "math.prove-the-half-turn-midpoint-characterization-for-a-pair-of-points",
+      "strength": "helpful",
+      "reason": "针孔两侧的物点和像点在同一条光线上。两面平行且到孔等距时，孔正是两点中点，可用半转关系复核像的位置。"
+    },
+    {
+      "prerequisite": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "unlocks": "math.prove-the-on-a-side-case-of-the-inscribed-angle-theorem",
+      "strength": "helpful",
+      "reason": "轮缘圆周角可用来反推轴心的转角，再把转角换成轮缘标记通过的弧长。直径将两种角的关系转化为等腰三角形的外角关系。"
+    },
+    {
+      "prerequisite": "physics.lever-perpendicular-arm",
+      "unlocks": "math.prove-the-radius-to-the-tangent-point-perpendicular-by-uniqueness-of-contact",
+      "strength": "helpful",
+      "reason": "轮缘受切向拉力时，力臂应从轴心量到拉力作用线。证明垂足与切点重合才能直接用半径算力矩。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-tinycore",
+      "unlocks": "math.prove-third-side-equality-in-sss-similarity",
+      "strength": "helpful",
+      "reason": "显微结构放大模型需要各边采用同一倍率。先依据两组边的倍率算出辅助三角形的第三边，能查出模型是否失真。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-fulcrum-motion",
+      "unlocks": "math.prove-three-collinear-points-cannot-lie-on-one-circle",
+      "strength": "helpful",
+      "reason": "硬杆绕固定支点转动时，同一标记的不同位置都在一个圆上。三次位置能否确定支点，要先排除三个点共线的情形。"
+    },
+    {
+      "prerequisite": "math.quadratic-discriminant-count",
+      "unlocks": "chemistry.compare-saturated-mass-fractions-at-a-solubility-intersection-and-check-sample-status",
+      "strength": "helpful",
+      "reason": "两种物质溶解度曲线的交点给出饱和上限相同的温度。将两式相减后，判别式可检验这样的温度有几个。"
+    },
+    {
+      "prerequisite": "physics.pressure-contact",
+      "unlocks": "math.quadratic-zero-product",
+      "strength": "helpful",
+      "reason": "给定压力和压强可先反求实际受力面积，再用底面尺寸列方程。零乘积所得的根还要符合长度为正的条件。"
+    },
+    {
+      "prerequisite": "biology.separate-moss-occupied-plot-frequency-from-moss-surface-cover",
+      "unlocks": "math.read-a-frequency-table-by-lot-when-the-random-draw-selects-one-lot",
+      "strength": "helpful",
+      "reason": "等可能选一个样方看有没有苔藓，统计的是出现过的样方数。等可能选一小格看是否覆盖，统计的是覆盖的格数。"
+    },
+    {
+      "prerequisite": "geography.choose-the-most-detailed-scale-that-fits-two-paper-dimensions",
+      "unlocks": "math.read-ordered-vertex-and-side-correspondences-from-a-similarity-statement",
+      "strength": "helpful",
+      "reason": "按比例绘制地图时，图形可能旋转。相似式的顶点顺序决定哪一条实地边对应图上的长边，直接影响能否装进图框。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-mechanical",
+      "unlocks": "math.read-quadratic-coefficient-signs-from-the-axis-and-vertical-intercept",
+      "strength": "helpful",
+      "reason": "把运动轨迹画成高度随水平位置变化的曲线，开口、起点和最高点的位置分别约束三个系数。"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-square",
+      "unlocks": "math.read-signed-quadratic-coefficients-including-zero-terms",
+      "strength": "helpful",
+      "reason": "固定电阻和通电时间，发热量与电流的平方成正比。把给定热量移到左边，能看出一次项缺失。"
+    },
+    {
+      "prerequisite": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+      "unlocks": "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area",
+      "strength": "helpful",
+      "reason": "把电阻和带方向的电流分别记在横纵轴，投影矩形的面积给出电压的大小，电流方向还决定电压的符号。"
+    },
+    {
+      "prerequisite": "geography.contour-slope",
+      "unlocks": "math.read-the-cosine-of-an-acute-angle-as-adjacent-leg-over-hypotenuse",
+      "strength": "helpful",
+      "reason": "等高线之间的图上间距对应水平距离。用坡角的余弦求水平距离，才能在同一比例尺下比较坡度。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-slope-efficiency",
+      "unlocks": "math.read-the-sine-of-an-acute-angle-as-opposite-leg-over-hypotenuse",
+      "strength": "helpful",
+      "reason": "沿斜面匀速提升时，坡角的正弦就是升高量与斜面长的比，决定有用功与总功之比中的几何部分。"
+    },
+    {
+      "prerequisite": "biology.sex-chromosome-model-independent-events",
+      "unlocks": "math.reason-about-the-next-independent-trial-after-a-run",
+      "strength": "helpful",
+      "reason": "独立的遗传卡片模拟中，每轮都恢复原来的抽取条件。先前的连续结果不会使下一轮自动补偿。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-pinhole",
+      "unlocks": "math.recognize-a-homothety-by-a-common-center-and-one-signed-multiplier",
+      "strength": "helpful",
+      "reason": "小孔两侧的物点与像点位于经过孔心的反向射线上，平行物面与屏面间的距离比决定放大倍数。"
+    },
+    {
+      "prerequisite": "physics.reconcile-a-power-display-and-a-paired-voltage-current-record",
+      "unlocks": "math.recognize-a-quadratic-equation-after-collecting-terms",
+      "strength": "helpful",
+      "reason": "同一时刻的电压与电流相乘才能核对功率。两个记录相等时，乘积展开后的平方项可能抵消。"
+    },
+    {
+      "prerequisite": "physics.suke9-lower-pair-ui",
+      "unlocks": "math.recognize-a-quadratic-function-after-simplifying-the-output-rule",
+      "strength": "helpful",
+      "reason": "电功率由同一状态下的电压和电流相乘得到。电压随电流变化的方式决定功率式是否含非零二次项。"
+    },
+    {
+      "prerequisite": "physics.sk8u-shadow-model",
+      "unlocks": "math.recognize-a-right-prism-by-the-direction-of-its-bases",
+      "strength": "helpful",
+      "reason": "平行光沿直棱柱的侧棱照射时，两个底面的投影重合，侧面只留下边线，影子的轮廓就是底面的外形。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-seam",
+      "unlocks": "math.recognize-sphere-views-by-equal-diameter-circles",
+      "strength": "helpful",
+      "reason": "球形地球仪从不同方向正投影都应有同样大的圆形外轮廓，赤道和极点还可以用来核对观察方向。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-return",
+      "unlocks": "math.recognize-the-circle-as-an-exact-distance-locus",
+      "strength": "helpful",
+      "reason": "同一平面内，回声的往返时间先确定反射点到声源的距离，等距离的全部候选点组成圆周。"
+    },
+    {
+      "prerequisite": "biology.suke-r354-combine-class-counts-not-rates",
+      "unlocks": "math.recover-a-batch-success-count-from-cumulative-trial-records",
+      "strength": "helpful",
+      "reason": "多组合并模拟记录时，累计成功数和累计总次数各自相加。恢复新增一组的频率时也要分别作差。"
+    },
+    {
+      "prerequisite": "biology.bnu-seven-lower-folio-35",
+      "unlocks": "math.recover-a-circular-arcs-radius-from-three-grid-points",
+      "strength": "helpful",
+      "reason": "同倍率的细胞图上，残缺的近圆轮廓可由三个不共线的点补全。把直径按同一标尺换算后才能比较大小。"
+    },
+    {
+      "prerequisite": "geography.map-scale",
+      "unlocks": "math.recover-a-complete-partition-on-a-second-transversal-from-total-length-and-ratio",
+      "strength": "helpful",
+      "reason": "地图上平行界线截出的各段长度成比例，可以先按比例分配另一条直路的图长，再用比例尺求分段里程。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-football",
+      "unlocks": "math.recover-a-scaled-quadratic-rule-from-two-zeros-and-one-nonzero-value",
+      "strength": "helpful",
+      "reason": "足球离脚后仍会前进，脚的推力已结束。用离地和落地的位置作零点，另一次高度记录可以确定飞行轨迹的弯曲程度。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-control-review",
+      "unlocks": "math.recover-a-signed-reciprocal-coefficient-from-one-valid-point",
+      "strength": "helpful",
+      "reason": "控制电压不变而改变电阻时，电流和电阻的乘积应保持不变。用一组可靠读数可以检查其他记录的控制条件。"
+    },
+    {
+      "prerequisite": "geography.xiang8-upper-raised-bed",
+      "unlocks": "math.recover-an-arch-span-at-a-level-with-a-centered-coordinate-system",
+      "strength": "helpful",
+      "reason": "桥拱与水平水面的交点给出河道横剖面的通水宽度。把河床、水面和堤外地面放到同一高度基准，才能确定该用哪条水平线。"
+    },
+    {
+      "prerequisite": "biology.representation-gamete-random-union-fair",
+      "unlocks": "math.recover-an-unknown-stock-count-from-target-chance",
+      "strength": "helpful",
+      "reason": "模拟两袋独立抽卡时，一个组合的机会由两袋相应卡片的比例相乘得到，据此可以反推第二袋应配多少张目标卡。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-change",
+      "unlocks": "math.recover-the-linear-coefficient-from-one-root-and-the-product",
+      "strength": "helpful",
+      "reason": "从等时位置记录中选出一个非零时刻代入位移方程，可以还原一次项，再比较相邻时段的路程是否相同。"
+    },
+    {
+      "prerequisite": "physics.locate-vertical-with-a-plumb-line-on-an-incline",
+      "unlocks": "math.reject-impossible-trigonometric-values-from-acute-angle-side-length-bounds",
+      "strength": "helpful",
+      "reason": "静止悬线标出竖直方向。斜杆在竖直方向上的投影对应夹角的邻边，不可能长于斜杆本身。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-fulcrum-motion",
+      "unlocks": "math.reject-inconsistent-rotation-correspondences-even-when-radii-match",
+      "strength": "helpful",
+      "reason": "固定支点相当于硬棒转动的中心。若支点不动，棒上每个标记到它的距离都应保持不变。"
+    },
+    {
+      "prerequisite": "physics.light-reflection-angle",
+      "unlocks": "math.relate-the-angle-between-two-tangents-to-the-central-angle-at-their-contact-points",
+      "strength": "helpful",
+      "reason": "圆形底座上的两块切向平面镜以切点半径为法线。用圆心角求镜面夹角后，还要把光线与镜面的角换成与法线的角。"
+    },
+    {
+      "prerequisite": "biology.count-unique-algal-records-by-sample-id-across-image-views",
+      "unlocks": "math.remove-repeat-identities-from-a-without-replacement-outcome-grid",
+      "strength": "helpful",
+      "reason": "同一个藻类样本可有多张照片。不放回抽取两个样本时，排除的是重复样本编号，不能把不同视图当成不同实体。"
+    },
+    {
+      "prerequisite": "physics.pinhole-map-ray-endpoints-to-the-limited-receiving-screen",
+      "unlocks": "math.restrict-line-circle-intersections-to-the-domain-of-a-segment-or-ray",
+      "strength": "helpful",
+      "reason": "小孔后的光沿射线传播。支撑直线上的交点还要满足传播方向，并落在接收屏的有效范围内。"
+    },
+    {
+      "prerequisite": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+      "unlocks": "math.scale-corresponding-triangle-medians-altitudes-and-angle-bisectors-as-linear-distances",
+      "strength": "helpful",
+      "reason": "按统一比例尺绘制的三角地块保留对应边的垂直关系。量两条高时，地图与实地要从同一个顶点向对应边作垂线。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-distant",
+      "unlocks": "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate",
+      "strength": "helpful",
+      "reason": "观察远处风标要先看清它在视野内张开的角。站位受限时，可以先选视角较大的位置，再选适合远距离观察的仪器。"
+    },
+    {
+      "prerequisite": "physics.compare-shutter-durations-with-aperture-fixed-to-interpret-motion-blur",
+      "unlocks": "math.select-the-two-trajectory-branches-to-recover-horizontal-separation",
+      "strength": "helpful",
+      "reason": "长曝光照片记录的是物体在快门开启期间经过的位置。把起止点放在抛物线的正确两侧，才能量出拖影的水平跨度。"
+    },
+    {
+      "prerequisite": "physics.lever-perpendicular-arm",
+      "unlocks": "math.separate-center-angle-circumradius-and-apothem-in-a-regular-polygon",
+      "strength": "helpful",
+      "reason": "转轴设在正多边形中心时，沿边施力的力臂是中心到该边的垂距。中心到顶点的连线只有在垂直于力的作用线时才能作力臂。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-potential-reference",
+      "unlocks": "math.sh54-9a-constant-offset",
+      "strength": "helpful",
+      "reason": "物重不变时，改变零势能参考面只给各点的势能加上同一常量。比较相同位置的纵差可以检验这一解释。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-kinetic-evidence",
+      "unlocks": "math.sh54-9a-square-ratio",
+      "strength": "helpful",
+      "reason": "同一滑板和乘员的总质量不变时，动能随速度的平方变化。逐行比较动能与速度平方的比值能查出异常数据。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-wire",
+      "unlocks": "math.sh54-9a-variable-degree",
+      "strength": "helpful",
+      "reason": "圆柱形金属丝的体积等于横截面积乘长度。固定长度看半径与固定半径看长度，会得到不同次数的函数。"
+    },
+    {
+      "prerequisite": "biology.jishao-r357-finite-trials",
+      "unlocks": "math.simulate-a-specified-chance-with-equal-labeled-random-digits",
+      "strength": "helpful",
+      "reason": "用号码模拟性状出现的机会时，每个号码等可能才可以用有利号码数除以总号码数。实际出现次数还会波动。"
+    },
+    {
+      "prerequisite": "physics.ohm-test-fixed-resistor",
+      "unlocks": "math.solve-a-reciprocal-output-threshold-separately-on-each-input-side",
+      "strength": "helpful",
+      "reason": "电压固定时电流随电阻增大而减小。解电流限制条件时要先限定正电阻，再按上下限是否允许相等保留端点。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-gables",
+      "unlocks": "math.solve-a-right-triangle-from-the-hypotenuse-and-one-leg-while-preserving-angle-role",
+      "strength": "helpful",
+      "reason": "雪地民居屋面的倾斜程度可从剖面中的水平宽度与斜面长度求出。先认清半个屋顶的直角三角形，能避免把坡角认成顶角。"
+    },
+    {
+      "prerequisite": "geography.read-terrace-bench-and-riser-against-the-original-slope",
+      "unlocks": "math.solve-a-right-triangle-from-two-legs-with-tangent-and-pythagoras",
+      "strength": "helpful",
+      "reason": "梯田剖面中，原坡两端的高差与水平距离决定原坡角。整平后的田面和陡直田埂要与这条原坡线分开读。"
+    },
+    {
+      "prerequisite": "physics.identify-the-density-maximum-in-water-cooling-data",
+      "unlocks": "math.solve-a-shifted-square-equation-by-taking-both-real-square-roots",
+      "strength": "helpful",
+      "reason": "同一份水质量不变，体积最小时密度最大。用最低点附近的平方模型，可以判断一个体积读数对应几种温度。"
+    },
+    {
+      "prerequisite": "physics.distinguish-sensor-range-change-from-path-length-after-a-turn",
+      "unlocks": "math.solve-an-equality-of-two-squares-by-keeping-both-sign-relations",
+      "strength": "helpful",
+      "reason": "传感器读到的是距离。直线上两个位置到同一传感器等距，可能在传感器同侧重合，也可能分居两侧。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-normal",
+      "unlocks": "math.solve-both-leg-lengths-from-an-acute-angle-and-the-hypotenuse",
+      "strength": "helpful",
+      "reason": "入射角以法线为准。把一段光路沿法线和镜面分别分解时，邻边和对边取决于所用的参照线。"
+    },
+    {
+      "prerequisite": "geography.read-ground-angle-on-the-local-tangent-before-explaining-a-latitude-pattern",
+      "unlocks": "math.solve-for-the-hypotenuse-or-other-leg-when-one-leg-and-an-angle-are-known",
+      "strength": "helpful",
+      "reason": "同一束近似平行的太阳光在不同地方与当地水平面夹角不同。竖杆高度是对边，影长是邻边，可由正切反求影长。"
+    },
+    {
+      "prerequisite": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+      "unlocks": "math.solve-regular-polygon-side-length-or-apothem-from-a-half-center-triangle",
+      "strength": "helpful",
+      "reason": "正多边形轮盘转动时，顶点走过的圆周半径可由半边长和边心距求出。边中点和顶点虽同转一周，路程却不同。"
+    },
+    {
+      "prerequisite": "geography.xiang8-upper-journey-stages",
+      "unlocks": "math.solve-triangle-side-contact-segments-using-its-three-equal-tangent-pairs",
+      "strength": "helpful",
+      "reason": "三角形游线内的圆形花园与三条直路相切。从一个路口到相邻两个切点的路程相同，可以还原分段行走时间。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-height",
+      "unlocks": "math.solve-two-opposite-side-elevation-readings-by-splitting-a-known-baseline",
+      "strength": "helpful",
+      "reason": "两站在峰顶正下方的两侧时，站距等于两段水平距离之和。仰角算出的是相对站点的高度，换成海拔还要加站点海拔。"
+    },
+    {
+      "prerequisite": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+      "unlocks": "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal",
+      "strength": "helpful",
+      "reason": "校园图上以原点成对对称的地块，可以沿坐标轴上的对角线分成两个等面积三角形。换算绿地面积时要把图上长度倍率平方。"
+    },
+    {
+      "prerequisite": "physics.convert-signed-optical-power-and-focal-length-in-metres",
+      "unlocks": "math.state-and-justify-reciprocal-monotonicity-on-one-branch-at-a-time",
+      "strength": "helpful",
+      "reason": "焦度等于以米为单位的带符号焦距的倒数。正负焦距对应两类透镜，比较倒数的增减时要分支。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-daily",
+      "unlocks": "math.step-off-a-circles-radius-as-six-equal-hexagon-chords-with-a-compass",
+      "strength": "helpful",
+      "reason": "用圆盘演示地球匀速自转时，把一昼夜等分成六段可用半径作弦。相邻刻度的 60° 由等边三角形保证。"
+    },
+    {
+      "prerequisite": "physics.suke8-lower-distance",
+      "unlocks": "math.stop-a-quadratic-distance-model-when-the-moving-object-comes-to-rest",
+      "strength": "helpful",
+      "reason": "刹车阶段的路程公式只在车辆停下前适用。算总停车距离还要把反应阶段走过的路程另加一次。"
+    },
+    {
+      "prerequisite": "geography.river-flow-product",
+      "unlocks": "math.test-candidate-quadratic-roots-and-use-a-known-root-as-a-constraint",
+      "strength": "helpful",
+      "reason": "用平均流速乘过水面积得到流量。如果宽度和深度都随水位变化，实测流量可以约束断面模型中的参数。"
+    },
+    {
+      "prerequisite": "geography.gded7-upper-slice",
+      "unlocks": "math.test-cube-view-feasibility-with-peak-witnesses",
+      "strength": "helpful",
+      "reason": "堆叠等高线地形模型时，每格层数对应地面高度。某格要形成峰顶，就不能超过与它交叉的另一方向所记录的最高层数。"
+    },
+    {
+      "prerequisite": "biology.germination-vigor-sample-rate",
+      "unlocks": "math.test-for-consistent-randomizer-bias-by-comparing-independent-batches",
+      "strength": "helpful",
+      "reason": "比较种子发芽率要统一判据、观察天数和抽样方法。多批方向一致的差异比单批高低更值得复核。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-echo",
+      "unlocks": "math.test-four-concyclic-vertices-in-a-convex-quadrilateral-with-the-opposite-angle-converse",
+      "strength": "helpful",
+      "reason": "从同一声源到墙面上各反射点的回声时间相同，意味着这些点到声源等距。用对角互补检验四点共圆，可以筛查与等时记录冲突的平面布局。"
+    },
+    {
+      "prerequisite": "physics.sk8u-shadow-question",
+      "unlocks": "math.test-right-triangle-similarity-from-the-hypotenuse-and-one-leg",
+      "strength": "helpful",
+      "reason": "路灯、地面和影端连成直角三角形。比较两次照明记录时，斜边与对应竖直边的比可检验照射倾角是否相同。"
+    },
+    {
+      "prerequisite": "geography.replace-photo-detail-with-map-symbols-without-changing-relative-position",
+      "unlocks": "math.test-sas-triangle-similarity-only-with-the-included-angle-between-scaled-sides",
+      "strength": "helpful",
+      "reason": "把校园道路画成平面图时，从同一路口量取的两条路段和它们的夹角可确定第三个地点的相对位置关系。"
+    },
+    {
+      "prerequisite": "geography.compare-map-coverage-and-detail-at-equal-paper-width",
+      "unlocks": "math.test-sss-triangle-similarity-by-one-scale-on-all-three-legal-sides",
+      "strength": "helpful",
+      "reason": "同一区域按统一倍率缩印，三处地标之间每一条对应距离都应同倍变化。只看一对地标可能漏掉局部变形。"
+    },
+    {
+      "prerequisite": "geography.solar-term-sequence-solar-year-and-clock-date",
+      "unlocks": "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points",
+      "strength": "helpful",
+      "reason": "节气按太阳周年位置循环排列。固定跨过若干个位置取样，回到起点不一定代表已记录全部节气。"
+    },
+    {
+      "prerequisite": "physics.compare-motion-graph-steepness-only-on-the-same-distance-and-time-scales",
+      "unlocks": "math.track-a-horizontal-translation-of-a-parabola-through-its-input",
+      "strength": "helpful",
+      "reason": "同一运动晚启动几秒，路程图的每个对应点会整体右移。用相同刻度比较启动后同一时段的路程增量，可排除速度改变。"
+    },
+    {
+      "prerequisite": "geography.map-orientation-arrow",
+      "unlocks": "math.track-an-oriented-solid-through-a-quarter-turn",
+      "strength": "helpful",
+      "reason": "地图转四分之一圈后，同一地点在纸面上的左右位置会变，指向标也同步旋转，实际方位保持不变。"
+    },
+    {
+      "prerequisite": "biology.bnu-seven-lower-folio-123",
+      "unlocks": "math.track-congruence-and-cyclic-vertex-order-under-a-rotation",
+      "strength": "helpful",
+      "reason": "在关节活动的简化模型中，把关节点作为旋转中心，前臂上的标记保持到关节的距离，活动角要用同一标记的前后位置来量。"
+    },
+    {
+      "prerequisite": "geography.earth-rotation-longitude-local-solar-noon",
+      "unlocks": "math.transfer-equality-among-minor-arcs-chords-and-central-angles-in-equal-circles",
+      "strength": "helpful",
+      "reason": "在赤道圆上，相等的弦对应相等的劣弧和圆心角。这样可以把相邻观测点之间的等弦记录换成地方太阳时差。"
+    },
+    {
+      "prerequisite": "biology.rotated-letter",
+      "unlocks": "math.transform-a-linear-graph-by-substituting-the-coordinate-half-turn-rule",
+      "strength": "helpful",
+      "reason": "显微镜方向示意图可按半周转动复核。线段两端的横纵坐标同时变号，既能还原方向，也能核对所占区间。"
+    },
+    {
+      "prerequisite": "biology.show-biosphere-height-and-water-depth-with-one-sea-level-zero",
+      "unlocks": "math.translate-a-parabola-vertically-by-adding-to-its-output",
+      "strength": "helpful",
+      "reason": "改变水位后，记录生物相对水面的高度要把原来各点统一减去水位升量。曲线整体竖直平移，点之间的高度差不变。"
+    },
+    {
+      "prerequisite": "physics.infer-one-small-length-from-several-identical-parts-without-counting-gaps",
+      "unlocks": "math.translate-an-increasing-row-stack-into-a-triangular-total-model",
+      "strength": "helpful",
+      "reason": "重复测量薄片厚度时，要先数清每次叠了几片。各批依次多一片，可用首尾配对还原总片数，再用整体厚度估计单片厚度。"
+    },
+    {
+      "prerequisite": "physics.jiaoke8-upper-bend",
+      "unlocks": "math.translate-sines-cosines-and-tangents-between-the-complementary-angles-of-one-right-triangle",
+      "strength": "helpful",
+      "reason": "折射光路中的角度要以法线为准。光线与界面的夹角和它与法线的夹角互余，换参照线时正弦与余弦也要交换。"
+    },
+    {
+      "prerequisite": "physics.set-a-plane-mirror-orientation-from-the-incident-and-required-outgoing-rays",
+      "unlocks": "math.use-an-exterior-angle-to-find-the-sum-of-intercepted-arcs-at-crossing-chords",
+      "strength": "helpful",
+      "reason": "把入射线和反射线延长为同一圆的两条弦，可以先由弧度数求光路夹角，再用等角关系确定法线。"
+    },
+    {
+      "prerequisite": "physics.sk8u-apple-trace",
+      "unlocks": "math.use-equal-step-second-differences-to-test-and-recover-quadratic-curvature",
+      "strength": "helpful",
+      "reason": "等时间隔拍摄的落体位置能给出每段路程。若路程增量的差也固定，可用二阶差分检验记录是否符合给定的二次模型。"
+    },
+    {
+      "prerequisite": "biology.jishao-r357-card-possibilities",
+      "unlocks": "math.use-repeated-simulation-runs-to-check-an-enumerated-probability",
+      "strength": "helpful",
+      "reason": "四格遗传模型里，同一表现可能由多个格子产生。模拟应保留四个等可能位置，逐格核对后再比较实测频率。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-balance-table",
+      "unlocks": "math.use-root-sum-and-product-to-infer-signs-or-symmetric-values",
+      "strength": "helpful",
+      "reason": "杠杆平衡要求力与对应力臂的乘积相等。两臂上可调的量若构成二次方程，可从根的和与积检查两个方案的共同特征。"
+    },
+    {
+      "prerequisite": "physics.predict-output-motion-from-a-rotated-plane-mirror-with-a-fixed-incident-ray",
+      "unlocks": "math.use-rotated-triangle-correspondence-to-derive-a-new-angle-or-length",
+      "strength": "helpful",
+      "reason": "平面镜转动时法线随镜面转过同样的角。入射光方向固定，旋转后的法线与反射光之间还要保持等角关系。"
+    },
+    {
+      "prerequisite": "physics.distinguish-echo-frequency-change-from-two-way-sound-travel-times",
+      "unlocks": "math.use-the-line-of-centers-as-the-perpendicular-bisector-of-a-common-chord",
+      "strength": "helpful",
+      "reason": "两站分别用信号往返时间确定到目标的距离，每站的候选位置构成一个圆。双圆交点的对称性解释了为何还需方位信息。"
+    },
+    {
+      "prerequisite": "geography.trace-settlement-expansion-by-comparing-the-built-edge-and-land-use-in-successive-maps",
+      "unlocks": "math.use-the-outer-to-inner-similarity-scale-to-compute-a-remainder-region",
+      "strength": "helpful",
+      "reason": "比较同一聚落前后两张地图时，若建成区沿相似三角形向外扩展，新增用地应按新旧面积差计算，不能把边长差直接平方。"
+    },
+    {
+      "prerequisite": "physics.check-whether-a-fiber-bundle-preserves-the-order-of-image-points",
+      "unlocks": "math.validate-a-rotation-by-equal-radii-and-one-signed-angle",
+      "strength": "helpful",
+      "reason": "成束传送图像时要核对各标记的相对位置。若输出只是接收端整体转动，每个标记到中心等距且转动方向、角度一致。"
+    },
+    {
+      "prerequisite": "geography.match-a-geography-tool-to-the-question",
+      "unlocks": "math.validate-an-assembled-paper-model-against-all-target-views",
+      "strength": "helpful",
+      "reason": "地形实体模型同时表达地面范围和起伏。校核等高线纸模时，俯视轮廓和两个侧面的高度分布分别提供不同证据。"
+    },
+    {
+      "prerequisite": "physics.sk8u-mohist-image",
+      "unlocks": "math.verify-a-shared-half-turn-center-from-all-paired-midpoints",
+      "strength": "helpful",
+      "reason": "物面和像屏到小孔等距且相互平行时，物点和倒像点在统一坐标中应关于孔心成中心对称。各组对应点的中点应重合。"
+    },
+    {
+      "prerequisite": "physics.suke9-upper-climb-height",
+      "unlocks": "math.verify-that-tangent-equals-sine-divided-by-cosine-for-the-same-acute-angle",
+      "strength": "helpful",
+      "reason": "估算上楼功率要取楼梯的竖直高度。把正弦和余弦相除可消去斜长，直接用水平距离推算升高量。"
+    },
+    {
+      "prerequisite": "physics.size-a-storage-energy-window-separately-from-output-power",
+      "unlocks": "math.write-an-auditable-optimization-result-with-a-defined-feasible-set-and-an-independent-check",
+      "strength": "helpful",
+      "reason": "比较用电方案既要看可用能量，也要逐段核对输出功率上限。独立复算最优方案时要写清候选范围和边界条件。"
     }
   ],
   "questions": [

@@ -1,0 +1,1400 @@
+{
+  "M001": {
+    "topic": "math.align-the-three-similar-right-triangles-created-by-the-altitude-to-a-hypotenuse",
+    "peer": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+    "activity": "直角三角形 ABC 在 C 处为直角，AC＝6 厘米，BC＝8 厘米，AB＝10 厘米。支点为 C，力沿 AB。垂足 D 在 AB 上，按对应顺序写出与 △ABC 相似的两个小三角形，求力臂。",
+    "rubric": "△ABC∽△ACD∽△CBD。小三角形的直角顶点 D 对应 C，各自还与大三角形共用一个锐角。CD/BC＝AC/AB，所以力臂 CD＝4.8 厘米。"
+  },
+  "M002": {
+    "topic": "math.analyze-an-unattained-sight-angle-when-a-route-ends-at-a-goalpost",
+    "peer": "chinese.explain-a-partly-open-boundary-from-visible-layers",
+    "activity": "墙上有门洞 AB，游人 P 只能在过 A 且垂直墙面的直道上走，不能到 A。若 ∠ABP 可无限接近 0°，导游说“隔墙能看见门后花径，门洞视角最终达到 90°”。哪部分要改？",
+    "rubric": "改为“门洞视角可以任意接近 90°”。墙限制视线，门洞仍让人看见深处花径。∠APB＝90°－∠ABP，后一个角始终大于 0°，不可能取到上界。"
+  },
+  "M003": {
+    "topic": "math.apply-the-perpendicular-diameter-theorem-to-a-chord-and-both-its-arcs",
+    "peer": "physics.mirror-virtual-image",
+    "activity": "在水平纸上画半径 5 厘米的圆，竖直平面镜的底边沿一条直径放置。俯视时圆周上的物点 A 离镜面 3 厘米。像点 B 在圆周上吗？弦 AB 多长？",
+    "rubric": "在圆周上。镜面所在直线平分 AB 且与它垂直，圆心在这条线上，所以 OB＝OA＝5 厘米。像距等于物距，AB＝6 厘米。"
+  },
+  "M004": {
+    "topic": "math.attach-branch-weights-before-comparing-unequal-tree-leaves",
+    "peer": "geography.read-a-freshwater-slice-with-its-own-whole-before-converting",
+    "activity": "在一个水量模型中，淡水占全部水的 4%，其中地下淡水占淡水的 30%。按水量等机会抽取一小份，抽到地下淡水的概率是多少？能把咸水、地下淡水和其他淡水各算三分之一吗？",
+    "rubric": "概率为 4%×30%＝1.2%。三个末端的权重依次为 96%、1.2%、2.8%，分支不等可能，不能平分。"
+  },
+  "M005": {
+    "topic": "math.bound-a-reciprocal-coefficient-by-a-point-in-a-given-quadrant",
+    "peer": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+    "activity": "电阻 R 以欧为单位，电流 I 以安为单位。恒压实验符合 I＝k/R，测量点都在第一象限。R＝10 时要求 0.2≤I＜0.4。候选 k 为－3、3、4，哪个可作控制电压的伏数？",
+    "rubric": "第一象限要求 k＞0。将 R＝10 代入得 2≤k＜4，只有 3 合适，即控制电压为 3 伏。"
+  },
+  "M006": {
+    "topic": "math.bound-an-acute-angle-from-the-rounding-interval-of-a-displayed-trigonometric-ratio",
+    "peer": "physics.validate-same-trial-reflection-angle-pairs-with-a-declared-tolerance",
+    "activity": "仪器把反射角 θ 的正弦四舍五入到两位小数，显示 0.50。已知锐角正弦递增，sin29°≈0.485，sin31°≈0.515。同次入射角为 30°，容许角差 1°，记录合格吗？",
+    "rubric": "合格。0.495≤sinθ＜0.505，所以 29°＜θ＜31°，角差小于 1°。显示值不能证明反射角恰好等于 30°。"
+  },
+  "M007": {
+    "topic": "math.bound-pi-from-perimeters-of-inscribed-and-circumscribed-regular-polygons",
+    "peer": "history.zu-chongzhi-pi-bounds",
+    "activity": "史料介绍祖冲之将 π 夹在 3.1415926 与 3.1415927 之间。课堂上用内外两个正多边形把半径 5 的圆周长夹在 31.41 和 31.42 之间。哪组区间更窄？课堂结果能说 π 恰为 3.1415 吗？",
+    "rubric": "课堂上下界须除以直径 10，得到 3.141＜π＜3.142，宽度为 0.001。史料区间宽度仅 0.0000001，更窄。中间值 3.1415 只是一个近似数。"
+  },
+  "M008": {
+    "topic": "math.bracket-a-quadratic-zero-with-opposite-signs-and-refine-its-interval",
+    "peer": "physics.suke9-lower-square",
+    "activity": "固定电阻和通电时间，发热量为 Q＝10I² 焦，电流 I≥0，单位为安。图上 Q－20 的零点在 1 和 2 之间。连续取两次中点并检查符号后，电流落在哪个区间？",
+    "rubric": "先试 1.5 安，10×1.5²－20＝2.5＞0。再试 1.25 安，差为－4.375 焦。正电流范围内发热量递增，所以根在 1.25 与 1.5 之间。"
+  },
+  "M009": {
+    "topic": "math.build-a-fair-random-assignment-by-rejecting-leftover-outcomes",
+    "peer": "civics.check-opportunity-and-procedure-for-fairness",
+    "activity": "三名同学抽一个展示名额。转盘有 8 个等可能的格，现分成 3、3、2 格。怎样改规则并公开复核，使三人机会相同？",
+    "rubric": "先公示每人 2 格，余下 2 格重转，每次结果由同学记录。有效的 6 格中每人占 2 格，重转也沿用同一规则，最终机会各为三分之一。"
+  },
+  "M010": {
+    "topic": "math.build-a-quadratic-equation-from-given-roots-with-an-optional-scale",
+    "peer": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+    "activity": "某模型的端电压 U＝8－2I，U 以伏计、I 以安计。两个工作点的电流为 1 安与 3 安。用 P＝UI 核对两点功率，再写出以这两个电流值为根、首项系数为 2 的二次方程。",
+    "rubric": "两点电压分别为 6 伏与 2 伏，功率都是 6 瓦。2(I－1)(I－3)＝0，即 2I²－8I＋6＝0，也可由 (8－2I)I＝6 验证。"
+  },
+  "M011": {
+    "topic": "math.calculate-chord-length-or-center-distance-from-the-right-half-chord-triangle",
+    "peer": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+    "activity": "比例尺为 1∶5000 的地图上，圆形公园的半径为 5 厘米。一条直路贯穿公园，图上圆心距这条路 3 厘米。两处入口相距多少米？",
+    "rubric": "垂足平分弦，半弦长为 √(5²－3²)＝4 厘米。整段图长 8 厘米，对应实长 40000 厘米，即 400 米。"
+  },
+  "M012": {
+    "topic": "math.calculate-minor-and-major-circular-segment-areas-from-sector-minus-triangle",
+    "peer": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+    "activity": "校园图上每厘米代表 10 米。圆形花圃图上半径 2 厘米，路沿是一条对应 90° 圆心角的弦，只保留不含圆心的小块绿地。绿地有多少平方米？",
+    "rubric": "实地半径为 20 米。小弓形面积等于四分之一圆面积减两条半径夹出的直角三角形面积，即 100π－200 平方米。"
+  },
+  "M013": {
+    "topic": "math.calculate-simulated-rail-distance-from-speed-graph-triangles-and-rectangles",
+    "peer": "physics.jiaoke8-upper-average",
+    "activity": "小车从静止开始，前 4 秒速度均匀升到 6 米每秒，接着匀速行驶 3 秒，再用 2 秒均匀减速至静止，最后停 3 秒。整个 12 秒平均速度是多少？",
+    "rubric": "两端三角形面积分别是 12 和 6，中间矩形面积是 18，路程共 36 米。停车时路程为零但时间仍计入，平均速度为 36÷12＝3 米每秒。"
+  },
+  "M014": {
+    "topic": "math.check-half-turn-symmetry-of-a-motif-including-holes-and-oriented-marks",
+    "peer": "geography.gded7-upper-rotate",
+    "activity": "圆形公园图的两个等大圆湖分列圆心正东、正西且等距，图心只有一支朝纸面上方的指北箭头。整张图半转后能与原图重合吗？此时纸面上方表示什么方向？",
+    "rubric": "不能。边界和圆湖能重合，箭头却由朝上变成朝下。转后的纸面下方是北，上方是南。"
+  },
+  "M015": {
+    "topic": "math.check-the-nondiameter-condition-when-reversing-the-perpendicular-chord-theorem",
+    "peer": "physics.suke9-upper-perpendicular-arm",
+    "activity": "圆轮以圆心 O 为支点，力沿弦 AB 的直线作用。已知 AB 的中点 M 恰好是 O。能否连接 O、M 来确定一条垂线？此力的力臂是多少？",
+    "rubric": "不能，重合的两点不能确定一条直线。AB 是直径，力的作用线经过支点，支点到该线距离为零，力臂为零。"
+  },
+  "M016": {
+    "topic": "math.choose-a-trigonometric-ratio-that-uses-the-known-and-requested-sides-directly",
+    "peer": "physics.suke9-upper-climb-height",
+    "activity": "人和书包共重 500 牛，沿长 8 米、与地面夹角 30° 的直梯上楼，用时 10 秒。已知 sin30°＝0.5，克服重力的平均功率是多少？",
+    "rubric": "高度为 8×0.5＝4 米。克服重力做功 500×4＝2000 焦，平均功率 2000÷10＝200 瓦。"
+  },
+  "M017": {
+    "topic": "math.choose-similarity-rule-by-known-data",
+    "peer": "physics.light-ray-occlusion",
+    "activity": "同一时刻，水平地面上的竖杆高 2 米，影长 3 米，旁边一棵竖直树的影长 12 米。视阳光平行，为什么能用相似三角形测树高？树高多少？",
+    "rubric": "两组三角形各有一个直角，顶部光线与地面的夹角又相等，符合两角相等的相似判据。因此树高与影长之比为 2∶3，树高 8 米。"
+  },
+  "M018": {
+    "topic": "math.circle-tangent-radius-perpendicular",
+    "peer": "physics.suke9-upper-radius-lever",
+    "activity": "半径 6 厘米的理想定滑轮上，两段绳在离轮处都与对应半径垂直。为什么它们沿切线？若一端挂重 24 牛的物体，另一端多大拉力可使其静止？",
+    "rubric": "过圆上一点且垂直该点半径的直线是切线，两边力臂都为 6 厘米。由 F×6＝24×6，得 F＝24 牛。"
+  },
+  "M019": {
+    "topic": "math.classify-a-triangles-circumcenter-position-by-its-largest-angle",
+    "peer": "geography.city-services-coverage",
+    "activity": "三个村两两直线距离是 3、4、5 千米。忽略道路限制，服务站要到三村等距。它在三角形内部、边上还是外部？服务半径 2.6 千米够吗？",
+    "rubric": "3²＋4²＝5²，三村构成直角三角形。两条边的中垂线交于斜边中点，站在边上，离三村均为 2.5 千米，半径足够。"
+  },
+  "M020": {
+    "topic": "math.classify-two-circles-using-their-center-distance-and-radius-thresholds",
+    "peer": "geography.xiang8-upper-preserve-market",
+    "activity": "两处果园都能沿直线以每小时 10 千米配送，保鲜时限分别为 3 小时和 2 小时。果园相距 50 千米时，在各自保鲜时限内两处果园都能配送到的地点有几个？若相距 40 千米呢？",
+    "rubric": "最大半径分别为 30、20 千米。相距 50 千米时两圆外切，只有一个共同地点。相距 40 千米时，10＜40＜50，两圆相交，两个配送区域有一片重叠，共同地点有无穷多个。"
+  },
+  "M021": {
+    "topic": "math.combine-the-quadratic-condition-with-the-discriminant-when-a-parameter-varies",
+    "peer": "physics.reconcile-a-power-display-and-a-paired-voltage-current-record",
+    "activity": "模型中电流为 I 安，端电压为 (6－aI) 伏，a≥0。功率表显示 4 瓦，按 P＝UI，什么范围的 a 能给出两个不同的正电流值？",
+    "rubric": "方程为 aI²－6I＋4＝0。a＝0 时只有一个解。a＞0 且 36－16a＞0 时有两个实根，根之和与积都为正，所以两根均为正。故 0＜a＜9/4。"
+  },
+  "M022": {
+    "topic": "math.compare-acute-angle-size-using-the-order-of-sine-cosine-and-tangent",
+    "peer": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+    "activity": "长 10 厘米的杆一端为支点，另一端受力。力的作用线与杆的锐角从 30° 增到 60°。正弦、余弦、正切各怎样变化？力臂由多长变为多长？",
+    "rubric": "斜边不变，对边增长，邻边缩短，所以正弦和正切增大，余弦减小。力臂为 10sinθ 厘米，从 5 厘米增至 5√3 厘米。"
+  },
+  "M023": {
+    "topic": "math.compare-best-viewing-angles-on-the-two-sides-of-an-oblique-route",
+    "peer": "chinese.explain-a-partly-open-boundary-from-visible-layers",
+    "activity": "墙上的窗沿从 (1,0) 到 (4,0)。两个观景点 (1,2)、(－1,－2) 到原点等远。同侧等高时，越靠近窗的中垂线视角越大。怎样改正“两个位置隔窗看见的角度一样大”？",
+    "rubric": "把第二点关于墙反射到 (－1,2)，视角不变。两点到中垂线 x＝2.5 的距离分别为 1.5、3.5。宜改为“墙虽隔开两侧，第一处却更正对窗口，透景角度更大”。"
+  },
+  "M024": {
+    "topic": "math.compare-chord-lengths-with-their-center-distances-in-a-fixed-circle",
+    "peer": "biology.microscope-field",
+    "activity": "低倍镜下，两条足够长的直纤维分别在同一圆形视野中截出 6 格、8 格的弦。先把哪条移到中央所需的最短距离更小？换高倍使视野直径缩小后，还能与旧弦长直接比较吗？",
+    "rubric": "8 格的那条。等半径下半弦越长，弦心距越小。换高倍后视野半径改变，旧比较条件失效，所以应先在低倍下把目标移到视野中央。"
+  },
+  "M025": {
+    "topic": "math.compare-congruence-as-unit-similarity",
+    "peer": "biology.cell-shape-not-size",
+    "activity": "两张同倍率照片上，甲、乙两片叶的轮廓已确认相似，对应的叶尖到叶柄连接点的距离都为 42 毫米。只比较轮廓，可说大小也相同吗？若倍率不明呢？",
+    "rubric": "同倍率时相似比为 42∶42＝1，两个轮廓全等。倍率不明时，照片上的大小相同也无法保证实物等大。"
+  },
+  "M026": {
+    "topic": "math.compare-enclosed-areas-of-specified-regular-shapes-under-the-same-perimeter",
+    "peer": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+    "activity": "两个平底支脚都与地面完全接触，压力相同。圆形和正方形底面周长都是 24 厘米。取 π≈3.14，由压强＝压力÷面积判断哪种压强较小。",
+    "rubric": "正方形边长 6 厘米，面积 36 平方厘米。圆半径为 12/π 厘米，面积为 144/π 平方厘米，约 45.9 平方厘米。圆形受力面积更大，压强较小。"
+  },
+  "M027": {
+    "topic": "math.compare-event-chances-on-a-common-zero-to-one-scale",
+    "peer": "biology.compare-the-effect-of-light-on-germination-within-each-listed-species",
+    "activity": "其余条件相同，甲种种子有光发芽率为 3/4，无光为 0.72；乙种有光为 65%，无光为 7/10。两种种子在有光时的发芽率都更高吗？",
+    "rubric": "甲种为 75% 对 72%，有光高 3 个百分点。乙种为 65% 对 70%，有光低 5 个百分点。因此两种种子的记录呈不同方向。"
+  },
+  "M028": {
+    "topic": "math.compare-grid-and-staggered-boxes-using-both-footprint-dimensions-and-enclosed-height",
+    "peer": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+    "activity": "同样四罐装入封闭长方体箱，齐排外尺寸为 4×4×2 厘米，错排为 5×(2＋√3)×2 厘米。用相同厚度的铝箔包六面，不搭接，哪箱用箔质量小？",
+    "rubric": "齐排面积为 2×(16＋8＋8)＝64 平方厘米。错排为 48＋14√3，约 72.25 平方厘米。厚度和密度相同，质量与面积成正比，齐排更轻。"
+  },
+  "M029": {
+    "topic": "math.compare-nearest-feasible-integers-for-a-quadratic-optimum",
+    "peer": "biology.crop-density-total",
+    "activity": "一平方米试验田种 x 株，x 为 2 到 7 的整数，收获量为 25－(x－4.5)² 千克。种几株总收获量最高？只在总收获量并列最高的方案中，哪种单株平均产量更高？",
+    "rubric": "向下开口的抛物线以 x＝4.5 为对称轴，4 株与 5 株并列，均收 24.75 千克。总量相同，4 株时分母更小，单株平均产量更高。"
+  },
+  "M030": {
+    "topic": "math.compare-parabolic-values-by-distance-from-the-symmetry-axis",
+    "peer": "physics.suke9-upper-height-benchmark",
+    "activity": "同一小球离地高度为 h＝20－5(t－2)² 米，0≤t≤4，时间单位为秒。以地面为零点，比较 t＝1、2.5、3 秒时小球的重力势能。",
+    "rubric": "高度图线开口向下。1 秒和 3 秒到对称轴等距，均高 15 米；2.5 秒离轴较近，高 18.75 米。小球质量不变，2.5 秒末势能最大，其余两时刻相等。"
+  },
+  "M031": {
+    "topic": "math.compare-solids-formed-by-revolving-a-right-triangle-around-its-different-sides",
+    "peer": "physics.mass-per-volume",
+    "activity": "直角三角形两直角边 3、4 厘米，斜边 5 厘米，斜边高 2.4 厘米。绕 4 厘米边、绕斜边旋转制成的实心模型质量分别为 60π、48π 克。按锥体体积＝底面积×高÷3，密度相同吗？",
+    "rubric": "前者为单锥，体积 π×3²×4÷3＝12π 立方厘米。后者为共底双锥，两高和为 5，体积 π×2.4²×5÷3＝9.6π 立方厘米。密度均为每立方厘米 5 克。"
+  },
+  "M032": {
+    "topic": "math.compare-the-altitude-and-the-geometric-mean-of-the-two-hypotenuse-segments",
+    "peer": "geography.compare-latitude-circle-lengths-by-distance-from-equator-not-by-hemisphere-letter",
+    "activity": "地球仪两极间的直线距离为 20 厘米，某纬线圈的平面把这条线段分成 4 和 16 厘米。已知圈半径的平方等于这两段的乘积，求半径。南北两段互换时周长变吗？何处分割能得到最大圈？",
+    "rubric": "半径为 √(4×16)＝8 厘米，两段互换后乘积不变，周长仍为 16π 厘米。两段和为 20，等分成 10 和 10 时乘积最大，赤道圈最大。"
+  },
+  "M033": {
+    "topic": "math.compare-win-shares-when-a-tied-round-is-replayed",
+    "peer": "civics.check-opportunity-and-procedure-for-fairness",
+    "activity": "班级抽签规则已公开，每轮甲赢的概率为 0.3，乙赢为 0.2，平局为 0.5。平局后按原规则独立重抽。有人说“平局很多，最终机会各半”，如何复核？",
+    "rubric": "非平局概率为 0.5。有效结果中甲占 0.3÷0.5＝60%，乙占 40%。每次重抽规则都相同，最终机会仍是六比四，并不均等。"
+  },
+  "M034": {
+    "topic": "math.complete-a-monic-quadratic-square-using-the-signed-half-coefficient",
+    "peer": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+    "activity": "校园图上 1 厘米表示 5 米，长方形绿地的长比宽多 0.8 厘米。实地面积为 45 平方米。设实地宽 x 米，用配方法求宽，等式两边要加多少？",
+    "rubric": "实地长比宽多 4 米，所以 x²＋4x＝45。两边同加 4，得 (x＋2)²＝49，解为 5 或－9。宽只能取 5 米。"
+  },
+  "M035": {
+    "topic": "math.complete-a-reciprocal-graph-using-origin-symmetry-instead-of-axis-reflection",
+    "peer": "physics.jiaoke8-upper-pinhole",
+    "activity": "小孔到物面和屏的距离相同，两个面都以孔的垂足为原点，坐标轴正向一致。发光点 (2,6) 在 xy＝12 上。直线光穿孔后落在屏上何处？是否仍满足该式？",
+    "rubric": "等距使横、纵位移都反向且长度相同，像点为 (－2,－6)。两负数相乘仍是 12，它在同一双曲线的另一支上。"
+  },
+  "M036": {
+    "topic": "math.complete-the-square-while-preserving-a-quadratic-functions-output-scale",
+    "peer": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+    "activity": "给定 U＝12－2I，0≤I≤6，单位为伏和安。按 P＝UI，有人写成 P＝9－(I－3)²，称最大功率为 9 瓦。请用配方和一组实际读数纠正。",
+    "rubric": "P＝12I－2I²＝18－2(I－3)²。电流为 3 安时，电压为 6 伏，功率确为 18 瓦。原式右边少乘了 2。"
+  },
+  "M037": {
+    "topic": "math.compose-and-invert-signed-dilations-that-share-a-center",
+    "peer": "geography.gded7-upper-zoom",
+    "activity": "屏幕横轴上地标的坐标为 6，先以 0 为中心放大 2 倍，再以 4 为中心缩小到一半，不作平移。地标回到原位置吗？地图上两地间的像素距离恢复了吗？",
+    "rubric": "地标先到 12，再到 4＋(12－4)÷2＝8，没有回到 6。任意两点的距离乘了 2×0.5＝1，所以像素距离恢复，画面位置却改变了。"
+  },
+  "M038": {
+    "topic": "math.compose-and-undo-rotations-by-signed-angles-at-a-shared-center",
+    "peer": "geography.gded7-upper-rotate",
+    "activity": "一张原来上北下南的地图，绕图心先顺时针转 120°，再逆时针转 30°。现在图面上方是哪个地理方向？",
+    "rubric": "净转角为顺时针 90°。指北箭头朝右，原来在左的西方转到上方，所以图面上方表示西。"
+  },
+  "M039": {
+    "topic": "math.compute-a-sectors-total-boundary-length-including-both-radii",
+    "peer": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+    "activity": "导线甲围成半径 6 厘米的四分之一圆扇形，乙围成周长 18 厘米的矩形，均在接头处断开测两端电阻。材料、粗细和温度相同，电阻与长度成正比。哪段电阻大？",
+    "rubric": "甲的弧长为 3π 厘米，加上两条半径共 12＋3π 厘米，约 21.42 厘米，大于 18 厘米。因此甲电阻大。"
+  },
+  "M040": {
+    "topic": "math.compute-the-bounding-rectangle-of-equal-length-staggered-cylinder-rows",
+    "peer": "geography.choose-the-most-detailed-scale-that-fits-two-paper-dimensions",
+    "activity": "两排圆形树冠半径均为 2 米，每排 4 棵，同行树心相距 4 米。第二排向右错开 2 米，排距为 4 米。若图纸可用宽 10 厘米、高 5 厘米，1∶150、1∶200 中哪个能画下完整树冠？",
+    "rubric": "水平跨度为 3×4＋2＋2×2＝18 米，竖直跨度为 4＋2×2＝8 米。1∶150 时宽达 12 厘米，放不下。1∶200 时为 9 厘米×4 厘米，能画下。"
+  },
+  "M041": {
+    "topic": "math.construct-a-centrally-symmetric-image-by-extending-through-the-center",
+    "peer": "biology.rotated-letter",
+    "activity": "显微镜方向练习中，把圆形纸片绕中心 O 转半周。原标记从 O 向左 4 格再向上 3 格。像点应怎样画？距 O 几格？",
+    "rubric": "连标记与 O 并越过 O 延长相同距离，像点在 O 右 4 格、下 3 格处，距 O 为 √(4²＋3²)＝5 格。"
+  },
+  "M042": {
+    "topic": "math.construct-a-circumscribed-regular-polygon-from-tangents-at-equal-arc-points",
+    "peer": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+    "activity": "在硬币圆周四个等分点各放一块相切的直挡板。邻板交成的外框是什么形状？若对面两板间距为 24 毫米，能把相邻切点间距当直径吗？",
+    "rubric": "相邻半径夹角 90°，各板垂直对应半径，外框是边长 24 毫米的正方形。相邻切点连成的弦长 12√2 毫米，短于直径 24 毫米。"
+  },
+  "M043": {
+    "topic": "math.construct-a-polygon-dilation-by-scaling-each-vertex-from-one-fixed-center",
+    "peer": "geography.gded7-upper-zoom",
+    "activity": "以车站 O 为中心把地图放大到 1.5 倍。公园在 O 正东 8 格，图书馆在 O 正北 6 格。放大后如何标出两点？实地两点间距也变了吗？",
+    "rubric": "沿原射线分别截取正东 12 格、正北 9 格。两点图距由 10 格增为 15 格，实地距离不变。"
+  },
+  "M044": {
+    "topic": "math.construct-a-triangles-incircle-with-two-angle-bisectors-and-a-perpendicular-radius",
+    "peer": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+    "activity": "在比例尺为 1∶500 的三角形地块图上，两条内角平分线交于 I，I 到第一边的垂距为 1.2 厘米。另两边的垂距各应是多少？怎样画圆并换算实际半径？",
+    "rubric": "角平分线上的点到角的两边等距，另两段垂距均为 1.2 厘米。以 I 为圆心、任一垂距为半径画圆，实地半径为 600 厘米，即 6 米。"
+  },
+  "M045": {
+    "topic": "math.construct-an-inscribed-square-and-justify-the-minimum-disk-radius-from-its-diagonal",
+    "peer": "biology.microscope-field",
+    "activity": "标本上的正方形区域边长为 0.6 毫米。低倍视野直径 1.2 毫米，高倍视野直径 0.8 毫米。先在低倍下居中后，换高倍能同时看清四角吗？",
+    "rubric": "不能。最小覆盖圆以正方形对角线为直径，至少需 0.6√2 毫米，约 0.85 毫米。低倍能定位全貌，高倍只能看局部。"
+  },
+  "M046": {
+    "topic": "math.construct-both-tangents-from-an-external-point-by-using-a-diameter-circle",
+    "peer": "physics.light-ray-occlusion",
+    "activity": "在平面模型中，点光源 S 到不透明圆盘圆心 O 的距离为 10 厘米，圆盘半径 6 厘米。光沿直线传播，怎样作出擦边光线？从 S 到每个切点有多远？",
+    "rubric": "作以 SO 为直径的圆，与原圆交于 A、B。∠SAO 和 ∠SBO 都为直角，所以射线 SA、SB 是边界光线。两段切线均长 √(10²－6²)＝8 厘米。"
+  },
+  "M047": {
+    "topic": "math.construct-orthographic-projection-by-perpendicular-feet",
+    "peer": "physics.suke9-upper-perpendicular-arm",
+    "activity": "支点 O 在 (2,5)，力从 (6,1) 沿水平方向向右，每格 1 厘米。O 在力的作用线上的正投影在哪里？力臂是多少？",
+    "rubric": "把水平作用线 y＝1 向左延长，由 O 作垂线得垂足 (2,1)。力臂为 5－1＝4 厘米，不能用 O 到施力点的斜距。"
+  },
+  "M048": {
+    "topic": "math.construct-the-best-sight-point-on-a-line-crossing-a-goal-extension-by-a-length-product",
+    "peer": "geography.gded8-upper-tour",
+    "activity": "观景直道从路口 Q 出发，两塔 A、B 在从 Q 出发的另一条射线上，图上 QA＝4 厘米，QB＝16 厘米。最佳观景点 T 是观景直道与过 A、B 的圆的切点。已知 QT²＝QA×QB，每厘米代表 30 米，应在距路口多远处标记？",
+    "rubric": "QT 是正长度，取 √(4×16)＝8 厘米。沿指定观景直道从 Q 量 8 厘米标点，注明步行 240 米。"
+  },
+  "M049": {
+    "topic": "math.construct-the-circumcircle-from-intersections-of-two-bisectors",
+    "peer": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+    "activity": "地图比例尺为 1∶20000，三个测站图上位置为 A(0,0)、B(6,0)、C(0,8)，坐标单位为厘米。怎样用中垂线找等距点并换算其到各站的距离？",
+    "rubric": "AB、AC 的中垂线为 x＝3、y＝4，交点 O 为 (3,4)。OA、OB、OC 都是 5 厘米，故以 O 为圆心的圆过三站。实距均为 1 千米。"
+  },
+  "M050": {
+    "topic": "math.convert-an-estimated-probability-to-a-future-count-with-an-estimate-label",
+    "peer": "biology.germination-vigor-sample-rate",
+    "activity": "从同批种子随机取 80 粒，第 7 天按同一判据记得 68 粒发芽。再取 200 粒，条件和观察期不变，估计多少粒发芽？会恰好是这个数吗？",
+    "rubric": "样本发芽率为 68÷80＝85%，估计 200×85%＝170 粒。抽样有波动，实际发芽数未必正好为 170。"
+  },
+  "M051": {
+    "topic": "math.convert-clock-hand-time-to-an-oriented-rotation-angle",
+    "peer": "geography.gded7-upper-daily",
+    "activity": "从 2 时到 2 时 40 分，分针和时针各转过几度？按地球约 24 小时自转一周估算，同期地球转过几度？",
+    "rubric": "分针转 360°×40/60＝240°，时针转 360°×40/720＝20°，地球约转 360°×40/1440＝10°。"
+  },
+  "M052": {
+    "topic": "math.count-at-least-one-hit-by-listing-the-all-miss-paths",
+    "peer": "biology.sex-chromosome-model-independent-events",
+    "activity": "课堂模型中，两个袋各装一张 A 卡和一张 a 卡。每轮从两个袋各随机抽一张，记下组合后放回混匀。连续两轮至少出现一次 aa 的概率是多少？",
+    "rubric": "每轮 aa 的概率为 1/2×1/2＝1/4，未出现的概率为 3/4。两轮都未出现的概率为 9/16，所求为 1－9/16＝7/16。"
+  },
+  "M053": {
+    "topic": "math.count-overlapping-qualifiers-once-in-an-event-union",
+    "peer": "biology.bnu-seven-lower-folio-22",
+    "activity": "100 份有效早餐调查中，60 人选牛奶，45 人选鸡蛋，其中 25 人两项都选。从答卷中随机抽一份，至少选了其中一项的概率是多少？",
+    "rubric": "至少选一项的有 60＋45－25＝80 人。每份答卷等可能，分母取 100，概率为 80%。两项选择次数之和不能当作受访人数。"
+  },
+  "M054": {
+    "topic": "math.count-tangents-through-a-fixed-point-inside-on-or-outside-a-circle",
+    "peer": "physics.light-ray-occlusion",
+    "activity": "在纸面遮光模型中，圆盘半径为 4 厘米。三个候选点距圆心依次为 3、4、7 厘米。各能向圆作几条切线？哪一点可用作圆外点光源画出两条擦边光线？",
+    "rubric": "三个点依次在圆内、圆上、圆外，分别有 0、1、2 条切线。距圆心 7 厘米的点可作为圆外光源。"
+  },
+  "M055": {
+    "topic": "math.derive-a-cuboid-surface-equation-from-a-fixed-height-and-base-ratio",
+    "peer": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+    "activity": "封闭长方体盒底边为 x 和 2x 厘米，高 3 厘米。铝箔恰好无重叠包六面，质量为 0.1404 克，密度为每立方厘米 2.7 克。写出包覆面积。x＝2 时厚度为多少？",
+    "rubric": "两底面积为 4x²，侧面积为 18x，总面积为 4x²＋18x。x＝2 时面积为 52 平方厘米，厚度为 (0.1404÷2.7)÷52＝0.001 厘米，即 0.01 毫米。"
+  },
+  "M056": {
+    "topic": "math.derive-a-fixed-product-for-intercepts-of-a-moving-tangent-between-parallel-tangents",
+    "peer": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+    "activity": "圆片夹在两平行板之间，第三块板也与圆片相切。沿两块平行板，从各自切点量到与斜板的交点，长度分别为 x＝4 厘米、y＝9 厘米。由相似关系 x/r＝r/y，求圆片半径 r 和两平行板间距。",
+    "rubric": "交叉相乘得 r²＝xy＝36，取正值得 r＝6 厘米。平行板分别接触一条直径的两个端点，所以净间距为 12 厘米。"
+  },
+  "M057": {
+    "topic": "math.derive-a-half-turn-image-in-coordinates-around-a-nonorigin-center",
+    "peer": "biology.inverted-microscope-slide-motion",
+    "activity": "等倍倒像模型的中心 K 为 (2,3)，标本点 P 为 (5,1)。像点 P′ 在哪？已知玻片移动时像反向等距移动，玻片应怎样移才能让像回到 K？",
+    "rubric": "P′＝2K－P＝(－1,5)，在 K 左 3 格、上 2 格。玻片向左 3 格、向上 2 格，像就向右 3 格、向下 2 格回到 K。"
+  },
+  "M058": {
+    "topic": "math.derive-a-regular-hexagon-vertex-height-from-its-circumradius",
+    "peer": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+    "activity": "圆轮中心在原点，半径 6 厘米，轮缘标记从 (6,0) 逆时针转 60°。求新坐标和标记走过的弧长。它等于起终点间的直线距离吗？",
+    "rubric": "新坐标为 (6cos60°,6sin60°)＝(3,3√3)。弧长为 12π÷6＝2π 厘米，两点间为正六边形边长 6 厘米，两者不同。"
+  },
+  "M059": {
+    "topic": "math.derive-an-inscribed-equilateral-triangle-or-dodecagon-from-six-division-points",
+    "peer": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+    "activity": "半径 12 厘米的轮缘已有六个等分点。要分别标出每转三分之一周和十二分之一周的位置，各怎样选点或补点？十二分之一周的轮缘路程是多少？",
+    "rubric": "从同一起点每隔一个原有分点取一个点，得到三等分。把每段 60° 的圆心角平分即可补出十二等分。每小段弧长为 24π÷12＝2π 厘米。"
+  },
+  "M060": {
+    "topic": "math.derive-and-check-the-acute-sine-cosine-square-sum-with-pythagoras",
+    "peer": "geography.read-ground-angle-on-the-local-tangent-before-explaining-a-latitude-pattern",
+    "activity": "同一时刻，甲地记录太阳光与当地水平面夹角的正弦为 0.6，乙地记录该夹角的余弦为 0.6。能因光线平行就把这两个数看成同一锐角的正弦和余弦吗？",
+    "rubric": "不能。直角三角形两直角边的平方和等于斜边平方，所以同角正弦、余弦的平方和是 1。这里仅为 0.72。两地水平面方向不同，光线平行也不能保证夹角相同。"
+  },
+  "M061": {
+    "topic": "math.derive-area-of-a-regular-polygon-from-perimeter-and-apothem",
+    "peer": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+    "activity": "校园平面图上每厘米代表 5 米。正六边形绿地的图上周长为 12 厘米，中心到每条边的垂距为 √3 厘米。求实际面积。",
+    "rubric": "六个三角形的底边总长为 60 米，公共的高为 5√3 米。总面积为 60×5√3÷2＝150√3 平方米。"
+  },
+  "M062": {
+    "topic": "math.derive-exact-thirty-and-sixty-degree-ratios-by-bisecting-an-equilateral-triangle",
+    "peer": "physics.light-reflection-angle",
+    "activity": "镜面上的入射点是 O，A 在入射光线上，B 在反射光线上。已知 OA＝OB＝AB。作 O 到 AB 的高，求入射角及入射光线与镜面的夹角。",
+    "rubric": "△OAB 为等边三角形，∠AOB＝60°。高把它分成两个 30° 角，沿法线方向。入射角为 30°，与镜面的夹角为 90°－30°＝60°。"
+  },
+  "M063": {
+    "topic": "math.derive-hypotenuse-projection-formulas-for-the-altitude-and-legs-of-a-right-triangle",
+    "peer": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+    "activity": "直角支架 ABC 的支点为直角顶点 C，力沿 AB 作用。C 到 AB 的垂足为 D，AD＝9 厘米，DB＝16 厘米。用相似关系求力臂和 AC。",
+    "rubric": "斜边高满足 CD²＝AD×DB＝144，所以力臂为 12 厘米。AB＝25 厘米，AC²＝AD×AB＝225，所以 AC＝15 厘米。"
+  },
+  "M064": {
+    "topic": "math.derive-perimeter-scaling-by-summing-only-corresponding-boundary-edges",
+    "peer": "geography.distinguish-straight-map-distance-and-a-canal-route",
+    "activity": "某图每厘米代表 2 千米。沿河道量得三段图长依次为 1.2、2.5、1.3 厘米，首尾直线图距为 4 厘米。沿河与直线距离各是多少？",
+    "rubric": "各段都乘 2，沿河约为 2×(1.2＋2.5＋1.3)＝10 千米。首尾直线距离为 4×2＝8 千米，两者相差约 2 千米。"
+  },
+  "M065": {
+    "topic": "math.derive-the-forty-five-degree-ratios-from-the-diagonal-of-a-square",
+    "peer": "physics.set-a-plane-mirror-orientation-from-the-incident-and-required-outgoing-rays",
+    "activity": "光从正西射到 O，要让反射光向正北。以 O 为顶点向西、向北各取等长线段并补成正方形。法线沿哪条方向？俯视图中，镜面所在直线与东西方向夹多少度？",
+    "rubric": "连接 O 与西北角，正方形对角线把 90° 分成两个 45°，这条西北—东南直线是法线。镜面与它垂直，沿东北—西南方向，与东西方向成 45°。"
+  },
+  "M066": {
+    "topic": "math.derive-the-inradius-of-a-right-triangle-from-the-tangent-square-at-its-right-vertex",
+    "peer": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+    "activity": "一个圆片正好贴紧直角三角框三边，框的两直角边长 9、12 厘米，斜边长 15 厘米。用两平行板卡住同一圆片时，板间距应是多少？",
+    "rubric": "直角顶点到两切点的长度均为 r，斜边两段分别为 9－r 和 12－r。由 21－2r＝15 得 r＝3 厘米，挡板净间距应为 6 厘米。"
+  },
+  "M067": {
+    "topic": "math.derive-the-quadratic-formula-from-an-integer-scaled-square",
+    "peer": "physics.reconcile-a-power-display-and-a-paired-voltage-current-record",
+    "activity": "模型中 U＝10－2I，功率表显示 12 瓦，U 以伏计、I 以安计。由 UI＝12 得 2I²－10I＋12＝0。用 (2aI＋b)²＝b²－4ac 求电流，并核对两组电压。",
+    "rubric": "代入得 (4I－10)²＝100－96＝4，所以 4I－10＝±2，I 为 2 或 3 安。对应电压分别为 6 和 4 伏，两组乘积都是 12 瓦。"
+  },
+  "M068": {
+    "topic": "math.derive-the-row-spacing-of-tangent-staggered-cylinder-centers-with-a-right-triangle",
+    "peer": "biology.crop-density-total",
+    "activity": "把每株占地看成半径 1 米的圆。同行株距 2 米，相邻行错开 1 米且圆恰好相切。求行距。忽略边界影响，若单株产量不变，单位面积产量比行距 2 米的齐排提高约多少？",
+    "rubric": "圆心距为 2 米，行距为 √(2²－1²)＝√3 米。同行株距不变，单位面积株数变为原来的 2/√3 倍，所以单位面积产量提高约 15.5%。"
+  },
+  "M069": {
+    "topic": "math.derive-two-margin-widths-for-a-centered-similar-inset-from-an-area-ratio",
+    "peer": "biology.north-r358-drawing-scale",
+    "activity": "一张 30 厘米×18 厘米的叶片结构图等比例缩小后居中放回同样大的画布，图面面积占画布的 4/9。左右、上下各留多少？图中原长 6 厘米的叶脉应画多长？",
+    "rubric": "长度倍率为 2/3，缩图为 20 厘米×12 厘米。左右各留 5 厘米，上下各留 3 厘米，叶脉长为 4 厘米。"
+  },
+  "M070": {
+    "topic": "math.design-a-golden-proportion-opening-inside-a-frame-with-uniform-margins",
+    "peer": "geography.choose-the-most-detailed-scale-that-fits-two-paper-dimensions",
+    "activity": "展板长 44 厘米、宽 32 厘米，四边向内等宽留白，内窗长宽比取接近黄金比的 1.6。要恰好放入长 3200 米、宽 2000 米的地区图，边宽和比例尺各是多少？",
+    "rubric": "设边宽为 t 厘米，(44－2t)/(32－2t)＝1.6，解得 t＝6。内窗为 32 厘米×20 厘米，实长与实宽分别为 320000、200000 厘米，两边都得到 1∶10000。"
+  },
+  "M071": {
+    "topic": "math.design-a-repeating-strip-by-translating-a-complete-transformed-unit",
+    "peer": "physics.separate-amplitude-and-period-when-reading-two-calibrated-sound-waveforms",
+    "activity": "声波甲的高峰在第 1、7、13 格，低一些的峰在第 3、9、15 格，整段形状依次重复。乙的完整波形每 8 格重复一次。横轴刻度相同，哪种音调更高？",
+    "rubric": "甲的对应高峰间距为 6 格，第二种峰也每 6 格重复，所以平移步长为 6 格。甲的周期短于乙，频率更高，音调更高。第 1 格与第 3 格不是对应点。"
+  },
+  "M072": {
+    "topic": "math.determine-axis-and-half-turn-symmetry-of-regular-polygons-from-vertex-parity",
+    "peer": "biology.invertebrate-symmetry-body-plan-comparison",
+    "activity": "把两种动物的辐射状外轮廓分别简化为正五边形和正六边形。它们的对称轴各怎样通过顶点或边中点？哪种能绕中心转 180° 后重合？",
+    "rubric": "正五边形有 5 条轴，各过一个顶点和对边中点。正六边形有 3 条轴过相对顶点，另 3 条过相对边中点。只有正六边形的顶点能半转后逐一配对。"
+  },
+  "M073": {
+    "topic": "math.determine-when-a-proportional-line-meets-a-reciprocal-curve",
+    "peer": "physics.build-two-fair-experiments-to-separate-voltage-and-resistance-from-current",
+    "activity": "电阻固定为 4 欧，电流 I＝U/4。又要求功率为 9 瓦，即 I＝9/U。先用两条图线系数的符号判断实交点个数，再只保留正电压求工作点。",
+    "rubric": "系数 1/4 和 9 同号，U²＝36 有两个实根。只取 U＝6 伏，I＝1.5 安，乘积为 9 瓦。负电压交点不在本题规定的范围内。"
+  },
+  "M074": {
+    "topic": "math.determine-whether-a-line-is-fixed-or-parallel-under-a-half-turn",
+    "peer": "biology.rotated-letter",
+    "activity": "视野图的中心为 O。纸上画一条过 O 的水平直线，再在上方 3 格处画一条平行直线。纸面绕 O 半转后，两条线各到哪里？",
+    "rubric": "第一条仍经过 O，且方向保持水平，所以与自身重合。第二条上各点到中心的竖直位移反号，像线在下方 3 格处，与原线平行。"
+  },
+  "M075": {
+    "topic": "math.determine-whether-given-right-triangle-data-fix-the-shape-and-scale",
+    "peer": "physics.ramp-push-distance",
+    "activity": "斜坡竖直高度为 3 米，两份记录称坡长分别为 3 米和 5 米。坡底有非零水平跨度。哪份记录可用？沿坡恒推力 40 牛，推完整段做功多少？",
+    "rubric": "斜边必须严格大于直角边，只有 5 米可用，水平跨度唯一确定为 √(5²－3²)＝4 米。力与位移同向，做功为 40×5＝200 焦。"
+  },
+  "M076": {
+    "topic": "math.dilate-coordinates-around-a-nonorigin-center-by-scaling-relative-offsets",
+    "peer": "geography.gded7-upper-zoom",
+    "activity": "电子地图以屏幕点 O(4,5) 为中心放大到 2 倍，公交站原来在 P(7,3)。新坐标是什么？为什么不能直接把 P 的两个坐标都乘 2？",
+    "rubric": "相对位移为 (3,－2)，放大后为 (6,－4)，加回 O 得 (10,1)。直接把坐标都乘 2 会以原点为中心，连 O 的位置也会改变。"
+  },
+  "M077": {
+    "topic": "math.distinguish-a-centrally-symmetric-figure-from-a-pair-related-by-a-half-turn",
+    "peer": "physics.jiaoke8-upper-pinhole",
+    "activity": "针孔两边的物面和屏平行且与孔等距。沿过孔的直线成像，一张向上的单箭头和屏上的箭头能否关于孔心成对？原箭头自身呢？",
+    "rubric": "能成对。物尖、孔心和像尖共线，物尖与像尖分居孔心两侧且到孔等距，像尖朝下。单个箭头半转后朝向改变，自身不具中心对称性。"
+  },
+  "M078": {
+    "topic": "math.distinguish-a-chord-from-its-line-and-test-when-it-is-a-diameter",
+    "peer": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+    "activity": "圆片夹在间距 30 毫米的两平行挡板之间，与两板相切。直尺边与圆周交于刻度 4 毫米和 28 毫米处。尺边截得的是直径吗？",
+    "rubric": "不是。截得的弦长 28−4＝24 毫米，小于两挡板给出的直径 30 毫米，所以这条弦不过圆心。"
+  },
+  "M079": {
+    "topic": "math.distinguish-a-height-versus-time-graph-from-a-spatial-parabolic-path",
+    "peer": "physics.compare-motion-graph-steepness-only-on-the-same-distance-and-time-scales",
+    "activity": "甲乙路程图上都有抛物线，从原点向右两格时纵坐标都增大四格。每纵格均为 3 米，甲乙每横格分别为 1 秒和 2 秒。这段平均速度分别是多少？",
+    "rubric": "两车都走了 12 米，甲用 2 秒、乙用 4 秒，平均速度分别为 6 米每秒、3 米每秒。相同格数代表的时间不同。"
+  },
+  "M080": {
+    "topic": "math.distinguish-constant-axle-height-from-constant-gap-in-a-rolling-model",
+    "peer": "physics.distinguish-rolling-supports-from-separating-the-contact-surfaces",
+    "activity": "为了减小滑动阻力，两水平板间放入宽度恒为 6 厘米的非圆滚子，始终与两板相切。转动时板距和滚子上任取一点离下板的高度，哪个一定不变？",
+    "rubric": "只有板距一定为 6 厘米。等宽保证两平行支承线间距相同，不能像半径固定的圆轮那样由此断定一个标记就是定高的轴心。"
+  },
+  "M081": {
+    "topic": "math.distinguish-incenter-and-circumcenter-by-equidistance-target-and-construction",
+    "peer": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+    "activity": "比例尺 1∶10000 的平面图上，三村组成边长 3、4、5 厘米的直角三角形。到三村等距应选内心还是外心？实地直线距离是多少？",
+    "rubric": "选外心，即斜边中点。图距为 5÷2＝2.5 厘米，实距为 250 米。内心保证到三边所在直线等距。"
+  },
+  "M082": {
+    "topic": "math.distinguish-known-failures-from-unreadable-trial-records",
+    "peer": "english.review-an-english-wildlife-note-for-zero-missing-and-comparable-effort",
+    "activity": "每次观察同一池塘 10 分钟。十次记录中，6 次写 birds seen，2 次写 zero birds，2 次写 no data。已观测时段中见到鸟的频率是多少？",
+    "rubric": "zero birds 是观察过但没见到，no data 是缺测。有效记录 8 次，见鸟频率 6÷8＝75%，不能把两次缺测也算作未见鸟。"
+  },
+  "M083": {
+    "topic": "math.distinguish-translation-identity-and-finite-center-dilation-from-corresponding-point-lines",
+    "peer": "geography.compare-map-coverage-and-detail-at-equal-paper-width",
+    "activity": "同样大的两幅图中，第二幅上的每个地标都由第一幅向右平移 2 厘米得到。有人说这是以有限点为中心放大两倍。用两地标原图距 3 厘米检验。",
+    "rubric": "平移后图距仍为 3 厘米，放大两倍应为 6 厘米。平移只改变图幅覆盖的位置，同一图幅代表的实地宽度不变。"
+  },
+  "M084": {
+    "topic": "math.divide-a-circle-into-four-eight-or-sixteen-equal-arcs-by-angle-bisection",
+    "peer": "geography.gded7-upper-daily",
+    "activity": "模型每 24 小时匀速转一周。先把赤道四等分，再将所有小弧连续平分两轮。每轮后相邻刻线对应的角度和时间各是多少？",
+    "rubric": "四等分时每份 90°、6 小时。第一轮得到八等分，每份 45°、3 小时。第二轮得到十六等分，每份 22.5°、1.5 小时。"
+  },
+  "M085": {
+    "topic": "math.encode-a-random-event-as-a-set-of-basic-outcomes",
+    "peer": "biology.suke-r354-four-grid-equal-opportunities",
+    "activity": "纸面遗传模型四个等可能格依次为 AA、Aa、Aa、aa。事件“恰有一个大写 A”由哪些格组成？概率是多少？",
+    "rubric": "第 2 和第 3 格都符合。两格虽然同写 Aa，却来自不同的组合路径，概率为 2÷4＝1/2。"
+  },
+  "M086": {
+    "topic": "math.encode-equally-spaced-right-triangle-sides-with-a-quadratic-equation",
+    "peer": "geography.contour-slope",
+    "activity": "甲坡高差、水平距离、直坡长依次为 x−2、x、x＋2 米。乙坡与甲高差相同，水平距离为 10 米。两坡图的比例尺相同，哪边两端等高线更近？",
+    "rubric": "由 (x−2)²＋x²＝(x＋2)² 得 x(x−8)＝0，x＞2 故 x＝8。甲的水平距离 8 米较短，两端等高线更近，坡更陡。"
+  },
+  "M087": {
+    "topic": "math.enumerate-complete-single-layer-grid-arrangements-by-pairing-factors-of-the-item-count",
+    "peer": "physics.calculate-pressure-using-normal-force-and-actual-contact-area",
+    "activity": "12 块相同方砖平铺成满格长方形，旋转后相同的只算一次。每块触地面积 0.01 平方米，总重 240 牛。有哪些排法？哪种平均压强最小？",
+    "rubric": "排法为 1×12、2×6、3×4。接触面积均为 0.12 平方米，平均压强都是 240÷0.12＝2000 帕，三者并列。"
+  },
+  "M088": {
+    "topic": "math.enumerate-cylinder-packing-layers-and-keep-the-vertical-factor-distinct",
+    "peer": "physics.convert-a-known-material-mass-into-area-at-a-specified-layer-thickness",
+    "activity": "用 8 个相同的棱长 1 厘米的方块排满长方体。薄片质量 2.5 克、密度 1 克每立方厘米、厚 0.1 厘米。薄片可任意裁拼。忽略接缝与厚度影响，哪种排法能包住六面？",
+    "rubric": "可覆盖 2.5÷1÷0.1＝25 平方厘米。三边不计顺序可为 1、1、8 或 1、2、4 或 2、2、2，表面积依次为 34、28、24 平方厘米，只有 2×2×2 可行。"
+  },
+  "M089": {
+    "topic": "math.enumerate-one-success-by-positions-in-three-trials",
+    "peer": "biology.germination-vigor-sample-rate",
+    "activity": "纸面观察表按甲、乙、丙三粒的顺序记号，统一到第 5 天，已萌发记 1，未萌发记 0。发芽率恰为 1/3 的完整记录有哪些？",
+    "rubric": "三粒中只有一粒萌发，其位置可在甲、乙或丙。依次写为 100、010、001。漏记一粒不属于完整记录。"
+  },
+  "M090": {
+    "topic": "math.establish-tangency-by-proving-the-right-angle-at-a-known-circle-point",
+    "peer": "physics.construct-a-lever-arm-from-the-pivot-to-the-extended-line-of-action",
+    "activity": "转轴垂直轮面且通过圆心。轮面内，圆轮直径 AB 长 20 厘米，力沿 AP 作用于 A。已知 ∠ABP＝35°，∠APB＝55°。力臂是否为 10 厘米？说明理由。",
+    "rubric": "是。另两角之和为 90°，故 AP 垂直于 AB，AP 在 A 处与圆相切。从轴心到 AP 的垂足是 A，力臂等于半径 10 厘米。"
+  },
+  "M091": {
+    "topic": "math.establish-triangle-similarity-from-two-matched-angle-pairs",
+    "peer": "physics.light-ray-occlusion",
+    "activity": "同一时刻在水平地面，1.5 米高的竖直杆影长 2 米，另一竖杆影长 6 米。阳光视作平行光。为什么能按同一比例求杆高？第二根多高？",
+    "rubric": "杆和地面都成直角，过杆顶的光线与地面夹角又相等，所以两个三角形相似。第二根高 6×1.5÷2＝4.5 米。"
+  },
+  "M092": {
+    "topic": "math.estimate-pi-from-uniform-dots-in-an-inscribed-circle",
+    "peer": "geography.global-land-water-area-from-equal-area-samples",
+    "activity": "等面积地图抽样器先在正方形中测试，1000 点有 800 点在内切圆内。按均匀抽样估算 π 是多少？若抽样器偏爱中心区域，能直接用它估海陆面积比吗？",
+    "rubric": "圆与方形面积比为 π/4，估得 π≈4×800÷1000＝3.2。若中心被过度抽中，等面积区域机会不等，同一偏差也会影响海陆估计，不能直接使用。"
+  },
+  "M093": {
+    "topic": "math.evaluate-both-quadratic-formula-branches-with-signed-coefficients",
+    "peer": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+    "activity": "纸面电源模型中，电流 I 在 0 至 3 安之间，端电压 U＝6−2I 伏。用求根公式找出实际功率 UI＝4 瓦的全部工作点。",
+    "rubric": "方程为 −2I²＋6I−4＝0。I＝(−6±2)/(−4)，得 1 安或 2 安，分别对应 4 伏和 2 伏。两组乘积都是 4 瓦。"
+  },
+  "M094": {
+    "topic": "math.explain-the-ambiguity-of-two-proportional-sides-and-a-nonincluded-angle",
+    "peer": "chinese.confidence-counter",
+    "activity": "校报断言“从 O 向东的射线上，到灯塔距离为 5 千米的点只有一个”。灯塔在 O 以东 7 千米、以北 3 千米处。能否给出反例？",
+    "rubric": "能。灯塔到射线的垂距为 3 千米，水平差可为 √(5²−3²)＝4 千米。O 以东 3 千米和 11 千米处都符合要求，唯一性被推翻。"
+  },
+  "M095": {
+    "topic": "math.explain-why-both-reciprocal-branches-approach-axes-without-touching",
+    "peer": "physics.ohm-test-fixed-resistor",
+    "activity": "理想模型给出 U＝6 伏、R＞0，I＝6/R。R 从 6 欧增至 600 欧时，电流如何变化？曲线能画到任一坐标轴上吗？",
+    "rubric": "电流由 1 安减至 0.01 安。有限正电阻时电流总为正，R＝0 时表达式无定义，因此曲线不与坐标轴相交。"
+  },
+  "M096": {
+    "topic": "math.extend-the-inscribed-angle-proof-by-adding-or-subtracting-angles-along-a-diameter",
+    "peer": "physics.jiaoke8-upper-normal",
+    "activity": "从镜面上一点向同一半空间画两条光路射线，与镜面锐角分别为 30°、65°。若它们在法线同侧，夹角多少？分居法线两侧呢？",
+    "rubric": "两射线与法线分别成 60°、25°。同侧时法线在夹角外，取差得 35°。异侧时法线在夹角内，取和得 85°。"
+  },
+  "M097": {
+    "topic": "math.find-a-common-root-of-two-quadratic-equations-by-eliminating-the-squared-term",
+    "peer": "physics.jiaoke8-upper-change",
+    "activity": "两车从同处沿同向直线出发，t 秒后的路程分别为 t²＋t 和 t²＋2t 米。甲到 6 米处、乙到 8 米处能同时发生吗？两车是否匀速？",
+    "rubric": "两式相减得 t＝8−6＝2，代回分别为 6 和 8，确实同时。前两秒甲各走 2、4 米，乙各走 3、5 米，都非匀速。"
+  },
+  "M098": {
+    "topic": "math.find-a-parabola-axis-as-the-midpoint-of-two-distinct-zeros",
+    "peer": "physics.kinetic-potential-tradeoff",
+    "activity": "小球从地面竖直抛出，忽略阻力。高度与时间的图线为开口向下的抛物线，0 秒和 6 秒时高度为零。何时动能最小？",
+    "rubric": "对称轴为 t＝(0＋6)÷2＝3 秒，此时最高，重力势能最大。机械能守恒，故动能最小，瞬时速度为零。"
+  },
+  "M099": {
+    "topic": "math.find-a-positive-geometric-mean-between-two-segment-lengths",
+    "peer": "physics.suke9-lower-square",
+    "activity": "同一电阻通电时间相同，三组电流依次为 1 安、x 安、4 安，x＞0。若第二组与第一组的电热之比等于第三组与第二组之比，求 x。",
+    "rubric": "电热之比按电流平方算，故 x²/1＝16/x²。中间的平方数是 1 与 16 的正比例中项 4，x＝2 安，两次电热都变成前一组的 4 倍。"
+  },
+  "M100": {
+    "topic": "math.find-nearest-and-farthest-path-lengths-from-a-point-to-a-circle",
+    "peer": "physics.eight-lower-test-the-rigid-bar-and-fixed-pivot-assumptions",
+    "activity": "硬棒一端固定在 O，另一端可在平面内自由转一周，棒长 6 厘米。平面上标志 P 距 O 为 10 厘米。若记录的最短距离为 3 厘米，合理吗？",
+    "rubric": "不合理。棒端到 P 的最短距离为 10−6＝4 厘米，最远为 10＋6＝16 厘米，均在棒与 OP 共线时取得。应复查支点、棒长或测量。"
+  },
+  "M101": {
+    "topic": "math.find-parabola-line-intersections-by-equating-their-output-rules",
+    "peer": "physics.compare-motion-graph-steepness-only-on-the-same-distance-and-time-scales",
+    "activity": "两车从同处同时出发沿同向直线行驶。t 秒后甲走 t² 米、乙走 4t 米。出发后何时再次相遇？第 3 秒末谁在前？",
+    "rubric": "令 t²−4t＝t(t−4)＝0，排除出发时刻，4 秒时两车都走了 16 米。3 秒时差为 9−12＝−3 米，乙在前 3 米。"
+  },
+  "M102": {
+    "topic": "math.find-segment-orthographic-length-from-height-difference",
+    "peer": "physics.sk8u-water-lift",
+    "activity": "一段笔直上升的输水管长 130 米，起点海拔 40 米，终点海拔 90 米。水被提升多少米？平面图上这段管子的水平投影代表多远？",
+    "rubric": "提升高度为 90−40＝50 米。水平投影长 √(130²−50²)＝120 米。130 米是沿管道输送的距离。"
+  },
+  "M103": {
+    "topic": "math.find-the-locus-and-count-of-circle-centers-through-two-given-points",
+    "peer": "physics.sound-reflection-delay",
+    "activity": "两测点和同一反射点均在给定的平面内。两测点相距 24 米，分别向反射点发声，回声都在 0.10 秒后返回。声速按 340 米每秒计。有几个可能位置？",
+    "rubric": "单程距离为 340×0.10÷2＝17 米。目标在两点连线的垂直平分线上，半间距 12 米小于 17 米，所以连线两侧各有一个候选点。"
+  },
+  "M104": {
+    "topic": "math.find-the-peak-of-a-discrete-route-load-by-balancing-the-two-stop-counts",
+    "peer": "physics.size-two-bearing-strips-from-a-pressure-limit-and-check-load-sharing",
+    "activity": "单向列车有 9 站，每对先后站间运一箱。每箱重 100 牛，所有箱子经同一块板均匀压地，忽略板重。允许压强 5000 帕，板与地接触面积至少多大？",
+    "rubric": "第 k 站发车时有 k(9−k) 箱，k＝4、5 时并列最多，都是 20 箱。最大压力 2000 牛，面积至少 2000÷5000＝0.4 平方米。"
+  },
+  "M105": {
+    "topic": "math.find-the-symmetry-axis-and-angle-bisectors-of-a-two-tangent-figure",
+    "peer": "physics.set-a-plane-mirror-orientation-from-the-incident-and-required-outgoing-rays",
+    "activity": "从圆外 P 引切线 PA、PB，切点为 A、B，圆心为 O，∠APB＝70°。光从 A 到 P 后反射向 B。镜面应与 OP 成多少度？入射角多少？",
+    "rubric": "OA＝OB 且 PA＝PB，O、P 均在 AB 的垂直平分线上。OP 平分两条切线的夹角，正是法线，镜面与 OP 成 90°，入射角为 35°。"
+  },
+  "M106": {
+    "topic": "math.find-visible-step-edges-within-an-outer-silhouette",
+    "peer": "geography.gded8-upper-model",
+    "activity": "地形模型北向朝上，从西到东三个等宽平台依次高 6、4、2 厘米，南北两边对齐。俯视时矩形轮廓内应添几道棱线？这些线沿什么方向？",
+    "rubric": "添两道南北向棱线，分别对应 6 到 4、4 到 2 厘米的两次下降。它们把图分成自西向东逐级降低的三块。"
+  },
+  "M107": {
+    "topic": "math.fix-a-reproducible-trial-protocol-before-collecting-frequency-data",
+    "peer": "geography.gded7-upper-sample",
+    "activity": "要估计全镇学生步行上学的比例。小组只在镇中心一所学校调查，步行人数一过半就结束。怎样修改抽样和结束规则？",
+    "rubric": "从全镇学生名单中随机抽取预定的 100 人，按同一个问题逐人记录，未答另记。调查完这 100 人再统计，不因步行比例提前结束。原方案还漏掉了其他学校。"
+  },
+  "M108": {
+    "topic": "math.identify-a-return-time-separately-from-the-start-time-in-a-height-model",
+    "peer": "physics.select-a-common-reference-for-gravitational-potential-and-compare-mass-height",
+    "activity": "小球质量不变，高度 h＝2＋10t−5t²，单位为米和秒，以地面为零高度。离手后何时重力势能第一次回到离手时的值？",
+    "rubric": "初始高度为 2 米。令 h＝2，得 5t(2−t)＝0。t＝0 是离手时刻，另一个根 t＝2 秒才是返回时刻。"
+  },
+  "M109": {
+    "topic": "math.identify-right-triangle-side-roles-relative-to-a-selected-acute-angle",
+    "peer": "geography.gded7-upper-gables",
+    "activity": "合掌屋一面屋顶的剖面是直角三角形。屋脊比檐口高 4 米，两者水平相距 3 米，坡面长 5 米。求坡面与水平线夹角的正切，能用 4÷5 吗？",
+    "rubric": "正切为 4÷3。对边是高差 4 米，邻直角边是水平距离 3 米，5 米是斜边。4÷5 是该角的正弦。"
+  },
+  "M110": {
+    "topic": "math.identify-the-intercepted-arc-of-an-inscribed-angle-without-its-vertex",
+    "peer": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+    "activity": "轮缘上 B、C 间的短弧为 120°，A 在这段短弧内部。沿 ∠BAC 所对的弧从 B 转到 C，需要转多少圈？轮周长为 90 厘米。",
+    "rubric": "所对的弧不能含 A，应走 360°−120°＝240° 的长弧。转过 2/3 圈，轮缘路程为 90×2/3＝60 厘米。"
+  },
+  "M111": {
+    "topic": "math.infer-the-symmetry-axis-from-quadratic-coefficients-and-back",
+    "peer": "physics.read-vertical-energy-cycle-at-turning-point",
+    "activity": "记录显示小球在第 2 秒末由上升转为下降。拟合的高度为 h＝−5t²＋bt＋1，t 以秒计。b 应为多少？若起点升高 3 米而其余条件不变，转折会推迟吗？",
+    "rubric": "对称轴为 t＝−b/(−10)＝b/10，故 b＝20。只把常数项从 1 改为 4 不改变对称轴，仍在第 2 秒末转折。"
+  },
+  "M112": {
+    "topic": "math.intersection-height-of-crossed-segments",
+    "peer": "physics.sk8u-model-ray",
+    "activity": "两根竖杆立在水平地面，高 6 米和 3 米。两束直线光分别从各杆顶射向对方杆脚。两束光交点离地多高？",
+    "rubric": "设交点高 h 米，两脚间距为 d。由相似，垂足距矮杆脚为 dh/6，距高杆脚为 dh/3。相加等于 d，得 h＝2 米。"
+  },
+  "M113": {
+    "topic": "math.judge-a-turn-taking-rule-by-comparing-winning-outcome-shares",
+    "peer": "civics.check-opportunity-and-procedure-for-fairness",
+    "activity": "社团用两枚可区分的公平硬币决定谁先选展位，两币独立。两正面时甲先选，其余乙先选。这条规则公平吗？怎样只改一个结果使机会相等？",
+    "rubric": "正正、正反、反正、反反四种等可能。甲仅占 1/4。将反反也改判甲先选，则双方各有两种结果，机会各为 1/2。"
+  },
+  "M114": {
+    "topic": "math.locate-a-homothety-center-with-two-pairs-and-verify-the-rest-of-the-correspondence",
+    "peer": "physics.trace-a-ray-through-the-optical-center-of-a-thin-lens",
+    "activity": "近轴成像示意中，物点 (−20,1)、(−20,2) 分别成像在 (40,−2)、(40,−4)。过光心的光线不偏折。两组连线确定的光心在哪？",
+    "rubric": "对应连线的方程分别为 y＝−x/20 和 y＝−x/10，交于 (0,0)。两条直线不同，故候选光心唯一。"
+  },
+  "M115": {
+    "topic": "math.locate-a-rotation-center-from-intersecting-perpendicular-bisectors",
+    "peer": "physics.suke9-upper-fulcrum-motion",
+    "activity": "一根弯折硬杆在平面内绕固定点转动。标记 A 从 (3,0) 移至 (0,3)，B 从 (0,4) 移至 (−4,0)。求支点坐标。",
+    "rubric": "A 的两位置连线的垂直平分线是 y＝x，B 的是 y＝−x。交点 (0,0) 是支点，两个标记都相当于绕它逆时针转 90°。"
+  },
+  "M116": {
+    "topic": "math.locate-both-axis-intercepts-of-a-quadratic-graph-with-the-correct-coordinate-zero",
+    "peer": "physics.read-density-from-mass-versus-volume-slope-and-distinguish-an-empty-container-offset",
+    "activity": "量杯和液体总质量 m＝0.8V＋40，单位为克和立方厘米。图上两轴截距各表示什么？能在量杯实验中得到横轴交点吗？",
+    "rubric": "令 V＝0 得纵轴交点 (0,40)，即空杯 40 克。令 m＝0 得 (−50,0)。液体体积不能为负，因此横轴交点不在实验范围内。"
+  },
+  "M117": {
+    "topic": "math.locate-both-golden-section-candidates-on-a-line-segment",
+    "peer": "physics.sk8u-ruler-edge",
+    "activity": "纸条两端对着尺上的 12.0 和 112.0 毫米。较长一段约占全长的 0.618。未指定长段在哪边，两个分点读数各是多少？",
+    "rubric": "全长 100.0 毫米，两段约为 61.8 和 38.2 毫米。分别加起始读数 12.0 毫米，得 73.8 毫米和 50.2 毫米。"
+  },
+  "M118": {
+    "topic": "math.locate-the-center-of-a-circular-paper-disk-with-two-right-angle-placements",
+    "peer": "physics.measure-coin-diameter-and-circumference-with-contact-or-rolling",
+    "activity": "两平行挡板贴住圆片，间距 24 毫米。用直角尺把直角顶点放在圆周，两边各另交圆周于一点。两交点间应有多远？怎样用第二次摆放找圆心？",
+    "rubric": "直角所对的弦是直径，长 24 毫米。换个位置取得不同的直径，两条直径的交点就是圆心。若两次得到同一条直径，不能用两线相交的方法，但可以直接取这条直径的中点。"
+  },
+  "M119": {
+    "topic": "math.locate-the-midpoint-of-an-intercepted-arc-with-an-inscribed-angle-bisector",
+    "peer": "geography.gded7-upper-daily",
+    "activity": "在赤道圆上，短弧 BC 为 90°，A 在长弧上。M 在短弧内部，∠BAM＝∠MAC。模型每 24 小时转一周，转过弧 BM 需多久？BM 和 MC 两弦怎样比较？",
+    "rubric": "等圆周角所对的弧相等，因此弧 BM 为 45°，需 24×45÷360＝3 小时。等弧对应等弦，BM＝MC，但 M 在圆上而不在弦 BC 上。"
+  },
+  "M120": {
+    "topic": "math.match-end-segments-where-one-line-cuts-two-concentric-circles",
+    "peer": "geography.gded7-upper-scale",
+    "activity": "比例尺 1∶50000 的地图上，有两个同心圆围成的环带。一条直路依次与外圆、内圆、内圆、外圆交于 A、C、D、B。AC 长 1.2 厘米，CD 长 2 厘米。路在环带内共多长？",
+    "rubric": "由共同圆心向直路作垂线，垂足平分 AB 和 CD，故 DB＝AC。环带内共 2.4 厘米，实地为 2.4×50000 厘米，即 1.2 千米。"
+  },
+  "M121": {
+    "topic": "math.match-extended-triangle-sections-by-choosing-the-correct-rays-and-corresponding-bases",
+    "peer": "physics.sk8u-mohist-image",
+    "activity": "竖直物体在小孔前 12 厘米，平行光屏在孔后 18 厘米。物体上端比孔高 4 厘米，过孔光线打在光屏上何处？物面和屏面相距多少？",
+    "rubric": "由相似，像点距孔的水平线 4×18÷12＝6 厘米，且在下方。孔在两面之间，面间距离为 12＋18＝30 厘米。"
+  },
+  "M122": {
+    "topic": "math.match-segments-between-the-same-parallel-lines-on-two-transversals",
+    "peer": "geography.infer-missing-contour-levels-from-an-equal-vertical-interval",
+    "activity": "海拔 100、110、120 米的三条等高线画成平行直线。第一条测线上相邻图距依次为 2、3 厘米，第二条测线上前段为 4 厘米。后段多长？沿第二线哪段更陡？",
+    "rubric": "由平行线分线段成比例，2∶3＝4∶x，得 x＝6 厘米。两段高差均为 10 米，前段水平距离更短，前段更陡。"
+  },
+  "M123": {
+    "topic": "math.maximize-a-fixed-goal-angle-on-a-parallel-line-by-a-tangent-reference-circle",
+    "peer": "physics.straight-light-medium",
+    "activity": "在平面模型中，门两端 A、B 相距 8 米，观察者沿离门所在直线 4 米的平行路线行走。空气均匀，无遮挡。何处视角最大？",
+    "rubric": "以 AB 为直径的圆半径是 4 米，恰与路线相切。正对门中点的切点处视角为 90°，路线其余点在圆外，看同一线段的夹角小于 90°。"
+  },
+  "M124": {
+    "topic": "math.maximize-cube-count-under-feasible-view-constraints",
+    "peer": "physics.mass-per-volume",
+    "activity": "模型底面为两行两列，行最高层数为 3、2，列最高层数为 2、3。每块体积 10 立方厘米，密度 2 克每立方厘米。质量最多多少？",
+    "rubric": "各格不超过本行、本列上限的较小值。两行分别堆 2、3 和 2、2 层，满足全部峰值，共 9 块。每块 20 克，最多 180 克。"
+  },
+  "M125": {
+    "topic": "math.maximize-rectangle-on-triangle-base",
+    "peer": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+    "activity": "校园图比例尺为 1∶1000。等腰三角形地块图上底 8 厘米、高 4 厘米。矩形花圃一边在底上，对面两顶点在两腰上。实地面积最大是多少？",
+    "rubric": "图上花圃高 x 厘米时，宽为 8−2x。面积 x(8−2x)＝8−2(x−2)²，最大 8 平方厘米。图上 1 厘米代表 10 米，最大为 800 平方米。"
+  },
+  "M126": {
+    "topic": "math.measure-the-straight-displacement-of-a-point-after-a-quarter-turn",
+    "peer": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+    "activity": "半径 8 厘米的车轮绕固定轴转 90°，转轴经过圆心且垂直于轮面。轮缘标记走过的路程和起止两点的直线距离分别是多少？",
+    "rubric": "路程是周长的四分之一，即 4π 厘米。两条半径垂直，起止点直线距离为 √(8²＋8²)＝8√2 厘米。"
+  },
+  "M127": {
+    "topic": "math.minimize-closed-box-area-among-single-layer-aligned-cylinder-factor-pairs",
+    "peer": "physics.infer-average-foil-thickness-from-mass-density-and-area",
+    "activity": "直径 2 厘米、高 1 厘米的 12 个圆罐单层齐排装满封闭箱。比较 2×6 与 3×4。铝片体积 1.25 立方厘米，厚 0.01 厘米，忽略接缝和厚度对尺寸的影响，哪种够用？",
+    "rubric": "铝片可铺 125 平方厘米。两种底面分别为 4×12 和 6×8 平方厘米，六面面积为 96＋32＝128 和 96＋28＝124 平方厘米。仅 3×4 够用。"
+  },
+  "M128": {
+    "topic": "math.minimize-equal-peak-cube-stacks-with-shared-witnesses",
+    "peer": "chemistry.beijing9-lower-mass-volume",
+    "activity": "两行两列均占满，每行和每列最高都是 3 层。每块体积 1 立方厘米。用密度分别为 2.7 和 7.8 克每立方厘米的两种金属各做一个最省块的模型，质量相差多少？",
+    "rubric": "两堆 3 层放在对角格，另两格各 1 层即满足条件。每行至少一堆 3 层，故最少 8 块。两模型相差 8×(7.8−2.7)＝40.8 克。"
+  },
+  "M129": {
+    "topic": "math.model-three-sided-enclosures-with-a-wall-and-check-both-layouts",
+    "peer": "chemistry.compare-photovoltaic-installations-by-matched-output-period-and-area",
+    "activity": "两处矩形场地均靠墙，用 20 米围栏围其余三边。垂直墙的边分别长 3、5 米。假设水平光伏板铺满，某日发电分别为 42、45 千瓦时。哪处单位面积发电更多？",
+    "rubric": "平行墙的边分别长 14、10 米，对应面积 42、50 平方米。前者每平方米 1 千瓦时，后者 0.9 千瓦时，前者更高。"
+  },
+  "M130": {
+    "topic": "math.name-minor-major-and-semicircular-arcs-with-the-needed-waypoint",
+    "peer": "geography.xiang8-upper-journey-stages",
+    "activity": "圆形环湖路全长 12 千米。A 到 B 经 C 走短弧长 4 千米，经 D 走长弧。步行速度每小时 4 千米。行程单只写“沿弧 AB 走 2 小时”，怎样补全能避免走错？",
+    "rubric": "应写沿弧 ADB 行走。长弧为 12−4＝8 千米，用时 2 小时。沿弧 ACB 仅需 1 小时。"
+  },
+  "M131": {
+    "topic": "math.normalize-the-leading-coefficient-before-completing-a-square",
+    "peer": "physics.compare-rated-and-actual-power-using-the-device-terminal-values",
+    "activity": "模型中 U＝12−2I，电压用伏、电流用安。实际功率 UI＝16 瓦，用配方法求出两种工作电流和相应电压。",
+    "rubric": "−2I²＋12I−16＝0，除以 −2 得 I²−6I＋8＝0。配成 (I−3)²＝1，电流为 2 或 4 安，对应电压为 8 或 4 伏。"
+  },
+  "M132": {
+    "topic": "math.pep9b-old-chord",
+    "peer": "biology.microscope-estimate-size-from-scale-bar",
+    "activity": "照片上 5 毫米代表 10 微米。近似圆形的细胞半径在照片上为 10 毫米，弦长 12 毫米。求实际弦长及较小圆心角一半的正弦。",
+    "rubric": "实际弦长 24 微米，半径 20 微米。圆心到弦的垂线平分弦和较小圆心角，所以半角正弦为 12÷20＝0.6。"
+  },
+  "M133": {
+    "topic": "math.pep9b-old-cube",
+    "peer": "physics.light-ray-occlusion",
+    "activity": "棱长 6 厘米的正方体平放，水平的平行光沿底面对角线方向射向垂直于光的屏。影子有多宽、多高？",
+    "rubric": "上下两面都水平，高为 6 厘米。与光线垂直的另一条底面对角线完整投在屏上，故宽为 6√2 厘米。"
+  },
+  "M134": {
+    "topic": "math.pep9b-old-slider",
+    "peer": "physics.ohm-test-fixed-resistor",
+    "activity": "模拟图中横轴为电阻 R，纵轴为电流 I，I＝U/R。电压由 4 伏调到 10 伏，在 R＝2 欧处电流点移动多少？若同时把 R 增至 5 欧，电流也会这样变吗？",
+    "rubric": "固定 2 欧时电流从 2 安变为 5 安，点上移，对应电流增加 3 安。若同时变为 5 欧，末电流为 10÷5＝2 安，横坐标也变了，不能按同一竖线比较。"
+  },
+  "M135": {
+    "topic": "math.preserve-wire-length-while-reshaping-a-square-into-a-sector",
+    "peer": "physics.compare-conductor-resistance-by-isolating-length-area-and-material",
+    "activity": "长 20 厘米的均匀导线从正方形改弯成半径 4 厘米的扇形边界。两端绝缘不相接，不计缝隙。求扇形面积。同温下材料和截面不变，端到端的电阻会因面积变化而改变吗？",
+    "rubric": "弧长为 20−2×4＝12 厘米，扇形面积为 4×12÷2＝24 平方厘米。导线长度、材料和横截面积未变，电阻不变。"
+  },
+  "M136": {
+    "topic": "math.preserve-zero-factor-roots-when-a-variable-expression-is-cancelled",
+    "peer": "physics.distinguish-electric-work-from-resistive-heating-in-a-motor",
+    "activity": "纸面模型在 1 秒内的输入电能为 6I 焦，线圈发热为 2I² 焦，允许 I＝0。两者相等时电流可取哪些值？",
+    "rubric": "2I²−6I＝2I(I−3)＝0，得 I＝0 或 3 安。前者两项都是零，后者均为 18 焦。直接除以 I 会漏掉零电流。"
+  },
+  "M137": {
+    "topic": "math.prove-a-regular-polygon-remains-regular-when-its-side-midpoints-are-joined",
+    "peer": "physics.distinguish-a-rotating-component-from-a-fixed-frame-of-reference",
+    "activity": "转子端面是正六边形，转轴过中心。六条边的中点依次连成什么图形？转子转过 60° 后，一个红色中点和固定外壳上的刻线各怎样移动？",
+    "rubric": "各中点到中心等距，转过 60° 正好使每条边对应到相邻边，中点也依次对应，故连成正六边形。红点移到相邻中点原位，外壳刻线不动。"
+  },
+  "M138": {
+    "topic": "math.prove-an-inscribed-polygon-regular-when-its-successive-arcs-are-equal",
+    "peer": "geography.gded7-upper-daily",
+    "activity": "模型 24 小时匀速转一周，每隔 3 小时在赤道经过指针的位置做一记号。取一周内不同记号依次连成多边形。各边等长吗？每个内角多少度？",
+    "rubric": "共 8 点，等弧各为 45°，所以对应弦等长。每个内角所对的不含顶点的弧有 6 段，共 270°，内角均为 135°。"
+  },
+  "M139": {
+    "topic": "math.prove-that-a-line-through-a-half-turn-center-bisects-area",
+    "peer": "chemistry.compare-scrap-metal-collection-value-using-accepted-mass-and-unit-price",
+    "activity": "一块 4 千克的中心对称匀厚铜片沿过中心的直线切开，忽略损耗。第一份全部接收，第二份只接收一半质量。按每千克 50 元，实收多少元？",
+    "rubric": "半转使直线两侧一一对应，面积相等，两份各 2 千克。实际接收 2＋1＝3 千克，金额为 150 元。"
+  },
+  "M140": {
+    "topic": "math.prove-that-a-triangle-cross-section-is-parallel-from-matching-internal-side-ratios",
+    "peer": "geography.construct-a-contour-by-matching-elevations-and-keeping-the-interval",
+    "activity": "平面斜坡的三角形测区中，A 海拔 100 米，B、C 均为 160 米。沿 AB、AC 海拔都按距离均匀增加。120 米等高线交两边于 D、E，DE 与 BC 是否平行？",
+    "rubric": "同高点都升高 20 米，总高差均为 60 米，所以 AD/AB＝AE/AC＝1/3。由比例相等可知 DE∥BC。"
+  },
+  "M141": {
+    "topic": "math.prove-that-acute-angle-side-quotients-stay-fixed-across-similar-right-triangles",
+    "peer": "geography.contour-slope",
+    "activity": "同一均匀直坡的剖面上，每升高 8 米，水平前进 20 米。若升高 20 米，水平距离应为多少？为什么能沿用原来的比值？",
+    "rubric": "两段剖面三角形都有直角和相同坡角，由两角相等得相似。高差与水平距离的比为 8/20，故新水平距离为 20÷(8/20)＝50 米。"
+  },
+  "M142": {
+    "topic": "math.prove-the-diameter-is-the-longest-chord-using-the-equality-case",
+    "peer": "geography.distinguish-straight-map-distance-and-a-canal-route",
+    "activity": "地图上两码头都在半径 3 厘米的圆周上，图上 1 厘米代表 2 千米。记录称两码头相距 14 千米。若指直线距离，可能吗？若指航程呢？",
+    "rubric": "经圆心折行最多给出 3＋3＝6 厘米，即 12 千米的直线距离上限，直径才取等号。14 千米不能是直线距离，但弯曲河道的航程可以达到。"
+  },
+  "M143": {
+    "topic": "math.prove-the-half-turn-midpoint-characterization-for-a-pair-of-points",
+    "peer": "physics.jiaoke8-upper-pinhole",
+    "activity": "物面和光屏在针孔两侧各距孔 10 厘米，均垂直于主轴。物点在轴上方 3 厘米，像点却标在轴下方 2 厘米。标记正确吗？",
+    "rubric": "不正确。对应两点和孔共线，两侧轴向距离相等，孔平分两点连线。物点绕孔半转后应在轴下方 3 厘米。"
+  },
+  "M144": {
+    "topic": "math.prove-the-on-a-side-case-of-the-inscribed-angle-theorem",
+    "peer": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+    "activity": "轮周长 72 厘米，AB 为直径，O 为圆心，C 在轮缘，∠BAC＝30°。从 B 沿短弧转到 C，轮缘标记走了多少厘米？",
+    "rubric": "OA＝OC，故 ∠OAC＝∠ACO＝30°。∠BOC 是三角形 AOC 的外角，等于 60°。轮缘路程为 72×60÷360＝12 厘米。"
+  },
+  "M145": {
+    "topic": "math.prove-the-radius-to-the-tangent-point-perpendicular-by-uniqueness-of-contact",
+    "peer": "physics.lever-perpendicular-arm",
+    "activity": "转轴垂直轮面且通过圆心。轮半径为 0.2 米，沿切线拉力 15 牛。有人把切点以外的点当成从圆心向切线作垂线的垂足，算得力臂 0.15 米。哪里矛盾？正确力矩多大？",
+    "rubric": "若垂距小于半径，直线会与圆有两个交点，与相切矛盾。垂足就是切点，力臂为 0.2 米，力矩为 15×0.2＝3 牛米。"
+  },
+  "M146": {
+    "topic": "math.prove-third-side-equality-in-sss-similarity",
+    "peer": "physics.suke8-lower-tinycore",
+    "activity": "某三角形微结构三边为 3、4、5 微米。放大模型两条对应边为 6、8 厘米。另做一个同比例的辅助三角形，第三边多长？模型第三边若为 11 厘米，是否合格？",
+    "rubric": "6 厘米等于 60000 微米，倍率为 20000，第二边相符。辅助三角形第三边应为 5×20000 微米，即 10 厘米。11 厘米不符，三边不成同一比例。"
+  },
+  "M147": {
+    "topic": "math.prove-three-collinear-points-cannot-lie-on-one-circle",
+    "peer": "physics.suke9-upper-fulcrum-motion",
+    "activity": "有人记录同一杆端在平面内先后位于 (0,0)、(2,0)、(6,0)，并称它绕一个固定支点转动。能否成立？若三次位置不共线，支点候选有几个？",
+    "rubric": "不能。前两点和后两点连线的垂直平分线分别是 x＝1、x＝4，没有交点。若三点不共线，两条垂直平分线恰交于一点，支点候选唯一。"
+  },
+  "M148": {
+    "topic": "math.quadratic-discriminant-count",
+    "peer": "chemistry.compare-saturated-mass-fractions-at-a-solubility-intersection-and-check-sample-status",
+    "activity": "模拟数据中，0 至 20℃ 内两物质每百克水的溶解度分别为 20＋0.01t² 和 19＋0.2t 克。用判别式判断有几个温度使两种饱和溶液的溶质质量分数相等。",
+    "rubric": "同量水中饱和质量分数相等要求溶解度相等。化为 t²−20t＋100＝0，判别式为 0，唯一根 10℃ 在范围内，两者均为 21 克。"
+  },
+  "M149": {
+    "topic": "math.quadratic-zero-product",
+    "peer": "physics.pressure-contact",
+    "activity": "长方形支承板与地面完全接触，长宽分别为 x＋1 米和 x−1 米。压力 800 牛，平均压强 100 帕。求 x。",
+    "rubric": "面积为 800÷100＝8 平方米，故 (x＋1)(x−1)＝8，整理成 (x−3)(x＋3)＝0。x＝±3，因 x＞1，只能取 3。"
+  },
+  "M150": {
+    "topic": "math.read-a-frequency-table-by-lot-when-the-random-draw-selects-one-lot",
+    "peer": "biology.separate-moss-occupied-plot-frequency-from-moss-surface-cover",
+    "activity": "四块样方各分成 10 个等面积小格，苔藓完全覆盖的小格数依次为 0、2、2、8，其他格无苔藓。随机等可能抽一块，恰有两格覆盖的概率是多少？从全部小格等可能抽一格，抽中苔藓覆盖格的概率又是多少？",
+    "rubric": "两格覆盖的样方有两块，概率为 2/4＝1/2。若逐格抽取，抽中覆盖格的概率为 (0＋2＋2＋8)/40＝3/10，分母已改为格数。"
+  },
+  "M151": {
+    "topic": "math.read-ordered-vertex-and-side-correspondences-from-a-similarity-statement",
+    "peer": "geography.choose-the-most-detailed-scale-that-fits-two-paper-dimensions",
+    "activity": "实地三角形和图上三角形满足 △ABC∼△QRP。∠ABC＝90°，AB 长 600 米，BC 长 400 米，比例尺 1∶10000。矩形图框沿 QR 和 RP 两个方向分别限 7 厘米和 5 厘米，两边是否都放得下？",
+    "rubric": "AB 对应 QR，BC 对应 RP。图上 1 厘米代表 100 米，所以 QR 长 6 厘米，RP 长 4 厘米。分别小于 7 和 5 厘米，均放得下。"
+  },
+  "M152": {
+    "topic": "math.read-quadratic-coefficient-signs-from-the-axis-and-vertical-intercept",
+    "peer": "physics.jiaoke8-upper-mechanical",
+    "activity": "以地面为横轴，竖直向上为纵轴正方向。球从横坐标为零、高于地面的点向右飞出，轨迹 y=ax²+bx+c 先升后降，最高点在纵轴右边。它做哪类运动？三个系数各是什么符号？",
+    "rubric": "轨迹弯曲，属于曲线运动。开口向下得 a<0，起点高度 c>0，对称轴 x=−b/(2a)>0，所以 b>0。"
+  },
+  "M153": {
+    "topic": "math.read-signed-quadratic-coefficients-including-zero-terms",
+    "peer": "physics.suke9-lower-square",
+    "activity": "纸面模型中发热量 Q=I²Rt。电阻为 3 Ω，通电 4 s，发热 48 J。按原系数把求电流 I 的方程写成右边为零的形式，并读出三个系数。",
+    "rubric": "代入得 12I²=48，移项为 12I²−48=0。二次项系数为 12，一次项系数为 0，常数项为 −48。"
+  },
+  "M154": {
+    "topic": "math.read-the-absolute-reciprocal-constant-as-a-rectangle-or-half-rectangle-area",
+    "peer": "physics.recover-each-controlled-voltage-from-clusters-of-paired-current-resistance-products",
+    "activity": "记录约定反向电流为负，U=RI。以 R 和 I 为横纵坐标，点 (4,−1.5) 向两轴作垂线。矩形面积的数值是多少？I=k/R 中的 k 是多少？",
+    "rubric": "面积为 4×1.5=6。点在第四象限，乘积 RI 为负，所以 k=−6，对应电压为 −6 V。"
+  },
+  "M155": {
+    "topic": "math.read-the-cosine-of-an-acute-angle-as-adjacent-leg-over-hypotenuse",
+    "peer": "geography.contour-slope",
+    "activity": "同图两段直坡跨越相同高差。甲坡面长 50 m，水平距离 40 m，乙水平距离 30 m。甲坡角的余弦是多少？哪段等高线更密？",
+    "rubric": "甲坡角的邻边是 40 m，斜边是 50 m，余弦为 0.8。同样高差下乙的水平距离较短，乙段等高线更密。"
+  },
+  "M156": {
+    "topic": "math.read-the-sine-of-an-acute-angle-as-opposite-leg-over-hypotenuse",
+    "peer": "physics.suke9-upper-slope-efficiency",
+    "activity": "物重 60 N，沿斜面向上匀速拉动的力为 40 N。斜面长 5 m，高 2 m。求坡角正弦，并按“重力×升高量÷拉力做的功”求效率。",
+    "rubric": "正弦为 2/5。提升有用功为 60×2=120 J，拉力沿斜面做功 40×5=200 J，效率为 60%。"
+  },
+  "M157": {
+    "topic": "math.reason-about-the-next-independent-trial-after-a-run",
+    "peer": "biology.sex-chromosome-model-independent-events",
+    "activity": "模拟中每轮从两张等可能的 A、a 卡里抽一张，放回后充分打乱，各轮独立。连抽五次 A 后，第六次抽到 a 的机会会超过一半吗？",
+    "rubric": "不会。第六轮仍有两张等可能的卡，其中一张是 a，概率仍为 1/2。前五次的次序不改变第六轮的条件。"
+  },
+  "M158": {
+    "topic": "math.recognize-a-homothety-by-a-common-center-and-one-signed-multiplier",
+    "peer": "physics.jiaoke8-upper-pinhole",
+    "activity": "物面和屏面平行，分居针孔两侧，距孔分别为 10 cm 和 20 cm。物面上端比中轴高 3 cm，像点相对中轴在哪里？属于哪种位似？",
+    "rubric": "光沿穿过孔心的直线传播。像点在中轴下方 3×20÷10=6 cm，与物点分居孔心两侧，是异侧位似。"
+  },
+  "M159": {
+    "topic": "math.recognize-a-quadratic-equation-after-collecting-terms",
+    "peer": "physics.reconcile-a-power-display-and-a-paired-voltage-current-record",
+    "activity": "两次测量中，电压与电流的数值分别为 (x+2,x) 和 (x+1,x+1)，单位为 V 和 A。按 P=UI 令两次功率相等，所得是一元二次方程吗？",
+    "rubric": "不是。x(x+2)=(x+1)² 展开后两边都有 x²+2x，消去只剩 0=1。两次功率相差 1 W，不可能相等。"
+  },
+  "M160": {
+    "topic": "math.recognize-a-quadratic-function-after-simplifying-the-output-rule",
+    "peer": "physics.suke9-lower-pair-ui",
+    "activity": "在给定模型中，电流为 x A 时电压为 (8−mx) V。按 P=UI，功率何时是 x 的二次函数？若 m=0 又是什么函数？",
+    "rubric": "P=8x−mx²。m≠0 时二次项系数 −m 不为零。m=0 时电压固定为 8 V，P=8x，是正比例函数。"
+  },
+  "M161": {
+    "topic": "math.recognize-a-right-prism-by-the-direction-of-its-bases",
+    "peer": "physics.sk8u-shadow-model",
+    "activity": "不透明直三棱柱的底面是边长 3、4、5 cm 的三角形，侧棱长 9 cm。平行光沿侧棱射到与底面平行的屏上。影子的轮廓是什么，周长多少？",
+    "rubric": "每条侧棱的两端投到同一点，影子呈与底面全等的三角形。轮廓周长为 3+4+5=12 cm，侧棱的 9 cm 不计入。"
+  },
+  "M162": {
+    "topic": "math.recognize-sphere-views-by-equal-diameter-circles",
+    "peer": "geography.gded7-upper-seam",
+    "activity": "理想球形地球仪的赤道直径为 20 cm。沿地轴看，赤道投影为直径 20 cm 的圆。从赤道正前方和右方看，外轮廓直径分别量得 20 cm 和 18 cm。同一比例的三张正投影能吻合吗？",
+    "rubric": "不能。俯看时赤道形成外轮廓，另两个方向所见球的轮廓也应是直径 20 cm 的圆，右视图少了 2 cm。"
+  },
+  "M163": {
+    "topic": "math.recognize-the-circle-as-an-exact-distance-locus",
+    "peer": "physics.jiaoke8-upper-return",
+    "activity": "声源和接收器都在 O，声速取 340 m/s，回声往返用时 0.1 s。反射点与 O 在同一水平面。以米为单位、O 为原点，点 (8,15) 符合记录吗？",
+    "rubric": "声程是往返距离，单程为 340×0.1÷2=17 m。该点到 O 的距离为 √(8²+15²)=17 m，正好在候选圆周上。"
+  },
+  "M164": {
+    "topic": "math.recover-a-batch-success-count-from-cumulative-trial-records",
+    "peer": "biology.suke-r354-combine-class-counts-not-rates",
+    "activity": "遗传卡片模拟前两组合计 80 次，其中 33 次出现指定组合。加入第三组后合计 120 次，其中 51 次出现该组合。第三组的频率是多少？",
+    "rubric": "第三组试验 120−80=40 次，出现指定组合 51−33=18 次。频率为 18÷40=45%，不能直接把两个累计百分率相减。"
+  },
+  "M165": {
+    "topic": "math.recover-a-circular-arcs-radius-from-three-grid-points",
+    "peer": "biology.bnu-seven-lower-folio-35",
+    "activity": "示意图把细胞轮廓看作圆。残弧经过格点 (0,0)、(6,0)、(0,8)，每格代表 0.8 μm。圆心在哪里？它比同图直径 7 μm 的细胞大吗？",
+    "rubric": "两条直角边的中垂线相交于 (3,4)，半径为 5 格，直径为 10×0.8=8 μm，比另一个大 1 μm。"
+  },
+  "M166": {
+    "topic": "math.recover-a-complete-partition-on-a-second-transversal-from-total-length-and-ratio",
+    "peer": "geography.map-scale",
+    "activity": "四条平行界线依次截两条直路。第一条路的三段图长比为 2∶3∶5，第二条路三段共长 8 cm。地图比例尺为 1∶25000，第二条路中间一段实际有多长？",
+    "rubric": "平行线截得的对应段成比例，中段图长为 8×3/10=2.4 cm。实际长 2.4×25000=60000 cm，即 600 m。"
+  },
+  "M167": {
+    "topic": "math.recover-a-scaled-quadratic-rule-from-two-zeros-and-one-nonzero-value",
+    "peer": "physics.suke8-lower-football",
+    "activity": "足球离脚后的高度 y 与水平位置 x 满足二次函数，单位为米。球在 x=0 时从地面踢出，在 x=8 时落回地面，x=4 时高 2 m。求解析式，球在空中还受脚的推力吗？",
+    "rubric": "设 y=ax(x−8)，代入 (4,2) 得 −16a=2，所以 y=−x(x−8)/8。脚与球脱离后不再有脚的推力，球因惯性继续向前运动。"
+  },
+  "M168": {
+    "topic": "math.recover-a-signed-reciprocal-coefficient-from-one-valid-point",
+    "peer": "physics.suke9-upper-control-review",
+    "activity": "同一电压下按 I=k/R 记录。已核实电阻 4 Ω 时电流为 1.5 A。另两行是 6 Ω 配 1 A、8 Ω 配 0.8 A。按精确值哪行不合？",
+    "rubric": "k=4×1.5=6，对应电压为 6 V。6×1=6 合格，8×0.8=6.4 不合。8 Ω 时应是 0.75 A。"
+  },
+  "M169": {
+    "topic": "math.recover-an-arch-span-at-a-level-with-a-centered-coordinate-system",
+    "peer": "geography.xiang8-upper-raised-bed",
+    "activity": "以堤外地面为零，河床高 2 m，水深 3 m。桥拱横剖面为 y=9−x²/4，单位为米。水面与拱相交两点相距多少米？",
+    "rubric": "水面高度为 2+3=5 m。令 9−x²/4=5，得 x=±4，水平间距为 8 m。直接用水深代入会混淆起算面。"
+  },
+  "M170": {
+    "topic": "math.recover-an-unknown-stock-count-from-target-chance",
+    "peer": "biology.representation-gamete-random-union-fair",
+    "activity": "两袋各随机抽一张，每张等可能，两袋独立。甲袋 A 卡占一半，乙袋共 12 张。要使两袋都抽到 A 的概率为 1/8，乙袋该放几张 A 卡？设其余为 a 卡。",
+    "rubric": "设乙袋有 x 张 A 卡，则 (1/2)×(x/12)=1/8，解得 x=3。乙袋另放 9 张 a 卡，每轮后放回打乱以保持配比。"
+  },
+  "M171": {
+    "topic": "math.recover-the-linear-coefficient-from-one-root-and-the-product",
+    "peer": "physics.jiaoke8-upper-change",
+    "activity": "小车沿直线向前，经过起点标记时开始计时，前 3 s 的路程为 s=t²+bt，单位用米和秒。t=3 时走了 15 m。求 b，并比较前两秒内每秒的路程。",
+    "rubric": "方程 t²+bt−15=0 有根 3，故 9+3b−15=0，b=2。前 1 s 走 3 m，第 2 s 走 8−3=5 m，是变速运动。"
+  },
+  "M172": {
+    "topic": "math.reject-impossible-trigonometric-values-from-acute-angle-side-length-bounds",
+    "peer": "physics.locate-vertical-with-a-plumb-line-on-an-incline",
+    "activity": "重锤悬线与一根长 40 cm 的斜杆成锐角 θ。记录称杆两端的竖直高度差为 42 cm。用余弦判断这份记录是否可信。",
+    "rubric": "悬线给出竖直方向，按记录 cosθ=42/40=1.05。锐角的邻边短于斜边，余弦小于 1，需复核高度差或杆长。"
+  },
+  "M173": {
+    "topic": "math.reject-inconsistent-rotation-correspondences-even-when-radii-match",
+    "peer": "physics.suke9-upper-fulcrum-motion",
+    "activity": "在平面模型中，硬棒绕固定支点转过一个非零锐角，点 O 在转动前后位置不变。标记 A 到 O 的距离却从 8 cm 变成 9 cm。两条记录能同时成立吗？",
+    "rubric": "不能。非零锐角旋转中 O 是唯一固定点，即支点。A 与像点应到 O 等距，8 cm 与 9 cm 不等，O 不在两点连线的垂直平分线上。"
+  },
+  "M174": {
+    "topic": "math.relate-the-angle-between-two-tangents-to-the-central-angle-at-their-contact-points",
+    "peer": "physics.light-reflection-angle",
+    "activity": "圆形底座的两条切线 PA、PB 在 A、B 处与圆相切，∠AOB=120°。镜面沿 PA 放置。一束光沿平行于 PB 的方向射到 A。∠APB 和入射角各是多少？",
+    "rubric": "OA、OB 分别垂直于两条切线。四边形 OAPB 有两个直角，∠APB=360°−180°−120°=60°。光与镜面成 60°，与法线成 30°，所以入射角为 30°。"
+  },
+  "M175": {
+    "topic": "math.remove-repeat-identities-from-a-without-replacement-outcome-grid",
+    "peer": "biology.count-unique-algal-records-by-sample-id-across-image-views",
+    "activity": "三份样本 A、B、C 各有正面和侧面照片，按样本编号不放回抽两次并记顺序。有多少种结果？A 的正面照和侧面照能代表一次有效结果吗？",
+    "rubric": "第一份有 3 种，第二份有 2 种，共 6 种。A 的两张照片只对应一份样本，在有序表中属于应划去的 (A,A)。"
+  },
+  "M176": {
+    "topic": "math.restrict-line-circle-intersections-to-the-domain-of-a-segment-or-ray",
+    "peer": "physics.pinhole-map-ray-endpoints-to-the-limited-receiving-screen",
+    "activity": "在平面光路模型中，针孔为 (0,0)，出孔光沿 x 轴正向传播。圆弧屏在圆 (x−1)²+y²=9 上，只保留 x≥0 的部分。光能打到哪个点？",
+    "rubric": "令 y=0，解得 x=−2 或 4。前者既在针孔后向延长线上，也不在屏面范围内。有效落点为 (4,0)。"
+  },
+  "M177": {
+    "topic": "math.scale-corresponding-triangle-medians-altitudes-and-angle-bisectors-as-linear-distances",
+    "peer": "geography.convert-a-numeric-map-scale-to-ground-distance-with-the-same-units",
+    "activity": "比例尺 1∶5000 的地图上，三角形地块 A 到对边 BC 的高为 2.4 cm，B 到 AC 的高为 3 cm。实地 A 到 BC 所在直线的垂距是多少？",
+    "rubric": "应选从 A 引出的高。对应高与对应边按同一倍率换算，2.4×5000=12000 cm，即 120 m。另一条高对应的是 B。"
+  },
+  "M178": {
+    "topic": "math.select-the-best-allowed-sight-point-on-a-bounded-ray-after-checking-the-tangent-candidate",
+    "peer": "physics.jiaoke8-upper-distant",
+    "activity": "沿同一条直路走，风标的视角在离路口 12 m 前随距离增大而增大，过 12 m 后减小。只开放 15 至 24 m 这一段，含端点。应站哪里，用望远镜还是放大镜看远处的风标？",
+    "rubric": "全部可选位置都在视角递减的一侧，15 m 处视角最大。风标在远处，应用望远镜观察。"
+  },
+  "M179": {
+    "topic": "math.select-the-two-trajectory-branches-to-recover-horizontal-separation",
+    "peer": "physics.compare-shutter-durations-with-aperture-fixed-to-interpret-motion-blur",
+    "activity": "相机固定，像面轨迹为 y=9−(x−4)²，单位为毫米。球的像向右移动，快门在顶点左侧 y=5 时开启，在顶点右侧 y=0 时关闭。忽略球的大小，拖影横跨多远？",
+    "rubric": "开启时 x=4−2=2，关闭时 x=4+3=7。拖影的水平跨度为 7−2=5 mm，不能把弯曲轨迹的长度当作横向宽度。"
+  },
+  "M180": {
+    "topic": "math.separate-center-angle-circumradius-and-apothem-in-a-regular-polygon",
+    "peer": "physics.lever-perpendicular-arm",
+    "activity": "正六边形转盘边长 10 cm，中心到边中点的距离为 5√3 cm。转轴过中心且垂直盘面，只有两个力产生转矩。沿一条边施加 2 N 的力。反向转矩由力臂为 5 cm 的另一个力提供，平衡时该力多大？",
+    "rubric": "第一个力的力臂是边心距 5√3 cm，不能取半径 10 cm。按力与力臂乘积相等，2×5√3=F×5，得 F=2√3 N。"
+  },
+  "M181": {
+    "topic": "math.sh54-9a-constant-offset",
+    "peer": "physics.suke9-upper-potential-reference",
+    "activity": "一物体重 5 N。两张重力势能曲线在位置甲的读数为 8 J、18 J，在位置乙为 12 J、22 J。按势能等于物重乘相对高度，若只改了参考面，第二张的参考面怎样移动？",
+    "rubric": "两处纵差均为 10 J，符合整体上移。相对高度增加 10÷5=2 m，因此零势能参考面下降 2 m。这两处记录支持该解释。"
+  },
+  "M182": {
+    "topic": "math.sh54-9a-square-ratio",
+    "peer": "physics.suke9-upper-kinetic-evidence",
+    "activity": "滑板运动的模型为 E=av²，a 固定。速度为 2、3、4 m/s 时，动能依次记为 80、180、240 J。前两行已核实，第三行对吗？",
+    "rubric": "前两行给出 80÷4=180÷9=20。第三行应为 20×16=320 J，若取 240 J，反算得到 a=240÷16=15，与前两行不符。"
+  },
+  "M183": {
+    "topic": "math.sh54-9a-variable-degree",
+    "peer": "physics.suke8-lower-wire",
+    "activity": "金属丝半径 r、长度 L 都用厘米表示，体积 V=πr²L。固定 L=20 时 V 是 r 的几次函数？改成固定 r=0.1，体积为 2π cm³ 时 L 是多少？",
+    "rubric": "固定长度时 V=20πr²，是二次函数。固定半径时 V=0.01πL，是正比例函数。由 0.01πL=2π 得 L=200 cm。"
+  },
+  "M184": {
+    "topic": "math.simulate-a-specified-chance-with-equal-labeled-random-digits",
+    "peer": "biology.jishao-r357-finite-trials",
+    "activity": "模拟卡片模型中某性状出现的机会是 35%。每轮独立、等可能地抽取随机数 00 至 99。若从 00 起连续分配成功号码，末号应是多少？100 轮必有 35 次成功吗？",
+    "rubric": "00 至 34 共有 35 个号码，末号为 34。每轮机会为 35/100，100 轮的实际成功次数并不固定。"
+  },
+  "M185": {
+    "topic": "math.solve-a-reciprocal-output-threshold-separately-on-each-input-side",
+    "peer": "physics.ohm-test-fixed-resistor",
+    "activity": "模型中电压为 12 V，电阻 R>0，电流 I=12/R。记录仪只保留 2 A≤I<4 A 的数据。哪些电阻值会被保留？",
+    "rubric": "因 R>0，2≤12/R 得 R≤6，12/R<4 得 R>3。合起来是 3 Ω<R≤6 Ω，3 Ω 时电流恰为 4 A，应排除。"
+  },
+  "M186": {
+    "topic": "math.solve-a-right-triangle-from-the-hypotenuse-and-one-leg-while-preserving-angle-role",
+    "peer": "geography.gded7-upper-gables",
+    "activity": "合掌屋模型的对称屋顶横跨 6 m，每侧屋面从檐口到屋脊长 6 m。屋面与水平面夹角是多少？屋脊高出檐口多少？已知 cos60°=1/2。",
+    "rubric": "半跨为 3 m，坡角余弦为 3/6=1/2，坡角是 60°。高度为 √(6²−3²)=3√3 m。这个较陡的屋面有利于积雪下滑。"
+  },
+  "M187": {
+    "topic": "math.solve-a-right-triangle-from-two-legs-with-tangent-and-pythagoras",
+    "peer": "geography.read-terrace-bench-and-riser-against-the-original-slope",
+    "activity": "一段直坡改成梯田，两端位置不变。断面由 3 段各宽 4 m 的水平田面和 3 段各高 1 m 的竖直田埂交替组成。原坡角和坡面长分别是多少？已知 tan14°≈0.25。",
+    "rubric": "原坡高差 3 m、水平距离 12 m，正切为 3/12=0.25，所以坡角约 14°。原坡面长 √(12²+3²)=3√17 m，不能把田面与田埂长度直接相加。"
+  },
+  "M188": {
+    "topic": "math.solve-a-shifted-square-equation-by-taking-both-real-square-roots",
+    "peer": "physics.identify-the-density-maximum-in-water-cooling-data",
+    "activity": "同一份质量不变的水，体积随温度变化的课堂近似模型为 V=1000+0.01(t−4)²，0≤t≤8，温度用摄氏度、体积用毫升。体积为 1000.04、1000、999.99 时各有几个温度解？何时密度最大？",
+    "rubric": "依次有 (t−4)²=4、0、−1，故第一种为 2 ℃ 或 6 ℃，第二种只有 4 ℃，第三种无实解。同一份水在 4 ℃ 时体积最小，密度最大。"
+  },
+  "M189": {
+    "topic": "math.solve-an-equality-of-two-squares-by-keeping-both-sign-relations",
+    "peer": "physics.distinguish-sensor-range-change-from-path-length-after-a-turn",
+    "activity": "传感器只测物体到数轴原点的距离。两个物体的位置为 x+2 和 2x−1，单位为米。已知读数相同，解 (x+2)²=(2x−1)²，并说明哪些解表示物体分居两侧。",
+    "rubric": "同号支 x+2=2x−1 得 x=3，两者都在 5 m 处。相反数支 x+2=1−2x 得 x=−1/3，位置为 ±5/3 m，只有这一解表示分居两侧。"
+  },
+  "M190": {
+    "topic": "math.solve-both-leg-lengths-from-an-acute-angle-and-the-hypotenuse",
+    "peer": "physics.jiaoke8-upper-normal",
+    "activity": "一束光射向平面镜，入射角为 30°。取入射点前 12 cm 的光路，求它沿法线和沿镜面的投影长度。已知 sin30°=1/2，cos30°=√3/2。",
+    "rubric": "法线与光路成 30°，沿法线的投影为 12cos30°=6√3 cm，沿镜面的投影为 12sin30°=6 cm。"
+  },
+  "M191": {
+    "topic": "math.solve-for-the-hypotenuse-or-other-leg-when-one-leg-and-an-angle-are-known",
+    "peer": "geography.read-ground-angle-on-the-local-tangent-before-explaining-a-latitude-pattern",
+    "activity": "两地水平地面各立一根 3 m 高的竖杆。太阳光与当地水平面夹角分别是 30° 和 45°。已知 tan30°=√3/3，tan45°=1，哪处影子长，长多少？",
+    "rubric": "影长等于杆高除以夹角正切。两处影长分别为 3√3 m 和 3 m，30° 处长 3√3−3 m。"
+  },
+  "M192": {
+    "topic": "math.solve-regular-polygon-side-length-or-apothem-from-a-half-center-triangle",
+    "peer": "physics.eight-lower-track-equal-turns-but-different-rim-travel-with-a-wheel-and-axle",
+    "activity": "正方形转盘边长 8 cm，转轴垂直穿过中心。中心到边中点为 4 cm。转一周后，顶点比边中点多走多少厘米？",
+    "rubric": "顶点半径为 √(4²+4²)=4√2 cm。两点都转一周，路程差为 2π(4√2−4)=8π(√2−1) cm。"
+  },
+  "M193": {
+    "topic": "math.solve-triangle-side-contact-segments-using-its-three-equal-tangent-pairs",
+    "peer": "geography.xiang8-upper-journey-stages",
+    "activity": "旅行图上三角形步道 AB、BC、CA 分别长 90、100、110 m，内切圆的切点是休息站。游客从 A 沿 AB 到第一个休息站，按每分钟 50 m 行走要多久？",
+    "rubric": "设从 A、B、C 到各自相邻切点的距离为 x、y、z。由 x+y=90、y+z=100、z+x=110 得 2x=100。走 50 m 用 1 分钟。"
+  },
+  "M194": {
+    "topic": "math.solve-two-opposite-side-elevation-readings-by-splitting-a-known-baseline",
+    "peer": "geography.gded7-upper-height",
+    "activity": "两站海拔均为 300 m，相距 600 m。峰顶向两站所在水平面作垂线，垂足在两站之间的连线上。两站仰角的正切分别为 1 和 1/2。峰顶海拔多少？",
+    "rubric": "设峰顶比站点高 h 米。两段水平距离分别为 h 和 2h，故 3h=600，h=200。峰顶海拔为 300+200=500 m。"
+  },
+  "M195": {
+    "topic": "math.split-a-half-turn-coordinate-quadrilateral-into-triangles-on-its-axis-diagonal",
+    "peer": "geography.convert-both-map-dimensions-before-estimating-campus-green-area",
+    "activity": "校园图中绿地四个顶点依次为 (0,3)、(4,1)、(0,−3)、(−4,−1)。每格边长代表 5 m。绿地面积为多少？",
+    "rubric": "竖直对角线长 6 格，左右两个顶点离它各 4 格。总面积为 2×6×4÷2=24 平方格，每平方格 25 m²，故为 600 m²。"
+  },
+  "M196": {
+    "topic": "math.state-and-justify-reciprocal-monotonicity-on-one-branch-at-a-time",
+    "peer": "physics.convert-signed-optical-power-and-focal-length-in-metres",
+    "activity": "焦度 D=1/f。三片薄透镜的焦距依次为 −0.5 m、−0.25 m、0.25 m。有人说焦距依次增大，焦度就一定依次减小，怎样用数据核对？",
+    "rubric": "焦度依次是 −2、−4、4，单位为 m⁻¹。前两片同在负支，焦度减小。第三片为会聚透镜，转入正支，不能跨过零点沿用前一支的比较。"
+  },
+  "M197": {
+    "topic": "math.step-off-a-circles-radius-as-six-equal-hexagon-chords-with-a-compass",
+    "peer": "geography.gded7-upper-daily",
+    "activity": "地球自转模型规定 24 小时转一周。要在圆盘上标出每隔 4 小时的位置，怎样只用圆规和直尺作六个等距刻度，并说明理由？",
+    "rubric": "从圆周一点开始，圆规张开一个半径，沿同一方向连续截弦并连结相邻点。每条弦和两条半径构成等边三角形，圆心角为 60°，正好对应 24×60÷360=4 小时。"
+  },
+  "M198": {
+    "topic": "math.stop-a-quadratic-distance-model-when-the-moving-object-comes-to-rest",
+    "peer": "physics.suke8-lower-distance",
+    "activity": "车在反应阶段走了 8 m。刹车后前 5 s 内路程 s=10t−t²，t 以秒计，第 5 秒末停住。刹车开始后第 7 秒末，从发现情况起共走了多少米？",
+    "rubric": "停住时刹车路程为 10×5−5²=25 m，以后不再增加。加上反应阶段的 8 m，共 33 m。把 t=7 代入会超出适用时段。"
+  },
+  "M199": {
+    "topic": "math.test-candidate-quadratic-roots-and-use-a-known-root-as-a-constraint",
+    "peer": "geography.river-flow-product",
+    "activity": "流量等于平均流速与过水面积的乘积。模型中平均流速为 2 m/s，水深 x 米时过水面积为 x(x+b) 平方米。已知水深 2 m 时流量为 24 m³/s。求 b，并判断 x=3 是不是同一流量方程的根。",
+    "rubric": "由 2×2(2+b)=24 得 b=4。将 3 代入得 2×3×7=42 m³/s，与 24 不同，所以 3 不是根。"
+  },
+  "M200": {
+    "topic": "math.test-cube-view-feasibility-with-peak-witnesses",
+    "peer": "geography.gded7-upper-slice",
+    "activity": "两行两列的地形积木中，西列只有北格能放积木。西列最高层数要求为 5，北行最高层数要求为 4。能按记录搭成吗？每层代表 20 m。",
+    "rubric": "不能。西列只能由西北格达到 5 层，即相对高 100 m。该格又在北行，最多只能有 4 层即 80 m，两个方向的记录冲突。"
+  },
+  "M201": {
+    "topic": "math.test-for-consistent-randomizer-bias-by-comparing-independent-batches",
+    "peer": "biology.germination-vigor-sample-rate",
+    "activity": "随机抽取两批种子各三组，每组 100 粒，观察期和萌发标准相同。甲三组发芽 80、81、79 粒，乙为 82、94、93 粒。能说乙只偶然高过一次吗？能保证以后每组都更高吗？",
+    "rubric": "不能说只高过一次。乙的三组分别高出 2、13、14 个百分点，合计发芽率约 89.7%，高于甲的 80%。这是样本证据，不能保证每次抽样都更高。"
+  },
+  "M202": {
+    "topic": "math.test-four-concyclic-vertices-in-a-convex-quadrilateral-with-the-opposite-angle-converse",
+    "peer": "physics.jiaoke8-upper-echo",
+    "activity": "在同一水平面内，四块小反射板的位置依次组成凸四边形 ABCD。声速相同，信号均原路返回同一点。若 ∠A=76°、∠C=103°，四次往返时间能完全相等吗？",
+    "rubric": "若时间相等，四点到收发点的距离相等，必须共圆。所给对角和为 179°，与圆内接四边形对角互补矛盾。按精确值不可能完全等时。"
+  },
+  "M203": {
+    "topic": "math.test-right-triangle-similarity-from-the-hypotenuse-and-one-leg",
+    "peer": "physics.sk8u-shadow-question",
+    "activity": "水平路面上，两盏灯距地高度为 3 m、6 m。从灯到各自影端的直线长度为 5 m、10 m。灯的正下方到影端的水平距离是否也成 1∶2？",
+    "rubric": "是。用勾股定理算得水平距离分别为 √(25−9)=4 m 和 √(100−36)=8 m。两直角三角形的三组对应边之比都是 1∶2，所以两三角形相似。"
+  },
+  "M204": {
+    "topic": "math.test-sas-triangle-similarity-only-with-the-included-angle-between-scaled-sides",
+    "peer": "geography.replace-photo-detail-with-map-symbols-without-changing-relative-position",
+    "activity": "校园中 A 到 B、C 的直路长 40 m、60 m，∠BAC=70°。小图上相应的两段为 2 cm 和 3 cm，另标 ∠A′B′C′=70°。能据此用两边及夹角判相似吗？",
+    "rubric": "不能。长度倍率一致，但图上的 70° 标在 B′，不是两段的公共端点 A′。需要核实 ∠B′A′C′=70° 才满足这个判据。"
+  },
+  "M205": {
+    "topic": "math.test-sss-triangle-similarity-by-one-scale-on-all-three-legal-sides",
+    "peer": "geography.compare-map-coverage-and-detail-at-equal-paper-width",
+    "activity": "原地图上三个地标两两距离为 4、5、6 cm。缩印图按同样顺序量得 2、2.5、3.2 cm。是统一缩成一半吗？哪段应复测？",
+    "rubric": "新图与原图的对应比依次为 1/2、1/2、3.2/6。最后一个不等于 1/2。按统一缩印，原长 6 cm 的那段应为 3 cm，需复测。"
+  },
+  "M206": {
+    "topic": "math.trace-a-star-pattern-by-a-fixed-step-around-equally-spaced-circle-points",
+    "peer": "geography.solar-term-sequence-solar-year-and-clock-date",
+    "activity": "把二十四节气在周年圆盘上依次标为 0 至 23。每次向前走 6 格，从 0 起记录每次落点。几步第一次回到 0？若每次改走 5 格，能否走遍全部位置？",
+    "rubric": "走 6 格时依次落在 6、12、18、0，4 步回到起点，仅覆盖 4 个位置。5 与 24 互质，走 5 格时 24 步才首次返回，能覆盖全部位置。"
+  },
+  "M207": {
+    "topic": "math.track-a-horizontal-translation-of-a-parabola-through-its-input",
+    "peer": "physics.compare-motion-graph-steepness-only-on-the-same-distance-and-time-scales",
+    "activity": "甲车从 t=0 起按 s=t² 行驶，乙车晚 3 s 启动，启动后运动完全相同。乙的路程式是什么？甲前 2 s 与乙从第 3 秒末到第 5 秒末各走多少米？",
+    "rubric": "乙在 t≥3 时有 s=(t−3)²，顶点从 (0,0) 右移到 (3,0)。甲的路程增量 2²−0²=4 m，乙为 (5−3)²−0²=4 m。"
+  },
+  "M208": {
+    "topic": "math.track-an-oriented-solid-through-a-quarter-turn",
+    "peer": "geography.map-orientation-arrow",
+    "activity": "校园图原来上北下南，图书馆在操场右边，食堂在操场下方。把整张图顺时针转 90°，图书馆和食堂各在操场的哪一侧？食堂还在操场南面吗？",
+    "rubric": "原来的右变成下，原来的下变成左。图书馆在纸面下方，食堂在左侧。指北箭头现在向右，左侧就是南，实际方位没变。"
+  },
+  "M209": {
+    "topic": "math.track-congruence-and-cyclic-vertex-order-under-a-rotation",
+    "peer": "biology.bnu-seven-lower-folio-123",
+    "activity": "模型中肘点 O 固定，腕点 A、手背标记 B 随前臂转成 A′、B′。若 OA=24 cm、AB=6 cm、∠AOA′=35°，求 OA′、A′B′ 和 ∠BOB′。",
+    "rubric": "前臂作同一次刚性旋转，A 对应 A′，B 对应 B′。两段长度都不变，分别为 24 cm、6 cm，两个标记绕 O 都转了 35°。"
+  },
+  "M210": {
+    "topic": "math.transfer-equality-among-minor-arcs-chords-and-central-angles-in-equal-circles",
+    "peer": "geography.earth-rotation-longitude-local-solar-noon",
+    "activity": "沿赤道向东依次是 A、B、C，三点在同一段 90° 小弧上，A、C 为端点，直线弦 AB=BC。模型规定地球每小时向东转 15°，B 和 A 谁先到达当地正午，相差多久？",
+    "rubric": "等弦对等弧，两段圆心角各为 45°。B 在 A 以东，先到达当地正午，时间差为 45÷15=3 小时。"
+  },
+  "M211": {
+    "topic": "math.transform-a-linear-graph-by-substituting-the-coordinate-half-turn-rule",
+    "peer": "biology.rotated-letter",
+    "activity": "以视野中心为原点，等比例的方向图把标本线段 y=2x+1、0≤x≤2 绕原点转 180°。像线段的方程和横坐标范围是什么？",
+    "rubric": "端点 (0,1)、(2,5) 分别变为 (0,−1)、(−2,−5)。所以像线段为 y=2x−1，−2≤x≤0，原来右上方的点到了左下方。"
+  },
+  "M212": {
+    "topic": "math.translate-a-parabola-vertically-by-adding-to-its-output",
+    "peer": "biology.show-biosphere-height-and-water-depth-with-one-sea-level-zero",
+    "activity": "一条海岸观察线上的岩面相对原海面高度为 y=(x−2)²−1，单位为米。海面上升 2 m，岩面和附着生物不动。相对新海面的最低点在哪里？x=4 处的生物露出水面多少？",
+    "rubric": "新式为 y=(x−2)²−3，最低点为 (2,−3)。x=4 时高度为 4−3=1 m，即高于新海面 1 m。"
+  },
+  "M213": {
+    "topic": "math.translate-an-increasing-row-stack-into-a-triangular-total-model",
+    "peer": "physics.infer-one-small-length-from-several-identical-parts-without-counting-gaps",
+    "activity": "实验员先取 1 片薄片，再取 2 片，每次比上次多 1 片，共取了 36 片。按顺序一共取了几次？全部紧密叠放总厚 9 mm，平均每片多厚？",
+    "rubric": "设取了 n 次，首尾配对得 n(n+1)/2=36，即 n(n+1)=72，正整数解为 8。单片平均厚度为 9÷36=0.25 mm。"
+  },
+  "M214": {
+    "topic": "math.translate-sines-cosines-and-tangents-between-the-complementary-angles-of-one-right-triangle",
+    "peer": "physics.jiaoke8-upper-bend",
+    "activity": "光线入射时与界面成 35°，折射后与界面成 50°。按法线读入射角和折射角，哪一个更大？把入射角的正弦写成已知角的余弦。",
+    "rubric": "入射角为 90°−35°=55°，折射角为 90°−50°=40°，所以入射角较大。互余角交换对边与邻边，sin55°=cos35°。"
+  },
+  "M215": {
+    "topic": "math.use-an-exterior-angle-to-find-the-sum-of-intercepted-arcs-at-crossing-chords",
+    "peer": "physics.set-a-plane-mirror-orientation-from-the-incident-and-required-outgoing-rays",
+    "activity": "圆周上 A、B、C、D 按顺序排列，弦 AC、BD 交于 P。光从 A 射到 P 再反射向 B。弧 AB 为 80°，弧 CD 为 40°。法线与射线 PA 夹角多大？",
+    "rubric": "∠APB 是三角形 APD 的外角，等于 ∠ADP+∠PAD。两角分别对着弧 AB 和 CD，故 ∠APB=(80°+40°)/2=60°。法线平分 PA 与 PB 的夹角，所以与 PA 成 30°。"
+  },
+  "M216": {
+    "topic": "math.use-equal-step-second-differences-to-test-and-recover-quadratic-curvature",
+    "peer": "physics.sk8u-apple-trace",
+    "activity": "某下落实验以 0.2 s 为间隔，四次测得累计下落距离为 0、0.2、0.8、1.8 m。若 s=at²+bt+c，二阶差分等于 2a 乘时间步长的平方。求 a，并判断下落是否越来越快。",
+    "rubric": "各段下落 0.2、0.6、1.0 m，二阶差分都为 0.4 m。由 0.4=2a×0.2² 得 a=5。相等时间内路程依次增大，说明下落越来越快。"
+  },
+  "M217": {
+    "topic": "math.use-repeated-simulation-runs-to-check-an-enumerated-probability",
+    "peer": "biology.jishao-r357-card-possibilities",
+    "activity": "四格分别标 AA、Aa、aA、aa，只有 aa 表现为浅色。用 0 至 3 的等可能随机数独立模拟，按顺序对应四格。记录是 3、2、0、1、2、3、3、1。浅色理论机会和本次频率各是多少？",
+    "rubric": "浅色只对应号码 3，理论概率是 1/4。记录中 3 出现 3 次，频率为 3/8。重新按相同映射计数可复核结果，八次记录不要求恰好达到理论比例。"
+  },
+  "M218": {
+    "topic": "math.use-root-sum-and-product-to-infer-signs-or-symmetric-values",
+    "peer": "physics.suke9-upper-balance-table",
+    "activity": "杠杆一侧的力为 x N、力臂为 (10−x) cm，另一侧力矩为 21 N·cm。0<x<10。若两个平衡方案的力值为 x₁、x₂，求 x₁²+x₂²。",
+    "rubric": "平衡时 x(10−x)=21，整理得 x²−10x+21=0。两根 3 和 7 都可行。由根的和与积，平方和为 10²−2×21=58，单位为 N²。"
+  },
+  "M219": {
+    "topic": "math.use-rotated-triangle-correspondence-to-derive-a-new-angle-or-length",
+    "peer": "physics.predict-output-motion-from-a-rotated-plane-mirror-with-a-fixed-incident-ray",
+    "activity": "入射点固定，原来从入射点看向光源的射线位于法线逆时针一侧 35°。镜面顺时针转 10°，入射光不变。新入射角是多少？反射光转了多少度？",
+    "rubric": "法线也顺时针转 10°，新入射角为 35°+10°=45°。新反射光在新法线顺时针一侧 45°，相对原法线为 55°，比原来的 35° 顺时针多转 20°。"
+  },
+  "M220": {
+    "topic": "math.use-the-line-of-centers-as-the-perpendicular-bisector-of-a-common-chord",
+    "peer": "physics.distinguish-echo-frequency-change-from-two-way-sound-travel-times",
+    "activity": "两站和同一目标在同一平面内。两站 O、P 相距 6 m。信号速度为 340 m/s，两站各自发出并收到原路回波，用时都为 1/34 s。目标距直线 OP 多远？能判定它在哪一侧吗？",
+    "rubric": "单程距离均为 340÷34÷2=5 m。两站到两个候选点分别等距，OP 垂直平分公共弦。由 √(5²−3²)=4，两个候选点各距直线 4 m，分居两侧。仅靠计时不能定侧。"
+  },
+  "M221": {
+    "topic": "math.use-the-outer-to-inner-similarity-scale-to-compute-a-remainder-region",
+    "peer": "geography.trace-settlement-expansion-by-comparing-the-built-edge-and-land-use-in-successive-maps",
+    "activity": "同一比例尺下，旧建成区为三角形，全部包含在新的相似三角形建成区内，对应边长比为 3∶5。新建成区总面积为 75 公顷。新增面积多少？",
+    "rubric": "旧区与新区面积比为 9∶25，旧区面积为 75×9/25=27 公顷。新增面积为 75−27=48 公顷。"
+  },
+  "M222": {
+    "topic": "math.validate-a-rotation-by-equal-radii-and-one-signed-angle",
+    "peer": "physics.check-whether-a-fiber-bundle-preserves-the-order-of-image-points",
+    "activity": "光纤束两端按同一朝向读图。输入标记 A 在中心正上 2 格，B 在正右 3 格。输出 A 在正右 2 格，B 在正上 3 格。能否仅用整幅图绕中心一次旋转解释？",
+    "rubric": "不能。A 要顺时针转 90°，B 要逆时针转 90°。虽然两个标记到中心的距离都保留了，转角却不一致，需再查对应位置。"
+  },
+  "M223": {
+    "topic": "math.validate-an-assembled-paper-model-against-all-target-views",
+    "peer": "geography.match-a-geography-tool-to-the-question",
+    "activity": "上北下南的阶梯地形纸模，底层东西宽 5 格、南北深 4 格。设计中第二层贴北边，实物却贴南边，其他尺寸不变。只从正南方看能发现吗？还应从哪两个方向复核？",
+    "rubric": "从南方正看，前后位置被压在一起，可能看不出错位。俯视可核对第二层靠北还是靠南，再从西侧正看检查南北方向的高低顺序。"
+  },
+  "M224": {
+    "topic": "math.verify-a-shared-half-turn-center-from-all-paired-midpoints",
+    "peer": "physics.sk8u-mohist-image",
+    "activity": "等距小孔成像示意中，物面与像屏的横坐标分别是 −4 和 4。两组对应点为 (−4,3) 与 (4,−3)，(−4,−2) 与 (4,4)。它们能同时通过同一个小孔成像吗？",
+    "rubric": "第一组中点为 (0,0)，第二组为 (0,1)。等距条件下每一对的连线中点都必须是孔心，中点不同，不能来自同一个孔。"
+  },
+  "M225": {
+    "topic": "math.verify-that-tangent-equals-sine-divided-by-cosine-for-the-same-acute-angle",
+    "peer": "physics.suke9-upper-climb-height",
+    "activity": "楼梯坡角 θ 满足 sinθ=3/5、cosθ=4/5，水平跨度 8 m。重 500 N 的人用 15 s 沿楼梯向上走完全段。仅计克服重力做功，平均功率多大？",
+    "rubric": "同一斜边消去后 tanθ=(3/5)÷(4/5)=3/4。升高量为 8×3/4=6 m，平均功率为 500×6÷15=200 W。"
+  },
+  "M226": {
+    "topic": "math.write-an-auditable-optimization-result-with-a-defined-feasible-set-and-an-independent-check",
+    "peer": "physics.size-a-storage-energy-window-separately-from-output-power",
+    "activity": "电源可用能量 120 Wh，最大输出 50 W。甲、乙、丙三台电热器都按电能全部转化为热量计算，功率分别为 40、50、60 W。只选一台连续工作 2 小时，目标是供热最多。怎样独立复核最优选择？",
+    "rubric": "逐项算耗能为 80、100、120 Wh，丙虽刚好用尽能量，却超过 50 W。乙达功率上限且可行。另算可供热量上界 50×2=100 Wh，乙达到上界，在三个方案中最优。"
+  },
+  "E001": {
+    "topic": "english.lujiao-pep-wusi-nine-whole-distinct-social-view",
+    "peer": "chinese.translate-dramatic-intention-into-performable-stage-directions",
+    "activity": "Mia: “They liked my dance!” Leo: “She must be thinking about the prize.” 给 Mia 加一条表示高兴的英文动作提示，不改台词。哪句话只是猜想？",
+    "rubric": "例如 (Mia smiles and claps her hands.)。笑和拍手能表演出喜悦。想到奖品是 Leo 的推测，Mia 只说了别人喜欢她的舞蹈。"
+  },
+  "E002": {
+    "topic": "english.lujiao-pep-wusi-nine-whole-distinct-verdict",
+    "peer": "chinese.classical-apology-context",
+    "activity": "短文写“客误取人伞，归而谢之。主人曰：无妨”。英文短剧增加一句。Guest: “I’m sorry.” Host: “It’s all right. You may borrow it today.” “谢”在这里是什么意思？哪句英文才给出了许可？",
+    "rubric": "客人误拿伞后归还，主人说无妨，可见“谢”是道歉。It’s all right. 表示谅解，You may borrow it today. 才是同意今天借用。"
+  },
+  "E003": {
+    "topic": "english.question-word-to-infinitive-fit-the-missing-decision",
+    "peer": "chinese.question-form-response",
+    "activity": "研学卡上有“两条路走哪条”和“在哪里集合”两项。把它们分别写成 We need to decide 后的英文短语，再把 “At the east gate.” 配给其中一项。",
+    "rubric": "可写 which route to take 和 where to meet。At the east gate. 说明集合地点，回答第二项，没有说明走哪条路。"
+  },
+  "E004": {
+    "topic": "english.sh9-food-find-end-rhyme-by-sound-and-check-the-word-still-fits-the-poem",
+    "peer": "chinese.classic-translation",
+    "activity": "原意是“孩子们收好帆，赶在天黑前回家”。首行是 We packed the sail and left the bay. 第二行 We all got home in the light of ___. 可选 day、play、night。哪个词能与 bay 押韵又保留原意？排除另外两个词。",
+    "rubric": "选 day。day 与 bay 押韵，in the light of day 表示天还亮着。play 也押韵，但不合句意。night 既不押韵，也不符合天黑前到家的原意。"
+  },
+  "E005": {
+    "topic": "english.sh9-love-classify-preposition-pairs-by-the-head-word-in-english",
+    "peer": "chinese.sort-examples-by-word-function-rather-than-spelling",
+    "activity": "中文“我有一个计划”和“我计划出发”里的“计划”词性相同吗？再把 We have a plan for Friday. 和 We plan for the future. 中的 plan for 按中心词归类，写出依据。",
+    "rubric": "两组都先是名词、后是动词。“一个”和 a 限定名词，两个第二句里的“计划”和 plan 都作谓语。不能看到 for 就把两处都归入动词搭配。"
+  },
+  "E006": {
+    "topic": "english.she54-nine-lower-clause-information",
+    "peer": "chinese.choose-question-form-by-expected-response",
+    "activity": "校报记者收到两个回答 “Yes, it does.” 和 “At six.”。分别补全 I wonder ___ the club opens on Fridays. 和 I wonder ___ the club opens on Fridays. 让前句问是否开放、后句问开放时间。为什么不能把 does 提到 the club 前？",
+    "rubric": "前句用 whether 或 if，后句用 when 或 what time。一个核实是否开放，另一个询问时刻。两处都是宾语从句，应用 the club opens 的陈述语序。"
+  },
+  "E007": {
+    "topic": "english.she54-nine-lower-effect-preview",
+    "peer": "geography.junior-climate-trend-baseline-and-spatial-coverage",
+    "activity": "英文报道先列 Warmer springs，再列 Earlier flowering。材料甲是昨天的最高气温，乙是同一果园连续三十年的春季均温和开花日期。用英语写一个沿标题顺序提出的问题，选一份材料并说明它能否单独证明因果。",
+    "rubric": "例如 Do warmer springs make the trees flower earlier? 选乙，可按年份对照同一果园春季均温与开花日期。即使二者同时变化，还须考察品种、灌溉等因素，单凭相关性不能断定因果。"
+  }
+}
