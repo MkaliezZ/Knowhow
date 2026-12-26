@@ -1,6 +1,6 @@
 # Windows Codex 开发交接
 
-> 当前主分支请先读 [R747 科学对照](../R747/README.md)和 [R746 分册核查](../R746/README.md)。正式版参见 [R744 开发交接](../R744/README.md)、[进度清单](../R744/state.json)和[接手提示](PROMPT.md)。下文及本目录 state.json 保留为旧版记录。
+> 当前主分支请先读 [R748 科学、物理与生物](../R748/README.md)、[R747 科学对照](../R747/README.md)和 [R746 分册核查](../R746/README.md)。正式版参见 [R744 开发交接](../R744/README.md)、[进度清单](../R744/state.json)和[接手提示](PROMPT.md)。下文及本目录 state.json 保留为旧版记录。
 
 
 ## 无头 Edge 测试

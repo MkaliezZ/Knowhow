@@ -19,15 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R747 (development)
+## Current status · R748 (development)
 
-The core graph contains **27,434 topics**, **156,882 diagnostic questions** and **57,664 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 500 diagnostic questions.
+The core graph contains **27,434 topics**, **156,888 diagnostic questions** and **57,664 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 500 diagnostic questions.
+
+**R748 science, physics and biology** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R748/Knowhow-R748-handoff.zip) · [Guide](handoff/R748/README.md) · [Pair index](handoff/R748/review.csv)
+
+The workbook contains **99 pairs and 198 questions**. It adds 26 science questions and six biology questions. The physics review checks 83 existing Grade 8 pairs against 18 curriculum entries and moves two plane mirror questions out of the convex lens entry. The teacher guide includes 95 same-subject and 33 cross-subject review suggestions. Open `index.html` and search for `PH082` to see the mirror questions, sources and answers. Share only the `student` folder for offline practice and printing.
+
+Five science pairs use the originally listed volumes. Eight use other volumes and leave the original entries open. Three biology pairs use PDF page positions in the same edition of a WHO Q&A with no printed page numbers. [204 source-specific entries remain open](handoff/R748/remaining.json). The math and English banks and the R744 release are unchanged.
 
 **R747 science textbook and curriculum references** · [Download the offline teacher guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R747/Knowhow-R747-handoff.zip) · [Guide](handoff/R747/README.md) · [Page index](handoff/R747/review.csv)
 
 We checked **39 printed pages in 16 science textbooks** and corrected or expanded five sets of page references. All 31 pairs (62 questions) now have a curriculum entry shared by both questions in each pair. Extract the archive and open `index.html`. Search for `V169` to find the Grade 3 activity on changes in shape on page 31. For `V162`, compare environmental conditions on page 49 of the standards with structure and function on page 59.
 
-The guide lists the [original curriculum references](handoff/R747/standards.json) separately from textbook pages. [212 source-specific entries](handoff/R746/remaining.json) remain open. The [21 in Grades 1–9 math and English](handoff/R743/editions.md) include 20 activities in the new Grade 6 PEP English book and one math web page. Both question banks and the R744 release are unchanged.
+The guide lists the [original curriculum references](handoff/R747/standards.json) separately from textbook pages. At the R747 snapshot, [212 source-specific entries](handoff/R746/remaining.json) remained open. The [21 in Grades 1–9 math and English](handoff/R743/editions.md) include 20 activities in the new Grade 6 PEP English book and one math web page. Both question banks and the R744 release are unchanged.
 
 **R746 page-based practice by review grade** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R746/Knowhow-R746-handoff.zip) · [Guide](handoff/R746/README.md) · [Review table](handoff/R746/review.csv)
 
@@ -289,6 +295,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R748 handoff](handoff/R748/README.md) · [Offline science, physics and biology workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R748/Knowhow-R748-handoff.zip) · [Pair index](handoff/R748/review.csv)
 - [R747 handoff](handoff/R747/README.md) · [Offline science teacher guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R747/Knowhow-R747-handoff.zip) · [Page index](handoff/R747/review.csv)
 - [R746 handoff](handoff/R746/README.md) · [Offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R746/Knowhow-R746-handoff.zip) · [Review table](handoff/R746/review.csv)
 - [R745 handoff](handoff/R745/README.md) · [Offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R745/Knowhow-R745-handoff.zip) · [Review table](handoff/R745/review.csv)

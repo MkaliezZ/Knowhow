@@ -30,7 +30,7 @@ R746 = {'V068': (106, 10, 10), 'V097': (104, 10, 12), 'V102': (3, 11, 11),
 
 
 def partition():
-    """Reconstruct the live gap set without rewriting any R745 record."""
+    """Reconstruct the R746 gap set without rewriting any R745 record."""
     old = read(ROOT / 'handoff/R745/remaining.json')
     prior = {r['id']: r for r in old}
     pages = read(ROOT / 'handoff/R746/pages.json')
@@ -50,6 +50,30 @@ def partition():
     return prior, pages, current
 
 
+def partition_r748():
+    """Only practice in the original book can close an R746 gap."""
+    _, _, old = partition()
+    prior = {r['id']: r for r in old}
+    batch = ROOT / 'handoff/R748'
+    pages = read(batch / 'pages.json')
+    alternates = read(batch / 'alternates.json')
+    remaining = read(batch / 'remaining.json')
+    resolved = {r['id'] for r in pages}
+    other = {r['id'] for r in alternates}
+    if (len(resolved) != len(pages) or len(other) != len(alternates) or resolved & other
+            or not resolved or not other or not (resolved | other) <= prior.keys()
+            or remaining != [r for r in old if r['id'] not in resolved]):
+        raise ValueError('R748 must remove exactly the original-book placements from R746')
+    for row in pages + alternates:
+        code = row['id']
+        before = prior[code]
+        same_book = (row['name'], row['volume']) == (before['edition'], before['volume'])
+        if (same_book != (code in resolved) or row['subject'] != before['subject']
+                or row['topic'] != before['topic']):
+            raise ValueError(f'{code}: wrong R748 book or gap identity')
+    return prior, pages, alternates, remaining
+
+
 def check_coverage(executable):
     volumes = json.loads(subprocess.check_output([executable, 'coverage', '--by-volume'], cwd=ROOT))
     by_book = {}
@@ -60,11 +84,13 @@ def check_coverage(executable):
             raise ValueError(f'Duplicate volume in CLI coverage: {book}')
         by_book[book] = row
         gaps.extend((*book, key) for key in row['missing_practice_topic_ids'])
-    _, additions, remaining = partition()
+    _, additions, _ = partition()
+    _, original, alternate, remaining = partition_r748()
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
-    if not len(remaining) == len(expected) == len(gaps) == len(actual) == 218 - len(R746) or actual != expected:
-        raise ValueError(f'Expected {218 - len(R746)} distinct gaps, got {len(gaps)} CLI rows. '
+    count = 218 - len(R746) - len(original)
+    if not len(remaining) == len(expected) == len(gaps) == len(actual) == count or actual != expected:
+        raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
 
     # The science placement uses an unnumbered illustration. Geography has a
@@ -77,7 +103,7 @@ def check_coverage(executable):
     pages = read(ROOT / 'handoff/R745/pages.json')
     if len(pages) != 9 or {row['id'] for row in pages} != PRINTED.keys():
         raise ValueError('Expected the nine resolved R745 placements')
-    for row in pages + additions:
+    for row in pages + additions + original + alternate:
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']
@@ -125,7 +151,8 @@ def page_records(pages, prior, printed, subjects, ordinary, case_count):
                      if all(b.get(f) == row[f] for f in ('name', 'volume', 'chapter', 'location', 'reference'))]
             if (len(books) != 1 or not has_page(books[0])
                     or topic['editions'].index(books[0]) != row['index'] or books[0]['unit'] != row['unit']
-                    or page_numbers(books[0])[0] != str(printed[code]) or row['printed'] != printed[code]
+                    or page_numbers(books[0])[0] != ('' if printed[code] is None else str(printed[code]))
+                    or row['printed'] != printed[code]
                     or books[0]['diagnostic_questions'] != pair):
                 raise ValueError(f'{code}: wrong printed page or chapter pool')
             book = books[0]
@@ -141,7 +168,7 @@ def page_records(pages, prior, printed, subjects, ordinary, case_count):
                         and key in s['topics'] and set(pair) <= set(s['questions'])]
             if len(sections) != 1:
                 raise ValueError(f'{code}: pair not in the recorded curriculum section')
-            wrong = topic['grade'] if not lo <= topic['grade'] <= hi else lo - 1
+            wrong = topic['grade'] if not lo <= topic['grade'] <= hi else (lo - 1 if lo > 1 else hi + 1)
             for grade in range(lo, hi + 1):
                 cases.append((dict(row, edition=book), grade, wrong))
     if len(cases) != case_count or bank.keys() != wanted:

@@ -1,0 +1,246 @@
+[
+  {
+    "id": "V044",
+    "subject": "地理",
+    "topic": "geography.china-water-resources-total-overlap-uses-and-seasonal-access",
+    "edition": "水利部（水行政主管部门转载）（选修配套原始资料）",
+    "volume": "2025年《中国水资源公报》发布",
+    "kind": "web",
+    "same_edition_printed": false,
+    "reason": "烟台市水利局转载的是发布消息，原站在要闻栏目刊登同题稿。两页可核正文，未见新闻稿同版分页原件。水利部的年度公报属于所发布的报告，不能给消息稿补页码。",
+    "sources": [
+      {
+        "url": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html#content",
+        "sha256": "8fb6a1bd1341a674555a2d9bcf64151dae9fd9831b3384c0fc1a879eb3afd47d",
+        "locator": "烟台市水利局转载 · content · 2025年水资源总量与用水量段",
+        "title": "2025年《中国水资源公报》发布",
+        "date": "2026-06-30 16:35",
+        "printed": null,
+        "pdf": null,
+        "previous_sha256": "7480b5d74d2a55edf7470fd6fb6b97e07d7482e0e3ec183c3ea1a6aa9e4dcc00",
+        "same_bytes": false,
+        "check": "网页第一个水资源量数据段和供用水量段。单位均为亿立方米。资源总量27229.3由地表水26034.0与地下水不重复量1195.3相加。农业用水3683.8在用水总量5944.5中占62.0%。本次HTML字节与旧登记摘要不同，下面另据同日来源逐字比对正文。"
+      },
+      {
+        "url": "https://www.chinawater.com.cn/yw/202606/t20260630_1072656.html",
+        "sha256": "063b1a80f2b8a54f6bd62e25d4e69a5e2ece4ba69126f548e682d390c95bdbac",
+        "title": "2025年《中国水资源公报》发布",
+        "date": "2026-06-30",
+        "printed": null,
+        "pdf": null,
+        "locator": "中国水利网站 · 要闻 · 同题原稿",
+        "check": "两页去标签、解码HTML实体并去空白后，截取“近日，水利部发布了”起至“（按可比价计算）。”止，757个字符完全一致。只验证该段正文，不能确定历史HTML字节变动原因。",
+        "comparison_sha256": "edf6584697d80066bd323faf6dbcb41c43b12f4963716b847cadc20960681489"
+      }
+    ],
+    "excluded": [
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/pc/attachement/202607/01/09f0ca24-cf36-4adf-9c6a-65defbf8ecce.pdf#page=1",
+        "reason": "主库同点另列的2026年7月1日人民日报海外版第2版是其他报道，不用作原发布稿页码。"
+      }
+    ],
+    "teacher_comparison": [
+      {
+        "title": "中国水资源公报2025",
+        "publisher": "中国水利水电出版社",
+        "url": "http://www.mwr.gov.cn/sj/tjgb/szygb/202606/P020260629575584931085.pdf#page=6",
+        "sha256": "fa6e63ce33231c940f0858293710bc7ecd7b01c2b03434363636cf2b303e8c88",
+        "pdf": 6,
+        "printed": 1,
+        "locator": "一、概述 · 全国水资源量、供水量与用水量",
+        "scope": "同页可核资源总量27229.3、地表26034.0、地下8105.6、地下与地表不重复量1195.3，以及全国用水总量5944.5和农业用水3683.8，单位均为亿立方米。按用水总量计算农业用水占比约62.0%。",
+        "counts_as_original_page": false,
+        "author": "中华人民共和国水利部编",
+        "version": "2026年6月第1版第1次印刷",
+        "isbn": "978-7-5226-4559-9",
+        "copyright_leaf": 3
+      },
+      {
+        "title": "中国水资源公报2025",
+        "publisher": "中国水利水电出版社",
+        "url": "http://www.mwr.gov.cn/sj/tjgb/szygb/202606/P020260629575584931085.pdf#page=16",
+        "sha256": "fa6e63ce33231c940f0858293710bc7ecd7b01c2b03434363636cf2b303e8c88",
+        "pdf": 16,
+        "printed": 11,
+        "locator": "（四）水资源总量首段和图5",
+        "scope": "分列地表、地下、地下与地表不重复量及总量。图5是分区水资源总量与多年平均值的比较，不是农业用水占比图。",
+        "counts_as_original_page": false,
+        "author": "中华人民共和国水利部编",
+        "version": "2026年6月第1版第1次印刷",
+        "isbn": "978-7-5226-4559-9",
+        "copyright_leaf": 3
+      },
+      {
+        "title": "中国水资源公报2025",
+        "publisher": "中国水利水电出版社",
+        "url": "http://www.mwr.gov.cn/sj/tjgb/szygb/202606/P020260629575584931085.pdf#page=17",
+        "sha256": "fa6e63ce33231c940f0858293710bc7ecd7b01c2b03434363636cf2b303e8c88",
+        "pdf": 17,
+        "printed": 12,
+        "locator": "表5 · 2025年水资源一级区水资源总量 · 全国行",
+        "scope": "地表水资源量26034.0加地下水与地表水资源不重复量1195.3，得到27229.3亿立方米。不能把地下水全量8105.6重复叠加。",
+        "counts_as_original_page": false,
+        "author": "中华人民共和国水利部编",
+        "version": "2026年6月第1版第1次印刷",
+        "isbn": "978-7-5226-4559-9",
+        "copyright_leaf": 3
+      },
+      {
+        "title": "中国水资源公报2025",
+        "publisher": "中国水利水电出版社",
+        "url": "http://www.mwr.gov.cn/sj/tjgb/szygb/202606/P020260629575584931085.pdf#page=26",
+        "sha256": "fa6e63ce33231c940f0858293710bc7ecd7b01c2b03434363636cf2b303e8c88",
+        "pdf": 26,
+        "printed": 21,
+        "locator": "四、水资源开发利用 · （二）用水量 · 图12下方正文",
+        "scope": "全国农业用水量3683.8亿立方米，占全国用水总量5944.5亿立方米的62.0%。上方两图讲供水，不能当分项用水比例图。",
+        "counts_as_original_page": false,
+        "author": "中华人民共和国水利部编",
+        "version": "2026年6月第1版第1次印刷",
+        "isbn": "978-7-5226-4559-9",
+        "copyright_leaf": 3
+      }
+    ]
+  },
+  {
+    "id": "V048",
+    "subject": "地理",
+    "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+    "edition": "生态环境部（选修配套原始资料）",
+    "volume": "2025年第四季度和1—12月全国地表水环境质量状况",
+    "kind": "web",
+    "same_edition_printed": false,
+    "reason": "2026年1月28日的通报同时报告第四季度和全年。图与附表采用网页插图，未见同题正式分页版。另册年度公报只便于核对全年指标及不同统计范围，不能给季度通报补页码。",
+    "sources": [
+      {
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+        "sha256": "42865f30a33153befd04f13e83527d5045310a56458ac00968534b67684b2d77",
+        "locator": "总体情况 · 图1及重点湖（库）水质状况及营养状态",
+        "title": "生态环境部公布2025年第四季度和1—12月全国地表水环境质量状况",
+        "date": "2026-01-28 11:08:00",
+        "printed": null,
+        "pdf": null,
+        "previous_sha256": "42865f30a33153befd04f13e83527d5045310a56458ac00968534b67684b2d77",
+        "same_bytes": true,
+        "check": "通报中第四季度和全年均列3641个考核断面，水质优良比例依次为91.5%和91.4%。重点湖库水质样本依次208和209个，营养状态样本依次202和204个。"
+      }
+    ],
+    "excluded": [
+      {
+        "url": "https://www.mee.gov.cn/hjzl/shj/dbsszyb/202601/t20260130_1143298.shtml",
+        "reason": "2026年1月30日所列《2025年12月全国地表水水质月报》为单月月报，与季度和年度合并通报的统计期、发布日均不一样。"
+      }
+    ],
+    "teacher_comparison": [
+      {
+        "title": "2025中国生态环境状况公报",
+        "publisher": "生态环境部",
+        "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=39",
+        "sha256": "093784208ef1993cd6a68bd649626aa0e4103444732dae53636589e26a2b709a",
+        "pdf": 39,
+        "printed": 35,
+        "locator": "二、水生态环境 · （一）地表水生态环境质量 · 1.全国地表水水质 · 图2-1及其页下注",
+        "scope": "正文按2025年实际监测的3634个国控断面列优良比例91.4%，图2-1给出2024年的90.4%。页下注说明十四五共布设3641个，实际监测3634个。通报所称考核断面数不可直接改写成实测数。",
+        "counts_as_original_page": false
+      },
+      {
+        "title": "2025中国生态环境状况公报",
+        "publisher": "生态环境部",
+        "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=59",
+        "sha256": "093784208ef1993cd6a68bd649626aa0e4103444732dae53636589e26a2b709a",
+        "pdf": 59,
+        "printed": 55,
+        "locator": "3.湖泊（水库）水质 · 3.1 总体状况",
+        "scope": "全年水质监测209个重要湖库，Ⅰ至Ⅲ类占78.5%。这是按湖库个数统计，不能用断面数作分母。",
+        "counts_as_original_page": false
+      },
+      {
+        "title": "2025中国生态环境状况公报",
+        "publisher": "生态环境部",
+        "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=60",
+        "sha256": "093784208ef1993cd6a68bd649626aa0e4103444732dae53636589e26a2b709a",
+        "pdf": 60,
+        "printed": 56,
+        "locator": "3.1 总体状况续页首段",
+        "scope": "全年开展营养状态监测的为204个湖库。年度水质监测与营养状态监测样本量不同，不用209替代204。",
+        "counts_as_original_page": false
+      }
+    ]
+  },
+  {
+    "id": "V049",
+    "subject": "地理",
+    "topic": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+    "edition": "生态环境部（选修配套原始资料）",
+    "volume": "2026年1月例行新闻发布会情况通报",
+    "kind": "web",
+    "same_edition_printed": false,
+    "reason": "该页面是2026年1月28日发布会情况通报，未找到相同版式的分页原件。专题空气质量发布稿、年度公报可交叉核对数据，各自不能作为发布会的印刷页。",
+    "sources": [
+      {
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+        "sha256": "ebb1234a62bbaa5dcb8a3b47b99839c13f41d8965bab5793abf21f2241237bb2",
+        "locator": "情况通报 · 第二节 · 空气质量全国段及重点区域段",
+        "title": "1月例行新闻发布会最新情况通报",
+        "date": "2026-01-28 16:00:00",
+        "printed": null,
+        "pdf": null,
+        "previous_sha256": "ebb1234a62bbaa5dcb8a3b47b99839c13f41d8965bab5793abf21f2241237bb2",
+        "same_bytes": true,
+        "check": "第二节分开列全国339城和京津冀及周边2+36城。PM₂.₅年度均值分别为28.0和37.3微克每立方米，平均重度及以上污染天数比例分别为0.9%和1.0%。"
+      }
+    ],
+    "excluded": [
+      {
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142783.shtml",
+        "reason": "通报第二节链接的专题稿另列12月及全年，1—12月全国段和京津冀及周边地区段可交叉核对上述四个值，但属另一篇网页。"
+      }
+    ],
+    "teacher_comparison": [
+      {
+        "title": "2025中国生态环境状况公报",
+        "publisher": "生态环境部",
+        "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=12",
+        "sha256": "093784208ef1993cd6a68bd649626aa0e4103444732dae53636589e26a2b709a",
+        "pdf": 12,
+        "printed": 8,
+        "locator": "一、大气环境 · 全国环境空气质量 · 1.2 各级别天数比例",
+        "scope": "全国339城优良天数比例平均为88.1%，扣除沙尘异常超标天后为89.3%。两种处理方式不宜混算。",
+        "counts_as_original_page": false
+      },
+      {
+        "title": "2025中国生态环境状况公报",
+        "publisher": "生态环境部",
+        "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=14",
+        "sha256": "093784208ef1993cd6a68bd649626aa0e4103444732dae53636589e26a2b709a",
+        "pdf": 14,
+        "printed": 10,
+        "locator": "2.主要污染物 · 2.1 PM₂.₅",
+        "scope": "全国339城PM₂.₅年均浓度的平均值为28.0微克每立方米，同比下降4.4%。这是浓度指标，不能代替重度及以上天数比例。",
+        "counts_as_original_page": false
+      },
+      {
+        "title": "2025中国生态环境状况公报",
+        "publisher": "生态环境部",
+        "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=24",
+        "sha256": "093784208ef1993cd6a68bd649626aa0e4103444732dae53636589e26a2b709a",
+        "pdf": 24,
+        "printed": 20,
+        "locator": "（二）重点区域环境空气质量 · 1.京津冀及周边地区 · 1.1 各级别天数比例",
+        "scope": "该区域重度污染天数比例0.9%，严重污染天数比例0.1%，合计1.0%。这里的0.9%仅指区域重度，与发布会中全国重度及以上的0.9%范围不同。",
+        "counts_as_original_page": false
+      },
+      {
+        "title": "2025中国生态环境状况公报",
+        "publisher": "生态环境部",
+        "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=26",
+        "sha256": "093784208ef1993cd6a68bd649626aa0e4103444732dae53636589e26a2b709a",
+        "pdf": 26,
+        "printed": 22,
+        "locator": "1.2 主要污染物 · 图1-20",
+        "scope": "京津冀及周边地区PM₂.₅年均浓度平均值为37.3微克每立方米，12月为63.9微克每立方米。各月与年度指标不可混用。",
+        "counts_as_original_page": false
+      }
+    ]
+  }
+]

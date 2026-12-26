@@ -1,0 +1,369 @@
+[
+  {
+    "id": "V030",
+    "topic": "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication",
+    "subject": "化学",
+    "title": "追溯化学论文中的实测数据并辨认独立验证",
+    "grade": 12,
+    "topic_grade": 12,
+    "edition": "多伦多大学化学研究阅读指南（选修拓展）",
+    "volume": "CHM395: Research Project in Chemistry",
+    "kind": "web",
+    "status": "网页原文可核，未取得同版固定分页原件",
+    "publisher": "多伦多大学图书馆 CHM395 课程指南，页面元数据作者 Madeline Gerbig。",
+    "source": {
+      "url": "https://guides.library.utoronto.ca/chm395/evaluate-sources",
+      "sha256": "8b47999037813040d3057055ef1108f347a647bd71b1a7c43de0ab0c4b1eb0cf",
+      "locator": "Evaluating Information Sources 中作者、数据、方法与结论两处问答。",
+      "printed": null,
+      "pdf": null
+    },
+    "comparison": {
+      "r739_sha256": "8b47999037813040d3057055ef1108f347a647bd71b1a7c43de0ab0c4b1eb0cf",
+      "normalized_text_sha256": "3915d65d118091115f2eb7bb06816d0d8cb769ea50ac3f55ebded91db2f263eb",
+      "same_text": true,
+      "method": "两次页面均移除脚本、样式和标签，解码字符实体后合并空白，再逐字比对。"
+    },
+    "search": "按作者姓名、CHM395、评价来源栏目检索大学图书馆与校方开放库。正文为网页，未检得作者发布的同版固定页码文本。",
+    "rejected": [
+      {
+        "url": "https://onesearch.library.utoronto.ca/sites/default/public/copyright/deceptivejournals_checklist_082018.pdf",
+        "reason": "原页链接为期刊识别清单，非本课来源评价指南的分页版。"
+      }
+    ],
+    "standard": "moe-senior-chemistry-2025",
+    "standard_title": "普通高中化学课程标准日常修订版（2017年版2025年修订）",
+    "section": "选修系列3 发展中的化学科学 · 系列学业要求3（第 61 页）",
+    "outcome": "追溯化学论文中的实测数据并辨认独立验证。",
+    "standard_sources": [
+      {
+        "url": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=64",
+        "printed": 61,
+        "pdf": 64,
+        "sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+        "locator": "选修系列3学业要求第3项，阅读、分析及点评研究文献。"
+      }
+    ],
+    "scope": "指南可支持追溯原始数据、方法和结论。独立样本和对照设计属于题设中的进一步核查。",
+    "pairs": [
+      {
+        "questions": [
+          "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.q2",
+          "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.q4"
+        ],
+        "answers": [
+          "C",
+          "C"
+        ],
+        "basic_reason": "同一原始图表被两篇报道引用，独立数据仍为一份。",
+        "transfer_reason": "原比较另有厚度差，正确评论要求先匹配纸板材质和厚度再比较。",
+        "r739": false
+      },
+      {
+        "questions": [
+          "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r739-web-chm395-basic",
+          "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r739-web-chm395-transfer"
+        ],
+        "answers": [
+          "B",
+          "C"
+        ],
+        "basic_reason": "单位换算不能补出温度，应沿图注回查对应论文原表。",
+        "transfer_reason": "对原照片复算与独立获得新数据不同，仅后者增加独立测量证据。",
+        "r739": true
+      }
+    ],
+    "additional_standard": {
+      "section": "附录1 · 核心素养4 科学探究与创新意识 · 水平4（第 91 页）",
+      "questions": [
+        "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.q2",
+        "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.q4"
+      ],
+      "source": {
+        "url": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=94",
+        "printed": 91,
+        "pdf": 94,
+        "sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+        "locator": "附录1核心素养4科学探究与创新意识的水平4，评价方案并反思已有结论。"
+      },
+      "scope": "仅原有第一组两题另登此条，不能据此将第二组也记入水平4。"
+    }
+  },
+  {
+    "id": "V031",
+    "topic": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+    "subject": "化学",
+    "title": "用单程和全流程两套分母读循环利用率",
+    "grade": 12,
+    "topic_grade": 12,
+    "edition": "科罗拉多大学工程课程（选修拓展）",
+    "volume": "LearnChemE",
+    "kind": "web",
+    "status": "网页原文可核，未取得同版固定分页原件",
+    "publisher": "科罗拉多大学博尔德分校 LearnChemE 课程组。",
+    "source": {
+      "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+      "sha256": "c06ae1d1e2eb934ca298f1ac851728235f05c4d923fc12e9136acb74e4858d03",
+      "locator": "Recycle Mass Balances 的 Screencasts 页，Important Equations 下的 Overall conversion 与 Conversion in reactor。",
+      "printed": null,
+      "pdf": null
+    },
+    "comparison": {
+      "r739_sha256": "e189d6c63ccbd8bc51aa37d506e058348237d37994cfd8ca80712d7dfd768a86",
+      "normalized_text_sha256": "7eff34d718f278a3098f7d3af32d629251171885988160614a3176c123c12fea",
+      "same_text": true,
+      "method": "两次页面均移除脚本、样式和标签，解码字符实体后合并空白，再逐字比对。"
+    },
+    "search": "按模块名、讲解页题名、原视频编号和首题首句检索课程组与学校公开资料。只见网页、视频和分开的自学模块，未检得同一讲解页的固定分页稿。",
+    "rejected": [
+      {
+        "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-introduction/",
+        "reason": "同模块导读，另为独立网页。"
+      },
+      {
+        "url": "https://youtu.be/K7cd3At6LUA",
+        "reason": "正文嵌入的视频，播放时间不能作为页码。"
+      }
+    ],
+    "standard": "moe-senior-chemistry-2025",
+    "standard_title": "普通高中化学课程标准日常修订版（2017年版2025年修订）",
+    "section": "选修系列1 实验化学 · 内容建议主题3 化工生产过程模拟实验（第 53 页）",
+    "outcome": "沿流程图辨认反应、分离和循环物流的角色。用单程和全流程两套分母读循环利用率。按有效运行时间和产出库存比较间歇与连续模拟流程。",
+    "standard_sources": [
+      {
+        "url": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=56",
+        "printed": 53,
+        "pdf": 56,
+        "sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+        "locator": "选修系列1内容建议主题3，依据资料复原与模拟生产流程。"
+      }
+    ],
+    "scope": "在给定稳态记录中分别核对单程与全流程的统计边界，双公式是课堂拓展，课标没有逐式规定。",
+    "pairs": [
+      {
+        "questions": [
+          "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.learncheme-r227-boundaries-basic",
+          "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.learncheme-r227-boundaries-transfer"
+        ],
+        "answers": [
+          "B",
+          "D"
+        ],
+        "basic_reason": "按入口80份、出口44份计算，单程消耗36份，占45%。",
+        "transfer_reason": "同样消耗72份，单程按120份计为60%，全流程按90份计为80%。",
+        "r739": false
+      },
+      {
+        "questions": [
+          "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-basic",
+          "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-transfer"
+        ],
+        "answers": [
+          "A",
+          "B"
+        ],
+        "basic_reason": "21份分别除以50份和35份，得到42%与60%。",
+        "transfer_reason": "每小时转化36摩尔，反应器入口72摩尔，扣除48摩尔新料后回流为每小时24摩尔。",
+        "r739": true
+      }
+    ]
+  },
+  {
+    "id": "V032",
+    "topic": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+    "subject": "化学",
+    "title": "沿流程图辨认反应、分离和循环物流的角色",
+    "grade": 12,
+    "topic_grade": 12,
+    "edition": "科罗拉多大学工程课程（选修拓展）",
+    "volume": "LearnChemE",
+    "kind": "web",
+    "status": "网页原文可核，未取得同版固定分页原件",
+    "publisher": "科罗拉多大学博尔德分校 LearnChemE 课程组。",
+    "source": {
+      "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+      "sha256": "c06ae1d1e2eb934ca298f1ac851728235f05c4d923fc12e9136acb74e4858d03",
+      "locator": "Recycle Mass Balances 的 Screencasts 页，标题后第一道流程文字题。",
+      "printed": null,
+      "pdf": null
+    },
+    "comparison": {
+      "r739_sha256": "e189d6c63ccbd8bc51aa37d506e058348237d37994cfd8ca80712d7dfd768a86",
+      "normalized_text_sha256": "7eff34d718f278a3098f7d3af32d629251171885988160614a3176c123c12fea",
+      "same_text": true,
+      "method": "两次页面均移除脚本、样式和标签，解码字符实体后合并空白，再逐字比对。"
+    },
+    "search": "与 V031 属同一网页。原题区分新料、分离出口及返回料，同系列模拟页和例题页有各自内容，未检得同题同版印刷页。",
+    "rejected": [
+      {
+        "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-example-problems/",
+        "reason": "系列中的其他例题网页，不替代本题段落。"
+      },
+      {
+        "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-simulations/",
+        "reason": "独立的交互模拟页，未提供原讲解页页脚。"
+      }
+    ],
+    "standard": "moe-senior-chemistry-2025",
+    "standard_title": "普通高中化学课程标准日常修订版（2017年版2025年修订）",
+    "section": "选修系列1 实验化学 · 内容建议主题3 化工生产过程模拟实验（第 53 页）",
+    "outcome": "沿流程图辨认反应、分离和循环物流的角色。用单程和全流程两套分母读循环利用率。按有效运行时间和产出库存比较间歇与连续模拟流程。",
+    "standard_sources": [
+      {
+        "url": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=56",
+        "printed": 53,
+        "pdf": 56,
+        "sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+        "locator": "选修系列1内容建议主题3，依据资料复原与模拟生产流程。"
+      }
+    ],
+    "scope": "原文以文字描述流程，课堂图示、分支和数值由题设给定，限于辨认连接关系和统计去向。",
+    "pairs": [
+      {
+        "questions": [
+          "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.learncheme-r227-streams-basic",
+          "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.learncheme-r227-streams-transfer"
+        ],
+        "answers": [
+          "C",
+          "A"
+        ],
+        "basic_reason": "丙箭头由分离段返回上游，表示回流。",
+        "transfer_reason": "原回流箭头改成外排后，入口不能继续标为接收两股物料。",
+        "r739": false
+      },
+      {
+        "questions": [
+          "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-basic",
+          "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-transfer"
+        ],
+        "answers": [
+          "C",
+          "A"
+        ],
+        "basic_reason": "乙区分物质种类，丙只分流，其中一支返回上游。",
+        "transfer_reason": "每小时16摩尔中有10摩尔转化、2摩尔外排，回流4摩尔，新料12摩尔。",
+        "r739": true
+      }
+    ]
+  },
+  {
+    "id": "V033",
+    "topic": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration",
+    "subject": "化学",
+    "title": "用最大输出功率和有效储能量判断储能任务是否匹配",
+    "grade": 12,
+    "topic_grade": 12,
+    "edition": "美国能源信息署（选修拓展）",
+    "volume": "Batteries perform many different functions on the power grid",
+    "kind": "web",
+    "status": "网页原文可核，未取得同版固定分页原件",
+    "publisher": "美国能源信息署 Today in Energy，2018年1月8日，主要撰稿人 April Lee。",
+    "source": {
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+      "sha256": "e7bb446f7dd895d16b2398a9bc2f59c39c0c9af065447e522e68ec488eb37c6e",
+      "locator": "正文连续列出 Power capacity or rating 和 Energy capacity，下段用 duration 比较容量、功率与时长。",
+      "printed": null,
+      "pdf": null
+    },
+    "comparison": {
+      "r739_sha256": "3395e064ceedba26868dce3fe78ed7b9965c1cb8cd43e13ad2183e3fd9e2389f",
+      "normalized_text_sha256": "99189c96f52ac5c04f7c0a10941f8b2de5b2bf0b17afa0f9c2b71aa853553932",
+      "same_text": true,
+      "method": "两次页面均移除脚本、样式和标签，解码字符实体后合并空白，再逐字比对。"
+    },
+    "search": "按题名与撰稿人检索能源署、能源部和官方资料库。2018 年归档仍指向原 HTML，其他报告的参考文献页不是本文原页。",
+    "rejected": [
+      {
+        "url": "https://www.eia.gov/TODAYinEnergy/archive.php?my=2018",
+        "reason": "年度索引以日期定位原网页，不提供合订本页码。"
+      },
+      {
+        "url": "https://www.lazard.com/media/450338/lazard-levelized-cost-of-storage-version-30.pdf",
+        "reason": "原页的储能成本报告链接属另一作品。"
+      },
+      {
+        "url": "http://www.ipd.anl.gov/anlpubs/2016/01/124217.pdf",
+        "reason": "原页的电网辅助服务文献链接，不能替代本篇文章。"
+      }
+    ],
+    "standard": "moe-senior-chemistry-2025",
+    "standard_title": "普通高中化学课程标准日常修订版（2017年版2025年修订）",
+    "section": "选修系列3 发展中的化学科学 · 内容建议主题2 作为交叉学科的化学（第 59–60 页）",
+    "outcome": "用固定总体积模型解释纳米材料表面占比的变化。用裂纹闭合和力学恢复两种证据评价自修复材料。用最大输出功率和有效储能量判断储能任务是否匹配。",
+    "standard_sources": [
+      {
+        "url": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=62",
+        "printed": 59,
+        "pdf": 62,
+        "sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+        "locator": "选修系列3内容建议主题2，介绍化学与其他学科交叉研究。"
+      },
+      {
+        "url": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=63",
+        "printed": 60,
+        "pdf": 63,
+        "sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+        "locator": "接前页主题2，例举二次电池等电化学能量储存和转化系统。"
+      }
+    ],
+    "scope": "原文给出功率、能量、时长的关系。题中持续输出上限、分时负荷和可交付能量均为另设工况，不从瞬时峰值推出可持续输出。",
+    "pairs": [
+      {
+        "questions": [
+          "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.q1",
+          "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.q3"
+        ],
+        "answers": [
+          "3 h",
+          "A"
+        ],
+        "basic_reason": "恒定负荷下18千瓦时除以6千瓦，时长3小时。",
+        "transfer_reason": "相同峰值不足以判断可维持相同时长，还须核对可用电能和持续输出条件。",
+        "r739": false,
+        "registered_urls": [
+          "https://www.eia.gov/todayinEnergy/detail.php?id=34432"
+        ]
+      },
+      {
+        "questions": [
+          "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.q1",
+          "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r114-eia-2018-compare-two-limits-transfer"
+        ],
+        "answers": [
+          "3 h",
+          "A"
+        ],
+        "basic_reason": "已给可交付电能和持续功率，估得3小时，本题与上一组共用基础题。",
+        "transfer_reason": "所需功率2兆瓦、能量6兆瓦时，只有丙同时符合。",
+        "r739": false,
+        "registered_urls": [
+          "https://www.eia.gov/todayinenergy/detail.php?id=34432"
+        ]
+      },
+      {
+        "questions": [
+          "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-basic",
+          "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-transfer"
+        ],
+        "answers": [
+          "B",
+          "C"
+        ],
+        "basic_reason": "在题给持续功率下均运行4小时，甲、乙分别交付8和12千瓦时。",
+        "transfer_reason": "两段能耗合计7千瓦时，最高负荷3千瓦。只有丙能同时满足。",
+        "r739": true,
+        "registered_urls": [
+          "https://www.eia.gov/todayinenergy/detail.php?id=34432"
+        ]
+      }
+    ],
+    "same_article": {
+      "url": "https://www.eia.gov/todayinEnergy/detail.php?id=34432",
+      "sha256": "8acc68e0a0330bd7fa3208f88578b627555cb7dc77af7bb33cad76df45870c74",
+      "printed": null,
+      "pdf": null,
+      "locator": "旧记录路径的大小写不同，文章编号和去标签正文均相同。"
+    }
+  }
+]

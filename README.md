@@ -19,15 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R747（开发版）
+## 当前进度 · R748（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,882 道诊断题**和 **57,664 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、500 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,888 道诊断题**和 **57,664 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、500 道诊断题。
+
+**R748 科学、物理与生物**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R748/Knowhow-R748-handoff.zip) · [使用说明](handoff/R748/README.md) · [逐组核查表](handoff/R748/review.csv)
+
+**99 组、198 道题**。科学新增 26 题，生物新增 6 题。物理复核八上 83 组原题与 18 条课标的对应关系，修正平面镜题误挂到凸透镜条目的问题。教师表另列 95 条同科、33 条跨科复习建议。解压后打开 `index.html`，搜 `PH082` 查看平面镜题的原页和答案。给学生单独分发 `student` 文件夹，可离线选题和打印。
+
+科学补齐原册 5 组，另有 8 组可用其他册次练习。生物 3 组对到同版问答的 PDF 文件页，原件没有印刷页号。另册选练保留原册待核记录，指定来源[剩余 204 处](handoff/R748/remaining.json)。数学、英语题库及 R744 正式版保持不变。
 
 **R747 科学教材与课标对照**　[下载离线教师表](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R747/Knowhow-R747-handoff.zip) · [使用说明](handoff/R747/README.md) · [逐页核查表](handoff/R747/review.csv)
 
 核对 16 册科学教材的 **39 个印刷页**，修正或补充 5 组教材定位。31 组练习、62 道题现在都能查到每组两题共同对应的课标条目。解压后打开 `index.html`，搜索 `V169` 可查三年级上册第 31 页的形状变化活动。搜索 `V162` 可对照课标第 49 页的生存条件与第 59 页的结构和功能。
 
-[原课标入口](handoff/R747/standards.json)与教材选练分列，课标页未计作教材页。指定来源[仍有 212 处待核](handoff/R746/remaining.json)。其中[一至九年级数学和英语的 21 处](handoff/R743/editions.md)包括新版 PEP 英语六下的 20 个活动和 1 个数学网页。两科题库和 R744 正式版均未变。
+[原课标入口](handoff/R747/standards.json)与教材选练分列，课标页未计作教材页。R747 归档时，指定来源[有 212 处待核](handoff/R746/remaining.json)。其中[一至九年级数学和英语的 21 处](handoff/R743/editions.md)包括新版 PEP 英语六下的 20 个活动和 1 个数学网页。两科题库和 R744 正式版均未变。
 
 **R746 分册原页与复习年级**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R746/Knowhow-R746-handoff.zip) · [使用说明](handoff/R746/README.md) · [逐项核查表](handoff/R746/review.csv)
 
@@ -289,6 +295,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R748 交接说明](handoff/R748/README.md) · [科学、物理与生物离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R748/Knowhow-R748-handoff.zip) · [逐组核查表](handoff/R748/review.csv)
 - [R747 交接说明](handoff/R747/README.md) · [科学离线教师表](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R747/Knowhow-R747-handoff.zip) · [教材与课标核查表](handoff/R747/review.csv)
 - [R746 交接说明](handoff/R746/README.md) · [分册离线练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R746/Knowhow-R746-handoff.zip) · [逐项核查表](handoff/R746/review.csv)
 - [R745 交接说明](handoff/R745/README.md) · [分册离线练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R745/Knowhow-R745-handoff.zip) · [核查表](handoff/R745/review.csv)

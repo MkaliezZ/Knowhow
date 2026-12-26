@@ -1,0 +1,166 @@
+[
+  {
+    "id": "V195",
+    "subject": "科学",
+    "topic": "science.preselect-grid-to-reduce-location-bias",
+    "title": "先选可复现的取样格再调查空间分布",
+    "topic_grade": 5,
+    "grade": 6,
+    "end_grade": 6,
+    "name": "人教/鄂教版（2017课标）",
+    "volume": "六年级下册",
+    "unit": "第一单元 生物与环境",
+    "chapter": "第3课 保护生物与环境 · 印刷第11页 · 交汇区域的垃圾分布怎样选点",
+    "location": "印刷第11页（PDF文件第14页）。本页指出红树林处在海洋、淡水河流和陆地的交汇区域，并列举乱扔垃圾对环境的干扰。要判断垃圾分布，取样范围须兼顾图中各侧，不能只看显眼的一处。三侧分区、等面积网格和历次航拍图为题设，原页没有网格抽样程序。",
+    "reference": "https://jks-ai.bdfz.net/pdf/93aeceec-7684-462b-93d0-4dc12fd4c515#page=14",
+    "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=93aeceec-7684-462b-93d0-4dc12fd4c515&catalogType=tchMaterial&subCatalog=dzjc",
+    "printed": 11,
+    "leaf": 14,
+    "format": "PDF",
+    "questions": [
+      "science.preselect-grid-to-reduce-location-bias.extension-r748-p11-basic",
+      "science.preselect-grid-to-reduce-location-bias.extension-r748-p11-transfer"
+    ],
+    "new": false,
+    "reason": "本页指出红树林处在海洋、淡水河流和陆地的交汇区域，并列举乱扔垃圾对环境的干扰。要判断垃圾分布，取样范围须兼顾图中各侧，不能只看显眼的一处。三侧分区、等面积网格和历次航拍图为题设，原页没有网格抽样程序。",
+    "standard": "moe-science-2025",
+    "section": "第三学段 · 印刷第12页 · 学段目标：探究实践（1）",
+    "standard_kind": "page",
+    "standard_note": "课标第12页第三学段探究实践（1）要求制订较完整的探究计划并控制变量。两题以既有航拍图为对象，先定各侧可复查的位置，再决定如何同口径比较。主年级五年级，教材六年级。",
+    "sources": [
+      {
+        "url": "https://jks-ai.bdfz.net/pdf/93aeceec-7684-462b-93d0-4dc12fd4c515#page=14",
+        "sha256": "d6bba19a5c1a71972082d28e35a01f8cae0ebaef78017e2163ea3928ec16a443",
+        "locator": "第3课 保护生物与环境 · 印刷第11页 · 交汇区域的垃圾分布怎样选点",
+        "printed": 11,
+        "pdf": 14
+      }
+    ],
+    "standard_sources": [
+      {
+        "url": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118762894.webp",
+        "sha256": "084226a2f30ab147e9f920b21d0a83cbc206ea484b9ba3f52621d0f71eeef0e5",
+        "locator": "第三学段 · 印刷第12页 · 学段目标：探究实践（1） · 5—6年级探究实践（1）",
+        "printed": 12,
+        "pdf": null
+      }
+    ],
+    "items": [
+      {
+        "id": "science.preselect-grid-to-reduce-location-bias.extension-r748-p11-basic",
+        "topic": "science.preselect-grid-to-reduce-location-bias",
+        "type": "choice",
+        "transfer": false,
+        "prompt": "红树林处在海洋、淡水河流和陆地的交汇处。调查图把这片林地分成靠海、靠河、靠陆三带，每带从北到南各有9个同样大的方格。想比较三带的可见垃圾分布，每带只看3格。看细图前怎样选，别人也能照着复查？",
+        "options": [
+          "每带挑垃圾最多的3格",
+          "每带按编号取第2、5、8格，记下带名和格号",
+          "只看靠陆带，把那里的9格全部记下"
+        ],
+        "correct": 1,
+        "hint": "每带都要有记录，还要避免看到垃圾后再挑位置。",
+        "feedback": "事前在三带按同一规则选格，注明带名和格号，别人能找回原处。只挑垃圾多的格会偏向堆积处，只看靠陆带会漏掉另两带。"
+      },
+      {
+        "id": "science.preselect-grid-to-reduce-location-bias.extension-r748-p11-transfer",
+        "topic": "science.preselect-grid-to-reduce-location-bias",
+        "type": "choice",
+        "transfer": true,
+        "prompt": "为了解乱扔垃圾对红树林的影响，去年调查员在靠海、靠河、靠陆三带各定了3个等大方格，登记了位置。今年同样潮位、同样清晰的航拍图上，靠河带有一处新的垃圾堆在原定格外。要比较原来9格的变化，怎么办？",
+        "options": [
+          "用新垃圾堆替换靠河带最干净的一格",
+          "今年只数靠河带的垃圾，把结果当成整片林地的变化",
+          "按去年带名、格号和计数规则复查9格，新堆积点另记"
+        ],
+        "correct": 2,
+        "hint": "新增发现值得记录，原来的比较范围要不要跟着改？",
+        "feedback": "按原格复查才知道同一地点有什么变化。新堆积点可另作补充，换格会把位置差异混进年度变化，也不能把9格的结果当成全林总数。"
+      }
+    ],
+    "book": "义务教育教科书《科学》六年级下册",
+    "version": "国家教材委员会专家委员会2019年审核通过",
+    "same_edition": true
+  },
+  {
+    "id": "V201",
+    "subject": "科学",
+    "topic": "science.check-valve-water-one-way",
+    "title": "用两向低压模型记录判断单向门有无阻止回流",
+    "topic_grade": 6,
+    "grade": 6,
+    "end_grade": 6,
+    "name": "人教/鄂教版（2022课标）",
+    "volume": "六年级上册",
+    "unit": "第五单元 建造“植物工厂”",
+    "chapter": "第19课 建造微型“植物工厂” · 印刷第96页 · 区分回流管的预定水路与倒流",
+    "location": "印刷第96页（PDF文件第101页）。本页要求按设计评估结构功能，并把增加回流管作为解决水不能循环流动的一项改进。因此测试不能只看是否堵住水，还要保留设计所需的回流。题设另加低压模型、回流水路、单向门和两向记录，原页未画单向门。",
+    "reference": "https://jks-ai.bdfz.net/pdf/6782eaa6-91c5-4dd7-925e-a8be66aff00e#page=101",
+    "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6782eaa6-91c5-4dd7-925e-a8be66aff00e&catalogType=tchMaterial&subCatalog=dzjc",
+    "printed": 96,
+    "leaf": 101,
+    "format": "PDF",
+    "questions": [
+      "science.check-valve-water-one-way.extension-r748-p96-basic",
+      "science.check-valve-water-one-way.extension-r748-p96-transfer"
+    ],
+    "new": false,
+    "reason": "本页要求按设计评估结构功能，并把增加回流管作为解决水不能循环流动的一项改进。因此测试不能只看是否堵住水，还要保留设计所需的回流。题设另加低压模型、回流水路、单向门和两向记录，原页未画单向门。",
+    "standard": "moe-science-2025",
+    "section": "第三学段 · 印刷第103页 · 工程设计与物化：用示意图或对照说明设计因素与现象的关系",
+    "standard_kind": "page",
+    "standard_note": "课标第103页第三学段13.2②③要求说明设计因素的关系、判断方案是否合理。两题根据模型正反两向记录评估回流管改装方案，不涉及操作实物或人体结构。",
+    "sources": [
+      {
+        "url": "https://jks-ai.bdfz.net/pdf/6782eaa6-91c5-4dd7-925e-a8be66aff00e#page=101",
+        "sha256": "c897d04ec73e471aa1e375f336fb416efd5d4e83d8a2a3e14d51cbdca296c0be",
+        "locator": "第19课 建造微型“植物工厂” · 印刷第96页 · 区分回流管的预定水路与倒流",
+        "printed": 96,
+        "pdf": 101
+      }
+    ],
+    "standard_sources": [
+      {
+        "url": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120818846.webp",
+        "sha256": "b04347c66ca99e9a4731340d3455a8f255168235d56f3f17bd085f1d26825602",
+        "locator": "第三学段 · 印刷第103页 · 工程设计与物化：用示意图或对照说明设计因素与现象的关系 · 5—6年级内容要求13.2②③",
+        "printed": 103,
+        "pdf": null
+      }
+    ],
+    "items": [
+      {
+        "id": "science.check-valve-water-one-way.extension-r748-p96-basic",
+        "topic": "science.check-valve-water-one-way",
+        "type": "choice",
+        "transfer": false,
+        "prompt": "微型植物工厂加了回流管，托盘里多余的水要能流回水箱，水箱里的水不能沿这条管倒灌。给管子加了小门。低压模型有两向测试记录，哪种结果符合要求？",
+        "options": [
+          "从托盘往水箱能通过，从水箱往托盘被挡住",
+          "从托盘往水箱被挡住，从水箱往托盘能通过",
+          "从两边来水都被挡住"
+        ],
+        "correct": 0,
+        "hint": "哪一向是循环需要的正常回流？哪一向才是倒灌？",
+        "feedback": "托盘到水箱的水路要通，反方向才要挡。两个方向都堵住虽能挡倒灌，却失去了增设回流管的作用。"
+      },
+      {
+        "id": "science.check-valve-water-one-way.extension-r748-p96-transfer",
+        "topic": "science.check-valve-water-one-way",
+        "type": "choice",
+        "transfer": true,
+        "prompt": "回流管应让种植槽的余水回到水箱，又能防止水箱里的水沿原路倒灌。低压模型中，从水箱一侧来水时甲门和乙门都关闭，种植槽端都没出水。从种植槽一侧来水时，甲门打开，水箱端有水流出，乙门仍关闭。怎样评估？",
+        "options": [
+          "两门都合格，因为都能防倒灌",
+          "只有甲合格，乙把正常回流也挡住了",
+          "只有乙合格，门关得越严循环越好"
+        ],
+        "correct": 1,
+        "hint": "先检查防倒灌，再看哪个模型能让余水回到水箱。",
+        "feedback": "反向记录中两门都能挡水。正向记录中只有甲让水回到水箱，乙两向都关，不能帮助水循环。"
+      }
+    ],
+    "book": "义务教育教科书《科学》六年级上册",
+    "version": "国家教材委员会专家委员会2024年审核通过",
+    "same_edition": true
+  }
+]

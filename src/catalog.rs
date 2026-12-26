@@ -2842,6 +2842,10 @@ mod tests {
         // topic already supplies the pair under the unqualified lesson title.
         let mut first_placements = BTreeMap::from([
             (
+                ("science.waterproof-material-leak-check", "二年级上册", 61),
+                "第12课 改进小船",
+            ),
+            (
                 (
                     "science.monitor-a-self-directed-science-learning-plan",
                     "六年级下册",

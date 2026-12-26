@@ -34,6 +34,20 @@ def _read(path):
     return json.loads(path.read_bytes())
 
 
+def _physics_before_r748(sections):
+    # Recreate the clause memberships used to rank the original review pairs.
+    # The live graph now has more shared pairs, including five earlier book choices.
+    by_section = {r['section']: r for r in sections}
+    for change in _read(ROOT / 'handoff/R748/physics/mappings.json'):
+        row = by_section[change['section']]
+        for q in change['add']:
+            row['questions'].remove(q)
+        if change['add_topic']:
+            row['topics'].remove(change['topic'])
+        for prior in change['remove']:
+            by_section[prior['section']]['questions'].extend(prior['questions'])
+
+
 def _resolve(topic, bank, ordinary, sections, index, by_topic, full_url):
     key, grade = topic['id'], topic['grade']
     stage = min(4, (grade + 1) // 2)
@@ -129,6 +143,8 @@ def load_peers(keys=None):
     result = {}
     for subject, (name, source) in SUBJECTS.items():
         sections = _read(CONTENT / 'standards' / (name + '.json'))[source]
+        if source == 'moe-physics-2025':
+            _physics_before_r748(sections)
         index, by_topic = defaultdict(set), defaultdict(list)
         for number, row in enumerate(sections):
             registered = set(row['topics'])

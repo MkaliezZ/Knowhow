@@ -98,6 +98,13 @@ class ScienceReview(unittest.TestCase):
 
     def test_only_eleven_new_question_references(self):
         current = Counter(q for c in self.standards for q in c['questions'])
+        # Compare R747 to its predecessor after accounting for later pairs.
+        for filename in ('pages', 'alternates'):
+            for row in read(f'../R748/{filename}.json'):
+                if row['subject'] == '科学':
+                    for key in row['questions']:
+                        self.assertEqual(current[key], 1)
+                        del current[key]
         delta = index('mappings')
         self.assertEqual(set(delta), {k for k, v in self.old.items() if v['section'] is None})
         self.assertEqual(len(delta), 6)

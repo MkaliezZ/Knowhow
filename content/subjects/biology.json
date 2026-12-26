@@ -32375,6 +32375,21 @@
             "biology.biotech-food-composition-variation-reference-range-and-repetition.r231-reference-range-basic",
             "biology.biotech-food-composition-variation-reference-range-and-repetition.r231-reference-range-transfer"
           ]
+        },
+        {
+          "name": "世界卫生组织公众科学问答",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "世卫组织公众问答 · 第4问 · 成分比较能说明多少",
+          "location": "PDF文件第2页（原件无印刷页号）。世卫组织2014年5月公众问答第4问。原文把特定成分和营养变化列为评价内容。参考区间、读数和平均值由课堂材料给出。单项比较不构成食品安全判定。",
+          "reference": "https://croplifevietnam.org/wp-content/uploads/2016/06/Frequently_asked_questions_on_gm_foods.pdf#page=2",
+          "reader": "https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods#accordion-region-4",
+          "diagnostic_questions": [
+            "biology.biotech-food-composition-variation-reference-range-and-repetition.r748-who-q4-basic",
+            "biology.biotech-food-composition-variation-reference-range-and-repetition.r748-who-q4-transfer"
+          ]
         }
       ]
     },
@@ -32433,6 +32448,21 @@
             "biology.biotech-risk-and-exposure-separate-readouts.r231-scope-of-contact-basic",
             "biology.biotech-risk-and-exposure-separate-readouts.r231-scope-of-contact-transfer"
           ]
+        },
+        {
+          "name": "世界卫生组织公众科学问答",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "世卫组织公众问答 · 第6问 · 对象的性质与环境中的接触",
+          "location": "PDF文件第3页（原件无印刷页号）。世卫组织2014年5月公众问答第6问。原文要求同时考虑被评价对象与可能受影响的环境。学校展品和资料卡是类比，练习区分性质、接触和实际结果。",
+          "reference": "https://croplifevietnam.org/wp-content/uploads/2016/06/Frequently_asked_questions_on_gm_foods.pdf#page=3",
+          "reader": "https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods#accordion-region-6",
+          "diagnostic_questions": [
+            "biology.biotech-risk-and-exposure-separate-readouts.r748-who-q6-basic",
+            "biology.biotech-risk-and-exposure-separate-readouts.r748-who-q6-transfer"
+          ]
         }
       ]
     },
@@ -32489,6 +32519,21 @@
           "diagnostic_questions": [
             "biology.biotech-environmental-trait-flow-establishment-and-impact.supplement-386-15-basic",
             "biology.biotech-environmental-trait-flow-establishment-and-impact.supplement-386-15-transfer"
+          ]
+        },
+        {
+          "name": "世界卫生组织公众科学问答",
+          "volume": "公开配套资料（课堂应用）",
+          "grade": 11,
+          "band": "高中",
+          "unit": "机构配套案例",
+          "chapter": "世卫组织公众问答 · 第7问 · 把首次发现、持续记录与生态影响分开",
+          "location": "PDF文件第3页（原件无印刷页号）。世卫组织2014年5月公众问答第7问。原文分列持续出现、非目标生物和多样性等不同问题。两张课堂简报中的年份、地点和记录均为虚构，未引用研究数据。",
+          "reference": "https://croplifevietnam.org/wp-content/uploads/2016/06/Frequently_asked_questions_on_gm_foods.pdf#page=3",
+          "reader": "https://www.who.int/news-room/questions-and-answers/item/FAQ-genetically-modified-foods#accordion-region-7",
+          "diagnostic_questions": [
+            "biology.biotech-environmental-trait-flow-establishment-and-impact.r748-who-q7-basic",
+            "biology.biotech-environmental-trait-flow-establishment-and-impact.r748-who-q7-transfer"
           ]
         }
       ]
@@ -220616,6 +220661,102 @@
       "correct": 2,
       "hint": "核对同意的用途、范围与身份保护条件。",
       "feedback": "许可限定在课堂内且要求匿名。公开展示会改变受众和用途，需要重新确认授权。"
+    },
+    {
+      "id": "biology.biotech-environmental-trait-flow-establishment-and-impact.r748-who-q7-basic",
+      "topic": "biology.biotech-environmental-trait-flow-establishment-and-impact",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "校刊读到一份虚构简报。某处今年首次记录到一种作物特征，往年没有资料，也没有当地物种数记录。对照世卫组织问答中分开讨论的“持续存在”和“多样性”，哪项结论有依据？",
+      "options": [
+        "首次记录说明这种特征已在当地持续多年。",
+        "可以报告本次发现，持续时间和多样性变化还不清楚。",
+        "首次记录说明其他物种的数量已经减少。"
+      ],
+      "correct": 1,
+      "hint": "找出简报有没有跨年份资料和物种数记录。",
+      "feedback": "一次记录只能说明本次看到了该特征。持续性和多样性变化分别需要不同的证据。"
+    },
+    {
+      "id": "biology.biotech-environmental-trait-flow-establishment-and-impact.r748-who-q7-transfer",
+      "topic": "biology.biotech-environmental-trait-flow-establishment-and-impact",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "甲地简报连续三年记录到同一特征。乙地简报只说当地记录的鸟类种数比去年少。编辑想写“该特征让甲地鸟类种数减少”。怎样改写最符合两份简报？",
+      "options": [
+        "分开写甲地的连续记录和乙地的种数变化，二者不能拼成甲地的因果结论。",
+        "甲地的三次记录可以证明甲地鸟类种数减少。",
+        "乙地鸟类种数减少说明这种特征已在两地长期存在。"
+      ],
+      "correct": 0,
+      "hint": "核对每个地点到底记录了什么。",
+      "feedback": "甲地记录特征出现的时间，乙地记录鸟类种数。两地的不同指标不能互相替代，也没有给出因果证据。"
+    },
+    {
+      "id": "biology.biotech-food-composition-variation-reference-range-and-repetition.r748-who-q4-basic",
+      "topic": "biology.biotech-food-composition-variation-reference-range-and-repetition",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "某作物的资料卡把成分甲列为一项比较指标。按同一单位，常规品种已有记录在 8 至 12 之间，平均值是 10。新样品的读数是 11。哪句话适合放在这项指标旁？",
+      "options": [
+        "比平均值大，就超过了已有记录的上限。",
+        "落在已有范围内，说明所有成分都没有变化。",
+        "比平均值高 1，仍在已有范围内，只能说明这一项。"
+      ],
+      "correct": 2,
+      "hint": "先找出平均值、上限分别是多少。",
+      "feedback": "11 比 10 大，但小于 12。单项成分读数和整体评价的范围不同。"
+    },
+    {
+      "id": "biology.biotech-food-composition-variation-reference-range-and-repetition.r748-who-q4-transfer",
+      "topic": "biology.biotech-food-composition-variation-reference-range-and-repetition",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "展板把两项成分分别与同类作物的已有记录比较。甲项参考范围为 3 至 7，样品为 6。乙项参考范围为 14 至 18，样品为 19。两行各自使用相同单位。应当怎样解读？",
+      "options": [
+        "两项都高于参考下限，因此都超出范围。",
+        "甲在范围内，乙高于上限，应单独说明乙的差异及待核内容。",
+        "两项相加落在两个范围相加的区间内，就能省去逐项比较。"
+      ],
+      "correct": 1,
+      "hint": "每行只比较同一种成分。",
+      "feedback": "甲项的 6 没有超过 7，乙项的 19 高于 18。合并数字会掩盖单项差异，也不能据此直接作出整体判断。"
+    },
+    {
+      "id": "biology.biotech-risk-and-exposure-separate-readouts.r748-who-q6-basic",
+      "topic": "biology.biotech-risk-and-exposure-separate-readouts",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一张展品卡写着“蓝纸遇水可能掉色”。另一张写着“这次蓝纸放在干燥的独立展柜中”。借用问答里同时看对象和环境的思路，第二张卡补充了什么？",
+      "options": [
+        "蓝纸遇水后一定会掉多少颜色。",
+        "这次展出的环境和接触条件。",
+        "其他展品已经被染色的结果。"
+      ],
+      "correct": 1,
+      "hint": "找出哪条记录回答了“这次放在哪里”。",
+      "feedback": "干燥、分柜是这次的环境条件。第一张描述材料性质，两张都未记载实际染色结果。"
+    },
+    {
+      "id": "biology.biotech-risk-and-exposure-separate-readouts.r748-who-q6-transfer",
+      "topic": "biology.biotech-risk-and-exposure-separate-readouts",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "两个展厅使用相同的可能掉色的纸。甲厅把纸分开存放，乙厅记录纸张曾与湿布接触。两厅都没记录是否留下色迹。哪条讲解同时交代了已知和未知？",
+      "options": [
+        "材料相同，两厅实际留下的色迹一定一样。",
+        "乙厅有接触记录，足以说明布上已有色迹。",
+        "材料性质相同，接触情景不同，是否留下色迹还要看结果记录。"
+      ],
+      "correct": 2,
+      "hint": "把材料性质、接触条件和观察结果分成三栏。",
+      "feedback": "接触记录说明两个情景有差别。要报告实际结果，还缺对色迹的观察记录。"
     }
   ]
 }

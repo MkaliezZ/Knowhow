@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R747 科学教材与课标对照](../R747/README.md)。31 组练习已有共同条款，原课标入口仍单列。核查 5 组教材补正、V162 的学段定位及 31 组重启续答。运行 `python -B handoff/R747/build.py` 和 `python -B tests/check_r747_sessions.py target/release/jenny-knowledge.exe`。
+> 主分支先读 [R748 交接说明](../R748/README.md)。运行 `python -B handoff/R748/build.py`、`python -B tests/check_r748_sessions.py target/release/jenny-knowledge.exe` 和 `python -B tests/check_r748_physics_sessions.py target/release/jenny-knowledge.exe`。科学和生物新增 32 题，物理复核 83 组原题。按[本轮待核清单](../R748/remaining.json)继续，204 处中有 8 处另附其他册次的练习。
+
+> 前一版见 [R747 科学教材与课标对照](../R747/README.md)。31 组练习已有共同条款，原课标入口仍单列。核查 5 组教材补正、V162 的学段定位及 31 组重启续答。运行 `python -B handoff/R747/build.py` 和 `python -B tests/check_r747_sessions.py target/release/jenny-knowledge.exe`。
 >
 > [R746 核查表](../R746/review.csv)保留 R740 的 227 个编号。R745 已配 9 组，R746 新增 6 组，余 [212 处](../R746/remaining.json)。按[交接说明](../R746/README.md)检查原页题组、建议复习年级和服务重启续答。数学、英语主库未变。
 >
@@ -189,7 +191,7 @@ R420 交付限九科，其他学科暂缓。先核对当前分支的覆盖表与
 
 R743 全库有 43,507 个知识点和发展目标、194,171 道诊断题，含 16 道展示例题共 194,187 道。83,506 条关联中，同科 52,620 条、跨科 30,886 条。
 
-九门优先学科有 27,434 个知识点、156,882 道诊断题，两端均在九科内的关联有 57,664 条。每个在库点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 90 个缺口。其余八门普通学科的 2,505 个在库点中，2,505 个已有同页题组。其中艺术 609 个已配对，科学 711 个已配对，信息科技 371 个已配对，体育与健康 510 个已配对。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
+九门优先学科有 27,434 个知识点、156,888 道诊断题，两端均在九科内的关联有 57,664 条。每个在库点均可从同一原页完成基础题和迁移题。按版本和册次核对，九科还有 86 个缺口。其余八门普通学科的 2,505 个在库点中，2,505 个已有同页题组。其中艺术 609 个已配对，科学 711 个已配对，信息科技 371 个已配对，体育与健康 510 个已配对。继续逐册核对课内细分内容、实验与课堂表现，小语种排在普通学科之后。 [逐科与逐册清单](../../content/standards/STATUS.md#各版本和分册还缺哪些题组)
 
 英语、物理、生物、道德与法治增加 433 个选练入口。英语读职业对话，区分同伴的猜测和本人想做的工作。物理比较光和声音的传播条件，判断哪种信号可以穿过真空。生物学从投篮动作出发，解释氧怎样到达正在运动的肌肉。道德与法治改写一则虚构的保护故事，判断哪些做法值得介绍、哪些个人信息应当隐去。新增 405 个知识点、866 道诊断题和 810 条图谱关系，其中 405 条跨学科。 [闽教版英语六年级下册（三年级起点）](../../content/textbooks/english-fujian-six-lower-page-practice.md) · [教科版物理八年级上册](../../content/textbooks/physics-jiaoke-eight-upper-page-practice.md) · [北师大版生物学七年级下册](../../content/textbooks/biology-bnu-seven-lower-page-practice.md) · [统编版道德与法治六年级下册（五四学制）](../../content/textbooks/civics-five-four-six-lower-page-guide.md)
 
