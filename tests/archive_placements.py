@@ -36,10 +36,28 @@ def appended_pages(*revisions):
     return pages
 
 
-ADDITIONS = appended_pages('R735', 'R736')
+ADDITIONS = appended_pages('R735', 'R736', 'R737')
+OPENINGS = json.loads((Path(__file__).resolve().parents[1] / 'handoff/R737/changes.json').read_bytes())
+
+
+def original_openings(key, editions):
+    # Four unit openers have a position in the book but no printed footer.
+    # Restore the old wording solely for a comparison with the archived index.
+    for edit in OPENINGS:
+        if edit['topic'] != key:
+            continue
+        index = edit['index']
+        book = editions[index]
+        if (book['reference'] != edit['reference']
+                or any(book[k] != v for k, v in edit['after'].items())):
+            raise ValueError(f'Unexpected unit opener for {key}')
+        editions = list(editions)
+        editions[index] = dict(book, **edit['before'])
+    return editions
 
 
 def before_r735(key, editions):
+    editions = original_openings(key, editions)
     additions = ADDITIONS.get(key)
     if not additions:
         return editions

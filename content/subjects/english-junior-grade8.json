@@ -36748,6 +36748,21 @@
             "english.conversation-attitude-change-compare-before-and-after-evidence.q3"
           ],
           "grade": 11
+        },
+        {
+          "name": "沪教版初中英语（五四学制·新教材）",
+          "volume": "八年级下册",
+          "location": "印刷第 123 页 · 语境理解（国家平台第 130 图）。第 138 页术语表把 interjection 指向第 123 页。该页 Notes 第 1 条示范单独感叹词可加强感情。这里从前后情境理解态度，不要求仿写 What 或 How 感叹句。",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Notes · 感叹词",
+          "chapter": "Notes · 感叹词 · 印刷第 123 页 · 根据对话前后的事件判断 Oh 表达的感受",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/130.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a5e66ba2-d435-9e52-1dc4-0034467293d2&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.conversation-attitude-change-compare-before-and-after-evidence.r737-e8-6804-basic",
+            "english.conversation-attitude-change-compare-before-and-after-evidence.r737-e8-6804-transfer"
+          ]
         }
       ]
     },
@@ -127167,6 +127182,21 @@
           "diagnostic_questions": [
             "english.choose-homophone-spelling-from-syntax-and-meaning.shanghai54-g9-upper-appendix-w6-sound-basic",
             "english.choose-homophone-spelling-from-syntax-and-meaning.shanghai54-g9-upper-appendix-w6-sound-transfer"
+          ]
+        },
+        {
+          "name": "沪教版初中英语（五四学制·新教材）",
+          "volume": "八年级下册",
+          "location": "印刷第 85 页 · 语境理解（国家平台第 92 图）。第 138 页同音词词条指向第 85 页 Pronunciation。书中用笑话呈现相同读音和不同意义。本题根据词在句中的位置和语境解释意义，保留词表页作检索线索。",
+          "grade": 8,
+          "band": "初中",
+          "unit": "Pronunciation · 同音词",
+          "chapter": "Pronunciation · 同音词 · 印刷第 85 页 · 借助句法和语境分辨同音词的意思",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a5e66ba2-d435-9e52-1dc4-0034467293d2.t/zh-CN/1771057435975/transcode/image/92.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a5e66ba2-d435-9e52-1dc4-0034467293d2&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.choose-homophone-spelling-from-syntax-and-meaning.r737-e8-10369-basic",
+            "english.choose-homophone-spelling-from-syntax-and-meaning.r737-e8-10369-transfer"
           ]
         }
       ]
@@ -297869,6 +297899,70 @@
       "case_sensitive": false,
       "hint": "先确定动作发生的时间，再查这个动词的过去式。",
       "feedback": "水位从 1 米变为 2 米，水位自己上升。rise 的过去式是 rose。",
+      "textbook_only": true
+    },
+    {
+      "id": "english.conversation-attitude-change-compare-before-and-after-evidence.r737-e8-6804-basic",
+      "topic": "english.conversation-attitude-change-compare-before-and-after-evidence",
+      "type": "choice",
+      "prompt": "“I’ve checked every pocket. Oh! My key was in the lock all along!” Oh 在这里传达什么心情？",
+      "options": [
+        "意外地找到了钥匙",
+        "对钥匙损坏感到生气",
+        "因得不到允许而失望"
+      ],
+      "correct": 0,
+      "hint": "看找了哪些地方，后来又在哪里发现钥匙。",
+      "feedback": "本来找遍口袋，结果钥匙一直插在锁里。Oh 引出意外的发现。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.conversation-attitude-change-compare-before-and-after-evidence.r737-e8-6804-transfer",
+      "topic": "english.conversation-attitude-change-compare-before-and-after-evidence",
+      "type": "choice",
+      "prompt": "“Can we still visit the tower?” “It closed an hour ago.” “Oh. I really wanted to see the city from up there.” 最后说话的人怎么了？",
+      "options": [
+        "愿望落空，有些失望",
+        "刚刚登顶，十分赞叹",
+        "终于赶上开放时间，松了一口气"
+      ],
+      "correct": 0,
+      "hint": "把想做的事与开放时间放在一起看。",
+      "feedback": "塔在一小时前已关闭，说话人原本很想登塔。这里的 Oh 回应的是无法如愿的消息。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.choose-homophone-spelling-from-syntax-and-meaning.r737-e8-10369-basic",
+      "topic": "english.choose-homophone-spelling-from-syntax-and-meaning",
+      "type": "choice",
+      "prompt": "“Please put the pear on the plate and the pair of gloves in the bag.” 同学把两个读音相同的词弄混了。盘子里应放什么？",
+      "options": [
+        "一个梨",
+        "一双手套",
+        "两个盘子"
+      ],
+      "correct": 0,
+      "hint": "哪一个词后面接 of gloves？",
+      "feedback": "pear 指梨，与 on the plate 连用。pair of gloves 是一双手套，要放进包里。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.choose-homophone-spelling-from-syntax-and-meaning.r737-e8-10369-transfer",
+      "topic": "english.choose-homophone-spelling-from-syntax-and-meaning",
+      "type": "choice",
+      "prompt": "屏幕把语音记成 “I can sea a kite over the see.” 两处同音词怎样还原才符合句意？",
+      "options": [
+        "I can sea a kite over the sea.",
+        "I can see a kite over the sea.",
+        "I can see a kite over the see."
+      ],
+      "correct": 1,
+      "hint": "先看 can 后面要表达的动作，再看 the 后面是什么地方。",
+      "feedback": "can 后接表示看见的动词 see，风筝所在的地点是海面上方，所以后面是 the sea。",
+      "transfer": true,
       "textbook_only": true
     }
   ]

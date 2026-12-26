@@ -6,6 +6,7 @@ import re
 import unittest
 from zipfile import ZipFile
 
+from archive_placements import original_openings
 from export_grade_practice import curriculum_entries, standard_rows
 from grade_nine_routes import CONTENT, read
 from grade_stage import edition_note, english_use, reference_level
@@ -108,7 +109,9 @@ class TeacherPage(unittest.TestCase):
             self.assertEqual(row['printed'], printed, code)
             if old['printed']:
                 self.assertEqual(old['printed'], printed, code)
-            pages = [p for p in topic['editions'] if p['name'] == row['edition']
+            # R737 distinguishes four unnumbered unit openers from printed page numbers.
+            editions = original_openings(key, topic['editions'])
+            pages = [p for p in editions if p['name'] == row['edition']
                      and p.get('grade', topic['grade']) == grade
                      and all(p.get(k) == row[k] for k in ('volume', 'unit', 'chapter', 'location', 'reference'))]
             self.assertEqual(len(pages), 1, code)

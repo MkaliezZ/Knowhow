@@ -42,6 +42,8 @@ class GrammarReview(unittest.TestCase):
         self.assertEqual(sections[4]['section'], '附录 4 第 142 页 · 三（七）3 限定性关系从句')
         # R725 distinguishes reading a supplied option from independently producing a form.
         additions = read('practice/edition-question-sections.json')
+        # R737 supplies new comprehension questions for the R729 review entries.
+        workbook = json.loads((CONTENT.parent / 'handoff/R737/lessons.json').read_bytes())
         for i, count in enumerate([2, 23, 34, 10, 57, 22]):
             questions = self.sections[sections[i]['section']]['questions']
             if i in later:
@@ -58,7 +60,14 @@ class GrammarReview(unittest.TestCase):
             self.assertEqual(sum(bool(self.questions[q].get('transfer')) for q in new), len(new) // 2)
             extra.extend(new)
             count += len(new)
-            self.assertEqual(len(questions), count)
+            reading = [q for row in workbook if row['section'] == sections[i]['section']
+                       for q in row['edition']['diagnostic_questions']]
+            self.assertEqual(len(reading), (2, 0, 10, 12, 36, 0)[i])
+            self.assertTrue(set(reading).issubset(questions))
+            self.assertTrue(all(self.questions[q]['textbook_only'] for q in reading))
+            self.assertEqual([self.questions[q]['transfer'] for q in reading], [False, True] * (len(reading) // 2))
+            extra.extend(reading)
+            self.assertEqual(len(questions), count + len(reading))
         ids = Counter()
         for item in sections:
             entry = self.sections[item['section']]

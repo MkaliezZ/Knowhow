@@ -5487,6 +5487,21 @@
             "math.direct-proportion-invariant-quotient.pep-six-lower-chapter-review-p41-basic",
             "math.direct-proportion-invariant-quotient.pep-six-lower-chapter-review-p41-transfer"
           ]
+        },
+        {
+          "name": "北师大版（2011课标）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "六年级下册 · 圆柱与圆锥、比例、图形运动与总复习",
+          "chapter": "正比例 · 正文第41页 · 区分同时增加与比值不变",
+          "location": "印刷第 41 页（PDF 文件第 45 页）。上半页把正方形的周长、面积分别与边长比较，借两张表辨别比值是否固定。下半页用匀速行驶的路程与时间说明比值的意义。新题要求检验对应量的商并说明预测的条件，学期回顾页只提供书写位置。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d346ef5a-9c46-40c0-ad12-069479115825#page=45",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d346ef5a-9c46-40c0-ad12-069479115825&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.direct-proportion-invariant-quotient.r737-m6-0569-basic",
+            "math.direct-proportion-invariant-quotient.r737-m6-0569-transfer"
+          ]
         }
       ]
     },
@@ -190226,6 +190241,21 @@
           "diagnostic_questions": [
             "math.bar-or-line-purpose.bnu-five-lower-page-guide-p90-basic",
             "math.bar-or-line-purpose.bnu-five-lower-page-guide-p90-transfer"
+          ]
+        },
+        {
+          "name": "北师大版（2011课标）",
+          "volume": "五年级下册",
+          "grade": 5,
+          "band": "小学",
+          "unit": "五年级下册 · 分数、长方体和数据",
+          "chapter": "复式折线统计图 · 正文第84页 · 按比较任务选择图形并解释数据",
+          "location": "印刷第 84 页（PDF 文件第 88 页）。上图按日期并列两地的最高气温，既比较同日差距，也观察几天中的变化。下图改用同一地点的最高与最低气温。新题把记录换成校园观察数据，先确定是否要追踪连续变化，再用数字说明判断。学期末的三行空栏只用于整理收获。",
+          "reference": "https://jks-ai.bdfz.net/pdf/0cfca9aa-6235-4213-aa84-906d7ea67b0a#page=88",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=0cfca9aa-6235-4213-aa84-906d7ea67b0a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.bar-or-line-purpose.r737-m5-0535-basic",
+            "math.bar-or-line-purpose.r737-m5-0535-transfer"
           ]
         }
       ]
@@ -375485,8 +375515,8 @@
       "reason": "先口述方孔的边长、孔数和纸板面积，逐项配上单位。把毫米换成厘米再求平方，最后核对结果说的是哪块面积。"
     },
     {
-      "prerequisite": "english.she54-six-lower-distinct-pronoun-repair",
-      "unlocks": "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence",
+      "prerequisite": "math.treat-the-same-letter-as-the-same-current-number-and-test-a-value-in-every-occurrence",
+      "unlocks": "english.she54-six-lower-distinct-pronoun-repair",
       "strength": "helpful",
       "reason": "读英文小故事时用箭头把代词连回同一人物。再把式子中两处s都连到展板边长，尺寸改变时沿箭头逐处更新。"
     },
@@ -895483,6 +895513,70 @@
       "correct": 2,
       "hint": "总转角减去已经转过的角。",
       "feedback": "112°＝111°59′60″，逐位减去40°27′48″，还需转71°32′12″。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "math.bar-or-line-purpose.r737-m5-0535-basic",
+      "topic": "math.bar-or-line-purpose",
+      "type": "choice",
+      "prompt": "周一到周三每天中午，树荫下的气温依次为 19、21、20 ℃，操场上依次为 22、23、25 ℃。想一眼看出两处气温各自升降的过程。哪份图和说明都合适？",
+      "options": [
+        "按日期画两条折线，两处气温都是先升后降。",
+        "按日期画两条折线，树荫下先升后降，操场上连续升高。",
+        "把每处三天的气温相加，各画一根直条，能看出每天的升降。"
+      ],
+      "correct": 1,
+      "hint": "逐处读周二到周三的两个数。把三天合在一起还能看出这一步吗？",
+      "feedback": "树荫下从 19 ℃ 升到 21 ℃，再降到 20 ℃。操场上从 22 ℃ 升到 23 ℃，又升到 25 ℃。同一日期轴上的两条折线能保留两个过程。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "math.bar-or-line-purpose.r737-m5-0535-transfer",
+      "topic": "math.bar-or-line-purpose",
+      "type": "choice",
+      "prompt": "同一天，东园、南园、西园开花的月季分别有 7、12、9 株，菊花分别有 10、8、9 株。只想逐园比较两种花的株数，找出相差最多的园。哪份图和结论都合适？",
+      "options": [
+        "每园并排画两根直条，东园相差最多，相差 3 株。",
+        "每园把两种花合成一根总数直条，直接从总数读出南园相差 4 株。",
+        "每园并排画两根直条，南园相差最多，相差 4 株。"
+      ],
+      "correct": 2,
+      "hint": "三个园是三个地点。要算每园的差，需分别保留哪两个数？",
+      "feedback": "每园的两根直条分别表示月季和菊花。东园相差 3 株，南园相差 4 株，西园相差 0 株。只看每园的总数，无法确定两种花各有几株。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "math.direct-proportion-invariant-quotient.r737-m6-0569-basic",
+      "topic": "math.direct-proportion-invariant-quotient",
+      "type": "choice",
+      "prompt": "边长为 2、3、5 厘米的正方形，周长依次为 8、12、20 厘米，面积依次为 4、9、25 平方厘米。哪条判断和理由都正确？",
+      "options": [
+        "只有周长与边长成正比例，因为周长除以边长总是 4，而面积除以边长所得的数会变。",
+        "两者都与边长成正比例，因为边长越大，周长和面积都越大。",
+        "只有面积与边长成正比例，因为面积总能用边长乘边长求出。"
+      ],
+      "correct": 0,
+      "hint": "把每个正方形的周长、面积分别除以它自己的边长，再比较每组商。",
+      "feedback": "周长与边长的比值恒为 4。用平方厘米数除以厘米数，所得的数分别为 2、3、5。面积虽然也增大，却没有与边长按相同倍数变化。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "math.direct-proportion-invariant-quotient.r737-m6-0569-transfer",
+      "topic": "math.direct-proportion-invariant-quotient",
+      "type": "choice",
+      "prompt": "每个花结用绳 6 厘米。做一串花结还要另留 4 厘米绳头，每串只留一次。做 2 个、4 个花结的一串分别用绳 16、28 厘米。做 8 个花结的一串呢？",
+      "options": [
+        "用绳 56 厘米，花结个数翻倍，整串用绳长度也翻倍。",
+        "用绳 52 厘米，整串用绳长度与花结个数不成正比例。",
+        "用绳 48 厘米，整串用绳长度与花结个数成正比例。"
+      ],
+      "correct": 1,
+      "hint": "先比较 16÷2 与 28÷4。增加花结时，哪一段绳只需保留一次？",
+      "feedback": "16÷2＝8，28÷4＝7，两个商不同。每增加一个花结用绳 6 厘米，但绳头始终只留 4 厘米。8 个花结的一串共用 6×8＋4＝52 厘米。",
       "transfer": true,
       "textbook_only": true
     }

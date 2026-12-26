@@ -5,17 +5,25 @@
 <a id="grades-1-9"></a>
 ## 一至九年级数学与英语分年级题包
 
-解压 [R736 分年级题包](../handoff/R736/Knowhow-R736-grades-1-9.zip)，先选 grade-1 到 grade-9，再选数学或英语。按文本导入 CSV。只把 student 目录发给学生。题目表的配图相对该目录存放，录音列指向 GitHub。需要离线使用时，在仓库根目录运行以下命令，输出路径须为新文件。示例使用 Python 3.13，Python 3.9 及更早版本不支持脚本中的严格配对检查。
+解压 [R737 分年级题包](../handoff/R737/Knowhow-R737-grades-1-9.zip)，先选 grade-1 到 grade-9，再选数学或英语。按文本导入 CSV。只把 student 目录发给学生。题目表的配图相对该目录存放，录音列指向 GitHub。需要离线使用时，在仓库根目录运行以下命令，输出路径须为新文件。示例使用 Python 3.13，Python 3.9 及更早版本不支持脚本中的严格配对检查。
 
 ```sh
 python3.13 tests/export_grade_practice.py grades-offline.zip --page-pairs
 ```
 
-需要正式发布版时，可下载 [R715 离线录音版](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9-offline.zip)或[在线录音版](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9.zip)。当前分年级题量以 R736 开发版为准。下文按批次列出各版练习的使用方法。
+需要正式发布版时，可下载 [R715 离线录音版](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9-offline.zip)或[在线录音版](https://github.com/MkaliezZ/Knowhow/releases/download/R715/Knowhow-R715-grades-1-9.zip)。当前分年级题量以 R737 开发版为准。下文按批次列出各版练习的使用方法。
 
 在 teacher 目录打开“同页选练”，按知识点、版本和册次查找同年级教材。每行的两个题号都指向同一条原页记录。在 student 的“题目”中用题号找题，在 teacher 的“答案”中查解析。例如，九年级数学“不放回”选用北师大版九上第 177 页，栏目为“两次抽取的结果 · 第177页 · 识别不放回时后续可选结果的变化”。六年级英语用到沪教版五四学制初中六下，按年级归入 grade-6。
 
-打开当前题包中的 `teacher/年级与学段.csv`，在“条目比较”列筛选“分条查阅”。9,564 个知识点中有 235 个需要分别查阅同页题和选练题的课标条目。先按所用题组查“同页用途”或“选练用途”，再打开相应课标原文。六三参考学段用于对照，五四教材按“教材学制说明”选练。英语“级别加号选学”供学有余力的学生选做，附录 4 的加号仅要求理解。课堂用法见[分科示例](../handoff/R715/README.md)。
+打开当前题包中的 `teacher/年级与学段.csv`，在“条目比较”列筛选“分条查阅”。9,577 个知识点中有 235 个需要分别查阅同页题和选练题的课标条目。先按所用题组查“同页用途”或“选练用途”，再打开相应课标原文。六三参考学段用于对照，五四教材按“教材学制说明”选练。英语“级别加号选学”供学有余力的学生选做，附录 4 的加号仅要求理解。课堂用法见[分科示例](../handoff/R715/README.md)。
+
+### 按原组号查数学与英语新题（R737）
+
+解压 [R737 离线练习包](../handoff/R737/Knowhow-R737-handoff.zip)。教师打开 `index.html`，学生打开 `student/练习.html`。选择英语三、四、五、八、九年级或数学五、六年级，输入 R729 组号或教学依据的页码。每组可分开打印基础与迁移题、同科复习、跨科复习和开放任务。只给学生分发整个 `student` 文件夹。
+
+查询一至九年级的其他知识点，点教师首页右上方“全年级复习题号”。例如先选四年级、英语，再搜“星期”。“直接关联”列出可直接复习的跨科知识点。“经同科中转”列出需要先做的同科题及后续跨科题。可在 `teacher/全年级复习题号.csv` 中按路径和题号筛选。页面上的本机链接打开知识点，选定教材题时要核对同页题号。
+
+在教师页展开“教材、课标与复习路径”，比较教学依据与原组定位。例如 `M6-0569` 的原组来自数学六下第 111 页回顾空栏，正比例判断的教学依据在第 41 页。启动本机服务后，教师可点“本机按页练习”记录诊断。开放任务按纸面或口头表现评分，详见 `teacher/开放任务与评分.csv`。四处没有印刷页脚的单元首页按推定页位查找。
 
 ### 按沪教五四制六上页码选题（R736）
 
@@ -205,7 +213,7 @@ python3.13 tests/export_grade_practice.py grades-offline.zip --page-pairs
 
 [体育与艺术补充包](../handoff/R691/Knowhow-R691-handoff.zip)解压后，先在 teacher/原页与选练.csv 里按学科和教材选练年级筛选，再按基础题、迁移题的题号从 student 目录取题。学生表中的年级是知识点主年级。体育教师用书按五四学制列出选练年级，需结合课堂观察判断实际表现。高中艺术原件在教育部 2020 年修订课标压缩包中。教师表末两列给出文件名和电子页。
 
-最新进度见 [R736 六上数学与八、九年级英语阅读](../handoff/R736/README.md)、[R735 六下数学与英语阅读](../handoff/R735/README.md)、[R734 同页课堂练习](../handoff/R734/README.md)、[R733 同页选练](../handoff/R733/README.md)、[R732 教材页与栏目选练](../handoff/R732/README.md)、[R731 全年级同单元与听辨练习](../handoff/R731/README.md)、[R730 同单元与整册练习](../handoff/R730/README.md)、[R729 按页与按栏目选练](../handoff/R729/README.md)、[R728 查页与课堂练习](../handoff/R728/README.md)、[R727 按页练习与课堂题](../handoff/R727/README.md)、[R726 栏目选练与年级筛选](../handoff/R726/README.md)、[R725 分册题组与总索引](../handoff/R725/README.md)、[R724 数英题组课标与适龄练习](../handoff/R724/README.md)、[R723 数英分册选练与年级关联](../handoff/R723/README.md)、[R722 数英教材栏目与分册选练](../handoff/R722/README.md)、[R721 数学分册复核与英语栏目选练](../handoff/R721/README.md)、[R720 数英分册选练与年级对照](../handoff/R720/README.md)、[R719 数学原页复核与英语选练](../handoff/R719/README.md)、[R718 数学分册和英语词义](../handoff/R718/README.md)、[R717 数英年级与教材选练](../handoff/R717/README.md)、[R716 数英分册选练与听说](../handoff/R716/README.md)、[R715 数英年级适配](../handoff/R715/README.md)、[R714 六年级跨版选练](../handoff/R714/README.md)、[R713 九上数英和小学科学](../handoff/R713/README.md)、[R712 六下数英和高中信息科技](../handoff/R712/README.md)、[R711 五下数英和高中思想政治](../handoff/R711/README.md)、[R710 四下数英和高中艺术](../handoff/R710/README.md)、[R709 三下数英和高中艺术](../handoff/R709/README.md)、[R708 六上数英和科学](../handoff/R708/README.md)、[R707 五上数英和小学科学](../handoff/R707/README.md)、[R706 四上数英和义务教育体育](../handoff/R706/README.md)、[R705 三上数英和小学艺术](../handoff/R705/README.md)、[R704 九年级数英和五四学制小学体育](../handoff/R704/README.md)、[R703 八上数英和五四学制体育](../handoff/R703/README.md)、[R702 七上数英和信息科技](../handoff/R702/README.md)、[R701 六下数英和四、六年级科学](../handoff/R701/README.md)、[R700 四、五年级数英和二、五年级科学](../handoff/R700/README.md)、[R699 九年级数英和一年级科学](../handoff/R699/README.md)、[R698 七年级数英和三下科学](../handoff/R698/README.md)、[R697 八下数英和英语数据阅读](../handoff/R697/README.md)、[R696 三下数英和分学段体育](../handoff/R696/README.md)、[R695 数英与体育选练](../handoff/R695/README.md)、[R694 九下数学和六下英语校勘](../handoff/R694/README.md)、[R693 初中数学与九下英语](../handoff/R693/README.md)、[R692 小学数学、六下英语与高中体育](../handoff/R692/README.md)、[R691 数英课堂任务与体育、艺术选练](../handoff/R691/README.md)、[R690 关联练习和三科原页选练](../handoff/R690/README.md)、[R689 跨科查阅和五科原页练习](../handoff/R689/README.md)、[R688 数学与英语分年级选练](../handoff/R688/README.md)、[R684 高中物理、化学、生物学、地理与图册原图预核](../handoff/R684/README.md) 和 [R686 高中生物学、地理与图册开发交接](../handoff/R686/README.md)。Windows Codex 接手可从仓库根目录读取交接包，内含 Windows 运行指引、验收基线和接手提示词。[R648 Windows 指引](../handoff/R648/README.md)
+最新进度见 [R737 数学与英语 58 组选练](../handoff/R737/README.md)、[R736 六上数学与八、九年级英语阅读](../handoff/R736/README.md)、[R735 六下数学与英语阅读](../handoff/R735/README.md)、[R734 同页课堂练习](../handoff/R734/README.md)、[R733 同页选练](../handoff/R733/README.md)、[R732 教材页与栏目选练](../handoff/R732/README.md)、[R731 全年级同单元与听辨练习](../handoff/R731/README.md)、[R730 同单元与整册练习](../handoff/R730/README.md)、[R729 按页与按栏目选练](../handoff/R729/README.md)、[R728 查页与课堂练习](../handoff/R728/README.md)、[R727 按页练习与课堂题](../handoff/R727/README.md)、[R726 栏目选练与年级筛选](../handoff/R726/README.md)、[R725 分册题组与总索引](../handoff/R725/README.md)、[R724 数英题组课标与适龄练习](../handoff/R724/README.md)、[R723 数英分册选练与年级关联](../handoff/R723/README.md)、[R722 数英教材栏目与分册选练](../handoff/R722/README.md)、[R721 数学分册复核与英语栏目选练](../handoff/R721/README.md)、[R720 数英分册选练与年级对照](../handoff/R720/README.md)、[R719 数学原页复核与英语选练](../handoff/R719/README.md)、[R718 数学分册和英语词义](../handoff/R718/README.md)、[R717 数英年级与教材选练](../handoff/R717/README.md)、[R716 数英分册选练与听说](../handoff/R716/README.md)、[R715 数英年级适配](../handoff/R715/README.md)、[R714 六年级跨版选练](../handoff/R714/README.md)、[R713 九上数英和小学科学](../handoff/R713/README.md)、[R712 六下数英和高中信息科技](../handoff/R712/README.md)、[R711 五下数英和高中思想政治](../handoff/R711/README.md)、[R710 四下数英和高中艺术](../handoff/R710/README.md)、[R709 三下数英和高中艺术](../handoff/R709/README.md)、[R708 六上数英和科学](../handoff/R708/README.md)、[R707 五上数英和小学科学](../handoff/R707/README.md)、[R706 四上数英和义务教育体育](../handoff/R706/README.md)、[R705 三上数英和小学艺术](../handoff/R705/README.md)、[R704 九年级数英和五四学制小学体育](../handoff/R704/README.md)、[R703 八上数英和五四学制体育](../handoff/R703/README.md)、[R702 七上数英和信息科技](../handoff/R702/README.md)、[R701 六下数英和四、六年级科学](../handoff/R701/README.md)、[R700 四、五年级数英和二、五年级科学](../handoff/R700/README.md)、[R699 九年级数英和一年级科学](../handoff/R699/README.md)、[R698 七年级数英和三下科学](../handoff/R698/README.md)、[R697 八下数英和英语数据阅读](../handoff/R697/README.md)、[R696 三下数英和分学段体育](../handoff/R696/README.md)、[R695 数英与体育选练](../handoff/R695/README.md)、[R694 九下数学和六下英语校勘](../handoff/R694/README.md)、[R693 初中数学与九下英语](../handoff/R693/README.md)、[R692 小学数学、六下英语与高中体育](../handoff/R692/README.md)、[R691 数英课堂任务与体育、艺术选练](../handoff/R691/README.md)、[R690 关联练习和三科原页选练](../handoff/R690/README.md)、[R689 跨科查阅和五科原页练习](../handoff/R689/README.md)、[R688 数学与英语分年级选练](../handoff/R688/README.md)、[R684 高中物理、化学、生物学、地理与图册原图预核](../handoff/R684/README.md) 和 [R686 高中生物学、地理与图册开发交接](../handoff/R686/README.md)。Windows Codex 接手可从仓库根目录读取交接包，内含 Windows 运行指引、验收基线和接手提示词。[R648 Windows 指引](../handoff/R648/README.md)
 
 安装 Rust 和 Cargo 后，在仓库根目录运行。首次构建需要下载锁定的依赖。
 

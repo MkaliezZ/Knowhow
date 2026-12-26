@@ -184003,6 +184003,21 @@
             "english.read-a-fixed-phrase-as-one-vocabulary-entry.shanghai-nine-upper-appendices-lexicon-r271-p150-basic",
             "english.read-a-fixed-phrase-as-one-vocabulary-entry.shanghai-nine-upper-appendices-lexicon-r271-p150-transfer"
           ]
+        },
+        {
+          "name": "译林版初中英语（新教材）",
+          "volume": "九年级上册",
+          "location": "印刷第 160 页 · 原创迁移练习：（国家平台第 161 图）。译林九上第 160 页注释 6 分别说明表语从句和 expect … of … 的用法。这里只考查搭配中谁对谁有什么期望，不沿用旧题的宾语从句标签。",
+          "band": "初中",
+          "grade": 9,
+          "unit": "附录注释 · 原创迁移练习",
+          "chapter": "附录注释 · 第160页 · 读出 expect … of … 所指的要求和对象",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/01b3ebf7-5e9a-471e-a5fe-beb76deb5207.t/zh-CN/1787281767504/transcode/image/161.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=01b3ebf7-5e9a-471e-a5fe-beb76deb5207&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "english.read-a-fixed-phrase-as-one-vocabulary-entry.r737-e9-8733-basic",
+            "english.read-a-fixed-phrase-as-one-vocabulary-entry.r737-e9-8733-transfer"
+          ]
         }
       ],
       "aliases": []
@@ -583763,6 +583778,38 @@
       "correct": 1,
       "hint": "找哪个角色又留下了同样的痕迹。",
       "feedback": "小猫身上湿，又在跳下时留下新脚印。小狗当时是干的，新线索更支持小猫。",
+      "transfer": true,
+      "textbook_only": true
+    },
+    {
+      "id": "english.read-a-fixed-phrase-as-one-vocabulary-entry.r737-e9-8733-basic",
+      "topic": "english.read-a-fixed-phrase-as-one-vocabulary-entry",
+      "type": "choice",
+      "prompt": "“What does the editor expect of young reporters?” “Clear notes, even on a busy day.” 谁应当把笔记写清楚？",
+      "options": [
+        "编辑的读者",
+        "小记者",
+        "忙碌的受访者"
+      ],
+      "correct": 1,
+      "hint": "在 expect ... of ... 中找 of 后面的人。",
+      "feedback": "编辑提出要求，of young reporters 指明要求针对小记者，clear notes 是所期望的表现。",
+      "transfer": false,
+      "textbook_only": true
+    },
+    {
+      "id": "english.read-a-fixed-phrase-as-one-vocabulary-entry.r737-e9-8733-transfer",
+      "topic": "english.read-a-fixed-phrase-as-one-vocabulary-entry",
+      "type": "choice",
+      "prompt": "“We expect patience of our guides. We ask visitors to listen carefully.” 导游说“大家安静听，我也会给你们时间提问”。哪一部分回应了对导游的期望？",
+      "options": [
+        "请来访者仔细听",
+        "给来访者足够的提问时间",
+        "规定来访者必须提问"
+      ],
+      "correct": 1,
+      "hint": "先找出 of 后面的人，再看 visitors 收到的请求。",
+      "feedback": "patience of our guides 表示希望导游有耐心，留时间提问体现了耐心。仔细听是对来访者的期望。",
       "transfer": true,
       "textbook_only": true
     }

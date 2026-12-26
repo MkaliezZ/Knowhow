@@ -19,13 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R736（开发版）
+## 当前进度 · R737（开发版）
 
-九科图谱收录 **27,397 个知识点**、**156,708 道诊断题**和 **55,812 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、476 道诊断题。
+九科图谱收录 **27,410 个知识点**、**156,824 道诊断题**和 **55,839 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、476 道诊断题。
 
-五四学制道德与法治一上 16 课、三下 12 课和五下 12 课均可按原页选练。平台目录快照 1779292744 中，一至九年级数学 175 条、三至九年级英语 377 条在用记录均已关联原页题组。另保留 1 条历史英语记录。七年级地理 20 条、地理图册 18 条和生物学 18 条记录均已配题。八年级全部 134 条目录记录均有原页题组。九年级全部 79 条目录记录均有原页题组。数学和英语一至九年级的 9,564 个在库知识点均可查到课标条目或预备级课堂活动、题组和年级适用的关联路径。已登记的九科知识点都有基础题、迁移题、同科关联和跨科路径。
+五四学制道德与法治一上 16 课、三下 12 课和五下 12 课均可按原页选练。平台目录快照 1779292744 中，一至九年级数学 175 条、三至九年级英语 377 条在用记录均已关联原页题组。另保留 1 条历史英语记录。七年级地理 20 条、地理图册 18 条和生物学 18 条记录均已配题。八年级全部 134 条目录记录均有原页题组。九年级全部 79 条目录记录均有原页题组。数学和英语一至九年级的 9,577 个在库知识点均可查到课标条目或预备级课堂活动、题组和年级适用的关联路径。已登记的九科知识点都有基础题、迁移题、同科关联和跨科路径。
 
-[一至九年级数学与英语分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R736/Knowhow-R736-grades-1-9.zip)共 **24,339 道去重题**，其中主表 23,289 道，分册补充题 1,050 道，按年级和学科分成 18 组。两科 **9,564 个在库知识点**均可在教师版“同页选练”表中查到同年级教材原页及配套的基础题、迁移题。“同页课标”表中，9,482 组的基础题和迁移题登记在同一课标条目下，82 组一、二年级英语配预备级课堂观察任务。“课标查阅”表列出各条考查内容、起始印刷页和原文链接。三至九年级英语配有 23 组课堂活动，六年级另附 20 组原创课堂和跨科任务。下载版录音需联网，也可[生成含录音的离线版](docs/usage.md#grades-1-9)。
+[一至九年级数学与英语分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R737/Knowhow-R737-grades-1-9.zip)共 **24,365 道去重题**，其中主表 23,315 道，分册补充题 1,050 道，按年级和学科分成 18 组。两科 **9,577 个在库知识点**均可在教师版“同页选练”表中查到同年级教材原页及配套的基础题、迁移题。“同页课标”表中，9,495 组的基础题和迁移题登记在同一课标条目下，82 组一、二年级英语配预备级课堂观察任务。“课标查阅”表列出各条考查内容、起始印刷页和原文链接。三至九年级英语配有 23 组课堂活动，六年级另附 20 组原创课堂和跨科任务。下载版录音需联网，也可[生成含录音的离线版](docs/usage.md#grades-1-9)。
+
+**R737 全年级复习查询与 58 组选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R737/Knowhow-R737-handoff.zip) · [使用说明](handoff/R737/README.md) · [题量与校验值](handoff/R737/state.json)
+
+打开 `index.html`，点“全年级复习题号”，按年级、学科、教材或关键词查询全部 9,577 个知识点。每条都列出同页题、同科复习、跨科复习的题号和关联理由。复习路径从九科图谱中选取当前年级或更早年级的题目。7,809 个知识点可直接跨科复习，1,768 个先复习另一个同科知识点。详见[分年级统计](handoff/R737/grades.csv)。
+
+R729 中的 **58 处备课参考**各补一组新题，共 **116 道题**，包括小学英语 48 道、初中英语 64 道、小学数学 4 道。每组都有基础题、迁移题、同科与跨科复习，以及一项教师评阅的开放任务。开放任务中 26 项新编，32 项沿用 R736 的迁移阅读。
+
+在首页按学科、年级、页码或原组号选题。搜索 `E4-3128`，让学生从同一张活动通知核对时间和地点。搜索 `M5-0535`，让学生为比较两组数据选择统计图，再用数据解释结论。学生打开 `student/练习.html`，各项任务均可单独打印。
 
 **R736 沪教数学六上与八、九年级英语阅读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R736/Knowhow-R736-handoff.zip) · [使用说明](handoff/R736/README.md) · [题量与校验值](handoff/R736/state.json)
 
@@ -207,6 +215,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R737 交接说明](handoff/R737/README.md) · [数学与英语 58 组选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R737/Knowhow-R737-handoff.zip) · [一至九年级分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R737/Knowhow-R737-grades-1-9.zip)
 - [R736 交接说明](handoff/R736/README.md) · [沪教数学六上与八、九年级英语阅读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R736/Knowhow-R736-handoff.zip) · [一至九年级分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R736/Knowhow-R736-grades-1-9.zip)
 - [R735 交接说明](handoff/R735/README.md) · [沪教数学六下与英语阅读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R735/Knowhow-R735-handoff.zip) · [一至九年级分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R735/Knowhow-R735-grades-1-9.zip)
 - [R734 交接说明](handoff/R734/README.md) · [同页选练与全套课堂题](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R734/Knowhow-R734-handoff.zip)
