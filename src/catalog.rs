@@ -2505,15 +2505,16 @@ mod tests {
                     if e.diagnostic_questions.is_empty() {
                         continue;
                     }
-                    let (location, _) = e.location.split_once(" · ").unwrap();
-                    let page: u16 = location
-                        .strip_prefix("印刷第 ")
-                        .unwrap()
-                        .strip_suffix(" 页")
-                        .unwrap()
-                        .parse()
-                        .unwrap();
+                    let location = e.location.strip_prefix("印刷第 ").unwrap();
+                    let (number, suffix) = location.split_once(" 页").unwrap();
+                    let page: u16 = number.parse().unwrap();
                     assert!((1..=110).contains(&page));
+                    let image_label = format!("（国家平台第 {} 图）。", page + 5);
+                    let note = suffix
+                        .strip_prefix(" · ")
+                        .or_else(|| suffix.strip_prefix(&image_label))
+                        .expect("印刷页与平台图号不符或缺少说明");
+                    assert!(!note.trim().is_empty());
                     let expected = sections
                         .iter()
                         .rev()

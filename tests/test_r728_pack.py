@@ -201,6 +201,11 @@ class TeacherPage(unittest.TestCase):
         self.assertTrue(prompts.isdisjoint(q['prompt'].strip() for r in self.rows for q in r['bank']))
 
     def test_bank_ids_modes_answers_and_registrations(self):
+        # Confirm all R742 listening edits before comparing the original R728 wording.
+        edits = read(HERE.parent / 'R742/listening.json')
+        corrections = {entry['question']: entry for entry in edits.values()}
+        self.assertEqual(len(corrections), 11)
+        restored = set()
         stored = {}
         self.assertEqual(Counter(len(r['bank']) for r in self.rows), {2: 138, 4: 1, 6: 1})
         for r in self.rows:
@@ -211,6 +216,14 @@ class TeacherPage(unittest.TestCase):
             for i, item in enumerate(r['bank']):
                 qid = item['bankId']
                 q = self.bank[qid]
+                if qid in corrections:
+                    edit = corrections[qid]
+                    self.assertEqual(q['audio'], edit['audio'], qid)
+                    self.assertEqual(edit['after'].keys(), edit['before'].keys(), qid)
+                    self.assertLessEqual(edit['after'].keys(), {'options', 'feedback', 'prompt', 'hint'})
+                    self.assertEqual({k: q[k] for k in edit['after']}, edit['after'], qid)
+                    q = dict(q, **edit['before'])
+                    restored.add(qid)
                 if qid in stored:
                     self.assertEqual(item, stored[qid], code)
                 else:
@@ -235,6 +248,7 @@ class TeacherPage(unittest.TestCase):
                 self.assertEqual(item['registered'], expected, qid)
                 registered.append(set(expected))
             self.assertFalse(set.intersection(*registered), code)
+        self.assertEqual(restored, corrections.keys())
         self.assertEqual(len(stored), 266)
 
 

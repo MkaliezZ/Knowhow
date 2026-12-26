@@ -10,6 +10,7 @@ import tempfile
 from unittest.mock import patch
 from urllib.parse import urlencode
 
+from archive_placements import before_r742
 from check_r689_sessions import serve
 from check_r692_sessions import ROOT, read
 from check_r718_sessions import exclude
@@ -75,15 +76,17 @@ def resolve(api, code, grade, row):
     if topic['id'] != row['topic'] or topic['grade'] != row['main']:
         raise ValueError(f'{code}: inconsistent topic or main grade')
     pool = sorted(row['basic'] + row['transfer'])
+    # Compare M1549 to its archived note, then send the live edition to the API.
+    archived = before_r742(topic['id'], topic['editions'])
     matches = []
     for index in detail['practice_pages']:
-        book = topic['editions'][index]
+        book = archived[index]
         year = book.get('grade') or topic['grade']
         low, high = book.get('grade_range') or (year, year)
         if (low <= grade <= high and book['name'] == row['edition']
                 and all(book.get(k) == row[k] for k in ('unit', 'volume', 'chapter', 'location', 'reference'))
                 and sorted(book['diagnostic_questions']) == pool):
-            matches.append((index, book))
+            matches.append((index, topic['editions'][index]))
     if len(matches) != 1 or matches[0][0] in detail['practice_sections']:
         raise ValueError(f'{code}: {len(matches)} matching pages or ambiguous section')
     index, book = matches[0]

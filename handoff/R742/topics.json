@@ -1,0 +1,417 @@
+[
+  {
+    "code": "N001",
+    "source": "M001",
+    "topic": {
+      "id": "math.compare-the-piece-count-of-two-exact-payments",
+      "title": "在同样付清的办法中比较用了几张几枚",
+      "subject": "数学",
+      "grade": 1,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "欢乐购物街",
+      "section": "欢乐购物街",
+      "goal": "先核对实付金额，再比较符合条件的付法各用了多少张纸币和多少枚硬币。",
+      "explanation": "先把两种付法都换成一样的单位，看是否正好付清。只有都符合要求，才数钱币的件数。一张纸币或一枚硬币都算一件，面值大的一件仍只算一件。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "一年级下册",
+          "band": "小学",
+          "grade": 1,
+          "unit": "欢乐购物街",
+          "chapter": "欢乐购物街 · 第81页 · 在同样付清的办法中比较用了几张几枚",
+          "location": "印刷第 81 页（国家平台第 86 图）。课本给出不找零钱的付款例子。练习在核实总价后增加比较钱币件数的要求。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/86.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.compare-the-piece-count-of-two-exact-payments.q1",
+            "math.compare-the-piece-count-of-two-exact-payments.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "math.compare-the-piece-count-of-two-exact-payments.q1",
+        "topic": "math.compare-the-piece-count-of-two-exact-payments",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "两张1元纸币和一枚1元硬币，能正好买3元的本子。一共用了几件钱币？",
+        "options": [
+          "2件",
+          "3件",
+          "4件"
+        ],
+        "correct": 1,
+        "hint": "每张纸币和每枚硬币各数一次。",
+        "feedback": "两张纸币算2件，一枚硬币算1件，共3件。"
+      },
+      {
+        "id": "math.compare-the-piece-count-of-two-exact-payments.q2",
+        "topic": "math.compare-the-piece-count-of-two-exact-payments",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "贴纸2元5角。甲拿2张1元和1枚5角，乙拿1张1元和3枚5角，丙拿1张5元。要刚好付清，又要用最少件，选谁？",
+        "options": [
+          "甲",
+          "乙",
+          "丙"
+        ],
+        "correct": 0,
+        "hint": "先排除需要找零的，再比件数。",
+        "feedback": "甲乙都付2元5角，甲用3件，乙用4件。丙虽然只有1张，却需要找零。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "math.build-an-exact-payment-using-a-finite-wallet",
+        "unlocks": "math.compare-the-piece-count-of-two-exact-payments",
+        "strength": "helpful",
+        "reason": "要比较两种付法用了多少件，先要把钱币逐件配到标价上，排除没有付清的方案。"
+      },
+      {
+        "prerequisite": "chinese.read-a-number-and-classifier-with-its-noun",
+        "unlocks": "math.compare-the-piece-count-of-two-exact-payments",
+        "strength": "helpful",
+        "reason": "用“张”数纸币，用“枚”数硬币，把件数和元、角表示的金额分开。"
+      }
+    ],
+    "section": "第一学段 · 综合与实践 · 综合与实践学业要求 · 选择币值并核对购物金额 · 印刷第44页",
+    "activity": "小雅买6元的画笔。她拿一张5元纸币和一枚1元硬币，同伴拿六枚1元硬币。用“张”和“枚”分别说说两种付法，哪种少用几件？",
+    "rubric": "一张5元和一枚1元共2件，六枚1元共6件。两种都正好付6元，第一种少用4件。"
+  },
+  {
+    "code": "N002",
+    "source": "M061",
+    "topic": {
+      "id": "math.tell-missing-part-and-removal-stories-with-one-subtraction",
+      "title": "用同一道减法讲两种故事",
+      "subject": "数学",
+      "grade": 1,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "20以内的退位减法",
+      "section": "20以内的退位减法",
+      "goal": "区分已知总量求另一部分和拿走后求剩余，给同一道减法配上两种问题。",
+      "explanation": "把7个球分在两个篮里，知道一篮有3个，另一篮有7减3个。原来有7个球，借走3个，剩下的也是7减3个。前一个故事说两部分合在一起，后一个故事说数量前后发生了变化。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "一年级下册",
+          "band": "小学",
+          "grade": 1,
+          "unit": "20以内的退位减法",
+          "chapter": "20以内的退位减法 · 第19页 · 用同一道减法讲两种故事",
+          "location": "印刷第 19 页（国家平台第 24 图）。第7题分别给出总数求另一部分和吃掉一部分后求剩余两种情境。练习固定算式，让学生选择能说通的故事。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5.t/zh-CN/1772437367206/transcode/image/24.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=6bf8ae7e-d987-40b4-8fb3-bbb98fcb50b5&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.tell-missing-part-and-removal-stories-with-one-subtraction.q1",
+            "math.tell-missing-part-and-removal-stories-with-one-subtraction.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "math.tell-missing-part-and-removal-stories-with-one-subtraction.q1",
+        "topic": "math.tell-missing-part-and-removal-stories-with-one-subtraction",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "树上树下共有9只鸟，树上4只。用9减4在求什么？",
+        "options": [
+          "后来又飞来的鸟",
+          "原来一共有几只鸟",
+          "树下有几只鸟"
+        ],
+        "correct": 2,
+        "hint": "4只是总数里已经知道的哪一部分？",
+        "feedback": "9只是两处合计，去掉树上这部分，得到树下5只。没有鸟飞走。"
+      },
+      {
+        "id": "math.tell-missing-part-and-removal-stories-with-one-subtraction.q2",
+        "topic": "math.tell-missing-part-and-removal-stories-with-one-subtraction",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "小然说“8支笔，送人3支，还剩几支？”小方想用同一道减法讲一个没有送走东西的故事。哪一句合适？",
+        "options": [
+          "原有8支，又买3支，现有几支？",
+          "共8支，其中3支红笔，其余是蓝笔，蓝笔几支？",
+          "8支红笔和3支蓝笔一共几支？"
+        ],
+        "correct": 1,
+        "hint": "把8支放在一起，3支要在这8支里面。",
+        "feedback": "第二句的3支是8支中的一部分。两道题都算8减3得5，蓝笔和红笔仍然都在。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "math.subtract-removal-remaining-story",
+        "unlocks": "math.tell-missing-part-and-removal-stories-with-one-subtraction",
+        "strength": "helpful",
+        "reason": "先讲清拿走前和拿走后各有多少，再比较物品一直都在、只是分在两处的另一种故事。"
+      },
+      {
+        "prerequisite": "chinese.let-go-and-chase",
+        "unlocks": "math.tell-missing-part-and-removal-stories-with-one-subtraction",
+        "strength": "helpful",
+        "reason": "按先后顺序说清物品去了哪里，才能分清数量真的变少和只把物品分开两种情形。"
+      }
+    ],
+    "section": "第一学段 · 综合与实践 · 综合与实践学业要求 · 把数量变化讲成连贯的小故事 · 印刷第44页",
+    "activity": "用6减2讲两个玩具车故事。一个说两种颜色，另一个要有“先”和“后来”，说清有几辆离开。每次都问一句话。",
+    "rubric": "示例为“6辆车里有2辆红车，其余是蓝车，蓝车有几辆？”和“先有6辆车，后来开走2辆，还剩几辆？”两问都得4辆，说清类别和先后即可。"
+  },
+  {
+    "code": "N003",
+    "source": "M191",
+    "topic": {
+      "id": "math.check-whether-unlabelled-tallies-identify-a-classification",
+      "title": "给分类记录补上能看懂的类别名称",
+      "subject": "数学",
+      "grade": 2,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "分类与整理",
+      "section": "分类与整理",
+      "goal": "从只有计数的记录判断还缺哪些类别信息，说明相同的一组数可能来自不同的分类标准。",
+      "explanation": "一份记录只写2个、3个，别人不知道数的是哪两类。把分组标准和每组的名称说清楚，再把数放到相应名称旁。即使两次都得到2和3，也要看名称才知道数的是什么。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "二年级上册",
+          "band": "小学",
+          "grade": 2,
+          "unit": "分类与整理",
+          "chapter": "分类与整理 · 第1页 · 给分类记录补上能看懂的类别名称",
+          "location": "印刷第 1 页（国家平台第 6 图）。教材用气球展示按形状或颜色分类及标注结果的方法。另编题省去部分名称，考查能否还原记录含义。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a.t/zh-CN/1787023026468/transcode/image/6.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.check-whether-unlabelled-tallies-identify-a-classification.q1",
+            "math.check-whether-unlabelled-tallies-identify-a-classification.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "math.check-whether-unlabelled-tallies-identify-a-classification.q1",
+        "topic": "math.check-whether-unlabelled-tallies-identify-a-classification",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "按颜色数气球，只写“4个、3个”，别人不知道红气球有几个。怎样补最清楚？",
+        "options": [
+          "在两个数前分别补上对应的颜色名",
+          "只写一共有7个",
+          "只给记录写上日期"
+        ],
+        "correct": 0,
+        "hint": "要让人找到红气球那一组。",
+        "feedback": "颜色名能说明每个数在数什么。总数和日期没有指出红气球是哪一组。"
+      },
+      {
+        "id": "math.check-whether-unlabelled-tallies-identify-a-classification.q2",
+        "topic": "math.check-whether-unlabelled-tallies-identify-a-classification",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "5张卡中，红的2张、蓝的3张，圆的2张、方的3张。记录纸只剩“2张、3张”。能断定是按形状分的吗？",
+        "options": [
+          "能，因为圆的有2张",
+          "能，因为方的有3张",
+          "不能，按颜色分也会得到这两个数"
+        ],
+        "correct": 2,
+        "hint": "比较两种分法各会记下哪些数。",
+        "feedback": "两种分法都会记成2张和3张。要知道分法，还得找回类别名称。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "math.tally-every-item-write-once",
+        "unlocks": "math.check-whether-unlabelled-tallies-identify-a-classification",
+        "strength": "helpful",
+        "reason": "画记能保留每一类的个数，给这几列补上名称才能让没参加清点的人读懂结果。"
+      },
+      {
+        "prerequisite": "chinese.sort-character-cards-by-one-feature",
+        "unlocks": "math.check-whether-unlabelled-tallies-identify-a-classification",
+        "strength": "helpful",
+        "reason": "整理字卡时要说清依据的是哪个字形特点，给统计表加上相应的列名，才能把每类的数读对。"
+      }
+    ],
+    "section": "第一学段 · 学段目标 · 按给定标准分类 · 印刷第12页",
+    "activity": "把江、湖、树、桥、松五张字卡按有没有三点水分组。有人只写了2和3，请你给两个数各补一个名称，再告诉同伴怎样检查。",
+    "rubric": "有三点水的是江、湖，共2张。没有三点水的是树、桥、松，共3张。逐字核对偏旁，合起来是5张。"
+  },
+  {
+    "code": "N004",
+    "source": "M105",
+    "topic": {
+      "id": "math.recalibrate-a-hand-span-when-the-measurer-changes",
+      "title": "换人测量时重新确定一拃的长度",
+      "subject": "数学",
+      "grade": 2,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "身体上的尺子",
+      "section": "身体上的尺子",
+      "goal": "把测量人的一拃长度和他量得的拃数配对，解释同一段长度为什么会量出不同的拃数。",
+      "explanation": "不同人的一拃可能不一样长。先量出自己的一拃大约是多少厘米，再用这个数和自己量出的拃数估算。换人之后，不能沿用前一个人的一拃长度。短一些的一拃往往要多量几次。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "二年级上册",
+          "band": "小学",
+          "grade": 2,
+          "unit": "身体上的尺子",
+          "chapter": "身体上的尺子 · 第70页 · 换人测量时重新确定一拃的长度",
+          "location": "印刷第 70 页（国家平台第 75 图）。课本要求同伴实测各自的身体尺并选择用途。练习让两人轮流量同一件物品，再核对每人自己的记录。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a.t/zh-CN/1787023026468/transcode/image/75.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8cfc5a2a-425c-4b9a-a97c-e78d4a4c1e3a&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.recalibrate-a-hand-span-when-the-measurer-changes.q1",
+            "math.recalibrate-a-hand-span-when-the-measurer-changes.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "math.recalibrate-a-hand-span-when-the-measurer-changes.q1",
+        "topic": "math.recalibrate-a-hand-span-when-the-measurer-changes",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "小冬的一拃约12厘米，小雨的一拃约15厘米。小雨量书架长约4拃，该怎样估算书架的长度？",
+        "options": [
+          "15＋4",
+          "15＋15＋15＋15",
+          "12＋12＋12＋12"
+        ],
+        "correct": 1,
+        "hint": "先找是谁量出了4拃。",
+        "feedback": "小雨量出4拃，每拃约15厘米。把4个15相加，书架长约60厘米。"
+      },
+      {
+        "id": "math.recalibrate-a-hand-span-when-the-measurer-changes.q2",
+        "topic": "math.recalibrate-a-hand-span-when-the-measurer-changes",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "小林一拃约10厘米，量桌边约6拃。小齐一拃约15厘米，量同一条边约4拃。哪种判断合理？",
+        "options": [
+          "两人估得都约60厘米",
+          "小林的桌边一定更长",
+          "小齐的一拃应按10厘米算"
+        ],
+        "correct": 0,
+        "hint": "分别算一算每人估出多少厘米。",
+        "feedback": "小林量了6拃，6个10相加是60。小齐量了4拃，15＋15＋15＋15也等于60。小齐的一拃更长，量的拃数就少。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "math.calibrate-a-body-based-length-unit-before-estimating-another-object",
+        "unlocks": "math.recalibrate-a-hand-span-when-the-measurer-changes",
+        "strength": "helpful",
+        "reason": "先用尺确定自己的一拃大约多长，才知道把同伴量出的拃数和自己的拃长混用会有什么问题。"
+      },
+      {
+        "prerequisite": "chinese.explain-a-story-characters-persistence-using-what-they-rechecked",
+        "unlocks": "math.recalibrate-a-hand-span-when-the-measurer-changes",
+        "strength": "helpful",
+        "reason": "按先观察、再测量、最后核对的顺序说清每次是谁在量，可以发现两个人的记录被混在了一起。"
+      }
+    ],
+    "section": "第一学段 · 综合与实践 · 综合与实践学业要求 · 校准身体尺再估测 · 印刷第44页",
+    "activity": "请用“先、再、最后”说说怎么检查这份记录。安安一拃约10厘米，乐乐一拃约12厘米。乐乐量到长约5拃，却在纸上写了10＋10＋10＋10＋10。",
+    "rubric": "先核对量的人是乐乐，再找到乐乐的一拃约12厘米，最后改为12＋12＋12＋12＋12，估得约60厘米。能说清核对顺序和配错的数据即可。"
+  },
+  {
+    "code": "N005",
+    "source": "M193",
+    "topic": {
+      "id": "math.explain-all-three-checks-for-a-completed-four-by-four-grid",
+      "title": "向同伴说清四格数独的完整验收规则",
+      "subject": "数学",
+      "grade": 2,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "万以内的加法和减法",
+      "section": "万以内的加法和减法",
+      "goal": "向第一次玩的人说明可用数字、行列和小宫三处限制，识别只验其中两项会漏掉的错误。",
+      "explanation": "四行四列的数独分成四个两行两列的小方块，叫作小宫。填完后，每一行、每一列、每个小宫都要有1、2、3、4各一次。行列都合格时，仍要检查每个小宫。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版（2022课标）",
+          "volume": "二年级下册",
+          "band": "小学",
+          "grade": 2,
+          "unit": "万以内的加法和减法",
+          "chapter": "万以内的加法和减法 · 第78页 · 向同伴说清四格数独的完整验收规则",
+          "location": "印刷第 78 页（国家平台第 83 图）。教材第78页给出四格数独的填数要求。练习把重心放在向同伴解释判定一盘是否合格的完整规则。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/c1897b18-b302-4e8d-9fd4-40915c4b05c2.t/zh-CN/1772437368178/transcode/image/83.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c1897b18-b302-4e8d-9fd4-40915c4b05c2&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.explain-all-three-checks-for-a-completed-four-by-four-grid.q1",
+            "math.explain-all-three-checks-for-a-completed-four-by-four-grid.q2"
+          ]
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "math.explain-all-three-checks-for-a-completed-four-by-four-grid.q1",
+        "topic": "math.explain-all-three-checks-for-a-completed-four-by-four-grid",
+        "transfer": false,
+        "type": "choice",
+        "prompt": "四格数独每行、每列和每个两行两列的小宫都要有1到4各一次。小乐只查了行和列，还要查哪里？",
+        "options": [
+          "只查四个角",
+          "只查两条斜线",
+          "查每个小宫"
+        ],
+        "correct": 2,
+        "hint": "除了横行和竖列，还有哪些小方块？",
+        "feedback": "要看每个小宫中的四个数是否也正好是1、2、3、4各一次。"
+      },
+      {
+        "id": "math.explain-all-three-checks-for-a-completed-four-by-four-grid.q2",
+        "topic": "math.explain-all-three-checks-for-a-completed-four-by-four-grid",
+        "transfer": true,
+        "type": "choice",
+        "prompt": "四格数独的四行依次是1234、2341、3412、4123。每行每列都不重复。这盘合格吗？",
+        "options": [
+          "合格，查完行列就够了",
+          "不合格，左上小宫有两个2",
+          "不合格，因为每一行都出现1"
+        ],
+        "correct": 1,
+        "hint": "看前两行各自最左边的两个数字。",
+        "feedback": "左上小宫是1、2、2、3。2重复了，缺少4，整盘没有通过检查。"
+      }
+    ],
+    "links": [
+      {
+        "prerequisite": "math.use-row-column-and-box-to-find-a-cells-only-digit",
+        "unlocks": "math.explain-all-three-checks-for-a-completed-four-by-four-grid",
+        "strength": "helpful",
+        "reason": "先会合并行、列、小宫的限制检查一个格子，才能向同伴说明验完整盘时三处都要查。"
+      },
+      {
+        "prerequisite": "chinese.a-game-i-like",
+        "unlocks": "math.explain-all-three-checks-for-a-completed-four-by-four-grid",
+        "strength": "helpful",
+        "reason": "给第一次参加的同伴介绍游戏时，说清可以用哪些数和怎样才算完成，才便于大家按同一规则核对。"
+      }
+    ],
+    "section": "第一学段 · 综合与实践 · 综合与实践学业要求 · 说清数学游戏的规则 · 印刷第43–44页",
+    "activity": "同伴第一次玩四格数独，只知道要把格子填满。用两句话告诉他能用哪些数，填完怎样检查。如果一个小宫有两个3，能过关吗？",
+    "rubric": "可以说“只用1到4。每行、每列和每个两行两列的小宫都要有这四个数各一次。”有两个3的小宫不能过关。"
+  }
+]

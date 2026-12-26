@@ -1,0 +1,174 @@
+{
+  "E013": {
+    "question": "english.pep-starting-line-g1l-hear-classroom-place-words.basic",
+    "audio": "english-starting-line-g1l-01-basic.wav",
+    "sha256": "c1437210b8f2cb9acb9976d4282cf2b44acf8ff06dc54f17dfa6c44e3b5e2cdb",
+    "transcript": "The blackboard.",
+    "before": {
+      "prompt": "听老师点名。该指哪件东西？",
+      "options": [
+        "🪑 椅子",
+        "🖍️ 黑板",
+        "🧰 书桌"
+      ]
+    },
+    "after": {
+      "prompt": "听老师说的词。该指哪件东西？",
+      "options": [
+        "椅子",
+        "黑板",
+        "书桌"
+      ]
+    }
+  },
+  "E014": {
+    "question": "english.pep-starting-line-g1l-match-public-sign-capitals-a-through-d.basic",
+    "audio": "english-starting-line-g1l-05-basic.wav",
+    "sha256": "a257757e06c5d3d1612494f19eeb0951d8d7c251e8474046d2378726024f99c2",
+    "transcript": "Exit B.",
+    "before": {
+      "prompt": "三块标牌分别写 A、B、D。听所报标牌，选右边应看到的字。",
+      "hint": "对照短音里老师只读的那个字母。"
+    },
+    "after": {
+      "prompt": "三块出口牌分别写着 A、B、D。听广播，选出所报出口的字母。",
+      "hint": "听清 Exit 后面的字母。"
+    }
+  },
+  "E017": {
+    "question": "english.pep-starting-line-g1l-replace-a-location-guess-with-the-found-place.transfer",
+    "audio": "english-starting-line-g1l-07-transfer.wav",
+    "sha256": "5b7c5a960b48b41dbaeb4a26a0ca213930efd3a6daf4202f1c397a473f4a6443",
+    "transcript": "Is my book under the desk? I found it. It's on the chair by the board.",
+    "before": {
+      "options": [
+        "书桌的下面",
+        "本来放在书包里",
+        "讲台边的椅面上"
+      ],
+      "feedback": "第一句是询问，I found it 后面说出了最终地点。"
+    },
+    "after": {
+      "options": [
+        "书桌的下面",
+        "本来放在书包里",
+        "黑板旁的椅子上"
+      ],
+      "feedback": "第一句问书是否在书桌下面。最后一句说书在黑板旁的椅子上。"
+    }
+  },
+  "E024": {
+    "question": "english.pep-starting-line-g2l-check-an-activity-picture-against-two-clues.basic",
+    "audio": "english-starting-line-g2l-08-basic.wav",
+    "sha256": "663d90de69b5273c3b8c4349b0ff93fd58adab24eb8a4bee193a64c31271b44a",
+    "transcript": "Here is the swimming picture.",
+    "before": {
+      "feedback": "Swim 是游泳，和水纹线索相符。"
+    },
+    "after": {
+      "feedback": "听到的 swimming 表示游泳，和水纹线索相符。"
+    }
+  },
+  "E028": {
+    "question": "english.pep-starting-line-g2l-distinguish-a-weather-opportunity-from-the-activity-done.basic",
+    "audio": "english-starting-line-g2l-11-basic.wav",
+    "sha256": "38413e00910ef0549793440c858cc304d8bb7dc09e59e3d0082a42425111b1e3",
+    "transcript": "It's windy, so we can fly a kite. Look at my kite up in the sky.",
+    "before": {
+      "prompt": "故事里先听到有风可以放风筝。再听最后一格，哪句能确认已实际做了？",
+      "options": [
+        "风很大，可以找个活动",
+        "它手里拿着风筝线，风筝升起来了",
+        "它在家问今天什么天气"
+      ],
+      "hint": "区分提出一个计划和看到它发生。",
+      "feedback": "最后一句说风筝已在天上，与图中角色拿着线相符。"
+    },
+    "after": {
+      "prompt": "故事里先说有风，可以放风筝。再听最后一句，哪条信息能确认说话人已经放起了风筝？",
+      "options": [
+        "风很大，可以找个活动",
+        "我的风筝已经飞上了天",
+        "我在家问今天是什么天气"
+      ],
+      "hint": "听清最后一句是在说计划，还是在说已经发生的事。",
+      "feedback": "听到 up in the sky，说明风筝已经飞起来了。"
+    }
+  },
+  "E039": {
+    "question": "english.pep-starting-line-g2l-keep-wind-when-a-new-weather-sentence-updates-the-sky.basic",
+    "audio": "english-starting-line-g2l-weather-06-basic.wav",
+    "sha256": "cbb6f3478f0fb9eaea873dc7d50451d251d2ddef491105f9a99415ea1b7048f7",
+    "transcript": "Now it is sunny, but it is windy.",
+    "before": {
+      "prompt": "天气两栏分别写天空和风。听到两句新话后，哪份记录能同时保留两条信息？",
+      "feedback": "第一句报晴，第二句补有风，两栏分别保留。"
+    },
+    "after": {
+      "prompt": "天气表有“天空”和“风”两栏。听完天气播报，哪份记录同时保留了两条信息？",
+      "feedback": "前半句报晴，后半句补充有风，两栏都要记。"
+    }
+  },
+  "E042": {
+    "question": "english.pep-starting-line-g2l-match-a-heard-weekday-to-its-printed-short-label.transfer",
+    "audio": "english-starting-line-g2l-week-02-transfer.wav",
+    "sha256": "33b1a1455d66736be618132f748a8a5c3d64af90ba9fe003af808627e9fb1b6b",
+    "transcript": "The first day is Thursday. The second day is Saturday.",
+    "before": {
+      "prompt": "听两次广播。按出现先后把星期改写成卡片标签。"
+    },
+    "after": {
+      "prompt": "听广播里先后报出的两个星期名称。哪组卡片按顺序写对了这两个名称的缩写？"
+    }
+  },
+  "E045": {
+    "question": "english.pep-starting-line-g2l-place-a-heard-daily-time-in-the-person-and-routine-survey-cell.transfer",
+    "audio": "english-starting-line-g2l-day-04-transfer.wav",
+    "sha256": "ccaef189ecc61bca615b062dc430812d2352f1547d5f94b02005528d48a00fd3",
+    "transcript": "Ren, when do you eat breakfast? At seven ten. Pat, when do you go to school? At eight.",
+    "before": {
+      "prompt": "同一张表刚改了两格。哪份新纪录对？"
+    },
+    "after": {
+      "prompt": "听两位同学分别说自己的作息。哪份记录把人名、活动和时刻都写对了？"
+    }
+  },
+  "E047": {
+    "question": "english.pep-starting-line-g2l-put-a-short-weather-reply-with-the-place-asked-about.basic",
+    "audio": "english-starting-line-g2l-weather-01-basic.wav",
+    "sha256": "fbc50ef3ac9fa4ed5850a37599f6c77f2dafd415a5ef63c132ee20708e686919",
+    "transcript": "It is sunny here. What is the weather like in Tianjin? It is cloudy.",
+    "before": {
+      "prompt": "在家听两轮问答。请替小琪把“多云”记到被问的那个地方。",
+      "hint": "听到第二轮多出的地点后，按这一轮记。"
+    },
+    "after": {
+      "prompt": "听一段天气对话。请替小琪记下“多云”说的是哪个地方。",
+      "hint": "先听这里的天气，再听问句点名了哪里。最后的回答说的是那个地方。"
+    }
+  },
+  "E050": {
+    "question": "english.pep-starting-line-g2l-record-the-weather-guess-the-actor-confirms.basic",
+    "audio": "english-starting-line-g2l-weather-04-basic.wav",
+    "sha256": "4f3a5a3d92afb5235bf726d07101c8e2d312a945d28303fe484cb0e69f498f6b",
+    "transcript": "It is cloudy. No. It is snowy. Yes.",
+    "before": {
+      "prompt": "天气动作游戏。先听两次猜测，再听表演者每次的回应。天气记录写哪项？"
+    },
+    "after": {
+      "prompt": "天气动作游戏里，每猜一次，表演者就回应一次。听完两次猜测和回应，天气记录该写哪项？"
+    }
+  },
+  "E067": {
+    "question": "english.pep-starting-line-g2u-present-a-relative-in-a-photo-to-a-classmate.basic",
+    "audio": "english-starting-line-g2u-03-basic.wav",
+    "sha256": "c8109c4a1863b1ca4eab2028a6183c367ec5e553e4a1b77216657467620b0c0b",
+    "transcript": "Can you show me your family picture?",
+    "before": {
+      "prompt": "听同伴问照片上的人。你正指着自己画的爸爸，选适合的介绍。"
+    },
+    "after": {
+      "prompt": "听同伴请你展示全家福。你把画拿给同伴看，指着自己画的爸爸。该怎么介绍？"
+    }
+  }
+}

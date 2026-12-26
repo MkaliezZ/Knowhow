@@ -1,4 +1,4 @@
-"""Recover earlier headings only when checking a frozen R725–R729 index."""
+"""Recover exact earlier textbook records only for comparisons against frozen indexes."""
 from pathlib import Path
 import json
 
@@ -44,20 +44,41 @@ R740_TOPICS = {
 OPENINGS = json.loads((Path(__file__).resolve().parents[1] / 'handoff/R737/changes.json').read_bytes())
 
 
-def original_openings(key, editions):
-    # Four unit openers have a position in the book but no printed footer.
-    # Restore the old wording solely for a comparison with the archived index.
-    for edit in OPENINGS:
+R742_TOPICS = {
+    item['topic']['id']: item['topic']
+    for item in json.loads((Path(__file__).resolve().parents[1]/'handoff/R742/topics.json').read_bytes())
+}
+R742_EDITS = json.loads((Path(__file__).resolve().parents[1]/'handoff/R742/changes.json').read_bytes())
+
+
+def restore_notes(key, editions, changes):
+    for edit in changes:
         if edit['topic'] != key:
             continue
         index = edit['index']
+        if index >= len(editions) or index < 0:
+            raise ValueError(f'Missing textbook placement for {key}')
         book = editions[index]
         if (book['reference'] != edit['reference']
                 or any(book[k] != v for k, v in edit['after'].items())):
-            raise ValueError(f'Unexpected unit opener for {key}')
+            raise ValueError(f'Unexpected textbook revision for {key}')
         editions = list(editions)
         editions[index] = dict(book, **edit['before'])
     return editions
+
+
+def before_r742(key, editions):
+    if key in R742_TOPICS:
+        if len(editions) != 1 or editions != R742_TOPICS[key]['editions']:
+            raise ValueError(f'Unexpected R742 placement for {key}')
+        return []
+    return restore_notes(key, editions, R742_EDITS.values())
+
+
+def original_openings(key, editions):
+    # Four unit openers have a position in the book but no printed footer.
+    # Restore the old wording solely for a comparison with the archived index.
+    return restore_notes(key, before_r742(key, editions), OPENINGS)
 
 
 def before_r735(key, editions):

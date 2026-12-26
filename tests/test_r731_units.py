@@ -11,6 +11,7 @@ import unittest
 from urllib.parse import urlsplit
 from zipfile import ZipFile
 
+from archive_placements import before_r742
 from export_grade_practice import curriculum_entries, standard_rows
 from grade_nine_routes import CONTENT, read
 
@@ -115,7 +116,7 @@ class UnitWorkbook(unittest.TestCase):
             if code in age:
                 self.assertIn(age[code], r['advice'])
             places = [[], []]
-            for e in t['editions']:
+            for e in before_r742(t['id'], t['editions']):
                 g = e.get('grade', t['grade'])
                 lo, hi = e.get('grade_range', (g, g))
                 if not lo <= r['grade'] <= hi:
