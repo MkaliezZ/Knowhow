@@ -1,4 +1,4 @@
-"""Recover earlier headings only when checking a frozen R727–R729 index."""
+"""Recover earlier headings only when checking a frozen R725–R729 index."""
 from pathlib import Path
 import json
 
@@ -37,6 +37,10 @@ def appended_pages(*revisions):
 
 
 ADDITIONS = appended_pages('R735', 'R736', 'R737')
+R740_TOPICS = {
+    item['topic']['id']: item['topic']
+    for item in json.loads((Path(__file__).resolve().parents[1]/'handoff/R740/topics.json').read_bytes())
+}
 OPENINGS = json.loads((Path(__file__).resolve().parents[1] / 'handoff/R737/changes.json').read_bytes())
 
 
@@ -57,6 +61,11 @@ def original_openings(key, editions):
 
 
 def before_r735(key, editions):
+    # R740 introduced entire topics, each with one new placement.
+    if key in R740_TOPICS:
+        if len(editions) != 1 or editions != R740_TOPICS[key]['editions']:
+            raise ValueError(f'Unexpected R740 placement for {key}')
+        return []
     editions = original_openings(key, editions)
     additions = ADDITIONS.get(key)
     if not additions:

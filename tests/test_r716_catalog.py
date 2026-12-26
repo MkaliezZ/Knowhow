@@ -141,6 +141,14 @@ class CatalogReview(unittest.TestCase):
         restored = {r['topic']: r for r in json.loads((ROOT / 'handoff/R723/english.json').read_bytes())
                     if REMOVED in r['original']['reference']}
         self.assertEqual({r['index'] for r in restored.values()}, {10111, 39781})
+        # R740 adds one new topic on the already photographed club email page.
+        club, = [r for r in json.loads((ROOT/'handoff/R740/topics.json').read_bytes())
+                 if r['topic']['subject'] == '英语' and r['topic']['grade'] == 7]
+        image, = club['originals']
+        self.assertEqual((image['printed'], image['leaf']), (57, 66))
+        self.assertIn((image['reference'], image['sha256']),
+                      {(f['url'], f['sha256']) for f in DATA['grade7']['files']})
+        club_ids = []
         reused = set()
         added = []
         for subject in ('english-primary', 'english-junior-grade7'):
@@ -150,6 +158,11 @@ class CatalogReview(unittest.TestCase):
                     if REMOVED not in row.get('reference', ''):
                         continue
                     self.assertEqual(row.get('grade', topic['grade']), 7)
+                    if topic['id'] == club['topic']['id']:
+                        self.assertEqual(topic, club['topic'])
+                        self.assertEqual(row['reference'], image['reference'])
+                        club_ids.extend(row['diagnostic_questions'])
+                        continue
                     topic_grades[str(topic['grade'])] += 1
                     urls.add(row['reference'])
                     ids = row.get('diagnostic_questions', [])
@@ -170,6 +183,9 @@ class CatalogReview(unittest.TestCase):
                         pairs += 1
                         question_ids.update(ids)
                         topics.add(topic['id'])
+        self.assertEqual(club_ids, [q['id'] for q in club['questions']])
+        self.assertEqual(len(set(club_ids)), 2)
+        self.assertTrue(question_ids.isdisjoint(club_ids))
         self.assertFalse(restored)
         self.assertEqual(len(reused), 4)
         self.assertTrue(reused <= question_ids)

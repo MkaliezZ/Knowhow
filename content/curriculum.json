@@ -2512,6 +2512,21 @@
             "politics.opportunity-cost.r739-b2-p15-basic",
             "politics.opportunity-cost.r739-b2-p15-transfer"
           ]
+        },
+        {
+          "name": "圣路易斯联邦储备银行公开资料（专题补充）",
+          "volume": "Money and Missed Opportunities",
+          "grade": 10,
+          "band": "高中",
+          "unit": "经济教育读物",
+          "chapter": "消费选择 · 选配件和其他用途 · 第2页",
+          "reference": "https://fraser.stlouisfed.org/files/docs/publications/pageone/frbsl-pageone-201910-money-missed-opportunities.pdf#page=2",
+          "reader": "https://www.stlouisfed.org/publications/page-one-economics/2019/10/01/money-and-missed-opportunities",
+          "location": "印刷第2页（PDF第2页）。本页比较房屋选配件的加价与同一笔钱的其他用途，指出只看同类备选项会遗漏其他选择。票价和活动补贴是另设的模拟条件。",
+          "diagnostic_questions": [
+            "politics.opportunity-cost.r740-fed-p2-basic",
+            "politics.opportunity-cost.r740-fed-p2-transfer"
+          ]
         }
       ]
     },
@@ -9395,6 +9410,38 @@
       "correct": 2,
       "hint": "一笔订单能否作为机会成本，要先看它在给定限制下能否完成。",
       "feedback": "上限划定了可行范围，具体订单仍由工厂比较。丙超过上限，不能作为备选。选甲时放弃的是乙的500元净收益。"
+    },
+    {
+      "id": "politics.opportunity-cost.r740-fed-p2-basic",
+      "topic": "politics.opportunity-cost",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一张展览票40元，语音导览另加10元。小宁已决定买票，只余10元。可租导览器或买一本手册，不能兼得。她选了导览器。同学说“只要看加价占票价的比例，就知道她放弃了什么”。怎样修正？",
+      "options": [
+        "把已买的展览票视为她放弃的项目。",
+        "用导览加价除以票价，这个比值就是她放弃的手册。",
+        "按展馆给出的价格核对其他用途，她放弃的是从手册中可以获得的帮助。"
+      ],
+      "correct": 2,
+      "hint": "票已经决定买了，比较剩下的钱还能怎样使用。",
+      "feedback": "展馆标价决定哪些选择可行。加价比例没有说明其他用途，放弃的手册带来的帮助才是这项选择的机会成本。"
+    },
+    {
+      "id": "politics.opportunity-cost.r740-fed-p2-transfer",
+      "topic": "politics.opportunity-cost",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "小宁有30元，只能安排一项活动。她最想看展，其次是去科技馆，再次是看电影。三项市价依次为30、36、25元。当地试行只可抵科技馆门票的10元公共补贴，场馆标价不变。她仍然选看展。补贴怎样改变了她放弃的最佳选择？",
+      "options": [
+        "仍是电影，因为场馆标价未变。",
+        "由电影变为科技馆，因为补贴使科技馆的自付额降到预算内。",
+        "由电影变为看展，因为看展正好花完预算。"
+      ],
+      "correct": 1,
+      "hint": "把原标价与本人实际需要支付的金额分开。",
+      "feedback": "原先36元超出预算，备选只有电影。补贴后科技馆只需自付26元，且比电影更受她偏爱。公共补贴改变了可选范围，场馆没有调整原价。"
     }
   ]
 }

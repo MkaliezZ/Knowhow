@@ -10171,6 +10171,24 @@
             "arts.senior-test-alternative-motion-paths-from-one-painted-pose.r709-p45-basic",
             "arts.senior-test-alternative-motion-paths-from-one-painted-pose.r709-p45-transfer"
           ]
+        },
+        {
+          "name": "人教版高中艺术",
+          "volume": "必修1 艺术与生活",
+          "grade_range": [
+            11,
+            12
+          ],
+          "band": "高中",
+          "unit": "节庆生活的艺术表现",
+          "chapter": "玉珠飞花泼水节 · 第86页 · 从壁画中的侧倾伸臂比较两种舞段衔接",
+          "location": "印刷第86页（PDF第93页）。袁运生《泼水节——生命的赞歌》壁画局部中，一位人物侧倾，一臂伸向画面右侧。课文介绍泼水互祝的节日情境。同课第90页（PDF第97页）另示傣族舞蹈体态和手位组合。两种到达姿态的方式由课堂另拟。",
+          "reference": "https://media.keben.app/6925822ce4f40c0bf81449246eb6928bf64d2dde8212b1b99f58d14342349f58.pdf#page=93",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2600a906-afca-43bc-9070-5d962b92c85c&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "arts.senior-test-alternative-motion-paths-from-one-painted-pose.r740-pep-p86-basic",
+            "arts.senior-test-alternative-motion-paths-from-one-painted-pose.r740-pep-p86-transfer"
+          ]
         }
       ]
     },
@@ -46948,6 +46966,38 @@
       "correct": 1,
       "hint": "要检验的是观众怎样分段，须记录观众的判断。",
       "feedback": "动作已保持一致，记录观众的分段位置和重音归属可直接比较两个版本。总时长或剧照不能反映这种听觉判断。"
+    },
+    {
+      "id": "arts.senior-test-alternative-motion-paths-from-one-painted-pose.r740-pep-p86-basic",
+      "topic": "arts.senior-test-alternative-motion-paths-from-one-painted-pose",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "泼水节壁画局部中，一位人物上身侧倾，一臂向画面右侧伸出。小组想把这一姿态编进表现相互祝福的舞段。哪项可直接记入“观察到的形态”，无需猜测动作经过？",
+      "options": [
+        "先侧倾，再向右伸臂",
+        "上身侧倾，手臂向画面右侧展开",
+        "向右伸臂后保持了两拍"
+      ],
+      "correct": 1,
+      "hint": "把画面能显示的身体方向和需要连续观察才能知道的时间分开。",
+      "feedback": "身体倾向和伸臂方向可以从静止画面中核对。动作先后与持续拍数要靠其他记录，不能由一个姿态确定。"
+    },
+    {
+      "id": "arts.senior-test-alternative-motion-paths-from-one-painted-pose.r740-pep-p86-transfer",
+      "topic": "arts.senior-test-alternative-motion-paths-from-one-painted-pose",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "两版舞段都在最后定格为壁画中的侧倾伸臂。甲版先让两人相向示意，再侧倾伸臂。乙版先侧倾伸臂，到定格时才相向示意。导演要求观众先看见彼此招呼，再看到祝福动作展开。哪条意见同时符合导演要求和证据范围？",
+      "options": [
+        "选乙版，终点相同就表明观众先看到彼此招呼",
+        "选甲版，壁画已经证明古人一定先相向示意",
+        "选甲版，先招呼再展开符合表达意图，衔接次序属于编排选择"
+      ],
+      "correct": 2,
+      "hint": "分别核对编排顺序是否合意、静止壁画能否证明这一顺序。",
+      "feedback": "甲版让招呼在先，符合给定的表达意图。两版都能到达画中姿态，壁画本身不能证明哪一版是当时实际发生的顺序。"
     }
   ]
 }

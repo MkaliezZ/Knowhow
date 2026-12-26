@@ -7745,6 +7745,21 @@
             "it.revise-a-digital-artifact-against-audience-tests.q1",
             "it.revise-a-digital-artifact-against-audience-tests.q2"
           ]
+        },
+        {
+          "name": "人教／鄂教版小学科学",
+          "volume": "五年级上册",
+          "grade": 5,
+          "unit": "第五单元 太阳能热水器",
+          "chapter": "第19课 改进与交流 · 第103页 · 根据同伴试用改进电子评价表",
+          "location": "印刷第103页（国家平台第108图）。跨学科佐证。第 103 页的初步评价表把优点、不足、改进措施、材料及成本分栏，并要求改进后再次测试。把纸表做成电子表并请他组试用是课堂拓展。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e46d4ba6-c572-4fb0-b77d-d8b0e9d5a026.t/zh-CN/1787815310472/transcode/image/108.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e46d4ba6-c572-4fb0-b77d-d8b0e9d5a026&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "小学",
+          "diagnostic_questions": [
+            "it.revise-a-digital-artifact-against-audience-tests.r740-sci5a-p103-basic",
+            "it.revise-a-digital-artifact-against-audience-tests.r740-sci5a-p103-transfer"
+          ]
         }
       ]
     },
@@ -9178,6 +9193,21 @@
           "diagnostic_questions": [
             "it.assemble-a-traceable-evidence-set-for-a-group-inquiry.it8-l25-p131-basic",
             "it.assemble-a-traceable-evidence-set-for-a-group-inquiry.it8-l25-p131-transfer"
+          ]
+        },
+        {
+          "name": "人教／鄂教版小学科学",
+          "volume": "五年级上册",
+          "grade": 5,
+          "unit": "第五单元 太阳能热水器",
+          "chapter": "第18课 制作简易太阳能热水器 · 第102页 · 把两次测量连回原始记录",
+          "location": "印刷第102页（国家平台第107图）。跨学科佐证。第 102 页要求小组分工，记录装置中水的初始温度和照射 15 分钟后的温度。数字表格、照片编号和文件夹为本题另设。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e46d4ba6-c572-4fb0-b77d-d8b0e9d5a026.t/zh-CN/1787815310472/transcode/image/107.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e46d4ba6-c572-4fb0-b77d-d8b0e9d5a026&catalogType=tchMaterial&subCatalog=dzjc",
+          "band": "小学",
+          "diagnostic_questions": [
+            "it.assemble-a-traceable-evidence-set-for-a-group-inquiry.r740-sci5a-p102-basic",
+            "it.assemble-a-traceable-evidence-set-for-a-group-inquiry.r740-sci5a-p102-transfer"
           ]
         }
       ]
@@ -33120,6 +33150,70 @@
       "textbook_only": true,
       "hint": "哪个词把结果带向了娱乐内容？资料发布日和调查日一定相同吗？",
       "feedback": "删掉无关的形式限制，保留调查对象、年份和地点。即便报道今天发布，也要核对它引用的是哪次调查。"
+    },
+    {
+      "id": "it.assemble-a-traceable-evidence-set-for-a-group-inquiry.r740-sci5a-p102-basic",
+      "topic": "it.assemble-a-traceable-evidence-set-for-a-group-inquiry",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "五年级同学在电子表格里整理小组测温照片。想核实乙组 2 号装置在同一次测试中，经过 15 分钟水温改变了多少，应该选哪两条原始记录？",
+      "options": [
+        "乙组 2 号首次测试的初温照片和同次测试 15 分钟后的照片",
+        "乙组 2 号首次测试的初温照片和乙组 1 号同一时刻的照片",
+        "乙组 2 号两次测试各自 15 分钟后的照片"
+      ],
+      "correct": 0,
+      "hint": "哪几个字段要相同，哪个字段要不同？",
+      "feedback": "组别、装置号和测试轮次要一致。选开始和 15 分钟后两条记录，才能核算本次温度的变化。"
+    },
+    {
+      "id": "it.assemble-a-traceable-evidence-set-for-a-group-inquiry.r740-sci5a-p102-transfer",
+      "topic": "it.assemble-a-traceable-evidence-set-for-a-group-inquiry",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "同学把两次测试的照片分别存进“第一次”和“第二次”文件夹。两夹里都有 01.jpg、02.jpg。汇总表写着“甲组 1 号，第二次，水温升高 4 ℃”，同伴却找不到对应的两张照片。怎样补这行表，才方便他独立核算？",
+      "options": [
+        "只写“01.jpg、02.jpg”，把两次测试中温度较高的一张放到表头",
+        "列出第二次初温和末温、对应时刻，并分别链接到第二次文件夹里对应的原图",
+        "在第一次文件夹里选一张初温照片，再附上第二次汇报时的结论截图"
+      ],
+      "correct": 1,
+      "hint": "如果文件同名，怎样能从每个读数找到所属的那一轮？",
+      "feedback": "保留轮次、两次读数和时刻，再以完整路径链接原图。这样同伴既能核对证据属于同一次测试，也能重算温差。"
+    },
+    {
+      "id": "it.revise-a-digital-artifact-against-audience-tests.r740-sci5a-p103-basic",
+      "topic": "it.revise-a-digital-artifact-against-audience-tests",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "小组把改进评价表做成电子表格。试用的同学能写出“保温不好”和“增加保温层”，却把两项都填进“不足”一栏。他说两个输入框挨在一起，分不清哪个填建议。先做哪项修改最能回应这条反馈？",
+      "options": [
+        "把标题加粗，保留两个没有提示的输入框",
+        "删掉“不足”栏，只让同学提交最后的建议",
+        "把两框分别标成“不足”和“改进措施”，各配一条简短示例"
+      ],
+      "correct": 2,
+      "hint": "这位同学是不会提建议，还是找不到该填的位置？",
+      "feedback": "试用者已经给出问题和建议。分别标明字段并配例子，直接回应了他分不清填写位置的困难。"
+    },
+    {
+      "id": "it.revise-a-digital-artifact-against-audience-tests.r740-sci5a-p103-transfer",
+      "topic": "it.revise-a-digital-artifact-against-audience-tests",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "试用时，几位同学只在“材料及成本”栏写了材料名。小组把这一栏拆成“材料名称”和“预计费用（元）”。怎样检验新版是否真的减少了漏填？",
+      "options": [
+        "让两组人数相同、经验相近的同学分别用旧版和新版填写同一份含价格的材料清单，都不给提示，比较漏填费用的人数",
+        "只问制表同学新版分栏是否更整齐，统计喜欢新版的人数",
+        "给新版使用者逐项提醒要填费用，旧版不给提醒，再比较完成时间"
+      ],
+      "correct": 0,
+      "hint": "要检查的是漏填，除了表格版本，还有哪些条件应尽量相同？",
+      "feedback": "让两组在相近条件下处理同一任务，直接统计漏填费用的人数。只问喜好不能检验漏填，额外提醒也会影响结果。"
     }
   ]
 }

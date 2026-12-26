@@ -85,6 +85,18 @@ class CatalogReview(unittest.TestCase):
                     f"/{book['id']}.t/zh-CN/{book['cover_batch']}/transcode/image/21.jpg"))
                 self.assertIn(item['current'], entries)
                 expected[book['cover_batch']] += 1
+                # R740 pairs the reading passages with activities on the facing pages.
+                lessons = [r for r in read('handoff/R740/topics.json')
+                           if r['topic']['subject'] == '英语' and r['topic']['grade'] == 6]
+                self.assertEqual([[p['printed'] for p in r['originals']] for r in lessons],
+                                 [[8, 9], [20, 21], [44, 45]])
+                for lesson in lessons:
+                    edition, = lesson['topic']['editions']
+                    self.assertEqual(entries.count(edition), 1)
+                    for page in lesson['originals']:
+                        self.assertTrue(page['reference'].endswith(
+                            f"/{book['id']}.t/zh-CN/{book['cover_batch']}/transcode/image/{page['printed']+5}.jpg"))
+                    expected[book['cover_batch']] += 1
             self.assertEqual(batches, expected)
             self.assertNotIn(book['other_batch'], batches)
             rows = book['other_batch_slides']

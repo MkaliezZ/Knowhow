@@ -283471,6 +283471,156 @@
           ]
         }
       ]
+    },
+    {
+      "id": "math.compare-batch-multipliers",
+      "title": "用原料各自的变化倍数核对两批配比",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "比例",
+      "section": "比例的认识",
+      "goal": "既能比较每批两种原料的比，又能比较两种原料从甲批到乙批各变成几倍。",
+      "explanation": "用量都大于零时，横着看，按同一顺序比较两批的原料比。竖着看，逐种计算新用量除以原用量。两种原料的变化倍数相等，原配比就保留下来。变化倍数本身不一定等于原料比。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北师大版（2011课标）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "六年级下册 · 圆柱与圆锥、比例、图形运动与总复习",
+          "chapter": "比例的认识 · 正文第16页 · 用原料各自的变化倍数核对两批配比",
+          "location": "印刷第16页（PDF第20页）。本页配比表中的两批蜂蜜水展示两种比较方式，可以比较每批内的用量比，也可以跨批次分别比较同种原料用量。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d346ef5a-9c46-40c0-ad12-069479115825#page=20",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d346ef5a-9c46-40c0-ad12-069479115825&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.compare-batch-multipliers.q1",
+            "math.compare-batch-multipliers.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.rebuild-proportion-from-products",
+      "title": "由两个相等的积反推比例中的项次",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "比例",
+      "section": "比例的认识",
+      "goal": "给出两组非零因数的乘积等式，能安排比例中的四个位置，并由项次解释理由。",
+      "explanation": "比例的第一、四项相乘，结果等于第二、三项的积。反过来，四个量都大于零时，可以把相等式一边的两个因数分别放在第一、四项，另一边的两个因数分别放在中间两项。写好后再核对各比的含义。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北师大版（2011课标）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "六年级下册 · 圆柱与圆锥、比例、图形运动与总复习",
+          "chapter": "比例的认识 · 正文第18页 · 由两个相等的积反推比例中的项次",
+          "location": "印刷第18页（PDF第22页）。本页下方拓展题要求从数字和字母的乘法等式分别写出比例。练习另给长度记录和杠杆尺平衡模型。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d346ef5a-9c46-40c0-ad12-069479115825#page=22",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d346ef5a-9c46-40c0-ad12-069479115825&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.rebuild-proportion-from-products.q1",
+            "math.rebuild-proportion-from-products.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.smallest-whole-item-exchange",
+      "title": "按等价交换比确定最小整件组合与余量",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "比例",
+      "section": "比例的应用",
+      "goal": "在可按等值比例灵活兑换且物品不能拆分时，求最小交换组合，再核对能换多少、剩多少。",
+      "explanation": "先把约定的交换比化成最简整数比。只有按这组整数的整倍数交换，两种物品的件数才能同时是整数。用现有件数除以最小组中应交的件数，商决定能换的组数，余数是留下的件数。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北师大版（2011课标）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "六年级下册 · 圆柱与圆锥、比例、图形运动与总复习",
+          "chapter": "比例的应用 · 正文第19页 · 按等价交换比确定最小整件组合与余量",
+          "location": "印刷第19页（PDF第23页）。本页用玩具与图书的按比交换说明可以按原组合的部分或倍数折算。练习另给兑换规则，要求收付双方都是整件。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d346ef5a-9c46-40c0-ad12-069479115825#page=23",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d346ef5a-9c46-40c0-ad12-069479115825&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.smallest-whole-item-exchange.q1",
+            "math.smallest-whole-item-exchange.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.zero-as-ratio-term",
+      "title": "从比与除法的关系判断零能放在哪一项",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "总复习",
+      "section": "正比例与反比例",
+      "goal": "能够把给定顺序的比改写成除法，区分比值为零和比值无法计算。",
+      "explanation": "前项除以后项得到比值，后项相当于除数，不能是零。前项为零且后项不为零时，比值就是零。交换前后项之前，要重新检查新的后项。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北师大版（2011课标）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "六年级下册 · 圆柱与圆锥、比例、图形运动与总复习",
+          "chapter": "正比例与反比例 · 总复习第83页 · 从比与除法的关系判断零能放在哪一项",
+          "location": "印刷第83页（PDF第87页）。本页回顾比、分数和除法之间的对应关系，字母式注明后项不为零。题组在班级记录中比较前项为零和后项为零的不同含义。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d346ef5a-9c46-40c0-ad12-069479115825#page=87",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d346ef5a-9c46-40c0-ad12-069479115825&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.zero-as-ratio-term.q1",
+            "math.zero-as-ratio-term.q2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math.scale-cancels-in-area-share",
+      "title": "用同一比例尺下的图上面积比求实际占地百分比",
+      "subject": "数学",
+      "grade": 6,
+      "band": "小学",
+      "source": "moe-math-2025",
+      "unit": "总复习",
+      "section": "正比例与反比例",
+      "goal": "判断两块区域的图上面积能否直接相比，解释同一比例尺下局部占整体的百分比为何保持不变。",
+      "explanation": "同一比例尺下，从图上长度还原到实际长度，长和宽各乘同一个数。两个区域的面积就都乘上这个数的平方，相除时这两个相同的倍数抵消。如果用两张比例尺不同的图，先把面积还原到同一单位再比。",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "北师大版（2011课标）",
+          "volume": "六年级下册",
+          "grade": 6,
+          "band": "小学",
+          "unit": "六年级下册 · 圆柱与圆锥、比例、图形运动与总复习",
+          "chapter": "正比例与反比例 · 总复习第84页 · 用同一比例尺下的图上面积比求实际占地百分比",
+          "location": "印刷第84页（PDF第88页）。校园平面图题要求根据比例尺求学校和教学楼的实际面积，再求教学楼所占百分比。练习改从图上面积比入手，迁移题另给比例尺不同的局部图。",
+          "reference": "https://jks-ai.bdfz.net/pdf/d346ef5a-9c46-40c0-ad12-069479115825#page=88",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=d346ef5a-9c46-40c0-ad12-069479115825&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "math.scale-cancels-in-area-share.q1",
+            "math.scale-cancels-in-area-share.q2"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -377379,6 +377529,96 @@
       "unlocks": "math.write-an-auditable-optimization-result-with-a-defined-feasible-set-and-an-independent-check",
       "strength": "helpful",
       "reason": "比较用电方案既要看可用能量，也要逐段核对输出功率上限。独立复算最优方案时要写清候选范围和边界条件。"
+    },
+    {
+      "prerequisite": "math.unit-rate-pair-mismatch",
+      "unlocks": "math.compare-batch-multipliers",
+      "strength": "helpful",
+      "reason": "把每批同一行的材料名称对齐，才能分别计算两种材料跨批的倍数，避免拿新批的甲料去除原批的乙料。"
+    },
+    {
+      "prerequisite": "arts.test-paint-mixtures-to-distinguish-primary-secondary-and-mixed-colors",
+      "unlocks": "math.compare-batch-multipliers",
+      "strength": "helpful",
+      "reason": "把配色小样放大到整幅画时，先用两种颜料的变化倍数核对配比，再用实际色样检验调色效果。"
+    },
+    {
+      "prerequisite": "chinese.speed-link",
+      "unlocks": "math.compare-batch-multipliers",
+      "strength": "helpful",
+      "reason": "先在“丙的速度是乙的几倍”中找出作标准的乙，再读配料记录，分别以每种材料原来的用量为标准计算新批的倍数。"
+    },
+    {
+      "prerequisite": "math.pep6b-product-check",
+      "unlocks": "math.rebuild-proportion-from-products",
+      "strength": "helpful",
+      "reason": "先标明哪两项相乘得到外项积，再反向安排已知的两对因数，就能检验新写出的比例。"
+    },
+    {
+      "prerequisite": "science.lever-types-and-balance",
+      "unlocks": "math.rebuild-proportion-from-products",
+      "strength": "helpful",
+      "reason": "杠杆尺上等重钩码平衡时，两侧钩码数与各自格数的乘积相等。用这个等式检查钩码数比和距离比的顺序。"
+    },
+    {
+      "prerequisite": "chinese.preserve-event-roles-when-changing-sentence-focus",
+      "unlocks": "math.rebuild-proportion-from-products",
+      "strength": "helpful",
+      "reason": "改写把字句和被字句时，换了语序仍要认清谁对谁做了什么。把积相等的式子改写成比例，也要逐对核实原来相乘的两个数是否同作外项或同作内项。"
+    },
+    {
+      "prerequisite": "math.check-that-a-fraction-of-an-indivisible-count-yields-a-feasible-whole-number",
+      "unlocks": "math.smallest-whole-item-exchange",
+      "strength": "helpful",
+      "reason": "先检查按比例折算的结果能否成为整件，再找能同时满足交出和换入件数要求的最小组。"
+    },
+    {
+      "prerequisite": "it.keep-task-constraints-when-transferring-a-simple-model",
+      "unlocks": "math.smallest-whole-item-exchange",
+      "strength": "helpful",
+      "reason": "设计兑换程序时，把可等比缩小和只收付整件都写进规则，并用不能恰好换完的数量测试程序。"
+    },
+    {
+      "prerequisite": "english.make-an-english-shopping-plan-that-fits-needs-and-budget",
+      "unlocks": "math.smallest-whole-item-exchange",
+      "strength": "helpful",
+      "reason": "用英文购物清单算出买完必需品后还够买哪件商品，再把预算换成手里的卡片数，按整组兑换并核算余卡。"
+    },
+    {
+      "prerequisite": "math.rate-inverted-units",
+      "unlocks": "math.zero-as-ratio-term",
+      "strength": "helpful",
+      "reason": "将路程与时间的顺序反过来，会把路程放进除数位置。遇到路程为零的记录，需要重新判断能否计算。"
+    },
+    {
+      "prerequisite": "science.race-rules-and-speed-calculation",
+      "unlocks": "math.zero-as-ratio-term",
+      "strength": "helpful",
+      "reason": "读小车实验记录时，先核实观察时长，再用路程除以时长。没有移动和没有计时是两种不同的记录。"
+    },
+    {
+      "prerequisite": "english.nature-survey-zero-versus-no-record",
+      "unlocks": "math.zero-as-ratio-term",
+      "strength": "helpful",
+      "reason": "英语观察表里的零和空格含义不同。读小车记录时同样要分清实测路程为零和缺少用时，才能判断能否求出路程与时间的比值。"
+    },
+    {
+      "prerequisite": "math.grid-scale-shape-sides-and-area-factor",
+      "unlocks": "math.scale-cancels-in-area-share",
+      "strength": "helpful",
+      "reason": "同一幅图中每块区域的面积都按边长倍率的平方变化，这是直接比较图上面积占比的依据。"
+    },
+    {
+      "prerequisite": "arts.draft-a-scaled-sketch-or-model-for-a-school-space",
+      "unlocks": "math.scale-cancels-in-area-share",
+      "strength": "helpful",
+      "reason": "校园改造草图常要保留绿地。核对总平面图和局部设计图的比例尺，才能算出保留区占整个场地的比例。"
+    },
+    {
+      "prerequisite": "english.map-scale-label-versus-unscaled-picture-in-english",
+      "unlocks": "math.scale-cancels-in-area-share",
+      "strength": "helpful",
+      "reason": "先读懂英文图例中每厘米代表的实际距离，再核对两块区域是否共用同一比例尺，判断计算面积占比时能否约去共同的换算倍数。"
     }
   ],
   "questions": [
@@ -896935,6 +897175,156 @@
       "feedback": "16÷2＝8，28÷4＝7，两个商不同。每增加一个花结用绳 6 厘米，但绳头始终只留 4 厘米。8 个花结的一串共用 6×8＋4＝52 厘米。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "math.compare-batch-multipliers.q1",
+      "topic": "math.compare-batch-multipliers",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "美术课的小样用黄颜料4份、蓝颜料6份，大样用黄颜料10份、蓝颜料15份。小林说两种颜料都变成原来的2.5倍。哪一个等式直接表示他的比较方法？",
+      "options": [
+        "4∶6＝10∶15",
+        "10∶4＝15∶6",
+        "10∶6＝15∶4"
+      ],
+      "correct": 1,
+      "hint": "等号左边只比较黄颜料，右边只比较蓝颜料，两边都先写大样用量。",
+      "feedback": "10÷4和15÷6都是2.5。4∶6＝10∶15也成立，但比较的是每一份样品内黄与蓝的用量比。"
+    },
+    {
+      "id": "math.compare-batch-multipliers.q2",
+      "topic": "math.compare-batch-multipliers",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "制作纸浆画时，原配方用纸浆8杯、色浆3杯。新一批已放纸浆20杯、色浆6杯，量杯可读到半杯。要保持原配比，又不改变纸浆量，还要做什么？",
+      "options": [
+        "添1.5杯色浆",
+        "添2.5杯色浆",
+        "不用添，纸浆和色浆都比原来多"
+      ],
+      "correct": 0,
+      "hint": "先算纸浆变成原来的几倍，再算同倍数的色浆应有多少杯。",
+      "feedback": "20÷8＝2.5，色浆也应为原来的2.5倍，共3×2.5＝7.5杯。已经有6杯，只需添1.5杯。"
+    },
+    {
+      "id": "math.rebuild-proportion-from-products.q1",
+      "topic": "math.rebuild-proportion-from-products",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "两块长方形拼板的边长分别是6厘米和14厘米、7厘米和12厘米，面积相同。要把6×14＝7×12改写成一个比例，哪项正确？",
+      "options": [
+        "6∶14＝7∶12",
+        "6∶7＝14∶12",
+        "6∶7＝12∶14"
+      ],
+      "correct": 2,
+      "hint": "6在第一项时，和它相乘的14应在第几项？",
+      "feedback": "把6和14放在两端，把7和12放在中间。6∶7＝12∶14的外项积和内项积都等于84。"
+    },
+    {
+      "id": "math.rebuild-proportion-from-products.q2",
+      "topic": "math.rebuild-proportion-from-products",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "平衡的杠杆尺左边挂a个等重钩码，离支点4格，右边挂b个同样的钩码，离支点6格。两边都有钩码，满足4×a＝6×b。左、右钩码个数之比a∶b应是多少？",
+      "options": [
+        "4∶6",
+        "6∶4",
+        "1∶1"
+      ],
+      "correct": 1,
+      "hint": "写成a∶b＝□∶□时，等式中的4应与a一起成为外项。",
+      "feedback": "由4×a＝6×b可写成a∶b＝6∶4。较短的一侧要有更多钩码。按3个和2个试算，两侧的积都是12。"
+    },
+    {
+      "id": "math.smallest-whole-item-exchange.q1",
+      "topic": "math.smallest-whole-item-exchange",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "书市写着“8张书签换12张贴纸”，允许按同一比缩小交换量，两样东西都不能拆。至少交几张书签，就能换到正整数张贴纸？",
+      "options": [
+        "2张",
+        "4张",
+        "8张"
+      ],
+      "correct": 0,
+      "hint": "把8∶12化成最简整数比，并试试只交1张会怎样。",
+      "feedback": "8∶12＝2∶3，所以2张书签可换3张贴纸。只交1张要换1.5张贴纸，无法按整张交换。"
+    },
+    {
+      "id": "math.smallest-whole-item-exchange.q2",
+      "topic": "math.smallest-whole-item-exchange",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "活动卡按12张换8枚徽章的比率兑换，允许按相同比率多换或少换，两样都只能按整件收付。程序收到17张卡，应怎样给出最多能换的徽章数和退回的卡数？",
+      "options": [
+        "换8枚，退5张",
+        "换11枚，退0张",
+        "换10枚，退2张"
+      ],
+      "correct": 2,
+      "hint": "先找到最小交换组，再看17张卡最多能凑成几组。",
+      "feedback": "12∶8＝3∶2，每3张卡可换2枚。17÷3＝5余2，共换10枚，退2张。11枚需要16.5张卡，不能按规则兑换。"
+    },
+    {
+      "id": "math.zero-as-ratio-term.q1",
+      "topic": "math.zero-as-ratio-term",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "校足球队这场射门5次，进球0次。小明要写“进球次数与射门次数的比”并求比值。哪项正确？",
+      "options": [
+        "5∶0，比值是0",
+        "0∶5，比值是0",
+        "0∶5，因为前项是0，所以没有比值"
+      ],
+      "correct": 1,
+      "hint": "将前一项除以后面的数，看看除数是不是零。",
+      "feedback": "按指定顺序写作0∶5。0÷5＝0，后项是5，能够计算。不能把顺序换成5∶0。"
+    },
+    {
+      "id": "math.zero-as-ratio-term.q2",
+      "topic": "math.zero-as-ratio-term",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "小车观察记录显示，甲车在8秒内没有移动，乙车的计时器未启动，时长栏误填了0秒。若按路程除以所用时间计算平均速度，怎样处理？",
+      "options": [
+        "甲车记为0米每秒，乙车须核实时长后再算",
+        "甲、乙两车都直接记为0米每秒",
+        "甲车不能计算，因为路程为0，乙车可以用0作除数"
+      ],
+      "correct": 0,
+      "hint": "辨认每辆车记录中的零出现在被除数还是除数。",
+      "feedback": "甲车路程为0米，用时8秒，0÷8＝0。乙车缺少有效用时记录，0不能作除数，不应直接填成零速度。"
+    },
+    {
+      "id": "math.scale-cancels-in-area-share.q1",
+      "topic": "math.scale-cancels-in-area-share",
+      "type": "choice",
+      "transfer": false,
+      "prompt": "一张校园平面图的比例尺为1∶500。图上校园总面积是80平方厘米，其中绿地占12平方厘米。实际绿地占校园总面积的百分之几？",
+      "options": [
+        "7.5%",
+        "30%",
+        "15%"
+      ],
+      "correct": 2,
+      "hint": "这两个图上面积还原到实地面积时，会乘以相同的数吗？",
+      "feedback": "两块面积都要乘500×500才能还原成相应的实际平方厘米数。相同倍数抵消，12÷80＝15%。"
+    },
+    {
+      "id": "math.scale-cancels-in-area-share.q2",
+      "topic": "math.scale-cancels-in-area-share",
+      "type": "choice",
+      "transfer": true,
+      "prompt": "校园总图的比例尺为1∶1000，图上校园面积是40平方厘米。另有一张比例尺为1∶500的绿地详图，图中全部绿地的面积是8平方厘米。实际绿地占校园的百分之几？",
+      "options": [
+        "20%",
+        "5%",
+        "10%"
+      ],
+      "correct": 1,
+      "hint": "先把两张图上1厘米各代表的实际米数算出，再换算1平方厘米代表的实际面积。",
+      "feedback": "总图上1厘米代表10米，校园实际面积为40×10×10＝4000平方米。详图上1厘米代表5米，绿地实际面积为8×5×5＝200平方米。200÷4000＝5%。"
     }
   ]
 }

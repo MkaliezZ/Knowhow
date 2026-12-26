@@ -313433,6 +313433,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "english.separate-an-ongoing-interest-from-would-love-to-in-a-club-email",
+      "title": "在英文入社邮件里区分 I love doing 和 I’d love to do",
+      "subject": "英语",
+      "grade": 7,
+      "band": "初中",
+      "unit": "Unit 5 Fun Clubs",
+      "section": "Section B · 2a",
+      "goal": "根据来信内容分清平时喜欢的活动和这次想做的事，给两种表达接上合适的动词形式。",
+      "explanation": "在介绍平时爱好时可用 I love 加动词的 -ing 形式。写下此刻很想做的事时，I’d love to 中的 I’d 是 I would，to 后用动词原形。具体意思还要结合时间和场景判断。",
+      "source": "pep-english-seven-upper-clubs-original-pages-r225",
+      "aliases": [],
+      "editions": [
+        {
+          "name": "人教版初中英语（新教材）",
+          "volume": "七年级上册",
+          "grade": 7,
+          "band": "初中",
+          "unit": "Unit 5 Fun Clubs",
+          "chapter": "Unit 5 Fun Clubs · Section B · 2a · 第57页 · 在英文入社邮件里区分 I love doing 和 I’d love to do",
+          "location": "印刷第57页（国家平台第66图）。第57页 2a 提供入社邮件和待选短语。邮件既写平日阅读兴趣，也写希望与他人交流的愿望。题中改用摄影与绘画社团。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/33f98190-ed21-f303-9657-d29d792f27a9.t/zh-CN/1787125891397/transcode/image/66.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33f98190-ed21-f303-9657-d29d792f27a9&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "english.separate-an-ongoing-interest-from-would-love-to-in-a-club-email.r740-g7-p057-basic",
+            "english.separate-an-ongoing-interest-from-would-love-to-in-a-club-email.r740-g7-p057-transfer"
+          ]
+        }
+      ]
     }
   ],
   "links": [
@@ -323251,6 +323281,18 @@
       "unlocks": "english.sflep-seven-upper-separate-optional-setup-from-the-party-start",
       "strength": "helpful",
       "reason": "转述通知时保留“可以”和“必须”的差别，能防止把自愿帮忙的时间写成全员报到时间。"
+    },
+    {
+      "prerequisite": "english.use-ing-after-english-preference-verbs-in-activity-responses",
+      "unlocks": "english.separate-an-ongoing-interest-from-would-love-to-in-a-club-email",
+      "strength": "helpful",
+      "reason": "先用 I love drawing 说熟悉的爱好，再把这次希望承担的事接到 I’d love to 后面，检查动词形式是否随表达改变。"
+    },
+    {
+      "prerequisite": "civics.self-nomination-with-evidence",
+      "unlocks": "english.separate-an-ongoing-interest-from-would-love-to-in-a-club-email",
+      "strength": "helpful",
+      "reason": "写岗位自荐时，要把已有经历和愿意承担的任务分开。读英文入社信也要核对兴趣和愿望，不能把想学的事直接当作已具备的本领。"
     }
   ],
   "questions": [
@@ -583812,6 +583854,36 @@
       "feedback": "patience of our guides 表示希望导游有耐心，留时间提问体现了耐心。仔细听是对来访者的期望。",
       "transfer": true,
       "textbook_only": true
+    },
+    {
+      "id": "english.separate-an-ongoing-interest-from-would-love-to-in-a-club-email.r740-g7-p057-basic",
+      "topic": "english.separate-an-ongoing-interest-from-would-love-to-in-a-club-email",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "摄影社收到申请 “I love taking photos of birds. I’d love to learn how to take photos at night.” 哪项登记符合原意？",
+      "options": [
+        "平时爱拍夜景，这次想学拍鸟。",
+        "平时爱拍鸟，这次想学夜间摄影。",
+        "两项都是已经学会的摄影本领。"
+      ],
+      "correct": 1,
+      "hint": "分开看申请人爱做什么和想学什么。",
+      "feedback": "I love taking 写平常的爱好。I’d love to learn 说明想学夜间摄影，没有说已经会了。"
+    },
+    {
+      "id": "english.separate-an-ongoing-interest-from-would-love-to-in-a-club-email.r740-g7-p057-transfer",
+      "topic": "english.separate-an-ongoing-interest-from-would-love-to-in-a-club-email",
+      "transfer": true,
+      "type": "choice",
+      "prompt": "你平时爱画猫，这次很想帮社团制作海报。补全申请 “I love ___ cats in my free time. I’d love to ___ a poster for the club this week.”",
+      "options": [
+        "draw / making",
+        "drawing / making",
+        "drawing / make"
+      ],
+      "correct": 2,
+      "hint": "先看第一个空紧跟 love，第二个空前已有 to。",
+      "feedback": "I love drawing cats 表达爱好。I’d love to make a poster 表达这周的愿望，to 后接 make。"
     }
   ]
 }
