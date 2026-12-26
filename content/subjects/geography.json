@@ -33981,6 +33981,21 @@
             "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-basic",
             "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-transfer"
           ]
+        },
+        {
+          "name": "美国国家航空航天局（电磁波谱科普读物）",
+          "volume": "Tour of the Electromagnetic Spectrum · 2016 年第 3 版",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "微波遥感 · 印刷第12页 · 追踪土壤湿度图的两路观测",
+          "location": "印刷第12页（PDF文件第16页）。原页说明微波辐射计接收地球和大气系统传来的微波，雷达自行发射微波并接收回波。土壤湿度制图可结合两种观测。课堂改用甲乙标记，并虚构一份缺测记录。",
+          "reference": "https://science.nasa.gov/wp-content/uploads/2023/08/tour-of-the-ems-tagged-v7-0.pdf#page=16",
+          "reader": "https://science.nasa.gov/wp-content/uploads/2023/08/tour-of-the-ems-tagged-v7-0.pdf",
+          "diagnostic_questions": [
+            "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r749-p12-basic",
+            "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r749-p12-transfer"
+          ]
         }
       ]
     },
@@ -34230,6 +34245,21 @@
             "geography.multispectral-composites-and-red-near-infrared-evidence.q3"
           ],
           "reader": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/"
+        },
+        {
+          "name": "美国国家航空航天局（电磁波谱科普读物）",
+          "volume": "Tour of the Electromagnetic Spectrum · 2016 年第 3 版",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修8 地理信息技术应用",
+          "chapter": "近红外波段 · 印刷第17页 · 判读加州盐谷假彩色影像",
+          "location": "印刷第17页（PDF文件第21页）。加州盐谷图把0.81、0.56、0.66微米三个波段依次放进红、绿、蓝通道。植被呈红色，积雪与干盐湖都可显白。甲乙地块的亮度和位置线索由课堂另设。",
+          "reference": "https://science.nasa.gov/wp-content/uploads/2023/08/tour-of-the-ems-tagged-v7-0.pdf#page=21",
+          "reader": "https://science.nasa.gov/wp-content/uploads/2023/08/tour-of-the-ems-tagged-v7-0.pdf",
+          "diagnostic_questions": [
+            "geography.multispectral-composites-and-red-near-infrared-evidence.r749-p17-basic",
+            "geography.multispectral-composites-and-red-near-infrared-evidence.r749-p17-transfer"
+          ]
         }
       ]
     },
@@ -252098,6 +252128,74 @@
       "correct": 1,
       "hint": "需要能够反映后续变化的指标。",
       "feedback": "历史地图可定位研究对象，跨年产业与就业数据才能检验转型方向和进度。"
+    },
+    {
+      "id": "geography.multispectral-composites-and-red-near-infrared-evidence.r749-p17-basic",
+      "topic": "geography.multispectral-composites-and-red-near-infrared-evidence",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "加州盐谷一幅卫星图把0.81微米的近红外、0.56微米的绿光、0.66微米的红光依次显示为红、绿、蓝。若甲地块显示的红通道最亮，乙地块显示的蓝通道最亮，分别应先查哪个波段的记录？",
+      "options": [
+        "甲查红光，乙查近红外",
+        "甲查近红外，乙查红光",
+        "甲查绿光，乙查近红外",
+        "甲查红光，乙查绿光"
+      ],
+      "correct": 1,
+      "hint": "把三个观测波段与三个显示通道按顺序一一配对。",
+      "feedback": "图中的红通道装入近红外记录，蓝通道装入红光记录。这里核对的是显示来源，不能把屏幕颜色直接当成地物原色。"
+    },
+    {
+      "id": "geography.multispectral-composites-and-red-near-infrared-evidence.r749-p17-transfer",
+      "topic": "geography.multispectral-composites-and-red-near-infrared-evidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "另一幅山间盆地图沿用盐谷图的配色，植被显红，积雪和干盐湖都可显白。甲白斑沿高山山脊分布，乙白斑与盆底旧盐湖轮廓重合。怎样在判读草图上标注最合理？",
+      "options": [
+        "按共同的白色把两处都圈为积雪",
+        "把甲标作干盐湖候选，乙标作积雪候选",
+        "按共同的白色把两处都圈为干盐湖",
+        "把甲标作积雪候选，乙标作干盐湖候选"
+      ],
+      "correct": 3,
+      "hint": "两类地物可能同色，比较白斑的位置和轮廓。",
+      "feedback": "高山山脊的位置支持甲为积雪，盆底旧湖轮廓支持乙为干盐湖。两处都显白，判读仍须用同期地面记录等复核。"
+    },
+    {
+      "id": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r749-p12-basic",
+      "topic": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一幅土壤湿度图合用了两路微波数据。甲仪器只接收地表和大气传来的微波，乙仪器向地表发出微波脉冲，再记录回波。图例应怎样标注两路观测？",
+      "options": [
+        "甲、乙都是主动微波观测",
+        "甲为主动，乙为被动",
+        "甲为被动，乙为主动",
+        "甲、乙都是被动微波观测"
+      ],
+      "correct": 2,
+      "hint": "两台仪器都接收微波，找出哪台还发出了用于探测的脉冲。",
+      "feedback": "甲只接收来自地表和大气的能量，属于被动遥感。乙发射探测脉冲并接收回波，属于主动遥感。"
+    },
+    {
+      "id": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r749-p12-transfer",
+      "topic": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "某土壤湿度图原需同时采用微波辐射计和雷达数据。一天，辐射计对地表和大气的接收记录完整，雷达未发出探测脉冲。若不借用别日数据，当天图注应选哪一条？",
+      "options": [
+        "有被动微波记录，缺主动雷达回波，不能标作两路合成",
+        "有主动雷达回波，缺被动微波记录，不能标作两路合成",
+        "辐射计收到了微波，可同时标作被动记录和主动回波",
+        "两台仪器都使用微波，雷达停发会使两路数据都缺失"
+      ],
+      "correct": 0,
+      "hint": "先判断哪一路记录需要仪器自身发射探测脉冲。",
+      "feedback": "微波辐射计仍有被动观测。雷达没有发出探测脉冲，就没有这一路相应的回波，不能把单路记录写成两路合成。"
     }
   ]
 }

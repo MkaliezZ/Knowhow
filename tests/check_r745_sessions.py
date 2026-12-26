@@ -53,8 +53,13 @@ def partition():
 def partition_r748():
     """Only practice in the original book can close an R746 gap."""
     _, _, old = partition()
+    return partition_books('R748', old)
+
+
+def partition_books(release, old):
+    """Validate a volume update against its preceding ordered snapshot."""
     prior = {r['id']: r for r in old}
-    batch = ROOT / 'handoff/R748'
+    batch = ROOT / 'handoff' / release
     pages = read(batch / 'pages.json')
     alternates = read(batch / 'alternates.json')
     remaining = read(batch / 'remaining.json')
@@ -63,14 +68,14 @@ def partition_r748():
     if (len(resolved) != len(pages) or len(other) != len(alternates) or resolved & other
             or not resolved or not other or not (resolved | other) <= prior.keys()
             or remaining != [r for r in old if r['id'] not in resolved]):
-        raise ValueError('R748 must remove exactly the original-book placements from R746')
+        raise ValueError(f'{release} must remove exactly the original-book placements')
     for row in pages + alternates:
         code = row['id']
         before = prior[code]
         same_book = (row['name'], row['volume']) == (before['edition'], before['volume'])
         if (same_book != (code in resolved) or row['subject'] != before['subject']
                 or row['topic'] != before['topic']):
-            raise ValueError(f'{code}: wrong R748 book or gap identity')
+            raise ValueError(f'{code}: wrong {release} book or gap identity')
     return prior, pages, alternates, remaining
 
 
@@ -85,10 +90,11 @@ def check_coverage(executable):
         by_book[book] = row
         gaps.extend((*book, key) for key in row['missing_practice_topic_ids'])
     _, additions, _ = partition()
-    _, original, alternate, remaining = partition_r748()
+    _, original, alternate, previous = partition_r748()
+    _, new_pages, new_alternates, remaining = partition_books('R749', previous)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
-    count = 218 - len(R746) - len(original)
+    count = 218 - len(R746) - len(original) - len(new_pages)
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -103,7 +109,7 @@ def check_coverage(executable):
     pages = read(ROOT / 'handoff/R745/pages.json')
     if len(pages) != 9 or {row['id'] for row in pages} != PRINTED.keys():
         raise ValueError('Expected the nine resolved R745 placements')
-    for row in pages + additions + original + alternate:
+    for row in pages + additions + original + alternate + new_pages + new_alternates:
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']

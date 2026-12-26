@@ -1,0 +1,163 @@
+[
+  {
+    "id": "V206",
+    "subject": "科学",
+    "topic": "science.ephemeral-tide-repeat-record",
+    "topic_grade": 6,
+    "title": "同站的潮位实测、预报与整点记录怎样对读",
+    "original": {
+      "edition": "香港潮位站观测资料（小学科学拓展）",
+      "volume": "香港鲗鱼涌站逐小时实测水位",
+      "reference": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+      "sha256": "603d4a675505500e9ea928b28dcbb250b67723cc1a48823c1d6985dbfc4e9528",
+      "printed": null,
+      "questions": []
+    },
+    "kind": "alternate",
+    "counts_as_target_page": false,
+    "name": "香港天文台",
+    "volume": "《香港氣象及潮水觀測摘要》2023 年表 26(a) 与《2023 年香港潮汐表》",
+    "version": "香港鲗鱼涌站，2023 年 6 月。实测摘要印刷第 126 页（PDF 第 126 页），预报表印刷第 66 页（PDF 第 43 页下半部）。两份出版物均用香港时间，水位为海图基准面以上高度，单位为米。",
+    "reason": "实测摘要把全月最高高潮记在 6 月 6 日 08:48，把最低低潮记在 6 月 7 日 18:35。预报表中，6 日上午的一次高潮在 10:08，7 日傍晚的一次低潮在 18:31。两表用途不同，不能把预报时刻写成实测时刻。",
+    "boundary": "实测年度摘要、天文潮预报和整点观测分别查阅。报表页码只属于各自的出版物，不能给 V206 的逐小时数据或 V205 的高中地理图配页。以下口头题不计入诊断题库。全月的两个极值不能代表每天的涨落。UHSLC 的站点零点与海图基准面的换算关系尚未核实，不跨表相减。原登记的 13 条观测没有指定原页题对。",
+    "standards": [
+      {
+        "standard": "moe-science-2025",
+        "section": "第三学段 · 印刷第12页 · 学段目标：探究实践（2）",
+        "reference": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743118762894.webp",
+        "printed": [
+          12
+        ],
+        "sha256": "084226a2f30ab147e9f920b21d0a83cbc206ea484b9ba3f52621d0f71eeef0e5"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf#page=126",
+        "sha256": "650f61e7033d4104839e12dbc1798b2bc69ce6085772f99322e6d657c3003e8a",
+        "locator": "表 26(a) 鰂魚涌，六月栏。读取最高高潮、最低低潮各自的高度、日期及时刻。",
+        "printed": 126,
+        "pdf": 126
+      },
+      {
+        "url": "https://www.weather.gov.hk/en/tide/tide_tables/2023/files/TideTable2023.pdf#page=43",
+        "sha256": "945208041226efab61aa40eca782729798bc01345003d242c6dc2da526f73ba3",
+        "locator": "文件页下半部，鰂魚涌六月表，6 日、7 日两列。预报方法和单位见说明第 v、vi 页。",
+        "printed": 66,
+        "pdf": 43
+      },
+      {
+        "url": "https://www.weather.gov.hk/en/tide/tide_tables/2023/files/TideTable2023.pdf#page=5",
+        "sha256": "945208041226efab61aa40eca782729798bc01345003d242c6dc2da526f73ba3",
+        "locator": "左、右两页的说明第二、四项，印刷页码 v、vi，分别交代预测方法和单位。",
+        "printed": "v–vi",
+        "pdf": 5
+      },
+      {
+        "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-05-31T16%3A00%3A00Z&time%3C=2023-06-30T15%3A00%3A00Z",
+        "sha256": "67cd8dbabd21fe04944aa07596faa4478b79ba650e6a64bc071649fcbb15ba92",
+        "locator": "Quarry Bay，2023 年 5 月 31 日 16 时至 6 月 30 日 15 时 UTC，含首尾两条。",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,station_name,record_id,uhslc_id,version,latitude,longitude,reference_datum&record_id=3292&time=2023-06-01T00%3A00%3A00Z",
+        "sha256": "37e47b00eda6d9723c827b10b416b5358d705084479e995488a4731076804e6f",
+        "locator": "站名、站号、记录编号、版本和高度参考零点。",
+        "printed": null,
+        "pdf": null
+      }
+    ],
+    "items": [
+      {
+        "prompt": "请看天文台实测年度摘要六月栏。鲗鱼涌这个月最高的一次高潮和最低的一次低潮分别出现在哪一天？",
+        "answer": "最高高潮是 6 月 6 日 8 时 48 分，最低低潮是 6 月 7 日 18 时 35 分。说对两种潮位各自的日期即可。"
+      },
+      {
+        "prompt": "小安读到六月六日的预报写着上午十时零八分有一次高潮，就说这个月每天都在那时出现最高水位。年度摘要六月栏支持他的说法吗？",
+        "answer": "不支持。十时零八分是预报，六月六日实测的月内最高高潮出现在八时四十八分。要比较每天的高潮时刻，还要看同一站每天的实测记录。"
+      }
+    ],
+    "time": "表内日期与时刻均用香港时间（UTC+8）。逐小时数据原件为 UTC，换算后按香港自然月选取。",
+    "monthly_observations": {
+      "publisher": "香港天文台",
+      "title": "香港氣象及潮水觀測摘要 2023",
+      "url": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf#page=126",
+      "sha256": "650f61e7033d4104839e12dbc1798b2bc69ce6085772f99322e6d657c3003e8a",
+      "locator": "表 26(a) 鰂魚涌，六月栏。读取最高高潮、最低低潮各自的高度、日期及时刻。",
+      "printed": 126,
+      "pdf": 126,
+      "datum": "海图基准面（Chart Datum）以上，米",
+      "highest_high": {
+        "time": "2023-06-06 08:48",
+        "m": 2.6
+      },
+      "lowest_low": {
+        "time": "2023-06-07 18:35",
+        "m": 0.22
+      },
+      "n_hourly": 719
+    },
+    "prediction": {
+      "publisher": "香港天文台",
+      "title": "2023年香港潮汐表",
+      "url": "https://www.weather.gov.hk/en/tide/tide_tables/2023/files/TideTable2023.pdf#page=43",
+      "sha256": "945208041226efab61aa40eca782729798bc01345003d242c6dc2da526f73ba3",
+      "locator": "文件页下半部，鰂魚涌六月表，6 日、7 日两列。预报方法和单位见说明第 v、vi 页。",
+      "printed": 66,
+      "pdf": 43,
+      "notes_url": "https://www.weather.gov.hk/en/tide/tide_tables/2023/files/TideTable2023.pdf#page=5",
+      "datum": "海图基准面以上，米。该基准面低于香港主水平基准面 0.146 米。",
+      "scope": "调和法预报，按日期各取一个潮次与实测年度摘要六月栏对照，不据此认定全月预报极值。",
+      "high": {
+        "time": "2023-06-06 10:08",
+        "m": 2.5
+      },
+      "low": {
+        "time": "2023-06-07 18:31",
+        "m": 0.3
+      }
+    },
+    "hourly": {
+      "publisher": "JASL/UHSLC Research Quality Tide Gauge Data",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-05-31T16%3A00%3A00Z&time%3C=2023-06-30T15%3A00%3A00Z",
+      "sha256": "67cd8dbabd21fe04944aa07596faa4478b79ba650e6a64bc071649fcbb15ba92",
+      "printed": null,
+      "pdf": null,
+      "locator": "Quarry Bay，2023 年 5 月 31 日 16 时至 6 月 30 日 15 时 UTC，含首尾两条。",
+      "station": {
+        "name": "Quarry Bay",
+        "uhslc_id": 329,
+        "record_id": 3292,
+        "version": "B",
+        "reference_datum": "station zero",
+        "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,station_name,record_id,uhslc_id,version,latitude,longitude,reference_datum&record_id=3292&time=2023-06-01T00%3A00%3A00Z",
+        "sha256": "37e47b00eda6d9723c827b10b416b5358d705084479e995488a4731076804e6f"
+      },
+      "unit": "毫米",
+      "slots": 720,
+      "valid": 719,
+      "missing_hkt": [
+        "2023-06-26 16:00"
+      ],
+      "highest_mm": 2580,
+      "highest_hkt": [
+        "2023-06-05 08:00",
+        "2023-06-06 08:00"
+      ],
+      "lowest_mm": 230,
+      "lowest_hkt": [
+        "2023-06-06 17:00"
+      ],
+      "method": "按香港时间取每一整点，剔除 NaN，不补零。比较有效读数并保留并列时刻。第 9 至 81 条数据与 R745 原表的 73 条逐行一致，不含两行表头。",
+      "prior": {
+        "path": "handoff/R745/tides/quarry-bay.csv",
+        "sha256": "fa002cd50fc29808f9ccc312448cbac047da7169bd45d871a2e0d6cb5251947f"
+      },
+      "limit": "站名相同，UHSLC 记录的高度基准为站点零点，尚未证实与香港天文台海图基准面的换算关系。只比较各表内部的高低和时刻，不把两表高度直接相减。整点读数也不能给出分钟级极值。"
+    },
+    "standard_note": "六年级比较资料中的观测对象、日期和时间，辨别结论需要的记录。仅作课堂练习，不要求推算潮汐。",
+    "credit": "香港特别行政区政府拥有香港天文台出版物的相关知识产权。这里只提供原件链接、核对结果和原创读表题，不附原表或书影。",
+    "terms": "https://www.hko.gov.hk/en/publica/non-commercialuse.htm"
+  }
+]

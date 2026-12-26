@@ -1,0 +1,153 @@
+[
+  {
+    "id": "V033",
+    "subject": "化学",
+    "topic": "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration",
+    "topic_grade": 12,
+    "title": "用最大输出功率和有效储能量判断储能任务是否匹配",
+    "original": {
+      "edition": "美国能源信息署（选修拓展）",
+      "volume": "Batteries perform many different functions on the power grid",
+      "reference": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+      "sha256": "a614563bc50d6094dfe6e0e3be88182414c426ed2a6afe0df887335dc6e94fa3",
+      "printed": null,
+      "questions": [
+        "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-basic",
+        "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r739-web-eia-transfer"
+      ]
+    },
+    "kind": "alternate",
+    "counts_as_target_page": false,
+    "name": "美国能源信息署",
+    "volume": "U.S. Battery Storage Market Trends",
+    "version": "2018年5月21日发布。报告由美国能源信息署编制。1月8日网页标注主要撰稿人为 April Lee，5月报告未见同一作者署名。",
+    "reason": "1月网页图表按2017年10月在运和后续计划分列功率，5月报告图1按2017年末在运口径分列功率和能量，注明当年新增储能的能量数据为初步估计。两者都引用 EIA-860M，图表、统计时点和出版物不同。",
+    "boundary": "两题只读公开图表。全国合计能量除以功率得到的是等效时长，不能当作单台设备的保证时长。任务负荷为课堂假设。报告页码不回填1月网页。",
+    "standards": [
+      {
+        "standard": "moe-senior-chemistry-2025",
+        "section": "选修系列3 发展中的化学科学 · 内容建议主题2 作为交叉学科的化学（第 59–60 页）",
+        "reference": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=62",
+        "printed": [
+          59,
+          60
+        ]
+      }
+    ],
+    "standard_sources": [
+      {
+        "url": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=62",
+        "printed": 59,
+        "pdf": 62,
+        "sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+        "locator": "选修系列3内容建议主题2，介绍化学与其他学科交叉研究。"
+      },
+      {
+        "url": "https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=63",
+        "printed": 60,
+        "pdf": 63,
+        "sha256": "f731543b5cd3fe3dc95657d410ab92d91fe081b31045ee62693cdad8eebeef7f",
+        "locator": "接前页主题2，例举二次电池等电化学能量储存和转化系统。"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/archive/2018/pdf/battery_storage.pdf#page=10",
+        "sha256": "54474d2e989d6c85a526ff046e7dc7562036da62f573db7cbf7e31e541d23bfd",
+        "locator": "图1中图与右图。2017年末美国大型电池储能总功率708 MW、总能量867 MWh。图下说明2017年安装设备的能量数据为初步估计。",
+        "printed": 4,
+        "pdf": 10
+      },
+      {
+        "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/archive/2018/pdf/battery_storage.pdf#page=13",
+        "sha256": "54474d2e989d6c85a526ff046e7dc7562036da62f573db7cbf7e31e541d23bfd",
+        "locator": "图4横轴为功率容量（MW），纵轴为时长（小时）。注释说明以铭牌能量（MWh）除以最大放电功率（MW），缺后者时才代用铭牌功率。",
+        "printed": 7,
+        "pdf": 13
+      },
+      {
+        "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/archive/2018/pdf/battery_storage.pdf#page=9",
+        "sha256": "54474d2e989d6c85a526ff046e7dc7562036da62f573db7cbf7e31e541d23bfd",
+        "locator": "引言区分最大瞬时功率、持续时长和储能量。",
+        "printed": 3,
+        "pdf": 9
+      },
+      {
+        "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/archive/2018/pdf/battery_storage.pdf#page=12",
+        "sha256": "54474d2e989d6c85a526ff046e7dc7562036da62f573db7cbf7e31e541d23bfd",
+        "locator": "图3按区域分列2003至2017年新增量与累计量，区分功率与能量，不含原文2018年计划柱。",
+        "printed": 6,
+        "pdf": 12
+      },
+      {
+        "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/archive/2018/",
+        "sha256": "27c5ebb12153e0b27564d61efcfd86c66d31b364e4352911126572307eb0db2a",
+        "locator": "原报告归档，2018年5月21日。",
+        "printed": null,
+        "pdf": null
+      }
+    ],
+    "original_figures": [
+      {
+        "url": "https://www.eia.gov/todayinenergy/images/2018.01.08/main.png",
+        "sha256": "f0109a01fed971302d9518844909e2042bbf379959e05f5e6b2f36c896732977",
+        "locator": "2003至2018年年度装机图。深色为截至2017年10月在运，浅色为计划。单位MW。",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://www.eia.gov/todayinenergy/images/2018.01.08/chart2.png",
+        "sha256": "42f808ae1c8d076ad3f275644fe73798e940c30fbea621f0a1487f0961a34c85",
+        "locator": "在运与计划装机点位图，圆大小表示功率，图例示例为1 MW和40 MW。",
+        "printed": null,
+        "pdf": null
+      }
+    ],
+    "items": [
+      {
+        "prompt": "10月月报列出在运电池功率695.4兆瓦，另列年底前计划新增22.3兆瓦。12月月报显示在运707.8兆瓦。5月报告图1写708兆瓦，能对应哪项数据？两次在运功率相差多少？",
+        "answer": "对应12月在运功率707.8兆瓦取整。两次在运数相差12.4兆瓦，不能把计划新增的22.3兆瓦当成实际增量。"
+      },
+      {
+        "prompt": "图1给出的总功率为708兆瓦、总能量为867兆瓦时。假设把它们看成一个理想储能系统，全部能量都能交付且没有补充。有人认为能连续2小时提供600兆瓦。只比较图上的两项上限，怎样判断？",
+        "answer": "600兆瓦未超过708兆瓦，但持续2小时需要1200兆瓦时，比867兆瓦时多333兆瓦时。即使按理想条件，能量也不足。"
+      }
+    ],
+    "monthly_sources": [
+      {
+        "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/october_generator2017.xlsx",
+        "sha256": "ad8623f9a1fb486a0f5984d072410937e4d412ba338a13444780b9a99ca9c094",
+        "locator": "EIA-860M 2017年10月。Operating 工作表从第3行起筛选 L 列 Batteries、N 列 BA，合计 I 列铭牌容量（MW）。Planned 另按 O、P 列筛选计划投运年月。",
+        "operating_count": 86,
+        "operating_MW": 695.4,
+        "projected_nov_dec_2017_MW": 22.3,
+        "planned_rows": [
+          24,
+          63,
+          123,
+          124
+        ],
+        "new_operating_rows_nov_dec": [],
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/december_generator2017.xlsx",
+        "sha256": "6633792cccda29ad1c3a933bb5f3d3e75b1ea000fc41d79e6d7511a511e202cc",
+        "locator": "EIA-860M 2017年12月。Operating 工作表从第3行起筛选 L 列 Batteries、N 列 BA，合计 I 列铭牌容量（MW）。Planned 另按 O、P 列筛选计划投运年月。",
+        "operating_count": 89,
+        "operating_MW": 707.8,
+        "projected_nov_dec_2017_MW": 0,
+        "planned_rows": [],
+        "new_operating_rows_nov_dec": [
+          15996,
+          20716,
+          21117
+        ],
+        "printed": null,
+        "pdf": null
+      }
+    ],
+    "data_note": "2017年10月在运86条共695.4 MW，计划11至12月新增4条共22.3 MW。年末在运89条共707.8 MW，与5月报告708 MW的四舍五入值一致。两次在运数相差12.4 MW。月表功率只核实功率一栏，867 MWh取自5月报告图1。"
+  }
+]
