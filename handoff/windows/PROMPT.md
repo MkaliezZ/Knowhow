@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R749 交接说明](../R749/README.md)。运行 `python -B handoff/R749/routes.py --check`、`python -B handoff/R749/build.py` 和 `python -B tests/check_r749_sessions.py target/release/jenny-knowledge.exe`。科学、地理和高中思想政治新增 24 题。指定来源补齐 3 处专题阅读，9 组另册选练保留原登记。[待核清单](../R749/remaining.json)还有 201 处，数学、英语题库未变。
+> 主分支先读 [R750 交接说明](../R750/README.md)。运行 `python -B handoff/R750/routes.py --check`、`python -B handoff/R750/build.py` 和 `python -B tests/check_r750_sessions.py target/release/jenny-knowledge.exe`。14 组另册题和 24 组复习分卷，新增 28 题、7 条跨科关联，给 2 道原题补登课标。指定来源仍按 [201 处清单](../R749/remaining.json)核对。
+
+> [R749 交接说明](../R749/README.md)。运行 `python -B handoff/R749/routes.py --check`、`python -B handoff/R749/build.py` 和 `python -B tests/check_r749_sessions.py target/release/jenny-knowledge.exe`。科学、地理和高中思想政治新增 24 题。指定来源补齐 3 处专题阅读，9 组另册选练保留原登记。[待核清单](../R749/remaining.json)还有 201 处，数学、英语题库未变。
 
 > [R748 交接说明](../R748/README.md)。运行 `python -B handoff/R748/build.py`、`python -B tests/check_r748_sessions.py target/release/jenny-knowledge.exe` 和 `python -B tests/check_r748_physics_sessions.py target/release/jenny-knowledge.exe`。科学和生物新增 32 题，物理复核 83 组原题。[R748 归档清单](../R748/remaining.json)的 204 处中有 8 处另附其他册次的练习。
 

@@ -1,0 +1,44 @@
+[
+  {
+    "prerequisite": "science.interval-rain-depth-after-a-gauge-reset",
+    "unlocks": "geography.china-seasonal-hazard-regions-coast-north-and-river-basins",
+    "strength": "helpful",
+    "reason": "先从连续雨量记录中截取同一时段，再把地方的季节降水与全国年降水分开比较。"
+  },
+  {
+    "prerequisite": "science.sediment-deposition-current-model",
+    "unlocks": "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard",
+    "strength": "helpful",
+    "reason": "用水流放缓时泥沙沉积的模型解释山沟汇入较缓河槽后容易出现的淤积。"
+  },
+  {
+    "prerequisite": "science.protect-soil-and-water-use-with-evidence",
+    "unlocks": "geography.china-water-resources-total-overlap-uses-and-seasonal-access",
+    "strength": "helpful",
+    "reason": "先区分灌溉用水、新取水和重复利用的水，再判断全国各用途的水量占比该用哪个总量。"
+  },
+  {
+    "prerequisite": "chemistry.limit-a-water-quality-summary-to-the-independently-recorded-indicators",
+    "unlocks": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+    "strength": "helpful",
+    "reason": "水质报告要说明测了哪些指标，区域统计还要核对实际监测的断面和图中列出的类别。"
+  },
+  {
+    "prerequisite": "chemistry.compare-same-month-air-pollutant-records-before-attributing-an-emission-change",
+    "unlocks": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+    "strength": "helpful",
+    "reason": "比较污染物浓度要对齐月份和监测口径，比较重污染天数还须分清地区、污染等级与统计时段。"
+  },
+  {
+    "prerequisite": "chemistry.hujiao-nine-upper-folio-66",
+    "unlocks": "geography.china-water-resources-total-overlap-uses-and-seasonal-access",
+    "strength": "helpful",
+    "reason": "先按生活和生产用途汇总互不重复的用水项目，再核对全国用水总量与各用途占比的分母。"
+  },
+  {
+    "prerequisite": "civics.match-water-waste-and-pollution-to-different-actions",
+    "unlocks": "science.protect-soil-and-water-use-with-evidence",
+    "strength": "helpful",
+    "reason": "先区分浪费水和污染水，再判断滴灌或回用措施减少了多少新取水，不凭用水量推断水质。"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "id": "V201",
+  "subject": "科学",
+  "topic": "science.check-valve-water-one-way",
+  "title": "用两向低压模型记录判断单向门有无阻止回流",
+  "topic_grade": 6,
+  "grade": 6,
+  "end_grade": 8,
+  "name": "TeachEngineering（学生讲义）",
+  "volume": "No Valve in Vain（适用6–8年级，推荐7年级）",
+  "unit": "工程设计与物化",
+  "chapter": "单向阀设计 · PDF文件第1页 · 用两向等量水的记录检验单向门",
+  "location": "PDF文件第1页（原件无印刷页号）。讲义下部第3至5项要求按单向过水目标比较两个方向等量水的通过时间，再评估改进。题设另给低压水路的开合、观察时长和通过量，只读六年级可理解的记录，不据此推断长期密封性。该资料为推荐七年级、适用六至八年级的学生讲义。",
+  "reference": "https://teachengwebstorageprod.blob.core.windows.net/te-content-prod/valveshandout.pdf#page=1",
+  "reader": "https://www.teachengineering.org/activities/duk_valvedesign_tech_act",
+  "printed": null,
+  "leaf": 1,
+  "format": "PDF",
+  "reason": "讲义下部第3至5项要求按单向过水目标比较两个方向等量水的通过时间，再评估改进。题设另给低压水路的开合、观察时长和通过量，只读六年级可理解的记录，不据此推断长期密封性。该资料为推荐七年级、适用六至八年级的学生讲义。",
+  "standard": "moe-science-2025",
+  "section": "第三学段 · 印刷第103页 · 工程设计与物化：用示意图或对照说明设计因素与现象的关系",
+  "standard_kind": "page",
+  "standard_note": "按六年级主知识点选用第三学段13.2②③，依据模型记录说明门片开合与通水方向的关系，判断改进是否达到目标。资料适用六至八年级，推荐七年级，只取读表判断，不将小学条款列为七、八年级要求，不涉及人体操作或装置制作。",
+  "sources": [
+    {
+      "url": "https://teachengwebstorageprod.blob.core.windows.net/te-content-prod/valveshandout.pdf#page=1",
+      "sha256": "5195d02c0ed02b927f58742793414a63b94211093d2c1d56cc8a9cd03823140e",
+      "locator": "单页学生讲义 Handout: No Valve in Vain，无印刷页号。Making a Valve Procedure 第3项为单向目标，第4项比较等量水两个方向的用时，第5项为改进。",
+      "printed": null,
+      "pdf": 1
+    }
+  ],
+  "standard_sources": [
+    {
+      "url": "https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743120818846.webp",
+      "sha256": "b04347c66ca99e9a4731340d3455a8f255168235d56f3f17bd085f1d26825602",
+      "locator": "第三学段 · 印刷第103页 · 工程设计与物化：用示意图或对照说明设计因素与现象的关系",
+      "printed": 103,
+      "pdf": null
+    }
+  ],
+  "cover": "TeachEngineering 的 No Valve in Vain 学生讲义，活动页列杜克大学 Techtronics 项目。Grade Level 7 (6–8)，每名学生一份。附件单页，无印刷页码和单独的版次说明。",
+  "cover_sources": [
+    {
+      "url": "https://www.teachengineering.org/activities/duk_valvedesign_tech_act",
+      "sha256": "7fe27ce16a0beafac0fa63aa25a496617e5e93a3e165cf95f46d7b349038864b",
+      "locator": "No Valve in Vain 活动页，Quick Look 标 Grade Level 7 (6–8)，材料表注明每名学生一份 Heart Valves Handout，署名栏列杜克大学 Pratt 工程学院。",
+      "printed": null,
+      "pdf": null
+    }
+  ],
+  "items": [
+    {
+      "prompt": "一张低压水路记录表写着，两向水量都是一杯。从甲到乙，门片打开，6秒流完。从乙到甲，门片合拢，等了12秒还没有一滴通过。哪一边来水时门片挡住了水？你看了哪两项记录？",
+      "answer": "从乙到甲时。门片合拢，而且12秒内没看见水通过。从甲到乙时门开且水能流完。"
+    },
+    {
+      "prompt": "小门要让水从水槽流向桶，还要挡住桶里的水倒流。相同条件下，两次都是正反各一杯。改前，水槽到桶8秒流完，反向看10秒漏了两滴。改后，两个方向看10秒都没有水通过。能说改好了么？",
+      "answer": "还不能。改后虽未见倒流，但水槽也不能正常排水。两个方向都堵住了，没达到只让一个方向通水的目标。"
+    }
+  ],
+  "recommended_grade": 7,
+  "counts_as_target_page": false
+}

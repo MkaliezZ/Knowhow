@@ -79,7 +79,7 @@ def partition_books(release, old):
     return prior, pages, alternates, remaining
 
 
-def check_coverage(executable):
+def check_coverage(executable, extra_books=()):
     volumes = json.loads(subprocess.check_output([executable, 'coverage', '--by-volume'], cwd=ROOT))
     by_book = {}
     gaps = []
@@ -109,7 +109,7 @@ def check_coverage(executable):
     pages = read(ROOT / 'handoff/R745/pages.json')
     if len(pages) != 9 or {row['id'] for row in pages} != PRINTED.keys():
         raise ValueError('Expected the nine resolved R745 placements')
-    for row in pages + additions + original + alternate + new_pages + new_alternates:
+    for row in pages + additions + original + alternate + new_pages + new_alternates + list(extra_books):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']
@@ -187,8 +187,8 @@ def run(executable):
     exercise(executable, 'R745', cases, bank)
 
 
-def exercise(executable, release, cases, bank):
-    gaps = check_coverage(executable)
+def exercise(executable, release, cases, bank, *, extra_books=()):
+    gaps = check_coverage(executable, extra_books)
     sessions = {}
     with tempfile.TemporaryDirectory() as directory, patch('check_r689_sessions.tempfile') as storage:
         storage.TemporaryDirectory.side_effect = lambda: nullcontext(directory)

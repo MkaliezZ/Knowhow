@@ -2,6 +2,12 @@
 
 [返回首页](../README.md)
 
+## R750 主练与关联复习
+
+解压[离线练习包](../handoff/R750/Knowhow-R750-handoff.zip)，教师在 `index.html` 里搜 `V048`。先核对地表水报告中布设断面数和实际监测数，再展开两题查看答案。点击“打开本组复习卷”，选跨科题，用化学指标判断一份水质记录能支持哪些结论。
+
+学生文件夹的 `index.html` 有 14 组主练，`review.html` 另有 24 组复习。两份打印稿均不含答案。教师使用 `teacher/answers.csv` 和 `teacher/review-answers.csv` 批阅。教师对读页 `reading.html` 另有 4 组、8 道口头题和参考答案。另见[交接说明](../handoff/R750/README.md)。
+
 ## R749 科学、地理与专题阅读
 
 解压[离线练习包](../handoff/R749/Knowhow-R749-handoff.zip)，打开 `index.html`，在教师表里搜 `V052`，对照 NASA 科普读物第 17 页的配色，判断假彩色图中红色对应的波段。教师表标出每对题的共同课标和可接着复习的题号。资料页码只适用于列出的版本。

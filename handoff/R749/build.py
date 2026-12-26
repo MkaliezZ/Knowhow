@@ -18,10 +18,12 @@ def load(stem):
     return read(HERE / f'{stem}.json')
 
 
-def selections():
-    originals, alternatives = load('pages'), load('alternates')
+def selections(*, originals=None, alternatives=None, paths=None):
+    originals = load('pages') if originals is None else originals
+    alternatives = load('alternates') if alternatives is None else alternatives
+    paths = load('routes') if paths is None else paths
     pages = sorted(originals + alternatives, key=lambda p: (p['grade'], p['id']))
-    routes = {r['id']: r for r in load('routes')}
+    routes = {r['id']: r for r in paths}
     ids = {key for p in pages for key in p['questions']}
     bank, topics, standards = {}, {}, {}
     for subject in ('science', 'geography', 'politics'):
@@ -54,7 +56,7 @@ def selections():
     return pages, bank
 
 
-def teacher_files(pages, bank):
+def teacher_files(pages, bank, *, comparisons=None):
     answers = WEB['BASE']['answer_rows'](pages, bank)
     answers[0].insert(5, '建议复习年级')
     answers[0].extend(['登记类型', '课标出处'])
@@ -81,7 +83,7 @@ def teacher_files(pages, bank):
         record(p['id'], '版本', p.get('cover_sources', []))
         record(p['id'], '课标', p['standard_sources'])
     reading = ['组号 原资料 知识点 核对结论 另版对照 另版页码 另版原页 使用限制 课堂提问 教师参考'.split()]
-    for p in load('geography'):
+    for p in load('geography') if comparisons is None else comparisons:
         record(p['id'], '地理对读', p['sources'])
         record(p['id'], '地理对读课标', p['standard_sources'])
         c = p.get('comparison', {})
@@ -90,8 +92,11 @@ def teacher_files(pages, bank):
         reading.append([p['id'], p['volume'], p['title'], p['reason'], c.get('title'),
                         c.get('printed'), c.get('url'), c.get('scope', p.get('scope')),
                         c.get('prompt'), c.get('answer')])
-    return {'review.csv': sheet(review), 'teacher/answers.csv': sheet(answers),
-            'teacher/reading.csv': sheet(reading), 'teacher/sources.csv': sheet(sources)}
+    files = {'review.csv': sheet(review), 'teacher/answers.csv': sheet(answers),
+             'teacher/sources.csv': sheet(sources)}
+    if len(reading) > 1:
+        files['teacher/reading.csv'] = sheet(reading)
+    return files
 
 
 def readings():

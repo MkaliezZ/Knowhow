@@ -99,7 +99,8 @@ class ScienceReview(unittest.TestCase):
     def test_only_eleven_new_question_references(self):
         current = Counter(q for c in self.standards for q in c['questions'])
         # Compare R747 to its predecessor after accounting for later pairs.
-        for batch in ('R748/pages', 'R748/alternates', 'R749/alternates'):
+        for batch in ('R748/pages', 'R748/alternates', 'R749/alternates',
+                      'R750/alternates', 'R750/registration'):
             for row in read(f'../{batch}.json'):
                 if row['subject'] == '科学':
                     for key in row['questions']:

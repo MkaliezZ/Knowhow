@@ -77,10 +77,18 @@ class VolumeReview(unittest.TestCase):
         sheets = rows(self.files['student/题目.csv'])
         self.assertEqual(len(sheets), len(self.bank))
         counts = Counter()
+        # The frozen workbook predates the distinction between the 2025
+        # water statistics and their publication in 2026. Check both wordings.
+        water, = [r for r in json.loads((HERE.parent/'R750/headings.json').read_bytes())
+                  if r['id'] == 'V044']
+        corrected = 'geography.china-water-resources-total-overlap-uses-and-seasonal-access.r227-water-basic'
+        self.assertEqual(water['registered_pair'][0], corrected)
+        self.assertIn(corrected, self.bank)
+        self.assertEqual(self.bank[corrected]['prompt'], water['after'])
         for sheet in sheets:
             short, qid = sheet[:2]
             q, item = self.bank[qid], self.student['questions'][short]
-            self.assertEqual(item['prompt'], q['prompt'])
+            self.assertEqual(item['prompt'], water['before'] if qid == corrected else q['prompt'])
             self.assertEqual(item['options'], q.get('options', []))
             self.assertEqual(self.solutions[short]['bankId'], qid)
             self.assertEqual(self.solutions[short]['feedback'], q['feedback'])

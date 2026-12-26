@@ -100,9 +100,9 @@ def priority_table(priority, sources, pending):
     return sheet(rows)
 
 
-def route_table(groups):
+def route_table(groups, routes=None):
     rows = ['组号 建议复习年级 关联 方向 原题知识点 关联知识点编号 学科 关联知识点 主年级 教材年级 版本 册次 定位 印刷页 原页 课标条目 课标原件 基础题号 迁移题号 需配图题号 关联依据'.split()]
-    paths = index(read('routes'))
+    paths = index(read('routes') if routes is None else routes)
     if paths.keys() != groups.keys():
         raise ValueError('Unexpected R749 review groups')
     for code, p in groups.items():

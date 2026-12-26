@@ -2,6 +2,8 @@
 
 [下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R739/Knowhow-R739-handoff.zip) · [题量与校验值](state.json) · [一至九年级数学与英语分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R738/Knowhow-R738-grades-1-9.zip) · [正式版 R715](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
+> **V044 年份更正**　存档基础题中的“2025年发布正文”指 [2025 年的统计数据](../R750/V044.md)，发布消息在 2026 年。请按更正后的年份讲解。数值与答案均不变，存档下载包保持原样。
+
 ## 选一组试用
 
 解压后打开 `index.html`，按学科、教材年级、选题状态或关键词查找。学生只需 `student` 文件夹，打开其中的 `练习.html` 即可离线使用。完整保留文件夹里的图片和录音。教师可展开答案与解析，打印时只保留当前选题和作答区。
