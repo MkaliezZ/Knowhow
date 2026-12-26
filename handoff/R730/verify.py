@@ -54,24 +54,27 @@ def embedded(z, name):
     return json.loads(html.split(MARKER)[1].split(b'</script>')[0])
 
 
-def contents(z, state):
+def contents(z, state, *, all_grades=False):
+    # The R731 unit workbook keeps the same bank, routes and role boundaries.
+    count = 1482 if all_grades else 388
+    exercise_file = 'student/课堂题' if all_grades else 'student/九年级课堂题'
     manifest = json.loads(z.read('sha256.json'))
-    check(len(z.namelist()) == 205 and set(z.namelist()) == set(manifest) | {'sha256.json'}, 'Members')
+    check(len(z.namelist()) == (207 if all_grades else 205) and set(z.namelist()) == set(manifest) | {'sha256.json'}, 'Members')
     for name, expected in manifest.items():
         check(sha256(z.read(name)).hexdigest() == expected, name)
     teacher, student = embedded(z, 'index.html'), embedded(z, 'student/练习.html')
     check(set(student) == {'rows', 'questions'} and student['questions'] == teacher['questions'], 'Student copy')
     questions, solutions = student['questions'], teacher['solutions']
-    check(questions.keys() == solutions.keys() and len(questions) == 1809, 'Answer count')
+    check(questions.keys() == solutions.keys() and len(questions) == 1421 + count, 'Answer count')
     bank = worksheet(z, 'student/题库练习', 1421)
     keys = worksheet(z, 'teacher/题库答案', 1421)
-    tasks = worksheet(z, 'student/九年级课堂题', 388, (1,))
-    answers = worksheet(z, 'teacher/课堂答案', 388, (1,))
+    tasks = worksheet(z, exercise_file, count, (1,))
+    answers = worksheet(z, 'teacher/课堂答案', count, (1,))
     guide = worksheet(z, 'teacher/选练对照', 741)
     register = worksheet(z, 'teacher/逐题登记', 1501, (0, 1, 2))
     standards = worksheet(z, 'teacher/课标', 743, (0, 1))
     paths = worksheet(z, 'teacher/关联', 1482, (0, 1))
-    proof = worksheet(z, 'teacher/核对依据', 584, (0, 1))
+    proof = worksheet(z, 'teacher/核对依据', 2233 if all_grades else 584, (0, 1))
     clips = worksheet(z, 'teacher/听力原文', 86)
     groups, used, prompts, original, assets = set(), set(), set(), set(), set()
     for r, public in zip(teacher['rows'], student['rows'], strict=True):
@@ -85,9 +88,10 @@ def contents(z, state):
             'origin', 'original', 'chapter', 'location', 'printed', 'reference', 'kind')], code)
         check(r['token'] == ['page', r['grade'], r['edition'], r['volume'], r['unit'], r['chapter'],
                              r['reference'], r['location'], sorted(solutions[n]['bankId'] for n in r['bank'])], code)
-        check(standards[code, r['status']][2:] == [value(r[k]) for k in (
-            'section', 'outcome', 'number', 'standardUrl', 'note', 'school')], code)
-        check(len(r['classroom']) == (2 if r['grade'] == 9 else 0), code)
+        note = r['note'] + (' '+r['advice'] if all_grades and r.get('advice') else '')
+        check(standards[code, r['status']][2:] == list(map(value, (
+            r['section'], r['outcome'], r['number'], r['standardUrl'], note, r['school']))), code)
+        check(len(r['classroom']) == (2 if all_grades or r['grade'] == 9 else 0), code)
         check(len(r['supplement']) == (2 if code in ('J0148', 'J0178') else 0), code)
         if r['supplement']:
             check(standards[code, '课标补练'][2:6] == list(map(value, r['alternative'])), code)
@@ -143,7 +147,7 @@ def contents(z, state):
                     check(ElementTree.fromstring(z.read(name)).tag.endswith('svg'), n)
     check(assets == {name for name in manifest if name.endswith(('.svg', '.wav'))}, 'Media references')
     check(len(assets) == 191 and len(groups) == 741 and len(original) == 1418 and used == questions.keys(), 'Inventory')
-    check(len(prompts) == state['classroom'] == 388, 'Classroom tasks')
+    check(len(prompts) == state['classroom'] == count, 'Classroom tasks')
     check(Counter(r['status'] for r in teacher['rows']) == state['statuses'], 'Curriculum')
     return {r[4] for r in proof.values()}
 

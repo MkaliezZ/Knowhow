@@ -1,19 +1,23 @@
 'use strict';
-// Run with jsdom on NODE_PATH: node tests/check_r730_ui.cjs
+// Run with jsdom on NODE_PATH: node tests/check_r730_ui.cjs [R730|R731]
 const assert = require('node:assert/strict');
 const {execFileSync} = require('node:child_process');
 const {readFileSync} = require('node:fs');
 const path = require('node:path');
 const {JSDOM} = require('jsdom');
 
-const batch = path.resolve(__dirname,'../handoff/R730');
+const revision = process.argv[2] || 'R730';
+assert(['R730','R731'].includes(revision),'Expected R730 or R731');
+const expanded = revision==='R731';
+const batch = path.resolve(__dirname,'../handoff',revision);
 const teacher = 'index.html', student = 'student/练习.html';
 const [head,tail] = readFileSync(path.join(batch,'workbook.html.in'),'utf8').split('<!--data-->');
 const pack = JSON.parse(execFileSync('python3.13',['-B','-c',`
-import csv, io, json, zipfile
-with zipfile.ZipFile('Knowhow-R730-handoff.zip') as z:
-    def sheet(name):
-        rows = csv.reader(io.TextIOWrapper(z.open('teacher/'+name+'.csv'), encoding='utf-8-sig'))
+import csv, io, json, sys, zipfile
+revision = sys.argv[1]
+with zipfile.ZipFile('Knowhow-'+revision+'-handoff.zip') as z:
+    def sheet(name, role='teacher'):
+        rows = csv.reader(io.TextIOWrapper(z.open(role+'/'+name+'.csv'), encoding='utf-8-sig'))
         next(rows)
         return list(rows)
     media = []
@@ -24,9 +28,12 @@ with zipfile.ZipFile('Knowhow-R730-handoff.zip') as z:
                 raise ValueError(name)
             media.append(name)
     html = {n:z.read(n).decode() for n in ('index.html','student/练习.html')}
+    classroom = '课堂题' if revision=='R731' else '九年级课堂题'
     print(json.dumps(dict(html=html,media=media,answers={r[1]:r[2:] for r in sheet('课堂答案')},
+          lessons={r[1]:r for r in sheet(classroom,'student')},
+          notes={r[0]:r[6] for r in sheet('课标') if r[1]!='课标补练'},
           keys={r[0]:r for r in sheet('题库答案')},audio={r[0]:r[3] for r in sheet('听力原文')}),ensure_ascii=False))
-`],{cwd:batch,encoding:'utf8',maxBuffer:32*1024*1024}));
+`,revision],{cwd:batch,encoding:'utf8',maxBuffer:32*1024*1024}));
 
 function extract(name) {
   const html = pack.html[name];
@@ -40,7 +47,19 @@ const staff = extract(teacher), pupil = extract(student);
 assert.equal(staff.rows.length,741);
 assert.deepEqual(Object.keys(pupil).sort(),['questions','rows']);
 assert.deepEqual(pupil.questions,staff.questions);
-assert.equal(Object.keys(pupil.questions).length,1421+388);
+const classroomTotal = expanded?1482:388;
+assert.equal(Object.keys(pupil.questions).length,1421+classroomTotal);
+assert.equal(Object.keys(pack.lessons).length,classroomTotal);
+assert.equal(Object.keys(pack.answers).length,classroomTotal);
+for (const r of staff.rows) {
+  assert.equal(r.classroom.length,expanded || r.grade===9 ? 2 : 0,r.id);
+  for (const n of r.classroom) {
+    const q=staff.questions[n];
+    assert.deepEqual(pack.lessons[n],[r.id,n,r.subject,r.title,q.mode,q.prompt,''],n);
+  }
+  if (r.advice) assert.equal(pack.notes[r.id],r.note+' '+r.advice,r.id);
+}
+if (expanded) assert(staff.rows.some(r=>r.advice));
 const publicFields = ['id','pick','grade','subject','title','edition','volume','unit','chapter','printed',
                       'kind','classroom','bank','supplement'];
 assert.deepEqual(pupil.rows,staff.rows.map(r=>Object.fromEntries(publicFields.map(k=>[k,r[k]]))));
@@ -144,8 +163,10 @@ function exercise(name,base) {
         assert(get('card').textContent.includes(row.alternative[0]));
       } else assert(!get('card').textContent.includes('另列课标补练'));
       assert.equal(all('#card .note').length,mode==='classroom'?1:0);
+      assert.deepEqual(all('#card details .advice').map(p=>p.textContent),
+        row.advice ? ['使用建议　'+row.advice] : []);
     } else {
-      assert.equal(all('#card details,#card a,#card .note').length,0);
+      assert.equal(all('#card details,#card a,#card .note,#card .advice').length,0);
       assert.doesNotMatch(get('card').textContent,/录音原文|参考答案与解析|观察重点/);
     }
   };
@@ -185,13 +206,37 @@ function exercise(name,base) {
   checkCount(68);
   change('grade','3');
   checkCount(27);
-  assert.equal(get('classroom'),null);
+  assert.equal(!!get('classroom'),expanded);
   change('search','J9999');
   checkCount(0);
   assert(get('no') && get('prev').disabled && get('next').disabled);
   get('reset').click();
   for (const key of ['search','unit','grade','subject']) assert.equal(get(key).value,'');
   checkCount(741);
+  if (expanded) {
+    change('search','第94页');
+    const expected=staff.rows.filter(r=>(r.printed.match(/[0-9]+/g)||[]).includes('94')).map(r=>r.id);
+    assert(expected.includes('J0110'));
+    checkCount(expected.length);
+    assert.deepEqual(all('#list small').map(n=>n.textContent.split('　')[0]),expected.slice(0,8));
+    for (const id of ['J0110','P0057','M0014','P0026','M0260','M0261']) {
+      const r=rows.get(id);
+      for (const query of [id.toLowerCase(),...r.classroom]) {
+        change('search',query);
+        checkCount(1);
+        checkCard(id,'classroom');
+      }
+    }
+    // One page can serve several original groups with separate classroom questions.
+    change('search',rows.get('M0260').pick);
+    checkCount(2);
+    assert.deepEqual(all('#list small').map(n=>n.textContent.split('　')[0]).sort(),['M0260','M0261']);
+    change('search','J0110 第94页');
+    checkCard('J0110','classroom');
+    change('search','J0110 第95页');
+    checkCount(0);
+    get('reset').click();
+  }
 
   for (const code of ['J0148','J0178']) {
     const row=rows.get(code);
@@ -209,7 +254,8 @@ function exercise(name,base) {
   // A shared bank question must stay in both J0178 pools.
   const shared=rows.get('J0178');
   assert.deepEqual(shared.bank.filter(k=>shared.supplement.includes(k)),['QJ0397']);
-  for (const hash of ['M1327/supplement','J0148/bank/extra','J0148/toString','P0026/classroom','J9999/bank']) {
+  for (const hash of ['M1327/supplement','J0148/bank/extra','J0148/toString',
+                       expanded?'P0026/supplement':'P0026/classroom','J9999/bank']) {
     jump(hash);
     assert(get('no') && !get('bank') && !get('print'),hash);
   }
@@ -267,7 +313,7 @@ function exercise(name,base) {
 
 // A non-opaque origin additionally exercises automatic URL updates. No
 // network resources are loaded. Both runs use the very same archived HTML.
-for (const base of ['https://book.invalid/R730/','file:///R730/']) {
+for (const base of ['https://book.invalid/'+revision+'/','file:///'+revision+'/']) {
   exercise(student,base);
   exercise(teacher,base);
 }

@@ -19,13 +19,19 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R730 (in development)
+## Current status · R731 (in development)
 
 The core graph contains **27,388 topics**, **156,330 diagnostic questions** and **55,655 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 476 diagnostic questions.
 
 In the five-four school system, all 40 civics lessons across Grade 1 (first term), Grade 3 and Grade 5 (second term) now have page-linked exercises. Catalog snapshot 1779292744 links exercises to textbook pages for all 175 active math records in Grades 1–9 and 377 active English records in Grades 3–9. One historical English record is also retained. All 20 Grade 7 geography records, 18 atlases and 18 biology records now have page-linked exercises. All 134 Grade 8 catalog records have page-linked exercises. All 79 Grade 9 catalog records now have page-linked exercises. The Grades 1–9 index lists standards or preparatory classroom activities, question pairs and grade-appropriate links for all 9,555 registered math and English topics. Every registered core topic has basic and transfer exercises, a same-subject link and a cross-subject path.
 
 The [Grades 1–9 math and English worksheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R730/Knowhow-R730-grades-1-9.zip) contain **24,321 distinct questions** across 18 grade and subject folders, with 23,271 in the main sheets and 1,050 in textbook supplements. For each of the **9,555 registered topics**, the teacher’s page guide now pairs a basic question with a transfer question based on the same page of a textbook for that grade. The teacher’s standards table links both questions to the same curriculum entry for 9,473 pairs. The remaining 82 use preparatory classroom observations in Grades 1 and 2 English. The teacher lookup sheet includes a summary of each entry, the first printed page and a link to the curriculum PDF. Grades 3–9 English include 23 classroom activities. Grade 6 also includes 20 original tasks with cross-subject activities. Recordings require an internet connection in this download. You can also [build an offline copy with audio](docs/usage.md#grades-1-9).
+
+**R731 unit practice for Grades 1–9** · [Download the offline math and English workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R731/Knowhow-R731-handoff.zip) · [Instructions](handoff/R731/README.md) · [Grade guidance](handoff/R731/age.json)
+
+Grades 1–8 gain **1,094 classroom tasks**. All **741 groups** across Grades 1–9 now include a teacher-marked basic task and a transfer task, textbook and curriculum references, and links within and across subjects. Open `index.html` and search for `M0014` to teach place value using groups of ten. Try `第94页 J0110` for a two-page Grade 8 reading. Teachers get specific guidance for 41 groups introduced ahead of the topic’s main grade.
+
+For the **98 English listening tasks**, distribute only `student/英语听辨单.html`. Open `teacher/英语朗读稿.html` and select the same group to read aloud. Share the regular workbook with the full text after listening practice.
 
 **R730 unit practice and Grade 9 math** · [Download math and English unit practice](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R730/Knowhow-R730-handoff.zip) · [Download the Grade 9 second-term math workbook, earlier PEP edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R730/Knowhow-R730-math-9.zip) · [Instructions](handoff/R730/README.md)
 
@@ -171,6 +177,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R731 handoff](handoff/R731/README.md) · [Grades 1–9 unit practice and English listening sheets](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R731/Knowhow-R731-handoff.zip) · [Grades 1–8 sources](handoff/R731/sources.json)
 - [R730 handoff](handoff/R730/README.md) · [Unit practice](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R730/Knowhow-R730-handoff.zip) · [Grade 9 math volume](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R730/Knowhow-R730-math-9.zip) · [Worksheets by grade](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R730/Knowhow-R730-grades-1-9.zip)
 - [R729 handoff](handoff/R729/README.md) · [Practice by page or section](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R729/Knowhow-R729-handoff.zip) · [Worksheets by grade](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R729/Knowhow-R729-grades-1-9.zip)
 - [R728 handoff](handoff/R728/README.md) · [Page finder and classroom practice](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R728/Knowhow-R728-handoff.zip) · [Worksheets by grade](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R728/Knowhow-R728-grades-1-9.zip)
