@@ -8,6 +8,8 @@ from pathlib import Path
 import subprocess
 import sys
 import unittest
+
+from r761_placements import before_r767
 from zipfile import ZipFile
 
 from archive_placements import TIDE_CORRECTIONS, current_tide_entry
@@ -109,7 +111,7 @@ class PageAudit(unittest.TestCase):
                         and r['edition']['name'] == change['name'] and r['edition']['volume'] == change['volume']]
             current = current_tide_entry(key, edition)
             live, = [t for t in data['topics'] if t['id'] == key]
-            self.assertEqual(live['editions'].count(current), 1)
+            self.assertEqual(before_r767(code, live).count(current), 1)
             self.assertNotIn(edition, live['editions'])
             self.assertFalse(has_page(current))
             self.assertNotIn('diagnostic_questions', current)

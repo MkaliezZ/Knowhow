@@ -78,9 +78,15 @@ def scope_for(topic, book):
 
 
 def check_mobile(api, mobile, pending):
+    current = {r['id']: r for r in read(ROOT / 'handoff/R767/mobile.json')['checks']}
     for row in mobile:
         code, key, original = row['id'], row['topic'], row['original']
         gap = pending[code]
+        pair = [key + '.q1', key + '.q2']
+        if (original['questions'] != ([] if code in ('V014', 'V015') else pair)
+                or current[code]['topic'] != key or current[code]['original']['url'] != original['url']
+                or current[code]['questions'] != pair):
+            raise ValueError(f'{code}: unexpected change to the R759 Mobile CSP archive or R767 pair')
         topic = api('topics/' + key)['topic']
         book, = [e for e in topic['editions'] if (e['name'], e['volume']) == (gap['edition'], gap['volume'])]
         if (gap['topic'] != key or (topic['id'], topic['subject'], topic['grade']) != (key, '信息科技', 12)
@@ -88,7 +94,7 @@ def check_mobile(api, mobile, pending):
                 or book['reference'] != gap['reference'] or book['reference'] != original['url']
                 or book['reader'] != original['reader'] or book['reader'] != book['reference'] + '#learning-activities'
                 or not book['chapter'].startswith(original['chapter'])
-                or book.get('diagnostic_questions', []) != original['questions']):
+                or book.get('diagnostic_questions') != pair):
             raise ValueError(f'{code}: stale Mobile CSP reader, grade, chapter or pool')
         # Two entries share the TinyDB page. Qualify the chapter by the topic title.
         scope = dict(scope_for(topic, book), q=topic['title'])

@@ -18131,7 +18131,11 @@
           "chapter": "潮位读数与采样间隔",
           "location": "2023年6月1日8–20时（香港时间），鲗鱼涌站号329，B段记录编号3292。原表单位毫米，图中换算为厘米。",
           "reference": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
-          "reader": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.html"
+          "reader": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.html",
+          "diagnostic_questions": [
+            "science.ephemeral-tide-repeat-record.quarry-bay-hourly-01",
+            "science.ephemeral-tide-repeat-record.quarry-bay-hourly-02"
+          ]
         },
         {
           "name": "苏教版（2022课标）",
@@ -18162,6 +18166,21 @@
             "science.ephemeral-tide-repeat-record.r753-p255-basic",
             "science.ephemeral-tide-repeat-record.r753-p255-transfer"
           ]
+        },
+        {
+          "name": "香港天文台（小学科学拓展阅读）",
+          "volume": "《香港氣象及潮水觀測摘要》2023",
+          "band": "小学",
+          "unit": "地球系统",
+          "chapter": "潮水观测 · 印刷第16页 · 小时值与最高水位出现的时刻",
+          "location": "印刷第16页（PDF第16页）。年报说明每分钟取样，小时值取该小时最后五分钟的平均。统计最高高潮和最低低潮时使用每分钟的记录。第126页（PDF第126页）表26(a)列出鲗鱼涌站2023年6月有719个小时值，按香港时间记载的最高高潮为6日08时48分的2.60米。年报说明观测与统计方法，未逐行刊出6月1日的13个读数。逐小时序列另查研究档案。练习只讨论如何读记录。",
+          "reference": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf#page=16",
+          "reader": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf",
+          "diagnostic_questions": [
+            "science.ephemeral-tide-repeat-record.r767-p16-basic",
+            "science.ephemeral-tide-repeat-record.r767-p16-transfer"
+          ],
+          "grade": 6
         }
       ]
     },
@@ -116555,6 +116574,37 @@
       "correct": 2,
       "hint": "先认准要核查的站点，再逐张对照瓶子的状态。",
       "feedback": "乙站要求空瓶已经去盖，带盖空瓶不满足这一条件。甲站的接收范围不能用来判断乙站。"
+    },
+    {
+      "id": "science.ephemeral-tide-repeat-record.r767-p16-basic",
+      "topic": "science.ephemeral-tide-repeat-record",
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "一座验潮站每分钟记录一次水位，把每小时最后五分钟的水位加起来再除以5，得到一个小时值。表上写着这个小时的水位是1.50米，这个数表示什么？",
+      "options": [
+        "这五分钟里最高的一次水位。",
+        "这五次读数的平均值。",
+        "这一个小时里每分钟的水位都是1.50米。"
+      ],
+      "correct": 1,
+      "hint": "这五个数是怎样变成一个数的？",
+      "feedback": "把五次读数相加再除以5，得到平均值。单次读数可能比平均值高，也可能更低。"
+    },
+    {
+      "id": "science.ephemeral-tide-repeat-record.r767-p16-transfer",
+      "topic": "science.ephemeral-tide-repeat-record",
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "鲗鱼涌站的六月表记有719个小时值，还写着本月最高水位为2.60米，出现在6日8时48分。小云只有小时值，想核对这条精确到分钟的记录。她应当怎样查？",
+      "options": [
+        "把6日8时和9时的小时值相加，再除以2。",
+        "找出最大的小时值，把它所在的整点写成最高水位的时刻。",
+        "调出同一站六月每分钟的记录，比较水位并核对最高读数的日期和时刻。"
+      ],
+      "correct": 2,
+      "hint": "要复核整个月最高的一次读数，记录要覆盖多长时间、细到哪一级？",
+      "feedback": "小时值只概括一小段时间。要核对月内最高水位和对应分钟，需要比较同站全月的分钟记录，并用表中相同的时间标准。",
+      "transfer": true
     }
   ]
 }

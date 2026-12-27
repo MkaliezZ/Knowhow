@@ -5593,6 +5593,21 @@
             "politics.check-lawyer-conflict-and-client-confidentiality.r711-l20-f5-basic",
             "politics.check-lawyer-conflict-and-client-confidentiality.r711-l20-f5-transfer"
           ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "选择性必修2 法律与生活",
+          "grade": 11,
+          "band": "高中",
+          "unit": "第一单元 民事权利与义务",
+          "chapter": "第一课 在生活中学民法用民法 · 印刷第11页 · 能否从律师的课堂材料中认出委托人",
+          "location": "印刷第11页（PDF第16页）。正文说明隐私保护，下方相关链接说明多项信息结合仍可能识别个人。第90页（PDF第95页）补充律师受托辩护的情境。律师整理课堂材料的情境为另设。只练受托资料中的隐私保护与组合识别。第90页的受托辩护案例不涉及课件公开，也不说明同案双方代理限制。",
+          "reference": "https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=16",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.check-lawyer-conflict-and-client-confidentiality.r767-p11-basic",
+            "politics.check-lawyer-conflict-and-client-confidentiality.r767-p11-transfer"
+          ]
         }
       ]
     },
@@ -17804,6 +17819,38 @@
       "correct": 0,
       "hint": "四月收到的30点是否还要算入五月实际收到的款项？",
       "feedback": "五月确认的收入减成本为80−60＝20点。预付的30点在四月已经收到，五月只收到50点。五月实收减实付为50−60＝−10点，即实际付出比收到多10点。"
+    },
+    {
+      "id": "politics.check-lawyer-conflict-and-client-confidentiality.r767-p11-basic",
+      "topic": "politics.check-lawyer-conflict-and-client-confidentiality",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一位律师应邀介绍法律援助。委托人只同意公开自己的致谢信，不愿公开家庭私事。律师的三张课堂卡片中，哪张会泄露委托人的隐私？",
+      "options": [
+        "用公开的服务指南介绍申请材料的清单。",
+        "摘录办案笔记中委托人讲述的家庭私事并署其真名。",
+        "按委托人同意的范围展示致谢信。"
+      ],
+      "correct": 1,
+      "hint": "分别看三张卡片的内容从哪里来，委托人同意公开了哪一份。",
+      "feedback": "致谢信和办案笔记是两份材料。同意展示致谢信不等于同意披露家庭私事。律师因办案得知的这些私密信息仍应保密。"
+    },
+    {
+      "id": "politics.check-lawyer-conflict-and-client-confidentiality.r767-p11-transfer",
+      "topic": "politics.check-lawyer-conflict-and-client-confidentiality",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "律师给学生讲解隐私保护，拟把一份未经委托人同意公开的私人经历改成课堂案例。稿中已删姓名，却保留了学校、社团和获奖年份。听众把这三条线索合起来就能认出本人。哪种修改能保留讨论主题，又避免暴露委托人？",
+      "options": [
+        "把三条线索分到前后两页，仍在同一堂课展示。",
+        "给委托人起个化名，保留三条线索和真实经历。",
+        "改用虚构人物和情节，不带入原案中的私事和身份线索。"
+      ],
+      "correct": 2,
+      "hint": "从听众的角度想一想，读完整份材料后还能把哪些信息拼在一起。",
+      "feedback": "听众能合并学校、社团和获奖年份识别本人。分页或取化名都保留了这组线索。用不含原案私事和身份线索的虚构案例，仍能讨论隐私保护。"
     }
   ]
 }

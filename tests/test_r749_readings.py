@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 import unittest
 
+from r761_placements import before_r767
+
 from page_reference import has_page
 
 
@@ -83,7 +85,7 @@ class TeacherReadings(unittest.TestCase):
                                          '0d1a9a23c60ba2985118869e760347d67a699c2be01fa8b4fd971d7f51d28f6a')
                     else:
                         self.assertEqual(identity(original), identity(gap['sources'][0]))
-                    records = [b for b in topic['editions'] if b['name'] == gap['edition']
+                    records = [b for b in before_r767(key, topic) if b['name'] == gap['edition']
                                and b['volume'] == gap['volume']]
                     self.assertFalse(any(has_page(b) and b.get('diagnostic_questions') for b in records))
                     ids = original['questions']

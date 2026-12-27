@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 import unittest
 
+from r761_placements import before_r767
+
 from page_reference import has_page, page_numbers
 
 
@@ -42,7 +44,7 @@ class TideGraphR753(unittest.TestCase):
         self.assertTrue(old['reference'].endswith('/rjxx1/59.jpg'))
         self.assertIsNone(old['sources'][0]['printed'])
         # The earlier four placements include the unpaginated high-school diagram.
-        previous = self.topic['editions'][:4]
+        previous = before_r767('V206', self.topic)[:4]
         snapshot = json.dumps(previous, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
         self.assertEqual(sha256(snapshot.encode()).hexdigest(), PREVIOUS)
         diagram, = [b for b in previous if b['reference'] == old['reference']]

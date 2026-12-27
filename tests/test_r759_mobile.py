@@ -59,6 +59,7 @@ class MobileR759(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.report = read('handoff/R759/mobile.json')
+        cls.current = {r['id']: r for r in read('handoff/R767/mobile.json')['checks']}
         cls.previous = read('handoff/R752/mobile.json')
         cls.gaps = {r['id']: r for r in read('handoff/R754/remaining.json')}
         cls.alternates = {r['id']: r for r in read('handoff/R757/alternates.json')}
@@ -95,8 +96,14 @@ class MobileR759(unittest.TestCase):
                 self.assertEqual((web['url'], book['reference']), (old['reference'],) * 2)
                 self.assertEqual((web['reader'], book['reader']), (old['reference'] + '#' + ACTIVITY,) * 2)
                 self.assertIn(web['reader'], [a['url'] for a in web['anchors']])
-                self.assertEqual(book.get('diagnostic_questions', []), web['questions'])
-                self.assertEqual(web['questions'], [] if code in FIGURES else [r['topic'] + s for s in ('.q1', '.q2')])
+                pair = [r['topic'] + s for s in ('.q1', '.q2')]
+                # R767 attached existing questions to these two web records only.
+                # The R759 archive must still have empty lists for both.
+                self.assertEqual(web['questions'], [] if code in ('V014', 'V015') else pair)
+                current = self.current[code]
+                self.assertEqual((current['topic'], current['original']['url']), (r['topic'], web['url']))
+                self.assertEqual(current['questions'], pair)
+                self.assertEqual(book['diagnostic_questions'], current['questions'])
                 urls.add(web['url'])
         self.assertEqual(len(urls), 4)
 

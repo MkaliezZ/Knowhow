@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R766 (development)
+## Current status · R767 (development)
 
-The core graph contains **27,434 topics**, **156,964 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 528 diagnostic questions.
+The core graph contains **27,434 topics**, **156,964 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 530 diagnostic questions.
+
+**R767 Reading source records in class** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip) · [Guide](handoff/R767/README.md) · [Original sources](handoff/R767/originals.csv) · [Page references](handoff/R767/review.csv) · [Open records](handoff/R767/remaining.csv)
+
+**Eight new questions and twelve existing questions indexed by source.** All 73 hourly readings from Quarry Bay match the annual research archive. Open `originals.html` to inspect the first 13 readings, switch time zones and units, and find the corresponding lines in the archive. Five computing records link student lessons to teacher notes.
+
+The science exercise uses pages 16 and 126 of the Hong Kong Observatory report. The underlying observations retain their timestamps and line numbers. Two arts placements and one politics placement now have exercises in their original volumes. Open records fell from 167 to **164**, including [92 in science subjects](handoff/R766/sources.csv). English and mathematics are unchanged.
 
 **R766 What does the evidence show?** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip) · [Guide](handoff/R766/README.md) · [Science source index](handoff/R766/sources.csv) · [Page references](handoff/R766/review.csv) · [Open records](handoff/R766/remaining.csv)
 
@@ -403,6 +409,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R767 handoff](handoff/R767/README.md) · [Reading source records in class](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip)
 - [R766 handoff](handoff/R766/README.md) · [What does the evidence show?](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip)
 - [R765 handoff](handoff/R765/README.md) · [Science source index and binary trees](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip)
 - [R764 handoff](handoff/R764/README.md) · [Science diagrams and experiments workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip)

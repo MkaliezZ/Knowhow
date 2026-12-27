@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>潮位读数与原文选练 · Knowhow R767</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f6;color:#172f3a;font:16px/1.65 system-ui,sans-serif}
+main{width:min(96%,1040px);margin:24px auto 56px}nav,.wrap{display:flex;gap:10px 20px;align-items:center;flex-wrap:wrap}
+nav{margin:0 10px 22px}a{color:#036461;text-underline-offset:.2em}a:hover{color:#944500}
+article,.panel{padding:clamp(15px,3vw,30px);background:white;border-radius:14px;margin:16px 0;border:1px solid #d6e3e5}
+h1,h2,p{margin:.4em 0}h1{font-size:clamp(1.6rem,4vw,2rem)}h2{font-size:1.23rem}small,code{color:#445e67;overflow-wrap:anywhere}
+label{font-weight:bold}button,select{font:inherit;color:inherit;padding:5px 10px;border:1px solid #7d9c9f;border-radius:7px;background:white}
+button,summary{cursor:pointer}button[aria-pressed=true]{color:white;background:#056661}button:hover{border-color:#102b30}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c75812;outline-offset:3px}
+#plot{display:flex;gap:clamp(2px,.6vw,8px);align-items:end;border-bottom:1px solid #37586a;margin:12px 0 4px;height:180px}
+#plot button{border:0;background:#b4dcd9;border-radius:5px 5px 0 0;flex:1;min-width:0;padding:0;position:relative}
+#plot button[aria-pressed=true]{background:#075f60}
+#plot button:hover{background:#308c8b}#plot button span{position:absolute;left:50%;transform:translateX(-50%);bottom:-26px;font-size:.84rem;color:#152e3a}
+#axis{text-align:center;margin:26px 0 10px;font-size:.87rem}output{display:block;padding:12px 16px;border-radius:7px;background:#eaf6f4;font-variant-numeric:tabular-nums}
+table{width:100%;text-align:center;font-variant-numeric:tabular-nums;border-collapse:collapse}th,td{border-bottom:1px solid #dde6e6;padding:5px 2px}
+tr.selected{background:#d4efeb}summary{color:#065e63;font-weight:bold;padding:.6em 0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.pair section{overflow-wrap:anywhere}
+.answer{background:#f2f5ea;padding:12px}svg{width:100%;max-width:460px}svg path,svg rect{fill:none;stroke:#28606d;stroke-width:1.6}svg circle{fill:#135f69}svg text{font-size:13px;fill:#172f3a}
+@media(max-width:680px){.pair{display:block}table{font-size:.85rem}main{margin-top:12px}.wrap{gap:8px}}
+@media print{body{background:white;font-size:10pt}nav,.wrap{display:none}article,.panel{break-inside:avoid}#plot button{print-color-adjust:exact}}
+</style>
+<main>
+<nav><a href="index.html">← 教师卷</a><a href="#V206">潮位题</a><a href="#V012">移动应用题</a><a href="originals.csv" download>下载原文对照表</a></nav>
+<section class="panel">
+<small>科学 · 六年级　/　香港鲗鱼涌站　329B</small>
+<h1>一天中的 13 次水位读数</h1>
+<p>2023 年 6 月 1 日。点选柱子，找出所列读数中最低的一次。能据此断定低潮发生在哪一分钟吗？</p>
+<div class="wrap"><label for="clock">时间</label><select id="clock"><option value="1">香港时间</option><option value="0">世界时 UTC</option></select>
+<label for="unit">水位</label><select id="unit"><option value="10">厘米</option><option value="1">毫米</option></select></div>
+<div id="plot" role="group" aria-label="逐小时水位，柱高从零起算"></div><p id="axis"></p>
+<output id="readout" aria-live="polite"></output>
+<details><summary>对照年度原档的行号和读数</summary>
+<p>研究档 i329b23.dat 每行有 12 个小时值。行号从文件首行起算，读数序号从 1 起算。香港时间比 UTC 快 8 小时。</p>
+<table><thead><tr><th>香港时间</th><th>UTC</th><th>毫米</th><th>行号</th><th>序号</th></tr></thead><tbody id="rows"></tbody></table></details>
+<details><summary>讨论小时值和分钟记录</summary>
+<p>香港时间 13 时是这里最低的小时读数，109 厘米。要核对低潮的具体分钟，还需查看更细的观测。天文台年报按分钟记录统计极值，见<a href="index.html#V206">年报对读题</a>。</p>
+<p>六月共有 720 个小时，研究档内 1 个数值标为缺测。缺测不能当成零水位。年报表 26(a) 也列出 719 个有效小时值。</p></details>
+<small><!--CREDIT--></small>
+</section>
+<h2>原始资料配套练习</h2>
+<p>以下 6 组沿用题库原题，展开可查答案。<!--MOBILE--></p>
+<!--CARDS-->
+</main>
+<script>
+'use strict'
+const data=<!--VALUES-->, el=id=>document.getElementById(id)
+let choice=0
+function refresh(){
+  const clock=Number(el('clock').value), unit=Number(el('unit').value), suffix=unit===1?'毫米':'厘米'
+  const stamp=clock?'香港时间':'UTC', val=i=>data[i][2]/unit
+  el('axis').textContent=stamp+'（小时） · 柱高从零起算，单位为'+suffix
+  data.forEach((row,i)=>{
+    const b=el('plot').children[i]
+    b.firstChild.textContent=row[clock].slice(0,2)
+    b.title=stamp+' '+row[clock]+'，'+val(i)+' '+suffix
+    b.setAttribute('aria-label',b.title)
+    b.setAttribute('aria-pressed',String(i===choice))
+    el('rows').children[i].classList.toggle('selected',i===choice)
+  })
+  const row=data[choice], delta=choice?val(choice)-val(choice-1):0
+  const comparison=choice?'比上一条'+(delta<0?'低':'高')+Math.abs(delta)+suffix:'所列的第一条记录'
+  el('readout').textContent=el('plot').children[choice].title+'。'+comparison+'。原档第'+row[3]+'行，第'+row[4]+'个读数。'
+}
+data.forEach((row,i)=>{
+  const b=document.createElement('button')
+  b.append(document.createElement('span'))
+  b.style.height=row[2]/20+'%'
+  b.onclick=()=>{choice=i;refresh()}
+  el('plot').append(b)
+  const tr=el('rows').insertRow()
+  for(const x of [row[1],row[0],...row.slice(2)])tr.insertCell().textContent=x
+})
+el('unit').onchange=el('clock').onchange=refresh
+refresh()
+</script>
+</html>

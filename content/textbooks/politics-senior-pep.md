@@ -1,6 +1,6 @@
 # 普通高中思想政治七册学生用书原页选练
 
-七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。七册共有 153 条配题记录。同册的原课名和页内任务若指向同一组题，只计一次，各册合计 150 组。《政治与法治》第 104 页和《法律与生活》第 99 页共用一组题，跨册按题号去重后为 149 组。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
+七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。七册共有 154 条配题记录。同册的原课名和页内任务若指向同一组题，只计一次，各册合计 151 组。《政治与法治》第 104 页和《法律与生活》第 99 页共用一组题，跨册按题号去重后为 150 组。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
 
 表中“首批活动”保留最初 110 个入口的统计，含《哲学与文化》第 13、18 页两项另以“人教版普通高中思想政治（必修支撑页）”登记的活动。后三列按当前统编版登记统计，末列按册次和知识点去重，同一知识点在不同册次分别计数。
 
@@ -15,9 +15,9 @@ R746 只在七册索引中新增 V097。同期的全国人大常委会公报和�
 | [必修3 政治与法治](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=507cf8b4-327e-41ad-9f6d-babb59f5eef1&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 | 26 | 26 | 26/26 |
 | [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 20 | 18 | 18 | 18/18 |
 | [选择性必修1 当代国际政治与经济](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9cee6cbd-4ce9-43a2-b884-895dafd832af&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 | 14 | 14 | 14/14 |
-| [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 20 | 25 | 24 | 24/25 |
+| [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 20 | 26 | 25 | 25/25 |
 | [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 25 | 25 | 25 | 25/25 |
-| **合计** | **58** | **110** | **153** | **150** | **149/150** |
+| **合计** | **58** | **110** | **154** | **151** | **150/150** |
 
 ## 必修1 中国特色社会主义
 
@@ -158,9 +158,16 @@ V097 的教材年级为高一，知识点主年级为高三，对应[选修2《�
 
 ## 选择性必修2 法律与生活
 
+### R767 删去姓名后还能认出谁
+
+[V098](../../handoff/R767/review.csv)用第一课第 11 页的隐私保护要求，复习高三选修 2《法官与律师》3.2。先对照委托人同意公开的范围，再从听众的角度把分散的线索拼起来。即使删掉姓名，听众也可能认出故事里的人。[第 90 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=95)补充律师受托辩护的角色。题中的致谢信和讲课材料均为另设。本册 25 个登记点均有同页题组。
+
+### 逐页选练
+
 | 课次或栏目 | 原页 | 练习所用的方法 |
 | --- | --- | --- |
 | 第一课 在生活中学民法用民法 | [第 2 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=7) | 依主体是否平等区分民事活动和行政行为 |
+| 第一课 在生活中学民法用民法 | [第 11 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=16) | V098 区分可展示的材料与私密信息，再判断学校、社团和获奖年份合起来能否识别个人 |
 | 第二课 依法有效保护财产权 | [第 18 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=23) | 区分实体作品载体所有权与复制等著作权 |
 | 第三课 订约履约诚信为本 | [第 23 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=28) | 从协议当事人及格式条款约束理解合同生效的边界 |
 | 第三课 订约履约诚信为本 | [第 24 页](https://jks-ai.bdfz.net/pdf/acc5bf16-92b5-47c7-b57b-b7f4eb5f2199#page=29) | 沿买卖双方往来区分询价、明确要约与承诺 |

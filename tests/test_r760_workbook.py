@@ -191,7 +191,7 @@ class Workbook(unittest.TestCase):
         self.assertEqual(science.keys(), live.keys())
         # Reconcile the entire catalog, including the new mappings absent in R760.
         added = {}
-        releases = ('R761', 'R762', 'R763', 'R764')
+        releases = ('R761', 'R762', 'R763', 'R764', 'R767')
         for page in (p for release in releases for p in additions(release).values()):
             if page['subject'] != '科学':
                 continue
@@ -205,6 +205,19 @@ class Workbook(unittest.TestCase):
                 added[qid] = section
         self.assertCountEqual(added, (q for q in self.bank if q.startswith('science.')
                                       and any(f'.{release.lower()}-' in q for release in releases)))
+        # The original hourly readings predate R760, but their clause mapping is from R767.
+        topic = 'science.ephemeral-tide-repeat-record'
+        section = '第三学段 · 印刷第12页 · 学段目标：探究实践（2）'
+        hourly = [f'{topic}.quarry-bay-hourly-{i:02d}' for i in (1, 2)]
+        printed = [f'{topic}.r767-p16-{kind}' for kind in ('basic', 'transfer')]
+        self.assertEqual([qid for qid in added if '.r767-' in qid], printed)
+        self.assertEqual([q for q in live[section]['questions'] if q in hourly + printed], hourly + printed)
+        self.assertEqual(self.topics[topic]['editions'][2]['diagnostic_questions'], hourly)
+        for transfer, qid in enumerate(hourly):
+            self.assertNotIn(qid, added)
+            self.assertNotIn(qid, science[section])
+            self.assertEqual((self.bank[qid]['topic'], self.bank[qid]['transfer']), (topic, bool(transfer)))
+            added[qid] = section
         self.assertCountEqual(added.items(), ((q, s) for s, c in live.items()
                                               for q in c['questions'] if q in added))
         self.assertEqual(science, {s: [q for q in c['questions'] if q not in added]

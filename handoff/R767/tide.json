@@ -1,0 +1,324 @@
+{
+  "id": "V206",
+  "topic": "science.ephemeral-tide-repeat-record",
+  "title": "鲗鱼涌站的小时记录和分钟极值",
+  "summary": "2023年6月1日00时至4日00时 UTC，鲗鱼涌站73条小时实测值与研究档逐项一致。最初的13条对应香港时间6月1日08时至20时。香港天文台年表说明了小时值与分钟极值的不同统计方法。",
+  "boundary": "小时记录有行号，无印刷页。天文台年表的页码只定位观测方法、站址和月度摘要，不能移给原数据。每个样本局部高点只与前后一小时比较，不能推算精确高潮时刻或作潮汐预报。",
+  "station": {
+    "name": "Quarry Bay",
+    "uhslc_id": 329,
+    "record_id": 3292,
+    "version": "B",
+    "gloss_id": 77,
+    "ssc_id": "quar",
+    "reference_datum": "station zero",
+    "time": "UTC",
+    "unit": "mm",
+    "hkt_offset_hours": 8
+  },
+  "annual": {
+    "member": "i329b23.dat",
+    "sha256": "be0d6d8cf7692815349d8d8b474c7fda523efeae720ba90c9bd960e7425b0562",
+    "lines": [
+      304,
+      310
+    ],
+    "slots": 8760,
+    "valid": 8759,
+    "missing_flag": 9999,
+    "june_slots": 720,
+    "june_valid": 719,
+    "missing_utc": "2023-06-26T08:00:00Z",
+    "missing_hkt": "2023-06-26 16:00",
+    "june_mean_m": "1.38",
+    "june_hourly_high_mm": 2580,
+    "june_hourly_low_mm": 230,
+    "check": "六月整点序列剔除一个缺测值后，719个毫米数的算术平均换算到米，保留两位小数为1.38，与表26(a)六月平均海平面一致。小时值中最大2580毫米，最小230毫米。它们与分钟极值按各自口径列出。"
+  },
+  "sources": [
+    {
+      "file": "h329b.zip",
+      "url": "https://uhslc.soest.hawaii.edu/rqds/pacific/hourly/h329b.zip",
+      "sha256": "d3d98724be6290a1a1a11a88ae30fbdbd2343ef65c16b76fccd8391b96259e5e",
+      "printed": null,
+      "pdf": null,
+      "locator": "JASL/UHSLC 329B 年档 i329b23.dat，第1行为文件头，第304至310行覆盖73条。每行12个读数，日期后1、2分别表示当日的前、后12小时。"
+    },
+    {
+      "file": "raw0.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+      "sha256": "603d4a675505500e9ea928b28dcbb250b67723cc1a48823c1d6985dbfc4e9528",
+      "printed": null,
+      "pdf": null,
+      "locator": "原登记数据第3至15行，UTC 2023年6月1日00至12时，毫米。"
+    },
+    {
+      "file": "raw1.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-04T00%3A00%3A00Z",
+      "sha256": "fa002cd50fc29808f9ccc312448cbac047da7169bd45d871a2e0d6cb5251947f",
+      "printed": null,
+      "pdf": null,
+      "locator": "延伸数据第3至75行，至6月4日00时 UTC，首尾共73条。"
+    },
+    {
+      "file": "station.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,station_name,record_id,uhslc_id,version,gloss_id,ssc_id,reference_datum&record_id=3292&time=2023-06-01T00%3A00%3A00Z",
+      "sha256": "fc67bae8c35f63b41284aca159c518d9fcec9cad2d307f079c799cf70aef3119",
+      "printed": null,
+      "pdf": null,
+      "locator": "2023年6月1日首条。站号329、记录号3292、版本B、GLOSS 77、SSC quar，参考零点 station zero。"
+    },
+    {
+      "file": "gloss.html",
+      "url": "https://www.bodc.ac.uk/resources/inventories/gloss_handbook/stations/77/",
+      "sha256": "f20d5778a72210af7ffa7e1a237fd027307b38140454e46884ece4f30c490dcf",
+      "printed": null,
+      "pdf": null,
+      "locator": "GLOSS 77 鲗鱼涌站资料的 Benchmark relationships 栏将验潮仪零点列为 Admiralty chart datum。旧资料不用于判定2023年仪器型号。"
+    },
+    {
+      "file": "datum.html",
+      "url": "https://www.hko.gov.hk/en/Observatorys-Blog/101807/Story-of-a-Bolt",
+      "sha256": "01a41413d9848233cd620436ebbe35621205ddd12b5a89f332b398fd7a43d789",
+      "printed": null,
+      "pdf": null,
+      "locator": "香港天文台 Story of a Bolt 图3前后介绍香港海图基准面的由来和名称。"
+    },
+    {
+      "file": "smo.pdf",
+      "url": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf#page=9",
+      "sha256": "650f61e7033d4104839e12dbc1798b2bc69ce6085772f99322e6d657c3003e8a",
+      "printed": 9,
+      "pdf": 9,
+      "locator": "香港天文台《香港氣象及潮水觀測摘要》2023，鲗鱼涌 QUB，北纬22°17′28″、东经114°12′48″。1986年1月起提供资料，2017年6月改用海面压力传感器。"
+    },
+    {
+      "file": "smo.pdf",
+      "url": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf#page=16",
+      "sha256": "650f61e7033d4104839e12dbc1798b2bc69ce6085772f99322e6d657c3003e8a",
+      "printed": 16,
+      "pdf": 16,
+      "locator": "潮水觀測。以米计量海图基准面以上的高度，每分钟取样。小时值取该小时最后五分钟的平均，最高高潮和最低低潮用分钟记录计算。"
+    },
+    {
+      "file": "smo.pdf",
+      "url": "https://www.hko.gov.hk/tc/publica/smo/files/SMO2023.pdf#page=126",
+      "sha256": "650f61e7033d4104839e12dbc1798b2bc69ce6085772f99322e6d657c3003e8a",
+      "printed": 126,
+      "pdf": 126,
+      "locator": "表26(a)鲗鱼涌。采用香港时间，六月719个小时值，全年8759个。六月最高高潮为6日08:48的2.60米，最低低潮为7日18:35的0.22米。"
+    },
+    {
+      "file": "full.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-05-31T16%3A00%3A00Z&time%3C=2023-06-30T15%3A00%3A00Z",
+      "sha256": "67cd8dbabd21fe04944aa07596faa4478b79ba650e6a64bc071649fcbb15ba92",
+      "printed": null,
+      "pdf": null,
+      "locator": "按香港自然月取六月720个整点，转成 UTC 为5月31日16时至6月30日15时。第11至83行对应延伸记录。"
+    },
+    {
+      "file": "raw2.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,station_name,record_id,uhslc_id,version&record_id=3292&time=2023-06-01T00%3A00%3A00Z",
+      "sha256": "75e00b924909633d350b9e1acf5acf8ec0a70ec16c780c1ed9eb9de35ccd8890",
+      "printed": null,
+      "pdf": null,
+      "locator": "V206 原登记的站号及记录版本核对。"
+    },
+    {
+      "file": "obs.html",
+      "url": "https://data.gov.hk/tc-data/dataset/hk-hko-rss-latest-tidal-info/resource/760689af-d62c-43d4-a8f5-8602ba4a39c9",
+      "sha256": "2d2bddb5fabc42c784b9869d2c880af9cdc16f2d43bc3a8c62f8b6254d116310",
+      "printed": null,
+      "pdf": null,
+      "locator": "香港天文台「最新潮汐資料」英文 CSV，每五分钟更新。实时发布版本单列，文件内时间与下载版本号分别读取。"
+    },
+    {
+      "file": "history.json",
+      "url": "https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&start=20230601&end=20230601",
+      "sha256": "f913640d46701d6bfba1778ebdbadbcaaed3755dd8b6c027f9ac7425a602342c",
+      "printed": null,
+      "pdf": null,
+      "locator": "香港政府开放数据平台2023年6月1日历史版本清单。用 timestamps 选择快照，再核对文件内 Quarry Bay 行的日期和时间。"
+    }
+  ],
+  "comparison": [
+    {
+      "utc": "2023-06-01T00:00:00Z",
+      "hkt": "2023-06-01 08:00",
+      "mm": 1960,
+      "line": 304,
+      "slot": 1,
+      "hko_m": "2.05",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-0806",
+      "file": "20230601-0806.csv",
+      "sha256": "facbfb228cb174f436d7297f1d6d09b9a47cdfa5bb0b7c31729c017f824720f8"
+    },
+    {
+      "utc": "2023-06-01T01:00:00Z",
+      "hkt": "2023-06-01 09:00",
+      "mm": 1720,
+      "line": 304,
+      "slot": 2,
+      "hko_m": "1.95",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-0906",
+      "file": "20230601-0906.csv",
+      "sha256": "d3f08d8f30982481bd0ed3adec4eaa6c95844122124971d595afe320c684f1e2"
+    },
+    {
+      "utc": "2023-06-01T02:00:00Z",
+      "hkt": "2023-06-01 10:00",
+      "mm": 1470,
+      "line": 304,
+      "slot": 3,
+      "hko_m": "1.71",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1005",
+      "file": "20230601-1005.csv",
+      "sha256": "0eb455d35c2a4e3b85713ff809b743ddef9a5e8b36e525ab27c0a729d6cd3b5b"
+    },
+    {
+      "utc": "2023-06-01T03:00:00Z",
+      "hkt": "2023-06-01 11:00",
+      "mm": 1240,
+      "line": 304,
+      "slot": 4,
+      "hko_m": "1.46",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1106",
+      "file": "20230601-1106.csv",
+      "sha256": "01708bc15d095a2bf427d7312613da881ffbc220e12117d38a023e782aec63ab"
+    },
+    {
+      "utc": "2023-06-01T04:00:00Z",
+      "hkt": "2023-06-01 12:00",
+      "mm": 1100,
+      "line": 304,
+      "slot": 5,
+      "hko_m": "1.24",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1205",
+      "file": "20230601-1205.csv",
+      "sha256": "8c64890c7d5fc31a65e83e7322feda95a8e5947a083f1c4c7608990e640206df"
+    },
+    {
+      "utc": "2023-06-01T05:00:00Z",
+      "hkt": "2023-06-01 13:00",
+      "mm": 1090,
+      "line": 304,
+      "slot": 6,
+      "hko_m": "1.09",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1305",
+      "file": "20230601-1305.csv",
+      "sha256": "05b5866511266b29ff4fe0f0176764f054096d4191c0f1dea3d7a706a8765f0d"
+    },
+    {
+      "utc": "2023-06-01T06:00:00Z",
+      "hkt": "2023-06-01 14:00",
+      "mm": 1200,
+      "line": 304,
+      "slot": 7,
+      "hko_m": "1.09",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1406",
+      "file": "20230601-1406.csv",
+      "sha256": "3c2e06011e4644936c064624e00ac5b305f2ca992778e39eb083037d60cc3a66"
+    },
+    {
+      "utc": "2023-06-01T07:00:00Z",
+      "hkt": "2023-06-01 15:00",
+      "mm": 1320,
+      "line": 304,
+      "slot": 8,
+      "hko_m": "1.20",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1507",
+      "file": "20230601-1507.csv",
+      "sha256": "3eb4211b4ea91445568a91d247e09b394233d7158d153e858a1277f4157fed11"
+    },
+    {
+      "utc": "2023-06-01T08:00:00Z",
+      "hkt": "2023-06-01 16:00",
+      "mm": 1430,
+      "line": 304,
+      "slot": 9,
+      "hko_m": "1.32",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1604",
+      "file": "20230601-1604.csv",
+      "sha256": "a060092d43066fcee36630cfbead18c2cddf69d1f6c1c4cea0dc153994c9bef1"
+    },
+    {
+      "utc": "2023-06-01T09:00:00Z",
+      "hkt": "2023-06-01 17:00",
+      "mm": 1540,
+      "line": 304,
+      "slot": 10,
+      "hko_m": "1.43",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1706",
+      "file": "20230601-1706.csv",
+      "sha256": "8d1eff71f14eb40bea1f0e18358e00c1ab9e0040d2a3ef84addb63ae487c02a0"
+    },
+    {
+      "utc": "2023-06-01T10:00:00Z",
+      "hkt": "2023-06-01 18:00",
+      "mm": 1600,
+      "line": 304,
+      "slot": 11,
+      "hko_m": "1.54",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1806",
+      "file": "20230601-1806.csv",
+      "sha256": "1d2f148141c8661d13dad40d4232ebbe03aa872d041362ba863c198ef9382c56"
+    },
+    {
+      "utc": "2023-06-01T11:00:00Z",
+      "hkt": "2023-06-01 19:00",
+      "mm": 1680,
+      "line": 304,
+      "slot": 12,
+      "hko_m": "1.60",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1906",
+      "file": "20230601-1906.csv",
+      "sha256": "60811c091e266619b26fd202b7d4cc557986afdbb25e33c472209ee54774b946"
+    },
+    {
+      "utc": "2023-06-01T12:00:00Z",
+      "hkt": "2023-06-01 20:00",
+      "mm": 1640,
+      "line": 305,
+      "slot": 1,
+      "hko_m": "1.69",
+      "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-2006",
+      "file": "20230601-2006.csv",
+      "sha256": "3500dad025c5e6ab9777baf6a411fd6fe8401336a519c8528b7444cebd889fdf"
+    }
+  ],
+  "peaks": [
+    {
+      "utc": "2023-06-01T11:00:00Z",
+      "mm": 1680
+    },
+    {
+      "utc": "2023-06-01T22:00:00Z",
+      "mm": 2150
+    },
+    {
+      "utc": "2023-06-02T13:00:00Z",
+      "mm": 1550
+    },
+    {
+      "utc": "2023-06-02T23:00:00Z",
+      "mm": 2210
+    },
+    {
+      "utc": "2023-06-03T14:00:00Z",
+      "mm": 1520
+    }
+  ],
+  "comparison_note": "mm 为 UHSLC 研究档的毫米值。line 从年文件首行起算，slot 为该行第几个水位读数，均从1起。hkt 由 UTC 加8小时。hko_m 取香港天文台实时历史快照中同日同钟点的米值，按文件内字段匹配，归档时刻稍后。按标示时间和单位对读，13条仅13时数值相同。站点资料可核零点称谓，不能据此断言两种产品取样窗口、处理过程完全相同，不能擅自移时、补值或将差异解释为预报误差。",
+  "credit": "JASL/UHSLC，Caldwell、Merrifield 与 Thompson（2015），Joint Archive for Sea Level v5.5，NOAA NCEI，doi:10.7289/V5V40S7W。香港天文台实时记录经「资料一线通」归档。香港特别行政区政府及相关机构拥有相关数据的知识产权。观测方法和月度摘要见香港天文台2023年刊。仅供课堂读表，不作航行或临水安全指引。",
+  "items": [
+    {
+      "prompt": "查看6月1日 UTC 10、11、12时的小时记录。哪一个比相邻两次都高？能据此说当天最高水位恰好出现在这个整点吗？",
+      "answer": "11时为1680毫米，高于10时的1600毫米和12时的1640毫米。只能说它比相邻两次高，三个小时值不能确定全天最高水位的准确时刻。"
+    },
+    {
+      "prompt": "鲗鱼涌六月的小时记录只有719个，年表为什么还能写出最高高潮出现在6日08时48分？",
+      "answer": "小时值取该小时最后五分钟的平均。年表用每分钟的观测找极值，因此能列出具体分钟。08时48分用香港时间表示，是实测结果。"
+    }
+  ],
+  "terms": "https://data.gov.hk/en/terms-and-conditions"
+}

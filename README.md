@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R766（开发版）
+## 当前进度 · R767（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,964 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、528 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,964 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、530 道诊断题。
+
+**R767 原始记录与课堂判断**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip) · [使用说明](handoff/R767/README.md) · [原文对照表](handoff/R767/originals.csv) · [教材对照表](handoff/R767/review.csv) · [待核清单](handoff/R767/remaining.csv)
+
+**8 道新题，另有 12 道原题可按来源选练**。香港鲗鱼涌站连续 73 个小时值与年度研究档逐项相符。打开 `originals.html`，点选前 13 次读数，切换时区和单位，按行号核对原档。另附信息科技 5 条在线课程记录的学生版原文和教师说明。
+
+香港天文台年报第 16、126 页用于科学读表题，原始数据按时间和行号定位。高中艺术补齐 2 处同册选练，思想政治补齐 1 处。全科原册待核从 167 处降至 **164 处**，其中[理科 92 处](handoff/R766/sources.csv)。英语和数学未改动。
 
 **R766 材料能证明什么**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip) · [使用说明](handoff/R766/README.md) · [理科原件索引](handoff/R766/sources.csv) · [教材对照表](handoff/R766/review.csv) · [待核清单](handoff/R766/remaining.csv)
 
@@ -403,6 +409,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R767 交接说明](handoff/R767/README.md) · [原始记录与课堂判断](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip)
 - [R766 交接说明](handoff/R766/README.md) · [材料能证明什么](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip)
 - [R765 交接说明](handoff/R765/README.md) · [理科原件索引与二叉树选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip)
 - [R764 交接说明](handoff/R764/README.md) · [科学图解与实验判断练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip)

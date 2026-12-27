@@ -122,13 +122,21 @@ class ScienceReview(unittest.TestCase):
             del current[qid]
 
         # Both original and supplementary textbook pairs use one existing clause each.
-        for release in ('R761', 'R762', 'R763', 'R764'):
+        for release in ('R761', 'R762', 'R763', 'R764', 'R767'):
             later = {q: row['section'] for row in additions(release).values()
                      if row['subject'] == '科学' for q in row['questions']}
             self.assertCountEqual([(q, c['section']) for c in self.standards for q in c['questions']
                                    if f'.{release.lower()}-' in q], later.items())
             for qid in later:
                 del current[qid]
+
+        # R767 linked the original hourly record questions to the same inquiry clause.
+        tide = additions('R767')['V206']
+        for suffix in ('.quarry-bay-hourly-01', '.quarry-bay-hourly-02'):
+            qid = tide['topic'] + suffix
+            self.assertEqual([c['section'] for c in self.standards for q in c['questions'] if q == qid],
+                             [tide['section']])
+            del current[qid]
 
         # Two *existing* questions gained a second clause. Retain the R747 count.
         plan, = [r for r in read('../R760/reuse.json') if r['id'] == 'V159']

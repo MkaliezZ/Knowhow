@@ -1,0 +1,444 @@
+{
+  "scope": "V012–V016 同属高三选修，五条登记对应四个学生版网页。每个网页在公开教师版中均有同课入口。课标页、源稿行号和活动序号都不作学生用书印刷页。",
+  "version": "学生版 main 与 R759 同一提交，另核其余四个公开分支及教师版 main 的完整目录。所见 PDF 均为考试参考表，未查到同版带页正文。教师版与学生版分别固定版本，不假定同步修订。",
+  "method": "核对两仓库的原始 RST 文件。学生版逐段复验 R759 的 11 处摘要。教师版第 18 行指向同课学生页，比较 /books/published/ 后的路径。链接前缀从旧版 /runestone/ 对应到 /ns/，不据此宣称网页响应逐字相同。行号从 1 起，区间含首尾，保留原换行。每组列出同点课标下的两道在库题，网页和另册登记分别保留。",
+  "student_commit": "a2a17347b9619df8728594b17bb83af2a78a7d1e",
+  "teacher_commit": "06513ae8314df9893691476c42ea0fb1885e4523",
+  "catalogs": [
+    {
+      "url": "https://api.github.com/users/MobileCSP/repos?per_page=100",
+      "sha256": "c4ed6a32e1707b8007eefa91473a25d6721ef2cce4c0ed5f756da3f3919faba6"
+    },
+    {
+      "url": "https://api.github.com/repos/MobileCSP/MobileCSP/branches",
+      "sha256": "836b068750ad95d0d3ee1c20443b461046f1af7f5d76605ae77f626f18315354"
+    },
+    {
+      "url": "https://api.github.com/repos/MobileCSP/teach-mobilecsp/branches",
+      "sha256": "ccfb320a6d67f61dc5d4d71aceb1a9908acbe2748c3c197de16bea2c8fefc01a"
+    }
+  ],
+  "trees": [
+    {
+      "branch": "bnm-conf",
+      "commit": "27eb9cf1f2bb98719e14f2b135a98db452cc651c",
+      "url": "https://api.github.com/repos/MobileCSP/MobileCSP/git/trees/27eb9cf1f2bb98719e14f2b135a98db452cc651c?recursive=1",
+      "sha256": "9fb171e78ee215f5383afba75829fb61555e15597dfcc826c187c4f24049fb10",
+      "entries": 1076,
+      "pdfs": [
+        "AP CSP Reference Sheet compressed.pdf",
+        "ap-computer-science-principles-exam-reference-sheet.pdf"
+      ]
+    },
+    {
+      "branch": "create-changes",
+      "commit": "d2e82d37e5c3627ee11d8304981a7cfc55d92fa2",
+      "url": "https://api.github.com/repos/MobileCSP/MobileCSP/git/trees/d2e82d37e5c3627ee11d8304981a7cfc55d92fa2?recursive=1",
+      "sha256": "74b027960aadd6b3a1f3c03be7ed2a10381c7c0b4d14e413a3de4c64638692e4",
+      "entries": 1129,
+      "pdfs": [
+        "AP CSP Reference Sheet compressed.pdf",
+        "ap-computer-science-principles-exam-reference-sheet.pdf"
+      ]
+    },
+    {
+      "branch": "main",
+      "commit": "a2a17347b9619df8728594b17bb83af2a78a7d1e",
+      "url": "https://api.github.com/repos/MobileCSP/MobileCSP/git/trees/a2a17347b9619df8728594b17bb83af2a78a7d1e?recursive=1",
+      "sha256": "519344aa7a0b0da5bca83d593dac60441c0084af197b488bde8e3a5346d19beb",
+      "entries": 1150,
+      "pdfs": [
+        "AP CSP Reference Sheet compressed.pdf",
+        "ap-computer-science-principles-exam-reference-sheet.pdf"
+      ]
+    },
+    {
+      "branch": "new_setup",
+      "commit": "2d6fb510d424b744c36af2c515b1742c9de5f04f",
+      "url": "https://api.github.com/repos/MobileCSP/MobileCSP/git/trees/2d6fb510d424b744c36af2c515b1742c9de5f04f?recursive=1",
+      "sha256": "1f8f1aec597351e53af5811804d3a0b420bb3019431b7dc1db616f20765a6866",
+      "entries": 1080,
+      "pdfs": [
+        "AP CSP Reference Sheet compressed.pdf",
+        "ap-computer-science-principles-exam-reference-sheet.pdf"
+      ]
+    },
+    {
+      "branch": "quizly2-updates",
+      "commit": "39c46920e7cf12831983b9ebc1fe3959a8bd3eff",
+      "url": "https://api.github.com/repos/MobileCSP/MobileCSP/git/trees/39c46920e7cf12831983b9ebc1fe3959a8bd3eff?recursive=1",
+      "sha256": "175ad5590cb49563af243f47ec5dbb54717c52bb0ccfeae8c57bfcfb6b8086e6",
+      "entries": 1150,
+      "pdfs": [
+        "AP CSP Reference Sheet compressed.pdf",
+        "ap-computer-science-principles-exam-reference-sheet.pdf"
+      ]
+    },
+    {
+      "branch": "main",
+      "commit": "06513ae8314df9893691476c42ea0fb1885e4523",
+      "url": "https://api.github.com/repos/MobileCSP/teach-mobilecsp/git/trees/06513ae8314df9893691476c42ea0fb1885e4523?recursive=1",
+      "sha256": "53e3054058dd020eb66843075bc95849b0972dad5d4ff042735357ac72ee20e8",
+      "entries": 212,
+      "pdfs": [
+        "ap-computer-science-principles-exam-reference-sheet.pdf"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://s3.amazonaws.com/cemse/accesscsp/Mobile_CSP_Sample_Adjustments.pdf",
+      "sha256": "d05c37ec21f3d7d46b2ec1221a2a307442cecc25f2d8a64db5a7a0487e2eb82b",
+      "title": "Mobile CSP Sample Lesson Adjustment Recommendations",
+      "locator": "2018 年的教师建议文件共 33 页，第 30 页起的 7.6 讲另一主题。不能把该页码移给现行 7.6 Clicker App with CloudDB。"
+    },
+    {
+      "url": "https://www.mobile-csp.org/sites/default/files/Mobile%20CSP%20App%20Examples.pdf",
+      "sha256": "2955f99516bb73dcfbe127a7dec453db9122f84954cf8bd67a4f1171e83b9de3",
+      "title": "Mobile CSP App Examples",
+      "locator": "项目展示材料，共 10 张，未见对应的四课学生版正文。"
+    }
+  ],
+  "checks": [
+    {
+      "id": "V012",
+      "topic": "it.senior-edit-and-restore-paired-collections-in-mobile-storage",
+      "title": "删除本地清单项目后保持配对并在重开时复核",
+      "grade": 12,
+      "standard": "moe-senior-information-technology-2025",
+      "section": "选修模块 2 移动应用设计 · 内容要求 2.6 · 印刷第35页",
+      "questions": [
+        "it.senior-edit-and-restore-paired-collections-in-mobile-storage.q1",
+        "it.senior-edit-and-restore-paired-collections-in-mobile-storage.q2"
+      ],
+      "scope": "迁移题另设显示顺序与存储顺序不同的情形。删除前须找回原记录。",
+      "original": {
+        "chapter": "3.9. Map Tour With TinyDB",
+        "url": "https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html",
+        "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html#learning-activities",
+        "source_url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst",
+        "sha256": "fef0edf205f92c780ade082728b7cd562742812628ac7d886afa6032f1364cbf",
+        "locator": "3.9.2 · Enhancements 第 2 项 Delete Locations",
+        "printed": null,
+        "pdf": null,
+        "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst?plain=1#L124-L129",
+        "lines": [
+          124,
+          129
+        ],
+        "anchors": [
+          {
+            "section": "3.9.2",
+            "locator": "Enhancements 第2项 Delete Locations",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst?plain=1#L124-L129",
+            "lines": [
+              124,
+              129
+            ],
+            "sha256": "b4c4d149c95e170e7ab9cc368ffc6278fd46cf1392e11e3d5de550d9bc9b4b53"
+          }
+        ]
+      },
+      "teacher": {
+        "chapter": "3.9. Map Tour with TinyDB",
+        "url": "https://runestone.academy/ns/books/published/teach-mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-with-TinyDB.html",
+        "source_url": "https://raw.githubusercontent.com/MobileCSP/teach-mobilecsp/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit3-Creating-Graphics-Images/Map-Tour-with-TinyDB.rst",
+        "source_link": "https://github.com/MobileCSP/teach-mobilecsp/blob/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit3-Creating-Graphics-Images/Map-Tour-with-TinyDB.rst?plain=1#L44-L45",
+        "sha256": "7f6d2920753bc115f70ded240a782bbcae7b4a8d81cbf741eff8e752ce72015a",
+        "lines": [
+          44,
+          45
+        ],
+        "section_sha256": "dc87019da0f1d2e01f8a0f12f82035bdfdbeb88bf178048f0b01922a86ce0492",
+        "locator": "教程安排保存目的地清单、重开应用并尝试拓展。按相同序号删除两表中的记录，见学生版 Delete Locations。",
+        "printed": null,
+        "pdf": null
+      },
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V013",
+      "topic": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection",
+      "title": "按查询对象与请求次序处理迟到的移动端读回结果",
+      "grade": 12,
+      "standard": "moe-senior-information-technology-2025",
+      "section": "选修模块 2 移动应用设计 · 内容要求 2.7 · 印刷第35页",
+      "questions": [
+        "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.q1",
+        "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.q2"
+      ],
+      "scope": "区分 DataChanged 与 GotValue。请求编号和只保留最新结果是题目另给的约定。",
+      "original": {
+        "chapter": "7.6. Clicker App with CloudDB (optional)",
+        "url": "https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.html",
+        "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.html#learning-activities",
+        "source_url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.rst",
+        "sha256": "c1e666654e0c0f58253a7e440dcc7f9de166f6e138b185b7e33e1e9e6458544a",
+        "locator": "7.6.2 · CloudDB 异步请求与教师版练习第 3 项，另见 7.6.4 自检 mcsp-7-6-3",
+        "printed": null,
+        "pdf": null,
+        "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.rst?plain=1#L92-L94",
+        "lines": [
+          92,
+          94
+        ],
+        "anchors": [
+          {
+            "section": "7.6.2",
+            "locator": "CloudDB 与本地存储对照段",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.rst?plain=1#L92-L94",
+            "lines": [
+              92,
+              94
+            ],
+            "sha256": "b791bcf31e2e21382239ec5b2ce3f1b3ede347af86405c503b3cf71cc36c2f0c"
+          },
+          {
+            "section": "7.6.2",
+            "locator": "Exercises and Enhancements 第3项 Build a Teacher Version",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.rst?plain=1#L142-L145",
+            "lines": [
+              142,
+              145
+            ],
+            "sha256": "85030c166d133742bca381b162d7ace73ce5ada6a3a7e28f7f7c6fc7cb52c602"
+          },
+          {
+            "section": "7.6.4",
+            "locator": "自检题，区分异步请求与 GotValue 完成事件",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.rst?plain=1#L227-L242",
+            "lines": [
+              227,
+              242
+            ],
+            "sha256": "984d43eaf0c602a63d88c7087e7af138302d6f3c30bb41cc1132a79159d24710"
+          }
+        ]
+      },
+      "teacher": {
+        "chapter": "7.6. Clicker App with CloudDB optional",
+        "url": "https://runestone.academy/ns/books/published/teach-mobilecsp/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.html",
+        "source_url": "https://raw.githubusercontent.com/MobileCSP/teach-mobilecsp/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.rst",
+        "source_link": "https://github.com/MobileCSP/teach-mobilecsp/blob/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.rst?plain=1#L92-L97",
+        "sha256": "a21e79306569432bf46dce226a37ba664d54e4e86af9a2c974c06d8b9970be2d",
+        "lines": [
+          92,
+          97
+        ],
+        "section_sha256": "46eed2cf0cab883a8199700348e5c0cb90a20c21762eb88609bb1a7654024d56",
+        "locator": "教学提示用生活中的例子区分同步和异步。学生版把数据更新与请求完成分成两个事件。",
+        "printed": null,
+        "pdf": null
+      },
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V014",
+      "topic": "it.senior-read-the-requested-field-from-a-mobile-service-response",
+      "title": "按对象和字段路径读取移动服务返回的数据",
+      "grade": 12,
+      "standard": "moe-senior-information-technology-2025",
+      "section": "选修模块 2 移动应用设计 · 内容要求 2.7 · 印刷第35页",
+      "questions": [
+        "it.senior-read-the-requested-field-from-a-mobile-service-response.q1",
+        "it.senior-read-the-requested-field-from-a-mobile-service-response.q2"
+      ],
+      "scope": "学生版在表格着色任务中检查空值。零是有效计数、缺字段表示未测是迁移题约定。",
+      "original": {
+        "chapter": "7.5. Data Map App",
+        "url": "https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Data-Map-App.html",
+        "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Data-Map-App.html#learning-activities",
+        "source_url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Data-Map-App.rst",
+        "sha256": "4c6f76b3ca7ce14ee58740944e4ca7b783e0b51043b0c5631b46da7626f8fc74",
+        "locator": "7.5.2 · Projects/Enhancements 第 4 项 Weather API，另见第 1 项 Error Checking",
+        "printed": null,
+        "pdf": null,
+        "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Data-Map-App.rst?plain=1#L119-L126",
+        "lines": [
+          119,
+          126
+        ],
+        "anchors": [
+          {
+            "section": "7.5.2",
+            "locator": "Projects/Enhancements 第4项 Weather API",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Data-Map-App.rst?plain=1#L119-L126",
+            "lines": [
+              119,
+              126
+            ],
+            "sha256": "6067ae4131d9a2261febdedb6c5869a59d4824702e199b842d2ebe40b2b46399"
+          },
+          {
+            "section": "7.5.2",
+            "locator": "同节第1项 Error Checking",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Data-Map-App.rst?plain=1#L102",
+            "lines": [
+              102,
+              102
+            ],
+            "sha256": "90645c0a1ab75aff879d88336f9af33ebaac58b208ebd08e896f104b68d20e7e"
+          }
+        ]
+      },
+      "teacher": {
+        "chapter": "7.5. Data Map App",
+        "url": "https://runestone.academy/ns/books/published/teach-mobilecsp/Unit7-Using-Analyzing-Data/Data-Map-App.html",
+        "source_url": "https://raw.githubusercontent.com/MobileCSP/teach-mobilecsp/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit7-Using-Analyzing-Data/Data-Map-App.rst",
+        "source_link": "https://github.com/MobileCSP/teach-mobilecsp/blob/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit7-Using-Analyzing-Data/Data-Map-App.rst?plain=1#L46-L50",
+        "sha256": "04e2e2ca192307567bca423cc0c0e7f9056db68bdbdd6ed754500f9ef7bc3888",
+        "lines": [
+          46,
+          50
+        ],
+        "section_sha256": "71e99670844160ba63951a73e4443559a36988a236c2dc0a8b25d7e7eda6c0cd",
+        "locator": "教师安排地图教程、拓展和数据文件复习。天气数据的字段路径见学生版第 4 项拓展。",
+        "printed": null,
+        "pdf": null
+      },
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V015",
+      "topic": "it.senior-round-trip-mobile-records-through-a-local-storage-api",
+      "title": "借助存储接口写入并在冷启动后找回同一记录",
+      "grade": 12,
+      "standard": "moe-senior-information-technology-2025",
+      "section": "选修模块 2 移动应用设计 · 内容要求 2.6 · 印刷第35页",
+      "questions": [
+        "it.senior-round-trip-mobile-records-through-a-local-storage-api.q1",
+        "it.senior-round-trip-mobile-records-through-a-local-storage-api.q2"
+      ],
+      "scope": "题目用社团草稿设例。持久保存与区分不同记录需要分别验证。",
+      "original": {
+        "chapter": "3.9. Map Tour With TinyDB",
+        "url": "https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html",
+        "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html#learning-activities",
+        "source_url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst",
+        "sha256": "fef0edf205f92c780ade082728b7cd562742812628ac7d886afa6032f1364cbf",
+        "locator": "3.9.2 · What is TinyDb?，另见 3.9.1 重开目标和 3.9.4 自检 mcsp-3-9-5",
+        "printed": null,
+        "pdf": null,
+        "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst?plain=1#L49-L51",
+        "lines": [
+          49,
+          51
+        ],
+        "anchors": [
+          {
+            "section": "3.9.1",
+            "locator": "第2项目标 Data Persistence",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst?plain=1#L49-L51",
+            "lines": [
+              49,
+              51
+            ],
+            "sha256": "4f2db98270eb8807b924b5a58858c7401a6a399b0e6c3f90f1ce3efb079348b3"
+          },
+          {
+            "section": "3.9.2",
+            "locator": "What is TinyDb?",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst?plain=1#L101-L103",
+            "lines": [
+              101,
+              103
+            ],
+            "sha256": "e5e9a715198e3dd10a4da0c66879a1fe77799c94e8f7131cd6eed3ad0e02f669"
+          },
+          {
+            "section": "3.9.4",
+            "locator": "同标签覆盖自检，含原表、赋值图和题干",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst?plain=1#L264-L305",
+            "lines": [
+              264,
+              305
+            ],
+            "sha256": "24e986138cb5b2142be087001adf03da484eec752b17908caeb908f35732256f"
+          }
+        ]
+      },
+      "teacher": {
+        "chapter": "3.9. Map Tour with TinyDB",
+        "url": "https://runestone.academy/ns/books/published/teach-mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-with-TinyDB.html",
+        "source_url": "https://raw.githubusercontent.com/MobileCSP/teach-mobilecsp/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit3-Creating-Graphics-Images/Map-Tour-with-TinyDB.rst",
+        "source_link": "https://github.com/MobileCSP/teach-mobilecsp/blob/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit3-Creating-Graphics-Images/Map-Tour-with-TinyDB.rst?plain=1#L100-L103",
+        "sha256": "7f6d2920753bc115f70ded240a782bbcae7b4a8d81cbf741eff8e752ce72015a",
+        "lines": [
+          100,
+          103
+        ],
+        "section_sha256": "22e4deee156a3d392e4d0ef0a398fe6830785ca11cdd25dbcf236e31c82f1ecd",
+        "locator": "背景知识说明 TinyDB 只在本设备中保存数据。学生版自检用同一标签再次写入，说明旧值被替换。",
+        "printed": null,
+        "pdf": null
+      },
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V016",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "title": "以可重放的操作路径在移动模拟器验收原型",
+      "grade": 12,
+      "standard": "moe-senior-information-technology-2025",
+      "section": "选修模块 2 移动应用设计 · 内容要求 2.3 · 印刷第34–35页",
+      "questions": [
+        "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.q1",
+        "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.q2"
+      ],
+      "scope": "模拟器可核对操作路径。振动调用记录不能证明真实设备的振感。",
+      "original": {
+        "chapter": "1.4. App Inventor Setup",
+        "url": "https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+        "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html#learning-activities",
+        "source_url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+        "sha256": "b12e73db5e8f5d90c03d09d621119cf7527502b94d64e26da0eb73ba05ea046c",
+        "locator": "1.4.2 · Running the App on the Emulator 第 1–3 步及 Troubleshooting",
+        "printed": null,
+        "pdf": null,
+        "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst?plain=1#L92-L100",
+        "lines": [
+          92,
+          100
+        ],
+        "anchors": [
+          {
+            "section": "1.4.2",
+            "locator": "Running the App on the Emulator 第1–3步",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst?plain=1#L92-L100",
+            "lines": [
+              92,
+              100
+            ],
+            "sha256": "c9cdbe856ecb9d8175b601a63eff620c6a8c682d34b95fa28f63639307b75d62"
+          },
+          {
+            "section": "1.4.2",
+            "locator": "Troubleshooting 首段",
+            "source_link": "https://github.com/MobileCSP/MobileCSP/blob/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst?plain=1#L102-L104",
+            "lines": [
+              102,
+              104
+            ],
+            "sha256": "e6b2a920970c502d9c94fdffda23650b00de89c42c98d1fdc4c020d2932b804b"
+          }
+        ]
+      },
+      "teacher": {
+        "chapter": "1.4. App Inventor Setup",
+        "url": "https://runestone.academy/ns/books/published/teach-mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+        "source_url": "https://raw.githubusercontent.com/MobileCSP/teach-mobilecsp/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+        "source_link": "https://github.com/MobileCSP/teach-mobilecsp/blob/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst?plain=1#L40-L42",
+        "sha256": "64959d5ed1b1e2e522f2788184384f4575ccf4850d9f90888a45a548301633c6",
+        "lines": [
+          40,
+          42
+        ],
+        "section_sha256": "48eab052b442b574eea1de8b8d9a8bc7490c87d5936daff1d55b469188dbb18b",
+        "locator": "活动要求在移动设备或模拟器运行测试应用。学生版列出欢迎画面、声音和点击反应。",
+        "printed": null,
+        "pdf": null
+      },
+      "counts_as_original_page": false
+    }
+  ]
+}

@@ -26,7 +26,19 @@ def restore_science(clauses, archived):
     """Undo only the exact section/question registrations added after the requested pack."""
     if archived is not True and archived != 'R760':
         raise ValueError('Unknown curriculum archive')
-    additions = []
+    # R767 mapped both the original unpaginated readings and a separate printed pair.
+    tide, = [p for p in json.loads((HERE.parent / 'R767/alternates.json').read_bytes())
+             if p['id'] == 'V206']
+    topic = 'science.ephemeral-tide-repeat-record'
+    section = '第三学段 · 印刷第12页 · 学段目标：探究实践（2）'
+    hourly = [f'{topic}.quarry-bay-hourly-{index:02d}' for index in (1, 2)]
+    printed = [f'{topic}.r767-p16-{kind}' for kind in ('basic', 'transfer')]
+    if ((tide['standard'], tide['topic'], tide['section'], tide['printed']) != (SCIENCE, topic, section, 16)
+            or tide['questions'] != printed
+            or [(c['section'], q) for c in clauses for q in c['questions'] if q in hourly + printed]
+            != [(section, q) for q in hourly + printed]):
+        raise ValueError('Invalid R767 science registration for V206')
+    additions = [tide, dict(tide, questions=hourly)]
     for release in ('R764', 'R763', 'R762', 'R761'):
         pages = json.loads((HERE.parent / release / 'pages.json').read_bytes())
         if release == 'R764':

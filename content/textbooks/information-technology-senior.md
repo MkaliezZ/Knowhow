@@ -1,5 +1,16 @@
 # 高中信息科技十个模块的教材来源
 
+## R767 · 从学生任务找到教师说明
+
+[师生版对照表](../../handoff/R767/mobile.json)列出两版源稿的固定版本、活动位置与题号。可按高三、Runestone Academy、Mobile CSP 查找网页练习。V014 和 V015 各补挂原有的基础题与迁移题，不增加教材记录。另册练习仍按高二《开源硬件项目设计》查找，页码不移给网页。
+
+| 登记号 | 学生版活动 | 核对要点 |
+| --- | --- | --- |
+| V012、V015 | [3.9.2 地图与 TinyDB](https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html#learning-activities) | 一组核对删除的是哪条记录，另一组检查重开应用后能否读回原记录。 |
+| V013 | [7.6.2 CloudDB](https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.html#learning-activities) | 分清数据变化通知和请求返回。 |
+| V014 | [7.5.2 数据地图](https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Data-Map-App.html#learning-activities) | 对照第 4 项天气数据与第 1 项空值检查。 |
+| V016 | [1.4.2 模拟器](https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html#learning-activities) | 用模拟器核对操作路径，振动效果另用实机确认。 |
+
 ## R765 · 二叉树的单元练习
 
 沪科教版《选择性必修 1 数据与数据结构》[印刷第 90 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a9b4af5a-f005-479b-a5b2-ab2524954488.t/zh-CN/1772437676076/transcode/image/97.jpg)的单元练习第 1、3 题分别涉及后序编码、先序空位标记与还原。按高二、沪科教版、第四单元筛选第 90 页，另有第 88 页的旧题可供比较。[原件记录](../../handoff/R765/alternates.json)分列封底、目录和相邻两幅书影。选修 1《算法初步》的原登记仍待核。

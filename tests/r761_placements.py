@@ -18,11 +18,13 @@ PLACEMENTS = {
     'R764': {'V180': (5, 7), 'V204': (5, 98), 'V157': (3, 13), 'V158': (5, 158),
              'V167': (4, 48)},
     'R766': {'V008': (3, 30), 'V093': (3, 46), 'V096': (4, 8), 'V134': (5, 4)},
+    'R767': {'V098': (5, 11), 'V206': (5, 16), 'V217': (4, 93), 'V220': (5, 62)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
     'R764': {'V180': 1, 'V204': 4, 'V157': 9, 'V158': 7, 'V167': 4},
     'R766': {'V008': 6, 'V093': 10, 'V096': 10, 'V134': 11},
+    'R767': {'V098': 11, 'V206': 6, 'V217': 10, 'V220': 11},
 }
 R764_BOOKS = {
     'V157': ('华东师范大学出版社《科学》（2022年版课程标准修订教材）', '科学九年级上册'),
@@ -32,15 +34,20 @@ R764_BOOKS = {
 R766_BOOKS = {
     'V134': ('PLOS Biology（科学史与文献阅读）', '2017 年第 15 卷第 4 期 · e2001438'),
 }
+R767_BOOKS = {
+    'V206': ('香港天文台（小学科学拓展阅读）', '《香港氣象及潮水觀測摘要》2023'),
+}
+SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'), 'R767': (R767_BOOKS, 'data')}
 
 
 @cache
 def additions(release='R761'):
-    prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763', 'R766': 'R764'}[release]
+    prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
+             'R766': 'R764', 'R767': 'R766'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
-    if release in ('R764', 'R766'):
-        books, kind = (R764_BOOKS, 'standard') if release == 'R764' else (R766_BOOKS, 'web')
+    books, kind = SUPPLEMENTS.get(release, ({}, None))
+    if books:
         other = json.loads((HANDOFF / release / 'alternates.json').read_bytes())
         if ({p['id'] for p in pages} != PLACEMENTS[release].keys() - books.keys()
                 or {p['id'] for p in other} != books.keys()):
@@ -53,10 +60,13 @@ def additions(release='R761'):
             continue
         index, printed = PLACEMENTS[release][code]
         gap = old[code]
-        if release in GRADES and (row['grade'], row['end_grade']) != (GRADES[release][code],) * 2:
-            raise ValueError(f'{code}: unexpected {release} textbook grade')
+        if release in GRADES:
+            first = GRADES[release][code]
+            last = 12 if code in ('V217', 'V220') else first
+            if (row['grade'], row['end_grade']) != (first, last):
+                raise ValueError(f'{code}: unexpected {release} textbook grade')
         book = gap['edition'], gap['volume']
-        if release in ('R764', 'R766') and code in books:
+        if code in books:
             if gap['kind'] != kind or book == books[code]:
                 raise ValueError(f'{code}: supplementary book must preserve the {kind} gap')
             book = books[code]
@@ -83,9 +93,10 @@ def _without(release, code, topic, books):
     band = '小学' if row['grade'] <= 6 and code != 'V008' else '初中' if row['grade'] <= 9 else '高中'
     expected.update(band=band, diagnostic_questions=row['questions'])
     if row['subject'] == '艺术':
-        if (row['grade'], row['end_grade']) != (11, 12):
+        first = 10 if code == 'V217' else 11
+        if (row['grade'], row['end_grade']) != (first, 12):
             raise ValueError(f'{code}: unexpected art grade range')
-        expected['grade_range'] = [11, 12]
+        expected['grade_range'] = [first, 12]
     else:
         if row['end_grade'] != row['grade']:
             raise ValueError(f'{code}: unexpected single-grade placement')
@@ -96,10 +107,26 @@ def _without(release, code, topic, books):
     return books[:index] + books[index + 1:]
 
 
+def before_r767(code, topic):
+    primary = {'V205': 'V206', 'V029': 'V015'}.get(code, code)
+    books = _without('R767', primary, topic, topic['editions'])
+    if primary not in ('V014', 'V015', 'V206'):
+        return books
+    # These three unpaginated registrations already existed at index 2.
+    gap, = [r for r in json.loads((HANDOFF / 'R766/remaining.json').read_bytes()) if r['id'] == primary]
+    suffixes = ('.quarry-bay-hourly-01', '.quarry-bay-hourly-02') if primary == 'V206' else ('.q1', '.q2')
+    book = books[2]
+    if (topic['id'] != gap['topic'] or book['reference'] != gap['reference']
+            or (book['name'], book['volume']) != (gap['edition'], gap['volume'])
+            or book.get('diagnostic_questions') != [gap['topic'] + suffix for suffix in suffixes]):
+        raise ValueError(f'{primary}: unexpected R767 web or data attachment')
+    return books[:2] + [{k: v for k, v in book.items() if k != 'diagnostic_questions'}] + books[3:]
+
+
 def before_r766(code, topic):
     # An alternative source for the same topic sees exactly the same appended book.
     primary = {'V101': 'V093', 'V078': 'V096', 'V143': 'V134'}.get(code, code)
-    return _without('R766', primary, topic, topic['editions'])
+    return _without('R766', primary, topic, before_r767(code, topic))
 
 
 def before_r764(code, topic):

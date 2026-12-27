@@ -1,0 +1,96 @@
+[
+  {
+    "id": "V065",
+    "topic": "politics.revolution-stage-and-social-system",
+    "edition": "中央纪委国家监委（专题阅读）",
+    "volume": "中国共产党一百年大事记",
+    "reference": "https://www.ccdi.gov.cn/special/jdybzn/yaowen_jdybn/202106/t20210628_244895.html",
+    "counts_as_original_page": false,
+    "questions": [
+      "politics.revolution-stage-and-social-system.r756-p11-basic",
+      "politics.revolution-stage-and-social-system.r756-p11-transfer"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ccdi.gov.cn/special/jdybzn/yaowen_jdybn/202106/t20210628_244895.html",
+        "sha256": null,
+        "locator": "中央纪委国家监委网站，公开检索可见新华社来源和2021年6月28日发布时间。直连返回验证页面，未把验证页记为原文。",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+        "sha256": "41375b5c6d0dc0a180d29e6170331aed2a75cd28082748d8e14b85d32b1528cd",
+        "locator": "新华网，新华社北京6月27日电，中共中央党史和文献研究院编写。1949年10月1日和1956年1月15日两条纪事。",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/images/2021-06/28/11/rmrbhwb2021062811.pdf#page=1",
+        "sha256": "47e5a64025d238b334e941ce49e60dda7d92ee7d4fbdd8e8accfd82d9474fe99",
+        "locator": "《人民日报海外版》2021年6月28日第11版，1949年10月1日条及1956年1月15日条。",
+        "printed": 11,
+        "pdf": 1
+      }
+    ],
+    "comparison": "只比较新华网与报纸两条纪事。按原始 HTML 从 1 起算行号，去除标签，两端均去掉所有空白，保留标点及数字。每条在报纸 PDF 第一页提取的文字中恰好连续出现一次。逐条摘要使用 UTF-8 编码。",
+    "matches": [
+      {
+        "date": "1949年10月1日",
+        "html_line": 338,
+        "characters": 383,
+        "sha256": "f6c78b3794ee9e428e800077dca9cdb385e692cb919dbf6d2d8e441611cb641f"
+      },
+      {
+        "date": "1956年1月15日",
+        "html_line": 415,
+        "characters": 94,
+        "sha256": "700cbf86d2e7a4737aa46bab907e177c8796d36d8a5992dd79e178e5b7a83108"
+      }
+    ],
+    "decision": "新华社两条纪事与报纸同文。只将版号用于报纸，沿用 R756 另册题。中央纪委国家监委网站所转载材料仍缺自身印刷版面。"
+  },
+  {
+    "id": "V079",
+    "topic": "politics.externality-cost-incidence",
+    "edition": "国际货币基金组织公开资料（专题补充）",
+    "volume": "Finance & Development",
+    "reference": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities",
+    "counts_as_original_page": false,
+    "questions": [
+      "politics.externality-cost-incidence.r740-imf-p38-basic",
+      "politics.externality-cost-incidence.r740-imf-p38-transfer"
+    ],
+    "sources": [
+      {
+        "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities",
+        "sha256": "fd4e410c8064d0feabb6b22fc18123771aaa77775765e517c47a50d5f7c19380",
+        "locator": "IMF，Thomas Helbling，Externalities: Prices Do Not Capture All Costs。公开页面标注2017年5月10日。",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities/bundle-manifest.json",
+        "sha256": "b9219a30954253c659a3f1b65a88789bc20b87c2f4edfed1701ec92240778708",
+        "locator": "本次公开资源清单，entries 列出 index.md、index.html、index.json 和清单自身，未列对应 PDF。",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities/index.json",
+        "sha256": "e31202bdb53003c3ca5aac1b2f1234f6a63685bc9feb04c29dfa862e60c88380",
+        "locator": "结构化专题摘要，列出交易之外的正负影响。",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://www.imf.org/external/pubs/ft/fandd/basics/pdf/helbling-externalities.pdf#page=1",
+        "sha256": "f06265b1e92d00f137c5c480e19682a3b183cec4fadf6f69e679a8ccbf6d7e6e",
+        "locator": "IMF Back to Basics 汇编同题分篇，印刷第38页。仅用于另册题对。",
+        "printed": 38,
+        "pdf": 1
+      }
+    ],
+    "decision": "专题网页与分篇 PDF 的作者、标题及讨论主题相符，网页资源清单未建立与汇编印刷页之间的版本对应。汇编题对仍按 R740 原登记使用，不给网页补填第38页。"
+  }
+]
