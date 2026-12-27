@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R765（开发版）
+## 当前进度 · R766（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,962 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、524 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,964 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、528 道诊断题。
+
+**R766 材料能证明什么**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip) · [使用说明](handoff/R766/README.md) · [理科原件索引](handoff/R766/sources.csv) · [教材对照表](handoff/R766/review.csv) · [待核清单](handoff/R766/remaining.csv)
+
+**4 组练习，8 道新题**。高二生物新增一组文献读图题，V134 和 V143 共用。至此，五门理科的 92 处待核记录均有同一知识点的对读材料，去重后共 88 组题。打开 `sources.html` 可按学科或登记号查询。对读材料的页码只记在各自来源下。
+
+六年级《体育与健康》第 30 页和高一《经济与社会》第 46、8 页各补一组同册选练。全科原册待核从 170 处降至 **167 处**，其中理科仍有 92 处。英语和数学未改动。
 
 **R765 理科原件索引与二叉树选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip) · [使用说明](handoff/R765/README.md) · [原件与另册对照](handoff/R765/sources.csv) · [教材对照表](handoff/R765/review.csv)
 
@@ -397,6 +403,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R766 交接说明](handoff/R766/README.md) · [材料能证明什么](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip)
 - [R765 交接说明](handoff/R765/README.md) · [理科原件索引与二叉树选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip)
 - [R764 交接说明](handoff/R764/README.md) · [科学图解与实验判断练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip)
 - [R763 交接说明](handoff/R763/README.md) · [从图表找依据练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R763/Knowhow-R763-handoff.zip)

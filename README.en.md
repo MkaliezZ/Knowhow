@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R765 (development)
+## Current status · R766 (development)
 
-The core graph contains **27,434 topics**, **156,962 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 524 diagnostic questions.
+The core graph contains **27,434 topics**, **156,964 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 528 diagnostic questions.
+
+**R766 What does the evidence show?** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip) · [Guide](handoff/R766/README.md) · [Science source index](handoff/R766/sources.csv) · [Page references](handoff/R766/review.csv) · [Open records](handoff/R766/remaining.csv)
+
+**Four sets, eight new questions.** Two grade 11 biology records, V134 and V143, share a new chart-reading exercise. All 92 open records across five science subjects now have a supplementary reading on the same topic, with 88 distinct question pairs. Open `sources.html` to search by subject or record ID. Each page number stays with its own source.
+
+Three new pairs use the original volumes, one on page 30 of grade 6 PE and two on pages 46 and 8 of grade 10 *Economy and Society*. Across all subjects, the open count fell from 170 to **167**, including the 92 science records. English and mathematics are unchanged.
 
 **R765 science source index and binary trees** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip) · [Guide](handoff/R765/README.md) · [Source index](handoff/R765/sources.csv) · [Page references](handoff/R765/review.csv)
 
@@ -397,6 +403,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R766 handoff](handoff/R766/README.md) · [What does the evidence show?](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip)
 - [R765 handoff](handoff/R765/README.md) · [Science source index and binary trees](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip)
 - [R764 handoff](handoff/R764/README.md) · [Science diagrams and experiments workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip)
 - [R763 handoff](handoff/R763/README.md) · [Pictures and tables workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R763/Knowhow-R763-handoff.zip)

@@ -2,7 +2,7 @@
 
 上海小学为一至五年级，初中为六至九年级。针对沪教版学生用书，选择“体育与健康”、教材版本“沪教版体育与健康（五四学制）”和相应册次，可按原课目筛选和诊断。六年级全一册的教材定位在初中。体育与健康课标按学习成果划分四个水平，知识点的课标水平另按学习要求登记。一个知识点可供不同册次学习和复习。[上海市教委学制通知](https://edu.sh.gov.cn/xxgk_zcfg_jcjy/20200514/0015-gw_2042015001.html) · [国家课程用书目录](https://www.moe.gov.cn/srcsite/A26/s8001/202408/W020250418502592948423.pdf#page=23) · [2025 年修订课标](https://qn1-next.xuetangonline.com/17882549454821.pdf#page=14)
 
-已逐一核对国家平台学生用书的八张目录和 48 个课目首页。以下为每册六课的印刷首页，平台页序比印刷页码大 5。知识点详情链接到所配课目的原页。八册的课目首页共登记 65 个知识点、84 条定位。二年级六课共有 48 项指向正文页的选练，三年级六课共有 46 项，四年级第五、六课共有 21 项。八册合计 98 个不同知识点、220 条教材定位，其中四年级新设的 21 项也可从两个原课名进入。
+已逐一核对国家平台学生用书的八张目录和 48 个课目首页。以下为每册六课的印刷首页，平台页序比印刷页码大 5。知识点详情链接到所配课目的原页。首批八册的课目首页共登记 65 个知识点、84 条定位。其后，二年级六课补入 48 项指向正文页的选练，三年级六课补入 46 项，四年级第五、六课补入 21 项。当时八册合计 98 个不同知识点、220 条教材定位，其中四年级新设的 21 项也可从两个原课名进入。
 
 | 学段和册次 | 六课首页 | 课目首页定位数 | 教材来源 |
 | --- | --- | ---: | --- |
@@ -18,6 +18,19 @@
 2026 年 12 月 2 日核查国家平台目录第 100–103 分片的 3,565 条记录时，找到了上述八册，沪教版九年级学生用书仍待原册核验。教师可在分册入口查找六至八年级和九年级的大单元设计。华东师大版九年级另有按原册核验的章节诊断。[国家平台目录第 101 分片](https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_101.json) · [2026 年上海教材选用通知](https://edu.sh.gov.cn/xxgk2_zdgz_jcjy_04/20260810/339e915d906842caaf98736d562df96a.html) · [分项目教师用书](physical-education-five-four-teachers.md) · [华东师大版九年级](physical-education-ecnu-grade9.md)
 
 课标第 127–129 页说明健康教育、体育文化和体育精神的学习内容。运动安全与心理健康任务可用虚构情境或经同意的学习记录。中外赛事时间、奥运标志和体育交往资料可用正式记录复核。[课标原页](https://qn1-next.xuetangonline.com/17882549454821.pdf#page=130) · [课标与课堂取证](../practice/physical-education.md#五四学制学生用书的课堂取证) · [奥林匹克博物馆古代奥运资料](https://stillmed.olympics.com/media/Document%20Library/Museum/Visit/TOM-Schools/Teaching-Resources/Destination-Olympia/Destination-Olympia-EN.pdf) · [国际奥委会档案](https://library.olympics.com/Default/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=210691&parentDocumentId=208117&skipCopyright=true&skipWatermark=true#page=11) · [外交部乒乓球交流记录](https://www.mfa.gov.cn/web/ziliao_674904/historytoday_674971/200304/t20030410_7949028.shtml) · [中国公民健康素养释义](https://www.gov.cn/lianbo/bumen/202405/P020240530783730074981.pdf#page=32)
+
+## R766 · 六年级第四课《武术与传统文化》
+
+上海教育出版社五四学制[六年级全一册](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f862b68f-fbfc-90d1-e6f7-ab93f48513b0.t/zh-CN/1754905628320/transcode/image/1.jpg)，[2024 年 8 月第 1 版，2025 年 6 月第 2 次印刷](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f862b68f-fbfc-90d1-e6f7-ab93f48513b0.t/zh-CN/1754905628320/transcode/image/3.jpg)。选择“初中”“六年级”，在第四课下打开[第 30 页“分开记录服饰、姿态和节奏”](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f862b68f-fbfc-90d1-e6f7-ab93f48513b0.t/zh-CN/1754905628320/transcode/image/35.jpg)。原课入口保留[第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f862b68f-fbfc-90d1-e6f7-ab93f48513b0.t/zh-CN/1754905628320/transcode/image/28.jpg)。本册 12 个登记点均有同页题组，共 24 道题。
+
+[两道练习](../../handoff/R766/pages.json)对应[水平三长拳规则与裁判方法，印刷第 81 页](https://qn1-next.xuetangonline.com/17882549454821.pdf#page=84)。原书的“学习园地”让学生分栏比较南拳和太极拳的美学特征。课堂借用这种记录方法，长拳展示的具体约定由题目另给。
+
+| 任务 | 纸面判断 | 课堂观察 |
+| --- | --- | --- |
+| 基础题 | 按上衣颜色和收势时两脚的位置分别核对服装和动作。 | 请学生分别指出哪一项符合约定、哪一项没有完成。 |
+| 迁移题 | 照片可核对服装。检查全程是否在线内、前后两段步子快慢如何变化，要看能同时拍到脚和边线的原速录像。 | 让学生给场地和节奏两栏各标一条观察依据，未拍到的内容留空。 |
+
+截至 R766，八册合计 104 个不同知识点、290 条教材定位。按册次和知识点去重，140 处中已有 139 处配同册题组，另有[二年级 V007](../../handoff/R766/remaining.json)待核。
 
 ## 二年级第一至三课原页选练
 

@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R765 交接说明](../R765/README.md)。运行 `python -B handoff/R765/build.py` 和 `python -B tests/check_r765_sessions.py target/release/jenny-knowledge.exe`。按[理科索引](../R765/sources.csv)核对原登记和另册来源，保留原登记的 170 处待核状态。
+> 主分支先读 [R766 交接说明](../R766/README.md)。运行 `python -B handoff/R766/build.py` 和 `python -B tests/check_r766_sessions.py target/release/jenny-knowledge.exe`。对照[理科索引](../R766/sources.csv)和[原册待核清单](../R766/remaining.csv)，保留 167 处原登记。V134 和 V143 共用一组期刊阅读题。英语和数学保持不变。
+
+> [R765 交接说明](../R765/README.md)。运行 `python -B handoff/R765/build.py` 和 `python -B tests/check_r765_sessions.py target/release/jenny-knowledge.exe`。按[理科索引](../R765/sources.csv)核对原登记和另册来源，保留原登记的 170 处待核状态。
 
 > [R764 交接说明](../R764/README.md)。运行 `python -B handoff/R764/build.py` 和 `python -B tests/check_r764_sessions.py target/release/jenny-knowledge.exe`。按[教材对照表](../R764/review.csv)核对 5 组科学练习，在[课标配题索引](../R764/grades.csv)中区分登记年级和用书年级。保留[待核清单](../R764/remaining.csv)中的 170 处记录。
 

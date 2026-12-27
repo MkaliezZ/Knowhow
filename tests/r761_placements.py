@@ -17,28 +17,34 @@ PLACEMENTS = {
              'V183': (6, 24), 'V187': (5, 45)},
     'R764': {'V180': (5, 7), 'V204': (5, 98), 'V157': (3, 13), 'V158': (5, 158),
              'V167': (4, 48)},
+    'R766': {'V008': (3, 30), 'V093': (3, 46), 'V096': (4, 8), 'V134': (5, 4)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
     'R764': {'V180': 1, 'V204': 4, 'V157': 9, 'V158': 7, 'V167': 4},
+    'R766': {'V008': 6, 'V093': 10, 'V096': 10, 'V134': 11},
 }
 R764_BOOKS = {
     'V157': ('华东师范大学出版社《科学》（2022年版课程标准修订教材）', '科学九年级上册'),
     'V158': ('浙江教育出版社《科学》（2022年版课程标准修订教材）', '科学七年级上册'),
     'V167': ('澳大利亚塔斯马尼亚州自然资源与环境厅（科学补充阅读）', 'WASTE A Teaching Manual · Grade 4 – Plastic'),
 }
+R766_BOOKS = {
+    'V134': ('PLOS Biology（科学史与文献阅读）', '2017 年第 15 卷第 4 期 · e2001438'),
+}
 
 
 @cache
 def additions(release='R761'):
-    prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763'}[release]
+    prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763', 'R766': 'R764'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
-    if release == 'R764':
+    if release in ('R764', 'R766'):
+        books, kind = (R764_BOOKS, 'standard') if release == 'R764' else (R766_BOOKS, 'web')
         other = json.loads((HANDOFF / release / 'alternates.json').read_bytes())
-        if ({p['id'] for p in pages} != {'V180', 'V204'}
-                or {p['id'] for p in other} != R764_BOOKS.keys()):
-            raise ValueError('Unexpected R764 original or supplementary practice')
+        if ({p['id'] for p in pages} != PLACEMENTS[release].keys() - books.keys()
+                or {p['id'] for p in other} != books.keys()):
+            raise ValueError(f'Unexpected {release} original or supplementary practice')
         pages.extend(other)
     out = {}
     for row in pages:
@@ -50,10 +56,10 @@ def additions(release='R761'):
         if release in GRADES and (row['grade'], row['end_grade']) != (GRADES[release][code],) * 2:
             raise ValueError(f'{code}: unexpected {release} textbook grade')
         book = gap['edition'], gap['volume']
-        if release == 'R764' and code in R764_BOOKS:
-            if gap['kind'] != 'standard' or book == R764_BOOKS[code]:
-                raise ValueError(f'{code}: supplementary book must preserve the standard-only gap')
-            book = R764_BOOKS[code]
+        if release in ('R764', 'R766') and code in books:
+            if gap['kind'] != kind or book == books[code]:
+                raise ValueError(f'{code}: supplementary book must preserve the {kind} gap')
+            book = books[code]
         pair = [f"{gap['topic']}.{release.lower()}-p{printed}-{mode}" for mode in ('basic', 'transfer')]
         if (code in out or row['index'] != index or row['printed'] != printed
                 or (row['name'], row['volume']) != book
@@ -73,7 +79,8 @@ def _without(release, code, topic, books):
     row = additions(release)[code]
     index = row['index']
     expected = {k: row[k] for k in ('name', 'volume', 'unit', 'chapter', 'location', 'reference', 'reader')}
-    band = '小学' if row['grade'] <= 6 else '初中' if row['grade'] <= 9 else '高中'
+    # V008 is the first year of lower secondary under the Shanghai 5+4 system.
+    band = '小学' if row['grade'] <= 6 and code != 'V008' else '初中' if row['grade'] <= 9 else '高中'
     expected.update(band=band, diagnostic_questions=row['questions'])
     if row['subject'] == '艺术':
         if (row['grade'], row['end_grade']) != (11, 12):
@@ -89,8 +96,14 @@ def _without(release, code, topic, books):
     return books[:index] + books[index + 1:]
 
 
+def before_r766(code, topic):
+    # An alternative source for the same topic sees exactly the same appended book.
+    primary = {'V101': 'V093', 'V078': 'V096', 'V143': 'V134'}.get(code, code)
+    return _without('R766', primary, topic, topic['editions'])
+
+
 def before_r764(code, topic):
-    return _without('R764', code, topic, topic['editions'])
+    return _without('R764', code, topic, before_r766(code, topic))
 
 
 def before_r763(code, topic):

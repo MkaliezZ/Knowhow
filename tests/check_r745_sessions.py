@@ -38,7 +38,10 @@ R763 = {'V009': ('体育与健康', 56, 10), 'V095': ('思想政治', 28, 10),
         'V182': ('科学', 11, 3), 'V183': ('科学', 24, 3), 'V187': ('科学', 45, 2)}
 R764 = {'V180': ('科学', 7, 1), 'V204': ('科学', 98, 4)}
 R764_ALTERNATES = {'V157': ('科学', 13, 9), 'V158': ('科学', 158, 7), 'V167': ('科学', 48, 4)}
-CURRENT_GAPS = 170
+R766 = {'V008': ('体育与健康', 30, 6), 'V093': ('思想政治', 46, 10),
+        'V096': ('思想政治', 8, 10)}
+R766_ALTERNATES = {'V134': ('生物', 4, 11)}
+CURRENT_GAPS = 167
 
 
 def partition():
@@ -111,7 +114,7 @@ def partition_books(release, old):
             ] for row in pages)):
         raise ValueError('R763 must close five single-grade placements with new original-book pairs')
     if release == 'R764' and (
-            len(old) != 172 or len(prior) != 172 or len(remaining) != CURRENT_GAPS
+            len(old) != 172 or len(prior) != 172 or len(remaining) != 170
             or {r['id']: (r['subject'], r['printed'], r['grade']) for r in pages} != R764
             or {r['id']: (r['subject'], r['printed'], r['grade']) for r in alternates} != R764_ALTERNATES
             or any(prior[code]['kind'] != 'partial' for code in resolved)
@@ -120,6 +123,17 @@ def partition_books(release, old):
                 f"{row['topic']}.r764-p{row['printed']}-{mode}" for mode in ('basic', 'transfer')
             ] for row in pages + alternates)):
         raise ValueError('R764 must close two original placements and retain three science-standard entries')
+    if release == 'R766' and (
+            len(old) != 170 or len(prior) != 170 or len(remaining) != CURRENT_GAPS
+            or {r['id']: (r['subject'], r['printed'], r['grade']) for r in pages} != R766
+            or {r['id']: (r['subject'], r['printed'], r['grade']) for r in alternates} != R766_ALTERNATES
+            or any(prior[code]['kind'] != 'partial' for code in resolved)
+            or any(prior[code]['kind'] != 'web' for code in ('V134', 'V143'))
+            or prior['V134']['topic'] != prior['V143']['topic']
+            or any(row['grade'] != row['end_grade'] or row['new'] is not True or row['questions'] != [
+                f"{row['topic']}.r766-p{row['printed']}-{mode}" for mode in ('basic', 'transfer')
+            ] for row in pages + alternates)):
+        raise ValueError('R766 must close only three original placements and retain both biology web entries')
     for row in pages + alternates:
         code = row['id']
         before = prior[code]
@@ -157,10 +171,13 @@ def check_coverage(executable, extra_books=()):
     _, closed, _, r761 = partition_books('R761', r754)
     _, diagrams, _, r762 = partition_books('R762', r761)
     _, r763_pages, _, r763 = partition_books('R763', r762)
-    _, latest, supplements, remaining = partition_books('R764', r763)
+    _, r764_pages, supplements, r764 = partition_books('R764', r763)
+    # R765 selected a different volume and did not close any original placement.
+    _, latest, readings, remaining = partition_books('R766', r764)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
-    count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams, r763_pages, latest)))
+    count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams,
+                                r763_pages, r764_pages, latest)))
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -177,7 +194,7 @@ def check_coverage(executable, extra_books=()):
         raise ValueError('Expected the nine resolved R745 placements')
     for row in (pages + additions + original + alternate + new_pages + new_alternates
                 + resolved + alternates + later + other + closed + diagrams + r763_pages
-                + latest + supplements + list(extra_books)):
+                + r764_pages + supplements + latest + readings + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']

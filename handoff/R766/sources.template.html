@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>理科原件与另册选练 · Knowhow</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6ef;color:#173934;font:16px/1.65 system-ui,sans-serif}
+main{width:min(980px,94%);margin:24px auto}
+a,summary{color:#075c63;text-underline-offset:3px}
+h1{font-size:clamp(1.5rem,4vw,2.2rem);margin-bottom:10px}h2{font-size:1.14rem}h2,p{margin:6px 0}
+form,article,aside{padding:18px;background:white;border:1px solid #d4e1d9;border-radius:12px;margin:14px 0;overflow-wrap:anywhere}
+aside{background:#e4f0ed}form{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+label{display:grid;gap:4px;flex:1;min-width:128px}label:first-child{flex:3;min-width:min(100%,240px)}
+button,input,select{font:inherit;background:#fff;min-width:0;color:inherit;padding:8px;border:1px solid #819e97;border-radius:7px;min-height:44px}
+button{background:#18564f;color:#fff}button,summary{cursor:pointer}output,small,summary{font-weight:650}small{color:#2d7060}
+code{display:block;font-size:.9rem;padding:5px 0}
+article{scroll-margin:12px}article:target{outline:2px solid #116658}article[hidden]{display:none}
+:focus-visible{outline:3px solid #bd5507;outline-offset:3px}
+@media(max-width:620px){label:first-child{flex-basis:100%}form,article,aside{padding:13px}main{margin:12px auto}}
+@media print{nav,form,aside{display:none}article{break-inside:avoid}body{background:white}main{width:100%;margin:0}}
+</style>
+<main>
+<nav><a href="index.html">← 返回教师页</a>　<a href="sources.csv" download>下载对照表</a></nav>
+<h1>理科原件与另册选练</h1>
+<p>五科 92 处原登记都有另册参考，共 88 组练习。原登记仍待核，印刷页或报纸版次只适用于所列另册。可离线查询题号，打开原件网站需联网。</p>
+<aside>
+<b>本轮补入 · 生物</b>
+<p><a href="#V134">V134</a> 和 <a href="#V143">V143</a> 指向两份不同的网页资料，共用一组高二阅读题。另册取自《PLOS Biology》论文第 4 页图 1，图中统计的是文章篇数。</p>
+</aside>
+<form id="filters">
+<label>登记号、书名或关键词<input type="search" id="query" placeholder="例如 V134 或潮位"></label>
+<label>学科<select id="subject"><option value="">全部</option><option>科学</option><option>地理</option><option>信息科技</option><option>生物</option><option>化学</option></select></label>
+<label>选练范围<select id="pair"><option value="">全部</option><option value="new">本轮补入</option><option value="shared">共用题组</option><option value="previous">沿用往期</option></select></label>
+<button type="reset">清除条件</button>
+</form>
+<output id="count" role="status">共 92 处，88 组练习</output>
+<!--CARDS-->
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const cards = [...document.querySelectorAll('article')];
+const texts = cards.map(card => card.textContent.toLowerCase());
+function filter() {
+  const query = el('query').value.trim().toLowerCase();
+  const subject = el('subject').value, scope = el('pair').value;
+  const pairs = new Set();
+  let n = 0;
+  cards.forEach((card,i)=>{
+    const data = card.dataset;
+    const match = /^v\d{3}$/.test(query) ? card.id.toLowerCase()===query : texts[i].includes(query);
+    card.hidden = !match || (subject!=='' && subject!==data.subject)
+      || (scope==='new' && data.release!=='R766')
+      || (scope==='previous' && data.release==='R766')
+      || (scope==='shared' && data.shared!=='1');
+    if (!card.hidden) { n++; pairs.add(data.pair); }
+  });
+  el('count').textContent = n ? '共 '+n+' 处，'+pairs.size+' 组练习' : '未找到记录，请更换关键词或清除条件。';
+}
+el('filters').addEventListener('submit',event=>event.preventDefault());
+el('filters').addEventListener('change',filter);
+el('filters').addEventListener('input',filter);
+el('filters').addEventListener('reset',event=>{
+  event.preventDefault();
+  for (const id of ['query','subject','pair']) el(id).value='';
+  for (const card of cards) card.querySelector('details').open=false;
+  filter();
+});
+for (const anchor of document.querySelectorAll('a[href^="#"]')) {
+  anchor.addEventListener('click',()=>el('filters').reset());
+}
+filter();
+</script>
+</html>

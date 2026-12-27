@@ -13178,6 +13178,21 @@
             "pe.changquan-level-3-officiating.sh-w-p73-basic",
             "pe.changquan-level-3-officiating.sh-w-p73-transfer"
           ]
+        },
+        {
+          "name": "沪教版体育与健康（五四学制）",
+          "volume": "六年级全一册",
+          "grade": 6,
+          "band": "初中",
+          "unit": "第4课 武术与传统文化",
+          "chapter": "第4课 武术与传统文化 · 印刷第30页 · 分开记录服饰、姿态和节奏",
+          "location": "学生用书印刷第30页（平台第35图）。学习园地用表格比较南拳和太极拳，分别观察形态、韵律、神韵、技击和服饰。借用分栏观察的方法。长拳展示的服装、场地和动作约定由班级另设。原表用于审美比较，未规定长拳比赛评分。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f862b68f-fbfc-90d1-e6f7-ab93f48513b0.t/zh-CN/1754905628320/transcode/image/35.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=212619df-7ccd-b54c-aa59-86800fb26e71&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "pe.changquan-level-3-officiating.r766-p30-basic",
+            "pe.changquan-level-3-officiating.r766-p30-transfer"
+          ]
         }
       ]
     },
@@ -51761,6 +51776,38 @@
       "textbook_only": true,
       "hint": "分别合计每段接稳两传的次数，再看接应机会怎样变化。",
       "feedback": "接稳两传从6次降到4次，及时接应从6次降到3次。后段有接应的3次都接稳了两传。接应是值得继续验证的线索，仅看次数不能断定原因。"
+    },
+    {
+      "topic": "pe.changquan-level-3-officiating",
+      "type": "choice",
+      "textbook_only": true,
+      "id": "pe.changquan-level-3-officiating.r766-p30-basic",
+      "transfer": false,
+      "prompt": "武术观察表把服饰和身体姿态分开记录。班级长拳展示约定穿白色上衣，收势时双脚并拢。小宁穿白色上衣，收势时两脚仍分开。记录员应怎样填？",
+      "options": [
+        "上衣符合要求，收势也算完成",
+        "上衣符合要求，收势没有完成",
+        "收势没有完成，上衣也记为不符合要求"
+      ],
+      "correct": 1,
+      "hint": "把衣服的颜色和收势时两脚的位置分别对照约定。",
+      "feedback": "白色上衣符合服装约定，两脚分开却没有达到并拢的要求。服饰和身体姿态要分别记录。"
+    },
+    {
+      "topic": "pe.changquan-level-3-officiating",
+      "type": "choice",
+      "textbook_only": true,
+      "id": "pe.changquan-level-3-officiating.r766-p30-transfer",
+      "transfer": true,
+      "prompt": "班级长拳记录表分看服装、场地和动作节奏。本次约定穿白色上衣，两脚全程在线内，前两步快、后两步慢。起势照片只拍到白色上衣。要判定另外两项，应补看哪份材料？",
+      "options": [
+        "四步结束时能看清两脚和边线的一张照片",
+        "从头到尾只拍到上半身的原速录像",
+        "从起步到收步都能看清两脚和边线的原速录像"
+      ],
+      "correct": 2,
+      "hint": "想一想，判断是否全程在线内、前后两段谁快，各要看到什么？",
+      "feedback": "服装可从起势照片核对。场地一栏需要看每一步和边线的位置，节奏一栏要比较前后两段的快慢。全程拍到脚和边线的原速录像能兼顾两项。"
     }
   ]
 }

@@ -4376,6 +4376,21 @@
             "politics.compare-simulated-risk-liquidity-and-time.reader-econ-437-basic",
             "politics.compare-simulated-risk-liquidity-and-time.reader-econ-437-transfer"
           ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "必修2 经济与社会",
+          "grade": 10,
+          "unit": "第二单元 经济发展与社会进步",
+          "reference": "https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=51",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "第四课 我国的个人收入分配 · 印刷第46页 · 把财产性收入放在相同期限内比较",
+          "location": "印刷第46页（PDF第51页）。上方小吕家的例子列有工资、股票分红、银行存款和国债收益。正文以存款利息为例说明财产性收入。课堂账单的点数、期限、退出条件和损失情景均为虚构。教材没有列出收益率或变现规则，不能据此给现实产品排序。",
+          "band": "高中",
+          "diagnostic_questions": [
+            "politics.compare-simulated-risk-liquidity-and-time.r766-p46-basic",
+            "politics.compare-simulated-risk-liquidity-and-time.r766-p46-transfer"
+          ]
         }
       ]
     },
@@ -4438,6 +4453,21 @@
           "diagnostic_questions": [
             "politics.separate-cashflow-and-accounting-result.r756-p20-basic",
             "politics.separate-cashflow-and-accounting-result.r756-p20-transfer"
+          ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "必修2 经济与社会",
+          "grade": 10,
+          "unit": "第一单元 生产资料所有制与经济体制",
+          "reference": "https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=13",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc",
+          "chapter": "第一课 坚持“两个毫不动摇” · 印刷第8页 · 把利润总额和实际收付款分栏核对",
+          "location": "印刷第8页（PDF第13页）。上方“探究与分享”分别列出“十四五”期间中央企业增加值51.3万亿元和利润总额12.7万亿元。该段没有同一时期的现金收付记录。不能把原页的利润总额直接当作现金净增加额。迁移题另设虚拟点数账单和确认条件，无须从增加值推算收入或成本。",
+          "band": "高中",
+          "diagnostic_questions": [
+            "politics.separate-cashflow-and-accounting-result.r766-p8-basic",
+            "politics.separate-cashflow-and-accounting-result.r766-p8-transfer"
           ]
         }
       ]
@@ -17710,6 +17740,70 @@
       "correct": 2,
       "hint": "金额相同，比较各张凭据对应的行为和付款对象。",
       "feedback": "丙记录了对已有欠款的清偿。甲只标明商品价格，乙记录当场交钱取货，分别体现价值尺度和流通手段职能。"
+    },
+    {
+      "id": "politics.compare-simulated-risk-liquidity-and-time.r766-p46-basic",
+      "topic": "politics.compare-simulated-risk-liquidity-and-time",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "家庭收入中有工资、存款利息和国债收益。课堂把三项记成虚拟点数。小组要比较相同投入下两种财产在前三个月带来的收益，应选哪两条记录？",
+      "options": [
+        "前三个月的工资和前三个月的存款利息。",
+        "前三个月的存款利息和前六个月的国债收益。",
+        "前三个月的存款利息和前三个月的国债收益。"
+      ],
+      "correct": 2,
+      "hint": "先排除靠劳动取得的报酬，再核对两条记录的起止时间。",
+      "feedback": "工资是劳动性收入。存款利息和国债收益可以列入财产性收入，两项还要对应同一段时间。六个月的合计数不能直接当作前三个月的收益。"
+    },
+    {
+      "id": "politics.compare-simulated-risk-liquidity-and-time.r766-p46-transfer",
+      "topic": "politics.compare-simulated-risk-liquidity-and-time",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂模拟中，甲、乙各投入100点。甲在第六个月末才可取回108点。乙可在第三个月末退出，当时可能取回96点或105点。只比较第三个月末的退出条件，哪项判断成立？",
+      "options": [
+        "甲到期可多得8点，所以第三个月末一定能取回108点。",
+        "乙到时可以退出，但可能比投入少收回4点。",
+        "乙到时可以退出，所以至少能取回100点。"
+      ],
+      "correct": 1,
+      "hint": "分开看能否在指定时间退出，以及退出时能收回多少点。",
+      "feedback": "第三个月末甲还不能取回，乙可以退出。若只收回96点，就比投入的100点少4点。能退出并不保证足额收回。"
+    },
+    {
+      "id": "politics.separate-cashflow-and-accounting-result.r766-p8-basic",
+      "topic": "politics.separate-cashflow-and-accounting-result",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一张统计卡分列“十四五”期间中央企业的增加值和利润总额。同学想再填一栏“同期实际收到的现金减去实际付出的现金”。应当怎样填？",
+      "options": [
+        "直接抄录利润总额。",
+        "把增加值减去利润总额，填入差额。",
+        "另查同期同一范围的现金收付记录，按实收减实付填写。"
+      ],
+      "correct": 2,
+      "hint": "要填的这一栏按什么时间记账？统计卡中是否列出了实际收款和付款？",
+      "feedback": "利润总额反映经营成果，不能说明各笔款项何时收付。增加值也不是现金收入。填这一栏要核对同一批企业在这一时期实际收付的现金。"
+    },
+    {
+      "id": "politics.separate-cashflow-and-accounting-result.r766-p8-transfer",
+      "topic": "politics.separate-cashflow-and-accounting-result",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂账单用虚拟点数记账。小店五月交货，五月确认收入80点。顾客四月已预付30点，五月付清余下50点。小店五月确认并支付成本60点，没有其他业务或收付。五月的收入减成本、实收减实付依次是多少？",
+      "options": [
+        "20点、−10点。",
+        "20点、20点。",
+        "−10点、−10点。"
+      ],
+      "correct": 0,
+      "hint": "四月收到的30点是否还要算入五月实际收到的款项？",
+      "feedback": "五月确认的收入减成本为80−60＝20点。预付的30点在四月已经收到，五月只收到50点。五月实收减实付为50−60＝−10点，即实际付出比收到多10点。"
     }
   ]
 }

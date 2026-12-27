@@ -29921,6 +29921,21 @@
             "biology.biotech-medium-purpose-versus-evidence-of-identity.supplement-386-31-basic",
             "biology.biotech-medium-purpose-versus-evidence-of-identity.supplement-386-31-transfer"
           ]
+        },
+        {
+          "name": "PLOS Biology（科学史与文献阅读）",
+          "volume": "2017 年第 15 卷第 4 期 · e2001438",
+          "grade": 11,
+          "band": "高中",
+          "unit": "科学思维 · 资料判读",
+          "chapter": "图1 · 印刷第4页 · 文献篇数和来源记录",
+          "location": "印刷第4页（PDF第4页，页脚4 / 13）。图1按年份统计检索到的期刊文章篇数，颜色区分五类名称和来源标注的组合。图例把沿用的名称与核正的来源并列。两题只辨别记载、观察和推断。两张档案卡与展签均为课堂设例。文章数量不能当作样本数量或独立核查次数。",
+          "reference": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.2001438&type=printable#page=4",
+          "reader": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2001438",
+          "diagnostic_questions": [
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r766-p4-basic",
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r766-p4-transfer"
+          ]
         }
       ]
     },
@@ -221223,6 +221238,38 @@
       "correct": 2,
       "hint": "先看本来应当与A区别开的那一栏。",
       "feedback": "图中A和B的结合位置有别，表中两种参照的记录却相同。单凭这个章，既无法认定待判卡是A型，也不能判它是B型。"
+    },
+    {
+      "id": "biology.biotech-medium-purpose-versus-evidence-of-identity.r766-p4-basic",
+      "topic": "biology.biotech-medium-purpose-versus-evidence-of-identity",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一张文献统计图的横轴是发表年份，纵轴是检索到的期刊文章篇数。黄色表示把某个沿用的细胞名称与已经纠正的来源说法写在一起的文章。2014年的黄色部分比2015年高，能直接说明什么？",
+      "options": [
+        "2014年核实该细胞来源的独立检查更多。",
+        "按相同条件检索，2014年符合这一描述的文章更多。",
+        "2014年能正常生长的样本数量更多。"
+      ],
+      "correct": 1,
+      "hint": "纵轴的单位是篇。图上每一份计数代表什么？",
+      "feedback": "黄色部分记录文章的篇数。几篇文章可能沿用同一份记录，仅凭篇数无法判断检查次数或样本数量。"
+    },
+    {
+      "id": "biology.biotech-medium-purpose-versus-evidence-of-identity.r766-p4-transfer",
+      "topic": "biology.biotech-medium-purpose-versus-evidence-of-identity",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "校史展要为一份教学模型写展签。卡片甲写着“在给定环境中观察到生长”，并沿用了旧名称。卡片乙列出了同一编号的来源更正记录。三篇旧报道都引用了甲。怎样写展签最符合材料？",
+      "options": [
+        "三篇报道沿用旧名称，可以把它们算成三次独立的来源核实。",
+        "甲记录了生长，说明旧名称所指的来源也得到证实。",
+        "观察栏保留甲的生长记录，来源栏注明乙的更正，旧名称列在沿用记录中。"
+      ],
+      "correct": 2,
+      "hint": "哪一栏记录现象，哪一栏直接谈到来源？",
+      "feedback": "甲记录生长现象，乙提供来源更正。三篇报道引用同一张卡片，不能当成三份独立的来源证据。"
     }
   ]
 }

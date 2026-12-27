@@ -1,5 +1,11 @@
 # 初高中生物学
 
+## R766 · 文章篇数与原始记录
+
+高二 [V134 与 V143](../../handoff/R766/sources.csv) 共用一组[读图题](../../handoff/R766/alternates.json)。[《PLOS Biology》2017 年第 15 卷第 4 期 e2001438，印刷第 4 页图 1](https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.2001438&type=printable#page=4) 按发表年份和图例分类统计文章。先看纵轴的单位，再比较同一颜色的柱段。三篇报道可以引用同一张卡片，篇数不能直接说明有几份独立记录。展签和卡片由迁移题另设。两题对应高中课标[第 75 页附录 1 科学思维水平 1](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=78)，区分观察和推断。
+
+[Cellosaurus 条目](https://www.cellosaurus.org/CVCL_1906)和[美国国家癌症研究所词条](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cell-culture)仍按无固定页码的网页登记。第 4 页只属于期刊。生物学现有 189 个版本与册次组合，按知识点和册次去重，2,666 处中已有 2,653 处配题。[待核的 13 处](../../handoff/R766/remaining.json)分布在 12 个来源。
+
 ## R761 · 读图判断证据能支持什么
 
 高二 [V133](../../handoff/R761/review.csv) 选用浙科版选择性必修 1《稳态与调节》第四章第三节[印刷第 82 页图 4-10](https://jks-ai.bdfz.net/pdf/2c09fb4f-c4cf-4e3c-b3d5-a7f101c8b7f2#page=90)（PDF 第 90 页）。先看图中三种形状对应的不同位置，再看题目另给的纸面配对卡。卡片标记和参照条件由题目约定，原图没有这些标记。两道题只考查图示与结论是否相符，对照高中课标[第 75 页附录 1 科学思维水平 2](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=78)。
