@@ -1,5 +1,7 @@
 # 复制给 Windows Codex
 
+> 主分支先读 [R775 交接说明](../R775/README.md)。执行 `python -B handoff/R775/build.py` 和 `python -B tests/check_r775_sessions.py target/release/jenny-knowledge.exe`。核对 4 课 5 组 10 题、双表实验和 31 组科学自测。3.9 同课含两组，V016 和 V036 仍在 146 处待核清单内。
+
 > 主分支先读 [R774 交接说明](../R774/README.md)。执行 `python -B handoff/R774/build.py` 和 `python -B tests/check_r774_sessions.py target/release/jenny-knowledge.exe`。核对 5 组 10 题、储能实验、V077 文件页和 150 处待核记录。
 
 > [R773 交接说明](../R773/README.md)。执行 `python -B handoff/R773/build.py` 和 `python -B tests/check_r773_sessions.py target/release/jenny-knowledge.exe`。核对 3 组 6 题、V055 调查区叠图和 151 处待核记录。

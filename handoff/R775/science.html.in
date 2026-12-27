@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>科学课标自测 · $role · Knowhow R775</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#183536;--accent:#075c55;--ochre:#8e401f;--line:#cbded9}
+body{margin:0;color:var(--ink);background:#f4f6f1;font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main{max-width:910px;margin:auto;padding:clamp(10px,3vw,32px)}
+.intro{padding:16px 3px;border-top:5px solid var(--accent)}
+nav,.filters,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}
+nav{margin-bottom:20px}
+a{color:var(--accent);text-underline-offset:3px}
+a:first-child,header,.intro small{font-weight:700}
+nav a:first-child{margin-right:auto}
+small,header,b{color:var(--ochre)}
+small,header{font-size:14px;letter-spacing:.055em}
+h1,h2{line-height:1.3;margin:.36em 0}
+h1{font-size:clamp(26px,5vw,38px)}
+h2{font-size:clamp(21px,4vw,26px)}
+p{margin:.35em 0}
+.toolbar{border-radius:12px;background:#154945;padding:16px;color:#fff}
+.filters{gap:10px}
+.filters label{font-size:14px;display:grid;gap:4px;flex:1 1 108px;min-width:0}
+.filters .search{flex-grow:2;flex-basis:170px}
+select,input,button{font:inherit;font-size:16px;accent-color:var(--accent);min-width:0}
+select,input[type=search],button{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:7px 9px}
+select,input[type=search]{width:100%}
+button,summary,select,fieldset label{cursor:pointer}
+button:hover{background:#dcefea}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #f0aa36;outline-offset:2px}
+#print{background:#ffdb88;border-color:#ffdb88}
+.actions{margin-top:14px;gap:9px}
+output{font-weight:650}
+#count{margin-right:auto}
+#result:not(:empty){width:100%;font-size:15px}
+#empty{text-align:center;padding:30px 10px}
+article{background:#fff;margin:20px 0;border:1px solid var(--line);border-radius:12px;padding:clamp(14px,3vw,30px)}
+article[data-kind=linked]{border-top:4px solid #ac602d}
+aside{font-size:14px;background:#f0f6f4;border-left:3px solid #65968c;padding:9px 14px;margin-top:12px}
+aside p:last-child{color:#274846;font-weight:600}
+fieldset{border:0;border-top:1px solid var(--line);min-width:0;padding:8px 0 0;margin:18px 0 0}
+legend{width:100%;float:left;font-weight:600;line-height:1.7;padding:4px 0 9px}
+legend+*{clear:both}
+fieldset label{display:flex;align-items:flex-start;gap:10px;border-radius:6px;padding:8px}
+fieldset label:hover,fieldset label:has(:checked){background:#e9f4ef}
+input[type=radio]{width:18px;height:18px;margin:4px 1px 0;flex:none}
+details{margin-top:7px;color:var(--accent)}
+details div{margin-top:.35em;padding:.45em .75em;background:#f2f6f3}
+figure{width:min(100%,410px);margin:8px auto}
+svg{display:block;width:100%;height:auto;font:13px system-ui,sans-serif}
+figcaption{text-align:center;color:#4a6662;font-size:14px}
+footer{display:none}
+@media(max-width:510px){
+ .toolbar{padding:12px}
+ .filters label{flex:1 1 42%}
+ .filters .search{flex:1 1 46%}
+ #count{width:100%}
+ button{padding:7px}
+ article{margin:14px 0}
+ fieldset label{padding:8px 3px}
+}
+@page{size:A4;margin:13mm 15mm}
+@media print{
+ body{background:white;color:#111;font-size:11pt;line-height:1.48}
+ main{padding:0;max-width:none}
+ .intro,.toolbar,#empty,summary{display:none}
+ article,article[data-kind=linked]{padding:0;border:0;margin:0;break-after:page;break-inside:avoid}
+ h2{font-size:16pt}header{font-size:10pt}
+ aside{font-size:9pt;padding:3px 8px;border-color:#777;margin:7px 0}
+ a{color:inherit;text-decoration:none}
+ fieldset{padding-top:6px;margin-top:10px}
+ legend{line-height:1.5;padding-bottom:5px}
+ fieldset label{padding:4px 0}
+ input[type=radio]{width:13px;height:13px;margin-top:3px}
+ details div{margin-top:0;padding:4px}
+ footer{display:block;border-top:1px dashed #999;padding:4mm 0 0;margin:10mm 0 0}
+ footer p{margin-top:5mm}
+ footer div{border-bottom:1px solid #aaa;height:10mm}
+ figure{width:38%;margin:4px auto}figcaption{font-size:9pt}
+}
+</style>
+<main>
+<section class="intro">
+<nav><a href="index.html">← 返回$role</a>$nav</nav>
+<small>KNOWHOW　/　R775　·　科学　·　$role</small>
+<h1>科学课标自测</h1><p>$intro</p>
+</section>
+<section class="toolbar" aria-label="筛选科学自测">
+<div class="filters">
+<label>选题年级<select id="grade"><option value="">全部年级</option>$grades</select></label>
+<label>原登记年级<select id="original"><option value="">全部年级</option>$originals</select></label>
+<label>练习类型<select id="kind"><option value="">全部类型</option><option value="same">同点自测</option><option value="linked">关联练习</option></select></label>
+<label class="search">搜索<input id="query" type="search" placeholder="组号或主题"></label>
+</div>
+<div class="actions">
+<output id="count" aria-live="polite"></output>
+<button id="reset">重置筛选</button><button id="print">打印所选</button>$actions
+</div>
+</section>
+<p id="empty" hidden>没有匹配的题组。可重置筛选后再选一个年级。</p>
+$cards
+</main>
+<script>
+const get=id=>document.getElementById(id);
+const rows=Array.from(document.querySelectorAll('article'));
+const filters=['grade','original','kind'];
+$checking
+function filter(){
+  const needle=get('query').value.trim().toLowerCase();
+  let count=0;
+  for(const row of rows){
+    row.hidden=filters.some(k=>get(k).value && get(k).value!==row.dataset[k]) ||
+      !(row.id+' '+row.querySelector('h2').textContent).toLowerCase().includes(needle);
+    if(!row.hidden)count++;
+  }
+  get('empty').hidden=count!==0;
+  get('print').disabled=!count;
+  get('count').textContent=count+' 组 · '+2*count+' 题';
+  $refresh
+}
+filters.forEach(k=>get(k).addEventListener('change',filter));
+get('query').oninput=filter;
+get('reset').onclick=()=>{
+  for(const id of [...filters,'query'])get(id).value='';
+  filter();
+};
+get('print').onclick=()=>window.print();
+function openGroup(){
+  const group=rows.find(row=>'#'+row.id===location.hash);
+  for(const select of document.querySelectorAll('select'))select.value='';
+  get('query').value=group?group.id:'';
+  filter();
+}
+window.addEventListener('hashchange',openGroup);
+openGroup();
+</script>
+</html>

@@ -14,6 +14,7 @@ from check_r740_sessions import start
 from check_r745_sessions import CURRENT_GAPS, ROOT, check_coverage, page_records, read
 from check_r770_sessions import before_r770
 from page_reference import has_page
+from r761_placements import before_r775
 
 
 BATCH = ROOT / 'handoff/R759'
@@ -89,7 +90,8 @@ def check_mobile(api, mobile, pending):
                 or current[code]['questions'] != pair):
             raise ValueError(f'{code}: unexpected change to the R759 Mobile CSP archive or R767 pair')
         topic = api('topics/' + key)['topic']
-        book, = [e for e in topic['editions'] if (e['name'], e['volume']) == (gap['edition'], gap['volume'])]
+        book, = [e for e in before_r775(code, topic)
+                 if (e['name'], e['volume']) == (gap['edition'], gap['volume'])]
         if (gap['topic'] != key or (topic['id'], topic['subject'], topic['grade']) != (key, '信息科技', 12)
                 or book['grade'] != 12 or row['grade'] != 12 or has_page(book)
                 or book['reference'] != gap['reference'] or book['reference'] != original['url']

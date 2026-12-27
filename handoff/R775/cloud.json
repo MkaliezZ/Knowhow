@@ -1,0 +1,245 @@
+{
+  "id": "V036",
+  "topic": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+  "grade": 12,
+  "section": "高中选修9 · 地理野外实习 · 9.8",
+  "counts_as_original_page": false,
+  "printed": null,
+  "pdf": null,
+  "current": {
+    "url": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+    "file": "web",
+    "sha256": "f75372da78b6e05eefe8c1c0bc24d5e8db687b78d9818bd983559a358ea86a2b",
+    "size": 41252,
+    "edition": "WMO International Cloud Atlas, 2017 Edition",
+    "locator": "英文网页 §2.3.9.8。第 388–396 行讲稳定层与垂直发展，第 398–402 行为日变化。沿岸海风、陆风见第 402 行。",
+    "printed": null,
+    "pdf": null
+  },
+  "translation": {
+    "url": "https://cloudatlas.wmo.int/zh-hans/explanatory-remarks-and-special-clouds-cumulus.html",
+    "file": "zh",
+    "sha256": "86c418df898699028eecad01612096e7254ad762a9eea2266cde3e8df34ca51a",
+    "size": 39414,
+    "locator": "同一节简体中文网页第 404–411 行在陆地和开阔海面的两项之后转入照明条件，未单列英文版第三项的沿岸情形。"
+  },
+  "book": {
+    "url": "https://cloudatlas.wmo.int/docs/ICA_1956-Vol_I_low_res.pdf",
+    "file": "1956.pdf",
+    "sha256": "34500c77867d7b79ea600ce945a5c5125f66552102a600acbee3717d8e05f122",
+    "size": 13906766,
+    "edition": "International Cloud Atlas · Volume I（1956 年版）",
+    "pages": 177,
+    "title_pdf": 2,
+    "printed": 39,
+    "pdf": 58,
+    "locator": "第一部分第三章第 9 节积云，（5）解释从印刷第 38 页开始。第 39 页右上角有页码，正文前三段为陆地、开阔海面和近海岸，第四段为稳定层。",
+    "reference": "https://cloudatlas.wmo.int/docs/ICA_1956-Vol_I_low_res.pdf#page=58"
+  },
+  "revised": {
+    "url": "https://cloudatlas.wmo.int/docs/wmo_407_en-v1.pdf",
+    "file": "1975.pdf",
+    "sha256": "0c39c116fded16243403808152428dcff82ef55098d6b3c8759f884e68a351a7",
+    "size": 7078758,
+    "edition": "International Cloud Atlas · Volume I（1975 年修订版）",
+    "pages": 180,
+    "title_pdf": 1,
+    "printed": 48,
+    "pdf": 72,
+    "locator": "第二部分 II.3.9.8 从印刷第 47 页开始。第 48 页左上角有页码，前三段仍按陆地、开阔海面、近海岸排列。",
+    "reference": "https://cloudatlas.wmo.int/docs/wmo_407_en-v1.pdf#page=72"
+  },
+  "notice": {
+    "url": "https://wmo.int/media/press-release/international-cloud-atlas-translated-official-un-languages",
+    "file": "notice",
+    "sha256": "3eb4e29f524804f13f8bb45dc969d84bf6a5fa432e20a65498fecb8fd12f5a62",
+    "size": 138555,
+    "locator": "WMO 2020 年 4 月 9 日发布说明，第 867 行说明英文数字版自 2017 年起取代精装出版物。未据此断言其他形式的版本均不存在。"
+  },
+  "method": "逐段对读积云解释，从形成条件到光照外观，未对比配图及其后的特殊云例。两份 PDF 的定位数组依次记文件页、文字层首行、末行，行号按 pypdfium2 提取后从 1 起算。网页给出 HTML 源文件行号。去掉标签、解码 HTML 实体，三版均只保留英文字母并转小写，再按 UTF-8 核 SHA-256。",
+  "summary": "1956 年和 1975 年的八段英文字母序列逐段相同。此结果不代表标点、版式或整书一致。2017 年网页将垂直发展移到日变化之前。网页第 392 行兼谈高耸积云和热带条件，故对照中出现两次。",
+  "passages": [
+    {
+      "label": "积云形成",
+      "lines_1956": [
+        57,
+        36,
+        39
+      ],
+      "lines_1975": [
+        71,
+        36,
+        39
+      ],
+      "lines_2017": [
+        382,
+        384,
+        385,
+        386
+      ],
+      "print_letters": 274,
+      "print_sha256": "85cab23149ef32d16c6c839e20be49b05bca3d4dbd66ef3506a636628a5eebb7",
+      "web_letters": 194,
+      "web_sha256": "7a7848218f01cb372a1c8d29581bee612eb9664037789f6693f5486bd756fbf2",
+      "note": "两版旧书从对流讲起。网页将近地面受热、高处冷却或冷空气平流、气层抬升分列。"
+    },
+    {
+      "label": "陆地日变化",
+      "lines_1956": [
+        58,
+        2,
+        7
+      ],
+      "lines_1975": [
+        72,
+        3,
+        8
+      ],
+      "lines_2017": [
+        400
+      ],
+      "print_letters": 460,
+      "print_sha256": "7ed80b3a7834b1000f85874da9be84d82ad9579cbf6d2e3108429bdeeff67a2e",
+      "web_letters": 424,
+      "web_sha256": "c67531ced1f7436dc6bbd7323a05e31eba629b1190fbf20e88d4556cdadda1e3",
+      "note": "通常午后较显著，生成早晚还与湿度、温度随高度的变化有关。观测应记时段。"
+    },
+    {
+      "label": "开阔海面",
+      "lines_1956": [
+        58,
+        8,
+        9
+      ],
+      "lines_1975": [
+        72,
+        9,
+        10
+      ],
+      "lines_2017": [
+        401
+      ],
+      "print_letters": 164,
+      "print_sha256": "460853d2dc31358fa6f5259f8800fb87eb0b08bf3a7f356bad6d35aa4b79581f",
+      "web_letters": 133,
+      "web_sha256": "1ffc2ba2757cb45e5911fd437ebe1ad58dba3f0582792013593dbf8e8eb25f62",
+      "note": "日变化很小，若能观察到，峰值可能在深夜。不能把陆地午后峰值照搬到开阔海面。"
+    },
+    {
+      "label": "沿岸昼夜",
+      "lines_1956": [
+        58,
+        10,
+        11
+      ],
+      "lines_1975": [
+        72,
+        11,
+        12
+      ],
+      "lines_2017": [
+        402
+      ],
+      "print_letters": 117,
+      "print_sha256": "a2cc7bf2cf427ee8dabd3c522fa3af452a6fc71a3d3f83352d481c97347cd80d",
+      "web_letters": 120,
+      "web_sha256": "239609821051fc96e207def75003ad9f79f3f22e5b0a45f2692c9bb55c550300",
+      "note": "白天海风对应陆地上空，夜间陆风对应海面上空。两版旧书明示这是一种可能出现的情形。英文网页保留两组对应关系。"
+    },
+    {
+      "label": "稳定层",
+      "lines_1956": [
+        58,
+        12,
+        18
+      ],
+      "lines_1975": [
+        72,
+        13,
+        19
+      ],
+      "lines_2017": [
+        388,
+        389
+      ],
+      "print_letters": 500,
+      "print_sha256": "fe77eb6363315679f7faad6e781a72320c2be8379045425a7cfcec9462d71852",
+      "web_letters": 537,
+      "web_sha256": "396f227fd156d0ffd0dc84045556244e23432a7ef9d8b0986687c42bdb6f9c3f",
+      "note": "强稳定层可抑制垂直发展，较薄的稳定层可能被部分云顶穿过。网页还举强逆温为例，补充云顶铺展可能只持续片刻。"
+    },
+    {
+      "label": "垂直发展",
+      "lines_1956": [
+        58,
+        19,
+        27
+      ],
+      "lines_1975": [
+        72,
+        20,
+        28
+      ],
+      "lines_2017": [
+        392,
+        393,
+        394,
+        395,
+        396
+      ],
+      "print_letters": 823,
+      "print_sha256": "212a6749806527761bb8c0d86bed64137c611066ad5f9e1bb89f004b3fd27ad5",
+      "web_letters": 976,
+      "web_sha256": "854704a710f186c9071341bdd19a4b1d9da04b66229ed52369df9fecc2f31789",
+      "note": "旧书比较凝结高度和稳定层的位置。网页分列垂直发展程度，并举地形抬升说明强迫上升机制。"
+    },
+    {
+      "label": "热带条件",
+      "lines_1956": [
+        58,
+        28,
+        30
+      ],
+      "lines_1975": [
+        72,
+        29,
+        31
+      ],
+      "lines_2017": [
+        392
+      ],
+      "print_letters": 187,
+      "print_sha256": "25009f23ea1a21933e334a57a6ea340e6e5c5842562143a32b8a831a6dbe6736",
+      "web_letters": 217,
+      "web_sha256": "6490074266897ff72a94c8e1f7734d404f0dba1a9dc39786e98e74f774cc6311",
+      "note": "旧书概括热带积云的垂直发展通常更大。网页把这句移到垂直发展强的情况，明确限于未受信风逆温影响时。"
+    },
+    {
+      "label": "光照与外观",
+      "lines_1956": [
+        58,
+        31,
+        37
+      ],
+      "lines_1975": [
+        72,
+        32,
+        38
+      ],
+      "lines_2017": [
+        404,
+        406,
+        407,
+        408,
+        409,
+        411
+      ],
+      "print_letters": 554,
+      "print_sha256": "12bd3be3a4411f65b24eccedc08701c9a2b7bc5dd031f7aad43153a87d4a7ee6",
+      "web_letters": 653,
+      "web_sha256": "be9c32af3347740664cdfec04008b50abab69b7b4d3ff6a3508ea6b8cfad20f1",
+      "note": "两版旧书把不同照明方向下的明暗与云底颜色写在一段。网页按观察与照明方向分项。"
+    }
+  ],
+  "limit": "原登记仍为 2017 年英文网页。印刷第 39 页和第 48 页分属两本旧版卷一，不能借给现版。沿岸记录要同时说明时间、视野和海陆方位，单侧照片不能判定另一侧有无积云。"
+}

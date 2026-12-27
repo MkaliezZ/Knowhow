@@ -26,6 +26,7 @@ PLACEMENTS = {
     'R771': {'V104': (9, 243), 'V108': (10, 68)},
     'R773': {'V069': (4, 16), 'V078': (5, 45), 'V055': (12, None)},
     'R774': {'V077': (4, None), 'V076': (4, None), 'V033': (11, 11), 'V039': (5, 24), 'V045': (4, 48)},
+    'R775': {'V012': (2, 7), 'V013': (2, None), 'V014': (4, None), 'V015': (4, 6), 'V036': (5, 39)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -38,6 +39,7 @@ GRADES = {
     'R771': {code: 12 for code in PLACEMENTS['R771']},
     'R773': {'V069': 10, 'V078': 12, 'V055': 12},
     'R774': {code: 12 for code in PLACEMENTS['R774']},
+    'R775': {code: 12 for code in PLACEMENTS['R775']},
 }
 R764_BOOKS = {
     'V157': ('华东师范大学出版社《科学》（2022年版课程标准修订教材）', '科学九年级上册'),
@@ -70,17 +72,20 @@ R774_BOOKS = {
     'V045': ('科技部全民应急科普丛书（专题阅读）', '自然灾害篇 · 地震应急避险'),
 }
 R774_DATA = 'https://www.stats.gov.cn/sj/zxfb/202501/P020250127324149881531.xlsx'
+R775_BOOKS = {
+    'V036': ('世界气象组织（国际云图手册）', 'International Cloud Atlas · Volume I（1956 年版）'),
+}
 SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
                'R767': (R767_BOOKS, 'data'), 'R768': (R768_BOOKS, 'standard'),
                'R769': (R769_BOOKS, 'web'), 'R773': (R773_BOOKS, 'web'),
-               'R774': (R774_BOOKS, 'web')}
+               'R774': (R774_BOOKS, 'web'), 'R775': (R775_BOOKS, 'web')}
 
 
 @cache
 def additions(release='R761'):
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
              'R766': 'R764', 'R767': 'R766', 'R768': 'R767', 'R769': 'R768',
-             'R771': 'R769', 'R773': 'R771', 'R774': 'R773'}[release]
+             'R771': 'R769', 'R773': 'R771', 'R774': 'R773', 'R775': 'R774'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
     books, kind = SUPPLEMENTS.get(release, ({}, None))
@@ -122,7 +127,7 @@ def additions(release='R761'):
             if gap['kind'] != kind or book == books[code]:
                 raise ValueError(f'{code}: supplementary book must preserve the {kind} gap')
             book = books[code]
-        token = code.lower() if release in ('R771', 'R773', 'R774') else f'p{printed}'
+        token = code.lower() if release in ('R771', 'R773', 'R774', 'R775') else f'p{printed}'
         pair = [f"{gap['topic']}.{release.lower()}-{token}-{mode}" for mode in ('basic', 'transfer')]
         if (code in out or row['index'] != index or row['printed'] != printed
                 or (row['name'], row['volume']) != book
@@ -160,8 +165,13 @@ def _without(release, code, topic, books):
     return books[:index] + books[index + 1:]
 
 
+def before_r775(code, topic):
+    # V029 shares the storage topic, but only the V015 course acquired a tutorial page.
+    return _without('R775', 'V015' if code == 'V029' else code, topic, topic['editions'])
+
+
 def before_r774(code, topic):
-    return _without('R774', code, topic, topic['editions'])
+    return _without('R774', code, topic, before_r775(code, topic))
 
 
 def before_r773(code, topic):

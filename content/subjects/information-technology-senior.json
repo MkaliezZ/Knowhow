@@ -5950,6 +5950,21 @@
             "it.senior-round-trip-mobile-records-through-a-local-storage-api.r690.basic",
             "it.senior-round-trip-mobile-records-through-a-local-storage-api.r690.transfer"
           ]
+        },
+        {
+          "name": "Runestone Academy 高中计算机科学补充读本",
+          "volume": "Mobile Computer Science Principles（Mobile CSP）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "移动应用设计",
+          "chapter": "3.9. Map Tour With TinyDB · 学生讲义",
+          "location": "印刷第6页（PDF第6页）。启动事件分别按两个原标签读回地点和坐标。标签缺失时沿用各自的初始列表。",
+          "reference": "https://docs.google.com/document/d/1I01RYFHYLnNQZX9UN8Gc8dC2nAzAcXx9TLIkeEO8_Ug/export?format=pdf#page=6",
+          "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html",
+          "diagnostic_questions": [
+            "it.senior-round-trip-mobile-records-through-a-local-storage-api.r775-v015-basic",
+            "it.senior-round-trip-mobile-records-through-a-local-storage-api.r775-v015-transfer"
+          ]
         }
       ]
     },
@@ -7654,6 +7669,21 @@
             "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r694.basic",
             "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r694.transfer"
           ]
+        },
+        {
+          "name": "Runestone Academy 高中计算机科学补充读本",
+          "volume": "Mobile Computer Science Principles（Mobile CSP）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "移动应用设计",
+          "chapter": "3.9. Map Tour With TinyDB · 学生讲义",
+          "location": "印刷第7页（PDF第7页）。删除地点时，地点名和经纬度按同一个选中序号删除，再将两张表分别写回。",
+          "reference": "https://docs.google.com/document/d/1I01RYFHYLnNQZX9UN8Gc8dC2nAzAcXx9TLIkeEO8_Ug/export?format=pdf#page=7",
+          "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html",
+          "diagnostic_questions": [
+            "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r775-v012-basic",
+            "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r775-v012-transfer"
+          ]
         }
       ]
     },
@@ -7718,6 +7748,21 @@
             "it.senior-read-the-requested-field-from-a-mobile-service-response.r690.basic",
             "it.senior-read-the-requested-field-from-a-mobile-service-response.r690.transfer"
           ]
+        },
+        {
+          "name": "Runestone Academy 高中计算机科学补充读本",
+          "volume": "Mobile Computer Science Principles（Mobile CSP）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "移动应用设计",
+          "chapter": "7.5. Data Map App · 学生讲义",
+          "location": "PDF文件第9页（原件无印刷页号）。Weather API 的 GotText 示例从 weather 列表首项中读取 main 字段。",
+          "reference": "https://docs.google.com/document/d/1B7XFoyVv8Dk6Ek-xlYzNkZCfCfc4RQ4yFQq6pmpv9Ps/export?format=pdf#page=9",
+          "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Data-Map-App.html",
+          "diagnostic_questions": [
+            "it.senior-read-the-requested-field-from-a-mobile-service-response.r775-v014-basic",
+            "it.senior-read-the-requested-field-from-a-mobile-service-response.r775-v014-transfer"
+          ]
         }
       ]
     },
@@ -7761,6 +7806,21 @@
           "diagnostic_questions": [
             "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r694.basic",
             "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r694.transfer"
+          ]
+        },
+        {
+          "name": "Runestone Academy 高中计算机科学补充读本",
+          "volume": "Mobile Computer Science Principles（Mobile CSP）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "移动应用设计",
+          "chapter": "7.6. Clicker App with CloudDB (optional) · 学生讲义",
+          "location": "PDF文件第7页（原件无印刷页号）。GotValue 和 DataChanged 分别处理查询返回和数据变更，都把标签和值交给 gotData。",
+          "reference": "https://docs.google.com/document/d/1ovmfYBEnTdLSD5JnVVEvmMrtJcONSaYdwLHgn6Rv-08/export?format=pdf#page=7",
+          "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.html",
+          "diagnostic_questions": [
+            "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r775-v013-basic",
+            "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r775-v013-transfer"
           ]
         }
       ]
@@ -18224,6 +18284,134 @@
       "correct": 0,
       "hint": "让“已有记录”和“标签不存在”两种情形在下一次读取时产生不同结果。",
       "feedback": "默认值改成圆形后，甲若不存在就返回圆形，若仍读到星形，才支持上次写入已经保留。重新写入会覆盖原来的测试状态。"
+    },
+    {
+      "id": "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r775-v012-basic",
+      "topic": "it.senior-edit-and-restore-paired-collections-in-mobile-storage",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "导览中有两座同名的桥。地点表为［桥，亭，桥］，定位编号表为［西1，北2，东3］。选择器与两表顺序一致，选中了第三行。要移除这座桥，怎样更新本地库？",
+      "options": [
+        "按名称找到第一座桥，从两表删第一项并保存",
+        "按选中序号从两表删第三项，分两个标签保存",
+        "从地点表删第三项，定位表按名称的首次出现删第一项，再保存"
+      ],
+      "correct": 1,
+      "hint": "同名地点不能靠文字区分。",
+      "feedback": "第三行是桥和东3，保存后要保留桥和西1、亭和北2。"
+    },
+    {
+      "id": "it.senior-edit-and-restore-paired-collections-in-mobile-storage.r775-v012-transfer",
+      "topic": "it.senior-edit-and-restore-paired-collections-in-mobile-storage",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "展厅导览原存［甲，乙，丙］与［红，黄，蓝］。删除乙后界面显示甲配红、丙配蓝，完全退出并重开却读出［甲，丙］与［红，黄，蓝］。假定没有其他写入，哪项改动最能修复这个问题？",
+      "options": [
+        "每次打开时把较长的表从末尾截短",
+        "关闭程序前只刷新两行的显示文字",
+        "删除后把两张新表分别写回原标签，再重开逐对核对"
+      ],
+      "correct": 2,
+      "hint": "对比界面里的新配对和启动时读出的两张表。",
+      "feedback": "重开后颜色表仍是旧值。截掉末项会让丙配黄，应保存删去中间项后的两张表。"
+    },
+    {
+      "id": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r775-v013-basic",
+      "topic": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "投票应用启动时用 GetValue 查询“蓝队”，还在运行时接收别人的改票。查询返回和随后云端数据改变，分别由什么事件把标签和值交给同一处理过程？",
+      "options": [
+        "先 GotValue，后 DataChanged",
+        "先 DataChanged，后 GotValue",
+        "两次都用发出请求时的 GetValue 直接读取结果"
+      ],
+      "correct": 0,
+      "hint": "区别主动查询的回执和运行中的变更通知。",
+      "feedback": "GotValue 接收查询结果，DataChanged 接收变更。传入标签才能知道应更新哪一队。"
+    },
+    {
+      "id": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection.r775-v013-transfer",
+      "topic": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "展示屏只接受当前展台最近一次主动查询的结果。应用另给每次查询配了编号并能在回调中取回。依次查询甲1、乙2、甲3，当前为甲。先收到甲3报8人，再收到甲1报5人和乙2报6人。屏幕最后应显示什么？",
+      "options": [
+        "甲5人，接收同标签最后抵达的值",
+        "甲8人，只接收标签和最新请求编号都匹配的值",
+        "乙6人，以最后到达的回调为准"
+      ],
+      "correct": 1,
+      "hint": "区分发出顺序和回调抵达顺序。",
+      "feedback": "甲1虽同标签却是旧请求，乙2属于其他展台。只有甲3同时满足两个条件。"
+    },
+    {
+      "id": "it.senior-read-the-requested-field-from-a-mobile-service-response.r775-v014-basic",
+      "topic": "it.senior-read-the-requested-field-from-a-mobile-service-response",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "点选甲地后收到一条记录。外层 main 是气温表，weather 是一个列表，第一项含 main“雾”和 description“薄雾”，第二项含 main“雨”。按教程从 weather 第一项的 main 取天气类别，应显示什么？",
+      "options": [
+        "薄雾",
+        "雨",
+        "雾"
+      ],
+      "correct": 2,
+      "hint": "先进入指定列表，再确定序号和字段名。",
+      "feedback": "第一项的 main 是雾。description 是详细描述，第二项和外层同名字段都不在指定路径上。"
+    },
+    {
+      "id": "it.senior-read-the-requested-field-from-a-mobile-service-response.r775-v014-transfer",
+      "topic": "it.senior-read-the-requested-field-from-a-mobile-service-response",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "地图刚从南湾切到北岭。北岭返回的 weather 是空列表，外层 main 有气温；南湾的记录里 weather 第一项的 main 是“晴”。要求显示当前地点首项的天气类别，缺失时显示“暂无”。应该怎样处理？",
+      "options": [
+        "检查北岭的列表长度，空时显示“暂无”",
+        "用北岭外层同名字段里的气温代替类别",
+        "保留南湾的“晴”，直到北岭有类别为止"
+      ],
+      "correct": 0,
+      "hint": "核对地点、列表是否有第一项以及字段的意义。",
+      "feedback": "空列表不能取第一项。外层的气温含义不同，沿用南湾的值还会混淆地点。"
+    },
+    {
+      "id": "it.senior-round-trip-mobile-records-through-a-local-storage-api.r775-v015-basic",
+      "topic": "it.senior-round-trip-mobile-records-through-a-local-storage-api",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "启动时，地点和坐标两次读库各自使用初始列表作为缺省值。初始地点［校门］、坐标［甲］。库里只有地点标签，值为［花园］。刚读完两张表，能得出什么？",
+      "options": [
+        "两个标签一并退回初始值，得到校门和甲",
+        "地点是花园，坐标回退为甲，不能据此认定甲是花园坐标",
+        "坐标标签不存在，地点标签也会被清空"
+      ],
+      "correct": 1,
+      "hint": "两个 GetValue 分别判断自己的标签。",
+      "feedback": "地点命中了保存值，坐标使用缺省值。两表等长也不能证明曾把花园和甲一起保存。"
+    },
+    {
+      "id": "it.senior-round-trip-mobile-records-through-a-local-storage-api.r775-v015-transfer",
+      "topic": "it.senior-round-trip-mobile-records-through-a-local-storage-api",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "候鸟记录应用每次启动都预置观测点“东滩”和代号 E。要验证新增的西滩及其代号 W 都能从本地库恢复，哪次测试最有说服力？",
+      "options": [
+        "初次安装后启动，看到东滩配 E",
+        "添加西滩后切到详情再返回，看到西滩配 W",
+        "保存新增记录，结束进程后重开，不重新输入，检查读回的两张表中西滩配 W"
+      ],
+      "correct": 2,
+      "hint": "让保存值区别于默认值，并排除沿用运行中变量的可能。",
+      "feedback": "新增的西滩和 W 不在初始列表里。结束进程再核对两项，才能同时检查写入、标签和读回。"
     }
   ]
 }

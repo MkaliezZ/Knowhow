@@ -1,0 +1,144 @@
+{
+  "scope": "按 R767 学生版固定提交复核四个已发布章节的链接。三份教程对应本课，另一份只说明可选模拟器。Google 文档通过同一文档 ID 导出 PDF，记录本次文件的摘要、文件页和可见页脚，未见可绑定的修订日期。外部文档可能更新，不能把配套资料的页码移给 Runestone 网页。",
+  "documents": {
+    "tinydb": {
+      "label": "Text Tutorial",
+      "link": "https://docs.google.com/document/d/1I01RYFHYLnNQZX9UN8Gc8dC2nAzAcXx9TLIkeEO8_Ug/edit?usp=sharing",
+      "title": "Lesson 3.09 Map Tour Revised with TinyDB",
+      "url": "https://docs.google.com/document/d/1I01RYFHYLnNQZX9UN8Gc8dC2nAzAcXx9TLIkeEO8_Ug/export?format=pdf",
+      "sha256": "98789525f6f915a2b4d336b0e140fb37c63dff3c74b5393cd3dc710d7c788ecd",
+      "pages": 8,
+      "role": "3.9 的 text-version 和 Text Tutorial 指向同一篇第 3 单元学生教程。文件题名标 Revised，页眉标 Mobile CSP 与 Map Tour With TinyDB。拓展项目的编号与网页有别。"
+    },
+    "clicker": {
+      "label": "text version",
+      "link": "https://drive.google.com/open?id=1ovmfYBEnTdLSD5JnVVEvmMrtJcONSaYdwLHgn6Rv-08",
+      "title": "Lesson 7.06 Clicker App with CloudDB Tutorial",
+      "url": "https://docs.google.com/document/d/1ovmfYBEnTdLSD5JnVVEvmMrtJcONSaYdwLHgn6Rv-08/export?format=pdf",
+      "sha256": "0385b2bde7cc372e65481dd4b72a7c27ef79285b84ac1b336c3a4dcaac35ec34",
+      "pages": 12,
+      "role": "7.6 的学生正文通过 Drive 打开文档，教师页也直接链接相同文档 ID。题名含课号 7.06，页眉标 Mobile CSP 第 7 单元。"
+    },
+    "data": {
+      "label": "text tutorial",
+      "link": "https://docs.google.com/document/d/1B7XFoyVv8Dk6Ek-xlYzNkZCfCfc4RQ4yFQq6pmpv9Ps/edit?usp=sharing",
+      "title": "Lesson 7.05 Data Map App Tutorial",
+      "url": "https://docs.google.com/document/d/1B7XFoyVv8Dk6Ek-xlYzNkZCfCfc4RQ4yFQq6pmpv9Ps/export?format=pdf",
+      "sha256": "9247c71d0f8473afbe879f6ab089f687fd01e39ca3c0c9614ee7b80497472e10",
+      "pages": 10,
+      "role": "7.5 的完整学生教程。题名含课号 7.05，页眉标 Mobile CSP 第 7 单元。有独立的短讲义，此处采用完整教程。"
+    },
+    "emulators": {
+      "label": "Other emulators",
+      "link": "https://docs.google.com/document/d/1XBRVe9Rb8bIauJohaf-Bb-GJ-D9hVHOjoongpMu_vyA/edit",
+      "title": "Instructions for emulator",
+      "url": "https://docs.google.com/document/d/1XBRVe9Rb8bIauJohaf-Bb-GJ-D9hVHOjoongpMu_vyA/export?format=pdf",
+      "sha256": "1722eb8ed2638c2d1dfbca3148fd02424aca1890407f137a52663ff4278a004d",
+      "pages": 2,
+      "role": "1.4 列出的外部模拟器补充资料。文档未注明 Mobile CSP、1.4 或 Welcome App，不能认定为课程组署名的本课学生教程。"
+    }
+  },
+  "checks": [
+    {
+      "id": "V012",
+      "topic": "it.senior-edit-and-restore-paired-collections-in-mobile-storage",
+      "chapter": "3.9. Map Tour With TinyDB",
+      "original": "https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html",
+      "document": "tinydb",
+      "printed": 7,
+      "pdf": 7,
+      "related_pdf": [],
+      "locator": "Enhancements · Delete Locations。完整教程第 1 项对应课程网页第 2 项。",
+      "scope": "按同一选中序号移除地点及其坐标，保存两表。页首另有重开检查新增地点的表格。界面重排后如何定位原记录由题设给出。",
+      "direct_lesson": true
+    },
+    {
+      "id": "V013",
+      "topic": "it.senior-match-asynchronous-mobile-read-results-to-the-current-selection",
+      "chapter": "7.6. Clicker App with CloudDB (optional)",
+      "original": "https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.html",
+      "document": "clicker",
+      "printed": null,
+      "pdf": 7,
+      "related_pdf": [
+        6
+      ],
+      "locator": "第 6 文件页比较同步与异步读取，第 7 文件页为 GotValue 与 DataChanged 两个事件的图示。",
+      "scope": "按 tag 识别查询结果，区分请求完成和数据变化。只接纳最后一次刷新、为请求编号均由题设另定。",
+      "direct_lesson": true
+    },
+    {
+      "id": "V014",
+      "topic": "it.senior-read-the-requested-field-from-a-mobile-service-response",
+      "chapter": "7.5. Data Map App",
+      "original": "https://runestone.academy/ns/books/published/mobilecsp/Unit7-Using-Analyzing-Data/Data-Map-App.html",
+      "document": "data",
+      "printed": null,
+      "pdf": 9,
+      "related_pdf": [
+        7
+      ],
+      "locator": "第 9 文件页 Weather API 事件图，第 7 文件页 Error Checking。",
+      "scope": "图中从 weather 取列表首项，再取 main。示例片段不能替代完整响应。另页检查表格空白，未规定缺字段与零的业务意义。",
+      "direct_lesson": true
+    },
+    {
+      "id": "V015",
+      "topic": "it.senior-round-trip-mobile-records-through-a-local-storage-api",
+      "chapter": "3.9. Map Tour With TinyDB",
+      "original": "https://runestone.academy/ns/books/published/mobilecsp/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.html",
+      "document": "tinydb",
+      "printed": 6,
+      "pdf": 6,
+      "related_pdf": [],
+      "locator": "Screen1.Initialize 与 Testing the App。",
+      "scope": "按两个不同标签读回清单，检查缺值时的默认项，重开核对保存结果。按社团区分草稿键为题目迁移情境。",
+      "direct_lesson": true
+    },
+    {
+      "id": "V016",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "chapter": "1.4. App Inventor Setup",
+      "original": "https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+      "document": "emulators",
+      "printed": null,
+      "pdf": 1,
+      "related_pdf": [],
+      "locator": "Other emulators · Genymotion。原节 Welcome App 的任务另见配套模板及其嵌入教程。",
+      "scope": "本页可核用虚拟设备运行应用。没有本课按钮的具体行为，不能据此判断真机振动效果。原节同课任务以模板中的初始化及点击响应为准。",
+      "direct_lesson": false
+    }
+  ],
+  "templates": [
+    {
+      "id": "V013",
+      "url": "https://templates.appinventor.mit.edu/trincoll/csp/unit6/templates/ClickerApp/ClickerWebDBtemplate.asc",
+      "sha256": "4329ede09822c8749c49c955267672f8ae9b7f3ec469be60cbf88d766264d9fb",
+      "screen_sha256": "f7d4da11d3a4098f2b5f78cbfda57c2870a985e92a09a186ed40c23086673698",
+      "blocks_sha256": "0528c65af8a11a68517e81a4723eb8897e2427eed2e87a4614037bdb83e512f7",
+      "scope": "起始界面含按钮和滑块，尚无 CloudDB 事件积木。事件逻辑见教程。"
+    },
+    {
+      "id": "V014",
+      "url": "https://templates.appinventor.mit.edu/trincoll/csp/unit7/templates/DataMap/DataMapTemplate.asc",
+      "sha256": "680fb5e2a7226b7951926a99bc8a301e72b1afccf2e90abfef2a6472dbc67b6e",
+      "screen_sha256": "95da1ed5dadc5558af5a8b7708e2a49723a27750a42031e683fe2fcb9dffc727",
+      "blocks_sha256": "463d0a902de1c4ba624121f356d702c1eed9f1cadfe1bc9b0185543fc06eccba",
+      "scope": "起始项目含 StateDataCDC.csv 和 us_states.geojson，尚无天气查询积木。字段读取见教程。"
+    },
+    {
+      "id": "V016",
+      "url": "https://templates.appinventor.mit.edu/trincoll/csp/tutorials/aias/WelcomeApp.asc",
+      "sha256": "945314659b268aa88a4bbdb252a6c13bfdf0f36733a283f7e1eccb38090ffb10",
+      "screen_sha256": "1ae2b8745253df71fc1c04f8c8f58ea79a441d4475a4eb140c7d64d0e1861542",
+      "blocks_sha256": "f64e1719d0c68e9045f7a3e6cdb7919ec24905f5b000c703b219e3e950d3f731",
+      "scope": "初始化调用 Player.Start，点击标志按钮调用 Notifier.ShowAlert。模板未见振动调用，不能用来证明真机振感。"
+    }
+  ],
+  "welcome": {
+    "title": "Unit 1 Welcome Tutorial",
+    "url": "https://templates.appinventor.mit.edu/trincoll/csp/tutorials/Unit1Welcome.html",
+    "sha256": "4f3562579754256e045483a5f74828f62ae7e54c341c0e242837637ef75657ef",
+    "locator": "WelcomeApp 模板 project.properties 中的 tutorialurl。该页明确出现 Mobile CSP，提示点击标志查看问候，未编页码。"
+  }
+}

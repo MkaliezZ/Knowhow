@@ -37145,6 +37145,21 @@
             "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r756-p22-basic",
             "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r756-p22-transfer"
           ]
+        },
+        {
+          "name": "世界气象组织（国际云图手册）",
+          "volume": "International Cloud Atlas · Volume I（1956 年版）",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修9 地理野外实习",
+          "chapter": "Part I · Chapter III · 9. Cumulus · (5) Explanatory remarks",
+          "location": "印刷第39页（PDF第58页）。沿岸积云的日变化，比较海风与陆风条件下云出现的位置。",
+          "reference": "https://cloudatlas.wmo.int/docs/ICA_1956-Vol_I_low_res.pdf#page=58",
+          "reader": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+          "diagnostic_questions": [
+            "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r775-v036-basic",
+            "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r775-v036-transfer"
+          ]
         }
       ]
     },
@@ -253575,6 +253590,38 @@
       "correct": 0,
       "hint": "同一地点可以记录不同阶段的活动。",
       "feedback": "先用信号记录界定阶段，再把时间与活动内容对上。操场这个地点本身不能证明已经进入集合清点阶段。"
+    },
+    {
+      "id": "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r775-v036-basic",
+      "topic": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "按《国际云图》所举的沿岸情形，白天吹海风、夜间吹陆风时，哪一对观测记录符合书中描述的可能情形？",
+      "options": [
+        "白天陆地上空有积云，夜间海面上空有积云",
+        "白天海面上空有积云，夜间陆地上空有积云",
+        "只要出现海陆风，两侧就一定同时有积云"
+      ],
+      "correct": 0,
+      "hint": "看海风和陆风分别吹向岸线的哪一侧。",
+      "feedback": "书中举出的可能组合是白天海风时陆上、夜间陆风时海上。实际形成还受水汽和大气层结等因素影响。"
+    },
+    {
+      "id": "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r775-v036-transfer",
+      "topic": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "岸边相机白天只拍陆地，夜间只拍海面，两段都拍到了积云。小组据此说“这两段时间另一侧都没有积云”。怎样补充观测才能检验这句话？",
+      "options": [
+        "只增加原有两个方向各自的拍摄次数",
+        "昼夜均同步记录两侧，保持各自视野和采样间隔一致，另记风向及看不清的时段",
+        "把没有镜头覆盖的方向统一填为无云"
+      ],
+      "correct": 1,
+      "hint": "把没有拍摄、看不清和确认无云分开。",
+      "feedback": "现有记录缺少白天海面和夜间陆地。两侧同时观测并标出可见度不足的样本，才能比较有无积云。"
     }
   ]
 }

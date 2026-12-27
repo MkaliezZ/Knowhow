@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地点还在原来的位置吗？ · TinyDB 离线实验</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#143e3f;--green:#08655d;--muted:#496866;--line:#c3d4d0;--paper:#f3f7f4;--rust:#89401d}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,"PingFang SC",sans-serif;overflow-wrap:anywhere}
+main{max-width:1000px;margin:auto;padding:22px}
+header,.tools,.choices,.lead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.lead{justify-content:space-between}
+header,footer,.note,.caption{font-size:.9rem;color:var(--muted)}
+a{color:var(--green);text-underline-offset:3px}
+h1,h2,p{margin:0}h1{font-size:clamp(1.55rem,4vw,2.15rem);margin:20px 0 5px;line-height:1.3}
+h2{font-size:1.14rem}
+button,select{font:inherit;cursor:pointer;min-height:44px;min-width:0;max-width:100%;background:#fff;color:var(--ink);border:1px solid #87aaa5;border-radius:8px;padding:6px 12px}
+:focus-visible{outline:3px solid #ee8733;outline-offset:2px}
+button:hover:not(:disabled){background:#e6f5ef;color:var(--green)}
+button:disabled,select:disabled{cursor:default;opacity:.55}
+.tools{background:var(--ink);color:white;padding:14px;margin-top:16px;border-radius:12px;gap:12px}
+.choices{gap:7px;flex:1 1 auto}
+select{flex:1;min-width:108px}
+#single{color:var(--rust)}
+#save{background:var(--green);color:white;border-color:#80c8c3}
+#reset{background:transparent;color:white}
+.state{padding:12px 0;display:flex;gap:8px;align-items:baseline}
+#sync{white-space:nowrap;border-radius:18px;background:#d5ebe4;color:#07534d;padding:3px 9px;font-size:.87rem;font-weight:650}
+#sync.pending{color:var(--rust);background:#ffebd8}
+.panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+article,.prompt{padding:16px;border-radius:12px;background:white;border:1px solid var(--line);break-inside:avoid}
+table{border-collapse:collapse;margin-top:12px;width:100%;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid var(--line);text-align:left;padding:9px 6px}
+th{font-weight:550;color:var(--muted);font-size:.88rem}
+tr.selected{background:#e7f3f1}
+td:first-child{font-size:.9em;color:var(--muted)}
+tr.problem td{color:var(--rust);font-weight:600}
+.caption[data-issue=true]{color:var(--rust)}
+.caption{margin-top:10px}
+.prompt{margin:14px 0}
+.prompt p{margin:5px 0}
+.line{display:none}
+@media(max-width:780px){.panels{grid-template-columns:1fr}.choices{flex:1 1 100%}.tools button{flex:1 1 auto}}
+@media(max-width:500px){
+ main{padding:12px}
+ .tools,article,.prompt{padding:11px}
+ .tools button{padding:6px}
+ .choices label{width:58px}.choices{gap:6px}
+ .choices:first-child select{min-width:calc(100% - 66px)}
+ .choices:last-child button{flex-basis:29%;font-size:.92rem}
+ td,th{padding:7px 2px;font-size:.88rem}
+}
+@page{size:A4;margin:16mm}
+@media print{
+ body{background:white;color:black;font-size:11pt}main{padding:0}
+ header a,.tools,header button,.hint{display:none}
+ h1{font-size:20pt}.state{margin-top:10pt}
+ .panels{grid-template-columns:repeat(2,minmax(0,1fr));gap:8pt}
+ article,.prompt{padding:9pt}
+ td,th{font-size:9pt;padding:6pt 2pt}
+ .line{display:block;border-bottom:1px solid #789;height:2.1em}
+}
+</style>
+<main>
+<header><a href="index.html">← 返回练习</a><span>V012 · V015　TinyDB</span><button id="print">打印记录</button></header>
+<h1>地点还在原来的位置吗？</h1>
+<p>地点表和坐标表按序号配对。选一个地点删除，再看其余地点的坐标有没有变化。</p>
+<p class="note">模拟地点与坐标均为虚构。保存只在本页内有效，请用“重开应用”模拟退出再进入。刷新网页会恢复初始数据。</p>
+<div class="tools">
+ <div class="choices">
+  <label for="place">选地点</label><select id="place"></select>
+  <button id="single">只删地点</button><button id="both">两表同删</button>
+ </div>
+ <div class="choices">
+  <button id="save">保存两表</button><button id="open">重开应用</button><button id="reset">重置实验</button>
+ </div>
+</div>
+<div class="state" role="status"><span id="sync"></span><span id="event"></span></div>
+<div class="panels">
+ <article><div class="lead"><h2>当前应用</h2><span class="note">编辑中的两表</span></div>
+ <table aria-label="当前应用的两表"><thead><tr><th>序号</th><th>地点</th><th>经度 / 纬度</th></tr></thead><tbody id="working"></tbody></table>
+ <p class="caption" id="workCheck"></p></article>
+ <article><div class="lead"><h2>TinyDB 存档</h2><span class="note">上次保存的两表</span></div>
+ <table aria-label="已保存的两表"><thead><tr><th>序号</th><th>地点</th><th>经度 / 纬度</th></tr></thead><tbody id="saved"></tbody></table>
+ <p class="caption" id="saveCheck"></p></article>
+</div>
+<section class="prompt">
+<h2>试三次，每次先重置</h2>
+<p>都选第二项。第一次只删地点，第二次两表同删，都保存后重开。对照原始坐标，哪一行最先出现差异？</p>
+<div class="line"></div>
+<p>第三次两表同删，直接重开。记录删除后与重开后的地点数。哪个操作改变了存档？</p>
+<div class="line"></div>
+</section>
+<footer>取材于 Mobile CSP 第 3.9 节学生讲义《Map Tour With TinyDB》第 6、7 页。两个标签分别保存地点列表和坐标列表。实验把保存分成单独一步，便于比较。</footer>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const initial = [
+ ['栈桥','120.11°E / 31.25°N'], ['花园','120.12°E / 31.27°N'],
+ ['书屋','120.14°E / 31.23°N'], ['灯塔','120.17°E / 31.22°N']
+];
+const expected = new Map(initial);
+const copy = a => ({destinations:a.destinations.slice(), destinationsLatLong:a.destinationsLatLong.slice()});
+let draft, stored;
+function draw(id, check, pair) {
+ const names=pair.destinations, coords=pair.destinationsLatLong;
+ const body=el(id), count=Math.max(names.length,coords.length);
+ body.replaceChildren();
+ let missing=0, shifted=0;
+ for(let i=0;i<count;i++){
+  const row=body.insertRow();
+  if(i>=names.length || i>=coords.length) missing++;
+  else if(expected.get(names[i])!==coords[i]) shifted++;
+  if(expected.get(names[i])!==coords[i]) row.className='problem';
+  if(id==='working' && i===el('place').selectedIndex) row.classList.add('selected');
+  for(const value of [i+1,names[i]??'缺项',coords[i]??'缺项']) row.insertCell().textContent=value;
+ }
+ if(!count){const cell=body.insertRow().insertCell();cell.colSpan=3;cell.textContent='两表均为空';}
+ const msg=el(check);
+ msg.dataset.issue=String(missing+shifted>0);
+ msg.textContent=names.length+' 个地点 · '+coords.length+' 组坐标'+
+   (missing+shifted?' · '+shifted+' 行错位，'+missing+' 行缺项':count?' · 配对与初始记录一致':'');
+}
+function render(message,selection=1){
+ const select=el('place'), names=draft.destinations;
+ select.replaceChildren(...names.map((name,i)=>new Option((i+1)+' · '+name,String(i))));
+ if(!names.length) select.add(new Option('无地点',''));
+ select.selectedIndex=Math.min(selection,select.options.length-1);
+ for(const id of ['place','single','both']) el(id).disabled=!names.length;
+ const dirty=JSON.stringify(draft)!==JSON.stringify(stored);
+ el('save').disabled=!dirty;
+ el('sync').textContent=dirty?'尚未保存':'与存档一致';
+ el('sync').classList.toggle('pending',dirty);
+ el('event').textContent=message;
+ draw('working','workCheck',draft);
+ draw('saved','saveCheck',stored);
+}
+function reset(){
+ stored={destinations:initial.map(r=>r[0]),destinationsLatLong:initial.map(r=>r[1])};
+ draft=copy(stored);
+ render('已载入初始的四对记录。');
+}
+function remove(both){
+ const i=el('place').selectedIndex;
+ if(i<0 || i>=draft.destinations.length) return;
+ const [name]=draft.destinations.splice(i,1);
+ if(both) draft.destinationsLatLong.splice(i,1);
+ render('移除“'+name+'”'+(both?'和同一序号的坐标。':'，坐标表未动。'),i);
+}
+el('place').onchange=()=>draw('working','workCheck',draft);
+el('single').onclick=()=>remove(false);
+el('both').onclick=()=>remove(true);
+el('save').onclick=()=>{stored=copy(draft);render('已写入地点与坐标两个标签。',el('place').selectedIndex);};
+el('open').onclick=()=>{draft=copy(stored);render('已重新打开应用，从两个标签读回数据。');};
+el('reset').onclick=reset;
+el('print').onclick=()=>window.print();
+reset();
+</script>
+</html>

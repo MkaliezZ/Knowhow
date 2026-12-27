@@ -60,6 +60,31 @@ def restore_science(clauses, archived):
             clause['questions'].remove(q)
 
 
+def restore_readings(clauses, standard):
+    """Remove only the eight R773–775 pairs added to these two standards."""
+    mobile = '选修模块 2 移动应用设计 · 内容要求 {} · 印刷第35页'
+    expected = {
+        'V012': ('R775', mobile.format('2.6')), 'V013': ('R775', mobile.format('2.7')),
+        'V014': ('R775', mobile.format('2.7')), 'V015': ('R775', mobile.format('2.6')),
+    } if standard == IT else {
+        'V055': ('R773', '高中选修4 · 环境保护 · 4.6'),
+        'V039': ('R774', '高中选修2 · 海洋地理 · 2.5'),
+        'V045': ('R774', '高中选修3 · 自然灾害与防治 · 3.9'),
+        'V036': ('R775', '高中选修9 · 地理野外实习 · 9.8'),
+    }
+    gaps = {r['id']: r for r in json.loads((HERE.parent / 'R771/remaining.json').read_bytes())}
+    for code, (release, section) in expected.items():
+        topic = gaps[code]['topic']
+        pair = [f'{topic}.{release.lower()}-{code.lower()}-{kind}' for kind in ('basic', 'transfer')]
+        clause, = [c for c in clauses if c['section'] == section]
+        if topic not in clause['topics'] or any(clause['questions'].count(q) != 1 for q in pair):
+            raise ValueError(f'Invalid {release} curriculum registration for {code}')
+        for q in pair:
+            clause['questions'].remove(q)
+    if any(marker in q for c in clauses for q in c['questions'] for marker in ('.r773-', '.r774-', '.r775-')):
+        raise ValueError(f'Unexpected R773–775 registration for {standard}')
+
+
 def restore_it(clauses):
     """Undo the R772 catalogue practice and the R765 second printed pair for V026."""
     gaps = {r['id']: r for r in json.loads((HERE.parent / 'R771/remaining.json').read_bytes())}
@@ -133,8 +158,10 @@ def records(*, archived=False):
         if archived and code == SCIENCE:
             restore_science(clauses, archived)
         elif archived and code == IT:
+            restore_readings(clauses, code)
             restore_it(clauses)
         elif archived and code == 'moe-senior-geography-2025':
+            restore_readings(clauses, code)
             restore_geography(clauses)
         for clause in sorted(clauses, key=lambda c: c['printed_pages'][0]):
             pages, first = clause['printed_pages'], clause['reference']

@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R774 (development)
+## Current status · R775 (development)
 
-The core graph contains **27,434 topics**, **156,990 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 548 diagnostic questions.
+The core graph contains **27,434 topics**, **156,992 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 548 diagnostic questions.
+
+**R775 Mobile apps and coastal clouds** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip) · [Guide](handoff/R775/README.md) · [Sources and curriculum](handoff/R775/review.csv) · [Science self-checks](handoff/R775/science.csv) · [Open records](handoff/R775/remaining.csv)
+
+**Ten new Grade 12 questions in information technology and geography.** Delete the garden from a tour app and see whether the bookshop inherits its coordinates. Try deleting both entries, saving and reopening the app. Then trace cloud database events, read weather data and compare cumulus clouds on either side of the coast. A separate science workbook groups 62 existing questions into 31 printable pairs with grade filters.
+
+Three assigned Mobile CSP tutorials resolve four records. Two locations have printed page numbers and two have PDF page numbers only. Open records fell from 150 to **146**, including **88 in science subjects**. The 1956 International Cloud Atlas and the science curriculum pages are listed separately. The original records remain open. English and mathematics are unchanged.
 
 **R774 Battery storage and data interpretation** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip) · [Guide](handoff/R774/README.md) · [Sources and curriculum](handoff/R774/review.csv) · [Open records](handoff/R774/remaining.csv)
 
@@ -451,6 +457,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R775 handoff](handoff/R775/README.md) · [Mobile apps and coastal clouds](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip)
 - [R774 handoff](handoff/R774/README.md) · [Battery storage and data interpretation](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip)
 - [R773 handoff](handoff/R773/README.md) · [Survey boundaries and source readings](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip)
 - [R772 handoff](handoff/R772/README.md) · [Algorithms and mobile app design](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip)

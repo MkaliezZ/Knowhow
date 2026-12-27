@@ -1,5 +1,18 @@
 # 高中信息科技十个模块的教材来源
 
+## R775 · 从 Mobile CSP 学生网页查讲义
+
+按高三、Runestone Academy 和“学生讲义”选练。[本课附件清单](../../handoff/R775/mobile.json)记录网页链接文字、Google 文档题名和导出文件摘要。原网页保留原有题号，四组新增题另按讲义定位。
+
+| 组号 | 学生版章节与入口 | 讲义定位 | 核对内容 |
+| --- | --- | --- | --- |
+| V012 | 3.9 地图导览 · Text Tutorial | [印刷第 7 页，PDF 第 7 页](https://docs.google.com/document/d/1I01RYFHYLnNQZX9UN8Gc8dC2nAzAcXx9TLIkeEO8_Ug/export?format=pdf#page=7) | Delete Locations 在讲义为第 1 项，在网页为第 2 项。按任务名查找。 |
+| V015 | 3.9 地图导览 · Text Tutorial | [印刷第 6 页，PDF 第 6 页](https://docs.google.com/document/d/1I01RYFHYLnNQZX9UN8Gc8dC2nAzAcXx9TLIkeEO8_Ug/export?format=pdf#page=6) | 启动时用不同标签读回两张表，缺少标签时采用相应的初始值。 |
+| V013 | 7.6 云端投票 · text version | [PDF 第 7 页](https://docs.google.com/document/d/1ovmfYBEnTdLSD5JnVVEvmMrtJcONSaYdwLHgn6Rv-08/export?format=pdf#page=7)，无印刷页号 | GotValue 与 DataChanged 的触发条件不同，两个事件都传递标签和值。 |
+| V014 | 7.5 数据地图 · text tutorial | [PDF 第 9 页](https://docs.google.com/document/d/1B7XFoyVv8Dk6Ek-xlYzNkZCfCfc4RQ4yFQq6pmpv9Ps/export?format=pdf#page=9)，无印刷页号 | 按图中路径先取 weather 列表的第一项，再读该项的 main。 |
+
+V016 的 Other emulators 提供其他模拟器的使用说明，文档未标课号或 Welcome App 任务。配套模板能核对启动和点击响应，仍缺本课分页依据。连同沪科教版两册选修的 10 处，[信息科技仍有 11 处待核](../../handoff/R775/remaining.json)。
+
 ## R772 · 按沪科教版选修项目选练
 
 [《算法初步》](https://www.sste.com/index.php/books1/2979.html)书介指明依据 2020 年修订课标，目录列出五个单元。V020 把第四单元的项目十二和十三放在一起，比较排序所需的操作次数与去重所需的辅助空间。V021–V026 涉及钱币支付、识别假币、秦九韶算法、爬楼梯与购物篮、四皇后和二叉树。
@@ -35,7 +48,7 @@
 
 人教中图版由人民教育出版社、中国地图出版社出版。[封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/8cac5778-82b9-4e9d-b6ed-c488da9d230b.t/zh-CN/1787291662557/transcode/image/1.jpg)标明 2019 年审核通过，平台图 1–3 未见具体版次、印次。华东师范大学出版社的[版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/3c15ae63-4744-4983-afbd-1fd4f43ddc73.t/zh-CN/1772437685721/transcode/image/3.jpg)标明 2021 年 1 月第 1 版、2026 年 1 月第 9 次印刷，ISBN 978-7-5760-0548-6。
 
-[三组题号和来源](../../handoff/R755/alternates.json)均按实际教材登记。沪科教版选修 1《算法初步》和选修 2《移动应用设计》的相应正文仍待核查。高中信息科技的 15 处原件缺口保留，其中两本选修册有 10 处，另有 [Mobile CSP 网页活动 5 处](../../handoff/R752/mobile.json)。
+[三组题号和来源](../../handoff/R755/alternates.json)均按实际教材登记。沪科教版选修 1《算法初步》和选修 2《移动应用设计》的相应正文仍待核查。R755 时高中信息科技的 15 处原件缺口保留，其中两本选修册有 10 处，另有 [Mobile CSP 网页活动 5 处](../../handoff/R752/mobile.json)。
 
 ## 国家平台和出版社目录
 
@@ -80,7 +93,7 @@
 
 ## 可用于知识点筛选的教材定位
 
-126 个高中信息科技知识点均可按教材章节筛选，且各有至少一处正文或活动可查。共登记 464 条定位，包括 390 条正文或活动和 74 条目录。下表按知识点所属模块统计。一个知识点可以在不同版本、册次、课名或活动名下出现多次。分册覆盖表按版本、册次和知识点去重，两表计数口径不同。
+126 个高中信息科技知识点均可按教材章节筛选，且各有至少一处正文或活动可查。共登记 468 条定位，包括 394 条正文或活动和 74 条目录。下表按知识点所属模块统计。一个知识点可以在不同版本、册次、课名或活动名下出现多次。分册覆盖表按版本、册次和知识点去重，两表计数口径不同。
 
 [R757 高三算法与移动应用](../../handoff/R757/README.md)为算法初步增加三处正文定位，依次是清华大学出版社样章第 13 页、普林斯顿大学讲义第 20 页和斯坦福大学讲义第 6 页。移动应用设计的五组题沿用原来的阅读材料和课内题号。
 
@@ -97,14 +110,14 @@
 | 三维设计与创意 | 11 | 11 | 28 | 6 |
 | 开源硬件项目设计 | 10 | 10 | 30 | 7 |
 | 算法初步 | 14 | 14 | 47 | 7 |
-| 移动应用设计 | 15 | 15 | 44 | 3 |
-| 合计 | 126 | 126 | 390 | 74 |
+| 移动应用设计 | 15 | 15 | 48 | 3 |
+| 合计 | 126 | 126 | 394 | 74 |
 
 | 教材版本或补充读本 | 定位数 |
 | --- | ---: |
 | Antti Laaksonen 信息学奥赛拓展读本 | 4 |
 | Lyra Logan 教材配套练习解答册（境外补充） | 2 |
-| Runestone Academy 高中计算机科学补充读本 | 5 |
+| Runestone Academy 高中计算机科学补充读本 | 9 |
 | 义务教育信息科技教学指南（国家平台） | 2 |
 | 人教A版普通高中课程标准实验教科书（历史版跨科） | 2 |
 | 人教B版普通高中数学 | 2 |

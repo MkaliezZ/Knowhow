@@ -99,6 +99,38 @@ def check_summary_count(document, pattern, expected):
         raise ValueError(f"{document} 的覆盖摘要计数为 {values}，应为 {expected}")
 
 
+def check_question_tables(geo_grade, it_module, question_topics):
+    """Count each cited question once, grouped by the topic it belongs to."""
+    def counts(filename, groups):
+        path = ROOT / "content/standards" / filename
+        sources = json.loads(path.with_suffix(".json").read_bytes())
+        cited = {qid for rows in sources.values() for row in rows for qid in row["questions"]}
+        topics = Counter(groups.values())
+        bank = Counter(groups[t] for t in question_topics.values() if t in groups)
+        direct = Counter(groups[question_topics[q]] for q in cited)
+        return [topics, bank, direct]
+
+    geo = "content/standards/geography.md"
+    columns = counts("geography", geo_grade)
+    rows = table((ROOT / geo).read_text(encoding="utf-8").splitlines(), "| 学习年级 | 知识点 | 诊断题 |")
+    total = rows.pop("**合计**")
+    check_counts(rows, {str(g): [col[g] for col in columns] for g in columns[0]})
+    check_counts({"地理": [v.strip("*") for v in total]}, {"地理": [sum(col.values()) for col in columns]})
+    check_summary_count(geo, r"地理收录 [\d,]+ 个知识点和 ([\d,]+) 道诊断题", sum(columns[1].values()))
+    check_summary_count(geo, r"按题号去重，([\d,]+) 道题直接关联课标条目", sum(columns[2].values()))
+
+    it = "content/standards/information-technology-senior.md"
+    topics, bank, direct = counts("information-technology-senior", it_module)
+    rows = table((ROOT / it).read_text(encoding="utf-8").splitlines(), "| 模块 | 建议年级 | 编号内容要求 |")
+    check_counts({name.split()[-1]: values[2:] for name, values in rows.items()},
+                 {unit: [topics[unit], direct[unit]] for unit in topics})
+    check_summary_count(it, r"这些点共可练 ([\d,]+) 道题", sum(bank.values()))
+    check_summary_count(it, r"高中知识点和 ([\d,]+) 道诊断题", sum(direct.values()))
+    status = "content/standards/STATUS.md"
+    check_summary_count(status, r"高中知识点共有 ([\d,]+) 道诊断题", sum(bank.values()))
+    check_summary_count(status, r"其中 ([\d,]+) 道由本版课标条款直接引用", sum(direct.values()))
+
+
 def check_relations(lines, report, topics, links):
     """Count distinct endpoints in each subject and both directions of each link."""
     same, cross, core = set(), set(), set()
@@ -190,14 +222,19 @@ def main(executable):
     stages = table(lines, "| 学科 | 小学知识点／诊断题 |")
     topic_stages = {}
     question_topics = {}
+    geo_grade, it_module = {}, {}
     links = []
     content = ROOT / "content"
     for path in [content / "curriculum.json", *sorted((content / "subjects").glob("*.json"))]:
         pack = json.loads(path.read_bytes())
+        geo_grade.update({t["id"]: t["grade"] for t in pack["topics"] if t["subject"] == "地理"})
+        it_module.update({t["id"]: t["unit"] for t in pack["topics"]
+                          if t["subject"] == "信息科技" and t["band"] == "高中"})
         topic_stages.update({t["id"]: (t["subject"], t["band"]) for t in pack["topics"]})
         question_topics.update({q["id"]: q["topic"] for q in pack["questions"] if not q.get("preview")})
         links.extend((e["prerequisite"], e["unlocks"]) for e in pack["links"])
     check_relations(lines, report, topic_stages, links)
+    check_question_tables(geo_grade, it_module, question_topics)
     topics_by_stage = Counter(topic_stages.values())
     questions_by_stage = Counter(topic_stages[topic] for topic in question_topics.values())
     for name, filename, compulsory, senior in [
@@ -218,7 +255,7 @@ def main(executable):
                        len(direct), coverage[name]["topics"]])
         values = [value for cell in stages[name] for value in cell.split("／")]
         check_counts({name: values}, {name: counts})
-    print("全科总表、十七科分册缺口、同科与跨科关联、九科与其他八科覆盖统计、语数英学段与课标题证均与当前数据一致。")
+    print("全科总表、十七科分册缺口、同科与跨科关联、九科与其他八科覆盖统计、语数英学段、地理年级与高中信息科技模块题数均与当前数据一致。")
 
 
 if __name__ == "__main__":

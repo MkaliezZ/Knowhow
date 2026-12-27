@@ -47,7 +47,7 @@ R767 = {'V098': ('思想政治', 11, 11, 11), 'V217': ('艺术', 93, 10, 12),
 R767_ALTERNATES = {'V206': ('科学', 16, 6, 6)}
 R768 = {'V007': ('体育与健康', 34, 2)}
 R768_ALTERNATES = {'V157': ('科学', 115, 8), 'V158': ('科学', 90, 8), 'V167': ('科学', 105, 4)}
-CURRENT_GAPS = 150
+CURRENT_GAPS = 146
 
 
 def partition():
@@ -185,11 +185,19 @@ def partition_books(release, old):
             raise ValueError('R773 must close only V069 and keep the IFRS source and journal article open')
     if release == 'R774':
         data, = read(batch / 'data.json')
-        if (len(old) != 151 or len(prior) != 151 or len(remaining) != CURRENT_GAPS
+        if (len(old) != 151 or len(prior) != 151 or len(remaining) != 150
                 or resolved != {'V077'} or other != {'V033', 'V039', 'V045'} or data['id'] != 'V076'
                 or any(prior[c]['kind'] != 'web' for c in resolved | other | {data['id']})
                 or {r['id']: r for r in pages + alternates + [data]} != archived_additions('R774')):
             raise ValueError('R774 must close only the original V077 PDF and retain the spreadsheet and web readings')
+    if release == 'R775' and (
+            len(old) != 150 or len(prior) != 150 or len(remaining) != CURRENT_GAPS
+            or resolved != {'V012', 'V013', 'V014', 'V015'} or other != {'V036'}
+            or prior['V015']['topic'] != prior['V029']['topic']
+            or any((prior[c]['subject'], prior[c]['kind']) != ('信息科技', 'web') for c in resolved | {'V016'})
+            or any(row['reader'] != prior[row['id']]['reference'] for row in pages + alternates)
+            or {r['id']: r for r in pages + alternates} != archived_additions('R775')):
+        raise ValueError('R775 must close four Mobile CSP lessons and retain V016, V029 and the WMO web reading')
     for row in pages + alternates:
         code = row['id']
         before = prior[code]
@@ -236,12 +244,13 @@ def check_coverage(executable, extra_books=()):
     # R770 added question pairs to unpaginated web sources, preserving all 154 gaps.
     _, philosophy, _, r771 = partition_books('R771', r769)
     _, charter, accounting, r773 = partition_books('R773', r771)
-    _, household, reports, remaining = partition_books('R774', r773)
+    _, household, reports, r774 = partition_books('R774', r773)
+    _, tutorials, cloud, remaining = partition_books('R775', r774)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
     count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams,
                                 r763_pages, r764_pages, r766_pages, r767_pages, r768_pages, arts, philosophy,
-                                charter, household)))
+                                charter, household, tutorials)))
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -260,7 +269,7 @@ def check_coverage(executable, extra_books=()):
                 + resolved + alternates + later + other + closed + diagrams + r763_pages
                 + r764_pages + supplements + r766_pages + readings + r767_pages + annual
                 + r768_pages + science_books + arts + geography + philosophy + charter + accounting
-                + household + reports + list(extra_books)):
+                + household + reports + tutorials + cloud + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']

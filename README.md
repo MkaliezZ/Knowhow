@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R774（开发版）
+## 当前进度 · R775（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,990 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、548 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,992 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、548 道诊断题。
+
+**R775 移动应用与沿岸观云**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip) · [使用说明](handoff/R775/README.md) · [原件与课标](handoff/R775/review.csv) · [科学自测](handoff/R775/science.csv) · [待核清单](handoff/R775/remaining.csv)
+
+**高三信息科技和地理新增 5 组 10 题。** 在导览应用里删掉花园，看看书屋会不会误用花园的坐标。试过同步删除、保存和重开，再练习判断云端回调、读取天气数据、比较海岸两侧的积云。另有科学自测 31 组，选用已有的 62 道题，可按年级筛选打印。
+
+Mobile CSP 三份指定讲义补齐 4 处，其中 2 处有印刷页码，2 处仅有 PDF 文件页。全科待核从 150 处降至 **146 处**，其中理科 **88 处**。《国际云图》1956 年版和科学课标书影各自列页，原登记仍待核。英语和数学未改动。
 
 **R774 储能与读表**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip) · [使用说明](handoff/R774/README.md) · [原件与课标](handoff/R774/review.csv) · [待核清单](handoff/R774/remaining.csv)
 
@@ -451,6 +457,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R775 交接说明](handoff/R775/README.md) · [移动应用与沿岸观云](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip)
 - [R774 交接说明](handoff/R774/README.md) · [储能与读表](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip)
 - [R773 交接说明](handoff/R773/README.md) · [调查边界与原文对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip)
 - [R772 交接说明](handoff/R772/README.md) · [算法初步与移动应用设计](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip)
