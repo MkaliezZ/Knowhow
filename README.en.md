@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R768 (development)
+## Current status · R769 (development)
 
-The core graph contains **27,434 topics**, **156,964 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 530 diagnostic questions.
+The core graph contains **27,434 topics**, **156,968 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 530 diagnostic questions.
+
+**R769 River oxygen readings and senior arts review** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip) · [Guide](handoff/R769/README.md) · [Oxygen readings](handoff/R769/water.csv) · [Science source index](handoff/R769/sources.csv) · [Page references](handoff/R769/review.csv) · [Open records](handoff/R769/remaining.csv)
+
+**22 new questions and six existing questions linked to web sources.** Open `water.html` to compare dissolved oxygen concentration and saturation on two days at the same river station. The 50 time points are estimates read from pages 175 and 176 of a USGS report. A second Grade 12 geography exercise uses a news photograph to distinguish the date of a submersible deployment from the publication date.
+
+Nine senior arts placements now have review exercises in their original volumes. Filter by the textbook grade to see the original topic grade and both curriculum references. Open records fell from 163 to **154**, including 92 in science subjects. The two geography readings retain the page numbers of the report and newspaper. English and mathematics are unchanged.
 
 **R768 Science readings by grade and a PE lesson on reactions** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip) · [Guide](handoff/R768/README.md) · [Science grade index](handoff/R768/grades.csv) · [Page references](handoff/R768/review.csv) · [Open records](handoff/R768/remaining.csv)
 
@@ -415,6 +421,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R769 handoff](handoff/R769/README.md) · [River oxygen readings and senior arts review](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip)
 - [R768 handoff](handoff/R768/README.md) · [Science readings by grade and a PE lesson on reactions](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip)
 - [R767 handoff](handoff/R767/README.md) · [Reading source records in class](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip)
 - [R766 handoff](handoff/R766/README.md) · [What does the evidence show?](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip)

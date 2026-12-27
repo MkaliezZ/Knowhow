@@ -14,6 +14,7 @@ from check_r728_sessions import submit
 from check_r731_sessions import saved
 from check_r740_sessions import start
 from page_reference import has_page, page_numbers
+from r761_placements import additions as archived_additions
 
 
 SUBJECTS = {
@@ -46,7 +47,7 @@ R767 = {'V098': ('思想政治', 11, 11, 11), 'V217': ('艺术', 93, 10, 12),
 R767_ALTERNATES = {'V206': ('科学', 16, 6, 6)}
 R768 = {'V007': ('体育与健康', 34, 2)}
 R768_ALTERNATES = {'V157': ('科学', 115, 8), 'V158': ('科学', 90, 8), 'V167': ('科学', 105, 4)}
-CURRENT_GAPS = 163
+CURRENT_GAPS = 154
 
 
 def partition():
@@ -152,7 +153,7 @@ def partition_books(release, old):
             ] for row in pages + alternates)):
         raise ValueError('R767 must close only the politics and arts pages, not a web lesson or data table')
     if release == 'R768' and (
-            len(old) != 164 or len(prior) != 164 or len(remaining) != CURRENT_GAPS
+            len(old) != 164 or len(prior) != 164 or len(remaining) != 163
             or {r['id']: (r['subject'], r['printed'], r['grade']) for r in pages} != R768
             or {r['id']: (r['subject'], r['printed'], r['grade']) for r in alternates} != R768_ALTERNATES
             or prior['V007']['kind'] != 'partial'
@@ -161,6 +162,13 @@ def partition_books(release, old):
                 f"{row['topic']}.r768-p{row['printed']}-{mode}" for mode in ('basic', 'transfer')
             ] for row in pages + alternates)):
         raise ValueError('R768 must close only the grade-two PE placement and retain all science standards')
+    if release == 'R769' and (
+            len(old) != 163 or len(prior) != 163 or len(remaining) != CURRENT_GAPS
+            or len(pages) != 9 or other != {'V040', 'V056'}
+            or any((prior[c]['subject'], prior[c]['kind']) != ('艺术', 'stage') for c in resolved)
+            or any((prior[c]['subject'], prior[c]['kind']) != ('地理', 'web') for c in other)
+            or {r['id']: r for r in pages + alternates} != archived_additions('R769')):
+        raise ValueError('R769 must close only nine art placements and retain the geography web entries')
     for row in pages + alternates:
         code = row['id']
         before = prior[code]
@@ -202,11 +210,12 @@ def check_coverage(executable, extra_books=()):
     # R765 selected a different volume and did not close any original placement.
     _, r766_pages, readings, r766 = partition_books('R766', r764)
     _, r767_pages, annual, r767 = partition_books('R767', r766)
-    _, latest, science_books, remaining = partition_books('R768', r767)
+    _, r768_pages, science_books, r768 = partition_books('R768', r767)
+    _, arts, geography, remaining = partition_books('R769', r768)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
     count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams,
-                                r763_pages, r764_pages, r766_pages, r767_pages, latest)))
+                                r763_pages, r764_pages, r766_pages, r767_pages, r768_pages, arts)))
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -224,7 +233,7 @@ def check_coverage(executable, extra_books=()):
     for row in (pages + additions + original + alternate + new_pages + new_alternates
                 + resolved + alternates + later + other + closed + diagrams + r763_pages
                 + r764_pages + supplements + r766_pages + readings + r767_pages + annual
-                + latest + science_books + list(extra_books)):
+                + r768_pages + science_books + arts + geography + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']

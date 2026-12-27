@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R768（开发版）
+## 当前进度 · R769（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,964 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、530 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,968 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、530 道诊断题。
+
+**R769 河流昼夜观测与高中艺术复习**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip) · [使用说明](handoff/R769/README.md) · [河流读数表](handoff/R769/water.csv) · [理科原件表](handoff/R769/sources.csv) · [教材对照表](handoff/R769/review.csv) · [待核清单](handoff/R769/remaining.csv)
+
+**新增 22 道题，另附 6 道原网页练习**。打开 `water.html`，比较同一河段两个日期的溶解氧浓度和饱和度。50 个时刻的估读值来自美国地质调查局年报第 175、176 页。高三地理还可用科考现场照片，区分潜器布放日期和报道日期。
+
+高中艺术 9 处已补齐同册复习题。选练时按高中用书年级筛选，原知识点年级和两套课标依据分列。全科原册待核从 163 处降至 **154 处**，其中理科 92 处。两组地理题的印刷页只归年报和报纸。英语和数学未改动。
 
 **R768 科学同年级对读与运动反应**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip) · [使用说明](handoff/R768/README.md) · [科学年级索引](handoff/R768/grades.csv) · [教材对照表](handoff/R768/review.csv) · [待核清单](handoff/R768/remaining.csv)
 
@@ -415,6 +421,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R769 交接说明](handoff/R769/README.md) · [河流昼夜观测与高中艺术复习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip)
 - [R768 交接说明](handoff/R768/README.md) · [科学同年级对读与运动反应](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip)
 - [R767 交接说明](handoff/R767/README.md) · [原始记录与课堂判断](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip)
 - [R766 交接说明](handoff/R766/README.md) · [材料能证明什么](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip)

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一条河的两个观测日 · Knowhow R769</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f4ed;color:#173e40;font:16px/1.6 system-ui,sans-serif}
+main{margin:auto;max-width:920px;padding:24px 18px 52px}
+nav{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+a,summary{color:#16645f;text-underline-offset:3px;font-weight:650}
+h1{font-size:clamp(1.6rem,5vw,2.3rem);margin:.25em 0;line-height:1.2}
+h2{font-size:1.22rem;line-height:1.4}
+p{margin:.7em 0}
+small{display:block;margin-top:18px;color:#466967;font-weight:650;letter-spacing:.06em}
+section,details{margin:18px 0;background:#fff;border:1px solid #ccdcd6;border-radius:15px;padding:19px 24px}
+.control,.values{display:flex;gap:.6em;align-items:center;flex-wrap:wrap}
+button{font:inherit;font-weight:650;cursor:pointer;color:#174749;background:white;border:1px solid #7ea8a4;border-radius:8px;min-height:44px;padding:6px 14px}
+button[aria-pressed=true]{background:#153f42;border-color:#153f42;color:#fff}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b86320;outline-offset:3px}
+.values{margin-top:16px;gap:10px}
+.values>div{flex:1;padding:12px 16px;border-radius:10px;background:#e7f5f4;color:#006967}
+.values>div+div{background:#fdf0e5;color:#984514}
+output{font-weight:750;display:block;font-size:1.38rem;font-variant-numeric:tabular-nums}
+svg{width:100%;display:block;touch-action:pan-y;cursor:crosshair}
+svg text{font:13px system-ui,sans-serif;fill:#4a6868}
+#hour{width:100%;margin:0;height:38px;accent-color:#135955;cursor:pointer}
+.clock{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
+.note{font-size:.93rem;color:#4c6263}
+.answer{background:#edf6f2;padding:10px 14px;border-radius:8px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px;text-align:left;border-bottom:1px solid #cbdad5}
+summary{cursor:pointer;padding:5px 0}
+li{margin:.35em 0}
+ul,ol{padding-left:1.4em}
+@media(max-width:520px){main{padding:16px 12px}section,details{padding:12px}button{padding:6px 9px}
+.values>div{padding:9px 6px;font-size:clamp(.76rem,3.7vw,.92rem)}output{font-size:clamp(.95rem,4.6vw,1.1rem)}th,td{padding:6px 3px;font-size:.87rem}}
+@media print{nav,button,input,summary{display:none}body{background:#fff}section{break-inside:avoid}svg{max-height:280px}}
+</style>
+<main>
+<nav><a href="index.html">← 返回教师用表</a><a href="water.csv" download>下载 50 个时刻的估读表</a></nav>
+<small>KNOWHOW　 /　 R769　 /　 地理 · 选修 4</small>
+<h1>同一条河的两个观测日</h1>
+<p>美国新泽西州萨德尔河洛迪站 · 01391500 · 2002 年</p>
+<p>先比较两天 06 时和 18 时的溶解氧浓度。哪一天的早晚差更大？再切换至饱和度，看哪条线上有读数超过 100%。</p>
+<section aria-label="同一时刻的两日读数">
+<div class="control" role="group" aria-label="纵轴指标">
+<button id="mg" aria-pressed="true">浓度 mg/L</button><button id="sat" aria-pressed="false">饱和度 %</button>
+</div>
+<div class="values" aria-live="polite">
+<div>● 6月11日 · 图34<output id="j11"></output></div>
+<div>◆ 6月25日 · 图35<output id="j25"></output></div>
+</div>
+<svg id="plot" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="6 月 11 日和 25 日的溶解氧变化，圆点实线为 11 日，菱形虚线为 25 日"></svg>
+<label class="control" for="hour">图上时刻 <span class="clock" id="time"></span></label>
+<input id="hour" type="range" min="0" max="24" step="1" value="6">
+<div class="control"><button data-hour="6">06 时</button><button data-hour="12">12 时</button><button data-hour="18">18 时</button></div>
+<p class="note">点击图线、拖动滑块或使用方向键逐时查看。数值从出版图线估读，保留到约 0.1 mg/L 或 1 个百分点。24 时指次日零时。连线仅连接相邻估读点。</p>
+<p><!--LINKS-->　<a href="index.html#V056">查看两道新题</a></p>
+<noscript>交互图需要 JavaScript。也可下载页首 CSV，按日期和时刻比较。</noscript>
+</section>
+<details><summary>看过两条曲线后，核对解释</summary>
+<p><!--READING--></p>
+<p>浓度用每升水中溶解氧的质量表示。饱和度把这个浓度与相应条件下的饱和值相比。要解释昼夜变化，还要看光照、水温、呼吸耗氧和水气交换等记录。</p></details>
+<section>
+<h2>同一批观测，两个日期栏</h2>
+<table><thead><tr><th>站号</th><th>网页起始日<br>2002 年 6 月</th><th>年报图号</th></tr></thead>
+<tbody><!--STATIONS--></tbody></table>
+<p><!--NOTE--></p>
+<p><!--WEB-->　<a href="teacher/water.json">估读方法和出处</a></p>
+<p class="note"><!--CREDIT--></p>
+</section>
+<h2>核对原始资料，重做 3 组已有题</h2>
+<p>原网页按栏目查阅。报刊页码、会议文件页和网页记录分别列出。</p>
+<!--REPORTS-->
+</main>
+<script>
+'use strict';
+const days=<!--POINTS-->;
+const el=id=>document.getElementById(id), plot=el('plot');
+let mode='mg_l', left=42, right=0;
+function paint(){
+  const w=Math.max(plot.clientWidth,282),h=w<460?227:275;
+  const hour=Number(el('hour').value), sat=mode==='saturation';
+  const ticks=sat?[40,60,80,100,120]:[4,5,6,7,8,9,10];
+  const low=ticks[0],high=ticks[ticks.length-1];
+  right=w-18;
+  const x=t=>left+(right-left)*t/24, y=v=>14+(high-v)/(high-low)*(h-52);
+  plot.setAttribute('viewBox','0 0 '+w+' '+h);
+  let html='';
+  for(const n of ticks){
+    const ref=sat&&n===100;
+    html+='<line x1="'+left+'" x2="'+right+'" y1="'+y(n)+'" y2="'+y(n)+'" stroke="'+(ref?'#526870':'#d5e0de')+'" stroke-dasharray="'+(ref?'3 3':'none')+'"/>';
+    html+='<text x="'+(left-8)+'" y="'+(y(n)+4)+'" text-anchor="end">'+n+'</text>';
+  }
+  for(let t=0;t<=24;t+=w<500?6:3){
+    html+='<text x="'+x(t)+'" y="'+(h-14)+'" text-anchor="middle">'+String(t).padStart(2,'0')+'</text>';
+  }
+  html+='<line x1="'+x(hour)+'" x2="'+x(hour)+'" y1="12" y2="'+(h-38)+'" stroke="#496366" stroke-width="1.4"/>';
+  const marks=[];
+  days.forEach((points,i)=>{
+    const v=points[hour][mode],color=i?'#ad4b13':'#057774';
+    const path=points.map(p=>x(p.hour)+','+y(p[mode])).join(' ');
+    html+='<polyline fill="none" stroke-linejoin="round" stroke="'+color+'" stroke-width="2.8" stroke-dasharray="'+(i?'8 4':'none')+'" points="'+path+'"/>';
+    const mark=i?'<path d="M0 -7 L7 0 0 7 -7 0Z"/>':'<circle r="5.8"/>';
+    marks.push('<g transform="translate('+x(hour)+' '+y(v)+')" fill="'+color+'" stroke="white" stroke-width="1.6">'+mark+'</g>');
+    el(i?'j25':'j11').textContent='约 '+(sat?v+'%':v.toFixed(1)+' mg/L');
+  });
+  plot.innerHTML=html+marks.join('');
+  const stamp=hour===24?'次日 00:00':String(hour).padStart(2,'0')+':00';
+  el('time').textContent=stamp;
+  el('hour').setAttribute('aria-valuetext',stamp);
+  el('mg').setAttribute('aria-pressed',String(!sat));
+  el('sat').setAttribute('aria-pressed',String(sat));
+}
+el('mg').onclick=()=>{mode='mg_l';paint()};
+el('sat').onclick=()=>{mode='saturation';paint()};
+el('hour').oninput=paint;
+document.querySelectorAll('[data-hour]').forEach(b=>b.onclick=()=>{el('hour').value=b.dataset.hour;paint()});
+plot.onclick=e=>{
+  const x=e.clientX-plot.getBoundingClientRect().left;
+  el('hour').value=Math.round(24*(x-left)/(right-left));
+  paint();
+};
+window.addEventListener('resize',paint);
+paint();
+</script>
+</html>

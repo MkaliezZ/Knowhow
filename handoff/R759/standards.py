@@ -76,6 +76,32 @@ def restore_it(clauses):
         clause['questions'].remove(q)
 
 
+def restore_geography(clauses):
+    """Keep R759/R760's web pairs and undo exactly the R769 companion readings."""
+    pages = json.loads((HERE.parent / 'R769/alternates.json').read_bytes())
+    expected = {
+        'V040': ('geography.deep-sea-observation-platforms-scale-sampling-and-evidence',
+                 '高中选修2 · 海洋地理 · 2.6', 1),
+        'V056': ('geography.oxygen-cycle-diel-aquatic-balance-and-saturation',
+                 '高中选修4 · 环境保护 · 4.1', 175),
+    }
+    if sorted(p['id'] for p in pages) != sorted(expected):
+        raise ValueError('Unexpected R769 geography readings')
+    for page in pages:
+        topic, section, printed = expected[page['id']]
+        pair = [f'{topic}.r769-p{printed}-{kind}' for kind in ('basic', 'transfer')]
+        clause, = [c for c in clauses if c['section'] == section]
+        if (page['standard'] != 'moe-senior-geography-2025'
+                or (page['topic'], page['section'], page['printed']) != (topic, section, printed)
+                or page['questions'] != pair or topic not in clause['topics']
+                or any(clause['questions'].count(q) != 1 for q in pair)):
+            raise ValueError('Invalid R769 geography registration for ' + page['id'])
+        for q in pair:
+            clause['questions'].remove(q)
+    if any('.r769-' in q for c in clauses for q in c['questions']):
+        raise ValueError('Unexpected additional R769 geography registration')
+
+
 def records(*, archived=False):
     proof = json.loads((HERE / 'standard-summary.json').read_bytes())
     images = {p['printed']: p['url'] for p in proof['pages']}
@@ -89,6 +115,8 @@ def records(*, archived=False):
             restore_science(clauses, archived)
         elif archived and code == IT:
             restore_it(clauses)
+        elif archived and code == 'moe-senior-geography-2025':
+            restore_geography(clauses)
         for clause in sorted(clauses, key=lambda c: c['printed_pages'][0]):
             pages, first = clause['printed_pages'], clause['reference']
             heading = clause['section']

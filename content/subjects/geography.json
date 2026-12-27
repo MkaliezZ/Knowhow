@@ -23018,6 +23018,21 @@
             "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r757-p35-basic",
             "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r757-p35-transfer"
           ]
+        },
+        {
+          "name": "人民日报海外版（高三地理专题阅读）",
+          "volume": "2017年8月15日 · 头版",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修2 海洋地理",
+          "chapter": "海洋科考 · 印刷第1页 · 从布放照片到带位置的近底记录",
+          "location": "印刷第1页（PDF第1页）。2017年8月15日头版下半部《“科学”号探秘卡罗琳海山》，图注说明8月14日“发现”号被吊出船舷。下潜轨迹、影像范围和全航次统计需另查原始记录。练习中的两份调查方案为课堂设例。",
+          "reference": "https://paper.people.com.cn/rmrbhwb/page/2017-08/15/01/rmrbhwb2017081501.pdf#page=1",
+          "reader": "https://paper.people.com.cn/rmrbhwb/page/2017-08/15/01/rmrbhwb2017081501.pdf",
+          "diagnostic_questions": [
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r769-p1-basic",
+            "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r769-p1-transfer"
+          ]
         }
       ]
     },
@@ -26465,6 +26480,21 @@
           "diagnostic_questions": [
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r752-p18-basic",
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r752-p18-transfer"
+          ]
+        },
+        {
+          "name": "美国地质调查局（水资源年报）",
+          "volume": "Water Resources Data—New Jersey, Water Year 2002, Volume 3",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "新泽西水质年报 · 印刷第175页 · 同一河段的两个六月日变化",
+          "location": "印刷第175页（PDF第189页）。图34上两栏为萨德尔河洛迪站（01391500）6月10日至14日的溶解氧浓度和饱和度。第176页（PDF第190页）。图35给出同站6月24日至7月1日相同指标的连续曲线。只比较2002年6月11日和25日两天相同时刻的图上估读值。仪器原始读数、全天极值和各过程贡献不能由此确定。",
+          "reference": "https://pubs.usgs.gov/wdr/WDR-NJ-02-3/pdf/wdr02-3.pdf#page=189",
+          "reader": "https://pubs.usgs.gov/wdr/WDR-NJ-02-3/pdf/wdr02-3.pdf",
+          "diagnostic_questions": [
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r769-p175-basic",
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r769-p175-transfer"
           ]
         }
       ]
@@ -253340,6 +253370,70 @@
       "feedback": "轻中度合计占比本月为100%－65.6%－3.2%＝31.2%。上年同月优良占80.9%，重度及以上占0.3%，轻中度合计18.8%。按公示数值相减上升12.4个百分点。",
       "textbook_only": true,
       "transfer": true
+    },
+    {
+      "id": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r769-p1-basic",
+      "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "8月15日的报纸刊出一张科考现场照。图注标明8月14日，“科学”号将“发现”号潜器吊出船舷。仅据这张照片和图注，哪项调查记录可以确认？",
+      "options": [
+        "8月15日潜器完成了海山整个坡面的精细测绘。",
+        "8月14日有潜器布放作业的现场记录。",
+        "8月14日潜器已在每个目标点成功取得底质样品。"
+      ],
+      "correct": 1,
+      "hint": "先把见报日期、照片所记事件和后续调查结果分开。",
+      "feedback": "照片与图注共同支持8月14日的布放环节。到达哪些点位、是否获得有效样品，还要核对航迹和采样记录。"
+    },
+    {
+      "id": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r769-p1-transfer",
+      "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂展示要检验“这条海山坡面各处都露出岩石”。手头有布放潜器的照片和一段能看见岩石的近底视频，视频没有位置标记。应优先补什么？",
+      "options": [
+        "把布放照片放大，标出潜器的颜色和尺寸。",
+        "在视频里找到岩石最清楚的一帧，作为整条坡面的代表。",
+        "用测深地形图分出不同坡段，再配准潜器航迹，核查各段的近底影像和采样点。"
+      ],
+      "correct": 2,
+      "hint": "近景能看清局部，但还需要把它放回具体的空间范围。",
+      "feedback": "地形图帮助分区，带位置的影像和点位样品有助于核查底质。没有覆盖的区域仍应标明未知。"
+    },
+    {
+      "id": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r769-p175-basic",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "图35中，6月25日18时同一站的溶解氧浓度约9.1 mg/L，饱和度约112%。同学要记录“每升水中溶了多少毫克氧”，并说明水体是否达到饱和。哪条记录正确？",
+      "options": [
+        "约112 mg/L，饱和度约9.1%。",
+        "约9.1 mg/L，饱和度超过100%。",
+        "约9.1 mg/L，饱和度超过100%说明应把它写成100%。"
+      ],
+      "correct": 1,
+      "hint": "先认准毫克每升所在的曲线，再和100%的参照水平比较。",
+      "feedback": "质量浓度读上栏，饱和度读第二栏。超过100%表示当时水中的溶解氧超过相应条件下的饱和值。"
+    },
+    {
+      "id": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r769-p175-transfer",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "同站图上估读，6月11日06时、18时溶解氧约为5.7、7.0 mg/L，25日这两个时刻约为4.6、9.1 mg/L。有人说“25日光合作用产生的氧一定更多”。哪种判断最有依据？",
+      "options": [
+        "两天各取两个时刻就可以确定全天最高与最低浓度。",
+        "两天在同一站，浓度增量的差就等于光合作用产氧量的差。",
+        "25日这两次读数相差更大。还要核对呼吸耗氧、水气交换等过程才能比较产氧量。"
+      ],
+      "correct": 2,
+      "hint": "把两时刻的浓度变化与期间只由光合作用产生的氧分开。",
+      "feedback": "两次读数相差约1.3和4.5 mg/L。水中氧还会被消耗，与空气交换或随水流迁移，单凭这组浓度不能分离光合作用的贡献。"
     }
   ]
 }

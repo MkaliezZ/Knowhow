@@ -1,0 +1,182 @@
+[
+  {
+    "id": "V039",
+    "topic": "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost",
+    "edition": "中国地质调查局（试采记录）",
+    "volume": "我国海域天然气水合物试采",
+    "reference": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html",
+    "grade": 12,
+    "questions": [
+      "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r227-hydrate-basic",
+      "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r227-hydrate-transfer"
+    ],
+    "standard": "moe-senior-geography-2025",
+    "section": "高中选修2 · 海洋地理 · 2.5",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "comparison": "原网页取 ArtBody 正文，报社取稿件 JSON 的 content。去掉标签，还原 HTML 实体，删除空白，保留数字和标点。统计字符与各年条目，按 UTF-8 计算正文 SHA-256。原件 SHA-256 按解压后的文件字节计算。",
+    "sources": [
+      {
+        "url": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html",
+        "sha256": "eaeb772eb68289fba6ead76ad89dec4a4ced9de75be81d1b836d088f35ed2164",
+        "title": "我国海域天然气水合物勘查开采之路",
+        "printed": null,
+        "pdf": null,
+        "locator": "中国地质调查局，1999年至2020年共14条。末条记3月18日第二轮试采，连续稳定产气30天，累计86.14万立方米，日均2.87万立方米。",
+        "characters": 873,
+        "text_sha256": "1e5d36d7e4dbe46eacbd695ea156b8e093f37273ebc2332d70069b16a09f7593",
+        "years": [
+          1999,
+          2002,
+          2004,
+          2007,
+          2009,
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020
+        ]
+      },
+      {
+        "url": "https://api.iziran.net/epaper/getLayouts?id=1&date=2020-03-30",
+        "sha256": "1d769677b4227d4c1d66ce0b8b1806cb5b19416b9feed3b8366afcb13a5a4639",
+        "title": "中国自然资源报 2020年3月30日",
+        "printed": null,
+        "pdf": null,
+        "locator": "第07版，目录列出3篇。版面定位将97171标在右侧，97170标在上方。仅据报社公开版次及位置记录，未取得版面图或 PDF。",
+        "reader": "https://www.iziran.net/h5/epaper.html?id=1&date=2020-03-30",
+        "date": "2020-03-30",
+        "layout": 17571,
+        "edition_label": "07版"
+      },
+      {
+        "url": "https://api.iziran.net/epaper/getArticle?id=97171",
+        "sha256": "d44b9efd327ec7a757683555b3451e8e659f7b6597e2beec9b8ad5334b359e82",
+        "title": "我国海域天然气水合物勘查开采之路",
+        "printed": null,
+        "pdf": null,
+        "locator": "同题年表共11条，未单列2014、2018、2019年。末条给出30天和累计86.14万立方米，未写3月18日或日均2.87万立方米。",
+        "reader": "https://www.iziran.net/h5/enews.html?content=97171",
+        "article": 97171,
+        "layout": 17571,
+        "edition_label": "07版",
+        "characters": 616,
+        "text_sha256": "afa1b2ba6f38d78f9dd313ce84347be92f80df07da516a4cc86884e4c4151b82",
+        "years": [
+          1999,
+          2002,
+          2004,
+          2007,
+          2009,
+          2011,
+          2013,
+          2015,
+          2016,
+          2017,
+          2020
+        ]
+      },
+      {
+        "url": "https://api.iziran.net/epaper/getArticle?id=97170",
+        "sha256": "9666c7c97c464d739b47227c0dd4e73aa473f847c0ff3bf9ffcacb709a5d1669",
+        "title": "五大看点详解 我国海域天然气水合物第二轮试采",
+        "printed": null,
+        "pdf": null,
+        "locator": "同版另稿第2问，用1个月描述试采窗口，列出产气总量86.14万立方米、日均2.87万立方米。",
+        "reader": "https://www.iziran.net/h5/enews.html?content=97170",
+        "article": 97170,
+        "layout": 17571,
+        "edition_label": "07版"
+      },
+      {
+        "url": "https://api.iziran.net/epaper/getLayouts?id=1&date=2020-04-01",
+        "sha256": "b84e66d3d20a2c9ce5ce1efa4e7db0bbf6fab0e8453360b9d23edd630e00081a",
+        "title": "中国自然资源报 2020年4月1日",
+        "printed": null,
+        "pdf": null,
+        "locator": "当日8版共46个目录项，未见同题。地调局网址包含20200401，当前网页未标发布日期。",
+        "date": "2020-04-01"
+      }
+    ],
+    "reason": "报社同名稿与地调局年表文字不同。86.14除以30约为2.87，计算结果能与同版另一稿核对。不能将另稿数据写成同名稿原文，也不能据短期产量推断储量或持续供气能力。"
+  },
+  {
+    "id": "V040",
+    "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+    "edition": "中国科学院海洋研究所（科考原始报道）",
+    "volume": "卡罗琳海山系统多学科调查",
+    "reference": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html",
+    "grade": 12,
+    "questions": [
+      "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r227-seamount-alt-basic",
+      "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r227-seamount-alt-transfer"
+    ],
+    "standard": "moe-senior-geography-2025",
+    "section": "高中选修2 · 海洋地理 · 2.6",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "url": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html",
+        "sha256": "52c0e3ed105e18e035af2167689a2c6537f742e0e5d11671f7c86e78c5e325fa",
+        "title": "卡罗琳海山系统多学科综合调查取得重要进展",
+        "printed": null,
+        "pdf": null,
+        "locator": "中国科学院海洋研究所，首段列8月7日深圳起航、9月5日返回三亚。“卡罗琳海山地形”图下分列断面站位22个、下潜15次、岩石41块、沉积物站位12个。",
+        "date": "2017-09-26",
+        "departure": "2017-08-07",
+        "return_to_sanya": "2017-09-05"
+      },
+      {
+        "url": "https://www.irso.info/wp-content/uploads/IRSO2017_MGT-RV-ENG_DIAO_LO_RES.pdf#page=21",
+        "sha256": "d258a9ad46834321c78b6a853a18c3f9a68d34f674637568e0058c01a653d83f",
+        "title": "The management of the investigation engineer of the scientific research vessel",
+        "printed": null,
+        "pdf": 21,
+        "locator": "IRSO 2017，Xinyuan Diao。文件第21页 Cruise report 右侧为卡罗琳海山航次报告封面。执行时间栏列8月7日至9月3日，航次首席徐奎栋。此处只展示封面，未标印刷页码。",
+        "date": "2017-10-18",
+        "execution": [
+          "2017-08-07",
+          "2017-09-03"
+        ]
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/html/2017-08/15/node_865.htm",
+        "sha256": "51a41a82637601aec2bdeba7cc65fe8c2a055bc75ab9aa331b207739edecc600",
+        "title": "人民日报海外版 2017年8月15日",
+        "printed": null,
+        "pdf": null,
+        "locator": "报纸目录第01版要闻，同时链接图文稿和该版 PDF。",
+        "edition_label": "第01版:要闻"
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/html/2017-08/15/content_1797975.htm",
+        "sha256": "756a063c9794fb92f1e814f79372f76fe910ee76231b121a484e71df0b0006d6",
+        "title": "“科学”号探秘卡罗琳海山",
+        "printed": null,
+        "pdf": null,
+        "locator": "图注日期为8月14日，署名新华社记者张旭东摄。",
+        "date": "2017-08-15",
+        "event": "2017-08-14"
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/page/2017-08/15/01/rmrbhwb2017081501.pdf#page=1",
+        "sha256": "d9cc73cc7078009ca8a803b3bb91e151444822f7b6c46f97c4e46d83762ee8b8",
+        "title": "“科学”号探秘卡罗琳海山",
+        "printed": 1,
+        "pdf": 1,
+        "locator": "人民日报海外版第10104号头版，报头为8月15日。中下部照片显示“发现”号吊出船舷，图注说明由“科学”号搭载。版次与报纸目录交叉核对。",
+        "date": "2017-08-15",
+        "event": "2017-08-14"
+      }
+    ],
+    "reason": "航次报告封面写执行时间，研究所报道写返港日，两处日期按各自含义保留。报纸记录其中一天的现场，不能从一张照片数出整航次下潜次数、样品数或站位数。"
+  }
+]

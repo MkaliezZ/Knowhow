@@ -20,6 +20,9 @@ PLACEMENTS = {
     'R766': {'V008': (3, 30), 'V093': (3, 46), 'V096': (4, 8), 'V134': (5, 4)},
     'R767': {'V098': (5, 11), 'V206': (5, 16), 'V217': (4, 93), 'V220': (5, 62)},
     'R768': {'V007': (3, 34), 'V157': (4, 115), 'V158': (6, 90), 'V167': (5, 105)},
+    'R769': {'V040': (8, 1), 'V056': (7, 175), 'V208': (3, 89), 'V209': (2, 19),
+             'V210': (2, 9), 'V211': (3, 86), 'V212': (2, 71), 'V213': (3, 32),
+             'V214': (2, 82), 'V222': (2, 44), 'V223': (2, 45)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -27,6 +30,8 @@ GRADES = {
     'R766': {'V008': 6, 'V093': 10, 'V096': 10, 'V134': 11},
     'R767': {'V098': 11, 'V206': 6, 'V217': 10, 'V220': 11},
     'R768': {'V007': 2, 'V157': 8, 'V158': 8, 'V167': 4},
+    'R769': {'V040': 12, 'V056': 12, 'V208': 10, 'V209': 11, 'V210': 11, 'V211': 11,
+             'V212': 11, 'V213': 11, 'V214': 11, 'V222': 10, 'V223': 10},
 }
 R764_BOOKS = {
     'V157': ('华东师范大学出版社《科学》（2022年版课程标准修订教材）', '科学九年级上册'),
@@ -44,14 +49,19 @@ R768_BOOKS = {
     'V158': ('人教版物理（2022课标）', '八年级上册'),
     'V167': ('统编版道德与法治（五四学制）', '四年级下册'),
 }
+R769_BOOKS = {
+    'V040': ('人民日报海外版（高三地理专题阅读）', '2017年8月15日 · 头版'),
+    'V056': ('美国地质调查局（水资源年报）', 'Water Resources Data—New Jersey, Water Year 2002, Volume 3'),
+}
 SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
-               'R767': (R767_BOOKS, 'data'), 'R768': (R768_BOOKS, 'standard')}
+               'R767': (R767_BOOKS, 'data'), 'R768': (R768_BOOKS, 'standard'),
+               'R769': (R769_BOOKS, 'web')}
 
 
 @cache
 def additions(release='R761'):
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
-             'R766': 'R764', 'R767': 'R766', 'R768': 'R767'}[release]
+             'R766': 'R764', 'R767': 'R766', 'R768': 'R767', 'R769': 'R768'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
     books, kind = SUPPLEMENTS.get(release, ({}, None))
@@ -70,7 +80,7 @@ def additions(release='R761'):
         gap = old[code]
         if release in GRADES:
             first = GRADES[release][code]
-            last = 12 if code in ('V217', 'V220') else first
+            last = 12 if row['subject'] == '艺术' else first
             if (row['grade'], row['end_grade']) != (first, last):
                 raise ValueError(f'{code}: unexpected {release} textbook grade')
         book = gap['edition'], gap['volume']
@@ -101,7 +111,7 @@ def _without(release, code, topic, books):
     band = '小学' if row['grade'] <= 6 and code != 'V008' else '初中' if row['grade'] <= 9 else '高中'
     expected.update(band=band, diagnostic_questions=row['questions'])
     if row['subject'] == '艺术':
-        first = 10 if code == 'V217' else 11
+        first = 10 if code in ('V208', 'V217', 'V222', 'V223') else 11
         if (row['grade'], row['end_grade']) != (first, 12):
             raise ValueError(f'{code}: unexpected art grade range')
         expected['grade_range'] = [first, 12]
@@ -115,8 +125,12 @@ def _without(release, code, topic, books):
     return books[:index] + books[index + 1:]
 
 
+def before_r769(code, topic):
+    return _without('R769', code, topic, topic['editions'])
+
+
 def before_r768(code, topic):
-    return _without('R768', code, topic, topic['editions'])
+    return _without('R768', code, topic, before_r769(code, topic))
 
 
 def before_r767(code, topic):
