@@ -1,0 +1,130 @@
+{
+  "V039": {
+    "topic": "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost",
+    "web": {
+      "file": "domestic/V039",
+      "url": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html",
+      "sha256": "eaeb772eb68289fba6ead76ad89dec4a4ced9de75be81d1b836d088f35ed2164",
+      "size": 6650,
+      "title": "我国海域天然气水合物勘查开采之路",
+      "published": null,
+      "printed": null,
+      "pdf": null,
+      "locator": "试采大事记 · 2020年3月18日第二轮试采段"
+    },
+    "book": {
+      "file": "domestic/tkgc.pdf",
+      "url": "https://tkgc.ijournals.cn/tkgcen/article/pdf/20210297",
+      "sha256": "4a6f25dd5e002d8819c3f945f221cf8c5929c642451c45c3e8d948b7895ec94b",
+      "size": 1571251,
+      "title": "天然气水合物储层超声雾化防砂排水采气实验研究",
+      "authors": [
+        "罗强",
+        "刘志辉",
+        "宁伏龙",
+        "窦晓峰",
+        "刘志超"
+      ],
+      "doi": "10.12143/j.ztgc.2022.03.003",
+      "publication": "《钻探工程》2022 年 5 月，第 49 卷第 3 期，第 23–28 页",
+      "pages": 6,
+      "printed": 24,
+      "pdf": 2,
+      "locator": "文件第 1 页核题名、卷期和 DOI。第 2 页左上角页码 24，下方左栏“0 引言”第一段列两轮试采，第二段讨论与商业开采的距离。"
+    },
+    "journal": {
+      "file": "domestic/publisher",
+      "url": "https://tkgc.ijournals.cn/tkgc/site/menus/20160116103941651",
+      "sha256": "af79e49447c324d76f5766b34cd255c98ebf355726c10786052cf983dabc31cf",
+      "size": 27542,
+      "locator": "《钻探工程》杂志简介，主管单位为中国地质调查局，主办单位为中国矿业报社、中国地质科学院勘探技术研究所。"
+    },
+    "catalog": {
+      "file": "domestic/article",
+      "url": "https://tkgc.ijournals.cn/tkgc/article/abstract/20210297",
+      "sha256": "0fee246f8f4bb95df5bf936b681c9aeab0a10863fb699bf98e149053db56190e",
+      "size": 57428,
+      "locator": "期刊文章详情页“引用本文”列出卷期和起止页。"
+    },
+    "tests": [
+      {
+        "year": 2017,
+        "days": 60,
+        "total_m3": 309000,
+        "daily_mean_m3": 5151,
+        "daily_peak_m3": 35000
+      },
+      {
+        "year": 2020,
+        "days": 30,
+        "total_m3": 861400,
+        "daily_mean_m3": 28700
+      }
+    ],
+    "mean_ratio": 5.57,
+    "comparison": "原网页列两轮试采天数和累计量，末条另列第二轮日均量。期刊引言还列出首轮日均量与最高日产量。表中统一用立方米，保留原刊显示的精度。第二轮日均约为首轮的 5.57 倍。",
+    "limit": "试采窗口长度不同，比较日均时各用本轮天数。总量与日均量的显示精度不同，日均量乘天数不一定精确还原所列总量。试采量不能直接用作储量、全年供应量或商业可行性结论。第 24 页只属于期刊，引言与地调局年表为不同稿件。"
+  },
+  "V045": {
+    "topic": "geography.classroom-earthquake-drill-shake-and-evacuation-phases",
+    "web": {
+      "file": "main/V045",
+      "url": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/xxaqgl/content/post_8802665.html",
+      "sha256": "249987743eedfce3ace0a1f3a8a2b19204f3006d8aede5dd5d858aaf66082942",
+      "size": 52308,
+      "title": "地震逃生指南",
+      "published": "2021-05-25 10:47",
+      "printed": null,
+      "pdf": null,
+      "locator": "（2）教室内的避震行动 · 第二、三段"
+    },
+    "book": {
+      "file": "main/045a.pdf",
+      "url": "https://yjglj.beijing.gov.cn/yjglzt/4561231.pdf",
+      "sha256": "27bd8e9d8b2fd50ef46746f7beea0fd2b945ef59a1128f0484feecf403fbc990",
+      "size": 42331993,
+      "title": "地震应急避险",
+      "series": "全民应急科普丛书·自然灾害篇",
+      "compiler": "中华人民共和国科学技术部组织编写",
+      "host": "北京市应急管理局",
+      "pages": 164,
+      "printed": 48,
+      "pdf": 56,
+      "locator": "文件第 1 页为封面。第 3 页目录列第二部分“震时应急避险”第 17 节“学校避震”。第 56 页左下角为印刷页码 48，正文上图为教室，下图为操场。"
+    },
+    "scenes": [
+      {
+        "location": "教室",
+        "features": [
+          "课桌",
+          "教师",
+          "讲台"
+        ]
+      },
+      {
+        "location": "操场",
+        "features": [
+          "草地",
+          "球门"
+        ]
+      }
+    ],
+    "comparison": "深圳市教育局网页第（2）项能按时间词区分震动期间、停止后和震后。北京应急管理局所载科普书第 48 页的两幅图同时归入震时情境。教室和操场是并列的场景，图的先后顺序不表示同一批学生的移动。",
+    "supplement": {
+      "file": "main/045b.pdf",
+      "url": "https://www.yantai.gov.cn/attach/0/dd67c659b391437e805271d9e3c4fa09.pdf",
+      "sha256": "e5ef8fb681db9927efa8f371b635423ecaa4817ec0646f25002304fa0ad1fb47",
+      "size": 209242,
+      "title": "突发地震事件专项应急预案",
+      "host": "烟台市人民政府网站",
+      "pages": 5,
+      "printed": null,
+      "pdf": [
+        3,
+        4
+      ],
+      "locator": "文件第 3 页分列“（一）应急避震”和“（二）紧急疏散”，第 4 页续列清点统计。两页未见印刷页码，仅对读栏目和阶段。"
+    },
+    "limit": "第 48 页不能证明已完成疏散、集合或清点，也不能回填给深圳市教育局网页或烟台网站附件。只辨认纸面场景、栏目和阶段，不把图示当作演练步骤。"
+  }
+}

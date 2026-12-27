@@ -4127,6 +4127,21 @@
             "politics.compare-household-budget-shares.r761-p57-basic",
             "politics.compare-household-budget-shares.r761-p57-transfer"
           ]
+        },
+        {
+          "name": "国家统计局（专题阅读）",
+          "volume": "2024年居民收入和消费支出情况",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 财经与生活",
+          "chapter": "城乡居民人均消费支出与食品烟酒占比",
+          "location": "PDF文件第4页（原件无印刷页号）。表2续表中城镇与农村居民人均消费支出及食品烟酒支出。对读文件第3页表1全国数据和第2页图2。",
+          "reference": "https://cif.mofcom.gov.cn/cif/html/upload/20250120132301440_2024%E5%B9%B4%E5%B1%85%E6%B0%91%E6%94%B6%E5%85%A5%E5%92%8C%E6%B6%88%E8%B4%B9%E6%94%AF%E5%87%BA%E6%83%85%E5%86%B5.pdf#page=4",
+          "reader": "https://www.stats.gov.cn/sj/zxfb/202501/t20250117_1958325.html",
+          "diagnostic_questions": [
+            "politics.compare-household-budget-shares.r774-v077-basic",
+            "politics.compare-household-budget-shares.r774-v077-transfer"
+          ]
         }
       ]
     },
@@ -4561,6 +4576,21 @@
           "diagnostic_questions": [
             "politics.compare-output-revenue-cost-and-profit.r761-p8-basic",
             "politics.compare-output-revenue-cost-and-profit.r761-p8-transfer"
+          ]
+        },
+        {
+          "name": "国家统计局（专题阅读）",
+          "volume": "2024年全国规模以上工业企业利润情况",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 财经与生活",
+          "chapter": "统计附表 · 营业收入、成本与利润总额",
+          "location": "2024年规模以上工业企业主要财务指标。查国家统计局附表1与附表3第6行总计、附表2的B6。增长率按发布稿可比口径。",
+          "reference": "https://www.stats.gov.cn/sj/zxfb/202501/P020250127324149881531.xlsx",
+          "reader": "https://www.stats.gov.cn/sj/zxfb/202501/t20250127_1958485.html",
+          "diagnostic_questions": [
+            "politics.compare-output-revenue-cost-and-profit.r774-v076-basic",
+            "politics.compare-output-revenue-cost-and-profit.r774-v076-transfer"
           ]
         }
       ]
@@ -18147,6 +18177,70 @@
       "correct": 0,
       "hint": "检查应收款减少和应付款增加分别怎样影响本月利润与现金净流入的差额。",
       "feedback": "旧款本月收回，增加本月现金但不形成新的收入。未付费用已减少利润，尚未流出现金。只考虑这两项，经营活动现金净流入比利润多 6 万元。"
+    },
+    {
+      "id": "politics.compare-output-revenue-cost-and-profit.r774-v076-basic",
+      "topic": "politics.compare-output-revenue-cost-and-profit",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "2024 年全国规模以上工业企业营业收入比上年增长 2.1%，营业成本增长 2.5%，利润总额下降 3.3%。三项均按统计发布的可比口径计算。下列解读哪项成立？",
+      "options": [
+        "营业收入增长，所以利润总额也增长 2.1%",
+        "营业成本增速高于营业收入增速，利润总额同比下降",
+        "营业收入增长 2.1% 说明实物产量增长 2.1%"
+      ],
+      "correct": 1,
+      "hint": "逐一对应收入、成本和利润三个指标。",
+      "feedback": "2.5% 高于 2.1%，利润总额的增速为负。营业收入还会受价格和产品构成影响，不能据此直接读出实物产量。"
+    },
+    {
+      "id": "politics.compare-output-revenue-cost-and-profit.r774-v076-transfer",
+      "topic": "politics.compare-output-revenue-cost-and-profit",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "同一统计范围内，全年营业收入为 1377661.8 亿元，营业成本为 1173148.2 亿元，利润总额为 74310.5 亿元。要复核公布的营业收入利润率 5.39%，应当怎样列式？",
+      "options": [
+        "营业收入减营业成本，再除以营业收入，乘 100%",
+        "利润总额除以营业成本，乘 100%",
+        "利润总额除以营业收入，乘 100%"
+      ],
+      "correct": 2,
+      "hint": "先找指标名称中的分母，再找已给出的利润数。",
+      "feedback": "74310.5 除以 1377661.8 再乘 100%，约为 5.39%。营业收入减营业成本未考虑其他影响利润的项目。"
+    },
+    {
+      "id": "politics.compare-household-budget-shares.r774-v077-basic",
+      "topic": "politics.compare-household-budget-shares",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "2024 年城镇居民人均消费支出 34557 元，其中食品烟酒 9957 元。农村居民相应数额为 19280 元和 6226 元。分别计算食品烟酒支出占比，哪项正确？",
+      "options": [
+        "城镇约 28.8%，农村约 32.3%",
+        "城镇约 32.3%，农村约 28.8%",
+        "城镇约 51.6%，农村约 18.0%"
+      ],
+      "correct": 0,
+      "hint": "同一组居民的分项与总支出配成一对。",
+      "feedback": "城镇用 9957 除以 34557，农村用 6226 除以 19280。城镇人均食品烟酒支出金额较高，占本组消费支出的比重却较低。"
+    },
+    {
+      "id": "politics.compare-household-budget-shares.r774-v077-transfer",
+      "topic": "politics.compare-household-budget-shares",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "同学把城镇、农村两组的食品烟酒支出占比直接相加再除以 2，想核对全国占比。已知全国居民人均食品烟酒支出 8411 元，人均消费支出 28227 元。应如何复核？",
+      "options": [
+        "直接平均两组百分数，因为只有两组",
+        "用 8411 除以 28227，再乘 100%，约为 29.8%",
+        "用城镇人均食品烟酒支出除以全国人均消费支出"
+      ],
+      "correct": 1,
+      "hint": "核对全国指标时，分子和分母应覆盖同一人群。",
+      "feedback": "全国两项人均支出采用相同的统计范围。直接平均城乡百分数会给两组相同权重，没有反映各组消费支出总额的差别。"
     }
   ]
 }

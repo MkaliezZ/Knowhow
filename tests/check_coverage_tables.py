@@ -85,6 +85,11 @@ def check_volume_table(lines, executable):
         gaps = [len(row["missing_practice_topic_ids"]) for row in rows]
         expected[label] = [len(rows), sum(count > 0 for count in gaps), sum(gaps)]
     check_counts(table(lines, "| 学科 | 已登记版本与册次组合 |"), expected)
+    status = "content/standards/STATUS.md"
+    check_summary_count(status, r"九门优先学科还有 ([\d,]+) 个在库知识点与册次组合待配",
+                        sum(expected[label][2] for label in PRIORITY))
+    check_summary_count(status, r"其余八门普通学科共有 ([\d,]+) 个知识点与册次组合待配",
+                        sum(expected[label][2] for label in OTHER))
 
 
 def check_summary_count(document, pattern, expected):

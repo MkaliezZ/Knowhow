@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R773（开发版）
+## 当前进度 · R774（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,984 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、544 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,990 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、548 道诊断题。
+
+**R774 储能与读表**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip) · [使用说明](handoff/R774/README.md) · [原件与课标](handoff/R774/review.csv) · [待核清单](handoff/R774/remaining.csv)
+
+**高三化学、地理和思想政治新增 5 组 10 题。** 在储能实验里调节负荷和时长，比较 67 台电池机组。按预设的 15 MW 持续 1 小时，9 台同时满足功率和能量要求，1 台缺值。其余题组练习读海域试采数据、学校避震图、企业利润表和居民消费支出表。
+
+国家统计局居民收支原稿与政府网站留存的五页 PDF 正文一致。城乡数据可定位到文件第 4 页，原件未印页码。全科待核由 151 处降至 **150 处**，其中理科 **92 处**。新增三份理科印本供对读，原网页仍待核页。英语和数学未改动。
 
 **R773 调查边界与原文对读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip) · [使用说明](handoff/R773/README.md) · [原件与课标](handoff/R773/review.csv) · [待核清单](handoff/R773/remaining.csv)
 
@@ -445,6 +451,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R774 交接说明](handoff/R774/README.md) · [储能与读表](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip)
 - [R773 交接说明](handoff/R773/README.md) · [调查边界与原文对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip)
 - [R772 交接说明](handoff/R772/README.md) · [算法初步与移动应用设计](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip)
 - [R771 交接说明](handoff/R771/README.md) · [理科原件核查与哲学原典对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R771/Knowhow-R771-handoff.zip)

@@ -22684,6 +22684,21 @@
             "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r756-p10-basic",
             "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r756-p10-transfer"
           ]
+        },
+        {
+          "name": "中国地质调查局主管《钻探工程》（专题阅读）",
+          "volume": "2022 年第 49 卷第 3 期",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修2 海洋地理",
+          "chapter": "海域试采 · 日均产量与长期供给",
+          "location": "印刷第24页（PDF第2页）。罗强等《天然气水合物储层超声雾化防砂排水采气实验研究》引言左栏。对读南海神狐海域两轮试采的天数、总量与日均产量。",
+          "reference": "https://tkgc.ijournals.cn/tkgcen/article/pdf/20210297#page=2",
+          "reader": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html",
+          "diagnostic_questions": [
+            "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r774-v039-basic",
+            "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r774-v039-transfer"
+          ]
         }
       ]
     },
@@ -26080,6 +26095,21 @@
           "diagnostic_questions": [
             "geography.classroom-earthquake-drill-shake-and-evacuation-phases.r230-school-basic",
             "geography.classroom-earthquake-drill-shake-and-evacuation-phases.r230-school-transfer"
+          ]
+        },
+        {
+          "name": "科技部全民应急科普丛书（专题阅读）",
+          "volume": "自然灾害篇 · 地震应急避险",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "学校避震图中的场所与演练阶段",
+          "location": "印刷第48页（PDF第56页）。第二部分第17节“学校避震”。上图以教室为场景，下图以操场为场景。演练照片与记录为课堂设例。",
+          "reference": "https://yjglj.beijing.gov.cn/yjglzt/4561231.pdf#page=56",
+          "reader": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/xxaqgl/content/post_8802665.html",
+          "diagnostic_questions": [
+            "geography.classroom-earthquake-drill-shake-and-evacuation-phases.r774-v045-basic",
+            "geography.classroom-earthquake-drill-shake-and-evacuation-phases.r774-v045-transfer"
           ]
         }
       ]
@@ -253481,6 +253511,70 @@
       "correct": 2,
       "hint": "四个极值能说明两条边界围住的每个地点都相同吗？",
       "feedback": "外框只保留四个方向的极值。旧调查没有到达山脊，无法据此判断当时有没有该物种。应先比较重叠范围内同季节、相近调查强度的多年记录，再分析其他影响因素。"
+    },
+    {
+      "id": "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r774-v039-basic",
+      "topic": "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "南海神狐海域两轮天然气水合物试采，第一次连续产气 60 天，累计 30.9 万立方米，日均 5151 立方米。第二次连续产气 30 天，累计 86.14 万立方米，日均 2.87 万立方米。文中的“约 5.57 倍”比较的是哪两个数？",
+      "options": [
+        "第二次日均产量与第一次日均产量",
+        "第二次累计产量与第一次累计产量",
+        "第一次连续产气天数与第二次连续产气天数"
+      ],
+      "correct": 0,
+      "hint": "先把两次日均产量换成同一个单位。",
+      "feedback": "2.87 万立方米约为 28700 立方米。按文中日均数相除约得 5.57。两次试采持续时间不同，累计产量之比约为 2.79。"
+    },
+    {
+      "id": "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r774-v039-transfer",
+      "topic": "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "第二轮试采的日均产量较高。报告还提到储层出砂会影响持续生产。若要讨论这处海域能否长期提供有经济价值的能源，下一步最需要补充哪类资料？",
+      "options": [
+        "把两轮试采的累计产量相加，作为整个海域的可采储量",
+        "较长时段的稳定产量、生产成本和海底环境监测记录",
+        "选产量最高的一天，按这一天的产量推算多年收益"
+      ],
+      "correct": 1,
+      "hint": "区分短期试采表现、长期供给能力和环境代价。",
+      "feedback": "日均产量的提高能说明试采表现有变化。评估长期利用还要考察稳定性、成本与环境影响。试采累计量无法替代储量调查。"
+    },
+    {
+      "id": "geography.classroom-earthquake-drill-shake-and-evacuation-phases.r774-v045-basic",
+      "topic": "geography.classroom-earthquake-drill-shake-and-evacuation-phases",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "学校避震读本在同一小节画了两幅图。上图有讲台、课桌和教师，下图有球门，文字分别以正在教室和正在操场为前提。两幅图适合怎样编排进演练记录？",
+      "options": [
+        "按先后顺序排成从教室到操场的路线",
+        "按震前和震后分成两次清点",
+        "按同一阶段中学生原来所在的两个场所并列"
+      ],
+      "correct": 2,
+      "hint": "看两则说明交代的是时间变化还是所在地点。",
+      "feedback": "两图都属于震时避险。场所不同，图的上下次序无法证明图中学生发生了转移。"
+    },
+    {
+      "id": "geography.classroom-earthquake-drill-shake-and-evacuation-phases.r774-v045-transfer",
+      "topic": "geography.classroom-earthquake-drill-shake-and-evacuation-phases",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "班级要复盘一次演练，记录了两张照片。甲拍到学生在操场，乙拍到教师在操场核对名单。若要确认哪一张拍的是模拟震动结束后的集合清点阶段，还应核对什么？",
+      "options": [
+        "演练信号记录、两张照片的时间和当时的活动记录",
+        "只比较操场上球门的位置",
+        "只看哪张照片中的学生人数多"
+      ],
+      "correct": 0,
+      "hint": "同一地点可以记录不同阶段的活动。",
+      "feedback": "先用信号记录界定阶段，再把时间与活动内容对上。操场这个地点本身不能证明已经进入集合清点阶段。"
     }
   ]
 }

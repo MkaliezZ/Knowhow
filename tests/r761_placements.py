@@ -25,6 +25,7 @@ PLACEMENTS = {
              'V214': (2, 82), 'V222': (2, 44), 'V223': (2, 45)},
     'R771': {'V104': (9, 243), 'V108': (10, 68)},
     'R773': {'V069': (4, 16), 'V078': (5, 45), 'V055': (12, None)},
+    'R774': {'V077': (4, None), 'V076': (4, None), 'V033': (11, 11), 'V039': (5, 24), 'V045': (4, 48)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -36,6 +37,7 @@ GRADES = {
              'V212': 11, 'V213': 11, 'V214': 11, 'V222': 10, 'V223': 10},
     'R771': {code: 12 for code in PLACEMENTS['R771']},
     'R773': {'V069': 10, 'V078': 12, 'V055': 12},
+    'R774': {code: 12 for code in PLACEMENTS['R774']},
 }
 R764_BOOKS = {
     'V157': ('华东师范大学出版社《科学》（2022年版课程标准修订教材）', '科学九年级上册'),
@@ -62,26 +64,40 @@ R773_BOOKS = {
     'V078': ('欧盟官方公报（国际会计准则选读）', '2023 年 L 237 · IAS 7 现金流量表'),
 }
 R773_DATA = 'https://figshare.com/articles/dataset/Species_Studied_Geography/26122111'
+R774_BOOKS = {
+    'V033': ('美国能源信息署（储能报告）', 'Battery Storage in the United States: An Update on Market Trends（2020 年版）'),
+    'V039': ('中国地质调查局主管《钻探工程》（专题阅读）', '2022 年第 49 卷第 3 期'),
+    'V045': ('科技部全民应急科普丛书（专题阅读）', '自然灾害篇 · 地震应急避险'),
+}
+R774_DATA = 'https://www.stats.gov.cn/sj/zxfb/202501/P020250127324149881531.xlsx'
 SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
                'R767': (R767_BOOKS, 'data'), 'R768': (R768_BOOKS, 'standard'),
-               'R769': (R769_BOOKS, 'web'), 'R773': (R773_BOOKS, 'web')}
+               'R769': (R769_BOOKS, 'web'), 'R773': (R773_BOOKS, 'web'),
+               'R774': (R774_BOOKS, 'web')}
 
 
 @cache
 def additions(release='R761'):
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
              'R766': 'R764', 'R767': 'R766', 'R768': 'R767', 'R769': 'R768',
-             'R771': 'R769', 'R773': 'R771'}[release]
+             'R771': 'R769', 'R773': 'R771', 'R774': 'R773'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
     books, kind = SUPPLEMENTS.get(release, ({}, None))
-    if release == 'R773':
-        # The dataset is an additional placement, not a printed page of the article.
+    if release in ('R773', 'R774'):
+        # Each release has one paginated original and an unpaginated companion dataset.
+        primary, code, kind_data, url = {
+            'R773': ('V069', 'V055', 'SHP', R773_DATA),
+            'R774': ('V077', 'V076', 'XLSX', R774_DATA),
+        }[release]
         data, = json.loads((HANDOFF / release / 'data.json').read_bytes())
-        if (data['id'] != 'V055' or data['format'] != 'SHP' or data['reference'] != R773_DATA
-                or data['reader'] != old['V055']['reference'] or data['leaf'] is not None
-                or [p['id'] for p in pages] != ['V069']):
-            raise ValueError('Expected one original R773 page and the unpaginated V055 companion')
+        if (data['id'] != code or data['format'] != kind_data or data['reference'] != url
+                or data['reader'] != old[code]['reference'] or data['leaf'] is not None
+                or [p['id'] for p in pages] != [primary]):
+            raise ValueError(f'Expected one original {release} page and the unpaginated {code} companion')
+        if release == 'R774' and (pages[0]['format'] != 'PDF' or pages[0]['leaf'] != 4
+                                  or not pages[0]['reference'].endswith('#page=4')):
+            raise ValueError('V077 must use the fourth PDF leaf without a printed folio')
         pages.append(data)
     if books:
         other = json.loads((HANDOFF / release / 'alternates.json').read_bytes())
@@ -106,7 +122,7 @@ def additions(release='R761'):
             if gap['kind'] != kind or book == books[code]:
                 raise ValueError(f'{code}: supplementary book must preserve the {kind} gap')
             book = books[code]
-        token = code.lower() if release in ('R771', 'R773') else f'p{printed}'
+        token = code.lower() if release in ('R771', 'R773', 'R774') else f'p{printed}'
         pair = [f"{gap['topic']}.{release.lower()}-{token}-{mode}" for mode in ('basic', 'transfer')]
         if (code in out or row['index'] != index or row['printed'] != printed
                 or (row['name'], row['volume']) != book
@@ -144,9 +160,13 @@ def _without(release, code, topic, books):
     return books[:index] + books[index + 1:]
 
 
+def before_r774(code, topic):
+    return _without('R774', code, topic, topic['editions'])
+
+
 def before_r773(code, topic):
     # The EU reading and the grade-10 economic lesson are two views of one topic.
-    return _without('R773', 'V078' if code == 'V096' else code, topic, topic['editions'])
+    return _without('R773', 'V078' if code == 'V096' else code, topic, before_r774(code, topic))
 
 
 def before_r771(code, topic):

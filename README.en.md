@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R773 (development)
+## Current status · R774 (development)
 
-The core graph contains **27,434 topics**, **156,984 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 544 diagnostic questions.
+The core graph contains **27,434 topics**, **156,990 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 548 diagnostic questions.
+
+**R774 Battery storage and data interpretation** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip) · [Guide](handoff/R774/README.md) · [Sources and curriculum](handoff/R774/review.csv) · [Open records](handoff/R774/remaining.csv)
+
+**Ten new Grade 12 questions in chemistry, geography and politics.** Set a load and duration to test 67 battery units against both power and energy requirements. The default 15 MW, one-hour scenario has nine matches and one unit with missing data. The other exercises cover offshore gas production trials, school earthquake diagrams, industrial profits and household spending.
+
+The full household statistics release matches a five-page government PDF. Its fourth file page locates the urban and rural figures. The document has no printed page numbers. Open records fell from 151 to **150**, including **92 in science subjects**. Three separate publications have verified printed pages. Their original web entries remain open. English and mathematics are unchanged.
 
 **R773 Survey boundaries and source readings** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip) · [Guide](handoff/R773/README.md) · [Sources and curriculum](handoff/R773/review.csv) · [Open records](handoff/R773/remaining.csv)
 
@@ -445,6 +451,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R774 handoff](handoff/R774/README.md) · [Battery storage and data interpretation](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip)
 - [R773 handoff](handoff/R773/README.md) · [Survey boundaries and source readings](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip)
 - [R772 handoff](handoff/R772/README.md) · [Algorithms and mobile app design](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip)
 - [R771 handoff](handoff/R771/README.md) · [Science source checks and philosophy readings](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R771/Knowhow-R771-handoff.zip)

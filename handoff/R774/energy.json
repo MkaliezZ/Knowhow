@@ -1,0 +1,51 @@
+{
+  "id": "V033",
+  "web": {
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+    "sha256": "76fad67f7b595869d36e0024c62d8d5e9d43c4f9ae7e7735d288a46c541d221a",
+    "size": 57952
+  },
+  "book": {
+    "url": "https://www.eia.gov/analysis/studies/electricity/batterystorage/pdf/battery_storage.pdf",
+    "sha256": "ccb226e19eb01cbf995ee45c9a74e2503e3c1afe35fbb14508d4254ea4859c62",
+    "size": 1825298
+  },
+  "archive": {
+    "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602016.zip",
+    "sha256": "27d17d22b9cf0da8167579a05ae04383ba3b3432f53080af84a99427b9020124",
+    "size": 16740095
+  },
+  "member": "3_4_Energy_Storage_Y2016.xlsx",
+  "member_sha256": "adcb23fb8d4fac29777bfe748b2f7997b72f90310c314a12a28075ed8000dc02",
+  "sheet": "Operable",
+  "columns": {
+    "plant": "D",
+    "state": "E",
+    "id": "G",
+    "technology": "I",
+    "mwh": "R",
+    "mw": "T"
+  },
+  "rows": 74,
+  "batteries": 67,
+  "missing": [
+    18
+  ],
+  "printed": 11,
+  "pdf": 12,
+  "locator": "2020 年 7 月报告，第 8 页定义功率、能量和时长。第 11 页图 3 上下两段比较 2018 年 PJM 与 CAISO 大型储能装置的平均功率及放电时长。",
+  "regions": [
+    {
+      "region": "PJM",
+      "mw": 10.8,
+      "minutes": 45
+    },
+    {
+      "region": "CAISO",
+      "mw": 6,
+      "minutes": 210
+    }
+  ],
+  "scope": "原网页第 2 段所指的 EIA-860 年报，按 2016 年 Operable 表筛选 Batteries，使用铭牌能量及最大放电速率。第 18 行缺两项，保留为空。每行对应机组，不合并同一电站。课堂模型按满电、铭牌能量全可用、恒功率和无损耗估算。",
+  "limit": "2016 年按机组统计的原始数据、2018 年发布的网页和 2020 年报告内的 2018 年区域均值分开使用，不能互借页码或用两项均值反推单台设备的能量。"
+}

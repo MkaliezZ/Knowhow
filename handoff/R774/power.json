@@ -1,0 +1,541 @@
+{
+  "source": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602016.zip",
+  "units": [
+    {
+      "row": 3,
+      "plant": "El Centro",
+      "id": "BESS",
+      "state": "CA",
+      "mwh": 20,
+      "mw": 30
+    },
+    {
+      "row": 4,
+      "plant": "Harding Street",
+      "id": "BAT1",
+      "state": "IN",
+      "mwh": 20,
+      "mw": 20
+    },
+    {
+      "row": 5,
+      "plant": "William F Wyman",
+      "id": "BESS",
+      "state": "ME",
+      "mwh": 10.9,
+      "mw": 16.2
+    },
+    {
+      "row": 6,
+      "plant": "Walter C Beckjord",
+      "id": "BECK1",
+      "state": "OH",
+      "mwh": 1,
+      "mw": 2
+    },
+    {
+      "row": 7,
+      "plant": "Walter C Beckjord",
+      "id": "BECK2",
+      "state": "OH",
+      "mwh": 0.8,
+      "mw": 2
+    },
+    {
+      "row": 8,
+      "plant": "Pebbly Beach",
+      "id": "NASB1",
+      "state": "CA",
+      "mwh": 6.8,
+      "mw": 1
+    },
+    {
+      "row": 10,
+      "plant": "AltaGas Pomona Energy Inc.",
+      "id": "BESS1",
+      "state": "CA",
+      "mwh": 20,
+      "mw": 20
+    },
+    {
+      "row": 11,
+      "plant": "Green Mountain Storage, LLC",
+      "id": "BGM",
+      "state": "PA",
+      "mwh": 10.4,
+      "mw": 10.4
+    },
+    {
+      "row": 12,
+      "plant": "Meyersdale Windpower",
+      "id": "BMY",
+      "state": "PA",
+      "mwh": 18,
+      "mw": 18
+    },
+    {
+      "row": 13,
+      "plant": "Grapeland Peaker",
+      "id": "BA1",
+      "state": "CA",
+      "mwh": 4,
+      "mw": 1
+    },
+    {
+      "row": 14,
+      "plant": "Center Peaker",
+      "id": "BA1",
+      "state": "CA",
+      "mwh": 4,
+      "mw": 1
+    },
+    {
+      "row": 17,
+      "plant": "Notrees Windpower",
+      "id": "BATT",
+      "state": "TX",
+      "mwh": 13.6,
+      "mw": 36
+    },
+    {
+      "row": 18,
+      "plant": "Kaheawa Wind Power II LLC",
+      "id": "2",
+      "state": "HI",
+      "mwh": null,
+      "mw": null
+    },
+    {
+      "row": 20,
+      "plant": "FPL Energy Illinois Wind LLC",
+      "id": "BFT",
+      "state": "IL",
+      "mwh": 8.3,
+      "mw": 20
+    },
+    {
+      "row": 21,
+      "plant": "Laurel Mountain",
+      "id": "2",
+      "state": "WV",
+      "mwh": 32,
+      "mw": 32
+    },
+    {
+      "row": 22,
+      "plant": "Battery Energy Storage System",
+      "id": "BESS",
+      "state": "AK",
+      "mwh": 11,
+      "mw": 40
+    },
+    {
+      "row": 23,
+      "plant": "University of California San Diego",
+      "id": "BS1",
+      "state": "CA",
+      "mwh": 2.5,
+      "mw": 2.5
+    },
+    {
+      "row": 26,
+      "plant": "Auwahi Wind Energy",
+      "id": "AWEB",
+      "state": "HI",
+      "mwh": 4.4,
+      "mw": 11
+    },
+    {
+      "row": 27,
+      "plant": "Los Alamos PV Site",
+      "id": "2",
+      "state": "NM",
+      "mwh": 6,
+      "mw": 1
+    },
+    {
+      "row": 28,
+      "plant": "Los Alamos PV Site",
+      "id": "3",
+      "state": "NM",
+      "mwh": 2.3,
+      "mw": 0.8
+    },
+    {
+      "row": 29,
+      "plant": "ESS Battery",
+      "id": "1",
+      "state": "AK",
+      "mwh": 3,
+      "mw": 3
+    },
+    {
+      "row": 30,
+      "plant": "Battery Utility of Ohio",
+      "id": "BOU",
+      "state": "OH",
+      "mwh": 34.2,
+      "mw": 36.4
+    },
+    {
+      "row": 31,
+      "plant": "OCI Alamo Solar I",
+      "id": "ASTRO",
+      "state": "TX",
+      "mwh": 0.3,
+      "mw": 1
+    },
+    {
+      "row": 32,
+      "plant": "Laverne Battery",
+      "id": "1",
+      "state": "MN",
+      "mwh": 7.6,
+      "mw": 1
+    },
+    {
+      "row": 33,
+      "plant": "Santa Rita Jail",
+      "id": "SRJBA",
+      "state": "CA",
+      "mwh": 4,
+      "mw": 0.3
+    },
+    {
+      "row": 34,
+      "plant": "KRS I Anahola Solar",
+      "id": "B5B6",
+      "state": "HI",
+      "mwh": 4.6,
+      "mw": 6
+    },
+    {
+      "row": 35,
+      "plant": "KRS II Koloa Solar",
+      "id": "BESS3",
+      "state": "HI",
+      "mwh": 1,
+      "mw": 1.5
+    },
+    {
+      "row": 36,
+      "plant": "AES ES Tait",
+      "id": "TTES",
+      "state": "OH",
+      "mwh": 4,
+      "mw": 20
+    },
+    {
+      "row": 37,
+      "plant": "Prosperity Energy Storage Facility",
+      "id": "GEN-2",
+      "state": "NM",
+      "mwh": 1.3,
+      "mw": 0.5
+    },
+    {
+      "row": 38,
+      "plant": "Vaca Dixon Battery Storage System",
+      "id": "BAT1",
+      "state": "CA",
+      "mwh": 14,
+      "mw": 2
+    },
+    {
+      "row": 39,
+      "plant": "Yerba Buena",
+      "id": "YB1",
+      "state": "CA",
+      "mwh": 28,
+      "mw": 4
+    },
+    {
+      "row": 40,
+      "plant": "Tehachapi Energy Storage Project",
+      "id": "TSP1",
+      "state": "CA",
+      "mwh": 32,
+      "mw": 8
+    },
+    {
+      "row": 41,
+      "plant": "KCP&L SmartGrid Innovation Park",
+      "id": "1",
+      "state": "MO",
+      "mwh": 1,
+      "mw": 1
+    },
+    {
+      "row": 42,
+      "plant": "AES Warrior Run Energy Storage Project",
+      "id": "BESS1",
+      "state": "MD",
+      "mwh": 3.7,
+      "mw": 10
+    },
+    {
+      "row": 43,
+      "plant": "Grand Ridge Battery Projects",
+      "id": "GIVB",
+      "state": "IL",
+      "mwh": 1,
+      "mw": 1.5
+    },
+    {
+      "row": 44,
+      "plant": "Grand Ridge Battery Projects",
+      "id": "GRES",
+      "state": "IL",
+      "mwh": 12.5,
+      "mw": 31.5
+    },
+    {
+      "row": 45,
+      "plant": "Elwood Energy Storage Center",
+      "id": "WCBS",
+      "state": "IL",
+      "mwh": 34.7,
+      "mw": 36.2
+    },
+    {
+      "row": 46,
+      "plant": "Jake Energy Storage Center",
+      "id": "JBS",
+      "state": "IL",
+      "mwh": 34.7,
+      "mw": 36.2
+    },
+    {
+      "row": 47,
+      "plant": "AEP Milton NaS",
+      "id": "1",
+      "state": "WV",
+      "mwh": 2,
+      "mw": 2
+    },
+    {
+      "row": 48,
+      "plant": "MESA 1",
+      "id": "A",
+      "state": "WA",
+      "mwh": 0.5,
+      "mw": 1
+    },
+    {
+      "row": 49,
+      "plant": "MESA 1",
+      "id": "B",
+      "state": "WA",
+      "mwh": 0.5,
+      "mw": 1
+    },
+    {
+      "row": 50,
+      "plant": "Genentech-Oceanside",
+      "id": "BA1",
+      "state": "CA",
+      "mwh": 2,
+      "mw": 1
+    },
+    {
+      "row": 51,
+      "plant": "Clinton Battery",
+      "id": "1",
+      "state": "OH",
+      "mwh": 4.1,
+      "mw": 10
+    },
+    {
+      "row": 52,
+      "plant": "HMV Minster Energy Storage System",
+      "id": "MIN02",
+      "state": "OH",
+      "mwh": 7,
+      "mw": 7
+    },
+    {
+      "row": 53,
+      "plant": "Beech Ridge Energy Storage",
+      "id": "BRES",
+      "state": "WV",
+      "mwh": 12.5,
+      "mw": 31.5
+    },
+    {
+      "row": 54,
+      "plant": "Salem Smart Power Center",
+      "id": "SSPC",
+      "state": "OR",
+      "mwh": 1.3,
+      "mw": 5
+    },
+    {
+      "row": 55,
+      "plant": "Glacier Battery Storage",
+      "id": "GLA",
+      "state": "WA",
+      "mwh": 4.4,
+      "mw": 2
+    },
+    {
+      "row": 56,
+      "plant": "ETT Presidio NaS Battery",
+      "id": "BOB",
+      "state": "TX",
+      "mwh": 4,
+      "mw": 4
+    },
+    {
+      "row": 57,
+      "plant": "Stafford Hill Solar",
+      "id": "BA1",
+      "state": "VT",
+      "mwh": 3.4,
+      "mw": 2
+    },
+    {
+      "row": 58,
+      "plant": "Cedartown Battery Energy Storage Project",
+      "id": "1",
+      "state": "GA",
+      "mwh": 2,
+      "mw": 1
+    },
+    {
+      "row": 60,
+      "plant": "Borrego Springs Energy Storage",
+      "id": "SES1",
+      "state": "CA",
+      "mwh": 1.5,
+      "mw": 0.5
+    },
+    {
+      "row": 61,
+      "plant": "Borrego Springs Energy Storage",
+      "id": "SES2",
+      "state": "CA",
+      "mwh": 3,
+      "mw": 1
+    },
+    {
+      "row": 62,
+      "plant": "Pala Energy Storage Yard",
+      "id": "SES1",
+      "state": "CA",
+      "mwh": 1.5,
+      "mw": 0.5
+    },
+    {
+      "row": 63,
+      "plant": "Pala Energy Storage Yard",
+      "id": "SES2",
+      "state": "CA",
+      "mwh": 2,
+      "mw": 1
+    },
+    {
+      "row": 64,
+      "plant": "Ortega Highway Energy Storage",
+      "id": "SES1",
+      "state": "CA",
+      "mwh": 3,
+      "mw": 1
+    },
+    {
+      "row": 65,
+      "plant": "Ortega Highway Energy Storage",
+      "id": "SES2",
+      "state": "CA",
+      "mwh": 3,
+      "mw": 1
+    },
+    {
+      "row": 66,
+      "plant": "Canyon Crest Academy",
+      "id": "SES",
+      "state": "CA",
+      "mwh": 3,
+      "mw": 1
+    },
+    {
+      "row": 67,
+      "plant": "CMEEC - Norwich Stott St Solar",
+      "id": "BA1",
+      "state": "CT",
+      "mwh": 3,
+      "mw": 0.8
+    },
+    {
+      "row": 68,
+      "plant": "AEP Churubusco NaS",
+      "id": "1",
+      "state": "IN",
+      "mwh": 2,
+      "mw": 2
+    },
+    {
+      "row": 69,
+      "plant": "AEP Bluffton NaS",
+      "id": "1",
+      "state": "OH",
+      "mwh": 2,
+      "mw": 2
+    },
+    {
+      "row": 70,
+      "plant": "McHenry Battery Storage",
+      "id": "MCH1",
+      "state": "IL",
+      "mwh": 7.8,
+      "mw": 19.8
+    },
+    {
+      "row": 71,
+      "plant": "Willey Battery Utility",
+      "id": "WBU",
+      "state": "OH",
+      "mwh": 34.2,
+      "mw": 36.6
+    },
+    {
+      "row": 72,
+      "plant": "Mira Loma Energy Storage Facility",
+      "id": "013A",
+      "state": "CA",
+      "mwh": 40,
+      "mw": 10
+    },
+    {
+      "row": 73,
+      "plant": "Mira Loma Energy Storage Facility",
+      "id": "013B",
+      "state": "CA",
+      "mwh": 40,
+      "mw": 10
+    },
+    {
+      "row": 74,
+      "plant": "Turner Energy Storage Project",
+      "id": "TES",
+      "state": "WA",
+      "mwh": 3.2,
+      "mw": 1.2
+    },
+    {
+      "row": 75,
+      "plant": "Millikan BESS",
+      "id": "PE101",
+      "state": "CA",
+      "mwh": 8,
+      "mw": 2
+    },
+    {
+      "row": 76,
+      "plant": "AES ADA Energy Storage Array",
+      "id": "ADA",
+      "state": "PA",
+      "mwh": 0.3,
+      "mw": 2
+    }
+  ]
+}

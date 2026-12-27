@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>能量够，功率也够吗？ · V033 储能读表</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#143e3f;--green:#08655d;--muted:#496866;--line:#bececa;--paper:#f3f7f4;--rust:#934315}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.56 system-ui,"PingFang SC",sans-serif;overflow-wrap:anywhere}
+main{max-width:1020px;margin:auto;padding:22px}
+header,.flex,nav,.scale,.measure{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.scale,.measure{justify-content:space-between}
+header,footer,.note,.scale{font-size:.9rem;color:var(--muted)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.5rem,4.3vw,2.12rem);margin-top:20px;line-height:1.3}
+h2{font-size:1.22rem;line-height:1.3;margin:5px 0 8px}
+h3{font-size:1rem}p{margin-top:6px}a{color:var(--green);text-underline-offset:3px}
+button,input,select{font:inherit;color:var(--ink);background:white;border:1px solid #89a7a1;border-radius:8px;min-width:0;max-width:100%;min-height:42px;padding:6px 11px}
+button,select{cursor:pointer}button:hover{border-color:var(--green)}button:disabled{opacity:.55;cursor:default}
+button[aria-pressed=true],button[aria-current=true]{background:var(--green);color:white;border-color:var(--green)}
+:focus-visible{outline:3px solid #ce6f29;outline-offset:2px}
+.task{margin-top:19px;display:grid;grid-template-columns:1fr 1fr auto;align-items:end;gap:12px;padding:16px;background:#153f40;color:white;border-radius:12px}
+.task label{min-width:0;font-weight:600}.task input{width:100%;margin-top:4px;font-size:1.1rem;font-variant-numeric:tabular-nums}
+.task button{align-self:end;min-height:44px}.task #formula{grid-column:1/-1;line-height:1.45}
+nav{margin:18px 0 10px}#print{margin-left:auto}#summary{margin-bottom:10px;font-variant-numeric:tabular-nums}
+.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:18px}
+.choose{display:grid;grid-template-columns:auto minmax(120px,1fr);align-items:center;gap:10px}
+#unit{width:100%}.quick{margin:12px 0 18px}.quick button{font-size:.9rem;min-height:36px}
+#result{border-top:1px solid var(--line);padding-top:16px}
+.chart{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:18px 0}
+.chart section{min-width:0}
+.measure strong{font-size:1.3rem;font-variant-numeric:tabular-nums}
+.track{position:relative;margin:14px 0 10px;background:#edf2f0;height:25px;border:1px solid var(--line);border-radius:3px}
+.track span{display:block;background:var(--green);height:100%}
+.track b{position:absolute;top:-7px;bottom:-7px;border-left:3px solid var(--ink)}
+[data-state=no] .track span{background:var(--rust)}
+[data-state=unknown] .track span,[data-state=invalid] .track span,[data-state=invalid] .track b{display:none}
+[data-state=no] strong,[data-state=no] .check{color:var(--rust)}
+[data-state=yes] .check{color:var(--green)}
+.check{font-weight:700;margin-top:5px}#verdict{border-radius:8px;padding:12px;background:#e1f1ea}
+#verdict[data-state=no]{background:#fcf0e7}#verdict[data-state=unknown],#verdict[data-state=invalid]{background:#edf2f0}
+.ask{margin:18px 0}footer{border-top:1px solid var(--line);padding-top:10px}
+#records{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#records button{width:100%;height:100%;display:block;text-align:left;line-height:1.46}
+#records span,#records b{display:block}#records span{font-size:.9rem}
+#records li{min-width:0}#records button:not([aria-current=true]) b{color:var(--green)}
+#records button[data-state=no]:not([aria-current=true]) b{color:var(--rust)}
+[hidden]{display:none!important}
+@media(max-width:640px){
+main{padding:14px}header{gap:5px}.task{grid-template-columns:1fr 1fr;gap:9px;padding:12px}
+.task button{grid-column:1/-1}nav{gap:6px}nav button{flex:auto;padding:5px;font-size:.94rem}
+.panel{padding:13px}.choose{grid-template-columns:1fr;gap:4px}.quick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.quick span{display:none}.quick button{padding:5px}
+.chart,#records{grid-template-columns:1fr}.chart{gap:16px}.measure,.scale{gap:5px}
+}
+@page{size:A4;margin:15mm}
+@media print{
+body{background:white;color:#111;font-size:11pt}main{padding:0;max-width:none}
+nav,header a,.choose,.quick,#all,.task button,.task label{display:none!important}
+#one[hidden]{display:block!important}.task{display:block;padding:9px 0;border-top:1px solid #444;border-radius:0;background:white;color:#111;margin:12px 0}
+#result{border:0;padding:0}.chart{grid-template-columns:1fr 1fr;gap:18px}.panel{break-inside:avoid;padding:14px}
+.track,.track span,#verdict{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.track span{border-bottom:3px solid currentColor}#source:after{content:" " attr(href)}h1{font-size:21pt}
+}
+</style>
+<main>
+<header><a href="index.html#V033">← 返回教师卷</a><span>V033 · 高中化学 · 储能读表</span></header>
+<h1>能量够，功率也够吗？</h1>
+<p>同一项供电任务有两个条件。每一刻要供得上，整个时段也要撑得住。</p>
+<div class="task">
+<label>负荷（MW）<input id="mw" type="number" min="0.1" max="100" step="0.1" inputmode="decimal" value="15" required></label>
+<label>时长（分钟）<input id="minutes" type="number" min="1" max="1440" step="1" inputmode="numeric" value="60" required></label>
+<button id="reset">恢复预设</button>
+<div id="formula" role="status"></div>
+</div>
+<nav aria-label="选读方式">
+<button id="showOne" aria-pressed="true" aria-controls="one">看一台</button>
+<button id="showAll" aria-pressed="false" aria-controls="all">看全部</button>
+<button id="print">打印选中机组</button>
+</nav>
+<p id="summary"></p>
+<div class="panel" id="one">
+<div class="choose"><label for="unit">按原表行号选机组</label><select id="unit"></select></div>
+<div class="flex quick" id="quick"><span class="note">对照</span></div>
+<article id="result" aria-live="polite">
+<div class="note" id="tag"></div>
+<h2 id="plant"></h2>
+<p class="note">实色条表示机组参数，竖线表示任务要求。两图刻度独立，从零起算。缺值不画实色条。</p>
+<div class="chart">
+<section id="power"><div class="measure"><h3>最大放电功率</h3><strong></strong></div>
+<div class="track" aria-hidden="true"><span></span><b></b></div><div class="scale"></div><div class="check"></div></section>
+<section id="energy"><div class="measure"><h3>铭牌能量</h3><strong></strong></div>
+<div class="track" aria-hidden="true"><span></span><b></b></div><div class="scale"></div><div class="check"></div></section>
+</div>
+<div id="verdict"></div>
+</article>
+</div>
+<section class="panel" id="all" hidden>
+<h2>2016 年电池机组</h2>
+<p class="note">点选一行查看两项判断。只列原表中标为 Batteries 的记录，行号可能不连续。同一站点的不同机组分开读。</p>
+<ul id="records"></ul>
+</section>
+<section class="ask">
+<h2>课堂讨论</h2>
+<p>恢复预设后，比较第 5 行和第 39 行。只缩短供电时间，哪一台仍过不了功率这一关？第 18 行缺少的数字能写成零吗？</p>
+</section>
+<footer>
+<p>课堂模型假设满电，铭牌能量全部可用，按给定负荷恒定输出，不计损耗，不充电。结果只表示两项理想条件是否满足，不代表实测表现或调度建议。</p>
+<p><a id="source" rel="noopener">美国能源信息署 · 2016 Form EIA-860 原表（ZIP）</a></p>
+<p>3_4_Energy_Storage_Y2016.xlsx · Operable 表 · 机组编号 G 列，铭牌能量 R 列，最大放电功率 T 列。这里使用 2016 年单机数据，不能用 2018 年地区平均值替代。</p>
+</footer>
+</main>
+<script>
+const data=__POWER__;
+const el=id=>document.getElementById(id);
+const units=data.units, unit=el('unit'), load=el('mw'), time=el('minutes');
+el('source').href=data.source;
+const identify=u=>'第 '+u.row+' 行 · '+u.state+' · '+u.plant+' · '+u.id;
+const reading=(v,suffix)=>v==null?'未填':v+' '+suffix;
+const list=units.map(u=>{
+  unit.add(new Option(identify(u),String(u.row)));
+  const li=document.createElement('li'),button=document.createElement('button');
+  button.dataset.row=u.row;
+  button.append(document.createTextNode(identify(u)),document.createElement('span'),document.createElement('b'));
+  button.querySelector('span').textContent=reading(u.mw,'MW')+' · '+reading(u.mwh,'MWh');
+  button.onclick=()=>choose(u.row,true);
+  li.append(button);el('records').append(li);
+  return button;
+});
+for(const n of [3,5,39,18]){
+  const btn=document.createElement('button');
+  btn.dataset.row=n;btn.textContent='第 '+n+' 行';btn.onclick=()=>choose(n);
+  el('quick').append(btn);
+}
+function view(all){
+  el('all').hidden=!all;el('one').hidden=all;
+  el('showOne').setAttribute('aria-pressed',String(!all));
+  el('showAll').setAttribute('aria-pressed',String(all));
+}
+function choose(n,focus=false){
+  unit.value=String(n);view(false);render();
+  if(focus)unit.focus();
+}
+function describe(a,b){
+  if(a==='invalid')return ['invalid','请先填写有效的任务'];
+  if(a==='no'||b==='no'){
+    const fail=a===b?'功率和能量':a==='no'?'功率':'能量';
+    return ['no',fail+'不足'+([a,b].includes('unknown')?'，另一项无法判断':'')];
+  }
+  return a==='unknown'||b==='unknown'?['unknown','无法判断，原表缺值']:['yes','两项均满足'];
+}
+function draw(id,value,required,suffix,state){
+  const root=el(id), target=state==='invalid'?'':format(required)+' '+suffix;
+  root.dataset.state=state;
+  root.querySelector('strong').textContent=reading(value,suffix);
+  const scale=Math.max(value??0,required||0,0.1)*1.1;
+  root.querySelector('.track span').style.width=value==null?'':(value/scale*100)+'%';
+  root.querySelector('.track b').style.left=target?(required/scale*100)+'%':'';
+  root.querySelector('.scale').textContent=target?'任务要求 '+target:'任务待填写';
+  root.querySelector('.check').textContent={yes:'满足',no:'不足',unknown:'无法判断，原表未填',invalid:'待判断'}[state];
+}
+function format(x){
+  const rounded=Number(x.toFixed(4));
+  return (Math.abs(x-rounded)>1e-9?'约 ':'')+rounded;
+}
+function render(){
+  const p=load.valueAsNumber,t=time.valueAsNumber;
+  const valid=load.validity.valid&&time.validity.valid&&p>0&&t>0;
+  const energy=p*t/60;
+  el('formula').textContent=valid?'负荷 '+p+' MW，持续 '+t+' 分钟。所需能量为 '+p+' × '+t+' ÷ 60，即 '+format(energy)+' MWh。':
+    '负荷请输入 0.1 至 100 MW，最多一位小数。时长请输入 1 至 1440 的整数分钟。';
+  el('print').disabled=!valid;
+  const counts={yes:0,no:0,unknown:0,invalid:0};
+  // Compare in tenths of MW and tenths of MW-minutes, before rounding for display.
+  const judge=(value,factor,required)=>!valid?'invalid':value==null?'unknown':
+    Math.round(value*10)*factor>=required?'yes':'no';
+  const demand=Math.round(p*10);
+  units.forEach((u,i)=>{
+    const a=judge(u.mw,1,demand),b=judge(u.mwh,60,demand*t),[state,label]=describe(a,b);
+    const selected=String(u.row)===unit.value;
+    counts[state]++;
+    list[i].dataset.state=state;
+    list[i].setAttribute('aria-current',String(selected));
+    list[i].querySelector('b').textContent=label;
+    if(!selected)return;
+    el('plant').textContent=u.plant;
+    el('tag').textContent='原表第 '+u.row+' 行 · '+u.state+' · 机组 '+u.id;
+    draw('power',u.mw,p,'MW',a);draw('energy',u.mwh,energy,'MWh',b);
+    el('verdict').dataset.state=state;
+    el('verdict').textContent=label+'。';
+    el('print').textContent='打印第 '+u.row+' 行';
+  });
+  for(const btn of el('quick').querySelectorAll('button'))btn.setAttribute('aria-current',String(unit.value===btn.dataset.row));
+  el('summary').textContent='共 '+units.length+' 条记录'+(valid?' · 两项均满足 '+counts.yes+' · 不足 '+counts.no+' · 无法判断 '+counts.unknown:'');
+}
+el('showAll').onclick=()=>view(true);el('showOne').onclick=()=>view(false);
+el('print').onclick=()=>window.print();
+el('reset').onclick=()=>{load.value='15';time.value='60';render()};
+load.oninput=time.oninput=unit.onchange=render;
+render();
+</script>
+</html>
