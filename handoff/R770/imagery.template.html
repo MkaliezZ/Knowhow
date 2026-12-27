@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遥感图像对读 · Knowhow R770</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f4ed;color:#173e40;font:16px/1.56 system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:900px;margin:auto;padding:20px 18px 44px}
+header,.switch,.track,.links{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+header,.track{justify-content:space-between}
+a,summary{color:#08615b;font-weight:650;text-underline-offset:3px}
+header span,footer,.muted,.track{font-size:.91rem;color:#425f5d}
+h1{font-size:clamp(1.65rem,5vw,2.35rem);line-height:1.2;margin:.6em 0 .25em}
+h2{font-size:1.35rem;line-height:1.35;margin:0}
+h3{font-size:1.05rem;margin:0}
+p{margin:.5em 0}
+nav,.pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+nav a,button{display:block;color:#174749;text-align:center;border:1px solid #7ea8a4;border-radius:10px;
+  font:inherit;font-weight:650;padding:8px 12px;min-height:44px;background:white;cursor:pointer;text-decoration:none}
+nav a[aria-current],button[aria-pressed=true]{background:#153f42;color:#fff;border-color:#153f42}
+nav b{margin-right:8px}
+:focus-visible{outline:3px solid #b86320;outline-offset:3px}
+article{margin-top:14px;background:white;border:1px solid #ccdcd6;border-radius:14px;padding:22px;scroll-margin-top:24rem}
+.switch{margin:16px 0}
+.switch button{flex:1;min-width:5.5em}
+.track strong{font-variant-numeric:tabular-nums;color:#123e43}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px}
+.pair>div{border-radius:10px;background:#edf3ef;padding:14px;text-align:center;display:flex;flex-direction:column}
+.pair p{font-size:.94rem;flex-grow:1}
+.ink{height:80px;border-radius:8px;margin:.5rem 0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+output{font-size:.95rem;font-weight:700;font-variant-numeric:tabular-nums}
+.note,.answer{border-left:4px solid #0e7a71;background:#e8f6f2;padding:10px 13px;margin:.85em 0}
+.scope{padding:12px 14px;background:#fbf1df;color:#713c18;border-radius:8px}
+svg{width:100%;max-width:300px;align-self:center;margin-top:4px}
+svg text{font-size:20px;text-anchor:middle}
+.incoming,.returning{stroke-width:4;fill:none}
+[data-step="1"] .returning,[data-step="2"] .incoming{opacity:.12}
+summary{padding:8px 0;cursor:pointer}
+.exercise{margin:14px 0}
+ol{padding-left:1.65em}
+table{border-collapse:collapse;width:100%}
+td,th{padding:5px 8px;border:1px solid #ccdcd6;text-align:left}
+footer{border-top:1px solid #ccdcd6;margin-top:14px;padding-top:16px}
+.links{gap:6px 1.2rem}
+@media(max-width:600px){
+ main{padding:12px 9px 30px}
+ nav,.pair{gap:6px}
+ nav a{padding:6px 2px;font-size:.9rem}
+ nav b{display:block;margin:0}
+ h2{font-size:1.15rem}
+ article{padding:13px}
+ .switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ [data-paths] .switch{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .switch button{font-size:.91rem;padding:4px;min-width:0}
+ .pair>div{padding:10px 5px}
+ .pair p,output{font-size:.85rem}
+ h3{font-size:.96rem}
+ svg text{font-size:23px}
+}
+@page{size:A4;margin:12mm}
+@media print{
+ body{background:white;font-size:10pt;line-height:1.32}
+ main,article{padding:0;border:0}
+ header a,button,nav,.switch,summary,.links,details:not(.tasks){display:none}
+ h1,h2,h3{font-size:13pt}
+ .ink{height:12mm}
+ .pair>div{padding:5px}
+ svg{max-width:50mm}
+ .track,.muted,output,.pair p,footer{font-size:9pt}
+ p,ol,.exercise,.note,.scope,.answer,footer{margin:4px 0}
+ .note,.scope,.answer,td,th,footer{padding:3px}
+ .exercise,.pair{break-inside:avoid}
+ a{color:inherit;text-decoration:none}
+}
+</style>
+<main>
+<header><a href="index.html">← 返回教师首页</a><span>R770 · 高三地理 · 教师用</span>
+<button type="button" id="print">打印当前组</button></header>
+<h1>遥感图像对读</h1>
+<p>选一组观察色样或追踪能量。离线可用，查看 NASA 原文与整图需联网。</p>
+<nav aria-label="选择观测任务">
+<a href="#V052"><b>V052</b>同景换波段</a>
+<a href="#V053"><b>V053</b>同地换日期</a>
+<a href="#V054"><b>V054</b>主被动仪器</a>
+</nav>
+<noscript>请启用 JavaScript 查看交互色样。下方仍可阅读三组题目和资料说明。</noscript>
+<!--PANELS-->
+</main>
+<script>
+const panels = [...document.querySelectorAll('article')];
+const nav = [...document.querySelectorAll('nav a')];
+function select() {
+  const active = panels.find(p => '#' + p.id === location.hash) || panels[0];
+  panels.forEach(p => p.hidden = p !== active);
+  nav.forEach(a => {
+    if (a.hash === '#' + active.id) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  });
+}
+nav.forEach(a => a.addEventListener('click', e => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  location.hash = a.hash;
+  select();
+}));
+window.addEventListener('hashchange',select);
+select();
+document.querySelectorAll('[data-points],[data-paths]').forEach(box => {
+  const buttons = [...box.querySelectorAll('button')];
+  const points = box.hasAttribute('data-points');
+  const rows = JSON.parse(points ? box.dataset.points : box.dataset.paths);
+  const note = box.querySelector('.note');
+  function update(i) {
+    buttons.forEach((b,j) => b.setAttribute('aria-pressed',String(i === j)));
+    const row = rows[i];
+    if (!points) {
+      box.dataset.step = i;
+      note.textContent = row;
+      return;
+    }
+    box.querySelector('.position').textContent = row.label + ' · (' + row.x + ', ' + row.y + ')';
+    box.querySelectorAll('.ink').forEach((ink,j) => {
+      const display = row.rgb[j].join(', ');
+      ink.style.backgroundColor = 'rgb(' + display + ')';
+      ink.nextElementSibling.textContent = 'RGB (' + display + ')';
+    });
+    note.textContent = row.note;
+  }
+  buttons.forEach((b,i) => b.addEventListener('click',() => update(i)));
+  update(0);
+});
+document.getElementById('print').addEventListener('click',() => window.print());
+</script>
+</html>

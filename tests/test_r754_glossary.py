@@ -8,6 +8,7 @@ from pathlib import Path
 import unittest
 from unittest.mock import patch
 
+from check_r770_sessions import before_r770
 from page_reference import has_page, page_numbers
 
 
@@ -96,6 +97,9 @@ class GlossaryR754(unittest.TestCase):
                 self.assertEqual((row['band'], row['topic_grade'], row['grade'], row['end_grade']),
                                  ('高中', 11, 11, 11))
                 before = topic['editions'][:index]
+                if code == 'V137':
+                    # V141's MeSH reading shares the topic, but not the NHGRI volume.
+                    before[0] = before_r770('V141', topic['id'], before[0])
                 self.assertEqual(digest(before), books_sha)
                 book = topic['editions'][index]
                 for key in ('name', 'volume', 'grade', 'unit', 'chapter', 'location', 'reference', 'reader'):

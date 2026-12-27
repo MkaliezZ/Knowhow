@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 import unittest
 
+from check_r770_sessions import before_r770
 from page_reference import has_page, page_numbers
 
 
@@ -75,6 +76,8 @@ class R757PublicReadings(unittest.TestCase):
                 self.assertEqual((row['grade'], row['end_grade'], row['topic_grade'], topic['grade']), (grade,) * 4)
                 self.assertEqual(original['kind'], 'web')
                 old = topic['editions'][:index]
+                if code == 'V131':
+                    old[0] = before_r770(code, topic['id'], old[0])
                 snapshot = json.dumps(old, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
                 self.assertEqual(sha256(snapshot.encode()).hexdigest(), OLD_EDITIONS[code])
                 registered, = [b for b in old if b.get('reference') == original['reference']]

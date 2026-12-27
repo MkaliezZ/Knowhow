@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R769（开发版）
+## 当前进度 · R770（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,968 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、530 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,982 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、530 道诊断题。
+
+**R770 理科原始资料与遥感读图**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/Knowhow-R770-handoff.zip) · [使用说明](handoff/R770/README.md) · [原件与课标对照](handoff/R770/review.csv) · [理科原件表](handoff/R770/sources.csv) · [待核清单](handoff/R770/remaining.csv)
+
+**49 组 98 题，其中 14 道生物题为新增**。可按年级、学科或资料编号选练。打开 `imagery.html`，对比同一片植被在不同波段组合下的颜色，再看图莱里湖盆两次成像之间的变化。页面提供 5 幅 NASA 原图的链接，离线可看颜色样本和示意图。
+
+49 组题均可查到原始资料和对应课标。另为 6 道已有生物题补上课标条目。全科仍有 **154 处**待核原册页码，其中理科 92 处。网页小节、数据行号和课标页码分栏记录。英语和数学未改动。
 
 **R769 河流昼夜观测与高中艺术复习**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip) · [使用说明](handoff/R769/README.md) · [河流读数表](handoff/R769/water.csv) · [理科原件表](handoff/R769/sources.csv) · [教材对照表](handoff/R769/review.csv) · [待核清单](handoff/R769/remaining.csv)
 
@@ -421,6 +427,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R770 交接说明](handoff/R770/README.md) · [理科原始资料与遥感读图](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/Knowhow-R770-handoff.zip)
 - [R769 交接说明](handoff/R769/README.md) · [河流昼夜观测与高中艺术复习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip)
 - [R768 交接说明](handoff/R768/README.md) · [科学同年级对读与运动反应](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip)
 - [R767 交接说明](handoff/R767/README.md) · [原始记录与课堂判断](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip)

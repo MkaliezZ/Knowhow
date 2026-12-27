@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import unittest
 
+from check_r770_sessions import before_r770
 from page_reference import has_page, page_numbers
 
 
@@ -67,7 +68,10 @@ class PublicReadingsR759(unittest.TestCase):
                 self.assertEqual((change['index'], change['topic'], old['kind']), (index, old['topic'], 'web'))
                 self.assertEqual((before['name'], before['volume'], before['grade'], before['reference']),
                                  (old['edition'], old['volume'], grade, old['reference']))
-                self.assertEqual(after, self.topics[old['topic']]['editions'][index])
+                entry = self.topics[old['topic']]['editions'][index]
+                if code in ('V129', 'V140', 'V145'):
+                    entry = before_r770(code, old['topic'], entry)
+                self.assertEqual(after, entry)
                 self.assertEqual((src['url'], src['printed'], src['pdf']), (old['reference'], None, None))
                 self.assertRegex(src['sha256'], r'^[a-f0-9]{64}$')
                 self.assertIs(change['same_edition_printed'], False)

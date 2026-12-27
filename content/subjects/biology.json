@@ -20402,8 +20402,12 @@
           "grade": 10,
           "unit": "机构配套案例",
           "chapter": "2025公共仪表板更新 · antibiotic use and antimicrobial resistance",
-          "location": "2025公共仪表板更新 · antibiotic use and antimicrobial resistance · 分别读取汇总用药量和耐药比例，并注意纳入国家和报告范围，避免由地区关联推断个体原因。",
-          "reference": "https://www.who.int/news/item/25-09-2025-updated-who-dashboard-offers-new-insights-on-antimicrobial-resistance-and-use"
+          "location": "世界卫生组织 2025 年 9 月 25 日 GLASS 更新说明开头。辨认统计时段、报告地区总数和各指标的覆盖范围。",
+          "reference": "https://www.who.int/news/item/25-09-2025-updated-who-dashboard-offers-new-insights-on-antimicrobial-resistance-and-use",
+          "diagnostic_questions": [
+            "biology.evolution-antibiotic-stewardship-selection-observation.r770-v129-basic",
+            "biology.evolution-antibiotic-stewardship-selection-observation.r770-v129-transfer"
+          ]
         },
         {
           "name": "人教版",
@@ -29870,8 +29874,12 @@
           "volume": "Cellosaurus 细胞资料库",
           "unit": "专题资料与概念辨析",
           "chapter": "名称与实际来源",
-          "location": "HEp-2 的馆藏记录单列既有名称、来源核查及引用文献。此例用于区分材料能够生长与已经确认材料身份。",
-          "reference": "https://www.cellosaurus.org/CVCL_1906"
+          "location": "Cellosaurus 记录 CVCL_1906。对读 HEp-2 名称、登录号和问题说明，区分检索标识与来源更正。",
+          "reference": "https://www.cellosaurus.org/CVCL_1906",
+          "diagnostic_questions": [
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v134-basic",
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v134-transfer"
+          ]
         },
         {
           "name": "美国国家癌症研究所（概念读物）",
@@ -29879,8 +29887,12 @@
           "volume": "癌症术语词典",
           "unit": "专题资料与概念辨析",
           "chapter": "细胞培养的含义",
-          "location": "词条解释细胞在实验室环境中的生长。核查一个具体样本的来源时，应查阅相应身份记录。",
-          "reference": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cell-culture"
+          "location": "美国国家癌症研究所患者版词典 cell culture 条目 556412。区分通用定义、用途举例和个别材料的身份记录。",
+          "reference": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cell-culture",
+          "diagnostic_questions": [
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v143-basic",
+            "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v143-transfer"
+          ]
         },
         {
           "name": "美国加州大学圣克鲁兹分校 ENCODE 档案（成品证书）",
@@ -31128,8 +31140,12 @@
           "volume": "MeSH 词表",
           "unit": "专题资料与概念辨析",
           "chapter": "单克隆抗体的名称与来源",
-          "location": "D000911 的范围注释说明名称所指的单一克隆来源。虚构的来源标记与目标作用分栏判读。",
-          "reference": "https://meshb.nlm.nih.gov/record/ui?ui=D000911"
+          "location": "美国国家医学图书馆 MeSH 词条 D000911。对照范围注释与其他名称栏，区分概念定义和检索用名。",
+          "reference": "https://meshb.nlm.nih.gov/record/ui?ui=D000911",
+          "diagnostic_questions": [
+            "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.r770-v141-basic",
+            "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.r770-v141-transfer"
+          ]
         },
         {
           "name": "美国国家人类基因组研究所（概念读物）",
@@ -31516,8 +31532,12 @@
           "grade": 11,
           "unit": "机构配套案例",
           "chapter": "A–Z fertility glossary · embryo transfer and fertilisation",
-          "location": "A–Z fertility glossary · embryo transfer and fertilisation · 在现有课堂关系图中按时间与对象区别受精及随后发生的胚胎位置变化。",
-          "reference": "https://www.hfea.gov.uk/about-us/a-z-fertility-glossary/"
+          "location": "英国 HFEA 生育术语表。分读 Embryo transfer 和 Fertilisation 两个词目，区别字母排序与事件先后。",
+          "reference": "https://www.hfea.gov.uk/about-us/a-z-fertility-glossary/",
+          "diagnostic_questions": [
+            "biology.biotech-embryo-technology-goals-and-evidence-layers.r770-v145-basic",
+            "biology.biotech-embryo-technology-goals-and-evidence-layers.r770-v145-transfer"
+          ]
         },
         {
           "name": "加拿大荷斯坦牛协会 · 牧场谱系登记（课堂补充阅读）",
@@ -31918,8 +31938,12 @@
           "grade": 11,
           "unit": "机构配套案例",
           "chapter": "PCR Tests · What are PCR tests?",
-          "location": "MedlinePlus《PCR Tests》开篇介绍检测对象。读资料时区分检测目标与样品的其他性质。关于成品图表的两题另据期刊图3。",
-          "reference": "https://medlineplus.gov/lab-tests/pcr-tests/"
+          "location": "MedlinePlus《PCR Tests》首节 What are PCR tests?。区分开篇提到的遗传物质和读者另外推断的信息。",
+          "reference": "https://medlineplus.gov/lab-tests/pcr-tests/",
+          "diagnostic_questions": [
+            "biology.biotech-amplification-concept-and-signal-limits.r770-v140-basic",
+            "biology.biotech-amplification-concept-and-signal-limits.r770-v140-transfer"
+          ]
         },
         {
           "name": "中国农业大学等 · 已发表食品资料（课堂补充阅读）",
@@ -32179,8 +32203,12 @@
           "grade": 11,
           "unit": "机构配套案例",
           "chapter": "Glossary of biotechnology · 全书各词目与对象",
-          "location": "Glossary of biotechnology · 全书各词目与对象 · 由给定研究任务的对象和目的选择对应的概念，食品转化、细胞来源与遗传信息使用不同类的结果证据。",
-          "reference": "https://www.canada.ca/en/health-canada/services/science-research/emerging-technology/biotechnology/about-biotechnology/glossary-biotechnology.html"
+          "location": "加拿大卫生部生物技术词典 B 栏。对照 Bioethics 与 Bioinformatics 两项，分别辨认伦理问题和资料管理问题。",
+          "reference": "https://www.canada.ca/en/health-canada/services/science-research/emerging-technology/biotechnology/about-biotechnology/glossary-biotechnology.html",
+          "diagnostic_questions": [
+            "biology.biotech-technology-choice-evidence-target-and-domain.r770-v131-basic",
+            "biology.biotech-technology-choice-evidence-target-and-domain.r770-v131-transfer"
+          ]
         },
         {
           "name": "食品法典委员会 · 发酵乳成品指标（课堂补充阅读）",
@@ -221270,6 +221298,230 @@
       "correct": 2,
       "hint": "哪一栏记录现象，哪一栏直接谈到来源？",
       "feedback": "甲记录生长现象，乙提供来源更正。三篇报道引用同一张卡片，不能当成三份独立的来源证据。"
+    },
+    {
+      "id": "biology.evolution-antibiotic-stewardship-selection-observation.r770-v129-basic",
+      "topic": "biology.evolution-antibiotic-stewardship-selection-observation",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "世界卫生组织的更新说明提到，2016—2023 年的耐药性和用药情况资料来自 141 个国家、领地和地区。做数据卡时，141 应填入哪一栏？",
+      "options": [
+        "每一年都同时上报两项指标的地区数",
+        "这段时间内提供资料的国家、领地和地区总数",
+        "每个地区纳入统计的人数"
+      ],
+      "correct": 1,
+      "hint": "文中是对整个时段作说明，还是分年列出两项指标？",
+      "feedback": "141 描述整段资料的报告范围。要判断各年两项指标是否齐全，还要逐年查表。"
+    },
+    {
+      "id": "biology.evolution-antibiotic-stewardship-selection-observation.r770-v129-transfer",
+      "topic": "biology.evolution-antibiotic-stewardship-selection-observation",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "班报用两幅地区汇总图作比较。第一年有 8 地上报，第二年有 12 地上报，两年都上报的只有 6 地。若想比较同一批地区的变化，宜怎样改图？",
+      "options": [
+        "直接对比两年全部地区的均值，注明第二年地区更多。",
+        "把未上报的数值补为零，使两幅图地区数相同。",
+        "先核实指标口径，再比较两年都有记录的 6 地，并注明范围。"
+      ],
+      "correct": 2,
+      "hint": "未上报能否按零计算？",
+      "feedback": "不同地区的加入和退出会影响汇总量。对齐地区与口径后，可以描述这 6 地的变化，仍不能由此断定个人情况。"
+    },
+    {
+      "id": "biology.biotech-technology-choice-evidence-target-and-domain.r770-v131-basic",
+      "topic": "biology.biotech-technology-choice-evidence-target-and-domain",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "加拿大卫生部词典把生物技术应用中的伦理问题和生物研究数据的整理利用分列为两个词目。编辑想给“谁有权决定个人资料能否公开”加索引，哪个词目更贴切？",
+      "options": [
+        "生物伦理学，关注权利与责任。",
+        "生物信息学，关注资料的整理与使用方式。",
+        "两个词目都只说明数据存在哪里。"
+      ],
+      "correct": 0,
+      "hint": "问题的关键词是“有权决定”。",
+      "feedback": "能找到一条记录和有权公开这条记录是两个问题。授权与权益对应生物伦理学。"
+    },
+    {
+      "id": "biology.biotech-technology-choice-evidence-target-and-domain.r770-v131-transfer",
+      "topic": "biology.biotech-technology-choice-evidence-target-and-domain",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "校展有两份材料。甲是自然观察档案的字段目录，乙是参与者授权公开的范围。以下哪项结论与材料对应？",
+      "options": [
+        "甲能查到姓名字段，说明姓名可以公开。",
+        "乙能说明公开范围，甲能说明哪些字段有记录。",
+        "乙同意公开摘要，说明甲的每个字段都已核实。"
+      ],
+      "correct": 1,
+      "hint": "区分档案结构与授权范围。",
+      "feedback": "字段目录描述记录的组织方式。授权说明限制公开范围，不能代替数据质量核查。"
+    },
+    {
+      "id": "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v134-basic",
+      "topic": "biology.biotech-medium-purpose-versus-evidence-of-identity",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "资料库中一条记录的名称是 HEp-2，登录号是 CVCL_1906，问题说明栏另列来源更正。为方便同学下次准确找到同一条记录，应把什么填进“登录号”栏？",
+      "options": [
+        "HEp-2",
+        "来源更正的公告日期",
+        "CVCL_1906"
+      ],
+      "correct": 2,
+      "hint": "名称栏和登录号栏分别记录什么？",
+      "feedback": "CVCL_1906 用于定位这条记录。讨论来源还要读问题说明及其引文。"
+    },
+    {
+      "id": "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v134-transfer",
+      "topic": "biology.biotech-medium-purpose-versus-evidence-of-identity",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "两张展签使用同一馆藏号。旧签列出旧名称，新签保留旧名称方便检索，另附有出处的来源更正。能否据此把旧名称当作第二份独立的来源证明？",
+      "options": [
+        "不能，两张签指向同一条记录，来源判断还要核读更正及依据。",
+        "能，新签沿用了旧名，两次登记就能互证。",
+        "能，馆藏号一致足以排除过去的来源误记。"
+      ],
+      "correct": 0,
+      "hint": "同一记录被引用几次，与独立证据有几份相同吗？",
+      "feedback": "馆藏号把两个版本联系起来。旧名保留了检索路径，不能独立证明被更正的说法。"
+    },
+    {
+      "id": "biology.biotech-amplification-concept-and-signal-limits.r770-v140-basic",
+      "topic": "biology.biotech-amplification-concept-and-signal-limits",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一张阅读卡概括了美国国家医学图书馆公众读本的首节，写着“检查样本中少量的遗传物质”。只按这句话，哪一项适合填入“检测对象”？",
+      "options": [
+        "样本的采集日期",
+        "目标遗传物质",
+        "样本的完整来源历史"
+      ],
+      "correct": 1,
+      "hint": "所找的对象与记录的背景信息要分栏。",
+      "feedback": "原句说明检查哪类物质。日期和来源历史要看其他记录。"
+    },
+    {
+      "id": "biology.biotech-amplification-concept-and-signal-limits.r770-v140-transfer",
+      "topic": "biology.biotech-amplification-concept-and-signal-limits",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "档案馆有一份删去了背景信息的虚构报告，只保留“样本甲中记录到目标片段信号”。两位同学分别推测样本来自甲地和乙地。如何评议？",
+      "options": [
+        "报告中有“甲”字，支持来自甲地。",
+        "检测目标相同，说明两地提供了同一份样本。",
+        "能读出样本编号与信号记录，地点需要另查采集档案。"
+      ],
+      "correct": 2,
+      "hint": "样本代号是否附有地点编码规则？",
+      "feedback": "没有编码规则或采集记录，样本代号不能说明地名，信号记录也没有提供地理来源。"
+    },
+    {
+      "id": "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.r770-v141-basic",
+      "topic": "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "MeSH 词条 D000911 的范围注释把单克隆抗体和单一细胞克隆来源联系起来，其他名称栏同时列出多个英文写法。“单”限定什么？",
+      "options": [
+        "定义中所说的克隆来源",
+        "词条允许使用的英文名称数",
+        "引用这条定义的文献篇数"
+      ],
+      "correct": 0,
+      "hint": "先找范围注释所解释的对象。",
+      "feedback": "“单”描述定义所说的来源。多个检索名称可以指向同一概念。"
+    },
+    {
+      "id": "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin.r770-v141-transfer",
+      "topic": "biology.biotech-cell-fusion-dual-contribution-and-clonal-origin",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "同一张概念卡列有一个主题词编号、两个别名和三条参考文献。有人想把它画成三条独立的来源谱系。怎样处理更有依据？",
+      "options": [
+        "每个别名画一条，共两条。",
+        "把别名归在同一概念下，谱系另需实际来源记录。",
+        "每篇参考文献画一条，共三条。"
+      ],
+      "correct": 1,
+      "hint": "文献条数直接记录了什么？",
+      "feedback": "文献条数描述引文，别名用于检索。这些计数都没有逐项记录某个具体对象的来源。"
+    },
+    {
+      "id": "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v143-basic",
+      "topic": "biology.biotech-medium-purpose-versus-evidence-of-identity",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "词典的“细胞培养”条目解释了细胞在实验室环境中生长的含义，随后列举若干用途。要为这个词条写一句内容提要，哪句符合材料？",
+      "options": [
+        "记录每份材料的馆藏号与来源。",
+        "列出某项研究得到的全部结果。",
+        "解释一个概念并举例说明它的用途。"
+      ],
+      "correct": 2,
+      "hint": "先辨认词典与个案档案的区别。",
+      "feedback": "词典解释一般概念，也可举例说明用途。具体编号和个案结果需由相应档案提供。"
+    },
+    {
+      "id": "biology.biotech-medium-purpose-versus-evidence-of-identity.r770-v143-transfer",
+      "topic": "biology.biotech-medium-purpose-versus-evidence-of-identity",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "展柜中有一张通用词条卡和一份按编号排列的馆藏目录。照片背面只有编号 B17。想知道馆方把这张照片登记在哪一批资料里，第一步应查什么？",
+      "options": [
+        "查目录中 B17 的登记项与批次栏。",
+        "查词条中列在第一位的用途。",
+        "数出词条的例子数，作为照片批次。"
+      ],
+      "correct": 0,
+      "hint": "哪份资料有共同的检索键？",
+      "feedback": "B17 是照片和目录之间可以核对的编号。通用词条能解释概念，不能指定照片的登记批次。"
+    },
+    {
+      "id": "biology.biotech-embryo-technology-goals-and-evidence-layers.r770-v145-basic",
+      "topic": "biology.biotech-embryo-technology-goals-and-evidence-layers",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "英国 HFEA 的英语词典按字母排列，Embryo transfer（胚胎移植）排在 Fertilisation（受精）之前。这个排列直接说明什么？",
+      "options": [
+        "两个事件发生的先后顺序",
+        "两个英文词目在词典中的检索顺序",
+        "两个事件之间的时间间隔"
+      ],
+      "correct": 1,
+      "hint": "英文词典用什么规则排列词目？",
+      "feedback": "E 在 F 之前，决定了检索顺序。事件间的关系需根据词义来理解。"
+    },
+    {
+      "id": "biology.biotech-embryo-technology-goals-and-evidence-layers.r770-v145-transfer",
+      "topic": "biology.biotech-embryo-technology-goals-and-evidence-layers",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "为一张概念时间线配图，卡片甲表示“以已经形成的胚胎为对象的位置变化”，卡片乙表示“精卵结合”。沿同一胚胎的发育过程，怎样连线才有依据？",
+      "options": [
+        "甲在前，因为“胚胎移植”的英文首字母更靠前。",
+        "两卡并列为同一事件，因为词典收录了两项。",
+        "乙在前，甲描述的对象是后来已经形成的胚胎。"
+      ],
+      "correct": 2,
+      "hint": "判断甲所说的对象何时才存在。",
+      "feedback": "依据两张卡片中的对象和含义，应先标精卵结合，再标已形成胚胎的位置变化。材料没有给出具体间隔。"
     }
   ]
 }

@@ -1,0 +1,137 @@
+{
+  "method": "应急管理部原件按 gzip 响应计算文件 SHA-256，其他来源按解压后的原件字节计算。网页正文按 UTF-8 读取，去掉脚本、样式和标签，解码字符实体，删除空白，保留正文起止标记、标点及数字。按 UTF-8 无尾换行计算正文 SHA-256。",
+  "records": [
+    {
+      "ids": [
+        "V041",
+        "V042"
+      ],
+      "counts_as_original_page": false,
+      "printed": null,
+      "pdf": null,
+      "title": "国家防灾减灾救灾委员会办公室 应急管理部发布2025年全国自然灾害情况",
+      "sources": [
+        {
+          "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+          "sha256": "68645de1b86854ca98471a40eba0057db339b6c6c25d015a0bd42d19f63d328e",
+          "locator": "应急管理部原文，第二节北方主汛期及西南地区地质灾害，第三节华南秋台风。",
+          "printed": null,
+          "pdf": null,
+          "role": "原稿",
+          "date": "2026-01-16 15:15:00",
+          "title": "国家防灾减灾救灾委员会办公室 应急管理部发布2025年全国自然灾害情况"
+        },
+        {
+          "url": "https://www.ndrcc.org.cn/zqtj/index_2.jhtml",
+          "sha256": "34503e62099e82cc79ec8a542742ad27d353aca51bf08a2269878bc6fe335762",
+          "locator": "国家减灾网“灾情统计”目录，两条同题记录均链接同一份原稿。",
+          "printed": null,
+          "pdf": null,
+          "role": "目录",
+          "title": "2025年全国自然灾害情况发布",
+          "list_times": [
+            "2026-01-16 16:37",
+            "2026-01-15 16:58"
+          ]
+        },
+        {
+          "url": "https://finance.sina.cn/2026-01-16/detail-inhhnzav3939728.d.html?vt=4",
+          "sha256": "179bc68a1bfed5ab6e888f89b575470d6d4737b8a2c59624e992e4c640f4581e",
+          "locator": "新浪财经题头标明转自“中国应急管理”，文末标明来源为应急管理部。",
+          "printed": null,
+          "pdf": null,
+          "role": "转载",
+          "title": "2025年全国自然灾害情况发布",
+          "date": "2026-01-16 17:21:37"
+        },
+        {
+          "url": "https://files.sciengine.com/pdfs/1001-6791/7F1BC04E07DF4F8EA323F2B314D75DD1-1792480630867.pdf#page=10",
+          "sha256": "1045acd21188a2a27f0e49c6e501178cac817f71f086de69f28237c3de4545ef",
+          "locator": "《水科学进展》2026年37卷第6期，孟佳静等，DOI 10.14042/j.cnki.32.1309.2026.06.014，第1174页参考文献[3]著录本报记者《2025年全国自然灾害情况发布》，中国应急管理报，2026-01-17（001）。仅为书目。",
+          "printed": 1174,
+          "pdf": 10,
+          "role": "书目",
+          "title": "城市内涝 AI 预报模型样本规模优化及性能响应特征"
+        },
+        {
+          "url": "https://slgh.cbpt.cnki.net/portal/journal/portal/client/paper/572c8423dccfd22e7ec3d9802240c5f7",
+          "sha256": "a92455c5ef340dc655425da4d32b9c73492d3727ba65f50b60c8c587745f548f",
+          "locator": "《水利规划与设计》2026年第11期，张庆太等，参考文献[8]著录相同题名、日期和第1版。仅核书目。",
+          "printed": null,
+          "pdf": null,
+          "role": "书目",
+          "title": "基于SWMM模型济南市暴雨内涝模拟与分析"
+        }
+      ],
+      "comparison": {
+        "start": "近日，国家防灾减灾救灾委员会办公室会同",
+        "end": "造成6人死亡。",
+        "characters": 3032,
+        "sha256": "0a4067dc581bca4f3757387dab2693f9c95da07adac75cb6dc49e7aec26b722f"
+      },
+      "reason": "国家减灾网用短标题链接应急管理部发布稿。目录时间不改变原稿的发布日期。当天的转载与原稿八节正文相同。两篇论文著录了次日同题报纸稿件，尚未核到《中国应急管理报》该版原件，不能用转载稿确认报纸全文。",
+      "short_title": "2025年全国自然灾害情况发布",
+      "excerpts": {
+        "V041": "第二节北方主汛期，第三节华南秋台风。",
+        "V042": "第二节西南地区地质灾害。发生起数约占全国四成，死亡失踪人数和直接经济损失各约占八成。"
+      },
+      "sections_2_3": {
+        "start": "二、北方",
+        "end_before": "四、全国",
+        "characters": 934,
+        "sha256": "e20519dc6673139817e96714b030a7c6661235bf541fec53f846dc7c0ba0ef1b"
+      }
+    },
+    {
+      "ids": [
+        "V044"
+      ],
+      "counts_as_original_page": false,
+      "printed": null,
+      "pdf": null,
+      "title": "2025年《中国水资源公报》发布",
+      "sources": [
+        {
+          "url": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html#content",
+          "sha256": "8fb6a1bd1341a674555a2d9bcf64151dae9fd9831b3384c0fc1a879eb3afd47d",
+          "locator": "烟台市水利局转载，2026年6月30日16:35。HTML 摘要同 R748，早期登记摘要不同。",
+          "printed": null,
+          "pdf": null,
+          "title": "2025年《中国水资源公报》发布",
+          "date": "2026-06-30 16:35",
+          "role": "原登记转载"
+        },
+        {
+          "url": "https://www.chinawater.com.cn/yw/202606/t20260630_1072656.html",
+          "sha256": "063b1a80f2b8a54f6bd62e25d4e69a5e2ece4ba69126f548e682d390c95bdbac",
+          "locator": "中国水利网站，2026年6月30日要闻。",
+          "printed": null,
+          "pdf": null,
+          "title": "2025年《中国水资源公报》发布",
+          "date": "2026-06-30",
+          "role": "原稿"
+        },
+        {
+          "url": "https://jd.jswater.org.cn/jdsl/xwzx/rdgz/art/2026/art_e9dc4a0f9f354528a33280d0b4238da7.html",
+          "sha256": "07903a899ad33cff1ffcf1f91a8d2ec4003d17538956b684f7b9caf186fd36f5",
+          "locator": "省江都水利工程管理处，2026年7月1日14:36，热点关注。文末注明中国水利网站2026年6月30日。",
+          "printed": null,
+          "pdf": null,
+          "title": "2025年《中国水资源公报》发布",
+          "date": "2026-07-01 14:36",
+          "role": "转载"
+        }
+      ],
+      "comparison": {
+        "start": "近日，水利部发布了",
+        "end": "（按可比价计算）。",
+        "characters": 757,
+        "sha256": "edf6584697d80066bd323faf6dbcb41c43b12f4963716b847cadc20960681489"
+      },
+      "reason": "三处发布消息的正文一致。只比较“近日”起至“按可比价计算”句末的正文，未计入网站电头和来源署名。年度公报有独立版式，不能把公报页码移给消息稿。",
+      "excerpts": {
+        "V044": "全国水资源总量含地表水和地下水与地表水不重复量。农业用水占比按全国用水总量计算。"
+      }
+    }
+  ]
+}

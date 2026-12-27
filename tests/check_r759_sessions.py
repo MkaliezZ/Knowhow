@@ -12,6 +12,7 @@ from check_r728_sessions import submit
 from check_r731_sessions import saved
 from check_r740_sessions import start
 from check_r745_sessions import CURRENT_GAPS, ROOT, check_coverage, page_records, read
+from check_r770_sessions import before_r770
 from page_reference import has_page
 
 
@@ -114,8 +115,11 @@ def check_paper(api, topic, paper, gap):
     search(api, dict(scope, unit=paper['unit']), topic['id'], PEER)
     search(api, scope_for(other, peer), PEER)
     original = topic['editions'][0]
-    if (original['reference'] != gap['reference'] or original['chapter'] != 'PCR Tests · What are PCR tests?'
-            or original.get('diagnostic_questions') or has_page(original)):
+    prior = before_r770('V140', topic['id'], original)
+    archived, = [r for r in read(BATCH / 'biology.json') if r['id'] == 'V140']
+    if (prior != archived['after'] or prior['reference'] != gap['reference']
+            or prior['chapter'] != 'PCR Tests · What are PCR tests?'
+            or prior.get('diagnostic_questions') or has_page(prior)):
         raise ValueError('V140: wrong unpaired public reading')
     scope = scope_for(topic, original)
     search(api, scope, topic['id'])

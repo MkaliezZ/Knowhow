@@ -1,0 +1,342 @@
+[
+  {
+    "id": "V052",
+    "topic": "geography.multispectral-composites-and-red-near-infrared-evidence",
+    "grade": 12,
+    "reference": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+    "questions": [
+      "geography.multispectral-composites-and-red-near-infrared-evidence.q1",
+      "geography.multispectral-composites-and-red-near-infrared-evidence.q3"
+    ],
+    "checked": "2026-12-26",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "section": "高中选修8 · 地理信息技术应用 · 8.8",
+    "standard_url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762763404306.pdf#page=29",
+    "standard_pages": [
+      26
+    ],
+    "title": "换了波段，植被为什么变色？",
+    "guide": "两图覆盖阿尔及利亚同一片区域，左下角均有 5 km 比例尺。比较同一位置，找出近红外在两张图中分别用什么颜色显示。",
+    "credit": "NASA Earth Observatory，Holli Riebeek 撰文，Robert Simmon 制图。数据来自美国地质调查局（USGS）的 Landsat 8。",
+    "scope": "两图的显示通道不同，不能把红绿差异解读为植被随时间变化。蓝色还需结合泥沙、土壤湿度和地物形状判断。练习中的反射率另设。",
+    "sources": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+        "sha256": "ed78caab9ed2ccdd11cede3941bda0f18b2ff8f94584fc21d334a2de26000f3d",
+        "file": "V052.html",
+        "locator": "How to Interpret Common False Color Images · hds-sidebar-nav-5 · 阿尔及利亚连续两幅图及图注",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/falsecolor/images/algeria_oli_2014001_nir.jpg",
+        "sha256": "2d09a58e17d5a50000d5b9b709fb74bb40d981b14006aa5fc7c5f372c23128c3",
+        "file": "algeria_oli_2014001_nir.jpg",
+        "locator": "Near infrared, red, green · 植被在第一组假彩色中呈红色。",
+        "printed": null,
+        "pdf": null,
+        "label": "近红外显示为红色",
+        "detail": "红、绿、蓝通道依次接收近红外、红光、绿光。",
+        "width": 720,
+        "height": 480,
+        "bands": [
+          "近红外",
+          "红光",
+          "绿光"
+        ]
+      },
+      {
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/falsecolor/images/algeria_oli_2014001_swir.jpg",
+        "sha256": "321107b6dba8f49701a2d61403483aa0f298e9ace67756b9d5ff1edf6d7b6bb3",
+        "file": "algeria_oli_2014001_swir.jpg",
+        "locator": "Shortwave infrared, near infrared, and green · 第二组突出水域和湿土，植被呈亮绿色。",
+        "printed": null,
+        "pdf": null,
+        "label": "近红外显示为绿色",
+        "detail": "红、绿、蓝通道依次接收短波红外、近红外、绿光。",
+        "width": 720,
+        "height": 480,
+        "bands": [
+          "短波红外",
+          "近红外",
+          "绿光"
+        ]
+      }
+    ],
+    "sampling": "左上角为 (0, 0)，横坐标向右、纵坐标向下。在两张同尺寸原图的相同坐标，各取中心及上下左右各延伸 4 像素的 9 × 9 方格。用 Pillow 13.0.0 解码 JPEG，不缩放。红、绿、蓝分别取 81 个显示值的算术平均，四舍五入到整数。",
+    "samples": [
+      {
+        "label": "左上方",
+        "x": 66,
+        "y": 37,
+        "rgb": [
+          [
+            232,
+            103,
+            99
+          ],
+          [
+            153,
+            206,
+            111
+          ]
+        ],
+        "note": "第一幅红色分量最高，第二幅绿色分量最高。这个位置的变化符合图注描述的植被色调。"
+      },
+      {
+        "label": "左侧水域",
+        "x": 176,
+        "y": 233,
+        "rgb": [
+          [
+            24,
+            159,
+            160
+          ],
+          [
+            35,
+            36,
+            165
+          ]
+        ],
+        "note": "青色转为深蓝。图注提示含沙水体也会反射可见光，水面不一定是黑色。"
+      },
+      {
+        "label": "右下浅色区",
+        "x": 527,
+        "y": 383,
+        "rgb": [
+          [
+            220,
+            182,
+            150
+          ],
+          [
+            34,
+            188,
+            155
+          ]
+        ],
+        "note": "浅棕色转为青绿色。第二幅更容易看出这处与周围的差别，仅凭蓝绿色不能划定水岸线。"
+      },
+      {
+        "label": "右下边缘",
+        "x": 676,
+        "y": 429,
+        "rgb": [
+          [
+            232,
+            109,
+            95
+          ],
+          [
+            167,
+            204,
+            107
+          ]
+        ],
+        "note": "这里也由红色偏强变为绿色偏强。可与左上方对照，找出与近红外显示通道一起变化的色块。"
+      }
+    ]
+  },
+  {
+    "id": "V053",
+    "topic": "geography.tulare-lake-landsat-date-match-and-flood-interpretation",
+    "grade": 12,
+    "reference": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
+    "questions": [
+      "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q1",
+      "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q3"
+    ],
+    "checked": "2026-12-26",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "section": "高中选修8 · 地理信息技术应用 · 8.8",
+    "standard_url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762763404306.pdf#page=29",
+    "standard_pages": [
+      26
+    ],
+    "title": "两次拍摄之间，积水范围怎么变了？",
+    "guide": "NASA 用深蓝表示水、绿色表示植被、棕色表示裸地。先核对同一湖盆的地标和日期，再比较图莱里湖湖盆各处的颜色。",
+    "credit": "NASA Earth Observatory，Emily Cassidy 撰文，Lauren Dauphin 制图。首组使用 USGS 的 Landsat 数据。",
+    "scope": "两幅整图显示中北部出现更连片的深蓝区，支持积水范围扩大。几个色样不能给出淹没面积、水深、损失或成因。文中另有 Aqua 的 MODIS 序列和贝克斯菲尔德补水池对照图，本组均未取用。",
+    "sources": [
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
+        "sha256": "a04c8e32738bac1ca0dc9cc990e3a38b9fa52b723406ef1c887aea576349724f",
+        "file": "V053.html",
+        "locator": "Tulare Lake Grows · 开头的图莱里湖双图和影像说明 · 下载区前两幅 tulare653 高清影像",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli2_2023032_lrg.jpg",
+        "sha256": "c4e0ad39316ce99e4365fa84592dc54ffeeddad498500d0f220ba46aedb749c7",
+        "file": "tulare653_oli2_2023032_lrg.jpg",
+        "locator": "首组左图。2023-02-01，Landsat 9 · OLI-2。",
+        "printed": null,
+        "pdf": null,
+        "label": "2023-02-01",
+        "detail": "Landsat 9 · OLI-2",
+        "width": 1741,
+        "height": 1572,
+        "date": "2023-02-01",
+        "platform": "LANDSAT_9",
+        "instrument": "OLI-2"
+      },
+      {
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli_2023120_lrg.jpg",
+        "sha256": "7b6deafc287a249b7d3f47409c26cdac91354a833c6b930868c2ee63025838b1",
+        "file": "tulare653_oli_2023120_lrg.jpg",
+        "locator": "首组右图。2023-04-30，Landsat 8 · OLI。",
+        "printed": null,
+        "pdf": null,
+        "label": "2023-04-30",
+        "detail": "Landsat 8 · OLI",
+        "width": 1741,
+        "height": 1572,
+        "date": "2023-04-30",
+        "platform": "LANDSAT_8",
+        "instrument": "OLI"
+      }
+    ],
+    "sampling": "左上角为 (0, 0)，横坐标向右、纵坐标向下。在两张同尺寸原图的相同坐标，各取中心及上下左右各延伸 4 像素的 9 × 9 方格。用 Pillow 13.0.0 解码 JPEG，不缩放。红、绿、蓝分别取 81 个显示值的算术平均，四舍五入到整数。",
+    "samples": [
+      {
+        "label": "中北部",
+        "x": 700,
+        "y": 360,
+        "rgb": [
+          [
+            149,
+            127,
+            86
+          ],
+          [
+            20,
+            30,
+            78
+          ]
+        ],
+        "note": "棕色转为深蓝。核对两图相同位置，4 月的深蓝区还向周围连成片。"
+      },
+      {
+        "label": "西北小斑块",
+        "x": 550,
+        "y": 460,
+        "rgb": [
+          [
+            17,
+            30,
+            60
+          ],
+          [
+            19,
+            31,
+            81
+          ]
+        ],
+        "note": "两期都偏深蓝，不能把 4 月看到的全部深蓝区都算作新增积水。"
+      },
+      {
+        "label": "北缘",
+        "x": 860,
+        "y": 94,
+        "rgb": [
+          [
+            93,
+            218,
+            61
+          ],
+          [
+            94,
+            210,
+            54
+          ]
+        ],
+        "note": "两期都以绿色分量最高。按本图图例，这里呈植被色调，不能据此认定具体作物。"
+      },
+      {
+        "label": "南部",
+        "x": 630,
+        "y": 1260,
+        "rgb": [
+          [
+            190,
+            186,
+            84
+          ],
+          [
+            16,
+            21,
+            51
+          ]
+        ],
+        "note": "黄绿色转为深蓝。比较中北部和南部两处，还需要整图或测绘数据才能确定连续边界。"
+      }
+    ]
+  },
+  {
+    "id": "V054",
+    "topic": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits",
+    "grade": 12,
+    "reference": "https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing",
+    "questions": [
+      "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-basic",
+      "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-transfer"
+    ],
+    "checked": "2026-12-26",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "section": "高中选修8 · 地理信息技术应用 · 8.7",
+    "standard_url": "https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%9C%B0%E7%90%86%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762763404306.pdf#page=29",
+    "standard_pages": [
+      26
+    ],
+    "title": "谁发出了观测用的能量？",
+    "guide": "比较两条路径，找出照明来自哪里，再看仪器接收到什么。下图按原图所示的两种情形另绘，箭头表示能量传播方向。",
+    "credit": "NASA Earthdata，Passive and Active Instruments。原图由 NASA Earthdata 署名。页面和图片由 Internet Archive 分别存档。",
+    "scope": "左图只画了利用反射阳光的情形，被动仪器还可以接收地物自身辐射。主动与被动取决于能量来源。云层影响还要看波段和观测条件。练习中的湖岸与云层由课堂另设。",
+    "sources": [
+      {
+        "url": "https://web.archive.org/web/20251213090523/https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing",
+        "sha256": "6bd1a4dc403cec111ea6bef5dc91d38f019c0614e042c3e50b05ca307568eef9",
+        "file": "archive54.html",
+        "locator": "What Is Remote Sensing? · Passive and Active Instruments · 固定网页存档 2025-12-13 09:05:23 UTC，插图与图注及后两段",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://web.archive.org/web/20251201041122im_/https://earthdata.nasa.gov/s3fs-public/2024-10/active-passive-remote-sensing.png?VersionId=pEmhi8lVUM4aACGHMaPTwQMKAokvnIwI",
+        "sha256": "fd9bd4bb6a0fbbf4eb5b5d9ffd7f38f7ef406a6bfa83656cfece6a8340326654",
+        "file": "archive54.png",
+        "locator": "2025-12-01 04:11:22 UTC 存档的整幅 PNG。左侧被动仪器接收反射阳光，右侧主动仪器发射并接收返回信号。",
+        "printed": null,
+        "pdf": null,
+        "label": "主被动仪器对照图",
+        "detail": "页面存档链接转至同一 VersionId 的较早图像存档。",
+        "width": 1500,
+        "height": 578,
+        "origin": "https://earthdata.nasa.gov/s3fs-public/2024-10/active-passive-remote-sensing.png?VersionId=pEmhi8lVUM4aACGHMaPTwQMKAokvnIwI"
+      }
+    ],
+    "steps": [
+      {
+        "label": "看全程",
+        "note": "两台仪器都接收能量。判别的关键是观测所用的能量是否由仪器主动发出。"
+      },
+      {
+        "label": "追踪入射",
+        "note": "左图的照明由太阳提供。右图的发射器在仪器上，信号由它发向地面。"
+      },
+      {
+        "label": "追踪返回",
+        "note": "左图接收地面反射的阳光。右图接收自身所发信号的回波。只看接收动作无法区分这两类仪器。"
+      }
+    ]
+  }
+]

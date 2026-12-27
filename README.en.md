@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R769 (development)
+## Current status · R770 (development)
 
-The core graph contains **27,434 topics**, **156,968 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 530 diagnostic questions.
+The core graph contains **27,434 topics**, **156,982 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 530 diagnostic questions.
+
+**R770 Science sources and satellite images** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/Knowhow-R770-handoff.zip) · [Guide](handoff/R770/README.md) · [Sources and curriculum](handoff/R770/review.csv) · [Science source index](handoff/R770/sources.csv) · [Open records](handoff/R770/remaining.csv)
+
+**49 pairs of questions, 98 in total, including 14 new biology questions.** Filter by grade, subject or source ID. Open `imagery.html` to compare the same vegetation in two band combinations and see what changed between two views of the Tulare Lake basin. Color samples and diagrams work offline. Links open five original NASA images.
+
+Each pair links to its source and curriculum requirement. Six existing biology questions now also link to their curriculum entries. **154** original page references remain open, including 92 in science subjects. The tables distinguish web sections, data rows and curriculum pages. English and mathematics are unchanged.
 
 **R769 River oxygen readings and senior arts review** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip) · [Guide](handoff/R769/README.md) · [Oxygen readings](handoff/R769/water.csv) · [Science source index](handoff/R769/sources.csv) · [Page references](handoff/R769/review.csv) · [Open records](handoff/R769/remaining.csv)
 
@@ -421,6 +427,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R770 handoff](handoff/R770/README.md) · [Science sources and satellite images](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/Knowhow-R770-handoff.zip)
 - [R769 handoff](handoff/R769/README.md) · [River oxygen readings and senior arts review](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip)
 - [R768 handoff](handoff/R768/README.md) · [Science readings by grade and a PE lesson on reactions](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip)
 - [R767 handoff](handoff/R767/README.md) · [Reading source records in class](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip)
