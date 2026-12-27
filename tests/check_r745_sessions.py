@@ -47,7 +47,7 @@ R767 = {'V098': ('思想政治', 11, 11, 11), 'V217': ('艺术', 93, 10, 12),
 R767_ALTERNATES = {'V206': ('科学', 16, 6, 6)}
 R768 = {'V007': ('体育与健康', 34, 2)}
 R768_ALTERNATES = {'V157': ('科学', 115, 8), 'V158': ('科学', 90, 8), 'V167': ('科学', 105, 4)}
-CURRENT_GAPS = 154
+CURRENT_GAPS = 152
 
 
 def partition():
@@ -83,7 +83,7 @@ def partition_books(release, old):
     batch = ROOT / 'handoff' / release
     pages = read(batch / 'pages.json')
     alt_file = batch / 'alternates.json'
-    if release in ('R761', 'R762', 'R763'):
+    if release in ('R761', 'R762', 'R763', 'R771'):
         if alt_file.exists():
             raise ValueError(f'{release} has no alternate volumes')
         alternates = []
@@ -163,12 +163,18 @@ def partition_books(release, old):
             ] for row in pages + alternates)):
         raise ValueError('R768 must close only the grade-two PE placement and retain all science standards')
     if release == 'R769' and (
-            len(old) != 163 or len(prior) != 163 or len(remaining) != CURRENT_GAPS
+            len(old) != 163 or len(prior) != 163 or len(remaining) != 154
             or len(pages) != 9 or other != {'V040', 'V056'}
             or any((prior[c]['subject'], prior[c]['kind']) != ('艺术', 'stage') for c in resolved)
             or any((prior[c]['subject'], prior[c]['kind']) != ('地理', 'web') for c in other)
             or {r['id']: r for r in pages + alternates} != archived_additions('R769')):
         raise ValueError('R769 must close only nine art placements and retain the geography web entries')
+    if release == 'R771' and (
+            len(old) != 154 or len(prior) != 154 or len(remaining) != CURRENT_GAPS
+            or any((prior[c]['subject'], prior[c]['kind']) != ('思想政治', 'web') for c in resolved)
+            or prior['V104']['topic'] != prior['V108']['topic']
+            or {r['id']: r for r in pages} != archived_additions('R771')):
+        raise ValueError('R771 must add original text pages only to the specified philosophy readings')
     for row in pages + alternates:
         code = row['id']
         before = prior[code]
@@ -211,11 +217,13 @@ def check_coverage(executable, extra_books=()):
     _, r766_pages, readings, r766 = partition_books('R766', r764)
     _, r767_pages, annual, r767 = partition_books('R767', r766)
     _, r768_pages, science_books, r768 = partition_books('R768', r767)
-    _, arts, geography, remaining = partition_books('R769', r768)
+    _, arts, geography, r769 = partition_books('R769', r768)
+    # R770 added question pairs to unpaginated web sources, preserving all 154 gaps.
+    _, philosophy, _, remaining = partition_books('R771', r769)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
     count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams,
-                                r763_pages, r764_pages, r766_pages, r767_pages, r768_pages, arts)))
+                                r763_pages, r764_pages, r766_pages, r767_pages, r768_pages, arts, philosophy)))
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -233,7 +241,7 @@ def check_coverage(executable, extra_books=()):
     for row in (pages + additions + original + alternate + new_pages + new_alternates
                 + resolved + alternates + later + other + closed + diagrams + r763_pages
                 + r764_pages + supplements + r766_pages + readings + r767_pages + annual
-                + r768_pages + science_books + arts + geography + list(extra_books)):
+                + r768_pages + science_books + arts + geography + philosophy + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']
@@ -250,11 +258,17 @@ def records():
     return page_records(pages, prior, PRINTED, SUBJECTS, ORDINARY, 13)
 
 
-def page_records(pages, prior, printed, subjects, ordinary, case_count):
+def page_records(pages, prior, printed, subjects, ordinary, case_count, *, shared_topic=()):
     wanted = {qid for row in pages for qid in row['questions']}
+    topics_by_code = {r['id']: r['topic'] for r in pages}
+    shared = set(shared_topic)
+    if shared and (len(shared) < 2 or not shared <= topics_by_code.keys()
+                   or len({topics_by_code[c] for c in shared}) != 1):
+        raise ValueError('Expected distinct placements for a single topic')
+    expected_topics = len(printed) - max(0, len(shared) - 1)
     if (len(pages) != len(printed) or {r['id'] for r in pages} != printed.keys()
             or {r['subject'] for r in pages} != subjects.keys()
-            or len({r['topic'] for r in pages}) != len(printed) or len(wanted) != 2 * len(printed)):
+            or len(set(topics_by_code.values())) != expected_topics or len(wanted) != 2 * len(printed)):
         raise ValueError('Missing or repeated placements, topics, subjects or question pairs')
 
     bank, cases = {}, []

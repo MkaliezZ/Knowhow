@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R770 交接说明](../R770/README.md)。运行 `python -B handoff/R770/build.py` 和 `python -B tests/check_r770_sessions.py target/release/jenny-knowledge.exe`。核对 49 组资料与 98 道题，分别检查原始资料与课标页码。
+> 主分支先读 [R771 交接说明](../R771/README.md)。执行 `python -B handoff/R771/build.py` 和 `python -B tests/check_r771_sessions.py target/release/jenny-knowledge.exe`。核对 5 组 10 题和 152 处待核记录。
+
+> [R770 交接说明](../R770/README.md)。运行 `python -B handoff/R770/build.py` 和 `python -B tests/check_r770_sessions.py target/release/jenny-knowledge.exe`。核对 49 组资料与 98 道题，分别检查原始资料与课标页码。
 
 > 主分支先读 [R769 交接说明](../R769/README.md)。运行 `python -B handoff/R769/build.py` 和 `python -B tests/check_r769_sessions.py target/release/jenny-knowledge.exe`。用[理科原件表](../R769/sources.csv)核对 92 处登记，用[教材对照表](../R769/review.csv)查 11 组新题。保留[全科 154 处待核记录](../R769/remaining.csv)。英语和数学保持不变。
 

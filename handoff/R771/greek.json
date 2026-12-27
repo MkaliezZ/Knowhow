@@ -1,0 +1,415 @@
+{
+  "checked": "2026-12-26",
+  "new_original_pages": 0,
+  "scope": "MIT 说明站内正文经整理重排，所列来源没有逐作指定印次。以下对读只锚定所见印本与对应选段，不能绑定为 MIT 的排印底本。Bekker 和 Stephanus 标记均不作印刷页。",
+  "method": "anchors 为 MIT HTML 的 A NAME 首尾编号，均计入。逐行取编号后文字，去标签、还原 HTML 实体、合并空白并去首尾空格。offset 为所得字符串从零起的左闭右开区间，sha256 校验所截原文 UTF-8，保留标点和大小写。words 统计连续英文字母串。same_words 为人工对读选段的英文用词和次序，排除标点、排版断行、页边编号及注码。印本图像 SHA 由相应原文件计算。",
+  "sources": {
+    "url": "https://classics.mit.edu/Help/sources.html",
+    "sha256": "278f5e31ac10bb824f540cb0d1c919c73afd6f9308138b9149e131c226304dda",
+    "pdf": null,
+    "printed": null,
+    "locator": "Where are the sources? 说明站内文本重排及若干来源，未列本次两作对应的印次。"
+  },
+  "books": [
+    {
+      "ids": [
+        "V066",
+        "V067"
+      ],
+      "translator": "W. D. Ross",
+      "title": "The Works of Aristotle, VIII, Metaphysica",
+      "publication": "Oxford, Clarendon Press, 1928, second edition",
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+        "sha256": "3e6a135efa581f37e5bcd8cd02a017dbaac1159a3be88582c3ce6d8f0f2bfa89",
+        "pdf": null,
+        "printed": null,
+        "locator": "Book I, Parts 3, 4, 6, 9。原网页未注明采用哪个印本。"
+      },
+      "catalog": {
+        "url": "https://api.wellcomecollection.org/catalogue/v2/works/mug2tup6?include=items,identifiers,production",
+        "sha256": "b54648d5a0d091245d44495a11f99b6bcda8ebef5f39294bdc914fccf153411e",
+        "pdf": null,
+        "printed": null,
+        "locator": "Wellcome Collection 馆藏记录，1928 年，前置页 xv，另有 323 页无独立连续页号。"
+      },
+      "sources": [
+        {
+          "url": "https://archive.org/download/worksofaristotle0008wdro_z2x3/worksofaristotle0008wdro_z2x3.pdf#page=6",
+          "sha256": "c697b78601d3a715e3601a83e8ef5f1cec4ae51952646fe9620866ff3eae55c5",
+          "pdf": 6,
+          "printed": null,
+          "locator": "牛津大学出版社及发行人 Humphrey Milford。"
+        },
+        {
+          "url": "https://archive.org/download/worksofaristotle0008wdro_z2x3/worksofaristotle0008wdro_z2x3.pdf#page=7",
+          "sha256": "c697b78601d3a715e3601a83e8ef5f1cec4ae51952646fe9620866ff3eae55c5",
+          "pdf": 7,
+          "printed": null,
+          "locator": "书名页列卷八、第二版、编者 W. D. Ross、Oxford Clarendon Press、1928。"
+        },
+        {
+          "url": "https://archive.org/download/worksofaristotle0008wdro_z2x3/worksofaristotle0008wdro_z2x3.pdf#page=8",
+          "sha256": "c697b78601d3a715e3601a83e8ef5f1cec4ae51952646fe9620866ff3eae55c5",
+          "pdf": 8,
+          "printed": null,
+          "locator": "书名页背面未见版权年印记。"
+        },
+        {
+          "url": "https://archive.org/download/worksofaristotle0008wdro_z2x3/worksofaristotle0008wdro_z2x3.pdf#page=12",
+          "sha256": "c697b78601d3a715e3601a83e8ef5f1cec4ae51952646fe9620866ff3eae55c5",
+          "pdf": 12,
+          "printed": null,
+          "locator": "二版序署 1928，说明据 1924 年评注本所用文本修订译文。"
+        },
+        {
+          "url": "https://archive.org/download/worksofaristotle0008wdro_z2x3/worksofaristotle0008wdro_z2x3.pdf#page=27",
+          "sha256": "c697b78601d3a715e3601a83e8ef5f1cec4ae51952646fe9620866ff3eae55c5",
+          "pdf": 27,
+          "printed": null,
+          "locator": "卷一第3章，983b，泰勒斯与水。"
+        },
+        {
+          "url": "https://archive.org/download/worksofaristotle0008wdro_z2x3/worksofaristotle0008wdro_z2x3.pdf#page=28",
+          "sha256": "c697b78601d3a715e3601a83e8ef5f1cec4ae51952646fe9620866ff3eae55c5",
+          "pdf": 28,
+          "printed": null,
+          "locator": "卷一第3章，984a，希帕索斯与赫拉克利特论火。"
+        },
+        {
+          "url": "https://archive.org/download/worksofaristotle0008wdro_z2x3/worksofaristotle0008wdro_z2x3.pdf#page=31",
+          "sha256": "c697b78601d3a715e3601a83e8ef5f1cec4ae51952646fe9620866ff3eae55c5",
+          "pdf": 31,
+          "printed": null,
+          "locator": "卷一第4章，985b，留基伯、德谟克利特和充实、虚空及三类差别。"
+        },
+        {
+          "url": "https://archive.org/download/worksofaristotle0008wdro_z2x3/worksofaristotle0008wdro_z2x3.pdf#page=32",
+          "sha256": "c697b78601d3a715e3601a83e8ef5f1cec4ae51952646fe9620866ff3eae55c5",
+          "pdf": 32,
+          "printed": null,
+          "locator": "卷一第4章，985b，页首字母例区分形状、次序和位置。"
+        },
+        {
+          "url": "https://archive.org/download/worksofaristotle0008wdro_z2x3/worksofaristotle0008wdro_z2x3.pdf#page=36",
+          "sha256": "c697b78601d3a715e3601a83e8ef5f1cec4ae51952646fe9620866ff3eae55c5",
+          "pdf": 36,
+          "printed": null,
+          "locator": "卷一第6章，987b，苏格拉底求定义，柏拉图论理念。"
+        },
+        {
+          "url": "https://archive.org/download/worksofaristotle0008wdro_z2x3/worksofaristotle0008wdro_z2x3.pdf#page=46",
+          "sha256": "c697b78601d3a715e3601a83e8ef5f1cec4ae51952646fe9620866ff3eae55c5",
+          "pdf": 46,
+          "printed": null,
+          "locator": "卷一第9章，991a，页首质疑称作范本能否说明事物的生成。"
+        }
+      ],
+      "earlier": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Works._Translated_into_English_under_the_editorship_of_W.D._Ross_%28IA_workstranslatedi08aris%29.pdf#page=5",
+          "sha256": "c46a449ef50b8aa9c5ca4ebe1e55b39cc17fcf44fe5f8a7ad8732310c3629256",
+          "pdf": 5,
+          "printed": null,
+          "locator": "1908 年牛津 Clarendon Press 卷八书名页，编者 J. A. Smith 与 W. D. Ross。"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Works._Translated_into_English_under_the_editorship_of_W.D._Ross_%28IA_workstranslatedi08aris%29.pdf#page=9",
+          "sha256": "c46a449ef50b8aa9c5ca4ebe1e55b39cc17fcf44fe5f8a7ad8732310c3629256",
+          "pdf": 9,
+          "printed": null,
+          "locator": "分题页列 W. D. Ross。"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Works._Translated_into_English_under_the_editorship_of_W.D._Ross_%28IA_workstranslatedi08aris%29.pdf#page=27",
+          "sha256": "c46a449ef50b8aa9c5ca4ebe1e55b39cc17fcf44fe5f8a7ad8732310c3629256",
+          "pdf": 27,
+          "printed": null,
+          "locator": "983b，初版此处用 school，二版及 MIT 用 type。"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Works._Translated_into_English_under_the_editorship_of_W.D._Ross_%28IA_workstranslatedi08aris%29.pdf#page=36",
+          "sha256": "c46a449ef50b8aa9c5ca4ebe1e55b39cc17fcf44fe5f8a7ad8732310c3629256",
+          "pdf": 36,
+          "printed": null,
+          "locator": "987b，初版论可感事物另有与理念相分离的表述，二版与 MIT 此处改写。"
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "V066",
+          "pdf": 27,
+          "printed": null,
+          "anchors": [
+            202,
+            209
+          ],
+          "offset": [
+            43,
+            562
+          ],
+          "first_word": "Thales",
+          "last_word": "things",
+          "words": 99,
+          "sha256": "c8e80a680d7c12ad5108d266f28cc99ea4b368d95bf167cbd07319af2581f912",
+          "same_words": true,
+          "locator": "泰勒斯论水段，二版与网页用词一致。"
+        },
+        {
+          "id": "V066",
+          "pdf": 28,
+          "printed": null,
+          "anchors": [
+            218,
+            221
+          ],
+          "offset": [
+            65,
+            229
+          ],
+          "first_word": "Anaximenes",
+          "last_word": "fire",
+          "words": 28,
+          "sha256": "bdd844876bd2e09e197666dd3f34f1b63c0af263cfec4e6f76b8c74b1a1ab58d",
+          "same_words": true,
+          "locator": "从气说到赫拉克利特的火，用词一致。"
+        },
+        {
+          "id": "V066",
+          "pdf": 31,
+          "printed": null,
+          "anchors": [
+            318,
+            327
+          ],
+          "offset": [
+            43,
+            727
+          ],
+          "first_word": "Leucippus",
+          "last_word": "position",
+          "words": 121,
+          "sha256": "8b8bd188f72a51088034f6276394039f61db8515a0cf4bb7baf4148acd087267",
+          "same_words": true,
+          "locator": "从充实与虚空到形状、次序与位置，用词一致。网页用普通连字符代替破折号。"
+        },
+        {
+          "id": "V066",
+          "pdf": 32,
+          "printed": null,
+          "anchors": [
+            330,
+            331
+          ],
+          "offset": [
+            25,
+            94
+          ],
+          "first_word": "A",
+          "last_word": "position",
+          "words": 16,
+          "sha256": "c7df616293261175dd547358a2b2dc2c8df6fd3283c9d1629b19bd619b92be8c",
+          "same_words": false,
+          "locator": "形状与次序例一致，AN 与 NA 的对读可核。位置例网页为 M 和 W，书影为横置与正置的 H。"
+        },
+        {
+          "id": "V067",
+          "pdf": 36,
+          "printed": null,
+          "anchors": [
+            446,
+            455
+          ],
+          "offset": [
+            54,
+            736
+          ],
+          "first_word": "Socrates",
+          "last_word": "they",
+          "words": 118,
+          "sha256": "912dcb47177f0778e5a91fa55d4682256aedbcf35e712c4b1bf21aff6c84d0e3",
+          "same_words": true,
+          "locator": "苏格拉底求定义至理念分有，二版与网页词序一致。"
+        },
+        {
+          "id": "V067",
+          "pdf": 46,
+          "printed": null,
+          "anchors": [
+            716,
+            718
+          ],
+          "offset": [
+            11,
+            174
+          ],
+          "first_word": "And",
+          "last_word": "Ideas",
+          "words": 32,
+          "sha256": "0c4750163fb5bda0a25059e567bf7f99804394ea18bdbe1968577fbb81b64349",
+          "same_words": true,
+          "locator": "称为范本至追问作用者，用词一致。"
+        },
+        {
+          "id": "V067",
+          "pdf": 46,
+          "printed": null,
+          "anchors": [
+            718,
+            721
+          ],
+          "offset": [
+            29,
+            242
+          ],
+          "first_word": "And",
+          "last_word": "eternal",
+          "words": 39,
+          "sha256": "8c65d83d1b822d097699d6e95a02d8d1843c6a286cddfc8daaa71a4522da0626",
+          "same_words": false,
+          "locator": "紧接着的苏格拉底例，网页较二版少 exists，且描述相似的词序不同。"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "V087"
+      ],
+      "translator": "Benjamin Jowett",
+      "title": "The Dialogues of Plato, III, Republic VI",
+      "publication": "Oxford, Clarendon Press, 1892, third edition",
+      "counts_as_original_page": false,
+      "original": {
+        "url": "https://classics.mit.edu/Plato/republic.7.vi.html",
+        "sha256": "3a0e10278cca65dcc82c7e463e05a1793a0eb957b96fbed3f3e229a999e83fa5",
+        "pdf": null,
+        "printed": null,
+        "locator": "Book VI，507b 附近对话。网页未给底本印次。"
+      },
+      "sources": [
+        {
+          "url": "https://archive.org/download/b24750189_0003/b24750189_0003.pdf#page=7",
+          "sha256": "4f0dd059a846aa7d4c7434ebddfecdd466db69817cd23cae72b69b62a31b51a9",
+          "pdf": 7,
+          "printed": null,
+          "locator": "书名页列 B. Jowett、第三卷、第三版、牛津 Clarendon Press、1892。"
+        },
+        {
+          "url": "https://archive.org/download/b24750189_0003/b24750189_0003.pdf#page=8",
+          "sha256": "4f0dd059a846aa7d4c7434ebddfecdd466db69817cd23cae72b69b62a31b51a9",
+          "pdf": 8,
+          "printed": null,
+          "locator": "印刷者页列牛津 Clarendon Press 与 Horace Hart，未见另列版权年。"
+        },
+        {
+          "url": "https://archive.org/download/b24750189_0003/b24750189_0003.pdf#page=451",
+          "sha256": "4f0dd059a846aa7d4c7434ebddfecdd466db69817cd23cae72b69b62a31b51a9",
+          "pdf": 451,
+          "printed": 207,
+          "locator": "卷六，页末从众多美物、美本身谈到单一理念。"
+        },
+        {
+          "url": "https://archive.org/download/b24750189_0003/b24750189_0003.pdf#page=452",
+          "sha256": "4f0dd059a846aa7d4c7434ebddfecdd466db69817cd23cae72b69b62a31b51a9",
+          "pdf": 452,
+          "printed": 208,
+          "locator": "卷六，页首对照可见与可知。"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://iiif.wellcomecollection.org/image/b24750189_0003_0007.jp2/full/634,1024/0/default.jpg",
+          "sha256": "3c95be29900b8f10b4b48a3091307b1948c375726b6d5d1ae934ed068c3886de",
+          "pdf": null,
+          "printed": null,
+          "locator": "Wellcome 书名页",
+          "image": 7
+        },
+        {
+          "url": "https://iiif.wellcomecollection.org/image/b24750189_0003_0008.jp2/full/647,1024/0/default.jpg",
+          "sha256": "8a093d0c8f5be37772460b33ac7a7b009124ef74dde21490e7ba98c3cc2a30c5",
+          "pdf": null,
+          "printed": null,
+          "locator": "Wellcome 印刷者页",
+          "image": 8
+        },
+        {
+          "url": "https://iiif.wellcomecollection.org/image/b24750189_0003_0451.jp2/full/613,1024/0/default.jpg",
+          "sha256": "72d093086ca05656cf2be8f5bd5b1da9fec2e223b4e4cbbe1e9d458a8c0cd22e",
+          "pdf": null,
+          "printed": 207,
+          "locator": "Wellcome 卷六页末",
+          "image": 451
+        },
+        {
+          "url": "https://iiif.wellcomecollection.org/image/b24750189_0003_0452.jp2/full/638,1024/0/default.jpg",
+          "sha256": "dbeb5d1f82995533a61c7608d448de98cd10a844a88fcc05b26fe6496e80a555",
+          "pdf": null,
+          "printed": 208,
+          "locator": "Wellcome 卷六页首",
+          "image": 452
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "V087",
+          "pdf": 451,
+          "printed": 207,
+          "anchors": [
+            985,
+            987
+          ],
+          "offset": [
+            0,
+            149
+          ],
+          "first_word": "The",
+          "last_word": "applied",
+          "words": 30,
+          "sha256": "8150f43767aba92161012beacf12d7d36edb0d6755da8a2eaba56c4f307153e2",
+          "same_words": false,
+          "locator": "从众多美物到名称。印本在首次给出 many 一词之前比网页多 the term 两词。"
+        },
+        {
+          "id": "V087",
+          "pdf": 451,
+          "printed": 207,
+          "anchors": [
+            989,
+            992
+          ],
+          "offset": [
+            0,
+            213
+          ],
+          "first_word": "And",
+          "last_word": "each",
+          "words": 41,
+          "sha256": "01746f909a034537c930b3a4ff9c1224d0c06c3e87ce8ad438ce39243d8c44ec",
+          "same_words": true,
+          "locator": "从美本身至单一理念，用词一致。"
+        },
+        {
+          "id": "V087",
+          "pdf": 452,
+          "printed": 208,
+          "anchors": [
+            994,
+            995
+          ],
+          "offset": [
+            0,
+            82
+          ],
+          "first_word": "The",
+          "last_word": "seen",
+          "words": 18,
+          "sha256": "0340e2c00494b0786f3dc91be3bceb7dbf608d108b6fc1ce024a15ac8b55de16",
+          "same_words": true,
+          "locator": "可见与可知的对照，用词一致。"
+        }
+      ]
+    }
+  ]
+}

@@ -6213,7 +6213,11 @@
           "unit": "历史上的哲学家（校本选修原典）",
           "chapter": "第3章983b、第4章985b",
           "location": "第3章回顾泰勒斯的水与赫拉克利特的火，第4章述留基伯、德谟克利特的充实和虚空，以字母说明形状、次序与位置。材料身份为古代学说见证。",
-          "reference": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+          "diagnostic_questions": [
+            "politics.early-greek-principles-and-atomist-arrangement.r771-v066-basic",
+            "politics.early-greek-principles-and-atomist-arrangement.r771-v066-transfer"
+          ]
         },
         {
           "name": "人教版普通高中思想政治（必修支撑页）",
@@ -6290,7 +6294,11 @@
           "unit": "历史上的哲学家（校本选修原典）",
           "chapter": "第6章987b、第9章991a",
           "location": "第6章回顾苏格拉底所求的定义及柏拉图的理念，第9章追问范本和分有如何解释具体事物。",
-          "reference": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+          "reference": "https://classics.mit.edu/Aristotle/metaphysics.1.i.html",
+          "diagnostic_questions": [
+            "politics.socrates-plato-aristotle-definitions-and-forms.r771-v067-basic",
+            "politics.socrates-plato-aristotle-definitions-and-forms.r771-v067-transfer"
+          ]
         },
         {
           "name": "柏拉图《理想国》（Benjamin Jowett英译，MIT Internet Classics Archive）",
@@ -6299,7 +6307,11 @@
           "unit": "历史上的哲学家（校本选修原典）",
           "chapter": "507b前后，个别美物与美本身",
           "location": "作者在对话中区分众多可感实例与相应理念，支撑试题甲乙比较中的第二段。",
-          "reference": "https://classics.mit.edu/Plato/republic.7.vi.html"
+          "reference": "https://classics.mit.edu/Plato/republic.7.vi.html",
+          "diagnostic_questions": [
+            "politics.socrates-plato-aristotle-definitions-and-forms.r771-v087-basic",
+            "politics.socrates-plato-aristotle-definitions-and-forms.r771-v087-transfer"
+          ]
         },
         {
           "name": "古典哲学著作英译本（选修补充）",
@@ -6617,6 +6629,36 @@
           "diagnostic_questions": [
             "politics.kant-hegel-feuerbach-questions-and-texts.reader-kant-19-basic",
             "politics.kant-hegel-feuerbach-questions-and-texts.reader-kant-19-transfer"
+          ]
+        },
+        {
+          "name": "费尔巴哈《未来哲学原理》（英译原典）",
+          "volume": "未来哲学原理",
+          "grade": 12,
+          "band": "高中",
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "第54、55节 · Hanfi 英译本第243页 · 人和自然与相邻两节的关系",
+          "location": "印刷第243页（PDF第250页）。Zawar Hanfi 英译 The Fiery Brook，实查 Verso 2012 年版。第54节联系现实的人及其自然基础，随后谈到人类学与生理学。第55节另述人的多种表现。网页指向同一英译，第54节可逐句对读。此页码只用于所核书影。",
+          "reference": "https://archive.org/download/ludwig-feuerbach-zawar-hanfi-the-fiery-brook-selected-writings/Ludwig%20Feuerbach%20Zawar%20Hanfi%20%20The%20Fiery%20Brook%20Selected%20Writings.pdf#page=250",
+          "reader": "https://www.marxists.org/reference/archive/feuerbach/works/future/future2.htm#54",
+          "diagnostic_questions": [
+            "politics.kant-hegel-feuerbach-questions-and-texts.r771-v104-basic",
+            "politics.kant-hegel-feuerbach-questions-and-texts.r771-v104-transfer"
+          ]
+        },
+        {
+          "name": "黑格尔《精神现象学》（英译原典）",
+          "volume": "序言",
+          "grade": 12,
+          "band": "高中",
+          "unit": "历史上的哲学家（校本选修原典）",
+          "chapter": "序言第2段 · Baillie 修订第二版第68页 · 更替与有机整体",
+          "location": "印刷第68页（PDF第74页）。J. B. Baillie 英译 The Phenomenology of Mind，1931 年修订第二版，实查 1949 年第三印。序言第2段从哲学体系的分歧转入花蕾、花和果实的比喻，联系更替与整体中各阶段的必要性。网页所据 1967 年重印本的分页另待核。",
+          "reference": "https://archive.org/download/phenomenologyofm31hege/phenomenologyofm31hege.pdf#page=74",
+          "reader": "https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm#m002",
+          "diagnostic_questions": [
+            "politics.kant-hegel-feuerbach-questions-and-texts.r771-v108-basic",
+            "politics.kant-hegel-feuerbach-questions-and-texts.r771-v108-transfer"
           ]
         }
       ]
@@ -17851,6 +17893,166 @@
       "correct": 2,
       "hint": "从听众的角度想一想，读完整份材料后还能把哪些信息拼在一起。",
       "feedback": "听众能合并学校、社团和获奖年份识别本人。分页或取化名都保留了这组线索。用不含原案私事和身份线索的虚构案例，仍能讨论隐私保护。"
+    },
+    {
+      "id": "politics.early-greek-principles-and-atomist-arrangement.r771-v066-basic",
+      "topic": "politics.early-greek-principles-and-atomist-arrangement",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "《形而上学》卷一第三章追述泰勒斯的主张，第四章用字母类比原子之间的差异。把两个段落各概括成一个问题，哪一组最贴近原意？",
+      "options": [
+        "水能否流动？字母形状是否都相同？",
+        "万物以什么为本原？构成者的不同排列怎样造成差异？",
+        "哪位哲学家最早使用文字？水的名称怎样写？"
+      ],
+      "correct": 1,
+      "hint": "第三章问本原，第四章比较形状、次序和位置。",
+      "feedback": "前一段追溯对万物本原的回答。后一段借字母的差异说明即使构成者相同，组合方式也值得考察。"
+    },
+    {
+      "id": "politics.early-greek-principles-and-atomist-arrangement.r771-v066-transfer",
+      "topic": "politics.early-greek-principles-and-atomist-arrangement",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "展板要演示译文中两种不同的比较。甲把 AN 换成 NA，乙把 A 换成 N。以下图注哪一项保留了两种比较的区别？",
+      "options": [
+        "甲换了字母种类，乙调换了两个字母的先后。",
+        "两例都只改变了字母的数目。",
+        "甲保留两个字母并调换次序，乙比较两个字母的形状。"
+      ],
+      "correct": 2,
+      "hint": "先列出两边分别用了哪些字母，再看排列。",
+      "feedback": "甲的组成相同，变化发生在次序上。乙各只有一个字母，关注形状的不同。字母是类比材料。"
+    },
+    {
+      "id": "politics.socrates-plato-aristotle-definitions-and-forms.r771-v067-basic",
+      "topic": "politics.socrates-plato-aristotle-definitions-and-forms",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "《形而上学》卷一第六章先写苏格拉底寻求定义，随后叙述柏拉图怎样理解定义所指的对象。哪份读书笔记能区分两人的问题？",
+      "options": [
+        "前者追问共同规定，后者进一步区分理念与不断变化的感性事物。",
+        "前者只罗列个别事物，后者只给个别事物改名。",
+        "两人都把同一事物在不同时间的外观写成定义。"
+      ],
+      "correct": 0,
+      "hint": "注意原文从寻找定义转到定义的对象。",
+      "feedback": "追问各种实例的共同规定，与主张定义所指另有理念，处在论述的两个层次。"
+    },
+    {
+      "id": "politics.socrates-plato-aristotle-definitions-and-forms.r771-v067-transfer",
+      "topic": "politics.socrates-plato-aristotle-definitions-and-forms",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "有人说“这只陶杯是美的，因为它分有美的范本”，便断言自己已经解释了陶杯如何制成。按亚里士多德在第九章的追问，下面哪条意见最有针对性？",
+      "options": [
+        "为“范本”再找三个近义词，补足名称。",
+        "指出范本之后，还须说明什么使这件具体作品形成。",
+        "另找十只杯子，也把它们填在同一范本之下。"
+      ],
+      "correct": 1,
+      "hint": "找出原说法从称呼到形成过程跨过了哪一步。",
+      "feedback": "给出范本和关系的名称仍留下解释任务。原段继续追问是什么在起作用。"
+    },
+    {
+      "id": "politics.socrates-plato-aristotle-definitions-and-forms.r771-v087-basic",
+      "topic": "politics.socrates-plato-aristotle-definitions-and-forms",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "《理想国》卷六把许多美的事物与美本身放在相邻的问答里。按对话中可见和可知的区分，怎样给这两项配说明？",
+      "options": [
+        "两项都指同一件最显眼的作品。",
+        "美本身靠眼睛看见，个别事物只能靠概念认识。",
+        "前者是可以看见的许多个例，后者是在思考中把握的理念。"
+      ],
+      "correct": 2,
+      "hint": "注意对话由“许多”转到同一理念。",
+      "feedback": "对话先区分多个实例与同一理念，再把两者分别放在看见与思考的层次上。"
+    },
+    {
+      "id": "politics.socrates-plato-aristotle-definitions-and-forms.r771-v087-transfer",
+      "topic": "politics.socrates-plato-aristotle-definitions-and-forms",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "班级办小型美术展，同学从二十幅风景画中选出得票最多的一幅，随即把展签改为“美本身”。依卷六所作的区分，最恰当的评语是什么？",
+      "options": [
+        "投票选出了一个受欢迎的实例，尚未说明这些实例共同指向的美本身。",
+        "若所有人都投这一幅，个例就必然成为理念。",
+        "若把每幅画都展示一次，清单就等于美本身。"
+      ],
+      "correct": 0,
+      "hint": "票数改变了作品在评选中的位置，是否也改变了它作为个例的身份？",
+      "feedback": "票数回答哪幅画更受欢迎。即使只有一幅画得票，它仍是具体作品，不能单靠获选替代对理念的讨论。"
+    },
+    {
+      "id": "politics.kant-hegel-feuerbach-questions-and-texts.r771-v104-basic",
+      "topic": "politics.kant-hegel-feuerbach-questions-and-texts",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "费尔巴哈《未来哲学原理》第 54 节先说哲学的对象，又谈到人类学和生理学。哪一条提纲保留了两层意思？",
+      "options": [
+        "只研究抽象概念，生理学不在研究范围内。",
+        "把人连同作为人的基础的自然放在中心，讨论人类学时同时提及生理学。",
+        "把自然同人的关系搁置，只按年代排列人类学著作。"
+      ],
+      "correct": 1,
+      "hint": "看第一层中人和自然的关系，再看第二层并列的学科。",
+      "feedback": "第 54 节先交代哲学关注的对象，再谈对研究人的学科的理解。两处都没有把现实的人同其自然基础割裂。"
+    },
+    {
+      "id": "politics.kant-hegel-feuerbach-questions-and-texts.r771-v104-transfer",
+      "topic": "politics.kant-hegel-feuerbach-questions-and-texts",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "校刊给第 54、55 节各写一条旁注。甲写“人及其自然基础”，乙写“艺术、宗教、哲学和科学作为人的表现”。同学把两条都注成第 54 节。怎样校订？",
+      "options": [
+        "两条同在一页，保留同一节号即可。",
+        "两条都移到第 55 节，因为都谈到人。",
+        "甲指向第 54 节，乙指向第 55 节，并说明两节如何接续。"
+      ],
+      "correct": 2,
+      "hint": "先看两段之间单独排出的节号。",
+      "feedback": "第 54 节提出研究对象，第 55 节转向人的多种表现。同一页可以包含论证中相邻的不同步骤。"
+    },
+    {
+      "id": "politics.kant-hegel-feuerbach-questions-and-texts.r771-v108-basic",
+      "topic": "politics.kant-hegel-feuerbach-questions-and-texts",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "黑格尔《精神现象学》序言先写花开时花蕾消失，又写果实取代花，随后转向整个生命过程。以下哪种读法能解释这个转折？",
+      "options": [
+        "从某一时刻看，后一个阶段取代前一个。从整个过程看，各阶段都有必要。",
+        "既然每个阶段都有必要，同一朵花的花蕾、花和果实必须同时在场。",
+        "最后看到的是果实，所以此前各阶段从来没有作用。"
+      ],
+      "correct": 0,
+      "hint": "先区分先后出现和对整个过程的作用。",
+      "feedback": "花蕾、花与果实具有差别，会相继让位。序言借此说明有机整体中不同环节的必要性。"
+    },
+    {
+      "id": "politics.kant-hegel-feuerbach-questions-and-texts.r771-v108-transfer",
+      "topic": "politics.kant-hegel-feuerbach-questions-and-texts",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "讲解员打算把序言的比喻用在哲学史展览中。相邻两种学说观点相冲突，他想直接删去较早的一种。若要保留序言提出的问题，最值得增加哪一栏？",
+      "options": [
+        "按出版先后给每种学说排出真理等级。",
+        "列出双方分歧，并说明各自解决了什么问题、怎样推动后续思考。",
+        "把两种学说改写成相同结论，消除表面的分歧。"
+      ],
+      "correct": 1,
+      "hint": "原段怎样把哲学体系的差异和思想发展的整体联系起来？",
+      "feedback": "比喻要求同时理解观点间的冲突与它们在发展中的作用。单靠出现较晚无法判定某种学说必然正确。"
     }
   ]
 }

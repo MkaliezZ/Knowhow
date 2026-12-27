@@ -23,6 +23,7 @@ PLACEMENTS = {
     'R769': {'V040': (8, 1), 'V056': (7, 175), 'V208': (3, 89), 'V209': (2, 19),
              'V210': (2, 9), 'V211': (3, 86), 'V212': (2, 71), 'V213': (3, 32),
              'V214': (2, 82), 'V222': (2, 44), 'V223': (2, 45)},
+    'R771': {'V104': (9, 243), 'V108': (10, 68)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -32,6 +33,7 @@ GRADES = {
     'R768': {'V007': 2, 'V157': 8, 'V158': 8, 'V167': 4},
     'R769': {'V040': 12, 'V056': 12, 'V208': 10, 'V209': 11, 'V210': 11, 'V211': 11,
              'V212': 11, 'V213': 11, 'V214': 11, 'V222': 10, 'V223': 10},
+    'R771': {code: 12 for code in PLACEMENTS['R771']},
 }
 R764_BOOKS = {
     'V157': ('华东师范大学出版社《科学》（2022年版课程标准修订教材）', '科学九年级上册'),
@@ -53,6 +55,7 @@ R769_BOOKS = {
     'V040': ('人民日报海外版（高三地理专题阅读）', '2017年8月15日 · 头版'),
     'V056': ('美国地质调查局（水资源年报）', 'Water Resources Data—New Jersey, Water Year 2002, Volume 3'),
 }
+R771_WEB = {'V066': 0, 'V067': 0, 'V087': 1}
 SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
                'R767': (R767_BOOKS, 'data'), 'R768': (R768_BOOKS, 'standard'),
                'R769': (R769_BOOKS, 'web')}
@@ -61,7 +64,8 @@ SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
 @cache
 def additions(release='R761'):
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
-             'R766': 'R764', 'R767': 'R766', 'R768': 'R767', 'R769': 'R768'}[release]
+             'R766': 'R764', 'R767': 'R766', 'R768': 'R767', 'R769': 'R768',
+             'R771': 'R769'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
     books, kind = SUPPLEMENTS.get(release, ({}, None))
@@ -88,7 +92,8 @@ def additions(release='R761'):
             if gap['kind'] != kind or book == books[code]:
                 raise ValueError(f'{code}: supplementary book must preserve the {kind} gap')
             book = books[code]
-        pair = [f"{gap['topic']}.{release.lower()}-p{printed}-{mode}" for mode in ('basic', 'transfer')]
+        token = code.lower() if release == 'R771' else f'p{printed}'
+        pair = [f"{gap['topic']}.{release.lower()}-{token}-{mode}" for mode in ('basic', 'transfer')]
         if (code in out or row['index'] != index or row['printed'] != printed
                 or (row['name'], row['volume']) != book
                 or (row['topic'], row['subject']) != (gap['topic'], gap['subject'])
@@ -125,8 +130,32 @@ def _without(release, code, topic, books):
     return books[:index] + books[index + 1:]
 
 
+def before_r771(code, topic):
+    books = topic['editions']
+    # Kant, Feuerbach and Hegel share a topic. Restore both additions in reverse order.
+    if code in ('V082', 'V104', 'V108'):
+        books = _without('R771', 'V108', topic, books)
+        return _without('R771', 'V104', topic, books)
+    if code not in R771_WEB:
+        return books
+    # Aristotle and Plato share a topic for V067/V087. Restore just the
+    # attached questions, keeping the original web chapters in place.
+    books = books.copy()
+    old = {r['id']: r for r in json.loads((HANDOFF / 'R769/remaining.json').read_bytes())}
+    for key in (('V066',) if code == 'V066' else ('V067', 'V087')):
+        index, gap = R771_WEB[key], old[key]
+        book = books[index]
+        pair = [f"{gap['topic']}.r771-{key.lower()}-{mode}" for mode in ('basic', 'transfer')]
+        if (topic['id'] != gap['topic'] or gap['kind'] != 'web' or book['reference'] != gap['reference']
+                or (book['name'], book['volume']) != (gap['edition'], gap['volume'])
+                or book.get('diagnostic_questions') != pair):
+            raise ValueError(f'{key}: unexpected R771 web practice')
+        books[index] = {k: v for k, v in book.items() if k != 'diagnostic_questions'}
+    return books
+
+
 def before_r769(code, topic):
-    return _without('R769', code, topic, topic['editions'])
+    return _without('R769', code, topic, before_r771(code, topic))
 
 
 def before_r768(code, topic):

@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R770 (development)
+## Current status · R771 (development)
 
-The core graph contains **27,434 topics**, **156,982 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 530 diagnostic questions.
+The core graph contains **27,434 topics**, **156,982 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 540 diagnostic questions.
+
+**R771 Science source checks and philosophy readings** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R771/Knowhow-R771-handoff.zip) · [Guide](handoff/R771/README.md) · [Science source checks](handoff/R771/science.csv) · [Readings and curriculum](handoff/R771/review.csv) · [Open records](handoff/R771/remaining.csv)
+
+**Ten new Grade 12 politics questions in five pairs. Open records fell from 154 to 152.** Two pairs use verified pages in English translations of Feuerbach (p. 243) and Hegel (p. 68). Three web readings include separate Oxford scans for comparison. Expand the source notes to see which printing supports each page.
+
+The 92 open science records include 12 that still need full texts or visible page numbers. The new table records textbook ISBNs, edition differences, a journal article number and a library call number. English and mathematics are unchanged.
 
 **R770 Science sources and satellite images** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/Knowhow-R770-handoff.zip) · [Guide](handoff/R770/README.md) · [Sources and curriculum](handoff/R770/review.csv) · [Science source index](handoff/R770/sources.csv) · [Open records](handoff/R770/remaining.csv)
 
@@ -427,6 +433,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R771 handoff](handoff/R771/README.md) · [Science source checks and philosophy readings](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R771/Knowhow-R771-handoff.zip)
 - [R770 handoff](handoff/R770/README.md) · [Science sources and satellite images](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/Knowhow-R770-handoff.zip)
 - [R769 handoff](handoff/R769/README.md) · [River oxygen readings and senior arts review](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip)
 - [R768 handoff](handoff/R768/README.md) · [Science readings by grade and a PE lesson on reactions](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip)

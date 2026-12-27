@@ -1,0 +1,153 @@
+[
+  {
+    "id": "V104",
+    "topic": "politics.kant-hegel-feuerbach-questions-and-texts",
+    "reference": "https://www.marxists.org/reference/archive/feuerbach/works/future/future2.htm",
+    "printed": null,
+    "pdf": null,
+    "assigns_page_to_web_text": false,
+    "version": "Ludwig Feuerbach · The Fiery Brook: Selected Writings。Zawar Hanfi 英译并作导言。Anchor Books 于 1972 年首发英译，核到的是 Verso 2012 年本，ISBN 978-1-78168-021-6。",
+    "scope": "印刷第 243 页仅属 Verso 2012 年本。未核到 Anchor Books 1972 年初印本该节书影，网页只按节定位。",
+    "sources": [
+      {
+        "file": "V104",
+        "url": "https://www.marxists.org/reference/archive/feuerbach/works/future/future2.htm",
+        "sha256": "13308da6275ca53d5533d33690bcf44135172d1a9b7886d134aaf795f6616d5f",
+        "printed": null,
+        "pdf": null,
+        "locator": "《未来哲学原理》第三部分 §54，止于 §55 之前。"
+      },
+      {
+        "file": "future",
+        "url": "https://www.marxists.org/reference/archive/feuerbach/works/future/index.htm",
+        "sha256": "ad532acfff4d7993e21fa0cb65f7f4f22833fb05d53fa7859cff50f3e019eb31",
+        "printed": null,
+        "pdf": null,
+        "locator": "网页目录的 Source 与 Translated 栏列 The Fiery Brook 和 Zawar Hanfi，1972。"
+      },
+      {
+        "file": "0.pdf",
+        "url": "https://archive.org/download/ludwig-feuerbach-zawar-hanfi-the-fiery-brook-selected-writings/Ludwig%20Feuerbach%20Zawar%20Hanfi%20%20The%20Fiery%20Brook%20Selected%20Writings.pdf",
+        "sha256": "712d71f6dad2ea7a9c42258a939d91b700c9d84eabba30a26486141ca24cddb1",
+        "printed": 243,
+        "pdf": 250,
+        "locator": "文件第 3 页扉页可见作者、书名、译者和 Verso，第 4 页版权页列 2012 年版、1972 年 Anchor Books 英文首版和 Hanfi 译文版权。第 250 页右上角为印刷第 243 页，核对 §54 全节。",
+        "title_pdf": 3,
+        "copyright_pdf": 4
+      },
+      {
+        "file": "0.txt",
+        "url": "https://archive.org/download/ludwig-feuerbach-zawar-hanfi-the-fiery-brook-selected-writings/Ludwig%20Feuerbach%20Zawar%20Hanfi%20%20The%20Fiery%20Brook%20Selected%20Writings_djvu.txt",
+        "sha256": "51102aeb20e742ffee1de2abfe07494c9e5e82d358c040e7bf2a749ed5832782",
+        "printed": null,
+        "pdf": null,
+        "locator": "Verso 扫描件配套 OCR。起始词出现两次，只取 §54 正文的第二次，排除导言中的引述。"
+      }
+    ],
+    "comparison": {
+      "start": "The new philosophy makes",
+      "end": "the universal science",
+      "letters": 166,
+      "sha256": "29e452328f0f38dc41954e5b27a4183094b376146841565d0cf2fd7fe36e68d6",
+      "method": "网页先去除标签并解码字符实体。网页和 OCR 文本均作 casefold，只保留 a 至 z，按首尾检索词截取并包含两端，以 ASCII 编码计算 SHA-256。换行、断词连字符、标点和字形不参与比较。",
+      "note": "第 54 节全文归一化后，网页和 Verso 扫描本一致。"
+    }
+  },
+  {
+    "id": "V108",
+    "topic": "politics.kant-hegel-feuerbach-questions-and-texts",
+    "reference": "https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm",
+    "printed": null,
+    "pdf": null,
+    "assigns_page_to_web_text": false,
+    "version": "G. W. F. Hegel · The Phenomenology of Mind。J. B. Baillie 英译 1910 年初版，1931 年修订第二版。核到的两部书影均为 1949 年第三印。Harper & Row 1967 年 Torchbooks 本重印 1931 年修订第二版，另有 George Lichtheim 导言。",
+    "scope": "印刷第 68 页只对应两份 1949 年第三印书影。未核到 Harper 1967 年重印本对应正文书影，重印说明和总页数不能证明逐页照排，原网页保留段号。",
+    "sources": [
+      {
+        "file": "V108",
+        "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm",
+        "sha256": "cceff411c6380b35d13719be10fab78cdd0c14d0715f3967ff97748f8c233e7d",
+        "printed": null,
+        "pdf": null,
+        "locator": "黑格尔《精神现象学》序言第 2 段，核对花蕾、花、果实与整体生命的比喻。"
+      },
+      {
+        "file": "phindex",
+        "url": "https://www.marxists.org/reference/archive/hegel/phindex.htm",
+        "sha256": "6b23fc5179a0192ffa0a5fafa23a18d5ebaa65a77d97e610a51c2dafd11e0b37",
+        "printed": null,
+        "pdf": null,
+        "locator": "网页所据版本说明列 Harper & Row 的 Torchbooks 1967 年本和 Baillie 译者信息。"
+      },
+      {
+        "file": "loc",
+        "url": "https://lccn.loc.gov/67008659/marcxml",
+        "sha256": "1896fe8defb73ed45032301ec0f439b76200bcc6e9f4670a8c1efdc4139ea1be",
+        "printed": null,
+        "pdf": null,
+        "locator": "美国国会图书馆 LCCN 67008659。MARC 008 年代码 r19671931，245 译者及导言作者，260 出版信息，490 丛书 TB 1303，500 注记说明重印 1931 年修订第二版。"
+      },
+      {
+        "file": "harper",
+        "url": "https://ci.nii.ac.jp/ncid/BA04965512",
+        "sha256": "211ce9a3a32f4da8216a509cca8e7f373621e7c248a30535db88d7051fa774e4",
+        "printed": null,
+        "pdf": null,
+        "locator": "CiNii Books BA04965512。著录 TB 1303 和重印说明，前置页 xxxv，阿拉伯数字部分 [19] 至 814。"
+      },
+      {
+        "file": "2.pdf",
+        "url": "https://archive.org/download/phenomenologyofm31hege/phenomenologyofm31hege.pdf",
+        "sha256": "d3953f81f170867c991558bb62869a7cefc06bb6a68e0112aef2b93f167e9c4d",
+        "printed": 68,
+        "pdf": 74,
+        "locator": "第 13 页扉页列 Baillie 译、修订第二版及 George Allen & Unwin 和 Macmillan，第 14 页版权页列 1910、1931、1949 年印次。第 74 页左上为印刷第 68 页。",
+        "title_pdf": 13,
+        "copyright_pdf": 14
+      },
+      {
+        "file": "2.txt",
+        "url": "https://archive.org/download/phenomenologyofm31hege/phenomenologyofm31hege_djvu.txt",
+        "sha256": "67fb22380541091ee2aaa10e2ed7c404edad80a12083d0eef80ae0a3d08074cb",
+        "printed": null,
+        "pdf": null,
+        "locator": "第一份扫描件的整书 OCR，花蕾比喻上行有错识，已对照页图。"
+      },
+      {
+        "file": "3.pdf",
+        "url": "https://archive.org/download/thephenomenologyofmind/The%20phenomenology%20of%20mind_text.pdf",
+        "sha256": "b7dbb882933454ce9d353e55da49f092afe9030e8491780b69ac2c2f2ba453db",
+        "printed": 68,
+        "pdf": 66,
+        "locator": "另一份扫描，第 1 页扉页列译者和修订第二版，第 2 页版权页可见 1931 年修订、1949 年第三印。第 66 页左上为印刷第 68 页。",
+        "title_pdf": 1,
+        "copyright_pdf": 2
+      },
+      {
+        "file": "3.txt",
+        "url": "https://archive.org/download/thephenomenologyofmind/The%20phenomenology%20of%20mind_djvu.txt",
+        "sha256": "2670bb6f5c1943410e260e3d9b50e0320309ae41eade4b8dbc861a62f4f516d1",
+        "printed": null,
+        "pdf": null,
+        "locator": "第二份扫描件的整书 OCR。对照同一印刷页可复核第一份识别异常处。"
+      }
+    ],
+    "comparison": {
+      "start": "The bud disappears",
+      "end": "the life of the whole",
+      "letters": 565,
+      "sha256": "edf029bf067a2a86898ae8f6e78f416f696b6efc711391b9f8c658adf1017577",
+      "method": "网页先去除标签并解码字符实体。网页和 OCR 文本均作 casefold，只保留 a 至 z，按首尾检索词截取并包含两端，以 ASCII 编码计算 SHA-256。换行、断词连字符、标点和字形不参与比较。",
+      "note": "花蕾比喻范围内三个文本归一化后一致。另比第 2 段全文，网页用 recognise，两份书影均用 recognize。第一份 OCR 在比喻之前将 in that variety 误读为 iagaleries，已用两张原图核对。全文摘要保留这些差异。",
+      "paragraph": {
+        "start": "In the same way too by determining",
+        "end": "mutually necessary moments",
+        "sha256": {
+          "V108": "34197f2adc7d7a77cfd3ef6b5eaa3a6576cf765eb0418ac0ede62e15cea63278",
+          "2.txt": "41d8e6bc6f759f2a9fce526a447ad3b7a2cbffd32c0363aeaf620d84a0cd4ce0",
+          "3.txt": "6e57de3ea9495edb7170466ae71bf136591395c2b5d6eaff5e4a74367e6b9707"
+        }
+      }
+    }
+  }
+]
