@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R763 (development)
+## Current status · R764 (development)
 
 The core graph contains **27,434 topics**, **156,962 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 524 diagnostic questions.
+
+**R764 science diagrams and experiments** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip) · [Guide](handoff/R764/README.md) · [Page references](handoff/R764/review.csv) · [Science curriculum index](handoff/R764/grades.csv) · [Open items](handoff/R764/remaining.csv)
+
+**Five science pairs, 10 new questions**. Two pairs fill gaps in the PEP/Hubei Grade 1 and Grade 4 books. The other three draw on a Grade 7 pinhole diagram, a Grade 9 wheel and axle, and a Tasmanian Grade 4 teaching manual on recycling. [Open records](handoff/R764/remaining.json) fell from 172 to 170, including 92 in science and technology subjects. English and math are unchanged.
+
+Extract the ZIP, open `index.html` and search for V158. In `pinhole.html`, move the star down to the height of the pinhole and predict where its image will land. Open `grades.html` to browse 34 pairs for 31 science curriculum records. Filter by the registered grade or the grade of the source book to read all 68 questions and explanations offline.
 
 **R763 reading evidence in pictures and tables** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R763/Knowhow-R763-handoff.zip) · [Guide](handoff/R763/README.md) · [Textbook page index](handoff/R763/review.csv) · [Open references](handoff/R763/remaining.csv)
 
@@ -385,6 +391,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R764 handoff](handoff/R764/README.md) · [Science diagrams and experiments workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip)
 - [R763 handoff](handoff/R763/README.md) · [Pictures and tables workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R763/Knowhow-R763-handoff.zip)
 - [R762 handoff](handoff/R762/README.md) · [Science and arts workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R762/Knowhow-R762-handoff.zip)
 - [R761 handoff](handoff/R761/README.md) · [Original-edition workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip)

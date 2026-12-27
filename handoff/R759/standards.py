@@ -26,8 +26,10 @@ def restore_science(clauses, archived):
     if archived is not True and archived != 'R760':
         raise ValueError('Unknown curriculum archive')
     additions = []
-    for release in ('R763', 'R762', 'R761'):
+    for release in ('R764', 'R763', 'R762', 'R761'):
         pages = json.loads((HERE.parent / release / 'pages.json').read_bytes())
+        if release == 'R764':
+            pages.extend(json.loads((HERE.parent / release / 'alternates.json').read_bytes()))
         additions.extend(p for p in pages if p['standard'] == SCIENCE)
     if archived is True:  # R759 predates both the R760 pairs and V159's second mapping.
         additions.extend(json.loads((HERE.parent / 'R760/pages.json').read_bytes()))

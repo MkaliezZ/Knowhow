@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-26",
+  "scope": "国家中小学智慧教育平台教材公开目录。复核版本清单与前次留存清单逐字节相同，依清单顺序核对四个留存分卷的摘要和题名。",
+  "version": {
+    "url": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json",
+    "sha256": "640e4e0199c70e95758c644f908689f4fabd2503de8826e9e06a8c29cfd1a1d8",
+    "module": "tch_material",
+    "module_version": 1779292744
+  },
+  "parts": [
+    {
+      "url": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_100.json",
+      "sha256": "6bb8ad20d8bb35afd745d3729056df94cfd6782dc50890aba02968d181811fee",
+      "entries": 1000
+    },
+    {
+      "url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_101.json",
+      "sha256": "02c8edc209037c01187830364d0efcbe4057955e6fff04d9ff377e3f6045e7b3",
+      "entries": 1000
+    },
+    {
+      "url": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_102.json",
+      "sha256": "758711003ea59b9b9fa6fe3c1936c685fc3172f8f2d1b8c923ad3b041e000e37",
+      "entries": 1000
+    },
+    {
+      "url": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_103.json",
+      "sha256": "7c917706cb3bce502075d78b5b95441604fc7d6e2fc400c10aec42b4edb4e8ea",
+      "entries": 563
+    }
+  ],
+  "entries": 3563,
+  "senior_it_entries": 48,
+  "publisher": "上海科技教育出版社",
+  "books": [
+    {
+      "title": "普通高中教科书·信息技术必修1 数据与计算",
+      "id": "ace1b038-475b-4852-aecc-0ae8f2bd1b8f",
+      "part": "part_101.json"
+    },
+    {
+      "title": "普通高中教科书·信息技术必修2 信息系统与社会",
+      "id": "8a1f197c-c148-4d49-a12c-75d2777171ad",
+      "part": "part_101.json"
+    },
+    {
+      "title": "普通高中教科书·信息技术选择性必修1 数据与数据结构",
+      "id": "a9b4af5a-f005-479b-a5b2-ab2524954488",
+      "part": "part_101.json"
+    },
+    {
+      "title": "普通高中教科书·信息技术选择性必修2 网络基础",
+      "id": "b6a6c300-e688-4169-af20-c93dd70e3f0e",
+      "part": "part_101.json"
+    },
+    {
+      "title": "普通高中教科书·信息技术选择性必修3 数据管理与分析",
+      "id": "d5166e6c-cc89-40c2-b3de-6944a180eeda",
+      "part": "part_101.json"
+    },
+    {
+      "title": "普通高中教科书·信息技术选择性必修4 人工智能初步",
+      "id": "752f8cd6-ca7e-402a-8f86-8c2186914b37",
+      "part": "part_101.json"
+    },
+    {
+      "title": "普通高中教科书·信息技术选择性必修5 三维设计与创意",
+      "id": "2e76340f-034a-40a9-8e3a-c14d68e8f3b5",
+      "part": "part_101.json"
+    },
+    {
+      "title": "普通高中教科书·信息技术选择性必修6 开源硬件项目设计",
+      "id": "a7c6605b-4247-4562-9506-7e30022b488e",
+      "part": "part_101.json"
+    }
+  ],
+  "missing": [
+    {
+      "title": "信息技术 选修1 算法初步",
+      "isbn": "978-7-5428-7825-0",
+      "url": "https://www.sste.com/index.php/books1/2979.html",
+      "sha256": "73520fa32a95d3c2ee3433f69e06447f2b843d654c252868315a5671a60a8bea",
+      "ids": [
+        "V020",
+        "V021",
+        "V022",
+        "V023",
+        "V024",
+        "V025",
+        "V026"
+      ],
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "title": "信息技术 选修2 移动应用设计",
+      "isbn": "978-7-5428-7141-1",
+      "url": "https://www.sste.com/books1/2388.html",
+      "sha256": "0a0ef48c9a91178b66ce85d9f02aa2554330117c9805e542d8ee57b363f7c2fe",
+      "ids": [
+        "V027",
+        "V028",
+        "V029"
+      ],
+      "printed": null,
+      "pdf": null
+    }
+  ],
+  "new_original_pages": 0,
+  "limit": "只说明该版公开目录的收录范围。出版社列出的两册选修不能用选择性必修代替，目录不能证明正文或印刷页码。"
+}

@@ -2,7 +2,13 @@
 
 华东师范大学出版社，2026年8月第1版、第1次印刷，ISBN 978-7-5760-7164-1，根据2022年版课程标准修订。国家平台电子图号比印刷页码多7。[教材阅读](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=cf9bb0e2-e5a6-433b-940c-050d70f4f614&catalogType=tchMaterial&subCatalog=dzjc) · [版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf9bb0e2-e5a6-433b-940c-050d70f4f614.t/zh-CN/1787731621483/transcode/image/3.jpg) · [目录上页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf9bb0e2-e5a6-433b-940c-050d70f4f614.t/zh-CN/1787731621483/transcode/image/6.jpg) · [目录下页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf9bb0e2-e5a6-433b-940c-050d70f4f614.t/zh-CN/1787731621483/transcode/image/7.jpg)
 
-本册在库 12 个知识点均已配基础题和迁移题。按题号去重共 13 组、26 道题，其中第二节的轮轴和滑轮分开选练。首批 5 项活动分布在 4 张正文原图，共 10 道题，5 道原创、5 道沿用原题。后续补齐了另 7 个登记点，R760 为轮轴增配一组。这里只统计已登记内容，未覆盖的教材原文仍须逐页核对。
+本册在库 13 个知识点均已配基础题和迁移题。按题号去重共 14 组、28 道题，其中第二节有两组轮轴题和一组滑轮题。首批 5 项活动分布在 4 张正文原图，共 10 道题，5 道原创、5 道沿用原题。后续补齐了另 7 个登记点，R760、R764 分别为轮轴增配一组。这里只统计已登记内容，未覆盖的教材原文仍须逐页核对。
+
+## R764 · 从辘轳和螺丝刀辨认轮轴的用法
+
+[V157](../../handoff/R764/alternates.json) 选用[第 13 页（平台第 20 图）](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/cf9bb0e2-e5a6-433b-940c-050d70f4f614.t/zh-CN/1787731621483/transcode/image/20.jpg)。图 1.2.5 中大轮带动缠绳的轴提水，图 1.2.3 中螺丝刀手柄带动金属杆。题目另设两种情形，分别判断交换施力与缠绳的位置后是否省力，以及加粗的圆套能否带动手柄。
+
+两题归入六年级知识点，对应[第三学段科学课标第 43 页](https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119275051.webp)。按九年级上册选练，建议九年级复习。原七至九年级课标补充仍单列。下面 R760 的第 14 页使用另一对题，考查平衡条件和移动距离。
 
 ## R760 · 轮轴的部件、平衡条件与路程
 

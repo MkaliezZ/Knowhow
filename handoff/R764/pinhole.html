@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>红星的像在哪里？ · Knowhow 科学</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5ef;color:#183e40;font:17px/1.65 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:24px 20px}
+header,.row{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header{font-size:.9rem;font-weight:600}
+a{color:#155d64;text-underline-offset:4px}
+h1{font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.3;margin:24px 0 10px}
+p{margin:8px 0 14px}
+section{border:1px solid #c1d3ce;padding:20px;border-radius:16px;background:white}
+svg{display:block;width:100%;background:#0e313b;border-radius:12px;font:600 19px system-ui;touch-action:pan-y}
+svg text{fill:#eef8ee;text-anchor:middle}
+#beam{stroke:#ffe091;stroke-width:3;stroke-linecap:round}
+button{font:inherit;font-weight:600;border:1px solid #92afa8;background:white;color:#154e52;border-radius:10px;min-height:46px;padding:7px 16px;cursor:pointer}
+button:hover{background:#f2f8f6}
+button:focus-visible,input:focus-visible{outline:3px solid #bd5507;outline-offset:3px}
+button[aria-pressed=true]{background:#125952;color:white}
+#reset{border:0;text-decoration:underline}
+fieldset{border:0;padding:0;margin:0}legend{padding:0;font-weight:700}
+.choices{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.choices button{flex:1 1 118px}
+input{width:100%;accent-color:#136a66;height:26px;margin:0}
+#result{min-height:3.5em;padding:12px 16px;background:#eff7f2;border-radius:8px;margin:14px 0 0}
+label,output{font-weight:600}
+.slider{padding-top:12px}
+small{display:block;margin-top:15px;color:#4c6262}
+@media(max-width:560px){main{padding:14px 10px}section{padding:11px}svg{font-size:23px}.choices{gap:6px}.choices button{flex:1;padding:7px 3px}body{font-size:16px}}
+@media print{body{background:#fff}main{padding:0}input,button,header a{display:none}svg{print-color-adjust:exact;-webkit-print-color-adjust:exact}section{break-inside:avoid}}
+</style>
+<main>
+<header><a href="index.html#V158">← 返回 V158</a><span>科学　/　小孔成像</span></header>
+<h1>红星的像在哪里？</h1>
+<p>纸板竖在左边，右边是像屏。把红星放到一个高度，猜猜它的像在虚线的哪一边。选好以后，沿着光路看一遍。</p>
+<section>
+<svg viewBox="0 0 560 310" role="img" aria-labelledby="title desc">
+<title id="title">从侧面看红星、小孔和像屏</title>
+<desc id="desc">红星在左边的纸板上。小孔在中间，像屏在右边。</desc>
+<defs>
+<path id="star" d="M0 -16 4 -5 16 -5 6 2 10 14 0 7 -10 14 -6 2 -16 -5 -4 -5Z" fill="#ff7770" stroke="#ffe4d8" stroke-width="1.7"/>
+<pattern id="grid" width="40" height="40" x="0" y="35" patternUnits="userSpaceOnUse"><path d="M0 0H40M0 0V40" stroke="#2d4f59" fill="none" stroke-width="1.5"/></pattern>
+</defs>
+<rect x="40" y="35" width="480" height="240" fill="url(#grid)"/>
+<path d="M44 155H516" stroke="#a3bfcb" stroke-dasharray="7 6" stroke-width="2"/>
+<path d="M70 41V269 M490 41V269" stroke="#99d7cd" stroke-width="7" stroke-linecap="round"/>
+<path d="M280 40V148 M280 162V270" stroke="#dcf1ec" stroke-width="11" stroke-linecap="round"/>
+<text x="70" y="27">纸板</text><text x="280" y="27">挡板</text><text x="490" y="27">像屏</text>
+<text x="70" y="299">红星</text><text x="280" y="299">中间有小孔</text><text x="490" y="299">像点</text>
+<line id="beam" x1="70" x2="490" y1="75" y2="235" visibility="hidden"/>
+<use id="object" href="#star" x="70" y="75"/>
+<circle id="spot" cx="490" cy="235" r="9" fill="#ff7770" stroke="#ffe2c3" stroke-width="3" visibility="hidden"/>
+</svg>
+<div class="row slider"><label for="height">移动红星</label><output id="place" for="height">高于小孔 2 格</output></div>
+<input type="range" id="height" min="-2" max="2" value="2" step="1" aria-describedby="steps">
+<div class="row" id="steps"><span>低 2 格</span><span>与孔同高</span><span>高 2 格</span></div>
+<div class="row"><b>先预测</b><button type="button" id="reset">重新开始</button></div>
+<fieldset><legend>像点相对小孔在哪里？</legend>
+<div class="choices">
+<button type="button" data-side="1" aria-pressed="false">上方</button>
+<button type="button" data-side="0" aria-pressed="false">同高</button>
+<button type="button" data-side="-1" aria-pressed="false">下方</button>
+</div></fieldset>
+<p id="result" role="status">选择像点的位置，查看光线怎样穿过小孔。</p>
+<noscript>互动需要启用 JavaScript。也可以用直尺从红星中心穿过小孔，延长到像屏。</noscript>
+</section>
+<small>纸板与像屏到小孔的距离相等。这里只画红星中心发出的一条光线，忽略孔的大小。红星和方格为课堂设例。原书用人物的头脚说明倒像，见<a href="https://jks-ai.bdfz.net/pdf/80cb1569-1416-41d9-99b7-4be3adc6a1b9#page=165">浙教版科学七上第 158 页图 4.3-1</a>。</small>
+</main>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const slider = byId('height');
+const choices = [...document.querySelectorAll('[data-side]')];
+const describe = n => n === 0 ? '与小孔同高' : (n > 0 ? '高于' : '低于') + '小孔 ' + Math.abs(n) + ' 格';
+function render(button) {
+  const h = Number(slider.value);
+  const show = Boolean(button);
+  const y = 155 - h*40, imageY = 155 + h*40;
+  byId('place').textContent = describe(h);
+  slider.setAttribute('aria-valuetext', describe(h));
+  byId('object').setAttribute('y', y);
+  byId('beam').setAttribute('y1', y);
+  byId('beam').setAttribute('y2', imageY);
+  byId('spot').setAttribute('cy', imageY);
+  for (const id of ['beam', 'spot']) byId(id).setAttribute('visibility', show ? 'visible' : 'hidden');
+  choices.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+  byId('desc').textContent = '纸板上的红星' + describe(h) + '。' +
+    (show ? '光穿过小孔，屏上的像点' + describe(-h) + '。' : '还没有画出光路。');
+  const correct = show && Number(button.dataset.side) === -Math.sign(h);
+  byId('result').textContent = show ?
+    (correct ? '预测正确。' : '再看一遍光路。') + '像点' + describe(-h) + '。' +
+    (h === 0 ? '红星和小孔同高，光沿水平方向前进。' :
+    '光从红星斜向' + (h > 0 ? '下' : '上') + '，穿孔后沿原来的直线到达像屏。') :
+    '选择像点的位置，查看光线怎样穿过小孔。';
+}
+slider.addEventListener('input', () => render());
+choices.forEach(button => button.addEventListener('click', () => render(button)));
+byId('reset').addEventListener('click', () => { slider.value = 2; render(); });
+render();
+</script>
+</html>

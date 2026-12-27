@@ -121,8 +121,8 @@ class ScienceReview(unittest.TestCase):
         for qid in new:
             del current[qid]
 
-        # Each later same-volume pair was added to exactly one existing clause.
-        for release in ('R761', 'R762', 'R763'):
+        # Both original and supplementary textbook pairs use one existing clause each.
+        for release in ('R761', 'R762', 'R763', 'R764'):
             later = {q: row['section'] for row in additions(release).values()
                      if row['subject'] == '科学' for q in row['questions']}
             self.assertCountEqual([(q, c['section']) for c in self.standards for q in c['questions']

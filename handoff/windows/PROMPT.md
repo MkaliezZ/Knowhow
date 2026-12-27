@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R763 交接说明](../R763/README.md)。运行 `python -B handoff/R763/build.py` 和 `python -B tests/check_r763_sessions.py target/release/jenny-knowledge.exe`。按[教材对照表](../R763/review.csv)查 5 组练习，按[172 处清单](../R763/remaining.json)核查原件。英语和数学保持不变。
+> 主分支先读 [R764 交接说明](../R764/README.md)。运行 `python -B handoff/R764/build.py` 和 `python -B tests/check_r764_sessions.py target/release/jenny-knowledge.exe`。按[教材对照表](../R764/review.csv)核对 5 组科学练习，在[课标配题索引](../R764/grades.csv)中区分登记年级和用书年级。保留[待核清单](../R764/remaining.csv)中的 170 处记录。
+
+> [R763 交接说明](../R763/README.md)。运行 `python -B handoff/R763/build.py` 和 `python -B tests/check_r763_sessions.py target/release/jenny-knowledge.exe`。按[教材对照表](../R763/review.csv)查 5 组练习，按[172 处清单](../R763/remaining.json)核查原件。英语和数学保持不变。
 
 > [R762 交接说明](../R762/README.md)。运行 `python -B handoff/R762/build.py` 和 `python -B tests/check_r762_sessions.py target/release/jenny-knowledge.exe`。按[教材对照表](../R762/review.csv)查 9 组练习和年级，按[177 处清单](../R762/remaining.json)继续核查。英语和数学保持不变。
 

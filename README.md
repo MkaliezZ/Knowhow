@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R763（开发版）
+## 当前进度 · R764（开发版）
 
 九科图谱收录 **27,434 个知识点**、**156,962 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、524 道诊断题。
+
+**R764 科学图解与实验判断**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip) · [使用说明](handoff/R764/README.md) · [教材对照表](handoff/R764/review.csv) · [科学课标配题索引](handoff/R764/grades.csv) · [待核清单](handoff/R764/remaining.csv)
+
+**5 组科学练习，10 道新题**。人教/鄂教版一下、四上各补一组同册题。另有浙教版七上的小孔成像、华东师大版九上的轮轴，以及澳大利亚四年级教师手册中的回收分类。[分册待核记录](handoff/R764/remaining.json)从 172 处降至 170 处，其中理科 92 处。英语和数学未改动。
+
+解压后打开 `index.html`，搜 V158。打开 `pinhole.html`，把红星从小孔上方移到与孔同高，预测像点怎样移动。`grades.html` 汇集 31 条科学课标记录的 34 组练习，可按登记年级或用书年级查找，离线查看 68 道题和讲解。
 
 **R763 从图表找依据**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R763/Knowhow-R763-handoff.zip) · [使用说明](handoff/R763/README.md) · [教材对照表](handoff/R763/review.csv) · [待核清单](handoff/R763/remaining.csv)
 
@@ -385,6 +391,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R764 交接说明](handoff/R764/README.md) · [科学图解与实验判断练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip)
 - [R763 交接说明](handoff/R763/README.md) · [从图表找依据练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R763/Knowhow-R763-handoff.zip)
 - [R762 交接说明](handoff/R762/README.md) · [科学与艺术读图选练包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R762/Knowhow-R762-handoff.zip)
 - [R761 交接说明](handoff/R761/README.md) · [同册原页选练包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip)

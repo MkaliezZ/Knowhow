@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>科学课标配题索引 · R764</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5ee;color:#183935;font:16px/1.62 system-ui,sans-serif}
+main{max-width:990px;margin:auto;padding:25px 16px}
+h1{font-size:clamp(1.55rem,4vw,2.1rem);margin-bottom:4px}
+h2{font-size:1.2rem}
+p,h2,h3{margin:6px 0}
+a,summary{color:#096062;text-underline-offset:3px}
+small,summary,output{font-weight:650}
+small{color:#346960}
+summary{cursor:pointer;padding:10px 0}
+article,form{background:#fff;padding:18px 20px;margin:14px 0;border-radius:12px;box-shadow:0 0 0 1px #cedcd4}
+form{background:#e1ede7;display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+label{display:grid;gap:4px;font-size:.94rem;flex:1;min-width:116px}
+label:first-child{flex:3;min-width:min(100%,245px)}
+button,input,select{font:inherit;color:inherit;min-width:0;background:white;border:1px solid #8ba8a1;border-radius:8px;padding:9px;min-height:44px}
+button{cursor:pointer;background:#145850;color:white}
+svg{max-width:100%;height:auto}
+section{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.answer{background:#eef6ed;padding:10px;border-radius:8px}
+ol{padding-left:1.6rem}
+@media(max-width:680px){section{display:block}article,form{padding:14px}label:first-child{flex-basis:100%}}
+@media print{nav,form,summary{display:none}article{box-shadow:none;padding:8px;break-inside:avoid}body{background:white}}
+</style>
+<main>
+<nav><a href="index.html">← 返回本轮选练</a>　<a href="grades.csv" download>下载对照表</a></nav>
+<h1>科学课标配题索引</h1>
+<p>31 条课标记录对应 34 组科学练习。展开题目可离线查看答案与讲解。登记年级取自课标补充记录，用书年级取自配题原件。</p>
+<p>V157 用九上教材，V158 用七上教材，两条都登记在八年级。V167 采用澳大利亚四年级教师用书。V161、V164、V166 各有两组。</p>
+<form id="filters">
+<label>查组号、知识点或版本<input type="search" id="query" placeholder="例如 V158 或轮轴"></label>
+<label>登记年级<select id="reg"><option value="">全部</option></select></label>
+<label>用书年级<select id="year"><option value="">全部</option></select></label>
+<button type="reset">清除条件</button>
+</form>
+<output id="count" role="status">31 条登记，34 组练习</output>
+<!--CARDS-->
+</main>
+<script>
+'use strict';
+const cards = Array.from(document.querySelectorAll('article'));
+const el = id => document.getElementById(id);
+for (const field of ['reg','year']) {
+  const values = [...new Set(cards.map(n => Number(n.dataset[field])))].sort((a,b)=>a-b);
+  for (const n of values) el(field).add(new Option(n+' 年级', n));
+}
+function filter() {
+  const found = new Set();
+  let total = 0;
+  for (const card of cards) {
+    const hide = ['reg','year'].some(k => el(k).value && el(k).value !== card.dataset[k]) ||
+      !card.textContent.toLowerCase().includes(el('query').value.trim().toLowerCase());
+    card.hidden = hide;
+    if (!hide) { total++; found.add(card.dataset.id.slice(0,4)); }
+  }
+  el('count').textContent = total ? found.size+' 条登记，'+total+' 组练习' : '没有符合条件的题组，请清除或调整条件。';
+}
+el('filters').addEventListener('submit', event => event.preventDefault());
+el('filters').addEventListener('input', filter);
+el('filters').addEventListener('change', filter);
+el('filters').addEventListener('reset', event => {
+  event.preventDefault();
+  for (const id of ['query','reg','year']) el(id).value = '';
+  for (const card of cards) card.querySelector('details').open = false;
+  filter();
+});
+filter();
+</script>
+</html>

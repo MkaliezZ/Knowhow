@@ -4,7 +4,7 @@
 
 [国家智慧教育平台教材](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=80cb1569-1416-41d9-99b7-4be3adc6a1b9&catalogType=tchMaterial&subCatalog=dzjc) · [同版完整书影](https://jks-ai.bdfz.net/pdf/80cb1569-1416-41d9-99b7-4be3adc6a1b9) · [七年级下册](science-zhejiang-grade7-lower-practice.md)
 
-在学习页选择科学、初中、七年级、本教材版本和科学七年级上册。已有 18 项可从教材原页进入纸面选练。
+在学习页选择科学、初中、七年级、本教材版本和科学七年级上册。本册现登记 20 个知识点，均已配同页题组，共 40 题。下表保留首批 18 项。
 
 | 教材小节 | 选练 | 教材印刷页／平台书影页 |
 | --- | --- | --- |
@@ -27,4 +27,9 @@
 | 第五章 第二节 像工程师那样实践 | 把使用记录与复测条件分开 | [194／201](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80cb1569-1416-41d9-99b7-4be3adc6a1b9.t/zh-CN/1754905924233/transcode/image/201.jpg)、[193／200](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80cb1569-1416-41d9-99b7-4be3adc6a1b9.t/zh-CN/1754905924233/transcode/image/200.jpg) |
 | 第五章 第二节 像工程师那样实践 | 把模型预测与验收记录分开 | [194／201](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80cb1569-1416-41d9-99b7-4be3adc6a1b9.t/zh-CN/1754905924233/transcode/image/201.jpg)、[193／200](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/80cb1569-1416-41d9-99b7-4be3adc6a1b9.t/zh-CN/1754905924233/transcode/image/200.jpg) |
 
-地震分布、人员暴露与指定路线的合读仍待配教材原页。
+## 后续两组原页选练
+
+- 第四章第四节《地球板块的缓慢运动》[第 177 页（PDF 第 184 页）](https://jks-ai.bdfz.net/pdf/80cb1569-1416-41d9-99b7-4be3adc6a1b9#page=184)讨论地震预警，上页有地震分布图。R708 两题另给演练人数和通道状态，分别判断影响范围内的人数与演练路线。
+- [R764 的 V158](../../handoff/R764/alternates.json) 选用第四章第三节[第 158 页（PDF 第 165 页）](https://jks-ai.bdfz.net/pdf/80cb1569-1416-41d9-99b7-4be3adc6a1b9#page=165)。图 4.3-1 中，来自头部和脚部的两条光路在小孔处交叉。练习另设纸人和红星，先确定上下两条光路，再看红星降到与孔等高时，屏上的像怎样移动。
+
+解压 [R764 练习包](../../handoff/R764/Knowhow-R764-handoff.zip)，打开 `pinhole.html` 对照光路。V158 的知识点主年级为五年级，对应[第三学段科学课标第 36 页](https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119132056.webp)。本册建议七年级复习。原七至九年级课标补充仍单独登记。
