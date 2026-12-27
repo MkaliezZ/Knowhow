@@ -10,10 +10,11 @@ from string import Template
 HERE = Path(__file__).resolve().parent
 CATALOG = HERE.parents[1] / 'content/standards'
 SCIENCE = 'moe-science-2025'
+IT = 'moe-senior-information-technology-2025'
 BOOKS = {
     'moe-junior-geography-2025': ('geography', '初中地理', '初中', 98),
     'moe-senior-geography-2025': ('geography', '高中地理', '高中', 171),
-    'moe-senior-information-technology-2025': ('information-technology-senior', '高中信息科技', '高中', 144),
+    IT: ('information-technology-senior', '高中信息科技', '高中', 144),
     SCIENCE: ('science', '义务教育科学', '', 516),
 }
 STAGES = {'第一学段': '1–2', '第二学段': '3–4', '第三学段': '5–6', '第四学段': '7–9'}
@@ -47,6 +48,22 @@ def restore_science(clauses, archived):
             clause['questions'].remove(q)
 
 
+def restore_it(clauses):
+    """R759 and R760 predate the second pair for V026 in the same book."""
+    pages = json.loads((HERE.parent / 'R765/alternates.json').read_bytes())
+    page, = [p for p in pages if p['id'] == 'V026']
+    topic = 'it.senior-trace-binary-tree-visits'
+    pair = [f'{topic}.r765-p90-{kind}' for kind in ('basic', 'transfer')]
+    section = '选修模块 1 算法初步 · 内容要求 1.4 · 印刷第33页'
+    clause, = [c for c in clauses if c['section'] == section]
+    if ((page['standard'], page['topic'], page['section'], page['printed']) != (IT, topic, section, 90)
+            or page['questions'] != pair or topic not in clause['topics']
+            or any(clause['questions'].count(q) != 1 for q in pair)):
+        raise ValueError('Invalid R765 registration for V026')
+    for q in pair:
+        clause['questions'].remove(q)
+
+
 def records(*, archived=False):
     proof = json.loads((HERE / 'standard-summary.json').read_bytes())
     images = {p['printed']: p['url'] for p in proof['pages']}
@@ -58,6 +75,8 @@ def records(*, archived=False):
             raise ValueError(f'{code}: expected {expected} clauses')
         if archived and code == SCIENCE:
             restore_science(clauses, archived)
+        elif archived and code == IT:
+            restore_it(clauses)
         for clause in sorted(clauses, key=lambda c: c['printed_pages'][0]):
             pages, first = clause['printed_pages'], clause['reference']
             heading = clause['section']

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>空位在哪一边？ · Knowhow 信息科技</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5ef;color:#183e40;font:17px/1.6 system-ui,sans-serif}
+main{max-width:780px;margin:auto;padding:22px 20px}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{font-size:.9rem;font-weight:600}
+a{color:#155d64;text-underline-offset:4px}
+h1{font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.25;margin:20px 0 10px}
+p{margin:8px 0 12px}
+section{border:1px solid #c1d3ce;padding:18px;border-radius:16px;background:white}
+svg{display:block;width:100%;background:#0e313b;border-radius:12px;font:650 24px system-ui}
+svg text{text-anchor:middle;fill:#0e313b}
+svg [data-current=false] rect+text{fill:#d4e9e4}
+button{font:inherit;font-weight:600;border:1px solid #92afa8;background:white;color:#154e52;border-radius:10px;min-height:46px;padding:6px;cursor:pointer;flex:1}
+button:hover{background:#f2f8f6}
+button:disabled{opacity:.48;cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid #bd5507;outline-offset:3px}
+button[aria-pressed=true],#next{background:#125952;color:white}
+#input{display:grid;grid-template-columns:repeat(11,1fr);text-align:center;gap:3px;margin:10px 0}
+#input span{font:600 1.14em/1.7 monospace;border-radius:5px;background:#eef2f0}
+#input .done{background:#b8e5d5}
+#input .now{background:#ffe091;outline:2px solid #a95b13}
+#info{background:#eff7f2;border-radius:8px;margin:10px 0;padding:9px 12px}
+#record{font:700 1.15em/1.5 monospace;white-space:pre}
+#note{margin:4px 0 0;min-height:1.65em}
+small{display:block;color:#4c6262;margin-top:12px}
+@media(max-width:560px){body{font-size:16px}main{padding:14px 10px}section{padding:10px}.row{gap:5px}button{padding:4px 2px}#input{gap:2px}#note{min-height:3.2em}}
+@media print{header a,button{display:none}body{background:white}section{break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+<main>
+<header><a href="index.html#V026">← 返回教师页</a><span>信息科技　/　V026</span></header>
+<h1>空位在哪一边？</h1>
+<p>按先序读下面的记录。字母建立节点，随后读左子树、右子树。每个 # 只占一个空位。试着判断 D 和 C 分别是哪一侧的孩子。</p>
+<section>
+<div class="row" role="group" aria-label="演示方式">
+<button id="pre" aria-pressed="true">先序还原</button>
+<button id="in" aria-pressed="false">中序遍历</button>
+<button id="post" aria-pressed="false">后序遍历</button>
+</div>
+<div id="input" aria-label="先序记录">M A # D # # B C # # #</div>
+<svg viewBox="0 0 480 288" role="img" aria-labelledby="title desc">
+<title id="title">按先序还原二叉树</title><desc id="desc"></desc>
+<g id="diagram"></g>
+</svg>
+<div id="info" role="status">
+<div class="row"><b id="step"></b><span id="rule"></span></div>
+<div>已记节点　<output id="record"></output></div>
+<p id="note"></p>
+</div>
+<div class="row">
+<button id="prev">上一步</button><button id="next">下一步</button>
+<button id="play">播放</button><button id="reset">重置</button>
+</div>
+<noscript>请启用 JavaScript 查看逐步演示。</noscript>
+</section>
+<small>金色标出当前一步，虚线框表示空位。切换到中序或后序时会直接展示完整树，只记录字母。每棵子树都按所选次序访问。</small>
+<small>据沪科教版高中信息技术选择性必修 1《数据与数据结构》<a href="https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a9b4af5a-f005-479b-a5b2-ab2524954488.t/zh-CN/1772437676076/transcode/image/97.jpg">第 90 页单元练习</a>另设树形与标记。使用 V026 迁移题的记录，教材原图需联网查看。</small>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const tokens = el('input').textContent.trim().split(/\s+/);
+const orders = {pre:[], in:[], post:[]};
+const rules = {pre:'根 → 左 → 右', in:'左 → 根 → 右', post:'左 → 右 → 根'};
+function read(parent, side, x, y, gap) {
+  const value = tokens[orders.pre.length];
+  const node = {value, parent, side, x, y};
+  orders.pre.push(node);
+  if (value === '#') return;
+  read(node, '左', x-gap, y+74, gap/2);
+  orders.in.push(node);
+  read(node, '右', x+gap, y+74, gap/2);
+  orders.post.push(node);
+}
+read(null, '', 240, 32, 120);
+let mode = 'pre', step = 0, timer = null;
+function place(n) {
+  if (!n.parent) return n.value + ' 是根节点';
+  const side = n.parent.value + ' 的' + n.side;
+  return n.value === '#' ? side + '侧为空' : side + '孩子是 ' + n.value;
+}
+function draw() {
+  const order = orders[mode], current = order[step-1];
+  const visited = order.slice(0,step);
+  const visible = mode === 'pre' ? visited : orders.pre;
+  const letters = visited.filter(n=>n.value !== '#').map(n=>n.value).join(' ');
+  el('input').innerHTML = tokens.map((v,i)=>{
+    const cls = mode !== 'pre' || i>=step ? '' : i===step-1 ? 'now' : 'done';
+    return `<span class="${cls}">${v}</span>`;
+  }).join('');
+  let lines = '', shapes = '';
+  for (const n of visible) {
+    const {x,y,parent,value} = n;
+    const fill = n===current ? '#ffe091' : value === '#' ? '#0e313b' : visited.includes(n) ? '#99d7cd' : '#ecf5f3';
+    if (parent) lines += `<line x1="${parent.x}" y1="${parent.y}" x2="${x}" y2="${y}" stroke="${n===current?'#ffe091':'#83a9af'}" stroke-width="3"/>`;
+    const shape = value === '#' ? '<rect x="-18" y="-18" width="36" height="36" rx="5" stroke="#9cbfc1" stroke-width="2" stroke-dasharray="5 3"/>' : '<circle r="22"/>';
+    shapes += `<g transform="translate(${x} ${y})" fill="${fill}" data-current="${n===current}">${shape}<text y="8">${value}</text></g>`;
+  }
+  el('diagram').innerHTML = lines + shapes || '<text x="240" y="151" style="fill:white">从根节点开始</text>';
+  el('title').textContent = el(mode).textContent;
+  el('desc').textContent = visible.map(place).join('，') || '尚未读入节点';
+  el('step').textContent = '第 ' + step + ' / ' + order.length + ' 步';
+  el('rule').textContent = rules[mode];
+  el('record').textContent = letters || '—';
+  let note = {pre:'从左向右读记录，每次只读一个符号。', in:'先看 M 的左子树。A 左边为空，应该先记谁？', post:'左右子树都访问完才记根。D 和 A 谁先写？'}[mode];
+  if (current) note = mode==='pre' ? '读到 ' + current.value + '，' + place(current) + '。' : '写下 ' + current.value + '。' + place(current) + '。';
+  if (step === order.length) note += mode==='pre' ? '树已还原。' : '遍历完成。';
+  el('note').textContent = note;
+  el('prev').disabled = step===0;
+  el('next').disabled = step===order.length;
+  el('play').textContent = timer !== null ? '暂停' : step===order.length ? '重放' : '播放';
+  for (const id of Object.keys(orders)) el(id).setAttribute('aria-pressed',String(id===mode));
+}
+function stop() {
+  clearInterval(timer);
+  timer = null;
+}
+function seek(index) {
+  stop();
+  step = index;
+  draw();
+}
+for (const id of Object.keys(orders)) el(id).onclick = () => { mode=id; seek(0); };
+el('next').onclick = () => seek(step+1);
+el('prev').onclick = () => seek(step-1);
+el('reset').onclick = () => seek(0);
+el('play').onclick = () => {
+  if (timer !== null) return seek(step);
+  if (step===orders[mode].length) step=0;
+  timer=setInterval(()=>{
+    step++;
+    if (step===orders[mode].length) stop();
+    draw();
+  },1250);
+  draw();
+};
+draw();
+</script>
+</html>

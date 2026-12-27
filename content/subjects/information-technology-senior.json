@@ -4998,6 +4998,21 @@
             "it.senior-trace-binary-tree-visits.r754-p88-basic",
             "it.senior-trace-binary-tree-visits.r754-p88-transfer"
           ]
+        },
+        {
+          "name": "沪科教版普通高中信息技术",
+          "volume": "选择性必修1 数据与数据结构",
+          "grade": 11,
+          "unit": "第四单元 二叉树",
+          "chapter": "第四单元 单元小结 · 印刷第90页 · 从空位标记还原二叉树的访问顺序",
+          "location": "印刷第90页（国家平台第97图）。单元练习第1题用后序遍历读取二进制编码，第3题在先序记录中标记空子树，再求中序和后序。两道选练另设树形、节点值和空位符号。第90页属于选择性必修1《数据与数据结构》，选修1《算法初步》仍缺正文。",
+          "reference": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/a9b4af5a-f005-479b-a5b2-ab2524954488.t/zh-CN/1772437676076/transcode/image/97.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=a9b4af5a-f005-479b-a5b2-ab2524954488&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "band": "高中",
+          "diagnostic_questions": [
+            "it.senior-trace-binary-tree-visits.r765-p90-basic",
+            "it.senior-trace-binary-tree-visits.r765-p90-transfer"
+          ]
         }
       ]
     },
@@ -17789,6 +17804,38 @@
       "correct": 1,
       "hint": "想一想显示结果时，程序要从哪里读取三个人的日期。",
       "feedback": "题设只用当前表保存排班。找到完整方案后，各层应保留记录并返回。只有后续失败时才需要撤销当前选择，给别的方案让出位置。"
+    },
+    {
+      "id": "it.senior-trace-binary-tree-visits.r765-p90-basic",
+      "topic": "it.senior-trace-binary-tree-visits",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一棵二叉树的根标着1，左孩子标着0，右孩子标着1。左孩子只有一个右孩子，标着1。右边的1没有孩子。按“左子树、右子树、根”的顺序递归访问，每到一个节点就写下它的数字。得到哪串四位编码？",
+      "options": [
+        "1011",
+        "0111",
+        "1101"
+      ],
+      "correct": 0,
+      "hint": "根左边的0有一个孩子。后序遍历时，先记这个孩子还是先记0？",
+      "feedback": "先写左子树中最下方的1，再写它的父节点0。接着写右子树的1，最后写根的1，合起来是1011。"
+    },
+    {
+      "id": "it.senior-trace-binary-tree-visits.r765-p90-transfer",
+      "topic": "it.senior-trace-binary-tree-visits",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "用先序记录一棵二叉树。读到字母就建立节点，再依次读它的左、右子树，读到“#”就记一个空位。记录是 M A # D # # B C # # #。还原后去掉空位标记，改用中序遍历，结果是什么？",
+      "options": [
+        "D A M C B",
+        "A D M C B",
+        "A D M B C"
+      ],
+      "correct": 1,
+      "hint": "A后面的第一个空位属于哪一侧？B后面紧接着的C又在哪一侧？",
+      "feedback": "M的左子树以A为根，A左边空，D在右边。右子树以B为根，C在左边。按左子树、根、右子树读，先得A D，再读M，最后是C B。"
     }
   ]
 }

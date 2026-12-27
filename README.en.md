@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R764 (development)
+## Current status · R765 (development)
 
 The core graph contains **27,434 topics**, **156,962 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 524 diagnostic questions.
+
+**R765 science source index and binary trees** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip) · [Guide](handoff/R765/README.md) · [Source index](handoff/R765/sources.csv) · [Page references](handoff/R765/review.csv)
+
+**90 of 92 open science and technology records have a paired reading from another source.** Open `sources.html` to filter by subject or record ID and find page references and question IDs for 87 distinct pairs. The [170 open records](handoff/R764/remaining.csv) retain their original sources. English and math are unchanged.
+
+Two new computing questions draw on page 90 of the Shanghai Science and Technology Education Press volume on data structures. Open `tree.html` to rebuild a binary tree from a preorder sequence with empty positions, then compare inorder and postorder visits. The archive also includes [species survey data checks](handoff/R765/geography.json) and [edition notes for a tidal diagram](handoff/R765/tide.json).
 
 **R764 science diagrams and experiments** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip) · [Guide](handoff/R764/README.md) · [Page references](handoff/R764/review.csv) · [Science curriculum index](handoff/R764/grades.csv) · [Open items](handoff/R764/remaining.csv)
 
@@ -391,6 +397,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R765 handoff](handoff/R765/README.md) · [Science source index and binary trees](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip)
 - [R764 handoff](handoff/R764/README.md) · [Science diagrams and experiments workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip)
 - [R763 handoff](handoff/R763/README.md) · [Pictures and tables workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R763/Knowhow-R763-handoff.zip)
 - [R762 handoff](handoff/R762/README.md) · [Science and arts workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R762/Knowhow-R762-handoff.zip)

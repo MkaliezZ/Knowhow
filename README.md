@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R764（开发版）
+## 当前进度 · R765（开发版）
 
 九科图谱收录 **27,434 个知识点**、**156,962 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、524 道诊断题。
+
+**R765 理科原件索引与二叉树选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip) · [使用说明](handoff/R765/README.md) · [原件与另册对照](handoff/R765/sources.csv) · [教材对照表](handoff/R765/review.csv)
+
+**92 处理科待核记录，90 处有另册参考**。打开 `sources.html` 按学科或登记号查原始出处、另册页码和题号。另册参考对应 87 组不同的练习，原登记继续保留。全科仍有 [170 处待核](handoff/R764/remaining.csv)。英语和数学未改动。
+
+信息科技新增 2 道题。打开 `tree.html`，逐步还原带空位标记的二叉树，再切换中序和后序。原页来自沪科教版《选择性必修 1 数据与数据结构》第 90 页。另附[物种调查数据核查](handoff/R765/geography.json)和[潮位图版本记录](handoff/R765/tide.json)。
 
 **R764 科学图解与实验判断**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip) · [使用说明](handoff/R764/README.md) · [教材对照表](handoff/R764/review.csv) · [科学课标配题索引](handoff/R764/grades.csv) · [待核清单](handoff/R764/remaining.csv)
 
@@ -391,6 +397,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R765 交接说明](handoff/R765/README.md) · [理科原件索引与二叉树选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip)
 - [R764 交接说明](handoff/R764/README.md) · [科学图解与实验判断练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R764/Knowhow-R764-handoff.zip)
 - [R763 交接说明](handoff/R763/README.md) · [从图表找依据练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R763/Knowhow-R763-handoff.zip)
 - [R762 交接说明](handoff/R762/README.md) · [科学与艺术读图选练包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R762/Knowhow-R762-handoff.zip)

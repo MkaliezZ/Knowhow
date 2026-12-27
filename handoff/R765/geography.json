@@ -1,0 +1,85 @@
+{
+  "id": "V055",
+  "topic": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+  "grade": 12,
+  "volume": "Insufficient and biased representation of species geographic responses to climate change",
+  "doi": "10.1111/gcb.17408",
+  "reference": "https://pubs.usgs.gov/publication/70256048#abstract",
+  "questions": [
+    "geography.climate-warming-ecosystem-phenology-range-and-controls.r230-paper-basic",
+    "geography.climate-warming-ecosystem-phenology-range-and-controls.r230-paper-transfer"
+  ],
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "prior": "handoff/R760/article.json",
+  "article": {
+    "index": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gcb.17408",
+    "scope": "仅核 Wiley 可检索文字，未见同版页脚。以 USGS 作者摘要为原题依据。数据文件没有刊本页码。",
+    "method": "§2.5 分别限于研究该维度的资料。纬度边缘由人工判定，不设缓冲。海拔两端分别检查研究区与物种分布范围相应边缘的距离是否不超过 100 米。",
+    "result": "§3.4 提及图 S5。纬度、海拔各自两端均有覆盖的物种占 7.8%，取整与摘要 8% 一致。这个数反映研究覆盖情况，不能用于推断迁移比例。",
+    "percent": 7.8,
+    "abstract_percent": 8,
+    "limit": "摘要汇总的 12,009 个物种、33,016 条记录以及 §3.3 环境代表性分析的 1,319 个物种，均不能直接认作 §3.4 四端覆盖率的分母。"
+  },
+  "results": {
+    "title": "Species Results",
+    "doi": "10.6084/m9.figshare.23722038.v1",
+    "url": "https://figshare.com/articles/dataset/Species_Results/23722038",
+    "metadata": "https://api.figshare.com/v2/articles/23722038",
+    "metadata_sha256": "9a4997a4ebe62e4311701947e59117780bf3a0c4b943a5fdcb880499397c1ad3",
+    "file": "results_table.csv",
+    "download": "https://ndownloader.figshare.com/files/41648157",
+    "bytes": 166708,
+    "sha256": "ab2e958bb4cd8e3f717024a7bc4a7da6d4b67d8fb96fdd49aa1d5315dd1d8862"
+  },
+  "geography": {
+    "title": "Species Studied Geography",
+    "doi": "10.6084/m9.figshare.26122111.v1",
+    "url": "https://figshare.com/articles/dataset/Species_Studied_Geography/26122111",
+    "metadata": "https://api.figshare.com/v2/articles/26122111",
+    "metadata_sha256": "769526a15b202b83823d84fd5a0004b50fde88166294a536dfad399fa64cc0db",
+    "file": "SpeciesGeography.dbf",
+    "download": "https://ndownloader.figshare.com/files/47292739",
+    "bytes": 1629649,
+    "sha256": "6e3bfbb82b94081fdb0eb774e7fe8067084b9b6c73e66047183fcc8e098cf3d3"
+  },
+  "columns": {
+    "species": "物种名。仅按原字符串配对，不推断异名。",
+    "leading_cov_lat": "纬度前缘覆盖标记。Y 表示覆盖，N 表示未覆盖。",
+    "trailing_cov_lat": "纬度后缘覆盖标记。取值同前。",
+    "difference_min_elev": "研究区与分布范围最低海拔的差距，单位为米。",
+    "difference_max_elev": "研究区与分布范围最高海拔的差距，单位为米。",
+    "dim": "地理属性表中的单列标签。仅统计原值，未据此认定每个物种所有研究的维度。"
+  },
+  "check": {
+    "steps": [
+      "读取作者结果表，每个物种名一行。将 NA 视为缺值，不当作 N 或零。",
+      "纬度两列均为 Y 或 N 才算有值，两列均为 Y 记为两端覆盖。海拔两列均有数字才算有值，各自在 0 到 100 米之间且含端点记为两端覆盖。",
+      "取两个维度均满足的行数，分别除以总行数和四列齐全的行数。两次试算仅检验这两种分母，不还原论文抽样。"
+    ],
+    "rows": 1319,
+    "latitude_present": 1015,
+    "elevation_present": 1180,
+    "four_present": 884,
+    "latitude_both": 359,
+    "elevation_both": 617,
+    "four_covered": 188,
+    "percent_all_rows": 14.25,
+    "percent_complete_rows": 21.27
+  },
+  "join": {
+    "steps": "只读同一作者另一份公开数据的 DBF 属性表。按物种名与结果表精确匹配，每个表内名称均不重复。统计 dim 列，空串单列。",
+    "rows": 1919,
+    "matched": 1303,
+    "only_results": 16,
+    "only_geography": 616,
+    "dim": {
+      "latitude": 939,
+      "elevation": 737,
+      "longitude": 124,
+      "": 119
+    }
+  },
+  "conclusion": "两次试算均未复现 7.8%。地理属性表每个物种只有一行，无法还原逐项研究的维度筛选及四端合并的分析样本。保留论文报告值，不以试算替代或否定原结论。原迁移题新增低海拔样线是课堂假设。"
+}
