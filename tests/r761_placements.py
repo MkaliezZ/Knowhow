@@ -3,6 +3,7 @@ from functools import cache
 import json
 from pathlib import Path
 import re
+from runpy import run_path
 
 
 HANDOFF = Path(__file__).resolve().parents[1] / 'handoff'
@@ -30,6 +31,7 @@ PLACEMENTS = {
     'R775': {'V012': (2, 7), 'V013': (2, None), 'V014': (4, None), 'V015': (4, 6), 'V036': (5, 39)},
     'R776': {'V038': (8, 1), 'V058': (5, 3), 'V059': (4, None), 'V060': (5, None),
              'V061': (7, None), 'V142': (6, None)},
+    'R779': {'V079': (6, 39)},
     'R778': {'V078': (6, 'A1042'), 'V048': (6, None)},
 }
 GRADES = {
@@ -45,6 +47,7 @@ GRADES = {
     'R774': {code: 12 for code in PLACEMENTS['R774']},
     'R775': {code: 12 for code in PLACEMENTS['R775']},
     'R776': {code: 10 if code == 'V142' else 12 for code in PLACEMENTS['R776']},
+    'R779': {'V079': 10},
     'R778': {code: 12 for code in PLACEMENTS['R778']},
 }
 R764_BOOKS = {
@@ -102,7 +105,7 @@ def additions(release='R761'):
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
              'R766': 'R764', 'R767': 'R766', 'R768': 'R767', 'R769': 'R768',
              'R771': 'R769', 'R773': 'R771', 'R774': 'R773', 'R775': 'R774',
-             'R776': 'R775', 'R778': 'R777'}[release]
+             'R776': 'R775', 'R778': 'R777', 'R779': 'R778'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     if release == 'R776':
         # All six new selections use other volumes. Keep the ordered R775 gap set.
@@ -159,7 +162,7 @@ def additions(release='R761'):
             if gap['kind'] != kind or book == books[code]:
                 raise ValueError(f'{code}: supplementary book must preserve the {kind} gap')
             book = books[code]
-        token = code.lower() if release in ('R771', 'R773', 'R774', 'R775', 'R776', 'R778') else f'p{printed}'
+        token = code.lower() if release in ('R771', 'R773', 'R774', 'R775', 'R776', 'R778', 'R779') else f'p{printed}'
         pair = [f"{gap['topic']}.{release.lower()}-{token}-{mode}" for mode in ('basic', 'transfer')]
         if (code in out or row['index'] != index or row['printed'] != printed
                 or (row['name'], row['volume']) != book
@@ -210,12 +213,26 @@ def _scans():
     return result
 
 
+@cache
+def _restore_scans():
+    return run_path(str(HANDOFF / 'R777/build.py'))['archived_entry']
+
+
+def before_r779(topic):
+    books = _without('R779', 'V079', topic, topic['editions']) if (
+        topic['id'] == additions('R779')['V079']['topic']) else topic['editions'].copy()
+    for index, (row, _) in _scans().get(topic['id'], {}).items():
+        books[index] = _restore_scans()(books[index], row)
+    return books
+
+
 def before_r778(topic):
     """Remove the appended pair for every view of its topic, including V096."""
+    books = before_r779(topic)
     for code, row in additions('R778').items():
         if topic['id'] == row['topic']:
-            return _without('R778', code, topic, topic['editions'])
-    return topic['editions'].copy()
+            return _without('R778', code, topic, books)
+    return books
 
 
 def before_r777(topic):

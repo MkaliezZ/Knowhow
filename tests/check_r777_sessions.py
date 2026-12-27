@@ -59,7 +59,8 @@ def check_tide(scan):
 
 
 def records():
-    scans = read(HERE / 'scans.json')
+    from runpy import run_path
+    scans = run_path(str(HERE.parent / 'R779/build.py'))['scans']()
     images = {(s['book'], s['image']): s for s in scans}
     if len(images) != len(scans) or {sample[0] for sample in SAMPLES} != BOOKS.keys():
         raise ValueError('Duplicate scan or missing elective')
@@ -77,20 +78,21 @@ def records():
         code = f'G{number}-{image:02}-{slot}'
         name, volume = BOOKS[number]
         reference = f'https://www.dljs.net/uploads/allimg/rjxx{number}/{image}.jpg'
-        if (scan['printed'] is not None or scan['reference'] != reference
+        tag = f"印刷第{scan['printed']}页（入口书影页脚） · " if scan['printed'] else ''
+        if (scan['reference'] != reference
                 or entry.get('reader') != scan['reader'] or f' · 书影{image} · ' not in entry['chapter']
-                or not entry['location'].startswith(f'电子书影第{image}页（按文件编号定位）')):
+                or not entry['location'].startswith(tag + f'电子书影第{image}页（按文件编号定位）')):
             raise ValueError(f'{code}: image file number must not be used as a printed folio')
         junior = (number, image) == (1, 69)
         standard = 'moe-junior-geography-2025' if junior else 'moe-senior-geography-2025'
         books[code] = dict(topic=key, subject='地理', edition=name, volume=volume)
         rows.append(dict(id=code, topic=key, title=topic['title'], subject='地理', name=name, volume=volume,
-                         grade=12, end_grade=12, topic_grade=7 if junior else 12, printed=None,
+                         grade=12, end_grade=12, topic_grade=7 if junior else 12, printed=scan['printed'],
                          reference=reference, location=entry['location'], index=placement['index'],
                          chapter=entry['chapter'], unit=entry['unit'], standard=standard, section=section,
                          questions=[key + '.' + basic, key + '.' + transfer]))
         answers[code] = correct
-    cases, bank = page_records(rows, books, dict.fromkeys(books), {'地理': 'geography'}, set(books), 9)
+    cases, bank = page_records(rows, books, {r['id']: r['printed'] for r in rows}, {'地理': 'geography'}, set(books), 9)
     for row, grade, wrong in cases:
         pair = [bank[qid] for qid in row['questions']]
         if (grade != 12 or wrong != (7 if row['topic_grade'] == 7 else 11)

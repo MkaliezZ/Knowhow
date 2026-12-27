@@ -5,6 +5,7 @@ import csv
 from html import escape
 import io
 import json
+from functools import cache
 from pathlib import Path
 from string import Template
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
@@ -34,8 +35,35 @@ def link(url, text):
     return f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">{escape(text)}</a>'
 
 
-def records():
-    scans = read(HERE / 'scans.json')
+@cache
+def revised_scans():
+    path = HERE.parent / 'R779/scans.json'
+    return {s['reference']: s for s in read(path)} if path.exists() else {}
+
+
+def archived_entry(entry, scan):
+    """Reverse only the reader and verified footer added after R777."""
+    old = dict(entry)
+    link = scan['reference']
+    if old['reference'] != link:
+        raise ValueError(f'Wrong scan {link}')
+    current = revised_scans().get(link, scan)
+    if old.get('reader') != current['reader']:
+        raise ValueError(f'Wrong reader for {link}')
+    if not scan['reader']:
+        old.pop('reader', None)
+    if current['printed'] is not None:
+        tag = f"印刷第{current['printed']}页（入口书影页脚） · "
+        if not old['location'].startswith(tag):
+            raise ValueError(f'Wrong folio for {link}')
+        old['location'] = old['location'][len(tag):]
+    return old
+
+
+def records(scans=None):
+    archived = scans is None
+    if archived:
+        scans = read(HERE / 'scans.json')
     topics = {}
     for stem in ('geography', 'science'):
         data = read(CONTENT / f'subjects/{stem}.json')
@@ -52,6 +80,8 @@ def records():
         for p in scan['placements']:
             t = topics[p['topic']]
             e = t['editions'][p['index']]
+            if archived:
+                e = archived_entry(e, scan)
             if (e['reference'], e.get('reader')) != (scan['reference'], scan['reader']):
                 raise ValueError(f"Reader mismatch for {t['id']}")
             pair = e.get('diagnostic_questions', [])
@@ -65,7 +95,7 @@ def records():
                 groups.append(dict(code=code, scan=scan, entry=e, topic=t, qs=qs))
             rows.append([scan['book'], scan['image'], t['subject'], t['title'], e['volume'], e['unit'],
                          e['location'], code, scan['reference'], scan['reader'], scan['verified_in'],
-                         '纸本页另核', t['id']])
+                         scan['printed'] or '纸本页另核', t['id']])
     if (len(scans), len(rows), len(groups), len({q['id'] for g in groups for q in g['qs']})) != (202, 328, 196, 389):
         raise ValueError('The seven-volume index changed')
     return rows, groups, clauses
@@ -111,7 +141,7 @@ def exercise(code, q, teacher, clauses):
             + figure(q.get('figure')) + choices + solution + '</fieldset>')
 
 
-def workbook(groups, clauses, teacher):
+def workbook(groups, clauses, teacher, *, release='R777', air=False):
     cards = []
     options = {}
     for g in groups:
@@ -124,14 +154,18 @@ def workbook(groups, clauses, teacher):
             source = link(s['reference'], '原书影')
             if s['reader']:
                 source += '　' + link(s['reader'], '本图阅读页')
+        folio = f"　印刷第{s['printed']}页" if s['printed'] else ''
         cards.append(f'<article id="{code}" data-book="{n}" data-image="{number}" hidden>'
-                     f'<div class="meta">{code}　{escape(volume)}　书影 {number}　{source}</div>'
+                     f'<div class="meta">{code}　{escape(volume)}　书影 {number}{folio}　{source}</div>'
                      f'<h2>{escape(t["title"])}</h2><p class="unit">{escape(e["unit"])}</p>'
                      + ''.join(exercise(code, q, teacher, clauses) for q in g['qs']) + '</article>')
-    fields = dict(cards='\n'.join(cards), role='教师' if teacher else '学生',
+    extra = '<a href="sources.html">查原件</a>' if teacher else ''
+    if air:
+        extra = '<div><a href="air.html">风向与受益范围</a>　' + extra + '</div>'
+    fields = dict(release=release, cards='\n'.join(cards), role='教师' if teacher else '学生',
                   books=''.join(f'<option value="{n}">{name}</option>' for n, name in options.items()),
                   check='<button id="check">核对本组</button>' if teacher else '',
-                  extras='<a href="sources.html">查原件</a>' if teacher else '')
+                  extras=extra)
     return Template((HERE / 'workbook.html.in').read_text(encoding='utf-8')).substitute(fields).encode()
 
 
@@ -154,12 +188,16 @@ def tables(rows, groups, clauses):
             'teacher/answers.csv': sheet(answers)}
 
 
-def sources(rows):
+def sources(rows, *, release='R777', other_links=None, guide=None):
+    if guide is None:
+        guide = '七册有 202 张入口书影。多图说明以链接指向的书影为准，其余图号没有逐一核验。相同书影可能用于多个知识点，或分别作为教材说明和练习依据。书影号取自文件名，纸本页码须另查。选练离线可用，访问原件需联网。'
     body = []
     for n, image, subject, title, volume, unit, where, code, scan, reader, proof, _, _ in rows:
         paths = link(scan, '原书影')
         if reader:
             paths += '　' + link(reader, '本图阅读页')
+        if other_links:
+            paths += other_links(n, image, where)
         if code:
             paths += f'　<a href="index.html#{code}">选练 {code}</a>'
         body.append(f'<li><strong>选修{n}　书影 {image}　{escape(subject)}</strong><h2>{escape(title)}</h2>'
@@ -169,7 +207,7 @@ def sources(rows):
     for c in read(HERE / 'classics.json'):
         also.append('<li>' + c['id'] + '　' + link(c['url'], c['locator']) + '</li>')
     return Template((HERE / 'sources.html.in').read_text(encoding='utf-8')).substitute(
-        items='\n'.join(body), also='\n'.join(also)).encode()
+        release=release, guide=guide, items='\n'.join(body), also='\n'.join(also)).encode()
 
 
 def documents():

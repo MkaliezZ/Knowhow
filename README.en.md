@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R778 (development)
+## Current status · R779 (development)
 
-The core graph contains **27,434 topics**, **157,006 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 550 diagnostic questions.
+The core graph contains **27,434 topics**, **157,006 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 552 diagnostic questions.
+
+**R779 Geography pages and wind direction** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip) · [Guide](handoff/R779/README.md) · [Scans and printed pages](handoff/R779/images.csv) · [Practice sets](handoff/R779/review.csv) · [Open records](handoff/R779/remaining.csv)
+
+**All 202 entry scans across seven senior geography electives now have matching reader pages.** This update recovers 92 reader links. Visible page numbers on 59 entry scans support 88 catalog entries, including 56 practice sets. The index tracks another 56 supporting scans individually.
+
+Switch between easterly and westerly winds to identify the community downwind of a stockpile. Two new grade 10 politics questions use a reading on public goods on page 39 to explore who benefits from reducing dust. **144 records** remain open across subjects, including **88 in STEM**. English and mathematics are unchanged.
 
 **R778 Water quality and cash flow** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip) · [Guide](handoff/R778/README.md) · [Sources and curriculum](handoff/R778/review.csv) · [Water quality data](handoff/R778/water.json) · [Open records](handoff/R778/remaining.csv)
 
@@ -475,6 +481,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R779 handoff](handoff/R779/README.md) · [Geography pages and wind direction](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip)
 - [R778 handoff](handoff/R778/README.md) · [Water quality and cash flow](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip)
 - [R777 handoff](handoff/R777/README.md) · [Geography practice by textbook image](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip)
 - [R776 handoff](handoff/R776/README.md) · [Field measurements and source checks](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip)

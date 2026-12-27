@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import re
 import unittest
+from r761_placements import before_r779
 from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -79,7 +80,7 @@ class GeographyScans(unittest.TestCase):
         editions, questions = {}, {}
         for subject in ("geography", "science"):
             data = load(f"content/subjects/{subject}.json")
-            editions.update({(t["id"], i): e for t in data["topics"] for i, e in enumerate(t["editions"])
+            editions.update({(t["id"], i): e for t in data["topics"] for i, e in enumerate(before_r779(t))
                              if "dljs.net" in (e.get("reference") or "")})
             questions.update({q["id"]: q for q in data["questions"]})
         self.assertEqual(len(editions), 328)

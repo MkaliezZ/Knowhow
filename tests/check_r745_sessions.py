@@ -47,7 +47,7 @@ R767 = {'V098': ('思想政治', 11, 11, 11), 'V217': ('艺术', 93, 10, 12),
 R767_ALTERNATES = {'V206': ('科学', 16, 6, 6)}
 R768 = {'V007': ('体育与健康', 34, 2)}
 R768_ALTERNATES = {'V157': ('科学', 115, 8), 'V158': ('科学', 90, 8), 'V167': ('科学', 105, 4)}
-CURRENT_GAPS = 145
+CURRENT_GAPS = 144
 
 
 def partition():
@@ -83,7 +83,7 @@ def partition_books(release, old):
     batch = ROOT / 'handoff' / release
     pages = read(batch / 'pages.json')
     alt_file = batch / 'alternates.json'
-    if release in ('R761', 'R762', 'R763', 'R771', 'R778'):
+    if release in ('R761', 'R762', 'R763', 'R771', 'R778', 'R779'):
         if alt_file.exists():
             raise ValueError(f'{release} has no alternate volumes')
         alternates = []
@@ -204,6 +204,10 @@ def partition_books(release, old):
                 or resolved != {'V078'} or web['id'] != 'V048'
                 or {r['id']: r for r in pages + [web]} != archived_additions('R778')):
             raise ValueError('R778 must close only the IFRS volume and keep the water bulletin open')
+    if release == 'R779' and (
+            len(old) != 145 or len(remaining) != 144 or resolved != {'V079'}
+            or prior['V079']['kind'] != 'separate' or pages != [archived_additions('R779')['V079']]):
+        raise ValueError('Only the IMF article gained a page pair in R779')
     for row in pages + alternates:
         code = row['id']
         before = prior[code]
@@ -278,12 +282,13 @@ def check_coverage(executable, extra_books=()):
     _, tutorials, cloud, r775 = partition_books('R775', r774)
     # R776 adds only supplements. No original website acquires a page number.
     companion = list(archived_additions('R776').values())
-    _, ifrs, _, remaining = partition_books('R778', remaining_r777(r775))
+    _, ifrs, _, r778 = partition_books('R778', remaining_r777(r775))
+    _, imf, _, remaining = partition_books('R779', r778)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
     count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams,
                                 r763_pages, r764_pages, r766_pages, r767_pages, r768_pages, arts, philosophy,
-                                charter, household, tutorials, ifrs)))
+                                charter, household, tutorials, ifrs, imf)))
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count == CURRENT_GAPS or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -302,7 +307,7 @@ def check_coverage(executable, extra_books=()):
                 + resolved + alternates + later + other + closed + diagrams + r763_pages
                 + r764_pages + supplements + r766_pages + readings + r767_pages + annual
                 + r768_pages + science_books + arts + geography + philosophy + charter + accounting
-                + household + reports + tutorials + cloud + companion + ifrs + list(extra_books)):
+                + household + reports + tutorials + cloud + companion + ifrs + imf + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']

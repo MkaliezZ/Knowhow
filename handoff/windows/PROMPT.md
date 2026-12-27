@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R778 交接说明](../R778/README.md)。执行 `python -B handoff/R778/build.py` 和 `python -B tests/check_r778_sessions.py target/release/jenny-knowledge.exe`。核对 V048 的图 2、表 1 和 V078 的 A1042 页。地理图表仍按网页选题。
+> 主分支先读 [R779 交接说明](../R779/README.md)。执行 `python -B handoff/R779/build.py` 和 `python -B tests/check_r779_sessions.py target/release/jenny-knowledge.exe`。全科待核 144 处，理科 88 处，英语和数学保持原样。书影号与印刷页码请分别核对。
+
+> R778 复核可读 [R778 交接说明](../R778/README.md)。执行 `python -B handoff/R778/build.py` 和 `python -B tests/check_r778_sessions.py target/release/jenny-knowledge.exe`。核对 V048 的图 2、表 1 和 V078 的 A1042 页。地理图表仍按网页选题。
 
 > R777 复核可读 [R777 交接说明](../R777/README.md)。执行 `python -B handoff/R777/build.py` 和 `python -B tests/check_r777_sessions.py target/release/jenny-knowledge.exe`。核对七册选练与科学图 2.28 的入口。课标页、书影号和网页分页分开登记。
 

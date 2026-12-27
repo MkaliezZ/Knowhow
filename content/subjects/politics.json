@@ -136,6 +136,21 @@
             "politics.externality-cost-incidence.r745-p40-basic",
             "politics.externality-cost-incidence.r745-p40-transfer"
           ]
+        },
+        {
+          "name": "国际货币基金组织公开资料（专题补充）",
+          "volume": "Finance & Development",
+          "band": "高中",
+          "grade": 10,
+          "unit": "Back to Basics",
+          "chapter": "Externalities: Prices Do Not Capture All Costs · Public goods · 清洁空气的受益范围",
+          "location": "印刷第39页（分篇PDF第2页）。《金融与发展》Back to Basics 汇编中 Public goods 小节前两段，讨论公共品的两个特征和环境治理的受益范围。街区、费用和社区安排为课堂设例。",
+          "reference": "https://www.imf.org/external/pubs/ft/fandd/basics/pdf/helbling-externalities.pdf#page=2",
+          "reader": "https://www.imf.org/external/pubs/ft/fandd/basics/38-externalities.htm",
+          "diagnostic_questions": [
+            "politics.externality-cost-incidence.r779-v079-basic",
+            "politics.externality-cost-incidence.r779-v079-transfer"
+          ]
         }
       ]
     },
@@ -18294,6 +18309,38 @@
       "correct": 1,
       "hint": "算出本月利润，再找出已确认但本月未收、以及本月收到但上月已确认的金额。",
       "feedback": "本月利润为90－40＝50点。直接法计入本月收到的80点和付出的40点。间接法扣除本月未收的20点，加回上月欠款到账的10点。两种方法都得到40点。"
+    },
+    {
+      "id": "politics.externality-cost-incidence.r779-v079-basic",
+      "topic": "politics.externality-cost-incidence",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "街区几家店铺共同出资减少扬尘，未出资的邻居也呼吸到更清洁的空气。下列哪一项还说明这种好处具有非竞争性？",
+      "options": [
+        "出资店铺可以把本店的捐款额写在门口。",
+        "多一名邻居享受到空气改善，并不会挤掉原有居民享受这份好处的机会。",
+        "街区无法单独把没有出资的邻居排除在外。"
+      ],
+      "correct": 1,
+      "hint": "把“能不能排除别人”和“多一人受益会不会挤掉别人”分开看。",
+      "feedback": "同一街区内，多一人享受空气改善并不减少他人享受的机会，这体现非竞争性。很难排除没有出资的人体现非排他性。"
+    },
+    {
+      "id": "politics.externality-cost-incidence.r779-v079-transfer",
+      "topic": "politics.externality-cost-incidence",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "甲社区拟花8万元给露天料场加装抑尘设施。甲区住户合计最多愿付6万元，下风向乙区住户还能获得估值5万元的好处。两区受益不重叠，乙区住户暂未参加筹款。只考虑题中费用和收益，为什么只向甲区住户筹款可能错过值得实施的项目？",
+      "options": [
+        "项目只在甲区施工，所以乙区的空气改善不计入两区总收益。",
+        "两区受益合计11万元，甲区就一定能从本区住户手中筹足8万元。",
+        "甲区最多愿付的6万元不够支付费用，但两区合计受益11万元，已超过8万元的费用。"
+      ],
+      "correct": 2,
+      "hint": "先看筹款范围内能收多少，再看实际受益范围内有多少好处。",
+      "feedback": "只向甲区筹款还差2万元。把下风向乙区也计入，合计受益比费用多3万元。乙区的受益估值并不是已经到账的捐款。"
     }
   ]
 }

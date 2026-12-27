@@ -3225,6 +3225,9 @@ mod tests {
     #[test]
     fn historical_geography_electives_offer_page_practice_in_every_section() {
         let graph = shared_catalog();
+        let scans: Vec<serde_json::Value> =
+            serde_json::from_str(include_str!("../handoff/R779/scans.json")).unwrap();
+        assert_eq!(scans.len(), 202);
         let cosmos = [
             (2, "第一章第一节 天体和星空"),
             (15, "第一章第二节 探索宇宙"),
@@ -3420,11 +3423,23 @@ mod tests {
                         .unwrap();
                     assert_eq!(entry.unit.as_deref(), Some(*section));
                     assert_eq!(entry.grade, Some(12));
-                    // The image number locates the digital scan. It does not prove a printed folio.
+                    // Only an independently read footer can supply the print label.
+                    let scan = scans
+                        .iter()
+                        .find(|s| s["reference"].as_str() == entry.reference.as_deref())
+                        .unwrap();
+                    assert_eq!(scan["image"].as_u64(), Some(u64::from(page)));
+                    assert_eq!(scan["reader"].as_str(), entry.reader.as_deref());
+                    let tag = if let Some(folio) = scan["printed"].as_u64() {
+                        assert!(scan["footer"].as_str().is_some_and(|s| !s.is_empty()));
+                        format!("印刷第{folio}页（入口书影页脚） · ")
+                    } else {
+                        String::new()
+                    };
                     assert!(
                         entry
                             .location
-                            .starts_with(&format!("电子书影第{page}页（按文件编号定位"))
+                            .starts_with(&format!("{tag}电子书影第{page}页（按文件编号定位"))
                     );
                     assert!(
                         entry

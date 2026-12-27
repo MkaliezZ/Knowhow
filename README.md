@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R778（开发版）
+## 当前进度 · R779（开发版）
 
-九科图谱收录 **27,434 个知识点**、**157,006 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、550 道诊断题。
+九科图谱收录 **27,434 个知识点**、**157,006 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、552 道诊断题。
+
+**R779 地理原页与风向判读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip) · [使用说明](handoff/R779/README.md) · [书影与页码](handoff/R779/images.csv) · [配套题组](handoff/R779/review.csv) · [待核清单](handoff/R779/remaining.csv)
+
+**七册高中地理的 202 张入口书影均可打开对应阅读页。** 本次找回 92 个阅读页，核实 59 张入口书影上的印刷页码，补入 88 条教材记录，其中 56 条有配套练习。另查 56 张补充书影，页码按图分别登记。
+
+打开“风向与受益范围”，切换东西风，判断甲区料场的扬尘可能吹向哪里。再用第 39 页的公共品案例，分析为什么只向甲区筹款可能低估治理收益。高一思想政治新增 2 题。全科待核降至 **144 处**，其中理科 **88 处**。英语和数学未改动。
 
 **R778 水质图表与财经阅读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip) · [使用说明](handoff/R778/README.md) · [原件与课标](handoff/R778/review.csv) · [水质图表](handoff/R778/water.json) · [待核清单](handoff/R778/remaining.csv)
 
@@ -475,6 +481,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R779 交接说明](handoff/R779/README.md) · [地理原页与风向判读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip)
 - [R778 交接说明](handoff/R778/README.md) · [水质图表与财经阅读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip)
 - [R777 交接说明](handoff/R777/README.md) · [按书影选练高中地理](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip)
 - [R776 交接说明](handoff/R776/README.md) · [野外测量与资料核对](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip)

@@ -1,0 +1,71 @@
+{
+  "files": {
+    "article": {
+      "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities",
+      "sha256": "fd4e410c8064d0feabb6b22fc18123771aaa77775765e517c47a50d5f7c19380",
+      "locator": "现行页面，JSON-LD 发布日期 2017-05-10，所取正文为提要。"
+    },
+    "pdf": {
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/pdf/helbling-externalities.pdf",
+      "sha256": "f06265b1e92d00f137c5c480e19682a3b183cec4fadf6f69e679a8ccbf6d7e6e",
+      "locator": "第2个文件页底部印刷页码39，左栏 Public goods 后前两段。PDF首个文件页的页码为38。"
+    },
+    "first": {
+      "url": "https://www.imf.org/external/pubs/ft/fandd/basics/38-externalities.htm",
+      "sha256": "a55f0f6a1b75c18580534ac39fc4836da6a827cd5e82e35f5430d70e6f353a84",
+      "locator": "IMF 汇编官网文章，第464行的 PDF version 直接链接 pdf/helbling-externalities.pdf。第467/470/472行是题名、导语及作者。第500行 Public goods。"
+    },
+    "web2024": {
+      "url": "https://web.archive.org/web/20240428185654/https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Externalities",
+      "sha256": "fb6a646f936f4168da86396b94330843b491a26e79e412774c974f77e516683e",
+      "locator": "2024-04-28 留存的 IMF 2017-05-10 页面，原 URL 见第77行，汇编标记第812行，导语第813行。第827行 Public goods。网页存档回放工具栏可变，另核下列正文摘要。"
+    }
+  },
+  "method": "行号从1起算。HTML 各行去标签后解码实体。PDF 按 pypdfium2 get_text_bounded().splitlines() 取闭区间，均删除全部空白，保留标点大小写，对 UTF-8 文本计算 SHA-256。",
+  "matches": [
+    {
+      "paragraph": 1,
+      "archived_line": 828,
+      "archive_sha256": "fddf79d9222e5fddf793219a26ccc4ff4c565f8d7a3b8a52d9ac47edfbf77e62",
+      "archive_chars": 753,
+      "imf_line": 502,
+      "printed": 39,
+      "pdf": 2,
+      "pdf_lines": [
+        22,
+        35
+      ],
+      "html_pdf_chars": 751,
+      "html_pdf_sha256": "8239547b62d9ae0c2bb01128682d22f6c49a878226e8f77bbfe767c51cddcfbb",
+      "differences": [
+        {
+          "archive_offset": 455,
+          "archive": ",",
+          "imf_pdf": ""
+        },
+        {
+          "archive_offset": 746,
+          "archive": ",",
+          "imf_pdf": ""
+        }
+      ]
+    },
+    {
+      "paragraph": 2,
+      "archived_line": 829,
+      "archive_sha256": "8825a620dfd18bc46db0c41bbd75836aed252191b303923a5820c1b836e1cdad",
+      "archive_chars": 555,
+      "imf_line": 504,
+      "printed": 39,
+      "pdf": 2,
+      "pdf_lines": [
+        36,
+        45
+      ],
+      "html_pdf_chars": 555,
+      "html_pdf_sha256": "8825a620dfd18bc46db0c41bbd75836aed252191b303923a5820c1b836e1cdad",
+      "differences": []
+    }
+  ],
+  "limit": "仅比较上述两段。IMF 旧站与直接所链排印本逐字一致。2017 页面存档前段多两个引文逗号，后段一致。全文存在其他增删。"
+}

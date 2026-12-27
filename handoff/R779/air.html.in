@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>风从哪边来，谁会受影响？ · 地理与经济联读</title>
+<style>
+:root{--ink:#183735;--muted:#47635e;--green:#095a4c;--line:#c8d9d2;--paper:#fffefa;--warm:#8b451f}
+*{box-sizing:border-box}
+body{margin:0;background:#f2f6f3;color:var(--ink);font:1rem/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main,nav{max-width:55rem;margin:auto;padding-inline:clamp(.8rem,4vw,2.3rem)}
+nav,.tools,.switch,.links{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem}
+nav,.tools{justify-content:space-between}
+nav{padding-block:1rem;border-bottom:1px solid var(--line)}
+a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:hover{color:var(--warm)}
+button,summary,label,input{cursor:pointer}
+button{font:inherit;font-weight:650;min-height:44px;border:1px solid var(--green);color:var(--green);background:var(--paper);padding:.4rem .95rem;border-radius:.55rem}
+button[aria-pressed=true]{background:var(--green);color:white}
+button[aria-pressed=true]::before{content:"✓ ";font-weight:700}
+button:hover{box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid #a9480a;outline-offset:3px}
+header{padding-block:1.55rem 1rem}
+.kicker{color:var(--green);font-weight:700;font-size:.9rem;letter-spacing:.07em}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(1.65rem,4.5vw,2.4rem);line-height:1.3;margin:.32rem 0}
+h2{font-size:1.18rem}
+p{color:var(--muted)}
+figure,fieldset{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:1rem;padding:clamp(.85rem,3vw,1.4rem);min-width:0}
+#map{display:block;width:100%;margin:.8rem 0 .6rem}
+#map text{font-family:inherit;font-weight:700;fill:var(--ink)}
+.district .ground{fill:#f3f6f1;stroke:#acbfb7;stroke-width:2}
+.district.downwind .ground{fill:#ffedbc;stroke:var(--warm);stroke-width:4;stroke-dasharray:9 4}
+#map .flag{visibility:hidden}
+#map .downwind .flag{visibility:visible;fill:var(--warm)}
+#map[data-wind=east] #airflow{transform:translateX(720px) scaleX(-1)}
+#windStatus{font-weight:700;background:#e6f3ec;border-left:4px solid var(--green);padding:.62rem .85rem;color:#164f40}
+figcaption>p+p{margin-top:.6rem}
+.links{margin:.9rem 0 1.65rem;align-items:stretch}
+.links a{flex:1 1 15rem;display:block;border:1px solid var(--line);background:var(--paper);border-radius:.75rem;padding:.6rem .85rem;text-decoration:none}
+.links strong{display:block;text-decoration:underline;text-underline-offset:.2em}
+.links span{font-size:.9rem;color:var(--muted)}
+#setup{margin:.35rem 0 1.05rem}
+#questions{display:grid;gap:1.35rem}
+fieldset{padding-top:.5rem;overflow-wrap:anywhere}
+legend{max-width:100%;font-weight:600;padding:0 .25rem;line-height:1.75}
+legend b{color:var(--green);font-size:.92em}
+label{display:flex;align-items:flex-start;gap:.55rem;padding:.58rem .68rem;min-height:44px;border-radius:.55rem;border:1px solid transparent}
+label:hover{background:#f3f6f1}
+label:has(:checked){border-color:var(--green);background:#e6f3ec}
+input{flex-shrink:0;accent-color:var(--green);width:1.1rem;height:1.1rem;margin:.26rem 0 0}
+details{border-top:1px solid var(--line);margin-top:.4rem;padding:.5rem .55rem 0}
+summary{font-weight:700;color:var(--green);padding:.35rem 0}
+details div{padding:.3rem 0 .55rem}
+#references{margin-top:1.2rem;overflow-wrap:anywhere}
+#references:empty{display:none}
+main{padding-bottom:2rem}
+@media(max-width:34rem){
+ header{padding-top:1rem}
+ .switch{width:100%}.switch button{flex:1}
+ #map{width:calc(100% + 1rem);margin-inline:-.5rem}
+ label{padding-inline:.2rem}
+}
+@page{size:A4;margin:13mm}
+@media print{
+ body{background:#fff;color:#111;font:10.5pt/1.42 sans-serif}
+ nav,.switch,.links{display:none}
+ main{max-width:none;padding:0}
+ header{padding:0 0 2mm}
+ h1{font-size:17pt;margin:0}h2{font-size:12pt}
+ figure,fieldset{padding:2.5mm;border-color:#82948b;border-radius:2mm;break-inside:avoid}
+ #map{height:44mm;width:100%;margin:1mm 0}
+ #windStatus{padding:1mm 2mm}figcaption>p+p{margin-top:1mm}
+ #setup{margin:1mm 0 2mm}figure{margin-bottom:3mm}
+ #questions{display:block}fieldset+fieldset{margin-top:3mm}
+ legend{line-height:1.45}
+ label{min-height:0;padding:.5mm 1mm}
+ input{width:3.4mm;height:3.4mm;margin-top:1mm}
+ details,details div,summary{padding:0;margin:0}
+ details:not([open]){display:none}
+ #references{font-size:9pt;margin-top:2mm}
+}
+</style>
+</head>
+<body>
+<nav aria-label="页内工具"><a href="index.html">← 返回选练</a><button id="print" type="button">打印本页</button></nav>
+<main>
+<header>
+<div class="kicker">地理 × 经济　·　V079</div>
+<h1>风从哪边来，谁会受影响？</h1>
+<p>甲区有一处露天料场。先换一次风向，观察料场两侧的街区，再读社区的筹款方案。</p>
+</header>
+<figure aria-labelledby="mapTitle">
+<div class="tools">
+<h2 id="mapTitle">料场与邻近街区</h2>
+<div class="switch" role="group" aria-label="切换风向">
+<button id="west" type="button" aria-pressed="true" aria-controls="map windStatus">西风</button>
+<button id="east" type="button" aria-pressed="false" aria-controls="map windStatus">东风</button>
+</div>
+</div>
+<svg id="map" data-wind="west" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">甲区料场居中，丙区在西，乙区在东</title>
+<desc id="svgDesc">箭头朝东，乙区位于下风向。虚线框标出可能受影响的街区。</desc>
+<defs>
+<g id="street" stroke="#365c55" stroke-width="3" stroke-linejoin="round">
+<path d="M-68 0H68" fill="none"/>
+<path d="M-58 0V-32L-34-52 -10-32V0Z" fill="#fffaf0"/>
+<path d="M-64-30L-34-55 -4-30" fill="none" stroke-width="6"/>
+<path d="M-38 0V-20H-25V0" fill="#b0d2c6"/>
+<path d="M-2 0V-71H40V0" fill="#bfdad5"/>
+<path d="M7-57H16M23-57H32M7-43H16M23-43H32M7-29H16M23-29H32M7-15H16M23-15H32" stroke-width="6"/>
+<path d="M57 0V-26" fill="none"/><ellipse cx="57" cy="-30" rx="12" ry="18" fill="#88bba4"/>
+</g>
+</defs>
+<text x="12" y="36" font-size="30">西</text><text x="708" y="36" text-anchor="end" font-size="30">东</text>
+<g id="airflow" fill="#095a4c">
+<path d="M72 18H614V5L652 22 614 39V26H72Z"/>
+<path d="M118 10H230M424 36H552" stroke="#095a4c" stroke-linecap="round" stroke-width="4"/>
+</g>
+<g text-anchor="middle" font-size="30">
+<g id="areaC" class="district" transform="translate(123 0)">
+<rect class="ground" x="-110" y="54" width="220" height="188" rx="19"/>
+<text class="flag" y="87" font-size="27">下风向</text>
+<use href="#street" y="174"/><text y="218">丙区</text>
+</g>
+<g transform="translate(360 0)">
+<rect x="-105" y="54" width="210" height="188" rx="19" fill="#e6eee9" stroke="#acbfb7" stroke-width="2"/>
+<g stroke="#375951" stroke-linejoin="round" stroke-width="3">
+<path d="M-80 174V105L-42 126V105L-4 126V105L35 126V174Z" fill="#f9f6e9"/>
+<path d="M-68 141H-8" stroke-width="10" stroke-dasharray="12 8"/>
+<path d="M-28 174Q-16 164 6 142Q20 124 31 140L69 174Z" fill="#d2a06e"/>
+<path d="M12 174L43 149Q52 141 62 154L79 174Z" fill="#e8bf92"/>
+<path d="M-86 174H86" stroke-linecap="round"/>
+</g>
+<text y="218">甲区料场</text>
+</g>
+<g id="areaB" class="district downwind" transform="translate(597 0)">
+<rect class="ground" x="-110" y="54" width="220" height="188" rx="19"/>
+<text class="flag" y="87" font-size="27">下风向</text>
+<use href="#street" y="174"/><text y="218">乙区</text>
+</g>
+</g>
+</svg>
+<figcaption>
+<p id="windStatus" role="status" aria-live="polite" aria-atomic="true">西风从西向东吹。乙区位于甲区的下风向，可能受到扬尘影响。</p>
+<p>课堂示意图，未按比例绘制。风向只能提示潜在影响，不能证明扬尘的实际来源。还要对照料场作业时间、各站点的监测记录和其他可能的来源。</p>
+</figcaption>
+</figure>
+<div class="links">
+<a href="index.html#G4-59-1"><strong>城乡规划 · G4-59-1</strong><span>结合风向和运输路线比较厂址 →</span></a>
+<a href="index.html#G6-31-1"><strong>环境保护 · G6-31-1</strong><span>核对污染到达时序与风向 →</span></a>
+</div>
+<section aria-labelledby="readTitle">
+<h2 id="readTitle">社区如何考虑空气改善的影响？</h2>
+<p id="setup">两题情境独立。第 2 题另设西风情境，甲区在上风向，乙区在下风向。图中切换风向不会改变题设，金额均为课堂模拟数据。</p>
+<div id="questions">$questions</div>
+</section>
+<div id="references">$references</div>
+</main>
+<script>
+(function () {
+  const byId = id => document.getElementById(id);
+  const west = byId('west'), east = byId('east');
+  function setWind(fromWest) {
+    const target = fromWest ? '乙区' : '丙区';
+    west.setAttribute('aria-pressed', String(fromWest));
+    east.setAttribute('aria-pressed', String(!fromWest));
+    byId('map').setAttribute('data-wind', fromWest ? 'west' : 'east');
+    byId('areaB').classList.toggle('downwind', fromWest);
+    byId('areaC').classList.toggle('downwind', !fromWest);
+    byId('svgDesc').textContent = (fromWest ? '箭头朝东，' : '箭头朝西，') +
+      target + '位于下风向。虚线框标出可能受影响的街区。';
+    byId('windStatus').textContent = (fromWest ? '西风从西向东吹。' : '东风从东向西吹。') +
+      target + '位于甲区的下风向，可能受到扬尘影响。';
+  }
+  west.addEventListener('click', () => setWind(true));
+  east.addEventListener('click', () => setWind(false));
+  byId('print').addEventListener('click', () => window.print());
+}());
+</script>
+</body>
+</html>
