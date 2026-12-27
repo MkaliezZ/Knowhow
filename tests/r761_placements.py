@@ -281,10 +281,11 @@ R784_UNITS = {
 
 @cache
 def _locations(release):
-    """Pin the pre-update records. Only R784 corrected three grade-eight units."""
+    """Pin pre-update entries, including the explicit unit and lesson corrections."""
     count, topics, digest = {
         'R784': (284, 245, 'd9e8a97cf897584f07e318d79831c35abe48451e17a871d75540b4ca7dbbdb7a'),
         'R785': (64, 64, '0e8335e3eecb97cb4d63ea9f1bd104eb4fd9c77a30dfda0241d418114dc95ca0'),
+        'R786': (539, 438, '8fdeee9ddc5516b86c7b1f41ea60f22961fe427727b5018a01235ef30b427127'),
     }[release]
     changes = {}
     previous = []
@@ -295,7 +296,20 @@ def _locations(release):
         expected = dict(old, location=new['location'], reference=new['reference'])
         if release == 'R784' and key in R784_UNITS and index == 0:
             expected['unit'] = R784_UNITS[key]
-        if (index in entries or old.get('diagnostic_questions') or new != expected
+        if release == 'R786':
+            # Preserve the full platform reader and all existing lesson-level question IDs.
+            expected['reader'] = old['reference']
+            if key == 'history.southwestern-associated-university-wartime-curricular-continuity' and index == 0:
+                expected.update(unit='文化的传承与保护', chapter='第14课 文化传承的多种载体及其发展')
+                if (row['scope'], row['printed'], row['pdf']) != ('conflict', 81, 86):
+                    raise ValueError('R786: wrong lesson for the wartime university')
+            uid = old['reference'].split('contentId=')[1].split('&')[0]
+            if (new['reference'] != f"https://jks-ai.bdfz.net/pdf/{uid}#page={row['pdf']}"
+                    or not key.startswith(row['stem'] + '.')):
+                raise ValueError(f'{key}: wrong R786 book or PDF page at {index}')
+        elif old.get('diagnostic_questions'):
+            raise ValueError(f'{key}: expected an unpaired {release} reading at {index}')
+        if (index in entries or new != expected
                 or new['reference'] == old['reference'] or new['location'] == old['location']):
             raise ValueError(f'{key}: unexpected {release} textbook correction at {index}')
         entries[index] = (old, new)
@@ -331,8 +345,15 @@ def journal_r785():
     return row
 
 
-def before_r785(topic):
+def before_r786(topic):
     books = topic['editions'].copy()
+    if topic['id'].startswith(('science.', 'history.')):
+        _restore_locations('R786', topic['id'], books)
+    return books
+
+
+def before_r785(topic):
+    books = before_r786(topic)
     key = topic['id']
     if key.startswith(('chemistry.', 'biology.', 'geography.', 'physics.')):
         _restore_locations('R785', key, books)

@@ -4,6 +4,7 @@ from pathlib import Path
 import unittest
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r786
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -76,7 +77,8 @@ class ScienceReadingsR756(unittest.TestCase):
                 self.assertEqual((row['band'], row['format']), ('小学', 'PDF'))
                 for field in ('name', 'volume', 'grade', 'band', 'chapter', 'unit', 'location', 'reader', 'reference'):
                     self.assertEqual(book[field], row[field], field)
-                candidates = [e for e in topic['editions'] if e.get('reference') == row['reference']
+                # R786 also links the V156 lesson opening to the same PDF and pair.
+                candidates = [e for e in before_r786(topic) if e.get('reference') == row['reference']
                               and e.get('diagnostic_questions') == row['questions']]
                 self.assertEqual(candidates, [book])
 

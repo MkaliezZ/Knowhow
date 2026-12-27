@@ -1,0 +1,122 @@
+{
+  "ids": [
+    "V020",
+    "V021",
+    "V022",
+    "V023",
+    "V024",
+    "V025",
+    "V026",
+    "V027",
+    "V028",
+    "V029"
+  ],
+  "catalog": "handoff/R775/it.json",
+  "result": "两册在 CiNii Books、Open Library 与 Internet Archive 按 ISBN 检索均未取得条目。后两站中文题名检索只有一条同名异科。另核国家平台版本号和出版社介绍，未取得试读、带页脚书影或可定位同版的教学材料。V020–V029 均保留，未核到正文页。目录未收录不代表原书不存在。",
+  "unverified": "Google Books 返回 429、日本国立国会图书馆查询返回 503，均未作排除依据。",
+  "new_original_pages": 0,
+  "sources": [
+    {
+      "name": "openlibrary",
+      "isbn": "9787542878250",
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9787542878250&format=json&jscmd=viewapi",
+      "file": "openlibrary-9787542878250.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "matches": 0
+    },
+    {
+      "name": "archive",
+      "isbn": "9787542878250",
+      "url": "https://archive.org/advancedsearch.php?q=isbn%3A9787542878250&output=json&rows=5&fl%5B%5D=identifier",
+      "file": "archive-9787542878250.json",
+      "sha256": "28d7614a28c8a0575f124af58b814f7c4997dd7309bd6817d8912a46270f4164",
+      "matches": 0
+    },
+    {
+      "name": "openlibrary",
+      "isbn": "9787542871411",
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9787542871411&format=json&jscmd=viewapi",
+      "file": "openlibrary-9787542871411.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "matches": 0
+    },
+    {
+      "name": "archive",
+      "isbn": "9787542871411",
+      "url": "https://archive.org/advancedsearch.php?q=isbn%3A9787542871411&output=json&rows=5&fl%5B%5D=identifier",
+      "file": "archive-9787542871411.json",
+      "sha256": "ce907b8d8c53153a755b269c2cda5a8a348ff6351ddc0d466844485db307bb30",
+      "matches": 0
+    },
+    {
+      "name": "ol-title",
+      "title": "算法初步",
+      "url": "https://openlibrary.org/search.json?title=%E7%AE%97%E6%B3%95%E5%88%9D%E6%AD%A5&fields=title%2Cauthor_name%2Cpublisher%2Chas_fulltext&limit=15",
+      "file": "ol-title-9787542878250.json",
+      "sha256": "2ea25f2a775ee8c4dd5f497a88eeac5a3b8b1a83d3995fadd54d875a65f5a710",
+      "matches": 1,
+      "excluded": "学科为高中数学，且无全文。"
+    },
+    {
+      "name": "ia-title",
+      "title": "算法初步",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%22%E7%AE%97%E6%B3%95%E5%88%9D%E6%AD%A5%22+AND+mediatype%3Atexts&fl%5B%5D=identifier&rows=25&output=json",
+      "file": "ia-title-9787542878250.json",
+      "sha256": "06ec6ee44501c909460385b27d15f6736976de364070827cdd0d784fbf834dd7",
+      "matches": 0
+    },
+    {
+      "name": "CiNii",
+      "title": "算法初步",
+      "url": "https://ci.nii.ac.jp/books/opensearch/search?format=json&isbn=9787542878250",
+      "file": "CiNii-9787542878250.json",
+      "sha256": "cd08f1fe66a001f87270a21451134864789f3d608bcae46affc3cf8e31215546",
+      "matches": 0
+    },
+    {
+      "name": "ol-title",
+      "title": "移动应用设计",
+      "url": "https://openlibrary.org/search.json?title=%E7%A7%BB%E5%8A%A8%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1&fields=title%2Cauthor_name%2Cpublisher%2Chas_fulltext&limit=15",
+      "file": "ol-title-9787542871411.json",
+      "sha256": "a68a51a345fbaef76433e2dc9c3af3f7f73ee9f366a07aa6e9eec27944a0f069",
+      "matches": 0
+    },
+    {
+      "name": "ia-title",
+      "title": "移动应用设计",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%22%E7%A7%BB%E5%8A%A8%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1%22+AND+mediatype%3Atexts&fl%5B%5D=identifier&rows=25&output=json",
+      "file": "ia-title-9787542871411.json",
+      "sha256": "c6b78efeab15bd8c448748286bb6d03c584f9a1f19f16f5b04a0ddbcecd7b348",
+      "matches": 0
+    },
+    {
+      "name": "CiNii",
+      "title": "移动应用设计",
+      "url": "https://ci.nii.ac.jp/books/opensearch/search?format=json&isbn=9787542871411",
+      "file": "CiNii-9787542871411.json",
+      "sha256": "4378c080b40be1fc5bdaf56857c9798b5437c6dafb3e3807df00e232581d3e77",
+      "matches": 0
+    },
+    {
+      "name": "国家中小学智慧教育平台",
+      "url": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json",
+      "file": "smartedu.json",
+      "sha256": "640e4e0199c70e95758c644f908689f4fabd2503de8826e9e06a8c29cfd1a1d8",
+      "note": "教材模块版本1779292744，文件摘要与 R749 完全一致。未重复获取分片。"
+    },
+    {
+      "name": "上海科技教育出版社",
+      "url": "https://www.sste.com/index.php/Tsub2.html?materials=1&orderway=desc",
+      "file": "intro.html",
+      "sha256": "54ed3caa84d3c26522d07d0b234878ed1fc108b5468f0062c30c9139489babde",
+      "note": "教材介绍的两册详情仅列图片和短介绍，相关图书指向已有的2979和2388两项。"
+    },
+    {
+      "name": "RainPPR 另一公开文件清单",
+      "url": "https://huggingface.co/api/datasets/RainPPR/china-textbook",
+      "file": "hf.json",
+      "sha256": "4fb4e56eb1d99ca4635f3b44e37cdb09be1f3435b1bc157cbe00a41b75c6d5a9",
+      "note": "修订 c7953957a897fab909e6274347db0b518686a180 共489个文件名，仅一个包含信息技术，为课程标准。仅看清单。"
+    }
+  ]
+}

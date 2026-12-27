@@ -39,7 +39,12 @@ def selections(*, originals=None, alternatives=None, paths=None):
                      else '另册科普读物' if p['subject'] == '地理' else '另版专题阅读')
         t = topics[p['topic']]
         # The same questions can be registered against an abstract and its journal page.
-        placement, = [e for e in t['editions'] if e.get('diagnostic_questions') == p['questions']
+        books = t['editions']
+        if p['id'] == 'V156' and p['topic'] == 'science.water-dissolving-versus-settling-in-small-samples':
+            # R786 links the whole lesson to the opening page already used by the R756 activity.
+            from r761_placements import before_r786
+            books = before_r786(t)
+        placement, = [e for e in books if e.get('diagnostic_questions') == p['questions']
                       and e.get('reference') == p['reference']]
         clause, = [s for s in standards[p['standard']] if s['section'] == p['section']]
         if (t['grade'] != p['topic_grade'] or t['title'] != p['title']

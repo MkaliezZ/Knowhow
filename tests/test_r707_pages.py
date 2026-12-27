@@ -219,7 +219,7 @@ class PageReview(unittest.TestCase):
                 self.assertEqual(proof['questions'], prior)
                 self.assertEqual((proof['grade'] - 1) // 2, (p['topic_grade'] - 1) // 2)
                 self.assertLess((p['grade'] - 1) // 2, (p['topic_grade'] - 1) // 2)
-                source, = [e for e in topic['editions'] if e.get('reference') == proof['registration_reference']
+                source, = [e for e in editions if e.get('reference') == proof['registration_reference']
                            and e.get('diagnostic_questions') == prior]
                 for field in ('name', 'volume', 'grade', 'chapter'):
                     self.assertEqual(source[field], proof[field])

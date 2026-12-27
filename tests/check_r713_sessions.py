@@ -8,7 +8,7 @@ from archive_placements import (SCIENCE_CORRECTION, TIDE_CORRECTIONS, before_r74
                                 current_science_reference, current_tide_entry)
 from check_r689_sessions import serve
 from check_r692_sessions import ROOT, answer, chapters, exercise, read
-from r761_placements import before_r767
+from r761_placements import before_r767, before_r783
 
 BATCH = ROOT / 'handoff/R713'
 SCIENCE = '科学'
@@ -236,7 +236,9 @@ def old_chapters(topics):
     live = topics
     tide = TIDE_CORRECTIONS['V206']['topic']
     prior = before_r767('V206', topics[tide])
-    after_r758 = {**topics, tide: dict(topics[tide], editions=prior)}
+    # Restore catalogue and lesson references, retaining the original topic and chapter pools.
+    after_r758 = {k: dict(t, editions=prior if k == tide else before_r783(t))
+                  for k, t in topics.items() if t['subject'] == SCIENCE}
     # Validate the original 57 scopes before applying the single R747 merge.
     key = SCIENCE_CORRECTION['topic']
     topics = {**after_r758, key: before_r747_science(topics[key])}
@@ -290,7 +292,7 @@ def old_chapters(topics):
             or Counter(map(len, assigned.values())) != {2: 18}):
         raise ValueError('Unexpected science chapter membership after R758')
     books = live[tide]['editions']
-    current = [(k, books[prior.index(e)] if k == tide else e) for k, e in current]
+    current = [(k, live[k]['editions'][after_r758[k]['editions'].index(e)]) for k, e in current]
     obs = books[2]
     chapter = (obs['grade'], obs['name'], obs['volume'], obs['chapter'])
     if (chapter, tide) in assigned:

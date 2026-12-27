@@ -7,6 +7,7 @@ import unittest
 from zipfile import ZipFile
 
 from export_page_batch import read, reviewed_pairs
+from r761_placements import before_r786
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R700'
@@ -63,7 +64,7 @@ class PageReview(unittest.TestCase):
             self.assertTrue(p['original_standard_pages'] and p['classroom_observation'])
             self.assertEqual(row['current']['diagnostic_questions'], p['questions'])
             self.assertNotIn('diagnostic_questions', row['previous'])
-            editions = topics[p['topic']]['editions']
+            editions = before_r786(topics[p['topic']])
             self.assertIn(row['current'], editions)
             if p['volume'] == '五年级下册':
                 self.assertTrue(row['retained_lesson'])

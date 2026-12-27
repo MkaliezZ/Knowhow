@@ -8,7 +8,7 @@ from zipfile import ZipFile
 
 from export_page_batch import read, reviewed_pairs
 from archive_placements import current_science_reference
-from r761_placements import before_r783
+from r761_placements import before_r783, before_r786
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R701'
@@ -66,7 +66,7 @@ class PageReview(unittest.TestCase):
             self.assertEqual(topic['grade'], p['topic_grade'])
             self.assertIn(row['current'], topic['editions'])
             if row.get('retained_lesson'):
-                self.assertIn(row['previous'], topic['editions'])
+                self.assertIn(row['previous'], before_r786(topic))
         self.assertFalse(changes)
 
     def test_deferred_are_still_unpaired_in_the_reviewed_volume(self):
