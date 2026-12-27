@@ -1,0 +1,96 @@
+{
+  "checks": [
+    {
+      "id": "V031",
+      "topic": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+      "grade": 12,
+      "questions": [
+        "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-basic",
+        "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-transfer"
+      ],
+      "status": "网页未见分页",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "locator": "Important Equations · Overall conversion 与 Conversion in reactor",
+      "finding": "全流程以进入系统的新料为基准，单程以混入回流后的反应器入口为基准。两幅例图均未给出这两种反应转化率的定义。"
+    },
+    {
+      "id": "V032",
+      "topic": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+      "grade": 12,
+      "questions": [
+        "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-basic",
+        "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-transfer"
+      ],
+      "status": "网页未见分页",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "locator": "Recycle Mass Balances: Screencasts · 首道文字题",
+      "finding": "新料与回流混合，反应器内 A 部分转为 B，分离后未反应的 A 部分外排、部分返回。例题页两幅图均未展示这条完整路径。"
+    }
+  ],
+  "lesson": {
+    "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+    "sha256": "0955679faba68480c9e778f8cc54e0835d1315ca3c0a4df68ab9989997ca8b01",
+    "title": "Recycle Mass Balances: Screencasts"
+  },
+  "examples": {
+    "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-example-problems/",
+    "sha256": "0b0c0a805be7f8f67f2da5d0ec4adb6d5e5b509b524902fc3f57d99001ffec51",
+    "title": "Recycle Mass Balances: Example Problems"
+  },
+  "figures": [
+    {
+      "url": "https://learncheme.com/wp-content/uploads/2021/04/RecycleMassBalancesexprob1.png",
+      "sha256": "da85916c4de523afcacf8da975e37778a04c5fd45d4042e6e0bdc58367877fdc",
+      "media_id": 12854,
+      "pixels": [
+        939,
+        263
+      ],
+      "locator": "Example Problem 1",
+      "task": "蒸发结晶题，图示从结晶与过滤单元返回蒸发器入口前的回路。",
+      "limit": "可读回流方向，图中无生成 B 的反应器。"
+    },
+    {
+      "url": "https://learncheme.com/wp-content/uploads/2021/04/Recyclemassbalanceexprob4.png",
+      "sha256": "add19c16c2b3aabf8a615a619386f778519f3f10a84e03c652d130eab65fdd7f",
+      "media_id": 12948,
+      "pixels": [
+        1031,
+        393
+      ],
+      "locator": "Example Problem 4",
+      "task": "咖啡豆脱咖啡因题，图示混合、干燥和分离单元，回收的是溶剂。",
+      "limit": "可辨认分离和回用，溶剂回收量不能代替反应物的转化量。"
+    }
+  ],
+  "indexes": {
+    "recycle": {
+      "url": "https://learncheme.com/wp-json/wp/v2/media?search=recycle&per_page=100",
+      "sha256": "8541a98106905852fac0193d71cee93a373c02a5690aac4ca041e80561b74233",
+      "count": 52,
+      "formats": {
+        "png": 47,
+        "cdf": 4,
+        "xlsx": 1,
+        "pdf": 0
+      }
+    },
+    "pdfs": {
+      "url": "https://learncheme.com/wp-json/wp/v2/media?mime_type=application%2Fpdf&per_page=100&_fields=source_url,slug",
+      "sha256": "8161fd071aebb17fc82fa44f7ff9741e4d7c6b76d013f32b900142e6ee1aa9cc",
+      "count": 4,
+      "slugs": [
+        "pre-exam_study_plan",
+        "powerpoint-checklist-complete",
+        "how-to-study-and-take-exams-2",
+        "handout-how-to-studyhow-to-learn"
+      ],
+      "finding": "四份为考前学习计划、演示检查表、学习与考试方法、学习方法讲义。未见本节练习。"
+    }
+  },
+  "conclusion": "两项共用讲解网页。图示取自同一模块的另一个例题页，网页用缩略图，原图由公开媒体索引按图名定位。数字 1、4 是例题号。两次检索仅覆盖当次媒体接口返回的记录，不能据此排除另有资料。未确认同版固定页码。"
+}

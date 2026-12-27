@@ -19548,6 +19548,21 @@
             "biology.inheritance-screening-versus-confirmation-and-base-rate.r755-p3-basic",
             "biology.inheritance-screening-versus-confirmation-and-base-rate.r755-p3-transfer"
           ]
+        },
+        {
+          "name": "美国国家癌症研究所（公众教育读本旧版）",
+          "volume": "Cancer Screening Overview (PDQ®) · Patient Version（2017年4月25日更新）",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第5章 基因突变及其他变异",
+          "chapter": "筛查与确认 · 对照两列匿名记录",
+          "location": "PDF文件第2页（原件无印刷页号）。假阳性和假阴性的说明。更新日期见文件第11页。遗传病筛查课堂表格为虚构数据。",
+          "reference": "https://cancertherapycentres.com/wp-content/uploads/2018/09/Cancer-Screening-Overview-NCI.pdf#page=2",
+          "reader": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq#_53",
+          "diagnostic_questions": [
+            "biology.inheritance-screening-versus-confirmation-and-base-rate.r776-v142-basic",
+            "biology.inheritance-screening-versus-confirmation-and-base-rate.r776-v142-transfer"
+          ]
         }
       ]
     },
@@ -221522,6 +221537,38 @@
       "correct": 2,
       "hint": "判断甲所说的对象何时才存在。",
       "feedback": "依据两张卡片中的对象和含义，应先标精卵结合，再标已形成胚胎的位置变化。材料没有给出具体间隔。"
+    },
+    {
+      "id": "biology.inheritance-screening-versus-confirmation-and-base-rate.r776-v142-basic",
+      "topic": "biology.inheritance-screening-versus-confirmation-and-base-rate",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "某遗传病筛查课堂模拟有四条匿名记录。甲初筛阳性、核实存在，乙初筛阳性、核实不存在，丙初筛阴性、核实存在，丁初筛阴性、核实不存在。哪一对依次是假阳性、假阴性？",
+      "options": [
+        "甲、丁",
+        "乙、丙",
+        "丙、乙"
+      ],
+      "correct": 1,
+      "hint": "先看初筛标记，再看它和独立核实结果是否相符。",
+      "feedback": "乙被标为阳性，核实却不存在。丙被标为阴性，核实却存在。甲和丁的两列相符。"
+    },
+    {
+      "id": "biology.inheritance-screening-versus-confirmation-and-base-rate.r776-v142-transfer",
+      "topic": "biology.inheritance-screening-versus-confirmation-and-base-rate",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "另一张虚构筛查表只有初筛阳性的12条记录完成了独立核实，其中9条确实存在目标情况。另有88条初筛阴性记录尚未核实。哪项可以写进证据充分的统计摘要？",
+      "options": [
+        "有3条假阳性，假阴性为0条",
+        "有3条假阴性，88条阴性均已排除目标情况",
+        "有3条假阳性，假阴性条数暂不能确定"
+      ],
+      "correct": 2,
+      "hint": "阴性这一组有可供对照的核实结果吗？",
+      "feedback": "阳性组中有12−9＝3条与核实结果不符。阴性组缺少核实结果，不能把未知数填成零。"
     }
   ]
 }

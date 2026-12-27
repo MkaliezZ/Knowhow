@@ -61,7 +61,7 @@ def restore_science(clauses, archived):
 
 
 def restore_readings(clauses, standard):
-    """Remove only the eight R773–775 pairs added to these two standards."""
+    """Remove only the thirteen R773–776 pairs added to these two standards."""
     mobile = '选修模块 2 移动应用设计 · 内容要求 {} · 印刷第35页'
     expected = {
         'V012': ('R775', mobile.format('2.6')), 'V013': ('R775', mobile.format('2.7')),
@@ -71,6 +71,11 @@ def restore_readings(clauses, standard):
         'V039': ('R774', '高中选修2 · 海洋地理 · 2.5'),
         'V045': ('R774', '高中选修3 · 自然灾害与防治 · 3.9'),
         'V036': ('R775', '高中选修9 · 地理野外实习 · 9.8'),
+        'V038': ('R776', '高中选修2 · 海洋地理 · 2.11'),
+        'V058': ('R776', '高中选修9 · 地理野外实习 · 9.4'),
+        'V059': ('R776', '高中选修9 · 地理野外实习 · 9.5'),
+        'V060': ('R776', '高中选修9 · 地理野外实习 · 9.4'),
+        'V061': ('R776', '高中选修9 · 地理野外实习 · 9.1'),
     }
     gaps = {r['id']: r for r in json.loads((HERE.parent / 'R771/remaining.json').read_bytes())}
     for code, (release, section) in expected.items():
@@ -81,8 +86,8 @@ def restore_readings(clauses, standard):
             raise ValueError(f'Invalid {release} curriculum registration for {code}')
         for q in pair:
             clause['questions'].remove(q)
-    if any(marker in q for c in clauses for q in c['questions'] for marker in ('.r773-', '.r774-', '.r775-')):
-        raise ValueError(f'Unexpected R773–775 registration for {standard}')
+    if any(marker in q for c in clauses for q in c['questions'] for marker in ('.r773-', '.r774-', '.r775-', '.r776-')):
+        raise ValueError(f'Unexpected R773–776 registration for {standard}')
 
 
 def restore_it(clauses):

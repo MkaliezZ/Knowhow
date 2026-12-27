@@ -1,0 +1,55 @@
+{
+  "id": "V142",
+  "topic": "biology.inheritance-screening-versus-confirmation-and-base-rate",
+  "grade": 10,
+  "reference": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq#_53",
+  "counts_as_original_page": false,
+  "scope": "美国国家癌症研究所患者版公众教育读本。旧文件第2页中的假阳性、假阴性小标题和相应正文可逐段对照。第11页标明旧版更新日，网址中的上传年月不能替代更新日。两段相同不能证明两个版本的整本内容或分页一致。",
+  "original": {
+    "url": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq#_53",
+    "sha256": "f9ce0521b3ebc4638695b7eaf51dc100d0cccf12d45f61461e286adcb03c67df",
+    "updated": "2023-10-20",
+    "printed": null,
+    "pdf": null,
+    "locator": "NCI 患者版 · Screening tests have risks · 假阳性与假阴性两段"
+  },
+  "book": {
+    "url": "https://cancertherapycentres.com/wp-content/uploads/2018/09/Cancer-Screening-Overview-NCI.pdf",
+    "reference": "https://cancertherapycentres.com/wp-content/uploads/2018/09/Cancer-Screening-Overview-NCI.pdf#page=2",
+    "title": "Cancer Screening Overview (PDQ®)–Patient Version",
+    "sha256": "fc8d6145bdad1967672c7a197293f1afc7337828fd078ae8f346e343390e6fbd",
+    "updated": "2017-04-25",
+    "pages": 11,
+    "printed": null,
+    "pdf": 2,
+    "date_pdf": 11,
+    "locator": "患者版旧文件第2页，风险说明中的假阳性和假阴性两段。存档文件未印页码。"
+  },
+  "method": "分别拼接小标题及紧随的首段正文，移除网页标签，解码 HTML 字符实体，忽略空白，保留标点、连字符与大小写，按 UTF-8 求 SHA-256。核对每段在 PDF 文件第2页的出现次数。",
+  "passages": [
+    {
+      "heading": "False-positive",
+      "web_ids": [
+        "_54",
+        "_55"
+      ],
+      "pdf": 2,
+      "characters": 255,
+      "sha256": "247182624f38e39e2273a1e41dd9e63b2b4b4477b869e168440b22d232031c59"
+    },
+    {
+      "heading": "False-negative",
+      "web_ids": [
+        "_51",
+        "_52"
+      ],
+      "pdf": 2,
+      "characters": 238,
+      "sha256": "f06d4ed17e76cc6e16b87875759155dcbb25ba45f4aeea13b2e939198bb4b0af"
+    }
+  ],
+  "questions": [
+    "biology.inheritance-screening-versus-confirmation-and-base-rate.r776-v142-basic",
+    "biology.inheritance-screening-versus-confirmation-and-base-rate.r776-v142-transfer"
+  ]
+}

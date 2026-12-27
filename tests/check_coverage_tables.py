@@ -99,7 +99,7 @@ def check_summary_count(document, pattern, expected):
         raise ValueError(f"{document} 的覆盖摘要计数为 {values}，应为 {expected}")
 
 
-def check_question_tables(geo_grade, it_module, question_topics):
+def check_question_tables(geo_grade, bio_grade, it_module, question_topics):
     """Count each cited question once, grouped by the topic it belongs to."""
     def counts(filename, groups):
         path = ROOT / "content/standards" / filename
@@ -110,14 +110,30 @@ def check_question_tables(geo_grade, it_module, question_topics):
         direct = Counter(groups[question_topics[q]] for q in cited)
         return [topics, bank, direct]
 
+    def grade_table(filename, grades):
+        columns = counts(filename, grades)
+        doc = ROOT / "content/standards" / f"{filename}.md"
+        rows = table(doc.read_text(encoding="utf-8").splitlines(), "| 学习年级 | 知识点 | 诊断题 |")
+        total = rows.pop("**合计**")
+        check_counts(rows, {str(g): [col[g] for col in columns] for g in columns[0]})
+        check_counts({filename: [v.strip("*") for v in total]},
+                     {filename: [sum(col.values()) for col in columns]})
+        return columns
+
     geo = "content/standards/geography.md"
-    columns = counts("geography", geo_grade)
-    rows = table((ROOT / geo).read_text(encoding="utf-8").splitlines(), "| 学习年级 | 知识点 | 诊断题 |")
-    total = rows.pop("**合计**")
-    check_counts(rows, {str(g): [col[g] for col in columns] for g in columns[0]})
-    check_counts({"地理": [v.strip("*") for v in total]}, {"地理": [sum(col.values()) for col in columns]})
+    columns = grade_table("geography", geo_grade)
     check_summary_count(geo, r"地理收录 [\d,]+ 个知识点和 ([\d,]+) 道诊断题", sum(columns[1].values()))
     check_summary_count(geo, r"按题号去重，([\d,]+) 道题直接关联课标条目", sum(columns[2].values()))
+
+    bio = "content/standards/biology.md"
+    topics, bank, direct = grade_table("biology", bio_grade)
+    check_summary_count(bio, r"生物已登记 ([\d,]+) 个知识点", sum(topics.values()))
+    check_summary_count(bio, r"生物已登记 [\d,]+ 个知识点和 ([\d,]+) 道诊断题", sum(bank.values()))
+    check_summary_count(bio, r"其中 ([\d,]+) 道由课标条目直接列出", sum(direct.values()))
+    standards = json.loads((ROOT / bio).with_suffix(".json").read_bytes())
+    for stage, key in (("初中", "moe-biology-2025"), ("高中", "moe-senior-biology-2025")):
+        cited = {qid for row in standards[key] for qid in row["questions"]}
+        check_summary_count(bio, rf"{stage}{len(standards[key])}项包括[^。]+。([\d,]+) 道不同的题目", len(cited))
 
     it = "content/standards/information-technology-senior.md"
     topics, bank, direct = counts("information-technology-senior", it_module)
@@ -222,19 +238,20 @@ def main(executable):
     stages = table(lines, "| 学科 | 小学知识点／诊断题 |")
     topic_stages = {}
     question_topics = {}
-    geo_grade, it_module = {}, {}
+    geo_grade, bio_grade, it_module = {}, {}, {}
     links = []
     content = ROOT / "content"
     for path in [content / "curriculum.json", *sorted((content / "subjects").glob("*.json"))]:
         pack = json.loads(path.read_bytes())
         geo_grade.update({t["id"]: t["grade"] for t in pack["topics"] if t["subject"] == "地理"})
+        bio_grade.update({t["id"]: t["grade"] for t in pack["topics"] if t["subject"] == "生物"})
         it_module.update({t["id"]: t["unit"] for t in pack["topics"]
                           if t["subject"] == "信息科技" and t["band"] == "高中"})
         topic_stages.update({t["id"]: (t["subject"], t["band"]) for t in pack["topics"]})
         question_topics.update({q["id"]: q["topic"] for q in pack["questions"] if not q.get("preview")})
         links.extend((e["prerequisite"], e["unlocks"]) for e in pack["links"])
     check_relations(lines, report, topic_stages, links)
-    check_question_tables(geo_grade, it_module, question_topics)
+    check_question_tables(geo_grade, bio_grade, it_module, question_topics)
     topics_by_stage = Counter(topic_stages.values())
     questions_by_stage = Counter(topic_stages[topic] for topic in question_topics.values())
     for name, filename, compulsory, senior in [
@@ -255,7 +272,7 @@ def main(executable):
                        len(direct), coverage[name]["topics"]])
         values = [value for cell in stages[name] for value in cell.split("／")]
         check_counts({name: values}, {name: counts})
-    print("全科总表、十七科分册缺口、同科与跨科关联、九科与其他八科覆盖统计、语数英学段、地理年级与高中信息科技模块题数均与当前数据一致。")
+    print("全科总表、十七科分册缺口、同科与跨科关联、九科与其他八科覆盖统计、语数英学段、地理和生物年级与高中信息科技模块题数均与当前数据一致。")
 
 
 if __name__ == "__main__":

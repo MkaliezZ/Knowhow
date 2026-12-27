@@ -246,6 +246,8 @@ def check_coverage(executable, extra_books=()):
     _, charter, accounting, r773 = partition_books('R773', r771)
     _, household, reports, r774 = partition_books('R774', r773)
     _, tutorials, cloud, remaining = partition_books('R775', r774)
+    # R776 adds only supplements. No original website acquires a page number.
+    companion = list(archived_additions('R776').values())
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
     count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams,
@@ -269,7 +271,7 @@ def check_coverage(executable, extra_books=()):
                 + resolved + alternates + later + other + closed + diagrams + r763_pages
                 + r764_pages + supplements + r766_pages + readings + r767_pages + annual
                 + r768_pages + science_books + arts + geography + philosophy + charter + accounting
-                + household + reports + tutorials + cloud + list(extra_books)):
+                + household + reports + tutorials + cloud + companion + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']

@@ -1,0 +1,125 @@
+{
+  "id": "V034",
+  "topic": "history.historical-paper-footnotes-and-adverse-evidence-revision",
+  "grade": 12,
+  "questions": [
+    "history.historical-paper-footnotes-and-adverse-evidence-revision.r739-rutgers-journal-basic",
+    "history.historical-paper-footnotes-and-adverse-evidence-revision.r739-rutgers-order-transfer"
+  ],
+  "status": "网页未见分页",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "title": "Writing Historical Essays: A Guide for Undergraduates",
+  "authors": [
+    "Matt Matsuda",
+    "John Gillis"
+  ],
+  "documents": {
+    "current": {
+      "url": "https://history.rutgers.edu/academics/undergraduate/writing-historical-essays",
+      "sha256": "0f34e9a938da321971f0535d2292765699ab3ef408c6cb2aea238e8f36520076",
+      "role": "历史系现版网页"
+    },
+    "guide2005": {
+      "url": "http://history.rutgers.edu:80/undergrad/writingguide.htm",
+      "sha256": "2f4ade55f24bd9ad7675bff9f7a44fc5d924ae05b74636cc5e3bdaf51e260d6a",
+      "role": "旧版网页第316行明确标注 for printer friendly version，链接 writingguideprint.htm",
+      "snapshot": "https://web.archive.org/web/20050922051745/http://history.rutgers.edu:80/undergrad/writingguide.htm"
+    },
+    "print2005": {
+      "url": "http://history.rutgers.edu:80/undergrad/writingguideprint.htm",
+      "sha256": "c741781b0ddf872442f96d98eb873362df6fa10694bfae1f8826ae6e52bbadc8",
+      "role": "打印专版的 2005 年快照",
+      "snapshot": "https://web.archive.org/web/20050427174012/http://history.rutgers.edu:80/undergrad/writingguideprint.htm"
+    },
+    "print2007": {
+      "url": "http://history.rutgers.edu:80/undergrad/writingguideprint.htm",
+      "sha256": "0d7edec6f12c9705c72abdf82a84b97b219ba1e77ba874ecca7f599819ee17c7",
+      "role": "同一打印地址的 2007 年快照",
+      "snapshot": "https://web.archive.org/web/20070102094816/http://history.rutgers.edu:80/undergrad/writingguideprint.htm"
+    }
+  },
+  "normalization": "各份 HTML 去标签、解码实体，字母转小写，保留 a–z 和 0–9。自起止锚点截取，含两端。行号指存档源码行，从 1 起算。",
+  "passages": [
+    {
+      "section": "Section 1 · Thesis and Evidence",
+      "begin": "To make a good argument",
+      "end": "standard footnote forms",
+      "lines": {
+        "current": [
+          407,
+          407
+        ],
+        "guide2005": [
+          122,
+          139
+        ],
+        "print2005": [
+          72,
+          88
+        ],
+        "print2007": [
+          72,
+          88
+        ]
+      },
+      "characters": 994,
+      "sha256": "3581785265cce3da2edf52d02ed040a518a492493454a01939135a8ea2bf0b0b",
+      "finding": "用证据支持论点，注明出处便于读者核验。"
+    },
+    {
+      "section": "Section 2 · 3. First Draft",
+      "begin": "Organize your ideas on paper",
+      "end": "what you choose",
+      "lines": {
+        "current": [
+          428,
+          428
+        ],
+        "guide2005": [
+          188,
+          198
+        ],
+        "print2005": [
+          134,
+          143
+        ],
+        "print2007": [
+          134,
+          143
+        ]
+      },
+      "characters": 599,
+      "sha256": "68512889a2d88ec69d795c8fbb4a6ac3857591101a947189c132d4fae75e454f",
+      "finding": "证据与论点冲突时重新审视论点，不能改动证据来迁就论点。"
+    },
+    {
+      "section": "Section 3 · Practical Notes",
+      "begin": "For a book: Jack Horner",
+      "end": "p. 123",
+      "lines": {
+        "current": [
+          455,
+          455
+        ],
+        "guide2005": [
+          304,
+          307
+        ],
+        "print2005": [
+          240,
+          243
+        ],
+        "print2007": [
+          240,
+          243
+        ]
+      },
+      "characters": 186,
+      "sha256": "9a5f350389dea9e6b29fd337cfe20941e3527730aa84b4bf9bfd6c4808ce4781",
+      "finding": "书和期刊文章的脚注例说明出处定位，后者列卷、期、年份和页码。示例中的 123 是引文所在页。"
+    }
+  ],
+  "conclusion": "四份网页中三段文字分别按上述规则比对一致。旧站直接链接的打印专版是连续 HTML，未见固定分页。存档时间不作版次，打印时生成的页码不回填。"
+}

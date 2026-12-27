@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R775（开发版）
+## 当前进度 · R776（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,992 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、548 道诊断题。
+九科图谱收录 **27,434 个知识点**、**157,004 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、548 道诊断题。
+
+**R776 野外测量与资料核对**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip) · [使用说明](handoff/R776/README.md) · [原件与课标](handoff/R776/review.csv) · [待核清单](handoff/R776/remaining.csv)
+
+**高三地理和高一生物新增 6 组 12 题。** 在冰斗剖面上选壁顶与壁脚，再把壁脚换成谷底样点，看看为什么高差会从 300 米变成 340 米。其他题组练习读沙丘调查图、定位照片、核对报道和实习档案、比对匿名筛查记录。另收录地理、化学和历史已有网页练习 5 组，合计 22 题。
+
+本次核实了报纸版面、期刊印刷页和 4 处 PDF 文件页。它们来自另册或不同年份的资料，原网页仍按原版本登记。全科待核 **146 处**，其中理科 **88 处**。英语和数学未改动。
 
 **R775 移动应用与沿岸观云**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip) · [使用说明](handoff/R775/README.md) · [原件与课标](handoff/R775/review.csv) · [科学自测](handoff/R775/science.csv) · [待核清单](handoff/R775/remaining.csv)
 
@@ -457,6 +463,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R776 交接说明](handoff/R776/README.md) · [野外测量与资料核对](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip)
 - [R775 交接说明](handoff/R775/README.md) · [移动应用与沿岸观云](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip)
 - [R774 交接说明](handoff/R774/README.md) · [储能与读表](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip)
 - [R773 交接说明](handoff/R773/README.md) · [调查边界与原文对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip)

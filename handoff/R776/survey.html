@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在冰斗剖面上量一量 · V059</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#153d46;background:#f2f6f5;font:16px/1.6 system-ui,sans-serif}main{max-width:840px;margin:auto;padding:20px}nav,.bar,.metrics{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+a{color:#136655}small,nav{font-size:.86rem;color:#45636b}h1{font-size:clamp(1.45rem,4vw,2rem);margin:18px 0 4px}p{margin:6px 0 12px}
+article{padding:18px;background:white;border:1px solid #cbdedb;border-radius:18px}svg{width:100%;display:block;overflow:visible}text{fill:#16444d;font:600 19px system-ui,sans-serif}g[role=button]{cursor:pointer}
+.dot{stroke:#fff;stroke-width:4;fill:#136655}g[aria-pressed=true] .dot{fill:#b64710;stroke:#ffddbd}g:focus .dot{stroke:#16383d}
+#marks text{paint-order:stroke;stroke:white;stroke-width:6;stroke-linejoin:round}
+button{font:inherit;color:#154752;border:1px solid #93b7b3;border-radius:8px;background:white;padding:8px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #a43d07;outline-offset:2px}
+#points{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}button[aria-pressed=true]{color:white;background:#90401d;border-color:#90401d}button span{font-size:.87rem;display:block}#measurement{margin-top:16px;padding:12px 14px;border-radius:10px;background:#eaf5f3}
+.metrics>div{flex:1 1 175px}.metrics strong{display:block;font-size:1.35rem}#message{font-weight:600;margin:0 0 4px}
+footer{margin-top:14px}#print{border:0;background:#155f58;color:white}
+@media(max-width:570px){main{padding:12px}article{padding:10px}#points{grid-template-columns:1fr 1fr}text{font-size:26px}nav{gap:4px}button{min-height:44px}#measurement{padding:10px}}
+@page{size:A4;margin:15mm}
+@media print{body{background:white;color:black}main{padding:0}nav,.bar button{display:none}article{break-inside:avoid}#points{grid-template-columns:repeat(4,1fr)}button[aria-pressed=true]{background:white;color:#153d46;outline:2px solid}#measurement{border:1px solid}footer:after{content:"测量说明 ___________________________________________________________";display:block;margin-top:2em}}
+</style>
+<main>
+<nav><a href="index.html#V059">← 返回 V059</a><small>高中地理 · 野外实习</small><button id="print">打印剖面</button></nav>
+<h1>在冰斗剖面上量一量</h1>
+<p>沿左侧后壁到冰斗另一侧画一条剖面。点选两个测点，比较它们的垂直高差和水平距离。</p>
+<article>
+<div class="bar"><b>同一高程基准 · 单位米</b><button id="clear">清除选点</button></div>
+<svg id="plot" viewBox="0 0 660 300" role="group" aria-label="冰斗剖面示意，可选择图上四个测点">
+<defs><linearGradient id="soil" x2="0" y2="1"><stop stop-color="#95cbba"/><stop offset="1" stop-color="#e3eee3"/></linearGradient></defs>
+<path d="M0 49H660M0 139H660M0 229H660" fill="none" stroke="#a6c7c9" stroke-dasharray="5 6"/>
+<path d="M0 68L75 49L101 78L139 161L160 192L195 229Q260 254 375 253Q490 256 555 226L615 199L660 199V300H0Z" fill="url(#soil)"/>
+<path d="M0 68L75 49L101 78L139 161L160 192L195 229Q260 254 375 253Q490 256 555 226L615 199L660 199" fill="none" stroke="#186455" stroke-width="4"/>
+<path id="measure" stroke="#993708" stroke-width="4" stroke-dasharray="8 5" fill="none"/>
+<g id="marks"></g>
+</svg>
+<p><small>课堂模拟数据。横距从同一原点向右量，海拔采用同一零点。橙色虚线表示水平与竖直投影。</small></p>
+<div id="points"></div>
+<section id="measurement" aria-live="polite">
+<p id="message"></p>
+<div class="metrics"><div>垂直高差<strong id="height"></strong></div><div>水平距离<strong id="width"></strong></div></div>
+</section>
+</article>
+<footer>试一试，固定壁顶，分别选择壁脚和底部样点。两次量到的高差分别描述哪两处之间的变化？再交换选点顺序，看看读数如何变化。</footer>
+</main>
+<script>
+const get=id=>document.getElementById(id);
+const points=[['A 壁顶',50,1700],['B 壁脚',250,1400],['C 底部样点',550,1360],['D 对侧坡点',950,1450]];
+let chosen=[];
+for(const [i,[name,x,h]] of points.entries()){
+ const b=document.createElement('button');
+ b.innerHTML='<b>'+name+'</b><span>横距 '+x+'</span><span>海拔 '+h+'</span>';
+ get('points').append(b);
+ const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+ const sx=45+0.6*x,sy=49+0.6*(1700-h);
+ g.setAttribute('transform','translate('+sx+' '+sy+')');
+ g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',name+'，横距'+x+'米，海拔'+h+'米');
+ g.innerHTML='<circle r="28" fill="transparent"/><circle class="dot" r="12"/><text text-anchor="middle" y="-20">'+name[0]+'</text>';
+ get('marks').append(g);
+ b.onclick=g.onclick=()=>pick(i);
+ g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();pick(i)}};
+}
+function pick(i){
+ if(chosen.includes(i))chosen=chosen.filter(k=>k!==i);
+ else chosen=chosen.length===2?[i]:chosen.concat(i);
+ draw();
+}
+function draw(){
+ for(const id of ['marks','points'])Array.from(get(id).children).forEach((el,i)=>el.setAttribute('aria-pressed',String(chosen.includes(i))));
+ const [a,b]=chosen.map(i=>points[i]);
+ get('message').textContent=b?a[0]+' ↔ '+b[0]:a?'已选 '+a[0]+'，再选一点':'请选择第一个测点';
+ get('height').textContent=b?Math.abs(a[2]-b[2])+' 米':'—';
+ get('width').textContent=b?Math.abs(a[1]-b[1])+' 米':'—';
+ get('measure').setAttribute('d',b?'M'+(45+0.6*a[1])+' '+(49+0.6*(1700-a[2]))+'H'+(45+0.6*b[1])+'V'+(49+0.6*(1700-b[2])):'');
+}
+get('print').onclick=()=>window.print();
+get('clear').onclick=()=>{chosen=[];draw()};
+draw();
+</script>
+</html>

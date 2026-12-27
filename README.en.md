@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R775 (development)
+## Current status · R776 (development)
 
-The core graph contains **27,434 topics**, **156,992 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 548 diagnostic questions.
+The core graph contains **27,434 topics**, **157,004 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 548 diagnostic questions.
+
+**R776 Field measurements and source checks** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip) · [Guide](handoff/R776/README.md) · [Sources and curriculum](handoff/R776/review.csv) · [Open records](handoff/R776/remaining.csv)
+
+**Twelve new questions in Grade 12 geography and Grade 10 biology.** Select the top and foot of a glacial cirque’s backwall. Move the lower endpoint to the valley floor to see why the height difference changes from 300 to 340 metres. Other exercises cover dune surveys, photo locations, news reports, fieldwork records and anonymous screening data. Five existing pairs in geography, chemistry and history bring the workbook to 22 questions.
+
+The six new readings cite one newspaper page, one numbered journal page and four PDF file pages. These publications and editions have their own references. The original web entries remain open. There are **146 open records**, including **88 in science subjects**. English and mathematics are unchanged.
 
 **R775 Mobile apps and coastal clouds** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip) · [Guide](handoff/R775/README.md) · [Sources and curriculum](handoff/R775/review.csv) · [Science self-checks](handoff/R775/science.csv) · [Open records](handoff/R775/remaining.csv)
 
@@ -457,6 +463,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R776 handoff](handoff/R776/README.md) · [Field measurements and source checks](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip)
 - [R775 handoff](handoff/R775/README.md) · [Mobile apps and coastal clouds](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip)
 - [R774 handoff](handoff/R774/README.md) · [Battery storage and data interpretation](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip)
 - [R773 handoff](handoff/R773/README.md) · [Survey boundaries and source readings](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip)
