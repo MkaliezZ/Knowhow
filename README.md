@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R780（开发版）
+## 当前进度 · R781（开发版）
 
-九科图谱收录 **27,434 个知识点**、**157,024 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、552 道诊断题。
+九科图谱收录 **27,434 个知识点**、**157,034 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、552 道诊断题。
+
+**R781 海山调查与海洋读报**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip) · [使用说明](handoff/R781/README.md) · [题组与课标](handoff/R781/review.csv) · [五份印本](handoff/R781/pages.json) · [报刊对读](handoff/R781/marine.json) · [站位与潜次](handoff/R781/stations.json) · [待核清单](handoff/R781/remaining.csv)
+
+**高三地理新增 5 组 10 题。** 两条断面分别有 12 个和 11 个站位，为什么合起来只有 22 个？打开 `survey.html` 切换断面，再选 137 号潜次，比较同一次下潜中两份样本的采集水深。改变第二潜的模拟路线，两潜合计仍拍 8 帧，取景中心会落在多少个不同的格子里？
+
+加上 3 组机构原网页练习，整包共 **8 组 16 题**。教师可在 `sources.html` 对读 5 份印本和 3 份网页。版号和页码仅用于对应印本。全科仍有 **144 处**待核，其中理科 **88 处**。英语和数学未改动。
 
 **R780 森林光谱与河流水质**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip) · [使用说明](handoff/R780/README.md) · [书影与页码](handoff/R780/images.csv) · [配套题组](handoff/R780/review.csv) · [待核清单](handoff/R780/remaining.csv)
 
@@ -487,6 +493,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R781 交接说明](handoff/R781/README.md) · [海山调查与海洋读报](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip)
 - [R780 交接说明](handoff/R780/README.md) · [森林光谱与河流水质](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip)
 - [R779 交接说明](handoff/R779/README.md) · [地理原页与风向判读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip)
 - [R778 交接说明](handoff/R778/README.md) · [水质图表与财经阅读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip)

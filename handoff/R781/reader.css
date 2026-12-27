@@ -1,0 +1,49 @@
+:root{font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:#12343f;background:#eef4f3;--sea:#006c70;--line:#c3d8d8}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{max-width:56rem;margin:auto;padding:clamp(.75rem,3vw,1.7rem);overflow-wrap:anywhere}
+nav,.links,.controls,footer{display:flex;align-items:center;gap:.6rem 1rem;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--line);padding-bottom:.8rem;font-size:.9rem}
+nav strong{margin-right:auto}
+a{color:var(--sea);text-underline-offset:.22em}
+a:hover{color:#9c4222}
+h1,h2{line-height:1.35;margin:.65em 0 .45em}
+h1{font-size:clamp(1.55rem,4vw,2rem)}
+h2{font-size:clamp(1.18rem,3.8vw,1.4rem)}
+button,select{min-height:2.7rem;background:white;color:inherit;font:inherit;border:1px solid #91b2b3;border-radius:.45rem;padding:.4rem .68rem}
+select{max-width:100%;min-width:0;flex:1}
+button,label,summary,select{cursor:pointer}
+:focus-visible{outline:3px solid #067791;outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}
+#check{background:var(--sea);color:white;border-color:var(--sea)}
+article{border:1px solid var(--line);border-top:4px solid var(--sea);border-radius:.6rem;padding:clamp(.85rem,3vw,1.45rem);background:white;margin:1rem 0;scroll-margin:1rem}
+header,small,.links{font-size:.9rem;color:#41616c}
+.note{padding:.7rem .9rem;margin:.85rem 0;background:#ecf5f3}
+fieldset{margin:1.15rem 0;padding:0;border:none;min-width:0}
+legend{padding:0;margin-bottom:.42rem}
+legend b,.links b{color:#9c4222}
+label{display:flex;gap:.5rem;align-items:baseline;padding:.38rem .55rem;border:1px solid transparent;border-radius:.4rem}
+label:hover{background:#f0f6f5}
+label:has(:checked){background:#e6f5f4;border-color:var(--sea)}
+input{flex-shrink:0;accent-color:var(--sea)}
+details{margin:.55rem 0 0;border-left:3px solid var(--line);padding-left:.8rem}
+summary{color:var(--sea)}
+.links{padding-top:.7rem;border-top:1px solid var(--line)}
+.links a{flex-basis:auto;max-width:100%}
+output{font-weight:600}
+#count{font-variant-numeric:tabular-nums}
+@media(max-width:600px){
+ .controls select{flex:0 0 100%;order:-1}
+ .controls{justify-content:space-between}
+ .links{align-items:flex-start;flex-direction:column}
+}
+@media print{
+ :root{background:white;color:black;font-size:10.5pt}
+ body{max-width:none;padding:0}
+ nav,.controls,footer,summary,.practice .links{display:none}
+ article,fieldset{break-inside:avoid}
+ article{padding:.65rem;border:none;border-top:1px solid}
+ label{padding:.17rem}
+ h1{font-size:15pt}
+ h2{font-size:13pt}
+}

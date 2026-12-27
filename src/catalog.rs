@@ -125,8 +125,10 @@ impl Edition {
         let path = resource.split('?').next().unwrap_or_default();
         let (stem, extension) = path.rsplit_once('.').unwrap_or((path, ""));
         let jpeg = extension.eq_ignore_ascii_case("jpg") || extension.eq_ignore_ascii_case("jpeg");
-        let image =
-            jpeg || extension.eq_ignore_ascii_case("png") || extension.eq_ignore_ascii_case("webp");
+        let image = jpeg
+            || extension.eq_ignore_ascii_case("png")
+            || extension.eq_ignore_ascii_case("webp")
+            || extension.eq_ignore_ascii_case("gif");
         let mut page_fields = fragment
             .split('&')
             .filter_map(|field| field.strip_prefix("page="));
@@ -4160,6 +4162,9 @@ mod tests {
                 "第一章 · 第 12–13 页",
                 true,
             ),
+            ("https://example.org/press.GIF", "印刷第4页", true),
+            ("https://example.org/press.gif#page=4", "第4页", false),
+            ("https://example.org/04.gif", "头版", false),
             ("https://example.org/cover.png", "第三章", false),
             ("https://example.org/cover.png", "第 3 章标题页", false),
             ("https://example.org/view?file=scan.jpg", "第 3 页", false),

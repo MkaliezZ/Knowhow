@@ -1,0 +1,205 @@
+[
+  {
+    "id": "V038",
+    "title": "区分外交公告和两部门合稿",
+    "topic": "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope",
+    "reference": "https://www.mfa.gov.cn/wjdt_674879/sjxw_674887/202505/t20250504_11615424.shtml#News_Body_Txt_A",
+    "reason": "外交部 5 月 4 日公告载明交涉对象和中方表述。次日《澳門時報》首段引新华社，另有国防部回应。报纸是综合报道，第 04 版不能用作外交部公告的印刷页。",
+    "tip": "报纸中的两段话分别由谁发布？交涉发生日与报纸刊发日相同吗？",
+    "primary": "https://www.macautimes.mo/upfile/upload_pic/2025550154068.gif",
+    "printed": 4,
+    "pdf": null,
+    "locator": "《澳門時報》2025 年 5 月 5 日第 04 版右栏，岛屿照片下方。版面缩图用于核对报头、版号和题名，段落文字取自报社同版目录链接的第 76627 号稿。",
+    "file": "macau04.gif",
+    "sha256": "fa3661799644b7632573d61fe3be41179890099f3eafa8559fc37e753fac11fb",
+    "bytes": 128212,
+    "counts_as_original_page": false,
+    "subject": "地理",
+    "edition": "中华人民共和国外交部（外交文件）",
+    "volume": "2025年5月4日中方交涉",
+    "kind": "web",
+    "status": "网页未见分页",
+    "grade": 12,
+    "standard": "moe-senior-geography-2025",
+    "section": "高中选修2 · 海洋地理 · 2.11",
+    "questions": [
+      "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r230-china-basic",
+      "geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope.r230-china-transfer"
+    ],
+    "original": {
+      "url": "https://www.mfa.gov.cn/wjdt_674879/sjxw_674887/202505/t20250504_11615424.shtml#News_Body_Txt_A",
+      "sha256": "1cdc1310ba4bf6d5c8408008a2dcfc7015308a7f2a49c4a7ec476f8f7726b97e",
+      "locator": "2025年5月4日 · News_Body_Txt_A · 亚洲司交涉公告正文",
+      "printed": null,
+      "pdf": null,
+      "file": "V038.html",
+      "bytes": 58947,
+      "title": "外交部亚洲司司长刘劲松就日本民用飞机侵闯我钓鱼岛领空向日方提出严正交涉",
+      "publisher": "中华人民共和国外交部",
+      "date": "2025-05-04",
+      "lines": [
+        275,
+        275
+      ],
+      "characters": 114,
+      "text_sha256": "670df5add1bd06c7bc14c7cc41e4296eb0d98aaefb416b06d53335237185604c"
+    },
+    "publication": "澳門時報",
+    "date": "2025-05-05",
+    "article": "兩部門回應日飛機侵闖我釣魚島領空",
+    "byline": "本報綜合報道",
+    "pixels": [
+      410,
+      620
+    ],
+    "index": {
+      "url": "https://www.macautimes.mo/history.asp?year=2025&month=5&day=5",
+      "lines": [
+        45,
+        46
+      ],
+      "file": "macau0505.html",
+      "sha256": "e4551eab4cd59bf2dbcd79a3ea6a0f628873f05d7a300bbab840dd2df0868e65",
+      "bytes": 10066,
+      "exclude": "仅去除目录 10 个 kuan-num 阅读计数中的十进制数字，保留标签、日期、版面和文章链接。",
+      "stable_sha256": "41e90251dc2e9427bc838de54b734fb401c454b522cf4a6f1f94bb9f3430c872"
+    },
+    "report": {
+      "url": "https://www.macautimes.mo/news-cd.asp?id=76627",
+      "lines": [
+        389,
+        389
+      ],
+      "file": "wk-mo.html",
+      "sha256": "5923de5df501ff244a97aadedb4fdacc56ca5e6378231ab1e4050786490b4651",
+      "bytes": 25310,
+      "characters": 127,
+      "text_sha256": "2489800454045bdf5103b61ccdf0fbc32544298defe7fa7b167b6c200b622812"
+    },
+    "comparison": "两份网页均去标签、还原实体、去空白，保留标点，摘要取 UTF-8。各取首段从“就日本”至段末，按列明的繁简字对转换后 93 字相同。两段开头不同，报纸下一段另列国防部发言人。",
+    "shared_suffix": {
+      "traditional": "駕駛飛機闖釣魚島領駐華館橫嚴權動實採類發將堅決維護國",
+      "simplified": "驾驶飞机闯钓鱼岛领驻华馆横严权动实采类发将坚决维护国",
+      "characters": 93,
+      "text_sha256": "69ad066daff44fc9cd6d2aa29c97e8c89c8859a643a7927d9d60a84f1be4eb35"
+    }
+  },
+  {
+    "id": "V039",
+    "title": "辨认两轮试采各自的时段",
+    "topic": "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost",
+    "reference": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html",
+    "reason": "地调局大事记写明第二轮连续稳定产气 30 天。《钻探工程》按 1 个月记总量 86.14 万立方米、日均 2.87 万立方米，60 天指第一轮。试采量不能当储量。期刊另稿的版页不能替代原网页。",
+    "tip": "看到 60 天和 1 个月时，怎样判断哪个时段可以用来核对第二轮日均产气量？",
+    "primary": "https://tkgc.ijournals.cn/tkgcen/article/pdf/20200424#page=2",
+    "printed": 4,
+    "pdf": 2,
+    "locator": "《钻探工程》2021 年第 48 卷第 1 期，第 4 页左栏上段。第 2 则新闻续文列 2 月 17 日点火、3 月 18 日完成预定目标，随后对比两轮产气量。",
+    "file": "cnmine.pdf",
+    "sha256": "1f2acb4d22f9634d699876afd957b5b95a1435abd377bf756cef788cd9e68a8c",
+    "bytes": 3561614,
+    "counts_as_original_page": false,
+    "subject": "地理",
+    "edition": "中国地质调查局（试采记录）",
+    "volume": "我国海域天然气水合物试采",
+    "kind": "web",
+    "status": "网页未见分页",
+    "grade": 12,
+    "standard": "moe-senior-geography-2025",
+    "section": "高中选修2 · 海洋地理 · 2.5",
+    "questions": [
+      "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r227-hydrate-basic",
+      "geography.marine-mineral-stock-types-accessible-yield-and-ecosystem-cost.r227-hydrate-transfer"
+    ],
+    "original": {
+      "url": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html",
+      "sha256": "eaeb772eb68289fba6ead76ad89dec4a4ced9de75be81d1b836d088f35ed2164",
+      "locator": "试采大事记 · 2020年3月18日第二轮试采段",
+      "printed": null,
+      "pdf": null,
+      "file": "V039.html",
+      "bytes": 6650,
+      "title": "我国海域天然气水合物勘查开采之路",
+      "publisher": "中国地质调查局",
+      "date": null,
+      "lines": [
+        50,
+        90
+      ],
+      "characters": 873,
+      "text_sha256": "1e5d36d7e4dbe46eacbd695ea156b8e093f37273ebc2332d70069b16a09f7593"
+    },
+    "publication": "钻探工程",
+    "date": "2021-01",
+    "article": "2020年探矿工程十大新闻",
+    "byline": "本刊编辑部",
+    "doi": "10.12143/j.ztgc.2021.01.002",
+    "region_pt": [
+      59,
+      573,
+      300,
+      734
+    ],
+    "pdf_pages": 4,
+    "comparison": "网页 ArtBody 取 1999 至 2020 年共 14 条，去标签、还原实体、去空白后以 UTF-8 计算摘要。第 90 行记第二轮试采，3 月 18 日是事件日期，网页未署发布日期。期刊正文用 1 个月，未将其转录为 30 天。"
+  },
+  {
+    "id": "V040",
+    "title": "下潜次数、样品数和物种数",
+    "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+    "reference": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html",
+    "reason": "海洋所原文写近 400 个样品、170 多种生物，另列 22 个断面站位、15 次下潜、41 块岩石和 12 个沉积物站位。早前的英文通讯写 400 和 170，省略近似限定，未列站位。两稿计数范围不同，报纸版号不能移给原文。",
+    "tip": "15 次、近 400 个、170 多种各数的是什么？仅凭英文报道能否复原断面站位数？",
+    "primary": "https://epaper.navhindtimes.in/PageImages/pdf/NAVHINDTIMEPDFMERGER/Merged/06092017-md-ga-all.pdf#page=10",
+    "printed": 12,
+    "pdf": 10,
+    "locator": "The Navhind Times 2017 年 9 月 6 日第 12 版，版面右半部照片下的左侧窄栏。文末署 IANS，正文援引新华社并提及首席科学家徐奎栋。",
+    "file": "nav.pdf",
+    "sha256": "c1775a3329f6de4f76cacaac2ab715a7c6875e7db46e7fe428312804d3cedda1",
+    "bytes": 15275347,
+    "counts_as_original_page": false,
+    "subject": "地理",
+    "edition": "中国科学院海洋研究所（科考原始报道）",
+    "volume": "卡罗琳海山系统多学科调查",
+    "kind": "web",
+    "status": "网页未见分页",
+    "grade": 12,
+    "standard": "moe-senior-geography-2025",
+    "section": "高中选修2 · 海洋地理 · 2.6",
+    "questions": [
+      "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r227-seamount-alt-basic",
+      "geography.deep-sea-observation-platforms-scale-sampling-and-evidence.r227-seamount-alt-transfer"
+    ],
+    "original": {
+      "url": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html",
+      "sha256": "52c0e3ed105e18e035af2167689a2c6537f742e0e5d11671f7c86e78c5e325fa",
+      "locator": "科考报道 · 卡罗琳海山地形图及紧接的调查段",
+      "printed": null,
+      "pdf": null,
+      "file": "V040.html",
+      "bytes": 52092,
+      "title": "卡罗琳海山系统多学科综合调查取得重要进展",
+      "publisher": "中国科学院海洋研究所",
+      "byline": "徐奎栋",
+      "date": "2017-09-26",
+      "lines": [
+        660,
+        660
+      ],
+      "characters": 279,
+      "text_sha256": "d9ecaf97005918fb0ccf8ff1923058ba4eb62e79ca83426dcc14e2733cadcfe1"
+    },
+    "publication": "The Navhind Times",
+    "date": "2017-09-06",
+    "article": "China’s research vessel finishes deep sea exploration",
+    "byline": "IANS",
+    "region_pt": [
+      463,
+      655,
+      582,
+      1013
+    ],
+    "pdf_pages": 18,
+    "comparison": "海洋所网页第 660 行去标签、还原实体、去空白，从“卡罗琳海山地形”图注起至“海山上的珊瑚林”图注前按 UTF-8 取摘要。报纸可对读 8 月 7 日深圳起航、徐奎栋、15 次下潜。报纸的 400 和 170 不能据此改写为原文的精确计数。"
+  }
+]

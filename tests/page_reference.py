@@ -50,7 +50,7 @@ def has_page(entry):
     resource, _, fragment = (entry.get('reference') or '').partition('#')
     path = resource.partition('?')[0]
     fields = [s[5:] for s in fragment.split('&') if s.startswith('page=')]
-    if not path.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
+    if not path.lower().endswith(('.jpg', '.jpeg', '.png', '.webp', '.gif')):
         return any(re.fullmatch(r'[0-9]+', s) and s.strip('0') for s in fields)
     if fields:
         return False

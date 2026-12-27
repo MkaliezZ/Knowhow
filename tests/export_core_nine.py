@@ -1320,7 +1320,7 @@ def review_worklists(table, selected, routes):
             group = 'textbooks'
             action = '核对已定位页与题目的对应关系，分别登记基础题和迁移题。'
         elif links and all(url.scheme in ('http', 'https') and url.hostname and
-                           not url.path.lower().endswith(('.pdf', '.jpg', '.png', '.webp'))
+                           not url.path.lower().endswith(('.pdf', '.jpg', '.png', '.webp', '.gif'))
                            for url in links):
             group = 'web'
             action = '核对发布机构、标题、原节和引用范围。若为网页，保留原节定位，不补造页码。'

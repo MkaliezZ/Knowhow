@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R780 交接说明](../R780/README.md)。执行 `python -B handoff/R780/build.py` 和 `python -B tests/check_r780_sessions.py target/release/jenny-knowledge.exe`。核对七册地理 204 组与 V056 另册 1 组，合计 407 道去重题。师生卷均测光谱切换和六站对读，注意区分网页日期、年报印刷页和分站 PDF 页。全科仍有 144 处待核，其中理科 88 处。英语和数学保持原样。
+> 主分支先读 [R781 海山调查与海洋读报](../R781/README.md)。执行 `python -B handoff/R781/build.py` 和 `python -B tests/check_r781_sessions.py target/release/jenny-knowledge.exe`。核对高三地理新增 5 组 10 题和原网页 3 组 6 题，整包共 8 组 16 题。师生卷均测题组切换、断面、潜次和模拟路线。教师卷另查 5 份印本与 3 份网页，印本页码不可移给原网页。全科待核 144 处，其中理科 88 处。英语和数学保持原样。
+
+> R780 复核可读 [R780 交接说明](../R780/README.md)。执行 `python -B handoff/R780/build.py` 和 `python -B tests/check_r780_sessions.py target/release/jenny-knowledge.exe`。核对七册地理 204 组与 V056 另册 1 组，合计 407 道去重题。师生卷均测光谱切换和六站对读，注意区分网页日期、年报印刷页和分站 PDF 页。全科仍有 144 处待核，其中理科 88 处。英语和数学保持原样。
 
 > R779 复核可读 [R779 交接说明](../R779/README.md)。执行 `python -B handoff/R779/build.py` 和 `python -B tests/check_r779_sessions.py target/release/jenny-knowledge.exe`。全科待核 144 处，理科 88 处，英语和数学保持原样。书影号与印刷页码请分别核对。
 

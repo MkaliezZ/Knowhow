@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海山调查与海洋读报 · $role卷 · R781</title>
+<link rel="stylesheet" href="reader.css">
+</head>
+<body class="practice">
+<nav><strong>高三地理　·　$role卷　·　R781</strong><a href="survey.html">海山调查</a>$links</nav>
+<main>
+<h1>海山调查与海洋读报</h1>
+<div class="controls">
+<select id="which" aria-label="选择题组">$choices</select>
+<button id="prev">上一组</button><span id="count" aria-live="polite"></span><button id="next">下一组</button>
+</div>
+<noscript>请启用 JavaScript 切换题组。</noscript>
+$cards
+<footer>$check<button id="clear">清空本组</button><button id="print">打印本组</button>
+<output id="result" aria-live="polite"></output></footer>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const cards = Array.from(document.querySelectorAll('article'));
+const picker = el('which');
+const result = el('result');
+let active;
+function show() {
+  const i = Math.max(0, cards.findIndex(c => '#' + c.id === location.hash));
+  if (active) active.hidden = true;
+  active = cards[i];
+  active.hidden = false;
+  picker.value = active.id;
+  el('prev').disabled = i === 0;
+  el('next').disabled = i === cards.length - 1;
+  el('count').textContent = (i + 1) + ' / ' + cards.length;
+  result.textContent = '';
+  window.scrollTo(0, 0);
+}
+function go(i) {
+  if (cards[i]) location.hash = cards[i].id;
+}
+picker.onchange = () => go(picker.selectedIndex);
+el('prev').onclick = () => go(cards.indexOf(active) - 1);
+el('next').onclick = () => go(cards.indexOf(active) + 1);
+window.addEventListener('hashchange', show);
+document.querySelector('main').addEventListener('change', () => { result.textContent = ''; });
+el('clear').onclick = () => {
+  active.querySelectorAll('input:checked').forEach(item => { item.checked = false; });
+  active.querySelectorAll('details').forEach(item => { item.open = false; });
+  result.textContent = '';
+};
+if (el('check')) el('check').onclick = () => {
+  let correct = 0, empty = 0;
+  const questions = active.querySelectorAll('fieldset');
+  for (const question of questions) {
+    const picked = question.querySelector('input:checked');
+    if (!picked) empty++;
+    else if (picked.value === question.dataset.key) correct++;
+  }
+  result.textContent = '答对 ' + correct + '　答错 ' + (questions.length - correct - empty) + '　未答 ' + empty;
+};
+let opened = [];
+window.onbeforeprint = () => {
+  if (opened.length) return;
+  opened = Array.from(active.querySelectorAll('details:not([open])'));
+  opened.forEach(x => { x.open = true; });
+};
+window.onafterprint = () => {
+  opened.forEach(x => { x.open = false; });
+  opened = [];
+};
+el('print').onclick = () => window.print();
+show();
+</script>
+</body>
+</html>

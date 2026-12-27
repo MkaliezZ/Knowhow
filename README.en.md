@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R780 (development)
+## Current status · R781 (development)
 
-The core graph contains **27,434 topics**, **157,024 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 552 diagnostic questions.
+The core graph contains **27,434 topics**, **157,034 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 552 diagnostic questions.
+
+**R781 Seamount surveys and marine news** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip) · [Guide](handoff/R781/README.md) · [Practice sets and curriculum](handoff/R781/review.csv) · [Five print sources](handoff/R781/pages.json) · [Press reports](handoff/R781/marine.json) · [Stations and dives](handoff/R781/stations.json) · [Open records](handoff/R781/remaining.csv)
+
+**Five new Grade 12 geography sets add 10 questions.** How can two transects with 12 and 11 stations cover just 22 distinct sites? Switch between the transects in `survey.html`, then select dive 137 to see how one dive can yield records at two depths. Change the route of the second simulated dive. The two dives still yield eight frames. How many different grid cells contain their centers?
+
+Three existing sets based on the original agency web pages bring the workbook to **8 sets and 16 questions**. Teachers can compare five print sources with three web pages in `sources.html`. Page numbers apply only to the corresponding print sources. **144 records** remain open, including **88 in STEM**. English and mathematics are unchanged.
 
 **R780 Forest reflectance and river water quality** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip) · [Guide](handoff/R780/README.md) · [Scans and printed pages](handoff/R780/images.csv) · [Practice sets](handoff/R780/review.csv) · [Open records](handoff/R780/remaining.csv)
 
@@ -487,6 +493,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R781 handoff](handoff/R781/README.md) · [Seamount surveys and marine news](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip)
 - [R780 handoff](handoff/R780/README.md) · [Forest reflectance and river water quality](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip)
 - [R779 handoff](handoff/R779/README.md) · [Geography pages and wind direction](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip)
 - [R778 handoff](handoff/R778/README.md) · [Water quality and cash flow](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip)

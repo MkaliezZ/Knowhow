@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>卡罗琳海山调查 · V040</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#12343f;background:#eef4f3;font:16px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;--sea:#006c70;--rust:#9c4222;--line:#cbdcd9}
+body{margin:0}main{max-width:980px;margin:auto;padding:22px}
+nav,.head,.actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+a{color:var(--sea);text-underline-offset:4px}button,select{font:inherit;color:inherit;background:#fff;border:1px solid #9cb6b6;border-radius:7px;padding:6px 10px;min-height:42px;max-width:100%;cursor:pointer}
+:focus-visible{outline:3px solid #087b97;outline-offset:3px}
+nav,footer,small,.notes,.key{font-size:.89rem;color:#46626b}
+header{border-bottom:1px solid var(--line);padding:14px 0 17px}
+h1,h2,p,figure,dl,dd{margin:0}h1{font-size:clamp(1.55rem,4vw,2.2rem);line-height:1.32}h2{font-size:1.12rem}
+p{margin-top:7px}.head{margin-bottom:10px}section{min-width:0;padding:18px;background:white;border-radius:14px;border:1px solid var(--line)}
+label{font-size:.9rem}select{margin-left:5px}svg{width:100%;height:auto;display:block}svg text{font-family:inherit}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.tag{display:inline-block;color:var(--sea);letter-spacing:.04em;font-weight:650;margin-bottom:5px}
+dl{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:13px 0 9px}
+dl div{padding-left:11px;border-left:3px solid #599995}
+dd{font-size:1.16rem;font-weight:680}dt{color:#456166;font-size:.85rem}
+table{width:100%;font-variant-numeric:tabular-nums;text-align:left;border-collapse:collapse;font-size:.95rem;margin:10px 0}
+td,th{padding:9px 3px;border-bottom:1px solid var(--line)}td:last-child,th:last-child{text-align:right}th{font-size:.87rem;font-weight:600}
+.a{color:var(--sea)}.b{color:var(--rust)}.key{display:flex;gap:6px 16px;flex-wrap:wrap}.key span{font-weight:620}
+#sectionMap{max-width:415px;margin:auto}
+.sim{border-top:4px solid #b45a32}.sim .tag{color:var(--rust)}
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}
+#frames{max-width:450px;margin:auto}
+output,.onpaper{font-weight:650;color:#103e4d}
+footer{margin-top:16px;overflow-wrap:anywhere}
+.onpaper{display:none}
+@media(max-width:730px){
+  main{max-width:530px;padding:12px}.grid,.demo{grid-template-columns:1fr}section{padding:13px}dl{grid-template-columns:1fr 1fr}nav a{padding:8px 0}.actions{gap:5px}
+  table{font-size:.86rem}td,th{padding:7px 1px}.demo{gap:8px}.head label{display:flex;align-items:center;justify-content:space-between;width:100%}
+}
+@page{size:A4;margin:12mm}
+@media print{
+  :root{background:white;font-size:10pt;line-height:1.42}main{padding:0;max-width:none}nav,.head label,footer a{display:none}
+  .onpaper{display:block;font-size:9pt}.grid,.demo{grid-template-columns:1fr 1fr;gap:10pt}
+  .grid{margin:10pt 0}dl{grid-template-columns:repeat(4,1fr);margin:8pt 0}
+  section,header,footer{break-inside:avoid}section{padding:10pt}header{padding:0 0 8pt}h1{font-size:18pt}td,th{padding:5pt 1pt}
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<main>
+<nav><span>V040 · 高中地理</span><div class="actions"><button id="reset" type="button">复位</button><button id="print" type="button">打印当前视图</button></div></nav>
+<header>
+<h1>卡罗琳海山调查</h1>
+<p>在西太平洋的一次调查中，断面经过哪些站？潜器在哪些地方留下记录？先辨认每个数字的单位。</p>
+<dl>
+<div><dt>十字断面</dt><dd>22 个站位</dd></div>
+<div><dt>“发现”号下潜</dt><dd>15 次</dd></div>
+<div><dt>岩石</dt><dd>41 块</dd></div>
+<div><dt>沉积物样品来源</dt><dd>12 个站位</dd></div>
+</dl>
+<p class="notes">中国科学院海洋研究所 2017 年 9 月 26 日的调查报道还提到原位影像，未列影像总帧数。报道写底栖生物样品“近 400 个”，涉及“170 多种”生物。9 月 6 日《The Navhind Times》印刷第 12 页（PDF 第 10 页）的简讯写作 400 份、170 种。对读时保留各自措辞。</p>
+</header>
+<div class="grid">
+<section>
+<small class="tag">实地记录 · 站位</small>
+<div class="head">
+<h2>两条断面</h2>
+<label>显示<select id="section"><option value="all">两条断面</option><option value="A">断面 A</option><option value="B">断面 B</option></select></label>
+<span id="sectionLabel" class="onpaper"></span>
+</div>
+<figure>
+<svg id="sectionMap" viewBox="0 0 368 248" role="img" aria-label="A、B 两条断面站号示意，两条线都经过 0 号站">
+<rect width="368" height="248" rx="10" fill="#edf5f3"/>
+<g id="lineA" color="#006c70" fill="currentColor"></g><g id="lineB" color="#9c4222" fill="currentColor"></g>
+<circle cx="197" cy="141" r="10" fill="#15394b"/><text x="197" y="146" fill="white" font-size="14" text-anchor="middle">0</text>
+</svg>
+<figcaption class="notes">按图 1 的站序重绘，站距拉开，非等比例地图。数字为站号，线表示断面。切换后，哪一个站号始终可见？</figcaption>
+</figure>
+</section>
+<section>
+<small class="tag">实地记录 · 样本</small>
+<div class="head">
+<h2>按潜次查记录</h2>
+<label>潜次<select id="dive"><option value="all">全部摘录</option><option>136</option><option>137</option><option>138</option></select></label>
+<span id="diveLabel" class="onpaper"></span>
+</div>
+<p class="notes">下表只选论文第 5 页的四条 M4 记录。日期为 2017 年 8 月，编号沿用原文。</p>
+<table id="records">
+<thead><tr><th scope="col">日</th><th scope="col">潜次号</th><th scope="col">样本编号</th><th scope="col">水深（米）</th></tr></thead>
+<tbody>
+<tr><td>20</td><td>136</td><td>MBM286940</td><td>1281</td></tr>
+<tr><td>21</td><td>137</td><td>MBM286973</td><td>1309</td></tr>
+<tr><td>21</td><td>137</td><td>MBM286972</td><td>1545</td></tr>
+<tr><td>22</td><td>138</td><td>MBM286970</td><td>1103</td></tr>
+</tbody>
+</table>
+<p>按潜次号和按样本编号分别清点，结果一样吗？表中能直接查到每个样本对应的断面站号吗？</p>
+</section>
+</div>
+<section class="sim">
+<small class="tag">教学模拟 · 自设格网和轨迹</small>
+<div class="head">
+<h2>换一条路线，比较取景范围</h2>
+<label>第二潜<select id="plan"><option value="repeat">沿原路线</option><option value="cross">换向穿过</option></select></label>
+<span id="planLabel" class="onpaper"></span>
+</div>
+<div class="demo">
+<figure>
+<svg id="frames" viewBox="0 0 360 168" role="img" aria-label="两潜的模拟影像格网"></svg>
+<figcaption class="key"><span class="a">● 第一潜</span><span class="b">◆ 第二潜</span><span>浅色底为有影像的格子</span></figcaption>
+</figure>
+<div>
+<output id="coverage" aria-live="polite"></output>
+<p>每个符号代表一帧影像，按取景中心所在格登记。符号稍作错开以便重叠时辨认。每格大小相同，格号仅用于模拟。</p>
+<p>切换第二潜，哪些格子被重复记录？若要估计实际拍到的海底面积，还缺哪些资料？</p>
+</div>
+</div>
+</section>
+<footer>
+<p>站位依据为 Zhao 等（2020）第 2–3 页、图 1 及附表 A1，DOI 10.1002/mbo3.1031。潜次摘自 Zheng 等（2022）第 5 页，DOI 10.3389/fmars.2022.1036914。</p>
+<p><a href="index.html#V040">返回 V040 练习</a></p>
+</footer>
+</main>
+<script>
+'use strict';
+const get=id=>document.getElementById(id);
+const controls=['section','dive','plan'];
+function transect(id,stations,dx,dy){
+  const xy=i=>[197+i*dx,141+i*dy];
+  const start=-stations.indexOf(0);
+  const group=get('line'+id);
+  group.innerHTML='<line x1="'+xy(start)[0]+'" y1="'+xy(start)[1]+'" x2="'+xy(stations.length-1+start)[0]+'" y2="'+xy(stations.length-1+start)[1]+'" stroke="currentColor" stroke-width="1.5"/>';
+  stations.forEach((station,i)=>{
+    if(station===0)return;
+    const [x,y]=xy(start+i);
+    group.innerHTML+='<circle cx="'+x+'" cy="'+y+'" r="4.5"/><text x="'+(x+(dx?0:13))+'" y="'+(y+(dx?-9:2))+'" text-anchor="middle" font-size="14">'+station+'</text>';
+  });
+  group.innerHTML+='<text x="'+(dx?14:172)+'" y="'+(dx?162:18)+'" font-weight="bold" font-size="16">'+id+'</text>';
+}
+transect('A',[16,15,14,13,12,11,0,17,18,19,20,21],29,0);
+transect('B',[10,9,8,7,6,5,0,1,2,3,4],0,21);
+function update(){
+  for(const key of controls){
+    const select=get(key);
+    get(key+'Label').textContent=(key==='dive'?'潜次 · ':'')+select.options[select.selectedIndex].text;
+  }
+  for(const id of ['A','B'])get('line'+id).style.display=['all',id].includes(get('section').value)?'':'none';
+  for(const tr of get('records').tBodies[0].rows)
+    tr.hidden=get('dive').value!=='all'&&tr.cells[1].textContent!==get('dive').value;
+  const first=[5,6,7,8],second=get('plan').value==='repeat'?first:[3,7,11,15];
+  const visited=new Set([...first,...second]);
+  let svg='';
+  for(let i=1;i<=16;i++){
+    const x=4+(i-1)%4*89,y=3+Math.floor((i-1)/4)*41;
+    svg+='<rect x="'+x+'" y="'+y+'" width="87" height="39" rx="4" fill="'+(visited.has(i)?'#c7e9df':'#eef3f5')+'"/><text x="'+(x+7)+'" y="'+(y+24)+'" font-size="13" fill="#3b5562">'+i+'</text>';
+    if(first.includes(i))svg+='<circle cx="'+(x+43)+'" cy="'+(y+20)+'" r="6" fill="#006c70"/>';
+    if(second.includes(i))svg+='<path d="M'+(x+66)+' '+(y+12)+'l8 8 -8 8 -8 -8Z" fill="#9c4222"/>';
+  }
+  get('frames').innerHTML=svg;
+  get('frames').setAttribute('aria-label','第一潜取景格号 '+first.join('、')+'。第二潜取景格号 '+second.join('、'));
+  get('coverage').textContent='模拟两潜共 8 帧，取景中心落在 '+visited.size+' 个不同格子里。';
+}
+for(const key of controls)get(key).addEventListener('change',update);
+get('reset').onclick=()=>{for(const key of controls)get(key).selectedIndex=0;update();};
+get('print').onclick=()=>window.print();
+update();
+</script>
+</body>
+</html>

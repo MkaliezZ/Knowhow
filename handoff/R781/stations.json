@@ -1,0 +1,65 @@
+[
+  {
+    "id": "V040A",
+    "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+    "title": "卡罗琳海山的两个断面在哪里相交？",
+    "primary": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7294315.1/PMC7294315.1.pdf#page=3",
+    "printed": 3,
+    "pdf": 3,
+    "sha256": "878391deb42930615e5b1e60adf86abd0831ff9827967ac2d65a2718a917df23",
+    "file": "7294315.aws.pdf",
+    "citation": "Zhao 等，MicrobiologyOpen，2020，9，e1031",
+    "doi": "10.1002/mbo3.1031",
+    "locator": "第 3 页图 1，左图定位海域，右图按黑点及站号读两条虚线，等深线单位为米。",
+    "reason": "近东西向的 A 断面有 12 个站位，近南北向的 B 断面有 11 个站位。0 站同时落在两条断面上，合计 22 个不同站位。红框内有 10 站，图中黑点表示站位，不表示连续覆盖的观测面。",
+    "tip": "沿 A 断面从西向东读，再沿 B 断面从北向南读。合并两列站号时，哪个点容易重复计算？",
+    "counts_as_original_page": false,
+    "reference": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html",
+    "support": {
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7294315.1/PMC7294315.1.pdf#page=2",
+      "printed": 2,
+      "pdf": 2,
+      "locator": "第 2 页右栏第 2.1 节列航次、日期、船名、站位总数和交点，并分列海山站与远场站。"
+    },
+    "comparison": "论文第 2 页记载科学号 WPOS-M4 航次于 2017 年 8 月 7 日至 9 月 5 日调查卡罗琳海山，船名、海区、日期和断面站位总数与海洋所报道相符。本文图 1 是论文自己的站位图，不能替原报道标页，也不能用这 22 站代替沉积物站位数。",
+    "cruise": "WPOS-M4",
+    "dates": ["2017-08-07", "2017-09-05"],
+    "figure": 1,
+    "transects": {
+      "A": [16, 15, 14, 13, 12, 11, 0, 17, 18, 19, 20, 21],
+      "B": [10, 9, 8, 7, 6, 5, 0, 1, 2, 3, 4]
+    },
+    "shared_station": 0,
+    "inside_box": [0, 1, 2, 3, 5, 6, 11, 12, 17, 18]
+  },
+  {
+    "id": "V040B",
+    "topic": "geography.deep-sea-observation-platforms-scale-sampling-and-evidence",
+    "title": "卡罗琳海山的四条记录涉及几次下潜？",
+    "primary": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.1036914/pdf#page=5",
+    "printed": 5,
+    "pdf": 5,
+    "sha256": "6897a97ea62f62f43aa02e9b908e8901b1e531e62fef78bd190348f987dc12e8",
+    "file": "fd.pdf",
+    "citation": "Zheng 等，Frontiers in Marine Science，2022，9，1036914",
+    "doi": "10.3389/fmars.2022.1036914",
+    "locator": "页脚 05，图 3 下方左栏正文。跳过首行接续的 2016 年记录，按原序读到 Etymology 标题前，取 2017 年 8 月的四条 M4 记录。",
+    "reason": "8 月 21 日的两条记录同属 FX-Dive 137，所列深度分别为 1309 米和 1545 米。加上 20 日的 136 和 22 日的 138，这四条记录涉及三个潜次。不能据此推算各次下潜的完整轨迹。",
+    "tip": "先圈出日期和海山区都符合的记录，再对照 FX-Dive 编号。深度不同的记录一定来自不同潜次吗？",
+    "counts_as_original_page": false,
+    "reference": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html",
+    "support": {
+      "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.1036914/pdf#page=2",
+      "printed": 2,
+      "pdf": 2,
+      "locator": "页脚 02，右栏和图 1 将 M4 列入卡罗琳海山区，并说明调查船为科学号，潜器为发现号。"
+    },
+    "comparison": "论文涉及 2014 至 2019 年多个海区。所列四条记录的海区、船和潜器与海洋所报道相符，日期落在该次航程内。该页只列部分记录，不能独立核出报道所说的全航次 15 次下潜。页码仅属这篇论文。",
+    "records": [
+      {"date": "2017-08-21", "dive": 137, "depth_m": 1309},
+      {"date": "2017-08-21", "dive": 137, "depth_m": 1545},
+      {"date": "2017-08-20", "dive": 136, "depth_m": 1281},
+      {"date": "2017-08-22", "dive": 138, "depth_m": 1103}
+    ]
+  }
+]
