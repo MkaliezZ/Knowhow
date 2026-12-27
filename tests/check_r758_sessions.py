@@ -14,7 +14,7 @@ from check_r729_sessions import reject
 from check_r731_sessions import saved
 from check_r740_sessions import start
 from check_r745_sessions import CURRENT_GAPS, check_coverage
-from r761_placements import before_r761
+from r761_placements import before_r761, before_r789
 from test_r758_geography import DIAOYU, NANSHA, SECTION, STANDARD, WHITE_PAPER
 
 
@@ -66,8 +66,8 @@ def records():
                 or key not in clause['topics']):
             raise ValueError(f'{key}: wrong ocean geography {number} reference')
         reference = f'https://www.dljs.net/uploads/allimg/rjxx2/{figure}.jpg' if figure else reading['print']['url']
-        book, = [e for e in topic['editions'] if e['reference'] == reference
-                 and e.get('diagnostic_questions') == pair]
+        (index, book), = [(i, e) for i, e in enumerate(before_r789(topic))
+                          if e['reference'] == reference and e.get('diagnostic_questions') == pair]
         if figure and ((book['name'], book['volume']) != (marine['edition'], marine['volume'])
                        or f' · 书影{figure} · ' not in book['chapter'] or '未见印刷页脚' not in book['location']):
             raise ValueError(f'{key}: expected an image number, not a verified page')
@@ -81,7 +81,7 @@ def records():
                     or bool(q.get('transfer')) != bool(step) or clause['questions'].count(qid) != 1):
                 raise ValueError(f'{qid}: wrong chapter pair or missing {number} registration')
             selected[qid] = q
-        cases.append(dict(topic=key, title=topic['title'], edition=book, subject='地理',
+        cases.append(dict(topic=key, title=topic['title'], edition=topic['editions'][index], subject='地理',
                           grade=12, clause=number, image=figure))
     return rows, cases, selected
 

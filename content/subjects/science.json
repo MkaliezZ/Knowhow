@@ -18434,9 +18434,13 @@
           "grade": 12,
           "chapter": "第二章 太阳系与地月系",
           "unit": "第三节 月相和潮汐变化",
-          "location": "跨学科佐证。网页图 59 的图 2.28 展示水位随时间的变化。旧链接图 60 解释引潮力。书影未显示印刷页脚，版本和印刷页待核。香港站的逐小时记录另据观测资料。",
-          "reference": "https://www.dljs.net/uploads/allimg/rjxx1/59.jpg",
-          "reader": "https://www.dljs.net/dlkb/431/16168_4.html"
+          "location": "印刷第59页（PDF第59页）。第二章第三节“潮汐及其变化”图 2.28 表示海水水位反复涨落。示意图没有测站或小时刻度，题中数值为课堂设例。",
+          "reference": "https://geo.imnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1955392731&wbfileid=67A2E542F0955BDD42B6A3A0E740AC59#page=59",
+          "reader": "https://www.dljs.net/dlkb/431/16168_4.html",
+          "diagnostic_questions": [
+            "science.ephemeral-tide-repeat-record.r789-v205-basic",
+            "science.ephemeral-tide-repeat-record.r789-v205-transfer"
+          ]
         },
         {
           "name": "香港潮位站观测资料（小学科学拓展）",
@@ -117919,6 +117923,38 @@
       "correct": 1,
       "hint": "沿途的位置有没有改变？流动这一点能单独判断水体类型吗？",
       "feedback": "地下水也能流动。按记录地点分类，岩层中的水和地表河道中的水属于不同水体。同一股水可以从一种水体进入另一种。"
+    },
+    {
+      "id": "science.ephemeral-tide-repeat-record.r789-v205-basic",
+      "topic": "science.ephemeral-tide-repeat-record",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "一幅潮汐示意图以横轴表示时间、纵轴表示相对水位。曲线连续几次升高又回落，中间画有省略号，横轴没有钟点。图中哪条信息可以直接读出？",
+      "options": [
+        "水位有反复升降的变化",
+        "每两个波峰之间正好相隔六小时",
+        "省略号所占的时间内水面一直平静"
+      ],
+      "correct": 0,
+      "hint": "沿时间轴看曲线的起伏，再看轴上有没有标明单位和时刻。",
+      "feedback": "曲线多次上升又下降，说明水位反复涨落。横轴没有标出具体钟点，省略号也没有给出那段时间的读数。"
+    },
+    {
+      "id": "science.ephemeral-tide-repeat-record.r789-v205-transfer",
+      "topic": "science.ephemeral-tide-repeat-record",
+      "transfer": true,
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "同一潮位站用同一把标尺记录两天的水位。甲日最高 245 厘米、最低 65 厘米，乙日最高 261 厘米、最低 121 厘米。比较两天各自的最高和最低水位之差，哪个结论有数据支持？",
+      "options": [
+        "乙日最高水位更高，所以乙日高低差较大",
+        "只要比较两天的最低水位就能算出高低差",
+        "甲日高低差为 180 厘米，比乙日大 40 厘米"
+      ],
+      "correct": 2,
+      "hint": "分别在每一天内用最高读数减最低读数。",
+      "feedback": "按题设比较每天最高和最低读数，甲日相差 245 − 65 = 180 厘米，乙日相差 261 − 121 = 140 厘米。最高读数较大的一天，高低差可以较小。"
     }
   ]
 }

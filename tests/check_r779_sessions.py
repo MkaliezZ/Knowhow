@@ -20,7 +20,7 @@ def records():
             or [bank[q]['correct'] for q in row['questions']] != [1, 2]):
         raise ValueError('Incorrect IMF edition or exercise')
     geo, questions = geography_records()
-    if not {None, 19, 41} <= {r['printed'] for r, _, _ in geo}:
+    if not {None, 19, 41} <= {r['archived_printed'] for r, _, _ in geo}:
         raise ValueError('Expected unnumbered scans and independently checked printed pages')
     return geo + cases, questions | bank
 

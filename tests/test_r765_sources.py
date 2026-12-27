@@ -5,6 +5,8 @@ import os
 from pathlib import Path
 import unittest
 
+from r761_placements import before_r789
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R765'
@@ -69,7 +71,7 @@ class Sources(unittest.TestCase):
             self.digest('tide/' + image, source['sha256'])
             self.digest('tide/' + index, source['index_sha256'])
         topic, = [t for t in read(ROOT / 'content/subjects/science.json')['topics'] if t['id'] == old['topic']]
-        edition, = [e for e in topic['editions'] if (e['name'], e['volume']) == (old['edition'], old['volume'])]
+        edition, = [e for e in before_r789(topic) if (e['name'], e['volume']) == (old['edition'], old['volume'])]
         self.assertEqual(edition['reference'], 'https://www.dljs.net/uploads/allimg/rjxx1/59.jpg')
         self.assertFalse(edition.get('diagnostic_questions'))
 

@@ -12,7 +12,7 @@ from archive_placements import (SCIENCE_CORRECTION, SCIENCE_REFERENCES, before_r
                                 current_tide_entry)
 from export_core_practice import safe
 from page_reference import has_page
-from r761_placements import before_r767, before_r783
+from r761_placements import before_r767, before_r783, before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -145,6 +145,8 @@ class VolumeReview(unittest.TestCase):
                                'V196', 'V197', 'V198', 'V202', 'V203'):
                 # Undo R783's seven catalogue locators and R786's five platform locators.
                 topic = dict(topic, editions=before_r783(topic))
+            elif row['subject'] == '思想政治':
+                topic = dict(topic, editions=before_r788(topic))
             if row['id'] == 'V086':
                 self.assertEqual((classic['topic'], classic['previous'], classic['previous_status']),
                                  (k, row['reference'], 404))

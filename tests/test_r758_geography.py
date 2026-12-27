@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 import unittest
 
+from r761_placements import before_r789
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DIAOYU = 'geography.diaoyu-dispute-dated-diplomatic-sources-and-claim-scope'
@@ -60,7 +62,7 @@ class R758Geography(unittest.TestCase):
                 topic = self.topics[key]
                 self.assertEqual((topic['source'], topic['grade']), (STANDARD, 12))
                 self.assertIn(key, self.clause['topics'])
-                entries = [e for e in topic['editions'] if e['reference'] == image['url']]
+                entries = [e for e in before_r789(topic) if e['reference'] == image['url']]
                 exercise, = [e for e in entries if e.get('diagnostic_questions')]
                 self.assertEqual(exercise['volume'], '选修2 海洋地理')
                 qid = key + '.marine-84-basic'
@@ -100,7 +102,7 @@ class R758Geography(unittest.TestCase):
         self.assertEqual(other['printed'], 5)
         self.assertIn('节首页', other['locator'])
         self.assertIn('课堂模拟资料', record['scope'])
-        book, = [e for e in self.topics[OCEAN]['editions'] if e['reference'] == scan['url']]
+        book, = [e for e in before_r789(self.topics[OCEAN]) if e['reference'] == scan['url']]
         self.assertEqual((book['volume'], book['grade']), ('选修2 海洋地理', 12))
         self.assertIn('未见印刷页脚', book['location'])
         self.assertNotRegex(book['location'], r'印刷第\s*8\s*页')

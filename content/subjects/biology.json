@@ -14368,6 +14368,21 @@
             "biology.protected-species-observation-and-reporting.r158-fujian-forestry-basic",
             "biology.protected-species-observation-and-reporting.r158-fujian-forestry-transfer"
           ]
+        },
+        {
+          "name": "济南版生物学（平台教材）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第八单元 生物与环境",
+          "chapter": "第三章 生物多样性是人类生存和发展的基础 · 第二节 保护生物多样性是每个人的责任 · 国家植物园与调查报告",
+          "location": "印刷第120页（国家平台第129图）。学业检测第2题以国家植物园为例辨认保护方式。页末“进度提醒”要求查阅法规，记录调查过程、结果及保护建议。具体植物、样地和调查情境为课堂设例。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/419f1199-3dfc-48fd-816f-76c465725d09.t/zh-CN/1772437403356/transcode/image/129.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=419f1199-3dfc-48fd-816f-76c465725d09&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "biology.protected-species-observation-and-reporting.r789-v135-basic",
+            "biology.protected-species-observation-and-reporting.r789-v135-transfer"
+          ]
         }
       ]
     },
@@ -221576,6 +221591,38 @@
       "correct": 2,
       "hint": "阴性这一组有可供对照的核实结果吗？",
       "feedback": "阳性组中有12−9＝3条与核实结果不符。阴性组缺少核实结果，不能把未知数填成零。"
+    },
+    {
+      "id": "biology.protected-species-observation-and-reporting.r789-v135-basic",
+      "topic": "biology.protected-species-observation-and-reporting",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "植物园公布的记录写明，园内一株珍稀植物来自外地山谷，现由园方在原生境外保护。读完这条记录，可以在观察卡上写下哪项结论？",
+      "options": [
+        "这株植物属于就地保护，园址就是它的原生境",
+        "这株植物属于迁地保护，记录说明了它的来源和保存地点",
+        "这株植物已在园外山地形成稳定的野生种群"
+      ],
+      "correct": 1,
+      "hint": "比较原生境和记录中的保护地点。",
+      "feedback": "植物离开原生境后在植物园得到保护，属于迁地保护。园内保存记录不能证明园外已有野生种群。"
+    },
+    {
+      "id": "biology.protected-species-observation-and-reporting.r789-v135-transfer",
+      "topic": "biology.protected-species-observation-and-reporting",
+      "transfer": true,
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "班级调查一处湿地的野生植物。一次巡看发现岸边有几处新土坑，群聊里有人说“受保护的植物被挖走了”。怎样写调查报告，才能区分观察结果、核查依据和保护建议？",
+      "options": [
+        "把群聊消息列为调查结果，按土坑数填写受保护植物的损失株数",
+        "查到当地有保护名录，就把所见土坑全部记作违规采挖证据",
+        "记下巡看时间、范围和土坑现象，查当地适用的名录和法规，建议管理人员核实原因"
+      ],
+      "correct": 2,
+      "hint": "想一想，现场看到了什么，还有哪些说法需要另找证据。",
+      "feedback": "土坑是观察所得。名录和法规提供核查依据，但不能证明土坑形成的原因或涉及哪种植物。写明调查范围并提出复核建议，能保留事实和推断的区别。"
     }
   ]
 }

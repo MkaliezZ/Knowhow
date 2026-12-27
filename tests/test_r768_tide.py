@@ -7,6 +7,8 @@ import re
 import unittest
 from urllib.parse import urljoin, urlsplit
 
+from r761_placements import before_r789
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R768'
@@ -48,7 +50,7 @@ class Tide(unittest.TestCase):
         for name in ('pages', 'alternates'):
             self.assertNotIn('V205', {x['id'] for x in load(HERE / (name + '.json'))})
         topic, = [t for t in load(ROOT / 'content/subjects/science.json')['topics'] if t['id'] == row['topic']]
-        book, = [e for e in topic['editions'] if e['reference'] == row['reference']]
+        book, = [e for e in before_r789(topic) if e['reference'] == row['reference']]
         self.assertEqual((book['name'], book['volume'], book['grade']), (row['edition'], row['volume'], 12))
         self.assertIn('图 2.28', book['location'])
         self.assertNotIn('印刷第', book['location'])

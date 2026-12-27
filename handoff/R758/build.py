@@ -84,6 +84,10 @@ def selections(rows):
         topics.update({t['id']: t for t in data['topics']})
         bank.update({q['id']: dict(transfer=False) | q for q in data['questions']})
         standards.update(read(CONTENT / 'standards' / (stem + '.json')))
+    before_r789 = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['before_r789']
+    for topic in topics.values():
+        if topic['subject'] == '地理':
+            topic['editions'] = before_r789(topic)
     pages = {p['id']: p for p in geography(topics)}
     for batch in (748, 749, 753, 754, 755, 757):
         for p in read(HERE.parent / f'R{batch}/alternates.json'):

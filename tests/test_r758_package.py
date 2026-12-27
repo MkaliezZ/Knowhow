@@ -9,6 +9,8 @@ import re
 import unittest
 from zipfile import ZipFile
 
+from r761_placements import before_r789
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R758'
@@ -76,7 +78,7 @@ class R758Package(unittest.TestCase):
             cls.bank.update((q['id'], q) for q in pack['questions'] if q['id'] in wanted)
             del pack
         for code, (key, pair, _, _) in cls.pairs.items():
-            book, = [e for e in cls.topics[key]['editions'] if e.get('diagnostic_questions') == pair]
+            book, = [e for e in before_r789(cls.topics[key]) if e.get('diagnostic_questions') == pair]
             cls.books[code] = book
         with ZipFile(PACK) as archive:
             cls.names = archive.namelist()

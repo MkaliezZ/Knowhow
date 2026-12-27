@@ -5,6 +5,8 @@ import os
 from pathlib import Path
 import unittest
 
+from r761_placements import before_r789
+
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = os.environ.get('R785_EVIDENCE')
@@ -37,7 +39,7 @@ class TideImages(unittest.TestCase):
         self.assertIn('不能确定图2.28的印次或页脚', self.doc['note'])
         self.assertIn('日期字段不代表出版时间', self.doc['note'])
         target, = [t for t in read('content/subjects/science.json')['topics'] if t['id'] == row['topic']]
-        ed, = [e for e in target['editions'] if (e['name'], e['volume']) == (row['edition'], row['volume'])]
+        ed, = [e for e in before_r789(target) if (e['name'], e['volume']) == (row['edition'], row['volume'])]
         self.assertEqual((ed['reference'], ed['grade']), (image['url'], 12))
         self.assertIn('图 2.28', ed['location'])
         self.assertNotIn('diagnostic_questions', ed)

@@ -44,6 +44,7 @@ PLACEMENTS = {
              'V160': (3, 12), 'V161': (7, 29), 'V162': (4, 57), 'V163': (7, 36),
              'V164': (5, 54), 'V165': (3, 97), 'V166': (6, 80), 'V167': (6, 77),
              'V168': (8, 76), 'V169': (3, 3), 'V170': (4, 79)},
+    'R789': {'V051': (7, 13), 'V135': (4, 120)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -113,6 +114,8 @@ SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
 
 @cache
 def additions(release='R761'):
+    if release == 'R789':
+        return _pages_r789()
     if release in ('R780', 'R781', 'R782', 'R783', 'R787'):
         # New readings, not resolutions of the remaining original-source gaps.
         pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
@@ -300,6 +303,8 @@ R784_UNITS = {
 @cache
 def _locations(release):
     """Pin pre-update entries, including the explicit unit and lesson corrections."""
+    if release == 'R789':
+        return _scans_r789()
     if release == 'R788':
         return _web_r788()
     count, topics, digest = {
@@ -391,8 +396,68 @@ def _web_r788():
     return changes
 
 
-def before_r788(topic):
+def _pages_r789():
+    gaps = {r['id']: r for r in json.loads((HANDOFF / 'R785/remaining.json').read_bytes())}
+    pages = json.loads((HANDOFF / 'R789/pages.json').read_bytes())
+    # Only V205 gained a pair in its existing slot. The others use new books.
+    expected = dict(PLACEMENTS['R789'], V205=(1, 59))
+    if len(pages) != len(expected) or {p['id'] for p in pages} != expected.keys():
+        raise ValueError('Unexpected R789 readings')
+    for page in pages:
+        code = page['id']
+        gap = gaps[code]
+        original = code == 'V205'
+        pair = [f"{gap['topic']}.r789-{code.lower()}-{mode}" for mode in ('basic', 'transfer')]
+        if ((page['index'], page['printed']) != expected[code]
+                or (page['topic'], page['subject']) != (gap['topic'], gap['subject'])
+                or ((page['name'], page['volume']) == (gap['edition'], gap['volume'])) != original
+                or page['counts_as_original_page'] is not original or page['original'] != code
+                or page['questions'] != pair or page['new'] is not True):
+            raise ValueError(f'{code}: wrong R789 reading, source or pair')
+    return {p['id']: p for p in pages}
+
+
+def _scans_r789():
+    """Recover the R780 image records without treating file numbers as folios."""
+    rows = json.loads((HANDOFF / 'R789/changes.json').read_bytes())
+    prior = sorted((r['topic'], r['index'], r['previous']) for r in rows)
+    baseline = json.dumps(prior, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
+    # Four placements at rjxx3/76 and one at rjxx5/63 keep their original scans.
+    if len(rows) != 331 or sha256(baseline.encode()).hexdigest() != 'f5f46a1c3d0124bcc7404f768180cc0599f6d93001ddead14f22adc0e60dc7f4':
+        raise ValueError('R789 must preserve the 331 previous science and geography entries')
+    tide = additions('R789')['V205']
+    changes = {}
+    for row in rows:
+        key, index = row['topic'], row['index']
+        old, new = row['previous'], row['current']
+        expected = dict(old, location=new['location'], reference=new['reference'])
+        if key == tide['topic']:
+            if ((index, row['printed'], row['pdf'], new['grade']) != (1, 59, 59, 12)
+                    or any(tide[k] != new[k] for k in ('location', 'reference', 'unit', 'chapter', 'reader'))):
+                raise ValueError('V205: expected the original tide reading on page 59')
+            expected['diagnostic_questions'] = tide['questions']
+        entries = changes.setdefault(key, {})
+        # The original filenames in elective 7 include 04.jpg and 05.jpg.
+        scan = re.fullmatch(r'https://www\.dljs\.net/uploads/allimg/rjxx([1-7])/(\d+)\.jpg', old['reference'])
+        if (index in entries or new != expected
+                or row['subject'] != ('科学' if key == tide['topic'] else '地理')
+                or not scan or (int(scan[1]), int(scan[2])) != (row['book'], row['image'])
+                or not new['reference'].endswith(f"#page={row['pdf']}")
+                or not new['location'].startswith(f"印刷第{row['printed']}页")):
+            raise ValueError(f'{key}: invalid R789 page mapping at {index}')
+        entries[index] = (old, new)
+    return changes
+
+
+def before_r789(topic):
     books = topic['editions'].copy()
+    if topic['id'].startswith(('geography.', 'science.')):
+        _restore_locations('R789', topic['id'], books)
+    return _without_readings('R789', topic, books)
+
+
+def before_r788(topic):
+    books = before_r789(topic)
     _restore_locations('R788', topic['id'], books)
     return books
 

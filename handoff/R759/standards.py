@@ -4,6 +4,7 @@ from html import escape
 import io
 import json
 from pathlib import Path
+from runpy import run_path
 from string import Template
 
 
@@ -20,6 +21,22 @@ BOOKS = {
 STAGES = {'第一学段': '1–2', '第二学段': '3–4', '第三学段': '5–6', '第四学段': '7–9'}
 HEADER = ('课标编号', '课标', '学段', '课标条目', '学习目标', '印刷起页', '印刷末页', 'PDF起页', 'PDF末页',
           '首页链接', '末页链接', '知识点数', '题目数', '知识点编号', '题目编号')
+
+
+def restore_r789(clauses, standard):
+    """Restore the science and geography clause endings before R789."""
+    pages = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['additions']('R789')
+    for page in reversed(list(pages.values())):
+        if page['standard'] != standard:
+            continue
+        clause, = [c for c in clauses if c['section'] == page['section']]
+        if (page['topic'] not in clause['topics'] or page['standard_pages'] != clause['printed_pages']
+                or page['standard_reference'] != clause['reference']
+                or clause['questions'][-2:] != page['questions']):
+            raise ValueError('Unexpected R789 curriculum pair for ' + page['id'])
+        del clause['questions'][-2:]
+    if any('.r789-' in q for c in clauses for q in c['questions']):
+        raise ValueError(f'Unexpected additional R789 curriculum pair in {standard}')
 
 
 def restore_r787(clauses, standard):
@@ -264,6 +281,8 @@ def records(*, archived=False):
         clauses = json.loads((CATALOG / (stem + '.json')).read_bytes())[code]
         if len(clauses) != expected:
             raise ValueError(f'{code}: expected {expected} clauses')
+        if archived and stem in ('science', 'geography'):
+            restore_r789(clauses, code)
         if archived and code in (SCIENCE, IT):
             restore_r787(clauses, code)
         if archived and code == SCIENCE:

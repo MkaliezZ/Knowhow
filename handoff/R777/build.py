@@ -7,6 +7,7 @@ import io
 import json
 from functools import cache
 from pathlib import Path
+from runpy import run_path
 from string import Template
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
@@ -61,6 +62,7 @@ def archived_entry(entry, scan):
 
 
 def records(scans=None, *, expected=(202, 328, 196, 389)):
+    before_r789 = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['before_r789']
     archived = scans is None
     if archived:
         scans = read(HERE / 'scans.json')
@@ -79,7 +81,7 @@ def records(scans=None, *, expected=(202, 328, 196, 389)):
     for scan in scans:
         for p in scan['placements']:
             t = topics[p['topic']]
-            e = t['editions'][p['index']]
+            e = before_r789(t)[p['index']]
             if archived:
                 e = archived_entry(e, scan)
             if (e['reference'], e.get('reader')) != (scan['reference'], scan['reader']):

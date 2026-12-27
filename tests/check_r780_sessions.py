@@ -3,7 +3,7 @@ import argparse
 from pathlib import Path
 
 from check_r745_sessions import ROOT, exercise, page_records, read
-from check_r777_sessions import BOOKS
+from check_r777_sessions import BOOKS, live_scan
 from r761_placements import PLACEMENTS, additions, before_r780
 
 
@@ -26,6 +26,7 @@ def records():
         old = before_r780(topics[key])
         if len(old) != (2 if code == 'G4-57-1' else row['index']):
             raise ValueError(f'{code}: unexpected prior edition count')
+    pages = [live_scan(topics[r['topic']], r) if r['book'] else r for r in pages]
     printed = {code: page for code, (_, page) in PLACEMENTS['R780'].items()}
     cases, bank = page_records(pages, books, printed, {'地理': 'geography'}, set(), 9,
                                shared_topic=('G4-55-1', 'G4-57-1'))

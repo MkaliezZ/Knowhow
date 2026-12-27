@@ -47,7 +47,7 @@ R767 = {'V098': ('思想政治', 11, 11, 11), 'V217': ('艺术', 93, 10, 12),
 R767_ALTERNATES = {'V206': ('科学', 16, 6, 6)}
 R768 = {'V007': ('体育与健康', 34, 2)}
 R768_ALTERNATES = {'V157': ('科学', 115, 8), 'V158': ('科学', 90, 8), 'V167': ('科学', 105, 4)}
-CURRENT_GAPS = 143
+CURRENT_GAPS = 142
 
 
 def partition():
@@ -297,23 +297,30 @@ def check_coverage(executable, extra_books=()):
     companion = list(archived_additions('R776').values())
     _, ifrs, _, r778 = partition_books('R778', remaining_r777(r775))
     _, imf, _, r779 = partition_books('R779', r778)
-    journal, remaining = remaining_r785(r779)
+    journal, r785 = remaining_r785(r779)
+    remaining = read(ROOT / 'handoff/R789/remaining.json')
+    tide, = [r for r in r785 if r['id'] == 'V205']
+    current = archived_additions('R789')['V205']
+    if (remaining != [r for r in r785 if r['id'] != 'V205']
+            or (tide['kind'], tide['subject'], tide['topic']) !=
+               ('pending', '科学', 'science.ephemeral-tide-repeat-record')
+            or not tide['reference'].endswith('/rjxx1/59.jpg')
+            or (current['grade'], current['topic_grade'], current['pdf']) != (12, 6, 59)):
+        raise ValueError('R789 must resolve only V205, keeping the other 142 gaps in order')
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
     count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams,
                                 r763_pages, r764_pages, r766_pages, r767_pages, r768_pages, arts, philosophy,
-                                charter, household, tutorials, ifrs, imf, journal)))
+                                charter, household, tutorials, ifrs, imf, journal, [current])))
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count == CURRENT_GAPS or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
 
-    # The science placement uses an unnumbered illustration. Geography has a
-    # separate entry for this same volume and must not supply its page count.
-    tide, = [r for r in remaining if r['id'] == 'V205']
+    # Count the science pair independently from geography in the same book.
     book = by_book['科学', tide['edition'], tide['volume']]
-    if (book['registered_topics'] != 1 or book['with_page_reference'] != 0
-            or book['with_page_anchored_practice'] != 0 or book['missing_practice_topic_ids'] != [tide['topic']]):
-        raise ValueError('V205: expected one science topic with no verified printed page or pair')
+    if (book['registered_topics'] != 1 or book['with_page_reference'] != 1
+            or book['with_page_anchored_practice'] != 1 or book['missing_practice_topic_ids'] != []):
+        raise ValueError('V205: expected exactly one science topic with its own printed page and pair')
     pages = read(ROOT / 'handoff/R745/pages.json')
     if len(pages) != 9 or {row['id'] for row in pages} != PRINTED.keys():
         raise ValueError('Expected the nine resolved R745 placements')
@@ -405,21 +412,21 @@ def run(executable):
     exercise(executable, 'R745', cases, bank)
 
 
-def exercise(executable, release, cases, bank, *, extra_books=()):
+def exercise(executable, release, cases, bank, *, extra_books=(), owner_key=lambda row: row['subject']):
     gaps = check_coverage(executable, extra_books)
     sessions = {}
     with tempfile.TemporaryDirectory() as directory, patch('check_r689_sessions.tempfile') as storage:
         storage.TemporaryDirectory.side_effect = lambda: nullcontext(directory)
         with serve(executable) as api:
-            subjects = sorted({row['subject'] for row, _, _ in cases})
-            owners = {s: api('learners', nickname=release + ' ' + s)['id'] for s in subjects}
+            keys = sorted({owner_key(row) for row, _, _ in cases})
+            owners = {s: api('learners', nickname=release + ' ' + s)['id'] for s in keys}
             for row, grade, wrong_grade in cases:
                 scope = dict(subject=row['subject'], grade=grade, edition=row['name'],
                              volume=row['volume'], unit=row['chapter'])
                 exclude(api, scope, grade=wrong_grade)
                 # start checks chapter search, rejects stale scopes and out-of-turn
                 # answers, then submits the basic question and pauses at transfer.
-                result = start(api, owners[row['subject']], row, grade, wrong_grade, bank)
+                result = start(api, owners[owner_key(row)], row, grade, wrong_grade, bank)
                 sid = result[3]['id']
                 if sid in sessions:
                     raise ValueError(f'Duplicate session {sid}')

@@ -3,7 +3,8 @@ import argparse
 from pathlib import Path
 
 from check_r745_sessions import ROOT, exercise, page_records, read
-from page_reference import has_page
+from page_reference import has_page, page_numbers
+from r761_placements import before_r789
 
 
 HERE = ROOT / 'handoff/R777'
@@ -49,13 +50,26 @@ def check_tide(scan):
     key = 'science.ephemeral-tide-repeat-record'
     topic, = [t for t in read(ROOT / 'content/subjects/science.json')['topics'] if t['id'] == key]
     item, = [p for p in scan['placements'] if p['topic'] == key]
-    book = topic['editions'][item['index']]
+    book = before_r789(topic)[item['index']]
     if (len(gaps) != 146 or (tide['subject'], tide['topic']) != ('科学', key)
             or (tide['edition'], tide['volume']) != BOOKS[1]
             or (book['name'], book['volume']) != BOOKS[1]
             or not tide['reference'] == scan['reference'] == book['reference']
             or book.get('reader') != scan['reader'] or book.get('diagnostic_questions') or has_page(book)):
-        raise ValueError('V205 must stay unpaired even though geography uses image 59')
+        raise ValueError('V205 had no science pair in the R777 image archive')
+
+
+def live_scan(topic, row):
+    """Check the old scan before testing the same chapter and pair in its current PDF."""
+    index = row['index']
+    old = before_r789(topic)[index]
+    if (any(row[k] != old[k] for k in ('name', 'volume', 'chapter', 'unit', 'location', 'reference'))
+            or row['questions'] != old['diagnostic_questions']):
+        raise ValueError(f"{row['id']}: archived scan or pair changed")
+    current = topic['editions'][index]
+    printed, _ = page_numbers(current)
+    return dict(row, archived_printed=row['printed'], printed=int(printed),
+                location=current['location'], reference=current['reference'])
 
 
 def records():
@@ -71,7 +85,7 @@ def records():
         scan = images[number, image]
         key = 'geography.' + stem
         topic = topics[key]
-        entries = [(p, topics[p['topic']]['editions'][p['index']]) for p in scan['placements']
+        entries = [(p, before_r789(topics[p['topic']])[p['index']]) for p in scan['placements']
                    if p['topic'] in topics]
         pairs = [(p, e) for p, e in entries if e.get('diagnostic_questions')]
         (slot, placement, entry), = [(j, p, e) for j, (p, e) in enumerate(pairs, 1) if p['topic'] == key]
@@ -92,6 +106,7 @@ def records():
                          chapter=entry['chapter'], unit=entry['unit'], standard=standard, section=section,
                          questions=[key + '.' + basic, key + '.' + transfer]))
         answers[code] = correct
+    rows = [live_scan(topics[r['topic']], r) for r in rows]
     cases, bank = page_records(rows, books, {r['id']: r['printed'] for r in rows}, {'地理': 'geography'}, set(books), 9)
     for row, grade, wrong in cases:
         pair = [bank[qid] for qid in row['questions']]
@@ -106,6 +121,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('executable', type=Path)
     cases, bank = records()
-    # Shared coverage checks the exact CLI gap set, including the separate science row for V205.
+    # Shared coverage now verifies the separate science pair for V205.
     exercise(parser.parse_args().executable.resolve(), 'R777', cases, bank,
              extra_books=[row for row, _, _ in cases])

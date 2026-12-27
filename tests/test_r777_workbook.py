@@ -10,6 +10,8 @@ import subprocess
 import unittest
 from zipfile import ZipFile
 
+from r761_placements import before_r789
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R777'
@@ -64,7 +66,7 @@ class Workbook(unittest.TestCase):
             for n, ((code, card), row) in enumerate(zip(cards, rows)):
                 self.assertEqual(row['题组'], code)
                 topic = self.topics[row['知识点编号']]
-                place, = [e for e in topic['editions'] if e.get('reference') == row['原书影']
+                place, = [e for e in before_r789(topic) if e.get('reference') == row['原书影']
                           and e.get('diagnostic_questions')]
                 fields = re.findall(r'<fieldset(.*?)</fieldset>', card, re.S)
                 self.assertEqual(len(fields), 2)

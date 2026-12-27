@@ -13,6 +13,8 @@ from pathlib import Path
 import unittest
 from zipfile import ZipFile
 
+from r761_placements import before_r789
+
 
 ROOT = Path(__file__).resolve().parents[1]
 JUNIOR = "moe-junior-geography-2025"
@@ -85,7 +87,7 @@ class GeographyAlignments(unittest.TestCase):
         for scan in load("handoff/R777/scans.json"):
             for place in scan["placements"]:
                 if place["topic"].startswith("geography."):
-                    entry = topics[place["topic"]]["editions"][place["index"]]
+                    entry = before_r789(topics[place["topic"]])[place["index"]]
                     self.assertEqual(entry["reference"], scan["reference"])
                     if entry.get("diagnostic_questions"):
                         pairs.append(entry["diagnostic_questions"])
