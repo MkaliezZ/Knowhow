@@ -7,7 +7,7 @@ from pathlib import Path
 
 from check_r745_sessions import ROOT, exercise, page_records, partition_books, read
 from page_reference import has_page
-from r761_placements import R776_BOOKS, additions, before_r776
+from r761_placements import R776_BOOKS, additions, before_r776, before_r777
 
 
 HERE = ROOT / 'handoff/R776'
@@ -71,7 +71,7 @@ def records():
             leaf, number, folio, answers, digest = DETAILS[code]
             earlier = before_r776(code, topic)
             snapshot = json.dumps(earlier, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
-            if (len(earlier) != row['index'] or earlier != topic['editions'][:row['index']]
+            if (len(earlier) != row['index'] or earlier != before_r777(topic)[:row['index']]
                     or sha256(snapshot.encode()).hexdigest() != digest):
                 raise ValueError(f'{code}: previous textbook registrations or question pools changed')
             for key in (('V038', 'V043') if code == 'V038' else (code,)):

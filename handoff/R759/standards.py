@@ -125,6 +125,28 @@ def restore_it(clauses):
         clause['questions'].remove(q)
 
 
+def restore_alignments(clauses, standard):
+    """Remove only the R777 question IDs appended to the 24 geography clauses."""
+    rows = json.loads((HERE.parent / 'R777/alignments.json').read_bytes())
+    expected = {'moe-junior-geography-2025': (4, 2), 'moe-senior-geography-2025': (32, 22)}
+    index = {c['section']: c for c in clauses}
+    added = {}
+    for row in rows:
+        if row['standard'] == standard:
+            added.setdefault(row['section'], []).append(row['id'])
+    ids = {q for group in added.values() for q in group}
+    if len(rows) != 36 or (len(ids), len(added)) != expected[standard]:
+        raise ValueError(f'Unexpected R777 geography alignments for {standard}')
+    for section, group in added.items():
+        clause = index[section]
+        if (clause['questions'][-len(group):] != group
+                or any(q.rpartition('.')[0] not in clause['topics'] for q in group)):
+            raise ValueError(f'Invalid R777 geography registration for {section}')
+        del clause['questions'][-len(group):]
+    if any(ids.intersection(c['questions']) for c in clauses):
+        raise ValueError(f'Duplicate R777 geography question in {standard}')
+
+
 def restore_geography(clauses):
     """Keep R759/R760's web pairs and undo exactly the R769 companion readings."""
     pages = json.loads((HERE.parent / 'R769/alternates.json').read_bytes())
@@ -165,9 +187,11 @@ def records(*, archived=False):
         elif archived and code == IT:
             restore_readings(clauses, code)
             restore_it(clauses)
-        elif archived and code == 'moe-senior-geography-2025':
-            restore_readings(clauses, code)
-            restore_geography(clauses)
+        elif archived and stem == 'geography':
+            restore_alignments(clauses, code)
+            if code == 'moe-senior-geography-2025':
+                restore_readings(clauses, code)
+                restore_geography(clauses)
         for clause in sorted(clauses, key=lambda c: c['printed_pages'][0]):
             pages, first = clause['printed_pages'], clause['reference']
             heading = clause['section']

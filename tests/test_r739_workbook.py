@@ -8,9 +8,11 @@ from pathlib import Path
 import unittest
 from zipfile import ZipFile
 
-from archive_placements import SCIENCE_CORRECTION, before_r747_science, current_tide_entry
+from archive_placements import (SCIENCE_CORRECTION, SCIENCE_REFERENCES, before_r747_science,
+                                current_tide_entry)
 from export_core_practice import safe
 from page_reference import has_page
+from r761_placements import before_r767
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -130,12 +132,26 @@ class VolumeReview(unittest.TestCase):
         proof = {r['reference']: r['sha256'] for r in old['checked']}
         for key, digest in [('reference', 'sha256'), ('original', 'original_sha256')]:
             self.assertEqual(proof[correction[key]], correction[digest])
+        replacements = {r['id']: r for r in SCIENCE_REFERENCES}
+        classic, = [r for r in json.loads((HERE.parent/'R777/classics.json').read_bytes()) if r['id'] == 'V086']
         for row in self.pages:
             k = row['topic']
             topic = self.topics[k]
             self.assertEqual(row['grade'], topic['grade'])
             pair = self.ids(k, row['pair'])
-            if row['id'] == 'V162':
+            if row['id'] in ('V014', 'V015', 'V205', 'V206'):
+                topic = dict(topic, editions=before_r767(row['id'], topic))
+            if row['id'] == 'V086':
+                self.assertEqual((classic['topic'], classic['previous'], classic['previous_status']),
+                                 (k, row['reference'], 404))
+                location = dict(row, reference=classic['url'])
+            elif row['id'] in replacements:
+                fix = replacements[row['id']]
+                self.assertEqual((fix['topic'], fix['before']['reference'], fix['before']['location']),
+                                 (k, row['reference'], row['location']))
+                self.assertEqual(topic['editions'][fix['index']], fix['after'])
+                location = fix['after']
+            elif row['id'] == 'V162':
                 # R739 kept the locator but not the unit. Check both against R713.
                 self.assertEqual(k, SCIENCE_CORRECTION['topic'])
                 topic = before_r747_science(topic)

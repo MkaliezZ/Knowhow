@@ -3420,14 +3420,19 @@ mod tests {
                         .unwrap();
                     assert_eq!(entry.unit.as_deref(), Some(*section));
                     assert_eq!(entry.grade, Some(12));
-                    // These two scans have a file sequence number but no printed folio.
-                    if volume == "选修2 海洋地理" && matches!(page, 8 | 84) {
-                        assert!(entry.location.starts_with(&format!(
-                            "电子书影第{page}页（按文件编号定位，未见印刷页脚）。"
-                        )));
-                    } else {
-                        assert!(entry.location.starts_with(&format!("印刷第 {page} 页")));
-                    }
+                    // The image number locates the digital scan. It does not prove a printed folio.
+                    assert!(
+                        entry
+                            .location
+                            .starts_with(&format!("电子书影第{page}页（按文件编号定位"))
+                    );
+                    assert!(
+                        entry
+                            .chapter
+                            .as_deref()
+                            .unwrap()
+                            .contains(&format!(" · 书影{page} · "))
+                    );
                     assert!(entry.has_page_reference());
                     let [basic, transfer] = entry.diagnostic_questions.as_slice() else {
                         panic!("原页题组应有基础和迁移两题 {}", topic.id);

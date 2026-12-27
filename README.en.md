@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R776 (development)
+## Current status · R777 (development)
 
 The core graph contains **27,434 topics**, **157,004 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 548 diagnostic questions.
+
+**R777 Geography practice by textbook image** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip) · [Guide](handoff/R777/README.md) · [Image and exercise index](handoff/R777/review.csv) · [Curriculum by question](handoff/R777/practice.csv) · [Open records](handoff/R777/remaining.csv)
+
+**Seven senior geography electives, 196 practice sets and 389 distinct existing questions.** Search for `G1-59-1` to predict when the Moon will be visible. Teachers can use the tide diagram at the bottom of the same image for a science lesson. The workbook now links 387 questions to curriculum requirements, including 36 newly mapped questions. Two introductory exercises focus on calculating wave height and comparing market layouts.
+
+The index covers 202 textbook images. We verified the reader screens for 110 and kept direct image links for the other 92. We also corrected a science curriculum link and replaced a broken link to Zhu Xi’s commentary on the Great Learning. Image numbers are recorded separately from printed pages. **146 records remain open**, including **88 in STEM subjects**. English and mathematics are unchanged.
 
 **R776 Field measurements and source checks** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip) · [Guide](handoff/R776/README.md) · [Sources and curriculum](handoff/R776/review.csv) · [Open records](handoff/R776/remaining.csv)
 
@@ -463,6 +469,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R777 handoff](handoff/R777/README.md) · [Geography practice by textbook image](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip)
 - [R776 handoff](handoff/R776/README.md) · [Field measurements and source checks](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip)
 - [R775 handoff](handoff/R775/README.md) · [Mobile apps and coastal clouds](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip)
 - [R774 handoff](handoff/R774/README.md) · [Battery storage and data interpretation](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip)

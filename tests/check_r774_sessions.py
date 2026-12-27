@@ -7,7 +7,7 @@ from pathlib import Path
 
 from check_r745_sessions import ROOT, exercise, page_records, partition_books, read
 from page_reference import has_page
-from r761_placements import R774_BOOKS, R774_DATA, before_r774
+from r761_placements import R774_BOOKS, R774_DATA, before_r774, before_r777
 
 
 HERE = ROOT / 'handoff/R774'
@@ -82,7 +82,7 @@ def records():
             gap = prior[code]
             earlier = before_r774(code, topic)
             snapshot = json.dumps(earlier, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
-            if (len(earlier) != row['index'] or earlier != topic['editions'][:row['index']]
+            if (len(earlier) != row['index'] or earlier != before_r777(topic)[:row['index']]
                     or sha256(snapshot.encode()).hexdigest() != digest
                     or not any(b['reference'] == gap['reference'] and not has_page(b) for b in earlier)):
                 raise ValueError(f'{code}: original readings or their previous question links changed')

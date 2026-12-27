@@ -4,10 +4,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlencode
 
-from archive_placements import (SCIENCE_CORRECTION, before_r747_science, current_science_reference,
-                                current_tide_entry)
+from archive_placements import (SCIENCE_CORRECTION, TIDE_CORRECTIONS, before_r747_science,
+                                current_science_reference, current_tide_entry)
 from check_r689_sessions import serve
 from check_r692_sessions import ROOT, answer, chapters, exercise, read
+from r761_placements import before_r767
 
 BATCH = ROOT / 'handoff/R713'
 SCIENCE = '科学'
@@ -230,10 +231,15 @@ def science_members(topics, previous):
 
 
 def old_chapters(topics):
+    # R767 attached the Hong Kong observations, R777 corrected the screen
+    # for the separate diagram. Verify the old scopes before checking both live.
     live = topics
+    tide = TIDE_CORRECTIONS['V206']['topic']
+    prior = before_r767('V206', topics[tide])
+    after_r758 = {**topics, tide: dict(topics[tide], editions=prior)}
     # Validate the original 57 scopes before applying the single R747 merge.
     key = SCIENCE_CORRECTION['topic']
-    topics = {**topics, key: before_r747_science(topics[key])}
+    topics = {**after_r758, key: before_r747_science(topics[key])}
     previous = [(c['topic'], c['previous']) for c in read(BATCH / 'changes.json')]
     deferred = read(BATCH / 'deferred.json')
     if (any(e.get('diagnostic_questions') for _, e in previous)
@@ -276,13 +282,22 @@ def old_chapters(topics):
     current = [(k, dict(e, **SCIENCE_CORRECTION['after'])
                 if k == SCIENCE_CORRECTION['topic'] and e.get('unit') == old[-1] else e)
                for k, e in current]
-    scopes, members, exact, assigned = science_members(live, current)
+    scopes, members, exact, assigned = science_members(after_r758, current)
     if (len(scopes) != 57 or len({s[1:3] for s in scopes}) != 24
             or members.keys() != scopes or len(exact) != 48
             or Counter(g[0] for g, keys in members.items() for _ in keys) !=
             {1: 10, 2: 13, 3: 20, 4: 21, 5: 15, 6: 19, 8: 2, 12: 1}
             or Counter(map(len, assigned.values())) != {2: 18}):
         raise ValueError('Unexpected science chapter membership after R758')
+    books = live[tide]['editions']
+    current = [(k, books[prior.index(e)] if k == tide else e) for k, e in current]
+    obs = books[2]
+    chapter = (obs['grade'], obs['name'], obs['volume'], obs['chapter'])
+    if (chapter, tide) in assigned:
+        raise ValueError('R713 did not yet bind a pair to the observation table')
+    assigned[chapter, tide] = set(obs['diagnostic_questions'])
+    if science_members(live, current) != (scopes, members, exact, assigned):
+        raise ValueError('Only the R767 observation pair may change the original chapter pools')
     return members, assigned
 
 

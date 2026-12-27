@@ -208,6 +208,30 @@ def partition_books(release, old):
     return prior, pages, alternates, remaining
 
 
+def remaining_r777(prior):
+    """Update two links without changing the 146 outstanding placements."""
+    old, = [row for row in prior if row['id'] == 'V162']
+    correct, = [row for row in read(ROOT / 'handoff/R747/corrections.json') if row['id'] == 'V162']
+    classic, = [row for row in prior if row['id'] == 'V086']
+    proof, = [row for row in read(ROOT / 'handoff/R777/classics.json') if row['id'] == 'V086']
+    current = read(ROOT / 'handoff/R777/remaining.json')
+    link = correct['after']['reference']
+    updates = {
+        'V162': dict(reference=link),
+        'V086': dict(reference=proof['url'],
+                     reason='旧登记网址返回 404。现用维基文库点校本《大学章句》传第五章后的补传，未绑定特定印本。'),
+    }
+    if (len(prior) != 146 or old['kind'] != 'standard' or old['topic'] != correct['topic']
+            or not old['reference'].endswith('#page=59') or old['sources'][0]['printed'] != 52
+            or link != 'https://img.bim99.cn/ssd/ssd4/103/2026-03-24/103_17743119388357.webp'
+            or (classic['kind'], classic['topic'], classic['reference']) != ('web', proof['topic'], proof['previous'])
+            or proof['previous_status'] != 404 or proof['field'] != 'reference'
+            or proof['url'] != classic['sources'][1]['url'].replace('/zh-hant/', '/wiki/')
+            or current != [dict(r, **updates.get(r['id'], {})) for r in prior]):
+        raise ValueError('R777 must update only V086 and V162 and preserve all 146 gaps')
+    return current
+
+
 def check_coverage(executable, extra_books=()):
     volumes = json.loads(subprocess.check_output([executable, 'coverage', '--by-volume'], cwd=ROOT))
     by_book = {}
@@ -245,9 +269,10 @@ def check_coverage(executable, extra_books=()):
     _, philosophy, _, r771 = partition_books('R771', r769)
     _, charter, accounting, r773 = partition_books('R773', r771)
     _, household, reports, r774 = partition_books('R774', r773)
-    _, tutorials, cloud, remaining = partition_books('R775', r774)
+    _, tutorials, cloud, r775 = partition_books('R775', r774)
     # R776 adds only supplements. No original website acquires a page number.
     companion = list(archived_additions('R776').values())
+    remaining = remaining_r777(r775)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
     count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams,

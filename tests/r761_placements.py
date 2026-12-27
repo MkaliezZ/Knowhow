@@ -2,6 +2,7 @@
 from functools import cache
 import json
 from pathlib import Path
+import re
 
 
 HANDOFF = Path(__file__).resolve().parents[1] / 'handoff'
@@ -185,9 +186,53 @@ def _without(release, code, topic, books):
     return books[:index] + books[index + 1:]
 
 
+@cache
+def _scans():
+    result = {}
+    for row in json.loads((HANDOFF / 'R777/scans.json').read_bytes()):
+        for placement in row['placements']:
+            index = placement['index']
+            books = result.setdefault(placement['topic'], {})
+            if index in books:
+                raise ValueError('Duplicate R777 scan placement')
+            books[index] = row, placement['previous_reader']
+    return result
+
+
+def before_r777(topic):
+    """Undo the indexed screen and caption corrections for frozen edition hashes."""
+    books = topic['editions'].copy()
+    for index, (row, reader) in _scans().get(topic['id'], {}).items():
+        book = books[index].copy()
+        if (book['reference'] != row['reference'] or book.get('reader') != row['reader']
+                or ('reader' in book) != (row['reader'] is not None)):
+            raise ValueError(f"{topic['id']}: unexpected R777 image or screen at {index}")
+        book.pop('reader', None)
+        if reader is not None:
+            book['reader'] = reader
+        books[index] = book
+        # The science diagram and the two R758 marine scans already had
+        # unnumbered captions. Only their reader links could have changed.
+        image = str(row['image'])
+        if topic['subject'] == '科学' or (row['book'] == 2 and image in ('8', '84')):
+            continue
+        prefix = re.match(r'电子书影第([0-9、]+)页（按文件编号定位）', book['location'])
+        if not prefix or prefix[1].split('、')[0] != image:
+            raise ValueError(f"{topic['id']}: incorrect R777 scan number at {index}")
+        number = prefix[1]
+        if book.get('diagnostic_questions'):
+            token = f' · 书影{image} · '
+            if number != image or book['chapter'].count(token) != 1:
+                raise ValueError(f"{topic['id']}: unexpected R777 exercise caption")
+            book['chapter'] = book['chapter'].replace(token, f' · 第{image}页 · ')
+            number = f' {image} '
+        book['location'] = f'印刷第{number}页' + book['location'][prefix.end():]
+    return books
+
+
 def before_r776(code, topic):
     # The two diplomatic notices share one topic and one new newspaper reading.
-    return _without('R776', 'V038' if code == 'V043' else code, topic, topic['editions'])
+    return _without('R776', 'V038' if code == 'V043' else code, topic, before_r777(topic))
 
 
 def before_r775(code, topic):

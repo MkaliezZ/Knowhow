@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地理选修七册 · $role卷 · Knowhow R777</title>
+<style>
+*{box-sizing:border-box}html{background:#edf4f3;color:#132f3b;font:16px/1.65 system-ui,sans-serif}
+body{max-width:880px;margin:0 auto;padding:20px 18px 55px}h1,h2,p,figure{margin:0}
+header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header{justify-content:space-between;margin:0 0 16px}h1{font-size:1.5rem;line-height:1.35}
+small,.meta,.unit,figcaption{font-size:.89rem;color:#45616b}a,b,summary{color:#006654}
+nav{padding:15px;background:#103b48;border-radius:14px;color:white}
+input,select,button{font:inherit;min-width:0;max-width:100%;accent-color:#006654}
+input[type=search],select,button{color:#143c46;padding:8px 11px;border:1px solid #aec4c4;background:#fff;border-radius:8px}
+nav input,select{flex:1 1 200px;width:100%}#which{flex-basis:100%}nav button{border:0;background:#d8ede6}
+button,summary,label{cursor:pointer}button:disabled{opacity:.55;cursor:default}
+button:hover:enabled,label:hover{background:#d8ede6}#count{flex:1;text-align:center}
+article{background:white;padding:clamp(14px,4vw,36px);margin-top:14px;border:1px solid #ccdcd9;border-radius:14px;overflow-wrap:anywhere}
+h2{font-size:1.38rem;line-height:1.4;margin:8px 0}.unit{padding-bottom:16px}
+fieldset{padding:0;margin:9px 0 24px;border:0;min-width:0}fieldset:last-child{margin-bottom:0}
+legend{font-weight:600;padding:0;margin-bottom:9px}label{display:flex;align-items:baseline;gap:8px;border:1px solid #dce7e6;border-radius:9px;padding:8px;margin:6px 0}
+label:has(:checked){background:#e3f5ef;border-color:#0b7863}input[type=radio]{flex:none}
+figure{margin:10px 0}svg{display:block;width:100%;max-width:550px;margin:auto;font:15px sans-serif;fill:#19252b}
+line,rect{stroke:#004e61;stroke-width:2;fill:none}details{margin-top:12px;padding:10px;background:#f1f7f5}
+footer{margin-top:14px}#check{background:#006654;color:white}output{color:#045849}
+@media(max-width:480px){body{padding:14px 9px}nav{padding:12px;gap:8px}h1,h2{font-size:1.18rem}button{padding:8px}article{padding:13px}}
+@page{size:A4;margin:13mm}
+@media print{
+ html,body{background:white;font-size:10pt;line-height:1.4;margin:0;padding:0;max-width:none}
+ nav,footer,header a,.meta a,summary,noscript{display:none}header{margin-bottom:2mm}
+ article{margin:0;padding:0;border:0}h1,h2{font-size:14pt}.unit{padding-bottom:1mm}
+ fieldset{margin:2mm 0}legend,label,details{margin:1mm 0;padding:1mm;border:none}figure{margin:0}
+ svg{max-height:41mm}figcaption,small{font-size:8.5pt}details,details>div{padding:0}
+}
+</style>
+<header><div><small>Knowhow　/　R777　/　$role卷</small><h1>高中地理 · 选修七册</h1></div>$extras</header>
+<nav aria-label="选练">
+<select id="book" aria-label="教材"><option value="">全部七册</option>$books</select>
+<input id="find" type="search" placeholder="书影编号、题组或关键词" aria-label="查找题组">
+<button id="reset">重置筛选</button>
+<select id="which" aria-label="题组"></select>
+<button id="prev">上一组</button><span id="count" aria-live="polite"></span><button id="next">下一组</button>
+</nav>
+<noscript>请开启浏览器的 JavaScript 来选择练习。</noscript>
+<main>$cards</main>
+<footer>$check<button id="clear">清空本组</button><button id="print">打印本组</button><output id="result" aria-live="polite"></output>
+<small>书影按文件编号定位。每组一题基础、一题迁移。切换题组会保留选择，关闭或刷新页面后清空。</small></footer>
+<script>
+const el=id=>document.getElementById(id),all=Array.from(document.querySelectorAll('article'));
+const book=el('book'),find=el('find'),which=el('which'),result=el('result');
+const titles=all.map(a=>a.querySelector('h2').textContent);
+const index=all.map((a,i)=>[a.id,titles[i],a.querySelector('.unit').textContent].join(' ').toLowerCase());
+let choices=[],current=null;
+function show(i){
+ if(current)current.hidden=true;
+ current=choices[i]||null;
+ if(current){current.hidden=false;which.value=current.id}
+ el('count').textContent=current?(i+1)+' / '+choices.length+' 组':'未找到题组';
+ el('prev').disabled=i<=0;el('next').disabled=i>=choices.length-1;
+ for(const b of document.querySelectorAll('footer button'))b.disabled=!current;
+ which.disabled=!current;result.textContent='';
+}
+function filter(target){
+ const s=find.value.trim().toLowerCase(),number=/^[0-9]+$$/.test(s);
+ choices=all.filter((a,i)=>(!book.value||a.dataset.book===book.value)&&
+    (number?+a.dataset.image===+s:index[i].includes(s)));
+ which.replaceChildren(...choices.map(a=>new Option(a.id+'　'+a.querySelector('h2').textContent,a.id)));
+ show(Math.max(0,choices.findIndex(a=>a.id===target)));
+}
+find.oninput=()=>filter();book.onchange=()=>filter();
+el('reset').onclick=()=>{book.value='';find.value='';filter()};
+which.onchange=()=>show(which.selectedIndex);
+el('prev').onclick=()=>show(which.selectedIndex-1);
+el('next').onclick=()=>show(which.selectedIndex+1);
+document.querySelector('main').onchange=()=>result.textContent='';
+el('clear').onclick=()=>{
+ current.querySelectorAll('input:checked').forEach(a=>a.checked=false);
+ current.querySelectorAll('details').forEach(a=>a.open=false);
+ result.textContent='';
+};
+const check=el('check');
+if(check)check.onclick=()=>{
+ let right=0,wrong=0,empty=0;
+ for(const f of current.querySelectorAll('fieldset')){
+  const q=f.querySelector(':checked');
+  if(!q)empty++;else if(q.value===f.dataset.key)right++;else wrong++;
+ }
+ result.textContent='答对 '+right+'　答错 '+wrong+'　未答 '+empty;
+};
+let opened=[];
+window.onbeforeprint=()=>{
+ if(!current||opened.length)return;
+ opened=Array.from(current.querySelectorAll('details:not([open])'));
+ opened.forEach(a=>a.open=true);
+};
+window.onafterprint=()=>{opened.forEach(a=>a.open=false);opened=[]};
+el('print').onclick=()=>window.print();
+filter(location.hash.slice(1));
+</script></html>

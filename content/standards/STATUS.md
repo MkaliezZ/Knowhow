@@ -1,5 +1,9 @@
 # 国家课程覆盖进度
 
+## R777 · 高中地理选修七册
+
+[七册选练与逐题课标](../../handoff/R777/README.md)为 36 道已有题补入 24 条课标的对应，地理全库直接关联课标的题目增至 5,869 道。书影按图片编号定位。科学 V162 更正课标链接，思想政治 V086 更换失效原文入口。[原册待核](../../handoff/R777/remaining.csv)仍有 146 处。
+
 ## R776 · 核对资料来源与调查记录
 
 [六组另册练习](../../handoff/R776/alternates.json)新增 12 道题，均直接对应课标。[高三地理](geography.md)用报纸、调查图和野外实习材料，核对消息转述、样点与估算值、观测位置和实习记录。[高一生物](biology.md)用两组虚构记录，区分初筛结果与独立核实结果。
@@ -2275,7 +2279,7 @@ R530 覆盖表按题库源文件和导出结果统计，诊断题不含预览例
 
 高中生物「现实生活应用」的 7 个校本选修模块均可按课标原页选练，包括作息日记比较、演练交接、动物福利观察和地方品种比较。 [生物选修模块原页](biology.md#现实生活应用七个选修模块)
 
-人教版高中选修《海洋地理》的 6 章 16 节均可按原页选练。41 个本册知识点有 44 个入口，可从第 41–44 页比较赤道太平洋暖、冷事件，也可从第 65 页的剖面判断围海排水、填海与海上平台的区别。 [海洋地理逐节选练](../textbooks/geography-senior-pep-marine-2005.md)
+人教版高中选修《海洋地理》的 6 章 16 节均可按书影选练。41 个本册知识点有 44 个入口，可对照书影 41–44 比较赤道太平洋暖、冷事件，也可从书影 65 的剖面判断围海排水、填海与海上平台的区别。 [海洋地理逐节选练](../textbooks/geography-senior-pep-marine-2005.md)
 
 人教一上数学原有的 25 个知识点已配齐本册题组，另从其他册次复用 7 个点并补入 10 个新点。七个板块现有 56 组练习。第 82 页只数两位同学中间的人，第 102 页从自己前后的人数求全队人数，第 107 页在加法表里检查和不变时两个加数怎样变。 [一上数学逐页选练](../textbooks/math-primary-pep-one-upper-2022-standard.md)
 
@@ -2325,7 +2329,7 @@ R530 覆盖表按题库源文件和导出结果统计，诊断题不含预览例
 
 九门优先学科已登记的 27,434 个知识点均可从同一原页完成基础题和迁移题。全部有同科图谱关系。限定在九科内，24,239 个知识点直接连接另一科。计入库内其他学科后，直接跨科的知识点有 25,375 个。其余八门普通学科的 2,505 个在库点中，2,505 个已有同页题组。未登记的课内细分内容、实验与课堂表现继续逐册核对，小语种排在普通学科之后。 [地理调查与资料判读](../textbooks/geography-senior-surveys-and-environment.md) · [生物逐页活动](../textbooks/biology-senior-pep.md)
 
-地理《自然灾害与防治》各节已有练习。《生物与环境》补入生态位、群落季节性与环境容纳量等 6 个知识点。该批完成时，高中生物还有 7 个在库点待配同页题组，其中 4 个尚缺原页定位。 [地理逐页题目](../textbooks/geography-senior-historical-electives.md) · [生物逐页题目](../textbooks/biology-senior-pep-organisms-environment.md)
+地理《自然灾害与防治》各节已有练习。《生物与环境》补入生态位、群落季节性与环境容纳量等 6 个知识点。该批完成时，高中生物还有 7 个在库点待配同页题组，其中 4 个尚缺原页定位。 [地理逐节题目](../textbooks/geography-senior-historical-electives.md) · [生物逐页题目](../textbooks/biology-senior-pep-organisms-environment.md)
 
 高中地理补入 23 项活动，覆盖 20 个原先待配的知识点。北师大版生物必修一第 100 页两条酶活性曲线的横轴都是温度，该页可练习同温度下比较两个指标。乳糖酶储存记录另配了按时间比较剩余活性的练习。 [地理逐项出处](../textbooks/geography-senior-surveys-and-environment.md) · [生物曲线与题组](../textbooks/biology-senior-pep-molecules-cells.md#北师大版同一知识点的温度曲线)
 
@@ -2334,7 +2338,7 @@ R530 覆盖表按题库源文件和导出结果统计，诊断题不含预览例
 
 高中生物的后续资料中，课标印刷第 39 页开列「食品安全与检疫」，第 49 页的「校园动植物分类」列出校园资源调查、分类表和简易检索表。食品批号、分装去向和校园实际观察记录应由练习或调查另行提供。 [食品安全与检疫](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=42) · [校园动植物分类](https://cdn.zizzs.com/zixunzhan/%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E7%94%9F%E7%89%A9%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%E6%97%A5%E5%B8%B8%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%891762856973305.pdf#page=52)
 
-高中实验教材《宇宙与地球》已核到三个章首页和九个节首页。三章的节次分别从印刷第 2、15、24 页，第 38、49、56 页和第 64、74、81 页开始。其中第 56 页讨论月相和潮汐变化，第 74 页进入板块构造，第 81 页进入地表形态的变化。本册 30 个知识点均有原页题组。 [九节逐页清单](../textbooks/geography-senior-historical-cosmos.md) [2 页](https://www.dljs.net/uploads/allimg/rjxx1/2.jpg) · [56 页](https://www.dljs.net/uploads/allimg/rjxx1/56.jpg) · [74 页](https://www.dljs.net/uploads/allimg/rjxx1/74.jpg) · [81 页](https://www.dljs.net/uploads/allimg/rjxx1/81.jpg)
+高中实验教材《宇宙与地球》已核到三章九节的开篇书影。三章各节起点分别对应书影 2、15、24，书影 38、49、56 和书影 64、74、81。书影 56 讨论月相和潮汐变化，书影 74 进入板块构造，书影 81 进入地表形态的变化。这些编号取自 dljs.net 图片文件名，不能据此认定印刷页码。本册 30 个知识点均有配套题组。 [九节书影清单](../textbooks/geography-senior-historical-cosmos.md) [书影 2](https://www.dljs.net/uploads/allimg/rjxx1/2.jpg) · [书影 56](https://www.dljs.net/uploads/allimg/rjxx1/56.jpg) · [书影 74](https://www.dljs.net/uploads/allimg/rjxx1/74.jpg) · [书影 81](https://www.dljs.net/uploads/allimg/rjxx1/81.jpg)
 
 高中化学选修系列1的四个主题从课标印刷第 52–53 页进入，第 54–55 页接续教学提示与学业要求。食醋总酸的例子跨第 52–53 页，色素层析见第 52 页，水样比色见第 53 页，如实记录的要求见第 54 页。三个系列现有 92 个活动，题干给出所需的模拟读数、单位和参比条件。 [选修系列逐页活动](chemistry-elective-series.md) [52 页](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=55) · [53 页](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=56) · [54 页](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=57) · [55 页](https://www.hxzxs.cn/uploads/soft/%EF%BC%882017%E5%B9%B4%E7%89%882025%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E5%8C%96%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86.pdf#page=58)
 
@@ -2356,7 +2360,7 @@ R530 覆盖表按题库源文件和导出结果统计，诊断题不含预览例
 
 四下数学的封面标明 2022 年审定。目录除十个编号单元外，还在印刷第 97 页列出「营养午餐」，在第 99 页进入「鸡兔同笼」。 [四下数学目录上页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/5.jpg) · [目录下页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aa00ab9d-b343-4542-b16d-9c3900b3444b.t/zh-CN/1772437369798/transcode/image/6.jpg)
 
-高中实验教材《旅游地理》的原目录列 5 章 12 节。第四章第一节为「旅游规划」，印刷第 54 页。现已补齐「现代旅游」「旅游景观的审美特征」「旅游景观欣赏的方法」三个直接选节入口。已核正文止于第 80 页，第 81、82 页只核到目录标题「本册书图例」和「相关网站」。 [各节活动](../textbooks/geography-senior-pep-tourism-2005.md) [原书目录影印](https://blogphoto.planetgis.cn/PicGo/2026-08-30-xz3-2.jpg)
+高中实验教材《旅游地理》的原目录列 5 章 12 节。第四章第一节为「旅游规划」，对应书影 54。现已补齐「现代旅游」「旅游景观的审美特征」「旅游景观欣赏的方法」三个直接选节入口。已核正文止于书影 80。目录列出「本册书图例」和「相关网站」，标注页码为 81、82，两项均只核到目录。 [各节活动](../textbooks/geography-senior-pep-tourism-2005.md) [原书目录影印](https://blogphoto.planetgis.cn/PicGo/2026-08-30-xz3-2.jpg)
 
 六下数学原先在「旧版」和「2011课标」名下分别登记 29 个和 5 个点。两个入口现均可选全部 54 个点。原有 PDF 文件第 43、45、61、101 页分别对应印刷第 38、40、56、96 页。第 40 页的配比活动在原页给出一种物料的量，已知总量的条件由练习提供。 [六下数学原页选练](../textbooks/math-primary-pep-six-lower-2022-reviewed.md)
 

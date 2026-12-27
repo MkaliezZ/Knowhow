@@ -6,6 +6,7 @@ from pathlib import Path
 import unittest
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r777
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,7 +45,7 @@ class GeographyR751(unittest.TestCase):
         archive, = old['sources']
         self.assertIsNone(archive['printed'])
         self.assertIsNone(archive['pdf'])
-        previous = self.topic['editions'][:5]
+        previous = before_r777(self.topic)[:5]
         snapshot = json.dumps(previous, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
         self.assertEqual(sha256(snapshot.encode()).hexdigest(), PREVIOUS)
         self.assertEqual((previous[4]['reference'], previous[4]['reader']), (old['reference'], archive['url']))

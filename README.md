@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R776（开发版）
+## 当前进度 · R777（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,004 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、548 道诊断题。
+
+**R777 按书影选练高中地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip) · [使用说明](handoff/R777/README.md) · [书影与题组](handoff/R777/review.csv) · [逐题课标](handoff/R777/practice.csv) · [待核清单](handoff/R777/remaining.csv)
+
+**七册选修教材可按书影编号选练，共 196 组、389 道不同的已有题。** 搜 `G1-59-1`，用月相判断月球出现的时间。教师可从同一张书影下方找到科学课参考的潮汐图。36 道题新补了课标对应，现有 387 道可逐题回查条款。另两题只练习波高计算和市场布局比较。
+
+共整理 202 张入口书影，其中 110 张已核对阅读页，另 92 张保留原图直链。已更正科学课标链接和《大学章句》失效地址。书影编号与纸本页码分开记录，全科待核 **146 处**，其中理科 **88 处**。英语和数学未改动。
 
 **R776 野外测量与资料核对**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip) · [使用说明](handoff/R776/README.md) · [原件与课标](handoff/R776/review.csv) · [待核清单](handoff/R776/remaining.csv)
 
@@ -463,6 +469,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R777 交接说明](handoff/R777/README.md) · [按书影选练高中地理](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip)
 - [R776 交接说明](handoff/R776/README.md) · [野外测量与资料核对](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip)
 - [R775 交接说明](handoff/R775/README.md) · [移动应用与沿岸观云](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip)
 - [R774 交接说明](handoff/R774/README.md) · [储能与读表](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R774/Knowhow-R774-handoff.zip)
