@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R783（开发版）
+## 当前进度 · R784（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,040 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、552 道诊断题。
+
+**R784 初中物理、小学科学与高中物理课标**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R784/Knowhow-R784-handoff.zip) · [使用说明](handoff/R784/README.md) · [阅读页与配题页](handoff/R784/readings.csv) · [题组](handoff/R784/review.csv) · [课标对应](handoff/R784/standards.csv) · [原件链接与校验值](handoff/R784/sources.json)
+
+**9 册教材的 214 个入口已定位到 191 个印刷页。** 三上科学和八上物理各纠正 3 处课次。打开 `index.html` 搜索 `P8U01`，可查八上第 39 页的听觉频率范围表，对应国家平台第 46 图。高中物理另有 70 个入口定位到课标第 35–41 页的 49 条要求。
+
+练习包把 **535 道已有题目编成 283 组**，31 处阅读页和配题页不同，已分列标明。教师版还区分教材年级与实验目录要求的学段。[按版本待核的配题清单](handoff/R782/remaining.csv)仍有 144 处，其中理科 88 处。英语和数学未改动。
 
 **R783 小学科学原页与高中地理读图**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R783/Knowhow-R783-handoff.zip) · [使用说明](handoff/R783/README.md) · [阅读页与配题页](handoff/R783/readings.csv) · [题组](handoff/R783/review.csv) · [课标对应](handoff/R783/standards.csv) · [地理原件](handoff/R783/earth.json)
 
@@ -505,6 +511,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R784 交接说明](handoff/R784/README.md) · [物理与小学科学练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R784/Knowhow-R784-handoff.zip) · [页码对照](handoff/R784/readings.csv) · [实验目录](handoff/R784/experiments.json)
 - [R783 交接说明](handoff/R783/README.md) · [小学科学原页与高中地理读图](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R783/Knowhow-R783-handoff.zip)
 - [R782 交接说明](handoff/R782/README.md) · [模拟器验收与排障](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R782/Knowhow-R782-handoff.zip)
 - [R781 交接说明](handoff/R781/README.md) · [海山调查与海洋读报](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip)

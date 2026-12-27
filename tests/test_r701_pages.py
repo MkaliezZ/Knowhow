@@ -8,6 +8,7 @@ from zipfile import ZipFile
 
 from export_page_batch import read, reviewed_pairs
 from archive_placements import current_science_reference
+from r761_placements import before_r783
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R701'
@@ -78,7 +79,7 @@ class PageReview(unittest.TestCase):
             book = p['edition']
             self.assertTrue(p['checked'] and p['reason'])
             current = current_science_reference(p['topic'], book)
-            self.assertIn(current, topics[p['topic']]['editions'])
+            self.assertIn(current, before_r783(topics[p['topic']]))
             self.assertNotIn('diagnostic_questions', current)
             self.assertNotIn('diagnostic_questions', book)
 

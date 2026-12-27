@@ -13,6 +13,7 @@ from zipfile import ZipFile
 from export_grade_practice import curriculum_entries
 from export_page_batch import read, reviewed_pairs
 from archive_placements import current_science_reference
+from r761_placements import before_r783
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / 'content'
@@ -189,8 +190,9 @@ class PageReview(unittest.TestCase):
             row = additions.pop((key, p['reference']))
             self.assertEqual((topic['grade'], row['action']), (p['topic_grade'], 'append'))
             self.assertEqual((p['subject'], p['standard'], p['format']), ('科学', SCIENCE, 'PDF'))
+            editions = before_r783(topic)
             for placement in (row['previous'], row['current']):
-                self.assertIn(placement, topic['editions'])
+                self.assertIn(placement, editions)
                 self.assertEqual((placement['name'], placement['volume']), (p['name'], p['volume']))
             self.assertNotIn('diagnostic_questions', row['previous'])
             self.assertEqual(row['current']['diagnostic_questions'], p['questions'])
@@ -307,7 +309,7 @@ class PageReview(unittest.TestCase):
         for item in deferred:
             entry = item['edition']
             current = current_science_reference(item['topic'], entry)
-            self.assertIn(current, self.topics[item['topic']]['editions'])
+            self.assertIn(current, before_r783(self.topics[item['topic']]))
             self.assertNotIn('diagnostic_questions', current)
             self.assertNotIn('diagnostic_questions', entry)
             self.assertTrue(item['reason'].strip() and item['standard_status'].strip() and item['checked'])

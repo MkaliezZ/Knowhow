@@ -272,8 +272,49 @@ def _science_r783():
     return changes
 
 
-def before_r783(topic):
+R784_UNITS = {
+    'physics.distinguish-below-audible-and-above-audible-sound-from-sound-that-is-simply-weak': '声音的特性',
+    'physics.trace-light-from-a-source-via-a-nonluminous-object-to-the-eye-and-locate-an-obstruction': '光的反射',
+    'physics.predict-the-direction-of-density-change-from-volume-change-at-constant-mass': '密度',
+}
+
+
+@cache
+def _locations_r784():
+    """Only unpaired references changed, including three grade-eight unit corrections."""
+    changes = {}
+    previous = []
+    for row in json.loads((HANDOFF / 'R784/locations.json').read_bytes()):
+        key, index = row['topic'], row['index']
+        old, new = row['previous'], row['current']
+        entries = changes.setdefault(key, {})
+        expected = dict(old, location=new['location'], reference=new['reference'])
+        if key in R784_UNITS and index == 0:
+            expected['unit'] = R784_UNITS[key]
+        if (index in entries or old.get('diagnostic_questions') or new != expected
+                or new['reference'] == old['reference'] or new['location'] == old['location']):
+            raise ValueError(f'{key}: unexpected R784 textbook correction at {index}')
+        entries[index] = (old, new)
+        previous.append((key, index, old))
+    baseline = json.dumps(sorted(previous), sort_keys=True, ensure_ascii=False, separators=(',', ':'))
+    if (len(previous) != 284 or len(changes) != 245
+            or sha256(baseline.encode()).hexdigest() != 'd9e8a97cf897584f07e318d79831c35abe48451e17a871d75540b4ca7dbbdb7a'):
+        raise ValueError('R784 previous entries do not match the R783 science and physics catalogue')
+    return changes
+
+
+def before_r784(topic):
     books = topic['editions'].copy()
+    if topic['id'].startswith(('science.', 'physics.')):
+        for index, (old, new) in _locations_r784().get(topic['id'], {}).items():
+            if index >= len(books) or books[index] != new:
+                raise ValueError(f"{topic['id']}: changed R784 textbook placement at {index}")
+            books[index] = old.copy()
+    return books
+
+
+def before_r783(topic):
+    books = before_r784(topic)
     if topic['id'].startswith('geography.'):
         return _without_readings('R783', topic, books)
     if not topic['id'].startswith('science.'):

@@ -2,6 +2,14 @@
 
 [返回首页](../README.md)
 
+## R784 用印刷页、PDF 页和平台图号找题
+
+解压[物理与小学科学练习包](../handoff/R784/Knowhow-R784-handoff.zip)。发给学生时只复制 `index.html`、`reader.js` 和 `reader.css`。教师打开 `teacher.html` 可核对答案并查看[阅读页与配题页](../handoff/R784/readings.csv)。
+
+- 选“八年级上册 · 2022课标”，输入“印刷第39页”或“国家平台第46图”，查 `P8U01` 的听觉频率范围。练习链接用 PDF 页，阅读链接用图号。
+- 选“三年级上册”，搜 `S3U05`。第 31 页对照三种物态的特征，练习取第 30 页。选 `S3U06`，区分三上教材的观察活动与五至六年级实验目录第 81 项。
+- 搜 `H101` 查看高中物理选修课标。原件链接若提示访问受限，从教师页的备用入口选附件 8，再按印刷页或 PDF 页查找。
+
 ## R783 按课名和原页选题
 
 解压[小学科学原页与高中地理读图](../handoff/R783/Knowhow-R783-handoff.zip)，打开 `index.html` 或 `teacher.html`。给学生单独分发时保留 `index.html`、`reader.css` 和 `reader.js`。

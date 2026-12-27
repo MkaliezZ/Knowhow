@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R783 (development)
+## Current status · R784 (development)
 
 The core graph contains **27,434 topics**, **157,040 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 552 diagnostic questions.
+
+**R784 Junior physics, primary science and the senior physics curriculum** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R784/Knowhow-R784-handoff.zip) · [Guide](handoff/R784/README.md) · [Reading and practice pages](handoff/R784/readings.csv) · [Question sets](handoff/R784/review.csv) · [Curriculum links](handoff/R784/standards.csv) · [Source files and checksums](handoff/R784/sources.json)
+
+**214 textbook links now point to 191 printed pages across nine books.** We corrected three Grade 3 lessons and three Grade 8 sections. Search for `P8U01` in `index.html` to find the hearing range table on printed page 39, image 46 on the national platform. A separate set of 70 links opens 49 requirements on pages 35–41 of the senior physics curriculum.
+
+The workbook organizes **535 distinct existing questions into 283 sets**. Reading and practice pages differ in 31 entries. The teacher view also distinguishes the grade of a textbook from the grade range in the experiment list. The [open list](handoff/R782/remaining.csv) still has 144 edition-specific practice gaps, including 88 in STEM. English and mathematics are unchanged.
 
 **R783 Primary science textbooks and senior geography data** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R783/Knowhow-R783-handoff.zip) · [Guide](handoff/R783/README.md) · [Reading and practice pages](handoff/R783/readings.csv) · [Question sets](handoff/R783/review.csv) · [Curriculum links](handoff/R783/standards.csv) · [Geography sources](handoff/R783/earth.json)
 
@@ -505,6 +511,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R784 handoff](handoff/R784/README.md) · [Physics and primary science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R784/Knowhow-R784-handoff.zip) · [Page comparison](handoff/R784/readings.csv) · [Experiment list](handoff/R784/experiments.json)
 - [R783 handoff](handoff/R783/README.md) · [Primary science textbooks and senior geography data](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R783/Knowhow-R783-handoff.zip)
 - [R782 handoff](handoff/R782/README.md) · [Emulator testing and troubleshooting](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R782/Knowhow-R782-handoff.zip)
 - [R781 handoff](handoff/R781/README.md) · [Seamount surveys and marine news](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip)
