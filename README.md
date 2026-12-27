@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R772（开发版）
+## 当前进度 · R773（开发版）
 
-九科图谱收录 **27,434 个知识点**、**156,982 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、540 道诊断题。
+九科图谱收录 **27,434 个知识点**、**156,984 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、544 道诊断题。
+
+**R773 调查边界与原文对读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip) · [使用说明](handoff/R773/README.md) · [原件与课标](handoff/R773/review.csv) · [待核清单](handoff/R773/remaining.csv)
+
+**地理和思想政治新增 3 组 6 题。** 高三地理可以叠加两条调查边界。作者数据中有 490 条记录的外接框完全相同，实际有两种边界。点击“放大东侧”就能看出差异。
+
+2022 年版《中国共产党章程》47 页正文与官网逐页相符，第 16 页补齐一处原版定位。全科待核由 152 处降至 **151 处**，其中理科 **92 处**。地理论文作者数据、欧盟采纳版 IAS 7 分别配题，两处原登记仍待核。英语和数学未改动。
 
 **R772 算法初步与移动应用设计**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip) · [使用说明](handoff/R772/README.md) · [三版课标对照](handoff/R772/review.csv) · [理科原件复核](handoff/R772/science.csv) · [待核清单](handoff/R772/remaining.csv)
 
@@ -439,6 +445,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R773 交接说明](handoff/R773/README.md) · [调查边界与原文对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip)
 - [R772 交接说明](handoff/R772/README.md) · [算法初步与移动应用设计](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip)
 - [R771 交接说明](handoff/R771/README.md) · [理科原件核查与哲学原典对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R771/Knowhow-R771-handoff.zip)
 - [R770 交接说明](handoff/R770/README.md) · [理科原始资料与遥感读图](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/Knowhow-R770-handoff.zip)

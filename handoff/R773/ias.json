@@ -1,0 +1,61 @@
+{
+  "id": "V078",
+  "topic": "politics.separate-cashflow-and-accounting-result",
+  "section": "Reporting cash flows from operating activities",
+  "original": {
+    "name": "国际财务报告准则基金会（专题阅读）",
+    "volume": "IAS 7 现金流量表",
+    "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/",
+    "sha256": "48a6e9fa40a7f47efa92584d3ccc9eb8b8b8d25464aaad4a12da4b1f35b904ef",
+    "locator": "IFRS Foundation 的 IAS 7 简介列举经营活动现金流的直接法与间接法。沿革还说明 IFRS 18 引起的修订。",
+    "printed": null,
+    "pdf": null
+  },
+  "eu": {
+    "name": "欧盟官方公报（国际会计准则选读）",
+    "volume": "2023 年 L 237 · IAS 7 现金流量表",
+    "url": "https://publications.europa.eu/resource/cellar/882e51fa-5c06-11ee-9220-01aa75ed71a1.0006.01/DOC_1",
+    "reader": "https://eur-lex.europa.eu/eli/reg/2023/1803/oj/eng",
+    "published": "2023-09-26",
+    "sha256": "e4fde71d4db44ef7c6c74055a564c8cb071340442b63185ff1700c86a64579e5",
+    "locator": "欧盟委员会条例 (EU) 2023/1803 英文公报附件。第 18(b) 段从损益调整到经营现金流，第 20(a)–(c) 段列示调整项目。",
+    "printed": 45,
+    "label": "L 237/45",
+    "pdf": 45,
+    "pages": [
+      {"printed": 42, "pdf": 42, "locator": "L 237/42 · IAS 7 篇首及标题"},
+      {"printed": 45, "pdf": 45, "locator": "L 237/45 · 第 18、19 段和第 20 段首句至 (c) 项"},
+      {"printed": 46, "pdf": 46, "locator": "L 237/46 · 第 20 段末尾补充的另一种列示方式，随后转入第 21 段"}
+    ]
+  },
+  "uk": {
+    "name": "英国会计准则认可委员会（UKEB）",
+    "volume": "2024 年英国采纳版 · IAS 7 现金流量表",
+    "url": "https://media.endorsement-board.uk/documents/IAS_7_-_Statement_of_Cash_Flows_2024.pdf",
+    "reader": "https://www.endorsement-board.uk/standards/text-by-standard/text-by-standard-2024/",
+    "published": "2024-03-15",
+    "sha256": "46461c7c4c37c9d4405e5415e57fd157cca3f7e4aa61ac6417ebe063399e05c2",
+    "locator": "英国采纳版 IAS 7 英文单行本，载明所据准则截至 2024 年 1 月 1 日。第 18 段和第 20 段分在两页。",
+    "printed": 8,
+    "label": "8",
+    "pdf": 8,
+    "pages": [
+      {"printed": 2, "pdf": 2, "locator": "版本日期及 IFRS Foundation 版权说明"},
+      {"printed": 8, "pdf": 8, "locator": "第 18 段及第 19 段开头"},
+      {"printed": 9, "pdf": 9, "locator": "第 19 段续文及第 20 段全文"}
+    ]
+  },
+  "comparison": {
+    "method": "用 PDFium 读取两版文字层，去页眉页脚，取第 18 段段号至第 20 段末句。将连续空白折为单个空格，统一连字符与撇号，去软连字符，保留大小写、标点及分项标记。按 Unicode 字符计长，计算 UTF-8 的 SHA-256。",
+    "result": "两版第 18 至 20 段规范化后一致。基金会简介的间接法释义与去掉分项标记的第 18(b) 段相比，仅在 payments 后少一个逗号。",
+    "chars": 2030,
+    "sha256": "9f946c6def8cb877f5f87bc837c0528d561ae71bdf16269629bb39009912536b",
+    "parts": [
+      {"clause": "18(b)", "eu": 45, "uk": 8, "summary": "间接法须调整损益", "chars": 276, "sha256": "c168233406fbbc628671e1cb1a3d07d0b3ac08518e37535b9bdd279535844f16"},
+      {"clause": "20(a)", "eu": 45, "uk": 9, "summary": "存货及经营性应收、应付的变动", "chars": 84, "sha256": "68382bc4ddf06142e5ec9b408afda9b30591713c91ec704099f5314c8779d150"},
+      {"clause": "20(b)", "eu": 45, "uk": 9, "summary": "折旧等非现金项目", "chars": 159, "sha256": "c5185cf74a2fbc5e10bed12ed67e5f8fa5b7e2c3486386c29b7d1a1a110eb144"},
+      {"clause": "20(c)", "eu": 45, "uk": 9, "summary": "现金影响属于投资或筹资活动的其他项目", "chars": 85, "sha256": "39fcdeb863debbfa533ad09a55b6e1b479732882b0cace2c5fe014d38ffda8c4"}
+    ]
+  },
+  "limit": "两份正式采纳文本均为 IFRS 18 修订前的 IAS 7。页号只适用于各自版面，基金会原登记网页仍无页码，未核定基金会年刊的 A 前缀印刷页。专题练习只依据指定版次和题设数据。"
+}

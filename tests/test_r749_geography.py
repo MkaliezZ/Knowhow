@@ -6,6 +6,7 @@ import unittest
 from urllib.parse import unquote
 
 from page_reference import has_page
+from r761_placements import before_r773
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,7 +47,7 @@ class GeographySources(unittest.TestCase):
                 self.assertEqual((row['topic'], row['title']), (topic['id'], topic['title']))
                 self.assertEqual((row['subject'], topic['subject'], row['grade'], topic['grade']),
                                  ('地理', '地理', 12, 12))
-                originals = [b for b in topic['editions'] if (b['name'], b['volume'])
+                originals = [b for b in before_r773(code, topic) if (b['name'], b['volume'])
                              == (gap['edition'], gap['volume'])]
                 self.assertFalse(any(has_page(b) for b in originals))
                 web, = [b for b in originals if b.get('diagnostic_questions')]

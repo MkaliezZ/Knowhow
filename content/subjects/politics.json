@@ -1397,6 +1397,21 @@
             "politics.distinguish-party-charter-purpose-and-paper.r749-v069-basic",
             "politics.distinguish-party-charter-purpose-and-paper.r749-v069-transfer"
           ]
+        },
+        {
+          "name": "共产党员网（专题阅读）",
+          "volume": "中国共产党章程",
+          "grade": 10,
+          "band": "高中",
+          "unit": "必修3 政治与法治",
+          "chapter": "总纲第四项 · 宗旨、组织性质与工作记录",
+          "location": "印刷第16页（PDF第16页，页脚016）。2022年10月22日通过的修订本。总纲党的建设基本要求第四项说明服务宗旨及其在工作中的体现。对读第1页总纲首段和第19页第一章第二条，注意材料的主语和栏目。",
+          "reference": "https://download.12371.cn/wenjian/2022/11/1/djcbesddz.pdf#page=16",
+          "reader": "https://www.12371.cn/special/zggcdzc/zggcdzcqw/#zonggang",
+          "diagnostic_questions": [
+            "politics.distinguish-party-charter-purpose-and-paper.r773-v069-basic",
+            "politics.distinguish-party-charter-purpose-and-paper.r773-v069-transfer"
+          ]
         }
       ]
     },
@@ -4468,6 +4483,21 @@
           "diagnostic_questions": [
             "politics.separate-cashflow-and-accounting-result.r766-p8-basic",
             "politics.separate-cashflow-and-accounting-result.r766-p8-transfer"
+          ]
+        },
+        {
+          "name": "欧盟官方公报（国际会计准则选读）",
+          "volume": "2023 年 L 237 · IAS 7 现金流量表",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 财经与生活",
+          "chapter": "经营活动现金流的间接法 · 应收款与应付款的变动",
+          "location": "印刷第45页（PDF第45页，版号L 237/45）。欧盟公报2023年9月26日英文版，IAS 7 第18(b)和20(a)段。以损益为起点检查经营性应收款、应付款等的变动。金额均为模拟数据。",
+          "reference": "https://publications.europa.eu/resource/cellar/882e51fa-5c06-11ee-9220-01aa75ed71a1.0006.01/DOC_1#page=45",
+          "reader": "https://eur-lex.europa.eu/eli/reg/2023/1803/oj/eng",
+          "diagnostic_questions": [
+            "politics.separate-cashflow-and-accounting-result.r773-v078-basic",
+            "politics.separate-cashflow-and-accounting-result.r773-v078-transfer"
           ]
         }
       ]
@@ -18053,6 +18083,70 @@
       "correct": 1,
       "hint": "原段怎样把哲学体系的差异和思想发展的整体联系起来？",
       "feedback": "比喻要求同时理解观点间的冲突与它们在发展中的作用。单靠出现较晚无法判定某种学说必然正确。"
+    },
+    {
+      "id": "politics.distinguish-party-charter-purpose-and-paper.r773-v069-basic",
+      "topic": "politics.distinguish-party-charter-purpose-and-paper",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一张引文卡摘自 2022 年党章总纲。原段先写“坚持全心全意为人民服务”，继而说明要把群众利益放在第一位，并写到群众路线。卡片只需标出根本宗旨及其所在栏目，哪项准确？",
+      "options": [
+        "全心全意为人民服务，出自总纲关于党的建设基本要求的第四项",
+        "从群众中来、到群众中去，出自总纲关于党的性质的首段",
+        "全心全意为人民服务，出自总纲之后的第四条"
+      ],
+      "correct": 0,
+      "hint": "先读第四项开头，再看“第四”是列举的序号还是条文编号。",
+      "feedback": "页脚 016 的第四项在总纲内，开头给出宗旨，后文说明如何在工作中贯彻。第一章从页脚 019 开始，章内条号另编。"
+    },
+    {
+      "id": "politics.distinguish-party-charter-purpose-and-paper.r773-v069-transfer",
+      "topic": "politics.distinguish-party-charter-purpose-and-paper",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "同学把一段材料分成三张卡。甲概括总纲开头对党组织性质的说明，乙概括总纲中服务人民的要求，丙摘自一份当地工作记录，写走访时新增了手语服务。要给“党章怎样表述宗旨”和“当地怎样落实”两栏各配一张卡，应怎样选？",
+      "options": [
+        "宗旨用甲，落实用乙",
+        "宗旨用丙，落实用甲",
+        "宗旨用乙，落实用丙"
+      ],
+      "correct": 2,
+      "hint": "区分文件所规定的要求和当地实际发生的事情。",
+      "feedback": "乙能说明组织为谁服务。丙提供一个具体地方的做法，只能据此介绍该例。甲回答组织性质的问题。"
+    },
+    {
+      "id": "politics.separate-cashflow-and-accounting-result.r773-v078-basic",
+      "topic": "politics.separate-cashflow-and-accounting-result",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "模拟维修店本月完成服务并确认收入 12 万元，其中 3 万元下月收。本月确认并付清费用 7 万元，除此之外没有其他收支、税费或调整。按本题口径，本月利润和经营活动现金净流入各是多少？",
+      "options": [
+        "利润 2 万元，现金净流入 5 万元",
+        "利润 5 万元，现金净流入 2 万元",
+        "利润 5 万元，现金净流入 5 万元"
+      ],
+      "correct": 1,
+      "hint": "先算收入减费用，再将尚未收回的款项单列。",
+      "feedback": "本月利润为 12－7＝5 万元。新增应收款 3 万元尚未收到，经营活动现金净流入为 5－3＝2 万元，和实收 9 万元减实付 7 万元相符。"
+    },
+    {
+      "id": "politics.separate-cashflow-and-accounting-result.r773-v078-transfer",
+      "topic": "politics.separate-cashflow-and-accounting-result",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "某模拟企业本月利润为 6 万元。客户付清以前所欠的 4 万元，本月又有已计入费用的 2 万元暂未付给供应商。其他项目均当月确认并收付，忽略税费。用间接法核对本月经营活动现金净流入，哪份记录正确？",
+      "options": [
+        "6＋4＋2＝12 万元，收回旧款和暂未付出的费用都要加回",
+        "6－4＋2＝4 万元，收回旧款应当扣去",
+        "6＋4－2＝8 万元，未付费用还要再扣一次"
+      ],
+      "correct": 0,
+      "hint": "检查应收款减少和应付款增加分别怎样影响本月利润与现金净流入的差额。",
+      "feedback": "旧款本月收回，增加本月现金但不形成新的收入。未付费用已减少利润，尚未流出现金。只考虑这两项，经营活动现金净流入比利润多 6 万元。"
     }
   ]
 }

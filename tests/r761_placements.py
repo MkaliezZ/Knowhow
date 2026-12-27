@@ -24,6 +24,7 @@ PLACEMENTS = {
              'V210': (2, 9), 'V211': (3, 86), 'V212': (2, 71), 'V213': (3, 32),
              'V214': (2, 82), 'V222': (2, 44), 'V223': (2, 45)},
     'R771': {'V104': (9, 243), 'V108': (10, 68)},
+    'R773': {'V069': (4, 16), 'V078': (5, 45), 'V055': (12, None)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -34,6 +35,7 @@ GRADES = {
     'R769': {'V040': 12, 'V056': 12, 'V208': 10, 'V209': 11, 'V210': 11, 'V211': 11,
              'V212': 11, 'V213': 11, 'V214': 11, 'V222': 10, 'V223': 10},
     'R771': {code: 12 for code in PLACEMENTS['R771']},
+    'R773': {'V069': 10, 'V078': 12, 'V055': 12},
 }
 R764_BOOKS = {
     'V157': ('华东师范大学出版社《科学》（2022年版课程标准修订教材）', '科学九年级上册'),
@@ -56,19 +58,31 @@ R769_BOOKS = {
     'V056': ('美国地质调查局（水资源年报）', 'Water Resources Data—New Jersey, Water Year 2002, Volume 3'),
 }
 R771_WEB = {'V066': 0, 'V067': 0, 'V087': 1}
+R773_BOOKS = {
+    'V078': ('欧盟官方公报（国际会计准则选读）', '2023 年 L 237 · IAS 7 现金流量表'),
+}
+R773_DATA = 'https://figshare.com/articles/dataset/Species_Studied_Geography/26122111'
 SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
                'R767': (R767_BOOKS, 'data'), 'R768': (R768_BOOKS, 'standard'),
-               'R769': (R769_BOOKS, 'web')}
+               'R769': (R769_BOOKS, 'web'), 'R773': (R773_BOOKS, 'web')}
 
 
 @cache
 def additions(release='R761'):
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
              'R766': 'R764', 'R767': 'R766', 'R768': 'R767', 'R769': 'R768',
-             'R771': 'R769'}[release]
+             'R771': 'R769', 'R773': 'R771'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
     books, kind = SUPPLEMENTS.get(release, ({}, None))
+    if release == 'R773':
+        # The dataset is an additional placement, not a printed page of the article.
+        data, = json.loads((HANDOFF / release / 'data.json').read_bytes())
+        if (data['id'] != 'V055' or data['format'] != 'SHP' or data['reference'] != R773_DATA
+                or data['reader'] != old['V055']['reference'] or data['leaf'] is not None
+                or [p['id'] for p in pages] != ['V069']):
+            raise ValueError('Expected one original R773 page and the unpaginated V055 companion')
+        pages.append(data)
     if books:
         other = json.loads((HANDOFF / release / 'alternates.json').read_bytes())
         if ({p['id'] for p in pages} != PLACEMENTS[release].keys() - books.keys()
@@ -92,7 +106,7 @@ def additions(release='R761'):
             if gap['kind'] != kind or book == books[code]:
                 raise ValueError(f'{code}: supplementary book must preserve the {kind} gap')
             book = books[code]
-        token = code.lower() if release == 'R771' else f'p{printed}'
+        token = code.lower() if release in ('R771', 'R773') else f'p{printed}'
         pair = [f"{gap['topic']}.{release.lower()}-{token}-{mode}" for mode in ('basic', 'transfer')]
         if (code in out or row['index'] != index or row['printed'] != printed
                 or (row['name'], row['volume']) != book
@@ -130,8 +144,13 @@ def _without(release, code, topic, books):
     return books[:index] + books[index + 1:]
 
 
+def before_r773(code, topic):
+    # The EU reading and the grade-10 economic lesson are two views of one topic.
+    return _without('R773', 'V078' if code == 'V096' else code, topic, topic['editions'])
+
+
 def before_r771(code, topic):
-    books = topic['editions']
+    books = before_r773(code, topic)
     # Kant, Feuerbach and Hegel share a topic. Restore both additions in reverse order.
     if code in ('V082', 'V104', 'V108'):
         books = _without('R771', 'V108', topic, books)

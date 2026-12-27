@@ -27628,6 +27628,21 @@
             "geography.climate-warming-ecosystem-phenology-range-and-controls.r756-p4-basic",
             "geography.climate-warming-ecosystem-phenology-range-and-controls.r756-p4-transfer"
           ]
+        },
+        {
+          "name": "美国地质调查局等（作者研究）（选修配套原始资料）",
+          "volume": "Insufficient and biased representation of species geographic responses to climate change",
+          "grade": 12,
+          "band": "高中",
+          "unit": "环境保护专题资料",
+          "chapter": "作者配套数据 · 物种记录与调查区边界",
+          "location": "作者公开的 Species Studied Geography 图层，第1048与1814条按文件顺序从1计数。两条的经纬度极值相同，调查边界不同。图层中的记录顺序不代表先后年份。新增山脊样点为课堂模拟。",
+          "reference": "https://figshare.com/articles/dataset/Species_Studied_Geography/26122111",
+          "reader": "https://pubs.usgs.gov/publication/70256048#abstract",
+          "diagnostic_questions": [
+            "geography.climate-warming-ecosystem-phenology-range-and-controls.r773-v055-basic",
+            "geography.climate-warming-ecosystem-phenology-range-and-controls.r773-v055-transfer"
+          ]
         }
       ]
     },
@@ -253434,6 +253449,38 @@
       "correct": 2,
       "hint": "把两时刻的浓度变化与期间只由光合作用产生的氧分开。",
       "feedback": "两次读数相差约1.3和4.5 mg/L。水中氧还会被消耗，与空气交换或随水流迁移，单凭这组浓度不能分离光合作用的贡献。"
+    },
+    {
+      "id": "geography.climate-warming-ecosystem-phenology-range-and-controls.r773-v055-basic",
+      "topic": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "研究气候变化与物种分布时，调查区图层有 1,919 条记录，其中 8 条没有图形。第 1048 条使用的多边形在文件中共出现 391 次。只看这组记录，哪项判断有依据？",
+      "options": [
+        "391 个不同的调查边界都发生了移动",
+        "391 条记录共用同一调查边界，实际涉及多少次独立调查仍要查原始研究",
+        "没有图形的 8 条记录表示当地原本没有物种"
+      ],
+      "correct": 1,
+      "hint": "一条记录、一个图形和一次独立调查分别靠什么识别？",
+      "feedback": "多个物种可以共用一幅调查区图。重复图形只说明所记录的范围相同，研究次数和实际分布变化还要另查。缺图也不能解释为没有物种。"
+    },
+    {
+      "id": "geography.climate-warming-ecosystem-phenology-range-and-controls.r773-v055-transfer",
+      "topic": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "为判断某物种在持续变暖期间是否向高处移动，研究者准备比较两次模拟调查。两张图的最西、最东、最南和最北坐标逐一相等，但第二次覆盖了第一次未到达的一处山脊。该怎样处理山脊上的新记录？",
+      "options": [
+        "外框相同，把山脊记录直接算作向高处移动的证据",
+        "旧调查没到山脊，按当时物种数为零计算变化",
+        "单列新增调查区，在共同覆盖且调查条件可比的地段比较多年记录"
+      ],
+      "correct": 2,
+      "hint": "四个极值能说明两条边界围住的每个地点都相同吗？",
+      "feedback": "外框只保留四个方向的极值。旧调查没有到达山脊，无法据此判断当时有没有该物种。应先比较重叠范围内同季节、相近调查强度的多年记录，再分析其他影响因素。"
     }
   ]
 }

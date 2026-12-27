@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R772 (development)
+## Current status · R773 (development)
 
-The core graph contains **27,434 topics**, **156,982 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 540 diagnostic questions.
+The core graph contains **27,434 topics**, **156,984 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 544 diagnostic questions.
+
+**R773 Survey boundaries and source readings** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip) · [Guide](handoff/R773/README.md) · [Sources and curriculum](handoff/R773/review.csv) · [Open records](handoff/R773/remaining.csv)
+
+**Six new geography and politics questions in three pairs.** The Grade 12 geography map lets students overlay two survey boundaries. In the researchers’ dataset, 490 records share one bounding box but trace two distinct shapes. Zoom in on the eastern edge to see the difference.
+
+The 2022 Party Constitution matches the official web text across all 47 pages. Page 16 resolves one record, bringing the total from 152 to **151**, including **92 in science subjects**. The geography dataset and the EU edition of IAS 7 support separate exercises. Both original page references remain open. English and mathematics are unchanged.
 
 **R772 Algorithms and mobile app design** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip) · [Guide](handoff/R772/README.md) · [Curriculum comparison](handoff/R772/review.csv) · [Science source checks](handoff/R772/science.csv) · [Open records](handoff/R772/remaining.csv)
 
@@ -439,6 +445,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R773 handoff](handoff/R773/README.md) · [Survey boundaries and source readings](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R773/Knowhow-R773-handoff.zip)
 - [R772 handoff](handoff/R772/README.md) · [Algorithms and mobile app design](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip)
 - [R771 handoff](handoff/R771/README.md) · [Science source checks and philosophy readings](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R771/Knowhow-R771-handoff.zip)
 - [R770 handoff](handoff/R770/README.md) · [Science sources and satellite images](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/Knowhow-R770-handoff.zip)

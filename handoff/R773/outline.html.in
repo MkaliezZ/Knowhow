@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外接框相同，边界也相同吗？ · V055 教师读图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#123e40;background:#f2f6f3;font:16px/1.6 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:22px}header,nav,.key{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header{justify-content:space-between;color:#47706c;font-size:.9rem}
+h1{font-size:clamp(1.38rem,4.8vw,2.15rem);line-height:1.25;margin:21px 0 5px}a{color:#076256;text-underline-offset:3px}
+p{margin:7px 0 12px}nav{margin:20px 0 14px}button,label{font:inherit;cursor:pointer}button{color:#0c5751;background:white;border:1px solid #a0beb6;border-radius:7px;padding:8px 14px}button[aria-pressed=true]{background:#08534e;color:white}label{display:flex;gap:6px;align-items:center;margin-left:auto}input{width:19px;height:19px;accent-color:#075c54}
+section{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(270px,1fr);gap:20px;align-items:start}
+figure{margin:0;background:white;border:1px solid #ccded7;border-radius:12px;overflow:hidden}
+svg{width:100%;display:block}svg text{fill:#264e4b;font-size:16px;stroke:none}svg text[paint-order]{stroke:white}figcaption,footer{font-size:.9rem;color:#42645f}
+figcaption{padding:10px 14px}h2{font-size:1.12rem;margin:.6em 0 .25em}.key{gap:12px;margin:6px 0 12px;font-weight:600}
+.key span:before{content:"";display:inline-block;width:34px;margin-right:8px;vertical-align:middle;border-top:4px solid #076863}
+.key span+span:before{border-top:4px dashed #ad4e17}#status{padding:12px 15px;background:#deede4;border-radius:7px}
+footer{border-top:1px solid #c4d8d0;margin-top:20px;padding-top:12px;overflow-wrap:anywhere}
+@media(max-width:740px){section{display:block}main{padding:14px}nav{gap:6px}button{flex:1;min-width:42%;padding:7px}label{margin:3px 0}aside{padding-top:8px}}
+@page{size:A4;margin:13mm}
+@media print{body{background:white;font-size:11pt}main{padding:0}nav,header a{display:none}section{display:block}figure{max-width:135mm;margin:auto;break-inside:avoid}footer{font-size:9pt}footer a:after{content:" " attr(href)}#status{padding:0}h1{font-size:19pt}p{margin:4px 0}h2{margin:6px 0}}
+</style>
+<main>
+<header><a href="index.html#V055">← 返回教师卷</a><span>V055 · 高三地理 · 教师读图</span></header>
+<h1>外接框相同，边界也相同吗？</h1>
+<p>先分开看两条研究范围记录，再叠加轮廓。找一找，哪一侧的线条分开了？</p>
+<nav aria-label="选择视图">
+<button data-view="a">1048 号</button><button data-view="b">1814 号</button><button data-view="both">两条叠加</button><button data-view="detail">放大东侧</button>
+<label><input id="box" type="checkbox" checked>显示外接框</label>
+<button id="print">打印本页</button>
+</nav>
+<section>
+<figure>
+<svg id="map" role="img" aria-labelledby="mapTitle desc" viewBox="0 0 600 480"></svg>
+<figcaption id="frame"></figcaption>
+</figure>
+<aside>
+<div class="key"><span>1048 号</span><span>1814 号</span></div>
+<p id="status" aria-live="polite"></p>
+<h2>沿南纬 26.5° 向东读</h2>
+<p id="answer"></p>
+<h2>记录数和轮廓数</h2>
+<p id="counts"></p>
+<p>两条记录不是时间序列。记录号不代表年份，范围差异不能用来判断物种迁移方向或气候变化效应。</p>
+</aside>
+</section>
+<footer><a id="source" rel="noopener">数据来源</a> · SpeciesGeography.shp<br>
+记录号从 1 开始，顶点数含闭合点。示意图按经纬度等间隔绘制，北向上、东向右，不用于量距或测算面积。<span id="precision"></span></footer>
+</main>
+<script>
+const data=__OUTLINE__;
+const el=id=>document.getElementById(id), [a,b]=data.lines, box=el('box'), buttons=document.querySelectorAll('[data-view]');
+const [w,s,e,n]=data.bounds, colors=['#076863','#ad4e17'];
+el('source').href=data.source;
+el('source').textContent=data.citation;
+el('precision').textContent=data.precision;
+el('counts').textContent='全层 '+data.records+' 条记录，含 '+data.nulls+' 条空几何。共 '+data.shared_frame+' 条具有图中外接框，其中 '+a.count+' 条与 1048 号的几何记录体完全相同，另 '+b.count+' 条与 1814 号相同。';
+el('answer').textContent='东侧交点分别约在东经 '+a.crossing+'° 和 '+b.crossing+'°，1048 号在西。四个极值只能确定外接框，不能确定中间的走向。';
+let mode='both';
+function draw(){
+  const detail=mode==='detail',active=[mode!=='b',mode!=='a'];
+  buttons.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.view===mode)));
+  const [left,bottom,right,top]=detail?[30,-27.8,33,-25.3]:[15,-36,34,-21];
+  const scale=Math.min(526/(right-left),416/(top-bottom));
+  const X=v=>58+(v-left)*scale,Y=v=>22+(top-v)*scale;
+  const line=(x,y,u,v)=>'M'+X(x)+' '+Y(y)+' L'+X(u)+' '+Y(v);
+  const rect=([x,y,u,v])=>'x="'+X(x)+'" y="'+Y(v)+'" width="'+(u-x)*scale+'" height="'+(v-y)*scale+'"';
+  const step=detail ? 0.5 : 4, grid=[];
+  for(let i=detail?30.5:16;i<right;i+=step){
+    grid.push('<path d="'+line(i,top,i,bottom)+'"/><text text-anchor="middle" y="467" x="'+X(i)+'">'+i+'°E</text>');
+  }
+  for(let i=detail?-27.5:-35;i<top;i+=step){
+    grid.push('<path d="'+line(left,i,right,i)+'"/><text text-anchor="end" x="54" y="'+(Y(i)+6)+'">'+(-i)+'°S</text>');
+  }
+  const clip=rect([left,bottom,right,top]);
+  const paths=data.lines.map((l,i)=>active[i]?'<path data-record="'+l.number+'" d="M'+l.samples.map(([,x,y])=>X(x)+','+Y(y)).join(' L')+' Z" fill="'+colors[i]+'" fill-opacity=".07" stroke="'+colors[i]+'" stroke-width="4" stroke-linejoin="round" '+(i?'stroke-dasharray="10 7"':'')+'/>':'').join('');
+  let notes='';
+  if(detail){
+    notes='<path d="'+line(left,data.latitude,right,data.latitude)+'" stroke="#485858" stroke-width="2" stroke-dasharray="3 4"/>';
+    data.lines.forEach((l,i)=>{
+      const x=X(l.crossing),y=Y(data.latitude);
+      notes+='<circle cx="'+x+'" cy="'+y+'" r="6" fill="'+colors[i]+'"/><text x="'+x+'" y="'+(y-15)+'" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5">'+l.crossing+'°E</text>';
+    });
+  }else{
+    notes='<rect '+rect(data.focus)+' fill="none" stroke="#664517" stroke-width="2" stroke-dasharray="5 4"/>';
+  }
+  const border=box.checked?'<rect id="bounds" '+rect(data.bounds)+' stroke="#526765" stroke-width="2" fill="none"/>':'';
+  const title=document.querySelector('[aria-pressed="true"]').textContent;
+  el('status').textContent=title+' · '+(detail?'看横虚线与两条轮廓的交点。':data.lines.filter((l,i)=>active[i]).map(l=>l.vertices+' 个原顶点简化为 '+l.samples.length+' 点').join('，')+'。虚线小框标出东侧观察区。');
+  el('map').innerHTML='<title id="mapTitle">'+title+'</title><desc id="desc">'+el('status').textContent+'</desc><defs><clipPath id="clip"><rect '+clip+'/></clipPath></defs><g stroke="#dce7e3">'+grid.join('')+'</g><g clip-path="url(#clip)">'+border+paths+notes+'</g>';
+  el('frame').textContent=(detail?'东侧局部 · 仅东边框落入视野。':'全图 · ')+(box.checked?'共同外接框为东经 '+w+'° 至 '+e+'°，南纬 '+(-n)+'° 至 '+(-s)+'°。':'外接框已隐藏。');
+}
+buttons.forEach(btn=>btn.onclick=()=>{mode=btn.dataset.view;draw()});
+box.onchange=draw;
+el('print').onclick=()=>window.print();
+draw();
+</script>
+</html>
