@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import unittest
 
+from check_r772_sessions import before_r772, catalog as r772_catalog
 from page_reference import has_page, page_numbers
 
 
@@ -69,8 +70,13 @@ class InformationTechnologyR754(unittest.TestCase):
         modules = table('| 模块 | 知识点 | 已有教材定位 | 正文定位 | 目录定位 |')
         publishers = table('| 教材版本或补充读本 | 定位数 |')
         books, counts = Counter(), {}
+        projects = {row['topic']: code for code, row in r772_catalog().items()}
         for topic in self.bank['topics']:
             rows = topic['editions']
+            # R772 added exercises to the catalogue, without supplying textbook pages.
+            if topic['id'] in projects:
+                first = before_r772(projects[topic['id']], topic['id'], rows[0])
+                rows = [first, *rows[1:]]
             books.update(row['name'] for row in rows)
             # The verified p. 58 activity also mentions the contents page.
             catalog = sum('目录' in r['location'] and not r.get('diagnostic_questions') for r in rows)
@@ -99,7 +105,7 @@ class InformationTechnologyR754(unittest.TestCase):
                 self.assertEqual([r for r in old if r['id'] == code], [catalog])
                 self.assertEqual((catalog['topic'], catalog['edition'], catalog['volume'], catalog['kind']),
                                  (topic, PUBLISHER, original, 'index'))
-                first = item['editions'][0]
+                first = before_r772(code, topic, item['editions'][0])
                 self.assertEqual((first['name'], first['volume'], first['reference'], first['grade']),
                                  (PUBLISHER, original, catalog['reference'], 12))
                 self.assertFalse(has_page(first))

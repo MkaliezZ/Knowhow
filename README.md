@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R771（开发版）
+## 当前进度 · R772（开发版）
 
 九科图谱收录 **27,434 个知识点**、**156,982 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、540 道诊断题。
+
+**R772 算法初步与移动应用设计**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip) · [使用说明](handoff/R772/README.md) · [三版课标对照](handoff/R772/review.csv) · [理科原件复核](handoff/R772/science.csv) · [待核清单](handoff/R772/remaining.csv)
+
+**高三信息科技新增 10 组 20 道原创题。** 可按沪科教版两册选修教材的项目目录选练。教师卷可切换 2017、2020、2025 年课标，查看 7 条内容要求在各版的位置。高中信息科技现有 554 道诊断题，515 道由课标条款直接引用。
+
+另复核 49 条理科网页与观测记录。两册教材正文、地理论文原刊和潮汐图整页仍待取得。课标和目录页未计入教材原页，全科仍有 152 处待核，其中理科 92 处。英语和数学未改动。
 
 **R771 理科原件核查与哲学原典对读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R771/Knowhow-R771-handoff.zip) · [使用说明](handoff/R771/README.md) · [理科原件核查](handoff/R771/science.csv) · [原典与课标对照](handoff/R771/review.csv) · [待核清单](handoff/R771/remaining.csv)
 
@@ -433,6 +439,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R772 交接说明](handoff/R772/README.md) · [算法初步与移动应用设计](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip)
 - [R771 交接说明](handoff/R771/README.md) · [理科原件核查与哲学原典对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R771/Knowhow-R771-handoff.zip)
 - [R770 交接说明](handoff/R770/README.md) · [理科原始资料与遥感读图](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/Knowhow-R770-handoff.zip)
 - [R769 交接说明](handoff/R769/README.md) · [河流昼夜观测与高中艺术复习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip)

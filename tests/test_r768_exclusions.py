@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import unittest
 
+from check_r772_sessions import before_r772
 from page_reference import has_page
 
 
@@ -41,7 +42,7 @@ class Electives(unittest.TestCase):
         old = self.gaps[code]
         book, = [e for e in self.topics[old['topic']]['editions']
                  if (e['name'], e['volume']) == (old['edition'], old['volume'])]
-        return book
+        return before_r772(code, old['topic'], book)
 
     def test_elective_catalog_only(self):
         self.assertEqual(self.doc['new_original_pages'], 0)

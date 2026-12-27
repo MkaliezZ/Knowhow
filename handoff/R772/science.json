@@ -1,0 +1,595 @@
+{
+  "checked": "2026-12-26",
+  "scope": "80项中31项是课标补充，不以课标页作为教材页。对其余48项网页与1项观测表，直接核 R770/native.json 的去重来源和检索词。",
+  "method": "核对公开响应文件的 SHA-256 与 R770 原记录。三个固定版本课程源稿从 GitHub 公开 API 取件，按 API 指定的 Base64 解码后再核。按 R770 文本提取规则复核检索词。扫描 HTML 中 href、src、content 明示的 PDF 链接并复核锚文，不包括脚本运行后加载项目。",
+  "limit": "仅审阅原链接及网页中的直接 PDF 线索，不把锚文当成查到的书页。检索词命中不表示全文相同。未发现可证明同版原页的新增书页。",
+  "counts": {
+    "entries": 49,
+    "files": 43,
+    "same_bytes": 33,
+    "matched_markers": 114,
+    "expected_markers": 114,
+    "linked_files": 7,
+    "links": 12,
+    "new_original_pages": 0
+  },
+  "records": [
+    {
+      "ids": [
+        "V012",
+        "V015"
+      ],
+      "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst",
+      "fallback": "https://api.github.com/repos/MobileCSP/MobileCSP/contents/_sources/Unit3-Creating-Graphics-Images/Map-Tour-With-TinyDB.rst?ref=a2a17347b9619df8728594b17bb83af2a78a7d1e",
+      "pdf_links": [],
+      "equal_R770": true,
+      "sha256": "fef0edf205f92c780ade082728b7cd562742812628ac7d886afa6032f1364cbf",
+      "markers": 4,
+      "expected": 4,
+      "file": "V012.html"
+    },
+    {
+      "ids": [
+        "V013"
+      ],
+      "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.rst",
+      "fallback": "https://api.github.com/repos/MobileCSP/MobileCSP/contents/_sources/Unit7-Using-Analyzing-Data/Clicker-App-with-CloudDB-optional.rst?ref=a2a17347b9619df8728594b17bb83af2a78a7d1e",
+      "pdf_links": [],
+      "equal_R770": true,
+      "sha256": "c1e666654e0c0f58253a7e440dcc7f9de166f6e138b185b7e33e1e9e6458544a",
+      "markers": 2,
+      "expected": 2,
+      "file": "V013.html"
+    },
+    {
+      "ids": [
+        "V014"
+      ],
+      "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit7-Using-Analyzing-Data/Data-Map-App.rst",
+      "fallback": "https://api.github.com/repos/MobileCSP/MobileCSP/contents/_sources/Unit7-Using-Analyzing-Data/Data-Map-App.rst?ref=a2a17347b9619df8728594b17bb83af2a78a7d1e",
+      "pdf_links": [],
+      "equal_R770": true,
+      "sha256": "4c6f76b3ca7ce14ee58740944e4ca7b783e0b51043b0c5631b46da7626f8fc74",
+      "markers": 2,
+      "expected": 2,
+      "file": "V014.html"
+    },
+    {
+      "ids": [
+        "V016"
+      ],
+      "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+      "sha256": "b12e73db5e8f5d90c03d09d621119cf7527502b94d64e26da0eb73ba05ea046c",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V016.html"
+    },
+    {
+      "ids": [
+        "V030"
+      ],
+      "url": "https://guides.library.utoronto.ca/chm395/evaluate-sources",
+      "sha256": "8b47999037813040d3057055ef1108f347a647bd71b1a7c43de0ab0c4b1eb0cf",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [
+        "https://onesearch.library.utoronto.ca/sites/default/public/copyright/deceptivejournals_checklist_082018.pdf"
+      ],
+      "expected": 2,
+      "file": "V030.html",
+      "link_labels": [
+        "U of T's Identifying Deceptive Publishers Checklist"
+      ],
+      "limit": "独立的期刊出版者识别清单，不是 CHM395 指南的分页版本。"
+    },
+    {
+      "ids": [
+        "V031",
+        "V032"
+      ],
+      "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+      "sha256": "d62b2297eeff95901d06c26630892dba62c7576e369dc00aeda29d50887fe06e",
+      "equal_R770": false,
+      "markers": 5,
+      "pdf_links": [],
+      "expected": 5,
+      "file": "V031.html"
+    },
+    {
+      "ids": [
+        "V033"
+      ],
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=34432",
+      "sha256": "650f0e830cd8f83f7b79779d090363b4f2743ad350ab6587497870983987d25d",
+      "equal_R770": false,
+      "markers": 2,
+      "pdf_links": [
+        "https://www.lazard.com/media/450338/lazard-levelized-cost-of-storage-version-30.pdf",
+        "http://www.ipd.anl.gov/anlpubs/2016/01/124217.pdf"
+      ],
+      "expected": 2,
+      "file": "V033.html",
+      "link_labels": [
+        "value streams",
+        "ancillary grid services"
+      ],
+      "limit": "另引储能成本分析和辅助电网服务资料，均无本文的同版标记。"
+    },
+    {
+      "ids": [
+        "V035"
+      ],
+      "url": "https://support.google.com/maps/answer/6291838?hl=en",
+      "sha256": "42a1f7f0c281aadf083ffb78d109289f5a5a576ae3a9ab4e756acc964a27effe",
+      "equal_R770": false,
+      "markers": 3,
+      "pdf_links": [],
+      "expected": 3,
+      "file": "V035.html"
+    },
+    {
+      "ids": [
+        "V036"
+      ],
+      "url": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+      "sha256": "f75372da78b6e05eefe8c1c0bc24d5e8db687b78d9818bd983559a358ea86a2b",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [
+        "https://cloudatlas.wmo.int/docs/wmo_407_en-v2.pdf",
+        "https://cloudatlas.wmo.int/docs/wmo_407_en-v1.pdf",
+        "https://cloudatlas.wmo.int/docs/ICA_1956-Vol_I_low_res.pdf",
+        "https://cloudatlas.wmo.int/docs/ICA1930-optimized-for-web.pdf"
+      ],
+      "expected": 2,
+      "file": "V036.html",
+      "link_labels": [
+        "ICA Vol. 2 (1987 edition)",
+        "ICA Vol. 1 (1975 edition)",
+        "ICA Vol. 1 (1956 edition)",
+        "ICA (1930 edition)"
+      ],
+      "limit": "四条均注明旧版，依次是1987、1975、1956和1930年。2017网页的打印按钮不能证明印刷页码。"
+    },
+    {
+      "ids": [
+        "V037"
+      ],
+      "url": "https://ls.nefu.edu.cn/info/1051/8892.htm",
+      "sha256": "e95c2e32914809635ccd74068cdfce30aa76fb40011de1c1a7c31556b1af3a1e",
+      "equal_R770": true,
+      "markers": 3,
+      "pdf_links": [],
+      "expected": 3,
+      "file": "V037.html"
+    },
+    {
+      "ids": [
+        "V038"
+      ],
+      "url": "https://www.mfa.gov.cn/wjdt_674879/sjxw_674887/202505/t20250504_11615424.shtml",
+      "sha256": "1cdc1310ba4bf6d5c8408008a2dcfc7015308a7f2a49c4a7ec476f8f7726b97e",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V038.html"
+    },
+    {
+      "ids": [
+        "V039"
+      ],
+      "url": "https://m.cgs.gov.cn/ddyw/202004/t20200401_560842.html",
+      "sha256": "eaeb772eb68289fba6ead76ad89dec4a4ced9de75be81d1b836d088f35ed2164",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V039.html"
+    },
+    {
+      "ids": [
+        "V040"
+      ],
+      "url": "https://qdio.cas.cn/2019Ver/News/kyjz/201709/t20170926_5478065.html",
+      "sha256": "52c0e3ed105e18e035af2167689a2c6537f742e0e5d11671f7c86e78c5e325fa",
+      "equal_R770": true,
+      "markers": 3,
+      "pdf_links": [],
+      "expected": 3,
+      "file": "V040.html"
+    },
+    {
+      "ids": [
+        "V041",
+        "V042"
+      ],
+      "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+      "sha256": "68645de1b86854ca98471a40eba0057db339b6c6c25d015a0bd42d19f63d328e",
+      "equal_R770": true,
+      "markers": 5,
+      "pdf_links": [],
+      "expected": 5,
+      "file": "V041.html"
+    },
+    {
+      "ids": [
+        "V043"
+      ],
+      "url": "https://web.archive.org/web/20251101104317id_/https://www.mofa.go.jp/press/release/pressite_000001_01228.html",
+      "sha256": "4012d05e5ccb68023e8985516b2270632fa8ffac1b860f2bf77c8e6807f5c1ed",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V043.html"
+    },
+    {
+      "ids": [
+        "V044"
+      ],
+      "url": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html",
+      "sha256": "8fb6a1bd1341a674555a2d9bcf64151dae9fd9831b3384c0fc1a879eb3afd47d",
+      "equal_R770": true,
+      "markers": 3,
+      "pdf_links": [],
+      "expected": 3,
+      "file": "V044.html"
+    },
+    {
+      "ids": [
+        "V045"
+      ],
+      "url": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/xxaqgl/content/post_8802665.html",
+      "sha256": "249987743eedfce3ace0a1f3a8a2b19204f3006d8aede5dd5d858aaf66082942",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V045.html"
+    },
+    {
+      "ids": [
+        "V046",
+        "V047"
+      ],
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+      "sha256": "d1b667d285697c2f222ed18e46b7b9a83ee89b9d2b3c30f4ee1dd0afbc2bb4d3",
+      "equal_R770": true,
+      "markers": 4,
+      "pdf_links": [],
+      "expected": 4,
+      "file": "V046.html"
+    },
+    {
+      "ids": [
+        "V048"
+      ],
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+      "sha256": "42865f30a33153befd04f13e83527d5045310a56458ac00968534b67684b2d77",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V048.html"
+    },
+    {
+      "ids": [
+        "V049"
+      ],
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+      "sha256": "ebb1234a62bbaa5dcb8a3b47b99839c13f41d8965bab5793abf21f2241237bb2",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V049.html"
+    },
+    {
+      "ids": [
+        "V050"
+      ],
+      "url": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss",
+      "sha256": "e13a2b89e034eb4c4de22dcc94c5e5522ab425ee1e55764180dc855d2445b3a2",
+      "equal_R770": true,
+      "markers": 3,
+      "pdf_links": [],
+      "expected": 3,
+      "file": "V050.html"
+    },
+    {
+      "ids": [
+        "V051"
+      ],
+      "url": "https://www.drought.gov/what-is-drought/drought-basics",
+      "sha256": "30dbd7f2b72d73989106f53d13768cb8344e76f449a76afc0619b33405521ec6",
+      "equal_R770": true,
+      "markers": 4,
+      "pdf_links": [],
+      "expected": 4,
+      "file": "V051.html"
+    },
+    {
+      "ids": [
+        "V052"
+      ],
+      "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/",
+      "sha256": "bb3348f1a1d5478a41f25119bfa48e60120850ab9ded85be99cbdfbc11458a67",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [
+        "https://landsat.gsfc.nasa.gov/sites/landsat/files/2013/05/Make-Your-Own-Landsat-Image-Tutorial.pdf"
+      ],
+      "expected": 2,
+      "file": "V052.html",
+      "link_labels": [
+        "ImageJ."
+      ],
+      "limit": "链接指向制作 Landsat 图像的教程，不能为该解读原文补页。"
+    },
+    {
+      "ids": [
+        "V053"
+      ],
+      "url": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
+      "sha256": "b64a921ce5d092765e280502cd560ab2b582727101d3171f4f2c81d1cd13beb8",
+      "equal_R770": true,
+      "markers": 4,
+      "pdf_links": [],
+      "expected": 4,
+      "file": "V053.html"
+    },
+    {
+      "ids": [
+        "V054"
+      ],
+      "url": "https://web.archive.org/web/20251213090523/https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing",
+      "sha256": "173d487356a7940523331f7d40ad5ba049cef49764305d236ad30fd7b76391e2",
+      "equal_R770": false,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V054.html"
+    },
+    {
+      "ids": [
+        "V056"
+      ],
+      "url": "https://web.archive.org/web/20260207191210/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water",
+      "sha256": "aad59f47d1648396800952980cbc5d1914d65a47517546eec55fa2d8cfb12219",
+      "equal_R770": false,
+      "markers": 3,
+      "pdf_links": [],
+      "expected": 3,
+      "file": "V056.html"
+    },
+    {
+      "ids": [
+        "V057"
+      ],
+      "url": "https://web.archive.org/web/20250913142957id_/https://www.fao.org/locusts/faqs/en/",
+      "sha256": "00e3252e12c73cfa467144d34dd2069bbf03bc35b0e3c94a115f39535fa330e1",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [
+        "https://www.fao.org/ag/locusts/common/ecg/812_en_FightingDLsafelyE.pdf"
+      ],
+      "expected": 2,
+      "file": "V057.html",
+      "link_labels": [
+        "not communities or farmers"
+      ],
+      "limit": "链接位于防治安全段，不是问答 c729281 的同文印本。"
+    },
+    {
+      "ids": [
+        "V058"
+      ],
+      "url": "https://web.archive.org/web/20251030133238/https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/",
+      "sha256": "db4150da018dc39ae48ebb076fe432ec505b91cd4f0b177b766e858ea0d973b1",
+      "equal_R770": false,
+      "markers": 3,
+      "pdf_links": [
+        "https://web.archive.org/web/20251030133238/http://www.opalexplorenature.org/sites/default/files/7/file/soil-survey-field-guide-2014.pdf",
+        "https://web.archive.org/web/20251030133238/https://www.field-studies-council.org/wp-content/uploads/2024/08/FSC-Health-and-Safety-Policy-Summary-Statement-August-2024-V4.pdf"
+      ],
+      "expected": 3,
+      "file": "V058.html",
+      "link_labels": [
+        "OPAL Soil Survey (pdf)",
+        "Health and Safety Policy Summary Statement"
+      ],
+      "limit": "两个链接分别是 OPAL 土壤调查手册与机构安全政策摘要。"
+    },
+    {
+      "ids": [
+        "V059",
+        "V060"
+      ],
+      "url": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/",
+      "sha256": "284efaede78a6f970af76bb0580fd8e163893c2f980d900c379b9f7cead0c092",
+      "equal_R770": false,
+      "markers": 4,
+      "pdf_links": [
+        "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/wp-content/uploads/2024/08/FSC-Health-and-Safety-Policy-Summary-Statement-August-2024-V4.pdf"
+      ],
+      "expected": 4,
+      "file": "V059.html",
+      "link_labels": [
+        "Health and Safety Policy Summary Statement"
+      ],
+      "limit": "链接为全站通用安全政策摘要。"
+    },
+    {
+      "ids": [
+        "V061"
+      ],
+      "url": "https://www.rgs.org/schools/fieldwork-in-schools/fieldwork-planning/fieldwork-planning-toolkit/preparation-checklist",
+      "sha256": "b61094bfd2be11e28a7cb250e78fe831fdd9c6b9b7f661f41a72885af0c1b62d",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V061.html"
+    },
+    {
+      "ids": [
+        "V124",
+        "V125"
+      ],
+      "url": "https://www.who.int/news-room/questions-and-answers/item/emergencies-risk-communication",
+      "sha256": "118360c1f92caa40c38fee5dcdaeacfbbdb33263324a0e5bc667bef5c1af478b",
+      "equal_R770": true,
+      "markers": 4,
+      "pdf_links": [],
+      "expected": 4,
+      "file": "V124.html"
+    },
+    {
+      "ids": [
+        "V129"
+      ],
+      "url": "https://www.who.int/news/item/25-09-2025-updated-who-dashboard-offers-new-insights-on-antimicrobial-resistance-and-use",
+      "sha256": "804b1803a33ef2c17f67e8df32e1b81d6595eae3ff513afb223b72b37839b133",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V129.html"
+    },
+    {
+      "ids": [
+        "V130"
+      ],
+      "url": "https://www.who.int/teams/immunization-vaccines-and-biologicals/immunization-analysis-and-insights/global-monitoring/immunization-coverage/administrative-method",
+      "sha256": "cb9a2137a4319cc6a7e1883d110c22b9986bc13ff25ec05c286c799c9ca9f453",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V130.html"
+    },
+    {
+      "ids": [
+        "V131"
+      ],
+      "url": "https://www.canada.ca/en/health-canada/services/science-research/emerging-technology/biotechnology/about-biotechnology/glossary-biotechnology.html",
+      "sha256": "beba6716ac01d5943c9b26905703624478bebae9b066798453f7db7d12a94f62",
+      "equal_R770": false,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V131.html"
+    },
+    {
+      "ids": [
+        "V134"
+      ],
+      "url": "https://www.cellosaurus.org/CVCL_1906",
+      "sha256": "8f93c37bbc043f1dbfdd5bd84ac5db106dcf2a7613f4a3a0601ab87e37053988",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V134.html"
+    },
+    {
+      "ids": [
+        "V135"
+      ],
+      "url": "https://lyj.fujian.gov.cn/gzcy/tzxx/cjwt_12380/202310/t20231016_6273847.htm",
+      "sha256": "cd8c9883a8008c64a06905447899a28fc7eb2fdab71655a60c675ac675323152",
+      "equal_R770": true,
+      "markers": 3,
+      "pdf_links": [],
+      "expected": 3,
+      "file": "V135.html"
+    },
+    {
+      "ids": [
+        "V140"
+      ],
+      "url": "https://medlineplus.gov/lab-tests/pcr-tests/",
+      "sha256": "883ac38aea124089a21fbe63b73019db8c75890b597b8dc7a564a6bf40823e8f",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V140.html"
+    },
+    {
+      "ids": [
+        "V141"
+      ],
+      "url": "https://meshb.nlm.nih.gov/record/ui?ui=D000911",
+      "sha256": "9256604f4fa69419e92a900521cffc5e047abed2a87aa0bf29e0bc4d6fd1358d",
+      "equal_R770": false,
+      "markers": 3,
+      "pdf_links": [],
+      "expected": 3,
+      "file": "V141.html"
+    },
+    {
+      "ids": [
+        "V142"
+      ],
+      "url": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq",
+      "sha256": "f9ce0521b3ebc4638695b7eaf51dc100d0cccf12d45f61461e286adcb03c67df",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V142.html"
+    },
+    {
+      "ids": [
+        "V143"
+      ],
+      "url": "https://webapis.cancer.gov/glossary/v1/Terms/cancer.gov/Patient/en/556412",
+      "sha256": "2972b5fb4d4ed239a554dea26db693bbdc3ea2fc323331d270f6191050de30eb",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V143.html"
+    },
+    {
+      "ids": [
+        "V145"
+      ],
+      "url": "https://www.hfea.gov.uk/about-us/a-z-fertility-glossary/",
+      "sha256": "aaaf9a7b993480152a9afee020965101ab617d8806da559b5a9da477c810c429",
+      "equal_R770": false,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V145.html"
+    },
+    {
+      "ids": [
+        "V146"
+      ],
+      "url": "https://wlt.hlj.gov.cn/wlt/c114165/202412/c00_31793121.shtml",
+      "sha256": "5f232bec4360bc687b7bb7de238a7ea76412741eecae573863c9a55ff42affcf",
+      "equal_R770": true,
+      "markers": 2,
+      "pdf_links": [],
+      "expected": 2,
+      "file": "V146.html"
+    },
+    {
+      "ids": [
+        "V206"
+      ],
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+      "sha256": "603d4a675505500e9ea928b28dcbb250b67723cc1a48823c1d6985dbfc4e9528",
+      "equal_R770": true,
+      "markers": 3,
+      "expected": 3,
+      "pdf_links": [],
+      "file": "V206.csv"
+    }
+  ]
+}

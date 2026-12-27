@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R771 (development)
+## Current status · R772 (development)
 
 The core graph contains **27,434 topics**, **156,982 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 540 diagnostic questions.
+
+**R772 Algorithms and mobile app design** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip) · [Guide](handoff/R772/README.md) · [Curriculum comparison](handoff/R772/review.csv) · [Science source checks](handoff/R772/science.csv) · [Open records](handoff/R772/remaining.csv)
+
+**Twenty new Grade 12 IT questions in ten pairs.** Choose projects from the publisher’s contents lists for two electives. Teachers can switch between the 2017, 2020 and 2025 curriculum texts to locate seven requirements. The senior IT bank now has 554 diagnostic questions, 515 directly linked to curriculum requirements.
+
+We also rechecked 49 science web and observation records. The two textbooks, a geography article and a full page showing a tide diagram still need direct page verification. The open count remains 152, including 92 in science. English and mathematics are unchanged.
 
 **R771 Science source checks and philosophy readings** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R771/Knowhow-R771-handoff.zip) · [Guide](handoff/R771/README.md) · [Science source checks](handoff/R771/science.csv) · [Readings and curriculum](handoff/R771/review.csv) · [Open records](handoff/R771/remaining.csv)
 
@@ -433,6 +439,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R772 handoff](handoff/R772/README.md) · [Algorithms and mobile app design](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R772/Knowhow-R772-handoff.zip)
 - [R771 handoff](handoff/R771/README.md) · [Science source checks and philosophy readings](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R771/Knowhow-R771-handoff.zip)
 - [R770 handoff](handoff/R770/README.md) · [Science sources and satellite images](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/Knowhow-R770-handoff.zip)
 - [R769 handoff](handoff/R769/README.md) · [River oxygen readings and senior arts review](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R769/Knowhow-R769-handoff.zip)

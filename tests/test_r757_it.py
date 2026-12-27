@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 import unittest
 
+from check_r772_sessions import before_r772
 from page_reference import has_page, page_numbers
 
 
@@ -69,7 +70,7 @@ class InformationTechnologyR757(unittest.TestCase):
                 topic = self.topics[old['topic']]
                 self.assertEqual((row['subject'], row['topic'], row['title']),
                                  ('信息科技', topic['id'], topic['title']))
-                original = topic['editions'][0]
+                original = before_r772(code, topic['id'], topic['editions'][0])
                 self.assertEqual((old['kind'], old['volume']), ('index', '选修1 算法初步'))
                 audit = self.originals[code]
                 self.assertEqual((audit['reference'], audit['topic']), (old['reference'], old['topic']))

@@ -61,7 +61,26 @@ def restore_science(clauses, archived):
 
 
 def restore_it(clauses):
-    """R759 and R760 predate the second pair for V026 in the same book."""
+    """Undo the R772 catalogue practice and the R765 second printed pair for V026."""
+    gaps = {r['id']: r for r in json.loads((HERE.parent / 'R771/remaining.json').read_bytes())}
+    numbers = ('1.6', '1.5', '1.5', '1.3', '1.5', '1.5', '1.4', '2.8', '2.1', '2.6')
+    for i, number in enumerate(numbers, 20):
+        code = f'V{i:03}'
+        gap = gaps[code]
+        module = '1 算法初步' if i < 27 else '2 移动应用设计'
+        printed = 33 if i < 27 else 34 if i == 28 else 35
+        section = f'选修模块 {module} · 内容要求 {number} · 印刷第{printed}页'
+        clause, = [c for c in clauses if c['section'] == section]
+        topic = gap['topic']
+        pair = [f'{topic}.r772-{code.lower()}-{kind}' for kind in ('basic', 'transfer')]
+        if ((gap['kind'], gap['subject'], gap['volume']) != ('index', '信息科技', '选修' + module)
+                or topic not in clause['topics'] or any(clause['questions'].count(q) != 1 for q in pair)):
+            raise ValueError(f'Invalid R772 catalogue registration for {code}')
+        for q in pair:
+            clause['questions'].remove(q)
+    if any('.r772-' in q for c in clauses for q in c['questions']):
+        raise ValueError('Unexpected additional R772 IT registration')
+
     pages = json.loads((HERE.parent / 'R765/alternates.json').read_bytes())
     page, = [p for p in pages if p['id'] == 'V026']
     topic = 'it.senior-trace-binary-tree-visits'

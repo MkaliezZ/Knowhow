@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R771 交接说明](../R771/README.md)。执行 `python -B handoff/R771/build.py` 和 `python -B tests/check_r771_sessions.py target/release/jenny-knowledge.exe`。核对 5 组 10 题和 152 处待核记录。
+> 主分支先读 [R772 交接说明](../R772/README.md)。执行 `python -B handoff/R772/build.py` 和 `python -B tests/check_r772_sessions.py target/release/jenny-knowledge.exe`。核对 10 组 20 题与三版课标，原册待核仍为 152 处。
+
+> [R771 交接说明](../R771/README.md)。执行 `python -B handoff/R771/build.py` 和 `python -B tests/check_r771_sessions.py target/release/jenny-knowledge.exe`。核对 5 组 10 题和 152 处待核记录。
 
 > [R770 交接说明](../R770/README.md)。运行 `python -B handoff/R770/build.py` 和 `python -B tests/check_r770_sessions.py target/release/jenny-knowledge.exe`。核对 49 组资料与 98 道题，分别检查原始资料与课标页码。
 

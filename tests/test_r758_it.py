@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import unittest
 
+from check_r772_sessions import before_r772
 from page_reference import has_page, page_numbers
 
 
@@ -106,6 +107,7 @@ class ElectivesR758(unittest.TestCase):
                 topic = self.topics[p['topic']]
                 original, = [e for e in topic['editions']
                              if (e['name'], e['volume']) == (gap['edition'], gap['volume'])]
+                original = before_r772(code, topic['id'], original)
                 self.assertEqual((original['reference'], original['reader']), (gap['reference'], gap['reference']))
                 self.assertEqual((topic['grade'], original['grade']), (12, 12))
                 self.assertIn('出版社目录', original['location'])

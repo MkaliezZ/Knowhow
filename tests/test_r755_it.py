@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import unittest
 
+from check_r772_sessions import before_r772
 from page_reference import has_page, page_numbers
 
 
@@ -76,6 +77,7 @@ class ComputingR755(unittest.TestCase):
                 entries = topic['editions']
                 book, = [e for e in entries if e['name'] == original['edition']
                          and e['volume'] == original['volume']]
+                book = before_r772(code, key, book)
                 self.assertEqual((original['topic'], book['grade'], book['reference']),
                                  (key, 12, original['reference']))
                 self.assertEqual(book['volume'], '选修2 移动应用设计' if mobile else '选修1 算法初步')
