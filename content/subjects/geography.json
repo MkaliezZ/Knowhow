@@ -26984,6 +26984,21 @@
             "geography.china-surface-water-monitoring-groups-denominators-and-sites.r759-water-basic",
             "geography.china-surface-water-monitoring-groups-denominators-and-sites.r759-water-transfer"
           ]
+        },
+        {
+          "name": "生态环境部（选修配套原始资料）",
+          "volume": "2025年第四季度和1—12月全国地表水环境质量状况",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "年度图表 · 流域断面比例与湖库营养状态指数",
+          "location": "2025年1—12月。图2对照珠江流域和西南诸河的断面水质分布，表1逐湖对读营养状态指数与水质类别。季度数据不参与本题计算。",
+          "reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+          "reader": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+          "diagnostic_questions": [
+            "geography.china-surface-water-monitoring-groups-denominators-and-sites.r778-v048-basic",
+            "geography.china-surface-water-monitoring-groups-denominators-and-sites.r778-v048-transfer"
+          ]
         }
       ]
     },
@@ -253766,6 +253781,38 @@
       "correct": 0,
       "hint": "把每次签收对应的日期与版本排在一起。",
       "feedback": "现有签收早于修订，只能对应第一版。空白简报不能证明第二版已经传达。"
+    },
+    {
+      "id": "geography.china-surface-water-monitoring-groups-denominators-and-sites.r778-v048-basic",
+      "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "2025年，珠江流域与西南诸河的Ⅰ至Ⅲ类断面都占96.2%，劣Ⅴ类分别占0%和1.5%。据图示比例，哪项成立？",
+      "options": [
+        "两个区域的优良断面个数相同",
+        "西南诸河的Ⅳ、Ⅴ类合计约占2.3%",
+        "珠江流域的Ⅳ、Ⅴ类合计约占2.3%"
+      ],
+      "correct": 1,
+      "hint": "先把一个区域的断面分成Ⅰ至Ⅲ类、Ⅳ至Ⅴ类和劣Ⅴ类。",
+      "feedback": "按图示精度，西南诸河为100%－96.2%－1.5%＝2.3%，珠江流域为3.8%。两区的断面总数未给出，不能从比例判断个数相同。"
+    },
+    {
+      "id": "geography.china-surface-water-monitoring-groups-denominators-and-sites.r778-v048-transfer",
+      "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "从2024年到2025年，滇池营养状态指数从63.0降至59.2，太湖从52.6降至50.8。两湖水质类别分别保持Ⅳ类和Ⅲ类。怎样改写“水质类别没变，所以营养状态指数也没变”？",
+      "options": [
+        "滇池指数降低3.8，太湖降低1.8，两湖的水质类别均未改变",
+        "滇池指数降低3.8，说明水质从Ⅳ类升至Ⅲ类",
+        "两湖的指数都下降，足以断定全国所有重点湖库指数都下降"
+      ],
+      "correct": 0,
+      "hint": "按湖名核对两年数值，再单独看水质类别一栏。",
+      "feedback": "指数的变化量分别为63.0－59.2和52.6－50.8。水质类别是另一栏的记录，这里没有发生跨类变化。两个湖的记录不能代替全部湖库。"
     }
   ]
 }

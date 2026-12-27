@@ -1,0 +1,110 @@
+[
+  {
+    "id": "V065",
+    "topic": "politics.revolution-stage-and-social-system",
+    "edition": "中央纪委国家监委（专题阅读）",
+    "volume": "中国共产党一百年大事记",
+    "reference": "https://www.ccdi.gov.cn/special/jdybzn/yaowen_jdybn/202106/t20210628_244895.html",
+    "sha256": null,
+    "printed": null,
+    "counts_as_original_page": false,
+    "locator": "中央纪委国家监委转载入口，直连仍为访问验证页面，未对转载正文取摘要。下列两条对照以新华网所载新华社通稿为准。",
+    "wire": {
+      "url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+      "sha256": "41375b5c6d0dc0a180d29e6170331aed2a75cd28082748d8e14b85d32b1528cd",
+      "locator": "新华网2021年6月28日所载《中国共产党一百年大事记（1921年7月－2021年6月）》。第87行标明新华社北京6月27日电，第90行署中共中央党史和文献研究院。"
+    },
+    "paper": {
+      "name": "人民日报",
+      "edition": "国内版",
+      "date": "2021-06-28",
+      "printed": 7,
+      "pdf": 1,
+      "url": "https://paper.people.com.cn/rmrb/images/2021-06/28/07/rmrb2021062807.pdf",
+      "sha256": "7aa33609cefededf2d7c28441a44bed146705a2a35018fba3ce549f841cecb3a",
+      "html": "https://paper.people.com.cn/rmrbwap/html/2021-06/28/nw.D110000renmrb_20210628_1-07.htm",
+      "html_sha256": "936a01e5b4d15595b0d1bff0e9e63647b64c211b8352d3748a55ff1bf5f7f39f",
+      "locator": "第7版要闻，上接第六版，《中国共产党一百年大事记》之一。查1949年10月1日条和1956年1月15日条，版尾注明未完待续和新华社电头。"
+    },
+    "comparison": "只比较所列完整纪事。HTML按文件行号从1起算，去标签、解码字符实体。PDF用pypdfium2的get_text_bounded()读取整版。两端仅删除空白，保留日期、数字和标点。偏移按去空白后的Unicode字符从0起算，段落摘要按UTF-8计算。",
+    "matches": [
+      {
+        "date": "1949年10月1日",
+        "wire_line": 338,
+        "html_line": 294,
+        "pdf_offset": 1712,
+        "characters": 383,
+        "sha256": "f6c78b3794ee9e428e800077dca9cdb385e692cb919dbf6d2d8e441611cb641f",
+        "paper_sha256": "f6c78b3794ee9e428e800077dca9cdb385e692cb919dbf6d2d8e441611cb641f",
+        "differences": []
+      },
+      {
+        "date": "1956年1月15日",
+        "wire_line": 415,
+        "html_line": 371,
+        "pdf_offset": 8319,
+        "characters": 94,
+        "sha256": "700cbf86d2e7a4737aa46bab907e177c8796d36d8a5992dd79e178e5b7a83108",
+        "paper_sha256": "700cbf86d2e7a4737aa46bab907e177c8796d36d8a5992dd79e178e5b7a83108",
+        "differences": []
+      }
+    ],
+    "questions": [
+      "politics.revolution-stage-and-social-system.r756-p11-basic",
+      "politics.revolution-stage-and-social-system.r756-p11-transfer"
+    ],
+    "decision": "两条纪事在新华社通稿、人民日报数字报与国内版第7版完全相同。第一条记国家成立，第二条分开记北京当日的庆祝活动与全国年底进展。原转载入口仍待核，现有练习沿用海外版第11版。"
+  },
+  {
+    "id": "V074",
+    "topic": "politics.reform-policy-versus-earlier-transition",
+    "edition": "国家发展改革委（专题阅读）",
+    "volume": "中国共产党一百年大事记（1978年1月－2012年9月）",
+    "reference": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285250.html",
+    "sha256": "a31917baacaf91da92da4cdd348dee3f3822a8cc07260156a8b201a93e1a4f94",
+    "printed": null,
+    "counts_as_original_page": false,
+    "locator": "国家发展改革委《百年百篇》分期选载，网页标注发布时间为2021年6月28日，来源为离退局。第68行1978年12月18日至22日条止于12月23日条之前。",
+    "wire": {
+      "url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+      "sha256": "41375b5c6d0dc0a180d29e6170331aed2a75cd28082748d8e14b85d32b1528cd",
+      "locator": "新华网2021年6月28日所载《中国共产党一百年大事记（1921年7月－2021年6月）》。第87行标明新华社北京6月27日电，第90行署中共中央党史和文献研究院。"
+    },
+    "paper": {
+      "name": "人民日报",
+      "edition": "国内版",
+      "date": "2021-06-29",
+      "printed": 6,
+      "pdf": 1,
+      "url": "https://paper.people.com.cn/rmrb/images/2021-06/29/06/rmrb2021062906.pdf",
+      "sha256": "5ea8803b88309e7db33301e7d70e33c312958817ec864d282ea6fc86b738ee4f",
+      "html": "https://paper.people.com.cn/rmrbwap/html/2021-06/29/nw.D110000renmrb_20210629_1-06.htm",
+      "html_sha256": "bd334dc74fae047f2ab33290300889e445ae692599ab2e4441df043506a08205",
+      "locator": "第6版要闻，《中国共产党一百年大事记》之二。查1978年12月18日至22日条和紧随的12月23日条，后文续至第七版。"
+    },
+    "comparison": "只比较所列完整纪事。HTML按文件行号从1起算，去标签、解码字符实体。PDF用pypdfium2的get_text_bounded()读取整版。两端仅删除空白，保留日期、数字和标点。偏移按去空白后的Unicode字符从0起算，段落摘要按UTF-8计算。",
+    "matches": [
+      {
+        "date": "1978年12月18日至22日",
+        "wire_line": 559,
+        "html_line": 170,
+        "pdf_offset": 7701,
+        "characters": 273,
+        "sha256": "9849450a1cd7564fc07c0fde9c9ec111d4cf2b570f0df8cf3f4f728213e6af1c",
+        "paper_sha256": "574cebbb1f6f2c1e9667e0adff9ebd1a3104509f7fb48f8a07c660d277840113",
+        "differences": [
+          {
+            "offset": 6,
+            "wire": "－",
+            "paper": "—"
+          }
+        ]
+      }
+    ],
+    "questions": [
+      "politics.reform-policy-versus-earlier-transition.r756-p4-basic",
+      "politics.reform-policy-versus-earlier-transition.r756-p4-transfer"
+    ],
+    "decision": "发改委网页与新华社的本条文字完全相同，人民日报数字报与国内版第6版一致。两组之间仅日期连接符不同。转移工作中心和实行改革开放的决策应与12月23日的工程动工分列。网页选载范围与报纸不同，现有练习沿用海外版第4版。"
+  }
+]

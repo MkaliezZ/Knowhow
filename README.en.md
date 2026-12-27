@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R777 (development)
+## Current status · R778 (development)
 
-The core graph contains **27,434 topics**, **157,004 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 548 diagnostic questions.
+The core graph contains **27,434 topics**, **157,006 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 550 diagnostic questions.
+
+**R778 Water quality and cash flow** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip) · [Guide](handoff/R778/README.md) · [Sources and curriculum](handoff/R778/review.csv) · [Water quality data](handoff/R778/water.json) · [Open records](handoff/R778/remaining.csv)
+
+**Four new Grade 12 questions in geography and politics.** In both the Pearl River basin and the southwestern rivers, 96.2% of monitoring sections met Class I–III standards. How does the rest of the distribution differ? Compare ten regions and six lakes or reservoirs, then reconcile a bookshop’s cash flow using two methods. The workbook also includes four existing Grade 10 questions on newspaper accounts.
+
+A new question pair uses page A1042 of the IFRS Foundation’s 2021 edition of IAS 7. **145 records remain open**, down from 146, including **88 in STEM subjects**. All eight images in the original water quality bulletin were checked. Its print pagination remains unverified. English and mathematics are unchanged.
 
 **R777 Geography practice by textbook image** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip) · [Guide](handoff/R777/README.md) · [Image and exercise index](handoff/R777/review.csv) · [Curriculum by question](handoff/R777/practice.csv) · [Open records](handoff/R777/remaining.csv)
 
@@ -469,6 +475,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R778 handoff](handoff/R778/README.md) · [Water quality and cash flow](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip)
 - [R777 handoff](handoff/R777/README.md) · [Geography practice by textbook image](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip)
 - [R776 handoff](handoff/R776/README.md) · [Field measurements and source checks](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip)
 - [R775 handoff](handoff/R775/README.md) · [Mobile apps and coastal clouds](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip)

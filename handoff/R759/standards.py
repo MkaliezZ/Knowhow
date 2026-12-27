@@ -125,6 +125,21 @@ def restore_it(clauses):
         clause['questions'].remove(q)
 
 
+def restore_water_reading(clauses):
+    """Undo the R778 annual chart pair before checking R777 clause endings."""
+    row, = json.loads((HERE.parent / 'R778/web.json').read_bytes())
+    key = 'geography.china-surface-water-monitoring-groups-denominators-and-sites'
+    pair = [f'{key}.r778-v048-{kind}' for kind in ('basic', 'transfer')]
+    section = '高中选修4 · 环境保护 · 4.3'
+    entry, = [c for c in clauses if c['section'] == section]
+    if ((row['id'], row['topic'], row['section'], row['questions']) != ('V048', key, section, pair)
+            or entry['questions'][-2:] != pair or key not in entry['topics']):
+        raise ValueError('Invalid R778 chart pair')
+    del entry['questions'][-2:]
+    if any('.r778-' in q for c in clauses for q in c['questions']):
+        raise ValueError('Unexpected R778 geography registration')
+
+
 def restore_alignments(clauses, standard):
     """Remove only the R777 question IDs appended to the 24 geography clauses."""
     rows = json.loads((HERE.parent / 'R777/alignments.json').read_bytes())
@@ -188,6 +203,8 @@ def records(*, archived=False):
             restore_readings(clauses, code)
             restore_it(clauses)
         elif archived and stem == 'geography':
+            if code == 'moe-senior-geography-2025':
+                restore_water_reading(clauses)
             restore_alignments(clauses, code)
             if code == 'moe-senior-geography-2025':
                 restore_readings(clauses, code)

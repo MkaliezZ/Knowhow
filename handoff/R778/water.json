@@ -1,0 +1,239 @@
+{
+  "id": "V048",
+  "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+  "reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+  "html_sha256": "42865f30a33153befd04f13e83527d5045310a56458ac00968534b67684b2d77",
+  "publisher": "生态环境部",
+  "published": "2026-01-28",
+  "title": "生态环境部公布2025年第四季度和1—12月全国地表水环境质量状况",
+  "scope": "原稿内嵌八张图片，按网页出现顺序登记。图表有编号，未见印刷页码或对应的同文 PDF。链接指向原件，数据按原图标签抄录，未以图像长度估算。",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "context": {
+    "2025年第四季度": {
+      "sections": 3641,
+      "good_percent": 91.5,
+      "lakes": 208,
+      "nutrition_lakes": 202
+    },
+    "2025年1—12月": {
+      "sections": 3641,
+      "good_percent": 91.4,
+      "lakes": 209,
+      "nutrition_lakes": 204
+    }
+  },
+  "limit": "断面数、重点湖库水质样本数和营养状态样本数分别计数。年度断面占比按图示精度读取，不能用四舍五入后的比例倒推精确断面数。图表中的六个湖库也不能代表全部样本。",
+  "figures": [
+    {
+      "label": "图1",
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/W020260128405537817633.jpg",
+      "sha256": "178509a221b63ec1d1d658eaee8ae5bed90be5454fd2c418d7fd0ce49b42f51b",
+      "locator": "总体情况，2025年全年全国地表水考核断面水质类别。右侧三段仍以全国考核断面为分母。",
+      "printed": null,
+      "pdf": null,
+      "percent": {
+        "Ⅰ": 8.6,
+        "Ⅱ": 52.9,
+        "Ⅲ": 29.9,
+        "Ⅳ": 6.9,
+        "Ⅴ": 1.1,
+        "劣Ⅴ": 0.6
+      },
+      "good_percent": 91.4
+    },
+    {
+      "label": "图2",
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/W020260128402069560142.jpg",
+      "sha256": "0087adfc7e047e53ee675de6d4e21574ee6299af0c4cc2a9d58fe9d68657557c",
+      "locator": "主要江河水质状况，2025年全年。各行分别按该区域统计，good 为Ⅰ—Ⅲ类占比，poor 为劣Ⅴ类占比，单位均为百分比。未给各行断面数，不能直接平均得到总体比例。",
+      "printed": null,
+      "pdf": null,
+      "rows": [
+        {
+          "name": "浙闽片河流",
+          "good": 99.0,
+          "poor": 0
+        },
+        {
+          "name": "长江流域",
+          "good": 98.9,
+          "poor": 0.1
+        },
+        {
+          "name": "西北诸河",
+          "good": 97.2,
+          "poor": 0
+        },
+        {
+          "name": "珠江流域",
+          "good": 96.2,
+          "poor": 0
+        },
+        {
+          "name": "西南诸河",
+          "good": 96.2,
+          "poor": 1.5
+        },
+        {
+          "name": "黄河流域",
+          "good": 93.2,
+          "poor": 0.8
+        },
+        {
+          "name": "淮河流域",
+          "good": 88.0,
+          "poor": 0
+        },
+        {
+          "name": "辽河流域",
+          "good": 87.7,
+          "poor": 0.5
+        },
+        {
+          "name": "海河流域",
+          "good": 82.5,
+          "poor": 0
+        },
+        {
+          "name": "松花江流域",
+          "good": 77.6,
+          "poor": 2.0
+        }
+      ]
+    },
+    {
+      "label": "表1",
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/W020260128403870526544.jpg",
+      "sha256": "aca1f08b39742be6cffa5ad318c952673a7b2c04400e8b7da97901df69c59935",
+      "locator": "重点湖（库）水质状况及营养状态。index 为营养状态指数，quality 为水质类别，两列均依次为2025年全年、上年同期。excess 为主要超标指标及超标倍数，空对象表示原表横线。",
+      "printed": null,
+      "pdf": null,
+      "years": [2025, 2024],
+      "rows": [
+        {
+          "name": "太湖",
+          "index": [50.8, 52.6],
+          "quality": ["Ⅲ", "Ⅲ"],
+          "excess": {}
+        },
+        {
+          "name": "巢湖",
+          "index": [53.4, 54.8],
+          "quality": ["Ⅳ", "Ⅳ"],
+          "excess": {
+            "总磷": 0.2
+          }
+        },
+        {
+          "name": "滇池",
+          "index": [59.2, 63.0],
+          "quality": ["Ⅳ", "Ⅳ"],
+          "excess": {
+            "化学需氧量": 0.4,
+            "高锰酸盐指数": 0.07
+          }
+        },
+        {
+          "name": "洱海",
+          "index": [43.5, 43.7],
+          "quality": ["Ⅲ", "Ⅲ"],
+          "excess": {}
+        },
+        {
+          "name": "丹江口水库",
+          "index": [32.1, 32.8],
+          "quality": ["Ⅱ", "Ⅱ"],
+          "excess": {}
+        },
+        {
+          "name": "白洋淀",
+          "index": [46.2, 47.3],
+          "quality": ["Ⅲ", "Ⅲ"],
+          "excess": {}
+        }
+      ]
+    },
+    {
+      "label": "图3",
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/W020260128402345496062.jpg",
+      "sha256": "85a7f3861af80b72d7bd4286518d5c3e31768946db6a73815dbcfbdd5e8b7317",
+      "locator": "与表1同六个湖库，2025年全年。上三项横轴至70，下三项纵轴至50。营养状态和水质评价分栏读取，不能直接比较两种轴上的柱长。",
+      "printed": null,
+      "pdf": null,
+      "rows": [
+        {
+          "name": "太湖",
+          "nutrition": "轻度富营养",
+          "quality": "良好"
+        },
+        {
+          "name": "巢湖",
+          "nutrition": "轻度富营养",
+          "quality": "轻度污染"
+        },
+        {
+          "name": "滇池",
+          "nutrition": "轻度富营养",
+          "quality": "轻度污染"
+        },
+        {
+          "name": "洱海",
+          "nutrition": "中营养",
+          "quality": "良好"
+        },
+        {
+          "name": "丹江口水库",
+          "nutrition": "中营养",
+          "quality": "优"
+        },
+        {
+          "name": "白洋淀",
+          "nutrition": "中营养",
+          "quality": "良好"
+        }
+      ]
+    },
+    {
+      "label": "附表1（首图）",
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/W020260128404240182633.jpg",
+      "sha256": "af83bd54f956372125498478e27be94a90516dcfa048e950ef43c3ac7ce2de0f",
+      "locator": "2025年第四季度跨省界断面清单，序号1—28。星号表示扣除自然因素影响后的水质类别，注释见同表末尾。",
+      "printed": null,
+      "pdf": null,
+      "serials": [1, 28],
+      "starred": [10, 13]
+    },
+    {
+      "label": "附表1（续图）",
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/W020260128404457869183.jpg",
+      "sha256": "70d187dbca654fb5127da6f58c8518c6e4f4b352adf1eb188814a188fd840dd2",
+      "locator": "2025年第四季度跨省界断面清单，序号29—47。星号表示扣除自然因素影响后的水质类别，注释见同表末尾。",
+      "printed": null,
+      "pdf": null,
+      "serials": [29, 47],
+      "starred": [32, 39]
+    },
+    {
+      "label": "附表2（首图）",
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/W020260128404737139782.jpg",
+      "sha256": "56bcd022386380a5296f0845f3b7b1dea4582ff7fe26847c685bc513706b4e66",
+      "locator": "2025年1—12月跨省界断面清单，序号1—29。星号表示扣除自然因素影响后的水质类别，注释见同表末尾。",
+      "printed": null,
+      "pdf": null,
+      "serials": [1, 29],
+      "starred": [8, 11, 13, 18, 21, 22, 29]
+    },
+    {
+      "label": "附表2（续图）",
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/W020260128406393456102.jpg",
+      "sha256": "ae37fa352ab783be8494385c2a19b5330dd909c85ad50663c8dcfea4f790fcc4",
+      "locator": "2025年1—12月跨省界断面清单，序号30—31。星号表示扣除自然因素影响后的水质类别，注释见同表末尾。",
+      "printed": null,
+      "pdf": null,
+      "serials": [30, 31],
+      "starred": []
+    }
+  ]
+}

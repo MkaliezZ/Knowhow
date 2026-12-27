@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地表水数据对读 · Knowhow R778</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f6f5;color:#14343d;font:16px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1060px;margin:auto;padding:26px 18px}h1,h2,p{margin:0}h1{font-size:1.48rem;letter-spacing:.04em}h2{font-size:1.12rem}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin-bottom:18px;border-top:4px solid #12796f;padding-top:12px}
+small,.note,footer{font-size:.9rem;color:#47616a}.grid{display:grid;grid-template-columns:1.18fr 1fr;gap:16px}
+section{min-width:0;padding:22px;background:white;border:1px solid #d4e3e1;border-radius:14px}
+a{color:#065d59;text-underline-offset:.2em}label{font-size:.92rem;display:block;min-width:0}
+select{display:block;width:100%;min-height:44px;font:inherit;font-size:1rem;border-radius:7px;border:1px solid #9aafae;background:white;color:#103c42;padding:7px;margin-top:3px}
+:focus-visible{outline:3px solid #ab4717;outline-offset:3px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0 20px}section>label{margin:15px 0 20px}
+.metric+.metric{padding-top:14px;margin-top:14px;border-top:1px solid #dde8e6}
+.metric .row{margin-bottom:8px;font-size:.96rem}.metric small{font-size:.84rem}
+.series{display:grid;align-items:center;grid-template-columns:6em 1fr 3.9em;gap:6px;font-size:.95rem;margin:6px 0}
+.track{height:12px;background:#e9f1ef;overflow:hidden;border-radius:3px}
+.fill{height:100%;background:#147d73}#poor .fill{background:#b0512c}.value{font-weight:650;text-align:right}
+.delta{text-align:right;font-size:.9rem;color:#3b5963}
+.note{padding:12px 14px;margin:18px 0 0;background:#f2f7f6;border-radius:8px}
+table{width:100%;border-collapse:collapse;text-align:center;table-layout:fixed}
+caption{text-align:left;padding-bottom:9px;color:#145b59;font-weight:600}
+th,td{padding:13px 4px;border-bottom:1px solid #d3e3e2}thead{background:#e9f4f2}
+th{font-size:.92rem;font-weight:600}th:first-child{width:39%;text-align:left;padding-left:8px}td{font-size:1.2rem;font-weight:600}
+footer{margin-top:17px}footer a{display:inline-block;padding:6px 0}
+@media(max-width:800px){.grid{grid-template-columns:1fr}main{max-width:620px;padding:16px 10px}section{padding:15px}header{gap:2px}h1{font-size:1.25rem}}
+@media(max-width:380px){.controls{gap:6px}select{padding:5px}.series{font-size:.86rem;grid-template-columns:5.4em 1fr 3.5em}.metric .row{gap:2px}}
+@page{size:A4;margin:14mm}
+@media print{body{background:white;font-size:11pt}.grid{display:block}section{margin:8pt 0;padding:10pt;break-inside:avoid}main{padding:0}label,.controls,.row>a,footer>a,select{display:none}footer a{color:inherit}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>地表水数据对读</h1><small>2025 年 1—12 月 · 高中地理</small></header>
+<noscript>请启用浏览器的 JavaScript 来切换流域和湖库。数据已内置。</noscript>
+<div class="grid">
+<section>
+<div class="row"><h2>流域断面占比</h2><a href="https://www.mee.gov.cn/ywdt/xwfb/202601/W020260128402069560142.jpg" target="_blank" rel="noopener noreferrer">原稿图 2 ↗</a></div>
+<div class="controls"><label>甲区域<select id="a"></select></label><label>乙区域<select id="b"></select></label></div>
+<div id="comparison" aria-live="polite"></div>
+<p class="note">每行按本区域断面数计算。两幅图的刻度不同，请在同一幅图内比长短。图 2 未列各区域断面数，不能直接平均得到总体比例。</p>
+</section>
+<section>
+<div class="row"><h2>湖库年度对照</h2><a href="https://www.mee.gov.cn/ywdt/xwfb/202601/W020260128403870526544.jpg" target="_blank" rel="noopener noreferrer">原稿表 1 ↗</a></div>
+<label>选择湖库<select id="lake"></select></label>
+<table aria-live="polite">
+<caption id="place"></caption>
+<thead><tr><th scope="col">指标</th><th scope="col">2025 年</th><th scope="col">2024 年</th></tr></thead>
+<tbody><tr id="index"><th scope="row">营养状态指数</th><td></td><td></td></tr>
+<tr id="quality"><th scope="row">水质类别</th><td></td><td></td></tr></tbody>
+</table>
+<p class="note">两列都取 1—12 月。营养状态指数无量纲，水质类别用罗马数字标注。表中只列六个湖库，不能代表全年监测的全部湖库。</p>
+</section>
+</div>
+<footer><p>数据取自<a href="https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml" target="_blank" rel="noopener noreferrer">生态环境部 2026 年 1 月 28 日通报</a>。原稿链接需联网。</p>
+<a href="index.html">← 返回选练</a></footer>
+</main>
+<script id="readings" type="application/json">
+{
+ "regions": [
+  {
+   "name": "浙闽片河流",
+   "good": 99.0,
+   "poor": 0
+  },
+  {
+   "name": "长江流域",
+   "good": 98.9,
+   "poor": 0.1
+  },
+  {
+   "name": "西北诸河",
+   "good": 97.2,
+   "poor": 0
+  },
+  {
+   "name": "珠江流域",
+   "good": 96.2,
+   "poor": 0
+  },
+  {
+   "name": "西南诸河",
+   "good": 96.2,
+   "poor": 1.5
+  },
+  {
+   "name": "黄河流域",
+   "good": 93.2,
+   "poor": 0.8
+  },
+  {
+   "name": "淮河流域",
+   "good": 88.0,
+   "poor": 0
+  },
+  {
+   "name": "辽河流域",
+   "good": 87.7,
+   "poor": 0.5
+  },
+  {
+   "name": "海河流域",
+   "good": 82.5,
+   "poor": 0
+  },
+  {
+   "name": "松花江流域",
+   "good": 77.6,
+   "poor": 2.0
+  }
+ ],
+ "lakes": [
+  {
+   "name": "太湖",
+   "index": [
+    50.8,
+    52.6
+   ],
+   "quality": [
+    "Ⅲ",
+    "Ⅲ"
+   ]
+  },
+  {
+   "name": "巢湖",
+   "index": [
+    53.4,
+    54.8
+   ],
+   "quality": [
+    "Ⅳ",
+    "Ⅳ"
+   ]
+  },
+  {
+   "name": "滇池",
+   "index": [
+    59.2,
+    63.0
+   ],
+   "quality": [
+    "Ⅳ",
+    "Ⅳ"
+   ]
+  },
+  {
+   "name": "洱海",
+   "index": [
+    43.5,
+    43.7
+   ],
+   "quality": [
+    "Ⅲ",
+    "Ⅲ"
+   ]
+  },
+  {
+   "name": "丹江口水库",
+   "index": [
+    32.1,
+    32.8
+   ],
+   "quality": [
+    "Ⅱ",
+    "Ⅱ"
+   ]
+  },
+  {
+   "name": "白洋淀",
+   "index": [
+    46.2,
+    47.3
+   ],
+   "quality": [
+    "Ⅲ",
+    "Ⅲ"
+   ]
+  }
+ ]
+}
+</script>
+<script>
+'use strict';
+const get=id=>document.getElementById(id);
+const {regions,lakes}=JSON.parse(get('readings').textContent);
+function options(id,items,first){
+  const select=get(id);
+  items.forEach((r,i)=>select.add(new Option(r.name,String(i))));
+  select.selectedIndex=first;
+}
+function compare(){
+  const pair=[regions[get('a').selectedIndex],regions[get('b').selectedIndex]];
+  const view=get('comparison');
+  view.replaceChildren();
+  for(const [key,label,limit] of [['good','优良（Ⅰ—Ⅲ类）',100],['poor','劣Ⅴ类',2]]){
+    const block=document.createElement('div');
+    block.id=key;
+    block.className='metric';
+    block.innerHTML='<div class="row"><strong>'+label+'</strong><small>刻度 0% 至 '+limit+'%</small></div>';
+    pair.forEach((r,i)=>{
+      const line=document.createElement('div');
+      line.className='series';
+      line.innerHTML='<span></span><div class="track" aria-hidden="true"><div class="fill"></div></div><span class="value"></span>';
+      line.firstChild.textContent=(i?'乙 ':'甲 ')+r.name;
+      line.querySelector('.fill').style.width=(100*r[key]/limit)+'%';
+      line.lastChild.textContent=r[key].toFixed(1)+'%';
+      block.append(line);
+    });
+    const delta=document.createElement('div');
+    delta.className='delta';
+    delta.textContent='甲减乙　'+(pair[0][key]-pair[1][key]).toFixed(1)+' 个百分点';
+    block.append(delta);
+    view.append(block);
+  }
+}
+function showLake(){
+  const lake=lakes[get('lake').selectedIndex];
+  get('place').textContent=lake.name;
+  for(const key of ['index','quality']){
+    get(key).querySelectorAll('td').forEach((td,i)=>{
+      td.textContent=key==='index'?lake.index[i].toFixed(1):lake.quality[i];
+    });
+  }
+}
+options('a',regions,1);
+options('b',regions,5);
+options('lake',lakes,0);
+get('a').onchange=get('b').onchange=compare;
+get('lake').onchange=showLake;
+compare();
+showLake();
+</script>
+</body>
+</html>

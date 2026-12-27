@@ -5,6 +5,16 @@ from page_reference import page_numbers
 
 
 class PageNumbers(unittest.TestCase):
+    def test_single_lettered_folio_is_not_a_pdf_leaf(self):
+        url = 'book.pdf#page=8'
+        for label, expected in [('A1042', 'A1042'), ('B9', 'B9'), ('A0', ''), ('A01', ''),
+                                ('a1042', ''), ('A1042–A1043', ''), ('A1042–1043', '')]:
+            with self.subTest(label=label):
+                location = f'印刷第{label}页（PDF第8页）'
+                self.assertEqual(page_numbers(dict(location=location, reference=url)), (expected, ''))
+        with self.assertRaisesRegex(ValueError, 'PDF page'):
+            page_numbers(dict(location='印刷第A1042页（PDF第8页）', reference='book.pdf#page=1042'))
+
     def test_platform_labels(self):
         url = 'https://example.org/transcode/image/144.jpg'
         for location in ['印刷第133页（国家平台第144图）。说明',

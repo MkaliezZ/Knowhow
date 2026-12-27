@@ -1,0 +1,75 @@
+{
+  "id": "V078",
+  "topic": "politics.separate-cashflow-and-accounting-result",
+  "reference": "https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/",
+  "sha256": "744d78d021ef0856e9e222b468d69511f9a7c1153336110a5560615553a8dc9b",
+  "volume": "IAS 7 现金流量表",
+  "printed": null,
+  "pdf": null,
+  "source": {
+    "url": "https://moodle2.units.it/pluginfile.php/855480/mod_resource/content/1/ias-7-statement-of-cash-flows.pdf",
+    "sha256": "a4c9fd097bf87f71875d868f23656d6dd5d9ce3941d0ce632028154f5c8c1893",
+    "pdf_title": "IAS 7 – 2021 Issued IFRS Standards (Part A)",
+    "pages": 18,
+    "locators": [
+      {
+        "printed": "A1035",
+        "pdf": 1,
+        "note": "IAS 7 篇首及基金会署名。"
+      },
+      {
+        "printed": "A1042",
+        "pdf": 8,
+        "note": "第18(a)、(b)段，直接法与间接法。"
+      },
+      {
+        "printed": "A1043",
+        "pdf": 9,
+        "note": "第20段，经营性应收款、应付款等调整事项。"
+      }
+    ]
+  },
+  "other": {
+    "url": "https://fenix.iseg.ulisboa.pt/downloadFile/563083097448665/ias-7-statement-of-cash-flows.pdf",
+    "sha256": "1c9049128db65be5ec6c6b6c5c75abe5752a09f63a3d5de0352885577d695009",
+    "title": "IAS 7 Statement of Cash Flows",
+    "pages": 18,
+    "locators": [
+      {
+        "printed": "A1039",
+        "pdf": 1
+      },
+      {
+        "printed": "A1046",
+        "pdf": 8
+      },
+      {
+        "printed": "A1047",
+        "pdf": 9
+      }
+    ],
+    "reason": "里斯本大学所存文件第18至20段相同，页脚不同。未按题名推断版次或套用页号。"
+  },
+  "match": {
+    "method": "提取两份原文，合并空白并统一连字符和弯引号。按段序恢复列在页边的18、19、20段号，保留原文标点。网页只比对两项列举，不含段首引语和分项号。",
+    "chars": 2030,
+    "sha256": "9f946c6def8cb877f5f87bc837c0528d561ae71bdf16269629bb39009912536b",
+    "parts": [
+      {
+        "clause": "18(a)",
+        "web_chars": 105,
+        "print_chars": 105,
+        "web_sha256": "56c931a8e1b02c088b8b886439b16db5a156f1ba3080feb39015b6864b5e30e8",
+        "print_sha256": "56c931a8e1b02c088b8b886439b16db5a156f1ba3080feb39015b6864b5e30e8"
+      },
+      {
+        "clause": "18(b)",
+        "web_chars": 271,
+        "print_chars": 272,
+        "web_sha256": "13e5a84c4d9b6bd106d3fa625d4e87af733645b903e16ae0171a79622deefa3e",
+        "print_sha256": "2e5223fe9e0605d7430ad4c7e4bb6dfb827c21b7cfa94c76be8c8164161ef0f1"
+      }
+    ]
+  },
+  "decision": "原登记的基金会 IAS 7 专题未指定年份。第18(a)段列举与基金会简介一致，第18(b)段列举的印本在 payments 后多一个逗号。基金会2021年版正文另设同册练习，选用 A1042 页，网页本身不设页码。原站沿革中2024年发布 IFRS 18 后的修订不属于本次练习。"
+}

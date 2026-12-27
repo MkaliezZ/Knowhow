@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R777（开发版）
+## 当前进度 · R778（开发版）
 
-九科图谱收录 **27,434 个知识点**、**157,004 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、548 道诊断题。
+九科图谱收录 **27,434 个知识点**、**157,006 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、550 道诊断题。
+
+**R778 水质图表与财经阅读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip) · [使用说明](handoff/R778/README.md) · [原件与课标](handoff/R778/review.csv) · [水质图表](handoff/R778/water.json) · [待核清单](handoff/R778/remaining.csv)
+
+**高三地理和思想政治各新增 2 题。** 珠江流域与西南诸河的优良断面占比同为 96.2%，其余类别也一样吗？在“比较流域与湖库”里切换 10 个区域、6 个湖库，查看同一年不同指标的差别。财经练习用两种方法核对书店的收付款。另附高一报纸对读 4 题。
+
+补齐基金会 2021 年版 IAS 7 第 A1042 页的练习。全科待核从 146 处降至 **145 处**，其中理科 **88 处**。生态环境部原通报的 8 张图片已按图表核实，印刷页仍待核。英语和数学未改动。
 
 **R777 按书影选练高中地理**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip) · [使用说明](handoff/R777/README.md) · [书影与题组](handoff/R777/review.csv) · [逐题课标](handoff/R777/practice.csv) · [待核清单](handoff/R777/remaining.csv)
 
@@ -469,6 +475,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R778 交接说明](handoff/R778/README.md) · [水质图表与财经阅读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip)
 - [R777 交接说明](handoff/R777/README.md) · [按书影选练高中地理](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip)
 - [R776 交接说明](handoff/R776/README.md) · [野外测量与资料核对](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R776/Knowhow-R776-handoff.zip)
 - [R775 交接说明](handoff/R775/README.md) · [移动应用与沿岸观云](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R775/Knowhow-R775-handoff.zip)

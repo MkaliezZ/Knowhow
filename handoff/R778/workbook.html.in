@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>水质图表与财经阅读 · $role · Knowhow R778</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5ef;color:#183736;font:16px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main{max-width:920px;margin:auto;padding:clamp(10px,3vw,32px)}
+a{color:#146064;text-underline-offset:3px}
+.intro{border-top:5px solid #824023;padding:19px 4px 12px}
+.intro small,header{color:#824023;font-weight:700;font-size:14px;letter-spacing:.06em}
+h1,h2{line-height:1.35;margin:.38em 0}
+h1{font-size:clamp(25px,4vw,36px)}
+h2{font-size:clamp(19px,3vw,24px)}
+nav,.filters,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+nav{margin-top:12px}
+.toolbar{background:#164763;color:white;border-radius:12px;padding:16px}
+.filters label{display:flex;gap:7px;align-items:center;min-width:0}
+.search{flex:1 1 215px}
+select,input,button{font:inherit;max-width:100%;accent-color:#0c7065}
+select,input[type=search],button{background:#fff;color:#164763;padding:6px 10px;border:1px solid #c5d5cf;border-radius:6px}
+input[type=search]{min-width:0;flex:1}
+input[type=checkbox],input[type=radio]{width:18px;height:18px;flex:none;margin:4px 2px}
+.actions{margin-top:12px;gap:8px}
+button,summary,label{cursor:pointer}
+button:hover{background:#d4f0e5}
+button:disabled{opacity:.55;cursor:default}
+#print{background:#f5ca77;border-color:#f5ca77}
+output{font-weight:700}
+#count{margin-right:auto}
+article{margin:20px 0;background:white;padding:clamp(14px,3vw,30px);border:1px solid #d5e2de;border-radius:12px}
+em{letter-spacing:0;font-style:normal;font-size:13px;padding:.18em .55em;background:#fff1cf;color:#704806;border-radius:6px}
+aside{margin-top:14px;padding:12px 16px;background:#f0f7f5;border-left:3px solid #a47141;font-size:14px}
+p{margin:4px 0}
+.reading{margin:.85em 0;line-height:1.8}
+fieldset{border:0;border-top:1px solid #dce6e4;min-width:0;padding:8px 0 0;margin:18px 0 0}
+legend{float:left;width:100%;padding:5px 0 8px;font-weight:600;line-height:1.65}
+legend+*{clear:both}
+b{color:#824023}
+fieldset label{display:flex;align-items:flex-start;gap:9px;padding:7px 8px;border-radius:6px}
+fieldset label:hover,fieldset label:has(:checked){background:#e9f4f1}
+details{margin:7px 0 0;color:#146064}
+details div{margin:.35em 0 0;background:#f1f6f5;padding:.5em .75em}
+figure{margin:6px auto 10px;max-width:600px}
+svg{display:block;width:100%;font:14px system-ui,sans-serif}
+figcaption{font-size:.88em;color:#435f59}
+footer{display:none}
+#empty{text-align:center;padding:30px}
+@page{size:A4;margin:13mm 15mm}
+@media print{
+ body{background:white;color:#111;font-size:10.5pt;line-height:1.42}
+ main{padding:0;max-width:none}
+ .intro,.toolbar,#empty,aside details,summary,article>a{display:none}
+ article{padding:0;border:none;margin:0;break-inside:avoid;break-after:page}
+ h2{font-size:15pt}header{font-size:10pt}
+ aside{border-left:2px solid #777;font-size:9pt;margin:8px 0;padding:3px 8px}
+ a{text-decoration:none} fieldset{margin-top:9px;padding-top:5px}
+ legend{line-height:1.5;padding-bottom:4px}
+ fieldset label{padding:3px 0}
+ input[type=radio]{margin-top:2px;height:13px;width:13px}
+ details div{padding:4px;margin-top:0}
+ footer{display:block;margin:9mm 0 0;padding-top:4mm;border-top:1px dashed #aaa;color:#3b5350}
+ footer p{margin-top:5mm}footer span{display:block;border-bottom:1px solid #bbc7c5;height:9mm}
+ figure{margin:0 auto;width:72%}svg{max-height:33mm}
+}
+</style>
+<main>
+<section class="intro">
+<small>KNOWHOW　/　R778　·　地理与思想政治　·　$role</small>
+<h1>水质图表与财经阅读</h1>
+<p>$intro</p>
+$nav
+</section>
+<section class="toolbar" aria-label="题组选练">
+<div class="filters">
+<label>学科<select id="kind"><option value="">全部</option><option>地理</option><option>思想政治</option></select></label>
+<label>资料<select id="material"><option value="">全部</option><option value="page">准则正文</option><option value="compare">报纸对读</option><option value="web">年度图表</option></select></label>
+<label class="search">搜索<input type="search" id="query" placeholder="题组号、学科或主题"></label>
+
+</div>
+<div class="actions">
+<output id="count" aria-live="polite"></output>
+<button id="reset">重置筛选</button><button id="print">打印所选</button>$score
+</div>
+</section>
+<p id="empty" hidden>没有匹配的题组。请换个关键词或重置筛选。</p>
+$cards
+</main>
+<script>
+const get=id=>document.getElementById(id);
+const rows=Array.from(document.querySelectorAll('article'));
+const kind=get('kind'), material=get('material'), query=get('query');
+const score=get('score'), result=get('result');
+function filter(){
+  const needle=query.value.trim().toLowerCase();
+  let count=0;
+  for(const row of rows){
+    const tag=row.dataset;
+    row.hidden=Boolean((kind.value && kind.value!==tag.kind) || (material.value && material.value!==tag.material) ||
+      !(row.id+' '+row.querySelector('header').textContent).concat(' ',row.querySelector('h2').textContent).toLowerCase().includes(needle));
+    if(!row.hidden)count++;
+  }
+  get('count').textContent=count+' 组 · '+count*2+' 题';
+  get('empty').hidden=count>0;
+  get('print').disabled=!count;
+  if(score){score.disabled=!count;result.textContent='';}
+}
+kind.addEventListener('change',filter);
+material.addEventListener('change',filter);
+query.addEventListener('input',filter);
+get('reset').onclick=()=>{
+  query.value=kind.value=material.value='';filter();
+};
+get('print').onclick=()=>window.print();
+if(score){
+  score.onclick=()=>{
+    let right=0,done=0,total=0;
+    for(const row of rows.filter(row=>!row.hidden)){
+      for(const item of row.querySelectorAll('fieldset')){
+        const choice=item.querySelector('input:checked');
+        total++;
+        if(choice){done++;if(choice.value===item.dataset.key)right++;}
+      }
+    }
+    result.textContent='答对 '+right+' 题，答错 '+(done-right)+' 题，未答 '+(total-done)+' 题';
+  };
+  document.addEventListener('change',event=>{if(event.target.type==='radio')result.textContent='';});
+}
+let folded=[];
+window.addEventListener('beforeprint',()=>{
+  folded=Array.from(document.querySelectorAll('article:not([hidden]) fieldset details:not([open])'));
+  folded.forEach(node=>node.open=true);
+});
+window.addEventListener('afterprint',()=>folded.forEach(node=>node.open=false));
+function openGroup(){
+  const group=rows.find(row=>'#'+row.id===location.hash);
+  for(const select of document.querySelectorAll('select'))select.value='';
+  query.value=group?group.id:'';
+  filter();
+}
+window.addEventListener('hashchange',openGroup);
+openGroup();
+</script>
+</html>

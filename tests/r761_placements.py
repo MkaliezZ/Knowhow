@@ -30,6 +30,7 @@ PLACEMENTS = {
     'R775': {'V012': (2, 7), 'V013': (2, None), 'V014': (4, None), 'V015': (4, 6), 'V036': (5, 39)},
     'R776': {'V038': (8, 1), 'V058': (5, 3), 'V059': (4, None), 'V060': (5, None),
              'V061': (7, None), 'V142': (6, None)},
+    'R778': {'V078': (6, 'A1042'), 'V048': (6, None)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -44,6 +45,7 @@ GRADES = {
     'R774': {code: 12 for code in PLACEMENTS['R774']},
     'R775': {code: 12 for code in PLACEMENTS['R775']},
     'R776': {code: 10 if code == 'V142' else 12 for code in PLACEMENTS['R776']},
+    'R778': {code: 12 for code in PLACEMENTS['R778']},
 }
 R764_BOOKS = {
     'V157': ('华东师范大学出版社《科学》（2022年版课程标准修订教材）', '科学九年级上册'),
@@ -99,7 +101,8 @@ SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
 def additions(release='R761'):
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
              'R766': 'R764', 'R767': 'R766', 'R768': 'R767', 'R769': 'R768',
-             'R771': 'R769', 'R773': 'R771', 'R774': 'R773', 'R775': 'R774', 'R776': 'R775'}[release]
+             'R771': 'R769', 'R773': 'R771', 'R774': 'R773', 'R775': 'R774',
+             'R776': 'R775', 'R778': 'R777'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     if release == 'R776':
         # All six new selections use other volumes. Keep the ordered R775 gap set.
@@ -110,6 +113,14 @@ def additions(release='R761'):
     else:
         pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
     books, kind = SUPPLEMENTS.get(release, ({}, None))
+    if release == 'R778':
+        page, = pages
+        web, = json.loads((HANDOFF / release / 'web.json').read_bytes())
+        if (page['id'] != 'V078' or page['leaf'] != 8 or not page['reference'].endswith('#page=8')
+                or web['id'] != 'V048' or web['leaf'] is not None
+                or any(old[row['id']]['kind'] != 'web' for row in (page, web))):
+            raise ValueError('R778 must separate IAS 7 folio A1042 from the unpaginated V048 charts')
+        pages.append(web)
     if release in ('R773', 'R774'):
         # Each release has one paginated original and an unpaginated companion dataset.
         primary, code, kind_data, url = {
@@ -148,7 +159,7 @@ def additions(release='R761'):
             if gap['kind'] != kind or book == books[code]:
                 raise ValueError(f'{code}: supplementary book must preserve the {kind} gap')
             book = books[code]
-        token = code.lower() if release in ('R771', 'R773', 'R774', 'R775', 'R776') else f'p{printed}'
+        token = code.lower() if release in ('R771', 'R773', 'R774', 'R775', 'R776', 'R778') else f'p{printed}'
         pair = [f"{gap['topic']}.{release.lower()}-{token}-{mode}" for mode in ('basic', 'transfer')]
         if (code in out or row['index'] != index or row['printed'] != printed
                 or (row['name'], row['volume']) != book
@@ -199,9 +210,17 @@ def _scans():
     return result
 
 
+def before_r778(topic):
+    """Remove the appended pair for every view of its topic, including V096."""
+    for code, row in additions('R778').items():
+        if topic['id'] == row['topic']:
+            return _without('R778', code, topic, topic['editions'])
+    return topic['editions'].copy()
+
+
 def before_r777(topic):
     """Undo the indexed screen and caption corrections for frozen edition hashes."""
-    books = topic['editions'].copy()
+    books = before_r778(topic)
     for index, (row, reader) in _scans().get(topic['id'], {}).items():
         book = books[index].copy()
         if (book['reference'] != row['reference'] or book.get('reader') != row['reader']

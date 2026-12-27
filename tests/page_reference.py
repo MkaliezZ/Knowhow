@@ -16,7 +16,7 @@ def page_numbers(entry):
     url = entry['reference']
     page = re.match(r'(?:(?:学生用书|第[1-9]\d*课)?印刷|教材|'
                     r'(?:五四学制语文|统编版五四学制)[一二三四五六七八九]年级[上下]册)'
-                    r'第\s*([1-9]\d*(?:–[1-9]\d*)?)\s*页', location)
+                    r'第\s*([1-9]\d*(?:–[1-9]\d*)?|[A-Z][1-9]\d*)\s*页', location)
     printed = page[1] if page else ''
     if '–' in printed:
         start, end = map(int, printed.split('–'))

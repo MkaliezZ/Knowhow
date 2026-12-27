@@ -4514,6 +4514,21 @@
             "politics.separate-cashflow-and-accounting-result.r773-v078-basic",
             "politics.separate-cashflow-and-accounting-result.r773-v078-transfer"
           ]
+        },
+        {
+          "name": "国际财务报告准则基金会（专题阅读）",
+          "volume": "IAS 7 现金流量表",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修1 财经与生活",
+          "chapter": "2021年版 IAS 7 第18段 · 用两种方法核对经营现金流",
+          "location": "印刷第A1042页（PDF第8页）。国际财务报告准则基金会2021年版 A 部分，第18(a)、(b)段对照直接法与间接法。练习沿用该版口径，收付记录为模拟数据。",
+          "reference": "https://moodle2.units.it/pluginfile.php/855480/mod_resource/content/1/ias-7-statement-of-cash-flows.pdf#page=8",
+          "reader": "https://moodle2.units.it/pluginfile.php/855480/mod_resource/content/1/ias-7-statement-of-cash-flows.pdf",
+          "diagnostic_questions": [
+            "politics.separate-cashflow-and-accounting-result.r778-v078-basic",
+            "politics.separate-cashflow-and-accounting-result.r778-v078-transfer"
+          ]
         }
       ]
     },
@@ -18247,6 +18262,38 @@
       "correct": 1,
       "hint": "核对全国指标时，分子和分母应覆盖同一人群。",
       "feedback": "全国两项人均支出采用相同的统计范围。直接平均城乡百分数会给两组相同权重，没有反映各组消费支出总额的差别。"
+    },
+    {
+      "id": "politics.separate-cashflow-and-accounting-result.r778-v078-basic",
+      "topic": "politics.separate-cashflow-and-accounting-result",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "按2021年版 IAS 7 第18段，甲表分别列示主要现金收入和现金支出的总额，乙表从本期利润出发调整未收款等项目。哪项正确？",
+      "options": [
+        "甲和乙都采用间接法",
+        "甲用间接法，乙用直接法",
+        "甲用直接法，乙用间接法"
+      ],
+      "correct": 2,
+      "hint": "看表的起点是现金收付总额，还是需要调整的利润。",
+      "feedback": "甲按收付类别列出总额，对应第18(a)段。乙从损益出发调整收付时间差等项目，对应第18(b)段。"
+    },
+    {
+      "id": "politics.separate-cashflow-and-accounting-result.r778-v078-transfer",
+      "topic": "politics.separate-cashflow-and-accounting-result",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "模拟书店本月确认服务收入90点，实收70点，其余下月收。另收到上月欠款10点，本月确认的经营成本40点已付清。无其他业务。按2021年版 IAS 7 第18段核对，哪两条计算得到同一个经营现金流量净额？",
+      "options": [
+        "直接法为70－40，间接法为50－20",
+        "直接法为70＋10－40，间接法为50－20＋10",
+        "直接法为90＋10－40，间接法为50＋10"
+      ],
+      "correct": 1,
+      "hint": "算出本月利润，再找出已确认但本月未收、以及本月收到但上月已确认的金额。",
+      "feedback": "本月利润为90－40＝50点。直接法计入本月收到的80点和付出的40点。间接法扣除本月未收的20点，加回上月欠款到账的10点。两种方法都得到40点。"
     }
   ]
 }
