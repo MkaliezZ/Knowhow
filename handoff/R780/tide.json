@@ -1,0 +1,105 @@
+{
+  "id": "V206",
+  "topic": "science.ephemeral-tide-repeat-record",
+  "title": "比前后两个整点都高，就能确定潮时吗？",
+  "tip": "鲗鱼涌 6 月 1 日的研究档中，香港时间 19 时的水位高于前后两个整点。天文台当日两次高潮分别在 07:01 和 20:05。08:00 至 20:00 的小时表覆盖了其中几次高潮？",
+  "primary": "https://www.hko.gov.hk/tc/cis/dailyTide.htm?stn=QUB&y=2023&m=6",
+  "reference": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+  "reason": "原登记为 3292 号逐小时研究数据，只有记录行号。香港天文台的每日表另列高潮和低潮的时刻，不能把整点中的局部高值当成准确潮时。两种资料均未标印刷页。",
+  "locator": "香港天文台「潮水觀測每日數據」· 鰂魚涌（QUB）· 2023 年 6 月 1 日 · 高高潮、低高潮、高低潮、低低潮，时间为香港时间。",
+  "subject": "科学",
+  "kind": "data",
+  "status": "仅观测数据",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "sources": [
+    {
+      "file": "quarry.html",
+      "url": "https://www.hko.gov.hk/tc/cis/dailyTide.htm?stn=QUB&y=2023&m=6",
+      "sha256": "4802c13375f78eef16307e1e2fc003229e24a51306f11b1dd6c2689e58114302",
+      "locator": "香港天文台「潮水觀測每日數據」· 鰂魚涌（QUB）· 2023 年 6 月 1 日 · 高高潮、低高潮、高低潮、低低潮，时间为香港时间。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "stations.xml",
+      "url": "https://www.hko.gov.hk/cis/aws/tideInfo_uc.xml",
+      "sha256": "07a50736e9e674be2c674d31c46884ea6a17215bb9a1ed90de7a130d3d938e70",
+      "locator": "站名表 tide，代码 QUB 对应 Quarry Bay、鰂魚涌。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "daily.xml",
+      "url": "https://www.hko.gov.hk/cis/aws/tide/daily_QUB_TIDE_2023.xml",
+      "sha256": "3da55dfb9fe9c64c3c67966dafb923e8e75cce752f9ad2c34f2b74823150e594",
+      "locator": "页面直接读取的年度数据。文件扩展名为 xml，内容为 JSON。tide.data 中 month 为 6 的 dayData，每日一行。按页面表头读取潮高和时刻。",
+      "printed": null,
+      "pdf": null
+    }
+  ],
+  "station": {
+    "code": "QUB",
+    "name": "Quarry Bay",
+    "local_name": "鰂魚涌",
+    "record_id": 3292,
+    "uhslc_id": 329,
+    "version": "B",
+    "hkt_offset_hours": 8
+  },
+  "hourly": [
+    {
+      "utc": "2023-06-01T10:00:00Z",
+      "hkt": "2023-06-01 18:00",
+      "mm": 1600
+    },
+    {
+      "utc": "2023-06-01T11:00:00Z",
+      "hkt": "2023-06-01 19:00",
+      "mm": 1680
+    },
+    {
+      "utc": "2023-06-01T12:00:00Z",
+      "hkt": "2023-06-01 20:00",
+      "mm": 1640
+    }
+  ],
+  "day": [
+    {
+      "label": "高高潮",
+      "hkt": "2023-06-01 07:01",
+      "metres": "2.15"
+    },
+    {
+      "label": "低高潮",
+      "hkt": "2023-06-01 20:05",
+      "metres": "1.69"
+    },
+    {
+      "label": "高低潮",
+      "hkt": "2023-06-01 00:26",
+      "metres": "1.06"
+    },
+    {
+      "label": "低低潮",
+      "hkt": "2023-06-01 13:29",
+      "metres": "1.01"
+    }
+  ],
+  "monthly": [
+    {
+      "label": "高高潮",
+      "hkt": "2023-06-06 08:48",
+      "metres": "2.60"
+    },
+    {
+      "label": "低低潮",
+      "hkt": "2023-06-07 18:35",
+      "metres": "0.22"
+    }
+  ],
+  "comparison": "小时记录按 UTC 加 8 小时对齐香港时间。6 月 1 日 08:00 至 20:00 的 13 个样本均未覆盖天文台每日表的两个高潮时刻。每日表按潮高类别排列，不能按列序推断时间先后。6 月 6 日高高潮与 7 日低低潮分别吻合 R767 所核香港天文台年报表 26(a) 的月极值。",
+  "boundary": "研究档以毫米记载，参考面标为 station zero。天文台潮高按海图基准面以米记载。两份资料的基准与采样方法须分别核实，仅对读时段，不直接相减、不补值，也不用来预报潮汐。年报页码只定位年报。",
+  "credit": "香港天文台每日潮水观测。逐小时研究数据来源为 JASL/UHSLC，出处及年报原件见 R767/tide.json。"
+}

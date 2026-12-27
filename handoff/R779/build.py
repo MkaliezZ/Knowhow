@@ -34,11 +34,13 @@ def related(where):
     return [int(n) for n in m[1].split('、')[1:]] if m else []
 
 
-def image_table(scans, rows):
+def image_table(scans, rows, *, extra_rows=None):
     images = {(s['book'], s['image']): s for s in scans}
-    extra = {(r['book'], r['image']): r for r in read(HERE / 'extra.json')}
+    if extra_rows is None:
+        extra_rows = read(HERE / 'extra.json')
+    extra = {(r['book'], r['image']): r for r in extra_rows}
     cited = {(r[0], n) for r in rows for n in related(r[6])}
-    if cited - images.keys() != extra.keys() or len(extra) != 56:
+    if cited - images.keys() != extra.keys() or len(extra) != len(extra_rows) or len(images) + len(extra) != 258:
         raise ValueError('Missing, duplicated or unused secondary image')
     all_images = images | extra
     table = [['选修册', '书影编号', '用途', '印刷页', '页脚位置', '页脚章或节', '原图', '图像SHA256', '阅读页']]

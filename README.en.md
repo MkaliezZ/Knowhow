@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R779 (development)
+## Current status · R780 (development)
 
-The core graph contains **27,434 topics**, **157,006 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 552 diagnostic questions.
+The core graph contains **27,434 topics**, **157,024 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 552 diagnostic questions.
+
+**R780 Forest reflectance and river water quality** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip) · [Guide](handoff/R780/README.md) · [Scans and printed pages](handoff/R780/images.csv) · [Practice sets](handoff/R780/review.csv) · [Open records](handoff/R780/remaining.csv)
+
+**18 new Grade 12 geography questions.** All 62 scans with legible printed page numbers across seven electives now have exercises, covering 64 sets. Eight of those scans account for 16 new questions. Two more draw on the USGS report for New Jersey’s 2005 water year. The workbook contains **205 sets and 407 distinct questions**.
+
+Switch between green, red and near-infrared light in `spectrum.html` to compare simulated reflectance in coniferous and broadleaf forests. In `river.html`, match six station IDs and the start dates listed online to the figures in the annual report. Teachers can check six records in `evidence.html`, including hourly water levels at Quarry Bay alongside the high tide times recorded by the Hong Kong Observatory. The report’s page numbers apply only to that edition. **144 records** remain open, including **88 in STEM**. English and mathematics are unchanged.
 
 **R779 Geography pages and wind direction** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip) · [Guide](handoff/R779/README.md) · [Scans and printed pages](handoff/R779/images.csv) · [Practice sets](handoff/R779/review.csv) · [Open records](handoff/R779/remaining.csv)
 
@@ -481,6 +487,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R780 handoff](handoff/R780/README.md) · [Forest reflectance and river water quality](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip)
 - [R779 handoff](handoff/R779/README.md) · [Geography pages and wind direction](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip)
 - [R778 handoff](handoff/R778/README.md) · [Water quality and cash flow](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip)
 - [R777 handoff](handoff/R777/README.md) · [Geography practice by textbook image](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip)

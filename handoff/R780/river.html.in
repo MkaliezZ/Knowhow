@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一站的水质记录，怎样对读？ · V056</title>
+<style>
+:root{--ink:#153532;--muted:#415e5a;--teal:#075e52;--line:#c6d9d3;--pale:#e5f3eb;--paper:#fffefa}
+*{box-sizing:border-box}
+body{margin:0;background:#f1f6f3;color:var(--ink);font:1rem/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+nav,main{max-width:55rem;margin:auto;padding-inline:clamp(.8rem,4vw,2.3rem)}
+nav,.tools{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+nav{justify-content:space-between;padding-block:.9rem;border-bottom:1px solid var(--line)}
+main{padding-bottom:2.2rem}
+a{color:var(--teal);text-underline-offset:.18em;overflow-wrap:anywhere}
+button,select,summary,label,input{cursor:pointer}
+button,select{font:inherit;font-weight:600;border:1px solid var(--teal);border-radius:.6rem;background:var(--paper);color:var(--teal);min-height:44px;padding:.35rem .8rem}
+#print{color:white;background:var(--teal)}
+:focus-visible{outline:3px solid #ad521c;outline-offset:3px}
+header{padding-block:1.45rem 1rem}
+.kicker,legend b{font-size:.9em;color:var(--teal);font-weight:700;letter-spacing:.06em}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.6rem,4.5vw,2.25rem);line-height:1.3;margin:.3rem 0}
+h2{font-size:1.2rem}
+p{color:var(--muted)}
+.panel,fieldset{min-width:0;margin:0;background:var(--paper);border:1px solid var(--line);border-radius:1rem;padding:clamp(.85rem,3vw,1.4rem)}
+.tools{margin-top:.85rem}
+.tools label{font-weight:600}
+#selection{margin-block:.6rem;font-size:.95rem}
+table{width:100%;border-collapse:collapse;line-height:1.5;font-variant-numeric:tabular-nums}
+th,td{text-align:center;padding:.51rem .3rem;border-bottom:1px solid var(--line)}
+thead th{color:#fff;background:#155650;font-weight:600}
+tbody th{color:var(--teal)}
+tbody tr:nth-child(even){background:#f0f6f3}
+tbody:has([hidden]) tr{background:var(--pale)}
+.note{margin-top:.9rem;font-size:.94rem}
+aside{border-left:.27rem solid #a65925;background:#fff3dd;padding:.55rem .85rem;margin-top:.9rem;font-size:.94rem;overflow-wrap:anywhere}
+aside b{color:#783b12}
+.practice{margin:1.5rem 0 1rem}
+#questions{display:grid;gap:1.3rem}
+fieldset{padding-top:.5rem;overflow-wrap:anywhere}
+legend{max-width:100%;line-height:1.7;padding:0 .3rem;font-weight:600}
+fieldset label{display:flex;align-items:flex-start;gap:.55rem;min-height:44px;padding:.5rem .65rem;border:1px solid transparent;border-radius:.5rem}
+fieldset label:hover{background:#f3f6f1}
+fieldset label:has(:checked){background:var(--pale);border-color:var(--teal)}
+input{width:1.1rem;height:1.1rem;margin:.25rem 0 0;flex-shrink:0;accent-color:var(--teal)}
+details{padding:.45rem .6rem 0;border-top:1px solid var(--line);margin-top:.5rem}
+summary{font-weight:700;color:var(--teal);padding:.3rem 0}
+details div{padding:.3rem 0 .5rem}
+#references{margin-top:1rem;overflow-wrap:anywhere}
+#references:empty{display:none}
+@media screen and (max-width:36rem){
+ .tools label{width:100%}
+ select{min-width:0;flex:1}
+ thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ table,tbody{display:block}
+ tbody tr:not([hidden]){display:grid;grid-template-columns:repeat(3,1fr);padding:.5rem .25rem;gap:.25rem 0;border-top:1px solid var(--line)}
+ tbody th,td{border:0;padding:0;font-size:.95rem}
+ tbody th{grid-column:1/-1;text-align:left;padding-left:.3rem}
+ tbody td:first-of-type{grid-column:1/-1;text-align:left;padding-left:.3rem}
+ tbody td::before,tbody th::before{content:attr(data-label);display:block;font-size:.84rem;color:var(--muted)}
+ tbody th::before,tbody td:first-of-type::before{display:inline-block;min-width:5.5rem;font-weight:500}
+ fieldset label{padding-inline:.2rem}
+}
+@page{size:A4;margin:12mm}
+@media print{
+ body{background:white;color:#111;font:10pt/1.35 sans-serif}
+ nav,.tools,#selection,details:not([open]){display:none}
+ main{max-width:none;padding:0}
+ header{padding:0 0 2mm}
+ h1{margin:0;font-size:16pt}h2{font-size:11pt}
+ p,thead th,tbody th,legend b,summary,aside b{color:#111}
+ thead th,tbody tr,aside{background:white}
+ .panel,fieldset{padding:2mm;border-radius:2mm;border-color:#819994;break-inside:avoid}
+ tbody tr[hidden]{display:table-row!important}
+ table{margin-top:1mm;font-size:9.5pt}
+ th,td{padding:.5mm 1mm}
+ .note,aside,#references{font-size:9pt;margin-top:1.3mm}
+ aside{padding:.5mm 1.8mm}
+ .practice{margin:2mm 0}
+ #questions{display:block}
+ fieldset+fieldset{margin-top:2mm}
+ legend{line-height:1.42}
+ fieldset label{min-height:0;padding:.35mm 1mm}
+ input{width:3.3mm;height:3.3mm;margin-top:.6mm}
+ details,summary,details div{padding:0;margin:0}
+}
+</style>
+</head>
+<body>
+<nav aria-label="页内工具"><a href="index.html">← 返回选练</a><button type="button" id="print">打印本页</button></nav>
+<main>
+<header>
+<div class="kicker">V056　地理 · 水质监测</div>
+<h1>同一站的水质记录，怎样对读？</h1>
+<p>美国地质调查局新泽西水科学中心的网页列出监测起始日期。找两处同日开始的记录，再用站号到年报中找各自的图。</p>
+</header>
+<section class="panel" aria-labelledby="title">
+<h2 id="title">六站对照 · 2005 水年</h2>
+<div class="tools">
+<label for="station">选择站号</label>
+<select id="station" aria-controls="stations"><option value="">全部六站</option></select>
+<button type="button" id="all">显示全部</button>
+</div>
+<p id="selection" role="status" aria-live="polite">显示全部六站。打印时保留整张对照表。</p>
+<table id="stations" aria-labelledby="title" aria-describedby="note">
+<thead><tr><th scope="col">站号</th><th scope="col">网页起始日期</th><th scope="col">年报图号</th><th scope="col">印刷页</th><th scope="col">分站 PDF 页</th></tr></thead>
+<tbody>
+<tr data-station="01379580"><th scope="row">01379580</th><td>9/15/2005</td><td>28</td><td>111</td><td>1</td></tr>
+<tr data-station="01382000"><th scope="row">01382000</th><td>9/1/2005</td><td>29</td><td>121</td><td>3</td></tr>
+<tr data-station="01393960"><th scope="row">01393960</th><td>9/1/2005</td><td>34</td><td>185</td><td>1</td></tr>
+<tr data-station="01396800"><th scope="row">01396800</th><td>9/8/2005</td><td>35</td><td>204</td><td>1</td></tr>
+<tr data-station="01408710"><th scope="row">01408710</th><td>9/30/2005</td><td>36</td><td>283</td><td>1</td></tr>
+<tr data-station="01464020"><th scope="row">01464020</th><td>9/8/2005</td><td>39</td><td>406</td><td>3</td></tr>
+</tbody>
+</table>
+<p class="note" id="note">日期按网页的月/日/年抄录。图号和页码只属于年报 NJ-05-3。网页概述写每次监测 3 至 6 天，年报第 5 页记载这六站按 7 天部署。图轴上的第一个日期标签未必对应首个读数。</p>
+<aside><b>核对原表</b>　网页概述写 94 站，存档表可数出 90 个不同站号。其中两站列出概述年段以外的 2012 年日期。表中 01405003 的链接指向 01400500，查阅时还要核对站名。</aside>
+</section>
+<section aria-labelledby="practiceTitle">
+<div class="practice">
+<h2 id="practiceTitle">比较观测时段，再解释变化</h2>
+<p>基础题根据 2005 水年报告设计，迁移题使用课堂模拟读数。</p>
+</div>
+<div id="questions">$questions</div>
+</section>
+<div id="references">$references</div>
+</main>
+<script>
+(function(){
+  const picker = document.getElementById('station');
+  const table = document.getElementById('stations');
+  const status = document.getElementById('selection');
+  const rows = Array.from(table.tBodies[0].rows);
+  for(const row of rows){
+    picker.add(new Option(row.dataset.station, row.dataset.station));
+    Array.from(row.cells).forEach((cell,i) => cell.dataset.label = table.tHead.rows[0].cells[i].textContent);
+  }
+  function selectStation(){
+    const id = picker.value;
+    for(const row of rows) row.hidden = !!id && row.dataset.station !== id;
+    if(!id){
+      status.textContent = '显示全部六站。打印时保留整张对照表。';
+      return;
+    }
+    const selected = rows.find(row => !row.hidden);
+    const [number,date,figure,folio,leaf] = Array.from(selected.cells, cell => cell.textContent);
+    status.textContent = number+' 站 · '+date+' 开始 · 图 '+figure+'，印刷第 '+folio+' 页，分站 PDF 第 '+leaf+' 页。';
+  }
+  picker.addEventListener('change', selectStation);
+  document.getElementById('all').addEventListener('click', () => { picker.value = ''; selectStation(); });
+  document.getElementById('print').addEventListener('click', () => window.print());
+  selectStation();
+}());
+</script>
+</body>
+</html>

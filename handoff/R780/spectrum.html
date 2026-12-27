@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从光谱看森林 · 遥感判读</title>
+<style>
+:root{--ink:#183634;--quiet:#47625e;--line:#c7d8cf;--pine:#09634d;--leaf:#923c10;--wash:#e8f4ef;--paper:#fffefa}
+*{box-sizing:border-box}
+body{margin:0;background:#f2f6f3;color:var(--ink);font:1rem/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,nav{max-width:62rem;margin:auto;padding-inline:clamp(.75rem,4vw,2rem)}
+main{padding-bottom:2rem}
+nav,.legend,.toolbar{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--line);padding-block:.8rem}
+a{color:var(--pine);text-underline-offset:.25em}
+button{min-height:44px;padding:.45rem 1rem;font:inherit;font-weight:650;border:1px solid #93aca5;background:var(--paper);color:var(--ink);border-radius:.65rem;cursor:pointer}
+button:hover{border-color:var(--pine);box-shadow:inset 0 0 0 1px var(--pine)}
+:focus-visible{outline:3px solid #91420c;outline-offset:3px}
+h1,h2,p,figure,dl,dd{margin:0}
+header{padding:1.35rem 0 1rem}
+.eyebrow{font-weight:700;color:var(--pine);font-size:.9rem;letter-spacing:.07em}
+h1{font-size:clamp(1.7rem,4.3vw,2.4rem);line-height:1.35;margin:.25rem 0}
+h2{font-size:1.15rem}
+p,figcaption{color:var(--quiet)}
+figure,.data{background:var(--paper);border:1px solid var(--line);border-radius:1.1rem;padding:clamp(.75rem,2.4vw,1.35rem)}
+.switch{display:grid;grid-template-columns:repeat(3,1fr);gap:.55rem;flex:1;max-width:29rem}
+.switch button{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:.45rem .3rem}
+.switch small{font-weight:500;font-size:.92em}
+.switch [aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}
+.switch [aria-pressed=true] b{text-decoration:underline;text-underline-offset:.22em}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(13rem,28%);gap:1.2rem;margin:1.15rem 0 .75rem;align-items:center}
+.legend{justify-content:flex-start;gap:1rem;font-size:.91rem}
+.legend span{display:inline-flex;align-items:center;gap:.35rem;font-weight:700}
+.needle{color:var(--pine)}
+.broad{color:var(--leaf)}
+.legend svg{width:2.3rem;height:1rem}
+#spectrum{display:block;width:100%;overflow:visible}
+#spectrum text{fill:var(--quiet);font-family:inherit;font-size:13px}
+.grid{stroke:#c9d5d0;stroke-width:.8}
+.axis{stroke:#526861;stroke-width:1.2;fill:none}
+.trace{stroke-width:2.2;fill:none;stroke-linejoin:round}
+.highlight{visibility:hidden}
+#spectrum[data-band=green] .green,#spectrum[data-band=red] .red,#spectrum[data-band=nir] .nir{visibility:visible}
+.highlight rect{fill:#dceee4}
+.highlight path{stroke:#456b5e;stroke-dasharray:2 3;stroke-width:1.3}
+.unit{font-size:.88rem;text-align:right;color:var(--quiet)}
+#reading{background:var(--wash);border-radius:.9rem;padding:1rem 1.15rem;border:1px solid #c5dcd1}
+#reading h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:.45rem;color:var(--pine)}
+#wave{font-size:.96rem;font-weight:600}
+dl div{display:flex;align-items:baseline;justify-content:space-between;gap:.4rem;margin-top:.65rem}
+dd{font-size:1.5rem;font-weight:700;line-height:1.2}
+dl div:last-child{display:block;border-top:1px solid #a0bdb0;margin-top:.95rem;padding-top:.75rem}
+#gap{font-size:2rem;margin-right:.3rem}
+dl div:last-child dd{font-size:.95rem;margin-top:.22rem}
+figcaption,.note{font-size:.92rem}
+.data{margin-top:1rem}
+table{width:100%;border-collapse:collapse;line-height:1.42;text-align:center}
+caption{text-align:left;font-weight:750;font-size:1.1rem;padding-bottom:.6rem}
+td,th{padding:.6rem .4rem;border-bottom:1px solid var(--line)}
+th:first-child{text-align:left}
+thead{color:var(--quiet);font-size:.92rem}
+tbody th span{display:inline-block;font-weight:500;margin-left:.5rem;color:var(--quiet)}
+tbody tr.selected{background:var(--wash)}
+tr.selected th{box-shadow:inset 4px 0 var(--pine);padding-left:.85rem}
+td:last-child{font-weight:700}
+.note{margin-top:.8rem}
+footer{margin-top:1rem;padding-left:.9rem;border-left:3px solid #aa5a26}
+footer strong{color:#763708}
+@media(max-width:46rem){
+ .panel{display:block}.toolbar,.switch{width:100%;max-width:none}.switch{flex-basis:100%}
+ #reading{margin-top:.65rem;padding:.75rem}
+ dl{display:grid;grid-template-columns:1fr 1fr 1.45fr;gap:.25rem}
+ dl div,dl div:last-child{display:block;border:0;margin-top:.3rem;padding:0}
+ #gap{font-size:1.45rem;margin-right:.15rem}
+ dt{font-size:.91rem}dd{font-size:1.35rem}
+}
+@media(max-width:31rem){
+ nav{padding-block:.55rem}header{padding-top:.9rem}.switch{gap:.38rem}
+ .switch button{display:block;line-height:1.45}.switch small,tbody th span{display:block;margin:0}
+ .legend{gap:.5rem .85rem;font-size:.84rem}
+ #spectrum text{font-size:19px}
+ #spectrum{width:calc(100% + .45rem);margin-inline:-.225rem}
+ #reading{padding:.55rem .6rem}
+ #reading h2{font-size:1.05rem}
+ dl div:last-child dd{font-size:.8rem}#gap{font-size:1.3rem}
+ table,thead{font-size:.88rem}th,td{padding:.45rem .15rem}
+ tr.selected th{padding-left:.4rem}
+}
+@page{size:A4;margin:14mm}
+@media print{
+ body{background:white;color:#111;font:11pt/1.5 sans-serif}
+ nav,.toolbar,noscript{display:none}
+ main{max-width:none;padding:0}header{padding:0 0 3mm}h1{font-size:19pt}
+ figure,.data{background:white;border-radius:0;padding:3mm;break-inside:avoid}
+ .panel{display:grid;grid-template-columns:minmax(0,1fr) 46mm;gap:4mm;margin:0 0 2mm}
+ #reading{padding:3mm;margin:0}
+ dl{display:block}dl div{display:flex;margin-top:3mm}dl div:last-child{border-top:1px solid;margin-top:3mm;padding-top:2mm}
+ #gap{font-size:17pt}
+ .data,footer{margin-top:4mm}th,td{padding:2mm}
+ #spectrum text{font-size:15px}
+ #spectrum .highlight path{stroke:#222}
+ tr.selected th{text-decoration:underline;text-underline-offset:.18em}
+}
+</style>
+</head>
+<body>
+<nav aria-label="页面操作">
+  <a id="back" href="index.html#G7-31-1">← 返回地理练习</a>
+  <button type="button" id="print">打印本页</button>
+</nav>
+<main>
+<header>
+  <div class="eyebrow">地理选修 7 · 遥感判读 · 教学模拟</div>
+  <h1>从光谱看森林</h1>
+  <p>换个波段，两类森林的反射率相差多少？选一个波长，沿竖线读出两个点的数值。</p>
+</header>
+<figure aria-label="三处波长的模拟反射率">
+  <div class="toolbar">
+    <h2>选择波长（微米）</h2>
+    <div class="switch" role="group" aria-label="选择波长，单位为微米">
+      <button type="button" id="green" aria-pressed="true" aria-controls="spectrum reading"><b>绿光</b> <small>0.55</small></button>
+      <button type="button" id="red" aria-pressed="false" aria-controls="spectrum reading"><b>红光</b> <small>0.65</small></button>
+      <button type="button" id="nir" aria-pressed="false" aria-controls="spectrum reading"><b>近红外</b> <small>0.80</small></button>
+    </div>
+  </div>
+  <noscript>请直接对照下方数据表读取三个波长的模拟值。</noscript>
+  <div class="panel">
+    <div>
+      <div class="legend">
+        <span class="needle"><svg aria-hidden="true" viewBox="0 0 40 14"><path d="M1 7H39" stroke="currentColor" stroke-width="2.5"/><circle cx="20" cy="7" r="4.5" fill="currentColor"/></svg>针叶林</span>
+        <span class="broad"><svg aria-hidden="true" viewBox="0 0 40 14"><path d="M1 7H39" stroke="currentColor" stroke-dasharray="6 3" stroke-width="2.5"/><rect x="16" y="3" width="8" height="8" fill="currentColor"/></svg>阔叶林</span>
+      </div>
+      <svg id="spectrum" data-band="green" role="img" viewBox="0 0 480 310" aria-labelledby="chart-title chart-description">
+        <title id="chart-title">针叶林与阔叶林的模拟反射率折线图</title>
+        <desc id="chart-description">横轴是波长，纵轴是反射率。实线圆点表示针叶林，虚线方点表示阔叶林。各点读数见下方数据表。</desc>
+        <text x="2" y="21">反射率（%）</text>
+        <g class="highlight green"><rect x="84" y="35" width="32" height="240"/><path d="M100 35V275"/></g>
+        <g class="highlight red"><rect x="204" y="35" width="32" height="240"/><path d="M220 35V275"/></g>
+        <g class="highlight nir"><rect x="384" y="35" width="32" height="240"/><path d="M400 35V275"/></g>
+        <path class="grid" d="M40 35H460 M40 83H460 M40 131H460 M40 179H460 M40 227H460"/>
+        <path class="axis" d="M40 35V275H460 M100 275v6 M220 275v6 M400 275v6"/>
+        <g text-anchor="end">
+          <text x="31" y="40">50</text><text x="31" y="88">40</text><text x="31" y="136">30</text>
+          <text x="31" y="184">20</text><text x="31" y="232">10</text><text x="31" y="280">0</text>
+        </g>
+        <g text-anchor="middle">
+          <text x="100" y="302">0.55</text><text x="220" y="302">0.65</text><text x="400" y="302">0.80</text>
+        </g>
+        <g class="needle" fill="currentColor">
+          <polyline class="trace" stroke="currentColor" points="100,227 220,251 400,150.2"/>
+          <circle cx="100" cy="227" r="3"/><circle cx="220" cy="251" r="3"/><circle cx="400" cy="150.2" r="3"/>
+        </g>
+        <g class="broad" fill="currentColor">
+          <polyline class="trace" stroke="currentColor" stroke-dasharray="7 4" points="100,231.8 220,260.6 400,73.4"/>
+          <rect x="97.5" y="229.3" width="5" height="5"/><rect x="217.5" y="258.1" width="5" height="5"/><rect x="397.5" y="70.9" width="5" height="5"/>
+        </g>
+      </svg>
+      <div class="unit">波长（微米）</div>
+    </div>
+    <div id="reading" role="status" aria-live="polite" aria-atomic="true">
+      <h2><span id="band">绿光</span> <span id="wave">0.55 微米</span></h2>
+      <dl>
+        <div class="needle"><dt>针叶林</dt><dd id="needle">10%</dd></div>
+        <div class="broad"><dt>阔叶林</dt><dd id="broad">9%</dd></div>
+        <div><dt>相差</dt><dd><span id="gap">1</span>个百分点</dd></div>
+      </dl>
+    </div>
+  </div>
+  <figcaption>绿光和红光属于可见光，近红外超出人眼的可见范围。折线只连接三个模拟读数，不表示其间每个波长都有观测。</figcaption>
+</figure>
+<div class="data">
+  <table>
+    <caption>三组模拟读数</caption>
+    <thead><tr><th scope="col">波段</th><th scope="col">针叶林</th><th scope="col">阔叶林</th><th scope="col">相差<br>（百分点）</th></tr></thead>
+    <tbody>
+      <tr data-band="green" class="selected"><th scope="row">绿光 <span>0.55 微米</span></th><td>10%</td><td>9%</td><td>1</td></tr>
+      <tr data-band="red"><th scope="row">红光 <span>0.65 微米</span></th><td>5%</td><td>3%</td><td>2</td></tr>
+      <tr data-band="nir"><th scope="row">近红外 <span>0.80 微米</span></th><td>26%</td><td>42%</td><td>16</td></tr>
+    </tbody>
+  </table>
+  <p class="note">反射率表示反射能量占入射能量的百分比。比较同一波长的两项读数，用较大的百分数减去较小的百分数，差值用百分点表示。</p>
+</div>
+<footer>
+  <p><strong>使用范围</strong>　参考地理选修 7 第 31 页图 3.8 的观察思路。所有数值均为教学模拟，未采用教材实测值，不能作为区分森林类型的通用阈值。</p>
+</footer>
+</main>
+<script>
+'use strict';
+const buttons = document.querySelectorAll('.switch button');
+const rows = document.querySelectorAll('tbody tr');
+const byId = id => document.getElementById(id);
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+    byId('spectrum').dataset.band = button.id;
+    for (const row of rows) {
+      const active = row.dataset.band === button.id;
+      row.classList.toggle('selected', active);
+      if (!active) continue;
+      byId('band').textContent = button.querySelector('b').textContent;
+      byId('wave').textContent = row.querySelector('span').textContent;
+      for (const [index, id] of ['needle','broad','gap'].entries()) {
+        byId(id).textContent = row.cells[index + 1].textContent;
+      }
+    }
+  });
+}
+byId('print').addEventListener('click', () => window.print());
+</script>
+</body>
+</html>

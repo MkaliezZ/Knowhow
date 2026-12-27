@@ -3225,9 +3225,17 @@ mod tests {
     #[test]
     fn historical_geography_electives_offer_page_practice_in_every_section() {
         let graph = shared_catalog();
-        let scans: Vec<serde_json::Value> =
+        let mut scans: Vec<serde_json::Value> =
             serde_json::from_str(include_str!("../handoff/R779/scans.json")).unwrap();
         assert_eq!(scans.len(), 202);
+        let additions: Vec<serde_json::Value> =
+            serde_json::from_str(include_str!("../handoff/R780/pages.json")).unwrap();
+        // Three former secondary scans now have their own exercise pair.
+        for row in additions.iter().filter(|r| r["book"] == 4) {
+            assert!(matches!(row["image"].as_u64(), Some(55 | 57 | 61)));
+            scans.push(row.clone());
+        }
+        assert_eq!(scans.len(), 205);
         let cosmos = [
             (2, "第一章第一节 天体和星空"),
             (15, "第一章第二节 探索宇宙"),

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高中地理 · 选修七册 · $role卷 · Knowhow $release</title>
+<style>
+:root{--ink:#143832;--green:#075e50;--quiet:#46635d;--line:#c6d8ce;--wash:#e6f3ec;--paper:#fffefa}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#f1f6f3;color:var(--ink);font:1rem/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:59rem;margin:auto;padding:1.4rem clamp(.8rem,4vw,2.2rem) 2.4rem}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.35}
+h2{font-size:clamp(1.18rem,3.6vw,1.48rem);line-height:1.45;margin:.3rem 0}
+header,.activities,footer,.turn{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem}
+header{justify-content:space-between;margin-bottom:1rem}
+header small{font-size:.89rem;letter-spacing:.05em;color:var(--quiet)}
+a,b,summary{color:var(--green)}
+a{text-underline-offset:.22em;overflow-wrap:anywhere}
+.activities{gap:.4rem 1rem}
+.activities a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+.activities a:hover{color:#853707}
+button,select,summary,label,input[type=radio]{cursor:pointer}
+button,select,input{font:inherit;min-width:0;max-width:100%;accent-color:var(--green)}
+button,select,input[type=search]{min-height:44px;padding:.45rem .66rem;border:1px solid #a4bdb1;border-radius:.6rem;background:white;color:var(--ink)}
+button{font-weight:650}
+button:disabled{opacity:.55;cursor:default}
+button:enabled:hover{box-shadow:inset 0 0 0 2px var(--green)}
+:focus-visible{outline:3px solid #af4c14;outline-offset:3px}
+nav{background:#153f39;border-radius:1rem;padding:1rem;color:white}
+.fields{display:grid;grid-template-columns:1fr 1.15fr 1.3fr auto;gap:.65rem;align-items:end}
+nav label{display:grid;min-width:0;gap:.2rem}
+nav label span{font-size:.87rem;font-weight:650}
+select,input[type=search]{width:100%;text-overflow:ellipsis}
+input::placeholder{color:#566965}
+nav button{background:#e1f0e7;color:#184635;border:1px solid transparent}
+nav :focus-visible{outline-color:#ffcc73}
+#which{margin:.75rem 0;font-weight:600}
+.turn{justify-content:space-between}
+#count{font-variant-numeric:tabular-nums;text-align:center;font-weight:650}
+#guide{margin:.65rem .2rem 0;font-size:.9rem;color:var(--quiet)}
+article,#empty{background:var(--paper);margin-top:.8rem;padding:clamp(.9rem,3vw,1.85rem);border:1px solid var(--line);border-radius:1rem;overflow-wrap:anywhere}
+#empty p{margin-bottom:.6rem}
+.meta,.unit,figcaption,details small,footer small{color:var(--quiet);font-size:.91rem}
+.meta{font-weight:600}
+.unit{padding-bottom:.85rem;border-bottom:1px solid var(--line)}
+#spectrumHere{display:inline-block;margin-top:.65rem;font-weight:700;padding:.4rem .75rem;border-radius:.5rem;background:var(--wash)}
+fieldset{padding:0;margin:1.1rem 0 0;border:0;min-width:0}
+legend{font-weight:630;padding:0;max-width:100%;margin-bottom:.22rem}
+fieldset label{display:flex;align-items:baseline;gap:.6rem;border:1px solid var(--line);border-radius:.65rem;padding:.55rem .75rem;min-height:44px;margin:.42rem 0;background:white}
+fieldset label:hover{background:#f2f8f4}
+fieldset label:has(:checked){border-color:var(--green);background:var(--wash)}
+input[type=radio]{flex:none;width:1rem;height:1rem;margin:.31rem 0 0;align-self:flex-start}
+figure{margin:.75rem 0}
+svg{display:block;width:100%;max-width:550px;margin:auto;font:15px sans-serif;fill:var(--ink)}
+line,rect{stroke:#155761;stroke-width:2;fill:none}
+figcaption{text-align:center}
+details{margin:.65rem 0 .2rem;background:var(--wash);border-radius:.65rem;padding:.5rem .8rem}
+summary{font-weight:700;padding-block:.2rem}
+details div{margin-top:.35rem}
+footer{margin:1rem 0}
+footer small{flex-basis:100%}
+#check{background:var(--green);color:white}
+#result{font-weight:700;color:var(--green)}
+@media(max-width:44rem){
+ .fields{grid-template-columns:minmax(0,1fr) auto}
+ #reset{grid-column:2;grid-row:1}
+ .fields label:nth-child(n+2){grid-column:1/-1}
+}
+@media(max-width:31rem){
+ .wrap{padding-top:.8rem}header{margin-bottom:.55rem;gap:.25rem}
+ .activities{gap:0 .9rem}
+ nav{padding:.75rem}.fields{gap:.36rem .55rem}
+ .turn{gap:.28rem}#count{font-size:.91rem}
+ #which{margin-block:.65rem}
+ button,select,input[type=search]{padding:.4rem .55rem}
+ .meta{font-size:.85rem}
+ fieldset label{padding-inline:.55rem}
+ footer{gap:.5rem}footer button{font-size:.95rem}
+}
+@page{size:A4;margin:13mm}
+@media print{
+ body{font:10pt/1.38 sans-serif;background:white;color:#111}
+ .wrap{max-width:none;padding:0}
+ nav,.activities,footer,#guide,summary,noscript,#spectrumHere,.meta a{display:none}
+ header{margin:0 0 2mm}h1,h2{font-size:13pt;margin:0 0 1mm}
+ header small,.meta,.unit,figcaption,details small{font-size:8.5pt}
+ article{border:0;padding:0;margin:0;background:white}
+ .unit{padding-bottom:1mm}
+ fieldset{margin:2.5mm 0 0;break-inside:avoid}
+ legend,fieldset label,details,details div{padding:0;margin:.9mm 0;border:0;background:none;min-height:0}
+ input[type=radio]{width:3mm;height:3mm;margin-top:.8mm}
+ figure{margin:1mm 0}svg{max-height:38mm}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><small>Knowhow　/　$release　/　$role卷</small><h1>高中地理 · 选修七册</h1></div>
+  <div class="activities"><a id="spectrum" href="spectrum.html">森林光谱</a><a id="river" href="river.html">六站水质</a>$extras</div>
+</header>
+<nav aria-label="选择练习">
+  <div class="fields">
+    <label><span>练习范围</span><select id="scope">
+      <option value="printed">有实印页码 · 64 组</option>
+      <option value="new">本次新增 · 8 组</option>
+      <option value="all">全部 · 204 组</option>
+    </select></label>
+    <label><span>教材册别</span><select id="book"><option value="">全部七册</option>$books</select></label>
+    <label><span>查找题组</span><input id="find" type="search" placeholder="书影编号、组号或关键词"></label>
+    <button id="reset">重置筛选</button>
+  </div>
+  <select id="which" aria-label="当前题组"></select>
+  <div class="turn">
+    <button id="prev">上一组</button>
+    <span id="count" role="status" aria-live="polite"></span>
+    <button id="next">下一组</button>
+  </div>
+</nav>
+<p id="guide">默认显示能看清印刷页码的 62 页，共 64 组。书影编号按图像文件定位。要查没有页码的书影，请选择“全部”。</p>
+<noscript>请开启浏览器的 JavaScript 来选择练习。</noscript>
+<div id="empty" hidden>
+  <p>没有找到符合条件的题组。可以更换册别或缩短关键词。</p>
+  <button id="expand">在全部题组中查找</button>
+</div>
+<a id="spectrumHere" href="spectrum.html" hidden>打开光谱图，比较三个波长的读数 →</a>
+<main>$cards</main>
+<footer>
+  $check<button id="clear">清空本组</button><button id="print">打印本组</button>
+  <output id="result" aria-live="polite"></output>
+  <small>每组含基础和迁移各一题。切换题组会保留本页的选择，刷新或关闭页面后清空。</small>
+</footer>
+</div>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const scope = el('scope'), book = el('book'), find = el('find'), which = el('which');
+const result = el('result'), all = Array.from(document.querySelectorAll('article'));
+const index = new Map(all.map(card => {
+  const title = card.querySelector('h2').textContent;
+  const parts = Array.from(card.querySelectorAll('.unit,legend,figcaption'), node => node.textContent);
+  return [card.id, {title, text: [card.id, title, ...parts].join(' ').toLowerCase()}];
+}));
+const special = el('G7-31-1');
+if (special) special.querySelector('.unit').after(el('spectrumHere'));
+let current = null, choices = [];
+function show(i, update = true) {
+  if (current) current.hidden = true;
+  current = choices[i] || null;
+  if (current) {
+    current.hidden = false;
+    which.value = current.id;
+  }
+  el('spectrumHere').hidden = current !== special || !current;
+  el('count').textContent = current ? (i + 1) + ' / ' + choices.length + ' 组' : '未找到题组';
+  el('prev').disabled = !current || i <= 0;
+  el('next').disabled = !current || i >= choices.length - 1;
+  el('empty').hidden = !!current;
+  el('expand').hidden = scope.value === 'all' && !book.value;
+  which.disabled = !current;
+  for (const button of document.querySelectorAll('footer button')) button.disabled = !current;
+  result.textContent = '';
+  if (update) {
+    const hash = current ? '#' + current.id : '';
+    if (location.hash !== hash) {
+      try {
+        history.replaceState(null, '', location.href.split('#')[0] + hash);
+      } catch (error) {
+        // Some local file viewers permit fragment navigation but block the History API.
+        if (error.name !== 'SecurityError') throw error;
+        location.replace(hash || '#');
+      }
+    }
+  }
+}
+function filter(target, update = true) {
+  const query = find.value.trim().toLowerCase().replace(/^#/, '');
+  const numeric = /^[0-9]+$$/.test(query);
+  choices = all.filter(card => {
+    const d = card.dataset;
+    if (scope.value === 'printed' && !(Number(d.printed) > 0)) return false;
+    if (scope.value === 'new' && d.new !== '1') return false;
+    if (book.value && d.book !== book.value) return false;
+    return numeric ? Number(d.image) === Number(query) : index.get(card.id).text.includes(query);
+  });
+  which.replaceChildren(...choices.map(c => new Option(c.id + '　' + index.get(c.id).title, c.id)));
+  show(Math.max(0, choices.findIndex(card => card.id === target)), update);
+}
+function navigate() {
+  const target = location.hash.slice(1).toUpperCase();
+  if (!index.has(target)) {
+    scope.value = 'printed'; book.value = ''; find.value = '';
+  } else if (!choices.some(card => card.id === target)) {
+    if (!(Number(el(target).dataset.printed) > 0)) scope.value = 'all';
+    else if (scope.value === 'new' && el(target).dataset.new !== '1') scope.value = 'printed';
+    book.value = ''; find.value = '';
+  }
+  filter(target, false);
+}
+scope.onchange = book.onchange = find.oninput = () => filter();
+which.onchange = () => show(which.selectedIndex);
+el('prev').onclick = () => show(which.selectedIndex - 1);
+el('next').onclick = () => show(which.selectedIndex + 1);
+el('reset').onclick = () => {
+  scope.value = 'printed'; book.value = ''; find.value = ''; filter();
+};
+el('expand').onclick = () => {
+  scope.value = 'all'; book.value = ''; filter();
+  (current ? which : find).focus();
+};
+document.querySelector('main').onchange = () => { result.textContent = ''; };
+el('clear').onclick = () => {
+  current.querySelectorAll('input:checked').forEach(input => { input.checked = false; });
+  current.querySelectorAll('details').forEach(detail => { detail.open = false; });
+  result.textContent = '';
+};
+const check = el('check');
+if (check) check.onclick = () => {
+  let right = 0, wrong = 0, empty = 0;
+  for (const fieldset of current.querySelectorAll('fieldset')) {
+    const picked = fieldset.querySelector(':checked');
+    if (!picked) empty++;
+    else if (picked.value === fieldset.dataset.key) right++;
+    else wrong++;
+  }
+  result.textContent = '答对 ' + right + '　答错 ' + wrong + '　未答 ' + empty;
+};
+let opened = [];
+window.onbeforeprint = () => {
+  if (!current || opened.length) return;
+  opened = Array.from(current.querySelectorAll('details:not([open])'));
+  opened.forEach(detail => { detail.open = true; });
+};
+window.onafterprint = () => {
+  opened.forEach(detail => { detail.open = false; });
+  opened = [];
+};
+el('print').onclick = () => window.print();
+window.onhashchange = () => {
+  const displayed = current ? '#' + current.id : '';
+  if (location.hash !== displayed) navigate();
+};
+navigate();
+</script>
+</body>
+</html>

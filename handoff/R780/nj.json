@@ -1,0 +1,182 @@
+{
+  "id": "V056",
+  "title": "站名、站号与观测日期对得上吗？",
+  "tip": "先对照站号和链接，再查观测年份。浓度用毫克每升，饱和度用百分数。白天巡测能排除夜间低值吗？",
+  "primary": "https://web.archive.org/web/20260207191210id_/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+  "reference": "https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+  "scope": "新泽西水科学中心 2022 年 6 月 29 日专题页。核对 Overview 的调查说明和站表。2005 水年报告仅用于对读。",
+  "reason": "网页概述写 94 站，存档表可核到 90 个不同站号，其中两站列出概述年段之外的 2012 年日期。01405003 的链接误指 01400500。原页未见固定分页，分水年报告的图号和页码只用于各自年报。",
+  "locator": "Diurnal variations in water quality at surface-water-quality stations · Overview · Station Number / Station Name / Start Dates of Records Collected",
+  "subject": "地理",
+  "edition": "美国地质调查局（选修配套原始资料）",
+  "volume": "新泽西水科学中心水质连续监测",
+  "kind": "web",
+  "status": "网页未见分页",
+  "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+  "grade": 12,
+  "questions": [
+    "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-basic",
+    "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-transfer"
+  ],
+  "standard": "moe-senior-geography-2025",
+  "section": "高中选修4 · 环境保护 · 4.1",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "sources": [
+    {
+      "file": "raw.html",
+      "url": "https://web.archive.org/web/20260207191210id_/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+      "sha256": "d879435936859552dd35784b4debcde0ab0321dad3725d37af22117235af6302",
+      "locator": "专题页原始 HTML，与 R769 核过的存档摘要一致。按表中站号、站名和起始日期核对，两个相同表格只计一次。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "station.json",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/monitoring-locations/items/USGS-01405003?f=json",
+      "sha256": "470208358b025263fa272ce9d73f3f3c303ea1a429aa52ca3e786a98597d7e4b",
+      "locator": "USGS 站点元数据。01405003 对应 Lawrence Brook at Riva Ave at Milltown NJ。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "station2.json",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/monitoring-locations/items/USGS-01400500?f=json",
+      "sha256": "fa0577ba78be2f03530a1fcb1e477558a3274f72a2358bfff1ef9b0dd80601f0",
+      "locator": "USGS 站点元数据。01400500 对应 Raritan River at Manville NJ。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "title.json",
+      "url": "https://pubs.usgs.gov/pubs-services/publication/?title=Diurnal+variations+in+water+quality+at+surface-water-quality+stations&format=json",
+      "sha256": "7db2353728acb146727a0226d3fd9024f68c9e89b4ddab1d1a73d1f528b2cb4b",
+      "locator": "USGS Publications Warehouse 以专题页标题查询，本次返回零条，不能据此认定没有其他题名的出版物。",
+      "printed": null,
+      "pdf": null
+    }
+  ],
+  "inventory": {
+    "reported": 94,
+    "years": [
+      [
+        2000,
+        2003
+      ],
+      [
+        2005,
+        2010
+      ]
+    ],
+    "distinct": 90,
+    "outside": [
+      {
+        "id": "01408950",
+        "dates": [
+          "7/19/2012",
+          "8/9/2012"
+        ]
+      },
+      {
+        "id": "01409281",
+        "dates": [
+          "7/19/2012",
+          "8/9/2012"
+        ]
+      }
+    ],
+    "note": "日期按原表月/日/年记录。网页正文的调查规模与此表可逐一核对的站号分列，不用差值推断具体漏列站点。"
+  },
+  "mismatch": {
+    "displayed": "01405003",
+    "linked": "01400500",
+    "date": "9/22/2009",
+    "href": "https://waterdata.usgs.gov/monitoring-location/USGS-01400500/#dataTypeId=continuous-00065-85281465&period=P7D&showFieldMeasurements=true",
+    "correct_station": "https://waterdata.usgs.gov/monitoring-location/USGS-01405003/",
+    "note": "查表时按显示站号和站名核对。站点页的默认时间窗不能代替历史观测日期。"
+  },
+  "comparison": {
+    "file": "intro.05.pdf",
+    "url": "https://pubs.usgs.gov/wdr/2005/wdr-nj-05-3/pdf/intro.05.pdf#page=5",
+    "sha256": "0b2f29132a89277ccf7e0ff57b330cc64da4df3ac3f1ceff0bd0cfaa80e273cc",
+    "locator": "右上印刷第 5 页，下部 Ambient Surface-Water-Quality Monitoring Network Reconnaissance Study 首段。逐项列出六站、巡访时段、部署期和逐小时监测图号。",
+    "printed": 5,
+    "pdf": 5,
+    "report": "Water Resources Data, New Jersey, Water Year 2005, Volume 3 · Water-Quality Data",
+    "doi": "10.3133/wdrNJ053",
+    "report_id": "NJ-05-3",
+    "index": "https://pubs.usgs.gov/wdr/2005/wdr-nj-05-3/",
+    "status": "另册对读",
+    "counts_as_original_page": false,
+    "note": "网页概述称每次 3 至 6 天。2005 水年报告第 5 页另述 9 月至 10 月初按 7 天部署，逐小时记录。下列日期只抄录网页起始日期栏。图中日期标记未必标出首个时刻，不能据曲线推定完整天数。图页按分站文件定位。",
+    "stations": [
+      {
+        "id": "01379580",
+        "date": "9/15/2005",
+        "figure": 28,
+        "file": "01379580.2005.wq.pdf",
+        "url": "https://pubs.usgs.gov/wdr/2005/wdr-nj-05-3/pdf/01379580.2005.wq.pdf#page=1",
+        "sha256": "f716bb8605be96d84cac67339dbfe5ac565b850c2b83031b2fbe3ebaf3677d56",
+        "locator": "图 28，站号 01379580，上两栏依次为溶解氧浓度和饱和度。",
+        "printed": 111,
+        "pdf": 1
+      },
+      {
+        "id": "01382000",
+        "date": "9/1/2005",
+        "figure": 29,
+        "file": "01382000.2005.wq.pdf",
+        "url": "https://pubs.usgs.gov/wdr/2005/wdr-nj-05-3/pdf/01382000.2005.wq.pdf#page=3",
+        "sha256": "6847c16ee0b9eb45d15d48fcbaba580ed3614435cfc0414ed8dce58dc8310aa1",
+        "locator": "图 29，站号 01382000，上两栏依次为溶解氧浓度和饱和度。",
+        "printed": 121,
+        "pdf": 3
+      },
+      {
+        "id": "01393960",
+        "date": "9/1/2005",
+        "figure": 34,
+        "file": "01393960.2005.wq.pdf",
+        "url": "https://pubs.usgs.gov/wdr/2005/wdr-nj-05-3/pdf/01393960.2005.wq.pdf#page=1",
+        "sha256": "5dc736ee8457b3dc105d76736056ba785336b9a1653583eca8fb8df75e267a8d",
+        "locator": "图 34，站号 01393960，上两栏依次为溶解氧浓度和饱和度。",
+        "printed": 185,
+        "pdf": 1
+      },
+      {
+        "id": "01396800",
+        "date": "9/8/2005",
+        "figure": 35,
+        "file": "01396800.2005.wq.pdf",
+        "url": "https://pubs.usgs.gov/wdr/2005/wdr-nj-05-3/pdf/01396800.2005.wq.pdf#page=1",
+        "sha256": "06b8d889f86cab7c47ed162c0ebbd6e6d4cc0c476bbf9c880d86655a96cb8f0e",
+        "locator": "图 35，站号 01396800，上两栏依次为溶解氧浓度和饱和度。",
+        "printed": 204,
+        "pdf": 1
+      },
+      {
+        "id": "01408710",
+        "date": "9/30/2005",
+        "figure": 36,
+        "file": "01408710.2005.wq.pdf",
+        "url": "https://pubs.usgs.gov/wdr/2005/wdr-nj-05-3/pdf/01408710.2005.wq.pdf#page=1",
+        "sha256": "d9efac20bac126185ff6787bbead8a56d2422f1435c703cf69cc6f93af5f8d69",
+        "locator": "图 36，站号 01408710，上两栏依次为溶解氧浓度和饱和度。",
+        "printed": 283,
+        "pdf": 1
+      },
+      {
+        "id": "01464020",
+        "date": "9/8/2005",
+        "figure": 39,
+        "file": "01464020.2005.wq.pdf",
+        "url": "https://pubs.usgs.gov/wdr/2005/wdr-nj-05-3/pdf/01464020.2005.wq.pdf#page=3",
+        "sha256": "71ca1f184df73d1c31bff0c834bb4ebc54169b3d75498f9d3d1d343ac30d010f",
+        "locator": "图 39，站号 01464020，上两栏依次为溶解氧浓度和饱和度。",
+        "printed": 406,
+        "pdf": 3
+      }
+    ]
+  }
+}

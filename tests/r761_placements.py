@@ -33,6 +33,9 @@ PLACEMENTS = {
              'V061': (7, None), 'V142': (6, None)},
     'R779': {'V079': (6, 39)},
     'R778': {'V078': (6, 'A1042'), 'V048': (6, None)},
+    'R780': {'G4-55-1': (2, 55), 'G4-57-1': (3, 57), 'G4-61-1': (2, 61),
+             'G5-19-1': (5, 19), 'G5-35-1': (5, 35), 'G6-20-1': (5, 20),
+             'G6-56-1': (3, 56), 'G7-31-1': (5, 31), 'V056': (8, 5)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -102,6 +105,19 @@ SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
 
 @cache
 def additions(release='R761'):
+    if release == 'R780':
+        # New readings, not resolutions of the remaining original-source gaps.
+        pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
+        if [row['id'] for row in pages] != list(PLACEMENTS[release]):
+            raise ValueError('Expected eight R780 scans and the V056 water report')
+        for row in pages:
+            code = row['id']
+            pair = [f"{row['topic']}.r780-{code.lower()}-{mode}" for mode in ('basic', 'transfer')]
+            if ((row['index'], row['printed']) != PLACEMENTS[release][code]
+                    or (row['subject'], row['grade'], row['topic_grade'], row['end_grade']) != ('地理', 12, 12, 12)
+                    or row['questions'] != pair):
+                raise ValueError(f'{code}: unexpected R780 placement or question pair')
+        return {row['id']: row for row in pages}
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
              'R766': 'R764', 'R767': 'R766', 'R768': 'R767', 'R769': 'R768',
              'R771': 'R769', 'R773': 'R771', 'R774': 'R773', 'R775': 'R774',
@@ -218,9 +234,19 @@ def _restore_scans():
     return run_path(str(HANDOFF / 'R777/build.py'))['archived_entry']
 
 
+def before_r780(topic):
+    books = topic['editions'].copy()
+    # G4-55-1 and G4-57-1 occupy consecutive slots of the same topic.
+    for code, row in reversed(additions('R780').items()):
+        if topic['id'] == row['topic']:
+            books = _without('R780', code, topic, books)
+    return books
+
+
 def before_r779(topic):
-    books = _without('R779', 'V079', topic, topic['editions']) if (
-        topic['id'] == additions('R779')['V079']['topic']) else topic['editions'].copy()
+    books = before_r780(topic)
+    if topic['id'] == additions('R779')['V079']['topic']:
+        books = _without('R779', 'V079', topic, books)
     for index, (row, _) in _scans().get(topic['id'], {}).items():
         books[index] = _restore_scans()(books[index], row)
     return books

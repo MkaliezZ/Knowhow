@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R779（开发版）
+## 当前进度 · R780（开发版）
 
-九科图谱收录 **27,434 个知识点**、**157,006 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、552 道诊断题。
+九科图谱收录 **27,434 个知识点**、**157,024 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、552 道诊断题。
+
+**R780 森林光谱与河流水质**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip) · [使用说明](handoff/R780/README.md) · [书影与页码](handoff/R780/images.csv) · [配套题组](handoff/R780/review.csv) · [待核清单](handoff/R780/remaining.csv)
+
+**高三地理新增 18 题。** 七册选修教材中，62 张能辨认印刷页码的书影现在都有配套练习，共 64 组。本次为其中 8 张补了 16 题。另有 2 题取材于美国地质调查局新泽西州 2005 水年报告。整份练习包共 **205 组，去重后 407 题**。
+
+在 `spectrum.html` 切换绿光、红光和近红外，比较针叶林与阔叶林的模拟反射率。在 `river.html` 按站号核对网页所列的六站观测起始日期和年报图号。教师可在 `evidence.html` 复核 6 项资料，包括鲗鱼涌的逐小时水位与香港天文台记录的高潮时刻。年报页码只用于年报。全科仍有 **144 处**待核，其中理科 **88 处**。英语和数学未改动。
 
 **R779 地理原页与风向判读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip) · [使用说明](handoff/R779/README.md) · [书影与页码](handoff/R779/images.csv) · [配套题组](handoff/R779/review.csv) · [待核清单](handoff/R779/remaining.csv)
 
@@ -481,6 +487,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R780 交接说明](handoff/R780/README.md) · [森林光谱与河流水质](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip)
 - [R779 交接说明](handoff/R779/README.md) · [地理原页与风向判读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip)
 - [R778 交接说明](handoff/R778/README.md) · [水质图表与财经阅读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R778/Knowhow-R778-handoff.zip)
 - [R777 交接说明](handoff/R777/README.md) · [按书影选练高中地理](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R777/Knowhow-R777-handoff.zip)

@@ -1,0 +1,56 @@
+{
+  "id": "V075",
+  "topic": "politics.inflation-price-basket",
+  "title": "居民消费价格指数（CPI）是如何编制的",
+  "primary": "https://www.zgtjcbs.com/tongjipujiduwu/5693",
+  "reference": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903757.html",
+  "tip": "查出版社目录第36问，再读国家统计局网页第三节。代表规格品决定调查哪些商品和服务，权数反映各类消费支出所占的比重。",
+  "reason": "国家统计局注明来源为《领导干部基本统计知识问答》。出版社目录第36问与网页同题，列起页115。未核到该问正文页图，不能将目录起页当作代表规格品或权数所在页。",
+  "locator": "国家统计局网页第三节“CPI的编制方法”中的（三）代表规格品、（六）权数设置",
+  "web_published": "2025/02/28 10:00",
+  "book": {
+    "name": "领导干部基本统计知识问答",
+    "author": "本书编写组 编",
+    "publisher": "中国统计出版社",
+    "published": "2024-06-19",
+    "isbn": "978-7-5035-7410-8",
+    "catalog": [
+      {"number": 35, "heading": "什么是调查失业率?", "start": 111},
+      {"number": 36, "heading": "居民消费价格指数（CPI）是如何编制的?", "start": 115},
+      {"number": 37, "heading": "工业生产者出厂价格指数（PPI）是如何编制的?", "start": 122}
+    ],
+    "library": {
+      "ncid": "BD1980479X",
+      "isbn": "9787503574108",
+      "publishers": ["中共中央党校出版社", "中国统计出版社"],
+      "published_month": "2024-06",
+      "printing": 4,
+      "printing_month": "2025-04",
+      "extent": "2, 7, 477p"
+    }
+  },
+  "scope": "出版社书目列出版日期，CiNii 书目依据2025年4月第4次印刷本著录。国家统计局网页发布于2025年2月，未标明所据印次。三条目录只供找书，不据相邻起页推定第36问的末页。",
+  "sources": [
+    {
+      "url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903757.html",
+      "sha256": "b0b3f7e145c8404d9a06ec4e9ab2cd6a0f3522283cccdad523d1e7144af4d1af",
+      "printed": null,
+      "pdf": null,
+      "locator": "国家统计局问答标题下的日期及来源，第三节第（三）、（六）项分别解释代表规格品与权数。"
+    },
+    {
+      "url": "https://www.zgtjcbs.com/tongjipujiduwu/5693",
+      "sha256": "71c59cbcea5582cdfb18025462255fc04236f7cfa87ebe5a6a253cf77d0db4b6",
+      "printed": null,
+      "pdf": null,
+      "locator": "中国统计出版社书目及目录，第35、36、37问起页依次为111、115、122。"
+    },
+    {
+      "url": "https://ci.nii.ac.jp/ncid/BD1980479X",
+      "sha256": "766ca63255d4207358de96dd614a6250b273a843554f5c70029b77184fc53799",
+      "printed": null,
+      "pdf": null,
+      "locator": "CiNii Books 书目 BD1980479X 的出版项、印次附注、ISBN 和页数。"
+    }
+  ]
+}

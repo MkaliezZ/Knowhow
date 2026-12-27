@@ -60,7 +60,7 @@ def archived_entry(entry, scan):
     return old
 
 
-def records(scans=None):
+def records(scans=None, *, expected=(202, 328, 196, 389)):
     archived = scans is None
     if archived:
         scans = read(HERE / 'scans.json')
@@ -96,7 +96,7 @@ def records(scans=None):
             rows.append([scan['book'], scan['image'], t['subject'], t['title'], e['volume'], e['unit'],
                          e['location'], code, scan['reference'], scan['reader'], scan['verified_in'],
                          scan['printed'] or '纸本页另核', t['id']])
-    if (len(scans), len(rows), len(groups), len({q['id'] for g in groups for q in g['qs']})) != (202, 328, 196, 389):
+    if (len(scans), len(rows), len(groups), len({q['id'] for g in groups for q in g['qs']})) != expected:
         raise ValueError('The seven-volume index changed')
     return rows, groups, clauses
 
@@ -141,7 +141,8 @@ def exercise(code, q, teacher, clauses):
             + figure(q.get('figure')) + choices + solution + '</fieldset>')
 
 
-def workbook(groups, clauses, teacher, *, release='R777', air=False):
+def workbook(groups, clauses, teacher, *, release='R777', air=False,
+             template=HERE / 'workbook.html.in', new_codes=None):
     cards = []
     options = {}
     for g in groups:
@@ -155,18 +156,23 @@ def workbook(groups, clauses, teacher, *, release='R777', air=False):
             if s['reader']:
                 source += '　' + link(s['reader'], '本图阅读页')
         folio = f"　印刷第{s['printed']}页" if s['printed'] else ''
-        cards.append(f'<article id="{code}" data-book="{n}" data-image="{number}" hidden>'
+        flags = ''
+        if new_codes is not None:
+            flags = f' data-printed="{s["printed"] or ""}" data-new="{int(code in new_codes)}"'
+        cards.append(f'<article id="{code}" data-book="{n}" data-image="{number}"{flags} hidden>'
                      f'<div class="meta">{code}　{escape(volume)}　书影 {number}{folio}　{source}</div>'
                      f'<h2>{escape(t["title"])}</h2><p class="unit">{escape(e["unit"])}</p>'
                      + ''.join(exercise(code, q, teacher, clauses) for q in g['qs']) + '</article>')
     extra = '<a href="sources.html">查原件</a>' if teacher else ''
+    if teacher and new_codes is not None:
+        extra += '<a href="evidence.html">核对版本</a>'
     if air:
         extra = '<div><a href="air.html">风向与受益范围</a>　' + extra + '</div>'
     fields = dict(release=release, cards='\n'.join(cards), role='教师' if teacher else '学生',
                   books=''.join(f'<option value="{n}">{name}</option>' for n, name in options.items()),
                   check='<button id="check">核对本组</button>' if teacher else '',
                   extras=extra)
-    return Template((HERE / 'workbook.html.in').read_text(encoding='utf-8')).substitute(fields).encode()
+    return Template(template.read_text(encoding='utf-8')).substitute(fields).encode()
 
 
 def tables(rows, groups, clauses):

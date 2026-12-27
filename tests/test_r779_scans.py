@@ -9,6 +9,7 @@ import unittest
 from urllib.parse import urljoin, urlsplit
 
 from page_reference import page_numbers
+from r761_placements import before_r780
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -84,7 +85,7 @@ class Scans(unittest.TestCase):
         books = {}
         for stem in ('geography', 'science'):
             for topic in read(f'content/subjects/{stem}.json')['topics']:
-                for i, entry in enumerate(topic['editions']):
+                for i, entry in enumerate(before_r780(topic)):
                     if 'dljs.net' in (entry.get('reference') or ''):
                         books[topic['id'], i] = entry
         self.assertEqual(len(books), 328)

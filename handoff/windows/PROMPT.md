@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R779 交接说明](../R779/README.md)。执行 `python -B handoff/R779/build.py` 和 `python -B tests/check_r779_sessions.py target/release/jenny-knowledge.exe`。全科待核 144 处，理科 88 处，英语和数学保持原样。书影号与印刷页码请分别核对。
+> 主分支先读 [R780 交接说明](../R780/README.md)。执行 `python -B handoff/R780/build.py` 和 `python -B tests/check_r780_sessions.py target/release/jenny-knowledge.exe`。核对七册地理 204 组与 V056 另册 1 组，合计 407 道去重题。师生卷均测光谱切换和六站对读，注意区分网页日期、年报印刷页和分站 PDF 页。全科仍有 144 处待核，其中理科 88 处。英语和数学保持原样。
+
+> R779 复核可读 [R779 交接说明](../R779/README.md)。执行 `python -B handoff/R779/build.py` 和 `python -B tests/check_r779_sessions.py target/release/jenny-knowledge.exe`。全科待核 144 处，理科 88 处，英语和数学保持原样。书影号与印刷页码请分别核对。
 
 > R778 复核可读 [R778 交接说明](../R778/README.md)。执行 `python -B handoff/R778/build.py` 和 `python -B tests/check_r778_sessions.py target/release/jenny-knowledge.exe`。核对 V048 的图 2、表 1 和 V078 的 A1042 页。地理图表仍按网页选题。
 
