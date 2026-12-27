@@ -1,6 +1,6 @@
 # 复制给 Windows Codex
 
-> 主分支先读 [R767 交接说明](../R767/README.md)。运行 `python -B handoff/R767/build.py` 和 `python -B tests/check_r767_sessions.py target/release/jenny-knowledge.exe`。在[原文对照表](../R767/originals.csv)查 6 组非分页材料，在[教材对照表](../R767/review.csv)查 4 组印刷页题。保留[164 处待核记录](../R767/remaining.csv)。英语和数学保持不变。
+> 主分支先读 [R768 交接说明](../R768/README.md)。运行 `python -B handoff/R768/build.py` 和 `python -B tests/check_r768_sessions.py target/release/jenny-knowledge.exe`。在[科学年级索引](../R768/grades.csv)查 31 组同年级练习，在[教材对照表](../R768/review.csv)查 4 组新题。保留[163 处待核记录](../R768/remaining.csv)，跨科对读不替代原册。英语和数学保持不变。
 
 > [R766 交接说明](../R766/README.md)。运行 `python -B handoff/R766/build.py` 和 `python -B tests/check_r766_sessions.py target/release/jenny-knowledge.exe`。对照[理科索引](../R766/sources.csv)和[原册待核清单](../R766/remaining.csv)，保留 167 处原登记。V134 和 V143 共用一组期刊阅读题。英语和数学保持不变。
 

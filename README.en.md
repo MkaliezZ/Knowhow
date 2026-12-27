@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R767 (development)
+## Current status · R768 (development)
 
 The core graph contains **27,434 topics**, **156,964 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 530 diagnostic questions.
+
+**R768 Science readings by grade and a PE lesson on reactions** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip) · [Guide](handoff/R768/README.md) · [Science grade index](handoff/R768/grades.csv) · [Page references](handoff/R768/review.csv) · [Open records](handoff/R768/remaining.csv)
+
+**Eight new questions. All 31 science curriculum entries now have a reading at the registered grade.** Open `grades.html` to search 35 printed pages and 62 questions. The index retains 28 pairs from science textbooks. Three new pairs use Grade 8 physics for wheels and axles and pinhole images, and Grade 4 civics for recycling. Those six questions also appear in the main workbook.
+
+The other two questions use page 34 of the Shanghai Grade 2 PE textbook to distinguish seeing a ball from directing the body to catch it. Open records fell from 164 to **163**, including [92 in science subjects](handoff/R768/sources.csv). Cross-subject readings leave the original curriculum entries open. We still need the text of [two computing electives](handoff/R768/exclusions.json) and a copy of [tidal diagram 2.28](handoff/R768/tide.json) with the printed page number visible. English and mathematics are unchanged.
 
 **R767 Reading source records in class** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip) · [Guide](handoff/R767/README.md) · [Original sources](handoff/R767/originals.csv) · [Page references](handoff/R767/review.csv) · [Open records](handoff/R767/remaining.csv)
 
@@ -409,6 +415,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R768 handoff](handoff/R768/README.md) · [Science readings by grade and a PE lesson on reactions](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip)
 - [R767 handoff](handoff/R767/README.md) · [Reading source records in class](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip)
 - [R766 handoff](handoff/R766/README.md) · [What does the evidence show?](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip)
 - [R765 handoff](handoff/R765/README.md) · [Science source index and binary trees](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip)

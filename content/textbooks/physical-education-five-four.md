@@ -19,6 +19,12 @@
 
 课标第 127–129 页说明健康教育、体育文化和体育精神的学习内容。运动安全与心理健康任务可用虚构情境或经同意的学习记录。中外赛事时间、奥运标志和体育交往资料可用正式记录复核。[课标原页](https://qn1-next.xuetangonline.com/17882549454821.pdf#page=130) · [课标与课堂取证](../practice/physical-education.md#五四学制学生用书的课堂取证) · [奥林匹克博物馆古代奥运资料](https://stillmed.olympics.com/media/Document%20Library/Museum/Visit/TOM-Schools/Teaching-Resources/Destination-Olympia/Destination-Olympia-EN.pdf) · [国际奥委会档案](https://library.olympics.com/Default/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=210691&parentDocumentId=208117&skipCopyright=true&skipWatermark=true#page=11) · [外交部乒乓球交流记录](https://www.mfa.gov.cn/web/ziliao_674904/historytoday_674971/200304/t20030410_7949028.shtml) · [中国公民健康素养释义](https://www.gov.cn/lianbo/bumen/202405/P020240530783730074981.pdf#page=32)
 
+## R768 · 二年级第五课《打好运动基础》
+
+[封面](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/1.jpg)和[版权页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/3.jpg)对应上海教育出版社二年级全一册，2025 年 6 月第 1 版、第 1 次印刷。V007 从第五课[印刷第 34 页下方“如何快速做出反应”](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/39.jpg)进入，国家平台第 39 图。教材说明大脑怎样指挥身体接球或回击。看牌游戏和换规则由题目另设。两题只练器官名称和功能，不涉及生命孕育。原第二课第 10 页的入口保留。
+
+[本册题号与课标](../../handoff/R768/pages.json)分别标出教材页和课标页。截至 R768，八册合计 104 个不同知识点、291 条教材定位。按册次和知识点去重，140 处已全部配齐同册题组。其中二年级全一册有 31 个知识点，53 组共 106 道不同的题。
+
 ## R766 · 六年级第四课《武术与传统文化》
 
 上海教育出版社五四学制[六年级全一册](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f862b68f-fbfc-90d1-e6f7-ab93f48513b0.t/zh-CN/1754905628320/transcode/image/1.jpg)，[2024 年 8 月第 1 版，2025 年 6 月第 2 次印刷](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f862b68f-fbfc-90d1-e6f7-ab93f48513b0.t/zh-CN/1754905628320/transcode/image/3.jpg)。选择“初中”“六年级”，在第四课下打开[第 30 页“分开记录服饰、姿态和节奏”](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f862b68f-fbfc-90d1-e6f7-ab93f48513b0.t/zh-CN/1754905628320/transcode/image/35.jpg)。原课入口保留[第 23 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/f862b68f-fbfc-90d1-e6f7-ab93f48513b0.t/zh-CN/1754905628320/transcode/image/28.jpg)。本册 12 个登记点均有同页题组，共 24 道题。
@@ -83,7 +89,7 @@
 
 上海教育出版社《体育与健康》二年级全一册（五四学制），第四课《运动场上我最棒》为印刷第 24–32 页，第五课《打好运动基础》为第 33–40 页。国家平台图号比印刷页码大 5。 [教材阅读器](https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=b5a8e8f4-30e8-f2b1-fac5-8578755886c1&catalogType=tchMaterial&subCatalog=tchMaterial) · [目录原图](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/5.jpg)
 
-这两课共 18 项选练，直接活动分布在 14 个印刷页。每项各含一道基础题、一道迁移题。先选择体育与健康、小学、二年级、沪教版五四学制，再选对应课次下的具体目标。
+这两课共 23 组选练，分布在 14 个印刷页，每组各含一道基础题、一道迁移题。下表列出原有 18 组和 R768 的器官功能题，另有 [R694 三组](../../handoff/R694/pe.md)和 [R704 第 34 页的接球与回击](../../handoff/R704/others.json)。先选择体育与健康、小学、二年级、沪教版五四学制，再选对应课次下的具体目标。
 
 在线作答可判断学生是否读懂规则、区分动作或会比较记录。实际能否稳住、随信号起停、自然慢跑及与同伴合作，需要教师在课堂观察。第 37 页的器械图仅用于辨认何时应由教师安排；第 38 页可在划分好的地面区域做不接触的模仿。
 
@@ -104,6 +110,7 @@
 | 目标与印刷页 | 课内依据 | 课堂观察 |
 | --- | --- | --- |
 | [第 34 页 · 看慢跑图只给一条可观察的建议](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/39.jpg) | 跑步示意图标注头部、躯干、自然摆臂及落脚位置。 | 在老师给出的平坦区域慢跑，由同伴观察头部方向或摆臂中的一项并复核。 |
+| [第 34 页 · 看到来球后谁指挥身体做动作](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/39.jpg) | 看见来球后，大脑指挥身体完成相应动作。 | 教师举起同一张圆牌，将约定动作从拍手改为举手。请学生说出谁帮助看见，谁指挥改变动作。 |
 | [第 34 页 · 区分看到提示后启动与之后跑得快](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/39.jpg) | 跑步图下以球赛情境引出收到提示后及时作出相应动作。 | 教师用一种清楚信号，观察孩子是否在信号之后启动；另记启动后的移动。 |
 | [第 35 页 · 用同一起点读抓尺反应](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/40.jpg) | 游戏按同一零刻线对齐，记录尺子落下的距离，并用表比较不同距离对应的时间。 | 由教师组织交换角色并重复观察，记录起始刻度及接住位置。一次读数只说明当次。 |
 | [第 36 页 · 分开观察站稳与移动中保持平衡](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/41.jpg) | 平放地面的平衡游戏既有从一端走到另一端，也有站在中间保持姿势。 | 在老师认可的地面线或低平路线，分别记录走的过程中和停住时能否保持稳定。 |

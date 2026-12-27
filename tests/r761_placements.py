@@ -19,12 +19,14 @@ PLACEMENTS = {
              'V167': (4, 48)},
     'R766': {'V008': (3, 30), 'V093': (3, 46), 'V096': (4, 8), 'V134': (5, 4)},
     'R767': {'V098': (5, 11), 'V206': (5, 16), 'V217': (4, 93), 'V220': (5, 62)},
+    'R768': {'V007': (3, 34), 'V157': (4, 115), 'V158': (6, 90), 'V167': (5, 105)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
     'R764': {'V180': 1, 'V204': 4, 'V157': 9, 'V158': 7, 'V167': 4},
     'R766': {'V008': 6, 'V093': 10, 'V096': 10, 'V134': 11},
     'R767': {'V098': 11, 'V206': 6, 'V217': 10, 'V220': 11},
+    'R768': {'V007': 2, 'V157': 8, 'V158': 8, 'V167': 4},
 }
 R764_BOOKS = {
     'V157': ('华东师范大学出版社《科学》（2022年版课程标准修订教材）', '科学九年级上册'),
@@ -37,13 +39,19 @@ R766_BOOKS = {
 R767_BOOKS = {
     'V206': ('香港天文台（小学科学拓展阅读）', '《香港氣象及潮水觀測摘要》2023'),
 }
-SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'), 'R767': (R767_BOOKS, 'data')}
+R768_BOOKS = {
+    'V157': ('人教版物理（2022课标）', '八年级下册'),
+    'V158': ('人教版物理（2022课标）', '八年级上册'),
+    'V167': ('统编版道德与法治（五四学制）', '四年级下册'),
+}
+SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
+               'R767': (R767_BOOKS, 'data'), 'R768': (R768_BOOKS, 'standard')}
 
 
 @cache
 def additions(release='R761'):
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
-             'R766': 'R764', 'R767': 'R766'}[release]
+             'R766': 'R764', 'R767': 'R766', 'R768': 'R767'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
     books, kind = SUPPLEMENTS.get(release, ({}, None))
@@ -107,9 +115,13 @@ def _without(release, code, topic, books):
     return books[:index] + books[index + 1:]
 
 
+def before_r768(code, topic):
+    return _without('R768', code, topic, topic['editions'])
+
+
 def before_r767(code, topic):
     primary = {'V205': 'V206', 'V029': 'V015'}.get(code, code)
-    books = _without('R767', primary, topic, topic['editions'])
+    books = _without('R767', primary, topic, before_r768(code, topic))
     if primary not in ('V014', 'V015', 'V206'):
         return books
     # These three unpaginated registrations already existed at index 2.

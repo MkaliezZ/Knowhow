@@ -6894,6 +6894,21 @@
             "science.pinhole-inverted-light-path.r764-p158-basic",
             "science.pinhole-inverted-light-path.r764-p158-transfer"
           ]
+        },
+        {
+          "name": "人教版物理（2022课标）",
+          "volume": "八年级上册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第四章 光现象",
+          "chapter": "第四章 第1节 光的直线传播 · 印刷第90页 · 用两条光路比较屏上亮点",
+          "location": "学生用书印刷第90页（国家平台第97图）。图4.1-6、4.1-7展示小孔成像，要求画出物体不同位置发出的光穿孔后的路线。纸面模型用两点代替原图中的物体。颜色、屏的位置和遮挡条件由题目给出，假定光在均匀空气中传播、屏足够大。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e5618f17-c06e-4c4c-944e-0ee8ced25391.t/zh-CN/1787023118010/transcode/image/97.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e5618f17-c06e-4c4c-944e-0ee8ced25391&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "science.pinhole-inverted-light-path.r768-p90-basic",
+            "science.pinhole-inverted-light-path.r768-p90-transfer"
+          ]
         }
       ]
     },
@@ -7439,6 +7454,21 @@
           "diagnostic_questions": [
             "science.axle-radius-effort-application.r764-p13-basic",
             "science.axle-radius-effort-application.r764-p13-transfer"
+          ]
+        },
+        {
+          "name": "人教版物理（2022课标）",
+          "volume": "八年级下册",
+          "grade": 8,
+          "band": "初中",
+          "unit": "第十二章 简单机械",
+          "chapter": "第十二章 第3节 科学世界 · 印刷第115页 · 用门把手判断施力位置",
+          "location": "学生用书印刷第115页（国家平台第120图）。图12.3-6列出门把手等实例，要求找出同轴转动的轮和轴。正文用方向盘说明轮上较小的力可以在轴上产生较大的力。门锁模型的刻度、转动阻力和两次测试均为课堂设例。教材未给出这些测量结果。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aec6de38-33d2-417a-bbdb-e39154a046a9.t/zh-CN/1772437563306/transcode/image/120.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aec6de38-33d2-417a-bbdb-e39154a046a9&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "science.axle-radius-effort-application.r768-p115-basic",
+            "science.axle-radius-effort-application.r768-p115-transfer"
           ]
         }
       ]
@@ -21696,6 +21726,21 @@
           "diagnostic_questions": [
             "science.recoverable-material-sort-by-rule.r764-p48-basic",
             "science.recoverable-material-sort-by-rule.r764-p48-transfer"
+          ]
+        },
+        {
+          "name": "统编版道德与法治（五四学制）",
+          "volume": "四年级下册",
+          "grade": 4,
+          "band": "小学",
+          "unit": "第五单元 让生活多一些绿色",
+          "chapter": "第14课 变废为宝有妙招 · 印刷第105页 · 材料图标和接收条件",
+          "location": "学生用书印刷第105页（国家平台第110图）。相关链接用图标说明可回收物的类别。活动园列出玻璃瓶、废报纸、塑料气泡膜、食物残余、铁罐和牛奶盒。练习使用纸面物品卡。回收点告示是课堂设例，不能把图标当作各地统一的接收清单。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7c3e82d7-8c90-48ac-b0c0-17386be87d43.t/zh-CN/1772437098294/transcode/image/110.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7c3e82d7-8c90-48ac-b0c0-17386be87d43&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "science.recoverable-material-sort-by-rule.r768-p105-basic",
+            "science.recoverable-material-sort-by-rule.r768-p105-transfer"
           ]
         }
       ]
@@ -116604,6 +116649,99 @@
       "correct": 2,
       "hint": "要复核整个月最高的一次读数，记录要覆盖多长时间、细到哪一级？",
       "feedback": "小时值只概括一小段时间。要核对月内最高水位和对应分钟，需要比较同站全月的分钟记录，并用表中相同的时间标准。",
+      "transfer": true
+    },
+    {
+      "id": "science.axle-radius-effort-application.r768-p115-basic",
+      "topic": "science.axle-radius-effort-application",
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "圆门把手和细轴固定在一起。小敏沿圆周方向推把手外沿，就能让细轴转动开锁。把手外沿和细轴各对应轮轴中的哪一部分？",
+      "options": [
+        "外沿对应轮，细轴对应轴，两者一起转动。",
+        "外沿对应轴，细轴对应轮，两者一起转动。",
+        "外沿对应轮，细轴对应轴，只有外沿转动。"
+      ],
+      "correct": 0,
+      "hint": "先比较大小，再检查把手转动时谁会跟着转。",
+      "feedback": "手推的是离中心较远的轮，细轴随轮一起转动，把转动传给门锁。"
+    },
+    {
+      "id": "science.axle-radius-effort-application.r768-p115-transfer",
+      "topic": "science.axle-radius-effort-application",
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "同一个门锁模型上，甲在离轴心6厘米处沿圆周方向推，乙在3厘米处同样推。两次开锁都用了4牛的力。小敏发现第二次把锁调松了。怎样检验施力位置本身的影响？",
+      "options": [
+        "保留两次不同的松紧，各再试五次，只比较平均值。",
+        "把远处的推力改成朝向轴心，近处仍沿圆周推。",
+        "固定锁的松紧，从同一位置起转，分别沿圆周推这两处，比较刚能转动时的力。"
+      ],
+      "correct": 2,
+      "hint": "想把差别归给距离，哪些条件应当相同？",
+      "feedback": "把负载、起始位置和用力方向的条件统一，才能单独比较距离。原记录中锁变松也会改变开锁所需的力。",
+      "transfer": true
+    },
+    {
+      "id": "science.pinhole-inverted-light-path.r768-p90-basic",
+      "topic": "science.pinhole-inverted-light-path",
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "纸面光路图中，红点在小孔左上方，蓝点在小孔左下方。光穿过同一小孔照到右边的屏上。屏的上半部挡住后，哪一点的像还能落在没有被挡住的下半部？",
+      "options": [
+        "蓝点，因为蓝点本来就在下方。",
+        "红点，因为从上方穿过小孔的光继续向下传播。",
+        "两个点都能，因为小孔没有被挡住。"
+      ],
+      "correct": 1,
+      "hint": "从每个点各画一条穿过小孔的直线，延长到屏上。",
+      "feedback": "红点到小孔的连线向右下方延伸，蓝点的连线向右上方延伸。挡住屏的上半部后，红点的像仍落在下半部。"
+    },
+    {
+      "id": "science.pinhole-inverted-light-path.r768-p90-transfer",
+      "topic": "science.pinhole-inverted-light-path",
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "纸面光路图中，红点在小孔左上方，蓝点在小孔左下方。两条光线穿过小孔，照到右侧足够大的屏上。保持两点和小孔不动，把屏沿水平方向向右移远，屏面方向不变。有人说屏上两点会靠得更近。怎样用原图检验？",
+      "options": [
+        "沿小孔右侧的两条原光路继续画到新屏，交点上下分得更开。",
+        "把两个旧像点水平平移到新屏，两点间距不变。",
+        "从旧像点向新屏中心画线，两个点在中心相遇。"
+      ],
+      "correct": 0,
+      "hint": "移动的是接收屏，哪两条线的方向应当保持不变？",
+      "feedback": "从红、蓝两点分别穿过小孔的两条直线在孔后逐渐分开。新屏截到的位置更远，两个像点也离得更远。",
+      "transfer": true
+    },
+    {
+      "id": "science.recoverable-material-sort-by-rule.r768-p105-basic",
+      "topic": "science.recoverable-material-sort-by-rule",
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "班级办废纸回收日，告示写着“只收干燥的废报纸，其他材料另收”。三张物品卡分别画着干燥的废报纸、空铁罐和塑料气泡膜。今天这个点能收哪一张卡上的物品？",
+      "options": [
+        "三张都能收，因为都是用过的东西。",
+        "废报纸和铁罐，因为它们都可以回收。",
+        "只有干燥的废报纸。"
+      ],
+      "correct": 2,
+      "hint": "先找出今天收什么，再看物品是否符合条件。",
+      "feedback": "本次只收符合条件的废报纸。其他材料即使可以回收，也要另外找接收点。"
+    },
+    {
+      "id": "science.recoverable-material-sort-by-rule.r768-p105-transfer",
+      "topic": "science.recoverable-material-sort-by-rule",
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "学校公告说“搬家用的塑料气泡膜交给专门回收点”。新来的同学只看见一个写着“仅收空塑料瓶”的箱子，认为气泡膜和瓶子都是塑料，可以放进去。怎样帮助他改正？",
+      "options": [
+        "把气泡膜折成瓶子的形状，就符合箱上的说明了。",
+        "比较公告和箱上的具体要求，找到说明接收气泡膜的专门回收点。",
+        "学校有专门的回收点，说明所有标有塑料的箱子都能收。"
+      ],
+      "correct": 1,
+      "hint": "同一种材料做成的不同物品，接收地点一定相同吗？",
+      "feedback": "气泡膜与空瓶都可由塑料制成，但这个箱子只收空瓶。应按学校公告找明确接收气泡膜的地点。",
       "transfer": true
     }
   ]

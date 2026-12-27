@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R767（开发版）
+## 当前进度 · R768（开发版）
 
 九科图谱收录 **27,434 个知识点**、**156,964 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、530 道诊断题。
+
+**R768 科学同年级对读与运动反应**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip) · [使用说明](handoff/R768/README.md) · [科学年级索引](handoff/R768/grades.csv) · [教材对照表](handoff/R768/review.csv) · [待核清单](handoff/R768/remaining.csv)
+
+**新增 8 道题，科学 31 条课标补充均可按登记年级选练**。打开 `grades.html` 可查 35 个印刷页和 62 道题。28 组沿用科学教材，新增 3 组用八年级物理讲轮轴和小孔成像，用四年级道德与法治辨别可回收物。索引中的 6 道新题也收在主练中。
+
+另 2 题取自沪教版二年级体育与健康第 34 页，练习区分看见来球和指挥身体接球。全科原册待核从 164 处降至 **163 处**，其中[理科 92 处](handoff/R768/sources.csv)。跨科对读保留原课标登记。[两册信息技术选修](handoff/R768/exclusions.json)仍缺正文，[潮汐图 2.28](handoff/R768/tide.json)仍缺带页脚的书影。英语和数学未改动。
 
 **R767 原始记录与课堂判断**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip) · [使用说明](handoff/R767/README.md) · [原文对照表](handoff/R767/originals.csv) · [教材对照表](handoff/R767/review.csv) · [待核清单](handoff/R767/remaining.csv)
 
@@ -409,6 +415,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R768 交接说明](handoff/R768/README.md) · [科学同年级对读与运动反应](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R768/Knowhow-R768-handoff.zip)
 - [R767 交接说明](handoff/R767/README.md) · [原始记录与课堂判断](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R767/Knowhow-R767-handoff.zip)
 - [R766 交接说明](handoff/R766/README.md) · [材料能证明什么](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R766/Knowhow-R766-handoff.zip)
 - [R765 交接说明](handoff/R765/README.md) · [理科原件索引与二叉树选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R765/Knowhow-R765-handoff.zip)

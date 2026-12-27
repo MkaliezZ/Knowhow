@@ -39,9 +39,9 @@ def restore_science(clauses, archived):
             != [(section, q) for q in hourly + printed]):
         raise ValueError('Invalid R767 science registration for V206')
     additions = [tide, dict(tide, questions=hourly)]
-    for release in ('R764', 'R763', 'R762', 'R761'):
+    for release in ('R768', 'R764', 'R763', 'R762', 'R761'):
         pages = json.loads((HERE.parent / release / 'pages.json').read_bytes())
-        if release == 'R764':
+        if release in ('R764', 'R768'):
             pages.extend(json.loads((HERE.parent / release / 'alternates.json').read_bytes()))
         additions.extend(p for p in pages if p['standard'] == SCIENCE)
     if archived is True:  # R759 predates both the R760 pairs and V159's second mapping.

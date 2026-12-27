@@ -3517,6 +3517,21 @@
             "pe.name-main-body-functions-and-where-a-baby-develops.sh-a-p5-basic",
             "pe.name-main-body-functions-and-where-a-baby-develops.sh-a-p5-transfer"
           ]
+        },
+        {
+          "name": "沪教版体育与健康（五四学制）",
+          "volume": "二年级全一册",
+          "band": "小学",
+          "grade": 2,
+          "unit": "第5课 打好运动基础",
+          "chapter": "第5课 打好运动基础 · 印刷第34页 · 看到来球后谁指挥身体做动作",
+          "location": "学生用书印刷第34页（平台第39图）。“如何快速做出反应”用球类运动说明，看到来球后，大脑指挥身体做出相应动作。只考主要器官的名称和作用，不涉及生命孕育。看牌游戏和更换规则由题目另设。原第2课第10页的生长发育入口保留。",
+          "reference": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/b5a8e8f4-30e8-f2b1-fac5-8578755886c1.t/zh-CN/1755147126510/transcode/image/39.jpg",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=thematic_course&contentId=b5a8e8f4-30e8-f2b1-fac5-8578755886c1&catalogType=tchMaterial&subCatalog=tchMaterial",
+          "diagnostic_questions": [
+            "pe.name-main-body-functions-and-where-a-baby-develops.r768-p34-basic",
+            "pe.name-main-body-functions-and-where-a-baby-develops.r768-p34-transfer"
+          ]
         }
       ]
     },
@@ -51808,6 +51823,38 @@
       "correct": 2,
       "hint": "想一想，判断是否全程在线内、前后两段谁快，各要看到什么？",
       "feedback": "服装可从起势照片核对。场地一栏需要看每一步和边线的位置，节奏一栏要比较前后两段的快慢。全程拍到脚和边线的原速录像能兼顾两项。"
+    },
+    {
+      "topic": "pe.name-main-body-functions-and-where-a-baby-develops",
+      "type": "choice",
+      "textbook_only": true,
+      "id": "pe.name-main-body-functions-and-where-a-baby-develops.r768-p34-basic",
+      "transfer": false,
+      "prompt": "小乐看见球飞来，伸出双手接住了球。是哪个器官在指挥他做出接球动作？",
+      "options": [
+        "眼睛",
+        "大脑",
+        "耳朵"
+      ],
+      "correct": 1,
+      "hint": "分清看见来球和指挥身体做动作这两件事。",
+      "feedback": "眼睛帮助小乐看见来球，大脑指挥身体做出接球动作。"
+    },
+    {
+      "topic": "pe.name-main-body-functions-and-where-a-baby-develops",
+      "type": "choice",
+      "textbook_only": true,
+      "id": "pe.name-main-body-functions-and-where-a-baby-develops.r768-p34-transfer",
+      "transfer": true,
+      "prompt": "看牌游戏换了规则。看到圆牌，小宁要把拍手改成举手。谁帮他看见圆牌，谁按新规则指挥他举手？",
+      "options": [
+        "眼睛帮他看见，双手指挥动作。",
+        "双手帮他看见，眼睛指挥动作。",
+        "眼睛帮他看见，大脑指挥动作。"
+      ],
+      "correct": 2,
+      "hint": "圆牌还是那张圆牌，想想身体怎样按新规则改变动作。",
+      "feedback": "眼睛帮助看见圆牌，大脑按新规则指挥身体，手才做出举起的动作。"
     }
   ]
 }

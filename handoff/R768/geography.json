@@ -1,0 +1,64 @@
+{
+  "id": "V055",
+  "topic": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+  "grade": 12,
+  "edition": "美国地质调查局等（作者研究）（选修配套原始资料）",
+  "volume": "Insufficient and biased representation of species geographic responses to climate change",
+  "reference": "https://pubs.usgs.gov/publication/70256048#abstract",
+  "doi": "10.1111/gcb.17408",
+  "publisher": "Wiley",
+  "journal": "Global Change Biology",
+  "date": "2024-07-10",
+  "journal_volume": 30,
+  "issue": 7,
+  "article": "e17408",
+  "page_count": 14,
+  "authors": ["Evan J. Parker", "Sarah R. Weiskopf", "Ruth Y. Oliver", "Madeleine A. Rubenstein", "Walter Jetz"],
+  "questions": [
+    "geography.climate-warming-ecosystem-phenology-range-and-controls.r230-paper-basic",
+    "geography.climate-warming-ecosystem-phenology-range-and-controls.r230-paper-transfer"
+  ],
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "scope": "USGS 著录的 14 页是全文篇幅。Wiley 公开检索文本含页码标记，直接打开文件链接时转到摘要。未取得同版原刊 PDF 或页图，保留原登记待核。文件摘要只校验 USGS 书目和网页。",
+  "sources": [
+    {
+      "url": "https://pubs.usgs.gov/pubs-services/publication/70256048",
+      "file": "usgs.json",
+      "sha256": "389bac2f7237031b99866f78d375bc32d481a84a5138dcbc6af73c2fd5c32c0a",
+      "locator": "USGS 70256048 · 题名、五位作者、刊期、文章号、篇幅和作者摘要。开放链接指向 DOI，另一个链接是通用缩略图。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "url": "https://pubs.usgs.gov/publication/70256048#abstract",
+      "file": "usgs.html",
+      "sha256": "d9ab566e4acfb67db2d797a48ef3397f5be4ab07b24634ccdebd1fc198a22390",
+      "locator": "USGS 登记网页 · Abstract 与 Suggested Citation。摘要去除 HTML 标签、还原字符实体并合并空白后，与书目服务的 docAbstract 一致。",
+      "printed": null,
+      "pdf": null
+    }
+  ],
+  "abstract_sha256": "15d16f56c46d9180e962d7edc81d4f774fd6e5ae5fa8bf1a2aa2a3114d3b16e1",
+  "index": [
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gcb.17408#page=1",
+      "locator": "检索文本中的 DOI、题名、作者与摘要相连，摘要后有 1 of 14 标记，继见 2 of 14。",
+      "percent": 8,
+      "printed": null,
+      "pdf": null,
+      "sha256": null
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gcb.17408#page=8",
+      "locator": "检索文本中 8 of 14 与 9 of 14 标记之间，§3.4 提到图 S5 和纬度、海拔各自两端均有覆盖的比例。",
+      "percent": 7.8,
+      "printed": null,
+      "pdf": null,
+      "sha256": null
+    }
+  ],
+  "basic": "正文的 7.8% 取整与摘要的 8% 一致。它表示已研究物种中同时覆盖高低纬度和高低海拔分布边缘的比例，不能解作迁移率。不能直接用摘要汇总的 12,009 个物种或 33,016 条记录反推四端覆盖的数量。",
+  "transfer": "新增低海拔样线是课堂设例。先在两次调查的共同覆盖区间按相同口径比较，再单列新增范围。最低发现位置更低本身不足以证明分布边界下移。"
+}
