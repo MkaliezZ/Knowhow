@@ -6,6 +6,7 @@ from pathlib import Path
 import unittest
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r783
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -73,7 +74,7 @@ class ScienceAlternates(unittest.TestCase):
             with self.subTest(code=code):
                 gap = gaps[code]
                 self.assertEqual(gap['topic'], row['topic'])
-                books = self.topics[gap['topic']]['editions']
+                books = before_r783(self.topics[gap['topic']])
                 self.assertNotEqual((gap['edition'], gap['volume']), (row['name'], row['volume']))
                 matches = [b for b in books if (b['name'], b['volume']) == (gap['edition'], gap['volume'])]
                 if code == 'V178':

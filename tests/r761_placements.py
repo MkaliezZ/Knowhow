@@ -1,5 +1,6 @@
 """Validate additions to previously unpaired books before replaying old tests."""
 from functools import cache
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -38,6 +39,7 @@ PLACEMENTS = {
              'G6-56-1': (3, 56), 'G7-31-1': (5, 31), 'V056': (8, 5)},
     'R781': {'V038': (9, 4), 'V039': (6, 4), 'V040': (9, 12), 'V040A': (10, 3), 'V040B': (11, 5)},
     'R782': {'V016': (2, None)},
+    'R783': {'V049': (6, 7), 'V051': (6, 70), 'V056': (9, 170)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -107,7 +109,7 @@ SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
 
 @cache
 def additions(release='R761'):
-    if release in ('R780', 'R781', 'R782'):
+    if release in ('R780', 'R781', 'R782', 'R783'):
         # New readings, not resolutions of the remaining original-source gaps.
         pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
         subject = '信息科技' if release == 'R782' else '地理'
@@ -120,7 +122,7 @@ def additions(release='R761'):
                     or (row['subject'], row['grade'], row['topic_grade'], row['end_grade']) != (subject, 12, 12, 12)
                     or row['questions'] != pair):
                 raise ValueError(f'{code}: unexpected {release} placement or question pair')
-            if release in ('R781', 'R782') and (row['original'] != code[:4] or row['counts_as_original_page'] is not False):
+            if release != 'R780' and (row['original'] != code[:4] or row['counts_as_original_page'] is not False):
                 raise ValueError(f'{code}: keep the original {release} web gap')
         return {row['id']: row for row in pages}
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
@@ -247,8 +249,44 @@ def _without_readings(release, topic, books):
     return books
 
 
+@cache
+def _science_r783():
+    """Freeze the exact 170 catalogue-only entries as they appeared in R782."""
+    changes = {}
+    previous = []
+    for row in json.loads((HANDOFF / 'R783/science.json').read_bytes()):
+        key, index = row['topic'], row['index']
+        old, new = row['previous'], row['current']
+        entries = changes.setdefault(key, {})
+        if (index in entries or new['location'] == old['location'] or new['reference'] == old['reference']
+                or new != dict(old, location=new['location'], reference=new['reference'])
+                or not new['reference'].endswith(f"#page={row['pdf']}")
+                or not new['location'].startswith(f"印刷第{row['printed']}页（PDF第{row['pdf']}页）")):
+            raise ValueError(f'{key}: unexpected R783 textbook correction at {index}')
+        entries[index] = (old, new)
+        previous.append((key, index, old))
+    baseline = json.dumps(sorted(previous), sort_keys=True, ensure_ascii=False, separators=(',', ':'))
+    if (len(previous) != 170 or len(changes) != 140
+            or sha256(baseline.encode()).hexdigest() != '5d4279afb721fed6fedc0ab1b9a1370ae1be2afebccb9c567f90cecd759a35b3'):
+        raise ValueError('R783 previous entries do not match the R782 science catalogue')
+    return changes
+
+
+def before_r783(topic):
+    books = topic['editions'].copy()
+    if topic['id'].startswith('geography.'):
+        return _without_readings('R783', topic, books)
+    if not topic['id'].startswith('science.'):
+        return books
+    for index, (old, new) in _science_r783().get(topic['id'], {}).items():
+        if index >= len(books) or books[index] != new:
+            raise ValueError(f"{topic['id']}: changed R783 textbook placement at {index}")
+        books[index] = old.copy()
+    return books
+
+
 def before_r782(topic):
-    return _without_readings('R782', topic, topic['editions'].copy())
+    return _without_readings('R782', topic, before_r783(topic))
 
 
 def before_r781(topic):

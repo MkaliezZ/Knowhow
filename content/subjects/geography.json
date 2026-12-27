@@ -25074,6 +25074,21 @@
             "geography.drought-meteorological-agricultural-hydrological-lags.r752-p6-basic",
             "geography.drought-meteorological-agricultural-hydrological-lags.r752-p6-transfer"
           ]
+        },
+        {
+          "name": "美国国家海洋和大气管理局（干旱评估专题阅读）",
+          "volume": "Drought Assessment in a Changing Climate: Priority Actions and Research Needs",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修3 自然灾害与防治",
+          "chapter": "附录1 · 冬季水源补给和生长期作物反应",
+          "location": "印刷第70页（PDF第70页）。附录1用生长期作物受损和冬季径流、下渗补给不足说明干旱表现的差别。流域、农田和时段记录均为课堂设例。",
+          "reference": "https://www.drought.gov/sites/default/files/2025-03/Drought-Assessment-Changing-Climate-Report-03-2023.pdf#page=70",
+          "reader": "https://www.drought.gov/sites/default/files/2025-03/Drought-Assessment-Changing-Climate-Report-03-2023.pdf",
+          "diagnostic_questions": [
+            "geography.drought-meteorological-agricultural-hydrological-lags.r783-v051-basic",
+            "geography.drought-meteorological-agricultural-hydrological-lags.r783-v051-transfer"
+          ]
         }
       ]
     },
@@ -26698,6 +26713,21 @@
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r780-v056-basic",
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r780-v056-transfer"
           ]
+        },
+        {
+          "name": "美国地质调查局（水资源年报）",
+          "volume": "Water Resources Data—New Jersey, Water Year 2001, Volume 3",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "图38 · 同站两天早晚的溶解氧和饱和度",
+          "location": "印刷第170页（PDF第188页）。图38上两条曲线为01391500站溶解氧浓度和饱和度。读2001年7月17、18日各6时与18时，数值为图上估读。印刷第16页（PDF第34页）说明逐时观测。课堂筛查线另设。",
+          "reference": "https://pubs.usgs.gov/wdr/2001/nj-01-3/report.pdf#page=188",
+          "reader": "https://pubs.usgs.gov/wdr/2001/nj-01-3/report.pdf",
+          "diagnostic_questions": [
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r783-v056-basic",
+            "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r783-v056-transfer"
+          ]
         }
       ]
     },
@@ -28270,6 +28300,21 @@
           "diagnostic_questions": [
             "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r759-air-basic",
             "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r759-air-transfer"
+          ]
+        },
+        {
+          "name": "生态环境部（月报）",
+          "volume": "2025年11月全国城市空气质量报告",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "说明4 · 沙尘对浓度和污染天数统计的影响",
+          "location": "印刷第7页（PDF第8页）。说明4区分扣除沙尘影响的颗粒物浓度和保留沙尘的天数比例。全国339城的11月数据见印刷第1页（PDF第2页）。分日复核为课堂设例。",
+          "reference": "https://www.mee.gov.cn/hjzl/dqhj/cskqzlzkyb/202512/W020251231558902713253.pdf#page=8",
+          "reader": "https://www.mee.gov.cn/hjzl/dqhj/cskqzlzkyb/202512/W020251231558902713253.pdf",
+          "diagnostic_questions": [
+            "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r783-v049-basic",
+            "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r783-v049-transfer"
           ]
         }
       ]
@@ -254606,6 +254651,102 @@
       "correct": 1,
       "hint": "同一个数字在两个航次中可以指不同下潜。",
       "feedback": "甲、乙各有2个不同潜次。将航次和潜次号合用，既能保留不同航次的同号下潜，也能合并同一潜次的多条记录。"
+    },
+    {
+      "id": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r783-v049-basic",
+      "topic": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "2025年11月全国339城的 PM₂.₅ 平均浓度为33.9微克/立方米，重度及以上污染天数比例为0.7%。月报规定颗粒物浓度扣除沙尘天气影响，天数比例保留沙尘。怎样给这两个数加注？",
+      "options": [
+        "两项均已扣除沙尘影响，可按同一口径解释",
+        "33.9已扣除沙尘影响，0.7%仍保留沙尘影响",
+        "33.9保留沙尘影响，0.7%已扣除沙尘影响"
+      ],
+      "correct": 1,
+      "hint": "先分清哪一项是浓度，哪一项是天数比例。",
+      "feedback": "33.9是颗粒物浓度，按说明4扣除了沙尘影响。0.7%是达到相应污染等级的天数比例，统计时保留了沙尘。"
+    },
+    {
+      "id": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r783-v049-transfer",
+      "topic": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "课堂设例中，某城统计重度及以上污染天数时保留沙尘影响，30个有效日中有3天达到这一等级。另作对照，扣除沙尘影响后，原有的3天中有2天降到重度以下，其余各日等级不变，仍计30天。哪组结果能同时保留原口径和对照口径？",
+      "options": [
+        "原口径10%，扣除沙尘影响后约3.3%",
+        "原口径10%，扣除沙尘影响后约3.6%",
+        "原口径约3.3%，扣除沙尘影响后10%"
+      ],
+      "correct": 0,
+      "hint": "沙尘影响改变的是当天的等级，核对有效日是否减少。",
+      "feedback": "原口径保留沙尘，3÷30为10%。对照时有两天不再达到重度，但仍是有效日，比例为1÷30，约3.3%。"
+    },
+    {
+      "id": "geography.drought-meteorological-agricultural-hydrological-lags.r783-v051-basic",
+      "topic": "geography.drought-meteorological-agricultural-hydrological-lags",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "某流域通常靠冬季径流和下渗补充水源。今冬降水持续偏少，入库流量和地下水位都明显低于往年同期。农田尚未播种。现有记录最支持哪项判断？",
+      "options": [
+        "冬季没有在田作物，只能判断降水偏少，不能判断水源状况",
+        "地下水位偏低，说明下一季作物已经因缺水减产",
+        "除降水偏少外，水源补给也出现不足，尚不能断定作物受损"
+      ],
+      "correct": 2,
+      "hint": "把冬季已有的水文记录和下一季才会出现的作物表现分开。",
+      "feedback": "流量和地下水位是水源状况的直接证据，记录支持水文干旱的判断。尚未播种，不能把来季风险写成已经发生的减产。"
+    },
+    {
+      "id": "geography.drought-meteorological-agricultural-hydrological-lags.r783-v051-transfer",
+      "topic": "geography.drought-meteorological-agricultural-hydrological-lags",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "某地入春后水库水位恢复到常年同期水平。作物生长期连续出现干热天气，田间测得根区含水量偏低，叶片因供水不足持续萎蔫。仅据这些记录，哪项结论有依据？",
+      "options": [
+        "水库水位正常，本地作物不会出现农业干旱",
+        "这块田已有农业干旱迹象，不能据此断定全流域水源仍短缺",
+        "叶片萎蔫表明当地河流和地下水位一定都低于常年"
+      ],
+      "correct": 1,
+      "hint": "比较水库水位与根区水分各自能说明什么。",
+      "feedback": "作物可利用的水不足，叶片已出现不良反应，符合农业干旱的表现。一个地块的情况不能替代全流域的流量和水位资料。"
+    },
+    {
+      "id": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r783-v056-basic",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "按图38估读，01391500站2001年7月17日和18日每天6时的溶解氧浓度都约为5毫克/升，饱和度约为六成。每天18时浓度都约为11毫克/升，饱和度超过120%。以100%为饱和状态，哪项概括符合两天的记录？",
+      "options": [
+        "两天都是6时未饱和，18时过饱和，且18时的氧浓度较高",
+        "两天都是6时未饱和，18时恰好饱和，超过100%的读数应改为100%",
+        "两天都是18时的饱和度较高，但每升水中的氧含量较少"
+      ],
+      "correct": 0,
+      "hint": "百分数表示相对于饱和状态的高低，毫克/升表示浓度。",
+      "feedback": "两天6时的饱和度都低于100%，18时都超过100%。过饱和读数可以大于100%，18时的约11毫克/升高于6时的约5毫克/升。"
+    },
+    {
+      "id": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r783-v056-transfer",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "同一河站连续两天6时溶解氧约5毫克/升、18时约11毫克/升。课堂规定只要有一次低于7毫克/升，就把该日列入复查。若每天只看18时，和每天都看这两个时刻相比，复查名单会怎样变化？",
+      "options": [
+        "少列1天，因为两次清晨低值只算一个低值过程",
+        "没有变化，因为每天两次读数的均值约为8毫克/升",
+        "少列2天，因为两天的清晨低值都会漏掉"
+      ],
+      "correct": 2,
+      "hint": "先按日分别判断是否出现过低于筛查线的读数。",
+      "feedback": "两天6时的浓度都低于课堂筛查线，18时都高于该线。只看18时会漏掉两天的低值风险。这个规则不能用来判定实际水质等级。"
     }
   ]
 }

@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R782 (development)
+## Current status · R783 (development)
 
-The core graph contains **27,434 topics**, **157,034 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 552 diagnostic questions.
+The core graph contains **27,434 topics**, **157,040 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 552 diagnostic questions.
+
+**R783 Primary science textbooks and senior geography data** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R783/Knowhow-R783-handoff.zip) · [Guide](handoff/R783/README.md) · [Reading and practice pages](handoff/R783/readings.csv) · [Question sets](handoff/R783/review.csv) · [Curriculum links](handoff/R783/standards.csv) · [Geography sources](handoff/R783/earth.json)
+
+**170 links across nine primary science books now open the textbook at the relevant passage.** They cover 154 printed pages. Two Grade 3 references had the lesson numbers reversed. Use Lesson 12, page 43 to compare breathing rates before and after exercise, and Lesson 13, page 46 to trace oxygen from the lungs into the blood. Open `index.html`, select 三年级上册 (Grade 3, first term) and search for 呼吸 (breathing).
+
+The workbook has **152 sets and 304 questions**, including six new Grade 12 geography questions. The full collection now has 194,623 diagnostic questions. The air quality, drought and river monitoring reports have their own page references. The [original editions list](handoff/R782/remaining.csv) still has 144 open records, including 88 in STEM. English and mathematics are unchanged.
 
 **R782 Emulator testing and troubleshooting** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R782/Knowhow-R782-handoff.zip) · [Guide](handoff/R782/README.md) · [Troubleshooting handout and curriculum](handoff/R782/pages.json) · [Elective textbooks](handoff/R782/book.json) · [Process flows](handoff/R782/chem.json) · [Satellite imagery](handoff/R782/color.json) · [Journal abstract](handoff/R782/journal.json) · [Tide diagram bibliography](handoff/R782/lunar.json) · [Open records](handoff/R782/remaining.csv)
 
@@ -499,6 +505,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R783 handoff](handoff/R783/README.md) · [Primary science textbooks and senior geography data](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R783/Knowhow-R783-handoff.zip)
 - [R782 handoff](handoff/R782/README.md) · [Emulator testing and troubleshooting](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R782/Knowhow-R782-handoff.zip)
 - [R781 handoff](handoff/R781/README.md) · [Seamount surveys and marine news](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip)
 - [R780 handoff](handoff/R780/README.md) · [Forest reflectance and river water quality](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip)

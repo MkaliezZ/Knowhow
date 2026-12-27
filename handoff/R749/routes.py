@@ -11,6 +11,7 @@ CONTENT = HERE.parents[1] / 'content'
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(CONTENT.parent / 'tests'))
 from page_reference import has_page, pack_stem, page_numbers
+from r761_placements import before_r777
 
 
 # Reviewed neighbours only. Select a specific page, shared clause and both question
@@ -77,6 +78,14 @@ def load_bank(rows):
             if a != b and a in needed and b in needed and edge['reason'].strip():
                 links[a, b] = edge
         del pack
+    # R749–R757 stored the old scan captions. Restore only those geography
+    # entries in this private review bank, before R750 pins a specific edition.
+    for peer in peers:
+        if peer.startswith('geography.'):
+            topic = topics[peer]
+            for i, book in enumerate(before_r777(topic)):
+                if book['reference'].startswith('https://www.dljs.net/uploads/allimg/rjxx'):
+                    topic['editions'][i] = book
     for p in packs:
         for sid, clauses in read(CONTENT/'standards'/f'{p}.json').items():
             if sid.endswith('-2025'):

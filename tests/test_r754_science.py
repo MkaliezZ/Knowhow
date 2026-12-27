@@ -5,6 +5,7 @@ from pathlib import Path
 import unittest
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r783
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,7 +56,7 @@ class PrimaryScienceR754(unittest.TestCase):
             code = row['id']
             with self.subTest(code=code):
                 gap = self.gaps[code]
-                editions = self.topics[gap['topic']]['editions']
+                editions = before_r783(self.topics[gap['topic']])
                 self.assertEqual((row['topic'], row['name'], row['volume']),
                                  (gap['topic'], gap['edition'], gap['volume']))
                 self.assertEqual(editions[0]['reference'], gap['reference'])

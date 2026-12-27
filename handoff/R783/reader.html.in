@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>小学科学原页与高中地理读图 · Knowhow R783</title>
+<link rel="stylesheet" href="reader.css">
+<script defer src="reader.js"></script>
+</head>
+<body data-role="{{ROLE}}">
+<div class="wrap">
+  <header>
+    <div>
+      <div class="brand"><span class="mark" aria-hidden="true"></span>Knowhow <span>R783</span><span id="role"></span></div>
+      <h1>小学科学原页与高中地理读图</h1>
+    </div>
+    <div id="actions"><button id="print" type="button">打印本组</button></div>
+    <span id="name">姓名 ______________　日期 ______________</span>
+  </header>
+  <nav aria-label="查找练习">
+    <label>册别<select id="book"><option value="">全部册别</option></select></label>
+    <label>搜索<input id="find" type="search" autocomplete="off" placeholder="页码、课名、知识点或组号"></label>
+    <button id="reset" type="button">重置筛选</button>
+    <label class="picker">选择题组<select id="which"></select></label>
+    <div class="step">
+      <button id="prev" type="button">上一组</button>
+      <span id="count" role="status" aria-live="polite"></span>
+      <button id="next" type="button">下一组</button>
+    </div>
+  </nav>
+  <noscript>请在开启 JavaScript 的浏览器中打开本页。</noscript>
+  <section id="empty" hidden>
+    <h2>没有找到符合条件的题组</h2>
+    <p>请换个关键词或重置筛选，再按册别查找。</p>
+  </section>
+  <main id="lesson" hidden>
+    <div class="heading">
+      <div class="meta"><span id="code"></span><span id="volume"></span><span id="grades"></span></div>
+      <h2 id="topic"></h2>
+    </div>
+    <div class="columns">
+      <aside aria-label="本组阅读">
+        <section id="practice"></section>
+        <section id="readings"></section>
+      </aside>
+      <article aria-label="本组练习">
+        <div id="questions"></div>
+        <div id="tools">
+          <button id="clear" type="button">清空本组</button>
+          <output id="result" aria-live="polite"></output>
+        </div>
+        <p class="help">切换题组会保留本页的作答。刷新或关闭页面会清空记录。</p>
+      </article>
+    </div>
+  </main>
+</div>
+<script id="data" type="application/json">{{DATA}}</script>
+</body>
+</html>

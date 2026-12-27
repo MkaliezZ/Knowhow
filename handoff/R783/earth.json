@@ -1,0 +1,148 @@
+[
+  {
+    "id": "V049",
+    "title": "沙尘如何计入月报",
+    "topic": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+    "reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+    "reason": "月报分列339城和168城，题取339城的11月统计。30个有效日中有两天调整等级是课堂设例。原登记为2026年1月发布会的全年通报，不能把11月均值当作年均值或移用月报页码。",
+    "tip": "先核城市范围和期间。沙尘影响改变某日等级时，这一天还计入有效日数吗？",
+    "primary": "https://www.mee.gov.cn/hjzl/dqhj/cskqzlzkyb/202512/W020251231558902713253.pdf#page=8",
+    "printed": 7,
+    "pdf": 8,
+    "locator": "印刷第7页（PDF第8页）底部说明4。PM₁₀、PM₂.₅浓度扣除沙尘天气影响，优良天数比例和重度及以上污染天数比例保留沙尘。",
+    "file": "gov/air.pdf",
+    "sha256": "0e441847787f9cc414c2bee400512b2d79c960c42f8d68bb6d0f962aff1e0b4d",
+    "bytes": 211867,
+    "counts_as_original_page": false,
+    "subject": "地理",
+    "edition": "生态环境部（选修配套原始资料）",
+    "volume": "2026年1月例行新闻发布会情况通报",
+    "kind": "web",
+    "status": "网页未见分页",
+    "grade": 12,
+    "standard": "moe-senior-geography-2025",
+    "section": "高中选修4 · 环境保护 · 4.8",
+    "questions": [
+      "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r783-v049-basic",
+      "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r783-v049-transfer"
+    ],
+    "publication": "中国环境监测总站《2025年11月全国城市空气质量报告》",
+    "version": "封面日期为2025年12月7日，生态环境部发布。",
+    "evidence": {
+      "month": "2025-11",
+      "cities": 339,
+      "pm25_ug_m3": 33.9,
+      "heavy_or_worse_percent": 0.7,
+      "exclude_dust_from": [
+        "PM₁₀",
+        "PM₂.₅"
+      ],
+      "retain_dust_in": [
+        "优良天数比例",
+        "重度及以上污染天数比例"
+      ]
+    },
+    "support": [
+      {
+        "printed": 1,
+        "pdf": 2,
+        "url": "https://www.mee.gov.cn/hjzl/dqhj/cskqzlzkyb/202512/W020251231558902713253.pdf#page=2",
+        "locator": "第一部分列出全国339个地级及以上城市，PM₂.₅平均浓度为33.9微克/立方米，重度及以上污染天数比例为0.7%。"
+      }
+    ]
+  },
+  {
+    "id": "V051",
+    "title": "冬季水源与生长期作物",
+    "topic": "geography.drought-meteorological-agricultural-hydrological-lags",
+    "reference": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+    "reason": "附录提供判据。冬季径流和下渗补给不足影响水源，生长期可利用水分不足可能损害作物。题中流域和田块另设，不能认定三种干旱必然依次发生。原登记为 Drought Basics 网页，未标印刷页。",
+    "tip": "降水、流量、地下水位和根区水分各能支持什么结论？判断作物受损还需要哪类证据？",
+    "primary": "https://www.drought.gov/sites/default/files/2025-03/Drought-Assessment-Changing-Climate-Report-03-2023.pdf#page=70",
+    "printed": 70,
+    "pdf": 70,
+    "locator": "印刷第70页（PDF第70页）附录1 Definitions of Drought。先读总述中生长期与冬季的例子，再对照气象、农业和水文干旱三项定义。",
+    "file": "us/assess.pdf",
+    "sha256": "cc8e934604c0b9c0be53a22ad52d61fb813a238c1ff99b4dc83cafc4899f56c7",
+    "bytes": 4728694,
+    "counts_as_original_page": false,
+    "subject": "地理",
+    "edition": "美国国家综合干旱信息系统（专题原始资料）",
+    "volume": "Drought Basics",
+    "kind": "web",
+    "status": "网页未见分页",
+    "grade": 12,
+    "standard": "moe-senior-geography-2025",
+    "section": "高中选修3 · 自然灾害与防治 · 3.3",
+    "questions": [
+      "geography.drought-meteorological-agricultural-hydrological-lags.r783-v051-basic",
+      "geography.drought-meteorological-agricultural-hydrological-lags.r783-v051-transfer"
+    ],
+    "publication": "NOAA · Drought Assessment in a Changing Climate: Priority Actions and Research Needs",
+    "version": "NOAA Technical Memorandum OAR CPO 002，2023年11月出版，2025年3月更新。",
+    "evidence": {
+      "meteorological": "相对本地常态的干燥程度和持续时间",
+      "agricultural": "大气需水量高或土壤水分有限，作物出现不利反应",
+      "hydrological": "持续降水偏少引起供水不足，可查河流流量、湖库或地下水水位"
+    },
+    "support": []
+  },
+  {
+    "id": "V056",
+    "title": "同一河站的早晚溶解氧",
+    "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+    "reference": "https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+    "reason": "四个时点均为图上估读。两天6时的浓度均约5毫克/升，饱和度约六成，18时浓度均约11毫克/升，饱和度超过120%。7毫克/升仅是课堂复查线。原登记为连续监测概览网页，不能借用年报页码。",
+    "tip": "若每天只看18时，哪些低值会被遗漏？浓度与饱和度能否直接比较数值大小？",
+    "primary": "https://pubs.usgs.gov/wdr/2001/nj-01-3/report.pdf#page=188",
+    "printed": 170,
+    "pdf": 188,
+    "locator": "印刷第170页（PDF第188页）图38，01391500站（Saddle River at Lodi）。从横轴2001年7月17日、18日各自的6时和18时向上对齐，分别读最上方浓度曲线和第二条饱和度曲线。",
+    "file": "us/nj01.pdf",
+    "sha256": "504dbdfbfad8936ab098b9534beac983b4f3550c3784b78248247e94cfd13d10",
+    "bytes": 136724037,
+    "counts_as_original_page": false,
+    "subject": "地理",
+    "edition": "美国地质调查局（选修配套原始资料）",
+    "volume": "新泽西水科学中心水质连续监测",
+    "kind": "web",
+    "status": "网页未见分页",
+    "grade": 12,
+    "standard": "moe-senior-geography-2025",
+    "section": "高中选修4 · 环境保护 · 4.1",
+    "questions": [
+      "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r783-v056-basic",
+      "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r783-v056-transfer"
+    ],
+    "publication": "美国地质调查局 · Water Resources Data—New Jersey, Water Year 2001, Volume 3",
+    "version": "Water-Data Report NJ-01-3，水质资料卷。",
+    "evidence": {
+      "figure": 38,
+      "station": "01391500",
+      "dates": [
+        "2001-07-17",
+        "2001-07-18"
+      ],
+      "readings": [
+        {
+          "hour": 6,
+          "approx_mg_l": 5,
+          "approx_saturation_percent": 60
+        },
+        {
+          "hour": 18,
+          "approx_mg_l": 11,
+          "saturation_above_percent": 120
+        }
+      ]
+    },
+    "support": [
+      {
+        "printed": 16,
+        "pdf": 34,
+        "url": "https://pubs.usgs.gov/wdr/2001/nj-01-3/report.pdf#page=34",
+        "locator": "调查说明列出逐时记录，01391500站观测期间饱和度最高超过120%、最低不足60%。全期极值不能直接赋给图中某一时刻。"
+      }
+    ]
+  }
+]

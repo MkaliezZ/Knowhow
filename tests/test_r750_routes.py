@@ -7,6 +7,7 @@ from runpy import run_path
 import unittest
 
 from page_reference import has_page
+from r761_placements import before_r777
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -115,7 +116,9 @@ class R750Routes(unittest.TestCase):
                     prior += a == topic['id']
                     ids = set(peer['questions'])
                     fields = ('name', 'volume', 'chapter', 'reference', 'location', 'grade')
-                    book, = [e for e in topic['editions'] if all(e.get(k) == peer[k] for k in fields)
+                    editions = before_r777(topic) if peer['reference'].startswith(
+                        'https://www.dljs.net/uploads/allimg/rjxx') else topic['editions']
+                    book, = [e for e in editions if all(e.get(k) == peer[k] for k in fields)
                              and ids <= set(e.get('diagnostic_questions', []))]
                     self.assertTrue(has_page(book))
                     self.assertEqual(peer['end_grade'], book['grade'])
