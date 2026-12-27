@@ -191,7 +191,7 @@ class Workbook(unittest.TestCase):
         self.assertEqual(science.keys(), live.keys())
         # Reconcile the entire catalog, including the new mappings absent in R760.
         added = {}
-        releases = ('R761', 'R762')
+        releases = ('R761', 'R762', 'R763')
         for page in (p for release in releases for p in additions(release).values()):
             if page['subject'] != '科学':
                 continue

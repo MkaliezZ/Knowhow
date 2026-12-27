@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小槽接水活动 · Knowhow R763</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;background:#f5f8f6;padding:1rem;max-width:51rem;color:#133f46;font:1rem/1.65 system-ui,sans-serif}
+nav,.line,.buttons,.labels{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+nav{font-size:.9rem;border-bottom:3px solid #08605c;padding-bottom:.75rem}
+a{color:#075b57}p{margin:.6rem 0}h1{font-size:clamp(1.4rem,5vw,2rem);margin:.75rem 0 .25rem}
+section{border:1px solid #c8ddda;background:white;border-radius:1rem;padding:1rem}
+svg{display:block;width:100%;height:auto}
+.labels{font-weight:600;margin:0 6%}
+.labels span{border-bottom:2px solid #e3b951}
+button{border:1px solid #739697;color:inherit;background:white;font:inherit;font-weight:600;min-height:44px;border-radius:.5rem;cursor:pointer;padding:.36rem .94rem}
+button:hover:enabled{border-color:#00534e;background:#eff8f7}
+button[aria-pressed=true],button[aria-pressed=true]:hover,#pour,#pour:hover{background:#096360;color:#fff}
+button:disabled{opacity:.48;cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid #ae4c00;outline-offset:3px}
+.line{margin:.65rem 0}.step{font-weight:700}
+#result{padding:.65rem .8rem;border-left:4px solid #096360;background:#edf6f3;min-height:2.8rem;margin-top:1rem}
+#reset{font-weight:400}
+small{display:block;color:#42666a;margin:1rem 0}
+@media(max-width:480px){body{padding:.65rem}section{padding:.6rem}.labels{font-size:.92rem}.line{gap:.35rem}nav{font-size:.81rem}button{padding:.35rem .6rem}}
+@media print{body{background:white}nav,.line,small,.buttons{display:none}section{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<nav><a href="index.html#V187">返回教师卷 · V187</a><span>Knowhow　/　科学　/　二年级</span></nav>
+<main>
+<h1>小槽接水活动</h1>
+<p>从小槽中间倒一点水。杯子放在哪一头才能接到水？先看两头的高低，再选放杯子的地方。</p>
+<section aria-label="小槽模型">
+<div class="line"><div class="buttons">
+<button id="flip">换高低</button><button id="flagSide">换旗子</button></div>
+<button id="reset">复位</button></div>
+<div class="labels"><span id="leftLabel"></span><span id="rightLabel"></span></div>
+<svg viewBox="0 0 680 308" role="img" aria-labelledby="drawing">
+<title id="drawing">两端开口的直槽</title>
+<defs>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#d9e9e9" stroke-width="1.2"/>
+  </pattern>
+</defs>
+<rect x="2" y="12" width="676" height="275" rx="15" fill="#f3f9fa"/>
+<rect x="2" y="12" width="676" height="275" rx="15" fill="url(#grid)"/>
+<path d="M5 287H675" fill="none" stroke="#88aeb1" stroke-width="3"/>
+<path id="stand" fill="#cedbdc" stroke="#76989b" stroke-width="2"/>
+<g id="flag">
+  <path d="M0 0V-63" fill="none" stroke="#3d666c" stroke-width="4"/>
+  <path d="M2 -63L42 -47L2 -32Z" fill="#f5be43" stroke="#9f5d0a" stroke-width="2"/>
+</g>
+<path id="trough" stroke="#174d68" fill="#559fc5" stroke-width="3" stroke-linejoin="round"/>
+<path id="rim" stroke="#125475" stroke-width="6"/>
+<path d="M340 84V55" stroke-dasharray="5 5" stroke="#54899d" stroke-width="3"/>
+<text x="340" y="41" font-size="23" font-weight="600" text-anchor="middle" fill="#163f51">倒水处</text>
+<path id="drop" transform="translate(340 94)" d="M0 -15C-3 -10 -10 -4 -10 2A10 10 0 1 0 10 2C10 -4 3 -10 0 -15" fill="#006fc0"/>
+<path id="trail" stroke="#006fc0" fill="none" stroke-dasharray="7 8" stroke-width="4"/>
+<g id="cup" visibility="hidden">
+  <path id="fill" d="M-35 254H35L31 284H-31Z" fill="#89d4fb" visibility="hidden"/>
+  <path d="M-43 220L-33 286H33L43 220" fill="#86c7e2" fill-opacity=".16" stroke="#124861" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M-47 219H47" stroke="#124861" stroke-width="4" stroke-linecap="round"/>
+</g>
+<path id="puddle" fill="#68b9e6" visibility="hidden" d="M-39 286Q-18 270 3 279Q27 275 38 286Z"/>
+</svg>
+<div class="line"><span class="step">杯子放哪边？</span><div class="buttons">
+<button id="left" aria-pressed="false">放左边</button><button id="right" aria-pressed="false">放右边</button>
+</div></div>
+<div class="line"><span id="choice"></span><button id="pour" disabled>倒水</button></div>
+<div id="result" role="status"></div>
+</section>
+<p><b>再试两次</b>　先只换旗子，杯子要不要跟着换？再只换高低，杯子还放在原处能接到水吗？</p>
+<small>本活动借用<a href="https://cdn.jsdelivr.net/gh/TapXWorld/ChinaTextbook@b35804db4dd3cc473f5fb1b3cb4fb669d596fffb/%E5%B0%8F%E5%AD%A6/%E7%A7%91%E5%AD%A6/%E4%BA%BA%E6%95%99%E9%84%82%E6%95%99%E7%89%88/%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E6%95%99%E7%A7%91%E4%B9%A6%C2%B7%E7%A7%91%E5%AD%A6%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C.pdf#page=48">二年级上册印刷第 45 页</a>照片中蓝船两端的高低。小槽、旗子和杯子由课堂另设。槽内没有挡板，忽略水滴附着。虚线只表示流动方向，不能用来测速度。</small>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const nameOf = side => side === -1 ? '左' : '右';
+const at = side => 340 + 230 * side;
+let low = -1, flag = 1, cup = 0, frame;
+const height = side => low === side ? 178 : 83;
+function show(id, visible) {
+  el(id).setAttribute('visibility', visible ? 'visible' : 'hidden');
+}
+function move(id, x, y) {
+  el(id).setAttribute('transform', 'translate(' + x + ' ' + y + ')');
+}
+function draw() {
+  cancelAnimationFrame(frame);
+  for (const id of ['trail','fill','puddle']) show(id, false);
+  show('drop', true);
+  move('drop',340,94);
+  const a = height(-1), b = height(1);
+  el('stand').setAttribute('d', 'M210 287V' + (a+(b-a)*100/460+13) + 'L470 ' + (b+(a-b)*100/460+13) + 'V287Z');
+  el('trough').setAttribute('d', 'M110 '+a+'L570 '+b+'v20L110 '+(a+20)+'Z');
+  el('rim').setAttribute('d', 'M110 '+a+'L570 '+b);
+  move('flag',at(flag),height(flag));
+  show('cup', cup !== 0);
+  move('cup', at(cup) + 35 * cup, 0);
+  for (const side of [-1,1]) {
+    const id = side === -1 ? 'left' : 'right';
+    el(id+'Label').textContent = nameOf(side)+'端 · '+(low===side?'低':'高')+(side===flag?' · 有旗':'');
+    el(id).setAttribute('aria-pressed', String(cup===side));
+  }
+  el('choice').textContent = cup ? '杯子在'+nameOf(cup)+'边' : '还没放杯子';
+  el('drawing').textContent = '小槽'+nameOf(low)+'端低，旗子在'+nameOf(flag)+'端，'+el('choice').textContent;
+  el('pour').disabled = !cup;
+  el('result').textContent = cup ? '猜一猜水会往哪边流，再点“倒水”。' : '先选左边或右边。';
+}
+el('flip').onclick = () => { low *= -1; draw(); };
+el('flagSide').onclick = () => { flag *= -1; draw(); };
+el('left').onclick = () => { cup = -1; draw(); };
+el('right').onclick = () => { cup = 1; draw(); };
+el('reset').onclick = () => { low = -1; flag = 1; cup = 0; draw(); };
+el('pour').onclick = () => {
+  draw();
+  el('pour').disabled = true;
+  const start = performance.now(), caught = cup === low;
+  const end = at(low) + low * 35;
+  const finish = caught ? 254 : 282;
+  const path = el('trail');
+  path.setAttribute('d','M340 94V121L'+at(low)+' 168 Q'+(at(low)+low*17.5)+' 171.6 '+end+' '+finish);
+  const length = path.getTotalLength();
+  const duration = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1250;
+  function tick(now) {
+    const t = duration ? Math.min(1, (now-start)/duration) : 1;
+    const p = path.getPointAtLength(length*t*t);
+    move('drop',p.x,p.y);
+    if (t < 1) { frame = requestAnimationFrame(tick); return; }
+    show('drop', false);
+    show('trail', true);
+    show(caught?'fill':'puddle',true);
+    el('result').textContent = (caught?'接到了！':'没接到。')+'水沿着槽流向较低的'+nameOf(low)+'端。'+(caught?'换一个条件再试。':'把杯子移到'+nameOf(low)+'边再试。');
+    el('pour').disabled = false;
+  }
+  tick(start);
+};
+draw();
+</script>
+</html>

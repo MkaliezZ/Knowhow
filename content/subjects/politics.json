@@ -3955,6 +3955,21 @@
             "politics.read-money-functions-in-transactions.r756-p4-basic",
             "politics.read-money-functions-in-transactions.r756-p4-transfer"
           ]
+        },
+        {
+          "name": "统编版普通高中思想政治",
+          "volume": "必修2 经济与社会",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第一单元 生产资料所有制与经济体制",
+          "chapter": "综合探究 构建高水平社会主义市场经济体制 · 印刷第28页 · 区分欠税记录和实际清偿",
+          "location": "印刷第28页（PDF第33页）。“探究二 微观主体有活力”中，个人信用报告的公共记录列出2026年6月欠税总额800元。原图记录尚欠的税款，未列实际付款。价签、购物小票和补缴回执由题目另给，供高三辨认货币职能。",
+          "reference": "https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=33",
+          "reader": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc",
+          "diagnostic_questions": [
+            "politics.read-money-functions-in-transactions.r763-p28-basic",
+            "politics.read-money-functions-in-transactions.r763-p28-transfer"
+          ]
         }
       ]
     },
@@ -17663,6 +17678,38 @@
       "correct": 2,
       "hint": "找出一张摘要里持有的股份和另一张摘要里的偿付约定。",
       "feedback": "股票记录的是持股关系，国债摘要写明了还本付息的约定。相等的到账金额没有改变两种权利的来源。"
+    },
+    {
+      "id": "politics.read-money-functions-in-transactions.r763-p28-basic",
+      "topic": "politics.read-money-functions-in-transactions",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "一份个人信用报告的公共记录中，欠税统计日期为2026年6月，欠税总额为800元。只看这两个栏目，能确定什么？",
+      "options": [
+        "当月已用800元缴清这笔税款。",
+        "统计时还有800元税款待缴。",
+        "当月向银行归还了800元贷款。"
+      ],
+      "correct": 1,
+      "hint": "先看金额列在哪一栏，再判断日期的含义。",
+      "feedback": "800元表示统计时尚欠的税款。用人民币列出金额，不能证明已经付款，也不能把欠税读成银行贷款。"
+    },
+    {
+      "id": "politics.read-money-functions-in-transactions.r763-p28-transfer",
+      "topic": "politics.read-money-functions-in-transactions",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "信用报告列出一笔800元欠税。课堂另给三张凭据，甲是标价800元的商品价签，乙是当场付款800元并取货的购物小票，丙是后来补缴这笔欠税800元的到账回执。哪张凭据表明货币发挥了清偿原有欠款的支付手段职能？",
+      "options": [
+        "甲，商品标价与欠款金额相同。",
+        "乙，买方已向商家支付了货款。",
+        "丙，款项已用于补缴原欠税款。"
+      ],
+      "correct": 2,
+      "hint": "金额相同，比较各张凭据对应的行为和付款对象。",
+      "feedback": "丙记录了对已有欠款的清偿。甲只标明商品价格，乙记录当场交钱取货，分别体现价值尺度和流通手段职能。"
     }
   ]
 }

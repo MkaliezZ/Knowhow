@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 import unittest
 
+from r761_placements import before_r763
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HANDOFF = ROOT / 'handoff'
@@ -40,7 +42,7 @@ class SportsReview(unittest.TestCase):
                                  (old['topic'], old['edition'], old['volume'], old['reference']))
                 topic = topics[row['topic']]
                 self.assertEqual((row['title'], row['topic_grade']), (topic['title'], topic['grade']))
-                edition, = [e for e in topic['editions']
+                edition, = [e for e in before_r763(code, topic)
                             if (e['name'], e['volume']) == (row['name'], row['volume'])]
                 self.assertEqual(edition['reference'], row['reference'])
                 self.assertEqual(edition.get('grade'), row['grade'])

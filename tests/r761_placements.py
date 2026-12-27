@@ -13,12 +13,15 @@ PLACEMENTS = {
     'R762': {'V181': (5, 23), 'V186': (4, 45), 'V188': (7, 13),
              'V191': (4, 19), 'V199': (4, 66), 'V200': (4, 84),
              'V218': (6, 56), 'V219': (6, 96), 'V221': (5, 76)},
+    'R763': {'V009': (3, 56), 'V095': (4, 28), 'V182': (5, 11),
+             'V183': (6, 24), 'V187': (5, 45)},
 }
+R763_GRADES = {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2}
 
 
 @cache
 def additions(release='R761'):
-    prior = {'R761': 'R754', 'R762': 'R761'}[release]
+    prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762'}[release]
     old = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
     pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
     out = {}
@@ -28,6 +31,8 @@ def additions(release='R761'):
             continue
         index, printed = PLACEMENTS[release][code]
         gap = old[code]
+        if release == 'R763' and (row['grade'], row['end_grade']) != (R763_GRADES[code],) * 2:
+            raise ValueError(f'{code}: unexpected R763 textbook grade')
         pair = [f"{gap['topic']}.{release.lower()}-p{printed}-{mode}" for mode in ('basic', 'transfer')]
         if (code in out or row['index'] != index or row['printed'] != printed
                 or (row['topic'], row['name'], row['volume'], row['subject']) !=
@@ -62,8 +67,14 @@ def _without(release, code, topic, books):
     return books[:index] + books[index + 1:]
 
 
+def before_r763(code, topic):
+    # V182 and V199 are the 2017 and 2022 books for one topic. Undo
+    # their separate, indexed pairs in reverse order for either lookup.
+    return _without('R763', 'V182' if code == 'V199' else code, topic, topic['editions'])
+
+
 def before_r762(code, topic):
-    return _without('R762', code, topic, topic['editions'])
+    return _without('R762', 'V199' if code == 'V182' else code, topic, before_r763(code, topic))
 
 
 def before_r761(code, topic):

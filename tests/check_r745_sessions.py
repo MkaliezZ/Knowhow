@@ -34,7 +34,9 @@ R761 = {'V091': ('思想政治', 57), 'V092': ('思想政治', 8), 'V094': ('思
 R762 = {'V181': ('科学', 23), 'V186': ('科学', 45), 'V188': ('科学', 13),
         'V191': ('科学', 19), 'V199': ('科学', 66), 'V200': ('科学', 84),
         'V218': ('艺术', 56), 'V219': ('艺术', 96), 'V221': ('艺术', 76)}
-CURRENT_GAPS = 177
+R763 = {'V009': ('体育与健康', 56, 10), 'V095': ('思想政治', 28, 10),
+        'V182': ('科学', 11, 3), 'V183': ('科学', 24, 3), 'V187': ('科学', 45, 2)}
+CURRENT_GAPS = 172
 
 
 def partition():
@@ -70,7 +72,7 @@ def partition_books(release, old):
     batch = ROOT / 'handoff' / release
     pages = read(batch / 'pages.json')
     alt_file = batch / 'alternates.json'
-    if release in ('R761', 'R762'):
+    if release in ('R761', 'R762', 'R763'):
         if alt_file.exists():
             raise ValueError(f'{release} has no alternate volumes')
         alternates = []
@@ -91,13 +93,21 @@ def partition_books(release, old):
             or any(prior[code]['kind'] != 'partial' for code in resolved)):
         raise ValueError('R761 must close only eight partial placements from the R754 snapshot')
     if release == 'R762' and (
-            len(old) != 186 or len(prior) != 186 or len(remaining) != CURRENT_GAPS
+            len(old) != 186 or len(prior) != 186 or len(remaining) != 177
             or {r['id']: (r['subject'], r['printed']) for r in pages} != R762
             or any(prior[code]['kind'] != 'partial' for code in resolved)
             or any(row['new'] is not True or row['questions'] != [
                 f"{row['topic']}.r762-p{row['printed']}-{mode}" for mode in ('basic', 'transfer')
             ] for row in pages)):
         raise ValueError('R762 must close nine partial placements with new original-book pairs')
+    if release == 'R763' and (
+            len(old) != 177 or len(prior) != 177 or len(remaining) != CURRENT_GAPS
+            or {r['id']: (r['subject'], r['printed'], r['grade']) for r in pages} != R763
+            or any(prior[code]['kind'] != 'partial' for code in resolved)
+            or any(row['grade'] != row['end_grade'] or row['new'] is not True or row['questions'] != [
+                f"{row['topic']}.r763-p{row['printed']}-{mode}" for mode in ('basic', 'transfer')
+            ] for row in pages)):
+        raise ValueError('R763 must close five single-grade placements with new original-book pairs')
     for row in pages + alternates:
         code = row['id']
         before = prior[code]
@@ -133,10 +143,11 @@ def check_coverage(executable, extra_books=()):
             or {r['id'] for r in other} != {'V021', 'V026', 'V028'}):
         raise ValueError('Unexpected R754 original or alternate book')
     _, closed, _, r761 = partition_books('R761', r754)
-    _, latest, _, remaining = partition_books('R762', r761)
+    _, diagrams, _, r762 = partition_books('R762', r761)
+    _, latest, _, remaining = partition_books('R763', r762)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
-    count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, latest)))
+    count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams, latest)))
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -152,7 +163,7 @@ def check_coverage(executable, extra_books=()):
     if len(pages) != 9 or {row['id'] for row in pages} != PRINTED.keys():
         raise ValueError('Expected the nine resolved R745 placements')
     for row in (pages + additions + original + alternate + new_pages + new_alternates
-                + resolved + alternates + later + other + closed + latest + list(extra_books)):
+                + resolved + alternates + later + other + closed + diagrams + latest + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']

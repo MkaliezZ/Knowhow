@@ -1231,6 +1231,21 @@
             "pe.senior-compare-food-labels-and-storage-for-school-activities.r692-e186-basic",
             "pe.senior-compare-food-labels-and-storage-for-school-activities.r692-e186-transfer"
           ]
+        },
+        {
+          "name": "粤教版高中体育与健康（2019）",
+          "volume": "必修全一册",
+          "grade": 10,
+          "band": "高中",
+          "unit": "第二章 健康教育",
+          "chapter": "第二节 吃动平衡 · 印刷第56页 · 从巧克力标签分辨每包能量与储存证据",
+          "location": "印刷第56页（平台第63图）。页下方的巧克力标签按每包装和每100克分别列示。每包平均43克，能量989千焦，每100克能量2301千焦。书中只截取营养标签。活动物资核查表和批次记录由题目另给，不据能量数值判断食品能否发放。",
+          "reference": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ff95c2f5-7739-4713-ba7a-286a65d5fef8.t/zh-CN/1787023140714/transcode/image/63.jpg",
+          "reader": "https://book.gjs.cn/index_000.html?from=timeline",
+          "diagnostic_questions": [
+            "pe.senior-compare-food-labels-and-storage-for-school-activities.r763-p56-basic",
+            "pe.senior-compare-food-labels-and-storage-for-school-activities.r763-p56-transfer"
+          ]
         }
       ]
     },
@@ -14346,6 +14361,38 @@
       "correct": 1,
       "hint": "距离不同要用距离除以时间，并比较两次相同路段。",
       "feedback": "中段两次均为每秒5米，前段用时也未变。最后10米从10÷2.0变为10÷2.5，即每秒5米降到4米，值得先复核末段表现。"
+    },
+    {
+      "id": "pe.senior-compare-food-labels-and-storage-for-school-activities.r763-p56-basic",
+      "topic": "pe.senior-compare-food-labels-and-storage-for-school-activities",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "活动物资表要填“每包能量”和“储存要求”。巧克力标签左侧写每包平均43克、能量989千焦，右侧写每100克能量2301千焦。仅凭这部分标签，应怎样填？",
+      "options": [
+        "每包989千焦，储存要求还要查完整包装上的说明。",
+        "每包2301千焦，储存要求还要另查。",
+        "每包989千焦，没有看到储存要求就填“无要求”。"
+      ],
+      "correct": 0,
+      "hint": "看清每个数字对应的分量，也看看截图里有哪些栏目。",
+      "feedback": "989千焦对应整包，2301千焦对应100克。营养表截图没有展示储存要求，不能把没看到的内容填成“无要求”。"
+    },
+    {
+      "id": "pe.senior-compare-food-labels-and-storage-for-school-activities.r763-p56-transfer",
+      "topic": "pe.senior-compare-food-labels-and-storage-for-school-activities",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "两批巧克力的标签都写每包平均43克、能量989千焦。小组已抄下完整包装上的储存要求。甲批有从收货到活动当天的储存记录，乙批只有同一张营养表照片。要核对乙批是否按要求储存，还缺什么？",
+      "options": [
+        "乙批每100克的能量，拿它和每包能量换算。",
+        "甲批完整的储存记录，再抄给乙批使用。",
+        "乙批同一时段的实际储存记录，用来逐项对照包装要求。"
+      ],
+      "correct": 2,
+      "hint": "相同的标签能说明两批货经历了相同的储存过程吗？",
+      "feedback": "营养数值相同，只说明所列项目相同。核查实际储存情况要认准批次和时段，不能用甲批的记录替代乙批。"
     }
   ]
 }

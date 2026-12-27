@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R762 (development)
+## Current status · R763 (development)
 
-The core graph contains **27,434 topics**, **156,962 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 522 diagnostic questions.
+The core graph contains **27,434 topics**, **156,962 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 524 diagnostic questions.
+
+**R763 reading evidence in pictures and tables** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R763/Knowhow-R763-handoff.zip) · [Guide](handoff/R763/README.md) · [Textbook page index](handoff/R763/review.csv) · [Open references](handoff/R763/remaining.csv)
+
+**Five pairs, 10 new questions**. Three science pairs explore digestion, filter paper and water flow. All 45 registered topics in the Grade 2 and Grade 3 first-semester PEP/Hubei science books for the 2017 curriculum now have practice in the same volume. Upper secondary students read a nutrition label in health education and a credit report in politics. [Open references](handoff/R763/remaining.json) fell from 177 to 172, including 94 in science, geography, computing, biology and chemistry. English and mathematics are unchanged.
+
+Extract the ZIP and open `index.html`. Search for V187 and open `channel.html`. Choose where to place the cup. Move the flag, then reverse the slope to see which change affects the water flow. Share just the `student` folder with learners.
 
 **R762 reading diagrams in science and the arts** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R762/Knowhow-R762-handoff.zip) · [Guide](handoff/R762/README.md) · [Textbook page index](handoff/R762/review.csv) · [Open references](handoff/R762/remaining.csv)
 
@@ -379,6 +385,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R763 handoff](handoff/R763/README.md) · [Pictures and tables workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R763/Knowhow-R763-handoff.zip)
 - [R762 handoff](handoff/R762/README.md) · [Science and arts workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R762/Knowhow-R762-handoff.zip)
 - [R761 handoff](handoff/R761/README.md) · [Original-edition workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R761/Knowhow-R761-handoff.zip)
 - [R760 handoff](handoff/R760/README.md) · [Science and cross-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R760/Knowhow-R760-handoff.zip) · [Textbook page index](handoff/R760/review.csv) · [Geography sources](handoff/R760/geography.csv)

@@ -1,6 +1,6 @@
 # 普通高中思想政治七册学生用书原页选练
 
-七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。七册共有 150 条配题记录。同册的原课名和页内任务若指向同一组题，只计一次，各册合计 147 组。《政治与法治》第 104 页和《法律与生活》第 99 页共用一组题，跨册按题号去重后为 146 组。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
+七册学生用书共 58 个编号课次，每课至少有一项能从教材原页进入的练习。七册共有 151 条配题记录。同册的原课名和页内任务若指向同一组题，只计一次，各册合计 148 组。《政治与法治》第 104 页和《法律与生活》第 99 页共用一组题，跨册按题号去重后为 147 组。用课文中的概念或证据方法解答基础题，再把方法用于另一则材料。
 
 表中“首批活动”保留最初 110 个入口的统计，含《哲学与文化》第 13、18 页两项另以“人教版普通高中思想政治（必修支撑页）”登记的活动。后三列按当前统编版登记统计，末列按册次和知识点去重，同一知识点在不同册次分别计数。
 
@@ -11,13 +11,13 @@ R746 只在七册索引中新增 V097。同期的全国人大常委会公报和�
 | 册次 | 编号课次 | 首批活动 | 配题记录 | 册内去重题组 | 已配题知识点／登记知识点 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [必修1 中国特色社会主义](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=c7c07640-970b-4def-814a-0f77eba4a2d9&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 6 | 6 | 6 | 6/6 |
-| [必修2 经济与社会](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 11 | 36 | 34 | 33/36 |
+| [必修2 经济与社会](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=e36cf7c0-c787-4b34-ba7a-84a78baac331&catalogType=tchMaterial&subCatalog=dzjc) | 4 | 11 | 37 | 35 | 34/36 |
 | [必修3 政治与法治](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=507cf8b4-327e-41ad-9f6d-babb59f5eef1&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 | 26 | 26 | 26/26 |
 | [必修4 哲学与文化](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=561cdda2-8f90-4b13-b987-8d8c3bb9e554&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 20 | 18 | 18 | 18/18 |
 | [选择性必修1 当代国际政治与经济](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9cee6cbd-4ce9-43a2-b884-895dafd832af&catalogType=tchMaterial&subCatalog=dzjc) | 9 | 14 | 14 | 14 | 14/14 |
 | [选择性必修2 法律与生活](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=acc5bf16-92b5-47c7-b57b-b7f4eb5f2199&catalogType=tchMaterial&subCatalog=dzjc) | 10 | 20 | 25 | 24 | 24/25 |
 | [选择性必修3 逻辑与思维](https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=33a1cf09-b3e4-4874-95f4-25d38a5847c3&catalogType=tchMaterial&subCatalog=dzjc) | 13 | 25 | 25 | 25 | 25/25 |
-| **合计** | **58** | **110** | **150** | **147** | **146/150** |
+| **合计** | **58** | **110** | **151** | **148** | **147/150** |
 
 ## 必修1 中国特色社会主义
 
@@ -53,6 +53,7 @@ R746 只在七册索引中新增 V097。同期的全国人大常委会公报和�
 | 第二课 我国的社会主义市场经济体制 | [第 24 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=29) | 把财政收入、预算安排和实际支出分别列账 |
 | 第二课 我国的社会主义市场经济体制 | [第 25 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=30) | 按实施主体及措施区分货币政策与商业银行信贷 |
 | 综合探究 构建高水平社会主义市场经济体制 | [第 28 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/33.jpg) | 用履约与公开记录核查企业诚信 |
+| 综合探究 构建高水平社会主义市场经济体制 | [第 28 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=33) | [V095](../../handoff/R763/pages.json) 用个人信用报告中的欠税记录与题设价签、购物小票和补缴回执对读，供高三辨认货币职能 |
 | 第三课 我国的经济发展 | [第 32 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=37) | 对照教材家乡调查，用同口径指标解释发展质量 |
 | 第三课 我国的经济发展 | [第 36 页](https://jks-ai.bdfz.net/pdf/e36cf7c0-c787-4b34-ba7a-84a78baac331#page=41) | 用使用次数与维护资料比较消费选择 |
 | 第三课 我国的经济发展 | [第 39 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/e36cf7c0-c787-4b34-ba7a-84a78baac331.t/zh-CN/1787023159040/transcode/image/44.jpg) | 追踪生产方式变化对投入配置的影响 |
