@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 import unittest
 
+from r761_placements import before_r788
+
 ROOT = Path(__file__).resolve().parents[1]
 HANDOFF = ROOT / 'handoff'
 # Year, Xinhua HTML line, newspaper HTML line, offset in normalized PDF, character count.
@@ -65,7 +67,7 @@ class DomesticPages(unittest.TestCase):
             self.assertEqual((old['topic'], old['printed'], old['questions']), (row['topic'], overseas, row['questions']))
             topic = topics[row['topic']]
             self.assertEqual(topic['grade'], 10)
-            original, = [e for e in topic['editions'] if (e['name'], e['volume']) == (row['edition'], row['volume'])]
+            original, = [e for e in before_r788(topic) if (e['name'], e['volume']) == (row['edition'], row['volume'])]
             self.assertEqual(original['reference'], row['reference'])
             self.assertFalse(original.get('diagnostic_questions'))
             paired, = [e for e in topic['editions'] if e.get('diagnostic_questions') == row['questions']]

@@ -5,6 +5,7 @@ from pathlib import Path
 import unittest
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -64,7 +65,7 @@ class BiologyReadings(unittest.TestCase):
             code, before, after = row['id'], row['before'], row['after']
             with self.subTest(code=code):
                 self.assertEqual(row['topic'], self.gaps[code]['topic'])
-                self.assertEqual(after, self.topics[row['topic']]['editions'][WEB[code][1]])
+                self.assertEqual(after, before_r788(self.topics[row['topic']])[WEB[code][1]])
                 self.assertIn(WEB[code][2], after['location'])
                 self.assertNotEqual(before['location'], after['location'])
                 self.assertEqual(after, dict(before, location=after['location'], diagnostic_questions=self.pairs[code]))

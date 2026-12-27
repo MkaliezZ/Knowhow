@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 import unittest
 
+from r761_placements import before_r788
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R781'
@@ -57,7 +59,7 @@ class MarinePages(unittest.TestCase):
             pair = {k: self.items[k] for k in old['questions']}
             self.assertTrue(set(pair).isdisjoint(self.new))
             self.assertEqual(len(pair), 2)
-            original, = [e for e in self.topics[old['topic']]['editions']
+            original, = [e for e in before_r788(self.topics[old['topic']])
                          if e.get('diagnostic_questions') == old['questions']]
             self.assertEqual(original['reference'], old['reference'])
             self.assertIn('官方网页原节', original['location'])

@@ -8,6 +8,8 @@ from pathlib import Path
 import re
 import unittest
 
+from r761_placements import before_r788
+
 ROOT = Path(__file__).resolve().parents[1]
 LOCAL = os.environ.get('R782_EVIDENCE')
 HOST = 'https://web.archive.org/web/'
@@ -93,7 +95,7 @@ class ColorArticle(unittest.TestCase):
         r = self.row
         subject = load('content/subjects/geography.json')
         topic, = [t for t in subject['topics'] if t['id'] == r['topic']]
-        book, = [e for e in topic['editions'] if e.get('reference') == r['reference']]
+        book, = [e for e in before_r788(topic) if e.get('reference') == r['reference']]
         self.assertEqual(book['diagnostic_questions'], r['questions'])
         self.assertEqual((book['name'], book['volume'], book['reference']), (r['edition'], r['volume'], r['reference']))
         self.assertEqual((topic['grade'], book['grade'], r['grade']), (12, 12, 12))

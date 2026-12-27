@@ -6,6 +6,7 @@ from pathlib import Path
 import unittest
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -73,7 +74,7 @@ class GeographyReadingsR756(unittest.TestCase):
                 self.assertEqual((row['grade'], row['end_grade'], row['topic_grade'], item['grade']), (12,) * 4)
                 self.assertEqual(old['kind'], 'index' if code == 'V055' else 'web')
                 self.assertTrue(all(s['printed'] is None and s['pdf'] is None for s in old['sources']))
-                editions = item['editions']
+                editions = before_r788(item)
                 keys = [f"{item['id']}.{suffix}-{s}" for s in ('basic', 'transfer')]
                 original, = [e for e in editions[:index] if e.get('diagnostic_questions') == keys]
                 self.assertEqual((original['name'], original['volume'], original['reference']),

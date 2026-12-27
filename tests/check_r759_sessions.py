@@ -14,7 +14,7 @@ from check_r740_sessions import start
 from check_r745_sessions import CURRENT_GAPS, ROOT, check_coverage, page_records, read
 from check_r770_sessions import before_r770
 from page_reference import has_page
-from r761_placements import before_r775
+from r761_placements import before_r775, before_r788
 
 
 BATCH = ROOT / 'handoff/R759'
@@ -117,7 +117,7 @@ def check_paper(api, topic, paper, gap):
     search(api, dict(scope, unit=paper['unit']), topic['id'], PEER)
     search(api, scope_for(other, peer), PEER)
     original = topic['editions'][0]
-    prior = before_r770('V140', topic['id'], original)
+    prior = before_r770('V140', topic['id'], before_r788(topic)[0])
     archived, = [r for r in read(BATCH / 'biology.json') if r['id'] == 'V140']
     if (prior != archived['after'] or prior['reference'] != gap['reference']
             or prior['chapter'] != 'PCR Tests · What are PCR tests?'

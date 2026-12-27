@@ -1,0 +1,108 @@
+[
+  {
+    "id": "V036",
+    "topic": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+    "index": 2,
+    "reference": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+    "reader": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html#printableArea",
+    "questions": [
+      "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-basic",
+      "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-transfer"
+    ],
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "title": "国际云图 · 积云说明与网页打印",
+    "version": "WMO-No. 407 2017 年版英文网页，2024-12-27 存档与现行同文。",
+    "edition": "WMO-No. 407 · 2017 Edition",
+    "locator": "WMO 2017 年版 §2.3.9.8 积云解释。先读稳定层限制与垂直发展，再读陆地、开阔海面及海岸的日变化。",
+    "reason": "第 80 行加载打印脚本，第 138–139 行指定 iframe 模式，第 365 行按钮标题含 PDF，实际打印第 377 行起的正文区域。未见出版社固定分页输出。纸本比对见 R775/cloud.json，原印本与网页版的段落次序、文字均有差异。",
+    "print_copy": "2024 年 12 月 27 日的网页与打印脚本分别和本次核验文件逐字节一致。按钮调用浏览器打印，纸张设置会影响分页。",
+    "paper_boundary": "R775/cloud.json 核对的 1956 年卷一印刷第 39 页和 1975 年卷一印刷第 48 页均属旧版。2017 年网页调整段落次序与文字，垂直发展移至日变化之前，旧页码不能沿用。",
+    "sources": [
+      {
+        "url": "https://web.archive.org/web/20241227123827id_/https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+        "file": "geo/V036-primary.html",
+        "locator": "WMO 2017 年版 §2.3.9.8 积云解释。先读稳定层限制与垂直发展，再读陆地、开阔海面及海岸的日变化。",
+        "sha256": "f75372da78b6e05eefe8c1c0bc24d5e8db687b78d9818bd983559a358ea86a2b",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+        "file": "geo/V036-reference.html",
+        "locator": "现行原网页相应段落。",
+        "sha256": "f75372da78b6e05eefe8c1c0bc24d5e8db687b78d9818bd983559a358ea86a2b",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://cloudatlas.wmo.int/scripts/jquery.PrintArea.js",
+        "file": "geo/print.js",
+        "locator": "第 1–3 行为 2.4.0 版。第 61–80 行写入 HTML 后调用浏览器窗口的 print()，第 154–171 行创建 iframe。",
+        "sha256": "3db568e74b3d55f68d4850ce56dcc142a9aaf418c66897fdc43b5bb810797ffe",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://web.archive.org/web/20241227123816id_/https://cloudatlas.wmo.int/scripts/jquery.PrintArea.js",
+        "file": "geo/print-archive.js",
+        "locator": "2024-12-27 存档的打印脚本与现行同一地址的文件逐字节相同。",
+        "sha256": "3db568e74b3d55f68d4850ce56dcc142a9aaf418c66897fdc43b5bb810797ffe",
+        "printed": null,
+        "pdf": null
+      }
+    ]
+  },
+  {
+    "id": "V142",
+    "topic": "biology.inheritance-screening-versus-confirmation-and-base-rate",
+    "index": 3,
+    "reference": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq#_53",
+    "reader": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq#_53",
+    "questions": [
+      "biology.inheritance-screening-versus-confirmation-and-base-rate.r294-nci-basic",
+      "biology.inheritance-screening-versus-confirmation-and-base-rate.r294-nci-transfer"
+    ],
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "title": "Cancer Screening Overview (PDQ®) · Patient Version",
+    "version": "NBK66011.10",
+    "author": "PDQ Screening and Prevention Editorial Board",
+    "updated": "2023-10-20",
+    "pmid": "26389447",
+    "method": "分别从第一个 h2 起按二级标题取七节，到第八节 About This PDQ Summary 为止，排除第八节。去除标签，解码 HTML 实体并移除空白。去掉 NCI 的一次 GotoHealthProfessionalVersion，将 Bookshelf 的六次 KeyPointsforThisSection 统一为 KeyPoints。保留大小写、数字、符号，按 UTF-8 计算 SHA-256。",
+    "characters": 17247,
+    "sha256": "cce9a5deb390ca337d245cf1a61478db8c509430472af9fc7dc313ae491f4939",
+    "note": "关于摘要、引用格式和版权说明不计。Bookshelf 另列网络引用和版权说明，NCI 另有导航。打印视图仍为 HTML，未列原件固定页码。2017 年对应 NBK66011.5，旧文件不能给此修订版补页。",
+    "sources": [
+      {
+        "url": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq#_53",
+        "file": "bioweb/V142.html",
+        "sha256": "f9ce0521b3ebc4638695b7eaf51dc100d0cccf12d45f61461e286adcb03c67df",
+        "locator": "NCI 英文患者版，假阳性小节",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK66011/?report=reader#CDR0000453888__53",
+        "file": "bioweb/reader.html",
+        "sha256": "5f1db000defa250a426d0b959acb8fc8c1bb83c079bc24ac8697de4df64ec4f2",
+        "locator": "NLM Bookshelf 阅读视图，文末 Version History",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK66011/?report=printable#CDR0000453888__53",
+        "file": "bioweb/PrintView.html",
+        "sha256": "0c2d95e6ae69c1b775a8b05743181fd373cdc4e885ba01d6c7bbf27f0fe06a4e",
+        "locator": "NLM Bookshelf Print View，原 HTML 中保留相同正文段落标识",
+        "printed": null,
+        "pdf": null
+      }
+    ],
+    "locator": "患者版假阳性小节。NCI 页面使用 _53，Bookshelf 两种视图使用 CDR0000453888__53。",
+    "reason": "NCI 患者版与 NLM Bookshelf 阅读、打印视图的七节正文按下述规则对读一致。Print View 输出 HTML，未提供出版方固定页码。"
+  }
+]

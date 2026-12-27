@@ -300,6 +300,8 @@ R784_UNITS = {
 @cache
 def _locations(release):
     """Pin pre-update entries, including the explicit unit and lesson corrections."""
+    if release == 'R788':
+        return _web_r788()
     count, topics, digest = {
         'R784': (284, 245, 'd9e8a97cf897584f07e318d79831c35abe48451e17a871d75540b4ca7dbbdb7a'),
         'R785': (64, 64, '0e8335e3eecb97cb4d63ea9f1bd104eb4fd9c77a30dfda0241d418114dc95ca0'),
@@ -363,8 +365,40 @@ def journal_r785():
     return row
 
 
+def _web_r788():
+    """Freeze the exact indexed web changes, including both readings of a shared topic."""
+    rows = json.loads((HANDOFF / 'R788/changes.json').read_bytes())
+    prior = sorted((r['topic'], r['index'], r['previous']) for r in rows)
+    baseline = json.dumps(prior, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
+    if sha256(baseline.encode()).hexdigest() != '58755d42235d92b1d0fc4e92a8e998ea3b486cf989271db36e6690361ed747f6':
+        raise ValueError('R788 previous entries do not match the R787 catalogue')
+    anchors = {r['id']: r for r in json.loads((HANDOFF / 'R788/anchors.json').read_bytes())}
+    changes = {}
+    for row in rows:
+        code, key, index = row['id'], row['topic'], row['index']
+        old, new = row['previous'], row['current']
+        anchor = anchors[code]
+        expected = dict(old, reader=anchor['reader'])
+        if row['subject'] == '思想政治' and not old.get('diagnostic_questions'):
+            pair = [f'{key}.r788-{code.lower()}-{mode}' for mode in ('basic', 'transfer')]
+            expected.update(location=new['location'], diagnostic_questions=pair)
+        entries = changes.setdefault(key, {})
+        if (index in entries or new == old or new != expected
+                or (anchor['topic'], anchor['index'], anchor['subject']) != (key, index, row['subject'])
+                or (anchor['reference'], anchor['questions']) != (old['reference'], new['diagnostic_questions'])):
+            raise ValueError(f'{key}: invalid R788 reading at {index}')
+        entries[index] = (old, new)
+    return changes
+
+
+def before_r788(topic):
+    books = topic['editions'].copy()
+    _restore_locations('R788', topic['id'], books)
+    return books
+
+
 def before_r787(topic):
-    return _without_readings('R787', topic, topic['editions'].copy())
+    return _without_readings('R787', topic, before_r788(topic))
 
 
 def before_r786(topic):

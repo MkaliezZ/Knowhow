@@ -9,6 +9,7 @@ import unittest
 from zipfile import ZipFile
 
 from test_r771_workbook import plain, table
+from r761_placements import before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -78,7 +79,7 @@ class Workbook(unittest.TestCase):
             section, subject, page, leaf, _ = GROUPS[code]
             row = self.rows[code]
             topic = self.topics[row['topic']]
-            placement = topic['editions'][row['index']]
+            placement = before_r788(topic)[row['index']]
             self.assertEqual((row['subject'], row['printed'], row['leaf']), (subject, page, leaf))
             self.assertEqual((row['grade'], row['end_grade'], topic['grade'], placement['grade']), (12,) * 4)
             for k in ('name', 'volume', 'reference', 'reader', 'location', 'chapter'):

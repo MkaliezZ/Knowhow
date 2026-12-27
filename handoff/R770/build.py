@@ -17,6 +17,7 @@ STEMS = {'生物': 'biology', '化学': 'chemistry', '科学': 'science',
          '地理': 'geography', '信息科技': 'information-technology-senior'}
 RAW = 'https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R770/'
 sheet = run_path(str(HERE.parent / 'R745/build.py'))['sheet']
+from r761_placements import before_r788
 
 
 def read(path):
@@ -54,7 +55,7 @@ def selections():
                     or t['title'] != p['title'] or t['grade'] != p['grade'] or len(pair) != 2):
                 raise ValueError('Unexpected source or placement ' + code)
             # Some chapters use a single URL more than once. Bind by question IDs as well.
-            books = [b for b in t['editions'] if b['name'] == old['edition'] and b['volume'] == old['volume']
+            books = [b for b in before_r788(t) if b['name'] == old['edition'] and b['volume'] == old['volume']
                      and b.get('reference') == p['reference'] and b.get('diagnostic_questions') == pair
                      and b['grade'] == p['grade']]
             if not books or (code in additions and books != [additions[code]['after']]):

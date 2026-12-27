@@ -7,7 +7,7 @@ from pathlib import Path
 
 from check_r745_sessions import ROOT, exercise, page_records, partition_books, read
 from page_reference import has_page, page_numbers
-from r761_placements import additions, before_r778
+from r761_placements import additions, before_r778, before_r788
 
 
 HERE = ROOT / 'handoff/R778'
@@ -35,7 +35,7 @@ def records():
         book = topic['editions'][row['index']]
         previous = before_r778(topic)
         encoded = json.dumps(previous, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
-        if (previous != topic['editions'][:6] or sha256(encoded).hexdigest() != digest
+        if (previous != before_r788(topic)[:6] or sha256(encoded).hexdigest() != digest
                 or topic['title'] != row['title'] or topic['subject'] != row['subject']
                 or (topic['grade'], book['grade'], row['topic_grade']) != (12, 12, 12)
                 or not any(b['reference'] == gap['reference'] and not has_page(b) for b in previous)):

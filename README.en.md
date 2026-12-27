@@ -19,15 +19,21 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R787 (development)
+## Current status · R788 (development)
 
-The core graph contains **27,434 topics**, **157,042 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 552 diagnostic questions.
+The core graph contains **27,434 topics**, **157,042 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R788 Source readings across six subjects** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R788/Knowhow-R788-handoff.zip) · [Guide](handoff/R788/README.md) · [Source passages](handoff/R788/readings.csv) · [Curriculum links](handoff/R788/standards.csv)
+
+**64 sets and 128 questions cover all 44 STEM web readings on the review list.** Unzip the workbook, open `index.html` and search for `V052`. Why does vegetation appear red in this satellite image? Check which band the legend assigns to the red channel, then compare the reflectance values for two pixels. Teachers can open the same set in `teacher.html` and follow the link to NASA’s explanation.
+
+The workbook uses 98 existing questions and adds 30 for 15 high school politics readings. The full collection now has **194,685** diagnostic questions. Web links point to sections or phrases. [Printed-page verification](handoff/R785/remaining.csv) is still open for 143 entries, including 87 in STEM. English and mathematics are unchanged.
 
 **R787 Science and information technology** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R787/Knowhow-R787-handoff.zip) · [Guide](handoff/R787/README.md) · [Book pages and classroom examples](handoff/R787/readings.csv) · [Curriculum links](handoff/R787/standards.csv)
 
 **15 new sets pair 30 questions with five science textbooks and one high school computing teacher guide.** Unzip the workbook, open `index.html` and search for `V158`. If you cover the lower light in front of a pinhole, which spot disappears from the screen? The teacher view traces the light paths using page 23 of the Wuhan Grade 8 science textbook and page 36 of the science curriculum standard.
 
-The full collection has **194,655** diagnostic questions. The new readings have their own entries. The original curriculum notes and student web lessons remain in place. [Edition-specific gaps](handoff/R785/remaining.csv) remain at 143, including 87 in STEM. [Source checks](handoff/R787/source-checks.json) cover the two Shanghai computing electives, the geography tide diagram and other leads. English and mathematics are unchanged.
+R787 brought the full collection to **194,655** diagnostic questions. The new readings have their own entries. The original curriculum notes and student web lessons remain in place. [Edition-specific gaps](handoff/R785/remaining.csv) remain at 143, including 87 in STEM. [Source checks](handoff/R787/source-checks.json) cover the two Shanghai computing electives, the geography tide diagram and other leads. English and mathematics are unchanged.
 
 **R786 Primary science lessons and senior high history readings** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R786/Knowhow-R786-handoff.zip) · [Guide](handoff/R786/README.md) · [191 science lessons](handoff/R786/lessons.csv) · [Reading and practice pages](handoff/R786/readings.csv) · [Source files and checksums](handoff/R786/sources.json)
 
@@ -529,6 +535,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R788 handoff](handoff/R788/README.md) · [Source readings across six subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R788/Knowhow-R788-handoff.zip) · [Question sets](handoff/R788/review.csv) · [Source passages](handoff/R788/readings.csv) · [Curriculum links](handoff/R788/standards.csv)
 - [R787 handoff](handoff/R787/README.md) · [Science and information technology](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R787/Knowhow-R787-handoff.zip) · [Question sets](handoff/R787/review.csv) · [Curriculum links](handoff/R787/standards.csv) · [Source checks](handoff/R787/source-checks.json)
 - [R786 handoff](handoff/R786/README.md) · [Primary science and history](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R786/Knowhow-R786-handoff.zip) · [Question sets](handoff/R786/review.csv) · [Curriculum links](handoff/R786/standards.csv) · [IT textbook search](handoff/R786/it.json)
 - [R785 handoff](handoff/R785/README.md) · [Chemistry and science readings](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R785/Knowhow-R785-handoff.zip) · [Question sets](handoff/R785/review.csv) · [Curriculum links](handoff/R785/standards.csv) · [Tide images](handoff/R785/tide.json)

@@ -4,7 +4,7 @@ from pathlib import Path
 
 from check_r745_sessions import ROOT, exercise, page_records, partition_books, read
 from page_reference import has_page
-from r761_placements import R767_BOOKS, before_r767
+from r761_placements import R767_BOOKS, before_r767, before_r788
 
 
 HERE = ROOT / 'handoff/R767'
@@ -77,7 +77,8 @@ def records():
                     or book['diagnostic_questions'] != pair or key not in clause['topics']
                     or not set(pair) <= set(clause['questions']) or len(pair) != 2):
                 raise ValueError(f'{code}: unpaginated source, grade, pool or clause changed')
-            if code != 'V206' and (row['original']['reader'] != book['reader']
+            old = before_r788(topic)[topic['editions'].index(book)]
+            if code != 'V206' and (row['original']['reader'] != old['reader']
                                    or pair != [key + '.q1', key + '.q2']):
                 raise ValueError(f'{code}: wrong student activity or pair')
             if code in ('V014', 'V015', 'V206') and 'diagnostic_questions' in before_r767(code, topic)[2]:

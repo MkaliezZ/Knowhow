@@ -18,7 +18,7 @@ from check_r729_sessions import reject
 from check_r739_sessions import reject_answer
 from check_r745_sessions import check_coverage, page_records, partition_books
 from page_reference import has_page
-from r761_placements import R775_BOOKS, before_r775
+from r761_placements import R775_BOOKS, before_r775, before_r788
 
 
 HERE = ROOT / 'handoff/R775'
@@ -66,7 +66,7 @@ def records():
             topic, gap = topics[key], prior[code]
             before = before_r775(code, topic)
             snapshot = json.dumps(before, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
-            if (len(before) != row['index'] or before != topic['editions'][:row['index']]
+            if (len(before) != row['index'] or before != before_r788(topic)[:row['index']]
                     or sha256(snapshot.encode()).hexdigest() != digest
                     or not any(b['reference'] == gap['reference'] and not has_page(b)
                                and b.get('diagnostic_questions') for b in before)):

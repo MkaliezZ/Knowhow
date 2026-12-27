@@ -6,6 +6,7 @@ from pathlib import Path
 import unittest
 
 from page_reference import has_page
+from r761_placements import before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -56,7 +57,7 @@ class MobileR767(unittest.TestCase):
                 self.assertIs(row['counts_as_original_page'], False)
                 self.assertEqual((gap['kind'], gap['reference'], gap['topic']), ('web', orig['url'], row['topic']))
                 topic = topics[row['topic']]
-                book, = [e for e in topic['editions'] if e['reference'] == orig['url']]
+                book, = [e for e in before_r788(topic) if e['reference'] == orig['url']]
                 self.assertFalse(has_page(book))
                 self.assertEqual((topic['title'], topic['grade'], row['grade'], book['grade']),
                                  (row['title'], 12, 12, 12))

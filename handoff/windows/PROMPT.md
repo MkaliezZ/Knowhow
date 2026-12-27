@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R787 科学与信息科技对读](../R787/README.md)。执行 `python -B handoff/R787/build.py` 和 `python -B tests/check_r787_sessions.py target/release/jenny-knowledge.exe`，核对 15 组 30 题。V167 的分类规则来自题设，V016 的页码来自教师指南。
+> 当前主分支先读 [R788 六科原文阅读与练习](../R788/README.md)。执行 `python -B handoff/R788/build.py` 和 `python -B tests/check_r788_sessions.py target/release/jenny-knowledge.exe`，核对 64 组 128 题及重启后续答。抽查 V052 图例、V103 的两个比较基数，网页正文不得计作印刷页。
+
+> 上一批见 [R787 科学与信息科技对读](../R787/README.md)。执行 `python -B handoff/R787/build.py` 和 `python -B tests/check_r787_sessions.py target/release/jenny-knowledge.exe`，核对 15 组 30 题。V167 的分类规则来自题设，V016 的页码来自教师指南。
 
 > 上一批见 [R786 小学科学逐课练习与高中历史读本](../R786/README.md)。执行 `python -B handoff/R786/build.py` 和 `python -B tests/check_r786_sessions.py target/release/jenny-knowledge.exe`。核对 539 处位置和 33 组实测练习。打开教师版，选五年级下册，分开搜索印刷第 8 页和 PDF 第 8 页，再检查 H5-09 的课次。V205 和两册沪科教版选修教材继续待核。
 

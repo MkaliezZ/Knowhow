@@ -11,6 +11,8 @@ import re
 import unittest
 from urllib.parse import unquote, urlsplit
 
+from r761_placements import before_r788
+
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCAL = os.environ.get('R777_EVIDENCE')
@@ -50,7 +52,7 @@ class Classics(unittest.TestCase):
                 self.assertEqual((row['topic'], row['previous']), (old['topic'], old['reference']))
                 self.assertEqual(row['previous_status'], 404 if code == 'V086' else 200)
                 topic = topics[row['topic']]
-                edition, = [e for e in topic['editions']
+                edition, = [e for e in before_r788(topic)
                             if (e['name'], e['volume']) == (old['edition'], old['volume'])]
                 self.assertEqual(topic['subject'], '思想政治')
                 self.assertFalse(edition.get('diagnostic_questions'))

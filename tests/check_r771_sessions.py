@@ -6,7 +6,7 @@ from pathlib import Path
 
 from check_r745_sessions import ROOT, exercise, page_records, partition_books, read
 from page_reference import has_page
-from r761_placements import R771_WEB, before_r771
+from r761_placements import R771_WEB, before_r771, before_r788
 
 
 HERE = ROOT / 'handoff/R771'
@@ -60,7 +60,7 @@ def records():
         if code in R771_WEB:
             book = topic['editions'][index]
             src, = row['sources']
-            if (gap not in remaining or book != dict(web, diagnostic_questions=pair)
+            if (gap not in remaining or before_r788(topic)[index] != dict(web, diagnostic_questions=pair)
                     or (row['topic'], row['subject'], row['title']) != (topic['id'], topic['subject'], topic['title'])
                     or (row['topic_grade'], row['end_grade'], row['index']) != (12, 12, index)
                     or any(row[k] != web[k] for k in web)

@@ -11,6 +11,7 @@ import unittest
 
 from check_r770_sessions import before_r770
 from page_reference import has_page, page_numbers
+from r761_placements import before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -68,7 +69,7 @@ class PublicReadingsR759(unittest.TestCase):
                 self.assertEqual((change['index'], change['topic'], old['kind']), (index, old['topic'], 'web'))
                 self.assertEqual((before['name'], before['volume'], before['grade'], before['reference']),
                                  (old['edition'], old['volume'], grade, old['reference']))
-                entry = self.topics[old['topic']]['editions'][index]
+                entry = before_r788(self.topics[old['topic']])[index]
                 if code in ('V129', 'V140', 'V145'):
                     entry = before_r770(code, old['topic'], entry)
                 self.assertEqual(after, entry)

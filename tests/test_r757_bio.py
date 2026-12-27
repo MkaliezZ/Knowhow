@@ -11,6 +11,7 @@ import unittest
 
 from check_r770_sessions import before_r770
 from page_reference import has_page, page_numbers
+from r761_placements import before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -75,7 +76,7 @@ class R757PublicReadings(unittest.TestCase):
                 self.assertEqual((row['subject'], row['band'], topic['source']), ('生物', '高中', STANDARD))
                 self.assertEqual((row['grade'], row['end_grade'], row['topic_grade'], topic['grade']), (grade,) * 4)
                 self.assertEqual(original['kind'], 'web')
-                old = topic['editions'][:index]
+                old = before_r788(topic)[:index]
                 if code == 'V131':
                     old[0] = before_r770(code, topic['id'], old[0])
                 snapshot = json.dumps(old, ensure_ascii=False, sort_keys=True, separators=(',', ':'))

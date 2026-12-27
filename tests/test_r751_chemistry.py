@@ -7,6 +7,7 @@ import unittest
 from urllib.parse import unquote
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -57,7 +58,7 @@ class ChemistryR751(unittest.TestCase):
                 self.assertEqual((topic['grade'], row['topic_grade'], row['grade'], row['end_grade']),
                                  (12, 12, 12, 12))
                 self.assertEqual(row['index'], index)
-                earlier = topic['editions'][:index]
+                earlier = before_r788(topic)[:index]
                 snapshot = json.dumps(earlier, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
                 self.assertEqual(sha256(snapshot.encode()).hexdigest(), PREVIOUS[code])
                 self.assertTrue(any(e['reference'] == old['source']['url'] for e in earlier))

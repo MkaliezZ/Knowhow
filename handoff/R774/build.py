@@ -48,7 +48,7 @@ def selections():
                 continue
             topic = topics[p['topic']]
             before, = [r for r in old if r['id'] == code]
-            book = topic['editions'][p['index']]
+            book = PREV['before_r788'](topic)[p['index']]
             src, c = p['sources'][0], p['standard_sources'][0]
             if (before['topic'] != topic['id'] or p['title'] != topic['title']
                     or book['grade'] != topic['grade'] or book['diagnostic_questions'] != p['questions']

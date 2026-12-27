@@ -6,6 +6,7 @@ import re
 import unittest
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,7 +66,7 @@ class EconomicReadingsR756(unittest.TestCase):
                                  ('思想政治', topic['id'], topic['title']))
                 self.assertEqual((row['grade'], row['end_grade'], row['topic_grade'], topic['grade']),
                                  (grade,) * 4)
-                original = topic['editions'][1]
+                original = before_r788(topic)[1]
                 self.assertEqual((original['name'], original['volume'], original['reference']),
                                  (old['edition'], old['volume'], old['reference']))
                 self.assertFalse(has_page(original))

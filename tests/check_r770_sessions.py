@@ -5,6 +5,7 @@ from pathlib import Path
 
 from check_r745_sessions import ROOT, exercise, read
 from page_reference import has_page
+from r761_placements import before_r788
 
 
 STANDARD = 'moe-senior-biology-2025'
@@ -45,11 +46,12 @@ def records():
         key, grade = gap['topic'], 10 if code == 'V129' else 11
         topic = topics[key]
         book, = [e for e in topic['editions'] if e.get('reference') == gap['reference']]
-        before_r770(code, key, book)
+        index = topic['editions'].index(book)
+        before_r770(code, key, before_r788(topic)[index])
         if ((gap['subject'], gap['kind'], topic['subject'], topic['source']) != ('生物', 'web', '生物', STANDARD)
                 or (book['name'], book['volume']) != (gap['edition'], gap['volume'])
                 or topic['grade'] != grade or book['grade'] != grade or 'grade_range' in book
-                or topic['editions'].index(book) != int(code == 'V143')):
+                or index != int(code == 'V143')):
             raise ValueError(f'{code}: wrong reading, grade or registration index')
         page, skill = (76, '科学探究') if level == 3 else (75, '科学思维')
         section = f'附录1 · {skill}水平{level}（第 {page} 页）'

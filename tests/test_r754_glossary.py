@@ -10,6 +10,7 @@ from unittest.mock import patch
 
 from check_r770_sessions import before_r770
 from page_reference import has_page, page_numbers
+from r761_placements import before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -96,7 +97,7 @@ class GlossaryR754(unittest.TestCase):
                                  (row['title'], '生物', 11, STANDARD))
                 self.assertEqual((row['band'], row['topic_grade'], row['grade'], row['end_grade']),
                                  ('高中', 11, 11, 11))
-                before = topic['editions'][:index]
+                before = before_r788(topic)[:index]
                 if code == 'V137':
                     # V141's MeSH reading shares the topic, but not the NHGRI volume.
                     before[0] = before_r770('V141', topic['id'], before[0])

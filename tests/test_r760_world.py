@@ -8,6 +8,7 @@ import re
 import unittest
 
 from page_reference import has_page
+from r761_placements import before_r788
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,7 +66,7 @@ class WorldR760(unittest.TestCase):
                 self.assertEqual((web['printed'], web['pdf']), (None, None))
                 self.assertEqual(web['url'], old['reference'])
                 self.assertEqual(web['excerpt']['characters'], size)
-                book, = [e for e in topic['editions'] if e.get('diagnostic_questions')
+                book, = [e for e in before_r788(topic) if e.get('diagnostic_questions')
                          and e['reference'] == web['url']]
                 self.assertFalse(has_page(book))
                 self.assertEqual((row['grade'], topic['grade'], book['grade']), (12, 12, 12))
