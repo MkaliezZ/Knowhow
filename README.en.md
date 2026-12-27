@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R781 (development)
+## Current status · R782 (development)
 
 The core graph contains **27,434 topics**, **157,034 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 552 diagnostic questions.
+
+**R782 Emulator testing and troubleshooting** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R782/Knowhow-R782-handoff.zip) · [Guide](handoff/R782/README.md) · [Troubleshooting handout and curriculum](handoff/R782/pages.json) · [Elective textbooks](handoff/R782/book.json) · [Process flows](handoff/R782/chem.json) · [Satellite imagery](handoff/R782/color.json) · [Journal abstract](handoff/R782/journal.json) · [Tide diagram bibliography](handoff/R782/lunar.json) · [Open records](handoff/R782/remaining.csv)
+
+**Two new Grade 12 information technology questions bring the full collection to 194,617 diagnostic questions.** In `emulator.html`, select “启动两边” (Start both). Do both environments respond to the startup sound request in the same way? Tap either logo and check the log for a new request. The offline simulation describes sounds in text. The page itself is silent.
+
+The new questions draw on a one-page troubleshooting handout linked from the Mobile CSP lesson 1.4 teacher guide. The student web lesson, page 8 of a Tsinghua University Press reader and four sets from R775 bring the workbook to **7 sets and 14 questions**. The handout has no printed page number. The student lesson’s pagination remains unverified. The **144 open records** include all 16 checked in this update. **88 records** are in STEM. English and mathematics are unchanged.
 
 **R781 Seamount surveys and marine news** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip) · [Guide](handoff/R781/README.md) · [Practice sets and curriculum](handoff/R781/review.csv) · [Five print sources](handoff/R781/pages.json) · [Press reports](handoff/R781/marine.json) · [Stations and dives](handoff/R781/stations.json) · [Open records](handoff/R781/remaining.csv)
 
@@ -493,6 +499,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R782 handoff](handoff/R782/README.md) · [Emulator testing and troubleshooting](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R782/Knowhow-R782-handoff.zip)
 - [R781 handoff](handoff/R781/README.md) · [Seamount surveys and marine news](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip)
 - [R780 handoff](handoff/R780/README.md) · [Forest reflectance and river water quality](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip)
 - [R779 handoff](handoff/R779/README.md) · [Geography pages and wind direction](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip)

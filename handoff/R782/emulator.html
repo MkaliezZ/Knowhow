@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>同一次点击，两种环境 · V016 离线模拟</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#153d40;--sea:#006560;--rust:#87421e;--line:#c2d7d4;--note:#4a6668}
+body{margin:0;font:16px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;background:#f1f6f4;color:var(--ink);overflow-wrap:anywhere}
+main{max-width:920px;margin:auto;padding:22px}
+nav,.controls,.heading{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+a{color:var(--sea);text-underline-offset:4px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.48rem,4vw,2.15rem);line-height:1.25;margin:17px 0 7px}
+h2{font-size:1.08rem}
+button{min-height:44px;font:inherit;color:var(--ink);padding:7px 14px;background:white;border:1px solid #8cadab;border-radius:9px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #cc5b23;outline-offset:3px}
+button:enabled:hover{box-shadow:0 0 0 2px #00877b}
+button:disabled{cursor:default}
+nav,footer,.note,#progress{font-size:.9rem;color:var(--note)}
+.note{margin-top:4px}
+.controls{justify-content:flex-start;margin:16px 0 12px}
+#start{color:white;background:var(--sea);border-color:var(--sea);font-weight:650}
+#start:disabled{background:#e2eeeb;color:var(--note);border-color:var(--line)}
+#progress{margin-left:auto;font-variant-numeric:tabular-nums}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+article,.entries,.discuss{background:white;border:1px solid var(--line);border-radius:14px;padding:15px;break-inside:avoid}
+article{border-top:4px solid var(--sea)}
+article+article{border-top-color:var(--rust)}
+article h2{display:flex;align-items:center;gap:9px}
+b{display:inline-grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;background:#dcefe9;color:var(--sea)}
+article+article b{background:#ffead9;color:var(--rust)}
+.screen{position:relative;background:#edf2f3;margin:12px 0 8px;border:2px solid #345359;border-radius:13px;text-align:center;min-height:190px;display:grid;gap:5px;align-content:center;justify-items:center;padding:13px 6px}
+.screen::before{content:"";height:4px;width:32px;position:absolute;top:6px;left:calc(50% - 16px);border-radius:2px;background:#345359}
+.screen.running{background:#dcecf9}
+.popup{border-radius:6px;padding:3px 7px;color:white;background:var(--ink);font-size:.86rem}
+.screen:not(.running) .popup,.popup:empty{display:none}
+.screen strong{font-size:1.08rem}
+.logo{background:white;padding:6px 11px;font-size:.86rem;line-height:1.4;color:var(--sea);font-weight:600}
+.logo svg{display:block;width:48px;margin:auto}
+.logo:active{transform:translateY(1px)}
+.sound{text-align:center;font-size:.92rem;color:var(--note)}
+.sound output{margin-left:7px;color:var(--ink);font-weight:700}
+.entries,.discuss{margin:14px 0}
+table{border-collapse:collapse;table-layout:fixed;width:100%;font-variant-numeric:tabular-nums;margin-top:8px;text-align:center}
+td,th{padding:8px 3px;border-bottom:1px solid var(--line)}
+th{font-size:.88rem;color:var(--note);font-weight:600}
+tbody tr:last-child{background:#ecf6f2}
+.discuss p{margin-top:7px}
+footer{margin-top:14px}
+@media(max-width:600px){
+ main{padding:12px}nav span{display:none}.pair{gap:8px}article,.entries,.discuss{padding:10px}
+ article h2{font-size:.94rem;line-height:1.4;gap:5px}article h2 span{max-width:5em}b{width:22px;height:22px;font-size:.82rem}
+ #progress{flex:1 1 100%}button{padding:6px 10px}
+ .screen{min-height:184px}.screen strong{font-size:.98rem}
+ .sound output{display:block;margin:0}
+ .entries{padding:10px 6px}th,td{font-size:.82rem;padding:7px 1px}th:first-child{width:26%}
+}
+@page{size:A4;margin:13mm}
+@media print{
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{background:white;font-size:10.5pt;line-height:1.35}main{padding:0}
+ nav a,nav button,.controls button{display:none}
+ h1{font-size:19pt;margin:8pt 0 4pt}.controls{margin:8pt 0}
+ #progress{margin:0}.pair{grid-template-columns:1fr 1fr;gap:10pt}
+ article,.entries,.discuss{padding:8pt}article h2 span{max-width:none}
+ .screen{min-height:116pt;margin:6pt 0}.logo{padding:2pt 6pt}
+ .sound output{display:inline;margin-left:7px}
+ th,td{font-size:9.5pt;padding:3pt 2pt}.entries,.discuss{margin:8pt 0}
+ .discuss p::after{content:"";display:block;height:18pt;border-bottom:1px solid var(--line)}
+ footer{font-size:9pt}
+}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html#V016">← 返回 V016 练习</a><span>信息科技 · 离线模拟</span><button id="print">打印记录</button></nav>
+<h1>同一次点击，两种环境</h1>
+<p>先启动两边，再点任一边的标志。两边同步操作。关闭后可重新启动，复位会清空日志。</p>
+<p class="note">离线模拟只用文字表示声音。网页不会发声，也不会接入真实设备。</p>
+<div class="controls">
+  <button id="start">启动两边</button>
+  <button id="stop" disabled>关闭两边</button>
+  <button id="reset">复位</button>
+  <span id="progress" role="status">等待启动</span>
+</div>
+<div class="pair">
+  <article>
+    <h2><b>甲</b><span>讲义中的无声模拟环境</span></h2>
+    <div class="screen" id="quietScreen">
+      <strong>未启动</strong>
+      <button id="quietLogo" class="logo" aria-label="点甲的标志，两边同步" disabled hidden>
+        <svg viewBox="0 0 48 44" aria-hidden="true">
+          <path fill="#d99224" d="M24 0L27 7L35 8L29 14L31 22L24 18L17 22L19 14L13 8L21 7Z"/>
+          <path fill="currentColor" d="M2 17Q13 17 22 25V42Q13 35 2 35ZM46 17Q35 17 26 25V42Q35 35 46 35Z"/>
+        </svg>点标志
+      </button>
+      <span class="popup"></span>
+    </div>
+    <p class="sound">模拟听到<output id="quietResult">—</output></p>
+  </article>
+  <article>
+    <h2><b>乙</b><span>课堂模拟的可播放环境</span></h2>
+    <div class="screen" id="soundScreen">
+      <strong>未启动</strong>
+      <button id="soundLogo" class="logo" aria-label="点乙的标志，两边同步" disabled hidden></button>
+      <span class="popup"></span>
+    </div>
+    <p class="sound">模拟听到<output id="soundResult">—</output></p>
+  </article>
+</div>
+<section class="entries">
+  <div class="heading"><h2>事件日志</h2><span id="count" class="note">0 条</span></div>
+  <table aria-label="两边同步操作及各自模拟听到的声音">
+    <thead><tr><th scope="col">轮次与操作</th><th scope="col">画面</th><th scope="col">请求</th><th scope="col">甲听到</th><th scope="col">乙听到</th></tr></thead>
+    <tbody id="log"><tr><td colspan="5">尚无操作</td></tr></tbody>
+  </table>
+</section>
+<section class="discuss">
+  <h2>比较与复查</h2>
+  <p>选择一次操作，把两边的画面、播放请求和听到的结果分别记下来。哪些相同，哪些不同？</p>
+  <p>关闭后重试，比较两轮记录。如果还想了解另一台设备上的表现，你会怎样观察？</p>
+</section>
+<footer>事件依据为 Mobile CSP 第 1.4 节的 WelcomeApp 模板。甲仅模拟教师讲义 Troubleshooting Connection Problems 当时描述的 Appetize 环境，不代表所有模拟器。乙的播放条件、两边的标志和提示文字均为课堂设定。</footer>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const logos = [el('quietLogo'), el('soundLogo')];
+el('soundLogo').replaceChildren(...Array.from(el('quietLogo').childNodes, n => n.cloneNode(true)));
+let round = 0, total = 0, clicks = 0;
+function show(running, notice) {
+  el('start').disabled = running;
+  el('stop').disabled = !running;
+  for (const logo of logos) {
+    logo.disabled = logo.hidden = !running;
+    logo.parentElement.classList.toggle('running', running);
+    logo.previousElementSibling.textContent = running ? '欢迎你！' : '未启动';
+    logo.nextElementSibling.textContent = notice;
+  }
+}
+function record(action, screen, request, quiet, sound) {
+  el('quietResult').textContent = quiet;
+  el('soundResult').textContent = sound;
+  el('progress').textContent = '第 ' + round + ' 轮 · ' + action + (action === '点击' ? ' ' + clicks + ' 次' : '');
+  const log = el('log');
+  if (total === 0) log.replaceChildren();
+  if (log.rows.length === 9) log.deleteRow(0);
+  const row = log.insertRow();
+  for (const value of [round + ' · ' + action, screen, request, quiet, sound]) {
+    row.insertCell().textContent = value;
+  }
+  total++;
+  el('count').textContent = total + ' 条' + (total > 9 ? ' · 仅显示最近九条' : '');
+}
+el('start').onclick = () => {
+  round++;
+  clicks = 0;
+  show(true, '');
+  record('启动', '欢迎页', '播放', '无声', '响一次');
+  logos[0].focus();
+};
+for (const logo of logos) logo.onclick = () => {
+  clicks++;
+  show(true, '提示 · 第 ' + clicks + ' 次');
+  record('点击', '弹提示', '无', '无声', '无声');
+};
+el('stop').onclick = () => {
+  show(false, '');
+  record('关闭', '已关闭', '无', '—', '—');
+  el('start').focus();
+};
+el('reset').onclick = () => {
+  round = total = clicks = 0;
+  show(false, '');
+  el('quietResult').textContent = el('soundResult').textContent = '—';
+  el('progress').textContent = '等待启动';
+  el('count').textContent = '0 条';
+  el('log').replaceChildren();
+  const cell = el('log').insertRow().insertCell();
+  cell.colSpan = 5;
+  cell.textContent = '尚无操作';
+  el('start').focus();
+};
+el('print').onclick = () => window.print();
+</script>
+</body>
+</html>

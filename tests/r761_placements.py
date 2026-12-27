@@ -37,6 +37,7 @@ PLACEMENTS = {
              'G5-19-1': (5, 19), 'G5-35-1': (5, 35), 'G6-20-1': (5, 20),
              'G6-56-1': (3, 56), 'G7-31-1': (5, 31), 'V056': (8, 5)},
     'R781': {'V038': (9, 4), 'V039': (6, 4), 'V040': (9, 12), 'V040A': (10, 3), 'V040B': (11, 5)},
+    'R782': {'V016': (2, None)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -106,20 +107,21 @@ SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
 
 @cache
 def additions(release='R761'):
-    if release in ('R780', 'R781'):
+    if release in ('R780', 'R781', 'R782'):
         # New readings, not resolutions of the remaining original-source gaps.
         pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
+        subject = '信息科技' if release == 'R782' else '地理'
         if [row['id'] for row in pages] != list(PLACEMENTS[release]):
-            raise ValueError(f'Unexpected {release} geography readings or order')
+            raise ValueError(f'Unexpected {release} readings or order')
         for row in pages:
             code = row['id']
             pair = [f"{row['topic']}.{release.lower()}-{code.lower()}-{mode}" for mode in ('basic', 'transfer')]
             if ((row['index'], row['printed']) != PLACEMENTS[release][code]
-                    or (row['subject'], row['grade'], row['topic_grade'], row['end_grade']) != ('地理', 12, 12, 12)
+                    or (row['subject'], row['grade'], row['topic_grade'], row['end_grade']) != (subject, 12, 12, 12)
                     or row['questions'] != pair):
                 raise ValueError(f'{code}: unexpected {release} placement or question pair')
-            if release == 'R781' and (row['original'] != code[:4] or row['counts_as_original_page'] is not False):
-                raise ValueError(f'{code}: keep the original R781 web gap')
+            if release in ('R781', 'R782') and (row['original'] != code[:4] or row['counts_as_original_page'] is not False):
+                raise ValueError(f'{code}: keep the original {release} web gap')
         return {row['id']: row for row in pages}
     prior = {'R761': 'R754', 'R762': 'R761', 'R763': 'R762', 'R764': 'R763',
              'R766': 'R764', 'R767': 'R766', 'R768': 'R767', 'R769': 'R768',
@@ -245,8 +247,12 @@ def _without_readings(release, topic, books):
     return books
 
 
+def before_r782(topic):
+    return _without_readings('R782', topic, topic['editions'].copy())
+
+
 def before_r781(topic):
-    return _without_readings('R781', topic, topic['editions'].copy())
+    return _without_readings('R781', topic, before_r782(topic))
 
 
 def before_r780(topic):

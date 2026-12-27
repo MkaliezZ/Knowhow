@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>海山调查与海洋读报 · $role卷 · R781</title>
+<title>$heading · ${role}卷 · $release</title>
 <link rel="stylesheet" href="reader.css">
 </head>
 <body class="practice">
-<nav><strong>高三地理　·　$role卷　·　R781</strong><a href="survey.html">海山调查</a>$links</nav>
+<nav><strong>$course　·　${role}卷　·　$release</strong><a href="$activity">$activity_title</a>$links</nav>
 <main>
-<h1>海山调查与海洋读报</h1>
+<h1>$heading</h1>
 <div class="controls">
 <select id="which" aria-label="选择题组">$choices</select>
 <button id="prev">上一组</button><span id="count" aria-live="polite"></span><button id="next">下一组</button>

@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R781（开发版）
+## 当前进度 · R782（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,034 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、552 道诊断题。
+
+**R782 模拟器验收与排障**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R782/Knowhow-R782-handoff.zip) · [使用说明](handoff/R782/README.md) · [排障讲义与课标](handoff/R782/pages.json) · [选修教材](handoff/R782/book.json) · [化工流程](handoff/R782/chem.json) · [遥感图文](handoff/R782/color.json) · [期刊摘要](handoff/R782/journal.json) · [潮汐图书目](handoff/R782/lunar.json) · [待核清单](handoff/R782/remaining.csv)
+
+**高三信息科技新增 2 题，全库共 194,617 道诊断题。** 打开 `emulator.html`，点“启动两边”。两边收到相同的播放请求，听到的结果一样吗？再点任一侧的标志，看日志里有没有新的播放请求。离线模拟用文字记录声音，网页本身不会发声。
+
+新题取材于 Mobile CSP 第 1.4 课教师指南链接的单页排障讲义。加上学生网页、清华大学出版社读本第 8 页和 R775 的 4 组练习，整包共 **7 组 14 题**。讲义未印页码，学生课文的同版页码仍待核。本次复核的 16 处均保留在清单中，全科待核 **144 处**，其中理科 **88 处**。英语和数学未改动。
 
 **R781 海山调查与海洋读报**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip) · [使用说明](handoff/R781/README.md) · [题组与课标](handoff/R781/review.csv) · [五份印本](handoff/R781/pages.json) · [报刊对读](handoff/R781/marine.json) · [站位与潜次](handoff/R781/stations.json) · [待核清单](handoff/R781/remaining.csv)
 
@@ -493,6 +499,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R782 交接说明](handoff/R782/README.md) · [模拟器验收与排障](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R782/Knowhow-R782-handoff.zip)
 - [R781 交接说明](handoff/R781/README.md) · [海山调查与海洋读报](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R781/Knowhow-R781-handoff.zip)
 - [R780 交接说明](handoff/R780/README.md) · [森林光谱与河流水质](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R780/Knowhow-R780-handoff.zip)
 - [R779 交接说明](handoff/R779/README.md) · [地理原页与风向判读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R779/Knowhow-R779-handoff.zip)

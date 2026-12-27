@@ -1,0 +1,99 @@
+{
+  "id": "V055",
+  "topic": "geography.climate-warming-ecosystem-phenology-range-and-controls",
+  "title": "物种调查中的 8% 指什么",
+  "reference": "https://pubs.usgs.gov/publication/70256048#abstract",
+  "primary": "https://www.sciencebase.gov/catalog/item/6696d7aed34ecb78f609f702",
+  "locator": "美国地质调查局 ScienceBase 记录 6696d7aed34ecb78f609f702。先查题名、发布日期和作者摘要，再看 Attached Files 与 Related External Resources 两栏。",
+  "reason": "ScienceBase、美国地质调查局出版目录与 Europe PMC 的作者摘要一致。8% 指已研究物种中，在纬度和海拔两个维度上均覆盖分布范围高低两端的物种占比。迁移题中增设低海拔样线是课堂设例，须将两次调查的共同覆盖区间与新增范围分开比较。ScienceBase 仅链接到刊方，未附论文。e17408 是文章编号，14 是总页数。刊方检索文字不能代替原页，期刊印刷页仍未核实。",
+  "tip": "新调查增加了低海拔样线，最低发现位置也随之降低。先比较哪一段海拔范围，才能减少观测范围变化带来的影响？",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "subject": "地理",
+  "edition": "美国地质调查局等（作者研究）（选修配套原始资料）",
+  "volume": "Insufficient and biased representation of species geographic responses to climate change",
+  "kind": "index",
+  "status": "仅目录或索引",
+  "grade": 12,
+  "standard": "moe-senior-geography-2025",
+  "section": "高中选修4 · 环境保护 · 4.6",
+  "questions": [
+    "geography.climate-warming-ecosystem-phenology-range-and-controls.r230-paper-basic",
+    "geography.climate-warming-ecosystem-phenology-range-and-controls.r230-paper-transfer"
+  ],
+  "article_title": "Insufficient and biased representation of species geographic responses to climate change",
+  "journal": "Global Change Biology",
+  "volume_number": 30,
+  "issue": 7,
+  "article": "e17408",
+  "extent": 14,
+  "doi": "10.1111/gcb.17408",
+  "published": "2024-07-10",
+  "publisher": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.17408",
+  "abstract": {
+    "fields": {
+      "official.html": "articleBody",
+      "sciencebase-full.json": "body",
+      "parker.json": "docAbstract",
+      "pubstatus.json": "abstractText"
+    },
+    "normalization": "取各入口的作者摘要，去掉标签并还原 HTML 实体，折叠空白、去首尾空格，保留大小写和标点。按 Unicode 字符计数，按 UTF-8 字节计算 SHA-256。",
+    "characters": 1992,
+    "sha256": "15d16f56c46d9180e962d7edc81d4f774fd6e5ae5fa8bf1a2aa2a3114d3b16e1",
+    "records": 33016,
+    "species": 12009,
+    "coverage_percent": 8
+  },
+  "sources": [
+    {
+      "file": "official.html",
+      "url": "https://www.sciencebase.gov/catalog/item/6696d7aed34ecb78f609f702",
+      "bytes": 42249,
+      "sha256": "069fadb56d2edcd1afb8e968f844201ab252043b61855e19939c5471dae92291",
+      "locator": "ScienceBase 第 490 行列发布日期，第 532 行为作者摘要。第 589–637 行附件区为空，第 658–671 行关联资源指向 Wiley，第 929 行提供 JSON 元数据下载。"
+    },
+    {
+      "file": "sciencebase-full.json",
+      "url": "https://www.sciencebase.gov/catalog/item/download/6696d7aed34ecb78f609f702.json",
+      "bytes": 6474,
+      "sha256": "13dbbef6fbfccd9c7f529c2f0de5de8598a9903e81dfc5dff4e58c7a4878608a",
+      "locator": "题录的卷、期、DOI 与作者相符。没有 files 字段，distributionLinks 为空，hasChildren 为 false。webLinks 唯一一项指向 Wiley。"
+    },
+    {
+      "file": "parker.json",
+      "url": "https://pubs.usgs.gov/pubs-services/publication/70256048",
+      "bytes": 5276,
+      "sha256": "389bac2f7237031b99866f78d375bc32d481a84a5138dcbc6af73c2fd5c32c0a",
+      "locator": "美国地质调查局出版目录 70256048 的 docAbstract 为作者摘要，productDescription 列文章编号与总页数，链接区仅列 DOI 与通用缩略图。"
+    },
+    {
+      "file": "usgs-thumb.jpg",
+      "url": "https://pubs.usgs.gov/thumbnails/outside_thumb.jpg",
+      "bytes": 24440,
+      "sha256": "124ff6412544cd6e5805b31705091f912514a1e6299345748ca185612a6238f0",
+      "locator": "目视为外部出版物通用封面，未见论文题名、版面或页码。"
+    },
+    {
+      "file": "openalex.json",
+      "url": "https://api.openalex.org/works/W4400497415",
+      "bytes": 24319,
+      "sha256": "f5087a4282874ba6f52c2e1c525ee654b78dcefb6db2c54304fde798d488cc0d",
+      "locator": "OpenAlex has_content.pdf 为 false，未列开放存档。"
+    },
+    {
+      "file": "pubstatus.json",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38984769%20AND%20SRC:MED&format=json&resultType=core",
+      "bytes": 6450,
+      "sha256": "c9e36e25cebd1e954e577df4a64464e808d297c9c6f76756f590b36943ff43eb",
+      "locator": "Europe PMC 同 DOI 题录 hasPDF 与 inPMC 均为 N。"
+    },
+    {
+      "file": "ncbi.json",
+      "url": "https://pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/?ids=38984769&format=json",
+      "bytes": 374,
+      "sha256": "6ec33d9a70b25534e3e49c78ea9e23aba2c7f5c23afa2c3fa76789c149bbedce",
+      "locator": "NCBI 将 PMID 38984769 与 PMC 库对查，无匹配档案。"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "V016",
+  "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+  "subject": "信息科技",
+  "title": "欢迎应用启动时，哪些结果能直接验收？",
+  "reference": "https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+  "primary": "https://docs.google.com/document/d/1oR6GE5Kr3m9IxvsZp-xrWbUkJVgqtEE0p8qVZ9zKX4o/export?format=pdf#page=1",
+  "locator": "Unit 1 Troubleshooting Connection Problems，PDF 第 1 页。末段倒数第二项描述当时所用的一种在线模拟环境不能播放声音。",
+  "printed": null,
+  "pdf": 1,
+  "counts_as_original_page": false,
+  "reason": "教师指南第 1.4 课给出单页排障讲义，说明其中一种在线模拟环境不能播放声音。学生网页列出 Welcome App 的操作步骤，未直接链接这份讲义。讲义未列出该应用的完整测试任务，文件页只归教师资料。学生原版仍无可核页码。",
+  "tip": "让两边从相同状态启动同一版本。分别记下程序请求、实际看到和听到的结果，再确定哪些项目还要补测。",
+  "source_doc": "https://docs.google.com/document/d/1oR6GE5Kr3m9IxvsZp-xrWbUkJVgqtEE0p8qVZ9zKX4o/edit?usp=sharing",
+  "sources": [
+    {
+      "file": "main/student.rst",
+      "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+      "sha256": "b12e73db5e8f5d90c03d09d621119cf7527502b94d64e26da0eb73ba05ea046c",
+      "locator": "学生版第 1.4 课第 54、92–106 行。核对 Welcome App 模板入口、连接模拟器和应用启动后的文字、图标、声音与点击任务。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "main/teacher.rst",
+      "url": "https://raw.githubusercontent.com/MobileCSP/teach-mobilecsp/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+      "sha256": "64959d5ed1b1e2e522f2788184384f4575ccf4850d9f90888a45a548301633c6",
+      "locator": "教师指南第 1.4 课第 18、21 行指向学生课文，第 28 行 Materials 直接链接排障讲义。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "main/1oR6G.pdf",
+      "url": "https://docs.google.com/document/d/1oR6GE5Kr3m9IxvsZp-xrWbUkJVgqtEE0p8qVZ9zKX4o/export?format=pdf#page=1",
+      "sha256": "0dd1b6d8c90aafdef0466b7c51f6f2aabe28561bccede8a0d7b591fff75949fe",
+      "locator": "Unit 1 Troubleshooting Connection Problems，PDF 第 1 页。末段倒数第二项描述当时所用的一种在线模拟环境不能播放声音。",
+      "printed": null,
+      "pdf": 1
+    }
+  ],
+  "repositories": [
+    {
+      "repo": "MobileCSP/MobileCSP",
+      "commit": "a2a17347b9619df8728594b17bb83af2a78a7d1e",
+      "rst_files": 138,
+      "linked_lines": []
+    },
+    {
+      "repo": "MobileCSP/teach-mobilecsp",
+      "commit": "06513ae8314df9893691476c42ea0fb1885e4523",
+      "rst_files": 130,
+      "linked_lines": [
+        28
+      ]
+    }
+  ]
+}

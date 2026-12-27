@@ -1,0 +1,69 @@
+{
+  "id": "V205",
+  "topic": "science.ephemeral-tide-repeat-record",
+  "title": "初审年份、出版年与潮汐图的页码",
+  "subject": "科学",
+  "edition": "人教版普通高中课程标准实验教科书（2005年版）",
+  "volume": "选修1 宇宙与地球",
+  "kind": "pending",
+  "status": "原始资料待核",
+  "reference": "https://www.dljs.net/uploads/allimg/rjxx1/59.jpg",
+  "primary": "https://www.lib.pref.saitama.jp/collection/docs/schoolbooks_china.pdf#page=2",
+  "locator": "日本埼玉县立图书馆中国教科书书目，文件第 1 页看表头，第 2 页第 21 项看书名、出版社、年份和书号。目录未列副标题或教材内页。",
+  "reason": "地理教师网书影 59 下方的图 2.28 仅示意水位变化，未见印刷页脚或站点实测记录。另站版权页显示 2005 年首印，ISBN 7-107-18668-X。资料页标明 2005 年初审，其 ISBN 978-7-107-20273-5 对应埼玉馆书目中出版年为 2007 的 7-107-20273-1。内蒙古师范大学同名附件须验证码，未取得正本。书影的印次和图 2.28 的印刷页仍待核。高中地理资料仅供教师对照。",
+  "tip": "先把十位书号换成十三位，再核对年份栏。若要确认图 2.28 的页码，还需要看到哪一张书页？",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "catalog": {
+    "library": "埼玉县立图书馆",
+    "row": 21,
+    "call_number": "375.9Di2",
+    "material_number": "102513777",
+    "title": "地理 选修 1",
+    "publisher": "人民教育出版社",
+    "year": 2007,
+    "isbn10": "7-107-20273-1",
+    "isbn13": "978-7-107-20273-5",
+    "scope": "两份 PDF 重列同一馆藏，只计一条。馆藏列十位书号，十三位书号由它换算。两份目录均未注明该册版次或印次。"
+  },
+  "comparison": {
+    "copyright": {
+      "evidence": "handoff/R748/tides.json",
+      "isbn10": "7-107-18668-X",
+      "first_edition": "2005-06",
+      "first_printing": "2005-07"
+    },
+    "listing": {
+      "evidence": "handoff/R760/edition.json",
+      "review_year": 2005,
+      "isbn13": "978-7-107-20273-5"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.lib.pref.saitama.jp/collection/docs/schoolbooks_china.pdf#page=2",
+      "file": "sai.pdf",
+      "sha256": "47b6a93b60aa7f518bfd75c148f8597c3ca29aaebe114194e3124dfcc79c0d84",
+      "locator": "Schoolbooks China 书目文件第 2 页第 21 项，馆藏号 102513777。Year 栏列 2007。页序仅用于查书目。",
+      "printed": null,
+      "pdf": 2
+    },
+    {
+      "url": "https://www.lib.pref.saitama.jp/foreign/docs/textbooks_china.pdf#page=2",
+      "file": "sai2.pdf",
+      "sha256": "84f636ea73cd2639742686033bfd546309f06403a208125f44ac59276fb10710",
+      "locator": "Textbooks China 书目文件第 2 页第 21 项，馆藏号仍为 102513777。书名、出版社、年份及 ISBN 与前一份目录相同。",
+      "printed": null,
+      "pdf": 2
+    },
+    {
+      "url": "https://www.dljs.net/uploads/allimg/rjxx1/59.jpg",
+      "file": "r59.jpg",
+      "sha256": "65c8a074f1f66d72a3ccd9c8865e2b81bc7e6ff7fae788705b365271a9fa7fbf",
+      "locator": "地理教师网书影 59 右下，图 2.28 为潮汐现象的海水水位变化示意。纵轴示水位，横轴示时间，未见实测站名和印刷页脚。",
+      "printed": null,
+      "pdf": null
+    }
+  ]
+}

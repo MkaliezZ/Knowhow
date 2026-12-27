@@ -5792,6 +5792,21 @@
             "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r694.basic",
             "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r694.transfer"
           ]
+        },
+        {
+          "name": "Mobile CSP 高中计算机科学教师配套讲义",
+          "volume": "Unit 1 Troubleshooting Connection Problems",
+          "grade": 12,
+          "band": "高中",
+          "unit": "移动应用设计",
+          "chapter": "1.4 App Inventor Setup · 连接排障与测试记录",
+          "location": "PDF 第 1 页（单页讲义，无印刷页码）。末段倒数第二项说明该示例的在线模拟环境无法播放声音。启动和点击任务取自学生网页，以下测试记录为课堂设例。",
+          "reference": "https://docs.google.com/document/d/1oR6GE5Kr3m9IxvsZp-xrWbUkJVgqtEE0p8qVZ9zKX4o/export?format=pdf#page=1",
+          "reader": "https://github.com/MobileCSP/teach-mobilecsp/blob/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst#L28",
+          "diagnostic_questions": [
+            "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r782-v016-basic",
+            "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r782-v016-transfer"
+          ]
         }
       ]
     },
@@ -18412,6 +18427,38 @@
       "correct": 2,
       "hint": "让保存值区别于默认值，并排除沿用运行中变量的可能。",
       "feedback": "新增的西滩和 W 不在初始列表里。结束进程再核对两项，才能同时检查写入、标签和读回。"
+    },
+    {
+      "id": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r782-v016-basic",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "验收欢迎应用时，小组使用了讲义中不能播放声音的在线模拟环境。启动后文字和标志都正确，点击标志后出现预期提示，但没听到启动音。该怎样填写验收单？",
+      "options": [
+        "启动画面和点击提示通过，启动音留待有声环境补测",
+        "启动画面和点击提示通过，启动音判定为程序故障",
+        "启动画面和点击提示通过，启动音随画面一并通过"
+      ],
+      "correct": 0,
+      "hint": "逐项检查测试环境能让你观察到什么。",
+      "feedback": "画面和提示各有直接观察记录。这个环境本来就不能播放声音，所以听不到启动音既不能证明程序出错，也不能证明声音正常。"
+    },
+    {
+      "id": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r782-v016-transfer",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "transfer": true,
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "换到可播放声音的设备后，小组要补测“每次从关闭状态启动，欢迎音只响一次，点标志只弹提示”。哪种测试记录最能支持这一结论？",
+      "options": [
+        "确认设备能出声，保持应用开启，连续点三次标志，记录最后一次提示",
+        "确认设备能出声，连续启动和点击三轮，只记三轮共听到三声",
+        "先用已知声音检查设备，再对同一版本做三轮关闭、启动、点标志，逐步记声响次数和提示"
+      ],
+      "correct": 2,
+      "hint": "能否看出声音发生在哪一轮、哪一步？",
+      "feedback": "每轮都从关闭状态开始，分别记启动时是否恰响一次、点击时是否只弹提示。只记总数会漏掉某轮多响、某轮漏响或在点击时才响的情况。结果只适用于所测版本、设备和轮次。"
     }
   ]
 }

@@ -1,5 +1,14 @@
 # 普通高中信息科技课标与诊断对照
 
+## R782 · 模拟器验收与排障
+
+[课标印刷第 34–35 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945045625ea9/1766130774_1552_68070.pdf#page=37)的选修模块 2 内容要求 2.3 涉及在图形化环境中制作和测试原型。新增 [V016 两题](../../handoff/R782/pages.json)，沿用高三知识点“以可重放的操作路径在移动模拟器验收原型”。
+
+- 基础题按画面、声音、点击提示分别判断能否验收。环境不能播放声音时，学生在验收单上应怎样记？
+- 迁移题要求每轮先关闭应用，再启动、点击。三轮只记录总声数，能否发现漏响、多响或响错时机？
+
+[教师指南](https://github.com/MobileCSP/teach-mobilecsp/blob/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst#L28)给出[排障讲义](https://docs.google.com/document/d/1oR6GE5Kr3m9IxvsZp-xrWbUkJVgqtEE0p8qVZ9zKX4o/export?format=pdf#page=1)。讲义只指出所举环境的限制，课上设定的测试轮次和记录方式属于原创任务。学生课文保留网页定位。[离线练习](../../handoff/R782/README.md)另收同一要求的 4 道旧题，以及 2.6、2.7 各 4 道旧题。
+
 ## R775 · 读回本地记录和云端结果
 
 高三选修模块 2《移动应用设计》新增 [4 组 8 题](../../handoff/R775/pages.json)。两条要求同在[课标印刷第 35 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945045625ea9/1766130774_1552_68070.pdf#page=38)（PDF 第 38 页）。每条增加 4 题。
@@ -79,7 +88,7 @@ R690 增加 [26 组印刷页练习](../textbooks/information-technology-senior-r
 
 R689 按 15 条教材记录补齐 41 组基础题与迁移题。下表按直接引用的题号去重，年级建议沿用模块安排。[原页核对](../../handoff/R689/pages.json)
 
-2025 年修订本的 10 个模块共有 **75 条编号内容要求**，包括必修 15 条、选择性必修 45 条、选修 15 条。另登记 10 组模块学业要求、4 项课程目标、12 项学业质量和 43 项附录核心素养水平描述，合计 **144 条对照**。这些条款直接引用 126 个高中知识点和 523 道诊断题。这些点共可练 562 道题，每个点均可练基础题和迁移题。多处引用同一道题时只计一道。[逐条题号](information-technology-senior.json) · [题目、反馈及先修关系](../subjects/information-technology-senior.json) · [课堂实作及取证](../practice/information-technology-senior.md)
+2025 年修订本的 10 个模块共有 **75 条编号内容要求**，包括必修 15 条、选择性必修 45 条、选修 15 条。另登记 10 组模块学业要求、4 项课程目标、12 项学业质量和 43 项附录核心素养水平描述，合计 **144 条对照**。这些条款直接引用 126 个高中知识点和 525 道诊断题。这些点共可练 564 道题，每个点均可练基础题和迁移题。多处引用同一道题时只计一道。[逐条题号](information-technology-senior.json) · [题目、反馈及先修关系](../subjects/information-technology-senior.json) · [课堂实作及取证](../practice/information-technology-senior.md)
 
 依据《普通高中信息科技课程标准日常修订版（2017 年版 2025 年修订）》。整册 PDF 共 64 个阅读页，正文印刷第 1–60 页对应阅读第 4–63 页，最后一个阅读页为空白。整件 SHA-256 为 `bcbc9c5d7e07b1941c52fd8280ea194fbf4d923700c2ddcd36906ebd9c453d73`。[现行整册 PDF](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945045625ea9/1766130774_1552_68070.pdf) · [课程教材研究所刊载的修订组解读](https://www.ictr.edu.cn/periodicals/jing/detail/5512.html) · [教育部教材局局长关于 2025 年 10 月印发日常修订版的访谈](https://www.pep.com.cn/rjdt/mtbd/202603/t20260330_2005956.shtml)
 
@@ -102,7 +111,7 @@ R689 按 15 条教材记录补齐 41 组基础题与迁移题。下表按直接�
 | 选择性必修模块 5 三维设计与创意 | 11 | 7 | 11 | 52 |
 | 选择性必修模块 6 开源硬件项目设计 | 11 | 8 | 10 | 50 |
 | 选修模块 1 算法初步 | 12 | 7 | 14 | 74 |
-| 选修模块 2 移动应用设计 | 12 | 8 | 15 | 80 |
+| 选修模块 2 移动应用设计 | 12 | 8 | 15 | 82 |
 
 ## 综合要求如何取证
 

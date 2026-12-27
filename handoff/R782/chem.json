@@ -1,0 +1,106 @@
+[
+  {
+    "id": "V031",
+    "subject": "化学",
+    "topic": "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation",
+    "reference": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+    "title": "用单程和全流程两套分母读循环利用率",
+    "grade": 12,
+    "volume": "LearnChemE",
+    "standard": "moe-senior-chemistry-2025",
+    "section": "选修系列1 实验化学 · 内容建议主题3 化工生产过程模拟实验（第 53 页）",
+    "questions": [
+      "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-basic",
+      "chemistry.distinguish-single-pass-conversion-and-net-fresh-feed-utilization-in-a-recycle-simulation.r739-web-recycle-transfer"
+    ],
+    "edition": "科罗拉多大学工程课程（选修拓展）",
+    "primary": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-summary/",
+    "kind": "web",
+    "status": "网页未见分页",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "authors": [
+      "Michelle Medlin",
+      "John L. Falconer"
+    ],
+    "institution": "Department of Chemical and Biological Engineering, University of Colorado Boulder",
+    "locator": "Summary 的 Key points 第 2、3 条说明全流程衡算如何处理回流，并讨论整体转化率。页末 Prepared by 列出两位编写者和单位。",
+    "reason": "全流程转化率以新料中 A 的流量为分母。单程转化率以混入回流后进入反应器的 A 流量为分母。原讲解列出两式，小结说明回流在全流程内循环。练习流量是课堂设例。两页均为网页，未核得同版 PDF 或印刷页。",
+    "tip": "分别沿整个流程和反应器画出边界。回流箭头穿过哪一道边界？两次计算各用哪股 A 的流量作分母？",
+    "sources": [
+      {
+        "file": "book/summary.html",
+        "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-summary/",
+        "title": "Recycle Mass Balances: Summary",
+        "sha256": "6dfcf7b14ad05e0015a6e07eeb41e57dd83f589b73540e24e0e7f98ab26ab728",
+        "bytes": 92356,
+        "locator": "Summary 的 Key points 第 2、3 条说明全流程衡算如何处理回流，并讨论整体转化率。页末 Prepared by 列出两位编写者和单位。",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "file": "book/screencasts.html",
+        "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+        "title": "Recycle Mass Balances: Screencasts",
+        "sha256": "9b3663c3daef65916ec318bccf690ca1b3d68928f56dfdc908d4a7cf8782c509",
+        "bytes": 93352,
+        "locator": "Important Equations 下的 Overall conversion 和 Conversion in reactor (single-pass conversion) 两式及变量解释。",
+        "printed": null,
+        "pdf": null
+      }
+    ]
+  },
+  {
+    "id": "V032",
+    "subject": "化学",
+    "topic": "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams",
+    "reference": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+    "title": "沿流程图辨认反应、分离和循环物流的角色",
+    "grade": 12,
+    "volume": "LearnChemE",
+    "standard": "moe-senior-chemistry-2025",
+    "section": "选修系列1 实验化学 · 内容建议主题3 化工生产过程模拟实验（第 53 页）",
+    "questions": [
+      "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-basic",
+      "chemistry.read-a-chemical-process-flow-sheet-by-distinguishing-reaction-separation-and-recycle-streams.r739-web-recycle-transfer"
+    ],
+    "edition": "科罗拉多大学工程课程（选修拓展）",
+    "primary": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-summary/",
+    "kind": "web",
+    "status": "网页未见分页",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "authors": [
+      "Michelle Medlin",
+      "John L. Falconer"
+    ],
+    "institution": "Department of Chemical and Biological Engineering, University of Colorado Boulder",
+    "locator": "Summary 的 Key points 第 1、2 条说明回流从下游返回上游，以及它在全流程衡算中的位置。页末 Prepared by 列出两位编写者和单位。",
+    "reason": "原题给出反应后物流进入分离单元，产物 B 和部分 A 离开，剩余 A 回到进料端。小结用流向界定回流。练习中另设的分流位置和数值不属于网页原题。未核得同版 PDF 或印刷页。",
+    "tip": "从分离单元往下游追踪每股物流。哪一股越过整个系统的边界，哪一股又回到了入口？",
+    "sources": [
+      {
+        "file": "book/summary.html",
+        "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-summary/",
+        "title": "Recycle Mass Balances: Summary",
+        "sha256": "6dfcf7b14ad05e0015a6e07eeb41e57dd83f589b73540e24e0e7f98ab26ab728",
+        "bytes": 92356,
+        "locator": "Summary 的 Key points 第 1、2 条说明回流从下游返回上游，以及它在全流程衡算中的位置。页末 Prepared by 列出两位编写者和单位。",
+        "printed": null,
+        "pdf": null
+      },
+      {
+        "file": "book/screencasts.html",
+        "url": "https://learncheme.com/quiz-yourself/interactive-self-study-modules/recycle-mass-balances/recycle-mass-balances-screencasts/",
+        "title": "Recycle Mass Balances: Screencasts",
+        "sha256": "9b3663c3daef65916ec318bccf690ca1b3d68928f56dfdc908d4a7cf8782c509",
+        "bytes": 93352,
+        "locator": "标题下首题。从新料和回流混合读到反应、分离，再看剩余 A 的去向。",
+        "printed": null,
+        "pdf": null
+      }
+    ]
+  }
+]

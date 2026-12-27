@@ -1,0 +1,210 @@
+{
+  "id": "V052",
+  "subject": "地理",
+  "topic": "geography.multispectral-composites-and-red-near-infrared-evidence",
+  "edition": "美国国家航空航天局（专题原始资料）",
+  "volume": "How to Interpret a False-Color Satellite Image",
+  "kind": "web",
+  "status": "网页未见分页",
+  "reference": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+  "title": "为什么同一片植被换个波段组合就变了颜色？",
+  "primary": "https://web.archive.org/web/20140510234300id_/http://earthobservatory.nasa.gov/Features/FalseColor/page6.php",
+  "locator": "NASA 地球观测站旧站第 6 屏，第 132–162 行。现站 hds-sidebar-nav-5 下第 1657–1689 行，对照阿尔及利亚两图与图注。",
+  "reason": "旧站标注 2014-03-04，现站标注 2014-03-14。旧站六屏正文和图注与现站逐节一致，阿尔及利亚两幅图也分别相同。近红外在第一图显示为红色，在第二图显示为绿色，不能据此认定植被随时间变化。练习中的反射率为课堂设例。第 6 屏是网页分页，仍未核到同版印刷页。",
+  "tip": "在两幅图上找同一地块。哪一个波段从红色通道换到了绿色通道？还需要什么证据才能判断植被是否发生了变化？",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "grade": 12,
+  "standard": "moe-senior-geography-2025",
+  "section": "高中选修8 · 地理信息技术应用 · 8.8",
+  "standard_pages": [
+    26
+  ],
+  "questions": [
+    "geography.multispectral-composites-and-red-near-infrared-evidence.q1",
+    "geography.multispectral-composites-and-red-near-infrared-evidence.q3"
+  ],
+  "comparison": {
+    "archive_date": "2014-03-04",
+    "current_date": "2014-03-14",
+    "scope": "日期取自两版网页各自的标注。旧站六个网页存档取自 2014 年 5–6 月，配图另取自同年 8 月。所列日期不能用作地面变化的观测时间。",
+    "normalization": "按 UTF-8 解码 HTML，取各段首尾行（从 1 起，含端点）。正文含小标题、图注和延伸阅读，不含总标题、署名、日期或导航。移除标签并解码 HTML 实体，折叠空白并去首尾空格，保留大小写与标点。六段以单个空格拼合，计 Unicode 字符数并取 UTF-8 字节的 SHA-256。",
+    "characters": 23041,
+    "sha256": "4b0ba89d4d56745d573b4b582d74b30dcb2705a82f6f00c3b70afc019a520a6c",
+    "algeria": {
+      "archive_lines": [
+        132,
+        162
+      ],
+      "current_lines": [
+        1657,
+        1689
+      ],
+      "characters": 2903,
+      "sha256": "0662d963e0afeb038639874c1b3de4d5fde59865a1079b50ffd33f6e5301c9cb"
+    }
+  },
+  "sources": [
+    {
+      "file": "eo2014.html",
+      "url": "https://web.archive.org/web/20140509204558id_/http://earthobservatory.nasa.gov:80/Features/FalseColor/",
+      "bytes": 19607,
+      "sha256": "30338407dfd172b75778c4996cf5beaea84e03acba186c9a33f8c647a2dfbbfe",
+      "locator": "旧站第 1 屏 · 导言。第 149–153 行为标题、署名和日期。第 210 行列出六屏目录，第 214 行链接打印视图。",
+      "screen": 1,
+      "body": {
+        "archive_lines": [
+          159,
+          191
+        ],
+        "current_lines": [
+          1457,
+          1481
+        ],
+        "characters": 2866,
+        "sha256": "8b07d76c3cd5a9fcd88ca604ff09fc244ba726594bbd64f8f3013afb68027b78"
+      }
+    },
+    {
+      "file": "eo2.html",
+      "url": "https://web.archive.org/web/20140606015842id_/http://earthobservatory.nasa.gov/Features/FalseColor/page2.php",
+      "bytes": 19369,
+      "sha256": "e2b3ff2009c6e9b0fff3e4d1b266e710389d565c4a1729b461f058d5168cd7bb",
+      "locator": "旧站第 2 屏 · 光与波长。",
+      "screen": 2,
+      "body": {
+        "archive_lines": [
+          116,
+          175
+        ],
+        "current_lines": [
+          1485,
+          1519
+        ],
+        "characters": 2821,
+        "sha256": "cd7f752aae47a6f66113a3ab260a939af21d642084d940b9413791c6672183be"
+      }
+    },
+    {
+      "file": "eo3.html",
+      "url": "https://web.archive.org/web/20140627042818id_/http://earthobservatory.nasa.gov/Features/FalseColor/page3.php",
+      "bytes": 20770,
+      "sha256": "939eb67b41d0e123b3c3e222968082cb897812b670df5c9f91490e461ff0191d",
+      "locator": "旧站第 3 屏 · 从波长数据到彩色图像。",
+      "screen": 3,
+      "body": {
+        "archive_lines": [
+          116,
+          173
+        ],
+        "current_lines": [
+          1523,
+          1563
+        ],
+        "characters": 4212,
+        "sha256": "58b0cee66bf36de6916ce77217f9853782c8eb03bed1629b20c8bdb47f4f2528"
+      }
+    },
+    {
+      "file": "eo4.html",
+      "url": "https://web.archive.org/web/20140606023108id_/http://earthobservatory.nasa.gov/Features/FalseColor/page4.php",
+      "bytes": 17258,
+      "sha256": "9aa5196e65326cdc47d8b2314ff04cf0c12bfbe6e1f143b78d5545f1f0e0e315",
+      "locator": "旧站第 4 屏 · 可见光观测。",
+      "screen": 4,
+      "body": {
+        "archive_lines": [
+          116,
+          135
+        ],
+        "current_lines": [
+          1567,
+          1585
+        ],
+        "characters": 1969,
+        "sha256": "fee5f64f1f92f76fb8066bbe5b1fbba3a95bf7c769ef89e52a0b3a56d1b7d8fd"
+      }
+    },
+    {
+      "file": "eo5.html",
+      "url": "https://web.archive.org/web/20140606024146id_/http://earthobservatory.nasa.gov/Features/FalseColor/page5.php",
+      "bytes": 21220,
+      "sha256": "2ed7a8f6e240f2caf613417dff53f0b21a4c3f41b8dd0ed6c731936b144c28e6",
+      "locator": "旧站第 5 屏 · 红外观测。",
+      "screen": 5,
+      "body": {
+        "archive_lines": [
+          116,
+          169
+        ],
+        "current_lines": [
+          1589,
+          1623
+        ],
+        "characters": 4787,
+        "sha256": "3effd9c18cea4e02045fc2095c8bbd74a6ecf8aa8bf355e47e8f783ae9f34ef6"
+      }
+    },
+    {
+      "file": "eo-archived6.html",
+      "url": "https://web.archive.org/web/20140510234300id_/http://earthobservatory.nasa.gov/Features/FalseColor/page6.php",
+      "bytes": 24309,
+      "sha256": "0d1d96c87de4c9178ac136371b8e1b94cd8711ae498afc7173bc5611f1087c4f",
+      "locator": "旧站第 6 屏 · 常见假彩色影像的判读。第 139、153 行分别引入阿尔及利亚的两幅假彩色图。",
+      "screen": 6,
+      "body": {
+        "archive_lines": [
+          116,
+          212
+        ],
+        "current_lines": [
+          1627,
+          1743
+        ],
+        "characters": 6381,
+        "sha256": "16e0586e274d5586c017236d5047bf0e22a2ca8e7231842cc02f2261c1c0f516"
+      }
+    },
+    {
+      "file": "nasa.html",
+      "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/",
+      "bytes": 383619,
+      "sha256": "dd4e4689ced9c8cfeeafbbafe4803abf7e2cf6179afbfcf2c719801a4860f983",
+      "locator": "现站全文。第 32 行为日期元数据，第 1627 行是第六节锚点，第 1668、1682 行引入原图，第 1747 行为署名。"
+    },
+    {
+      "file": "nir.jpg",
+      "url": "https://web.archive.org/web/20140822042045id_/http://earthobservatory.nasa.gov/Features/FalseColor/images/algeria_oli_2014001_nir.jpg",
+      "bytes": 170983,
+      "sha256": "2d09a58e17d5a50000d5b9b709fb74bb40d981b14006aa5fc7c5f372c23128c3",
+      "locator": "近红外显示为红色。与 R770 现站图像逐字节一致。",
+      "current": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/falsecolor/images/algeria_oli_2014001_nir.jpg",
+      "bands": [
+        "近红外",
+        "红光",
+        "绿光"
+      ]
+    },
+    {
+      "file": "swir.jpg",
+      "url": "https://web.archive.org/web/20140822032045id_/http://earthobservatory.nasa.gov/Features/FalseColor/images/algeria_oli_2014001_swir.jpg",
+      "bytes": 184175,
+      "sha256": "321107b6dba8f49701a2d61403483aa0f298e9ace67756b9d5ff1edf6d7b6bb3",
+      "locator": "近红外显示为绿色。与 R770 现站图像逐字节一致。",
+      "current": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/falsecolor/images/algeria_oli_2014001_swir.jpg",
+      "bands": [
+        "短波红外",
+        "近红外",
+        "绿光"
+      ]
+    },
+    {
+      "file": "eo-cdx-files.json",
+      "url": "https://web.archive.org/cdx/search/cdx?url=earthobservatory.nasa.gov/Features/FalseColor/*&output=json&filter=statuscode:200&collapse=urlkey&fl=original,mimetype",
+      "bytes": 3850,
+      "sha256": "b8012087d24e40df80a5d3d0d95614779991875ef3de8a0b1dd6d996dc970349",
+      "locator": "存档路径索引按 URL 键折叠成功响应。39 条中有 18 个 HTML、18 个 JPEG、3 个 PNG。printall.php 标为 HTML，这批记录中没有 PDF。"
+    }
+  ]
+}

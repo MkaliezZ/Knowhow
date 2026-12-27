@@ -77,7 +77,8 @@ def tables(groups, gaps):
     answers = [['题组', '类型', '题号', '答案', '解析']]
     for g in groups:
         p = g['page']
-        rows.append([g['anchor'], g['base'], '另册印本' if g['printed'] else '原网页', g['publication'],
+        kind = g.get('kind', '另册印本' if g['printed'] else '原网页')
+        rows.append([g['anchor'], g['base'], kind, g['publication'],
                      g['title'], g['printed'], g['leaf'], g['href'], p['topic'], *(q['id'] for q in g['qs']),
                      p['section'], '、'.join(map(str, p['standard_pages'])), p['standard_reference']])
         for q in g['qs']:
@@ -94,11 +95,13 @@ def render(template, **fields):
     return doc.substitute(fields).encode()
 
 
-def workbook(groups, clauses, teacher):
+def workbook(groups, clauses, teacher, *, heading='海山调查与海洋读报', course='高三地理',
+             activity='survey.html', activity_title='海山调查', release='R781', student='student/index.html'):
     cards, choices = [], []
     for g in groups:
         key, title = g['anchor'], escape(g['title'])
-        label = '印刷第' + str(g['printed']) + '页' if g['printed'] else '原网页'
+        label = ('印刷第' + str(g['printed']) + '页' if g['printed'] else
+                 'PDF第' + str(g['leaf']) + '页' if g['leaf'] else '原网页')
         choices.append(f'<option value="{key}">{key}　{title}</option>')
         refs = []
         for other in groups:
@@ -108,12 +111,15 @@ def workbook(groups, clauses, teacher):
         if teacher:
             refs.append(f'<a href="sources.html#{g["page"]["id"]}">查原件与课标</a>')
         qs = ''.join(GEO['exercise'](key, q, teacher, clauses) for q in g['qs'])
+        related = f'<div class="links"><b>对读</b>{"".join(refs)}</div>' if refs else ''
         cards.append(f'<article id="{key}" hidden><header>{key}　{escape(g["publication"])}　{label}</header>'
                      f'<h2>{title}</h2><p class="note">{escape(g["note"])}</p>{qs}'
-                     f'<div class="links"><b>对读</b>{"".join(refs)}</div></article>')
+                     f'{related}</article>')
     return render('workbook.html.in', cards='\n'.join(cards), choices=''.join(choices),
                   role='教师' if teacher else '学生',
-                  links='<a href="sources.html">核对原件</a><a href="student/index.html">学生卷</a>' if teacher else '',
+                  heading=escape(heading), course=escape(course), activity=escape(activity),
+                  activity_title=escape(activity_title), release=escape(release),
+                  links=f'<a href="sources.html">核对原件</a><a href="{escape(student)}">学生卷</a>' if teacher else '',
                   check='<button id="check">核对本组</button>' if teacher else '')
 
 
