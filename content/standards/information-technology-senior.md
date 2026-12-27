@@ -1,5 +1,11 @@
 # 普通高中信息科技课标与诊断对照
 
+## R787 · 在模拟器和手机上复查同一版本
+
+[College Board 2015 年教师指南第 10 页](https://apcentral.collegeboard.org/media/pdf/ap-comp-sci-principles-cppg-uche.pdf#page=13)要求运行测试应用并确认能显示。第 47 页列出当时的课程网址。[V016 两题](../../handoff/R787/pages.json)先核实模拟器显示的是哪一版，再把模拟器和手机的每一步结果分开记录。计分和清零由课堂设定。两题均关联选修模块 2 内容要求 2.3。
+
+[现行学生网页](https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html)保留原网址和原有两题。教师指南的页码只用于本次新增题组。
+
 ## R782 · 模拟器验收与排障
 
 [课标印刷第 34–35 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945045625ea9/1766130774_1552_68070.pdf#page=37)的选修模块 2 内容要求 2.3 涉及在图形化环境中制作和测试原型。新增 [V016 两题](../../handoff/R782/pages.json)，沿用高三知识点“以可重放的操作路径在移动模拟器验收原型”。
@@ -88,7 +94,7 @@ R690 增加 [26 组印刷页练习](../textbooks/information-technology-senior-r
 
 R689 按 15 条教材记录补齐 41 组基础题与迁移题。下表按直接引用的题号去重，年级建议沿用模块安排。[原页核对](../../handoff/R689/pages.json)
 
-2025 年修订本的 10 个模块共有 **75 条编号内容要求**，包括必修 15 条、选择性必修 45 条、选修 15 条。另登记 10 组模块学业要求、4 项课程目标、12 项学业质量和 43 项附录核心素养水平描述，合计 **144 条对照**。这些条款直接引用 126 个高中知识点和 525 道诊断题。这些点共可练 564 道题，每个点均可练基础题和迁移题。多处引用同一道题时只计一道。[逐条题号](information-technology-senior.json) · [题目、反馈及先修关系](../subjects/information-technology-senior.json) · [课堂实作及取证](../practice/information-technology-senior.md)
+2025 年修订本的 10 个模块共有 **75 条编号内容要求**，包括必修 15 条、选择性必修 45 条、选修 15 条。另登记 10 组模块学业要求、4 项课程目标、12 项学业质量和 43 项附录核心素养水平描述，合计 **144 条对照**。这些条款直接引用 126 个高中知识点和 527 道诊断题。这些点共可练 566 道题，每个点均可练基础题和迁移题。多处引用同一道题时只计一道。[逐条题号](information-technology-senior.json) · [题目、反馈及先修关系](../subjects/information-technology-senior.json) · [课堂实作及取证](../practice/information-technology-senior.md)
 
 依据《普通高中信息科技课程标准日常修订版（2017 年版 2025 年修订）》。整册 PDF 共 64 个阅读页，正文印刷第 1–60 页对应阅读第 4–63 页，最后一个阅读页为空白。整件 SHA-256 为 `bcbc9c5d7e07b1941c52fd8280ea194fbf4d923700c2ddcd36906ebd9c453d73`。[现行整册 PDF](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945045625ea9/1766130774_1552_68070.pdf) · [课程教材研究所刊载的修订组解读](https://www.ictr.edu.cn/periodicals/jing/detail/5512.html) · [教育部教材局局长关于 2025 年 10 月印发日常修订版的访谈](https://www.pep.com.cn/rjdt/mtbd/202603/t20260330_2005956.shtml)
 
@@ -111,7 +117,7 @@ R689 按 15 条教材记录补齐 41 组基础题与迁移题。下表按直接�
 | 选择性必修模块 5 三维设计与创意 | 11 | 7 | 11 | 52 |
 | 选择性必修模块 6 开源硬件项目设计 | 11 | 8 | 10 | 50 |
 | 选修模块 1 算法初步 | 12 | 7 | 14 | 74 |
-| 选修模块 2 移动应用设计 | 12 | 8 | 15 | 82 |
+| 选修模块 2 移动应用设计 | 12 | 8 | 15 | 84 |
 
 ## 综合要求如何取证
 

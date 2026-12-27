@@ -40,6 +40,10 @@ PLACEMENTS = {
     'R781': {'V038': (9, 4), 'V039': (6, 4), 'V040': (9, 12), 'V040A': (10, 3), 'V040B': (11, 5)},
     'R782': {'V016': (2, None)},
     'R783': {'V049': (6, 7), 'V051': (6, 70), 'V056': (9, 170)},
+    'R787': {'V016': (3, 10), 'V157': (5, 59), 'V158': (7, 23), 'V159': (3, 56),
+             'V160': (3, 12), 'V161': (7, 29), 'V162': (4, 57), 'V163': (7, 36),
+             'V164': (5, 54), 'V165': (3, 97), 'V166': (6, 80), 'V167': (6, 77),
+             'V168': (8, 76), 'V169': (3, 3), 'V170': (4, 79)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -109,17 +113,31 @@ SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
 
 @cache
 def additions(release='R761'):
-    if release in ('R780', 'R781', 'R782', 'R783'):
+    if release in ('R780', 'R781', 'R782', 'R783', 'R787'):
         # New readings, not resolutions of the remaining original-source gaps.
         pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
-        subject = '信息科技' if release == 'R782' else '地理'
+        if release == 'R787':
+            gaps = {r['id']: r for r in json.loads((HANDOFF / 'R785/remaining.json').read_bytes())}
         if [row['id'] for row in pages] != list(PLACEMENTS[release]):
             raise ValueError(f'Unexpected {release} readings or order')
         for row in pages:
             code = row['id']
             pair = [f"{row['topic']}.{release.lower()}-{code.lower()}-{mode}" for mode in ('basic', 'transfer')]
+            subject = '信息科技' if release == 'R782' else '地理'
+            grade = primary = 12
+            if release == 'R787':
+                gap = gaps[code]
+                subject = gap['subject']
+                grade = 12 if code == 'V016' else 8 if code in ('V157', 'V158') else 4
+                primary = {'V157': 6, 'V158': 5, 'V169': 3}.get(code, grade)
+                if (row['topic'] != gap['topic'] or row['new'] is not True
+                        or (row['name'], row['volume']) == (gap['edition'], gap['volume'])
+                        or row['pdf'] != row['leaf'] or row['format'] != 'PDF'
+                        or not row['reference'].endswith(f"#page={row['pdf']}")):
+                    raise ValueError(f'{code}: wrong R787 supplementary reading')
             if ((row['index'], row['printed']) != PLACEMENTS[release][code]
-                    or (row['subject'], row['grade'], row['topic_grade'], row['end_grade']) != (subject, 12, 12, 12)
+                    or (row['subject'], row['grade'], row['topic_grade'], row['end_grade'])
+                    != (subject, grade, primary, grade)
                     or row['questions'] != pair):
                 raise ValueError(f'{code}: unexpected {release} placement or question pair')
             if release != 'R780' and (row['original'] != code[:4] or row['counts_as_original_page'] is not False):
@@ -345,8 +363,12 @@ def journal_r785():
     return row
 
 
+def before_r787(topic):
+    return _without_readings('R787', topic, topic['editions'].copy())
+
+
 def before_r786(topic):
-    books = topic['editions'].copy()
+    books = before_r787(topic)
     if topic['id'].startswith(('science.', 'history.')):
         _restore_locations('R786', topic['id'], books)
     return books

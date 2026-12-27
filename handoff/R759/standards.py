@@ -22,6 +22,33 @@ HEADER = ('课标编号', '课标', '学段', '课标条目', '学习目标', '�
           '首页链接', '末页链接', '知识点数', '题目数', '知识点编号', '题目编号')
 
 
+def restore_r787(clauses, standard):
+    """Undo the supplementary pairs only at the end of their assigned clauses."""
+    pages = json.loads((HERE.parent / 'R787/pages.json').read_bytes())
+    expected = {'V016': [34, 35]}
+    expected.update({f'V{i}': [p] for i, p in enumerate(
+        (43, 36, 12, 49, 49, 62, 93, 43, 36, 85, 85, 85, 29, 79), 157)})
+    if [p['id'] for p in pages] != list(expected):
+        raise ValueError('Unexpected R787 supplementary readings')
+    gaps = {r['id']: r for r in json.loads((HERE.parent / 'R785/remaining.json').read_bytes())}
+    for page in reversed(pages):
+        code = page['id']
+        if standard != (IT if code == 'V016' else SCIENCE):
+            continue
+        topic = gaps[code]['topic']
+        pair = [f'{topic}.r787-{code.lower()}-{kind}' for kind in ('basic', 'transfer')]
+        clause, = [c for c in clauses if c['section'] == page['section']]
+        if ((page['standard'], page['topic']) != (standard, topic)
+                or not page['standard_pages'] == clause['printed_pages'] == expected[code]
+                or page['standard_reference'] != clause['reference']
+                or page['questions'] != pair or page['counts_as_original_page'] is not False
+                or topic not in clause['topics'] or clause['questions'][-2:] != pair):
+            raise ValueError('Unexpected R787 curriculum pair for ' + code)
+        del clause['questions'][-2:]
+    if any('.r787-' in q for c in clauses for q in c['questions']):
+        raise ValueError(f'Unexpected additional R787 curriculum pair in {standard}')
+
+
 def restore_science(clauses, archived):
     """Undo only the exact section/question registrations added after the requested pack."""
     if archived is not True and archived != 'R760':
@@ -237,6 +264,8 @@ def records(*, archived=False):
         clauses = json.loads((CATALOG / (stem + '.json')).read_bytes())[code]
         if len(clauses) != expected:
             raise ValueError(f'{code}: expected {expected} clauses')
+        if archived and code in (SCIENCE, IT):
+            restore_r787(clauses, code)
         if archived and code == SCIENCE:
             restore_science(clauses, archived)
         elif archived and code == IT:

@@ -5807,6 +5807,21 @@
             "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r782-v016-basic",
             "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r782-v016-transfer"
           ]
+        },
+        {
+          "name": "College Board 2015 年 AP 计算机科学原理课程指南（教师用）",
+          "volume": "AP Computer Science Principles · Course Planning and Pacing Guide",
+          "grade": 12,
+          "band": "高中",
+          "unit": "移动应用设计",
+          "chapter": "Unit 1 · App Inventor Setup · 测试应用的显示与验收",
+          "location": "印刷第10页（PDF第13页）。第1单元 App Inventor Setup 活动列出 Wi-Fi、USB 和模拟器，要求运行测试应用并确认能显示。版本标记、计分规则与测试记录为课堂设例。",
+          "reference": "https://apcentral.collegeboard.org/media/pdf/ap-comp-sci-principles-cppg-uche.pdf#page=13",
+          "reader": "https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+          "diagnostic_questions": [
+            "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r787-v016-basic",
+            "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r787-v016-transfer"
+          ]
         }
       ]
     },
@@ -18459,6 +18474,38 @@
       "correct": 2,
       "hint": "能否看出声音发生在哪一轮、哪一步？",
       "feedback": "每轮都从关闭状态开始，分别记启动时是否恰响一次、点击时是否只弹提示。只记总数会漏掉某轮多响、某轮漏响或在点击时才响的情况。结果只适用于所测版本、设备和轮次。"
+    },
+    {
+      "id": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r787-v016-basic",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "教师指南要求运行测试应用，确认它能在目标端显示。机房今天只验收模拟器这条路径。新版首页标有“校展 2”，旧版标有“校展 1”。哪条记录足以让同伴复查新版的显示结果？",
+      "options": [
+        "在设计器中打开新版，预览区显示“校展 2”，模拟器已连接",
+        "关闭旧版，连接模拟器并运行新版，模拟器首页显示“校展 2”",
+        "用 USB 连接手机并运行新版，手机首页显示“校展 2”"
+      ],
+      "correct": 1,
+      "hint": "把记录中的运行环境、操作和实际画面分别圈出来。",
+      "feedback": "第二条说明了起始状态、运行步骤和模拟器实际显示的版本标记。设计器预览不能证明应用已经运行，手机画面只能证明所测手机上的结果。"
+    },
+    {
+      "id": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.r787-v016-transfer",
+      "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+      "transfer": true,
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "按指南试运行后，计分应用已能在模拟器上显示首页。课堂另要求同一版本在模拟器和通过 Wi-Fi 连接的手机上都从 0 分开始，点两次“加分”应依次显示 1、2，点“清零”应回到 0。哪种记录能逐步核对这项要求？",
+      "options": [
+        "两端各从 0 分开始，分别点两次加分再清零，只记两端最后是否都为 0",
+        "在模拟器上逐步记录加分和清零，在手机上只记启动时是否显示 0",
+        "两端分别从初始状态运行，按同一顺序操作，分列记录启动及每次点击后的实际分数"
+      ],
+      "correct": 2,
+      "hint": "如果某一步显示错了，下一步又恢复正常，记录能让人发现吗？",
+      "feedback": "每端都有四个观察点，预期依次是 0、1、2、0。分列实测值才能查到哪一端的哪一步有偏差。只看最后的 0 会漏掉中途错误，手机能显示首页也不能证明点击响应正确。"
     }
   ]
 }

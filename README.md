@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R786（开发版）
+## 当前进度 · R787（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,042 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、552 道诊断题。
+
+**R787 科学与信息科技对读练习**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R787/Knowhow-R787-handoff.zip) · [使用说明](handoff/R787/README.md) · [教材页与课堂设例](handoff/R787/readings.csv) · [课标对应](handoff/R787/standards.csv)
+
+**五册科学学生用书和一份高中信息科技教师指南新增 15 组 30 道题。** 解压后打开 `index.html`，搜索 `V158`。遮住针孔前下方的灯，屏上哪个亮点会消失？教师版可对照武汉版科学八下印刷第 23 页和科学课标第 36 页，查看两条光路的解释。
+
+全库共 **194,655** 道诊断题。这批阅读单独登记，保留原有课标补充和学生网页。[按版本待核的配题](handoff/R785/remaining.csv)仍有 143 处，其中理科 87 处。[原件核查记录](handoff/R787/source-checks.json)列出沪科教版两册选修书、地理潮汐图等线索。英语和数学未改动。
 
 **R786 小学科学逐课练习与高中历史读本**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R786/Knowhow-R786-handoff.zip) · [使用说明](handoff/R786/README.md) · [191 课索引](handoff/R786/lessons.csv) · [阅读页与配题页](handoff/R786/readings.csv) · [原件链接与校验值](handoff/R786/sources.json)
 
@@ -33,7 +39,7 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 **64 个入口已定位到三册人教化学教材和十份理科拓展读本的正文。** 练习包覆盖化学、生物、物理和地理，共 65 组 130 题。高三地理新增 2 题，依据原刊第 8 页。打开 `edges.html` 选择“三端示例”，看看为什么纬度和海拔都有调查，仍可能漏掉一个分布边缘。
 
-全库有 194,625 道诊断题。按版本待核的配题从 **144 处减至 143 处**，其中理科 **87 处**。潮汐图仍缺可辨认页脚的整页。英语和数学未改动。
+R785 时全库有 194,625 道诊断题。按版本待核的配题从 **144 处减至 143 处**，其中理科 **87 处**。潮汐图仍缺可辨认页脚的整页。英语和数学未改动。
 
 **R784 初中物理、小学科学与高中物理课标**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R784/Knowhow-R784-handoff.zip) · [使用说明](handoff/R784/README.md) · [阅读页与配题页](handoff/R784/readings.csv) · [题组](handoff/R784/review.csv) · [课标对应](handoff/R784/standards.csv) · [原件链接与校验值](handoff/R784/sources.json)
 
@@ -523,6 +529,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R787 交接说明](handoff/R787/README.md) · [科学与信息科技](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R787/Knowhow-R787-handoff.zip) · [题组](handoff/R787/review.csv) · [课标对应](handoff/R787/standards.csv) · [原件核查](handoff/R787/source-checks.json)
 - [R786 交接说明](handoff/R786/README.md) · [小学科学与高中历史](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R786/Knowhow-R786-handoff.zip) · [题组](handoff/R786/review.csv) · [课标对应](handoff/R786/standards.csv) · [沪科教版书目](handoff/R786/it.json)
 - [R785 交接说明](handoff/R785/README.md) · [化学原页与理科读图](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R785/Knowhow-R785-handoff.zip) · [题组](handoff/R785/review.csv) · [课标对应](handoff/R785/standards.csv) · [潮汐图比对](handoff/R785/tide.json)
 - [R784 交接说明](handoff/R784/README.md) · [物理与小学科学练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R784/Knowhow-R784-handoff.zip) · [页码对照](handoff/R784/readings.csv) · [实验目录](handoff/R784/experiments.json)
