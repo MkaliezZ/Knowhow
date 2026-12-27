@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R784（开发版）
+## 当前进度 · R785（开发版）
 
-九科图谱收录 **27,434 个知识点**、**157,040 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、552 道诊断题。
+九科图谱收录 **27,434 个知识点**、**157,042 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、552 道诊断题。
+
+**R785 化学原页与理科读图**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R785/Knowhow-R785-handoff.zip) · [使用说明](handoff/R785/README.md) · [阅读页与配题页](handoff/R785/readings.csv) · [地理原刊依据](handoff/R785/journal.json) · [待核清单](handoff/R785/remaining.csv)
+
+**64 个入口已定位到三册人教化学教材和十份理科拓展读本的正文。** 练习包覆盖化学、生物、物理和地理，共 65 组 130 题。高三地理新增 2 题，依据原刊第 8 页。打开 `edges.html` 选择“三端示例”，看看为什么纬度和海拔都有调查，仍可能漏掉一个分布边缘。
+
+全库有 194,625 道诊断题。按版本待核的配题从 **144 处减至 143 处**，其中理科 **87 处**。潮汐图仍缺可辨认页脚的整页。英语和数学未改动。
 
 **R784 初中物理、小学科学与高中物理课标**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R784/Knowhow-R784-handoff.zip) · [使用说明](handoff/R784/README.md) · [阅读页与配题页](handoff/R784/readings.csv) · [题组](handoff/R784/review.csv) · [课标对应](handoff/R784/standards.csv) · [原件链接与校验值](handoff/R784/sources.json)
 
@@ -511,6 +517,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R785 交接说明](handoff/R785/README.md) · [化学原页与理科读图](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R785/Knowhow-R785-handoff.zip) · [题组](handoff/R785/review.csv) · [课标对应](handoff/R785/standards.csv) · [潮汐图比对](handoff/R785/tide.json)
 - [R784 交接说明](handoff/R784/README.md) · [物理与小学科学练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R784/Knowhow-R784-handoff.zip) · [页码对照](handoff/R784/readings.csv) · [实验目录](handoff/R784/experiments.json)
 - [R783 交接说明](handoff/R783/README.md) · [小学科学原页与高中地理读图](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R783/Knowhow-R783-handoff.zip)
 - [R782 交接说明](handoff/R782/README.md) · [模拟器验收与排障](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R782/Knowhow-R782-handoff.zip)

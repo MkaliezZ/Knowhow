@@ -12,7 +12,7 @@ from archive_placements import (SCIENCE_CORRECTION, SCIENCE_REFERENCES, before_r
                                 current_tide_entry)
 from export_core_practice import safe
 from page_reference import has_page
-from r761_placements import before_r767
+from r761_placements import before_r767, before_r783
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -141,6 +141,9 @@ class VolumeReview(unittest.TestCase):
             pair = self.ids(k, row['pair'])
             if row['id'] in ('V014', 'V015', 'V205', 'V206'):
                 topic = dict(topic, editions=before_r767(row['id'], topic))
+            elif row['id'] in ('V178', 'V179', 'V184', 'V185', 'V190', 'V192', 'V193'):
+                # These seven science rows still carried catalogue locators until R783.
+                topic = dict(topic, editions=before_r783(topic))
             if row['id'] == 'V086':
                 self.assertEqual((classic['topic'], classic['previous'], classic['previous_status']),
                                  (k, row['reference'], 404))

@@ -2,6 +2,12 @@
 
 [返回首页](../README.md)
 
+## R785 在地图与调查资料之间核对覆盖范围
+
+解压[化学原页与理科读图](../handoff/R785/Knowhow-R785-handoff.zip)。学生只需 `index.html`、`reader.js` 和 `reader.css`。教师打开 `teacher.html`，搜索 `V055`，选择“边缘覆盖演示”或直接打开 `edges.html`。点击“三端示例”再选最后一端，观察两项判断各在何时成立。原刊比例来自整批研究，单个模拟物种的选项不会改动比例。
+
+在“人教化学 · 九上”输入“国家平台第79图”，核对印刷第 72 页。阅读页、配题页和教学用途可查[对照表](../handoff/R785/readings.csv)。
+
 ## R784 用印刷页、PDF 页和平台图号找题
 
 解压[物理与小学科学练习包](../handoff/R784/Knowhow-R784-handoff.zip)。发给学生时只复制 `index.html`、`reader.js` 和 `reader.css`。教师打开 `teacher.html` 可核对答案并查看[阅读页与配题页](../handoff/R784/readings.csv)。

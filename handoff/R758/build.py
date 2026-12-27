@@ -57,6 +57,12 @@ def geography(topics):
     ):
         t = topics[key]
         e, = [e for e in t['editions'] if e['reference'] == source['url'] and e.get('diagnostic_questions')]
+        if code in ('V043', 'G01'):
+            # R779 verified image 84's mobile reader. R758 linked to the section start.
+            scan, = [s for s in read(HERE.parent / 'R779/scans.json') if s['reference'] == e['reference']]
+            if (scan['book'], scan['image'], scan['reader']) != (2, 84, e['reader']):
+                raise ValueError('Unexpected R779 marine reading for ' + code)
+            e = dict(e, reader=m['reader_sources'][1]['url'])
         label = '高中选修2 · 海洋地理 · ' + section
         standard = dict(paper['standard'], section=label, locator=label + ' · 印刷第19页（PDF第22页）')
         reader = m['exploration']['reader_sources'][1] if code == 'V040' else m['reader_sources'][1]

@@ -1,8 +1,10 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R784 初中物理、小学科学与高中物理课标](../R784/README.md)。执行 `python -B handoff/R784/build.py` 和 `python -B tests/check_r784_sessions.py target/release/jenny-knowledge.exe`。核对 214 个教材入口、70 个课标入口和 16 组实测选题。用教师版搜索 P8U01、S3U06、H101，分别检查平台图号、实验学段、课标附件。
+> 当前主分支先读 [R785 化学原页与理科读图](../R785/README.md)。执行 `python -B handoff/R785/build.py` 和 `python -B tests/check_r785_sessions.py target/release/jenny-knowledge.exe`。实测 65 组 130 题，核对待核清单仅移除 V055。打开教师版和 `edges.html`，从三端切到四端。V205 仅取得相邻书影，继续待核。
 
-> 上一版参阅 [R783 小学科学原页与高中地理读图](../R783/README.md)。执行 `python -B handoff/R783/build.py` 和 `python -B tests/check_r783_sessions.py target/release/jenny-knowledge.exe`。核对 9 册 170 条原页记录、两处课序更正和三组高三地理题。解压后分别试用学生页和教师页，重点检查 S3U14、S3U16、S3L16、S5U12、V056。全科待核 144 处，其中理科 88 处。保留英语和数学原样。
+> 上一版参阅 [R784 初中物理、小学科学与高中物理课标](../R784/README.md)。执行 `python -B handoff/R784/build.py` 和 `python -B tests/check_r784_sessions.py target/release/jenny-knowledge.exe`。核对 214 个教材入口、70 个课标入口和 16 组实测选题。用教师版搜索 P8U01、S3U06、H101，分别检查平台图号、实验学段、课标附件。
+
+> 此前参阅 [R783 小学科学原页与高中地理读图](../R783/README.md)。执行 `python -B handoff/R783/build.py` 和 `python -B tests/check_r783_sessions.py target/release/jenny-knowledge.exe`。核对 9 册 170 条原页记录、两处课序更正和三组高三地理题。解压后分别试用学生页和教师页，重点检查 S3U14、S3U16、S3L16、S5U12、V056。全科待核 144 处，其中理科 88 处。保留英语和数学原样。
 
 > 此前参阅 [R782 模拟器验收与排障](../R782/README.md)。执行 `python -B handoff/R782/build.py` 和 `python -B tests/check_r782_sessions.py target/release/jenny-knowledge.exe`。核对高三信息科技 7 组 14 题，其中 2 题新增。分别打开 `index.html`、`teacher.html`、`emulator.html` 和 `sources.html`，检查师生卷、离线文字模拟与 16 处来源。教师讲义仅一页，未印页码，保留学生网页待核状态。全科待核 144 处，其中理科 88 处。英语和数学保持原样。
 

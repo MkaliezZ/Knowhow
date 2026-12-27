@@ -125,6 +125,46 @@ def restore_it(clauses):
         clause['questions'].remove(q)
 
 
+def restore_later_pairs(clauses, standard):
+    """Check and remove the R780–783 and R785 additions before restoring R777."""
+    sections = {c['section']: c for c in clauses}
+    releases = {782: ['V016']} if standard == IT else {
+        780: ['G4-55-1', 'G4-57-1', 'G4-61-1', 'G5-19-1', 'G5-35-1',
+              'G6-20-1', 'G6-56-1', 'G7-31-1', 'V056'],
+        781: ['V038', 'V039', 'V040', 'V040A', 'V040B'],
+        783: ['V049', 'V051', 'V056'],
+    }
+    groups = []
+    for release, codes in releases.items():
+        rows = json.loads((HERE.parent / f'R{release}/pages.json').read_bytes())
+        if [row['id'] for row in rows] != codes:
+            raise ValueError(f'Unexpected R{release} readings')
+        for row in rows:
+            topic = row['topic']
+            prefix = f"{topic}.r{release}-{row['id'].lower()}"
+            pair = [f'{prefix}-{kind}' for kind in ('basic', 'transfer')]
+            if row['standard'] != standard or row['questions'] != pair:
+                raise ValueError(f'Unexpected {prefix} curriculum pair')
+            groups.append((row['section'], topic, pair))
+    if standard != IT:
+        paper = json.loads((HERE.parent / 'R785/journal.json').read_bytes())
+        topic = 'geography.climate-warming-ecosystem-phenology-range-and-controls'
+        pair = [f'{topic}.r785-edges-{kind}' for kind in ('basic', 'transfer')]
+        if ((paper['id'], paper['topic'], paper['printed'], paper['pdf']) != ('V055', topic, 8, 8)
+                or paper['section'] != '高中选修4 · 环境保护 · 4.6'
+                or paper['current']['diagnostic_questions'] != pair):
+            raise ValueError('Unexpected R785 journal pair')
+        groups.append((paper['section'], topic, pair))
+    for section, topic, pair in reversed(groups):
+        clause = sections[section]
+        if topic not in clause['topics'] or clause['questions'][-2:] != pair:
+            raise ValueError(f'Invalid curriculum registration for {pair[0]}')
+        del clause['questions'][-2:]
+    removed = {q for _, _, pair in groups for q in pair}
+    if any(removed.intersection(c['questions']) for c in clauses):
+        raise ValueError(f'Duplicate curriculum registration in {standard}')
+
+
 def restore_water_reading(clauses):
     """Undo the R778 annual chart pair before checking R777 clause endings."""
     row, = json.loads((HERE.parent / 'R778/web.json').read_bytes())
@@ -200,10 +240,12 @@ def records(*, archived=False):
         if archived and code == SCIENCE:
             restore_science(clauses, archived)
         elif archived and code == IT:
+            restore_later_pairs(clauses, code)
             restore_readings(clauses, code)
             restore_it(clauses)
         elif archived and stem == 'geography':
             if code == 'moe-senior-geography-2025':
+                restore_later_pairs(clauses, code)
                 restore_water_reading(clauses)
             restore_alignments(clauses, code)
             if code == 'moe-senior-geography-2025':

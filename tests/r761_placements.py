@@ -280,36 +280,77 @@ R784_UNITS = {
 
 
 @cache
-def _locations_r784():
-    """Only unpaired references changed, including three grade-eight unit corrections."""
+def _locations(release):
+    """Pin the pre-update records. Only R784 corrected three grade-eight units."""
+    count, topics, digest = {
+        'R784': (284, 245, 'd9e8a97cf897584f07e318d79831c35abe48451e17a871d75540b4ca7dbbdb7a'),
+        'R785': (64, 64, '0e8335e3eecb97cb4d63ea9f1bd104eb4fd9c77a30dfda0241d418114dc95ca0'),
+    }[release]
     changes = {}
     previous = []
-    for row in json.loads((HANDOFF / 'R784/locations.json').read_bytes()):
+    for row in json.loads((HANDOFF / release / 'locations.json').read_bytes()):
         key, index = row['topic'], row['index']
         old, new = row['previous'], row['current']
         entries = changes.setdefault(key, {})
         expected = dict(old, location=new['location'], reference=new['reference'])
-        if key in R784_UNITS and index == 0:
+        if release == 'R784' and key in R784_UNITS and index == 0:
             expected['unit'] = R784_UNITS[key]
         if (index in entries or old.get('diagnostic_questions') or new != expected
                 or new['reference'] == old['reference'] or new['location'] == old['location']):
-            raise ValueError(f'{key}: unexpected R784 textbook correction at {index}')
+            raise ValueError(f'{key}: unexpected {release} textbook correction at {index}')
         entries[index] = (old, new)
         previous.append((key, index, old))
     baseline = json.dumps(sorted(previous), sort_keys=True, ensure_ascii=False, separators=(',', ':'))
-    if (len(previous) != 284 or len(changes) != 245
-            or sha256(baseline.encode()).hexdigest() != 'd9e8a97cf897584f07e318d79831c35abe48451e17a871d75540b4ca7dbbdb7a'):
-        raise ValueError('R784 previous entries do not match the R783 science and physics catalogue')
+    if (len(previous), len(changes), sha256(baseline.encode()).hexdigest()) != (count, topics, digest):
+        raise ValueError(f'{release} previous entries do not match the preceding catalogue')
     return changes
 
 
-def before_r784(topic):
+def _restore_locations(release, key, books):
+    for index, (old, new) in _locations(release).get(key, {}).items():
+        if index >= len(books) or books[index] != new:
+            raise ValueError(f'{key}: changed {release} textbook placement at {index}')
+        books[index] = old.copy()
+
+
+@cache
+def journal_r785():
+    row = json.loads((HANDOFF / 'R785/journal.json').read_bytes())
+    topic = 'geography.climate-warming-ecosystem-phenology-range-and-controls'
+    gap, = [r for r in json.loads((HANDOFF / 'R782/remaining.json').read_bytes()) if r['id'] == 'V055']
+    book = row['current']
+    if ((row['id'], row['topic'], row['index'], row['printed'], row['pdf']) != ('V055', topic, 13, 8, 8)
+            or (gap['kind'], gap['subject'], gap['topic']) != ('index', '地理', topic)
+            or row['subject'] != gap['subject'] or row['previous'] != gap['reference']
+            or row['doi'] != '10.1111/gcb.17408'
+            or (book['name'], book['volume'], book['grade']) != (gap['edition'], gap['volume'], 12)
+            or book['reference'] != f"https://onlinelibrary.wiley.com/doi/pdfdirect/{row['doi']}#page=8"
+            or book['reader'] != f"https://doi.org/{row['doi']}"
+            or book['diagnostic_questions'] != [f'{topic}.r785-edges-{k}' for k in ('basic', 'transfer')]):
+        raise ValueError('V055: expected the original publication and its R785 page-eight pair')
+    return row
+
+
+def before_r785(topic):
     books = topic['editions'].copy()
+    key = topic['id']
+    if key.startswith(('chemistry.', 'biology.', 'geography.', 'physics.')):
+        _restore_locations('R785', key, books)
+    if key.startswith('geography.') and key == journal_r785()['topic']:
+        row = journal_r785()
+        if books[row['index']:] != [row['current']]:
+            raise ValueError('V055: changed or duplicated R785 reading')
+        books.pop()
+        prior = json.dumps(books, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
+        if sha256(prior.encode()).hexdigest() != '23c42e5cacba61e55800a35c5d7928a681eb1b2c6fbb72df8b50b306ecac10e7':
+            raise ValueError('V055: earlier catalogue, web or data entries changed')
+    return books
+
+
+def before_r784(topic):
+    books = before_r785(topic)
     if topic['id'].startswith(('science.', 'physics.')):
-        for index, (old, new) in _locations_r784().get(topic['id'], {}).items():
-            if index >= len(books) or books[index] != new:
-                raise ValueError(f"{topic['id']}: changed R784 textbook placement at {index}")
-            books[index] = old.copy()
+        _restore_locations('R784', topic['id'], books)
     return books
 
 

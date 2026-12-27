@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>物种分布的四个边缘</title>
+<style>
+:root{--ink:#142e36;--muted:#435f66;--teal:#006459;--deep:#133d42;--line:#c8d8d6;--wash:#e3f3ed;--ochre:#86430a}
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5f4;color:var(--ink);font:1rem/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main{max-width:59rem;padding:clamp(.8rem,3.4vw,2rem);margin:auto}
+h1,h2,p{margin:0}
+h1{font-size:clamp(1.48rem,4vw,2rem);line-height:1.35;margin:.5rem 0 1rem}
+h2{font-size:1.12rem}
+header,.brand,.tools,.top,.scale,.rule,.legend,footer{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+header,.top,.rule,footer{justify-content:space-between}
+.brand{gap:.45rem;color:var(--teal);font-weight:750}
+.mark{display:flex;justify-content:space-between;width:1.5rem}
+.mark:before,.mark:after{content:"";width:46%;height:1rem;background:var(--teal);border-radius:2px 4px 1px 1px;transform:skewY(12deg)}
+.mark:after{background:#ce772a;transform:skewY(-12deg)}
+small,footer,.hint,.brand span:last-child{font-size:.9rem;color:var(--muted)}
+a{font-weight:650;text-underline-offset:.22em;color:var(--teal)}
+button{font:inherit;color:var(--ink);font-weight:650;background:white;min-height:44px;cursor:pointer;border:1px solid #8ba9a6;border-radius:.55rem;padding:.36rem .8rem}
+button:hover{box-shadow:inset 0 0 0 2px var(--teal)}
+:focus-visible{outline:3px solid #b45810;outline-offset:3px}
+section{border:1px solid var(--line);border-radius:1rem;padding:clamp(.8rem,3vw,1.45rem);margin-bottom:1rem;background:white}
+.tools{gap:.5rem}
+#reset{border-color:transparent;text-decoration:underline;text-underline-offset:.2em}
+.hint{margin-top:.5rem}
+.axes{margin:1rem 0}
+.axis{display:grid;grid-template-columns:7.5rem 1fr;align-items:center;gap:1.2rem;padding:.7rem 0;border-top:1px solid var(--line)}
+.axis:last-child{border-bottom:1px solid var(--line)}
+.scale{gap:.6rem;font-weight:700}
+.scale svg{width:3.1rem;height:2.65rem;color:var(--teal)}
+.track{display:grid;grid-template-columns:auto 1fr auto;align-items:center}
+.edge{display:flex;align-items:center;justify-content:center;gap:.42rem}
+.edge i{font:700 .92rem/1.35rem system-ui;width:1.5rem;height:1.5rem;border-radius:50%;border:1.5px solid #718e8c}
+.edge[aria-pressed=true]{background:var(--wash);border-color:var(--teal);color:#004f45}
+.edge[aria-pressed=true] i{background:var(--teal);color:white;border-color:var(--teal)}
+.edge[aria-pressed=true] i:before{content:"✓"}
+.ruler{height:.8rem;position:relative;display:flex;justify-content:space-evenly;align-items:center}
+.ruler:before{content:"";width:100%;border-top:2px solid #8ba9a6;position:absolute}
+.ruler b{height:55%;border-left:2px solid #8ba9a6}
+.ruler b:nth-child(3){height:100%}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:.6rem}
+.rule{background:#f1f5f4;padding:.75rem;border-radius:.55rem;font-weight:650}
+.rule strong{color:var(--muted);font-size:.92rem}
+.rule[data-met=true]{background:var(--wash)}
+.rule[data-met=true] strong{color:var(--teal)}
+#conclusion{background:var(--deep);color:white;padding:.85rem 1rem;border-radius:.55rem}
+#count{font-weight:750;margin-right:.55rem;white-space:nowrap}
+.legend{gap:.55rem 1.4rem;margin:.55rem 0}
+.legend strong{color:var(--teal);font-size:1.35rem;margin-right:.35rem}
+.legend span+span strong{color:var(--ochre)}
+.bar{height:1.65rem;display:block;width:100%;margin:.6rem 0}
+footer{font-size:.88rem}
+@media(max-width:620px){
+.axis{grid-template-columns:1fr;gap:.45rem}
+.scale svg{width:2.1rem;height:1.9rem}
+.rules{grid-template-columns:1fr}
+.tools{width:100%;gap:.35rem}
+.tools button{padding:.32rem .48rem;font-size:.9rem}
+.edge{font-size:.92rem;gap:.28rem;padding:.4rem .48rem}
+.ruler b:nth-child(even){display:none}
+#count{display:block}
+}
+@page{size:A4;margin:15mm}
+@media print{
+body{background:white;font-size:11pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+main{padding:0;max-width:none}
+header a,.tools,#print,.hint .action{display:none}
+section,.axis,.rule{break-inside:avoid}
+section{padding:4mm}
+.axis{grid-template-columns:28mm 1fr}
+.rules{grid-template-columns:1fr 1fr}
+.edge[aria-pressed=true]{border:2px solid #142e36}
+.edge[aria-pressed=true] i,#conclusion{color:#142e36;background:white}
+#conclusion{border:1px solid var(--ink)}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><span class="mark" aria-hidden="true"></span>Knowhow <span>R785 · 地理 · V055</span></div>
+  <a href="teacher.html#V055">回到教师版</a>
+</header>
+<h1>物种分布的四个边缘</h1>
+<noscript>请开启 JavaScript 后使用模拟和打印功能。</noscript>
+<section aria-labelledby="model">
+  <div class="top">
+    <h2 id="model">一个模拟物种的调查记录</h2>
+    <div class="tools">
+      <button id="three" type="button">三端示例</button>
+      <button id="four" type="button">四端示例</button>
+      <button id="reset" type="button">重置</button>
+    </div>
+  </div>
+  <p class="hint"><span class="action">点选已有调查记录的端点，再点一次可取消。</span>两条线分别表示纬度范围和海拔范围。四个端点可以来自不同地点，不要求在地图的四角设站。</p>
+  <div class="axes">
+    <div class="axis" role="group" aria-label="纬度范围">
+      <span class="scale">
+        <svg viewBox="0 0 54 46" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <circle cx="27" cy="23" r="20" fill="#e3f3ed"/><ellipse cx="27" cy="23" rx="10" ry="20"/>
+          <path d="M7 23H47M10 13H44M10 33H44"/>
+        </svg>纬度
+      </span>
+      <div class="track">
+        <button class="edge" type="button" id="latLow" aria-pressed="false"><i aria-hidden="true"></i>低纬端</button>
+        <div class="ruler" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+        <button class="edge" type="button" id="latHigh" aria-pressed="false"><i aria-hidden="true"></i>高纬端</button>
+      </div>
+    </div>
+    <div class="axis" role="group" aria-label="海拔范围">
+      <span class="scale">
+        <svg viewBox="0 0 54 46" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true">
+          <path fill="#e3f3ed" d="M2 39 17 15 22 22 32 5 52 39Z"/>
+          <path d="M12 39 22 22M24 19 29 21 33 17 36 20 40 19M3 43H51"/>
+        </svg>海拔
+      </span>
+      <div class="track">
+        <button class="edge" type="button" id="altLow" aria-pressed="false"><i aria-hidden="true"></i>低海拔端</button>
+        <div class="ruler" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+        <button class="edge" type="button" id="altHigh" aria-pressed="false"><i aria-hidden="true"></i>高海拔端</button>
+      </div>
+    </div>
+  </div>
+  <div role="status" aria-live="polite" aria-atomic="true">
+    <div class="rules">
+      <p class="rule">两维至少各有一端<strong id="both">未满足</strong></p>
+      <p class="rule">四端都覆盖<strong id="all">未满足</strong></p>
+    </div>
+    <p id="conclusion"><span id="count"></span><span id="detail"></span></p>
+  </div>
+</section>
+<section id="study" aria-labelledby="sample">
+  <h2 id="sample">论文样本中的物种比例</h2>
+  <div class="legend">
+    <span><strong>约 33%</strong>两维至少各有一端</span>
+    <span><strong>7.8%</strong>四端都覆盖</span>
+  </div>
+  <svg class="bar" viewBox="0 0 1000 26" preserveAspectRatio="none" role="img" aria-label="全条表示研究涉及的全部物种。橙色的四端覆盖部分位于约占三分之一的两维覆盖范围内。">
+    <rect width="1000" height="26" fill="#e2eae8"/>
+    <rect width="330" height="26" fill="#007568"/>
+    <rect width="78" height="12" y="7" fill="#f2a14b"/>
+  </svg>
+  <p>全条代表研究涉及的全部物种。橙色短条嵌在绿色长条内，四端都覆盖的物种也计入约 33% 的那一组，两个比例不能相加。</p>
+  <p class="hint">上方的点选只改变模拟物种的记录。仅凭调查覆盖的范围，无法判断物种分布是否已经移动。</p>
+</section>
+<footer>
+  <div>Parker 等（2024）<i>Global Change Biology</i> 30，e17408<br>
+  <a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gcb.17408#page=8" target="_blank" rel="noopener noreferrer">原刊第 8 页 · 第 3.4 节</a>（联网查看，可能需要机构访问）</div>
+  <button id="print" type="button">打印当前记录</button>
+</footer>
+</main>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const ends = Array.from(document.querySelectorAll('.edge'));
+function display() {
+  const selected = ends.map(el => el.getAttribute('aria-pressed') === 'true');
+  const lat = selected[0] || selected[1];
+  const alt = selected[2] || selected[3];
+  const missing = ends.filter((_, i) => !selected[i]).map(el => el.textContent);
+  for (const [id, met] of [['both', lat && alt], ['all', missing.length === 0]]) {
+    const label = byId(id);
+    label.textContent = met ? '满足' : '未满足';
+    label.parentElement.dataset.met = String(met);
+  }
+  byId('count').textContent = '已覆盖 ' + (4 - missing.length) + ' / 4 端';
+  let detail;
+  if (!lat && !alt) detail = '尚未选择记录。试着先选同一维度的两端，再改成每个维度各选一端。';
+  else if (!lat || !alt) detail = (lat ? '海拔' : '纬度') + '维度还没有记录，两项都未满足。';
+  else if (missing.length) detail = '两个维度都有记录。四端覆盖还缺' + missing.join('、') + '。';
+  else detail = '纬度和海拔的两端都有记录，两项都满足。';
+  byId('detail').textContent = detail;
+}
+function preset(n) {
+  ends.forEach((el, i) => el.setAttribute('aria-pressed', String(i < n)));
+  display();
+}
+ends.forEach(el => el.addEventListener('click', () => {
+  el.setAttribute('aria-pressed', String(el.getAttribute('aria-pressed') !== 'true'));
+  display();
+}));
+byId('three').addEventListener('click', () => preset(3));
+byId('four').addEventListener('click', () => preset(4));
+byId('reset').addEventListener('click', () => preset(0));
+byId('print').addEventListener('click', () => window.print());
+display();
+</script>
+</body>
+</html>

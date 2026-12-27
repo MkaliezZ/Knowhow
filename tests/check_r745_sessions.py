@@ -14,7 +14,7 @@ from check_r728_sessions import submit
 from check_r731_sessions import saved
 from check_r740_sessions import start
 from page_reference import has_page, page_numbers
-from r761_placements import additions as archived_additions
+from r761_placements import additions as archived_additions, journal_r785
 
 
 SUBJECTS = {
@@ -47,7 +47,7 @@ R767 = {'V098': ('思想政治', 11, 11, 11), 'V217': ('艺术', 93, 10, 12),
 R767_ALTERNATES = {'V206': ('科学', 16, 6, 6)}
 R768 = {'V007': ('体育与健康', 34, 2)}
 R768_ALTERNATES = {'V157': ('科学', 115, 8), 'V158': ('科学', 90, 8), 'V167': ('科学', 105, 4)}
-CURRENT_GAPS = 144
+CURRENT_GAPS = 143
 
 
 def partition():
@@ -242,6 +242,19 @@ def remaining_r777(prior):
     return current
 
 
+def remaining_r785(r779):
+    """R780–782 refined the evidence. Only V055 gained original practice in R785."""
+    prior = read(ROOT / 'handoff/R782/remaining.json')
+    remaining = read(ROOT / 'handoff/R785/remaining.json')
+    row = journal_r785()
+    if (len(prior) != 144 or len(r779) != len(prior)
+            or any(dict(old, reason=new['reason'], sources=new['sources']) != new
+                   for old, new in zip(r779, prior))
+            or len(remaining) != 143 or remaining != [r for r in prior if r['id'] != row['id']]):
+        raise ValueError('R785 must resolve exactly the V055 journal entry in the R782 gap list')
+    return [dict(row['current'], id=row['id'], topic=row['topic'], subject=row['subject'])], remaining
+
+
 def check_coverage(executable, extra_books=()):
     volumes = json.loads(subprocess.check_output([executable, 'coverage', '--by-volume'], cwd=ROOT))
     by_book = {}
@@ -283,12 +296,13 @@ def check_coverage(executable, extra_books=()):
     # R776 adds only supplements. No original website acquires a page number.
     companion = list(archived_additions('R776').values())
     _, ifrs, _, r778 = partition_books('R778', remaining_r777(r775))
-    _, imf, _, remaining = partition_books('R779', r778)
+    _, imf, _, r779 = partition_books('R779', r778)
+    journal, remaining = remaining_r785(r779)
     expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
     actual = set(gaps)
     count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams,
                                 r763_pages, r764_pages, r766_pages, r767_pages, r768_pages, arts, philosophy,
-                                charter, household, tutorials, ifrs, imf)))
+                                charter, household, tutorials, ifrs, imf, journal)))
     if not len(remaining) == len(expected) == len(gaps) == len(actual) == count == CURRENT_GAPS or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
@@ -307,7 +321,7 @@ def check_coverage(executable, extra_books=()):
                 + resolved + alternates + later + other + closed + diagrams + r763_pages
                 + r764_pages + supplements + r766_pages + readings + r767_pages + annual
                 + r768_pages + science_books + arts + geography + philosophy + charter + accounting
-                + household + reports + tutorials + cloud + companion + ifrs + imf + list(extra_books)):
+                + household + reports + tutorials + cloud + companion + ifrs + imf + journal + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']
