@@ -2,6 +2,16 @@
 
 [下载离线网页选练](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音版](Knowhow-R744-handoff.zip) · [下载离线分年级表](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音版](Knowhow-R744-grades-1-9.zip) · [分年级统计](grades.csv) · [校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt)
 
+## Q21216
+
+九年级数学 `M9-0428` 迁移题（原题号 `math.quadratic-zero-product.q2`）勘误。原包用零乘积描述纸板面积，条件有误。请按以下题意作答。
+
+> 长方形纸板的长为 x 厘米，宽为 (5−x) 厘米，长大于宽。面积为 4 平方厘米，由 x(5−x)＝4 得 (x−1)(x−4)＝0。x 应取哪个值？
+
+正确选项仍为 **B，4**。当 x＝1 时宽为 4，违反长大于宽的条件。当 x＝4 时宽为 1，面积为 4。压强可作求面积的拓展情境。解这道题只需用零乘积法求根并检验条件。
+
+[题干、解析和关联说明对照](errata.json)记录发布原文和当前题库的修订。R744 下载文件保留发布时的内容与校验值。当前本地应用使用修订后的题目。
+
 ## 直接使用
 
 将网页包完整解压到一个文件夹。教师打开 `index.html`。给学生分发整个 `student` 文件夹，让他们打开 `练习.html`。学生端用组号查找，不显示可能透露答案的知识点标题。教师端还可用知识点、原题号、课标条目和教材版本查找。打印只保留当前练习。离线版内置配图和录音，打开外部原文仍需联网。
@@ -43,7 +53,6 @@
 
 ```sh
 python3.13 -B handoff/R744/build.py --offline-dir target/R744/delivery
-python3.13 -B tests/export_grade_practice.py target/R744/delivery/Knowhow-R744-grades-1-9-offline.zip --page-pairs
 python3.13 -B -m unittest discover -s tests -p 'test_r744_*.py'
 python3.13 -B tests/check_r744_grades.py target/R744/delivery/Knowhow-R744-grades-1-9-offline.zip
 python3.13 -B tests/check_r744_offline.py target/R744/delivery/Knowhow-R744-handoff-offline.zip

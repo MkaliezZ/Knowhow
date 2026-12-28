@@ -2,7 +2,7 @@
 
 [下载精简版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R810/Knowhow-R810.zip) · [概念源文件](../../content/essentials/) · [代表练习](practice.csv) · [返回首页](../../README.md)
 
-解压后用浏览器打开 `index.html`。选学科和主题，先读规律，再展开看例子、易错点和关联概念。输入“潮汐”，先从小学科学看曲线怎样重复，再去高中地理看月相为什么会影响潮差。搜索时可切换学段。
+解压后用浏览器打开 `index.html`。选学科和主题，先读规律，再展开看例子、易错点和关联概念。输入“潮汐”，先从小学科学看曲线怎样重复，再去高中地理看日、地、月的相对位置怎样影响潮差。搜索时可切换学段。
 
 ## 怎样选取和合并
 
@@ -25,7 +25,7 @@
 
 ## 复验
 
-仓库根目录使用 Python 3.11 以上版本、Node.js 和 jsdom 26。两个 Python 脚本默认只比对，追加 `--write` 可重建各自的输出。跨科逐条复核表手工维护。
+仓库根目录使用 Python 3.11 以上版本、Node.js 和 jsdom 26。两个 Python 脚本默认只比对，追加 `--write` 可重建各自的输出。跨科逐条复核表手工维护。[R811](../R811/README.md) 已补全表中 6 条复核理由。为保持本版可复现，构建时保留修订前的[提要](previous-cards.json)和[关联说明](concept-links.json)。
 
 ```sh
 python3 -B handoff/R810/audit.py

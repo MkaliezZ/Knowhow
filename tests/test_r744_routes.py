@@ -8,6 +8,7 @@ from export_core_practice import safe
 from export_grade_practice import curriculum_entries
 from grade_nine_routes import CONTENT, SOURCES
 from page_reference import has_page
+from r811_archive import historical_edge
 from test_r735_workbook import read, table
 from test_r744_peers import HERE, GRADES, LIB, PREVIOUS, records
 
@@ -78,6 +79,7 @@ class WorkbookRoutes(unittest.TestCase):
                 if q['topic'] in cls.code and not q.get('preview'):
                     cls.questions[q['id']] = (q['topic'], bool(q.get('transfer')))
             for edge in data['links']:
+                edge = historical_edge(edge)
                 a, b = edge['prerequisite'], edge['unlocks']
                 if a in cls.code and b in cls.code and edge['reason'].strip():
                     cls.links[frozenset((a, b))].add(edge['reason'])

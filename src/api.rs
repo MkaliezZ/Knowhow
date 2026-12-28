@@ -140,7 +140,11 @@ pub fn router(graph: Catalog, path: &path::Path) -> Result<Router> {
                         ",",
                         "},",
                         include_str!("../content/essentials/relations.json"),
-                        ", true);"
+                        ", true);\n",
+                        include_str!("../ui/essential-pages.js"),
+                        "\nmountPageSources(",
+                        include_str!("../content/textbooks/essential-sources.json"),
+                        ");"
                     ),
                 )
             }),

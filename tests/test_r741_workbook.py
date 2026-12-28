@@ -6,6 +6,7 @@ import re
 import unittest
 from zipfile import ZipFile
 
+from r811_archive import historical_edge
 from export_core_practice import TYPES, safe
 from export_grade_practice import curriculum_entries
 from grade_nine_routes import CORE, SOURCES
@@ -69,6 +70,7 @@ class GradeSixDirectPractice(unittest.TestCase):
                 if q['id'] in wanted:
                     cls.bank[q['id']] = q
             for e in data['links']:
+                e = historical_edge(e)
                 a, b = e['prerequisite'], e['unlocks']
                 if e['reason'].strip():
                     cls.links[frozenset((a, b))].add(e['reason'])

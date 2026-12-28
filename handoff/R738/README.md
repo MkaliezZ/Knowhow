@@ -2,6 +2,8 @@
 
 [下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R738/Knowhow-R738-handoff.zip) · [下载一至九年级分年级题包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R738/Knowhow-R738-grades-1-9.zip) · [题量与校验值](state.json) · [正式版 R715](https://github.com/MkaliezZ/Knowhow/releases/latest)
 
+> 九年级纸板面积题 `math.quadratic-zero-product.q2` 与 R744 使用同一原题。请按[题干与解答勘误](../R744/README.md#q21216)作答，答案仍为 4。
+
 ## 先选一组试用
 
 完整解压离线练习包。教师打开 `index.html`，选择本课学科和跨科复习学科，可按组号、印刷页或关键词筛选。学生只需完整的 `student` 文件夹，打开其中的 `练习.html`。每组都可以切换本页练习、同科复习、跨科复习、跨科追问，打印时只输出当前所选内容。

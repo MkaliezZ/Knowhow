@@ -95,7 +95,7 @@ def check_review(topics, links):
         a,b = key = row['起点'],row['终点']
         old,new = row['原关系'],row['现关系']
         check(key not in seen and topics[a]['subject'] != topics[b]['subject'], key)
-        check(by_pair[key]['strength'] == new and row['复核依据'].strip(), key)
+        check(by_pair[key]['strength'] == new and row['复核依据'].strip().endswith('。'), key)
         if old != new:
             check(by_pair[key]['reason'] == row['复核依据'], key)
         seen.add(key)

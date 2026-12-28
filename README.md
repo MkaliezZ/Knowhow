@@ -4,9 +4,9 @@
 
 > **正式版 R744 · 一至九年级数学与英语**　[最新 Release](https://github.com/MkaliezZ/Knowhow/releases/latest)
 >
-> 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt)
+> 网页选练　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　｜　分年级题包　[含离线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [在线录音](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　｜　[SHA-256 校验值](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [九年级数学 Q21216 勘误](handoff/R744/README.md#q21216)
 
-> **R810 精简版**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R810/Knowhow-R810.zip) · [统计与核验](handoff/R810/README.md)
+> **R811 精简版**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R811/Knowhow-R811.zip) · [使用与核验](handoff/R811/README.md)
 
 Knowhow 把中小学知识点、教材页码和诊断题连成一张图。教师可以按年级和册次选题，用基础题检查理解，再用迁移题观察学生能否把方法用到新情境。
 
@@ -21,16 +21,22 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R810（开发版）
+## 当前进度 · R811（开发版）
+
+**R811 九科提要与原页**　[下载精简版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R811/Knowhow-R811.zip) · [配套题号](handoff/R811/practice.csv) · [概念关联](handoff/R811/relations.csv) · [教材页码](handoff/R811/pages.csv)
+
+解压打开 `index.html`。九科仍是 **215 条提要**。搜索“平均速度”，展开后点“查原页”，能看到书中第 23 页对应 PDF 第 30 页。提要可离线阅读，打开站外书影或 PDF 需要联网。
+
+逐条复核 78 条概念关联，修订其中 21 条说明。代表练习之间的[跨科联系](handoff/R811/cross-practice.csv)另列必要先修、方法迁移和情境拓展。七门理科的 322 个练习入口已附原页依据。[原 21 处待核页码](handoff/R811/priority.md)仍待同版原件核实，英语新课件只作查找线索。
+
+<details>
+<summary>原题库统计及截至 R810 的更新记录（按学习条目计数）</summary>
 
 **R810 九科知识提要**　[下载九科知识提要](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R810/Knowhow-R810.zip) · [使用说明](handoff/R810/README.md) · [练习入口](handoff/R810/practice.csv) · [跨科复核](handoff/R810/cross-review.csv)
 
 解压打开 `index.html`。先看一句规律，点开看例子和易错点。搜索“平均速度”，试着解释中途停留的 10 秒该算在哪里。切换到英语，比较一般过去时和现在完成时。
 
 本版精选 **215 条提要**，覆盖数学、英语、科学、物理、化学、生物、地理、信息科技和技术与工程。本地应用点“全部资料”可查教材、题目和完整图谱。[数英逐年级核对](handoff/R810/grades.csv)和[全库关联检查](handoff/R810/relations.csv)单独列出。
-
-<details>
-<summary>原题库统计及 R809 以前的更新记录（按学习条目计数）</summary>
 
 九科图谱收录 **27,434 个知识点**、**157,048 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
 
@@ -706,6 +712,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R811 提要与原页核验](handoff/R811/README.md) · [练习间的跨科联系](handoff/R811/cross-practice.csv) · [原件补查](handoff/R811/priority.md)
 - [R810 九科提要与关联复核](handoff/R810/README.md) · [概念源文件](content/essentials/) · [数英复核](handoff/R810/grades.csv)
 
 <details>

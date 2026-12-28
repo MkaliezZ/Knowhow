@@ -7,6 +7,7 @@ import unittest
 from zipfile import ZipFile
 
 from archive_placements import before_r742, R742_TOPICS, R742_EDITS
+from r811_archive import historical_edge
 from export_core_practice import TYPES, figure_svg, listening_scripts, safe
 from export_grade_practice import curriculum_entries
 from grade_nine_routes import CONTENT, CORE
@@ -68,6 +69,7 @@ class PrimaryWorkbook(unittest.TestCase):
                 if q['id'] in wanted:
                     cls.bank[q['id']] = q
             for edge in data['links']:
+                edge = historical_edge(edge)
                 a, b = edge['prerequisite'], edge['unlocks']
                 if edge['reason'].strip():
                     cls.links[frozenset((a, b))].add(edge['reason'])

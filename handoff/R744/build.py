@@ -22,10 +22,32 @@ read, valid, table = (LIB[k] for k in ('read', 'valid', 'table'))
 AUDIO = runpy.run_path(str(HERE / 'audio.py'))
 
 
-def grade_archive(path):
+def published_text(bank, links, *, worksheet=False):
+    """Restore the historical wording only when rebuilding the R744 release."""
+    erratum = json.loads((HERE / 'errata.json').read_bytes())
+    question = bank[erratum['question']]
+    old, current = erratum['published'], erratum['corrected']
+    for field in ('prompt','feedback'):
+        valid(question[field] == current[field], (erratum['question'],field))
+        question[field] = old[field]
+    a, b = erratum['from'], erratum['to']
+    if worksheet:
+        key = frozenset((a,b))
+        valid(links[key] == current['reason'], key)
+        links[key] = old['reason']
+    else:
+        valid(links[a][b] == links[b][a] == current['reason'], (a,b))
+        links[a][b] = links[b][a] = old['reason']
+
+
+def restore_worksheet(bank, links):
+    published_text(bank, links, worksheet=True)
+
+
+def grade_archive(path, commit=BASE):
     tmp = path.with_suffix('.tmp')
     tmp.unlink(missing_ok=True)
-    LIB['build_grades'](tmp, BASE, include_pages=True)
+    LIB['build_grades'](tmp, commit, include_pages=True, prepare_archive=restore_worksheet)
     tmp.replace(path)
 
 
@@ -149,6 +171,7 @@ def workbook(grades=GRADES):
     clips = AUDIO['load_audio'](grades)
     data = LIB['collect']()
     topics, _, bank, _, links = data
+    published_text(bank, links)
     direct = LIB['prior']['common_sections'](bank)
     entries, paths, changes = catalogue(data, direct, LIB['curriculum_entries'](), grades)
     alt = runpy.run_path(str(HERE / 'alternates.py'))
@@ -281,6 +304,7 @@ def build(reuse_grades=False, offline_dir=None):
     if offline_dir:
         offline_dir.mkdir(parents=True, exist_ok=True)
         package(files, clips, offline_dir/'Knowhow-R744-handoff-offline.zip', True)
+        grade_archive(offline_dir/'Knowhow-R744-grades-1-9-offline.zip', commit=None)
     with ZipFile(GRADES) as z:
         ids = [[r[0] for name in z.namelist() if name.endswith('/teacher/' + filename)
                 for r in LIB['rows'](z, name)] for filename in ('答案.csv', '分册补充答案.csv')]

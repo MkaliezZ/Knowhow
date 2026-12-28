@@ -87,7 +87,10 @@ def package(html):
 def build():
     topics, _, _, modes = load()
     books = {s:read(DATA / (stem+'.json')) for s,stem in SUBJECTS.items()}
-    links = read(DATA / 'relations.json')
+    # Preserve the published R810 ZIP and exercise roster after editorial changes.
+    previous = read(HERE / 'previous-cards.json')
+    books = {s:[previous.get(s + '/' + t['title'], t) for t in items] for s,items in books.items()}
+    links = read(HERE / 'concept-links.json')
     cards = validate(books,links,topics,modes)
     rows = [['学科','学段','主题','概念','题库入口','主年级','学习任务']]
     for key,r in cards.items():

@@ -287354,7 +287354,7 @@
       "prerequisite": "science.ruler-offset-endpoint-length",
       "unlocks": "math.circumference",
       "strength": "helpful",
-      "reason": "测圆滚动一周时可从纸上两个接触标记作差，避免用终点刻度代替实际滚动长度。"
+      "reason": "圆盘沿直线无滑动地滚动整数圈，用终点刻度减起点刻度，再除以圈数求周长。"
     },
     {
       "prerequisite": "math.circumference",
@@ -374792,7 +374792,7 @@
       "prerequisite": "science.read-temperature-scale",
       "unlocks": "math.integer-axis",
       "strength": "helpful",
-      "reason": "把零刻度放在中间，沿温度计向上读，再把高低关系转到向右增大的数轴上。"
+      "reason": "温度计上 −4 ℃ 的刻度高于 −11 ℃。在向右增大的数轴上，−4 也在 −11 的右侧。"
     },
     {
       "prerequisite": "chinese.game-turns",
@@ -377366,7 +377366,7 @@
       "prerequisite": "physics.pressure-contact",
       "unlocks": "math.quadratic-zero-product",
       "strength": "helpful",
-      "reason": "给定压力和压强可先反求实际受力面积，再用底面尺寸列方程。零乘积所得的根还要符合长度为正的条件。"
+      "reason": "在压强应用题中，可由压力和压强求受力面积，再用长宽关系列方程。解出后要核对边长和大小关系。单独解方程无需压强知识。"
     },
     {
       "prerequisite": "biology.separate-moss-occupied-plot-frequency-from-moss-surface-cover",
@@ -388913,9 +388913,9 @@
     {
       "id": "math.quadratic-zero-product.q2",
       "topic": "math.quadratic-zero-product",
-      "prompt": "纸板长与宽的积给出式子 (x−1)(x−4)＝0，但尺寸要求 x＞2。可保留哪个解？",
+      "prompt": "长方形纸板的长为 x 厘米，宽为 (5−x) 厘米，长大于宽。面积为 4 平方厘米，由 x(5−x)＝4 得 (x−1)(x−4)＝0。x 应取哪个值？",
       "hint": "先求代数解，再检验题意限制。",
-      "feedback": "候选值为一和四，只有四大于二。",
+      "feedback": "当 x＝1 时，宽为 4 厘米，长小于宽。当 x＝4 时，宽为 1 厘米，符合长大于宽且面积为 4 平方厘米的条件。",
       "transfer": true,
       "type": "choice",
       "options": [

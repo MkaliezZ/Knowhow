@@ -132269,7 +132269,7 @@
     {
       "prerequisite": "math.pep3b-bracket-first",
       "unlocks": "physics.series-resistance-equivalent",
-      "reason": "把同一电流下的各段电压相加，再用括号表示总电阻，能看清串联公式的来源。",
+      "reason": "串联电路中，已知总电压、另一电阻两端的电压和电流时，先用括号算电压差，再除以电流求待测电阻。",
       "strength": "helpful"
     },
     {
@@ -133884,7 +133884,7 @@
       "prerequisite": "math.fraction-equation-extraneous",
       "unlocks": "physics.ohm-test-fixed-resistor",
       "strength": "helpful",
-      "reason": "先排除让分母为零的候选读数，再用同一工况下非零电流和对应电压求电阻。"
+      "reason": "用 R＝U/I 求电阻，先核对同一工况下的电流是否为零。这和解分式方程先检查分母的要求相同。"
     },
     {
       "prerequisite": "math.choose-the-unknown-in-a-power-before-selecting-an-inverse",

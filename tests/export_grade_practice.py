@@ -556,7 +556,7 @@ def write_group(z, grade, subject, rows, data, activities, commit, files, page_p
     return [grade, subject, len(rows), len(student) - 1, figures, len(audio), observed]
 
 
-def build(output, commit=None, *, include_pages=False):
+def build(output, commit=None, *, include_pages=False, prepare_archive=None):
     files = audio_files(commit)
     groups = defaultdict(list)
     for row in collect():
@@ -573,6 +573,8 @@ def build(output, commit=None, *, include_pages=False):
         notes.update(additions)
     volume_pairs = [] if include_pages else None
     data = materials(groups, page_pairs, volume_pairs)
+    if prepare_archive is not None:
+        prepare_archive(data[0], data[2])
     activities = {t['topic']: t for t in read('practice/english-preparatory-topics.json')}
     cues = read('practice/english-preparatory-cues.json')
     if len(cues) != len(activities) or {c['topic'] for c in cues} != activities.keys():

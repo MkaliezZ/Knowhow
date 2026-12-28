@@ -4,9 +4,9 @@
 
 > **Release R744 · Grades 1–9 Math and English** · [Latest release](https://github.com/MkaliezZ/Knowhow/releases/latest)
 >
-> Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt)
+> Workbook · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-handoff.zip)　|　Grade worksheets · [Offline audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9-offline.zip) · [Online audio](https://github.com/MkaliezZ/Knowhow/releases/download/R744/Knowhow-R744-grades-1-9.zip)　|　[SHA-256 checksums](https://github.com/MkaliezZ/Knowhow/releases/download/R744/SHA256SUMS.txt) · [Grade 9 math correction for Q21216](handoff/R744/README.md#q21216)
 
-> **R810 concise edition** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R810/Knowhow-R810.zip) · [Scope and checks](handoff/R810/README.md)
+> **R811 concise edition** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R811/Knowhow-R811.zip) · [Scope and checks](handoff/R811/README.md)
 
 Knowhow links K–12 topics to textbook references and diagnostic questions. Teachers can choose a grade and volume, check basic understanding, then use transfer questions to see how learners apply an idea in a new setting.
 
@@ -21,16 +21,22 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R810 (development)
+## Current status · R811 (development)
+
+**R811 Core concepts and source pages** · [Download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R811/Knowhow-R811.zip) · [Practice pairs](handoff/R811/practice.csv) · [Concept links](handoff/R811/relations.csv) · [Page references](handoff/R811/pages.csv)
+
+Open `index.html` after unzipping. The Chinese-language guide keeps **215 concepts across nine subjects**. Search for `平均速度` (average speed), expand the card and choose “查原页”. The textbook shows page 23 and the PDF viewer shows page 30. Reading the guide works offline. Opening an external scan or PDF requires a connection.
+
+We reviewed all 78 study links and revised 21 explanations. A [separate review](handoff/R811/cross-practice.csv) distinguishes prerequisites from optional links between practice tasks. The seven science and technology subjects now have source references for 322 practice entries. The [21 outstanding page requests](handoff/R811/priority.md) remain open. The new English slides do not establish printed page numbers.
+
+<details>
+<summary>Question bank totals and updates through R810 (topics count catalog entries)</summary>
 
 **R810 Core concepts** · [Download the nine-subject guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R810/Knowhow-R810.zip) · [Guide](handoff/R810/README.md) · [Practice links](handoff/R810/practice.csv) · [Cross-subject review](handoff/R810/cross-review.csv)
 
 Unzip and open `index.html`. Each entry starts with a rule. Expand it for an example and a common misconception. Search for `平均速度` and decide whether a ten-second stop counts toward travel time. In English, compare the simple past with the present perfect.
 
 The Chinese-language guide covers **215 selected concepts** in mathematics, English, science, physics, chemistry, biology, geography, information technology and engineering. Choose “全部资料” in the local app for textbooks, questions and the full graph. See the [grade checks for math and English](handoff/R810/grades.csv) and [graph audit](handoff/R810/relations.csv).
-
-<details>
-<summary>Question bank totals and updates through R809 (topics count catalog entries)</summary>
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
 
@@ -706,6 +712,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R811 guide and review](handoff/R811/README.md) · [Practice links](handoff/R811/cross-practice.csv) · [Source checks](handoff/R811/priority.md)
 - [R810 guide and link review](handoff/R810/README.md) · [Concept data](content/essentials/) · [Math and English checks](handoff/R810/grades.csv)
 
 <details>

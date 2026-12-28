@@ -116470,7 +116470,7 @@
       "prerequisite": "geography.global-land-water-area-from-equal-area-samples",
       "unlocks": "math.prob-recover-a-marginal-from-independent-overlap",
       "strength": "helpful",
-      "reason": "等面积抽样使海陆面积比例可以用抽中概率表示，再由独立事件乘法反求比例并检查除数。"
+      "reason": "拓展时可在等面积格网中等可能、有放回地独立抽两次。已知两次均抽中海洋的概率和第一次抽中海洋的非零概率，可相除求第二次抽中海洋的概率。"
     },
     {
       "prerequisite": "geography.map-orientation-arrow",

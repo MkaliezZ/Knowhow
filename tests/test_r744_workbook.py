@@ -8,6 +8,7 @@ import unittest
 from zipfile import ZipFile
 
 from export_core_practice import answer, figure_svg
+from r811_archive import ERRATUM, historical_question
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R744'
@@ -82,6 +83,7 @@ class Workbook(unittest.TestCase):
     def test_every_prompt_answer_and_recording(self):
         by_id = {a['id']: n for n, a in self.guide['solutions'].items()}
         self.assertEqual(len(by_id), len(self.public['questions']))
+        self.assertEqual(by_id[ERRATUM['question']], ERRATUM['code'])
         sounds, figures = set(), set()
         content = ROOT/'content'
         paths = [content/'curriculum.json', *sorted((content/'subjects').glob('*.json')), HERE/'privacy.json']
@@ -95,6 +97,11 @@ class Workbook(unittest.TestCase):
                 seen.add(key)
                 num = by_id[key]
                 self.assertFalse(q.get('preview'), key)
+                if key == ERRATUM['question']:
+                    self.assertIn('x(5−x)＝4', q['prompt'])
+                    roots = [x for x in (1, 4) if x * (5 - x) == 4 and x > 5 - x > 0]
+                    self.assertEqual(roots, [int(q['options'][q['correct']])])
+                    q = historical_question(q)
                 task = dict(mode='迁移' if q.get('transfer') else '基础', prompt=q['prompt'])
                 letter, expected, unit, tol, _ = answer(q)
                 if letter:

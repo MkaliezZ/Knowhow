@@ -1,9 +1,9 @@
 ﻿起点,终点,原关系,现关系,复核依据
 biology.co2-plants,chemistry.trace-carbon-and-oxygen-through-photosynthesis-respiration-and-combustion,required,required,白天净吸收二氧化碳时仍有呼吸，须先分清两种作用的气体方向，才能画对碳流箭头。
 chemistry.atomic-number-protons,physics.decode-nuclide-notation-using-proton-neutron-and-electron-counts-with-separated-roles,required,required,同位素判断要先按质子数认定同一元素，质量数相同不足为据。
-chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount,biology.biotech-food-ph-labels-and-sensory-evidence,required,required,同温成品的
+chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount,biology.biotech-food-ph-labels-and-sensory-evidence,required,required,同温成品的 pH 分别为 4 和 5，能比较酸性强弱，不能直接由这两个数推出品尝时的酸味强弱。
 chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount,biology.ecology-acid-deposition-watershed-buffer-and-response,required,required,要把两湖的 pH 降幅读成酸化程度差异，先要知道同温下 pH 越低酸性越强。
-chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount,biology.regulation-buffer-ph-response-and-capacity,required,required,缓冲题既比较
+chemistry.compare-acidity-at-the-same-temperature-without-treating-ph-as-a-linear-amount,biology.regulation-buffer-ph-response-and-capacity,required,required,等量扰动后比较 pH 的变化幅度，可以判断缓冲效果。不能将 pH 变化量直接当成所加酸的量。
 chemistry.ion-charge-electrons,physics.track-electron-transfer-and-conserved-charge-across-an-isolated-pair,required,required,从甲得电子推断乙的电性，要用失去负电荷使净电荷变正这一关系。
 geography.relative-elevation-from-common-sea-level-datum,english.nature-measurement-label-reference-and-units-in-english,required,required,比较英文地形标注前要分清海平面和谷底两个高度基准。
 geography.renewable-stock-vs-flow,biology.ecological-safety-capacity-and-use,required,required,判断水域长期超采的后果，须把同一时期的取用量和补给量放在一起比较。
@@ -91,9 +91,9 @@ math.vector-vector-difference-between-two-heads,physics.connect-small-velocity-v
 math.volume-units-cubic-cm-dm-litre-conversion,physics.convert-density-units-by-scaling-both-mass-and-cubed-length,required,required,密度单位换算要把厘米与米的倍率立方，不能照搬长度的进率。
 math.weighted-average-frequency,chemistry.explain-why-tabulated-relative-atomic-mass-can-differ-from-isotope-mass-numbers,required,required,相对质量10与11的原子份额不同，求平均须分别按20%和80%加权。
 physics.compare-single-photon-energy-using-frequency-while-separating-beam-intensity,chemistry.infer-quantized-energy-gaps-from-matched-absorption-and-emission-lines,required,required,谱线变亮而频率不变时，能级差不变的依据是单光子能量由频率决定。
-physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window,chemistry.convert-electrolysis-charge-to-product-amount-with-faraday-stoichiometry-and-efficiency,required,required,电解记录只给
+physics.compute-average-current-from-net-charge-through-one-cross-section-and-a-time-window,chemistry.convert-electrolysis-charge-to-product-amount-with-faraday-stoichiometry-and-efficiency,required,required,电解题给出恒定电流 2 A 和通电时间 480 s，须先算出电荷量 960 C，才能按题给法拉第常数换算电子的物质的量。
 physics.convert-density-units-by-scaling-both-mass-and-cubed-length,chemistry.derive-crystal-density-from-the-unit-cell-inventory-and-converted-spatial-volume,required,required,虽然两题使用同一套单位，目标还要求核对晶胞密度换算，必须将长度换算因子立方。
-physics.electric-energy-power-time,chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration,required,required,已知可用电能
+physics.electric-energy-power-time,chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration,required,required,用可用电能 18 kWh 除以持续功率 6 kW 得 3 h。判断能否供电还须核对负载有没有超过最大输出功率。
 physics.electric-energy-power-time,chemistry.compare-chemical-cell-output-from-voltage-current-and-discharge-duration-under-a-common-load,required,required,分段供电题需逐段用功率乘时长求电能，再将两段结果相加。
 physics.electric-energy-power-time,chemistry.compare-electrolyzer-and-galvanic-operation-as-energy-input-and-recovery-with-a-common-boundary,required,helpful,题目直接给出能量。若资料只给功率与时长，才用二者换算电能。
 physics.follow-conventional-current-and-electron-motion-in-a-metallic-dc-path,chemistry.assign-galvanic-anode-cathode-and-external-electron-direction-from-half-processes,required,required,迁移题从电子流向反推电流方向，直接用到金属导线中两者方向相反。
@@ -147,7 +147,7 @@ science.control-variables,physics.extrapolate-cart-resistance-with-matched-entry
 science.control-variables,physics.infer-heat-capacity-from-matched-heating-and-temperature-time-curves,required,required,温升曲线受保温差异影响，判断能否据此比较比热容需先检查受热、散热条件。
 science.control-variables,physics.infer-magnetic-field-strength-from-a-perpendicular-wire-probe-under-controlled-product,required,helpful,电流、长度都相同时可直接比受力，条件变化时可分别用 F/(IL) 计算。
 science.control-variables,physics.infer-ntc-thermistor-temperature-trends-from-controlled-resistance-data,required,required,另一道基础题要求辨认测阻电路变化造成的混杂因素，须区分元件温度与环境温度。
-science.control-variables,physics.isolate-contact-material-and-normal-load-in-friction-trials,required,required,检验接触材料的影响，须能从记录中挑出压力同为
+science.control-variables,physics.isolate-contact-material-and-normal-load-in-friction-trials,required,required,检验接触材料的影响时，要保持压力等其他条件相同。换木板时又加砝码，不能单独判断材料的影响。
 science.control-variables,physics.predict-mechanical-wave-spreading-from-gap-to-wavelength-ratio-and-compare-fair-demos,required,required,另有迁移题直接比较只改开口与同时改变频率两种方案，须识别单变量比较。
 science.control-variables,physics.reconstruct-galileos-idealization-using-reduced-resistance-and-conditional-extrapolation,required,required,从阻力减小外推理想运动前，须排除小车质量和计时方式也改变造成的干扰。
 science.control-variables,physics.select-material-tests-by-intended-function-and-identify-tradeoffs,required,required,样品厚度与材料同时变化会混淆隔热效果，题目要求先识别并排除几何差异。
@@ -175,7 +175,7 @@ science.mass-balance-comparison,math.choose-balanced-three-way-weighing-when-one
 science.mass-balance-comparison,math.equal-quantity-replacement-weigh-in-parts,required,required,替换物一侧偏轻时不能按等重合计，需先判清天平平衡条件。
 science.prepared-micrograph-current-vs-independent-motion,biology.ciliate-directional-response-evidence,required,required,碎屑和草履虫一起向右漂时，须先分出随水漂移与自主运动，才能判断是否有趋性。
 science.preselect-grid-to-reduce-location-bias,biology.ecology-quadrat-random-placement-boundary-and-strata,required,required,识别总挑植物密集处造成的估计偏差，直接用到取样位置应代表调查范围。
-science.scale-resolution-can-observe-change,chemistry.test-mass-conservation-with-a-closed-boundary-and-the-balance-resolution,required,required,电子秤只能显示到
+science.scale-resolution-can-observe-change,chemistry.test-mass-conservation-with-a-closed-boundary-and-the-balance-resolution,required,required,稳定天平重复称量的波动约为 0.04 g，前后相差 0.01 g 仍在波动范围内，不能据此断定总质量改变。
 science.school-waste-sampling-category,chemistry.design-a-school-waste-survey-that-covers-sites-periods-and-consistent-material-categories,required,required,从教学楼推及全校、从一小时推及全天，都要先核对调查范围与时段是否可比。
 science.simple-circuit-closed,physics.circuit-series-current,required,required,解释串联灯组一处断开后全部熄灭，须沿接线辨认原来唯一的闭合通路。
 science.simple-circuit-closed,physics.trace-an-open-path-and-an-unwanted-bypass-in-a-low-voltage-circuit,required,required,区分灯所在路径中断与另有旁路，先要能从电源一端追踪到另一端的闭合通路。

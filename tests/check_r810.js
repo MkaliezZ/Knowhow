@@ -11,12 +11,56 @@ const {JSDOM, VirtualConsole} = require('jsdom');
 const root = resolve(__dirname,'..');
 const read = file => readFileSync(join(root,file),'utf8');
 const json = stem => JSON.parse(read('content/essentials/'+stem+'.json'));
-const links = json('relations');
+const currentLinks = json('relations');
+const oldLinks = JSON.parse(read('handoff/R810/concept-links.json'));
+const previous = JSON.parse(read('handoff/R810/previous-cards.json'));
+const sources = JSON.parse(read('content/textbooks/essential-sources.json'));
 const names = ['数学','英语','科学','物理','化学','生物','地理','信息科技','技术与工程'];
 const books = ['math','english','science','physics','chemistry','biology','geography',
   'information-technology','technology-engineering'].map(json);
 
-function verify(window, hosted) {
+function verifyPage(window, node, hosted) {
+  const expected = sources[node.dataset.concept];
+  node.dispatchEvent(new window.Event('toggle'));
+  const buttons = node.querySelectorAll('.brief-sources button');
+  assert.equal(buttons.length, expected ? 1 : 0);
+  if (!expected) return 0;
+  const button = buttons[0], list = button.parentElement.nextElementSibling;
+  assert.equal(button.getAttribute('aria-expanded'),'false');
+  assert.ok(list.hidden && !list.children.length);
+  button.click();
+  assert.equal(button.getAttribute('aria-expanded'),'true');
+  assert.ok(!list.hidden);
+  const rows = Array.from(list.querySelectorAll('.brief-source'));
+  assert.equal(rows.length,expected.length);
+  rows.forEach((block,i) => {
+    const entry = expected[i];
+    if (hosted) assert.equal(node.querySelectorAll('button[data-key]')[i].dataset.key,entry.topic);
+    for (const label of [entry.kind,entry.edition,entry.title,entry.note]) {
+      assert.ok(block.textContent.includes(label),label);
+    }
+    if (entry.grade !== entry.book_grade) {
+      assert.ok(block.textContent.includes('教材 ' + entry.book_grade + ' 年级'));
+    }
+    const pages = [...(entry.context || []), entry];
+    const anchors = Array.from(block.querySelectorAll('a'));
+    assert.deepEqual(anchors.map(a=>a.href),pages.flatMap(p=>[p.scan,p.document].filter(Boolean)));
+    assert.ok(anchors.every(a=>a.target==='_blank' && a.rel.includes('noopener')));
+    for (const page of pages) {
+      assert.ok(block.textContent.includes('印刷第 ' + page.page + ' 页'));
+      if (page.pdf) assert.ok(block.textContent.includes('PDF 第 ' + page.pdf + ' 页'));
+    }
+  });
+  button.click();
+  assert.ok(list.hidden);
+  node.dispatchEvent(new window.Event('toggle'));
+  assert.equal(node.querySelectorAll('.brief-sources').length,1);
+  return rows.length;
+}
+
+function verify(window, hosted, current=true) {
+  const links = current ? currentLinks : oldLinks;
+  let pages = 0;
   const doc = window.document;
   const all = sel => Array.from(doc.querySelectorAll('#essentials ' + sel));
   const subjects = all('.brief-subjects button');
@@ -30,7 +74,8 @@ function verify(window, hosted) {
       group.click();
       for (const node of all('details')) {
         const title = node.querySelector('strong').textContent;
-        const item = books[i].find(t => t.title === title);
+        const item = books[i].map(t => current ? t : previous[names[i] + '/' + t.title] || t)
+          .find(t => t.title === title);
         assert.equal(item.group,group.textContent);
         assert.equal(node.querySelector('.brief-rule').textContent,item.rule);
         assert.ok(node.textContent.includes(item.example) && node.textContent.includes(item.trap));
@@ -39,12 +84,15 @@ function verify(window, hosted) {
         assert.ok(!node.open);
         node.querySelector('summary').click();
         assert.ok(node.open);
+        if (current) pages += verifyPage(window,node,hosted);
         visited.add(node.dataset.concept);
         titles.add(title);
       }
     }
     assert.equal(titles.size,books[i].length);
   }
+  assert.equal(visited.size,215);
+  assert.equal(pages, current ? 322 : 0);
   const box = all('input')[0];
   function find(text) {
     box.value = text;
@@ -56,6 +104,9 @@ function verify(window, hosted) {
     const line = Array.from(node.querySelectorAll('.brief-link')).find(n => n.textContent.includes(why));
     line.querySelector('button').click();
     assert.equal(all('details[open]')[0].dataset.concept,b);
+    const back = Array.from(all('details[open] .brief-link')).find(n=>n.textContent.includes(why));
+    back.querySelector('button').click();
+    assert.equal(all('details[open]')[0].dataset.concept,a);
     checked.add(a + '>' + b);
   }
   assert.equal(checked.size,links.length);
@@ -69,7 +120,7 @@ function verify(window, hosted) {
   assert.equal(all('details').length,0);
   all('.brief-results button')[0].click();
   assert.ok(all('details').length);
-  console.log(hosted ? 'app' : 'offline', visited.size, 'concepts', checked.size, 'relations');
+  console.log(hosted ? 'app' : 'offline', visited.size, 'concepts', checked.size, 'two-way relations', pages, 'sources');
 }
 
 async function waitFor(test) {
@@ -114,6 +165,15 @@ async function app(binary) {
     await waitFor(()=>get('.brief-results summary') || errors.length);
     assert.deepEqual(errors,[]);
     verify(w, true);
+    const search = get('.brief-head input');
+    search.value = '反馈控制';
+    search.dispatchEvent(new w.Event('input'));
+    get('.brief-results summary').click();
+    await waitFor(()=>get('details[open] .brief-sources button'));
+    get('details[open] .brief-sources button').click();
+    assert.ok(get('details[open] .brief-sources').textContent.includes('图 4-16'));
+    search.value = '';
+    search.dispatchEvent(new w.Event('input'));
     get('.brief-results summary').click();
     const first = get('.brief-practice button');
     const key = first.dataset.key;
@@ -135,10 +195,12 @@ async function app(binary) {
   }
 }
 
-const html = execFileSync(process.env.PYTHON || 'python3',['-c',
-  'from zipfile import ZipFile; import sys; z=ZipFile(sys.argv[1]); assert z.namelist()==["index.html"]; sys.stdout.buffer.write(z.read("index.html"))',
-  join(root,'handoff/R810/Knowhow-R810.zip')],{encoding:'utf8'});
-const offline = new JSDOM(html,{runScripts:'dangerously'});
-verify(offline.window,false);
-offline.window.close();
+for (const version of ['R810', 'R811']) {
+  const html = execFileSync(process.env.PYTHON || 'python3',['-c',
+    'from zipfile import ZipFile; import sys; z=ZipFile(sys.argv[1]); assert z.namelist()==["index.html"]; sys.stdout.buffer.write(z.read("index.html"))',
+    join(root,'handoff',version,'Knowhow-'+version+'.zip')],{encoding:'utf8'});
+  const offline = new JSDOM(html,{runScripts:'dangerously'});
+  verify(offline.window,false,version==='R811');
+  offline.window.close();
+}
 if (process.argv[2]) app(process.argv[2]).catch(e=>{console.error(e); process.exitCode=1;});

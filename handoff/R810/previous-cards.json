@@ -1,0 +1,204 @@
+{
+  "数学/乘除法与余数": {
+    "title": "乘除法与余数",
+    "band": "小学",
+    "group": "数与运算",
+    "rule": "求几个相同数的和可以用乘法。分整数个物品时，被除数＝除数×商＋余数。除数为正整数，余数从 0 到比除数小 1。",
+    "trap": "有余数时要看问题。能装满几盒和至少需要几盒，答案可能不同。",
+    "example": "26 个球，每盒装 6 个。26＝6×4＋2，能装满 4 盒。余下 2 个也要装，至少得用 5 盒。",
+    "topics": [
+      "math.pep2b-match-word",
+      "math.division-remainder"
+    ]
+  },
+  "数学/圆的周长和面积": {
+    "title": "圆的周长和面积",
+    "band": "小学",
+    "group": "图形与测量",
+    "rule": "半径为 r 的圆，直径 d＝2r，周长 C＝πd，面积 S＝πr²。半径扩大到原来的几倍，面积就扩大到这个倍数的平方倍。",
+    "trap": "算周长可以直接用直径，算面积时要先把直径换成半径。",
+    "example": "直径 10 厘米的圆片，半径是 5 厘米。周长为 10π 厘米，面积为 25π 平方厘米。",
+    "topics": [
+      "math.radius-diameter",
+      "math.circumference",
+      "math.circle-area-sector-rearrange"
+    ]
+  },
+  "数学/有理数与绝对值": {
+    "title": "有理数与绝对值",
+    "band": "初中",
+    "group": "数与运算",
+    "rule": "数轴上右边的数更大。绝对值是一个数对应的点到原点的距离。异号两数相加时，绝对值相减，结果取绝对值较大者的符号，互为相反数时和为零。",
+    "trap": "两个负数相比，离原点更远的数反而更小。",
+    "example": "从 −5 向右走 8 个单位到 3。两点相距 |3－(−5)|＝8，终点离原点 3 个单位。",
+    "topics": [
+      "math.integer-axis",
+      "math.signed-addition-net",
+      "math.bnu-seven-upper-separation"
+    ]
+  },
+  "数学/乘方与平方根": {
+    "title": "乘方与平方根",
+    "band": "初中",
+    "group": "数与运算",
+    "rule": "平方等于 a 的数叫 a 的平方根。a＞0 时有两个平方根 ±√a，√a 只取非负的那个。对任意实数 x，都有 √(x²)＝|x|。",
+    "trap": "负数在实数范围内没有平方根。负号写在乘方的括号内外，结果可能不同。",
+    "example": "(−3)²＝9，−3²＝−9。方程 x²＝9 有两个解 3 和 −3，而 √9＝3。",
+    "topics": [
+      "math.exponent-base-parentheses",
+      "math.principal-square-root",
+      "math.bnu-eight-upper-pair"
+    ]
+  },
+  "数学/中位数与方差": {
+    "title": "中位数与方差",
+    "band": "初中",
+    "group": "统计与概率",
+    "rule": "从小到大排列数据，奇数个取正中间的数，偶数个取中间两数的平均数，得到中位数。各数与平均数之差的平方再取平均，得到这组数据的方差。",
+    "trap": "平均数相同，数据的波动程度也可能不同。比较方差时应使用相同单位。",
+    "example": "2、4、6 和 3、4、5 的中位数和平均数都是 4，方差分别为 8/3 和 2/3，所以第二组更集中。",
+    "topics": [
+      "math.median-ordered",
+      "math.bnu-eight-upper-variance-units",
+      "math.compare-variation-around-the-mean-with-squared-error-around-a-target"
+    ]
+  },
+  "数学/弧度与三角函数": {
+    "title": "弧度与三角函数",
+    "band": "高中",
+    "group": "函数与变化",
+    "rule": "圆心角的弧度数等于对应弧长除以半径。角 θ 从 x 轴正向转起，终边与单位圆的交点是 (cos θ，sin θ)。转一整圈加 2π，坐标不变。",
+    "trap": "先读横坐标得余弦，纵坐标才是正弦。",
+    "example": "逆时针转四分之一圈，弧度数为 2π÷4=π/2。终点在 (0，1)，故余弦为 0，正弦为 1。",
+    "topics": [
+      "math.radian-arc-angle",
+      "math.unit-circle-trig-sign",
+      "math.sinusoidal-amplitude-period"
+    ]
+  },
+  "数学/导数与单调性": {
+    "title": "导数与单调性",
+    "band": "高中",
+    "group": "函数与变化",
+    "rule": "导数给出曲线在该点的切线斜率。在区间内处处可导时，若导数恒正则函数递增，若恒负则递减。导数从负变正处取得极小值。",
+    "trap": "导数等于零还需检查两侧变化，如 x³ 在零点两侧都递增。",
+    "example": "f(x)=x²−4x 的导数为 2x−4。x<2 时为负，x>2 时为正，故函数先减后增，在 x=2 时最小值为 −4。",
+    "topics": [
+      "math.derivative-tangent-slope",
+      "math.derivative-sign-monotonic-turn"
+    ]
+  },
+  "英语/名词的数与量": {
+    "title": "名词的数与量",
+    "band": "小学",
+    "group": "词与短语",
+    "rule": "一个个数的事物用可数名词，复数通常加 -s 或 -es，问数量用 how many。水等不可数名词可借容器计数，问总量用 how much。",
+    "trap": "计量时要把表示单位的可数名词变成复数。",
+    "example": "How many boxes of milk do we need? 要问几盒，数的是盒子，milk 不加 s。",
+    "topics": [
+      "english.regular-plural-word-endings",
+      "english.countable-food-quantity"
+    ]
+  },
+  "英语/时间与地点介词": {
+    "title": "时间与地点介词",
+    "band": "小学",
+    "group": "词与短语",
+    "rule": "说时间，具体钟点常用 at，某一天用 on，月份、年份用 in。说位置，at 常指地点，on 表示在表面，in 表示在范围内。",
+    "trap": "具体到某天的早晨也用 on，如 on Monday morning。",
+    "example": "Meet me at the gate at nine on Friday. 第一个 at 指集合地点，第二个指钟点。",
+    "topics": [
+      "english.spatial-preposition-static",
+      "english.clock-calendar-preposition"
+    ]
+  },
+  "科学/音调和响度": {
+    "title": "音调和响度",
+    "band": "小学",
+    "group": "运动与能量",
+    "rule": "物体振动会发声。振动越快，音调越高。同一物体振动幅度越大，在相同位置听到的声音通常越响。",
+    "trap": "音调高说的是声音尖，响度大说的是声音响，两者可以分别改变。",
+    "example": "把伸出桌边的钢尺缩短一半，压紧后轻拨。尺子振动得更快，声音会变尖，即使轻拨时声音很小。",
+    "topics": [
+      "science.sound-loudness-amplitude",
+      "science.pitch-design-vibrating-length",
+      "science.instrument-types-and-vibration-source"
+    ]
+  },
+  "物理/光的直线传播、反射与平面镜": {
+    "title": "光的反射与平面镜",
+    "band": "初中",
+    "group": "声与光",
+    "rule": "光在同种均匀介质里沿直线传播。反射角等于入射角，两个角都从法线量起。平面镜中的虚像与物体关于镜面对称。",
+    "trap": "镜后没有光线真的会聚，光屏接不到平面镜里的像。",
+    "example": "人距竖直平面镜 2 米，向镜子走近半米后，人和像各距镜面 1.5 米，相隔 3 米。",
+    "topics": [
+      "physics.light-ray-occlusion",
+      "physics.light-reflection-angle",
+      "physics.mirror-virtual-image"
+    ]
+  },
+  "物理/物态变化与吸放热": {
+    "title": "物态变化与吸放热",
+    "band": "初中",
+    "group": "热与能量",
+    "rule": "熔化、汽化和升华要吸热，逆过程放热。蒸发能在液面发生，沸腾时液体内部和表面同时汽化。",
+    "trap": "吸热可以只改变物态。晶体在一定压强下熔化时温度不变。",
+    "example": "标准大气压下，0 ℃ 的冰水混合物从室内吸热。冰还没有熔完时，温度计仍可指着 0 ℃。",
+    "topics": [
+      "physics.phase-change-melting",
+      "physics.evaporation-cooling",
+      "physics.boiling-pressure"
+    ]
+  },
+  "物理/圆周运动与引力": {
+    "title": "圆周运动与引力",
+    "band": "高中",
+    "group": "运动与力",
+    "rule": "匀速圆周运动的加速度指向圆心，大小为 v²/r。卫星做圆周运动时，万有引力提供所需的向心力。",
+    "trap": "向心力是合力指向圆心的分量，不要再给卫星多画一个力。",
+    "example": "小球以 4 米/秒绕半径 2 米的圆匀速运动。速率不变，但速度方向在变，加速度大小为 4²÷2＝8 米/秒²。",
+    "topics": [
+      "physics.circular-acceleration-direction",
+      "physics.fixed-acceleration-radius",
+      "physics.sh2-moons"
+    ]
+  },
+  "地理/我国地势与地形利用": {
+    "title": "地势三级阶梯",
+    "band": "初中",
+    "group": "中国地理",
+    "rule": "我国地势总体西高东低，大致呈三级阶梯。青藏高原为主的第一级最高，向东过渡到高原、盆地较多的第二级，再到平原、丘陵较多的第三级。",
+    "trap": "阶梯概括大范围的高低变化，局部地形仍有起伏。",
+    "example": "从青藏高原经四川盆地到长江中下游平原，剖面总体降低。河流经过阶梯交界处时落差常较大，水能较丰富。",
+    "topics": [
+      "geography.china-three-elevation-steps-profile-and-river-direction",
+      "geography.china-mountain-plain-basin-and-local-land-suitability"
+    ]
+  },
+  "地理/大气受热与热力环流": {
+    "title": "热力环流",
+    "band": "高中",
+    "group": "自然地理过程",
+    "rule": "地面受热不均引起空气上升或下沉，在同一高度形成气压差，空气发生水平运动。近地面和高空的气流相互衔接，构成热力环流。",
+    "trap": "比较气压要选同一高度。海陆风的实际风向还会受大范围天气系统影响。",
+    "example": "晴天白天陆地比海面升温快，陆地上空气上升，近地面形成相对低压。在背景风较弱时，近地面风从海洋吹向陆地。",
+    "topics": [
+      "geography.shortwave-longwave-and-surface-heating",
+      "geography.thermal-circulation-same-height-pressure-and-sea-breeze",
+      "geography.surface-and-upper-air-wind-from-isobars"
+    ]
+  },
+  "技术与工程/使用成本与资源消耗": {
+    "title": "使用期总成本",
+    "band": "高中",
+    "group": "方案设计",
+    "rule": "比较方案时先统一服务内容和使用期限，再把购置、使用、维护和处置费用合计。每用一次都要付的成本会随使用次数增加。",
+    "trap": "购入价低的方案，用得越久未必越便宜。估算还要考虑部件能否撑到计划的使用次数。",
+    "example": "两款教具都能用 100 次。甲购价 80 元，每次耗材 2 元，乙购价 150 元，每次耗材 1 元。其他费用相同，用满 100 次，乙少花 30 元。",
+    "topics": [
+      "tech.compare-equivalent-service-over-a-product-lifecycle",
+      "tech.estimate-a-cost-break-even-over-a-shared-service-period"
+    ]
+  }
+}
