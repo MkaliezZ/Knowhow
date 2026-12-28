@@ -4,11 +4,17 @@ from pathlib import Path
 
 BOOKS = Path(__file__).resolve().parents[1] / 'content/textbooks'
 SPANS = json.loads((BOOKS / 'book-spans.json').read_bytes())
+READINGS = json.loads((BOOKS / 'open-readings.json').read_bytes())
+ALL_SPANS = {tid: dict(records) for tid, records in SPANS.items()}
+for tid, records in READINGS.items():
+    if records.keys() & ALL_SPANS.get(tid, {}).keys():
+        raise ValueError('Duplicate registration in book indexes: ' + tid)
+    ALL_SPANS.setdefault(tid, {}).update(records)
 ELECTIVES = json.loads((BOOKS / 'geography-electives.json').read_bytes())
 
 
 def span_choices(topic, detail):
-    return (_choices(topic, detail, SPANS, 'book_spans')
+    return (_choices(topic, detail, ALL_SPANS, 'book_spans')
             | _choices(topic, detail, ELECTIVES, 'elective_scans'))
 
 

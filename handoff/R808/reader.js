@@ -194,6 +194,22 @@
     detail.open=!r.questions.length;
     header.append(detail);
     if (!r.questions.length) header.append(element('small','只读 · 本条未配练习。'));
+    if (teacher && r.questions.length && typeof relations !== 'undefined') {
+      const related=relations.filter(link=>link.from===r.topic || link.to===r.topic);
+      const box=element('details',undefined,'relations');
+      box.append(element('summary','查先修与应用 · '+related.length),
+        element('small','箭头指向应用任务。下列判断只针对标出的例题。'));
+      for (const link of related) {
+        const need=link.strength==='required'?'解题必需':'辅助理解';
+        const row=element('p');
+        row.append(element('strong',[link.kind,need,link.example].join(' · ')),
+          element('br'),link.titleFrom+' → '+link.titleTo,element('br'),link.reason);
+        const source=element('details');
+        source.append(element('summary','查看例题题干'),element('div',link.prompt),element('small',link.qid));
+        box.append(row,source);
+      }
+      if (related.length) header.append(box);
+    }
     r.questions.forEach((key,i)=>quiz.append(exercise(key,i)));
   }
   choices(subject,'全部学科',[...new Set(items.map(r=>r.subject))].map(v=>[v,v]));

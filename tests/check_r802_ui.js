@@ -173,8 +173,9 @@ async function check() {
     }
   }
   assert.equal(codes.size, 76);
-  assert.deepEqual(supplements.sort(), ['V031', 'V032', 'V041', 'V042', 'V044', 'V048', 'V049']);
-  assert.equal(locators, 19);
+  assert.deepEqual(supplements.sort(), ['V030', 'V031', 'V032', 'V033', 'V041', 'V042',
+    'V044', 'V048', 'V049', 'V056', 'V206']);
+  assert.equal(locators, 30);
   assert.equal(posted.length, 151);
   assert.equal(new Set(posted.map(({ reading: r }) => r.topic + '/' + r.index)).size, 145);
   assert.equal(new Set(posted.map(p => p.reading.diagnostic_questions.join(','))).size, 144);

@@ -555,6 +555,20 @@
             "chemistry.critique-a-research-paper-by-tracing-its-measurements-and-independent-replication.r755-p2-transfer"
           ]
         }
+      },
+      "supplement": {
+        "title": "从综述追到原始测量",
+        "note": "多伦多大学 CHM395 同课补读。按第 4 步沿参考文献回查原论文，第二遍读结果，第三遍核对测量条件。重新分析旧照片不会增加独立测量。",
+        "links": [
+          {
+            "label": "第 4 步 · 追查引文",
+            "url": "https://guides.library.utoronto.ca/chm395/searching-for-articles#s-lg-content-36881504"
+          },
+          {
+            "label": "三遍阅读法",
+            "url": "https://guides.library.utoronto.ca/chm395/reading-the-literature#s-lg-content-36881522"
+          }
+        ]
       }
     }
   ],
@@ -726,6 +740,20 @@
             "chemistry.choose-an-electrochemical-storage-system-by-power-limit-and-usable-energy-over-the-required-duration.r774-v033-transfer"
           ]
         }
+      },
+      "supplement": {
+        "title": "同样放电四小时，电能一样吗？",
+        "note": "在 2016 年储能表 Operable 中，用 R 列铭牌能量除以 T 列最大放电功率。第 40、75 行均为 4 小时，能量分别为 32、8 MWh。按满电且忽略损耗估算，实际时长取决于工况。",
+        "links": [
+          {
+            "label": "EIA-860 年度调查说明",
+            "url": "https://www.eia.gov/electricity/data/eia860/"
+          },
+          {
+            "label": "2016 年原表与说明 · ZIP",
+            "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602016.zip"
+          }
+        ]
       }
     }
   ],
@@ -1844,6 +1872,28 @@
             "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r783-v056-transfer"
           ]
         }
+      },
+      "supplement": {
+        "title": "一次取样和连续曲线",
+        "note": "美国地质调查局新泽西州 2000 水年年报中，01368820 站 8 月 8 日 11:15 的溶解氧浓度为 6.9 mg/L，饱和度为 87%。图 23 可比较昼夜波动。页码只属年报。",
+        "links": [
+          {
+            "label": "第 4 页 · 测量间隔",
+            "url": "https://pubs.usgs.gov/wdr/WDR-NJ-00-3/pdf/WDR-NJ-00-3.pdf#page=21"
+          },
+          {
+            "label": "第 15 页 · 图 10a 统计",
+            "url": "https://pubs.usgs.gov/wdr/WDR-NJ-00-3/pdf/WDR-NJ-00-3.pdf#page=32"
+          },
+          {
+            "label": "第 73 页 · 同站取样",
+            "url": "https://pubs.usgs.gov/wdr/WDR-NJ-00-3/pdf/WDR-NJ-00-3.pdf#page=90"
+          },
+          {
+            "label": "第 77 页 · 图 23 曲线",
+            "url": "https://pubs.usgs.gov/wdr/WDR-NJ-00-3/pdf/WDR-NJ-00-3.pdf#page=94"
+          }
+        ]
       }
     }
   ],
@@ -3632,6 +3682,24 @@
           ],
           "grade": 6
         }
+      },
+      "supplement": {
+        "title": "五分钟读数能定位高潮的那一分钟吗？",
+        "note": "香港天文台鲗鱼涌站 2023 年 6 月 1 日，香港时间 20:00、20:05、20:10 均为 1.69 米。日表列出晚间高潮在 20:05。快照第 2 行标观测时间，网址标归档时间，须与原登记整点资料分读。",
+        "links": [
+          {
+            "label": "香港天文台日表",
+            "url": "https://www.hko.gov.hk/cis/aws/tide/daily_QUB_TIDE_2023.xml"
+          },
+          {
+            "label": "13:25 观测 · 13:31 归档",
+            "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1331"
+          },
+          {
+            "label": "20:05 观测 · 20:11 归档",
+            "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-2011"
+          }
+        ]
       }
     }
   ]

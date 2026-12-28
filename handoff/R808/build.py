@@ -104,7 +104,7 @@ def documents(items, proof):
     return result
 
 
-def questions(items, pool):
+def questions(items, pool, *, subjects=None, expected=1613):
     owners = {}
     for r in items:
         keys = r['questions']
@@ -113,7 +113,7 @@ def questions(items, pool):
             pair = r['topic'], bool(i % 2)
             require(owners.setdefault(key, pair) == pair, key)
     rules = defaultdict(list)
-    for stem in ('science','chemistry','biology','information-technology','information-technology-senior'):
+    for stem in subjects or ('science','chemistry','biology','information-technology','information-technology-senior'):
         for code, lines in read(CONTENT / f'standards/{stem}.json').items():
             for line in lines:
                 rule = code, line['section']
@@ -121,7 +121,7 @@ def questions(items, pool):
                     if key in owners and rule not in rules[key]:
                         rules[key].append(rule)
     bank = {k:pool[k] for k in owners}
-    require(len(owners) == 1613, '题号不符')
+    require(len(owners) == expected, '题号不符')
     print(f'{len(owners)} 道题中 {len(rules)} 道有题号直引，共 {sum(map(len,rules.values()))} 条对应。')
     tasks, answers = {}, {}
     clauses = [['题号','知识点编号','题型','对应层次','课标编号','条款']]

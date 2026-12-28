@@ -14,6 +14,8 @@ pub(crate) struct Span {
     base: String,
     // Book position (None for an unnumbered handout), then one-based PDF page.
     pages: Vec<(Option<u16>, u16)>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    labels: Vec<String>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     book_grade: Option<u8>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
@@ -25,13 +27,20 @@ pub(crate) fn lookup(topic: &Topic, index: usize) -> Option<&'static Span> {
         serde_json::from_str(include_str!("../../content/textbooks/book-spans.json"))
             .expect("读取教材多页与跨册索引失败")
     });
+    static READINGS: LazyLock<BTreeMap<String, BTreeMap<usize, Span>>> = LazyLock::new(|| {
+        serde_json::from_str(include_str!("../../content/textbooks/open-readings.json"))
+            .expect("读取地理与化学拓展读本索引失败")
+    });
     if !matches!(
         topic.subject.as_str(),
-        "科学" | "化学" | "生物" | "信息科技"
+        "科学" | "化学" | "生物" | "信息科技" | "地理"
     ) {
         return None;
     }
-    let span = BOOKS.get(&topic.id)?.get(&index)?;
+    let span = BOOKS
+        .get(&topic.id)
+        .and_then(|group| group.get(&index))
+        .or_else(|| READINGS.get(&topic.id)?.get(&index))?;
     (topic.subject == span.subject && topic.editions.get(index)? == &span.previous).then_some(span)
 }
 

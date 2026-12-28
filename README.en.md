@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R812 (development)
+## Current status · R813 (development)
+
+**R813 Geography and chemistry practice** · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R813/Knowhow-R813-student.zip) · [Teacher download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R813/Knowhow-R813.zip) · [Questions and standards](handoff/R813/standards.csv) · [Link review](handoff/R813/relations.csv)
+
+The Grade 12 extension groups 88 catalog entries into **31 exercise pairs and 28 readings**. Each pair shares a standard in the catalog. Open `index.html`, search for P08 and compare a visible-light image of a dark cloud with a composite that includes infrared observations. Opening the original documents requires internet access.
+
+In `teacher.html`, expand **查先修与应用** to see the reasoning behind **63 within-subject and 30 cross-subject links**. For the selected examples, 10 links identify a necessary step and 83 provide supporting context. We verified 75 printed pages and one unnumbered abstract in [eight documents](handoff/R813/README.md). [The original 21 entries](handoff/R813/priority.md) still need matching printed pages.
 
 **R812 Practice links and standards** · [Download the concise guide](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [Practice pairs](handoff/R812/practice.csv) · [Within-subject review](handoff/R812/same-subject.csv) · [Cross-subject review](handoff/R811/cross-practice.csv)
 
@@ -718,6 +724,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R813 Geography and chemistry](handoff/R813/README.md) · [Page index](handoff/R813/practice.csv) · [Link review](handoff/R813/relations.csv) · [Source checks](handoff/R813/priority.md)
 - [R812 guide and link review](handoff/R812/README.md) · [Practice and standards](handoff/R812/practice.csv) · [Source checks](handoff/R812/priority.md)
 - [R811 guide and review](handoff/R811/README.md) · [Practice links](handoff/R811/cross-practice.csv) · [Source checks](handoff/R811/priority.md)
 - [R810 guide and link review](handoff/R810/README.md) · [Concept data](content/essentials/) · [Math and English checks](handoff/R810/grades.csv)

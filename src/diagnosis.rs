@@ -1129,7 +1129,7 @@ mod tests {
         assert_eq!(counts[&("化学", 9)], 1204);
         assert_eq!(counts[&("化学", 10)], 315);
         assert_eq!(counts[&("化学", 11)], 775);
-        assert_eq!(counts[&("化学", 12)], 404);
+        assert_eq!(counts[&("化学", 12)], 412);
         assert_eq!(counts[&("技术与工程", 10)], 44);
         assert_eq!(counts[&("技术与工程", 11)], 72);
         assert_eq!(counts[&("物理", 8)], 1191);
@@ -1142,7 +1142,7 @@ mod tests {
         assert_eq!(counts[&("地理", 8)], 748);
         assert_eq!(counts[&("地理", 10)], 291);
         assert_eq!(counts[&("地理", 11)], 578);
-        assert_eq!(counts[&("地理", 12)], 231);
+        assert_eq!(counts[&("地理", 12)], 283);
         assert_eq!(counts[&("科学", 12)], 1);
         assert_eq!(counts[&("生物", 6)], 84);
         assert_eq!(counts[&("生物", 7)], 1047);

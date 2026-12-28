@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 先看 [R812 练习与关联复核](../R812/README.md)。用 `python -B handoff/R812/guide.py` 核对关联方向和课标题号，用 `python -B handoff/R812/verify.py` 核对公报页及视频时间点。
+> 先看 [R813 地理与化学读图和选练](../R813/README.md)。运行 `python -B handoff/R813/readings.py`、`python -B handoff/R813/pack.py`、`python -B handoff/R813/observations.py`。用教师版 P02 复核针对例题的先修判断，用 P08 检查两幅暗云图，用 V206 区分观测和归档时刻。
+
+> 再看 [R812 练习与关联复核](../R812/README.md)。用 `python -B handoff/R812/guide.py` 核对关联方向和课标题号，用 `python -B handoff/R812/verify.py` 核对公报页及视频时间点。
 >
 > 原页见 [R811 提要与原页核验](../R811/README.md)，运行 `python -B handoff/R811/pages.py`。提要之间的学习联系与题库先修要求分开检查，书影、印刷页和文件页分别记录。
 

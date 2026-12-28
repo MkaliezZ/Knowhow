@@ -1,0 +1,150 @@
+{
+  "supplements": {
+    "V030": {
+      "title": "从综述追到原始测量",
+      "note": "多伦多大学 CHM395 同课补读。按第 4 步沿参考文献回查原论文，第二遍读结果，第三遍核对测量条件。重新分析旧照片不会增加独立测量。",
+      "links": [
+        {
+          "label": "第 4 步 · 追查引文",
+          "url": "https://guides.library.utoronto.ca/chm395/searching-for-articles#s-lg-content-36881504"
+        },
+        {
+          "label": "三遍阅读法",
+          "url": "https://guides.library.utoronto.ca/chm395/reading-the-literature#s-lg-content-36881522"
+        }
+      ]
+    },
+    "V033": {
+      "title": "同样放电四小时，电能一样吗？",
+      "note": "在 2016 年储能表 Operable 中，用 R 列铭牌能量除以 T 列最大放电功率。第 40、75 行均为 4 小时，能量分别为 32、8 MWh。按满电且忽略损耗估算，实际时长取决于工况。",
+      "links": [
+        {
+          "label": "EIA-860 年度调查说明",
+          "url": "https://www.eia.gov/electricity/data/eia860/"
+        },
+        {
+          "label": "2016 年原表与说明 · ZIP",
+          "url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602016.zip"
+        }
+      ]
+    },
+    "V056": {
+      "title": "一次取样和连续曲线",
+      "note": "美国地质调查局新泽西州 2000 水年年报中，01368820 站 8 月 8 日 11:15 的溶解氧浓度为 6.9 mg/L，饱和度为 87%。图 23 可比较昼夜波动。页码只属年报。",
+      "links": [
+        {
+          "label": "第 4 页 · 测量间隔",
+          "url": "https://pubs.usgs.gov/wdr/WDR-NJ-00-3/pdf/WDR-NJ-00-3.pdf#page=21"
+        },
+        {
+          "label": "第 15 页 · 图 10a 统计",
+          "url": "https://pubs.usgs.gov/wdr/WDR-NJ-00-3/pdf/WDR-NJ-00-3.pdf#page=32"
+        },
+        {
+          "label": "第 73 页 · 同站取样",
+          "url": "https://pubs.usgs.gov/wdr/WDR-NJ-00-3/pdf/WDR-NJ-00-3.pdf#page=90"
+        },
+        {
+          "label": "第 77 页 · 图 23 曲线",
+          "url": "https://pubs.usgs.gov/wdr/WDR-NJ-00-3/pdf/WDR-NJ-00-3.pdf#page=94"
+        }
+      ]
+    },
+    "V206": {
+      "title": "五分钟读数能定位高潮的那一分钟吗？",
+      "note": "香港天文台鲗鱼涌站 2023 年 6 月 1 日，香港时间 20:00、20:05、20:10 均为 1.69 米。日表列出晚间高潮在 20:05。快照第 2 行标观测时间，网址标归档时间，须与原登记整点资料分读。",
+      "links": [
+        {
+          "label": "香港天文台日表",
+          "url": "https://www.hko.gov.hk/cis/aws/tide/daily_QUB_TIDE_2023.xml"
+        },
+        {
+          "label": "13:25 观测 · 13:31 归档",
+          "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-1331"
+        },
+        {
+          "label": "20:05 观测 · 20:11 归档",
+          "url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-2011"
+        }
+      ]
+    }
+  },
+  "observations": {
+    "V030": {
+      "author": "Madeline Gerbig",
+      "modified": "Jun 5, 2026",
+      "anchors": ["s-lg-content-36881504", "s-lg-content-36881522"]
+    },
+    "V033": {
+      "sheet": "Operable",
+      "columns": "C G R T U",
+      "rows": {
+        "2": ["Plant Code", "Generator ID", "Nameplate Energy Capacity (MWh)", "Maximum Discharge Rate (MW)", "Storage Technology 1"],
+        "29": ["58405", "1", "3", "3", "PBB"],
+        "40": ["59661", "TSP1", "32", "8", "LIB"],
+        "75": ["60760", "PE101", "8", "2", "LIB"]
+      },
+      "members": {
+        "3_4_Energy_Storage_Y2016.xlsx": "adcb23fb8d4fac29777bfe748b2f7997b72f90310c314a12a28075ed8000dc02",
+        "Form EIA-860 (2016).pdf": "1a2a476810611a7982ac3e93d4c1f0c09efb0c1b49d308e29b0c38a0f8d0ee2c",
+        "Form EIA-860 Insturctions (2016).pdf": "58277498a92c3cffbbdbb41e319f7ebeda918f695865ae486fdadf7d2830acbc"
+      },
+      "printed_pdf": {
+        "form": [
+          [13, 13, "34、35 题 · 铭牌能量与充电功率"],
+          [14, 14, "36 题 · 最大放电功率"]
+        ],
+        "instructions": [
+          [16, 16, "34、35 项"],
+          [17, 17, "36 项和表 5b · PBB 铅酸、LIB 锂离子"]
+        ]
+      }
+    },
+    "V056": {
+      "report": "NJ-00-3",
+      "station": "01368820",
+      "printed_pdf": [
+        [4, 21, "12 站每半小时一次"],
+        [15, 32, "图 10a · 49 为小时数"],
+        [73, 90, "2000-08-08 11:15 · 00301 为 87%，00300 为 6.9 mg/L，00010 为 24.5 ℃"],
+        [77, 94, "图 23 · 首两条曲线为溶解氧浓度和饱和度"]
+      ]
+    },
+    "V206": {
+      "date": "2023-06-01",
+      "station": "Quarry Bay",
+      "time": "UTC+8",
+      "daily": ["1", "1.54", "2.15", "0701", "1.69", "2005", "1.06", "0026", "1.01", "1329"],
+      "history": "https://api.data.gov.hk/v1/historical-archive/list-file-versions?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&start=20230601&end=20230601",
+      "archive_url": "https://api.data.gov.hk/v1/historical-archive/get-file?url=https%3A%2F%2Fdata.weather.gov.hk%2FweatherAPI%2Fhko_data%2Ftide%2FALL_en.csv&time=20230601-",
+      "snapshots": {
+        "1326": ["13:20", "1.04"],
+        "1331": ["13:25", "1.02"],
+        "1336": ["13:30", "1.02"],
+        "1341": ["13:35", "1.03"],
+        "2001": ["19:55", "1.68"],
+        "2006": ["20:00", "1.69"],
+        "2011": ["20:05", "1.69"],
+        "2016": ["20:10", "1.69"],
+        "2022": ["20:15", "1.67"]
+      }
+    }
+  },
+  "sha256": {
+    "books/searching-for-articles.html": "9b4e65ae206d0df948e1583e4250965f10be90f23b36c1adf63b12b396ba9f21",
+    "books/reading-the-literature.html": "e9130b4a0646078d9ee917e4152cdc76cc23ce22bdc1f20223df2ecfcb2086a3",
+    "books/eia8602016.zip": "27d17d22b9cf0da8167579a05ae04383ba3b3432f53080af84a99427b9020124",
+    "stem/nj00.pdf": "dcc18c7d9c578adc165480aaa840bf8c3e1969ef606702ee02ed9a8bba42e322",
+    "stem/daily.xml": "3da55dfb9fe9c64c3c67966dafb923e8e75cce752f9ad2c34f2b74823150e594",
+    "stem/history.json": "f913640d46701d6bfba1778ebdbadbcaaed3755dd8b6c027f9ac7425a602342c",
+    "stem/1326.csv": "d5e9c9d342de114f0bc887e76b1e9a82ac5ac2f658e0d2b880f9f6f32cdc81b2",
+    "stem/1331.csv": "5be580240f491b8b4489f1d03ef94a9bedf9102cac8d8e233e44dbf31210fb99",
+    "stem/1336.csv": "b97433f57fa697bf905d8ce3f3b987c7e35a1c710a431a99db474c7f08e372b5",
+    "stem/1341.csv": "76a722c6dcb59a46f17bec74b0441db4a2837daa162cfcde0243ef0986c3305a",
+    "stem/2001.csv": "089dbf9f432f12c19278adf043da698157dc73be68485951cdd3a3294a4250c3",
+    "stem/2006.csv": "3500dad025c5e6ab9777baf6a411fd6fe8401336a519c8528b7444cebd889fdf",
+    "stem/2011.csv": "8c1c2838bd3afe879526e4b297736db09029b113f7f62b69aac8ba68d837ff27",
+    "stem/2016.csv": "ff469a0e98418f3a074436c9638d344f6e525ff03793508dae5b214c72082f2c",
+    "stem/2022.csv": "329bf0fc5ee04d01f4c778e3bb457d6e177fa58ea3c7b8d6e80e62d1de326fe5"
+  }
+}

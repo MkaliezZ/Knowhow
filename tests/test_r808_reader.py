@@ -99,7 +99,7 @@ class Reader(unittest.TestCase):
                         if q in self.tasks:
                             expected.add((q,code,row['section']))
         self.assertEqual((len(expected),len({q for q,c,s in expected}),len({(c,s) for q,c,s in expected})),
-                         (1361,908,310))
+                         (1362,908,310))
         self.assertEqual(expected,{(q,c,s) for q,t in self.tasks.items() for c,s in t['rules']})
         missing = self.tasks.keys() - {q for q,c,s in expected}
         rows = [(r['题号'],r['课标编号'],r['条款']) for r in table('standards')]

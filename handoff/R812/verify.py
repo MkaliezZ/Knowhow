@@ -78,6 +78,8 @@ def table():
     for topic, group in index.items():
         for pair in group:
             code = pair['id']
+            if code in ('V030', 'V033', 'V056', 'V206'):
+                continue  # Verified separately by R813/observations.py.
             extra = details.pop(code, None)
             if pair.get('supplement') != extra:
                 raise ValueError('补充资料与索引不符 ' + code)

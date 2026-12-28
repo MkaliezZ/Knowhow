@@ -19,6 +19,10 @@ read = V['read']
 def sources():
     # Original and parallel are independently bound to exact catalog entries.
     supplements = run_path(str(HERE.parent / 'R812/verify.py'))['supplements']()
+    fieldwork = run_path(str(HERE.parent / 'R813/observations.py'))['supplements']()
+    if supplements.keys() & fieldwork.keys():
+        raise ValueError('重复的补充资料登记')
+    supplements.update(fieldwork)
     items = read(BASE / 'proof.json')
     registry = defaultdict(list)
     for p, gap, t, first, second, _ in V['verified'](items):

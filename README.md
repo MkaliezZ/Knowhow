@@ -21,7 +21,13 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R812（开发版）
+## 当前进度 · R813（开发版）
+
+**R813 地理与化学读图和选练**　[学生包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R813/Knowhow-R813-student.zip) · [教师包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R813/Knowhow-R813.zip) · [题号与课标](handoff/R813/standards.csv) · [关联复核](handoff/R813/relations.csv)
+
+高三拓展从 88 处登记中整理出 **31 组练习、28 项只读资料**。62 道题按组核对，两道题均能在库内同一课标条目下查到。解压后打开 `index.html`，搜 P08，对照暗云的可见光图和含红外通道的合成图。查阅原件需要联网。
+
+教师打开 `teacher.html`，点“查先修与应用”。本次逐条复核这批任务相连的 **63 条同科、30 条跨科关联**。按所选例题判断，10 条涉及解题必需的步骤，83 条供辅助理解。[8 份原件](handoff/R813/README.md)核到 75 个印刷页和 1 页未印码摘要。[原 21 项](handoff/R813/priority.md)仍缺同版印刷页。
 
 **R812 练习、课标和先修关系**　[下载精简版](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R812/Knowhow-R812.zip) · [配套题与课标](handoff/R812/practice.csv) · [同科复核](handoff/R812/same-subject.csv) · [跨科复核](handoff/R811/cross-practice.csv)
 
@@ -718,6 +724,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R813 地理与化学读图和选练](handoff/R813/README.md) · [逐页索引](handoff/R813/practice.csv) · [关联复核](handoff/R813/relations.csv) · [原件补查](handoff/R813/priority.md)
 - [R812 练习与关联复核](handoff/R812/README.md) · [题号与课标](handoff/R812/practice.csv) · [原件补查](handoff/R812/priority.md)
 - [R811 提要与原页核验](handoff/R811/README.md) · [练习间的跨科联系](handoff/R811/cross-practice.csv) · [原件补查](handoff/R811/priority.md)
 - [R810 九科提要与关联复核](handoff/R810/README.md) · [概念源文件](content/essentials/) · [数英复核](handoff/R810/grades.csv)

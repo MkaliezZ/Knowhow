@@ -336,7 +336,9 @@ function bookSpan(parent, entry, span, inPicker = false) {
   span.pages.forEach(([printed, pdf], i) => {
     if (i) row.append(' · ');
     const url = span.base + '#page=' + pdf;
-    const label = (printed == null ? '未印页码' : '书中第 ' + printed + ' 页') + '（PDF ' + pdf + '）';
+    const title = span.labels?.[i];
+    const label = (title ? title + ' · ' : '') +
+      (printed == null ? '未印页码' : '书中第 ' + printed + ' 页') + '（PDF ' + pdf + '）';
     if (url === entry.reference || (!inPicker && url === entry.reader)) {
       row.append(element('strong', label));
     } else {
