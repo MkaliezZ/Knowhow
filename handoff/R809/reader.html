@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地理选修七册 · @@view@@版 · Knowhow</title>
+<link rel="stylesheet" href="reader.css">
+<header>
+<div class="wrap"><small>KNOWHOW　 /　R809　 /　@@view@@版</small>
+<h1>地理选修七册 · 按图读课本</h1>
+<p>人教版高中地理实验教材　|　练习和打印可离线使用，查看书影和原件需要联网。</p></div>
+</header>
+<main class="wrap">
+<div id="filters">
+<label class="volume">选修册<select id="book"></select></label>
+<label>知识点学科<select id="subject"></select></label>
+<label>知识点主年级<select id="grade"></select></label>
+<label>任务<select id="activity">
+<option value="">全部任务</option>
+<option value="practice">可练习</option>
+<option value="read">只读</option>
+</select></label>
+<label class="keywords">知识点、题号、旧编号或课标<input id="search" type="search" placeholder="如 潮位、V205、G1-59-1 或 PDF59"></label>
+<label>按哪种编号查<select id="kind">
+<option value="image">书影编号</option>
+<option value="printed">印刷页</option>
+<option value="pdf">PDF 页</option>
+<option value="contents_page">目录起页</option>
+</select></label>
+<label>编号<input id="page" type="number" min="1" step="1" placeholder="如 59"></label>
+<button id="reset">重置</button>
+</div>
+<p id="status" role="status"></p>
+<div id="layout" class="layout">
+<aside>
+<label>选择登记<select id="pick" size="9"></select></label>
+<div class="pager"><button id="prev">上一批</button><span id="range"></span><button id="next">下一批</button></div>
+<p>可用空格组合检索，如「选修1 书影59」或「选修3 目录76」。编号筛选也包括同一条目的补充页。</p>
+<p>各册均按高三登记。知识点主年级表示该知识点在课程库中的年级。</p>
+</aside>
+<article>
+<div id="reference"></div>
+<div id="controls"><button id="print">打印本组</button><button id="clear">清空作答</button>
+<small>切换条目会清空作答，练习记录只在当前页显示。</small></div>
+<section id="quiz"></section>
+</article>
+</div>
+</main>
+<script src="data.js"></script>
+<!--keys-->
+<script src="reader.js"></script>
+</html>

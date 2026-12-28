@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R808 (development)
+## Current status · R809 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R809 Seven geography electives and a science reading** · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R809/Knowhow-R809-student.zip) · [Full practice pack](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R809/Knowhow-R809-handoff.zip) · [Guide](handoff/R809/README.md) · [Page register](handoff/R809/pages.csv) · [Questions and standards](handoff/R809/standards.csv)
+
+Unzip the pack and open `index.html` at **V205**. Figure 2.28 on [page 59 of *The Universe and Earth*](https://www.dljs.net/uploads/allimg/rjxx1/59.jpg) shows recurring changes in water level. Can it tell you the time of high tide on a particular day? Search for `印刷59` to find the lunar observation table on the same page. Exercises work offline. Scans need a connection. Teachers can open `teacher.html` in the full pack for explanations.
+
+The seven historical PEP geography electives cover **258 scans**, 191 topics, 205 practice sets and 407 existing questions. Printed page numbers are verified for 256 scans. The other two use section starts from the contents. Direct scan links are available when the university download requires verification. See also [chemistry sources](handoff/R809/energy.md) and [species lists and exhibition reports](handoff/R809/public.md). English and mathematics are unchanged.
 
 **R808 Page practice for science, chemistry, biology and information technology** · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-student.zip) · [Full practice pack](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-handoff.zip) · [Guide](handoff/R808/README.md) · [Page register](handoff/R808/pages.csv) · [Questions and standards](handoff/R808/standards.csv)
 
@@ -685,6 +691,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R809 handoff](handoff/R809/README.md) · [Student edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R809/Knowhow-R809-student.zip) · [Full pack with teacher notes](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R809/Knowhow-R809-handoff.zip) · [Scan register](handoff/R809/scans.csv)
 - [R808 handoff](handoff/R808/README.md) · [Student edition for the four subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-student.zip) · [Full pack with teacher notes](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R808/Knowhow-R808-handoff.zip) · [Source files](handoff/R808/books.csv)
 - [R807 handoff](handoff/R807/README.md) · [Student edition for the three subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-student.zip) · [Full pack with teacher notes](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-handoff.zip) · [48-volume register](handoff/R807/books.csv)
 - [R806 handoff](handoff/R806/README.md) · [Student edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-student.zip) · [IT workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-handoff.zip) · [Practice index](handoff/R806/practice.csv) · [Questions and standards](handoff/R806/standards.csv)
