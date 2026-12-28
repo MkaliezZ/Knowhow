@@ -1229,6 +1229,7 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
     let field = match topic.subject.as_str() {
         "物理" => "physics_pages",
         "化学" => "chemistry_pages",
+        "地理" => "geography_pages",
         "科学" => "primary_pages",
         _ => return Ok(Json(data)),
     };

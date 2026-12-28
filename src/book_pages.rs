@@ -88,6 +88,10 @@ pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
         serde_json::from_str(include_str!("../content/textbooks/chemistry-pages.json"))
             .expect("读取初中化学原页索引失败")
     });
+    static GEOGRAPHY: LazyLock<Index> = LazyLock::new(|| {
+        serde_json::from_str(include_str!("../content/textbooks/geography-pages.json"))
+            .expect("读取初中地理原页索引失败")
+    });
     let reference = entry.reference.as_deref()?;
     let grade = entry.grade.unwrap_or(topic.grade);
     match (topic.subject.as_str(), grade) {
@@ -97,6 +101,8 @@ pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
             None => PHYSICS.get(reference),
         },
         ("化学", 8 | 9) => CHEMISTRY.get(reference),
+        // Includes the shared curriculum and grade 6 of the five-four system.
+        ("地理", 6..=8) => GEOGRAPHY.get(reference),
         ("科学", 1..=9) if SHARED.get(&topic.id)?.contains(reference) => {
             CORE.science.get(reference)
         }

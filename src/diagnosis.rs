@@ -167,7 +167,7 @@ pub(crate) fn practice_entries(
         let eligible = match topic.subject.as_str() {
             "数学" | "英语" => true,
             "信息科技" => kind == PracticeKind::Page,
-            "物理" | "化学" => kind == PracticeKind::Page && checked,
+            "物理" | "化学" | "地理" => kind == PracticeKind::Page && checked,
             "科学" => {
                 kind == PracticeKind::Page
                     && (checked
@@ -179,7 +179,8 @@ pub(crate) fn practice_entries(
         // Two checked platform readers locate a page with a query parameter.
         // Do not treat unverified web queries as printed textbook references.
         let fixed = page.has_page_reference() || (topic.subject == "科学" && checked);
-        (matches!(topic.subject.as_str(), "物理" | "化学") || (1..=limit).contains(&topic.grade))
+        (matches!(topic.subject.as_str(), "物理" | "化学" | "地理")
+            || (1..=limit).contains(&topic.grade))
             && eligible
             && grades(topic, page)[0] <= limit
             && page.unit.is_some()
@@ -976,11 +977,14 @@ mod tests {
                 } else {
                     assert!(matches!(
                         topic.subject.as_str(),
-                        "数学" | "英语" | "信息科技" | "物理" | "化学"
+                        "数学" | "英语" | "信息科技" | "物理" | "化学" | "地理"
                     ));
                 }
                 let limit = practice_grade_limit(topic);
-                assert!(matches!(topic.subject.as_str(), "物理" | "化学") || topic.grade <= limit);
+                assert!(
+                    matches!(topic.subject.as_str(), "物理" | "化学" | "地理")
+                        || topic.grade <= limit
+                );
                 if !page.has_page_reference() {
                     assert_eq!(topic.subject, "科学");
                     assert!(page.reference.as_deref().unwrap().contains("&page="));
@@ -1024,6 +1028,9 @@ mod tests {
         assert_eq!(counts[&("化学", 9)], 1204);
         assert_eq!(counts[&("物理", 8)], 1191);
         assert_eq!(counts[&("物理", 9)], 617);
+        assert_eq!(counts[&("地理", 6)], 92);
+        assert_eq!(counts[&("地理", 7)], 814);
+        assert_eq!(counts[&("地理", 8)], 748);
         assert_eq!(
             (1..=12)
                 .map(|g| counts[&("信息科技", g)])

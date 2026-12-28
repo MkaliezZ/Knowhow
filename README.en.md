@@ -19,9 +19,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R795 (development)
+## Current status · R796 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R796 Geography by textbook page, Grades 6–8** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [Guide](handoff/R796/README.md) · [Practice sets](handoff/R796/review.csv) · [Page checks](handoff/R796/folios.csv) · [Curriculum alignment](handoff/R796/standards.csv)
+
+**Where do a foothill oasis and the Hetao Plain get their irrigation water?** Extract the ZIP, open `index.html` and search for `G1384`. The platform image of page 82 in the second Grade 8 PEP volume omits most of the map in Figure 9.9. Open [PDF page 87](https://jks-ai.bdfz.net/pdf/f02521c3-69db-4125-ab18-16e2232863ea#page=87) and use the caption to match each area to its water supply records.
+
+The workbook covers **1,253 geography topics** across **1,565 distinct pages** in [76 textbooks and atlases](handoff/R796/books.csv). Grade 6 uses the five-four school system. [1,654 practice entries](handoff/R796/readings.csv) yield **1,595 sets with 3,186 existing questions**. For 84 pages the notes explain how to locate them using the contents or neighboring pages. Two unnumbered maps use appendix numbers. Another set of notes flags image or text differences on 25 pages.
+
+Open `teacher.html` for explanations and [26 paired readings](handoff/R796/extension.csv) that connect the maps to Grade 12 web sources. Start with [air pollution comparisons](handoff/R796/reports.md) or [the denominator in quadrat sampling](handoff/R796/field.md). Page numbers belong to the schoolbooks. The web readings retain their original section references.
 
 **R795 Chemistry, physics and science by textbook page** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R795/Knowhow-R795-handoff.zip) · [Guide](handoff/R795/README.md) · [Practice sets](handoff/R795/review.csv) · [Page checks](handoff/R795/folios.csv) · [Standards](handoff/R795/standards.csv)
 
@@ -593,6 +601,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R796 handoff](handoff/R796/README.md) · [Geography workbook for Grades 6–8](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [Books](handoff/R796/books.csv) · [Page checks](handoff/R796/folios.csv)
 - [R795 handoff](handoff/R795/README.md) · [Chemistry, physics and science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R795/Knowhow-R795-handoff.zip) · [Books](handoff/R795/books.csv) · [Page checks](handoff/R795/folios.csv)
 - [R794 handoff](handoff/R794/README.md) · [Physics workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R794/Knowhow-R794-handoff.zip) · [Books](handoff/R794/books.csv) · [Page checks](handoff/R794/folios.csv)
 - [R793 handoff](handoff/R793/README.md) · [IT workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R793/Knowhow-R793-handoff.zip) · [Page checks](handoff/R793/folios.csv) · [Contents and text](handoff/R793/contents.csv) · [Geography worksheet](handoff/R793/field.md)

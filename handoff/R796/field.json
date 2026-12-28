@@ -1,0 +1,126 @@
+{
+  "id": "V058",
+  "topic": "geography.landscape-transect-match-slope-cover-drainage-and-use",
+  "subject": "地理",
+  "title": "沿样带比对坡度、岩性、植被与土地利用",
+  "grade": 12,
+  "reference": "https://www.field-studies-council.org/resources/16-18-biology/succession./sand-dunes/method/#post-125120",
+  "reader": "https://web.archive.org/web/20251030133238/https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/#post-125120",
+  "questions": [
+    "geography.landscape-transect-match-slope-cover-drainage-and-use.r230-dunes-basic",
+    "geography.landscape-transect-match-slope-cover-drainage-and-use.r230-dunes-transfer"
+  ],
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "section": "高中选修9 · 地理野外实习 · 9.4",
+  "primary": "https://web.archive.org/web/20251030133238/https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/#rec",
+  "reason": "原两题依据沙丘课 Procedure 栏，考查同站、同时段配对和分站数据能否合并。这里读同课另一栏的分区统计，另两篇只作对照。三条均为网页，不能替代教材印刷页。",
+  "locator": "Recording vegetation data → (a) Frame quadrats，按出现次数段及紧随其后的两式核对。",
+  "summary": "两份固定沙丘例从样本数到第二式完全相同。两式均写未放牧区，花括号间未见分数命令，首式第二组数字为 20。盐沼例写明分母都是 30，但两式的分区标签与该例叙述相反。仅据各自叙述复算，未推定网站修订情况。",
+  "tip": "用每区出现样方数除以该区总样方数。两个区域的频率相差 40 个百分点，不能还原各站的植被盖度，也不能单据此认定放牧造成差异。",
+  "counts": [
+    {
+      "area": "grazed",
+      "total": 30,
+      "present": 18,
+      "percent": 60
+    },
+    {
+      "area": "ungrazed",
+      "total": 30,
+      "present": 6,
+      "percent": 20
+    }
+  ],
+  "excerpt_method": "在对应锚点后，从 A random sample 的 A 起，截到第 2 式末尾，取下一个 <p> 前的 HTML 字符串，去掉首尾空白，UTF-8 编码求 SHA-256。保留实体、标点及内部换行。",
+  "sources": [
+    {
+      "title": "Method for Sand Dune Succession",
+      "post": 125120,
+      "url": "https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/",
+      "archive": "https://web.archive.org/web/20251030133238/https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/#rec",
+      "locator": "原课 · 固定沙丘例",
+      "file": "field/old.html",
+      "sha256": "3e86ff5376524dcf1f9be1705c537ea01209b6906aef98787be63d84d48bb1fc",
+      "excerpt_sha256": "039e40a61c3d2031a9c2c37fe142075ebbdafc81824b75c5cf47425f23cbd65a",
+      "printed": null,
+      "pdf": null,
+      "uses_frac": false,
+      "formula_labels": [
+        "ungrazed",
+        "ungrazed"
+      ],
+      "formula_numbers": [
+        [
+          18,
+          20,
+          60
+        ],
+        [
+          6,
+          30,
+          20
+        ]
+      ]
+    },
+    {
+      "title": "Using Quadrats",
+      "post": 125159,
+      "url": "https://www.field-studies-council.org/resources/16-18-biology/fieldwork-techniques/vegetation-sampling/using-quadrats/",
+      "archive": "https://web.archive.org/web/20250908003357/https://www.field-studies-council.org/resources/16-18-biology/fieldwork-techniques/vegetation-sampling/using-quadrats/#h-example",
+      "locator": "同机构另一篇 · Calculating percentage frequency 下的 Example",
+      "file": "field/quad-archive.html",
+      "sha256": "f99fd90ec7b825ddae83ce40a8f1f44d429479c6ba9bbaca19a213681951e2d6",
+      "excerpt_sha256": "039e40a61c3d2031a9c2c37fe142075ebbdafc81824b75c5cf47425f23cbd65a",
+      "printed": null,
+      "pdf": null,
+      "uses_frac": false,
+      "formula_labels": [
+        "ungrazed",
+        "ungrazed"
+      ],
+      "formula_numbers": [
+        [
+          18,
+          20,
+          60
+        ],
+        [
+          6,
+          30,
+          20
+        ]
+      ]
+    },
+    {
+      "title": "Method for Saltmarsh Succession",
+      "post": 125137,
+      "url": "https://www.field-studies-council.org/resources/16-18-biology/succession/saltmarsh/method/",
+      "archive": "https://web.archive.org/web/20251231183122/https://www.field-studies-council.org/resources/16-18-biology/succession/saltmarsh/method/#rec",
+      "locator": "同机构盐沼课 · (a) Frame quadrats，与沙丘课地点和情境分开",
+      "file": "field/salt-archive.html",
+      "sha256": "a8afbf457194a43f0e9fc6b8c2ded0108c22433af060a843583b4832575b4b16",
+      "excerpt_sha256": "341e258a47ff924a4a39cb9bc4e4df812aa0c583d41e9cd83b06579105cad7d0",
+      "printed": null,
+      "pdf": null,
+      "uses_frac": true,
+      "formula_labels": [
+        "ungrazed",
+        "grazed"
+      ],
+      "formula_numbers": [
+        [
+          18,
+          30,
+          60
+        ],
+        [
+          6,
+          30,
+          20
+        ]
+      ]
+    }
+  ]
+}

@@ -182,15 +182,16 @@ function itReading(parent, entry, page) {
   parent.append(page.note ? '　' : ' · ', link);
 }
 
-// Physics, chemistry and the core science readings share the same page metadata.
+// Physics, chemistry, geography and core science share the same page metadata.
 function physicsReading(parent, entry, page, inPicker = false) {
   if (!page) return;
   if (page.note) parent.append(element('span', page.note, 'it-note'));
   const label = /未印页码|图面上不可辨/.test(page.note)
     ? (page.note.includes('目录') ? '目录与邻页定位' : '相邻定位')
     : (page.pdf ? '正文印刷' : '书影');
-  const text = label + '第 ' + page.printed + ' 页' + (page.pdf ? ' · 整册 PDF 第 ' + page.pdf + ' 页' : '');
-  const number = element('strong', text);
+  const map = page.note?.match(/^(附图 [12]) 未印页码/);
+  const folio = map ? map[1] + ' · 册内序号 ' + page.printed : label + '第 ' + page.printed + ' 页';
+  const number = element('strong', folio + (page.pdf ? ' · 整册 PDF 第 ' + page.pdf + ' 页' : ''));
   const addLink = (url, content) => {
     const link = element('a');
     link.href = url;
@@ -218,7 +219,7 @@ function physicsReading(parent, entry, page, inPicker = false) {
 function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages) {
   const fixed = kind === 'page';
   const it = topic.subject === '信息科技';
-  const secondary = topic.subject === '物理' || topic.subject === '化学';
+  const secondary = ['物理', '化学', '地理'].includes(topic.subject);
   const scope = pick === null ? filterValues() : {};
   let preselected;
   const groups = new Map();
@@ -348,6 +349,7 @@ async function select(id, updateHash = true, pick = null) {
   let matched = false;
   const bookPages = topic.subject === '物理' ? result.physics_pages
     : topic.subject === '化学' ? result.chemistry_pages
+    : topic.subject === '地理' ? result.geography_pages
     : topic.subject === '科学' ? result.primary_pages
     : topic.subject === '信息科技' ? result.it_pages : undefined;
   const textbooks = [], standards = [];

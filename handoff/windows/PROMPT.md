@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R795 化学、物理与科学原页选练](../R795/README.md)。运行 `python -B handoff/R795/verify.py`、`python -B handoff/R795/build.py`、`node tests/check_r795_ui.js` 和 `python -B tests/check_r795_sessions.py target/release/jenny-knowledge.exe`。按教材年级检查 1,433 处配题登记、14 处四题登记和重启续答。
+> 当前主分支先读 [R796 六至八年级地理原页选练](../R796/README.md)。运行 `python -B handoff/R796/verify.py`、`python -B handoff/R796/build.py`、`node tests/check_r796_ui.js` 和 `python -B tests/check_r796_sessions.py target/release/jenny-knowledge.exe`。按用书年级检查 1,654 处配题登记、两张附图及重启续答。高中网页仍按原文定位。
+
+> 化学、物理和科学回归请读 [R795 化学、物理与科学原页选练](../R795/README.md)。运行 `python -B handoff/R795/verify.py`、`python -B handoff/R795/build.py`、`node tests/check_r795_ui.js` 和 `python -B tests/check_r795_sessions.py target/release/jenny-knowledge.exe`。按教材年级检查 1,433 处配题登记、14 处四题登记和重启续答。
 
 > 物理回归请读 [R794 物理原页选练](../R794/README.md)。运行 `python -B handoff/R794/verify.py`、`python -B handoff/R794/build.py`、`node tests/check_r794_ui.js` 和 `python -B tests/check_r794_sessions.py target/release/jenny-knowledge.exe`。按教材年级检查 1,778 个入口，确认 43 处间接定位、补充书影和重启续答。
 

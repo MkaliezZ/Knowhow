@@ -1,0 +1,86 @@
+{
+  "subject": "地理",
+  "grade": 12,
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "entries": [
+    {
+      "id": "V046",
+      "topic": "geography.china-winter-regional-smog-process-emissions-weather-and-transport",
+      "questions": [
+        "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-basic",
+        "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-transfer"
+      ],
+      "locator": "问题四气象部门答复。分别阅读 2 月 7 日至 10 日的已有记录与后续预报。"
+    },
+    {
+      "id": "V047",
+      "topic": "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment",
+      "questions": [
+        "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-basic",
+        "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-transfer"
+      ],
+      "locator": "问题二专家答复。车辆流量、排放估计与站点浓度各有统计条件。"
+    }
+  ],
+  "original": {
+    "file": "reports/V046.html",
+    "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+    "title": "京津冀及周边地区再现重污染 五位专家集中解答污染成因",
+    "date": "2020-02-11",
+    "sha256": "d1b667d285697c2f222ed18e46b7b9a83ee89b9d2b3c30f4ee1dd0afbc2bb4d3",
+    "pages": []
+  },
+  "monthly": {
+    "file": "reports/second.html",
+    "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202003/t20200324_770390.html",
+    "title": "生态环境部公布2月和1-2月全国地表水、环境空气质量状况",
+    "date": "2020-03-24",
+    "sha256": "7da795003e1024d6317310cf3bb443c321c544be0b503b80291ba9586a06981a",
+    "pages": []
+  },
+  "kei": {
+    "file": "reports/kei.pdf",
+    "url": "https://library.kei.re.kr/pyxis-api/1/digital-files/2b10b72b-2233-44ca-acd8-702ef4d6c9ab",
+    "title": "이현우 외, 동아시아 환경공동체 발전전략 개발 및 협력사업, 한국환경정책·평가연구원, 사업보고서 2020-02",
+    "date": "2020-12-31",
+    "sha256": "89efa022f1b8121f763640d51568752a058b614d2b0d4115e5309a563b7e88c1",
+    "pages": [
+      {
+        "printed": 58,
+        "pdf": 84,
+        "reader": "https://library.kei.re.kr/pyxis-api/1/digital-files/2b10b72b-2233-44ca-acd8-702ef4d6c9ab#page=84",
+        "locator": "正文讨论全国城市空气质量，注 18 转述 2 月 11 日答问并列中文原题和检索日期。"
+      },
+      {
+        "printed": 169,
+        "pdf": 195,
+        "reader": "https://library.kei.re.kr/pyxis-api/1/digital-files/2b10b72b-2233-44ca-acd8-702ef4d6c9ab#page=195",
+        "locator": "参考文献列生态环境部原题、发布日期和 HTTP 原址，对应登记的 HTTPS 同一路径。"
+      }
+    ],
+    "isbn": "979-11-5980-483-0"
+  },
+  "weekly": {
+    "file": "reports/huaxi.pdf",
+    "url": "https://pdf.dfcfw.com/pdf/H3_AP202002171375168964_1.pdf",
+    "title": "华西证券行业研究周报 · 污染防治需持之以恒，电力高频数据显示复工缓慢",
+    "date": "2020-02-16",
+    "sha256": "ed3d324857acf1a6610b171156d3f6695633d1e52dd17274a31c99cdace73a85",
+    "pages": [
+      {
+        "printed": 5,
+        "pdf": 5,
+        "reader": "https://pdf.dfcfw.com/pdf/H3_AP202002171375168964_1.pdf#page=5",
+        "locator": "第 1.1 节首段列同组车流数字，回顾 14 日天气。仅作后发材料的版本鉴别，未见同稿或独立测站记录的证明。"
+      }
+    ]
+  },
+  "comparison": {
+    "forecast": "原稿问四在 2 月 11 日预测 14 日的过程变化，2 月 16 日周报用过去时回顾。不能据此把原文预报变成已观测结果。",
+    "emissions": "原稿问一列春节以来主要污染物排放与秋冬季均值相比约降 20% 至 30%。韩文报告注 18 概述 1 月 25 日至 2 月 8 日相对此前时段的降幅为 10% 至 40%。两处基准不同。",
+    "flows": "问二货车和客车流量较平时分别下降 77% 和 39%，交通排放至少下降四成属于估算。周报重复相同数字，不能增加独立观测次数。",
+    "concentrations": "问二徐洪磊所述春节至正月十五京津冀及周边 2+26 城市 NO₂ 浓度同比约降 30%。韩文报告正文引用的 21.9% 对应全国 337 城市 1 至 2 月同比，与 3 月 24 日通报相符。"
+  }
+}

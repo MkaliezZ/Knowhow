@@ -21,6 +21,7 @@ from r761_placements import before_r792
 BATCH = ROOT / 'handoff/R739'
 SCIENCE_PAGES = read(ROOT / 'content/textbooks/science-pages.json')
 SHARED_PAGES = read(ROOT / 'content/textbooks/core-pages.json')['science']
+GEOGRAPHY_PAGES = read(ROOT / 'content/textbooks/geography-pages.json')
 CORE_SCIENCE = {
     (t['id'], i, e['reference']) for t in read(ROOT / 'content/curriculum.json')['topics']
     if t['subject'] == '科学' for i, e in enumerate(t['editions'])
@@ -30,14 +31,17 @@ CORE_SCIENCE = {
 
 def exact_science_page(topic, index):
     """Check fixed pages alongside the original by-chapter classroom routes."""
-    if topic['subject'] not in ('科学', '信息科技', '物理', '化学'):
+    if topic['subject'] not in ('科学', '信息科技', '物理', '化学', '地理'):
         return False
     entry = topic['editions'][index]
     if topic['subject'] in ('物理', '化学') and entry.get('grade', topic['grade']) not in (8, 9):
         return False
+    if topic['subject'] == '地理' and (entry.get('grade', topic['grade']) not in (6, 7, 8)
+                                    or entry.get('reference') not in GEOGRAPHY_PAGES):
+        return False
     if (topic['id'], index, entry.get('reference')) in CORE_SCIENCE:
         return bool(entry.get('unit') and entry.get('chapter') and entry.get('diagnostic_questions'))
-    if topic['subject'] in ('信息科技', '物理', '化学'):
+    if topic['subject'] in ('信息科技', '物理', '化学', '地理'):
         return bool(entry.get('unit') and entry.get('chapter') and has_page(entry)
                     and entry.get('diagnostic_questions'))
     return bool(entry.get('diagnostic_questions') and has_page(entry)

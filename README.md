@@ -19,9 +19,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R795（开发版）
+## 当前进度 · R796（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,048 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
+
+**R796 六至八年级地理原页选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [使用说明](handoff/R796/README.md) · [题组](handoff/R796/review.csv) · [原页核查](handoff/R796/folios.csv) · [课标对应](handoff/R796/standards.csv)
+
+**山麓绿洲和河套平原的灌溉水源有什么不同？** 解压后打开 `index.html`，搜索 `G1384`。人教版八下第 82 页的平台书影缺了图 9.9 的大部分地图，可打开[整册 PDF 第 87 页](https://jks-ai.bdfz.net/pdf/f02521c3-69db-4125-ab18-16e2232863ea#page=87)，按图注给两地选择水源记录。
+
+按[76 册地理教材与图册](handoff/R796/books.csv)核对 **1,565 个不同书页**，覆盖 **1,253 个地理知识点**。六年级按五四学制选书。[1,654 处配题登记](handoff/R796/readings.csv)合并为 **1,595 组、3,186 道已有题目**。84 页注明目录或邻页依据，两张无页码地图按附图序号查找。25 页标明书影和整册的图文差异。
+
+打开 `teacher.html` 可查看解析，或进入[26 组高中地理对读](handoff/R796/extension.csv)，用初中地图读懂高三原网页中的数据。可从[污染过程的比较范围](handoff/R796/reports.md)和[样方频率的分母](handoff/R796/field.md)开始。网页保留原文定位，另册页码只属于对应教材。
 
 **R795 初中化学与物理、科学原页选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R795/Knowhow-R795-handoff.zip) · [使用说明](handoff/R795/README.md) · [题组](handoff/R795/review.csv) · [原页核查](handoff/R795/folios.csv) · [课标对应](handoff/R795/standards.csv)
 
@@ -593,6 +601,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R796 交接说明](handoff/R796/README.md) · [六至八年级地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [教材清单](handoff/R796/books.csv) · [原页核查](handoff/R796/folios.csv)
 - [R795 交接说明](handoff/R795/README.md) · [化学、物理与科学离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R795/Knowhow-R795-handoff.zip) · [教材清单](handoff/R795/books.csv) · [原页核查](handoff/R795/folios.csv)
 - [R794 交接说明](handoff/R794/README.md) · [物理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R794/Knowhow-R794-handoff.zip) · [教材清单](handoff/R794/books.csv) · [原页核查](handoff/R794/folios.csv)
 - [R793 交接说明](handoff/R793/README.md) · [信息科技原页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R793/Knowhow-R793-handoff.zip) · [书影核对](handoff/R793/folios.csv) · [目录与正文](handoff/R793/contents.csv) · [地理读图讲义](handoff/R793/field.md)
