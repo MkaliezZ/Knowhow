@@ -301,6 +301,31 @@ function seniorExercises(parent, topic, reading, indices, pages) {
   });
 }
 
+// Keep the registered URL for practice even when the full file opens a verification page.
+function electiveScans(parent, elective) {
+  if (!elective) return;
+  const row = element('span', undefined, 'elective-scans');
+  const add = (label, href, cls) => {
+    const link = element('a', label, cls);
+    link.href = href;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.referrerPolicy = 'no-referrer';
+    row.append(link);
+  };
+  row.append('　旧版地理选修 ' + elective.book + '　');
+  elective.pages.forEach((p, i) => {
+    if (i) row.append(' · ');
+    add('书影 ' + p.image, p.url, 'scan');
+    row.append(p.printed == null ? '（目录起页 ' + p.contents_page + '，书影未见页码）'
+      : '（印刷第 ' + p.printed + ' 页' + (p.pdf == null ? '，整册缺页' : '，PDF ' + p.pdf) + '）');
+  });
+  row.append('　');
+  add('学校附件页', elective.catalog, 'catalog');
+  row.append('（下载可能需要验证码）');
+  parent.append(row);
+}
+
 // A lesson may list only selected pages. Preserve the one used for starting
 // practice independently of the links for reading the rest of the lesson.
 function bookSpan(parent, entry, span, inPicker = false) {
@@ -327,7 +352,7 @@ function bookSpan(parent, entry, span, inPicker = false) {
   parent.append(row);
 }
 
-function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages, spans) {
+function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages, spans, electives) {
   const fixed = kind === 'page';
   const it = topic.subject === '信息科技';
   const secondary = seniorBooks.has(topic.subject);
@@ -340,7 +365,7 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     if (byPage && !matchesUnit(scope, topic, entry)) continue;
     const year = entry.grade ?? topic.grade;
     const [low, high] = entry.grade_range ?? [year, year];
-    for (let grade = low; grade <= Math.min(it || secondary ? 12 : 9, high); grade++) {
+    for (let grade = low; grade <= Math.min(it || secondary || electives?.[index] ? 12 : 9, high); grade++) {
       const band = entry.band ?? (grade <= 6 ? '小学' : grade <= 9 ? '初中' : '高中');
       if (!matchesBook(scope, entry, grade, band)) continue;
       const label = [grade + ' 年级', band, entry.name, entry.volume].join(' · ');
@@ -403,6 +428,9 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     if (it) itReading(note, entry, bookPages?.[index]);
     if (reading) physicsReading(note, entry, reading, true, warning);
     bookSpan(note, entry, spans?.[index], true);
+    electiveScans(note, electives?.[index]);
+    if (electives?.[index] && grade !== topic.grade)
+      note.append(' · 知识点主年级为 ' + topic.grade + ' 年级。');
     if (reading && socialBooks.has(topic.subject)) note.append('　书影缺图时请看整册 PDF。');
     if (socialBooks.has(topic.subject)) {
       if (topic.grade !== grade) note.append(' · 知识点主年级为 ' + topic.grade + ' 年级。');
@@ -562,7 +590,7 @@ async function select(id, updateHash = true, pick = null) {
     ['page', textbooks], ['page', standards, true], ['section', result.practice_sections],
   ]) {
     if (!indices?.length) continue;
-    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum, bookPages, result.book_spans);
+    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum, bookPages, result.book_spans, result.elective_scans);
     if (picker) {
       detail.append(picker);
       matched = true;
@@ -599,6 +627,7 @@ async function select(id, updateHash = true, pick = null) {
       if (itPage) itReading(location, edition, itPage);
       if (reading) physicsReading(location, edition, reading, false, warning);
       bookSpan(location, edition, result.book_spans?.[index]);
+      electiveScans(location, result.elective_scans?.[index]);
       if (reading && seniorBooks.has(topic.subject)) seniorExercises(location, topic, edition, textbooks, bookPages);
       const passage = result.reading_pages?.[index];
       if (passage) passageLinks(location, passage);

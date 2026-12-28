@@ -53,6 +53,24 @@ def source_pages(books):
     return pages
 
 
+def verify_sources(root):
+    """Recheck the saved scans and attachment pages without needing the full PDFs."""
+    books = read(PREVIOUS / 'originals.json')
+    require({b['book'] for b in books} == set(range(1, 8)) and len(books) == 7, '册次不齐')
+    pages = source_pages(books)
+    for book in books:
+        catalog_file = root / book['catalog_file']
+        with catalog_file.open('rb') as source:
+            require(file_digest(source, 'sha256').hexdigest() == book['catalog_sha256'], catalog_file)
+        attachment = book['url'].split('&wbfileid=', 1)[1]
+        require(('wbfileid=' + attachment).encode() in catalog_file.read_bytes(), book['catalog'])
+        for scan in book['folios']:
+            path = root / scan['file']
+            with path.open('rb') as source:
+                require(file_digest(source, 'sha256').hexdigest() == scan['sha256'], path)
+    print(f'已核对 {len(books)} 个学校附件页和 {len(pages)} 张书影的 SHA-256。')
+
+
 def register(topics, bank):
     books = read(PREVIOUS/'originals.json')
     by_book = {b['book']:b for b in books}
@@ -130,5 +148,9 @@ def check(write=False):
 if __name__=='__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--write',action='store_true')
-    _,_,index,codes = check(parser.parse_args().write)
+    parser.add_argument('--sources', type=Path, help='包含 R789 清单所列 geo/ 目录的本地路径')
+    args = parser.parse_args()
+    if args.sources:
+        verify_sources(args.sources)
+    _,_,index,codes = check(args.write)
     print(f'核对 {len(index)} 个知识点、{len(codes)} 条登记，含 {sum(map(bool,codes.values()))} 个题组。')

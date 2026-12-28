@@ -55,6 +55,8 @@ def check_subject_totals(lines, report):
 
 def check_catalog_summary(report, registered_2025):
     status = "content/standards/STATUS.md"
+    check_summary_count(status, r"含展示例题共 ([\d,]+) 道", report["questions"])
+    check_summary_count(status, r"剔除 ([\d,]+) 道展示例题", report["practice_examples"])
     check_summary_count(status, r"([\d,]+) 个知识点均配有至少一道基础题和一道迁移题", report["diagnostic_ready"])
     check_summary_count(status, r"([\d,]+) 项学前与幼小衔接目标提供自然活动观察", report["observation_ready"])
 

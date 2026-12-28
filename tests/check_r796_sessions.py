@@ -15,6 +15,7 @@ from check_r731_sessions import saved
 from check_r739_sessions import reject_answer, senior_book_readings
 from check_r793_sessions import verify_item
 from page_reference import has_page
+from verified_spans import span_choices
 
 
 def records():
@@ -79,6 +80,7 @@ def verify_topic(api, base, topic, indices, pages):
     detail = api('topics/' + key)
     expected = senior_book_readings(topic)
     active = set(indices) | {int(i) for i in expected if topic['editions'][int(i)].get('diagnostic_questions')}
+    active.update(span_choices(topic, detail))
     sample = topic['editions'][next(iter(indices))]['diagnostic_questions']
     for i, e in enumerate(topic['editions']):
         grade = e.get('grade', topic['grade'])

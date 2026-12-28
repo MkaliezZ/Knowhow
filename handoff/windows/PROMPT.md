@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 先看 [R808 四科原页选练](../R808/README.md)。运行 `python -B handoff/R808/science.py`、`python -B handoff/R808/build.py` 和 `python -B -m unittest discover -s tests -p "test_r808*.py"`。用 D1630 检查续页，D1742 检查未印码的章首页，D1939 检查高三引用初中教材。
+> 先看 [R809 七册地理选修与科学原页选练](../R809/README.md)。运行 `python -B handoff/R809/electives.py`、`python -B handoff/R809/build.py` 和 `python -B -m unittest discover -s tests -p "test_r809*.py"`。用 V205 检查跨学科、跨年级选练，用 G3-76-1 和 G5-63-1 核对目录起页与印刷页。
+
+> 另看 [R808 四科原页选练](../R808/README.md)。运行 `python -B handoff/R808/science.py`、`python -B handoff/R808/build.py` 和 `python -B -m unittest discover -s tests -p "test_r808*.py"`。用 D1630 检查续页，D1742 检查未印码的章首页，D1939 检查高三引用初中教材。
 
 > 另看 [R807 三科原页选练](../R807/README.md)。运行 `python -B handoff/R807/audit.py`、`python -B handoff/R807/build.py` 和 `python -B -m unittest discover -s tests -p "test_r807*.py"`。区分书影和整册文件的页码显示，保留五四学制用书范围。
 

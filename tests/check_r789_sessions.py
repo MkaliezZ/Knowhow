@@ -7,6 +7,7 @@ from pathlib import Path
 from check_r689_sessions import serve
 from check_r745_sessions import ROOT, exercise, page_records, read
 from check_r777_sessions import BOOKS
+from verified_spans import span_choices
 from page_reference import has_page, page_numbers
 from r761_placements import additions, before_r789
 
@@ -91,11 +92,15 @@ def run(executable):
         for key, updates in by_topic.items():
             detail = api('topics/' + key)
             topic = detail['topic']
+            checked = span_choices(topic, detail)
             for r in updates:
                 i = r['index']
                 if (topic['id'] != key or topic['subject'] != r['subject']
                         or topic['editions'][i] != r['current']
-                        or i in detail['practice_pages'] or i in detail['practice_sections']):
+                        or i not in {int(j) for j in detail['elective_scans']}
+                        or (i in checked) != bool(r['current'].get('diagnostic_questions'))
+                        or detail['practice_pages'].count(i) != int(i in checked)
+                        or i in detail['practice_sections']):
                     raise ValueError(f'{key}: stale reference or unexpected page selector at {i}')
     print(f'R789 · checked {sum(map(len, by_topic.values()))} entries across {len(by_topic)} topics')
     # Three question IDs recur in different chapters. Keep their learner histories independent.

@@ -2,11 +2,18 @@
 import json
 from pathlib import Path
 
-SPANS = json.loads((Path(__file__).resolve().parents[1] / 'content/textbooks/book-spans.json').read_bytes())
+BOOKS = Path(__file__).resolve().parents[1] / 'content/textbooks'
+SPANS = json.loads((BOOKS / 'book-spans.json').read_bytes())
+ELECTIVES = json.loads((BOOKS / 'geography-electives.json').read_bytes())
 
 
 def span_choices(topic, detail):
-    records = SPANS.get(topic['id'], {})
+    return (_choices(topic, detail, SPANS, 'book_spans')
+            | _choices(topic, detail, ELECTIVES, 'elective_scans'))
+
+
+def _choices(topic, detail, table, field):
+    records = table.get(topic['id'], {})
     expected, paired = {}, set()
     for key, span in records.items():
         index = int(key)
@@ -16,6 +23,6 @@ def span_choices(topic, detail):
         expected[key] = {k:v for k,v in span.items() if k not in ('previous','subject')}
         if entry.get('diagnostic_questions'):
             paired.add(index)
-    if detail.get('book_spans', {}) != expected:
-        raise ValueError(f"Unexpected book spans {topic['id']}")
+    if detail.get(field, {}) != expected:
+        raise ValueError(f"Unexpected {field} {topic['id']}")
     return paired

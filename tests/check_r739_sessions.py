@@ -17,6 +17,7 @@ from check_r729_sessions import reject
 from check_r731_sessions import saved
 from page_reference import has_page
 from r761_placements import before_r792
+from verified_spans import ELECTIVES, SPANS
 
 
 BATCH = ROOT / 'handoff/R739'
@@ -59,6 +60,12 @@ def exact_science_page(topic, index):
     if topic['subject'] not in ('科学', '信息科技', '物理', '化学', '地理', '生物'):
         return False
     entry = topic['editions'][index]
+    for records in (SPANS, ELECTIVES):
+        placement = records.get(topic['id'], {}).get(str(index))
+        if (placement and placement['subject'] == topic['subject']
+                and placement['previous'] == entry):
+            return bool(entry.get('unit') and entry.get('chapter') and has_page(entry)
+                        and entry.get('diagnostic_questions'))
     grade = entry.get('grade', topic['grade'])
     if topic['subject'] in ('物理', '化学', '地理', '生物') and grade >= 10:
         return bool(str(index) in senior_book_readings(topic) and entry.get('unit')

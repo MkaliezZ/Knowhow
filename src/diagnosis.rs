@@ -168,6 +168,14 @@ pub(crate) enum PracticeKind {
 
 fn practice_grade_limit(topic: &Topic) -> u8 {
     match topic.subject.as_str() {
+        // The tide diagram is taught in science but its registered elective is for grade 12.
+        "科学"
+            if topic.editions.iter().enumerate().any(|(i, e)| {
+                e.grade == Some(12) && crate::book_pages::electives::lookup(topic, i).is_some()
+            }) =>
+        {
+            12
+        }
         "信息科技" | "物理" | "化学" | "地理" | "生物" | "技术与工程" | "历史" | "思想政治" => {
             12
         }
@@ -187,7 +195,8 @@ pub(crate) fn practice_entries(
         .filter(move |(index, page)| {
             let reference = page.reference.as_deref().unwrap_or_default();
             let checked = crate::book_pages::lookup(topic, page).is_some()
-                || crate::book_pages::spans::lookup(topic, *index).is_some();
+                || crate::book_pages::spans::lookup(topic, *index).is_some()
+                || crate::book_pages::electives::lookup(topic, *index).is_some();
             let eligible = match topic.subject.as_str() {
                 "数学" | "英语" => true,
                 "信息科技" => kind == PracticeKind::Page,
@@ -1039,6 +1048,7 @@ mod tests {
                             crate::science_pages::lookup(reference).is_some()
                                 || crate::book_pages::lookup(topic, page).is_some()
                                 || crate::book_pages::spans::lookup(topic, index).is_some()
+                                || crate::book_pages::electives::lookup(topic, index).is_some()
                         );
                     }
                 } else {
@@ -1132,7 +1142,8 @@ mod tests {
         assert_eq!(counts[&("地理", 8)], 748);
         assert_eq!(counts[&("地理", 10)], 291);
         assert_eq!(counts[&("地理", 11)], 578);
-        assert_eq!(counts[&("地理", 12)], 27);
+        assert_eq!(counts[&("地理", 12)], 231);
+        assert_eq!(counts[&("科学", 12)], 1);
         assert_eq!(counts[&("生物", 6)], 84);
         assert_eq!(counts[&("生物", 7)], 1047);
         assert_eq!(counts[&("生物", 8)], 675);
