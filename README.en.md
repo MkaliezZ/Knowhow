@@ -19,9 +19,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R793 (development)
+## Current status · R794 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R794 Physics by textbook page, Grades 8–9** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R794/Knowhow-R794-handoff.zip) · [Guide](handoff/R794/README.md) · [Practice sets](handoff/R794/review.csv) · [Page checks](handoff/R794/folios.csv) · [Curriculum links](handoff/R794/standards.csv)
+
+**How much water restores the original level after you remove a submerged ball?** Unzip the workbook, open `index.html` and search for `P0511`. Find the volume of one ball, then the density of another. In `teacher.html`, compare page 138 of the Grade 8 Education Science Press textbook with [PDF page 145](https://jks-ai.bdfz.net/pdf/8cafb75b-cc59-44b5-ae2f-42892c2413a3#page=145). The PDF shows the balls missing from the first three panels of the online image.
+
+Across [34 volumes](handoff/R794/books.csv), **1,576 distinct pages** were checked. For 1,127 pages you can compare the platform image with the full PDF. The reader identifies 43 pages located using contents or adjacent pages. [1,778 practice entries](handoff/R794/readings.csv) cover **1,180 physics topics** in **1,641 sets drawn from 3,260 existing questions**.
+
+A [geography worksheet](handoff/R794/weather.md) compares two years of environmental reports. The [cloud atlas notes](handoff/R794/atlas.md) pair cumulus photographs with soundings. The [history and geography guide](handoff/R794/documents.md) covers a writing manual and compares two same-day announcements with the following year's retrospective account.
 
 **R793 Information technology practice by textbook page** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R793/Knowhow-R793-handoff.zip) · [Guide](handoff/R793/README.md) · [Practice sets](handoff/R793/review.csv) · [Contents and text](handoff/R793/contents.csv) · [Curriculum links](handoff/R793/standards.csv)
 
@@ -577,6 +585,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R794 handoff](handoff/R794/README.md) · [Physics workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R794/Knowhow-R794-handoff.zip) · [Books](handoff/R794/books.csv) · [Page checks](handoff/R794/folios.csv)
 - [R793 handoff](handoff/R793/README.md) · [IT workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R793/Knowhow-R793-handoff.zip) · [Page checks](handoff/R793/folios.csv) · [Contents and text](handoff/R793/contents.csv) · [Geography worksheet](handoff/R793/field.md)
 - [R792 handoff](handoff/R792/README.md) · [Science standards and student books](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R792/Knowhow-R792-handoff.zip) · [Source pages](handoff/R792/readings.csv) · [Curriculum links](handoff/R792/standards.csv) · [Open entries](handoff/R792/remaining.csv)
 - [R791 handoff](handoff/R791/README.md) · [Science practice by textbook page](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R791/Knowhow-R791-handoff.zip) · [Scans and PDFs](handoff/R791/folios.csv) · [Question sets](handoff/R791/review.csv) · [Curriculum links](handoff/R791/standards.csv)

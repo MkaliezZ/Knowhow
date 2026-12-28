@@ -1,11 +1,11 @@
 mod api;
 mod arts_standalone;
 mod audio;
+mod book_pages;
 mod catalog;
 mod diagnosis;
 mod early_learning;
 mod integrated_practice;
-mod it_pages;
 mod languages;
 mod science_pages;
 mod standards;

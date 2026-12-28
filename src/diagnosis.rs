@@ -167,6 +167,17 @@ pub(crate) fn practice_entries(
         let eligible = match topic.subject.as_str() {
             "数学" | "英语" => true,
             "信息科技" => kind == PracticeKind::Page,
+            // The book grade controls selection. Four junior pages are also
+            // referenced by senior topics, whose own grades stay unchanged.
+            "物理" => {
+                kind == PracticeKind::Page
+                    && matches!(page.grade.unwrap_or(topic.grade), 8 | 9)
+                    && page
+                        .reference
+                        .as_deref()
+                        .and_then(crate::book_pages::physics_page)
+                        .is_some()
+            }
             "科学" => {
                 kind == PracticeKind::Page
                     && (page.name == "Knowhow 义教科学课标补充"
@@ -178,7 +189,7 @@ pub(crate) fn practice_entries(
             }
             _ => false,
         };
-        (1..=limit).contains(&topic.grade)
+        (topic.subject == "物理" || (1..=limit).contains(&topic.grade))
             && eligible
             && grades(topic, page)[0] <= limit
             && page.unit.is_some()
@@ -972,11 +983,12 @@ mod tests {
                 } else {
                     assert!(matches!(
                         topic.subject.as_str(),
-                        "数学" | "英语" | "信息科技"
+                        "数学" | "英语" | "信息科技" | "物理"
                     ));
                 }
                 let limit = practice_grade_limit(topic);
-                assert!(topic.grade <= limit && page.has_page_reference());
+                assert!(topic.subject == "物理" || topic.grade <= limit);
+                assert!(page.has_page_reference());
                 let [low, high] = grades(topic, page);
                 for grade in low..=high.min(limit) {
                     let choice = PracticeSelection {
@@ -1012,6 +1024,8 @@ mod tests {
             }
         }
         assert_eq!(science_standards, 31);
+        assert_eq!(counts[&("物理", 8)], 1161);
+        assert_eq!(counts[&("物理", 9)], 617);
         assert_eq!(
             (1..=12)
                 .map(|g| counts[&("信息科技", g)])

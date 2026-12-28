@@ -182,15 +182,46 @@ function itReading(parent, entry, page) {
   parent.append(page.note ? '　' : ' · ', link);
 }
 
-function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, itPages) {
+function physicsReading(parent, entry, page) {
+  if (!page) return;
+  if (page.note) parent.append(element('span', page.note, 'it-note'));
+  const label = /未印页码|图面上不可辨/.test(page.note)
+    ? (page.note.includes('目录') ? '目录与邻页定位' : '相邻定位')
+    : (page.pdf ? '正文印刷' : '书影');
+  const text = label + '第 ' + page.printed + ' 页' + (page.pdf ? ' · 整册 PDF 第 ' + page.pdf + ' 页' : '');
+  const number = element('strong', text);
+  const addLink = (url, content) => {
+    const link = element('a');
+    link.href = url;
+    link.referrerPolicy = 'no-referrer';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.append(content);
+    parent.append(link);
+  };
+  parent.append(page.note ? '　' : ' · ');
+  if (!page.url || page.url === entry.reference || page.url === entry.reader) {
+    parent.append(number);
+  } else {
+    addLink(page.url, number);
+  }
+  const image = page.scan?.match(/\/image\/(\d+)\.jpg$/);
+  if (image && page.scan !== entry.reference && page.scan !== entry.reader) {
+    parent.append(' · ');
+    addLink(page.scan, '国家平台第 ' + image[1] + ' 图');
+  }
+}
+
+function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages) {
   const fixed = kind === 'page';
   const it = topic.subject === '信息科技';
+  const physics = topic.subject === '物理';
   const scope = pick === null ? filterValues() : {};
   let preselected;
   const groups = new Map();
   for (const index of indices) {
     const entry = topic.editions[index];
-    if (it && (scope.edition || scope.volume) && scope.unit
+    if ((it || physics) && (scope.edition || scope.volume) && scope.unit
       && scope.unit !== (entry.unit || topic.unit) && scope.unit !== entry.chapter) continue;
     const year = entry.grade ?? topic.grade;
     const [low, high] = entry.grade_range ?? [year, year];
@@ -204,7 +235,7 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
       const selected = pick !== null && practiceKey(kind, entry, grade) === pick;
       // Long and short chapter labels may describe the same science activity.
       // A deep link still submits the exact placement it requested.
-      const key = fixed && (topic.subject === '科学' || it) && entry.reference
+      const key = fixed && (topic.subject === '科学' || it || physics) && entry.reference
         ? JSON.stringify([entry.reference, [...entry.diagnostic_questions].sort()]) : null;
       const duplicate = key ? rows.findIndex(row => row.key === key) : -1;
       const position = duplicate < 0 ? rows.length : duplicate;
@@ -252,7 +283,13 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     note.append('　', source);
     const pdf = fixed && sciencePdf(topic, entry, sciencePages);
     if (pdf) note.append(' · ', pdf);
-    if (it) itReading(note, entry, itPages?.[index]);
+    if (it) itReading(note, entry, bookPages?.[index]);
+    if (physics) {
+      physicsReading(note, entry, bookPages?.[index]);
+      if (topic.grade > (entry.grade ?? topic.grade)) {
+        note.append(' · 知识点主年级为 ' + topic.grade + ' 年级，建议在该年级复习。');
+      }
+    }
   };
   const populate = () => {
     const rows = groups.get(book.value);
@@ -314,7 +351,7 @@ async function select(id, updateHash = true, pick = null) {
     ['page', textbooks], ['page', standards, true], ['section', result.practice_sections],
   ]) {
     if (!indices?.length) continue;
-    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum, result.it_pages);
+    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum, result.it_pages ?? result.physics_pages);
     if (picker) {
       detail.append(picker);
       matched = true;
@@ -346,6 +383,7 @@ async function select(id, updateHash = true, pick = null) {
       }
       if (pdf && link !== pdf) location.append(' · ', pdf);
       if (itPage) itReading(location, edition, itPage);
+      if (topic.subject === '物理') physicsReading(location, edition, result.physics_pages?.[index]);
       if (edition.reader) {
         const copy = button('复制原页地址', async () => {
           try {

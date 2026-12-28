@@ -1,0 +1,264 @@
+{
+  "books": [
+    {
+      "title": "环境保护部办公厅《地表水环境质量评价办法（试行）》环办〔2011〕22号附件",
+      "file": "weather/water-law.pdf",
+      "url": "https://www.mee.gov.cn/gkml/hbb/bgt/201104/W020110401583735386081.pdf",
+      "sha256": "42ed14f5dba0a9ff0c10ec47dc232b5163d20df1430bf270b6485fef24df31a9",
+      "leaves": 15
+    },
+    {
+      "title": "生态环境部办公厅《地表水环境质量监测数据统计技术规定（试行）》环办监测函〔2020〕82号附件",
+      "file": "weather/water-stats.pdf",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202003/W020200303509684153256.pdf",
+      "sha256": "56c87a769e0e9ff620dda04575d6c4fb38d82e77f78776e317d1aac17a336798",
+      "leaves": 9
+    },
+    {
+      "title": "生态环境部《2024中国生态环境状况公报》",
+      "file": "weather/env24.pdf",
+      "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202506/P020250604527010717462.pdf",
+      "sha256": "3e37566ef1379f7db56b06eaf233f89803dd2832ba8fe0d654bb3083ed80d468",
+      "leaves": 150
+    },
+    {
+      "title": "生态环境部《2025中国生态环境状况公报》",
+      "file": "weather/env25.pdf",
+      "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf",
+      "sha256": "093784208ef1993cd6a68bd649626aa0e4103444732dae53636589e26a2b709a",
+      "leaves": 147
+    }
+  ],
+  "items": [
+    {
+      "id": "V048",
+      "subject": "地理",
+      "kind": "web",
+      "printed": null,
+      "pdf": null,
+      "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+      "index": 3,
+      "grade": 12,
+      "title": "2025年第四季度和1—12月全国地表水环境质量状况",
+      "reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+      "web": {
+        "file": "weather/V048.html",
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+        "sha256": "42865f30a33153befd04f13e83527d5045310a56458ac00968534b67684b2d77",
+        "locator": "重点湖（库）水质状况及营养状态，第四季度、1—12月两段",
+        "printed": null,
+        "pdf": null
+      },
+      "questions": [
+        "geography.china-surface-water-monitoring-groups-denominators-and-sites.r137-mee-water-2025-basic",
+        "geography.china-surface-water-monitoring-groups-denominators-and-sites.r137-mee-water-2025-transfer"
+      ],
+      "counts_as_original_page": false,
+      "scope": "两份办法和规定解释评价指标与断面算法。两年公报可核全年湖库样本，第四季度数据仅据网页。本组复用原有文字题，另登记的 R778 图表题不在此列。",
+      "pages": [
+        {
+          "file": "weather/water-stats.pdf",
+          "printed": 7,
+          "pdf": 6,
+          "locator": "页首第1、2项，水质评价列21项指标，营养状态评价列5项。指标个数与参评湖库个数分别统计。",
+          "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202003/W020200303509684153256.pdf#page=6"
+        },
+        {
+          "file": "weather/water-law.pdf",
+          "printed": 8,
+          "pdf": 6,
+          "locator": "表2上方，河流或流域有5个及以上断面时，按水质类别的断面数占全部评价断面数的比例计算。",
+          "url": "https://www.mee.gov.cn/gkml/hbb/bgt/201104/W020110401583735386081.pdf#page=6"
+        },
+        {
+          "file": "weather/env24.pdf",
+          "printed": 59,
+          "pdf": 63,
+          "locator": "3.1 总体状况末行，水质监测210个重要湖库。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202506/P020250604527010717462.pdf#page=63"
+        },
+        {
+          "file": "weather/env24.pdf",
+          "printed": 60,
+          "pdf": 64,
+          "locator": "3.1 续页，营养状态监测207个重要湖库。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202506/P020250604527010717462.pdf#page=64"
+        },
+        {
+          "file": "weather/env25.pdf",
+          "printed": 55,
+          "pdf": 59,
+          "locator": "3.1 总体状况，水质监测209个重要湖库。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=59"
+        },
+        {
+          "file": "weather/env25.pdf",
+          "printed": 56,
+          "pdf": 60,
+          "locator": "3.1 续页，营养状态监测204个重要湖库。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=60"
+        }
+      ],
+      "data": {
+        "unit": "个湖库",
+        "quality_nutrition": {
+          "2024全年": [
+            210,
+            207
+          ],
+          "2025第四季度": [
+            208,
+            202
+          ],
+          "2025全年": [
+            209,
+            204
+          ]
+        },
+        "exercise": {
+          "source": "迁移题虚构流域，按优良断面数、全部断面数排列",
+          "counts": [
+            [
+              15,
+              20
+            ],
+            [
+              60,
+              100
+            ]
+          ],
+          "percent": 62.5
+        }
+      },
+      "section": "高中选修4 · 环境保护 · 4.3",
+      "standard": "moe-senior-geography-2025"
+    },
+    {
+      "id": "V049",
+      "subject": "地理",
+      "kind": "web",
+      "printed": null,
+      "pdf": null,
+      "topic": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+      "index": 3,
+      "grade": 12,
+      "title": "2026年1月例行新闻发布会情况通报",
+      "reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+      "web": {
+        "file": "weather/V049.html",
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+        "sha256": "ebb1234a62bbaa5dcb8a3b47b99839c13f41d8965bab5793abf21f2241237bb2",
+        "locator": "第二节环境空气质量全国段、京津冀及周边地区段",
+        "printed": null,
+        "pdf": null
+      },
+      "questions": [
+        "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r227-air-basic",
+        "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r227-air-transfer"
+      ],
+      "counts_as_original_page": false,
+      "scope": "两年公报对读全国和区域浓度、区域分级天数。2025年全国重度及以上污染天数比例0.9%及同比持平以网页第二节为据，2024年公报综述可核上年0.9%。",
+      "pages": [
+        {
+          "file": "weather/env24.pdf",
+          "printed": 1,
+          "pdf": 5,
+          "locator": "综述（一），全国重污染天数比例0.9%。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202506/P020250604527010717462.pdf#page=5"
+        },
+        {
+          "file": "weather/env24.pdf",
+          "printed": 11,
+          "pdf": 15,
+          "locator": "2.1，339城细颗粒物年均浓度平均值29.3微克/立方米。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202506/P020250604527010717462.pdf#page=15"
+        },
+        {
+          "file": "weather/env24.pdf",
+          "printed": 21,
+          "pdf": 25,
+          "locator": "京津冀及周边地区1.1，重度1.5%，严重0.2%。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202506/P020250604527010717462.pdf#page=25"
+        },
+        {
+          "file": "weather/env24.pdf",
+          "printed": 23,
+          "pdf": 27,
+          "locator": "京津冀及周边地区1.2，细颗粒物平均浓度42.2微克/立方米。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202506/P020250604527010717462.pdf#page=27"
+        },
+        {
+          "file": "weather/env25.pdf",
+          "printed": 1,
+          "pdf": 5,
+          "locator": "综述，细颗粒物平均浓度全国同比下降4.4%，京津冀及周边同比下降11.6%。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=5"
+        },
+        {
+          "file": "weather/env25.pdf",
+          "printed": 10,
+          "pdf": 14,
+          "locator": "2.1，339城细颗粒物年均浓度平均值28.0微克/立方米。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=14"
+        },
+        {
+          "file": "weather/env25.pdf",
+          "printed": 20,
+          "pdf": 24,
+          "locator": "京津冀及周边地区1.1，重度0.9%，严重0.1%。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=24"
+        },
+        {
+          "file": "weather/env25.pdf",
+          "printed": 22,
+          "pdf": 26,
+          "locator": "京津冀及周边地区1.2，细颗粒物平均浓度37.3微克/立方米。",
+          "url": "https://www.mee.gov.cn/hjzl/sthjzk/zghjzkgb/202606/P020260604583244574595.pdf#page=26"
+        }
+      ],
+      "data": {
+        "years": [
+          2024,
+          2025
+        ],
+        "pm25_unit": "微克/立方米",
+        "national": {
+          "cities": 339,
+          "pm25": [
+            29.3,
+            28.0
+          ],
+          "heavy_or_worse_percent": [
+            0.9,
+            0.9
+          ],
+          "decline_percent": 4.4,
+          "decline_points": 0.0
+        },
+        "region": {
+          "cities": "京津冀及周边地区2+36城",
+          "pm25": [
+            42.2,
+            37.3
+          ],
+          "heavy_percent": [
+            1.5,
+            0.9
+          ],
+          "severe_percent": [
+            0.2,
+            0.1
+          ],
+          "heavy_or_worse_percent": [
+            1.7,
+            1.0
+          ],
+          "decline_percent": 11.6,
+          "decline_points": 0.7
+        }
+      },
+      "section": "高中选修4 · 环境保护 · 4.8",
+      "standard": "moe-senior-geography-2025"
+    }
+  ]
+}

@@ -24,10 +24,12 @@ SCIENCE_PAGES = read(ROOT / 'content/textbooks/science-pages.json')
 
 def exact_science_page(topic, index):
     """Check fixed pages alongside the original by-chapter classroom routes."""
-    if topic['subject'] not in ('科学', '信息科技'):
+    if topic['subject'] not in ('科学', '信息科技', '物理'):
         return False
     entry = topic['editions'][index]
-    if topic['subject'] == '信息科技':
+    if topic['subject'] == '物理' and entry.get('grade', topic['grade']) not in (8, 9):
+        return False
+    if topic['subject'] in ('信息科技', '物理'):
         return bool(entry.get('unit') and entry.get('chapter') and has_page(entry)
                     and entry.get('diagnostic_questions'))
     return bool(entry.get('diagnostic_questions') and has_page(entry)

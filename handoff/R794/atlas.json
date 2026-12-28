@@ -1,0 +1,180 @@
+{
+  "id": "V036",
+  "topic": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+  "title": "积云观测与探空对读",
+  "edition": "WMO International Cloud Atlas · 2017 · §2.3.9.8",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "source": {
+    "file": "atlas/cloud.html",
+    "url": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+    "sha256": "f75372da78b6e05eefe8c1c0bc24d5e8db687b78d9818bd983559a358ea86a2b"
+  },
+  "questions": [
+    "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-basic",
+    "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-transfer"
+  ],
+  "tip": "先核照片地点和当地时刻，再看配图的测站和 UTC 标时。照片记录云形，探空提供垂直温度等观测，两者的时空范围要分开。",
+  "reason": "五幅主图来自不同地点和日期，无法拼成同站日变化。原题中的两区为课堂记录，不含探空。图窗附图可用来辨认所需佐证，不能把其中的高度值移入原题。",
+  "scope": "P 码为图号。所列照片是官网图窗展示的压缩图，不是相机底片。只提供原站链接、署名与摘要，不分发图像。网页未见固定印刷页。",
+  "figures": [
+    {
+      "image_id": 5841,
+      "code": "P.7.23",
+      "author": "Michael Bruhn",
+      "place": "Rosebud West, Victoria, Australia",
+      "local": "2014-05-29T13:13",
+      "observation": "海面上方的积云顶部铺展为层积云。",
+      "viewer": {
+        "file": "atlas/5841.txt",
+        "url": "https://cloudatlas.wmo.int/en/imgviewer-5841.txt",
+        "sha256": "f9d3ed846e7bfb37640e64742296fc6989ff3d9480b5c5d24a50d9db745ba7d0"
+      },
+      "photo": {
+        "file": "atlas/5841.jpg",
+        "url": "https://cloudatlas.wmo.int/images/compressed/5841_main_stratocumulus-cumulogenitus_clouds.jpg",
+        "sha256": "20404669bc024736992d9e37c9c3eb7440d95794645be4339fb8539b6bf669fb",
+        "width": 4288,
+        "height": 2848
+      },
+      "chart_utc": "2014-05-29T00:00Z",
+      "station": "94866 YMML Melbourne Airport",
+      "comparison": "天气图图面为 00 UTC、澳东标准时 10 时，图说写当地 09 时。分别保留两种标注，不据此推算时差。探空图说指向西北偏北约 60 千米的邻站，修正后的剖面给出逆温底约 830 hPa、海拔约 1800 米。",
+      "synoptic": {
+        "file": "atlas/5841-syn.gif",
+        "url": "https://cloudatlas.wmo.int/images/original/syn/5841_syn_stratocumulus-cumulogenitus_clouds.gif",
+        "sha256": "bc04275d6e55f9c09d183a9dbffab2c983f48aff8c7c7ef3c0e8a2282b09d96c",
+        "width": 648,
+        "height": 437,
+        "credit": "Commonwealth of Australia, Bureau of Meteorology"
+      },
+      "sounding": {
+        "file": "atlas/5841-upper.gif",
+        "url": "https://cloudatlas.wmo.int/images/original/upper/5841_upper_stratocumulus-cumulogenitus_clouds.gif",
+        "sha256": "b62d4741b59d509d7aa462503ad5594bc46888661f6e70bcda15087ac9a7214f",
+        "width": 800,
+        "height": 640,
+        "credit": "University of Wyoming"
+      }
+    },
+    {
+      "image_id": 5953,
+      "code": "P.4.23",
+      "author": "Michael Bruhn",
+      "place": "Broadmeadows, Victoria, Australia",
+      "local": "2009-10-29T11:58",
+      "observation": "积云向上发展，上部沿风向伸展。",
+      "viewer": {
+        "file": "atlas/5953.txt",
+        "url": "https://cloudatlas.wmo.int/en/imgviewer-5953.txt",
+        "sha256": "8c571b52a2abefec7249eb2291925b8560653455422af21384994d75ee732a70"
+      },
+      "photo": {
+        "file": "atlas/5953.jpg",
+        "url": "https://cloudatlas.wmo.int/images/compressed/5953_main_altocumulus-cumulogenitus-and-cumulus-congestus_clouds.JPG",
+        "sha256": "be71c3bc1b037e6c90fcf0f726c2c4b5fd5b5969cab71f1090b2848c833d8498",
+        "width": 4288,
+        "height": 2848
+      },
+      "chart_utc": "2009-10-29T00:00Z",
+      "station": "94866 YMML Melbourne Airport",
+      "comparison": "图说把白天受热削弱的 919 hPa 小逆温与抑制云体继续发展的约 5500 米处逆温分开。不能将两者视为同一高度。",
+      "synoptic": {
+        "file": "atlas/5953-syn.gif",
+        "url": "https://cloudatlas.wmo.int/images/original/syn/5953_syn_altocumulus-cumulogenitus-and-cumulus-congestus_clouds.gif",
+        "sha256": "1356fa0210d2e8d3238da904ac7d1782a58e95441aa534df314069229e8ccf1c",
+        "width": 648,
+        "height": 437,
+        "credit": "Commonwealth of Australia, Bureau of Meteorology"
+      },
+      "sounding": {
+        "file": "atlas/5953-upper.gif",
+        "url": "https://cloudatlas.wmo.int/images/original/upper/5953_upper_altocumulus-cumulogenitus-and-cumulus-congestus_clouds.gif",
+        "sha256": "8f22709a11613d77202a6a6e9bd139b63fa6513dcda8491af5b843f576d8f852",
+        "width": 800,
+        "height": 640,
+        "credit": "University of Wyoming"
+      }
+    },
+    {
+      "image_id": 4654,
+      "code": "P.9.16",
+      "author": "Jan Knight",
+      "place": "Serra de Alvorge, Portugal",
+      "local": "2012-09-18T16:35",
+      "observation": "林火上空可见显著向上发展的云体。成因依据葡萄牙主图说明，不能挪用图窗其他照片的地点。",
+      "viewer": {
+        "file": "atlas/4654.txt",
+        "url": "https://cloudatlas.wmo.int/en/imgviewer-4654.txt",
+        "sha256": "57889049a6f89b3f555a5d235efb9fcbdfe5ba271ccb99b15afecfec400bfd99"
+      },
+      "photo": {
+        "file": "atlas/4654.jpg",
+        "url": "https://cloudatlas.wmo.int/images/compressed/4654_main_cumulus-congestus-flammagenitus_clouds.jpg",
+        "sha256": "082dc3c4a8bc05c9c63db68c7ee396d681f2eaa9e484f25cc858df6a82e20816",
+        "width": 2736,
+        "height": 3648
+      }
+    },
+    {
+      "image_id": 4896,
+      "code": "P.9.17",
+      "author": "Jarmo Koistinen",
+      "place": "Espoo, Finland",
+      "local": "2010-02-10T13:06",
+      "observation": "烟囱上方热羽流向上发展，可见横向云层。",
+      "viewer": {
+        "file": "atlas/4896.txt",
+        "url": "https://cloudatlas.wmo.int/en/imgviewer-4896.txt",
+        "sha256": "fddc396cad754d9e0e9b40a7cd870ab73aa3752967afa05cde34f9357e39a2fc"
+      },
+      "photo": {
+        "file": "atlas/4896.jpg",
+        "url": "https://cloudatlas.wmo.int/images/compressed/4896_main_cumulus-mediocris-homogenitus_clouds.JPG",
+        "sha256": "4e7d4f930cd7500a839be85ae0062138fead3f15e1e9d354f9643292a4da39f7",
+        "width": 3072,
+        "height": 2304
+      },
+      "chart_utc": "2010-02-10T12:00Z",
+      "station": "02963 Jokioinen",
+      "comparison": "图说指探空站在拍摄地西北约 100 千米，探空在拍摄约一小时后。最低逆温层在 600 米以下，不可据此断定照片中局地云底的精确高度。",
+      "synoptic": {
+        "file": "atlas/4896-syn.gif",
+        "url": "https://cloudatlas.wmo.int/images/original/syn/4896_syn_cumulus-mediocris-homogenitus_clouds.gif",
+        "sha256": "7ac95f7cbdc09493247c7215f100b4cac42190a560c937566a7518c63d09231b",
+        "width": 704,
+        "height": 513,
+        "credit": "Deutscher Wetterdienst"
+      },
+      "sounding": {
+        "file": "atlas/4896-upper.gif",
+        "url": "https://cloudatlas.wmo.int/images/original/upper/4896_upper_cumulus-mediocris-homogenitus_clouds.gif",
+        "sha256": "c83f6970f9f98eb8be54df0d287f93647bdf5abe45ad5a9e556fad8be4f4b257",
+        "width": 800,
+        "height": 640,
+        "credit": "University of Wyoming"
+      }
+    },
+    {
+      "image_id": 5463,
+      "code": "P.9.19",
+      "author": "Juan Carlos Molina Giménez",
+      "place": "Victoria Falls, Zimbabwe",
+      "local": "2014-04-26T17:03",
+      "observation": "峡谷上方可见云体。图说把局地云的形成与瀑布水雾及上升气流联系起来。",
+      "viewer": {
+        "file": "atlas/5463.txt",
+        "url": "https://cloudatlas.wmo.int/en/imgviewer-5463.txt",
+        "sha256": "3bfaecc4dcd83f296bcf86d22defb2e15c6f2e7cf2a508c359443f5f1235b9c8"
+      },
+      "photo": {
+        "file": "atlas/5463.jpg",
+        "url": "https://cloudatlas.wmo.int/images/compressed/5463_main_cumulus-mediocris-cataractagenitus_clouds-special-clouds-and-other-features.jpg",
+        "sha256": "50c6dafd373f6b0d926a682320b3df79e6a22a173d9724d56228adc42be664ff",
+        "width": 4608,
+        "height": 3072
+      }
+    }
+  ]
+}
