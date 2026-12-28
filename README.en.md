@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R806 (development)
+## Current status · R807 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R807 Page practice for History, Morality and the Rule of Law, and Ideology and Politics** · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-student.zip) · [Full practice pack](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-handoff.zip) · [Guide](handoff/R807/README.md) · [Page register](handoff/R807/pages.csv) · [Questions and standards](handoff/R807/standards.csv)
+
+Unzip the pack and open `index.html` at **S0164**. The scan of page 41 in *Chinese History*, Book 2 of the five-four series, omits the Zhaozhou Bridge photograph. Open [page 46 of the full PDF](https://jks-ai.bdfz.net/pdf/957d4d13-3e45-4aef-8795-bce620d03ef3#page=46) to find the smaller arches on either side. Exercises work offline. Source links need a connection. Teachers can open `teacher.html` in the full pack for explanations.
+
+The 48 volumes cover **2,522 distinct pages**, including 88 unit openers without visible page numbers in the PDFs. Those use the contents or the next lesson start. The reader links 2,124 topics to 4,945 existing questions. Eleven additional source checks cover [star trail photographs](handoff/R807/sky.md), [geography articles and images](handoff/R807/earth.md), [diplomatic statements and proceedings](handoff/R807/china.md), and [chronicles in print and online](handoff/R807/chronicle.md). Page numbers from print sources apply only to those editions. English and mathematics are unchanged.
 
 **R806 Page lookup for nine IT teaching guides** · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-student.zip) · [Full workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-handoff.zip) · [Guide](handoff/R806/README.md) · [Page index](handoff/R806/pages.csv) · [Lessons and slides](handoff/R806/lessons.csv)
 
@@ -673,6 +679,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R807 handoff](handoff/R807/README.md) · [Student edition for the three subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-student.zip) · [Full pack with teacher notes](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R807/Knowhow-R807-handoff.zip) · [48-volume register](handoff/R807/books.csv)
 - [R806 handoff](handoff/R806/README.md) · [Student edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-student.zip) · [IT workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-handoff.zip) · [Practice index](handoff/R806/practice.csv) · [Questions and standards](handoff/R806/standards.csv)
 - [R805 handoff](handoff/R805/README.md) · [Five-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R805/Knowhow-R805-handoff.zip) · [Volume checks](handoff/R805/books.csv) · [IT teaching guides](handoff/R805/guides.md) · [Geography image sources](handoff/R805/intl.md)
 - [R804 handoff](handoff/R804/README.md) · [Technology and engineering workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R804/Knowhow-R804-handoff.zip) · [Textbook verification](handoff/R804/books.md) · [Curriculum index](handoff/R804/standards.csv)

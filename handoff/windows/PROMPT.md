@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R806 信息科技九册指南](../R806/README.md)。运行 `python -B handoff/R806/audit.py`、`python -B handoff/R806/build.py` 和 `python -B -m unittest discover -s tests -p "test_r806*.py"`。保留六年级目录两张实印第 6 页的书影。课件张数单列。
+> 先看 [R807 三科原页选练](../R807/README.md)。运行 `python -B handoff/R807/audit.py`、`python -B handoff/R807/build.py` 和 `python -B -m unittest discover -s tests -p "test_r807*.py"`。区分书影和整册文件的页码显示，保留五四学制用书范围。
+
+> 信息科技另读 [R806 信息科技九册指南](../R806/README.md)。运行 `python -B handoff/R806/audit.py`、`python -B handoff/R806/build.py` 和 `python -B -m unittest discover -s tests -p "test_r806*.py"`。保留六年级目录两张实印第 6 页的书影。课件张数单列。
 
 > 上一版见 [R805 五科教材书影与整册对读](../R805/README.md)。运行 `python -B handoff/R805/verify.py`、`python -B handoff/R805/guides.py`、`python -B handoff/R805/build.py` 和 `python -B -m unittest discover -s tests -p "test_r805*.py"`。原登记书影用于选题。另版只供对读，不能回填同版页码。
 

@@ -1,0 +1,397 @@
+{
+  "checked": "2026-12-28",
+  "method": "本次快照的段序从 1 起算。V052、V053 取 post 的 content.rendered，其他取 page 所指网页。按源顺序匹配小写 p 或 figcaption 成对标签，内部标签替为单空格，解码 HTML 实体，按空白拆词后以单空格连接。所选各段以 LF 连接，无尾换行，按 UTF-8 核 SHA-256。compare 中起止均包含端点。",
+  "limits": "文件摘要只对应本次取得的字节。站点文章号、节点号、图像编号均不代表纸页或永久版本。V054、V056 由公开存档核对，未将原址的限制提示作为原稿。",
+  "entries": [
+    {
+      "id": "V050",
+      "topic": "geography.gnss-constellations-receiver-and-positioning-timing-services",
+      "title": "识别主要全球卫星导航系统与接收机服务",
+      "index": 3,
+      "reference": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss#block-gps-content",
+      "reader": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss#block-gps-content",
+      "questions": [
+        "geography.gnss-constellations-receiver-and-positioning-timing-services.r227-gnss-basic",
+        "geography.gnss-constellations-receiver-and-positioning-timing-services.r227-gnss-transfer"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "page": {
+        "file": "earth/V050.html",
+        "url": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss",
+        "sha256": "e13a2b89e034eb4c4de22dcc94c5e5522ab425ee1e55764180dc855d2445b3a2"
+      },
+      "locator": "北斗、伽利略的两段说明，按系统和服务范围比较。不可把系统名称等同于终端所支持的信号。",
+      "short": {
+        "file": "earth/V050-short.html",
+        "url": "https://www.gps.gov/node/209",
+        "sha256": "e13a2b89e034eb4c4de22dcc94c5e5522ab425ee1e55764180dc855d2445b3a2",
+        "effective": "https://www.gps.gov/other-global-navigation-satellite-systems-gnss"
+      },
+      "node": "node/209",
+      "text": {
+        "p": [
+          9,
+          10
+        ],
+        "sha256": "222a0f7d85008c61e4c62298570ee124299d005042e3a9fea4264241b6ff7eda"
+      }
+    },
+    {
+      "id": "V051",
+      "topic": "geography.drought-meteorological-agricultural-hydrological-lags",
+      "title": "用降雨、墒情和水库序列判读不同干旱阶段",
+      "index": 4,
+      "reference": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+      "reader": "https://www.drought.gov/what-is-drought/drought-basics#types-of-drought",
+      "questions": [
+        "geography.drought-meteorological-agricultural-hydrological-lags.r227-drought-basic",
+        "geography.drought-meteorological-agricultural-hydrological-lags.r227-drought-transfer"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "page": {
+        "file": "earth/V051.html",
+        "url": "https://www.drought.gov/what-is-drought/drought-basics",
+        "sha256": "30dbd7f2b72d73989106f53d13768cb8344e76f449a76afc0619b33405521ec6"
+      },
+      "locator": "Types of Drought 五项定义，前三项依次为气象、水文和农业。排列次序不代表当地发生次序。",
+      "short": {
+        "file": "earth/V051-short.html",
+        "url": "https://www.drought.gov/node/56",
+        "sha256": "30dbd7f2b72d73989106f53d13768cb8344e76f449a76afc0619b33405521ec6",
+        "effective": "https://www.drought.gov/what-is-drought/drought-basics"
+      },
+      "node": "node/56",
+      "text": {
+        "p": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "sha256": "6a7e0ebfe61d48915ffffd15c2f7b8307218d0a6fe14dfdcc4ae62cc5e713710"
+      }
+    },
+    {
+      "id": "V052",
+      "topic": "geography.multispectral-composites-and-red-near-infrared-evidence",
+      "title": "读红光、近红外和图例判别假彩色变化",
+      "index": 3,
+      "reference": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+      "reader": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+      "questions": [
+        "geography.multispectral-composites-and-red-near-infrared-evidence.q1",
+        "geography.multispectral-composites-and-red-near-infrared-evidence.q3"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "page": {
+        "file": "earth/V052.html",
+        "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/",
+        "sha256": "603d9544927e3aa22f66f52149a7824b9fa4e3b47242b2d024c2a43a05abebe1"
+      },
+      "locator": "第 5 节假彩色组合，核第 16、17 幅图注、植被在不同组合中的显示及末尾署名。",
+      "short": {
+        "file": "earth/V052-short.html",
+        "url": "https://science.nasa.gov/?p=1029518",
+        "sha256": "9e5f27ef17e82dde338b85dbe7cb3137ebfdceb2015925329637e16df17bbdf7",
+        "effective": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/"
+      },
+      "post_id": 1029518,
+      "post": {
+        "file": "earth/V052-post.json",
+        "url": "https://science.nasa.gov/wp-json/wp/v2/posts/1029518",
+        "sha256": "c0103081b05959351d921eeaf1528fe9c5e06b00d12aa9ad79894a2453a53d76"
+      },
+      "published_gmt": "2014-03-14T20:04:00Z",
+      "modified_gmt": "2025-12-08T17:55:56Z",
+      "article_title": "Why is that Forest Red and that Cloud Blue? How to Interpret a False-Color Satellite Image",
+      "credit": "Holli Riebeek 文，Robert Simmon 设计",
+      "oembed": {
+        "file": "earth/V052-oembed.json",
+        "url": "https://science.nasa.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fscience.nasa.gov%2Fearth%2Fearth-observatory%2Fhow-to-interpret-a-false-color-satellite-image%2F",
+        "sha256": "838d0be23b1ec143191d779bd695fd57f84414cf797020e92f030947a30d8cb1"
+      },
+      "embed_author_name": "Kevin Ward",
+      "compare": {
+        "post_p": [
+          1,
+          43
+        ],
+        "page_p": [
+          3,
+          45
+        ],
+        "page_text_sha256": "e5d2c37b891ff36f4d1d7b83dcf5d7fbbbb59a577945c62acb9e4ab8b256b66a",
+        "post_text_sha256": "e9bee5f5e02755143ab7b363006394a96ec83263188e1ee3e5563abde7826c60",
+        "captions": 19,
+        "caption_text_sha256": "54e934556126c79012cbb66cfe69d6db9715b10a80e86abec826a6556c16a074",
+        "difference": "第 14 段括号前的双引号在页面为直引号、接口为弯引号。"
+      },
+      "algeria_caption_sha256": "aa4a79099fc9a428decf2408256bf1afd75f113b4fdc479b8278909ae600ab17",
+      "media_index": {
+        "file": "earth/V052-media.json",
+        "url": "https://science.nasa.gov/wp-json/wp/v2/media?include=1029524,1030438,1030446,1030447,1030449,1030450,1030451,1030453,1030455,1030463,1030467,1030468,1030470,1030478,1030480,1030493,1030501,1030513,1030523,1030539,1030543,1030550&per_page=30&_fields=id,title,slug,source_url,date_gmt,modified_gmt,caption,alt_text,post",
+        "sha256": "f0d24bf53bd86bc30d8fc0cb75e9052fc432bf8fdfba085bd702f34a9ed4b152"
+      },
+      "assets": [
+        {
+          "file": "earth/1030523.jpg",
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/content-feature/falsecolor/images/algeria_oli_2014001_nir.jpg",
+          "sha256": "110ce749bdd0dd355d526dc467b19a8ca529fb0a9b0c08ded5547c28faf88627",
+          "size": [
+            720,
+            480
+          ],
+          "media_id": 1030523,
+          "media_date_gmt": "2025-09-29T17:15:15Z",
+          "R770_original": {
+            "file": "earth/1030523-dam.jpg",
+            "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/falsecolor/images/algeria_oli_2014001_nir.jpg",
+            "sha256": "2d09a58e17d5a50000d5b9b709fb74bb40d981b14006aa5fc7c5f372c23128c3",
+            "size": [
+              720,
+              480
+            ]
+          }
+        },
+        {
+          "file": "earth/1030539.jpg",
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/content-feature/falsecolor/images/algeria_oli_2014001_swir.jpg",
+          "sha256": "99a1fddb455b43c7e2d556422c58e476e5bc51d6d89547786effb7f0c529af63",
+          "size": [
+            720,
+            480
+          ],
+          "media_id": 1030539,
+          "media_date_gmt": "2025-09-29T17:16:14Z",
+          "R770_original": {
+            "file": "earth/1030539-dam.jpg",
+            "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/falsecolor/images/algeria_oli_2014001_swir.jpg",
+            "sha256": "321107b6dba8f49701a2d61403483aa0f298e9ace67756b9d5ff1edf6d7b6bb3",
+            "size": [
+              720,
+              480
+            ]
+          }
+        }
+      ],
+      "text": {
+        "p": [
+          31,
+          33,
+          34,
+          36,
+          43
+        ],
+        "sha256": "cc130f99b87009fdb7148c2c8d4c9f3d6c56f72dddd10611c877aab3679d793a"
+      }
+    },
+    {
+      "id": "V053",
+      "topic": "geography.tulare-lake-landsat-date-match-and-flood-interpretation",
+      "title": "对照 NASA 图像解译美国图莱里湖盆的积水扩展",
+      "index": 3,
+      "reference": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
+      "reader": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/#image-details",
+      "questions": [
+        "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q1",
+        "geography.tulare-lake-landsat-date-match-and-flood-interpretation.q3"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "page": {
+        "file": "earth/V053.html",
+        "url": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/",
+        "sha256": "8ad415c8d867b61afa5406013ccc87a7019dfef9e49f9478c80668c236f9d30f"
+      },
+      "locator": "第 3 段含首组 Landsat 影像的卫星和日期，第 4 段转入 MODIS 影像，第 11 段为署名。",
+      "short": {
+        "file": "earth/V053-short.html",
+        "url": "https://science.nasa.gov/?p=1062560",
+        "sha256": "230db986c4543d647bb4149cc8ab26439000169f184bb0a431168352e0e2e797",
+        "effective": "https://science.nasa.gov/earth/earth-observatory/tulare-lake-grows-151284/"
+      },
+      "post_id": 1062560,
+      "post": {
+        "file": "earth/V053-post.json",
+        "url": "https://science.nasa.gov/wp-json/wp/v2/posts/1062560",
+        "sha256": "7bbd6ffa58ea506191ce91bee46a9969513a0e0eae49e71a727522d8d0985679"
+      },
+      "published_gmt": "2023-05-05T12:00:00Z",
+      "modified_gmt": "2026-01-31T14:22:31Z",
+      "article_title": "Tulare Lake Grows",
+      "credit": "Emily Cassidy 文，Lauren Dauphin 制图",
+      "oembed": {
+        "file": "earth/V053-oembed.json",
+        "url": "https://science.nasa.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fscience.nasa.gov%2Fearth%2Fearth-observatory%2Ftulare-lake-grows-151284%2F",
+        "sha256": "9c45af665a57b826d19f0edcb0e6abaad7d2f0fc428576dae839d41b068289ec"
+      },
+      "embed_author_name": "NASA Migrate",
+      "migration_source_url": "https://earthobservatory.nasa.gov/images/151284/tulare-lake-grows",
+      "compare": {
+        "post_p": [
+          1,
+          11
+        ],
+        "page_p": [
+          4,
+          14
+        ],
+        "page_text_sha256": "5e580ae290c04fc52585a7320e0506d82a246d73eac343a1b1f1b5950a082691",
+        "post_text_sha256": "5e580ae290c04fc52585a7320e0506d82a246d73eac343a1b1f1b5950a082691",
+        "captions": 4,
+        "caption_text_sha256": "5bade3c9e62466e24b81e0634ac7959c6721a1de7c83f0aeb72fe65a9a4705ad",
+        "difference": "所取段落无文字差异。"
+      },
+      "media_index": {
+        "file": "earth/V053-media.json",
+        "url": "https://science.nasa.gov/wp-json/wp/v2/media?include=1062536,1062538,1062543,1062545,1062547,1062549,1062554,1062556,1062559&per_page=30&_fields=id,title,slug,source_url,date_gmt,modified_gmt,caption,alt_text,post",
+        "sha256": "2e468475679ed82f635be287186190053c109f2bea006b84805f467e4091f6eb"
+      },
+      "assets": [
+        {
+          "file": "earth/1062545.jpg",
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli2_2023032.jpg",
+          "sha256": "48d02599e3ca4a5c18dbcee86d56684c42916e621c2813663e030759b8b62960",
+          "size": [
+            720,
+            650
+          ],
+          "media_id": 1062545,
+          "media_date_gmt": "2025-10-16T14:25:30Z"
+        },
+        {
+          "file": "earth/1062543.jpg",
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli2_2023032_lrg.jpg",
+          "sha256": "07806a140579367ba1ca738510ef939fee791cdc3986c5df3fc94a93a94c2403",
+          "size": [
+            1280,
+            1155
+          ],
+          "media_id": 1062543,
+          "media_date_gmt": "2025-10-16T14:25:25Z",
+          "R770_original": {
+            "file": "earth/1062543-dam.jpg",
+            "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli2_2023032_lrg.jpg",
+            "sha256": "c4e0ad39316ce99e4365fa84592dc54ffeeddad498500d0f220ba46aedb749c7",
+            "size": [
+              1741,
+              1572
+            ]
+          }
+        },
+        {
+          "file": "earth/1062549.jpg",
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli_2023120.jpg",
+          "sha256": "ae1a228b924f11e26217d08247d71371e6eda57ea49d793c9c56c960303a1573",
+          "size": [
+            720,
+            650
+          ],
+          "media_id": 1062549,
+          "media_date_gmt": "2025-10-16T14:25:41Z"
+        },
+        {
+          "file": "earth/1062547.jpg",
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli_2023120_lrg.jpg",
+          "sha256": "9f861fe182ad6fdff4c1fb83b29891091706db601d74e59afd248d8a389885b6",
+          "size": [
+            1280,
+            1155
+          ],
+          "media_id": 1062547,
+          "media_date_gmt": "2025-10-16T14:25:35Z",
+          "R770_original": {
+            "file": "earth/1062547-dam.jpg",
+            "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/151000/151284/tulare653_oli_2023120_lrg.jpg",
+            "sha256": "7b6deafc287a249b7d3f47409c26cdac91354a833c6b930868c2ee63025838b1",
+            "size": [
+              1741,
+              1572
+            ]
+          }
+        }
+      ],
+      "text": {
+        "p": [
+          3,
+          4,
+          11
+        ],
+        "sha256": "9d1d58a06f10772f75f8a254112c898dd5f81b19b0ca3353b0a472a4aa3e7670"
+      }
+    },
+    {
+      "id": "V054",
+      "topic": "geography.remote-sensing-energy-source-active-passive-and-cloud-limits",
+      "title": "从能量来源区分主动与被动遥感",
+      "index": 3,
+      "reference": "https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing",
+      "reader": "https://web.archive.org/web/20251213090523/https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing#:~:text=Instruments%20aboard%20space%2Dbased%20platforms%20and%20aboard%20aircraft",
+      "questions": [
+        "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-basic",
+        "geography.remote-sensing-energy-source-active-passive-and-cloud-limits.r234-nasa-transfer"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "page": {
+        "file": "earth/V054-snapshot.html",
+        "url": "https://web.archive.org/web/20251213090523/https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing",
+        "sha256": "a8687b1bb51d926c4ad7ca78dff6bd1c2e1749223e16d03dd1e1d47e7699865b"
+      },
+      "locator": "Passive and Active Instruments 首段、图注及随后两个仪器例子，分类依据是能量由谁发出。",
+      "node": "node/9566",
+      "published": "2021-05-18",
+      "modified": "2025-12-03",
+      "text": {
+        "p": [
+          86,
+          87,
+          88,
+          89
+        ],
+        "sha256": "6df2ab9142c7f205c713182d0a7be33d197f5c15fde3aae9b6ae6cc5609d1aeb"
+      }
+    },
+    {
+      "id": "V056",
+      "topic": "geography.oxygen-cycle-diel-aquatic-balance-and-saturation",
+      "title": "用昼夜记录读水体氧的产生、消耗和交换",
+      "index": 5,
+      "reference": "https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+      "reader": "https://web.archive.org/web/20260207191210id_/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water#overview",
+      "questions": [
+        "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-basic",
+        "geography.oxygen-cycle-diel-aquatic-balance-and-saturation.r234-usgs-transfer"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "page": {
+        "file": "earth/V056-snapshot.html",
+        "url": "https://web.archive.org/web/20260207191210id_/https://www.usgs.gov/centers/new-jersey-water-science-center/science/diurnal-variations-water-quality-surface-water",
+        "sha256": "d879435936859552dd35784b4debcde0ab0321dad3725d37af22117235af6302"
+      },
+      "locator": "概述的连续三段。水温、溶解氧浓度和饱和度是不同字段。第 10–12 段重复同文，不能重复计站。",
+      "node": "node/288022",
+      "byline_date": "2022-06-29",
+      "byline": "New Jersey Water Science Center",
+      "text": {
+        "p": [
+          6,
+          7,
+          8
+        ],
+        "sha256": "3762f0c05cdbc45a1b6e31fd44877a439716c78a010bd83121a6ad0c5595cfee"
+      }
+    }
+  ]
+}

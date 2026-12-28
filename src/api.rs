@@ -1237,6 +1237,7 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
     }
     let field = match topic.subject.as_str() {
         "信息科技" => "it_pages",
+        "历史" | "道德与法治" | "思想政治" => "social_pages",
         "技术与工程" => "engineering_pages",
         "物理" => "physics_pages",
         "化学" => "chemistry_pages",

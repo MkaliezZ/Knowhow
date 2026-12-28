@@ -91,6 +91,10 @@ static SHARED: LazyLock<BTreeMap<String, BTreeSet<String>>> = LazyLock::new(|| {
 
 /// Keep the book grade separate from the grade at which the topic is taught.
 pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
+    static SOCIAL: LazyLock<Index> = LazyLock::new(|| {
+        serde_json::from_str(include_str!("../content/textbooks/social-pages.json"))
+            .expect("读取历史、道德与法治和思想政治原页索引失败")
+    });
     static ENGINEERING: LazyLock<Index> = LazyLock::new(|| {
         serde_json::from_str(include_str!("../content/textbooks/engineering-pages.json"))
             .expect("读取高中技术与工程原页索引失败")
@@ -138,6 +142,9 @@ pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
     let reference = entry.reference.as_deref()?;
     let grade = entry.grade.unwrap_or(topic.grade);
     match (topic.subject.as_str(), grade) {
+        ("历史", 6..=12) | ("道德与法治", 1..=9) | ("思想政治", 10..=12) => {
+            SOCIAL.get(reference)
+        }
         ("技术与工程", 10..=12) => ENGINEERING.get(reference),
         ("物理", 8 | 9) => match SHARED.get(&topic.id) {
             Some(refs) if refs.contains(reference) => CORE.physics.get(reference),

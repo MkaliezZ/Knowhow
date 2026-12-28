@@ -168,7 +168,9 @@ pub(crate) enum PracticeKind {
 
 fn practice_grade_limit(topic: &Topic) -> u8 {
     match topic.subject.as_str() {
-        "信息科技" | "物理" | "化学" | "地理" | "生物" | "技术与工程" => 12,
+        "信息科技" | "物理" | "化学" | "地理" | "生物" | "技术与工程" | "历史" | "思想政治" => {
+            12
+        }
         _ => 9,
     }
 }
@@ -184,9 +186,8 @@ pub(crate) fn practice_entries(
         let eligible = match topic.subject.as_str() {
             "数学" | "英语" => true,
             "信息科技" => kind == PracticeKind::Page,
-            "物理" | "化学" | "地理" | "生物" | "技术与工程" => {
-                kind == PracticeKind::Page && checked
-            }
+            "物理" | "化学" | "地理" | "生物" | "技术与工程" | "历史" | "思想政治"
+            | "道德与法治" => kind == PracticeKind::Page && checked,
             "科学" => {
                 kind == PracticeKind::Page
                     && (checked
@@ -200,7 +201,7 @@ pub(crate) fn practice_entries(
         let fixed = page.has_page_reference() || (topic.subject == "科学" && checked);
         (matches!(
             topic.subject.as_str(),
-            "物理" | "化学" | "地理" | "生物" | "技术与工程"
+            "物理" | "化学" | "地理" | "生物" | "技术与工程" | "历史" | "思想政治"
         ) || (1..=limit).contains(&topic.grade))
             && eligible
             && grades(topic, page)[0] <= limit
@@ -1045,13 +1046,16 @@ mod tests {
                             | "地理"
                             | "生物"
                             | "技术与工程"
+                            | "历史"
+                            | "思想政治"
+                            | "道德与法治"
                     ));
                 }
                 let limit = practice_grade_limit(topic);
                 assert!(
                     matches!(
                         topic.subject.as_str(),
-                        "物理" | "化学" | "地理" | "生物" | "技术与工程"
+                        "物理" | "化学" | "地理" | "生物" | "技术与工程" | "历史" | "思想政治"
                     ) || topic.grade <= limit
                 );
                 if !page.has_page_reference() {
@@ -1093,6 +1097,18 @@ mod tests {
             }
         }
         assert_eq!(science_standards, 31);
+        assert_eq!(
+            (6..=12).map(|g| counts[&("历史", g)]).collect::<Vec<_>>(),
+            [256, 578, 387, 229, 468, 131, 113]
+        );
+        assert_eq!(
+            (1..=9)
+                .map(|g| counts[&("道德与法治", g)])
+                .collect::<Vec<_>>(),
+            [25, 62, 165, 236, 68, 108, 42, 272, 157]
+        );
+        assert_eq!(counts[&("思想政治", 10)], 27);
+        assert_eq!(counts[&("思想政治", 11)], 12);
         assert_eq!(counts[&("化学", 8)], 188);
         assert_eq!(counts[&("化学", 9)], 1204);
         assert_eq!(counts[&("化学", 10)], 315);
