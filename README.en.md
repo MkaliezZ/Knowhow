@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R805 (development)
+## Current status · R806 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R806 Page lookup for nine IT teaching guides** · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-student.zip) · [Full workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-handoff.zip) · [Guide](handoff/R806/README.md) · [Page index](handoff/R806/pages.csv) · [Lessons and slides](handoff/R806/lessons.csv)
+
+Unzip the workbook and open `index.html`. Example **G865** opens at printed page 97 of the AI guide. Use [scan 98](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/thematic_course/25a05882-5bd6-15c4-41a0-1e120fdb1d2a.t/zh-CN/1795595630232/transcode/image/98.jpg) to distinguish recorded relationships from those inferred by a rule. Jump to the start of Lesson 17 or open its 20 slides. Practice works offline. Source scans and slides require internet access. Teachers can open `teacher.html` in the full workbook for explanations.
+
+The Grades 1–9 index covers **1,217 scans and 252 slide decks**, with 242 topics and 635 existing questions. Both Grade 6 contents pages numbered 6 are available. Sixteen entries across [IT electives](handoff/R806/electives.md), [chemistry](handoff/R806/chem.md) and [geography](handoff/R806/geo.md) have new source checks. Their original print pagination remains unconfirmed. English and mathematics are unchanged.
 
 **R805 Textbook scans and full volumes across five subjects** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R805/Knowhow-R805-handoff.zip) · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R805/Knowhow-R805-student.zip) · [Guide](handoff/R805/README.md) · [Page index](handoff/R805/pages.csv) · [Questions and standards](handoff/R805/standards.csv) · [Other IT editions](handoff/R805/comparisons.csv)
 
@@ -667,6 +673,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R806 handoff](handoff/R806/README.md) · [Student edition](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-student.zip) · [IT workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R806/Knowhow-R806-handoff.zip) · [Practice index](handoff/R806/practice.csv) · [Questions and standards](handoff/R806/standards.csv)
 - [R805 handoff](handoff/R805/README.md) · [Five-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R805/Knowhow-R805-handoff.zip) · [Volume checks](handoff/R805/books.csv) · [IT teaching guides](handoff/R805/guides.md) · [Geography image sources](handoff/R805/intl.md)
 - [R804 handoff](handoff/R804/README.md) · [Technology and engineering workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R804/Knowhow-R804-handoff.zip) · [Textbook verification](handoff/R804/books.md) · [Curriculum index](handoff/R804/standards.csv)
 - [R803 handoff](handoff/R803/README.md) · [Four-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R803/Knowhow-R803-handoff.zip) · [Page index](handoff/R803/rules.csv) · [Cloud atlas](handoff/R803/cloud.md) · [Tide records](handoff/R803/tide.md)

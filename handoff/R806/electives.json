@@ -1,0 +1,297 @@
+{
+  "scope": "出版社目录及国家图书馆书目与十个原登记的逐题对读。版次、印次未核。项目起页只作目录线索，未见公开正文。",
+  "method": "publisher_pages 和 library 的 sha256 核原始响应。toc.sha256 按 #profile 的正文先去 HTML 标签、还原 HTML 实体，再去全部空白后取 UTF-8 摘要。",
+  "bank": "content/subjects/information-technology-senior.json",
+  "books": [
+    {
+      "title": "信息技术 选修1 算法初步",
+      "publisher": "上海科技教育出版社",
+      "isbn": "978-7-5428-7825-0",
+      "chief_editor": "郑骏",
+      "published": "2022年9月",
+      "edition": null,
+      "printing": null,
+      "publisher_pages": [
+        {
+          "url": "https://www.sste.com/index.php/books1/2979.html",
+          "file": "it/publisher1.html",
+          "sha256": "0fa425727d8a2bf9c3d2f18658c4f6d267d486c3d61c40c52d110b68094ee430"
+        },
+        {
+          "url": "https://sste.com/books1/2979.html",
+          "file": "it/publ1.html",
+          "sha256": "848cd79a24852819296d48d7df1bb71d484b23338b1918eaba95b086ada1c68b"
+        }
+      ],
+      "toc": {
+        "selector": "#profile",
+        "characters": 479,
+        "sha256": "f6511991f07b719301438f8e3fcbb6f77745325c92b5b8785606cdd9be2dff61",
+        "projects": 14
+      },
+      "sample_available": false,
+      "attachments": 0,
+      "library": {
+        "url": "http://find.nlc.cn/search/showDocDetails?docId=-46197618844871795&dataSource=ucs01&query=978-7-5428-7825-0",
+        "file": "it/nlc1.html",
+        "sha256": "57e51102e95084dd4075f3988f7bb4d87f875a43020eba07c79cefbfce809128",
+        "record": "-46197618844871795",
+        "extent": 132
+      }
+    },
+    {
+      "title": "信息技术 选修2 移动应用设计",
+      "publisher": "上海科技教育出版社",
+      "isbn": "978-7-5428-7141-1",
+      "chief_editor": "郑骏",
+      "published": "2020年10月",
+      "edition": null,
+      "printing": null,
+      "publisher_pages": [
+        {
+          "url": "https://www.sste.com/books1/2388.html",
+          "file": "it/publisher2.html",
+          "sha256": "df98cf231cca08fcb8b50454f93470e12d891d00d0d79443de5c7122576b6772"
+        },
+        {
+          "url": "https://sste.com/books1/2388.html",
+          "file": "it/publ2.html",
+          "sha256": "bec9b173dfedeb85c6093e93855dde8ad8aad04e7b75e2f751c4d992017bfe2c"
+        }
+      ],
+      "toc": {
+        "selector": "#profile",
+        "characters": 565,
+        "sha256": "7c76ec3090e37af49cb7ff067bf394421fec29528335bcefe86dc8c66278a0ce",
+        "projects": 7
+      },
+      "sample_available": false,
+      "attachments": 0,
+      "library": {
+        "url": "http://find.nlc.cn/search/showDocDetails?docId=-3926719758315313939&dataSource=ucs01&query=978-7-5428-7141-1",
+        "file": "it/nlc2.html",
+        "sha256": "7135e487456cfc2f505974e08f398c72f9f0a81dc828bb79bc08f726fe1fdf9e",
+        "record": "-3926719758315313939",
+        "extent": 111
+      },
+      "extent_check": {
+        "project7_start": 106,
+        "challenge_start": 118,
+        "unit_summary_start": 119,
+        "conclusion": "出版社目录所列后两项起页超出国图著录的 111 页。未见版权页及末页，无法判明缘由或确定正文页界。"
+      }
+    }
+  ],
+  "records": [
+    {
+      "id": "V020",
+      "topic": "it.senior-bound-time-and-auxiliary-space",
+      "index": 0,
+      "grade": 12,
+      "isbn": "978-7-5428-7825-0",
+      "unit": "第四单元 算法分析",
+      "chapter": "项目十二 计算排序算法的时间消耗",
+      "projects": "项目十二、十三",
+      "catalog_start": null,
+      "questions": [
+        "it.senior-bound-time-and-auxiliary-space.r772-v020-basic",
+        "it.senior-bound-time-and-auxiliary-space.r772-v020-transfer"
+      ],
+      "basic_check": "逐轮累加比较次数，5 条与 10 条分别为 10 次和 45 次。",
+      "transfer_check": "记录数翻倍时查格次数翻倍，标记格仍为 64 个。",
+      "boundary": "目录把时间和空间分列两个项目。迁移题要再看项目十三。",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V021",
+      "topic": "it.senior-check-a-greedy-choice-against-an-optimum",
+      "index": 0,
+      "grade": 12,
+      "isbn": "978-7-5428-7825-0",
+      "unit": "第三单元 常见算法及程序实现",
+      "chapter": "项目七 解决钱币支付问题",
+      "projects": "项目七",
+      "catalog_start": null,
+      "questions": [
+        "it.senior-check-a-greedy-choice-against-an-optimum.r772-v021-basic",
+        "it.senior-check-a-greedy-choice-against-an-optimum.r772-v021-transfer"
+      ],
+      "basic_check": "付 10 时按最大面额要 3 枚，两个 5 只要 2 枚。",
+      "transfer_check": "乙、丙可接续，共得 12 分，超过只选甲的 9 分。",
+      "boundary": "钱币支付对应目录，展位排期是迁移情境。",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V022",
+      "topic": "it.senior-combine-divide-and-conquer-subproblems",
+      "index": 0,
+      "grade": 12,
+      "isbn": "978-7-5428-7825-0",
+      "unit": "第三单元 常见算法及程序实现",
+      "chapter": "项目八 识别假币和求解兔子问题",
+      "projects": "项目八",
+      "catalog_start": null,
+      "questions": [
+        "it.senior-combine-divide-and-conquer-subproblems.r772-v022-basic",
+        "it.senior-combine-divide-and-conquer-subproblems.r772-v022-transfer"
+      ],
+      "basic_check": "首次平衡后只剩 7 至 9 号待查，再比 7 号与 8 号即可。",
+      "transfer_check": "去掉 98 后比较 96 和 95，全体第二名为 96。",
+      "boundary": "目录列出假币与兔子问题，合并成绩排名由题目另设。",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V023",
+      "topic": "it.senior-evaluate-a-polynomial-by-horner-steps",
+      "index": 0,
+      "grade": 12,
+      "isbn": "978-7-5428-7825-0",
+      "unit": "第一单元 算法基础",
+      "chapter": "项目三 用秦九韶算法求多项式",
+      "projects": "项目三",
+      "catalog_start": null,
+      "questions": [
+        "it.senior-evaluate-a-polynomial-by-horner-steps.r772-v023-basic",
+        "it.senior-evaluate-a-polynomial-by-horner-steps.r772-v023-transfer"
+      ],
+      "basic_check": "按系数递推得到 2、−1、−3、7。",
+      "transfer_check": "每次用当前日志值减去前值的 3 倍，得到系数 2、−1、2、−1。",
+      "boundary": "目录确认秦九韶算法，负数输入和日志数据均由题目给定。",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V024",
+      "topic": "it.senior-form-dp-states-and-reuse-subresults",
+      "index": 0,
+      "grade": 12,
+      "isbn": "978-7-5428-7825-0",
+      "unit": "第三单元 常见算法及程序实现",
+      "chapter": "项目九 求解爬楼梯问题和购物篮问题",
+      "projects": "项目九",
+      "catalog_start": null,
+      "questions": [
+        "it.senior-form-dp-states-and-reuse-subresults.r772-v024-basic",
+        "it.senior-form-dp-states-and-reuse-subresults.r772-v024-transfer"
+      ],
+      "basic_check": "第 3 级的走法为零，第 4、5、6 级依次为 2、2、4 种。",
+      "transfer_check": "按是否选 5 元商品把旧表中的两项相加，得到 3 种。",
+      "boundary": "两种情境都见于目录，禁止落脚与限购条件只在题中使用。",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V025",
+      "topic": "it.senior-restore-backtracking-state-after-a-branch",
+      "index": 0,
+      "grade": 12,
+      "isbn": "978-7-5428-7825-0",
+      "unit": "第三单元 常见算法及程序实现",
+      "chapter": "项目十 求解四皇后问题",
+      "projects": "项目十",
+      "catalog_start": null,
+      "questions": [
+        "it.senior-restore-backtracking-state-after-a-branch.r772-v025-basic",
+        "it.senior-restore-backtracking-state-after-a-branch.r772-v025-transfer"
+      ],
+      "basic_check": "只撤回第 3 行第 2 列，清除列号、和、差标记 2、5、1。",
+      "transfer_check": "先恢复乙用料前的余量，再扣除新方案，余红纸 2 张、蓝纸 0 张。",
+      "boundary": "目录给出四皇后与回溯主题，展板用料属于迁移。",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V026",
+      "topic": "it.senior-trace-binary-tree-visits",
+      "index": 0,
+      "grade": 12,
+      "isbn": "978-7-5428-7825-0",
+      "unit": "第二单元 二叉树",
+      "chapter": "项目五 遍历文件系统二叉树和表达式二叉树",
+      "projects": "项目五",
+      "catalog_start": null,
+      "questions": [
+        "it.senior-trace-binary-tree-visits.r772-v026-basic",
+        "it.senior-trace-binary-tree-visits.r772-v026-transfer"
+      ],
+      "basic_check": "草稿文件之后依次登记笔记、根目录。",
+      "transfer_check": "先处理减法，再做除法，最后加 2，后序表达式的值为 8。",
+      "boundary": "目录含两种树，具体树形和访问顺序以各自题干为准。",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V027",
+      "topic": "it.senior-check-mobile-privacy-across-permission-storage-and-export",
+      "index": 0,
+      "grade": 12,
+      "isbn": "978-7-5428-7141-1",
+      "unit": "第四单元 移动互联网时代的信息安全",
+      "chapter": "项目七 探究移动购物",
+      "projects": "项目七",
+      "catalog_start": 106,
+      "questions": [
+        "it.senior-check-mobile-privacy-across-permission-storage-and-export.r772-v027-basic",
+        "it.senior-check-mobile-privacy-across-permission-storage-and-export.r772-v027-transfer"
+      ],
+      "basic_check": "自取记录和给同伴的新卡片都只保留自取所需信息。",
+      "transfer_check": "按组员权限核对页面和下载文件，再核配送员的专用页面。",
+      "boundary": "目录支持移动购物风险这一主题，角色、模拟数据与导出规则为题设。",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V028",
+      "topic": "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use",
+      "index": 0,
+      "grade": 12,
+      "isbn": "978-7-5428-7141-1",
+      "unit": "第一单元 我们所处的移动互联网时代",
+      "chapter": "项目一 体验移动生活",
+      "projects": "项目一",
+      "catalog_start": 2,
+      "questions": [
+        "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r772-v028-basic",
+        "it.senior-evaluate-a-mobile-workflow-at-the-place-of-use.r772-v028-transfer"
+      ],
+      "basic_check": "可在家领号和等候，交材料仍要到场。",
+      "transfer_check": "30 人各少跑 1 趟，另 10 人未变，总共少跑 30 趟。",
+      "boundary": "目录提供移动服务影响的主题，办理与预约数据来自题设。",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false
+    },
+    {
+      "id": "V029",
+      "topic": "it.senior-round-trip-mobile-records-through-a-local-storage-api",
+      "index": 0,
+      "grade": 12,
+      "isbn": "978-7-5428-7141-1",
+      "unit": "第三单元 移动应用的设计与开发",
+      "chapter": "项目六 设计开发“个人密码存储器”",
+      "projects": "项目六",
+      "catalog_start": 81,
+      "questions": [
+        "it.senior-round-trip-mobile-records-through-a-local-storage-api.r772-v029-basic",
+        "it.senior-round-trip-mobile-records-through-a-local-storage-api.r772-v029-transfer"
+      ],
+      "basic_check": "同标签以末次成功写入为准，重开后两项分别为黄、绿。",
+      "transfer_check": "保持同一标签，仅改变默认图案，区分存储的值和默认返回值。",
+      "boundary": "只对读题中虚构色块与图案，不涉及真实凭据。",
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false
+    }
+  ]
+}

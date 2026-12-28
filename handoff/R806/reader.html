@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>信息科技教学指南 · @@view@@版 · Knowhow</title>
+<link rel="stylesheet" href="reader.css">
+<header><div class="wrap">
+<small>KNOWHOW　/　R806　/　@@view@@版</small>
+<h1>信息科技 · 从指南查课和选题</h1>
+<p>按书中页查原图，按课名找课件。题目可离线练习，原件需联网。</p>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<aside>
+<h2>查原页</h2>
+<label>用书年级与册名<select id="grade"></select></label>
+<label>目录、活动或课次<select id="lesson"></select></label>
+<div class="row"><label>印刷页码<input id="printed" type="number" min="1" step="1" placeholder="如 97"></label>
+<button id="jump">查页</button></div>
+<div id="hits" role="status"></div>
+<label>平台图号及实印页码<select id="image"></select></label>
+<div class="row"><button id="prev">上一图</button><button id="next">下一图</button><button id="toc">目录</button></div>
+<div id="source"></div>
+</aside>
+<article>
+<h2>选练习</h2>
+<div class="row"><label>跨册搜索<input id="search" type="search" placeholder="输入课名、知识点、登记号或题号"></label>
+<button id="reset">回到本页</button></div>
+<div id="status" role="status"></div>
+<label id="list">选择登记<select id="pick"></select></label>
+<section id="reference"></section>
+<div id="controls"><button id="print">打印本组</button><button id="clear">清空作答</button>
+<small>切换登记会清空作答。作答只在当前页显示。</small></div>
+<section id="quiz"></section>
+</article>
+</div>
+</main>
+<script src="data.js"></script>
+<!--keys-->
+<script src="reader.js"></script>
+</html>

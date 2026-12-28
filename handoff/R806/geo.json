@@ -1,0 +1,357 @@
+{
+  "original": {
+    "title": "国家防灾减灾救灾委员会办公室 应急管理部发布2025年全国自然灾害情况",
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+    "date": "2026-01-16",
+    "printed": null,
+    "pdf": null,
+    "file": "geo/original.html",
+    "sha256": "9fc32447611fb9e794f763cfe6a3abb6c457db7ae8f38a4e98bf2b4bd8cb1135",
+    "bytes": 46764
+  },
+  "comparison": {
+    "title": "2025年全国自然灾害情况",
+    "publication": "中再产险季讯",
+    "issue": "2025年第4期（总第30期）",
+    "category": "灾害与事故信息",
+    "listed": "2026-03-26",
+    "catalog": "https://www.cpcr.com.cn/zhzcx/zxfw/568658/index.html",
+    "url": "https://www.cpcr.com.cn/zhzcx/articleFileDir/2026-03/26/5605ab0047494c8283df77214ff437c3/2026032615364398476.pdf",
+    "file": "geo/issue30.pdf",
+    "sha256": "46b75addacd0e8a38e34865710f15b24ff2924bde587db4323d48d22c5ab9ce4",
+    "bytes": 22622514,
+    "total_pdf_pages": 62,
+    "printed": [
+      50,
+      51,
+      52
+    ],
+    "pdf": [
+      52,
+      53,
+      54
+    ],
+    "locator": "文件第1页封面标内部资料、免费交流。第5页目录右栏列第50页。正文末第52页右下注明摘编自国家应急管理部网站。"
+  },
+  "relation": "原网页与季讯为同源摘编关系，刊物另题，省去首句会商说明，配有新华社图片。页码只属于季讯。",
+  "counts_as_original_page": false,
+  "method": "文件摘要对应解压后的 HTML 与完整 PDF。原网页第472至490行去标签、解码实体并略去首句。刊物正文用 pypdfium2 按第52至54文件页顺序提取，去页眉、页码、篇名、图说、篇末方框与来源行。两边删除所有空白，保留标点，按 UTF-8 计算 SHA-256。第0段为概述，1至8含各节标题。lines 为原文件起止行，web_start 从本节首字起按1计。阿拉伯数字按 [0-9]+(?:\\.[0-9]+)? 匹配并依次比较，不含汉字数词。",
+  "summary": {
+    "web": {
+      "characters": 2984,
+      "sha256": "dfd9abc405ad4cadcaf05daab714ef730bd118d660e284e918c21673e3e1cf6f"
+    },
+    "issue": {
+      "characters": 2983,
+      "sha256": "8a480682e1507b05161eef0f999ddca9acbbf9a4ebfcb7dafae76a001e6f24b9"
+    },
+    "differences": 10,
+    "matching_numeric_tokens": 135
+  },
+  "sections": [
+    {
+      "section": 0,
+      "lines": [
+        472,
+        473
+      ],
+      "printed": [
+        50
+      ],
+      "pdf": [
+        52
+      ],
+      "web": {
+        "characters": 218,
+        "sha256": "5f3c2c00dfff8f0808a8f2575c714ec3792b1bb7e16e63311a9b970277c1dc74"
+      },
+      "issue": {
+        "characters": 218,
+        "sha256": "5f3c2c00dfff8f0808a8f2575c714ec3792b1bb7e16e63311a9b970277c1dc74"
+      },
+      "changes": []
+    },
+    {
+      "section": 1,
+      "lines": [
+        474,
+        475
+      ],
+      "printed": [
+        50
+      ],
+      "pdf": [
+        52
+      ],
+      "web": {
+        "characters": 275,
+        "sha256": "373c7bd209a60b02bfe57187b3b5108cf5058d0b9510bfe5c7307e69debd2c3d"
+      },
+      "issue": {
+        "characters": 277,
+        "sha256": "c38f8a23f9bdc4c4f90b57c7c8ac8e7fbc6380197d92a35172f02117e1c98d23"
+      },
+      "changes": [
+        {
+          "web_start": 50,
+          "web": "-",
+          "issue": "—"
+        },
+        {
+          "web_start": 251,
+          "web": "",
+          "issue": "为"
+        },
+        {
+          "web_start": 272,
+          "web": "",
+          "issue": "为"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "lines": [
+        476,
+        477
+      ],
+      "printed": [
+        50,
+        51
+      ],
+      "pdf": [
+        52,
+        53
+      ],
+      "web": {
+        "characters": 571,
+        "sha256": "db745c2c41c9cd8a32906d54fd4bd625cc15c768a89ac527a52a37d51ea691bf"
+      },
+      "issue": {
+        "characters": 571,
+        "sha256": "db745c2c41c9cd8a32906d54fd4bd625cc15c768a89ac527a52a37d51ea691bf"
+      },
+      "changes": []
+    },
+    {
+      "section": 3,
+      "lines": [
+        478,
+        479
+      ],
+      "printed": [
+        51
+      ],
+      "pdf": [
+        53
+      ],
+      "web": {
+        "characters": 363,
+        "sha256": "1a70d4cfe2fabd6528f668c32c6876e3a2c3c730972d61fda6b56952dca7e05f"
+      },
+      "issue": {
+        "characters": 361,
+        "sha256": "fb00c2c254fbcc02a080d32877daf9d5f2be42234fc4348d9db16ebed7d57e31"
+      },
+      "changes": [
+        {
+          "web_start": 116,
+          "web": "、",
+          "issue": ""
+        },
+        {
+          "web_start": 122,
+          "web": "、",
+          "issue": ""
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "lines": [
+        480,
+        481
+      ],
+      "printed": [
+        51
+      ],
+      "pdf": [
+        53
+      ],
+      "web": {
+        "characters": 380,
+        "sha256": "27e61efe4e8742f052c0d3a4ffc67b87bdef465cbbcbf009155ca37d7ccefa94"
+      },
+      "issue": {
+        "characters": 379,
+        "sha256": "0e5c96137bf13761e729fea24014c120fb50aab05264cb079b0eafbfbd9e2e23"
+      },
+      "changes": [
+        {
+          "web_start": 153,
+          "web": "份",
+          "issue": ""
+        }
+      ]
+    },
+    {
+      "section": 5,
+      "lines": [
+        482,
+        483
+      ],
+      "printed": [
+        51,
+        52
+      ],
+      "pdf": [
+        53,
+        54
+      ],
+      "web": {
+        "characters": 354,
+        "sha256": "f1c685f3a5b429f0d77823431364d171ba2910c134999bd2e32307974779f0f6"
+      },
+      "issue": {
+        "characters": 354,
+        "sha256": "f1c685f3a5b429f0d77823431364d171ba2910c134999bd2e32307974779f0f6"
+      },
+      "changes": []
+    },
+    {
+      "section": 6,
+      "lines": [
+        484,
+        485
+      ],
+      "printed": [
+        52
+      ],
+      "pdf": [
+        54
+      ],
+      "web": {
+        "characters": 298,
+        "sha256": "9200a9ba91d66f8eeafff04cd5829ef1b9b3cb0efe81ca66830ff10e964a19e5"
+      },
+      "issue": {
+        "characters": 300,
+        "sha256": "01866f1329d9a2c60af4229c90396bdfff48f9e157988e9cb12d298424bebc57"
+      },
+      "changes": [
+        {
+          "web_start": 118,
+          "web": "",
+          "issue": "为"
+        },
+        {
+          "web_start": 128,
+          "web": "",
+          "issue": "为"
+        }
+      ]
+    },
+    {
+      "section": 7,
+      "lines": [
+        486,
+        487
+      ],
+      "printed": [
+        52
+      ],
+      "pdf": [
+        54
+      ],
+      "web": {
+        "characters": 317,
+        "sha256": "44deb5c8178fc4ed9dc0e035dd0234128fbc874caeaeacec575e29c96d9c8a85"
+      },
+      "issue": {
+        "characters": 316,
+        "sha256": "468843e25af6743308706ff2a79a901b9a05c3dca1e6a3166f16d50a18ea4d1f"
+      },
+      "changes": [
+        {
+          "web_start": 64,
+          "web": "日-",
+          "issue": "—"
+        }
+      ]
+    },
+    {
+      "section": 8,
+      "lines": [
+        488,
+        490
+      ],
+      "printed": [
+        52
+      ],
+      "pdf": [
+        54
+      ],
+      "web": {
+        "characters": 208,
+        "sha256": "987ffb6380b9d5a2d875ea4ca195aa12b7153102d8606e45673bfa94157c3a23"
+      },
+      "issue": {
+        "characters": 207,
+        "sha256": "641d987cb0e623209dc1371b8b6bb2d87335364c2e1ee45a9a0c8f19a9449fde"
+      },
+      "changes": [
+        {
+          "web_start": 158,
+          "web": "比",
+          "issue": ""
+        }
+      ]
+    }
+  ],
+  "standard": "高中选修3 · 自然灾害与防治 · 3.7",
+  "items": [
+    {
+      "id": "V041",
+      "topic": "geography.china-seasonal-hazard-regions-coast-north-and-river-basins",
+      "index": 7,
+      "questions": [
+        "geography.china-seasonal-hazard-regions-coast-north-and-river-basins.r137-mem-2025-hazards-basic",
+        "geography.china-seasonal-hazard-regions-coast-north-and-river-basins.r137-mem-2025-hazards-transfer"
+      ],
+      "sections": [
+        2,
+        3
+      ],
+      "printed": [
+        50,
+        51
+      ],
+      "pdf": [
+        52,
+        53
+      ],
+      "locator": "第50页右栏七月下旬海河流域洪涝，第51页左栏九月下旬至十月上旬华南台风。",
+      "limit": "两站记录及次数由题设给出，单年不能代表多年频率。"
+    },
+    {
+      "id": "V042",
+      "topic": "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard",
+      "index": 3,
+      "questions": [
+        "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard.r137-mem-2025-hazards-basic",
+        "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard.r137-mem-2025-hazards-transfer"
+      ],
+      "sections": [
+        2
+      ],
+      "printed": [
+        50
+      ],
+      "pdf": [
+        52
+      ],
+      "locator": "第50页右栏下部西南地区地质灾害段。起数、死亡失踪人数、直接经济损失三项各取相应全国总数作分母。",
+      "limit": "约四成和约八成均为区域份额。小流域及其房屋、损失信息来自题设。"
+    }
+  ]
+}
