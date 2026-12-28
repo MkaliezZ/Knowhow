@@ -1,0 +1,56 @@
+{
+  "id": "V036",
+  "subject": "地理",
+  "topic": "geography.field-cloud-observation-shape-sequence-and-weather-evidence",
+  "grade": 12,
+  "section": "高中选修9 · 地理野外实习 · 9.8",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "reason": "2017 年英文网页的积云解释未见同版固定页。官网列出的 1930 年观测员简本另有书名和编者，正文及图版只供观察方法对读。图版号、目录起页与实印页分别记录。",
+  "current": {
+    "title": "WMO International Cloud Atlas · 2017 Edition · Explanatory remarks and special clouds",
+    "url": "https://cloudatlas.wmo.int/en/explanatory-remarks-and-special-clouds-cumulus.html",
+    "file": "cloud/web.html",
+    "sha256": "f75372da78b6e05eefe8c1c0bc24d5e8db687b78d9818bd983559a358ea86a2b",
+    "locator": "§2.3.9.8 英文原节，源文件第 388–396 行稳定层与积云发展，第 398–402 行日变化。历版菜单 ICA (1930 edition) 指向下列扫描件。",
+    "level": "原登记正文，网页定位"
+  },
+  "book": {
+    "title": "International Atlas of Clouds and of States of the Sky",
+    "edition": "Abridged Edition for the Use of Observers",
+    "editor": "International Meteorological Committee · Commission for the Study of Clouds",
+    "imprint": "Paris · Office National Météorologique · 1930",
+    "url": "https://cloudatlas.wmo.int/docs/ICA1930-optimized-for-web.pdf",
+    "file": "cloud/1930.pdf",
+    "sha256": "4459096e116d5c5aba6746316889f38d426d61a019702400e843fc8534b960bc",
+    "pages": 99,
+    "title_pdf": 1,
+    "level": "历史版本，实核正文页与图版",
+    "text": [
+      {"printed": 15, "pdf": 23, "locator": "IX. Cumulus，B 节首段。典型晴空条件下的日间对流及早晚变化，未作陆地与开阔海面分组比较。"},
+      {"printed": 16, "pdf": 24, "locator": "IX. C 节第 1 项。淡积云垂直发展小、外观扁平，指图版 1。"},
+      {"printed": 24, "pdf": 32, "locator": "B 节末段。记录天空演变需要连续观察，孤立的一次观察不足。"},
+      {"printed": null, "pdf": 35, "contents_pdf": 53, "contents_start": 27, "locator": "第二部分低云第 1 项。晴天积云活动通常在午后达到高值再减弱。目录列 27，章首页未见实印页码。"},
+      {"printed": 29, "pdf": 37, "locator": "低云第 4 项。图版 8 对应 L4b，云底消散、顶部展宽，形成层积云。"},
+      {"printed": 34, "pdf": 42, "locator": "中云第 6 项。图版 25 对应 M6，积云顶部铺展形成高积云。"}
+    ],
+    "plates": [
+      {"plate": 1, "printed": null, "pdf": 59, "place": "巴黎", "date": "1925-08-12", "times": ["13:03"], "views": ["南"], "frames": 1, "locator": "L1 单幅照片及示意图。标记 B 指近地平线处的云底。"},
+      {"plate": 8, "printed": null, "pdf": 66, "place": "巴塞罗那", "date": "1925-11-23", "times": ["12:40", "13:00"], "minutes": 20, "frames": 6, "locator": "L4b 六帧及编号线图。图说给出总时长，未列每帧拍摄时刻。末两帧 E 仍在，P 和 R 已不见。"},
+      {"plate": 25, "printed": null, "pdf": 83, "place": "巴黎", "date": "1925-09-25", "times": ["10:46", "10:46"], "views": ["北", "东北偏东"], "frames": 2, "locator": "M6 两幅照片及线图。两图注同一时刻、不同方向，编号 1、2 不能表示先后变化。"}
+    ]
+  },
+  "questions": [
+    {
+      "id": "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-basic",
+      "use": "原节区分陆地与开阔洋面。图版 1 和 25 可用来检查资料的日期与视向，两者不能拼成同日序列，也不提供海陆配对。",
+      "plates": [1, 25]
+    },
+    {
+      "id": "geography.field-cloud-observation-shape-sequence-and-weather-evidence.r137-wmo-cumulus-transfer",
+      "use": "图版 8 可跟踪一次云形变化，图版 25 对照同刻不同方向。原节说明稳定层的可能影响，图版本身不提供大气垂直温度资料。",
+      "plates": [8, 25]
+    }
+  ]
+}

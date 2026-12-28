@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R796 (development)
+## Current status · R797 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R797 Original sources and companion pages across seven subjects** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R797/Knowhow-R797-handoff.zip) · [Guide](handoff/R797/README.md) · [Practice sets](handoff/R797/review.csv) · [Sources and pages](handoff/R797/readings.csv) · [Curriculum alignment](handoff/R797/standards.csv)
+
+**Can two photos show how a cloud changed over time?** Extract the ZIP, open `index.html` and search for `V036`. Check the camera directions on [Plate 25](https://cloudatlas.wmo.int/docs/ICA1930-optimized-for-web.pdf#page=83) and the times on [Plate 8](https://cloudatlas.wmo.int/docs/ICA1930-optimized-for-web.pdf#page=66). The first two photos were both taken at 10:46. The second sequence tracks 20 minutes of change in six frames. Open `teacher.html` for explanations and the [cloud observation activity](handoff/R797/cloud.md).
+
+Each of **76 entries** has a companion page for the same topic. The workbook covers 70 topics across seven subjects with **144 pairs of exercises and 288 distinct existing questions**. The 55 science, geography and computing entries account for 214 questions. We rechecked 126 source files. The original V065 site still shows a verification screen, so the guide links to [the Xinhua dispatch and newspaper pages](handoff/R797/chronicle.md). Companion page numbers apply only to those editions. [111 original page references](handoff/R792/remaining.csv) remain open.
 
 **R796 Geography by textbook page, Grades 6–8** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [Guide](handoff/R796/README.md) · [Practice sets](handoff/R796/review.csv) · [Page checks](handoff/R796/folios.csv) · [Curriculum alignment](handoff/R796/standards.csv)
 
@@ -601,6 +607,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R797 handoff](handoff/R797/README.md) · [Offline workbook for seven subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R797/Knowhow-R797-handoff.zip) · [Source checks](handoff/R797/proof.json) · [Curriculum alignment](handoff/R797/standards.csv)
 - [R796 handoff](handoff/R796/README.md) · [Geography workbook for Grades 6–8](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [Books](handoff/R796/books.csv) · [Page checks](handoff/R796/folios.csv)
 - [R795 handoff](handoff/R795/README.md) · [Chemistry, physics and science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R795/Knowhow-R795-handoff.zip) · [Books](handoff/R795/books.csv) · [Page checks](handoff/R795/folios.csv)
 - [R794 handoff](handoff/R794/README.md) · [Physics workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R794/Knowhow-R794-handoff.zip) · [Books](handoff/R794/books.csv) · [Page checks](handoff/R794/folios.csv)

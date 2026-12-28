@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R796（开发版）
+## 当前进度 · R797（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,048 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
+
+**R797 七科原件与书页对读**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R797/Knowhow-R797-handoff.zip) · [使用说明](handoff/R797/README.md) · [题组](handoff/R797/review.csv) · [原件与另册](handoff/R797/readings.csv) · [课标对应](handoff/R797/standards.csv)
+
+**两张云照能说明云形随时间变化吗？** 解压后打开 `index.html`，搜索 `V036`。对照[图版 25](https://cloudatlas.wmo.int/docs/ICA1930-optimized-for-web.pdf#page=83)的拍摄方向和[图版 8](https://cloudatlas.wmo.int/docs/ICA1930-optimized-for-web.pdf#page=66)的起止时刻。前两张照片同在 10 时 46 分拍摄，后一组六幅图记录了 20 分钟的变化。教师可打开 `teacher.html` 查看解析和[云图观察任务](handoff/R797/cloud.md)。
+
+**76 处登记**各配一处可查的同知识点书页，覆盖七科 70 个知识点，合并重复题号后可练 **144 组、288 道已有题目**。其中理科 55 处，可练 214 道题。已复验 126 份来源文件，V065 原站仍显示验证页，另附[新华社通稿与报纸整版](handoff/R797/chronicle.md)。另册页码只用于对读，[原版页码待核清单](handoff/R792/remaining.csv)仍有 111 处。
 
 **R796 六至八年级地理原页选练**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [使用说明](handoff/R796/README.md) · [题组](handoff/R796/review.csv) · [原页核查](handoff/R796/folios.csv) · [课标对应](handoff/R796/standards.csv)
 
@@ -601,6 +607,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R797 交接说明](handoff/R797/README.md) · [七科离线对读包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R797/Knowhow-R797-handoff.zip) · [来源核查](handoff/R797/proof.json) · [课标对应](handoff/R797/standards.csv)
 - [R796 交接说明](handoff/R796/README.md) · [六至八年级地理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R796/Knowhow-R796-handoff.zip) · [教材清单](handoff/R796/books.csv) · [原页核查](handoff/R796/folios.csv)
 - [R795 交接说明](handoff/R795/README.md) · [化学、物理与科学离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R795/Knowhow-R795-handoff.zip) · [教材清单](handoff/R795/books.csv) · [原页核查](handoff/R795/folios.csv)
 - [R794 交接说明](handoff/R794/README.md) · [物理离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R794/Knowhow-R794-handoff.zip) · [教材清单](handoff/R794/books.csv) · [原页核查](handoff/R794/folios.csv)
