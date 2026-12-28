@@ -2,6 +2,14 @@
 
 [返回首页](../README.md)
 
+## R801 高中生物按页选练
+
+解压[离线练习包](../handoff/R801/Knowhow-R801-handoff.zip)。学生打开 `index.html`，搜索 `S0771`。教师打开 `teacher.html`，点“逐页阅读”，选“跳页”，搜索 `S0099`。阅读页为书中第 47、48、101 页，另页练习在书中第 92 页。向学生分发时只复制 `index.html`、`reader.css` 和 `reader.js`。详见[交接说明](../handoff/R801/README.md)。
+
+本地学习页按用书年级选择生物教材。阅读页的“同册练习”只列同一知识点、教材、册次和年级的配题。未匹配时保持阅读。诊断和续答使用配题登记的原地址和原题号。
+
+`biology_pages` 以教材登记索引为键，高中部分覆盖高一至高三。文件页 `pdf` 从 1 起算。书中页序 `printed` 要结合 `note` 显示，避免把目录或邻页推定的章首页序误读成印刷数字。整册链接和书影可用于查对图文。
+
 ## R800 高中化学与地理按页选练
 
 解压[离线练习包](../handoff/R800/Knowhow-R800-handoff.zip)，学生打开 `index.html`，教师打开 `teacher.html`。搜索 `C0599` 比较谱线，或搜索 `G0033` 查看地质年代表。教师页可查原件、解析和[同册选练表](../handoff/R800/routes.csv)。分发学生版时，仅复制 `index.html`、`reader.css`、`reader.js` 到同一目录。更多示例见[交接说明](../handoff/R800/README.md)。

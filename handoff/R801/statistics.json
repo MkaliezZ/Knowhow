@@ -1,0 +1,104 @@
+[
+  {
+    "id": "V075",
+    "topic": "politics.inflation-price-basket",
+    "index": 1,
+    "grade": 10,
+    "questions": [
+      "politics.inflation-price-basket.r788-v075-basic",
+      "politics.inflation-price-basket.r788-v075-transfer"
+    ],
+    "relation": "同机构后续专访，另稿",
+    "counts_as_original_page": false,
+    "registered": {
+      "title": "居民消费价格指数（CPI）是如何编制的",
+      "date": "2025-02-28",
+      "url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903757.html",
+      "file": "humanities/V075.html",
+      "sha256": "b0b3f7e145c8404d9a06ec4e9ab2cd6a0f3522283cccdad523d1e7144af4d1af",
+      "printed": null,
+      "pdf": null,
+      "locator": "第三节（三）代表规格品、（六）权数设置。出版社目录只列第36问起页115，未核这两段的书页。"
+    },
+    "issue": {
+      "title": "中国信息报2026年2月12日（第7992期）",
+      "url": "https://www.stats.gov.cn/zs/tjwh/tjkw/tjqk/zgxxb/202602/t20260212_1962593.html",
+      "file": "humanities/V075.issue.html",
+      "sha256": "7bc8e2a67dbcfa14a568e46ebbc36f7e13ee4a0b3f7081c4a1a256f6f1f9ad20",
+      "locator": "国家统计局报刊目录的第1版附件。"
+    },
+    "parallel": {
+      "title": "国家统计局城市司负责人就CPI等价格指数基期轮换有关情况接受本报记者专访",
+      "url": "https://www.stats.gov.cn/zs/tjwh/tjkw/tjqk/zgxxb/202602/P020260212313721356408.pdf",
+      "file": "humanities/V075.news.pdf",
+      "sha256": "40d820a142152469e6af91387da1f1588c518de5f5798605fe9b06845eade60c",
+      "edition": "中国信息报第7992期第1版",
+      "pages": 1,
+      "printed": 1,
+      "pdf": 1,
+      "locator": "头版右栏，第二问举例说明代表规格品，第三问及表列2025年基期权数，第四问说明对比期变化。"
+    },
+    "weights_percent": {
+      "食品烟酒及在外餐饮": 29.5,
+      "衣着": 5.4,
+      "居住": 22.1,
+      "生活用品及服务": 5.5,
+      "交通通信": 14.3,
+      "教育文化娱乐": 11.4,
+      "医疗保健": 8.9,
+      "其他用品及服务": 2.9
+    },
+    "scope": "读表时只取八个大类，食品等子项已经计入上级。两类固定权数80%和20%以及涨幅2%和8%是课堂假设。"
+  },
+  {
+    "id": "V076",
+    "topic": "politics.compare-output-revenue-cost-and-profit",
+    "index": 4,
+    "grade": 12,
+    "questions": [
+      "politics.compare-output-revenue-cost-and-profit.r774-v076-basic",
+      "politics.compare-output-revenue-cost-and-profit.r774-v076-transfer"
+    ],
+    "relation": "同稿重排，原登记为可下载电子表",
+    "counts_as_original_page": false,
+    "registered": {
+      "title": "2024年规模以上工业企业相关数据表",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202501/P020250127324149881531.xlsx",
+      "file": "humanities/V076.xlsx",
+      "sha256": "df6375a95611b108c6e013ba489bf6f2dac626d701d0c15f39ccbf3bb6c50085",
+      "printed": null,
+      "pdf": null,
+      "locator": "附表1和附表3的B6至G6为总计金额与同比增速，附表2的B6为营业收入利润率。仅核三张可见工作表。"
+    },
+    "release": {
+      "title": "2024年全国规模以上工业企业利润下降3.3%",
+      "date": "2025-01-27",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202501/t20250127_1958485.html",
+      "file": "humanities/V076.html",
+      "sha256": "edfb07d005ead65212fd55a4d9cf6ebd3eff49f203cd1b14682f841b0f814da2",
+      "locator": "国家统计局发布稿，表1后链接原登记工作簿。"
+    },
+    "parallel": {
+      "title": "2024年全国规模以上工业企业利润下降3.3%",
+      "url": "https://www.shuzih.com/pub/be5308b5badcc0e51953493d8b927935/82c3093f90344c3484a958e49977f0fb.pdf",
+      "file": "humanities/V076.reprint.pdf",
+      "sha256": "40e5655a2843a9fbbfb6c48e4f9b5948cf127214b21192409330a587e6f97273",
+      "edition": "中国五矿化工进出口商会《每周行业要闻汇编》2025年第5期（总第13期）",
+      "pages": 61,
+      "printed": null,
+      "pdf": 16,
+      "locator": "第三篇从PDF第13页至第22页，篇末署国家统计局。第16页表1总计，第17页表2总计，第18页表3总计，第21页附注一第9项解释利润率，第22页附注二说明增速的可比口径。"
+    },
+    "comparison": {
+      "method": "从正文首句到附注五末，网页取首份正文并去掉下载提示，PDF去掉固定机构页脚。去空白后比对文本，保留标点、三张表和附注，图像不计。另逐行核对三张可见工作表的行名及按发布精度显示的值。",
+      "characters": 5028,
+      "text_sha256": "bce9606f9eafce85bd0e65543e33dcc85a92f327281cbc16bc8175ef1e26b308",
+      "rows": [8, 8, 42],
+      "numbers": 363,
+      "footnote_cells": 1,
+      "total_row": [1377661.8, 2.1, 1173148.2, 2.5, 74310.5, -3.3],
+      "margin_percent": 5.39
+    },
+    "scope": "汇编是同稿的另一版式。PDF文件页只能定位汇编，不能移作国家统计局网页或电子表的印刷页码。"
+  }
+]

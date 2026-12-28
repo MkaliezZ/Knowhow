@@ -63,7 +63,7 @@ const start = box => {
   return submitted.page;
 };
 
-async function checkSubject(subject, stem, stats) {
+async function checkSubject(subject, stem, stats, outsideBook) {
   const senior = data('textbooks/' + stem + '-senior-pages');
   const junior = data('textbooks/' + stem + '-pages');
   const topics = [...shared, ...data('subjects/' + stem).topics]
@@ -97,8 +97,11 @@ async function checkSubject(subject, stem, stats) {
       checkLinks(nodes[i], e, pages[i]);
       if (!pages[i]) {
         if (/ykt[.]cbern[.]com[.]cn|jks-ai[.]bdfz[.]net/.test(e.reference)) {
-          assert.equal(subject, '地理');
-          assert.match(e.name, /跨学科|高中化学/);
+          if (outsideBook) outsideBook(e, junior);
+          else {
+            assert.equal(subject, '地理');
+            assert.match(e.name, /跨学科|高中化学/);
+          }
         }
         outside++;
         continue;
@@ -194,12 +197,12 @@ async function checkSubject(subject, stem, stats) {
   console.log(subject, { paired, readonly, outside, aliases, shortcuts, noMatch, mixed, four, grades });
 }
 
-async function check() {
+async function check(subjects, suites) {
   w.HTMLCanvasElement.prototype.getContext = () => ({});
   w.fetch = async url => {
     const base = '/api/topics/' + detail?.topic.id;
     const value = {
-      '/api/coverage': { subjects: { 化学: 1058, 地理: 940 } },
+      '/api/coverage': { subjects },
       '/api/topics': { items: [], total: 0 },
       '/api/facets': { unit: [], edition: [], volume: [] },
       [base]: detail,
@@ -211,8 +214,13 @@ async function check() {
   w.eval(read('ui/app.js'));
   await tick();
   w.showStart = config => { submitted = JSON.parse(JSON.stringify(config)); };
-  await checkSubject('化学', 'chemistry', [1437, 449, 354, 11, 583, 0, 37, 1, 11, 5, 315, 766, 345]);
-  await checkSubject('地理', 'geography', [896, 231, 1034, 60, 283, 13, 21, 0, 32, 0, 291, 524, 21]);
+  for (const args of suites) await checkSubject(...args);
 }
 
-check().catch(error => { console.error(error); process.exitCode = 1; }).finally(() => w.close());
+module.exports = (subjects, suites) => check(subjects, suites).finally(() => w.close());
+if (require.main === module) {
+  module.exports({ 化学: 1058, 地理: 940 }, [
+    ['化学', 'chemistry', [1437, 449, 354, 11, 583, 0, 37, 1, 11, 5, 315, 766, 345]],
+    ['地理', 'geography', [896, 231, 1034, 60, 283, 13, 21, 0, 32, 0, 291, 524, 21]],
+  ]).catch(error => { console.error(error); process.exitCode = 1; });
+}

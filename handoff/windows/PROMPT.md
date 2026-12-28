@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R800 高中化学与地理原页选练](../R800/README.md)。依次运行 `python -B handoff/R800/verify.py`、`python -B handoff/R800/geography.py`、`python -B handoff/R800/build.py` 和 `python -B -m unittest discover -s tests -p "test_r800_*.py"`。按交接说明核查无页码图版、同册练习和师生分发。
+> 当前主分支先读 [R801 高中生物原页选练](../R801/README.md)。依次运行 `python -B handoff/R801/verify.py`、`python -B handoff/R801/ap.py`、`python -B handoff/R801/build.py`、`python -B handoff/R801/rules.py` 和 `python -B -m unittest discover -s tests -p "test_r801_*.py"`。核对 S0771 章首页序和 S0099 跳页阅读。
+
+> 上一版见 [R800 高中化学与地理原页选练](../R800/README.md)。依次运行 `python -B handoff/R800/verify.py`、`python -B handoff/R800/geography.py`、`python -B handoff/R800/build.py` 和 `python -B -m unittest discover -s tests -p "test_r800_*.py"`。按交接说明核查无页码图版、同册练习和师生分发。
 
 > 上一版见 [R799 高中物理原页选练](../R799/README.md)。运行 `python -B handoff/R799/verify.py`、`python -B handoff/R799/build.py` 和 `python -B -m unittest discover -s tests -p "test_r799_*.py"`。另查化学附卷 C01–C06 的图版和答案。复查绪论、重号、书影差异、同册选练和服务重启后的作答。
 

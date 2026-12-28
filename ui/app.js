@@ -194,7 +194,7 @@ function passageLinks(parent, passage) {
   for (const page of passage.supplements) append('补读', page);
 }
 
-const seniorBooks = new Set(['物理', '化学', '地理']);
+const seniorBooks = new Set(['物理', '化学', '地理', '生物']);
 
 function bookFolio(page) {
   if (page.printed === 0 && page.note?.startsWith('卷末独立图版')) return '卷末独立图版 · 元素周期表';
@@ -281,7 +281,7 @@ function seniorExercises(parent, topic, reading, indices, pages) {
 function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, bookPages) {
   const fixed = kind === 'page';
   const it = topic.subject === '信息科技';
-  const secondary = ['物理', '化学', '地理', '生物'].includes(topic.subject);
+  const secondary = seniorBooks.has(topic.subject);
   const scope = pick === null ? filterValues() : {};
   let preselected;
   const groups = new Map();
@@ -290,7 +290,7 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     if ((it || secondary) && !matchesUnit(scope, topic, entry)) continue;
     const year = entry.grade ?? topic.grade;
     const [low, high] = entry.grade_range ?? [year, year];
-    for (let grade = low; grade <= Math.min(it || seniorBooks.has(topic.subject) ? 12 : 9, high); grade++) {
+    for (let grade = low; grade <= Math.min(it || secondary ? 12 : 9, high); grade++) {
       const band = entry.band ?? (grade <= 6 ? '小学' : grade <= 9 ? '初中' : '高中');
       if (!matchesBook(scope, entry, grade, band)) continue;
       const label = [grade + ' 年级', band, entry.name, entry.volume].join(' · ');

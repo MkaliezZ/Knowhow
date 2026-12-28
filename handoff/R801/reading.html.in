@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高中生物逐页阅读 · Knowhow R801</title>
+<style>
+:root{color-scheme:light;--ink:#1a3532;--muted:#49645a;--line:#ceddd2;--green:#075847}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f0;color:var(--ink);font:16px/1.65 system-ui,"PingFang SC","Microsoft Yahei",sans-serif}
+header,main,.wrap,#count{width:min(93%,66rem);margin:auto}
+header{padding:1.4rem 0 .9rem}
+nav,footer,li,.wrap{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem .85rem}
+nav{font-size:.93rem}
+nav a:first-child{margin-right:auto}
+a{color:var(--green);text-underline-offset:.19em}
+a:hover{text-decoration-thickness:2px}
+h1,h2,p{margin:.4rem 0}
+h1{font-size:1.72rem;letter-spacing:.01em}
+h2{font-size:1.12rem;line-height:1.5}
+header p,small,#count{color:var(--muted)}
+form{border-block:1px solid var(--line);background:#e6eee4;padding:.65rem 0}
+label{display:grid;font-size:.88rem;gap:.12rem}
+label:first-child{flex:1 1 15rem;min-width:0}
+input,select,button{min-width:0;font:inherit;font-size:1rem;padding:.55rem;border:1px solid #96b4a4;background:white;color:var(--ink);border-radius:.4rem;height:2.75rem}
+button{align-self:end;background:var(--green);color:white;border:0;padding-inline:1.05rem;cursor:pointer}
+:focus-visible{outline:3px solid #bd6d07;outline-offset:2px}
+#count{padding-block:.85rem;font-size:.95rem}
+main{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,27rem),1fr));padding-bottom:2rem}
+article{display:flex;flex-direction:column;background:white;padding:1.1rem;border:1px solid var(--line);border-radius:.65rem;overflow-wrap:anywhere}
+article[hidden]{display:none}
+ul{padding:0;list-style:none;margin:.5rem 0 1rem}
+li{border-top:1px solid #e2eae2;padding:.45rem 0;gap:.35rem .7rem}
+li span{min-width:6rem;font-variant-numeric:tabular-nums}
+strong{font-size:.8rem;color:#7c4a0c}
+footer{margin-top:auto;padding-top:.5rem}
+footer a{background:#e9f4eb;border-radius:.4rem;padding:.46rem .68rem;text-decoration:none;font-weight:600}
+footer a:hover{background:#d8ebdc}
+@media(max-width:36rem){label:first-child{flex-basis:100%}label:nth-child(2){flex-grow:1}nav a:first-child{flex-basis:100%}article{padding:.85rem}}
+@media print{form,nav{display:none}body{background:white}main{display:block}article{break-inside:avoid;margin-bottom:.5rem}a{text-decoration:none}}
+</style>
+</head>
+<body>
+<header>
+<nav><a href="../teacher.html">← 返回教师版</a><a href="spans.csv" download>逐页表</a><a href="routes.csv" download>同册选练表</a><a href="ap.csv" download>OpenStax 对照表</a></nav>
+<h1>高中生物逐页阅读</h1>
+<p>先看教材登记的各页，再按题号进入同册练习。“本段”包含下方列出的所有书页，“另页”指同一知识点在本册的其他页。打开 PDF 和书影需要联网。</p>
+</header>
+<form class="controls" role="search">
+<div class="wrap">
+<label>搜索<input id="query" type="search" placeholder="知识点、册名、年级或题组编号"></label>
+<label>阅读范围<select id="mode"><option value="">全部</option><option>单页</option><option>连续</option><option>跳页</option></select></label>
+<button type="reset">重置</button>
+</div>
+</form>
+<p id="count" role="status" aria-live="polite"></p>
+<main>
+<!--cards-->
+</main>
+<script>
+'use strict';
+const query = document.getElementById('query');
+const mode = document.getElementById('mode');
+const result = document.getElementById('count');
+function norm(s){return s.normalize('NFKC').toLowerCase().replace(/\s/g,'');}
+const rows = Array.from(document.querySelectorAll('article'), node=>[node,norm(node.textContent)]);
+function update(){
+  const q = norm(query.value);
+  let total = 0;
+  for(const [node, text] of rows){
+    node.hidden = (mode.value !== '' && node.dataset.mode !== mode.value) || !text.includes(q);
+    if (!node.hidden) total++;
+  }
+  result.textContent = total ? '显示 '+total+' / '+rows.length+' 处阅读登记' : '没有匹配的阅读登记，请修改关键词或重置筛选。';
+}
+const form = document.querySelector('form');
+form.addEventListener('submit', event=>event.preventDefault());
+form.addEventListener('reset', ()=>setTimeout(update,0));
+query.addEventListener('input',update);
+mode.addEventListener('change',update);
+window.addEventListener('pageshow',update);
+update();
+</script>
+</body>
+</html>

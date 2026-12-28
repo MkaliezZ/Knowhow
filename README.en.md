@@ -19,9 +19,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R800 (development)
+## Current status · R801 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R801 Biology by textbook page, Grades 10–12** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R801/Knowhow-R801-handoff.zip) · [Guide](handoff/R801/README.md) · [Question pairs](handoff/R801/review.csv) · [Textbook pages](handoff/R801/folios.csv) · [Reading pages](handoff/R801/spans.csv) · [Standards](handoff/R801/standards.csv)
+
+**Draw a boundary around a pond. Which nonliving factors would you record?** Unzip the workbook, open `index.html` and search for `S0771`. The platform image omits the photograph of lotus leaves and flowers. See [PDF page 64 of the Beijing Normal University Press volume](https://jks-ai.bdfz.net/pdf/24545301-19c9-42a1-b617-51ef4e85a7b5#page=64). The chapter opener has no printed number. The following page shows 60, placing the opener at page 59. Teachers can open `teacher.html` for answers and select **逐页阅读** to filter single pages, consecutive pages or readings with gaps.
+
+We compared **774 pages** in [30 textbooks](handoff/R801/books.csv) with the platform images. Page numbers are visible on 736 pages. The contents and neighboring pages locate the other 38. **879 question pairs** cover **712 topics and 1,751 existing questions**. Of [274 reading entries](handoff/R801/routes.csv), 272 link to practice on the same topic in the same grade and volume.
+
+We also checked [391 records in the two biology curriculum standards](handoff/R801/rule-pages.csv) and [24 pages of the OpenStax supplement](handoff/R801/ap.md). [Statistics tables](handoff/R801/statistics.md) and [newspaper pages](handoff/R801/press.md) provide additional comparisons. Printed page numbers for the original editions of [55 science entries](handoff/R800/recheck.csv) remain unverified.
 
 **R800 Chemistry and geography by textbook page, Grades 10–12** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R800/Knowhow-R800-handoff.zip) · [Guide](handoff/R800/README.md) · [Practice sets](handoff/R800/review.csv) · [Chemistry pages](handoff/R800/folios.csv) · [Geography pages](handoff/R800/geo-folios.csv) · [Curriculum alignment](handoff/R800/standards.csv)
 
@@ -635,6 +643,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R801 handoff](handoff/R801/README.md) · [Offline biology workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R801/Knowhow-R801-handoff.zip) · [Reading pages](handoff/R801/spans.csv) · [Standards by page](handoff/R801/rule-pages.csv)
 - [R800 handoff](handoff/R800/README.md) · [Offline chemistry and geography workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R800/Knowhow-R800-handoff.zip) · [Practice by volume](handoff/R800/routes.csv) · [Chemistry printings](handoff/R800/printings.csv) · [Reading geography figures](handoff/R800/geography.md)
 - [R799 handoff](handoff/R799/README.md) · [Offline physics workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R799/Knowhow-R799-handoff.zip) · [Same-volume exercises](handoff/R799/routes.csv) · [Source comparison](handoff/R799/outside.md)
 - [R798 handoff](handoff/R798/README.md) · [Offline biology workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R798/Knowhow-R798-handoff.zip) · [Page checks](handoff/R798/folios.csv) · [Physics and science readings](handoff/R798/legacy.md)

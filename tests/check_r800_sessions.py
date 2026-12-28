@@ -21,7 +21,7 @@ from check_r795_sessions import drawn
 from page_reference import has_page
 
 
-SUBJECTS = {'化学': 'chemistry', '地理': 'geography'}
+SUBJECTS = {'化学': 'chemistry', '地理': 'geography', '生物': 'biology'}
 BOOKS = ROOT / 'content/textbooks'
 PDF = 'https://jks-ai.bdfz.net/pdf/'
 PRIOR = {
@@ -49,7 +49,7 @@ def records():
         pack = read(ROOT / 'content' / (name + '.json'))
         for t in pack['topics']:
             key, subject = t['id'], t['subject']
-            if subject not in SUBJECTS:
+            if subject not in ('化学', '地理'):
                 continue
             for i, e in enumerate(t['editions']):
                 grade = e.get('grade', t['grade'])
@@ -167,7 +167,8 @@ def verify_topic(api, base, t, indices, books):
         if grade < 10 or i in indices:
             continue
         code = f'{key}/{i}'
-        choice = selection(key, grade, dict(e, diagnostic_questions=e.get('diagnostic_questions', [])))
+        choice = selection(key, grade, dict(e, reference=e.get('reference') or '',
+                                            diagnostic_questions=e.get('diagnostic_questions', [])))
         reject(api, base, code, page=choice)
         reject(api, base, code, section=choice)
         if page:
@@ -202,14 +203,13 @@ def verify_chapters(api, base, routes, directory):
                 raise ValueError(f'{scope}: outside chapter lost its own question pool')
 
 
-def run(executable):
-    topics, placements, bank, refs, plates, routes, mirrors = records()
-    books = indexes(refs, plates, mirrors)
+def exercise(executable, name, topics, placements, bank, books, routes):
+    """Exercise all exact selectors, then replay stored sessions and chapter pools."""
     sessions, aliases = {}, 0
     with tempfile.TemporaryDirectory() as directory, patch('check_r689_sessions.tempfile') as storage:
         storage.TemporaryDirectory.side_effect = lambda: nullcontext(directory)
         with serve(executable) as api:
-            owner = api('learners', nickname='R800 高中化学与地理按页选练')['id']
+            owner = api('learners', nickname=name)['id']
             base = f'learners/{owner}/diagnoses'
             for key, topic in topics.items():
                 junior, senior = books[topic['subject']]
@@ -251,10 +251,17 @@ def run(executable):
                 answers.add(paused['next']['id'])
             saved(directory, sessions)
             verify_chapters(api, base, routes, directory)
-    if (len(sessions), aliases) != (2333, 6):
-        raise ValueError(f'Unexpected placement or shared-selector total: {len(sessions)}, {aliases}')
-    print(f'R800 OK · 1437 chemistry, 896 geography · {len(sessions)} resumed sessions, '
-          f'{2 * len(sessions)} graded answers and {len(routes)} external chapters')
+    return len(sessions), aliases
+
+
+def run(executable):
+    topics, placements, bank, refs, plates, routes, mirrors = records()
+    books = indexes(refs, plates, mirrors)
+    sessions, aliases = exercise(executable, 'R800 高中化学与地理按页选练', topics, placements, bank, books, routes)
+    if (sessions, aliases) != (2333, 6):
+        raise ValueError(f'Unexpected placement or shared-selector total: {sessions}, {aliases}')
+    print(f'R800 OK · 1437 chemistry, 896 geography · {sessions} resumed sessions, '
+          f'{2 * sessions} graded answers and {len(routes)} external chapters')
 
 
 if __name__ == '__main__':

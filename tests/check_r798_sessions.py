@@ -15,7 +15,7 @@ from check_r727_sessions import selection
 from check_r728_sessions import submit
 from check_r729_sessions import check_entry, reject
 from check_r731_sessions import saved
-from check_r739_sessions import reject_answer
+from check_r739_sessions import reject_answer, senior_book_readings
 from check_r795_sessions import drawn
 from page_reference import has_page
 
@@ -100,7 +100,8 @@ def records():
 def verify_topic(api, base, topic, indices, pages):
     key = topic['id']
     detail = api('topics/' + key)
-    expected = {}
+    expected = senior_book_readings(topic)
+    active = set(indices) | {int(i) for i in expected if topic['editions'][int(i)].get('diagnostic_questions')}
     valid = [selection(key, grade, topic['editions'][i]) for i, grade in indices.items()]
     aliases = 0
     for i, e in enumerate(topic['editions']):
@@ -111,7 +112,8 @@ def verify_topic(api, base, topic, indices, pages):
             continue
         code = f'{key}/{i}'
         choice = selection(key, grade, dict(e, diagnostic_questions=e.get('diagnostic_questions', [])))
-        reject(api, base, code, page=choice)
+        if i not in active:
+            reject(api, base, code, page=choice)
         if not choice['diagnostic_questions']:
             forged = dict(choice, diagnostic_questions=valid[0]['diagnostic_questions'])
             # A read-only citation can share every other field with a paired
@@ -124,7 +126,7 @@ def verify_topic(api, base, topic, indices, pages):
             reject(api, base, code, page=forged)
         if grade > 9:
             reject(api, base, code, page=dict(choice, grade=7))
-    if (detail.get('biology_pages') != expected or detail['practice_pages'] != list(indices)
+    if (detail.get('biology_pages') != expected or detail['practice_pages'] != sorted(active)
             or detail['practice_sections'] or any(field in detail for field in (
                 'it_pages', 'primary_pages', 'science_pages', 'physics_pages', 'chemistry_pages',
                 'geography_pages'))

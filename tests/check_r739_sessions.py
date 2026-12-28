@@ -31,15 +31,15 @@ CORE_SCIENCE = {
 }
 
 
-@lru_cache(maxsize=3)
+@lru_cache(maxsize=4)
 def senior_book_pages(subject):
-    stem = {'物理': 'physics', '化学': 'chemistry', '地理': 'geography'}[subject]
+    stem = {'物理': 'physics', '化学': 'chemistry', '地理': 'geography', '生物': 'biology'}[subject]
     return read(ROOT / 'content/textbooks' / f'{stem}-senior-pages.json')
 
 
 def senior_book_readings(topic):
     """Append only verified senior books when replaying junior entry checks."""
-    if topic['subject'] not in ('物理', '化学', '地理'):
+    if topic['subject'] not in ('物理', '化学', '地理', '生物'):
         return {}
     return {str(i): page for i, e in enumerate(topic['editions'])
             if 10 <= e.get('grade', topic['grade']) <= 12
@@ -60,7 +60,7 @@ def exact_science_page(topic, index):
         return False
     entry = topic['editions'][index]
     grade = entry.get('grade', topic['grade'])
-    if topic['subject'] in ('物理', '化学', '地理') and grade >= 10:
+    if topic['subject'] in ('物理', '化学', '地理', '生物') and grade >= 10:
         return bool(str(index) in senior_book_readings(topic) and entry.get('unit')
                     and entry.get('chapter') and has_page(entry) and entry.get('diagnostic_questions'))
     if topic['subject'] in ('物理', '化学') and grade not in (8, 9):
