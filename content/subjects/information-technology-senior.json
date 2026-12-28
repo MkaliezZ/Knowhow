@@ -5463,6 +5463,24 @@
             "it.senior-bound-time-and-auxiliary-space.r755-p112-basic",
             "it.senior-bound-time-and-auxiliary-space.r755-p112-transfer"
           ]
+        },
+        {
+          "name": "沪科教版普通高中课程标准实验教科书（应吉康主编）",
+          "volume": "信息技术 选修1 算法与程序设计",
+          "band": "高中",
+          "unit": "第一章 计算机解决问题的过程",
+          "chapter": "第二节 算法和算法描述 · 求和的运算与存储",
+          "location": "印刷第20页（PDF第28页）。逐项相加和首尾配对都能求和。正文把运行速度和存储占用列为考察效率的两个方面。题中另定部分和的存放方式和计数规则。此处采用应吉康主编的实验教材，郑骏主编的《算法初步》仍只核到目录。",
+          "reference": "https://www.sste.com/kj/resource/XINXIJISHUXUANXIU1.pdf#page=28",
+          "reader": "https://www.sste.com/kj/1.html",
+          "grade_range": [
+            10,
+            11
+          ],
+          "diagnostic_questions": [
+            "it.senior-bound-time-and-auxiliary-space.r790-v020-basic",
+            "it.senior-bound-time-and-auxiliary-space.r790-v020-transfer"
+          ]
         }
       ]
     },
@@ -18506,6 +18524,40 @@
       "correct": 2,
       "hint": "如果某一步显示错了，下一步又恢复正常，记录能让人发现吗？",
       "feedback": "每端都有四个观察点，预期依次是 0、1、2、0。分列实测值才能查到哪一端的哪一步有偏差。只看最后的 0 会漏掉中途错误，手机能显示首页也不能证明点击响应正确。"
+    },
+    {
+      "id": "it.senior-bound-time-and-auxiliary-space.r790-v020-basic",
+      "topic": "it.senior-bound-time-and-auxiliary-space",
+      "transfer": false,
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "求一列数的总和。先把第一个数放进一个合计格，此后每读一个数就加到合计格里。只数加法和额外的合计格，不计输入、输出。读完 80 个数各需多少？",
+      "options": [
+        "80 次加法、1 格",
+        "79 次加法、79 格",
+        "79 次加法、1 格",
+        "80 次加法、80 格"
+      ],
+      "correct": 2,
+      "hint": "第一次把数放进空格时，有两个数相加吗？",
+      "feedback": "第一个数直接写入，余下 79 个数各加一次。每次都把新的合计写回原处，因此一直只占 1 个合计格。"
+    },
+    {
+      "id": "it.senior-bound-time-and-auxiliary-space.r790-v020-transfer",
+      "topic": "it.senior-bound-time-and-auxiliary-space",
+      "transfer": true,
+      "type": "choice",
+      "textbook_only": true,
+      "prompt": "同一列非空数据，甲把首项填入唯一的合计格，以后每项加一次并写回。乙开一张表，第 1 格填首项，第 i 格由上一格加第 i 项得到，所有格都保留。两法只输出最终总和，不计输入输出和下标。数据从 40 个增加到 80 个，哪项正确？",
+      "options": [
+        "两法都多加 40 次，只有乙多用 40 格",
+        "两法都多加 40 次，也都多用 40 格",
+        "只有乙多加 40 次，两法都多用 40 格",
+        "只有甲多加 40 次，乙的格数不变"
+      ],
+      "correct": 0,
+      "hint": "按每一项做几次加法、旧的合计是否仍在，分别列两栏。",
+      "feedback": "两法的加法次数都从 39 次变成 79 次。甲覆盖旧合计，仍用 1 格。乙保存每步的合计，表从 40 格增至 80 格。"
     }
   ]
 }

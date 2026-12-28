@@ -23,9 +23,9 @@ HEADER = ('课标编号', '课标', '学段', '课标条目', '学习目标', '�
           '首页链接', '末页链接', '知识点数', '题目数', '知识点编号', '题目编号')
 
 
-def restore_r789(clauses, standard):
-    """Restore the science and geography clause endings before R789."""
-    pages = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['additions']('R789')
+def restore_pairs(clauses, standard, release):
+    """Remove only the exact pair appended at each recorded clause."""
+    pages = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['additions'](release)
     for page in reversed(list(pages.values())):
         if page['standard'] != standard:
             continue
@@ -33,10 +33,10 @@ def restore_r789(clauses, standard):
         if (page['topic'] not in clause['topics'] or page['standard_pages'] != clause['printed_pages']
                 or page['standard_reference'] != clause['reference']
                 or clause['questions'][-2:] != page['questions']):
-            raise ValueError('Unexpected R789 curriculum pair for ' + page['id'])
+            raise ValueError(f'Unexpected {release} curriculum pair for ' + page['id'])
         del clause['questions'][-2:]
-    if any('.r789-' in q for c in clauses for q in c['questions']):
-        raise ValueError(f'Unexpected additional R789 curriculum pair in {standard}')
+    if any(f'.{release.lower()}-' in q for c in clauses for q in c['questions']):
+        raise ValueError(f'Unexpected additional {release} curriculum pair in {standard}')
 
 
 def restore_r787(clauses, standard):
@@ -281,8 +281,10 @@ def records(*, archived=False):
         clauses = json.loads((CATALOG / (stem + '.json')).read_bytes())[code]
         if len(clauses) != expected:
             raise ValueError(f'{code}: expected {expected} clauses')
+        if archived:
+            restore_pairs(clauses, code, 'R790')
         if archived and stem in ('science', 'geography'):
-            restore_r789(clauses, code)
+            restore_pairs(clauses, code, 'R789')
         if archived and code in (SCIENCE, IT):
             restore_r787(clauses, code)
         if archived and code == SCIENCE:

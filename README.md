@@ -19,15 +19,25 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R789（开发版）
+## 当前进度 · R790（开发版）
 
-九科图谱收录 **27,434 个知识点**、**157,046 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
+九科图谱收录 **27,434 个知识点**、**157,048 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
+
+**R790 原页对读与跨册练习**　[三科原页对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-handoff.zip) · [小学科学同年级练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-science.zip) · [使用说明](handoff/R790/README.md) · [教材与页码](handoff/R790/readings.csv) · [课标对应](handoff/R790/standards.csv)
+
+**新增 14 组 28 题。** 提起同一组钩码，哪种方法更省力？解压后打开 `index.html`，搜索 `V157`，比较两种提法的三次测量。教师可在 `teacher.html` 查看[粤教科技版科学六上第 63 页](https://jks-ai.bdfz.net/pdf/ea2350e1-4e35-4e14-8fcf-3d5bfa860542#page=68)。课本给出空表，练习提供模拟读数。搜索 `V173`，可在搭扣和建筑模型两组题之间切换，保留作答。
+
+七册六年级科学教材新增 24 题，信息科技和地理各新增 2 题。全库共 **194,719** 道诊断题。英语和数学未改动。
+
+[按原版本待核的配题](handoff/R789/remaining.csv)仍有 142 处。理科 86 处中，44 处来自网页、31 处来自课标、1 处来自观测数据。其余 10 处缺郑骏主编的[《算法初步》和《移动应用设计》](handoff/R775/it.json)学生用书正文。[已找到的两册实验教材](handoff/R790/it.json)由应吉康主编，页码另列。
+
+**一至六年级科学选练。** [31 个科学知识点](handoff/R790/grades.csv)都有与知识点年级一致的学生用书和配套题。解压科学包后，打开 `index.html` 搜索年级。教师可查[教材、课标原件与页码](handoff/R790/grade-sources.csv)。科学包共 31 组 62 题，其中 5 组也收录在三科包中。两包合计 40 组、80 道不同题目。
 
 **R789 七册地理选修原页与理科练习**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R789/Knowhow-R789-handoff.zip) · [使用说明](handoff/R789/README.md) · [书影与印刷页](handoff/R789/folios.csv) · [课标对应](handoff/R789/standards.csv)
 
 **207 组练习，411 道不同题目。** 解压后打开 `index.html`，搜索 `V205`。一条反复起伏的潮位曲线，能告诉我们下一次高潮在几点吗？教师在 `teacher.html` 中可查[人教版《宇宙与地球》](https://geo.imnu.edu.cn/info/1070/1936.htm)印刷第 59 页图 2.28，再切换到 `G1-59-1`，用同一页上方的月相表选择观测时段。
 
-七册旧版地理教材的 258 张书影中，255 张已与 PDF 整页核对，主库更新 331 处定位。科学、地理、生物各新增 2 题，全库共 **194,691** 道诊断题。[按版本待核的配题](handoff/R789/remaining.csv)从 143 处降至 142 处，其中理科从 87 处降至 86 处。英语和数学未改动。
+七册旧版地理教材的 258 张书影中，255 张已与 PDF 整页核对，主库更新 331 处定位。科学、地理、生物各新增 2 题，R789 时全库共 **194,691** 道诊断题。[按版本待核的配题](handoff/R789/remaining.csv)从 143 处降至 142 处，其中理科从 87 处降至 86 处。英语和数学未改动。
 
 **R788 六科原文阅读与练习**　[下载离线练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R788/Knowhow-R788-handoff.zip) · [使用说明](handoff/R788/README.md) · [原文定位](handoff/R788/readings.csv) · [课标对应](handoff/R788/standards.csv)
 
@@ -527,7 +537,7 @@ R720 新增 **27 个知识点、54 道题**与 [59 条关联](handoff/R720/links
 
 [R691](handoff/R691/README.md)新增数学 97 项关联练习、英语 82 项首次观察提示和体育与艺术 204 组原页练习。艺术 609 个在库点均有同页题组。高中艺术 2025 年修订版对应条款仍待核。
 
-[R690](handoff/R690/README.md)新增 87 项关联练习和三科 94 组原页练习。[出处复查](handoff/R690/source-review.json)保留[人教版六下英语新版 20 项](handoff/R689/pep-check/README.md)和高中生物学 1 项待核。
+[R690](handoff/R690/README.md)新增 87 项关联练习和三科 94 组原页练习。[出处复查](handoff/R690/source-review.json)当时保留[人教版六下英语新版 20 项](handoff/R689/pep-check/README.md)和高中生物学 1 项待核。
 
 R689 缩短了 131 条跨科查阅路径，补齐[五科 104 组原页练习](handoff/R689/README.md)，另核对了[数学 15 项网页拓展](handoff/R689/math-web.json)及 30 道已有题。
 
@@ -537,10 +547,11 @@ R683 为高中数学 26 条、英语 41 条记录新增 **67 个知识点、134 
 
 R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增 **60 个知识点、120 道题**，配有 8 张原创图、60 条同科关联和 60 条通往数学或语文的关联。平台仅标“高中年级”，建议必修从高一、选择性必修从高二起练。
 
-九科平台目录（版本 493379552）中，**1,050 条记录均至少有一组原页练习**。这项统计按目录记录计数，整册逐页核对和课堂验收仍在进行。[九科教材出处表](handoff/R686/README.md)列出 21 条待核记录，其中六下英语 20 条与上文的数英清单重合，另 1 条是高中生物学。六年级数学网页拓展只计入数英清单。
+九科平台目录（版本 493379552）中，**1,050 条记录均至少有一组原页练习**。这项统计按目录记录计数，整册逐页核对和课堂验收仍在进行。[R686 九科教材出处表](handoff/R686/README.md)当时列出六下英语 20 处和高中生物 1 处。生物 V133 已在 [R761](handoff/R761/README.md)按印刷第 82 页配题。[21 处优先清单](handoff/R754/priority.csv)包含同一批英语 20 处和六年级数学网页拓展 1 处。
 
 ## 开发与交接
 
+- [R790 交接说明](handoff/R790/README.md) · [三科原页对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-handoff.zip) · [小学科学同年级练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-science.zip) · [题组](handoff/R790/review.csv) · [教材与页码](handoff/R790/readings.csv) · [课标对应](handoff/R790/standards.csv)
 - [R789 交接说明](handoff/R789/README.md) · [七册地理选修原页与理科练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R789/Knowhow-R789-handoff.zip) · [题组](handoff/R789/review.csv) · [书影与印刷页](handoff/R789/folios.csv) · [课标对应](handoff/R789/standards.csv)
 - [R788 交接说明](handoff/R788/README.md) · [六科原文阅读与练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R788/Knowhow-R788-handoff.zip) · [题组](handoff/R788/review.csv) · [原文定位](handoff/R788/readings.csv) · [课标对应](handoff/R788/standards.csv)
 - [R787 交接说明](handoff/R787/README.md) · [科学与信息科技](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R787/Knowhow-R787-handoff.zip) · [题组](handoff/R787/review.csv) · [课标对应](handoff/R787/standards.csv) · [原件核查](handoff/R787/source-checks.json)

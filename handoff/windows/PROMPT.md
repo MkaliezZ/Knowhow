@@ -1,6 +1,10 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R789 七册地理选修原页与理科练习](../R789/README.md)。执行 `python -B handoff/R789/build.py` 和 `python -B tests/check_r789_sessions.py target/release/jenny-knowledge.exe`，核对 207 组、411 道不同题目。对读 V205 与 G1-59-1，抽查 G3-76-1 和 G5-63-1 的缺页说明。
+> 当前主分支先读 [R790 原页对读与跨册练习](../R790/README.md)。执行 `python -B handoff/R790/build.py` 和 `python -B tests/check_r790_sessions.py target/release/jenny-knowledge.exe`。核对 14 组 28 题、15 次重启续答及 V020 的两个适用年级。抽查 V173 与 V173B 切换后的作答记录。
+
+> 同年级科学包另行执行 `python -B handoff/R790/science.py` 和 `python -B tests/check_r790_science.py target/release/jenny-knowledge.exe`，核对 31 组的主年级、重启续答和 62 次判分。两包有 5 组相同，合计 80 道不同题目。
+
+> 上一批见 [R789 七册地理选修原页与理科练习](../R789/README.md)。执行 `python -B handoff/R789/build.py` 和 `python -B tests/check_r789_sessions.py target/release/jenny-knowledge.exe`，核对 207 组、411 道不同题目。对读 V205 与 G1-59-1，抽查 G3-76-1 和 G5-63-1 的缺页说明。
 
 > 上一批见 [R788 六科原文阅读与练习](../R788/README.md)。执行 `python -B handoff/R788/build.py` 和 `python -B tests/check_r788_sessions.py target/release/jenny-knowledge.exe`，核对 64 组 128 题及重启后续答。抽查 V052 图例、V103 的两个比较基数，网页正文不得计作印刷页。
 

@@ -45,6 +45,10 @@ PLACEMENTS = {
              'V164': (5, 54), 'V165': (3, 97), 'V166': (6, 80), 'V167': (6, 77),
              'V168': (8, 76), 'V169': (3, 3), 'V170': (4, 79)},
     'R789': {'V051': (7, 13), 'V135': (4, 120)},
+    'R790': {'V020': (4, 20), 'V048': (7, 1), 'V157': (6, 63), 'V158': (8, 8),
+             'V173': (4, 31), 'V173B': (5, 78), 'V174': (4, 119), 'V174B': (5, 2),
+             'V175': (6, 20), 'V175B': (7, 56), 'V176': (6, 83), 'V176B': (7, 51),
+             'V177': (7, 53), 'V177B': (8, 44)},
 }
 GRADES = {
     'R763': {'V009': 10, 'V095': 10, 'V182': 3, 'V183': 3, 'V187': 2},
@@ -116,11 +120,12 @@ SUPPLEMENTS = {'R764': (R764_BOOKS, 'standard'), 'R766': (R766_BOOKS, 'web'),
 def additions(release='R761'):
     if release == 'R789':
         return _pages_r789()
-    if release in ('R780', 'R781', 'R782', 'R783', 'R787'):
+    if release in ('R780', 'R781', 'R782', 'R783', 'R787', 'R790'):
         # New readings, not resolutions of the remaining original-source gaps.
         pages = json.loads((HANDOFF / release / 'pages.json').read_bytes())
-        if release == 'R787':
-            gaps = {r['id']: r for r in json.loads((HANDOFF / 'R785/remaining.json').read_bytes())}
+        if release in ('R787', 'R790'):
+            prior = 'R785' if release == 'R787' else 'R789'
+            gaps = {r['id']: r for r in json.loads((HANDOFF / prior / 'remaining.json').read_bytes())}
         if [row['id'] for row in pages] != list(PLACEMENTS[release]):
             raise ValueError(f'Unexpected {release} readings or order')
         for row in pages:
@@ -128,19 +133,24 @@ def additions(release='R761'):
             pair = [f"{row['topic']}.{release.lower()}-{code.lower()}-{mode}" for mode in ('basic', 'transfer')]
             subject = '信息科技' if release == 'R782' else '地理'
             grade = primary = 12
-            if release == 'R787':
-                gap = gaps[code]
+            if release in ('R787', 'R790'):
+                gap = gaps[code[:4]]
                 subject = gap['subject']
-                grade = 12 if code == 'V016' else 8 if code in ('V157', 'V158') else 4
-                primary = {'V157': 6, 'V158': 5, 'V169': 3}.get(code, grade)
+                if release == 'R787':
+                    grade = 12 if code == 'V016' else 8 if code in ('V157', 'V158') else 4
+                    primary = {'V157': 6, 'V158': 5, 'V169': 3}.get(code, grade)
+                else:
+                    grade = {'V020': 10, 'V048': 12}.get(code, 6)
+                    primary = 12 if grade >= 10 else 5 if code[:4] in ('V158', 'V176') else 6
                 if (row['topic'] != gap['topic'] or row['new'] is not True
                         or (row['name'], row['volume']) == (gap['edition'], gap['volume'])
                         or row['pdf'] != row['leaf'] or row['format'] != 'PDF'
                         or not row['reference'].endswith(f"#page={row['pdf']}")):
-                    raise ValueError(f'{code}: wrong R787 supplementary reading')
+                    raise ValueError(f'{code}: wrong {release} supplementary reading')
+            end = 11 if release == 'R790' and code == 'V020' else grade
             if ((row['index'], row['printed']) != PLACEMENTS[release][code]
                     or (row['subject'], row['grade'], row['topic_grade'], row['end_grade'])
-                    != (subject, grade, primary, grade)
+                    != (subject, grade, primary, end)
                     or row['questions'] != pair):
                 raise ValueError(f'{code}: unexpected {release} placement or question pair')
             if release != 'R780' and (row['original'] != code[:4] or row['counts_as_original_page'] is not False):
@@ -234,6 +244,8 @@ def _without(release, code, topic, books):
         if (row['grade'], row['end_grade']) != (first, 12):
             raise ValueError(f'{code}: unexpected art grade range')
         expected['grade_range'] = [first, 12]
+    elif release == 'R790' and code == 'V020':
+        expected['grade_range'] = [10, 11]
     else:
         if row['end_grade'] != row['grade']:
             raise ValueError(f'{code}: unexpected single-grade placement')
@@ -449,8 +461,12 @@ def _scans_r789():
     return changes
 
 
+def before_r790(topic):
+    return _without_readings('R790', topic, topic['editions'].copy())
+
+
 def before_r789(topic):
-    books = topic['editions'].copy()
+    books = before_r790(topic)
     if topic['id'].startswith(('geography.', 'science.')):
         _restore_locations('R789', topic['id'], books)
     return _without_readings('R789', topic, books)

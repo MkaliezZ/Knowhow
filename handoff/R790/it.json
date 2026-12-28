@@ -1,0 +1,77 @@
+{
+  "scope": "沪科教社公开的两份实验教材与郑骏主编的两册选修书分开登记。仅用旧版选修1的正文增配 V020，不从同一选修册号推定新版页码。",
+  "index": "https://www.sste.com/kj/1.html",
+  "requested": "../R775/it.json",
+  "counts_as_original_page": false,
+  "books": [
+    {
+      "title": "信息技术 选修1 算法与程序设计",
+      "series": "普通高中课程标准实验教科书",
+      "grades": [
+        10,
+        11
+      ],
+      "editor": "应吉康",
+      "publisher": "上海科技教育出版社",
+      "isbn": null,
+      "imprint": null,
+      "source": "https://www.sste.com/kj/resource/XINXIJISHUXUANXIU1.pdf",
+      "sha256": "17580a42456c10310186ccec37e9cd490d7beb7189a9805b6f64525729dd4239",
+      "file": "it/previous1.pdf",
+      "pages": 120,
+      "locator": "PDF 第1页题签、年级、出版社，第2页编写人员名单。不能当作郑骏版学生书。",
+      "notes": [
+        {
+          "printed": 20,
+          "pdf": 28,
+          "section": "第一章 计算机解决问题的过程 · 第二节 算法和算法描述 · 算法在用计算机解决问题过程中的地位和作用",
+          "evidence": "V020 可另册练习。原页左上角印20，同一个任务的不同算法对应运算次数差别，末段把运行速度和存储占用并列。额外存储单位、时间复杂度和输入规模模型须另设。"
+        },
+        {
+          "printed": 9,
+          "pdf": 17,
+          "evidence": "秦九韶三斜求积，V023 需要的多项式求值未出现。"
+        },
+        {
+          "printed": 95,
+          "pdf": 103,
+          "evidence": "程序模块划分，未直接讲分治及其合并规则。"
+        },
+        {
+          "printed": 112,
+          "pdf": 120,
+          "evidence": "公开 PDF 到第二章评价止。目录中第3章排序、递归和兔子问题均无对应正文。"
+        }
+      ]
+    },
+    {
+      "title": "信息技术 选修2 多媒体技术应用",
+      "series": "普通高中课程标准实验教科书",
+      "grades": [
+        10,
+        11
+      ],
+      "editor": "应吉康",
+      "publisher": "上海科技教育出版社",
+      "isbn": null,
+      "imprint": null,
+      "source": "https://www.sste.com/kj/resource/XINXIJISHUXUANXIU2.pdf",
+      "sha256": "14d1f7477419471474b3115e83392e9ec2729f85a7081f3bf79d036b0fe6a945",
+      "file": "it/previous2.pdf",
+      "pages": 52,
+      "locator": "PDF 第1页题签、年级、出版社，第2页编写人员名单。不能当作郑骏版学生书。",
+      "notes": [
+        {
+          "printed": 17,
+          "pdf": 25,
+          "evidence": "图1-9用智能手机获取网络信息，图1-10用联网的多媒体计算机召开视频会议。未说明应用的权限、办理环节或数据留存。"
+        },
+        {
+          "printed": 44,
+          "pdf": 52,
+          "evidence": "公开文件的最后一页。文件长度仅用于核对这份下载件。"
+        }
+      ]
+    }
+  ]
+}

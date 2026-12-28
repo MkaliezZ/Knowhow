@@ -27236,6 +27236,21 @@
             "geography.china-surface-water-monitoring-groups-denominators-and-sites.r778-v048-basic",
             "geography.china-surface-water-monitoring-groups-denominators-and-sites.r778-v048-transfer"
           ]
+        },
+        {
+          "name": "生态环境部（月报）",
+          "volume": "2025年11月全国地表水水质月报",
+          "grade": 12,
+          "band": "高中",
+          "unit": "选修4 环境保护",
+          "chapter": "一、概况 · 图1-1 · 监测分组与月际变化",
+          "location": "印刷第1页（PDF第3页）。图1-1上方列出11月监测范围及Ⅰ类断面比例相对上月的变化。分组表为课堂设例。",
+          "reference": "https://www.mee.gov.cn/hjzl/shj/dbsszyb/202512/W020251231560541398818.pdf#page=3",
+          "reader": "https://www.mee.gov.cn/hjzl/shj/dbsszyb/202512/W020251231560541398818.pdf",
+          "diagnostic_questions": [
+            "geography.china-surface-water-monitoring-groups-denominators-and-sites.r790-v048-basic",
+            "geography.china-surface-water-monitoring-groups-denominators-and-sites.r790-v048-transfer"
+          ]
         }
       ]
     },
@@ -254842,6 +254857,38 @@
       "correct": 0,
       "hint": "分别追踪库水位和作物需水是否得到满足。",
       "feedback": "水库补给不足、水位偏低的证据延续了两个月。作物缺水到六月才出现，两类干旱在六月并存，新增一类不意味着前一类已经结束。"
+    },
+    {
+      "id": "geography.china-surface-water-monitoring-groups-denominators-and-sites.r790-v048-basic",
+      "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+      "type": "choice",
+      "transfer": false,
+      "textbook_only": true,
+      "prompt": "2025年11月，全国监测了3261个河流断面，其中入海河流断面230个。另监测湖库点位330个。若把这批记录分成互不重叠的入海河流、其他河流、湖库三栏，各栏依次填多少？",
+      "options": [
+        "230、3261、330",
+        "230、3031、330",
+        "230、3031、100"
+      ],
+      "correct": 1,
+      "hint": "想一想“其中”和“另”分别表示怎样的数量关系。",
+      "feedback": "入海河流断面已计入河流总数，其他河流有3261－230＝3031个断面。湖库330个点位单列，三栏合计3591个。"
+    },
+    {
+      "id": "geography.china-surface-water-monitoring-groups-denominators-and-sites.r790-v048-transfer",
+      "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+      "type": "choice",
+      "transfer": true,
+      "textbook_only": true,
+      "prompt": "11月实测3591个断面（点位），Ⅰ类占11.6%，比10月上升3.8个百分点。仅据这些数据，怎样核对10月的Ⅰ类断面（点位）数？",
+      "options": [
+        "用3591乘7.8%，可估得10月约280个",
+        "用3591乘3.8%，可估得10月约136个",
+        "可推得10月占7.8%，还需10月实测总数才能估算"
+      ],
+      "correct": 2,
+      "hint": "把两个月的比例和各自的实测总数分栏填写。",
+      "feedback": "按公布的数值，10月占比为11.6%－3.8%＝7.8%。3591是11月实测总数，题中未说明10月也实测了同样多的断面（点位）。"
     }
   ]
 }

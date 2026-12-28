@@ -122,7 +122,7 @@ class ScienceReview(unittest.TestCase):
             del current[qid]
 
         # Both original and supplementary textbook pairs use one existing clause each.
-        for release in ('R761', 'R762', 'R763', 'R764', 'R767', 'R768', 'R787', 'R789'):
+        for release in ('R761', 'R762', 'R763', 'R764', 'R767', 'R768', 'R787', 'R789', 'R790'):
             later = {q: row['section'] for row in additions(release).values()
                      if row['subject'] == '科学' for q in row['questions']}
             self.assertCountEqual([(q, c['section']) for c in self.standards for q in c['questions']
