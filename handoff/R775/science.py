@@ -1,6 +1,7 @@
 """Select existing questions for a curriculum self-check, without editing book registrations."""
 import json
 from pathlib import Path
+from runpy import run_path
 
 
 HERE = Path(__file__).resolve().parent
@@ -19,16 +20,18 @@ def selections():
     if [r['id'] for r in rows] != [f'V{n}' for n in range(147, 178)]:
         raise ValueError('Expected the 31 science registrations V147–V177 in order')
     catalog = read(ROOT / 'content/subjects/science.json')
+    archive = run_path(str(ROOT / 'tests/r761_placements.py'))
+    before_r792 = archive['before_r792']
     standards = read(ROOT / 'content/standards/science.json')[STANDARD]
     topics = {t['id']: t for t in catalog['topics']}
-    questions = {q['id']: q for q in catalog['questions']}
+    questions = archive['before_r792_bank']({q['id']: q for q in catalog['questions']})
     originals = {r['id']: r for r in read(HERE.parent / 'R747/standards.json')}
     bank = {}
     for row in rows:
         code = row['id']
         original = originals[code]
         first, selected = topics[row['original_topic']], topics[row['topic']]
-        entry, = [b for b in first['editions'] if b['name'] == SUPPLEMENT]
+        entry, = [b for b in before_r792(first) if b['name'] == SUPPLEMENT]
         if (original['topic'] != first['id'] or entry['volume'] != original['volume']
                 or entry.get('diagnostic_questions') or entry['reference'] != original['url']
                 or entry['grade'] != original['grade'] or row['original_grade'] != entry['grade']

@@ -9,6 +9,7 @@ import unittest
 from urllib.parse import urldefrag
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r792
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -125,7 +126,7 @@ class SupplementaryReadings(unittest.TestCase):
                                  (topic['id'], topic['grade'], topic['title'], topic['subject']))
                 self.assertEqual((row['index'], row['topic_grade'], row['grade'], row['end_grade']),
                                  (i, main, start, end))
-                old = [e for e in topic['editions'][:i] if (e['name'], e['volume'], e['reference']) ==
+                old = [e for e in before_r792(topic)[:i] if (e['name'], e['volume'], e['reference']) ==
                        (gap['edition'], gap['volume'], gap['reference'])]
                 self.assertEqual(len(old), 3 if row['id'] == 'V048' else 1)
                 self.assertNotEqual((row['name'], row['volume']), (gap['edition'], gap['volume']))

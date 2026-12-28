@@ -1,0 +1,53 @@
+{
+  "id": "V044",
+  "subject": "地理",
+  "topic": "geography.china-water-resources-total-overlap-uses-and-seasonal-access",
+  "title": "全国农业用水占比能套用到各区吗？",
+  "reference": "https://slj.yantai.gov.cn/col/col1295/art/2026/art_4164464194e844c2a20e06e8e2d01a73.html#content",
+  "kind": "web",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "primary": "http://www.mwr.gov.cn/sj/tjgb/szygb/202606/P020260629575584931085.pdf#page=27",
+  "reason": "原登记是烟台市水利局转载的公报发布消息。水利部公报可核对消息中的数据，公报页码不归给这条新闻。两张表的全国行是同一统计结果，只计一次。",
+  "report": {
+    "title": "中国水资源公报2025",
+    "author": "中华人民共和国水利部编",
+    "publisher": "中国水利水电出版社",
+    "isbn": "978-7-5226-4559-9",
+    "version": "2026年6月第1版第1次印刷",
+    "copyright_leaf": 3,
+    "url": "http://www.mwr.gov.cn/sj/tjgb/szygb/202606/P020260629575584931085.pdf",
+    "file": "water/report.pdf",
+    "sha256": "fa6e63ce33231c940f0858293710bc7ecd7b01c2b03434363636cf2b303e8c88",
+    "bytes": 117829549,
+    "pages": 42
+  },
+  "readings": [
+    {"printed": 22, "pdf": 27, "locator": "表9 2025年水资源一级区供水量和用水量。右半表读取全国、北方6区、南方4区各行的农业和用水总量两列。"},
+    {"printed": 23, "pdf": 28, "locator": "表10 2025年省级行政区供水量和用水量。全国行与表9相同。工业项下的直流火（核）电已计入工业用水，不能重复相加。"},
+    {"printed": 24, "pdf": 29, "locator": "图13比较2025年各省级行政区用水量组成，图14比较1997—2025年全国用水量变化。图示可读结构和趋势，精确数值取自表9、表10。"}
+  ],
+  "unit": "亿立方米",
+  "resources": {
+    "printed": 1, "pdf": 6, "locator": "一、概述，全国水资源量段",
+    "surface": "26034.0", "ground": "8105.6", "additional_ground": "1195.3", "total": "27229.3"
+  },
+  "uses": [
+    {"area": "全国", "domestic": "936.6", "industrial": "953.7", "agricultural": "3683.8", "ecological": "370.4", "total": "5944.5", "agricultural_percent": "62.0"},
+    {"area": "北方6区", "agricultural": "1962.9", "total": "2728.5", "agricultural_percent": "71.9"},
+    {"area": "南方4区", "agricultural": "1720.9", "total": "3216.0", "agricultural_percent": "53.5"}
+  ],
+  "tip": "用表9各行农业用水量除以同行用水总量，保留一位小数。把南北两区的占比直接取平均能得到全国占比吗？",
+  "answer": "两区的用水总量不同。应先分别合计农业用水量和用水总量，再相除，全国约为62.0%。全国人工生态环境补水占比约为6.2%。两项都不能用全国水资源总量作分母。年度分区表也不能证明某村两个月的供水条件。",
+  "questions": {
+    "news": [
+      "geography.china-water-resources-total-overlap-uses-and-seasonal-access.r227-water-basic",
+      "geography.china-water-resources-total-overlap-uses-and-seasonal-access.r227-water-transfer"
+    ],
+    "report_overview": [
+      "geography.china-water-resources-total-overlap-uses-and-seasonal-access.r750-p1-basic",
+      "geography.china-water-resources-total-overlap-uses-and-seasonal-access.r750-p1-transfer"
+    ]
+  }
+}

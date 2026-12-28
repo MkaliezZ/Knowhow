@@ -1,0 +1,101 @@
+[
+  {
+    "id": "science.model-and-engineering-use-from-records.z-stage-evidence-2025-124",
+    "previous": {
+      "id": "science.model-and-engineering-use-from-records.z-stage-evidence-2025-124",
+      "topic": "science.model-and-engineering-use-from-records",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "展桌上有一段有接缝的纸轨道，还有一段相同长度、接头平整的纸轨道。同一辆玩具车从同一高度滑过，前一段接头处抖了一下。这个模型可以用来说明什么？",
+      "options": [
+        "由车跑得稳，就能算出整个城市每天的客流量。",
+        "轨道接头是否平整会影响车通过时是否颠簸。",
+        "只看两段纸轨道，就能知道真实钢轨在一年中会伸长多少。"
+      ],
+      "correct": 1,
+      "hint": "比较试验中真正改变的地方和实际观察的动作。",
+      "feedback": "纸轨道上观察的是车越过接头时的颠簸。客流、钢轨材料和季节温差需要另外的数据。"
+    },
+    "current": {
+      "id": "science.model-and-engineering-use-from-records.z-stage-evidence-2025-124",
+      "topic": "science.model-and-engineering-use-from-records",
+      "transfer": false,
+      "type": "choice",
+      "prompt": "两段纸轨道只有接头不同，甲的接头凸起，乙的接头平整。同一辆玩具车从同一高度滑下，经过甲的接头时抖了一下，经过乙的接头时很平稳。这个模型可以用来说明什么？",
+      "options": [
+        "由车跑得稳，就能算出整个城市每天的客流量。",
+        "轨道接头是否平整会影响车通过时是否颠簸。",
+        "只看两段纸轨道，就能知道真实钢轨在一年中会伸长多少。"
+      ],
+      "correct": 1,
+      "hint": "比较试验中真正改变的地方和实际观察的动作。",
+      "feedback": "纸轨道上观察的是车越过接头时的颠簸。客流、钢轨材料和季节温差需要另外的数据。"
+    }
+  },
+  {
+    "id": "science.recoverable-material-sort-by-rule.z-2025-01",
+    "previous": {
+      "id": "science.recoverable-material-sort-by-rule.z-2025-01",
+      "topic": "science.recoverable-material-sort-by-rule",
+      "prompt": "校园规则写“干净无油污的纸盒放纸类箱；湿透的带油食品纸另投”。有一个完好的牛皮纸盒和一张油湿餐纸。怎么分？",
+      "hint": "同一种材料也要核对状态限制。",
+      "feedback": "题给规则区分清洁纸类与油湿纸。不能只凭外观一律投入同一箱。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "干净纸盒放纸类箱；油湿餐纸按规则另投。",
+        "两样都放纸类箱，只因都看着像纸。",
+        "两样都放玻璃箱，只因装过东西。"
+      ],
+      "correct": 0
+    },
+    "current": {
+      "id": "science.recoverable-material-sort-by-rule.z-2025-01",
+      "topic": "science.recoverable-material-sort-by-rule",
+      "prompt": "校园规则写着“干净无油污的纸盒放纸类箱，沾油的餐纸另投”。有一个干净无油污的牛皮纸盒和一张油湿的餐纸。怎么分？",
+      "hint": "同一种材料也要核对状态限制。",
+      "feedback": "题给规则区分清洁纸类与油湿纸。不能只凭外观一律投入同一箱。",
+      "transfer": false,
+      "type": "choice",
+      "options": [
+        "干净纸盒放纸类箱；油湿餐纸按规则另投。",
+        "两样都放纸类箱，只因都看着像纸。",
+        "两样都放玻璃箱，只因装过东西。"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "science.waterbody-by-observed-location-and-flow.z-2025-02",
+    "previous": {
+      "id": "science.waterbody-by-observed-location-and-flow.z-2025-02",
+      "topic": "science.waterbody-by-observed-location-and-flow",
+      "prompt": "资料卡记录山坡有厚冰体缓慢下移，谷底有天然水道，泉口旁图例写“地下岩石裂隙中有水”。编辑想把三处都贴“湖泊”。如何纠正？",
+      "hint": "看介质状态、位置和图例。",
+      "feedback": "图卡的陆地冰体、地表流道和地下水有不同位置和状态，应分别命名。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "厚冰标冰川（题图标注），谷底水道标河流，裂隙里的水标地下水。",
+        "都标湖泊，因为都是水。",
+        "只将最深色的图案标海洋，其余留空。"
+      ],
+      "correct": 0
+    },
+    "current": {
+      "id": "science.waterbody-by-observed-location-and-flow.z-2025-02",
+      "topic": "science.waterbody-by-observed-location-and-flow",
+      "prompt": "资料卡记录了三处水体。山坡上的厚冰体缓慢下移，谷底的水沿天然河道流动，泉口附近的地下岩石裂隙中也有水。编辑想把三处都标为“湖泊”。怎样改？",
+      "hint": "先看水的状态，再看它在地表还是地下、怎样流动。",
+      "feedback": "山坡上缓慢下移的厚冰体是冰川，沿地表河道流动的水属于河流，地下岩石裂隙里的水是地下水。",
+      "transfer": true,
+      "type": "choice",
+      "options": [
+        "山坡上的是冰川，谷底的是河流，地下岩石裂隙里的是地下水。",
+        "都标湖泊，因为都是水。",
+        "山坡上的是冰川，另两处都有水流，都标为地表河流。"
+      ],
+      "correct": 0
+    }
+  }
+]

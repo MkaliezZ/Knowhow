@@ -13,7 +13,7 @@ from check_r727_sessions import selection
 from check_r728_sessions import submit
 from check_r729_sessions import check_entry, reject
 from check_r731_sessions import saved
-from check_r739_sessions import SCIENCE_PAGES, reject_answer
+from check_r739_sessions import exact_science_page, reject_answer
 from grade_nine_routes import CORE
 from page_reference import has_page
 
@@ -112,7 +112,7 @@ def start(api, owner, row, grade, wrong_grade, bank):
     if row['subject'] in {'数学', '英语'}:
         first = check_entry(api, base, code, 'page', choice, index, book, wrong_grade)
     else:
-        exact = row['subject'] == '科学' and book['reference'] in SCIENCE_PAGES
+        exact = exact_science_page(topic, index)
         if exact != (index in detail['practice_pages']) or index in detail['practice_sections']:
             raise ValueError(f'{code}: incorrect exact page or section selector')
         if not exact:

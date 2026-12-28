@@ -163,7 +163,7 @@ function sciencePdf(topic, entry, pages) {
   return link;
 }
 
-function pagePicker(topic, indices, kind, pick, sciencePages) {
+function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false) {
   const fixed = kind === 'page';
   const scope = pick === null ? filterValues() : {};
   let preselected;
@@ -192,16 +192,16 @@ function pagePicker(topic, indices, kind, pick, sciencePages) {
   }
   if (!groups.size || (pick !== null && !preselected)) return null;
 
-  const box = element('section', undefined, 'page-picker');
+  const box = element('section', undefined, curriculum ? 'page-picker curriculum-picker' : 'page-picker');
   const book = element('select');
   const page = element('select');
-  const title = element('label', '选练年级和教材');
-  const place = element('label', '本册可练栏目');
+  const title = element('label', curriculum ? '选练年级和学段' : '选练年级和教材');
+  const place = element('label', curriculum ? '课标页和任务' : '本册可练栏目');
   title.append(book);
   place.append(page);
   const note = element('p', undefined, 'meta');
   note.setAttribute('aria-live', 'polite');
-  const start = button(fixed ? '按此页练习' : '按此栏练习', () => {
+  const start = button(curriculum ? '按课标练习' : fixed ? '按此页练习' : '按此栏练习', () => {
     const { entry, grade } = groups.get(book.value)[Number(page.value)];
     showStart({ [kind]: {
       topic: topic.id, grade, edition: entry.name, volume: entry.volume, unit: entry.unit,
@@ -220,7 +220,10 @@ function pagePicker(topic, indices, kind, pick, sciencePages) {
     if (!fixed) note.append('按栏目选题，未绑定固定教材页。');
     note.append(entry.location);
     if (!entry.reference) return;
-    const source = element('a', fixed ? '核对原页' : '查看参考资料');
+    if (curriculum && entry.grade > topic.grade) {
+      note.append(`。这是${entry.grade}年级拓展题，知识点从${topic.grade}年级开始学习。`);
+    }
+    const source = element('a', curriculum ? '查看课标原页' : fixed ? '核对原页' : '查看参考资料');
     source.href = entry.reference;
     source.target = '_blank';
     source.rel = 'noopener noreferrer';
@@ -237,7 +240,7 @@ function pagePicker(topic, indices, kind, pick, sciencePages) {
       page.append(hint);
     }
     rows.forEach(({entry}, i) => {
-      const option = element('option', [entry.chapter, entry.location].join(' · '));
+      const option = element('option', curriculum ? entry.chapter : [entry.chapter, entry.location].join(' · '));
       option.value = String(i);
       page.append(option);
     });
@@ -252,7 +255,8 @@ function pagePicker(topic, indices, kind, pick, sciencePages) {
     page.value = String(preselected.index);
     prompts();
   }
-  box.append(element('h3', fixed ? '按教材页练习' : '按栏目练习'), title, place, note, start);
+  box.append(element('h3', curriculum ? '按科学课标练习' : fixed ? '按教材页练习' : '按栏目练习'),
+    title, place, note, start);
   return box;
 }
 
@@ -278,9 +282,16 @@ async function select(id, updateHash = true, pick = null) {
   citation.append(url, ` · ${topic.section}`);
   detail.append(citation);
   let matched = false;
-  for (const [kind, indices] of [['page', result.practice_pages], ['section', result.practice_sections]]) {
+  const textbooks = [], standards = [];
+  for (const index of result.practice_pages || []) {
+    const standard = topic.subject === '科学' && topic.editions[index].name === 'Knowhow 义教科学课标补充';
+    (standard ? standards : textbooks).push(index);
+  }
+  for (const [kind, indices, curriculum] of [
+    ['page', textbooks], ['page', standards, true], ['section', result.practice_sections],
+  ]) {
     if (!indices?.length) continue;
-    const picker = pagePicker(topic, indices, kind, pick, result.science_pages);
+    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum);
     if (picker) {
       detail.append(picker);
       matched = true;

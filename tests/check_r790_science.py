@@ -16,6 +16,7 @@ from check_r731_sessions import saved
 from check_r739_sessions import start
 from check_r745_sessions import ROOT, check_coverage, read
 from page_reference import has_page
+from r761_placements import before_r792
 
 
 # V147–V177 in order. Each tuple fixes the edition index, grade and source leaf.
@@ -48,7 +49,7 @@ def records():
     for row, (index, grade, leaf) in zip(rows, PICKS, strict=True):
         code, key = row['id'], row['topic']
         gap, topic = gaps[code], topics[key]
-        original, = [e for e in topic['editions'] if (e['name'], e['volume'], e.get('reference')) ==
+        original, = [e for e in before_r792(topic) if (e['name'], e['volume'], e.get('reference')) ==
                      (gap['edition'], gap['volume'], gap['reference'])]
         book = topic['editions'][index]
         if (gap['topic'] != key or original.get('diagnostic_questions') or topic['subject'] != '科学'

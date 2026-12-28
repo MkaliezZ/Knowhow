@@ -6,6 +6,8 @@ import os
 from pathlib import Path
 import unittest
 
+from r761_placements import before_r792
+
 
 ROOT = Path(__file__).resolve().parents[1]
 H = ROOT / 'handoff/R764'
@@ -62,7 +64,7 @@ class ScienceSources(unittest.TestCase):
                 old = self.prior[code]
                 topic = self.topics[old['topic']]
                 self.assertEqual((p['topic'], p['subject'], p['title']), (topic['id'], '科学', topic['title']))
-                old_book, = [e for e in topic['editions'] if e['name'] == old['edition']
+                old_book, = [e for e in before_r792(topic) if e['name'] == old['edition']
                              and e['volume'] == old['volume'] and not e.get('diagnostic_questions')]
                 book = topic['editions'][p['index']]
                 for key in ('name', 'volume', 'grade', 'unit', 'chapter', 'location', 'reference', 'reader'):

@@ -31,6 +31,9 @@ def reading(row):
 
 def groups():
     data = {k: curriculum(k) for k in ('science', 'history')}
+    topics, bank, standards = data['science']
+    restore = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['before_r792_bank']
+    data['science'] = topics, restore(bank), standards
     rules = read(HERE.parents[1] / 'content/curriculum.json')['sources']
     records, history, lessons = [], [], {}
     for r in read(HERE / 'locations.json'):

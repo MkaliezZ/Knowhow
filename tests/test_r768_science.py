@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 import unittest
 
+from r761_placements import before_r792
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R768'
@@ -104,7 +106,7 @@ class Science(unittest.TestCase):
             main, grade, i, page, _, assigned, original, _ = EXPECTED[code]
             old = registered[code]
             self.assertEqual((old['topic'], old['topic_grade'], old['grade']), (row['topic'], main, grade))
-            entry, = [e for e in self.topics[row['topic']]['editions']
+            entry, = [e for e in before_r792(self.topics[row['topic']])
                       if (e['name'], e['volume']) == (old['edition'], old['volume'])]
             self.assertEqual((entry['reference'], entry['grade']), (old['url'], grade))
             self.assertFalse(entry.get('diagnostic_questions'))

@@ -13,6 +13,8 @@ import xml.etree.ElementTree as ET
 from html import escape
 from pathlib import Path
 
+from r761_placements import before_r792, before_r792_bank
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R775'
@@ -55,7 +57,7 @@ class ScienceSelfCheck(unittest.TestCase):
         self.assertEqual(len(previous.intersection(self.bank)), 16)
         catalog = load(ROOT / 'content/subjects/science.json')
         topics = {t['id']: t for t in catalog['topics']}
-        questions = {q['id']: q for q in catalog['questions']}
+        questions = before_r792_bank({q['id']: q for q in catalog['questions']})
         clauses = load(ROOT / 'content/standards/science.json')['moe-science-2025']
         for r in self.rows:
             code = r['id']
@@ -64,7 +66,7 @@ class ScienceSelfCheck(unittest.TestCase):
                 self.assertEqual((item['topic'], item['edition'], item['kind']),
                                  (r['original_topic'], 'Knowhow 义教科学课标补充', 'standard'))
                 topic = topics[item['topic']]
-                edition, = [e for e in topic['editions'] if e['name'] == item['edition']]
+                edition, = [e for e in before_r792(topic) if e['name'] == item['edition']]
                 self.assertFalse(edition.get('diagnostic_questions'))
                 self.assertEqual(edition['volume'], item['volume'])
                 original = originals[code]

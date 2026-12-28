@@ -162,6 +162,8 @@ def documents(groups=None, *, edition='R750', group_count=14, question_count=48)
         for q in read(BASE['ROOT'] / 'content' / 'curriculum.json')['questions']:
             if q['id'] in needed and q['id'] not in bank:
                 bank[q['id']] = q
+    if edition == 'R750':
+        bank = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['before_r792_bank'](bank)
     cards = []
     answers = ['组号 建议复习年级 关联 方向 学科 题型 作答形式 题号 题干 选项 答案 单位 绝对误差上限 讲解 图注 知识点编号 知识点 主年级 教材年级 版本 册次 章节 印刷页 资料链接 课标条目 课标原件'.split()]
     for g in groups:

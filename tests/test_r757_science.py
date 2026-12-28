@@ -4,6 +4,7 @@ from pathlib import Path
 import unittest
 
 from page_reference import has_page
+from r761_placements import before_r792
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -63,7 +64,7 @@ class ScienceR757(unittest.TestCase):
                 topic = self.topics[gap['topic']]
                 self.assertEqual((row['topic'], row['title'], row['topic_grade']),
                                  (topic['id'], topic['title'], topic['grade']))
-                original, = [e for e in topic['editions']
+                original, = [e for e in before_r792(topic)
                              if (e['name'], e['volume']) == (gap['edition'], gap['volume'])]
                 self.assertFalse(original.get('diagnostic_questions'))
                 self.assertEqual(original['reference'], self.curriculum[code]['url'])

@@ -1,0 +1,220 @@
+{
+  "id": "V206",
+  "subject": "科学",
+  "topic": "science.ephemeral-tide-repeat-record",
+  "title": "同一时段的潮位表能算几次观测？",
+  "reference": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+  "primary": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_gesla.csv?time,sea_level,flag1,flag2,station_name,agency_id,station_code,record_id&record_id=~%22hong_kong-329b?-hkg-uhslc_(fd%7Crq)%22&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+  "kind": "data",
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "locator": "香港鲗鱼涌（Quarry Bay），2023 年 6 月 1 日 00–12 时 UTC，即香港时间当日 08–20 时，含首尾 13 个时刻。",
+  "reason": "研究档 3292、混合序列 3290、GESLA 的 329 和 329B 两条记录序列都来自 UHSLC。两条序列的米数乘 1000，与研究档同一整点的毫米数逐项相同，混合序列也一致。每条对读序列的 13 个差值均为零。四份记录只计 13 个观测时刻。",
+  "tip": "把 GESLA 两条序列按时间并排。2023 年 6 月 1 日 UTC 11 时各是多少米？用什么证据判断它们能否算作两次独立观测？",
+  "station": {
+    "uhslc_id": 329,
+    "rq_record": 3292,
+    "hybrid_record": 3290,
+    "gloss_id": 77,
+    "ssc_id": "quar",
+    "rq_datum": "station zero",
+    "gesla_datum": "Unspecified",
+    "gesla_fd": "hong_kong-329-hkg-uhslc_fd",
+    "gesla_rq": "hong_kong-329b-hkg-uhslc_rq"
+  },
+  "hko": {
+    "archive": "handoff/R767/tide.json",
+    "field": "comparison[].hko_m",
+    "utc_offset_hours": 8,
+    "datum": "Chart Datum",
+    "below_principal_datum_m": "0.146",
+    "note": "香港天文台最新潮汐资料按香港时间、海图基准面以上的米数发布，海图基准面低于香港主水平基准面 0.146 米。沿用 R767 的实时历史快照，按文件内时刻与研究档对读，13 次中仅香港时间 13 时的数字在单位换算后相同。"
+  },
+  "boundary": "研究档标为站零点，GESLA 未注明基准。天文台文件说明不能证明研究档与该产品基准和取样窗口相同。不平移时刻、不直接计算跨产品潮位差，不把整点高值当作精确潮时。数据只有行号，说明页不作观测表的页码。",
+  "sources": [
+    {
+      "file": "tide/quarry.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_rqds.csv?time,sea_level,station_name,record_id&record_id=3292&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+      "sha256": "603d4a675505500e9ea928b28dcbb250b67723cc1a48823c1d6985dbfc4e9528",
+      "locator": "JASL/UHSLC 研究档 global_hourly_rqds，第 3–15 行，Quarry Bay 3292，站号 329 的 B 段，UTC、毫米。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "tide/hybrid.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_fast.csv?time,sea_level,quality,station_name,record_id,uhslc_id,gloss_id,ssc_id,reference_datum&uhslc_id=329&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+      "sha256": "109f8b9c52d8d45dc2acaef98a4f9e503d0195f0e781427cd59ab4ecc5d179d8",
+      "locator": "UHSLC 混合时序 global_hourly_fast，第 3–15 行，Quarry Bay 3290，站号 329、GLOSS 77、SSC quar，quality 为 4，参考面为 station zero。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "tide/hybrid-info.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/info/global_hourly_fast/index.csv",
+      "sha256": "b6aee0e1c81fd484196b9f06b138cb0b200a340139dcbaa30293699f366240c9",
+      "locator": "全局 summary 与 processing_level 说明此接口优先采用已发布的研究质量资料，快速交付资料续在后面。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "tide/gesla.html",
+      "url": "https://gesla787883612.wordpress.com/downloads/",
+      "sha256": "4be486b44465d531e95098f6eeb757624bbd06a796cfaaf75c5a8144127067ea",
+      "locator": "GESLA 下载页的 GESLA-4.1 API 按钮指向 UHSLC 的 global_hourly_gesla。入口标识与文件格式号分开读取。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "tide/gesla26.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/tabledap/global_hourly_gesla.csv?time,sea_level,flag1,flag2,station_name,agency_id,station_code,record_id&record_id=~%22hong_kong-329b?-hkg-uhslc_(fd%7Crq)%22&time%3E=2023-06-01T00%3A00%3A00Z&time%3C=2023-06-01T12%3A00%3A00Z",
+      "sha256": "78b5fc72bbd2723e9d5901bf5645f965ed35b8df4004a8d28ab486c2117fc678",
+      "locator": "第 3–15 行为 UHSLC_FD 329，第 16–28 行为 UHSLC_RQ 329B。以 UTC 时间配对，单位米。两组都标为 Hong_Kong。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "tide/gesla_meta.csv",
+      "url": "https://uhslc.soest.hawaii.edu/erddap/info/global_hourly_gesla/index.csv",
+      "sha256": "95c89911aeb333cf18fc611abd72a6255eb8d2c8a64c2d9383f7c689cd68b49f",
+      "locator": "全局 DATUM_INFORMATION 为 Unspecified。两个质量标记均为 1，flag1 对应 correct_value，flag2 对应 use。",
+      "printed": null,
+      "pdf": null
+    },
+    {
+      "file": "tide/hko-layout.pdf",
+      "url": "https://data.weather.gov.hk/weatherAPI/hko_data/tide/File_layout_for_latest_tides_en.pdf",
+      "sha256": "6bbd52d2a46328b9fd0067480be73cb27591fa00ed62ba4f67006742d8bcfdb7",
+      "locator": "香港天文台《File layout of latest tide data》，首表及 Remarks，说明每五分钟更新的最新潮汐数据文件。仅一张说明页，无印刷页码和逐时记录。",
+      "printed": null,
+      "pdf": 1
+    },
+    {
+      "file": "tide/hko-layout-tc.pdf",
+      "url": "https://data.weather.gov.hk/weatherAPI/hko_data/tide/File_layout_for_latest_tides_tc.pdf",
+      "sha256": "ed222249992c0e643d026316d85bf3cb6b2bef89cfd7cfe44570a27ce1362556",
+      "locator": "香港天文台《最新潮汐資料之檔案格式》，表头和備註，繁体中文。文件第 1 页只列字段、时间和潮高基准。",
+      "printed": null,
+      "pdf": 1
+    }
+  ],
+  "comparison": [
+    {
+      "utc": "2023-06-01T00:00:00Z",
+      "hkt": "2023-06-01 08:00",
+      "rq_mm": 1960,
+      "hybrid_mm": 1960,
+      "gesla_fd_m": "1.96",
+      "gesla_rq_m": "1.96",
+      "hko_m": "2.05"
+    },
+    {
+      "utc": "2023-06-01T01:00:00Z",
+      "hkt": "2023-06-01 09:00",
+      "rq_mm": 1720,
+      "hybrid_mm": 1720,
+      "gesla_fd_m": "1.72",
+      "gesla_rq_m": "1.72",
+      "hko_m": "1.95"
+    },
+    {
+      "utc": "2023-06-01T02:00:00Z",
+      "hkt": "2023-06-01 10:00",
+      "rq_mm": 1470,
+      "hybrid_mm": 1470,
+      "gesla_fd_m": "1.47",
+      "gesla_rq_m": "1.47",
+      "hko_m": "1.71"
+    },
+    {
+      "utc": "2023-06-01T03:00:00Z",
+      "hkt": "2023-06-01 11:00",
+      "rq_mm": 1240,
+      "hybrid_mm": 1240,
+      "gesla_fd_m": "1.24",
+      "gesla_rq_m": "1.24",
+      "hko_m": "1.46"
+    },
+    {
+      "utc": "2023-06-01T04:00:00Z",
+      "hkt": "2023-06-01 12:00",
+      "rq_mm": 1100,
+      "hybrid_mm": 1100,
+      "gesla_fd_m": "1.1",
+      "gesla_rq_m": "1.1",
+      "hko_m": "1.24"
+    },
+    {
+      "utc": "2023-06-01T05:00:00Z",
+      "hkt": "2023-06-01 13:00",
+      "rq_mm": 1090,
+      "hybrid_mm": 1090,
+      "gesla_fd_m": "1.09",
+      "gesla_rq_m": "1.09",
+      "hko_m": "1.09"
+    },
+    {
+      "utc": "2023-06-01T06:00:00Z",
+      "hkt": "2023-06-01 14:00",
+      "rq_mm": 1200,
+      "hybrid_mm": 1200,
+      "gesla_fd_m": "1.2",
+      "gesla_rq_m": "1.2",
+      "hko_m": "1.09"
+    },
+    {
+      "utc": "2023-06-01T07:00:00Z",
+      "hkt": "2023-06-01 15:00",
+      "rq_mm": 1320,
+      "hybrid_mm": 1320,
+      "gesla_fd_m": "1.32",
+      "gesla_rq_m": "1.32",
+      "hko_m": "1.20"
+    },
+    {
+      "utc": "2023-06-01T08:00:00Z",
+      "hkt": "2023-06-01 16:00",
+      "rq_mm": 1430,
+      "hybrid_mm": 1430,
+      "gesla_fd_m": "1.43",
+      "gesla_rq_m": "1.43",
+      "hko_m": "1.32"
+    },
+    {
+      "utc": "2023-06-01T09:00:00Z",
+      "hkt": "2023-06-01 17:00",
+      "rq_mm": 1540,
+      "hybrid_mm": 1540,
+      "gesla_fd_m": "1.54",
+      "gesla_rq_m": "1.54",
+      "hko_m": "1.43"
+    },
+    {
+      "utc": "2023-06-01T10:00:00Z",
+      "hkt": "2023-06-01 18:00",
+      "rq_mm": 1600,
+      "hybrid_mm": 1600,
+      "gesla_fd_m": "1.6",
+      "gesla_rq_m": "1.6",
+      "hko_m": "1.54"
+    },
+    {
+      "utc": "2023-06-01T11:00:00Z",
+      "hkt": "2023-06-01 19:00",
+      "rq_mm": 1680,
+      "hybrid_mm": 1680,
+      "gesla_fd_m": "1.68",
+      "gesla_rq_m": "1.68",
+      "hko_m": "1.60"
+    },
+    {
+      "utc": "2023-06-01T12:00:00Z",
+      "hkt": "2023-06-01 20:00",
+      "rq_mm": 1640,
+      "hybrid_mm": 1640,
+      "gesla_fd_m": "1.64",
+      "gesla_rq_m": "1.64",
+      "hko_m": "1.69"
+    }
+  ]
+}

@@ -8,6 +8,8 @@ from pathlib import Path
 import unittest
 from urllib.parse import urldefrag
 
+from r761_placements import before_r792
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R787'
@@ -133,7 +135,7 @@ class ReadingSources(unittest.TestCase):
                 self.assertIs(row['new'], True)
                 self.assertNotIn('items', row)
                 self.assertNotEqual(row['reference'], gap['reference'])
-                old, = [e for e in topic['editions'][:i] if e['reference'] == gap['reference']]
+                old, = [e for e in before_r792(topic)[:i] if e['reference'] == gap['reference']]
                 self.assertEqual((old['name'], old['volume']), (gap['edition'], gap['volume']))
                 if code == 'V016':
                     self.assertEqual(row['reader'], old['reference'])

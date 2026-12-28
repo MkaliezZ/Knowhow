@@ -315,6 +315,8 @@ R784_UNITS = {
 @cache
 def _locations(release):
     """Pin pre-update entries, including the explicit unit and lesson corrections."""
+    if release == 'R792':
+        return _science_r792()
     if release == 'R789':
         return _scans_r789()
     if release == 'R788':
@@ -461,8 +463,62 @@ def _scans_r789():
     return changes
 
 
+def _science_r792():
+    """R792 attached exercises to existing standards, without changing any book."""
+    rows = json.loads((HANDOFF / 'R792/pages.json').read_bytes())
+    prior = sorted((r['id'], r['topic'], r['index'], r['printed'], r['previous']) for r in rows)
+    baseline = json.dumps(prior, sort_keys=True, ensure_ascii=False, separators=(',', ':'))
+    if sha256(baseline.encode()).hexdigest() != '6e7ad3f04fcb10a2511901e5c6911418523f3575df8573e48155ac2521386a72':
+        raise ValueError('Expected the 31 original R791 science curriculum placements')
+    reused = sorted((r['id'], r['questions']) for r in rows if r['direct'])
+    selected = json.dumps(reused, ensure_ascii=False, separators=(',', ':'))
+    if sha256(selected.encode()).hexdigest() != '7032ee492ad8446e09c03e6f8a9299b46a74a113646e1835dfa049640da425fc':
+        raise ValueError('Expected the 29 R792 pairs selected from existing curriculum clauses')
+    changes = {}
+    for row in rows:
+        code, key, i = row['id'], row['topic'], row['index']
+        pair = row['questions']
+        if (not row['chapter'].strip() or len(set(pair)) != len(pair) or len(pair) != 2
+                or not all(q.startswith(key + '.') for q in pair)):
+            raise ValueError(f'{code}: invalid R792 curriculum selection')
+        if code in ('V157', 'V158') and pair != [
+                f'{key}.r792-{code.lower()}-{mode}' for mode in ('basic', 'transfer')]:
+            raise ValueError(f'{code}: expected the R792 junior extension')
+        old = row['previous']
+        changes[key] = {i: (old, dict(old, chapter=row['chapter'], diagnostic_questions=pair))}
+    return changes
+
+
+def before_r792(topic):
+    books = topic['editions'].copy()
+    if topic['id'].startswith('science.'):
+        _restore_locations('R792', topic['id'], books)
+    return books
+
+
+def before_r792_bank(bank):
+    """Replay just the three R792 wording corrections in a full or filtered bank."""
+    rows = json.loads((HANDOFF / 'R792/clarifications.json').read_bytes())
+
+    def canonical(value):
+        return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+
+    # Pin both complete versions of the V163, V167 and V170 questions.
+    expected = 'd26dd53dd356022e8d28841c87ea48863fadafe99e048c38ca1be4ed8cb13073'
+    if sha256(canonical(rows).encode()).hexdigest() != expected:
+        raise ValueError('Unexpected R792 science wording corrections')
+    restored = bank.copy()
+    for row in rows:
+        key = row['id']
+        if key in bank:
+            if canonical(bank[key]) != canonical(row['current']):
+                raise ValueError(f'{key}: R792 question changed before archive replay')
+            restored[key] = row['previous']
+    return restored
+
+
 def before_r790(topic):
-    return _without_readings('R790', topic, topic['editions'].copy())
+    return _without_readings('R790', topic, before_r792(topic))
 
 
 def before_r789(topic):

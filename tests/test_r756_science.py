@@ -66,7 +66,8 @@ class ScienceReadingsR756(unittest.TestCase):
                                  (main, main, grade, grade))
                 self.assertEqual((gap['kind'], gap['edition']), ('standard', 'Knowhow 义教科学课标补充'))
                 self.assertEqual(gap['volume'], '七至九年级' if grade == 5 else '一至二年级')
-                old, = [e for e in topic['editions'] if e['name'] == gap['edition'] and e['volume'] == gap['volume']]
+                prior = before_r786(topic)
+                old, = [e for e in prior if e['name'] == gap['edition'] and e['volume'] == gap['volume']]
                 self.assertEqual(old['reference'], gap['reference'])
                 self.assertFalse(old.get('diagnostic_questions'))
                 self.assertNotEqual(old['reference'], row['reference'])
@@ -78,7 +79,7 @@ class ScienceReadingsR756(unittest.TestCase):
                 for field in ('name', 'volume', 'grade', 'band', 'chapter', 'unit', 'location', 'reader', 'reference'):
                     self.assertEqual(book[field], row[field], field)
                 # R786 also links the V156 lesson opening to the same PDF and pair.
-                candidates = [e for e in before_r786(topic) if e.get('reference') == row['reference']
+                candidates = [e for e in prior if e.get('reference') == row['reference']
                               and e.get('diagnostic_questions') == row['questions']]
                 self.assertEqual(candidates, [book])
 

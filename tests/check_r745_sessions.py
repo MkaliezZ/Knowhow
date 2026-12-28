@@ -47,7 +47,7 @@ R767 = {'V098': ('思想政治', 11, 11, 11), 'V217': ('艺术', 93, 10, 12),
 R767_ALTERNATES = {'V206': ('科学', 16, 6, 6)}
 R768 = {'V007': ('体育与健康', 34, 2)}
 R768_ALTERNATES = {'V157': ('科学', 115, 8), 'V158': ('科学', 90, 8), 'V167': ('科学', 105, 4)}
-CURRENT_GAPS = 142
+CURRENT_GAPS = 111
 
 
 def partition():
@@ -307,12 +307,22 @@ def check_coverage(executable, extra_books=()):
             or not tide['reference'].endswith('/rjxx1/59.jpg')
             or (current['grade'], current['topic_grade'], current['pdf']) != (12, 6, 59)):
         raise ValueError('R789 must resolve only V205, keeping the other 142 gaps in order')
-    expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in remaining}
+    # These are the original, paginated curriculum images. A student book on
+    # the same topic cannot satisfy a missing pair in this separate register.
+    curriculum = read(ROOT / 'handoff/R792/pages.json')
+    open_rows = read(ROOT / 'handoff/R792/remaining.json')
+    if ([r['id'] for r in curriculum] != [f'V{n}' for n in range(147, 178)]
+            or [(r['id'], r['topic'], r['name'], r['volume'], r['reference']) for r in curriculum]
+            != [(r['id'], r['topic'], r['edition'], r['volume'], r['reference'])
+                for r in remaining if r['kind'] == 'standard']
+            or open_rows != [r for r in remaining if r['kind'] != 'standard']):
+        raise ValueError('R792 must resolve exactly the 31 original science curriculum entries')
+    expected = {(r['subject'], r['edition'], r['volume'], r['topic']) for r in open_rows}
     actual = set(gaps)
     count = 218 - sum(map(len, (R746, original, new_pages, resolved, later, closed, diagrams,
                                 r763_pages, r764_pages, r766_pages, r767_pages, r768_pages, arts, philosophy,
-                                charter, household, tutorials, ifrs, imf, journal, [current])))
-    if not len(remaining) == len(expected) == len(gaps) == len(actual) == count == CURRENT_GAPS or actual != expected:
+                                charter, household, tutorials, ifrs, imf, journal, [current], curriculum)))
+    if not len(open_rows) == len(expected) == len(gaps) == len(actual) == count == CURRENT_GAPS or actual != expected:
         raise ValueError(f'Expected {count} distinct gaps, got {len(gaps)} CLI rows. '
                          f'Missing: {sorted(expected - actual)[:3]}, extra: {sorted(actual - expected)[:3]}')
 
@@ -328,7 +338,8 @@ def check_coverage(executable, extra_books=()):
                 + resolved + alternates + later + other + closed + diagrams + r763_pages
                 + r764_pages + supplements + r766_pages + readings + r767_pages + annual
                 + r768_pages + science_books + arts + geography + philosophy + charter + accounting
-                + household + reports + tutorials + cloud + companion + ifrs + imf + journal + list(extra_books)):
+                + household + reports + tutorials + cloud + companion + ifrs + imf + journal + curriculum
+                + list(extra_books)):
         book = by_book[row['subject'], row['name'], row['volume']]
         paired = book['with_page_anchored_practice']
         if (row['topic'] in book['missing_practice_topic_ids']

@@ -11,6 +11,8 @@ import subprocess
 import unittest
 from zipfile import ZipFile
 
+from r761_placements import before_r792_bank
+
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R768'
 COURSES = {'V157': '物理', 'V158': '物理', 'V167': '道德与法治'}
@@ -40,6 +42,7 @@ class Workbook(unittest.TestCase):
         for stem in ('physical-education', 'science'):
             data = read(ROOT / f'content/subjects/{stem}.json')
             cls.bank.update((q['id'], q) for q in data['questions'])
+        cls.bank = before_r792_bank(cls.bank)
 
     def test_copies_and_remaining(self):
         copies = ['teacher/' + stem + '.json' for stem in

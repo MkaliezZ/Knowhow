@@ -10,6 +10,8 @@ import subprocess
 import unittest
 from zipfile import ZipFile
 
+from r761_placements import before_r792_bank
+
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R764'
 
@@ -106,7 +108,7 @@ class Workbook(unittest.TestCase):
         self.assertEqual(html.count('<article '), 34)
         self.assertEqual(html.count('class="answer"'), 68)
         raw = json.loads((ROOT / 'content/subjects/science.json').read_bytes())
-        questions = {q['id']: q for q in raw['questions']}
+        questions = before_r792_bank({q['id']: q for q in raw['questions']})
         for r in rows:
             start = html.index(f'<article data-id="{r["组号"]}"')
             card = html[start:html.index('</article>', start)]

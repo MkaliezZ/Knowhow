@@ -19,9 +19,19 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R791 (development)
+## Current status · R792 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R792 Science standards and student books** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R792/Knowhow-R792-handoff.zip) · [Guide](handoff/R792/README.md) · [Practice sets](handoff/R792/review.csv) · [Source pages](handoff/R792/readings.csv) · [Curriculum links](handoff/R792/standards.csv)
+
+**A larger wheel takes less force. How much farther does your hand travel?** Unzip the workbook, open `index.html` and search for `V157`. Compare the two lifting trials. Click “同点对读” to switch to the Grade 6 experiment in `V157B`. Teachers can open `teacher.html` for answers, curriculum scans and textbook pages.
+
+Each of the 31 entries across 19 printed pages of the science curriculum standards now has a basic question and a transfer question. Together with 31 student-book entries, they give **57 sets and 113 distinct questions**. Four new Grade 8 extension questions cover the wheel and axle and pinhole imaging. The full collection now contains **194,723** diagnostic questions.
+
+Two teacher worksheets use the original data. [Hong Kong tides](handoff/R792/tide.md) asks how many observation times the 52 readings in four records represent. [Agricultural water use](handoff/R792/water.md) compares northern and southern China using Tables 9 and 10 of the national water resources bulletin.
+
+[Entries awaiting verification against the original edition](handoff/R792/remaining.csv) fell from 142 to **111**, including a drop from 86 to **55** in STEM. The student editions of [two computing electives](handoff/R792/it.json) are still missing. English and mathematics are unchanged.
 
 **R791 Science practice by textbook page** · [Download the science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R791/Knowhow-R791-handoff.zip) · [Guide](handoff/R791/README.md) · [Textbook pages](handoff/R791/folios.csv) · [Curriculum links](handoff/R791/standards.csv)
 
@@ -29,15 +39,15 @@ The core graph contains **27,434 topics**, **157,048 diagnostic questions** and 
 
 We matched 391 pages across [51 student books](handoff/R791/books.csv). The 580 practice entries yield [355 distinct sets](handoff/R791/review.csv) with 708 existing questions. All [31 primary science sets from R790](handoff/R791/grade-pages.csv) now have page numbers in complete PDFs.
 
-[Ten geography and politics readings](handoff/R791/passages.csv) distinguish original illustrations, reprints and newspaper coverage. The [edition-specific list](handoff/R789/remaining.csv) still has 142 open entries, including 86 in STEM. English and mathematics are unchanged.
+[Ten geography and politics readings](handoff/R791/passages.csv) distinguish original illustrations, reprints and newspaper coverage. The [edition-specific list](handoff/R789/remaining.csv) had 142 open entries in R791, including 86 in STEM. English and mathematics are unchanged.
 
 **R790 Comparing textbook passages** · [Three-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-handoff.zip) · [Grade-matched science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-science.zip) · [Guide](handoff/R790/README.md) · [Books and pages](handoff/R790/readings.csv) · [Curriculum links](handoff/R790/standards.csv)
 
 **14 new sets with 28 questions.** Which method takes less force to lift the same weights? Unzip the workbook, open `index.html` and search for `V157` to compare three readings for each method. In `teacher.html`, check the blank table on [printed page 63 of the Grade 6 science textbook](https://jks-ai.bdfz.net/pdf/ea2350e1-4e35-4e14-8fcf-3d5bfa860542#page=68). The exercise supplies simulated readings. Search for `V173` to switch between two design problems, a hook-and-loop fastener and a model building, without losing your answers.
 
-Seven Grade 6 science books support 24 new questions. Computing and geography add two each, bringing the full collection to **194,719** diagnostic questions. English and mathematics are unchanged.
+Seven Grade 6 science books support 24 new questions. Computing and geography add two each, bringing the R790 collection to **194,719** diagnostic questions. English and mathematics are unchanged.
 
-[Edition-specific gaps](handoff/R789/remaining.csv) remain at 142. Of the 86 STEM entries, 44 refer to web pages, 31 to curriculum standards and one to an observation dataset. The other 10 still need pages from [two computing textbooks edited by Zheng Jun](handoff/R775/it.json). Page numbers from [two earlier books edited by Ying Jikang](handoff/R790/it.json) are recorded separately.
+In R790, the [edition-specific list](handoff/R789/remaining.csv) had 142 gaps. Of the 86 STEM entries, 44 refer to web pages, 31 to curriculum standards and one to an observation dataset. The other 10 still need pages from [two computing textbooks edited by Zheng Jun](handoff/R775/it.json). Page numbers from [two earlier books edited by Ying Jikang](handoff/R790/it.json) are recorded separately.
 
 **Science practice for Grades 1–6.** Each of the [31 science topics](handoff/R790/grades.csv) has a student textbook and a question pair at its assigned grade. Unzip the science workbook, open `index.html` and search by grade (e.g. `4年级`). Teachers can check [textbook and curriculum sources by page](handoff/R790/grade-sources.csv). The science workbook contains 31 sets with 62 questions. Five sets also appear in the three-subject workbook. Together the workbooks contain 40 distinct sets and 80 questions.
 
@@ -559,6 +569,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R792 handoff](handoff/R792/README.md) · [Science standards and student books](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R792/Knowhow-R792-handoff.zip) · [Source pages](handoff/R792/readings.csv) · [Curriculum links](handoff/R792/standards.csv) · [Open entries](handoff/R792/remaining.csv)
 - [R791 handoff](handoff/R791/README.md) · [Science practice by textbook page](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R791/Knowhow-R791-handoff.zip) · [Scans and PDFs](handoff/R791/folios.csv) · [Question sets](handoff/R791/review.csv) · [Curriculum links](handoff/R791/standards.csv)
 - [R790 handoff](handoff/R790/README.md) · [Three-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-handoff.zip) · [Grade-matched science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-science.zip) · [Question sets](handoff/R790/review.csv) · [Books and pages](handoff/R790/readings.csv) · [Curriculum links](handoff/R790/standards.csv)
 - [R789 handoff](handoff/R789/README.md) · [Geography electives and science practice](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R789/Knowhow-R789-handoff.zip) · [Question sets](handoff/R789/review.csv) · [Scans and printed pages](handoff/R789/folios.csv) · [Curriculum links](handoff/R789/standards.csv)

@@ -19,6 +19,7 @@ def groups(rows):
     if [r['id'] for r in rows] != CODES:
         raise ValueError('科学题组应为 V147 至 V177')
     topics, bank, standards = BASE['curriculum']('science')
+    before_r792 = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['before_r792']
     original = {s['id']: s for s in BASE['read'](HERE.parent / 'R747/standards.json')}
     records, used = [], set()
     for row in rows:
@@ -27,7 +28,7 @@ def groups(rows):
         grade, leaf = int(row['grade']), int(row['leaf'])
         printed = [int(n) for n in row['printed'].split('、')]
         book = topic['editions'][int(row['index'])]
-        supplement, = [e for e in topic['editions'] if e['name'] == src['edition']]
+        supplement, = [e for e in before_r792(topic) if e['name'] == src['edition']]
         ids = [row['basic'], row['transfer']]
         pair = [bank[q] for q in ids]
         clause, = [c for c in standards['moe-science-2025'] if c['section'] == row['section']]

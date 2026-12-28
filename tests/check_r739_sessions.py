@@ -15,10 +15,20 @@ from check_r728_sessions import submit
 from check_r729_sessions import reject
 from check_r731_sessions import saved
 from page_reference import has_page
+from r761_placements import before_r792
 
 
 BATCH = ROOT / 'handoff/R739'
 SCIENCE_PAGES = read(ROOT / 'content/textbooks/science-pages.json')
+
+
+def exact_science_page(topic, index):
+    """Only the indexed scans and the exact R792 curriculum pairs are eligible."""
+    if topic['subject'] != '科学':
+        return False
+    entry = topic['editions'][index]
+    return bool(entry.get('diagnostic_questions') and has_page(entry)
+                and (entry['reference'] in SCIENCE_PAGES or before_r792(topic)[index] != entry))
 
 
 def records():
@@ -106,8 +116,8 @@ def start(api, owner, scope, choice, index, book, other, bank):
             or [item['id'] for item in found['items']] != [key]):
         raise ValueError(f'{key}: incorrect public chapter or search result')
     base = f'learners/{owner}/diagnoses'
-    # The original chapter route remains valid alongside R791's exact science selector.
-    exact = detail['topic']['subject'] == '科学' and book['reference'] in SCIENCE_PAGES
+    # The original chapter route remains valid alongside exact science selectors.
+    exact = exact_science_page(detail['topic'], index)
     if exact != (index in detail['practice_pages']):
         raise ValueError(f'{key}: incorrect exact-page eligibility')
     if not exact:

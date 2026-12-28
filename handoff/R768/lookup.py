@@ -57,7 +57,8 @@ def documents(base):
     records = rows(base['read'])
     subject = base['read'](HERE.parents[1] / 'content/subjects/science.json')
     title = {t['id']: t['title'] for t in subject['topics']}
-    questions = {q['id']: q for q in subject['questions']}
+    restore = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['before_r792_bank']
+    questions = restore({q['id']: q for q in subject['questions']})
     cards = []
     headers = list(records[0])
     results = [headers]

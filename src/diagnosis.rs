@@ -154,17 +154,18 @@ pub(crate) fn practice_entries(
 ) -> impl Iterator<Item = (usize, &Edition)> {
     let compulsory = (1..=9).contains(&topic.grade);
     topic.editions.iter().enumerate().filter(move |(_, page)| {
-        // A lesson can contain multiple pairs. Only enable exact science
-        // selection for pages matched to the same book in the scan index.
+        // A science curriculum image is a source in its own right. It has no
+        // student-book PDF and must still pass the fixed-page and pair checks.
         let eligible = match topic.subject.as_str() {
             "数学" | "英语" => true,
             "科学" => {
                 kind == PracticeKind::Page
-                    && page
-                        .reference
-                        .as_deref()
-                        .and_then(crate::science_pages::lookup)
-                        .is_some()
+                    && (page.name == "Knowhow 义教科学课标补充"
+                        || page
+                            .reference
+                            .as_deref()
+                            .and_then(crate::science_pages::lookup)
+                            .is_some())
             }
             _ => false,
         };
@@ -944,11 +945,18 @@ mod tests {
     fn page_practice_only_draws_from_the_selected_record() {
         let graph = Catalog::embedded().unwrap();
         let mut counts = BTreeMap::new();
+        let mut science_standards = 0;
         for topic in graph.topics.values() {
             for (_, page) in practice_entries(topic, PracticeKind::Page) {
                 if topic.subject == "科学" {
                     let reference = page.reference.as_deref().unwrap();
-                    assert!(crate::science_pages::lookup(reference).is_some());
+                    if page.name == "Knowhow 义教科学课标补充" {
+                        assert!(reference.ends_with(".webp"));
+                        assert!(crate::science_pages::lookup(reference).is_none());
+                        science_standards += 1;
+                    } else {
+                        assert!(crate::science_pages::lookup(reference).is_some());
+                    }
                 } else {
                     assert!(matches!(topic.subject.as_str(), "数学" | "英语"));
                 }
@@ -987,6 +995,7 @@ mod tests {
                 assert!(counts[&(subject, grade)] > 0);
             }
         }
+        assert_eq!(science_standards, 31);
         assert!((1..=9).all(|grade| counts.get(&("科学", grade)).is_some_and(|n| *n > 0)));
         eprintln!("Grade-expanded practice records {:?}", counts);
     }

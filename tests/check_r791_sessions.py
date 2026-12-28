@@ -12,23 +12,29 @@ from check_r728_sessions import submit
 from check_r729_sessions import check_entry, reject
 from check_r731_sessions import saved
 from check_r739_sessions import reject_answer
+from r761_placements import before_r792
 
 
 def verify_topic(api, topic, pages):
     key = topic['id']
     detail = api('topics/' + key)
-    mapped, selectors = {}, []
+    mapped, selectors, registered = {}, [], []
+    previous = before_r792(topic)
     for index, entry in enumerate(topic['editions']):
         ref = entry.get('reference')
-        if ref not in pages:
+        if entry != previous[index]:
+            # R792's curriculum sources belong in the live picker only.
+            registered.append(index)
+        elif ref not in pages:
             continue
-        if entry['reader'] != pages[ref]['url']:
-            mapped[ref] = pages[ref]
-        if entry.get('diagnostic_questions'):
-            selectors.append(index)
+        else:
+            if entry['reader'] != pages[ref]['url']:
+                mapped[ref] = pages[ref]
+            if entry.get('diagnostic_questions'):
+                selectors.append(index)
         if detail['topic']['editions'][index] != entry:
             raise ValueError(f'{key}: book or image changed at {index}')
-    if (detail.get('science_pages', {}) != mapped or detail['practice_pages'] != selectors
+    if (detail.get('science_pages', {}) != mapped or detail['practice_pages'] != sorted(selectors + registered)
             or detail['practice_sections'] or ('science_pages' in detail) != bool(mapped)):
         raise ValueError(f'{key}: wrong page links or selectors')
     return selectors
@@ -82,7 +88,7 @@ def run(executable):
                     raise ValueError(f'{code}: incorrect saved result after restart')
                 answers.add(paused['next']['id'])
         saved(directory, sessions)
-    if refs != pages.keys() or not sessions:
+    if refs != pages.keys() or (len(sessions), len(pairs)) != (580, 355):
         raise ValueError('Unused sources or missing science sessions')
     print(f'R791 OK · {len(refs)} image links, {len(pairs)} distinct pairs, '
           f'{len(sessions)} resumptions, {2 * len(sessions)} graded answers')

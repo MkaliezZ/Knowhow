@@ -11,7 +11,7 @@ import re
 import unittest
 from zipfile import ZipFile
 
-from r761_placements import additions
+from r761_placements import additions, before_r792_bank
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,6 +45,7 @@ class Workbook(unittest.TestCase):
             cls.topics.update({t['id']: t for t in subject['topics']})
             cls.bank.update({q['id']: q for q in subject['questions']})
             cls.standards.update(json.loads((ROOT / 'content/standards' / (stem + '.json')).read_bytes()))
+        cls.bank = before_r792_bank(cls.bank)
         for name in ('pages', 'reuse', 'bridges'):
             for item in json.loads(cls.files['teacher/' + name + '.json']):
                 cls.sources[tuple(item['questions'])] = item

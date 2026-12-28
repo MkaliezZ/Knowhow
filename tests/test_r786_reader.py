@@ -8,6 +8,8 @@ import subprocess
 import unittest
 from zipfile import ZipFile
 
+from r761_placements import before_r792_bank
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'handoff/R786'
@@ -60,6 +62,8 @@ class Readers(unittest.TestCase):
             source = json.loads((ROOT / f'content/subjects/{stem}.json').read_bytes())
             topics = {t['id']: t for t in source['topics']}
             bank = {q['id']: q for q in source['questions'] if not q.get('preview')}
+            if stem == 'science':
+                bank = before_r792_bank(bank)
             for row in self.teacher:
                 if row['subject'] != subject:
                     continue

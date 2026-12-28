@@ -3,6 +3,7 @@ import argparse
 import json
 from html import escape
 from pathlib import Path
+from runpy import run_path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
@@ -93,7 +94,8 @@ def restore_r745(topics, standards, selections):
 def render():
     data = load(ROOT / "content/subjects/science.json")
     topics = {t["id"]: t for t in data["topics"]}
-    questions = {q["id"]: q for q in data["questions"]}
+    restore = run_path(str(ROOT / "tests/r761_placements.py"))["before_r792_bank"]
+    questions = restore({q["id"]: q for q in data["questions"]})
     standards = load(ROOT / "content/standards/science.json")
     original = {r["id"]: r for r in load(HERE.parent.parent / "R740/remaining.json")}
     selections = load(HERE / "alternates.json")

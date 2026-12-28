@@ -1,0 +1,49 @@
+{
+  "id": "V043",
+  "date": "2025-05-03",
+  "reference": "https://www.mofa.go.jp/press/release/pressite_000001_01228.html#maincontents",
+  "sources": [
+    {
+      "file": "geo/V043old.html",
+      "url": "https://web.archive.org/web/20251101104317id_/https://www.mofa.go.jp/press/release/pressite_000001_01228.html",
+      "sha256": "6262e3403781fb4bc271240af65bcdc0b174369f0bdb6e91597410cf4ba0bf86",
+      "bytes": 16380,
+      "lines": [
+        135,
+        137
+      ],
+      "reciprocal_link": "/mofaj/press/release/pressit_000001_02097.html",
+      "paragraph_sha256": [
+        "be2f9a11ddff44164e3577c3a6a1748aa4efb95b903c870586b35ded9a5de9d3",
+        "c94c3c034a03752d684c517552e25cc6387fcf998f4e11c716760313cb58bd2e"
+      ],
+      "language": "en",
+      "original": "https://www.mofa.go.jp/press/release/pressite_000001_01228.html"
+    },
+    {
+      "file": "geo/V043jp-old.html",
+      "url": "https://web.archive.org/web/20250504154612id_/https://www.mofa.go.jp/mofaj/press/release/pressit_000001_02097.html",
+      "sha256": "74ae5147b99faccba0eeb71b9e335c3ab16f270c9b9f60e1591d4b9d1b79e4e3",
+      "bytes": 20508,
+      "lines": [
+        137,
+        138
+      ],
+      "reciprocal_link": "/press/release/pressite_000001_01228.html",
+      "paragraph_sha256": [
+        "485de29b9d5a97eea58fbe2224a21a0e5f4eaf8b3364d34a23d3b7055c35b89f",
+        "c19c306309eca4f933f673fff1ac399025278fd679cf1bedab70e073f40b95a7"
+      ],
+      "language": "ja",
+      "original": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_02097.html"
+    }
+  ],
+  "printed": null,
+  "pdf": null,
+  "normalization": "按存档源文件行号取正文，去除标签及首尾空白，解码 HTML 实体后对 UTF-8 文本计算 SHA-256。",
+  "finding": "外务省英、日文页相互链接。对日方所述事件，英文第一段写中午前后，日文第一段写正午过后，无法据此确定到分钟。两种文字均将交涉置于当日下午。存档日期与公告日期分别记录。",
+  "counts_as_original_page": false,
+  "publisher": "日本外务省",
+  "comparison": "以两种语言的第一段核对事发日期和约略时间，第二段核对交涉日期。两版出自同一发布机构，同一方的陈述只计一次。另参阅 V038 中方发布的文件。",
+  "context": "https://www.mfa.gov.cn/wjdt_674879/sjxw_674887/202505/t20250504_11615424.shtml#News_Body_Txt_A"
+}

@@ -87,6 +87,7 @@ def selections():
 
 def workbook():
     groups, bank = selections()
+    bank = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['before_r792_bank'](bank)
     ordered = sorted(groups, key=lambda p: (p['grade'], p['subject'], p['id']))
     answers = BASE['WEB']['BASE']['answer_rows'](ordered, bank)
     table = [('组号 登记号 科学知识点 登记年级 补充材料定位 课标书影 类型 配题学科 教材年级 知识点主年级 版本 册次 '

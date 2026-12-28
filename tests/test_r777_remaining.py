@@ -6,6 +6,7 @@ import unittest
 from urllib.parse import quote
 
 from check_r745_sessions import ROOT, read, remaining_r777
+from r761_placements import before_r792
 
 
 HERE = ROOT / 'handoff/R777'
@@ -75,7 +76,7 @@ class Remaining(unittest.TestCase):
         repair, = [r for r in read(HERE.parent / 'R747/corrections.json') if r['id'] == 'V162']
         topics = read(ROOT / 'content/subjects/science.json')['topics']
         topic, = [t for t in topics if t['id'] == row['topic']]
-        entry, = [e for e in topic['editions'] if (e['name'], e['volume']) == (row['edition'], row['volume'])]
+        entry, = [e for e in before_r792(topic) if (e['name'], e['volume']) == (row['edition'], row['volume'])]
         self.assertEqual(entry, dict(repair['after'], name=repair['name'], volume=repair['volume'], grade=4))
         self.assertEqual((topic['grade'], entry['reference']), (4, CURRENT))
         self.assertIn('印刷第49页 · 5.6 ⑧', entry['location'])

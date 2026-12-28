@@ -12,7 +12,7 @@ from archive_placements import (SCIENCE_CORRECTION, SCIENCE_REFERENCES, before_r
                                 current_tide_entry)
 from export_core_practice import safe
 from page_reference import has_page
-from r761_placements import before_r767, before_r783, before_r788
+from r761_placements import before_r767, before_r783, before_r788, before_r792, before_r792_bank
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,6 +54,7 @@ class VolumeReview(unittest.TestCase):
             cls.topics.update((t['id'], t) for t in data['topics'] if t['id'] in topics)
             cls.edges.update(((e['prerequisite'], e['unlocks']), e) for e in data['links']
                              if e['prerequisite'] in topics and e['unlocks'] in topics)
+        cls.bank = before_r792_bank(cls.bank)
 
     def test_manifest_and_embedded_evidence(self):
         self.assertEqual(self.state['sha256'], sha256(ARCHIVE.read_bytes()).hexdigest())
@@ -145,6 +146,8 @@ class VolumeReview(unittest.TestCase):
                                'V196', 'V197', 'V198', 'V202', 'V203'):
                 # Undo R783's seven catalogue locators and R786's five platform locators.
                 topic = dict(topic, editions=before_r783(topic))
+            elif 'V147' <= row['id'] <= 'V177':
+                topic = dict(topic, editions=before_r792(topic))
             elif row['subject'] == '思想政治':
                 topic = dict(topic, editions=before_r788(topic))
             if row['id'] == 'V086':

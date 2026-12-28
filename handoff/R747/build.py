@@ -30,9 +30,11 @@ def index(name):
 
 
 def records():
+    archive = runpy.run_path(str(ROOT / 'tests/r761_placements.py'))
+    before_r792 = archive['before_r792']
     data = read(ROOT / 'content/subjects/science.json')
     topics = {t['id']: t for t in data['topics']}
-    bank = {q['id']: q for q in data['questions']}
+    bank = archive['before_r792_bank']({q['id']: q for q in data['questions']})
     live = read(ROOT / 'content/standards/science.json')
     old = index('../R745/science/alternates')
     edits, changes = index('placements'), index('mappings')
@@ -51,7 +53,7 @@ def records():
             if edit['topic'] != key or edit['questions'] != ids or not edit['before'].items() <= entry.items():
                 raise ValueError(f'{code} original placement changed')
             entry.update(edit['after'])
-        source, = [e for e in topic['editions'] if (e['name'], e['volume']) ==
+        source, = [e for e in before_r792(topic) if (e['name'], e['volume']) ==
                    (original['edition'], original['volume'])]
         target = changes.get(code, selection)
         clause, = [c for c in live[pair['standard']] if c['section'] == pair['section']]

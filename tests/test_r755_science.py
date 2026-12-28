@@ -8,6 +8,7 @@ import unittest
 from zipfile import ZipFile
 
 from page_reference import has_page, page_numbers
+from r761_placements import before_r792
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,7 +53,7 @@ class PrimaryScienceR755(unittest.TestCase):
                 self.assertEqual((row['topic'], row['title']), (topic['id'], topic['title']))
                 self.assertEqual((row['topic_grade'], topic['grade'], row['grade'], row['end_grade']),
                                  (main, main, grade, grade))
-                original = topic['editions'][0]
+                original = before_r792(topic)[0]
                 self.assertEqual((original['name'], original['volume'], original['reference']),
                                  (gap['edition'], gap['volume'], gap['reference']))
                 self.assertFalse(original.get('diagnostic_questions'))

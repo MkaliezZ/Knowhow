@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R791 按科学教材原页选练](../R791/README.md)。运行 `python -B handoff/R791/verify.py`、`python -B handoff/R791/build.py` 及 `python -B tests/check_r791_sessions.py target/release/jenny-knowledge.exe`，验证 580 处原始入口。核对平台原图、整册链接及同页同题的显示。
+> 当前主分支先读 [R792 科学课标与学生用书对读](../R792/README.md)。运行 `python -B handoff/R792/build.py`、`node tests/check_r792_ui.js` 和 `python -B tests/check_r792_sessions.py target/release/jenny-knowledge.exe`。核对 31 处课标原页的按页和按章节选题、重启续答及 124 次判分。检查 V157 与 V157B 的年级和原页。
+
+> 上一批见 [R791 按科学教材原页选练](../R791/README.md)。运行 `python -B handoff/R791/verify.py`、`python -B handoff/R791/build.py` 及 `python -B tests/check_r791_sessions.py target/release/jenny-knowledge.exe`，验证 580 处原始入口。核对平台原图、整册链接及同页同题的显示。
 
 > 上一批见 [R790 原页对读与跨册练习](../R790/README.md)。执行 `python -B handoff/R790/build.py` 和 `python -B tests/check_r790_sessions.py target/release/jenny-knowledge.exe`。核对 14 组 28 题、15 次重启续答及 V020 的两个适用年级。抽查 V173 与 V173B 切换后的作答记录。
 

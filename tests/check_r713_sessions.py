@@ -206,8 +206,11 @@ def science_members(topics, previous):
     for key, e in previous:
         if e not in topics[key]['editions']:
             raise ValueError(f'Original chapter changed for {key}')
-        scopes.add((e.get('grade', topics[key]['grade']), e['name'], e['volume'],
-                    e.get('chapter', e.get('unit', topics[key]['unit']))))
+        # The R713 curriculum selections refer to units. R792 added distinct
+        # chapter names for the exact page routes without retiring these units.
+        unit = e.get('unit', topics[key]['unit'])
+        label = unit if e['name'] == 'Knowhow 义教科学课标补充' else e.get('chapter', unit)
+        scopes.add((e.get('grade', topics[key]['grade']), e['name'], e['volume'], label))
     members = defaultdict(set)
     exact = set()
     assigned = defaultdict(set)
@@ -241,7 +244,7 @@ def old_chapters(topics):
                   for k, t in topics.items() if t['subject'] == SCIENCE}
     # Validate the original 57 scopes before applying the single R747 merge.
     key = SCIENCE_CORRECTION['topic']
-    topics = {**after_r758, key: before_r747_science(topics[key])}
+    topics = {**after_r758, key: before_r747_science(after_r758[key])}
     previous = [(c['topic'], c['previous']) for c in read(BATCH / 'changes.json')]
     deferred = read(BATCH / 'deferred.json')
     if (any(e.get('diagnostic_questions') for _, e in previous)
@@ -291,15 +294,16 @@ def old_chapters(topics):
             {1: 10, 2: 13, 3: 20, 4: 21, 5: 15, 6: 19, 8: 2, 12: 1}
             or Counter(map(len, assigned.values())) != {2: 18}):
         raise ValueError('Unexpected science chapter membership after R758')
-    books = live[tide]['editions']
     current = [(k, live[k]['editions'][after_r758[k]['editions'].index(e)]) for k, e in current]
-    obs = books[2]
-    chapter = (obs['grade'], obs['name'], obs['volume'], obs['chapter'])
-    if (chapter, tide) in assigned:
-        raise ValueError('R713 did not yet bind a pair to the observation table')
-    assigned[chapter, tide] = set(obs['diagnostic_questions'])
+    for index, expected in ((2, [tide + '.quarry-bay-hourly-' + n for n in ('01', '02')]),
+                            (1, [tide + '.r789-v205-' + mode for mode in ('basic', 'transfer')])):
+        book = live[tide]['editions'][index]
+        chapter = (book['grade'], book['name'], book['volume'], book['chapter'])
+        if (chapter, tide) in assigned or book['diagnostic_questions'] != expected:
+            raise ValueError('Changed R767 observation or R789 diagram pair')
+        assigned[chapter, tide] = set(expected)
     if science_members(live, current) != (scopes, members, exact, assigned):
-        raise ValueError('Only the R767 observation pair may change the original chapter pools')
+        raise ValueError('Only the R767 and R789 tide pairs may change the original chapter pools')
     return members, assigned
 
 
