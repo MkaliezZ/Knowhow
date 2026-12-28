@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技术与工程 · @@view@@版 · Knowhow</title>
+<link rel="stylesheet" href="reader.css">
+<header><small>Knowhow　/　R804　/　@@view@@版</small>
+<h1>技术与工程原页选练</h1>
+<p>从学生书查练习，或从 2025 年修订课标回到教材。核对原件需要联网。</p></header>
+<main>
+<div id="filters">
+<label>查找范围<select id="mode"><option value="book">按教材查</option><option value="rule">按课标查</option></select></label>
+<label id="source-label"><span>册次</span><select id="volume"></select></label>
+<label>印刷页<input type="number" id="page" min="1" step="1" placeholder="含续页"></label>
+<label>编号、标题或题号<input type="search" id="search" placeholder="例如 B108"></label>
+<label class="check"><input type="checkbox" id="only"> 只看有题项</label>
+<button id="reset">重置</button>
+</div>
+<p role="status" id="status"></p>
+<div class="layout" id="layout">
+<aside><label>选择条目<select id="pick" size="11"></select></label>
+<p>试试教材第 82 页的路径规划，或切换到课标，在第 28 页查跨页要求。</p></aside>
+<article>
+<div id="reference"></div>
+<label id="topic-label">知识点<select id="topic"></select></label>
+<section id="lesson"></section>
+<div id="controls"><button id="print">打印本组</button> <button id="clear">清空作答</button>
+<small>更改筛选条件或切换条目会清空作答。答案只保留在当前页面。</small></div>
+<div id="quiz"></div>
+<div id="routes"></div>
+</article>
+</div>
+</main>
+<script src="data.js"></script>
+<!--keys-->
+<script src="reader.js"></script>
+</html>

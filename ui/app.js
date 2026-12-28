@@ -194,7 +194,14 @@ function passageLinks(parent, passage) {
   for (const page of passage.supplements) append('补读', page);
 }
 
-const seniorBooks = new Set(['物理', '化学', '地理', '生物']);
+const seniorBooks = new Set(['物理', '化学', '地理', '生物', '技术与工程']);
+
+// These ten page anchors and the old platform reader point to one restricted file.
+function engineeringWarning(topic, entry) {
+  return topic.subject === '技术与工程'
+    && entry.reader === 'https://v2.ykt.cbern.com.cn/65/document/d3d40d32a1bf11ec9c6bfa20200f090a/pdf.pdf'
+    && entry.reference?.startsWith(entry.reader + '#page=') ? '（上次访问受限）' : '';
+}
 
 function bookFolio(page) {
   if (page.printed === 0 && page.note?.startsWith('卷末独立图版')) return '卷末独立图版 · 元素周期表';
@@ -203,9 +210,10 @@ function bookFolio(page) {
   return '第 ' + page.printed + ' 页';
 }
 
-function physicsReading(parent, entry, page, inPicker = false) {
+function physicsReading(parent, entry, page, inPicker = false, warning = '') {
   if (!page) return;
   if (page.note) parent.append(element('span', page.note, 'it-note'));
+  if (warning) parent.append('请打开已核对的整册 PDF。');
   const label = /未印页码|图面上不可辨/.test(page.note)
     ? (page.note.includes('目录') ? '目录与邻页定位' : '相邻定位')
     : (page.pdf ? '正文印刷' : '书影');
@@ -231,6 +239,11 @@ function physicsReading(parent, entry, page, inPicker = false) {
     parent.append(number);
   } else {
     addLink(page.url, number);
+  }
+  if (page.continuation) {
+    const next = page.continuation;
+    parent.append(' · ');
+    addLink(next.url, element('strong', `续页 · 印刷第 ${next.printed} 页（PDF ${next.pdf}）`));
   }
   const image = page.scan?.match(/\/image\/(\d+)\.jpg$/);
   if (image && !shown(page.scan) && page.scan !== page.url) {
@@ -340,7 +353,8 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     if (curriculum && entry.grade > topic.grade) {
       note.append(`。这是${entry.grade}年级拓展题，知识点从${topic.grade}年级开始学习。`);
     }
-    const source = element('a', curriculum ? '查看课标原页' : fixed ? '核对原页' : '查看参考资料');
+    const warning = engineeringWarning(topic, entry);
+    const source = element('a', curriculum ? '查看课标原页' : fixed ? '核对原页' + warning : '查看参考资料');
     source.href = entry.reference;
     source.target = '_blank';
     source.rel = 'noopener noreferrer';
@@ -349,7 +363,7 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     const pdf = fixed && !reading && sciencePdf(topic, entry, sciencePages);
     if (pdf) note.append(' · ', pdf);
     if (it) itReading(note, entry, bookPages?.[index]);
-    if (reading) physicsReading(note, entry, reading, true);
+    if (reading) physicsReading(note, entry, reading, true, warning);
     if (secondary) {
       if (topic.grade > (entry.grade ?? topic.grade)) {
         note.append(' · 知识点主年级为 ' + topic.grade + ' 年级，建议在该年级复习。');
@@ -483,6 +497,7 @@ async function select(id, updateHash = true, pick = null) {
   }
   let matched = false;
   const bookPages = topic.subject === '物理' ? result.physics_pages
+    : topic.subject === '技术与工程' ? result.engineering_pages
     : topic.subject === '化学' ? result.chemistry_pages
     : topic.subject === '地理' ? result.geography_pages
     : topic.subject === '生物' ? result.biology_pages
@@ -514,7 +529,8 @@ async function select(id, updateHash = true, pick = null) {
     if (edition.reference) {
       const reading = topic.subject !== '信息科技' && bookPages?.[index];
       const pdf = !reading && sciencePdf(topic, edition, result.science_pages);
-      const link = pdf && pdf.href === edition.reader ? pdf : element('a', edition.reader ? label + ' · 平台阅读' : label);
+      const warning = engineeringWarning(topic, edition);
+      const link = pdf && pdf.href === edition.reader ? pdf : element('a', edition.reader ? label + ' · 平台阅读' + warning : label);
       if (link === pdf) link.prepend(label, ' · ');
       else {
         link.href = edition.reader || edition.reference;
@@ -523,14 +539,14 @@ async function select(id, updateHash = true, pick = null) {
       location.append(link);
       if (edition.reader && edition.reader !== edition.reference) {
         const catalogue = itPage?.note && edition.location.includes('目录') && !edition.diagnostic_questions?.length;
-        const original = element('a', catalogue ? '打开目录' : '打开原页');
+        const original = element('a', catalogue ? '打开目录' : '打开原页' + warning);
         original.href = edition.reference;
         original.referrerPolicy = 'no-referrer';
         location.append(' · ', original);
       }
       if (pdf && link !== pdf) location.append(' · ', pdf);
       if (itPage) itReading(location, edition, itPage);
-      if (reading) physicsReading(location, edition, reading);
+      if (reading) physicsReading(location, edition, reading, false, warning);
       if (reading && seniorBooks.has(topic.subject)) seniorExercises(location, topic, edition, textbooks, bookPages);
       const passage = result.reading_pages?.[index];
       if (passage) passageLinks(location, passage);

@@ -14,6 +14,15 @@ pub(crate) struct Page {
     note: Option<String>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     scan: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    continuation: Option<Continuation>,
+}
+
+#[derive(Deserialize, Serialize)]
+struct Continuation {
+    printed: u16,
+    pdf: u16,
+    url: String,
 }
 
 #[derive(Deserialize)]
@@ -80,6 +89,10 @@ static SHARED: LazyLock<BTreeMap<String, BTreeSet<String>>> = LazyLock::new(|| {
 
 /// Keep the book grade separate from the grade at which the topic is taught.
 pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
+    static ENGINEERING: LazyLock<Index> = LazyLock::new(|| {
+        serde_json::from_str(include_str!("../content/textbooks/engineering-pages.json"))
+            .expect("读取高中技术与工程原页索引失败")
+    });
     static PHYSICS: LazyLock<Index> = LazyLock::new(|| {
         serde_json::from_str(include_str!("../content/textbooks/physics-pages.json"))
             .expect("读取初中物理原页索引失败")
@@ -123,6 +136,7 @@ pub(crate) fn lookup(topic: &Topic, entry: &Edition) -> Option<&'static Page> {
     let reference = entry.reference.as_deref()?;
     let grade = entry.grade.unwrap_or(topic.grade);
     match (topic.subject.as_str(), grade) {
+        ("技术与工程", 10..=12) => ENGINEERING.get(reference),
         ("物理", 8 | 9) => match SHARED.get(&topic.id) {
             Some(refs) if refs.contains(reference) => CORE.physics.get(reference),
             Some(_) => None,

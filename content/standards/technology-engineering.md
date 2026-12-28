@@ -1,13 +1,13 @@
 # 普通高中技术与工程的课标与教材依据
 
-教育部课程教材研究所已组织实施《普通高中技术与工程课程标准日常修订版（2017 年版 2025 年修订）》的专题培训。Knowhow 使用现行学科名「技术与工程」。本次取得了修订组署名解读，以及人民教育出版社公开的上一版课标整件。两种材料分别登记。[课程教材研究所专题解读活动](https://www.ictr.edu.cn/curriculum_reform/ke/detail/6046.html) · [修订组署名解读](https://www.sohu.com/a/967535545_443696)
+教育部课程教材研究所已组织实施《普通高中技术与工程课程标准日常修订版（2017 年版 2025 年修订）》的专题培训。Knowhow 使用现行学科名「技术与工程」。[2025 年修订本整件](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf)由[浉河区教学教研信息化中心](https://shjyxxzx.tianyuyun.com/index.php?r=space/org/content/view&sid=83b0fc096649400b87cdf4a44ae65da4&id=4417440&cid=552112)转发。现按原件的模块、编号和印刷页核对题号，保留 2020 年修订本及修订组解读的原始来源。[课程教材研究所专题解读活动](https://www.ictr.edu.cn/curriculum_reform/ke/detail/6046.html) · [修订组署名解读](https://www.sohu.com/a/967535545_443696)
 
 | 依据与范围 | 知识点 | 基础题 | 迁移题 |
 | --- | ---: | ---: | ---: |
 | 2020 年修订版必修《技术与设计 1》，9 条编号内容要求和 1 项模块学业要求 | 9 | 18 | 18 |
 | 2020 年修订版必修《技术与设计 2》，10 条编号内容要求和 1 项模块学业要求 | 12 | 21 | 19 |
 | 2020 年修订版选择性必修技术与工程系列，26 条编号内容要求和 3 项学业要求 | 30 | 37 | 34 |
-| 2025 年修订组解读明确列出的 10 项内容主题，待查正式原件编号、页码和模块归属 | 10 | 13 | 13 |
+| 原按 2025 年修订组解读编写的 10 项主题，现已核到正式条款 | 10 | 13 | 13 |
 | 合计 | 61 | 89 | 84 |
 
 全科 61 个在库知识点共有 173 道诊断题，每个点都能按同一教材页选到基础题和迁移题。上表按知识点原归属统计，2025 年修订组解读中的主题另列。课堂操作、制图和实际交付须另行观察。
@@ -20,14 +20,14 @@
 | --- | --- | --- | --- |
 | 必修 技术与设计1 | [第 3 页](https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/10.jpg) | 把产品用途改写成可核查的任务 | [2020 年修订版内容要求（1）](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=19) |
 | 必修 技术与设计1 | [第 11 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/18.jpg) | 比较照明维护与耗电变化 | [2020 年修订版内容要求（2）](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=19) |
-| 必修 技术与设计1 | [第 22 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/29.jpg) | 以机场周边生境改造为背景，比较工程前后及对照区记录 | 修订组解读主题，正式条款待核 |
+| 必修 技术与设计1 | [第 22 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/29.jpg) | 以机场周边生境改造为背景，比较工程前后及对照区记录 | [2025 年修订版技术与工程设计1（2），印刷第 11–12 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=14) |
 | 必修 技术与设计1 | [第 64 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/71.jpg) | 从投射方向核对视图及共有尺寸 | [2020 年修订版内容要求（7）](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=20) |
 | 必修 技术与设计1 | [第 119 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/126.jpg) | 核对平板轮廓、槽口与逐件公差 | [2020 年修订版内容要求（6）](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=20) |
 | 必修 技术与设计1 | [第 155 页](https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/b0c8beb3-8e91-4e1a-b785-9dcd7a3d1e51.t/zh-CN/1787023166738/transcode/image/162.jpg) | 区分性能证据、图样来源和使用许可 | [2020 年修订版内容要求（9）](https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517520410285510.pdf#page=20) |
-| 选择性必修1 电子控制技术 | [第 55 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/62.jpg) | 由传感器重复性及偏差迁移到灌溉测量与样点代表性 | 修订组解读主题，正式条款待核 |
-| 选择性必修1 电子控制技术 | [第 87 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/94.jpg) | 按平台特点及题设的恢复、维修和供电要求选型 | 修订组解读主题，正式条款待核 |
+| 选择性必修1 电子控制技术 | [第 55 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/62.jpg) | 由传感器重复性及偏差迁移到灌溉测量与样点代表性 | [2025 年修订版现代农业技术与工程（3）、（5），印刷第 50–51 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=53) |
+| 选择性必修1 电子控制技术 | [第 87 页](https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/983a74e8-e3a3-476c-8924-22d772d9ddf8.t/zh-CN/1787023167247/transcode/image/94.jpg) | 按平台特点及题设的恢复、维修和供电要求选型 | [2025 年修订版电子控制技术与工程（9），印刷第 24 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=27) |
 
-《电子控制技术》第 55 页说明传感器特性。根区取样、比较用水量和判断远端供水是高三知识点的原创迁移任务，可由高二教材入口查阅。第 87 页介绍微控制器平台，维修时限和功耗数据由题目给出。《技术与设计1》第 22 页的工程案例引出成效评价，练习使用自拟数据。以上三组保留课程修订组解读的主题登记，正式课标编号、页码与模块归属仍待核实。
+《电子控制技术》第 55 页说明传感器特性。根区取样、比较用水量和判断远端供水是高三知识点的原创迁移任务，可由高二教材入口查阅。第 87 页介绍微控制器平台，维修时限和功耗数据由题目给出。《技术与设计1》第 22 页的工程案例引出成效评价，练习使用自拟数据。以上三组保留原始主题登记。新版条款按每道题的内容核对，例如电子控制平台第 87 页两题对应 S040，该知识点下另外两道题还对应 S042。
 
 [人教版电子控制技术与机器人选练](../textbooks/technology-engineering-pep-electronic-and-robot-practice.md)另列两册原有的各 10 项活动。
 
@@ -68,43 +68,41 @@ PDF 页序比印刷页大 8。条款编号、印刷页码及逐题归属见机�
 
 人教版选择性必修 3《工程设计基础》四章已有 11 项定向选练，对应原有 10 个知识点。工程团队分工与设计交接、需求矩阵、装配、局部仿真、决策树、进度和质量控制均可从原节名进入。纸面题以图表和过程记录为依据，工程项目实施和模型实测另留课堂证据。[逐页选练与课堂取证](../textbooks/technology-engineering-pep-engineering-design.md)
 
-## 2025 年修订内容的待核对照
+## 2025 年修订课标与题证
 
-下列诊断题根据修订组公开阐释的课程变化独立编写。其来源标记为 `senior-technology-engineering-2025-commentary`。正式条款对照等待修订版整件核定，当前 10 项主题计入题库与知识图谱。
+[16 个模块](../textbooks/engineering-standard.json)按课标第五部分的先后顺序编排。印刷第 11–63 页对应 PDF 第 14–66 页。125 条编号内容要求和 16 项模块学业要求中，8 条内容要求、4 项学业要求跨页。[逐条索引](../../handoff/R804/standards.csv)列出起页、续页及直接对应的题号。S 编号仅供查表，正式编号以模块内的条目为准。
 
-| 修订组解读所列主题 | 题证 |
-| --- | --- |
-| 技术与工程的内涵及相互关系 | `tech.separate-scientific-evidence-technical-method-and-engineering-delivery.q1/q2` |
-| 设计思维 | `tech.revise-the-problem-after-observing-different-users.q1/q2` |
-| 关键技术与重点工程成果 | `tech.trace-a-key-technical-breakthrough-to-verified-engineering-performance.q1/q2` |
-| 工程场景下的电子控制方案 | `tech.choose-a-controller-against-reliability-power-and-maintenance-bounds.q1/q2` |
-| 关键路径与工程实施 | `tech.separate-critical-dependencies-from-staff-scheduling.q1/q2` |
-| 智慧农业 | `tech.use-calibrated-root-zone-data-to-verify-an-irrigation-improvement.q1/q2` |
-| 生命周期分析 | `tech.compare-equivalent-service-over-a-product-lifecycle.q1/q2` |
-| 决策矩阵 | `tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities.q1/q2` |
-| 标杆分析 | `tech.adapt-a-benchmark-only-after-checking-service-conditions.q1/q2` |
-| 成本估算 | `tech.estimate-a-cost-break-even-over-a-shared-service-period.q1/q2` |
+| 模块范围 | 编号内容要求 | 模块学业要求 | 有题项 |
+| --- | ---: | ---: | ---: |
+| 必修 2 个模块 | 19 | 2 | 21 |
+| 选择性必修 8 个模块 | 64 | 8 | 28 |
+| 选修 6 个模块 | 42 | 6 | 2 |
+| 合计 | 125 | 16 | 51 |
 
-「工程建模与实施方法」是 Knowhow 按题目用途设置的筛选分组，正式课标归属待原书核定。2025 年修订组明确说明，选择性必修调整为 8 个模块，选修为 6 个模块，增设或调整的模块范围应按原件复核。课程目标、必修、选择性必修、选修、学业质量和补充取证均待核定。课堂任务见[实作记录](../practice/technology-engineering.md)。
+[本版题证](technology-engineering.json)列 46 条内容要求和 5 项学业要求，覆盖 61 个知识点的全部 173 道题。其余 90 项提供页码和[查阅主题](../../handoff/R804/reading.json)。原先仅依修订组解读编写的 10 个主题共 26 道题，保留来源 `senior-technology-engineering-2025-commentary`。下表按每个前缀的 `.q1` 和 `.q2` 标明课标印刷页，另 6 道教材练习见上方 R689 表。
 
-## 2025 年修订内容可复用的题证
+| 原主题 | 2025 年修订本对应条目和印刷页 | 题号前缀 |
+| --- | --- | --- |
+| 技术与工程的内涵及相互关系 | [S001 技术与工程设计1（1），11 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=14) | `tech.separate-scientific-evidence-technical-method-and-engineering-delivery` |
+| 设计思维 | [S003 技术与工程设计1（3），12 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=15) · [S004 技术与工程设计1（4），12 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=15) | `tech.revise-the-problem-after-observing-different-users` |
+| 关键技术与重点工程成果 | [S002 技术与工程设计1（2），11–12 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=14) | `tech.trace-a-key-technical-breakthrough-to-verified-engineering-performance` |
+| 工程场景下的电子控制方案 | [S040 电子控制技术与工程（9），24 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=27) · [S042 电子控制技术与工程学业要求，26 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=29) | `tech.choose-a-controller-against-reliability-power-and-maintenance-bounds` |
+| 关键路径与工程实施 | [S030 工程设计与创新（9），20 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=23) · [S031 工程设计与创新学业要求，22 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=25) | `tech.separate-critical-dependencies-from-staff-scheduling` |
+| 智慧农业 | [S103 现代农业技术与工程（3），50 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=53) · [S105 现代农业技术与工程（5），50–51 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=53) | `tech.use-calibrated-root-zone-data-to-verify-an-irrigation-improvement` |
+| 生命周期分析 | [S025 工程设计与创新（4），20 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=23) | `tech.compare-equivalent-service-over-a-product-lifecycle` |
+| 决策矩阵 | [S029 工程设计与创新（8），20 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=23) · [S031 工程设计与创新学业要求，22 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=25) | `tech.test-whether-a-decision-matrix-ranking-survives-changed-priorities` |
+| 标杆分析 | [S027 工程设计与创新（6），20 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=23) | `tech.adapt-a-benchmark-only-after-checking-service-conditions` |
+| 成本估算 | [S030 工程设计与创新（9），20 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=23) · [S031 工程设计与创新学业要求，22 页](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=25) | `tech.estimate-a-cost-break-even-over-a-shared-service-period` |
 
-依据修订组署名解读，以下已入库的诊断可作为迁移到 2025 年版时的候选。原件核定前，机器对照仍依据各题现有来源，避免同一题组被登记为两个版本的正式条款。
+「工程建模与实施方法」是题库筛选分组。按正式模块查找时，在《工程设计与创新》下查 S024、S027 的工程特性，S028 的模型比较，S025 的质量改进，S029 的决策方法，或 S030 的进度与成本。电子控制中的异常处置见《电子控制技术与工程》S041、S042。题号可能同时支持多项要求，统计题量按题号去重。作品质量与实际操作另见[实作记录](../practice/technology-engineering.md)。
 
-| 修订组确认的思想和方法 | 可复用的题组前缀，分别取 q1 与 q2 |
-| --- | --- |
-| 从实际需求与制约确定可测的工程特性 | `tech.translate-a-user-need-into-a-measurable-engineering-characteristic` |
-| 比较工程模型与实物工况 | `tech.verify-that-a-local-simulation-matches-the-load-and-boundary` |
-| 质量控制与改进 | `tech.use-stage-quality-evidence-to-prevent-repeat-rework` |
-| 层次分析和决策树 | `tech.check-the-consistency-of-pairwise-priorities-before-scoring` · `tech.apply-decision-tree-branches-after-hard-risk-gates` |
-| 甘特图与项目实施 | `tech.read-actual-progress-against-dependencies-and-slack-in-a-gantt-chart` |
-| 电子控制中的可靠性与异常处置 | `tech.choose-a-controller-against-reliability-power-and-maintenance-bounds` · `tech.modify-a-teaching-controller-only-after-a-sensor-failure-test` |
+[教材与课标双向查找](../../handoff/R804/README.md)可从人教版《机器人设计与制作》第 82 页进入 S048，也可从该要求的续页反查练习。教材名称、册序与新版模块分别保留。例如旧教材的选择性必修 2《机器人设计与制作》对应修订课标中选择性必修第 3 模块《机器人技术与工程》。
 
 ## 诊断与关系复验
 
 第一批入库的 29 个点均有基础题和迁移题。真实 HTTP 服务返回 256 次成功响应，依次核对学科、模块、年级、教材筛选，58 道题各作答一次正确和错误答案，核对反馈与诊断结论。新增 33 条关系在两端查询均可见，其中 11 条连接物理、化学、数学、科学和信息科技。当时全库 12,795 条关系的端点、年级顺序、孤立点和无环性通过结构检查。全库每条关系的教学必要性仍按学科核对。
 
-本次新增三个选择性必修模块并复验全学科。真实 HTTP 返回 517 次成功响应，涉及 59 个知识点、118 道题共 236 次正误作答、32 组教材册次与章节筛选。42 条新增关系按两端图谱逐条检查，其中 11 条跨科。全库 12,837 条关系均有有效端点，无年级倒挂和循环，2,148 条跨学科。三个选择性必修模块新增了条款编号与印刷页的回归测试，合计 34 项 Rust 测试通过。全库现有 4,544 项登记要求。
+2020 年修订本的三个选择性必修模块入库时曾复验全学科。真实 HTTP 返回 517 次成功响应，涉及 59 个知识点、118 道题共 236 次正误作答、32 组教材册次与章节筛选。42 条新增关系按两端图谱逐条检查，其中 11 条跨科。全库 12,837 条关系均有有效端点，无年级倒挂和循环，2,148 条跨学科。三个选择性必修模块新增了条款编号与印刷页的回归测试，合计 34 项 Rust 测试通过。当时全库有 4,544 项登记要求。
 
 ## 技术与工程课内的先修与后续关系
 

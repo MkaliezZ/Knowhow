@@ -6,6 +6,82 @@ use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
 use std::sync::LazyLock;
 
+pub(super) const ENGINEERING: &str = "moe-senior-technology-engineering-2025";
+
+#[derive(Deserialize)]
+struct EngineeringStandard {
+    title: String,
+    url: String,
+    leaves: u16,
+    offset: u16,
+    modules: Vec<Module>,
+}
+
+#[derive(Deserialize)]
+struct Module {
+    category: String,
+    title: String,
+    requirements: Vec<Item>,
+    academic: Vec<u16>,
+}
+
+#[derive(Deserialize)]
+struct Item {
+    number: u16,
+    pages: Vec<u16>,
+}
+
+// The publication index includes modules with no exercises. They remain
+// discoverable in the index but cannot create an exercise or count as coverage.
+fn engineering_book(rows: &[Requirement]) -> Result<Book> {
+    let original: EngineeringStandard = serde_json::from_str(include_str!(
+        "../../content/textbooks/engineering-standard.json"
+    ))?;
+    ensure!(
+        original.offset == 3 && original.modules.len() == 16,
+        "技术与工程课标版本不符"
+    );
+    let mut available = BTreeMap::new();
+    for module in original.modules {
+        let name = format!("{} · {}", module.category, module.title);
+        for item in module.requirements {
+            let section = format!("{name} · 内容要求（{}）", item.number);
+            ensure!(
+                available.insert(section, item.pages).is_none(),
+                "技术与工程课标编号重复"
+            );
+        }
+        available.insert(format!("{name} · 学业要求"), module.academic);
+    }
+    let mut sections = BTreeMap::new();
+    for row in rows {
+        let printed = available
+            .remove(&row.section)
+            .with_context(|| format!("技术与工程条款未在原件中找到 {}", row.section))?;
+        ensure!(
+            row.printed_pages.as_ref() == Some(&printed)
+                && row
+                    .pdf_pages
+                    .as_ref()
+                    .is_some_and(|pages| pages.len() == printed.len()
+                        && printed
+                            .iter()
+                            .zip(pages)
+                            .all(|(n, p)| n.checked_add(original.offset) == Some(*p)))
+                && row.reference.as_ref().is_some_and(|s| s.contains("#page=")),
+            "技术与工程登记与原件页码不符 {}",
+            row.section
+        );
+        sections.insert(row.section.clone(), printed);
+    }
+    Ok(Book {
+        title: original.title,
+        url: original.url,
+        leaves: original.leaves,
+        sections,
+    })
+}
+
 #[derive(Deserialize)]
 struct Book {
     title: String,
@@ -59,7 +135,7 @@ fn resolve(book: &mut Book, row: &Requirement) -> Result<Vec<Page>> {
     );
     let mut pages = Vec::new();
     for number in printed {
-        // Only these six verified editions have three front-matter leaves.
+        // These checked editions have three front-matter leaves.
         let pdf = number.checked_add(3).context("课标页码溢出")?;
         ensure!(number > 0 && pdf <= book.leaves, "超出课标页数");
         pages.push(Page {
@@ -83,12 +159,17 @@ fn build() -> Result<Index> {
         include_str!("../../content/standards/chemistry.json"),
         include_str!("../../content/standards/information-technology.json"),
         include_str!("../../content/standards/science.json"),
+        include_str!("../../content/standards/technology-engineering.json"),
     ] {
         let rows: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(input)?;
         for (standard, requirements) in rows {
-            let mut book = books
-                .remove(&standard)
-                .with_context(|| format!("缺课标 {standard}"))?;
+            let mut book = match standard.as_str() {
+                "moe-senior-general-technology-2020" => continue,
+                ENGINEERING => engineering_book(&requirements)?,
+                _ => books
+                    .remove(&standard)
+                    .with_context(|| format!("缺课标 {standard}"))?,
+            };
             ensure!(
                 book.url.starts_with("https://") && book.url.ends_with(".pdf"),
                 "课标文件地址无效 {standard}"
@@ -145,6 +226,21 @@ pub(crate) fn lookup<'a>(graph: &'a Catalog, id: &str) -> Vec<Match<'a>> {
 
 pub(super) fn check(graph: &Catalog) -> Result<()> {
     let index = INDEX.as_ref().map_err(|e| anyhow::anyhow!("{e:#}"))?;
+    let source = graph
+        .sources
+        .get(ENGINEERING)
+        .context("技术与工程缺少修订版来源")?;
+    ensure!(
+        index
+            .clauses
+            .iter()
+            .filter(|c| c.standard == ENGINEERING)
+            .all(|c| c.title == source.label
+                && c.pages
+                    .iter()
+                    .all(|p| p.url == format!("{}#page={}", source.url, p.pdf))),
+        "技术与工程课标来源与整册文件不符"
+    );
     for id in index.topics.keys() {
         for item in lookup(graph, id) {
             ensure!(
@@ -162,9 +258,37 @@ mod tests {
     use super::*;
 
     #[test]
+    fn engineering_pages_match_the_revised_module_and_its_continuation() {
+        let mut all: BTreeMap<String, Vec<Requirement>> = serde_json::from_str(include_str!(
+            "../../content/standards/technology-engineering.json"
+        ))
+        .unwrap();
+        let mut rows = all.remove(ENGINEERING).unwrap();
+        let book = engineering_book(&rows).unwrap();
+        assert_eq!(book.sections.len(), 51);
+        assert_eq!(
+            book.sections["必修 · 技术与工程设计1 · 内容要求（2）"],
+            [11, 12]
+        );
+        assert_eq!(
+            book.sections["选择性必修 · 机器人技术与工程 · 内容要求（6）"],
+            [27, 28]
+        );
+        assert_eq!(
+            book.sections["选修 · 现代农业技术与工程 · 内容要求（5）"],
+            [50, 51]
+        );
+        rows[1].pdf_pages = Some(vec![14]);
+        assert!(engineering_book(&rows).is_err());
+        rows[1].pdf_pages = Some(vec![14, 15]);
+        rows[1].section = "技术与设计 1 · 内容要求（2）".into();
+        assert!(engineering_book(&rows).is_err());
+    }
+
+    #[test]
     fn verified_pages_keep_continuations_and_reject_stale_keys() {
         let index = build().unwrap();
-        assert_eq!((index.clauses.len(), index.topics.len()), (1282, 4956));
+        assert_eq!((index.clauses.len(), index.topics.len()), (1333, 5017));
         let row = index
             .clauses
             .iter()

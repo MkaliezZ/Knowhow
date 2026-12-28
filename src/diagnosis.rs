@@ -168,7 +168,7 @@ pub(crate) enum PracticeKind {
 
 fn practice_grade_limit(topic: &Topic) -> u8 {
     match topic.subject.as_str() {
-        "信息科技" | "物理" | "化学" | "地理" | "生物" => 12,
+        "信息科技" | "物理" | "化学" | "地理" | "生物" | "技术与工程" => 12,
         _ => 9,
     }
 }
@@ -184,7 +184,9 @@ pub(crate) fn practice_entries(
         let eligible = match topic.subject.as_str() {
             "数学" | "英语" => true,
             "信息科技" => kind == PracticeKind::Page,
-            "物理" | "化学" | "地理" | "生物" => kind == PracticeKind::Page && checked,
+            "物理" | "化学" | "地理" | "生物" | "技术与工程" => {
+                kind == PracticeKind::Page && checked
+            }
             "科学" => {
                 kind == PracticeKind::Page
                     && (checked
@@ -196,8 +198,10 @@ pub(crate) fn practice_entries(
         // Two checked platform readers locate a page with a query parameter.
         // Do not treat unverified web queries as printed textbook references.
         let fixed = page.has_page_reference() || (topic.subject == "科学" && checked);
-        (matches!(topic.subject.as_str(), "物理" | "化学" | "地理" | "生物")
-            || (1..=limit).contains(&topic.grade))
+        (matches!(
+            topic.subject.as_str(),
+            "物理" | "化学" | "地理" | "生物" | "技术与工程"
+        ) || (1..=limit).contains(&topic.grade))
             && eligible
             && grades(topic, page)[0] <= limit
             && page.unit.is_some()
@@ -1033,13 +1037,22 @@ mod tests {
                 } else {
                     assert!(matches!(
                         topic.subject.as_str(),
-                        "数学" | "英语" | "信息科技" | "物理" | "化学" | "地理" | "生物"
+                        "数学"
+                            | "英语"
+                            | "信息科技"
+                            | "物理"
+                            | "化学"
+                            | "地理"
+                            | "生物"
+                            | "技术与工程"
                     ));
                 }
                 let limit = practice_grade_limit(topic);
                 assert!(
-                    matches!(topic.subject.as_str(), "物理" | "化学" | "地理" | "生物")
-                        || topic.grade <= limit
+                    matches!(
+                        topic.subject.as_str(),
+                        "物理" | "化学" | "地理" | "生物" | "技术与工程"
+                    ) || topic.grade <= limit
                 );
                 if !page.has_page_reference() {
                     assert_eq!(topic.subject, "科学");
@@ -1085,6 +1098,8 @@ mod tests {
         assert_eq!(counts[&("化学", 10)], 315);
         assert_eq!(counts[&("化学", 11)], 775);
         assert_eq!(counts[&("化学", 12)], 347);
+        assert_eq!(counts[&("技术与工程", 10)], 44);
+        assert_eq!(counts[&("技术与工程", 11)], 72);
         assert_eq!(counts[&("物理", 8)], 1191);
         assert_eq!(counts[&("物理", 9)], 617);
         assert_eq!(counts[&("物理", 10)], 886);

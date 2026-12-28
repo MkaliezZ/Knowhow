@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R803 (development)
+## Current status · R804 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R804 Technology and engineering practice by textbook page** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R804/Knowhow-R804-handoff.zip) · [Guide](handoff/R804/README.md) · [Five textbooks](handoff/R804/editions.csv) · [Curriculum index](handoff/R804/standards.csv) · [Information technology](handoff/R804/it.md) · [Geography](handoff/R804/geography.md) · [Remote sensing diagrams](handoff/R804/sensors.md)
+
+**Can a robot follow a route that works on a map?** Unzip the workbook and open `index.html`. Start at B108 on [page 82 of the robotics textbook](https://jks-ai.bdfz.net/pdf/cf362a15-46a3-47c4-8392-69f1059bc193#page=89). Check whether the route is open, then use the motion records to explain why the robot strays. Expand “查本组题对应的课标要求” and select S048 to read [pages 27–28 of the standard](https://whty-ypt-public-source-1256736654-cdn.huijiaoyun.com/999999/uploads/ue/2025/12/19/6945042e6c1af/1766130734_4427_86771.pdf#page=30). Open `teacher.html` for answers and explanations.
+
+Of **149 entries** across five People’s Education Press textbooks, 116 offer practice, with 69 distinct pairs of foundational and transfer questions. The index locates **141 requirements** in the 2025 revision. Of these, 51 link to 61 topics and 173 existing questions. The other 90 are searchable by theme. Separate checks covered 73 printed pages in 17 information technology volumes and eight pages in three geography sources. The National Library of China confirms the ISBNs and page counts for [two Shanghai IT electives](handoff/R804/it.md#沪科教版选修教材的版本核对). The relevant pages in the student books remain unverified.
 
 **R803 Practice by curriculum page in four subjects** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R803/Knowhow-R803-handoff.zip) · [Guide](handoff/R803/README.md) · [Page index](handoff/R803/rules.csv) · [105 source records](handoff/R803/originals.csv) · [Information technology examples](handoff/R803/it.md) · [Science scans](handoff/R803/science.md)
 
@@ -655,6 +661,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R804 handoff](handoff/R804/README.md) · [Technology and engineering workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R804/Knowhow-R804-handoff.zip) · [Textbook verification](handoff/R804/books.md) · [Curriculum index](handoff/R804/standards.csv)
 - [R803 handoff](handoff/R803/README.md) · [Four-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R803/Knowhow-R803-handoff.zip) · [Page index](handoff/R803/rules.csv) · [Cloud atlas](handoff/R803/cloud.md) · [Tide records](handoff/R803/tide.md)
 - [R802 handoff](handoff/R802/README.md) · [Seven-subject comparison workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R802/Knowhow-R802-handoff.zip) · [Source index](handoff/R802/sources.csv)
 - [R801 handoff](handoff/R801/README.md) · [Offline biology workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R801/Knowhow-R801-handoff.zip) · [Reading pages](handoff/R801/spans.csv) · [Standards by page](handoff/R801/rule-pages.csv)

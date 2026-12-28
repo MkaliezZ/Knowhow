@@ -1209,7 +1209,7 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
     });
     if matches!(
         topic.subject.as_str(),
-        "物理" | "化学" | "信息科技" | "科学"
+        "物理" | "化学" | "信息科技" | "科学" | "技术与工程"
     ) {
         let clauses = crate::standards::pages::lookup(&app.graph, id);
         if !clauses.is_empty() {
@@ -1241,6 +1241,7 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
         }
     }
     let field = match topic.subject.as_str() {
+        "技术与工程" => "engineering_pages",
         "物理" => "physics_pages",
         "化学" => "chemistry_pages",
         "地理" => "geography_pages",

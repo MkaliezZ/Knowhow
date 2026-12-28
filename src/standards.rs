@@ -8596,6 +8596,7 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                         | "moe-senior-politics-2025"
                         | "moe-senior-labor-plan-2025"
                         | "moe-senior-general-technology-2020"
+                        | pages::ENGINEERING
                         | "moe-senior-pe-health-2025"
                         | "moe-senior-arts-2020"
                 ) {
@@ -8686,7 +8687,10 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                     "数学",
                     "moe-math-2022" | "moe-math-2025" | "moe-senior-math-2025"
                 ) | ("物理", "moe-physics-2025" | "moe-senior-physics-2025")
-                    | ("技术与工程", "moe-senior-general-technology-2020")
+                    | (
+                        "技术与工程",
+                        "moe-senior-general-technology-2020" | pages::ENGINEERING
+                    )
                     | ("劳动", "moe-labor-2025" | "moe-senior-labor-plan-2025")
                     | ("艺术", "moe-arts-2025" | "moe-senior-arts-2020")
                     | (
@@ -8725,6 +8729,16 @@ fn check_subject(graph: &Catalog, subject: &str, mapping: &str) -> Result<usize>
                     // Primary questions can originate in student books and named classroom resources.
                     // The source declaration below must still match every cited question exactly.
                     true
+                } else if source == pages::ENGINEERING {
+                    // Topic authorship stays with the 2020 standard or the revision
+                    // commentary. The new clause and its exact evidence are separate.
+                    evidence_sources.iter().all(|s| {
+                        matches!(
+                            *s,
+                            "moe-senior-general-technology-2020"
+                                | "senior-technology-engineering-2025-commentary"
+                        )
+                    })
                 } else if source == "moe-civics-2025" {
                     evidence_sources.iter().all(|s| {
                         matches!(*s, "moe-civics-2022" | "moe-civics-2025")
