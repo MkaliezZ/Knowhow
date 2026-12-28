@@ -19,9 +19,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 打开 [本地学习页](http://127.0.0.1:8799/)。诊断记录保存在本机的 `knowhow.sqlite`。详见[运行与接口参考](docs/usage.md)。
 
-## 当前进度 · R790（开发版）
+## 当前进度 · R791（开发版）
 
 九科图谱收录 **27,434 个知识点**、**157,048 道诊断题**和 **57,670 条关联**，涵盖语文、数学、英语、物理、化学、生物、历史、地理和道德与法治。高中思想政治另有 154 个知识点、582 道诊断题。
+
+**R791 按科学教材原页选练**　[下载科学练习包](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R791/Knowhow-R791-handoff.zip) · [使用说明](handoff/R791/README.md) · [教材页码](handoff/R791/folios.csv) · [课标对应](handoff/R791/standards.csv)
+
+**一至九年级科学可按页选题。** 解压练习包，打开 `index.html`，搜索 `S93AECE-051-1`。先判断怎样验证飞行模型改进后的效果，再比较新旧校园地图的指路效果。六下科学第 51 页的书影缺少飞机和蜻蜓照片，可看[整册 PDF 第 54 页](https://jks-ai.bdfz.net/pdf/93aeceec-7684-462b-93d0-4dc12fd4c515#page=54)。在主程序中搜索“用自然原型说明发明灵感”，选人教/鄂教版六下第 51 页，依次点“按此页练习”和“开始诊断”。
+
+本次核对[51 册学生用书](handoff/R791/books.csv)的 391 页。580 处选练入口合并为 [355 组练习](handoff/R791/review.csv)，共 708 道已有题。上轮[小学科学 31 组](handoff/R791/grade-pages.csv)现在都能查到整册 PDF 页码。
+
+[地理和思想政治 10 项原稿对读](handoff/R791/passages.csv)标明原图、转载与报刊版面的差别。[按原版本待核的配题](handoff/R789/remaining.csv)仍有 142 处，其中理科 86 处。英语和数学未改动。
 
 **R790 原页对读与跨册练习**　[三科原页对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-handoff.zip) · [小学科学同年级练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-science.zip) · [使用说明](handoff/R790/README.md) · [教材与页码](handoff/R790/readings.csv) · [课标对应](handoff/R790/standards.csv)
 
@@ -551,6 +559,7 @@ R686 为高中生物学 20 条、地理 15 条和地理图册 25 条记录新增
 
 ## 开发与交接
 
+- [R791 交接说明](handoff/R791/README.md) · [按科学教材原页选练](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R791/Knowhow-R791-handoff.zip) · [书影与整册 PDF](handoff/R791/folios.csv) · [题组](handoff/R791/review.csv) · [课标对应](handoff/R791/standards.csv)
 - [R790 交接说明](handoff/R790/README.md) · [三科原页对读](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-handoff.zip) · [小学科学同年级练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-science.zip) · [题组](handoff/R790/review.csv) · [教材与页码](handoff/R790/readings.csv) · [课标对应](handoff/R790/standards.csv)
 - [R789 交接说明](handoff/R789/README.md) · [七册地理选修原页与理科练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R789/Knowhow-R789-handoff.zip) · [题组](handoff/R789/review.csv) · [书影与印刷页](handoff/R789/folios.csv) · [课标对应](handoff/R789/standards.csv)
 - [R788 交接说明](handoff/R788/README.md) · [六科原文阅读与练习](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R788/Knowhow-R788-handoff.zip) · [题组](handoff/R788/review.csv) · [原文定位](handoff/R788/readings.csv) · [课标对应](handoff/R788/standards.csv)

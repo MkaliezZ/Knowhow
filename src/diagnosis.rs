@@ -152,10 +152,24 @@ pub(crate) fn practice_entries(
     topic: &Topic,
     kind: PracticeKind,
 ) -> impl Iterator<Item = (usize, &Edition)> {
-    let eligible =
-        matches!(topic.subject.as_str(), "数学" | "英语") && (1..=9).contains(&topic.grade);
+    let compulsory = (1..=9).contains(&topic.grade);
     topic.editions.iter().enumerate().filter(move |(_, page)| {
-        eligible
+        // A lesson can contain multiple pairs. Only enable exact science
+        // selection for pages matched to the same book in the scan index.
+        let eligible = match topic.subject.as_str() {
+            "数学" | "英语" => true,
+            "科学" => {
+                kind == PracticeKind::Page
+                    && page
+                        .reference
+                        .as_deref()
+                        .and_then(crate::science_pages::lookup)
+                        .is_some()
+            }
+            _ => false,
+        };
+        compulsory
+            && eligible
             && grades(topic, page)[0] <= 9
             && page.unit.is_some()
             && page.chapter.is_some()
@@ -932,7 +946,12 @@ mod tests {
         let mut counts = BTreeMap::new();
         for topic in graph.topics.values() {
             for (_, page) in practice_entries(topic, PracticeKind::Page) {
-                assert!(matches!(topic.subject.as_str(), "数学" | "英语"));
+                if topic.subject == "科学" {
+                    let reference = page.reference.as_deref().unwrap();
+                    assert!(crate::science_pages::lookup(reference).is_some());
+                } else {
+                    assert!(matches!(topic.subject.as_str(), "数学" | "英语"));
+                }
                 assert!(topic.grade <= 9 && page.has_page_reference());
                 let [low, high] = grades(topic, page);
                 for grade in low..=high.min(9) {
@@ -968,6 +987,7 @@ mod tests {
                 assert!(counts[&(subject, grade)] > 0);
             }
         }
+        assert!((1..=9).all(|grade| counts.get(&("科学", grade)).is_some_and(|n| *n > 0)));
         eprintln!("Grade-expanded practice records {:?}", counts);
     }
 

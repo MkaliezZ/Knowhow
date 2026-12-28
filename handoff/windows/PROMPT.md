@@ -1,6 +1,8 @@
 # 复制给 Windows Codex
 
-> 当前主分支先读 [R790 原页对读与跨册练习](../R790/README.md)。执行 `python -B handoff/R790/build.py` 和 `python -B tests/check_r790_sessions.py target/release/jenny-knowledge.exe`。核对 14 组 28 题、15 次重启续答及 V020 的两个适用年级。抽查 V173 与 V173B 切换后的作答记录。
+> 当前主分支先读 [R791 按科学教材原页选练](../R791/README.md)。运行 `python -B handoff/R791/verify.py`、`python -B handoff/R791/build.py` 及 `python -B tests/check_r791_sessions.py target/release/jenny-knowledge.exe`，验证 580 处原始入口。核对平台原图、整册链接及同页同题的显示。
+
+> 上一批见 [R790 原页对读与跨册练习](../R790/README.md)。执行 `python -B handoff/R790/build.py` 和 `python -B tests/check_r790_sessions.py target/release/jenny-knowledge.exe`。核对 14 组 28 题、15 次重启续答及 V020 的两个适用年级。抽查 V173 与 V173B 切换后的作答记录。
 
 > 同年级科学包另行执行 `python -B handoff/R790/science.py` 和 `python -B tests/check_r790_science.py target/release/jenny-knowledge.exe`，核对 31 组的主年级、重启续答和 62 次判分。两包有 5 组相同，合计 80 道不同题目。
 

@@ -11,6 +11,7 @@ use axum::{Json, Router};
 use rusqlite::{Connection, OptionalExtension};
 use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
+use std::collections::BTreeMap;
 use std::path;
 use std::sync::{Arc, Mutex};
 use uuid::Uuid;
@@ -1200,11 +1201,27 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
             .map(|(index, _)| index)
             .collect::<Vec<_>>()
     };
-    Ok(Json(json!({
+    let mut data = json!({
         "topic": topic, "source": app.graph.sources[&topic.source],
         "sample_questions": samples, "practice_pages": indices(PracticeKind::Page),
         "practice_sections": indices(PracticeKind::Section),
-    })))
+    });
+    if topic.subject == "科学" {
+        // A platform image number alone is not a reliable PDF page identifier.
+        let pages: BTreeMap<_, _> = topic
+            .editions
+            .iter()
+            .filter_map(|edition| {
+                let reference = edition.reference.as_ref()?;
+                let page = crate::science_pages::lookup(reference)?;
+                (edition.reader.as_ref() != Some(&page.url)).then_some((reference, page))
+            })
+            .collect();
+        if !pages.is_empty() {
+            data["science_pages"] = json!(pages);
+        }
+    }
+    Ok(Json(data))
 }
 
 #[derive(Deserialize)]

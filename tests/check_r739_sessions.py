@@ -18,6 +18,7 @@ from page_reference import has_page
 
 
 BATCH = ROOT / 'handoff/R739'
+SCIENCE_PAGES = read(ROOT / 'content/textbooks/science-pages.json')
 
 
 def records():
@@ -105,7 +106,12 @@ def start(api, owner, scope, choice, index, book, other, bank):
             or [item['id'] for item in found['items']] != [key]):
         raise ValueError(f'{key}: incorrect public chapter or search result')
     base = f'learners/{owner}/diagnoses'
-    reject(api, base, key, page=choice)
+    # The original chapter route remains valid alongside R791's exact science selector.
+    exact = detail['topic']['subject'] == '科学' and book['reference'] in SCIENCE_PAGES
+    if exact != (index in detail['practice_pages']):
+        raise ValueError(f'{key}: incorrect exact-page eligibility')
+    if not exact:
+        reject(api, base, key, page=choice)
     reject(api, base, key, section=choice)
     reject(api, base, key, scope=scope, topic=key)
     for field in ('unit', 'volume', 'edition'):

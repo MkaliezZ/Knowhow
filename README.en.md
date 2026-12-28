@@ -19,9 +19,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R790 (development)
+## Current status · R791 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R791 Science practice by textbook page** · [Download the science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R791/Knowhow-R791-handoff.zip) · [Guide](handoff/R791/README.md) · [Textbook pages](handoff/R791/folios.csv) · [Curriculum links](handoff/R791/standards.csv)
+
+**Choose a science page in Grades 1–9.** Unzip the workbook, open `index.html` and search for `S93AECE-051-1`. Decide how to test a change to a model aircraft, then compare two campus maps for wayfinding. [PDF page 54](https://jks-ai.bdfz.net/pdf/93aeceec-7684-462b-93d0-4dc12fd4c515#page=54) includes the aircraft and dragonfly photos missing from the platform image. In the app, search for “用自然原型说明发明灵感”, choose printed page 51 in the second Grade 6 volume (人教/鄂教版) and click “按此页练习”, then “开始诊断”.
+
+We matched 391 pages across [51 student books](handoff/R791/books.csv). The 580 practice entries yield [355 distinct sets](handoff/R791/review.csv) with 708 existing questions. All [31 primary science sets from R790](handoff/R791/grade-pages.csv) now have page numbers in complete PDFs.
+
+[Ten geography and politics readings](handoff/R791/passages.csv) distinguish original illustrations, reprints and newspaper coverage. The [edition-specific list](handoff/R789/remaining.csv) still has 142 open entries, including 86 in STEM. English and mathematics are unchanged.
 
 **R790 Comparing textbook passages** · [Three-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-handoff.zip) · [Grade-matched science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-science.zip) · [Guide](handoff/R790/README.md) · [Books and pages](handoff/R790/readings.csv) · [Curriculum links](handoff/R790/standards.csv)
 
@@ -551,6 +559,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R791 handoff](handoff/R791/README.md) · [Science practice by textbook page](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R791/Knowhow-R791-handoff.zip) · [Scans and PDFs](handoff/R791/folios.csv) · [Question sets](handoff/R791/review.csv) · [Curriculum links](handoff/R791/standards.csv)
 - [R790 handoff](handoff/R790/README.md) · [Three-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-handoff.zip) · [Grade-matched science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-science.zip) · [Question sets](handoff/R790/review.csv) · [Books and pages](handoff/R790/readings.csv) · [Curriculum links](handoff/R790/standards.csv)
 - [R789 handoff](handoff/R789/README.md) · [Geography electives and science practice](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R789/Knowhow-R789-handoff.zip) · [Question sets](handoff/R789/review.csv) · [Scans and printed pages](handoff/R789/folios.csv) · [Curriculum links](handoff/R789/standards.csv)
 - [R788 handoff](handoff/R788/README.md) · [Source readings across six subjects](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R788/Knowhow-R788-handoff.zip) · [Question sets](handoff/R788/review.csv) · [Source passages](handoff/R788/readings.csv) · [Curriculum links](handoff/R788/standards.csv)

@@ -6,6 +6,7 @@ mod diagnosis;
 mod early_learning;
 mod integrated_practice;
 mod languages;
+mod science_pages;
 mod standards;
 mod vocabulary;
 

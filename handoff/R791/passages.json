@@ -1,0 +1,754 @@
+[
+  {
+    "id": "V037",
+    "subject": "地理",
+    "grade": 12,
+    "topic": "geography.polaris-direction-and-latitude-with-horizon-correction",
+    "title": "星河绕林海 · 用斗口双星寻找北极星",
+    "reference": "https://ls.nefu.edu.cn/info/1051/8892.htm",
+    "index": 4,
+    "edition_reference": "https://ls.nefu.edu.cn/info/1051/8892.htm",
+    "questions": [
+      "geography.polaris-direction-and-latitude-with-horizon-correction.r227-polaris-basic",
+      "geography.polaris-direction-and-latitude-with-horizon-correction.r227-polaris-transfer"
+    ],
+    "related": [],
+    "relation": "原稿配图",
+    "reason": "正文用北纬约 47° 的凉水举例，说明从天璇向天枢延长约五倍可寻找北极星。第 2 图标地平圈与北天极，第 4 图示北斗与北极星的相对位置。",
+    "scope": "第 4 图没有量角刻度。北极星仅靠近北天极。迁移题的山脊仰角 5° 和相对高度 43° 来自题设。",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "role": "原稿配图",
+        "url": "https://ls.nefu.edu.cn/info/1051/8892.htm",
+        "sha256": "e95c2e32914809635ccd74068cdfce30aa76fb40011de1c1a7c31556b1af3a1e",
+        "file": "chinageo/V037.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "东北林业大学凉水实验林场，吴雪娇，2026 年 9 月 23 日。第 03 节“寻北辨极”，图序按正文插图从上至下计。",
+        "figures": [
+          {
+            "figure": 2,
+            "sha256": "caf29a303e1cf3fd584f94402c5fd4c6269ff5f2d070ff6447d2914f666cf40e",
+            "file": "chinageo/V037fig2.png",
+            "locator": "正文第2图，天球基本要素示意图标出地平圈和北天极。"
+          },
+          {
+            "figure": 3,
+            "sha256": "548fa07f7831129f9b4943f280d1af9cf0ca5788801ec1114c0b0d3803c37c96",
+            "file": "chinageo/V037fig3.png",
+            "locator": "正文第3图，北天极附近的星轨照片。"
+          },
+          {
+            "figure": 4,
+            "sha256": "babb8c6f187eabd6f39d2e705b015312d0b549053bb2db256d516093e9b0337b",
+            "file": "chinageo/V037fig4.png",
+            "locator": "正文第4图，北斗七星与北极星位置关系图。四种节气对应四种朝向，中央黄点标北极星，下方标北。"
+          },
+          {
+            "figure": 5,
+            "sha256": "a0db4a274e12f90eb9199ef2aeb6ed29814059fa0fafcc2c51a5d74d830eabc7",
+            "file": "chinageo/V037fig5.png",
+            "locator": "正文第5图，北极星与仙后座在星图中的相对位置。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V041",
+    "subject": "地理",
+    "grade": 12,
+    "topic": "geography.china-seasonal-hazard-regions-coast-north-and-river-basins",
+    "title": "国家防灾减灾救灾委员会办公室 应急管理部发布2025年全国自然灾害情况",
+    "reference": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+    "index": 7,
+    "edition_reference": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+    "questions": [
+      "geography.china-seasonal-hazard-regions-coast-north-and-river-basins.r137-mem-2025-hazards-basic",
+      "geography.china-seasonal-hazard-regions-coast-north-and-river-basins.r137-mem-2025-hazards-transfer"
+    ],
+    "related": [
+      "geography.china-seasonal-hazard-regions-coast-north-and-river-basins.r92-mem-hazards-2025-3-basic"
+    ],
+    "relation": "同文转载与另册对读",
+    "reason": "第二节可核北方主汛期洪涝，第三节可核华南秋台风。另册第 3 页同列生成 27 个、登陆 10 个及夏弱秋强，另题可据此对照两种计数。",
+    "scope": "西北太平洋和南海的生成范围、登陆我国的限定以原稿为准。另册没有复印原稿，模拟年表中的次数不能推出长期频率。",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "role": "原稿",
+        "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+        "sha256": "68645de1b86854ca98471a40eba0057db339b6c6c25d015a0bd42d19f63d328e",
+        "file": "chinageo/V041.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "第二节西南地质灾害、北方主汛期，第三节华南秋台风。原件为 gzip 编码。"
+      },
+      {
+        "role": "同文转载",
+        "url": "https://yjgl.fuxin.gov.cn/content/2026/1037722.html",
+        "sha256": "00894aed44695d5e306b053248015f9b5602c314e199d88c4cc0dd324abf21c9",
+        "file": "chinageo/fuxin.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "2026-01-20，署来源为中华人民共和国应急管理部。R753 转载本，本次核对全文。"
+      },
+      {
+        "role": "另册对读",
+        "url": "https://www.mee.gov.cn/ywgz/ydqhbh/syqhbh/202606/W020260617342888616733.pdf#page=8",
+        "sha256": "69430411e93e12d2143f360ef694e9847a729614cf2c65e6263f010463bf4cdb",
+        "file": "chinageo/climate.pdf",
+        "printed": 3,
+        "pdf": 8,
+        "locator": "生态环境部《中国适应气候变化进展报告（2025）》2026年6月，右下页脚3，第二段。R750 选练用的是同册上一页。仅对读 V041。"
+      }
+    ],
+    "comparison": {
+      "start": "近日，国家防灾",
+      "end": "造成6人死亡。",
+      "chars": 3032,
+      "body_sha256": "0a4067dc581bca4f3757387dab2693f9c95da07adac75cb6dc49e7aec26b722f",
+      "method": "解码 UTF-8，剔除脚本、样式与标签，还原 HTML 实体，删除空白。从起始短语至末尾短语（均含），按 UTF-8 计算摘要，保留标点和数字。"
+    }
+  },
+  {
+    "id": "V042",
+    "subject": "地理",
+    "grade": 12,
+    "topic": "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard",
+    "title": "国家防灾减灾救灾委员会办公室 应急管理部发布2025年全国自然灾害情况",
+    "reference": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+    "index": 3,
+    "edition_reference": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+    "questions": [
+      "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard.r137-mem-2025-hazards-basic",
+      "geography.china-southwest-steep-terrain-heavy-rain-multi-hazard.r137-mem-2025-hazards-transfer"
+    ],
+    "related": [],
+    "relation": "同文转载",
+    "reason": "第二节分别统计西南地区地质灾害起数、死亡失踪人数和直接经济损失。三个比例各用对应全国总数作分母。",
+    "scope": "起数约占全国四成，另外两项各约占八成。迁移题中的两处小流域是虚构情境。V041 的台风报告页无法核实这些比例。",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "role": "原稿",
+        "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592135.shtml",
+        "sha256": "68645de1b86854ca98471a40eba0057db339b6c6c25d015a0bd42d19f63d328e",
+        "file": "chinageo/V041.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "第二节西南地质灾害、北方主汛期，第三节华南秋台风。原件为 gzip 编码。"
+      },
+      {
+        "role": "同文转载",
+        "url": "https://yjgl.fuxin.gov.cn/content/2026/1037722.html",
+        "sha256": "00894aed44695d5e306b053248015f9b5602c314e199d88c4cc0dd324abf21c9",
+        "file": "chinageo/fuxin.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "2026-01-20，署来源为中华人民共和国应急管理部。R753 转载本，本次核对全文。"
+      }
+    ],
+    "comparison": {
+      "start": "近日，国家防灾",
+      "end": "造成6人死亡。",
+      "chars": 3032,
+      "body_sha256": "0a4067dc581bca4f3757387dab2693f9c95da07adac75cb6dc49e7aec26b722f",
+      "method": "解码 UTF-8，剔除脚本、样式与标签，还原 HTML 实体，删除空白。从起始短语至末尾短语（均含），按 UTF-8 计算摘要，保留标点和数字。"
+    }
+  },
+  {
+    "id": "V046",
+    "subject": "地理",
+    "grade": 12,
+    "topic": "geography.china-winter-regional-smog-process-emissions-weather-and-transport",
+    "title": "京津冀及周边地区再现重污染 五位专家集中解答污染成因",
+    "reference": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+    "index": 3,
+    "edition_reference": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+    "questions": [
+      "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-basic",
+      "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-transfer"
+    ],
+    "related": [],
+    "relation": "同文转载",
+    "reason": "问题四分别叙述 2 月 7 日至 10 日的污染过程和随后 11 日至 13 日的预报，时序图应分开标明。",
+    "scope": "转载没有提供后续实测，也不能把课堂站点的预报时刻写成实际到达时刻。",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "role": "原稿",
+        "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+        "sha256": "d1b667d285697c2f222ed18e46b7b9a83ee89b9d2b3c30f4ee1dd0afbc2bb4d3",
+        "file": "chinageo/V046.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "生态环境部原稿，问题二与问题四。"
+      },
+      {
+        "role": "同文转载",
+        "url": "https://www.cfej.net/news/rdzz/202002/t20200212_762644.shtml",
+        "sha256": "e5a455ca020cd28d997bcd988a1a104ddbf2fdd71268bcb7e73f3e0f2cd6fa49",
+        "file": "chinageo/cfej.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "2020-02-12 09:37，中国环境新闻网“热点追踪”，署来源为生态环境部，编辑遥城。"
+      }
+    ],
+    "comparison": {
+      "start": "今年春节以来，京津冀",
+      "end": "不断改善环境空气质量。",
+      "chars": 4779,
+      "body_sha256": "ed95f7cb24f24e6b5ad090212a889427245c84167d054ec0a51a3702a8056f87",
+      "method": "解码 UTF-8，剔除脚本、样式与标签，还原 HTML 实体，删除空白。从起始短语至末尾短语（均含），按 UTF-8 计算摘要，保留标点和数字。"
+    }
+  },
+  {
+    "id": "V047",
+    "subject": "地理",
+    "grade": 12,
+    "topic": "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment",
+    "title": "京津冀及周边地区再现重污染 五位专家集中解答污染成因",
+    "reference": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+    "index": 2,
+    "edition_reference": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+    "questions": [
+      "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-basic",
+      "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-transfer"
+    ],
+    "related": [],
+    "relation": "同文转载",
+    "reason": "问题二将车辆流量、排放估计和站点监测区分开。比较交通变化与空气质量要对齐时段，并考虑其他排放及气象条件。",
+    "scope": "两站刊载同稿，不增加独立观测样本。迁移题的两组模拟数据不出自访谈。",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "role": "原稿",
+        "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+        "sha256": "d1b667d285697c2f222ed18e46b7b9a83ee89b9d2b3c30f4ee1dd0afbc2bb4d3",
+        "file": "chinageo/V046.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "生态环境部原稿，问题二与问题四。"
+      },
+      {
+        "role": "同文转载",
+        "url": "https://www.cfej.net/news/rdzz/202002/t20200212_762644.shtml",
+        "sha256": "e5a455ca020cd28d997bcd988a1a104ddbf2fdd71268bcb7e73f3e0f2cd6fa49",
+        "file": "chinageo/cfej.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "2020-02-12 09:37，中国环境新闻网“热点追踪”，署来源为生态环境部，编辑遥城。"
+      }
+    ],
+    "comparison": {
+      "start": "今年春节以来，京津冀",
+      "end": "不断改善环境空气质量。",
+      "chars": 4779,
+      "body_sha256": "ed95f7cb24f24e6b5ad090212a889427245c84167d054ec0a51a3702a8056f87",
+      "method": "解码 UTF-8，剔除脚本、样式与标签，还原 HTML 实体，删除空白。从起始短语至末尾短语（均含），按 UTF-8 计算摘要，保留标点和数字。"
+    }
+  },
+  {
+    "id": "V048",
+    "subject": "地理",
+    "grade": 12,
+    "topic": "geography.china-surface-water-monitoring-groups-denominators-and-sites",
+    "title": "生态环境部公布2025年第四季度和1—12月全国地表水环境质量状况",
+    "reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+    "index": 3,
+    "edition_reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+    "questions": [
+      "geography.china-surface-water-monitoring-groups-denominators-and-sites.r137-mee-water-2025-basic",
+      "geography.china-surface-water-monitoring-groups-denominators-and-sites.r137-mee-water-2025-transfer"
+    ],
+    "related": [],
+    "relation": "同文转载与报纸另稿",
+    "reason": "原稿与大同转载的所核正文相同。第四季度水质和营养状态评价分别涉及 208 和 202 个湖库，全年分别为 209 和 204 个。报纸只列全年优良断面比例 91.4% 和 209 个重点湖库中的优良比例 78.5% 等数据。",
+    "scope": "两个指标和两个时段的样本数须查原稿。迁移题的甲乙流域为课堂设例。大同网页的文件下载按屏幕尺寸生成 PDF，不能据此登记印刷页。",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142768.shtml",
+        "file": "chinageo/V048.html",
+        "sha256": "42865f30a33153befd04f13e83527d5045310a56458ac00968534b67684b2d77",
+        "locator": "地表水总体情况和重点湖（库）段。",
+        "printed": null,
+        "pdf": null,
+        "role": "原稿"
+      },
+      {
+        "url": "https://sthjj.dt.gov.cn/dtssthjjz/hjyw/202601/991db3c52cbd4cdeaaa2fee406da0d81.shtml",
+        "file": "chinageo/datong.html",
+        "sha256": "aff1059f2a0d15fc7f83a18d1f34074d3c344ab214e06e0c88755285888c11f3",
+        "locator": "2026-01-29，大同市生态环境局转载，署来源为生态环境部。",
+        "printed": null,
+        "pdf": null,
+        "role": "同文转载"
+      },
+      {
+        "url": "https://sthjj.dt.gov.cn/dtssthjjz/xhtml/js/content_common.js",
+        "sha256": "85e4fdf584229006af5d07b88013ea749c229c4a51efc4f95b6f525ebc3d4780",
+        "file": "chinageo/content_common.js",
+        "locator": "大同市生态环境局网站所载脚本，引入 html2canvas、jspdf 及 download_fix。",
+        "printed": null,
+        "pdf": null,
+        "role": "下载方式"
+      },
+      {
+        "url": "https://sthjj.dt.gov.cn/dtssthjjz/xhtml/js/download_fix.js",
+        "sha256": "066e54090f9a419f1d5991fcee7571f70170375744ae42fdb05718cae13edae3",
+        "file": "chinageo/download_fix.js",
+        "locator": "第8行 dowload()，按浏览器当前内容宽高绘制画布并计算分页。",
+        "printed": null,
+        "pdf": null,
+        "role": "下载方式"
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202602/03/content_30137770.html",
+        "file": "chinageo/peoples-air.html",
+        "sha256": "60e38b6d2d0344f1219406e66004fdbc630a3c7459ebbe2457951f9c99c38504",
+        "locator": "《人民日报海外版》2026 年 2 月 3 日第 8 版“美丽中国”，刘发为《2025年中国天更蓝水更清》。",
+        "printed": 8,
+        "pdf": null,
+        "role": "报纸另稿"
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/pc/pic/202602/03/2cdc5612-0444-420f-b856-0e0d7e959dea.jpg.2",
+        "file": "chinageo/layout.jpg",
+        "sha256": "5dff8d661114794232002df4b2eff8cbc9d7db007a96079b2d7a9f64b9f580f1",
+        "locator": "《人民日报海外版》2026 年 2 月 3 日第 8 版。左上版号，右上日期。右上角《2025年中国天更蓝水更清》右栏核年度地表水数据。",
+        "printed": 8,
+        "pdf": null,
+        "role": "整版影像"
+      }
+    ],
+    "comparison": {
+      "start": "生态环境部今日公布了2025年第四季度",
+      "end": "Ⅳ类及以上水质的跨省界断面清单",
+      "chars": 1289,
+      "body_sha256": "b0cece01a94b0a053e3e1182d21f90eff6b0d1e1be002e5ab34d4309a97919fe",
+      "method": "解码 UTF-8，剔除脚本、样式与标签，还原 HTML 实体，删除空白。从起始短语至末尾短语（均含），按 UTF-8 计算摘要，保留标点和数字。"
+    }
+  },
+  {
+    "id": "V049",
+    "subject": "地理",
+    "grade": 12,
+    "topic": "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison",
+    "title": "1月例行新闻发布会最新情况通报",
+    "reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+    "index": 3,
+    "edition_reference": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+    "questions": [
+      "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r227-air-basic",
+      "geography.china-heavy-air-pollution-metrics-regional-and-temporal-comparison.r227-air-transfer"
+    ],
+    "related": [],
+    "relation": "同文转载与报纸另稿",
+    "reason": "原稿与福建转载的第二节文字相同。报纸也列全国 339 城和京津冀及周边“2+36”城的 PM₂.₅ 年均浓度，分别为 28.0 和 37.3 微克/立方米。全国平均浓度同比下降 4.4%，重度及以上污染天数比例为 0.9%，同比持平。",
+    "scope": "报纸未列京津冀及周边重度及以上污染天数比例 1.0% 和同比下降 0.7 个百分点，须查原稿。与福建转载的对照仅核通报第二节，未比对其他章节。",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "url": "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260128_1142804.shtml",
+        "file": "chinageo/V049.html",
+        "sha256": "ebb1234a62bbaa5dcb8a3b47b99839c13f41d8965bab5793abf21f2241237bb2",
+        "locator": "第二节环境空气质量和地表水环境质量。",
+        "printed": null,
+        "pdf": null,
+        "role": "原稿"
+      },
+      {
+        "url": "https://sthjt.fujian.gov.cn/zwgk/wjjd/xwfbh/202601/t20260130_7087220.htm",
+        "file": "chinageo/fujian-air.html",
+        "sha256": "2f178991fd16cb77f3741d0512f2c90a73884227c59ea8b4b15a1d931d9982f8",
+        "locator": "2026-01-30，福建省生态环境厅转载，第二节正文逐字相同，未比较段后链接、图片及其余章节。",
+        "printed": null,
+        "pdf": null,
+        "role": "同文转载"
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/pc/content/202602/03/content_30137770.html",
+        "file": "chinageo/peoples-air.html",
+        "sha256": "60e38b6d2d0344f1219406e66004fdbc630a3c7459ebbe2457951f9c99c38504",
+        "locator": "《人民日报海外版》2026 年 2 月 3 日第 8 版“美丽中国”，刘发为《2025年中国天更蓝水更清》。",
+        "printed": 8,
+        "pdf": null,
+        "role": "报纸另稿"
+      },
+      {
+        "url": "https://paper.people.com.cn/rmrbhwb/pc/pic/202602/03/2cdc5612-0444-420f-b856-0e0d7e959dea.jpg.2",
+        "file": "chinageo/layout.jpg",
+        "sha256": "5dff8d661114794232002df4b2eff8cbc9d7db007a96079b2d7a9f64b9f580f1",
+        "locator": "《人民日报海外版》2026 年 2 月 3 日第 8 版。左上版号，右上日期。右上角《2025年中国天更蓝水更清》左栏核全国与京津冀及周边数据。",
+        "printed": 8,
+        "pdf": null,
+        "role": "整版影像"
+      }
+    ],
+    "comparison": {
+      "start": "二、2025年全国环境空气质量",
+      "end": "水质湖库个数占比3.3%，同比下降1.0个百分点。",
+      "chars": 766,
+      "body_sha256": "85a1cb2d8fd1baa45f3c33f255dabedaf3ba8dacbf45a77a8a830ae3cfe9c216",
+      "method": "解码 UTF-8，剔除脚本、样式与标签，还原 HTML 实体，删除空白。从起始短语至末尾短语（均含），按 UTF-8 计算摘要，保留标点和数字。"
+    }
+  },
+  {
+    "id": "V052",
+    "subject": "地理",
+    "grade": 12,
+    "topic": "geography.multispectral-composites-and-red-near-infrared-evidence",
+    "title": "NASA 假彩色判读与 ImageJ 配套教程",
+    "reference": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+    "index": 3,
+    "edition_reference": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/#hds-sidebar-nav-5",
+    "questions": [
+      "geography.multispectral-composites-and-red-near-infrared-evidence.q1",
+      "geography.multispectral-composites-and-red-near-infrared-evidence.q3"
+    ],
+    "related": [],
+    "relation": "原稿链接的另一份教程",
+    "reason": "新旧网页末尾均链接 Landsat 教学文件。教程第 16 个文件页以 4、3、2 组合把近红外显示为红，以 7、4、2 组合把它显示为绿。第 17 个文件页对照地物颜色。",
+    "scope": "旧站第 6 屏是网页分页。2013 年教程与 2014 年文章题名和示例不同，未见印刷页码。波段编号不能照搬到 Landsat 8。题中反射率为模拟值。",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "role": "原稿",
+        "url": "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/",
+        "sha256": "74006e139739e4093580f30c7bdc9b920893289a647f6ff4b053f759b77caf28",
+        "file": "webgeo/V052.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "第 1717 行，末尾 ImageJ 指向 sites/landsat/files/2013/05 路径。目前该直链转入任务主页。"
+      },
+      {
+        "role": "原稿旧站",
+        "url": "https://web.archive.org/web/20140510234300id_/http://earthobservatory.nasa.gov/Features/FalseColor/page6.php",
+        "sha256": "0d1d96c87de4c9178ac136371b8e1b94cd8711ae498afc7173bc5611f1087c4f",
+        "file": "webgeo/V052old.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "2014 年旧站第 6 屏第 198 行，末尾 ImageJ 指向 wp-content/uploads/2013/05 路径。"
+      },
+      {
+        "role": "配套教程",
+        "url": "https://web.archive.org/web/20210328130257id_/https://landsat.gsfc.nasa.gov/sites/landsat/files/2013/05/Make-Your-Own-Landsat-Image-Tutorial.pdf#page=16",
+        "sha256": "6d86ab0149e38a56436a7cef529348748fce9c39ee35cfbcab353b4e96758eab",
+        "file": "webgeo/imagej.pdf",
+        "printed": null,
+        "pdf": 16,
+        "locator": "NASA Landsat Education Team，2013-01-01，文件第 12 页题名 Making Landsat Images Using ImageJ。第 16 页把波段 4（近红外）分别配到 4,3,2 的红通道和 7,4,2 的绿通道。"
+      },
+      {
+        "role": "配套教程",
+        "url": "https://web.archive.org/web/20210328130257id_/https://landsat.gsfc.nasa.gov/sites/landsat/files/2013/05/Make-Your-Own-Landsat-Image-Tutorial.pdf#page=17",
+        "sha256": "6d86ab0149e38a56436a7cef529348748fce9c39ee35cfbcab353b4e96758eab",
+        "file": "webgeo/imagej.pdf",
+        "printed": null,
+        "pdf": 17,
+        "locator": "第 17 页 Ground Cover 对照表，按树木灌丛、农作物、湿地植被、水体等分别比较三种组合的颜色。水体在 7,4,2 下呈黑到深蓝色。"
+      }
+    ]
+  },
+  {
+    "id": "V074",
+    "subject": "思想政治",
+    "grade": 10,
+    "topic": "politics.reform-policy-versus-earlier-transition",
+    "title": "中国共产党一百年大事记 · 1978 年",
+    "reference": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285250.html",
+    "index": 1,
+    "edition_reference": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285250.html",
+    "questions": [
+      "politics.reform-policy-versus-earlier-transition.r788-v074-basic",
+      "politics.reform-policy-versus-earlier-transition.r788-v074-transfer"
+    ],
+    "related": [],
+    "relation": "同稿分载",
+    "reason": "1978 年全年 1,239 字中，发改委与新华网相同，数字报与第 6 版相同，两组仅七处日期连接符不同。11 月 25 日工程条和 12 月 23 日动工条完全一致，12 月 18 至 22 日会议条仅连接符不同。",
+    "scope": "会议条核决策时间，工程条可练习区分条目日期和后续追记。第 6 版只属于《人民日报》国内版，发改委分期选载与整篇的副题、收录时段不同。",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "role": "分期选载",
+        "url": "https://www.ndrc.gov.cn/fggz/fgjh/djzc/202107/t20210702_1285250.html",
+        "sha256": "a31917baacaf91da92da4cdd348dee3f3822a8cc07260156a8b201a93e1a4f94",
+        "file": "nonstem/V074.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "国家发展改革委【百年百篇】分期稿，副题范围 1978 年 1 月至 2012 年 9 月。"
+      },
+      {
+        "role": "新华社通稿",
+        "url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+        "sha256": "41375b5c6d0dc0a180d29e6170331aed2a75cd28082748d8e14b85d32b1528cd",
+        "file": "nonstem/wire.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "新华网 2021 年 6 月 28 日载新华社 6 月 27 日电，署中共中央党史和文献研究院。"
+      },
+      {
+        "role": "数字报同稿",
+        "url": "https://paper.people.com.cn/rmrbwap/html/2021-06/29/nw.D110000renmrb_20210629_1-06.htm",
+        "sha256": "bd334dc74fae047f2ab33290300889e445ae692599ab2e4441df043506a08205",
+        "file": "nonstem/p06.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "人民日报数字报 2021 年 6 月 29 日第 6 版网络版，整篇副题为 1921 年 7 月至 2021 年 6 月之二。"
+      },
+      {
+        "role": "纸面同段",
+        "url": "https://paper.people.com.cn/rmrb/images/2021-06/29/06/rmrb2021062906.pdf#page=1",
+        "sha256": "5ea8803b88309e7db33301e7d70e33c312958817ec864d282ea6fc86b738ee4f",
+        "file": "nonstem/p06.pdf",
+        "printed": 6,
+        "pdf": 1,
+        "locator": "人民日报国内版 2021 年 6 月 29 日要闻第 6 版，左上版号 6，1978 年条由第 5 栏下部接到第 6 栏上部。"
+      }
+    ],
+    "comparison": {
+      "method": "HTML 先按 UTF-8 读取，删除 <[^>]+> 标签，解码 HTML 实体。PDF 用 pypdfium2 整页 get_text_bounded()。四种文本均以空字符串连接 split() 分段，保留数字和标点。位置按整个处理后文件的 Unicode 字符从 0 起算，差异按各选段单独从 0 起算，SHA-256 均对 UTF-8 字节计算。web 与 wire 完全一致，paper 与 html 完全一致。",
+      "matches": [
+        {
+          "key": "1978",
+          "locator": "自年题首字起至 1979 年年题前，不含 1979 年年题。",
+          "offset": {
+            "web": 282,
+            "wire": 40285,
+            "html": 7051,
+            "paper": 6805
+          },
+          "characters": 1239,
+          "web_sha256": "e08c263da56927736fe1079068b8786c949f807fb3ca58196d4f7b3df7d60f06",
+          "paper_sha256": "6827d5380dbe7825c3f3bc1cc829e6a3065807f684f773c3be491615b792108d",
+          "differences": [
+            {
+              "offset": 10,
+              "web": "－",
+              "printed": "—"
+            },
+            {
+              "offset": 65,
+              "web": "－",
+              "printed": "—"
+            },
+            {
+              "offset": 140,
+              "web": "－",
+              "printed": "—"
+            },
+            {
+              "offset": 209,
+              "web": "－",
+              "printed": "—"
+            },
+            {
+              "offset": 536,
+              "web": "－",
+              "printed": "—"
+            },
+            {
+              "offset": 576,
+              "web": "－",
+              "printed": "—"
+            },
+            {
+              "offset": 902,
+              "web": "－",
+              "printed": "—"
+            }
+          ]
+        },
+        {
+          "key": "1978-11-25",
+          "locator": "纸本第 5 栏下部，三北防护林工程条，条内另记 1990 年长江中上游防护林工程。",
+          "offset": {
+            "web": 1036,
+            "wire": 41039,
+            "html": 7805,
+            "paper": 7559
+          },
+          "characters": 59,
+          "web_sha256": "f964b7763174606a2a68662315fba5bd96e08cf4c90fe2348ccf0bd5cc0498b7",
+          "paper_sha256": "f964b7763174606a2a68662315fba5bd96e08cf4c90fe2348ccf0bd5cc0498b7",
+          "differences": []
+        },
+        {
+          "key": "1978-12-18",
+          "locator": "纸本第 5 栏最末至第 6 栏顶，会议、工作中心转移与改革开放决策。",
+          "offset": {
+            "web": 1178,
+            "wire": 41181,
+            "html": 7947,
+            "paper": 7701
+          },
+          "characters": 273,
+          "web_sha256": "9849450a1cd7564fc07c0fde9c9ec111d4cf2b570f0df8cf3f4f728213e6af1c",
+          "paper_sha256": "574cebbb1f6f2c1e9667e0adff9ebd1a3104509f7fb48f8a07c660d277840113",
+          "differences": [
+            {
+              "offset": 6,
+              "web": "－",
+              "printed": "—"
+            }
+          ]
+        },
+        {
+          "key": "1978-12-23",
+          "locator": "纸本第 6 栏上部，上海宝山钢铁总厂动工条，另记 1985 年、1992 年、2001 年三期工程节点。",
+          "offset": {
+            "web": 1451,
+            "wire": 41454,
+            "html": 8220,
+            "paper": 7974
+          },
+          "characters": 70,
+          "web_sha256": "64100ba1d0326fd2c72e106e2f1fbb565a2ccf9e3f23b2cbb586612cc9102c67",
+          "paper_sha256": "64100ba1d0326fd2c72e106e2f1fbb565a2ccf9e3f23b2cbb586612cc9102c67",
+          "differences": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "V076",
+    "subject": "思想政治",
+    "grade": 12,
+    "topic": "politics.compare-output-revenue-cost-and-profit",
+    "title": "2024 年全国规模以上工业企业利润",
+    "reference": "https://www.stats.gov.cn/sj/zxfb/202501/t20250127_1958485.html",
+    "index": 4,
+    "edition_reference": "https://www.stats.gov.cn/sj/zxfb/202501/P020250127324149881531.xlsx",
+    "questions": [
+      "politics.compare-output-revenue-cost-and-profit.r774-v076-basic",
+      "politics.compare-output-revenue-cost-and-profit.r774-v076-transfer"
+    ],
+    "related": [],
+    "relation": "同表对读与报纸摘述",
+    "reason": "统计局中文发布页、政府信息公开页和英文稿的三张表数据相同。表 1 可核收入、成本、利润及各自增速。用利润总额 74310.5 亿元除以营业收入 1377661.8 亿元，可复核表 2 的 5.39%。",
+    "scope": "《经济晚报》刊出营业收入 137.77 万亿元、同比增长 2.1% 和利润总额 74310.5 亿元、同比下降 3.3%。完整成本和利润率仍要看统计局原表，报版不能替代电子表。",
+    "printed": null,
+    "pdf": null,
+    "counts_as_original_page": false,
+    "sources": [
+      {
+        "role": "原稿",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202501/t20250127_1958485.html",
+        "sha256": "edfb07d005ead65212fd55a4d9cf6ebd3eff49f203cd1b14682f841b0f814da2",
+        "file": "nonstem/V076.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "国家统计局 2025 年 1 月 27 日发布。表 1 与表 2 的总计行，文末链接电子表格。"
+      },
+      {
+        "role": "原稿附表",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202501/P020250127324149881531.xlsx",
+        "sha256": "df6375a95611b108c6e013ba489bf6f2dac626d701d0c15f39ccbf3bb6c50085",
+        "file": "nonstem/v076.xlsx",
+        "printed": null,
+        "pdf": null,
+        "locator": "附表 1 的 B6 至 G6 及附表 2 的 B6，金额单位亿元，增速和利润率单位为百分比。"
+      },
+      {
+        "role": "同稿公开页",
+        "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202501/t20250127_1958485.html",
+        "sha256": "e22f010067d8403a1dffe57807169262cc8f1f995897c611a6955fef2d3c93a7",
+        "file": "nonstem/v076info.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "国家统计局政府信息公开，同题中文发布稿及三张表。"
+      },
+      {
+        "role": "同表译稿",
+        "url": "https://www.stats.gov.cn/english/PressRelease/202502/t20250210_1958649.html",
+        "sha256": "6339331542a6d1cfcfec85ab9d4f4d163fe8d64815e19372f5c726cbafd5e611",
+        "file": "nonstem/v076en.html",
+        "printed": null,
+        "pdf": null,
+        "locator": "国家统计局英文发布，表 1 至表 3。金额以一亿元为单位。"
+      },
+      {
+        "role": "报纸对读",
+        "url": "https://www.cnjjwb.com/uploadfile/202502/719d52b294.pdf#page=1",
+        "sha256": "f35865027eaa4ee7cdc21923032628a6bddd26312a9a02f922d2a8c84d64807e",
+        "file": "nonstem/cj030205.pdf",
+        "printed": 3,
+        "pdf": 1,
+        "locator": "《经济晚报》2025 年 2 月 5 日第 3 版“工业经济”，左栏工业企业利润报道，查看规上工业企业全年数据。"
+      }
+    ],
+    "comparison": {
+      "method": "从各表总计行起按数据行顺序，去首列和末尾说明，剔除空白。其他采矿业同比无法计算的注 1 统一记 NA。行内以制表符、行间以换行符连接，末尾不加换行，按 UTF-8 计算摘要。",
+      "tables": [
+        {
+          "table": 1,
+          "rows": 8,
+          "columns": 6,
+          "numbers": 48,
+          "total": [
+            "1377661.8",
+            "2.1",
+            "1173148.2",
+            "2.5",
+            "74310.5",
+            "-3.3"
+          ],
+          "sha256": "334104406f02d2b5365e9d998f7729012ed507c1369bfdd3a1306114a82a13a9"
+        },
+        {
+          "table": 2,
+          "rows": 8,
+          "columns": 8,
+          "numbers": 64,
+          "total": [
+            "5.39",
+            "85.16",
+            "8.59",
+            "79.5",
+            "186.1",
+            "57.5",
+            "19.2",
+            "64.1"
+          ],
+          "sha256": "de3e6218ec00b0a85ee3d9c32c064f72eb5931135545fbaa22a669f8d5222d3f"
+        },
+        {
+          "table": 3,
+          "rows": 42,
+          "columns": 6,
+          "numbers": 251,
+          "total": [
+            "1377661.8",
+            "2.1",
+            "1173148.2",
+            "2.5",
+            "74310.5",
+            "-3.3"
+          ],
+          "sha256": "628bde11ad96e53b4293cf55218b6322d71440dceba5e7217508f5a523fd12d8"
+        }
+      ]
+    }
+  }
+]

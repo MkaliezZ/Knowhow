@@ -144,7 +144,26 @@ function practiceKey(kind, entry, grade) {
     entry.reference || '', entry.location, [...entry.diagnostic_questions].sort()]);
 }
 
-function pagePicker(topic, indices, kind, pick) {
+function sciencePdf(topic, entry, pages) {
+  if (topic.subject !== '科学' || !entry.reference) return null;
+  const page = pages?.[entry.reference];
+  // The API omits a link already supplied by this image's reader.
+  const existing = entry.reference.includes('/image/') &&
+    entry.reader?.match(/^https:\/\/jks-ai\.bdfz\.net\/pdf\/[^/?#]+#page=(\d+)$/);
+  if (!page && !existing) return null;
+  const link = element('a');
+  link.href = page?.url ?? entry.reader;
+  link.referrerPolicy = 'no-referrer';
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  if (page && !entry.location.replace(/\s/g, '').includes(`印刷第${page.printed}页`)) {
+    link.append(`印刷第 ${page.printed} 页 · `);
+  }
+  link.append(element('strong', `整册 PDF 第 ${page?.pdf ?? existing[1]} 页`));
+  return link;
+}
+
+function pagePicker(topic, indices, kind, pick, sciencePages) {
   const fixed = kind === 'page';
   const scope = pick === null ? filterValues() : {};
   let preselected;
@@ -160,10 +179,15 @@ function pagePicker(topic, indices, kind, pick) {
       const label = [grade + ' 年级', band, entry.name, entry.volume].join(' · ');
       if (!groups.has(label)) groups.set(label, []);
       const rows = groups.get(label);
-      if (pick !== null && practiceKey(kind, entry, grade) === pick) {
-        preselected = { label, index: rows.length };
-      }
-      rows.push({ entry, grade });
+      const selected = pick !== null && practiceKey(kind, entry, grade) === pick;
+      // Long and short chapter labels may describe the same science activity.
+      // A deep link still submits the exact placement it requested.
+      const key = fixed && topic.subject === '科学' && entry.reference
+        ? JSON.stringify([entry.reference, [...entry.diagnostic_questions].sort()]) : null;
+      const duplicate = key ? rows.findIndex(row => row.key === key) : -1;
+      const position = duplicate < 0 ? rows.length : duplicate;
+      if (selected) preselected = { label, index: position };
+      if (selected || duplicate < 0) rows[position] = { entry, grade, key };
     }
   }
   if (!groups.size || (pick !== null && !preselected)) return null;
@@ -201,6 +225,8 @@ function pagePicker(topic, indices, kind, pick) {
     source.target = '_blank';
     source.rel = 'noopener noreferrer';
     note.append('　', source);
+    const pdf = fixed && sciencePdf(topic, entry, sciencePages);
+    if (pdf) note.append(' · ', pdf);
   };
   const populate = () => {
     const rows = groups.get(book.value);
@@ -254,7 +280,7 @@ async function select(id, updateHash = true, pick = null) {
   let matched = false;
   for (const [kind, indices] of [['page', result.practice_pages], ['section', result.practice_sections]]) {
     if (!indices?.length) continue;
-    const picker = pagePicker(topic, indices, kind, pick);
+    const picker = pagePicker(topic, indices, kind, pick, result.science_pages);
     if (picker) {
       detail.append(picker);
       matched = true;
@@ -268,17 +294,22 @@ async function select(id, updateHash = true, pick = null) {
     const label = [edition.name, edition.band, edition.volume, edition.location].filter(Boolean).join(' · ');
     const location = element('p', edition.reference ? undefined : label, 'source');
     if (edition.reference) {
-      const link = element('a', edition.reader ? label + ' · 平台阅读' : label);
-      link.href = edition.reader || edition.reference;
-      link.referrerPolicy = 'no-referrer';
+      const pdf = sciencePdf(topic, edition, result.science_pages);
+      const link = pdf && pdf.href === edition.reader ? pdf : element('a', edition.reader ? label + ' · 平台阅读' : label);
+      if (link === pdf) link.prepend(label, ' · ');
+      else {
+        link.href = edition.reader || edition.reference;
+        link.referrerPolicy = 'no-referrer';
+      }
       location.append(link);
+      if (edition.reader && edition.reader !== edition.reference) {
+        const original = element('a', '打开原页');
+        original.href = edition.reference;
+        original.referrerPolicy = 'no-referrer';
+        location.append(' · ', original);
+      }
+      if (pdf && link !== pdf) location.append(' · ', pdf);
       if (edition.reader) {
-        if (edition.reader !== edition.reference) {
-          const original = element('a', '打开原页');
-          original.href = edition.reference;
-          original.referrerPolicy = 'no-referrer';
-          location.append(' · ', original);
-        }
         const copy = button('复制原页地址', async () => {
           try {
             await navigator.clipboard.writeText(edition.reference);
