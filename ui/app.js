@@ -503,6 +503,13 @@ async function select(id, updateHash = true, pick = null) {
     : topic.subject === '生物' ? result.biology_pages
     : topic.subject === '科学' ? result.primary_pages
     : topic.subject === '信息科技' ? result.it_pages : undefined;
+  // Keep the registration, image, and any page-number qualifications.
+  for (const [index, volume] of Object.entries(result.volume_pages || {})) {
+    const page = bookPages?.[index];
+    if (page && !page.url && page.printed === volume.printed) {
+      bookPages[index] = {...page, ...volume};
+    }
+  }
   const textbooks = [], standards = [];
   for (const index of result.practice_pages || []) {
     const standard = topic.subject === '科学' && topic.editions[index].name === 'Knowhow 义教科学课标补充';

@@ -1,0 +1,101 @@
+{
+  "original": {
+    "title": "京津冀及周边地区再现重污染 五位专家集中解答污染成因",
+    "date": "2020-02-11",
+    "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/202002/t20200211_762584.html",
+    "file": "china/V046.html",
+    "sha256": "d1b667d285697c2f222ed18e46b7b9a83ee89b9d2b3c30f4ee1dd0afbc2bb4d3",
+    "printed": null,
+    "pdf": null
+  },
+  "comparison": {
+    "title": "京津冀及周边近期为何重污染 看专家解读（央视新闻）",
+    "date": "2020-02-14",
+    "url": "https://www.mee.gov.cn/ywgz/dqhjbh/dqhjzlgl/202002/t20200214_764012.shtml",
+    "file": "china/V047c.html",
+    "sha256": "72296d3d38cab5adb270a972f4d05971e56d0a85c9f80b40f8f5d46cd4208ed9",
+    "printed": null,
+    "pdf": null
+  },
+  "relation": "生态环境部答问和该站刊载的央视新闻稿有重合段落，编排与措辞有差别。两篇均为网页，不能据此补印刷页。",
+  "counts_as_original_page": false,
+  "method": "按所列 HTML 文件行号（从 1 计）去标签、解码字符实体、去空白，保留数字、大小写和标点。问题二去掉专家姓名及其前缀和冒号，从答复正文起按句号分句。问题四从预报段落起按句号分句。段内句号计入字符数，逐句摘要按 UTF-8 计算。",
+  "items": [
+    {
+      "id": "V046",
+      "topic": "geography.china-winter-regional-smog-process-emissions-weather-and-transport",
+      "index": 3,
+      "questions": [
+        "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-basic",
+        "geography.china-winter-regional-smog-process-emissions-weather-and-transport.r137-mee-winter-haze-transfer"
+      ],
+      "original_lines": [
+        310
+      ],
+      "comparison_lines": [
+        350
+      ],
+      "comparison_prefix": "专家表示，",
+      "original_sentences": 5,
+      "matched_characters": 26,
+      "matches": [
+        {
+          "sentence": 4,
+          "characters": 26,
+          "sha256": "286e468f8e56d879c8541b93e2fb6fa7e42a0026e0b1782fb77340c605a7b1bc"
+        }
+      ],
+      "locator": "问题四桂海林的预报段与央视稿冷空气影响段。",
+      "limit": "两文同句谈预期结束时间。已有观测和后续预报按答问分别判读，站甲、站乙为课堂设例。"
+    },
+    {
+      "id": "V047",
+      "topic": "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment",
+      "index": 2,
+      "questions": [
+        "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-basic",
+        "geography.heavy-pollution-control-cases-emission-activity-and-weather-adjustment.r137-mee-winter-haze-transfer"
+      ],
+      "original_lines": [
+        298
+      ],
+      "comparison_lines": [
+        364,
+        365,
+        366
+      ],
+      "comparison_prefix": "从",
+      "original_sentences": 8,
+      "matched_characters": 274,
+      "matches": [
+        {
+          "sentence": 2,
+          "characters": 49,
+          "sha256": "3b65500d3a7e79e21c2f8faef2acb5f9d3994002dc579d0c6b913058d2a0738d"
+        },
+        {
+          "sentence": 4,
+          "characters": 29,
+          "sha256": "12c24cd328fd7ace3a076201629fe02b7ffe261e8a28fe70c5da8055298a54bd"
+        },
+        {
+          "sentence": 5,
+          "characters": 54,
+          "sha256": "c50ccd9d36f242e70a36e5f4cbfe14bb33cdad2bd1d313c7a50b9e4d1e7e2dee"
+        },
+        {
+          "sentence": 6,
+          "characters": 97,
+          "sha256": "1541a241ddd982c96b2e88c12cd34c44ae9fca0810965e4b6598eba98993c633"
+        },
+        {
+          "sentence": 7,
+          "characters": 45,
+          "sha256": "24fb5ed925c3a03c1d67085a3efeaf3a1998d0225bf206415e8f19061bf898a4"
+        }
+      ],
+      "locator": "问题二徐洪磊的交通答复与央视稿交通排放小节。",
+      "limit": "交通流量变动、排放估算和站点浓度的指标、基准各不相同。不能由此补造迁移题中两组模拟资料的观测。"
+    }
+  ]
+}

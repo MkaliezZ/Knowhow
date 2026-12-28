@@ -150,6 +150,15 @@ def indexes(references, plates, mirrors):
     return result
 
 
+# Later supplements may supply a volume for a scan. The original subject map
+# and exact registration used to select the exercise must still match R800.
+VOLUMES = {
+    ref: dict(printed=printed, pdf=pdf, url=f'{url}#page={pdf}')
+    for url, pages in read(BOOKS / 'volume-links.json').items()
+    for ref, printed, pdf in pages
+}
+
+
 def verify_topic(api, base, t, indices, books):
     key, subject = t['id'], t['subject']
     field = SUBJECTS[subject] + '_pages'
@@ -181,8 +190,12 @@ def verify_topic(api, base, t, indices, books):
                     aliases += 1
                     forged['diagnostic_questions'].reverse()
                 reject(api, base, code, page=forged)
+    volumes = {i: VOLUMES[t['editions'][int(i)]['reference']] for i, page in expected.items()
+               if not page.get('pdf') and t['editions'][int(i)]['reference'] in VOLUMES}
     if (detail.get(field, {}) != expected or detail['practice_pages'] != active or detail['practice_sections']
-            or any(k.endswith('_pages') and k not in (field, 'practice_pages') for k in detail)
+            or detail.get('volume_pages', {}) != volumes
+            or any(k.endswith('_pages') and k not in
+                   (field, 'practice_pages', 'volume_pages', 'standard_pages') for k in detail)
             or any(detail['topic'][k] != t[k] for k in ('id', 'grade', 'subject', 'editions'))):
         raise ValueError(f'{key}: wrong page map or public selectors')
     return aliases

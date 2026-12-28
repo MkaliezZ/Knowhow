@@ -23,6 +23,7 @@ async fn main() -> Result<()> {
     match args.as_slice() {
         [cmd] if cmd == "check" => {
             crate::book_pages::check_pairs(&graph)?;
+            crate::book_pages::volumes::check(&graph)?;
             let requirements = standards::check(&graph)?;
             let (early_topics, early_observations) = early_learning::check(&graph)?;
             let (arts_modules, arts_topics) = arts_standalone::check(&graph)?;

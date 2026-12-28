@@ -1,0 +1,158 @@
+{
+  "title": "英国 Field Studies Council 课程图件对照",
+  "counts_as_original_page": false,
+  "printed": null,
+  "pdf": null,
+  "registrations": [
+    {
+      "id": "V058",
+      "topic": "geography.landscape-transect-match-slope-cover-drainage-and-use",
+      "index": 3,
+      "reference": "https://www.field-studies-council.org/resources/16-18-biology/succession./sand-dunes/method/#post-125120",
+      "reader": "https://web.archive.org/web/20251030133238/https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/#post-125120",
+      "questions": [
+        "geography.landscape-transect-match-slope-cover-drainage-and-use.r230-dunes-basic",
+        "geography.landscape-transect-match-slope-cover-drainage-and-use.r230-dunes-transfer"
+      ],
+      "locator": "Procedure · 样带记录。十处位置的文字未给站号与距离，不能据此复原站位。"
+    },
+    {
+      "id": "V059",
+      "topic": "geography.geomorphic-form-measurement-width-height-repeat-and-error",
+      "index": 2,
+      "reference": "https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#cross",
+      "reader": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#cross",
+      "questions": [
+        "geography.geomorphic-form-measurement-width-height-repeat-and-error.r230-upland-cross-basic",
+        "geography.geomorphic-form-measurement-width-height-repeat-and-error.r230-upland-cross-transfer"
+      ],
+      "locator": "第 3 节 Cross sections · 剖面分段和比例。第 8 节的两幅照片没有共同的剖面、距离或坡角记录。"
+    },
+    {
+      "id": "V060",
+      "topic": "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers",
+      "index": 3,
+      "reference": "https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#sketch",
+      "reader": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#sketch",
+      "questions": [
+        "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r230-upland-sketch-basic",
+        "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r230-upland-sketch-transfer"
+      ],
+      "locator": "第 1、2 节 Field sketching 与 Photographs · 站位、视线和注记。第 8 节照片可对照图像描述与成因解释。"
+    }
+  ],
+  "sand_dunes": {
+    "file": "intl/058src.html",
+    "url": "https://web.archive.org/web/20251030133238id_/https://www.field-studies-council.org/resources/16-18-biology/succession/sand-dunes/method/#post-125120",
+    "sha256": "1af3e0dc0a0003b49a76243639476d7c12451b39a28d57cebc04a4cb34a5f491",
+    "html_sha256": "532bbb47ed65f4cf258ce6129a0e96849c992126445c416eab8767fb7ee6e547",
+    "note": "此文件为 gzip 字节，html_sha256 取解压后的 HTML。文章 post-125120 的 Procedure 段提到十处位置，但该段没有内嵌或链接相应剖面图。"
+  },
+  "uplands": {
+    "file": "intl/059src.html",
+    "url": "https://web.archive.org/web/20251008025504id_/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#direction",
+    "sha256": "838eb3ed6a8ac1dcd264f85cc1659e0035cdebf50b9b8d2bea445065a053ee85",
+    "locator": "同课第 8 节 Mapping ice direction。两个 wp-image 编号是课程网站的媒体编号。",
+    "figures": [
+      {
+        "media_id": 122286,
+        "caption_link_text": "Glacial striations",
+        "caption_credit": "CC BY",
+        "credit_url": "https://flic.kr/p/fuxJQD",
+        "author": "docentjoyce",
+        "title": "Glacial Striation",
+        "taken": "2013-07-24",
+        "place": "作者图说指向美国拉森火山国家公园 Bumpass Hell 步道。",
+        "author_page": {
+          "file": "intl/striations.html",
+          "url": "https://www.flickr.com/photos/docentjoyce/9512049221/",
+          "sha256": "5987807e63fed0012935231d11288799dde43263bb594af80a67cefe7c261e9b",
+          "license": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        "course_image": {
+          "file": "intl/striations.jpg",
+          "url": "https://www.field-studies-council.org/wp-content/uploads/2021/08/04b-Striations-1024x749.jpg",
+          "sha256": "71d59263aa3ff3f52ecfdc1a3eba100feb913dbfbab1a6639aa423dae4251cbb",
+          "size": [
+            1024,
+            749
+          ]
+        },
+        "archived_image": {
+          "file": "intl/fsc-s.jpg",
+          "url": "https://web.archive.org/web/20240416042003im_/https://www.field-studies-council.org/wp-content/uploads/2021/08/04b-Striations-1024x749.jpg",
+          "sha256": "71d59263aa3ff3f52ecfdc1a3eba100feb913dbfbab1a6639aa423dae4251cbb"
+        },
+        "course_large": {
+          "file": "intl/fsc-striations-full.jpg",
+          "url": "https://www.field-studies-council.org/wp-content/uploads/2021/08/04b-Striations.jpg",
+          "sha256": "40080701a472dff9140fa949b0ad582f2a146337279e761c3d629fdf44ee2f46",
+          "size": [
+            1600,
+            1171
+          ]
+        },
+        "author_preview": {
+          "file": "intl/flickr-striations.jpg",
+          "url": "https://live.staticflickr.com/7325/9512049221_3b4ba6839a_b.jpg",
+          "sha256": "cc060d0baf1695292dfe12cdaeb3c07268d902e49652ce1448617785e9d6764f",
+          "size": [
+            1024,
+            749
+          ]
+        },
+        "gray_correlation": 0.999449
+      },
+      {
+        "media_id": 122285,
+        "caption_link_text": "Norber Erratics",
+        "caption_credit": "CC BY",
+        "credit_url": "https://flic.kr/p/4MwjJQ",
+        "author": "Rob Glover",
+        "title": "Erratic Boulder",
+        "taken": "2008-05-11",
+        "place": "作者页的图片地点标为英国英格兰北约克郡 Austwick。",
+        "author_page": {
+          "file": "intl/norber.html",
+          "url": "https://www.flickr.com/photos/robglover/2484229020/",
+          "sha256": "881c1af00c80550bdaaf521c71ed9d7a98d0d87302470533f8cb13a6a67721e3",
+          "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        "course_image": {
+          "file": "intl/norber.jpg",
+          "url": "https://www.field-studies-council.org/wp-content/uploads/2021/08/04b-Norber-1024x768.jpg",
+          "sha256": "c636b80b80203abfb0a000148352cc2e748e2a84cb1b59eb9f04d0d15a0ae881",
+          "size": [
+            1024,
+            768
+          ]
+        },
+        "archived_image": {
+          "file": "intl/fsc-n.jpg",
+          "url": "https://web.archive.org/web/20240416083548im_/https://www.field-studies-council.org/wp-content/uploads/2021/08/04b-Norber-1024x768.jpg",
+          "sha256": "c636b80b80203abfb0a000148352cc2e748e2a84cb1b59eb9f04d0d15a0ae881"
+        },
+        "course_large": {
+          "file": "intl/fsc-norber-full.jpg",
+          "url": "https://www.field-studies-council.org/wp-content/uploads/2021/08/04b-Norber.jpg",
+          "sha256": "39000feb734d07d84da4879b410926372ca25a891dfa4c9e9c2e3b1c4b37cee8",
+          "size": [
+            1600,
+            1200
+          ]
+        },
+        "author_preview": {
+          "file": "intl/flickr-norber.jpg",
+          "url": "https://live.staticflickr.com/3147/2484229020_70a8e7a6a2_b.jpg",
+          "sha256": "ddc303ce5429b7d5d68f83dbf4e04ac59631904fac23e99ea1e981eff2de9b7e",
+          "size": [
+            1024,
+            768
+          ]
+        },
+        "gray_correlation": 0.999829
+      }
+    ]
+  },
+  "scope": "课程两张网页图与各自的 2024 年存档逐字节相同。网页图和作者预览图均用 Pillow 转灰度，再缩至 256 × 192 像素，按行展开后计算皮尔逊相关系数，辅以画面核对。作者动态网页的摘要只标本次取得的文件。不能从两图推出共同的地点、朝向或长度比例。"
+}

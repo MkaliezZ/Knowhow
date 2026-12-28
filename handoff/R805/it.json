@@ -1,0 +1,216 @@
+{
+  "id": "V016",
+  "topic": "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path",
+  "index": 0,
+  "grade": 12,
+  "title": "1.4. App Inventor Setup",
+  "reference": "https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html",
+  "reader": "https://web.archive.org/web/20250807232312id_/https://runestone.academy/ns/books/published/mobilecsp/Unit1-Getting-Started/App-Inventor-Setup.html#:~:text=Running%20the%20App%20on%20the%20Emulator",
+  "questions": [
+    "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.q1",
+    "it.senior-verify-a-mobile-prototype-with-an-emulator-test-path.q2"
+  ],
+  "printed": null,
+  "pdf": null,
+  "counts_as_original_page": false,
+  "scope": "学生版第 1.4.2 节。原图、模板、教程分别核对，未运行应用或实测设备。教师资料的页脚只用于定位该份资料。",
+  "student": [
+    {
+      "file": "it/1.rst",
+      "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/baef9917ca568229900af904f4aaecb623c5a14b/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+      "bytes": 9071,
+      "sha256": "d0901c5924937816ed0c7ae7574b92dd9099fc915f9ec5f07299749f2d4334e2",
+      "date": "2023-09-02",
+      "template_line": 55,
+      "explanation_line": 73,
+      "emulator_lines": [
+        93,
+        107
+      ]
+    },
+    {
+      "file": "it/student.rst",
+      "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+      "bytes": 8814,
+      "sha256": "b12e73db5e8f5d90c03d09d621119cf7527502b94d64e26da0eb73ba05ea046c",
+      "date": "2026-08-13",
+      "template_line": 54,
+      "explanation_line": 72,
+      "emulator_lines": [
+        92,
+        106
+      ]
+    }
+  ],
+  "images": [
+    {
+      "file": "it/site-DesignTab.png",
+      "url": "https://runestone.academy/ns/books/published/mobilecsp/_static/assets/img/DesignTab.png",
+      "bytes": 497572,
+      "sha256": "54d724dd42c5d45f2f44498b1e4ed561a5572ccea2087c528f3360967c0ae13e",
+      "locator": "设计器布局图。项目 New 的组件树中有文本框 TextBox1 和按钮 Button1。",
+      "copies": [
+        {
+          "file": "it/1-DesignTab.png",
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/baef9917ca568229900af904f4aaecb623c5a14b/_static/assets/img/DesignTab.png",
+          "date": "2023-09-02",
+          "line": 59
+        },
+        {
+          "file": "it/2-DesignTab.png",
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_static/assets/img/DesignTab.png",
+          "date": "2026-08-13",
+          "line": 58
+        }
+      ]
+    },
+    {
+      "file": "it/testappdesigner.png",
+      "url": "https://runestone.academy/ns/books/published/mobilecsp/_static/assets/img/testappdesigner.png",
+      "bytes": 193527,
+      "sha256": "1fc2f5d8cd02e455b856cdc12cb1dd0060fc3058a9758d287d625b671ac6dc55",
+      "locator": "切换到 Blocks 的位置示意。画面项目名 TestAppButton，组件树有 Image1 和 Player1，不能从此图认定 WelcomeApp 的按钮行为。",
+      "copies": [
+        {
+          "file": "it/1-testappdesigner.png",
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/baef9917ca568229900af904f4aaecb623c5a14b/_static/assets/img/testappdesigner.png",
+          "date": "2023-09-02",
+          "line": 66
+        },
+        {
+          "file": "it/2-testappdesigner.png",
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_static/assets/img/testappdesigner.png",
+          "date": "2026-08-13",
+          "line": 65
+        }
+      ]
+    },
+    {
+      "file": "it/site-BlocksTab.png",
+      "url": "https://runestone.academy/ns/books/published/mobilecsp/_static/assets/img/BlocksTab.png",
+      "bytes": 462555,
+      "sha256": "b169d50491cfffb4562e691d6385b0b597cb63922f44065ccda083540c7b739f",
+      "locator": "积木编辑器布局图。项目 New 点击 Button1 后用 TextToSpeech1 读取 TextBox1 的文本，图中没有 ButtonLogo.Click。",
+      "copies": [
+        {
+          "file": "it/1-BlocksTab.png",
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/baef9917ca568229900af904f4aaecb623c5a14b/_static/assets/img/BlocksTab.png",
+          "date": "2023-09-02",
+          "line": 71
+        },
+        {
+          "file": "it/2-BlocksTab.png",
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_static/assets/img/BlocksTab.png",
+          "date": "2026-08-13",
+          "line": 70
+        }
+      ]
+    },
+    {
+      "file": "it/testappselect.png",
+      "url": "https://runestone.academy/ns/books/published/mobilecsp/_static/assets/img/testappselect.png",
+      "bytes": 45867,
+      "sha256": "3bc4267fd1b24f532bc42e3d0761e47ea6b9980797741781afa99960dc5b4e26",
+      "locator": "连接菜单同时列出 AI Companion 与 Emulator。图中选中的是 AI Companion，不能据此断言模拟器已连接。",
+      "copies": [
+        {
+          "file": "it/1-testappselect.png",
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/baef9917ca568229900af904f4aaecb623c5a14b/_static/assets/img/testappselect.png",
+          "date": "2023-09-02",
+          "line": 84
+        },
+        {
+          "file": "it/2-testappselect.png",
+          "url": "https://raw.githubusercontent.com/MobileCSP/MobileCSP/a2a17347b9619df8728594b17bb83af2a78a7d1e/_static/assets/img/testappselect.png",
+          "date": "2026-08-13",
+          "line": 83
+        }
+      ]
+    }
+  ],
+  "project": {
+    "file": "it/welcome.asc",
+    "url": "https://templates.appinventor.mit.edu/trincoll/csp/tutorials/aias/WelcomeApp.asc",
+    "bytes": 147456,
+    "sha256": "945314659b268aa88a4bbdb252a6c13bfdf0f36733a283f7e1eccb38090ffb10",
+    "locator": "学生版链接的 WelcomeApp.asc。解码后按 Screen1.bky 中每个事件的语句顺序核对属性赋值与方法调用。",
+    "blocks_sha256": "f64e1719d0c68e9045f7a3e6cdb7919ec24905f5b000c703b219e3e950d3f731",
+    "screen_sha256": "1ae2b8745253df71fc1c04f8c8f58ea79a441d4475a4eb140c7d64d0e1861542",
+    "properties_sha256": "4ba16e01bfdd03a5e003b3a8484f7f5260a995dcc47d81f557ddc6e7029b0153",
+    "tutorial": "http://templates.appinventor.mit.edu/trincoll/csp/tutorials/Unit1Welcome.html",
+    "events": {
+      "Screen1.Initialize": [
+        {
+          "action": "set",
+          "target": "LabelInstructions.Text"
+        },
+        {
+          "action": "set",
+          "target": "ButtonLogo.Image",
+          "value": "MobileCSPLogo250.png"
+        },
+        {
+          "action": "call",
+          "target": "Player1.Start"
+        }
+      ],
+      "ButtonLogo.Click": [
+        {
+          "action": "set",
+          "target": "Screen1.BackgroundColor",
+          "value": "#ffff66"
+        },
+        {
+          "action": "call",
+          "target": "Notifier1.ShowAlert",
+          "value": "Hello"
+        }
+      ]
+    }
+  },
+  "tutorial": {
+    "file": "it/welcome.html",
+    "url": "https://templates.appinventor.mit.edu/trincoll/csp/tutorials/Unit1Welcome.html",
+    "bytes": 6103,
+    "sha256": "4f3562579754256e045483a5f74828f62ae7e54c341c0e242837637ef75657ef",
+    "locator": "Unit 1 Welcome Tutorial，Blocks Window。第 92 行使用编辑器示意图，第 95–96 行演示更改背景色和提示语。",
+    "images": [
+      {
+        "file": "it/tut-BlocksTab.png",
+        "url": "https://templates.appinventor.mit.edu/trincoll/csp/tutorials/images/setup/BlocksTab.png",
+        "bytes": 161994,
+        "sha256": "7f57883ca5d327cf7713fdd0ff597a9eb28988f972c6cbac02db4c2b3684550f",
+        "locator": "项目 New 的文本朗读示意图，分辨率与学生页不同。"
+      },
+      {
+        "file": "it/tut-ChangeCode.gif",
+        "url": "https://templates.appinventor.mit.edu/trincoll/csp/tutorials/images/setup/ChangeCode.gif",
+        "bytes": 152435,
+        "sha256": "0d58cd57d42891b4d461d69e15c6529ef04e20495b847c8b311fc11fccd29f54",
+        "locator": "第 1 帧可见原始点击事件先设背景为浅黄色，再显示 Hello。第 98 帧已改为紫色与 Hello World!。这是编辑过程，不能当作运行记录。"
+      }
+    ]
+  },
+  "teacher": {
+    "file": "it/teacher.rst",
+    "url": "https://raw.githubusercontent.com/MobileCSP/teach-mobilecsp/06513ae8314df9893691476c42ea0fb1885e4523/_sources/Unit1-Getting-Started/App-Inventor-Setup.rst",
+    "bytes": 5089,
+    "sha256": "64959d5ed1b1e2e522f2788184384f4575ccf4850d9f90888a45a548301633c6",
+    "locator": "教师版第 28 行有两个独立入口。这里只核第一个 IT Checklist，第二个排障讲义见 R782。",
+    "linked_as": "IT Checklist",
+    "link": "https://docs.google.com/document/d/1qu5lI732Pea6sZZkxBp6ZtPuw9iugOgwBSK8NuqGZzA/edit",
+    "document": {
+      "file": "it/funding.pdf",
+      "url": "https://docs.google.com/document/d/1qu5lI732Pea6sZZkxBp6ZtPuw9iugOgwBSK8NuqGZzA/export?format=pdf",
+      "bytes": 122409,
+      "sha256": "4214556f2710c798a0d7c7204ddef831ab326491e75853c74ec4ed53e3bf66e0",
+      "locator": "首页 Additional Information 中的 Mobile CSP IT Checklist 是另一份文件。此三页说明设备经费与采购，未给出欢迎应用测试任务。",
+      "title": "IT Funding Suggestions and Recommendations",
+      "printed": 1,
+      "pdf": 1,
+      "pages": 3,
+      "checklist": "https://docs.google.com/document/d/1GxnWuwf1DxaEj05dTjA5OqsuDUAUDq_yEc4ICxU0NHI/edit",
+      "checklist_status": "本次访问该二级链接返回 HTTP 410，未取得其内容。"
+    }
+  }
+}

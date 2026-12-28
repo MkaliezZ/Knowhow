@@ -1234,13 +1234,9 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
         if !pages.is_empty() {
             data["science_pages"] = json!(pages);
         }
-    } else if topic.subject == "信息科技" {
-        let pages = crate::book_pages::it(topic);
-        if !pages.is_empty() {
-            data["it_pages"] = json!(pages);
-        }
     }
     let field = match topic.subject.as_str() {
+        "信息科技" => "it_pages",
         "技术与工程" => "engineering_pages",
         "物理" => "physics_pages",
         "化学" => "chemistry_pages",
@@ -1249,8 +1245,16 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
         "科学" => "primary_pages",
         _ => return Ok(Json(data)),
     };
-    let pages = crate::book_pages::readings(topic);
+    let pages = if topic.subject == "信息科技" {
+        crate::book_pages::it(topic)
+    } else {
+        crate::book_pages::readings(topic)
+    };
     if !pages.is_empty() {
+        let volumes = crate::book_pages::volumes::readings(topic, &pages);
+        if !volumes.is_empty() {
+            data["volume_pages"] = json!(volumes);
+        }
         data[field] = json!(pages);
     }
     if matches!(topic.subject.as_str(), "物理" | "科学") {

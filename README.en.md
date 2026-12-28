@@ -19,9 +19,15 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R804 (development)
+## Current status · R805 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R805 Textbook scans and full volumes across five subjects** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R805/Knowhow-R805-handoff.zip) · [Student download](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R805/Knowhow-R805-student.zip) · [Guide](handoff/R805/README.md) · [Page index](handoff/R805/pages.csv) · [Questions and standards](handoff/R805/standards.csv) · [Other IT editions](handoff/R805/comparisons.csv)
+
+Unzip the workbook and open `index.html`. The first example, **B0536**, pairs a Grade 7 geography scan on page 30 with [PDF page 34](https://jks-ai.bdfz.net/pdf/5af3920e-d1b0-74ce-9b02-46edfe8586a5#page=34). The scan shows the map. The full page also shows the Longmen Grottoes and the Loess Plateau. Search for **B0151** to see the artificial rainbow in Grade 8 physics. Teachers can open `teacher.html` for answers and explanations. Practice works offline. Source documents require internet access.
+
+New links to **195 textbooks and teaching guides** in physics, geography, biology, chemistry and information technology cover **1,099 distinct PDF pages, 984 topics and 2,204 existing questions**. Checks covered 58 complete files and the cited pages of 137 more volumes. The comparison view lists 368 pages from other IT editions for Grades 3–8 separately. The [unresolved register](handoff/R792/remaining.csv), English and mathematics remain unchanged.
 
 **R804 Technology and engineering practice by textbook page** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R804/Knowhow-R804-handoff.zip) · [Guide](handoff/R804/README.md) · [Five textbooks](handoff/R804/editions.csv) · [Curriculum index](handoff/R804/standards.csv) · [Information technology](handoff/R804/it.md) · [Geography](handoff/R804/geography.md) · [Remote sensing diagrams](handoff/R804/sensors.md)
 
@@ -661,6 +667,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R805 handoff](handoff/R805/README.md) · [Five-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R805/Knowhow-R805-handoff.zip) · [Volume checks](handoff/R805/books.csv) · [IT teaching guides](handoff/R805/guides.md) · [Geography image sources](handoff/R805/intl.md)
 - [R804 handoff](handoff/R804/README.md) · [Technology and engineering workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R804/Knowhow-R804-handoff.zip) · [Textbook verification](handoff/R804/books.md) · [Curriculum index](handoff/R804/standards.csv)
 - [R803 handoff](handoff/R803/README.md) · [Four-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R803/Knowhow-R803-handoff.zip) · [Page index](handoff/R803/rules.csv) · [Cloud atlas](handoff/R803/cloud.md) · [Tide records](handoff/R803/tide.md)
 - [R802 handoff](handoff/R802/README.md) · [Seven-subject comparison workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R802/Knowhow-R802-handoff.zip) · [Source index](handoff/R802/sources.csv)

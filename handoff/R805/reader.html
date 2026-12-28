@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>教材书影与整册对读 · @@view@@版 · Knowhow</title>
+<link rel="stylesheet" href="reader.css">
+<header>
+<div class="wrap"><small>KNOWHOW　 /　R805　 /　@@view@@版</small>
+<h1>从书影读到整册</h1>
+<p>选教材，按书中页查原图与 PDF。练习可离线使用，打开原件需要联网。</p></div>
+</header>
+<main class="wrap">
+<div id="filters">
+<label>查找范围<select id="mode"><option value="main">原册与练习</option><option value="other">信息科技另版对读</option></select></label>
+<label>学科<select id="subject"></select></label>
+<label>用书年级<select id="grade"></select></label>
+<label>教材与册次<select id="book"></select></label>
+<label>书中页<input id="page" type="number" min="1" step="1" placeholder="如 30"></label>
+<label>编号、知识点或题号<input id="search" type="search" placeholder="如 黄土高原"></label>
+<label class="flag"><input id="only" type="checkbox"> 只看有题</label>
+<label class="flag"><input id="noted" type="checkbox"> 只看有提示</label>
+<button id="reset">重置</button>
+</div>
+<p id="status" role="status"></p>
+<div id="layout" class="layout">
+<aside>
+<label>选择登记<select id="pick" size="9"></select></label>
+<p>同一页可能有多组练习，也可能只供阅读。若 PDF 自动下载或停在封面，打开文件并输入链接标明的文件页。</p>
+</aside>
+<article>
+<div id="reference"></div>
+<div id="controls"><button id="print">打印本组</button><button id="clear">清空作答</button>
+<small>切换条目会清空作答，练习记录只在当前页显示。</small></div>
+<section id="quiz"></section>
+</article>
+</div>
+</main>
+<script src="data.js"></script>
+<!--keys-->
+<script src="reader.js"></script>
+</html>
