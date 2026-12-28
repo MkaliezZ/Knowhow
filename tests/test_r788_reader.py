@@ -97,7 +97,7 @@ class Reader(unittest.TestCase):
                 if src['subject'] != subject:
                     continue
                 topic = topics[src['topic']]
-                ed = topic['editions'][src['index']]
+                ed = BUILD['before_r793'](topic)[src['index']]
                 self.assertEqual((ed['grade'], topic['grade']), (t['grade'], t['topic_grade']))
                 self.assertEqual(ed['diagnostic_questions'], src['questions'])
                 self.assertEqual((t['location'], t['reference']), (ed['location'], ed['reference']))

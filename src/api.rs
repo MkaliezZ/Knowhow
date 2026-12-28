@@ -1220,6 +1220,11 @@ async fn detail(State(app): State<App>, Path(id): Path<String>) -> Api {
         if !pages.is_empty() {
             data["science_pages"] = json!(pages);
         }
+    } else if topic.subject == "信息科技" {
+        let pages = crate::it_pages::pages(topic);
+        if !pages.is_empty() {
+            data["it_pages"] = json!(pages);
+        }
     }
     Ok(Json(data))
 }

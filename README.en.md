@@ -19,9 +19,17 @@ cargo run --release --locked -- serve knowhow.sqlite 8799
 
 Open the [local learning interface](http://127.0.0.1:8799/). Sessions are stored locally in `knowhow.sqlite`. See the [API and setup guide in Chinese](docs/usage.md).
 
-## Current status · R792 (development)
+## Current status · R793 (development)
 
 The core graph contains **27,434 topics**, **157,048 diagnostic questions** and **57,670 links** across Chinese, mathematics, English, physics, chemistry, biology, history, geography and civics. The senior politics supplement adds 154 topics and 582 diagnostic questions.
+
+**R793 Information technology practice by textbook page** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R793/Knowhow-R793-handoff.zip) · [Guide](handoff/R793/README.md) · [Practice sets](handoff/R793/review.csv) · [Contents and text](handoff/R793/contents.csv) · [Curriculum links](handoff/R793/standards.csv)
+
+**Which file prints first? Which edit does Undo reverse first?** Unzip the workbook, open `index.html` and search for `IT395`. Try the print queue and ticket counter questions, then click “同题另见” to switch between the Shanghai and Guangdong books. Open `teacher.html` for answers and both source pages.
+
+Teachers can select pages for **371 IT topics across Grades 1–12**. The [872 entries](handoff/R793/readings.csv) cover **533 sets and 1,056 distinct existing questions**. We checked [nine teaching guides and 30 complete PDFs](handoff/R793/books.csv). **64 entries** across 16 high school books now link from their contents pages to the relevant text. For example, the Guangdong book shows [binary search on ten elements](https://jks-ai.bdfz.net/pdf/ac0519aa-efbd-4ce8-b054-4965ec070377#page=127) on printed page 118, PDF page 127.
+
+The [geography worksheet](handoff/R793/field.md) restores a horizontal scale cropped out of a web illustration. We checked [four philosophy readings](handoff/R793/phil.json) and corrected the link to Book VI of Plato’s *Republic*. Ten entries still need the student editions of 《算法初步》 and 《移动应用设计》. Search for `V020` through `V029` to find exercises from other editions. The [edition-specific checklist](handoff/R792/remaining.csv) remains at 111 entries, including 55 in STEM. English and mathematics are unchanged.
 
 **R792 Science standards and student books** · [Download the offline workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R792/Knowhow-R792-handoff.zip) · [Guide](handoff/R792/README.md) · [Practice sets](handoff/R792/review.csv) · [Source pages](handoff/R792/readings.csv) · [Curriculum links](handoff/R792/standards.csv)
 
@@ -569,6 +577,7 @@ R686 added **60 topics and 120 questions** for 20 senior biology textbooks, 15 g
 
 ## Development and handoff
 
+- [R793 handoff](handoff/R793/README.md) · [IT workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R793/Knowhow-R793-handoff.zip) · [Page checks](handoff/R793/folios.csv) · [Contents and text](handoff/R793/contents.csv) · [Geography worksheet](handoff/R793/field.md)
 - [R792 handoff](handoff/R792/README.md) · [Science standards and student books](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R792/Knowhow-R792-handoff.zip) · [Source pages](handoff/R792/readings.csv) · [Curriculum links](handoff/R792/standards.csv) · [Open entries](handoff/R792/remaining.csv)
 - [R791 handoff](handoff/R791/README.md) · [Science practice by textbook page](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R791/Knowhow-R791-handoff.zip) · [Scans and PDFs](handoff/R791/folios.csv) · [Question sets](handoff/R791/review.csv) · [Curriculum links](handoff/R791/standards.csv)
 - [R790 handoff](handoff/R790/README.md) · [Three-subject workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-handoff.zip) · [Grade-matched science workbook](https://raw.githubusercontent.com/MkaliezZ/Knowhow/main/handoff/R790/Knowhow-R790-science.zip) · [Question sets](handoff/R790/review.csv) · [Books and pages](handoff/R790/readings.csv) · [Curriculum links](handoff/R790/standards.csv)

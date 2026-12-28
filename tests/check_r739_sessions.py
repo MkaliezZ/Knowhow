@@ -23,10 +23,13 @@ SCIENCE_PAGES = read(ROOT / 'content/textbooks/science-pages.json')
 
 
 def exact_science_page(topic, index):
-    """Only the indexed scans and the exact R792 curriculum pairs are eligible."""
-    if topic['subject'] != '科学':
+    """Check fixed pages alongside the original by-chapter classroom routes."""
+    if topic['subject'] not in ('科学', '信息科技'):
         return False
     entry = topic['editions'][index]
+    if topic['subject'] == '信息科技':
+        return bool(entry.get('unit') and entry.get('chapter') and has_page(entry)
+                    and entry.get('diagnostic_questions'))
     return bool(entry.get('diagnostic_questions') and has_page(entry)
                 and (entry['reference'] in SCIENCE_PAGES or before_r792(topic)[index] != entry))
 
@@ -116,7 +119,7 @@ def start(api, owner, scope, choice, index, book, other, bank):
             or [item['id'] for item in found['items']] != [key]):
         raise ValueError(f'{key}: incorrect public chapter or search result')
     base = f'learners/{owner}/diagnoses'
-    # The original chapter route remains valid alongside exact science selectors.
+    # The original chapter route remains valid alongside exact page selectors.
     exact = exact_science_page(detail['topic'], index)
     if exact != (index in detail['practice_pages']):
         raise ValueError(f'{key}: incorrect exact-page eligibility')

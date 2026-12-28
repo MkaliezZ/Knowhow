@@ -9,6 +9,7 @@ PACK = HERE / 'Knowhow-R788-handoff.zip'
 TABLES = ('review.csv', 'readings.csv', 'standards.csv')
 READER = run_path(str(HERE.parent / 'R784/build.py'))
 BASE = READER['BASE']
+before_r793 = run_path(str(HERE.parents[1] / 'tests/r761_placements.py'))['before_r793']
 read, sheet = BASE['read'], BASE['sheet']
 STEMS = {'信息科技': 'information-technology-senior', '化学': 'chemistry', '历史': 'history',
          '地理': 'geography', '思想政治': 'politics', '生物': 'biology'}
@@ -55,7 +56,7 @@ def groups(rows):
                 continue
             code, key, ids = r['id'], r['topic'], r['questions']
             topic, gap = topics[key], gaps[code]
-            ed = topic['editions'][r['index']]
+            ed = before_r793(topic)[r['index']]
             pair = [bank[qid] for qid in ids]
             if (gap['topic'] != key or topic['subject'] != subject
                     or gap['subject'] != subject or (ed['name'], ed['volume']) != (gap['edition'], gap['volume'])

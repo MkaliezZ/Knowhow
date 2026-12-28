@@ -163,17 +163,39 @@ function sciencePdf(topic, entry, pages) {
   return link;
 }
 
-function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false) {
+// A catalogue scan identifies a chapter. Only an independently checked
+// reading can link that registration to a page in the body of the book.
+function itReading(parent, entry, page) {
+  if (!page) return;
+  if (page.note) parent.append(element('span', page.note, 'it-note'));
+  if (!page.url) {
+    if (!entry.location.replace(/\s/g, '').includes(`印刷第${page.printed}页`))
+      parent.append(` · 书影印刷第 ${page.printed} 页`);
+    return;
+  }
+  const link = element('a');
+  link.href = page.url;
+  link.referrerPolicy = 'no-referrer';
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.append(element('strong', `${page.note?.includes('未印页码') ? '目录列' : '正文印刷'}第 ${page.printed} 页 · 整册 PDF 第 ${page.pdf} 页`));
+  parent.append(page.note ? '　' : ' · ', link);
+}
+
+function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false, itPages) {
   const fixed = kind === 'page';
+  const it = topic.subject === '信息科技';
   const scope = pick === null ? filterValues() : {};
   let preselected;
   const groups = new Map();
   for (const index of indices) {
     const entry = topic.editions[index];
+    if (it && (scope.edition || scope.volume) && scope.unit
+      && scope.unit !== (entry.unit || topic.unit) && scope.unit !== entry.chapter) continue;
     const year = entry.grade ?? topic.grade;
     const [low, high] = entry.grade_range ?? [year, year];
-    for (let grade = low; grade <= Math.min(9, high); grade++) {
-      const band = entry.band ?? (grade <= 6 ? '小学' : '初中');
+    for (let grade = low; grade <= Math.min(it ? 12 : 9, high); grade++) {
+      const band = entry.band ?? (grade <= 6 ? '小学' : grade <= 9 ? '初中' : '高中');
       if ((scope.grade && Number(scope.grade) !== grade) || (scope.band && scope.band !== band)
         || (scope.edition && scope.edition !== entry.name) || (scope.volume && scope.volume !== entry.volume)) continue;
       const label = [grade + ' 年级', band, entry.name, entry.volume].join(' · ');
@@ -182,12 +204,12 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
       const selected = pick !== null && practiceKey(kind, entry, grade) === pick;
       // Long and short chapter labels may describe the same science activity.
       // A deep link still submits the exact placement it requested.
-      const key = fixed && topic.subject === '科学' && entry.reference
+      const key = fixed && (topic.subject === '科学' || it) && entry.reference
         ? JSON.stringify([entry.reference, [...entry.diagnostic_questions].sort()]) : null;
       const duplicate = key ? rows.findIndex(row => row.key === key) : -1;
       const position = duplicate < 0 ? rows.length : duplicate;
       if (selected) preselected = { label, index: position };
-      if (selected || duplicate < 0) rows[position] = { entry, grade, key };
+      if (selected || duplicate < 0) rows[position] = { entry, grade, key, index };
     }
   }
   if (!groups.size || (pick !== null && !preselected)) return null;
@@ -216,7 +238,7 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
         : '这些题组没有可直达的固定教材页。请按栏目和任务选一组。';
       return;
     }
-    const { entry } = groups.get(book.value)[Number(page.value)];
+    const { entry, index } = groups.get(book.value)[Number(page.value)];
     if (!fixed) note.append('按栏目选题，未绑定固定教材页。');
     note.append(entry.location);
     if (!entry.reference) return;
@@ -230,6 +252,7 @@ function pagePicker(topic, indices, kind, pick, sciencePages, curriculum = false
     note.append('　', source);
     const pdf = fixed && sciencePdf(topic, entry, sciencePages);
     if (pdf) note.append(' · ', pdf);
+    if (it) itReading(note, entry, itPages?.[index]);
   };
   const populate = () => {
     const rows = groups.get(book.value);
@@ -291,7 +314,7 @@ async function select(id, updateHash = true, pick = null) {
     ['page', textbooks], ['page', standards, true], ['section', result.practice_sections],
   ]) {
     if (!indices?.length) continue;
-    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum);
+    const picker = pagePicker(topic, indices, kind, pick, result.science_pages, curriculum, result.it_pages);
     if (picker) {
       detail.append(picker);
       matched = true;
@@ -301,7 +324,8 @@ async function select(id, updateHash = true, pick = null) {
     if (!matched) detail.append(element('p', '这条练习链接与当前教材记录不符，请重新选择。', 'meta'));
     detail.append(button('查看此知识点的其他练习', () => select(id)));
   }
-  for (const edition of topic.editions) {
+  for (const [index, edition] of topic.editions.entries()) {
+    const itPage = topic.subject === '信息科技' && result.it_pages?.[index];
     const label = [edition.name, edition.band, edition.volume, edition.location].filter(Boolean).join(' · ');
     const location = element('p', edition.reference ? undefined : label, 'source');
     if (edition.reference) {
@@ -314,12 +338,14 @@ async function select(id, updateHash = true, pick = null) {
       }
       location.append(link);
       if (edition.reader && edition.reader !== edition.reference) {
-        const original = element('a', '打开原页');
+        const catalogue = itPage?.note && edition.location.includes('目录') && !edition.diagnostic_questions?.length;
+        const original = element('a', catalogue ? '打开目录' : '打开原页');
         original.href = edition.reference;
         original.referrerPolicy = 'no-referrer';
         location.append(' · ', original);
       }
       if (pdf && link !== pdf) location.append(' · ', pdf);
+      if (itPage) itReading(location, edition, itPage);
       if (edition.reader) {
         const copy = button('复制原页地址', async () => {
           try {

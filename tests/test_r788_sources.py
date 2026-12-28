@@ -8,6 +8,8 @@ import os
 from pathlib import Path
 import re
 import unittest
+
+from r761_placements import before_r793
 from urllib.parse import quote, unquote, urlsplit
 
 
@@ -128,7 +130,7 @@ class SourceLinks(unittest.TestCase):
                     topic = topics[r['topic']]
                     self.assertEqual(topic['title'], r['title'])
                     self.assertIn(r['index'], range(len(topic['editions'])))
-                    e = topic['editions'][r['index']]
+                    e = before_r793(topic)[r['index']]
                     self.assertEqual((e['name'], e['volume']), (gap['edition'], gap['volume']))
                     for field in ('grade', 'chapter', 'reference', 'reader'):
                         self.assertEqual(e[field], r[field], field)

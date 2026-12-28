@@ -1,0 +1,276 @@
+{
+  "scope": "在英国 Field Studies Council 同一堂高地地貌方法课中，横剖面与野外素描两处原登记共三幅图，另列相邻制图小节一幅。按图形和标注逐幅核对同机构刊物。只确认图像对应，不推定网页全文与期刊同版，也不以刊物页码填写网页。",
+  "web": {
+    "title": "Method for Upland Landscapes",
+    "publisher": "Field Studies Council",
+    "url": "https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/",
+    "captured_url": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/",
+    "post": "post-124464",
+    "file": "field/upland.html",
+    "sha256": "f4d214ffff7eebe6d31ae9b7a6e515ab0ba01474396a96e997b65a4998f10d18",
+    "bytes": 125842
+  },
+  "checks": [
+    {
+      "id": "V059",
+      "subject": "地理",
+      "topic": "geography.geomorphic-form-measurement-width-height-repeat-and-error",
+      "title": "用同一横线测读地貌宽度和相对高度",
+      "grade": 12,
+      "index": 2,
+      "reference": "https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#cross",
+      "reader": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#cross",
+      "questions": [
+        "geography.geomorphic-form-measurement-width-height-repeat-and-error.r230-upland-cross-basic",
+        "geography.geomorphic-form-measurement-width-height-repeat-and-error.r230-upland-cross-transfer"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "section": "高中选修9 · 地理野外实习 · 9.5",
+      "anchor": "cross",
+      "locator": "3. Cross sections",
+      "section_sha256": "ce6f99905db0f0deb050d35e77d9a5841674f4a742bf2d0cc77908ee11681e2b",
+      "figures": [
+        "juniper",
+        "doniford"
+      ],
+      "reason": "横断线按坡折点分段，逐段记录距离与坡角。原刊图1可查水平尺和估测段。原题中的 A、B、C 及两版格距是课堂设例，图3另示沉积层。"
+    },
+    {
+      "id": "V060",
+      "subject": "地理",
+      "topic": "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers",
+      "title": "画能复查的景观示意图并标出观察视点",
+      "grade": 12,
+      "index": 3,
+      "reference": "https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#sketch",
+      "reader": "https://web.archive.org/web/20251008025504/https://www.field-studies-council.org/resources/16-18-geography/glaciation/upland-landscapes/method/#sketch",
+      "questions": [
+        "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r230-upland-sketch-basic",
+        "geography.landscape-field-sketch-viewpoint-scale-and-feature-layers.r230-upland-sketch-transfer"
+      ],
+      "printed": null,
+      "pdf": null,
+      "counts_as_original_page": false,
+      "section": "高中选修9 · 地理野外实习 · 9.4",
+      "anchor": "sketch",
+      "locator": "1. Field sketching 和 2. Photographs",
+      "section_sha256": "b5581bd944fe301bf945c55ef7674c98591fb2de9e67e8a753792632c33c48b9",
+      "figures": [
+        "rhinog"
+      ],
+      "reason": "课堂用山谷设例，练习补注视点、观察方向并区分形态描述与成因解释。图3a展示前景细节与远景轮廓，刊物图注可补地点和坡向，未注明绘图者视线方向。"
+    }
+  ],
+  "figures": [
+    {
+      "id": "juniper",
+      "anchor": "cross",
+      "relation": "embedded",
+      "image": {
+        "url": "https://www.field-studies-council.org/wp-content/uploads/2021/08/05b-cross-section-valley-1024x300.jpg",
+        "attachment": 126060,
+        "width": 1024,
+        "height": 300,
+        "file": "field/cross-official.jpg",
+        "sha256": "8b77be314544634d999e7d0c3cc7f5cdb43549e71dc0e1c2ed71a0f89f5c259d",
+        "bytes": 12962
+      },
+      "paper": {
+        "journal": "Field Studies",
+        "year": 1978,
+        "volume": 4,
+        "pages": "671–692",
+        "authors": [
+          "B. W. Barrett",
+          "J. E. Chatfield"
+        ],
+        "title": "Valley deposits at Juniper Hall, Dorking: a physical and ecological analysis with emphasis on the sub-fossil land snail fauna",
+        "file": "field/juniper.pdf",
+        "sha256": "85854db7c95aa91b6b55ea409be63f531ae6a0faaa7ba883aab9b9cbc0ad9ed9",
+        "bytes": 2706064,
+        "url": "https://cdn.fieldstudiescouncil.net/fsj/vol4.5_121.pdf",
+        "reference": "https://cdn.fieldstudiescouncil.net/fsj/vol4.5_121.pdf#page=2",
+        "pdf": 2,
+        "printed": 672,
+        "figure": "1"
+      },
+      "locator": "本节第一幅图。北端 White Hill、南端 Lodge Hill，谷底有 Headley road 和两个标记，图中有 27°、7°、3°、6°、9° 和 20°。对照原刊图1，水平比例尺为30米，图注说明虚线表示林木茂密、难以进入地段的估测轮廓。",
+      "context": [
+        {
+          "printed": 671,
+          "pdf": 1,
+          "locator": "地点说明指向图1。Juniper Hall 位于白垩岩干谷，横剖面自北向南穿过两条探沟。"
+        }
+      ],
+      "boundary": "网页截掉水平比例尺和图注。纵轴米数不能当水平距离，同页图2的10米尺只用于平面图。网页所举冰斗等例子不能代替此处的干谷地貌。",
+      "compare": {
+        "scale": 1.8,
+        "clockwise": 0,
+        "box": [
+          5,
+          40,
+          766,
+          253
+        ]
+      }
+    },
+    {
+      "id": "doniford",
+      "anchor": "cross",
+      "relation": "embedded",
+      "image": {
+        "url": "https://www.field-studies-council.org/wp-content/uploads/2021/08/lowland-ice-deposit-1024x746.jpg",
+        "attachment": 122344,
+        "width": 1024,
+        "height": 746,
+        "file": "field/lowland.jpg",
+        "sha256": "b1216a75cab1ede4fa68302116ba9f680fcbeaa1e82be09f89c8d7e766d21205",
+        "bytes": 54123
+      },
+      "paper": {
+        "journal": "Field Studies",
+        "year": 1975,
+        "volume": 4,
+        "pages": "117–129",
+        "authors": [
+          "D. D. Gilbertson",
+          "D. N. Mottershead"
+        ],
+        "title": "The Quaternary deposits at Doniford, West Somerset",
+        "file": "field/doniford.pdf",
+        "sha256": "0052fdb4cf749ddb7c649b223df2e47caa7efba4ef5fd6005ba1e91f42fdc7d9",
+        "bytes": 4890304,
+        "url": "https://cdn.fieldstudiescouncil.net/fsj/vol4.2_100.pdf",
+        "reference": "https://cdn.fieldstudiescouncil.net/fsj/vol4.2_100.pdf#page=7",
+        "pdf": 7,
+        "printed": 121,
+        "figure": "3"
+      },
+      "locator": "本节第二幅图。东在左、西在右，左下有1米尺，可比对砾石层中的透镜体、中央岩块与上部管状构造。原刊图3的图注说明是 Doniford 砾石剖面。",
+      "context": [
+        {
+          "printed": 126,
+          "pdf": 12,
+          "locator": "Deposits 段讨论局部流水改造，提及图3。"
+        },
+        {
+          "printed": 128,
+          "pdf": 14,
+          "locator": "Conclusion 段给出作者的冰缘环境解释。"
+        }
+      ],
+      "boundary": "网页采用冰水沉积一词。原刊把主要作用归于冰缘过程，并提出河流砾石被再次搬运的解释。图中可读地层形态，不能仅凭图认定沉积成因。这幅图的1米尺不适用于上一幅谷地剖面。",
+      "compare": {
+        "scale": 1.8,
+        "clockwise": 0,
+        "box": [
+          92,
+          108,
+          767,
+          600
+        ]
+      }
+    },
+    {
+      "id": "rhinog",
+      "anchor": "sketch",
+      "relation": "embedded",
+      "image": {
+        "url": "https://www.field-studies-council.org/wp-content/uploads/2021/08/stone-stripes-1-1024x892.jpg",
+        "attachment": 122534,
+        "width": 1024,
+        "height": 892,
+        "file": "field/stone-official.jpg",
+        "sha256": "7196c53ba9a20637c0287968f6980efc758de1130e2ebcdd380ca02b2ec0cd09",
+        "bytes": 40421
+      },
+      "paper": {
+        "journal": "Field Studies",
+        "year": 1970,
+        "volume": 3,
+        "pages": "193–218",
+        "authors": [
+          "D. F. Ball",
+          "R. Goodier"
+        ],
+        "title": "Morphology and distribution of features resulting from frost-action in Snowdonia",
+        "file": "field/rhinog.pdf",
+        "sha256": "b099a65ae87bd0926aa95fa3df1257d4509503a8ff88f6c3106a94266d8aa13f",
+        "bytes": 2128670,
+        "url": "https://cdn.fieldstudiescouncil.net/fsj/vol3.2_67.pdf",
+        "reference": "https://cdn.fieldstudiescouncil.net/fsj/vol3.2_67.pdf#page=15",
+        "pdf": 15,
+        "printed": null,
+        "figure": "3a"
+      },
+      "locator": "原刊图3左上角的 a 图。山脊轮廓、斜向石带及前景锤形标志与网页图相合。图注标出 Rhinog 山区 Foel Ddu 附近、海拔450米、西南向坡面和网格 SH 643286。",
+      "context": [
+        {
+          "printed": 205,
+          "pdf": 14,
+          "locator": "B4 大型分选条带小节明确指向图3a，正文描述沿坡向排列的石带。"
+        }
+      ],
+      "boundary": "第15个文件页无可见印刷页码。第205页是提到图3a的正文。图注给出坡向，不能据此确定绘图者的观察方向或精确站位。",
+      "compare": {
+        "scale": 2.8,
+        "clockwise": 0,
+        "box": [
+          118,
+          86,
+          625,
+          528
+        ]
+      }
+    },
+    {
+      "id": "mosedale",
+      "anchor": "mapping",
+      "relation": "adjacent",
+      "image": {
+        "url": "https://www.field-studies-council.org/wp-content/uploads/2021/08/Mosedale-1024x612.jpg",
+        "attachment": 122347,
+        "width": 1024,
+        "height": 612,
+        "file": "field/mosedale.jpg",
+        "sha256": "5a9b1416dc322c342ca35d8a2bfc478b2b49870b9eead1c38500a898ce029139",
+        "bytes": 52966
+      },
+      "paper": {
+        "journal": "Field Studies",
+        "year": 2002,
+        "volume": 10,
+        "pages": "177–206",
+        "authors": [
+          "Richard Clark",
+          "Peter Wilson"
+        ],
+        "title": "Landform studies in Mosedale, northeastern Lake District: opportunities for field investigations",
+        "file": "field/mosedale.pdf",
+        "sha256": "086705cfbb29a1faf0727cfc99bc970c20b844497003f0bea16b7aafd2d4f1cc",
+        "bytes": 506392,
+        "url": "https://cdn.fieldstudiescouncil.net/fsj/vol10.2_271.pdf",
+        "reference": "https://cdn.fieldstudiescouncil.net/fsj/vol10.2_271.pdf#page=3",
+        "pdf": 3,
+        "printed": 179,
+        "figure": "1"
+      },
+      "locator": "同课第4节。原刊图1顺时针转90°，可对照 River Caldew 河道、地质界线、500米比例尺和左下角位置小图。图例中的圈号表示文中介绍的无名地点。",
+      "context": [],
+      "boundary": "网页说明写1–20，原刊图中还可见圈号21和22。仅作相邻小节的图例核对，不计入 V059 或 V060 的配图或题源。",
+      "compare": {
+        "scale": 2.2,
+        "clockwise": 90,
+        "box": [
+          152,
+          108,
+          1416,
+          863
+        ]
+      }
+    }
+  ],
+  "comparison": "compare 为复核用坐标。按 scale 渲染指定文件页，按 clockwise 顺时针旋转，以左上角为原点，box 是左、上、右、下像素边界。缩小后只用于核对图形，文字和图意依据原刊整页。"
+}

@@ -159,10 +159,14 @@ def run(executable):
             shared = {r['topic'] for r, _, _ in cases if r['id'] in ('V012', 'V015')}
             if len(groups) != 4 or [set(p) for p in groups.values() if len(p) > 1] != [shared]:
                 raise ValueError('Mobile CSP 3.9 must group exactly V012 and V015')
-            for row, grade, _ in cases:
+            for row, grade, wrong in cases:
                 choice = selection(row['topic'], grade, row['edition'])
-                for field in ('page', 'section'):
-                    reject(api, base, row['id'], **{field: choice})
+                detail = api('topics/' + row['topic'])
+                exact = row['subject'] == '信息科技'
+                if (row['index'] in detail['practice_pages']) != exact or detail['practice_sections']:
+                    raise ValueError(f"{row['id']}: wrong page or section selector")
+                reject(api, base, row['id'], section=choice)
+                reject(api, base, row['id'], page=dict(choice, grade=wrong) if exact else choice)
             for (subject, grade, name, volume, chapter), pairs in groups.items():
                 scope = dict(subject=subject, grade=grade, edition=name, volume=volume, unit=chapter)
                 result = api('topics?' + urlencode(scope))

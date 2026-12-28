@@ -489,8 +489,19 @@ def _science_r792():
     return changes
 
 
-def before_r792(topic):
+def before_r793(topic):
+    """Restore the archived V087 link only after checking the current MIT anchor."""
     books = topic['editions'].copy()
+    if topic['id'] == 'politics.socrates-plato-aristotle-definitions-and-forms':
+        url = 'https://classics.mit.edu/Plato/republic.7.vi.html'
+        if books[1]['reference'] != url or books[1]['reader'] != url + '#985':
+            raise ValueError('V087: expected the passage on visible things and ideas')
+        books[1] = dict(books[1], reader=url + '#429')
+    return books
+
+
+def before_r792(topic):
+    books = before_r793(topic)
     if topic['id'].startswith('science.'):
         _restore_locations('R792', topic['id'], books)
     return books

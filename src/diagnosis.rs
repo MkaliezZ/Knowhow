@@ -148,16 +148,25 @@ pub(crate) enum PracticeKind {
     Section,
 }
 
+fn practice_grade_limit(topic: &Topic) -> u8 {
+    if topic.subject == "信息科技" {
+        12
+    } else {
+        9
+    }
+}
+
 pub(crate) fn practice_entries(
     topic: &Topic,
     kind: PracticeKind,
 ) -> impl Iterator<Item = (usize, &Edition)> {
-    let compulsory = (1..=9).contains(&topic.grade);
+    let limit = practice_grade_limit(topic);
     topic.editions.iter().enumerate().filter(move |(_, page)| {
         // A science curriculum image is a source in its own right. It has no
         // student-book PDF and must still pass the fixed-page and pair checks.
         let eligible = match topic.subject.as_str() {
             "数学" | "英语" => true,
+            "信息科技" => kind == PracticeKind::Page,
             "科学" => {
                 kind == PracticeKind::Page
                     && (page.name == "Knowhow 义教科学课标补充"
@@ -169,9 +178,9 @@ pub(crate) fn practice_entries(
             }
             _ => false,
         };
-        compulsory
+        (1..=limit).contains(&topic.grade)
             && eligible
-            && grades(topic, page)[0] <= 9
+            && grades(topic, page)[0] <= limit
             && page.unit.is_some()
             && page.chapter.is_some()
             && !page.diagnostic_questions.is_empty()
@@ -342,7 +351,10 @@ impl Session {
             .topics
             .get(&choice.topic)
             .context("请选择有效的知识点")?;
-        ensure!((1..=9).contains(&choice.grade), "请选择一至九年级的教材");
+        ensure!(
+            (1..=practice_grade_limit(topic)).contains(&choice.grade),
+            "请选择该学科可用的教材年级"
+        );
         let (_, page) = practice_entries(topic, kind)
             .find(|(_, page)| {
                 let [first, last] = grades(topic, page);
@@ -958,11 +970,15 @@ mod tests {
                         assert!(crate::science_pages::lookup(reference).is_some());
                     }
                 } else {
-                    assert!(matches!(topic.subject.as_str(), "数学" | "英语"));
+                    assert!(matches!(
+                        topic.subject.as_str(),
+                        "数学" | "英语" | "信息科技"
+                    ));
                 }
-                assert!(topic.grade <= 9 && page.has_page_reference());
+                let limit = practice_grade_limit(topic);
+                assert!(topic.grade <= limit && page.has_page_reference());
                 let [low, high] = grades(topic, page);
-                for grade in low..=high.min(9) {
+                for grade in low..=high.min(limit) {
                     let choice = PracticeSelection {
                         topic: topic.id.clone(),
                         grade,
@@ -996,6 +1012,12 @@ mod tests {
             }
         }
         assert_eq!(science_standards, 31);
+        assert_eq!(
+            (1..=12)
+                .map(|g| counts[&("信息科技", g)])
+                .collect::<Vec<_>>(),
+            [22, 16, 74, 68, 69, 91, 84, 76, 136, 54, 168, 15]
+        );
         assert!((1..=9).all(|grade| counts.get(&("科学", grade)).is_some_and(|n| *n > 0)));
         eprintln!("Grade-expanded practice records {:?}", counts);
     }

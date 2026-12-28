@@ -4,6 +4,7 @@ from pathlib import Path
 
 from check_r745_sessions import ROOT, exercise, read
 from page_reference import has_page
+from r761_placements import before_r793
 
 
 STEMS = {
@@ -26,7 +27,8 @@ def records():
             book = topic['editions'][row['index']]
             grade = row['grade']
             if (book['grade'] != grade or topic['grade'] != grade or has_page(book)
-                    or any(book[k] != row[k] for k in ('reader', 'reference', 'chapter'))
+                    or before_r793(topic)[row['index']]['reader'] != row['reader']
+                    or any(book[k] != row[k] for k in ('reference', 'chapter'))
                     or book['diagnostic_questions'] != row['questions'] or len(row['questions']) != 2):
                 raise ValueError(f"{row['id']}: wrong reading, year or question pair")
             for i, qid in enumerate(row['questions']):
@@ -35,7 +37,7 @@ def records():
                         or q['type'] != 'choice' or q['transfer'] is not bool(i)):
                     raise ValueError(f"{row['id']}: wrong basic or transfer question")
                 bank[qid] = q
-            source = dict(row, edition=book, name=book['name'], volume=book['volume'])
+            source = dict(row, reader=book['reader'], edition=book, name=book['name'], volume=book['volume'])
             cases.append((source, grade, grade - 1))
     if len(cases) != len(rows) or len({c['id'] for c, _, _ in cases}) != 64 or len(bank) != 128:
         raise ValueError('Expected 64 distinct web readings with 128 questions')
